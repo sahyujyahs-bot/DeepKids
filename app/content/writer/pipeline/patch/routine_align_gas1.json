@@ -1,0 +1,260 @@
+{
+ "unit": "sci.states.gas-laws.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "terms",
+   "value": [
+    {
+     "term": "Gas",
+     "meaning": "A kind of matter whose particles are far apart and fly about, so it spreads to fill whatever holds it.",
+     "example": "The air in a bicycle tyre spreads out to fill the whole tyre.",
+     "art": "A labelled drawing that shows this scene: The air in a bicycle tyre spreads out to fill the whole tyre."
+    },
+    {
+     "term": "Particle",
+     "meaning": "A tiny piece of matter that is too small to see, such as an atom or a molecule.",
+     "example": "A puff of air holds more particles than anyone could count, all flying about.",
+     "art": "A labelled drawing that shows this scene: A puff of air holds more particles than anyone could count, all flying about."
+    },
+    {
+     "term": "Pressure",
+     "meaning": "How hard something pushes on each square centimetre of a surface.",
+     "example": "A thumb pressed on a table is gentle. The same push through a pin point hurts, because the pin has a tiny area.",
+     "art": "A labelled drawing that shows this scene: A thumb pressed on a table is gentle. The same push through a pin point hurts, because the pin has a tiny area."
+    },
+    {
+     "term": "Pascal",
+     "meaning": "The scientific unit of pressure. One pascal is a very small push, about the weight of a sheet of paper lying flat on a table.",
+     "example": "A sheet of printing paper lying flat presses on a table with about 1 pascal.",
+     "art": "A labelled drawing that shows this scene: A sheet of printing paper lying flat presses on a table with about 1 pascal."
+    },
+    {
+     "term": "Kilopascal",
+     "meaning": "One thousand pascals. Air pressure is usually given in kilopascals.",
+     "example": "Air at sea level pushes with about 101 kilopascals.",
+     "art": "A labelled drawing that shows this scene: Air at sea level pushes with about 101 kilopascals."
+    },
+    {
+     "term": "Atmosphere",
+     "meaning": "The blanket of air around Earth. Also a unit of pressure, equal to the push of air at sea level, about 101 kilopascals.",
+     "example": "A tyre gauge at zero still has air at one atmosphere inside the tyre.",
+     "art": "A labelled drawing that shows this scene: A tyre gauge at zero still has air at one atmosphere inside the tyre."
+    },
+    {
+     "term": "Newton",
+     "meaning": "The scientific unit of force. A small apple of about 100 grams is pulled down with a force of about 1 newton.",
+     "example": "Air at sea level pushes with about 10 newtons on each square centimetre.",
+     "art": "A labelled drawing that shows this scene: Air at sea level pushes with about 10 newtons on each square centimetre."
+    },
+    {
+     "term": "Volume",
+     "meaning": "The room a thing takes up. We measure the volume of a gas in millilitres or litres.",
+     "example": "A balloon blown up takes more volume than the same balloon flat.",
+     "art": "A labelled drawing that shows this scene: A balloon blown up takes more volume than the same balloon flat."
+    },
+    {
+     "term": "Millilitre",
+     "meaning": "One thousandth of a litre. A teaspoon holds about 5 millilitres.",
+     "example": "A 10-millilitre syringe holds two teaspoons of air when the plunger is pulled right out.",
+     "art": "A labelled drawing that shows this scene: A 10-millilitre syringe holds two teaspoons of air when the plunger is pulled right out."
+    },
+    {
+     "term": "Syringe",
+     "meaning": "A plastic tube with a sliding plunger inside. The kind used here has no needle and comes from a chemist.",
+     "example": "A syringe with a sealed tip works as a small box of air whose room you can change.",
+     "art": "A labelled drawing that shows this scene: A syringe with a sealed tip works as a small box of air whose room you can change."
+    },
+    {
+     "term": "Plunger",
+     "meaning": "The sliding part inside a syringe or pump that you push or pull.",
+     "example": "Pushing a bicycle pump's handle moves its plunger down the barrel.",
+     "art": "A labelled drawing that shows this scene: Pushing a bicycle pump's handle moves its plunger down the barrel."
+    },
+    {
+     "term": "Expand",
+     "meaning": "To take up more room.",
+     "example": "A gas let into a bigger space expands to fill it.",
+     "art": "A labelled drawing that shows this scene: A gas let into a bigger space expands to fill it."
+    },
+    {
+     "term": "Temperature",
+     "meaning": "How hot something is. For a gas it tells how hard its particles are moving, on average.",
+     "example": "The air in a tyre has a higher temperature on a hot road, so its particles move faster.",
+     "art": "A labelled drawing that shows this scene: The air in a tyre has a higher temperature on a hot road, so its particles move faster."
+    },
+    {
+     "term": "Kelvin",
+     "meaning": "A temperature scale that starts at the lowest temperature there can be. One kelvin step is the same size as one degree Celsius, and 0 degrees Celsius is about 273 kelvin.",
+     "example": "A warm room at 27 degrees Celsius is 300 kelvin.",
+     "art": "A labelled drawing that shows this scene: A warm room at 27 degrees Celsius is 300 kelvin."
+    },
+    {
+     "term": "Boyle's rule",
+     "meaning": "For a fixed amount of gas kept at one temperature, pressure times volume stays the same.",
+     "example": "Half the room in a sealed syringe gives twice the pressure.",
+     "art": "A labelled drawing that shows this scene: Half the room in a sealed syringe gives twice the pressure."
+    },
+    {
+     "term": "Charles's rule",
+     "meaning": "For a fixed amount of gas at a fixed pressure, the volume divided by the kelvin temperature stays the same, so a warmer gas takes up more room.",
+     "example": "A drop of water in a straw on a small sealed bottle slides outward as the air inside warms.",
+     "art": "A labelled drawing that shows this scene: A drop of water in a straw on a small sealed bottle slides outward as the air inside warms."
+    },
+    {
+     "term": "Dalton's rule",
+     "meaning": "In a mixture of gases, the total pressure is the sum of the pressure each gas would make alone.",
+     "example": "Air's push of 101 kilopascals is a sum of shares from nitrogen, oxygen and small amounts of other gases.",
+     "art": "A labelled drawing that shows this scene: Air's push of 101 kilopascals is a sum of shares from nitrogen, oxygen and small amounts of other gases."
+    },
+    {
+     "term": "Mixture",
+     "meaning": "Two or more kinds of matter that are together but not joined into one new kind.",
+     "example": "Air is a mixture of nitrogen, oxygen, argon, carbon dioxide and water vapour.",
+     "art": "A labelled drawing that shows this scene: Air is a mixture of nitrogen, oxygen, argon, carbon dioxide and water vapour."
+    },
+    {
+     "term": "Partial pressure",
+     "meaning": "The share of the total pressure that one gas in a mixture makes by itself.",
+     "example": "Oxygen in sea-level air has a partial pressure of about 21 kilopascals.",
+     "art": "A labelled drawing that shows this scene: Oxygen in sea-level air has a partial pressure of about 21 kilopascals."
+    },
+    {
+     "term": "Ideal gas",
+     "meaning": "An imagined gas whose particles are points that never pull on each other. Real gases follow its rules very closely, except when crowded or very cold.",
+     "example": "Air in a room behaves like an ideal gas to better than 1 part in 1,000.",
+     "art": "A labelled drawing that shows this scene: Air in a room behaves like an ideal gas to better than 1 part in 1,000."
+    },
+    {
+     "term": "Vapour",
+     "meaning": "A substance in its gas form when it is usually a liquid or a solid at room conditions.",
+     "example": "Steam rising from a pot is water vapour that has started to cool.",
+     "art": "A labelled drawing that shows this scene: Steam rising from a pot is water vapour that has started to cool."
+    },
+    {
+     "term": "Vacuum",
+     "meaning": "A space with almost no particles in it.",
+     "example": "Space between the stars is close to a vacuum.",
+     "art": "A labelled drawing that shows this scene: Space between the stars is close to a vacuum."
+    },
+    {
+     "term": "Suction",
+     "meaning": "The push of outside air that happens when the pressure on one side falls. Nothing inside is pulling.",
+     "example": "When you sip through a straw, the air pressing on the drink pushes it up the straw.",
+     "art": "A labelled drawing that shows this scene: When you sip through a straw, the air pressing on the drink pushes it up the straw."
+    },
+    {
+     "term": "Barometer",
+     "meaning": "An instrument that measures air pressure.",
+     "example": "A phone's weather page often shows the reading of a tiny barometer inside the phone.",
+     "art": "A labelled drawing that shows this scene: A phone's weather page often shows the reading of a tiny barometer inside the phone."
+    },
+    {
+     "term": "Acclimatise",
+     "meaning": "To let the body slowly adjust to a new height or place. It takes days.",
+     "example": "Climbers rest for days at camps before going higher on a mountain.",
+     "art": "A labelled drawing that shows this scene: Climbers rest for days at camps before going higher on a mountain."
+    },
+    {
+     "term": "Dissolve",
+     "meaning": "To spread out evenly through a liquid so that you can no longer see the separate pieces.",
+     "example": "Carbon dioxide dissolved in a fizzy drink makes bubbles when the bottle is opened.",
+     "art": "A labelled drawing that shows this scene: Carbon dioxide dissolved in a fizzy drink makes bubbles when the bottle is opened."
+    },
+    {
+     "term": "Sound wave",
+     "meaning": "A pattern of tiny rises and falls in air pressure that travels through the air.",
+     "example": "A hand drum makes a sound wave when its skin pushes the nearest air.",
+     "art": "A labelled drawing that shows this scene: A hand drum makes a sound wave when its skin pushes the nearest air."
+    },
+    {
+     "term": "Friction",
+     "meaning": "The rubbing push between two things that touch and slide on each other.",
+     "example": "A plunger that is a little hard to slide in a syringe is meeting friction.",
+     "art": "A labelled drawing that shows this scene: A plunger that is a little hard to slide in a syringe is meeting friction."
+    },
+    {
+     "term": "Quantum",
+     "meaning": "The word for the very small pieces and rules of the tiny world of atoms, where things behave differently from everyday objects.",
+     "example": "A single atom held in a trap is studied with quantum rules.",
+     "art": "A labelled drawing that shows this scene: A single atom held in a trap is studied with quantum rules."
+    },
+    {
+     "term": "Absolute zero",
+     "meaning": "The lowest temperature there can be, about minus 273 degrees Celsius, where particles have as little motion as they can ever have.",
+     "example": "On the kelvin scale ice melts at 273 kelvin, far above absolute zero.",
+     "art": "A labelled drawing that shows this scene: On the kelvin scale ice melts at 273 kelvin, far above absolute zero."
+    },
+    {
+     "term": "Henry's rule",
+     "meaning": "The harder a gas pushes on a liquid, the more of that gas dissolves in the liquid.",
+     "example": "A fizzy drink is bottled with carbon dioxide pressed hard on it, so a lot of gas dissolves.",
+     "art": "A labelled drawing that shows this scene: A fizzy drink is bottled with carbon dioxide pressed hard on it, so a lot of gas dissolves."
+    },
+    {
+     "term": "Red blood cell",
+     "meaning": "A tiny cell in the blood that carries oxygen round the body.",
+     "example": "People who climb high make more red blood cells over some weeks.",
+     "art": "A labelled drawing that shows this scene: People who climb high make more red blood cells over some weeks."
+    },
+    {
+     "term": "Gene",
+     "meaning": "A piece of the instructions kept in the cells of a living being, which helps decide how her or his body is built and works.",
+     "example": "Many people of the Tibetan plateau carry a form of a gene that helps with thin air.",
+     "art": "A labelled drawing that shows this scene: Many people of the Tibetan plateau carry a form of a gene that helps with thin air."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.7",
+   "value": {
+    "t": "mcq",
+    "p": "A trekker from the plains stays some weeks in Leh, high in the mountains. What does her body do to cope with the thin air?",
+    "opts": [
+     "Her blood cells turn into oxygen",
+     "She breathes faster, and over some weeks makes more red blood cells",
+     "Her lungs make the air around her thicker",
+     "Nothing changes, because only highland peoples can cope"
+    ],
+    "a": 1,
+    "why": "Within hours she breathes faster, and over some weeks the body makes more red blood cells. Many highland peoples cope in other ways, so this is one way among several.",
+    "outcome": 6
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.12",
+   "value": {
+    "t": "mcq",
+    "p": "A trekker from the plains and a person whose family has lived on the Tibetan plateau for thousands of years both live high up. Which is true?",
+    "opts": [
+     "Many highlanders cope without making many extra red blood cells, while a trekker makes more over some weeks",
+     "Everyone copes in exactly the same way, by breathing faster",
+     "Only trekkers from the plains can adjust, and highland peoples cannot",
+     "Thin air is no problem for anyone after one night"
+    ],
+    "a": 0,
+    "why": "A body can adjust within days or weeks, and peoples who have lived high for thousands of years carry other ways of coping. Researchers are still working out how they differ.",
+    "outcome": 6
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.4",
+   "value": {
+    "t": "write",
+    "p": "A fizzy drink is opened and bubbles rise. A second bottle of the same drink, left in a hot room, goes flat faster. Explain both with push and heat.",
+    "lines": 3,
+    "a": "Opening the cap drops the push of gas above the drink, so the drink can hold less carbon dioxide and the extra leaves as bubbles. A hotter liquid holds less dissolved gas, so the warm drink loses its gas faster.",
+    "why": "The amount of gas a liquid holds grows with the gas's push on it and falls as the liquid gets hotter.",
+    "outcome": 5
+   }
+  },
+  {
+   "op": "set",
+   "path": "spotted.0.text",
+   "value": "At a cycle repair shop, watch a tyre being pumped. Feel the pump barrel after 20 strokes. Notice that it is warm, partly from rubbing and partly because squeezed air heats up."
+  }
+ ]
+}

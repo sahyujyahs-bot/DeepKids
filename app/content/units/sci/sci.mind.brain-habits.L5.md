@@ -16,36 +16,40 @@
 7. You will know that people's attention differs, that nobody should diagnose themselves or a friend, and that a trusted grown-up is the person to tell.
 
 ## Terms
-- **Habit**: Something you do again and again until it starts by itself when something sets it off. *e.g.* Slipping on your chappals when you reach the door is a habit.
-- **Cue**: The thing that sets a habit off. *e.g.* The school bell is a cue to pack your bag.
-- **Reward**: The small good feeling that follows a habit and makes it likelier to repeat. *e.g.* The thirst going away is the reward for drinking water.
-- **Brain scan**: A picture of which parts of the brain use more fuel or blood at a given moment. *e.g.* A person lying in a scanner while the screen shows bright patches in the brain.
-- **Fuel**: What a body burns to keep going, mostly sugar and oxygen carried by the blood. *e.g.* The brain uses about a fifth of the body's fuel even when you rest.
-- **Network**: A group of brain areas, joined by nerve fibres, that tend to be active together. *e.g.* The default network is a group of areas along the middle, front, back and sides of the brain.
-- **Default network**: A network of brain areas that is often busy when a person is not focused on a task. It helps with remembering, imagining and thinking about people and about oneself. *e.g.* The default network is active when you daydream about last year's festival.
-- **Focus network**: A network of brain areas that switches on when you pay attention to something outside, such as copying a word. *e.g.* Reading a hard sentence turns up the focus network.
-- **Salience network**: A network that notices something important, such as a loud noise or your own name, and switches attention. *e.g.* Your name called across a crowded room makes you turn.
-- **Mind-wandering**: When your thoughts drift away from what you are doing. *e.g.* A student listening to a lesson thinks about what to eat at break.
-- **Attention**: The brain's way of choosing which signals to follow. *e.g.* You pay attention to the teacher's voice and not to the fan.
-- **Automatic**: Done well without having to decide each step. *e.g.* Tying your shoelaces is automatic once you have practised.
+- **Fuel**: What the body burns to keep going, mostly sugar and oxygen that the blood brings. *e.g.* The brain uses about a fifth of the body's fuel even when you rest.
+- **Brain scan**: A picture, made by a machine from outside the head, of where blood flow in the brain has changed. *e.g.* A person lying in a scanner while the screen shows bright patches in the brain.
+- **fMRI**: A kind of brain scan that uses a strong magnet to show where blood flow rises or falls. *e.g.* An fMRI scanner is shaped like a short tunnel, it knocks loudly, and the scan does not hurt.
+- **Network**: A group of brain areas, joined by nerve fibres, that tend to be active at the same time. *e.g.* The default network is a group of areas along the middle, front, back and sides of the brain.
+- **Default network**: A network of brain areas that is more active when a person is left to her own thoughts than during a task that needs focus. *e.g.* The default network is active when you daydream about last year's festival.
+- **Focus network**: A network of brain areas that becomes active when you fix your attention on something outside you. *e.g.* Reading a hard sentence turns up the focus network.
+- **Salience network**: A network that picks out what matters, such as a sudden bang or your own name. *e.g.* Your name called across a crowded room makes you turn.
 - **Autobiographical memory**: Memory of events in your own life, such as your last birthday. *e.g.* Remembering where you sat at last year's festival uses autobiographical memory.
-- **Incubation**: The way a problem you have set aside can come to a solution while your mind is on something else. *e.g.* A weaver finds a new border design coming to her while she repeats a pattern.
+- **Mind-wandering**: When your thoughts drift away from what you are doing. *e.g.* A student listening to a lesson thinks about what to eat at break.
+- **Daydream**: A kind of mind-wandering, in which your thoughts drift to something pleasant or imagined. *e.g.* A student listening to a lesson thinks about the match tomorrow.
+- **Habit**: An action repeated so often that it now starts by itself when something sets it off. *e.g.* Slipping on your chappals when you reach the door is a habit.
+- **Cue**: Whatever sets a habit off, such as the school bell. *e.g.* The school bell is a cue to pack your bag.
+- **Reward**: The good feeling or result that follows a habit and makes the habit likelier to come again. *e.g.* The thirst going away is the reward for drinking water.
+- **Automatic**: Done well without deciding each step. *e.g.* Tying your shoelaces is automatic once you have practised.
+- **Attention**: The brain's way of choosing which signals to follow and which to leave. *e.g.* You pay attention to the teacher's voice and not to the fan.
+- **Incubation**: What happens when a problem you have set aside gets closer to an answer while you do something else. *e.g.* A weaver finds a new border design coming to her while she repeats a pattern.
+- **Self-reference**: Thinking about yourself, such as the thought 'I am good at drawing'. *e.g.* Areas along the middle of the brain were more active when people judged words about themselves.
 - **Narrative**: A story, with a beginning, a middle and an end, told about events. *e.g.* A diary entry is a narrative about a day.
-- **Self**: The sense of being someone who has a past and a future. Philosophers and traditions disagree on what it is. *e.g.* 'I used to be shy' is a story about the self.
-- **Self-monitoring**: Noticing or writing down your own actions as they happen. *e.g.* A child notes in a diary that pencil-tapping happens most while waiting for a lesson to begin.
-- **Rumination**: Thoughts that go round and round on the same worry. *e.g.* Thinking 'I should have said something else' for the third time that evening is rumination.
+- **Self**: The sense of being someone who has a past and a future, which philosophers and traditions describe in different ways. *e.g.* 'I used to be shy' is a story about the self.
+- **Thought habit**: A way of thinking that starts by itself when a cue sets it off. *e.g.* A child who thinks 'everyone will laugh' each time she walks into a new class has a thought habit.
+- **Rumination**: Going over the same worry again and again. *e.g.* Thinking 'I should have said something else' for the third time that evening is rumination.
+- **Self-monitoring**: Noticing your own actions as they happen, or writing them down. *e.g.* A child notes in a diary that pencil-tapping happens most while waiting for a lesson to begin.
 - **Affect labelling**: Putting a feeling into words, such as 'I feel nervous'. *e.g.* Saying 'I notice I feel nervous' before a school play can make the feeling a little smaller.
-- **Amygdala**: A part of the brain tied to alarm. *e.g.* The amygdala is active when a person sees a frightening face.
-- **Mindfulness**: Paying attention to the present moment, on purpose and without judging it. *e.g.* A minute of watching your breath before a test is one way to try it.
-- **Meditation**: A regular, quiet exercise of attention, such as watching the breath. *e.g.* Many families use a few quiet minutes of breath-counting in the morning.
-- **Trial**: A careful test of an idea on many people, often with a comparison group. *e.g.* The MYRIAD trial tested mindfulness lessons on about 8,000 teenagers in schools.
-- **Replay**: The way nerve cells fire again in the same order as during an earlier experience. *e.g.* In rats, nerve cells fire again in the order of a maze path during sleep.
-- **Reverse inference**: The mistake of reasoning from 'this brain area is active' to 'this particular thought is happening'. *e.g.* A headline says 'the brain's love centre found', but the same area is active in many things.
-- **Diagnosis**: A decision by a doctor or psychologist about what is causing a difficulty, made after talking with the person and their family. *e.g.* Only a doctor or psychologist can diagnose a lasting attention difficulty.
-- **Evidence**: What we observe or measure that helps us decide whether an idea is true. *e.g.* A count of 'on' and 'off' answers is evidence about where the mind was.
-- **Prediction**: A statement of what should be seen if an idea is true. *e.g.* If practised tasks leave more room to wander, there should be more 'off' answers in the practised task.
-- **Resting-state scan**: A brain scan taken while a person lies still, with no task. *e.g.* A sleeping baby can be scanned without being asked to do anything.
+- **Amygdala**: A small part deep in the brain that becomes active when something alarming appears. *e.g.* The amygdala is active when a person sees a frightening face.
 - **Contemplative practice**: A regular, quiet exercise of attention, such as watching the breath. *e.g.* A Carnatic music student repeats a short phrase again and again and notices when the mind drifts.
+- **Meditation**: Sitting quietly and training the attention, for example by watching the breath. *e.g.* Many families use a few quiet minutes of breath-counting in the morning.
+- **Mindfulness**: Paying attention to the present moment, on purpose and without judging it. *e.g.* A minute of watching your breath before a test is one way to try it.
+- **Trial**: A fair test that compares a group who get something with a group who do not. *e.g.* The MYRIAD trial tested mindfulness lessons on about 8,000 teenagers in schools.
+- **Mature**: When a brain network matures, the links between its areas grow stronger so that the areas work together more smoothly. *e.g.* A nine-year-old's default network is still maturing, and the links keep strengthening into the twenties.
+- **Diagnosis**: A careful decision by a doctor or psychologist about what is going on, made after meeting the person and the family. *e.g.* Only a doctor or psychologist can diagnose a lasting attention difficulty.
+- **Replay**: Nerve cells firing again in the same order as they did during an earlier experience. *e.g.* In rats, nerve cells fire again in the order of a maze path during sleep.
+- **Reverse inference**: Reasoning backwards from 'this brain area is active' to 'this particular thought is happening', which often goes wrong. *e.g.* A headline says 'the brain's love centre found', but the same area is active in many things.
+- **Resting-state scan**: A brain scan taken while a person lies still, with no task to do. *e.g.* A sleeping baby can be scanned without being asked to do anything.
+- **Evidence**: What we observe or measure that helps us decide whether an idea is true. *e.g.* A count of 'on' and 'off' answers is evidence about where the mind was.
 
 ## Explanations
 ### A resting brain is busy: it uses almost as much fuel as a brain at work · *defined*
@@ -347,7 +351,7 @@ Saraswathi smiled and reached for the rope. 'That,' she said, 'is a question for
 
 ## Games
 ### g1 · Cue, Action, Reward: a card game of eight habit loops (20 min)
-- **rules:** Each loop has three cards with the same loop name: a CUE, an ACTION and a REWARD.; Deal 4 cards to each player. Keep your cards hidden. Put the rest face down as the draw pile.; On your turn, draw one card from the draw pile. Then, if you hold all three cards of one loop, lay them down. Say the loop aloud as a sentence, such as 'When the alarm rings, I stretch, and I feel bright.'; If you laid down a loop, draw 2 cards so that you hold 4 again. If you did not, put one card face up in a discard pile. You always end your turn holding 4 cards.; You may take the top card of the discard pile instead of drawing. You may not take back a card you just discarded. If every player takes from the discard pile in a row, the next player must draw.; The first player to lay down 2 loops wins. If the draw pile runs out before anyone has 2 loops, the game ends and the player with the most loops wins. A tie is shared.; Playing alone, turn all 24 cards face up and sort them into 8 loops. Say each loop as a sentence.; At the end, talk about it. Which of these loops is a habit you could notice in a made-up person? Nobody is blamed for a habit. Habits are how brains save effort.
+- **rules:** Each loop has three cards with the same loop name: a CUE, an ACTION and a REWARD.; Deal 4 cards to each player. Keep your cards hidden. Put the rest face down as the draw pile.; On your turn, draw one card from the draw pile. Then, if you hold all three cards of one loop, lay them down. Say the loop aloud as a sentence, such as 'When the alarm rings, I stretch, and I feel bright.'; If you laid down a loop, draw 2 cards so that you hold 4 again. If you did not, put one card face up in a discard pile. You always end your turn holding 4 cards.; You may take the top card of the discard pile instead of drawing. You may not take back a card you just discarded. If every other player took from the discard pile in a row, you must draw.; When the draw pile is empty, keep the top discard card in place, shuffle the other discards and turn them over as a new draw pile.; With 2 or 3 players, the first player to lay down 2 loops wins. With 4 players, the first player to lay down 1 loop wins.; Playing alone, turn all 24 cards face up and sort them into 8 loops. Say each loop as a sentence.; At the end, talk about it. Which of these loops is a habit you could notice in a made-up person? Nobody is blamed for a habit. Habits are how brains save effort.
 - **Printable cards: 24 habit loop cards (8 loops of 3 cards):** Morning loop. CUE: the alarm rings.; Morning loop. ACTION: you stretch.; Morning loop. REWARD: a bright, awake feeling.; Chappals loop. CUE: you reach the door.; Chappals loop. ACTION: you slip on your chappals.; Chappals loop. REWARD: you are ready to go out.; Washing hands loop. CUE: you come home.; Washing hands loop. ACTION: you wash your hands.; Washing hands loop. REWARD: clean hands and a fresh feeling.; Bedtime story loop. CUE: the light is dimmed.; Bedtime story loop. ACTION: you pick up a book.; Bedtime story loop. REWARD: a calm, cosy feeling.; Humming loop. CUE: a quiet moment on the bus.; Humming loop. ACTION: you hum a tune.; Humming loop. REWARD: a pleasant feeling.; Homework loop. CUE: you sit at the table.; Homework loop. ACTION: you open the notebook.; Homework loop. REWARD: the pleasure of finishing.; Kolam loop. CUE: the courtyard is swept.; Kolam loop. ACTION: you draw a kolam.; Kolam loop. REWARD: pride in a pattern.; Drinking water loop. CUE: you feel thirsty after play.; Drinking water loop. ACTION: you drink water.; Drinking water loop. REWARD: the thirst goes away.
 - **g1s1 (5 min)**  
   *Parent does:* Cut out the 24 cards and shuffle them. Deal 4 cards to each player. Put the rest face down as the draw pile.  
@@ -359,7 +363,7 @@ Saraswathi smiled and reached for the rope. 'That,' she said, 'is a question for
   *Parent says:* Which card do you most need? Which one will you throw away?  
   *Child mode:* Draw a card. Lay down any loop you hold. Discard one card.
   - Ask: Why does each loop have a reward? (good: The small good feeling makes the habit likely to come again.; The reward is what keeps the loop going.)
-  - Note: With 4 players the draw pile is short. The game may end by the pile running out.
+  - Note: With 4 players the game is shorter, because one loop wins. If the draw pile runs out, shuffle the discards as the rules say.
 - **g1s3 (3 min)**  
   *Parent does:* Count the loops. Choose one loop and say how it saves the brain effort.  
   *Parent says:* Which loop on the table happens without you thinking about it? Where does your mind go while you do it?  
@@ -535,110 +539,111 @@ Saraswathi smiled and reached for the rope. 'That,' she said, 'is a question for
   - Think: What does a tool for noticing need to be kind?
 
 ## Worksheets
-### The busy resting brain and habits (core) (core, 15 questions)
-1. (mcq) A fridge runs all night while nobody opens it. How is the resting brain like it?  
-   Options: Both stop at night / Both keep using fuel while doing no big job / Both use no fuel / Both work only for a task  
-   **Answer:** Both keep using fuel while doing no big job. *Why:* A fridge and a resting brain both keep running. The brain uses almost as much fuel at rest as at work.
-2. (fill) In the 1990s, scans showed that some brain areas used ____ fuel at rest than during a task.  
-   **Answer:** ['more']. *Why:* This surprised scientists, and led to the idea of a default mode of brain function.
-3. (truefalse) The default network is active only when a person is asleep.  
-   **Answer:** False. *Why:* False. It is often busy when a person is awake and not focused on a task, such as while daydreaming.
-4. (sort) Sort each by whether it takes the mind away from the present or keeps it on the task.  
-   **Answer:** remembering last year's festival → Takes the mind away from the present; picturing what you will say tomorrow → Takes the mind away from the present; wondering what a friend is thinking → Takes the mind away from the present; copying a word carefully → Keeps the mind on the task; working out a sum on paper → Keeps the mind on the task. *Why:* The default network works with memory, imagining and thinking about people. A focus network works on a task in front of you.
-5. (match) Match each view to its idea about the self.  
-   **Answer:** Daniel Dennett → the self is a centre of narrative gravity, a story the brain tells; Galen Strawson → some people do not live their life as a story; the Buddha → there is no fixed self, only a flow of body, feelings and habits; Advaita Vedanta → the self is real and is awareness itself. *Why:* These four views disagree. Science cannot settle the question yet.
-6. (order) Put the parts of a habit loop in order.  
-   **Answer:** ['Something happens that sets it off', 'You do the action', 'You feel a small good feeling', 'You are likelier to do it again']. *Why:* A cue sets off an action. A reward follows. The reward makes the loop likelier to repeat.
-7. (write) Why might you hardly remember a journey that you make every day?  
-   **Answer:** A practised journey becomes automatic, so it takes little attention and leaves room for the mind to wander. Nothing was wrong with you.. *Why:* A habit saves effort, and the saved effort leaves room to wander.
-8. (draw) Draw two children on a see-saw, one labelled focus network and one labelled default network. Show one up and one down.  
-   **Answer:** Two children on a see-saw, with one high and one low, and labels. A note that they are not always opposed.. *Why:* Often when the focus network goes up, the default network goes down. In creative thinking, they can work together.
-9. (perspective) Should a school try to stop mind-wandering in class?  
-   **Answer:** Answers vary. A strong answer says that wandering can cost learning and can also help ideas, and that the skill is choosing when.. *Why:* Both views have evidence. No view is marked right here.
-10. (mcq) After a test, a classmate says, 'My mind wandered. I am useless.' What could you say?  
-   Options: Wandering is normal, and 'useless' is only a story / Just stop thinking / You are right, you are useless / Do not tell anyone  
-   **Answer:** Wandering is normal, and 'useless' is only a story. *Why:* Nearly everyone's mind wanders. A story such as 'I am useless' is not the same as what happened, and noticing the difference is a skill.
-11. (truefalse) Walking can help people think of new ideas.  
-   **Answer:** True. *Why:* True. In a study, people who walked gave more new ideas than people who sat.
-12. (fill) A habit has a cue, an action and a ____.  
-   **Answer:** ['reward']. *Why:* The reward is the small good feeling that follows.
-13. (count) An imagined organ is 4 percent of body weight and uses 12 percent of the fuel. How many times more fuel per part than average?  
-   **Answer:** 3. *Why:* 12 ÷ 4 = 3. Each part of this organ uses three times as much fuel as the average part.
-14. (odd) Odd one out as a way to notice a habit: a diary, a one-breath pause, a kind helper, or scolding yourself.  
-   **Answer:** Scolding yourself, because the others are gentle ways of noticing and scolding is not.. *Why:* Noticing a habit works best with kindness, since scolding only makes the mind go further.
-15. (mcq) A child riding a familiar cycle path thinks about lunch, but on a new path thinks only about the cycle. Why?  
-   Options: New paths are always longer / The familiar path is harder / Practice makes steps automatic, and a new task needs attention / She likes the familiar path less  
-   **Answer:** Practice makes steps automatic, and a new task needs attention. *Why:* A practised task leaves room for the mind to wander. A new one asks for attention.
+### The busy resting brain, scans and habits (core) (core, 15 questions)
+1. (mcq) Which is the best sentence about a resting brain?  
+   Options: It switches off / It uses almost no fuel / It stays busy and uses a large share of the body's fuel / It works only when you think hard  
+   **Answer:** It stays busy and uses a large share of the body's fuel. *Why:* A resting brain uses about 20 parts per 100 of the body's fuel. A hard task raises this by less than 5 parts per 100.
+2. (fill) Doing a hard sum raises the brain's fuel use by less than 5 parts in ____.  
+   **Answer:** ['100', 'a hundred']. *Why:* Nearly all the brain's work goes on whether or not anyone has given you a job.
+3. (truefalse) A brain scan shows what a person is thinking.  
+   **Answer:** False. *Why:* False. A scan shows where blood flow has changed. It shows where something is happening, not what the person thinks.
+4. (sort) Sort each job into focus network or default network.  
+   **Answer:** copying a word from the board → Focus network; remembering last Pongal → Default network; picturing tomorrow's match → Default network; solving a hard sum → Focus network; wondering what a friend is thinking → Default network. *Why:* Often when the focus network becomes more active, the default network becomes less active. The see-saw is only part of the story.
+5. (match) Match each part of a habit to its example.  
+   **Answer:** cue → the school bell rings; action → you pack the bag; reward → you go out to play; automatic → your hands pack the bag unasked. *Why:* Each time the three happen together, the link between them grows stronger.
+6. (order) Put the steps of finding the reading areas in order.  
+   **Answer:** ['The person lies still in the scanner and reads', 'The person lies still in the scanner and rests', 'A computer draws a picture of each', 'The two pictures are compared']. *Why:* The areas that change between the two pictures are the ones used in reading.
+7. (mcq) Why does a practised task leave more room for the mind to wander?  
+   Options: It needs less attention, so the mind has room / The mind is switched off / The task becomes harder / Practice makes the mind quiet  
+   **Answer:** It needs less attention, so the mind has room. *Why:* A habit saves attention. The walk to school that you have made a hundred times leaves your mind free to visit yesterday or tomorrow.
+8. (write) Name two things that wandering is good for, and one time when it costs something.  
+   **Answer:** Good for planning ahead, such as practising what to say to a friend, and for letting new ideas come. It costs when the mind wanders during a lesson or on a busy road.. *Why:* The useful skill is to notice where your mind is.
+9. (draw) Draw a habit loop with three boxes joined by arrows: cue, action and reward. Use a habit you make up.  
+   **Answer:** Three boxes with arrows going round: cue, such as the alarm rings, action, such as you stretch, and reward, such as a bright feeling.. *Why:* A habit has a cue, an action and a reward, and the link between them grows each time.
+10. (perspective) Is a wandering mind a problem?  
+   **Answer:** Answers vary. A strong answer says that wandering helps with planning and ideas, and costs during a lesson or while crossing a road.. *Why:* Both studies are real, and a link between two things does not show that one causes the other.
+11. (mcq) Which is one of the four jobs that the default network seems to help with?  
+   Options: Hearing a sudden bang / Copying words / Counting / Thinking about other people  
+   **Answer:** Thinking about other people. *Why:* The four jobs are remembering your own past, picturing the future, working out what another person may be thinking, and thinking about yourself.
+12. (truefalse) If a friend finds it hard to pay attention, you should decide for yourself what is wrong with her.  
+   **Answer:** False. *Why:* False. Only a doctor or psychologist can decide, after meeting the person and the family. A trusted grown-up is the one to tell.
+13. (count) A phone app found the mind away at about 47 of every 100 beeps. About how many of 200 beeps?  
+   **Answer:** 94. *Why:* 47 + 47 = 94. So nearly half the time, the mind is away from what the person is doing.
+14. (odd) Odd one out: a diary of cue and action, one breath, a kind helper, scolding yourself each time.  
+   **Answer:** Scolding yourself each time, because the three kind tools are for noticing a habit and not for scolding.. *Why:* None of the tools is for scolding yourself.
+15. (mcq) What happens in the default network when a reading task begins?  
+   Options: It becomes more active / It becomes less active, and the reading areas become more active / It stops for ever / It does not change  
+   **Answer:** It becomes less active, and the reading areas become more active. *Why:* Whenever a task began, the default areas went quieter. This is how the pattern was found.
 ### Networks, wandering and the story of 'me' (stretch) (stretch, 15 questions)
-1. (mcq) Some brain areas used more fuel at rest than during tasks. What did scientists conclude?  
-   Options: Tasks stop the brain / The brain turns off at rest / The brain has activity of its own at rest / Scans are always wrong  
-   **Answer:** The brain has activity of its own at rest. *Why:* The surprise led them to name a default mode. It showed that the resting brain is busy.
-2. (mcq) When the focus network goes up, the default network usually goes down. When do they work together?  
-   Options: In deep sleep / In creative thinking / In a loud noise / They never work together  
-   **Answer:** In creative thinking. *Why:* Researchers have found both networks working together in creative thinking. They are not always opposed.
-3. (truefalse) A new task usually brings more mind-wandering than a practised one.  
-   **Answer:** False. *Why:* False. A practised task leaves room for the mind to wander. A new one needs attention.
-4. (fill) Letting a problem rest while the mind wanders can help a solution come. This is called ____.  
-   **Answer:** ['incubation']. *Why:* Incubation is how a problem set aside can come to a solution while the mind is on something else.
-5. (sort) Sort each way of noticing a habit.  
-   **Answer:** a diary of cue, action and reward → Gentle and helpful; scolding yourself each time → Not helpful; a pause of one breath → Gentle and helpful; asking a friend to say it kindly → Gentle and helpful; hiding the habit from everyone → Not helpful. *Why:* Noticing comes before changing, and works best with kindness.
-6. (match) Match each word to its meaning.  
-   **Answer:** attention → the brain's way of choosing which signals to follow; diagnosis → a decision by a doctor or psychologist after talking with the person; rumination → thoughts that go round and round on the same worry; mindfulness → paying attention to the present on purpose, without judging it. *Why:* Each word names a different idea. Only a doctor or psychologist decides a diagnosis.
-7. (order) Put the steps of a study in order.  
-   **Answer:** ['Some people practise a task and some do not', 'Everyone does the task', 'Researchers check thoughts at random moments', 'They compare wandering in the two groups']. *Why:* Groups are made first, then they do the task, then thoughts are checked, then results are compared.
-8. (write) Give one way mind-wandering helps and one way it can cost.  
-   **Answer:** Helps: it plans, rehearses what to say and helps ideas come. Costs: you may miss what a teacher says.. *Why:* Wandering is useful and can cost. The skill is choosing when.
-9. (write) A child says, 'I always forget things.' How is that a story, and how could you check it?  
-   **Answer:** 'Always' is a story. You could count the days the child remembered and the days they forgot, and look at the real numbers.. *Why:* A story such as 'always' is not the same as what happened. Checking with real counts is a way to tell them apart.
-10. (draw) Draw a habit loop for a made-up child putting on chappals. Show the cue, action and reward.  
-   **Answer:** Three boxes with arrows for the cue, the action and the reward, with a loop arrow back to the first.. *Why:* A habit loop has three parts, and the reward makes it likelier to repeat.
-11. (perspective) Is the 'me' a story?  
-   **Answer:** Answers vary. A strong answer picks one and gives a reason, and notes that science cannot settle it yet.. *Why:* The views disagree and no view is marked right here.
-12. (mcq) Which needs a doctor or psychologist?  
-   Options: Deciding whether a lasting attention difficulty has a name / Noticing the mind wandered / Deciding to take a break / Counting breaths  
-   **Answer:** Deciding whether a lasting attention difficulty has a name. *Why:* Only a doctor or psychologist can decide, after talking with the person and their family. Nobody should diagnose themselves or a friend.
-13. (count) A study sends 200 beeps and finds 94 of them with the mind off task. What percent is that?  
-   **Answer:** 47. *Why:* 94 ÷ 200 = 0.47, which is 47 percent.
-14. (truefalse) A brain scan can tell a doctor exactly what thought a person is having.  
-   **Answer:** False. *Why:* False. A scan shows blood flow in areas, not a thought. Reasoning from an active area to a particular thought is reverse inference.
-15. (odd) Odd one out: reading a hard sentence, learning a new knot, copying words a new way, or tying shoelaces you have tied for years.  
-   **Answer:** Tying shoelaces you have tied for years, because it is practised and the others are new tasks.. *Why:* New tasks need attention. A practised task leaves the mind free.
+1. (mcq) A team checked nine studies and found the same areas more active at rest each time. Why did this matter?  
+   Options: It showed the areas are huge / It showed the pattern was not a fluke of one study / It proved thoughts are blood / It showed rest scans are bad  
+   **Answer:** It showed the pattern was not a fluke of one study. *Why:* One surprising result may be a fluke. The same areas in nine studies pointed to a standing activity of the brain.
+2. (mcq) When people think of new ideas, the default and focus networks work together. What does this show?  
+   Options: The see-saw picture is the whole story / Networks never work together / The default network is useless / The see-saw picture is only part of the story  
+   **Answer:** The see-saw picture is only part of the story. *Why:* Often the two networks take turns, and sometimes they work together. The picture is not simple.
+3. (truefalse) The phone-app study proves that a wandering mind makes people unhappy.  
+   **Answer:** False. *Why:* False. The unhappiness seemed to follow the wandering more than the other way round, and a link does not show cause.
+4. (fill) Scans showed more default network activity during the ____ blocks of the task.  
+   **Answer:** ['practised', 'practiced']. *Why:* A practised task needs less attention, so the mind fills the gap.
+5. (match) Match each thinker to a view of the self.  
+   **Answer:** Daniel Dennett → the self is a helpful story that a brain builds; Galen Strawson → many people live well with no story running through life; the Buddha → no fixed self can be found; Advaita Vedanta → the self is awareness itself. *Why:* Science cannot yet settle this, and thoughtful people disagree.
+6. (order) Put the steps of the practised-task study in order.  
+   **Answer:** ['People learn a task with a fixed order', 'Some blocks are practised for days and others are new', 'People report their thoughts during each block', 'More wandering is reported in the practised blocks']. *Why:* The practised blocks needed less attention, so the mind had room to wander.
+7. (write) A headline says 'scientists find the brain's love centre'. Explain the mistake in it.  
+   **Answer:** It reasons backwards from 'this area is active' to 'this thought is happening'. Nearly every brain area takes part in many tasks, so a scan cannot tell what a person thinks. This is called reverse inference.. *Why:* Today's map of the brain is a first draft.
+8. (write) Two cousins remember the same wedding differently. Use what you learned to explain how this can happen.  
+   **Answer:** The brain does not keep one finished picture. Each time you are asked, it builds an answer from memories, so the answer can come out a little differently, and each cousin can be sure.. *Why:* The story of the past can drift, and a diary written on the day can differ from memory.
+9. (draw) Draw a diary page for one harmless habit, with columns for cue, action and feeling after. Fill it with a made-up example.  
+   **Answer:** A page with three columns. For example: cue, putting on chappals at the door. Action, left foot first. Feeling, ready to go.. *Why:* Noticing comes before changing, and nobody is to blame for a habit.
+10. (perspective) Is the 'me' only a story?  
+   **Answer:** Answers vary. A strong answer gives a reason and does not claim that science has settled the question.. *Why:* Science cannot yet settle this, and thoughtful people disagree.
+11. (mcq) After a break with an easy task, people did best at thinking of unusual uses for a brick. What does this suggest?  
+   Options: Letting the mind wander on an easy task can help ideas come / Hard tasks always help ideas / Rest helps nothing / Bricks are useful  
+   **Answer:** Letting the mind wander on an easy task can help ideas come. *Why:* The group who did the easy task improved most. A hard task did not give hidden ideas the same time to come up.
+12. (mcq) Why can you hardly remember a journey that you make every day?  
+   Options: The journey is short / The mind was switched off / The habit ran with little attention, so little was kept / The roads change  
+   **Answer:** The habit ran with little attention, so little was kept. *Why:* A habit saves attention, and the mind goes elsewhere. What you did not attend to is not remembered well.
+13. (count) The mind was away at 47 of every 100 beeps. At how many of every 100 was it on the task?  
+   **Answer:** 53. *Why:* 100 − 47 = 53. So a little over half the time, the mind is on what the person is doing.
+14. (truefalse) A resting scan can tell what a person is thinking.  
+   **Answer:** False. *Why:* False. A resting scan tells far more about groups of people than about one person. No scan can read a person's thoughts.
+15. (odd) Odd one out: remembering last Pongal, picturing tomorrow's match, working out what a friend thinks, copying a word from the board.  
+   **Answer:** Copying a word from the board, because it uses the focus network. The other three are jobs of the default network.. *Why:* The default network seems to take you away from what is in front of you.
 ### Evidence, doubt and kindness (challenge) (challenge, 15 questions)
-1. (mcq) A study finds that wandering to unpleasant thoughts goes with feeling less happy. Why can we not say it causes unhappiness?  
-   Options: The study was too long / Wandering always makes people happy / Happiness has no cause / Unhappy people may wander to bad thoughts, so the cause may run the other way  
-   **Answer:** Unhappy people may wander to bad thoughts, so the cause may run the other way. *Why:* A link does not show the direction of cause. Unhappy feelings could lead to unpleasant wandering.
-2. (mcq) A rat replays a maze path in sleep. What can we not conclude?  
-   Options: That she dreams in pictures as a person does / That her nerve cells fire in order / That her brain is active in sleep / That researchers measured it  
-   **Answer:** That she dreams in pictures as a person does. *Why:* The finding is about nerve cells firing in order. What it is like for her, if anything, is not known.
-3. (truefalse) A resting brain scan alone can tell a doctor what is wrong with one child.  
-   **Answer:** False. *Why:* False. A scan tells us far more about groups than about one person. A doctor uses it with much else.
-4. (fill) Daniel Dennett called the self a centre of narrative ____.  
-   **Answer:** ['gravity']. *Why:* A centre of gravity is a useful way of speaking about a whole, even though you cannot point to it as a thing.
-5. (write) Why is checking at random moments fairer than asking people afterwards where their mind was?  
-   **Answer:** Memory of past thoughts is poor. Random checks catch the mind at the time, so the answers are not shaped by what people remember or expect.. *Why:* Random checks catch the moment itself.
-6. (write) Write one kind sentence to say to yourself when you notice your mind has wandered. Say why scolding does not help.  
-   **Answer:** 'There you go again, and I am coming back.' Scolding only makes the mind go further and makes the noticing unpleasant.. *Why:* Kind noticing keeps the skill of coming back.
-7. (draw) Draw a small map of who a child can tell if a worry weighs heavy or will not leave.  
-   **Answer:** A child in the middle with arrows to a trusted grown-up, a teacher, a school counsellor and a doctor.. *Why:* A worry that weighs heavy is shared with a trusted grown-up, who can arrange help.
-8. (perspective) Should schools teach mindfulness?  
-   **Answer:** Answers vary. A strong answer notes that results are mixed, that a minute of quiet can be pleasant without being a cure, and asks who it helps.. *Why:* Scientists still argue about who it helps and how best to teach it.
-9. (order) Put these in the order of the discovery of the default mode.  
-   **Answer:** ['Scans compared tasks with rest', 'Some areas were more active at rest', 'The pattern was found across many tasks', 'The pattern was named the default mode']. *Why:* Researchers first compared scans, were surprised, repeated it and then named it.
-10. (mcq) Two scanners draw slightly different borders for the same network. What is the best reading?  
-   Options: The brain keeps moving / One scanner is broken / Scanning methods differ, so the map is a first draft / Networks do not exist  
-   **Answer:** Scanning methods differ, so the map is a first draft. *Why:* Scans show blood flow, an indirect sign of what nerve cells do. Different methods do not always agree.
-11. (mcq) A friend says, 'Just stop thinking about it' when a worry keeps looping. Which is better?  
-   Options: Name the worry, count three breaths and tell a trusted grown-up / Never say the worry aloud / Argue with every thought / Wait until it goes away alone  
-   **Answer:** Name the worry, count three breaths and tell a trusted grown-up. *Why:* Naming helps noticing, and a trusted grown-up can arrange help if the worry weighs heavy.
-12. (truefalse) People use only 10 percent of their brains.  
-   **Answer:** False. *Why:* False. Nearly every brain area is active over a day. It is a popular saying that scientists reject.
-13. (count) In a test, people had 8 ideas sitting and 12 ideas walking. By what percent did ideas rise?  
-   **Answer:** 50. *Why:* 12 − 8 = 4, and 4 ÷ 8 = 0.5, which is 50 percent.
-14. (write) A friend finds it hard to sit still and says she is broken. What would you say, and who could she tell?  
-   **Answer:** Say that people differ and nobody should decide this alone. She can tell a trusted grown-up, who can arrange a doctor or psychologist if needed.. *Why:* Needing help is common and is no failure. Only a doctor or psychologist can decide.
-15. (mcq) Brain fuel use at rest is 20 units and during a task is 21 units. What does this suggest?  
-   Options: The brain stops at rest / A task adds only a little to what the brain already uses / Tasks double the fuel / Fuel is not used  
-   **Answer:** A task adds only a little to what the brain already uses. *Why:* The brain is busy at rest, and a task adds only a small amount.
+1. (mcq) The same area is active in remembering and imagining. Why can a scan not tell which a person is doing?  
+   Options: Scans are broken / Memory and imagination are the same thing / One area takes part in many tasks / The scanner is too loud  
+   **Answer:** One area takes part in many tasks. *Why:* Reverse inference reasons from an active area to a thought. It fails because areas have many jobs.
+2. (mcq) A big trial in British schools followed about 8,000 pupils. What did it find about mindfulness lessons?  
+   Options: No added benefit over ordinary lessons, as taught / They cured worry / They harmed pupils / They were better in every way  
+   **Answer:** No added benefit over ordinary lessons, as taught. *Why:* This does not rule out benefits for some students or for other ways of teaching. A quiet minute of breathing can be pleasant, and nobody should call it a cure.
+3. (truefalse) Anyone who reads about attention differences can tell if a friend has one.  
+   **Answer:** False. *Why:* False. Only a doctor or psychologist can decide, after meeting the person and the family.
+4. (fill) Putting a feeling into words, such as 'I feel nervous', is called affect ____.  
+   **Answer:** ['labelling', 'labeling']. *Why:* Naming a feeling does not make the feeling wrong. It is a way of noticing it.
+5. (write) A friend's mind wanders a lot and it bothers her. Give two kind things to do and one not to do.  
+   **Answer:** Listen kindly, and suggest she tells a trusted grown-up who can arrange help. Do not decide for her what is wrong, and do not tease her.. *Why:* Many people need help with attention, and needing it is no failure.
+6. (write) Why would a scientist not call mindfulness a cure, even if some studies find a small benefit?  
+   **Answer:** Studies are mixed. Many adult studies find a modest easing of worry, but a large school trial found no added benefit. Scientists still argue about whom it helps.. *Why:* A quiet minute of breathing can be pleasant, and that is reason enough to try it.
+7. (draw) Draw a see-saw with focus network on one end and default network on the other. Add a note on its limit.  
+   **Answer:** A see-saw with two labelled ends, and a note that the two networks sometimes work together, for example when people think of new ideas.. *Why:* Pictures of the brain are simple maps of a difference.
+8. (perspective) Does mindfulness help?  
+   **Answer:** Answers vary. A strong answer asks who took part, for how long and how it was taught, and may name pupils themselves as missing.. *Why:* The results so far are mixed.
+9. (order) Put the steps of a thought habit in order.  
+   **Answer:** ['A cue such as a test paper appears', "The thought 'I will do badly' starts", 'A feeling follows', 'With practice the thought comes faster']. *Why:* A habit can be a thought. A looping thought says nothing bad about the person who has it, and a heavy worry is for a trusted grown-up.
+10. (mcq) A diary shows three late days and forty days on time. What does this show about the story 'I am always late'?  
+   Options: The story is exactly true / Diaries cannot show anything / The days were miscounted / A story about oneself can be checked against a diary  
+   **Answer:** A story about oneself can be checked against a diary. *Why:* The brain builds a story of 'me' out of memories, and it can drift. A diary kept on the day is a way to check.
+11. (mcq) A child cannot see the board well and seems to drift in class. What might help?  
+   Options: Telling her to try harder / Checking her eyes, because glasses may fix it / Scolding her / Nothing can be done  
+   **Answer:** Checking her eyes, because glasses may fix it. *Why:* Tiredness, hunger, worry and trouble seeing the board change how well any child pays attention. These should be looked at first.
+12. (count) Practised rounds had 4 and 4 'off' taps. New rounds had 2 and 3. How many more were practised?  
+   **Answer:** 3. *Why:* 4 + 4 = 8 and 2 + 3 = 5, and 8 − 5 = 3. With so few taps, a small gap could be luck.
+13. (truefalse) A friend remembers a festival differently from you, so one of you must be lying.  
+   **Answer:** False. *Why:* False. Two people can remember the same day differently, and each can be sure, because memory is built again each time.
+14. (write) A rat's brain cells fired in the order of one path, then the other. What does this show, and not show?  
+   **Answer:** It shows a measurement of nerve cells firing in order, as if rehearsing paths. It cannot tell what the rat experiences, or whether she has anything like a daydream.. *Why:* Measurements of cells are not reports of a thought or a picture.
+15. (fill) Thinking about yourself, such as 'I am good at drawing', is called self-____.  
+   **Answer:** ['reference']. *Why:* Areas along the middle of the brain, which belong to the default network, were more active for questions about oneself.
 
 ## Videos
 - **The benefits of daydreaming** (Elizabeth Cox | TED-Ed, 4 min) id `oiAQlDBJ88U`: To see why the mind wanders, and how daydreams can help with planning and ideas. *Check:* 
@@ -646,48 +651,42 @@ Saraswathi smiled and reached for the rope. 'That,' she said, 'is a question for
 - **Why does the mind wander?** (A science magazine channel, 5 min) id `to find`: To see studies on mind-wandering and what they do and do not show. *Check:* Search by title. Not watched. A parent should preview it.
 
 ## Quiz
-1. (mcq) Scans show the brain using almost as much fuel at rest as when working out a sum. What does this suggest?  
-   Options: The resting brain is busy, not switched off / The brain stops when we rest / Sums need no fuel / Scans cannot be trusted  
-   **Answer:** The resting brain is busy, not switched off. *Why:* The resting brain keeps working. It remembers, imagines and tells stories.
-2. (mcq) Why was the default network said to be found by accident?  
-   Options: They were looking for it / A child told them / It was seen in a dream / Researchers noticed some areas used more fuel at rest than during tasks  
-   **Answer:** Researchers noticed some areas used more fuel at rest than during tasks. *Why:* They were studying which areas work during tasks and were surprised by the areas that were more active at rest.
-3. (mcq) Planning tomorrow's school bag and remembering last week's trip both use the default network. What do they share?  
-   Options: Each takes the mind out of the present moment / Each needs a pencil / Each uses only eyes / Each is a habit  
-   **Answer:** Each takes the mind out of the present moment. *Why:* Remembering and imagining move the mind to another time. That is what the default network seems to help with.
-4. (mcq) A headline says 'the brain's love centre found' because one area was active. What is the flaw?  
-   Options: Love has no cause / The same area can be active in many different things / Scans show only bones / The headline is too long  
-   **Answer:** The same area can be active in many different things. *Why:* Reasoning from an active area to one particular thought is reverse inference. The same area can be active in many things.
-5. (mcq) One cook chops onions she has chopped for years. Another follows a new recipe. Whose mind wanders more?  
-   Options: The second, because it is hard / Both the same / The first, because a practised task leaves room / Neither, minds do not wander  
-   **Answer:** The first, because a practised task leaves room. *Why:* A practised task is automatic. It needs less attention, so there is room for the mind to leave.
-6. (mcq) How would you test whether a familiar task leaves more room to wander than a new one?  
-   Options: Ask people afterwards what they remember / Check at random moments in both tasks and compare the counts / Ask a friend to guess / Do only the familiar task  
-   **Answer:** Check at random moments in both tasks and compare the counts. *Why:* Random checks catch the mind at the time. A fair test keeps everything else the same.
-7. (mcq) A friend says a wandering mind is a lazy mind. What is the best reply?  
-   Options: Nearly everyone's mind wanders, and it plans and helps ideas come / You are right / Only children wander / Wandering means a weak brain  
-   **Answer:** Nearly everyone's mind wanders, and it plans and helps ideas come. *Why:* Wandering is common and useful, though it can cost if you miss what is said. It is no sign of laziness.
-8. (mcq) A child stuck on a puzzle goes for a walk and then solves it. What idea could explain this?  
-   Options: The puzzle changed / Walking is magic / The child forgot the puzzle / Incubation: the mind keeps working while wandering  
-   **Answer:** Incubation: the mind keeps working while wandering. *Why:* A problem set aside can come to a solution while the mind is on something else.
-9. (mcq) Two cousins tell different stories of the same wedding, and both are sure. What does this suggest about the story of 'me'?  
-   Options: One cousin is lying / Each telling is built from memory and can differ / Memory is a video / The wedding did not happen  
-   **Answer:** Each telling is built from memory and can differ. *Why:* The brain builds a picture from memory each time. So two tellings can differ and both be honest.
-10. (mcq) Which view says there is no fixed self behind the flow of body, feelings and habits?  
-   Options: A weather chart / Advaita Vedanta / A brain scan / The Buddha's teaching of anatta  
-   **Answer:** The Buddha's teaching of anatta. *Why:* The Buddha taught no fixed self. Advaita Vedanta holds that the self is real. The views disagree.
-11. (mcq) After a mistake, a child thinks 'I am useless'. Which step helps most?  
-   Options: Scold the thought / Hide the mistake / Notice that 'I am useless' is a story, and come back kindly / Say 'never again'  
-   **Answer:** Notice that 'I am useless' is a story, and come back kindly. *Why:* A story is not the same as what happened. Noticing the difference and coming back kindly is a skill.
-12. (mcq) Why is a diary of cue, action and reward a good first step for a habit?  
-   Options: It makes the habit stronger / You cannot change what you cannot see / It removes the habit / It is a test  
-   **Answer:** You cannot change what you cannot see. *Why:* Noticing comes before changing. A diary makes the habit visible.
-13. (mcq) A friend finds it hard to focus and says, 'I must have something wrong with my brain.' What is the kindest reply?  
-   Options: Ignore it / Yes, you must / Tell a trusted grown-up, since only a doctor or psychologist can decide / Say she is lazy  
-   **Answer:** Tell a trusted grown-up, since only a doctor or psychologist can decide. *Why:* Nobody should diagnose themselves or a friend. A trusted grown-up can arrange help.
-14. (mcq) Scientists disagree about whether 'default' is a good name for the network. What does this show?  
-   Options: Today's map of the brain is a first draft with open questions / Scientists know nothing / The network is not real / Brain research has stopped  
-   **Answer:** Today's map of the brain is a first draft with open questions. *Why:* Science says what is solid and where it ends. The name and the work of the network are still argued.
+1. (mcq) A brain is 2 parts per 100 of body weight but uses 20 parts per 100 of fuel at rest. What does this show?  
+   Options: The brain rests when no task is set / The resting brain is busy and uses much fuel / The brain is too small to matter / The brain uses fuel only at work  
+   **Answer:** The resting brain is busy and uses much fuel. *Why:* The brain uses ten times more fuel than its weight alone would suggest. A hard task raises this by less than 5 parts per 100.
+2. (mcq) Researchers scanned people at rest as a dull comparison. What surprise did they find?  
+   Options: Rest scans showed nothing at all / Every area went quieter at rest / The brain stopped using fuel / A few areas used more fuel at rest than during tasks  
+   **Answer:** A few areas used more fuel at rest than during tasks. *Why:* Those areas went quieter whenever a task began. Researchers later named the pattern the default mode of the brain.
+3. (mcq) A newspaper shows a brain picture with a bright red patch and says 'the worry centre found'. What is the best reply?  
+   Options: A scan shows where blood flow changed, not what a person thinks / A red patch is a photograph of a thought / The picture proves there is a worry centre / Scans can read minds  
+   **Answer:** A scan shows where blood flow changed, not what a person thinks. *Why:* A scan is a map of a difference in blood flow. One area takes part in many tasks, so seeing it active cannot tell what a person thinks.
+4. (mcq) Which of these makes the default network more active, according to scans?  
+   Options: Copying a word from the board / Hearing a sudden bang / Picturing what a friend may be thinking / Counting steps  
+   **Answer:** Picturing what a friend may be thinking. *Why:* The four jobs are remembering your own past, picturing the future, working out what others think, and thinking about yourself. Copying a word uses the focus network.
+5. (mcq) The default network is more active when a person remembers last Pongal. Which other task does it also help with?  
+   Options: Adding numbers quickly / Holding the breath / Reading a hard sentence / Picturing something that has not happened yet  
+   **Answer:** Picturing something that has not happened yet. *Why:* Remembering and picturing the future both take you away from what is in front of you. Scientists still do not agree on exactly what the network does.
+6. (mcq) Some blocks of a task were practised for days, and some were new. In which blocks did people report more wandering thoughts?  
+   Options: The new blocks / The practised blocks / Both the same / Neither  
+   **Answer:** The practised blocks. *Why:* A practised task needs less attention, so the mind fills the gap with thoughts of its own. Scans showed more default network activity then.
+7. (mcq) A tailor who has stitched the same hem for years thinks about a wedding while she sews. Why can she?  
+   Options: The cloth is soft / Her mind is switched off / Her practised stitching needs little attention, so the mind has room / The wedding is near  
+   **Answer:** Her practised stitching needs little attention, so the mind has room. *Why:* A habit saves attention, and the mind fills the gap. A new, hard job would hold her whole attention.
+8. (mcq) A phone app beeped at random moments and asked what people were thinking. About how often was the mind off the task?  
+   Options: About 47 in every 100 beeps / About 1 out of 100 / About 99 out of 100 / Only when people were bored  
+   **Answer:** About 47 in every 100 beeps. *Why:* This held for nearly every activity. A wandering mind is ordinary, and nearly everyone has one.
+9. (mcq) People felt less happy when their minds wandered to unpleasant or neutral things. Why can we not say that wandering causes unhappiness?  
+   Options: Wandering is always happy / The study was only on children / A link does not show that one thing causes the other / Phones cannot measure thoughts  
+   **Answer:** A link does not show that one thing causes the other. *Why:* The people were adult phone users, mostly in rich countries. The unhappiness seemed to follow the wandering more than the other way round.
+10. (mcq) Two cousins remember the same wedding differently, and each is sure. What does this fit?  
+   Options: One cousin is lying / The brain builds each memory again, a little differently each time / Weddings cannot be remembered / Only one brain works well  
+   **Answer:** The brain builds each memory again, a little differently each time. *Why:* The brain does not keep one finished picture in a drawer. Each time you are asked, it builds an answer from memories.
+11. (mcq) Which is a kind way to notice a habit?  
+   Options: Keep a diary of cue, action and feeling / Scold yourself each time / Hide it from everyone / Hope that it goes away  
+   **Answer:** Keep a diary of cue, action and feeling. *Why:* A diary, a pause and a kind helper are three tools for noticing. None of them is for scolding.
+12. (mcq) A friend finds it hard to hold her attention and is worried. Who can decide if she needs help?  
+   Options: You, after reading about it / Another friend / A scan picture on the internet / A doctor or psychologist, with a trusted grown-up's help  
+   **Answer:** A doctor or psychologist, with a trusted grown-up's help. *Why:* Only a doctor or psychologist can decide, after meeting the person and the family. Needing help with attention is no failure.
 
 ## Applications
 - Teachers and school counsellors use what scientists have learned about mind-wandering. They give children short breaks and new tasks, because a practised task leaves room for the mind to leave.
@@ -750,7 +749,8 @@ Rebuilt Every Time (sci.mind.L5): Topic-level song
 - True or false: a resting brain uses no fuel. → False. A resting brain uses almost as much fuel as a working one.
 - What are the three parts of a habit? → A cue, an action and a reward.
 - What is mind-wandering? → When your thoughts drift away from what you are doing.
-- True or false: people use only 10 percent of their brains. → False. It is a popular saying that scientists reject.
+- What does a brain scan show? → Where blood flow in the brain has changed, not what a person is thinking.
+- What is the default network? → A set of brain areas that is more active when a person is left to her own thoughts than during a task that needs focus.
 - What can a child do if a worry weighs heavy? → Tell a trusted grown-up.
 - True or false: people are animals too. → True. People are animals as well.
 

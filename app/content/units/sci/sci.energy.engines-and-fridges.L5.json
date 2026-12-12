@@ -868,28 +868,10 @@
    "art": "A labelled drawing that shows this scene: A room at 27 degrees Celsius is 300 kelvin."
   },
   {
-   "term": "Hot side",
-   "meaning": "The place an engine takes heat from.",
-   "example": "The boiler is the hot side of a steam engine.",
-   "art": "A labelled drawing that shows this scene: The boiler is the hot side of a steam engine."
-  },
-  {
-   "term": "Cold side",
-   "meaning": "The place an engine gives heat to. Every engine needs one.",
-   "example": "The air that cools a car's radiator is the cold side of its engine.",
-   "art": "A labelled drawing that shows this scene: The air that cools a car's radiator is the cold side of its engine."
-  },
-  {
    "term": "Efficiency",
    "meaning": "The share of the heat taken in that an engine turns into work. We call it the share of heat used.",
    "example": "A petrol car turns about 27 out of every 100 units of fuel heat into work.",
    "art": "A labelled drawing that shows this scene: A petrol car turns about 27 out of every 100 units of fuel heat into work."
-  },
-  {
-   "term": "Carnot cycle",
-   "meaning": "The best possible engine cycle. It sets the highest share of heat that any engine can use for two given temperatures.",
-   "example": "A Carnot engine between 600 kelvin and 300 kelvin could use at most half of its heat.",
-   "art": "A labelled drawing that shows this scene: A Carnot engine between 600 kelvin and 300 kelvin could use at most half of its heat."
   },
   {
    "term": "Exhaust",
@@ -964,18 +946,6 @@
    "art": "A labelled drawing that shows this scene: A Stirling engine can run on the gap between a cup of ice and the warm air of a room."
   },
   {
-   "term": "Ion",
-   "meaning": "An atom with an electric charge.",
-   "example": "A single calcium ion held by electric fields has been used as a tiny engine.",
-   "art": "A labelled drawing that shows this scene: A single calcium ion held by electric fields has been used as a tiny engine."
-  },
-  {
-   "term": "Molecular motor",
-   "meaning": "A tiny machine inside a living cell, made of a protein, that moves things along a track.",
-   "example": "Kinesin walks along tracks in a nerve cell carrying loads.",
-   "art": "A labelled drawing that shows this scene: Kinesin walks along tracks in a nerve cell carrying loads."
-  },
-  {
    "term": "Energy",
    "meaning": "What makes things move, change or heat up. Science has no final definition of it, only ways of measuring it and rules about how it changes form.",
    "example": "A hot gas holds energy that a piston can turn into movement.",
@@ -986,18 +956,6 @@
    "meaning": "The word for the very small pieces and rules of the tiny world of atoms, where things behave differently from everyday objects.",
    "example": "A single atom held in a trap is studied with quantum rules.",
    "art": "A labelled drawing that shows this scene: A single atom held in a trap is studied with quantum rules."
-  },
-  {
-   "term": "Electromagnetic wave",
-   "meaning": "A wave of electric and magnetic pushes that travels through space. Light, radio waves and heat radiation are all kinds.",
-   "example": "The Sun's heat reaches Earth by electromagnetic waves.",
-   "art": "A labelled drawing that shows this scene: The Sun's heat reaches Earth by electromagnetic waves."
-  },
-  {
-   "term": "Evaporation",
-   "meaning": "Water turning into vapour at its surface, without boiling.",
-   "example": "A wet cloth on a line dries as its water evaporates into the air.",
-   "art": "A labelled drawing that shows this scene: A wet cloth on a line dries as its water evaporates into the air."
   },
   {
    "term": "Mass",
@@ -1016,6 +974,96 @@
    "meaning": "What clocks measure. Science has no final definition of it, only ways of measuring it, and nobody is sure whether time is basic or comes from something deeper.",
    "example": "An engine's round of 1 minute and a round of 5 minutes are two different lengths of time.",
    "art": "A labelled drawing that shows this scene: An engine's round of 1 minute and a round of 5 minutes are two different lengths of time."
+  },
+  {
+   "term": "Hot place",
+   "meaning": "The place an engine takes heat from. In a fridge, the hot place is the room that the heat is carried into.",
+   "example": "The boiler is the hot place of a steam engine.",
+   "art": "A labelled drawing that shows this scene: The boiler is the hot place of a steam engine."
+  },
+  {
+   "term": "Cold place",
+   "meaning": "The place an engine gives its leftover heat to. Every engine needs one.",
+   "example": "The air that cools a car's radiator is the cold place of its engine.",
+   "art": "A labelled drawing that shows this scene: The air that cools a car's radiator is the cold place of its engine."
+  },
+  {
+   "term": "Best share",
+   "meaning": "The most that any engine can turn into work for two given temperatures: 1 minus the cold kelvin over the hot kelvin.",
+   "example": "Steam at 540 degrees Celsius with cooling water at 40 gives a best share of about 61 in every 100.",
+   "art": "A labelled drawing that shows this scene: Steam at 540 degrees Celsius with cooling water at 40 gives a best share of about 61 in every 100."
+  },
+  {
+   "term": "Net work",
+   "meaning": "The work the gas does pushing the piston out, less the work needed to push it back.",
+   "example": "If the push out gives 150 joules and the return costs 50, the net work is 100 joules.",
+   "art": "A labelled drawing that shows this scene: If the push out gives 150 joules and the return costs 50, the net work is 100 joules."
+  },
+  {
+   "term": "Newton",
+   "meaning": "The scientific unit of force. A small apple of about 100 grams is pulled down with about 1 newton.",
+   "example": "A gas that pushes a piston with 3,000 newtons pushes as hard as the weight of 300 kilograms.",
+   "art": "A labelled drawing that shows this scene: A gas that pushes a piston with 3,000 newtons pushes as hard as the weight of 300 kilograms."
+  },
+  {
+   "term": "Pressure-volume graph",
+   "meaning": "A graph with the room a gas takes along the bottom and how hard it pushes up the side. One cycle makes a loop on it.",
+   "example": "The area inside the loop of an engine's cycle is the net work of that cycle.",
+   "art": "A labelled drawing that shows this scene: The area inside the loop of an engine's cycle is the net work of that cycle."
+  },
+  {
+   "term": "Power",
+   "meaning": "How much work is delivered each second.",
+   "example": "An engine tuned for the most power gives work fast but wastes more of the heat.",
+   "art": "A labelled drawing that shows this scene: An engine tuned for the most power gives work fast but wastes more of the heat."
+  },
+  {
+   "term": "Steam",
+   "meaning": "Water as a hot gas.",
+   "example": "The steam from a boiler pushes the piston of a steam engine.",
+   "art": "A labelled drawing that shows this scene: The steam from a boiler pushes the piston of a steam engine."
+  },
+  {
+   "term": "Boiler",
+   "meaning": "A closed tank in which water is heated until it turns to steam.",
+   "example": "Coal burns under the boiler of an old steam locomotive.",
+   "art": "A labelled drawing that shows this scene: Coal burns under the boiler of an old steam locomotive."
+  },
+  {
+   "term": "Condenser",
+   "meaning": "A cold chamber where used steam is cooled back into water.",
+   "example": "James Watt's separate condenser kept the cylinder hot and saved coal.",
+   "art": "A labelled drawing that shows this scene: James Watt's separate condenser kept the cylinder hot and saved coal."
+  },
+  {
+   "term": "Bagasse",
+   "meaning": "The dry stalks left after sugar cane is crushed.",
+   "example": "A sugar mill burns bagasse to make steam for a turbine.",
+   "art": "A labelled drawing that shows this scene: A sugar mill burns bagasse to make steam for a turbine."
+  },
+  {
+   "term": "Absorption fridge",
+   "meaning": "A fridge with no moving parts that is driven by a small source of heat instead of a compressor.",
+   "example": "A fridge of this kind can run in a place where there is a flame or sunlight but no electricity grid.",
+   "art": "A labelled drawing that shows this scene: A fridge of this kind can run in a place where there is a flame or sunlight but no electricity grid."
+  },
+  {
+   "term": "ATP",
+   "meaning": "A small molecule that works as a rechargeable store of energy in every living cell.",
+   "example": "Each step of kinesin uses one molecule of ATP.",
+   "art": "A labelled drawing that shows this scene: Each step of kinesin uses one molecule of ATP."
+  },
+  {
+   "term": "Kinesin",
+   "meaning": "A molecule inside a cell that carries loads along tracks, one tiny step at a time.",
+   "example": "Kinesin takes about a hundred steps each second.",
+   "art": "A labelled drawing that shows this scene: Kinesin takes about a hundred steps each second."
+  },
+  {
+   "term": "Agni",
+   "meaning": "The fire of digestion in the Ayurvedic text the Charaka Samhita, which cooks food a second time and turns it into the body's own tissues.",
+   "example": "Old Indian writers asked what agni was long before anyone measured the heat of a body.",
+   "art": "A labelled drawing that shows this scene: Old Indian writers asked what agni was long before anyone measured the heat of a body."
   }
  ],
  "experiments": [
@@ -1068,7 +1116,7 @@
    ],
    "safety": "Use only ice water, room-temperature water and the heat of your hands. Use no hot water. Never put the cap on the bottle and warm it, because the balloon must stay as the only lid. The bottle floats, so hold it down with a plate or a second person. Keep the coin away from children under 5.",
    "record": "Fill in the table. Work out the whole round as the time in the ice plus 2 minutes of warming, and the lift for each minute as the middle lift divided by the whole round.",
-   "context": "In this experiment you build a tiny engine that runs on a gap between ice water and the warm room, and lift a coin with it. You learn what a long cooling gives in each round, and what it costs in each minute. The Class 3 lesson on expanding with heat used the same bottle and balloon to watch air grow in hot and cold bowls. Here you measure lift, which is work.",
+   "context": "In this experiment you build a tiny engine that runs on a gap between ice water and the warm room, and lift a coin with it. You learn what a long cooling gives in each round, and what it costs in each minute. Here you measure lift, which is work.",
    "setup": [
     {
      "art": "A plastic bottle with a balloon stretched over its neck, standing in a bowl of ice water with a steel plate above to hold it down, with the water at the bottle's shoulder.",
@@ -1226,7 +1274,7 @@
    ],
    "safety": "Use only room-temperature water, fridge-cold water, ice water and the heat of your hands. Use no hot water. Never put the cap on the bottle. The bottle floats, so hold it down.",
    "record": "Fill in the table. Write which bath lifted the most, and whether the room-temperature bath lifted anything. Work out each lift as a share of the ice-water lift.",
-   "context": "In this experiment you change only how cold the cold side is. It shows that an engine needs a gap, and that a bigger gap lifts more.",
+   "context": "In this experiment you change only how cold the cold place is. It shows that an engine needs a gap, and that a bigger gap lifts more.",
    "setup": [
     {
      "art": "Three bowls in a row: room-temperature water, fridge-cold water and ice water, with a bottle standing in the first.",
@@ -1388,7 +1436,7 @@
       {
        "q": "What does a loop going round the other way mean?",
        "good": [
-        "Work is put in and heat is carried from the cold side to the hot side, which is a fridge.",
+        "Work is put in and heat is carried from the cold place to the hot place, which is a fridge.",
         "A fridge, since the engine is run backwards."
        ]
       }
@@ -1435,7 +1483,7 @@
     {
      "id": "a2s1",
      "mins": 9,
-     "do": "Draw bars for these shares of fuel heat turned into work: Newcomen's steam pump of 1712, about 1 per cent. Watt's engines, about 3. A steam locomotive, about 7. A petrol car, about 27. A diesel truck, about 37. A combined-cycle power station, about 58. Let 1 square up stand for 5 per cent. Then draw a dotted line at 65 per cent, the best possible share for an engine with steam at 565 degrees Celsius and cooling water at 20.",
+     "do": "Draw bars for these shares of fuel heat turned into work: Newcomen's steam pump of 1712, about 1 per cent. Watt's engines, about 3. A steam locomotive, about 7. A petrol car, about 27. A diesel truck, about 40. A combined-cycle power station, about 60. Let 1 square up stand for 5 per cent. Then draw a dotted line at 65 per cent, the best possible share for an engine with steam at 565 degrees Celsius and cooling water at 20.",
      "say": "Each engine uses a bigger share than the one before. How far below the dotted line is the best of them?",
      "kid": "Draw six bars. Draw the dotted line at 65 per cent.",
      "adult": false,
@@ -1452,7 +1500,7 @@
     {
      "id": "a2s2",
      "mins": 6,
-     "do": "Look at your chart. Say which engine is the biggest step up from the one before, and how long the steps took. Say what must be true of the cold side and the hot side to push the dotted line higher.",
+     "do": "Look at your chart. Say which engine is the biggest step up from the one before, and how long the steps took. Say what must be true of the cold place and the hot place to push the dotted line higher.",
      "say": "What would raise the dotted line, a hotter boiler or a colder cooling place?",
      "kid": "Say what you notice. Say what would raise the dotted line.",
      "adult": false,
@@ -1499,7 +1547,7 @@
     {
      "id": "a3s1",
      "mins": 10,
-     "do": "Work out the best share, which is 1 minus the cold kelvin over the hot kelvin, for each gap. Add 273 to each Celsius number. A cup of tea at 70 degrees Celsius in a room at 28. A tank of water warmed by the Sun on a roof at 45 degrees with night air at 25. The room at 28 as the hot side and ice water at 0 as the cold side. The room at 28 and fridge water at 8. Write all four.",
+     "do": "Work out the best share, which is 1 minus the cold kelvin over the hot kelvin, for each gap. Add 273 to each Celsius number. A cup of tea at 70 degrees Celsius in a room at 28. A tank of water warmed by the Sun on a roof at 45 degrees with night air at 25. The room at 28 as the hot place and ice water at 0 as the cold place. The room at 28 and fridge water at 8. Write all four.",
      "say": "Which gap gives the biggest best share? Which gives the smallest? What do they have in common?",
      "kid": "Work out the four shares. Circle the biggest.",
      "adult": false,
@@ -1776,75 +1824,75 @@
      "title": "24 duel cards (the answer is on the back)",
      "items": [
       {
-       "f": "Engine A has a hot side of 100 degrees Celsius and a cold side of 20. Engine B has 200 and 120. Which has the bigger best share?",
+       "f": "Engine A has a hot place at 100 degrees Celsius and a cold place at 20. Engine B has 200 and 120. Which has the bigger best share?",
        "b": "A. A gives 21.4 per cent and B gives 16.9 per cent. The best share is 1 minus the cold kelvin over the hot kelvin."
       },
       {
-       "f": "Engine A has a hot side of 400 degrees Celsius and a cold side of 30. Engine B has 600 and 30. Which has the bigger best share?",
+       "f": "Engine A has a hot place at 400 degrees Celsius and a cold place at 30. Engine B has 600 and 30. Which has the bigger best share?",
        "b": "B. A gives 55 per cent and B gives 65.3 per cent. The best share is 1 minus the cold kelvin over the hot kelvin."
       },
       {
-       "f": "Engine A has a hot side of 300 degrees Celsius and a cold side of 100. Engine B has 300 and 20. Which has the bigger best share?",
+       "f": "Engine A has a hot place at 300 degrees Celsius and a cold place at 100. Engine B has 300 and 20. Which has the bigger best share?",
        "b": "B. A gives 34.9 per cent and B gives 48.9 per cent. The best share is 1 minus the cold kelvin over the hot kelvin."
       },
       {
-       "f": "Engine A has a hot side of 227 degrees Celsius and a cold side of 127. Engine B has 127 and 27. Which has the bigger best share?",
+       "f": "Engine A has a hot place at 227 degrees Celsius and a cold place at 127. Engine B has 127 and 27. Which has the bigger best share?",
        "b": "B. A gives 20 per cent and B gives 25 per cent. The best share is 1 minus the cold kelvin over the hot kelvin."
       },
       {
-       "f": "Engine A has a hot side of 527 degrees Celsius and a cold side of 27. Engine B has 1027 and 527. Which has the bigger best share?",
+       "f": "Engine A has a hot place at 527 degrees Celsius and a cold place at 27. Engine B has 1027 and 527. Which has the bigger best share?",
        "b": "A. A gives 62.5 per cent and B gives 38.5 per cent. The best share is 1 minus the cold kelvin over the hot kelvin."
       },
       {
-       "f": "Engine A has a hot side of 87 degrees Celsius and a cold side of 60. Engine B has 27 and 0. Which has the bigger best share?",
+       "f": "Engine A has a hot place at 87 degrees Celsius and a cold place at 60. Engine B has 27 and 0. Which has the bigger best share?",
        "b": "B. A gives 7.5 per cent and B gives 9 per cent. The best share is 1 minus the cold kelvin over the hot kelvin."
       },
       {
-       "f": "Engine A has a hot side of 70 degrees Celsius and a cold side of 30. Engine B has 50 and 10. Which has the bigger best share?",
+       "f": "Engine A has a hot place at 70 degrees Celsius and a cold place at 30. Engine B has 50 and 10. Which has the bigger best share?",
        "b": "B. A gives 11.7 per cent and B gives 12.4 per cent. The best share is 1 minus the cold kelvin over the hot kelvin."
       },
       {
-       "f": "Engine A has a hot side of 127 degrees Celsius and a cold side of minus 73. Engine B has 327 and 27. Which has the bigger best share?",
+       "f": "Engine A has a hot place at 127 degrees Celsius and a cold place at minus 73. Engine B has 327 and 27. Which has the bigger best share?",
        "b": "Same. A gives 50 per cent and B gives 50 per cent. The best share is 1 minus the cold kelvin over the hot kelvin."
       },
       {
-       "f": "Engine A has a hot side of 177 degrees Celsius and a cold side of minus 123. Engine B has 627 and 27. Which has the bigger best share?",
+       "f": "Engine A has a hot place at 177 degrees Celsius and a cold place at minus 123. Engine B has 627 and 27. Which has the bigger best share?",
        "b": "Same. A gives 66.7 per cent and B gives 66.7 per cent. The best share is 1 minus the cold kelvin over the hot kelvin."
       },
       {
-       "f": "Engine A has a hot side of 100 degrees Celsius and a cold side of 40. Engine B has 80 and 20. Which has the bigger best share?",
+       "f": "Engine A has a hot place at 100 degrees Celsius and a cold place at 40. Engine B has 80 and 20. Which has the bigger best share?",
        "b": "B. A gives 16.1 per cent and B gives 17 per cent. The best share is 1 minus the cold kelvin over the hot kelvin."
       },
       {
-       "f": "Engine A has a hot side of 565 degrees Celsius and a cold side of 20. Engine B has 565 and 80. Which has the bigger best share?",
+       "f": "Engine A has a hot place at 565 degrees Celsius and a cold place at 20. Engine B has 565 and 80. Which has the bigger best share?",
        "b": "A. A gives 65 per cent and B gives 57.9 per cent. The best share is 1 minus the cold kelvin over the hot kelvin."
       },
       {
-       "f": "Engine A has a hot side of 150 degrees Celsius and a cold side of 30. Engine B has 250 and 50. Which has the bigger best share?",
+       "f": "Engine A has a hot place at 150 degrees Celsius and a cold place at 30. Engine B has 250 and 50. Which has the bigger best share?",
        "b": "B. A gives 28.4 per cent and B gives 38.2 per cent. The best share is 1 minus the cold kelvin over the hot kelvin."
       },
       {
-       "f": "Engine A has a hot side of 400 degrees Celsius and a cold side of 100. Engine B has 700 and 400. Which has the bigger best share?",
+       "f": "Engine A has a hot place at 400 degrees Celsius and a cold place at 100. Engine B has 700 and 400. Which has the bigger best share?",
        "b": "A. A gives 44.6 per cent and B gives 30.8 per cent. The best share is 1 minus the cold kelvin over the hot kelvin."
       },
       {
-       "f": "Engine A has a hot side of 28 degrees Celsius and a cold side of 5. Engine B has 60 and 28. Which has the bigger best share?",
+       "f": "Engine A has a hot place at 28 degrees Celsius and a cold place at 5. Engine B has 60 and 28. Which has the bigger best share?",
        "b": "B. A gives 7.6 per cent and B gives 9.6 per cent. The best share is 1 minus the cold kelvin over the hot kelvin."
       },
       {
-       "f": "Engine A has a hot side of 1000 degrees Celsius and a cold side of 500. Engine B has 500 and 250. Which has the bigger best share?",
+       "f": "Engine A has a hot place at 1000 degrees Celsius and a cold place at 500. Engine B has 500 and 250. Which has the bigger best share?",
        "b": "A. A gives 39.3 per cent and B gives 32.3 per cent. The best share is 1 minus the cold kelvin over the hot kelvin."
       },
       {
-       "f": "Engine A has a hot side of 100 degrees Celsius and a cold side of 50. Engine B has 100 and 0. Which has the bigger best share?",
+       "f": "Engine A has a hot place at 100 degrees Celsius and a cold place at 50. Engine B has 100 and 0. Which has the bigger best share?",
        "b": "B. A gives 13.4 per cent and B gives 26.8 per cent. The best share is 1 minus the cold kelvin over the hot kelvin."
       },
       {
-       "f": "Engine A has a hot side of 200 degrees Celsius and a cold side of 27. Engine B has 300 and 127. Which has the bigger best share?",
+       "f": "Engine A has a hot place at 200 degrees Celsius and a cold place at 27. Engine B has 300 and 127. Which has the bigger best share?",
        "b": "A. A gives 36.6 per cent and B gives 30.2 per cent. The best share is 1 minus the cold kelvin over the hot kelvin."
       },
       {
-       "f": "Engine A has a hot side of 40 degrees Celsius and a cold side of 10. Engine B has 40 and 27. Which has the bigger best share?",
+       "f": "Engine A has a hot place at 40 degrees Celsius and a cold place at 10. Engine B has 40 and 27. Which has the bigger best share?",
        "b": "A. A gives 9.6 per cent and B gives 4.2 per cent. The best share is 1 minus the cold kelvin over the hot kelvin."
       },
       {
@@ -1910,10 +1958,10 @@
      "adult": false,
      "ask": [
       {
-       "q": "Engine A has a hot side of 127 degrees Celsius and a cold side of 27. Engine B has 227 and 127. Both gaps are 100 degrees. Which has the bigger best share?",
+       "q": "Engine A has a hot place at 127 degrees Celsius and a cold place at 27. Engine B has 227 and 127. Both gaps are 100 degrees. Which has the bigger best share?",
        "good": [
         "Engine A, because 1 minus 300 over 400 is 25 per cent, and B has 1 minus 400 over 500, which is 20 per cent.",
-        "The one with the colder cold side, A."
+        "The one with the colder cold place, A."
        ]
       }
      ],
@@ -1934,10 +1982,10 @@
  "worksheets": [
   {
    "id": "ws-core",
-   "title": "Loops, cold sides and shares (core)",
+   "title": "Loops, cold places and shares (core)",
    "tier": "core",
    "mins": 25,
-   "context": "This sheet checks that you can read an engine's loop, say why it needs a cold side and use the best share.",
+   "context": "This sheet checks that you can read an engine's loop, say why it needs a cold place and use the best share.",
    "items": [
     {
      "t": "mcq",
@@ -1970,35 +2018,35 @@
     },
     {
      "t": "sort",
-     "p": "Sort each into the hot side or the cold side of its engine.",
+     "p": "Sort each into the hot place or the cold place at its engine.",
      "cats": [
-      "Hot side",
-      "Cold side"
+      "Hot place",
+      "Cold place"
      ],
      "items": [
       [
        "The boiler of a steam locomotive",
-       "Hot side"
+       "Hot place"
       ],
       [
        "The air that cools a car's radiator",
-       "Cold side"
+       "Cold place"
       ],
       [
        "The sea water that cools a coastal power station",
-       "Cold side"
+       "Cold place"
       ],
       [
        "The warm room around the bottle in the Ice-Water Engine",
-       "Hot side"
+       "Hot place"
       ],
       [
        "The ice water around the bottle in the Ice-Water Engine",
-       "Cold side"
+       "Cold place"
       ]
      ],
      "a": "as given",
-     "why": "An engine takes heat from the hot side and gives heat to the cold side. The engine runs on the fall between them.",
+     "why": "An engine takes heat from the hot place and gives heat to the cold place. The engine runs on the fall between them.",
      "outcome": 1
     },
     {
@@ -2019,7 +2067,7 @@
       ],
       [
        "a combined-cycle power station",
-       "about 58 per cent"
+       "about 60 per cent"
       ]
      ],
      "a": "as given",
@@ -2030,12 +2078,12 @@
      "t": "order",
      "p": "Put these engines in order of best possible share, from the smallest to the largest.",
      "a": [
-      "Hot side 100 degrees Celsius, cold side 20",
-      "Hot side 200 degrees Celsius, cold side 20",
-      "Hot side 400 degrees Celsius, cold side 20",
-      "Hot side 600 degrees Celsius, cold side 20"
+      "Hot place 100 degrees Celsius, cold place 20",
+      "Hot place 200 degrees Celsius, cold place 20",
+      "Hot place 400 degrees Celsius, cold place 20",
+      "Hot place 600 degrees Celsius, cold place 20"
      ],
-     "why": "In kelvin, the best shares are about 21, 38, 56 and 66 per cent. A hotter hot side gives a bigger share.",
+     "why": "In kelvin, the best shares are about 21, 38, 56 and 66 per cent. A hotter hot place gives a bigger share.",
      "outcome": 2
     },
     {
@@ -2089,12 +2137,12 @@
       "A boiler at 100 degrees Celsius with a cold place at 90"
      ],
      "a": 0,
-     "why": "The best share grows with the hot kelvin and shrinks as the cold place gets nearer to the hot one. Only the first has a big gap and a high hot side.",
+     "why": "The best share grows with the hot kelvin and shrinks as the cold place gets nearer to the hot one. Only the first has a big gap and a high hot place.",
      "outcome": 2
     },
     {
      "t": "count",
-     "p": "An engine's hot side is 600 kelvin and its cold side is 300 kelvin. What is its best share, in per cent?",
+     "p": "An engine's hot place is 600 kelvin and its cold place is 300 kelvin. What is its best share, in per cent?",
      "a": "50",
      "why": "1 − 300 ÷ 600 = 0.5, which is 50 per cent.",
      "outcome": 2
@@ -2150,7 +2198,7 @@
     },
     {
      "t": "fill",
-     "p": "A hot side of 400 kelvin and a cold side of 300 kelvin give a best share of ____ per cent.",
+     "p": "A hot place at 400 kelvin and a cold place at 300 kelvin give a best share of ____ per cent.",
      "a": [
       "25"
      ],
@@ -2186,7 +2234,7 @@
       "A petrol car",
       "A combined-cycle power station"
      ],
-     "why": "The shares are about 1, 7, 27 and 58 per cent.",
+     "why": "The shares are about 1, 7, 27 and 60 per cent.",
      "outcome": 4
     },
     {
@@ -2286,10 +2334,10 @@
     },
     {
      "t": "count",
-     "p": "A fridge box at 5 degrees Celsius sits in a kitchen at 33. What is its best score? Give one decimal place.",
-     "a": "9.9",
-     "why": "In kelvin they are 278 and 306. The gap is 28. 278 ÷ 28 = 9.93.",
-     "outcome": 5
+     "p": "Sea water is 28 degrees Celsius at the top and 5 deep down. What is the best share, to the nearest per cent?",
+     "a": "8",
+     "why": "In kelvin they are 301 and 278. 1 − 278 ÷ 301 = 0.076, which is about 8 per cent.",
+     "outcome": 2
     },
     {
      "t": "mcq",
@@ -2335,7 +2383,7 @@
    "items": [
     {
      "t": "mcq",
-     "p": "Rani works out a best share of 1 − 27 ÷ 127, or 79 per cent, for a hot side of 127 and a cold side of 27 degrees Celsius. What is wrong?",
+     "p": "Rani works out a best share of 1 − 27 ÷ 127, or 79 per cent, for a hot place at 127 and a cold place at 27 degrees Celsius. What is wrong?",
      "opts": [
       "Nothing is wrong",
       "She must use kelvin, which gives 1 − 300 ÷ 400, or 25 per cent",
@@ -2348,7 +2396,7 @@
     },
     {
      "t": "fill",
-     "p": "A hot side of 900 kelvin and a cold side of 300 give a best share of ____ per cent, to the nearest whole number.",
+     "p": "A hot place at 900 kelvin and a cold place at 300 give a best share of ____ per cent, to the nearest whole number.",
      "a": [
       "67"
      ],
@@ -2377,7 +2425,7 @@
     },
     {
      "t": "write",
-     "p": "A friend says: 'I will make the cold side as hot as the hot side, so I keep all the heat.' What happens?",
+     "p": "A friend says: 'I will make the cold place as hot as the hot place, so I keep all the heat.' What happens?",
      "lines": 3,
      "a": "With no gap, the best share is 1 − 1 = 0. The engine gives no work, so nothing is gained.",
      "why": "An engine runs on a fall in temperature, and with no fall there is no work.",
@@ -2423,15 +2471,15 @@
      "p": "Match each change to its effect on an engine's best share.",
      "pairs": [
       [
-       "a hotter hot side, same cold side",
+       "a hotter hot place, same cold place",
        "the best share grows"
       ],
       [
-       "a colder cold side, same hot side",
+       "a colder cold place, same hot place",
        "the best share grows"
       ],
       [
-       "a cold side as hot as the hot side",
+       "a cold place as hot as the hot place",
        "the best share is zero"
       ],
       [
@@ -2549,12 +2597,12 @@
   },
   {
    "t": "mcq",
-   "p": "An engine has a hot side at 600 kelvin and a cold side at 300. Which change raises its best share the most?",
+   "p": "An engine has a hot place at 600 kelvin and a cold place at 300. Which change raises its best share the most?",
    "opts": [
-    "Heating the hot side by 100 kelvin",
+    "Heating the hot place by 100 kelvin",
     "Both raise it by the same amount",
     "Neither changes it",
-    "Cooling the cold side by 100 kelvin"
+    "Cooling the cold place by 100 kelvin"
    ],
    "a": 3,
    "why": "Cooling gives 1 − 200 ÷ 600, which is 67 per cent. Heating gives 1 − 300 ÷ 700, which is 57 per cent. Both are above the starting 50.",
@@ -2583,7 +2631,7 @@
     "It turns back into fuel"
    ],
    "a": 1,
-   "why": "Heat that is not turned to work must go to the cold side. For a car, that is the radiator, the exhaust and the air.",
+   "why": "Heat that is not turned to work must go to the cold place. For a car, that is the radiator, the exhaust and the air.",
    "outcome": 4
   },
   {
@@ -2653,7 +2701,7 @@
   }
  ],
  "applications": [
-  "Steam locomotives on the Nilgiri Mountain Railway use steam as an engine, with a boiler as the hot side and the open air as the cold side. The railway opened in 1899 and still runs on its rack track.",
+  "Steam locomotives on the Nilgiri Mountain Railway use steam as an engine, with a boiler as the hot place and the open air as the cold place. The railway opened in 1899 and still runs on its rack track.",
   "Large power stations in India burn coal and use steam turbines. Some use a second engine on the exhaust of the first, which raises the share of fuel heat turned into work.",
   "Sugar mills in Maharashtra, Karnataka, Uttar Pradesh and Tamil Nadu burn the crushed cane waste, called bagasse, to make steam. They sell some electricity and use the heat to dry the sugar, which is cogeneration.",
   "A fridge in a kitchen is an engine run backwards. It carries heat out of its box into the kitchen, so keeping it away from the cooker and the wall helps.",
@@ -2688,7 +2736,7 @@
  ],
  "ask_kids": [
   "Why does the back of a fridge feel warm when the inside is cold?",
-  "If you could make an engine with a cold side as cold as you liked, what would you build, and what would stop you using all the heat?",
+  "If you could make an engine with a cold place as cold as you liked, what would you build, and what would stop you using all the heat?",
   "Where have you seen steam, hot air or hot water coming out of a machine that is working?",
   "Why might an air conditioner set to 26 degrees use less electricity than one set to 20?"
  ],
@@ -2723,7 +2771,7 @@
   },
   {
    "j": "What do you call a student who works hard on engines and fridges?",
-   "a": "Someone with a hot side and a cool side."
+   "a": "Someone with a hot place and a cool side."
   }
  ],
  "maths": [
@@ -2737,11 +2785,11 @@
    "why_maths": "Work is an area on the graph, so finding an area is finding work. Counting squares gives the answer without a formula."
   },
   {
-   "problem": "Find the best share, in per cent, of engines with a hot side and a cold side of 100 and 20, 200 and 20, 400 and 20, and 600 degrees Celsius and 20. What pattern do you see as the hot side rises?",
-   "answer": "About 21, 38, 56 and 66 per cent. Each rise of the hot side adds less than the one before.",
-   "explain": "In kelvin the hot sides are 373, 473, 673 and 873 over a cold side of 293. 1 − 293 ÷ 373 = 0.21. 1 − 293 ÷ 473 = 0.38. 1 − 293 ÷ 673 = 0.56. 1 − 293 ÷ 873 = 0.66.",
+   "problem": "Find the best share, in per cent, of engines with a hot place and a cold place at 100 and 20, 200 and 20, 400 and 20, and 600 degrees Celsius and 20. What pattern do you see as the hot place rises?",
+   "answer": "About 21, 38, 56 and 66 per cent. Each rise of the hot place adds less than the one before.",
+   "explain": "In kelvin the hot places are 373, 473, 673 and 873 over a cold place at 293. 1 − 293 ÷ 373 = 0.21. 1 − 293 ÷ 473 = 0.38. 1 − 293 ÷ 673 = 0.56. 1 − 293 ÷ 873 = 0.66.",
    "math_unit": "math.algebra.formulas.L5",
-   "context": "This problem uses the best-share formula for four hot sides and looks at how the answers grow.",
+   "context": "This problem uses the best-share formula for four hot places and looks at how the answers grow.",
    "why_maths": "A formula lets you find any answer from two numbers. Looking at the pattern shows that the best share can never reach 100 per cent."
   },
   {
@@ -2872,7 +2920,7 @@
    "a": "The work of one turn."
   },
   {
-   "q": "Why does every engine need a cold side?",
+   "q": "Why does every engine need a cold place?",
    "a": "So the gas can be cooled and pushed back with less effort than it gave out."
   },
   {
@@ -2884,7 +2932,7 @@
    "a": "It moves heat from the cold box to the warm room."
   },
   {
-   "q": "What is the best share of an engine with a hot side of 600 kelvin and a cold side of 300 kelvin?",
+   "q": "What is the best share of an engine with a hot place at 600 kelvin and a cold place at 300 kelvin?",
    "a": "50 per cent."
   },
   {
@@ -2909,7 +2957,7 @@
    [
     "An engine can turn all its heat into work.",
     false,
-    "Some must go to the cold side."
+    "Some must go to the cold place."
    ],
    [
     "A fridge makes heat from nothing.",
@@ -2951,11 +2999,11 @@
      "Cooling water"
     ],
     "Boiler",
-    "The others are on the cold side."
+    "The others are on the cold place."
    ]
   ]
  },
- "cards_mins": 20,
+ "cards_mins": 25,
  "plan": {
   "start_options": [
    "e1",

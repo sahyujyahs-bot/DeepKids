@@ -16,43 +16,52 @@
 7. You will be able to say what to do in a poisoning or snakebite emergency, and who to call.
 
 ## Terms
-- **Medicine**: A substance given to prevent or treat an illness, and used only as a doctor says. *e.g.* A tablet from a pharmacy has passed many rounds of tests before it is sold.
-- **Poison**: A substance that harms a living body when enough of it reaches that body. *e.g.* Cleaning liquid is kept on a high shelf with its lid closed, because it can poison a child.
-- **Chemical**: Any substance, whether it comes from a plant, a rock or a factory. *e.g.* Water is a chemical, and so are salt and the sap of a leaf.
+- **Medicine**: A substance that helps a body prevent or get over an illness, used only as a doctor says. *e.g.* A tablet from a pharmacy has passed many rounds of tests before it is sold.
+- **Poison**: A substance that harms a body when enough of it gets in. *e.g.* Cleaning liquid is kept on a high shelf with its lid closed, because it can poison a child.
+- **Chemical**: Any substance at all, including water. *e.g.* Water is a chemical, and so are salt and the sap of a leaf.
+- **Natural substance**: A substance made by a living being or found in the ground. *e.g.* Honey, willow bark and a cobra's venom are natural, and so are the poisons in some wild mushrooms.
+- **Synthetic substance**: A substance made by people in a laboratory or factory. *e.g.* Aspirin made in a factory acts in just the same way as the substance first found in willow bark.
 - **Toxin**: A poison made by a living being. *e.g.* The bacterium that causes botulism makes a toxin.
-- **Venom**: A mixture of substances that an animal injects, by a bite or a sting, to catch food or to defend herself. *e.g.* A cobra's venom holds dozens of different proteins.
-- **Screening**: Testing a large number of substances to see which ones do something useful against one question. *e.g.* A plastic plate with 96 tiny wells lets a scientist test 96 substances at once.
-- **Clinical trial**: A careful test of a new medicine on people, step by step, with doctors watching closely. *e.g.* A new medicine must pass clinical trials before a regulator approves it.
+- **Venom**: A mixture of substances that an animal injects with a bite or a sting. *e.g.* A cobra's venom holds dozens of different proteins.
+- **Screening**: Testing a very large number of substances to find the few that do one useful thing. *e.g.* A plastic plate with 96 tiny wells lets a scientist test 96 substances at once.
+- **Clinical trial**: A careful test of a possible medicine in people who have agreed to take part. *e.g.* A new medicine must pass clinical trials before a regulator approves it.
 - **Regulator**: An official body that checks the tests of a medicine before it can be sold. *e.g.* In India, the Central Drugs Standard Control Organisation checks the tests.
-- **Patent**: A legal right that lets a person or company stop others from making or selling an invention for a number of years. *e.g.* A patent on turmeric's healing use was cancelled in 1997 because the use was already old knowledge in India.
-- **Antibiotic**: A substance made by one microbe, or a copy of it made by people, that stops bacteria from growing or kills them. *e.g.* Penicillin comes from a mould.
-- **Bacteria**: Tiny living cells, too small to see without a microscope. Some cause illness and many are harmless or useful. *e.g.* Bacteria in curd turn milk into curd, and other bacteria can cause a sore throat.
-- **Virus**: A tiny package of genes that can copy itself only inside a living cell. Antibiotics do not act on viruses. *e.g.* A common cold is caused by a virus, so antibiotics do nothing against it.
+- **Traditional remedy**: A treatment handed down among healers and families. *e.g.* Sarpagandha root was used by healers for centuries before careful tests showed that it lowers high blood pressure.
+- **Patent**: A legal right that lets the owner stop others from making or selling an invention for a number of years. *e.g.* A patent on turmeric's healing use was cancelled in 1997 because the use was already old knowledge in India.
+- **Microbe**: A living being too small to see without a microscope. *e.g.* Bacteria, moulds and yeasts are microbes, and the grey fuzz on old bread is a mould.
+- **Bacteria**: Microbes made of one single cell, most of whom do no harm and many of whom help. *e.g.* Bacteria in curd turn milk into curd, and other bacteria can cause a sore throat.
+- **Virus**: A tiny package of genes, much smaller than a bacterium, that multiplies only inside the cells of other living beings. *e.g.* A common cold is caused by a virus, so antibiotics do nothing against it.
+- **Germ**: A microbe who can make people ill. *e.g.* A cold is caused by a virus and typhoid by bacteria, and both are germs.
+- **Antibiotic**: A substance that kills bacteria or stops them from growing, which does nothing against a virus. *e.g.* Penicillin comes from a mould.
 - **Resistant**: Not killed or stopped by a medicine that works on others of the same kind. *e.g.* A resistant germ survives a medicine that kills the other germs.
-- **Natural selection**: The process by which kinds of living beings who leave more young become more common over many generations. *e.g.* Weeds that survive a spray leave more young, so weeds in a sprayed field become harder to kill.
+- **Natural selection**: The way those who survive and leave more young become more common over many generations. *e.g.* Weeds that survive a spray leave more young, so weeds in a sprayed field become harder to kill.
 - **Mutation**: A small change in the genes of a living being, made when genes are copied. *e.g.* Among millions of bacteria, one may have a mutation that helps her survive a medicine.
-- **Plasmid**: A small ring of genes that a bacterium can hand to a neighbour. *e.g.* A plasmid can carry a gene for resisting an antibiotic from one bacterium to another.
-- **Antimicrobial resistance**: The loss of power of medicines against germs, including bacteria, viruses, fungi and parasites. *e.g.* Kerala has a state plan against antimicrobial resistance, called KARSAP.
-- **Bacteriophage**: A virus that infects only bacteria. *e.g.* Bacteriophages are found in sewage and rivers, wherever bacteria live.
-- **Protein**: A molecule that does a job inside a cell or body, such as building, carrying or mending. *e.g.* Venom holds many proteins, and each is fitted to one job.
-- **Receptor**: A gate on the surface of a cell where a message or a chemical arrives. *e.g.* A receptor on a muscle cell is where a nerve's message arrives.
-- **Antivenom**: A medicine made to counter snake venom, given in a hospital. *e.g.* Indian antivenom works against four kinds of snake and is given only by doctors.
-- **Enzyme**: A molecule that speeds up one change inside a living being, such as breaking a chemical apart. *e.g.* In cassava, an enzyme breaks a chemical apart and releases cyanide when the root is cut.
-- **Cyanide**: A fast poison that cassava releases from a chemical in its cells when the root is cut or grated. *e.g.* Cassava is peeled, grated, soaked and cooked to remove the cyanide.
-- **Food chain**: Who eats whom, such as plants, insects, fish and birds. *e.g.* In a pond, plants feed small animals, who feed fish, who feed a heron.
-- **Biomagnification**: The build-up of a poison at each step along a food chain. *e.g.* A poison that does not break down is found in higher amounts in a bird at the top of a pond's chain.
-- **Pollution**: Harmful substances put into the air, water or soil. *e.g.* Smoke from burning waste in a street is air pollution.
-- **Groundwater**: Water held in the rock and soil under the ground, which wells and hand pumps draw up. *e.g.* A hand pump brings up groundwater from a well.
-- **Arsenic**: A poison that occurs naturally in some rocks and mud, with no colour, smell or taste in water. *e.g.* Some tube wells in Bengal held arsenic that nobody could see or taste.
-- **Particle**: A very tiny bit of matter. *e.g.* A grain of smoke is a particle many times thinner than a hair.
-- **PM2.5**: Particles in the air smaller than 2.5 micrometres across. A micrometre is a thousandth of a millimetre. *e.g.* A hair is about 70 micrometres thick, so a PM2.5 particle is about thirty times thinner.
-- **Helpline**: A telephone service staffed by trained people who advise at any hour. *e.g.* India has a national poisons helpline run from AIIMS in Delhi on 1800 116 117, free of charge.
+- **Gene**: One instruction in a living cell, such as the instruction for resisting a medicine. *e.g.* A bacterium may carry a gene that lets her survive one antibiotic.
+- **Colony**: A spot on a dish made of millions of bacteria who all grew from one bacterium. *e.g.* On Esther Lederberg's dishes, each colony was a tiny round spot of bacteria.
+- **Plasmid**: A small ring of genes that a bacterium can copy and hand to a neighbour. *e.g.* A plasmid can carry a gene for resisting an antibiotic from one bacterium to another.
+- **Antimicrobial resistance**: The loss of power of medicines against germs of every kind, such as bacteria, viruses and fungi. *e.g.* Kerala has a state plan against antimicrobial resistance, called KARSAP.
+- **Bacteriophage**: A virus who infects only bacteria, also called a phage. *e.g.* Bacteriophages are found in sewage and rivers, wherever bacteria live.
+- **Protein**: A large molecule made by living cells, each kind with its own shape and its own job. *e.g.* Venom holds many proteins, and each is fitted to one job.
+- **Receptor**: A place on a cell where a message or a chemical arrives and fits, as a key fits a lock. *e.g.* A receptor on a muscle cell is where a nerve's message arrives.
+- **Evolve**: To change slowly over many generations. *e.g.* Venom evolved separately in snakes, scorpions, jellyfish and cone snails.
+- **Drug lead**: A substance that may be developed into a medicine. *e.g.* A protein from the saliva of a Gila monster became a lead for a diabetes medicine.
+- **Antivenom**: A medicine that sticks to venom in the blood and stops it acting, given only in a hospital. *e.g.* Indian antivenom works against four kinds of snake and is given only by doctors.
+- **Defence chemical**: A substance that a living being makes to harm or drive off those who eat or attack her. *e.g.* The aak plant has milky sap that harms the heart muscle of many animals.
+- **Cyanide**: A fast-acting poison that cassava gives off from a substance in her cells when the root is cut or grated. *e.g.* Cassava is peeled, grated, soaked and cooked to remove the cyanide.
+- **Food chain**: The order of who eats whom, such as water plants, small fish and a kingfisher. *e.g.* In a pond, plants feed small animals, who feed fish, who feed a heron.
+- **Biomagnification**: The build-up of a poison at each link of a food chain. *e.g.* A poison that does not break down is found in higher amounts in a bird at the top of a pond's chain.
 - **Carrion eater**: An animal who eats the bodies of animals that have died. *e.g.* Vultures are carrion eaters and help keep villages clean.
-- **Safety limit**: A number, set by a group of experts, for the most of a substance that is allowed in something such as drinking water or air. *e.g.* A country sets a limit for lead in drinking water.
-- **Precautionary principle**: The idea of acting at the first sign of harm, even when proof is thin. *e.g.* Some people say we should ban a chemical at the first sign of harm, even before proof is complete.
-- **Evidence**: What we observe or measure that helps us decide whether an idea is true. *e.g.* Counting sprouts on four plates is evidence about what each leaf water does.
+- **Groundwater**: Water held in the soil and rock under the ground, which wells and hand pumps bring up. *e.g.* A hand pump brings up groundwater from a well.
+- **Arsenic**: A poison found naturally in some rocks and sands, with no colour, smell or taste in water. *e.g.* Some tube wells in Bengal held arsenic that nobody could see or taste.
+- **Particle**: A very tiny bit of matter. *e.g.* A grain of smoke is a particle many times thinner than a hair.
+- **PM2.5**: Particles in the air smaller than 2.5 micrometres across. *e.g.* A hair is about 70 micrometres thick, so a PM2.5 particle is about thirty times thinner.
+- **Micrometre**: One thousandth of a millimetre. *e.g.* A human hair is about 70 micrometres thick.
+- **Industrial disaster**: A harmful event caused by the running of a factory, such as a leak of poisonous gas. *e.g.* The gas leak at Bhopal in 1984 was an industrial disaster.
+- **Helpline**: A telephone service where trained people advise at any hour. *e.g.* India has a national poisons helpline run from AIIMS in Delhi on 1800 116 117, free of charge.
+- **First aid**: What people nearby do in the first minutes to keep a hurt person safe until a doctor takes over. *e.g.* After a snakebite, first aid is keeping the person still and calm and getting to hospital fast.
 - **Pressure**: The push of air or water on a surface. *e.g.* Deep in a swimming pool you feel the pressure of the water on your ears.
-- **Germination**: The start of a seed's growth, when a tiny root first pushes out. *e.g.* A moong seed on a damp cloth shows a tiny white root by the second day.
+- **Evidence**: What we observe or measure that helps us decide whether an idea is true. *e.g.* Counting sprouts on four plates is evidence about what each leaf water does.
+- **Safety limit**: The most of a substance that experts allow in something such as drinking water or air. *e.g.* A country sets a limit for lead in drinking water.
 
 ## Explanations
 ### A medicine and a poison are both named for what a substance does inside a body · *defined*
@@ -491,17 +500,17 @@ A boat horn sounded out on the backwater. Nirmala wiped her hands on her cloth a
   - Note: This is a model. In real life, resistant bacteria are rare, and other changes and plasmids matter too.
   - Think: If medicines are used only when needed, what happens to the dark bean?
 ### a2 · A poison that grows along the chain: paper cups and red dots (20 min)
-- **record:** Draw the chain with boxes for plankton, fish and heron. Write how many red dots each holds.
+- **record:** Draw the chain with boxes for plankton, fish and kingfisher. Write how many red dots each holds.
 - **a2s1 (5 min)**  
   *Parent does:* Draw one red dot on each of 16 paper chits. Put them in a pile. Each chit is a tiny water animal that carries a little of a poison that does not break down.  
-  *Parent says:* How many dots do you think a heron will carry at the end? Why?  
+  *Parent says:* How many dots do you think a kingfisher will carry at the end? Why?  
   *Child mode:* Draw 16 red dots on 16 chits. Put them in a pile.
   - Note: Choose a poison that does not break down, as DDT does. This is a model. In a real pond the amounts depend on many things.
 - **a2s2 (8 min)**  
-  *Parent does:* Each fish cup eats 4 chits. Put 4 chits in each of the 4 cups. Count the dots in one fish cup. Then the heron's bowl eats all 4 cups: tip them all into it.  
-  *Parent says:* How many dots does one fish carry? How many does the heron carry? Which animal carries the most?  
+  *Parent does:* Each fish cup eats 4 chits. Put 4 chits in each of the 4 cups. Count the dots in one fish cup. Then the kingfisher's bowl eats all 4 cups: tip them all into it.  
+  *Parent says:* How many dots does one fish carry? How many does the kingfisher carry? Which animal carries the most?  
   *Child mode:* Put 4 chits in each fish cup. Tip all the fish cups into the bowl. Count the dots.
-  - Ask: Why does the heron carry the most poison? (good: Each fish carries what she ate, and the heron eats many fish.; The poison adds up at each step along the chain.)
+  - Ask: Why does the kingfisher carry the most poison? (good: Each fish carries what she ate, and the kingfisher eats many fish.; The poison adds up at each step along the chain.)
 - **a2s3 (7 min)**  
   *Parent does:* Talk about what the model shows and what it leaves out. Then think about DDT in the story of Rachel Carson, and about a medicine called diclofenac that poisoned vultures.  
   *Parent says:* Why might a poison that is safe for one animal still harm one at the top of the chain?  
@@ -582,109 +591,109 @@ A boat horn sounded out on the backwater. Nirmala wiped her hands on her cloth a
   - Think: What else keeps a child safe around a cleaning liquid besides a label?
 
 ## Worksheets
-### Medicines, poisons and resistance (core) (core, 15 questions)
-1. (mcq) A scientist tests 96 substances at once on a plate with 96 small wells. Why?  
-   Options: To make one medicine / To test many candidates against one question quickly / To mix them all / To keep them safe  
-   **Answer:** To test many candidates against one question quickly. *Why:* Screening tests many substances against one question, and most drop out. A plate of wells makes it fast.
-2. (fill) Water is a ____, because every substance is one.  
-   **Answer:** ['chemical']. *Why:* Every substance, from water to venom, is a chemical. Natural and safe are different ideas.
-3. (truefalse) Honey is natural, so it is safe for every baby.  
-   **Answer:** False. *Why:* False. Honey is natural and it is not safe for a baby under one year. Natural does not mean safe.
-4. (sort) Sort each action by whether it helps slow resistance or speeds it up.  
-   **Answer:** using an antibiotic only when a doctor says so → Helps slow resistance; sharing leftover tablets → Speeds resistance; handwashing in a hospital → Helps slow resistance; asking for an antibiotic for a cold caused by a virus → Speeds resistance; a vaccine that prevents an infection → Helps slow resistance. *Why:* Each use of an antibiotic gives rare resistant germs a chance. Fewer infections mean fewer antibiotics are used.
-5. (match) Match each to what it does.  
-   **Answer:** cobra venom → blocks the receptors on muscles; Russell's viper venom → acts mostly on blood clotting; the platypus male → has a venom spur on the hind leg; a cone snail → harpoons a fish with a venom that stops it moving. *Why:* Each venom is a mixture of proteins fitted to a job. Different animals have different tools.
-6. (order) Put these in the order in which resistance spreads in a crowd of germs.  
-   **Answer:** ['A few germs carry a change by chance', 'The medicine kills the others', 'The survivors have all the food and room', 'The survivors copy themselves and carry the change']. *Why:* The change is there first. The medicine removes the others. The survivors then multiply.
-7. (write) Why is a medicine that fails its tests not a waste?  
-   **Answer:** Each failed test removes a substance that does nothing or does harm, so only the good ones go on. Failure is part of how a good medicine is found.. *Why:* Most substances drop out at each step, and that protects people.
-8. (draw) Draw a food chain from a pond to a bird. Show a poison building up as dots at each step.  
-   **Answer:** A chain of plankton, small fish and a bird, with a few dots in the first, more in the second and the most in the bird.. *Why:* A poison that does not break down adds up at each step because each animal carries what she ate.
-9. (perspective) Who should gain when a healer's plant becomes a medicine?  
-   **Answer:** Answers vary. A strong answer weighs more than one view and gives a reason. Scientists, communities and companies still argue about this.. *Why:* No view is marked right, because people still disagree.
-10. (mcq) Someone may have swallowed a cleaning liquid. What is the best first step?  
-   Options: Tell a grown-up, call 112 or the helpline and take the container / Make them vomit / Give them milk / Wait and watch  
-   **Answer:** Tell a grown-up, call 112 or the helpline and take the container. *Why:* Treatment is given by a doctor. Making a person vomit or giving a drink can do harm.
-11. (truefalse) Most snakes in India are harmful to people.  
-   **Answer:** False. *Why:* False. India has about 300 kinds of snakes and most are harmless to people. A few cause most serious bites.
-12. (fill) One bacterium that splits every 20 minutes makes ____ bacteria after 3 hours.  
-   **Answer:** ['512']. *Why:* 3 hours is 9 splits of 20 minutes, and 2 to the power 9 is 512.
-13. (count) Bacteria split every 20 minutes. How many bacteria from one after 2 hours?  
-   **Answer:** 64. *Why:* 2 hours is 6 splits, and 2 to the power 6 is 64.
-14. (odd) Odd one out: arsenic in a well, kitchen smoke, diclofenac in cattle, or a cup of safe tap water.  
-   **Answer:** The cup of plain tap water, because the others are poisons that reached beings by an unseen route.. *Why:* Plain tap water from a safe supply is not a poison. The other three each harmed beings far from where they began.
-15. (mcq) Why is it unsafe to keep half a course of tablets for the next illness?  
-   Options: Tablets go bad in a day / They are always too strong / A medicine is chosen for one illness and one person / They do not work twice  
-   **Answer:** A medicine is chosen for one illness and one person. *Why:* The right medicine depends on the illness and the person. Leftovers may be wrong or may give resistant germs a chance.
-### Testing, resistance and poisons that travel (stretch) (stretch, 15 questions)
-1. (count) A lab tests 5,000 substances. Only one in every hundred passes the first test. How many go on to the next test?  
-   **Answer:** 50. *Why:* 5,000 ÷ 100 = 50. Most substances drop out at the first step.
-2. (mcq) A leaf water slows moong seeds in your test. What is the best thing to say?  
-   Options: The leaf is a poison / It slowed seeds here, and people are not tested / The leaf is safe for people / All leaves slow seeds  
-   **Answer:** It slowed seeds here, and people are not tested. *Why:* A test shows what happened to the test beings. Seeds are not people, so the result does not tell us about safety for people.
-3. (truefalse) Resistance is made by the medicine.  
-   **Answer:** False. *Why:* False. A few resistant germs are already there by chance. The medicine removes the rest and the survivors multiply.
-4. (fill) In replica plating, colonies grew in the same places on each new dish, so resistant bacteria existed ____ the medicine arrived.  
-   **Answer:** ['before']. *Why:* Colonies in the same places on dishes that held a medicine showed that resistance came first.
-5. (sort) Sort each venom by what it mostly acts on.  
-   **Answer:** cobra venom → Mostly nerves; Russell's viper venom → Mostly blood; banded krait protein used to study nerve gates → Mostly nerves; a venom that makes blood clot and then fail to clot → Mostly blood. *Why:* Venoms are mixtures of proteins, each fitted to a job. Some act on nerves and some on blood.
-6. (match) Match each poison to the place it harmed.  
-   **Answer:** arsenic → tube wells in Bengal; diclofenac → vultures in India; methyl isocyanate → Bhopal in 1984; PM2.5 smoke → city air and kitchens. *Why:* Each poison reached beings by a route that nobody could see at first.
-7. (order) Put these in the order a poison builds up in a pond.  
-   **Answer:** ['A chemical reaches the pond water', 'Tiny animals take up a little of it', 'Fish eat many tiny animals', 'A bird eats many fish and carries the most']. *Why:* The amount carried grows at each step, since each animal carries what she ate.
-8. (write) Why is it not fair to say that bacteria learned to resist a medicine? Use variety, survival and copying.  
-   **Answer:** Among millions of bacteria, a very few have a change by chance. The medicine kills the others, so those survive and copy themselves. Nothing teaches them.. *Why:* Resistance is selection from variety, not learning.
-9. (write) Wells in Bengal were dug for germ-free water, and some held arsenic. What should be done before building a water source?  
-   **Answer:** Test the water for harmful substances, test it again over the years, and ask the people who will use it.. *Why:* A good aim can still bring harm that nobody foresaw, so checking matters.
-10. (draw) Draw a shelf at home where medicines and cleaning liquids are kept safely.  
-   **Answer:** A high shelf with closed lids, labelled bottles in their own containers and a card with 112 beside it.. *Why:* High, closed and in their own containers keeps poisons away from small children.
-11. (perspective) DDT harmed birds and also saved lives from malaria. What should be done?  
-   **Answer:** Answers vary. A strong answer notes both the harm and the benefit and asks what else could be used.. *Why:* The debate continues. Both sides have evidence.
-12. (mcq) Why might antivenom made from snakes in one region work less well in another?  
-   Options: Venom of one kind can differ from place to place / Antivenom is always weak / Snakes forget their venom / Venom is the same everywhere  
-   **Answer:** Venom of one kind can differ from place to place. *Why:* Researchers have found that Russell's viper venom varies across India, so antivenom is still being improved.
-13. (truefalse) A snakebite that looks small can be treated at home with herbs or a stone placed on it.  
-   **Answer:** False. *Why:* False. Herbs and stones do not remove venom, and venom can act later. Keep the person calm and still and go to hospital at once.
-14. (count) One in a million bacteria survives a medicine. A body has a billion bacteria. How many survivors?  
-   **Answer:** 1000. *Why:* 1,000,000,000 ÷ 1,000,000 = 1,000 survivors to begin with.
-15. (odd) Which is the odd one out? Peeling cassava, soaking it, boiling it, tasting it raw to check.  
-   **Answer:** Tasting it raw to check, because the other three remove the poison and this one risks it.. *Why:* Nobody tastes to check. A poison does not have to taste bad.
+### What a medicine and a poison are, and how germs resist (core) (core, 15 questions)
+1. (mcq) Grapes are a snack for people and are poisonous to dogs. What does this show?  
+   Options: Grapes are a poison / Dogs cannot eat / What a substance does depends on whose body it enters / Natural things are always safe  
+   **Answer:** What a substance does depends on whose body it enters. *Why:* A substance helps or harms depending on whose body, how much and how it gets in.
+2. (fill) A ____ is a substance that harms a body.  
+   **Answer:** ['poison', 'toxin']. *Why:* A poison harms a body. A medicine is a substance that helps one. Both words name what happens when a substance meets a body.
+3. (truefalse) Water is a chemical.  
+   **Answer:** True. *Why:* True. Every substance is a chemical, including the water you drink.
+4. (sort) Sort each one into natural or made by people.  
+   **Answer:** honey → Natural substance; a cobra's venom → Natural substance; chlorine added to tap water → Made by people; an aspirin tablet from a factory → Made by people; a poison in a wild mushroom → Natural substance. *Why:* Where a substance comes from does not change what it is. Some natural substances are deadly, and some made ones are very safe.
+5. (match) Match each word to its meaning.  
+   **Answer:** screening → testing thousands of substances for one useful thing; clinical trial → a careful test in people who have agreed to take part; regulator → an official body that checks tests before a medicine is sold; traditional remedy → a treatment handed down among healers and families. *Why:* A remedy becomes a tested medicine only after screening and trials, and a regulator checks the results.
+6. (order) Put the path of a new medicine in order.  
+   **Answer:** ['Thousands of substances are screened', 'A few are tested again and again', 'Tests are done in animals', 'Clinical trials are done in people', 'The regulator approves it']. *Why:* Most substances drop out at each stage. The whole path often takes ten years or more.
+7. (mcq) Why do antibiotics do nothing for a cold?  
+   Options: A cold is caused by a virus, and antibiotics act on bacteria / Colds are too mild / Antibiotics work only in hospitals / Viruses are bigger than bacteria  
+   **Answer:** A cold is caused by a virus, and antibiotics act on bacteria. *Why:* Viruses are different from bacteria, and a medicine that stops bacteria does nothing to a virus.
+8. (write) In two sentences, explain why an antibiotic that once worked may stop working. Use the words variety, survive and copy.  
+   **Answer:** Copies of bacteria are not perfect, so there is variety, and a rare few can survive the antibiotic. The survivors copy themselves and soon nearly all the bacteria are resistant.. *Why:* The medicine removes the others, and the few who can survive fill the space.
+9. (draw) Draw a dish of bacteria before the medicine, just after it, and after the survivors have multiplied. Colour the survivors.  
+   **Answer:** Three dishes. The first has many light bacteria and one dark one. The second has only the dark one. The third is full of dark bacteria.. *Why:* The medicine picks out the resistant bacteria, and they multiply.
+10. (perspective) Who should gain when a healers' plant becomes a medicine that is sold?  
+   **Answer:** Answers vary. A strong answer weighs both views and notes that people still argue about who spoke for all the Kani.. *Why:* Laws now try to protect such knowledge, and the argument is not over.
+11. (mcq) Someone has swallowed a cleaning liquid by mistake. What is the first thing to do?  
+   Options: Make them vomit / Give salt water / Wait to see if they get sick / Tell a grown-up at once and call 112 or the poisons helpline  
+   **Answer:** Tell a grown-up at once and call 112 or the poisons helpline. *Why:* A person can look well for hours and still need a doctor. Making a person vomit can do harm. Only a doctor decides the treatment.
+12. (truefalse) A person who swallowed something harmful but looks well does not need a doctor.  
+   **Answer:** False. *Why:* False. They may look well for hours and still need a doctor at once.
+13. (fill) The free poisons helpline at AIIMS in Delhi is 1800 ____ ____.  
+   **Answer:** ['116 117', '116117']. *Why:* The national poisons helpline is 1800 116 117, and the call is free. For any emergency in India, call 112.
+14. (count) One bacterium splits into two every 20 minutes. How many bacteria come from one after 1 hour?  
+   **Answer:** 8. *Why:* In 1 hour there are 3 splits, and 2 × 2 × 2 = 8.
+15. (odd) Odd one out: leave an unknown substance alone, never taste it, sniff it closely, tell a grown-up.  
+   **Answer:** Sniff it closely, because you never smell closely or taste an unknown substance.. *Why:* A poison does not have to taste or smell bad, so the safe step is to tell a grown-up and leave the substance alone.
+### Healers' plants, resistance, venom and poisons that travel (stretch) (stretch, 15 questions)
+1. (mcq) In 1987 Kani guides shared their knowledge of arogyapacha with scientists. What is still argued?  
+   Options: Whether the plant exists / Whether the sharing was fair, and who spoke for all the Kani / Whether the plant is a tree / Whether the Kani live in hills  
+   **Answer:** Whether the sharing was fair, and who spoke for all the Kani. *Why:* A tonic was made and the garden gave half the money to a trust run by the Kani. People still argue about whether this was fair.
+2. (mcq) Careful tests showed that sarpagandha, a root used by healers, lowers high blood pressure. What does this show?  
+   Options: Every healers' root lowers blood pressure / Healers cannot be trusted / Tests are not needed for plants / A healers' remedy becomes a tested medicine only after careful tests  
+   **Answer:** A healers' remedy becomes a tested medicine only after careful tests. *Why:* The remedy pointed the way and tests did the rest. A remedy that has not been through trials is still untested.
+3. (truefalse) An antibiotic makes bacteria resistant by teaching them how to survive it.  
+   **Answer:** False. *Why:* False. A few were resistant already. The medicine removes the others and the few multiply.
+4. (fill) Colonies grew in the same places on every dish because resistant bacteria were there ____ the medicine.  
+   **Answer:** ['before']. *Why:* The first dish had never met the antibiotic, yet the colonies in those same places were already resistant.
+5. (sort) Sort each action by whether it helps slow resistance.  
+   **Answer:** handwashing and clean hospital wards → Helps slow resistance; taking an antibiotic for a cold → Does not help; vaccines that prevent infections → Helps slow resistance; sharing leftover tablets with a friend → Does not help; keeping medicines made in factories out of rivers → Helps slow resistance. *Why:* Every use of an antibiotic gives the rare resistant bacteria their chance, so fewer infections and careful use both help.
+6. (match) Match each word to what it means.  
+   **Answer:** plasmid → a small ring of genes passed to a neighbour; colony → a spot of millions of bacteria from one bacterium; bacteriophage → a virus who infects only bacteria; antimicrobial resistance → medicines losing power against germs of every kind. *Why:* Plasmids let resistance spread sideways, and phages are one of three places scientists search for new treatments.
+7. (order) Put these steps in the order they happen.  
+   **Answer:** ['Copies of bacteria are not perfect, so there is variety', 'A rare few can survive the antibiotic', 'The medicine removes the many others', 'The survivors multiply and pass on the change']. *Why:* Each step follows from the one before. Nobody planned it.
+8. (write) A cobra's venom acts mostly on nerves, and a Russell's viper's on blood. What does this tell you about snakebite and antivenom?  
+   **Answer:** No two kinds of snakebite are alike. India's antivenom is made against four snakes, so it does not work against every snake, and venom differs from region to region.. *Why:* Scientists are working on antivenoms that cover more snakes and every region.
+9. (write) Why do scientists search venoms for medicines, and why is venom itself never given as a medicine?  
+   **Answer:** Each venom protein acts on one exact part of a body, as a good medicine must. But venom is a mixture, so a medicine is made as one measured and tested copy in a factory.. *Why:* Only a small share of the world's venoms have been studied.
+10. (draw) Draw a sprayed pond's food chain, from water animals to kingfisher. Show the poison building up.  
+   **Answer:** Three boxes joined by arrows. A few red dots in the water animals, more in the fish and the most in the kingfisher.. *Why:* A poison that does not break down adds up at each step along a food chain.
+11. (perspective) Should DDT be used inside homes where malaria is common?  
+   **Answer:** Answers vary. A strong answer weighs lives saved against harm to birds. It notes that nets and clearing standing water also protect people, so the best choice depends on the place.. *Why:* Scientists and health workers still argue about this.
+12. (mcq) Why are PM2.5 particles more harmful than bigger dust?  
+   Options: They are smaller, so they pass deep into the lungs and blood / They are hotter / They have a strong smell / They are bigger  
+   **Answer:** They are smaller, so they pass deep into the lungs and blood. *Why:* PM2.5 particles are about thirty times thinner than a human hair. They get past the nose and throat.
+13. (count) A micrometre is one thousandth of a millimetre. How many micrometres are in 2 millimetres?  
+   **Answer:** 2000. *Why:* Each millimetre holds 1,000 micrometres, so 2 millimetres hold 2,000.
+14. (truefalse) India's antivenom works against every snake in India.  
+   **Answer:** False. *Why:* False. It is made against four snakes. It does not work against every snake, such as the hump-nosed pit viper.
+15. (odd) Odd one out: DDT in a kingfisher, mercury in a shark, arsenic in a well, DDT in an egg.  
+   **Answer:** Arsenic in a well, because it comes from the ground itself and not up a food chain.. *Why:* The others are poisons that build up from one link of a food chain to the next.
 ### Evidence, doubt and who decides (challenge) (challenge, 15 questions)
-1. (mcq) A company says its plant extract passed one test on cells, so it is a proven medicine. What is missing?  
-   Options: A bigger bottle / Nothing, one test is enough / A good advertisement / Tests on animals and then on people, step by step  
-   **Answer:** Tests on animals and then on people, step by step. *Why:* A medicine passes many rounds of tests. A single test on cells is only the first step.
-2. (mcq) The same resistant germ is found in a river and in a patient. What may have happened?  
-   Options: Resistance genes can pass between bacteria through water, soil and guts / Rivers make germs resistant / The patient caused the river's germs / It is only luck  
-   **Answer:** Resistance genes can pass between bacteria through water, soil and guts. *Why:* Bacteria can hand each other resistance genes. Water and guts help them travel.
-3. (truefalse) Giving antibiotics to farm animals to make them grow faster is proven harmless to people.  
-   **Answer:** False. *Why:* False. Many public health scientists say it may help resistance spread, and some farm groups disagree. It is still debated.
-4. (fill) Biomagnification is the build-up of a poison at each step of the food ____.  
-   **Answer:** ['chain']. *Why:* Each animal carries what she ate, so a poison can build up along the chain.
-5. (write) A friend says, 'Chemical-free food is safer.' Reply with what you know.  
-   **Answer:** Everything is a chemical, including water. Natural things such as some mushrooms and cassava can be poisons. Safe or not depends on the substance, the amount and the body.. *Why:* Natural and safe are not the same, and chemical and harmful are not the same.
-6. (write) Explain why using a medicine on a large number of germs is a kind of selecting.  
-   **Answer:** The medicine kills the sensitive germs and leaves the rare resistant ones, who have all the room. So only the resistant ones copy themselves.. *Why:* This is natural selection acting on variety that was already there.
-7. (draw) Draw how a medicine given to cattle can reach a vulture.  
-   **Answer:** Cattle treated with a medicine, then a dead animal in a field, then a vulture feeding, with arrows between them.. *Why:* A medicine safe for cattle can harm a vulture who eats the body.
-8. (perspective) Who should decide the safe level of a poison in air or water?  
-   **Answer:** Answers vary. A strong answer weighs evidence, costs and fairness, and names whose voice is missing.. *Why:* Experts and communities disagree, and no view is marked right.
-9. (order) Put these in order from fewest to most bacteria, starting from one that splits every 20 minutes.  
-   **Answer:** ['After 1 hour, 8', 'After 2 hours, 64', 'After 3 hours, 512', 'After 4 hours, 4,096']. *Why:* Each hour is 3 splits, which multiplies the number by 8.
-10. (mcq) Why do scientists say that most venoms are still unstudied and may hold medicines?  
-   Options: All venoms are alike / Venoms cannot be studied / Only a small share of venoms has been studied so far / All venoms are medicines  
-   **Answer:** Only a small share of venoms has been studied so far. *Why:* A venom is a library of proteins tested by evolution. Few have been read.
-11. (mcq) A kitchen is full of smoke from a cooking fire. What helps the most?  
-   Options: Cleaner fuel and better air flow / A cloth over the nose all day / Sitting nearer the fire / Closing every window  
-   **Answer:** Cleaner fuel and better air flow. *Why:* Cleaner sources and air flow matter more than masks. The source decides how much people breathe.
-12. (truefalse) If a person bitten by a snake looks well, hospital can wait.  
-   **Answer:** False. *Why:* False. Venom can act later. Keep the person calm and still and go to hospital at once.
-13. (count) A hair is 70 micrometres thick and a PM2.5 particle is 2.5. How many times thinner is the particle?  
-   **Answer:** 28. *Why:* 70 ÷ 2.5 = 28. The particle is about 28 times thinner than a hair, which the lesson rounds to about thirty.
-14. (write) Write what you would say in a 20-second call to 112 about a child who swallowed a medicine by mistake.  
-   **Answer:** Say where you are, who needs help, what happened, and what the container says. Say it slowly and clearly.. *Why:* The four things are place, person, what happened and the container.
-15. (mcq) Which question could a Leaf Screen answer?  
-   Options: Is this leaf safe to drink? / Does this leaf water slow sprouting moong seeds? / Is this leaf a medicine? / Will this leaf cure a child?  
-   **Answer:** Does this leaf water slow sprouting moong seeds?. *Why:* The test uses seeds and shows what happens to seeds. It cannot show what a leaf does to a person.
+1. (mcq) Paracelsus wrote in 1538 that the amount alone makes a thing not a poison. What do doctors add today?  
+   Options: The amount does not matter / Only the body matters / The body matters as much as the amount / Only natural things matter  
+   **Answer:** The body matters as much as the amount. *Why:* A baby, a grown-up, a dog and a vulture can respond differently to one substance.
+2. (mcq) Why do regulators ask for more tests when the evidence for a medicine is thin?  
+   Options: An unsafe medicine can do more harm than waiting / Tests are fun / Doctors like delay / Patients like to wait  
+   **Answer:** An unsafe medicine can do more harm than waiting. *Why:* They weigh each medicine's help against its harm. Groups of patients argue for faster testing, because waiting costs lives.
+3. (truefalse) A 1997 US patent on turmeric was cancelled because Indian texts showed the use was old.  
+   **Answer:** True. *Why:* True. India's Traditional Knowledge Digital Library now lists old recipes so that patent offices can check them.
+4. (fill) Each venom protein acts on one exact part of a body, which is just what a good ____ must do.  
+   **Answer:** ['medicine', 'drug']. *Why:* That is why scientists search venoms for drug leads.
+5. (write) A farm gives antibiotics to healthy animals. Give one reason for and one reason against.  
+   **Answer:** For: farmers say antibiotics keep animals healthy and protect their income. Against: public health doctors say farm use is a major source of resistance and should be limited to sick animals.. *Why:* Both views are real. Clean housing, vaccines and support can help farmers use fewer.
+6. (write) Wells were dug in Bengal to give germ-free water, and some held arsenic. What does this teach about projects made to help?  
+   **Answer:** A project made to help can bring a harm that nobody foresaw. Wells should be tested and marked, and people should be listened to.. *Why:* The wells were sunk to help and brought a harm nobody had foreseen.
+7. (draw) Draw a card for the fridge with the two emergency numbers and three things never to do.  
+   **Answer:** A card with 112 and 1800 116 117 in big numbers. Three lines: do not make the person vomit, do not cut or tie a snakebite, do not give salt water or anything to eat or drink.. *Why:* Writing down numbers and what not to do helps people act well in an emergency.
+8. (perspective) Should medicines that save lives be owned?  
+   **Answer:** Answers vary. A strong answer weighs cost and access, and may name patients as missing.. *Why:* The argument is not over.
+9. (order) A person is bitten by a snake. Put these in the best order.  
+   **Answer:** ['Tell a grown-up and call 112', 'Keep the person calm and as still as possible', 'Take off rings, bangles and tight shoes near the bite', 'Go straight to a hospital that has antivenom']. *Why:* Movement spreads venom sooner, and the limb may swell. Doctors treat by the signs they see.
+10. (mcq) In 2009 a resistance gene was named NDM-1, after New Delhi. Why did India object?  
+   Options: The gene is found only in Delhi / Gene names are never allowed / Delhi has no hospitals / It is found in many places, and a place name blames people  
+   **Answer:** It is found in many places, and a place name blames people. *Why:* The World Health Organization later advised that new diseases should not be named after places.
+11. (mcq) A mongoose's muscle receptors have a slightly different shape. What does this do?  
+   Options: It makes her faster than a cobra / A cobra's nerve venom hardly sticks to them / It makes her safe from every snake / It makes her venomous  
+   **Answer:** A cobra's nerve venom hardly sticks to them. *Why:* Even so, a bite can kill a mongoose. A meeting of a cobra and a mongoose is dangerous for both.
+12. (truefalse) After a snakebite, a tight band above the bite stops the venom.  
+   **Answer:** False. *Why:* False. A tight band cuts off the blood and can damage the limb. It does not stop the venom.
+13. (count) One bacterium in a million survives a medicine. In 100 million bacteria, how many survive?  
+   **Answer:** 100. *Why:* 100,000,000 ÷ 1,000,000 = 100. A small number of survivors becomes many once the others are gone.
+14. (odd) Odd one out: peel and boil cassava, pour away the first water, soak and boil rajma, taste the raw root.  
+   **Answer:** Taste the raw root to check it, because these foods are never tasted raw.. *Why:* Old recipes are safety methods. A child never tastes these foods raw.
+15. (write) A healer's recipe says a plant cures malaria. Why would a scientist test it first?  
+   **Answer:** A remedy is not a tested medicine until its useful substance is found and passes trials. Tu Youyou's team tested about two thousand recipes, and one plant worked in some tests and failed in others.. *Why:* The old recipe pointed the way, and testing did the rest.
 
 ## Videos
 - **The accident that changed the world** (Allison Ramsey and Mary Staicu | TED-Ed, 5 min) id `CNbnLgetqHs`: To see how a mould that stopped germs growing became a medicine that saved millions. *Check:* 
@@ -692,48 +701,42 @@ A boat horn sounded out on the backwater. Nirmala wiped her hands on her cloth a
 - **Poison vs. venom: What's the difference?** (Rose Eveleth | TED-Ed, 4 min) id `KnJ4_xRfxpA`: To see the difference between a poison and a venom, and how living beings use each. *Check:* 
 
 ## Quiz
-1. (mcq) Most substances tested for a medicine drop out along the way. Why is this useful?  
-   Options: Each test removes ones that do nothing or do harm / It keeps the price high / It wastes everyone's time / It makes the rest stronger  
-   **Answer:** Each test removes ones that do nothing or do harm. *Why:* Tests protect people by removing the useless and the harmful ones before a medicine is sold.
-2. (mcq) Why are substances tested on cells and animals before people?  
-   Options: Animals are the same as people / Cells are cheaper to feed / People do not matter / To remove harmful ones before anyone is at risk  
-   **Answer:** To remove harmful ones before anyone is at risk. *Why:* Early tests remove the substances that do harm. Each step is done before the next, with doctors watching closely.
-3. (mcq) A shopkeeper says a leaf juice is safe because it is natural. What is the best reply?  
-   Options: Natural things can be poisons, and only tests show / Natural means safe / Everything natural is a medicine / Only factory things are safe  
-   **Answer:** Natural things can be poisons, and only tests show. *Why:* Natural does not mean safe. Some of the most poisonous substances are natural.
-4. (mcq) Aspirin began in willow bark, and tablets are made in factories. What does this show?  
-   Options: Factory medicine is always worse / The same substance can come from a plant or from a factory / Willow bark is always safe / They are different substances  
-   **Answer:** The same substance can come from a plant or from a factory. *Why:* What matters is what a substance does in a body, not where it comes from.
-5. (mcq) A few bacteria in a million survive an antibiotic. Why do they become many?  
-   Options: They grow stronger by being hit / The medicine feeds them / The others die, leaving food and room for them to copy themselves / The medicine teaches them to resist  
-   **Answer:** The others die, leaving food and room for them to copy themselves. *Why:* The medicine removes rivals, and the survivors copy themselves with the change. Nothing teaches them.
-6. (mcq) Does an antibiotic teach bacteria to resist it?  
-   Options: Yes, they learn the medicine / No, a few were resistant already, and the medicine picks them out / Yes, they get used to it / No, because resistance is a myth  
-   **Answer:** No, a few were resistant already, and the medicine picks them out. *Why:* Resistance is already there by chance. The medicine only selects.
-7. (mcq) Which helps most to slow resistance?  
-   Options: Use antibiotics only when a doctor says, and prevent infections / Taking antibiotics for every cold / Keeping leftovers for next time / Using more each time  
-   **Answer:** Use antibiotics only when a doctor says, and prevent infections. *Why:* Every use gives resistant germs a chance, so fewer uses and fewer infections help.
-8. (mcq) A cold is caused by a virus. Why will an antibiotic not help?  
-   Options: Viruses are too big / Antibiotics are too slow / The cold is too mild / Antibiotics act on bacteria and not on viruses  
-   **Answer:** Antibiotics act on bacteria and not on viruses. *Why:* A virus is a different kind of germ, so an antibiotic does nothing to it.
-9. (mcq) A cone snail's venom gave a medicine for severe pain. What does this show about venoms?  
-   Options: Venoms are all safe / A venom holds protein tools, and some become medicines / A venom can be eaten / Snails are medicines  
-   **Answer:** A venom holds protein tools, and some become medicines. *Why:* Each protein in a venom is fitted to one job. Some of those jobs help in medicine.
-10. (mcq) Venom evolved separately in snakes, spiders and snails. What does this suggest?  
-   Options: Only snakes need it / They share one ancestor with venom / Venom is a mistake / Venom is a useful tool that evolved many times  
-   **Answer:** Venom is a useful tool that evolved many times. *Why:* Different kinds of beings arrived at the same kind of tool by different routes.
-11. (mcq) A poison sprayed on a pond is found most in the heron at the top. Why?  
-   Options: Herons make the poison / Herons are bigger so they collect it / Each animal carries what she ate, so the amount builds up / The poison sinks to the bottom  
-   **Answer:** Each animal carries what she ate, so the amount builds up. *Why:* A poison that does not break down adds up at each step along the chain.
-12. (mcq) Wells dug to give germ-free water held arsenic that nobody could see or taste. What is the lesson?  
-   Options: Wells are always unsafe / A good aim can bring unforeseen harm, so test the water / Water from rivers is safer / Tasting water is a good test  
-   **Answer:** A good aim can bring unforeseen harm, so test the water. *Why:* Arsenic has no colour, smell or taste, so only a test shows it. Testing and checking is how harm is found.
-13. (mcq) Someone has swallowed a tablet by mistake and looks well. What should happen?  
-   Options: Give salt water / Wait to see if they get sick / Tell a grown-up at once and call 112 or the helpline / Hope it was a mild one  
-   **Answer:** Tell a grown-up at once and call 112 or the helpline. *Why:* A person can look well for hours and still need a doctor. Making a person vomit can do harm.
-14. (mcq) Which step should never be done after a snakebite?  
-   Options: Cutting the bite or tying it tightly / Going to hospital / Keeping the person calm / Keeping the person still  
-   **Answer:** Cutting the bite or tying it tightly. *Why:* Cutting, sucking and tying do harm and do not take out the venom. Calm, still and hospital is right.
+1. (mcq) A seller says her herbal powder cannot harm anyone because it is 'all natural'. Which reply is best?  
+   Options: She is right, because natural things are gentle / Only factory chemicals can be poisons / Powders are safe if they smell pleasant / Natural does not mean safe, and only careful testing can tell  
+   **Answer:** Natural does not mean safe, and only careful testing can tell. *Why:* Some of the strongest poisons known are natural. Where a substance comes from tells you nothing about its safety.
+2. (mcq) Chocolate is a treat for a person and can make a dog very ill. What does this show?  
+   Options: Chocolate is a poison for everyone / What a substance does depends on whose body it enters / Dogs are weaker than people / The amount never matters  
+   **Answer:** What a substance does depends on whose body it enters. *Why:* A substance helps or harms depending on whose body, how much and how it gets in. So medicine and poison name what happens when a substance meets a body.
+3. (mcq) Thousands of substances are tested and only a few reach the pharmacy. What best explains this?  
+   Options: Most drop out at each stage, doing nothing or harm / Scientists choose one by luck / The rest are kept secret / The rest cost too much  
+   **Answer:** Most drop out at each stage, doing nothing or harm. *Why:* Screening, tests in animals and trials in people each remove substances. Only about one in ten that reach trials in people is approved.
+4. (mcq) Tu Youyou read an old recipe that said to soak the plant in cold water. What did this help her see?  
+   Options: Boiling cooks a plant better / Old recipes are always wrong / Her team's strong heat might be destroying the useful substance / The recipe was written for another plant  
+   **Answer:** Her team's strong heat might be destroying the useful substance. *Why:* The old recipe pointed the way, and testing did the rest. In 1972 the team drew the substance out without strong heat.
+5. (mcq) Bacteria copy themselves, and the copies are not perfect. Why might a rare few survive an antibiotic?  
+   Options: The medicine teaches them / A rare few have a chance change that lets them survive it / They hide in the dish / They are bigger than the rest  
+   **Answer:** A rare few have a chance change that lets them survive it. *Why:* Among very many copies there is variety. By chance, a few may have a change that lets them survive. The medicine removes the others.
+6. (mcq) Velvet stamped from an untouched dish onto antibiotic dishes grew colonies in the same places. What does this show?  
+   Options: The antibiotic made the bacteria resistant / The velvet was resistant / Bacteria like velvet / Resistant bacteria were there before the medicine  
+   **Answer:** Resistant bacteria were there before the medicine. *Why:* The colonies in those places on the first dish were already resistant. The medicine only picked them out.
+7. (mcq) Which action helps most to slow resistance?  
+   Options: Preventing infections, and using antibiotics only when a doctor prescribes / Saving leftover tablets for next time / Sharing tablets with a friend who has the same cough / Taking antibiotics for a cold  
+   **Answer:** Preventing infections, and using antibiotics only when a doctor prescribes. *Why:* Fewer infections mean fewer antibiotics are needed. Every use gives the rare resistant bacteria their chance.
+8. (mcq) Each protein in a venom acts on one exact part of a body. Why does this make venoms worth studying?  
+   Options: Venom is safe to drink / All venom proteins are alike / A good medicine must act on one exact part too / Snakes make venom for scientists  
+   **Answer:** A good medicine must act on one exact part too. *Why:* Scientists search venoms for drug leads. Each medicine is made in a factory, measured and tested. Venom itself is never a medicine.
+9. (mcq) A pain medicine was made from a cone snail's venom. How is it made today?  
+   Options: Doctors milk snails at home / Raw venom is given in a spoon / Anyone can buy it in a shop / A copy of one protein is made in a factory  
+   **Answer:** A copy of one protein is made in a factory. *Why:* Only a copy of one protein is used. It is made, measured and tested, and only specialists give it.
+10. (mcq) A pond is sprayed with a poison that does not break down. Which animal carries the most?  
+   Options: The tiny water animals / The kingfisher at the end of the chain / The water plants / All carry the same amount  
+   **Answer:** The kingfisher at the end of the chain. *Why:* Each small fish keeps the poison from thousands of tiny animals, and the bird eats hundreds of fish. The poison adds up along the chain.
+11. (mcq) Vets gave diclofenac to cattle for pain, and vultures died. Why?  
+   Options: Vultures drank it from rivers / Cattle spread a germ to vultures / Vultures ate treated cattle bodies and took in the medicine / Vets gave it to vultures  
+   **Answer:** Vultures ate treated cattle bodies and took in the medicine. *Why:* Diclofenac did not harm the cattle. Vultures who fed on a treated cow died of kidney failure within days.
+12. (mcq) A person is bitten by a snake in a field. What should the people with her do first?  
+   Options: Keep her calm and still, call 112, go to hospital / Cut the bite and suck out the venom / Tie a tight band above the bite / Chase and catch the snake  
+   **Answer:** Keep her calm and still, call 112, go to hospital. *Why:* Movement spreads venom sooner. Cutting, sucking and tight bands do harm, and doctors treat by the signs they see, so they do not need the snake.
 
 ## Applications
 - Pharmacists in India check a medicine's licence and date, and their shelves follow the rules of the regulator, which is why a box carries these marks.
@@ -796,7 +799,8 @@ Clean, Strong and Happy (sci.health.L5): Topic-level song
 - What number do you call in any emergency in India? → 112.
 - What is a resistant germ? → A germ that a medicine can no longer kill or stop.
 - What does an antibiotic act on, bacteria or viruses? → Bacteria. It does not act on viruses.
-- What is a seed? → A living being waiting to grow.
+- What is a microbe? → A living being too small to see without a microscope.
+- What is venom? → A mixture of substances that an animal injects with a bite or a sting.
 - Name one natural thing that can be a poison. → For example the venom of a cobra, wild mushrooms, or oleander.
 - True or false: people are animals too. → True. People are animals as well.
 

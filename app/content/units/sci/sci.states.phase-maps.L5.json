@@ -813,12 +813,6 @@
    "art": "A labelled drawing that shows this scene: At Leh the air pushes with about 66 kilopascals."
   },
   {
-   "term": "Atmosphere",
-   "meaning": "A unit of pressure equal to the push of air at sea level, about 101 kilopascals.",
-   "example": "A pressure cooker holds about 2 atmospheres, twice the push of the air.",
-   "art": "A labelled drawing that shows this scene: A pressure cooker holds about 2 atmospheres, twice the push of the air."
-  },
-  {
    "term": "Vapour",
    "meaning": "A substance in its gas form, when it is usually a liquid or a solid at room conditions.",
    "example": "Water vapour is the clear, invisible gas in the air above a hot cup of tea.",
@@ -939,12 +933,6 @@
    "art": "A labelled drawing that shows this scene: 0 degrees Celsius is about 273 kelvin."
   },
   {
-   "term": "Condense",
-   "meaning": "To turn from vapour into tiny drops of liquid.",
-   "example": "Water vapour condenses on a cold glass and makes drops on the outside.",
-   "art": "A labelled drawing that shows this scene: Water vapour condenses on a cold glass and makes drops on the outside."
-  },
-  {
    "term": "Particle",
    "meaning": "A tiny piece of matter that is too small to see, such as an atom or a molecule.",
    "example": "A drop of water holds more particles than anyone could count.",
@@ -955,12 +943,6 @@
    "meaning": "An instrument that measures how hot something is.",
    "example": "A thermometer in boiling water reads about 88 degrees Celsius in Leh.",
    "art": "A labelled drawing that shows this scene: A thermometer in boiling water reads about 88 degrees Celsius in Leh."
-  },
-  {
-   "term": "Altitude",
-   "meaning": "How high a place is above the level of the sea.",
-   "example": "Leh is at an altitude of about 3,500 metres.",
-   "art": "A labelled drawing that shows this scene: Leh is at an altitude of about 3,500 metres."
   },
   {
    "term": "Vacuum",
@@ -993,10 +975,58 @@
    "art": "A labelled drawing that shows this scene: Drops on the outside of a cold glass of water come from condensation of the vapour in the air."
   },
   {
-   "term": "Reflection",
-   "meaning": "Light bouncing back from a surface.",
-   "example": "A steel plate shows your face by reflection.",
-   "art": "A labelled drawing that shows this scene: A steel plate shows your face by reflection."
+   "term": "Boiling line",
+   "meaning": "The line on a phase map where liquid and vapour sit together in balance.",
+   "example": "Following the boiling line from Chennai up to Leh, the temperature falls from about 100 to about 88 degrees.",
+   "art": "A labelled drawing that shows this scene: Following the boiling line from Chennai up to Leh, the temperature falls from about 100 to about 88 degrees."
+  },
+  {
+   "term": "Melting point",
+   "meaning": "The temperature at which a solid melts into liquid. For ice it is very nearly 0 degrees Celsius at any ordinary pressure.",
+   "example": "Squeezing ice with 100 times the air's push lowers its melting point only to about minus 0.75 degrees.",
+   "art": "A labelled drawing that shows this scene: Squeezing ice with 100 times the air's push lowers its melting point only to about minus 0.75 degrees."
+  },
+  {
+   "term": "Armstrong limit",
+   "meaning": "The height of about 19 kilometres, above which the air pushes so little that the water in a human body would start to boil.",
+   "example": "Pilots who fly near the Armstrong limit wear pressure suits.",
+   "art": "A labelled drawing that shows this scene: Pilots who fly near the Armstrong limit wear pressure suits."
+  },
+  {
+   "term": "Widom line",
+   "meaning": "A faint line that some scientists find beyond the critical point, where a fluid's properties change fastest. Others find no such line.",
+   "example": "Scientists still argue whether the Widom line is a real border or only a result of what is measured.",
+   "art": "A labelled drawing that shows this scene: Scientists still argue whether the Widom line is a real border or only a result of what is measured."
+  },
+  {
+   "term": "Tardigrade",
+   "meaning": "A tiny animal, smaller than a grain of sand. When their home dries up, they curl into a dry ball, and many wake again when water returns.",
+   "example": "Tardigrades carried dry into open space for some days moved again back on Earth.",
+   "art": "A labelled drawing that shows this scene: Tardigrades carried dry into open space for some days moved again back on Earth."
+  },
+  {
+   "term": "Microbe",
+   "meaning": "A living being too small to see without a microscope.",
+   "example": "Some microbes grow in water hotter than 100 degrees Celsius near deep-sea vents.",
+   "art": "A labelled drawing that shows this scene: Some microbes grow in water hotter than 100 degrees Celsius near deep-sea vents."
+  },
+  {
+   "term": "Graphite",
+   "meaning": "The soft grey form of carbon found in a pencil.",
+   "example": "At the Earth's surface graphite is the steady form of carbon, and diamond is not.",
+   "art": "A labelled drawing that shows this scene: At the Earth's surface graphite is the steady form of carbon, and diamond is not."
+  },
+  {
+   "term": "Helium",
+   "meaning": "A very light gas, used in party balloons, that stays liquid down to the coldest temperatures unless it is squeezed hard.",
+   "example": "Liquid helium cools the strong magnets inside hospital MRI scanners.",
+   "art": "A labelled drawing that shows this scene: Liquid helium cools the strong magnets inside hospital MRI scanners."
+  },
+  {
+   "term": "Carbon dioxide",
+   "meaning": "The gas in fizzy drinks. Its solid form is dry ice.",
+   "example": "Dry ice is solid carbon dioxide, and it turns to gas at about minus 78 degrees Celsius.",
+   "art": "A labelled drawing that shows this scene: Dry ice is solid carbon dioxide, and it turns to gas at about minus 78 degrees Celsius."
   }
  ],
  "experiments": [
@@ -1410,7 +1440,7 @@
     {
      "id": "a2s1",
      "mins": 8,
-     "do": "Copy this table: Chennai 0 metres, Bengaluru 920, Ooty 2,240, Leh 3,500, top of Mount Everest 8,849. For each, divide the height by 300 and subtract it from 100. The answers are Chennai about 100 degrees, Bengaluru about 97 degrees, Ooty about 92 degrees, Leh about 88 degrees, Everest about 70 degrees. The lesson says about 100, 97, 93, 88 and 70.",
+     "do": "Copy this table: Chennai 0 metres, Bengaluru 920, Ooty 2,240, Leh 3,500, top of Mount Everest 8,849. For each, divide the height by 300 and subtract it from 100. The answers are Chennai about 100 degrees, Bengaluru about 97 degrees, Ooty about 92 degrees (the real value is about 93), Leh about 88 degrees, Everest about 70 degrees. The lesson says about 100, 97, 93, 88 and 70.",
      "say": "Water boils about 1 degree lower for each 300 metres. What do you think the boiling point is at 600 metres? Work it out, then check.",
      "kid": "Divide each height by 300. Take the answer from 100. Write the boiling point.",
      "adult": true,
@@ -2110,10 +2140,10 @@
     },
     {
      "t": "odd",
-     "p": "Which is the odd one out? Water, silicon, gallium, copper.",
-     "a": "Copper, because its solid takes less room than its liquid, and the other three solids take more",
-     "why": "Squeezing helps the liquid when the solid takes more room. Copper behaves like most substances, and the other three behave like water.",
-     "outcome": 5
+     "p": "Which is the odd one out, and why? Sublimation, deposition, melting, freeze-drying.",
+     "a": "Melting, because it goes through liquid, while the other three go from solid to vapour or back with no liquid between",
+     "why": "Sublimation turns a solid straight into vapour, deposition turns vapour straight into a solid, and freeze-drying uses sublimation. Melting makes liquid first.",
+     "outcome": 4
     },
     {
      "t": "truefalse",
@@ -2279,7 +2309,7 @@
      "p": "Is there a real boundary between liquid and gas above the critical point?",
      "views": [
       {
-       "who": "Researchers who report a Widom line, such as H. Eugene Stanley's group",
+       "who": "Researchers who report a Widom line, named for the chemist Benjamin Widom",
        "says": "Properties change fastest along a faint line that seems to continue the boiling line."
       },
       {
@@ -2293,11 +2323,17 @@
      "outcome": 6
     },
     {
-     "t": "count",
-     "p": "At 1,500 kilopascals water boils at about 198 degrees. About how many times the push of sea-level air, 100 kilopascals, is 1,500?",
-     "a": "15",
-     "why": "1,500 ÷ 100 = 15.",
-     "outcome": 2
+     "t": "mcq",
+     "p": "Diamond is not the steady form of carbon at the surface, yet a diamond ring lasts. Why?",
+     "opts": [
+      "Diamond is heavier than graphite",
+      "The change to graphite is far too slow to see",
+      "Rings are kept at very high pressure",
+      "The map is wrong for carbon"
+     ],
+     "a": 1,
+     "why": "The map says which form is steady, not how fast the change comes. At room temperature the change from diamond to graphite is so slow that nobody will ever see it. Such a form is called metastable.",
+     "outcome": 0
     },
     {
      "t": "mcq",
@@ -2412,12 +2448,17 @@
      "outcome": 5
     },
     {
-     "t": "write",
-     "p": "In the Cold Boil Test, some bubbles may be dissolved air. How could you tell air bubbles from vapour bubbles?",
-     "lines": 3,
-     "a": "When the plunger goes back, vapour bubbles vanish at once because the vapour turns back to liquid, while air bubbles only shrink and stay. You could also test water that was boiled and cooled, which has little dissolved air.",
-     "why": "A good test changes one thing: the amount of dissolved air, or the speed at which the pressure comes back.",
-     "outcome": 1
+     "t": "mcq",
+     "p": "Why does a pilot who flies about 19 kilometres up wear a pressure suit?",
+     "opts": [
+      "The Sun is too bright there",
+      "The air there is too hot",
+      "Oxygen turns to liquid there",
+      "The air pushes so little that body water could boil"
+     ],
+     "a": 3,
+     "why": "At body heat, 37 degrees, water's own push is about 6.3 kilopascals. Where the air pushes less than that, the water of the body could boil. The suit keeps enough push on the body.",
+     "outcome": 2
     },
     {
      "t": "count",
@@ -2957,7 +2998,7 @@
    ]
   ]
  },
- "cards_mins": 20,
+ "cards_mins": 25,
  "plan": {
   "start_options": [
    "e1",

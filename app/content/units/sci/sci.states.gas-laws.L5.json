@@ -849,12 +849,6 @@
    "art": "A labelled drawing that shows this scene: Pushing a bicycle pump's handle moves its plunger down the barrel."
   },
   {
-   "term": "Compress",
-   "meaning": "To squeeze something into less room.",
-   "example": "Pressing a syringe's plunger in compresses the air inside it.",
-   "art": "A labelled drawing that shows this scene: Pressing a syringe's plunger in compresses the air inside it."
-  },
-  {
    "term": "Expand",
    "meaning": "To take up more room.",
    "example": "A gas let into a bigger space expands to fill it.",
@@ -909,12 +903,6 @@
    "art": "A labelled drawing that shows this scene: Air in a room behaves like an ideal gas to better than 1 part in 1,000."
   },
   {
-   "term": "Kinetic theory",
-   "meaning": "The idea that a gas is made of particles that are always moving, and that pressure and temperature come from their motion.",
-   "example": "The patter of rain on a tin roof is a picture for the hits of gas particles on a wall.",
-   "art": "A labelled drawing that shows this scene: The patter of rain on a tin roof is a picture for the hits of gas particles on a wall."
-  },
-  {
    "term": "Vapour",
    "meaning": "A substance in its gas form when it is usually a liquid or a solid at room conditions.",
    "example": "Steam rising from a pot is water vapour that has started to cool.",
@@ -963,22 +951,34 @@
    "art": "A labelled drawing that shows this scene: A plunger that is a little hard to slide in a syringe is meeting friction."
   },
   {
-   "term": "Evaporation",
-   "meaning": "Water turning into water vapour at its surface, without boiling.",
-   "example": "Wet clothes on a line dry as their water evaporates into the air.",
-   "art": "A labelled drawing that shows this scene: Wet clothes on a line dry as their water evaporates into the air."
-  },
-  {
-   "term": "Gravity",
-   "meaning": "The pull that draws things with mass towards each other. On Earth it pulls everything down.",
-   "example": "A dropped spoon falls because of gravity.",
-   "art": "A labelled drawing that shows this scene: A dropped spoon falls because of gravity."
-  },
-  {
    "term": "Quantum",
    "meaning": "The word for the very small pieces and rules of the tiny world of atoms, where things behave differently from everyday objects.",
    "example": "A single atom held in a trap is studied with quantum rules.",
    "art": "A labelled drawing that shows this scene: A single atom held in a trap is studied with quantum rules."
+  },
+  {
+   "term": "Absolute zero",
+   "meaning": "The lowest temperature there can be, about minus 273 degrees Celsius, where particles have as little motion as they can ever have.",
+   "example": "On the kelvin scale ice melts at 273 kelvin, far above absolute zero.",
+   "art": "A labelled drawing that shows this scene: On the kelvin scale ice melts at 273 kelvin, far above absolute zero."
+  },
+  {
+   "term": "Henry's rule",
+   "meaning": "The harder a gas pushes on a liquid, the more of that gas dissolves in the liquid.",
+   "example": "A fizzy drink is bottled with carbon dioxide pressed hard on it, so a lot of gas dissolves.",
+   "art": "A labelled drawing that shows this scene: A fizzy drink is bottled with carbon dioxide pressed hard on it, so a lot of gas dissolves."
+  },
+  {
+   "term": "Red blood cell",
+   "meaning": "A tiny cell in the blood that carries oxygen round the body.",
+   "example": "People who climb high make more red blood cells over some weeks.",
+   "art": "A labelled drawing that shows this scene: People who climb high make more red blood cells over some weeks."
+  },
+  {
+   "term": "Gene",
+   "meaning": "A piece of the instructions kept in the cells of a living being, which helps decide how her or his body is built and works.",
+   "example": "Many people of the Tibetan plateau carry a form of a gene that helps with thin air.",
+   "art": "A labelled drawing that shows this scene: Many people of the Tibetan plateau carry a form of a gene that helps with thin air."
   }
  ],
  "experiments": [
@@ -2451,16 +2451,16 @@
     },
     {
      "t": "mcq",
-     "p": "Why does a very fast squeeze of a gas give a push higher than Boyle's rule says?",
+     "p": "A trekker from the plains and a Tibetan highlander both live high up. Which is true?",
      "opts": [
-      "The gas heats up before the heat can escape",
-      "A fast squeeze adds new particles",
-      "A fast squeeze makes the particles bigger",
-      "Boyle's rule only works for slow gases"
+      "Many highlanders cope without many extra red blood cells; trekkers make more",
+      "Everyone copes in the same way, by breathing faster",
+      "Only trekkers can adjust, and highlanders cannot",
+      "Thin air is no problem for anyone after one night"
      ],
      "a": 0,
-     "why": "Squeezing puts energy into the gas. A slow squeeze lets the heat leak away, and a fast one does not.",
-     "outcome": 4
+     "why": "A body can adjust within days or weeks, and peoples who have lived high for thousands of years carry other ways of coping. Researchers are still working out how they differ.",
+     "outcome": 6
     },
     {
      "t": "truefalse",
@@ -2535,10 +2535,10 @@
     },
     {
      "t": "write",
-     "p": "Damp air is lighter than dry air in the same room at the same push and heat. Explain with particles.",
+     "p": "Opened, a fizzy drink bubbles. Left in a hot room, it goes flat faster. Explain both.",
      "lines": 3,
-     "a": "Water vapour particles are lighter than nitrogen and oxygen particles. At the same push, the same number of particles fill a room, so swapping some heavier for lighter ones makes the air lighter.",
-     "why": "The count of particles is fixed by the push and the heat. Their weight sets the total weight.",
+     "a": "Opening the cap drops the push of gas above the drink, so the drink can hold less carbon dioxide and the extra leaves as bubbles. A hotter liquid holds less dissolved gas, so the warm drink loses its gas faster.",
+     "why": "The amount of gas a liquid holds grows with the gas's push on it and falls as the liquid gets hotter.",
      "outcome": 5
     },
     {
@@ -2746,16 +2746,16 @@
   },
   {
    "t": "mcq",
-   "p": "A sealed packet holds 150 millilitres of air at 100 kilopascals. At the same temperature, it goes to 75 kilopascals. The air takes about",
+   "p": "A trekker from the plains stays some weeks in Leh. How does her body cope with the thin air?",
    "opts": [
-    "113 millilitres",
-    "200 millilitres",
-    "150 millilitres",
-    "250 millilitres"
+    "Her blood cells turn into oxygen",
+    "She breathes faster, and over some weeks makes more red blood cells",
+    "Her lungs make the air around her thicker",
+    "Nothing changes, because only highland peoples can cope"
    ],
    "a": 1,
-   "why": "100 × 150 ÷ 75 = 200. With less push outside, the air grows. Choosing 113 turns the sum upside down.",
-   "outcome": 3
+   "why": "Within hours she breathes faster, and over some weeks the body makes more red blood cells. Many highland peoples cope in other ways, so this is one way among several.",
+   "outcome": 6
   },
   {
    "t": "mcq",
@@ -2820,7 +2820,7 @@
  ],
  "spotted": [
   {
-   "text": "At a cycle repair shop, watch a tyre being pumped. Feel the pump barrel after 20 strokes. Notice that it is warm, because squeezed air heats up.",
+   "text": "At a cycle repair shop, watch a tyre being pumped. Feel the pump barrel after 20 strokes. Notice that it is warm, partly from rubbing and partly because squeezed air heats up.",
    "art": "A hand on a bicycle pump's barrel with a cycle on its stand in a roadside repair shop."
   },
   {

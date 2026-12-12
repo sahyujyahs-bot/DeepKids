@@ -15,39 +15,45 @@
 6. You will find out why a spring balance measures weight, while a balance with two pans compares masses.
 
 ## Terms
-- **Newton**: The unit for measuring a force, a push or a pull. One newton is about the weight of a 100 gram tomato. *e.g.* A small bag with 100 millilitres of water pulls down with about 1 newton.
-- **Force**: A push or a pull. *e.g.* A hand pulling a bucket up from a well uses a force.
-- **Stretch**: How much longer something becomes when it is pulled. We measure it from its first length. *e.g.* A band that is 10 centimetres long and becomes 13 centimetres long has stretched 3 centimetres.
+- **Stretch**: How much longer something becomes when it is pulled, measured from its first length. *e.g.* A band that is 10 centimetres long and becomes 13 centimetres long has stretched 3 centimetres.
 - **Unloaded length**: The length of a spring or band when nothing is hanging from it. *e.g.* A band hung from a hook with nothing on it is 10 centimetres long, and that is the first length to measure from.
 - **Load**: Something that hangs on, or presses on, another thing and pulls or pushes it. *e.g.* A bag of sardines is the load on a fish seller's scale.
-- **Spring**: A thing that changes shape when pulled or pressed and goes back when let go, such as a coil of steel. *e.g.* The coil inside a click pen is a spring.
-- **Spring balance**: A spring with a pointer and a row of marks. A load pulls the spring longer, and the pointer shows how much. *e.g.* A fish seller hangs a bag on the hook of a spring balance and reads the pointer.
-- **Hooke's law**: A rule for many springs: twice the pull makes twice the stretch, as long as the spring is not pulled too far. *e.g.* A spring that stretches 2 centimetres for 1 newton stretches 4 centimetres for 2 newtons.
+- **Elastic**: Able to go back to its first length after a pull or a push is taken away. *e.g.* A rubber band that returns to 10 centimetres when the water bag is taken off is elastic.
+- **Force**: A push or a pull. *e.g.* A hand pulling a bucket up from a well uses a force.
+- **Newton**: The unit for measuring a force, where one newton is about the weight of a 100 gram tomato. *e.g.* A small bag with 100 millilitres of water pulls down with about 1 newton.
+- **Millilitre**: A small amount of liquid, with a thousand millilitres making one litre. *e.g.* A small medicine cup holds about 20 millilitres.
 - **Proportional**: Two amounts are proportional when doubling one doubles the other, and halving one halves the other. *e.g.* If 100 millilitres of water pull with 1 newton, then 200 millilitres pull with 2 newtons.
+- **Hooke's law**: A rule for many springs: twice the pull makes twice the stretch, as long as the spring is not pulled too far. *e.g.* A spring that stretches 2 centimetres for 1 newton stretches 4 centimetres for 2 newtons.
 - **Graph**: A drawing in which each pair of numbers becomes a dot, so we can see a pattern. *e.g.* Put the pull along the bottom of a page and the stretch up the side, and mark one dot for each weight.
+- **Stiffness**: The pull needed for each centimetre of stretch, so a stiff spring needs a big pull for each centimetre. *e.g.* A spring that stretches 2 centimetres for each newton needs half a newton for each centimetre.
+- **Spring**: A thing that changes shape when pulled or pressed and goes back when let go, such as a coil of steel. *e.g.* The coil inside a click pen is a spring.
+- **Spring balance**: A spring with a pointer and a row of marks, where a load pulls the spring longer and the pointer shows how much. *e.g.* A fish seller hangs a bag on the hook of a spring balance and reads the pointer.
 - **Scale**: A row of marks with numbers that you read a measurement from. *e.g.* A ruler is a scale for length, and the pointer on a spring balance moves along a scale for pull.
-- **Zero mark**: The place on a scale that means nothing is being measured. With a cup, it is where the pointer sits with the empty cup hanging. *e.g.* You hang the empty cup from the band and mark the band's end as zero, so the weight of the cup does not count.
-- **Elastic limit**: The stretch beyond which a spring stays longer for good when you let it go. *e.g.* A paper clip bent a little springs back, and a paper clip bent far stays bent.
-- **Stiffness**: How much pull a thing needs to stretch it a given distance. A stiff thing needs a big pull for a small stretch. *e.g.* A steel spring is stiffer than a rubber band of the same size.
-- **Creep**: A slow stretching of a material while a load stays on it, so the reading depends on how long you wait. *e.g.* A heavy shopping bag with plastic handles gets longer handles after many months of use.
-- **Energy**: A word for what makes things happen. A stretched spring holds some, and it gives it back when released. Science has no final definition of energy, only working ones. *e.g.* A pulled-back toy car holds energy in its wound spring.
-- **Joule**: The unit for measuring energy. About one joule lifts a 100 gram apple through 1 metre. *e.g.* A spring stretched 4 centimetres with a 2 newton pull at the end holds 0.04 joules.
-- **Gravity**: The pull between the Earth and everything on it. It is what makes a hanging cup pull on the band. Science can say what gravity does but has no final answer on what it is. *e.g.* A ripe mango drops from a branch because the Earth pulls the mango down.
-- **Weight**: The pull of gravity on something. We measure it in newtons. *e.g.* A bag of rice pulling down on a spring balance with about 10 newtons.
-- **Mass**: How much matter is in something. It does not change when the thing goes to the Moon. *e.g.* A 1 kilogram bag of rice has a mass of 1 kilogram on Earth and on the Moon.
-- **Beam balance**: A balance with two pans on a beam. It compares one thing with another, so it finds equal masses. *e.g.* A fish seller puts a tuna on one pan and iron weights on the other until the beam is level.
-- **Cross-section**: The shape you see when you cut straight across a wire or rod. A thick wire has a big cross-section. *e.g.* A thick wire and a thin wire have different cross-sections.
-- **Atom**: A tiny piece of matter. Everything solid is made of atoms joined to each other. *e.g.* A steel spring is made of enormous numbers of iron atoms, each joined to its neighbours.
-- **Electron**: A very tiny particle that moves around the middle of an atom. The pulls between electrons and the middle of atoms hold solid things together. *e.g.* The springiness of a steel spring comes from the pulls between the electrons and the middle of its atoms.
-- **Vibration**: A quick movement to and fro around a resting place. *e.g.* A plucked guitar string vibrates, and so do two joined atoms.
-- **Strain gauge**: A small sensor stuck on a bridge or a beam that measures how much it stretches or squashes. *e.g.* Engineers stick strain gauges on a bridge to see how much it dips under a lorry.
-- **Range**: The part of a scale or a rule where it can be trusted. *e.g.* A fish scale marked to 10 kilograms is trusted only between 0 and 10 kilograms.
+- **Zero mark**: The place on a scale that means nothing extra is being measured, which with a cup is where the pointer sits with the empty cup hanging. *e.g.* You hang the empty cup from the band and mark the band's end as zero, so the weight of the cup does not count.
+- **Calibrate**: To hang weights you already know on a scale and mark where the pointer rests for each one. *e.g.* You hang 100 millilitres of water on the band and write 1 newton beside the mark.
+- **Error**: How far a scale reads from the true weight when you check it with a weight you know. *e.g.* A scale that reads 1.3 newtons for water pulling with 1.5 newtons has an error of about 0.2 newtons.
 - **Parallax**: The change in what you read when you look at a pointer from a different angle. *e.g.* Reading a pointer from above instead of straight on gives a different number.
-- **Anagram**: A puzzle made by mixing up the letters of a word or sentence. *e.g.* Hooke scrambled the letters of a sentence into the puzzle ceiiinosssttuv.
-- **Sthitisthapaka**: An old Sanskrit word used by thinkers of the Vaisheshika school for the springiness that brings a bent or stretched thing back to its shape. *e.g.* A bamboo bent by the wind straightens again.
+- **Balanced forces**: Two forces of the same size that pull in opposite directions, so the thing between them stays still. *e.g.* A bag hangs still on a spring balance because the spring pulls up as hard as the bag pulls down.
+- **Elastic limit**: The stretch beyond which a spring stays longer for good when you let it go. *e.g.* A paper clip bent a little springs back, and a paper clip bent far stays bent.
+- **Breaking strength**: How big a pull a material can take before it breaks. *e.g.* A nylon fishing line takes a much bigger pull than a cotton thread of the same thickness.
+- **Creep**: The slow extra stretch of a material while a load stays on it, so the reading depends on how long you wait. *e.g.* A heavy shopping bag with plastic handles gets longer handles after many months of use.
 - **Viscoelastic**: A word for a material that is partly like a spring and partly like very slow honey, so it comes back and also slowly flows. *e.g.* A rubber band is viscoelastic, and a hanging load slowly makes it longer.
-- **Modulus**: A number that says how stiff a material is. It is found by dividing the pull on a thin sample by its stretch, in a way that ignores the sample's size. *e.g.* Steel has a much bigger modulus than rubber.
-- **Millilitre**: A small amount of liquid. A thousand millilitres make one litre. *e.g.* A small medicine cup holds about 20 millilitres.
+- **Mass**: How much matter is in something, which does not change when the thing goes to the Moon. *e.g.* A 1 kilogram bag of rice has a mass of 1 kilogram on Earth and on the Moon.
+- **Weight**: The pull of gravity on something, which we measure in newtons. *e.g.* A bag of rice pulling down on a spring balance with about 10 newtons.
+- **Gravity**: The pull between the Earth and everything on it, which is what makes a hanging cup pull on the band. *e.g.* A ripe mango drops from a branch because the Earth pulls the mango down.
+- **Two-pan balance**: A balance with two pans on a beam, which compares one thing with another. *e.g.* A goldsmith puts gold on one pan and small standard weights on the other until the beam is level.
+- **Cross-section**: The shape you see when you cut straight across a wire or rod, so a thick wire has a big cross-section. *e.g.* A thick wire and a thin wire have different cross-sections.
+- **Young's modulus**: A number that says how stiff a material is, whatever the shape of the piece. *e.g.* Steel has a high Young's modulus and rubber has a very low one.
+- **Atom**: A tiny piece of matter, and everything solid is made of atoms joined to each other. *e.g.* A steel spring is made of enormous numbers of iron atoms, each joined to its neighbours.
+- **Electron**: A very tiny particle that moves around the middle of an atom, and the pulls between electrons and atoms hold solid things together. *e.g.* The springiness of a steel spring comes from the pulls between the electrons and the middle of its atoms.
+- **Molecule**: A small group of atoms joined together. *e.g.* A water molecule is made of two hydrogen atoms and one oxygen atom.
+- **Model**: A simplified picture that gives correct answers within a range. *e.g.* Balls joined by small springs are a model of a solid.
+- **Quantum theory**: The modern theory of how atoms and the tiny particles in them behave. *e.g.* Quantum theory says the pulls between atoms come from the electrons that neighbouring atoms share.
+- **Range**: The part of a scale or a rule where it can be trusted. *e.g.* A fish scale marked to 10 kilograms is trusted only between 0 and 10 kilograms.
+- **Energy**: A number that scientists work out for a thing, which grows when a spring is stretched and can be spent to make things move. *e.g.* A pulled-back toy car holds energy in its wound spring.
+- **Joule**: The unit for measuring energy, where about one joule lifts a 100 gram apple through 1 metre. *e.g.* A spring stretched 4 centimetres with a 2 newton pull at the end holds 0.04 joules.
+- **Hairspring**: A coiled spring as thin as a hair, inside a watch, that pulls a small wheel back each time it swings. *e.g.* You can see the hairspring of an old wind-up watch winding tighter and looser many times a second.
+- **Sthitisthapaka**: An old Sanskrit word used by thinkers of the Vaisheshika school for the springiness that brings a bent or stretched thing back to its shape. *e.g.* A bamboo bent by the wind straightens again.
 
 ## Explanations
 ### A pull makes a springy thing longer, and the extra length is called the stretch · *defined*
@@ -338,7 +344,7 @@ The iron weights settled, and the two pans hung level. Fourteen and a half kilos
 ## Games
 ### g1 · Pull or Stretch: a card game about springs (25 min)
 - **rules:** Shuffle the 20 cards and put them in one pile with the question side up. Nobody looks at the back.; Turn up the top card. Everyone, including the player who turned it, writes an answer on their slip. Use the paper for sums.; Turn the card over and read the back aloud. Each player who is right earns 1 point.; A card with a range in its answer, such as the band cards, gives a point to any answer in the range. A card that asks why gives a point for the right idea in your own words.; If two players give different answers and both can defend them with a reason from the card, the group decides together. Say your reason aloud.; The next player turns the next card. After 20 cards the game ends. The most points wins. A tie is a shared win.; To play alone, or all together as one team, count how many cards you get right out of 20. Aim to beat your last score.
-- **Printable cards: 20 two-sided cards. The question is on the front and the answer is on the back:** Spring A stretches 1 centimetres for each newton. A pull of 6 newtons hangs from it. How far does it stretch? (back: 6 centimetres. 6 × 1 = 6.); Spring B stretches 2 centimetres for each newton. A pull of 4.5 newtons hangs from it. How far does it stretch? (back: 9 centimetres. 4.5 × 2 = 9.); Spring C stretches 3 centimetres for each newton. A bag stretches it 12 centimetres. How hard does the bag pull? (back: 4 newtons. 12 ÷ 3 = 4.); Spring D stretches 4 centimetres for each newton. A bag stretches it 10 centimetres. How hard does the bag pull? (back: 2.5 newtons. 10 ÷ 4 = 2.5.); Spring E stretches 5 centimetres for each newton. A pull of 0.6 newtons hangs from it. How far does it stretch? (back: 3 centimetres. 0.6 × 5 = 3.); Spring F stretches 2.5 centimetres for each newton. A bag stretches it 15 centimetres. How hard does the bag pull? (back: 6 newtons. 15 ÷ 2.5 = 6.); Spring G stretches 0.5 centimetres for each newton. A pull of 8 newtons hangs from it. How far does it stretch? (back: 4 centimetres. 8 × 0.5 = 4.); Spring B stretches 2 centimetres for each newton. A bag stretches it 7 centimetres. How hard does the bag pull? (back: 3.5 newtons. 7 ÷ 2 = 3.5.); Spring B stretches 2 centimetres for each newton and is only good up to 5 newtons. A bag of 8 newtons hangs from it. What does the rule say, and what should you do? (back: The rule would say 16 centimetres, but 8 newtons is past the 5 newton limit, so the rule cannot be trusted. Take the bag off at once, then check that the pointer still returns to zero. A spring pulled past its limit may stay long.); A fish seller's scale is marked to 10 kilograms. A 15 kilogram load is hung on it. What may happen to every later reading? (back: The spring may stay longer for good, so the zero moves and the steps may change. Later readings can look sure and be wrong. The seller should check the scale with a known weight, or use a different one for heavy loads.); Two springs, each 2 centimetres for each newton, are joined end to end. A 3 newton bag hangs from the lower one. How far do both stretch in all? (back: 12 centimetres. Each spring carries the whole 3 newtons, so each stretches 6 centimetres. Two in a chain stretch twice as far as one.); Two springs, each 2 centimetres for each newton, hang side by side and share a 4 newton bag equally. How far do they stretch? (back: 4 centimetres. Each spring takes 2 newtons and stretches 4 centimetres. Two side by side are twice as stiff as one.); A band stretches 2 centimetres for 100 millilitres and 4.8 centimetres for 200 millilitres. Guess its stretch for 300 millilitres. (back: Any guess from 6.5 to 8 centimetres earns a point. The steps in the middle are about 2.3 to 2.8 centimetres, and they shrink near the end. A guess of 6.8 or 7.1 is a good one. Defend your guess with the steps.); A band stretches 0.8 centimetres for 50 millilitres and 2.0 centimetres for 100 millilitres. Is the stretch for 50 half the stretch for 100? Say why. (back: Not quite. Half of 2.0 is 1.0, and the band gave 0.8. At the start a band is slow to stretch, so the rule fails there. Say yes or no and give the reason, for a point.); A spring is pulled out 5 centimetres. In which direction does the spring pull on your hand? (back: Back towards the spring's own coil, the opposite way to the way you pulled. A spring always pulls or pushes back towards its rest length.); A spring stretched 2 centimetres stores a little energy. How many times more energy does it store when stretched 6 centimetres? (back: 9 times. Energy grows with the square of the stretch, and 3 × 3 = 9. Twice the stretch gives 4 times the energy.); The empty cup hangs with the band end at 12 centimetres on the strip. With water in the cup the end is at 17 centimetres. What is the stretch from the water? (back: 5 centimetres. The zero is where the empty cup hangs, so 17 take away 12 is 5.); A spring stretches 2 centimetres for each newton. It stretches 9 centimetres with a bag. About how many grams is the bag? (back: 4.5 newtons, so close to 460 grams. 100 grams pull with about 1 newton, so 4.5 newtons is close to 460 grams.); A bag has a mass of 1 kilogram. About how many newtons does it pull with on Earth, and about how many on the Moon? (back: About 9.8 newtons on Earth and about 1.6 newtons on the Moon. The mass is the same. The pull of gravity is smaller on the Moon.); Your marks show 1 newton at 2 centimetres and 2 newtons at 4 centimetres on a steel spring. Where is 1.5 newtons? Why is it safe here but not on a band? (back: At 3 centimetres. The steps of a steel spring are equal, so halfway is right. On a band the steps are not equal, so you must hang a real weight to find the mark.)
+- **Printable cards: 20 two-sided cards. The question is on the front and the answer is on the back:** Spring A stretches 1 centimetre for each newton. A pull of 6 newtons hangs from it. How far does it stretch? (back: 6 centimetres. 6 × 1 = 6.); Spring B stretches 2 centimetres for each newton. A pull of 4.5 newtons hangs from it. How far does it stretch? (back: 9 centimetres. 4.5 × 2 = 9.); Spring C stretches 3 centimetres for each newton. A bag stretches it 12 centimetres. How hard does the bag pull? (back: 4 newtons. 12 ÷ 3 = 4.); Spring D stretches 4 centimetres for each newton. A bag stretches it 10 centimetres. How hard does the bag pull? (back: 2.5 newtons. 10 ÷ 4 = 2.5.); Spring E stretches 5 centimetres for each newton. A pull of 0.6 newtons hangs from it. How far does it stretch? (back: 3 centimetres. 0.6 × 5 = 3.); Spring F stretches 2.5 centimetres for each newton. A bag stretches it 15 centimetres. How hard does the bag pull? (back: 6 newtons. 15 ÷ 2.5 = 6.); Spring G stretches 0.5 centimetres for each newton. A pull of 8 newtons hangs from it. How far does it stretch? (back: 4 centimetres. 8 × 0.5 = 4.); Spring B stretches 2 centimetres for each newton. A bag stretches it 7 centimetres. How hard does the bag pull? (back: 3.5 newtons. 7 ÷ 2 = 3.5.); Spring B stretches 2 centimetres for each newton and is only good up to 5 newtons. A bag of 8 newtons hangs from it. What does the rule say, and what should you do? (back: The rule would say 16 centimetres, but 8 newtons is past the 5 newton limit, so the rule cannot be trusted. Take the bag off at once, then check that the pointer still returns to zero. A spring pulled past its limit may stay long.); A fish seller's scale is marked to 10 kilograms. A 15 kilogram load is hung on it. What may happen to every later reading? (back: The spring may stay longer for good, so the zero moves and the steps may change. Later readings can look sure and be wrong. The seller should check the scale with a known weight, or use a different one for heavy loads.); Two springs, each 2 centimetres for each newton, are joined end to end. A 3 newton bag hangs from the lower one. How far do both stretch in all? (back: 12 centimetres. Each spring carries the whole 3 newtons, so each stretches 6 centimetres. Two in a chain stretch twice as far as one.); Two springs, each 2 centimetres for each newton, hang side by side and share a 4 newton bag equally. How far do they stretch? (back: 4 centimetres. Each spring takes 2 newtons and stretches 4 centimetres. Two side by side are twice as stiff as one.); A band stretches 2 centimetres for 100 millilitres and 4.8 centimetres for 200 millilitres. Guess its stretch for 300 millilitres. (back: Any guess from 6.5 to 8 centimetres earns a point. The steps in the middle are about 2.3 to 2.8 centimetres, and they shrink near the end. A guess of 6.8 or 7.1 is a good one. Defend your guess with the steps.); A band stretches 0.8 centimetres for 50 millilitres and 2.0 centimetres for 100 millilitres. Is the stretch for 50 half the stretch for 100? Say why. (back: Not quite. Half of 2.0 is 1.0, and the band gave 0.8. At the start a band is slow to stretch, so the rule fails there. Say yes or no and give the reason, for a point.); A spring is pulled out 5 centimetres. In which direction does the spring pull on your hand? (back: Back towards the spring's own coil, the opposite way to the way you pulled. A spring always pulls or pushes back towards its rest length.); A spring stretched 2 centimetres stores a little energy. How many times more energy does it store when stretched 6 centimetres? (back: 9 times. Energy grows with the square of the stretch, and 3 × 3 = 9. Twice the stretch gives 4 times the energy.); The empty cup hangs with the band end at 12 centimetres on the strip. With water in the cup the end is at 17 centimetres. What is the stretch from the water? (back: 5 centimetres. The zero is where the empty cup hangs, so 17 take away 12 is 5.); A spring stretches 2 centimetres for each newton. It stretches 9 centimetres with a bag. About how many grams is the bag? (back: Close to 450 grams. 9 ÷ 2 = 4.5 newtons, and 100 grams pull with 1 newton.); A bag has a mass of 1 kilogram. About how many newtons does it pull with on Earth, and about how many on the Moon? (back: About 9.8 newtons on Earth and about 1.6 newtons on the Moon. The mass is the same. The pull of gravity is smaller on the Moon.); Your marks show 1 newton at 2 centimetres and 2 newtons at 4 centimetres on a steel spring. Where is 1.5 newtons? Why is it safe here but not on a band? (back: At 3 centimetres. The steps of a steel spring are equal, so halfway is right. On a band the steps are not equal, so you must hang a real weight to find the mark.)
 - **Printable score sheet: Score sheet, to copy by hand: one row for each player and 20 boxes in a row for the cards:** Name of each player, then 20 boxes. Tick the box for every card you answered right.
 - **g1s1 (5 min)**  
   *Parent does:* Cut out the 20 cards. Shuffle them and put them in a pile with the question side up. Rule up a score sheet with a row for each player.  
@@ -389,7 +395,7 @@ The iron weights settled, and the two pans hung level. Fourteen and a half kilos
   *Parent does:* Pour 50 millilitres into the cup. Wait 30 seconds, then mark the end of the band on the strip. Write the total water beside the mark. Repeat in steps of 50 up to 250 or 300 millilitres. Stop sooner if the band is twice its first length.  
   *Parent says:* Each time, we wait 30 seconds and then mark. A band keeps stretching slowly, so we wait the same time for every step.  
   *Child mode:* Pour 50 millilitres. Wait 30 seconds. Mark the band end. Write the total beside it. Repeat.
-  - Note: 100 millilitres of water pulls down with about 1 newton. Stand to one side and keep your face away. If any pour spills, wipe it at once.
+  - Note: Your cup gains about 1 newton for each 100 millilitres. Stand to one side and keep your face away. If any pour spills, wipe it at once.
   - Wait: Wait 30 seconds after each pour
 - **s5 (4 min)**  
   *Parent does:* Take the cup off and set the strip flat. Measure each mark down from the zero mark. Write the lengths in the table. In the last column, write how much each step added to the one before.  
@@ -546,13 +552,13 @@ The iron weights settled, and the two pans hung level. Fourteen and a half kilos
 
 ## Challenges
 ### ch1 · A scale for a feather and a coconut: widen the range (40 min)
-- **problem:** Make a scale from bands, thread and a cup. It must weigh a dry leaf of about 0.2 newtons and a bag of lentils of about 5 newtons.
+- **problem:** Make a scale from bands, thread and a cup. It must weigh a handful of dry leaves of about 0.2 newtons and a bag of lentils of about 5 newtons.
 - **your turn:** Design a scale that weighs a feather and a coconut with one set of marks. Draw it, build it and test it against a weight you know. Say what range you trust it in.
 - **constraints:** The bands must never be stretched to more than double their first length.; You may use only things from home. There is no mains electricity and no flame.; The cup must always hang over a soft place.; Mark your scale in newtons and test it on a weight you know.
 - **general:** Use one thin band for light things and a bundle of bands side by side for heavy things, with a separate paper scale for each.; Use two scales on the same stand: a thin band for under 1 newton, a thicker one for over it.; Chain two bands to double the reading of a light load, so small weights stretch further and are easier to read.
 - **creative:** Use a chain of bands and 10 millilitre steps for the light things, and a bundle of bands side by side for the heavy things.; Use a small thin spring from a shop, with a paper clip as a pointer and paper clips as known weights.; Use a lever, built with an adult, so that the band carries only a fraction of the heavy load, and mark the scale for that lever.
 - **ch1s1 (8 min) · grown-up needed**  
-  *Parent does:* Hang one band and the cup. Put a dry leaf in the cup. Does the band move enough to see? Then try 500 millilitres, about 5 newtons, on one band. Is it past double length?  
+  *Parent does:* Hang one band and the cup. Put the dry leaves in the cup. Does the band move enough to see? Then try 500 millilitres, about 5 newtons, on one band. Is it past double length?  
   *Parent says:* Can one band weigh both? What goes wrong?  
   *Child mode:* Test one band with the leaf. Test it with 500 millilitres. Say what goes wrong.
   - Note: This is the problem step. One band is either too stiff for the leaf or too weak for the heavy load.
@@ -563,7 +569,7 @@ The iron weights settled, and the two pans hung level. Fourteen and a half kilos
   - Note: Many bands side by side are stiffer and stretch less, and that suits a heavy load.
 - **ch1s3 (12 min)**  
   *Parent does:* Try a creative way. Make a second strip for a much smaller range. Chain two bands, hang the cup and add water in steps of 10 millilitres, which is about 0.1 newtons. Mark each step and label it in newtons.  
-  *Parent says:* A leaf of 0.2 newtons is only about 20 millilitres of water. Can a chain of bands show it?  
+  *Parent says:* A bunch of leaves of 0.2 newtons is only about 20 millilitres of water. Can a chain of bands show it?  
   *Child mode:* Chain two bands. Add water 10 millilitres at a time. Mark each step in newtons.
   - Ask: Why does a chain of two bands show a light thing better than one band? (good: A good answer says each band carries the whole pull, so the stretch adds up and is easier to read.)
   - Note: Longer and thinner bands stretch more for the same pull, so a chain is good for light loads.
@@ -606,29 +612,30 @@ The iron weights settled, and the two pans hung level. Fourteen and a half kilos
    **Answer:** ['2.5']. *Why:* 10 ÷ 4 = 2.5. Going from a stretch to a pull means dividing by the stretch for each newton.
 14. (count) About how many newtons does a bag with 250 millilitres of water pull with? Give your answer to one decimal place.  
    **Answer:** 2.5. *Why:* 100 millilitres weighs about 1 newton, so 250 millilitres weighs about 2.5 newtons. More exactly, 250 grams × 9.8 = 2.45.
-15. (truefalse) A scale with equal gaps between its marks must follow Hooke's law over its whole length.  
-   **Answer:** False. *Why:* False. Marks drawn at equal gaps only look equal. The spring itself may stretch unevenly, which is why we check a scale with known weights.
+15. (mcq) A bag hangs perfectly still from a spring balance. Which sentence is true?  
+   Options: The spring pulls up harder than the bag pulls down / The bag pulls down harder than the spring pulls up / The spring has stopped pulling / The spring pulls up exactly as hard as the bag pulls down  
+   **Answer:** The spring pulls up exactly as hard as the bag pulls down. *Why:* A stretched spring pulls back. The bag stops moving where the pull up equals the pull down. These are balanced forces, so read the balance only when the pointer is still.
 ### Energy, ranges and where a scale fails (stretch) (stretch, 15 questions)
 1. (mcq) A spring gives 2.5 centimetres for each newton. Rice stretches it 12 centimetres. About what mass is the rice?  
-   Options: About 30 grams / Close to 490 grams / About 4.8 kilograms  
-   **Answer:** Close to 490 grams. *Why:* 12 ÷ 2.5 = 4.8 newtons, and 4.8 newtons is close to 490 grams, because 100 grams weigh about 1 newton. 30 grams multiplies by the rate instead of dividing, and 4.8 kilograms mixes up newtons and kilograms.
+   Options: About 30 grams / Close to 480 grams / About 4.8 kilograms  
+   **Answer:** Close to 480 grams. *Why:* 12 ÷ 2.5 = 4.8 newtons, and 100 grams pull with 1 newton, so the rice is close to 480 grams. 30 grams multiplies by the rate instead of dividing, and 4.8 kilograms mixes up newtons and kilograms.
 2. (fill) A spring that gives 2 centimetres for each newton is stretched 6 centimetres. It stores ____ joules of energy.  
    **Answer:** ['0.09']. *Why:* The pull grows from 0 to 3 newtons, so the average is 1.5 newtons. 1.5 × 0.06 metres = 0.09 joules.
 3. (truefalse) If you stretch a spring twice as far, it stores twice as much energy.  
    **Answer:** False. *Why:* False. The pull grows as you stretch, so the energy grows with the square of the stretch. Twice as far gives four times the energy.
 4. (mcq) Two matching bands side by side share one cup of water. Compared with one band, how far do they stretch?  
-   Options: About twice as far / The same / About half as far  
-   **Answer:** About half as far. *Why:* Each band takes about half of the pull, so each stretches about half as far. Two bands side by side are stiffer, like one thicker band.
-5. (order) Put these in order from least stretch to most stretch under the same pull. All are the same length.  
-   **Answer:** ['A thick steel rod', 'A thin steel wire', 'A thin aluminium wire', 'A rubber strip']. *Why:* Steel is stiffer than aluminium, and thick is stiffer than thin. Rubber is far softer than any metal.
+   Options: About twice as far / The same / About four times as far / About half as far  
+   **Answer:** About half as far. *Why:* Each band takes about half of the pull, so each stretches about half as far. Two bands side by side act like one thicker band.
+5. (order) Four wires hang under the same pull. Three are steel. Order them from least stretch to most.  
+   **Answer:** ['Steel, 1 metre long, cross-section 2', 'Steel, 2 metres long, cross-section 2', 'Steel, 2 metres long, cross-section 1', 'Rubber, 2 metres long, cross-section 1']. *Why:* Twice the length gives twice the stretch, and half the cross-section gives twice again. So the three steel wires stretch by half, one and two units. Rubber is far softer than steel.
 6. (match) Match each problem with the reason.  
    **Answer:** The zero mark is lower after an overload → Every reading is too high by the same amount; You read the pointer from above → The number depends on where you stand; A load stays on a band for an hour → The band slowly gets longer, which is creep; A scale is never checked → The numbers look sure but may be wrong. *Why:* Each problem is a way a scale can fail. Checking with a known weight finds every one.
 7. (sort) Sort each by whether the rule of twice the pull, twice the stretch roughly holds.  
    **Answer:** A steel spring under a small pull → Roughly holds; A spring bent open for good → Does not hold; The middle of a rubber band's stretch → Roughly holds; A rubber band close to snapping → Does not hold; A plastic ruler bridge under a light load → Roughly holds. *Why:* The rule holds inside a range where the thing comes back. Past the limit or near snapping, it fails.
 8. (write) After an overload, the zero reads 0.3 newtons low. What does a 5 newton bag read if only the zero moved?  
    **Answer:** 5.3 newtons if only the zero moved. If the steps changed too, it could read another number, so check at more than one weight.. *Why:* Checking at two weights shows if the steps changed as well as the zero.
-9. (write) Why would a spring balance show rice as lighter on the Moon, but a beam balance would not?  
-   **Answer:** The spring is pulled by gravity, and the Moon pulls about one-sixth as hard, so the spring stretches less. A beam balance compares the rice with iron weights, and gravity changes both pans the same, so the beam stays level.. *Why:* The spring balance measures weight. The beam balance compares masses.
+9. (write) A book rests on a table that does not seem to move. How can the table push up on it?  
+   **Answer:** The table dips by a tiny amount that is too small to see. A dipped table pushes up like a squashed spring. The book rests where the push up equals its weight.. *Why:* Every solid thing is a very stiff spring, and a heavier book makes a deeper dip and a bigger push.
 10. (draw) Draw a rubber band graph: small steps at the ends, equal steps in the middle. Colour the straight part.  
    **Answer:** An S-shaped curve through the corner, rising slowly, then steadily, then slowly again, with the middle part coloured.. *Why:* The straight middle is where the rule roughly holds. The ends curve away.
 11. (perspective) Do we measure a force, or only a length?  
@@ -638,18 +645,18 @@ The iron weights settled, and the two pans hung level. Fourteen and a half kilos
    **Answer:** Use the straight middle and check with a known weight. *Why:* The straight middle is where equal marks are fair. Beyond it the steps are not equal, so check with water you know.
 13. (count) About how many newtons does a 1 kilogram bag pull with on the Moon? Give your answer to one decimal place.  
    **Answer:** 1.6. *Why:* The Moon pulls about 1.6 newtons on each kilogram, compared with about 9.8 on Earth.
-14. (fill) A spring gives 3 centimetres for each newton. A scale to 5 newtons needs the pointer to travel ____ centimetres.  
-   **Answer:** ['15']. *Why:* 5 × 3 = 15. The pointer travels 15 centimetres from zero to the top mark.
+14. (fill) A spring needs 0.5 newtons for each centimetre. A scale up to 5 newtons needs ____ centimetres of travel.  
+   **Answer:** ['10']. *Why:* Stretch is the pull divided by the pull needed for each centimetre: 5 ÷ 0.5 = 10. The pointer travels 10 centimetres from zero to the top mark.
 15. (odd) Odd one out, and why? A diving board, a loaded table, a bent bamboo, a lump of pressed clay.  
    **Answer:** The lump of clay, because it stays dented and the others come back to their shape.. *Why:* The first three are springs of different stiffness. Clay stays changed, so it has gone past its limit.
 ### Design, check and question (challenge) (challenge, 15 questions)
 1. (mcq) Spring A gives 1 centimetre for each newton and B gives 4. Both stretch 4 centimetres. Which stores more energy?  
    Options: Spring A, about 4 times more / Spring B, about 4 times more / They store the same  
-   **Answer:** Spring A, about 4 times more. *Why:* A needs 4 newtons for 4 centimetres, so it stores half of 4 × 0.04 = 0.08 joules. B needs 1 newton and stores 0.02 joules. A is four times more.
+   **Answer:** Spring A, about 4 times more. *Why:* A needs a pull of 4 newtons at the end and B only 1 newton. The average pull is 2 newtons for A and half a newton for B, over the same 0.04 metres. So A stores 0.08 joules and B stores 0.02 joules.
 2. (truefalse) A bridge dips 2 centimetres under 10 tonnes. Inside its range, it dips about 1 centimetre under 5 tonnes.  
    **Answer:** True. *Why:* True. This is the same rule as for a spring. A bridge is a very stiff spring, and its dip is in proportion to the load.
-3. (fill) A wire twice as long and with half the cross-section, under the same pull, stretches ____ times as much as the first wire.  
-   **Answer:** ['4']. *Why:* Twice as long gives twice the stretch. Half the cross-section, so it gives twice again. 2 × 2 = 4.
+3. (fill) A wire is twice as long and has half the cross-section. Under the same pull it stretches ____ times as far.  
+   **Answer:** ['4']. *Why:* Twice as long gives twice the stretch. Half the cross-section gives twice again. 2 × 2 = 4.
 4. (mcq) A diving board dips 4 centimetres under a 300 newton diver. How far does it dip under a 450 newton diver?  
    Options: 5 centimetres / 8 centimetres / 6 centimetres  
    **Answer:** 6 centimetres. *Why:* 450 is 1.5 times 300, so the dip is 1.5 × 4 = 6 centimetres. 5 adds 1 to 4 and 8 doubles it.
@@ -657,8 +664,8 @@ The iron weights settled, and the two pans hung level. Fourteen and a half kilos
    **Answer:** Hang 1 bag, then 2, then 3, up to the top mark, and write each reading. A scale that reads right will show equal steps and numbers near the known weights. If the readings are off by the same amount, the zero moved. If the steps differ, the spring changed.. *Why:* The answer tests the scale at several known weights, not at one, because the zero and the steps can fail separately.
 6. (order) Order these by energy stored, least to most. All springs give 2 centimetres for each newton. Stretches:  
    **Answer:** ['2 centimetres', '4 centimetres', '6 centimetres', '8 centimetres']. *Why:* Energy grows with the square of the stretch. The energies are 0.01, 0.04, 0.09 and 0.16 joules.
-7. (match) Match each word with its job.  
-   **Answer:** Zero mark → Where the pointer sits with only the cup hanging; Elastic limit → The stretch past which a spring stays long; Creep → A slow stretching while a load stays on; Newton → The unit of a pull. *Why:* These four words describe how a scale is made and where it fails.
+7. (match) Match each person or group with what they gave us.  
+   **Answer:** Robert Hooke → The rule of springs, first printed as a puzzle of letters; Thomas Young → A number for how stiff a material is, whatever its shape; Vaisheshika thinkers in India → The name sthitisthapaka for springiness; Traders of Mohenjo-daro and Lothal → Two-pan balances with stone weights. *Why:* Each gave a different part of the story of springs and weighing: a rule, a number, a name and a way to compare masses.
 8. (mcq) A spring stretches 5 centimetres for each newton. What is the biggest load you can hang before it stretches 40 centimetres?  
    Options: 200 newtons / 8 newtons / 35 newtons  
    **Answer:** 8 newtons. *Why:* 40 ÷ 5 = 8 newtons. 200 multiplies instead of dividing. 35 subtracts, and a rule that works by sharing does not work by taking away.
@@ -667,13 +674,13 @@ The iron weights settled, and the two pans hung level. Fourteen and a half kilos
 10. (perspective) Does a spring balance measure how much stuff there is, or only the pull of the Earth?  
    **Answer:** Answers vary. A good answer says the shopkeeper is right for Earth, and the physicist is right that the same spring would read less on the Moon.. *Why:* Both views are right about what they say. A spring balance is marked in kilograms for use at one place.
 11. (draw) Draw a graph for a spring stretched past its limit, then let go. Show the zero moving.  
-   **Answer:** A straight line rising from the corner, then a bend at the limit, then a return line that does not reach the corner but ends above zero.. *Why:* Past the limit the spring stays longer, so the zero moves and the readings after that are wrong.
+   **Answer:** A straight line rising from the corner, then a bend at the limit. The return line does not reach the corner and ends above zero.. *Why:* Past the limit the spring stays longer, so the zero moves and the readings after that are wrong.
 12. (count) A spring gives 2 centimetres for each newton and is stretched 12 centimetres. How many joules does it store?  
    **Answer:** 0.36. *Why:* The pull is 6 newtons at the end, the average is 3 newtons, and 3 × 0.12 metres = 0.36 joules.
-13. (truefalse) A 1 kilogram bag has the same mass on the Moon as on Earth, but its weight is smaller.  
-   **Answer:** True. *Why:* True. Mass is the amount of matter and does not change. Weight is the pull of gravity, and the Moon pulls less.
+13. (truefalse) A spring's graph is straight because the pull between atoms is exactly in proportion to the gap, however far you stretch.  
+   **Answer:** False. *Why:* False. The pull between neighbouring atoms follows a smooth curve. A tiny piece of any smooth curve looks straight, so the line is straight for small stretches and bends when the stretch grows.
 14. (mcq) Two bands joined end to end carry 1 newton. Each alone stretches 3 centimetres under 1 newton. How far do both stretch?  
-   Options: 3 centimetres / 1.5 centimetres / 6 centimetres  
+   Options: 3 centimetres / 1.5 centimetres / 9 centimetres / 6 centimetres  
    **Answer:** 6 centimetres. *Why:* Each band carries the full 1 newton and stretches 3 centimetres, so together they stretch 6 centimetres.
 15. (write) Write one question about springs or scales that nobody can answer yet. Say how you might begin to find out.  
    **Answer:** Answers vary. For example: why does rubber not follow the rule? One could stretch rubber bands of different kinds and graph them.. *Why:* A good question names something not yet known and a first step to test it.
@@ -684,52 +691,46 @@ The iron weights settled, and the two pans hung level. Fourteen and a half kilos
 - **Elastic limit and permanent stretch** (to be found, 5 min) id `to find`: To see a spring stretched past its limit that does not return. *Check:* Find a video that shows a spring staying longer after an overload.
 
 ## Quiz
-1. (mcq) A spring obeying the rule stretches 3 centimetres for 1 newton. How far does 4 newtons stretch it?  
-   Options: 7 centimetres / 12 centimetres / 4 centimetres  
-   **Answer:** 12 centimetres. *Why:* Four times the pull gives four times the stretch, so 4 × 3 = 12. If you chose 7 you added 4 to 3 instead of multiplying. If you chose 4 you used the pull as the stretch.
-2. (mcq) Which set of readings shows a spring that obeys the rule? Pulls are 1, 2 and 3 newtons.  
-   Options: 2, 4 and 6 centimetres / 2, 4 and 9 centimetres / 1, 4 and 9 centimetres  
-   **Answer:** 2, 4 and 6 centimetres. *Why:* Each extra newton should add the same stretch. Only 2, 4 and 6 grows by 2 centimetres each time. In the other sets the steps change, so the stretch is not in proportion to the pull.
-3. (mcq) The band's end is 12 centimetres down with an empty cup and 15 with water. How far did the water stretch it?  
-   Options: 15 centimetres / 12 centimetres / 3 centimetres  
-   **Answer:** 3 centimetres. *Why:* The stretch caused by the water is the change, 15 take away 12, so 3 centimetres. If you chose 15 or 12 you measured the whole distance, which includes the cup and the band's own length.
-4. (mcq) Why do you hang the empty cup first and mark that place as zero?  
-   Options: So the band is stretched to the limit before you start / So the cup's own weight is not counted / So the water does not spill  
-   **Answer:** So the cup's own weight is not counted. *Why:* A scale should show only what you add. The cup already pulls on the band, so we start counting from where the cup hangs.
-5. (mcq) On a graph, the dots for a spring fall on a straight line starting at zero. What does that show?  
-   Options: The spring will never wear out / The spring is very stiff / Equal extra pulls give equal extra stretches  
-   **Answer:** Equal extra pulls give equal extra stretches. *Why:* A straight line through zero means every extra newton adds the same stretch. Stiffness only changes how steep the line is, and the line says nothing about wearing out.
-6. (mcq) A band graph rises slowly, then steadily, then flattens. What does this tell the girl who made it?  
-   Options: The band follows the rule only in its middle part / The band follows the rule everywhere / She hung the water wrongly  
-   **Answer:** The band follows the rule only in its middle part. *Why:* The steps are not equal at the start and the end, so the rule holds in the middle only. A graph that bends is a result about the band, not a mistake.
-7. (mcq) A spring stretches 2 centimetres for each newton. An unknown bag stretches it 9 centimetres. How hard does the bag pull?  
-   Options: 18 newtons / 7 newtons / 4.5 newtons  
-   **Answer:** 4.5 newtons. *Why:* Each newton gives 2 centimetres, so 9 ÷ 2 = 4.5 newtons. Multiplying by 2 gives 18, which uses the rule the wrong way round. Taking 2 from 9 gives 7, which is not a rule at all.
-8. (mcq) A spring stretches 10 centimetres under 4 newtons and still obeys the rule. How far will 6 newtons stretch it?  
-   Options: 15 centimetres / 12 centimetres / 24 centimetres  
-   **Answer:** 15 centimetres. *Why:* 10 ÷ 4 = 2.5 centimetres for each newton, and 6 × 2.5 = 15. If you chose 24 you multiplied 4 by 6 and ignored the stretch.
-9. (mcq) You marked 1 and 2 newtons on a spring and want a mark for 1.5 newtons halfway between. What must be true?  
-   Options: The spring must be new / Equal pulls give equal stretches in that part / The spring must be as long as a ruler  
-   **Answer:** Equal pulls give equal stretches in that part. *Why:* A mark halfway between is correct only when the stretch grows in equal steps there. If the steps are not equal, hang a real weight to find the mark.
-10. (mcq) Your scale reads 1.3 newtons for water that you know weighs about 1.5 newtons. What is the sensible next step?  
-   Options: Throw the scale away / Say the water was lighter than it looked / Say the error is about 0.2 newtons and check your marks  
-   **Answer:** Say the error is about 0.2 newtons and check your marks. *Why:* A check against a known weight tells you how far to trust the scale. The error is a number a scientist writes down, and then looks for its cause.
-11. (mcq) A fish seller's scale is marked up to 10 kilograms. Why is hanging a 20 kilogram load on it a bad idea?  
-   Options: The spring may stay long, and every later reading will be wrong / The marks will rub off the tube / The pointer will fall out  
-   **Answer:** The spring may stay long, and every later reading will be wrong. *Why:* Beyond its elastic limit a spring may not come back, so the zero moves and the steps may change. The seller then reads numbers that look sure but are not.
-12. (mcq) Why must a rubber band scale have a mark made for each weight you hang?  
-   Options: Rubber is too light to carry water / Its steps are not equal, so halfway marks would be wrong / A band can only hold one weight  
-   **Answer:** Its steps are not equal, so halfway marks would be wrong. *Why:* A band's stretch grows by small steps at the start, near-equal steps in the middle and small steps near the end. Only real weights give true marks.
-13. (mcq) A bag reads 20 newtons on a spring balance on Earth. About what would it read on the Moon?  
-   Options: About 3 newtons / 20 newtons / Near 120 newtons  
-   **Answer:** About 3 newtons. *Why:* The Moon pulls about one-sixth as hard as the Earth, so 20 ÷ 6 is about 3.3 newtons. A spring balance feels the pull, and the pull is smaller there.
-14. (mcq) A beam is level with a 500 gram weight against a bag of rice. What happens on the Moon?  
-   Options: The rice side goes up / It still balances / The weight side goes up  
-   **Answer:** It still balances. *Why:* Gravity pulls both pans by the same fraction, so the pans still match. A beam balance compares one mass with another and does not change with gravity.
+1. (mcq) A spring stretches 5 centimetres under a bag of 200 millilitres of water. The bag is changed to 600 millilitres. If the rule holds, how far does it stretch now?  
+   Options: 8 centimetres / 10 centimetres / 15 centimetres / 30 centimetres  
+   **Answer:** 15 centimetres. *Why:* 600 millilitres is 3 times 200 millilitres, so the pull is 3 times as big and the stretch is 3 × 5 = 15 centimetres. 8 adds 3 instead of multiplying. 10 only doubles it. 30 multiplies by 6.
+2. (mcq) Which sentence tells Hooke's law and where it stops?  
+   Options: Twice the pull gives twice the stretch, until pulled too far / Twice the pull always gives twice the stretch, for any springy thing / A spring always stretches the same length, however hard you pull / A longer spring always pulls with more force  
+   **Answer:** Twice the pull gives twice the stretch, until pulled too far. *Why:* Hooke's law holds for many springs and small pulls. Past the elastic limit the spring stays long, and rubber does not follow the rule closely at all.
+3. (mcq) The empty cup hangs with the band's end at 14 centimetres on the paper strip. With water in the cup the end is at 19 centimetres. What is the stretch from the water?  
+   Options: 19 centimetres / 14 centimetres / 33 centimetres / 5 centimetres  
+   **Answer:** 5 centimetres. *Why:* The stretch is the extra length, 19 take away 14, which is 5 centimetres. 19 and 14 are whole distances from the top, and 33 adds them.
+4. (mcq) On a graph of stretch against pull, spring X gives a steep line and spring Y a flat line. Which spring is stiffer?  
+   Options: Spring X, because its line is steeper / Spring Y, because the same pull stretches it less / Both, because both lines are straight / Neither, because a line cannot show stiffness  
+   **Answer:** Spring Y, because the same pull stretches it less. *Why:* A stiff spring stretches only a little for each newton, so its line rises slowly. A soft spring gives a steep line. Both can be straight and still differ in stiffness.
+5. (mcq) The graph of stretch against pull for a rubber band bends into a curve. What does the bend tell you?  
+   Options: The band was measured badly, because every spring gives a straight line / The band is not stretching at all / The pull is not a force / The stretch is not in proportion to the pull, which is a real result  
+   **Answer:** The stretch is not in proportion to the pull, which is a real result. *Why:* A straight line shows equal steps. A bend shows the steps change, so the band does not follow the rule over that part. This is a result about rubber, not a mistake.
+6. (mcq) A spring stretches 1.5 centimetres for each newton. A bag of rice stretches it 9 centimetres. How hard does the rice pull?  
+   Options: 6 newtons / 13.5 newtons / 7.5 newtons / 10.5 newtons  
+   **Answer:** 6 newtons. *Why:* Going from a stretch to a pull means dividing: 9 ÷ 1.5 = 6 newtons. 13.5 multiplies, which uses the rule the wrong way round. 7.5 and 10.5 take away and add, which is not a rule.
+7. (mcq) A spring needs 0.25 newtons for each centimetre of stretch. How far does a pull of 3 newtons stretch it?  
+   Options: 0.75 centimetres / 3.25 centimetres / 12 centimetres / 15 centimetres  
+   **Answer:** 12 centimetres. *Why:* Each centimetre needs 0.25 newtons, so 3 ÷ 0.25 = 12 centimetres. 0.75 multiplies 3 by 0.25. 3.25 adds the two numbers.
+8. (mcq) You marked zero, 1 newton and 2 newtons on a steel spring. The two gaps are both 2 centimetres. Can you mark 1.5 newtons halfway?  
+   Options: No, a halfway mark is always a guess / Yes, because equal gaps mean the spring stretches evenly there / Yes, on any scale a halfway mark is right / No, the cup must be taken off first  
+   **Answer:** Yes, because equal gaps mean the spring stretches evenly there. *Why:* Equal gaps show that equal extra pulls give equal extra stretches, so halfway is safe. Where the gaps are not equal, as on a band, hang a real weight to find each mark.
+9. (mcq) Why does a maker of scales hang a weight she already knows on her new scale?  
+   Options: To make the spring stretch further / To empty the cup of water / To use up her old weights / To learn how far the new scale can be trusted  
+   **Answer:** To learn how far the new scale can be trusted. *Why:* A check against a known weight shows the error of the scale. She can then say how far to trust every reading.
+10. (mcq) A scale marked to 5 newtons is hung with 12 newtons. The load is taken off, and the pointer rests below zero. Why?  
+   Options: The spring went past its elastic limit and stayed longer / The marks on the tube moved up / Every spring sinks below zero after any load / The pointer got heavier  
+   **Answer:** The spring went past its elastic limit and stayed longer. *Why:* Past the elastic limit the spring does not return, so the empty pointer rests lower and every later reading is too big.
+11. (mcq) A band's marks for 1 and 2 newtons are 2.0 and 4.8 centimetres below zero. A friend marks 1.5 newtons at 3.4 centimetres, halfway. What should she do instead?  
+   Options: Nothing, halfway is always right / Use a thicker band for every mark / Hang 150 millilitres of water and mark where the band ends / Stretch the band to double its length first  
+   **Answer:** Hang 150 millilitres of water and mark where the band ends. *Why:* A band's steps are not equal, so halfway is only a guess. A real weight of 150 millilitres, about 1.5 newtons, gives the true mark.
+12. (mcq) A spring balance and a two-pan balance with iron weights both weigh a bag of rice. Both are carried to the Moon. What happens?  
+   Options: Both read less / The spring balance reads less; the two-pan balance does not change / Both read the same as on Earth / The two-pan balance reads less; the spring balance does not change  
+   **Answer:** The spring balance reads less; the two-pan balance does not change. *Why:* A spring balance reads the pull of gravity, which is about one-sixth as strong on the Moon. A two-pan balance compares two masses, and gravity pulls both pans alike.
 
 ## Applications
 - A fish seller's hanging scale and a kitchen scale with a dial both use springs. Look at a scale at a shop or a market and find the top mark. Hanging more than that mark can ruin the spring.
-- A diving board, a trampoline and a cycle saddle are springs. On a bus or a cycle, feel how the seat dips under you and comes back. The dip grows with the load, as for a band.
+- A diving board, a trampoline and a cycle saddle are springs. On a bus or a cycle, feel how the seat dips under you and comes back. A heavier load makes a deeper dip.
 - Weights and measures inspectors check shop scales with stamped weights. Ask a shopkeeper how often the scale is checked, and with what.
 - Engineers load-test a new bridge with heavy lorries and measure the dip. A bridge is a very stiff spring, and tests that follow Hooke's law tell them it is safe.
 - A pen, a door latch and a clothes peg hold a spring that pushes back. Open one and watch what it pushes against.
@@ -756,6 +757,7 @@ The iron weights settled, and the two pans hung level. Fourteen and a half kilos
 - Can you think of something in your home that stretches and comes back? What happens if you pull it too far?
 - Why might a rubber band be a poor scale and a steel spring a good one?
 - If you could ask Hooke one question, what would it be?
+- You never saw the pull of the water, only the band. Is there any way to catch a force itself?
 
 ## Jokes
 - Why did the fish seller pass the science test? *She was always weighing up the facts.*
@@ -765,10 +767,10 @@ The iron weights settled, and the two pans hung level. Fourteen and a half kilos
 - Why did the teacher hang a cup of water from a band? *She said it would give the class a real stretch of the imagination.*
 - What do you call a spring that never bounces back? *A spring with no comeback.*
 - Why was weighing mangoes on the Moon an easy job? *The work was light.*
-- What do you say to a child who stretches a band for a whole minute? *You are really pulling it off, but please stop before it snaps.*
+- What do you say to a child who stretches a band for a whole minute? *Well done, but please stop at double length.*
 
 ## Connected maths
-- In the Band Balance, one band stretched 2.0 centimetres for 100 millilitres and 4.8 for 200. It stretched 6.1 for 250 and 7.1 for 300. How many centimetres for each newton, in the middle, between 100 and 250 millilitres? **Between 100 and 250 millilitres the band stretched 4.1 centimetres for 1.5 newtons, so about 2.8 centimetres for each newton.**. Between 100 and 250 millilitres, the pull goes up by about 1.47 newtons and the stretch by 6.1 − 2.0 = 4.1 centimetres. 4.1 ÷ 1.47 is about 2.8 centimetres for each newton. (queues `math.algebra.graphs-of-rules.L5`)
+- In the Band Balance, one band stretched 2.0 centimetres for 100 millilitres and 4.8 for 200. It stretched 6.1 for 250 and 7.1 for 300. How many centimetres for each newton, in the middle, between 100 and 250 millilitres? **Between 100 and 250 millilitres the band stretched 4.1 centimetres for 1.5 newtons, so about 2.7 centimetres for each newton.**. Between 100 and 250 millilitres the pull goes up by 1.5 newtons and the stretch by 6.1 − 2.0 = 4.1 centimetres. 4.1 ÷ 1.5 is about 2.7 centimetres for each newton. (queues `math.algebra.graphs-of-rules.L5`)
 - A spring gives 2 centimetres for each newton. Write the stretch for pulls of 0, 1, 2, 3, 4 and 5 newtons. Then find the pull for a stretch of 7 centimetres. **0, 2, 4, 6, 8 and 10 centimetres. A stretch of 7 centimetres means a pull of 3.5 newtons.**. Each newton adds 2 centimetres. For 7 centimetres, divide 7 by 2, which gives 3.5 newtons. (queues `math.algebra.input-output.L5`)
 - A spring gives 2 centimetres for each newton. Find the energy stored for stretches of 2, 4, 6 and 8 centimetres. What pattern do you see when the stretch doubles? **0.01, 0.04, 0.09 and 0.16 joules. When the stretch doubles from 2 to 4, or from 4 to 8, the energy is 4 times as big.**. Energy is half the pull times the stretch, and the pull is 2 centimetres for each newton. For 2 centimetres the end pull is 1 newton, so the energy is ½ × 1 × 0.02 = 0.01 joules. The others follow the same way. 0.04 ÷ 0.01 = 4 and 0.16 ÷ 0.04 = 4. (queues `math.algebra.formulas.L5`)
 - A steel wire is 1 metre long. Another is 3 metres long and twice as thick across the circle, which makes it 4 times the area. Compare how far each stretches under the same pull. **The longer wire stretches 3 times as far for its length and one quarter as far for its thickness. 3 ÷ 4 = 0.75, so it stretches three quarters as far as the short wire.**. Stretch grows with length and falls with area. 3 times the length gives 3 times the stretch. 4 times the area gives a quarter. 3 × ¼ = ¾. (queues `math.fractions.ratio-and-proportion.L5`)
@@ -793,7 +795,7 @@ Grip and Glide (sci.forces.L5): Topic-level song
 - 100 millilitres of water pulls with about 1 newton. How much does a 500 millilitre bottle pull with? → About 5 newtons.
 - A spring stretches 4 centimetres under a pull. Under a pull twice as big, how far does it stretch? → 8 centimetres, if it follows the rule.
 - What does a straight line through zero on a stretch graph tell you? → Twice the pull gives twice the stretch.
-- Why do we call the place where the empty cup hangs zero? → So the weight of the cup does not count.
+- What do we call the extra length of a spring, measured from its unloaded length? → The stretch.
 - What is a rubber band graph like at the start? → The steps are small, because the band is slow to start stretching.
 - What word means a slow stretch under a steady load? → Creep.
 - Who first printed the stretch rule as a puzzle of letters? → Robert Hooke, in the 1670s CE.

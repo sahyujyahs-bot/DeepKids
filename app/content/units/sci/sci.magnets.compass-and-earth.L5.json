@@ -847,9 +847,9 @@
  "terms": [
   {
    "term": "Magnetic field",
-   "meaning": "The space around a magnet or a current where a compass needle is pushed.",
-   "example": "A fridge magnet moves a compass needle from a few centimetres away, and moves it more when it is closer.",
-   "art": "A simple drawing for: A fridge magnet moves a compass needle from a few centimetres away, and moves it more when it is closer."
+   "meaning": "The space around a magnet or a current where it can push or pull another magnet or a piece of iron.",
+   "example": "A fridge magnet makes a steel pin jump from a finger-width away, though nothing touches the pin.",
+   "art": "A simple drawing for: A fridge magnet makes a steel pin jump from a finger-width away, though nothing touches the pin."
   },
   {
    "term": "Compass",
@@ -858,28 +858,46 @@
    "art": "A simple drawing for: The plastic compass on a school trip settles in about two seconds and then stops."
   },
   {
-   "term": "Microtesla",
-   "meaning": "A very small unit for the strength of a magnetic field. It is one millionth of a tesla.",
-   "example": "The Earth's field around India is about 40 to 50 microtesla, and a fridge magnet makes about 5,000 microtesla at its face.",
-   "art": "A simple drawing for: The Earth's field around India is about 40 to 50 microtesla, and a fridge magnet makes about 5,000 microtesla at its face."
+   "term": "Atom",
+   "meaning": "One of the tiny particles that everything is built from; in iron, each atom acts as a tiny magnet.",
+   "example": "Heat makes the atoms in a hot nail shake until their tiny magnets fall out of line.",
+   "art": "A simple drawing for: Heat makes the atoms in a hot nail shake until their tiny magnets fall out of line."
   },
   {
-   "term": "Tesla",
-   "meaning": "The unit for the strength of a magnetic field. It is named after the inventor Nikola Tesla.",
-   "example": "A fridge magnet's face is about five thousandths of a tesla.",
-   "art": "A simple drawing for: A fridge magnet's face is about five thousandths of a tesla."
+   "term": "Electric current",
+   "meaning": "A flow of electric charge round a complete loop, such as through a wire, a bulb and a cell.",
+   "example": "The glow of a small torch bulb shows that a current is flowing.",
+   "art": "A simple drawing for: The glow of a small torch bulb shows that a current is flowing."
+  },
+  {
+   "term": "Coil",
+   "meaning": "Wire wound round and round, so that a current in it makes a stronger magnetic field.",
+   "example": "A coil of 20 turns round a card tube moves a compass needle when a current flows.",
+   "art": "A simple drawing for: A coil of 20 turns round a card tube moves a compass needle when a current flows."
+  },
+  {
+   "term": "Electromagnet",
+   "meaning": "A coil with a current in it, which acts as a magnet only while the current flows.",
+   "example": "A crane at a scrapyard holds steel with an electromagnet and lets go when the current is switched off.",
+   "art": "A simple drawing for: A crane at a scrapyard holds steel with an electromagnet and lets go when the current is switched off."
+  },
+  {
+   "term": "Tangent galvanometer",
+   "meaning": "An old instrument that uses the Earth's field as its ruler to measure a current in a coil from the turn of a compass needle.",
+   "example": "In the 1800s a tangent galvanometer measured current before modern meters existed.",
+   "art": "A simple drawing for: In the 1800s a tangent galvanometer measured current before modern meters existed."
+  },
+  {
+   "term": "Microtesla",
+   "meaning": "A tiny unit for the strength of a magnetic field.",
+   "example": "The Earth's field around India is about 40 to 50 microtesla, and a fridge magnet makes about 5,000 at its face.",
+   "art": "A simple drawing for: The Earth's field around India is about 40 to 50 microtesla, and a fridge magnet makes about 5,000 at its face."
   },
   {
    "term": "Dip",
    "meaning": "The angle at which the Earth's field tilts down into the ground or up out of it.",
    "example": "In Delhi the field dips about 40 degrees, and in Chennai it dips only a little.",
-   "art": "A simple drawing for: In Delhi the field dips about 40 degrees, and in Chennai it is nearly flat."
-  },
-  {
-   "term": "Declination",
-   "meaning": "The angle between the way a compass points and true north.",
-   "example": "A hiker's map shows the declination for the place and the year it was measured.",
-   "art": "A simple drawing for: A hiker's map shows the declination for the place and the year it was measured."
+   "art": "A simple drawing for: In Delhi the field dips about 40 degrees, and in Chennai it dips only a little."
   },
   {
    "term": "Deviation",
@@ -900,22 +918,16 @@
    "art": "A simple drawing for: In the Second World War, coils round a hull cancelled the field that a mine could sense."
   },
   {
-   "term": "Coil",
-   "meaning": "Wire wound round and round, so that a current in it makes a stronger field.",
-   "example": "A coil of 20 turns round a card tube makes a field that moves a compass needle when a current flows.",
-   "art": "A simple drawing for: A coil of 20 turns round a card tube makes a field that moves a compass needle when a current flows."
+   "term": "Magnetic observatory",
+   "meaning": "A quiet building made without iron, where instruments record the Earth's field day and night.",
+   "example": "The observatory at Alibag, near Mumbai, has recorded the field for more than a hundred years.",
+   "art": "A simple drawing for: The observatory at Alibag, near Mumbai, has recorded the field for more than a hundred years."
   },
   {
-   "term": "Electric current",
-   "meaning": "A flow of electric charge round a complete loop, such as through a wire, a bulb and a cell.",
-   "example": "The glow of a small torch bulb shows that a current is flowing.",
-   "art": "A simple drawing for: The glow of a small torch bulb shows that a current is flowing."
-  },
-  {
-   "term": "Electromagnet",
-   "meaning": "A coil with a current in it, which acts as a magnet while the current flows.",
-   "example": "A crane at a scrapyard holds steel with an electromagnet and lets go when the current is switched off.",
-   "art": "A simple drawing for: A crane at a scrapyard holds steel with an electromagnet and lets go when the current is switched off."
+   "term": "Magnetometer",
+   "meaning": "An instrument that measures a magnetic field.",
+   "example": "A phone has a tiny magnetometer inside, which is why its compass app can jump near steel.",
+   "art": "A simple drawing for: A phone has a tiny magnetometer inside, which is why its compass app can jump near steel."
   },
   {
    "term": "Fluxgate",
@@ -924,46 +936,58 @@
    "art": "A simple drawing for: Satellites that map the Earth's field carry fluxgates."
   },
   {
-   "term": "Observatory",
-   "meaning": "A quiet building made without iron, where instruments record the field day and night.",
-   "example": "The observatory at Alibag, near Mumbai, has recorded the field for more than a hundred years.",
-   "art": "A simple drawing for: The observatory at Alibag, near Mumbai, has recorded the field for more than a hundred years."
+   "term": "Core",
+   "meaning": "The metal centre of the Earth, with a layer of liquid iron and nickel around a solid ball.",
+   "example": "From the ground to the centre of the Earth is about 6,370 kilometres, and over half of that is core.",
+   "art": "A simple drawing for: From the ground to the centre of the Earth is about 6,370 kilometres, and more than half of that is core."
   },
   {
    "term": "Outer core",
-   "meaning": "A layer of liquid iron and nickel, about 2,260 kilometres thick, below the Earth's rock.",
+   "meaning": "The layer of liquid iron and nickel, about 2,260 kilometres thick, that lies below the Earth's rock.",
    "example": "The churning of the outer core makes the Earth's field.",
    "art": "A simple drawing for: The churning of the outer core makes the Earth's field."
   },
   {
    "term": "Inner core",
-   "meaning": "A solid ball of iron and nickel in the very middle of the Earth.",
+   "meaning": "The solid ball of iron and nickel in the very middle of the Earth.",
    "example": "Inge Lehmann found in 1936 that the middle of the Earth is a solid ball inside the liquid.",
    "art": "A simple drawing for: Inge Lehmann found in 1936 that the middle of the Earth is a solid ball inside the liquid."
   },
   {
-   "term": "Seismic wave",
-   "meaning": "A wave of shaking that travels through the Earth after an earthquake.",
-   "example": "An S wave cannot cross liquid, so it shows where the outer core begins.",
-   "art": "A simple drawing for: An S wave cannot cross liquid, so it shows where the outer core begins."
-  },
-  {
-   "term": "Geodynamo",
-   "meaning": "A body of moving, electric-carrying liquid that makes and keeps its own magnetic field.",
-   "example": "The Earth's outer core works as a geodynamo.",
-   "art": "A simple drawing for: The Earth's outer core works as a geodynamo."
+   "term": "S wave",
+   "meaning": "A shaking wave from an earthquake that travels through solid rock and cannot cross liquid.",
+   "example": "No S wave arrives on the far side of the Earth, which shows that liquid lies in the way.",
+   "art": "A simple drawing for: No S wave arrives on the far side of the Earth, which shows that liquid lies in the way."
   },
   {
    "term": "Curie point",
-   "meaning": "The temperature above which iron stops being a magnet. For iron it is about 770 degrees Celsius.",
+   "meaning": "The temperature above which iron stops being a magnet, which is about 770 degrees Celsius for iron.",
    "example": "The Earth's core is hotter than the Curie point, so it cannot be a fixed magnet.",
    "art": "A simple drawing for: The Earth's core is hotter than the Curie point, so it cannot be a fixed magnet."
   },
   {
-   "term": "Magnetosphere",
-   "meaning": "The bubble of space where the Earth's field is stronger than the field carried by the Sun's wind.",
-   "example": "The International Space Station circles inside the magnetosphere.",
-   "art": "A simple drawing for: The International Space Station circles inside the magnetosphere."
+   "term": "Dynamo",
+   "meaning": "A machine, or a flow of metal, that turns movement into electric current.",
+   "example": "A bicycle dynamo lights a lamp when the wheel turns.",
+   "art": "A simple drawing for: A bicycle dynamo lights a lamp when the wheel turns."
+  },
+  {
+   "term": "Geodynamo",
+   "meaning": "The dynamo in the Earth's liquid outer core, which makes the Earth's field and keeps it going.",
+   "example": "Rising and sinking liquid iron, twisted by the Earth's spin, keeps the geodynamo running.",
+   "art": "A simple drawing for: Rising and sinking liquid iron, twisted by the Earth's spin, keeps the geodynamo running."
+  },
+  {
+   "term": "Reversal",
+   "meaning": "A change in which the Earth's magnetic north and south swap places.",
+   "example": "Lava that cooled before the last reversal is magnetised the opposite way to the field today.",
+   "art": "A simple drawing for: Lava that cooled before the last reversal is magnetised the opposite way to the field today."
+  },
+  {
+   "term": "Model",
+   "meaning": "A simplified copy of something, built to test whether an explanation works.",
+   "example": "In 1995 a computer model of hot, spinning, flowing metal made a magnetic field of its own.",
+   "art": "A simple drawing for: In 1995 a computer model of hot, spinning, flowing metal made a magnetic field of its own."
   },
   {
    "term": "Solar wind",
@@ -972,10 +996,10 @@
    "art": "A simple drawing for: The solar wind pushes on the Earth's field and squeezes it on the Sun's side."
   },
   {
-   "term": "Geomagnetic storm",
-   "meaning": "A time when a burst from the Sun shakes the Earth's field for hours or days.",
-   "example": "In March 1989 a geomagnetic storm shut down the electric grid of Quebec for about nine hours.",
-   "art": "A simple drawing for: In March 1989 a geomagnetic storm shut down the electric grid of Quebec for about nine hours."
+   "term": "Magnetosphere",
+   "meaning": "The region of space where the Earth's field controls how charged particles move.",
+   "example": "The Earth's field turns most of the solar wind aside, so the wind flows round it.",
+   "art": "A simple drawing for: The Earth's field turns most of the solar wind aside, so the wind flows round it."
   },
   {
    "term": "Aurora",
@@ -984,28 +1008,70 @@
    "art": "A simple drawing for: In May 2024 a faint red aurora was seen from Hanle in Ladakh."
   },
   {
+   "term": "Geomagnetic storm",
+   "meaning": "A time when a burst of particles from the Sun shakes the Earth's field for hours or days.",
+   "example": "In March 1989 a geomagnetic storm shut down the electric grid of Quebec for about nine hours.",
+   "art": "A simple drawing for: In March 1989 a geomagnetic storm shut down the electric grid of Quebec for about nine hours."
+  },
+  {
+   "term": "True north",
+   "meaning": "The direction to the North Pole, the point the Earth spins around.",
+   "example": "The shortest shadow of a stick at midday lies along the line of true north and south.",
+   "art": "A simple drawing for: The shortest shadow of a stick at midday lies along the line of true north and south."
+  },
+  {
+   "term": "Magnetic north",
+   "meaning": "The direction a compass shows, which differs a little from true north.",
+   "example": "The North Magnetic Pole has moved from northern Canada towards Siberia since 1831.",
+   "art": "A simple drawing for: The North Magnetic Pole has moved from northern Canada towards Siberia since 1831."
+  },
+  {
+   "term": "Declination",
+   "meaning": "The angle between magnetic north and true north at a place.",
+   "example": "A hiker's map shows the declination for the place and the year it was measured.",
+   "art": "A simple drawing for: A hiker's map shows the declination for the place and the year it was measured."
+  },
+  {
    "term": "Magnetic equator",
    "meaning": "The line round the Earth where the field runs level with the ground, at a dip of zero.",
    "example": "The magnetic equator runs close to the southern tip of India.",
    "art": "A simple drawing for: The magnetic equator runs close to the southern tip of India."
   },
   {
-   "term": "Magnetite",
-   "meaning": "A natural iron mineral that is magnetic, and that some living beings make inside their bodies.",
-   "example": "Magnetotactic bacteria build chains of magnetite grains that line up with the field.",
-   "art": "A simple drawing for: Magnetotactic bacteria build chains of magnetite grains that line up with the field."
+   "term": "Electrojet",
+   "meaning": "A strong electric current that flows in the thin air about 100 kilometres up, above the magnetic equator.",
+   "example": "Rockets from Thumba measured the equatorial electrojet in the early 1960s.",
+   "art": "A simple drawing for: Rockets from Thumba measured the equatorial electrojet in the early 1960s."
   },
   {
-   "term": "Lodestone",
-   "meaning": "A natural stone that is a magnet, made of magnetite.",
-   "example": "Old texts in India, China and Greece describe the lodestone that pulls iron.",
-   "art": "A simple drawing for: Old texts in India, China and Greece describe the lodestone that pulls iron."
+   "term": "Fair test",
+   "meaning": "A test that changes one thing and keeps everything else the same.",
+   "example": "Researchers turn only the field around a bird and keep the light, smells and sounds the same.",
+   "art": "A simple drawing for: Researchers turn only the field around a bird and keep the light, smells and sounds the same."
+  },
+  {
+   "term": "Migration",
+   "meaning": "A regular long journey that a group of animals makes between places, once or twice each year.",
+   "example": "Amur falcons travel from Nagaland across the sea to Africa each autumn.",
+   "art": "A simple drawing for: Amur falcons travel from Nagaland across the sea to Africa each autumn."
   },
   {
    "term": "Inclination compass",
    "meaning": "A way of finding direction from the tilt of the field lines, which tells poleward from equatorward but not north from south.",
    "example": "A European robin's compass is an inclination compass.",
    "art": "A simple drawing for: A European robin's compass is an inclination compass."
+  },
+  {
+   "term": "Magnetite",
+   "meaning": "A natural magnetic iron mineral, which some living beings make inside their bodies.",
+   "example": "Magnetotactic bacteria build chains of magnetite grains that line up with the field.",
+   "art": "A simple drawing for: Magnetotactic bacteria build chains of magnetite grains that line up with the field."
+  },
+  {
+   "term": "Protein",
+   "meaning": "One of the large molecules that do the work inside the cells of living beings.",
+   "example": "Cryptochrome is a protein found in a bird's eye.",
+   "art": "A simple drawing for: Cryptochrome is a protein found in a bird's eye."
   },
   {
    "term": "Cryptochrome",
@@ -1015,21 +1081,15 @@
   },
   {
    "term": "Radical pair",
-   "meaning": "Two molecules that behave like tiny magnets and that form after light hits a protein, a guess for how a bird may sense the field.",
-   "example": "The radical-pair idea says the Earth's field changes how long the pair lasts.",
-   "art": "A simple drawing for: The radical-pair idea says the Earth's field changes how long the pair lasts."
+   "meaning": "Two molecules that form during a short light-driven reaction and that the Earth's field may change.",
+   "example": "The radical-pair idea says the field changes how the reaction ends, depending on which way a bird faces.",
+   "art": "A simple drawing for: The radical-pair idea says the field changes how the reaction ends, depending on which way a bird faces."
   },
   {
-   "term": "Migration",
-   "meaning": "A regular long journey that a group of animals makes between places, once or twice each year.",
-   "example": "Amur falcons travel from Nagaland across the sea to Africa each autumn.",
-   "art": "A simple drawing for: Amur falcons travel from Nagaland across the sea to Africa each autumn."
-  },
-  {
-   "term": "Magnetic map",
-   "meaning": "The idea that a being reads the strength and dip of the field as a sign of where she is.",
-   "example": "Loggerhead hatchlings swim in different directions in a tank when the field of a different place is made around them.",
-   "art": "A simple drawing for: Loggerhead hatchlings swim in different directions in a tank when the field of a different place is made around them."
+   "term": "Map sense",
+   "meaning": "A sense that tells a being where she is, not only which way to go.",
+   "example": "Loggerhead hatchlings swim in different directions when coils copy the field of different places.",
+   "art": "A simple drawing for: Loggerhead hatchlings swim in different directions when coils copy the field of different places."
   },
   {
    "term": "Hatchling",
@@ -1038,34 +1098,10 @@
    "art": "A simple drawing for: Olive ridley hatchlings crawl from the nest to the sea."
   },
   {
-   "term": "Orbit",
-   "meaning": "The curved path of one thing round another, held by gravity.",
-   "example": "The Swarm satellites circle the Earth in orbit, and the Moon circles the Earth in orbit.",
-   "art": "A simple drawing for: The Swarm satellites circle the Earth in orbit, and the Moon circles the Earth in orbit."
-  },
-  {
-   "term": "Circuit",
-   "meaning": "A complete loop of wire, cell and bulb that a current can flow round.",
-   "example": "A torch works when the cell, the bulb and the switch make a complete circuit.",
-   "art": "A simple drawing for: A torch works when the cell, the bulb and the switch make a complete circuit."
-  },
-  {
-   "term": "Short circuit",
-   "meaning": "A wire joined straight across the two ends of a cell, so a large current flows and the wire and cell can get hot.",
-   "example": "This is why the bulb must always be in the loop with the cell.",
-   "art": "A simple drawing for: This is why the bulb must always be in the loop with the cell."
-  },
-  {
-   "term": "Radiation",
-   "meaning": "Fast particles or energy that can harm living cells.",
-   "example": "The Van Allen belts hold fast particles, and the field helps keep them away from the Earth.",
-   "art": "A simple drawing for: The Van Allen belts hold fast particles, and the field helps keep them away from the Earth."
-  },
-  {
-   "term": "Tangent galvanometer",
-   "meaning": "An old instrument that uses the Earth's field as its ruler to measure a current in a coil from the turn of a compass needle.",
-   "example": "In the 1800s a tangent galvanometer measured current before modern meters existed.",
-   "art": "A simple drawing for: In the 1800s a tangent galvanometer measured current before modern meters existed."
+   "term": "Lodestone",
+   "meaning": "A natural stone that is a magnet, made of magnetite.",
+   "example": "Old texts in India, China and Greece describe the lodestone that pulls iron.",
+   "art": "A simple drawing for: Old texts in India, China and Greece describe the lodestone that pulls iron."
   }
  ],
  "games": [
@@ -1286,7 +1322,7 @@
      "qty": 1
     }
    ],
-   "safety": "Use one AA cell only, never a power bank or a wall socket. Never join the two ends of the cell with wire alone, because that is a short circuit. The bulb must always be in the loop, and the loop is closed for about 3 seconds each time. Use weak magnets, never neodymium ones, and keep them away from phones, bank and metro cards, hearing aids and anyone with a pacemaker.",
+   "safety": "Use one AA cell only, never a power bank or a wall socket. Never join the two ends of the cell with wire alone, because the wire and the cell get hot. The bulb must always be in the loop, and the loop is closed for about 3 seconds each time. Use weak magnets, never neodymium ones, and keep them away from phones, bank and metro cards, hearing aids and anyone with a pacemaker.",
    "record": "Draw the floor plan with 12 numbered spots. Write the middle value at each spot as a small arrow. Then write one sentence each for what you thought, what you saw and why.",
    "context": "In this investigation you map what a compass reads at 12 spots in one room. The needle shows the sum of every field at its spot. You bend it with steel, balance it with a magnet and turn it with a coil.",
    "setup": [
@@ -1411,7 +1447,7 @@
        ]
       }
      ],
-     "parent": "By estimate, a coil of 20 turns with a bulb and one AA cell makes perhaps 10 to 20 microtesla at the compass. The needle should turn roughly 15 to 30 degrees. Your numbers will differ. If the bulb does not glow, check the joins. If the needle hardly moves, add turns or bring the tube closer. Stop at once if any wire feels warm. Backup: if you cannot make the coil, use a phone's field-sensor app. Compare the readings next to a steel almirah, a speaker and the middle of the room. Never bring a magnet near the phone."
+     "parent": "By a paper estimate, the coil makes roughly 10 to 25 microtesla at the compass. This is for 20 turns round a 5 centimetre tube, about 0.1 to 0.2 amp, and a compass 2 centimetres from the end. The Earth adds about 35 to 40 along the ground. The needle should turn roughly 15 to 30 degrees. Your numbers will differ. If the bulb does not glow, check the joins. If the needle hardly moves, add turns or bring the tube closer. Stop at once if any wire starts to heat up. Backup: use a phone's field-sensor app. Compare the readings next to a steel almirah, a speaker and the middle of the room. Never bring a magnet near the phone."
     }
    ]
   },
@@ -1972,14 +2008,14 @@
      ],
      "a": 2,
      "why": "The needle settles along the sum of every field at its spot. If you chose another answer, remember that the Earth's field is still there and the speaker's magnet adds to it.",
-     "outcome": 0
+     "outcome": 1
     },
     {
      "t": "truefalse",
      "p": "A compass shows only the Earth's field and nothing else.",
      "a": false,
      "why": "False. It shows the sum of the Earth's field with the fields of steel, magnets and currents close to it.",
-     "outcome": 0
+     "outcome": 1
     },
     {
      "t": "fill",
@@ -1988,7 +2024,7 @@
       "dip"
      ],
      "why": "Dip is the angle of tilt. A compass needle turns only about an upright line, so it cannot show the dip.",
-     "outcome": 1
+     "outcome": 0
     },
     {
      "t": "mcq",
@@ -2009,7 +2045,7 @@
       "770"
      ],
      "why": "This is the Curie point of iron. The Earth's core is hotter, so the field must be made, not stored.",
-     "outcome": 2
+     "outcome": 4
     },
     {
      "t": "sort",
@@ -2042,7 +2078,7 @@
      ],
      "a": "as given",
      "why": "Magnets, currents and steel that the needle's field magnetises all add to the field. Plastic and wood do not.",
-     "outcome": 0
+     "outcome": 1
     },
     {
      "t": "mcq",
@@ -2054,7 +2090,7 @@
      ],
      "a": 1,
      "why": "The outer core is liquid and flows. Its motion makes currents that make the field. A fixed bar magnet is too hot to exist.",
-     "outcome": 2
+     "outcome": 4
     },
     {
      "t": "order",
@@ -2066,14 +2102,14 @@
       "Magnetosphere"
      ],
      "why": "The solid inner core is in the middle. The liquid outer core lies around it, then rock, and the field reaches far out into space as the magnetosphere.",
-     "outcome": 2
+     "outcome": 4
     },
     {
      "t": "truefalse",
      "p": "The Earth's field reaches out into space.",
      "a": true,
      "why": "True. It spreads about ten Earth radii on the Sun's side and bends the paths of charged particles.",
-     "outcome": 3
+     "outcome": 5
     },
     {
      "t": "match",
@@ -2098,7 +2134,7 @@
      ],
      "a": "as given",
      "why": "Each word names a part of how the Sun and the Earth's field meet.",
-     "outcome": 3
+     "outcome": 5
     },
     {
      "t": "write",
@@ -2106,28 +2142,25 @@
      "lines": 3,
      "a": "Coils can turn or change the field while everything else stays the same, so any change in the animal's direction must come from the field.",
      "why": "This is a fair test with one thing changed.",
-     "outcome": 4
+     "outcome": 6
     },
     {
-     "t": "mcq",
-     "p": "A hatchling is put in a tank and the field is turned. She swims a new way. What does this suggest?",
-     "opts": [
-      "The tank was too small",
-      "She is tired",
-      "She uses the field to choose her direction"
-     ],
-     "a": 2,
-     "why": "Because only the field changed, her change of direction suggests she uses it. It does not tell us what she senses.",
-     "outcome": 4
+     "t": "truefalse",
+     "p": "Lava that cooled long ago keeps a record of the Earth's field of its day.",
+     "a": true,
+     "why": "True. As lava cools below the Curie point, its iron grains lock in the direction of the field of that day.",
+     "outcome": 5
     },
     {
      "t": "fill",
      "p": "A robin's compass reads the ____ of the field, and not which pole is north.",
      "a": [
-      "tilt"
+      "tilt",
+      "dip",
+      "slant"
      ],
      "why": "Reversing the up-down tilt turned the robins round. That is called an inclination compass.",
-     "outcome": 4
+     "outcome": 6
     },
     {
      "t": "perspective",
@@ -2145,7 +2178,7 @@
      "ask": "Which would you test first? What would count as evidence?",
      "a": "Answers vary. A strong answer says neither is proved, and names a test, such as adding weak radio noise or removing blue light.",
      "why": "Both ideas are still alive. Good scientists keep both open and ask for tests.",
-     "outcome": 5
+     "outcome": 7
     },
     {
      "t": "write",
@@ -2153,7 +2186,7 @@
      "lines": 3,
      "a": "It makes the coil's field point the other way, so the needle swings to the other side of north.",
      "why": "The needle adds the coil's field to the Earth's, and the direction depends on the direction of the current.",
-     "outcome": 6
+     "outcome": 3
     }
    ]
   },
@@ -2174,21 +2207,22 @@
      ],
      "a": 0,
      "why": "Two equal fields at right angles add to a field half way between. If the coil is stronger, the needle turns further towards it.",
-     "outcome": 0
+     "outcome": 3
     },
     {
      "t": "count",
      "p": "A coil's field is 30 and the Earth's is 40. About how many degrees does the needle turn (nearest 5)?",
      "a": "35",
      "why": "The needle turns by the angle whose rise over run is 30 over 40. That is about 37 degrees, so 35 or 40 is a fair answer.",
-     "outcome": 6
+     "outcome": 3
     },
     {
-     "t": "truefalse",
-     "p": "A magnet held a long way from a compass cannot change the reading.",
-     "a": false,
-     "why": "False. A weak field adds a small amount even from far away. It is only the size of the change that falls as the distance grows.",
-     "outcome": 0
+     "t": "write",
+     "p": "Why read each spot three times and use the middle value?",
+     "lines": 3,
+     "a": "A needle can be nudged by a bump or a breath, so one reading may be wrong. The middle of three drops the odd one out.",
+     "why": "This keeps one spoiled reading from changing the map.",
+     "outcome": 2
     },
     {
      "t": "write",
@@ -2200,15 +2234,16 @@
     },
     {
      "t": "mcq",
-     "p": "Why is the field of a ship measured at several headings?",
+     "p": "Why is a ship's compass checked at several headings?",
      "opts": [
-      "The Earth's field changes as the ship turns",
-      "The compass gets tired",
-      "The ship's field turns with her, changing the error"
+      "The Earth's field changes each time the ship turns",
+      "The compass gets tired on long voyages",
+      "The sea changes the field",
+      "The ship's own field turns with her, so the error changes"
      ],
-     "a": 2,
-     "why": "The ship's steel is fixed to the ship. As she turns, the direction of the steel's pull from north changes, so the error changes.",
-     "outcome": 0
+     "a": 3,
+     "why": "The ship's steel is fixed to the ship. As she turns, the direction of its pull from north changes, so the error changes.",
+     "outcome": 1
     },
     {
      "t": "mcq",
@@ -2220,21 +2255,21 @@
      ],
      "a": 1,
      "why": "The field cannot be kept by fixed magnets in the core. It has to be made by moving metal and current.",
-     "outcome": 2
+     "outcome": 4
     },
     {
      "t": "draw",
      "p": "Draw the Earth with three field lines. Show where the dip is flat, where it is steep and where it is upright.",
      "a": "A circle for the Earth. Field lines that lie level near the middle, tilt in between, and point straight in at the poles.",
      "why": "The tilt depends on the distance from the magnetic equator.",
-     "outcome": 1
+     "outcome": 0
     },
     {
      "t": "truefalse",
      "p": "A computer model and tanks of liquid sodium prove that the Earth's field works in exactly this way.",
      "a": false,
      "why": "False. They show that a field can start and sustain itself from flowing metal, but they do not prove it is the Earth's exact way.",
-     "outcome": 2
+     "outcome": 4
     },
     {
      "t": "fill",
@@ -2245,19 +2280,19 @@
       "radii"
      ],
      "why": "One Earth radius is about 6,371 kilometres. Ten of them is about 63,700 kilometres.",
-     "outcome": 3
+     "outcome": 5
     },
     {
      "t": "mcq",
      "p": "A power company cuts the load on its long lines when a storm from the Sun is expected. Why?",
      "opts": [
-      "A changing field makes extra currents in long wires",
       "Sunlight melts the wires",
-      "Lightning follows the Sun"
+      "Lightning follows the Sun",
+      "A changing field starts extra currents in long wires"
      ],
-     "a": 0,
-     "why": "A changing magnetic field makes a current in a long wire. A big storm can send strong currents that harm the grid.",
-     "outcome": 3
+     "a": 2,
+     "why": "A changing magnetic field starts a current in a long wire. A big storm can send strong currents that harm the grid.",
+     "outcome": 5
     },
     {
      "t": "sort",
@@ -2290,7 +2325,7 @@
      ],
      "a": "as given",
      "why": "A claim is agreed when many groups have tested and repeated it. A claim is argued when different studies disagree or have not been repeated.",
-     "outcome": 5
+     "outcome": 7
     },
     {
      "t": "write",
@@ -2298,19 +2333,19 @@
      "lines": 3,
      "a": "If they changed too, we could not tell whether the field or the other change turned the animal.",
      "why": "A fair test changes one thing.",
-     "outcome": 4
+     "outcome": 6
     },
     {
      "t": "order",
      "p": "Put these steps of a fair test of a moth's compass in order.",
      "a": [
-      "Place the moth in the simulator with the field as it is",
+      "Place the moth in the flight chamber with the field as it is",
       "Record her direction",
       "Turn the field with coils, keeping everything else the same",
       "Record her direction again"
      ],
      "why": "First the moth meets the natural field, then her direction is written. Then only the field is changed and her direction recorded again so the two can be compared.",
-     "outcome": 4
+     "outcome": 6
     },
     {
      "t": "perspective",
@@ -2328,7 +2363,7 @@
      "ask": "Which would you say, and what would you want to test?",
      "a": "Answers vary. A strong answer notes that behaviour is measurable, that inner experience cannot be reached by instruments and that science does not yet know.",
      "why": "Both are honest. The first is careful about what has been shown, and the second is honest that the question is open.",
-     "outcome": 5
+     "outcome": 7
     },
     {
      "t": "write",
@@ -2336,7 +2371,7 @@
      "lines": 3,
      "a": "A bigger current makes a stronger coil field. The needle turns further towards the coil's direction when the coil's field is bigger compared with the Earth's.",
      "why": "The angle depends on how the coil's field compares with the Earth's.",
-     "outcome": 6
+     "outcome": 3
     }
    ]
   },
@@ -2357,7 +2392,7 @@
      ],
      "a": 1,
      "why": "The coil's field was compared with the Earth's field. The angle of the needle gave the ratio of the two.",
-     "outcome": 6
+     "outcome": 3
     },
     {
      "t": "fill",
@@ -2367,14 +2402,14 @@
       "08"
      ],
      "why": "84 ÷ 10 = 8.4, which rounds to 8. At 87 degrees the number was 9, so the drift changed the number from 09 to 08.",
-     "outcome": 3
+     "outcome": 5
     },
     {
      "t": "count",
      "p": "Solar wind moves at 400 kilometres a second. The Sun is 150 million kilometres away. About how many days to reach us?",
      "a": "4",
      "why": "150,000,000 ÷ 400 = 375,000 seconds. Divide by 86,400 seconds in a day to get about 4.3 days.",
-     "outcome": 3
+     "outcome": 5
     },
     {
      "t": "mcq",
@@ -2386,7 +2421,7 @@
      ],
      "a": 0,
      "why": "50 × 10 = 500. The pole moves slowly compared with the size of the Earth but quickly enough to matter for maps.",
-     "outcome": 2
+     "outcome": 5
     },
     {
      "t": "write",
@@ -2394,14 +2429,14 @@
      "lines": 3,
      "a": "You would take away steel, magnets, currents and the instrument's own field. You can never remove all of them, so you also work out what each one adds and subtract it.",
      "why": "A reading is always a sum with the instrument.",
-     "outcome": 0
+     "outcome": 1
     },
     {
      "t": "truefalse",
      "p": "If liquid iron in the core stopped moving, the field would stay for ever, because iron keeps magnetism.",
      "a": false,
      "why": "False. Iron at core temperatures cannot keep magnetism, and the field would fade without the dynamo.",
-     "outcome": 2
+     "outcome": 4
     },
     {
      "t": "perspective",
@@ -2419,7 +2454,7 @@
      "ask": "Which would you choose, and what would you do if both were available?",
      "a": "Answers vary. A strong answer says each has a failure that the other does not have, so using both and checking them against each other is wise.",
      "why": "Cues that disagree tell us more than a single cue. This is how birds and moths also find their way.",
-     "outcome": 5
+     "outcome": 7
     },
     {
      "t": "mcq",
@@ -2430,15 +2465,15 @@
       "Flat field lines give no hint of direction"
      ],
      "a": 2,
-     "why": "At the equator the lines are level and do not tilt, so the tilt cannot show which way is poleward. She may use the Sun and the stars there.",
-     "outcome": 4
+     "why": "At the equator the lines are level and do not tilt, so the tilt cannot show which way is poleward. How birds cross that line is still being studied.",
+     "outcome": 6
     },
     {
      "t": "draw",
      "p": "Draw a coil, cell, bulb and compass with the bulb in the loop. Add an arrow for the coil's field.",
      "a": "A loop with the coil, the bulb and the cell joined end to end. The compass sits at one end of the coil, and an arrow shows the field along the coil's axis.",
      "why": "The bulb stops the cell from being shorted and shows that a current flows.",
-     "outcome": 6
+     "outcome": 3
     },
     {
      "t": "match",
@@ -2463,7 +2498,7 @@
      ],
      "a": "as given",
      "why": "Each is a real step in measuring or modelling the field.",
-     "outcome": 3
+     "outcome": 5
     },
     {
      "t": "fill",
@@ -2472,7 +2507,7 @@
       "current"
      ],
      "why": "Without current there is no field from the coil. That is why a coil can cancel a ship's field only while the current runs.",
-     "outcome": 6
+     "outcome": 3
     },
     {
      "t": "mcq",
@@ -2484,7 +2519,7 @@
      ],
      "a": 1,
      "why": "Studies disagree. A good scientist keeps the claim open and asks for more tests.",
-     "outcome": 5
+     "outcome": 7
     },
     {
      "t": "write",
@@ -2492,14 +2527,14 @@
      "lines": 3,
      "a": "For example, the taste of food is a sum of smell, tongue, temperature and what you expect. Or the sound in the room is the sum of many sources.",
      "why": "This is the link between the needle's reading and our own.",
-     "outcome": 0
+     "outcome": 1
     },
     {
      "t": "truefalse",
      "p": "A magnetised needle on a leaf in a bowl of water is a simple compass.",
      "a": true,
      "why": "True. It turns until it lies along the field. Keep it away from steel, which also pulls it.",
-     "outcome": 1
+     "outcome": 0
     },
     {
      "t": "mcq",
@@ -2511,7 +2546,7 @@
      ],
      "a": 0,
      "why": "The gate's pull gets weaker as you move away, so the sum is closer to the Earth's field alone.",
-     "outcome": 1
+     "outcome": 2
     }
    ]
   }
@@ -2519,156 +2554,170 @@
  "quiz": [
   {
    "t": "mcq",
-   "p": "Meena puts a steel lid 3 cm east of a compass and the needle leans east. What is it reading?",
+   "p": "Ravi floats a magnetised needle on a leaf in a bowl, with no magnet or steel near. It turns and settles north and south. What does this show?",
    "opts": [
-    "The Earth's field has turned east",
-    "The Earth's field plus the pull of the steel",
-    "Only the fridge magnet's field"
+    "The leaf pulls the needle north",
+    "A magnetic field already fills the room",
+    "The water is magnetic",
+    "The needle has lost its magnetism"
    ],
    "a": 1,
-   "why": "The needle shows the sum of every field at its spot. If you chose another answer, remember that the Earth's field has not changed. The steel has added a pull.",
+   "why": "With every magnet gone, the needle still turns. So a field is already there. It belongs to the whole Earth.",
    "outcome": 0
   },
   {
    "t": "mcq",
-   "p": "In a room map, spot B leans 25 degrees and every other spot leans about 5. What is the best guess?",
+   "p": "A compass beside a steel almirah points 30 degrees away from north. What is the best explanation?",
    "opts": [
-    "The Earth's field changes by 20 degrees across a room",
-    "The compass broke at B",
-    "Steel or a magnet is close to B"
+    "The Earth's field has turned by 30 degrees",
+    "The almirah has switched off the Earth's field",
+    "The compass is broken",
+    "The needle lies along the Earth's field and the almirah's field added together"
    ],
-   "a": 2,
-   "why": "Natural changes across a room are small. A big lean at one spot points to something close. Check by moving the compass and looking for the lean to stay at B.",
+   "a": 3,
+   "why": "A needle lies along the sum of every field at its spot. Steel in the Earth's field becomes a weak magnet and adds a field of its own.",
    "outcome": 1
   },
   {
    "t": "mcq",
-   "p": "Why not read each spot only once and move on?",
+   "p": "In a room map, nine spots lean about 5 degrees. A tenth leans 40, and 8 after the compass is moved a hand's width. What does this show?",
    "opts": [
-    "A needle can be nudged, and the middle of three is more trustworthy",
-    "Three readings are quicker",
-    "The Earth's field changes each second"
+    "Steel or a magnet was very close to the first place at that spot",
+    "The Earth's field jumps about in a room",
+    "Compasses lean at every tenth spot",
+    "The needle was tired"
    ],
    "a": 0,
-   "why": "One reading can be spoiled by a bump. The middle of three drops the odd one out.",
-   "outcome": 1
-  },
-  {
-   "t": "mcq",
-   "p": "The core is far hotter than 770 degrees Celsius. What does this say about the Earth's field?",
-   "opts": [
-    "It is stored in cold iron nearby",
-    "It must be made all the time by moving metal",
-    "It does not exist deep down"
-   ],
-   "a": 1,
-   "why": "Iron loses its magnetism above its Curie point. The core cannot hold fixed magnetism, so the field has to be made, as an electromagnet is, while the metal flows.",
+   "why": "A big lean that fades when you move away points to something close, such as hidden steel. Natural changes across a room are small.",
    "outcome": 2
   },
   {
    "t": "mcq",
-   "p": "Charged particles from the Sun reach the Earth's field. What does the field do to most of them?",
+   "p": "Researchers want a caged bird to meet a field that points a new way. Why do coils round the cage work?",
    "opts": [
-    "Bends them round the planet",
-    "Stops them dead",
-    "Pulls them in to the ground"
+    "The coils take the Earth's field away completely",
+    "The coils make the cage heavier",
+    "The coil's field adds to the Earth's, so the total points a new way",
+    "The coils only work while the bird flies"
    ],
-   "a": 0,
-   "why": "The Earth's field bends the paths of charged particles, so most flow round the planet, and some go down to the poles to make the aurora.",
+   "a": 2,
+   "why": "Fields add. A small current in the coils adds a field, so the sum, and north inside the cage, can be turned to any direction.",
    "outcome": 3
   },
   {
    "t": "mcq",
-   "p": "A researcher wants to know if a lizard finds her way home by the field. Which test is fair?",
+   "p": "A friend says the Earth's field is kept in a bar magnet of iron at the centre. Which fact shows this cannot be right?",
    "opts": [
-    "Take her far away",
-    "Cover her eyes",
-    "Turn only the field with coils, and keep everything else the same"
+    "Iron is too heavy to reach the centre",
+    "The core is far hotter than the heat at which iron stops being a magnet",
+    "Earthquake waves cannot cross iron",
+    "Bar magnets cannot be made of iron"
    ],
-   "a": 2,
-   "why": "A fair test changes one thing. If only the field is turned and her direction changes, she was using it.",
+   "a": 1,
+   "why": "Above about 770 degrees Celsius the tiny magnets in iron fall out of line. The core is thousands of degrees, so the field has to be made afresh all the time.",
    "outcome": 4
   },
   {
    "t": "mcq",
-   "p": "A robin turns when only the tilt of the field is reversed, with north left alone. What does it suggest?",
+   "p": "Which pair of rules lets moving liquid iron keep a field going?",
    "opts": [
-    "She cannot sense the field",
-    "Her compass uses tilt, not just north",
-    "The field has no effect on any bird"
+    "Heat makes iron magnetic, and cold makes it electric",
+    "A current needs a magnet, and a magnet needs a current from outside",
+    "Magnets last for ever, and iron never moves",
+    "Moving metal in a field starts a current, and a current makes a field"
    ],
-   "a": 1,
-   "why": "Her turning shows that tilt matters to her. That is an inclination compass.",
+   "a": 3,
+   "why": "Metal moving in a field starts a current. A current makes a field. The two feed each other while the iron keeps churning. This is the geodynamo.",
    "outcome": 4
   },
   {
    "t": "mcq",
-   "p": "Which statement is still argued by researchers?",
+   "p": "After a strong storm from the Sun, a compass on a table wanders by about a degree for hours. What has happened?",
    "opts": [
-    "Cattle line up north and south",
-    "The outer core is liquid",
-    "Robins use the tilt of the field"
+    "A burst of charged particles has shaken the Earth's field",
+    "The Moon has pulled the needle",
+    "The iron in the core has stopped flowing",
+    "The Sun has made the compass hot"
    ],
    "a": 0,
-   "why": "Studies disagree about the cattle. The liquid outer core and the robins' tilt compass have been tested and repeated.",
+   "why": "A burst of particles from the Sun strikes the Earth's field and shakes it. This is a geomagnetic storm.",
    "outcome": 5
   },
   {
    "t": "mcq",
-   "p": "Magnetite grains or a light-driven reaction in the eye may sense the field. What can we say?",
+   "p": "Why must a map of the Earth's field show the year it was made?",
    "opts": [
-    "The light idea is proved",
-    "Magnetite is proved",
-    "Both ideas are still being tested"
+    "Paper fades with time",
+    "Compass needles grow old",
+    "The field drifts as the liquid core keeps churning",
+    "The Sun moves across the sky"
    ],
    "a": 2,
-   "why": "Neither is proved. Both may be true, for different jobs.",
+   "why": "The churning never repeats exactly, so the field slowly drifts. The magnetic pole moves, and so does the declination at every place.",
    "outcome": 5
   },
   {
    "t": "mcq",
-   "p": "A coil's field is twice as strong as the Earth's, and at right angles. How far does the needle turn from north?",
+   "p": "Researchers want to know if a frog senses the Earth's field. Which test is fair?",
    "opts": [
-    "More than 45 degrees",
-    "Less than 45 degrees",
-    "Exactly 90 degrees"
+    "Cover her eyes and watch her",
+    "Take her far away and see if she returns",
+    "Offer her a new food",
+    "Turn only the field around her with coils and keep everything else the same"
    ],
-   "a": 0,
-   "why": "Equal fields give 45 degrees. A coil twice as strong pulls the needle further, to about 63 degrees.",
+   "a": 3,
+   "why": "A fair test changes one thing. If only the field turns and she turns too, she is using the field.",
    "outcome": 6
   },
   {
    "t": "mcq",
-   "p": "A needle sits at 45 degrees from north with the coil on. The cell is reversed. Where does it point?",
+   "p": "Hatchlings swim in different directions when coils copy the fields of different ocean places. What does this suggest?",
    "opts": [
-    "Back at north",
-    "45 degrees on the other side of north",
-    "At 90 degrees"
+    "The tank is leaking",
+    "Field strength and dip together may tell a hatchling where she is",
+    "The coils attract the hatchlings",
+    "Hatchlings can see the coils"
    ],
    "a": 1,
-   "why": "Reversing the cell turns the coil's field round, so the needle swings to the other side by the same amount.",
+   "why": "Strength and dip differ from place to place, like a pin code. The hatchlings seem to read them as a sign of place, so this is a map sense.",
    "outcome": 6
   },
   {
    "t": "mcq",
-   "p": "Why can a coil cancel a ship's field better than a magnet?",
+   "p": "Which of these is agreed by researchers, not argued?",
    "opts": [
-    "It is cheaper",
-    "It is heavier",
-    "Its current can be turned up, down or off"
+    "Cattle stand north to south on purpose",
+    "The human brain reacts to a turned field",
+    "The field has reversed many times, as rocks on every continent show",
+    "A bird senses the field with magnetite and not with cryptochrome"
    ],
    "a": 2,
-   "why": "The ship's field changes with her heading and cargo. A coil with a current that can be changed follows it.",
-   "outcome": 6
+   "why": "The reversals are recorded in cooled lava and in the sea floor. The cattle, the brain and the sensor are all still being tested.",
+   "outcome": 7
+  },
+  {
+   "t": "mcq",
+   "p": "A robin loses her direction when very weak radio noise is added. It could upset a chemical reaction, and could not turn a grain of iron. What is a fair thing to say?",
+   "opts": [
+    "This fits the light-driven idea better, but nobody has found the sensor, so it stays open",
+    "The magnetite idea is proved",
+    "The cryptochrome idea is proved",
+    "Birds have no sensor"
+   ],
+   "a": 0,
+   "why": "The result fits the chemical idea better. Neither idea has been proved, because no sensor has yet been found, switched off and seen to remove the sense.",
+   "outcome": 7
   }
  ],
  "applications": [
   "Ships and aircraft use compasses that are adjusted with small magnets, and a table of errors is kept for each heading, much as in the experiment. Large ports have people whose work is to adjust them.",
   "Phones read the field with a tiny sensor and subtract the phone's own field. The figure-of-eight wave in the compass app helps the phone find that own field.",
-  "Runway numbers at airports such as Chennai and Mumbai come from the compass direction of the runway. After some years of drift a number may change, for example from 09 to 08. Planes, ships and phones use a model of the field that is refreshed regularly.",
-  "Observatories such as Alibag, near Mumbai, record the field day and night. A big solar storm shows up as a wiggle in the record, and power companies use warnings from spacecraft that watch the Sun. India's Aditya-L1 watches from the same kind of place, near the Earth and towards the Sun.",
+  "Runway numbers at airports such as Chennai and Mumbai come from the compass direction of the runway. After some years of drift a number may change, for example from 09 to 08. Planes, ships and phones use a model of the field that is refreshed every five years.",
+  "Observatories such as Alibag, near Mumbai, record the field day and night. A big storm from the Sun shows up as a wiggle in the record, and power companies use warnings from spacecraft that watch the Sun. India's Aditya-L1 watches from about 15 lakh kilometres towards the Sun.",
   "Rockets from Thumba, near Thiruvananthapuram, measured a current high in the air called the equatorial electrojet. The magnetic equator ran close to that launch site.",
-  "Researchers who study turtles, birds and moths use coils to change the field around an animal. Conservation groups such as the Students' Sea Turtle Conservation Network in Chennai protect olive ridley nests on the beach."
+  "Researchers who study turtles, birds and moths use coils to change the field around an animal. Conservation groups such as the Students' Sea Turtle Conservation Network in Chennai protect olive ridley nests on the beach.",
+  "Cranes that lift scrap steel, doorbells and loudspeakers each use a coil that becomes a magnet while current flows. A person can switch it on, off or the other way round, as in the room experiment.",
+  "Archaeologists date old kilns because fired clay locks in the Earth's field of its day, much as cooled lava does."
  ],
  "spotted": [
   {
@@ -2690,6 +2739,10 @@
   {
    "text": "When you see a speaker or a fan motor, remember that it has a magnet inside. A compass will tell you if you bring it close.",
    "art": "A small speaker with a compass held beside it."
+  },
+  {
+   "text": "At a scrapyard or a port, look for a crane with a flat round plate on its hook. The plate is an electromagnet that holds steel while the current flows.",
+   "art": "A scrapyard crane lifting scrap steel with a round plate."
   }
  ],
  "ask_kids": [
@@ -2699,7 +2752,8 @@
   "A hatchling swims in a new direction when only the field is changed. What do you think she senses, and how would you test it?",
   "Your compass shows a sum. What else in your day shows a sum that you cannot take apart?",
   "Why do you think the gap between magnetic north and true north is small in India?",
-  "If you could ask a robin one question about her compass, what would it be?"
+  "A robin's compass tells poleward from equatorward. Why might that be enough to find her way?",
+  "If a robin could tell us, what would we want to ask about how she senses the field? How could we find out without her telling us?"
  ],
  "jokes": [
   {

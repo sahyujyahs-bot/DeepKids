@@ -1,0 +1,15 @@
+{
+ "unit": "sci.states.phase-maps.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.2.items.7.opts.3",
+   "value": "The air pushes so little that body water could boil"
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.0.do",
+   "value": "Copy this table: Chennai 0 metres, Bengaluru 920, Ooty 2,240, Leh 3,500, top of Mount Everest 8,849. For each, divide the height by 300 and subtract it from 100. The answers are Chennai about 100 degrees, Bengaluru about 97 degrees, Ooty about 92 degrees (the real value is about 93), Leh about 88 degrees, Everest about 70 degrees. The lesson says about 100, 97, 93, 88 and 70."
+  }
+ ]
+}

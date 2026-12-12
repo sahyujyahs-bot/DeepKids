@@ -16,13 +16,18 @@
 7. You will be able to link a landform with its rain, its plants, its minerals and its crops. You will also give two views on how land should be used.
 
 ## Terms
+- **Landform**: A natural shape of the Earth's surface, such as a mountain, plateau, plain, desert, coast or island. *e.g.* The Himalaya, the Thar and the Lakshadweep atolls are all landforms.
+- **Weathering**: The slow breaking of rock into pieces where it stands, by heat and cold, water, air and living beings. *e.g.* Over thousands of years, basalt breaks down into black soil.
+- **Laterite**: A red, holed stone made where heavy rain has weathered rock, which people cut into building blocks. *e.g.* In Kerala and on the Konkan coast, houses are built of laterite.
+- **Erosion**: The carrying away of broken rock and soil by rivers, wind, waves and ice. *e.g.* A river in flood carries mud from the hills to the plains.
+- **Deposition**: The dropping of rock and soil when the river, wind or wave that carried it slows down. *e.g.* A river reaching flat land drops its heaviest pieces first.
 - **Latitude**: How far north or south of the Equator a place is, measured in degrees. *e.g.* Kanyakumari is at about 8 degrees north, and Kashmir is at about 37 degrees north.
 - **Longitude**: How far east or west of a line through Greenwich in London a place is, measured in degrees. *e.g.* Gujarat is at about 68 degrees east and Arunachal Pradesh is at about 97 degrees east.
-- **Hemisphere**: Half of the Earth, such as the northern half or the eastern half. *e.g.* India lies in the northern and eastern hemispheres.
 - **Equator**: The imaginary line round the middle of the Earth, halfway between the poles. *e.g.* Latitude is counted from the Equator.
 - **Tropic of Cancer**: The line of latitude at about 23.5 degrees north, which cuts across India. *e.g.* It passes through states from Gujarat to Mizoram.
-- **Standard time**: One agreed clock time used across a whole country or region. *e.g.* All of India keeps Indian Standard Time, set by a line of longitude near Prayagraj.
 - **Border**: A line on a map that marks where one country's land ends and another's begins. *e.g.* Maps printed in different countries show a few border lines in different places.
+- **Coastline**: The line where land meets sea. *e.g.* India's coastline was measured again in 2024 and found to be about 11,100 kilometres.
+- **Standard time**: One agreed clock time used across a whole country or region. *e.g.* All of India keeps Indian Standard Time, set by a line of longitude near Prayagraj.
 - **Union Territory**: A part of India governed more directly by the central government, though some have their own assemblies. *e.g.* Delhi and Puducherry are Union Territories with their own assemblies.
 - **Himalaya**: A mountain system about 2,400 kilometres long along India's north, made of three parallel ranges. *e.g.* Its three ranges are the Himadri, the Himachal and the Shiwalik.
 - **Pass**: A gap or low point between higher ground, used by people to cross a mountain range. *e.g.* Zoji La joins the Kashmir valley to Ladakh.
@@ -30,26 +35,28 @@
 - **Snow-fed river**: A river that gets water from melting snow and ice as well as from rain, so it flows all year. *e.g.* The Indus, the Ganga and the Brahmaputra are snow-fed.
 - **Rain-fed river**: A river that flows mainly in the wet season and shrinks in the dry season. *e.g.* The Godavari swells in the monsoon and shrinks in summer.
 - **Alluvium**: Fine soil, sand and silt that a river carries and drops. *e.g.* The northern plains are a huge sheet of alluvium.
-- **Weathering**: The slow breaking of rock into small pieces by rain, heat and plant roots. *e.g.* Over thousands of years, basalt breaks down into black soil.
-- **Erosion**: The wearing away of rock and soil by water, wind or ice, and the carrying of it to another place. *e.g.* A river in flood carries mud from the hills to the plains.
-- **Delta**: The fan of land that a river builds where it meets the sea. *e.g.* The Kaveri delta is the rice bowl of Tamil Nadu.
 - **Plain**: A wide stretch of flat or gently sloping land. *e.g.* The Great Plain of northern India was built by rivers.
+- **Delta**: The fan of land that a river builds where it meets the sea. *e.g.* The Kaveri delta is the rice bowl of Tamil Nadu.
 - **Plateau**: A high, fairly flat stretch of land. *e.g.* The Deccan Plateau covers much of southern and central India.
 - **Lava**: Melted rock that comes out of a volcano or a crack in the ground. *e.g.* Lava poured out over western India about 66 million years ago.
 - **Basalt**: A dark, hard rock that forms when lava cools. *e.g.* Ellora and Ajanta caves are cut into basalt.
+- **Clay**: The finest grains in soil, which hold water between them. *e.g.* Black soil is full of clay, so it holds water for months.
 - **Regur**: Black soil that forms when basalt breaks down. It is dark, clay-rich and holds water well. *e.g.* Black soil is good for cotton.
+- **Mass extinction**: A time when a large share of all living kinds died out within a short span of the Earth's history. *e.g.* Many scientists link one to the end of the big dinosaurs, about 66 million years ago.
 - **Ghats**: The two mountain ranges along the west and east edges of the peninsular plateau. *e.g.* The Western Ghats run close to the Arabian Sea.
 - **Rain shadow**: A dry area on the far side of a mountain, where the wind has already dropped its rain. *e.g.* Pune lies east of the Ghats and gets less rain than Mumbai.
 - **Desert**: A place that gets very little rain. *e.g.* The Thar is a desert of sand, rock and gravel in western Rajasthan.
 - **Dune**: A hill of sand shaped and moved by the wind. *e.g.* Dunes in the Thar move by a few metres a year.
-- **Evaporation**: When water turns into vapour and goes into the air. *e.g.* In the Thar's heat, much of the rain that falls is lost by evaporation.
 - **Seasonal river**: A river that flows only for part of the year. *e.g.* The Luni flows after rain and is a dry bed for most of the year.
+- **Coastal plain**: The strip of low land between hills and the sea. *e.g.* The west coast is a narrow coastal plain, and the east coast is wider.
+- **Backwater**: A long lagoon shut in by a bank of sand thrown up by waves. *e.g.* The backwaters of Kerala lie behind such sand banks.
+- **Atoll**: A ring of coral reef with a shallow lagoon inside. *e.g.* Lakshadweep's islands are atolls.
+- **Coral**: A tiny sea animal who builds a hard reef, a little more each year. *e.g.* Coral animals built the reefs of Lakshadweep on top of old sunken volcanoes.
 - **Mangrove**: A forest of trees that grow in salty mud on coasts and deltas. *e.g.* The Sundarbans, Bhitarkanika and Pichavaram have mangroves.
-- **Natural vegetation**: The plants that grow in a place without being sown or planted. *e.g.* Thorny scrub grows in the Thar and tall forest in the Western Ghats.
 - **Climate**: The usual weather of a place over many years. *e.g.* The Thar has a dry climate and Cherrapunji a very wet one.
+- **Natural vegetation**: The plants that grow in a place without being sown or planted. *e.g.* Thorny scrub grows in the Thar and tall forest in the Western Ghats.
 - **Natural resource**: Something from nature that people use, such as soil, water, minerals, forests and wind. *e.g.* Coal and iron ore are resources of the Chota Nagpur plateau.
 - **Mineral**: A natural solid with a fixed makeup, found in rocks, such as the mica and iron in the ground. *e.g.* The Chota Nagpur plateau holds minerals such as mica.
-- **Mass extinction**: A time when a large share of all living kinds died out within a short span of the Earth's history. *e.g.* Many scientists link one to the end of the big dinosaurs, about 66 million years ago.
 - **Ecologically sensitive area**: A region where building, mining and clearing are limited, to protect its living beings and water. *e.g.* Parts of the Western Ghats have been proposed for this.
 
 ## Explanations
@@ -357,7 +364,7 @@ In Delhi, her cousin's family met them on the platform. Meenakshi hugged them, a
 ## Games
 ### g1 · Which Landform? A clue card game with 12 cards (25 min)
 - **rules:** Shuffle the 12 cards. Put them in one pile with the clue side up.; Players take turns to be the guesser. The player on the guesser's left is the reader. In a game for two, the other player is the reader.; The reader turns the top card, reads the clue aloud and keeps the back hidden.; The guesser gives an answer and a reason. They may talk it over for 10 seconds.; The reader reads the back. A good answer earns 1 point. A good reason that matches the idea on the back earns 1 point.; If the answer is wrong, the guesser can still earn the point for a reason that matches. Then the card goes to the discard pile.; The game ends when all 12 cards are used. With 2, 3 or 4 players, each player is the guesser 6, 4 or 3 times.; The player with the most points wins. A tie is a shared win. Then talk about which clue was hardest.
-- **Printable cards: 12 landform cards (front is the clue, back is the answer and the reason):** Snow peaks in three parallel ranges, and the source of rivers that flow all year. Which landform? (back: The Himalaya, with the Shiwalik, Himachal and Himadri ranges.); Name two passes of the Himalaya. (back: Zoji La and Nathu La. Khardung La and Shipki La are others.); Which three rivers built the Great Plain of northern India? (back: The Indus, the Ganga and the Brahmaputra, with their branches.); Cracks a hand wide open in a black-soil field in summer. Why? (back: Black soil is clay-rich. It swells when wet and shrinks and cracks when dry.); Uplands north of the Narmada, including the Malwa plateau. What are they called? (back: The Central Highlands, on the northern edge of the peninsular plateau.); A steep range close to the west coast, with a wide gap near Palakkad. Which one? (back: The Western Ghats.); Lower, broken hills on the east, cut by the Mahanadi and the Godavari. Which one? (back: The Eastern Ghats.); Which two big plateau rivers flow west to the Arabian Sea? (back: The Narmada and the Tapi, in two long straight valleys.); A dry land west of the Aravalli with thorny bushes. Which desert? (back: The Thar Desert.); What helps desert plants such as the khejri live in the Thar? (back: Deep roots, small leaves and thorns that save water.); Which line of latitude, at about 23.5 degrees north, cuts across India? (back: The Tropic of Cancer.); A state has its own elected government. What is different about a Union Territory? (back: The central government governs it more closely, though some have their own assemblies.)
+- **Printable cards: 12 landform cards (front is the clue, back is the answer and the reason):** Snow peaks in three parallel ranges, and the source of rivers that flow all year. Which landform? (back: The Himalaya, with the Shiwalik, Himachal and Himadri ranges.); Water seeps into a crack in a Himalayan rock, freezes and splits it. What is this called, and where do the pieces go? (back: Weathering. The rock is broken where it stands, and erosion carries the pieces away later.); Which three rivers built the Great Plain of northern India? (back: The Indus, the Ganga and the Brahmaputra, with their branches.); Cracks a hand wide open in a black-soil field in summer. Why? (back: Black soil is clay-rich. It swells when wet and shrinks and cracks when dry.); A ring of coral round a shallow lagoon, in the Arabian Sea. What is it, and who built it? (back: An atoll, as in Lakshadweep. Tiny coral animals built it on top of old sunken volcanoes.); A steep range close to the west coast, with a wide gap near Palakkad. Which one? (back: The Western Ghats.); Lower, broken hills on the east, cut by the Mahanadi and the Godavari. Which one? (back: The Eastern Ghats.); Which two big plateau rivers flow west to the Arabian Sea? (back: The Narmada and the Tapi, in two long straight valleys.); A dry land west of the Aravalli with thorny bushes. Which desert? (back: The Thar Desert.); What helps desert plants such as the khejri live in the Thar? (back: Deep roots, small leaves and thorns that save water.); Which line of latitude, at about 23.5 degrees north, cuts across India? (back: The Tropic of Cancer.); A state has its own elected government. What is different about a Union Territory? (back: The central government governs it more closely, though some have their own assemblies.)
 - **Printable score sheet: Score sheet, to copy by hand: one column for each player and 12 rows, one for each card:** For each card, write a tick for a good answer and a tick for a good reason.; At the end, add up each column. The player with the most points wins. A tie is a shared win.
 - **g1s1 (5 min)**  
   *Parent does:* Cut out the 12 cards from the printed sheet and shuffle them. Make sure each card has the clue on the front and the answer on the back.  
@@ -368,7 +375,7 @@ In Delhi, her cousin's family met them on the platform. Meenakshi hugged them, a
   *Parent does:* Play the game. After each card, spend 10 seconds on the reason: what rock, water or slope makes this landform what it is?  
   *Parent says:* Listen to the clue. Which landform is it? What is it made of, and what grows there?  
   *Child mode:* Listen to the clue. Name the landform. Give a reason.
-  - Ask: Which two cards were about the same idea? (good: The Western Ghats and the east-flowing rivers both come from the tilt of the plateau.; The Luni and the Thar both come from sand letting water sink.)
+  - Ask: Which two cards were about the same idea? (good: The Western Ghats card and the Eastern Ghats card are both about the edges of the plateau.; The Thar card and the khejri card are both about living with very little rain.)
 - **g1s3 (5 min)**  
   *Parent does:* Count the points. Pick the hardest card and explain it to someone who has not played.  
   *Parent says:* Which clue was hardest? Can you explain it now?  
@@ -421,9 +428,9 @@ In Delhi, her cousin's family met them on the platform. Meenakshi hugged them, a
 
 ## Activities
 ### a1 · How big is India? Latitude, longitude and the clock (25 min)
-- **record:** A table with each place, its latitude, its longitude and its hemisphere. Then the distances in kilometres and the time difference in minutes.
+- **record:** A table with each place, its latitude, its longitude and whether it is in the northern or southern half of the world. Then the distances in kilometres and the time difference in minutes.
 - **a1s1 (8 min)**  
-  *Parent does:* Find Kanyakumari, your own town and Srinagar on the map. Read the latitude and the longitude of each. Write them in a table. Write whether each is in the northern or southern hemisphere, and the eastern or western.  
+  *Parent does:* Find Kanyakumari, your own town and Srinagar on the map. Read the latitude and the longitude of each. Write them in a table. Write whether each is in the northern or southern half of the world, and the eastern or western half.  
   *Parent says:* Latitude tells how far north of the Equator. Longitude tells how far east of Greenwich. Which hemispheres is India in?  
   *Child mode:* Find three places. Write their latitude and longitude.
   - Note: Kanyakumari is at about 8 degrees north and 77 degrees east. Srinagar is at about 34 degrees north and 75 degrees east. Your own town will differ. Phone maps show the coordinates when you hold a finger on a place.
@@ -519,7 +526,7 @@ In Delhi, her cousin's family met them on the platform. Meenakshi hugged them, a
   *Parent does:* Now try a creative idea. Make a half-pipe from folded foil that rests in the groove. Or cover part of the groove with a card tunnel, so the water cannot dry in the air. Or make a design of your own. Pour 100 millilitres and measure.  
   *Parent says:* What if the water was in a covered channel? What would it stop, besides sinking?  
   *Child mode:* Try a foil half-pipe, or a covered tunnel. Pour and measure.
-  - Note: The cover stops evaporation, and a hot sun dries water in the open. This is a model with a small pour. Real canals are lined and sometimes covered, and they are built with much more care.
+  - Note: The cover keeps the hot air from turning the water into vapour, and a hot sun dries water in the open. This is a model with a small pour. Real canals are lined and sometimes covered, and they are built with much more care.
 - **ch1s4 (5 min)**  
   *Parent does:* Pick your best design. Write why it worked, and what it cost in time, money or materials. Then invent one more idea.  
   *Parent says:* Which design would you build in a real desert? What would it cost?  
@@ -531,12 +538,12 @@ In Delhi, her cousin's family met them on the platform. Meenakshi hugged them, a
 1. (mcq) India's mainland runs from about 8 to 37 degrees north. One degree is about 111 kilometres. About how long is that?  
    Options: About 320 kilometres / About 32,000 kilometres / About 3,200 kilometres / About 900 kilometres  
    **Answer:** About 3,200 kilometres. *Why:* The span is 29 degrees. 29 times 111 is 3,219, which is about 3,200 kilometres.
-2. (fill) India lies in the northern and ____ hemispheres.  
+2. (fill) India lies in the northern and ____ halves of the world.  
    **Answer:** ['eastern', 'east']. *Why:* It is north of the Equator and east of the Greenwich line.
-3. (match) Match each pass with what it joins or is known for.  
-   **Answer:** Zoji La → joins the Kashmir valley to Ladakh; Nathu La → joins Sikkim to Tibet; Khardung La → one of the highest roads vehicles can use. *Why:* A pass is a low place where a mountain wall can be crossed. Roads and traders use them.
-4. (truefalse) Rivers of the plateau, such as the Godavari, shrink in the dry season.  
-   **Answer:** True. *Why:* True. They depend on rain, so they swell in the monsoon and shrink when it ends.
+3. (fill) The Luni river sinks into sand because sand is made of loose grains with ____ between them.  
+   **Answer:** ['gaps', 'spaces']. *Why:* Water drains down through the gaps, so the river gets smaller as it crosses the sand.
+4. (truefalse) India keeps one clock for the whole country, though the Sun rises almost two hours earlier in Arunachal Pradesh than in Gujarat.  
+   **Answer:** True. *Why:* True. The Earth turns 15 degrees of longitude each hour, and India is about 29 degrees wide.
 5. (sort) Sort each river as snow-fed or rain-fed.  
    **Answer:** Ganga → Snow-fed; Godavari → Rain-fed; Brahmaputra → Snow-fed; Kaveri → Rain-fed; Indus → Snow-fed; Krishna → Rain-fed. *Why:* The northern rivers begin in snow and ice. The plateau rivers depend on the monsoon.
 6. (mcq) Muddy river water stands in a bucket for an hour. What do you see?  
@@ -556,8 +563,8 @@ In Delhi, her cousin's family met them on the platform. Meenakshi hugged them, a
 12. (mcq) Which river flows west to the Arabian Sea in a long straight valley?  
    Options: The Godavari / The Narmada / The Krishna / The Kaveri  
    **Answer:** The Narmada. *Why:* Most plateau rivers flow east, but the Narmada flows west between two long ranges.
-13. (odd) Which is the odd one out, and why? Malwa plateau, Bundelkhand upland, Aravalli hills, Sundarbans.  
-   **Answer:** The Sundarbans. The first three are uplands of the Central Highlands. The Sundarbans is a delta of mangrove forest.. *Why:* The odd one is a river delta by the sea. The others are higher land on the plateau.
+13. (match) Match each word with what it does to rock.  
+   **Answer:** weathering → breaks rock where it stands; erosion → carries the pieces away; deposition → drops the pieces when the carrier slows. *Why:* Weathering makes the pieces, erosion moves them, and deposition leaves them somewhere new.
 14. (perspective) Everest lies on the border of Nepal and Tibet. Who owns a mountain?  
    **Answer:** Answers vary. No view is marked right. A strong answer says each view is about a different question, such as law, use or care.. *Why:* Both views are real, and they answer different questions. A line on a map is agreed by people.
 15. (write) Pick one landform. Say one thing it lets grow and one thing it keeps from growing.  
@@ -568,10 +575,10 @@ In Delhi, her cousin's family met them on the platform. Meenakshi hugged them, a
    **Answer:** The Palakkad Gap. *Why:* The Western Ghats form an almost unbroken wall, but the Palakkad Gap is a wide break in it.
 2. (match) Match each river with where it goes.  
    **Answer:** Godavari → east to the Bay of Bengal; Narmada → west to the Arabian Sea; Kaveri → east, building a delta that is the rice bowl of Tamil Nadu; Tapi → west to the Arabian Sea. *Why:* Most plateau rivers follow the tilt of the land to the east. The Narmada and Tapi run west in two long valleys.
-3. (truefalse) The Eastern Ghats are higher and have fewer gaps than the Western Ghats.  
-   **Answer:** False. *Why:* False. The Western Ghats are higher and run almost without a break. The Eastern Ghats are lower and cut by big rivers, so it is the other way round.
-4. (fill) The plateau's rivers cross the whole peninsula because the land tilts from west to ____.  
-   **Answer:** ['east']. *Why:* The land is high near the west coast and low in the east.
+3. (truefalse) Weathering and erosion are the same thing, because both carry rock away.  
+   **Answer:** False. *Why:* False. Weathering breaks rock where it stands. Erosion is the carrying away of the pieces.
+4. (fill) A river slows on flat land and drops its load. The mud, silt and sand it leaves is called ____.  
+   **Answer:** ['alluvium']. *Why:* Alluvium is the soil a river carries and drops. The northern plains are a huge sheet of it.
 5. (mcq) Pune gets less rain than Mumbai, which is near the sea. Why?  
    Options: Pune has no clouds / Pune lies behind the Ghats, in the rain shadow / The sea is far from Mumbai / Mumbai is higher than Pune  
    **Answer:** Pune lies behind the Ghats, in the rain shadow. *Why:* The Western Ghats lift the wind and drop its rain on the coast, and the air that crosses the top is dry.
@@ -586,7 +593,7 @@ In Delhi, her cousin's family met them on the platform. Meenakshi hugged them, a
    Options: The sand got heavier and sank / Wet sand makes the water cold / The gaps were already full, so the water stayed on top / The sand was now clay  
    **Answer:** The gaps were already full, so the water stayed on top. *Why:* Water sinks into empty gaps. When they are full, new water runs along the surface.
 10. (write) Explain why the Luni can be a river in July and a dry bed in March, and keep one name.  
-   **Answer:** A good answer says that the Luni flows when rain falls on the Aravalli and floods across the plain. In dry months the water sinks into the sand and evaporates, so only the bed remains. A river is a meeting of water, slope and ground.. *Why:* The same name covers a river that comes and goes.
+   **Answer:** A good answer says that the Luni flows when rain falls on the Aravalli and floods across the plain. In dry months the water sinks into the sand or turns to vapour, so only the bed remains. A river is a meeting of water, slope and ground.. *Why:* The same name covers a river that comes and goes.
 11. (draw) Draw a river meeting dry sand, and again meeting soaked sand. Show where the water goes.  
    **Answer:** Two sketches. In the first, a river arrow goes into the sand and vanishes, with small arrows going down. In the second, the sand is shaded full and the river arrow runs on across it.. *Why:* The ground decides whether a river runs on or vanishes.
 12. (perspective) India has one clock for the whole country. Should it have two time zones?  
@@ -594,8 +601,8 @@ In Delhi, her cousin's family met them on the platform. Meenakshi hugged them, a
 13. (mcq) Two places are 30 degrees of longitude apart. How far apart is the Sun's position in time?  
    Options: 30 hours / 2 hours / 30 minutes / 4 hours  
    **Answer:** 2 hours. *Why:* The Sun covers 15 degrees of longitude each hour, so 30 degrees takes 2 hours.
-14. (truefalse) Black soil swells when wet and cracks deeply when dry.  
-   **Answer:** True. *Why:* True. Its clay swells with water and shrinks as it dries, which is why houses on it can crack.
+14. (truefalse) The islands of Lakshadweep are rings of coral built on top of old sunken volcanoes.  
+   **Answer:** True. *Why:* True. Tiny coral animals built rings of reef, called atolls, on old volcanoes.
 15. (order) Put these steps of the Deccan's story in order.  
    **Answer:** ['Cracks open in the ground of western India', 'Runny lava pours out again and again', 'Each flow cools into a sheet of basalt, layer on layer', 'Rain and heat break the basalt into black soil']. *Why:* The eruptions came first. The rock then wore down into soil over a very long time.
 ### Rivers, resources and who decides (challenge) (challenge, 15 questions)
@@ -613,8 +620,8 @@ In Delhi, her cousin's family met them on the platform. Meenakshi hugged them, a
    **Answer:** A good answer names two groups, such as a villager who farms nearby, a worker who needs a job, or a forest community. Each asks for something different, such as jobs, water, or protection of a home.. *Why:* Real choices about land weigh many needs.
 6. (match) Match each region with a resource it holds.  
    **Answer:** Chota Nagpur plateau → coal, iron ore and mica; Deccan black soil → cotton land; Himalaya → timber, herbs and apples; Thar → pearl millet land. *Why:* Rock, soil and climate decide what a place offers.
-7. (fill) Most of a place's natural resources depend on the ____ under it.  
-   **Answer:** ['rock', 'rocks']. *Why:* Rock decides the soil, the minerals and how water moves.
+7. (write) The Himalaya are pushed up a few millimetres a year, yet they are not getting taller. Why not?  
+   **Answer:** A good answer says that weathering and erosion wear the mountains down at almost the same pace as the push from inside lifts them. A landform is the balance of the two.. *Why:* Every landform is being built up and worn down at once.
 8. (sort) Sort each statement as known or still debated.  
    **Answer:** Rivers build plains from mountain soil → Known; The Ghaggar-Hakra was the Saraswati of the Vedas → Still debated; Sand lets water through in minutes → Known; How best to protect the Western Ghats → Still debated; India should have two time zones → Still debated. *Why:* The first kinds come from measurement. The others are argued by people with different aims.
 9. (mcq) Gurpreet says that the ground decides what grows. Is that fully true?  
@@ -631,8 +638,8 @@ In Delhi, her cousin's family met them on the platform. Meenakshi hugged them, a
    **Answer:** A good answer says that melting snow and ice feed the northern rivers, most of all in summer. The plateau rivers depend on the monsoon, and shrink in the dry season.. *Why:* Where the water comes from decides when a river runs.
 14. (odd) Which is the odd one out, and why? Zoji La, Nathu La, Khardung La, Palakkad Gap.  
    **Answer:** The Palakkad Gap. The first three are passes in the Himalaya. The Palakkad Gap is in the Western Ghats.. *Why:* The others are Himalayan passes. The Palakkad Gap is a gap in a different mountain range.
-15. (truefalse) Ooty is cooler than Chennai because it is higher up.  
-   **Answer:** True. *Why:* True. Air cools by about 6 degrees for each 1,000 metres, so a town 2,200 metres up is much cooler.
+15. (truefalse) India's coastline was measured longer in 2024 because the coast grew.  
+   **Answer:** False. *Why:* False. A finer measure follows every small bay and creek, so the total comes out longer. The coast had not grown.
 
 ## Videos
 - **Understanding India's Stunning Physical Features** (Terra & Time, 7 min) id `iB-lPCrD45c`: To see India's mountains, plains, plateau and desert in one clear picture. *Check:* Found by search: "Understanding India's Stunning Physical Features" by Terra & Time, 7 minutes, 17 seconds. Judged by title, channel and length; the description was not read.
@@ -640,51 +647,42 @@ In Delhi, her cousin's family met them on the platform. Meenakshi hugged them, a
 - **The Thar Desert and the Luni river: why a river can vanish in sand** (A documentary or Indian science channel, 6 min) id `to find`: To see the Thar's dunes, thorny plants and a seasonal river. *Check:* Open the video and check its title and description before using it. Choose one made for general viewers.
 
 ## Quiz
-1. (mcq) India lies north of the Equator and east of the Greenwich line. In which hemispheres is it?  
-   Options: The southern and eastern / The northern and eastern / The northern and western / The southern and western  
-   **Answer:** The northern and eastern. *Why:* Latitude north of the Equator puts India in the northern half, and longitude east of Greenwich puts it in the eastern half.
+1. (mcq) Rain freezes in a crack of a Himalayan rock and splits it. The pieces stay where they fall. What is this?  
+   Options: Weathering / Erosion / Deposition / A delta  
+   **Answer:** Weathering. *Why:* Weathering breaks rock where it stands. Erosion would carry the pieces away.
 2. (mcq) Which line of latitude cuts across the middle of India?  
-   Options: The Equator / The Tropic of Capricorn / The Arctic Circle / The Tropic of Cancer  
+   Options: The Equator / The Tropic of Capricorn / The Tropic of Cancer / The Arctic Circle  
    **Answer:** The Tropic of Cancer. *Why:* The Tropic of Cancer is at about 23.5 degrees north. India stretches from about 8 to 37 degrees north, so the line runs through it.
-3. (mcq) How is a Union Territory different from a state?  
-   Options: It is governed more directly by the central government / It has no people / It is always in the mountains / It has no rivers  
+3. (mcq) A river reaches flat land and slows down. Which word names the dropping of its sand and mud?  
+   Options: Weathering / Erosion / Climate / Deposition  
+   **Answer:** Deposition. *Why:* Slow water cannot hold its load, so the load is dropped. This dropping is deposition.
+4. (mcq) How is a Union Territory different from a state?  
+   Options: It has no people / It is governed more directly by the central government / It is always in the mountains / It has no rivers  
    **Answer:** It is governed more directly by the central government. *Why:* A state has its own elected government. A Union Territory is governed more directly by the centre, though some have their own assemblies.
-4. (mcq) Two cities are 15 degrees of longitude apart. How far apart is their sunrise?  
+5. (mcq) Two cities are 15 degrees of longitude apart. How far apart is their sunrise?  
    Options: About 15 minutes / About 15 hours / About 1 hour / About 4 hours  
    **Answer:** About 1 hour. *Why:* The Sun moves 15 degrees of longitude each hour, so 15 degrees means about 1 hour.
-5. (mcq) Which order lists the Himalayan ranges from south to north?  
+6. (mcq) Which order lists the Himalayan ranges from south to north?  
    Options: Shiwalik, Himachal, Himadri / Himadri, Himachal, Shiwalik / Himachal, Shiwalik, Himadri / Shiwalik, Himadri, Himachal  
    **Answer:** Shiwalik, Himachal, Himadri. *Why:* The low Shiwalik hills lie at the south edge, the Himachal is in the middle, and the high Himadri is in the north.
-6. (mcq) Why do the Indus, Ganga and Brahmaputra flow all year?  
+7. (mcq) Why do the Indus, Ganga and Brahmaputra flow all year?  
    Options: They have no sources / Melting snow and ice add water in the dry season / The sea pushes water up them / Rain falls every day in the mountains  
    **Answer:** Melting snow and ice add water in the dry season. *Why:* These rivers begin in snow and ice in or near the Himalaya, so they have water when rain-fed rivers are low.
-7. (mcq) Why are mountain passes important?  
-   Options: They are rivers of snow / They are the tops of the highest peaks / They are deep lakes / They are low gaps where people can cross a range  
-   **Answer:** They are low gaps where people can cross a range. *Why:* A mountain is hard to cross, but a pass gives a way through. Traders, travellers and roads use them.
 8. (mcq) Why are the northern plains so fertile?  
-   Options: Volcanoes burst out there / The sea left salt on them / Rivers laid down fine soil carried from the mountains / No one ever ploughs them  
+   Options: Volcanoes burst out there / The sea left salt on them / No one ever ploughs them / Rivers laid down fine soil carried from the mountains  
    **Answer:** Rivers laid down fine soil carried from the mountains. *Why:* Alluvium is fine, deep and rich in plant food. Each flood adds a new thin layer.
-9. (mcq) A river slows down on flat land. What does it do with the soil it carries?  
-   Options: It carries it back up the mountain / It drops it, and slowly builds up a plain / It turns it into rock at once / It keeps it forever  
-   **Answer:** It drops it, and slowly builds up a plain. *Why:* A slow river cannot carry as much, so the load settles. Over millions of years the dropped soil builds a plain.
-10. (mcq) What is the Deccan's black soil made from?  
-   Options: Lava rock that has broken down / Soil carried by the Ganga / Burnt forest / Wind-blown desert sand  
+9. (mcq) What is the Deccan's black soil made from?  
+   Options: Soil carried by the Ganga / Burnt forest / Lava rock that has broken down / Wind-blown desert sand  
    **Answer:** Lava rock that has broken down. *Why:* The Deccan was made by floods of lava. Rain, heat and roots break the basalt into dark, clay-rich soil.
-11. (mcq) Why does black soil suit cotton?  
-   Options: It never gets wet / It has no clay / It is made of sand / It holds water for months after the rain  
-   **Answer:** It holds water for months after the rain. *Why:* Black soil is clay-rich and holds water, so a crop can grow after the rain has stopped.
-12. (mcq) Why do the Godavari, Krishna and Kaveri flow east?  
-   Options: The sea pushes them east / They begin in the Eastern Ghats / The plateau tilts down from west to east / The wind blows them east  
+10. (mcq) Why do the Godavari, Krishna and Kaveri flow east?  
+   Options: The sea pushes them east / They begin in the Eastern Ghats / The wind blows them east / The plateau tilts down from west to east  
    **Answer:** The plateau tilts down from west to east. *Why:* A river follows the slope. The plateau is high near the west coast and low in the east, so the water crosses the whole peninsula.
-13. (mcq) The Luni flows after rain and then vanishes in the Thar. What is the best reason?  
+11. (mcq) The Luni flows after rain and then vanishes in the Thar. What is the best reason?  
    Options: Sand is full of gaps, and the hot air dries the water / Rain never reaches the Thar / The river turns into a lake / It is blocked by a dam  
-   **Answer:** Sand is full of gaps, and the hot air dries the water. *Why:* Water sinks through the gaps of sand and also evaporates in the heat, so the river runs out of water.
-14. (mcq) Why is the land behind the Western Ghats drier than the coast?  
-   Options: The Ghats make rain at every point / The sea is salty / Wind never blows east / The Ghats lift the wind, which drops its rain on the coast  
+   **Answer:** Sand is full of gaps, and the hot air dries the water. *Why:* Water sinks through the gaps between sand grains, and the hot air turns some of it to vapour, so the river runs out of water.
+12. (mcq) Why is the land behind the Western Ghats drier than the coast?  
+   Options: The Ghats make rain at every point / The Ghats lift the wind, which drops its rain on the coast / The sea is salty / Wind never blows east  
    **Answer:** The Ghats lift the wind, which drops its rain on the coast. *Why:* Wind that is forced up the hills cools and drops its rain on the coast side. The air that crosses the top is dry.
-15. (mcq) Which pairing of land and crop is right?  
-   Options: Pearl millet on the Himalaya and cotton in the Thar / Cotton on black soil and pearl millet in the Thar / Wheat on lava and pearl millet on the plains / Rice in the Thar and cotton on snow  
-   **Answer:** Cotton on black soil and pearl millet in the Thar. *Why:* Each place offers a ground, water and climate. Cotton likes water-holding black soil, and pearl millet suits dry sandy land.
 
 ## Applications
 - Farmers choose crops by their ground. Cotton and sorghum are grown on the Deccan's black soil, wheat and rice on the northern plains, and pearl millet in the Thar. A farmer who knows the soil knows what to sow.
@@ -696,7 +694,7 @@ In Delhi, her cousin's family met them on the platform. Meenakshi hugged them, a
 
 ## Spotted around us
 - On a journey, look out of the window and notice the colour of the soil: red, black or pale. Say where you saw each and ask a grown-up what grows in it.
-- At a railway station, look at a signboard with the station's height above sea level. Compare a coastal station with a hill station.
+- Look at an old stone step, wall or temple pillar. Notice the rounded edges, the cracks and any plant root growing in a crack. Say what has been breaking the stone.
 - After rain, look at a puddle or a drain where muddy water stands. Notice the layer of silt that settles at the bottom, like the soil of a plain.
 - In a news report on floods or drought, listen for the name of a river. Look it up on a map and say whether it is snow-fed or rain-fed.
 - On a phone, compare the sunrise time in two cities, one in the east and one in the west of India. Notice how many minutes apart they are.
@@ -752,7 +750,7 @@ The Ground Under My Feet (sci.planet-earth.L5): Topic-level song
 - What is a delta? → The fan of land that a river builds where it meets the sea.
 - What are the Ghats? → Two mountain ranges along the west and east edges of the peninsular plateau.
 - Where is the Thar Desert? → West of the Aravalli hills, in western Rajasthan and beyond.
-- What is a seasonal river? → A river that flows only for part of the year, such as the Luni.
+- What is deposition? → The dropping of rock and soil when the river, wind or wave that carried it slows down.
 
 ## Plan
 - Start options: e1, story, big_questions, cards, g1, a2

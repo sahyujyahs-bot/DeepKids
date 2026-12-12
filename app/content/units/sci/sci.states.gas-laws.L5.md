@@ -1,19 +1,19 @@
 # Squeezing and heating gases: why a squeezed gas pushes back, why a warm balloon grows, and how air shares out its push
 `sci.states.gas-laws.L5`
 
-**Summary.** Block the end of a syringe with a finger and push the plunger in. The gas inside pushes back, and the harder you squeeze, the harder it pushes. Why does half the room give about twice the push, and why does a warm balloon grow? In this lesson you press a syringe against a kitchen scale and watch a drop of water slide along a straw as air warms and cools. You also find out why a packet of crisps swells on a hill, and why mountain air is hard to breathe though it is still one fifth oxygen.
+**Summary.** Block the end of a needle-free syringe with a finger and push the plunger in. The air inside pushes back, and the harder you squeeze, the harder it pushes. Why does half the room give twice the push, and why does a balloon grow when its air is heated? In this lesson you press a blocked syringe on a kitchen scale, and you watch heated air push a drop of water along a straw. You also find out why a packet of chips swells on a hill road, and why mountain air is hard to breathe.
 
-**Intro.** *Plug the end of an empty syringe with a finger and push the plunger in halfway. Let go. What does the plunger do, and what is pushing it?* The plunger springs back out. The trapped air pushed it. A gas is made of particles that fly about, and a trapped gas pushes on every wall that holds it. In this lesson you measure that push and find out what makes it bigger. You also warm and cool a gas and see how much room it takes. Then you meet a rule about the air we breathe: every gas in the air pushes with its own share.
+**Intro.** *Take an empty needle-free syringe. Block its tip with a fingertip and push the plunger in halfway. Now let go of the plunger. What does it do, and what is pushing it?* The plunger springs back out. Nothing is inside the syringe except air, so the air pushed it. Air is a gas, and a gas is made of tiny particles that fly about and hit whatever holds them. Today you will measure the push of trapped air and find out what makes it bigger or smaller. You will see what heat does to a gas. Then you will meet the air you breathe as a mixture, in which every gas pushes with its own share.
 
 ## Learning outcomes
-0. I can explain that a gas pushes on every wall that holds it, because its particles keep bumping into the wall.
-1. I can show that squeezing a gas into half the room makes it push about twice as hard, when the amount and the temperature stay the same.
-2. I can say what happens to the push or the room of a gas when it is heated or cooled, and use kelvin for the sums.
-3. I can use the rule that pressure times volume stays the same to work out a new push or a new volume.
-4. I can explain why a gas squeezed very fast gets hotter, and why heating a closed container is dangerous.
-5. I can explain that air is a mixture and that each gas in it pushes with its own share, called a partial pressure.
-6. I can explain why mountain air is hard to breathe even though it is still about one fifth oxygen.
-7. I can name three machines or places where the gas rules are used, such as a syringe, a weather balloon and a train brake.
+0. You will be able to explain that a gas pushes on every wall that holds it, because its particles keep hitting the wall.
+1. You will be able to show that a gas squeezed into half the room pushes twice as hard, if its amount and temperature stay the same.
+2. You will be able to say what heating and cooling do to the push and the room of a gas, using kelvin for the sums.
+3. You will be able to use the rule that pressure times volume stays the same to work out a new pressure or a new volume.
+4. You will find out why a gas squeezed very fast gets hotter, and why a closed container must never be heated.
+5. You will be able to explain that air is a mixture in which each gas has its own share of the push, called a partial pressure.
+6. You will be able to explain why mountain air is hard to breathe though one fifth of it is still oxygen, and how bodies cope.
+7. You will be able to name three machines that use the gas rules, such as a syringe, a train brake and a weather balloon.
 
 ## Terms
 - **Gas**: A kind of matter whose particles are far apart and fly about, so it spreads to fill whatever holds it. *e.g.* The air in a bicycle tyre spreads out to fill the whole tyre.
@@ -27,7 +27,6 @@
 - **Millilitre**: One thousandth of a litre. A teaspoon holds about 5 millilitres. *e.g.* A 10-millilitre syringe holds two teaspoons of air when the plunger is pulled right out.
 - **Syringe**: A plastic tube with a sliding plunger inside. The kind used here has no needle and comes from a chemist. *e.g.* A syringe with a sealed tip works as a small box of air whose room you can change.
 - **Plunger**: The sliding part inside a syringe or pump that you push or pull. *e.g.* Pushing a bicycle pump's handle moves its plunger down the barrel.
-- **Compress**: To squeeze something into less room. *e.g.* Pressing a syringe's plunger in compresses the air inside it.
 - **Expand**: To take up more room. *e.g.* A gas let into a bigger space expands to fill it.
 - **Temperature**: How hot something is. For a gas it tells how hard its particles are moving, on average. *e.g.* The air in a tyre has a higher temperature on a hot road, so its particles move faster.
 - **Kelvin**: A temperature scale that starts at the lowest temperature there can be. One kelvin step is the same size as one degree Celsius, and 0 degrees Celsius is about 273 kelvin. *e.g.* A warm room at 27 degrees Celsius is 300 kelvin.
@@ -37,7 +36,6 @@
 - **Mixture**: Two or more kinds of matter that are together but not joined into one new kind. *e.g.* Air is a mixture of nitrogen, oxygen, argon, carbon dioxide and water vapour.
 - **Partial pressure**: The share of the total pressure that one gas in a mixture makes by itself. *e.g.* Oxygen in sea-level air has a partial pressure of about 21 kilopascals.
 - **Ideal gas**: An imagined gas whose particles are points that never pull on each other. Real gases follow its rules very closely, except when crowded or very cold. *e.g.* Air in a room behaves like an ideal gas to better than 1 part in 1,000.
-- **Kinetic theory**: The idea that a gas is made of particles that are always moving, and that pressure and temperature come from their motion. *e.g.* The patter of rain on a tin roof is a picture for the hits of gas particles on a wall.
 - **Vapour**: A substance in its gas form when it is usually a liquid or a solid at room conditions. *e.g.* Steam rising from a pot is water vapour that has started to cool.
 - **Vacuum**: A space with almost no particles in it. *e.g.* Space between the stars is close to a vacuum.
 - **Suction**: The push of outside air that happens when the pressure on one side falls. Nothing inside is pulling. *e.g.* When you sip through a straw, the air pressing on the drink pushes it up the straw.
@@ -46,234 +44,267 @@
 - **Dissolve**: To spread out evenly through a liquid so that you can no longer see the separate pieces. *e.g.* Carbon dioxide dissolved in a fizzy drink makes bubbles when the bottle is opened.
 - **Sound wave**: A pattern of tiny rises and falls in air pressure that travels through the air. *e.g.* A hand drum makes a sound wave when its skin pushes the nearest air.
 - **Friction**: The rubbing push between two things that touch and slide on each other. *e.g.* A plunger that is a little hard to slide in a syringe is meeting friction.
-- **Evaporation**: Water turning into water vapour at its surface, without boiling. *e.g.* Wet clothes on a line dry as their water evaporates into the air.
-- **Gravity**: The pull that draws things with mass towards each other. On Earth it pulls everything down. *e.g.* A dropped spoon falls because of gravity.
 - **Quantum**: The word for the very small pieces and rules of the tiny world of atoms, where things behave differently from everyday objects. *e.g.* A single atom held in a trap is studied with quantum rules.
+- **Absolute zero**: The lowest temperature there can be, about minus 273 degrees Celsius, where particles have as little motion as they can ever have. *e.g.* On the kelvin scale ice melts at 273 kelvin, far above absolute zero.
+- **Henry's rule**: The harder a gas pushes on a liquid, the more of that gas dissolves in the liquid. *e.g.* A fizzy drink is bottled with carbon dioxide pressed hard on it, so a lot of gas dissolves.
+- **Red blood cell**: A tiny cell in the blood that carries oxygen round the body. *e.g.* People who climb high make more red blood cells over some weeks.
+- **Gene**: A piece of the instructions kept in the cells of a living being, which helps decide how her or his body is built and works. *e.g.* Many people of the Tibetan plateau carry a form of a gene that helps with thin air.
 
 ## Explanations
-### A trapped gas is described by four numbers: how much gas, how much room, how hard it pushes and how hot it is · *defined*
+### A gas is tiny particles flying about, and their hits on the walls are the push of the gas · *defined*
+**Definition:** A gas is a crowd of particles, far too small to see, with wide gaps between them. They fly about all the time. Each one that hits a wall gives the wall a tiny push, and all the hits together are the push of the gas.
+
+Air looks like nothing. Yet air is made of particles, and the lesson on particles shows how we know. In a gas the particles are far apart. Each one flies in a straight line until it hits something. In the air of a room they move at about 480 metres each second. That is about twice as fast as a passenger jet. A particle that hits a wall gives the wall a tiny push. One hit is far too small to feel. But on a patch of wall the size of a fingernail, about 3 followed by 23 zeros of hits land every second. So many hits add up to one smooth, steady push.
+- e.g. Rain on a tin roof: a few drops make separate taps, and heavy rain makes one steady roar. A gas is like very heavy rain, with far more hits.
+- e.g. Pour sand slowly onto a kitchen scale. Each grain lands alone, yet the scale shows one steady number.
+- e.g. An air particle in a room does not get far. It travels about 70 billionths of a metre and then bumps into another particle. It has about 7 billion such bumps each second.
+- **Robert Boyle, in England, in the 1660s:** Boyle pictured air as a heap of tiny springs, like a ball of wool. Squeeze the heap and the springs press back. His picture gave the same results as flying particles in his tests, so his tests could not choose between the two.
+- **Daniel Bernoulli, in Switzerland, in 1738:** Bernoulli pictured air as very many tiny particles in fast motion, hitting the walls all the time. Very few scientists took up his idea for more than a hundred years. It is the picture used today.
+### Pressure is the push on each square centimetre, and the air pushes with about a kilogram's weight on every square centimetre · *defined*
+**Definition:** Pressure is how hard something pushes on each small patch of a surface. The air at sea level pushes with about 101 kilopascals. That amount is called one atmosphere.
+
+Press your thumb on a table. Now press just as hard through the point of a pencil. The pencil point digs in, because the same push sits on a far smaller patch. So scientists ask how much push lands on each square centimetre. That is pressure. A push is measured in newtons. A small apple of 100 grams weighs about 1 newton. The air at sea level pushes with about 10 newtons on every square centimetre. That is like a one-kilogram packet of sugar resting on your fingernail. Pressure has its own unit, the pascal. A pascal is very small, so we count in thousands of pascals, called kilopascals. The air's push is about 101 kilopascals.
+- e.g. You do not feel the air's push, because the air and fluids inside your body push outward just as hard.
+- e.g. A sharp knife cuts a tomato with a gentle push, and a blunt knife squashes it. The sharp edge puts the same push on a much thinner line.
+- e.g. Pumps and gauges in different trades use other units for the same thing: atmospheres, bar, and pounds on each square inch at a tyre shop.
+### Four numbers describe a trapped gas: how much gas, how much room, how hard it pushes and how hot it is · *defined*
 **Definition:** The amount of gas, its volume, its pressure and its temperature describe a trapped gas. Change one of them and at least one of the others changes too.
 
-Think of a bicycle tyre. How much air went in is the amount. How much room the air has is the volume, which we measure in litres or millilitres. How hard the air pushes on the tyre is the pressure. How hot the air is, is the temperature. These four are tied together. Pump in more air and the pressure rises. Leave the bicycle on a hot road and the pressure rises again. In this lesson you take the ties one at a time. The first tie keeps the amount and the temperature steady, and asks what happens to the push when only the room changes.
-- e.g. A syringe sealed with a fingertip: the plunger changes the volume, and you feel the pressure.
-- e.g. A balloon: blowing in air changes the amount, and leaving it in a warm room changes the temperature.
-- e.g. The lesson on particles shows the picture used here. A gas is particles flying about with wide gaps between them, and its pressure is their bumping on the walls.
-### Pressure is the push on each square centimetre, and the air around you pushes with about a kilogram's weight on every square centimetre · *defined*
-**Definition:** Pressure is the force pushing on each square centimetre of area. Air at sea level has a pressure of about 101 kilopascals, which is called one atmosphere.
+Think of the air inside a bicycle tyre. How much air went in is the amount. How much room that air has is the volume. We measure volume in litres or millilitres, and a teaspoon holds about 5 millilitres. How hard the air pushes on the inside of the tyre is the pressure. How hot the air is, is the temperature. These four are tied together. Pump in more air and the pressure rises. Leave the bicycle on a hot road and the pressure rises again. To understand the ties, scientists change one number at a time and hold the others steady. This lesson does the same, and it starts with the room.
+- e.g. A syringe with its tip blocked: the plunger changes the volume, and your thumb feels the pressure.
+- e.g. A balloon: blowing in air changes the amount. Leaving the balloon in a hot room changes the temperature.
+- e.g. A steel tiffin box shut tight in Madurai holds a fixed amount of air in a fixed room. Only its temperature and pressure can change.
+### Squeeze a gas into half the room and it pushes twice as hard: pressure times volume stays the same · *defined*
+**Definition:** For a fixed amount of gas at a steady temperature, the pressure multiplied by the volume stays the same. Halve the volume and the pressure doubles. This is called Boyle's rule.
 
-Press your thumb on a table with a gentle push. Now press with the same push through a pin's point. The pin hurts, because the same push sits on a far smaller area. So pressure is the push on each small area, and not the push alone. The unit is the pascal, and 1,000 pascals make one kilopascal. Air at sea level pushes with about 10 newtons on each square centimetre. That is about the weight of a one-kilogram bag of sugar resting on a fingernail. We do not feel it, because the air inside our bodies pushes outward just as hard.
-- e.g. An adult's skin is about 1.7 square metres, so the air presses on it with a total push of roughly 17 tonnes' weight, and the body pushes back with the same.
-- e.g. A tyre gauge that reads zero shows a flat tyre. There is still air in it at one atmosphere, because the gauge shows only the push above the outside air.
-- e.g. Pressure in water grows with depth. The lesson on liquids up close shows how, and the same idea is used again here for gases.
-### A gas pushes because its particles keep hitting the walls, and so many hit that the push feels steady · *defined*
-**Definition:** The pressure of a gas is the total of countless tiny hits by its particles on a wall. No single particle has a pressure. Pressure belongs to the crowd.
+Block the tip of a 10-millilitre syringe with soft clay. The air inside starts at the pressure of the room, about 100 kilopascals. Push the plunger to the 5-millilitre mark. The same particles now have half the room. They reach the walls twice as often, so they push twice as hard. The pressure is 200 kilopascals. Push to 2.5 millilitres and the pressure is 400. Now multiply each pressure by its volume. 100 times 10 is 1,000. 200 times 5 is 1,000. 400 times 2.5 is 1,000. The answer never changes. So if you know the pressure at one volume, you can work out the pressure at any other.
+- e.g. A sum: air at 100 kilopascals in 12 millilitres is squeezed to 4 millilitres. 100 times 12 is 1,200, and 1,200 divided by 4 is 300 kilopascals.
+- e.g. A bicycle pump: as the handle goes in, the air in the barrel has less room and pushes harder. At last it can open the valve into the tyre.
+- e.g. An air bubble that leaves the bottom of a pond 10 metres deep is twice as big when it reaches the top. The pressure at the top is half the pressure at the bottom.
+- **Robert Boyle, in 1662, with Robert Hooke, Henry Power and Richard Townley:** Boyle trapped air in a bent glass tube and poured in mercury, a heavy liquid metal, to squeeze it. He published the rule. Hooke built the air pump and the apparatus as Boyle's hired assistant, and was seldom credited. Power and Townley had noticed the same pattern a little earlier.
+- **Franciscus Linus, an English Jesuit teacher at Liège, who disagreed with Boyle:** Linus held that air does not push at all. He said an invisible thread inside the tube pulls the mercury up. Boyle's bent-tube test was his answer, because no thread could explain it. Most readers sided with Boyle, since his numbers fitted one simple rule.
+### Pull the plunger out and the gas pushes half as hard. Nothing sucks: the air outside does the pushing · *defined*
+**Definition:** A gas given twice the room pushes half as hard. When two sides differ in pressure, the stronger side pushes towards the weaker side. The word suction is a name for that push from outside.
 
-Air particles fly about at room temperature at roughly 480 metres each second. That is more than 1,700 kilometres an hour, about twice as fast as a passenger jet. Each particle that hits a wall gives it a tiny push. On one square centimetre of wall, about 3 followed by 23 zeros of hits land each second. That is far too many for any one hit to be felt. So the hits add up to one smooth, steady push, and that push is the pressure. Pour sand slowly onto a kitchen scale. Each grain lands alone, yet the scale reads a steady number.
-- e.g. Rain on a tin roof: a few drops make separate taps, and heavy rain makes a steady roar. A gas is heavy rain, with far more hits.
-- e.g. Sand poured onto a kitchen scale gives a steady reading, though each grain lands on its own.
-- e.g. The particles in the air of one room travel only a very short way before they bump into another particle, about 70 billionths of a metre. They collide about 7 billion times each second.
-- **Robert Boyle, in England, in the 1660s:** Boyle pictured air as a heap of tiny springs, like coiled wool. When squeezed, the springs press back. His picture predicted the same squeeze rule as the flying-particle picture, so his experiments could not decide between them.
-- **Daniel Bernoulli, in Switzerland, in 1738:** Bernoulli pictured air as very many tiny particles in fast motion, hitting the walls all the time. From this picture he worked out that the push should grow as the room shrinks. Few people accepted his idea for more than a hundred years.
-### Squeeze a gas into half the room and it pushes about twice as hard: pressure times volume stays the same · *defined*
-**Definition:** For a fixed amount of gas at one steady temperature, the pressure multiplied by the volume stays the same. Halve the volume and the pressure doubles. This is Boyle's rule.
+Block the syringe at the 5-millilitre mark. Now pull the plunger out to 10 and let go. The plunger moves back in. Most people say the air inside sucked it back. Look at the pushes. The air inside has twice the room, so it pushes half as hard, with only 50 kilopascals. The air outside still pushes with 100. The outside air wins and pushes the plunger in. A gas cannot pull. A drinking straw works the same way. You make the pressure in your mouth lower. The air pressing on the juice in the tumbler then pushes the juice up the straw. A syringe pressed on a kitchen scale shows the same thing. The scale reads only the difference between the push inside and the push outside.
+- e.g. Breathing in: your chest grows roomier, the pressure in your lungs falls a little below the air outside, and the outside air pushes in.
+- e.g. A rubber hook sticks to a bathroom tile because the air outside presses it on, once you have squeezed out the air under it.
+- e.g. A tyre gauge reads zero on a flat tyre. The tyre still holds air at one atmosphere. The gauge shows only how far the inside is above the outside.
+- **Aristotle and many later thinkers, from about the 4th century BCE:** They held that nature does not allow empty space. Water follows a rising pump piston, they said, to stop a gap from forming. This fitted every pump and every straw they knew.
+- **Evangelista Torricelli, in Italy, in 1643:** Well-diggers found that no pump could lift water higher than about 10 metres. A ban on empty space cannot explain a limit. Torricelli said that the air has weight and pushes. Its push can hold up about 10 metres of water, or 76 centimetres of heavy mercury, and no more.
+### Squeeze slowly and the gas stays at room temperature. Squeeze very fast and it heats up and pushes harder · *defined*
+**Definition:** Boyle's rule holds only when the temperature of the gas stays the same. A gas squeezed too fast for its heat to escape becomes hotter, and pushes harder than the rule says.
 
-Seal a 10-millilitre syringe with soft clay, then push the plunger in to the 5-millilitre mark. To hold it there you need to push with about 1.8 kilograms' weight. That is the extra push needed to double the pressure on the plunger's small face. Here are the numbers. At 10 millilitres the pressure is 100 kilopascals. At 5 millilitres it is 200. At 2.5 millilitres it is 400. Multiply each pair: 100 times 10, 200 times 5 and 400 times 2.5 all give 1,000. The reason is the particles. The same particles have half the room, so they reach each wall twice as often.
-- e.g. A bicycle pump: when you push the handle in, the air in the barrel shrinks and pushes harder until it can open the valve into the tyre.
-- e.g. A bubble of air rising from the bottom of a 10-metre-deep pond is twice as big at the top, because the pressure there is half.
-- e.g. If the gas starts at 100 kilopascals in 12 millilitres, squeezing to 4 millilitres gives 100 times 12 divided by 4, which is 300 kilopascals.
-- **Robert Boyle, in 1662, with Robert Hooke, who built his air pump, and Richard Townley, who is sometimes named beside him:** Boyle published the rule after trapping air in a bent glass tube and adding mercury to squeeze it. Hooke, who made the pump and apparatus, was hired as Boyle's assistant and seldom received credit. Two friends, Henry Power and Richard Townley, had found the same pattern a little earlier.
-- **Franciscus Linus, an English Jesuit teacher at Liège, who disagreed with Boyle:** Linus held that an invisible thread inside the tube held the mercury up, so air was not pushing at all. Boyle answered with the bent-tube test, which a thread could not explain. Many people accepted Boyle's answer because the numbers fitted a simple rule.
-### Pulling a plunger out makes the gas push half as hard, and nothing is sucking: the air outside does the pushing · *defined*
-**Definition:** A gas given twice the room pushes half as hard. A difference in pressure makes a push from the high side to the low side. The word suction names the push of the outside air.
+Boyle's rule has a condition that is easy to miss. When you push a plunger, you give energy to the particles of the gas. They fly faster, which means the gas is hotter. Push slowly, and this extra heat leaks out through the plastic wall as fast as it comes. The gas stays at room temperature and the rule fits. Push very fast, and the heat has no time to leave. For a moment the gas is hotter than the room, so its particles hit harder. The push is then bigger than Boyle's rule gives. A bicycle pump shows it. After a minute of pumping, the barrel feels hot. Part of that heat comes from rubbing, and part from the squeezed air.
+- e.g. Push a blocked syringe to the 5-millilitre mark in one second and hold it there. The push on your thumb eases a little over the next few seconds, as the extra heat leaks away.
+- e.g. A gas that is let out fast does the opposite and cools. Air rushing from a tyre valve feels cool on a finger.
+- e.g. The lesson on engines and fridges shows how a diesel engine squeezes air so fast that the heat lights the fuel.
+### Gas sums need a temperature scale that starts at the coldest possible cold: the kelvin scale · *defined*
+**Definition:** The kelvin scale starts at absolute zero, the lowest temperature there can be, which is about minus 273 degrees Celsius. To change Celsius to kelvin, add 273.
 
-Seal the syringe at 5 millilitres, then pull the plunger out to 10 millilitres. When you let go, it moves back in. The air inside now has twice the room, so it pushes half as hard. The air outside still pushes at full strength, and it pushes the plunger in. Nothing inside is pulling. A drinking straw works the same way. You make the pressure in your mouth lower, and the air pushing on the drink in the glass pushes the drink up. This is why no straw or pump can lift water higher than about 10 metres. One atmosphere can hold up a column of water about that tall, and no more.
-- e.g. A vacuum cleaner makes the pressure inside it lower, and the room's air pushes dust in.
-- e.g. Breathing in: your chest gets bigger, the pressure inside your lungs falls below the air outside, and the air outside pushes in.
-- e.g. A rubber suction hook sticks to a tile because the air outside pushes it on, once you have squeezed out the air under it.
-- **Aristotle and many later thinkers, from about the 4th century BCE:** They held that nature does not allow empty space, so water follows a rising piston or a drinker's suck to fill the gap. This fitted every pump they knew.
-- **Evangelista Torricelli, in Italy, in 1643:** Well-diggers found that pumps could not lift water above about 10 metres, which a ban on empty space does not explain. Torricelli said that the air has weight and pushes, and that a taller column of water or a 76-centimetre column of mercury is the most that the air can hold up.
-### Squeeze slowly and the temperature stays steady. Squeeze very fast and the gas heats up, so Boyle's rule needs one condition · *defined*
-**Definition:** Boyle's rule holds when the gas stays at the same temperature. A gas squeezed too fast to let its heat escape becomes hotter and pushes harder than the rule gives.
+The hotter a gas is, the faster its particles fly. Cool the gas and they slow down. So there must be a coldest cold, where the particles have as little motion as they can ever have. Measurements put it at about minus 273 degrees Celsius. It is called absolute zero. The Celsius scale puts its zero at melting ice, and a gas at 0 degrees Celsius still pushes hard. For gas sums we need a scale whose zero means no push at all. The kelvin scale starts at absolute zero. Ice melts at 273 kelvin. A room at 27 degrees Celsius is at 300 kelvin. On this scale, twice the number means twice the energy of motion in the particles.
+- e.g. A fridge at 4 degrees Celsius is at 277 kelvin. A freezer at minus 18 degrees Celsius is at 255 kelvin.
+- e.g. A hot afternoon of 42 degrees Celsius in Nagpur is 315 kelvin. In kelvin, that is only one twentieth hotter than a 27-degree morning.
+- e.g. The lesson on expanding with heat tells how the steady shrinking of cooled gases led people to this scale.
+- **Guillaume Amontons, in France, around 1702:** Amontons saw that the push of trapped air falls steadily as it cools. He reasoned that the push cannot fall below nothing, so cooling must have an end. This was an early step towards absolute zero.
+- **William Thomson, later called Lord Kelvin, in Scotland, in 1848:** Thomson proposed a scale that starts at this coldest point and does not depend on any one material. The unit now carries his name. Nobody has ever cooled anything all the way to absolute zero, and physics says it cannot be reached.
+### Heat a gas that cannot grow and its push rises in step with its kelvin temperature · *defined*
+**Definition:** For a fixed amount of gas in a fixed room, the pressure divided by the kelvin temperature stays the same. A hotter gas pushes harder.
 
-Squeezing a gas puts energy into its particles, so the gas heats up. When you push the plunger slowly, this heat leaks through the syringe walls into the air, and the gas stays at room temperature. Boyle's rule then fits. When you push very fast, the heat stays in the gas for a moment. The gas is hotter than the rule assumes, so it pushes harder. Pump up a tyre for a minute and the barrel of the pump becomes warm. Some of that heat is rubbing and some is the squeezed air. The lesson on engines and fridges shows how a diesel engine uses this heat to light its fuel.
-- e.g. Push a syringe to the 5-millilitre mark in one second and hold it. The push you need eases a little over the next few seconds, as the gas gives its extra heat to the walls.
-- e.g. A bicycle pump barrel feels warm after many strokes.
-- e.g. Newton worked out the speed of sound in 1687 by assuming the squeezes in a sound wave keep the temperature steady. His answer, about 298 metres each second, was more than 10 per cent too low.
-- **Isaac Newton in 1687 and Pierre-Simon Laplace in 1816:** Newton used Boyle's rule for the squeezes in a sound wave. Laplace saw that the squeezes are so quick that the heat cannot escape, so the air pushes back harder and sound moves faster. His answer matched the measured speed.
-### Heat a gas that cannot grow and its push rises, by about 1 part in 300 for each degree · *defined*
-**Definition:** For a fixed amount of gas in a fixed volume, the pressure divided by the temperature in kelvin stays the same. A hotter gas pushes harder.
+Now hold the room steady and change only the heat. A bicycle tyre is a good case, because its rubber and cloth hardly stretch. Say the tyre is at 300 kilopascals in the morning at 300 kelvin. A hot road heats it to 330 kelvin, which is 57 degrees Celsius. The kelvin number went up by one tenth, so the pressure goes up by one tenth. It is now 330 kilopascals. The particles explain it. Hotter particles fly faster, so they hit the walls harder and hit them more often. Cooling works the other way. Put a closed plastic bottle from a 30-degree room into a fridge. Its air pushes about one eleventh less, and the bottle dents.
+- e.g. A closed container must never be heated. A spray can left in a hot car or near a stove can burst, which is why every can carries a warning.
+- e.g. Tyre makers say to check the pressure when the tyre is cool, because a hot tyre reads higher.
+- e.g. A dented bottle from the fridge pops back out as it heats up in your hands.
+- **Guillaume Amontons, in France, around 1702:** Amontons sealed air in a glass bulb and measured its push as he heated and cooled the bulb. He found that the push rises and falls with the heat in a steady way.
+- **Joseph Louis Gay-Lussac, in France, in 1802:** Gay-Lussac measured how gases change with heat more carefully than anyone before him. He found that different gases follow nearly the same rule. Chemists had expected each gas to behave in its own way.
+### A gas that is free to grow takes more room as it heats up: Charles's rule · *defined*
+**Definition:** For a fixed amount of gas at a steady pressure, the volume divided by the kelvin temperature stays the same. A hotter gas takes up more room.
 
-Temperature in kelvin is the Celsius number plus 273. So 27 degrees Celsius is 300 kelvin. Take a tyre at 300 kilopascals at 300 kelvin. A hot road warms it to 330 kelvin, which is 57 degrees Celsius. The pressure becomes 300 times 330 divided by 300, which is 330 kilopascals. The reason is the particles. Hotter particles move faster, so each hit is harder and the hits come more often. Cool the gas and the push falls. A closed plastic bottle taken from a 30-degree room into a 4-degree fridge may dent, because its air pushes about 9 per cent less on the walls.
-- e.g. A sealed tin left in a hot car pushes hard on its walls. That is why spray cans carry a warning not to leave them in the sun or near any heat.
-- e.g. Tyre pressure rises on a hot road, so tyre makers advise checking it when the tyre is cool.
-- e.g. A closed plastic bottle dents a little after half an hour in a fridge, and pops back out when it warms in your hands.
-- **Guillaume Amontons, in France, around 1702:** Amontons sealed air in a glass bulb and saw that its push rose when it was heated. Cooling lowered the push. He guessed that cooling must stop at some lowest temperature, which is an early step towards absolute zero.
-- **Joseph Louis Gay-Lussac, in France, in 1802:** Gay-Lussac measured how gases change with heat more carefully than anyone before him and found that different gases follow nearly the same rule.
-### A gas that is free to grow expands as it warms, by about 1 part in 273 for each degree: Charles's rule · *defined*
-**Definition:** For a fixed amount of gas at a fixed pressure, the volume divided by the temperature in kelvin stays the same. A warmer gas takes up more room.
+A balloon is different from a tyre, because its skin stretches easily. Heat the air inside and the particles hit the skin harder. The skin moves outward. The balloon stops growing when the push inside again matches the push of the air outside. So the pressure ends where it began, and the volume has grown. The volume follows the kelvin temperature. Take a balloon of 300 millilitres in a room at 300 kelvin. Put it in a freezer at 255 kelvin. The balloon shrinks to 255 millilitres, and grows back as it returns to the room. Starting from melting ice, air grows by about 1 part out of 273 for each degree it is heated.
+- e.g. Fix a straw into a small bottle with a drop of coloured water in the straw. The drop slides outward as hands heat the bottle, and inward as the bottle cools.
+- e.g. The air inside a hot-air balloon is heated to about 100 degrees Celsius. It takes about a quarter more room than cool air, so the balloon is lighter than the air around it and floats up.
+- e.g. Dosa batter rises partly for this reason. The tiny bubbles of gas in the batter grow when the batter meets the hot tawa.
+- **Jacques Charles, in France, about 1787:** Charles measured how several gases grow when heated, and flew some of the first gas balloons. He never published his measurements.
+- **Joseph Louis Gay-Lussac, in France, in 1802:** Gay-Lussac repeated the work, published it, and gave Charles the credit for being first. So the rule carries Charles's name, though some books call it Gay-Lussac's.
+### The three rules join into one: pressure times volume, divided by the kelvin temperature, stays the same · *defined*
+**Definition:** For a fixed amount of gas, pressure times volume divided by kelvin temperature is one fixed number. If you know how two of the three change, you can find the third.
 
-Now let the gas grow, as in a balloon or a syringe with a loose plunger. A warmed gas pushes outward until it has grown enough for its push to match the air outside. Air at 0 degrees Celsius grows by about 1 part in 273 of its volume for each degree of warming. So 273 millilitres of air at 0 degrees is about 274 millilitres at 1 degree. In kelvin the rule is simple: volume divided by temperature stays the same. A 300-millilitre balloon at 300 kelvin, put into a freezer at minus 18 degrees Celsius, which is 255 kelvin, shrinks to 300 times 255 divided by 300, which is 255 millilitres.
-- e.g. A balloon taken from a room into a freezer shrinks to about 85 per cent of its size, and grows back as it warms.
-- e.g. A drop of coloured water in a drinking straw, fixed to a small sealed bottle, slides outward as the bottle warms in your hands and inward as it cools.
-- e.g. The lesson on expanding with heat shows how this steady growth of gases was used to define the kelvin scale.
-- **Jacques Charles, in France, about 1787, and Joseph Louis Gay-Lussac, in 1802:** Charles measured the growth of several gases but did not publish. Gay-Lussac repeated and published the measurements in 1802 and gave Charles the credit, so the rule carries Charles's name.
-### The rules join into one: pressure times volume, divided by the kelvin temperature, stays the same · *defined*
-**Definition:** For a fixed amount of gas, pressure times volume divided by temperature in kelvin is a fixed number. If you know three of the four numbers, you can find the fourth.
+Often the room, the push and the heat all change together. Then one joined rule does the work. A packet of banana chips is sealed in Coimbatore. The air pressure there is about 97 kilopascals and the day is at 303 kelvin. The packet holds 200 millilitres of air. A bus carries it up to Doddabetta, the highest peak of the Nilgiris. The pressure there is about 73 kilopascals and the air is at 290 kelvin. Less pressure outside lets the packet grow. Multiply 200 by 97 and divide by 73. The colder air shrinks it a little. The kelvin numbers are 290 and 303, so multiply by the first and divide by the second. The answer is about 254 millilitres. The packet is about a quarter bigger, and nobody blew into it.
+- e.g. A weather balloon about 2 metres wide at launch is about 8 metres wide when it bursts, some 30 kilometres up. The air pressure there is less than one eightieth of the pressure at the ground.
+- e.g. India's weather department sends up such balloons with instruments from many stations, and each balloon grows as it climbs.
+- e.g. A bottle closed in Chennai and opened in Ooty gives a small hiss. The air inside pushes with about 101 kilopascals, and the air outside with about 77.
+### More gas means more push: twice as many particles in the same room push twice as hard · *defined*
+**Definition:** For a gas in a fixed room at a steady temperature, the pressure follows the number of particles. Twice as many particles push twice as hard.
 
-A packet of crisps is sealed in Coimbatore, about 400 metres above sea level. The air pressure there is about 97 kilopascals, and the temperature is 30 degrees Celsius, which is 303 kelvin. The packet holds 200 millilitres of air. Now it is driven up to Doddabetta, 2,637 metres high. The pressure there is about 73 kilopascals, and the air is about 17 degrees Celsius, which is 290 kelvin. The new volume is 200 times 97 divided by 73, times 290 divided by 303. That is about 254 millilitres, which is more than a quarter bigger. The packet swells because less air pushes on the outside.
-- e.g. A weather balloon about 2 metres wide at launch is about 8 metres wide when it bursts, some 30 kilometres up. There the air pressure is less than one eightieth of the pressure at the ground.
-- e.g. India's weather department sends balloons carrying instruments up from many stations every day, and the balloons grow as they climb.
-- e.g. A bottle sealed in Chennai and opened at Ooty gives a small hiss, as the air inside, pushing at about 101 kilopascals, escapes towards the 77 outside.
-### More gas means more push: the fourth number is the count of particles, and each stroke of a pump adds some · *defined*
-**Definition:** For a gas at a fixed temperature and room, the pressure is proportional to the number of particles. Twice as many particles push twice as hard.
+So far the amount of gas stayed fixed. A bicycle pump changes it. Each stroke pushes more particles into the tyre. The tyre's room hardly changes, and the temperature stays about the same. More particles in the same room means more hits on the walls each second. Twice the particles give twice the hits, and twice the pressure. Here is a sum. A tyre has a room of 2 litres. One stroke brings in 0.2 litre of outside air, which is one tenth of the room. So each stroke adds about one tenth of an atmosphere, about 10 kilopascals. Twenty strokes add 200 kilopascals or so. Now all four numbers are tied together. The pressure times the volume follows the number of particles times the kelvin temperature.
+- e.g. A football pumped firm holds more particles than a soft one, in almost the same room.
+- e.g. Let a little air out of a tyre and the pressure falls in step with the air lost.
+- e.g. Your lungs hold about 6 litres at most. A deep breath changes the number of particles inside, while the pressure stays close to that of the air outside.
+- **Amedeo Avogadro, in Italy, in 1811:** Avogadro said that equal volumes of any two gases, at the same pressure and temperature, hold the same number of particles. The kind of gas does not matter. Most chemists ignored the idea for about fifty years.
+- **Stanislao Cannizzaro, in Italy, in 1860:** At a meeting of chemists in Karlsruhe, Germany, Cannizzaro showed that Avogadro's idea cleared up a long muddle about the weights of atoms. After that the idea was accepted.
+### Real gases follow the rules very closely in a room, and stop following them when squeezed or cooled until they turn liquid · *defined*
+**Definition:** A gas that would follow the rules exactly is called an ideal gas. Real gases come very close, and move away from the rules when their particles are crowded or cold.
 
-Until now the amount of gas stayed fixed. Now change it. Put twice as many particles into the same room at the same temperature, and they hit the walls twice as often, so the push doubles. Each stroke of a bicycle pump adds a small amount of air. A stroke of 0.2 litre, pushed into a space of 2 litres, adds about 10 kilopascals. Twenty strokes add about 200 kilopascals. The tyre's room hardly changes, so the pressure rises with every stroke. The whole story fits in one line: pressure times volume equals the number of particles times a small constant times the kelvin temperature.
-- e.g. A football pumped up to a firm feel holds more particles than a soft one, in almost the same room.
-- e.g. Letting a little air out of a tyre lowers the pressure in proportion to the air lost.
-- e.g. A person's lungs hold about 6 litres at most. A deep breath changes the count of particles inside, and the pressure stays near the pressure of the air outside.
-- **Amedeo Avogadro, in Italy, in 1811, and Stanislao Cannizzaro, in 1860:** Avogadro said that equal volumes of different gases, at the same pressure and temperature, hold equal numbers of particles. Most chemists ignored this for about fifty years. In 1860, at a meeting of chemists at Karlsruhe, Cannizzaro showed how it cleared up confusion about the weights of atoms, and the idea was accepted.
-### Real gases follow the rules very closely at room conditions, and break them when squeezed or cooled enough to turn liquid · *defined*
-**Definition:** A gas that follows the rules exactly is called an ideal gas. Real gases come close, and drift away from the rules when their particles are crowded or cold.
+The rules treat gas particles as points with no size that never pull on each other. No real gas is like that. For air in a room the difference is tiny, less than 1 part in 1,000. Squeeze a gas very hard and the difference grows. The particles have a size, so they cannot be packed beyond a certain closeness. They also pull on one another a little. When the gas is cold and the particles are slow, this weak pull starts to hold them together. The gas then pushes less than the rules say. Cool or squeeze it further and it turns into a liquid. The lesson on phase maps draws where that change happens.
+- e.g. Cooking gas sits in its cylinder as a liquid, squeezed to take roughly 250 times less room than the same gas let out. No home test should ever try this.
+- e.g. Breath on a cold mirror turns to tiny drops, because the water vapour in the breath is cooled.
+- e.g. Helium must be cooled to about minus 269 degrees Celsius before it turns liquid. Its particles pull on each other very weakly.
+- **Johannes van der Waals, in the Netherlands, in 1873:** Van der Waals was a schoolteacher who studied in his spare time and took his doctorate at 36. His thesis gave the first sound way to correct the rules for the size of particles and the weak pulls between them. He won the Nobel Prize in Physics in 1910.
+- **Engineers who design gas cylinders and pipelines today:** They treat the ideal gas rules as a first estimate only. For gases at high pressure they use measured tables and longer formulas, because a small error could make a cylinder unsafe.
+### Air is a mixture, and each gas in it pushes with its own share, called a partial pressure · *defined*
+**Definition:** The pressure of a mixture of gases is the sum of the pressures each gas would make alone in that room. The share of each gas is its partial pressure. This is Dalton's rule.
 
-The rules so far treat gas particles as tiny points that never pull on each other. For air at room conditions, this is true to better than 1 part in 1,000. Squeeze or cool a gas enough and the picture breaks. The particles have a size, so they cannot be packed beyond a point. They also pull on each other a little, and when they move slowly the pull begins to hold them together. The gas pushes less than the rule says, and at last it turns to liquid. In 1873 Johannes van der Waals found a way to correct for the size and the pull. The next lesson, on phase maps, draws where the changes happen.
-- e.g. Cooking gas is kept in a cylinder as a liquid, which takes up about 250 times less room than the same amount of gas at the pressure of the air. No home experiment should try this.
-- e.g. Breath on a cold mirror or cold glass turns to tiny drops, because the water vapour is cooled.
-- e.g. Helium needs cooling to about minus 269 degrees Celsius to turn liquid, which shows that gases differ in how closely their particles pull on one another.
-- **Johannes van der Waals, in the Netherlands, in 1873:** Van der Waals was a schoolteacher who studied in his spare time before he took a doctorate at the age of 36. His thesis gave the first sound way to include the size of particles and the weak pulls between them. He won the Nobel Prize in Physics in 1910.
-### Air is a mixture and each gas in it pushes with its own share, called a partial pressure · *defined*
-**Definition:** The pressure of a mixture of gases is the sum of the pressures each gas would make alone. Each gas's share is its partial pressure, and it follows the share of particles. This is Dalton's rule.
-
-Count a hundred air particles. About 78 are nitrogen, about 21 are oxygen and about 1 is argon. Carbon dioxide is about 4 in 10,000. At sea level the total push is about 101 kilopascals. So nitrogen pushes with about 79 kilopascals, oxygen with about 21, argon with about 1 and carbon dioxide with about 0.04. John Dalton found in 1801 that each gas pushes as if the others were not there, and the shares add up to the total. The share follows the count of particles, because at one temperature each particle adds the same to the push whichever gas it belongs to.
-- e.g. On a humid day in Chennai, water vapour may take about 3 of every 100 particles and push with about 3 kilopascals.
+Air is several gases mixed together. Count 100 particles of dry air. About 78 are nitrogen, about 21 are oxygen and about 1 is argon. Carbon dioxide is about 4 in every 10,000. At one temperature, every particle adds about the same to the push, whichever gas it belongs to. So each gas pushes according to its share of the particles. At sea level the whole push is about 101 kilopascals. Nitrogen gives about 79 of that. Oxygen gives about 21, argon about 1 and carbon dioxide about 0.04. Each of these is called a partial pressure, which means a part of the whole pressure. The parts add up to the total. Each gas pushes as if the others were not there.
+- e.g. On a humid day in Chennai, water vapour may be about 3 of every 100 particles in the air. Water's partial pressure is then about 3 kilopascals.
 - e.g. Squeeze a closed jar of air to half its room. The total pressure doubles to about 202 kilopascals, and oxygen's share doubles to about 42.
-- e.g. Water's own share, its vapour pressure, decides when it boils. The next lesson, on phase maps, shows how.
-### Breathing depends on oxygen's share of the push, not its percentage, so thin mountain air is hard to breathe though it is still 21 per cent oxygen · *defined*
-**Definition:** Oxygen moves from the air into the blood by its own partial pressure. At the top of a mountain the air is still about 21 per cent oxygen, but the total pressure is lower, so oxygen's share is lower too.
+- e.g. Water's own partial pressure decides when water boils. The lesson on phase maps shows how.
+- **John Dalton, a schoolteacher in Manchester, England, in 1801:** Dalton found the rule by measuring mixtures of gases and water vapour. He explained it by saying that particles of one gas push away only their own kind and ignore the others. The rule has stood for two centuries.
+- **Physicists since James Clerk Maxwell, in the 1860s:** They keep Dalton's rule and drop his reason. In the particle picture, every particle hits the walls on its own, and particles of all kinds bump into one another freely. The pushes simply add.
+### Lungs take in oxygen by oxygen's share of the push, so mountain air is hard to breathe though one fifth of it is still oxygen · *defined*
+**Definition:** Oxygen crosses from the air into the blood according to its partial pressure. High on a mountain the mixture is the same, but the total pressure is lower, so oxygen's share of the push is lower too.
 
-Use 101 kilopascals at sea level with oxygen's share of about 21. At Bengaluru, about 920 metres up, oxygen's share is about 19. At Ooty, about 2,240 metres up, it is about 16. At Leh, about 3,500 metres up, it is about 14. On the top of Mount Everest, the pressure is about one third of sea level, so oxygen's share is about 7. Your lungs take in oxygen by its push, so a smaller share means less oxygen crosses into the blood with every breath. People adapt in different ways. After days or weeks at height, the body breathes faster and makes more red blood cells. The Indian Army's posts above 5,000 metres on the Siachen Glacier are staffed in turns.
-- e.g. Tenzing Norgay and Edmund Hillary used bottled oxygen in 1953. In 1978 Reinhold Messner and Peter Habeler reached the top without it, which many doctors had thought impossible.
-- e.g. Junko Tabei of Japan reached the top in 1975 as the first woman. Bachendri Pal, from Uttarakhand, became the first Indian woman to reach it in 1984.
-- e.g. Many Tibetan highlanders carry a gene variant that helps their blood carry oxygen well at height. Researchers such as Emilia Huerta-Sanchez have traced it to the Denisovans, an ancient group of people.
-- **Lowlanders who climb slowly, such as trekkers in Ladakh:** They allow days to adjust, because the body needs time to change its breathing and blood. A climber who rushes up can become ill. Resting a few days at each height is the usual advice.
-- **Highlanders such as the Sherpa people of Nepal and the people of the Tibetan plateau:** Their bodies have adapted over many generations. Studies find that they do not make as many extra red blood cells as lowlanders do, and still cope with thin air. Sherpa guides, who carry loads and fix ropes for others, did much of the work behind many early ascents.
-### How much of a gas a liquid holds depends on that gas's own push and on the heat: fizzy drinks, divers and fish · *defined*
-**Definition:** The amount of a gas dissolved in a liquid grows with the gas's partial pressure above it, and falls as the liquid gets warmer. This is Henry's rule.
+People say mountain air has less oxygen. The mixture has not changed. On the top of a mountain, 21 of every 100 particles are still oxygen. What has changed is the total push, because less air lies above. Oxygen's share falls with it. At sea level oxygen pushes with about 21 kilopascals. In Bengaluru, about 920 metres up, it pushes with about 19. In Ooty the number is about 16, and in Leh about 14. On the top of Mount Everest the air pushes with about one third of its sea-level strength, so oxygen pushes with about 7. Oxygen enters the blood by its push. A weaker push means that less oxygen crosses over with every breath.
+- e.g. A trekker who flies from Delhi to Leh in one hour may get a headache. Stairs may leave the trekker breathless for the first day or two.
+- e.g. Tenzing Norgay and Edmund Hillary carried bottled oxygen to the top of Everest in 1953. Bottled oxygen raises oxygen's share of each breath.
+- e.g. An aeroplane cabin is pumped up to about the pressure found 2,000 metres above the sea, so that passengers get enough oxygen.
+### Bodies answer thin air in more than one way: lowlanders adjust over days, and highland peoples carry changes built up over many generations · *debated*
+**Definition:** A body can adjust to a low partial pressure of oxygen within days or weeks. Peoples who have lived high up for thousands of years have inherited other ways of coping. Scientists are still working out how those ways differ.
 
-William Henry found in 1803 that the more strongly a gas pushes on a liquid, the more of it dissolves. A fizzy drink is bottled with carbon dioxide pushing at several times the pressure of the air, so a lot goes in. Open the bottle and the push drops, and the gas leaves as bubbles. Warm liquids hold less gas. In summer, a still pond is warm and holds less oxygen, so fish may gasp near the surface. A diver breathing air 30 metres down meets about 4 times the pressure, so more nitrogen dissolves in the blood. Rising too fast lets it bubble out. Divers come up slowly to avoid this.
-- e.g. A glass of cold tap water left in a warm room grows tiny bubbles on its sides as it warms, because warm water holds less dissolved air.
-- e.g. A bottle of fizzy drink shaken and opened sprays at once, because the drop in pressure lets the gas out all through the liquid.
-- e.g. The lesson on dissolving shows where the fizz hides, and this card explains why pressure decides how much hides there.
-### A sound is a pattern of tiny squeezes and stretches of air that travels at about 343 metres each second · *defined*
-**Definition:** A sound wave is a pattern of small rises and falls in air pressure that moves through the air. In air at 20 degrees Celsius it moves at about 343 metres each second, and faster when the air is warmer.
+A person from the plains who climbs high breathes faster within hours. Over some weeks the body also makes more red blood cells, the cells that carry oxygen. That is why trekkers in Ladakh rest for a day or two before going higher. Soldiers of the Indian Army serve in turns at posts above 5,000 metres on the Siachen Glacier. Peoples of the Tibetan plateau have lived high up for thousands of years. Studies find that many of them do not make many extra red blood cells, and still cope well. Many carry a form of a gene that helps here. Researchers have traced that form to the Denisovans, an ancient group of people. So there is more than one way for a body to live with thin air.
+- e.g. Junko Tabei of Japan became the first woman to reach the top of Everest in 1975. Bachendri Pal, from Uttarakhand, became the first Indian woman to do so in 1984.
+- e.g. In 1978 Reinhold Messner and Peter Habeler reached the top without bottled oxygen. Many doctors had thought that impossible.
+- e.g. Bar-headed geese fly over the Himalayas each year. Their blood holds on to oxygen more strongly than the blood of geese who stay in the lowlands.
+- **Mountain doctors who advise lowland trekkers:** They say to climb slowly and rest at each height, because the body needs days to change its breathing and its blood. A person who rushes up can fall seriously ill. Going down is the cure.
+- **Sherpa people of Nepal and the peoples of the Tibetan plateau:** Their bodies use oxygen well without making the blood much thicker. Sherpa guides carried the loads and fixed the ropes on most early climbs of Everest, and were often left out of the reports.
+- **Researchers who compare highland peoples, including the Andean peoples of South America and Ethiopian highlanders:** They find that these peoples cope in different ways from one another. Andean highlanders do make more red blood cells. Why each people took a different path is still studied.
+### The harder a gas pushes on a liquid, the more of that gas dissolves in it · *defined*
+**Definition:** The amount of a gas that dissolves in a liquid grows with that gas's partial pressure above the liquid. This is called Henry's rule.
 
-When someone speaks, the air next to their mouth is squeezed and stretched many times each second. Each squeeze pushes on the air beyond it, and the pattern travels outward. The squeezes are very small. In ordinary talk the pressure rises and falls by about 0.02 pascal, which is 1 part in 5 million of the air's pressure. Your ear senses these tiny changes. Because the squeezes are quick, the gas has no time to lose heat, so the rule for fast squeezes applies. Sound is also faster in warmer air, because hotter particles hit one another sooner.
-- e.g. A 343-metre-per-second sound crosses a 100-metre playground in about 0.3 second, which is why a distant clap seems to come late.
-- e.g. Sound is slower at the top of a cold mountain than in a warm valley.
-- e.g. A hand drum makes sound when its skin pushes the nearest air, which pushes the next air, one layer after another.
-- **Prashastapada, a philosopher of the Vaisheshika school, writing in India about 1,500 years ago:** Vaisheshika thinkers said sound spreads from its source like ripples on a pond, one after another. This is a wave picture of sound, set out long before the idea was written in terms of air pressure. Their texts held that sound belongs to space rather than air, which is a different view from ours.
-- **Isaac Newton and Pierre-Simon Laplace:** Newton calculated sound's speed by treating the squeezes as slow, and got a number more than 10 per cent too low. Laplace said the squeezes are too quick for heat to escape, and his number agreed with measurement.
-### Engineers use the gas rules in syringes, vacuum cleaners, tyre pumps, train brakes and weather balloons · *defined*
-**Definition:** A machine that squeezes a gas, lowers its pressure or lets it grow is using the gas rules. A fall in pressure can carry a signal, and the outside air can do the work.
+A gas can dissolve in a liquid, which means its particles spread out among the liquid's particles and cannot be seen. The lesson on dissolving shows this with fizzy drinks. How much gas goes in depends on how hard the gas pushes on the liquid. At a bottling plant, carbon dioxide is pressed onto the drink at several times the pressure of the air. A lot of carbon dioxide dissolves. The cap holds the pressure in. Open the cap and the push above the drink drops at once. The drink can no longer hold so much gas. The extra carbon dioxide leaves as bubbles, and that is the fizz. Oxygen dissolves in river water in the same way, by its own partial pressure of about 21 kilopascals.
+- e.g. A bottle of fizzy drink that is shaken and then opened sprays out. The falling pressure lets gas leave everywhere in the liquid at once.
+- e.g. A diver 30 metres under the sea breathes air at about 4 times the usual pressure, so more nitrogen dissolves in the blood. Divers come up slowly, so the nitrogen leaves gently and does not form bubbles.
+- e.g. Fish take in oxygen that has dissolved in the water, as water passes over their gills.
+- **William Henry, in Manchester, England, in 1803:** Henry measured how much of several gases water takes up at different pressures. He found that double the pressure gives double the dissolved gas. He was a friend of John Dalton, and the two rules fit together.
+- **Chemists who study the sea and fizzy drinks:** They add that carbon dioxide does more than dissolve. A small part of it reacts with water and makes a weak acid. So for carbon dioxide, Henry's rule is a good first account and not the whole one.
+### A hotter liquid holds less dissolved gas, which is why fish struggle in hot, still ponds · *defined*
+**Definition:** For the same pressure, a hotter liquid holds less dissolved gas than a cooler one.
 
-Each rule gives engineers a tool. Halving the room doubles the push, and a pump uses this to force air into a tyre. A lower pressure inside lets the outside air do the work, as in a vacuum cleaner, a syringe drawing up medicine and a drinking straw. A change of pressure can also carry a signal. On Indian trains, air pressure in a long pipe holds the brakes off. If the pipe breaks or a passenger pulls the alarm chain, the pressure falls and the brakes press on. So a failure stops the train, which is the safe way to fail. A gas that grows as it climbs lets a weather balloon carry instruments to 30 kilometres.
-- e.g. A syringe draws up medicine because pulling the plunger lowers the pressure inside, and the outside air pushes the liquid in.
-- e.g. A bicycle pump forces air into a tyre by squeezing it to a higher pressure than the tyre's.
-- e.g. A vacuum flask, a hospital suction machine and a milk-packing line all use pressure lower than the air outside.
-- **Hero of Alexandria, about the 1st century CE, and Ctesibius, about the 3rd century BCE:** Ctesibius is said to have built a force pump with a piston and valves, and Hero described many air-driven toys and machines. They treated air as a real body that can be squeezed and made to do work.
-### For over a hundred years, many scientists doubted that a gas is flying particles at all · *defined*
-**Definition:** Today the flying-particle picture of a gas is accepted, because it explains the gas rules and many measurements. It took about 170 years from Bernoulli's first writing to the proof.
+Pressure is one thing that decides how much gas a liquid holds. Temperature is the other. In a hotter liquid the particles move faster, and dissolved gas particles escape from the surface more easily. So hot water holds less gas than cold water. Fill a steel tumbler with cold tap water and leave it in a hot room. Small bubbles grow on the inside wall. They are air that the water can no longer hold. The same thing matters to fish. Water at 30 degrees Celsius holds only about three quarters of the oxygen that water at 15 degrees holds. In a hot, still pond in May, fish may come up and gulp at the surface. They are reaching the thin top layer, where the most oxygen has dissolved.
+- e.g. A fizzy drink goes flat faster when it is left out in the heat than when it is kept in the fridge.
+- e.g. Fish farmers in Andhra Pradesh run paddle wheels in their ponds in summer. The splashing mixes more air into the water.
+- e.g. Cold mountain streams hold more oxygen, and fish such as the snow trout of the Himalayas live only in such water.
+### A sound is a pattern of tiny, quick squeezes of the air that travels at about 343 metres each second · *defined*
+**Definition:** A sound wave is a pattern of small rises and falls in air pressure that moves through the air. In air at 20 degrees Celsius it travels about 343 metres each second.
 
-Bernoulli wrote down the flying-particle picture in 1738, yet very few people took it up. Many scientists thought that heat was a fluid that flowed in and out of things, and that gases were made of something smooth. In 1845 John James Waterston sent a paper on particles to the Royal Society in London. A referee dismissed it as nonsense and it was not printed. It was found again some years later by Lord Rayleigh and published in 1892, years after Waterston's death. James Clerk Maxwell in 1860 worked out how fast the particles move, and Ludwig Boltzmann carried the idea on. Proof of the particles came in 1905 and 1908.
-- e.g. In 1866, Maxwell, helped by his wife Katherine, measured how air slows swinging discs. Their result matched the particle picture, and was surprising: the slowing did not depend on how much air was there.
-- e.g. In 1905 Albert Einstein worked out how tiny grains in water should jiggle if water is made of moving particles. In 1908 Jean Perrin measured the jiggle and it matched.
-- e.g. The lesson on particles in motion tells how, for about a hundred years, many leading scientists doubted that particles were real.
-- **Ernst Mach and Wilhelm Ostwald, around 1900:** These respected scientists held that science should only describe what can be measured, and that nobody had seen a particle. They saw the particle picture as a helpful story, not a fact.
-- **Ludwig Boltzmann, in Austria, from the 1870s:** Boltzmann argued that particles are real and that gas rules follow from their motion. He met strong opposition. Many people think the opposition weighed on him, and he died in 1906 before the proof was accepted.
-- **John James Waterston, a Scottish engineer who worked in India, then at Bombay (now Mumbai):** Waterston worked as a naval instructor in the East India Company's service in Bombay, and later sent his 1845 paper to the Royal Society. The Royal Society kept the manuscript, and it was found some years after his death.
-### Old Indian and Greek writers on air: something felt but not seen, which can be squeezed · *idea*
-**Definition:** Before gas laws, thinkers in India, Greece and elsewhere asked what air is. Their answers are views, and they tested some of them by squeezing and heating air.
+Strike a mridangam. The skin jumps outward and squeezes the air next to it. That squeezed air pushes on the air beyond, which pushes on the air beyond that. The skin springs back and the air beside it thins. So a pattern of squeezes and thinnings travels outward. That pattern is a sound. The squeezes are tiny. In ordinary talk, the pressure rises and falls by about 1 part in 5 million. Your ear senses even that. The squeezes are also very quick, far too quick for heat to leak away. So the fast-squeeze case applies, and the air pushes back harder than Boyle's rule gives. That makes sound travel faster. Sound is also faster in hotter air, where particles fly faster.
+- e.g. Sound crosses a 100-metre playground in about 0.3 second. That is why a distant clap seems to come late.
+- e.g. You see a Deepavali rocket burst in the sky and hear the bang a moment later. Light arrives almost at once, and sound takes time.
+- e.g. Sound travels a little slower on a cold hilltop than in a hot valley.
+- **Prashastapada, a philosopher of the Vaisheshika school in India, about 1,500 years ago:** Vaisheshika thinkers said that a sound spreads from its source the way ripples spread on a pond, each one giving rise to the next. This is a wave picture of sound. Their texts held that sound belongs to space and not to air, which differs from today's account.
+- **Isaac Newton, in England, in 1687:** Newton worked out the speed of sound from Boyle's rule, as if the squeezes were slow. He got about 298 metres each second, more than a tenth too low, and could not explain the gap.
+- **Pierre-Simon Laplace, in France, in 1816:** Laplace saw that the squeezes are too quick for heat to escape. The squeezed air is hotter for a moment and pushes back harder. With this correction his number matched the measured speed.
+### Engineers put the gas rules to work in pumps, syringes, vacuum cleaners, train brakes and weather balloons · *defined*
+**Definition:** A machine that squeezes a gas, lowers its pressure or lets it grow is using the gas rules. A pressure difference can do work, and a change in pressure can carry a signal.
 
-In India, the Vaisheshika school, whose sutras are attributed to Kanada, held that air, called vayu, cannot be seen but is known by touch and by the motion it gives to things. They taught that air is made of atoms, called paramanu. In Greece, Anaximenes, in the 6th century BCE, taught that air is the first substance. Squeezed, it becomes wind, cloud, water and at last stone. Thinned, it becomes fire. Hero of Alexandria wrote that air can be squeezed because it holds tiny empty gaps. Compare these with the rules of this lesson. None of them had a number, yet each saw that air is something real that can change.
-- e.g. A bellows pushes air out when pressed, which people in many places used for forging metal long before gas laws were known.
-- e.g. The Brihadaranyaka Upanishad, in chapter 3 section 7, calls air the thread that strings together this world and all beings.
-- e.g. In the lesson on particles, a gas is far-apart particles. Hero of Alexandria came close to that picture when he wrote about tiny gaps.
-- **The Vaisheshika school, India, whose text is attributed to Kanada:** Air is one of four kinds of matter that are made of atoms. It is known not by sight but by touch, since we feel it move. Space is a fifth, which is not made of atoms.
-- **Anaximenes, in Miletus, Greece, in the 6th century BCE:** Air is the one first stuff. The different things we see are air made thinner or thicker. This is an early idea that the same stuff can take different forms, which is close to what we mean by states of matter.
-- **Hero of Alexandria, in Egypt, about the 1st century CE:** Air can be squeezed into a smaller room, so it must hold small gaps. He argued this from toys and pumps, which anyone could test.
-### Does a single particle have a pressure or a temperature? Physicists say no, and the point where a crowd begins is still being studied · *idea*
-**Definition:** Pressure and temperature are properties of crowds of particles. How few particles are enough to call it a crowd is a question that scientists are still exploring.
+Each rule gives engineers a tool. Squeezing air raises its push, and a pump uses this to force air into a tyre. A lower pressure inside a machine lets the outside air do the work. A vacuum cleaner lowers the pressure inside its body, and the room's air rushes in and carries the dust along. A needle-free syringe fills with medicine in the same way. A change in pressure can also carry a message. On Indian trains, a long pipe of squeezed air runs under every coach. While the pressure in the pipe is high, the brakes stay off. If a coach breaks away, the air escapes, the pressure falls and the brakes press on. So a broken train stops by itself. Engineers call this failing safe.
+- e.g. Pulling the alarm chain in a coach opens a valve in the same pipe. The pressure falls and the brakes come on.
+- e.g. A hospital suction machine clears a patient's airway with a pressure lower than the air outside.
+- e.g. A tin of coffee powder sealed at a factory in Chikkamagaluru has most of its air taken out. The outside air then presses the lid down hard.
+- **Ctesibius of Alexandria, in Egypt, about the 3rd century BCE:** Ctesibius is said to have built a pump with a piston and valves that forced water out in a jet. He treated air and water as bodies that can be pushed and made to do work.
+- **Hero of Alexandria, about the 1st century CE:** Hero described many toys and machines driven by squeezed or heated air. One design opened temple doors with no hand touching them. Arab engineers, and later European ones, copied and read his book.
+### For more than a hundred years, most scientists did not accept that a gas is flying particles · *defined*
+**Definition:** The flying-particle picture of a gas is accepted today because it explains the gas rules and many other measurements. It was first written down in 1738 and was proved only in 1908.
 
-No single particle has a pressure. The same goes for temperature. One particle has a speed and an energy, and that is all. Temperature is a measure of the average energy of many. With a very big crowd, the average is steady. With a handful of particles, the push on a wall jumps about from moment to moment, and a thermometer would never settle. Experiments with a few atoms held in laser traps now explore exactly this. Where is the line? Nobody can yet say for sure, and the answer may depend on what you want the word to do.
-- e.g. A kitchen scale under sand: with a thin trickle of grains, the reading jumps. With a heavy stream, the reading is steady.
-- e.g. A handful of dust grains in a sunbeam jiggle, and a bucket of them would not. This is the Brownian motion seen by Einstein and Perrin.
-- e.g. Tiny machines inside cells work among a few thousand particles at a time, so their pushes are always jumping about.
-- **Thermodynamics, as set out by Lord Kelvin and others in the 1850s:** It defines temperature and pressure for whole bodies, with no particles in the definition. On that view, a single particle has no temperature and the question has no point.
-- **Ludwig Boltzmann and later statistical physicists:** Temperature and pressure are averages over many particles. For small crowds the average jumps about, and the same words must be used with care. Where to stop using them is a choice.
+The gas rules were found by measuring. Why they hold was argued over for a very long time. Daniel Bernoulli gave the flying-particle answer in 1738, and almost nobody took it up. Most scientists then thought heat was an invisible fluid that soaked into things. John James Waterston was a Scottish engineer who had taught naval cadets in Bombay. In 1845 he sent a paper on flying particles to the Royal Society in London. A reviewer called it nonsense, and it was put away unprinted. From 1860 James Clerk Maxwell and then Ludwig Boltzmann worked out the speeds of the particles. Many leading scientists still said that particles were only a handy story. Proof came in 1908, when tiny grains in water were measured jiggling exactly as moving particles would make them.
+- e.g. In 1866 James Clerk Maxwell and Katherine Maxwell measured how air slows a swinging disc, in the attic of their London home. The slowing did not depend on how much air was present, just as the particle picture had predicted.
+- e.g. In 1905 Albert Einstein worked out how grains in water should jiggle if water is moving particles. In 1908 Jean Perrin, in France, measured the jiggle and it matched.
+- e.g. Waterston's paper was found in the Royal Society's files after his death by Lord Rayleigh, who had it printed in 1892.
+- **Ernst Mach and Wilhelm Ostwald, in Austria and Germany, around 1900:** These respected scientists held that science should describe only what can be measured. Nobody had seen a particle. So they treated particles as a useful story and not as a fact. Ostwald changed his mind after Perrin's measurements.
+- **Ludwig Boltzmann, in Austria, from the 1870s:** Boltzmann argued that particles are real and that the gas rules follow from their motion. He faced strong opposition for decades. He died in 1906, two years before the proof.
+### Long before the gas rules, thinkers in India and Greece asked what air is, and some tested their answers · *idea*
+**Definition:** Thinkers in India, Greece and Egypt reasoned that air is a real substance, though it cannot be seen. Their accounts are views and not measured rules, and some came close to today's picture.
+
+Nobody can see air, so how did people long ago decide that air is something? In India, the Vaisheshika school reasoned from touch. Their founding text is said to be by a thinker called Kanada. They said air, called vayu, is known because we feel it on the skin and see it move leaves. They also taught that air is made of tiny parts that cannot be cut further, called paramanu. In Greece, about 2,500 years ago, Anaximenes taught that air is the first substance of all. Packed tighter, he said, air becomes cloud, then water, then stone. Hero of Alexandria went further and tested. Air can be squeezed into a smaller room, he wrote, so it must have tiny empty gaps inside it.
+- e.g. A blacksmith's bellows pushes out a jet of air when pressed. Metalworkers across India used bellows for thousands of years before any gas rule was written.
+- e.g. The Brihadaranyaka Upanishad, in chapter 3 section 7, calls air the thread on which this world and all beings are strung.
+- e.g. Hero's tiny gaps come close to today's picture of a gas as particles with wide spaces between them.
+- **The Vaisheshika school of India, whose text is said to be by Kanada:** Air is one of four kinds of matter made of paramanu. It is known by touch and not by sight. Space is a fifth kind, and space is not made of paramanu.
+- **Anaximenes of Miletus, in Greece, in the 6th century BCE:** Air is the one first substance, and everything else is air made thicker or thinner. This is an early form of the idea that one substance can take several states.
+- **Hero of Alexandria, in Egypt, about the 1st century CE:** Air can be squeezed, so it holds small empty gaps. Hero argued this from pumps and toys that any reader could build and try.
+### One particle alone has no pressure and no temperature. How many particles make a crowd is still being studied · *idea*
+**Definition:** Pressure and temperature are properties of a crowd of particles. How few particles can still be said to have them is a question physicists have not settled.
+
+A single particle has a speed and an energy. It gives a wall one tiny knock when it hits. A single knock is not a pressure, because pressure is the steady total of countless knocks. Temperature is the same kind of word. It measures the average energy of motion of many particles. With a huge crowd, the average hardly changes from moment to moment. With only ten particles, the push on a wall would jump about, strong one instant and absent the next. A thermometer among them would never settle. Today physicists hold a few atoms at a time in traps made of laser light and study this. Where a crowd begins has no agreed answer. The answer may depend on what you need the word to do.
+- e.g. Sand on a kitchen scale: with a thin trickle of grains, the reading jumps about. With a heavy stream, the reading is steady.
+- e.g. A tiny grain of pollen dust in water is hit by few enough particles at a time that the hits do not balance. So the grain jiggles, and a cricket ball in water does not.
+- e.g. The tiny working parts inside a living cell meet only a few thousand particles at a time. So the pushes on them are always jumping about.
+- **Physicists who study heat in whole objects, following Lord Kelvin in the 1850s:** They define temperature and pressure for whole bodies such as a tyre or a kettle, with no mention of particles. On this view the words simply do not apply to one particle, and the question does not arise.
+- **Ludwig Boltzmann and the physicists who followed him:** Temperature and pressure are averages over many particles. For a small crowd the average jumps about, and the words must be used with care. Where to stop using them is a choice that people make.
 
 ## Mostly agreed
-- The air above us has weight, and the push of the whole air above a spot is the same as the weight of a 76-centimetre column of mercury of the same width. *How we know:* In 1643 Evangelista Torricelli's student Vincenzo Viviani filled a glass tube with mercury and stood it in a dish. The mercury fell to about 76 centimetres and stopped. In 1648 Blaise Pascal's brother-in-law Florin Perier carried a tube up the Puy de Dome in France and saw the column about 8 centimetres lower at the top. Less air was above him.
-- Gas particles at room temperature move at about 480 metres each second, yet travel only about 70 billionths of a metre before they bump into another particle. *How we know:* In 1866 James Clerk Maxwell and his wife Katherine Maxwell measured how air slows a swinging disc, in their house in London. The numbers fitted the particle picture and gave the size of the gaps between collisions. Later measurements by many methods agreed.
-- Damp air is lighter than dry air, in the same room, at the same temperature and pressure. *How we know:* A water particle is lighter than a nitrogen or an oxygen particle, and at the same temperature and pressure, equal volumes hold equal numbers of particles. So each water particle that replaces a nitrogen or oxygen particle makes the mixture lighter. Weather scientists include this in every forecast.
-- The push of the air on a person's whole skin is about 17 tonnes' weight, and an equal push from inside balances it. *How we know:* Body area of about 1.7 square metres times atmospheric pressure of about 101,000 pascals gives about 170,000 newtons. This is about 17 tonnes' weight. The same balance explains why people feel only a change in pressure, as in a lift or on a hill bus.
+- The air has weight, and the height of a column of mercury that it can hold up falls as you climb a mountain. *How we know:* In 1648 Blaise Pascal asked his brother-in-law Florin Perier to carry a mercury tube up the Puy de Dome, a mountain in France. At the foot the mercury stood at about 71 centimetres. At the top it stood about 8 centimetres lower, because less air lay above. Weather offices still measure air pressure every hour with instruments built on this finding, called barometers.
+- The speed of gas particles and the distance they travel between bumps can be worked out from how air slows a moving object. *How we know:* In 1866 James Clerk Maxwell and Katherine Maxwell hung discs in a sealed case and timed how air slowed their swinging. The numbers gave a distance between bumps of about 70 billionths of a metre for air in a room. Later measurements by other methods agreed.
+- Damp air is lighter than dry air at the same temperature and pressure. *How we know:* Equal volumes of gas at the same temperature and pressure hold equal numbers of particles. A water particle weighs less than a nitrogen or an oxygen particle. So each water particle that takes the place of one of those makes the air lighter. Weather scientists use this in every forecast, because damp air rises and builds clouds.
+- The air presses on a grown person's whole skin with the weight of about 17 tonnes, and an equal push from inside balances it. *How we know:* A grown person's skin covers about 1.7 square metres. Multiply by the air's pressure, close to 101,000 pascals, and the push is roughly 170,000 newtons. That is the weight of about 17 tonnes. Because the pushes balance, people feel only a change, such as ears popping in a lift or on a bus climbing to Kodaikanal.
 
 ## How we found out
-**Evangelista Torricelli, Vincenzo Viviani, Blaise Pascal, Florin Perier, Robert Boyle, Robert Hooke, 1643 CE to 1662 CE.** For a very long time, people believed that nature does not allow empty space. They said that water follows a pump's piston because nature rushes to fill any gap. Then well-diggers found that suction pumps would not lift water above about 10 metres, which the old idea could not explain. In 1643 Evangelista Torricelli suggested a test. His student Vincenzo Viviani filled a glass tube with mercury and stood it in a dish. The mercury fell to about 76 centimetres and stopped, leaving empty space above it. Torricelli said that the air's weight holds the mercury up. In 1648 Blaise Pascal asked his brother-in-law Florin Perier to carry the tube up a mountain, the Puy de Dome in France. At the top the column was about 8 centimetres lower. In 1660 Robert Boyle and his assistant Robert Hooke built an air pump. In 1662 Boyle trapped air in a bent glass tube, added mercury and found that squeezing the air to half the room doubled its push.  
-*What people believed before:* That nature does not allow empty space, so suction pulls.
+**Evangelista Torricelli, Vincenzo Viviani, Blaise Pascal, Florin Perier, Robert Boyle, Robert Hooke, 1643 CE to 1662 CE.** For about two thousand years, people held that nature does not allow empty space. Water followed a pump's piston, they said, because nature rushes to fill any gap. The idea was easy to believe. Every pump, straw and bellows seemed to show it. Then well-diggers in Italy found that no pump would lift water higher than about 10 metres. A rule against empty space could not explain a limit. In 1643 Evangelista Torricelli proposed a test, and his colleague Vincenzo Viviani carried it out. He filled a long glass tube with mercury and stood it upside down in a dish. The mercury sank to about 76 centimetres and stopped, leaving an empty space above. Torricelli said the weight of the air holds the mercury up. In 1648 Florin Perier carried such a tube up a mountain for Blaise Pascal, and the mercury stood lower at the top. In 1662 Robert Boyle, with apparatus built by Robert Hooke, squeezed trapped air with mercury. Half the room gave twice the push.  
+*What people believed before:* That nature does not allow empty space, so a pump or a mouth pulls water up. It was believable because every pump and straw seemed to pull, and nobody could feel the air pushing.
 
 ## Challenging perspectives
-- **Suction pulls things: a vacuum cleaner pulls in dust, and a straw pulls up a drink.** (Aristotle and many later teachers, and the Jesuit Franciscus Linus in the 1660s.; *rejected*)  
-  For: It matches what we feel. We seem to pull a straw's drink with our mouths, and a plunger seems to pull back when we pull it.  
-  Against: A pump cannot lift water above about 10 metres. The high side pushes, and the push needed is just what one atmosphere can give. Torricelli, Pascal and Boyle showed that air's weight and push explain every case.
-- **Air pressure comes from the weight of the air above you, so a gas in a sealed box in space would have no pressure.** (A common school explanation of air pressure.; *rejected*)  
-  For: On the ground, the pressure at a spot does equal the weight of the air column above it. This is how the 76-centimetre mercury column was explained.  
-  Against: A gas in a sealed box in space has no air above it, yet its particles still hit the walls and push. The weight of the air above explains why the pressure is what it is on the Earth, but the push itself comes from the bumping of particles.
-- **Nothing ever pulls, so water in a tall tree must be pushed up from below.** (Henry Dixon and John Joly in Ireland, in 1894, argued against this. A few plant scientists have questioned their view since.; *debated*)  
-  For: A plant's root can push water up a little way, and we know that liquids and gases push.  
-  Against: Water can also be pulled. The water in a tree's narrow tubes is held together by the pull between its particles, and the evaporation of water from leaves pulls the whole column upward, as a rope is pulled. Most plant scientists accept this today, while a few still question whether the measurements are reliable.
+- **Suction pulls things: a vacuum cleaner pulls in dust, and a mouth pulls a drink up a straw.** (Aristotle and many later teachers, and Franciscus Linus in the 1660s; *rejected*)  
+  For: It matches what we feel. Our cheeks seem to pull the drink, and a plunger seems to tug back when we pull it.  
+  Against: No pump can lift water higher than about 10 metres, however strong it is. A pull would have no such limit. The limit is exactly what the push of one atmosphere can hold up. Torricelli, Pascal and Boyle showed that the push of the outside air explains every case.
+- **Air pressure is the weight of the air above you, so a gas in a sealed box far out in space would have no pressure.** (A common school explanation of air pressure; *rejected*)  
+  For: On the ground, the pressure at a spot does equal the weight of the column of air above it. That is how the mercury column was first explained.  
+  Against: Astronauts on the space station breathe air at about one atmosphere with no sky above them. The particles in a sealed cabin still hit the walls. The weight of the air above explains how big the pressure is at the ground. The push itself always comes from particles hitting.
+- **Water in a tall tree is pulled up from the top, the way a rope is pulled, and is not pushed up from below.** (Henry Dixon and John Joly, in Ireland, in 1894, and most plant scientists since; *debated*)  
+  For: The air can push water up only about 10 metres, and many trees are far taller. Water particles hold on to one another strongly. As water leaves the leaves, each particle draws up the one below through the tree's narrow tubes. Instruments pressed on cut leaves measure this pull.  
+  Against: A gas can never pull, and it seemed strange that a liquid could. A few plant scientists have argued that the measurements are not reliable and that other forces must help in the tallest trees. Roots can also push water up a short way.
 
 ## Roots
-You have squeezed and warmed a gas and followed its push. Now we ask what a push that no single particle makes tells us about ourselves and the world.
+You have squeezed and heated a gas and measured its push. Now we ask what a push that no single particle makes can tell us about ourselves and the world.
 
-**Deep truth.** At 10 millilitres the sealed syringe sits on the scale and the scale should read about zero. The air inside is still pushing on the plunger with about 18 newtons, the weight of nearly two kilograms. The air outside pushes back with the same 18 newtons. The scale showed only the difference between two pushes. So a scale, a tyre gauge and your own skin report a difference, and never a push alone.  
-*Habit it breaks:* We say 'the pressure is 200' as if the number were the push itself. A flat tyre reads zero on its gauge, and is full of air at one atmosphere. The test should show that what any gauge reads is the difference between two pushes.  
-*Evidence:* In Squeeze and Scale, the reading at 10 millilitres should be about zero. At 5 millilitres it should be about 1.8 kilograms, which is the extra push over the outside air that doubling the pressure needs. If your numbers differ, write them down as they are.
+**Deep truth.** At the 10-millilitre mark, the blocked syringe on the scale should read about zero. Yet the air inside is pushing on the plunger with about 18 newtons, the weight of nearly two kilograms. The air outside pushes back with the same 18 newtons. The scale shows only the difference between the two pushes. A scale, a tyre gauge and your own skin all report a difference, and never one push alone.  
+*Habit it breaks:* We say 'the pressure is 200' as if a gauge reads the push itself. A flat tyre reads zero and is still full of air at one atmosphere. We take what we feel to be the thing, when it is the difference between two things.  
+*Evidence:* In Squeeze and Scale, the reading at 10 millilitres should be about zero. At 5 millilitres it should be about 1.8 kilograms. That is only the extra push above the outside air. If your numbers differ, write them down as they are.
 
-- *who am i:* Your next breath starts when your chest grows roomier. The push inside falls below the push outside, and the whole sky above you pushes air in. Every breath is a difference between you and the world, and the world fills you up. What you call yourself is always traded across a boundary.
-- *what is life:* A living being keeps a balance between an inside push and an outside push. A leaf stays firm because water inside its cells pushes outward on their walls. When the push drops, the leaf droops. A lung, a gill and a leaf all hold and give by differences.
-- *what is this world:* A steady push is made of countless unsteady bumps, and no single bump is the pressure. The world is full of steady wholes made of jumping parts. What is steady belongs to the whole crowd.
+- *who am i:* Your next breath begins when your chest grows roomier. The push inside falls a little below the push outside, and the air of the whole sky pushes in. You do not pull the air into you. So even your breath is something you and the air do together.
+- *what is life:* A living being keeps a balance between a push inside and a push outside. A leaf stays firm because the water in each cell pushes out on the cell's wall. When that push drops, the leaf droops. A lung, a gill and a leaf all take in and give out across a difference.
+- *what is this world:* A steady push is made of countless unsteady knocks, and no single knock is the pressure. Much of the world is like this. What looks steady and whole belongs to a crowd, and cannot be found in any one member of the crowd.
 
-The syringe showed that a push you feel is a difference, and that a steady push is made of bumps that cannot be felt one by one. Both facts point the same way. What we call a thing, a steady push or a steady self, is a balance of many small events, and it is felt only where two sides differ. The air outside and the air inside are the same air. Many sages taught that inside and outside are one, and some scientists treat this only as a way of speaking about air. Both views are given below.
+The syringe showed two things. A push that you feel is a difference between two sides. And a steady push is made of knocks too small to feel one by one. The air inside you and the air outside you are one body of gas, with your chest moving in the middle. Many sages taught that inside and outside are one. Some thinkers say this is only a plain fact about air. Both views are given here.
 
-- **Brihadaranyaka Upanishad 3.7:** Yajnavalkya tells Uddalaka that air, vayu, is the thread on which this world, the next world and all beings are strung together. (The air in your lungs and the air around you are one body of gas, joined by a push you cannot feel. The lesson's science gives a plain picture of how a thread of air joins the inside and the outside of a living being.)
-- **Majjhima Nikaya 28, the Mahahatthipadopama Sutta:** The Buddha names the air element inside the body, such as the breath in and out, and the air element outside the body, and says that both are just the air element. (The air in a syringe and the air in a room are the same stuff pushing on each other, and only a difference between them can be felt.)
-- **Tao Te Ching, chapter 5:** The space between heaven and earth is like a bellows. It is empty and yet never gives out, and the more it moves, the more comes out. (A bellows and a syringe are machines that change a gas's room, and so its push. The lesson shows how the push comes from the crowd of particles in the room.)
+- **Brihadaranyaka Upanishad 3.7:** The sage Yajnavalkya is asked what thread holds this world and all beings together. He answers that the thread is air, vayu. (The air in your lungs and the air of the room are one body of gas, joined through your nose. The lesson's science gives a plain picture of air running through every breathing being.)
+- **Majjhima Nikaya 28, the Mahahatthipadopama Sutta:** The air inside the body, such as the breath, and the air outside the body are named together. Both are simply the air element. (The air in a syringe and the air in the room are the same gas pushing on each other. Only the difference between them can be felt.)
+- **Tao Te Ching, chapter 5:** The space between heaven and earth is like a bellows. It is empty, yet it never runs out. The more it moves, the more comes from it. (A bellows and a syringe both change the room of a gas, and so change its push. The lesson shows where that push comes from.)
 - Science (settled): Pressure belongs to a crowd of particles, and a single particle has none.
 - Science (open): Where a crowd begins, so that the word pressure still works, is still being studied with small groups of trapped atoms.
-- Other view, Physicalist philosophers: The air inside and the air outside are the same stuff, and that is all. Calling this a deeper unity adds a feeling to a plain fact of physics. We can value the feeling, yet it is not something the gas rules show.
-- Practice, The breath that is pushed in (3 min): Sit still and put a hand on your belly. Breathe out slowly. Now let the breath in come by itself, without pulling. Feel your belly and chest grow roomier first. Notice that the air then comes in on its own, pushed by the air outside. Do this five times.
-- Ask: If every gauge reads only a difference, what could a gauge for the whole world read?
-- Ask: A steady push is made from bumps nobody feels. Is a steady you made from small things that nobody feels?
+- Other view, Physicalist philosophers: The air inside and the air outside are the same gas, and that is the whole of it. Calling this a deeper unity adds a feeling to a plain fact of physics. The feeling may be worth having, but the gas rules do not show it.
+- Practice, The breath that is pushed in (3 min): Sit still and put a hand on your belly. Breathe out slowly. Now do not pull the next breath in. Just let your belly and chest grow roomier. Notice that the air comes in by itself. The air outside is pushing it in. Do this five times.
+- Ask: If every gauge reads only a difference, is there anything you sense that is not a difference?
+- Ask: A steady push is made of knocks that nobody feels. What else that seems steady might be made of many small, unsteady things?
 - Ask: Where does the air in you stop and the air around you begin?
 
 ## Deep and big questions
-- *deep:* A gas pushes on every wall, yet no single particle has a pressure. How few particles can there be before the word 'pressure' stops making sense? (hint: Think of sand landing on a kitchen scale one grain at a time, then in a heavy stream.)
-- *big:* You do not feel the air's push of about 17 tonnes on your skin, because your inside pushes back just as hard. What else do you notice only when it changes? (hint: Think of a smell that fades after a few minutes, a sound that you stop hearing, or the feel of your clothes.)
-- *deep:* Air is about one fifth oxygen everywhere, yet climbers gasp. Is the amount of oxygen a fact about the air, or a fact about the air and the one who breathes it? (hint: Think of oxygen's share of the push, a lowlander at 4,000 metres and a Tibetan highlander who lives there.)
-- *big:* Boyle's rule worked in laboratories for over 150 years before anyone could prove why. Why might a rule be useful before it is understood, and what is the risk? (hint: Think of a recipe that works before you know the chemistry, and of Newton's speed of sound.)
-- *deep:* If you cool a gas until its particles almost stop, what happens to its pressure? Could a gas ever push less than nothing? (hint: Use the rule that pressure divided by kelvin temperature stays the same, and ask what 0 kelvin would give.)
-- *deep:* A balloon grows when it is heated. The gas pushes the rubber out, and the air outside pushes the rubber in. Which of them is the balloon, and where does the gas end and the air begin? (hint: Think of the rubber as a skin with gas on both sides, and of what the skin does when the two pushes are equal.)
-- *big:* A fish needs oxygen that has dissolved in water. Is a fish breathing the same air as we do, or a different one? (hint: Think of where the oxygen comes from, what warm water holds, and how the fish's gills meet the water.)
-- *big:* Nobody has ever seen a gas particle bump into a wall. We know about them only from patterns in numbers. What else do you know from patterns alone? (hint: Think of Waterston, Maxwell and Perrin, and of anything else that you have never seen yourself.)
-- *big:* A syringe test that anyone can do in a minute shows the rule about gas pushing back. Why do you think it took until the 1660s for someone to write the rule down? (hint: Think about who had pumps, glass tubes and mercury, and who did not, and about what people took for granted.)
+- *deep:* A gas pushes on every wall, yet no single particle has a pressure. How few particles can there be before the word pressure stops meaning anything? (hint: Think of sand landing on a kitchen scale one grain at a time, and then in a heavy stream.)
+- *big:* The air presses on your skin with the weight of about 17 tonnes and you feel nothing, because your inside pushes back. What else do you notice only when it changes? (hint: Think of a smell that fades after a few minutes, a hum you stop hearing, or the feel of your clothes.)
+- *deep:* One fifth of the air is oxygen everywhere, yet climbers gasp. Is the amount of oxygen a fact about the air alone, or about the air together with the one who breathes? (hint: Think of oxygen's share of the push. Then think of a visitor from the plains at 4,000 metres, and of a person whose people have always lived there.)
+- *big:* Boyle's rule was used for about 200 years before anyone could prove why it works. Why might a rule be useful before it is understood, and what is the risk? (hint: Think of a recipe that works before anyone knows the chemistry, and of Newton's wrong speed of sound.)
+- *deep:* If you could cool a gas until its particles had almost no motion, what would happen to its push? Could a gas ever push with less than nothing? (hint: Use the rule that pressure divided by kelvin temperature stays the same, and ask what 0 kelvin would give.)
+- *deep:* The gas inside a balloon pushes the rubber out, and the air outside pushes the rubber in. Where does the balloon end and the room begin? (hint: Think of the rubber as a skin with gas on both sides, and of what the skin does when the two pushes are equal.)
+- *big:* A fish takes in oxygen that has dissolved in water. Is a fish breathing the same air that you breathe, or a different one? (hint: Think of where the oxygen in the water came from, and of what a hot afternoon does to it.)
+- *big:* Nobody has watched one gas particle hit a wall. People came to accept particles from patterns in numbers. What else do you accept from patterns alone? (hint: Think of Waterston, the Maxwells and Perrin, and of something you are sure of that you have never seen yourself.)
+- *big:* Anyone with a pump could feel that squeezed air pushes back. Why do you think nobody wrote the rule down in numbers until the 1660s? (hint: Think about who had glass tubes and mercury, who was allowed to publish, and what everyone took for granted about empty space.)
 
 ## Story: The Packet That Swelled on the Way to Doddabetta
-*A made-up story. The people are imagined. The science is real: sealed packets swell when carried up a hill, Doddabetta is the highest peak in the Nilgiris at about 2,637 metres, and the air pressure there is about 73 kilopascals. The size numbers use the combined gas rule, and the packet measure of 50 and 54 centimetres is rounded.*
+*A made-up story. The people are imagined. The science is real: sealed packets swell when carried up a hill, Doddabetta is the highest peak of the Nilgiris at about 2,637 metres, and the air pressure there is about 73 kilopascals. The sizes come from the joined gas rule, and the thread measures of 50 and 54 centimetres are rounded.*
 
-The school bus left Coimbatore at six in the morning, and by eight it was winding up the Nilgiri hills in thin cold mist. Gowri was ten. She sat by the window with a packet of banana chips on her lap, saving it for the top.
+The school bus left Coimbatore at six in the morning. By eight it was winding up the Nilgiri hills through thin, cold mist. Gowri was ten. She sat by the window with a packet of banana chips on her lap, saving it for the top.
 
-Halfway up, she looked down. The packet was fatter. It was not just a little fatter. It looked like a tiny pillow somebody had been blowing into. 'Imran,' she said, 'did you do something to my chips?'
+Halfway up, she looked down. The packet was fatter. It was not a little fatter. It looked like a tiny pillow that somebody had been blowing into. 'Imran,' she said, 'did you do something to my chips?'
 
-Imran, who was nine, looked at the packet and shook his head. 'Maybe they are getting warm,' he said. 'You are holding them against the heater.' But there was no heater on the bus, and the air outside the window was getting cooler with every bend.
+Imran, who was nine, looked at the packet and shook his head. 'Maybe the air inside is getting hot,' he said. 'Hot air takes more room.' But the bus had no heater, and the air coming in at the window grew colder with every bend.
 
 Selvi akka, who drove the bus, had been up and down this road for fifteen years. She glanced in her mirror. 'Packets always do that at about the twelfth hairpin,' she said. 'I carry a pin in case somebody's crisps burst.' She laughed. 'Nobody ever knows why.'
 
@@ -283,11 +314,11 @@ At Doddabetta the bus parked and the children climbed out. The air was cold and 
 
 'Only four more,' said Imran, disappointed. 'It looked like much more than that.'
 
-'Look at it in room, not in length,' said Rohini miss. She drew in the notebook. 'Fifty to fifty-four is a rise of about eight in a hundred in each direction. Eight in a hundred, in three directions, is more than a quarter more air-room. Now let me ask. Is there more air inside the packet at the top than at the bottom?'
+'A thread only measures round the middle,' said Rohini miss. 'The packet has grown in every direction, so the room inside has grown much more.' She worked it out in the notebook. 'The air inside now takes about a quarter more room. Now tell me. Is there more air inside the packet up here than there was at the bottom?'
 
 'No,' said Gowri slowly. 'Nobody opened it.'
 
-'Right. The same particles. The same bag. So something outside has changed. What?'
+'Right. The same particles, in the same bag. And Imran's idea does not work either, because the air has turned colder, and cold air takes less room. So something outside the packet has changed. What?'
 
 Selvi akka had come to listen. 'The air up here is thin,' she said. 'Everybody says so.'
 
@@ -295,23 +326,23 @@ Selvi akka had come to listen. 'The air up here is thin,' she said. 'Everybody s
 
 Imran thought. 'Up here the air has fewer particles in each cupful. So it pushes on the packet less.'
 
-'Yes. Down in Coimbatore, the air outside pushed on the packet with about 97 kilopascals. Up here, about 73. Inside the packet, the air at first still pushed at about 97. So the inside pushed harder than the outside, and the packet grew until the two pushes nearly met. The packet has become a pressure meter. Its size shows the push of the air outside, with no number needed.'
+'Yes. Down in Coimbatore, the air outside pushed on the packet with about 97 kilopascals. Up here it pushes with about 73. The air inside was still pushing with about 97. So the inside pushed harder than the outside, and the packet grew until the two pushes nearly matched. Your packet is a pressure meter. Its size shows the push of the air outside.'
 
 Gowri looked at the packet. Then she looked at the mountains. 'So the packet is like me,' she said. 'I breathe a bit faster up here too.'
 
-Selvi akka said, very quietly, 'I have felt that in my breath for fifteen years.'
+Selvi akka said, very quietly, 'I have felt that in my chest for fifteen years. I never once thought of it as a push.'
 
-Rohini miss nodded. 'The packet and your breath both change because of the same air. The packet stretches its skin, and you breathe faster. The air is still about one fifth oxygen, here and in Coimbatore. But oxygen's share of the push is less here, so each breath carries a bit less in.'
+Rohini miss nodded. 'The packet and your breath change because of the same air. One fifth of the air is oxygen here, exactly as in Coimbatore. But the whole push is smaller here, so oxygen's share of the push is smaller. Each breath carries a little less oxygen into your blood. So you take more breaths.'
 
 Gowri held the packet up to the wide misty sky. 'If I open it now,' she said, 'what will happen?'
 
-Nobody answered at once. Everybody pictured the air inside, pushing only a little harder than the air outside, because the stretched skin squeezes it. Then Imran laughed. 'It will go pfft,' he said. 'A very small one.'
+Nobody answered at once. Everybody pictured the air inside, pushing only a little harder than the air outside. Then Imran laughed. 'It will go pfft,' he said. 'A very small one.'
 
 Selvi akka put away her pin. 'And then you can eat the crisps,' she said.
 
-Gowri thought about this all the way up to the top. The same push that had made her packet swell was pushing on her chest with every breath, and it was smaller here. She took a long slow breath and counted the hills below.
+Gowri did not open the packet yet. She stood at the railing and thought about it. The air that pressed on her packet was pressing on her chest too, and up here it pressed a little less. She took a long, slow breath and counted the hills below.
 
-**For the parent:** The same thin air that swelled the packet made Gowri breathe faster too. A sealed packet and a breathing child both change with the push of the air outside, one in the stretch of its skin and one in her breath.
+**For the parent:** One change in the air showed up in two places. The sealed packet grew, and Gowri breathed faster. Both were answering the smaller push of the air outside.
 
 - Ask: If Gowri opens the packet at the top, which way does the air move, and when does it stop?
 - Ask: Suppose the bus comes back down to Coimbatore with the packet still sealed. What do you think the packet will look like, and why?
@@ -608,9 +639,9 @@ Gowri thought about this all the way up to the top. The same push that had made 
    **Answer:** Answers vary. A strong answer sees that the oxygen cylinder gives safety and costs effort and weight, and going without gives a test of the body at a higher risk.. *Why:* Both views are about the same fact, the low push of oxygen up high. They differ in what they value.
 12. (count) A tyre holds 2,000 millilitres of air at 100 kilopascals. Each pump stroke adds 100 millilitres at 100. After 5 strokes, what is the pressure, in kilopascals?  
    **Answer:** 125. *Why:* Each stroke adds 100 ÷ 2,000 = 0.05 of the starting push, which is 5 kilopascals. Five strokes add 25, so the pressure is 100 + 25 = 125.
-13. (mcq) Why does a very fast squeeze of a gas give a push higher than Boyle's rule says?  
-   Options: The gas heats up before the heat can escape / A fast squeeze adds new particles / A fast squeeze makes the particles bigger / Boyle's rule only works for slow gases  
-   **Answer:** The gas heats up before the heat can escape. *Why:* Squeezing puts energy into the gas. A slow squeeze lets the heat leak away, and a fast one does not.
+13. (mcq) A trekker from the plains and a Tibetan highlander both live high up. Which is true?  
+   Options: Many highlanders cope without many extra red blood cells; trekkers make more / Everyone copes in the same way, by breathing faster / Only trekkers can adjust, and highlanders cannot / Thin air is no problem for anyone after one night  
+   **Answer:** Many highlanders cope without many extra red blood cells; trekkers make more. *Why:* A body can adjust within days or weeks, and peoples who have lived high for thousands of years carry other ways of coping. Researchers are still working out how they differ.
 14. (truefalse) On a high mountain, the air has a much smaller per cent of oxygen than at sea level.  
    **Answer:** False. *Why:* False. The air is still about 21 per cent oxygen. It is the total push that falls.
 15. (mcq) On Indian trains, a pipe held at pressure keeps the brakes off. Why is this safe when the pipe breaks?  
@@ -627,8 +658,8 @@ Gowri thought about this all the way up to the top. The same push that had made 
 4. (mcq) On a humid day, water vapour pushes with 3 of the 101 kilopascals. How much do the other gases push together?  
    Options: 3 kilopascals / 101 kilopascals / 98 kilopascals / 104 kilopascals  
    **Answer:** 98 kilopascals. *Why:* The shares add up to the total, so the others push with 101 − 3 = 98.
-5. (write) Damp air is lighter than dry air in the same room at the same push and heat. Explain with particles.  
-   **Answer:** Water vapour particles are lighter than nitrogen and oxygen particles. At the same push, the same number of particles fill a room, so swapping some heavier for lighter ones makes the air lighter.. *Why:* The count of particles is fixed by the push and the heat. Their weight sets the total weight.
+5. (write) Opened, a fizzy drink bubbles. Left in a hot room, it goes flat faster. Explain both.  
+   **Answer:** Opening the cap drops the push of gas above the drink, so the drink can hold less carbon dioxide and the extra leaves as bubbles. A hotter liquid holds less dissolved gas, so the warm drink loses its gas faster.. *Why:* The amount of gas a liquid holds grows with the gas's push on it and falls as the liquid gets hotter.
 6. (odd) Which does not make a trapped gas push harder? Warming it, squeezing it, adding air, or giving it twice the room.  
    **Answer:** Letting it grow into twice the room, because that lowers the push. *Why:* The first three raise the push by faster hits, more frequent hits or more particles. More room lowers it.
 7. (mcq) Doddabetta's air pushes with about 73 kilopascals. About what is oxygen's push there?  
@@ -678,9 +709,9 @@ Gowri thought about this all the way up to the top. The same push that had made 
 7. (mcq) Air at 100 kilopascals in 6 litres is squeezed to 2 litres, at one temperature. Which sum gives the new pressure?  
    Options: 100 × 2 ÷ 6 / 100 + (6 − 2) / 100 × 6 × 2 / 100 × 6 ÷ 2  
    **Answer:** 100 × 6 ÷ 2. *Why:* Pressure times volume stays the same, so the new pressure is 100 × 6 ÷ 2 = 300. The first wrong sum shrinks the push when the room has shrunk.
-8. (mcq) A sealed packet holds 150 millilitres of air at 100 kilopascals. At the same temperature, it goes to 75 kilopascals. The air takes about  
-   Options: 113 millilitres / 200 millilitres / 150 millilitres / 250 millilitres  
-   **Answer:** 200 millilitres. *Why:* 100 × 150 ÷ 75 = 200. With less push outside, the air grows. Choosing 113 turns the sum upside down.
+8. (mcq) A trekker from the plains stays some weeks in Leh. How does her body cope with the thin air?  
+   Options: Her blood cells turn into oxygen / She breathes faster, and over some weeks makes more red blood cells / Her lungs make the air around her thicker / Nothing changes, because only highland peoples can cope  
+   **Answer:** She breathes faster, and over some weeks makes more red blood cells. *Why:* Within hours she breathes faster, and over some weeks the body makes more red blood cells. Many highland peoples cope in other ways, so this is one way among several.
 9. (mcq) Why do spray cans warn against leaving them in a hot car?  
    Options: Hot air is heavier, so it breaks the can / Heat adds more gas into the can / The Sun's light squeezes the can / Hotter gas pushes harder on the walls and the can may burst  
    **Answer:** Hotter gas pushes harder on the walls and the can may burst. *Why:* A closed can cannot grow. As its gas warms, its particles move faster and hit harder, so the push rises. Heat does not add gas.
@@ -703,7 +734,7 @@ Gowri thought about this all the way up to the top. The same push that had made 
 - Divers and fish work with gas in water. Warm water holds less dissolved gas, so fish in a very warm pond may come to the surface for air.
 
 ## Spotted around us
-- At a cycle repair shop, watch a tyre being pumped. Feel the pump barrel after 20 strokes. Notice that it is warm, because squeezed air heats up.
+- At a cycle repair shop, watch a tyre being pumped. Feel the pump barrel after 20 strokes. Notice that it is warm, partly from rubbing and partly because squeezed air heats up.
 - Press a rubber suction hook on a bathroom tile. Notice that it sticks because you squeezed the air out and the outside air pushes it on.
 - Look at the pressure number on a car or scooter tyre gauge at a petrol station. Notice that a flat tyre still reads zero, because the gauge shows the difference from the air outside.
 - On a long bus ride up a hill road, such as the climb to Ooty or Munnar, watch a sealed packet of chips or biscuits. Notice that it puffs up as you climb.
@@ -711,10 +742,11 @@ Gowri thought about this all the way up to the top. The same push that had made 
 - Sip a drink through a straw and watch the glass. Notice that the drink rises when you lower the pressure in your mouth, because the air outside pushes on it.
 
 ## Open questions
-- **How few particles does it take before a gas has a pressure and a temperature?** Both words are averages over many particles. Experiments on a few trapped atoms show the averages jumping about. Physicists do not yet agree on where the words should stop being used.
-- **How far can a liquid be pulled before it breaks?** Careful experiments find that clean water can hold a pull of hundreds of times the pressure of the air, and in some experiments over a thousand times. The results differ from experiment to experiment, and no simple theory fits all of them. Whether the water in tall trees uses this pulling is still discussed.
-- **What happens to the gas rules when a gas is cooled until its particles nearly stop?** Close to absolute zero, quantum effects take over. Gases such as helium follow rules of their own, and physicists study the point where one set of rules gives way to the other.
-- **Do the gas rules work for a huge cloud of gas held together by its own gravity, such as a star?** Such a cloud can grow hotter when it loses energy, which is the reverse of an ordinary gas. Physicists use special rules for it, and still debate how to describe its heat and temperature in full.
+- **How few particles does it take before a gas has a pressure and a temperature?** Both words are averages over many particles. Experiments on a few trapped atoms show the averages jumping about. Physicists do not agree on where the words should stop being used.
+- **How hard can a liquid be pulled before it breaks apart?** Careful tests find that clean water can stand a pull of hundreds of atmospheres. The results differ from test to test, and no simple theory fits them all. How close the water in the tallest trees comes to this limit is still argued.
+- **What happens to the gas rules when a gas is cooled until its particles almost stop?** Close to absolute zero the particles stop behaving like tiny balls. Gases such as helium then follow other rules, from quantum physics. Physicists are still studying how one set of rules gives way to the other.
+- **Do the gas rules work for a huge cloud of gas held together by its own gravity, such as a star?** Such a cloud gets hotter when it loses energy, which is the opposite of a gas in a jar. Physicists use special rules for it. They still debate how to describe its heat and temperature in full.
+- **Why did highland peoples in Tibet, the Andes and Ethiopia come to cope with thin air in different ways?** Each people has lived high up for a different length of time and carries different gene forms. Researchers do not yet know whether the differences come from time, from chance, or from different needs.
 
 ## Questions to ask kids
 - If you squeeze a syringe full of air with your finger over the end, what do you feel and where do you feel it?

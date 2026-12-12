@@ -1,311 +1,383 @@
 # The Earth is a magnet: the churning iron that makes the field, and the animals that read it
 `sci.magnets.compass-and-earth.L5`
 
-**Summary.** A compass in your hand points north, and a baby sea turtle may use the same field to find her way across an ocean. Where does the Earth's field come from, and why can a coil of wire change what a compass says? In this lesson you map the field in your own home and see how steel and a coil bend it. Then you follow it down to the churning iron in the Earth's core, out into space, and into the bodies of robins, turtles and moths.
+**Summary.** A compass needle points north in your hand, and swings away the moment a steel plate comes near. So what is the needle really reading? In this lesson you map the magnetism of one room and watch steel and a coil of wire change it. Then you follow the Earth's own magnetism down to the liquid iron that makes it, and out into space where the Sun shakes it. Last, you meet the robins, turtles and moths who find their way by it, with a sense that nobody has fully explained.
 
-**Intro.** *Put a compass on the floor and wait until the needle settles. Now put a steel plate near it. The needle swings away from north. Take the plate away and it swings back. What did the needle just tell you?* A compass does not point at a far-off place. It shows the sum of all the magnetism at the spot where it lies. Today you will map that magnetism in a room and see how steel and a coil of wire change it. Then you will follow it down into the Earth. The Earth's field is made by liquid iron deep underground. It reaches far out into space. And many living beings read it, with senses that nobody has fully worked out yet.
+**Intro.** *Put a compass on the floor and wait until the needle settles. Now bring a steel plate near it. The needle swings away from north. Take the plate away and the needle swings back. What did the needle just tell you?* The needle did not stop caring about north. It answered to the plate as well. A compass answers to every bit of magnetism near it, all at once. Today you will map that magnetism in a room, and change it with steel and with a coil of wire. Then you will ask where the Earth's share of it comes from. The answer lies about 2,900 kilometres under your feet. It reaches far out into space. And many living beings read it, in ways that science has not yet worked out.
 
 ## Learning outcomes
-0. I can say that a compass shows the sum of every magnetic field at its spot. Steel, magnets and coils with current all add to the Earth's field.
-1. I can map the compass direction at several spots in a room and say what the changes tell us.
-2. I can say where the Earth's field comes from, and why it must be made all the time and cannot be stored in iron.
-3. I can describe how the Earth's field reaches out into space, and why a strong storm from the Sun can make a compass wander.
-4. I can say how researchers test whether an animal senses the Earth's field, and name two kinds of animals that seem to.
-5. I can tell what is agreed and what is still argued about how animals sense the field.
-6. I can say how an electromagnet, a coil with current, is used to measure, copy and cancel the Earth's field.
+0. You will be able to explain why a compass needle turns, and what a magnetic field is.
+1. You will be able to show that a compass reads the sum of every field at its spot. The Earth, steel, magnets and coils all add to it.
+2. You will be able to map the compass direction at several spots in a room and say what the changes tell you.
+3. You will be able to explain what an electromagnet is, and how people use one to measure, copy or cancel the Earth's field.
+4. You will find out where the Earth's field comes from. You will be able to say why it must be made all the time and cannot be stored.
+5. You will be able to describe how the field reaches into space and drifts over the years. You will find out why a storm from the Sun can make a compass wander.
+6. You will be able to explain how researchers test whether an animal senses the Earth's field, and name three animals who seem to.
+7. You will be able to tell apart what is agreed and what is still argued about how animals sense the field.
 
 ## Terms
-- **Magnetic field**: The space around a magnet or a current where a compass needle is pushed. *e.g.* A fridge magnet moves a compass needle from a few centimetres away, and moves it more when it is closer.
+- **Magnetic field**: The space around a magnet or a current where it can push or pull another magnet or a piece of iron. *e.g.* A fridge magnet makes a steel pin jump from a finger-width away, though nothing touches the pin.
 - **Compass**: A needle that is a small magnet, free to turn, so that it settles along the magnetic field where it lies. *e.g.* The plastic compass on a school trip settles in about two seconds and then stops.
-- **Microtesla**: A very small unit for the strength of a magnetic field. It is one millionth of a tesla. *e.g.* The Earth's field around India is about 40 to 50 microtesla, and a fridge magnet makes about 5,000 microtesla at its face.
-- **Tesla**: The unit for the strength of a magnetic field. It is named after the inventor Nikola Tesla. *e.g.* A fridge magnet's face is about five thousandths of a tesla.
+- **Atom**: One of the tiny particles that everything is built from; in iron, each atom acts as a tiny magnet. *e.g.* Heat makes the atoms in a hot nail shake until their tiny magnets fall out of line.
+- **Electric current**: A flow of electric charge round a complete loop, such as through a wire, a bulb and a cell. *e.g.* The glow of a small torch bulb shows that a current is flowing.
+- **Coil**: Wire wound round and round, so that a current in it makes a stronger magnetic field. *e.g.* A coil of 20 turns round a card tube moves a compass needle when a current flows.
+- **Electromagnet**: A coil with a current in it, which acts as a magnet only while the current flows. *e.g.* A crane at a scrapyard holds steel with an electromagnet and lets go when the current is switched off.
+- **Tangent galvanometer**: An old instrument that uses the Earth's field as its ruler to measure a current in a coil from the turn of a compass needle. *e.g.* In the 1800s a tangent galvanometer measured current before modern meters existed.
+- **Microtesla**: A tiny unit for the strength of a magnetic field. *e.g.* The Earth's field around India is about 40 to 50 microtesla, and a fridge magnet makes about 5,000 at its face.
 - **Dip**: The angle at which the Earth's field tilts down into the ground or up out of it. *e.g.* In Delhi the field dips about 40 degrees, and in Chennai it dips only a little.
-- **Declination**: The angle between the way a compass points and true north. *e.g.* A hiker's map shows the declination for the place and the year it was measured.
 - **Deviation**: The error in a compass caused by the iron and steel close to it, such as a ship's hull. *e.g.* Compass adjusters turn a ship in a slow circle and write down the deviation at each heading.
 - **Heading**: The direction in which a ship, plane or person is pointing. *e.g.* A ship with her bow towards the east has a heading of east.
 - **Degaussing**: Cancelling a ship's own magnetism with coils that carry a current. *e.g.* In the Second World War, coils round a hull cancelled the field that a mine could sense.
-- **Coil**: Wire wound round and round, so that a current in it makes a stronger field. *e.g.* A coil of 20 turns round a card tube makes a field that moves a compass needle when a current flows.
-- **Electric current**: A flow of electric charge round a complete loop, such as through a wire, a bulb and a cell. *e.g.* The glow of a small torch bulb shows that a current is flowing.
-- **Electromagnet**: A coil with a current in it, which acts as a magnet while the current flows. *e.g.* A crane at a scrapyard holds steel with an electromagnet and lets go when the current is switched off.
+- **Magnetic observatory**: A quiet building made without iron, where instruments record the Earth's field day and night. *e.g.* The observatory at Alibag, near Mumbai, has recorded the field for more than a hundred years.
+- **Magnetometer**: An instrument that measures a magnetic field. *e.g.* A phone has a tiny magnetometer inside, which is why its compass app can jump near steel.
 - **Fluxgate**: A sensor in which a coil drives a small iron core on and off, so the core shows how strong an outside field is. *e.g.* Satellites that map the Earth's field carry fluxgates.
-- **Observatory**: A quiet building made without iron, where instruments record the field day and night. *e.g.* The observatory at Alibag, near Mumbai, has recorded the field for more than a hundred years.
-- **Outer core**: A layer of liquid iron and nickel, about 2,260 kilometres thick, below the Earth's rock. *e.g.* The churning of the outer core makes the Earth's field.
-- **Inner core**: A solid ball of iron and nickel in the very middle of the Earth. *e.g.* Inge Lehmann found in 1936 that the middle of the Earth is a solid ball inside the liquid.
-- **Seismic wave**: A wave of shaking that travels through the Earth after an earthquake. *e.g.* An S wave cannot cross liquid, so it shows where the outer core begins.
-- **Geodynamo**: A body of moving, electric-carrying liquid that makes and keeps its own magnetic field. *e.g.* The Earth's outer core works as a geodynamo.
-- **Curie point**: The temperature above which iron stops being a magnet. For iron it is about 770 degrees Celsius. *e.g.* The Earth's core is hotter than the Curie point, so it cannot be a fixed magnet.
-- **Magnetosphere**: The bubble of space where the Earth's field is stronger than the field carried by the Sun's wind. *e.g.* The International Space Station circles inside the magnetosphere.
+- **Core**: The metal centre of the Earth, with a layer of liquid iron and nickel around a solid ball. *e.g.* From the ground to the centre of the Earth is about 6,370 kilometres, and over half of that is core.
+- **Outer core**: The layer of liquid iron and nickel, about 2,260 kilometres thick, that lies below the Earth's rock. *e.g.* The churning of the outer core makes the Earth's field.
+- **Inner core**: The solid ball of iron and nickel in the very middle of the Earth. *e.g.* Inge Lehmann found in 1936 that the middle of the Earth is a solid ball inside the liquid.
+- **S wave**: A shaking wave from an earthquake that travels through solid rock and cannot cross liquid. *e.g.* No S wave arrives on the far side of the Earth, which shows that liquid lies in the way.
+- **Curie point**: The temperature above which iron stops being a magnet, which is about 770 degrees Celsius for iron. *e.g.* The Earth's core is hotter than the Curie point, so it cannot be a fixed magnet.
+- **Dynamo**: A machine, or a flow of metal, that turns movement into electric current. *e.g.* A bicycle dynamo lights a lamp when the wheel turns.
+- **Geodynamo**: The dynamo in the Earth's liquid outer core, which makes the Earth's field and keeps it going. *e.g.* Rising and sinking liquid iron, twisted by the Earth's spin, keeps the geodynamo running.
+- **Reversal**: A change in which the Earth's magnetic north and south swap places. *e.g.* Lava that cooled before the last reversal is magnetised the opposite way to the field today.
+- **Model**: A simplified copy of something, built to test whether an explanation works. *e.g.* In 1995 a computer model of hot, spinning, flowing metal made a magnetic field of its own.
 - **Solar wind**: A stream of charged particles flowing out from the Sun at hundreds of kilometres each second. *e.g.* The solar wind pushes on the Earth's field and squeezes it on the Sun's side.
-- **Geomagnetic storm**: A time when a burst from the Sun shakes the Earth's field for hours or days. *e.g.* In March 1989 a geomagnetic storm shut down the electric grid of Quebec for about nine hours.
+- **Magnetosphere**: The region of space where the Earth's field controls how charged particles move. *e.g.* The Earth's field turns most of the solar wind aside, so the wind flows round it.
 - **Aurora**: A glow in the sky made when charged particles from space strike the air high above the Earth. *e.g.* In May 2024 a faint red aurora was seen from Hanle in Ladakh.
+- **Geomagnetic storm**: A time when a burst of particles from the Sun shakes the Earth's field for hours or days. *e.g.* In March 1989 a geomagnetic storm shut down the electric grid of Quebec for about nine hours.
+- **True north**: The direction to the North Pole, the point the Earth spins around. *e.g.* The shortest shadow of a stick at midday lies along the line of true north and south.
+- **Magnetic north**: The direction a compass shows, which differs a little from true north. *e.g.* The North Magnetic Pole has moved from northern Canada towards Siberia since 1831.
+- **Declination**: The angle between magnetic north and true north at a place. *e.g.* A hiker's map shows the declination for the place and the year it was measured.
 - **Magnetic equator**: The line round the Earth where the field runs level with the ground, at a dip of zero. *e.g.* The magnetic equator runs close to the southern tip of India.
-- **Magnetite**: A natural iron mineral that is magnetic, and that some living beings make inside their bodies. *e.g.* Magnetotactic bacteria build chains of magnetite grains that line up with the field.
-- **Lodestone**: A natural stone that is a magnet, made of magnetite. *e.g.* Old texts in India, China and Greece describe the lodestone that pulls iron.
-- **Inclination compass**: A way of finding direction from the tilt of the field lines, which tells poleward from equatorward but not north from south. *e.g.* A European robin's compass is an inclination compass.
-- **Cryptochrome**: A protein in the eye of a bird that is changed by blue light, and that may help to sense the field. *e.g.* Researchers wonder if cryptochrome in a robin's eye is the field sensor.
-- **Radical pair**: Two molecules that behave like tiny magnets and that form after light hits a protein, a guess for how a bird may sense the field. *e.g.* The radical-pair idea says the Earth's field changes how long the pair lasts.
+- **Electrojet**: A strong electric current that flows in the thin air about 100 kilometres up, above the magnetic equator. *e.g.* Rockets from Thumba measured the equatorial electrojet in the early 1960s.
+- **Fair test**: A test that changes one thing and keeps everything else the same. *e.g.* Researchers turn only the field around a bird and keep the light, smells and sounds the same.
 - **Migration**: A regular long journey that a group of animals makes between places, once or twice each year. *e.g.* Amur falcons travel from Nagaland across the sea to Africa each autumn.
-- **Magnetic map**: The idea that a being reads the strength and dip of the field as a sign of where she is. *e.g.* Loggerhead hatchlings swim in different directions in a tank when the field of a different place is made around them.
+- **Inclination compass**: A way of finding direction from the tilt of the field lines, which tells poleward from equatorward but not north from south. *e.g.* A European robin's compass is an inclination compass.
+- **Magnetite**: A natural magnetic iron mineral, which some living beings make inside their bodies. *e.g.* Magnetotactic bacteria build chains of magnetite grains that line up with the field.
+- **Protein**: One of the large molecules that do the work inside the cells of living beings. *e.g.* Cryptochrome is a protein found in a bird's eye.
+- **Cryptochrome**: A protein in the eye of a bird that is changed by blue light, and that may help to sense the field. *e.g.* Researchers wonder if cryptochrome in a robin's eye is the field sensor.
+- **Radical pair**: Two molecules that form during a short light-driven reaction and that the Earth's field may change. *e.g.* The radical-pair idea says the field changes how the reaction ends, depending on which way a bird faces.
+- **Map sense**: A sense that tells a being where she is, not only which way to go. *e.g.* Loggerhead hatchlings swim in different directions when coils copy the field of different places.
 - **Hatchling**: A young animal that has just come out of an egg. *e.g.* Olive ridley hatchlings crawl from the nest to the sea.
-- **Orbit**: The curved path of one thing round another, held by gravity. *e.g.* The Swarm satellites circle the Earth in orbit, and the Moon circles the Earth in orbit.
-- **Circuit**: A complete loop of wire, cell and bulb that a current can flow round. *e.g.* A torch works when the cell, the bulb and the switch make a complete circuit.
-- **Short circuit**: A wire joined straight across the two ends of a cell, so a large current flows and the wire and cell can get hot. *e.g.* This is why the bulb must always be in the loop with the cell.
-- **Radiation**: Fast particles or energy that can harm living cells. *e.g.* The Van Allen belts hold fast particles, and the field helps keep them away from the Earth.
-- **Tangent galvanometer**: An old instrument that uses the Earth's field as its ruler to measure a current in a coil from the turn of a compass needle. *e.g.* In the 1800s a tangent galvanometer measured current before modern meters existed.
+- **Lodestone**: A natural stone that is a magnet, made of magnetite. *e.g.* Old texts in India, China and Greece describe the lodestone that pulls iron.
 
 ## Explanations
-### The Earth's field at your door has three numbers: how strong, which way along the ground, and how steeply it dips · *defined*
-**Definition:** At any spot, the Earth's magnetic field has a strength, a direction along the ground and a tilt into the ground. Together these three numbers are different at almost every place on Earth.
+### A compass needle is a small magnet that is free to turn, and it lines up with the Earth's magnetic field · *defined*
+**Definition:** A magnetic field is the region around a magnet where the magnet can push or pull another magnet or a piece of iron. The Earth has a magnetic field of its own, and a compass needle turns until it lies along that field.
 
-The strength is measured in microtesla. A microtesla is a millionth of a tesla, the unit of magnetic field. Around India the Earth's field is about 40 to 50 microtesla. A fridge magnet gives about 5,000 microtesla at its face, so the Earth's field is about a hundred times weaker. The direction along the ground is what a compass shows. The tilt, called the dip, is how far the field points up or down from flat. A compass needle only turns about a straight up-and-down line, so it reads just the along-the-ground part. Strength, direction and dip are three separate numbers. Remember this, because some animals may read all three.
-- e.g. Near the magnetic poles the field points almost straight into the ground, and the compass needle can hardly find a direction.
-- e.g. A phone has a small field sensor inside. Many apps show its reading in microtesla. In a quiet spot it usually reads roughly 25 to 65, wherever you are on Earth.
-- e.g. The field is weakest near the equator and strongest near the poles, where it is roughly twice as strong.
-### A compass shows the sum of every field at its spot, so a coil of wire can be used to measure the Earth's field · *defined*
-**Definition:** A compass needle settles along the combined field of everything near it. Two fields at right angles add to a field in between.
+Hold a fridge magnet a finger-width from a steel safety pin. The pin jumps, though nothing touched it. The space around a magnet is changed by the magnet. Scientists call that changed space a magnetic field. A compass needle is a thin, light magnet balanced on a point, so that it can turn freely. Put the needle in any field, and it turns until it lies along the field. Now take every magnet away. The needle still turns, and settles pointing roughly north and south. So there must be a field in the room already. That field belongs to the whole Earth. It is everywhere on the planet, indoors and outdoors, by day and by night.
+- e.g. A sewing needle stroked with a magnet and floated on a leaf in a steel-free bowl of water turns to lie north and south.
+- e.g. A compass works in a closed cupboard, in a lift and in a tunnel, because the Earth's field passes through walls and rock.
+- e.g. The end of the needle that points north is usually painted red or marked N.
+### A compass shows the sum of every field at its spot, and it cannot tell you which part came from where · *defined*
+**Definition:** A compass needle settles along the combined field of everything near it. That includes the Earth, magnets, and any iron or steel nearby.
 
-Lay a compass on a table and it points north along the Earth's field. Now hold a coil of wire, with its axis pointing east to west, beside the compass. When a current flows, the coil makes its own field, pointing east or west. The needle now responds to two fields at right angles. It settles between north and the coil's direction. If the two fields are equally strong, it points half way, at 45 degrees. If the coil's field is twice as strong as the Earth's, it turns much further. So the angle of the needle tells how the coil's field compares with the Earth's. Scientists used this in the 1800s to measure electric current, with a device called a tangent galvanometer. The weak field of the Earth was the ruler.
-- e.g. With equal fields, the needle sits half way between the two directions, at 45 degrees.
-- e.g. Reverse the cell, and the coil's field turns round, so the needle swings the other way from north.
-- e.g. Take the coil away, and the needle goes back to the Earth's field alone.
-- **Electrical engineers of the 1800s, who built tangent galvanometers:** They treated the Earth's field as a steady reference, and compared every current with it. The method gave the first measurements of electric current in steady units.
-- **Teachers who want you to try it, with a limit on the current:** A coil joined straight across a cell makes a short circuit, which can heat the wire and the cell. A safe home version puts a small torch bulb in the loop, so the bulb limits the current. Use only an AA cell, never a power bank, and never join the two ends of the cell with wire alone.
-### A steel ship bends its own compass, and a coil with current can cancel the bend · *defined*
-**Definition:** The iron and steel of a ship become magnets, and the ship's compass reads the sum of the Earth's field and the ship's own field. The difference is called deviation.
+The Earth's field is weak. A fridge magnet held close is far stronger. So a compass near a magnet mostly follows the magnet. Steel matters too. An iron or steel object sitting in the Earth's field becomes a weak magnet. A steel almirah, a gas cylinder and the steel rods inside a concrete pillar all add small fields of their own. The needle answers to all of these fields together and lies along the total. Scientists say that the fields add up. This is why your map of one room can show the needle leaning a few degrees at one spot and not at another. Each lean is a clue to hidden iron close by.
+- e.g. A compass placed against a steel almirah can point many degrees away from north.
+- e.g. In the Home Field Map, a steel plate on one side of the compass should bend the needle. A weak magnet on the other side should bring it back.
+- e.g. A compass app on a phone asks you to wave the phone in a figure of eight. The phone is finding its own field, so that it can subtract it.
+### A coil of wire carrying a current is a magnet that can be switched on and off: an electromagnet · *defined*
+**Definition:** An electric current is a flow of electric charge through a wire. Any wire with a current has a magnetic field around it. Winding the wire into a coil makes the field stronger. Such a coil is called an electromagnet.
 
-A steel ship is built with her bow pointing one way, and hammered for months. Her steel picks up magnetism from the Earth. A compass on board reads the Earth's field plus the ship's field. Which way the ship's head points changes the sum. Compass adjusters therefore turn a ship in a slow circle and note the error at each heading. They fix it with small magnets placed near the compass, and they write a table of what is left. In the Second World War, navies feared mines set off by a ship's field. Coils round the hull carried a current that cancelled the ship's magnetism, and this was called degaussing. An electromagnet was used for a job that a magnet could not do, because the current could be turned up, down or off.
-- e.g. A compass in a car is bent by the car's steel, so a car compass needs adjusting too.
-- e.g. Large ports have long had people whose work is to adjust a ship's compasses.
-- e.g. A smartphone compass app asks you to wave the phone in a figure of eight, to find the phone's own field and subtract it.
-### People measure the Earth's field with electromagnets, from a quiet observatory near Mumbai to satellites · *defined*
-**Definition:** A fluxgate magnetometer is a sensor with a small iron core. A coil drives the core on and off, and the way the core responds shows how strong the outside field is.
+Magnets and steel are not the only things that move a compass. Join a cell, a small torch bulb and a wire in a loop, so that the bulb lights. Electricity is now flowing round the loop, and that flow is called a current. Hold part of the wire just over a compass. The needle should twitch. Wind the wire into a coil of about 20 turns and the twitch becomes a clear swing. Each turn adds its own field. Open the loop, and the coil stops being a magnet at once. Swap the ends of the cell, and the coil's north and south swap too. So a coil is a magnet whose strength and direction a person can set. A bar magnet cannot do that.
+- e.g. The crane in a scrapyard lifts old cars with an electromagnet, and drops them when the current is switched off.
+- e.g. A doorbell, a fan motor and a loudspeaker each have a coil that becomes a magnet when current flows.
+- e.g. Safety: always keep a torch bulb in the loop, and use one AA cell. A wire joined straight across a cell gets hot.
+- **Hans Christian Ørsted, a Danish scientist, in 1820:** He saw a compass needle move when a current was switched on in a wire near it. It was the first clear sign that electricity and magnetism are linked.
+- **William Sturgeon in England in 1825, and Joseph Henry in the United States soon after:** Sturgeon wound wire round a piece of iron and made the first electromagnet. Henry wound many more turns and made electromagnets that could lift heavy loads.
+### Put a coil's field across the Earth's field, and the needle settles in between: this turns a compass into a measuring tool · *defined*
+**Definition:** When two fields point at right angles, a compass needle settles at an angle between them. The angle shows how the strength of one field compares with the other.
 
-Careful measurement began on the ground. A magnetic observatory is a quiet building made without iron nails, with instruments that record the field day and night. India has such observatories, and the one at Alibag, near Mumbai, has been recording for more than a hundred years. In a fluxgate, a coil makes an iron core magnetic and then unmagnetic, many times a second. The Earth's field changes how easily the core fills up, and a second coil picks this up as a tiny signal. Satellites carry fluxgates too. The European Swarm satellites, launched in 2013, map the field all round the Earth, from above. Your phone uses a different tiny sensor, which makes a small electrical change when a field passes through.
-- e.g. Observatories use no iron nails and keep out cars and lifts, because anything made of iron would add its own field.
-- e.g. A fluxgate sensor on a small satellite can be a few centimetres long.
-- e.g. A phone's field reading changes if you hold it close to a steel almirah or a speaker.
-### The Earth's field is made by liquid iron churning in the outer core, which works like a dynamo · *defined*
-**Definition:** The outer core is a layer of liquid iron and nickel, about 2,260 kilometres thick, that lies below about 2,900 kilometres of rock. Its slow churning makes the electric currents that make the field.
+Lay a compass flat. The needle points north along the Earth's field. Now hold a coil beside the compass, with the open ends of the coil facing east and west. When current flows, the coil's field points east or west. The needle feels both fields. It settles somewhere between north and east. If the two fields are equally strong, the needle rests exactly half way, at 45 degrees. A weaker coil turns the needle less, and a stronger coil turns it more. So the angle compares the coil's field with the Earth's. In the 1800s, people measured electric current in just this way. They used the steady field of the Earth as their ruler. The instrument was called a tangent galvanometer.
+- e.g. Swap the ends of the cell and the needle should swing to the other side of north by about the same angle.
+- e.g. Open the loop and the needle goes back to north. The Earth's field was there all the time.
+- e.g. With about 20 turns, one AA cell and a torch bulb, the needle is expected to turn roughly 15 to 30 degrees. Your own trial will show the real figure.
+- **Claude Pouillet in France, who described the tangent galvanometer in 1837:** He treated the Earth's field as a steady reference and compared every current with it. This gave some of the first measurements of current that different laboratories could share.
+- **Engineers who build measuring instruments today:** They point out that the Earth's field differs from town to town and drifts over the years. So a ruler made of the Earth's field has to be checked in each place.
+### The Earth's field at any place needs three numbers: how strong it is, which way it points along the ground, and how steeply it dips · *defined*
+**Definition:** At any spot the Earth's field has a strength, a direction along the ground and a tilt into or out of the ground. The tilt is called the dip.
 
-Below the rock lies a layer of liquid metal, mostly iron. It carries electric current well. Heat leaves the core, and the hot metal rises and the cooler metal sinks. The Earth's spin twists these flows into spirals. Any moving metal in a magnetic field makes a current, as in a generator. That current makes its own field. If the flow is right, this new field makes more current, and the field is kept going. This is called a self-sustaining dynamo, or a geodynamo for the Earth. It is the same pair of rules you know from electromagnets and generators, working at the size of a planet. Inge Lehmann found in 1936 that a solid ball sits in the middle of the liquid, and this inner core helps drive the flow.
-- e.g. Think of stirring a pan of dal with a spoon. The flow has pattern as well as churning, and the Earth's core flows in spiral columns, along the spin axis.
-- e.g. Seismic waves from earthquakes pass through the core, and that is how we know it is liquid. A wave called an S wave, which cannot cross liquid, does not come out the other side.
-- e.g. The field we measure at the surface is only the part that escapes the core. It is weaker than the field at the core's own edge.
-- **Walter Elsasser, in the 1940s, and Edward Bullard, from the 1940s and 1950s:** Elsasser, a physicist, and Bullard, a geophysicist, worked out that moving liquid metal could keep up a field. Before that, many people thought the Earth was simply a lump of magnetised iron.
-- **Inge Lehmann, Danish seismologist, 1936:** She read the faint waves that came through the core and saw that they only made sense if there was a solid centre inside the liquid. Her paper was short and most colleagues did not notice it at first.
-### The core is far too hot to be a permanent magnet, so the Earth's field must be made all the time · *defined*
-**Definition:** Iron stops being a magnet above a temperature called the Curie point, which for iron is about 770 degrees Celsius. The Earth's core is several thousand degrees, so it cannot hold a fixed magnetism.
+A flat compass tells only part of the story. First, the field has a strength. Scientists measure it in a unit called the microtesla. Around India the Earth's field is about 40 to 50 microtesla. A fridge magnet gives about 5,000 microtesla at its face, so the Earth's field is about a hundred times weaker. Second, the field has a direction along the ground. That is what a compass shows. Third, the field does not run level. In most places it slants down into the ground or up out of it. That slant is the dip. A compass needle can only swing sideways, so it misses the dip completely. All three numbers change from place to place. Some animals may read more than one of them.
+- e.g. Near the magnetic poles the field points almost straight down into the ground, and a flat compass can hardly choose a direction.
+- e.g. Many phones can show the field strength in microtesla. In a quiet spot the reading is usually between about 25 and 65, anywhere on Earth.
+- e.g. The field is weakest near the equator and about twice as strong near the poles.
+### A steel ship bends her own compass, and a coil with current can cancel the ship's field · *defined*
+**Definition:** The steel of a ship is magnetic, so the ship's compass reads the Earth's field plus the ship's own field. The error this causes is called deviation.
 
-Many people picture a great bar magnet inside the Earth. That cannot be true. When iron is heated above about 770 degrees Celsius, its tiny magnets shake out of line and it is no longer a magnet. The core is about 4,000 to 6,000 degrees. So the field cannot be stored. It has to be produced, second by second, by flowing metal, as an electromagnet only works while current flows. If the flow stopped, the field would fade. Calculations suggest the main field would be gone within some tens of thousands of years. That is a short time for a planet. The Earth's field has lasted much longer, so the dynamo must have been running all along.
-- e.g. Heated iron loses its magnetism above about 770 degrees Celsius. Adults do this in laboratories. It is never done at home.
-- e.g. Magnets weaken when they get hot, so keep them away from heat, such as a hot tava.
-- e.g. Rocks that cooled from lava, about 3.4 billion years ago, still hold the record of a field, so the dynamo is very old.
-- e.g. We use the word time for what clocks and rocks measure. Science has no final definition of time, and nobody yet knows whether time is basic.
-### What keeps the core churning, and for how long? Scientists disagree about the age of the inner core · *debated*
-**Definition:** The core loses heat to the rock above it, and this drives the flow. Researchers disagree about how old the solid inner core is, and so about what powered the field before it formed.
+Fields adding up is a serious matter at sea. A steel ship is hammered and welded for months while she lies in the Earth's field. Her steel picks up magnetism. Her compass then reads the Earth plus the ship. The error changes as she turns, because her own field turns with her. So a compass adjuster turns the ship slowly through a full circle. At each heading the adjuster notes how far the compass is wrong. Small magnets placed near the compass cancel most of the error. The rest is written in a table for the crew. In the Second World War, some sea mines were set off by a ship's field. Navies wrapped coils round the hulls. A current in the coils cancelled the ship's field. This is called degaussing.
+- e.g. A compass inside a car is bent by the car's steel, so it also needs adjusting.
+- e.g. Large ports such as Chennai, Kochi and Visakhapatnam have long had people whose work is to adjust ships' compasses.
+- e.g. A coil suited the job better than a fixed magnet, because the current could be turned up, down or off as the ship's magnetism changed.
+### To measure the Earth's field alone, people build huts with no iron in them, and send sensors into space · *defined*
+**Definition:** A magnetic observatory is a quiet building made without iron. Its instruments record the Earth's field day and night. An instrument that measures a magnetic field is called a magnetometer.
 
-As the core slowly cools, iron freezes onto the solid inner core. This releases heat and leaves lighter material in the liquid, which floats up and stirs it. That is a strong driver today. But the inner core is growing, so it must have been smaller in the past, and perhaps absent. Some studies place its birth at about half a billion years ago. Others say it might be well over a billion years old. Yet the field is recorded in rocks that are billions of years old. So something else powered the dynamo earlier, such as heat from the whole core cooling or a mixing in of lighter elements. Researchers still argue about which, and about how hot the core really is. What is certain is that the field has existed for most of the Earth's life.
-- e.g. A pan of rice cooling on the stove forms a skin at the top first. The core freezes from the middle outwards, not the top.
-- e.g. A computer model needs the heat leaving the core to be fast enough. The numbers depend on how well hot iron conducts heat, which has been argued over.
-- **Researchers who find the inner core young, about half a billion years old or a little more:** They point to evidence from rocks that the field was very weak just before the inner core formed, and then grew stronger. This fits an inner core that began about then.
-- **Researchers who find the inner core older, perhaps more than a billion years:** They point to calculations of how well iron conducts heat, which make a young inner core hard to fit with the age of the field. They suggest other sources, such as lighter elements slowly mixed in.
-- **Researchers who study the first rocks, from about 3.4 billion years ago:** They find a magnetic field already there, which means the dynamo started very early, and whatever drove it did so without an inner core.
-### Computers and tanks of liquid metal have copied the Earth's dynamo, and even its flips · *defined*
-**Definition:** Scientists can model the core on computers, and build small dynamos from spinning liquid sodium. Both make a self-sustaining magnetic field.
+If every reading is a sum, how does anyone measure the Earth's part alone? The answer is to remove everything else. A magnetic observatory is built without iron nails. Cars, lifts and power lines are kept far away. India has several. The one at Alibag, near Mumbai, has been recording for more than a hundred years. Its instruments use an electromagnet in a clever way. A coil pushes a small iron core to become magnetic one way and then the other, many times each second. The Earth's field makes one push slightly easier than the other. A second coil picks up that small difference. This sensor is called a fluxgate. Satellites carry fluxgates too. Europe's three Swarm satellites, launched in 2013, map the field over the whole Earth.
+- e.g. A fluxgate sensor on a small satellite can be only a few centimetres long.
+- e.g. A phone uses a different, tinier sensor. Its reading changes if you hold the phone near a steel almirah or a speaker.
+- e.g. The Indian Institute of Geomagnetism runs observatories from Kerala and Tamil Nadu to the Himalayas.
+### Under the rock, the Earth has a layer of liquid iron about 2,260 kilometres thick, with a solid iron ball at the centre · *defined*
+**Definition:** The Earth's core is the metal centre of the planet. The outer core is liquid iron and nickel. The inner core is solid iron and nickel.
 
-In 1995, Gary Glatzmaier and Paul Roberts ran a computer model of the core, with the Earth's spin and heat. After many days of calculation, the model made its own field. It looked much like the Earth's, and it later flipped north and south, as the real field has done. In 2000, teams in Riga, Latvia, and in Karlsruhe, Germany, built tanks of flowing liquid sodium. The metal was pushed along pipes, and a magnetic field grew on its own. These tests show that a dynamo can start from nothing. They do not prove that the Earth's field works in exactly the same way, and they cannot copy its size. Sodium is dangerous and is only handled by trained teams, with careful safety. It is not for homes or classrooms.
-- e.g. A model with the wrong spin speed makes a field that does not look like the Earth's.
-- e.g. The Riga dynamo made a field only when the sodium flowed fast enough, as an electromagnet needs enough current.
-### The field reaches far out into space and shapes a bubble, the magnetosphere, that the Sun's wind flows around · *defined*
-**Definition:** The magnetosphere is the region of space where the Earth's magnetic field is stronger than the field of the Sun's wind. The solar wind is a stream of charged particles that flows from the Sun at about 400 kilometres each second.
+Where does the Earth's field come from? To answer, we must go down. Nobody has ever drilled deeper than about 12 kilometres. What lies below is known from earthquakes. An earthquake sends waves right through the planet, and instruments on the far side record them. One kind of wave, called an S wave, can travel through solid rock and cannot travel through liquid. S waves do not come out on the far side of the Earth. So something liquid lies in the way. It starts about 2,900 kilometres down. It is mostly iron, with some nickel, and it is thought to flow almost as easily as water. In 1936 the Danish scientist Inge Lehmann found faint waves that had bounced off something inside the liquid. She showed that the centre is a solid ball.
+- e.g. From the ground under your feet to the centre of the Earth is about 6,370 kilometres. More than half of that distance is core.
+- e.g. The inner core is about 1,220 kilometres from its centre to its edge, a little smaller than the Moon.
+- e.g. Iron is a metal, so the liquid outer core carries electric current well.
+- **Richard Dixon Oldham, a geologist who had worked for the Geological Survey of India, in 1906:** He had earlier studied the great Assam earthquake of 1897. In 1906 he showed from earthquake records that the Earth has a core that slows the waves.
+- **Inge Lehmann, Danish seismologist, in 1936:** She saw that some faint waves only made sense if a solid centre lay inside the liquid. Her paper had one of the shortest titles in science: P′, for the name of the wave.
+### The core is far too hot to be a fixed magnet, so the Earth's field cannot be stored · *defined*
+**Definition:** Iron stops being a magnet when it is hotter than about 770 degrees Celsius. This temperature is called the Curie point of iron. The Earth's core is several thousand degrees.
 
-The Earth's field does not stop at the ground. It spreads out into space and bends the path of charged particles, as a coil does. The solar wind pushes against it. The field is squeezed on the Sun side to about ten Earth radii, which is more than sixty thousand kilometres. On the far side it is stretched into a long tail. The Earth's magnetosphere is a bubble in the wind. It guides most charged particles around the planet and some of them down to the poles, where they make the aurora. Other planets have their own cases. Jupiter has a field far stronger than the Earth's. Mars has no global field today, and a compass there would show only small patches of magnetised rock.
-- e.g. The Moon has no global field, so a compass on the Moon would not point anywhere.
-- e.g. Fast particles are held in loops by the field, in two rings called the Van Allen belts. James Van Allen found them in 1958, with instruments on the first American satellites.
-- e.g. The International Space Station circles the Earth inside the magnetosphere, which helps keep out the strongest radiation.
-- e.g. We use the word space for the region beyond the air. Science has no final definition of space, and the word is used in different ways.
-### A storm from the Sun can shake the magnetosphere, move a compass needle and upset power lines · *defined*
-**Definition:** A geomagnetic storm happens when a burst of solar wind hits the magnetosphere and changes the Earth's field for hours or days.
+Many books draw a bar magnet inside the Earth. It is a handy picture, and it cannot be what is really there. Inside a piece of magnetised iron, the tiny particles of iron, called atoms, act as tiny magnets. They all point the same way. Heat makes atoms shake. Above about 770 degrees Celsius the shaking is so strong that the tiny magnets fall out of line. The iron is then no longer a magnet. The core is at about 4,000 to 6,000 degrees. So no magnetism can be stored there, in the liquid part or the solid part. Something must be making the field afresh, every second. An electromagnet works only while current flows. The Earth's field must be like that.
+- e.g. A fridge magnet left on a hot tawa or in strong sun grows weaker, so magnets are kept away from heat.
+- e.g. Calculations suggest that if the making stopped, the Earth's main field would fade away within some tens of thousands of years.
+- e.g. Rocks about 3.4 billion years old still hold the mark of a field. So the making has gone on for most of the Earth's life.
+- **Pierre Curie, a French physicist, in 1895:** He measured how magnets weaken with heat and found the temperature at which each material stops being a magnet.
+- **William Gilbert, an English physician, in 1600:** He showed that the Earth acts as one great magnet, and he thought the magnetism sat in the Earth's iron, as in a lodestone. Nobody then knew how hot the inside is.
+### Churning liquid iron in the outer core makes electric currents, and those currents make the Earth's field · *defined*
+**Definition:** A dynamo is anything that turns movement into electric current. The Earth's outer core is a dynamo that keeps itself going, called the geodynamo.
 
-Sometimes the Sun throws out a huge cloud of charged particles. When it hits, the Earth's field is shaken. A compass needle can wander by a degree or more for hours. In 1859, a storm called the Carrington event set telegraph wires sparking in some places. A changing field makes a current in any long wire. In March 1989, a storm shut down the power grid in Quebec in Canada for about nine hours. In May 2024, a strong storm made a faint red glow called an aurora. It was seen from Hanle in Ladakh, high in the Himalayas, far from the poles. India's Aditya-L1 spacecraft was launched in September 2023. It watches the Sun from a spot about 1.5 million kilometres from the Earth, towards the Sun, and can help give early warning of storms.
-- e.g. A compass at an observatory can swing a little for a whole day during a strong storm, and the observatory records it.
-- e.g. Power companies reduce the load on long lines when a strong storm is forecast.
-- e.g. Pigeon racers and some bird watchers say birds are sometimes confused during storms, and researchers are still testing this.
-### The magnetic pole wanders, and the field has a weak spot, so maps of the field are updated every few years · *defined*
-**Definition:** The magnetic poles are not fixed. The North Magnetic Pole has moved from Canada towards Siberia. A region of weak field, called the South Atlantic Anomaly, lies over the south Atlantic and South America.
+Two rules work together in the core. The first rule you have seen: a current makes a magnetic field. The second rule is the reverse. When metal moves through a magnetic field, a current starts to flow in the metal. A bicycle dynamo and a power station use this second rule. Now picture the liquid iron. Heat escaping from the core makes hot iron rise and cooler iron sink. The spin of the Earth twists these flows into long spirals. The iron is moving through the field that is already there, so currents flow in it. Those currents make a field. That field lets the moving iron make more current. The loop feeds itself for as long as the iron keeps churning.
+- e.g. Stir a pot of sambar and the liquid swirls in a pattern. The core's flow has a pattern too, lined up with the Earth's spin.
+- e.g. The lesson on electricity from magnets tests the second rule with a coil and a magnet.
+- e.g. The field we measure at the surface is only the part that leaks out of the core. Inside the core the field is much stronger.
+- **Joseph Larmor, an Irish physicist, in 1919:** He first suggested that the Sun's magnetic field could be made by moving, current-carrying material acting as a dynamo that feeds itself.
+- **Walter Elsasser from the 1940s, and Edward Bullard from the late 1940s:** Elsasser, a physicist, and Bullard, a geophysicist, worked out how flowing liquid iron in the Earth's core could keep a field going.
+- **Thomas Cowling, a British mathematician, in 1933:** He proved that a perfectly neat, evenly round flow cannot keep a field going. For some years this made people doubt the whole idea. Later work showed that twisted, lopsided flows can do it.
+### What has kept the core churning for billions of years? Scientists disagree about the age of the solid inner core · *debated*
+**Definition:** The churning is driven by heat leaving the core and by iron freezing onto the inner core. Researchers disagree about when the inner core first formed, and so about what drove the churning before that.
 
-The core keeps churning, so the field keeps changing. In the early 2000s, the North Magnetic Pole moved at about 50 kilometres a year, faster than before, and then slowed. The gap between magnetic north and true north, called declination, changes in every place, and so a model of the field must be refreshed. The World Magnetic Model is updated about every five years, and phones, ships, planes and surveyors use it. Airports renumber runways when the field has drifted enough, because runways are named by compass direction. The South Atlantic Anomaly is a patch where the field is weaker. Satellites passing through it are hit by more charged particles, and some switch off sensitive parts for a moment. The patch has been growing and splitting slowly, and researchers watch it.
-- e.g. A runway called 09 points about 90 degrees from magnetic north. If the field drifts, the number can change to 08 or 10 after some years.
-- e.g. In India the gap between magnetic and true north is only a few degrees, and it differs from Kolkata to Kochi.
-- e.g. A map made for hikers shows the gap and the year of the measurement.
-### South India lies close to the magnetic equator, where the field runs flat, and rocket scientists used that fact · *defined*
-**Definition:** The magnetic equator is the line where the Earth's field runs level with the ground, at a dip of zero.
+A dynamo stops when the stirring stops. So what stirs the core? Today, one strong stirrer is freezing. The Earth is slowly cooling. Liquid iron freezes onto the solid inner core, which grows by about a millimetre a year. Freezing gives out heat. It also leaves lighter material behind in the liquid, and this lighter material floats upward. Both keep the liquid moving. But an inner core that is growing was once smaller, and once was not there at all. Some studies put its start at about half a billion years ago. Others put it at well over a billion years. The field itself is far older than either figure. So something else stirred the young core, and researchers do not agree on what.
+- e.g. Water in a steel tumbler in the freezer freezes from the outside in. The Earth's core freezes from the centre outward, because the pressure there is greatest.
+- e.g. The answer depends on how well hot, squeezed iron conducts heat. Laboratories have measured different values for this.
+- **Researchers who find the inner core young, about half a billion years old:** They point to rocks which suggest that the field grew very weak about 565 million years ago and then recovered. A newborn inner core would explain the recovery.
+- **Researchers who find the inner core older, perhaps more than a billion years:** They point to other measurements of how iron conducts heat, which allow slower cooling and an older inner core.
+- **Researchers who study the oldest magnetised rocks, about 3.4 billion years old:** They find a field already present. Whatever drove the dynamo then did so without an inner core. Heat from the cooling of the whole core, or light material coming out of the liquid, are two suggestions.
+### The Earth's field has swapped its north and south many times, and cooled lava keeps the record · *defined*
+**Definition:** A reversal is a change in which the Earth's magnetic north and south swap places. Rocks formed before a reversal are magnetised the opposite way to rocks formed after it.
 
-On the magnetic equator the field lines are horizontal, and a compass needle lies flat. This line is not the same as the geographic equator. It runs across the southern tip of India. In the early 1960s India chose a site for its first rocket launch station. Researchers led by Vikram Sarabhai picked Thumba, near Thiruvananthapuram, because the magnetic equator ran close by. Over the magnetic equator, a strong stream of current flows high in the air, called the equatorial electrojet. Rockets sent up from Thumba could measure it directly. The line has moved since, and today it lies a little further south. In Chennai the field dips only a little, and in Delhi it dips about 40 degrees.
-- e.g. A dip needle, which turns about a sideways line, lies flat at the magnetic equator and stands upright at the magnetic poles.
-- e.g. Thumba's first rocket, in November 1963, was a small American one. Later rockets and satellites were built in India. Parts of the first rocket went to the pad on a bicycle, and a satellite once went on a bullock cart.
-- e.g. Some scientists from around the world still travel to South India to study the electrojet.
-### Many living beings seem to sense the Earth's field, and researchers test this by making a different field with coils · *defined*
-**Definition:** To test whether an animal senses the field, researchers change the field around her and keep everything else the same. Then they see whether her direction changes.
+A field that is made afresh every second can also change. Lava holds tiny grains of iron minerals. While the lava is hot and runny, the grains are not magnets. As the lava cools below the Curie point, each grain becomes a magnet lined up with the Earth's field of that day. Then the rock sets hard, and the direction is locked in. In 1906 Bernard Brunhes found lava in France magnetised the opposite way to today's field. In 1929 Motonori Matuyama in Japan showed that such backward rocks all came from certain ages. So the whole field had been the other way round. The last full swap was about 7.8 lakh years ago. The swaps come at uneven gaps, and each takes thousands of years.
+- e.g. Most of the thick lava layers of the Deccan, under Maharashtra, are magnetised opposite to today's field. They cooled about 66 million years ago.
+- e.g. A clay pot fired in a kiln also locks in the field of its day, which helps archaeologists date old kilns.
+- e.g. During a swap, a compass would not simply spin. The field grows weak and patchy for a long time first.
+### Computers and tanks of liquid metal have copied the Earth's dynamo, and even its reversals · *defined*
+**Definition:** A model is a simplified copy of something, built to test whether an explanation works. Scientists model the core on computers, and with tanks of flowing liquid sodium metal.
 
-This is where electromagnets help biology. Researchers place an animal in a room or cage wrapped by coils. They send a small current through the coils. The coils add a field, or cancel part of the Earth's field, so the direction of north inside is turned or the strength is changed. All the other cues stay: the light, the smells, the view. If the animal changes direction when only the field is turned, she was using it. This is a fair test, with one thing changed. It has been done with birds, turtles, lobsters, fish, moths and others. In each case the animal is not hurt, and researchers wait for the animal to show her choice. A child should never hold a magnet or a coil near a hearing aid or a phone.
-- e.g. A bird in a funnel cage leaves scratch marks or ink on the funnel's wall in the direction she tries to go.
-- e.g. A turtle hatchling swims in a tank, on a light harness, and her direction is recorded.
-- e.g. In these tests, the coils are set so that the field has the same strength as the Earth's, so only the direction changes.
-### A robin uses the tilt of the field, not its north or south, so her compass is different from yours · *defined*
-**Definition:** An inclination compass works from the angle at which the field lines tilt into the ground. It tells poleward from equatorward, but not north from south.
+Nobody can visit the core. So how is the dynamo idea tested? One way is to build the idea and see whether a field appears. In 1995 Gary Glatzmaier and Paul Roberts gave a computer the rules for hot, spinning, flowing metal. After a very long calculation, the model made its own magnetic field. The field looked much like the Earth's. Later in the run, the model field reversed by itself. Around 1999 and 2000, teams in Riga in Latvia and in Karlsruhe in Germany pumped liquid sodium through pipes. Once the metal flowed fast enough, a magnetic field grew with no magnet present. These tests show that flowing metal alone can make a field. They cannot copy the real size, heat or pressure of the core.
+- e.g. A computer model given the wrong spin speed makes a field that does not look like the Earth's.
+- e.g. Liquid sodium burns in air and reacts violently with water. Only trained teams in special laboratories handle it. It is never for a home or a school.
+### The Earth's field reaches far out into space and forms a bubble that the Sun's wind flows round · *defined*
+**Definition:** The solar wind is a thin stream of charged particles from the Sun. It flows at about 400 kilometres each second. The magnetosphere is the region round the Earth where the Earth's field controls how those particles move.
 
-In the late 1960s and the 1970s, Wolfgang Wiltschko and Roswitha Wiltschko, a married pair of scientists in Germany, tested European robins. The birds were in cages, in the dark. In the autumn and spring, the birds hopped towards the direction they would fly. When the researchers turned the field's horizontal part round, the robins turned too. But when they reversed the field's up and down tilt, the robins reversed, even though the horizontal direction had not changed. So the robins cared about the tilt, not about which pole was north. This is called an inclination compass. It would be useless on the magnetic equator, where the lines lie flat. How a bird crosses the equator is still a puzzle, and researchers think the bird may use other cues there, such as the Sun and stars.
-- e.g. Your compass has a north end and a south end. A robin's compass has a poleward end and an equatorward end.
-- e.g. Every autumn many migrating birds cross India. Amur falcons, which spend the winter in Africa, gather in huge numbers in Nagaland and fly on across the sea. How they find their way is only partly understood.
-- e.g. Reversing only the up-down tilt of the field made the robins turn the other way. It was the first clue that their compass works differently from a needle.
-- **Wolfgang and Roswitha Wiltschko, from the 1960s and 1970s:** Their cage tests showed birds with an inclination compass. They also showed that birds need a field of about the Earth's strength. In a field that is much stronger or weaker, they do not do well until they have had time to adjust.
-### How do they sense it? Two guesses are still both alive: tiny iron crystals, or a chemical changed by light · *debated*
-**Definition:** No sense organ for the Earth's field has been proved. Researchers have two main ideas: grains of the iron mineral magnetite, and a light-driven chemical reaction in a protein called cryptochrome.
+The field does not stop at the ground or at the top of the air. It spreads out into space, growing weaker with distance. Space near the Earth is not quite empty. The Sun sends out a steady stream of charged particles, called the solar wind. A magnetic field bends the path of a moving charged particle. So the Earth's field turns most of the solar wind aside. The wind presses back. On the side facing the Sun, the field is squeezed to about ten times the Earth's radius. That is more than 60,000 kilometres. On the night side the field is drawn out into a long tail. Some particles slip in near the poles and make the upper air glow. That glow is the aurora.
+- e.g. The Moon has no field of its own around the whole of it. A compass on the Moon would not find north.
+- e.g. Mars has no global field today, only patches of magnetised rock. Jupiter's field is far stronger than the Earth's.
+- e.g. Fast particles are trapped by the field in two rings, the Van Allen belts. James Van Allen's team found them in 1958 with an instrument on the first American satellite.
+- e.g. We use the word 'space' for the region beyond the air. Science has no final definition of space. Physicists still argue about whether space is a thing, or only the distances between things.
+- **Planetary scientists who say the field protects the Earth's air:** The field keeps the solar wind from striking the top of the air directly. Mars lost its global field and has lost most of its air.
+- **Planetary scientists who doubt this:** Venus has almost no field and still has very thick air. Some measurements suggest a field can also help air leak away near the poles. So the field's share in keeping air is not settled.
+### A storm from the Sun can shake the Earth's field, move a compass needle and push currents through long wires · *defined*
+**Definition:** A geomagnetic storm is a disturbance of the Earth's field that lasts hours or days. It happens when a burst of charged particles from the Sun strikes the magnetosphere.
 
-The first guess is magnetite, a magnetic iron mineral. Tiny grains could turn in the field as a needle does. The second guess is that the field changes how a light-driven reaction goes. In a bird's eye, a protein called cryptochrome could catch blue light and make a pair of molecules that behave like tiny magnets. The Earth's field changes how long they last, and so the result of the reaction. This is called the radical-pair idea. Evidence for it is that robins lose their direction when weak radio-wave noise is added in the lab. The noise is too weak to heat anything. Evidence against magnetite in one place came in 2012. Researchers showed that iron-rich cells in a pigeon's beak, once thought to be sensors, were mostly immune cells. Neither idea has been proved.
-- e.g. Magnetite has been found in the bodies of many beings, from bacteria to fish. Magnetotactic bacteria make chains of magnetite grains that line up with the field.
-- e.g. If cryptochrome is the sensor, it would need light. The birds might then see something, such as a faint pattern, laid over the sight of the world. Nobody knows if that is true.
-- **Joseph Kirschvink and other researchers who favour magnetite:** Magnetite is found in many animals, and a particle of it would respond to the field directly, with no need for light. The robins' sense may include a second, magnetite-based part, which tells strength.
-- **Thorsten Ritz, Klaus Schulten and other researchers who favour cryptochrome:** The robins' compass works only in certain light colours, and radio waves that cannot move magnetite disturb it. Both fit a chemical reaction better than a needle in the body.
-- **Researchers who think the evidence is not yet enough for either:** Both ideas explain some results and neither explains all. A sensor has not been identified and removed in a test, so the question stays open.
-### Some beings seem to use the field as a map, with strength and tilt as signposts that tell where they are · *idea*
-**Definition:** Because strength and dip change from place to place, each place has its own pair of numbers. A being that can read both could know roughly where she is, as well as which way to go.
+The solar wind is not steady. Now and then the Sun throws out a huge cloud of charged particles. If the cloud strikes the Earth's magnetic bubble, the whole field shakes. On the ground, a compass needle can wander by a degree or more for hours. A changing magnetic field also starts currents in long wires. In 1859 a great storm, called the Carrington event, made telegraph wires spark. In March 1989 a storm shut down the power grid of Quebec in Canada for about nine hours. In May 2024 a strong storm lit a faint red aurora that cameras caught from Hanle in Ladakh. India's Aditya-L1 spacecraft, launched in September 2023, now watches the Sun from about 15 lakh kilometres away.
+- e.g. A magnetic observatory records every storm as a jagged line where the line is usually smooth.
+- e.g. Power companies lighten the load on long lines when a strong storm is forecast.
+- e.g. Some people who race pigeons say the birds lose their way during storms. Researchers are still testing this.
+### Magnetic north is not true north, and it keeps moving, so maps of the field are redrawn every five years · *defined*
+**Definition:** True north is the direction to the North Pole, the point the Earth spins around. Magnetic north is the direction a compass shows. The angle between them at a place is called declination.
 
-A compass gives only a direction. A map needs a place. Kenneth Lohmann and Catherine Lohmann tested baby loggerhead turtles in tanks. They set up the field of different spots on the Atlantic with coils. Hatchlings given the field of a spot at the northern edge of their route swam in a direction. That direction would keep them in the warm current loop. Hatchlings who felt a field from a different spot swam in a different direction. This suggests that turtles read the field as a sign of place, from the moment they hatch. Spiny lobsters, which were carried away from home in the dark, set off in the direction of home. In India, olive ridley turtles return to the same coast to nest, from Odisha to Chennai. Whether they use the field is not known.
-- e.g. A map in your pocket has two numbers for a place. A pair of strength and tilt can work the same way, if the animal can sense both.
-- e.g. The Students' Sea Turtle Conservation Network in Chennai has protected olive ridley nests along the beach for many years. Volunteers lead walks to watch the hatchlings go to the sea.
-- e.g. A person may never disturb a turtle, a nest or hatchlings, and watches only from a distance, with lights off.
-- **Kenneth and Catherine Lohmann, with their students:** Their tanks and coils show that hatchling and young turtles respond to fields of different places as if they were signs. They think turtles learn the field of their home coast.
-- **Researchers who study smell and sight in migrating animals:** They show that sea turtles, salmon and birds also use smell, the Sun and waves. They think the field may be one of several cues, and for some animals not the main one.
-### A moth, a mole-rat and a bee: the field is one cue among many, and animals check them against each other · *defined*
-**Definition:** Beings that find their way seldom depend on one cue. They combine the Sun, the stars, polarised light, smells, landmarks and the Earth's field.
+The churning in the core never repeats exactly, so the field slowly drifts. The spot where the field points straight down is called the North Magnetic Pole. It is not at the North Pole of the globe. In 1831 it lay in northern Canada. It has since crossed the Arctic Ocean towards Siberia. In the early 2000s it moved at about 50 kilometres a year, and it has slowed since. So the declination at every place changes with the years. A world map of the field, called the World Magnetic Model, is redrawn every five years. Phones, ships and aircraft use it. There is also a wide patch over South America and the south Atlantic where the field is unusually weak. Satellites crossing it are struck by more charged particles.
+- e.g. Airport runways are numbered by compass direction. Runway 09 points about 90 degrees from magnetic north. When the field drifts enough, the number is repainted.
+- e.g. Across India today the declination is small, within a few degrees, and differs between Kochi and Kolkata.
+- e.g. Shen Kuo in China wrote in 1088 CE that a magnetised needle points a little east of south, not exactly south.
+### The southern tip of India lies near the magnetic equator, where the field runs level, and India's first rockets were launched there for that reason · *defined*
+**Definition:** The magnetic equator is the line round the Earth where the field runs level with the ground, so the dip is zero.
 
-Bogong moths in Australia fly up to about a thousand kilometres to cool caves in the mountains. In 2018, researchers found that moths flying in a simulator turned when the field was turned. The moths seem to combine the field with landmarks in the sky. Ansell's mole-rats, who live underground in Africa, build their nests on a chosen side, and the choice turns with a turned field. Some migratory birds calibrate their compass at sunset against the pattern of polarised light in the sky. So the field and the Sun correct each other. A bird that is hit by a storm that has bent the field can still check against the stars. This means no single cue is the one 'true' guide. The animal builds her path from the cues that agree.
-- e.g. In some cage tests the sky pattern and the field are set to disagree by 90 degrees, to see which cue a bird trusts. Researchers still discuss the results.
-- e.g. Honey bees seem to react to magnetic fields, but experiments with them are mixed. So bees stay on the list of beings that might sense the field.
-### Do cattle face north and south? Do people sense the field? Researchers disagree · *debated*
-**Definition:** Two claims remain argued. One is that cattle and deer tend to stand along the north-south line, as a team reported in 2008. The other is that the human brain reacts to the Earth's field without our noticing, as a team reported in 2019.
+Remember the dip, the slant of the field into the ground. At the magnetic poles the dip is straight down. Half way between, there is a line where the field runs perfectly level. That line is the magnetic equator. It is not the same as the equator on a globe. It crosses the far south of India. High above this line, about 100 kilometres up, a strong electric current flows through the thin air by day. It is called the equatorial electrojet. In the early 1960s Vikram Sarabhai and his colleagues wanted to study it with rockets. They chose Thumba, a fishing village near Thiruvananthapuram, because the magnetic equator passed close by. The first rocket rose from Thumba on 21 November 1963.
+- e.g. A dip needle swings up and down, not sideways. It lies level at the magnetic equator and stands upright at the magnetic poles.
+- e.g. In Chennai the field dips only a little. In Delhi it dips about 40 degrees.
+- e.g. The magnetic equator has drifted and now lies a little south of Thumba.
+- e.g. That first rocket was a small American one. Parts of early rockets were carried to the pad by bicycle.
+### To find out whether an animal senses the Earth's field, researchers turn the field with coils and change nothing else · *defined*
+**Definition:** A fair test changes one thing and keeps everything else the same. Here the one thing is the magnetic field around the animal, which is changed with electromagnets.
 
-In 2008, a team led by Sabine Begall looked at satellite pictures of thousands of cattle. They said the cattle tended to line up north and south. Some later studies, using other data, did not find the same pattern. In 2019, a team led by Connie Wang and Joseph Kirschvink put volunteers in a dark chamber with coils. The field was turned round them. The team reported that brain waves changed in a way that depended on the direction. Other researchers have asked whether the result can be repeated. Nobody says people can feel the field. What is argued is whether a part of the brain responds without our knowing. A surprising claim is tested by others, and some stay and some fade. We keep each claim open and ask for more tests.
-- e.g. A test with cattle needs many animals, since a few may face one way for the wind or the shade.
-- e.g. In tests so far, people with their eyes closed cannot tell north by feeling any better than chance.
-- **Sabine Begall, Hynek Burda and colleagues, 2008:** They looked at thousands of cattle and deer from above and found a pattern along the field's line. They think many mammals may have a weak magnetic sense.
-- **Researchers who repeated the cattle study with other pictures and field data:** They did not find the pattern, and think wind, sun and shade explain how cattle stand. The question remains open.
-- **Connie Wang, Joseph Kirschvink and colleagues, 2019:** They found brain-wave changes in people when the field was turned in one way and not in another. They say the brain may react, without the person aware of it.
-### Old views of the magnet and the compass: an iron fish in oil, a stone that loves iron, and a soul in a stone · *idea*
-**Definition:** Many cultures noticed that a lodestone, a natural magnet, pulls iron, and some thought of it as alive. Others used it to find direction.
+Each year many birds, turtles, fish and insects travel thousands of kilometres and arrive at the right place. Do any of them use the Earth's field? An animal cannot be asked. So researchers use coils. They place the animal in a cage or tank with large coils of wire around it. A small current in the coils adds a field. The Earth's field and the coil's field add up, so north inside the cage can be turned to any direction. The light, the smells, the sounds and the view all stay the same. If the animal turns when only the field has turned, she must be sensing the field. This test has been done with birds, turtles, lobsters, fish and moths.
+- e.g. A small bird is placed in a funnel lined with paper. Her feet leave marks on the side towards which she keeps trying to fly.
+- e.g. A turtle hatchling swims in a round tank in a soft cloth harness, and an arm above records her direction.
+- e.g. The coils are set so that the field keeps the Earth's own strength, and only its direction changes.
+### A robin reads the dip of the field, so her compass tells 'towards the pole' from 'towards the equator', and not north from south · *defined*
+**Definition:** A compass that works from the slant of the field lines is called an inclination compass. Inclination is another word for dip.
 
-In Sanskrit a magnet was called ayaskanta, the iron-loving one. The sage Kanada, in the Vaisheshika Sutra, listed the movement of iron towards a magnet among the movements that have a cause we cannot see. In China, people used a spoon of lodestone and later a floating needle to point south. A Sanskrit text with a section on ships, the Yuktikalpataru, is often linked with King Bhoja in the 11th century CE. It is said to describe a fish of iron, floating in oil, that turns to the north. Scholars debate its date and how to read the passage. Thales of Miletus, in Greece, is reported by Aristotle to have said that the magnet has a soul because it moves iron. Each began with a careful look at a stone that moves something.
-- e.g. A bowl of oil with a small iron fish floating in the oil is the kind of compass this text may describe. You can try a version with a needle on a leaf in water.
-- e.g. Arab and Indian Ocean sailors used star positions, wind and a compass together on long sea routes.
-- **Kanada, in the Vaisheshika Sutra, India, dated by scholars anywhere from about the 6th century BCE to the 2nd century CE:** The movement of iron towards a magnet is a kind of movement that has no visible cause, and must be a special case that we note.
-- **Thales of Miletus, about 600 BCE, as reported by Aristotle in On the Soul, book 1:** The magnet has a soul, since it makes iron move. Aristotle reports the view without agreeing with it.
-- **Chinese makers of the south-pointer, from about the 1st to the 11th century CE:** They treated the pointer as a tool, and built it into boxes marked with directions, long before they had a theory of the Earth's field.
+European robins are small birds who migrate at night. In a cage, in the migration season, a robin keeps hopping towards the direction she would fly. In the 1960s Wolfgang Wiltschko in Germany turned the field with coils, and the robins turned with it. Then he and Roswitha Wiltschko tried something sharper. They kept the direction along the ground the same and flipped only the dip, from slanting down to slanting up. A needle compass would not notice. The robins turned right round. So a robin does not read which end of the field is north. She reads which way the field slants into the ground. The side where the lines slant down is the side towards the pole. The two scientists published this in 1972.
+- e.g. Your compass has a north end and a south end. A robin's compass has a 'towards the pole' side and a 'towards the equator' side.
+- e.g. On the magnetic equator the field has no slant, so this compass would give no answer there. How birds cross that line is still being studied.
+- e.g. Amur falcons gather in huge numbers in Nagaland each autumn and then fly across India and the Arabian Sea to Africa. How they find their way is only partly known.
+- **Wolfgang Wiltschko and Roswitha Wiltschko, in Frankfurt, from the 1960s onward:** Their cage tests showed the inclination compass. They also found that it works only in fields close to the Earth's strength, until the bird has had time to adjust.
+- **Researchers who study the Sun and stars as guides:** Stephen Emlen showed in the 1960s that some night-flying birds learn the turning pattern of the stars. So the magnetic compass is one of a bird's several compasses.
+### How does a body sense a magnetic field? Two ideas are both still alive: tiny iron crystals, and a chemical reaction started by light · *debated*
+**Definition:** No sense organ for the Earth's field has been proved in any animal. The two main ideas are grains of a magnetic iron mineral called magnetite, and a light-driven reaction in a protein called cryptochrome.
+
+Eyes sense light and ears sense sound. What senses a magnetic field? Nobody has found the organ. The first idea uses magnetite, a magnetic mineral made of iron and oxygen. Tiny grains of it inside a cell could twist in the field, as a needle does, and nearby nerves could feel the twist. The second idea is about the eye. A protein is one of the large molecules that do the work inside cells. A protein called cryptochrome is found in a bird's eye. Blue light starts a short chemical reaction in cryptochrome. The Earth's field may change how that reaction ends, depending on which way the bird faces. This is called the radical-pair idea. Each idea explains some results. Neither explains all of them.
+- e.g. Some bacteria build chains of magnetite grains inside themselves, and the chain turns the whole bacterium along the field.
+- e.g. Robins lose their direction when very weak radio noise is added to the room. The noise is far too weak to move a grain of magnetite, and it could upset a chemical reaction.
+- e.g. In 2012 a study found that iron-rich cells in a pigeon's upper beak, long thought to be the sensors, were cells of the body's defence system.
+- e.g. In 2021 a team showed that cryptochrome taken from a robin's eye does respond to magnetic fields in a test tube.
+- **Researchers such as Joseph Kirschvink, who favour magnetite:** Magnetite is found in many living beings, and a grain of it responds to a field directly, with or without light. It could also tell the strength of the field, which a map sense would need.
+- **Klaus Schulten, who proposed the chemical idea in 1978, and researchers such as Thorsten Ritz and Henrik Mouritsen:** A robin's compass works only under certain colours of light, and weak radio noise disturbs it. Both fit a chemical reaction better than a turning grain.
+- **Researchers who think a bird may have both:** A light-based compass in the eye could give direction, and a magnetite sensor elsewhere could give strength. Until a sensor is found, switched off and the sense seen to vanish, the question stays open.
+### Young sea turtles seem to use the field as a map: the strength and the dip together tell them where they are · *idea*
+**Definition:** A compass sense tells a direction. A map sense tells a position. Because the strength and the dip of the Earth's field both change from place to place, the pair can mark a place.
+
+Knowing north is not enough to get home. You also need to know where you are. The field could tell that too. Its strength and its dip are different at almost every place, as a pin code is. Kenneth Lohmann and Catherine Lohmann tested loggerhead turtle hatchlings from Florida, who had never been in the sea. Coils round a tank copied the field of one far-off spot in the Atlantic Ocean, and then of another. Each time, the hatchlings swam in the direction that would keep them inside the warm ocean current they live in. Different field, different direction. So the hatchlings seem to hatch already able to read the field as a sign of place. Spiny lobsters carried far from home in closed boxes also set off towards home.
+- e.g. Olive ridley turtles come back to the same stretches of India's coast to nest, in huge numbers in Odisha and in smaller numbers near Chennai. Whether they use the field to return has not been tested.
+- e.g. In Chennai, the Students' Sea Turtle Conservation Network has guarded nests and released hatchlings since 1988.
+- e.g. Nobody should touch or disturb a turtle, a nest or a hatchling. People watch from a distance with lights off.
+- **Kenneth Lohmann, Catherine Lohmann and their students in North Carolina:** Their tank tests show that hatchlings treat the fields of different places as different signposts. They also suggest that a turtle learns the field of her home beach and finds it again years later.
+- **Researchers who study smell, waves and the Sun in travelling animals:** They show that turtles also follow wave direction, that salmon follow the smell of their home river, and that many birds use the Sun. The field may be one sign among several, and not always the main one.
+### A moth, a mole-rat and a bird: the field is one guide among several, and animals check their guides against each other · *defined*
+**Definition:** Animals who find their way seldom rely on one guide. They combine the Sun, the stars, the pattern of light in the sky, smells, landmarks and the Earth's field.
+
+Robins and turtles are not the only ones. Bogong moths in Australia fly up to about 1,000 kilometres to cool mountain caves they have never seen. In 2018 researchers flew these moths in a small indoor flight chamber. The moths held their course when the field and the landmarks they could see agreed. They lost it when the two were set against each other. Ansell's mole-rats live in dark tunnels in Zambia. They build their nests on one chosen side of a round pen, and the side moves when the field is turned with coils. Many songbirds check their magnetic compass at sunset against the sky. So each guide corrects the others. If a storm from the Sun bends the field, the stars still stand.
+- e.g. In some tests the sunset sky and the field are made to disagree by 90 degrees, to see which the bird trusts afterwards. The results differ between species, and researchers still discuss them.
+- e.g. Honey bees have been reported to react to magnetic fields, and the experiments do not all agree. So honey bees remain a 'perhaps'.
+### Do cattle stand north to south? Does the human brain answer to the field? Researchers disagree on both · *debated*
+**Definition:** One claim, from pictures of more than 8,000 cattle, is that grazing cattle and deer tend to stand along the north-south line. A second claim is that the human brain reacts to a turning field without the person noticing. Both are still argued.
+
+Surprising claims need to be tested again by other people. Here are two that are still being tested. In 2008 Sabine Begall, Hynek Burda and their team studied satellite pictures of more than 8,000 cattle around the world. They reported that the cattle tended to stand facing roughly north or south. Another team looked at other pictures and did not find the pattern. In 2019 a team including Connie Wang, Shinsuke Shimojo and Joseph Kirschvink seated people in a dark room built with coils. They turned the field quietly while recording brain waves. They reported that one kind of brain wave dipped after certain turns. The people themselves noticed nothing. Other laboratories are now trying to repeat this.
+- e.g. A cattle study needs thousands of animals. A few will always face one way because of wind, slope or shade.
+- e.g. In tests so far, blindfolded people asked to point north do no better than guessing.
+- **Sabine Begall, Hynek Burda and colleagues, 2008:** They found a north-south pattern in cattle and deer on several continents, and found that it weakened under high-voltage power lines. They think many mammals may have a weak magnetic sense.
+- **A Czech team led by Jiří Hert, 2011:** They studied other satellite pictures and found no pattern. They think wind, sunshine and slope explain how cattle stand. The first team replied that many of those pictures were not clear enough to use.
+- **Connie Wang and colleagues, 2019:** They reported a change in brain waves when the field turned in some ways and not in others. They say this shows the brain picking up the field, and it does not show that people can use it.
+### Older views of the magnet: a stone that loves iron, a stone with a soul, and a spoon that points south · *idea*
+**Definition:** A lodestone is a natural rock that is a magnet. Many cultures studied the lodestone long before anyone knew about the Earth's field, and explained it in different ways.
+
+People met the magnet thousands of years before they met the Earth's core. How did they explain a stone that moves iron without touching it? In Sanskrit the magnet is called ayaskanta, which means 'loved by iron'. The thinker Kanada, in the Vaisheshika Sutra, listed the needle moving towards the magnet among movements whose cause cannot be seen. In Greece, about 600 BCE, Thales is reported to have said that the magnet has a soul, because it moves iron. In China, about 2,000 years ago, people carved lodestone into a spoon that turned on a smooth plate to point south. Later they floated magnetised needles on water. Each of these began the same way, with someone looking closely at a stone that moves something.
+- e.g. A Sanskrit text on shipbuilding, the Yuktikalpataru, is linked with King Bhoja of the 11th century CE. Some writers say it describes an iron fish floating in oil that points north. Scholars dispute the date and the reading.
+- e.g. Sailors on the Indian Ocean steered by the stars, the monsoon winds and the birds, and later by the compass as well.
+- **Kanada, in the Vaisheshika Sutra, India, dated by scholars anywhere from about the 6th century BCE to the 2nd century CE:** Iron moving towards a magnet has a real cause that we cannot see. Kanada grouped it with other such movements and did not call the stone alive.
+- **Thales of Miletus, about 600 BCE, as reported by Aristotle in On the Soul, book 1:** Whatever moves another thing by itself has a soul, so the magnet has one. Aristotle reports this view without agreeing.
+- **Chinese makers of the south-pointer, from about the 1st century CE:** They treated the pointer as a tool to be improved. They built compasses for centuries before anyone offered a theory of why they worked.
 ### What is a magnetic sense like for the one who has it? Nobody knows · *idea*
-**Definition:** We can find what an animal does in a changed field. We cannot yet say what, if anything, she senses.
+**Definition:** Experiments show what an animal does when the field changes. They do not show what the animal experiences.
 
-A robin that turns when the field turns shows that her body uses the field. It does not tell us what it is like for her. She may see a pattern laid over the view. She may feel a pull, a taste or a sureness about a direction. She may have no clear feeling and only turn. Science can measure the response, and the inner side of it is something no instrument reaches. This is the same problem as in a bee's colours or a bat's sound. The same is true between people, who can describe red to each other and still do not know that they see the same red. A magnetic sense reminds us that the world we sense is only the part our senses pick up.
-- e.g. If the sensor is in the eye, the field may be 'seen' in the same way as light, but nobody has checked.
-- **Philosophers of mind, including Thomas Nagel in the 1970s:** What it is like to be an animal with a different sense, as a bat is with sound, cannot be reached by studying her body alone. We can only guess from our own senses.
-- **Neuroscientists who study how brains build a picture from signals:** If we could follow the signals from the sensor to the brain, we might see what the animal uses them for. Others reply that this would still give us only the job and not the feeling.
+A robin who turns when the field turns is using the field. That much is measured. What it is like for her is a different question. If the sensor is in her eye, she may see the field as a faint pattern of light and shade laid over the view. She may sense something for which people have no word. Science has no instrument that reads another being's experience. The same limit holds for a bee's ultraviolet colours and a bat's echoes. It even holds between two people, who can both say 'red' and never compare what each one sees. So a magnetic sense is a reminder. The world each being lives in is built from what that being's senses can pick up.
+- e.g. A person looking at a compass learns the direction of the field. The robin may get the same fact in a completely different form.
+- e.g. A dog on a walk reads a street by smell that people walking the same street do not notice.
+- **Thomas Nagel, a philosopher, in his 1974 essay 'What Is It Like to Be a Bat?':** Studying an animal's body from outside tells us what her senses do. It cannot tell us what her experience is like from inside.
+- **Neuroscientists who trace signals from sense organs into the brain:** Suppose the signals from a magnetic sensor were followed to the seeing part of the brain. That would be good evidence that the bird 'sees' the field. Others answer that this still shows the job done, and not the experience.
+- **The Jain teaching of anekantavada, 'many-sidedness':** Reality has many sides, and each knower grasps some of them. A robin's reading of the field and a person's reading are both partial and both true.
 
 ## Mostly agreed
-- Layers of cooled lava record the compass direction of long-gone times, and many layers point the opposite way to today. *How we know:* Lava that cooled in different ages holds the direction of the field at the time. Teams in different countries have read these layers and found many that point the other way.
-- A satellite high above and a quiet hut on the ground, working separately, record the same pattern. *How we know:* Observatories such as Alibag record the field from the ground. The Swarm satellites record it from space. The two sets of maps agree on the main pattern.
-- Power companies plan for storms from the Sun, because long wires collect strong currents. *How we know:* Magnetometers on the ground and on spacecraft show the field shaking within hours of a burst from the Sun, and the power industry plans for it.
+- The sea floor on both sides of an undersea mountain ridge carries matching stripes of magnetism. *How we know:* New sea floor forms as lava at the ridge and moves away on both sides. Ships towing magnetometers in the 1950s and 1960s found stripes of forward and backward magnetism, the same on each side. Frederick Vine, Drummond Matthews and Lawrence Morley explained them in 1963. The stripes record the reversals, and they show the sea floor spreading.
+- A satellite high above and a quiet hut on the ground, working separately, record the same field. *How we know:* Observatories such as Alibag record the field from the ground. The Swarm satellites record it from space. The two sets of maps agree on the main pattern and on how it drifts.
+- Some bacteria swim along the Earth's field lines. *How we know:* Salvatore Bellini in Italy in 1963 saw pond bacteria who always swam towards one side of the microscope slide. Richard Blakemore in the United States saw the same in 1975. A magnet held nearby turned them round. Very strong microscopes show a chain of magnetite grains inside each bacterium.
+- Power companies plan for storms from the Sun. *How we know:* Instruments on the ground and in space record the field shaking within hours of a burst from the Sun. After the Quebec blackout of 1989, grid operators in many countries began to follow space-weather forecasts.
 
 ## How we found out
-**William Gilbert, Inge Lehmann, Walter Elsasser, Edward Bullard, Gary Glatzmaier, Paul Roberts, Wolfgang Wiltschko, Roswitha Wiltschko, 1600 CE to the 1990s CE, with the work on animals continuing today.** For centuries people thought the compass needle was pulled by something in the northern sky, such as a star or a rich mountain of lodestone. In 1600 CE, William Gilbert, a physician in London, made a ball of lodestone, called a terrella, and moved a small needle over it. The needle behaved as it does on the Earth, so he said the Earth itself is a great magnet. He still thought the magnetism was in the Earth's iron. In the 1940s, Walter Elsasser and Edward Bullard worked out that this could not be so. The core is too hot for a fixed magnet, and moving liquid metal could make the field instead. In 1936, Inge Lehmann had found the solid inner core, which became part of the picture. In 1995, Gary Glatzmaier and Paul Roberts made a computer model that produced a field and flipped it. For animals, Wolfgang and Roswitha Wiltschko showed in the late 1960s and 1970s that robins use the tilt of the field. How they sense it is still not known.  
-*What people believed before:* That the Earth's magnetism is stored in its iron like a fridge magnet's, and does not need to be made.
+**William Gilbert, Richard Dixon Oldham, Pierre Curie, Inge Lehmann, Walter Elsasser, Edward Bullard, Gary Glatzmaier, Paul Roberts, Wolfgang Wiltschko, Roswitha Wiltschko, 1600 CE to 1995 CE, with the work on animals continuing today.** For centuries sailors thought the compass needle was drawn to the Pole Star, or to a mountain of lodestone in the far north. It fitted what they saw: the needle pointed that way. In 1600 CE William Gilbert, a physician in London, carved a lodestone into a ball and moved a tiny needle over it. The needle dipped and turned just as needles do on voyages round the Earth. So he said the Earth itself is a great magnet. He thought the magnetism was stored in the Earth's iron. In 1906 Richard Oldham showed from earthquake records that the Earth has a core, and in 1936 Inge Lehmann found the solid ball inside the liquid. By then Pierre Curie had shown that hot iron cannot stay magnetic. From the 1940s Walter Elsasser and Edward Bullard worked out that flowing liquid iron could make the field. In 1995 a computer model by Gary Glatzmaier and Paul Roberts made such a field and reversed it. For animals, Wolfgang and Roswitha Wiltschko showed by 1972 that robins read the dip. How any animal senses the field is still not known.  
+*What people believed before:* First, that the needle is pulled by something in the northern sky. Then, that the Earth's magnetism is stored in its iron like a lodestone's. Both were believable, because nobody could see inside the Earth or knew how hot it is.
 
 ## Challenging perspectives
-- **Birds, turtles and other animals find their way with the help of a sensor made of magnetite crystals.** (Joseph Kirschvink and other researchers, from the 1980s; *debated*)  
-  For: Magnetite is found in many living beings, and a grain of it turns in a field as a needle does. This would not need light.  
-  Against: A 2012 study found that iron-rich cells in a pigeon's beak that were thought to be sensors were immune cells. Also, radio noise too weak to move magnetite disturbed robins' direction.
-- **The Earth's field is the reason Mars lost its air and the Earth kept hers.** (Some planetary scientists, and others who disagree; *debated*)  
-  For: A global field helps keep the Sun's wind from stripping away the upper air, and Mars lost both her field and most of her air.  
-  Against: Venus has almost no field and a thick air, and some studies find that a field can also help air escape at the poles. Cause and effect are not settled.
+- **There is a giant bar magnet inside the Earth.** (Many school textbooks and globes with a magnet drawn inside; *rejected*)  
+  For: At the surface, the pattern of the field is close to the pattern a bar magnet at the centre would give. The picture helps in drawing field lines.  
+  Against: The core is thousands of degrees hotter than the temperature at which iron stops being a magnet. The field also drifts and reverses, which a fixed magnet could not do.
+- **Birds, turtles and other animals sense the field with crystals of magnetite.** (Researchers such as Joseph Kirschvink, from the 1980s; *debated*)  
+  For: Magnetite is found in many living beings, and a grain of it turns in a field as a needle does. This would work in the dark.  
+  Against: A 2012 study found that the iron-rich cells in a pigeon's beak were defence cells and not sensors. Radio noise far too weak to move magnetite disturbs a robin's compass.
+- **The Earth kept its air because it has a magnetic field, and Mars lost its air because it lost its field.** (Some planetary scientists. Others disagree; *debated*)  
+  For: A global field keeps the solar wind away from the top of the air. Mars has only a thin air left, and its global field died long ago.  
+  Against: Venus keeps a thick air with almost no field. Some spacecraft measurements suggest that the Earth loses air near the poles about as fast as Venus and Mars do.
+- **When the field next reverses, it will wipe out much of life.** (Some films, websites and popular books; *rejected*)  
+  For: During a reversal the field is weak for a long time. More charged particles reach the upper air, and satellites and power lines would be at greater risk.  
+  Against: The field has reversed hundreds of times. Fossils are the remains of long-dead beings kept in rock. They show no pattern of living beings dying out at those times. The air itself stops most particles.
 
 ## Roots
-You have mapped the field in a room, added a coil to it and followed it down into the core. Now we ask what the way a compass reads a field tells us about ourselves and the world.
+We have been learning what a compass reads, where the Earth's field comes from and who else reads it. Now we ask what that tells us about ourselves and the world.
 
-**Deep truth.** A compass needle never shows the Earth's field alone. Steel on one side pulls it one way, and a magnet on the other side can pull it back. The needle settles on the total, and nothing in it tells which part came from the Earth. The Earth's part can only be found by taking the other parts away, or by working out what they add.  
-*Habit it breaks:* We say 'the compass shows the Earth's field' as if the needle gave a clean message from the planet. The label hides that every reading is a sum with the instrument, the room and the person in it.  
-*Evidence:* In the Home Field Map, the needle should lean towards a steel plate on one side. A small magnet on the far side should bring it back almost to north. The needle ended in the same place for two different mixes.
+**Deep truth.** A compass needle never shows the Earth's field alone. A steel plate on one side bends it, and a magnet on the other side can bend it back. The needle rests on the total, and nothing in the needle says which part came from the Earth. The Earth's part is found only by taking the other parts away, or by working out what they add.  
+*Habit it breaks:* We say 'the compass shows north' as if the needle carried a clean message from the planet. The label hides that every reading is a sum of the Earth, the room, the instrument and the person holding it.  
+*Evidence:* In the Home Field Map, the needle should lean towards a steel plate. A weak magnet on the far side should bring the needle back almost to north. The needle rests in the same place for two different mixes of fields.
 
-- *who am i:* Your senses add up many things at once: the light, the room, your own body and what you expect. What you notice is a sum, like the needle's. So what you call 'my view of the world' includes you.
-- *what is life:* Living beings read the world as a sum of cues. A moth combines the sky, the land and the field, and a robin adds the Sun and the tilt. Life is working out a path from many partial signs.
-- *what is this world:* The Earth's field is made by iron far below and shaken by the Sun far above. On the way it adds to the fields of steel and coils. The world is a place where everything adds into everything else, and no reading is taken from the outside.
+- *who am i:* What you notice at any moment is a sum, like the needle's reading. The light, the room, your body and what you expect all go into it. So 'my view of the world' always has you in it. Knowing this helps you ask what your own share of a reading is.
+- *what is life:* A moth joins the sky, the mountains and the field into one path. A robin joins the sunset and the dip. A turtle may join strength and dip into a place. Every living being we have tested builds its way from many partial signs, each through its own senses.
+- *what is this world:* Iron churning 2,900 kilometres down, steel in the wall and a storm on the Sun all meet in one small needle. No place on Earth is outside that meeting. The world does not come in separate pieces that can each be read alone.
 
-The compass seems to stand for the Earth alone. In fact it answers to everything near it, and only careful work, with cancelling coils and observatories made without iron, gets the Earth's part out. The same is true of every instrument, and of every sense. A reading is a place where many things meet. It is a plain fact about measuring, and it points somewhere. If every reading is a meeting, then the reader is part of what is read. One view holds that consciousness is the ground in which the needle, the field and the reading arise together. Many scientists do not accept this last step, and their view is given below.
+A compass seems to speak for the Earth alone. In fact it answers to everything near it. Only careful work, with huts built without iron and coils that cancel, brings out the Earth's share. The same is true of every instrument and every sense. A reading is a place where many things meet, and the reader is one of them. One view holds that consciousness is the ground in which the needle, the field and the reading arise together. Many scientists do not take that last step, and their view is given below.
 
-- **Chandogya Upanishad 6.8 to 6.16, the teaching of Uddalaka to his son Shvetaketu, with the refrain 'tat tvam asi':** Uddalaka teaches that the finest part in everything is the same, and that the child is that too. The many forms are one thing seen in different places. (The lesson found one field acting in the Earth, the steel and the coil, and the needle added them. The text points to a oneness behind many things. The lesson shows a small, measured case of things adding into one.)
-- **Mulamadhyamakakarika of Nagarjuna, about the 2nd century CE, chapter 1, on conditions:** Nagarjuna, a Buddhist philosopher of South India, argued that a thing does not arise from itself alone but from many conditions that meet. (The needle's direction is not owned by the Earth alone. It arises from the Earth, the ship and the coil together, as the teaching describes.)
-- **Zhuangzi, chapter 2, the 'Discussion on Making All Things Equal', China, about the 4th century BCE:** Zhuangzi suggests that every viewpoint is a place from which one sees, and that no single place sees everything. (The robin's compass and ours give different readings of one field. Each is a viewpoint, and neither stands outside.)
-- Science (settled): The Earth's field is made by moving liquid iron in the core, and it adds to other fields everywhere on the surface and in space.
-- Science (open): What a magnetic sense is like for a robin or a turtle is not known. Nobody has identified the sensor either.
-- Other view, Physicalism, held by many neuroscientists and physicists: A needle, a coil and a robin are all physical systems that add up fields and cues. There is no ground of consciousness behind them. What looks like a deeper oneness is only the fact that the same laws apply everywhere.
-- Practice, The Sum of the Room (3 min): Sit still and close your eyes for one minute. Notice three things you can sense: a sound, the feel of the floor, a smell. Then open your eyes and notice what you see. Ask yourself which of these you would still have if you took away the room. Then say out loud one thing that is a sum of you and the room.
-- Ask: If every reading is a sum of the thing and the one who reads, can anyone read the world as it is by itself?
-- Ask: How would you know that you had cancelled everything but the thing you want to see?
-- Ask: What would it be like to sense a field you have never seen?
+- **Chandogya Upanishad, chapter 6, the teaching of Uddalaka to his son Shvetaketu, with the refrain 'tat tvam asi':** Uddalaka teaches that one finest essence runs through everything, and that Shvetaketu is that too. The many forms are one reality met in many places. (The lesson found one field running through the Earth, the steel, the coil and the needle, adding into a single reading. That is a small, measured case of many things being one. The text speaks of something far wider.)
+- **Nagarjuna, Mulamadhyamakakarika, chapter 1, on conditions (South India, about the 2nd century CE):** Nagarjuna argued that nothing arises from itself alone. Each thing arises from many conditions meeting. (The needle's direction does not belong to the Earth alone. It arises from the Earth, the ship, the coil and the needle together.)
+- **Zhuangzi, chapter 2, 'Discussion on Making All Things Equal' (China, about the 4th century BCE):** Zhuangzi suggests that every view is a view from somewhere, and that no creature's standpoint sees the whole. (A robin's compass and a needle compass read one field in two ways. Each is a standpoint, and neither stands outside the field.)
+- Science (settled): Magnetic fields from all sources add together at every point, and the Earth's own field is made by moving liquid iron in the core.
+- Science (open): What a magnetic sense is like for a robin or a turtle, and what the sensor is, are not known.
+- Other view, Physicalism, held by many physicists and neuroscientists: A needle, a coil and a robin are physical systems that add up fields and signals. There is no ground of consciousness behind them. What looks like a deeper oneness is the plain fact that the same laws of physics apply everywhere.
+- Practice, The Sum of the Room (3 min): Sit still and close your eyes for one minute. Find one sound, one feeling on your skin and one smell. Now open your eyes and look at one thing. Ask yourself: which of these four would be the same in another room? Which would be the same for another person in this room? Then say aloud one thing you sense that comes from you and the room together.
+- Ask: If every reading is a sum of the thing and the reader, can anyone read the world as it is by itself?
+- Ask: How would you know that you had cancelled everything except the thing you want to see?
+- Ask: A robin and you stand in the same field. Do you stand in the same world?
 
 ## Deep and big questions
-- *deep:* Your compass reads the sum of the Earth, the steel plate and a coil, and cannot say which part is which. Is there any way to hear 'the Earth's field alone', and what does it mean to call it the Earth's? (hint: Think about how you could make the other fields smaller or cancel them, and what you would have left.)
-- *deep:* The Earth's field is made by iron that churns and by nothing else. If the churning stopped, the field would fade. Is the Earth's magnetism a thing the Earth has, or something the Earth does? (hint: Compare it with an electromagnet, and with a flame, and ask what the difference is between having and doing.)
-- *deep:* A robin's compass tells poleward from equatorward, while yours tells north from south. If both lead to the same place, is one compass more correct than the other? (hint: Ask what each compass is for, and where each would fail.)
-- *big:* Researchers cannot yet say what sense the robin has. When you cannot step inside another being's senses, how much can you honestly say about the world she lives in? (hint: Think about what you can know from her actions and what you cannot, and whether the same holds between two people.)
-- *deep:* Many animals mix the Sun, the stars, smell and the field to find the way. If they disagree, should the animal trust the most reliable cue or the one most of the others agree with? (hint: Think of a time when a map and a friend gave you different directions, and how you chose.)
-- *big:* A magnetic storm in 1989 put out the lights across a whole province in Canada because the Earth's field shook. Are our power lines and phones a part of the Earth's magnetic world, and what would that mean for how we build them? (hint: Ask how a power line responds to a changing field, and where else this applies.)
-- *big:* Sea turtles may carry the memory of a place as a pair of numbers, strength and tilt. In what sense is a place a set of numbers, and in what sense is it something more? (hint: Think of a place you know by heart, and what you would lose if someone gave you only its numbers.)
-- *big:* Mars lost its field, and Venus and the Moon have none. Does the Earth's long-lived field make our planet special? Or are we only one of the lucky cases among many worlds that nobody has yet examined? (hint: Ask how many worlds we have measured, and what we would need to measure to be sure.)
+- *deep:* Your compass reads the sum of the Earth, the steel plate and the coil, and cannot say which part is which. Is there such a thing as 'the Earth's field alone', and how would you know you had found it? (hint: Think about how an observatory removes the other fields, and whether anything is still left in the room.)
+- *deep:* The Earth's field exists only while the iron churns. Is magnetism something the Earth has, or something the Earth does? (hint: Compare a fridge magnet with an electromagnet, and then with a flame.)
+- *deep:* A robin's compass tells 'towards the pole' from 'towards the equator'. Yours tells north from south. Both work. Is one of them more correct? (hint: Ask where each compass would fail.)
+- *big:* Researchers can show that a robin uses the field and cannot say what she experiences. How much can you honestly say about the world another being lives in? (hint: Sort what you can learn from watching her from what you cannot. Then ask whether the same holds between two people.)
+- *deep:* A travelling bird has the Sun, the stars, smells and the field. If two of them disagree, which should she trust? (hint: Think of a time when a map and a friend gave you different directions. How did you decide?)
+- *big:* A shake in the Earth's field put out the lights across Quebec. Are our power lines a part of the Earth's magnetic world? Should that change how we build them? (hint: Ask what a long wire does when the field around it changes.)
+- *big:* A turtle may know a place as a pair of numbers, strength and dip. Is a place a set of numbers, or something more? (hint: Think of a place you know well. What would be missing if someone gave you only its pin code?)
+- *deep:* Kanada said the magnet's cause is unseen. Thales said the magnet has a soul. Today we say the magnet has a field. Has the mystery been solved, or renamed? (hint: Ask what the word 'field' lets you predict that the older words did not, and what it still leaves unexplained.)
+- *big:* The rocks say the field has reversed hundreds of times, and living beings came through each time. What does that tell you about how much change life can meet? (hint: Think about which guides a travelling animal has other than the field.)
+- *big:* Mars, Venus and the Moon have no global field today. Is the Earth's long-lasting field rare, or have we simply measured too few worlds to say? (hint: Count how many worlds have ever had their fields measured.)
 
 ## Story: The Table of Errors
-*A made-up story set on the beach at Chennai and in its harbour. The people are imagined. What is real: ship compasses are adjusted by turning a ship in a slow circle and noting the error, and degaussing coils were used by ships in the Second World War. Olive ridley hatchlings come out at night on the Chennai coast and are watched by volunteers. What it is like for a hatchling is not known.*
+*A made-up story set on the beach at Besant Nagar in Chennai. The people are imagined. What is real: ships' compasses are adjusted by turning the ship in a slow circle and noting the error at each heading, and coils were wrapped round ships in the Second World War to cancel their magnetism. Olive ridley hatchlings come out at night on the Chennai coast, and volunteers guard them. The tank tests with hatchlings were done with loggerhead turtles in the United States. What a hatchling experiences is not known.*
 
-It was past midnight on the beach near Besant Nagar, and the sea was loud. Ritu, who was nine, sat on the sand beside a low fence made of sticks. Inside the fence lay a nest. Her aunt Janaki, who had spent thirty years adjusting the compasses of ships in Chennai harbour, sat beside her with a torch covered in red cloth.
+It was past midnight on the beach at Besant Nagar, and the sea was loud. Ritu, who was ten, sat on the cool sand beside a low fence of sticks. Inside the fence was a turtle nest. Next to her sat Janaki, her mother's oldest friend, with a torch wrapped in red cloth. Janaki had spent thirty years adjusting the compasses of ships in Chennai harbour.
 
-'Any minute now,' whispered the volunteer, a college student named Farhan. 'Lights off, please. And nobody touches them.'
+'Any minute now,' whispered Farhan, a college student who had walked the beach every night that month. 'Lights off, please. Nobody touches them.'
 
-The sand moved. A small head came out, then flippers, then a whole dark hatchling no bigger than Ritu's palm, and another, and another. They did not look around for long. They set off down the sand towards the white edge of the waves.
+The sand moved. A small head came out, then two flippers, then a whole dark hatchling no bigger than Ritu's palm. Then another, and another. They set off down the slope towards the white edge of the waves.
 
-Ritu watched them go. 'How do they know which way?' she whispered. 'It is dark. The sea is that way, but later it will be dark all around them.'
+'How do they know the way?' Ritu whispered. 'Here they can see the surf. But out there it will be dark water on every side.'
 
-'The waves and the slope help here,' said Janaki. 'Later, in open water, researchers think they use more. The Earth's field, perhaps.' She had a small compass in her pocket, and she held it up in the red light. 'This needle,' she said, 'does not show only the Earth.'
+'Here they go by the slope and the brightness over the sea,' said Janaki. 'Past the surf, they swim into the waves. Further out, researchers think they use the Earth's magnetic field.' She took a small compass from her pocket and held it in the red light. 'The same field as this. But look.' She moved her wrist. Her steel watch strap passed the compass, and the needle swung ten degrees.
 
-'It does not?'
+'It is broken,' said Ritu.
 
-'It shows something true,' said Janaki, 'but not the thing you think. When I started, a ship came into the harbour and her captain said her compass was wrong. I went aboard with my wooden box and a long table of numbers. We turned the ship, very slowly, round the whole circle. At each heading I wrote down what the compass said and what the sky said. At some headings the error was small. At others it was five or seven degrees. The ship was made of steel, and the steel had its own small magnetism, and that magnetism turned round with the ship.'
+'It is working perfectly,' said Janaki. 'A needle follows everything magnetic near it, all added together. That was my whole job. A ship is thousands of tonnes of steel, and the steel is a weak magnet. So the ship's compass reads the Earth plus the ship. We would turn the ship slowly through a full circle. At each heading I wrote what the compass said, and what the Sun and the harbour marks said. The difference was the error. Seven degrees one way when she pointed east. Five the other way when she pointed west.'
 
-'So the ship pulled on the needle.'
+'Because the ship's magnetism turned with the ship.'
 
-'The needle follows the sum,' said Janaki. 'The Earth, the steel, the engine. A needle cannot tell them apart. So I put small magnets near the compass to cancel the error and I wrote down what was left in a table.'
+'Yes. And the Earth's did not. I put small magnets by the compass to cancel most of the error. What was left, I wrote in a table and hung beside the wheel. A table of errors.'
 
-Ritu thought of the tiny turtles. 'Is the table of errors the Earth's field, then? Or is it the ship's?'
+Farhan had come to sit near them. 'In the war they went further,' he said. 'I read about it. They wound cables round the whole hull and ran a current through. A coil with a current is a magnet. They set it to be exactly opposite to the ship's own magnetism.'
 
-'Neither,' said Janaki. 'The Earth's field alone you get only by taking everything else away, or by working out what the rest adds. In the war, ships wrapped coils round their hulls. A current went round the coils and made a field that cancelled the ship's. The ship became nearly invisible to a mine that waited for her field.'
+'So the two added up to nothing,' said Ritu.
 
-'Now,' said Janaki, 'think about what that hatchling meets in the next weeks. The field is stronger in some places and tilted in others. If a being could sense the strength and the tilt together, every part of the sea would be a little different, and she would not need a table. Researchers put hatchlings in tanks with coils round them and made the field of one place and then another. The hatchlings swam in different directions, as if they could tell.'
+'Close to nothing,' said Janaki. 'Enough that a mine waiting for a ship's field did not notice her.'
 
-'But we do not know that they feel anything,' said Ritu. 'You said researchers think.'
+Ritu watched the last hatchling reach the foam. 'The turtle has no table,' she said. 'And no steel.'
 
-'Yes,' said Janaki. 'The turtle turns, and the turning is real. What she senses, if sensing is the word, nobody can tell you. I have read about robins that turn when the tilt is reversed, and about moths that travel hundreds of kilometres. We know what the animal does, and what the field does. The part in the middle is dark.'
+'No steel,' said Janaki. 'But think what she meets. The Earth's field is not the same everywhere. It is stronger in some seas. It slants more steeply in others. Researchers in America put hatchlings in a tank with coils all round. They made the field of one part of the ocean, then of another part far away. The hatchlings swam one way in the first field and a different way in the second. Each time it was the way that would keep them in their home current.'
 
-Ritu looked at the compass. The needle trembled a little as Janaki's steel watch strap came near. 'It is a little like us,' she said slowly. 'The needle adds up what is near, and we add up what our senses give us. Neither of us gets the Earth by itself.'
+'So she can tell where she is. She feels the slant.'
 
-'That is a good way to put it,' said Janaki. 'And the field the hatchling reads is not a thing that sits still. Far below us, liquid iron churns and carries current, and it makes the field second by second. If it ever stopped, the field would fade. So when you read a compass, you are reading something that is still happening.'
+'She does something with the slant,' said Janaki. 'Whether "feels" is the right word, nobody can say. We know what the field does. We know what the turtle does. The part in between is dark to us. They have not even found the sensor.'
 
-The last hatchling was gone into the dark water. The fence was empty.
+Ritu was quiet. The compass lay on Janaki's palm, and the needle had settled again. 'Then nobody ever reads the Earth by itself,' she said slowly. 'The ship's compass reads the Earth and the ship. Your compass reads the Earth and your watch. And the turtle reads the Earth and... whatever a turtle adds.'
 
-Ritu held the compass flat on her palm and waited until it settled. 'It says north,' she said. 'But it means north, plus you, plus my watch, plus the iron under the sea wall, plus the churning iron under all of us.'
+'And the Earth's part is not one thing either,' said Janaki. 'It is made right now, far below this sand, by liquid iron going round and round. If the iron stopped, the field would fade. Some days the Sun shakes it. Over hundreds of years it wanders. I adjusted the same ship twice, twelve years apart, and the table had changed.'
 
-'Plus,' said Janaki, 'whatever else is out there that we have not yet found.'
+'So what is true north?'
 
-**For the parent:** A reading is always a sum. The needle, the ship's table and the turtle's body all add up everything near them, and the part that comes from the Earth's churning core is only one of the parts.
+Janaki laughed. 'True north I took from the sky. The needle never gave me that. The needle gave me a sum, and I had to know what was in it.'
+
+The fence was empty now. Out past the surf, forty small swimmers were heading into the waves, each reading something that the three people on the sand could only measure.
+
+Ritu took the compass and held it level. She moved it towards the watch, and away, and towards the iron bolt of the fence post, and away. 'North,' she said. 'Plus the watch. Plus the bolt. Plus the iron under all of us.' She looked at the dark water. 'I wonder what her plus is.'
+
+**For the parent:** A reading is always a sum. The needle, the ship's table and the turtle's body each add up everything near them. The Earth's part can be found only by knowing what else went into the sum.
 
 - Ask: If you could cancel every field except the Earth's, what would your compass show, and how would you know you had done it?
-- Ask: What else in your own senses is a sum that you cannot take apart?
+- Ask: What else that you sense every day is a sum you cannot take apart?
+- Ask: Ritu wondered what the turtle adds. What do you think she meant?
 
 ## Games
 ### g1 · The Needle Adds Up: a card game of fields (25 min)
@@ -340,7 +412,7 @@ Ritu held the compass flat on her palm and waited until it settled. 'It says nor
 - **question:** Does a compass point the same way at every spot in one room, and can steel, a weak magnet and a coil bend the reading?
 - **predict:** Guess before you start. Will the needle lean the same way at all 12 spots, or lean at some? Say where you think it will lean most, and why you think so.
 - **fair test:** The compass is the same one at every spot. It lies flat on the floor with the N mark of its dial along the same taped line. Each spot is read three times, because a needle can be nudged, and the middle value is used. When steel or a magnet is tested, it is the only thing that changes, and it is put back to the same distance each time.
-- **safety:** Use one AA cell only, never a power bank or a wall socket. Never join the two ends of the cell with wire alone, because that is a short circuit. The bulb must always be in the loop, and the loop is closed for about 3 seconds each time. Use weak magnets, never neodymium ones, and keep them away from phones, bank and metro cards, hearing aids and anyone with a pacemaker.
+- **safety:** Use one AA cell only, never a power bank or a wall socket. Never join the two ends of the cell with wire alone, because the wire and the cell get hot. The bulb must always be in the loop, and the loop is closed for about 3 seconds each time. Use weak magnets, never neodymium ones, and keep them away from phones, bank and metro cards, hearing aids and anyone with a pacemaker.
 - **record:** Draw the floor plan with 12 numbered spots. Write the middle value at each spot as a small arrow. Then write one sentence each for what you thought, what you saw and why.
 - **results table:** Spot (1 to 12) | Try 1 (degrees left or right of the line) | Try 2 | Try 3 | Middle value
 - **s1 (5 min)**  
@@ -378,7 +450,7 @@ Ritu held the compass flat on her palm and waited until it settled. 'It says nor
   *Parent says:* The bulb shows that a current is flowing. What do you think the needle will do while the current flows?  
   *Child mode:* With a grown-up, close the loop for 3 seconds and watch the needle swing. Reverse the cell and watch again.
   - Ask: The needle swung one way, and when the cell was reversed it swung the other way. What does that tell you? (good: The coil makes a field with a direction that depends on the way the current flows.; The needle adds the coil's field to the Earth's field.)
-  - Note: By estimate, a coil of 20 turns with a bulb and one AA cell makes perhaps 10 to 20 microtesla at the compass. The needle should turn roughly 15 to 30 degrees. Your numbers will differ. If the bulb does not glow, check the joins. If the needle hardly moves, add turns or bring the tube closer. Stop at once if any wire feels warm. Backup: if you cannot make the coil, use a phone's field-sensor app. Compare the readings next to a steel almirah, a speaker and the middle of the room. Never bring a magnet near the phone.
+  - Note: By a paper estimate, the coil makes roughly 10 to 25 microtesla at the compass. This is for 20 turns round a 5 centimetre tube, about 0.1 to 0.2 amp, and a compass 2 centimetres from the end. The Earth adds about 35 to 40 along the ground. The needle should turn roughly 15 to 30 degrees. Your numbers will differ. If the bulb does not glow, check the joins. If the needle hardly moves, add turns or bring the tube closer. Stop at once if any wire starts to heat up. Backup: use a phone's field-sensor app. Compare the readings next to a steel almirah, a speaker and the middle of the room. Never bring a magnet near the phone.
 ### e2 · The Table of Errors: turn a toy ship in a circle (35 min)
 - **question:** Does a bit of steel on a toy ship change the compass error by the same amount at every heading?
 - **predict:** Guess before you turn the ship. Will the compass error be the same at every heading, or bigger at some? Say why you think so.
@@ -530,11 +602,10 @@ Ritu held the compass flat on her palm and waited until it settled. 'It says nor
    **Answer:** magnetosphere → bends the paths of charged particles; solar wind → stream of charged particles from the Sun; aurora → glow where particles hit the air; geomagnetic storm → burst that shakes the field. *Why:* Each word names a part of how the Sun and the Earth's field meet.
 11. (write) Why do researchers use coils to test whether an animal senses the field?  
    **Answer:** Coils can turn or change the field while everything else stays the same, so any change in the animal's direction must come from the field.. *Why:* This is a fair test with one thing changed.
-12. (mcq) A hatchling is put in a tank and the field is turned. She swims a new way. What does this suggest?  
-   Options: The tank was too small / She is tired / She uses the field to choose her direction  
-   **Answer:** She uses the field to choose her direction. *Why:* Because only the field changed, her change of direction suggests she uses it. It does not tell us what she senses.
+12. (truefalse) Lava that cooled long ago keeps a record of the Earth's field of its day.  
+   **Answer:** True. *Why:* True. As lava cools below the Curie point, its iron grains lock in the direction of the field of that day.
 13. (fill) A robin's compass reads the ____ of the field, and not which pole is north.  
-   **Answer:** ['tilt']. *Why:* Reversing the up-down tilt turned the robins round. That is called an inclination compass.
+   **Answer:** ['tilt', 'dip', 'slant']. *Why:* Reversing the up-down tilt turned the robins round. That is called an inclination compass.
 14. (perspective) Two ways to explain how a bird senses the field.  
    **Answer:** Answers vary. A strong answer says neither is proved, and names a test, such as adding weak radio noise or removing blue light.. *Why:* Both ideas are still alive. Good scientists keep both open and ask for tests.
 15. (write) A current in a coil moves a compass needle. What does reversing the cell do?  
@@ -545,13 +616,13 @@ Ritu held the compass flat on her palm and waited until it settled. 'It says nor
    **Answer:** 45 degrees between north and the coil's direction. *Why:* Two equal fields at right angles add to a field half way between. If the coil is stronger, the needle turns further towards it.
 2. (count) A coil's field is 30 and the Earth's is 40. About how many degrees does the needle turn (nearest 5)?  
    **Answer:** 35. *Why:* The needle turns by the angle whose rise over run is 30 over 40. That is about 37 degrees, so 35 or 40 is a fair answer.
-3. (truefalse) A magnet held a long way from a compass cannot change the reading.  
-   **Answer:** False. *Why:* False. A weak field adds a small amount even from far away. It is only the size of the change that falls as the distance grows.
+3. (write) Why read each spot three times and use the middle value?  
+   **Answer:** A needle can be nudged by a bump or a breath, so one reading may be wrong. The middle of three drops the odd one out.. *Why:* This keeps one spoiled reading from changing the map.
 4. (write) Why does a compass near a steel almirah read differently from one in the middle of the room?  
    **Answer:** The needle adds the almirah's pull to the Earth's field. The middle of the room has less steel nearby, so there is less pull.. *Why:* A compass reads the sum at its own spot.
-5. (mcq) Why is the field of a ship measured at several headings?  
-   Options: The Earth's field changes as the ship turns / The compass gets tired / The ship's field turns with her, changing the error  
-   **Answer:** The ship's field turns with her, changing the error. *Why:* The ship's steel is fixed to the ship. As she turns, the direction of the steel's pull from north changes, so the error changes.
+5. (mcq) Why is a ship's compass checked at several headings?  
+   Options: The Earth's field changes each time the ship turns / The compass gets tired on long voyages / The sea changes the field / The ship's own field turns with her, so the error changes  
+   **Answer:** The ship's own field turns with her, so the error changes. *Why:* The ship's steel is fixed to the ship. As she turns, the direction of its pull from north changes, so the error changes.
 6. (mcq) The core is 4,000 to 6,000 degrees Celsius. Iron is a magnet only below 770. What follows?  
    Options: The core must be made of something else / The field cannot be stored there, so it is made by current / The Earth has no field  
    **Answer:** The field cannot be stored there, so it is made by current. *Why:* The field cannot be kept by fixed magnets in the core. It has to be made by moving metal and current.
@@ -562,14 +633,14 @@ Ritu held the compass flat on her palm and waited until it settled. 'It says nor
 9. (fill) The magnetosphere on the Sun's side reaches about ten ____, which is over sixty thousand kilometres.  
    **Answer:** ['earth radii', 'Earth radii', 'radii']. *Why:* One Earth radius is about 6,371 kilometres. Ten of them is about 63,700 kilometres.
 10. (mcq) A power company cuts the load on its long lines when a storm from the Sun is expected. Why?  
-   Options: A changing field makes extra currents in long wires / Sunlight melts the wires / Lightning follows the Sun  
-   **Answer:** A changing field makes extra currents in long wires. *Why:* A changing magnetic field makes a current in a long wire. A big storm can send strong currents that harm the grid.
+   Options: Sunlight melts the wires / Lightning follows the Sun / A changing field starts extra currents in long wires  
+   **Answer:** A changing field starts extra currents in long wires. *Why:* A changing magnetic field starts a current in a long wire. A big storm can send strong currents that harm the grid.
 11. (sort) Sort each into 'Agreed' or 'Still argued'.  
    **Answer:** the outer core is liquid → Agreed; cattle tend to face north and south → Still argued; robins read the tilt of the field → Agreed; human brains respond to a turned field → Still argued; a solar storm can disturb a compass → Agreed. *Why:* A claim is agreed when many groups have tested and repeated it. A claim is argued when different studies disagree or have not been repeated.
 12. (write) Why must a test about whether an animal uses the field keep the light, the smells and the view the same?  
    **Answer:** If they changed too, we could not tell whether the field or the other change turned the animal.. *Why:* A fair test changes one thing.
 13. (order) Put these steps of a fair test of a moth's compass in order.  
-   **Answer:** ['Place the moth in the simulator with the field as it is', 'Record her direction', 'Turn the field with coils, keeping everything else the same', 'Record her direction again']. *Why:* First the moth meets the natural field, then her direction is written. Then only the field is changed and her direction recorded again so the two can be compared.
+   **Answer:** ['Place the moth in the flight chamber with the field as it is', 'Record her direction', 'Turn the field with coils, keeping everything else the same', 'Record her direction again']. *Why:* First the moth meets the natural field, then her direction is written. Then only the field is changed and her direction recorded again so the two can be compared.
 14. (perspective) Is it right to say a turtle 'feels' the field?  
    **Answer:** Answers vary. A strong answer notes that behaviour is measurable, that inner experience cannot be reached by instruments and that science does not yet know.. *Why:* Both are honest. The first is careful about what has been shown, and the second is honest that the question is open.
 15. (write) Why does a bigger current make a bigger turn of the needle, when the coil stays in the same place?  
@@ -593,7 +664,7 @@ Ritu held the compass flat on her palm and waited until it settled. 'It says nor
    **Answer:** Answers vary. A strong answer says each has a failure that the other does not have, so using both and checking them against each other is wise.. *Why:* Cues that disagree tell us more than a single cue. This is how birds and moths also find their way.
 8. (mcq) A bird flies at the magnetic equator, where the field is flat. Why might her inclination compass not work?  
    Options: The compass needs the Sun / The field gets too weak / Flat field lines give no hint of direction  
-   **Answer:** Flat field lines give no hint of direction. *Why:* At the equator the lines are level and do not tilt, so the tilt cannot show which way is poleward. She may use the Sun and the stars there.
+   **Answer:** Flat field lines give no hint of direction. *Why:* At the equator the lines are level and do not tilt, so the tilt cannot show which way is poleward. How birds cross that line is still being studied.
 9. (draw) Draw a coil, cell, bulb and compass with the bulb in the loop. Add an arrow for the coil's field.  
    **Answer:** A loop with the coil, the bulb and the cell joined end to end. The compass sits at one end of the coil, and an arrow shows the field along the coil's axis.. *Why:* The bulb stops the cell from being shorted and shows that a current flows.
 10. (match) Match each place or thing to what it shows about the field.  
@@ -617,50 +688,52 @@ Ritu held the compass flat on her palm and waited until it settled. 'It says nor
 - **How Earth Creates Its Magnetic Field** (2veritasium, 9 min) id `lWHxmJf6U3M`: To see how liquid iron moving deep in the Earth makes the magnetic field. *Check:* 
 
 ## Quiz
-1. (mcq) Meena puts a steel lid 3 cm east of a compass and the needle leans east. What is it reading?  
-   Options: The Earth's field has turned east / The Earth's field plus the pull of the steel / Only the fridge magnet's field  
-   **Answer:** The Earth's field plus the pull of the steel. *Why:* The needle shows the sum of every field at its spot. If you chose another answer, remember that the Earth's field has not changed. The steel has added a pull.
-2. (mcq) In a room map, spot B leans 25 degrees and every other spot leans about 5. What is the best guess?  
-   Options: The Earth's field changes by 20 degrees across a room / The compass broke at B / Steel or a magnet is close to B  
-   **Answer:** Steel or a magnet is close to B. *Why:* Natural changes across a room are small. A big lean at one spot points to something close. Check by moving the compass and looking for the lean to stay at B.
-3. (mcq) Why not read each spot only once and move on?  
-   Options: A needle can be nudged, and the middle of three is more trustworthy / Three readings are quicker / The Earth's field changes each second  
-   **Answer:** A needle can be nudged, and the middle of three is more trustworthy. *Why:* One reading can be spoiled by a bump. The middle of three drops the odd one out.
-4. (mcq) The core is far hotter than 770 degrees Celsius. What does this say about the Earth's field?  
-   Options: It is stored in cold iron nearby / It must be made all the time by moving metal / It does not exist deep down  
-   **Answer:** It must be made all the time by moving metal. *Why:* Iron loses its magnetism above its Curie point. The core cannot hold fixed magnetism, so the field has to be made, as an electromagnet is, while the metal flows.
-5. (mcq) Charged particles from the Sun reach the Earth's field. What does the field do to most of them?  
-   Options: Bends them round the planet / Stops them dead / Pulls them in to the ground  
-   **Answer:** Bends them round the planet. *Why:* The Earth's field bends the paths of charged particles, so most flow round the planet, and some go down to the poles to make the aurora.
-6. (mcq) A researcher wants to know if a lizard finds her way home by the field. Which test is fair?  
-   Options: Take her far away / Cover her eyes / Turn only the field with coils, and keep everything else the same  
-   **Answer:** Turn only the field with coils, and keep everything else the same. *Why:* A fair test changes one thing. If only the field is turned and her direction changes, she was using it.
-7. (mcq) A robin turns when only the tilt of the field is reversed, with north left alone. What does it suggest?  
-   Options: She cannot sense the field / Her compass uses tilt, not just north / The field has no effect on any bird  
-   **Answer:** Her compass uses tilt, not just north. *Why:* Her turning shows that tilt matters to her. That is an inclination compass.
-8. (mcq) Which statement is still argued by researchers?  
-   Options: Cattle line up north and south / The outer core is liquid / Robins use the tilt of the field  
-   **Answer:** Cattle line up north and south. *Why:* Studies disagree about the cattle. The liquid outer core and the robins' tilt compass have been tested and repeated.
-9. (mcq) Magnetite grains or a light-driven reaction in the eye may sense the field. What can we say?  
-   Options: The light idea is proved / Magnetite is proved / Both ideas are still being tested  
-   **Answer:** Both ideas are still being tested. *Why:* Neither is proved. Both may be true, for different jobs.
-10. (mcq) A coil's field is twice as strong as the Earth's, and at right angles. How far does the needle turn from north?  
-   Options: More than 45 degrees / Less than 45 degrees / Exactly 90 degrees  
-   **Answer:** More than 45 degrees. *Why:* Equal fields give 45 degrees. A coil twice as strong pulls the needle further, to about 63 degrees.
-11. (mcq) A needle sits at 45 degrees from north with the coil on. The cell is reversed. Where does it point?  
-   Options: Back at north / 45 degrees on the other side of north / At 90 degrees  
-   **Answer:** 45 degrees on the other side of north. *Why:* Reversing the cell turns the coil's field round, so the needle swings to the other side by the same amount.
-12. (mcq) Why can a coil cancel a ship's field better than a magnet?  
-   Options: It is cheaper / It is heavier / Its current can be turned up, down or off  
-   **Answer:** Its current can be turned up, down or off. *Why:* The ship's field changes with her heading and cargo. A coil with a current that can be changed follows it.
+1. (mcq) Ravi floats a magnetised needle on a leaf in a bowl, with no magnet or steel near. It turns and settles north and south. What does this show?  
+   Options: The leaf pulls the needle north / A magnetic field already fills the room / The water is magnetic / The needle has lost its magnetism  
+   **Answer:** A magnetic field already fills the room. *Why:* With every magnet gone, the needle still turns. So a field is already there. It belongs to the whole Earth.
+2. (mcq) A compass beside a steel almirah points 30 degrees away from north. What is the best explanation?  
+   Options: The Earth's field has turned by 30 degrees / The almirah has switched off the Earth's field / The compass is broken / The needle lies along the Earth's field and the almirah's field added together  
+   **Answer:** The needle lies along the Earth's field and the almirah's field added together. *Why:* A needle lies along the sum of every field at its spot. Steel in the Earth's field becomes a weak magnet and adds a field of its own.
+3. (mcq) In a room map, nine spots lean about 5 degrees. A tenth leans 40, and 8 after the compass is moved a hand's width. What does this show?  
+   Options: Steel or a magnet was very close to the first place at that spot / The Earth's field jumps about in a room / Compasses lean at every tenth spot / The needle was tired  
+   **Answer:** Steel or a magnet was very close to the first place at that spot. *Why:* A big lean that fades when you move away points to something close, such as hidden steel. Natural changes across a room are small.
+4. (mcq) Researchers want a caged bird to meet a field that points a new way. Why do coils round the cage work?  
+   Options: The coils take the Earth's field away completely / The coils make the cage heavier / The coil's field adds to the Earth's, so the total points a new way / The coils only work while the bird flies  
+   **Answer:** The coil's field adds to the Earth's, so the total points a new way. *Why:* Fields add. A small current in the coils adds a field, so the sum, and north inside the cage, can be turned to any direction.
+5. (mcq) A friend says the Earth's field is kept in a bar magnet of iron at the centre. Which fact shows this cannot be right?  
+   Options: Iron is too heavy to reach the centre / The core is far hotter than the heat at which iron stops being a magnet / Earthquake waves cannot cross iron / Bar magnets cannot be made of iron  
+   **Answer:** The core is far hotter than the heat at which iron stops being a magnet. *Why:* Above about 770 degrees Celsius the tiny magnets in iron fall out of line. The core is thousands of degrees, so the field has to be made afresh all the time.
+6. (mcq) Which pair of rules lets moving liquid iron keep a field going?  
+   Options: Heat makes iron magnetic, and cold makes it electric / A current needs a magnet, and a magnet needs a current from outside / Magnets last for ever, and iron never moves / Moving metal in a field starts a current, and a current makes a field  
+   **Answer:** Moving metal in a field starts a current, and a current makes a field. *Why:* Metal moving in a field starts a current. A current makes a field. The two feed each other while the iron keeps churning. This is the geodynamo.
+7. (mcq) After a strong storm from the Sun, a compass on a table wanders by about a degree for hours. What has happened?  
+   Options: A burst of charged particles has shaken the Earth's field / The Moon has pulled the needle / The iron in the core has stopped flowing / The Sun has made the compass hot  
+   **Answer:** A burst of charged particles has shaken the Earth's field. *Why:* A burst of particles from the Sun strikes the Earth's field and shakes it. This is a geomagnetic storm.
+8. (mcq) Why must a map of the Earth's field show the year it was made?  
+   Options: Paper fades with time / Compass needles grow old / The field drifts as the liquid core keeps churning / The Sun moves across the sky  
+   **Answer:** The field drifts as the liquid core keeps churning. *Why:* The churning never repeats exactly, so the field slowly drifts. The magnetic pole moves, and so does the declination at every place.
+9. (mcq) Researchers want to know if a frog senses the Earth's field. Which test is fair?  
+   Options: Cover her eyes and watch her / Take her far away and see if she returns / Offer her a new food / Turn only the field around her with coils and keep everything else the same  
+   **Answer:** Turn only the field around her with coils and keep everything else the same. *Why:* A fair test changes one thing. If only the field turns and she turns too, she is using the field.
+10. (mcq) Hatchlings swim in different directions when coils copy the fields of different ocean places. What does this suggest?  
+   Options: The tank is leaking / Field strength and dip together may tell a hatchling where she is / The coils attract the hatchlings / Hatchlings can see the coils  
+   **Answer:** Field strength and dip together may tell a hatchling where she is. *Why:* Strength and dip differ from place to place, like a pin code. The hatchlings seem to read them as a sign of place, so this is a map sense.
+11. (mcq) Which of these is agreed by researchers, not argued?  
+   Options: Cattle stand north to south on purpose / The human brain reacts to a turned field / The field has reversed many times, as rocks on every continent show / A bird senses the field with magnetite and not with cryptochrome  
+   **Answer:** The field has reversed many times, as rocks on every continent show. *Why:* The reversals are recorded in cooled lava and in the sea floor. The cattle, the brain and the sensor are all still being tested.
+12. (mcq) A robin loses her direction when very weak radio noise is added. It could upset a chemical reaction, and could not turn a grain of iron. What is a fair thing to say?  
+   Options: This fits the light-driven idea better, but nobody has found the sensor, so it stays open / The magnetite idea is proved / The cryptochrome idea is proved / Birds have no sensor  
+   **Answer:** This fits the light-driven idea better, but nobody has found the sensor, so it stays open. *Why:* The result fits the chemical idea better. Neither idea has been proved, because no sensor has yet been found, switched off and seen to remove the sense.
 
 ## Applications
 - Ships and aircraft use compasses that are adjusted with small magnets, and a table of errors is kept for each heading, much as in the experiment. Large ports have people whose work is to adjust them.
 - Phones read the field with a tiny sensor and subtract the phone's own field. The figure-of-eight wave in the compass app helps the phone find that own field.
-- Runway numbers at airports such as Chennai and Mumbai come from the compass direction of the runway. After some years of drift a number may change, for example from 09 to 08. Planes, ships and phones use a model of the field that is refreshed regularly.
-- Observatories such as Alibag, near Mumbai, record the field day and night. A big solar storm shows up as a wiggle in the record, and power companies use warnings from spacecraft that watch the Sun. India's Aditya-L1 watches from the same kind of place, near the Earth and towards the Sun.
+- Runway numbers at airports such as Chennai and Mumbai come from the compass direction of the runway. After some years of drift a number may change, for example from 09 to 08. Planes, ships and phones use a model of the field that is refreshed every five years.
+- Observatories such as Alibag, near Mumbai, record the field day and night. A big storm from the Sun shows up as a wiggle in the record, and power companies use warnings from spacecraft that watch the Sun. India's Aditya-L1 watches from about 15 lakh kilometres towards the Sun.
 - Rockets from Thumba, near Thiruvananthapuram, measured a current high in the air called the equatorial electrojet. The magnetic equator ran close to that launch site.
 - Researchers who study turtles, birds and moths use coils to change the field around an animal. Conservation groups such as the Students' Sea Turtle Conservation Network in Chennai protect olive ridley nests on the beach.
+- Cranes that lift scrap steel, doorbells and loudspeakers each use a coil that becomes a magnet while current flows. A person can switch it on, off or the other way round, as in the room experiment.
+- Archaeologists date old kilns because fired clay locks in the Earth's field of its day, much as cooled lava does.
 
 ## Spotted around us
 - Hold a compass on a table and then bring a steel spoon or a steel plate close. Notice that the needle leans towards the steel before it touches.
@@ -668,12 +741,14 @@ Ritu held the compass flat on her palm and waited until it settled. 'It says nor
 - Look at the runway numbers on a photo of Chennai or Mumbai airport. The numbers come from the compass direction of the runway, such as 09 or 27.
 - On a visit to a fishing harbour such as Kochi or Chennai, look at the small compass in a boat. Notice where it is placed, away from the steel of the engine.
 - When you see a speaker or a fan motor, remember that it has a magnet inside. A compass will tell you if you bring it close.
+- At a scrapyard or a port, look for a crane with a flat round plate on its hook. The plate is an electromagnet that holds steel while the current flows.
 
 ## Open questions
-- **What kind of sensor does a bird or a turtle have for the Earth's field?** Two ideas, tiny iron crystals and a light-driven chemical reaction, both explain some results. No one has found and removed a sensor and watched the sense go. It may be more than one sensor.
-- **How old is the Earth's inner core, and what powered the field before it formed?** Rocks show a field billions of years old, and estimates of the inner core's age differ by a factor of two or three. Heat and mixing in the core are hard to measure from the surface.
-- **When will the field next flip, and will the weak patch over the south Atlantic grow?** The field has flipped many times, at irregular gaps. Models of the core cannot yet predict when the next one will come, or whether the weak patch is a sign of it.
-- **Do large mammals, or people, have a magnetic sense they do not know about?** Some studies of cattle, deer and human brain waves suggest so. Others did not find the same results. More tests with many animals are needed.
+- **What is the sensor that lets a bird or a turtle read the Earth's field?** Tiny iron crystals and a light-driven chemical reaction each explain some results. Nobody has yet found a sensor, switched it off and watched the sense disappear. There may be more than one sensor.
+- **How old is the Earth's inner core, and what drove the field before it formed?** Rocks show a field more than 3 billion years old. Estimates of the inner core's age differ by a factor of two or three, because heat flow in the core cannot be measured from the surface.
+- **When will the field next reverse, and is the weak patch over the south Atlantic an early sign?** Past reversals came at uneven gaps. Models of the core cannot yet forecast the next one, and the weak patch may be an ordinary wobble.
+- **Do large mammals, including people, pick up the field without knowing it?** Some studies of cattle, deer and human brain waves say yes. Other teams did not find the same results. More and larger tests are needed.
+- **How does a bird with an inclination compass cross the magnetic equator, where the field has no slant?** Cage tests suggest that some birds reverse how they use the compass after time spent in a level field. How this happens in free flight, and what other guides take over, has not been followed in the wild.
 
 ## Questions to ask kids
 - Where in your home do you think a compass would point least like north? Why?
@@ -682,7 +757,8 @@ Ritu held the compass flat on her palm and waited until it settled. 'It says nor
 - A hatchling swims in a new direction when only the field is changed. What do you think she senses, and how would you test it?
 - Your compass shows a sum. What else in your day shows a sum that you cannot take apart?
 - Why do you think the gap between magnetic north and true north is small in India?
-- If you could ask a robin one question about her compass, what would it be?
+- A robin's compass tells poleward from equatorward. Why might that be enough to find her way?
+- If a robin could tell us, what would we want to ask about how she senses the field? How could we find out without her telling us?
 
 ## Jokes
 - Why did the physics teacher refuse to lend her compass to the ship's captain? *She said she did not want to lose her bearings.*
@@ -742,3 +818,11 @@ The Pull You Cannot See (sci.magnets.L5): Topic-level song
 - Wang and others, 'Transduction of the geomagnetic field as evidenced from alpha-band activity in the human brain', eNeuro, 2019
 - Treiber and others, 'Clusters of iron-rich cells in the upper beak of pigeons are macrophages', Nature, 2012
 - Glatzmaier and Roberts, 'A three-dimensional self-consistent computer simulation of a geomagnetic field reversal', Nature, 1995
+- W. Gilbert, De Magnete (1600).
+- I. Lehmann, 'P′', Publications du Bureau Central Séismologique International (1936).
+- W. Wiltschko and R. Wiltschko, 'Magnetic compass of European robins', Science (1972).
+- K. J. Lohmann and others, 'Regional magnetic fields as navigational markers for sea turtles', Science (2001).
+- J. Xu and others, 'Magnetic sensitivity of cryptochrome 4 from a migratory songbird', Nature (2021).
+- J. Hert and others, 'No alignment of cattle along geomagnetic field lines found', Journal of Comparative Physiology A (2011).
+- R. Blakemore, 'Magnetotactic bacteria', Science (1975).
+- F. J. Vine and D. H. Matthews, 'Magnetic anomalies over oceanic ridges', Nature (1963).

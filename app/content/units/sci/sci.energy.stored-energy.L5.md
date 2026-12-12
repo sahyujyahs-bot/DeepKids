@@ -1,19 +1,19 @@
 # Stored energy: the forces behind it, why only the height counts and not the road, and why a store waits behind a hill
 `sci.energy.stored-energy.L5`
 
-**Summary.** Swing a ball on a thread and catch the thread on a pencil. The ball climbs back to nearly the height it started from, whichever way you catch it. Why does the road not matter? In this lesson you find out which forces can store energy and which cannot, and learn the sums for a lifted weight and a stretched spring. You also meet the energy hills that make a rock, a diamond and a spoon of sugar wait.
+**Summary.** Swing a small weight on a thread and catch the thread on a pencil. The weight climbs back to nearly the height it started from, wherever the pencil is. Why does the road not matter? In this lesson you find out which forces can store energy and which cannot. You learn the sums for a lifted weight and a stretched spring. You also find out why a boulder, a diamond and a spoon of sugar can hold their stores for years.
 
-**Intro.** *Hang a small weight on a thread. Lift it to the height of your chin and let go. Now catch the thread halfway with a pencil. How high will the weight climb on the other side?* Most people guess lower, because the thread is shorter. Try it and see. The weight rises to nearly the same height as before. This tells us something about stored energy. A weight held up high has energy stored by the pull of the Earth. In this lesson you find out which forces can store energy. You count the energy stored by a height and by a spring. You also see why a store can wait for years behind a small hill.
+**Intro.** *Hang a small weight on a thread. Lift it to the height of your chin and let go. Now do it again, and catch the thread halfway down with a pencil. How high will the weight climb on the far side?* Most people guess lower, because the thread has become shorter. Try it. The weight climbs to nearly the same height as before. A weight held up high has energy stored in it by the pull of the Earth, and that store depends on the height alone. Today you will find out which pulls and pushes can store energy. You will count the energy stored by a height and by a spring. You will also see why a store can wait for years.
 
 ## Learning outcomes
-0. I can say that every store of energy has a force behind it, and name the forces behind a lifted weight, a spring and a spoon of sugar.
-1. I can work out the energy stored by lifting a mass, using about 10 joules for each kilogram lifted one metre.
-2. I can explain that only changes in stored energy matter, and that the zero is chosen.
-3. I can explain why a pendulum climbs back to the height it started from, whichever road it takes, and why friction cannot store energy.
-4. I can use the rule that a spring stores half its stiffness times the stretch squared, and say what happens when the stretch doubles.
-5. I can read an energy hill and say whether a thing sits in a valley, on a hilltop or behind a hill.
-6. I can say why a store such as sugar waits for a trigger, and how enzymes lower the hill.
-7. I can compare stores by how much energy each kilogram holds, and say why chemical stores are far larger than height stores.
+0. You will be able to name the force behind the store in a lifted weight, in a spring and in a spoon of sugar.
+1. You will be able to work out the energy stored by lifting, using 10 joules for each kilogram and each metre.
+2. You will be able to explain that the zero of stored energy is chosen, and that only changes in a store can be measured.
+3. You will find out why a pendulum climbs back to its starting height by any road, and why friction cannot store energy.
+4. You will be able to say what happens to the energy in a spring when the stretch is doubled, and why.
+5. You will be able to read an energy landscape, and tell a valley from a hilltop and from a small dip high up.
+6. You will find out why a store such as sugar waits for a trigger, and how enzymes lower the hill.
+7. You will be able to compare stores by the energy in each kilogram, and say why a fuel tank is small and a dam is huge.
 
 ## Terms
 - **Energy**: What lets things move, change or heat up. Science has no final definition of it, only ways of measuring it and rules about how it changes form. *e.g.* A lifted stone holds energy, and gives it out as movement when it falls.
@@ -35,7 +35,7 @@
 - **Stable**: Staying where it is, or coming back when pushed a little. *e.g.* A marble at the bottom of a bowl rolls back when pushed.
 - **Unstable**: Falling away from where it is, at the smallest push. *e.g.* A pencil standing on its point is unstable.
 - **Neutral**: Staying wherever you put it, because the store does not change as it moves. *e.g.* A marble on a flat table stays where you put it.
-- **Trigger**: A small push, spark or change that lets a waiting store give out its energy. *e.g.* A lit match is the trigger that makes sugar burn.
+- **Trigger**: A small push, spark or change that lets a waiting store give out its energy. *e.g.* A spark is the trigger that lights cooking gas.
 - **Activation energy**: The height of the hill between a store and the lower valley below it. A trigger must give enough energy to get over it. *e.g.* Sugar in a bowl sits behind such a hill, so it does not burn by itself.
 - **Enzyme**: A protein made by living cells that makes a change faster by lowering the hill. *e.g.* An enzyme in your spit starts to break down the starch in rice.
 - **Atom**: A tiny piece of matter, far too small to see, that all things are made from. *e.g.* A steel spring is made of atoms held in neat rows.
@@ -47,199 +47,270 @@
 - **Hooke's rule**: For many springs, the pull grows in step with the stretch. *e.g.* If a spring pulls with 10 newtons at 0.1 metre of stretch, it pulls with 20 newtons at 0.2 metre.
 - **Arrangement**: The way a group of things sits in relation to each other. *e.g.* A stone held above the Earth is a different arrangement from a stone resting on it.
 - **Relativity**: Einstein's idea that time, space and gravity are linked, and that gravity is the bending of space and time by mass and energy. *e.g.* In Einstein's picture a falling stone follows the straightest path through bent space and time.
-- **Quantum**: The word for the very small pieces and rules of the tiny world of atoms, where things behave differently from everyday objects. *e.g.* A single atom held in a trap is studied with quantum rules.
-- **Circuit**: A closed loop that electric charge can flow round. *e.g.* A torch has a circuit from the cell, through the bulb and back.
-- **Conductor**: A material that lets electric charge flow through it easily, such as copper or steel. *e.g.* A copper wire is a conductor, and a plastic comb is not.
 - **Proton**: A tiny piece of an atom with a positive electric charge. *e.g.* A cell pumps protons across a membrane, like water pumped behind a dam.
+- **Work**: What a force does when it moves something. It is the force times the distance, and it is measured in joules. *e.g.* Lifting a 1-kilogram packet of rice 1 metre does 10 joules of work.
+- **Oxygen**: The gas in air that sugar and fuels need in order to give out their stored energy. *e.g.* Sugar gives out its stored energy together with oxygen, in a body or in a flame.
+- **Molecule**: A group of atoms joined together, far too small to see. *e.g.* An ATP molecule carries energy in one of its joins.
+- **Protein**: A large molecule made by living cells. Enzymes and the stretchy resilin in a flea's legs are proteins. *e.g.* An enzyme in your spit is a protein.
+- **Electric charge**: A property of tiny particles. There are two kinds, positive and negative, and opposite kinds pull on each other. *e.g.* A plastic comb rubbed through dry hair picks up charge and lifts scraps of paper.
+- **Membrane**: A thin skin that covers a cell or closes off a part inside a cell. *e.g.* A cell pumps protons across a membrane, like water pumped behind a dam.
+- **Mitochondria**: Small parts inside most cells that use the energy of food to recharge ATP. *e.g.* A muscle cell holds many mitochondria, which keep her ATP topped up.
+- **ATP synthase**: A tiny molecule that turns like a turbine and joins the third part back on to ADP, making ATP. *e.g.* Protons stream through ATP synthase and make it spin.
+- **Resilin**: A rubbery protein that stores energy in a flea's back legs and in the hinges of a dragonfly's wings. *e.g.* A flea's jump is powered by pads of resilin that spring back.
+- **Tendon**: A tough, stretchy cord that joins a muscle to a bone. *e.g.* The heel tendon stretches at each running step and gives energy back.
+- **Turbine**: A wheel with blades that spins when water, steam or air flows past it. *e.g.* Water running down from the Mettur dam spins the blades of a turbine.
+- **Generator**: A machine that turns movement into electric current. *e.g.* The motors of a train run as generators when it brakes.
 
 ## Explanations
-### Every store of energy has a force behind it, and the energy stored is the energy of an arrangement held by that force · *defined*
-**Definition:** Potential energy is the energy a group of things has because of how they are arranged and the force acting between them. William Rankine gave it this name in 1853.
+### Energy can be in movement, or it can be stored and waiting. Science counts it but cannot say what it finally is · *idea*
+**Definition:** Energy is a number that scientists work out for a moving thing, a hot thing or an arrangement of things. The total stays the same when nothing is added or lost. Stored energy is also called potential energy.
 
-Lift a stone and you work against the Earth's pull. Stretch a spring and you work against the pull between its atoms. In both cases a force resists you, and the energy you spend is stored in the new arrangement. Let go, and the force carries the parts back, and the stored energy comes out as movement. So every store has a force behind it. Gravity gives the store of height. Electric forces between atoms give the stores of springs, food and batteries. The strong force that holds the middle of an atom together gives the nuclear store. This lesson asks what all these stores have in common. The word energy has no single plain meaning. Here it names a number that we work out for each arrangement, and that is found to stay the same in total when nothing is added or lost. Science cannot yet say more than that about what energy is.
-- e.g. A stone held above a pond: the force is gravity, the arrangement is the stone and the Earth held apart.
-- e.g. A stretched spring: the force is the pull between atoms, and the arrangement is atoms pulled slightly out of their usual spacing.
-- e.g. A spoon of sugar: the force is the electric pull between atoms, and the arrangement is how its atoms and oxygen's are joined.
-- **Aristotle, in Greece, in the 4th century BCE:** Aristotle taught that heavy things fall because each kind of thing seeks its natural place, and a stone moves to the ground because that is where earth belongs. His idea explains where things go, and gives no number for what a lifted stone could do on the way down.
-- **William Rankine, in Scotland, in 1853:** Rankine called the energy of movement actual energy and the energy of arrangement potential energy. The word potential means able to become. A lifted stone has no movement and is able to gain it, as soon as it is let go.
-### Lifting a mass stores about 10 joules for each kilogram and each metre of height · *defined*
-**Definition:** The energy stored by lifting a mass is its mass times 10 newtons for each kilogram times the height it is lifted, in joules. Near the ground, 1 kilogram lifted 1 metre stores about 10 joules.
+A rolling cricket ball can knock down the stumps. A ball held high in your hand can do nothing yet, but drop it and it will move. Scientists say the moving ball has energy of movement. The held ball has stored energy, which waits. A stretched rubber band, a packet of biscuits and a full water tank on a roof all hold stored energy too. Scientists also call stored energy potential energy. Potential means able to become. What is energy itself? Science has no final answer. Energy is a number that can be worked out for each case. When all the numbers are added, the total stays the same, however things change. That is known and tested. What energy really is, nobody can yet say.
+- e.g. A coconut high on a palm in Pollachi holds stored energy. When the coconut falls, the store becomes movement, and then sound and heat as the coconut lands.
+- e.g. A wound-up toy car holds stored energy in its coiled spring until you let go.
+- e.g. The physicist Richard Feynman told his students that physics today has no knowledge of what energy is. It knows only how to count it.
+- **William Rankine, an engineer in Glasgow, Scotland, in 1853:** Rankine gave the two kinds their first names. He called the energy of movement actual energy, and the waiting kind potential energy. His second name is still used.
+- **Richard Feynman, a physicist in the United States, in his lectures of the 1960s:** Feynman said energy is not a thing we can picture, like little blobs. It is a number that comes out the same before and after any change. Why nature keeps this number fixed is tied to deep symmetries, and what energy is remains unknown.
+### Energy is measured in joules. You store one joule when you lift a small apple one metre · *defined*
+**Definition:** A push or pull is a force, measured in newtons. When a force moves something, energy passes across. One newton moving something one metre passes one joule.
 
-The Earth pulls each kilogram down with about 10 newtons, as the lesson on work and power explains. To lift it 1 metre you must work against that pull over 1 metre, which costs 10 times 1, so 10 joules. For a mass of m kilograms lifted h metres, the energy stored is about 10 times m times h joules. A 5-kilogram bag of rice put on a shelf 2 metres up stores 10 times 5 times 2, which is 100 joules. A 50-kilogram person who climbs 3 metres of stairs stores about 1,500 joules. A tank of 1,000 kilograms of water, which is one cubic metre, held 100 metres up, stores about a million joules. That is about a quarter of a unit of electricity.
-- e.g. A 20-litre can of water carried onto a first-floor balcony 3 metres up stores about 600 joules, since 20 litres of water is 20 kilograms.
-- e.g. The rule holds near the ground. Very high up, the Earth's pull is a little weaker, so the 10 changes slightly.
-- e.g. A water tank on the roof of an apartment block in Chennai stores energy in its height, which pushes the water down to every flat.
-### The zero of stored energy is a choice: only the change in a store is real · *defined*
-**Definition:** The number for a store depends on where we choose to count from. What nature fixes is the change in the store when a thing moves from one place to another.
+To compare stores we need a unit. First, pushes and pulls. A push or a pull is called a force, and force is measured in newtons. The Earth pulls a small apple of 100 grams down with about 1 newton. It pulls a 1-kilogram packet of rice down with about 10 newtons. Now lift the apple. You push up with 1 newton, and you move it 1 metre. The energy you have given is the force times the distance. Here that is 1 times 1, which is 1. The unit of energy is the joule, so you gave 1 joule. Lift the packet of rice 1 metre and you give 10 joules. Scientists call this passing of energy by a force doing work.
+- e.g. Lifting a 1-kilogram packet from the floor to a shelf 2 metres up gives it 10 times 2, which is 20 joules.
+- e.g. A joule is small. A kilojoule is 1,000 joules, and food packets list energy in kilojoules.
+- e.g. The lesson on work and power measures forces and joules with a newton scale.
+### Every store of energy has a force behind it. The energy is stored in how things are arranged against that force · *defined*
+**Definition:** Stored energy is the energy that a group of things has because of where they are and the force acting between them. It belongs to the arrangement, and not to one thing alone.
 
-A 2-kilogram book sits on a desk 0.8 metre above the floor. Count from the floor, and its stored energy is 10 times 2 times 0.8, which is 16 joules. The floor is 3 metres above the ground outside. Count from the ground, and the same book holds 10 times 2 times 3.8, which is 76 joules. Count from the sea, and it is another number again. The book is the same in all three. If it falls to the floor, it gives out 16 joules, whatever zero you chose. So physicists give a number for a store only with its zero, or give only the change. The change is what shows up as movement, sound and heat.
-- e.g. A bag held 1 metre above a table stores 10 joules for each kilogram, counting from the table. If the table had a hole in it and the bag could fall 1 metre more, counting from the floor would give 20.
-- e.g. A temperature of zero is also a choice in the Celsius scale, where only differences of temperature are measured directly.
-- e.g. The height of the sea is itself a choice. Mountains are measured above the mean sea level, which is a number that survey offices agree on.
-- **Teachers of school physics:** They choose the lowest place the thing could fall to as the zero, so the numbers are never negative and the sums stay simple. This is a convenience, and works for ordinary problems.
-- **Physicists who work on planets and stars:** They set the zero at an infinite distance from the Earth. Then every thing held by the Earth has a negative store. This is a different choice, with the same changes.
-### The road does not matter, only the height: a pendulum climbs back to its starting height whichever way it swings · *defined*
-**Definition:** For a force such as gravity, the work done between two places is the same whichever road is taken. So the store depends only on where the thing is, and not on how it got there.
+Why does a lifted stone hold energy? The Earth pulls the stone down. To lift the stone, you push against that pull. The energy you spend is not lost. It is stored in the new arrangement, with the stone and the Earth further apart. Let go, and the pull brings them together again, and the store comes out as movement. A spring is the same. Stretch it and you work against a pull between its atoms. So behind every store there is a force. The pull of the Earth, called gravity, is behind the store of height. Electric forces between atoms are behind the stores in springs, food, fuel and batteries. The store belongs to the pair. A stone far out in space, with no Earth near, would hold no store of height.
+- e.g. A stone held above a pond: the force is gravity, and the arrangement is the stone and the Earth held apart.
+- e.g. A stretched spring: the force is the pull between atoms, and the arrangement is atoms drawn a little further apart than usual.
+- e.g. A spoon of sugar in air: the forces are electric, and the arrangement is the way the atoms of sugar and oxygen are joined. Nuclear energy has a third force behind it, deep in the centre of atoms.
+- **Aristotle, in Greece, in the 4th century BCE:** Aristotle taught that a stone falls because the ground is the natural place of heavy things. The cause was inside the stone. His account says where things go. It gives no number for what a raised stone can do on the way down.
+- **Isaac Newton, in England, in 1687:** Newton said that the Earth and the stone pull on each other. The fall is something the two do together. This opened the way to counting a store that belongs to the pair.
+### Lifting stores about 10 joules for every kilogram and every metre of height · *defined*
+**Definition:** Near the ground, the energy stored by lifting is about 10 times the mass in kilograms times the height in metres. The answer is in joules.
 
-Hang a bob on a thread, lift it 20 centimetres and let it go. It swings down and up again, and rises to about 20 centimetres on the other side. Now put a pencil in the way so that it catches the thread halfway down. The bob now swings on a shorter thread, in a tighter curve, yet it still climbs to about the same height. The road changed and the climb did not. Galileo described this test in his book on two new sciences in 1638. The same holds for a ramp. To raise a load 1 metre, a short steep ramp and a long gentle ramp store the same energy. The gentle one needs a smaller push over a longer road.
-- e.g. The road to Valparai in Tamil Nadu has about 40 hairpin bends, and the road to Kolli Hills about 70. A lorry that climbs 1,000 metres by either gains the same stored energy, with a gentler slope each time.
-- e.g. A child on a swing reaches nearly the same height on both sides, whether the rope is long or short, though the rope sets the road.
-- e.g. Some energy is lost to the air and the thread, so the bob usually falls a centimetre or two short.
-- **Galileo Galilei, in Italy, in 1638:** Galileo showed that a ball swinging on a string rises to the same height on the other side, even if a nail stops the string partway. He took this as a clue that the height fixes how fast a thing is moving at the bottom. Later scientists took it further and built the idea of stored energy on it.
-### A force that depends on the road cannot store energy: friction takes energy and gives none back · *defined*
-**Definition:** A force that gives back all the work done against it, whichever road is taken, can have a store. Gravity and springs do. Friction does not. Physicists call the first kind conservative forces.
+The Earth pulls each kilogram down with about 10 newtons. To lift 1 kilogram by 1 metre you push with 10 newtons over 1 metre. That stores 10 joules. Two kilograms store twice as much, and two metres store twice as much again. So the rule is 10 times the kilograms times the metres. A 5-kilogram bag of rice on a shelf 2 metres up stores 10 times 5 times 2, which is 100 joules. A person of 50 kilograms who climbs 3 metres of stairs stores 1,500 joules. Now think big. A roof tank holds 1,000 kilograms of water. Put it 100 metres up, on a tall tower. It stores a million joules. That is about a quarter of one unit on an electricity bill.
+- e.g. A 20-litre can of water weighs 20 kilograms. Carried up to a balcony 3 metres above the street, it stores 600 joules.
+- e.g. A water tank on the roof of a block of flats in Chennai stores energy in its height. That store pushes water down to every tap below.
+- e.g. The rule holds near the ground. Hundreds of kilometres up, the Earth's pull is weaker and the 10 becomes smaller.
+### Where you count the height from is your choice. Only the change in a store is fixed by nature · *defined*
+**Definition:** The number for a store depends on the place chosen as zero. The change in the store, when a thing moves from one place to another, is the same whatever zero is chosen.
 
-Drag a 1-kilogram book across a table with a rubbing force of 3 newtons. A straight path of 1 metre costs 3 joules. A wiggly path of 2 metres costs 6 joules. The longer road costs more. Then let go of the book. It does not slide back by itself and does not give the energy back. The energy has gone into heat in the book and the table, and spread out. Lift the same book 1 metre and let it fall, and you get all 10 joules back. So friction, which cares about the road, has no store. Gravity and springs, which care only about the ends, do. The test is a round trip: a force has a store if a full circuit gives back everything.
-- e.g. Pushing a trolley up a ramp stores energy in its height, and also heats the wheels. Only the first can be got back.
-- e.g. A pendulum slowly settles, since air rubbing on the bob takes a little energy each swing and gives none back.
-- e.g. Air rubbing on a falling feather takes energy and gives none back, so a feather falls slowly and a stone does not.
-### A spring stores half its stiffness times the stretch squared, so twice the stretch stores four times the energy · *defined*
-**Definition:** For a spring that obeys Hooke's rule, the force grows in step with the stretch. The stored energy is one half times the stiffness times the stretch squared, where the stiffness is the force for each metre of stretch.
+The sum for height hides a question. Height above what? A 2-kilogram book lies on a desk 0.8 metre above the floor. Counting from the floor, the book stores 10 times 2 times 0.8, which is 16 joules. But the flat is on the first floor, 3 metres above the street. Counting from the street, the same book stores 76 joules. Counting from the sea gives yet another number. Which is right? All of them. The zero is a choice, like choosing where to start a measuring tape. One thing does not depend on the choice. If the book falls from the desk to the floor, 16 joules come out, whichever zero you picked. So the change in a store is the real, measurable thing.
+- e.g. A bag held 1 metre above a table stores 10 joules for each kilogram, counting from the table. If the bag could fall on to the floor, count from the floor.
+- e.g. Zero on the Celsius scale is a choice too. Someone chose melting ice. Differences of temperature do not depend on that choice.
+- e.g. Mountain heights are counted from mean sea level, an agreed zero. Survey offices had to choose it.
+- **Teachers of school physics:** They take the lowest place the thing can reach as zero. Then no store is ever negative and the sums stay simple.
+- **Physicists who work on planets and spacecraft:** They put the zero infinitely far from the Earth. Then everything held by the Earth has a store below zero. The changes come out exactly the same.
+### Only the height counts, and not the road: a pendulum climbs back to its starting height whichever way it swings · *defined*
+**Definition:** For gravity, the energy stored between two places is the same by every road. So the store depends only on where a thing is, and not on how it got there.
 
-A spring that pulls back with 100 newtons for each metre of stretch has a stiffness of 100 newtons per metre. At a stretch of 0.1 metre it pulls with 10 newtons. At 0.2 metre it pulls with 20. The force grows as you stretch, so the work is the average force times the distance. From 0 to 0.1 metre the average force is 5 newtons, so the work is 5 times 0.1, which is 0.5 joule. From 0 to 0.2 metre the average is 10 newtons, so the work is 10 times 0.2, which is 2 joules. Twice the stretch stores four times the energy. At 0.3 metre it is 4.5 joules, which is nine times the first. The earlier lesson found this pattern only roughly, and this gives the exact rule.
-- e.g. A stiffer spring of 200 newtons per metre stretched by 0.1 metre stores 1 joule, twice the energy of the softer spring for the same stretch.
-- e.g. The rule holds only up to a limit. A spring pulled too far stays stretched or breaks, and its force no longer grows in step.
-- e.g. A stretched rubber band stores energy differently, as the lesson on engines and fridges shows by its heating, so the rule does not suit it well.
-- **Robert Hooke, in England, in 1676 and 1678:** Hooke published the rule that a spring stretches in proportion to the force. He first hid it as a puzzle of letters in 1676, and gave the plain Latin two years later: as the stretch, so the force. He kept it secret at first, most likely to protect his claim to it.
-### A spring stores energy because pulling its atoms apart works against the electric forces that hold them, and living springs use the same forces · *defined*
-**Definition:** Atoms in a solid sit at fixed spacings, held by electric forces between their charges. Stretching or squeezing the spacings stores energy, and letting go returns it.
+Does the store depend on the road a thing takes? Test it. Hang a small weight on a thread. This is a pendulum, and the weight is called the bob. Lift the bob 20 centimetres and let go. It swings down and climbs to about 20 centimetres on the far side. Now hold a pencil so that it catches the thread halfway. The bob swings on a shorter thread, in a tighter curve. It still climbs to about the same height. The road changed and the height did not. A ramp shows the same thing. To raise a load 1 metre, a short steep ramp and a long gentle ramp store the same energy. The gentle ramp needs a smaller push over a longer distance.
+- e.g. The road to Valparai in Tamil Nadu has about 40 hairpin bends, and the road up Kolli Hills about 70. A lorry that climbs 1,000 metres gains the same store by either kind of road.
+- e.g. A child on a swing rises to nearly the same height at the front and at the back.
+- e.g. The bob usually stops a centimetre or two short, because air and the thread take a little energy on the way.
+- **Galileo Galilei, in Italy, in 1638:** Galileo described this test with a nail in place of the pencil. He concluded that the height of the fall alone decides the speed at the bottom. Later scientists built the idea of stored energy on his finding.
+- **Christiaan Huygens, in the Netherlands, in the 1650s and 1660s:** Huygens turned the finding into a rule. However a set of swinging or colliding weights moves, their centre can never rise higher than it started. This was an early form of the rule that energy is not made from nothing.
+### Friction cannot store energy. A longer road costs more, and none of it comes back · *defined*
+**Definition:** A force can have a store only if it gives back everything done against it, by any road. Gravity and springs do. Friction does not. The energy spent against friction spreads out as heat.
 
-In steel, atoms sit about a quarter of a billionth of a metre apart. A stretch you can see is a very small change in each of the gaps. Pull the gaps wider and the electric pull between neighbours grows, and pulls them back. That pull is the spring's force, and the work done against it is the stored energy. Bows, bamboo and a diving board work in the same way. A flea's jump uses a pad of a stretchy protein called resilin. The flea compresses it slowly, then lets it go in about a thousandth of a second, which is much faster than muscle can move. Kangaroos and runners store some of each landing in their tendons.
-- e.g. A bamboo pole used to vault bends and stores energy, then gives it back as it straightens.
-- e.g. A bow stores energy as the string is drawn, and the stored energy goes into the arrow's movement.
-- e.g. Researchers including Miriam Rothschild filmed fleas jumping in the 1970s and showed that the resilin pad is the spring.
-- **The Vaisheshika school of India, in texts such as those of Prashastapada, about the 5th or 6th century CE:** They listed a property of things called sthitisthapaka, which means the tendency to return to the original state. A bent branch, a bow and a stretched cloth all have it. They saw it as a quality that bodies can carry, and gave it a place beside speed and weight.
-- **Torkel Weis-Fogh, in Denmark, in 1960:** Weis-Fogh found resilin in the hinges of locust and dragonfly wings. He showed that it can be stretched and released again with very little loss. It is among the most elastic materials known.
-### A chemical store is the energy of how atoms are joined: breaking joins takes energy in and making joins gives energy out · *defined*
-**Definition:** In a chemical change, the atoms are joined in new ways. The energy stored is the difference between the joins of the fuel and oxygen and the joins of the carbon dioxide and water that they make.
+Not every force can store energy. Friction is the rubbing force between surfaces that slide. Drag a book across a table. Say the rubbing force is 3 newtons. A straight path of 1 metre costs 3 joules. A wiggly path of 2 metres to the same spot costs 6 joules. Here the road matters. Now let go. The book does not slide back and return the energy. The joules have gone into heat in the book and the table, and the heat spreads away. Compare lifting. Raise the book 1 metre and let it fall, and all 10 joules come back as movement. So here is a test for any force. Go out and come back to the start. If you get back everything, the force can store energy.
+- e.g. Pushing a trolley up a ramp at Chennai Central stores energy in its height and also heats its wheels. Only the first part can be got back.
+- e.g. A pendulum slowly dies down, because air rubs on the bob at every swing and gives nothing back.
+- e.g. Rub your palms together quickly. The energy of your arms turns to heat, and the heat cannot push your hands back.
+### A spring pulls back harder the more it is stretched, so twice the stretch stores four times the energy · *defined*
+**Definition:** For a spring, the force grows in step with the stretch. This is Hooke's rule. The stored energy is half the stiffness times the stretch times the stretch, where stiffness is the force for each metre of stretch.
 
-Atoms are held together by electric forces. To pull a join apart, you must put energy in. When new joins form, energy comes out. Sugar and oxygen hold joins that take less energy out than carbon dioxide and water give back, when they are made. The difference leaves as heat and as the energy a cell can use. That difference is the chemical store. Numbers for one gram: raw rice about 15 kilojoules, sugar about 17, coconut oil or ghee about 37 and petrol about 46. So 1 gram of ghee holds more than twice the energy of 1 gram of sugar. A spoon of sugar of 5 grams holds about 85 kilojoules. If all of it lifted a 50-kilogram person, it could raise her about 170 metres. A body turns about a quarter into work.
-- e.g. A teaspoon of ghee holds about 5 grams and so about 185 kilojoules, which is more than twice the energy of a teaspoon of sugar.
-- e.g. Food packets list energy in kilocalories or kilojoules. One kilocalorie is about 4.2 kilojoules.
-- e.g. A single rice grain of about 25 milligrams holds about 375 joules, enough to lift a 1-kilogram bag about 37 metres.
-### Per kilogram, a chemical store is thousands of times larger than a store of height, which is why dams are huge and fuel tanks are small · *defined*
-**Definition:** The energy a store holds for each kilogram decides how much of it is needed to do a job. Chemical stores hold thousands of times more for each kilogram than height does, and batteries hold less than fuel.
+Gravity pulls with the same force all the way up. A spring is different. The further you stretch it, the harder it pulls back. Take a spring that pulls with 10 newtons when stretched 10 centimetres, and 20 newtons at 20 centimetres. At the start of the pull the force is zero. So over the first 10 centimetres the average force is 5 newtons. Energy is force times distance: 5 times 0.1 metre is 0.5 joule. Now stretch to 20 centimetres. The average force is 10 newtons over 0.2 metre. That is 2 joules. Twice the stretch stored four times the energy, because both the distance and the average force doubled. Three times the stretch stores nine times the energy.
+- e.g. A stiffer spring that pulls with 20 newtons at 10 centimetres stores 1 joule there, twice as much as the softer spring.
+- e.g. The rule holds only up to a limit. A spring pulled too far stays long or snaps.
+- e.g. A rubber band does not follow the rule well. The lesson on engines and fridges shows that a rubber band stores energy in a different way.
+- **Robert Hooke, in England, in 1676 and 1678:** Hooke found that a spring stretches in step with the force on it. He first printed the rule as a jumble of letters, to protect his claim while keeping it secret. Two years later he gave the plain Latin: as the stretch, so the force.
+- **Thomas Young, in England, in 1807:** Young showed that the stiffness of a spring comes partly from its shape and partly from its material. He gave each material its own number for stiffness. Engineers use that number every day, and it carries his name.
+### A steel spring stores energy in the gaps between its atoms, which electric forces hold at a set spacing · *defined*
+**Definition:** The atoms of a solid sit at a regular spacing, held there by electric forces. Stretching or squeezing changes the spacing a little and stores energy. Letting go returns it.
 
-One kilogram of water lifted 100 metres stores about 1,000 joules. One kilogram of sugar holds about 17 million joules. That is about 17,000 times as much. A lifted store would need a hill, and a chemical store needs only a bag. A kilogram of petrol holds about 46 million joules. A good lithium battery, as in a phone or an electric car, holds about 0.5 to 0.9 million joules for each kilogram, so petrol holds more than 50 times as much. This is why cars carry heavy batteries, and why aeroplanes still run on fuel. It is also why one dam needs a whole valley of water, and why a power station burns trains of coal. How much a store holds and how fast it can be let out are different things, as an earlier lesson shows.
-- e.g. A 1-tonne car on a 10-metre hill stores about 100,000 joules, and about 2 grams of petrol holds as much.
-- e.g. A dam such as Mettur on the Cauvery river holds enormous energy only because it holds very many tonnes of water high up.
-- e.g. A phone battery of 15 watt-hours holds 54,000 joules and weighs about 70 grams, which is about 0.8 million joules for each kilogram.
-### Draw stored energy against position and you get a landscape in which the force is the steepness · *defined*
-**Definition:** A graph of stored energy against position is called an energy landscape. The force on a thing points downhill on it, and its size is the steepness of the slope.
+What is the force behind a spring's store? Steel is made of atoms, particles far too small to see. They sit in neat rows, about a quarter of a billionth of a metre apart. Electric forces between neighbouring atoms hold them at that spacing. Pull them further apart and the forces pull them back. Push them closer and the forces push them apart. When you stretch a spring, every gap between atoms widens by a tiny amount. The energy you spend is stored in all those widened gaps. Let go and the atoms return to their usual spacing, and the energy comes out as movement. A bent bamboo pole, a diving board and a drawn bow store energy in the same way.
+- e.g. A pole vaulter's pole bends and stores energy, then straightens and lifts the athlete.
+- e.g. An archer at a competition in Shillong draws the bow slowly. The bow gives the energy to the arrow in an instant.
+- e.g. A steel ruler bent a little springs back. Bent too far, the rows of atoms slip and the ruler stays bent.
+- **The Vaisheshika school of India, in the writings of Prashastapada, about 1,500 years ago:** They named a quality of bodies called sthitisthapaka, the tendency to return to the earlier state. A bent branch and a drawn bow both show it. They treated it as a real quality of matter, listed beside speed.
+- **Physicists of the 1900s who studied atoms in solids:** They showed that this springing back is the sum of electric forces between enormous numbers of atoms. The old quality was given a cause that can be measured.
+### Living bodies use springs too: a flea's jump, a kangaroo's hop and your own running step · *defined*
+**Definition:** Many animals store energy in stretchy body parts and release it quickly. A spring can release energy far faster than a muscle can.
 
-Take the lifted weight. For each metre of height the stored energy rises by 10 joules for each kilogram, so on the graph it is a straight sloping line, with a slope of 10 joules per metre. A joule per metre is a newton, so the slope is the weight, 10 newtons. Take the spring. The graph is a bowl-shaped curve. At a stretch of 0.2 metre, the slope is steeper than at 0.1 metre, and the force is twice as big. The force always points downhill, towards lower stored energy. A marble in a bowl rolls down, because that is where the stored energy is lowest. Steeper slopes give stronger forces. So the force and the store are the same fact told in two ways.
-- e.g. A ball on a gentle slope speeds up slowly, and on a steep slope speeds up fast. The steepness of the energy line is the force.
-- e.g. Two atoms in a molecule have an energy landscape with a dip at the usual spacing of the bond. The atoms settle at the bottom of the dip.
-- e.g. A lift of 1 metre lowers a 1-kilogram book's energy by 10 joules, and the slope is 10 joules per metre, which is the book's weight.
-### A thing can rest in a valley, balance on a hilltop or sit on a ledge, and only the first is steady · *defined*
-**Definition:** A thing is in stable balance at the bottom of a dip in the landscape, in unstable balance on a peak, and in neutral balance on a flat. A thing on a ledge halfway down a hill may stay for a long time without being at the lowest place.
+Springs are not only made of steel. A flea is an insect about 2 millimetres long who can jump roughly 100 times their own length. Muscle cannot shorten fast enough for such a jump. The flea has a pad of a rubbery protein called resilin at the base of each back leg. The flea's muscles squeeze the pads slowly and a catch holds them. Then the catch lets go. The pads spring back in about a thousandth of a second and fling the flea into the air. Larger animals use springs to save energy. The long tendons in a kangaroo's legs stretch at each landing and give energy back at the next hop. Your own heel tendon does this at every running step.
+- e.g. Researchers including Miriam Rothschild filmed fleas with very fast cameras in the 1970s and showed that the resilin pad is the spring.
+- e.g. A grasshopper in a ragi field jumps with the same trick, storing energy in the hard springy parts of the back knees.
+- e.g. A dragonfly's wings are hinged with resilin, which gives back almost all the energy of each beat.
+- **Torkel Weis-Fogh, a Danish scientist, in 1960:** Weis-Fogh found resilin in the wing hinges of locusts and dragonflies. He showed that it can be stretched and released with almost no loss of energy. It is among the springiest materials known.
+- **Henry Bennet-Clark, in Britain, in 1967:** Bennet-Clark worked out that a flea's muscles are far too slow for the jump, and that the energy must be stored first. He pointed to the resilin pad as the store.
+### A chemical store is energy held in the way atoms are joined. Food and fuel are chemical stores · *defined*
+**Definition:** Atoms are joined to one another by electric forces. Pulling a join apart takes energy in, and forming a join gives energy out. A fuel together with oxygen stores energy because the new joins give out more than the old joins took.
 
-A marble at the bottom of a bowl returns when pushed, so it is in stable balance. A pencil standing on its point falls with the smallest touch, so it is in unstable balance. A marble on a flat table stays wherever you put it, so it is in neutral balance. A thing can also rest in a small dip high on a hill. It is stable against small pushes, and is not at the lowest place. At Mahabalipuram in Tamil Nadu, a huge round boulder called Krishna's Butter Ball rests on a sloping rock. It is said to weigh about 250 tonnes and has stayed there longer than anyone can say. Friction and the shape where it touches the slope hold it.
-- e.g. A tall stack of steel plates is stable until it leans past a limit, and then it topples all at once.
-- e.g. A boat floats upright, and tips only a little when pushed. Its design makes the upright place a valley.
-- e.g. A ball on top of a hill will roll down with a puff of wind, and the same ball in a small dip near the top will stay.
-### A store waits for a trigger because a hill lies between it and the lower valley, and enzymes lower the hill · *defined*
-**Definition:** The hill between a store and the valley below it is called the activation energy. A trigger gives the small push over the hill. An enzyme is a protein that makes the hill lower, so the change goes faster.
+Sugar looks nothing like a spring, yet sugar stores energy in a similar way. Sugar is made of atoms joined to one another. Electric forces hold each join. To pull a join apart, energy must be put in. When atoms form a new join, energy comes out. When sugar burns, or is used in your body, its atoms and the atoms of oxygen from the air come apart. Then they join again in a new arrangement, as carbon dioxide and water. The new joins are stronger. Forming them gives out more energy than was spent on breaking the old ones. The difference comes out as heat and movement. That difference is the chemical store. So the store belongs to sugar and oxygen together, and not to sugar alone.
+- e.g. Firewood, cooking gas, petrol and coal are chemical stores. Each needs oxygen from the air to give out its energy.
+- e.g. A candle under an upturned glass tumbler goes out when the oxygen runs low, though plenty of wax is left. Only a grown-up should light a candle.
+- e.g. A cell in a battery is also a chemical store. Its atoms are rearranged as it runs, and the energy comes out as electric current.
+- **Chemists before about 1780, such as Georg Stahl in Germany:** They taught that anything that burns holds a substance called phlogiston, which leaves in the flame. The store was thought to sit in the fuel alone. This fitted what people saw, since ash is lighter than wood.
+- **Antoine Lavoisier and Marie-Anne Paulze Lavoisier, in France, in the 1770s and 1780s:** They weighed everything, including the air. Burning turned out to be a joining with oxygen. Marie-Anne Paulze Lavoisier drew the apparatus, kept the records and translated the English papers that her husband could not read.
+### Chemical stores can be counted: a gram of sugar holds about 17 kilojoules, and a gram of ghee about 37 · *defined*
+**Definition:** The energy of a food or fuel is found by burning a weighed sample and measuring the heat. It is given in kilojoules for each gram.
 
-Sugar and oxygen sit together in a kitchen for years and do not react. There is a valley far below them, where carbon dioxide and water sit. But a hill lies between. A flame gives a push over the hill, and then the sugar burns. In 1889, Svante Arrhenius showed that heat helps because the hotter the particles, the more of them can climb the hill. Cells need the change to happen at body temperature. They use enzymes, which are proteins that fit the sugar and make the hill lower, so the change can go on at 37 degrees. Enzymes can make reactions go from thousands to many trillions of times faster. The sugar's store is still the same size, and the enzyme only changes how long it waits.
-- e.g. A match, a spark and a lighter all give the small push that lights a heap of firewood and releases a store much larger than they put in.
-- e.g. The enzyme catalase in your cells and in a potato breaks down hydrogen peroxide, and one molecule of it can do this up to tens of millions of times each second.
-- e.g. A diamond sits in a dip with a hill so high that it does not turn to graphite in any human time, as the lesson on phase maps says.
-- **Eduard Buchner, in Germany, in 1897:** Buchner showed that a juice squeezed out of yeast cells, with no living cell in the juice, could still turn sugar to alcohol. Until then many thought only a living cell could do this. The juice held enzymes, which work outside the cell too, and he received the Nobel Prize in Chemistry in 1907.
-### A bound thing has less stored energy than a free one, and leaving the Earth costs about 62 million joules for each kilogram · *defined*
-**Definition:** If we count the zero of gravity's store at an infinite distance, every thing held by the Earth has a negative store. The energy needed to escape is the energy to climb back up to zero.
+How big is a chemical store? Scientists burn a weighed pinch of food inside a closed steel pot surrounded by water. They measure how much the water heats up. A gram of raw rice gives about 15 kilojoules. A gram of sugar gives about 17. A gram of ghee or coconut oil gives about 37. A gram of petrol gives about 46. So a teaspoon of sugar, about 5 grams, holds 85 kilojoules, which is 85,000 joules. Compare that with lifting. If every joule went into lifting a 50-kilogram person, one teaspoon of sugar could raise her 170 metres. That is higher than a 50-storey building. A real body is less thrifty. Only about a quarter of the energy from food becomes movement, and the rest becomes heat.
+- e.g. One grain of rice weighs about 25 milligrams and holds close to 375 joules. That would lift a 1-kilogram packet about 37 metres.
+- e.g. Food packets also use an older unit, the kilocalorie. One kilocalorie is about 4.2 kilojoules.
+- e.g. Ghee holds more than twice the energy of the same weight of sugar, which is why a little ghee keeps a person going for long.
+### Kilogram for kilogram, a chemical store holds thousands of times more than a store of height · *defined*
+**Definition:** The energy a store holds in each kilogram decides how much of it a job needs. Fuels and foods hold thousands of times more in each kilogram than lifted water does. Batteries come in between.
 
-To lift a kilogram 100 metres costs about 1,000 joules, since 10 times 1 times 100 is 1,000. But the Earth's pull weakens with distance, so the rule of 10 times height fails far up. To go all the way out and never return, each kilogram needs about 62.6 million joules. That is about 62,000 times the cost of a lift of 100 metres. A thing given that much movement energy at the surface is going at 11.2 kilometres each second, which is the escape speed. In this choice of zero, a bound thing has a negative number, and a free thing zero. India's Chandrayaan-3 spacecraft landed near the Moon's south pole on 23 August 2023, after long burns that climbed out of the Earth's store step by step.
-- e.g. A satellite in orbit is bound, so its total store is negative. Giving it more energy lifts it to a higher orbit.
-- e.g. Aditya-L1, India's mission to study the Sun, launched on 2 September 2023, with Nigar Shaji of Tamil Nadu as its project director.
-- e.g. Moving a kilogram to a high orbit of about 36,000 kilometres, where weather satellites sit, takes much more energy than a low orbit.
-### Electric stores: pulling opposite charges apart stores energy, in a camera flash and in a thundercloud · *defined*
-**Definition:** Electric charges of opposite sign pull on each other. Holding them apart stores energy, as a lifted stone does with gravity. A device that stores charge apart is a capacitor.
+Put the stores side by side. A kilogram of water lifted 100 metres stores 1,000 joules. A kilogram of sugar holds 17 million joules. The sugar holds 17,000 times as much. This one comparison explains a great deal. A dam must hold back a whole valley of water to run a city, because each kilogram of lifted water holds so little. A scooter runs all week on a few litres of petrol, because each kilogram holds 46 million joules. A battery holds less than fuel. A good lithium battery, the kind in a phone, holds between half a million and one million joules in each kilogram. That is about 50 times less than petrol. So electric cars carry very heavy batteries, and aeroplanes still burn fuel.
+- e.g. A 1-tonne car parked on a hill 10 metres high stores 100,000 joules. About 2 grams of petrol hold as much.
+- e.g. The Mettur dam on the Kaveri holds huge energy only because it holds an enormous weight of water high up.
+- e.g. How much a store holds and how fast it can give the energy out are separate questions. A battery can give its energy out very fast, which a dam cannot.
+### Draw stored energy against position and you get a landscape of hills and dips. Things are pushed downhill on it · *defined*
+**Definition:** A graph of stored energy against position is called an energy landscape. The force on a thing points towards lower stored energy, and the force is stronger where the slope is steeper.
 
-The electric force is like gravity in one way. It stores energy when two things that attract are pulled apart. Rub a plastic comb on dry hair and it takes charge. Pull it away, and it holds energy that can lift small scraps of paper. A capacitor is a part that stores charge on two plates close together. A camera flash uses a capacitor to store a few joules and then let them go in about a thousandth of a second, as a bright flash. In a thundercloud, wind carries ice and water apart until the cloud holds a huge charge. A lightning flash lets out about a billion joules, roughly the electricity that a typical Indian home uses in some months. Unlike gravity, electric forces can push as well as pull.
-- e.g. A phone charger plugged into a socket holds a small charge on its capacitor, which is why a spark may jump when you unplug it.
-- e.g. The balloon rubbed on hair and held against a wall stays there, held by the pull between opposite charges.
-- e.g. Tall buildings carry a lightning conductor to guide a flash safely to the ground.
-### A living cell keeps a dam made of charge and a rechargeable battery called ATP · *defined*
-**Definition:** ATP is a small molecule that works as a rechargeable store in every cell we know. A cell charges it using a store of protons held behind a membrane, like water behind a dam.
+A drawing can show a store at a glance. Draw position along the bottom of a page and stored energy up the side. For a lifted weight, the line slopes up steadily. Each metre higher adds 10 joules for each kilogram. For a spring, the line is shaped like a bowl. The store is lowest at the spring's natural length and rises on both sides. Such a drawing is called an energy landscape. It works like real ground. A marble in a real bowl rolls downhill towards the lowest spot. In the same way, the force on anything points towards lower stored energy. Where the line is steep, the force is strong. Where the line is flat, there is no force at all. So the slope of the landscape tells you the force.
+- e.g. On the bowl-shaped line of a spring, the slope at twice the stretch is twice as steep. That matches the spring pulling twice as hard.
+- e.g. Two atoms joined together have a landscape with a dip at their usual spacing. They settle at the bottom of the dip.
+- e.g. The line for a lifted 1-kilogram weight rises 10 joules for each metre. That slope is the weight itself, 10 newtons.
+### A thing can rest in a valley, balance on a hilltop, or sit in a small dip high on a slope · *defined*
+**Definition:** At the bottom of a dip a thing is in stable balance: pushed a little, it returns. On a peak it is in unstable balance: pushed a little, it leaves. A thing in a small dip high up is steady for now, though a lower place exists.
 
-Inside each cell, ATP molecules hold energy in one of their joins. When a cell needs energy, an ATP molecule gives up part of its store and becomes ADP. The cell then recharges it. A person recycles about their own body weight of ATP each day. To recharge, the cell does something like a dam. Inside special parts called mitochondria, food's energy pumps tiny charged particles called protons across a membrane. They gather on one side. When they run back through a tiny machine called ATP synthase, they turn it like a wheel, and it joins ADP and a phosphate to make ATP. This machine turns about 100 times each second, and was first seen spinning, slowly, under a microscope in 1997. So the cell stores energy in a height of charge.
-- e.g. A runner's muscles use up their small supply of ATP in a few seconds, and recharge it again and again from food and oxygen.
-- e.g. A plant's chloroplasts make ATP in a similar way, with sunlight doing the pumping.
-- e.g. In 1966, André Jagendorf and Ernest Uribe soaked plant cell parts in acid and then moved them into a basic liquid. This made a store like a dam, and the parts made ATP in the dark.
-- **Peter Mitchell, in Britain, from 1961:** Mitchell proposed that cells store energy as a dam of charge across a membrane. Most biochemists expected an unseen chemical step to do the job, and searched for it for years without success. Mitchell, who left his university post because of ill health, worked in a small private laboratory in Cornwall. Experiments slowly backed his idea, and he received the Nobel Prize in Chemistry in 1978.
-- **Hiroyuki Noji, Kazuhiko Kinosita and colleagues, in Japan, in 1997:** They fastened a tiny fibre to one part of a single ATP synthase and saw it turn under a microscope. This was the first time anyone watched a single molecular machine turn like a wheel.
-### Engineers trade stores: counterweights in lifts, brakes that charge a line, and water pumped uphill · *defined*
-**Definition:** Because stores of different kinds can be swapped, engineers move energy from one store to another to save work. Counterweights, regenerative brakes and pumped storage are examples.
+Where can a thing stay still on an energy landscape? Only where the ground is flat, because a slope means a force. There are three such places. Put a marble in a steel bowl. Push it a little and it rolls back. The bottom of a dip is a steady resting place. Now try to stand a pencil on its point. The smallest touch sends it over. A hilltop is flat for an instant, but it is not steady. The third place is the interesting one. A thing can sit in a small dip high on a slope. It is steady against small pushes, yet a much lower valley lies beyond the rim. At Mahabalipuram in Tamil Nadu, a huge round boulder called Krishna's Butter Ball rests like this on a sloping rock.
+- e.g. Krishna's Butter Ball is said to weigh roughly 250 tonnes. It has stayed on its slope for longer than anyone has recorded.
+- e.g. A tall stack of steel plates is steady until it leans past a certain point. Then it topples all at once.
+- e.g. A fishing boat at Kovalam tips a little in a wave and comes back upright. The boat is shaped so that upright is the bottom of a dip.
+### A store waits because a small hill stands between it and the lower valley. A trigger pushes it over · *defined*
+**Definition:** The hill between a store and the lower valley is called the activation energy. A trigger is a small push that carries the store over the hill. After that, far more energy comes out than the trigger put in.
 
-A lift in a block of flats has a heavy block on the other end of its cable, called a counterweight, about as heavy as the empty car plus about half its load. When the car goes up, the counterweight goes down. The motor needs to lift only the difference, so it can be small. A bow stores energy slowly as the string is drawn, and gives it back fast to an arrow. An old catapult called a trebuchet drops a heavy block to throw a stone. On electric trains, when the driver brakes, the motors act as generators and send current back to the line. Delhi Metro reports that such braking saves roughly a quarter to a third of the energy its trains would otherwise use. Water is pumped uphill at night and let down again by day, as at Kadamparai in the hills of Tamil Nadu.
-- e.g. An old sash window has a hidden weight on a cord, so a light push opens it and it stays where it is put.
-- e.g. A cycle that coasts down a slope turns height into speed, and a rider who pedals up the next hill turns speed into height.
-- e.g. A trebuchet swings a stone as the weight falls, and the range depends on how high the weight is lifted.
-### Old ideas about stored energy: natural place in Greece, a tendency to spring back in India, and dead force in Europe · *idea*
-**Definition:** Before the word potential energy, people in India, Greece and Europe had names for the same facts. Their ideas are views of the world, set out before the sums existed.
+Sugar can sit in a jar in the air for years. A far lower valley is waiting, where its atoms and oxygen have become carbon dioxide and water. Why does sugar not go there? A hill stands in the way. Before the atoms can form new joins, some old joins must be loosened, and that takes energy. This hill is called the activation energy. Sugar in a jar sits in a small dip behind it. A trigger is a small push over the hill. A spark is a trigger for cooking gas. Once a little gas burns, its heat pushes the next lot over the hill, and the burning keeps itself going. Heat helps in general. In a hotter substance, more of the particles move fast enough to climb the hill.
+- e.g. One match can light a heap of firewood that gives out many thousands of times the energy of the match. Only a grown-up should light it.
+- e.g. A diamond is carbon in a small dip with a very high hill around it. A diamond does not turn to graphite in any human lifetime, as the lesson on phase maps tells.
+- e.g. Milk kept in the fridge spoils slowly, because fewer particles in cold milk can climb the hills of the spoiling reactions.
+- **Svante Arrhenius, in Sweden, in 1889:** Arrhenius explained why a small rise in temperature speeds a reaction a great deal. Only particles with enough energy can cross the hill, and heating raises their number steeply. He gave a formula that chemists still use.
+- **Henry Eyring in the United States and Michael Polanyi in Britain, in 1935:** They described the top of the hill itself. At the top, the atoms are in a strained arrangement that lasts less than a millionth of a millionth of a second. Their account lets chemists work out the height of a hill.
+### Living cells lower the hill with enzymes, so food gives up its store gently at body temperature · *defined*
+**Definition:** An enzyme is a protein made by a living cell that lowers the hill for one particular reaction. The reaction then runs fast without a flame. The size of the store is not changed.
 
-The Vaisheshika thinkers of India listed three kinds of impressions left in a body. One is speed, called vega, and one is the tendency of a thing to spring back to its shape, called sthitisthapaka. Greek thinkers said that heavy things fall because they seek their place. In Europe in the 1600s, Gottfried Leibniz spoke of a living force in a moving thing and a dead force in a thing held up, which is waiting. He was close to the idea of stored energy and kinetic energy. Each view saw that a held-up or bent thing has a power to act, but none had the sums for it. We now call that power stored energy, and give it a number.
-- e.g. A bent bamboo shoot in the monsoon wind is described in many Indian languages by a word for springing back.
-- e.g. Heraclitus, in Greece, saw the bow and the lyre as a harmony of pulls, a tension held between opposite directions.
-- e.g. Leibniz's living force is close to what we now call energy of movement, and his dead force is close to what we call stored energy.
-- **The Vaisheshika school of India:** A body can hold, within itself, a tendency to return to its form. This tendency is a quality of the body, like weight or colour, and a bent bow shows it.
-- **Aristotle, in Greece, in the 4th century BCE:** Each kind of thing has a natural place. A stone falls because it belongs lower down. The pull is in the stone, so the question of what the stone and the Earth do together does not arise.
-- **Gottfried Leibniz, in Germany, in the 1690s:** There is a living force, proportional to mass times the square of speed, in things that move. There is also a dead force in things that are held back but ready to move. He saw that the dead force turns into living force as a held weight falls.
+A flame gets sugar over its hill by great heat. A living body cannot work that way. Your cells release the store in sugar at 37 degrees Celsius. They do it by making the hill lower. A cell builds large molecules called enzymes. Each enzyme has a pocket that fits one kind of molecule. The pocket holds the molecule and strains its joins in just the right way. The joins then loosen with much less energy than before. With a lower hill, the reaction runs at body temperature. An enzyme can make a reaction thousands of times faster, and some speed their reaction many million times. The enzyme is not used up. The store itself is exactly the same size. Only the wait is shorter.
+- e.g. Chew a piece of plain idli for a full minute and it begins to taste faintly sweet. An enzyme in your saliva is cutting starch into sugars.
+- e.g. The enzyme catalase, in your cells and in a potato, breaks up a harmful chemical. One catalase molecule can deal with millions of molecules each second.
+- e.g. Curd sets because bacteria in the starter use their enzymes on the sugar in milk.
+- **Louis Pasteur, in France, in the 1860s:** Pasteur held that turning sugar into alcohol is an act of life and needs whole, living yeast cells. Every experiment of his time agreed, because nobody had got the change to happen without live yeast.
+- **Eduard Buchner, in Germany, in 1897:** Buchner ground yeast with sand and pressed out a juice with no living cells in it. The juice still turned sugar into alcohol. The work was being done by enzymes, which also act outside a cell. He received the Nobel Prize in Chemistry in 1907.
+### Leaving the Earth for good costs about 62 million joules for every kilogram · *defined*
+**Definition:** The Earth's pull grows weaker with distance, so the rule of 10 joules for each kilogram and metre fails far away. To escape completely, each kilogram needs about 62 million joules, which means a speed of about 11.2 kilometres each second.
+
+Come back to the store of height and take it as far as it will go. How much energy does it take to lift a kilogram away from the Earth for ever? The rule of 10 joules a metre would give an endless answer. But the Earth's pull weakens as you go out. Twice as far from the Earth's centre, the pull is only a quarter as strong. So the total is not endless. It comes to about 62 million joules for each kilogram. A thing thrown upward with that much energy of movement would never fall back. Its speed would be 11.2 kilometres each second. This is called the escape speed. It is why a rocket is nearly all fuel, with a small spacecraft on top.
+- e.g. Chandrayaan-3 landed near the Moon's south pole on 23 August 2023. It first went round the Earth in wider and wider loops, climbing out of the Earth's store in stages.
+- e.g. Aditya-L1, India's mission to study the Sun, was launched on 2 September 2023. Its project director was Nigar Shaji, an engineer from Tamil Nadu.
+- e.g. Physicists who put the zero far away say that everything on the Earth has a store of minus 62 million joules a kilogram. To escape is to climb up to zero.
+### Electric stores: pulling opposite charges apart stores energy, in a rubbed comb and in a thundercloud · *defined*
+**Definition:** There are two kinds of electric charge, called positive and negative. Opposite charges pull on each other. Holding them apart stores energy, as holding a stone away from the Earth does.
+
+Electric forces can store energy directly as well. Everything is made of tiny charged particles of two kinds, called positive and negative. Opposite kinds pull on each other. Usually the two are evenly mixed, and nothing shows. Rub a plastic comb through dry hair. Some negative charge moves on to the comb. Now the charges are held apart, and that arrangement stores energy. The comb can lift scraps of paper with it. A thundercloud does this on a vast scale. Inside the cloud, bits of ice and soft hail strike one another and carry opposite charges to the top and the bottom. The store grows until the air can hold it back no longer. A lightning flash lets out about a billion joules in a moment.
+- e.g. A nylon shirt pulled off on a dry winter night in Delhi crackles with tiny sparks. Each spark is a small electric store letting go.
+- e.g. A camera flash holds a few joules on two metal sheets set very close together. Such a part is called a capacitor. It gives the energy out in about a thousandth of a second.
+- e.g. Tall buildings carry a metal rod and strip that lead a lightning flash safely into the ground. In a thunderstorm, stay indoors and away from trees.
+- **Benjamin Franklin, in North America, around 1750:** Franklin proposed that lightning is the same thing as the spark from a rubbed object, only far larger. He suggested pointed metal rods to protect buildings, and they worked.
+- **Scientists who study thunderstorms today:** They agree that colliding ice and soft hail separate the charge. They still do not fully know how a flash gets started. The electric force measured inside clouds seems too weak to break down the air.
+### Every living cell carries a tiny rechargeable store called ATP, and uses it for almost everything it does · *defined*
+**Definition:** ATP is a small molecule found in every known living cell. One of its joins gives up energy easily. A cell spends ATP to do its work and then recharges it, over and over.
+
+Food holds a large store, far too large to spend in one go. A cell needs small change. So the cell moves energy from food into a small molecule called ATP. ATP has a tail of three parts. Removing the last part releases a small, handy amount of energy. The cell uses it to tighten a muscle, build a protein or send a signal along a nerve. What is left is called ADP. The cell then uses energy from food to fix the third part back on, and the ATP is ready again. Each ATP molecule is spent and recharged about a thousand times a day. In one day, a person recharges about their own body weight of ATP.
+- e.g. A sprinter's leg muscles hold only enough ATP for a few seconds. The muscle cells recharge it all through the race.
+- e.g. A firefly's glow, a mimosa leaf folding and a bacterium swimming are all paid for with ATP.
+- e.g. Every known living being, from a banyan tree to a bacterium, uses this same molecule. That is one sign that all life on the Earth is one family.
+- **Karl Lohmann, in Germany, and Cyrus Fiske and Yellapragada Subbarow, in the United States, in 1929:** Both groups found ATP in muscle in the same year. Subbarow had come from Bhimavaram in today's Andhra Pradesh. He later led work on several important medicines, and he received little recognition in his lifetime.
+- **Fritz Lipmann, in 1941:** Lipmann proposed that ATP is the common carrier of energy in all cells, linking the reactions that release energy to those that need it. This is the accepted account today.
+### A cell recharges ATP with a dam: it crowds charged particles behind a thin skin and lets them run back through a tiny turbine · *defined*
+**Definition:** Cells use the energy of food or sunlight to push protons across a membrane. The crowd of protons on one side is a store, like water behind a dam. The protons flow back through a molecule called ATP synthase, which turns and makes ATP.
+
+How does a cell recharge its ATP? With something very like a dam. Inside most of your cells are small parts called mitochondria. Each has a thin inner skin, called a membrane. The energy from food is used to push tiny positively charged particles, called protons, across this membrane. They pile up on one side. A crowd of charge held on one side is a store, as water held behind a dam is. The protons can get back through only one kind of gate. The gate is a molecule called ATP synthase. As protons stream through it, part of the molecule spins, roughly 100 turns each second. Each turn presses the third part back on to three ADP molecules. Green leaves do the same, with sunlight doing the pushing.
+- e.g. A crowd of protons made with acid alone, in the dark, is enough for parts of a spinach cell to make ATP. This was shown in 1966.
+- e.g. In 1997 Hiroyuki Noji, Kazuhiko Kinosita and their team in Japan fixed a tiny glowing rod to one ATP synthase molecule. Under a microscope they watched the rod go round.
+- e.g. Bacteria keep the same kind of dam across their own outer membrane.
+- **Most biochemists of the 1950s and 1960s:** They expected that some energy-rich chemical carried energy from food to ATP. They searched for that chemical for about twenty years and never found it.
+- **Peter Mitchell, in Britain, from 1961, with Jennifer Moyle:** Mitchell proposed that no such chemical exists and that the store is a crowd of protons across a membrane. Ill health had made him leave his university. He and Moyle tested the idea in a small private laboratory in Cornwall. Experiments slowly proved them right, and Mitchell received the Nobel Prize in Chemistry in 1978.
+### Engineers save effort by moving energy from one store to another: lift counterweights, train brakes and water pumped uphill · *defined*
+**Definition:** Energy can be moved between stores. A machine that puts spare energy into a store, and takes it out when needed, wastes less.
+
+Engineers set one store against another. A lift in a block of flats hangs from a cable, with a heavy block called a counterweight on the other end. When the lift car goes up, the counterweight comes down. The store that one loses, the other gains. The motor supplies only the difference, so it can be small. Electric trains do something similar when they slow down. The motors are run backwards as generators. The train's energy of movement becomes electric current and goes back into the overhead wire for other trains. Power companies do it on a grand scale. At night, when electricity is spare, they pump water up to a high lake. By day the water runs down through turbines. Kadamparai in the Anamalai hills of Tamil Nadu works this way.
+- e.g. Delhi Metro has reported that braking of this kind gives back roughly a third of the energy its trains draw.
+- e.g. An old well sweep, still seen in some villages, has a stone tied to the short end of a long pole. The stone's store helps to raise the full bucket.
+- e.g. A cyclist coasting down from Yercaud turns height into speed. Pedalling up the next rise turns speed back into height.
+### Before the sums existed, thinkers in India, Greece and Europe had their own accounts of a thing that waits · *idea*
+**Definition:** Long before the term potential energy, people noticed that a raised or bent thing holds a power to act. Their accounts are views reached by reasoning, without measured numbers.
+
+People saw stored energy long before anyone could count it. The Vaisheshika thinkers of India listed qualities that a body can carry. One was vega, the quality that keeps a moving thing moving. Another was sthitisthapaka, the quality that makes a bent thing spring back. In Greece, Aristotle said a raised stone falls because heavy things belong at the ground. Heraclitus, another Greek, pointed to the bow. A strung bow looks still, he said, yet it is two pulls held against each other. In Europe in the 1690s, Gottfried Leibniz named two forces. A moving thing has living force. A weight held up has dead force, which presses and waits. He saw that dead force becomes living force when the weight falls. That is very close to today's stored energy and energy of movement.
+- e.g. Leibniz's living force was the mass times the speed times the speed. Today's energy of movement is exactly half of that.
+- e.g. Heraclitus compared the bow with the lyre, a stringed instrument. In both, a steady shape hides a strong pull.
+- e.g. A bamboo bending in the monsoon wind at Wayanad and springing back is the kind of sight the Vaisheshika thinkers had in mind.
+- **The Vaisheshika school of India:** A body can carry within it a tendency to return to its earlier form. This is a quality of the body, as colour and weight are. A drawn bow shows it.
+- **Aristotle, in Greece, in the 4th century BCE:** Each kind of thing has a natural place, and a stone falls because it belongs lower down. The cause lies in the stone alone. So the question of what the stone and the Earth do together never comes up.
+- **Gottfried Leibniz, in Germany, in the 1690s:** A moving thing has living force, and a held weight has dead force. Dead force turns into living force in a fall. He argued for years with followers of Descartes and Newton over which quantity nature really keeps.
 
 ## Mostly agreed
-- Cells recharge ATP using a dam of protons across a membrane, which works like a store of height made of charge. *How we know:* In 1966, André Jagendorf and Ernest Uribe placed plant cell parts first in an acid liquid and then moved them to a basic one. This made a difference of acidity across their membranes, and the parts made ATP in the dark with no food or light. The result matched Peter Mitchell's idea and was one of the experiments that turned the scientists who doubted him.
-- A flea's jump is powered by a spring made of the protein resilin, and not by muscle alone. *How we know:* In the 1970s, Miriam Rothschild and her colleagues filmed fleas jumping with a very fast camera. The flea's legs moved too quickly for muscle to be the only source of power. The film and the study of the resilin pad showed that the spring stores energy slowly and lets it out in a very short time.
-- To leave the Earth for good, each kilogram needs about 62.6 million joules, which is an escape speed of about 11.2 kilometres each second. *How we know:* Spacecraft that have gone beyond the Earth, from the Soviet Luna 1 in 1959 to many missions since, have all been given about this speed, and have left. The number comes from the Earth's mass and size, which were measured long before rockets existed.
+- A crowd of protons across a membrane is enough to make ATP, with no light and no food. *How we know:* In 1966 André Jagendorf and Ernest Uribe soaked parts of spinach cells in an acid liquid. Then they moved them to a liquid of the opposite kind. That alone crowded protons on one side of the membranes. The cell parts made ATP in complete darkness. This was one of the experiments that won over the scientists who had doubted Peter Mitchell.
+- A flea's leg moves too fast for muscle to be driving it directly. *How we know:* In the 1970s Miriam Rothschild and her colleagues filmed jumping fleas with cameras taking thousands of pictures each second. The legs straightened in about a thousandth of a second. No muscle shortens that fast. The films showed the resilin pad squeezed beforehand and springing back at the jump.
+- A spacecraft given about 11.2 kilometres each second does not come back. *How we know:* In 1959 the Soviet spacecraft Luna 1 became the first made object to leave the Earth for good. Every spacecraft sent to the Moon and the planets since has needed about the same speed. The figure had been worked out long before, from the Earth's measured mass and size.
+- The energy that comes out of a fall does not depend on the path, to within the tiny amount taken by rubbing. *How we know:* Clockmakers have relied on this for more than three centuries. A pendulum clock keeps time because the bob gets back, at every swing, the energy of movement it had before. Careful pendulums swinging in jars with the air pumped out lose so little that they swing for days.
 
 ## How we found out
-**Gottfried Leibniz, Julius Robert Mayer, Hermann von Helmholtz, William Rankine, George Green, Lord Kelvin, About 1690 CE to 1853 CE.** In the 1700s, many thinkers saw that a moving thing seems to lose its power when it hits the ground and stops. Gottfried Leibniz had called the power of a held-up weight a dead force and that of a moving thing a living force. It was believable that the living force simply vanished in a crash, since nothing seemed to remain. In 1842 the German doctor Julius Robert Mayer argued that such forces change into one another and are never lost. He was ignored for years and was badly affected by the neglect. In 1847 the young physician Hermann von Helmholtz wrote the idea out in a long paper, with sums. In 1853 William Rankine in Glasgow named the stored part potential energy. In 1828, a miller from Nottingham, George Green, had already used the word potential for a mathematical tool, in a book he paid to print himself. The young William Thomson, later Lord Kelvin, found it in 1845 and made it known.  
-*What people believed before:* That the power of a lifted or moving thing is used up and gone when it lands.
+**Gottfried Leibniz, Émilie du Châtelet, Julius Robert Mayer, Hermann von Helmholtz, William Rankine, About 1690 CE to 1853 CE.** Drop a ball of wet clay and it lands with a thud and lies still. For a long time people believed that the power of a moving or raised thing is simply used up. It was easy to believe, because after the thud nothing seemed to be left. In the 1690s Gottfried Leibniz argued that a held weight has a waiting force, which turns into a living force as the weight falls. Émilie du Châtelet in France gathered the evidence for him in the 1730s. She pointed to brass balls dropped into soft clay. A ball that hit twice as fast sank four times as deep. Something was being kept, and it could be counted. In 1842 the German doctor Julius Robert Mayer argued that such powers only change form and are never lost. He was ignored for years. In 1847 Hermann von Helmholtz set the idea out with sums. In 1853 William Rankine in Glasgow named the waiting part potential energy.  
+*What people believed before:* That the power of a raised or moving thing is used up and gone when it lands. It was believable because the thing stops, and the heat it leaves behind is too slight to notice.
 
 ## Challenging perspectives
-- **Gravity is not a force at all, so a lifted stone has no force behind its stored energy.** (Albert Einstein's general theory of relativity, from 1915, held by most physicists today.; *debated*)  
-  For: In Einstein's theory, a falling stone follows the straightest path through bent space and time, and is not pulled. This explains the orbit of Mercury and the bending of starlight, which Newton's pull does not.  
-  Against: Many physicists expect gravity to have a force carrier, called the graviton, as the other forces do. Nobody has found one, and no theory that joins gravity with quantum physics has yet been accepted. The idea of stored energy in height keeps working well near the Earth either way.
-- **A stretched rubber band stores energy in the same way as a stretched steel spring.** (Many school books, which treat both as springs.; *rejected*)  
-  For: Both pull back when stretched, give out energy when released and obey rules of the same kind for small stretches.  
-  Against: In steel, the stretch pulls atoms apart. In rubber, the long chains of the material prefer to be tangled, and stretching straightens them, which is less likely. Most of the pull comes from this preference for chance, and rubber warms when stretched and cools when released.
+- **Gravity is not a force at all, so a lifted stone has no force behind its store.** (Albert Einstein, in his general theory of relativity of 1915, which most physicists accept; *debated*)  
+  For: In Einstein's account, a falling stone is not pulled. It follows the straightest path through space and time, which the Earth has bent. This explains a slow drift in the path of the planet Mercury, and the bending of starlight. Newton's pull explains neither.  
+  Against: For a stone and a hill, both accounts give the same joules. Many physicists also expect gravity to be carried by a particle, as the other forces are. Nobody has found one. No accepted theory yet joins gravity with the physics of the very small.
+- **A stretched rubber band stores energy in the same way as a stretched steel spring.** (Many school books, which treat both simply as springs; *rejected*)  
+  For: Both pull back when stretched, and both give energy out when released. For small stretches the sums look alike.  
+  Against: In steel, stretching draws atoms apart. Rubber is made of long tangled chains, and stretching straightens them. The chains return to a tangle mostly because there are far more ways to be tangled than straight. That is why rubber heats up when stretched quickly and cools when let go.
+- **The energy of a lifted stone is stored inside the stone.** (Everyday speech, and many school books that say an object 'has' potential energy; *debated*)  
+  For: It is handy. The sum uses only the stone's mass and height, and the stone is what moves when the store is released.  
+  Against: The same stone far from any planet would hold no such store. The store belongs to the stone and the Earth together. Many physicists go further and say the energy sits in the space between them, in what they call a field. Where exactly the energy of gravity sits is not settled.
 
 ## Roots
-You have counted the stores of height and stretch and followed them to the forces behind. Now we ask what a store that depends on a place and not a road tells us about ourselves and the world.
+You have counted the stores of height, stretch and food, and followed each to the force behind it. Now we ask what a store that belongs to a place, and not to a road, tells us about ourselves and the world.
 
-**Deep truth.** In the Nail Pendulum test, the bob should swing down, meet a pencil that shortens its thread, and climb to nearly the same height as it started. The road changed, and the climb did not. So the stored energy of height belongs to a place, and not to the road the thing took to get there. A dragged book is different, because a longer road costs more and the extra cannot be got back.  
-*Habit it breaks:* We say a thing 'has' so much energy, as if it were a bag the thing picked up along its journey. The test shows that the stored energy of height depends only on where the thing now is.  
-*Evidence:* In the Nail Pendulum test, the bob should rise to about the same height with the pencil in two or three different places. If your bob fell a little short each time, that is the air and the thread taking a small share.
+**Deep truth.** In the Nail Pendulum test, the bob should climb to nearly its starting height wherever the pencil catches the thread. The road changed, and the height did not. So the stored energy of height belongs to where the bob is, and not to the road the bob took. A dragged book is different. A longer road costs more, and the extra never comes back.  
+*Habit it breaks:* We say a thing 'has' energy, as if energy were something gathered along the way and carried in a bag. The test shows that the store of height depends only on where the thing is now, together with the Earth.  
+*Evidence:* In the Nail Pendulum test, the bob should rise to about the same height with the pencil in two or three different places. If your bob stopped a little short each time, the air and the thread took a small share.
 
-- *who am i:* Some of what you hold, such as the height you stand at, depends only on where you are now. Some depends on the road you took, as heat does after a long rub. Both are in you, and neither tells the whole story of who you are.
-- *what is life:* A living being holds stores of height, stretch, food and charge, and keeps them charged from outside, as a cell charges its dam of protons. Life is a way of keeping stores topped up and letting them fall slowly, by steps, behind small hills that enzymes can lower.
-- *what is this world:* The world rolls down an energy landscape and comes to rest in dips and not at the bottom. A boulder, a diamond and a seed are each in a dip, with a hill around them. A trigger or an enzyme can take them over, and then the stored energy comes out.
+- *who am i:* The energy of your height belongs to you and the Earth together. The energy in your lunch belongs to the food and the oxygen you breathe together. So the stores you call yours are arrangements that you share with what is around you. Take the surroundings away and the stores are gone.
+- *what is life:* A living being holds stores of height, stretch, food and charge, and keeps refilling them from outside. A cell fills its dam of protons from food or sunlight. Life lets its stores run down slowly, behind small hills that enzymes lower just enough.
+- *what is this world:* The world does not roll straight to the bottom. A boulder, a diamond and a seed each sit in a small dip, with a rise around them. Most of what we see around us is waiting in such dips. That is why the world holds so many lasting shapes.
 
-A store is a place on a landscape and not a thing that a body carries. Move a weight to the same height by any road that does not rub, and its store is the same. Things settle into dips and wait there behind hills, and a small push at the right time can release a great deal. This is a plain finding about forces, and it points somewhere. Whatever waits is a pattern of a place and the forces around it, and not a lump of energy inside. Many sages taught that things return to their nature, and some scientists see only a useful bit of arithmetic. Both views are given below.
+A store turned out to be an arrangement, and not a substance that a body carries. Lift a weight to one height by any road that does not rub, and the store is the same. A store also belongs to a pair, such as stone and Earth, or sugar and oxygen. So what waits in the world is a pattern of places and forces. Many sages taught that great things lie unseen in small ones. Some physicists say stored energy is only a useful number. Both views are given here.
 
-- **Chandogya Upanishad 6.12:** Uddalaka asks Svetaketu to break open a banyan fruit and then break one of the tiny seeds inside. He finds nothing to see, and is told that from this fine essence, which he cannot see, the great banyan tree stands. (A seed is a store that waits in a dip behind a small hill. The lesson's science gives the plain picture: a store is a pattern of forces, and nothing can be seen in it before it is let go.)
-- **Heraclitus, fragment 51, Diels and Kranz numbering:** People do not understand how what pulls apart agrees with itself, like the tension of the bow and the lyre. (A drawn bow is two pulls held against each other, and the energy stored is the tension between them. The lesson shows that a store always has a force and an arrangement held apart.)
-- **Tao Te Ching, chapter 40:** Returning is the movement of the Way. (The pendulum returns to its height, and a spring returns to its shape. The lesson's science shows that this return is the work of a force that has a store.)
-- Science (settled): The stored energy of a height, a spring and a chemical all come from forces that give back everything done against them, whichever way the thing went.
+- **Chandogya Upanishad 6.12:** Uddalaka asks his son Shvetaketu to break open a banyan fruit, and then one of the tiny seeds inside. The son sees nothing there. His father tells him that from this fine essence, which he cannot see, the great banyan tree stands. (A seed's store cannot be seen by cutting the seed open. The lesson's science agrees on that one point: a store is an arrangement held by forces, and nothing in it shows until it is released.)
+- **Heraclitus, fragment 51 in the numbering of Diels and Kranz:** People do not understand how a thing that pulls in opposite directions agrees with itself. There is a harmony of opposed pulls, as in the bow and the lyre. (A drawn bow looks still, and it is two pulls held against each other. The lesson shows that every store is an arrangement held against a force.)
+- **Tao Te Ching, chapter 40:** Returning is the movement of the Way. (A pendulum returns to its height and a spring returns to its length. The lesson's science adds a condition. Only forces that give back everything allow a full return, and friction never does.)
+- Science (settled): The stores of height, of springs and of chemicals all come from forces that give back everything done against them, by any road.
 - Science (debated): Whether gravity is a force or the shape of space and time, and where its stored energy sits, is still discussed.
-- Other view, Instrumentalist physicists, following the Austrian physicist Ernst Mach: Stored energy is a number that we work out so that the sums for movement come out right. It is a way of keeping accounts, and carries no deeper meaning. A landscape of hills and dips is a helpful picture and no more.
-- Practice, The swinging arm (3 min): Stand still and let one arm hang loosely. Swing it slowly forward and back from the shoulder, like a pendulum. Feel the arm slow down at the top of each swing and speed up at the bottom. Say to yourself: height becomes speed, and speed becomes height. Do this ten times.
-- Ask: If a store belongs to a place and not a road, what in you belongs to your road?
-- Ask: A boulder waits in a dip. What is the dip in a person's day?
-- Ask: If a small push can set off a large store, where do you see this in the world?
+- Other view, Physicists who follow the Austrian thinker Ernst Mach: Stored energy is a number we work out so that the sums for movement come out right. It is book-keeping and carries no deeper meaning. A landscape of hills and dips is a helpful drawing and nothing more.
+- Practice, The swinging arm (3 min): Stand still and let one arm hang loose. Swing it gently forward and back from the shoulder, like a pendulum. Feel the arm slow down at the top of each swing and speed up at the bottom. Say quietly: height becomes speed, and speed becomes height. Do this ten times.
+- Ask: What else that you call yours turns out to be shared with something around you?
+- Ask: A boulder waits in a dip. What in your day is waiting for a small push?
+- Ask: A small trigger can release a huge store. Where have you seen that happen?
 
 ## Deep and big questions
-- *deep:* You can choose where the zero of stored energy is, and the number changes with your choice. In what sense is the energy real? (hint: Think of what stays the same whichever zero you choose, and what a falling book does to the floor.)
-- *big:* A pendulum climbs back to its starting height by any road, and a dragged book cannot. Which of the things you do in a day could be undone completely, and which could not? (hint: Think of lifting a bag, of rubbing your hands, and of what each one does to the heat of things.)
-- *big:* Things roll towards low energy, yet a boulder rests on a slope for thousands of years and a diamond lasts. Is resting the same as being finished? (hint: Think of a dip on a hillside, and of what could take the boulder out of it.)
-- *big:* The same few forces store energy in a spring, a snack and a thundercloud. Is it surprising that one idea fits so many things, and what might it say about the world? (hint: Think of how many separate causes you would need if each store had its own.)
-- *deep:* Leaving the Earth costs about 62 million joules for each kilogram, and a lift of a metre costs only 10. Why is one so much larger than the other? (hint: Think about how far you must go, and how the Earth's pull changes with distance.)
-- *deep:* If gravity is not a force, as Einstein said, what does it mean to say a stone on a hill has stored energy? (hint: Think of what the sums for a lifted stone predict, and of what stays true in both pictures.)
-- *big:* A cell charges a dam of protons and lets them run through a tiny turbine. Is a living being closer to a machine, or are machines poor copies of living beings? (hint: Think of which came first, how each one is made, and what each one can repair.)
-- *big:* A bow, a boulder and a battery all wait. What decides when a store lets go? (hint: Think of triggers and of accidents, and of whether there is a difference.)
+- *deep:* You can choose the zero of stored energy, and the number changes with your choice. In what sense is the energy real? (hint: Ask what stays the same whichever zero you choose, and what a falling book does to the floor.)
+- *big:* A pendulum gets back everything by any road, and a dragged book gets back nothing. Which things that you do in a day could be completely undone, and which could not? (hint: Think of lifting a bag on to a shelf, and of rubbing your hands. What has each one done to the heat of things?)
+- *big:* Things are pushed towards lower energy, yet a boulder rests on a slope for longer than anyone remembers. Is resting the same as being finished? (hint: Think of the small dip the boulder sits in, and of what could carry the boulder over the rim.)
+- *big:* The same few forces store energy in a spring, a laddu and a thundercloud. Why might so many different-looking things share one idea? (hint: Count how many separate explanations you would need if each store had its own cause.)
+- *deep:* Lifting a kilogram one metre costs 10 joules. Lifting it away from the Earth for ever costs 62 million. Why is the second number not endless? (hint: Think about what happens to the Earth's pull as you move away, and add up smaller and smaller amounts.)
+- *deep:* If gravity is not a force, as Einstein said, what does it mean to say that a stone on a hill has stored energy? (hint: Ask what the sums predict in each picture, and whether a thing can be real if two pictures describe it differently.)
+- *deep:* Is the energy of a lifted stone in the stone, in the Earth, or in the space between them? (hint: Imagine the same stone far from any planet. Then imagine the Earth with no stone.)
+- *big:* A cell crowds protons behind a membrane and lets them run through a tiny turbine. Are living beings like machines, or are machines rough copies of what living beings already do? (hint: Think of which came first, how each is made, and which can repair themselves.)
+- *big:* A bow, a boulder and a battery all wait. What decides the moment when a store lets go? (hint: Think of a trigger pulled on purpose and of an accident. On the energy landscape, is there any difference between them?)
 
 ## Story: The Rock That Waited
-*A made-up story set at Mahabalipuram. The people and the carver's workshop are imagined. What is real: Krishna's Butter Ball is a huge round boulder on a sloping rock, said to weigh about 250 tonnes, and it has not moved for as long as anyone can tell. A pendulum climbs to nearly the same height whatever the road, as Galileo showed in 1638.*
+*A made-up story set at Mahabalipuram. The people and the carver's workshop are imagined. What is real: Krishna's Butter Ball is a huge round boulder on a sloping rock, said to weigh roughly 250 tonnes, and it has not moved for as long as anyone has recorded. A pendulum climbs to nearly the same height whatever the road, as Galileo described in 1638.*
 
 The bus from Chennai let the Class 5 children out in the hot sun at Mahabalipuram, and they ran straight to the great round boulder on the hillside. It sat on a slope of bare rock, as round as a ball, and it looked as if a puff of wind would send it down. Ishita, who was ten and had come from Kolkata, stood back and held her cap. 'It will fall,' she said.
 
@@ -251,7 +322,7 @@ Karthik, who was nine and from Madurai, was already working it out. 'If it fell,
 
 Karthik stopped. 'The bottom of the hill?'
 
-'Or the road? Or the sea? Each gives a different number. But look. If it rolled to the road, it would drop the same distance, whichever number you start from. That is the part that is real.'
+'Or the road? Or the sea? Each gives you a different number,' said Kamala. 'But look. If the boulder rolled down to the road, it would drop the same distance, whichever number you began with. The drop is the part that is real.'
 
 She took them to her workshop. On a beam hung a plumb bob, a small brass cone on a thread, which she used to check that her stone was straight. 'Lift it to your chin,' she said to Ishita. 'Let it go. See where it rises on the other side.' It rose to nearly the same height. Kamala held a chisel out sideways, so that the thread would catch on it. The bob swung in a tighter curve and still climbed to about her chin.
 
@@ -259,19 +330,19 @@ She took them to her workshop. On a beam hung a plumb bob, a small brass cone on
 
 'So the road does not matter,' said Ishita slowly. 'Only the height.'
 
-'For things that fall freely, yes. Now push this block along the floor.' Kamala slid a lump of granite across her workshop floor, once straight and once in a curve. It was much harder the second time. 'Here the road matters. The longer road costs more, and the extra goes into heat and into the floor. It can never be got back.'
+'For a thing that swings or falls freely, yes. Now push this block along the floor.' Kamala slid a lump of granite across her workshop floor, once straight and once in a long curve to the same spot. The second time was much harder work. 'Here the road matters. The longer road costs more, and the extra goes into heat in the stone and the floor. You can never get it back.'
 
 'That is friction,' said Karthik.
 
-'And it is also what keeps the boulder,' said Kamala. 'The boulder is not at the lowest place. It sits in a small dip on a slope. Friction and the shape where it touches the rock hold it. There is a low hill all round the dip, and the boulder is not high enough to climb it. So it waits.'
+'And friction helps to keep the boulder where it is,' said Kamala. 'The boulder is not at the lowest place. It sits in a small dip on the slope. To roll away, it would first have to rise a little, over the rim of the dip. Nothing has pushed it hard enough. So it waits.'
 
 Ishita looked out of the door at the round shape against the sky. 'But the energy is still in it.'
 
-'In it and the Earth together,' said Kamala. 'A boulder in space far from any Earth would hold none. The energy is in the pair, the stone and what pulls it. And a different thing sits there too. Seeds wait in the same way. A banyan seed lies in a tray of grain, and one day water comes and the seed climbs over the small hill around her, and then there is a tree.'
+'In it and the Earth together,' said Kamala. 'A boulder far out in space, with no Earth near, would hold none. The energy belongs to the pair, the stone and the Earth that pulls it. Many things wait like this. Think of a ragi seed in a tin. All the food stored in the seed sits there for a year or more. Then water comes, and the store begins to be used, and a plant grows.'
 
-Karthik laughed. 'A seed is a boulder in a dip.'
+Karthik laughed. 'So a seed is a boulder in a dip.'
 
-'Everything that waits is,' said Kamala. 'Your lunch waits in your bag. A match waits in its box.'
+'In one way,' said Kamala. 'Your lunch waits in your bag. A match waits in its box. Each needs a small push before its big store comes out.'
 
 'And a stone waits in a hill,' said Ishita, 'for a very long time. Does the stone know?'
 
@@ -279,12 +350,12 @@ Kamala smiled. 'I carve stone for a living, and I cannot tell you what a stone k
 
 The children went back to look at the great ball once more. It had not changed. But Ishita noticed that she no longer wanted it to fall. She wanted to know how high the hill around it was.
 
-Ishita wrote a note in her book on the bus home. The energy was in the place, she wrote, and not in the road, and the road to the boulder had been very long.
+On the bus home Ishita wrote in her notebook. The energy belongs to the place and not to the road, she wrote. Then she added a question. How big a push would the boulder need?
 
-**For the parent:** The boulder was holding energy with the Earth and not alone, and it was held not by the height but by the shape of a small dip. Only the change would show, the same by any road.
+**For the parent:** The boulder's energy belonged to the boulder and the Earth together, and a small dip was holding it back. A store can be large and still wait, as long as a small rise stands in its way.
 
-- Ask: If the hill around the boulder's dip were a little lower, what would change and what would stay the same?
-- Ask: Kamala's bob rose to the same height whichever way the thread caught. What would you see if the thread rubbed hard on the chisel?
+- Ask: If the rim of the boulder's dip were a little lower, what would change and what would stay the same?
+- Ask: Kamala's bob rose to the same height wherever the thread caught. What would you see if the thread rubbed hard against the chisel?
 - Ask: A seed waits and a boulder waits. What is the same about the two, and what is different?
 
 ## Games
@@ -420,7 +491,7 @@ Ishita wrote a note in her book on the bus home. The energy was in the place, sh
   *Parent does:* Walk round your home and find eight stores of energy that wait. Look for things such as sugar in a jar, a coconut on a high shelf, a wound spring in a toy or clock, a torch cell, a stretched rubber band and a bag of rice on a shelf. For each, write what force holds the store, what trigger lets it go, and what comes out.  
   *Parent says:* Why does it wait? What would make it let go?  
   *Child mode:* Find eight waiting stores. Write the force and the trigger for each.
-  - Ask: What trigger lets a lit match release a spoon of sugar's energy? (good: A small push of heat over the hill, after which the sugar gives out far more.; A small spark, and then the store releases itself.)
+  - Ask: What trigger lets cooking gas give out its stored energy? (good: A small spark, a push of heat over the hill, after which the gas gives out far more.; A spark or a flame, and then the store releases itself.)
 - **a3s2 (5 min)**  
   *Parent does:* Choose your favourite store. Say why it can wait so long without letting go, and how you could tell how big it is.  
   *Parent says:* Which store in your home could wait the longest, and why?  
@@ -491,7 +562,7 @@ Ishita wrote a note in her book on the bus home. The energy was in the place, sh
 4. (sort) Sort each force by whether it can have a store of energy.  
    **Answer:** The Earth's pull on a stone → Can store energy; The pull of a stretched spring → Can store energy; Friction on a dragged book → Cannot store energy; Air rubbing on a falling feather → Cannot store energy; The electric pull between atoms → Can store energy; The rubbing of brake pads → Cannot store energy. *Why:* A force that gives back all the work done against it, whatever the road, can have a store. Rubbing forces turn work into heat.
 5. (match) Match each store to the force behind it.  
-   **Answer:** a stone held on a roof → the Earth's pull; a stretched steel spring → the pull between its atoms; a spoon of sugar → the electric pull between its atoms; two magnets held apart → their magnetic pull. *Why:* Every store has a force behind it, and the energy is in the arrangement the force holds.
+   **Answer:** a stone held on a roof → the Earth's pull; a stretched steel spring → the pull between its atoms; a spoon of sugar → the electric pull that holds its atoms joined; a plastic comb rubbed in dry hair → opposite charges pulling on each other. *Why:* Every store has a force behind it, and the energy is in the arrangement the force holds.
 6. (order) Put these in order of energy stored, from the least to the most.  
    **Answer:** ['1 kilogram lifted 1 metre', '2 kilograms lifted 3 metres', '5 kilograms lifted 2 metres', '10 kilograms lifted 5 metres']. *Why:* 10 × m × h gives 10, 60, 100 and 500 joules.
 7. (write) Why does the bob climb to nearly the same height, wherever the pencil catches the thread?  
@@ -539,8 +610,9 @@ Ishita wrote a note in her book on the bus home. The energy was in the place, sh
    **Answer:** A bowl-shaped curve with its lowest point at no stretch, rising on both sides, with a dot at the bottom.. *Why:* A spring stores more energy the more it is stretched or squeezed, so the bottom of the bowl is at its natural length.
 11. (perspective) Is gravity a force that pulls, or the bending of space and time?  
    **Answer:** Answers vary. A strong answer says the sums are the same near the ground in both, and that the views differ in what they say is happening.. *Why:* Most physicists today hold Einstein's picture. Newton's still gives the same numbers near the ground.
-12. (count) A phone battery holds 54,000 joules. How many times could it lift a 1-kilogram bag by 1 metre?  
-   **Answer:** 5400. *Why:* 54,000 ÷ 10 = 5,400.
+12. (mcq) What makes a flea's jump so fast?  
+   Options: Muscles that shorten very fast / Long legs that push for a long time / Pads of a rubbery protein, squeezed slowly and let go by a catch / Air pushing from underneath  
+   **Answer:** Pads of a rubbery protein, squeezed slowly and let go by a catch. *Why:* Muscle cannot shorten fast enough. The flea squeezes resilin pads slowly, and a catch holds them. When it lets go, they spring back in about a thousandth of a second.
 13. (mcq) Which statement about a trigger is true?  
    Options: A trigger adds the energy that is released / A trigger lowers the valley / A trigger makes the store bigger / A trigger gives a small push over the hill, and the store then gives out far more  
    **Answer:** A trigger gives a small push over the hill, and the store then gives out far more. *Why:* The energy comes from the store. The trigger gives only the small push to start.
@@ -562,15 +634,16 @@ Ishita wrote a note in her book on the bus home. The energy was in the place, sh
    **Answer:** the energy given out when it falls from the table to the floor. *Why:* Each counts from a different zero, so their numbers for the stored energy differ. The change is the same.
 5. (write) You pull a book 1 metre straight, then 2 metres along a wiggly path, with the same pull. Which costs more? Can any be got back?  
    **Answer:** The wiggly path costs about twice as much. None can be got back, because the work goes into rubbing and heat.. *Why:* Work against friction depends on the road and is not returned.
-6. (odd) Which is the odd one out? Stretched spring, lifted bucket, magnets held apart, rubbing hands.  
-   **Answer:** Rubbing hands, because friction cannot store energy and the others can. *Why:* Springs, lifted buckets and magnets have forces that give the work back. Rubbing turns it into heat.
+6. (odd) Which is the odd one out? Stretched spring, lifted bucket, opposite charges held apart, rubbing hands.  
+   **Answer:** Rubbing hands, because friction cannot store energy and the others can. *Why:* Springs, lifted buckets and charges held apart have forces that give the work back. Rubbing turns it into heat.
 7. (mcq) A strong gust blows a ball out of a small dip high on a hill. What happens next?  
    Options: It returns to the dip / It stays where it is, since the valley is far / It rolls down to the valley, giving out its stored energy / It stores more energy  
    **Answer:** It rolls down to the valley, giving out its stored energy. *Why:* The dip held it only against small pushes. Once over the hump, it moves down.
 8. (write) Why does a diamond last for ever, though graphite is the steadier form at the surface?  
    **Answer:** A very high hill lies between diamond and graphite, so the change is far too slow to see. Diamond is metastable.. *Why:* A store can last for ever behind a hill that is high enough.
-9. (count) 1 kilogram of sugar holds about 17 million joules. A kilogram lifted 100 metres holds 1,000. How many times bigger is the sugar's store?  
-   **Answer:** 17000. *Why:* 17,000,000 ÷ 1,000 = 17,000.
+9. (mcq) Why does a cell keep spending and recharging ATP?  
+   Options: ATP is small change: a cell spends a little and recharges it / ATP is a kind of sugar that burns in air / A cell cannot store any energy / ATP is bigger than the store in food  
+   **Answer:** ATP is small change: a cell spends a little and recharges it. *Why:* Food holds a store far too large to spend in one go. A cell moves energy from food into ATP, spends a small amount, and recharges it again and again.
 10. (match) Match each change to its effect on a spring's stored energy.  
    **Answer:** stretch doubled → energy four times as big; stiffness doubled, same stretch → energy twice as big; stretch halved → energy a quarter as big; stretch tripled → energy nine times as big. *Why:* Energy goes with the stretch squared and with the stiffness.
 11. (perspective) Is it fair to say a thing has energy?  
@@ -579,8 +652,8 @@ Ishita wrote a note in her book on the bus home. The energy was in the place, sh
    **Answer:** Each is an arrangement held by a force that resists a change. The cloud holds charges apart, the sweet holds atoms joined, and the bamboo holds atoms stretched. When released, each gives the energy back.. *Why:* One idea, a force holding an arrangement, covers all three.
 13. (draw) Draw the landscape for sugar and oxygen: their valley, a hill, and a lower valley of carbon dioxide and water. Mark the trigger.  
    **Answer:** A high valley on the left with sugar and oxygen, a hill in the middle, and a lower valley on the right with carbon dioxide and water, with an arrow marking a small push up the hill.. *Why:* The trigger helps only to climb the hill, and the drop to the lower valley gives out the energy.
-14. (truefalse) A match gives the energy that a burning spoon of sugar releases.  
-   **Answer:** False. *Why:* False. The match gives only the small push over the hill. The sugar's own store is released.
+14. (truefalse) A spark lights cooking gas, and the flame gives out far more energy than the spark did.  
+   **Answer:** True. *Why:* True. The spark only gives the small push over the hill. The energy comes from the gas's own store.
 15. (write) Write one question about stored energy that nobody can answer yet. Say how someone might begin to find out.  
    **Answer:** For example, does gravity have a force carrier, or how do enzymes lower hills so well? A good answer says what to measure or to try.. *Why:* Science grows from open questions. A strong answer names a test.
 
@@ -630,7 +703,7 @@ Ishita wrote a note in her book on the bus home. The energy was in the place, sh
 ## Applications
 - Water tanks on roofs in Chennai and other cities store energy in their height, which pushes water to the taps without a pump running all the time.
 - The Mettur dam on the Cauvery river in Tamil Nadu holds very many tonnes of water high up. Its stored energy turns turbines when water runs down.
-- Lifts in blocks of flats use a counterweight about as heavy as the empty car plus half a load, so the motor lifts only the difference.
+- Lifts in blocks of flats hang from a cable with a heavy counterweight at the other end, so the motor lifts only the difference.
 - Kadamparai in Tamil Nadu is a pumped-storage station. At times when electricity is cheap, water is pumped uphill to a store. At busy times, it runs back down through turbines.
 - A bow stores energy as the string is drawn, and gives it to the arrow. A bamboo vaulting pole stores energy as it bends and gives it back as it straightens.
 - Food is a chemical store. A teaspoon of ghee holds about 185 kilojoules, and your cells release it slowly through enzymes.
@@ -644,9 +717,11 @@ Ishita wrote a note in her book on the bus home. The energy was in the place, sh
 - Look at a food packet's label in your kitchen. Notice the number for energy in kilojoules, and compare a biscuit with a banana.
 
 ## Open questions
-- **Does gravity have a force carrier, called the graviton, or is gravity only the shape of space and time?** Einstein's theory describes gravity as bent space and time, and the other forces are well described by quantum physics. No accepted theory joins the two, and no graviton has ever been detected.
-- **How do enzymes lower hills so well?** Scientists agree that enzymes hold atoms in the right places and ease the change. They still argue about how much a quantum effect called tunnelling, and the quick motions of the protein, add to the speed.
-- **What stores the energy that drives the universe's growing speed of expansion?** Since 1998, measurements of far-off exploding stars show that the universe is expanding faster and faster. Some call the cause dark energy, which may be a store in empty space itself. Nobody knows what it is, and the sums from known physics give a number that is far too large.
+- **Is gravity carried by a particle, or is gravity only the shape of space and time?** Einstein's theory describes gravity as bent space and time. The other forces are described by the physics of the very small, with a carrier particle for each. No accepted theory joins the two, and no such particle for gravity has been detected.
+- **Where is the energy of a lifted stone located?** The sums need only the arrangement. For electric stores, physicists can say how much energy sits in each bit of space. For gravity, Einstein's theory gives no agreed way to do that.
+- **How do enzymes lower hills so well?** Scientists agree that an enzyme holds a molecule in a strained position. They still argue about how much the enzyme's own rapid wobbling helps. They also argue about an effect in which very light particles pass through a hill without climbing it.
+- **What store drives the universe to expand faster and faster?** Since 1998, measurements of very distant exploding stars have shown the expansion speeding up. The cause has been named dark energy. It may be a store in empty space itself. Nobody knows what it is, and the best sums from known physics give an answer that is hugely too large.
+- **How does a lightning flash begin?** The electric force measured inside thunderclouds seems too weak to break down air. Some researchers think fast particles from space help to start the flash, and others point to ice crystals. Instruments flown into storms have not yet settled it.
 
 ## Questions to ask kids
 - If you carry a bag up a long winding path and a short steep path to the same place, which gives the bag more stored energy at the top?
@@ -705,7 +780,7 @@ Where Did It Come From? (sci.energy.L5): Topic-level song
 - H. von Helmholtz, Uber die Erhaltung der Kraft (1847).
 - J. R. Mayer, 'Bemerkungen uber die Krafte der unbelebten Natur' (1842).
 - G. Green, An Essay on the Application of Mathematical Analysis to the Theories of Electricity and Magnetism (1828).
-- Galileo Galilei, Discorsi e dimostrazioni matematiche intorno a due nuove scienze (1638), the first day, on the pendulum and the nail.
+- Galileo Galilei, Discorsi e dimostrazioni matematiche intorno a due nuove scienze (1638), on the pendulum and the nail.
 - R. Hooke, Lectures de Potentia Restitutiva, or of Spring (1678).
 - M. Rothschild and colleagues, studies of the flea's jump, 1970s.
 - T. Weis-Fogh, on resilin in insect wings (1960).
@@ -715,3 +790,6 @@ Where Did It Come From? (sci.energy.L5): Topic-level song
 - S. Arrhenius, on the effect of temperature on reaction rates (1889).
 - E. Buchner, on fermentation without cells (1897).
 - Richard Feynman, The Feynman Lectures on Physics, volume 1, chapters 4 and 14, on energy and work.
+- É. du Châtelet, Institutions de physique (1740), on living force and the experiments with balls dropped into clay.
+- H. C. Bennet-Clark and E. C. A. Lucey, 'The jump of the flea: a study of the energetics and a model of the mechanism', Journal of Experimental Biology (1967).
+- C. H. Fiske and Y. Subbarow, 'Phosphorus compounds of muscle and liver', Science (1929).

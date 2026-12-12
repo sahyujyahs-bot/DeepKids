@@ -16,27 +16,38 @@
 7. You will be able to give two views on how experts should speak about an uncertain danger, using L'Aquila and Koyna as examples.
 
 ## Terms
-- **Liquefaction**: When shaking makes wet, loose sand lose its strength and flow like a liquid for a while. *e.g.* In Niigata in 1964, liquefaction made whole apartment blocks tip over.
-- **Water table**: The level below which the gaps in the soil and sand are full of water. *e.g.* Near a beach or a river, the water table is often only a metre or two down.
-- **Sand boil**: A small cone of sand and water that bubbles up through the ground during or after strong shaking. *e.g.* After the Christchurch earthquake, sand boils covered lawns and streets.
-- **Amplify**: To make something bigger or stronger. *e.g.* Soft clay amplifies shaking, so the ground on top shakes harder than rock nearby.
-- **Resonance**: When something is pushed again and again in time with its own natural sway, so the swaying grows bigger and bigger. *e.g.* A swing goes higher when you push it at just the right moment each time.
-- **Sway time**: The time a building or a hanging weight takes to rock once back and forth on its own. Scientists call it the natural period. *e.g.* A tall tower has a long sway time. A short house has a short one.
-- **Storey**: One floor of a building. *e.g.* A 20-storey block has 20 floors stacked one on another.
+- **Plate**: A huge slab of the Earth's outer shell, which moves a few centimetres a year. *e.g.* India rides on a plate that moves north-east about 5 centimetres a year.
+- **Fault**: A crack in the Earth's rock where the two sides can slide past each other. *e.g.* Rock on a fault sticks and bends, as an almirah sticks and then jerks forward when pushed.
+- **Earthquake**: The shaking made when the rock along a fault slips suddenly. *e.g.* The slip can be a few centimetres or a few metres, over in seconds.
+- **Focus**: The place deep in the ground where an earthquake's slip begins. *e.g.* The focus of a large earthquake can lie many kilometres down.
+- **Epicentre**: The spot on the surface straight above the focus. *e.g.* The epicentre is where the shaking is usually strongest.
+- **Seismic wave**: A wave of shaking that spreads out through the Earth from an earthquake. *e.g.* Seismic waves can be felt hundreds of kilometres from the slip.
+- **P wave**: The first wave to arrive, which pushes and pulls the rock at about 6 kilometres each second. *e.g.* A P wave is like sound passing through air.
+- **S wave**: The second wave, which shakes the rock from side to side at about 3.5 kilometres each second and does more damage. *e.g.* If the S wave arrives 10 seconds after the P wave, the earthquake was roughly 80 kilometres away.
+- **Seismograph**: An instrument that draws a wiggly line as the ground moves. *e.g.* A pen hung on a string above a paper strip is a simple seismograph.
+- **Magnitude**: A number for the size of an earthquake at its source, where each step up means about 32 times more energy. *e.g.* A magnitude 7 earthquake releases about 32 times more energy than a magnitude 6 one.
 - **Aftershock**: A smaller earthquake that follows a big one, in the same area. *e.g.* After a big quake, aftershocks can go on for months or years.
-- **Magnitude**: A number that tells how big an earthquake is at its source. Each step up means about 32 times more energy. *e.g.* A magnitude 7 earthquake releases about 32 times more energy than a magnitude 6 one.
-- **Swarm**: A burst of many small earthquakes in one place over hours, days or weeks. *e.g.* Before Mount St Helens erupted in 1980, a swarm of small quakes shook the mountain.
-- **Seismometer**: An instrument that records shaking of the ground. *e.g.* Scientists placed seismometers around Pinatubo to count the small quakes.
-- **Magma**: Hot, melted rock under the ground. *e.g.* Rising magma cracks rock on its way up, causing small earthquakes.
-- **Tiltmeter**: An instrument that measures tiny changes in the slope of the ground. *e.g.* A tiltmeter showed the ground on Pinatubo tipping as magma pushed up.
-- **Alert level**: A number on a simple scale that tells people how soon a dangerous event might happen and what to do. *e.g.* At Pinatubo, level 3 meant an eruption was possible within two weeks.
-- **Hazard map**: A map that shows which places could be harmed by a disaster, such as ash, mudflows or floods. *e.g.* The Pinatubo hazard map showed which valleys the hot flows might rush down.
-- **Reservoir**: A large lake made by building a dam across a river. *e.g.* The Koyna Dam holds back a reservoir in the hills of Maharashtra.
-- **Fault**: A crack in the rock of the Earth's crust where the two sides can slip past each other. *e.g.* When a fault slips suddenly, the ground shakes.
-- **Pyroclastic flow**: A fast, very hot cloud of ash, gas and rock that rushes down a volcano's side. *e.g.* A pyroclastic flow at Unzen in Japan killed more than 40 people in 1991.
+- **Ground amplification**: The way shaking becomes bigger and lasts longer when it passes from hard rock into soft soil. *e.g.* Soft lake-bed clay shook Mexico City far harder than the rock around it in 1985.
+- **Liquefaction**: When shaking makes wet, loose sand lose its strength and flow like a liquid for a while. *e.g.* In Niigata in 1964, liquefaction made whole apartment blocks tip over.
+- **Resonance**: When something is pushed again and again in time with its own natural sway, so the swaying grows bigger and bigger. *e.g.* A swing goes higher when you push it at just the right moment each time.
+- **Sway time**: The time a building or a hanging weight takes to rock once back and forth on its own. *e.g.* A tall tower has a long sway time. A short house has a short one.
+- **Storey**: One floor of a building. *e.g.* A 20-storey block has 20 floors stacked one on another.
+- **Seismic zone**: An area on India's building-code map, numbered II to V, where a higher number means stronger shaking is likely. *e.g.* Kutch and the north-east are in zone V, so buildings there must be designed for the strongest shaking.
+- **Building code**: India's rules, called IS 1893, for how strong a building must be in each zone. *e.g.* A school in zone V must be built to stand stronger shaking than one in zone II.
+- **NDMA**: India's National Disaster Management Authority, which gives the steps to follow in a disaster. *e.g.* The NDMA teaches drop, cover and hold on.
+- **Drop, cover and hold on**: The NDMA's three steps when the ground shakes: drop to hands and knees, cover your head and neck, and hold on until it stops. *e.g.* Under a strong table, cover your head and neck and hold on to the table leg.
 - **Tsunami**: A set of long, fast sea waves made when the sea floor moves suddenly, most often in a big undersea earthquake. *e.g.* The tsunami of 26 December 2004 crossed the Indian Ocean and reached Tamil Nadu, Kerala and the Andaman and Nicobar Islands.
-- **Smong**: The word on Simeulue island for the great sea wave after a strong earthquake, and for the old story that tells people to run to the hills. *e.g.* The smong story sent most Simeulue people uphill in 2004.
-- **Seismic zone**: An area on India's building-code map, numbered II to V, that shows how strong shaking is likely to be. A higher number means stronger shaking. *e.g.* Kutch and the north-east are in zone V, so buildings there must be designed for the strongest shaking.
+- **Smong**: The word on Simeulue island for the great sea wave, and for the old story that tells people to run to the hills. *e.g.* The smong story sent most Simeulue people uphill in 2004.
+- **Prediction**: A statement of the place, time and size of an earthquake before it happens. *e.g.* Nobody can make a reliable prediction of an earthquake.
+- **Forecast**: The chance of strong shaking in a region over many years. *e.g.* India's zone map is built from forecasts.
+- **Early warning**: An alert sent after an earthquake has begun, before the strong shaking arrives. *e.g.* A city 100 kilometres from the fault may get 15 to 20 seconds of warning.
+- **Swarm**: A burst of many small earthquakes in one place over hours, days or weeks. *e.g.* Before Mount St Helens erupted in 1980, a swarm of small quakes shook the mountain.
+- **Reservoir**: A large lake made by building a dam across a river. *e.g.* The Koyna Dam holds back a reservoir in the hills of Maharashtra.
+- **Triggered earthquake**: An earthquake that human activity helps to start, on a fault that was already under strain. *e.g.* The earthquakes at Koyna follow the level of the reservoir.
+- **Magma**: Hot, melted rock under the ground. *e.g.* Rising magma cracks rock on its way up, causing small earthquakes.
+- **Tiltmeter**: An instrument that measures tiny changes in the slope of the ground. *e.g.* Tiltmeters on a volcano show its slopes tipping as magma pushes up.
+- **Alert level**: A number on a simple scale that tells people how soon a dangerous event might happen and what to do. *e.g.* At Pinatubo, level 3 meant an eruption was possible within two weeks.
+- **Risk**: The chance that something harmful will happen, together with how bad it would be. *e.g.* A small chance of a great danger is still a risk worth explaining clearly.
 
 ## Explanations
 ### The ground shakes when rock that has been stuck and bending suddenly slips · *defined*
@@ -320,10 +331,11 @@ On the ninth tap, the bottle leaned over and lay down in the sand, slowly, like 
 
 ## Games
 ### g1 · Alert Level: 16 cards about a waking volcano (20 min)
-- **rules:** Shuffle the cards and place them face down in a pile.; On your turn, read the front aloud. Choose a level from 1 to 5 and say what people should do.; Turn the card over. Choosing the suggested level scores 2 points; if the back names two levels, either one counts. One level away scores 1 point.; Saying a good action for people scores 1 extra point, even if your level was different.; After all 16 cards, talk about which card you disagreed with most, and why.
-- **Printable cards: 16 two-sided cards: what scientists see on the front, a suggested level and reason on the back:** A few tiny quakes a week. No bulge. No new gas. (back: Level 1. The volcano is a little restless. Keep watching, but nobody needs to move.); Small quakes rise to dozens a day. A little new steam rises from a crack. (back: Level 2. Something is changing below. Check the hazard map and plan where to go.); Hundreds of small quakes a day. Tiltmeters show the slope tipping. (back: Level 3. Magma may be rising. People in the danger zone should get ready to leave.); Sulphur gas jumps to ten times its usual amount in one week. (back: Level 3. A big rise in gas often means fresh magma is near the surface.); The side of the mountain bulges outward by 2 metres every day. (back: Level 3 or 4. Fast bulging is a strong sign. Keep people away from the bulging side.); Quakes change into long, steady rumbles. A small ash puff rises. (back: Level 4. An eruption may come within a day. Leave the danger zone now.); A tall column of ash rises and keeps growing. (back: Level 5. The eruption has begun. Stay far away. If ash falls, stay indoors and cover your nose and mouth with a damp cloth or a mask.); Hot flows rush down a valley marked red on the hazard map. (back: Level 5. Never go into the valleys on the map, even to fetch belongings.); Quakes fall from hundreds a day to a handful. The bulge stops for two weeks. (back: Step down one level, but keep watching. Volcanoes can go quiet before a second burst.); Heavy rain falls on fresh ash after the eruption. (back: Stay at level 3 for the river valleys. Rain turns ash into fast mudflows.); Steam rises from the crater, but quakes, gas and tilt are all normal. (back: Level 1. Steam alone, with nothing else changing, is often normal for a volcano.); A village elder says the wells have turned warm and smell of eggs. (back: Level 2, and send scientists to measure. Local reports are useful clues to check.); Rumour on phones says the volcano will erupt at midnight. (back: No change. Levels come from measurements, not rumours. Tell people where the real updates are.); Small quakes rise, but they are deep and the ground is not bulging. (back: Level 2. Deep quakes can mean magma is moving far below. Watch for shallow quakes and tilt.); Dozens of quakes, fast bulging and rising gas all on the same day. (back: Level 4. When several signs rise together, the danger is much greater.); Four weeks after the eruption, the mountain is quiet and the bulge is shrinking. (back: Step down to level 2. People may return to safe areas, but not to the red valleys yet.)
+- **rules:** Shuffle the cards and place them face down in a pile.; On your turn, read the front aloud. Choose a level from 1 to 5 and say what people should do.; Turn the card over. Choosing the suggested level scores 2 points; if the back names two levels, either one counts. One level away scores 1 point.; A card that names no level, such as the rumour card, scores 2 points when the guesser says the same action as the back.; Saying a good action for people scores 1 extra point, even if your level was different.; After all 16 cards, talk about which card you disagreed with most, and why.; With 3 players, put one card aside so that each player has 5 turns.
+- **Printable cards: 16 two-sided cards: what scientists see on the front, a suggested level and reason on the back:** A few tiny quakes a week. No bulge. No new gas. (back: Level 1. The volcano is a little restless. Keep watching, but nobody needs to move.); Small quakes rise to dozens a day. A little new steam rises from a crack. (back: Level 2. Something is changing below. Look at the map of danger places and plan where to go.); Hundreds of small quakes a day. Tiltmeters show the slope tipping. (back: Level 3. Magma may be rising. People in the danger zone should get ready to leave.); Sulphur gas jumps to ten times its usual amount in one week. (back: Level 3. A big rise in gas often means fresh magma is near the surface.); The side of the mountain bulges outward by more than a metre every day. (back: Level 3 or 4. Fast bulging is a strong sign. Keep people away from the bulging side.); Quakes change into long, steady rumbles. A small ash puff rises. (back: Level 4. An eruption may come within a day. Leave the danger zone now.); A tall column of ash rises and keeps growing. (back: Level 5. The eruption has begun. Stay far away. If ash falls, stay indoors and cover your nose and mouth with a damp cloth or a mask.); Hot flows rush down a valley marked red on the map of danger places. (back: Level 5. Never go into the valleys on the map, even to fetch belongings.); Quakes fall from hundreds a day to a handful. The bulge stops for two weeks. (back: Step down one level, but keep watching. Volcanoes can go quiet before a second burst.); Heavy rain falls on fresh ash after the eruption. (back: Stay at level 3 for the river valleys. Rain turns ash into fast mudflows.); Steam rises from the crater, but quakes, gas and tilt are all normal. (back: Level 1. Steam alone, with nothing else changing, is often normal for a volcano.); A village elder says the wells have turned warm and smell of eggs. (back: Level 2, and send scientists to measure. Local reports are useful clues to check.); Rumour on phones says the volcano will erupt at midnight. (back: No change. Levels come from measurements, not rumours. Tell people where the real updates are.); Small quakes rise, but they are deep and the ground is not bulging. (back: Level 2. Deep quakes can mean magma is moving far below. Watch for shallow quakes and tilt.); Dozens of quakes, fast bulging and rising gas all on the same day. (back: Level 4. When several signs rise together, the danger is much greater.); Four weeks after the eruption, the mountain is quiet and the bulge is shrinking. (back: Step down to level 2. People may return to safe areas, but not to the red valleys yet.)
+- **Printable score sheet: The five alert levels, to copy by hand:** Level 1: a little restless. Keep watching.; Level 2: something is changing below. Make a plan.; Level 3: an eruption is possible within two weeks. People in the danger zone get ready.; Level 4: an eruption is possible within 24 hours. Leave the danger zone now.; Level 5: an eruption has begun. Stay far away.
 - **s1 (4 min)**  
-  *Parent does:* Read the five-level chart together. Do one card together as an example.  
+  *Parent does:* Read the five alert levels on the chart together. Do one card together as an example.  
   *Parent says:* There is no perfect answer. Scientists weigh many signs together.  
   *Child mode:* Learn the five levels.
 - **s2 (14 min)**  
@@ -389,7 +401,7 @@ On the ninth tap, the bottle leaned over and lay down in the sand, slowly, like 
   *Parent does:* Say which building height each string stands for. Use the rule of one tenth of a second per storey.  
   *Parent says:* In Mexico City in 1985, the ground shook in time with middle-height buildings.  
   *Child mode:* Say which string swung most with slow shaking.
-  - Ask: Why did the tallest towers in Mexico City mostly survive? (good: Their sway time was longer than the ground's shaking, so they were out of time with it.)
+  - Ask: Why did the tallest towers in Mexico City mostly survive? (good: Their sway was much slower than the ground's 2-second beat, so they were out of time with it. The Latin American Tower also rests on piles driven down to firm ground.)
 
 ## Activities
 ### a1 · A Month of the World's Earthquakes (40 min, 2 days)
@@ -418,15 +430,16 @@ On the ninth tap, the bottle leaned over and lay down in the sand, slowly, like 
   *Child mode:* Blow, pinch, measure and draw.
   - Ask: Which toothpicks tilted most, the middle ones or the outer ones? (good: The ones on the slopes of the bulge tilted most. The middle one mostly rose straight up.)
 - **s3 (10 min)**  
-  *Parent does:* Compare your bulge with Mount St Helens, whose side bulged one or two metres a day in 1980.  
+  *Parent does:* Compare your bulge with Mount St Helens, whose side bulged more than a metre a day in 1980.  
   *Parent says:* Scientists put tiltmeters on the slopes, where the tilt is easiest to measure.  
   *Child mode:* Say where you would put a tiltmeter on your model, and why.
   - Check: What does a growing bulge on a volcano most likely mean? → **Magma is pushing up from below**
 
 ## Projects
 ### p1 · The Hanging Pen: seven days of listening to the ground (90 min, 7 days)
-- **record:** A table with a row for each watch. Write the day, the time, what was happening around you, and how far the pen moved in millimetres. Keep every paper strip and write the day on it. On the last day, write which shakes your seismometer caught and which it missed.
-- **schedule:** day 1: Build the hanging pen, set a paper strip under it, and make a first set of marks on purpose. (25 min); day 2: Watch for five minutes at a busy time and write what moved the pen. (10 min); day 3: Watch for five minutes at a quiet time and compare. (10 min); day 4: Ask somebody to walk heavily past or close a door firmly, and mark the strip. (10 min); day 5: Watch at the same busy time as day 2 and compare the two strips. (10 min); day 6: Try the bottle on a shorter thread and see which shakes it answers now. (10 min); day 7: Lay the strips in order and write what your seismometer can and cannot tell. (15 min)
+- **safety:** Hang the bottle low, away from heads and from any doorway in use. Keep the felt pen away from clothes and walls.
+- **record:** A table with a row for each watch. Write the day, the time, what was happening around you, and how far the pen moved in millimetres. Keep every paper strip and write the day on it. On the last day, write which shakes your seismograph caught and which it missed.
+- **schedule:** day 1: Build the hanging pen, set a paper strip under it, and make a first set of marks on purpose. (25 min); day 2: Watch for five minutes at a busy time and write what moved the pen. (10 min); day 3: Watch for five minutes at a quiet time and compare. (10 min); day 4: Ask somebody to walk heavily past or close a door firmly, and mark the strip. (10 min); day 5: Watch at the same busy time as day 2 and compare the two strips. (10 min); day 6: Try the bottle on a shorter thread and see which shakes it answers now. (10 min); day 7: Lay the strips in order and write what your seismograph can and cannot tell. (15 min)
 - **p1s1 (25 min)**  
   *Parent does:* 1. Fill the bottle with sand or water and cap it. 2. Tie the thread around its neck and hang it from a door frame or a shelf, so it swings freely. 3. Tape the pen to the bottom of the bottle, tip downwards. 4. Slide a paper strip under the tip, so the pen just touches the paper. 5. Pull the strip slowly and watch the line. 6. Now jump once beside it, and pull another strip through.  
   *Parent says:* The bottle is heavy, so it is hard to push and stays almost still. When the floor moves, the paper moves with it and the pen draws the difference.  
@@ -434,7 +447,7 @@ On the ninth tap, the bottle leaned over and lay down in the sand, slowly, like 
   - Ask: Why is a heavy bottle better here than a light one? (good: A heavy one is harder to move, so it stays still.; A light one would shake with the floor and draw nothing.)
   - Note: Hang it where it can be left for a week. A doorway you do not use, or a shelf in a corner, works well. Hang it where nobody will walk into it, and not over anyone's head.
 - **p1s2 (10 min)**  
-  *Parent does:* 1. Go to the seismometer at a busy time, such as when traffic is heaviest. 2. Slide a fresh strip under the pen. 3. Pull it slowly for five minutes while you watch. 4. Write down everything you noticed: a bus, a lorry, feet on the stairs.  
+  *Parent does:* 1. Go to the seismograph at a busy time, such as when traffic is heaviest. 2. Slide a fresh strip under the pen. 3. Pull it slowly for five minutes while you watch. 4. Write down everything you noticed: a bus, a lorry, feet on the stairs.  
   *Parent says:* Write down what was happening outside. Without that note, a wobble on the paper tells us nothing.  
   *Child mode:* Pull a strip slowly for five minutes. Write what you heard and saw while the pen drew.
 - **p1s3 (10 min)**  
@@ -445,18 +458,18 @@ On the ninth tap, the bottle leaned over and lay down in the sand, slowly, like 
   *Parent does:* 1. Ask somebody to walk heavily past, or to close a door firmly nearby. 2. Pull a strip through while that is happening. 3. Mark on the strip what was done. 4. Write how far the pen moved, in millimetres.  
   *Parent says:* Now we shake the floor on purpose. A person you can see is a shake we know the cause of.  
   *Child mode:* Shake the floor on purpose. Pull a strip. Measure how far the pen moved.
-  - Ask: Your pen moves when somebody stamps past. Is that a fault in your seismometer? (good: No, the floor really did move.; A real one picks these up too, and scientists have to sort them out.)
+  - Ask: Your pen moves when somebody stamps past. Is that a fault in your seismograph? (good: No, the floor really did move.; A real one picks these up too, and scientists have to sort them out.)
 - **p1s5 (10 min)**  
   *Parent does:* 1. Go back at the same busy time as day 2. 2. Pull a strip through for five minutes. 3. Put the two busy strips side by side. 4. Write whether the same time of day gives the same kind of line.  
-  *Parent says:* Same time, same spot, five minutes. If the two strips look alike, your seismometer is steady.  
+  *Parent says:* Same time, same spot, five minutes. If the two strips look alike, your seismograph is steady.  
   *Child mode:* Pull a strip at the same busy time as day 2. Compare the two. Are they alike?
 - **p1s6 (10 min)**  
   *Parent does:* 1. Shorten the thread to about a quarter of its length and hang the bottle again. 2. Pull a strip through while somebody jumps, and another while somebody stamps past. 3. Compare these with the long thread strips.  
   *Parent says:* A short thread swings quickly and a long one slowly. Each answers a different kind of shake.  
   *Child mode:* Make the thread much shorter. Try the same shakes again. Which ones show up now?
-  - Ask: Why would a scientist want two seismometers with different threads? (good: Because each one catches a different kind of shaking.; One catches quick shakes and the other slow ones.)
+  - Ask: Why would a scientist want two seismographs with different threads? (good: Because each one catches a different kind of shaking.; One catches quick shakes and the other slow ones.)
 - **p1s7 (15 min)**  
-  *Parent does:* 1. Lay out all the strips in order of day. 2. Mark each one with what was happening. 3. Write two lines: which shakes your seismometer caught, and which ones it would have missed. 4. Write one line about how you would tell a real earthquake from a lorry.  
+  *Parent does:* 1. Lay out all the strips in order of day. 2. Mark each one with what was happening. 3. Write two lines: which shakes your seismograph caught, and which ones it would have missed. 4. Write one line about how you would tell a real earthquake from a lorry.  
   *Parent says:* Lay the week out in order. Then say how you would know an earthquake from a lorry on this paper.  
   *Child mode:* Put the strips in order. Which shakes did you catch? How would you know a real earthquake?
   - Ask: A real station is often put on rock, away from roads. Why? (good: To keep lorries and machines out of the record.; So that most of what it catches comes from the ground itself.)
@@ -465,11 +478,11 @@ On the ninth tap, the bottle leaned over and lay down in the sand, slowly, like 
 ### c1 · The One-Minute Warning: tell people to fear rightly (35 min)
 - **problem:** A volcano near a village has reached level 3. You must write a warning that the village radio will read out. It must make people get ready to leave, without making them panic.
 - **your turn:** Write your warning and read it aloud to someone. Ask them what they would do after hearing it. If their answer is wrong, rewrite the warning.
-- **constraints:** Keep it to 60 words or fewer.; Say exactly what people should do and where to go.; Say what scientists know and what they do not know.; Do not promise that nothing will happen, and do not say a time for the eruption.
-- **general:** Start with the most important action.; Name the safe place clearly, outside the red zone of the hazard map.; Say what the alert level means in plain words.; Say when the next update will come.; Say that 112 can be called if someone needs help.; Say who will help people who cannot move quickly, such as older people, babies, a person in a wheelchair or someone living alone.
+- **constraints:** Keep it to 60 words or fewer.; Say exactly what people should do and where to go.; Say what scientists know and what they do not know, and give the chance as a number if you have one.; Do not promise that nothing will happen, and do not say a time for the eruption.
+- **general:** Start with the most important action.; Name the safe place clearly, outside the red zone of the map of danger places.; Say what the alert level means in plain words.; Say when the next update will come.; Say that 112 can be called if someone needs help.; Say who will help people who cannot move quickly, such as older people, babies, a person in a wheelchair or someone living alone.
 - **creative:** Add a short line in a second language spoken near you.; Use a calm, steady voice when you record it.; Draw a simple picture warning for people who cannot read.; Ask someone to listen once and tell you what they would do.
 - **s1 (10 min)**  
-  *Parent does:* List the three most important things people must know. Choose a safe place outside the red valleys of the hazard map. A school on high ground, away from the rivers, is a good choice.  
+  *Parent does:* List the three most important things people must know. Choose a safe place outside the red valleys of the map of danger places. A school on high ground, away from the rivers, is a good choice.  
   *Parent says:* Think about the L'Aquila messages. What went wrong there?  
   *Child mode:* List the three things in order.
 - **s2 (15 min)**  
@@ -485,60 +498,63 @@ On the ninth tap, the bottle leaned over and lay down in the sand, slowly, like 
 ## Worksheets
 ### Reading the ground (core) (core, 16 questions)
 1. (mcq) What happens to soaked sand when it is shaken hard?  
-   Options: It turns to rock / It acts like a liquid for a while / It dries out  
+   Options: It turns to rock / It acts like a liquid for a while / It dries out / It gets colder  
    **Answer:** It acts like a liquid for a while. *Why:* Water pushes the grains apart, so the sand flows.
 2. (fill) When shaking makes wet sand flow like a liquid, it is called ____.  
    **Answer:** ['liquefaction']. *Why:* Liquefaction means turning into a liquid.
 3. (truefalse) Dry sand on a beach liquefies easily when you stamp on it.  
    **Answer:** False. *Why:* False. Liquefaction needs water filling the gaps between the grains.
 4. (mcq) Why did many middle-height buildings fall in Mexico City in 1985?  
-   Options: They were the oldest / They stood on rock / Their sway time matched the ground's shaking  
-   **Answer:** Their sway time matched the ground's shaking. *Why:* Matching sway times caused resonance.
-5. (match) Match each word to its meaning.  
-   **Answer:** Aftershock → a smaller quake after a big one; Swarm → a burst of many small quakes; Resonance → swaying that grows when pushed in time; Reservoir → a lake made by a dam. *Why:* These words appear throughout the lesson.
+   Options: They were the oldest / They stood on rock / They were all new / Their sway matched the ground's beat  
+   **Answer:** Their sway matched the ground's beat. *Why:* Soft clay swayed once every 2 seconds. Blocks of 6 to 15 storeys slowed towards that beat, so each swing added to the last. This is resonance.
+5. (match) Match each word with what it means.  
+   **Answer:** plate → a huge slab of the Earth's outer shell; fault → a crack where two sides can slide past each other; earthquake → the shaking when the rock along a fault slips; epicentre → the spot on the surface above where the slip began. *Why:* Rock on a fault sticks and bends. When it slips, the stored energy spreads out as shaking.
 6. (sort) Sort each into 'warning sign' or 'not a warning sign' for a volcano.  
    **Answer:** a swarm of small quakes → Warning sign; the ground bulging → Warning sign; a rumour on phones → Not a warning sign; rising sulphur gas → Warning sign. *Why:* Signs come from measurements of the volcano itself.
 7. (write) Why did the buried bottle cap rise in the soaked sand?  
    **Answer:** Shaking made the sand act like a liquid, and the light cap floated up through it.. *Why:* Light things float up in liquefied sand, as buried pipes did in real quakes.
 8. (order) Put the Pinatubo story in order.  
-   **Answer:** ['Steam bursts from the mountain', 'Scientists set up seismometers', 'The alert is raised to level 3', 'People are moved away', 'The great eruption']. *Why:* The forecast came before the eruption, so people had time to move.
-9. (count) A 12-storey building sways about one tenth of a second per storey. What is its sway time in seconds?  
-   **Answer:** 1.2. *Why:* 12 times 0.1 is 1.2 seconds.
-10. (draw) Draw a bar chart with these yearly counts: magnitude 7, 15 quakes; magnitude 6, 130 quakes.  
-   **Answer:** Two bars, the magnitude 6 bar nearly nine times taller.. *Why:* Smaller quakes are far more common.
-11. (odd) Odd one out, and why? Swarm, bulge, rising gas, a sunny day.  
-   **Answer:** A sunny day, because it tells you nothing about the volcano.. *Why:* The others are signs of magma moving.
+   **Answer:** ['Steam bursts from the mountain', 'Scientists set up seismographs', 'The alert is raised to level 3', 'People are moved away', 'The great eruption']. *Why:* The forecast came before the eruption, so people had time to move.
+9. (count) A magnitude 6 earthquake and a magnitude 7 earthquake: about how many times more energy does the magnitude 7 release?  
+   **Answer:** 32. *Why:* Each whole step up means about 32 times as much energy.
+10. (mcq) A usual year has 130 earthquakes of magnitude 6. About how many of magnitude 7 would you expect?  
+   Options: About 1,300 / Close to 130 / About 13 / About 1  
+   **Answer:** About 13. *Why:* For each step up there are about 10 times fewer earthquakes, so about 13. The real count is about 15.
+11. (mcq) Which of these is not a sign of a waking volcano?  
+   Options: A sunny day / A swarm of small quakes / The ground bulging / Rising gas  
+   **Answer:** A sunny day. *Why:* The others are signs of magma moving. A sunny day tells you nothing about the volcano.
 12. (label) Label this drawing of the Sinking House test.  
    **Answer:** ['the soaked sand: water fills every gap', 'the house: a coin bottle that tips when the sand fails', 'the spoon: taps the box to shake it']. *Why:* Each part plays a role in the test.
 13. (perspective) Should scientists warn people whenever a volcano is restless?  
    **Answer:** Answers vary. A strong answer says warnings should match how strong the signs are.. *Why:* Both views worry about saving lives.
 14. (write) What did the Kraffts' film do for people near Pinatubo?  
    **Answer:** It showed what eruptions really do, so officials and others believed the danger and moved.. *Why:* Seeing a real eruption convinced doubters.
-15. (truefalse) Aftershocks stop completely after one day.  
-   **Answer:** False. *Why:* False. They fade slowly and can go on for months.
+15. (truefalse) An early warning can give people a few seconds before the strong shaking arrives.  
+   **Answer:** True. *Why:* True. P waves travel faster than the damaging S waves, so a message can reach a city some seconds before the strong shaking.
 16. (fill) During shaking, India's NDMA teaches: drop, cover and ____ on.  
    **Answer:** ['hold']. *Why:* Hold on to your cover until the shaking stops.
 ### Reading the ground (stretch) (stretch, 15 questions)
 1. (mcq) What did Omori find about aftershocks?  
-   Options: They grow stronger with time / Their number falls roughly in step with time / They come exactly every hour  
-   **Answer:** Their number falls roughly in step with time. *Why:* Omori's law says aftershocks fade as one divided by the time.
+   Options: They grow stronger with time / They come exactly every hour / Their number falls roughly in step with time / They stop after one day  
+   **Answer:** Their number falls roughly in step with time. *Why:* Omori's law says aftershocks fade as one divided by the days since the main earthquake.
 2. (mcq) Why did damp sand sometimes hold the house up better than dry sand?  
-   Options: Thin films of water hold the grains together / Damp sand is heavier / The house was lighter  
-   **Answer:** Thin films of water hold the grains together. *Why:* A little water pulls grains together. Too much pushes them apart.
-3. (fill) A lake made by building a dam across a river is called a ____.  
-   **Answer:** ['reservoir']. *Why:* Koyna's reservoir is an example.
-4. (fill) An instrument that measures tiny changes in the slope of the ground is a ____.  
-   **Answer:** ['tiltmeter']. *Why:* Tiltmeters show a volcano bulging.
+   Options: Thin films of water hold the grains together / Damp sand is heavier / The house was lighter / Damp sand has no gaps  
+   **Answer:** Thin films of water hold the grains together. *Why:* A little water pulls grains together. Too much fills the gaps and pushes the grains apart when shaken.
+3. (fill) Straight above the focus, where a slip begins, is the spot on the surface called the ____.  
+   **Answer:** ['epicentre', 'epicenter']. *Why:* The epicentre is straight above the focus.
+4. (fill) As magma rises, the slopes of a volcano bulge and ____ by amounts that instruments can measure.  
+   **Answer:** ['tilt']. *Why:* A bulge and a tilt of the slopes are signs that something is pushing up from below.
 5. (truefalse) At Koyna, quakes rise after the monsoon fills the lake.  
    **Answer:** True. *Why:* True. This pattern is strong evidence that the lake triggers quakes.
-6. (match) Match each place to what it shows.  
-   **Answer:** Niigata → liquefaction; Mexico City → resonance on soft ground; Koyna → people can trigger quakes; Pinatubo → a forecast that saved lives. *Why:* Each place is a clear example of one idea.
+6. (count) A magnitude 5 and a magnitude 7 earthquake: how many times more energy does the magnitude 7 release? Use 32 per step.  
+   **Answer:** 1000. *Why:* 32 times 32 is 1,024, which is about 1,000.
 7. (write) In the Swaying Strings test, why did one string swing much more than the others?  
    **Answer:** The shaking was in time with its own sway, so each push made the swing bigger.. *Why:* This is resonance.
-8. (write) Why are tall towers sometimes safer than middle-height blocks on soft clay?  
-   **Answer:** Their sway time is longer than the clay's shaking, so they are out of time with it.. *Why:* Matching the ground's beat is what makes a building sway most.
-9. (order) Put the signs of a waking volcano in a likely order.  
-   **Answer:** ['Small quakes deep down', 'Shallow swarms of quakes', 'The ground bulges and tilts', 'Ash bursts from the top']. *Why:* Magma rises, cracking rock, then pushes up the ground, then erupts.
+8. (mcq) Why are tall towers sometimes safer than middle-height blocks on soft clay?  
+   Options: They are always built on rock / Their sway is slower than the clay's 2-second beat / They are lighter than houses / They have no storeys  
+   **Answer:** Their sway is slower than the clay's 2-second beat. *Why:* A tall tower's slow sway is out of time with the ground's beat, so the swings do not add up. Matching the beat is what makes a building sway most.
+9. (order) Put the Mount St Helens story of 1980 in order.  
+   **Answer:** ['Small earthquakes begin under the mountain', 'The north side bulges outwards', 'Scientists move people away', 'The side slides off and the volcano explodes']. *Why:* The signs came first. People were moved before the great eruption, two months later.
 10. (count) A year has about 15 magnitude 7 quakes and 130 magnitude 6 ones. How many times more is that?  
    **Answer:** About 9. *Why:* 130 divided by 15 is about 8.7, close to 10.
 11. (sort) Sort each as 'helps people act' or 'stops people acting'.  
@@ -547,44 +563,46 @@ On the ninth tap, the bottle leaned over and lay down in the sand, slowly, like 
    **Answer:** A small hill of sand with the middle toothpick upright and the side ones leaning outward.. *Why:* Tilt is greatest on the slopes of a bulge.
 13. (perspective) Was the L'Aquila trial fair?  
    **Answer:** Answers vary. A strong answer suggests honest words about risk with clear advice.. *Why:* The trial was about how risk was talked about.
-14. (label) Label the parts of the aftershock graph.  
-   **Answer:** ['the main quake: the start of the count', 'the steep drop: fewer aftershocks each day', 'the long tail: a few still coming months later']. *Why:* The shape is Omori's law.
+14. (truefalse) If the sea pulls far back from the beach, you should wait for a siren before you leave.  
+   **Answer:** False. *Why:* False. Leave the beach at once for higher ground. Do not wait for a siren, and do not go to look.
 15. (mcq) What made the Niigata buildings tip over?  
-   Options: Their walls cracked / They were hit by a wave / The sand under them liquefied  
-   **Answer:** The sand under them liquefied. *Why:* The buildings were strong, but the ground gave way.
+   Options: Their walls cracked / They were hit by a wave / A volcano erupted / The sand under them liquefied  
+   **Answer:** The sand under them liquefied. *Why:* The buildings were strong, but the sand under them lost its strength and flowed.
 ### Reading the ground (challenge) (challenge, 16 questions)
-1. (write) Explain liquefaction to a younger child, using a beach.  
-   **Answer:** When you wiggle your feet in wet sand, the water pushes the grains apart and the sand turns soft like soup.. *Why:* A strong answer mentions water between the grains and shaking.
-2. (write) A town is built on soft clay. What should engineers check before building a 15-storey block?  
-   **Answer:** They should find the clay's shaking beat and make sure the building's sway time does not match it.. *Why:* Matching beats cause resonance.
+1. (write) Explain to a younger child why the ground shakes in an earthquake. You may use a stuck almirah.  
+   **Answer:** Rock on a fault gets stuck while the plates keep moving, so it bends. Then the grip fails and the two sides jump past each other, and the stored energy spreads out as shaking, as a stuck almirah jerks forward.. *Why:* An earthquake is a sudden catching-up of a movement that never stopped.
+2. (mcq) A town is built on soft clay. What should engineers check before building a 15-storey block?  
+   Options: The colour of the clay / Whether its sway matches the clay's beat / The price of sand / Whether the ground is flat  
+   **Answer:** Whether its sway matches the clay's beat. *Why:* Matching beats cause resonance, so engineers compare the building's sway with how the ground shakes.
 3. (perspective) Should the Koyna Dam have been built?  
    **Answer:** Answers vary. A strong answer mentions studying the faults and building strong houses.. *Why:* Big projects weigh benefits against risks.
 4. (mcq) Which shows that a forecast must reach people to save lives?  
-   Options: Omori's aftershock count / The Krafft film at Pinatubo / The Niigata buildings  
-   **Answer:** The Krafft film at Pinatubo. *Why:* The film helped people believe the danger and act.
+   Options: Omori's aftershock count / The Niigata buildings / The Gutenberg-Richter rule / The film shown at Pinatubo  
+   **Answer:** The film shown at Pinatubo. *Why:* The film helped officials and villagers believe the danger and act.
 5. (truefalse) A swarm of small quakes means a big quake is certain.  
    **Answer:** False. *Why:* False. Most swarms end without a big quake, but some come before one.
-6. (fill) Small quakes are about 10 times more common for each step ____ in magnitude.  
-   **Answer:** ['down']. *Why:* This is the Gutenberg-Richter pattern.
+6. (fill) An early warning is an alert sent after an earthquake has ____, before the strong shaking arrives.  
+   **Answer:** ['begun', 'started']. *Why:* It is sent once the quake has started, and cannot name the day beforehand.
 7. (sort) Sort each scientist by what they found.  
    **Answer:** aftershocks fade with time → Omori; many small quakes, few big ones → Gutenberg and Richter; the Pinatubo forecast → Punongbayan and Newhall; a rule from the 1891 Japan quake → Omori. *Why:* Each found one pattern or saved lives in one place.
 8. (order) Put the Koyna story in order.  
    **Answer:** ['The dam is built', 'The lake begins to fill', 'Small quakes begin', 'A magnitude 6.3 quake strikes', 'Quakes keep rising after each monsoon']. *Why:* The quakes followed the water.
 9. (count) Day 5 after a big quake had 40 aftershocks. By Omori's rule, about how many come on day 10?  
    **Answer:** About 20. *Why:* Twice the time means about half as many aftershocks.
-10. (draw) Draw a hazard map of a volcano with two valleys, one red for hot flows and one yellow for ash.  
-   **Answer:** A mountain with a red valley and a yellow area, and a safe village marked away from both.. *Why:* Hazard maps show where not to be.
+10. (draw) Draw a map of danger places of a volcano with two valleys, one red for hot flows and one yellow for ash.  
+   **Answer:** A mountain with a red valley and a yellow area, and a safe village marked away from both.. *Why:* Maps of danger places show where not to be.
 11. (label) Label this drawing of a waking volcano.  
    **Answer:** ['the swarm: rock cracking as magma rises', 'the bulge: ground pushed up', 'the gas: sulphur dioxide leaking out']. *Why:* Scientists watch all three together.
-12. (match) Match each tool to what it measures.  
-   **Answer:** Seismometer → shaking of the ground; Tiltmeter → slope of the ground; Laser → distance to the bulge; Gas sampler → sulphur dioxide. *Why:* Each tool watches one sign.
+12. (match) Match each tool with what it watches on a volcano.  
+   **Answer:** a seismograph → the shaking of the ground; instruments on the slopes → the bulge and tilt of the mountain; gas sensors at the vents → the amount of sulphur dioxide. *Why:* Each tool watches one sign. Read together, they are the best warning available.
 13. (write) Write one sentence that helps people fear rightly before a possible eruption.  
    **Answer:** Scientists cannot say exactly when, so pack now and be ready to go to the safe place.. *Why:* A strong answer gives clear action without false certainty or false calm.
-14. (mcq) A building's sway time is 0.6 seconds. Roughly how many storeys does it have?  
-   Options: 60 / 16 / 6  
-   **Answer:** 6. *Why:* At one tenth of a second per storey, 0.6 seconds means about 6 storeys.
-15. (odd) Odd one out, and why? Niigata, Christchurch, Mexico City, a sandcastle on dry sand.  
-   **Answer:** The sandcastle on dry sand, because dry sand does not liquefy.. *Why:* The others had wet or soft ground that failed in shaking.
+14. (mcq) A building rocks once every 0.6 seconds. Allow one tenth of a second for each storey. How many storeys is it?  
+   Options: About 6 / About 60 / About 16 / Near 600  
+   **Answer:** About 6. *Why:* At one tenth of a second per storey, 0.6 seconds means about 6 storeys.
+15. (mcq) Bhuj in 2001 was magnitude 7.7 and Latur in 1993 was 6.2. About how many times more energy did Bhuj release?  
+   Options: About 5 times / About 32 times / Roughly 180 times / About 1.5 times  
+   **Answer:** Roughly 180 times. *Why:* The difference is 1.5 steps, and each step is about 32 times the energy, so roughly 180 times.
 16. (write) You are at a beach and feel shaking for more than 20 seconds. Write what you do, in order.  
    **Answer:** Drop, cover and hold on until it stops. Then go quickly to higher ground or inland, away from rivers and the beach, without waiting for a siren. Call 112 if someone needs help.. *Why:* This follows India's NDMA advice.
 
@@ -594,61 +612,57 @@ On the ninth tap, the bottle leaned over and lay down in the sand, slowly, like 
 - **Tsunami Warning Service-INCOIS (Short)** (INCOIS MoES, 2 min) id `7cQbuP_QIx4`: To see how India's own centre watches for tsunamis and sends warnings. *Check:* 
 
 ## Quiz
-1. (mcq) What does liquefaction need?  
-   Options: Dry, hard rock / Only heavy rain / Loose sand with water in the gaps, and shaking  
-   **Answer:** Loose sand with water in the gaps, and shaking. *Why:* All three must come together.
-2. (mcq) Why do light pipes float up during liquefaction?  
-   Options: The sand acts like a liquid / The pipes are hot / Wind lifts them  
-   **Answer:** The sand acts like a liquid. *Why:* Liquefied sand is like a thick liquid, so light things rise.
-3. (mcq) Why did Mexico City shake much harder than rock nearby?  
-   Options: It is higher up / It is built on soft lake-bed clay / It has more people  
-   **Answer:** It is built on soft lake-bed clay. *Why:* Soft ground amplifies shaking.
-4. (mcq) What is resonance?  
-   Options: A kind of rock / A quake far away / Swaying that grows when pushed in time  
-   **Answer:** Swaying that grows when pushed in time. *Why:* Pushes in time with the sway make it grow.
-5. (mcq) For each step down in magnitude, there are roughly...  
-   Options: the same number / 10 times more quakes / half as many  
+1. (mcq) Why does the ground shake in an earthquake?  
+   Options: The Moon pulls the rock apart / Wind pushes on the mountains / Rock that was stuck and bending suddenly slips / A volcano always erupts first  
+   **Answer:** Rock that was stuck and bending suddenly slips. *Why:* Plates keep moving, so the rock near a fault bends. When the grip fails, the two sides jump past each other and the stored energy spreads out as shaking.
+2. (mcq) Earthquake A is magnitude 6 and earthquake B is magnitude 8. About how much more energy does B release?  
+   Options: About 1,000 times / About 2 times / About 10 times / Roughly 100 times  
+   **Answer:** About 1,000 times. *Why:* Each step up is about 32 times the energy. Two steps are 32 times 32, about 1,000.
+3. (mcq) For each step down in magnitude, there are roughly...  
+   Options: the same number of quakes / half as many quakes / 100 times fewer quakes / 10 times more quakes  
    **Answer:** 10 times more quakes. *Why:* This is the Gutenberg-Richter pattern.
-6. (mcq) What happens to aftershocks over time?  
-   Options: They fade slowly / They grow / They stop at once  
+4. (mcq) What happens to aftershocks over time?  
+   Options: They grow stronger / They fade slowly / They stop at once / They repeat every hour  
    **Answer:** They fade slowly. *Why:* Omori's law says they fade roughly as one over time.
-7. (mcq) Which is a sign that a volcano is waking up?  
-   Options: Birds sing / The sky is blue / The ground bulges  
-   **Answer:** The ground bulges. *Why:* Rising magma pushes the ground up.
-8. (mcq) What did Mount St Helens do before it erupted in 1980?  
-   Options: Shrank / Bulged one or two metres a day / Stayed still  
-   **Answer:** Bulged one or two metres a day. *Why:* Its north side bulged outward fast.
-9. (mcq) What helped officials near Pinatubo believe the danger?  
-   Options: A film of real eruptions / A rumour / A song  
-   **Answer:** A film of real eruptions. *Why:* The Krafft film showed what eruptions do.
-10. (mcq) What did Pinatubo's level 3 mean?  
-   Options: Eruption now / All clear / Eruption possible within two weeks  
-   **Answer:** Eruption possible within two weeks. *Why:* Each level said how soon an eruption might come.
-11. (mcq) What most likely triggered the quakes at Koyna?  
-   Options: A volcano / Filling the reservoir / Mining  
-   **Answer:** Filling the reservoir. *Why:* Quakes began after the lake filled and still follow the water.
-12. (mcq) What went wrong with the message before L'Aquila?  
-   Options: It said small quakes were good news / It was too frightening / It was never given  
-   **Answer:** It said small quakes were good news. *Why:* The calming message made some people feel safe.
-13. (mcq) Where should you go if the sea suddenly pulls far back from the beach?  
-   Options: Down to the beach to look / Into a boat / Away from the beach to higher ground  
+5. (mcq) What does liquefaction need?  
+   Options: Dry, hard rock / Only heavy rain / Loose sand with water in the gaps, and shaking / A volcano close by  
+   **Answer:** Loose sand with water in the gaps, and shaking. *Why:* All three must come together.
+6. (mcq) What is resonance?  
+   Options: Swaying that grows when pushed in time / A kind of rock / A quake far away / A wave in the sea  
+   **Answer:** Swaying that grows when pushed in time. *Why:* Pushes in time with the sway make it grow.
+7. (mcq) Where should you go if the sea suddenly pulls far back from the beach?  
+   Options: Down to the beach to look / Into a boat / Out on the bare sea floor / Away from the beach to higher ground  
    **Answer:** Away from the beach to higher ground. *Why:* A sea pulling back can be a sign that a tsunami is coming. India's NDMA advises leaving the beach at once for higher ground.
-14. (mcq) What three steps does India's NDMA teach for when the ground shakes?  
-   Options: Drop, cover and hold on / Run, shout and jump / Wait, look and call  
+8. (mcq) What three steps does India's NDMA teach for when the ground shakes?  
+   Options: Run, shout and jump / Drop, cover and hold on / Wait, look and call / Stand, stretch and watch  
    **Answer:** Drop, cover and hold on. *Why:* Drop to your hands and knees, cover your head and neck under sturdy cover, and hold on until the shaking stops.
+9. (mcq) Which of these can scientists do today?  
+   Options: Send a warning seconds after a quake begins / Name the day of the next earthquake in a town / Say where an earthquake will strike next Tuesday / Find a sign that works every time  
+   **Answer:** Send a warning seconds after a quake begins. *Why:* Nobody can predict the day of an earthquake. Instruments near a fault can catch the faster P wave and send a warning before the damaging S wave arrives.
+10. (mcq) What helped officials near Pinatubo believe the danger?  
+   Options: A rumour / A song / A film of real eruptions / A promise of money  
+   **Answer:** A film of real eruptions. *Why:* The Krafft film showed what eruptions do.
+11. (mcq) What did Pinatubo's level 3 mean?  
+   Options: Eruption now / All clear / Eruption possible within a day / Eruption possible within two weeks  
+   **Answer:** Eruption possible within two weeks. *Why:* Each level said how soon an eruption might come.
+12. (mcq) What went wrong with the message before L'Aquila?  
+   Options: It was too frightening / It said small quakes were good news / It was never given / It named the day of the quake  
+   **Answer:** It said small quakes were good news. *Why:* The calming message made some people feel safe.
 
 ## Applications
 - Engineers drill into the ground before building, to find loose wet sand and how deep the firm layer lies.
 - Building rules in many cities ask for deep posts called piles, or packed ground, where sand could liquefy.
-- Many volcano observatories use alert levels and hazard maps, as the scientists at Pinatubo did.
+- Many volcano observatories use alert levels and maps of the places in danger, as the scientists at Pinatubo did.
 - In some places, dam builders watch for small quakes as a new reservoir fills, and fill it slowly if quakes begin.
-- India's building code divides the country into seismic zones, so buildings in zones with stronger shaking are designed to be stronger.
+- India's building code divides the country into seismic zones, II to V, so buildings where shaking is likely to be stronger are designed to be stronger.
 - INCOIS in Hyderabad watches for undersea quakes and sends tsunami warnings to India's coasts.
 
 ## Spotted around us
 - At the edge of the sea, wiggle your feet in the wet sand and feel the ground turn soft.
 - Push a friend on a swing in time and out of time. Feel how timing changes the swing.
 - Look for a tall building and a short one side by side. Which do you think sways faster?
+- In the room where you study, find the strongest table or desk. Say how you would drop, cover and hold on beside it, and how you would leave afterwards, by the stairs.
+- Look at the earthquake zone map of India in an atlas or a school book. Find your own state and say which zone it lies in.
 
 ## Open questions
 - **Can scientists ever tell which swarm of small earthquakes will end in a large one?** Most swarms end quietly. The few that come before a large earthquake look much the same at the start, and no measurement yet tells them apart.
@@ -667,17 +681,20 @@ On the ninth tap, the bottle leaned over and lay down in the sand, slowly, like 
 ## Jokes
 - Why did the bridge builder dig deep before building on the beach? *She wanted a firm foundation for her argument.*
 - How can you tell a tall tower from a short house in an earthquake? *Count the sways: the tower takes its time.*
-- What do you call the small quakes that arrive after a big one? *Aftershocks. They always turn up after the party.*
+- Why are aftershocks like the washing-up? *They always come after the main event, and the small ones are the most common.*
 - Why did the volcano scientist bring a ladder to work? *To reach a higher alert level.*
 - Why did the scientist put a tiltmeter on the mountain? *To keep an eye on anything that was leaning.*
 - What do you call sand that cannot stand up? *A bit liquid about it.*
 - Why did the swing go so high? *Somebody finally pushed it in time.*
-- What did the scientist say to the rumbling mountain? *Let's keep this on the level.*
+- Why did the scientist take a swing to the lab? *To study resonance, and because it is more fun than a chair.*
 
 ## Connected maths
 - Imagine that in the Sinking House test, soaked sand needed 6, 9 and 9 taps. Dry sand needed 42, 51 and 48 taps. What was the average for each? **Soaked sand 8 taps, dry sand 47 taps**. 6 plus 9 plus 9 is 24, and 24 divided by 3 is 8. 42 plus 51 plus 48 is 141, and 141 divided by 3 is 47. (queues `math.data.averages.L5`)
 - Each year there are roughly 130 quakes of magnitude 6 and 15 of magnitude 7 worldwide. Write the ratio of magnitude 6 to magnitude 7 quakes, and round it. **130 to 15, which is about 9 to 1**. 130 divided by 15 is about 8.7, which rounds to 9. So there are about 9 magnitude 6 quakes for every magnitude 7 quake. (queues `math.fractions.ratio-and-proportion.L5`)
 - Use the rule 'sway time in seconds equals storeys times 0.1'. What is the sway time of a 4-storey, a 10-storey and a 25-storey building? **0.4 seconds, 1 second and 2.5 seconds**. 4 times 0.1 is 0.4. 10 times 0.1 is 1. 25 times 0.1 is 2.5. (queues `math.algebra.input-output.L5`)
+- Each step up in magnitude means about 32 times more energy. How many times more energy does a magnitude 7 earthquake release than a magnitude 5 one? **About 1,000 times.**. Two steps up is 32 times 32, which is 1,024. That is about 1,000 times. (queues `math.multiplication.scaling.L4`)
+- By Omori's rule, aftershocks each day fall as one divided by the days since the main earthquake. Day 5 has 40 aftershocks. About how many come on day 20? **About 10.**. Day 20 is 4 times later than day 5, so there are about one-quarter as many. 40 divided by 4 is 10. (queues `math.fractions.ratio-and-proportion.L5`)
+- P waves move at about 6 kilometres each second and S waves at about 3.5. An S wave arrives 10 seconds after the P wave. About how far away was the earthquake? **About 84 kilometres, roughly 80.**. Each kilometre takes 1 divided by 3.5, about 0.286 seconds, for an S wave and 1 divided by 6, about 0.167 seconds, for a P wave. The gap grows by about 0.119 seconds for each kilometre. 10 divided by 0.119 is about 84. (queues `math.fractions.ratio-and-proportion.L5`)
 
 ## Song
 The Ground Under My Feet (sci.planet-earth.L5): Topic-level song
@@ -700,7 +717,7 @@ The Ground Under My Feet (sci.planet-earth.L5): Topic-level song
 - What is sand made of? → Tiny grains of rock and shell.
 - Can you stand on water? Can you stand on wet sand? → Not on water, but usually on wet sand, unless it is shaken.
 - How do you make a swing go higher? → Push it at the right moment, in time with its swing.
-- Name one sign that a volcano might erupt. → Small quakes, smoke or steam, or bulging ground.
+- Name one sign that a volcano might erupt. → A swarm of small earthquakes, a bulging slope, or more gas from its vents.
 - What is a warning? → A message that tells you about a danger so you can act.
 - Are big earthquakes common or rare? → Rare. Small ones happen all the time.
 

@@ -903,8 +903,8 @@
   {
    "term": "Trigger",
    "meaning": "A small push, spark or change that lets a waiting store give out its energy.",
-   "example": "A lit match is the trigger that makes sugar burn.",
-   "art": "A labelled drawing that shows this scene: A lit match is the trigger that makes sugar burn."
+   "example": "A spark is the trigger that lights cooking gas.",
+   "art": "A labelled drawing that shows this scene: A spark is the trigger that lights cooking gas."
   },
   {
    "term": "Activation energy",
@@ -973,28 +973,82 @@
    "art": "A labelled drawing that shows this scene: In Einstein's picture a falling stone follows the straightest path through bent space and time."
   },
   {
-   "term": "Quantum",
-   "meaning": "The word for the very small pieces and rules of the tiny world of atoms, where things behave differently from everyday objects.",
-   "example": "A single atom held in a trap is studied with quantum rules.",
-   "art": "A labelled drawing that shows this scene: A single atom held in a trap is studied with quantum rules."
-  },
-  {
-   "term": "Circuit",
-   "meaning": "A closed loop that electric charge can flow round.",
-   "example": "A torch has a circuit from the cell, through the bulb and back.",
-   "art": "A labelled drawing that shows this scene: A torch has a circuit from the cell, through the bulb and back."
-  },
-  {
-   "term": "Conductor",
-   "meaning": "A material that lets electric charge flow through it easily, such as copper or steel.",
-   "example": "A copper wire is a conductor, and a plastic comb is not.",
-   "art": "A labelled drawing that shows this scene: A copper wire is a conductor, and a plastic comb is not."
-  },
-  {
    "term": "Proton",
    "meaning": "A tiny piece of an atom with a positive electric charge.",
    "example": "A cell pumps protons across a membrane, like water pumped behind a dam.",
    "art": "A labelled drawing that shows this scene: A cell pumps protons across a membrane, like water pumped behind a dam."
+  },
+  {
+   "term": "Work",
+   "meaning": "What a force does when it moves something. It is the force times the distance, and it is measured in joules.",
+   "example": "Lifting a 1-kilogram packet of rice 1 metre does 10 joules of work.",
+   "art": "A labelled drawing that shows this scene: Lifting a 1-kilogram packet of rice 1 metre does 10 joules of work."
+  },
+  {
+   "term": "Oxygen",
+   "meaning": "The gas in air that sugar and fuels need in order to give out their stored energy.",
+   "example": "Sugar gives out its stored energy together with oxygen, in a body or in a flame.",
+   "art": "A labelled drawing that shows this scene: Sugar gives out its stored energy together with oxygen, in a body or in a flame."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "A group of atoms joined together, far too small to see.",
+   "example": "An ATP molecule carries energy in one of its joins.",
+   "art": "A labelled drawing that shows this scene: An ATP molecule carries energy in one of its joins."
+  },
+  {
+   "term": "Protein",
+   "meaning": "A large molecule made by living cells. Enzymes and the stretchy resilin in a flea's legs are proteins.",
+   "example": "An enzyme in your spit is a protein.",
+   "art": "A labelled drawing that shows this scene: An enzyme in your spit is a protein."
+  },
+  {
+   "term": "Electric charge",
+   "meaning": "A property of tiny particles. There are two kinds, positive and negative, and opposite kinds pull on each other.",
+   "example": "A plastic comb rubbed through dry hair picks up charge and lifts scraps of paper.",
+   "art": "A labelled drawing that shows this scene: A plastic comb rubbed through dry hair picks up charge and lifts scraps of paper."
+  },
+  {
+   "term": "Membrane",
+   "meaning": "A thin skin that covers a cell or closes off a part inside a cell.",
+   "example": "A cell pumps protons across a membrane, like water pumped behind a dam.",
+   "art": "A labelled drawing that shows this scene: A cell pumps protons across a membrane, like water pumped behind a dam."
+  },
+  {
+   "term": "Mitochondria",
+   "meaning": "Small parts inside most cells that use the energy of food to recharge ATP.",
+   "example": "A muscle cell holds many mitochondria, which keep her ATP topped up.",
+   "art": "A labelled drawing that shows this scene: A muscle cell holds many mitochondria, which keep her ATP topped up."
+  },
+  {
+   "term": "ATP synthase",
+   "meaning": "A tiny molecule that turns like a turbine and joins the third part back on to ADP, making ATP.",
+   "example": "Protons stream through ATP synthase and make it spin.",
+   "art": "A labelled drawing that shows this scene: Protons stream through ATP synthase and make it spin."
+  },
+  {
+   "term": "Resilin",
+   "meaning": "A rubbery protein that stores energy in a flea's back legs and in the hinges of a dragonfly's wings.",
+   "example": "A flea's jump is powered by pads of resilin that spring back.",
+   "art": "A labelled drawing that shows this scene: A flea's jump is powered by pads of resilin that spring back."
+  },
+  {
+   "term": "Tendon",
+   "meaning": "A tough, stretchy cord that joins a muscle to a bone.",
+   "example": "The heel tendon stretches at each running step and gives energy back.",
+   "art": "A labelled drawing that shows this scene: The heel tendon stretches at each running step and gives energy back."
+  },
+  {
+   "term": "Turbine",
+   "meaning": "A wheel with blades that spins when water, steam or air flows past it.",
+   "example": "Water running down from the Mettur dam spins the blades of a turbine.",
+   "art": "A labelled drawing that shows this scene: Water running down from the Mettur dam spins the blades of a turbine."
+  },
+  {
+   "term": "Generator",
+   "meaning": "A machine that turns movement into electric current.",
+   "example": "The motors of a train run as generators when it brakes.",
+   "art": "A labelled drawing that shows this scene: The motors of a train run as generators when it brakes."
   }
  ],
  "experiments": [
@@ -1503,10 +1557,10 @@
      "adult": false,
      "ask": [
       {
-       "q": "What trigger lets a lit match release a spoon of sugar's energy?",
+       "q": "What trigger lets cooking gas give out its stored energy?",
        "good": [
-        "A small push of heat over the hill, after which the sugar gives out far more.",
-        "A small spark, and then the store releases itself."
+        "A small spark, a push of heat over the hill, after which the gas gives out far more.",
+        "A spark or a flame, and then the store releases itself."
        ]
       }
      ]
@@ -2034,11 +2088,11 @@
       ],
       [
        "a spoon of sugar",
-       "the electric pull between its atoms"
+       "the electric pull that holds its atoms joined"
       ],
       [
-       "two magnets held apart",
-       "their magnetic pull"
+       "a plastic comb rubbed in dry hair",
+       "opposite charges pulling on each other"
       ]
      ],
      "a": "as given",
@@ -2308,11 +2362,17 @@
      "outcome": 0
     },
     {
-     "t": "count",
-     "p": "A phone battery holds 54,000 joules. How many times could it lift a 1-kilogram bag by 1 metre?",
-     "a": "5400",
-     "why": "54,000 ÷ 10 = 5,400.",
-     "outcome": 7
+     "t": "mcq",
+     "p": "What makes a flea's jump so fast?",
+     "opts": [
+      "Muscles that shorten very fast",
+      "Long legs that push for a long time",
+      "Pads of a rubbery protein, squeezed slowly and let go by a catch",
+      "Air pushing from underneath"
+     ],
+     "a": 2,
+     "why": "Muscle cannot shorten fast enough. The flea squeezes resilin pads slowly, and a catch holds them. When it lets go, they spring back in about a thousandth of a second.",
+     "outcome": 4
     },
     {
      "t": "mcq",
@@ -2408,9 +2468,9 @@
     },
     {
      "t": "odd",
-     "p": "Which is the odd one out? Stretched spring, lifted bucket, magnets held apart, rubbing hands.",
+     "p": "Which is the odd one out? Stretched spring, lifted bucket, opposite charges held apart, rubbing hands.",
      "a": "Rubbing hands, because friction cannot store energy and the others can",
-     "why": "Springs, lifted buckets and magnets have forces that give the work back. Rubbing turns it into heat.",
+     "why": "Springs, lifted buckets and charges held apart have forces that give the work back. Rubbing turns it into heat.",
      "outcome": 0
     },
     {
@@ -2435,10 +2495,16 @@
      "outcome": 6
     },
     {
-     "t": "count",
-     "p": "1 kilogram of sugar holds about 17 million joules. A kilogram lifted 100 metres holds 1,000. How many times bigger is the sugar's store?",
-     "a": "17000",
-     "why": "17,000,000 ÷ 1,000 = 17,000.",
+     "t": "mcq",
+     "p": "Why does a cell keep spending and recharging ATP?",
+     "opts": [
+      "ATP is small change: a cell spends a little and recharges it",
+      "ATP is a kind of sugar that burns in air",
+      "A cell cannot store any energy",
+      "ATP is bigger than the store in food"
+     ],
+     "a": 0,
+     "why": "Food holds a store far too large to spend in one go. A cell moves energy from food into ATP, spends a small amount, and recharges it again and again.",
      "outcome": 7
     },
     {
@@ -2501,9 +2567,9 @@
     },
     {
      "t": "truefalse",
-     "p": "A match gives the energy that a burning spoon of sugar releases.",
-     "a": false,
-     "why": "False. The match gives only the small push over the hill. The sugar's own store is released.",
+     "p": "A spark lights cooking gas, and the flame gives out far more energy than the spark did.",
+     "a": true,
+     "why": "True. The spark only gives the small push over the hill. The energy comes from the gas's own store.",
      "outcome": 6
     },
     {
@@ -2678,7 +2744,7 @@
  "applications": [
   "Water tanks on roofs in Chennai and other cities store energy in their height, which pushes water to the taps without a pump running all the time.",
   "The Mettur dam on the Cauvery river in Tamil Nadu holds very many tonnes of water high up. Its stored energy turns turbines when water runs down.",
-  "Lifts in blocks of flats use a counterweight about as heavy as the empty car plus half a load, so the motor lifts only the difference.",
+  "Lifts in blocks of flats hang from a cable with a heavy counterweight at the other end, so the motor lifts only the difference.",
   "Kadamparai in Tamil Nadu is a pumped-storage station. At times when electricity is cheap, water is pumped uphill to a store. At busy times, it runs back down through turbines.",
   "A bow stores energy as the string is drawn, and gives it to the arrow. A bamboo vaulting pole stores energy as it bends and gives it back as it straightens.",
   "Food is a chemical store. A teaspoon of ghee holds about 185 kilojoules, and your cells release it slowly through enzymes."
@@ -2967,7 +3033,7 @@
     "Energy goes with the stretch squared."
    ],
    [
-    "A match gives sugar its energy.",
+    "A spark gives cooking gas the energy that its flame releases.",
     false,
     "It gives only the push over the hill."
    ],
@@ -3000,7 +3066,7 @@
    ]
   ]
  },
- "cards_mins": 20,
+ "cards_mins": 25,
  "plan": {
   "start_options": [
    "e1",

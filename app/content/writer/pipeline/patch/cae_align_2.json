@@ -1,0 +1,32 @@
+{
+ "unit": "sci.magnets.compass-and-earth.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "experiments.0.safety",
+   "value": "Use one AA cell only, never a power bank or a wall socket. Never join the two ends of the cell with wire alone, because the wire and the cell get hot. The bulb must always be in the loop, and the loop is closed for about 3 seconds each time. Use weak magnets, never neodymium ones, and keep them away from phones, bank and metro cards, hearing aids and anyone with a pacemaker."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.5.parent",
+   "value": "By a paper estimate, the coil makes roughly 10 to 25 microtesla at the compass. This is for 20 turns round a 5 centimetre tube, about 0.1 to 0.2 amp, and a compass 2 centimetres from the end. The Earth adds about 35 to 40 along the ground. The needle should turn roughly 15 to 30 degrees. Your numbers will differ. If the bulb does not glow, check the joins. If the needle hardly moves, add turns or bring the tube closer. Stop at once if any wire starts to heat up. Backup: use a phone's field-sensor app. Compare the readings next to a steel almirah, a speaker and the middle of the room. Never bring a magnet near the phone."
+  },
+  {
+   "op": "set",
+   "path": "terms.15.example",
+   "value": "From the ground to the centre of the Earth is about 6,370 kilometres, and over half of that is core."
+  },
+  {
+   "op": "set",
+   "path": "applications.6",
+   "value": "Cranes that lift scrap steel, doorbells and loudspeakers each use a coil that becomes a magnet while current flows. A person can switch it on, off or the other way round, as in the room experiment."
+  },
+  {
+   "op": "set",
+   "path": "ask_kids.7",
+   "value": "If a robin could tell us, what would we want to ask about how she senses the field? How could we find out without her telling us?"
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

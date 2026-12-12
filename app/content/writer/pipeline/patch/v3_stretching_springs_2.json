@@ -1,0 +1,34 @@
+{
+ "unit": "sci.forces.stretching-springs.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.1.items.8.p",
+   "value": "A book rests on a table that does not seem to move. How can the table push up on it?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.13.p",
+   "value": "A spring needs 0.5 newtons for each centimetre. A scale up to 5 newtons needs ____ centimetres of travel."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.0.opts",
+   "value": [
+    "About 30 grams",
+    "Close to 480 grams",
+    "About 4.8 kilograms"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.0.why",
+   "value": "12 ÷ 2.5 = 4.8 newtons, and 100 grams pull with 1 newton, so the rice is close to 480 grams. 30 grams multiplies by the rate instead of dividing, and 4.8 kilograms mixes up newtons and kilograms."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.17.b",
+   "value": "Close to 450 grams. 9 ÷ 2 = 4.5 newtons, and 100 grams pull with 1 newton."
+  }
+ ]
+}
