@@ -281,7 +281,7 @@
    ],
    "art": "A sky over a hill reservoir at dusk filled with thousands of small falcons, with a faint map line in the corner running from eastern Asia through Nagaland to southern Africa.",
    "context": "This card gives the yearly rhythms of animals, with Indian examples, and the evidence that some animals carry a yearly clock.",
-   "one_view": "That animals follow the year by day length, and some by an inner yearly clock, is measured in many birds and mammals, and scientists agree on it."
+   "one_view": "That animals follow the year by day length is measured in many birds and mammals. Some also use an inner yearly clock. Scientists agree on both."
   },
   {
    "concept": "Some living beings count many years between flowerings or hatchings, and nobody knows how they count",
@@ -620,7 +620,7 @@
    "title": "One minute, kept from inside",
    "mins": 3,
    "say": "Sit comfortably and close your eyes. I will say 'start', and I want you to raise your hand when you think exactly one minute has passed. Do not count. Just feel it. Start. (Time the child and note the real time without comment.) Now put two fingers on your neck and find your heartbeat. Feel twenty beats. Then feel five slow breaths. Those are two of your own clocks, running all the time. Now open your eyes and look towards the window, but not at the Sun. That light is what set your big clock this morning. Sit for a moment with all three.",
-   "kid": "Close your eyes and raise your hand when you think one minute has passed, without counting. Then feel twenty heartbeats at your neck. Then take five slow breaths. Open your eyes and look at the daylight, but never at the Sun. That light set your body's clock this morning."
+   "kid": "Close your eyes. Raise your hand when you think one minute has passed, without counting. Then feel twenty heartbeats at your neck. Then take five slow breaths. Open your eyes and look at the daylight, but never at the Sun. That light set your body's clock this morning."
   },
   "ask": [
    "Your temperature went up and down each day without your doing anything. What else in you might be keeping a rhythm that you have never noticed?",
@@ -1483,7 +1483,7 @@
     {
      "id": "a1s3",
      "mins": 8,
-     "do": "On the strip, write these in order, with their periods. They are a heartbeat, a breath, a high tide (about 12 hours 25 minutes), a day, a Moon month (about 29 and a half days) and a year. Mark which come from the sky, and which from inside you.",
+     "do": "On the strip, write these in order, with their periods. They are a heartbeat, a breath, a high tide (about 12 hours 25 minutes) and a day. Then add a Moon month (about 29 and a half days) and a year. Mark which come from the sky, and which from inside you.",
      "say": "Which rhythms come from the Earth and Moon? Which come from your body? How many times does your heart beat in one day?",
      "kid": "Write the six rhythms on the strip in order. Mark the ones from the sky.",
      "adult": false,
@@ -1537,10 +1537,10 @@
      "id": "a2s1",
      "mins": 8,
      "do": "Look and listen from a window, a balcony or a doorway for five minutes at four times: at dawn, at midday, at dusk and at night. At night, stay indoors or with a grown-up, and use a window. Write what you see or hear and the time each time. Never look at the Sun.",
-     "say": "Who is awake now? Which birds, insects, other animals and people can you see or hear?",
+     "say": "Who is awake now? Which birds, insects, cats, dogs and people can you see or hear?",
      "kid": "Look and listen for five minutes. Write what you find and the time.",
      "adult": false,
-     "parent": "Stay indoors at night or go out with a grown-up. You may see a crow, a myna, a pigeon, a cat, a dog, a moth by a lamp, a bat, a baker, a milk vendor or a night guard. Do not go near strange animals.",
+     "parent": "Stay indoors at night or go out with a grown-up. You may see crows, mynas, pigeons, cats, dogs, moths by a lamp or a bat. You may also meet a baker, a milk vendor or a night guard. Do not go near strange animals.",
      "wait": "Do the four looks across the day and evening"
     },
     {
@@ -1731,7 +1731,7 @@
      "say": "Look at your seven pages. What pattern do you see? Does it show what caused the pattern?",
      "kid": "Lay out the seven pages. Write what changed and one question you could test.",
      "adult": false,
-     "parent": "A journal shows what goes with what. It does not show the cause. To find a cause, someone has to change one thing and watch again.",
+     "parent": "A journal shows what goes with what, and not why. A test comes next.",
      "think": "If another child kept a journal of a tree in a different city, what could you compare?"
     }
    ]
@@ -1810,7 +1810,7 @@
     {
      "id": "ch1s3",
      "mins": 12,
-     "do": "Test the timer. Fill to the top line, pull off the tape and call out when the level reaches the second line, without looking at the clock. Check against the clock. Try three times and record each.",
+     "do": "Fill to the top line and pull off the tape. Call out when the level reaches the second line, without looking at the clock. Then check against the clock. Try three times and record each.",
      "say": "How close did the timer get to one minute each time? What changed from one try to the next?",
      "kid": "Test the timer three times. Write each time.",
      "adult": false,
@@ -2064,7 +2064,7 @@
      "t": "mcq",
      "p": "A person lives in a cave with no clocks. Her days slowly stretch to 24 hours 40 minutes. What explains this?",
      "opts": [
-      "Her inner clock runs a little long with no light to correct it",
+      "Her clock runs long with no light to reset it",
       "The Sun is slowing down",
       "She has forgotten how to tell time",
       "The cave is colder than outside"
@@ -2306,7 +2306,7 @@
     },
     {
      "t": "write",
-     "p": "A night nurse is cold and slow at four in the morning. Explain kindly, using the daily curve. Say one thing that could help.",
+     "p": "A night nurse is cold and slow at four in the morning. Explain kindly. Say one thing that could help.",
      "lines": 3,
      "a": "At that hour the body temperature and alertness are near their daily lowest, so this is natural and not laziness. Bright light during the shift, a dark room for day sleep and regular meals can help.",
      "why": "A strong answer is kind and uses the daily curve.",
@@ -2570,7 +2570,7 @@
    "opts": [
     "'Saw some bats. It was nice.'",
     "'Bats are amazing animals.'",
-    "'14 June, 6.40 pm, balcony, cloudy: 3 bats flew towards the tank.'",
+    "'14 June, 6.40 pm, balcony, cloudy: 3 bats flew past.'",
     "'Bats again, as usual.'"
    ],
    "a": 2,
@@ -2628,12 +2628,12 @@
  ],
  "ask_kids": [
   "You were hottest and quickest at certain times in your journal. Did you guess it right? What surprised you?",
-  "Without looking at a clock, what time do you think it is now? How did you guess?",
+  "Can you tell when it is nearly time for school or food, with no clock? What tells you?",
   "Which animal on your street is awake when you are asleep? What do you think it does?",
   "A night nurse is cold and slow at four in the morning. What could your family or your street do to help someone who works at night?",
   "If you had to make a nature journal of one tree for a year, which tree would you choose, and what number would you count?",
   "Is it fair to make all children start school at the same hour? Who might find it harder?",
-  "A bamboo counts 48 years and nobody knows how. What would you try to find out?",
+  "Suppose you wanted to find out how a bamboo counts its years. What would be your first step?",
   "Your family has festivals that follow the crop or the season. What does the festival tell you about the weather of that month?"
  ],
  "jokes": [
@@ -2703,7 +2703,7 @@
    "explain": "6.00 am + 12 h 25 min = 6.25 pm. 6.25 pm + 12 h 25 min = 6.50 am the next day. Then 7.15 pm. Each day the tide is about 50 minutes later.",
    "math_unit": "math.time.L4",
    "context": "This problem uses the tide period to predict times, as a fisher would.",
-   "why_maths": "Adding the period again and again gives a pattern. It shows why the tide is about 50 minutes later each day."
+   "why_maths": "Adding the period again and again gives a pattern, so you can predict tides well ahead."
   },
   {
    "problem": "The neelakurinji flowers every 12 years, and it flowered in 2018. The mautak bamboo flowers every 48 years, and it flowered in 2006. In which years will each flower next? How many kurinji flowerings would a person see between age 9 in 2026 and age 90 in 2107?",

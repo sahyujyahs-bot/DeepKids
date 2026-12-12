@@ -1,0 +1,20 @@
+{
+ "unit": "sci.chemistry.kinds-of-reactions.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "games.0.printables.2.items.1",
+   "value": "Pass 2: practice only for the tricky cards, no points"
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "Not every reaction passes electrons. When soap meets hard water, calcium and sodium swap partners. Each keeps the same number of electrons that it had before. Nothing is oxidised and nothing is reduced. The same is true of baking soda and vinegar. So there are now two ways to sort a reaction. One asks about the pattern of partners: combination, decomposition, displacement or double displacement. The other asks about electrons: redox or not. The two ways cut across each other. Rusting is a combination and a redox reaction. Quicklime joining water is a combination and not redox. Each way of sorting shows something the other hides."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.1",
+   "value": "Quicklime + water → slaked lime: combination, not redox."
+  }
+ ]
+}

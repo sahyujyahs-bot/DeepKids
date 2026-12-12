@@ -657,49 +657,49 @@ The sun came over the gopuram. On the stone bottom of the tank, under the skater
 
 ## Quiz
 1. (mcq) Carbon dioxide and water both have three atoms. Why can their shapes differ?  
-   Options: Carbon dioxide has heavier atoms / Water is a liquid, so its atoms bend / A formula counts atoms but not where they sit / Their formulas give the shape  
+   Options: Carbon dioxide has heavier atoms / A formula counts atoms but not where they sit / Water is a liquid, so its atoms bend / Their formulas give the shape  
    **Answer:** A formula counts atoms but not where they sit. *Why:* Water's oxygen has two lone pairs that push its bonds into a bend. Carbon has none, so its two bonds point opposite ways.
 2. (mcq) Three balloons are tied together at their knots. They spread into a flat triangle. What does this show?  
-   Options: Balloons are attracted to each other / Pairs of electrons push each other as far apart as they can / Electrons are attracted to each other / Three things always make a triangle  
+   Options: Balloons are attracted to each other / Three things always make a triangle / Electrons are attracted to each other / Pairs of electrons push each other as far apart as they can  
    **Answer:** Pairs of electrons push each other as far apart as they can. *Why:* Like charges repel. Electron pairs spread out for the same reason the balloons do.
 3. (mcq) An atom has four electron pairs, all shared in bonds. What shape do the atoms make?  
-   Options: A flat square / A straight line / A flat triangle / A tetrahedron  
+   Options: A tetrahedron / A straight line / A flat triangle / A flat square  
    **Answer:** A tetrahedron. *Why:* Four pairs get farthest apart at the corners of a tetrahedron, 109.5 degrees apart. A flat square would put them only 90 degrees apart.
 4. (mcq) Ammonia has three bonds and one lone pair. What shape do its four atoms make?  
-   Options: A low pyramid / A flat triangle / A bent line / A straight line  
+   Options: A bent line / A flat triangle / A low pyramid / A straight line  
    **Answer:** A low pyramid. *Why:* The four pairs point to the corners of a tetrahedron, but only three corners hold atoms. The lone pair takes the fourth.
 5. (mcq) Why is a water molecule polar?  
-   Options: Hydrogen is heavier than oxygen / It has more hydrogen atoms than oxygen atoms / Oxygen pulls electrons harder, and the bend stops the pulls cancelling / It is a liquid at room temperature  
+   Options: Hydrogen is heavier than oxygen / It has more hydrogen atoms than oxygen atoms / It is a liquid at room temperature / Oxygen pulls electrons harder, and the bend stops the pulls cancelling  
    **Answer:** Oxygen pulls electrons harder, and the bend stops the pulls cancelling. *Why:* Both facts are needed. Unequal pulls make polar bonds, and the bent shape means they do not cancel.
 6. (mcq) Carbon dioxide has two polar bonds. Why is the molecule not polar?  
-   Options: Carbon pulls harder than oxygen / It is straight, so the two pulls cancel / Its bonds are not polar / It has lone pairs  
+   Options: It is straight, so the two pulls cancel / Carbon pulls harder than oxygen / Its bonds are not polar / It has lone pairs  
    **Answer:** It is straight, so the two pulls cancel. *Why:* Equal pulls in opposite directions cancel, like two equal teams in a tug of war.
 7. (mcq) Which two things does a hydrogen bond join?  
-   Options: Two hydrogen atoms in one molecule / Two oxygen atoms in one molecule / Two atoms of any kind that share a pair / A slightly positive hydrogen and a slightly negative atom in another molecule  
+   Options: Two hydrogen atoms in one molecule / Two oxygen atoms in one molecule / A slightly positive hydrogen and a slightly negative atom in another molecule / Two atoms of any kind that share a pair  
    **Answer:** A slightly positive hydrogen and a slightly negative atom in another molecule. *Why:* Opposite charges attract. The positive hydrogen of one water molecule is drawn to the negative oxygen of its neighbour.
 8. (mcq) Boiling a kettle makes steam, not hydrogen and oxygen gas. Why?  
-   Options: Heat breaks the weak holds between molecules, not the strong bonds inside them / Water molecules are too small to break / Steam is hydrogen and oxygen / Heat only breaks the oxygen atoms  
+   Options: Water molecules are too small to break / Heat breaks the weak holds between molecules, not the strong bonds inside them / Steam is hydrogen and oxygen / Heat only breaks the oxygen atoms  
    **Answer:** Heat breaks the weak holds between molecules, not the strong bonds inside them. *Why:* A hydrogen bond is about twenty times weaker than a bond inside a molecule. Boiling only reaches the weak ones.
 9. (mcq) A drop of soap lands on a dome of water on a coin. The dome spills. What has changed?  
-   Options: Soap makes the water heavier / Soap warms the water / Soap loosens the holds between surface water molecules / Soap makes the coin slippery  
+   Options: Soap makes the water heavier / Soap warms the water / Soap makes the coin slippery / Soap loosens the holds between surface water molecules  
    **Answer:** Soap loosens the holds between surface water molecules. *Why:* A surface pulls tight because of the holds between molecules. Soap pushes between them and the tightness falls.
 10. (mcq) Why does water climb a dipped tissue against gravity?  
-   Options: Gravity is weaker near tissue / Water holds to the fibres and to other water / Tissue pulls with a magnet / Water is lighter than air  
+   Options: Water holds to the fibres and to other water / Gravity is weaker near tissue / Tissue pulls with a magnet / Water is lighter than air  
    **Answer:** Water holds to the fibres and to other water. *Why:* Adhesion to the fibres and cohesion between water molecules draw water up the narrow gaps.
 11. (mcq) A fair test compares drops on a coin for plain water and soapy water. Which keeps the test fair?  
-   Options: A new coin for every try / A larger dropper for the soapy water / One try for each liquid / The same coin, dropper and height, with three tries each  
+   Options: A new coin for every try / The same coin, dropper and height, with three tries each / One try for each liquid / A larger dropper for the soapy water  
    **Answer:** The same coin, dropper and height, with three tries each. *Why:* Only the liquid should change. Three tries guard against one odd result.
 12. (mcq) Methane has no charged sides but turns liquid at very low temperatures. What holds its molecules?  
-   Options: Brief tiny charges from shifting electrons / Hydrogen bonds / Strong bonds between molecules / Nothing holds them  
+   Options: Strong bonds between molecules / Hydrogen bonds / Brief tiny charges from shifting electrons / Nothing holds them  
    **Answer:** Brief tiny charges from shifting electrons. *Why:* Electrons move, so at any instant one side is a little more negative. This sets up a brief pull in the next molecule.
 13. (mcq) A gecko slips on a dusty wall but not on clean glass. Why?  
-   Options: Dust is sticky / Glass is a liquid / Dust keeps the tiny toe tips from coming close enough to the wall / Geckos use suction cups  
+   Options: Dust keeps the tiny toe tips from coming close enough to the wall / Glass is a liquid / Dust is sticky / Geckos use suction cups  
    **Answer:** Dust keeps the tiny toe tips from coming close enough to the wall. *Why:* Weak pulls act only over very small gaps. A hold needs the toe tips to come extremely close.
 14. (mcq) Why are only weak bonds between the two strands of DNA?  
-   Options: Weak bonds are easier to make / A cell can open them a few at a time to read or copy the instructions / Strong bonds are not found in cells / The strands must break apart for good  
+   Options: Weak bonds are easier to make / The strands must break apart for good / Strong bonds are not found in cells / A cell can open them a few at a time to read or copy the instructions  
    **Answer:** A cell can open them a few at a time to read or copy the instructions. *Why:* The strong bonds along each strand keep the order of bases safe. Weak bonds between the strands let a cell open the strands like a zip.
 15. (mcq) Chemists wrote a new hydrogen bond definition in 2011 with no single cut-off number. Why?  
-   Options: Chemists could not measure them / Hydrogen bonds are not real / They forgot to give a number / Holds come in every strength, with no sharp line between bond and pull  
+   Options: Chemists could not measure them / Holds come in every strength, with no sharp line between bond and pull / They forgot to give a number / Hydrogen bonds are not real  
    **Answer:** Holds come in every strength, with no sharp line between bond and pull. *Why:* The definition lists evidence to look for. No measurement splits a bond from a weaker pull.
 
 ## Applications

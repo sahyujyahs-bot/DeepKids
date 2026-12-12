@@ -56,7 +56,7 @@
    "concept": "Combination can undo decomposition: the lime that turns back into stone",
    "status": "defined",
    "definition": "A cycle of reactions is a chain of changes that ends with the substance it began with.",
-   "description": "Limestone is a rock made of calcium carbonate. For thousands of years people have heated it in kilns to about 900 degrees Celsius. It decomposes into quicklime and carbon dioxide. Builders add water, and the quicklime combines with it to make slaked lime, a soft white paste. They spread the paste on a wall. Over months and years, the slaked lime combines with carbon dioxide from the air. It turns back into calcium carbonate, the same compound as the rock. One decomposition and two combinations make a full circle. The wall is, in the end, a sheet of limestone that people shaped while it was soft.",
+   "description": "Limestone is a rock made of calcium carbonate. For thousands of years people have heated it in kilns to about 900 degrees Celsius. It decomposes into quicklime and carbon dioxide. Builders add water, and the quicklime combines with it to make slaked lime, a soft white paste. They spread the paste on a wall. Over months and years, the slaked lime combines with carbon dioxide from the air. It turns back into calcium carbonate, the same compound as the rock. One decomposition and then two more changes make a full circle. The wall is, in the end, a sheet of limestone that people shaped while it was soft.",
    "examples": [
     "Heat: CaCO₃ → CaO + CO₂. Water: CaO + H₂O → Ca(OH)₂. Air: Ca(OH)₂ + CO₂ → CaCO₃ + H₂O.",
     "The smooth white lime plaster on old houses in Chettinad, Tamil Nadu, hardened in this way.",
@@ -97,7 +97,7 @@
    "description": "Iron displaces copper, and copper cannot displace iron. Chemists tested many pairs like this and put the metals in order. The list runs from the most reactive to the least: potassium, sodium, calcium, magnesium, aluminium, zinc, iron, lead, copper, silver, gold. Any metal can displace the ones below it. The list also explains where metals are found. Gold is at the bottom. It hardly reacts with anything, so people find it in rock and river sand as shining metal. Iron is higher up. In nature it is always found combined with oxygen, as red and black rock called ore. Aluminium is higher still, and holds its oxygen so firmly that nobody could free the metal until the 1800s.",
    "examples": [
     "Zinc is above iron, so zinc displaces iron. Silver is below copper, so copper displaces silver.",
-    "Gold jewellery from Keeladi in Tamil Nadu, more than 2,000 years old, still shines. Iron tools of the same age are mostly rust.",
+    "Gold jewellery in museums, more than 2,000 years old, still shines. Iron tools of the same age are mostly rust.",
     "Sodium is so reactive that it is never found as a metal in nature, only in compounds such as common salt."
    ],
    "perspectives": [],
@@ -109,7 +109,7 @@
    "concept": "Double displacement: two compounds swap partners",
    "status": "defined",
    "definition": "In a double displacement reaction, two compounds exchange parts and form two new compounds. Often one of the new compounds does not dissolve, and it appears as a solid called a precipitate.",
-   "description": "Sometimes no free element is involved. Two compounds meet in water, and each gives its partner to the other. Tap water in many Indian cities is 'hard'. It holds dissolved calcium compounds. Soap is a compound of sodium. When soap meets hard water, the calcium and the sodium swap places. The new calcium compound does not dissolve. It shows up as grey-white scum on the bucket. One fizz in the kitchen holds two kinds of reaction. Baking soda and vinegar first swap partners and make carbonic acid. The carbonic acid then decomposes at once into water and carbon dioxide gas. So sorting a reaction sometimes means finding the steps inside it.",
+   "description": "Sometimes no free element is involved. Two compounds meet in water, and each gives its partner to the other. Water in many places in India, especially borewell water, is 'hard'. It holds dissolved calcium compounds. Soap is a compound of sodium. When soap meets hard water, the calcium and the sodium swap places. The new calcium compound does not dissolve. It shows up as grey-white scum on the bucket. One fizz in the kitchen holds two kinds of reaction. Baking soda and vinegar first swap partners and make carbonic acid. The carbonic acid then decomposes at once into water and carbon dioxide gas. So sorting a reaction sometimes means finding the steps inside it.",
    "examples": [
     "Soap in rainwater or filtered soft water lathers easily. In hard borewell water the same soap makes scum first.",
     "Step 1: baking soda + vinegar → sodium acetate + carbonic acid. Step 2: carbonic acid → water + carbon dioxide.",
@@ -205,10 +205,10 @@
    "concept": "Some reactions are not redox, so there are two ways of sorting",
    "status": "defined",
    "definition": "A reaction is redox if electrons pass from one substance to another. If no substance gains or loses electrons, the reaction is not redox.",
-   "description": "Not every reaction passes electrons. When soap meets hard water, calcium and sodium swap partners. Each keeps the same number of electrons that it had before. Nothing is oxidised and nothing is reduced. The same is true of baking soda and vinegar. So there are now two ways to sort a reaction. One asks about the pattern of partners: combination, decomposition, displacement or double displacement. The other asks about electrons: redox or not. The two ways cut across each other. Rusting is a combination and a redox reaction. Slaked lime taking carbon dioxide from the air is a combination and not redox. Each way of sorting shows something the other hides.",
+   "description": "Not every reaction passes electrons. When soap meets hard water, calcium and sodium swap partners. Each keeps the same number of electrons that it had before. Nothing is oxidised and nothing is reduced. The same is true of baking soda and vinegar. So there are now two ways to sort a reaction. One asks about the pattern of partners: combination, decomposition, displacement or double displacement. The other asks about electrons: redox or not. The two ways cut across each other. Rusting is a combination and a redox reaction. Quicklime joining water is a combination and not redox. Each way of sorting shows something the other hides.",
    "examples": [
     "Iron + oxygen → rust: combination, redox.",
-    "Slaked lime + carbon dioxide → limestone: combination, not redox.",
+    "Quicklime + water → slaked lime: combination, not redox.",
     "Iron + copper sulphate: displacement, redox. Soap + hard water: double displacement, not redox."
    ],
    "perspectives": [],
@@ -263,7 +263,7 @@
    "concept": "Plants run the reaction the other way, and living beings filled the air with oxygen",
    "status": "defined",
    "definition": "Photosynthesis is the set of reactions in which plants, algae and some bacteria use light to turn carbon dioxide and water into sugar and oxygen gas.",
-   "description": "Respiration oxidises sugar to carbon dioxide. Photosynthesis goes the opposite way. A leaf uses the energy of sunlight to reduce carbon dioxide to sugar. The electrons for this are taken from water. The water is oxidised, and oxygen gas is released. The young Earth had almost no oxygen gas in its air. Then tiny living beings called cyanobacteria began to photosynthesise. About 2.4 billion years ago, oxygen began to build up in the air and sea. The iron dissolved in the old seas was oxidised and sank as rust. It lies today in red-banded rocks, including the iron ore hills of Karnataka, Odisha and Jharkhand. So the ore in the furnace was oxidised by living beings long ago.",
+   "description": "Respiration oxidises sugar to carbon dioxide. Photosynthesis goes the opposite way. A leaf uses the energy of sunlight to reduce carbon dioxide to sugar. The electrons for this are taken from water. The water is oxidised, and oxygen gas is released. The young Earth had almost no oxygen gas in its air. Then tiny living beings called cyanobacteria began to photosynthesise. About 2.4 billion years ago, oxygen began to build up in the air and sea. Much of the iron dissolved in the old seas was oxidised and sank as rust. It lies today in red-banded rocks, including the iron ore hills of Karnataka, Odisha and Jharkhand. So the ore in the furnace was oxidised by living beings long ago.",
    "examples": [
     "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂, with light. It is the respiration equation read backwards.",
     "The oxygen you breathe in now was released by a plant, an alga or a cyanobacterium.",
@@ -487,7 +487,7 @@
    "'That is like lemon on a cut apple,' said Ammini. 'The lemon gets used up and the apple stays pale.'",
    "'The same thing,' said Rahel chechi. 'Something always gives electrons when oxygen is near. You can only choose what.'",
    "Joju had been breathing on a flake to see if it would rust faster. He stopped. 'Chechi, where does the oxygen come from? Does it run out?'",
-   "'Look at the lake,' said Rahel chechi. Along the bank the water was green with tiny floating beings and water hyacinth. 'They take in carbon dioxide and water, and with sunlight they make sugar. Oxygen is what they let go. Long before any trees, beings like the smallest of those put oxygen into the air for the first time. The rust-red ore in your hand was made then, when that new oxygen met the iron in the sea.'",
+   "'Look at the lake,' said Rahel chechi. Along the bank the water was green with tiny floating beings and water hyacinth. 'They take in carbon dioxide and water, and with sunlight they make sugar. Oxygen is what they let go. Long before any trees, beings like the smallest of those put oxygen into the air for the first time. Much of the rust-red ore in your hand was made when that new oxygen met the iron in the sea.'",
    "Ammini turned the stone over. 'So living beings made the oxygen. The oxygen made the ore. People took the oxygen off with coal, which was once plants. And now oxygen from these plants is taking the boat back.'",
    "'And you are breathing the same oxygen while you say it,' said Rahel chechi, 'and it is taking electrons from your breakfast.'",
    "Mr Varkey laughed, a little uneasily. 'Then nothing here is simply mine. Not the boat, not the air.'",
@@ -518,7 +518,7 @@
   "deep_truth": {
    "truth": "The bare apple slice turned brown, and the slice under lemon juice stayed pale. A nail rusts over weeks, a candle burns in an hour, and your cells use oxygen every second. In each of these, oxygen takes electrons from something. We gave them four names because they look different to us. They are one kind of event at four speeds.",
    "habit": "We name things by how they look: browning in the kitchen, rusting on the gate, burning in the lamp, breathing in the body. The names put the body in one box and the gate in another, as if different laws ran in each.",
-   "evidence": "In the browning race, keeping oxygen away with a wrap, or giving the oxygen vitamin C to take electrons from, both kept the slice pale. The same two methods, a barrier and something oxidised in its place, are what protect a steel hull."
+   "evidence": "In the browning race, a wrap that kept oxygen away kept the slice pale. So did a dip that gave the oxygen vitamin C to take electrons from. The same two methods, a barrier and something oxidised in its place, are what protect a steel hull."
   },
   "three": {
    "who_am_i": "The oxidation in your cells is the same kind of reaction as the rusting of a gate, run in small careful steps. The oxygen for it was released by plants and tiny water beings. You are not separate from the chemistry of the air and the rocks. You are one of the places where it happens.",
@@ -1730,7 +1730,7 @@
        "b": "Combination. Not redox. Two substances join, and no electrons pass."
       },
       {
-       "f": "Card 13. Two gases, hydrogen and oxygen, join to make water.",
+       "f": "Card 13. Two gases, hydrogen and oxygen, join to make water. (Reading only: this mixture can explode.)",
        "b": "Combination. Redox. Hydrogen gives electrons to oxygen."
       },
       {
@@ -1753,7 +1753,7 @@
      "items": [
       "Columns: Combination, Decomposition, Displacement, Double displacement",
       "Rows: Redox, Not redox",
-      "Draw a line for each column and each row on a sheet of paper. Make each cell big enough to hold two cards."
+      "Draw a line for each column and each row on a sheet of paper. Make each cell big enough to hold several cards. The combination and redox cell may hold seven."
      ]
     },
     {
@@ -1761,7 +1761,7 @@
      "title": "Score sheet with 2 passes",
      "items": [
       "Pass 1: write the points for each card, up to 16 cards",
-      "Pass 2: write the points for each tricky card",
+      "Pass 2: practice only for the tricky cards, no points",
       "Total at the bottom. Team target: 24 out of 32 points"
      ]
     }
@@ -1770,7 +1770,7 @@
     "This is a team game. All the players share one score and try to beat the target of 24 points. A player alone plays the same way.",
     "Shuffle the 16 cards face down. In turn, a player draws the top card and reads the front aloud. The other players may talk about it. The player who drew it chooses the cell of the grid for the card, then turns the card over to check.",
     "A card scores 2 points if both the column and the row were right, and 1 point if only one was right. A card that scores 2 stays in its cell. A card that scores 0 or 1 goes to the tricky pile and is read aloud with its back.",
-    "When the 16 cards have been drawn, shuffle the tricky pile and go through it once more with the same scoring. After the second time a card is read aloud and put in its right cell and the game does not go further.",
+    "When the 16 cards have been drawn, shuffle the tricky pile and go through it once more for practice, with no points. After this second time each card is read aloud and put in its right cell, and the game ends.",
     "Count the points. The most that can be scored is 32. Reach 24 or more and the team wins. Turns pass to the left, and it does not matter if players have drawn different numbers of cards.",
     "Cards marked reading only describe reactions that are not for a child to try."
    ],
@@ -1787,7 +1787,7 @@
     {
      "id": "g1s2",
      "mins": 15,
-     "do": "Take turns to draw a card and read it aloud. Decide the column and the row. Turn the card over to check, and write the points. Put wrong cards in the tricky pile. When the pile is done, play the tricky pile once more.",
+     "do": "Take turns to draw a card and read it aloud. Decide the column and the row. Turn the card over to check, and write the points. Put wrong cards in the tricky pile. When the pile is done, go through the tricky pile once more for practice, with no points.",
      "say": "Which column does this card go in? Which row?",
      "kid": "Draw a card. Choose a cell. Check the back.",
      "adult": false,
@@ -1994,7 +1994,7 @@
      "p": "Match each metal fact to the reason.",
      "pairs": [
       [
-       "Gold from Keeladi still shines after 2,000 years",
+       "Gold is found as a shining metal in river sand",
        "Gold is at the bottom of the reactivity series"
       ],
       [
@@ -2064,9 +2064,9 @@
     },
     {
      "t": "count",
-     "p": "Rusting 10 grams of iron makes about 14 grams of rust. How many grams of that rust are oxygen?",
-     "a": "4",
-     "why": "The rust weighs about 14 grams and 4 of those are oxygen. So 4 out of 14.",
+     "p": "Rusting 20 grams of iron makes about 28 grams of rust. How many grams of that rust are oxygen?",
+     "a": "8",
+     "why": "The rust weighs about 28 grams and the iron was 20 grams. The extra 8 grams came from the oxygen that joined it.",
      "outcome": 3
     },
     {
@@ -2147,24 +2147,24 @@
     },
     {
      "t": "fill",
-     "p": "An aluminium vessel lasts for years because of a thin clear ____ layer.",
+     "p": "Packets of chips are filled with ____ gas, so that oxygen does not turn the oil rancid.",
      "a": [
-      "oxide"
+      "nitrogen"
      ],
-     "why": "The aluminium oxide clings to the metal and seals it from the air.",
+     "why": "Nitrogen hardly reacts with the oil, so it fills the packet in place of air and keeps the oxygen out.",
      "outcome": 5
     },
     {
      "t": "mcq",
-     "p": "Iron oxide, Fe₂O₃, is heated with carbon. What happens to the carbon?",
+     "p": "Hot copper oxide meets hydrogen gas and makes copper and water. What happens to the hydrogen?",
      "opts": [
       "It loses electrons and is reduced",
       "It stays the same",
       "It takes the oxygen and is oxidised",
-      "It turns into iron"
+      "It turns into copper"
      ],
      "a": 2,
-     "why": "Carbon gains oxygen, which is oxidation. The iron oxide loses oxygen, which is reduction.",
+     "why": "Hydrogen gains oxygen, which is oxidation. The copper oxide loses oxygen, which is reduction.",
      "outcome": 4
     },
     {
@@ -2235,7 +2235,7 @@
       "Slaked lime on the wall slowly takes carbon dioxide from the air",
       "It hardens back into limestone"
      ],
-     "why": "One decomposition and two combinations make a full circle.",
+     "why": "One decomposition and then two more changes make a full circle.",
      "outcome": 0
     },
     {
@@ -2268,9 +2268,9 @@
     },
     {
      "t": "count",
-     "p": "A tumbler holds 15 cm of air above the water. Rusting uses one-fifth of it. How many cm does the water rise?",
-     "a": "3",
-     "why": "15 ÷ 5 = 3 centimetres.",
+     "p": "A tumbler holds 20 cm of air above the water. Rusting uses one-fifth of it. How many cm does the water rise?",
+     "a": "4",
+     "why": "20 ÷ 5 = 4 centimetres.",
      "outcome": 5
     },
     {
@@ -2337,25 +2337,25 @@
     },
     {
      "t": "mcq",
-     "p": "A friend says: 'The lemon was oxidised, so nothing was reduced.' What is wrong?",
+     "p": "A friend says: 'The iron lost electrons, so it was reduced.' What is wrong?",
      "opts": [
-      "Lemon cannot be oxidised",
-      "Oxidation needs no electrons",
-      "Reduction means adding more oxygen",
-      "Oxygen took the electrons, so oxygen was reduced"
+      "Iron cannot lose electrons",
+      "Reduction needs no electrons",
+      "Oxygen cannot take electrons",
+      "Losing electrons is oxidation, so the iron was oxidised"
      ],
      "a": 3,
-     "why": "Oxidation and reduction happen together. Whatever takes the electrons is reduced.",
+     "why": "Losing electrons is oxidation. The iron was oxidised, and whatever took its electrons was reduced.",
      "outcome": 4
     },
     {
      "t": "fill",
-     "p": "Zinc leaves a furnace as a ____ and must be cooled and caught.",
+     "p": "A fire blanket puts out a fire by keeping ____ away from the fuel.",
      "a": [
-      "vapour",
-      "gas"
+      "oxygen",
+      "air"
      ],
-     "why": "Zinc boils at 907 degrees Celsius, below the heat needed to reduce its ore.",
+     "why": "A fire needs fuel, heat and oxygen. A blanket takes away the oxygen.",
      "outcome": 6
     },
     {
@@ -2425,7 +2425,7 @@
      "t": "write",
      "p": "Why is it fair to say that the iron in your gate was oxidised long ago by living beings?",
      "lines": 3,
-     "a": "Cyanobacteria released oxygen, and this oxidised the dissolved iron in the sea, which made the red ore. People then reduced the ore to get iron, and the gate is oxidising it again.",
+     "a": "Cyanobacteria released oxygen. It oxidised the iron dissolved in the sea, which made the red ore. People later reduced the ore to get iron, and now the gate is oxidising it again.",
      "why": "A strong answer links living beings, oxygen, ore and rust in one chain.",
      "outcome": 5
     },
@@ -2438,9 +2438,9 @@
     },
     {
      "t": "count",
-     "p": "A series lists 11 metals. How many different pairs can be made from them?",
-     "a": "55",
-     "why": "11 × 10 ÷ 2 = 55. Each pair has exactly one direction, so a single list of 11 settles all 55.",
+     "p": "A list has 8 metals. How many different pairs can be made from them?",
+     "a": "28",
+     "why": "8 × 7 ÷ 2 = 28. Each pair is counted once.",
      "outcome": 1
     },
     {
@@ -2510,11 +2510,11 @@
    "p": "A cook heats baking soda in a cake. One substance splits into three. Which pattern is this?",
    "opts": [
     "Combination",
-    "Displacement",
     "Decomposition",
+    "Displacement",
     "Double displacement"
    ],
-   "a": 2,
+   "a": 1,
    "why": "One substance in, several out: that is decomposition, and heat is what supplies the energy.",
    "outcome": 0
   },
@@ -2523,11 +2523,11 @@
    "p": "A limestone wall is whitewashed with lime. Months later it is hard again. What does this show?",
    "opts": [
     "Lime can never change back",
-    "A decomposition can be undone by combinations",
+    "Whitewash is a paint with no reaction",
     "Limestone is a metal",
-    "Whitewash is a paint with no reaction"
+    "A decomposition can be undone by combinations"
    ],
-   "a": 1,
+   "a": 3,
    "why": "Heating splits limestone. Water and then air's carbon dioxide put the pieces back, so the circle closes.",
    "outcome": 0
   },
@@ -2535,12 +2535,12 @@
    "t": "mcq",
    "p": "Zinc is above iron in the reactivity series. A zinc strip goes into iron sulphate liquid. What happens?",
    "opts": [
-    "Nothing, since iron is a stronger metal",
+    "Zinc displaces iron, which coats the strip",
     "The liquid turns into zinc",
     "Iron sulphate burns",
-    "Zinc displaces iron, which coats the strip"
+    "Nothing, since iron is a stronger metal"
    ],
-   "a": 3,
+   "a": 0,
    "why": "A metal displaces any metal below it. Zinc takes iron's place in the compound and iron comes out as metal.",
    "outcome": 1
   },
@@ -2548,12 +2548,12 @@
    "t": "mcq",
    "p": "A gold ring and an iron nail are left in the ground for 2,000 years. Why does the ring still shine?",
    "opts": [
-    "Gold is low in the series and hardly reacts",
-    "Gold is heavier than iron",
     "Iron is cleaner than gold",
+    "Gold is heavier than iron",
+    "Gold is low in the series and hardly reacts",
     "Rust protects gold"
    ],
-   "a": 0,
+   "a": 2,
    "why": "The series runs from most to least reactive, and gold sits at the bottom. Iron is higher and joins oxygen and water.",
    "outcome": 1
   },
@@ -2563,10 +2563,10 @@
    "opts": [
     "Single displacement",
     "Decomposition",
-    "Double displacement",
-    "Combination"
+    "Combination",
+    "Double displacement"
    ],
-   "a": 2,
+   "a": 3,
    "why": "Two compounds swap partners and one of the new compounds does not dissolve. That solid is the scum.",
    "outcome": 2
   },
@@ -2574,12 +2574,12 @@
    "t": "mcq",
    "p": "How can you tell single displacement from double displacement?",
    "opts": [
-    "Single always makes a gas",
     "Single has a free element taking a place, and double swaps two compounds",
+    "Single always makes a gas",
     "Double always makes fire",
     "There is no difference"
    ],
-   "a": 1,
+   "a": 0,
    "why": "In a single displacement, an element meets a compound. In a double displacement, two compounds each give a partner to the other.",
    "outcome": 2
   },
@@ -2589,10 +2589,10 @@
    "opts": [
     "Magnesium is reduced",
     "Magnesium loses oxygen",
-    "Nothing changes in the magnesium",
-    "Magnesium is oxidised"
+    "Magnesium is oxidised",
+    "Nothing changes in the magnesium"
    ],
-   "a": 3,
+   "a": 2,
    "why": "Magnesium joins oxygen and gives up electrons. Both are oxidation.",
    "outcome": 3
   },
@@ -2600,12 +2600,12 @@
    "t": "mcq",
    "p": "An iron nail in blue copper sulphate gets a red coat. No oxygen is involved. Why call it redox?",
    "opts": [
-    "Electrons pass from iron to copper",
     "Iron joins oxygen in the liquid",
+    "Electrons pass from iron to copper",
     "Copper loses electrons",
     "Redox needs a flame"
    ],
-   "a": 0,
+   "a": 1,
    "why": "Each iron atom gives up electrons and so is oxidised. Copper takes them and is reduced.",
    "outcome": 3
   },
@@ -2615,10 +2615,10 @@
    "opts": [
     "It loses oxygen and is reduced",
     "It becomes iron",
-    "It gains oxygen and is oxidised",
-    "It stays unchanged"
+    "It stays unchanged",
+    "It gains oxygen and is oxidised"
    ],
-   "a": 2,
+   "a": 3,
    "why": "The oxygen that leaves the ore has to go somewhere. The carbon takes it.",
    "outcome": 4
   },
@@ -2626,12 +2626,12 @@
    "t": "mcq",
    "p": "A friend says rust forms but nothing is reduced. What is the problem?",
    "opts": [
-    "Rust is a reduction",
     "Oxygen from the air takes the electrons, so it is reduced",
+    "Rust is a reduction",
     "Iron is reduced",
     "Rust needs no oxygen"
    ],
-   "a": 1,
+   "a": 0,
    "why": "Oxidation and reduction are one hand-over seen from two sides.",
    "outcome": 4
   },
@@ -2640,11 +2640,11 @@
    "p": "A slice wrapped tightly stays pale, but a slice dipped in plain water browns. What does this suggest?",
    "opts": [
     "Water protects better than wrapping",
-    "Browning needs no air",
+    "Oxygen from the air matters, and being wet does not protect",
     "Wrapping adds vitamin C",
-    "Oxygen from the air matters, and being wet does not protect"
+    "Browning needs no air"
    ],
-   "a": 3,
+   "a": 1,
    "why": "A wrap keeps oxygen away. A water dip does not stop oxygen, so it gives little protection.",
    "outcome": 5
   },
@@ -2652,12 +2652,12 @@
    "t": "mcq",
    "p": "Your cells oxidise sugar without a flame. What is the main difference from burning sugar?",
    "opts": [
-    "The electrons pass in many small steps",
-    "No oxygen is used",
     "Different products form",
+    "No oxygen is used",
+    "The electrons pass in many small steps",
     "It happens only in plants"
    ],
-   "a": 0,
+   "a": 2,
    "why": "A flame releases energy all at once. A cell steps down in stages and captures energy as it goes.",
    "outcome": 5
   },
@@ -2665,12 +2665,12 @@
    "t": "mcq",
    "p": "Zawar workers sealed clay pots and set them over a cool chamber. Why?",
    "opts": [
-    "Zinc needs sunlight",
-    "Clay makes zinc",
     "Zinc leaves as a vapour that would be oxidised again in air",
+    "Clay makes zinc",
+    "Zinc needs sunlight",
     "To keep the ore wet"
    ],
-   "a": 2,
+   "a": 0,
    "why": "In a hot furnace the zinc boils off. The sealed pot keeps air away and the cool chamber catches the vapour as metal.",
    "outcome": 6
   },
@@ -2679,11 +2679,11 @@
    "p": "Aluminium is more reactive than iron, yet an aluminium vessel lasts for decades. Why?",
    "opts": [
     "It does not react with oxygen",
-    "Its oxide forms a hard clear layer that seals the metal",
+    "Rust protects it",
     "It is painted",
-    "Rust protects it"
+    "Its oxide forms a hard clear layer that seals the metal"
    ],
-   "a": 1,
+   "a": 3,
    "why": "Aluminium reacts at once, and the thin oxide clings and stops the reaction. Rust is flaky and lets air through.",
    "outcome": 5
   },
@@ -2692,20 +2692,20 @@
    "p": "Some chemists would drop the four patterns from school books. What does that show?",
    "opts": [
     "Reactions have no patterns",
-    "The four patterns are wrong facts",
+    "Ways of sorting reactions are our choices and have limits",
     "Electrons do not move",
-    "Ways of sorting reactions are our choices and have limits"
+    "The four patterns are wrong facts"
    ],
-   "a": 3,
+   "a": 1,
    "why": "Both ways of sorting are useful, and both leak. The argument is about which helps learners most.",
    "outcome": 7
   }
  ],
  "maths": [
   {
-   "problem": "Ten grams of clean iron rust completely into iron oxide, Fe₂O₃. Iron atoms weigh 55.8 units each and oxygen atoms 16 units each. How many grams of rust form, and how many grams of oxygen were added?",
+   "problem": "Ten grams of clean iron rust completely into iron oxide, Fe₂O₃. Iron atoms weigh 55.85 units each and oxygen atoms 16 units each. How many grams of rust form, and how many grams of oxygen were added?",
    "answer": "About 14.3 grams of rust, and about 4.3 grams of oxygen were added.",
-   "explain": "Two iron atoms weigh 2 × 55.8 = 111.7 units. The compound Fe₂O₃ weighs 111.7 + 3 × 16 = 159.7 units. The rust is 159.7 ÷ 111.7 = 1.43 times as heavy as the iron, so 10 grams make about 14.3 grams. 14.3 − 10 = 4.3 grams of oxygen.",
+   "explain": "Two iron atoms weigh 2 × 55.85 = 111.7 units. The compound Fe₂O₃ weighs 111.7 + 3 × 16 = 159.7 units. The rust is 159.7 ÷ 111.7 = 1.43 times as heavy as the iron, so 10 grams make about 14.3 grams. 14.3 − 10 = 4.3 grams of oxygen.",
    "math_unit": "math.fractions.ratio-and-proportion.L5",
    "context": "This problem uses the atoms' weights to work out how much heavier rust is than the iron it came from.",
    "why_maths": "Weights of atoms let us predict masses in a reaction and check them by weighing."
@@ -2758,7 +2758,7 @@
    "art": "A tap with a white crust around its spout."
   },
   {
-   "text": "Notice that a paper napkin, a wet tissue or a leaf left in a bucket of soapy water looks different in tap water and in rainwater. Check which lathers more.",
+   "text": "Wash your hands with the same soap in tap water and, if you can collect it in a clean bucket, in rainwater. Notice which lathers more.",
    "art": "Two buckets, one with lots of foam and one with a grey scum ring."
   },
   {
@@ -2766,13 +2766,13 @@
    "art": "A tulsi leaf in sunlight with faint arrows of oxygen leaving it."
   },
   {
-   "text": "Notice a steel box of chips or a chip packet. It is filled with nitrogen and not air, so oxygen does not turn the oil rancid.",
+   "text": "Notice a sealed chip packet. It is puffed up with nitrogen and not air, so oxygen does not turn the oil rancid.",
    "art": "A packet of chips with a puffed-up bag."
   }
  ],
  "applications": [
-  "Cut raw banana and brinjal wait in sour water before cooking, in many Kerala and Tamil kitchens. The water keeps oxygen away and the sourness slows the enzyme.",
-  "A zinc block bolted to a ship's steel hull is eaten in place of the steel. Boat yards change the blocks each year, as in a Kerala boatyard.",
+  "In some Kerala and Tamil kitchens, cut raw banana and brinjal wait in sour water before cooking. The water keeps oxygen away and the sourness slows the enzyme.",
+  "A zinc block bolted to a ship's steel hull is eaten in place of the steel. Boat yards replace the blocks when they are mostly eaten, often every year or two.",
   "Aluminium vessels, steel tumblers and copper pots each protect themselves with a thin oxide layer, but iron does not and has to be painted.",
   "Fire fighters put out fires by taking away fuel, heat or oxygen. Fire blankets and carbon dioxide extinguishers smother a fire so that oxygen cannot reach the fuel.",
   "Chip packets and tins of food are filled with nitrogen gas, so that oxygen does not oxidise the oil and food.",
@@ -2803,8 +2803,8 @@
    "a": "With a decomposition."
   },
   {
-   "j": "What is a person at school?",
-   "a": "A slow, flameless fire in a school bag, burning sugar all day."
+   "j": "Why is a school lunch like a slow fire?",
+   "a": "Because your cells burn it with oxygen all afternoon, and no match is needed."
   },
   {
    "j": "Why does a boat owner pay for a block of zinc every year?",
@@ -2883,7 +2883,7 @@
   },
   {
    "id": "b-foil",
-   "item": "Kitchen foil or cling film",
+   "item": "Kitchen foil",
    "kind": "material",
    "why": "To wrap one slice and keep oxygen away. About ₹60 to ₹120 a roll.",
    "url": "https://www.amazon.in/s?k=kitchen+aluminium+foil+roll",

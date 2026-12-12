@@ -85,7 +85,7 @@ Decomposition is the opposite pattern. One substance goes in, and two or more co
 ### Combination can undo decomposition: the lime that turns back into stone · *defined*
 **Definition:** A cycle of reactions is a chain of changes that ends with the substance it began with.
 
-Limestone is a rock made of calcium carbonate. For thousands of years people have heated it in kilns to about 900 degrees Celsius. It decomposes into quicklime and carbon dioxide. Builders add water, and the quicklime combines with it to make slaked lime, a soft white paste. They spread the paste on a wall. Over months and years, the slaked lime combines with carbon dioxide from the air. It turns back into calcium carbonate, the same compound as the rock. One decomposition and two combinations make a full circle. The wall is, in the end, a sheet of limestone that people shaped while it was soft.
+Limestone is a rock made of calcium carbonate. For thousands of years people have heated it in kilns to about 900 degrees Celsius. It decomposes into quicklime and carbon dioxide. Builders add water, and the quicklime combines with it to make slaked lime, a soft white paste. They spread the paste on a wall. Over months and years, the slaked lime combines with carbon dioxide from the air. It turns back into calcium carbonate, the same compound as the rock. One decomposition and then two more changes make a full circle. The wall is, in the end, a sheet of limestone that people shaped while it was soft.
 - e.g. Heat: CaCO₃ → CaO + CO₂. Water: CaO + H₂O → Ca(OH)₂. Air: Ca(OH)₂ + CO₂ → CaCO₃ + H₂O.
 - e.g. The smooth white lime plaster on old houses in Chettinad, Tamil Nadu, hardened in this way.
 - e.g. A whitewashed wall is soft enough to rub off for the first few days and harder some weeks later.
@@ -103,12 +103,12 @@ In the third kind of reaction, an element meets a compound and pushes one partne
 
 Iron displaces copper, and copper cannot displace iron. Chemists tested many pairs like this and put the metals in order. The list runs from the most reactive to the least: potassium, sodium, calcium, magnesium, aluminium, zinc, iron, lead, copper, silver, gold. Any metal can displace the ones below it. The list also explains where metals are found. Gold is at the bottom. It hardly reacts with anything, so people find it in rock and river sand as shining metal. Iron is higher up. In nature it is always found combined with oxygen, as red and black rock called ore. Aluminium is higher still, and holds its oxygen so firmly that nobody could free the metal until the 1800s.
 - e.g. Zinc is above iron, so zinc displaces iron. Silver is below copper, so copper displaces silver.
-- e.g. Gold jewellery from Keeladi in Tamil Nadu, more than 2,000 years old, still shines. Iron tools of the same age are mostly rust.
+- e.g. Gold jewellery in museums, more than 2,000 years old, still shines. Iron tools of the same age are mostly rust.
 - e.g. Sodium is so reactive that it is never found as a metal in nature, only in compounds such as common salt.
 ### Double displacement: two compounds swap partners · *defined*
 **Definition:** In a double displacement reaction, two compounds exchange parts and form two new compounds. Often one of the new compounds does not dissolve, and it appears as a solid called a precipitate.
 
-Sometimes no free element is involved. Two compounds meet in water, and each gives its partner to the other. Tap water in many Indian cities is 'hard'. It holds dissolved calcium compounds. Soap is a compound of sodium. When soap meets hard water, the calcium and the sodium swap places. The new calcium compound does not dissolve. It shows up as grey-white scum on the bucket. One fizz in the kitchen holds two kinds of reaction. Baking soda and vinegar first swap partners and make carbonic acid. The carbonic acid then decomposes at once into water and carbon dioxide gas. So sorting a reaction sometimes means finding the steps inside it.
+Sometimes no free element is involved. Two compounds meet in water, and each gives its partner to the other. Water in many places in India, especially borewell water, is 'hard'. It holds dissolved calcium compounds. Soap is a compound of sodium. When soap meets hard water, the calcium and the sodium swap places. The new calcium compound does not dissolve. It shows up as grey-white scum on the bucket. One fizz in the kitchen holds two kinds of reaction. Baking soda and vinegar first swap partners and make carbonic acid. The carbonic acid then decomposes at once into water and carbon dioxide gas. So sorting a reaction sometimes means finding the steps inside it.
 - e.g. Soap in rainwater or filtered soft water lathers easily. In hard borewell water the same soap makes scum first.
 - e.g. Step 1: baking soda + vinegar → sodium acetate + carbonic acid. Step 2: carbonic acid → water + carbon dioxide.
 - e.g. The white crust inside a kettle forms when dissolved calcium compounds change into calcium carbonate, which does not dissolve.
@@ -148,9 +148,9 @@ Chemists then met reactions that looked just like oxidation but had no oxygen in
 ### Some reactions are not redox, so there are two ways of sorting · *defined*
 **Definition:** A reaction is redox if electrons pass from one substance to another. If no substance gains or loses electrons, the reaction is not redox.
 
-Not every reaction passes electrons. When soap meets hard water, calcium and sodium swap partners. Each keeps the same number of electrons that it had before. Nothing is oxidised and nothing is reduced. The same is true of baking soda and vinegar. So there are now two ways to sort a reaction. One asks about the pattern of partners: combination, decomposition, displacement or double displacement. The other asks about electrons: redox or not. The two ways cut across each other. Rusting is a combination and a redox reaction. Slaked lime taking carbon dioxide from the air is a combination and not redox. Each way of sorting shows something the other hides.
+Not every reaction passes electrons. When soap meets hard water, calcium and sodium swap partners. Each keeps the same number of electrons that it had before. Nothing is oxidised and nothing is reduced. The same is true of baking soda and vinegar. So there are now two ways to sort a reaction. One asks about the pattern of partners: combination, decomposition, displacement or double displacement. The other asks about electrons: redox or not. The two ways cut across each other. Rusting is a combination and a redox reaction. Quicklime joining water is a combination and not redox. Each way of sorting shows something the other hides.
 - e.g. Iron + oxygen → rust: combination, redox.
-- e.g. Slaked lime + carbon dioxide → limestone: combination, not redox.
+- e.g. Quicklime + water → slaked lime: combination, not redox.
 - e.g. Iron + copper sulphate: displacement, redox. Soap + hard water: double displacement, not redox.
 ### A cut apple browns by oxidation, and lemon juice is oxidised in its place · *defined*
 **Definition:** An enzyme is a protein made by a living cell. It speeds up one particular reaction. An antioxidant is oxidised easily, so it protects other substances from oxidation.
@@ -172,7 +172,7 @@ You breathe in oxygen and breathe out carbon dioxide. A burning candle does the 
 ### Plants run the reaction the other way, and living beings filled the air with oxygen · *defined*
 **Definition:** Photosynthesis is the set of reactions in which plants, algae and some bacteria use light to turn carbon dioxide and water into sugar and oxygen gas.
 
-Respiration oxidises sugar to carbon dioxide. Photosynthesis goes the opposite way. A leaf uses the energy of sunlight to reduce carbon dioxide to sugar. The electrons for this are taken from water. The water is oxidised, and oxygen gas is released. The young Earth had almost no oxygen gas in its air. Then tiny living beings called cyanobacteria began to photosynthesise. About 2.4 billion years ago, oxygen began to build up in the air and sea. The iron dissolved in the old seas was oxidised and sank as rust. It lies today in red-banded rocks, including the iron ore hills of Karnataka, Odisha and Jharkhand. So the ore in the furnace was oxidised by living beings long ago.
+Respiration oxidises sugar to carbon dioxide. Photosynthesis goes the opposite way. A leaf uses the energy of sunlight to reduce carbon dioxide to sugar. The electrons for this are taken from water. The water is oxidised, and oxygen gas is released. The young Earth had almost no oxygen gas in its air. Then tiny living beings called cyanobacteria began to photosynthesise. About 2.4 billion years ago, oxygen began to build up in the air and sea. Much of the iron dissolved in the old seas was oxidised and sank as rust. It lies today in red-banded rocks, including the iron ore hills of Karnataka, Odisha and Jharkhand. So the ore in the furnace was oxidised by living beings long ago.
 - e.g. 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂, with light. It is the respiration equation read backwards.
 - e.g. The oxygen you breathe in now was released by a plant, an alga or a cyanobacterium.
 - e.g. Banded iron rocks show thin red and grey layers, laid down on the sea floor over a very long time.
@@ -244,7 +244,7 @@ You have watched an apple brown and learnt how rust, fire and breathing are one 
 
 **Deep truth.** The bare apple slice turned brown, and the slice under lemon juice stayed pale. A nail rusts over weeks, a candle burns in an hour, and your cells use oxygen every second. In each of these, oxygen takes electrons from something. We gave them four names because they look different to us. They are one kind of event at four speeds.  
 *Habit it breaks:* We name things by how they look: browning in the kitchen, rusting on the gate, burning in the lamp, breathing in the body. The names put the body in one box and the gate in another, as if different laws ran in each.  
-*Evidence:* In the browning race, keeping oxygen away with a wrap, or giving the oxygen vitamin C to take electrons from, both kept the slice pale. The same two methods, a barrier and something oxidised in its place, are what protect a steel hull.
+*Evidence:* In the browning race, a wrap that kept oxygen away kept the slice pale. So did a dip that gave the oxygen vitamin C to take electrons from. The same two methods, a barrier and something oxidised in its place, are what protect a steel hull.
 
 - *who am i:* The oxidation in your cells is the same kind of reaction as the rusting of a gate, run in small careful steps. The oxygen for it was released by plants and tiny water beings. You are not separate from the chemistry of the air and the rocks. You are one of the places where it happens.
 - *what is life:* A living being takes electrons from food and passes them to oxygen, step by step, and uses the energy on the way. Plants send the electrons back the other way with sunlight. Life is this passing of electrons round a great circle, with each being holding a place in it.
@@ -309,7 +309,7 @@ Ammini looked at the grey block bolted near the propeller. It was pitted like a 
 
 Joju had been breathing on a flake to see if it would rust faster. He stopped. 'Chechi, where does the oxygen come from? Does it run out?'
 
-'Look at the lake,' said Rahel chechi. Along the bank the water was green with tiny floating beings and water hyacinth. 'They take in carbon dioxide and water, and with sunlight they make sugar. Oxygen is what they let go. Long before any trees, beings like the smallest of those put oxygen into the air for the first time. The rust-red ore in your hand was made then, when that new oxygen met the iron in the sea.'
+'Look at the lake,' said Rahel chechi. Along the bank the water was green with tiny floating beings and water hyacinth. 'They take in carbon dioxide and water, and with sunlight they make sugar. Oxygen is what they let go. Long before any trees, beings like the smallest of those put oxygen into the air for the first time. Much of the rust-red ore in your hand was made when that new oxygen met the iron in the sea.'
 
 Ammini turned the stone over. 'So living beings made the oxygen. The oxygen made the ore. People took the oxygen off with coal, which was once plants. And now oxygen from these plants is taking the boat back.'
 
@@ -331,17 +331,17 @@ Nobody in the boatyard had an answer ready. The rain began again.
 
 ## Games
 ### g1 · Two Ways to Sort: a team game with 16 reaction cards (25 min)
-- **rules:** This is a team game. All the players share one score and try to beat the target of 24 points. A player alone plays the same way.; Shuffle the 16 cards face down. In turn, a player draws the top card and reads the front aloud. The other players may talk about it. The player who drew it chooses the cell of the grid for the card, then turns the card over to check.; A card scores 2 points if both the column and the row were right, and 1 point if only one was right. A card that scores 2 stays in its cell. A card that scores 0 or 1 goes to the tricky pile and is read aloud with its back.; When the 16 cards have been drawn, shuffle the tricky pile and go through it once more with the same scoring. After the second time a card is read aloud and put in its right cell and the game does not go further.; Count the points. The most that can be scored is 32. Reach 24 or more and the team wins. Turns pass to the left, and it does not matter if players have drawn different numbers of cards.; Cards marked reading only describe reactions that are not for a child to try.
-- **Printable cards: 16 reaction cards:** Card 1. An iron gate left out in the rain slowly turns red-brown. Iron joins oxygen and water. (back: Combination. Redox. Iron combines with oxygen, and each iron atom gives up electrons.); Card 2. Charcoal burns in air. Carbon joins oxygen to make carbon dioxide. (back: Combination. Redox. Carbon gives electrons to oxygen.); Card 3. A cake batter holds baking soda. In the hot oven it splits into washing soda, water and carbon dioxide. (back: Decomposition. Not redox. One substance splits, and no electrons pass between substances.); Card 4. A battery splits water into hydrogen gas and oxygen gas. (back: Decomposition. Redox. One substance splits, and electrons pass in and out.); Card 5. A clean iron nail dipped in blue copper sulphate liquid gets a red-brown coat of copper. (Reading only: do not try this.) (back: Displacement. Redox. Iron takes copper's place, and iron gives electrons to copper.); Card 6. A zinc block bolted near a boat's propeller is slowly eaten while oxygen takes its electrons. (back: Combination. Redox. Zinc joins oxygen, and zinc gives up electrons.); Card 7. Soap meets hard water. The calcium and the sodium swap places and a scum forms. (back: Double displacement. Not redox. Two compounds swap partners, and no electrons pass.); Card 8. Baking soda meets vinegar. In the first step the partners swap and carbonic acid forms. (back: Double displacement. Not redox. The first step is a partner swap with no electrons passing.); Card 9. Light falls on silver bromide on old film. It splits into dark silver and bromine. (back: Decomposition. Redox. One substance splits, and electrons pass to the silver.); Card 10. Sodium metal meets chlorine gas and makes common salt. (Reading only.) (back: Combination. Redox. Each sodium atom gives one electron to a chlorine atom.); Card 11. Limestone is heated in a kiln and splits into quicklime and carbon dioxide. (Reading only.) (back: Decomposition. Not redox. One substance splits, and no electrons pass.); Card 12. Quicklime meets water and makes slaked lime, with a lot of heat. (Reading only.) (back: Combination. Not redox. Two substances join, and no electrons pass.); Card 13. Two gases, hydrogen and oxygen, join to make water. (back: Combination. Redox. Hydrogen gives electrons to oxygen.); Card 14. An old copper roof turns green as copper joins oxygen, water and carbon dioxide from the air. (back: Combination. Redox. Copper joins other substances and gives up electrons.); Card 15. Silver nitrate solution meets salt water and a white solid forms. (Reading only.) (back: Double displacement. Not redox. Two compounds swap partners, and no electrons pass.); Card 16. Fresh aluminium meets air and gets a very thin clear coat of aluminium oxide. (back: Combination. Redox. Aluminium joins oxygen and gives up electrons.)
-- **Printable board: The sorting grid with 4 columns and 2 rows:** Columns: Combination, Decomposition, Displacement, Double displacement; Rows: Redox, Not redox; Draw a line for each column and each row on a sheet of paper. Make each cell big enough to hold two cards.
-- **Printable board: Score sheet with 2 passes:** Pass 1: write the points for each card, up to 16 cards; Pass 2: write the points for each tricky card; Total at the bottom. Team target: 24 out of 32 points
+- **rules:** This is a team game. All the players share one score and try to beat the target of 24 points. A player alone plays the same way.; Shuffle the 16 cards face down. In turn, a player draws the top card and reads the front aloud. The other players may talk about it. The player who drew it chooses the cell of the grid for the card, then turns the card over to check.; A card scores 2 points if both the column and the row were right, and 1 point if only one was right. A card that scores 2 stays in its cell. A card that scores 0 or 1 goes to the tricky pile and is read aloud with its back.; When the 16 cards have been drawn, shuffle the tricky pile and go through it once more for practice, with no points. After this second time each card is read aloud and put in its right cell, and the game ends.; Count the points. The most that can be scored is 32. Reach 24 or more and the team wins. Turns pass to the left, and it does not matter if players have drawn different numbers of cards.; Cards marked reading only describe reactions that are not for a child to try.
+- **Printable cards: 16 reaction cards:** Card 1. An iron gate left out in the rain slowly turns red-brown. Iron joins oxygen and water. (back: Combination. Redox. Iron combines with oxygen, and each iron atom gives up electrons.); Card 2. Charcoal burns in air. Carbon joins oxygen to make carbon dioxide. (back: Combination. Redox. Carbon gives electrons to oxygen.); Card 3. A cake batter holds baking soda. In the hot oven it splits into washing soda, water and carbon dioxide. (back: Decomposition. Not redox. One substance splits, and no electrons pass between substances.); Card 4. A battery splits water into hydrogen gas and oxygen gas. (back: Decomposition. Redox. One substance splits, and electrons pass in and out.); Card 5. A clean iron nail dipped in blue copper sulphate liquid gets a red-brown coat of copper. (Reading only: do not try this.) (back: Displacement. Redox. Iron takes copper's place, and iron gives electrons to copper.); Card 6. A zinc block bolted near a boat's propeller is slowly eaten while oxygen takes its electrons. (back: Combination. Redox. Zinc joins oxygen, and zinc gives up electrons.); Card 7. Soap meets hard water. The calcium and the sodium swap places and a scum forms. (back: Double displacement. Not redox. Two compounds swap partners, and no electrons pass.); Card 8. Baking soda meets vinegar. In the first step the partners swap and carbonic acid forms. (back: Double displacement. Not redox. The first step is a partner swap with no electrons passing.); Card 9. Light falls on silver bromide on old film. It splits into dark silver and bromine. (back: Decomposition. Redox. One substance splits, and electrons pass to the silver.); Card 10. Sodium metal meets chlorine gas and makes common salt. (Reading only.) (back: Combination. Redox. Each sodium atom gives one electron to a chlorine atom.); Card 11. Limestone is heated in a kiln and splits into quicklime and carbon dioxide. (Reading only.) (back: Decomposition. Not redox. One substance splits, and no electrons pass.); Card 12. Quicklime meets water and makes slaked lime, with a lot of heat. (Reading only.) (back: Combination. Not redox. Two substances join, and no electrons pass.); Card 13. Two gases, hydrogen and oxygen, join to make water. (Reading only: this mixture can explode.) (back: Combination. Redox. Hydrogen gives electrons to oxygen.); Card 14. An old copper roof turns green as copper joins oxygen, water and carbon dioxide from the air. (back: Combination. Redox. Copper joins other substances and gives up electrons.); Card 15. Silver nitrate solution meets salt water and a white solid forms. (Reading only.) (back: Double displacement. Not redox. Two compounds swap partners, and no electrons pass.); Card 16. Fresh aluminium meets air and gets a very thin clear coat of aluminium oxide. (back: Combination. Redox. Aluminium joins oxygen and gives up electrons.)
+- **Printable board: The sorting grid with 4 columns and 2 rows:** Columns: Combination, Decomposition, Displacement, Double displacement; Rows: Redox, Not redox; Draw a line for each column and each row on a sheet of paper. Make each cell big enough to hold several cards. The combination and redox cell may hold seven.
+- **Printable board: Score sheet with 2 passes:** Pass 1: write the points for each card, up to 16 cards; Pass 2: practice only for the tricky cards, no points; Total at the bottom. Team target: 24 out of 32 points
 - **g1s1 (6 min)**  
   *Parent does:* Draw a grid of 4 columns and 2 rows on a big sheet of paper. Write the four partner patterns across the top and the words Redox and Not redox down the side. Cut out the 16 cards and shuffle them.  
   *Parent says:* A reaction can be sorted by what happens to the partners, and also by whether electrons pass. Where do the cards go?  
   *Child mode:* Draw the grid. Cut out the cards. Shuffle them.
   - Note: Cutting is for the grown-up if the child is under 8. The grid and cards can be kept in an envelope for next time.
 - **g1s2 (15 min)**  
-  *Parent does:* Take turns to draw a card and read it aloud. Decide the column and the row. Turn the card over to check, and write the points. Put wrong cards in the tricky pile. When the pile is done, play the tricky pile once more.  
+  *Parent does:* Take turns to draw a card and read it aloud. Decide the column and the row. Turn the card over to check, and write the points. Put wrong cards in the tricky pile. When the pile is done, go through the tricky pile once more for practice, with no points.  
   *Parent says:* Which column does this card go in? Which row?  
   *Child mode:* Draw a card. Choose a cell. Check the back.
   - Ask: A baking soda and vinegar fizz has two steps. Why does it have a card for the first step only? (good: The fizz is two reactions, one after the other.; The second step is a decomposition.)
@@ -580,7 +580,7 @@ Nobody in the boatyard had an answer ready. The rain began again.
 4. (sort) Sort each change by the kind of reaction.  
    **Answer:** iron joins oxygen to make rust → Combination; baking soda splits in a hot cake → Decomposition; iron takes copper's place in a compound → Displacement; water is split by a battery → Decomposition; carbon joins oxygen when charcoal burns → Combination. *Why:* Look at the number of substances that go in and the number that come out. Combination: many in, one out. Decomposition: one in, many out. Displacement: an element takes another's place.
 5. (match) Match each metal fact to the reason.  
-   **Answer:** Gold from Keeladi still shines after 2,000 years → Gold is at the bottom of the reactivity series; Iron displaces copper → Iron is above copper in the series; Sodium is never found as a metal → Sodium is very high in the series; Iron is found as ore → Iron has joined with oxygen in nature. *Why:* The series says how readily a metal reacts. The most reactive are always found joined to something else.
+   **Answer:** Gold is found as a shining metal in river sand → Gold is at the bottom of the reactivity series; Iron displaces copper → Iron is above copper in the series; Sodium is never found as a metal → Sodium is very high in the series; Iron is found as ore → Iron has joined with oxygen in nature. *Why:* The series says how readily a metal reacts. The most reactive are always found joined to something else.
 6. (order) Put these metals in order from most reactive to least reactive.  
    **Answer:** ['Magnesium', 'Zinc', 'Iron', 'Copper', 'Gold']. *Why:* The series runs magnesium, zinc, iron, copper, gold. Each can displace the ones after it.
 7. (write) Rust is heavier than the iron it came from. Where does the extra weight come from?  
@@ -592,8 +592,8 @@ Nobody in the boatyard had an answer ready. The rain began again.
    **Answer:** True. *Why:* In its deeper meaning, oxidation is losing electrons, and iron losing electrons to copper involves no oxygen at all.
 10. (draw) Draw two plates with beads. Show iron giving two electrons to copper. Label oxidised and reduced.  
    **Answer:** Iron with two beads moving to a copper plate. Iron is oxidised, copper is reduced.. *Why:* The thing that loses electrons is oxidised. The thing that gains them is reduced. Both happen together.
-11. (count) Rusting 10 grams of iron makes about 14 grams of rust. How many grams of that rust are oxygen?  
-   **Answer:** 4. *Why:* The rust weighs about 14 grams and 4 of those are oxygen. So 4 out of 14.
+11. (count) Rusting 20 grams of iron makes about 28 grams of rust. How many grams of that rust are oxygen?  
+   **Answer:** 8. *Why:* The rust weighs about 28 grams and the iron was 20 grams. The extra 8 grams came from the oxygen that joined it.
 12. (perspective) Rust: a disease of metal or a slide back to ore?  
    **Answer:** Answers vary. A strong answer says that the first view motivates action and the second tells you what to block, which is oxygen and water, or the slide.. *Why:* Both views lead to painting. The second explains why scratches matter and why zinc helps.
 13. (mcq) Which of these is a reduction?  
@@ -609,17 +609,17 @@ Nobody in the boatyard had an answer ready. The rain began again.
    **Answer:** Vitamin C is oxidised in place of the apple. *Why:* Vitamin C gives up electrons easily, so the oxygen takes from it first. The apple's own substances are left alone.
 2. (truefalse) A banana slice left in water with a little tamarind may brown more slowly than a bare one.  
    **Answer:** True. *Why:* Water slows contact with air, and the acid slows the enzyme. Cooks use this.
-3. (fill) An aluminium vessel lasts for years because of a thin clear ____ layer.  
-   **Answer:** ['oxide']. *Why:* The aluminium oxide clings to the metal and seals it from the air.
-4. (mcq) Iron oxide, Fe₂O₃, is heated with carbon. What happens to the carbon?  
-   Options: It loses electrons and is reduced / It stays the same / It takes the oxygen and is oxidised / It turns into iron  
-   **Answer:** It takes the oxygen and is oxidised. *Why:* Carbon gains oxygen, which is oxidation. The iron oxide loses oxygen, which is reduction.
+3. (fill) Packets of chips are filled with ____ gas, so that oxygen does not turn the oil rancid.  
+   **Answer:** ['nitrogen']. *Why:* Nitrogen hardly reacts with the oil, so it fills the packet in place of air and keeps the oxygen out.
+4. (mcq) Hot copper oxide meets hydrogen gas and makes copper and water. What happens to the hydrogen?  
+   Options: It loses electrons and is reduced / It stays the same / It takes the oxygen and is oxidised / It turns into copper  
+   **Answer:** It takes the oxygen and is oxidised. *Why:* Hydrogen gains oxygen, which is oxidation. The copper oxide loses oxygen, which is reduction.
 5. (sort) Sort each by whether it is redox or not redox.  
    **Answer:** a candle burning → Redox; soap swapping partners with hard water → Not redox; a sprouting seed using sugar and oxygen → Redox; baking soda splitting in a hot cake → Not redox; a nail displacing copper → Redox. *Why:* A reaction is redox when electrons pass. In swaps of partners and the splitting of baking soda, no atoms gain or lose electrons.
 6. (match) Match each place to what it shows.  
    **Answer:** The Delhi iron pillar → Skilled iron-making in India about 1,600 years ago; Zawar, Rajasthan → Zinc made by heating ore in sealed pots over a cool chamber; The Agaria community of central India → Iron smelted in small clay furnaces; Wootz steel of South India → A famous steel sold far from India. *Why:* These are examples of Indian metal-making that came long before written chemistry.
 7. (order) Put the steps of limestone's circle in order.  
-   **Answer:** ['Limestone is heated in a kiln', 'It splits into quicklime and carbon dioxide', 'Quicklime meets water and becomes slaked lime', 'Slaked lime on the wall slowly takes carbon dioxide from the air', 'It hardens back into limestone']. *Why:* One decomposition and two combinations make a full circle.
+   **Answer:** ['Limestone is heated in a kiln', 'It splits into quicklime and carbon dioxide', 'Quicklime meets water and becomes slaked lime', 'Slaked lime on the wall slowly takes carbon dioxide from the air', 'It hardens back into limestone']. *Why:* One decomposition and then two more changes make a full circle.
 8. (write) Why does the zinc block on a boat's hull get eaten while the steel stays sound?  
    **Answer:** Zinc gives up its electrons more easily than iron, so oxygen takes electrons from the zinc first. The zinc is oxidised in place of the steel.. *Why:* A strong answer says that zinc is oxidised first, like vitamin C in the lemon.
 9. (mcq) Breathing and burning sugar make the same overall products. What is the main difference?  
@@ -627,8 +627,8 @@ Nobody in the boatyard had an answer ready. The rain began again.
    **Answer:** In a cell the electrons pass through many small steps. *Why:* A flame releases all the energy at once. A cell passes electrons down a chain of steps and catches some energy at each one.
 10. (draw) Draw a circle between a leaf and a person. Mark where oxygen goes and where carbon dioxide goes.  
    **Answer:** A leaf releasing oxygen to the person, and the person releasing carbon dioxide and water back to the leaf.. *Why:* Photosynthesis makes sugar and oxygen. Respiration uses them and returns carbon dioxide and water.
-11. (count) A tumbler holds 15 cm of air above the water. Rusting uses one-fifth of it. How many cm does the water rise?  
-   **Answer:** 3. *Why:* 15 ÷ 5 = 3 centimetres.
+11. (count) A tumbler holds 20 cm of air above the water. Rusting uses one-fifth of it. How many cm does the water rise?  
+   **Answer:** 4. *Why:* 20 ÷ 5 = 4 centimetres.
 12. (perspective) Is it fair to say rusting and breathing are the same kind of reaction?  
    **Answer:** Answers vary. A strong answer says that the chemistry is the same type, and that a living cell steers it with enzymes and steps.. *Why:* Both views are true. One looks at the reaction, and the other looks at what a living being does with it.
 13. (mcq) In the 1700s, chemists said burning things lose phlogiston. What fact did not fit?  
@@ -641,11 +641,11 @@ Nobody in the boatyard had an answer ready. The rain began again.
 ### Faulty reasoning and open questions (challenge) (challenge, 15 questions)
 1. (truefalse) Copper can displace iron from iron sulphate, because copper is a metal.  
    **Answer:** False. *Why:* False. Copper is below iron in the series, so it cannot displace iron. The reaction goes one way only.
-2. (mcq) A friend says: 'The lemon was oxidised, so nothing was reduced.' What is wrong?  
-   Options: Lemon cannot be oxidised / Oxidation needs no electrons / Reduction means adding more oxygen / Oxygen took the electrons, so oxygen was reduced  
-   **Answer:** Oxygen took the electrons, so oxygen was reduced. *Why:* Oxidation and reduction happen together. Whatever takes the electrons is reduced.
-3. (fill) Zinc leaves a furnace as a ____ and must be cooled and caught.  
-   **Answer:** ['vapour', 'gas']. *Why:* Zinc boils at 907 degrees Celsius, below the heat needed to reduce its ore.
+2. (mcq) A friend says: 'The iron lost electrons, so it was reduced.' What is wrong?  
+   Options: Iron cannot lose electrons / Reduction needs no electrons / Oxygen cannot take electrons / Losing electrons is oxidation, so the iron was oxidised  
+   **Answer:** Losing electrons is oxidation, so the iron was oxidised. *Why:* Losing electrons is oxidation. The iron was oxidised, and whatever took its electrons was reduced.
+3. (fill) A fire blanket puts out a fire by keeping ____ away from the fuel.  
+   **Answer:** ['oxygen', 'air']. *Why:* A fire needs fuel, heat and oxygen. A blanket takes away the oxygen.
 4. (mcq) Carbon in methane is counted as minus 4 and in carbon dioxide as plus 4. What do chemists say?  
    Options: Carbon is oxidised, by their bookkeeping / Carbon is reduced / Nothing happens to carbon / Four electrons have left carbon completely  
    **Answer:** Carbon is oxidised, by their bookkeeping. *Why:* The electrons are still shared. The numbers are a way to keep track, and the number went up.
@@ -656,11 +656,11 @@ Nobody in the boatyard had an answer ready. The rain began again.
 7. (write) A chemist pretends each shared electron pair belongs to the stronger atom. Is it honest to use such a rule?  
    **Answer:** It is honest if we say it is bookkeeping and if it predicts well. The rule works, and chemists say plainly that the electrons are still shared.. *Why:* A strong answer says that a useful rule can be honest if it is labelled and tested.
 8. (write) Why is it fair to say that the iron in your gate was oxidised long ago by living beings?  
-   **Answer:** Cyanobacteria released oxygen, and this oxidised the dissolved iron in the sea, which made the red ore. People then reduced the ore to get iron, and the gate is oxidising it again.. *Why:* A strong answer links living beings, oxygen, ore and rust in one chain.
+   **Answer:** Cyanobacteria released oxygen. It oxidised the iron dissolved in the sea, which made the red ore. People later reduced the ore to get iron, and now the gate is oxidising it again.. *Why:* A strong answer links living beings, oxygen, ore and rust in one chain.
 9. (draw) Draw a see-saw to show that oxidation and reduction happen together. Label what goes up and what goes down.  
    **Answer:** A see-saw with oxidation on one end and reduction on the other. Electrons pass from the oxidised end to the reduced end.. *Why:* One cannot go without the other, because the electrons must go somewhere.
-10. (count) A series lists 11 metals. How many different pairs can be made from them?  
-   **Answer:** 55. *Why:* 11 × 10 ÷ 2 = 55. Each pair has exactly one direction, so a single list of 11 settles all 55.
+10. (count) A list has 8 metals. How many different pairs can be made from them?  
+   **Answer:** 28. *Why:* 8 × 7 ÷ 2 = 28. Each pair is counted once.
 11. (perspective) Is the 'four patterns' way of sorting reactions worth teaching?  
    **Answer:** Answers vary. A strong answer says that the two ways answer different questions and that each shows what the other hides.. *Why:* No experiment can settle the argument. It is a choice about which view helps learners most.
 12. (mcq) Which reaction is both a combination and not redox?  
@@ -681,54 +681,54 @@ Nobody in the boatyard had an answer ready. The rain began again.
 
 ## Quiz
 1. (mcq) A cook heats baking soda in a cake. One substance splits into three. Which pattern is this?  
-   Options: Combination / Displacement / Decomposition / Double displacement  
+   Options: Combination / Decomposition / Displacement / Double displacement  
    **Answer:** Decomposition. *Why:* One substance in, several out: that is decomposition, and heat is what supplies the energy.
 2. (mcq) A limestone wall is whitewashed with lime. Months later it is hard again. What does this show?  
-   Options: Lime can never change back / A decomposition can be undone by combinations / Limestone is a metal / Whitewash is a paint with no reaction  
+   Options: Lime can never change back / Whitewash is a paint with no reaction / Limestone is a metal / A decomposition can be undone by combinations  
    **Answer:** A decomposition can be undone by combinations. *Why:* Heating splits limestone. Water and then air's carbon dioxide put the pieces back, so the circle closes.
 3. (mcq) Zinc is above iron in the reactivity series. A zinc strip goes into iron sulphate liquid. What happens?  
-   Options: Nothing, since iron is a stronger metal / The liquid turns into zinc / Iron sulphate burns / Zinc displaces iron, which coats the strip  
+   Options: Zinc displaces iron, which coats the strip / The liquid turns into zinc / Iron sulphate burns / Nothing, since iron is a stronger metal  
    **Answer:** Zinc displaces iron, which coats the strip. *Why:* A metal displaces any metal below it. Zinc takes iron's place in the compound and iron comes out as metal.
 4. (mcq) A gold ring and an iron nail are left in the ground for 2,000 years. Why does the ring still shine?  
-   Options: Gold is low in the series and hardly reacts / Gold is heavier than iron / Iron is cleaner than gold / Rust protects gold  
+   Options: Iron is cleaner than gold / Gold is heavier than iron / Gold is low in the series and hardly reacts / Rust protects gold  
    **Answer:** Gold is low in the series and hardly reacts. *Why:* The series runs from most to least reactive, and gold sits at the bottom. Iron is higher and joins oxygen and water.
 5. (mcq) Soap meets hard water and a scum forms. No free metal appears. Which kind of reaction is it?  
-   Options: Single displacement / Decomposition / Double displacement / Combination  
+   Options: Single displacement / Decomposition / Combination / Double displacement  
    **Answer:** Double displacement. *Why:* Two compounds swap partners and one of the new compounds does not dissolve. That solid is the scum.
 6. (mcq) How can you tell single displacement from double displacement?  
-   Options: Single always makes a gas / Single has a free element taking a place, and double swaps two compounds / Double always makes fire / There is no difference  
+   Options: Single has a free element taking a place, and double swaps two compounds / Single always makes a gas / Double always makes fire / There is no difference  
    **Answer:** Single has a free element taking a place, and double swaps two compounds. *Why:* In a single displacement, an element meets a compound. In a double displacement, two compounds each give a partner to the other.
 7. (mcq) Magnesium ribbon burns with a white flash and becomes a white powder. Which is true?  
-   Options: Magnesium is reduced / Magnesium loses oxygen / Nothing changes in the magnesium / Magnesium is oxidised  
+   Options: Magnesium is reduced / Magnesium loses oxygen / Magnesium is oxidised / Nothing changes in the magnesium  
    **Answer:** Magnesium is oxidised. *Why:* Magnesium joins oxygen and gives up electrons. Both are oxidation.
 8. (mcq) An iron nail in blue copper sulphate gets a red coat. No oxygen is involved. Why call it redox?  
-   Options: Electrons pass from iron to copper / Iron joins oxygen in the liquid / Copper loses electrons / Redox needs a flame  
+   Options: Iron joins oxygen in the liquid / Electrons pass from iron to copper / Copper loses electrons / Redox needs a flame  
    **Answer:** Electrons pass from iron to copper. *Why:* Each iron atom gives up electrons and so is oxidised. Copper takes them and is reduced.
 9. (mcq) Iron ore is heated with charcoal, and the ore is reduced. What happens to the carbon?  
-   Options: It loses oxygen and is reduced / It becomes iron / It gains oxygen and is oxidised / It stays unchanged  
+   Options: It loses oxygen and is reduced / It becomes iron / It stays unchanged / It gains oxygen and is oxidised  
    **Answer:** It gains oxygen and is oxidised. *Why:* The oxygen that leaves the ore has to go somewhere. The carbon takes it.
 10. (mcq) A friend says rust forms but nothing is reduced. What is the problem?  
-   Options: Rust is a reduction / Oxygen from the air takes the electrons, so it is reduced / Iron is reduced / Rust needs no oxygen  
+   Options: Oxygen from the air takes the electrons, so it is reduced / Rust is a reduction / Iron is reduced / Rust needs no oxygen  
    **Answer:** Oxygen from the air takes the electrons, so it is reduced. *Why:* Oxidation and reduction are one hand-over seen from two sides.
 11. (mcq) A slice wrapped tightly stays pale, but a slice dipped in plain water browns. What does this suggest?  
-   Options: Water protects better than wrapping / Browning needs no air / Wrapping adds vitamin C / Oxygen from the air matters, and being wet does not protect  
+   Options: Water protects better than wrapping / Oxygen from the air matters, and being wet does not protect / Wrapping adds vitamin C / Browning needs no air  
    **Answer:** Oxygen from the air matters, and being wet does not protect. *Why:* A wrap keeps oxygen away. A water dip does not stop oxygen, so it gives little protection.
 12. (mcq) Your cells oxidise sugar without a flame. What is the main difference from burning sugar?  
-   Options: The electrons pass in many small steps / No oxygen is used / Different products form / It happens only in plants  
+   Options: Different products form / No oxygen is used / The electrons pass in many small steps / It happens only in plants  
    **Answer:** The electrons pass in many small steps. *Why:* A flame releases energy all at once. A cell steps down in stages and captures energy as it goes.
 13. (mcq) Zawar workers sealed clay pots and set them over a cool chamber. Why?  
-   Options: Zinc needs sunlight / Clay makes zinc / Zinc leaves as a vapour that would be oxidised again in air / To keep the ore wet  
+   Options: Zinc leaves as a vapour that would be oxidised again in air / Clay makes zinc / Zinc needs sunlight / To keep the ore wet  
    **Answer:** Zinc leaves as a vapour that would be oxidised again in air. *Why:* In a hot furnace the zinc boils off. The sealed pot keeps air away and the cool chamber catches the vapour as metal.
 14. (mcq) Aluminium is more reactive than iron, yet an aluminium vessel lasts for decades. Why?  
-   Options: It does not react with oxygen / Its oxide forms a hard clear layer that seals the metal / It is painted / Rust protects it  
+   Options: It does not react with oxygen / Rust protects it / It is painted / Its oxide forms a hard clear layer that seals the metal  
    **Answer:** Its oxide forms a hard clear layer that seals the metal. *Why:* Aluminium reacts at once, and the thin oxide clings and stops the reaction. Rust is flaky and lets air through.
 15. (mcq) Some chemists would drop the four patterns from school books. What does that show?  
-   Options: Reactions have no patterns / The four patterns are wrong facts / Electrons do not move / Ways of sorting reactions are our choices and have limits  
+   Options: Reactions have no patterns / Ways of sorting reactions are our choices and have limits / Electrons do not move / The four patterns are wrong facts  
    **Answer:** Ways of sorting reactions are our choices and have limits. *Why:* Both ways of sorting are useful, and both leak. The argument is about which helps learners most.
 
 ## Applications
-- Cut raw banana and brinjal wait in sour water before cooking, in many Kerala and Tamil kitchens. The water keeps oxygen away and the sourness slows the enzyme.
-- A zinc block bolted to a ship's steel hull is eaten in place of the steel. Boat yards change the blocks each year, as in a Kerala boatyard.
+- In some Kerala and Tamil kitchens, cut raw banana and brinjal wait in sour water before cooking. The water keeps oxygen away and the sourness slows the enzyme.
+- A zinc block bolted to a ship's steel hull is eaten in place of the steel. Boat yards replace the blocks when they are mostly eaten, often every year or two.
 - Aluminium vessels, steel tumblers and copper pots each protect themselves with a thin oxide layer, but iron does not and has to be painted.
 - Fire fighters put out fires by taking away fuel, heat or oxygen. Fire blankets and carbon dioxide extinguishers smother a fire so that oxygen cannot reach the fuel.
 - Chip packets and tins of food are filled with nitrogen gas, so that oxygen does not oxidise the oil and food.
@@ -741,9 +741,9 @@ Nobody in the boatyard had an answer ready. The rain began again.
 - Look at an old copper pot or a brass lamp or a copper roof. Notice the green or dark patches. Rub a clean cloth over the dark part.
 - Look at a steel tumbler or plate. Notice that it stays bright and does not rust in the rain, though a plain iron nail rusts. Find a rusty nail and compare.
 - Look at the white crust inside a kettle or on a tap. Notice where it is thickest. It is hard water leaving a solid behind.
-- Notice that a paper napkin, a wet tissue or a leaf left in a bucket of soapy water looks different in tap water and in rainwater. Check which lathers more.
+- Wash your hands with the same soap in tap water and, if you can collect it in a clean bucket, in rainwater. Notice which lathers more.
 - Watch a leaf of the tulsi plant on a sunny day. Remember that it is making oxygen that people and other animals breathe.
-- Notice a steel box of chips or a chip packet. It is filled with nitrogen and not air, so oxygen does not turn the oil rancid.
+- Notice a sealed chip packet. It is puffed up with nitrogen and not air, so oxygen does not turn the oil rancid.
 
 ## Open questions
 - **Why did oxygen take so long to build up in the Earth's air?** Signs in old rocks suggest oxygen-making beings may have lived long before the air changed. Researchers disagree about the dates and about what used up the oxygen in between.
@@ -762,13 +762,13 @@ Nobody in the boatyard had an answer ready. The rain began again.
 - What is the slowest fire in the world? *A rusty gate.*
 - What is the slowest rock-making machine in the world? *A whitewashed wall.*
 - How does a chemist split a cake? *With a decomposition.*
-- What is a person at school? *A slow, flameless fire in a school bag, burning sugar all day.*
+- Why is a school lunch like a slow fire? *Because your cells burn it with oxygen all afternoon, and no match is needed.*
 - Why does a boat owner pay for a block of zinc every year? *It gets eaten so that the hull does not.*
 - Why is lemon juice a good bodyguard for an apple slice? *It gets oxidised first.*
 - What is the one rule of the reactivity series? *Whoever is higher wins the swap.*
 
 ## Connected maths
-- Ten grams of clean iron rust completely into iron oxide, Fe₂O₃. Iron atoms weigh 55.8 units each and oxygen atoms 16 units each. How many grams of rust form, and how many grams of oxygen were added? **About 14.3 grams of rust, and about 4.3 grams of oxygen were added.**. Two iron atoms weigh 2 × 55.8 = 111.7 units. The compound Fe₂O₃ weighs 111.7 + 3 × 16 = 159.7 units. The rust is 159.7 ÷ 111.7 = 1.43 times as heavy as the iron, so 10 grams make about 14.3 grams. 14.3 − 10 = 4.3 grams of oxygen. (queues `math.fractions.ratio-and-proportion.L5`)
+- Ten grams of clean iron rust completely into iron oxide, Fe₂O₃. Iron atoms weigh 55.85 units each and oxygen atoms 16 units each. How many grams of rust form, and how many grams of oxygen were added? **About 14.3 grams of rust, and about 4.3 grams of oxygen were added.**. Two iron atoms weigh 2 × 55.85 = 111.7 units. The compound Fe₂O₃ weighs 111.7 + 3 × 16 = 159.7 units. The rust is 159.7 ÷ 111.7 = 1.43 times as heavy as the iron, so 10 grams make about 14.3 grams. 14.3 − 10 = 4.3 grams of oxygen. (queues `math.fractions.ratio-and-proportion.L5`)
 - A tumbler holds 15 centimetres of air above the water. Rusting uses up one-fifth of the air. How high does the water rise? What fraction of the air is left? **The water rises 3 centimetres. Four-fifths of the air is left.**. 15 ÷ 5 = 3. The rest is 1 − 1/5 = 4/5 of the air, which is 12 centimetres. (queues `math.fractions.fractions-of-amounts.L5`)
 - Burning or breathing 180 grams of glucose uses 192 grams of oxygen. It makes 264 grams of carbon dioxide and 108 grams of water. Check that nothing is lost, and find how many grams of carbon dioxide are made for each gram of glucose. **Both sides total 372 grams, so nothing is lost. About 1.47 grams of carbon dioxide are made for each gram of glucose.**. Add what goes in: 180 + 192 = 372. Add what comes out: 264 + 108 = 372. They match. Then 264 ÷ 180 = 1.47. (queues `math.fractions.ratio-and-proportion.L5`)
 - The reactivity series lists 11 metals. In how many ways can you pick two different metals to test, and how many are below zinc? **55 pairs, and 5 metals are below zinc.**. 11 × 10 = 110 ordered choices, and each pair is counted twice, so 110 ÷ 2 = 55. Zinc is sixth in the list, so 11 − 6 = 5 metals are below it: iron, lead, copper, silver and gold. (queues `math.data.combinations-and-counting.L5`)
@@ -781,7 +781,7 @@ Atoms Change Partners (sci.chemistry.L5): Topic-level song
 ## Things to buy
 - [Apples or another cut fruit](https://www.amazon.in/s?k=apples+fresh) (food): For the browning race and the lunchbox challenge. About ₹150 to ₹250 a kilogram. A pear or banana works too. Used in e1, e2, ch1. Banana, pear, potato or brinjal. These brown at different speeds.
 - [Lemons](https://www.amazon.in/s?k=lemon+fresh) (food): For the lemon dip. About ₹5 to ₹10 each. Used in e1, e2, ch1. Amla or tamarind water.
-- [Kitchen foil or cling film](https://www.amazon.in/s?k=kitchen+aluminium+foil+roll) (material): To wrap one slice and keep oxygen away. About ₹60 to ₹120 a roll. Used in e1, ch1. A snug steel katori pressed over the slice.
+- [Kitchen foil](https://www.amazon.in/s?k=kitchen+aluminium+foil+roll) (material): To wrap one slice and keep oxygen away. About ₹60 to ₹120 a roll. Used in e1, ch1. A snug steel katori pressed over the slice.
 - [Plain steel wool pads](https://www.amazon.in/s?k=steel+wool+plain+fine) (material): For the rusting project. From a hardware shop, about ₹30 to ₹60. It must be plain iron, not stainless and not soap-filled. Used in p1. Fine iron wire or iron nails in a wet tissue ball.
 - [Kitchen tissue](https://www.amazon.in/s?k=kitchen+tissue+roll) (material): For the control in the rusting project. About ₹40 to ₹80. Used in p1. A clean cotton cloth.
 - [Masking tape](https://www.amazon.in/s?k=masking+tape) (material): To mark the water level on tumblers. About ₹30 to ₹60. Used in p1. A strip of paper stuck on with a smear of flour paste.

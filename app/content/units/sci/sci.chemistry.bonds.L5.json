@@ -2456,11 +2456,11 @@
    "p": "Carbon dioxide and water both have three atoms. Why can their shapes differ?",
    "opts": [
     "Carbon dioxide has heavier atoms",
-    "Water is a liquid, so its atoms bend",
     "A formula counts atoms but not where they sit",
+    "Water is a liquid, so its atoms bend",
     "Their formulas give the shape"
    ],
-   "a": 2,
+   "a": 1,
    "why": "Water's oxygen has two lone pairs that push its bonds into a bend. Carbon has none, so its two bonds point opposite ways.",
    "outcome": 0
   },
@@ -2469,11 +2469,11 @@
    "p": "Three balloons are tied together at their knots. They spread into a flat triangle. What does this show?",
    "opts": [
     "Balloons are attracted to each other",
-    "Pairs of electrons push each other as far apart as they can",
+    "Three things always make a triangle",
     "Electrons are attracted to each other",
-    "Three things always make a triangle"
+    "Pairs of electrons push each other as far apart as they can"
    ],
-   "a": 1,
+   "a": 3,
    "why": "Like charges repel. Electron pairs spread out for the same reason the balloons do.",
    "outcome": 1
   },
@@ -2481,12 +2481,12 @@
    "t": "mcq",
    "p": "An atom has four electron pairs, all shared in bonds. What shape do the atoms make?",
    "opts": [
-    "A flat square",
+    "A tetrahedron",
     "A straight line",
     "A flat triangle",
-    "A tetrahedron"
+    "A flat square"
    ],
-   "a": 3,
+   "a": 0,
    "why": "Four pairs get farthest apart at the corners of a tetrahedron, 109.5 degrees apart. A flat square would put them only 90 degrees apart.",
    "outcome": 1
   },
@@ -2494,12 +2494,12 @@
    "t": "mcq",
    "p": "Ammonia has three bonds and one lone pair. What shape do its four atoms make?",
    "opts": [
-    "A low pyramid",
-    "A flat triangle",
     "A bent line",
+    "A flat triangle",
+    "A low pyramid",
     "A straight line"
    ],
-   "a": 0,
+   "a": 2,
    "why": "The four pairs point to the corners of a tetrahedron, but only three corners hold atoms. The lone pair takes the fourth.",
    "outcome": 1
   },
@@ -2509,10 +2509,10 @@
    "opts": [
     "Hydrogen is heavier than oxygen",
     "It has more hydrogen atoms than oxygen atoms",
-    "Oxygen pulls electrons harder, and the bend stops the pulls cancelling",
-    "It is a liquid at room temperature"
+    "It is a liquid at room temperature",
+    "Oxygen pulls electrons harder, and the bend stops the pulls cancelling"
    ],
-   "a": 2,
+   "a": 3,
    "why": "Both facts are needed. Unequal pulls make polar bonds, and the bent shape means they do not cancel.",
    "outcome": 2
   },
@@ -2520,12 +2520,12 @@
    "t": "mcq",
    "p": "Carbon dioxide has two polar bonds. Why is the molecule not polar?",
    "opts": [
-    "Carbon pulls harder than oxygen",
     "It is straight, so the two pulls cancel",
+    "Carbon pulls harder than oxygen",
     "Its bonds are not polar",
     "It has lone pairs"
    ],
-   "a": 1,
+   "a": 0,
    "why": "Equal pulls in opposite directions cancel, like two equal teams in a tug of war.",
    "outcome": 2
   },
@@ -2535,10 +2535,10 @@
    "opts": [
     "Two hydrogen atoms in one molecule",
     "Two oxygen atoms in one molecule",
-    "Two atoms of any kind that share a pair",
-    "A slightly positive hydrogen and a slightly negative atom in another molecule"
+    "A slightly positive hydrogen and a slightly negative atom in another molecule",
+    "Two atoms of any kind that share a pair"
    ],
-   "a": 3,
+   "a": 2,
    "why": "Opposite charges attract. The positive hydrogen of one water molecule is drawn to the negative oxygen of its neighbour.",
    "outcome": 3
   },
@@ -2546,12 +2546,12 @@
    "t": "mcq",
    "p": "Boiling a kettle makes steam, not hydrogen and oxygen gas. Why?",
    "opts": [
-    "Heat breaks the weak holds between molecules, not the strong bonds inside them",
     "Water molecules are too small to break",
+    "Heat breaks the weak holds between molecules, not the strong bonds inside them",
     "Steam is hydrogen and oxygen",
     "Heat only breaks the oxygen atoms"
    ],
-   "a": 0,
+   "a": 1,
    "why": "A hydrogen bond is about twenty times weaker than a bond inside a molecule. Boiling only reaches the weak ones.",
    "outcome": 3
   },
@@ -2561,10 +2561,10 @@
    "opts": [
     "Soap makes the water heavier",
     "Soap warms the water",
-    "Soap loosens the holds between surface water molecules",
-    "Soap makes the coin slippery"
+    "Soap makes the coin slippery",
+    "Soap loosens the holds between surface water molecules"
    ],
-   "a": 2,
+   "a": 3,
    "why": "A surface pulls tight because of the holds between molecules. Soap pushes between them and the tightness falls.",
    "outcome": 4
   },
@@ -2572,12 +2572,12 @@
    "t": "mcq",
    "p": "Why does water climb a dipped tissue against gravity?",
    "opts": [
-    "Gravity is weaker near tissue",
     "Water holds to the fibres and to other water",
+    "Gravity is weaker near tissue",
     "Tissue pulls with a magnet",
     "Water is lighter than air"
    ],
-   "a": 1,
+   "a": 0,
    "why": "Adhesion to the fibres and cohesion between water molecules draw water up the narrow gaps.",
    "outcome": 4
   },
@@ -2586,11 +2586,11 @@
    "p": "A fair test compares drops on a coin for plain water and soapy water. Which keeps the test fair?",
    "opts": [
     "A new coin for every try",
-    "A larger dropper for the soapy water",
+    "The same coin, dropper and height, with three tries each",
     "One try for each liquid",
-    "The same coin, dropper and height, with three tries each"
+    "A larger dropper for the soapy water"
    ],
-   "a": 3,
+   "a": 1,
    "why": "Only the liquid should change. Three tries guard against one odd result.",
    "outcome": 4
   },
@@ -2598,12 +2598,12 @@
    "t": "mcq",
    "p": "Methane has no charged sides but turns liquid at very low temperatures. What holds its molecules?",
    "opts": [
-    "Brief tiny charges from shifting electrons",
-    "Hydrogen bonds",
     "Strong bonds between molecules",
+    "Hydrogen bonds",
+    "Brief tiny charges from shifting electrons",
     "Nothing holds them"
    ],
-   "a": 0,
+   "a": 2,
    "why": "Electrons move, so at any instant one side is a little more negative. This sets up a brief pull in the next molecule.",
    "outcome": 5
   },
@@ -2611,12 +2611,12 @@
    "t": "mcq",
    "p": "A gecko slips on a dusty wall but not on clean glass. Why?",
    "opts": [
-    "Dust is sticky",
-    "Glass is a liquid",
     "Dust keeps the tiny toe tips from coming close enough to the wall",
+    "Glass is a liquid",
+    "Dust is sticky",
     "Geckos use suction cups"
    ],
-   "a": 2,
+   "a": 0,
    "why": "Weak pulls act only over very small gaps. A hold needs the toe tips to come extremely close.",
    "outcome": 5
   },
@@ -2625,11 +2625,11 @@
    "p": "Why are only weak bonds between the two strands of DNA?",
    "opts": [
     "Weak bonds are easier to make",
-    "A cell can open them a few at a time to read or copy the instructions",
+    "The strands must break apart for good",
     "Strong bonds are not found in cells",
-    "The strands must break apart for good"
+    "A cell can open them a few at a time to read or copy the instructions"
    ],
-   "a": 1,
+   "a": 3,
    "why": "The strong bonds along each strand keep the order of bases safe. Weak bonds between the strands let a cell open the strands like a zip.",
    "outcome": 6
   },
@@ -2638,11 +2638,11 @@
    "p": "Chemists wrote a new hydrogen bond definition in 2011 with no single cut-off number. Why?",
    "opts": [
     "Chemists could not measure them",
-    "Hydrogen bonds are not real",
+    "Holds come in every strength, with no sharp line between bond and pull",
     "They forgot to give a number",
-    "Holds come in every strength, with no sharp line between bond and pull"
+    "Hydrogen bonds are not real"
    ],
-   "a": 3,
+   "a": 1,
    "why": "The definition lists evidence to look for. No measurement splits a bond from a weaker pull.",
    "outcome": 7
   }

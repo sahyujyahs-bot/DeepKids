@@ -1990,9 +1990,9 @@
    "t": "mcq",
    "p": "Why was it worth testing how DNA is copied, when the pairing rule already suggested a way?",
    "opts": [
-    "The shape fitted two other ways of copying too, so only a test could choose",
     "The pairing rule had been shown to be wrong",
-    "Tests are needed only when scientists argue about names"
+    "Tests are needed only when scientists argue about names",
+    "The shape fitted two other ways of copying too, so only a test could choose"
    ],
    "a": 2,
    "why": "The shape suggested one way, but copying could also keep the old ladder whole or mix old and new. The heavy-nitrogen test chose between them.",
@@ -2098,8 +2098,8 @@
    "t": "mcq",
    "p": "A tRNA has the anticodon CGA. It meets the codon GCU on a message. What is true?",
    "opts": [
-    "The anticodon pairs with the codon, and the other end carries an amino acid",
     "The tRNA joins the amino acids into a chain",
+    "The anticodon pairs with the codon, and the other end carries an amino acid",
     "The tRNA reads the amino acid it carries"
    ],
    "a": 1,
@@ -2110,8 +2110,8 @@
    "t": "mcq",
    "p": "Scientists changed the amino acid on a loaded tRNA, and the ribosome still used it. What does this show?",
    "opts": [
-    "The ribosome reads the tRNA's anticodon and does not check the amino acid",
     "The ribosome reads the anticodon and does not check the amino acid",
+    "The amino acid decides which codon is read",
     "tRNAs cannot be loaded"
    ],
    "a": 0,

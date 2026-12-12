@@ -633,8 +633,8 @@ Ruqaiya aunty stopped on the palace steps. 'Ask me something easier,' she said. 
    Options: All of them / Half of them / None of them  
    **Answer:** Half of them. *Why:* After the first copying, each molecule has one old and one new strand. After the second, two of the four molecules hold an old strand, and two are fully new.
 2. (mcq) Why was it worth testing how DNA is copied, when the pairing rule already suggested a way?  
-   Options: The shape fitted two other ways of copying too, so only a test could choose / The pairing rule had been shown to be wrong / Tests are needed only when scientists argue about names  
-   **Answer:** Tests are needed only when scientists argue about names. *Why:* The shape suggested one way, but copying could also keep the old ladder whole or mix old and new. The heavy-nitrogen test chose between them.
+   Options: The pairing rule had been shown to be wrong / Tests are needed only when scientists argue about names / The shape fitted two other ways of copying too, so only a test could choose  
+   **Answer:** The shape fitted two other ways of copying too, so only a test could choose. *Why:* The shape suggested one way, but copying could also keep the old ladder whole or mix old and new. The heavy-nitrogen test chose between them.
 3. (mcq) A cell had no helicase at all. What would stall?  
    Options: The ladder would not open, so copying could not start / The new strands would be built backwards / The RNA primers would be too long  
    **Answer:** The ladder would not open, so copying could not start. *Why:* Helicase opens the ladder by breaking the weak bonds between the pairs. Without that, the polymerase has no strand to read.
@@ -660,11 +660,11 @@ Ruqaiya aunty stopped on the palace steps. 'Ask me something easier,' she said. 
    Options: The protein is one amino acid shorter / The protein gets a stop in the middle / Nothing changes, because both mean alanine  
    **Answer:** Nothing changes, because both mean alanine. *Why:* Codons that differ only in the third letter often mean the same amino acid, so many slips change nothing.
 11. (mcq) A tRNA has the anticodon CGA. It meets the codon GCU on a message. What is true?  
-   Options: The anticodon pairs with the codon, and the other end carries an amino acid / The tRNA joins the amino acids into a chain / The tRNA reads the amino acid it carries  
-   **Answer:** The tRNA joins the amino acids into a chain. *Why:* The tRNA is an adaptor. One end pairs with the codon by the pairing rule, and the other end carries the amino acid. The ribosome joins the amino acids.
+   Options: The tRNA joins the amino acids into a chain / The anticodon pairs with the codon, and the other end carries an amino acid / The tRNA reads the amino acid it carries  
+   **Answer:** The anticodon pairs with the codon, and the other end carries an amino acid. *Why:* The tRNA is an adaptor. One end pairs with the codon by the pairing rule, and the other end carries the amino acid. The ribosome joins the amino acids.
 12. (mcq) Scientists changed the amino acid on a loaded tRNA, and the ribosome still used it. What does this show?  
-   Options: The ribosome reads the tRNA's anticodon and does not check the amino acid / The ribosome reads the anticodon and does not check the amino acid / tRNAs cannot be loaded  
-   **Answer:** The ribosome reads the tRNA's anticodon and does not check the amino acid. *Why:* The ribosome never checks the amino acid. The meaning of the code is kept by the twenty loading enzymes that put the right amino acid on each tRNA.
+   Options: The ribosome reads the anticodon and does not check the amino acid / The amino acid decides which codon is read / tRNAs cannot be loaded  
+   **Answer:** The ribosome reads the anticodon and does not check the amino acid. *Why:* The ribosome never checks the amino acid. The meaning of the code is kept by the twenty loading enzymes that put the right amino acid on each tRNA.
 13. (mcq) Scientists disagree about how much of human DNA has a job. What is part of the reason?  
    Options: Nobody has ever copied human DNA / DNA has no stretches that are not genes / They use the word 'job' to mean different things  
    **Answer:** They use the word 'job' to mean different things. *Why:* One side counts any activity as a job. The other counts a stretch only if losing it would matter to the being. The two sides measure different things.

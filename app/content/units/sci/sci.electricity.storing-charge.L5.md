@@ -82,8 +82,8 @@ This is the surprise of the lesson. We say a jar or capacitor 'stores charge'. C
 ### A capacitor is a Leyden jar made flat, thin and rolled up · *defined*
 **Definition:** A capacitor is any two conductors separated by an insulator, made in order to hold separated charge. The two conductors are called plates.
 
-The jar's shape does not matter. What matters is two conductors close together and an insulator between. Engineers flattened the idea into two metal sheets with a very thin layer of insulator, and then rolled the sandwich into a small can or pressed it into a chip. That is a capacitor. In a circuit drawing its symbol is two short lines side by side with a gap. The gap is a true picture. No charge ever passes through a capacitor. Charge flows onto one plate and off the other, through the wires outside. The older name for the part was 'condenser', given by the Italian scientist Alessandro Volta in 1782. Car mechanics and fan repairers in India often still say condenser.
-- e.g. The small can-shaped part you use in the investigation holds two long strips of aluminium foil, rolled up, with a layer of insulator between them only about a thousandth of a millimetre thick.
+The jar's shape does not matter. What matters is two conductors close together and an insulator between. Engineers flattened the idea into two metal sheets with a very thin layer of insulator, and then rolled the sandwich into a small can or pressed it into a chip. That is a capacitor. In a circuit drawing its symbol is two short lines side by side with a gap. The gap is a true picture. No charge ever passes through a capacitor. Charge flows onto one plate and off the other, through the wires outside. The older name for the part was 'condenser', given by the Italian scientist Alessandro Volta in 1782. Some car mechanics and fan repairers in India still say condenser.
+- e.g. The small can-shaped part you use in the investigation holds two long strips of aluminium foil, rolled up, with a layer of insulator between them far thinner than a thousandth of a millimetre.
 - e.g. A phone's circuit board carries hundreds of capacitors, many smaller than a grain of rice.
 - e.g. A ceiling fan has a capacitor that helps the motor start turning. It runs on mains electricity, so it is a job for an electrician only.
 ### Capacitance: how much charge is separated for each volt, and what makes it bigger · *defined*
@@ -102,10 +102,10 @@ The insulator does more than keep the plates apart. Its molecules contain positi
 - e.g. Water is a strong dielectric because each water molecule is already positive at one end and negative at the other.
 - **Benjamin Franklin, about 1749:** The whole force of the bottle lies in the glass itself, and the metal only gathers it and delivers it.
 - **Physicists since the 1800s:** The separated charge sits on the metal plates. The glass responds by its molecules shifting, and that response stores part of the energy. Franklin saw something real and gave it the wrong home.
-### A capacitor charges quickly at first and then more and more slowly, until it matches the cells · *defined*
+### A capacitor charges quickly at first and then slower and slower, until it matches the cells · *defined*
 **Definition:** A capacitor is fully charged when the voltage across its plates has risen to equal the voltage of the cells charging it.
 
-Join an empty capacitor to two cells and charge starts to move at once. As electrons crowd onto one plate, they repel the next ones arriving. The capacitor builds up a push of its own, against the cells. The flow slows. When the capacitor's push equals the cells' push, the flow stops. The capacitor is full for that voltage, and waiting longer adds nothing. If there is something in the path that holds the flow back, called a resistor, you can watch the slowing. With a 4,700 microfarad capacitor and a 1,000 ohm resistor, about two-thirds of the charge moves in the first 5 seconds. About two-thirds of what remains moves in the next 5, and so on. Emptying follows the same pattern, which is why the LED fades and does not switch off sharply.
+Join an empty capacitor to two cells and charge starts to move at once. As electrons crowd onto one plate, they repel the next ones arriving. The capacitor builds up a push of its own, against the cells. The flow slows. When the capacitor's push equals the cells' push, the flow stops. The capacitor is full for that voltage, and waiting longer adds nothing. If there is something in the path that holds the flow back, called a resistor, you can watch the slowing. With a 4,700 microfarad capacitor and a 1,000 ohm resistor, about two-thirds of the charge moves in the first 5 seconds. About two-thirds of what remains moves in the next 5, and the same happens in every 5 seconds after that. Emptying follows the same pattern, which is why the LED fades and does not switch off sharply.
 - e.g. With no resistor in the path, the capacitor in the investigation is full in far less than a second. Holding it on the cells for 20 seconds adds nothing.
 - e.g. A bicycle tyre is easy to pump at first and hard at the end, because the air already inside pushes back.
 - e.g. A queue for a lift moves fast when the lift is empty and slows as the lift fills.
@@ -119,14 +119,14 @@ Pulling charges apart takes work, and that work can be had back. How much? The f
 ### A cell holds far more energy, and a capacitor can give its energy out far faster · *defined*
 **Definition:** Power is how fast energy is delivered. It is measured in watts. One watt is one joule each second.
 
-So is a capacitor a kind of cell? No. A cell holds its energy in chemicals. Giving it out means running a chemical reaction, and reactions take time. A capacitor holds its energy in separated charge that is already sitting on metal, straining to get back. Nothing has to react. So a capacitor can be emptied in a thousandth of a second, and filled as fast. The price is size. One pencil cell holds about 10,000 joules. A capacitor of the same size holds a few joules at most. A cell is a marathon runner and a capacitor is a sprinter. Engineers often use both together: a cell for the long supply, and a capacitor for sudden bursts.
+So is a capacitor a kind of cell? No. A cell holds its energy in chemicals. Giving it out means running a chemical reaction, and reactions take time. A capacitor holds its energy in separated charge that is already sitting on metal, straining to get back. Nothing has to react. So a capacitor can be emptied in a thousandth of a second, and filled as fast. The price is size. One pencil cell holds about 10,000 joules. An ordinary capacitor of the same size holds a few joules at most. A cell is a marathon runner and a capacitor is a sprinter. Engineers often use both together: a cell for the long supply, and a capacitor for sudden bursts.
 - e.g. A pencil cell could run a small torch bulb for several hours. It cannot deliver its energy in a single second however it is connected.
 - e.g. A special part called a supercapacitor can reach 3,000 farads. At 2.7 volts it holds about 11,000 joules, about the same as a pencil cell, and can take it in or give it out in seconds.
-- e.g. Some electric buses in Shanghai, China, run on supercapacitors and recharge for about half a minute at each bus stop.
+- e.g. Some electric buses in Shanghai, China, have run on supercapacitors, recharging at bus stops in under a minute.
 ### A camera flash fills slowly from the cells and empties in about a thousandth of a second · *defined*
 **Definition:** A flash tube is a glass tube of xenon gas that gives out a burst of white light when a large current is sent through the gas.
 
-Now the puzzle from the start can be solved. Inside a camera's flash unit, a small circuit takes the cells' 3 volts and steps it up to about 300 volts. With that it charges a capacitor. This takes a few seconds. You can sometimes hear a faint rising whine while it happens. When the shutter is pressed, the capacitor empties through a tube of xenon gas in about one thousandth of a second. About 5 joules in one thousandth of a second is 5,000 watts. That is more power than two room heaters, for an instant. The cells never had to supply it. They supplied 5 joules slowly, and the capacitor let it go quickly. The American engineer Harold Edgerton built the first such flash in 1931.
+Now the puzzle from the start can be solved. Inside a camera's flash unit, a small circuit takes the cells' 3 volts and steps it up to about 300 volts. With that it charges a capacitor. This takes a few seconds. You can sometimes hear a faint rising whine while it happens. When the shutter is pressed, the capacitor empties through a tube of xenon gas in about one thousandth of a second. About 5 joules in one thousandth of a second is 5,000 watts. That is more power than two room heaters, for an instant. The cells never had to supply it. They supplied 5 joules slowly, and the capacitor let it go quickly. The American engineer Harold Edgerton developed electronic flash photography from the early 1930s.
 - e.g. A wedding photographer waits a second or two between pictures for the flash to recharge. A 'ready' light shows when the capacitor is full.
 - e.g. The flash is so short that it freezes a dancer in mid-leap or a drop of milk in mid-splash.
 - e.g. The light on a phone is different. It is an LED run straight from the battery, with no high-voltage capacitor, which is one reason it is dimmer than a camera flash.
@@ -173,9 +173,9 @@ A phone is full of capacitors doing quieter jobs than a flash. Under the glass o
 **Definition:** A defibrillator is a medical machine that sends one short, strong pulse of current through a heart that has lost its rhythm.
 
 Wherever a lot of energy is needed for a very short time, engineers reach for a capacitor. A defibrillator charges a capacitor over a few seconds to about 150 to 360 joules. Trained helpers then release it across a person's chest in a few thousandths of a second. The pulse stops the heart's muddled signals so that its own rhythm can start again. Many airports, metro stations and large offices in India keep one on the wall. The same idea works in reverse on the road. When an electric bus or a metro train brakes, its motors act as generators for a few seconds. A battery cannot take in energy that fast. A bank of supercapacitors can, and it gives the energy back when the vehicle starts moving again.
-- e.g. A defibrillator's energy is tens of thousands of times that of the capacitor in the Borrowed Glow Test. It is used only by trained people or under the machine's own spoken instructions.
-- e.g. Camera flashes, lasers used in eye operations and machines that weld metal with a spark all work from a charged capacitor.
-- e.g. Some bicycle lamps keep glowing for a minute after the rider stops, using a small supercapacitor.
+- e.g. A defibrillator's energy is thousands of times that of the capacitor in the Borrowed Glow Test. It is used only by trained people or under the machine's own spoken instructions.
+- e.g. Camera flashes, some lasers and some spot welders all work from a charged capacitor.
+- e.g. Some bicycle lamps keep glowing for a short time after the rider stops, using a small capacitor.
 ### Where is the energy of a charged capacitor? In the charges, or in the space between the plates? · *debated*
 **Definition:** The field view says the energy of a charged capacitor is located in the electric field in the gap between the plates.
 
@@ -246,7 +246,7 @@ This lesson began with a part that seemed to be a container and found that it co
 ## Deep and big questions
 - *deep:* A charged capacitor has no more charge in it than an uncharged one. So what does 'storing charge' mean? (hint: Count the electrons on each plate before and after, and ask what has actually changed.)
 - *deep:* If the energy of a capacitor is in the gap between the plates, can empty space hold energy? What would that say about 'empty'? (hint: Think about sunlight on its way from the Sun, crossing space with almost nothing in it.)
-- *deep:* The same 5 joules can warm your hand a little over a minute or make a blinding flash in a thousandth of a second. Is how fast something happens as important as how much? (hint: Compare a slow push on a nail with a hammer blow that uses the same energy.)
+- *deep:* The same 5 joules can be let out slowly, over many seconds, as a faint glow, or all at once as a blinding flash in a thousandth of a second. Is how fast something happens as important as how much? (hint: Compare a slow push on a nail with a hammer blow that uses the same energy.)
 - *deep:* Every living cell keeps charges apart across a skin, and when the separation is lost the cell is dead. Is being alive a kind of staying out of balance? (hint: List other things a living body keeps different from its surroundings, such as temperature and saltiness.)
 - *big:* We can measure charge to many decimal places and build a phone with it, yet nobody can say what charge is. Can you fully use something you do not understand? (hint: Think about how long people sailed by the stars, cooked with fire and bred crops before the explanations came.)
 - *big:* Franklin's take-apart experiment was done correctly and explained wrongly, and the wrong explanation was taught for two hundred years. How should you treat an explanation in your own textbook? (hint: Separate what was seen from what was concluded, and ask what other conclusion would fit.)
@@ -354,7 +354,7 @@ From the stage came one last beat of the drum.
 - **question:** If you charge a capacitor from two pencil cells and then take the cells away, how long will the capacitor light a small LED? Does the charging time change the glow? Does a second capacitor change it?
 - **predict:** Before each run, guess how many seconds the glow will last and say why. Will 20 seconds of charging last longer than 1 second? Will two capacitors last longer than one?
 - **fair test:** The LED, the resistor, the two cells and the room light stay the same in every run. In Part 1 only the charging time changes. In Part 2 only the number of capacitors changes. In Part 3 only the number of legs touched to the cells changes. Each run is done three times, because one try can be a fluke, and the middle time is used.
-- **safety:** The only electricity used is two fresh pencil cells, which give 3 volts. Never use the mains, never open a device and never use a capacitor from a camera flash or a fan. A capacitor from an old flash or a fan can injure even with the power off. If a capacitor, a wire or a cell feels warm, stop and let it cool.
+- **safety:** The only electricity used is two fresh pencil cells, which give 3 volts. Never use the mains, never open a device and never use a capacitor from a camera flash or a fan. A capacitor from an old flash or a fan can injure even with the power off. Never join the two ends of the cells with a wire alone. If a capacitor, a wire or a cell feels hot, stop and let it cool. A grown-up should be with a young child for the whole test.
 - **record:** Fill in the table for all three parts. Circle the middle time for each set-up. Write three sentences: what I think, what I saw, why. Then write what this test cannot tell us.
 - **results table:** Part and set-up | Run 1 (seconds) | Run 2 (seconds) | Run 3 (seconds) | Middle (seconds)
 - **e1s1 (6 min)**  
@@ -432,7 +432,7 @@ From the stage came one last beat of the drum.
   - Ask: What does a touchscreen feel when you touch it? (good: A conductor coming close, which changes the charge stored at that spot.; Each crossing is a tiny capacitor, and your finger changes it.)
   - Note: Under the glass, a grid of see-through conducting lines forms a tiny capacitor at each crossing. A finger comes close and changes how much charge each crossing holds, and the phone senses the change.
 - **a2s3 (4 min)**  
-  *Parent does:* Say why a glove stops a touchscreen working and a wet fingertip makes it work better. Name one other place you meet this, such as a lift button that works by touch.  
+  *Parent does:* Say why a glove stops a touchscreen working and why a drop of water can confuse it. Name one other place you meet this, such as a lift button that works by touch.  
   *Parent says:* Why does a glove stop it? What other things around you might work by feeling a conductor come close?  
   *Child mode:* Say why a glove stops it. Name another touch-sensing thing.
   - Think: If a capacitor is two conductors with an insulator between, where is the second conductor on a touchscreen?
@@ -466,7 +466,7 @@ From the stage came one last beat of the drum.
   *Parent does:* Day 1. Charge 1 capacitor for 5 seconds and time the glow through the resistor and LED. Do it three times and write the middle time. Then join two capacitors side by side, stripe to stripe, and do the same. Then three, then four. Guess each time before the run. Empty all the capacitors across the resistor for a minute at the end.  
   *Parent says:* Do you think four capacitors will last four times as long as one? Say why.  
   *Child mode:* Time the glow for 1, 2, 3 and 4 capacitors. Three runs each.
-  - Note: If you have only two capacitors, do 1 and 2 only, and add 3 and 4 when you can get more. A calculation, not yet tried, gives about 9, 19, 28 and 38 seconds for a dim-room glow, though real times may differ.
+  - Note: If you have only two capacitors, do 1 and 2 only, and add 3 and 4 when you can get more. A calculation, not yet tried, gives about 14, 28, 42 and 56 seconds if one capacitor gives 14 seconds, since the time should grow in step with the number. Real times may differ and must be checked at home.
 - **p1s2 (18 min)**  
   *Parent does:* Day 2. Repeat everything in the same dim room with the same cells. Compare each middle time with Day 1. If your times are different, say why. Cells may have run down a little.  
   *Parent says:* Are your times the same as yesterday? What could make them different? What stays the same?  
@@ -650,7 +650,7 @@ From the stage came one last beat of the drum.
 10. (mcq) Why should nobody open a camera flash, even with the cells out?  
    Options: The cells may leak / The glass may break / The wire may rust / The capacitor can keep a harmful charge for days  
    **Answer:** The capacitor can keep a harmful charge for days. *Why:* A flash capacitor holds hundreds of volts and can keep its charge for days. It can injure a person.
-11. (mcq) In the Borrowed Glow Test, 1 second and 20 seconds of charging gave about the same glow. What does this suggest?  
+11. (mcq) Suppose that in the Borrowed Glow Test, 1 second and 20 seconds of charging gave about the same glow. What would this suggest?  
    Options: The capacitor fills slowly / Cells run out after a second / The capacitor fills in far less than one second / The LED is too bright  
    **Answer:** The capacitor fills in far less than one second. *Why:* If longer charging added nothing, the capacitor was already full. It fills in a tiny fraction of a second.
 12. (mcq) A student touches only one capacitor leg to the cells and the LED does not glow. What does this show?  
@@ -674,9 +674,9 @@ From the stage came one last beat of the drum.
 ## Spotted around us
 - Watch a phone or camera flash fire in a dim room. Notice the very short, very bright burst, and the pause before it can fire again. That pause is the capacitor recharging. Do not open any camera or flash.
 - On a phone, watch the touchscreen respond to a fingertip and not to a plastic pen. Notice what the screen feels. It feels a conductor coming close.
-- Look at the back of an old torch or radio with the batteries removed, without opening anything. Notice that the cells are slow givers that last, and that the light from a capacitor is quick. Do not open any mains device.
+- Look at a torch that runs on pencil cells. Notice that its light is steady and can last for hours: the cells are slow givers. A camera flash is the opposite, quick and brief. Do not open any torch, camera or mains device.
 - Watch a thunderstorm from a window. Notice the flash and the thunder that comes some seconds later. A cloud and the ground form a capacitor many kilometres wide, and the flash is it emptying. Stay indoors.
-- Ask a grown-up about the small round metal can in a ceiling fan or a fridge. It is a capacitor. Notice that it is tucked away in a box and is marked. Never touch it or open the box. An electrician is the only person who should.
+- Ask an electrician what the small can-shaped part inside a ceiling fan or a fridge is for. It is a capacitor, tucked away in a sealed box. Do not look inside, touch it or open the box yourself. Only an electrician should.
 - Look at a plastic comb after you comb dry hair. Notice that it picks up small scraps of paper. Charge has been separated and held for a short time by an insulator.
 
 ## Open questions
@@ -710,7 +710,7 @@ From the stage came one last beat of the drum.
 - The energy in a capacitor is half the capacitance times the voltage times the voltage. A 4,700 microfarad capacitor is charged to 3 volts. How many joules does it hold? What would it hold at 6 volts? **About 0.021 joules at 3 volts, and about 0.085 joules at 6 volts, which is 4 times as much.**. 4,700 microfarads is 0.0047 farads. At 3 volts, half of 0.0047 × 3 × 3 is 0.02115 joules. At 6 volts, half of 0.0047 × 6 × 6 is 0.0846 joules. 0.0846 ÷ 0.02115 = 4. (queues `math.fractions.ratio-and-proportion.L5`)
 - A camera flash capacitor of 120 microfarads is charged to 300 volts. How much energy does it hold? How many times more is that than the capacitor in the Borrowed Glow Test? If it is released in one thousandth of a second, what is the power? **5.4 joules, about 255 times more, and 5,400 watts.**. 0.000120 × 300 × 300 ÷ 2 = 5.4 joules. 5.4 ÷ 0.02115 = 255.3. Power is energy divided by time, 5.4 ÷ 0.001 = 5,400 watts. (queues `math.fractions.ratio-and-proportion.L5`)
 - The charge on a capacitor is the capacitance times the voltage. How much charge is on a 4,700 microfarad capacitor at 3 volts? One coulomb is about 6 billion billion electrons. About how many electrons moved? How many such capacitors would hold one coulomb? **0.0141 coulombs, about 8.8 × 10 to the 16 electrons, and about 71 capacitors.**. 0.0047 × 3 = 0.0141 coulombs. Dividing by one electron's charge of 1.602 × 10 to the minus 19 gives 8.8 × 10 to the 16. 1 ÷ 0.0141 = 70.9, so about 71. (queues `math.number-sense.big-numbers.L4`)
-- In the Borrowed Glow Test one capacitor lights the LED for about 14 seconds before the glow is too faint to see. Predict the glow time for 2, 3 and 4 capacitors side by side, and say why the time grows in step with the number. **About 28, 42 and 56 seconds. The time grows in step because side by side capacitors add their capacitance, so they hold more charge at the same voltage.**. 14 × 2 = 28. 14 × 3 = 42. 14 × 4 = 56. Charge is capacitance times voltage, so double the capacitance holds double the charge, which takes twice as long to leak out at the same current. (queues `math.patterns.number-patterns.L5`)
+- Suppose that in the Borrowed Glow Test one capacitor lights the LED for 14 seconds before the glow is too faint to see. Predict the glow time for 2, 3 and 4 capacitors side by side, and say why the time grows in step with the number. **About 28, 42 and 56 seconds. The time grows in step because side by side capacitors add their capacitance, so they hold more charge at the same voltage.**. 14 × 2 = 28. 14 × 3 = 42. 14 × 4 = 56. Charge is capacitance times voltage, so double the capacitance holds double the charge, which takes twice as long to leak out at the same current. (queues `math.patterns.number-patterns.L5`)
 
 ## Song
 Slow In, Fast Out (sci.electricity.L5): Topic-level song
@@ -730,12 +730,12 @@ Slow In, Fast Out (sci.electricity.L5): Topic-level song
 - [A beginner electronics kit with an LED, resistors and clips](https://www.amazon.in/s?k=beginner+electronics+kit+led+resistor) (kit): One kit may hold the LED, resistors and clips together. Total for all parts together is about ₹100 plus the capacitors. Look for a kit with no mains connection. Used in e1, p1, ch1. Buy the parts one at a time from an electronics shop, which is often cheaper.
 
 ## Warm-up
-- What are the three parts of a capacitor? → Two conductors close together with an insulator between them.
-- When a capacitor is charged, is any extra charge added to the whole device? → No. Charge is moved from one plate to the other, so the total is unchanged.
-- Which leg of an electrolytic capacitor goes to the minus end of the cells? → The striped leg.
-- Why must you never open a camera flash? → Its capacitor can hold enough charge to injure for days, even with the cells out.
-- If the voltage doubles, what happens to the energy in a capacitor? → It becomes four times as big.
-- Why do we repeat each run three times? → One try can be a fluke, so the middle of three is used.
+- Rub a balloon on dry hair and it picks up scraps of paper. What has moved from one thing to the other? → Electrons. The balloon ends with extra electrons and the hair is left short of them.
+- Two things with the same kind of charge come close. Do they push apart or pull together? What about two different kinds? → Like charges push apart. Unlike charges pull together.
+- Is a plastic ruler a conductor or an insulator? What about a steel spoon? → The plastic ruler is an insulator. The steel spoon is a conductor.
+- How many volts do two pencil cells give when joined end to end? → About 3 volts, since each gives about 1.5 volts.
+- Which is safe for a child to use in an electricity test, a pencil cell or a wall socket? Why? → A pencil cell. It gives only a gentle push of 1.5 volts. The mains can cause serious harm.
+- What does a resistor do in a circuit with an LED? → It holds back the current so that the LED is not harmed.
 
 ## Plan
 - Start options: e1, story, big_questions, cards, g1, ch1

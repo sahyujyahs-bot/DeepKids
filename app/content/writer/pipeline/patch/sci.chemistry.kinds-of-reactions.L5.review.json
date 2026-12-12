@@ -1,0 +1,427 @@
+{
+ "unit": "sci.chemistry.kinds-of-reactions.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "games.0.rules.3",
+   "value": "When the 16 cards have been drawn, shuffle the tricky pile and go through it once more for practice, with no points. After this second time each card is read aloud and put in its right cell, and the game ends."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.1.items.2",
+   "value": "Draw a line for each column and each row on a sheet of paper. Make each cell big enough to hold several cards. The combination and redox cell may hold seven."
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.1.do",
+   "value": "Take turns to draw a card and read it aloud. Decide the column and the row. Turn the card over to check, and write the points. Put wrong cards in the tricky pile. When the pile is done, go through the tricky pile once more for practice, with no points."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.12.f",
+   "value": "Card 13. Two gases, hydrogen and oxygen, join to make water. (Reading only: this mixture can explode.)"
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.examples.1",
+   "value": "Gold jewellery in museums, more than 2,000 years old, still shines. Iron tools of the same age are mostly rust."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "Sometimes no free element is involved. Two compounds meet in water, and each gives its partner to the other. Water in many places in India, especially borewell water, is 'hard'. It holds dissolved calcium compounds. Soap is a compound of sodium. When soap meets hard water, the calcium and the sodium swap places. The new calcium compound does not dissolve. It shows up as grey-white scum on the bucket. One fizz in the kitchen holds two kinds of reaction. Baking soda and vinegar first swap partners and make carbonic acid. The carbonic acid then decomposes at once into water and carbon dioxide gas. So sorting a reaction sometimes means finding the steps inside it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "Respiration oxidises sugar to carbon dioxide. Photosynthesis goes the opposite way. A leaf uses the energy of sunlight to reduce carbon dioxide to sugar. The electrons for this are taken from water. The water is oxidised, and oxygen gas is released. The young Earth had almost no oxygen gas in its air. Then tiny living beings called cyanobacteria began to photosynthesise. About 2.4 billion years ago, oxygen began to build up in the air and sea. Much of the iron dissolved in the old seas was oxidised and sank as rust. It lies today in red-banded rocks, including the iron ore hills of Karnataka, Odisha and Jharkhand. So the ore in the furnace was oxidised by living beings long ago."
+  },
+  {
+   "op": "set",
+   "path": "story.text.16",
+   "value": "'Look at the lake,' said Rahel chechi. Along the bank the water was green with tiny floating beings and water hyacinth. 'They take in carbon dioxide and water, and with sunlight they make sugar. Oxygen is what they let go. Long before any trees, beings like the smallest of those put oxygen into the air for the first time. Much of the rust-red ore in your hand was made when that new oxygen met the iron in the sea.'"
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "In the browning race, a wrap that kept oxygen away kept the slice pale. So did a dip that gave the oxygen vitamin C to take electrons from. The same two methods, a barrier and something oxidised in its place, are what protect a steel hull."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.7.a",
+   "value": "Cyanobacteria released oxygen. It oxidised the iron dissolved in the sea, which made the red ore. People later reduced the ore to get iron, and now the gate is oxidising it again."
+  },
+  {
+   "op": "set",
+   "path": "applications.0",
+   "value": "In some Kerala and Tamil kitchens, cut raw banana and brinjal wait in sour water before cooking. The water keeps oxygen away and the sourness slows the enzyme."
+  },
+  {
+   "op": "set",
+   "path": "applications.1",
+   "value": "A zinc block bolted to a ship's steel hull is eaten in place of the steel. Boat yards replace the blocks when they are mostly eaten, often every year or two."
+  },
+  {
+   "op": "set",
+   "path": "spotted.5.text",
+   "value": "Wash your hands with the same soap in tap water and, if you can collect it in a clean bucket, in rainwater. Notice which lathers more."
+  },
+  {
+   "op": "set",
+   "path": "spotted.7.text",
+   "value": "Notice a sealed chip packet. It is puffed up with nitrogen and not air, so oxygen does not turn the oil rancid."
+  },
+  {
+   "op": "set",
+   "path": "jokes.4.j",
+   "value": "Why is a school lunch like a slow fire?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.4.a",
+   "value": "Because your cells burn it with oxygen all afternoon, and no match is needed."
+  },
+  {
+   "op": "set",
+   "path": "maths.0.problem",
+   "value": "Ten grams of clean iron rust completely into iron oxide, Fe₂O₃. Iron atoms weigh 55.85 units each and oxygen atoms 16 units each. How many grams of rust form, and how many grams of oxygen were added?"
+  },
+  {
+   "op": "set",
+   "path": "maths.0.explain",
+   "value": "Two iron atoms weigh 2 × 55.85 = 111.7 units. The compound Fe₂O₃ weighs 111.7 + 3 × 16 = 159.7 units. The rust is 159.7 ÷ 111.7 = 1.43 times as heavy as the iron, so 10 grams make about 14.3 grams. 14.3 − 10 = 4.3 grams of oxygen."
+  },
+  {
+   "op": "set",
+   "path": "buy.2.item",
+   "value": "Kitchen foil"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.4.pairs.0",
+   "value": [
+    "Gold is found as a shining metal in river sand",
+    "Gold is at the bottom of the reactivity series"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.10",
+   "value": {
+    "t": "count",
+    "p": "Rusting 20 grams of iron makes about 28 grams of rust. How many grams of that rust are oxygen?",
+    "a": "8",
+    "why": "The rust weighs about 28 grams and the iron was 20 grams. The extra 8 grams came from the oxygen that joined it.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.2",
+   "value": {
+    "t": "fill",
+    "p": "Packets of chips are filled with ____ gas, so that oxygen does not turn the oil rancid.",
+    "a": [
+     "nitrogen"
+    ],
+    "why": "Nitrogen hardly reacts with the oil, so it fills the packet in place of air and keeps the oxygen out.",
+    "outcome": 5
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.3",
+   "value": {
+    "t": "mcq",
+    "p": "Hot copper oxide meets hydrogen gas and makes copper and water. What happens to the hydrogen?",
+    "opts": [
+     "It loses electrons and is reduced",
+     "It stays the same",
+     "It takes the oxygen and is oxidised",
+     "It turns into copper"
+    ],
+    "a": 2,
+    "why": "Hydrogen gains oxygen, which is oxidation. The copper oxide loses oxygen, which is reduction.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.10",
+   "value": {
+    "t": "count",
+    "p": "A tumbler holds 20 cm of air above the water. Rusting uses one-fifth of it. How many cm does the water rise?",
+    "a": "4",
+    "why": "20 ÷ 5 = 4 centimetres.",
+    "outcome": 5
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.1",
+   "value": {
+    "t": "mcq",
+    "p": "A friend says: 'The iron lost electrons, so it was reduced.' What is wrong?",
+    "opts": [
+     "Iron cannot lose electrons",
+     "Reduction needs no electrons",
+     "Oxygen cannot take electrons",
+     "Losing electrons is oxidation, so the iron was oxidised"
+    ],
+    "a": 3,
+    "why": "Losing electrons is oxidation. The iron was oxidised, and whatever took its electrons was reduced.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.2",
+   "value": {
+    "t": "fill",
+    "p": "A fire blanket puts out a fire by keeping ____ away from the fuel.",
+    "a": [
+     "oxygen",
+     "air"
+    ],
+    "why": "A fire needs fuel, heat and oxygen. A blanket takes away the oxygen.",
+    "outcome": 6
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.9",
+   "value": {
+    "t": "count",
+    "p": "A list has 8 metals. How many different pairs can be made from them?",
+    "a": "28",
+    "why": "8 × 7 ÷ 2 = 28. Each pair is counted once.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.0.opts",
+   "value": [
+    "Combination",
+    "Decomposition",
+    "Displacement",
+    "Double displacement"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.0.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.1.opts",
+   "value": [
+    "Lime can never change back",
+    "Whitewash is a paint with no reaction",
+    "Limestone is a metal",
+    "A decomposition can be undone by combinations"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.1.a",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "quiz.2.opts",
+   "value": [
+    "Zinc displaces iron, which coats the strip",
+    "The liquid turns into zinc",
+    "Iron sulphate burns",
+    "Nothing, since iron is a stronger metal"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.2.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.opts",
+   "value": [
+    "Iron is cleaner than gold",
+    "Gold is heavier than iron",
+    "Gold is low in the series and hardly reacts",
+    "Rust protects gold"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.opts",
+   "value": [
+    "Single displacement",
+    "Decomposition",
+    "Combination",
+    "Double displacement"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.a",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.opts",
+   "value": [
+    "Single has a free element taking a place, and double swaps two compounds",
+    "Single always makes a gas",
+    "Double always makes fire",
+    "There is no difference"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.opts",
+   "value": [
+    "Magnesium is reduced",
+    "Magnesium loses oxygen",
+    "Magnesium is oxidised",
+    "Nothing changes in the magnesium"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.opts",
+   "value": [
+    "Iron joins oxygen in the liquid",
+    "Electrons pass from iron to copper",
+    "Copper loses electrons",
+    "Redox needs a flame"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.opts",
+   "value": [
+    "It loses oxygen and is reduced",
+    "It becomes iron",
+    "It stays unchanged",
+    "It gains oxygen and is oxidised"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.a",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.opts",
+   "value": [
+    "Oxygen from the air takes the electrons, so it is reduced",
+    "Rust is a reduction",
+    "Iron is reduced",
+    "Rust needs no oxygen"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.opts",
+   "value": [
+    "Water protects better than wrapping",
+    "Oxygen from the air matters, and being wet does not protect",
+    "Wrapping adds vitamin C",
+    "Browning needs no air"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.opts",
+   "value": [
+    "Different products form",
+    "No oxygen is used",
+    "The electrons pass in many small steps",
+    "It happens only in plants"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.opts",
+   "value": [
+    "Zinc leaves as a vapour that would be oxidised again in air",
+    "Clay makes zinc",
+    "Zinc needs sunlight",
+    "To keep the ore wet"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.13.opts",
+   "value": [
+    "It does not react with oxygen",
+    "Rust protects it",
+    "It is painted",
+    "Its oxide forms a hard clear layer that seals the metal"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.13.a",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "quiz.14.opts",
+   "value": [
+    "Reactions have no patterns",
+    "Ways of sorting reactions are our choices and have limits",
+    "Electrons do not move",
+    "The four patterns are wrong facts"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.14.a",
+   "value": 1
+  }
+ ]
+}
