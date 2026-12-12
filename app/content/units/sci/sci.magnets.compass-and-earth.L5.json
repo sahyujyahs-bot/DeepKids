@@ -120,7 +120,7 @@
    "description": "Fields adding up is a serious matter at sea. A steel ship is hammered and welded for months while she lies in the Earth's field. Her steel picks up magnetism. Her compass then reads the Earth plus the ship. The error changes as she turns, because her own field turns with her. So a compass adjuster turns the ship slowly through a full circle. At each heading the adjuster notes how far the compass is wrong. Small magnets placed near the compass cancel most of the error. The rest is written in a table for the crew. In the Second World War, some sea mines were set off by a ship's field. Navies wrapped coils round the hulls. A current in the coils cancelled the ship's field. This is called degaussing.",
    "examples": [
     "A compass inside a car is bent by the car's steel, so it also needs adjusting.",
-    "Large ports such as Chennai, Kochi and Visakhapatnam have long had people whose work is to adjust ships' compasses.",
+    "Large ports have people whose work is to adjust ships' compasses, and many of them learned the job from older adjusters.",
     "A coil suited the job better than a fixed magnet, because the current could be turned up, down or off as the ship's magnetism changed."
    ],
    "perspectives": [],
@@ -150,7 +150,7 @@
    "description": "Where does the Earth's field come from? To answer, we must go down. Nobody has ever drilled deeper than about 12 kilometres. What lies below is known from earthquakes. An earthquake sends waves right through the planet, and instruments on the far side record them. One kind of wave, called an S wave, can travel through solid rock and cannot travel through liquid. S waves do not come out on the far side of the Earth. So something liquid lies in the way. It starts about 2,900 kilometres down. It is mostly iron, with some nickel, and it is thought to flow almost as easily as water. In 1936 the Danish scientist Inge Lehmann found faint waves that had bounced off something inside the liquid. She showed that the centre is a solid ball.",
    "examples": [
     "From the ground under your feet to the centre of the Earth is about 6,370 kilometres. More than half of that distance is core.",
-    "The inner core is about 1,220 kilometres from its centre to its edge, a little smaller than the Moon.",
+    "The inner core is about 1,220 kilometres from its centre to its edge. That is about seven-tenths of the Moon's size from centre to edge.",
     "Iron is a metal, so the liquid outer core carries electric current well."
    ],
    "perspectives": [
@@ -172,7 +172,7 @@
    "definition": "Iron stops being a magnet when it is hotter than about 770 degrees Celsius. This temperature is called the Curie point of iron. The Earth's core is several thousand degrees.",
    "description": "Many books draw a bar magnet inside the Earth. It is a handy picture, and it cannot be what is really there. Inside a piece of magnetised iron, the tiny particles of iron, called atoms, act as tiny magnets. They all point the same way. Heat makes atoms shake. Above about 770 degrees Celsius the shaking is so strong that the tiny magnets fall out of line. The iron is then no longer a magnet. The core is at about 4,000 to 6,000 degrees. So no magnetism can be stored there, in the liquid part or the solid part. Something must be making the field afresh, every second. An electromagnet works only while current flows. The Earth's field must be like that.",
    "examples": [
-    "A fridge magnet left on a hot tawa or in strong sun grows weaker, so magnets are kept away from heat.",
+    "Magnets lose some of their strength if they get very hot, so they are kept away from heat. A fridge magnet should never be put on a stove or a flame.",
     "Calculations suggest that if the making stopped, the Earth's main field would fade away within some tens of thousands of years.",
     "Rocks about 3.4 billion years old still hold the mark of a field. So the making has gone on for most of the Earth's life."
    ],
@@ -248,7 +248,7 @@
    "definition": "A reversal is a change in which the Earth's magnetic north and south swap places. Rocks formed before a reversal are magnetised the opposite way to rocks formed after it.",
    "description": "A field that is made afresh every second can also change. Lava holds tiny grains of iron minerals. While the lava is hot and runny, the grains are not magnets. As the lava cools below the Curie point, each grain becomes a magnet lined up with the Earth's field of that day. Then the rock sets hard, and the direction is locked in. In 1906 Bernard Brunhes found lava in France magnetised the opposite way to today's field. In 1929 Motonori Matuyama in Japan showed that such backward rocks all came from certain ages. So the whole field had been the other way round. The last full swap was about 7.8 lakh years ago. The swaps come at uneven gaps, and each takes thousands of years.",
    "examples": [
-    "Most of the thick lava layers of the Deccan, under Maharashtra, are magnetised opposite to today's field. They cooled about 66 million years ago.",
+    "Many of the thick lava layers of the Deccan, under Maharashtra, are magnetised opposite to today's field. They cooled about 66 million years ago.",
     "A clay pot fired in a kiln also locks in the field of its day, which helps archaeologists date old kilns.",
     "During a swap, a compass would not simply spin. The field grows weak and patchy for a long time first."
    ],
@@ -451,7 +451,7 @@
    "description": "Surprising claims need to be tested again by other people. Here are two that are still being tested. In 2008 Sabine Begall, Hynek Burda and their team studied satellite pictures of more than 8,000 cattle around the world. They reported that the cattle tended to stand facing roughly north or south. Another team looked at other pictures and did not find the pattern. In 2019 a team including Connie Wang, Shinsuke Shimojo and Joseph Kirschvink seated people in a dark room built with coils. They turned the field quietly while recording brain waves. They reported that one kind of brain wave dipped after certain turns. The people themselves noticed nothing. Other laboratories are now trying to repeat this.",
    "examples": [
     "A cattle study needs thousands of animals. A few will always face one way because of wind, slope or shade.",
-    "In tests so far, blindfolded people asked to point north do no better than guessing."
+    "In most careful tests so far, blindfolded people asked to point north do no better than guessing."
    ],
    "perspectives": [
     {
@@ -562,7 +562,7 @@
    "claim": "The Earth kept its air because it has a magnetic field, and Mars lost its air because it lost its field.",
    "who": "Some planetary scientists. Others disagree",
    "for": "A global field keeps the solar wind away from the top of the air. Mars has only a thin air left, and its global field died long ago.",
-   "against": "Venus keeps a thick air with almost no field. Some spacecraft measurements suggest that the Earth loses air near the poles about as fast as Venus and Mars do.",
+   "against": "Venus keeps a thick air with almost no field. Some spacecraft measurements suggest that air also escapes from the Earth near the poles, at rates not far from those at Venus and Mars.",
    "status": "debated",
    "context": "Whether a world needs a magnetic field to keep air, and so life, is an open question."
   },
@@ -1188,7 +1188,7 @@
      "kind": "sheet",
      "title": "Squared sheet for each player",
      "items": [
-      "Draw a grid of 12 by 12 squares on a sheet of paper. Mark a start point near the bottom middle. Mark a dot 3 squares north of the start point and write 'Earth' beside it."
+      "Draw a grid 20 squares wide and 14 squares tall on a sheet of paper. Mark a start point in the middle, 4 squares up from the bottom. Mark a dot 3 squares north of the start point and write 'Earth' beside it."
      ]
     }
    ],
@@ -1681,7 +1681,7 @@
      "qty": 1
     },
     {
-     "item": "6 toothpicks or matchsticks",
+     "item": "6 toothpicks or thin sticks of the same length (not matches)",
      "qty": 1
     },
     {
@@ -1812,7 +1812,7 @@
     },
     {
      "art": "A line drawn from the base of the stick to the shortest shadow tip with a compass lying beside it.",
-     "caption": "2. Draw a line from the base of the stick to the shortest shadow tip, which points to true north. Lay the compass beside it."
+     "caption": "2. Draw a line from the base of the stick to the shortest shadow tip. This line runs along true north and south. Lay the compass beside it."
     }
    ],
    "flow": [
@@ -1820,7 +1820,7 @@
      "id": "p1s1",
      "mins": 25,
      "do": "Tape the paper where the sun falls for the whole hour around midday. Stand the stick upright in clay at the middle and draw a circle round the clay. Every 10 minutes, mark the tip of the shadow with a small cross and write the time beside it. Never look at the Sun, and look only at the shadow.",
-     "say": "The shadow is shortest at midday on the Sun's clock. Why do you think it points to north there?",
+     "say": "The shadow is shortest at midday on the Sun's clock. Why do you think it lies along the north-south line at that moment?",
      "kid": "Set up the stick. Every 10 minutes mark the tip of the shadow with a cross.",
      "adult": false,
      "ask": [
@@ -2523,9 +2523,9 @@
     },
     {
      "t": "write",
-     "p": "Your senses add up many things, like the needle. Give one example from your day where what you notice is a sum.",
+     "p": "Many things we notice are sums, like the needle's reading. Give one example, such as the taste of a mango, and say what goes into it.",
      "lines": 3,
-     "a": "For example, the taste of food is a sum of smell, tongue, temperature and what you expect. Or the sound in the room is the sum of many sources.",
+     "a": "For example, the taste of a mango is a sum of smell, taste and texture. Or the noise of a street is the sum of many sounds from many sources.",
      "why": "This is the link between the needle's reading and our own.",
      "outcome": 1
     },
@@ -2582,7 +2582,7 @@
    "t": "mcq",
    "p": "In a room map, nine spots lean about 5 degrees. A tenth leans 40, and 8 after the compass is moved a hand's width. What does this show?",
    "opts": [
-    "Steel or a magnet was very close to the first place at that spot",
+    "Steel or a magnet was very close to that one spot",
     "The Earth's field jumps about in a room",
     "Compasses lean at every tenth spot",
     "The needle was tired"

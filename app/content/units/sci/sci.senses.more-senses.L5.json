@@ -165,7 +165,7 @@
    "concept": "The Earth is a weak magnet, and its magnetic field reaches every place on its surface",
    "status": "defined",
    "definition": "A magnetic field is the space around a magnet in which the magnet can push or pull on other magnets and on iron. A compass is a small magnet that is free to turn.",
-   "description": "A magnet pulls a steel pin without touching it. The space around a magnet in which this pull acts is called a magnetic field. The Earth itself is a huge, weak magnet, because of hot liquid iron moving deep inside it. The Earth's field reaches every forest, sea and city. A compass needle is a small magnet that is free to turn, and it lines up with the Earth's field. The field has a direction, and it also has a tilt. Near the southern tip of India, the field runs almost level with the ground. In Delhi the field dips into the ground at a slope of about 45 degrees. Near the North Pole the field points almost straight down. So the tilt changes with how far north or south you are.",
+   "description": "A magnet pulls a steel pin without touching it. The space around a magnet in which this pull acts is called a magnetic field. The Earth itself is a huge, weak magnet, because of hot liquid iron moving deep inside it. The Earth's field reaches every forest, sea and city. A compass needle is a small magnet that is free to turn, and it lines up with the Earth's field. The field has a direction, and it also has a tilt. Near the southern tip of India, the field runs almost level with the ground. In Delhi the field dips into the ground at a slope of about 40 degrees. Near the North Pole the field points almost straight down. So the tilt changes with how far north or south you are.",
    "examples": [
     "A phone shows north because it has a tiny magnetic sensor inside.",
     "A sewing needle stroked with a magnet and floated on a leaf in a bowl of water turns to lie north and south.",
@@ -180,7 +180,7 @@
    "concept": "Migrating birds have a magnetic compass sense",
    "status": "defined",
    "definition": "Magnetoreception is the sense of the Earth's magnetic field. To migrate is to travel a long way with the seasons, usually between a breeding place and a feeding place.",
-   "description": "A European robin weighs about as much as three one-rupee coins. Many robins fly hundreds of kilometres south each autumn, mostly at night. How do they hold their course? In the 1960s the German scientists Wolfgang Wiltschko and Roswitha Wiltschko kept robins in funnel-shaped cages indoors. At migration time each robin kept hopping towards the side of the cage that faced her journey. The robins could not see the sky. Then the scientists placed large wire coils around the cage and turned the magnetic field. The robins turned with the field. A later test gave a surprise. The robin's compass does not tell north from south as ours does. It responds to the tilt of the field. The bird can tell 'towards the pole' from 'towards the equator'.",
+   "description": "A European robin weighs about as much as five one-rupee coins. Many robins fly hundreds of kilometres south each autumn, mostly at night. How do they hold their course? In the 1960s the German scientists Wolfgang Wiltschko and Roswitha Wiltschko kept robins in funnel-shaped cages indoors. At migration time each robin kept hopping towards the side of the cage that faced her journey. The robins could not see the sky. Then the scientists placed large wire coils around the cage and turned the magnetic field. The robins turned with the field. A later test gave a surprise. The robin's compass does not tell north from south as ours does. It responds to the tilt of the field. The bird can tell 'towards the pole' from 'towards the equator'.",
    "examples": [
     "On a cloudy night with no stars in sight, a robin still keeps her course.",
     "In tests, many kinds of migrating birds lose their direction when the magnetic field around them is disturbed.",
@@ -226,7 +226,7 @@
    "concept": "Nobody has yet found the magnetic sensor, and there are two main guesses",
    "status": "debated",
    "definition": "Magnetite is a magnetic mineral made of iron and oxygen. Cryptochrome is a light-sensitive protein found in the eyes of birds and in many other living cells.",
-   "description": "For light there is the eye, and for sound there is the ear. For magnetism, nobody has yet found the sensor for certain in any animal. There are two main guesses. The first is tiny crystals of a magnetic mineral called magnetite. Inside a cell they might turn like compass needles and tug on the cell. The second guess is a protein in the bird's eye called cryptochrome. Light changes this protein, and the change may go slightly differently depending on the direction of the magnetic field. The second guess depends on quantum physics, the science of the very smallest things. In physics, an 'observer' means anything that measures, such as a detector. It does not mean a mind. So this idea says nothing about consciousness.",
+   "description": "For light there is the eye, and for sound there is the ear. For magnetism, nobody has yet found the sensor for certain in any animal. There are two main guesses. The first is tiny crystals of a magnetic mineral called magnetite. Inside a cell they might turn like compass needles and tug on the cell. The second guess is a protein in the bird's eye called cryptochrome. Light changes this protein, and the change may go slightly differently depending on the direction of the magnetic field. The second guess depends on quantum physics, the science of the very smallest things. This idea is only about how a molecule reacts to light, and it says nothing about minds.",
    "examples": [
     "Some bacteria who live in pond mud hold chains of magnetite crystals. The crystals line the bacteria up with the Earth's field as they swim.",
     "In 2003, iron-rich cells in the beaks of pigeons were reported as possible sensors. In 2012, Christoph Treiber's team showed that they were cells of the immune system and not nerve cells.",
@@ -366,7 +366,7 @@
    "concept": "All nerve signals look alike, so the brain tells senses apart by where each signal arrives",
    "status": "defined",
    "definition": "Sensory substitution means giving the brain the news of one sense by way of another. One example is turning a camera's picture into a pattern of gentle pokes on the skin.",
-   "description": "Now we turn to the brain. A nerve signal from the eye and a nerve signal from the ear look the same. Each is a quick pulse of electricity. The brain tells them apart by which nerve brought the signal and where that nerve ends. Signals that arrive at the back of the brain are treated as sight. Signals that arrive at the sides are treated as sound. In the 1960s the doctor Paul Bach-y-Rita tested how far this goes. He built a chair with a grid of small blunt pins against the sitter's back. A camera turned a picture into a pattern of pokes. Blind people practised with the chair. After some hours they reported sensing objects out in front of them, and not on their backs.",
+   "description": "Now we turn to the brain. A nerve signal from the eye and a nerve signal from the ear look the same. Each is a quick pulse of electricity. The brain tells them apart by which nerve brought the signal and where that nerve ends. Signals that arrive at the back of the brain are treated as sight. Signals that arrive at the sides are treated as sound. In the 1960s the doctor Paul Bach-y-Rita tested how far this goes. He built a chair with a grid of small blunt pins against the sitter's back. A camera turned a picture into a pattern of pokes. Blind people practised with the chair. After practice they reported sensing objects out in front of them, and not on their backs.",
    "examples": [
     "Some blind people click with the tongue and listen for the echoes. A skilled clicker can tell a wall from an open doorway.",
     "In 2011, Lore Thaler and colleagues scanned the brains of two expert clickers. Echoes set off activity in the part of the brain that sighted people use for seeing.",
@@ -431,7 +431,7 @@
    "examples": [
     "Say 'kiki' and notice your tongue making a quick, sharp movement. Say 'bouba' and notice your lips going round.",
     "People in many languages call a high, thin sound 'sharp' and a low, deep sound 'heavy' or 'round'.",
-    "The psychologist Wolfgang Köhler reported a test like this in 1929, with the made-up words 'takete' and 'maluma'."
+    "The psychologist Wolfgang Köhler reported a test like this in 1929, with made-up words such as 'takete'."
    ],
    "perspectives": [
     {
@@ -620,7 +620,7 @@
    "One tiny turtle turned from the others and began to crawl towards the road, where a street lamp gleamed. Selvi did not touch her. She asked the stall owner, who stood nearby, to put out the last lamp. After a moment, the little turtle swung round and followed the others to the foam.",
    "A wave lifted the last of them and took her. 'Out into the Bay of Bengal,' said Selvi. 'Nobody has followed one all the way and back.'",
    "The red lamps burned low as the tide came in. The volunteers stood quietly for a moment longer, listening to the surf.",
-   "'In many years,' said Zainab Aunty, 'a grown female may crawl up this same beach. She will carry a picture of it that you cannot have and I cannot have. I would like to ask her what it was like.'",
+   "'In many years,' said Zainab Aunty, 'a grown female may crawl up this same beach. She may sense it in a way that you cannot and I cannot. I would like to know what that is like for her.'",
    "'What would she say?' asked Mithra.",
    "'She could not tell us,' said Zainab Aunty. 'That is exactly why we have to be careful, when we tell stories for her.'"
   ],
@@ -644,9 +644,9 @@
  "roots": {
   "context": "We have been learning about senses we lack, and how a brain joins the senses we have into one picture. Now we ask what this tells us about ourselves and the world.",
   "deep_truth": {
-   "truth": "Most people you asked said that 'kiki' fits the spiky shape and 'bouba' the round one. Both words are made up and mean nothing. So the match did not come from a lesson. It came from a link between hearing a sound and seeing a shape that most brains already make. The senses are not separate rooms. They are joined before any word is learned.",
+   "truth": "In the Sound-Shape Match, most people should say that 'kiki' fits the spiky shape and 'bouba' the round one. Both words are made up and mean nothing. So the match does not seem to come from a lesson. It seems to come from a link between hearing a sound and seeing a shape that most brains already make. The senses are not separate rooms. They are joined before any word is learned.",
    "habit": "We list sight, hearing and touch one by one, as if each were its own door to the world. The test shows two senses meeting before you think.",
-   "evidence": "In the Sound-Shape Match, you showed the spiky shape and the round shape to at least ten people and asked which was kiki. Most gave the same answer, whatever language they spoke at home. If your group split evenly, that is a result too. It may mean that your two shapes were not different enough."
+   "evidence": "In the Sound-Shape Match, you show the spiky shape and the round shape to at least ten people and ask which is kiki. Usually most give the same answer, whatever language they speak at home. If your group splits evenly, that is a result too. It may mean that your two shapes were not different enough."
   },
   "three": {
    "who_am_i": "You get news of the world through gates that you did not choose, and your brain joins the news into one picture before you know. So the 'you' that sees one world is something your body builds, moment by moment.",
@@ -754,24 +754,20 @@
   ]
  },
  "playtest": {
-  "note": "Written as a deep part only. Non-human animals' senses are described by what they respond to and do, without claiming to know what the sensing is like for them, and the unknown inner side is said plainly. Quantum parallels are marked as parallels, not proof. Names of scientists are given for published work and listed to verify. Fact check 8 Dec 2026: 24 items checked. Corrected or softened: the 1.5 volt analogy replaced by the published figure of a few nanovolts per centimetre (5 nV/cm, from a search excerpt); Dijkgraaf and Kalmijn dated 'early 1960s'; the matsya yantra removed (name, text and date unclear); Sabba Sutta, Tolkappiyam and Katha lines given as paraphrase 'as commonly read'; last magnetic reversal worded 'nearly eight hundred thousand years'; platypus game card made distinct from the shark card. Other items are well-known published work written from memory and still need a person's check. Second fact check (11 Dec 2026): 11 confirmed, 0 corrected, 0 softened, 1 left. Fable rewrite of the deep parts (12 Dec 2026): four foundation cards were added so that no word is used before it is explained (electric charge, electric field, the Earth's magnetic field and its tilt, infrared light). The old first card was split into 'what a sense is' and 'each animal has her own senses'. The old second card, which held three kinds of signal at once, was replaced by the foundation cards. Heat senses now have their own card with pit vipers and fire beetles together.",
+  "note": "Written as a deep part only. Non-human animals' senses are described by what they respond to and do, without claiming to know what the sensing is like for them, and the unknown inner side is said plainly. Quantum parallels are marked as parallels, not proof. Names of scientists are given for published work and listed to verify. Fact check 8 Dec 2026: 24 items checked. Corrected or softened: the 1.5 volt analogy replaced by the published figure of a few nanovolts per centimetre (5 nV/cm, from a search excerpt); Dijkgraaf and Kalmijn dated 'early 1960s'; the matsya yantra removed (name, text and date unclear); Sabba Sutta, Tolkappiyam and Katha lines given as paraphrase 'as commonly read'; last magnetic reversal worded 'nearly eight hundred thousand years'; platypus game card made distinct from the shark card. Other items are well-known published work written from memory and still need a person's check. Second fact check (11 Dec 2026): 11 confirmed, 0 corrected, 0 softened, 1 left. Fable rewrite of the deep parts (12 Dec 2026): four foundation cards were added so that no word is used before it is explained (electric charge, electric field, the Earth's magnetic field and its tilt, infrared light). The old first card was split into 'what a sense is' and 'each animal has her own senses'. The old second card, which held three kinds of signal at once, was replaced by the foundation cards. Heat senses now have their own card with pit vipers and fire beetles together. Review 12 Dec 2026: kiki and bouba test, eyes-shut north test (errors in compass points, 8 directions), the two connected maths sums (11 in 1,024; 0.1 and 0.02 seconds) recomputed and match. Corrected: robin weight, Delhi dip (about 40), Koehler's words, an 'observer' sentence that nothing explained, a story line that gave a turtle a picture of the beach. Soften: Bach-y-Rita practice time. Kalmijn 1971, Clarke 2013, Morley and Robert 2018, McGurk 1976, Shams 2000, Ernst and Banks 2002, Newman and Hartline 1981, Gracheva 2010, Wang 2019 and the New York Declaration 2024 agree with the papers as known to the reviewer.",
   "main_investigation": "The Sound-Shape Match. Materials: two index cards or small squares of paper, a dark marker, a pencil, and a sheet to record answers. Draw one spiky star shape with sharp points on one card and one round cloud with soft bumps on the other, about the same size and in the same ink. Label the backs A and B so you can track them. Before testing, write a guess: out of 10 people, how many will give the made-up word 'kiki' to the spiky shape, and why? Ask at least 10 people of different ages, such as family, neighbours or friends, in person or by video call. Show both shapes side by side and say only: 'One of these is called kiki, and the other is called bouba. Which is which?' Say the words clearly, 'kee-kee' and 'boo-bah', and do not give any hint. Swap the left and right positions of the shapes for every other person. Write down each answer, then count how many matched kiki to the spiky shape. Try at least one person who speaks a different language at home, and one younger child. All of this takes one sitting of about 20 minutes and no waiting days. Backup: if you have fewer than 8 people, ask the same person for a second pair of made-up words, such as 'takete' and 'maluma', or test again on another day. If the result is split evenly, check that the two shapes really look very different, and that you gave no hint. That is still a result. Optional extra, no materials: with eyes shut, point to where you think north is, then check with a compass or the phone's compass. Most people are far off, which shows that we do not sense the Earth's field.",
   "verify": [
    "Katha Upanishad 2.1.1; the Sabba Sutta wording; the Tolkappiyam grouping and its dating.",
-   "Delhi magnetic dip about 45 degrees; magnetic equator close to Thumba; Alibag magnetic observatory.",
-   "European robin weighs about as much as three one-rupee coins (about 16 to 22 grams).",
    "Kalmijn 1971: the sheet that blocked the field (agar let it through; a plastic film blocked it).",
    "Bees positively charged and flowers negatively charged; the 2013 test used sugar water against a bitter quinine drink.",
    "Lohmann loggerhead tank test: directions that keep hatchlings inside the North Atlantic gyre.",
    "Bamboo pit viper in the Western Ghats; pit between eye and nostril.",
    "Melanophila: sensors behind the middle legs, 'dozens' per pit (about 70); distance estimates from a few kilometres to over 100.",
-   "Herschel 1800.",
-   "Köhler 1929 wording of the made-up words (takete, and baluma or maluma).",
    "Ramachandran and Hubbard 2001: 95 in 100, American students and Tamil speakers; Cwiek 2022: 25 languages.",
    "New York Declaration on Animal Consciousness, April 2024, wording.",
-   "Thales and amber, about 600 BCE.",
-   "Bach-y-Rita: 'after some hours' of practice.",
-   "Star-nosed mole: 22 feelers."
+   "Star-nosed mole: 22 feelers.",
+   "Delhi: magnetic dip about 40 degrees (check against a magnetic chart); the field is level near Thumba.",
+   "Robin weight (about 16 to 22 grams) compared with five one-rupee coins (about 3.8 grams each)."
   ],
   "flashcard_words": [
    "sense",

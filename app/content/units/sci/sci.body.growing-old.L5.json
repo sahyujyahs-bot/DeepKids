@@ -387,7 +387,7 @@
    "description": "Some small animals live surprisingly long. A naked mole-rat is about as long as your finger. Naked mole-rats live in underground colonies in East Africa. Each colony has one breeding female, whom biologists call the queen. A mouse of the same size lives 2 or 3 years. A naked mole-rat can live more than 30. Rochelle Buffenstein has kept and studied them for decades. In 2018 she and her colleagues reported something startling. In their colony records, the chance of dying did not rise with age. In nearly every other mammal it does. Some scientists are not convinced. The records come from laboratories and include few very old animals. Bats are another surprise. A Brandt's bat, who weighs a few grams, was recorded alive at 41 years.",
    "examples": [
     "A naked mole-rat can live more than 30 years, about ten times as long as a mouse of the same size.",
-    "A Brandt's bat, found in Europe and Asia, weighs less than a ten-rupee coin and has lived at least 41 years.",
+    "A Brandt's bat, found in Europe and Asia, weighs only a few grams, about as much as a ten-rupee coin, and has lived at least 41 years.",
     "Both animals are well protected from hunters. One lives underground and the other flies and rests in caves."
    ],
    "perspectives": [
@@ -530,7 +530,7 @@
    "concept": "Can ageing be slowed? Scientists disagree about the aim, the methods and the limits",
    "status": "debated",
    "definition": "Lifespan is the number of years a person lives. Healthspan is the number of those years lived in good health.",
-   "description": "Can the causes of ageing be slowed? Some results in animals say yes. A medicine called rapamycin was first found in soil from Rapa Nui, also called Easter Island. In careful studies, rapamycin lengthened the lives of mice. Results in monkeys are mixed. Two long studies gave adult monkeys much less food than usual. In 2009 the Wisconsin study reported longer lives. In 2012 a study at the National Institute on Aging in the USA found no extra years. The two studies used different foods. Many scientists now say the aim should be more healthy years, and not simply more years. All of this is research on adults, done by doctors. Children are growing and need full meals. Pills and creams sold as anti-ageing mostly have no good evidence.",
+   "description": "Can the causes of ageing be slowed? Some results in animals say yes. A medicine called rapamycin was first found in soil from Rapa Nui, also called Easter Island. In careful studies, rapamycin lengthened the lives of mice. Another idea is eating much less. Results in monkeys are mixed. Two long studies gave adult monkeys much less food than usual. In 2009 the Wisconsin study reported longer lives. In 2012 a study at the National Institute on Aging in the USA found no extra years. The two studies used different foods. Many scientists now say the aim should be more healthy years, and not simply more years. All of this is research on adults, done by doctors. Children are growing and need full meals. Pills and creams sold as anti-ageing mostly have no good evidence.",
    "examples": [
     "In the Wisconsin monkey study of 2009, monkeys fed less lived longer. In the 2012 national study, they did not.",
     "In 1993, Cynthia Kenyon changed one gene in tiny worms and the worms lived about twice as long, as told in the Class 3 lesson.",
@@ -693,7 +693,7 @@
  "roots": {
   "context": "We have been learning why bodies age, and how long different beings live. Now we ask what this tells us about ourselves and the world.",
   "deep_truth": {
-   "truth": "Seeds kept in a tin for years often sprout fewer and slower than fresh seeds of the same kind. The old seeds had not run, grown or worked. They had only waited, and time still changed them. So ageing is not only the cost of using a body. The old seeds that did sprout grew into green shoots, so a being can be older and still fully alive.",
+   "truth": "Seeds kept in a tin for years may sprout fewer and slower than fresh seeds of the same kind. The old seeds had not run, grown or worked. They had only waited, and time still changed them. So ageing is not only the cost of using a body. The old seeds that did sprout grew into green shoots, so a being can be older and still fully alive.",
    "habit": "We say 'old' as if it meant 'nearly used up'. The old seeds suggest that years can change a living being whether or not she is busy. They also show that an older being can start a whole new life.",
    "evidence": "In the Old Seed Test, you set 20 old seeds and 20 fresh seeds on damp cloth side by side. After three days, the old ones may show fewer sprouts and shorter roots. If your old seeds sprouted just as well, that is a result too. It means they had not yet aged enough to show it."
   },
@@ -801,11 +801,10 @@
   ]
  },
  "playtest": {
-  "note": "Written as a deep part only. Every claim about a real animal, person or text is hedged where I am not fully sure, and the list below is what a person must check before publishing. Cards use 'they' for living beings and 'non-human animals' for other animals. No dosing, diet or treatment advice is given for children. The care card refers to 112 and tells a child to fetch a grown-up for a fall. Fact check 8 Dec 2026: 22 items checked. Checked against PubMed: Fiatarone 1990 (walking-frame detail removed; strength rise and gait speed kept) and Levy 2002 (people were 50 or older, not middle-aged). Corrected: oldest person about 122; elephant TP53 papers 2015 and 2016; harpoon and ear-plug wording softened; Adwaita shown as a disputed claim; Ohio named for the Levy study. The rest are well-known results written from memory and still need a person's check. Second fact check (11 Dec 2026): 9 confirmed, 0 corrected, 0 softened, 1 left. Fable rewrite of the deep parts (12 Dec 2026): cards reordered so that cells, DNA and proteins are explained before damage and repair, and natural selection before the two reasons for ageing. The old first card was split in two, and the range of lifespans moved up as the puzzle. Two foundation cards were added (cells and DNA; natural selection). New facts added and listed in verify.",
+  "note": "Written as a deep part only. Every claim about a real animal, person or text is hedged where I am not fully sure, and the list below is what a person must check before publishing. Cards use 'they' for living beings and 'non-human animals' for other animals. No dosing, diet or treatment advice is given for children. The care card refers to 112 and tells a child to fetch a grown-up for a fall. Fact check 8 Dec 2026: 22 items checked. Checked against PubMed: Fiatarone 1990 (walking-frame detail removed; strength rise and gait speed kept) and Levy 2002 (people were 50 or older, not middle-aged). Corrected: oldest person about 122; elephant TP53 papers 2015 and 2016; harpoon and ear-plug wording softened; Adwaita shown as a disputed claim; Ohio named for the Levy study. The rest are well-known results written from memory and still need a person's check. Second fact check (11 Dec 2026): 9 confirmed, 0 corrected, 0 softened, 1 left. Fable rewrite of the deep parts (12 Dec 2026): cards reordered so that cells, DNA and proteins are explained before damage and repair, and natural selection before the two reasons for ageing. The old first card was split in two, and the range of lifespans moved up as the puzzle. Two foundation cards were added (cells and DNA; natural selection). New facts added and listed in verify. Review 12 Dec 2026: bean model (a1) simulated, the stated leftovers 0 to 1, about 2 and about 12 match; card game ends because every turn removes a card from a hand; Levy's 660 adults and 7.5 years, WHO 2021 one in two, Simeulue 1907 and 2004, McComb 2001 and Wisdom 1956 agree with the papers as known to the reviewer. Adwaita stays worded as an unproven claim. Softened Brandt's bat weight, monkey passage, seed claim; teak card given a game value of 120 so the line has one order.",
   "main_investigation": "The Old Seed Test. Materials: whole green gram (moong) seeds, not split dal. About 20 from the oldest packet or tin you can find (at least two years old, and the older the better) and about 20 from a fresh packet. Two plates or shallow bowls, two pieces of clean cloth or kitchen paper, water, two labels. Day 1: lay each cloth in its own plate, wet both with the same amount (about 3 tablespoons), and spread 20 seeds on each without touching. Cover both plates with a second plate and keep them in the same dim place. Day 2: look, and add one tablespoon of water to any cloth that is drying. Day 3: count the seeds with a tiny root showing and measure the longest root in each plate. In cool weather count again on Day 4 or Day 5. Prediction asked first: which plate will sprout more and why. Backup: if fewer than 15 of the 20 fresh seeds have sprouted by Day 5, the fresh seeds are not fresh enough, so buy a new packet. If both plates sprout alike, that is a result: the old seeds had not aged enough to show it, so try again with the oldest packet you can find. Nothing is eaten. Wash hands after, and put the used cloth and seeds in the compost or the bin.",
   "verify": [
    "Analects 2.4 and 2.7, Gita 2.22 and chapter 2, Dhammapada chapter 11 chariot line.",
-   "About 30 trillion cells in a person (30 lakh crore).",
    "Harman 1956 free-radical idea, and that later tests did not support it as the whole cause.",
    "Hayflick and Moorhead 1961: about 50 divisions.",
    "Spalding and Frisén carbon-14 dating of cells, from 2005, Karolinska Institute.",
@@ -818,8 +817,7 @@
    "Seattle Longitudinal Study tested every seven years.",
    "Masada date seeds: planted 2005, one of three sprouted (Sallon and colleagues 2008).",
    "Great Banyan at Howrah: more than 200 years, thousands of prop-root trunks.",
-   "Brandt's bat weighs less than a ten-rupee coin (about 7 grams against 7.7 grams).",
-   "Darwin and Wallace 1858."
+   "Brandt's bat weight (a few grams) against a ten-rupee coin (check the coin's weight)."
   ],
   "flashcard_words": [
    "ageing",
@@ -1024,7 +1022,7 @@
   {
    "term": "Colony",
    "meaning": "A group of the same kind of animal who live together and share the work.",
-   "example": "Naked mole-rats live in underground colonies with one breeding queen.",
+   "example": "Naked mole-rats live in underground colonies with one breeding female.",
    "art": "A cutaway of tunnels with small animals in several rooms."
   },
   {
@@ -1162,7 +1160,7 @@
       },
       {
        "f": "A teak tree in Kerala",
-       "b": "Well over 100 years."
+       "b": "Well over 100 years. For this game use 120."
       },
       {
        "f": "A giant tortoise",

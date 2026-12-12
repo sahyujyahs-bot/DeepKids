@@ -105,7 +105,7 @@ A flat compass tells only part of the story. First, the field has a strength. Sc
 
 Fields adding up is a serious matter at sea. A steel ship is hammered and welded for months while she lies in the Earth's field. Her steel picks up magnetism. Her compass then reads the Earth plus the ship. The error changes as she turns, because her own field turns with her. So a compass adjuster turns the ship slowly through a full circle. At each heading the adjuster notes how far the compass is wrong. Small magnets placed near the compass cancel most of the error. The rest is written in a table for the crew. In the Second World War, some sea mines were set off by a ship's field. Navies wrapped coils round the hulls. A current in the coils cancelled the ship's field. This is called degaussing.
 - e.g. A compass inside a car is bent by the car's steel, so it also needs adjusting.
-- e.g. Large ports such as Chennai, Kochi and Visakhapatnam have long had people whose work is to adjust ships' compasses.
+- e.g. Large ports have people whose work is to adjust ships' compasses, and many of them learned the job from older adjusters.
 - e.g. A coil suited the job better than a fixed magnet, because the current could be turned up, down or off as the ship's magnetism changed.
 ### To measure the Earth's field alone, people build huts with no iron in them, and send sensors into space · *defined*
 **Definition:** A magnetic observatory is a quiet building made without iron. Its instruments record the Earth's field day and night. An instrument that measures a magnetic field is called a magnetometer.
@@ -119,7 +119,7 @@ If every reading is a sum, how does anyone measure the Earth's part alone? The a
 
 Where does the Earth's field come from? To answer, we must go down. Nobody has ever drilled deeper than about 12 kilometres. What lies below is known from earthquakes. An earthquake sends waves right through the planet, and instruments on the far side record them. One kind of wave, called an S wave, can travel through solid rock and cannot travel through liquid. S waves do not come out on the far side of the Earth. So something liquid lies in the way. It starts about 2,900 kilometres down. It is mostly iron, with some nickel, and it is thought to flow almost as easily as water. In 1936 the Danish scientist Inge Lehmann found faint waves that had bounced off something inside the liquid. She showed that the centre is a solid ball.
 - e.g. From the ground under your feet to the centre of the Earth is about 6,370 kilometres. More than half of that distance is core.
-- e.g. The inner core is about 1,220 kilometres from its centre to its edge, a little smaller than the Moon.
+- e.g. The inner core is about 1,220 kilometres from its centre to its edge. That is about seven-tenths of the Moon's size from centre to edge.
 - e.g. Iron is a metal, so the liquid outer core carries electric current well.
 - **Richard Dixon Oldham, a geologist who had worked for the Geological Survey of India, in 1906:** He had earlier studied the great Assam earthquake of 1897. In 1906 he showed from earthquake records that the Earth has a core that slows the waves.
 - **Inge Lehmann, Danish seismologist, in 1936:** She saw that some faint waves only made sense if a solid centre lay inside the liquid. Her paper had one of the shortest titles in science: P′, for the name of the wave.
@@ -127,7 +127,7 @@ Where does the Earth's field come from? To answer, we must go down. Nobody has e
 **Definition:** Iron stops being a magnet when it is hotter than about 770 degrees Celsius. This temperature is called the Curie point of iron. The Earth's core is several thousand degrees.
 
 Many books draw a bar magnet inside the Earth. It is a handy picture, and it cannot be what is really there. Inside a piece of magnetised iron, the tiny particles of iron, called atoms, act as tiny magnets. They all point the same way. Heat makes atoms shake. Above about 770 degrees Celsius the shaking is so strong that the tiny magnets fall out of line. The iron is then no longer a magnet. The core is at about 4,000 to 6,000 degrees. So no magnetism can be stored there, in the liquid part or the solid part. Something must be making the field afresh, every second. An electromagnet works only while current flows. The Earth's field must be like that.
-- e.g. A fridge magnet left on a hot tawa or in strong sun grows weaker, so magnets are kept away from heat.
+- e.g. Magnets lose some of their strength if they get very hot, so they are kept away from heat. A fridge magnet should never be put on a stove or a flame.
 - e.g. Calculations suggest that if the making stopped, the Earth's main field would fade away within some tens of thousands of years.
 - e.g. Rocks about 3.4 billion years old still hold the mark of a field. So the making has gone on for most of the Earth's life.
 - **Pierre Curie, a French physicist, in 1895:** He measured how magnets weaken with heat and found the temperature at which each material stops being a magnet.
@@ -155,7 +155,7 @@ A dynamo stops when the stirring stops. So what stirs the core? Today, one stron
 **Definition:** A reversal is a change in which the Earth's magnetic north and south swap places. Rocks formed before a reversal are magnetised the opposite way to rocks formed after it.
 
 A field that is made afresh every second can also change. Lava holds tiny grains of iron minerals. While the lava is hot and runny, the grains are not magnets. As the lava cools below the Curie point, each grain becomes a magnet lined up with the Earth's field of that day. Then the rock sets hard, and the direction is locked in. In 1906 Bernard Brunhes found lava in France magnetised the opposite way to today's field. In 1929 Motonori Matuyama in Japan showed that such backward rocks all came from certain ages. So the whole field had been the other way round. The last full swap was about 7.8 lakh years ago. The swaps come at uneven gaps, and each takes thousands of years.
-- e.g. Most of the thick lava layers of the Deccan, under Maharashtra, are magnetised opposite to today's field. They cooled about 66 million years ago.
+- e.g. Many of the thick lava layers of the Deccan, under Maharashtra, are magnetised opposite to today's field. They cooled about 66 million years ago.
 - e.g. A clay pot fired in a kiln also locks in the field of its day, which helps archaeologists date old kilns.
 - e.g. During a swap, a compass would not simply spin. The field grows weak and patchy for a long time first.
 ### Computers and tanks of liquid metal have copied the Earth's dynamo, and even its reversals · *defined*
@@ -243,7 +243,7 @@ Robins and turtles are not the only ones. Bogong moths in Australia fly up to ab
 
 Surprising claims need to be tested again by other people. Here are two that are still being tested. In 2008 Sabine Begall, Hynek Burda and their team studied satellite pictures of more than 8,000 cattle around the world. They reported that the cattle tended to stand facing roughly north or south. Another team looked at other pictures and did not find the pattern. In 2019 a team including Connie Wang, Shinsuke Shimojo and Joseph Kirschvink seated people in a dark room built with coils. They turned the field quietly while recording brain waves. They reported that one kind of brain wave dipped after certain turns. The people themselves noticed nothing. Other laboratories are now trying to repeat this.
 - e.g. A cattle study needs thousands of animals. A few will always face one way because of wind, slope or shade.
-- e.g. In tests so far, blindfolded people asked to point north do no better than guessing.
+- e.g. In most careful tests so far, blindfolded people asked to point north do no better than guessing.
 - **Sabine Begall, Hynek Burda and colleagues, 2008:** They found a north-south pattern in cattle and deer on several continents, and found that it weakened under high-voltage power lines. They think many mammals may have a weak magnetic sense.
 - **A Czech team led by Jiří Hert, 2011:** They studied other satellite pictures and found no pattern. They think wind, sunshine and slope explain how cattle stand. The first team replied that many of those pictures were not clear enough to use.
 - **Connie Wang and colleagues, 2019:** They reported a change in brain waves when the field turned in some ways and not in others. They say this shows the brain picking up the field, and it does not show that people can use it.
@@ -285,7 +285,7 @@ A robin who turns when the field turns is using the field. That much is measured
   Against: A 2012 study found that the iron-rich cells in a pigeon's beak were defence cells and not sensors. Radio noise far too weak to move magnetite disturbs a robin's compass.
 - **The Earth kept its air because it has a magnetic field, and Mars lost its air because it lost its field.** (Some planetary scientists. Others disagree; *debated*)  
   For: A global field keeps the solar wind away from the top of the air. Mars has only a thin air left, and its global field died long ago.  
-  Against: Venus keeps a thick air with almost no field. Some spacecraft measurements suggest that the Earth loses air near the poles about as fast as Venus and Mars do.
+  Against: Venus keeps a thick air with almost no field. Some spacecraft measurements suggest that air also escapes from the Earth near the poles, at rates not far from those at Venus and Mars.
 - **When the field next reverses, it will wipe out much of life.** (Some films, websites and popular books; *rejected*)  
   For: During a reversal the field is weak for a long time. More charged particles reach the upper air, and satellites and power lines would be at greater risk.  
   Against: The field has reversed hundreds of times. Fossils are the remains of long-dead beings kept in rock. They show no pattern of living beings dying out at those times. The air itself stops most particles.
@@ -384,7 +384,7 @@ Ritu took the compass and held it level. She moved it towards the watch, and awa
 - **rules:** Each player has a sheet. The Earth's field is already marked: 3 squares north of the start point.; Deal 5 field cards to each player. Put the rest face down as the draw pile. Turn the first target card over.; Each round, every player secretly picks up to 3 cards from their hand and lays them face down. It is allowed to lay none.; Turn the cards over together. Start at the Earth's dot, then move east, west, north or south as each card says. Mark the final dot. The needle points along a line from the start point to the final dot.; A final dot that is exactly north-east of the start point is as many squares north of it as east of it. A final dot that is exactly north-west has the same number north as west.; A player whose needle points exactly where the target card says scores 3 points. If nobody does, one player may still score. This is the player who would need to move their final dot the fewest squares, along the grid, to land it on the target line. That player scores 1 point, and tied players all score 1.; Put the used cards in a discard pile and draw back up to 5 cards. If the draw pile runs out, shuffle the discard pile and use it as the draw pile.; After 6 rounds, one for each target card, the player with the most points wins. If players tie, they share the win.
 - **Printable cards: 40 field cards:** Fridge magnet: 1 square east; Fridge magnet: 1 square east; Fridge magnet: 1 square east; Fridge magnet: 1 square east; Steel almirah: 2 squares east; Steel almirah: 2 squares east; Steel almirah: 2 squares east; Steel almirah: 2 squares east; Coil, current one way: 3 squares east; Coil, current one way: 3 squares east; Coil, current one way: 3 squares east; Coil, current one way: 3 squares east; Fan motor: 1 square west; Fan motor: 1 square west; Fan motor: 1 square west; Fan motor: 1 square west; Steel tin: 2 squares west; Steel tin: 2 squares west; Steel tin: 2 squares west; Steel tin: 2 squares west; Coil, current the other way: 3 squares west; Coil, current the other way: 3 squares west; Coil, current the other way: 3 squares west; Coil, current the other way: 3 squares west; Steel gate: 1 square north; Steel gate: 1 square north; Steel gate: 1 square north; Steel gate: 1 square north; Fridge magnet: 2 squares north; Fridge magnet: 2 squares north; Fridge magnet: 2 squares north; Fridge magnet: 2 squares north; Steel pan: 1 square south; Steel pan: 1 square south; Steel pan: 1 square south; Steel pan: 1 square south; Magnet: 2 squares south; Magnet: 2 squares south; Magnet: 2 squares south; Magnet: 2 squares south
 - **Printable cards: 6 target cards:** Point north-east; Point north-west; Point north-east; Point north-west; Point north-east; Point north-west
-- **Printable sheet: Squared sheet for each player:** Draw a grid of 12 by 12 squares on a sheet of paper. Mark a start point near the bottom middle. Mark a dot 3 squares north of the start point and write 'Earth' beside it.
+- **Printable sheet: Squared sheet for each player:** Draw a grid 20 squares wide and 14 squares tall on a sheet of paper. Mark a start point in the middle, 4 squares up from the bottom. Mark a dot 3 squares north of the start point and write 'Earth' beside it.
 - **g1s1 (5 min)**  
   *Parent does:* Cut out the cards and sheets. Read the three kinds of card together: a field card, a target card and the Earth's dot. Draw the grids.  
   *Parent says:* The Earth's field is always there, 3 squares north. Everything else you add changes where the needle points. Why can we say that the needle points along the sum?  
@@ -529,7 +529,7 @@ Ritu took the compass and held it level. She moved it towards the watch, and awa
 - **schedule:** day 1: Set up the stick and mark the tip of its shadow every 10 minutes for an hour around midday. (25 min); day 2: If day 1 was cloudy, repeat. Otherwise find the shortest shadow, draw the north line and compare it with the compass. (20 min); day 3: Repeat the compass reading in two other places and write the gap each time. (15 min)
 - **p1s1 (25 min)**  
   *Parent does:* Tape the paper where the sun falls for the whole hour around midday. Stand the stick upright in clay at the middle and draw a circle round the clay. Every 10 minutes, mark the tip of the shadow with a small cross and write the time beside it. Never look at the Sun, and look only at the shadow.  
-  *Parent says:* The shadow is shortest at midday on the Sun's clock. Why do you think it points to north there?  
+  *Parent says:* The shadow is shortest at midday on the Sun's clock. Why do you think it lies along the north-south line at that moment?  
   *Child mode:* Set up the stick. Every 10 minutes mark the tip of the shadow with a cross.
   - Ask: Why do we mark the tip of the shadow more than once? (good: The shadow moves, and the shortest one lies along true north and south.)
   - Note: Local midday is not 12 o'clock on a watch. In India it falls anywhere between about 11.15 and 12.45 by the clock, depending on the place and the time of year. At that moment the shadow lies along the north-south line, whichever way the Sun leans.
@@ -674,8 +674,8 @@ Ritu took the compass and held it level. She moved it towards the watch, and awa
 12. (mcq) Cattle are said to face north and south, but some studies did not find it. What should we conclude?  
    Options: It is false / It is still argued and needs more tests / It is true  
    **Answer:** It is still argued and needs more tests. *Why:* Studies disagree. A good scientist keeps the claim open and asks for more tests.
-13. (write) Your senses add up many things, like the needle. Give one example from your day where what you notice is a sum.  
-   **Answer:** For example, the taste of food is a sum of smell, tongue, temperature and what you expect. Or the sound in the room is the sum of many sources.. *Why:* This is the link between the needle's reading and our own.
+13. (write) Many things we notice are sums, like the needle's reading. Give one example, such as the taste of a mango, and say what goes into it.  
+   **Answer:** For example, the taste of a mango is a sum of smell, taste and texture. Or the noise of a street is the sum of many sounds from many sources.. *Why:* This is the link between the needle's reading and our own.
 14. (truefalse) A magnetised needle on a leaf in a bowl of water is a simple compass.  
    **Answer:** True. *Why:* True. It turns until it lies along the field. Keep it away from steel, which also pulls it.
 15. (mcq) A compass is 10 degrees off beside a steel gate. At 60 centimetres the error is 2 degrees. What does this show?  
@@ -695,8 +695,8 @@ Ritu took the compass and held it level. She moved it towards the watch, and awa
    Options: The Earth's field has turned by 30 degrees / The almirah has switched off the Earth's field / The compass is broken / The needle lies along the Earth's field and the almirah's field added together  
    **Answer:** The needle lies along the Earth's field and the almirah's field added together. *Why:* A needle lies along the sum of every field at its spot. Steel in the Earth's field becomes a weak magnet and adds a field of its own.
 3. (mcq) In a room map, nine spots lean about 5 degrees. A tenth leans 40, and 8 after the compass is moved a hand's width. What does this show?  
-   Options: Steel or a magnet was very close to the first place at that spot / The Earth's field jumps about in a room / Compasses lean at every tenth spot / The needle was tired  
-   **Answer:** Steel or a magnet was very close to the first place at that spot. *Why:* A big lean that fades when you move away points to something close, such as hidden steel. Natural changes across a room are small.
+   Options: Steel or a magnet was very close to that one spot / The Earth's field jumps about in a room / Compasses lean at every tenth spot / The needle was tired  
+   **Answer:** Steel or a magnet was very close to that one spot. *Why:* A big lean that fades when you move away points to something close, such as hidden steel. Natural changes across a room are small.
 4. (mcq) Researchers want a caged bird to meet a field that points a new way. Why do coils round the cage work?  
    Options: The coils take the Earth's field away completely / The coils make the cage heavier / The coil's field adds to the Earth's, so the total points a new way / The coils only work while the bird flies  
    **Answer:** The coil's field adds to the Earth's, so the total points a new way. *Why:* Fields add. A small current in the coils adds a field, so the sum, and north inside the cage, can be turned to any direction.

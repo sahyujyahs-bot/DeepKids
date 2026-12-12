@@ -1,0 +1,55 @@
+{
+ "unit": "sci.body.growing-old.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "terms.27.example",
+   "value": "Naked mole-rats live in underground colonies with one breeding female."
+  },
+  {
+   "op": "set",
+   "path": "explanations.22.description",
+   "value": "Can the causes of ageing be slowed? Some results in animals say yes. A medicine called rapamycin was first found in soil from Rapa Nui, also called Easter Island. In careful studies, rapamycin lengthened the lives of mice. Another idea is eating much less. Results in monkeys are mixed. Two long studies gave adult monkeys much less food than usual. In 2009 the Wisconsin study reported longer lives. In 2012 a study at the National Institute on Aging in the USA found no extra years. The two studies used different foods. Many scientists now say the aim should be more healthy years, and not simply more years. All of this is research on adults, done by doctors. Children are growing and need full meals. Pills and creams sold as anti-ageing mostly have no good evidence."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.1",
+   "value": "A Brandt's bat, found in Europe and Asia, weighs only a few grams, about as much as a ten-rupee coin, and has lived at least 41 years."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.10.b",
+   "value": "Well over 100 years. For this game use 120."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "Seeds kept in a tin for years may sprout fewer and slower than fresh seeds of the same kind. The old seeds had not run, grown or worked. They had only waited, and time still changed them. So ageing is not only the cost of using a body. The old seeds that did sprout grew into green shoots, so a being can be older and still fully alive."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Analects 2.4 and 2.7, Gita 2.22 and chapter 2, Dhammapada chapter 11 chariot line.",
+    "Harman 1956 free-radical idea, and that later tests did not support it as the whole cause.",
+    "Hayflick and Moorhead 1961: about 50 divisions.",
+    "Spalding and Frisén carbon-14 dating of cells, from 2005, Karolinska Institute.",
+    "Baker and van Deursen 2011 at the Mayo Clinic: muscles and eyes stayed healthier.",
+    "Jonathan: arrival on Saint Helena in 1882 and the 1880s photograph.",
+    "2007 bowhead whale with a harpoon fragment made in about the 1880s.",
+    "McComb 2001: families with older matriarchs bunched only for real strangers.",
+    "Tarangire drought of 1993 and calf survival (Foley and colleagues 2008).",
+    "Simeulue 2004: very few deaths.",
+    "Seattle Longitudinal Study tested every seven years.",
+    "Masada date seeds: planted 2005, one of three sprouted (Sallon and colleagues 2008).",
+    "Great Banyan at Howrah: more than 200 years, thousands of prop-root trunks.",
+    "Brandt's bat weight (a few grams) against a ten-rupee coin (check the coin's weight)."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Written as a deep part only. Every claim about a real animal, person or text is hedged where I am not fully sure, and the list below is what a person must check before publishing. Cards use 'they' for living beings and 'non-human animals' for other animals. No dosing, diet or treatment advice is given for children. The care card refers to 112 and tells a child to fetch a grown-up for a fall. Fact check 8 Dec 2026: 22 items checked. Checked against PubMed: Fiatarone 1990 (walking-frame detail removed; strength rise and gait speed kept) and Levy 2002 (people were 50 or older, not middle-aged). Corrected: oldest person about 122; elephant TP53 papers 2015 and 2016; harpoon and ear-plug wording softened; Adwaita shown as a disputed claim; Ohio named for the Levy study. The rest are well-known results written from memory and still need a person's check. Second fact check (11 Dec 2026): 9 confirmed, 0 corrected, 0 softened, 1 left. Fable rewrite of the deep parts (12 Dec 2026): cards reordered so that cells, DNA and proteins are explained before damage and repair, and natural selection before the two reasons for ageing. The old first card was split in two, and the range of lifespans moved up as the puzzle. Two foundation cards were added (cells and DNA; natural selection). New facts added and listed in verify. Review 12 Dec 2026: bean model (a1) simulated, the stated leftovers 0 to 1, about 2 and about 12 match; card game ends because every turn removes a card from a hand; Levy's 660 adults and 7.5 years, WHO 2021 one in two, Simeulue 1907 and 2004, McComb 2001 and Wisdom 1956 agree with the papers as known to the reviewer. Adwaita stays worded as an unproven claim. Softened Brandt's bat weight, monkey passage, seed claim; teak card given a game value of 120 so the line has one order."
+  }
+ ]
+}
