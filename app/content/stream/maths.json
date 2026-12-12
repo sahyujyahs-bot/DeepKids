@@ -1,52 +1,953 @@
 [
  {
   "id": "tangram",
-  "name": "Tangram",
+  "name": "Cut a tangram from a square",
   "level": 1,
-  "idea": "The same pieces can make a thousand different shapes. However you arrange them, the amount of paper stays the same.",
-  "need": "squared paper or card, a pencil, a ruler, scissors",
-  "about": "Seven pieces cut from one square. The puzzle came from China more than two hundred years ago, and people are still finding new pictures in it.",
+  "idea": "Seven pieces cut from one square can make many pictures. Whatever you build, the amount of paper stays the same.",
+  "need": "squared paper or thin card with small squares, a pencil, a ruler, blunt scissors. About 30 minutes. A grown-up helps with the cutting. Keep the small pieces away from babies and toddlers.",
+  "about": "You will draw one square on squared paper and cut it into 7 pieces with 5 straight lines. Then you will use all 7 pieces to make a picture. This puzzle is called a tangram. It came from China and was popular there more than two hundred years ago. On the way you will find out how big each piece is compared with the others.",
   "cover": {
    "k": "draw",
-   "w": 100,
-   "h": 100,
+   "w": 112,
+   "h": 112,
    "items": [
     [
      "paper",
-     "M10 10L90 10L50 50Z"
+     "M18 18L98 18L58 58Z"
     ],
     [
      "soft",
-     "M10 10L10 90L50 50Z"
+     "M18 18L18 98L58 58Z"
     ],
     [
      "fill",
-     "M90 90L90 50L50 90Z"
-    ],
-    [
-     "soft",
-     "M90 10L90 50L70 30Z"
-    ],
-    [
-     "dark",
-     "M50 50L70 30L90 50L70 70Z"
+     "M98 98L98 58L58 98Z"
     ],
     [
      "paper",
-     "M50 50L70 70L30 70Z"
+     "M98 18L98 58L78 38Z"
+    ],
+    [
+     "soft",
+     "M58 58L78 38L98 58L78 78Z"
     ],
     [
      "fill",
-     "M10 90L30 70L70 70L50 90Z"
+     "M58 58L78 78L38 78Z"
+    ],
+    [
+     "paper",
+     "M18 98L38 78L78 78L58 98Z"
+    ]
+   ],
+   "text": [
+    [
+     58.0,
+     34.3,
+     "big"
+    ],
+    [
+     31.3,
+     61.0,
+     "big"
+    ],
+    [
+     84.7,
+     87.7,
+     "middle"
+    ],
+    [
+     91.3,
+     41.0,
+     "small"
+    ],
+    [
+     78.0,
+     61.0,
+     "square"
+    ],
+    [
+     58.0,
+     74.3,
+     "small"
+    ],
+    [
+     48.0,
+     91.0,
+     "slanted"
     ]
    ]
   },
   "steps": [
    {
-    "t": "On squared paper, draw a big square that is 8 small squares wide and 8 tall."
+    "t": "Take squared paper. Draw a big square 8 small squares wide and 8 small squares tall. Use the ruler so the sides are straight. Now you can name any spot by two numbers. First count squares across from the left side. Then count squares down from the top. The top-left corner is 0 across and 0 down. The bottom-right corner is 8 across and 8 down.",
+    "pic": {
+     "k": "draw",
+     "w": 112,
+     "h": 112,
+     "items": [
+      [
+       "paper",
+       "M18 18L98 18L98 98L18 98Z"
+      ],
+      [
+       "thin",
+       "M28 18L28 98"
+      ],
+      [
+       "thin",
+       "M18 28L98 28"
+      ],
+      [
+       "thin",
+       "M38 18L38 98"
+      ],
+      [
+       "thin",
+       "M18 38L98 38"
+      ],
+      [
+       "thin",
+       "M48 18L48 98"
+      ],
+      [
+       "thin",
+       "M18 48L98 48"
+      ],
+      [
+       "thin",
+       "M58 18L58 98"
+      ],
+      [
+       "thin",
+       "M18 58L98 58"
+      ],
+      [
+       "thin",
+       "M68 18L68 98"
+      ],
+      [
+       "thin",
+       "M18 68L98 68"
+      ],
+      [
+       "thin",
+       "M78 18L78 98"
+      ],
+      [
+       "thin",
+       "M18 78L98 78"
+      ],
+      [
+       "thin",
+       "M88 18L88 98"
+      ],
+      [
+       "thin",
+       "M18 88L98 88"
+      ]
+     ],
+     "text": [
+      [
+       18,
+       13,
+       "0"
+      ],
+      [
+       38,
+       13,
+       "2"
+      ],
+      [
+       58,
+       13,
+       "4"
+      ],
+      [
+       78,
+       13,
+       "6"
+      ],
+      [
+       98,
+       13,
+       "8"
+      ],
+      [
+       10,
+       21,
+       "0"
+      ],
+      [
+       10,
+       41,
+       "2"
+      ],
+      [
+       10,
+       61,
+       "4"
+      ],
+      [
+       10,
+       81,
+       "6"
+      ],
+      [
+       10,
+       101,
+       "8"
+      ]
+     ]
+    }
    },
    {
-    "t": "Copy these lines onto your square, counting small squares as you go. You get five triangles, one square and one slanted shape.",
+    "t": "Draw line 1. Put the ruler on the top-right corner. That is 8 across and 0 down. Draw a straight line to the bottom-left corner. That is 0 across and 8 down. It passes through the middle of the square, at 4 across and 4 down.",
+    "pic": {
+     "k": "draw",
+     "w": 112,
+     "h": 112,
+     "items": [
+      [
+       "paper",
+       "M18 18L98 18L98 98L18 98Z"
+      ],
+      [
+       "thin",
+       "M28 18L28 98"
+      ],
+      [
+       "thin",
+       "M18 28L98 28"
+      ],
+      [
+       "thin",
+       "M38 18L38 98"
+      ],
+      [
+       "thin",
+       "M18 38L98 38"
+      ],
+      [
+       "thin",
+       "M48 18L48 98"
+      ],
+      [
+       "thin",
+       "M18 48L98 48"
+      ],
+      [
+       "thin",
+       "M58 18L58 98"
+      ],
+      [
+       "thin",
+       "M18 58L98 58"
+      ],
+      [
+       "thin",
+       "M68 18L68 98"
+      ],
+      [
+       "thin",
+       "M18 68L98 68"
+      ],
+      [
+       "thin",
+       "M78 18L78 98"
+      ],
+      [
+       "thin",
+       "M18 78L98 78"
+      ],
+      [
+       "thin",
+       "M88 18L88 98"
+      ],
+      [
+       "thin",
+       "M18 88L98 88"
+      ],
+      [
+       "cut",
+       "M98 18L18 98"
+      ]
+     ],
+     "text": [
+      [
+       18,
+       13,
+       "0"
+      ],
+      [
+       38,
+       13,
+       "2"
+      ],
+      [
+       58,
+       13,
+       "4"
+      ],
+      [
+       78,
+       13,
+       "6"
+      ],
+      [
+       98,
+       13,
+       "8"
+      ],
+      [
+       10,
+       21,
+       "0"
+      ],
+      [
+       10,
+       41,
+       "2"
+      ],
+      [
+       10,
+       61,
+       "4"
+      ],
+      [
+       10,
+       81,
+       "6"
+      ],
+      [
+       10,
+       101,
+       "8"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Draw line 2. Start at the top-left corner, 0 across and 0 down. Draw a straight line to the spot 6 across and 6 down. It crosses line 1 in the middle and goes 2 squares past it.",
+    "pic": {
+     "k": "draw",
+     "w": 112,
+     "h": 112,
+     "items": [
+      [
+       "paper",
+       "M18 18L98 18L98 98L18 98Z"
+      ],
+      [
+       "thin",
+       "M28 18L28 98"
+      ],
+      [
+       "thin",
+       "M18 28L98 28"
+      ],
+      [
+       "thin",
+       "M38 18L38 98"
+      ],
+      [
+       "thin",
+       "M18 38L98 38"
+      ],
+      [
+       "thin",
+       "M48 18L48 98"
+      ],
+      [
+       "thin",
+       "M18 48L98 48"
+      ],
+      [
+       "thin",
+       "M58 18L58 98"
+      ],
+      [
+       "thin",
+       "M18 58L98 58"
+      ],
+      [
+       "thin",
+       "M68 18L68 98"
+      ],
+      [
+       "thin",
+       "M18 68L98 68"
+      ],
+      [
+       "thin",
+       "M78 18L78 98"
+      ],
+      [
+       "thin",
+       "M18 78L98 78"
+      ],
+      [
+       "thin",
+       "M88 18L88 98"
+      ],
+      [
+       "thin",
+       "M18 88L98 88"
+      ],
+      [
+       "cut",
+       "M98 18L18 98"
+      ],
+      [
+       "cut",
+       "M18 18L78 78"
+      ]
+     ],
+     "text": [
+      [
+       18,
+       13,
+       "0"
+      ],
+      [
+       38,
+       13,
+       "2"
+      ],
+      [
+       58,
+       13,
+       "4"
+      ],
+      [
+       78,
+       13,
+       "6"
+      ],
+      [
+       98,
+       13,
+       "8"
+      ],
+      [
+       10,
+       21,
+       "0"
+      ],
+      [
+       10,
+       41,
+       "2"
+      ],
+      [
+       10,
+       61,
+       "4"
+      ],
+      [
+       10,
+       81,
+       "6"
+      ],
+      [
+       10,
+       101,
+       "8"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Draw line 3. Start at the middle of the right side, which is 8 across and 4 down. Draw a straight line to the middle of the bottom side, which is 4 across and 8 down. It passes through the end of line 2.",
+    "pic": {
+     "k": "draw",
+     "w": 112,
+     "h": 112,
+     "items": [
+      [
+       "paper",
+       "M18 18L98 18L98 98L18 98Z"
+      ],
+      [
+       "thin",
+       "M28 18L28 98"
+      ],
+      [
+       "thin",
+       "M18 28L98 28"
+      ],
+      [
+       "thin",
+       "M38 18L38 98"
+      ],
+      [
+       "thin",
+       "M18 38L98 38"
+      ],
+      [
+       "thin",
+       "M48 18L48 98"
+      ],
+      [
+       "thin",
+       "M18 48L98 48"
+      ],
+      [
+       "thin",
+       "M58 18L58 98"
+      ],
+      [
+       "thin",
+       "M18 58L98 58"
+      ],
+      [
+       "thin",
+       "M68 18L68 98"
+      ],
+      [
+       "thin",
+       "M18 68L98 68"
+      ],
+      [
+       "thin",
+       "M78 18L78 98"
+      ],
+      [
+       "thin",
+       "M18 78L98 78"
+      ],
+      [
+       "thin",
+       "M88 18L88 98"
+      ],
+      [
+       "thin",
+       "M18 88L98 88"
+      ],
+      [
+       "cut",
+       "M98 18L18 98"
+      ],
+      [
+       "cut",
+       "M18 18L78 78"
+      ],
+      [
+       "cut",
+       "M98 58L58 98"
+      ]
+     ],
+     "text": [
+      [
+       18,
+       13,
+       "0"
+      ],
+      [
+       38,
+       13,
+       "2"
+      ],
+      [
+       58,
+       13,
+       "4"
+      ],
+      [
+       78,
+       13,
+       "6"
+      ],
+      [
+       98,
+       13,
+       "8"
+      ],
+      [
+       10,
+       21,
+       "0"
+      ],
+      [
+       10,
+       41,
+       "2"
+      ],
+      [
+       10,
+       61,
+       "4"
+      ],
+      [
+       10,
+       81,
+       "6"
+      ],
+      [
+       10,
+       101,
+       "8"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Draw line 4. It is short. Start again at 8 across and 4 down. Draw a straight line to the spot 6 across and 2 down. This spot is on line 1.",
+    "pic": {
+     "k": "draw",
+     "w": 112,
+     "h": 112,
+     "items": [
+      [
+       "paper",
+       "M18 18L98 18L98 98L18 98Z"
+      ],
+      [
+       "thin",
+       "M28 18L28 98"
+      ],
+      [
+       "thin",
+       "M18 28L98 28"
+      ],
+      [
+       "thin",
+       "M38 18L38 98"
+      ],
+      [
+       "thin",
+       "M18 38L98 38"
+      ],
+      [
+       "thin",
+       "M48 18L48 98"
+      ],
+      [
+       "thin",
+       "M18 48L98 48"
+      ],
+      [
+       "thin",
+       "M58 18L58 98"
+      ],
+      [
+       "thin",
+       "M18 58L98 58"
+      ],
+      [
+       "thin",
+       "M68 18L68 98"
+      ],
+      [
+       "thin",
+       "M18 68L98 68"
+      ],
+      [
+       "thin",
+       "M78 18L78 98"
+      ],
+      [
+       "thin",
+       "M18 78L98 78"
+      ],
+      [
+       "thin",
+       "M88 18L88 98"
+      ],
+      [
+       "thin",
+       "M18 88L98 88"
+      ],
+      [
+       "cut",
+       "M98 18L18 98"
+      ],
+      [
+       "cut",
+       "M18 18L78 78"
+      ],
+      [
+       "cut",
+       "M98 58L58 98"
+      ],
+      [
+       "cut",
+       "M98 58L78 38"
+      ]
+     ],
+     "text": [
+      [
+       18,
+       13,
+       "0"
+      ],
+      [
+       38,
+       13,
+       "2"
+      ],
+      [
+       58,
+       13,
+       "4"
+      ],
+      [
+       78,
+       13,
+       "6"
+      ],
+      [
+       98,
+       13,
+       "8"
+      ],
+      [
+       10,
+       21,
+       "0"
+      ],
+      [
+       10,
+       41,
+       "2"
+      ],
+      [
+       10,
+       61,
+       "4"
+      ],
+      [
+       10,
+       81,
+       "6"
+      ],
+      [
+       10,
+       101,
+       "8"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Draw line 5. Start at 2 across and 6 down, which is on line 1. Draw a straight line to the right, along the paper, to 6 across and 6 down. This is the end of line 2. Now the square is split into 7 pieces.",
+    "pic": {
+     "k": "draw",
+     "w": 112,
+     "h": 112,
+     "items": [
+      [
+       "paper",
+       "M18 18L98 18L98 98L18 98Z"
+      ],
+      [
+       "thin",
+       "M28 18L28 98"
+      ],
+      [
+       "thin",
+       "M18 28L98 28"
+      ],
+      [
+       "thin",
+       "M38 18L38 98"
+      ],
+      [
+       "thin",
+       "M18 38L98 38"
+      ],
+      [
+       "thin",
+       "M48 18L48 98"
+      ],
+      [
+       "thin",
+       "M18 48L98 48"
+      ],
+      [
+       "thin",
+       "M58 18L58 98"
+      ],
+      [
+       "thin",
+       "M18 58L98 58"
+      ],
+      [
+       "thin",
+       "M68 18L68 98"
+      ],
+      [
+       "thin",
+       "M18 68L98 68"
+      ],
+      [
+       "thin",
+       "M78 18L78 98"
+      ],
+      [
+       "thin",
+       "M18 78L98 78"
+      ],
+      [
+       "thin",
+       "M88 18L88 98"
+      ],
+      [
+       "thin",
+       "M18 88L98 88"
+      ],
+      [
+       "cut",
+       "M98 18L18 98"
+      ],
+      [
+       "cut",
+       "M18 18L78 78"
+      ],
+      [
+       "cut",
+       "M98 58L58 98"
+      ],
+      [
+       "cut",
+       "M98 58L78 38"
+      ],
+      [
+       "cut",
+       "M38 78L78 78"
+      ]
+     ],
+     "text": [
+      [
+       18,
+       13,
+       "0"
+      ],
+      [
+       38,
+       13,
+       "2"
+      ],
+      [
+       58,
+       13,
+       "4"
+      ],
+      [
+       78,
+       13,
+       "6"
+      ],
+      [
+       98,
+       13,
+       "8"
+      ],
+      [
+       10,
+       21,
+       "0"
+      ],
+      [
+       10,
+       41,
+       "2"
+      ],
+      [
+       10,
+       61,
+       "4"
+      ],
+      [
+       10,
+       81,
+       "6"
+      ],
+      [
+       10,
+       101,
+       "8"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Look at the pieces. There are 2 big triangles, 1 middle triangle, 2 small triangles, 1 square and 1 slanted shape with four sides. The slanted shape is called a parallelogram. Colour the 7 pieces lightly so you can tell them apart.",
+    "pic": {
+     "k": "draw",
+     "w": 112,
+     "h": 112,
+     "items": [
+      [
+       "paper",
+       "M18 18L98 18L58 58Z"
+      ],
+      [
+       "soft",
+       "M18 18L18 98L58 58Z"
+      ],
+      [
+       "fill",
+       "M98 98L98 58L58 98Z"
+      ],
+      [
+       "paper",
+       "M98 18L98 58L78 38Z"
+      ],
+      [
+       "soft",
+       "M58 58L78 38L98 58L78 78Z"
+      ],
+      [
+       "fill",
+       "M58 58L78 78L38 78Z"
+      ],
+      [
+       "paper",
+       "M18 98L38 78L78 78L58 98Z"
+      ]
+     ],
+     "text": [
+      [
+       58.0,
+       34.3,
+       "big"
+      ],
+      [
+       31.3,
+       61.0,
+       "big"
+      ],
+      [
+       84.7,
+       87.7,
+       "middle"
+      ],
+      [
+       91.3,
+       41.0,
+       "small"
+      ],
+      [
+       78.0,
+       61.0,
+       "square"
+      ],
+      [
+       58.0,
+       74.3,
+       "small"
+      ],
+      [
+       48.0,
+       91.0,
+       "slanted"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Cut along every line with blunt scissors. Cut slowly. Count your pieces. There must be 7. Keep them together in a bowl.",
     "pic": {
      "k": "draw",
      "w": 100,
@@ -54,54 +955,93 @@
      "items": [
       [
        "paper",
-       "M10 10L90 10L50 50Z"
+       "M10 1.9L82 1.9L46 37.9Z"
       ],
       [
        "soft",
-       "M10 10L10 90L50 50Z"
+       "M1.9 10L1.9 82L37.9 46Z"
       ],
       [
        "fill",
-       "M90 90L90 50L50 90Z"
-      ],
-      [
-       "soft",
-       "M90 10L90 50L70 30Z"
-      ],
-      [
-       "dark",
-       "M50 50L70 30L90 50L70 70Z"
+       "M87.7 87.7L87.7 51.7L51.7 87.7Z"
       ],
       [
        "paper",
-       "M50 50L70 70L30 70Z"
+       "M88.9 5.8L88.9 41.8L70.9 23.8Z"
+      ],
+      [
+       "soft",
+       "M54.1 46L72.1 28L90.1 46L72.1 64Z"
       ],
       [
        "fill",
-       "M10 90L30 70L70 70L50 90Z"
+       "M46 54.1L64 72.1L28 72.1Z"
+      ],
+      [
+       "paper",
+       "M7.4 89.7L25.4 71.7L61.4 71.7L43.4 89.7Z"
       ]
      ]
     }
    },
    {
-    "t": "Cut along every line. Count your pieces: there must be seven."
-   },
-   {
-    "t": "Mix the pieces up. Can you put them back into the big square without looking at the picture?"
-   },
-   {
-    "t": "Make a picture using all seven pieces, flat, touching, none on top of another: a cat, a boat, a house, a person running. Draw around it.",
+    "t": "Now compare sizes. Put the two small triangles on top of the middle triangle. They fit exactly. So the middle triangle is worth 2 small triangles. Do the same with the square and the slanted shape. Each is also worth 2 small triangles. Each big triangle is worth 4. Add them all up. Check that your total is 16.",
     "pic": {
      "k": "cards",
      "c": [
-      "my picture: ___",
-      "pieces used: 7"
+      "small triangle: 1",
+      "middle triangle: 2",
+      "square: 2",
+      "slanted shape: 2",
+      "each big triangle: 4",
+      "1 + 1 + 2 + 2 + 2 + 4 + 4 = 16 small triangles"
      ],
      "wide": 1
     }
+   },
+   {
+    "t": "Each small triangle covers 4 small squares of your paper. So the whole square is 16 × 4 = 64 small squares. That is the same as 8 × 8. Mix up the 7 pieces. Now put them back into a square without looking at the picture. Hint: start with the two big triangles."
+   },
+   {
+    "t": "Make a picture with all 7 pieces. The pieces must lie flat, none on top of another. Each piece must share an edge with another piece, not just touch at a corner. Here is one picture that works. What does it look like to you? Make your own, then draw around the outside of it.",
+    "pic": {
+     "k": "draw",
+     "w": 148,
+     "h": 104,
+     "items": [
+      [
+       "paper",
+       "M19 52L107 52L63 96Z"
+      ],
+      [
+       "soft",
+       "M96 52L52 52L74 30Z"
+      ],
+      [
+       "fill",
+       "M8 52L8 8L52 52Z"
+      ],
+      [
+       "paper",
+       "M96 63L118 85L118 41Z"
+      ],
+      [
+       "soft",
+       "M8 8L96 8L52 52Z"
+      ],
+      [
+       "fill",
+       "M140 19L118 41L118 85L140 63Z"
+      ],
+      [
+       "paper",
+       "M74 30L96 52L118 30L96 8Z"
+      ]
+     ]
+    }
    }
   ],
-  "after": "Does your cat cover more paper than your boat? How do you know? Use the two small triangles to make the square, then the middle triangle, then the slanted shape. What does that tell you about their sizes? Trace only the outline of a picture and give it to someone else to solve.",
+  "after": "You can now cut a square into 7 pieces, and you know how big each piece is compared with the others. Next, make a picture, draw only its outline, and give the outline to a friend to solve. Here is a question. Your two pictures use the same 7 pieces, so they cover the same area. Is the edge around each picture the same length? Measure with string and find out. The Sulba Sutras of India also describe cutting shapes and rearranging them to keep the area the same. One example turns a square into a rectangle.",
   "topics": [
    "math.shapes-2d",
    "sci.patterns-symmetry"
@@ -113,11 +1053,11 @@
  },
  {
   "id": "tiling",
-  "name": "Cover the page",
+  "name": "Find which shapes cover a page",
   "level": 1,
-  "idea": "Some shapes fit together with no gaps and no overlaps, and some never can.",
-  "need": "card, scissors, a pencil, paper, colours, a coin",
-  "about": "Look at a tiled floor, a brick wall, a honeycomb. Each is one shape, repeated, with no space between. Find out which shapes can do this.",
+  "idea": "Some shapes fit together with no gaps and no overlaps, and some never can. You will test five shapes and find out which are which.",
+  "need": "thin card, blunt scissors, a pencil, a ruler, paper, a coin, a katori or glass base, a paper strip, colours. About 40 minutes.",
+  "about": "Look at a tiled floor, a brick wall, a honeycomb. Each one is a shape repeated again and again with no space between. You will cut or make five shapes, a square, a circle, a triangle, a pentagon and a hexagon. You will trace each one over a sheet of paper and see which ones leave gaps. Then you will find out why.",
   "cover": {
    "k": "draw",
    "w": 160,
@@ -125,90 +1065,511 @@
    "items": [
     [
      "paper",
-     "M10 10h20v20h-20zM50 10h20v20h-20zM30 30h20v20h-20zM10 50h20v20h-20zM50 50h20v20h-20z"
+     "M10 10L30 10L30 30L10 30Z"
     ],
     [
      "soft",
-     "M30 10h20v20h-20zM10 30h20v20h-20zM50 30h20v20h-20zM30 50h20v20h-20z"
+     "M10 30L30 30L30 50L10 50Z"
     ],
     [
      "paper",
-     "M100 30a16 16 0 1 0 32 0a16 16 0 1 0 -32 0M118 58a16 16 0 1 0 32 0a16 16 0 1 0 -32 0"
+     "M10 50L30 50L30 70L10 70Z"
+    ],
+    [
+     "soft",
+     "M30 10L50 10L50 30L30 30Z"
+    ],
+    [
+     "paper",
+     "M30 30L50 30L50 50L30 50Z"
+    ],
+    [
+     "soft",
+     "M30 50L50 50L50 70L30 70Z"
+    ],
+    [
+     "paper",
+     "M50 10L70 10L70 30L50 30Z"
+    ],
+    [
+     "soft",
+     "M50 30L70 30L70 50L50 50Z"
+    ],
+    [
+     "paper",
+     "M50 50L70 50L70 70L50 70Z"
+    ],
+    [
+     "paper",
+     "M94 30a16 16 0 1 0 32 0a16 16 0 1 0 -32 0"
+    ],
+    [
+     "paper",
+     "M126 30a16 16 0 1 0 32 0a16 16 0 1 0 -32 0"
+    ],
+    [
+     "paper",
+     "M94 62a16 16 0 1 0 32 0a16 16 0 1 0 -32 0"
+    ],
+    [
+     "paper",
+     "M126 62a16 16 0 1 0 32 0a16 16 0 1 0 -32 0"
     ]
    ],
    "text": [
     [
      40,
-     80,
+     78,
      "no gaps"
     ],
     [
-     125,
-     12,
+     126,
+     10,
      "gaps"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Cut one small square from card. Trace around it on paper, then slide it along and trace again, edge to edge. Cover a patch of the page."
-   },
-   {
-    "t": "Did the squares leave any gaps? Now try with a coin: trace circles as close together as you can.",
+    "t": "Make the square tile. On card, draw a square 4 cm wide and 4 cm tall. Use the ruler. Cut it out. This is tile 1.",
     "pic": {
      "k": "draw",
-     "w": 160,
+     "w": 80,
      "h": 80,
      "items": [
       [
        "paper",
-       "M10 10h20v20h-20zM50 10h20v20h-20zM30 30h20v20h-20zM10 50h20v20h-20zM50 50h20v20h-20z"
-      ],
-      [
-       "soft",
-       "M30 10h20v20h-20zM10 30h20v20h-20zM50 30h20v20h-20zM30 50h20v20h-20z"
-      ],
-      [
-       "paper",
-       "M100 30a16 16 0 1 0 32 0a16 16 0 1 0 -32 0M118 58a16 16 0 1 0 32 0a16 16 0 1 0 -32 0"
+       "M15 15L65 15L65 65L15 65Z"
       ]
      ],
      "text": [
       [
        40,
-       80,
-       "no gaps"
+       10,
+       "4 cm"
       ],
       [
-       125,
-       12,
+       72,
+       43,
+       "4 cm"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Test the square. Trace around the tile on a sheet of paper. Slide the tile to the right until it touches the first outline. Trace again. Make a row of 4. Make 3 rows, each row under the last, with sides touching. Look for gaps. There are none.",
+    "pic": {
+     "k": "draw",
+     "w": 120,
+     "h": 96,
+     "items": [
+      [
+       "paper",
+       "M12 12L36 12L36 36L12 36Z"
+      ],
+      [
+       "soft",
+       "M36 12L60 12L60 36L36 36Z"
+      ],
+      [
+       "paper",
+       "M60 12L84 12L84 36L60 36Z"
+      ],
+      [
+       "soft",
+       "M84 12L108 12L108 36L84 36Z"
+      ],
+      [
+       "soft",
+       "M12 36L36 36L36 60L12 60Z"
+      ],
+      [
+       "paper",
+       "M36 36L60 36L60 60L36 60Z"
+      ],
+      [
+       "soft",
+       "M60 36L84 36L84 60L60 60Z"
+      ],
+      [
+       "paper",
+       "M84 36L108 36L108 60L84 60Z"
+      ],
+      [
+       "paper",
+       "M12 60L36 60L36 84L12 84Z"
+      ],
+      [
+       "soft",
+       "M36 60L60 60L60 84L36 84Z"
+      ],
+      [
+       "paper",
+       "M60 60L84 60L84 84L60 84Z"
+      ],
+      [
+       "soft",
+       "M84 60L108 60L108 84L84 84Z"
+      ]
+     ],
+     "text": [
+      [
+       60,
+       92,
+       "no gaps"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Test the circle. Trace around a coin, then slide the coin until it touches the first circle. Make 3 circles in a row and a second row under it, as close as you can. Look between the circles. Gaps always stay, shaded in the picture. A circle touches its neighbour at only one spot.",
+    "pic": {
+     "k": "draw",
+     "w": 100,
+     "h": 70,
+     "items": [
+      [
+       "paper",
+       "M20 24a12 12 0 1 0 24 0a12 12 0 1 0 -24 0"
+      ],
+      [
+       "paper",
+       "M44 24a12 12 0 1 0 24 0a12 12 0 1 0 -24 0"
+      ],
+      [
+       "paper",
+       "M68 24a12 12 0 1 0 24 0a12 12 0 1 0 -24 0"
+      ],
+      [
+       "paper",
+       "M20 48a12 12 0 1 0 24 0a12 12 0 1 0 -24 0"
+      ],
+      [
+       "paper",
+       "M44 48a12 12 0 1 0 24 0a12 12 0 1 0 -24 0"
+      ],
+      [
+       "paper",
+       "M68 48a12 12 0 1 0 24 0a12 12 0 1 0 -24 0"
+      ],
+      [
+       "fill",
+       "M44 36L43.9 37.6L43.6 39.1L43.1 40.6L42.4 42L41.5 43.3L40.5 44.5L39.3 45.5L38 46.4L36.6 47.1L35.1 47.6L33.6 47.9L32 48L56 48L54.4 47.9L52.9 47.6L51.4 47.1L50 46.4L48.7 45.5L47.5 44.5L46.5 43.3L45.6 42L44.9 40.6L44.4 39.1L44.1 37.6L44 36L44 60L44.1 58.4L44.4 56.9L44.9 55.4L45.6 54L46.5 52.7L47.5 51.5L48.7 50.5L50 49.6L51.4 48.9L52.9 48.4L54.4 48.1L56 48L32 48L33.6 48.1L35.1 48.4L36.6 48.9L38 49.6L39.3 50.5L40.5 51.5L41.5 52.7L42.4 54L43.1 55.4L43.6 56.9L43.9 58.4L44 60Z"
+      ]
+     ],
+     "text": [
+      [
+       50,
+       66,
        "gaps"
       ]
      ]
     }
    },
    {
-    "t": "Cut a triangle with three equal sides, and try to cover the page with that. You may turn the triangle upside down."
+    "t": "Test the triangle. Cut your square tile along one diagonal, from corner to opposite corner. You get 2 triangles. Trace one. Turn the other one upside down and trace it next to the first, so the long sides touch. Keep going to cover a patch of the page. Look for gaps. There are none.",
+    "pic": {
+     "k": "draw",
+     "w": 100,
+     "h": 76,
+     "items": [
+      [
+       "paper",
+       "M36 12L36 36L12 36Z"
+      ],
+      [
+       "soft",
+       "M12 12L36 12L12 36Z"
+      ],
+      [
+       "paper",
+       "M60 12L60 36L36 36Z"
+      ],
+      [
+       "soft",
+       "M36 12L60 12L36 36Z"
+      ],
+      [
+       "paper",
+       "M84 12L84 36L60 36Z"
+      ],
+      [
+       "soft",
+       "M60 12L84 12L60 36Z"
+      ],
+      [
+       "paper",
+       "M36 36L36 60L12 60Z"
+      ],
+      [
+       "soft",
+       "M12 36L36 36L12 60Z"
+      ],
+      [
+       "paper",
+       "M60 36L60 60L36 60Z"
+      ],
+      [
+       "soft",
+       "M36 36L60 36L36 60Z"
+      ],
+      [
+       "paper",
+       "M84 36L84 60L60 60Z"
+      ],
+      [
+       "soft",
+       "M60 36L84 36L60 60Z"
+      ]
+     ],
+     "text": [
+      [
+       50,
+       72,
+       "no gaps"
+      ]
+     ]
+    }
    },
    {
-    "t": "Try other shapes: a long rectangle, a diamond, a six-sided shape, a five-sided shape with equal sides.",
+    "t": "Make the pentagon. Cut a paper strip 2 cm wide and about 30 cm long. Tie a loose knot in the middle, as you would knot a string. Pull both ends slowly and press the knot flat with your thumbnail. You get a flat shape with five equal sides, as near as paper allows. Fold each end over the shape and cut off the extra. Trace it.",
+    "pic": {
+     "k": "draw",
+     "w": 80,
+     "h": 86,
+     "items": [
+      [
+       "paper",
+       "M23 76.2L57 76.2L67.5 43.8L40 23.8L12.5 43.8Z"
+      ]
+     ],
+     "text": [
+      [
+       40,
+       10,
+       "5 equal sides"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Test the pentagon. Trace it, then slide it to touch the first outline along one side. Trace it again. Try to put three pentagons around one corner. You cannot. A gap is always left, as in the picture. Four pentagons would overlap.",
+    "pic": {
+     "k": "draw",
+     "w": 120,
+     "h": 104,
+     "items": [
+      [
+       "paper",
+       "M60 52L82 52L88.8 31.1L71 18.1L53.2 31.1Z"
+      ],
+      [
+       "soft",
+       "M60 52L53.2 31.1L31.2 31.1L24.4 52L42.2 64.9Z"
+      ],
+      [
+       "fill",
+       "M60 52L42.2 64.9L49 85.9L71 85.9L77.8 64.9Z"
+      ],
+      [
+       "dark",
+       "M58 52a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ]
+     ],
+     "text": [
+      [
+       96,
+       70,
+       "gap"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Make the hexagon. Trace around a katori or a glass base on card. Cut a paper strip. Lay it across the middle of the circle, the widest way, and mark both edges on the strip. Fold the strip so the marks meet. The folded strip is now as long as the radius, the distance from the middle to the edge. Make a dot on the circle line. Put one end of the strip on the dot. Swing the strip until its other end touches the circle line, and make a second dot. Repeat from each new dot. After six dots you are back at the start. Join neighbouring dots with a ruler, and cut out the six-sided shape.",
+    "pic": {
+     "k": "draw",
+     "w": 120,
+     "h": 100,
+     "items": [
+      [
+       "soft",
+       "M24 50a36 36 0 1 0 72 0a36 36 0 1 0 -72 0"
+      ],
+      [
+       "cut",
+       "M96 50L78 18.8L42 18.8L24 50L42 81.2L78 81.2Z"
+      ],
+      [
+       "dark",
+       "M93.4 50a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0"
+      ],
+      [
+       "dark",
+       "M75.4 18.8a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0"
+      ],
+      [
+       "dark",
+       "M39.4 18.8a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0"
+      ],
+      [
+       "dark",
+       "M21.4 50a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0"
+      ],
+      [
+       "dark",
+       "M39.4 81.2a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0"
+      ],
+      [
+       "dark",
+       "M75.4 81.2a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0"
+      ]
+     ],
+     "text": [
+      [
+       60,
+       94,
+       "six steps of the radius"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Test the hexagon. Trace it, slide it to touch along one side, and trace again. Put six hexagons around the first one. They fit with no gaps and no overlaps. This is the pattern of a honeycomb.",
+    "pic": {
+     "k": "draw",
+     "w": 140,
+     "h": 120,
+     "items": [
+      [
+       "fill",
+       "M84.7 51.5L70 43L55.3 51.5L55.3 68.5L70 77L84.7 68.5Z"
+      ],
+      [
+       "paper",
+       "M114.2 51.5L99.4 43L84.7 51.5L84.7 68.5L99.4 77L114.2 68.5Z"
+      ],
+      [
+       "soft",
+       "M99.4 26L84.7 17.5L70 26L70 43L84.7 51.5L99.4 43Z"
+      ],
+      [
+       "paper",
+       "M70 26L55.3 17.5L40.6 26L40.6 43L55.3 51.5L70 43Z"
+      ],
+      [
+       "soft",
+       "M55.3 51.5L40.6 43L25.8 51.5L25.8 68.5L40.6 77L55.3 68.5Z"
+      ],
+      [
+       "paper",
+       "M70 77L55.3 68.5L40.6 77L40.6 94L55.3 102.5L70 94Z"
+      ],
+      [
+       "soft",
+       "M99.4 77L84.7 68.5L70 77L70 94L84.7 102.5L99.4 94Z"
+      ]
+     ],
+     "text": [
+      [
+       70,
+       114,
+       "no gaps"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Write what you found. At a spot where tiles meet, their corners must fill the spot exactly. Four square corners fit around a spot. Three hexagon corners fit. Three pentagon corners leave a gap, and four overlap. Copy this list and check it against your tracings.",
     "pic": {
      "k": "cards",
      "c": [
       "square: no gaps",
-      "circle: ___",
-      "triangle: ___",
-      "six sides: ___",
-      "five equal sides: ___"
+      "circle: gaps",
+      "triangle: no gaps",
+      "pentagon: gaps",
+      "hexagon: no gaps"
      ],
      "wide": 1
     }
    },
    {
-    "t": "Choose the tiling you like best and colour it so that no two touching tiles have the same colour. How few colours can you manage with?"
+    "t": "Colour your hexagon patch so that no two hexagons that touch have the same colour. Use as few colours as you can. Start with the middle hexagon. You need 3 colours. Now colour your square patch the same way. How few colours do you need?",
+    "pic": {
+     "k": "draw",
+     "w": 140,
+     "h": 120,
+     "items": [
+      [
+       "fill",
+       "M84.7 51.5L70 43L55.3 51.5L55.3 68.5L70 77L84.7 68.5Z"
+      ],
+      [
+       "paper",
+       "M114.2 51.5L99.4 43L84.7 51.5L84.7 68.5L99.4 77L114.2 68.5Z"
+      ],
+      [
+       "soft",
+       "M99.4 26L84.7 17.5L70 26L70 43L84.7 51.5L99.4 43Z"
+      ],
+      [
+       "paper",
+       "M70 26L55.3 17.5L40.6 26L40.6 43L55.3 51.5L70 43Z"
+      ],
+      [
+       "soft",
+       "M55.3 51.5L40.6 43L25.8 51.5L25.8 68.5L40.6 77L55.3 68.5Z"
+      ],
+      [
+       "paper",
+       "M70 77L55.3 68.5L40.6 77L40.6 94L55.3 102.5L70 94Z"
+      ],
+      [
+       "soft",
+       "M99.4 77L84.7 68.5L70 77L70 94L84.7 102.5L99.4 94Z"
+      ]
+     ],
+     "text": [
+      [
+       70,
+       63,
+       "1"
+      ],
+      [
+       99.4,
+       63.0,
+       "2"
+      ],
+      [
+       84.7,
+       37.5,
+       "3"
+      ],
+      [
+       55.3,
+       37.5,
+       "2"
+      ],
+      [
+       40.6,
+       63.0,
+       "3"
+      ],
+      [
+       55.3,
+       88.5,
+       "2"
+      ],
+      [
+       84.7,
+       88.5,
+       "3"
+      ]
+     ]
+    }
    }
   ],
-  "after": "Go on a tile hunt: floors, walls, jaali screens, a honeycomb, a pineapple, a tortoise's shell. Which shapes do you find? Why do you think bees build six-sided cells and not round ones?",
+  "after": "You can now tell which shapes cover a flat surface with no gaps, and you can say why. Next, go on a tile hunt at home. Look at floors, walls, jaali screens and bricks. Which shapes do you find? Here is a question. Honeybees build six-sided cells. Many scientists think hexagons use the least wax for the space they enclose. Others think the bees make round cells and the warm wax flows into hexagons. Which do you think is right? Nobody has settled it fully.",
   "topics": [
    "math.shapes-2d",
    "sci.patterns-symmetry"
@@ -221,57 +1582,424 @@
  },
  {
   "id": "folding",
-  "name": "Fold it in half, again",
+  "name": "Fold paper in half again and again",
   "level": 2,
   "idea": "Doubling grows much faster than anyone expects. A few doublings turn a small number into a huge one.",
-  "need": "a sheet of newspaper, a sheet of thin paper, a pencil",
-  "about": "How many times can you fold a sheet of paper in half? Many people guess a big number. Try, count the layers, and meet the power of doubling.",
+  "need": "a sheet of newspaper, a ruler, a pencil, a sheet of paper for writing. About 20 minutes.",
+  "about": "How many times can you fold one sheet of newspaper in half? You will guess, then fold and count the layers after each fold. Then you will carry the doubling on paper, to see how tall the pile would grow if you could keep folding.",
   "cover": {
-   "k": "cards",
-   "c": [
-    "folds: 1 2 3 4 5",
-    "layers: 2 4 8 16 32"
+   "k": "draw",
+   "w": 196,
+   "h": 116,
+   "items": [
+    [
+     "cut",
+     "M8 78H44"
+    ],
+    [
+     "cut",
+     "M8 83H44"
+    ],
+    [
+     "cut",
+     "M54 68H90"
+    ],
+    [
+     "cut",
+     "M54 73H90"
+    ],
+    [
+     "cut",
+     "M54 78H90"
+    ],
+    [
+     "cut",
+     "M54 83H90"
+    ],
+    [
+     "cut",
+     "M100 48H136"
+    ],
+    [
+     "cut",
+     "M100 53H136"
+    ],
+    [
+     "cut",
+     "M100 58H136"
+    ],
+    [
+     "cut",
+     "M100 63H136"
+    ],
+    [
+     "cut",
+     "M100 68H136"
+    ],
+    [
+     "cut",
+     "M100 73H136"
+    ],
+    [
+     "cut",
+     "M100 78H136"
+    ],
+    [
+     "cut",
+     "M100 83H136"
+    ],
+    [
+     "cut",
+     "M146 8H182"
+    ],
+    [
+     "cut",
+     "M146 13H182"
+    ],
+    [
+     "cut",
+     "M146 18H182"
+    ],
+    [
+     "cut",
+     "M146 23H182"
+    ],
+    [
+     "cut",
+     "M146 28H182"
+    ],
+    [
+     "cut",
+     "M146 33H182"
+    ],
+    [
+     "cut",
+     "M146 38H182"
+    ],
+    [
+     "cut",
+     "M146 43H182"
+    ],
+    [
+     "cut",
+     "M146 48H182"
+    ],
+    [
+     "cut",
+     "M146 53H182"
+    ],
+    [
+     "cut",
+     "M146 58H182"
+    ],
+    [
+     "cut",
+     "M146 63H182"
+    ],
+    [
+     "cut",
+     "M146 68H182"
+    ],
+    [
+     "cut",
+     "M146 73H182"
+    ],
+    [
+     "cut",
+     "M146 78H182"
+    ],
+    [
+     "cut",
+     "M146 83H182"
+    ]
    ],
-   "wide": 1
+   "text": [
+    [
+     26,
+     100,
+     "1 fold"
+    ],
+    [
+     26,
+     112,
+     "2 layers"
+    ],
+    [
+     72,
+     100,
+     "2 folds"
+    ],
+    [
+     72,
+     112,
+     "4 layers"
+    ],
+    [
+     118,
+     100,
+     "3 folds"
+    ],
+    [
+     118,
+     112,
+     "8 layers"
+    ],
+    [
+     164,
+     100,
+     "4 folds"
+    ],
+    [
+     164,
+     112,
+     "16 layers"
+    ]
+   ]
   },
   "steps": [
    {
-    "t": "Guess first: how many times can you fold one sheet of newspaper in half? Write your guess."
+    "t": "Guess first. How many times can you fold one sheet of newspaper in half? Write your guess on your paper. Then write a second guess. How tall would the folded pile be after 20 folds, if you could fold that many? Choose one: as thick as a book, as tall as a house, or as tall as a mountain."
    },
    {
-    "t": "Fold the sheet in half. Count the layers: 2. Fold in half again: 4. Keep folding, and after each fold work out the number of layers.",
+    "t": "Open one sheet of newspaper flat. Fold it in half, short edge to short edge. Press the crease flat with the side of a ruler. Count the layers at the folded edge. There are 2. Fold in half again, the other way round. Now there are 4. Keep folding. After each fold, write the number of layers. Each new fold doubles the layers. The picture shows the edge view.",
+    "pic": {
+     "k": "draw",
+     "w": 196,
+     "h": 116,
+     "items": [
+      [
+       "cut",
+       "M8 78H44"
+      ],
+      [
+       "cut",
+       "M8 83H44"
+      ],
+      [
+       "cut",
+       "M54 68H90"
+      ],
+      [
+       "cut",
+       "M54 73H90"
+      ],
+      [
+       "cut",
+       "M54 78H90"
+      ],
+      [
+       "cut",
+       "M54 83H90"
+      ],
+      [
+       "cut",
+       "M100 48H136"
+      ],
+      [
+       "cut",
+       "M100 53H136"
+      ],
+      [
+       "cut",
+       "M100 58H136"
+      ],
+      [
+       "cut",
+       "M100 63H136"
+      ],
+      [
+       "cut",
+       "M100 68H136"
+      ],
+      [
+       "cut",
+       "M100 73H136"
+      ],
+      [
+       "cut",
+       "M100 78H136"
+      ],
+      [
+       "cut",
+       "M100 83H136"
+      ],
+      [
+       "cut",
+       "M146 8H182"
+      ],
+      [
+       "cut",
+       "M146 13H182"
+      ],
+      [
+       "cut",
+       "M146 18H182"
+      ],
+      [
+       "cut",
+       "M146 23H182"
+      ],
+      [
+       "cut",
+       "M146 28H182"
+      ],
+      [
+       "cut",
+       "M146 33H182"
+      ],
+      [
+       "cut",
+       "M146 38H182"
+      ],
+      [
+       "cut",
+       "M146 43H182"
+      ],
+      [
+       "cut",
+       "M146 48H182"
+      ],
+      [
+       "cut",
+       "M146 53H182"
+      ],
+      [
+       "cut",
+       "M146 58H182"
+      ],
+      [
+       "cut",
+       "M146 63H182"
+      ],
+      [
+       "cut",
+       "M146 68H182"
+      ],
+      [
+       "cut",
+       "M146 73H182"
+      ],
+      [
+       "cut",
+       "M146 78H182"
+      ],
+      [
+       "cut",
+       "M146 83H182"
+      ]
+     ],
+     "text": [
+      [
+       26,
+       100,
+       "1 fold"
+      ],
+      [
+       26,
+       112,
+       "2 layers"
+      ],
+      [
+       72,
+       100,
+       "2 folds"
+      ],
+      [
+       72,
+       112,
+       "4 layers"
+      ],
+      [
+       118,
+       100,
+       "3 folds"
+      ],
+      [
+       118,
+       112,
+       "8 layers"
+      ],
+      [
+       164,
+       100,
+       "4 folds"
+      ],
+      [
+       164,
+       112,
+       "16 layers"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Stop when you cannot fold any more. This is usually after 6 or 7 folds. Write how many folds you managed and how many layers you have. Measure the folded pile with the ruler. After 7 folds it is about 1 cm thick. The sheet is thick, and it is also small, so it will not bend."
+   },
+   {
+    "t": "Unfold the sheet and look at the creases. Count the boxes that the creases make. The count equals the layers. After 3 folds there are 8 boxes, as in the picture. Count yours. Does it match your layer count?",
+    "pic": {
+     "k": "draw",
+     "w": 160,
+     "h": 92,
+     "items": [
+      [
+       "paper",
+       "M20 10H140V70H20Z"
+      ],
+      [
+       "fold",
+       "M50 10V70"
+      ],
+      [
+       "fold",
+       "M80 10V70"
+      ],
+      [
+       "fold",
+       "M110 10V70"
+      ],
+      [
+       "fold",
+       "M20 40H140"
+      ]
+     ],
+     "text": [
+      [
+       80,
+       86,
+       "3 folds: 8 boxes"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Carry on the doubling on paper. Without folding, double each number to fill the empty spaces up to 10 folds. Check your answer for 10 folds. It is 1,024. Is it more than you guessed?",
     "pic": {
      "k": "cards",
      "c": [
-      "1 fold: 2 layers",
-      "2 folds: 4",
-      "3 folds: 8",
-      "4 folds: ___",
-      "5 folds: ___"
+      "7 folds: 128 layers",
+      "8 folds: ___",
+      "9 folds: ___",
+      "10 folds: ___"
      ],
      "wide": 1
     }
    },
    {
-    "t": "Stop when you cannot fold any more. How many folds did you manage? How many layers are you pressing on?"
-   },
-   {
-    "t": "Unfold the sheet and look at the creases. Count the small boxes the creases make. Is it the same number as the layers?"
-   },
-   {
-    "t": "Carry on the pattern on paper, without folding: 64, 128, 256. How many layers after 10 folds? After 20?",
+    "t": "Now find how tall the pile would be. Newspaper is about 0.1 mm thick. So the pile is 0.1 mm times the number of layers. For 10 folds, 1,024 layers make about 102 mm. That is about 10 cm, the height of your hand. For 20 folds, 1,048,576 layers make about 105 m, as tall as a 30-storey building. Read the picture for 30 and 42 folds. Which number surprises you most?",
     "pic": {
      "k": "cards",
      "c": [
-      "7 folds: 128",
-      "10 folds: ___",
-      "20 folds: ___"
+      "10 folds: about 10 cm tall",
+      "20 folds: about 100 m tall",
+      "30 folds: about 100 km tall",
+      "42 folds: about 440,000 km tall"
      ],
      "wide": 1
     }
    }
   ],
-  "after": "If you could fold a sheet 42 times, the pile would reach the Moon. Check a part of that claim: ten folds make about a thousand layers, twenty make about a million. An old Indian story tells of a king asked for one grain of rice on the first square of a chessboard, two on the second, four on the third. Why could the king not pay?",
+  "after": "You can now say how many layers any number of folds gives, and you have seen how fast doubling grows. Next, try the same with a long strip of toilet paper or thin cloth, and see if you fold more times. Here is a question. A story told at the Ambalappuzha temple in Kerala is about a king who loses a game of chess. He is asked to pay one grain of rice on the first square of the board. He must pay two on the second, four on the third, and so on. Square 10 needs 512 grains. Square 64 needs more than nine million million million grains. Why could the king never pay it all? The distance to the Moon is about 384,000 km. Is your 42-fold pile taller?",
   "topics": [
    "math.addition-subtraction",
    "math.patterns",
@@ -283,65 +2011,560 @@
  },
  {
   "id": "magicsquare",
-  "name": "The magic square",
+  "name": "Make a magic square with 1 to 9",
   "level": 2,
-  "idea": "Numbers can be arranged so that every row, every column and both slanting lines add up to the same total.",
-  "need": "nine small cards or bottle caps numbered 1 to 9, paper, a pencil",
-  "about": "A square of numbers where every line gives the same sum. One is carved at the entrance of the Parshvanatha temple at Khajuraho, about a thousand years old, and the mathematician Narayana Pandita wrote a whole chapter on how to build them in 1356.",
+  "idea": "Numbers can be placed so that every row, every column and both slanting lines add to the same total.",
+  "need": "nine small cards or bottle caps, a marker, paper, a pencil, a ruler. About 30 minutes.",
+  "about": "A magic square is a square of numbers where every row, column and slanting line gives the same sum. You will fill a 3 by 3 square with the numbers 1 to 9 so that every line adds to 15. One magic square is carved at the Parshvanatha temple in Khajuraho in India, about a thousand years old. A mathematician called Narayana Pandita wrote a chapter on how to build magic squares in 1356. You will find out how to build yours by thinking, not only by trying.",
   "cover": {
-   "k": "letters",
-   "rows": [
-    "492",
-    "357",
-    "816"
+   "k": "draw",
+   "w": 92,
+   "h": 92,
+   "items": [
+    [
+     "paper",
+     "M10 10h24v24h-24Z"
+    ],
+    [
+     "paper",
+     "M34 10h24v24h-24Z"
+    ],
+    [
+     "paper",
+     "M58 10h24v24h-24Z"
+    ],
+    [
+     "fill",
+     "M10 34h24v24h-24Z"
+    ],
+    [
+     "paper",
+     "M34 34h24v24h-24Z"
+    ],
+    [
+     "fill",
+     "M58 34h24v24h-24Z"
+    ],
+    [
+     "paper",
+     "M10 58h24v24h-24Z"
+    ],
+    [
+     "paper",
+     "M34 58h24v24h-24Z"
+    ],
+    [
+     "paper",
+     "M58 58h24v24h-24Z"
+    ]
+   ],
+   "text": [
+    [
+     22.0,
+     26.0,
+     "4"
+    ],
+    [
+     46.0,
+     26.0,
+     "9"
+    ],
+    [
+     70.0,
+     26.0,
+     "2"
+    ],
+    [
+     22.0,
+     50.0,
+     "3"
+    ],
+    [
+     46.0,
+     50.0,
+     "5"
+    ],
+    [
+     70.0,
+     50.0,
+     "7"
+    ],
+    [
+     22.0,
+     74.0,
+     "8"
+    ],
+    [
+     46.0,
+     74.0,
+     "1"
+    ],
+    [
+     70.0,
+     74.0,
+     "6"
+    ]
    ]
   },
   "steps": [
    {
-    "t": "Number nine cards from 1 to 9. Lay them in three rows of three, in any order. Add each row. Are the three totals the same?"
-   },
-   {
-    "t": "The aim: every row, every column and both slanting lines must add up to 15. Move the cards about and try for a few minutes."
-   },
-   {
-    "t": "Here is a clue. Which number must sit in the middle? Try 5. Then put each pair that adds to 10 on opposite sides of the 5: 1 and 9, 2 and 8, 3 and 7, 4 and 6.",
+    "t": "Draw a grid of 3 by 3 boxes on paper, each box 3 cm wide. Write the numbers 1 to 9 on nine cards or bottle caps. They must be small enough to fit in a box. The grid is empty now.",
     "pic": {
-     "k": "letters",
-     "rows": [
-      "...",
-      ".5.",
-      "..."
+     "k": "draw",
+     "w": 92,
+     "h": 92,
+     "items": [
+      [
+       "paper",
+       "M10 10h24v24h-24Z"
+      ],
+      [
+       "paper",
+       "M34 10h24v24h-24Z"
+      ],
+      [
+       "paper",
+       "M58 10h24v24h-24Z"
+      ],
+      [
+       "paper",
+       "M10 34h24v24h-24Z"
+      ],
+      [
+       "paper",
+       "M34 34h24v24h-24Z"
+      ],
+      [
+       "paper",
+       "M58 34h24v24h-24Z"
+      ],
+      [
+       "paper",
+       "M10 58h24v24h-24Z"
+      ],
+      [
+       "paper",
+       "M34 58h24v24h-24Z"
+      ],
+      [
+       "paper",
+       "M58 58h24v24h-24Z"
+      ]
      ]
     }
    },
    {
-    "t": "Another clue: the corners are all even numbers. Keep trying. This is one answer.",
-    "pic": {
-     "k": "letters",
-     "rows": [
-      "492",
-      "357",
-      "816"
-     ]
-    }
-   },
-   {
-    "t": "Check all eight lines of your square.",
+    "t": "Add up all the numbers from 1 to 9. You get 45. The square has 3 rows, and every row must have the same total. So share 45 into 3 equal parts. Each row, each column and each slanting line must add to 15. Write 15 at the top of your paper.",
     "pic": {
      "k": "cards",
      "c": [
-      "3 rows: 15, 15, 15",
-      "3 columns: ___",
-      "2 slanting lines: ___"
+      "1 + 2 + ... + 9 = 45",
+      "45 shared by 3 rows = 15",
+      "every line must add to 15"
      ],
      "wide": 1
     }
    },
    {
-    "t": "Turn your square a quarter turn, or flip it in a mirror. Is it still magic? How many different-looking squares can you get this way?"
+    "t": "Put the 5 in the middle box. It is the only number that works there. The after card shows why. The middle box is on four lines: one row, one column and two slanting lines.",
+    "pic": {
+     "k": "draw",
+     "w": 92,
+     "h": 92,
+     "items": [
+      [
+       "paper",
+       "M10 10h24v24h-24Z"
+      ],
+      [
+       "paper",
+       "M34 10h24v24h-24Z"
+      ],
+      [
+       "paper",
+       "M58 10h24v24h-24Z"
+      ],
+      [
+       "paper",
+       "M10 34h24v24h-24Z"
+      ],
+      [
+       "fill",
+       "M34 34h24v24h-24Z"
+      ],
+      [
+       "paper",
+       "M58 34h24v24h-24Z"
+      ],
+      [
+       "paper",
+       "M10 58h24v24h-24Z"
+      ],
+      [
+       "paper",
+       "M34 58h24v24h-24Z"
+      ],
+      [
+       "paper",
+       "M58 58h24v24h-24Z"
+      ]
+     ],
+     "text": [
+      [
+       46.0,
+       50.0,
+       "5"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Look at any line through the middle. It has the 5, so the other two numbers must add to 10. Make pairs that add to 10. They are 1 and 9, 2 and 8, 3 and 7, 4 and 6. Each pair goes on opposite sides of the 5.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "1 + 9 = 10",
+      "2 + 8 = 10",
+      "3 + 7 = 10",
+      "4 + 6 = 10"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Put the 4 in the top-left corner. Put its partner, the 6, in the opposite corner, bottom-right. Check the slanting line. 4 + 5 + 6 = 15.",
+    "pic": {
+     "k": "draw",
+     "w": 92,
+     "h": 92,
+     "items": [
+      [
+       "fill",
+       "M10 10h24v24h-24Z"
+      ],
+      [
+       "paper",
+       "M34 10h24v24h-24Z"
+      ],
+      [
+       "paper",
+       "M58 10h24v24h-24Z"
+      ],
+      [
+       "paper",
+       "M10 34h24v24h-24Z"
+      ],
+      [
+       "paper",
+       "M34 34h24v24h-24Z"
+      ],
+      [
+       "paper",
+       "M58 34h24v24h-24Z"
+      ],
+      [
+       "paper",
+       "M10 58h24v24h-24Z"
+      ],
+      [
+       "paper",
+       "M34 58h24v24h-24Z"
+      ],
+      [
+       "fill",
+       "M58 58h24v24h-24Z"
+      ]
+     ],
+     "text": [
+      [
+       22.0,
+       26.0,
+       "4"
+      ],
+      [
+       46.0,
+       50.0,
+       "5"
+      ],
+      [
+       70.0,
+       74.0,
+       "6"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Put the 2 in the top-right corner. Put its partner, the 8, in the opposite corner, bottom-left. Check the other slanting line. 2 + 5 + 8 = 15.",
+    "pic": {
+     "k": "draw",
+     "w": 92,
+     "h": 92,
+     "items": [
+      [
+       "paper",
+       "M10 10h24v24h-24Z"
+      ],
+      [
+       "paper",
+       "M34 10h24v24h-24Z"
+      ],
+      [
+       "fill",
+       "M58 10h24v24h-24Z"
+      ],
+      [
+       "paper",
+       "M10 34h24v24h-24Z"
+      ],
+      [
+       "paper",
+       "M34 34h24v24h-24Z"
+      ],
+      [
+       "paper",
+       "M58 34h24v24h-24Z"
+      ],
+      [
+       "fill",
+       "M10 58h24v24h-24Z"
+      ],
+      [
+       "paper",
+       "M34 58h24v24h-24Z"
+      ],
+      [
+       "paper",
+       "M58 58h24v24h-24Z"
+      ]
+     ],
+     "text": [
+      [
+       22.0,
+       26.0,
+       "4"
+      ],
+      [
+       70.0,
+       26.0,
+       "2"
+      ],
+      [
+       46.0,
+       50.0,
+       "5"
+      ],
+      [
+       22.0,
+       74.0,
+       "8"
+      ],
+      [
+       70.0,
+       74.0,
+       "6"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Fill the top row. It has 4 and 2. So the number between them is 15 - 4 - 2 = 9. Put 9 on top. Put its partner, the 1, on the bottom, in the middle of the bottom row. Check the bottom row. 8 + 1 + 6 = 15.",
+    "pic": {
+     "k": "draw",
+     "w": 92,
+     "h": 92,
+     "items": [
+      [
+       "paper",
+       "M10 10h24v24h-24Z"
+      ],
+      [
+       "fill",
+       "M34 10h24v24h-24Z"
+      ],
+      [
+       "paper",
+       "M58 10h24v24h-24Z"
+      ],
+      [
+       "paper",
+       "M10 34h24v24h-24Z"
+      ],
+      [
+       "paper",
+       "M34 34h24v24h-24Z"
+      ],
+      [
+       "paper",
+       "M58 34h24v24h-24Z"
+      ],
+      [
+       "paper",
+       "M10 58h24v24h-24Z"
+      ],
+      [
+       "fill",
+       "M34 58h24v24h-24Z"
+      ],
+      [
+       "paper",
+       "M58 58h24v24h-24Z"
+      ]
+     ],
+     "text": [
+      [
+       22.0,
+       26.0,
+       "4"
+      ],
+      [
+       46.0,
+       26.0,
+       "9"
+      ],
+      [
+       70.0,
+       26.0,
+       "2"
+      ],
+      [
+       46.0,
+       50.0,
+       "5"
+      ],
+      [
+       22.0,
+       74.0,
+       "8"
+      ],
+      [
+       46.0,
+       74.0,
+       "1"
+      ],
+      [
+       70.0,
+       74.0,
+       "6"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Two boxes are left, the middle of the left side and the middle of the right side. The left column has 4 and 8, so the number between them is 15 - 4 - 8 = 3. Put 3 there. Put its partner, 7, on the right. Your magic square is finished.",
+    "pic": {
+     "k": "draw",
+     "w": 92,
+     "h": 92,
+     "items": [
+      [
+       "paper",
+       "M10 10h24v24h-24Z"
+      ],
+      [
+       "paper",
+       "M34 10h24v24h-24Z"
+      ],
+      [
+       "paper",
+       "M58 10h24v24h-24Z"
+      ],
+      [
+       "fill",
+       "M10 34h24v24h-24Z"
+      ],
+      [
+       "paper",
+       "M34 34h24v24h-24Z"
+      ],
+      [
+       "fill",
+       "M58 34h24v24h-24Z"
+      ],
+      [
+       "paper",
+       "M10 58h24v24h-24Z"
+      ],
+      [
+       "paper",
+       "M34 58h24v24h-24Z"
+      ],
+      [
+       "paper",
+       "M58 58h24v24h-24Z"
+      ]
+     ],
+     "text": [
+      [
+       22.0,
+       26.0,
+       "4"
+      ],
+      [
+       46.0,
+       26.0,
+       "9"
+      ],
+      [
+       70.0,
+       26.0,
+       "2"
+      ],
+      [
+       22.0,
+       50.0,
+       "3"
+      ],
+      [
+       46.0,
+       50.0,
+       "5"
+      ],
+      [
+       70.0,
+       50.0,
+       "7"
+      ],
+      [
+       22.0,
+       74.0,
+       "8"
+      ],
+      [
+       46.0,
+       74.0,
+       "1"
+      ],
+      [
+       70.0,
+       74.0,
+       "6"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Check all eight lines. Add each one and write the total. Every total should be 15.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "top row: 4 + 9 + 2 = ___",
+      "middle row: 3 + 5 + 7 = ___",
+      "bottom row: 8 + 1 + 6 = ___",
+      "left column: 4 + 3 + 8 = ___",
+      "middle column: 9 + 5 + 1 = ___",
+      "right column: 2 + 7 + 6 = ___",
+      "slanting line down: 4 + 5 + 6 = ___",
+      "slanting line up: 2 + 5 + 8 = ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Turn your paper a quarter turn and write the new square. It is still magic. Turn again and write each new square. You get 4 squares by turning. Now hold your paper up to a mirror and write what you see. Turn that one too. You get 4 more. That makes 8 squares in all. These are the only 8 magic squares that use 1 to 9. All of them are turns or mirror images of yours."
    }
   ],
-  "after": "Why must the middle number be 5? Why is the total 15? Hint: add all the numbers from 1 to 9 and share the answer among three rows. Add 10 to every number in your square: is it still magic? Now the Khajuraho challenge: numbers 1 to 16 in a square of four by four, where every line adds to 34.",
+  "after": "You can now build a 3 by 3 magic square without guessing, and you can check any magic square. Next, add 10 to every number in your square. Is it still magic? What is the new total? Here is a question. Why must the middle number be 5? Hint: the four lines through the middle together use every number once, and the middle number is counted four times. Add up all four lines and compare with 45. Then try the Khajuraho challenge. Use the numbers 1 to 16 in a square of four by four where every line adds to 34. The square carved at Khajuraho is often given as beginning 7, 12, 1, 14.",
   "topics": [
    "math.addition-subtraction",
    "math.patterns",
@@ -354,124 +2577,225 @@
  },
  {
   "id": "pistring",
-  "name": "Three and a bit",
+  "name": "Find pi with string",
   "level": 3,
-  "idea": "For every circle, big or small, the distance around is the same number of times the distance across: a little more than three.",
-  "need": "string, scissors, a ruler, round things of many sizes: a bangle, a plate, a bottle cap, a bucket, a steel dabba lid",
-  "about": "One number hides in every circle in the universe. Aryabhata, working in India around the year 499, gave it as 3.1416 and said that even this was only close. Find the number yourself with a piece of string.",
+  "idea": "For every circle, big or small, the distance around is the same number of times the distance across. It is a little more than three.",
+  "need": "string, scissors, a ruler, a pencil, paper. Round things of many sizes, such as a plate, a bangle, a bottle cap, a bucket and a steel dabba lid. About 30 minutes.",
+  "about": "The distance around a circle is called its circumference. The distance straight across through the middle is its diameter. You will measure both for several round things and divide one by the other. You will find the same number each time, a little more than three. Aryabhata, working in India around the year 499, gave it as 3.1416. He said even this was only close. Today the number is called pi.",
   "cover": {
    "k": "draw",
-   "w": 170,
-   "h": 90,
+   "w": 200,
+   "h": 78,
    "items": [
     [
-     "soft",
-     "M18 45a32 32 0 1 0 64 0a32 32 0 1 0 -64 0"
+     "red",
+     "M6 20H194.5"
     ],
     [
      "cut",
-     "M18 45H82"
+     "M6 46H66"
+    ],
+    [
+     "thin",
+     "M6 40V52"
+    ],
+    [
+     "cut",
+     "M66 46H126"
+    ],
+    [
+     "thin",
+     "M66 40V52"
+    ],
+    [
+     "cut",
+     "M126 46H186"
+    ],
+    [
+     "thin",
+     "M126 40V52"
+    ],
+    [
+     "thin",
+     "M186 40V52"
     ],
     [
      "red",
-     "M100 30H160"
-    ],
-    [
-     "red",
-     "M100 45H160"
-    ],
-    [
-     "red",
-     "M100 60H160"
-    ],
-    [
-     "red",
-     "M100 75H109"
+     "M186 46H194.5"
     ]
    ],
    "text": [
     [
-     50,
-     39,
-     "across"
+     100,
+     12,
+     "around"
     ],
     [
-     130,
-     20,
-     "around"
+     100,
+     64,
+     "is 3 times across, and a bit more"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Wrap a string once around the rim of a plate. Cut the string exactly where it meets its own end. This string is the distance around."
-   },
-   {
-    "t": "Lay the string across the middle of the plate, the widest way. Mark how many times the plate's width fits along the string.",
+    "t": "Take a plate with a flat rim. Wrap string once round the outside of the rim. Mark the string with a pen where it meets itself. Cut the string at the mark. This string is as long as the distance around the plate.",
     "pic": {
      "k": "draw",
-     "w": 170,
-     "h": 90,
+     "w": 130,
+     "h": 100,
      "items": [
       [
-       "soft",
-       "M18 45a32 32 0 1 0 64 0a32 32 0 1 0 -64 0"
+       "paper",
+       "M35 50a30 30 0 1 0 60 0a30 30 0 1 0 -60 0"
+      ],
+      [
+       "fold",
+       "M31 50a34 34 0 1 0 68 0a34 34 0 1 0 -68 0"
       ],
       [
        "cut",
-       "M18 45H82"
-      ],
-      [
-       "red",
-       "M100 30H160"
-      ],
-      [
-       "red",
-       "M100 45H160"
-      ],
-      [
-       "red",
-       "M100 60H160"
-      ],
-      [
-       "red",
-       "M100 75H109"
+       "M35 50H95"
       ]
      ],
      "text": [
       [
-       50,
-       39,
+       65,
+       44,
        "across"
       ],
       [
-       130,
-       20,
-       "around"
+       65,
+       96,
+       "string around the rim"
       ]
      ]
     }
    },
    {
-    "t": "Three times, with a small piece left over. Try a bangle, a bottle cap, a bucket. Does the same thing happen?"
+    "t": "Now find the distance across. Lay the ruler across the plate through the middle. Turn the ruler a little until the number you read is the biggest. That is the distance across. Write it down. For a plate it may be 24 cm.",
+    "pic": {
+     "k": "draw",
+     "w": 130,
+     "h": 100,
+     "items": [
+      [
+       "paper",
+       "M35 50a30 30 0 1 0 60 0a30 30 0 1 0 -60 0"
+      ],
+      [
+       "cut",
+       "M35 50H95"
+      ]
+     ],
+     "text": [
+      [
+       65,
+       44,
+       "across"
+      ],
+      [
+       65,
+       70,
+       "24 cm, for example"
+      ]
+     ]
+    }
    },
    {
-    "t": "Now measure with a ruler. For each round thing, write the distance around and the distance across, and divide.",
+    "t": "Lay the string straight next to your ruler. Use a pencil to mark off the distance across, again and again, along the string. How many times does it fit? Three times, with a small piece left over. The picture shows this.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 78,
+     "items": [
+      [
+       "red",
+       "M6 20H194.5"
+      ],
+      [
+       "cut",
+       "M6 46H66"
+      ],
+      [
+       "thin",
+       "M6 40V52"
+      ],
+      [
+       "cut",
+       "M66 46H126"
+      ],
+      [
+       "thin",
+       "M66 40V52"
+      ],
+      [
+       "cut",
+       "M126 46H186"
+      ],
+      [
+       "thin",
+       "M126 40V52"
+      ],
+      [
+       "thin",
+       "M186 40V52"
+      ],
+      [
+       "red",
+       "M186 46H194.5"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       12,
+       "string around, laid straight"
+      ],
+      [
+       36,
+       64,
+       "across"
+      ],
+      [
+       96,
+       64,
+       "across"
+      ],
+      [
+       156,
+       64,
+       "across"
+      ],
+      [
+       190,
+       64,
+       "a bit"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Do the same with a bangle, a bottle cap, a bucket and a steel dabba lid. Does it always fit three times with a bit over? Now measure with the ruler. For each round thing, write the distance around and the distance across, in the same unit. Divide around by across. If dividing is hard, ask a grown-up to use a calculator. Round your answer to one number after the point. The first row is an example. Your numbers will be different.",
     "pic": {
      "k": "cards",
      "c": [
-      "plate: around ___ / across ___ = ___",
-      "bangle: ___ / ___ = ___",
-      "bucket: ___ / ___ = ___"
+      "plate: around 75 cm, across 24 cm, 75 ÷ 24 = 3.1",
+      "bangle: ___ ÷ ___ = ___",
+      "dabba lid: ___ ÷ ___ = ___",
+      "bucket: ___ ÷ ___ = ___"
      ],
      "wide": 1
     }
    },
    {
-    "t": "Your answers will be near 3.1 or 3.2. This number is called pi. Why are your answers not all exactly the same?"
+    "t": "Look at your answers. Most are between 3.0 and 3.3. The true number is 3.14159 and more. This number is called pi. Your answers are not all exactly the same because string stretches, lids are not perfectly round, and a ruler is hard to read closely. Write one reason of your own."
+   },
+   {
+    "t": "Use what you found. Measure the distance across a steel dabba lid. Multiply it by 3.14 to predict the distance around. Then check with string. How close were you?"
    }
   ],
-  "after": "No fraction and no decimal ever gives pi exactly: the digits go on for ever with no repeating pattern. Madhava of Sangamagrama, in Kerala around 1400, found a way to work out as many digits as anyone wants, by adding and subtracting an endless list of fractions. If a cycle wheel is 70 cm across, how far does the cycle go in one turn of the wheel?",
+  "after": "You can now find the distance around any circle from the distance across, and you know why. Next, find the distance around a tree or a pillar, and work out how wide it is across. Here is an honest question. No fraction and no decimal ever gives pi exactly. The digits go on for ever with no repeating pattern. Madhava of Sangamagrama, in Kerala around 1400, found a way to work out as many digits as anyone wants. He added and subtracted an endless list of fractions. If a cycle wheel is 70 cm across, how far does the cycle go in one full turn of the wheel? Why is the answer only close?",
   "topics": [
    "math.length",
    "math.shapes-2d"
@@ -483,96 +2807,433 @@
  },
  {
   "id": "flexagon",
-  "name": "The hexaflexagon",
+  "name": "Make a hexaflexagon",
   "level": 3,
-  "idea": "A flat paper shape can have a hidden third face that appears only when you fold it through itself.",
-  "need": "a strip of paper about 3 cm wide and 30 cm long, a ruler, a pencil, glue, three colours",
-  "about": "In 1939 a student named Arthur Stone was playing with strips of paper and folded a six-sided shape that had two faces, and then, when he pinched it, a third. Make one and find the face that hides.",
+  "idea": "A flat paper hexagon can have a hidden third face. It shows up only when you flex the paper, folding it through itself.",
+  "need": "a strip of paper 3 cm wide and 20 cm long, a ruler, a pencil, glue or tape, scissors, three colours. About 30 minutes.",
+  "about": "A hexaflexagon is a six-sided paper toy that you flex to find faces you could not see before. You will build the simplest one, with three faces. You will colour two faces, then flex it to find the third. In 1939 a student named Arthur Stone was folding paper strips in a new notebook. He made a six-sided shape, and when he pinched it, a third face opened.",
   "cover": {
    "k": "draw",
-   "w": 140,
+   "w": 142,
    "h": 50,
    "items": [
     [
      "paper",
-     "M10 40L20 22.7H120L110 40Z"
+     "M10 31.3L30 31.3L20 14Z"
     ],
     [
-     "cut",
-     "M10 40L20 22.7L30 40L40 22.7L50 40L60 22.7L70 40L80 22.7L90 40L100 22.7L110 40L120 22.7"
+     "paper",
+     "M20 14L40 14L30 31.3Z"
+    ],
+    [
+     "paper",
+     "M30 31.3L50 31.3L40 14Z"
+    ],
+    [
+     "paper",
+     "M40 14L60 14L50 31.3Z"
+    ],
+    [
+     "paper",
+     "M50 31.3L70 31.3L60 14Z"
+    ],
+    [
+     "paper",
+     "M60 14L80 14L70 31.3Z"
+    ],
+    [
+     "paper",
+     "M70 31.3L90 31.3L80 14Z"
+    ],
+    [
+     "paper",
+     "M80 14L100 14L90 31.3Z"
+    ],
+    [
+     "paper",
+     "M90 31.3L110 31.3L100 14Z"
+    ],
+    [
+     "paper",
+     "M100 14L120 14L110 31.3Z"
     ]
    ],
    "text": [
     [
-     65,
-     12,
-     "ten triangles in a strip"
+     20.0,
+     29.5,
+     "1"
+    ],
+    [
+     30.0,
+     23.8,
+     "2"
+    ],
+    [
+     40.0,
+     29.5,
+     "3"
+    ],
+    [
+     50.0,
+     23.8,
+     "4"
+    ],
+    [
+     60.0,
+     29.5,
+     "5"
+    ],
+    [
+     70.0,
+     23.8,
+     "6"
+    ],
+    [
+     80.0,
+     29.5,
+     "7"
+    ],
+    [
+     90.0,
+     23.8,
+     "8"
+    ],
+    [
+     100.0,
+     29.5,
+     "9"
+    ],
+    [
+     110.0,
+     23.8,
+     "10"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Along a strip of paper, draw ten triangles in a row, each with three equal sides, pointing up and down in turn. Make every side 3 cm. Cut off any spare paper.",
+    "t": "Cut a strip of paper 3 cm wide and about 20 cm long. Along the top edge, make dots every 3.5 cm, starting 1.75 cm from the left end. Along the bottom edge, make dots every 3.5 cm, starting at the left end. Join the dots in a zigzag with a ruler. You get 10 triangles, with a spare corner at each end. Cut off the two spare corners. Write the numbers 1 to 10 in the triangles, from the left, as in the picture.",
     "pic": {
      "k": "draw",
-     "w": 140,
+     "w": 142,
      "h": 50,
      "items": [
       [
        "paper",
-       "M10 40L20 22.7H120L110 40Z"
+       "M10 31.3L30 31.3L20 14Z"
       ],
       [
-       "cut",
-       "M10 40L20 22.7L30 40L40 22.7L50 40L60 22.7L70 40L80 22.7L90 40L100 22.7L110 40L120 22.7"
+       "paper",
+       "M20 14L40 14L30 31.3Z"
+      ],
+      [
+       "paper",
+       "M30 31.3L50 31.3L40 14Z"
+      ],
+      [
+       "paper",
+       "M40 14L60 14L50 31.3Z"
+      ],
+      [
+       "paper",
+       "M50 31.3L70 31.3L60 14Z"
+      ],
+      [
+       "paper",
+       "M60 14L80 14L70 31.3Z"
+      ],
+      [
+       "paper",
+       "M70 31.3L90 31.3L80 14Z"
+      ],
+      [
+       "paper",
+       "M80 14L100 14L90 31.3Z"
+      ],
+      [
+       "paper",
+       "M90 31.3L110 31.3L100 14Z"
+      ],
+      [
+       "paper",
+       "M100 14L120 14L110 31.3Z"
       ]
      ],
      "text": [
       [
-       65,
-       12,
-       "ten triangles in a strip"
+       20.0,
+       29.5,
+       "1"
+      ],
+      [
+       30.0,
+       23.8,
+       "2"
+      ],
+      [
+       40.0,
+       29.5,
+       "3"
+      ],
+      [
+       50.0,
+       23.8,
+       "4"
+      ],
+      [
+       60.0,
+       29.5,
+       "5"
+      ],
+      [
+       70.0,
+       23.8,
+       "6"
+      ],
+      [
+       80.0,
+       29.5,
+       "7"
+      ],
+      [
+       90.0,
+       23.8,
+       "8"
+      ],
+      [
+       100.0,
+       29.5,
+       "9"
+      ],
+      [
+       110.0,
+       23.8,
+       "10"
       ]
      ]
     }
    },
    {
-    "t": "Fold along every line, both ways, and press each crease hard. This makes the shape flex easily later."
+    "t": "Fold along every zigzag line, forward and then backward, and press hard. This makes the paper bend easily later."
    },
    {
-    "t": "Count three triangles from the left end. Fold the strip backward along the line after the third triangle.",
+    "t": "Lay the strip with number 1 on the left. Fold triangles 4 to 10 backward, behind triangles 1 to 3, along the line between 3 and 4. Press the crease. Now fold the part that is behind, triangles 7 to 10, backward again, along the line between 6 and 7. Press that crease too. The picture shows the two lines.",
     "pic": {
-     "k": "cards",
-     "c": [
-      "triangles 1, 2, 3",
-      "fold backward here",
-      "triangles 4, 5, 6",
-      "fold backward here",
-      "triangles 7, 8, 9, and 10 to glue"
+     "k": "draw",
+     "w": 142,
+     "h": 50,
+     "items": [
+      [
+       "paper",
+       "M10 31.3L30 31.3L20 14Z"
+      ],
+      [
+       "paper",
+       "M20 14L40 14L30 31.3Z"
+      ],
+      [
+       "paper",
+       "M30 31.3L50 31.3L40 14Z"
+      ],
+      [
+       "paper",
+       "M40 14L60 14L50 31.3Z"
+      ],
+      [
+       "paper",
+       "M50 31.3L70 31.3L60 14Z"
+      ],
+      [
+       "paper",
+       "M60 14L80 14L70 31.3Z"
+      ],
+      [
+       "paper",
+       "M70 31.3L90 31.3L80 14Z"
+      ],
+      [
+       "paper",
+       "M80 14L100 14L90 31.3Z"
+      ],
+      [
+       "paper",
+       "M90 31.3L110 31.3L100 14Z"
+      ],
+      [
+       "paper",
+       "M100 14L120 14L110 31.3Z"
+      ],
+      [
+       "red",
+       "M50 31.3L40 14"
+      ],
+      [
+       "red",
+       "M80 14L70 31.3"
+      ]
      ],
-     "wide": 1
+     "text": [
+      [
+       20.0,
+       29.5,
+       "1"
+      ],
+      [
+       30.0,
+       23.8,
+       "2"
+      ],
+      [
+       40.0,
+       29.5,
+       "3"
+      ],
+      [
+       50.0,
+       23.8,
+       "4"
+      ],
+      [
+       60.0,
+       29.5,
+       "5"
+      ],
+      [
+       70.0,
+       23.8,
+       "6"
+      ],
+      [
+       80.0,
+       29.5,
+       "7"
+      ],
+      [
+       90.0,
+       23.8,
+       "8"
+      ],
+      [
+       100.0,
+       29.5,
+       "9"
+      ],
+      [
+       110.0,
+       23.8,
+       "10"
+      ],
+      [
+       36.0,
+       45.3,
+       "fold back"
+      ],
+      [
+       80.0,
+       45.3,
+       "fold back"
+      ]
+     ]
     }
    },
    {
-    "t": "Count three more triangles along. Fold the strip backward again along the line after them. Tuck the end under the start so that you see a six-sided shape with one triangle sticking out."
+    "t": "You now hold a hexagon with six triangles on top, 1, 2, 3, 5, 6 and 8. Triangle 10 sticks out beside triangle 1. Fold triangle 10 forward, over triangle 9, so it lies between triangle 1 and triangle 9. Glue its back to the back of triangle 1. Wait for the glue to dry.",
+    "pic": {
+     "k": "draw",
+     "w": 130,
+     "h": 112,
+     "items": [
+      [
+       "paper",
+       "M60 52L80 52L70 34.7Z"
+      ],
+      [
+       "paper",
+       "M60 52L70 34.7L50 34.7Z"
+      ],
+      [
+       "paper",
+       "M60 52L50 34.7L40 52Z"
+      ],
+      [
+       "paper",
+       "M60 52L40 52L50 69.3Z"
+      ],
+      [
+       "paper",
+       "M60 52L50 69.3L70 69.3Z"
+      ],
+      [
+       "paper",
+       "M60 52L70 69.3L80 52Z"
+      ],
+      [
+       "soft",
+       "M50 34.7L40 52L30 34.7Z"
+      ]
+     ],
+     "text": [
+      [
+       70.0,
+       50.2,
+       "3"
+      ],
+      [
+       60.0,
+       44.5,
+       "2"
+      ],
+      [
+       50.0,
+       50.2,
+       "1"
+      ],
+      [
+       50.0,
+       61.8,
+       "8"
+      ],
+      [
+       60.0,
+       67.5,
+       "6"
+      ],
+      [
+       70.0,
+       61.8,
+       "5"
+      ],
+      [
+       40.0,
+       44.5,
+       "10"
+      ],
+      [
+       104,
+       106,
+       "top view, triangles 1 to 10"
+      ]
+     ]
+    }
    },
    {
-    "t": "Fold the spare triangle back onto the one below and glue them together. Colour all six triangles on top in one colour. Turn over and colour that face in a second colour."
+    "t": "Colour the six triangles on top with colour one. Turn the hexagon over. Colour all six triangles on this side with colour two. Two faces are done. The third face is hidden inside."
    },
    {
-    "t": "Now flex. Pinch two triangles together so that they stand up like a hill, push the opposite side in, and open the shape from the middle like a flower. A blank face appears. Colour it.",
+    "t": "Now flex. Fold the hexagon in half along a line from one corner to the opposite corner. Hold it like a half-hexagon. Push the two ends of the folded edge gently towards each other. The middle opens like a flower. A blank face appears. If it will not open, pinch a different pair of corners and try again. Colour the blank face with colour three. Write the three colours in the order you found them.",
     "pic": {
      "k": "cards",
      "c": [
-      "face 1: ___",
-      "face 2: ___",
-      "face 3, the hidden one: ___"
+      "face 1: colour one",
+      "face 2: colour two",
+      "face 3, the hidden one: colour three"
      ],
      "wide": 1
     }
    }
   ],
-  "after": "Keep flexing. In what order do the three colours come round? Does the order ever change? Draw a small picture on one face and flex: what happens to the picture? A longer strip, of nineteen triangles, folds into a flexagon with six faces. Why might a mathematician care about a paper toy?",
+  "after": "You can now build a hexaflexagon and find its three faces. Next, flex it again and again. In what order do the colours come? Does the order ever change? Draw a small picture on each face and flex. What happens to the pictures? Here is a question. A strip of nineteen triangles makes a flexagon with six faces. Why might a mathematician care about a paper toy? Arthur Stone and his friends at Princeton studied flexagons for fun. One of them was the physicist Richard Feynman.",
   "topics": [
    "sci.patterns-symmetry",
    "math.shapes-2d"
@@ -583,122 +3244,433 @@
  },
  {
   "id": "ropesquare",
-  "name": "The rope and the three squares",
+  "name": "Make a square corner with a rope",
   "level": 4,
-  "idea": "In a triangle with a square corner, the squares on the two short sides together are exactly as big as the square on the long side.",
-  "need": "a long string or rope, a marker, squared paper, a pencil, a ruler, scissors, three friends or three pegs",
-  "about": "How do you mark a perfectly square corner on the ground with nothing but a rope? Builders of fire altars in India knew, and Baudhayana wrote the rule down, perhaps as early as 800 BCE, before Pythagoras, whose name the rule now carries. Scribes in Mesopotamia and scholars in China knew such triangles too.",
+  "idea": "In a triangle with a square corner, two squares on the short sides together are as big as the square on the long side.",
+  "need": "a long string or rope, a marker, squared paper, a pencil, a ruler, scissors, three friends or three pegs. About 45 minutes.",
+  "about": "How do you mark a perfect square corner on the ground with only a rope? You will do it with knots, then find out why it works by cutting and fitting squares on squared paper. Builders of fire altars in India used ropes this way. Baudhayana wrote the rule in the Sulba Sutras, perhaps as early as 800 BCE, before Pythagoras, whose name the rule now carries. People in Mesopotamia and China knew it too.",
   "cover": {
    "k": "draw",
-   "w": 130,
+   "w": 110,
    "h": 125,
    "items": [
     [
      "soft",
-     "M30 75h40v40h-40Z"
+     "M35 82L75 82L75 122L35 122Z"
     ],
     [
      "paper",
-     "M0 45h30v30h-30Z"
+     "M35 82L35 52L5 52L5 82Z"
     ],
     [
      "fill",
-     "M30 45L70 75L100 35L60 5Z"
+     "M75 82L35 52L65 12L105 42Z"
     ],
     [
      "cut",
-     "M30 45V75H70Z"
+     "M35 82L75 82L35 52Z"
     ]
    ],
    "text": [
     [
-     50,
-     99,
+     55,
+     106,
      "16"
     ],
     [
-     15,
-     64,
+     20,
+     71,
      "9"
     ],
     [
-     65,
-     44,
+     70,
+     49,
      "25"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Tie or mark 13 knots along a rope, the same distance apart, so that there are 12 equal gaps. Join the first knot to the last to make a loop."
-   },
-   {
-    "t": "Three people hold the loop at knots so that the sides are 3 gaps, 4 gaps and 5 gaps long, and pull it tight. Look at the corner between the 3 and the 4. Test it against the corner of a book.",
+    "t": "Tie 13 knots along a rope. Keep the gaps between knots the same, for example one hand-span. Count the gaps. There must be 12. Tie the first knot to the last knot to make a loop.",
     "pic": {
      "k": "cards",
      "c": [
-      "sides: 3, 4 and 5 gaps",
-      "the corner between 3 and 4: square"
+      "13 knots, 12 equal gaps",
+      "knot 1 joined to knot 13"
      ],
      "wide": 1
     }
    },
    {
-    "t": "Now find out why. On squared paper, draw a triangle with a square corner, 3 squares along one short side and 4 along the other."
-   },
-   {
-    "t": "Draw a square on each of the three sides. Count the small squares inside the two smaller ones: 9 and 16.",
+    "t": "Three people each hold the loop at one knot. Call the knots 1 to 12. Person A holds knot 1. Person B holds knot 4. Person C holds knot 8. Pull the rope tight so each side is straight. The sides are 3 gaps, 4 gaps and 5 gaps long. Put the corner of a book in the corner where the 3 side and the 4 side meet. It fits exactly.",
     "pic": {
      "k": "draw",
      "w": 130,
-     "h": 125,
+     "h": 96,
      "items": [
       [
-       "soft",
-       "M30 75h40v40h-40Z"
-      ],
-      [
-       "paper",
-       "M0 45h30v30h-30Z"
-      ],
-      [
-       "fill",
-       "M30 45L70 75L100 35L60 5Z"
-      ],
-      [
        "cut",
-       "M30 45V75H70Z"
+       "M25 15V75H105Z"
+      ],
+      [
+       "dark",
+       "M22.6 15a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0"
+      ],
+      [
+       "dark",
+       "M22.6 35a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0"
+      ],
+      [
+       "dark",
+       "M22.6 55a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0"
+      ],
+      [
+       "dark",
+       "M22.6 75a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0"
+      ],
+      [
+       "dark",
+       "M42.6 75a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0"
+      ],
+      [
+       "dark",
+       "M62.6 75a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0"
+      ],
+      [
+       "dark",
+       "M82.6 75a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0"
+      ],
+      [
+       "dark",
+       "M102.6 75a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0"
+      ],
+      [
+       "dark",
+       "M86.6 63a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0"
+      ],
+      [
+       "dark",
+       "M70.6 51a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0"
+      ],
+      [
+       "dark",
+       "M54.6 39a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0"
+      ],
+      [
+       "dark",
+       "M38.6 27a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0"
       ]
      ],
      "text": [
       [
-       50,
-       99,
-       "16"
-      ],
-      [
-       15,
-       64,
-       "9"
+       12,
+       48,
+       "3 gaps"
       ],
       [
        65,
-       44,
+       90,
+       "4 gaps"
+      ],
+      [
+       75,
+       40,
+       "5 gaps"
+      ],
+      [
+       34,
+       70,
+       "square corner"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Now find out why it works. On squared paper, draw a triangle with a square corner. One short side is 3 squares long and the other is 4 squares long. Draw a square on each short side, a 3 by 3 square and a 4 by 4 square. Count the small squares inside each. You get 9 and 16."
+   },
+   {
+    "t": "Draw a square on the long side too. It is slanted. Its sides are 5 squares long. So it has 5 × 5 = 25 small squares. Notice that 9 + 16 = 25. The picture shows all three squares.",
+    "pic": {
+     "k": "draw",
+     "w": 110,
+     "h": 125,
+     "items": [
+      [
+       "soft",
+       "M35 82L75 82L75 122L35 122Z"
+      ],
+      [
+       "paper",
+       "M35 82L35 52L5 52L5 82Z"
+      ],
+      [
+       "fill",
+       "M75 82L35 52L65 12L105 42Z"
+      ],
+      [
+       "cut",
+       "M35 82L75 82L35 52Z"
+      ]
+     ],
+     "text": [
+      [
+       55,
+       106,
+       "16"
+      ],
+      [
+       20,
+       71,
+       "9"
+      ],
+      [
+       70,
+       49,
        "25"
       ]
      ]
     }
    },
    {
-    "t": "Cut out the 9-square and the 16-square. Cut them into pieces and fit them onto the big slanted square. Do they cover it exactly? 9 + 16 = 25."
+    "t": "Now see why, by cutting. On squared paper draw a big square 7 squares wide and 7 tall. This is Picture A. Mark 3 squares along the top from the top-left corner. Mark 3 squares down the right side from the top-right corner. Mark 3 squares along the bottom from the bottom-right corner. Mark 3 squares up the left side from the bottom-left corner. Join the four marks in order with a ruler. You get a slanted square in the middle and 4 triangles in the corners. The slanted square has sides of 5.",
+    "pic": {
+     "k": "draw",
+     "w": 94,
+     "h": 104,
+     "items": [
+      [
+       "paper",
+       "M8 8L85 8L85 85L8 85Z"
+      ],
+      [
+       "soft",
+       "M8 8L41 8L8 52Z"
+      ],
+      [
+       "soft",
+       "M41 8L85 8L85 41Z"
+      ],
+      [
+       "soft",
+       "M85 41L85 85L52 85Z"
+      ],
+      [
+       "soft",
+       "M52 85L8 85L8 52Z"
+      ],
+      [
+       "fill",
+       "M41 8L85 41L52 85L8 52Z"
+      ],
+      [
+       "cut",
+       "M41 8L85 41L52 85L8 52Z"
+      ]
+     ],
+     "text": [
+      [
+       46.5,
+       50.5,
+       "25"
+      ],
+      [
+       46.5,
+       98,
+       "Picture A"
+      ]
+     ]
+    }
    },
    {
-    "t": "Test another triangle: short sides 6 and 8. How long is the long side? Measure, then check with squares.",
+    "t": "Draw a second 7 by 7 square. This is Picture B. In the top-left corner draw a 4 by 4 square. In the bottom-right corner draw a 3 by 3 square. Two rectangles are left over. Draw a diagonal in each one. You get 4 triangles.",
+    "pic": {
+     "k": "draw",
+     "w": 94,
+     "h": 104,
+     "items": [
+      [
+       "paper",
+       "M8 8L85 8L85 85L8 85Z"
+      ],
+      [
+       "fill",
+       "M8 8L52 8L52 52L8 52Z"
+      ],
+      [
+       "paper",
+       "M52 52L85 52L85 85L52 85Z"
+      ],
+      [
+       "soft",
+       "M52 8L85 8L52 52Z"
+      ],
+      [
+       "soft",
+       "M85 8L85 52L52 52Z"
+      ],
+      [
+       "soft",
+       "M8 52L52 52L8 85Z"
+      ],
+      [
+       "soft",
+       "M52 52L52 85L8 85Z"
+      ],
+      [
+       "cut",
+       "M8 8L52 8L52 52L8 52Z"
+      ],
+      [
+       "cut",
+       "M52 52L85 52L85 85L52 85Z"
+      ],
+      [
+       "cut",
+       "M85 8L52 52"
+      ],
+      [
+       "cut",
+       "M52 52L8 85"
+      ]
+     ],
+     "text": [
+      [
+       30,
+       34,
+       "16"
+      ],
+      [
+       68.5,
+       72.5,
+       "9"
+      ],
+      [
+       46.5,
+       98,
+       "Picture B"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Cut out the 4 triangles from Picture A. Place them on the 4 triangles in Picture B. They match exactly. Each one has short sides 3 and 4. See both pictures side by side.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 104,
+     "items": [
+      [
+       "paper",
+       "M8 8L85 8L85 85L8 85Z"
+      ],
+      [
+       "soft",
+       "M8 8L41 8L8 52Z"
+      ],
+      [
+       "soft",
+       "M41 8L85 8L85 41Z"
+      ],
+      [
+       "soft",
+       "M85 41L85 85L52 85Z"
+      ],
+      [
+       "soft",
+       "M52 85L8 85L8 52Z"
+      ],
+      [
+       "fill",
+       "M41 8L85 41L52 85L8 52Z"
+      ],
+      [
+       "cut",
+       "M41 8L85 41L52 85L8 52Z"
+      ],
+      [
+       "paper",
+       "M104 8L181 8L181 85L104 85Z"
+      ],
+      [
+       "fill",
+       "M104 8L148 8L148 52L104 52Z"
+      ],
+      [
+       "paper",
+       "M148 52L181 52L181 85L148 85Z"
+      ],
+      [
+       "soft",
+       "M148 8L181 8L148 52Z"
+      ],
+      [
+       "soft",
+       "M181 8L181 52L148 52Z"
+      ],
+      [
+       "soft",
+       "M104 52L148 52L104 85Z"
+      ],
+      [
+       "soft",
+       "M148 52L148 85L104 85Z"
+      ],
+      [
+       "cut",
+       "M104 8L148 8L148 52L104 52Z"
+      ],
+      [
+       "cut",
+       "M148 52L181 52L181 85L148 85Z"
+      ],
+      [
+       "cut",
+       "M181 8L148 52"
+      ],
+      [
+       "cut",
+       "M148 52L104 85"
+      ]
+     ],
+     "text": [
+      [
+       46.5,
+       50.5,
+       "25"
+      ],
+      [
+       46.5,
+       98,
+       "Picture A"
+      ],
+      [
+       126,
+       34,
+       "16"
+      ],
+      [
+       164.5,
+       72.5,
+       "9"
+      ],
+      [
+       142.5,
+       98,
+       "Picture B"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Both big squares are 49 squares. Each has the same 4 triangles, area 6 each. So what is left over must be the same. In Picture A it is the slanted square, 25. In Picture B it is the 16 and the 9. So 25 = 16 + 9. Write this on your paper."
+   },
+   {
+    "t": "Test another triangle. The short sides are 6 and 8. Work out the long side. Then measure it on squared paper to check.",
     "pic": {
      "k": "cards",
      "c": [
-      "6 x 6 = 36",
-      "8 x 8 = 64",
+      "6 × 6 = 36",
+      "8 × 8 = 64",
       "36 + 64 = ___",
       "long side: ___"
      ],
@@ -706,7 +3678,7 @@
     }
    }
   ],
-  "after": "Does the rule hold for a triangle with no square corner? Draw one and test. Try short sides 5 and 12. A mason today still checks a corner by measuring 3 feet, 4 feet and 5 feet. Why is one rule known by one person's name when many peoples found it? Who decides whose name goes on an idea?",
+  "after": "You can now make a square corner with a rope, and you know why the rule works for 3, 4 and 5. Next, try the short sides 5 and 12. What is the long side? Here is a question. Does the rule hold for a triangle with no square corner? Draw one and test it. Masons still check a corner by measuring 3, 4 and 5 of any unit. One rule is known by one person's name although many peoples found it. Who decides whose name goes on an idea?",
   "topics": [
    "math.shapes-2d",
    "math.length"
@@ -719,75 +3691,257 @@
  },
  {
   "id": "rhythm",
-  "name": "Counting rhythms",
+  "name": "Count the rhythms of a line",
   "level": 4,
-  "idea": "Each number in a famous pattern is the sum of the two before. The pattern was found by people counting the rhythms of poetry.",
-  "need": "your hands, paper, a pencil, small and long sticks or beads of two sizes",
-  "about": "A short beat lasts one count: clap. A long beat lasts two counts: clap and hold. In how many ways can you fill a line of music or poetry? Scholars of Sanskrit and Prakrit verse, Pingala, then Virahanka, then Hemachandra around 1150, worked this out, well before Fibonacci, whose name the numbers carry in most books.",
+  "idea": "Each number in a famous pattern is the sum of the two numbers before it. Indian scholars found it by counting the rhythms of poetry.",
+  "need": "your hands, paper, a pencil, about 20 short sticks and 10 long sticks, or beads in two sizes. A long stick is twice as long as a short one. About 30 minutes.",
+  "about": "In Sanskrit and Prakrit poetry a short beat lasts one count and a long beat lasts two counts. You will find every way to fill a line of 1, 2, 3, 4 and 5 counts, count them, and spot a pattern. Pingala wrote about this long ago, then Virahanka, and Hemachandra around 1150. This was well before Fibonacci, whose name the numbers carry in most books.",
   "cover": {
-   "k": "cards",
-   "c": [
-    "4 counts:",
-    "S S S S",
-    "L S S  /  S L S  /  S S L",
-    "L L"
+   "k": "draw",
+   "w": 110,
+   "h": 126,
+   "items": [
+    [
+     "paper",
+     "M8 8h12v14h-12Z"
+    ],
+    [
+     "paper",
+     "M22 8h12v14h-12Z"
+    ],
+    [
+     "paper",
+     "M36 8h12v14h-12Z"
+    ],
+    [
+     "paper",
+     "M50 8h12v14h-12Z"
+    ],
+    [
+     "paper",
+     "M8 30h12v14h-12Z"
+    ],
+    [
+     "paper",
+     "M22 30h12v14h-12Z"
+    ],
+    [
+     "fill",
+     "M36 30h26v14h-26Z"
+    ],
+    [
+     "paper",
+     "M8 52h12v14h-12Z"
+    ],
+    [
+     "fill",
+     "M22 52h26v14h-26Z"
+    ],
+    [
+     "paper",
+     "M50 52h12v14h-12Z"
+    ],
+    [
+     "fill",
+     "M8 74h26v14h-26Z"
+    ],
+    [
+     "paper",
+     "M36 74h12v14h-12Z"
+    ],
+    [
+     "paper",
+     "M50 74h12v14h-12Z"
+    ],
+    [
+     "fill",
+     "M8 96h26v14h-26Z"
+    ],
+    [
+     "fill",
+     "M36 96h26v14h-26Z"
+    ]
    ],
-   "wide": 1
+   "text": [
+    [
+     55,
+     120,
+     "4 counts: 5 ways"
+    ]
+   ]
   },
   "steps": [
    {
-    "t": "Learn the two beats. Short (S): one clap, one count. Long (L): one clap and a wave, two counts. Clap S S L. How many counts was that?"
+    "t": "Learn the two beats. A short beat, S, is one clap and lasts one count. A long beat, L, is one clap and a wave and lasts two counts. In Sanskrit these are called laghu and guru. Use a short stick for S and a long stick for L. Clap S S L. Count along: 1, 2, 3 and 4. How many counts is that? It is 4."
    },
    {
-    "t": "Fill 1 count: only S. That is 1 way. Fill 2 counts: S S, or L. That is 2 ways. Clap each one."
-   },
-   {
-    "t": "Fill 3 counts. Find every way, lay each out with short and long sticks, and clap it.",
+    "t": "Fill 1 count. Only one way works, S. Fill 2 counts. Two ways work, S S, or one L. Lay out each one with sticks and clap it. Write the numbers 1 and 2 on your paper.",
     "pic": {
      "k": "cards",
      "c": [
-      "S S S",
-      "S L",
-      "L S",
-      "3 ways"
+      "1 count: S",
+      "2 counts: S S, or L",
+      "1 count: 1 way",
+      "2 counts: 2 ways"
      ],
      "wide": 1
     }
    },
    {
-    "t": "Fill 4 counts. Be careful to find them all, and to count none twice.",
+    "t": "Fill 3 counts. Find every way. Lay each one out with sticks and clap it. Write them down. There are 3.",
+    "pic": {
+     "k": "draw",
+     "w": 100,
+     "h": 94,
+     "items": [
+      [
+       "paper",
+       "M8 8h12v14h-12Z"
+      ],
+      [
+       "paper",
+       "M22 8h12v14h-12Z"
+      ],
+      [
+       "paper",
+       "M36 8h12v14h-12Z"
+      ],
+      [
+       "paper",
+       "M8 30h12v14h-12Z"
+      ],
+      [
+       "fill",
+       "M22 30h26v14h-26Z"
+      ],
+      [
+       "fill",
+       "M8 52h26v14h-26Z"
+      ],
+      [
+       "paper",
+       "M36 52h12v14h-12Z"
+      ]
+     ],
+     "text": [
+      [
+       50.0,
+       90,
+       "3 counts: 3 ways"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Fill 4 counts. Find every way, and do not count any way twice. A good plan is to list the ways that begin with S, then the ways that begin with L. Check your list against the picture. There are 5.",
+    "pic": {
+     "k": "draw",
+     "w": 100,
+     "h": 138,
+     "items": [
+      [
+       "paper",
+       "M8 8h12v14h-12Z"
+      ],
+      [
+       "paper",
+       "M22 8h12v14h-12Z"
+      ],
+      [
+       "paper",
+       "M36 8h12v14h-12Z"
+      ],
+      [
+       "paper",
+       "M50 8h12v14h-12Z"
+      ],
+      [
+       "paper",
+       "M8 30h12v14h-12Z"
+      ],
+      [
+       "paper",
+       "M22 30h12v14h-12Z"
+      ],
+      [
+       "fill",
+       "M36 30h26v14h-26Z"
+      ],
+      [
+       "paper",
+       "M8 52h12v14h-12Z"
+      ],
+      [
+       "fill",
+       "M22 52h26v14h-26Z"
+      ],
+      [
+       "paper",
+       "M50 52h12v14h-12Z"
+      ],
+      [
+       "fill",
+       "M8 74h26v14h-26Z"
+      ],
+      [
+       "paper",
+       "M36 74h12v14h-12Z"
+      ],
+      [
+       "paper",
+       "M50 74h12v14h-12Z"
+      ],
+      [
+       "fill",
+       "M8 96h26v14h-26Z"
+      ],
+      [
+       "fill",
+       "M36 96h26v14h-26Z"
+      ]
+     ],
+     "text": [
+      [
+       50.0,
+       134,
+       "4 counts: 5 ways"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Your counts so far are 1, 2, 3 and 5. Guess the next number. Then fill 5 counts, find every way and check. Write each way. There should be 8.",
     "pic": {
      "k": "cards",
      "c": [
-      "S S S S",
-      "L S S  /  S L S  /  S S L",
-      "L L",
-      "5 ways"
+      "1 count: 1 way",
+      "2 counts: 2 ways",
+      "3 counts: 3 ways",
+      "4 counts: 5 ways",
+      "5 counts: ___ ways"
      ],
      "wide": 1
     }
    },
    {
-    "t": "Before you try 5 counts, look at your answers so far: 1, 2, 3, 5. Guess the next number. Then find every way and check."
-   },
-   {
-    "t": "Here is why it works. Every rhythm of 5 counts ends in S or in L. Take away a last S and a rhythm of 4 is left. Take away a last L and a rhythm of 3 is left. So the ways for 5 are the ways for 4 plus the ways for 3.",
+    "t": "Look for a reason. Every rhythm for 5 counts ends in S or in L. Take away the last S, and a rhythm for 4 counts is left. Take away the last L, and a rhythm for 3 counts is left. So the ways for 5 are the ways for 4 plus the ways for 3. 5 + 3 = 8. Use the same idea to fill the table. Add the two numbers just above each empty space.",
     "pic": {
      "k": "cards",
      "c": [
       "1 count: 1",
-      "2: 2",
-      "3: 3",
-      "4: 5",
-      "5: 8",
-      "6: ___",
-      "7: ___"
+      "2 counts: 2",
+      "3 counts: 3",
+      "4 counts: 5",
+      "5 counts: 8",
+      "6 counts: ___",
+      "7 counts: ___",
+      "8 counts: ___"
      ],
      "wide": 1
     }
    }
   ],
-  "after": "How many rhythms fill 8 counts? Count the spirals on a pine cone, a pineapple or the seed head of a sunflower, going one way and then the other. Which numbers do you get? Not every flower follows the pattern: count the petals on ten different flowers and see how many do.",
+  "after": "You can now count the rhythms for any number of counts by adding the two before. For 8 counts the answer is 34. Next, count the spirals on a pine cone, a pineapple or the head of a sunflower, going one way and then the other. You often get two neighbouring numbers from the pattern, such as 8 and 13. Here is a question. Not every flower follows the pattern. Count the petals on ten different flowers. How many follow it? Can you say why some do and some do not? Scientists still discuss why plants so often make these numbers.",
   "topics": [
    "math.patterns",
    "sci.sound"
@@ -799,103 +3953,750 @@
  },
  {
   "id": "solids",
-  "name": "Build the solids",
+  "name": "Build solids and count their corners",
   "level": 5,
-  "idea": "For any solid with flat faces and no holes, corners minus edges plus faces is always 2.",
-  "need": "a handful of chana or peas soaked overnight (or balls of clay), about fifty toothpicks or short sticks, paper, a pencil",
-  "about": "Soaked chana make perfect corner joints, and they dry rock hard by the next day. Build solid shapes, count their parts, and find a rule so simple and so deep that it took until 1750 for anyone to write it down.",
+  "idea": "For any solid with flat faces and no hole through it, corners minus edges plus faces is always 2.",
+  "need": "a handful of chana soaked overnight, or small balls of clay, about 40 toothpicks or short sticks, paper, a pencil. About 60 minutes. A grown-up should help with the sticks, which are sharp. Keep chana and small pieces away from children under five.",
+  "about": "Soaked chana are soft enough to push a stick into, and they dry hard by the next day. You will build solid shapes with sticks for edges and chana for corners. You will count their corners, edges and faces. Then you will find a rule that works for every solid you can build, until you make a solid with a hole. Leonhard Euler wrote the rule down in the 1750s. Descartes had noticed a related fact earlier.",
   "cover": {
    "k": "draw",
    "w": 190,
-   "h": 90,
+   "h": 100,
    "items": [
     [
      "cut",
-     "M40 12L12 72H68ZM40 12L46 50L12 72M46 50L68 72"
+     "M12 79.6L73.6 79.6"
     ],
     [
      "cut",
-     "M110 30H150V70H110ZM124 16H164V56H124ZM110 30L124 16M150 30L164 16M150 70L164 56M110 70L124 56"
+     "M73.6 79.6L48.4 60"
+    ],
+    [
+     "cut",
+     "M12 79.6L48.4 60"
+    ],
+    [
+     "cut",
+     "M12 79.6L40 18"
+    ],
+    [
+     "cut",
+     "M73.6 79.6L40 18"
+    ],
+    [
+     "cut",
+     "M48.4 60L40 18"
+    ],
+    [
+     "dark",
+     "M9.7 79.6a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0"
+    ],
+    [
+     "dark",
+     "M71.3 79.6a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0"
+    ],
+    [
+     "dark",
+     "M46.1 60a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0"
+    ],
+    [
+     "dark",
+     "M37.7 18a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0"
+    ],
+    [
+     "cut",
+     "M78 84.4L119.6 84.4"
+    ],
+    [
+     "cut",
+     "M78 84.4L78 42.8"
+    ],
+    [
+     "cut",
+     "M78 84.4L98.8 63.6"
+    ],
+    [
+     "cut",
+     "M119.6 84.4L119.6 42.8"
+    ],
+    [
+     "cut",
+     "M119.6 84.4L140.4 63.6"
+    ],
+    [
+     "cut",
+     "M78 42.8L119.6 42.8"
+    ],
+    [
+     "cut",
+     "M78 42.8L98.8 22"
+    ],
+    [
+     "cut",
+     "M119.6 42.8L140.4 22"
+    ],
+    [
+     "cut",
+     "M98.8 63.6L140.4 63.6"
+    ],
+    [
+     "cut",
+     "M98.8 63.6L98.8 22"
+    ],
+    [
+     "cut",
+     "M140.4 63.6L140.4 22"
+    ],
+    [
+     "cut",
+     "M98.8 22L140.4 22"
+    ],
+    [
+     "dark",
+     "M75.7 84.4a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0"
+    ],
+    [
+     "dark",
+     "M117.3 84.4a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0"
+    ],
+    [
+     "dark",
+     "M75.7 42.8a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0"
+    ],
+    [
+     "dark",
+     "M117.3 42.8a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0"
+    ],
+    [
+     "dark",
+     "M96.5 63.6a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0"
+    ],
+    [
+     "dark",
+     "M138.1 63.6a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0"
+    ],
+    [
+     "dark",
+     "M96.5 22a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0"
+    ],
+    [
+     "dark",
+     "M138.1 22a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0"
+    ],
+    [
+     "cut",
+     "M138 44L170 44"
+    ],
+    [
+     "cut",
+     "M170 44L186 30"
+    ],
+    [
+     "cut",
+     "M186 30L154 30"
+    ],
+    [
+     "cut",
+     "M154 30L138 44"
+    ],
+    [
+     "cut",
+     "M162 12L138 44"
+    ],
+    [
+     "cut",
+     "M162 12L170 44"
+    ],
+    [
+     "cut",
+     "M162 12L186 30"
+    ],
+    [
+     "cut",
+     "M162 12L154 30"
+    ],
+    [
+     "cut",
+     "M162 64L138 44"
+    ],
+    [
+     "cut",
+     "M162 64L170 44"
+    ],
+    [
+     "cut",
+     "M162 64L186 30"
+    ],
+    [
+     "cut",
+     "M162 64L154 30"
+    ],
+    [
+     "dark",
+     "M135.7 44a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0"
+    ],
+    [
+     "dark",
+     "M167.7 44a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0"
+    ],
+    [
+     "dark",
+     "M183.7 30a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0"
+    ],
+    [
+     "dark",
+     "M151.7 30a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0"
+    ],
+    [
+     "dark",
+     "M159.7 12a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0"
+    ],
+    [
+     "dark",
+     "M159.7 64a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0"
     ]
    ],
    "text": [
     [
      40,
-     88,
-     "4 faces"
+     94,
+     "4 triangles"
     ],
     [
-     136,
-     88,
-     "6 faces"
+     105,
+     94,
+     "cube"
+    ],
+    [
+     160,
+     94,
+     "8 triangles"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Build a solid from four triangles: three sticks in a triangle on the table, then three more rising to one chana on top. Count its corners, edges and faces.",
+    "t": "Build a solid from four triangles. Lay three sticks in a triangle on the table, with a chana at each corner. Push three more sticks into the chana, rising to meet at one chana on top. A face is a flat side. An edge is a stick. A corner is a chana. Count the corners, edges and faces. You should get 4, 6 and 4.",
     "pic": {
      "k": "draw",
-     "w": 190,
+     "w": 90,
      "h": 90,
      "items": [
       [
        "cut",
-       "M40 12L12 72H68ZM40 12L46 50L12 72M46 50L68 72"
+       "M14 81.6L75.6 81.6"
       ],
       [
        "cut",
-       "M110 30H150V70H110ZM124 16H164V56H124ZM110 30L124 16M150 30L164 16M150 70L164 56M110 70L124 56"
+       "M75.6 81.6L50.4 62"
+      ],
+      [
+       "cut",
+       "M14 81.6L50.4 62"
+      ],
+      [
+       "cut",
+       "M14 81.6L42 20"
+      ],
+      [
+       "cut",
+       "M75.6 81.6L42 20"
+      ],
+      [
+       "cut",
+       "M50.4 62L42 20"
+      ],
+      [
+       "dark",
+       "M11.7 81.6a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0"
+      ],
+      [
+       "dark",
+       "M73.3 81.6a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0"
+      ],
+      [
+       "dark",
+       "M48.1 62a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0"
+      ],
+      [
+       "dark",
+       "M39.7 20a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0"
       ]
      ],
      "text": [
       [
-       40,
-       88,
-       "4 faces"
-      ],
-      [
-       136,
-       88,
-       "6 faces"
+       45,
+       84,
+       "4 corners, 6 edges, 4 faces"
       ]
      ]
     }
    },
    {
-    "t": "Build a cube. Press on it gently: it wobbles. Press on the triangle solid: it holds firm. Why? Add slanting sticks to the cube until it stops wobbling."
+    "t": "Build a cube. Use 12 sticks of the same length and 8 chana. Press on it gently from the top. It wobbles. Press on the triangle solid. It stays firm. A triangle cannot change shape unless its sticks bend. Add one slanting stick across each face of the cube, 6 sticks in all. It stops wobbling. This is why bridges and cranes use triangles.",
+    "pic": {
+     "k": "draw",
+     "w": 110,
+     "h": 100,
+     "items": [
+      [
+       "cut",
+       "M14 90L62 90"
+      ],
+      [
+       "cut",
+       "M14 90L14 42"
+      ],
+      [
+       "cut",
+       "M14 90L38 66"
+      ],
+      [
+       "cut",
+       "M62 90L62 42"
+      ],
+      [
+       "cut",
+       "M62 90L86 66"
+      ],
+      [
+       "cut",
+       "M14 42L62 42"
+      ],
+      [
+       "cut",
+       "M14 42L38 18"
+      ],
+      [
+       "cut",
+       "M62 42L86 18"
+      ],
+      [
+       "cut",
+       "M38 66L86 66"
+      ],
+      [
+       "cut",
+       "M38 66L38 18"
+      ],
+      [
+       "cut",
+       "M86 66L86 18"
+      ],
+      [
+       "cut",
+       "M38 18L86 18"
+      ],
+      [
+       "dark",
+       "M11.7 90a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0"
+      ],
+      [
+       "dark",
+       "M59.7 90a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0"
+      ],
+      [
+       "dark",
+       "M11.7 42a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0"
+      ],
+      [
+       "dark",
+       "M59.7 42a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0"
+      ],
+      [
+       "dark",
+       "M35.7 66a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0"
+      ],
+      [
+       "dark",
+       "M83.7 66a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0"
+      ],
+      [
+       "dark",
+       "M35.7 18a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0"
+      ],
+      [
+       "dark",
+       "M83.7 18a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0"
+      ],
+      [
+       "red",
+       "M14 90L38 18"
+      ],
+      [
+       "red",
+       "M62 90L86 18"
+      ],
+      [
+       "red",
+       "M14 42L86 18"
+      ],
+      [
+       "red",
+       "M14 90L86 66"
+      ],
+      [
+       "red",
+       "M14 90L62 42"
+      ],
+      [
+       "red",
+       "M38 66L86 18"
+      ]
+     ],
+     "text": [
+      [
+       55,
+       94,
+       "one slanting stick on each face"
+      ]
+     ]
+    }
    },
    {
-    "t": "Build a solid from eight triangles: a square of sticks, with one chana above and one below, each joined to all four corners."
+    "t": "Build a solid from eight triangles. Make a square of four sticks and four chana. Put one more chana above the middle of the square, and another below it. Join each of these two chana to all four corners of the square with sticks. Count 6 corners, 12 edges and 8 faces.",
+    "pic": {
+     "k": "draw",
+     "w": 100,
+     "h": 110,
+     "items": [
+      [
+       "cut",
+       "M12 56.8L56.8 56.8"
+      ],
+      [
+       "cut",
+       "M56.8 56.8L79.2 37.2"
+      ],
+      [
+       "cut",
+       "M79.2 37.2L34.4 37.2"
+      ],
+      [
+       "cut",
+       "M34.4 37.2L12 56.8"
+      ],
+      [
+       "cut",
+       "M45.6 12L12 56.8"
+      ],
+      [
+       "cut",
+       "M45.6 12L56.8 56.8"
+      ],
+      [
+       "cut",
+       "M45.6 12L79.2 37.2"
+      ],
+      [
+       "cut",
+       "M45.6 12L34.4 37.2"
+      ],
+      [
+       "cut",
+       "M45.6 84.8L12 56.8"
+      ],
+      [
+       "cut",
+       "M45.6 84.8L56.8 56.8"
+      ],
+      [
+       "cut",
+       "M45.6 84.8L79.2 37.2"
+      ],
+      [
+       "cut",
+       "M45.6 84.8L34.4 37.2"
+      ],
+      [
+       "dark",
+       "M9.7 56.8a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0"
+      ],
+      [
+       "dark",
+       "M54.5 56.8a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0"
+      ],
+      [
+       "dark",
+       "M76.9 37.2a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0"
+      ],
+      [
+       "dark",
+       "M32.1 37.2a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0"
+      ],
+      [
+       "dark",
+       "M43.3 12a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0"
+      ],
+      [
+       "dark",
+       "M43.3 84.8a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0"
+      ]
+     ],
+     "text": [
+      [
+       50,
+       104,
+       "6 corners, 12 edges, 8 faces"
+      ]
+     ]
+    }
    },
    {
-    "t": "Count carefully and fill in the table. For each solid, work out corners minus edges plus faces.",
+    "t": "Count carefully for each solid. Then work out corners minus edges plus faces. For the cube, 8 - 12 + 6 = 2. Fill in the other two. What do you notice?",
     "pic": {
      "k": "cards",
      "c": [
       "4 triangles: 4 - 6 + 4 = ___",
-      "cube: 8 - 12 + 6 = ___",
+      "cube: 8 - 12 + 6 = 2",
       "8 triangles: 6 - 12 + 8 = ___"
      ],
      "wide": 1
     }
    },
    {
-    "t": "Now build any solid you like: a house with a roof, a pyramid on a square base, a tower. Predict the answer before you count."
+    "t": "Build a square pyramid. Make a square of four sticks. Add one chana above the middle and join it to the four corners. Predict the answer first. Count its corners, edges and faces, then check. The picture shows what to count. Write 5 - 8 + 5.",
+    "pic": {
+     "k": "draw",
+     "w": 100,
+     "h": 90,
+     "items": [
+      [
+       "cut",
+       "M12 58.8L56.8 58.8"
+      ],
+      [
+       "cut",
+       "M56.8 58.8L79.2 39.2"
+      ],
+      [
+       "cut",
+       "M79.2 39.2L34.4 39.2"
+      ],
+      [
+       "cut",
+       "M34.4 39.2L12 58.8"
+      ],
+      [
+       "cut",
+       "M45.6 14L12 58.8"
+      ],
+      [
+       "cut",
+       "M45.6 14L56.8 58.8"
+      ],
+      [
+       "cut",
+       "M45.6 14L79.2 39.2"
+      ],
+      [
+       "cut",
+       "M45.6 14L34.4 39.2"
+      ],
+      [
+       "dark",
+       "M9.7 58.8a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0"
+      ],
+      [
+       "dark",
+       "M54.5 58.8a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0"
+      ],
+      [
+       "dark",
+       "M76.9 39.2a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0"
+      ],
+      [
+       "dark",
+       "M32.1 39.2a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0"
+      ],
+      [
+       "dark",
+       "M43.3 14a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0"
+      ]
+     ],
+     "text": [
+      [
+       50,
+       86,
+       "a square pyramid"
+      ]
+     ]
+    }
    },
    {
-    "t": "Try to break the rule. Build a shape with a hole right through, like a thick picture frame: a small square inside a big square at the front, the same at the back, and sticks joining every corner to its partner, so that each face has four sides. What do you get?",
+    "t": "Try to break the rule. Build a solid with a hole right through it, like a triangle frame. Make two triangles of sticks and chana, one small inside one big, for the front. Make the same for the back. Join each front corner to the matching back corner, 6 sticks in all. Also join each big corner to the matching small corner on the front, and on the back. This gives 12 chana and 24 sticks. Count corners, edges and faces. The faces are 3 outside walls, 3 walls inside the hole, 3 on the front and 3 on the back. What do you get?",
+    "pic": {
+     "k": "draw",
+     "w": 150,
+     "h": 150,
+     "items": [
+      [
+       "cut",
+       "M14.2 97.5L81.8 97.5"
+      ],
+      [
+       "cut",
+       "M59.2 67.5L126.8 67.5"
+      ],
+      [
+       "cut",
+       "M108.6 57L93 30"
+      ],
+      [
+       "cut",
+       "M48 60L63.6 87"
+      ],
+      [
+       "cut",
+       "M81.8 97.5L63.6 87"
+      ],
+      [
+       "cut",
+       "M93 30L93 9"
+      ],
+      [
+       "cut",
+       "M77.4 57L108.6 57"
+      ],
+      [
+       "cut",
+       "M14.2 97.5L59.2 67.5"
+      ],
+      [
+       "cut",
+       "M77.4 57L32.4 87"
+      ],
+      [
+       "cut",
+       "M48 60L32.4 87"
+      ],
+      [
+       "cut",
+       "M126.8 67.5L93 9"
+      ],
+      [
+       "cut",
+       "M48 60L48 39"
+      ],
+      [
+       "cut",
+       "M81.8 97.5L48 39"
+      ],
+      [
+       "cut",
+       "M77.4 57L93 30"
+      ],
+      [
+       "cut",
+       "M108.6 57L63.6 87"
+      ],
+      [
+       "cut",
+       "M48 60L93 30"
+      ],
+      [
+       "cut",
+       "M14.2 97.5L32.4 87"
+      ],
+      [
+       "cut",
+       "M59.2 67.5L93 9"
+      ],
+      [
+       "cut",
+       "M32.4 87L63.6 87"
+      ],
+      [
+       "cut",
+       "M77.4 57L59.2 67.5"
+      ],
+      [
+       "cut",
+       "M108.6 57L126.8 67.5"
+      ],
+      [
+       "cut",
+       "M14.2 97.5L48 39"
+      ],
+      [
+       "cut",
+       "M48 39L93 9"
+      ],
+      [
+       "cut",
+       "M81.8 97.5L126.8 67.5"
+      ],
+      [
+       "dark",
+       "M45.7 39a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0"
+      ],
+      [
+       "dark",
+       "M90.7 9a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0"
+      ],
+      [
+       "dark",
+       "M11.9 97.5a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0"
+      ],
+      [
+       "dark",
+       "M56.9 67.5a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0"
+      ],
+      [
+       "dark",
+       "M79.5 97.5a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0"
+      ],
+      [
+       "dark",
+       "M124.5 67.5a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0"
+      ],
+      [
+       "dark",
+       "M45.7 60a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0"
+      ],
+      [
+       "dark",
+       "M90.7 30a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0"
+      ],
+      [
+       "dark",
+       "M30.1 87a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0"
+      ],
+      [
+       "dark",
+       "M75.1 57a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0"
+      ],
+      [
+       "dark",
+       "M61.3 87a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0"
+      ],
+      [
+       "dark",
+       "M106.3 57a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0"
+      ]
+     ],
+     "text": [
+      [
+       75,
+       144,
+       "a solid with a hole through it"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Write what you found. The ring gives 12 - 24 + 12 = 0, not 2. A hole through the solid changes the answer. So the rule is for solids with no hole.",
     "pic": {
      "k": "cards",
      "c": [
-      "my own solid: ___ - ___ + ___ = ___",
-      "solid with a hole: ___ - ___ + ___ = ___"
+      "my solid: ___ - ___ + ___ = ___",
+      "solid with a hole: 12 - 24 + 12 = 0"
      ],
      "wide": 1
     }
    }
   ],
-  "after": "Only five solids can be made where every face is the same shape with equal sides and every corner looks the same. You built three. The other two have 12 five-sided faces and 20 triangle faces. Can you build the 20-triangle one? Why are towers, cranes and bridges made of triangles, when rooms are made of squares?",
+  "after": "You can now count a solid's corners, edges and faces and check your count with a rule. Next, build the 20-triangle solid, which needs 12 chana and 30 sticks. Here is a question. Only five solids have the same shape for every face and look the same at every corner. You built three. The other two have 12 five-sided faces and 20 triangle faces. Do they follow the rule? Why are towers, cranes and bridges made of triangles, when rooms are made of squares? Why does a hole change the answer?",
   "topics": [
    "math.shapes-3d",
    "sci.forces"
@@ -906,128 +4707,539 @@
  },
  {
   "id": "onestroke",
-  "name": "One stroke",
+  "name": "Draw figures in one stroke",
   "level": 5,
-  "idea": "Whether a figure can be drawn without lifting the pencil depends only on how many corners have an odd number of lines.",
-  "need": "paper, a pencil, chalk for the ground",
-  "about": "Draw the whole figure without lifting your pencil and without going over any line twice. Some figures allow it and some never will, however long you try. Kolam artists have known which is which by hand for centuries, and in 1736 Leonhard Euler found the rule, starting a new branch of maths.",
+  "idea": "Whether you can draw a figure without lifting your pencil depends only on how many corners have an odd number of lines.",
+  "need": "paper, a pencil, chalk for the ground. About 30 minutes.",
+  "about": "You will try to draw figures in one stroke. You may not lift your pencil, and you may not draw any line twice. Some figures allow it and some never do, however long you try. By counting lines at the corners you will learn to tell which is which before you try. In 1736 Leonhard Euler found the rule while studying a puzzle about bridges, and it began a new part of maths.",
   "cover": {
    "k": "draw",
    "w": 190,
-   "h": 95,
+   "h": 100,
    "items": [
     [
      "cut",
-     "M20 85V45H60V85ZM20 45L40 20L60 45M20 85L60 45M20 45L60 85"
+     "M14 78L46 78"
     ],
     [
      "cut",
-     "M120 30C140 10 160 10 170 30M120 30C140 50 160 50 170 30M120 30V70M170 30L120 70M120 70H170"
+     "M46 78L46 46"
+    ],
+    [
+     "cut",
+     "M46 46L14 46"
+    ],
+    [
+     "cut",
+     "M14 46L14 78"
+    ],
+    [
+     "cut",
+     "M14 78L30 62"
+    ],
+    [
+     "cut",
+     "M30 62L46 46"
+    ],
+    [
+     "cut",
+     "M46 78L30 62"
+    ],
+    [
+     "cut",
+     "M30 62L14 46"
+    ],
+    [
+     "cut",
+     "M14 46L30 30"
+    ],
+    [
+     "cut",
+     "M30 30L46 46"
     ],
     [
      "dark",
-     "M117 30a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+     "M10.6 78a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0 -6.8 0"
     ],
     [
      "dark",
-     "M167 30a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+     "M42.6 78a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0 -6.8 0"
+    ],
+    [
+     "cut",
+     "M106 78L138 78"
+    ],
+    [
+     "cut",
+     "M138 78L138 46"
+    ],
+    [
+     "cut",
+     "M138 46L106 46"
+    ],
+    [
+     "cut",
+     "M106 46L106 78"
+    ],
+    [
+     "cut",
+     "M106 78L122 62"
+    ],
+    [
+     "cut",
+     "M122 62L138 46"
+    ],
+    [
+     "cut",
+     "M138 78L122 62"
+    ],
+    [
+     "cut",
+     "M122 62L106 46"
     ],
     [
      "dark",
-     "M117 70a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+     "M102.6 78a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0 -6.8 0"
+    ],
+    [
+     "dark",
+     "M134.6 78a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0 -6.8 0"
+    ],
+    [
+     "dark",
+     "M102.6 46a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0 -6.8 0"
+    ],
+    [
+     "dark",
+     "M134.6 46a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0 -6.8 0"
     ]
    ],
    "text": [
     [
-     40,
-     95,
+     46,
+     92,
      "can be done"
     ],
     [
-     146,
-     88,
-     "try it"
+     138,
+     92,
+     "cannot be done"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Try the house: a square with both slanting lines inside and a roof on top. Draw it in one stroke. If you fail, start from a different corner.",
+    "t": "Try the house. It is a square with both slanting lines inside and a roof on top. Draw it on paper in one stroke. Do not lift your pencil. Do not draw any line twice. If you get stuck, start again from a different corner. Try three times.",
     "pic": {
      "k": "draw",
-     "w": 190,
-     "h": 95,
+     "w": 100,
+     "h": 106,
      "items": [
       [
        "cut",
-       "M20 85V45H60V85ZM20 45L40 20L60 45M20 85L60 45M20 45L60 85"
+       "M20 86L66 86"
       ],
       [
        "cut",
-       "M120 30C140 10 160 10 170 30M120 30C140 50 160 50 170 30M120 30V70M170 30L120 70M120 70H170"
+       "M66 86L66 40"
+      ],
+      [
+       "cut",
+       "M66 40L20 40"
+      ],
+      [
+       "cut",
+       "M20 40L20 86"
+      ],
+      [
+       "cut",
+       "M20 86L43 63"
+      ],
+      [
+       "cut",
+       "M43 63L66 40"
+      ],
+      [
+       "cut",
+       "M66 86L43 63"
+      ],
+      [
+       "cut",
+       "M43 63L20 40"
+      ],
+      [
+       "cut",
+       "M20 40L43 17"
+      ],
+      [
+       "cut",
+       "M43 17L66 40"
       ],
       [
        "dark",
-       "M117 30a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+       "M16.6 86a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0 -6.8 0"
       ],
       [
        "dark",
-       "M167 30a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
-      ],
-      [
-       "dark",
-       "M117 70a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
-      ]
-     ],
-     "text": [
-      [
-       40,
-       95,
-       "can be done"
-      ],
-      [
-       146,
-       88,
-       "try it"
+       "M62.6 86a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0 -6.8 0"
       ]
      ]
     }
    },
    {
-    "t": "Which starting corners worked? Count the lines that meet at each corner of the house, and write the numbers on the drawing.",
+    "t": "Count the lines at each corner. A corner is where lines meet or end. Write the number beside each corner, as in the picture. The bottom corners have 3 lines. The top corners have 4. The middle has 4. The roof tip has 2. Numbers 1, 3 and 5 are odd. Numbers 2, 4 and 6 are even. The dark dots mark the corners with an odd number. There are two.",
+    "pic": {
+     "k": "draw",
+     "w": 100,
+     "h": 106,
+     "items": [
+      [
+       "cut",
+       "M20 86L66 86"
+      ],
+      [
+       "cut",
+       "M66 86L66 40"
+      ],
+      [
+       "cut",
+       "M66 40L20 40"
+      ],
+      [
+       "cut",
+       "M20 40L20 86"
+      ],
+      [
+       "cut",
+       "M20 86L43 63"
+      ],
+      [
+       "cut",
+       "M43 63L66 40"
+      ],
+      [
+       "cut",
+       "M66 86L43 63"
+      ],
+      [
+       "cut",
+       "M43 63L20 40"
+      ],
+      [
+       "cut",
+       "M20 40L43 17"
+      ],
+      [
+       "cut",
+       "M43 17L66 40"
+      ],
+      [
+       "dark",
+       "M16.6 86a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0 -6.8 0"
+      ],
+      [
+       "dark",
+       "M62.6 86a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0 -6.8 0"
+      ]
+     ],
+     "text": [
+      [
+       11,
+       96,
+       "3"
+      ],
+      [
+       75,
+       96,
+       "3"
+      ],
+      [
+       11,
+       34,
+       "4"
+      ],
+      [
+       75,
+       34,
+       "4"
+      ],
+      [
+       49.0,
+       57.0,
+       "4"
+      ],
+      [
+       49.0,
+       12.0,
+       "2"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Here is one way that works. Start at the bottom-left corner. Go along the floor to the bottom-right corner. Go up the right wall to the top-right corner, then up the roof to the tip. Go down the left roof to the top-left corner, and down the left wall to the bottom-left corner. Go up the slanting line to the middle, then to the top-right corner. Go along the top to the top-left corner, then down the slanting line to the middle, and on to the bottom-right corner. You end at the other odd corner."
+   },
+   {
+    "t": "Now try the square with both slanting lines and no roof. Draw it. Count the lines at each corner. The four corners have 3 lines each, and the middle has 4. Try to draw it in one stroke three times. It cannot be done.",
+    "pic": {
+     "k": "draw",
+     "w": 100,
+     "h": 90,
+     "items": [
+      [
+       "cut",
+       "M20 76L66 76"
+      ],
+      [
+       "cut",
+       "M66 76L66 30"
+      ],
+      [
+       "cut",
+       "M66 30L20 30"
+      ],
+      [
+       "cut",
+       "M20 30L20 76"
+      ],
+      [
+       "cut",
+       "M20 76L43 53"
+      ],
+      [
+       "cut",
+       "M43 53L66 30"
+      ],
+      [
+       "cut",
+       "M66 76L43 53"
+      ],
+      [
+       "cut",
+       "M43 53L20 30"
+      ],
+      [
+       "dark",
+       "M16.6 76a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0 -6.8 0"
+      ],
+      [
+       "dark",
+       "M62.6 76a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0 -6.8 0"
+      ],
+      [
+       "dark",
+       "M16.6 30a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0 -6.8 0"
+      ],
+      [
+       "dark",
+       "M62.6 30a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0 -6.8 0"
+      ]
+     ],
+     "text": [
+      [
+       11,
+       86,
+       "3"
+      ],
+      [
+       75,
+       86,
+       "3"
+      ],
+      [
+       11,
+       25,
+       "3"
+      ],
+      [
+       75,
+       25,
+       "3"
+      ],
+      [
+       49.0,
+       47.0,
+       "4"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Test three more figures. Draw each one. Count the lines at each corner. Count how many corners have an odd number. Then try to draw it in one stroke. Write what you find.",
     "pic": {
      "k": "cards",
      "c": [
-      "bottom corners: 3 lines each",
-      "top corners: 4 lines each",
-      "tip of the roof: 2 lines"
+      "star: odd corners ___, one stroke? ___",
+      "rectangle with one slanting line: odd corners ___, one stroke? ___",
+      "plus sign: odd corners ___, one stroke? ___"
      ],
      "wide": 1
     }
    },
    {
-    "t": "Try a plain square with both slanting lines, and no roof. Count the lines at each corner. Can you draw it in one stroke?"
-   },
-   {
-    "t": "Draw five figures of your own. For each, count the corners that have an odd number of lines, then test whether one stroke works.",
+    "t": "Here is the rule. If no corner is odd, you can do it, starting anywhere, and you end where you began. If exactly two corners are odd, you can do it, but you must start at one and end at the other. If more than two corners are odd, it cannot be done. Check the rule against your last step. The star has 0 odd corners, the rectangle has 2 and the plus sign has 4.",
     "pic": {
-     "k": "cards",
-     "c": [
-      "odd corners: 0, works? ___",
-      "odd corners: 2, works? ___",
-      "odd corners: 4, works? ___"
+     "k": "draw",
+     "w": 200,
+     "h": 100,
+     "items": [
+      [
+       "cut",
+       "M40 18L33.3 38.7"
+      ],
+      [
+       "cut",
+       "M40 18L46.7 38.7"
+      ],
+      [
+       "cut",
+       "M33.3 38.7L29.1 51.5"
+      ],
+      [
+       "cut",
+       "M11.5 38.7L29.1 51.5"
+      ],
+      [
+       "cut",
+       "M11.5 38.7L33.3 38.7"
+      ],
+      [
+       "cut",
+       "M29.1 51.5L40 59.5"
+      ],
+      [
+       "cut",
+       "M22.4 72.3L40 59.5"
+      ],
+      [
+       "cut",
+       "M22.4 72.3L29.1 51.5"
+      ],
+      [
+       "cut",
+       "M40 59.5L50.9 51.5"
+      ],
+      [
+       "cut",
+       "M57.6 72.3L50.9 51.5"
+      ],
+      [
+       "cut",
+       "M57.6 72.3L40 59.5"
+      ],
+      [
+       "cut",
+       "M50.9 51.5L46.7 38.7"
+      ],
+      [
+       "cut",
+       "M68.5 38.7L46.7 38.7"
+      ],
+      [
+       "cut",
+       "M68.5 38.7L50.9 51.5"
+      ],
+      [
+       "cut",
+       "M46.7 38.7L33.3 38.7"
+      ],
+      [
+       "cut",
+       "M100 70L148 70"
+      ],
+      [
+       "cut",
+       "M148 70L148 40"
+      ],
+      [
+       "cut",
+       "M148 40L100 40"
+      ],
+      [
+       "cut",
+       "M100 40L100 70"
+      ],
+      [
+       "cut",
+       "M100 70L148 40"
+      ],
+      [
+       "dark",
+       "M96.6 70a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0 -6.8 0"
+      ],
+      [
+       "dark",
+       "M144.6 40a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0 -6.8 0"
+      ],
+      [
+       "cut",
+       "M178 48L158 48"
+      ],
+      [
+       "cut",
+       "M178 48L198 48"
+      ],
+      [
+       "cut",
+       "M178 48L178 28"
+      ],
+      [
+       "cut",
+       "M178 48L178 68"
+      ],
+      [
+       "dark",
+       "M154.6 48a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0 -6.8 0"
+      ],
+      [
+       "dark",
+       "M194.6 48a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0 -6.8 0"
+      ],
+      [
+       "dark",
+       "M174.6 28a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0 -6.8 0"
+      ],
+      [
+       "dark",
+       "M174.6 68a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0 -6.8 0"
+      ]
      ],
-     "wide": 1
+     "text": [
+      [
+       40,
+       92,
+       "star"
+      ],
+      [
+       124,
+       92,
+       "rectangle and one slanting line"
+      ],
+      [
+       172,
+       92,
+       "plus sign"
+      ]
+     ]
     }
    },
    {
-    "t": "Here is the rule. No odd corners: it works, starting anywhere. Exactly two odd corners: it works, but only if you start at one and end at the other. More than two: it cannot be done."
+    "t": "Think about why. Every time your pencil goes through a corner, it uses two lines, one to come in and one to go out. So a corner you only pass through needs an even number of lines. Only the corner where you start and the corner where you stop can have an odd number. So at most two corners can be odd."
    },
    {
-    "t": "Think about why. Each time your pencil passes through a corner, it uses two lines: one in, one out. What must be true of a corner where you start or stop?"
+    "t": "Draw three figures of your own. Count the odd corners in each. Predict whether you can do it, and then try.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "odd corners: ___, I predict: ___, I tried: ___",
+      "odd corners: ___, I predict: ___, I tried: ___",
+      "odd corners: ___, I predict: ___, I tried: ___"
+     ],
+     "wide": 1
+    }
    }
   ],
-  "after": "Euler's puzzle was about a town with seven bridges joining four pieces of land: could a person cross each bridge once? Three pieces of land had 3 bridges and one had 5. What is the answer? Draw a kolam made of one closed line and count the lines at each crossing. Plan a walk around your neighbourhood that uses every lane once.",
+  "after": "You can now tell by counting whether a figure can be drawn in one stroke. Next, plan a walk around your neighbourhood that uses every lane once. Here is a question. Euler's puzzle was about a town with seven bridges joining four pieces of land. One piece had 5 bridges and three pieces had 3 each. Could a person cross every bridge exactly once? Use the rule. Many kolam are also drawn as one line that never lifts. Draw a kolam made of one closed line and count the lines at each crossing.",
   "topics": [
    "math.logic",
    "sci.order-chaos",
