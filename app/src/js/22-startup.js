@@ -710,6 +710,8 @@ document.addEventListener(
     const D = (fxSt().done[FXU.id] = fxSt().done[FXU.id] || {});
     D["man:" + b.dataset.id] = 1;
     D["sec:" + b.dataset.id] = 1;
+    // a game played counts on Today too: that game is not offered again
+    if (DATA.units?.[FXU.id]?.games?.some((g) => g.id === b.dataset.id)) triedSt().done["game:" + FXU.id + "|" + b.dataset.id] = today;
     fxStamp(FXU.id);
     save();
     b.textContent = "✔ Marked done";
@@ -944,23 +946,11 @@ document.addEventListener(
       fxHome();
       return;
     }
-    const sc = e.target.closest('[data-act="strmcrumb"]');
-    if (sc) {
+    const cr = e.target.closest("[data-crumb]");
+    if (cr) {
       e.preventDefault();
       e.stopPropagation();
-      ACT.strmcrumb(sc);
-      return;
-    }
-    const c = e.target.closest("[data-fxcr]");
-    if (c) {
-      e.preventDefault();
-      e.stopPropagation();
-      if (+c.dataset.fxcr === 0) {
-        if (tab === "today") ui.tday = null;
-        else ui.seg && (ui.seg.week = undefined);
-        render();
-        scrollTo(0, 0);
-      }
+      CRUMBGO[+cr.dataset.crumb]?.();
       return;
     }
     const b = e.target.closest("#backTop");

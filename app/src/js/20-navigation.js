@@ -463,39 +463,59 @@ function renderMain() {
 }
 /* onboarding progress reads as steps, not as something to swipe */
 /* topic chips: no "?" when a topic has no chapter number */
+// where the family is, as one trail on every screen: the tab, its section, then whatever is open on top.
+// Each part but the last is a button that goes back to that level; CRUMBGO holds what each one does.
+let CRUMBGO = [];
+function navTrail() {
+  const names = { today: "Today", week: "Plan", journey: "Progress", library: "Library", stream: "Streams", newunits: "New units" },
+    T = [],
+    leave = () => {
+      if (isPage()) ui.sheet = null;
+      ui.strmOpen = null;
+    },
+    root = (f) => ({
+      t: names[tab] || "Today",
+      go: () => {
+        leave();
+        ui.strm = null;
+        ui.tday = null;
+        f?.();
+        render();
+        scrollTo(0, 0);
+      },
+    }),
+    grouped = (G, L, cur, pick) => {
+      const g = G.find((x) => x[1].includes(cur));
+      if (!g) return;
+      T.push({ t: g[0], go: () => { leave(); pick(g[1][0]); render(); scrollTo(0, 0); } });
+      if (g[1].length > 1) T.push({ t: (L.find((x) => x[0] === cur) || [])[1] || "" });
+    };
+  if (isPage() && ui.sheet.mode === "profile") {
+    const k = PROF[ui.prof] ? ui.prof : WIDEMQ.matches ? "child" : "";
+    T.push({ t: "Profile", go: () => { ui.prof = ""; render(); scrollTo(0, 0); } });
+    if (k) T.push({ t: PROF[k][0] });
+    return T;
+  }
+  T.push(root());
+  if (tab === "today" && ui.tday && ui.tday !== today) T.push({ t: fmt(ui.tday) });
+  if (tab === "week") grouped(PLANTABS, SEGS.week, seg("week"), (v) => ((ui.seg = ui.seg || {}).week = v));
+  if (tab === "journey") T.push({ t: (SEGS.journey.find((x) => x[0] === seg("journey")) || [])[1] || "" });
+  if (tab === "library" && !isPage()) grouped(LIBTABS, LIBT, ui.lt || "topics", (v) => (ui.lt = v));
+  if (tab === "stream" && !isPage()) {
+    const tr = strmTrail();
+    T.length = 0;
+    tr.forEach((c, i) => T.push(i < tr.length - 1 ? { t: c.t, go: () => strmCrumb(c.s || "", c.l) } : { t: c.t }));
+  }
+  if (isPage()) T.push({ t: document.getElementById("sheetTitle")?.textContent || "" });
+  return T;
+}
 function fxCrumbs() {
   if (!ACC) return "";
-  if (ob) {
-    return "<b>Set up</b>";
-  }
-  const T = {
-      today: "Today",
-      week: "Plan",
-      journey: "Progress",
-      library: "Library",
-      stream: "Streams",
-      newunits: "New units",
-    },
-    parts = [T[tab] || "Today"];
-  if (tab === "today" && ui.tday && ui.tday !== today) parts.push(fmt(ui.tday));
-  if (tab === "stream") {
-    const tr = strmTrail();
-    if (tr.length < 2) return "";
-    return tr
-      .map((c, i) =>
-        i < tr.length - 1
-          ? `<button class="fxcr" data-act="strmcrumb" data-s="${esc(c.s || "")}" data-l="${c.l || ""}">${esc(c.t)}</button><i>›</i>`
-          : `<b>${esc(c.t)}</b>`,
-      )
-      .join("");
-  }
-  if (parts.filter(Boolean).length < 2) return ""; // a main tab on its own is already marked in the tab bar
-  return parts
-    .filter(Boolean)
-    .map((p, i, a) =>
-      i < a.length - 1 ? `<button class="fxcr" data-fxcr="${i}">${esc(p)}</button><i>›</i>` : `<b>${esc(p)}</b>`,
-    )
-    .join("");
+  if (ob) return "<b>Set up</b>";
+  const T = navTrail().filter((c) => c.t);
+  if (T.length < 2) return "";
+  CRUMBGO = T.map((c) => c.go);
+  return T.map((c, i) => (i < T.length - 1 ? `<button class="fxcr" data-crumb="${i}">${esc(c.t)}</button><i>›</i>` : `<b>${esc(c.t)}</b>`)).join("");
 }
 function fxWay() {
   const w = document.querySelector("header.top .wrap");

@@ -948,6 +948,14 @@ function strmPage(B, o) {
 // the five levels to choose from, in a stream and in Trivia
 const strmLevelBar = (lv) =>
   `<div class="strmlv"><b>Level</b><div class="seg">${[1, 2, 3, 4, 5].map((l) => `<button aria-pressed="${l === lv}" aria-label="Level ${l}" data-act="strmlvl" data-l="${l}">${l}</button>`).join("")}</div></div>`;
+// a step back up the trail in Streams: to the list of streams, a stream, or a stream's level
+function strmCrumb(key, level) {
+  ui.strmOpen = null;
+  ui.strm = key || null;
+  if (level) ui.strmLvl = +level;
+  render();
+  scrollTo(0, 0);
+}
 // where the child is in Streams, as a trail: Streams > a stream > its level > the activity (each but the last is a button)
 function strmTrail() {
   const B = strmItems().find((b) => b.id === ui.strmOpen),
@@ -995,13 +1003,6 @@ Object.assign(ACT, {
     navPush();
     ui.strm = b.dataset.k;
     sfx("tap");
-    render();
-    scrollTo(0, 0);
-  },
-  strmcrumb(b) {
-    ui.strmOpen = null;
-    ui.strm = b.dataset.s || null;
-    if (b.dataset.l) ui.strmLvl = +b.dataset.l;
     render();
     scrollTo(0, 0);
   },
