@@ -54,7 +54,7 @@
 - **Gluon**: A gluon is a particle that carries the strong force between quarks. *e.g.* Part of the spin of a proton is thought to come from its gluons.
 - **Radius**: The radius is the distance from the centre of a round thing to its edge, and for an atom it is only a rough number. *e.g.* A proton has a radius of about 0.84 femtometres.
 - **Femtometre**: A femtometre is one millionth of a billionth of a metre, used for the width of a nucleus. *e.g.* A proton is a bit less than 1 femtometre in radius.
-- **Nanometre**: A nanometre is one billionth of a metre, or a millionth of a millimetre. *e.g.* Red light has a wavelength of about 656 nanometres.
+- **Nanometre**: A nanometre is one billionth of a metre, or a millionth of a millimetre. *e.g.* Red light from hydrogen has a wavelength of 656 nanometres.
 - **Wavelength**: The wavelength is the length of one full wave, and for light it sets the colour. *e.g.* Red light has a longer wavelength than violet light.
 - **Radioactive**: A radioactive atom has a nucleus that can change by itself and send out rays or particles. *e.g.* Carbon-14 is radioactive, and carbon-12 is not.
 - **Radiation**: Radiation is energy that travels out from a source, such as light or the rays from an unstable nucleus. *e.g.* A radioactive atom gives out radiation when its nucleus changes.
@@ -452,7 +452,7 @@ Nobody answered. Rukmini poured the beads back into their bowls and began counti
   - Ask: What changed and what stayed the same? (good: One electron left. The protons stayed at 11, so it is still sodium, now with one electron's worth of positive charge.)
   - Note: The sodium atom is now a sodium ion, Na+. The number of protons stayed 11, so it is still sodium.
 - **s6 (3 min)**  
-  *Parent does:* Measure the length of your longest room or a corridor with a tape. Aim for about 8 metres, or use what you have. Write the length in millimetres. Divide it by 100,000 on a calculator. This is the width of a proton if the whole hydrogen atom is stretched across that length.  
+  *Parent does:* Measure the length of your longest room or a corridor with a tape. Aim for about 8 metres, or use what you have. Write the length in millimetres. Divide it by 1 lakh (100,000) on a calculator. This is the width of a proton if the whole hydrogen atom is stretched across that length.  
   *Parent says:* A hydrogen atom is about 100,000 times wider than its proton. Stretch the atom across this hall. Divide the length in millimetres by 100,000 to get the width of the proton.  
   *Child mode:* Measure the hall in millimetres. Divide by 100,000. That is the width of the proton.
   - Ask: Before you measure the hair, guess: is the proton thicker or thinner than a hair? (good: About the same or a little thinner. In an 8 metre hall it is about as thick as a hair.)

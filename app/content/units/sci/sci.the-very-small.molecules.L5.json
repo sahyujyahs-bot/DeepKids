@@ -781,291 +781,345 @@
  "terms": [
   {
    "term": "Molecule",
-   "meaning": "A group of atoms joined together that acts as one piece.",
+   "meaning": "A molecule is a group of atoms joined together that moves about as one piece.",
    "example": "Two hydrogen atoms and one oxygen atom join to make one water molecule.",
    "art": "A simple labelled picture for the word 'Molecule': Two hydrogen atoms and one oxygen atom join to make one water molecule."
   },
   {
    "term": "Atom",
-   "meaning": "A tiny piece of matter. Atoms join to make molecules.",
+   "meaning": "An atom is a tiny piece of matter, and atoms join to make molecules.",
    "example": "Methane holds one carbon atom and four hydrogen atoms.",
    "art": "A simple labelled picture for the word 'Atom': Methane holds one carbon atom and four hydrogen atoms."
   },
   {
    "term": "Electric charge",
-   "meaning": "A push or a pull between things without touching. There are two kinds, positive and negative. Different kinds pull together and the same kinds push apart.",
+   "meaning": "Electric charge is what makes some things push or pull each other without touching, and the same kinds push apart while different kinds pull together.",
    "example": "A rubbed plastic pen picks up small bits of paper by charge.",
    "art": "A simple labelled picture for the word 'Electric charge': A rubbed plastic pen picks up small bits of paper by charge."
   },
   {
-   "term": "Valence electron",
-   "meaning": "An electron in the outermost layer of an atom. It is the kind that makes bonds.",
-   "example": "A carbon atom has four valence electrons, so it makes four bonds.",
-   "art": "A simple labelled picture for the word 'Valence electron': A carbon atom has four valence electrons, so it makes four bonds."
+   "term": "Proton",
+   "meaning": "A proton is a piece in the centre of an atom that carries positive charge.",
+   "example": "Each hydrogen atom has one proton in its centre.",
+   "art": "A simple labelled picture for the word 'Proton': Each hydrogen atom has one proton in its centre."
   },
   {
-   "term": "Quantum rules",
-   "meaning": "The rules of the very small world, where energy comes in small packets and not in smooth amounts.",
-   "example": "Quantum rules say how electrons settle round the nuclei in a molecule.",
-   "art": "A simple labelled picture for the word 'Quantum rules': Quantum rules say how electrons settle round the nuclei in a molecule."
+   "term": "Particle",
+   "meaning": "A particle is a very small piece of matter, such as an electron or an atom.",
+   "example": "In tunnelling, a particle passes through a barrier it cannot climb.",
+   "art": "A simple labelled picture for the word 'Particle': In tunnelling, a particle passes through a barrier it cannot climb."
   },
   {
    "term": "Electron",
-   "meaning": "A very light piece of an atom with negative charge. Electrons make the bonds between atoms.",
+   "meaning": "An electron is a very light piece of an atom with negative charge, and electrons make the bonds between atoms.",
    "example": "In a bond, two atoms share a pair of electrons.",
    "art": "A simple labelled picture for the word 'Electron': In a bond, two atoms share a pair of electrons."
   },
   {
    "term": "Bond",
-   "meaning": "A link between two atoms, made by a pair of electrons that both atoms share.",
+   "meaning": "A bond is one pair of electrons shared by two atoms, which holds them together.",
    "example": "In methane, four bonds join one carbon atom to four hydrogen atoms.",
    "art": "A simple labelled picture for the word 'Bond': In methane, four bonds join one carbon atom to four hydrogen atoms."
   },
   {
+   "term": "Valence electron",
+   "meaning": "A valence electron is an electron in the outer layer of an atom, the kind that makes bonds.",
+   "example": "A carbon atom has four valence electrons, so it makes four bonds.",
+   "art": "A simple labelled picture for the word 'Valence electron': A carbon atom has four valence electrons, so it makes four bonds."
+  },
+  {
    "term": "Electron group",
-   "meaning": "Either a bond to another atom, or a lone pair. All groups carry the same kind of charge, so they push each other apart.",
+   "meaning": "An electron group is a bond to another atom or a lone pair, and the groups push each other apart.",
    "example": "Methane has four electron groups round its carbon atom.",
    "art": "A simple labelled picture for the word 'Electron group': Methane has four electron groups round its carbon atom."
   },
   {
    "term": "Lone pair",
-   "meaning": "A pair of electrons on an atom that is not used in a bond. It takes room and pushes harder than a bond.",
+   "meaning": "A lone pair is a pair of electrons on an atom that is not used in a bond, and it pushes harder than a bond does.",
    "example": "Water has two lone pairs on its oxygen atom.",
    "art": "A simple labelled picture for the word 'Lone pair': Water has two lone pairs on its oxygen atom."
   },
   {
+   "term": "Double bond",
+   "meaning": "A double bond is two pairs of electrons shared between the same two atoms, and it counts as one group.",
+   "example": "Carbon dioxide has two double bonds.",
+   "art": "A simple labelled picture for the word 'Double bond': Carbon dioxide has two double bonds."
+  },
+  {
    "term": "Tetrahedron",
-   "meaning": "A shape with four faces that are triangles. Four groups spread apart settle at its corners.",
+   "meaning": "A tetrahedron is a pyramid with four faces that are triangles, and four groups spread apart settle at its corners.",
    "example": "Methane's four hydrogen atoms sit at the corners of a tetrahedron.",
    "art": "A simple labelled picture for the word 'Tetrahedron': Methane's four hydrogen atoms sit at the corners of a tetrahedron."
   },
   {
    "term": "Angle",
-   "meaning": "How wide two lines open from the point where they meet.",
-   "example": "The two bonds in water open about 104.5 degrees.",
-   "art": "A simple labelled picture for the word 'Angle': The two bonds in water open about 104.5 degrees."
+   "meaning": "An angle tells how wide two lines open from the point where they meet.",
+   "example": "The two bonds in water open to an angle of 104.5 degrees.",
+   "art": "A simple labelled picture for the word 'Angle': The two bonds in water open to an angle of 104.5 degrees."
   },
   {
    "term": "Degree",
-   "meaning": "A small unit for measuring an angle. A full turn is 360 degrees.",
+   "meaning": "A degree is a small unit for measuring an angle, and a full turn is 360 degrees.",
    "example": "A straight line is 180 degrees, half a turn.",
    "art": "A simple labelled picture for the word 'Degree': A straight line is 180 degrees, half a turn."
   },
   {
+   "term": "Methane",
+   "meaning": "Methane is a gas whose molecule has one carbon atom joined to four hydrogen atoms.",
+   "example": "Methane is the gas made in a gobar-gas plant.",
+   "art": "A simple labelled picture for the word 'Methane': Methane is the gas made in a gobar-gas plant."
+  },
+  {
+   "term": "Ammonia",
+   "meaning": "Ammonia is a sharp-smelling gas whose molecule has one nitrogen atom joined to three hydrogen atoms.",
+   "example": "Some cleaning liquids give off ammonia.",
+   "art": "A simple labelled picture for the word 'Ammonia': Some cleaning liquids give off ammonia."
+  },
+  {
+   "term": "Carbon dioxide",
+   "meaning": "Carbon dioxide is a gas whose molecule has one carbon atom and two oxygen atoms in a straight line.",
+   "example": "You breathe out carbon dioxide.",
+   "art": "A simple labelled picture for the word 'Carbon dioxide': You breathe out carbon dioxide."
+  },
+  {
+   "term": "Hydrogen bond",
+   "meaning": "A hydrogen bond is the clinging of one water molecule's positive side to another's negative side.",
+   "example": "Hydrogen bonds hold the molecules of liquid water close, so water is a liquid and carbon dioxide is a gas.",
+   "art": "A simple labelled picture for the word 'Hydrogen bond': Hydrogen bonds hold the molecules of liquid water close, so water is a liquid and carbon dioxide is a gas."
+  },
+  {
+   "term": "Buckminsterfullerene",
+   "meaning": "Buckminsterfullerene is a molecule of 60 carbon atoms joined in a hollow ball like a football.",
+   "example": "It has 12 five-sided rings and 20 six-sided rings.",
+   "art": "A simple labelled picture for the word 'Buckminsterfullerene': It has 12 five-sided rings and 20 six-sided rings."
+  },
+  {
+   "term": "Graphene",
+   "meaning": "Graphene is a single flat sheet of carbon atoms in six-sided rings.",
+   "example": "A pencil lead is made of many sheets of graphene stacked together.",
+   "art": "A simple labelled picture for the word 'Graphene': A pencil lead is made of many sheets of graphene stacked together."
+  },
+  {
+   "term": "Nanotube",
+   "meaning": "A nanotube is a sheet of carbon atoms rolled into a tube.",
+   "example": "A carbon nanotube is far thinner than a hair.",
+   "art": "A simple labelled picture for the word 'Nanotube': A carbon nanotube is far thinner than a hair."
+  },
+  {
+   "term": "Mirror image",
+   "meaning": "Two shapes are mirror images when one looks like the other seen in a mirror, and no turning makes one into the other.",
+   "example": "Your left hand and your right hand are mirror images.",
+   "art": "A simple labelled picture for the word 'Mirror image': Your left hand and your right hand are mirror images."
+  },
+  {
+   "term": "Vibration",
+   "meaning": "A vibration is a quick back-and-forth movement, and the atoms in a molecule vibrate all the time.",
+   "example": "The bond between oxygen and hydrogen in water vibrates about a hundred trillion times a second.",
+   "art": "A simple labelled picture for the word 'Vibration': The bond between oxygen and hydrogen in water vibrates about a hundred trillion times a second."
+  },
+  {
+   "term": "Quantum tunnelling",
+   "meaning": "Tunnelling is a way that a very small piece can pass through a barrier that it seems to have too little energy to climb.",
+   "example": "A nitrogen atom in ammonia passes through the flat triangle of hydrogens.",
+   "art": "A simple labelled picture for the word 'Quantum tunnelling': A nitrogen atom in ammonia passes through the flat triangle of hydrogens."
+  },
+  {
+   "term": "Quantum rules",
+   "meaning": "The quantum rules are the rules of the very small world, where energy comes in small packets and not in smooth amounts.",
+   "example": "Quantum rules say how electrons settle round the nuclei in a molecule.",
+   "art": "A simple labelled picture for the word 'Quantum rules': Quantum rules say how electrons settle round the nuclei in a molecule."
+  },
+  {
    "term": "Nanometre",
-   "meaning": "A length of one billionth of a metre, or a millionth of a millimetre.",
+   "meaning": "A nanometre is one billionth of a metre, or a millionth of a millimetre.",
    "example": "A bond between carbon and hydrogen is about 0.11 nanometres long.",
    "art": "A simple labelled picture for the word 'Nanometre': A bond between carbon and hydrogen is about 0.11 nanometres long."
   },
   {
+   "term": "Micrometre",
+   "meaning": "A micrometre is a thousandth of a millimetre, about the width of a small bacterium.",
+   "example": "A protein wanders across 1 micrometre in about 0.05 second.",
+   "art": "A simple labelled picture for the word 'Micrometre': A protein wanders across 1 micrometre in about 0.05 second."
+  },
+  {
    "term": "Femtosecond",
-   "meaning": "A time of one millionth of a billionth of a second.",
+   "meaning": "A femtosecond is one millionth of a billionth of a second.",
    "example": "A bond breaks in a few hundred femtoseconds.",
    "art": "A simple labelled picture for the word 'Femtosecond': A bond breaks in a few hundred femtoseconds."
   },
   {
    "term": "Picosecond",
-   "meaning": "A time of one millionth of a millionth of a second.",
+   "meaning": "A picosecond is one millionth of a millionth of a second.",
    "example": "A hydrogen bond in liquid water lasts about a picosecond.",
    "art": "A simple labelled picture for the word 'Picosecond': A hydrogen bond in liquid water lasts about a picosecond."
   },
   {
-   "term": "Mean free path",
-   "meaning": "The distance a molecule travels before its next bump.",
-   "example": "An air molecule goes about 70 nanometres before the next bump.",
-   "art": "A simple labelled picture for the word 'Mean free path': An air molecule goes about 70 nanometres before the next bump."
-  },
-  {
-   "term": "Collision",
-   "meaning": "A bump in which two molecules meet and push each other.",
-   "example": "An air molecule has about 7 billion collisions in a second.",
-   "art": "A simple labelled picture for the word 'Collision': An air molecule has about 7 billion collisions in a second."
-  },
-  {
-   "term": "Activation energy",
-   "meaning": "The energy a bump must carry for two molecules to react. Think of it as the height of a hill that the molecules must climb.",
-   "example": "A hill of 50 kilojoules lets only a few bumps in a billion count.",
-   "art": "A simple labelled picture for the word 'Activation energy': A hill of 50 kilojoules lets only a few bumps in a billion count."
-  },
-  {
-   "term": "Kilojoule",
-   "meaning": "A unit for measuring energy. A thousand joules.",
-   "example": "A teaspoon of sugar holds about 17 kilojoules of food energy.",
-   "art": "A simple labelled picture for the word 'Kilojoule': A teaspoon of sugar holds about 17 kilojoules of food energy."
-  },
-  {
-   "term": "Mole",
-   "meaning": "A very large count of molecules, about 6 followed by 23 zeros, used so that chemists can weigh them.",
-   "example": "Chemists give the hill of a reaction in kilojoules for each mole.",
-   "art": "A simple labelled picture for the word 'Mole': Chemists give the hill of a reaction in kilojoules for each mole."
-  },
-  {
-   "term": "Reaction",
-   "meaning": "A change in which atoms swap partners and new molecules form.",
-   "example": "Baking soda and lemon juice react and give off carbon dioxide gas.",
-   "art": "A simple labelled picture for the word 'Reaction': Baking soda and lemon juice react and give off carbon dioxide gas."
-  },
-  {
-   "term": "Protein",
-   "meaning": "A long chain of amino acids that folds into one shape. The shape decides what the protein does.",
-   "example": "Egg white is mostly protein.",
-   "art": "A simple labelled picture for the word 'Protein': Egg white is mostly protein."
-  },
-  {
-   "term": "Amino acid",
-   "meaning": "One of the small pieces that are joined in a chain to make a protein.",
-   "example": "A protein can have from 50 to many thousands of amino acids.",
-   "art": "A simple labelled picture for the word 'Amino acid': A protein can have from 50 to many thousands of amino acids."
-  },
-  {
-   "term": "Enzyme",
-   "meaning": "A protein that makes one reaction go faster by holding the molecules in a pocket the right way round.",
-   "example": "An enzyme in saliva breaks starch into sugars.",
-   "art": "A simple labelled picture for the word 'Enzyme': An enzyme in saliva breaks starch into sugars."
-  },
-  {
-   "term": "Receptor",
-   "meaning": "A protein in a cell that a molecule can fit into, so the cell gets a message.",
-   "example": "Smell molecules fit receptors in the nose.",
-   "art": "A simple labelled picture for the word 'Receptor': Smell molecules fit receptors in the nose."
-  },
-  {
-   "term": "Sensor",
-   "meaning": "A part of a living body that opens or changes when it meets a certain signal, such as heat, cold, touch or a certain molecule.",
-   "example": "Your tongue and skin hold sensors that open in heat.",
-   "art": "A simple labelled picture for the word 'Sensor': Your tongue and skin hold sensors that open in heat."
-  },
-  {
-   "term": "Retinal",
-   "meaning": "A molecule in the eye, made from vitamin A, that straightens when one packet of light hits it.",
-   "example": "The change of shape of retinal starts the message that you saw light.",
-   "art": "A simple labelled picture for the word 'Retinal': The change of shape of retinal starts the message that you saw light."
-  },
-  {
-   "term": "Vitamin A",
-   "meaning": "A food part the body needs to make retinal. It comes from orange fruits and green leaves.",
-   "example": "Papaya, mango and drumstick leaves hold vitamin A.",
-   "art": "A simple labelled picture for the word 'Vitamin A': Papaya, mango and drumstick leaves hold vitamin A."
-  },
-  {
-   "term": "Capsaicin",
-   "meaning": "The molecule in chillies that fits a heat sensor.",
-   "example": "Capsaicin dissolves in fat, which is why curd eases the burn.",
-   "art": "A simple labelled picture for the word 'Capsaicin': Capsaicin dissolves in fat, which is why curd eases the burn."
-  },
-  {
-   "term": "Menthol",
-   "meaning": "The molecule in mint that fits a cold sensor.",
-   "example": "Mint feels cool because menthol opens a sensor that opens in cold air.",
-   "art": "A simple labelled picture for the word 'Menthol': Mint feels cool because menthol opens a sensor that opens in cold air."
-  },
-  {
-   "term": "Diffusion",
-   "meaning": "The slow spreading of molecules as they are bumped about.",
-   "example": "A drop of scent takes minutes to reach the other side of a still room.",
-   "art": "A simple labelled picture for the word 'Diffusion': A drop of scent takes minutes to reach the other side of a still room."
-  },
-  {
-   "term": "Random walk",
-   "meaning": "A wandering path made of many small moves, each in a chance direction.",
-   "example": "A molecule bumped about in water follows a random walk.",
-   "art": "A simple labelled picture for the word 'Random walk': A molecule bumped about in water follows a random walk."
-  },
-  {
-   "term": "Simulation",
-   "meaning": "A computer model that follows what its rules predict. It must be checked against an experiment.",
-   "example": "A weather forecast is a simulation.",
-   "art": "A simple labelled picture for the word 'Simulation': A weather forecast is a simulation."
+   "term": "Time",
+   "meaning": "Time is a word for how long things take and in what order they happen, and science has no final answer on what time is.",
+   "example": "A reaction takes a few hundred femtoseconds, and a fold takes about a second.",
+   "art": "A simple labelled picture for the word 'Time': A reaction takes a few hundred femtoseconds, and a fold takes about a second."
   },
   {
    "term": "Infrared",
-   "meaning": "Light with a longer wavelength than red, which we cannot see but can feel as heat.",
+   "meaning": "Infrared is light with a longer wavelength than red, which we cannot see but can feel as heat.",
    "example": "Infrared light is soaked up by a molecule at the pitch of each of its wiggles.",
    "art": "A simple labelled picture for the word 'Infrared': Infrared light is soaked up by a molecule at the pitch of each of its wiggles."
   },
   {
-   "term": "Cryo-electron microscopy",
-   "meaning": "A way of finding a molecule's shape by freezing it very fast and firing electrons through it.",
-   "example": "Cryo-electron microscopes are used at the National Centre for Biological Sciences in Bengaluru.",
-   "art": "A simple labelled picture for the word 'Cryo-electron microscopy': Cryo-electron microscopes are used at the National Centre for Biological Sciences in Bengaluru."
-  },
-  {
-   "term": "Buckminsterfullerene",
-   "meaning": "A molecule of 60 carbon atoms joined in a hollow ball like a football.",
-   "example": "It has 12 five-sided rings and 20 six-sided rings.",
-   "art": "A simple labelled picture for the word 'Buckminsterfullerene': It has 12 five-sided rings and 20 six-sided rings."
-  },
-  {
    "term": "X-ray",
-   "meaning": "A kind of light with a very short wavelength that can pass through soft things and shows the positions of atoms in a crystal.",
+   "meaning": "An X-ray is light with a very short wavelength that can show the positions of atoms in a crystal.",
    "example": "X-rays scattered by a crystal tell where its atoms are.",
    "art": "A simple labelled picture for the word 'X-ray': X-rays scattered by a crystal tell where its atoms are."
   },
   {
    "term": "Crystal",
-   "meaning": "A solid whose atoms or molecules sit in a regular pattern.",
+   "meaning": "A crystal is a solid whose atoms or molecules sit in a regular pattern.",
    "example": "A grain of salt is a crystal.",
    "art": "A simple labelled picture for the word 'Crystal': A grain of salt is a crystal."
   },
   {
+   "term": "Cryo-electron microscopy",
+   "meaning": "Cryo-electron microscopy finds a molecule's shape by freezing it very fast and firing electrons through it.",
+   "example": "Cryo-electron microscopes are used at the National Centre for Biological Sciences in Bengaluru.",
+   "art": "A simple labelled picture for the word 'Cryo-electron microscopy': Cryo-electron microscopes are used at the National Centre for Biological Sciences in Bengaluru."
+  },
+  {
    "term": "Laser",
-   "meaning": "A narrow beam of light of one colour. Very short flashes of laser light can film a reaction.",
+   "meaning": "A laser is a narrow beam of light of one colour, and very short flashes of it can film a reaction.",
    "example": "Ahmed Zewail used flashes of laser light to film a bond breaking.",
    "art": "A simple labelled picture for the word 'Laser': Ahmed Zewail used flashes of laser light to film a bond breaking."
   },
   {
-   "term": "Quantum tunnelling",
-   "meaning": "A way that a very small piece can pass through a barrier that it seems to have too little energy to climb. Scientists argue about how much it helps enzymes.",
-   "example": "A nitrogen atom in ammonia passes through the flat triangle of hydrogens.",
-   "art": "A simple labelled picture for the word 'Quantum tunnelling': A nitrogen atom in ammonia passes through the flat triangle of hydrogens."
+   "term": "Mean free path",
+   "meaning": "The mean free path is the distance a molecule travels before its next bump.",
+   "example": "An air molecule goes about 70 nanometres before the next bump.",
+   "art": "A simple labelled picture for the word 'Mean free path': An air molecule goes about 70 nanometres before the next bump."
   },
   {
-   "term": "Friction",
-   "meaning": "A force that slows things that rub against each other.",
-   "example": "A marble rolling on a table slows down a little because of friction.",
-   "art": "A simple labelled picture for the word 'Friction': A marble rolling on a table slows down a little because of friction."
+   "term": "Random walk",
+   "meaning": "A random walk is a wandering path made of many small moves, each in a chance direction.",
+   "example": "A molecule bumped about in water follows a random walk.",
+   "art": "A simple labelled picture for the word 'Random walk': A molecule bumped about in water follows a random walk."
   },
   {
-   "term": "Vibration",
-   "meaning": "A quick back-and-forth movement. Atoms in a molecule vibrate all the time.",
-   "example": "The bond between oxygen and hydrogen in water vibrates about a hundred trillion times a second.",
-   "art": "A simple labelled picture for the word 'Vibration': The bond between oxygen and hydrogen in water vibrates about a hundred trillion times a second."
-  },
-  {
-   "term": "Pressure",
-   "meaning": "The push of a gas or liquid on each bit of a surface.",
-   "example": "Air pushes on a square centimetre of skin with about the weight of a kilogram of sugar.",
-   "art": "A simple labelled picture for the word 'Pressure': Air pushes on a square centimetre of skin with about the weight of a kilogram of sugar."
-  },
-  {
-   "term": "Microwave",
-   "meaning": "A radio wave of short length. It is used in kitchen ovens and to measure small changes in atoms.",
-   "example": "In 1947 microwaves were used to find a small shift in a hydrogen atom's energy.",
-   "art": "A simple labelled picture for the word 'Microwave': In 1947 microwaves were used to find a small shift in a hydrogen atom's energy."
+   "term": "Activation energy",
+   "meaning": "The activation energy is the energy a bump must carry for two molecules to react, like the height of a hill to climb.",
+   "example": "A hill of 50 kilojoules lets only a few bumps in a billion count.",
+   "art": "A simple labelled picture for the word 'Activation energy': A hill of 50 kilojoules lets only a few bumps in a billion count."
   },
   {
    "term": "Energy",
-   "meaning": "A word we use for what it takes to make something move or change. Science has no single final definition of energy, but scientists can count how much there is before and after a change.",
+   "meaning": "Energy is a word for what it takes to make something move or change, and nobody has one final definition of it.",
    "example": "A marble at the top of a ramp holds energy that turns into movement as it rolls down.",
    "art": "A simple labelled picture for the word 'Energy': A marble at the top of a ramp holds energy that turns into movement as it rolls down."
   },
   {
-   "term": "Time",
-   "meaning": "A word for how long things take and in what order they happen. Science has no final answer on what time is, and you can question it.",
-   "example": "A reaction takes a few hundred femtoseconds, and a fold takes about a second.",
-   "art": "A simple labelled picture for the word 'Time': A reaction takes a few hundred femtoseconds, and a fold takes about a second."
+   "term": "Kilojoule",
+   "meaning": "A kilojoule is a unit for measuring energy, equal to a thousand joules.",
+   "example": "A teaspoon of sugar holds about 17 kilojoules of food energy.",
+   "art": "A simple labelled picture for the word 'Kilojoule': A teaspoon of sugar holds about 17 kilojoules of food energy."
+  },
+  {
+   "term": "Mole",
+   "meaning": "A mole is a very large count of molecules, about 6 followed by 23 zeros, used so that chemists can weigh them.",
+   "example": "Chemists give the hill of a reaction in kilojoules for each mole.",
+   "art": "A simple labelled picture for the word 'Mole': Chemists give the hill of a reaction in kilojoules for each mole."
+  },
+  {
+   "term": "Reaction",
+   "meaning": "A reaction is a change in which atoms swap partners and new molecules form.",
+   "example": "Baking soda and lemon juice react and give off carbon dioxide gas.",
+   "art": "A simple labelled picture for the word 'Reaction': Baking soda and lemon juice react and give off carbon dioxide gas."
   },
   {
    "term": "Dissolve",
-   "meaning": "To spread through a liquid as separate molecules.",
+   "meaning": "To dissolve is to spread through a liquid as separate molecules.",
    "example": "Sugar dissolves in tea.",
    "art": "A simple labelled picture for the word 'Dissolve': Sugar dissolves in tea."
   },
   {
-   "term": "Carbon dioxide",
-   "meaning": "A gas made of one carbon atom and two oxygen atoms, which you breathe out.",
-   "example": "Carbon dioxide is a straight molecule.",
-   "art": "A simple labelled picture for the word 'Carbon dioxide': Carbon dioxide is a straight molecule."
+   "term": "Amino acid",
+   "meaning": "An amino acid is one of the small pieces joined in a chain to make a protein.",
+   "example": "A protein can have from 50 to many thousands of amino acids.",
+   "art": "A simple labelled picture for the word 'Amino acid': A protein can have from 50 to many thousands of amino acids."
+  },
+  {
+   "term": "Protein",
+   "meaning": "A protein is a long chain of amino acids that folds into one shape, and the shape decides what the protein does.",
+   "example": "Egg white is mostly protein.",
+   "art": "A simple labelled picture for the word 'Protein': Egg white is mostly protein."
+  },
+  {
+   "term": "DNA",
+   "meaning": "DNA is the very long molecule in the cells of living beings that holds the instructions for building proteins.",
+   "example": "Cells have enzymes that untangle the knots that form in DNA.",
+   "art": "A simple labelled picture for the word 'DNA': Cells have enzymes that untangle the knots that form in DNA."
+  },
+  {
+   "term": "Enzyme",
+   "meaning": "An enzyme is a protein with a pocket that holds molecules the right way round, so a reaction goes faster.",
+   "example": "An enzyme in saliva breaks starch into sugars.",
+   "art": "A simple labelled picture for the word 'Enzyme': An enzyme in saliva breaks starch into sugars."
+  },
+  {
+   "term": "Receptor",
+   "meaning": "A receptor is a protein in a cell with a pocket that a molecule can fit into, so the cell gets a message.",
+   "example": "Smell molecules fit receptors in the nose.",
+   "art": "A simple labelled picture for the word 'Receptor': Smell molecules fit receptors in the nose."
+  },
+  {
+   "term": "Sensor",
+   "meaning": "A sensor is a part of a living body that opens or changes when it meets a signal such as heat, cold or a certain molecule.",
+   "example": "Your tongue and skin hold sensors that open in heat.",
+   "art": "A simple labelled picture for the word 'Sensor': Your tongue and skin hold sensors that open in heat."
+  },
+  {
+   "term": "Rhodopsin",
+   "meaning": "Rhodopsin is the protein in the light-sensing cells of your eye that holds a retinal molecule in its pocket.",
+   "example": "Each light-sensing cell holds millions of copies of rhodopsin.",
+   "art": "A simple labelled picture for the word 'Rhodopsin': Each light-sensing cell holds millions of copies of rhodopsin."
+  },
+  {
+   "term": "Retinal",
+   "meaning": "Retinal is a molecule in the eye, made from vitamin A, that straightens when one packet of light hits it.",
+   "example": "The change of shape of retinal starts the message that you saw light.",
+   "art": "A simple labelled picture for the word 'Retinal': The change of shape of retinal starts the message that you saw light."
+  },
+  {
+   "term": "Vitamin A",
+   "meaning": "Vitamin A is a food part the body needs to make retinal.",
+   "example": "Papaya, mango and drumstick leaves hold vitamin A.",
+   "art": "A simple labelled picture for the word 'Vitamin A': Papaya, mango and drumstick leaves hold vitamin A."
+  },
+  {
+   "term": "Capsaicin",
+   "meaning": "Capsaicin is the molecule in chillies that fits a heat sensor.",
+   "example": "Capsaicin dissolves in fat, which is why curd eases the burn.",
+   "art": "A simple labelled picture for the word 'Capsaicin': Capsaicin dissolves in fat, which is why curd eases the burn."
+  },
+  {
+   "term": "Menthol",
+   "meaning": "Menthol is the molecule in mint that fits a cold sensor.",
+   "example": "Mint feels cool because menthol opens a sensor that opens in cold air.",
+   "art": "A simple labelled picture for the word 'Menthol': Mint feels cool because menthol opens a sensor that opens in cold air."
+  },
+  {
+   "term": "Deuterium",
+   "meaning": "Deuterium is a heavier kind of hydrogen, so a molecule made with it wiggles more slowly.",
+   "example": "Scientists swap hydrogen for deuterium in a smell molecule to test whether smell reads wiggles.",
+   "art": "A simple labelled picture for the word 'Deuterium': Scientists swap hydrogen for deuterium in a smell molecule to test whether smell reads wiggles."
+  },
+  {
+   "term": "Simulation",
+   "meaning": "A simulation is a computer model that follows what its rules predict, and it must be checked against an experiment.",
+   "example": "A weather forecast is a simulation.",
+   "art": "A simple labelled picture for the word 'Simulation': A weather forecast is a simulation."
+  },
+  {
+   "term": "Microwave",
+   "meaning": "A microwave is a radio wave of short length, used in kitchen ovens and to measure small changes in atoms.",
+   "example": "In 1947 microwaves were used to find a small shift in a hydrogen atom's energy.",
+   "art": "A simple labelled picture for the word 'Microwave': In 1947 microwaves were used to find a small shift in a hydrogen atom's energy."
   }
  ],
  "experiments": [
@@ -1349,7 +1403,7 @@
        ]
       }
      ],
-     "parent": "The lowest start should be a little more than the hill height each time, because the marble loses a little energy to friction. If a start lower than the hill works, recheck the heights and the ramp. For the 6 centimetre hill, try starts up to about 10 centimetres, and prop the launch ramp higher on books."
+     "parent": "The lowest start should be a little more than the hill height each time, because the marble loses a little energy as it rolls and rubs. If a start lower than the hill works, recheck the heights and the ramp. For the 6 centimetre hill, try starts up to about 10 centimetres, and prop the launch ramp higher on books."
     },
     {
      "id": "a1s4",
@@ -1452,7 +1506,7 @@
   },
   {
    "id": "a3",
-   "title": "The drunken walk: why far trips take so long",
+   "title": "The coin walk: why far trips take so long",
    "mins": 30,
    "context": "In this activity you toss a coin to take steps left and right, as a molecule does when it is bumped about. You see that four times as many steps take you only about twice as far.",
    "days": 1,
@@ -1958,7 +2012,7 @@
      ],
      "a": 2,
      "why": "Two groups push each other to opposite sides. Three groups make 120 degrees and four make 109.5.",
-     "outcome": 0
+     "outcome": 1
     },
     {
      "t": "fill",
@@ -1967,7 +2021,7 @@
       "4"
      ],
      "why": "The shape is a tetrahedron, which has four triangle faces.",
-     "outcome": 0
+     "outcome": 1
     },
     {
      "t": "truefalse",
@@ -1999,7 +2053,7 @@
      ],
      "a": "as given",
      "why": "Count the groups of electrons and the lone pairs. They decide the shape of the atoms.",
-     "outcome": 0
+     "outcome": 1
     },
     {
      "t": "order",
@@ -2010,7 +2064,7 @@
       "A molecule in liquid water"
      ],
      "why": "Where molecules are far apart there are few bumps. In air there are billions a second and in liquid water even more.",
-     "outcome": 2
+     "outcome": 4
     },
     {
      "t": "write",
@@ -2018,12 +2072,12 @@
      "lines": 2,
      "a": "Most bumps do not carry enough energy to climb the hill. Many that do carry enough meet the wrong way round.",
      "why": "A strong answer gives both reasons: too little energy, and the wrong sides meeting.",
-     "outcome": 2
+     "outcome": 4
     },
     {
      "t": "draw",
      "p": "Draw the four groups of electrons round the oxygen in water. Show the two hydrogen atoms and the two lone pairs.",
-     "a": "Four arms spread like a pyramid from the oxygen. Two arms end in hydrogen atoms and two end in lone pairs. The two atoms of hydrogen make a bent line.",
+     "a": "Four arms spread like a pyramid from the oxygen. Two arms end in hydrogen atoms and two end in lone pairs. The three atoms make a bent line.",
      "why": "Four groups spread to the corners of a pyramid. Only two have atoms, so the atoms bend.",
      "outcome": 1
     },
@@ -2043,34 +2097,34 @@
      "ask": "Which would you use to explain methane to a younger child?",
      "a": "Answers vary. A strong answer says the picture is useful, and adds that the real molecule always moves.",
      "why": "Both views agree about the picture. They differ in whether the shape is fixed or an average.",
-     "outcome": 0
+     "outcome": 3
     },
     {
      "t": "count",
      "p": "An air molecule has 7 billion bumps in a second. How many millions of bumps in a thousandth of a second?",
      "a": "7",
      "why": "7 billion ÷ 1,000 = 7 million.",
-     "outcome": 2
+     "outcome": 4
     },
     {
      "t": "mcq",
-     "p": "Which change in food shows that heat can undo a protein's shape?",
+     "p": "What are the small pieces joined end to end in a protein chain?",
      "opts": [
-      "Egg white turning solid",
-      "Sugar dissolving in tea",
-      "Ice melting in a glass",
-      "Water boiling in a pan"
+      "Lone pairs",
+      "Amino acids",
+      "Hydrogen bonds",
+      "Femtoseconds"
      ],
-     "a": 0,
-     "why": "The clear egg white turns solid because its proteins unfold and stick together. Dissolving, melting and boiling do not unfold anything.",
-     "outcome": 3
+     "a": 1,
+     "why": "A protein is a long chain of amino acids. The chain then folds into one shape.",
+     "outcome": 5
     },
     {
      "t": "truefalse",
-     "p": "A cooked egg white folds back into its raw shape when it cools.",
-     "a": false,
-     "why": "False. The unfolded chains have stuck to each other, so they do not fold back.",
-     "outcome": 3
+     "p": "The shape of a protein decides what the protein can do.",
+     "a": true,
+     "why": "True. A protein is a chain that folds into one shape, and the shape decides its job. Heat can undo the shape.",
+     "outcome": 5
     },
     {
      "t": "mcq",
@@ -2083,33 +2137,33 @@
      ],
      "a": 3,
      "why": "Milk and curd hold fat, and the fat takes the capsaicin away. Water only spreads it about.",
-     "outcome": 4
+     "outcome": 6
     },
     {
      "t": "truefalse",
      "p": "A chilli makes the mouth feel hot by heating it up.",
      "a": false,
      "why": "False. Capsaicin opens a heat sensor, so the brain gets a message of heat, though nothing is hot.",
-     "outcome": 4
+     "outcome": 6
     },
     {
      "t": "truefalse",
      "p": "Scientists agree that smell reads only the shape of a molecule.",
      "a": false,
      "why": "False. Some say the nose also reads how a molecule wiggles. The test results are mixed.",
-     "outcome": 5
+     "outcome": 7
     },
     {
      "t": "mcq",
-     "p": "In a straw model of water, how many long straws and how many short straws are used?",
+     "p": "Water has four groups of electrons round its oxygen. How many are bonds, and how many are lone pairs?",
      "opts": [
-      "4 long and none short",
-      "2 long and 2 short",
-      "3 long and 1 short",
-      "2 long and none short"
+      "2 bonds and 2 lone pairs",
+      "4 bonds and no lone pair",
+      "3 bonds and 1 lone pair",
+      "1 bond and 3 lone pairs"
      ],
-     "a": 1,
-     "why": "Water has two bonds, which are the long straws, and two lone pairs, which are the short ones.",
+     "a": 0,
+     "why": "Two bonds join the hydrogens and two lone pairs join nothing. Four groups make the pyramid, and only two of its corners hold atoms.",
      "outcome": 1
     }
    ]
@@ -2126,11 +2180,11 @@
      "p": "Boron trifluoride has three bonds and no lone pair on boron. What shape do its atoms make?",
      "opts": [
       "A straight line",
-      "A bent line",
+      "A flat triangle",
       "A pyramid with four faces",
-      "A flat triangle"
+      "A bent line"
      ],
-     "a": 3,
+     "a": 1,
      "why": "Three groups with no lone pair spread to 120 degrees in a flat triangle.",
      "outcome": 1
     },
@@ -2174,7 +2228,7 @@
      ],
      "a": "as given",
      "why": "A bump can fail because it cannot climb the hill, or because it is not aimed at the right spot.",
-     "outcome": 2
+     "outcome": 4
     },
     {
      "t": "order",
@@ -2186,7 +2240,7 @@
       "The new molecule leaves and the enzyme is free"
      ],
      "why": "The molecules must arrive first. Then they are held and joined. At the end the enzyme is free to work again.",
-     "outcome": 3
+     "outcome": 5
     },
     {
      "t": "write",
@@ -2194,34 +2248,34 @@
      "lines": 2,
      "a": "Some biochemists think the pocket changes shape as the molecule enters, or that the enzyme is always wobbling through shapes. The lock and key picture is a good start but not the whole story.",
      "why": "A strong answer names at least one other way the pocket may work and says the matter is still debated.",
-     "outcome": 3
+     "outcome": 7
     },
     {
      "t": "mcq",
      "p": "2 bumps in a billion can climb a hill. A molecule has 7 billion bumps a second. About how many climb it?",
      "opts": [
-      "14",
+      "70",
       "2",
       "7",
-      "70"
+      "14"
      ],
-     "a": 0,
+     "a": 3,
      "why": "7 billion × 2 in a billion = 14.",
-     "outcome": 2
+     "outcome": 4
     },
     {
      "t": "count",
      "p": "A protein takes 0.05 seconds to wander across 1 micrometre. How many seconds to wander across 10 micrometres?",
      "a": "5",
      "why": "Ten times the distance needs 10 × 10 = 100 times the time. 0.05 × 100 = 5.",
-     "outcome": 2
+     "outcome": 4
     },
     {
      "t": "draw",
      "p": "Draw arrows for the pulls of the two bonds in carbon dioxide, and then in water. Say which pair cancels.",
      "a": "Carbon dioxide: two arrows point opposite ways along a line, so they cancel. Water: two arrows point at an angle, so they add and make one end of the molecule negative.",
      "why": "Arrows in a line cancel. Arrows at an angle add. This is why water has ends and carbon dioxide has none.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "perspective",
@@ -2243,27 +2297,27 @@
      "ask": "Which would you test first, and how?",
      "a": "Answers vary. A good answer chooses a test that could tell the views apart. One example is watching whether the pocket is already in several shapes before the partner arrives.",
      "why": "No view is marked right, since scientists still debate how the fit works.",
-     "outcome": 3
+     "outcome": 7
     },
     {
      "t": "truefalse",
      "p": "Menthol lowers the temperature of the mouth.",
      "a": false,
      "why": "False. Menthol opens a cold sensor, so the brain gets a message of cold, though the temperature has not changed.",
-     "outcome": 4
+     "outcome": 6
     },
     {
      "t": "mcq",
-     "p": "A mouse feels the burn of chilli seeds and a bulbul does not. What does this show?",
+     "p": "In the dark, retinal is kinked. What happens when one packet of light hits it?",
      "opts": [
-      "Chilli seeds are hot only for mice",
-      "The bulbul's mouth is colder than the mouse's",
-      "The burn is made where a molecule meets a sensor",
-      "Mice have thinner skin than birds"
+      "It straightens, and the protein changes shape",
+      "It melts into the protein",
+      "It turns into vitamin A",
+      "It breaks into single atoms"
      ],
-     "a": 2,
-     "why": "The same molecule gives different results in different sensors. The burn is not in the chilli alone.",
-     "outcome": 4
+     "a": 0,
+     "why": "The kink straightens in about two hundred femtoseconds. The straight shape no longer fits its pocket, and a nerve signal follows.",
+     "outcome": 6
     },
     {
      "t": "write",
@@ -2271,20 +2325,20 @@
      "lines": 2,
      "a": "Some tests find that people and insects can tell the two kinds apart, as the vibration idea predicts, and other tests do not. Neither side has a result that rules the other out.",
      "why": "A strong answer says that mixed evidence cannot settle the matter and that more or better tests are needed.",
-     "outcome": 5
+     "outcome": 7
     },
     {
      "t": "mcq",
      "p": "Why can a protein chain not find its shape by trying every bend one after another?",
      "opts": [
       "The chain is too short to bend",
-      "The shapes are too many for the time there is",
       "Different bends make the same shape",
+      "The shapes are too many for the time there is",
       "Shapes cannot be told apart"
      ],
-     "a": 1,
+     "a": 2,
      "why": "A chain of 100 links with 3 bends each has about 5 × 10 to the power 47 shapes. Real chains fold in a second, so they must follow a path.",
-     "outcome": 3
+     "outcome": 5
     },
     {
      "t": "match",
@@ -2309,14 +2363,14 @@
      ],
      "a": "as given",
      "why": "Each sensor has a pocket of its own shape. Capsaicin fits the heat sensor of a mouse and not of a bird.",
-     "outcome": 4
+     "outcome": 6
     },
     {
      "t": "truefalse",
-     "p": "A hill that is twice as high makes a reaction only twice as slow.",
-     "a": false,
-     "why": "False. The count of bumps that can climb falls very fast with height, so a hill twice as high can be about half a billion times slower.",
-     "outcome": 2
+     "p": "Ahmed Zewail filmed a bond breaking, using two very short flashes of laser light.",
+     "a": true,
+     "why": "True. The first flash started the break and the second showed how far the pieces had moved. Changing the gap between flashes built up a film.",
+     "outcome": 3
     }
    ]
   },
@@ -2331,14 +2385,14 @@
      "t": "mcq",
      "p": "Four dots on a ball: a flat square has a shortest gap of 1.41 radii, a pyramid 1.63. Which spreads better?",
      "opts": [
-      "The square, since it has two long gaps",
       "The pyramid, since its shortest gap is longer",
+      "The square, since it has two long gaps",
       "They spread equally",
       "Neither, a ball has no best spread"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Spreading means making the shortest gap as long as possible. The pyramid's gaps are all 1.63.",
-     "outcome": 0
+     "outcome": 1
     },
     {
      "t": "write",
@@ -2346,14 +2400,14 @@
      "lines": 2,
      "a": "In carbon dioxide the two pulls point opposite ways along a line and cancel. In water they meet at an angle and add, so water has a negative and a positive end that make it cling.",
      "why": "A strong answer says that the shape decides whether the pulls cancel or add.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "count",
      "p": "Each second, 14 bumps have enough energy. One bump in 1,000 is aimed right. How many reactions each second?",
      "a": "0.014",
      "why": "14 ÷ 1,000 = 0.014, which is about one reaction in 70 seconds.",
-     "outcome": 2
+     "outcome": 4
     },
     {
      "t": "mcq",
@@ -2361,12 +2415,12 @@
      "opts": [
       "2 times",
       "6 times",
-      "30 times",
-      "8 times"
+      "8 times",
+      "30 times"
      ],
-     "a": 3,
+     "a": 2,
      "why": "Each 10 °C doubles the number: 2 × 2 × 2 = 8.",
-     "outcome": 2
+     "outcome": 4
     },
     {
      "t": "perspective",
@@ -2388,7 +2442,7 @@
      "ask": "What test could tell these views apart?",
      "a": "Answers vary. A good answer proposes comparing molecules with the same shape and different wiggles, such as ordinary and heavy-hydrogen versions, and says what each view predicts.",
      "why": "No view is marked right, since the tests so far give mixed results.",
-     "outcome": 5
+     "outcome": 7
     },
     {
      "t": "order",
@@ -2397,31 +2451,31 @@
       "A bond stretching once, about 10 femtoseconds",
       "A bond breaking, a few hundred femtoseconds",
       "An ammonia molecule flipping, about 40 picoseconds",
-      "An air molecule's gap between bumps, about 140 picoseconds",
+      "An air molecule's gap between bumps, roughly 140 picoseconds",
       "A protein folding, about a second"
      ],
      "why": "A femtosecond is a thousandth of a picosecond, and a picosecond is a trillionth of a second. A second is much longer than any of the others.",
-     "outcome": 2
+     "outcome": 4
     },
     {
      "t": "mcq",
      "p": "A program can predict the final shape of many proteins well. What does it not show?",
      "opts": [
-      "How the chain moves into its shape",
       "What the shape looks like",
+      "How the chain moves into its shape",
       "Which amino acids are in the chain",
       "How long the chain is"
      ],
-     "a": 0,
+     "a": 1,
      "why": "A predicted final shape is a still picture. It does not show the path of folding or how the protein moves later.",
-     "outcome": 3
+     "outcome": 5
     },
     {
      "t": "truefalse",
      "p": "The puzzle of Levinthal says that proteins try every shape in turn until they find the right one.",
      "a": false,
      "why": "False. The puzzle is that this cannot be what happens, since there is not enough time. So folding must follow a path.",
-     "outcome": 3
+     "outcome": 5
     },
     {
      "t": "write",
@@ -2429,14 +2483,14 @@
      "lines": 2,
      "a": "Neither alone. The heat is made when capsaicin fits a heat sensor. A bird has a slightly different sensor and feels nothing, so the burn comes from the meeting.",
      "why": "A strong answer says the burn needs both the molecule and the sensor.",
-     "outcome": 4
+     "outcome": 6
     },
     {
      "t": "draw",
      "p": "Draw four dots on a ball in the best spread. Mark the six gaps and say which are equal.",
      "a": "A ball with one dot at the top and three below the middle, ringed round. All six gaps, from the top dot to each of the three, and between the three, are equal.",
      "why": "In the best spread every dot is as far as it can be from every other dot, so all six gaps match.",
-     "outcome": 0
+     "outcome": 1
     },
     {
      "t": "mcq",
@@ -2444,12 +2498,12 @@
      "opts": [
       "1,000 times",
       "2,000 times",
-      "1,000,000 times",
-      "10,000 times"
+      "10,000 times",
+      "1,000,000 times"
      ],
-     "a": 2,
+     "a": 3,
      "why": "Time grows as the square of the distance. 1,000 × 1,000 = 1,000,000.",
-     "outcome": 2
+     "outcome": 4
     },
     {
      "t": "fill",
@@ -2458,27 +2512,27 @@
       "2"
      ],
      "why": "Distance grows as the square root of the number of steps, and the square root of 4 is 2.",
-     "outcome": 2
+     "outcome": 4
     },
     {
      "t": "mcq",
      "p": "Which statement about the shape of a molecule is most careful?",
      "opts": [
-      "A shape is fixed and never moves",
       "A shape is an average of many wiggles",
+      "A shape is fixed and never moves",
       "A shape in a book has no link to real molecules",
       "Every shape is exactly as a book shows"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Atoms are always moving, so a picture shows their average places. The picture is useful but it is not a still photograph.",
-     "outcome": 5
+     "outcome": 3
     },
     {
      "t": "truefalse",
      "p": "A program that predicts protein shapes means that scientists understand how every protein folds.",
      "a": false,
      "why": "False. Predicting the final shape is a big step. How the chain gets there, and how proteins move, are still being worked out.",
-     "outcome": 5
+     "outcome": 7
     },
     {
      "t": "match",
@@ -2499,7 +2553,7 @@
      ],
      "a": "as given",
      "why": "These are three ways scientists picture the fit, and the question is still debated.",
-     "outcome": 3
+     "outcome": 7
     }
    ]
   }
@@ -2507,29 +2561,29 @@
  "quiz": [
   {
    "t": "mcq",
-   "p": "Three groups of electrons round a middle atom spread as far apart as they can. What shape do they make?",
+   "p": "What holds two atoms together in a bond?",
    "opts": [
-    "A straight line",
-    "A flat triangle",
-    "A pyramid with four faces",
-    "A bent line"
+    "A single electron that each atom keeps",
+    "A pair of electrons that both atoms share",
+    "A thread of glue between the two atoms",
+    "A push from the lone pairs of both atoms"
    ],
    "a": 1,
-   "why": "Three groups settle 120 degrees apart in a flat triangle. A line is for two groups and a four-faced pyramid is for four.",
+   "why": "Both centres pull on the shared pair of electrons, so the atoms hold together.",
    "outcome": 0
   },
   {
    "t": "mcq",
-   "p": "Four seeds are pressed on a round melon, as far apart as they can be. What shape do they form?",
+   "p": "Three groups of electrons round a middle atom spread as far apart as they can. What shape do they make?",
    "opts": [
-    "A flat square round the middle",
-    "A straight row down one side",
-    "A flat triangle with one in the middle",
-    "The corners of a pyramid"
+    "A straight line",
+    "A bent line",
+    "A pyramid with four faces",
+    "A flat triangle"
    ],
    "a": 3,
-   "why": "A pyramid makes all six gaps as long as they can be. A flat square leaves two of the gaps shorter.",
-   "outcome": 0
+   "why": "Three groups settle 120 degrees apart in a flat triangle. A line is for two groups and a four-faced pyramid is for four.",
+   "outcome": 1
   },
   {
    "t": "mcq",
@@ -2555,7 +2609,20 @@
    ],
    "a": 2,
    "why": "Pulls act like arrows. In a straight molecule they point opposite ways and cancel. In a bent one they meet at an angle and add.",
-   "outcome": 1
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "How can scientists find the shape of a molecule that is too small for any microscope to show?",
+   "opts": [
+    "By tasting a drop of it",
+    "By weighing a single molecule",
+    "By looking at it through a stronger lens",
+    "By sending X-rays through a crystal and turning the spots into places of atoms"
+   ],
+   "a": 3,
+   "why": "A molecule is far smaller than a wave of light. X-rays scatter from a crystal into a pattern of spots, and sums turn the spots into the places of atoms.",
+   "outcome": 3
   },
   {
    "t": "mcq",
@@ -2568,7 +2635,7 @@
    ],
    "a": 1,
    "why": "Each molecule goes only a tiny distance before a bump. The zigzag path covers little ground, so the scent drifts slowly.",
-   "outcome": 2
+   "outcome": 4
   },
   {
    "t": "mcq",
@@ -2576,51 +2643,25 @@
    "opts": [
     "Every bump now meets the right way round",
     "The hill is lower for every molecule",
-    "The molecules grow bigger",
-    "More bumps now carry enough energy to climb the hill"
+    "More bumps now carry enough energy to climb the hill",
+    "The molecules grow bigger"
    ],
-   "a": 3,
+   "a": 2,
    "why": "Warmer molecules move faster and bump harder. A larger share of bumps can climb the energy hill. The aim and the hill stay the same.",
-   "outcome": 2
+   "outcome": 4
   },
   {
    "t": "mcq",
    "p": "Two molecules bump hard enough, but nothing happens. What is the most likely reason?",
    "opts": [
-    "They were too small to touch",
-    "Hard bumps always bounce them apart",
     "They met with the wrong sides facing",
+    "Hard bumps always bounce them apart",
+    "They were too small to touch",
     "They carried too much energy"
    ],
-   "a": 2,
-   "why": "A bump on the wrong side bounces off even when it has enough energy. Reactions need the right parts to meet.",
-   "outcome": 2
-  },
-  {
-   "t": "mcq",
-   "p": "A molecule wanders across a small cell in 1 second. About how long to cross a cell 3 times wider?",
-   "opts": [
-    "9 seconds",
-    "3 seconds",
-    "6 seconds",
-    "27 seconds"
-   ],
    "a": 0,
-   "why": "In a random walk, three times the distance needs 3 × 3 times the steps. So the time grows as the square of the distance.",
-   "outcome": 2
-  },
-  {
-   "t": "mcq",
-   "p": "An egg white turns solid and white when cooked. What has happened to its proteins?",
-   "opts": [
-    "They folded into tighter shapes and dissolved",
-    "They turned into fat",
-    "They split into single atoms",
-    "They unfolded and stuck together"
-   ],
-   "a": 3,
-   "why": "Heat unfolds the protein chains, and the open chains stick to each other. Cooked egg does not fold back.",
-   "outcome": 3
+   "why": "A bump on the wrong side bounces off even when it has enough energy. Reactions need the right parts to meet.",
+   "outcome": 4
   },
   {
    "t": "mcq",
@@ -2633,7 +2674,20 @@
    ],
    "a": 1,
    "why": "An enzyme holds the two molecules together in the right positions. Then every meeting is aimed right.",
-   "outcome": 3
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "An egg white turns solid and white when cooked. What has happened to its proteins?",
+   "opts": [
+    "They folded into tighter shapes and dissolved",
+    "They turned into fat",
+    "They unfolded and stuck together",
+    "They split into single atoms"
+   ],
+   "a": 2,
+   "why": "Heat unfolds the protein chains, and the open chains stick to each other. Cooked egg does not fold back.",
+   "outcome": 5
   },
   {
    "t": "mcq",
@@ -2641,38 +2695,25 @@
    "opts": [
     "Birds have no heat sensors at all",
     "Chillies are cooler in a bird's mouth",
-    "Their sensor's shape differs, so capsaicin does not fit",
-    "Capsaicin is washed away by their saliva"
+    "Capsaicin is washed away by their saliva",
+    "Their sensor's shape differs, so capsaicin does not fit"
    ],
-   "a": 2,
+   "a": 3,
    "why": "A small change in the sensor's shape can stop a molecule from fitting. Birds still sense heat.",
-   "outcome": 4
-  },
-  {
-   "t": "mcq",
-   "p": "Mint feels cool in the mouth though the temperature has not changed. Why?",
-   "opts": [
-    "Menthol fits a sensor that opens in cold",
-    "Menthol takes heat out of the mouth",
-    "Mint leaves are kept in a fridge",
-    "Menthol makes the mouth wet"
-   ],
-   "a": 0,
-   "why": "The cool feeling is a message from a sensor that opens in cold air. Menthol opens it, though nothing is cooler.",
-   "outcome": 4
+   "outcome": 6
   },
   {
    "t": "mcq",
    "p": "Which question has no agreed answer yet?",
    "opts": [
-    "How many bonds methane has",
+    "Does smell read a molecule's shape, its wiggle or both?",
     "What angle the bonds in water make",
     "Whether capsaicin fits a heat sensor",
-    "Does smell read a molecule's shape, its wiggle or both?"
+    "How many bonds methane has"
    ],
-   "a": 3,
+   "a": 0,
    "why": "Scientists still argue about what the nose reads. The other three are settled by measurement.",
-   "outcome": 5
+   "outcome": 7
   }
  ],
  "maths": [
@@ -2700,7 +2741,7 @@
    "explain": "1,000 times the distance needs 1,000 × 1,000 = 1,000,000 times the time. 0.05 × 1,000,000 = 50,000 seconds. 50,000 ÷ 3,600 is about 13.9 hours.",
    "math_unit": "math.big-ideas.chaos.L5",
    "how": "a3",
-   "context": "This problem uses the rule found in the drunken walk.",
+   "context": "This problem uses the rule found in the coin walk.",
    "why_maths": "In a random walk the time grows as the square of the distance. This is why living things use pipes for long trips."
   },
   {
@@ -2777,7 +2818,7 @@
   },
   {
    "j": "What did the student say about her cooked egg white?",
-   "a": "'It unfolded under pressure, like me in the exam.'"
+   "a": "'It unfolded in the heat, just like me in the exam.'"
   }
  ],
  "ask_kids": [
@@ -2796,8 +2837,8 @@
    "a": "Room. It pushes other groups away."
   },
   {
-   "q": "What is a bump between two molecules called?",
-   "a": "A collision."
+   "q": "Air molecules fly hundreds of metres a second. Why does air not rush across a room?",
+   "a": "Each molecule goes only about 70 nanometres before a bump sends it another way."
   },
   {
    "q": "What is an enzyme?",

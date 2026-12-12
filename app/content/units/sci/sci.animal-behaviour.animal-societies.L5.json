@@ -2,7 +2,7 @@
  "id": "sci.animal-behaviour.animal-societies.L5",
  "title": "Rank, relatives and rivals: how animal societies hold together",
  "level": 5,
- "cards_mins": 15,
+ "cards_mins": 20,
  "summary": {
   "text": "A tiny young monkey looks at a monkey twice her size, and the big one walks away. Why? Animals who live together settle who gives way to whom, and most quarrels end with a look. In this lesson you find out where rank comes from, and why mothers and grandmothers are at the centre of many societies. A points game then shows why most contests are only display, and a short sum shows when helping a relative pays.",
   "art": "A troop of bonnet macaques on temple steps, a small young female sitting on the top step with her mother and aunts behind her, and a bigger young male stepping aside."
@@ -31,8 +31,8 @@
   },
   {
    "term": "Rank order",
-   "meaning": "A pattern of who gives way to whom in a group, built up over many meetings. It is also called a dominance hierarchy. It describes what animals do, not a ruler.",
-   "example": "At a feeding spot, the top-ranking crow eats first and the others wait.",
+   "meaning": "The steady pattern of which member steps back when two want the same thing. It describes what animals do, not a ruler. A rank order among hens is also called a pecking order.",
+   "example": "At a feed tray, the same hen always steps back for another hen.",
    "art": "A ladder with animal faces on each step, the top one eating and the rest waiting."
   },
   {
@@ -42,16 +42,10 @@
    "art": "A monkey sitting on the highest branch of a tree, looking down at others."
   },
   {
-   "term": "Linear hierarchy",
-   "meaning": "A rank order in a straight line, where A beats B, B beats C, and A also beats C.",
-   "example": "Hens often form a linear pecking order.",
-   "art": "Four hens in a row, each with a small arrow pointing to the one below."
-  },
-  {
-   "term": "Ally",
-   "meaning": "A partner who joins in to help another animal in a quarrel. A group of allies is called a coalition.",
-   "example": "A young monkey wins against a bigger one when her mother rushes in to help.",
-   "art": "A small monkey with her mother and aunt standing behind her, facing a larger monkey."
+   "term": "Matriarch",
+   "meaning": "The oldest mother who leads an elephant family. The family uses what she has learnt over many years. She does not rule.",
+   "example": "In an elephant herd crossing a road in Mudumalai, an old mother walks in front.",
+   "art": "An old female elephant at the front of a herd, with calves and aunts walking behind her."
   },
   {
    "term": "Territory",
@@ -60,40 +54,58 @@
    "art": "A black-and-white magpie robin singing from a gate post, with a dotted line around a garden."
   },
   {
+   "term": "Home range",
+   "meaning": "All the ground an animal uses. A home range is not the same as a territory, which is only the part that she keeps others out of.",
+   "example": "A herd of elephants roams over hundreds of square kilometres and does not keep other herds out.",
+   "art": "A map with a big wandering line for a herd and a small dotted circle for a bird's territory."
+  },
+  {
    "term": "Display",
    "meaning": "A show of size, strength or skill used instead of a real fight.",
    "example": "Two red deer stags roar at each other, then walk side by side, and one often leaves before any fight.",
    "art": "Two deer stags walking side by side, antlers raised, steam from their mouths."
   },
   {
-   "term": "Strategy",
-   "meaning": "A rule an animal follows for what to do in a situation, such as 'always fight' or 'bluff, then back off'.",
-   "example": "In the hawk and dove game, 'hawk' is the strategy of always fighting.",
+   "term": "Hawk and dove game",
+   "meaning": "A model with points for two plans in a contest. 'Hawk' always fights. 'Dove' displays and backs off if attacked. The names are only labels.",
+   "example": "In the game, hawk meets dove and the hawk scores 4 points and the dove scores 0.",
    "art": "Two cards, one with a hawk and the word FIGHT, one with a dove and the word BLUFF."
   },
   {
+   "term": "Game theory",
+   "meaning": "Using points to work out which plan does best when the best plan depends on what the others do.",
+   "example": "The hawk and dove game is a first example of game theory.",
+   "art": "Two paper tokens beside a small score table."
+  },
+  {
+   "term": "Stable mix",
+   "meaning": "A share of plans in a group at which no plan scores better than another, so the share stops changing.",
+   "example": "In the hawk and dove game with a prize of 4 and an injury of 10, 4 hawks in 10 is the stable mix.",
+   "art": "A bag of ten tokens, four marked H and six marked D, with a tick between them."
+  },
+  {
+   "term": "Genes",
+   "meaning": "The instructions inside every cell of a living being, passed from parents to their young. Relatives share copies of many of the same genes.",
+   "example": "A mother and her child share half of their genes by descent.",
+   "art": "A long ribbon of coloured beads inside a cell."
+  },
+  {
    "term": "Relatedness",
-   "meaning": "How many genes two relatives share on average because they come from the same family, as a fraction.",
-   "example": "Full sisters have a relatedness of one half. Cousins have one eighth.",
-   "art": "A family tree with fractions written on the lines between relatives."
+   "meaning": "The share of genes two relatives have in common by descent, written as a fraction.",
+   "example": "Full sisters have relatedness one half. Cousins have one eighth.",
+   "art": "A family tree with fractions on the lines between sisters, cousins and a grandmother."
   },
   {
    "term": "Hamilton's rule",
-   "meaning": "Helping a relative pays when relatedness times the benefit to the relative is bigger than the cost to the helper.",
-   "example": "A squirrel who risks a little to save several sisters can pass on more family genes.",
-   "art": "A balance scale with 'cost' on one pan and 'relatedness times benefit' on the other, tipping towards the second."
+   "meaning": "Helping a relative pays when relatedness times the gain to the relative is bigger than the cost to the helper.",
+   "example": "A call that costs you 1 and gives your sister 3 pays, because one half of 3 is 1.5.",
+   "art": "A balance scale with a cost on one side and a fraction times a gain on the other."
   },
   {
-   "term": "Kin",
-   "meaning": "Relatives, such as mothers, sisters, brothers and cousins.",
-   "example": "Female Belding's ground squirrels live near their kin all their lives.",
-   "art": "A row of ground squirrels standing at burrow mouths, linked by family lines."
-  },
-  {
-   "term": "Altruism",
-   "meaning": "Doing something that helps another, at a cost to yourself.",
-   "example": "Calling out an alarm draws a hawk's attention to the caller.",
-   "art": "A ground squirrel standing up calling, while others dive into burrows, and a hawk shadow above."
+   "term": "Reciprocity",
+   "meaning": "Helping that is returned later: one animal helps another, and at another time the second helps the first.",
+   "example": "Two unrelated bonnet macaques groom each other on most days and sit together when a quarrel breaks out.",
+   "art": "Two monkeys grooming each other, with arrows going both ways."
   },
   {
    "term": "Stress hormone",
@@ -103,39 +115,27 @@
   },
   {
    "term": "Culture",
-   "meaning": "A way of behaving that a group passes on by learning, not through genes.",
-   "example": "New males who joined the Forest Troop learned its calm ways.",
-   "art": "A young baboon arriving at a troop where others are grooming peacefully."
+   "meaning": "In the study of animals, ways of behaving that are learnt from others in the group and passed on.",
+   "example": "Newcomer males in the Forest Troop took up the calm ways they found there.",
+   "art": "A young baboon watching an older one groom a friend."
   },
   {
-   "term": "Egalitarian",
-   "meaning": "Treating everyone as equals, with no strong rank order.",
-   "example": "Many hunter-gatherer bands share meat equally and laugh at anyone who boasts.",
-   "art": "A group of people sitting in a circle, sharing food from one pot."
+   "term": "Queen",
+   "meaning": "The word people use for the one egg-laying mother in a honeybee colony. It means mother of the colony, not ruler.",
+   "example": "A honeybee colony has one egg-laying mother and many thousands of her daughters, the workers.",
+   "art": "A bee mother in a hive with workers around her carrying nectar."
   },
   {
-   "term": "Species",
-   "meaning": "A group of living beings who are alike and can have young together.",
-   "example": "Bonnet macaques and rhesus macaques are two species of monkey found in India.",
-   "art": "Two monkeys side by side, one with a cap of hair parted in the middle, one with a reddish rump."
+   "term": "GPS collar",
+   "meaning": "A light collar that records where an animal is, second by second, so scientists can see where the whole group goes.",
+   "example": "Collars on wild baboons in Kenya showed that the troop did not simply follow the male of highest rank.",
+   "art": "A baboon wearing a small collar, with a dotted track behind her on a map."
   },
   {
-   "term": "Matriline",
-   "meaning": "A line of female relatives: a mother, her daughters, her sisters and their young, who stay together.",
-   "example": "Spotted hyena clans and macaque troops are built around matrilines.",
-   "art": "A mother, her daughters and her sister with their young sitting close together on a rock."
-  },
-  {
-   "term": "Matriarch",
-   "meaning": "An older female who leads a family group of her relatives. Scientists use the word for a role in the group, not for a ruler.",
-   "example": "In African elephants, the oldest female often leads the family to water.",
-   "art": "An old female elephant leading a line of relatives along a dry riverbed."
-  },
-  {
-   "term": "Reciprocity",
-   "meaning": "Trading help over time: you help me now and I help you later.",
-   "example": "A vervet monkey is more likely to answer a call for help from an unrelated monkey who groomed her recently.",
-   "art": "Two monkeys grooming each other, one after the other."
+   "term": "Hunter-gatherers",
+   "meaning": "People who live by gathering plants and hunting, and move to follow the food.",
+   "example": "The Ju/'hoansi of the Kalahari are hunter-gatherers who share meat and tease anyone who boasts.",
+   "art": "A group sharing meat around a fire in a dry grassland."
   }
  ],
  "explanations": [
@@ -772,7 +772,7 @@
    "title": "The Give-Way Table: who steps aside where birds already feed?",
    "mins": 40,
    "days": 1,
-   "context": "In this experiment, you watch a place where birds already feed and record every time one bird gives way to another. You put your records in a table and look for a rank order among the kinds of birds. You put out no food and do not go near the birds.",
+   "context": "In this experiment, you watch a place where birds already feed and record every time one bird gives way to another. You put your records in a table and look for a rank order, which is only the pattern of who steps back for whom. You put out no food and do not go near the birds.",
    "question": "At a shared feeding spot, does one kind of bird usually make another kind give way, and is the order a straight line?",
    "predict": "Before you start, write the kinds of birds you expect to see, in order from most give-ways won to fewest. Say why.",
    "fair_test": "Use the same spot each time. Watch for the same length of time, in two sessions at the same time of day. Count only clear give-ways, where one bird moves away as another comes close or threatens.",
@@ -821,7 +821,7 @@
      "mins": 5,
      "context": "This is the first step of the Give-Way Table. You choose the spot and make your guess.",
      "do": "Choose a spot where birds already feed, such as a tree in fruit or a puddle. Put nothing out. Write your guessed order from top bird to bottom bird, with a reason.",
-     "say": "We are looking for who gives way, not who is biggest.",
+     "say": "We are looking for who gives way, not who is biggest. A rank order does not mean anyone gives orders.",
      "kid": "Write your guessed order and why.",
      "ask": [
       {
@@ -863,8 +863,8 @@
      "id": "s4",
      "mins": 8,
      "context": "Now you make your who-beats-whom table.",
-     "do": "List the kinds of birds, or the birds you can tell apart, down the side and along the top. Put a tally in the box for each give-way. Check: does A beat B, B beat C and A beat C?",
-     "say": "If the table has a straight-line order, it is a linear hierarchy.",
+     "do": "List the kinds of birds, or the birds you can tell apart, down the side and along the top. Put a tally in the box for each give-way. Check: does A beat B, B beat C and A beat C, so that the order is a straight line?",
+     "say": "If each bird beats all the birds lower in the list, the order is a straight line. If not, say which pair breaks it.",
      "kid": "Fill in the table. Is there a straight-line order?",
      "ask": [
       {
@@ -881,12 +881,12 @@
   {
    "id": "e2",
    "title": "Hawk or Dove? A points test of fighting plans",
-   "mins": 30,
+   "mins": 35,
    "days": 1,
-   "context": "In this experiment, you test a famous game about fighting with paper tokens and a score table. You find out whether always fighting pays, and how that depends on what everyone else does. 'Hawk' and 'dove' are only names of two plans, not real birds.",
+   "context": "In this experiment, you test a famous game about fighting with paper tokens and a score table. You find out whether always fighting pays, and how that depends on what the others do. 'Hawk' and 'dove' are only names of two plans, not real birds.",
    "question": "Does a 'hawk' plan of always fighting earn more points than a 'dove' plan of bluffing, and does that change when hawk plans are common?",
-   "predict": "Will the hawk plan or the dove plan earn more points per contest when hawk plans are rare, and when they are common? Write your guess and the reason.",
-   "fair_test": "Use the same point rules for every contest. Draw two tokens at the same time from the bag without looking, score them, and put them back. Run 20 contests for each bag. Count a plan's average only over the contests where it played. If the hawk plan played fewer than 3 times in the first bag, draw 10 more contests.",
+   "predict": "Which plan earns more points per contest when hawks are rare, when they are common, and when 4 in 10 are hawks? Write your guess and reason.",
+   "fair_test": "Use the same point rules for every contest. For each contest, draw one token and write it down, put it back and shake the bag, then draw a second token. The same token may come up twice, because the bag stands for a big crowd. Score the pair. Run 20 contests for each of three bags. Count a plan's average only over the contests where it played. If the hawk plan played fewer than 3 times in the first bag, draw 10 more contests.",
    "results_table": [
     "Bag (how many hawks out of 10)",
     "Contest number",
@@ -914,7 +914,7 @@
    "record": "For each bag, add up the points earned by hawks and by doves, and divide by the number of times each played. Write minus numbers in the table; no real objects need to move.",
    "setup": [
     {
-     "caption": "1. Make 10 tokens. Mark some H for hawk and the rest D for dove.",
+     "caption": "1. Make 10 tokens. Mark some H for hawk (always fights) and the rest D for dove (bluffs).",
      "art": "Ten small paper squares, some with a hawk drawing and an H, others with a dove and a D."
     },
     {
@@ -937,22 +937,22 @@
     },
     {
      "id": "s2",
-     "mins": 10,
+     "mins": 8,
      "context": "Now you test a bag with 1 hawk and 9 doves.",
-     "do": "Put 1 H and 9 D tokens in the bag. Draw two, score them, put them back. Do 20 contests. Write each one in the table.",
-     "say": "Hawks are rare in this bag, so a hawk token is drawn in only about 1 contest in 5. Who does better?",
-     "kid": "Draw, pay, write. Do 20 contests."
+     "do": "Put 1 H and 9 D tokens in the bag. For each contest, draw a token, put it back, draw again, and score the pair. Do 20 contests. Write each one in the table.",
+     "say": "Hawks are rare in this bag, so a hawk token turns up in only about 1 contest in 5. Who does better?",
+     "kid": "Draw, score, write. Do 20 contests."
     },
     {
      "id": "s3",
-     "mins": 10,
+     "mins": 8,
      "context": "Now you test a bag with 7 hawks and 3 doves.",
      "do": "Change the bag to 7 H and 3 D. Do 20 more contests the same way.",
      "say": "Hawks are common now. Do they still do best?",
-     "kid": "Draw, pay, write. Do 20 more.",
+     "kid": "Draw, score, write. Do 20 more.",
      "check": {
       "t": "mcq",
-      "q": "In a bag full of hawks, why do doves do better?",
+      "q": "In a bag with mostly hawks, why do doves do better?",
       "options": [
        "Doves are faster",
        "Hawks keep meeting hawks and losing points to injury",
@@ -964,22 +964,31 @@
     },
     {
      "id": "s4",
-     "mins": 5,
-     "context": "Now you compare the two bags.",
+     "mins": 8,
+     "context": "Now you test a bag with 4 hawks and 6 doves.",
+     "do": "Change the bag to 4 H and 6 D. Do 20 more contests the same way.",
+     "say": "On paper, hawks and doves should both average about 1.2 here. With only 20 contests, expect them close, not equal.",
+     "kid": "Draw, score, write. Do 20 more."
+    },
+    {
+     "id": "s5",
+     "mins": 6,
+     "context": "Now you compare the three bags.",
      "do": "For each bag, find the average points per contest for a hawk and for a dove.",
-     "say": "The best strategy depends on what the others are doing.",
-     "kid": "Say which strategy won in each bag.",
+     "say": "The best plan depends on what the others are doing.",
+     "kid": "Say which plan won in each bag.",
      "ask": [
       {
-       "q": "Why might real animals end up with a mix of fighting and bluffing?",
+       "q": "Why might real animals end up mostly bluffing, with a fight now and then?",
        "good": [
-        "Because whichever strategy is rare does better, so neither can take over completely."
+        "Whichever plan is rare does better, so neither can take over completely.",
+        "Fights cost a lot, so hawks stop spreading when they are common."
        ]
       }
      ]
     }
    ],
-   "backup": "If you have no bag, fold the tokens and draw them from a bowl with eyes closed, or let a helper draw. If the results look muddled, run 10 more contests per bag."
+   "backup": "If you have no bag, fold the tokens and draw them from a bowl with eyes closed, or let a helper draw. Always put the first token back before the second draw. If the results look muddled, run 10 more contests per bag."
   }
  ],
  "activities": [
@@ -1055,7 +1064,7 @@
      "mins": 10,
      "context": "On the third day you find the edge.",
      "do": "Join the outermost dots and arrows. Mark where her food comes from.",
-     "say": "Is the food inside her territory? Notice whether the space seems worth defending.",
+     "say": "Is the food inside her territory? Is her territory everywhere she goes, or only the part she keeps others out of?",
      "kid": "Draw the edge of her territory.",
      "ask": [
       {
@@ -1138,8 +1147,8 @@
        "b": "Don't help. One half times 8 is exactly 4, which is not bigger than 4. It is a tie."
       },
       {
-       "f": "A honeybee worker can sting to defend her sisters (benefit 50) at a cost of 10.",
-       "b": "Help. In honeybees, sisters with the same father share three quarters. Three quarters times 50 is 37.5, much more than 10. (A queen often mates with many males, so many sisters share less.)"
+       "f": "A honeybee worker can sting to defend her mother's colony (benefit 30) at a cost of 10.",
+       "b": "Help. A mother and her daughter share one half. One half times 30 is 15, more than 10."
       },
       {
        "f": "An orca grandmother can lead her grandchild's group to salmon (benefit 8) at a cost of 1.",
@@ -1176,7 +1185,7 @@
      "id": "s1",
      "mins": 4,
      "context": "This is the first step of the game. Everyone learns the rule.",
-     "do": "Explain Hamilton's rule with one card done together.",
+     "do": "Explain Hamilton's rule with one card done together, as on the card 'Hamilton's rule'.",
      "say": "Multiply relatedness by benefit, then compare with the cost.",
      "kid": "Learn the family fractions."
     },
@@ -1203,7 +1212,7 @@
      "mins": 2,
      "context": "This is the end of the game.",
      "do": "Ask which card was the hardest, and why the stranger card has a note.",
-     "say": "Hamilton's rule explains helping relatives, but not all helping.",
+     "say": "Hamilton's rule explains helping relatives, but not all helping. The card about reciprocity shows another way.",
      "kid": "Pick the card that surprised you most."
     }
    ]
@@ -1249,7 +1258,7 @@
    ],
    "general": [
     "Put all 12 food items in one heap. Place the crow on the heap. How many of the 6 small birds can eat?",
-    "Remember the rule: food is defended when it sits in one place and is worth the chase.",
+    "Remember the territory cards: a guarded heap must be worth the chase.",
     "Split the food into several spots far apart. Ask a helper to place the crow where she guards the most. Count the small birds who can eat from a spot she does not guard (each unguarded food item feeds one bird).",
     "Try a different layout and compare."
    ],
@@ -1259,7 +1268,7 @@
     "Try 4 spots, then 6, then 12, and say which count works best.",
     "Draw your design as a map before you try it."
    ],
-   "your_turn": "Draw your food design. Test it with a helper placing the crow. Write how many of the 6 small birds could eat, and which rule of territory your design used.",
+   "your_turn": "Draw your food design. Test it with a helper placing the crow. Write how many of the 6 small birds could eat, and which idea from the territory cards your design used.",
    "context": "This is a design challenge about territory. Food in one heap is easy to guard. Food spread out is not worth guarding, because one animal cannot guard so many places.",
    "setup": [
     {
@@ -1316,7 +1325,7 @@
    "title": "The Ant Trail Diary: five days at one crack in the wall",
    "days": 5,
    "mins": 80,
-   "context": "The ants in a colony share out the work with nobody giving orders. In this project you find one ant trail near your home and watch that trail at the same time for five days. You count ants at two marks, draw the trail, and notice how the colony shares its work. You only watch: you put no food out. Class 3 tested sugar with ants.",
+   "context": "The members of a honeybee colony share out the work with no queen giving orders, and ants do the same. In this project you find one ant trail near your home and watch that trail at the same time for five days. You count ants at two marks, draw the trail, and notice how the colony shares its work. You only watch: you put no food out. Class 3 tested sugar with ants.",
    "materials": [
     {
      "item": "a notebook and a pencil",
@@ -1466,23 +1475,25 @@
    "items": [
     {
      "t": "mcq",
-     "p": "What does a rank order do in a group?",
+     "p": "Ten hens are put together. They peck a great deal at first, and far less a week later. Why?",
      "opts": [
-      "Makes every meeting a fight",
-      "Stops anyone eating",
-      "Lets most quarrels end without a fight"
+      "The hens have grown tired",
+      "More food has been put out",
+      "Each hen has learnt how a contest with each other hen ends",
+      "The low-ranking hens have left"
      ],
      "a": 2,
-     "why": "Once ranks are settled, a look or a step back usually ends a quarrel.",
+     "why": "Once each hen knows who gives way, a stare or a step back is enough.",
      "outcome": 0
     },
     {
      "t": "mcq",
-     "p": "Why did the big young monkey give way to tiny Pori?",
+     "p": "In the story, why did the big young male walk away from tiny Pori and her banana?",
      "opts": [
-      "Her mother and aunts would help her",
-      "He was scared of her teeth",
-      "He was full"
+      "Her mother and two females sat behind her and would back her",
+      "He was already full of food",
+      "He was afraid of Pori's teeth",
+      "Aunt Shobha told him to leave"
      ],
      "a": 0,
      "why": "Pori's rank came from her family, who would back her up.",
@@ -1490,81 +1501,87 @@
     },
     {
      "t": "fill",
-     "p": "An area an animal defends and keeps others out of is called a ____.",
+     "p": "An area that an animal or a group guards against others of the same kind is called a ____.",
      "a": [
       "territory"
      ],
-     "why": "A territory is defended space.",
-     "outcome": 2
+     "why": "A territory is guarded space. All the ground an animal uses is her home range.",
+     "outcome": 3
     },
     {
-     "t": "truefalse",
-     "p": "Animals always defend territories, however much food is inside.",
-     "a": false,
-     "why": "False. They defend only when the food is worth the cost of chasing.",
-     "outcome": 2
+     "t": "mcq",
+     "p": "Which is true of the animal of highest rank in a baboon troop?",
+     "opts": [
+      "The troop always goes where she or he goes",
+      "She may be first at the fruit and still follow others",
+      "The troop never follows anyone else",
+      "He decides every meal and every journey"
+     ],
+     "a": 1,
+     "why": "Giving way and leading are two different things.",
+     "outcome": 1
     },
     {
      "t": "match",
-     "p": "Match each word to its meaning.",
+     "p": "Match each animal to how the family group is built.",
      "pairs": [
       [
-       "Ally",
-       "a partner who helps in a quarrel"
+       "Asian elephants",
+       "a family of mothers, daughters and calves, guided by the oldest female"
       ],
       [
-       "Display",
-       "a show of strength instead of a fight"
+       "Resident orcas",
+       "sons and daughters stay with their mother for life"
       ],
       [
-       "Kin",
-       "relatives"
+       "Spotted hyenas",
+       "females hold the highest ranks, backed by relatives"
       ],
       [
-       "Culture",
-       "behaviour passed on by learning"
+       "Honeybees",
+       "one egg-laying mother and many thousands of her daughters"
       ]
      ],
      "a": "pairs as given",
-     "why": "These words appear throughout the lesson.",
-     "outcome": 0
+     "why": "Each is a society with mothers or grandmothers at the centre.",
+     "outcome": 2
     },
     {
      "t": "sort",
-     "p": "Sort each into 'rank from strength' or 'rank from family'.",
+     "p": "Sort each into 'rank from family' or 'rank from strength and size'.",
      "cats": [
-      "Strength",
-      "Family"
+      "Family",
+      "Strength and size"
      ],
      "items": [
       [
-       "stags locking antlers",
-       "Strength"
-      ],
-      [
-       "Japanese macaque daughters",
+       "a macaque daughter who stays beside her mother and aunts",
        "Family"
       ],
       [
        "two stags comparing roars",
-       "Strength"
+       "Strength and size"
       ],
       [
-       "spotted hyena cubs",
+       "a spotted hyena cub of a high-ranking mother",
        "Family"
+      ],
+      [
+       "a male baboon whose rank rises as he grows stronger",
+       "Strength and size"
       ]
      ],
      "a": "as given",
-     "why": "Stags settle contests by strength and display. Macaque and hyena daughters take rank from their mothers.",
+     "why": "Macaque and hyena daughters take a rank just below their mothers. Stags and young male baboons rely more on size and strength.",
      "outcome": 1
     },
     {
      "t": "write",
-     "p": "Why do most animal contests start with displays, not fights?",
+     "p": "Why do two red deer stags roar at each other before they fight?",
      "lines": 2,
-     "a": "Fights can cause injuries, so a display lets the weaker animal back off before getting hurt.",
+     "a": "A long roar is hard work, so it shows size and strength. A weaker stag cannot keep it up and can leave without being hurt.",
      "why": "A strong answer names the cost of injury.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "order",
@@ -1574,29 +1591,29 @@
       "Walk side by side",
       "Lock antlers, if still evenly matched"
      ],
-     "why": "Each step is more dangerous, and most contests end early.",
-     "outcome": 3
-    },
-    {
-     "t": "count",
-     "p": "A squirrel can save her sister. Relatedness is one half and the benefit is 10. What is relatedness times benefit?",
-     "a": "5",
-     "why": "One half of 10 is 5.",
+     "why": "Each stage is more dangerous, and most contests end early.",
      "outcome": 4
     },
     {
+     "t": "count",
+     "p": "A bird can help her full sister, who would gain 8. Relatedness is one half. What is one half times 8?",
+     "a": "4",
+     "why": "One half of 8 is 4.",
+     "outcome": 5
+    },
+    {
      "t": "draw",
-     "p": "Draw a who-beats-whom table for three birds where crow beats myna, myna beats pigeon and crow beats pigeon.",
+     "p": "Draw a who-beats-whom table. The crow beats the myna and the pigeon, and the myna beats the pigeon.",
      "a": "A 3 by 3 grid with ticks in crow-myna, myna-pigeon and crow-pigeon.",
-     "why": "This is a straight-line, or linear, order.",
+     "why": "Each bird beats all those below her, so the order is a straight line.",
      "outcome": 0
     },
     {
      "t": "odd",
-     "p": "Odd one out, and why? Roaring, walking side by side, locking antlers, grooming.",
-     "a": "Grooming, because it is friendly. The others are steps in a contest.",
-     "why": "Grooming builds friendships. The others test strength.",
-     "outcome": 3
+     "p": "Odd one out, and why? A mother elephant, a grandmother orca, a spotted hyena female, a grown bull elephant.",
+     "a": "The grown bull elephant, because he lives alone or with other males. The others live in lasting groups of related females.",
+     "why": "Elephant families are females and their young. Grown males visit or live apart.",
+     "outcome": 2
     },
     {
      "t": "label",
@@ -1609,11 +1626,11 @@
      "art": "Two adult baboons grooming on a rock, a young male arriving from the side, and several females nearby.",
      "a": [
       "the grooming males: calm males who survived",
-      "the new male: learning the troop's ways",
-      "the females: there were twice as many per male"
+      "the new male: takes up the troop's ways",
+      "the females: about twice as many for each male"
      ],
-     "why": "The troop's calm culture was passed to new males.",
-     "outcome": 5
+     "why": "The troop's calm way of life was passed to the newcomers.",
+     "outcome": 7
     },
     {
      "t": "perspective",
@@ -1621,15 +1638,15 @@
      "views": [
       {
        "who": "One view",
-       "says": "Yes. It means fewer fights and fewer injuries."
+       "says": "Yes. Settled ranks mean fewer fights and fewer injuries."
       },
       {
        "who": "Another view",
-       "says": "Not for those at the bottom, who may be chased and stressed."
+       "says": "Not for those at the bottom, who may be chased and kept from food in a harsh troop."
       }
      ],
      "ask": "Which do you agree with more, and does it depend on the group?",
-     "a": "Answers vary. A strong answer says it depends on how harsh the group is to those at the bottom.",
+     "a": "Answers vary. A strong answer says it depends on how the group treats those at the bottom.",
      "why": "Both views are true in different societies.",
      "outcome": 0
     },
@@ -1637,37 +1654,22 @@
      "t": "write",
      "p": "What happened to the Forest Troop after the most aggressive males died?",
      "lines": 2,
-     "a": "The troop became calmer, with more grooming and fewer attacks, and new males learned this way of life.",
-     "why": "A strong answer mentions that the change lasted after all the males were new.",
-     "outcome": 5
+     "a": "The troop became calmer, with more grooming and less chasing, and males who joined later took up this way of life.",
+     "why": "A strong answer says the calm lasted after every male was a newcomer.",
+     "outcome": 7
     },
     {
-     "t": "truefalse",
-     "p": "In the hawk and dove game, hawks always win in the end.",
-     "a": false,
-     "why": "False. When hawks are common, they keep getting hurt and doves do better.",
-     "outcome": 3
-    },
-    {
-     "t": "match",
-     "p": "Match each word to its meaning.",
-     "pairs": [
-      [
-       "Matriarch",
-       "an older female who guides a family group"
-      ],
-      [
-       "Matriline",
-       "a line of female relatives who stay together"
-      ],
-      [
-       "Reciprocity",
-       "trading help over time"
-      ]
+     "t": "mcq",
+     "p": "In the hawk and dove game, which statement is true?",
+     "opts": [
+      "Hawks always win in the end",
+      "Doves always lose points",
+      "Doves do well only when there are no hawks at all",
+      "Hawks do well when rare and worse when common"
      ],
-     "a": "pairs as given",
-     "why": "These words describe societies built around females and trading help.",
-     "outcome": 6
+     "a": 3,
+     "why": "When hawks are common they keep meeting hawks and are injured. The best plan depends on what the others do.",
+     "outcome": 4
     }
    ]
   },
@@ -1679,52 +1681,58 @@
    "items": [
     {
      "t": "mcq",
-     "p": "What did Sapolsky find about stress in a stable, harsh baboon troop?",
+     "p": "What did Robert Sapolsky find about stress hormone in a settled, harsh baboon troop?",
      "opts": [
-      "Low-ranking males were most stressed",
-      "Top males were most stressed",
-      "Nobody was stressed"
+      "Males of high rank carried the most",
+      "Nobody carried any",
+      "Females carried more than males",
+      "Males of low rank carried the most"
      ],
-     "a": 0,
-     "why": "In a harsh, stable troop, those at the bottom had the most stress hormone.",
-     "outcome": 5
+     "a": 3,
+     "why": "Males of low rank were chased daily and kept from food. In a troop still fighting over rank, males of high rank carried the most.",
+     "outcome": 0
     },
     {
      "t": "mcq",
-     "p": "Why did golden-winged sunbirds defend flower patches?",
+     "p": "Why did golden-winged sunbirds guard patches of flowers?",
      "opts": [
-      "They liked the colour",
-      "To build nests",
-      "Defended flowers held more nectar, saving feeding time"
+      "They liked the colour of the flowers",
+      "Fuller flowers saved her feeding hours, worth more than the chasing",
+      "To build nests in the patch",
+      "To keep the flowers from being picked by people"
      ],
-     "a": 2,
-     "why": "The extra nectar was worth more than the effort spent chasing.",
-     "outcome": 2
+     "a": 1,
+     "why": "Guarding pays only when the gain is bigger than the cost.",
+     "outcome": 3
     },
     {
      "t": "fill",
-     "p": "Helping a relative pays when relatedness times benefit is bigger than the ____.",
+     "p": "Helping a relative pays when relatedness times the gain is bigger than the ____.",
      "a": [
       "cost"
      ],
      "why": "This is Hamilton's rule.",
-     "outcome": 4
+     "outcome": 5
     },
     {
-     "t": "fill",
-     "p": "A rank order where A beats B, B beats C and A beats C is called a ____ hierarchy.",
-     "a": [
-      "linear"
+     "t": "mcq",
+     "p": "When scientists say vervet monkeys 'trust' one another, what have they actually measured?",
+     "opts": [
+      "Who grooms whom and who answers whose call",
+      "How the monkeys feel inside",
+      "How many genes they share",
+      "Which monkey has the highest rank"
      ],
-     "why": "Linear means in a straight line.",
-     "outcome": 0
+     "a": 0,
+     "why": "Trust is read from what the monkeys do. What they sense inside is not known.",
+     "outcome": 6
     },
     {
      "t": "truefalse",
-     "p": "Female Belding's ground squirrels call alarms more when relatives are nearby.",
+     "p": "Female Belding's ground squirrels call alarms more when their relatives live nearby.",
      "a": true,
      "why": "True. This is the pattern Paul Sherman found.",
-     "outcome": 4
+     "outcome": 5
     },
     {
      "t": "match",
@@ -1743,102 +1751,95 @@
        "one eighth"
       ],
       [
-       "Identical twin",
-       "one"
+       "Mother and her child",
+       "one half"
       ]
      ],
      "a": "pairs as given",
      "why": "These numbers are used in Hamilton's rule.",
-     "outcome": 4
+     "outcome": 5
     },
     {
      "t": "write",
      "p": "In the Give-Way Table, why do you count only clear give-ways?",
      "lines": 2,
-     "a": "So that you do not count birds who moved for another reason, which would make the table wrong.",
+     "a": "So that you do not count birds who moved for another reason. That would make the table wrong.",
      "why": "A strong answer mentions keeping the record honest.",
      "outcome": 0
     },
     {
      "t": "write",
-     "p": "Why do speckled wood butterfly intruders give up so quickly?",
+     "p": "A speckled wood butterfly leaves a sunny patch within seconds if another already sits there. Why do most contests end early?",
      "lines": 2,
-     "a": "Because the owner nearly always wins, and fights are costly, so it is not worth trying.",
-     "why": "Owner wins is a simple rule that keeps fights short.",
-     "outcome": 3
+     "a": "Fights can injure both rivals, so it pays to settle with a display or a simple rule such as 'the first one there keeps the place'.",
+     "why": "A strong answer names the cost of fighting.",
+     "outcome": 4
     },
     {
      "t": "order",
      "p": "Put Sherman's study in order.",
      "a": [
-      "Mark hundreds of squirrels",
+      "Mark the squirrels of one meadow",
       "Work out who is related to whom",
-      "Watch for alarm calls",
+      "Watch who gives the alarm calls",
       "Compare callers with and without relatives nearby"
      ],
-     "why": "Knowing the families came first, so the calls could be matched to kin.",
-     "outcome": 4
+     "why": "Knowing the families came first, so the calls could be matched to relatives.",
+     "outcome": 5
     },
     {
      "t": "count",
-     "p": "One hawk token meets a dove token. How many points does the hawk get?",
-     "a": "4",
-     "why": "Hawk meets dove: the hawk plan takes the whole prize of 4.",
-     "outcome": 3
+     "p": "Two hawk plans meet. The prize is 4 and the injury costs 10. How many points does each hawk average?",
+     "a": "-3",
+     "why": "4 minus 10 is minus 6. Shared between two hawks, that is minus 3 each.",
+     "outcome": 4
     },
     {
      "t": "sort",
-     "p": "Sort each by when a territory is worth defending.",
+     "p": "Sort each by whether a territory is worth guarding.",
      "cats": [
-      "Worth it",
-      "Not worth it"
+      "Worth guarding",
+      "Not worth guarding"
      ],
      "items": [
       [
-       "a middle amount of food",
-       "Worth it"
+       "a middling amount of food in a small patch",
+       "Worth guarding"
       ],
       [
        "almost no food",
-       "Not worth it"
+       "Not worth guarding"
       ],
       [
-       "so much food that intruders flood in",
-       "Not worth it"
+       "plenty of food everywhere",
+       "Not worth guarding"
       ],
       [
-       "good flowers and few rivals",
-       "Worth it"
+       "full flowers and few rivals",
+       "Worth guarding"
       ]
      ],
      "a": "as given",
-     "why": "Defending pays only in the middle, where gains beat costs.",
-     "outcome": 2
-    },
-    {
-     "t": "draw",
-     "p": "Draw a map of a territory with three song perches and two chase arrows.",
-     "a": "A rough map with three dots for perches, two arrows for chases and a line round the edge.",
-     "why": "Song perches often mark the edges of a territory.",
-     "outcome": 2
+     "why": "Guarding pays only in the middle, where the gain beats the cost.",
+     "outcome": 3
     },
     {
      "t": "perspective",
      "p": "Is the Forest Troop's calm way of life 'culture'?",
      "views": [
       {
-       "who": "Robert Sapolsky",
-       "says": "Yes. New males learned it from the troop, so it was passed on."
+       "who": "Robert Sapolsky and Lisa Share",
+       "says": "Yes. Males who came later took up the calm ways, so a way of life was passed on."
       },
       {
-       "who": "A cautious scientist",
-       "says": "Maybe not. The extra females could explain the calm without any learning."
+       "who": "Cautious primate researchers",
+       "says": "Maybe not. One troop, with extra females for each male, leaves other explanations open."
       }
      ],
      "ask": "What would you need to find out to decide?",
-     "a": "Answers vary. A strong answer suggests comparing troops with many females but no calm history.",
+     "a": "Answers vary. A strong answer suggests comparing other troops with many females and no history of fighting.",
      "why": "This is how scientists test one explanation against another.",
-     "outcome": 5
+     "outcome": 7
     },
     {
      "t": "label",
@@ -1846,48 +1847,37 @@
      "labels": [
       "cost",
       "relatedness",
-      "benefit"
+      "gain"
      ],
      "art": "A balance scale with one pan labelled with a little helper animal and the other pan with a fraction and a pile of tokens.",
      "a": [
       "cost: what the helper loses",
-      "relatedness: the shared-gene fraction",
-      "benefit: what the relative gains"
+      "relatedness: the share of genes in common",
+      "gain: what the relative receives"
      ],
-     "why": "The scale tips towards helping when relatedness times benefit is heavier.",
-     "outcome": 4
-    },
-    {
-     "t": "mcq",
-     "p": "What is a matriline?",
-     "opts": [
-      "A group of animals who all have the same size",
-      "A line of female relatives: a mother, her daughters and her sisters",
-      "A fight between two females"
-     ],
-     "a": 1,
-     "why": "Matrilines are the families that spotted hyena and macaque societies are built around.",
-     "outcome": 6
+     "why": "The scale tips towards helping when relatedness times gain is heavier than the cost.",
+     "outcome": 5
     },
     {
      "t": "write",
-     "p": "Older female orcas lead to salmon in hard years. Name one thing known and one not known.",
+     "p": "Older female orcas lead to salmon in hard years. Name one thing known and one thing not known.",
      "lines": 3,
-     "a": "They know that these females lead more in years when salmon are scarce. They do not know what the females know, intend or feel.",
+     "a": "Known: these females lead more in years when salmon are scarce. Not known: what they remember, intend or sense.",
      "why": "A strong answer separates what was measured from what is not known.",
-     "outcome": 6
+     "outcome": 2
     },
     {
      "t": "mcq",
      "p": "Which pair of events shows reciprocity?",
      "opts": [
-      "Unrelated monkeys groom each other, then answer each other's calls",
       "A mother feeds her own chick",
-      "A stag roars at a rival"
+      "A stag roars at a rival",
+      "Two unrelated monkeys groom each other most days",
+      "A hen steps back for a hen of higher rank"
      ],
-     "a": 0,
-     "why": "Reciprocity is trading help over time, between animals who meet again.",
-     "outcome": 7
+     "a": 2,
+     "why": "Reciprocity is help returned later between animals who meet again and again.",
+     "outcome": 6
     }
    ]
   },
@@ -1899,64 +1889,75 @@
    "items": [
     {
      "t": "write",
-     "p": "A small macaque from a top family beats a big one from a low family. What does this tell you about rank?",
+     "p": "A small macaque of a high-ranking family makes a bigger young male step aside. What does this tell you about rank?",
      "lines": 2,
-     "a": "Rank can depend on who will help you, not only on your own size.",
-     "why": "Allies and family make rank a social fact.",
+     "a": "Rank can depend on who will back you, not only on your own size.",
+     "why": "Relatives and friends make rank a social thing.",
      "outcome": 1
     },
     {
      "t": "write",
-     "p": "Why might a sunbird stop defending when flowers are everywhere?",
+     "p": "Why might a sunbird stop guarding when flowers everywhere are full?",
      "lines": 2,
-     "a": "Because there is so much nectar that guarding gives little extra, and there are too many intruders to chase.",
-     "why": "When food is plentiful, defending costs more than it gains.",
-     "outcome": 2
-    },
-    {
-     "t": "perspective",
-     "p": "Are humans built for rank, or for equality?",
-     "views": [
-      {
-       "who": "Christopher Boehm",
-       "says": "Many bands hold bullies down and share equally."
-      },
-      {
-       "who": "Some psychologists",
-       "says": "Every human group forms ranks, even when people hide it."
-      }
-     ],
-     "ask": "Which fits your own experience better, and why?",
-     "a": "Answers vary. A strong answer gives an example from school or family.",
-     "why": "Both views use real evidence about humans.",
-     "outcome": 5
-    },
-    {
-     "t": "mcq",
-     "p": "In the hawk and dove game, what happens in a group of all doves?",
-     "opts": [
-      "Nothing can change",
-      "Everyone gets hurt",
-      "A hawk who arrives does very well"
-     ],
-     "a": 2,
-     "why": "A hawk wins every contest against doves without risk, so hawks spread.",
+     "a": "So much nectar is around that guarding gives little extra, and chasing all the visitors costs more than it gains.",
+     "why": "When food is plentiful everywhere, guarding does not pay.",
      "outcome": 3
     },
     {
-     "t": "truefalse",
-     "p": "Hamilton's rule says animals should never help strangers.",
-     "a": false,
-     "why": "False. It explains helping relatives. Other reasons, such as being helped back later, can explain helping strangers.",
+     "t": "perspective",
+     "p": "Are people built for steep ranks, or for staying level?",
+     "views": [
+      {
+       "who": "Christopher Boehm",
+       "says": "Many hunter-gatherer bands share meat, tease anyone who boasts and join against a person who tries to control the rest."
+      },
+      {
+       "who": "Psychologists who study status",
+       "says": "People in every kind of group seem to notice who is respected, even when the group works to keep everyone level."
+      }
+     ],
+     "ask": "Which fits your own experience better, and why?",
+     "a": "Answers vary. A strong answer gives an example from school or a group of friends.",
+     "why": "Both views use real evidence about people, who are animals too.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "In the hawk and dove game, a group is made almost entirely of doves. What happens when a hawk arrives?",
+     "opts": [
+      "Nothing can change",
+      "The hawk scores well, so hawks spread",
+      "Everyone is hurt at once",
+      "The hawk scores 0 against every dove"
+     ],
+     "a": 1,
+     "why": "A hawk against doves takes the whole prize without injury.",
      "outcome": 4
     },
     {
-     "t": "fill",
-     "p": "Rank that runs in families is called a ____ hierarchy.",
-     "a": [
-      "nepotistic"
+     "t": "mcq",
+     "p": "Why are Hamilton's rule and the idea of reciprocity both needed?",
+     "opts": [
+      "Hamilton's rule explains help to strangers",
+      "Reciprocity explains only help to relatives",
+      "Both explain only fights",
+      "The rule covers relatives. Reciprocity covers unrelated animals"
      ],
-     "why": "Nepotistic means favouring relatives.",
+     "a": 3,
+     "why": "Relatives share genes. Unrelated animals can swap help over time.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "A spotted hyena cub takes a rank just below her ____.",
+     "opts": [
+      "mother",
+      "father",
+      "oldest brother",
+      "grandfather"
+     ],
+     "a": 0,
+     "why": "Her mother and relatives back her.",
      "outcome": 1
     },
     {
@@ -1965,15 +1966,16 @@
      "cats": [
       "Sapolsky",
       "Sherman",
-      "Maynard Smith and Price"
+      "Maynard Smith and Price",
+      "Hamilton"
      ],
      "items": [
       [
-       "the Forest Troop's calm culture",
+       "the stress hormone of low-ranking baboons",
        "Sapolsky"
       ],
       [
-       "ground squirrels calling near kin",
+       "ground squirrels calling near relatives",
        "Sherman"
       ],
       [
@@ -1981,7 +1983,11 @@
        "Maynard Smith and Price"
       ],
       [
-       "stress and rank in baboons",
+       "the rule: relatedness times gain beats cost",
+       "Hamilton"
+      ],
+      [
+       "the Forest Troop's calm way of life",
        "Sapolsky"
       ]
      ],
@@ -1993,114 +1999,98 @@
      "t": "order",
      "p": "Put the Forest Troop story in order.",
      "a": [
-      "Aggressive males eat at the rubbish pit",
-      "Tuberculosis kills the pit-eating males",
-      "The troop becomes calmer",
-      "New males join and learn the calm ways"
+      "Aggressive males feed at the lodge's rubbish pit",
+      "The meat in the pit carries tuberculosis, and every male who fed there dies",
+      "The troop is left with calmer males and extra females for each male",
+      "Ten years later every male is a newcomer, and the troop is still calm"
      ],
-     "why": "The change came first, then it was passed on.",
-     "outcome": 5
+     "why": "The change came first, and then the newcomers took it up.",
+     "outcome": 7
     },
     {
      "t": "count",
-     "p": "A bird can help three sisters, each gaining 4. Relatedness is one half. What is relatedness times total benefit?",
+     "p": "A bird can help three sisters, each gaining 4. Relatedness is one half. What is relatedness times the total gain?",
      "a": "6",
      "why": "Three sisters times 4 is 12. One half of 12 is 6.",
-     "outcome": 4
+     "outcome": 5
     },
     {
      "t": "draw",
-     "p": "Draw a bar chart comparing average points per contest for hawks and doves in your 7-hawk bag.",
-     "a": "Two bars: a short, possibly below-zero bar for hawks and a taller bar for doves.",
+     "p": "Draw a bar chart of the average points per contest for hawks and for doves in your 7-hawk bag.",
+     "a": "Two bars: a short bar below zero for hawks and a higher bar for doves.",
      "why": "When hawks are common, doves usually average more.",
-     "outcome": 3
-    },
-    {
-     "t": "label",
-     "p": "Label the parts of a who-beats-whom table.",
-     "labels": [
-      "the winners column",
-      "the losers row",
-      "a tally"
-     ],
-     "art": "A grid with bird names down the left side, bird names across the top, and tally marks in some boxes.",
-     "a": [
-      "the winners column: birds who stayed",
-      "the losers row: birds who gave way",
-      "a tally: one give-way"
-     ],
-     "why": "Reading the table row by row shows who wins most.",
-     "outcome": 0
+     "outcome": 4
     },
     {
      "t": "match",
-     "p": "Match each animal to the rule shown.",
+     "p": "Match each animal to the idea shown.",
      "pairs": [
       [
        "Speckled wood butterfly",
-       "the owner wins"
+       "the first to settle keeps the place"
       ],
       [
        "Golden-winged sunbird",
-       "defend only if worth it"
+       "guard only when it is worth it"
       ],
       [
        "Belding's ground squirrel",
-       "help relatives"
+       "call more when relatives are near"
       ],
       [
        "Red deer",
-       "display before fighting"
+       "roar before fighting"
       ]
      ],
      "a": "pairs as given",
-     "why": "Each animal is a clear example of one rule.",
+     "why": "Each animal is a clear case of one idea.",
      "outcome": 3
     },
     {
      "t": "write",
-     "p": "Design a test to check whether a new member of your class learns its 'culture'.",
+     "p": "Design a test to see whether a newcomer to your class takes up its way of doing things.",
      "lines": 2,
-     "a": "Watch what a new child does in the first day and after two weeks, and compare with how others behave.",
+     "a": "Watch what the newcomer does on the first day and after two weeks, and compare with how the others behave.",
      "why": "A strong answer compares before and after.",
-     "outcome": 5
+     "outcome": 7
     },
     {
      "t": "mcq",
-     "p": "A crow wins against a bigger crow at her own nest. Which rule might explain this?",
+     "p": "Why is 'queen' a misleading word for the egg-laying mother of a honeybee colony?",
      "opts": [
-      "Bigger always wins",
-      "The owner usually wins",
-      "Crows have no ranks"
+      "She is not the mother of any bee",
+      "She rules the colony from the hive door",
+      "She lays the eggs but gives no orders to the workers",
+      "She is the largest of all the bees and therefore the strongest"
      ],
-     "a": 1,
-     "why": "Owners often win because the place is worth more to them and they know it well.",
-     "outcome": 3
+     "a": 2,
+     "why": "Scout bees pick the colony's new home by dancing for the places they have found.",
+     "outcome": 2
     },
     {
      "t": "odd",
-     "p": "Odd one out, and why? A sister, a cousin, a half-sister, a stranger.",
-     "a": "The stranger, because relatedness is zero.",
-     "why": "The others share some genes from the same family.",
-     "outcome": 4
+     "p": "Odd one out, and why? A sister, a cousin, a half-sister, an unrelated stranger.",
+     "a": "The stranger, because relatedness is 0. The others share some genes from the same family.",
+     "why": "Hamilton's rule gives a stranger a relatedness of 0.",
+     "outcome": 5
     },
     {
      "t": "perspective",
-     "p": "Do Asian elephant herds have one matriarch who leads?",
+     "p": "Do all Asian elephant herds have one matriarch who leads?",
      "views": [
       {
-       "who": "Vidya and Sukumar, 2005",
-       "says": "Herds in southern India are female families of close relatives, with older females guiding them."
+       "who": "T. N. C. Vidya and Raman Sukumar, 2005",
+       "says": "Herds in southern India are families of close female relatives, with older females guiding them."
       },
       {
-       "who": "A 2016 study in Sri Lanka",
-       "says": "The herds seemed looser, with no one clear matriarch, so leading may be shared."
+       "who": "Shermin de Silva and her team, in Sri Lanka",
+       "says": "Herds there seem looser, so leading may be shared."
       }
      ],
      "ask": "What would you need to watch to decide?",
      "a": "Answers vary. A strong answer suggests following named females over many years to see who leads travel.",
      "why": "Scientists still disagree, and different places may differ.",
-     "outcome": 6
+     "outcome": 2
     }
    ]
   }
@@ -2108,167 +2098,167 @@
  "quiz": [
   {
    "t": "mcq",
-   "p": "Two hens meet at a tray every morning. After a week, one always steps back with no pecking. What does this show?",
+   "p": "Two street dogs meet at one tea stall daily. Today both reach for a chapati, and one steps back. Nobody bites. What does this fit best?",
    "opts": [
-    "The hens have forgotten each other",
-    "The hens are ill",
-    "They have settled a rank order, so the quarrel ends early",
-    "There is not enough food"
+    "The dogs have never met before",
+    "They settled who gives way, so a look ends the contest",
+    "The dog who stepped back is ill",
+    "There was no food worth wanting"
    ],
-   "a": 2,
-   "why": "Once each hen knows who gives way, a step back replaces a fight.",
+   "a": 1,
+   "why": "A settled rank order means each one knows how the contest ends, so a look is enough.",
    "outcome": 0
   },
   {
    "t": "mcq",
-   "p": "A young female spotted hyena eats before an adult from another family. Which idea explains it best?",
+   "p": "Baboons wore GPS collars. Three females set off for water and the troop followed. The male of highest rank stayed put. What does this show?",
    "opts": [
-    "Her mother has a high place in the clan, and her family backs her",
-    "She is stronger than the adult",
-    "She is older than the adult",
-    "The males of the clan chose her"
+    "The collars made the troop move",
+    "Rank decides where a troop goes",
+    "Males never walk with females",
+    "Who gives way and who the troop follows can differ"
    ],
-   "a": 0,
-   "why": "Cubs take a rank just below their mother, held up by relatives.",
+   "a": 3,
+   "why": "Rank is about stepping back. Leading is about whom the others follow. Baboons showed the two can differ.",
    "outcome": 1
   },
   {
    "t": "mcq",
-   "p": "Researchers followed resident orcas. In years when salmon were scarce, who often led the group towards food?",
+   "p": "A hyena cub of a high-ranking mother feeds at a kill before several grown hyenas of other families. What best explains this?",
    "opts": [
-    "The largest young male",
-    "A visiting male",
-    "The youngest calf",
-    "An older female who no longer has calves"
+    "Her mother and relatives back her, so others step back for her",
+    "She is stronger than the grown hyenas",
+    "She is older than the grown hyenas",
+    "The males of the clan chose her"
    ],
-   "a": 3,
-   "why": "Older females led most in poor salmon years, as Lauren Brent's team found.",
-   "outcome": 6
+   "a": 0,
+   "why": "A cub takes a rank just below her mother's, held up by her relatives.",
+   "outcome": 1
   },
   {
    "t": "mcq",
-   "p": "A magpie robin chases other magpie robins from a garden with plenty of food, but lets birds pass in a garden with almost none. Which idea fits?",
+   "p": "What does the oldest female, the matriarch, give an elephant family?",
    "opts": [
-    "A bird always defends wherever she sits",
-    "A bird defends a space when the space is worth the effort",
-    "A bird defends only against bigger birds",
-    "A bird defends at random"
+    "Orders that the others must obey",
+    "The best food at every meal",
+    "Knowledge she has gathered over many years, which the family uses",
+    "Protection only from other elephant herds"
    ],
-   "a": 1,
-   "why": "Defending pays only when the gain beats the cost.",
+   "a": 2,
+   "why": "The matriarch does not rule. The family uses what she has learnt over 50 or 60 years.",
    "outcome": 2
   },
   {
    "t": "mcq",
-   "p": "In your points game there is 1 hawk and 9 doves. Which plan is likely to average more points per contest played?",
+   "p": "Researchers studied film of resident orcas for 35 years. What did they find, and what is still unknown?",
    "opts": [
-    "The dove plan, because it never fights",
-    "Both the same",
-    "Neither scores",
-    "The hawk plan, because it rarely meets another hawk"
+    "The largest young males led most. Their reasons are known",
+    "Older females led most in poor years. Their memory cannot be checked",
+    "All the females led equally. Nothing more is known",
+    "Calves led most. Nobody knows why"
+   ],
+   "a": 1,
+   "why": "Lauren Brent's team found older females at the front in poor salmon years. What they remember cannot be checked.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Guarding saves a sunbird 3 hours of feeding a day. Chasing costs her 1 hour. What does the territory rule say?",
+   "opts": [
+    "Do not guard, because chasing takes any time at all",
+    "Guard, but only when no other bird is near",
+    "Do not guard, because gain and cost are the same",
+    "Guard, because the gain is bigger than the cost"
    ],
    "a": 3,
-   "why": "Hawk meets dove scores 4. Doves mostly meet doves and score 2, or meet the hawk and score 0, so they average less.",
+   "why": "Guarding pays only when the gain is bigger than the cost. Here 3 hours is more than 1 hour.",
    "outcome": 3
   },
   {
    "t": "mcq",
-   "p": "A bird can help a half-sister's chicks at a cost of 3. The benefit to them is 20, and relatedness is one quarter. Does helping pay by Hamilton's rule?",
+   "p": "In the hawk and dove game, the prize is 4 and injury costs 10. With 9 hawks and 1 dove, which plan scores better?",
    "opts": [
-    "Yes, because 5 is more than 3",
-    "No, because 20 is bigger than 3",
-    "No, because one quarter is smaller than 3",
-    "It cannot be worked out"
+    "The dove, who scores 0 while a hawk averages minus 3",
+    "The hawk, who always scores 4",
+    "Both score the same",
+    "The hawk, because hawks never meet each other"
    ],
    "a": 0,
-   "why": "One quarter of 20 is 5, which is more than 3.",
+   "why": "Hawks meeting hawks lose points to injury. A dove who backs off scores 0, which is better than minus 3.",
    "outcome": 4
   },
   {
    "t": "mcq",
-   "p": "Why do scientists say the Forest Troop's calm may not prove culture?",
+   "p": "In the hawk and dove game, injury now costs 20, not 10. What happens to the stable share of hawks?",
    "opts": [
-    "Baboons cannot learn",
-    "It was one troop, and the extra females could also explain the calm",
-    "The troop lived in a zoo",
-    "Nobody measured anything"
+    "It rises, because fighting pays more",
+    "It stays at 4 in 10",
+    "It falls, from 4 in 10 to about 2 in 10",
+    "It rises to 10 in 10"
+   ],
+   "a": 2,
+   "why": "Costlier fights mean fewer fighters.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A bird can warn her cousin's chicks of a snake. It costs her 2. The chicks gain 24. Relatedness is one eighth. Does helping pay?",
+   "opts": [
+    "No, because one eighth is smaller than 2",
+    "Yes, because one eighth of 24 is 3, more than 2",
+    "Yes, because 24 is bigger than 2 and relatedness does not matter",
+    "No, because one eighth of 24 is 3, less than 2"
    ],
    "a": 1,
-   "why": "One troop, with extra females per male, gives other possible reasons.",
+   "why": "One eighth of 24 is 3, and 3 is bigger than 2.",
    "outcome": 5
   },
   {
    "t": "mcq",
-   "p": "Vervet monkeys answered an unrelated monkey's call for help more often if she had recently groomed them. What is trading help over time called?",
+   "p": "Paul Sherman marked Belding's ground squirrels in one meadow and learnt who was related. What did he find about the alarm calls?",
    "opts": [
-    "Display",
-    "Territory",
-    "Reciprocity",
-    "Kin"
-   ],
-   "a": 2,
-   "why": "Reciprocity means help now, help later.",
-   "outcome": 7
-  },
-  {
-   "t": "mcq",
-   "p": "Which statement about wolves in the wild fits the evidence best?",
-   "opts": [
-    "A pack is usually a family: parents with their young",
-    "A pack is strangers fighting up a ladder",
-    "Only the largest wolf may eat",
-    "A pack has no parents"
-   ],
-   "a": 0,
-   "why": "Mech found wild packs are families led by the parents.",
-   "outcome": 6
-  },
-  {
-   "t": "mcq",
-   "p": "In a meerkat group, who helps feed and guard the pups?",
-   "opts": [
-    "Only the breeding female",
-    "Only the biggest male",
-    "Nobody",
-    "Many group members, including non-parents"
+    "All squirrels called equally",
+    "Males called most, because they live among strangers",
+    "Females called most when no relatives lived close by",
+    "Females called most when daughters or sisters lived close by"
    ],
    "a": 3,
-   "why": "Group members take turns on lookout and feed pups.",
+   "why": "The calls followed family. This fits Hamilton's rule, not 'for the good of the kind'.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Vervets listened longer to the call of an unrelated monkey who had recently groomed them. What did scientists measure?",
+   "opts": [
+    "What the monkeys did, not what they feel inside",
+    "That the monkeys trust each other, felt inside",
+    "That the monkeys are relatives",
+    "That the monkeys were afraid"
+   ],
+   "a": 0,
+   "why": "'Trust' here is a name for behaviour. What the monkeys sense inside is not known.",
    "outcome": 6
   },
   {
    "t": "mcq",
-   "p": "Baboon troops were tracked with GPS in Kenya. What decided where the troop went?",
+   "p": "Ten years on, every male in the Forest Troop was a newcomer, yet the troop was still calm. What does this suggest?",
    "opts": [
-    "Always the highest-ranking baboon",
-    "The troop followed when several baboons pulled the same way",
-    "Always the oldest female",
-    "Chance"
-   ],
-   "a": 1,
-   "why": "Shared decision-making, not rank alone, drove the movement.",
-   "outcome": 1
-  },
-  {
-   "t": "mcq",
-   "p": "Christopher Boehm found that many hunter-gatherer bands...",
-   "opts": [
-    "Had one strong ruler",
-    "Never shared",
-    "Shared food and teased those who boasted",
-    "Had no rules"
+    "Calmness is passed down in genes from the old males",
+    "The newcomers were all born calm",
+    "The newcomers took up the ways they found there",
+    "The troop's way of life never changes"
    ],
    "a": 2,
-   "why": "Many bands share equally and hold down anyone who tries to take control.",
-   "outcome": 5
+   "why": "Newcomers took up the troop's ways. Ways of behaving passed on by learning are called culture.",
+   "outcome": 7
   }
  ],
  "applications": [
   "Farmers know that adding new hens to a flock causes fighting until a new pecking order settles, so they add new birds slowly.",
-  "Many zoos keep wolves and monkeys in family groups where possible, because groups of strangers fight more.",
+  "Many zoos keep monkeys and other social animals in family groups where possible, because groups of strangers fight more.",
   "People who watch birds often spread out food and water in several places, because one bird cannot guard them all.",
-  "Schools try to build a culture where newcomers learn kind ways, much as new males who joined the Forest Troop learned its calm ways.",
-  "Wildlife managers know that losing the oldest females can harm a whole elephant or orca group, so older females are protected."
+  "Schools can help newcomers learn kind ways, much as males who joined the Forest Troop took up its calm ways.",
+  "People who study elephants and orcas watch the older females closely, because the whole group may use what they have learnt."
  ],
  "spotted": [
   {
@@ -2315,10 +2305,10 @@
   }
  ],
  "ask_kids": [
-  "Where do you see a rank order in your own life? How was it settled?",
-  "Have you ever helped someone in your family, or a friend, when it cost you something? Why?",
-  "What is one way your class or family welcomes a newcomer?",
-  "Who leads when your group travels somewhere? Is it always the same person?"
+  "Where do you see a rank order in your own life? How was it settled, and who steps back?",
+  "Who leads when your group travels somewhere? Is it the same person who is first in the queue?",
+  "If mothers and grandmothers are at the centre of a society, what might the young learn from them?",
+  "Would you choose to be a hawk or a dove when everyone else is a dove? And when everyone else is a hawk?"
  ],
  "jokes": [
   {

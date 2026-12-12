@@ -1,17 +1,17 @@
 # Building life from parts: can people write a living thing from scratch?
 `sci.frontiers.synthetic-life.L5`
 
-**Summary.** People have moved genes from one living being to another for fifty years, and factories now brew medicines inside yeast and bacteria. Since 2010, teams have printed the whole set of DNA letters for a bacterium, then started that set inside a living cell of a related bacterium. One cut-down cell lives with just 473 genes, and about a third of them have no known job. In this lesson you rebuild a page from paper strips and cut a dough recipe to its bare bones. You also weigh which building jobs the world should allow.
+**Summary.** Every living thing is made of tiny bags called cells. Each cell carries an instruction book written in a molecule called DNA. For about fifty years people have moved single instructions from one living being into another, so that yeast and bacteria make medicines in big tanks. In 2010 a team made the whole instruction book of a tiny bacterium from bottled chemicals, and started that book inside a living cell. In this lesson you work out what has really been built, and you weigh who should decide what may be built next.
 
-**Intro.** *A printer can make the letters of a bacterium's whole genome. Can people now print a living being?* In the Class 4 lessons on gene editing and on reading genomes, you met tools that cut and read the instructions inside living things. This lesson is about writing them. You will learn how a team printed over a million letters of DNA and started them inside a living cell of a related bacterium. You will find out why their first try made nothing at all, and why one missing letter was to blame. You will strip a dough recipe down to its bare bones, the same way builders stripped a bacterium. And you will weigh which new living things, if any, the world should allow, and who should decide.
+**Intro.** *A machine can now make all the DNA letters of a bacterium. So has anyone really made a living being?* This lesson starts from the beginning. First you will meet what living things do, what a cell is, and what DNA is. Then you will meet the word synthetic, which means made by joining simpler chemicals instead of taking something from a living being. You will find out what a team really did in 2010, and why many scientists said that was not making life. You will meet useful work that comes from this science, such as insulin for people with diabetes and a malaria medicine brewed in tanks. You will weigh many views on making life, learn who decides in India, and see why this work belongs only in approved laboratories.
 
 ## Learning outcomes
-0. Describe three different jobs: moving one gene, rewriting a whole genome, and building a genome from chemicals.
-1. Explain how the 2010 synthetic genome was built in stages from short pieces with matching overlaps.
-2. Explain why a printed genome still needs a living cell, and say what science does not know about what life is.
-3. Describe the stripped-down cell with 473 genes, and why the first designs failed.
-4. Explain how yeast and bacteria are used as living factories, and why a working factory can still be shut down.
-5. Describe two ways to keep built living things safe, and weigh views on ownership, benefit and India's rules.
+0. You will be able to say what a cell is and what DNA is. You will also be able to name the three jobs people call building life: moving a gene, rewriting a genome, and making a genome from chemicals.
+1. You will be able to explain how a whole genome was made from short printed pieces whose ends match.
+2. You will be able to say what the 2010 experiment showed. The printed DNA was started inside a living cell, and science has no final definition of life.
+3. You will be able to describe the cut-down cell with 473 genes, and say why the first paper designs failed.
+4. You will be able to explain how yeast and bacteria are used as living factories, and why a working factory can still be shut down.
+5. You will be able to give many views on making life, and on who owns and who gains. You will be able to say who decides in India. You will be able to say why nobody should grow microbes at home.
 
 ## Terms
 - **DNA**: The long molecule inside living things that carries their instructions, written in the four letters A, C, G and T. *e.g.* The DNA of a bacterium is one long loop.
@@ -40,233 +40,259 @@
 - **Digital organism**: A self-copying computer program, in a made-up computer world, used to study evolution. *e.g.* Avida runs thousands of digital organisms that copy and change.
 
 ## Explanations
-### Three very different jobs go by one name · *idea*
-**Definition:** Synthetic biology covers three jobs: moving a gene, rewriting a genome and making a genome from chemicals.
+### What living things do · *idea*
+A cow, a neem tree, a mushroom and a bacterium are all living beings. They take in food, grow, sense what is around them, make more of their own kind and hand on instructions to their young. A stone does none of these. Yet there is no final line. Scientists have no agreed definition of life. NASA uses a working one: a chemical system that keeps itself going and can change over generations. Viruses sit at the edge of every definition. So when you read later that someone made life, remember that the word is still being argued about.
+- e.g. Idli batter rises because yeast and bacteria in the batter are feeding and making more of themselves.
+- e.g. A seed in a packet is alive, though they are not growing yet.
+### Every living being is made of cells · *defined*
+**Definition:** A cell is a tiny bag with a skin around it, and is the smallest part of a living being that is alive by itself.
 
-People often say that scientists build life, but three very different jobs hide behind that phrase. The first is moving one gene from one living thing into another, which has been done since the 1970s. The second is rewriting a genome that already works, changing thousands of letters while keeping the shape. The third is making all the DNA from bottled chemicals and starting that DNA inside a cell. Even the third job has never begun with no living thing at all. Every attempt so far has needed a living cell to read the new instructions.
-- e.g. In 1978 a team put synthetic copies of the human insulin genes into bacteria, which is job one.
-- e.g. The yeast rewriting project changed all sixteen chromosomes, which is job two.
-- e.g. The 2010 bacterial genome was printed from chemicals, which is job three.
-### How a whole genome was printed in pieces and joined · *defined*
-**Definition:** A long piece of DNA is built by joining many short printed pieces whose ends match.
+A cell is a tiny bag of water and chemicals with a skin around it, called a membrane. A cell is the smallest part of a living being that is itself alive. Your body is made of about thirty trillion cells. A bacterium is one single cell, and that one cell does everything: feeds, grows and divides in two. Inside every cell there are tiny machines, made of molecules called proteins, that build things, break food and copy instructions. Nothing in this lesson happens without a cell. Every attempt to build a living being has so far needed a cell that was already alive.
+- e.g. The slimy coating on wet rice is a crowd of bacteria, each one a single cell.
+- e.g. A drop of curd holds millions of bacteria who turn milk sour as they feed.
+### DNA, a gene and a genome · *defined*
+**Definition:** DNA is the long molecule that carries a living being's instructions; one instruction is a gene, and all of them together are the genome.
 
-A machine can join DNA letters one at a time, but only for a short stretch before mistakes creep in. So the team designed 1,078 short pieces, each 1,080 letters long, and ordered them from a company. Neighbouring pieces shared 80 letters at their ends. Yeast cells then did the joining, in three rounds. Ten short pieces at a time became roughly a hundred and ten medium pieces. Ten medium pieces at a time became eleven large pieces. Those eleven were joined into one loop of 1,080,000 letters.
-- e.g. Builders use matching overlaps the way a tailor matches the pattern on two pieces of cloth.
-- e.g. The company read every short piece letter by letter before it was sent.
-### One missing letter stopped the whole thing · *defined*
-**Definition:** A single missing DNA letter in a gene the cell needs can stop the whole genome from working.
+Inside every cell is a very long molecule called DNA. DNA is the instruction book of a living being. The book is written with only four letters, A, C, G and T, in a long order. A stretch of this order that holds the instructions for one job is called a gene. One gene may say how to build one protein. All the DNA of a living being together is called their genome. A bacterium's genome is one closed loop of about a million letters. When a cell divides, the DNA is copied, so the young cell gets the same book.
+- e.g. A gene for making insulin tells a cell how to build the insulin protein.
+- e.g. Your genome came as two sets, one from each parent cell that made you.
+### What synthetic means, and three jobs that go by one name · *idea*
+**Definition:** Synthetic biology covers three jobs: moving a gene, rewriting a genome, and making a genome from chemicals.
 
-The first printed genome made no living cells at all. To find out why, the team built mixed loops, each one partly printed and partly natural. Ten of the eleven large pieces gave living cells when used with natural partners. That narrowed the fault to one large piece. Reading the letters of that piece showed that a single letter was missing from a gene the cell cannot do without. The team put the letter back, and the next cells grew. One letter in about 1,080,000 had cost about three months.
-- e.g. Builders found the fault by swapping printed pieces for natural ones, not by rereading everything.
+Synthetic means made by joining simpler chemicals, instead of being taken from a living being. Synthetic biology means designing and building living things, or rebuilding them, the way an engineer designs a machine. People often say that scientists build life. Three very different jobs hide behind that one phrase. The first job is moving one gene from one living being into another. The second job is rewriting a genome that already works, changing many letters but keeping the shape. The third job is making all the DNA from bottled chemicals, then starting that DNA inside a cell. The next three cards take one job each.
+- e.g. Synthetic cloth is made from chemicals; cotton cloth is taken from a plant. Synthetic DNA works the same way.
+- e.g. No attempt has ever started with no living being at all. Every one has needed a living cell.
+### Job one, moving a gene: insulin, and a factory in Bengaluru · *defined*
+**Definition:** A living factory is a tank of bacteria or yeast carrying an added gene, so that they make something useful.
+
+People with diabetes need a medicine called insulin. Before the 1980s that insulin came from the pancreas glands of cows and pigs. In 1978 a team at City of Hope and Genentech made synthetic copies of the human insulin genes. They put those genes into bacteria, and the bacteria then made human insulin. In 1982 the United States approved the first such insulin, called Humulin. In India, Biocon, the Bengaluru company founded by Kiran Mazumdar-Shaw, makes human insulin using a yeast. Biocon launched its brand Insugen in 2004. Today most insulin used in the world is made by bacteria or yeast, not taken from animals.
+- e.g. A large tank in which yeast or bacteria are grown to make something useful is called a fermenter.
+- e.g. Humulin, approved in 1982, was the first medicine of any kind made with gene technology.
+### Job two, rewriting a genome: the sixteen pieces of yeast DNA · *defined*
+**Definition:** Rewriting a genome means redesigning and rebuilding the DNA a living being already has, instead of adding one gene.
+
+Bakers' yeast, the yeast used in bread, keeps their DNA in sixteen long pieces. One long piece of DNA with many genes along it is called a chromosome. From about 2006, laboratories in several countries set out to rewrite every one of the sixteen. They left out stretches that looked unused. They added marks, so that new DNA can be told apart from old. By 2023 one living yeast strain carried more than half of their DNA in rewritten form. The last of the sixteen rewritten chromosomes was published in January 2025. Joining all sixteen into one living strain is still being worked on.
+- e.g. Rewritten yeast with extra built chromosomes grow about as well as ordinary yeast in many tests.
+- e.g. A new seventeenth chromosome was designed to carry 275 genes together that no yeast ever had in one place.
+### Job three, making a whole genome from chemicals · *defined*
+**Definition:** A whole genome is made by printing short pieces of DNA and joining them in rounds, from short to medium to long.
+
+A machine can join DNA letters one at a time, but only for a short stretch before mistakes creep in. So in 2010 a team in the United States ordered 1,078 short pieces from a company, each about 1,080 letters long. Builders call each short printed piece a cassette. The ends of neighbouring pieces were made the same, 80 letters long, so that the right pieces could be lined up in order. That shared part is called an overlap. Yeast cells then joined the pieces, ten at a time, in three rounds. At the end there was one loop of about 1,080,000 letters: a whole bacterial genome made from chemicals.
+- e.g. Matching overlaps work like a tailor matching the pattern on two pieces of cloth before stitching.
+- e.g. The company read every short piece letter by letter before sending the pieces.
+### The first printed genome grew nothing, and why · *defined*
+**Definition:** A single missing DNA letter, in a gene the cell needs, can stop a whole printed genome from working.
+
+The first printed loop made no living cells at all. The dishes stayed empty. To find the fault, the team built mixed loops, each one partly printed and partly natural. Ten of the eleven large printed pieces gave living cells when used with natural partners. So the fault lay in one large piece. The team then read the letters of that piece. One single letter was missing, from a gene the cell cannot do without. They put the letter back, and the next cells grew. One letter in about 1,080,000 had cost the team about three months. Reading everything again would have taken far longer.
+- e.g. The hunt worked like finding the dead bulb in a string of lights by testing half at a time.
 - e.g. The broken gene was one that starts the copying of DNA.
-### A printed genome still needs a living cell to start · *debated*
-The printed loop was put into a living cell of a related bacterium. That cell had its membrane, its proteins and the machinery that reads DNA. The cell's own DNA was lost or destroyed as the cells divided, so after a few generations only printed DNA was left. The new instructions were read by borrowed machinery. Some people called this making new life. Others said the team had only swapped the instruction book in a kitchen that was already running. Both sides agree on what was done. They disagree on what to call it.
-- e.g. The cell that received the printed loop was alive before the swap.
-- e.g. The daughter cells all carried only the printed instructions.
-- **Craig Venter and his team, in 2010:** This is a synthetic cell, controlled only by the printed genome and the first self-replicating cell on Earth whose parent is a computer. But we have not created life from scratch, because we used a recipient cell to start the genome.
-- **David Baltimore, a geneticist at Caltech, in 2010:** The printed DNA was a near copy of a natural genome and worked only inside a living cell. Venter has not created life, only mimicked it.
-### The stripped-down cell and the genes nobody understands · *defined*
-**Definition:** A minimal cell is a living cell carrying the smallest set of genes its builders could leave in place.
-
-The same group then asked how few genes a cell can live with. The 2010 bacterium had 901 genes. In 2016 the team reported a cell living with 473 genes, which they called a minimal cell. Of those 473, 149 genes, roughly one in three, have no known job. The cell grows and divides, and taking out more genes stops that, so these genes matter. Nobody can yet say what many of them do. The result showed how much is still unknown, even in a very small cell.
-- e.g. The small cell doubles about every three hours, against about one hour for the 2010 bacterium.
-- e.g. Genes were sorted by disabling them one at a time and seeing which cells still grew.
-### Why the first designs of the small cell failed · *defined*
-**Definition:** A design built only from what the designers understood left out genes the cell needed for healthy growth.
-
-Two teams each wrote down the genes they believed a cell must have. They used what biology books said and some early test results, and built those genomes. Neither lived. Better tests then showed why. Many genes are not strictly needed for life but are needed for healthy growth, and researchers call these quasi-essential genes. The first designs had left them out. After three more rounds of design, building and testing, a living cell appeared. Paper reasoning alone had not found these genes.
-- e.g. Some genes back each other up, so either one could go but not both.
-- e.g. Think of an aircraft with two engines, which flies on one and crashes with none.
-### Rewriting the sixteen chromosomes of yeast · *defined*
-**Definition:** The yeast rewriting project redesigned and built all sixteen chromosomes of bakers' yeast, in separate strains.
-
-Bakers' yeast has sixteen chromosomes. From about 2006 a group of laboratories in several countries set out to rewrite every one of them. They cut out stretches that looked unused. They added marks so the new DNA can be told from the old. They also built a switch that shuffles the gene order. By 2023 one living yeast strain had more than half of the DNA in rewritten form. The last of the sixteen rewritten chromosomes was published in January 2025. Joining all sixteen into one strain, together with the new seventeenth, is still being done.
-- e.g. The rewritten yeast with extra synthetic chromosomes grows about as well as ordinary yeast in many tests.
-- e.g. A new seventeenth chromosome was designed to hold all 275 genes for transfer RNAs, which no yeast ever had.
-### Insulin: the first living factory, and one made in India · *defined*
-**Definition:** A living factory is a tank of bacteria or yeast carrying a gene so that they make a useful substance.
-
-Before the 1980s, insulin for people with diabetes came from the pancreas glands of cows and pigs. In 1978 a team at City of Hope and Genentech made synthetic copies of the human insulin genes. They put these genes into bacteria, and the bacteria made human insulin. In 1982 the US approved the first such insulin, Humulin. In India, Biocon, the Bengaluru company founded by Kiran Mazumdar-Shaw, makes human insulin using a yeast called Pichia pastoris. Biocon launched the brand Insugen in 2004. Today, most insulin used by people with diabetes is made by bacteria or yeast.
-- e.g. Humulin, approved in 1982, was the first medicine of any kind made with this kind of gene technology.
-- e.g. Biocon's account says its insulin starts with fermenting yeast in large tanks.
-### Living factories, and why one of them stood idle · *debated*
-A team led by Jay Keasling at the University of California, Berkeley, put plant genes into yeast. The yeast then make artemisinic acid, the starting substance for the malaria medicine artemisinin. OneWorld Health, a non-profit company founded by Victoria Hale, led the effort to reach the market, with money from the Gates Foundation. The company Sanofi then built a factory that could make almost 60 tonnes of artemisinin a year, about a third of what the world needed. Then the price of plant-grown artemisinin fell below the running cost of the factory. In 2015 the factory made none. A living factory has to beat the farm on price, not only in the laboratory.
-- e.g. Sweet wormwood plants are the usual source of artemisinin. Tu Youyou, a Chinese scientist, found how to get it from the plant and shared the 2015 Nobel Prize in Physiology or Medicine.
-- e.g. A fermenter can be started in days, while a crop takes months.
-- e.g. The team gave away the rights to the yeast strains free of charge, so that medicine makers could use them.
-- **The team that built the yeast:** A tank can be switched on when a crop fails, which steadies the supply of a medicine that saves lives.
-- **Farmers who grow sweet wormwood:** A factory that starts and stops with the price takes away the market for a crop families depend on, and makes planting a gamble.
-### Living sensors, fuels and Indian laboratories · *idea*
-**Definition:** A biosensor is a living thing, or a part of one, designed to give a signal when it meets a chosen chemical.
-
-Living factories make more than medicine. Yeast already make ethanol from sugarcane juice and grain, and India mixes this fuel into petrol. Researchers have also designed bacteria that change colour near a chemical such as arsenic in water. This is a biosensor, and it has been tested only in laboratories. In India, ICGEB in New Delhi hosts the first publicly funded biofoundry. There, researchers design yeast and bacteria to make fuels and chemicals. CSIR-CFTRI in Mysuru is working on squalene and linalool made by engineered yeast. At IISER Pune, Amrita Hazra studies how RNA can be engineered to switch cell jobs.
-- e.g. Government plans, such as the BioE3 policy, now fund biofoundries in India.
-- e.g. A biosensor in a bottle in a laboratory is very different from one released in a village well, which would need approval.
-### DNA as a library: storing a book in letters · *defined*
-**Definition:** DNA storage means writing digital information as DNA letters, then reading it back by sequencing.
-
-DNA is also being tried as a way to store information, with no living cell at all. In 2012 George Church and his team at Harvard turned a 5.27-megabit book into DNA letters. They made the DNA on microchips and read the book back by sequencing. In 2013 Nick Goldman and Ewan Birney at EMBL-EBI stored files in DNA, including Shakespeare's sonnets. DNA holds a great deal in a tiny space and may last long. Writing and reading it is slow and costly today. Storing a book in DNA is a different job from building a living being, because this DNA is only a material that holds data.
-- e.g. One cup of DNA could hold the information of at least 100 million hours of high-definition video, according to the 2013 team.
-- e.g. Reading the book back used the same sequencing machines that read genomes.
-### Making a built organism unable to live outside · *defined*
-**Definition:** Biocontainment by designer diet makes a built microbe depend on a chemical that exists only in laboratories.
-
-Builders worry that a built microbe could escape and spread. One answer is to make the bacteria need something the wild cannot supply. In 2015 two groups, at Harvard and at Yale, rewrote the DNA of the bacterium Escherichia coli. Now some essential proteins work only when a laboratory amino acid is in the food. Without it, the bacteria die. In the studies, at least about a hundred billion bacteria were watched for one to three weeks. None were found alive without the laboratory chemical.
-- e.g. This method is called a designer diet.
-- e.g. Ordinary laboratory rules, such as sealed rooms and trained staff, are still used as well.
-### The line that builders have asked each other not to cross · *debated*
-Many molecules of living things come in two mirror forms, like a left hand and a right hand. All known life uses only one of the two forms. In December 2024, 38 scientists from nine countries wrote in the journal Science about mirror bacteria. They included synthetic biologist Kate Adamala, and several who had once hoped to build such organisms. They said mirror bacteria should not be made unless strong evidence shows they would be safe. Their worry is that defences work by gripping shapes. Plants, people and other animals all rely on this, and so do the tiny predators that eat bacteria. A mirror microbe might spread with nothing able to stop them. Other scientists say the danger is overstated.
-- e.g. Single mirror-form molecules are already made in small amounts in laboratories.
-- e.g. The warning asks for wide discussion before the work becomes possible, which the authors think is at least a decade away.
-- **The 2024 group of scientists, including synthetic biologists:** Mirror bacteria could be a danger with no known cure, so the world should agree not to build them before anyone can.
-- **Some other researchers:** The danger is overstated. Mirror bacteria would be at a competitive disadvantage, and a warning so far ahead could stop useful research. Andrew Ellington of the University of Texas argues this.
-### Who owns, who gains, who decides: patents, access and India's rules · *debated*
-A patent lets an inventor stop others from making an invention for some years, usually about twenty. In 1980 the US Supreme Court allowed a patent on a bacterium changed by Ananda Chakrabarty, a scientist born in India. Since then, built microbes have been patented. Supporters say patents pay for costly work. Others say living beings and their genes should not be owned, and that patents raise prices. The artemisinin team gave its rights away free to medicine makers. In India, the 1989 Rules cover genetically engineered organisms, including synthetic biology. Each institute has a biosafety committee. The Department of Biotechnology oversees research. The Genetic Engineering Appraisal Committee must approve any release into the environment.
-- e.g. A built microbe in a sealed tank is regulated differently from one released in a lake or field.
-- e.g. Insulin, malaria medicine and flavours are all made in living factories, but each raises a different question about price and access.
-- **Companies and many inventors:** Patents pay for years of costly work and bring in the money that builds factories and tests medicines.
-- **Some farmers' groups and public-health groups:** Living beings and their genes should not be owned, and patents can raise prices and keep medicines away from the people who need them.
-### What people mean when they say someone built life · *idea*
-The word life is used in two ways in this lesson. Builders use the word loosely, to mean a cell that grows and divides. Readers hear something larger, as if a person had made a being out of nothing. Science has no single agreed answer to what life is or where it begins, and the Class 5 lesson on the edge of life shows why. So when you read that someone built life, ask the plainer question. What exactly did they make, and what did they start from?
+### What really happened in 2010 · *debated*
+Here is the 2010 experiment in plain words. The printed loop of DNA was put into a living cell of a closely related bacterium. That cell was alive before the swap. She had her membrane, her proteins and the machinery that reads DNA. As the cells divided again and again, the cell's own DNA was lost, so after a few generations only the printed DNA was left. The printed instructions were read by machinery that the cell already had. Some people called this making new life. Others said the team had only changed the instruction book in a kitchen that was already running and cooking.
+- e.g. The cell that received the printed loop was a living cell, not an empty bag.
+- e.g. Colonies grew on the dish within two days, and every cell in them carried printed DNA only.
+- **Craig Venter and his team, in 2010:** This is a synthetic cell, controlled only by the printed genome, and the first cell on Earth whose parent is a computer. But we have not created life from scratch, because we used a living cell to start the genome.
+- **David Baltimore, a geneticist at Caltech, in 2010:** The printed DNA was a near copy of a natural genome, and worked only inside a living cell. Venter has not created life, only copied it closely.
+### The word life is used in two ways · *idea*
+Now you can see why one word causes so much argument. Builders often use the word life loosely, to mean a cell that grows and divides. A reader hears something much larger, as if a person had made a being out of nothing. Those are not the same claim. Science also has no single agreed answer to what life is or where life begins, as the first card said. So when you read that someone built life, ask the plainer question instead. What exactly did they make, and what did they start from? That question has a clear answer every time, even when the word does not.
 - e.g. The 2010 team started from a living cell and a printed genome.
-- e.g. The minimal cell team started from a living bacterium and took parts away.
+- e.g. The cut-down cell team, in the next card, started from a living bacterium and took genes away.
 - e.g. Nobody has yet started from chemicals alone.
 - **Many synthetic biologists:** A cell that grows and divides under printed instructions is enough to call this building life.
-- **Many other scientists and philosophers:** Until someone starts with no living thing at all, the word building life promises far more than was done.
-### A made cell: is she, he or they a living being? Many views · *debated*
-The cells of the 2010 and 2016 printed genomes grow, divide, use food and hand on their instructions. By the usual science checklists they are alive. They are living beings made partly by people and partly from a cell that was already living. Science has no single agreed definition of life. Science also cannot say what, if anything, a bacterium feels. Other traditions start elsewhere, and people disagree about whether building such a cell is wrong, wonderful or neither.
-- e.g. Nobody has yet made a cell from chemicals alone, so every built cell so far began inside a living cell.
-- e.g. The question of who cares for a built cell, and how far care extends, is asked in many traditions.
-- **Arthur Caplan, a bioethicist, in 2010:** The work undermines a fundamental belief about the nature of life and is as momentous as the discoveries of Galileo, Copernicus, Darwin and Einstein.
-- **Greg Petsko, a biochemist, in 2010:** There is no divinity in this work and nothing that should shock: builders are doing engineering, not playing God.
+- **Many other scientists and philosophers:** Until someone starts with no living being at all, the words building life promise far more than was done.
+### Is a made cell a living being? Many views · *debated*
+The bacteria made in 2010, and the cut-down ones made later, grow, divide, use food and hand on their instructions. By the usual checklists in biology they are alive. They are living beings made partly by people, and partly from a cell that was already living. Science cannot say what, if anything, a bacterium feels, and says so honestly. People disagree about whether making such a cell is wrong, wonderful or neither. Below are four views, from scientists and from Indian traditions. Read all four before you decide. Your own answer is worth writing down, with your reason beside it.
+- e.g. Nobody has yet made a cell from chemicals alone, so every made cell so far began inside a living cell.
+- e.g. The question of who cares for a made cell, and how far care reaches, is asked in many traditions.
+- **Arthur Caplan, a bioethicist, in 2010:** This work changes a deep belief about what life is, and it is as important as the discoveries of Galileo, Copernicus, Darwin and Einstein.
+- **Greg Petsko, a biochemist, in 2010:** There is nothing holy and nothing shocking here. The builders are doing engineering, not playing God.
 - **Teaching of the Jain tradition, as Jain teachers explain it:** Every living being, even a very small one, has a living soul and is owed care. What matters is how beings are treated, whoever built their bodies.
-- **Teaching of Advaita Vedanta, as its teachers explain it:** Consciousness is the ground of everything, so life is not something a person makes; building a cell rearranges what is already there.
+- **Teaching of Advaita Vedanta, as its teachers explain it:** Consciousness is the ground of everything, so life is not something a person makes. Building a cell rearranges what is already there.
+### The cut-down cell, and the genes nobody understands · *defined*
+**Definition:** A minimal cell is a living cell carrying the smallest set of genes its builders could leave in place.
+
+The same group then asked how few genes a cell can live with. The bacterium of 2010 had 901 genes. In 2016 the team reported a living cell with only 473 genes. Builders call such a cell a minimal cell. Of those 473 genes, 149, which is roughly one in three, have no known job. The cell grows and divides. Taking out more genes stops that, so those genes clearly matter. Nobody can yet say what many of them do. So even a very small cell is still not understood.
+- e.g. The small cell doubles about every three hours. The 2010 bacterium doubled about every hour.
+- e.g. Genes were sorted by switching them off one at a time and seeing which cells still grew.
+### Why the first designs of the small cell failed · *defined*
+**Definition:** A quasi-essential gene is one a cell can live without for a short time, but needs in order to grow well.
+
+Before that living small cell, two teams each wrote down on paper the genes they believed a cell must have. They used what biology books said and some early test results. Neither design lived. Better tests then showed why. Some genes are not strictly needed for a cell to stay alive, but are needed for healthy growth. Researchers call them quasi-essential genes. The paper designs had left them out. After three more rounds of designing, building and testing, a living cell appeared. Thinking on paper had not been enough. The cells themselves showed which genes were missing from the designers' lists.
+- e.g. Some genes back each other up, so either one may go, but not both.
+- e.g. Think of an aircraft with two engines. She flies on one engine and crashes with none.
+### A malaria medicine brewed in tanks, and why the tanks stood idle · *debated*
+Malaria is carried by mosquitoes and makes millions of people ill. One of the best medicines for malaria is artemisinin, which comes from a plant called sweet wormwood. A team led by Jay Keasling at Berkeley put plant genes into yeast, so that the yeast make the starting substance for that medicine. OneWorld Health, a non-profit company founded by Victoria Hale, led the work of taking it to market. The company Sanofi then built a factory that could make almost 60 tonnes a year, about a third of what the world needed. Then plant-grown medicine became cheaper than the factory's running cost. In 2015 the factory made none.
+- e.g. Tu Youyou, a Chinese scientist, found how to get artemisinin from the plant and shared the 2015 Nobel Prize in Physiology or Medicine.
+- e.g. A tank can be started in days. A crop of sweet wormwood takes months to grow.
+- e.g. The Berkeley team gave the rights to their yeast away free, so that medicine makers could use them.
+- **The team that built the yeast:** A tank can be switched on when a crop fails, which steadies the supply of a medicine that saves lives.
+- **Farmers who grow sweet wormwood:** A factory that starts and stops with the price takes away the market for a crop families depend on, and makes planting a gamble.
+### Living sensors, fuels, and laboratories in India · *idea*
+**Definition:** A biosensor is a living being, or a part of one, designed to give a signal when they meet a chosen chemical.
+
+Living factories make more than medicine. Yeast already turn sugarcane juice and grain into ethanol, and India mixes this fuel into petrol. A fuel made from living beings, or from what they make, is called a biofuel. Researchers have also designed bacteria who change colour near a chemical such as arsenic in water. Such a colour-changing bacterium is called a biosensor. In India, ICGEB in New Delhi runs the first publicly funded biofoundry, where researchers design yeast and bacteria. CSIR-CFTRI in Mysuru works on useful substances made by engineered yeast. At IISER Pune, Amrita Hazra studies how RNA can be designed to switch cell jobs.
+- e.g. Government plans, such as the BioE3 policy, now pay for biofoundries in India.
+- e.g. A colour-changing bacterium in a bottle in a laboratory is very different from one put into a village well, which would need approval.
+### DNA as a library: a book written in letters · *defined*
+**Definition:** DNA storage means writing information as DNA letters, then reading the letters back with a machine.
+
+DNA is also being tried as a way to store information, with no living cell at all. In 2012 George Church and his team at Harvard turned a whole book into DNA letters. They made that DNA on chips and read the book back with machines that read DNA. In 2013 Nick Goldman and Ewan Birney at EMBL-EBI stored files in DNA, including Shakespeare's sonnets. DNA holds a great deal in a tiny space and may last a long time. Writing and reading DNA is slow and costly today. This is a different job from building a living being, because here DNA is only a material that holds data.
+- e.g. One cup of DNA could hold the information of at least 100 million hours of high-quality video, according to the 2013 team.
+- e.g. Reading the book back used the same machines that read the genomes of living beings.
 ### Life-like programs inside a computer · *debated*
-Some researchers build artificial life with no chemistry at all. In the early 1990s, Thomas Ray's program Tierra let tiny self-copying programs mutate and compete for computer time. The programs ran inside a virtual computer, and parasites and hosts appeared among them. A later system, Avida, is used by biologists to test ideas about evolution and the origin of life. These digital organisms copy, change and compete. Scientists disagree about whether anything alive is there, because the programs have no body and need a computer to run.
-- e.g. The digital organisms cannot escape, because they run only inside a virtual computer.
-- e.g. Biologists have used Avida to study how the first self-copying programs might begin.
-- **Researchers who study digital evolution, such as the Avida group:** These programs evolve by the same rules of copying, change and selection, so they can show how evolution works.
-- **Many biologists and philosophers:** A program inside a computer has no body, no food and no chemistry, so it is a model of life and not a living being.
-### Signing your work inside the DNA, and a misprint that stayed · *idea*
-The printed genome of 2010 carried four hidden messages, written in DNA letters. They held the names of 46 people who did the work, a web address to write to, and three quotations. One quotation was meant to read: what I cannot create, I do not understand. The team wrote build and cannot understand instead, and the mistake went into the cells. Readers pointed it out, Caltech sent a photograph of the original blackboard, and the team said they would correct the letters. A signature in DNA shows who made a cell, and it can also carry a misprint.
-- e.g. Richard Feynman's blackboard at the time of his death in 1988 carried the original line.
-- e.g. The code was meant to be cracked, so that anyone who decoded it could write in and prove they had.
-- **The team that printed the genome, in the 2010 release:** Watermarks are an essential means to prove that a genome is synthetic and not native, and to name the laboratory of origin.
-- **Greg Petsko, a biochemist writing in Genome Biology, 2010:** A watermark, like the whole project, is practical work and not a claim to divinity: the builders are playing Thomas Edison, not God.
+Some researchers study artificial life with no chemistry at all. In about the early 1990s, Thomas Ray wrote a program called Tierra. Inside it, tiny programs copied themselves. Each copy changed a little, and the programs competed for computer time. They ran inside a pretend computer. Some programs appeared that lived off others. A later system called Avida is used by biologists to test ideas about how living beings change over many generations. A self-copying program in such a world is called a digital organism. Scientists disagree about whether anything alive is there, because these programs have no body and no chemistry.
+- e.g. The digital organisms cannot escape, because they run only inside a pretend computer.
+- e.g. Biologists have used Avida to study how copying, change and competition work together.
+- **Researchers who study digital evolution, such as the Avida group:** These programs copy, change and compete by the same rules as living beings, so they can show how change over generations works.
+- **Many biologists and philosophers:** A program inside a computer has no body, no food and no chemistry, so this is a model of life and not a living being.
+### Keeping a made microbe from living outside the laboratory · *defined*
+**Definition:** Biocontainment is any method that stops a made living being from surviving outside the laboratory.
+
+Builders worry that a made microbe could get out of a laboratory and spread. Builders call the ways of stopping that biocontainment. One idea is to make the bacteria need a chemical that the wild cannot supply. In 2015 two groups, at Harvard and at Yale, changed the DNA of a common bacterium. After the change, some of their necessary proteins work only when a laboratory-made chemical is in their food. Without that chemical, the bacteria die. In the studies, very large numbers of bacteria were watched for one to three weeks. None were found alive without it.
+- e.g. Builders call this a designer diet, because the bacteria can only eat in one special way.
+- e.g. Ordinary laboratory rules, such as sealed rooms and trained staff, are still used as well.
+### A line that builders have asked each other not to cross · *debated*
+Many of the molecules in living beings come in two mirror forms, like a left hand and a right hand. A molecule built as the mirror image of a natural one is called a mirror molecule. All known life uses only one of the two forms. In December 2024, 38 scientists from nine countries wrote in the journal Science about mirror bacteria. Among them was the synthetic biologist Kate Adamala, and several who had once hoped to build such bacteria. They said mirror bacteria should not be made unless strong evidence shows they would be safe. Their worry is that the defences of plants, people and other animals work by gripping shapes, and would not grip a mirror shape.
+- e.g. Single mirror-form molecules are already made in tiny amounts in laboratories.
+- e.g. The warning asks for wide discussion now, though the authors think the work is at least a decade away.
+- **The 2024 group of scientists, including synthetic biologists:** Mirror bacteria could be a danger with no known cure, so the world should agree not to build them before anyone is able to.
+- **Some other researchers, such as Andrew Ellington of the University of Texas:** The danger is overstated. Mirror bacteria would be poor at competing with ordinary ones. A warning given so far ahead could stop useful research.
+### Who owns, who gains, who decides · *debated*
+A patent is a legal right. It lets an inventor stop others from making an invention for some years, usually about twenty. In 1980 the United States Supreme Court allowed a patent on a bacterium changed by Ananda Chakrabarty, a scientist born in India. Since then made microbes have been patented. Supporters say patents pay for costly work. Others say living beings and their genes should not be owned, and that patents keep prices high. The Berkeley team gave their rights away free. In India, rules made in 1989 cover genetically engineered living beings. Each institute has a biosafety committee. The Department of Biotechnology oversees research. A committee called GEAC must approve any release into the environment.
+- e.g. A made microbe in a sealed tank is governed by different rules from one released into a lake or a field.
+- e.g. Insulin, malaria medicine and food flavours are all made in living factories, and each raises its own question about price and access.
+- **Companies and many inventors:** Patents pay for years of costly work, and bring in the money that builds factories and tests medicines.
+- **Some farmers' groups and public-health groups:** Living beings and their genes should not be owned. Patents can raise prices and keep medicines away from the people who need them most.
+### Why this work belongs only in approved laboratories · *defined*
+**Definition:** Making, changing or growing microbes is laboratory work that needs training, approved rooms and permission from the authorities.
+
+Everything in this lesson was done by trained teams, in laboratories built for the work, with permission. There are good reasons. Microbes are living beings who can spread, and a mistake cannot be called back. Sealed rooms, trained hands, waste rules and inspections exist because of that. In India the rules of 1989 and the committees in the last card decide what may be grown and what may be released. Nobody should try to make, change or grow microbes at home. Nobody should put any microbe into water, soil or air. Your work at home in this lesson is with paper, dough and questions, which is where the thinking happens anyway.
+- e.g. Even trained teams in laboratories must get approval before releasing anything into the environment.
+- e.g. Yeast in idli batter or in bread is ordinary food yeast, not a changed microbe, and cooking with them is not this work.
+### A signature inside the DNA, and a misprint that stayed · *idea*
+The printed genome of 2010 carried four hidden messages, written in DNA letters. A message written into a built genome on purpose is called a watermark. These held the names of 46 people who did the work, an address to write to, and three quotations. One quotation was meant to read: what I cannot create, I do not understand. The team wrote it wrongly, and the mistake went into the cells. Readers pointed this out, Caltech sent a photograph of the original blackboard, and the team said they would correct the letters. So a signature in DNA can show who made a cell, and can also carry a misprint.
+- e.g. Richard Feynman's blackboard, at the time of his death in 1988, carried the original line.
+- e.g. The hidden message was meant to be worked out, so that anyone who read it could write in and prove they had.
+- **The team that printed the genome, in their 2010 release:** Watermarks are needed to prove that a genome was built and not natural, and to name the laboratory where the work was done.
+- **Greg Petsko, a biochemist writing in Genome Biology, 2010:** A watermark, like the whole project, is practical work and not a claim to be divine. The builders are playing Thomas Edison, not God.
 
 ## Mostly agreed
-- Building a genome from chemicals takes years of work and a great deal of money. *How we know:* The team that printed the 2010 genome spent about fifteen years on the work, at a cost of about forty million US dollars.
-- A cell that starts with printed instructions passes them on to the next generation. *How we know:* Two days after the corrected loop went in, colonies were growing on the dish, and every cell in them carried only printed DNA.
-- A cell can lose hundreds of genes and still grow and divide. *How we know:* The minimal cell of 2016 lives with 428 fewer genes than the 2010 bacterium, though the small cell grows more slowly.
-- A microbe can be made to die without a chemical that only people can supply. *How we know:* In 2015 two teams watched at least a hundred billion rewritten bacteria for one to three weeks and found none alive without the laboratory amino acid.
+- Building a whole genome from chemicals takes years of work and a great deal of money. *How we know:* The team that printed the 2010 genome spent about fifteen years on the work, at a cost of about forty million US dollars.
+- A cell that starts with printed instructions passes those instructions on to the next generation. *How we know:* Two days after the corrected loop went in, colonies were growing on the dish, and every cell in them carried only printed DNA.
+- A cell can lose hundreds of genes and still grow and divide. *How we know:* The minimal cell of 2016 lives with 428 fewer genes than the 2010 bacterium, though she grows more slowly.
+- A microbe can be made to die without a chemical that only people can supply. *How we know:* In 2015 two teams watched very large numbers of changed bacteria for one to three weeks, and found none alive without the laboratory chemical.
 
 ## How we found out
-**Clyde Hutchison, Craig Venter, John Glass, Daniel Gibson, Elizabeth Strychalski of NIST, and their team in the United States, the 1990s to 2016.** In 1995 a team including Clyde Hutchison and Craig Venter read the genome of a very small bacterium. In 1999 Hutchison led work to find which of the genes of this bacterium could be spared. After the 2010 printed cell, with 901 genes, the group asked a plainer question. How few genes can a cell live with? Two teams each wrote a design on paper from what biology knew, and built it. Neither cell lived. Better tests then found a class of genes that are not strictly needed for life but are needed for healthy growth. This explained the failure. The team kept those genes and went through three more rounds of design, building and testing. In 2016 they published a living cell with 473 genes. Of those, 149, about one in three, still have no known job. Venter later said the work showed how little is known, rather than how much.  
-*What people believed before:* The genes a cell truly needs could be worked out on paper from what biologists already understood.
+**Clyde Hutchison, Craig Venter, John Glass, Daniel Gibson, Elizabeth Strychalski of NIST, and their team in the United States, the 1990s to 2016.** In 1995 a team including Clyde Hutchison and Craig Venter read all the DNA letters of a very small bacterium. In 1999 Hutchison led work to find which of her genes could be spared. After the printed cell of 2010, with 901 genes, the group asked a plainer question. How few genes can a cell live with? Two teams each wrote a design on paper, from what biology knew, and built it. Neither cell lived. Better tests then found genes that are not strictly needed for life, but are needed for healthy growth. That explained the failures. The team kept those genes and went through three more rounds of designing, building and testing. In 2016 they published a living cell with 473 genes. Of those, 149, about one in three, still have no known job. Venter later said the work showed how little is known, rather than how much.  
+*What people believed before:* The genes a cell truly needs could be worked out on paper, from what biologists already understood.
 
 ## Challenging perspectives
 - **The 2010 work created life.** (Many headlines in May 2010, answered by Craig Venter and David Baltimore; *debated*)  
-  For: Every part of the genome was printed from chemicals. The cells that grew carried only the printed instructions. Venter called them the first cells whose parent is a computer.  
-  Against: Venter himself said they had not created life from scratch, because they used a recipient cell. Baltimore said the team had mimicked life, not created it.
+  For: Every part of the genome was made from chemicals. The cells that grew carried only the printed instructions. Venter called them the first cells whose parent is a computer.  
+  Against: Venter himself said they had not created life from scratch, because they used a living cell to start the genome. Baltimore said the team had copied life closely, not created it.
 - **Nobody should ever build mirror bacteria.** (A large group of scientists in the journal Science, 2024; *debated*)  
-  For: Living defences grip molecules by shape, so a mirror microbe might spread with nothing able to stop them.  
-  Against: Other researchers, such as Andrew Ellington, say the danger is overstated. They say mirror bacteria would be at a competitive disadvantage. They also say a warning so far ahead could stop useful research.
+  For: The defences of living beings grip molecules by shape. A mirror microbe might spread with nothing able to stop them.  
+  Against: Other researchers, such as Andrew Ellington, say the danger is overstated. They say mirror bacteria would compete poorly. They also say a warning this far ahead could stop useful research.
 - **Printing a whole genome is the best way to learn how cells work.** (Debated among geneticists; *debated*)  
-  For: Building a genome forces builders to find every part a cell needs, as the failed designs showed.  
-  Against: Some geneticists argue that editing living genomes in many places teaches as much and costs far less.
-- **A yeast factory makes a medicine supply safer.** (The team that engineered the yeast for artemisinin; *debated*)  
+  For: Building a genome forces builders to find every part a cell needs, as the failed paper designs showed.  
+  Against: Some geneticists say that changing living genomes in many places teaches as much and costs far less.
+- **A yeast factory makes a medicine supply safer.** (The team that built the yeast for the malaria medicine; *debated*)  
   For: A tank can be started in days when a harvest fails, while a crop takes months to grow.  
-  Against: The factory made none of the medicine in 2015, because the plant-grown price fell below the running cost of the factory.
+  Against: The factory made none of the medicine in 2015, because the plant-grown price fell below the factory's running cost.
 
 ## Roots
-This lesson asked what it means to build a living thing. Every attempt so far has borrowed a living cell and kept parts nobody understands.
+This lesson asked what it means to build a living being. Every attempt so far has borrowed a cell that was already alive, and has kept parts nobody understands.
 
 **Deep truth.** Making something is not the same as understanding it. We build on what others left running, and we keep parts whose purpose we cannot explain.  
-*Habit it breaks:* We say we made something, when what we did was change one part of something already working.  
-*Evidence:* The printed genome needed a living cell. The minimal cell keeps genes whose jobs are unknown. Every design built only from what the team understood failed.
+*Habit it breaks:* We say we made something, when what we did was change one part of something that was already working.  
+*Evidence:* The printed genome needed a living cell. The cut-down cell keeps genes whose jobs are unknown. Every design built only from what the team understood failed.
 
 - *who am i:* You are someone who can build and change things, inside a world that was running long before you.
-- *what is life:* Living things hand on working machinery, and each new thing starts from one already going.
-- *what is this world:* The world is older and far more tangled than our designs, so our best plans still need testing.
+- *what is life:* Living beings hand on working machinery. Each new one starts from one already going.
+- *what is this world:* The world is older and far more tangled than our designs, so our best plans still have to be tested.
 
-Paati's spoonful of old batter, the emptied cell that read a printed loop, and the genes nobody can explain all say the same thing. Builders begin inside something that already works.
+Paati's spoonful of old batter, the living cell that read a printed loop, and the genes nobody can explain all say the same thing. Builders begin inside something that already works.
 
-- **Valmiki Ramayana, Bala Kanda, sarga 60:** When the gods refused to let King Trishanku enter heaven in his body, the sage Vishwamitra used his own power to send him up. Indra threw him down. In anger Vishwamitra built a new set of stars in the southern sky and began to make new gods and a new heaven. The gods pleaded with him. In the end he let his making stand, but Trishanku hangs there head down, between the two worlds. (A maker strong enough to build a new world still had to come to terms with the one that was already there. That is close to what printing a genome has turned out to be.)
-- **Tirukkural, verse 461:** “அழிவதூஉம் ஆவதூஉம் ஆகி வழிபயக்கும் / ஊதியமும் சூழ்ந்து செயல்” Thiruvalluvar wrote, in our own words: weigh what will be lost, what will be gained and what lasting good will follow, and only then act. (This is exactly what the family panel does with the six proposals, and what the mirror bacteria warning asks the world to do.)
-- Science (settled): A long piece of DNA can be built by joining short printed pieces whose ends overlap.
+- **Valmiki Ramayana, Bala Kanda, sarga 60:** The gods refused to let King Trishanku enter heaven in his body. The sage Vishwamitra used his own power to send him up, and Indra threw him down. In anger Vishwamitra built a new set of stars in the southern sky, and began to make new gods and a new heaven. The gods pleaded with him. In the end he let his making stand, but Trishanku hangs there head down, between the two worlds. (A maker strong enough to build a new sky still had to come to terms with the world that was already there. Printing a genome has turned out to be close to that.)
+- **Tirukkural, verse 461:** “அழிவதூஉம் ஆவதூஉம் ஆகி வழிபயக்கும் / ஊதியமும் சூழ்ந்து செயல்” Thiruvalluvar wrote, in our own words: weigh what will be lost, what will be gained, and what lasting good will follow, and only then act. (That is what the family panel does with the six proposals, and what the mirror bacteria warning asks the world to do.)
+- Science (settled): A long piece of DNA can be built by joining short printed pieces whose ends match.
 - Science (settled): A printed genome has so far always needed a living cell to read it.
 - Science (settled): A living cell needs genes whose jobs are not yet understood.
 - Science (debated): Whether the 2010 experiment counts as creating life is argued about.
-- Other view, Some engineers in synthetic biology: A cell is a machine like any other. Once the parts are listed and standardised, building living things will be no stranger than building a radio from a catalogue.
-- Practice, Find what was already running (3 min): Sit quietly. Think of one thing you made today, such as a drawing or a meal. Name three things you did not make that it needed, such as paper, flour or a working hand. Say thank you for each.
+- Other view, Some engineers in synthetic biology: A cell is a machine like any other. Once the parts are listed and made to standard sizes, building living beings will be no stranger than building a radio from a catalogue.
+- Practice, Find what was already running (3 min): Sit quietly. Think of one thing you made today, such as a drawing or a meal. Name three things you did not make that it needed, such as paper, flour or a working hand. Say thank you for each one.
 - Ask: What have you built that you do not fully understand?
 - Ask: What did you start from that someone else left running?
 - Ask: Which of the six proposals would you allow, and what would you require first?
 
 ## Deep and big questions
-- *deep:* If you build something and it works, does that mean you understand it? (hint: Think of the minimal cell, which lives with genes nobody can explain.)
-- *deep:* What would count as making life from nothing? (hint: List everything the 2010 cell was given before the printed DNA arrived.)
-- *big:* Should anyone be allowed to own a living thing they built? (hint: Think about seeds, medicines and who pays for the building.)
+- *deep:* If you build something and it works, does that mean you understand it? (hint: Think of the cut-down cell, who lives with genes nobody can explain.)
+- *deep:* What would count as making life from nothing? (hint: List everything the 2010 cell already had before the printed DNA arrived.)
+- *deep:* Where does a living being begin and end, if their instruction book can be swapped? (hint: The cells after the swap had new instructions and old machinery. Which part made them who they were?)
+- *big:* Should anyone be allowed to own a living being they built? (hint: Think about seeds, medicines, and who pays for the building.)
 - *big:* Is there any piece of work that scientists should agree never to do? (hint: Compare the mirror bacteria warning with other things people have agreed not to build.)
-- *big:* If a built microbe can save lives, who should decide whether to release them? (hint: Think about the people nearby, the builders, the people who would be helped and the rules of the country.)
-- *big:* Is a cell made by people a living being, and who should look after beings that people have built? (hint: Compare what science says with what different traditions say about life and care.)
+- *big:* If a made microbe could save lives, who should decide whether to release them? (hint: Think about the people living nearby, the builders, the people who would be helped, and the rules of the country.)
+- *big:* Is a cell made by people a living being, and who should look after beings that people have made? (hint: Compare what science says with what different traditions say about life and care.)
 
 ## Story: The Missing Letter
 *Keerthana, Vaishnavi and Paati are imagined. The hunt for a single missing DNA letter in the printed genome of 2010 really happened, as told in the Science paper.*
 
-Keerthana was eleven, and her cousin Vaishnavi worked in a laboratory in Bengaluru where they built DNA.
+Keerthana was eleven. Her cousin Vaishnavi worked in a laboratory in Bengaluru where they built DNA.
 
 'You build it?' Keerthana had asked on the phone. 'Like a wall?'
 
 'Like a wall,' Vaishnavi said. 'Come in the holidays and I will show you.'
 
-So in April, Keerthana sat on a high stool at a bench with a printed sheet in front of her, covered in the letters A, C, G and T. Keerthana wrote three words in her notebook: piece, overlap, loop.
+So in April, Keerthana sat on a high stool at a bench. In front of her was a printed sheet, covered in the letters A, C, G and T.
 
-'This is a gene,' said Vaishnavi. 'Nine hundred letters. The machine makes short pieces, and the ends of each piece match the next one.'
+She wrote three words in her notebook: piece, overlap, loop.
+
+'This is a gene,' said Vaishnavi. 'Nine hundred letters. The machine makes short pieces. The end of each piece matches the start of the next one.'
 
 She slid two paper strips together on the bench until their printed letters lined up.
 
 'Then you join them?'
 
-'Yeast joins them for us. Ten little pieces make a medium piece. Ten medium ones make a big piece.'
+'Yeast cells join them for us. Ten little pieces make a medium piece. Ten medium ones make a big piece.'
 
 Keerthana thought about this. 'What if one letter is wrong?'
 
-Vaishnavi laughed, but not happily. 'Then nothing grows, and you hunt for three months. That happened to a famous team in America.'
+Vaishnavi laughed, but not happily. 'Then nothing grows. And you hunt for three months. That happened to a famous team in America.'
 
-She told the story while they walked to the cold room, past a shelf of notebooks. The cold room smelled of clean plastic and old paper. A group had printed a whole bacterial genome, over a million letters, and put it inside a living cell of a related bacterium.
+She told the story while they walked to the cold room. The cold room smelled of clean plastic and old paper.
+
+A group had printed a whole bacterial genome, more than a million letters. They had put the printed loop inside a living cell of a close relative.
 
 'And it lived?'
 
-'Not the first time. The dishes stayed empty. So they made mixed loops, half printed and half natural, and tested them piece by piece.'
+'Not the first time. The dishes stayed empty. So they built mixed loops, half printed and half natural, and tested them piece by piece.'
 
 'Like finding which bulb in the string is dead,' said Keerthana.
 
-'Exactly like that. Ten of their eleven big pieces worked. So the fault was in the eleventh. Then they read it letter by letter.'
+'Exactly like that. Ten of their eleven big pieces worked. So the fault was in the eleventh. Then they read that piece letter by letter.'
 
 Vaishnavi stopped by a shelf of trays. 'One letter was missing. One, out of a million. In a gene the cell cannot live without.'
 
 'So they put it back.'
 
-'They put it back, and two days later there were colonies on the dish.'
+'They put it back. Two days later there were colonies on the dish.'
 
-That night Keerthana helped her grandmother make idli batter. She ground the rice, and her grandmother added a cup of batter from the old vessel.
+That night Keerthana helped her grandmother make idli batter. She ground the rice. Her grandmother added a cup of batter from the old vessel.
 
 'Why do you keep the old batter, Paati?'
 
 'For the rising. New batter from nothing will not rise.'
 
-Keerthana stood very still with the wet spoon in her hand.
+Keerthana stood very still, with the wet spoon in her hand.
 
-The next morning she asked Vaishnavi, 'The printed DNA. Did they put it in an empty cell, or a living one?'
+The next morning she asked Vaishnavi a careful question. 'The printed DNA. Did they put it into an empty cell, or a living one?'
 
-'A living one. The cell was still working, and the cell's own machinery read the new instructions.'
+'A living one. She was still working. Her own machinery read the new instructions.'
 
-'Then it is like Paati's batter,' said Keerthana. 'They wrote a new recipe. They still needed a spoonful of the old pot.'
+'Then it is like Paati's batter,' said Keerthana. 'They wrote a new recipe. They still needed a spoonful from the old pot.'
 
 Vaishnavi looked at her for a long moment. 'You should say that to my professor,' she said. 'People have been arguing about exactly that for years.'
 
-**For the parent:** A printed genome is a new set of instructions, but so far a living cell has always been needed to read them. Nothing has yet been built from nothing.
+**For the parent:** A printed genome is a new set of instructions. So far a living cell has always been needed to read them. Nothing has yet been built from nothing.
 
 - Ask: How did the team find out which piece held the fault?
 - Ask: What did Paati's spoonful of old batter stand for?
@@ -593,11 +619,12 @@ Vaishnavi looked at her for a long moment. 'You should say that to my professor,
 - Notice the sourdough or idli batter at home. That is a wild mix of living beings nobody designed, and it works without any design at all.
 
 ## Open questions
-- **What do the unexplained genes of the minimal cell actually do?** Taking them out kills the cell, which shows they matter but not why.
-- **Could a cell ever be built with no living cell to start it?** Nobody has yet built a working membrane and reading machinery from chemicals at the same time.
-- **Will mirror bacteria ever be possible, and should the world agree not to build them?** The chemistry is far from ready, and the risk cannot be measured until the thing exists, so experts disagree.
+- **What do the unexplained genes of the cut-down cell actually do?** Taking them out stops the cell growing, which shows they matter, but not why.
+- **Could a cell ever be built with no living cell to start her?** Nobody has yet built a working membrane and reading machinery from chemicals at the same time.
+- **Will mirror bacteria ever be possible, and should the world agree now not to build them?** The chemistry is far from ready, and the risk cannot be measured until the thing exists, so experts disagree.
 - **Can living factories be made cheap enough to beat farming?** Running costs depend on sugar prices, tank size and demand, which all move.
-- **Who should decide which built living beings may be released, in India and in the world?** Rules exist, such as India's 1989 rules, but the technology changes quickly and people disagree about who should have a say.
+- **Who should decide which made living beings may be released, in India and in the world?** Rules exist, such as India's rules of 1989, but the science moves quickly and people disagree about who should have a say.
+- **Is there anything it is like to be a bacterium, made or natural?** Science can follow what a cell senses and does, and cannot yet say whether there is any inner experience.
 
 ## Questions to ask kids
 - If you built something that worked and you did not know why, would you trust it?

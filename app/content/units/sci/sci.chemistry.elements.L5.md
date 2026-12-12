@@ -1,248 +1,264 @@
 # The periodic table as a map: rows, columns, families, and the gaps Mendeleev left
 `sci.chemistry.elements.L5`
 
-**Summary.** In 1869 Dmitri Mendeleev left empty boxes in his table of the elements, and wrote down what the missing ones would be like. Years later, three new elements were found with almost exactly those properties. How could a table know about things nobody had seen? In this lesson you read the periodic table as a map, with rows, columns and families that behave alike. You also see why the rows are 2, 8, 8, 18, 18, 32 and 32 long, and where scientists still disagree about how to draw it.
+**Summary.** In 1869 Dmitri Mendeleev left empty boxes in his table of the elements, and wrote down what the missing elements would be like. Years later, three new elements were found that matched his notes almost exactly. How could a table describe things nobody had seen? In this lesson you read the periodic table as a map, with rows, columns and families that behave alike. You also find out why the rows have the lengths they do, and where scientists still disagree about how to draw the map.
 
-**Intro.** *Write the first twenty elements in a row. Lithium, sodium and potassium are eight places apart, and they behave in almost the same way. So do fluorine and chlorine. What is repeating, and could it tell us about elements that nobody has found yet?* The periodic table is a map of every kind of atom. Each kind is called an element. Its rows and columns are not decoration. Atoms in the same column behave alike, and a gap in the map can tell you what is missing. In this lesson you play Mendeleev with paper cards. You lay out the elements, leave a gap, and predict what the missing element must be like. Then you meet the real element, and see how close you got.
+**Intro.** *Write the first twenty elements in a row. Lithium, sodium and potassium are eight places apart, and they behave in almost the same way. So do fluorine and chlorine. What is repeating, and could it tell us about elements that nobody has found yet?* The periodic table is a map of every kind of atom. Each kind is called an element. The rows and columns of the map are not decoration. Atoms in one column behave alike, and a gap in the map can tell you what is missing. In this lesson you play Mendeleev with paper cards. You lay out the elements, leave a gap, and predict what the missing element must be like. Then you meet the real element, and see how close you came.
 
 ## Learning outcomes
-0. You will be able to read the periodic table by rows, called periods, and by columns, called groups. You will say what a place in the table tells you.
-1. You will be able to describe three families of elements and say why the elements in each family behave alike. The families are the alkali metals, the halogens and the noble gases.
-2. You will find out how Mendeleev's empty boxes made predictions, and how they were tested.
-3. You will be able to say why the table is ordered by the number of protons in each atom. It is not ordered by how heavy the atoms are.
-4. You will be able to spot the pattern in the row lengths 2, 8, 8, 18, 18, 32 and 32.
-5. You will find out one thing about the periodic table that scientists still argue about.
+0. You will be able to read the periodic table by its rows, called periods, and its columns, called groups.
+1. You will be able to describe the alkali metals, the halogens and the noble gases.
+2. You will be able to say why the elements in one family behave alike, using their outer electrons.
+3. You will find out how Mendeleev's empty boxes made predictions, and how the predictions were tested.
+4. You will be able to say why the table is ordered by the number of protons, and not by how heavy the atoms are.
+5. You will be able to spot the pattern in the row lengths 2, 8, 8, 18, 18, 32 and 32.
+6. You will find out how people in India and elsewhere worked with elements long before the table.
+7. You will find out one thing about the periodic table that scientists still argue about.
 
 ## Terms
-- **Element**: One kind of atom, picked out by its number of protons. The word has also meant other things in the past. *e.g.* Every atom with 8 protons is oxygen.
-- **Periodic table**: A map of all the kinds of atom, in rows and columns, so that atoms that behave alike sit together. *e.g.* Sodium and potassium sit in the same column and both react hard with water.
-- **Periodicity**: The way properties of the elements come back again and again when they are listed in order. *e.g.* Every eighth element in the first twenty is a gas that does almost nothing, or a soft metal, or a pale gas.
-- **Period**: One row of the periodic table. *e.g.* Sodium and chlorine are both in period 3.
-- **Group**: One column of the periodic table. Elements in a group behave alike. *e.g.* Fluorine and chlorine are in group 17.
-- **Family**: Another word for a group of elements that behave alike. *e.g.* Lithium, sodium and potassium are the alkali metals family.
-- **Atom**: A tiny piece of matter. Each kind of atom is an element. *e.g.* A gold ring is made of gold atoms.
-- **Proton**: A piece of an atom with positive charge. The number of protons names the element. *e.g.* Every carbon atom has 6 protons.
-- **Electron**: A very light piece of an atom with negative charge. Electrons decide how atoms react. *e.g.* A sodium atom lets go of one electron very easily.
-- **Neutron**: A piece of an atom with no charge, in the nucleus beside the protons. *e.g.* Carbon-12 has 6 neutrons and carbon-14 has 8.
-- **Atomic number**: The number of protons in an atom. The table is ordered by it. *e.g.* Oxygen has atomic number 8.
-- **Atomic weight**: The average weight of the atoms of an element, found by weighing atoms of all their kinds. *e.g.* Chlorine's atomic weight is 35.45.
-- **Isotope**: One of the atoms of an element that has a different number of neutrons. *e.g.* Chlorine has two main isotopes, with 18 and 20 neutrons.
-- **Metal**: A shiny material that carries heat and electricity well and can be hammered. *e.g.* Copper, iron and sodium are metals.
-- **Non-metal**: An element that is not a metal. Many are gases or brittle solids. *e.g.* Oxygen, sulphur and chlorine are non-metals.
-- **Alkali metal**: One of the soft metals of group 1. Each has one outer electron that it lets go very easily. *e.g.* Sodium and potassium are alkali metals and are kept under oil.
-- **Halogen**: One of the elements of group 17. The name means salt-maker. *e.g.* Chlorine kills germs in drinking water.
-- **Noble gas**: One of the gases of group 18 that hardly ever react. *e.g.* Neon makes red-orange signs and helium fills party balloons.
-- **Outer electron**: An electron in the outermost shell of an atom, also called a valence electron. It meets other atoms first and decides how the atom reacts. *e.g.* Atoms in one column have the same number of outer electrons.
-- **Shell**: A layer of electrons at one distance from the nucleus. *e.g.* A potassium atom has one more shell than a sodium atom.
-- **Reactive**: Quick to join with other things or to change. *e.g.* Potassium is more reactive than lithium.
-- **Compound**: A substance in which atoms of two or more elements are joined. *e.g.* Salt is a compound of sodium and chlorine.
-- **Salt**: A compound made when a metal joins with a non-metal such as chlorine. *e.g.* The salt in your food is sodium chloride.
-- **Formula**: A short way to write which atoms are in a compound and how many of each. *e.g.* The formula of water is H2O.
-- **Prediction**: A careful statement of what you expect to find before you look. *e.g.* Mendeleev's note on a missing element was a prediction.
-- **Density**: How heavy a material is for its size. It is the mass in each cubic centimetre. *e.g.* Germanium has a density of 5.32 grams for each cubic centimetre.
-- **Melting point**: The heat at which a solid turns to liquid. *e.g.* Gallium melts at 29.8 degrees, so it can melt in your hand.
-- **Picometre**: A length of one millionth of a millionth of a metre. Used for the width of atoms. *e.g.* A lithium atom is about 145 picometres wide.
-- **Relativity**: Einstein's theory that links space, time, mass and energy. It matters for very fast things. *e.g.* Relativity changes the colour of gold, because its inner electrons move very fast.
-- **Wootz**: A high-carbon steel made in South India in small clay pots. *e.g.* Wootz may take its name from the Kannada and Telugu word ukku.
-- **Alloy**: A mix of two or more metals, or a metal and another element, made for useful properties. *e.g.* Bronze is an alloy of copper and tin.
-- **Ore**: A rock from which a metal can be taken out. *e.g.* Iron is taken from an ore with charcoal and heat.
-- **Radioactive**: Describes an atom whose nucleus changes by itself and gives out rays. *e.g.* Francium and technetium are radioactive.
-- **Half-life**: The time in which half of a crowd of unstable atoms has changed. *e.g.* Half of the francium atoms Perey found were gone in about 22 minutes.
-- **Triad**: A set of three similar elements in which the middle weight is near the average of the other two. *e.g.* Lithium, sodium and potassium make a triad.
-- **Ion**: An atom that has gained or lost electrons, so it has a charge. *e.g.* Nerves signal with sodium and potassium ions.
-- **Goitre**: A swelling of the neck caused by too little iodine in the food. *e.g.* Iodised salt helped to stop goitre in India.
-- **Mass spectrometer**: An instrument that weighs atoms one kind at a time, and tells which isotopes an element has. *e.g.* It shows that chlorine has two main kinds of atom.
-- **Quantum**: A word for the rules of the very small, in which energy comes in small packets and not in smooth amounts. *e.g.* The rules of quantum physics decide which places electrons can fill.
-- **Eclipse**: A time when the Moon covers the Sun, or the Earth's shadow falls on the Moon. *e.g.* Pierre Janssen saw a new yellow line in the Sun's edge during an eclipse in Guntur in 1868.
-- **Mineral**: A solid material found in the ground, usually a compound. *e.g.* Winkler found germanium in a mineral in 1886.
-- **Frequency**: How many times a wave or a swing repeats each second. *e.g.* A caesium atom vibrates 9,192,631,770 times a second, and this sets the length of a second.
-- **Particle**: A very small piece of matter, such as an atom, a proton or an electron. *e.g.* A neutron is a particle with no charge.
-- **Vacuum**: A space with no pieces of matter in it. Fields can still be there. *e.g.* Space between the stars is close to a vacuum.
-- **Energy**: A word we use for what it takes to make something change or move. Science has no single final definition of energy, but scientists can count how much there is before and after a change. *e.g.* It takes energy to pull an electron off an atom.
+- **Atom**: An atom is a tiny piece of matter, and each kind of atom is an element. *e.g.* A gold ring is made of gold atoms.
+- **Proton**: A proton is a piece of an atom with positive charge, and the number of protons names the element. *e.g.* Every carbon atom has 6 protons.
+- **Electron**: An electron is a very light piece of an atom with negative charge, and electrons decide how atoms react. *e.g.* A sodium atom lets go of one electron very easily.
+- **Neutron**: A neutron is a piece of an atom with no charge that sits in the centre beside the protons. *e.g.* Carbon-12 has 6 neutrons and carbon-14 has 8.
+- **Element**: An element is one kind of atom, picked out by its number of protons. *e.g.* Every atom with 8 protons is oxygen.
+- **Compound**: A compound is a substance in which atoms of two or more elements are joined. *e.g.* Salt is a compound of sodium and chlorine.
+- **Periodic table**: The periodic table is a map of all the kinds of atom, in rows and columns, so that atoms that behave alike sit together. *e.g.* Sodium and potassium sit in the same column and both react hard with water.
+- **Periodicity**: Periodicity is the way the properties of the elements come back again and again when they are listed in order. *e.g.* Every eighth element in the first twenty is a gas that does almost nothing, or a soft metal, or a pale gas.
+- **Period**: A period is one row of the periodic table. *e.g.* Sodium and chlorine are both in period 3.
+- **Group**: A group is one column of the periodic table, and its elements behave alike. *e.g.* Fluorine and chlorine are in group 17.
+- **Family**: A family is another word for a group of elements that behave alike. *e.g.* Lithium, sodium and potassium are the alkali metals family.
+- **Shell**: A shell is a layer of electrons at one distance from the centre of an atom. *e.g.* A potassium atom has one more shell than a sodium atom.
+- **Outer electron**: An outer electron is an electron in the outermost shell of an atom, and it decides how the atom reacts. *e.g.* Atoms in one column have the same number of outer electrons.
+- **Metal**: A metal is a shiny material that carries heat and electricity well and can be hammered. *e.g.* Copper, iron and sodium are metals.
+- **Non-metal**: A non-metal is an element that is not a metal, and many are gases or brittle solids. *e.g.* Oxygen, sulphur and chlorine are non-metals.
+- **Picometre**: A picometre is one millionth of a millionth of a metre, used for the width of atoms. *e.g.* A lithium atom is roughly 145 picometres wide.
+- **Alkali metal**: An alkali metal is one of the soft metals of group 1, each with one outer electron that it lets go very easily. *e.g.* Sodium and potassium are alkali metals and are kept under oil.
+- **Alkali**: An alkali is a slippery, soapy-feeling liquid that is the opposite of an acid. *e.g.* An alkali metal makes an alkali when it reacts with water.
+- **Reactive**: Something is reactive when it is quick to join with other things or to change. *e.g.* Potassium is more reactive than lithium.
+- **Halogen**: A halogen is one of the elements of group 17, and the name means salt-maker. *e.g.* Chlorine kills germs in drinking water.
+- **Salt**: A salt is a compound made when a metal joins with a non-metal such as chlorine. *e.g.* The salt in your food is sodium chloride.
+- **Noble gas**: A noble gas is one of the gases of group 18 that hardly ever react. *e.g.* Neon makes red-orange signs and helium fills party balloons.
+- **Formula**: A formula is a short way to write which atoms are in a compound and how many of each. *e.g.* The formula of water is H2O.
+- **Square number**: A square number is a number made by multiplying a whole number by itself, such as 4, 9 or 16. *e.g.* 3 × 3 = 9, so 9 is a square number.
+- **Ion**: An ion is an atom that has gained or lost electrons, so it has a charge. *e.g.* Nerves signal with sodium and potassium ions.
+- **Atomic number**: The atomic number is the number of protons in an atom, and the table is ordered by it. *e.g.* Oxygen has atomic number 8.
+- **Atomic weight**: The atomic weight is the average weight of the atoms of an element, found by weighing atoms of all their kinds. *e.g.* Chlorine's atomic weight is 35.45.
+- **Isotope**: Isotopes are atoms of one element that have different numbers of neutrons. *e.g.* Chlorine has two main isotopes, with 18 and 20 neutrons.
+- **Mass spectrometer**: A mass spectrometer is an instrument that weighs atoms one kind at a time and shows which isotopes an element has. *e.g.* It shows that chlorine has two main kinds of atom.
+- **Prediction**: A prediction is a careful statement of what you expect to find before you look. *e.g.* Mendeleev's note on a missing element was a prediction.
+- **Triad**: A triad is a set of three similar elements in which the middle weight is near the average of the other two. *e.g.* Lithium, sodium and potassium make a triad.
+- **Density**: Density is how heavy a material is for its size, the mass in each cubic centimetre. *e.g.* Germanium has a density of 5.32 grams for each cubic centimetre.
+- **Melting point**: The melting point is the heat at which a solid turns to liquid. *e.g.* Gallium melts at 29.8 degrees, so it can melt in your hand.
+- **Mineral**: A mineral is a solid material found in the ground, usually a compound. *e.g.* Winkler found germanium in a mineral in 1886.
+- **Ore**: An ore is a rock from which a metal can be taken out. *e.g.* Iron is taken from an ore with charcoal and heat.
+- **Alloy**: An alloy is a mix of two or more metals, or a metal and another element, made for useful properties. *e.g.* Bronze is an alloy of copper and tin.
+- **Crucible**: A crucible is a small clay pot in which metals are melted or made. *e.g.* Wootz steel was made in small clay crucibles.
+- **Wootz**: Wootz is a high-carbon steel made in South India in small clay pots. *e.g.* Wootz may take its name from the Kannada and Telugu word ukku.
+- **Radioactive**: A radioactive atom has a nucleus that changes by itself and gives out rays. *e.g.* Francium and technetium are radioactive.
+- **Relativity**: Relativity is Einstein's theory that links space, time, mass and energy, and it matters for very fast things. *e.g.* Relativity changes the colour of gold, because its inner electrons move very fast.
+- **Eclipse**: An eclipse is a time when the Moon covers the Sun, or the Earth's shadow falls on the Moon. *e.g.* Pierre Janssen saw a new yellow line in the Sun's edge during an eclipse in Guntur in 1868.
+- **Goitre**: Goitre is a swelling of the neck caused by too little iodine in the food. *e.g.* Iodised salt helped to stop goitre in India.
+- **Particle**: A particle is a very small piece of matter, such as an atom, a proton or an electron. *e.g.* A neutron is a particle with no charge.
+- **Energy**: Energy is a word for what it takes to make something change or move, and nobody has one final definition of it. *e.g.* It takes energy to pull an electron off an atom.
 
 ## Explanations
 ### An element is one kind of atom, and a compound joins atoms of different elements · *defined*
-**Definition:** An element is one kind of atom, picked out by how many protons it has. A compound is a substance in which atoms of two or more elements are joined.
+**Definition:** An element is one kind of atom, picked out by the number of protons in the atom's centre. A compound is a material in which atoms of two or more elements are joined.
 
-Everything around you is made of atoms, and there are only 118 kinds of them. Each kind is called an element. What fixes the kind is the number of protons in the atom's centre. Every atom with 8 protons is oxygen. Every atom with 26 protons is iron. An iron nail is nearly all iron atoms. Most things, though, are not one element. They are compounds, with atoms of different kinds joined. Water is a compound of hydrogen and oxygen. Table salt is a compound of sodium and chlorine. A compound can look nothing like its elements. Sodium is a soft metal that reacts hard with water. Chlorine is a poisonous gas. Joined, they are the salt on your rice.
-- e.g. A gold ring is gold atoms, and a copper vessel is copper atoms. Aluminium foil is aluminium atoms.
+Everything around you is made of atoms, which are far too small to see. An atom has a tiny centre that holds protons. A proton is a piece that carries positive electric charge. Around the centre move electrons, which carry negative charge. Atoms come in only 118 kinds, and each kind is called an element. The number of protons fixes the kind. Every atom with 8 protons is oxygen, and every atom with 26 protons is iron. An iron nail is nearly all iron atoms. Most things are not one element. They are compounds, in which atoms of different elements are joined. Water is a compound of hydrogen and oxygen. Table salt is a compound of sodium and chlorine. A compound can be nothing like its elements.
+- e.g. A gold ring is gold atoms, a copper vessel is copper atoms, and aluminium foil is aluminium atoms.
 - e.g. The air you breathe holds oxygen and nitrogen, which are elements, and a little carbon dioxide, which is a compound.
-- e.g. Sugar is a compound of carbon, hydrogen and oxygen. Baking soda is a compound of sodium, hydrogen, carbon and oxygen.
-### List the elements in order and similar ones turn up again every few places · *defined*
-**Definition:** When elements are listed in order, similar ones turn up again after regular gaps. This coming back again and again is called periodicity.
+- e.g. Sodium is a soft metal that reacts hard with water. Chlorine is a poisonous gas. Joined, they are the salt on your rice.
+### List the elements in order, and similar ones turn up again every few places · *defined*
+**Definition:** When the elements are listed in order of their number of protons, similar ones turn up again after regular gaps. This coming back again and again is called periodicity.
 
-Write the first 20 elements in a row, in the order of the number of protons in each atom. The list is: hydrogen, helium, lithium, beryllium, boron, carbon, nitrogen, oxygen, fluorine, neon, sodium, magnesium, aluminium, silicon, phosphorus, sulphur, chlorine, argon, potassium, calcium. Lithium is a soft, shiny metal that reacts hard with water. Eight places later, sodium does the same. Eight places after that, potassium does it too, and harder. Fluorine and chlorine are both pale poisonous gases that attack metals. Neon and argon are gases that do almost nothing. So some feature of each element comes back again and again. Mendeleev made his table in 1869 by weight. The order by weight is almost the same.
-- e.g. From lithium to sodium is eight places, and from sodium to potassium is eight more. All three are soft enough to cut with a knife, and all three are kept under oil.
-- e.g. From fluorine to chlorine is eight places. Both join with sodium to make a salt, sodium fluoride and sodium chloride.
-- e.g. From neon to argon is eight places. Neon glows in shop signs, and argon fills many light bulbs.
-### Fold the list into rows so that alike elements sit under each other: rows are periods and columns are groups · *defined*
+Write the first 20 elements in a row, in order of the number of protons. Hydrogen has 1 proton, helium 2, lithium 3, and the list runs on to calcium with 20. Now look at how each one behaves. Lithium, number 3, is a soft, shiny metal that reacts hard with water. Eight places later, sodium, number 11, does the same. Eight places after that, potassium, number 19, does the same, and harder. Fluorine, number 9, and chlorine, number 17, are both pale poisonous gases that attack metals. Neon, number 10, and argon, number 18, are both gases that do almost nothing. So the behaviour of the elements comes back again and again as you go along the list. Something in the atoms must be repeating.
+- e.g. The first 20 in order: hydrogen, helium, lithium, beryllium, boron, carbon, nitrogen, oxygen, fluorine, neon, sodium, magnesium, aluminium, silicon, phosphorus, sulphur, chlorine, argon, potassium, calcium.
+- e.g. Lithium, sodium and potassium are all soft enough to cut with a knife, and all three are kept under oil.
+- e.g. Fluorine and chlorine each join with sodium to make a salt: sodium fluoride and sodium chloride.
+### Fold the list into rows so that alike elements sit under each other: rows are called periods and columns are called groups · *defined*
 **Definition:** A period is one row of the table. A group is one column. Elements in a group behave alike.
 
-Break the list each time a new repeat begins, and stack the pieces. The first piece is 2 long, hydrogen and helium. The next two are 8 long. Then come two of 18, and two of 32. So the table has 7 rows. The columns hold the families. In the usual form, the table shows 18 columns. Count the places: 2 + 8 + 8 + 18 + 18 + 32 + 32 = 118, which is every element known today. The row and column of an element tell you where it sits and how it acts, as a street and house number tell where someone lives.
-- e.g. Sodium is in period 3 and group 1. Chlorine is in period 3 and group 17. They are on the same street at opposite ends.
-- e.g. The two long rows set apart at the bottom, the lanthanides and the actinides, are pulled out only to keep the table narrow enough to print.
-- e.g. A bus-route map of Chennai and a road map of Chennai show the same city in two ways. The periodic table is one map of the atoms.
-### Reading the map: along a row, atoms shrink and go from reactive metal to non-metal to a gas that does nothing. Down a column, atoms grow · *defined*
-**Definition:** Moving right along a row, each atom has one more proton, which pulls the electrons in tighter, so atoms get smaller. Moving down a column, each atom has one more layer of electrons, called a shell, so atoms get bigger.
+How can the repeat be shown on paper? Cut the long list each time the behaviour starts again, and stack the pieces under one another. Now lithium, sodium and potassium sit in one column. So do fluorine and chlorine, and so do neon and argon. That stack is the periodic table. A row is called a period. A column is called a group, and the elements in a group are a family that behaves alike. The first row has only 2 elements, hydrogen and helium. The next two rows have 8 each. Then come two rows of 18 and two rows of 32. That makes 7 rows and 18 columns. The row and column of an element work like a street and a house number.
+- e.g. Sodium is in period 3 and group 1. Chlorine is in period 3 and group 17. The two live on the same street, at opposite ends.
+- e.g. Count the places: 2 + 8 + 8 + 18 + 18 + 32 + 32 = 118, which is every element known today.
+- e.g. The two long strips set apart at the bottom of the table belong inside rows 6 and 7. They are pulled out only to keep the table narrow enough to print.
+### Elements in one column behave alike because their atoms have the same number of outer electrons · *defined*
+**Definition:** The electrons of an atom sit in layers called shells, at different distances from the centre. The electrons in the outermost shell are called outer electrons, or valence electrons. They decide how an atom reacts. Atoms in one column have the same number of outer electrons.
 
-Look at the second row, from lithium to neon. Lithium is a soft metal. Beryllium is a harder metal. Boron and carbon are hard solids. Nitrogen, oxygen, fluorine and neon are gases. So a row goes from metal on the left to non-metal on the right. A lithium atom is nearly three times as wide as a fluorine atom, because fluorine's nine protons pull its electrons tighter. Now go down group 1: lithium, sodium, potassium, rubidium and caesium. Each atom is wider than the one above, because its electrons sit in one more shell. So you can tell a lot about an element just from where it sits.
-- e.g. Atom radii in group 1, in picometres. A radius is the distance from the centre to the edge, and a picometre is a millionth of a millionth of a metre. Lithium 145, sodium 180, potassium 220, rubidium 235, caesium 260.
-- e.g. Atom radii across row 2, in picometres: lithium 145, beryllium 105, boron 85, carbon 70, nitrogen 65, oxygen 60, fluorine 50.
-- e.g. Metals sit mostly at the left and the middle, non-metals at the right, and a stair-step line separates them.
-### Elements in a column behave alike because their atoms have the same number of outer electrons · *defined*
-**Definition:** The electrons of an atom sit in layers called shells, at different distances from the centre. The electrons in the outermost layer meet other atoms first, so they decide how an atom reacts. They are called outer electrons, or valence electrons. Atoms in one column have the same number of outer electrons.
+What is repeating inside the atoms? The answer is in the electrons. The electrons of an atom sit in layers, called shells, around the centre. When two atoms meet, their outermost shells meet first. So the outer electrons decide how an atom reacts. Atoms in one column have the same number of outer electrons. Every atom in group 1 has 1 outer electron, and lets it go easily. Every atom in group 17 has 7, and takes 1 more to make a full set of 8. Every atom in group 18 already has a full set, with nothing to give or take. That is why sodium and chlorine swap an electron when they meet. It is also why argon joins with almost nothing.
+- e.g. Groups 1 and 2 have 1 and 2 outer electrons. Groups 13 to 18 have 3, 4, 5, 6, 7 and 8.
+- e.g. A calcium atom, in group 2, has 2 outer electrons and gives away both. So one calcium joins with 2 chlorines.
+- e.g. Carbon, in group 14, has 4 outer electrons and can share all 4. That is why carbon makes chains and rings.
+- e.g. Oxygen, in group 16, has 6 outer electrons and takes 2 more. That is why water is H2O, with 2 hydrogens for each oxygen.
+### Reading the map: along a row, atoms shrink and change from metal to non-metal. Down a column, atoms grow · *defined*
+**Definition:** Moving right along a row, each atom has one more proton, which pulls the electrons in tighter, so atoms get smaller. Moving down a column, each atom has one more shell of electrons, so atoms get bigger.
 
-Group 1 atoms have 1 outer electron, which they let go easily. Group 17 atoms have 7. They need 1 more to make a full set of 8. Group 18 atoms have a full set, 2 for helium and 8 for the rest. They have nothing to give or take. That is why sodium and chlorine meet and swap an electron, and why argon sits alone. Going down a column, the outer electrons are farther from the positive centre, so they are held less tightly. That is why potassium reacts harder than lithium. Groups 1 and 2 have 1 and 2 outer electrons. Groups 13 to 18 have 3, 4, 5, 6, 7 and 8. The Class 4 lesson 'Inside the atom' says why outer electrons matter.
-- e.g. A calcium atom, in group 2, has 2 outer electrons and gives away both. So calcium chloride needs 2 chlorines.
-- e.g. Carbon, in group 14, has 4 outer electrons and can share all 4. That is why it makes chains and rings.
-- e.g. Oxygen, in group 16, has 6 outer electrons and needs 2 more. That is why water is H2O.
-### Group 1, the alkali metals, are soft, shiny and react harder as you go down the column · *defined*
-**Definition:** Group 1 holds lithium, sodium, potassium, rubidium and caesium. Each has one outer electron that it lets go very easily, which is why they react so strongly.
+Now the table can be read like a map. Go along the second row, from lithium to neon. Lithium is a soft metal, and beryllium is a harder metal. Boron and carbon are hard solids that are not metals. Nitrogen, oxygen, fluorine and neon are gases. So a row runs from metal on the left to non-metal on the right. Each step right adds one proton, and the stronger pull draws the electrons in. A lithium atom is nearly three times as wide as a fluorine atom. Now go down group 1, from lithium to caesium. Each atom has one more shell than the atom above, so each is wider. The outer electron is farther from the centre and held less tightly. That is why potassium reacts harder than lithium.
+- e.g. Widths of atoms down group 1, measured as a radius in picometres. A picometre is a millionth of a millionth of a metre. Lithium 145, sodium 180, potassium 220, rubidium 235, caesium 260.
+- e.g. Radii across row 2, in picometres: lithium 145, beryllium 105, boron 85, carbon 70, nitrogen 65, oxygen 60, fluorine 50.
+- e.g. Metals fill the left and the middle of the table, and non-metals sit at the right. Along the stair-step line between them are in-between elements such as silicon, from which computer chips are made.
+### Group 1, the alkali metals, are soft and shiny, and react harder as you go down the column · *defined*
+**Definition:** Group 1 holds lithium, sodium, potassium, rubidium and caesium. Each atom has one outer electron that it lets go very easily, which is why these metals react so strongly.
 
-These metals are so soft that a knife cuts them. They are kept under oil, because they react with air and with water. A small piece of sodium on water skids and fizzes. A small piece of potassium reacts faster and bursts into flame. Caesium would react with violence. These are never experiments for children. The melting points fall down the group: lithium 181 °C, sodium 98 °C, potassium 63 °C, rubidium 39 °C and caesium 28.5 °C. Caesium would melt on a table in a hot Indian summer. The energy needed to pull off the outer electron falls from lithium to caesium, which is why the reactions get fiercer.
-- e.g. Sodium is in salt, potassium in tender coconut water, and lithium in phone batteries.
-- e.g. Since 1967, the length of a second has been defined by caesium atoms, which vibrate 9,192,631,770 times in a second.
-- e.g. Your nerves signal by letting sodium and potassium ions pass through tiny gates.
-### Group 17, the halogens, run from a gas to a liquid to a solid down one column · *defined*
+Meet the first family. Group 1 holds lithium, sodium, potassium, rubidium and caesium. All are metals so soft that a knife cuts them. All have one outer electron and let it go very easily. So they react with air and with water, and are stored under oil. A small piece of sodium on water skids about and fizzes. Potassium reacts faster and bursts into flame. Caesium reacts with violence. These are never experiments for children, or for a home. With water, each of these metals makes an alkali. An alkali is a slippery, soapy-feeling liquid, the opposite of an acid. That gives the family its name, the alkali metals. Down the column, the outer electron is held less and less tightly, so the reactions grow fiercer.
+- e.g. Sodium is in salt, potassium is in tender coconut water, and lithium is in phone batteries. In all three, the metal is joined in a compound and is safe.
+- e.g. The melting points fall down the group: lithium 181 °C, sodium 98 °C, potassium 63 °C, rubidium 39 °C and caesium 28.5 °C. Caesium would melt on a table on a hot afternoon in Chennai.
+- e.g. Since 1967 the length of one second has been defined by caesium atoms, which vibrate 9,192,631,770 times in a second.
+- e.g. Your nerves signal by letting sodium and potassium ions, which are atoms that have lost their outer electron, pass through tiny gates.
+### Group 17, the halogens, are one electron short, and run from a gas to a liquid to a solid down one column · *defined*
 **Definition:** Group 17 holds fluorine, chlorine, bromine, iodine and astatine. Each is one electron short of a full outer shell, so each is keen to take an electron from something else.
 
-At room temperature, fluorine and chlorine are gases, bromine is a dark red-brown liquid, and iodine is a dark grey solid that gives off purple vapour. So one column spans three states of matter. In their pure form they are all poisonous, and all react with metals. Combined into salts, they are everywhere in food and medicine. Chlorine kills germs in drinking water in cities such as Chennai and Mumbai. Your thyroid, a gland in the neck, uses iodine to make a hormone that sets how fast your body runs. Much of the salt sold in India carries iodine for this reason. The name halogen means salt-maker.
-- e.g. Parts of the Himalayan foothills, far from the sea, once had many people with goitre, a swelling of the neck, caused by too little iodine. India's iodised salt programme, begun in the 1960s, helped greatly.
-- e.g. Fluoride, from fluorine, makes tooth enamel harder, and it is added to many toothpastes.
+At the other side of the table sits group 17: fluorine, chlorine, bromine, iodine and astatine. Each atom has 7 outer electrons, one short of a full set. So each takes an electron readily from a metal, and makes a salt. The name of the family, halogen, means salt-maker. At room temperature, fluorine and chlorine are gases. Bromine is a dark red-brown liquid. Iodine is a dark grey solid that gives off purple vapour. So one column spans three states of matter. As pure elements, all of them are poisonous. Joined into salts, they are in food and medicine everywhere. Chlorine is used to kill germs in the drinking water of cities such as Chennai and Mumbai. Much of the salt sold in India carries a little iodine.
+- e.g. Your thyroid, a gland in the neck, uses iodine to make a hormone that sets how fast the body runs. Too little iodine causes goitre, a swelling of the neck.
+- e.g. Parts of the Himalayan foothills, far from the sea, once had many people with goitre. India's iodised salt programme, begun in the 1960s, helped greatly.
+- e.g. Fluoride, made from fluorine, hardens tooth enamel and is added to many toothpastes.
 - e.g. Bromine and mercury are the only two elements that are liquid at room temperature.
-### A column predicts formulas: a keen metal and a keen non-metal make a salt, and members of a column make matching formulas · *defined*
-**Definition:** A formula is a short way to write which atoms a compound holds, and how many of each. Elements in the same column make formulas with the same pattern of numbers.
-
-Sodium is violent with water and chlorine is a poisonous gas. Join them, and you get sodium chloride, NaCl, the salt in your food. In chemistry, a salt is a compound of a metal and a non-metal. Now use the table. Replace sodium by another group 1 metal, and you get LiCl, KCl or RbCl, the same pattern with one metal atom for one chlorine atom. Replace sodium by a group 2 metal, such as magnesium or calcium, and you need two chlorines: MgCl2 and CaCl2. Oxygen and sulphur sit in the same column. So water, H2O, has a partner, H2S, hydrogen sulphide, with the smell of rotten eggs. The table is a cheat sheet for formulas. The Class 4 lesson on chemical formulas explains the numbers.
-- e.g. Many low-sodium salts are partly potassium chloride, KCl, a cousin of NaCl.
-- e.g. Calcium chloride, CaCl2, is used to keep dust down on roads and to dry things.
-- e.g. Hydrogen sulphide gives rotten eggs their smell, and sometimes old drains.
-### Group 18, the noble gases, are a column of gases that hardly react, and Mendeleev's table had no place for them · *defined*
+### Group 18, the noble gases, hardly react at all, and Mendeleev's table had no place for them · *defined*
 **Definition:** Group 18 holds helium, neon, argon, krypton, xenon and radon. Their outer shells are full, so they hardly take part in reactions.
 
-Argon makes up about 1 part in 100 of the air we breathe, yet nobody noticed it until 1894. Lord Rayleigh in England weighed nitrogen taken from air and found it slightly heavier than nitrogen made from chemicals. He and William Ramsay traced the difference to a new gas that did not react with anything. They named it argon, from a Greek word meaning lazy. Mendeleev's table had no place for it. Ramsay saw that it fitted a whole new column, and went on to find neon, krypton and xenon by 1898. Mendeleev himself at first doubted that argon was an element. He wondered if it was a heavy form of nitrogen.
+The last column, group 18, holds helium, neon, argon, krypton, xenon and radon. Their outer shells are full, so they have nothing to give or take. They hardly react with anything. For that reason nobody noticed them for a long time. Argon makes up about 1 part in every hundred of the air, yet it was found only in 1894. Lord Rayleigh in England weighed nitrogen taken from air. It was slightly heavier than nitrogen made from chemicals. He and William Ramsay traced the difference to an unknown gas that reacted with nothing. They named it argon, from a Greek word for lazy. The table of that time had no column for such an element. Ramsay saw that argon needed a whole new column. By 1898 he had found neon, krypton and xenon to fill it.
 - e.g. Helium was found in the Sun before it was found on Earth. On 18 August 1868 there was a total solar eclipse. The French astronomer Pierre Janssen stood in Guntur, in what is now Andhra Pradesh. He saw a bright yellow line at the Sun's edge that no known element made. Later that year, Norman Lockyer in England saw the same line. It was named after Helios, the Sun, and was found on Earth in 1895.
 - e.g. Neon makes red-orange signs, argon fills many bulbs, and liquid helium, at −269 °C, cools the magnets in hospital scanners.
 - e.g. Radon, the heaviest of these gases, is radioactive and seeps out of some rocks. Some countries measure it in homes.
-- **Dmitri Mendeleev, 1890s:** He doubted argon was a new element, since it did not fit any box, and suggested it was three atoms of nitrogen joined. He later accepted the new column.
-- **William Ramsay, 1894 to 1898:** A new column is not a mistake. A gap in the map can be a place that has not been visited. He found the other noble gases by looking for what the column predicted.
-### The rows are 2, 8, 8, 18, 18, 32 and 32 long, because the places for electrons come in four kinds · *defined*
-**Definition:** The electrons in an atom fill places, like seats in a hall. The places come in four kinds, which hold 2, 6, 10 and 14 electrons. Adding them up in the order they fill gives the row lengths of the table.
+- **Dmitri Mendeleev, in the 1890s:** He doubted that argon was a new element, since it fitted no box in his table. He suggested that argon was three atoms of nitrogen joined together. He later accepted the new column.
+- **William Ramsay, 1894 to 1898:** A gas that fits no box may belong to a column nobody has drawn yet. He looked for the other members that such a column would need, and found them.
+### A column predicts formulas: swap an element for another in its column, and the pattern of numbers stays the same · *defined*
+**Definition:** A formula is a short way to write which atoms a compound holds, and how many of each. Elements in the same column make formulas with the same pattern of numbers.
 
-Look at the row lengths. Row 1 has 2 elements. Rows 2 and 3 have 2 + 6 = 8. Rows 4 and 5 have 2 + 10 + 6 = 18. Rows 6 and 7 have 2 + 14 + 10 + 6 = 32. So each row is a sum of the place sizes 2, 6, 10 and 14. In Mendeleev's time nobody knew why the rows had these lengths. In 1925 Wolfgang Pauli gave a rule that no two electrons can share the same state. It helped to explain them.
-- e.g. The row lengths add up: 2 + 8 + 8 + 18 + 18 + 32 + 32 = 118.
+Now put the families to work. A formula is a short way to write which atoms a compound holds, and how many of each. Table salt is sodium chloride, written NaCl: one sodium atom for one chlorine atom. Sodium gives 1 electron and chlorine takes 1. Swap sodium for another group 1 metal. The formulas are LiCl, KCl and RbCl, with the same one-to-one pattern. Swap in a group 2 metal, such as magnesium or calcium. These atoms give 2 electrons, so each needs 2 chlorines: MgCl2 and CaCl2. Oxygen and sulphur share a column. So water, H2O, has a partner, H2S. That is hydrogen sulphide, the gas with the smell of rotten eggs. Once you know one formula, the table gives you its relatives.
+- e.g. Many low-sodium salts in shops are partly potassium chloride, KCl, a close relative of NaCl.
+- e.g. Calcium chloride, CaCl2, soaks up water from the air, and is used to dry things and to keep dust down on roads.
+- e.g. In chemistry, the word salt means any compound of a metal with a non-metal, and not only the salt in the kitchen.
+### The rows are 2, 8, 8, 18, 18, 32 and 32 long, because electrons fill places that come in sets · *defined*
+**Definition:** The electrons in an atom fill places, like seats in a hall. The places come in four kinds of set, which hold 2, 6, 10 and 14 electrons. Adding up the sets in the order they fill gives the row lengths of the table.
+
+Why does the repeat come after 8 places, and later after 18? Think of the places for electrons as seats in a hall. The seats come in sets, and a set must be full before the next one is used. There are four kinds of set. They hold 2, 6, 10 and 14 electrons, and chemists label them s, p, d and f. Row 1 of the table fills one set of 2. Rows 2 and 3 each fill a set of 2 and a set of 6, which makes 8. Rows 4 and 5 each fill sets of 2, 10 and 6, which makes 18. Rows 6 and 7 each fill sets of 2, 14, 10 and 6, which makes 32.
+- e.g. The row lengths as sums: 2. Then 2 + 6 = 8. Then 2 + 10 + 6 = 18. Then 2 + 14 + 10 + 6 = 32.
+- e.g. The long middle block of the table, with iron, copper and zinc, is where the sets of 10 are filling.
+- e.g. When Mendeleev drew his table, nobody knew why the rows had these lengths. In 1925 Wolfgang Pauli gave the rule that no two electrons in an atom can be in exactly the same state. That rule is why each set holds only so many.
 ### The row lengths are twice the square numbers 1, 4, 4, 9, 9, 16 and 16 · *defined*
-**Definition:** A square number is a number times itself, such as 3 × 3 = 9. Halve each row length of the table and you get square numbers.
+**Definition:** A square number is a number times itself, such as 3 × 3 = 9. Halve each row length of the table, and you get a square number.
 
-The place sizes 2, 6, 10 and 14 are twice 1, 3, 5 and 7. Odd numbers add up into squares: 1 + 3 = 4, 1 + 3 + 5 = 9, 1 + 3 + 5 + 7 = 16. Divide each row length by 2 and you get 1, 4, 4, 9, 9, 16 and 16. These are the square numbers. This is not an accident, and nobody chose it. It comes from the rules of the very small world.
-- e.g. Odd numbers add into squares. 1 = 1. 1 + 3 = 4. 1 + 3 + 5 = 9. 1 + 3 + 5 + 7 = 16.
-- e.g. The long middle block of the table, with iron, copper and zinc, holds 10 places of the third kind. They open up in rows 4 and 5.
-### Mendeleev's gaps: empty boxes in 1869, and three elements found later that matched his notes · *defined*
-**Definition:** When an element did not fit a box, Mendeleev left the box empty and wrote down what the missing element should be like. He named them eka-aluminium, eka-boron and eka-silicon. 'Eka' is Sanskrit for 'one', meaning 'one place after'.
+The row lengths hide a pattern that a Class 5 child can find. The sets of places hold 2, 6, 10 and 14 electrons. Halve them, and you get 1, 3, 5 and 7, the odd numbers. Odd numbers have a well-known habit. Added up in order, they make the square numbers. 1 + 3 is 4, which is 2 × 2. 1 + 3 + 5 is 9, which is 3 × 3. 1 + 3 + 5 + 7 is 16, which is 4 × 4. Now halve the row lengths of the table. You get 1, 4, 4, 9, 9, 16 and 16. Every one is a square number. Nobody chose this. The pattern comes from the rules that electrons follow inside atoms.
+- e.g. Lay out dots in a square of 1, then add an L-shaped border of 3 to make a square of 4. A border of 5 makes 9, and a border of 7 makes 16.
+- e.g. Twice the squares gives the rows. 2 × 1 = 2 and 2 × 4 = 8. 2 × 9 = 18 and 2 × 16 = 32.
+### People knew and used about a dozen elements thousands of years before anyone drew a table · *defined*
+**Definition:** Gold, silver, copper, iron, tin, lead, mercury, sulphur and carbon were all known in ancient times, long before anyone knew they were elements.
 
-In 1869 Mendeleev set out the known elements by atomic weight, which tells how heavy an atom is. In 1871 he wrote about eka-silicon, the element below silicon. He predicted its atomic weight as about 72. He predicted its density, how heavy it is for its size, as about 5.5 times that of water. He predicted that its chloride, the compound it makes with chlorine, would boil below 100 °C. In 1886, in Freiberg in Germany, Clemens Winkler found a new grey element in a mineral. He named it germanium. Its atomic weight is 72.6, its density 5.32, and its chloride boils at 86 °C. Gallium, found in 1875 by Paul-Émile Lecoq de Boisbaudran, matched eka-aluminium. Scandium, found in 1879 by Lars Fredrik Nilson, matched eka-boron.
-- e.g. Average the four neighbours of the germanium box, silicon, tin, gallium and arsenic. The weights give 72.9 and the densities 5.3. Germanium's real values are 72.6 and 5.32.
-- e.g. Gallium melts at 29.8 °C, so a lump would melt in your hand, or on a table on a hot afternoon in an Indian summer.
-- e.g. Lecoq first measured gallium's density as 4.7. Mendeleev wrote to say it should be near 5.9. When Lecoq purified his sample, he got 5.9.
-- **Dmitri Mendeleev, 1869 to 1871:** The properties of elements repeat in a law, and a gap in the pattern marks a missing element. He trusted the pattern over the data. Several of his other predictions, such as an element lighter than hydrogen, were wrong.
-- **Some historians of science, such as Stephen Brush:** The table won chemists over as much by how neatly it arranged known facts as by its predictions. Both counted, and historians still argue about how much each one did.
-### The table's order is by number of protons and not weight, which fixed the places where weight misleads · *defined*
-**Definition:** Elements are ordered by atomic number, which is the number of protons in each atom. The weights do not always rise in step.
+The table is about 150 years old. People have worked with elements for thousands of years. At least nine were known to ancient peoples: gold, silver, copper, iron, tin, lead, mercury, sulphur and carbon. Nobody called them elements in today's sense. People knew them as materials with uses. Gold and silver were shaped into ornaments. Copper and tin were melted together to make bronze. Carbon was known as charcoal and soot, and sulphur as a yellow stone that burns. People in different lands found different ones first. In what is now Ecuador, in South America, metalworkers shaped platinum into jewellery long before Europe knew that metal. So knowledge of the elements grew in many places, among miners, smiths, healers and cooks.
+- e.g. The Aranmula mirror of Kerala is a polished alloy of copper and tin. An alloy is a mixture of metals melted together.
+- e.g. Bidriware of Karnataka is made of a zinc alloy, blackened and inlaid with silver.
+- e.g. Kajal, the black eye colour, was made from soot, which is nearly pure carbon.
+- **Rasashastra, India's alchemical tradition, in medieval texts from about the 8th to the 13th century CE:** These texts prized mercury and described distilling, roasting and mixing minerals into medicines. They were organised by use, not by atoms, but they record careful work with many elements.
+### India made wootz steel and distilled zinc long before Europe did · *defined*
+**Definition:** Wootz is a high-carbon steel that was melted in small clay pots in South India. Zinc was won from its ore at Zawar in Rajasthan by turning the metal into vapour and cooling it.
 
-Mendeleev ordered elements by atomic weight, with a few swaps. Tellurium (weight 127.6) comes before iodine (126.9), because tellurium behaves like sulphur and iodine like chlorine. Mendeleev guessed that tellurium's weight had been measured wrongly. It had not. Argon (39.95) comes before potassium (39.10) for the same reason. In 1913 Henry Moseley, a young physicist in Manchester, fired electrons at different elements and measured the X-rays they gave out. From each element to the next, the X-rays changed by one regular amount. He saw that this counted the protons in the centre of the atom. Ordering by that number removed every swap. Moseley was killed at Gallipoli in 1915, aged 27.
-- e.g. Tellurium has 52 protons and iodine 53, though iodine's atoms are slightly lighter.
-- e.g. Argon has 18 protons and potassium 19, though argon's atoms are heavier. Cobalt, with 27, comes before nickel, with 28, for the same reason.
-- e.g. Moseley's method showed exactly which numbers were still missing in 1913, namely 43, 61, 72 and 75.
-- **Dmitri Mendeleev:** He trusted the behaviour of elements over their weights, and put tellurium before iodine against the weights. He was right about the order, though not about the reason.
-- **Henry Moseley, 1913:** The deep order is the number of protons. This explained Mendeleev's swaps, and showed that the table has exactly 92 places from hydrogen to uranium.
-### Atomic weights are averages over isotopes, which is why chlorine weighs 35.45 · *defined*
-**Definition:** A weight such as 35.45 for chlorine is an average over the atoms of that element. Some atoms of an element have more neutrons than others, and these kinds are called isotopes.
+Two Indian skills with elements were far ahead of their time. Metalworkers in South India made wootz steel. They sealed iron with plant matter, which supplies carbon, in small clay pots called crucibles, and heated the pots until the metal melted. The steel that came out was hard and tough. The name may come from ukku, the Kannada and Telugu word for steel. Sites such as Kodumanal in Tamil Nadu show iron and steel making more than two thousand years ago. Cakes of wootz travelled west, and the famous Damascus swords were forged from them. At Zawar, near Udaipur in Rajasthan, workers made zinc. Zinc boils away at the heat needed to free it from its ore. So the workers heated ore in sealed clay vessels, and the zinc vapour dripped into a cooler vessel below.
+- e.g. Zinc was made at Zawar in large amounts from at least about the 12th century CE, and some evidence points to much earlier. Europe learned to make zinc this way in the 1700s.
+- e.g. The Iron Pillar in Delhi, raised about 1,600 years ago, has stood in the open air with very little rust.
+- e.g. Brass, used for lamps and vessels all over India, is an alloy of copper and zinc.
+- **Archaeologists who study old metalworking, such as Paul Craddock:** Studies of the furnaces and waste at Zawar and of crucibles from South India show how large and skilled these industries were. They also show how much was exchanged across Asia and Europe.
+### A metal's place in the table roughly tells how people had to win it from the Earth · *defined*
+**Definition:** Metals that give up electrons easily are bound tightly in rocks, and need electricity to free them. Metals that hardly react are found as metal. Those in between are freed by heat and carbon.
 
-Chlorine's atoms come in two main kinds. About 76 out of every 100 have 18 neutrons and weigh about 35 units. About 24 out of every 100 have 20 neutrons and weigh about 37 units. Average them: 0.76 × 35 + 0.24 × 37 is 26.6 + 8.9, which is about 35.5. That is the number in the table, and no single chlorine atom weighs 35.5. Before the 1900s nobody knew about isotopes, so a weight that was not a whole number seemed odd. In 1815 William Prout suggested that all weights are whole numbers of hydrogen's weight. Chlorine's 35.5 was held against his idea for a century. Isotopes explained both: atoms have whole-number weights, and the average of a mix is not whole.
-- e.g. Copper is about 69 percent copper-63 and 31 percent copper-65, which averages 63.55. The copper in a kitchen vessel is a mix of both.
-- e.g. A class average of a test is not the mark that any one student got. An atomic weight is like that.
-- e.g. The word isotope, which names atoms of one element with different weights, is explained in the lesson on atoms and particles.
-### Several people nearly found the table before Mendeleev · *defined*
+Why were gold and copper known so early, and aluminium so late? The table answers. Gold and platinum hardly react, so they lie in the ground as metal. People picked them up thousands of years ago. Copper, tin and iron react more. They are found joined with oxygen or sulphur in rocks called ores. A hot fire with charcoal pulls the oxygen away and leaves the metal. Metals at the far left of the table, and aluminium, give up electrons most easily of all. They hold oxygen so tightly that no charcoal fire can free them. Only electricity can. Humphry Davy first made sodium and potassium with electricity in 1807. Aluminium became cheap only after 1886, when Charles Hall and Paul Héroult each found how to free it with electricity.
+- e.g. Bronze, from copper and tin, came before iron in many places, because copper and tin are easier to free than iron.
+- e.g. The foil and the cooker in an Indian kitchen are aluminium. Before 1886 aluminium was rare and costly. India makes aluminium in Odisha from an ore called bauxite. The work uses huge amounts of electricity.
+- e.g. Gold from Kolar in Karnataka was dug out as the metal itself, mixed in rock. It needed crushing and washing, and no furnace to pull oxygen away.
+### Several people saw part of the pattern before Mendeleev · *defined*
 **Definition:** The table was reached step by step, by many people, who each saw a part of the pattern.
 
-In 1829 Johann Döbereiner in Germany noticed triads. Take lithium, sodium and potassium. The middle weight is about the average of the other two. (7 + 39) ÷ 2 = 23, and sodium weighs 23. In 1862 Alexandre-Émile Béguyer de Chancourtois in France wound the elements round a cylinder so that similar ones lined up. In 1865 John Newlands in England saw that every eighth element repeats, and called it a law of octaves. At the Chemical Society in 1866 he was asked whether he had tried listing the elements in alphabetical order. In 1869 Mendeleev published a fuller table. In 1870 Julius Lothar Meyer in Germany did the same. Mendeleev is remembered because he left gaps and predicted.
-- e.g. Döbereiner's triads: lithium, sodium and potassium. Calcium, strontium and barium. Chlorine, bromine and iodine. For the last, (35.5 + 127) ÷ 2 is about 81, and bromine is 79.9.
-- e.g. Newlands's papers were refused for a time. In 1887 the Royal Society gave him its Davy Medal, which was late recognition.
-- e.g. Lothar Meyer drew a curve of how much space the atoms of each element take up, and the curve rose and fell in repeats.
+By the 1860s chemists knew about 60 elements, and had measured how heavy the atoms of each were. Several people noticed pieces of a pattern. In 1829 Johann Döbereiner in Germany found sets of three alike elements, which he called triads. In lithium, sodium and potassium, the middle weight is the average of the other two. (7 + 39) ÷ 2 = 23, and sodium weighs 23. In 1865 John Newlands in England listed the elements by weight. He saw that every eighth one was alike, as every eighth note in music is. Other chemists laughed. One asked whether he had tried putting the elements in alphabetical order. In 1869 Dmitri Mendeleev in Russia published a fuller table. In 1870 Julius Lothar Meyer in Germany published one very like it.
+- e.g. Döbereiner's triads included calcium, strontium and barium, and chlorine, bromine and iodine. For the last, (35.5 + 127) ÷ 2 is about 81, and bromine is 79.9.
+- e.g. In 1862 Alexandre-Émile Béguyer de Chancourtois in France wound the list of elements round a cylinder, so that alike ones lined up one above another.
+- e.g. Newlands's papers were refused for a time. In 1887 the Royal Society gave him its Davy Medal, a late recognition.
 - **Julius Lothar Meyer, Germany, 1864 and 1870:** He published a partial table in 1864, and a fuller one in 1870 that was close to Mendeleev's. Many Germans felt that he deserved a share of the credit.
 - **John Newlands, England, 1865:** He saw the repeat every eighth element, and was laughed at, though he had the right idea. His recognition came after Mendeleev's table was accepted.
 - **Mendeleev's supporters:** Mendeleev dared to leave gaps, to doubt weights that disagreed, and to make predictions that could fail. A pattern that is only tidy gets less credit than a pattern that is tested.
-### People used about a dozen elements long before the table, and India made wootz steel and distilled zinc long before Europe · *defined*
-**Definition:** Gold, silver, copper, iron, tin, lead, mercury, sulphur and carbon were known in ancient times. In India, crucible steel and distilled zinc were made at a large scale early.
+### Mendeleev left empty boxes in his table, and three elements found later matched his notes · *defined*
+**Definition:** Where no known element fitted a box, Mendeleev left the box empty and wrote down what the missing element should be like. He named three of them eka-aluminium, eka-boron and eka-silicon. 'Eka' is Sanskrit for 'one', meaning 'one place after'.
 
-At least nine elements were known to ancient peoples, and a few more were used in alloys and medicines. Metalworkers in South India made wootz steel, a high-carbon steel melted in small clay crucibles. The name may come from the Kannada and Telugu word ukku. Sites such as Kodumanal in Tamil Nadu show steel and iron making more than two thousand years ago. Swords called Damascus steel were made from wootz ingots that travelled from India. At Zawar, near Udaipur in Rajasthan, workers made zinc in large amounts from at least about the 12th century CE. Some evidence points to much earlier. They heated ore in sealed clay vessels so that the zinc vapour dripped into a cooler vessel. Europe learned to make zinc this way later, in the 1700s. And in Ecuador, makers worked platinum into jewellery long before Europe knew the metal.
-- e.g. The Aranmula mirror in Kerala is made of an alloy of copper and tin.
-- e.g. Bidriware of Karnataka is a zinc alloy, blackened and inlaid with silver.
-- e.g. The Iron Pillar in Delhi, raised about 1,600 years ago, shows little rust.
-- **Rasashastra, India's alchemical tradition, in medieval texts from about the 8th to the 13th century CE:** These texts prized mercury and described distilling, roasting and mixing minerals into medicines. They were organised by use, not by atoms, but they record careful work with many elements.
-- **Archaeologists who study old metalworking, such as Paul Craddock:** Studies of the furnaces and waste at Zawar and of crucibles from South India show how large and skilled these industries were. They also show how much was exchanged across Asia and Europe.
-### Every gap in the table has been filled, some by making elements that nature has almost none of · *defined*
-**Definition:** Technetium (43), promethium (61), astatine (85) and francium (87) have no long-lived forms on Earth. Scientists found them by making them, or by finding traces.
+Why is Mendeleev remembered above the others? He trusted the pattern enough to leave gaps. Where no known element fitted a box, he left the box empty. Then he wrote down what the missing element would be like, from its neighbours. In 1871 he described the element below silicon. Its atoms would weigh about 72 on the chemists' scale. It would be about 5.5 times as dense as water. Its compound with chlorine would boil below 100 °C. In 1886 Clemens Winkler, in Freiberg in Germany, found a new grey element in a mineral, and named it germanium. Its weight is 72.6. It is 5.32 times as dense as water. Its compound with chlorine boils at 86 °C. A table had described an element nobody had seen.
+- e.g. Average the four neighbours of the germanium box: silicon, tin, gallium and arsenic. The weights give 72.9 and the densities 5.3. Germanium's real values are 72.6 and 5.32.
+- e.g. Gallium, found in 1875 by Paul-Émile Lecoq de Boisbaudran, matched eka-aluminium. Scandium, found in 1879 by Lars Fredrik Nilson, matched eka-boron.
+- e.g. Lecoq first measured gallium's density as 4.7. Mendeleev wrote to say it should be near 5.9. When Lecoq purified his sample, he got 5.9.
+- e.g. Gallium melts at 29.8 °C, so a lump would melt in your hand.
+- **Dmitri Mendeleev, 1869 to 1871:** The properties of elements repeat in a law, and a gap in the pattern marks a missing element. He trusted the pattern over the data. Several of his other predictions, such as an element lighter than hydrogen, were wrong.
+- **Some historians of science, such as Stephen Brush:** The table won chemists over as much by how neatly it arranged known facts as by its predictions. Both counted, and historians still argue about how much each one did.
+### The true order of the table is by number of protons and not by weight · *defined*
+**Definition:** Elements are ordered by atomic number, which is the number of protons in each atom. The weights of atoms do not always rise in step with it.
 
-In 1925 Ida Tacke, Walter Noddack and Otto Berg announced element 75, rhenium, among the last stable elements to be found. In 1937 Carlo Perrier and Emilio Segrè in Palermo found element 43 in a strip of molybdenum that had been in a particle accelerator in California. They named it technetium, from the Greek for artificial. It was the first element made by people. In 1939 Marguerite Perey at the Curie Institute in Paris found element 87 in a sample of actinium, and named it francium. In 2016 the last four new names were agreed, nihonium (113), moscovium (115), tennessine (117) and oganesson (118). Seven rows are now complete.
+Mendeleev ordered the elements by the weight of their atoms. In a few places the weights gave the wrong order. Tellurium atoms weigh 127.6 and iodine atoms weigh 126.9. By weight, iodine should come first. But iodine behaves like chlorine, and tellurium behaves like sulphur. So Mendeleev swapped the two, and guessed that someone had weighed tellurium wrongly. Nobody had. The answer came in 1913 from Henry Moseley, a young physicist in Manchester. He fired electrons at one element after another, and measured the X-rays that came out. From each element to the next, the X-rays changed by one regular amount. Moseley saw that he was counting the protons in the atoms. Ordered by protons, tellurium is 52 and iodine is 53. Every swap came right.
+- e.g. Argon has 18 protons and potassium 19, though argon's atoms are heavier. Cobalt, with 27, comes before nickel, with 28, for the same reason.
+- e.g. Moseley's method showed exactly which numbers were still missing in 1913: 43, 61, 72 and 75.
+- e.g. Moseley was killed in the First World War, at Gallipoli in 1915, aged 27.
+- **Dmitri Mendeleev:** He trusted the behaviour of elements over their weights, and put tellurium before iodine against the weights. He was right about the order, though not about the reason.
+- **Henry Moseley, 1913:** The deep order is the number of protons. This explained Mendeleev's swaps, and showed that the table has exactly 92 places from hydrogen to uranium.
+### Atomic weights are averages over isotopes, which is why chlorine weighs 35.45 · *defined*
+**Definition:** Atoms of one element can hold different numbers of neutrons. These kinds are called isotopes. The weight printed in the table is an average over the isotopes as they are found in nature.
+
+If protons set the order, why are the weights such odd numbers? The centre of an atom holds neutrons as well as protons. A neutron weighs about as much as a proton and carries no charge. Atoms of one element always have the same protons, and can have different numbers of neutrons. Such kinds are called isotopes. Chlorine always has 17 protons. About 76 of every hundred chlorine atoms have 18 neutrons, and weigh about 35 units. About 24 of every hundred have 20 neutrons, and weigh about 37 units. Take the average: 0.76 × 35 + 0.24 × 37 is about 35.5. That is the number printed in the table. No single chlorine atom weighs 35.5. A swap such as tellurium and iodine happens because tellurium has more heavy isotopes.
+- e.g. Copper is about 69 percent copper-63 and 31 percent copper-65, which averages 63.55. The copper in a kitchen vessel is a mix of both.
+- e.g. A class average in a test is not the mark that any one student got. An atomic weight is like that.
+- e.g. In 1815 William Prout suggested that all atomic weights are whole numbers of hydrogen's weight. Chlorine's 35.5 was held against his idea for a century. Isotopes showed that he was nearly right.
+### Every gap in the table has now been filled, some by making elements that nature has almost none of · *defined*
+**Definition:** Technetium (43), promethium (61), astatine (85) and francium (87) have no long-lasting forms on Earth. Their atoms fall apart by themselves, which is called being radioactive. Scientists found them by making them, or by catching traces.
+
+After Moseley, chemists knew exactly which boxes were still empty. Some stayed empty for decades, because those elements are radioactive. Their atoms fall apart by themselves, so almost none are left on Earth. In 1925 Ida Tacke, Walter Noddack and Otto Berg, in Germany, found element 75, rhenium. In 1937 Carlo Perrier and Emilio Segrè, in Palermo, found element 43. It was in a strip of metal that had been inside a machine for speeding up particles. They named it technetium, from the Greek for artificial. It was the first element made by people. In 1939 Marguerite Perey, in Paris, found element 87, francium. In 2016 the last four names were agreed: nihonium (113), moscovium (115), tennessine (117) and oganesson (118). All seven rows are now complete.
+- e.g. In 1917 and 1918 Lise Meitner, working with Otto Hahn in Berlin, found a long-lasting form of element 91, protactinium.
 - e.g. Element 96, curium, is named for Marie and Pierre Curie, and element 109, meitnerium, for Lise Meitner.
 - e.g. About 94 of the 118 elements occur in nature, at least in traces. The rest have been made in laboratories.
-- e.g. Only a handful of atoms of oganesson, element 118, have ever been made. It is named after the physicist Yuri Oganessian.
+- e.g. Only a handful of atoms of oganesson, element 118, have ever been made. The element is named after the physicist Yuri Oganessian.
 ### Scientists still disagree on how to draw the table: where hydrogen, helium and the third column belong · *debated*
 **Definition:** The table is a map made by people, and different maps stress different things. Hydrogen, helium and group 3 can be placed in more than one way.
 
-Hydrogen has one outer electron, as group 1 does, but it is a gas that often acts as a non-metal, like group 17. Many tables put it above lithium. Some put it above fluorine, and some alone at the top. Helium has a full outer shell like neon, so it sits in group 18. But it has only 2 electrons, like group 2, and in 1928 Charles Janet drew it over beryllium. Group 3 is a third argument. Under scandium and yttrium, some tables put lanthanum and actinium, and others put lutetium and lawrencium. In 2021 a group of chemists working for the international chemistry body IUPAC leaned towards lutetium and lawrencium, but the discussion goes on.
-- e.g. Hydrogen is above lithium in most school tables, since it has one outer electron.
-- e.g. Janet's left-step table of 1928 puts helium over beryllium, and follows the order in which electron places fill.
-- e.g. A map of Chennai by bus routes and a map by roads show the same city. Different maps are good for different journeys.
+The elements are facts of nature. The drawing of the table is made by people, and people still argue about three places. Hydrogen has 1 outer electron, like the metals of group 1. But hydrogen is a gas, and often behaves like the non-metals of group 17. Most tables put hydrogen above lithium. Some put it above fluorine, and some leave it floating alone at the top. Helium has a full outer shell, like neon, so it sits in group 18. But helium has only 2 electrons, like the atoms of group 2. In 1928 Charles Janet, in France, drew helium above beryllium. The third argument is about which elements sit under scandium and yttrium in group 3. In 2021 a group of chemists working for IUPAC, the world body for chemistry, gave a view, and the discussion goes on.
+- e.g. Under scandium and yttrium, some tables put lanthanum and actinium, and others put lutetium and lawrencium. The 2021 group leaned towards lutetium and lawrencium.
+- e.g. Janet's left-step table of 1928 follows exactly the order in which the sets of electron places fill.
+- e.g. A bus-route map of Chennai and a road map of Chennai show the same city. Different maps are good for different journeys.
 - **Chemists who place hydrogen above lithium:** Hydrogen has one outer electron and can lose it, as group 1 does. Counting electrons is what the groups are about.
 - **Charles Janet, 1928:** Place helium above beryllium, since both have two electrons in the same kind of place. The table then follows exactly the order in which electron places fill.
 - **Chemists such as Eric Scerri, who studies the history and philosophy of the table:** Group 3 should hold scandium, yttrium, lutetium and lawrencium, which makes the table's blocks come out in even sizes.
-### At the bottom of the table the pattern bends: relativity makes gold yellow and mercury liquid, and no one knows where the table ends · *idea*
-**Definition:** In heavy atoms, the inner electrons move at a large part of the speed of light. Einstein's relativity then changes how the atom behaves, and the neat pattern of columns bends.
+### At the bottom of the table the pattern bends: gold is yellow, mercury is liquid, and nobody knows where the table ends · *idea*
+**Definition:** In very heavy atoms, the inner electrons move at a large part of the speed of light. Albert Einstein's theory of relativity says that such fast things behave differently. So heavy elements do not always behave like the lighter members of their column.
 
-In a gold atom, with 79 protons, the inner electrons move at more than half the speed of light. At that speed, relativity makes them heavier and pulls their paths in. This changes which colours the atom takes in. Without relativity, gold would look silvery like silver. With it, gold takes in blue light and looks yellow. The same effect is a main reason that mercury is a liquid. Elements beyond 118 have not been made. Heavier nuclei fall apart faster, but nuclear theory predicts that near 114 to 126 protons there may be an island of longer-lived nuclei. Teams in Russia, Japan, the USA and Germany are trying for elements 119 and 120.
-- e.g. Mercury is the only metal that is liquid at room temperature, and it is used in old thermometers and in some traditional medicines of India. Mercury is poisonous. If an old thermometer breaks, keep away and ask a grown-up to clear it.
-- e.g. A simple old calculation suggested trouble for atoms with more than 137 protons. A more careful one moves the trouble to about 170.
-- e.g. Gold's yellow is why gold jewellery, from the old temples of South India to Kanchipuram's zari, has the colour it does.
+Elements in one column behave alike. At the bottom of the table that rule begins to bend. A gold atom has 79 protons. Their pull makes the inner electrons move at more than half the speed of light. Albert Einstein's theory of relativity says that things moving so fast behave as if they were heavier. The electrons are drawn closer in. That changes which colours of light the atom takes in. Gold takes in blue light, and so looks yellow. Sums done without relativity give a gold that is silvery, like silver above it in the column. The same effect is a main reason that mercury is a liquid. Beyond element 118, nothing has been made yet. Heavier atoms fall apart faster and faster. Some theories predict a few longer-lasting ones still to come.
+- e.g. Mercury is the only metal that is liquid at room temperature. Mercury is poisonous. If an old thermometer breaks, keep away and ask a grown-up to clear it up.
+- e.g. The yellow of gold jewellery, and of the zari in a Kanchipuram sari, comes from this bending of the pattern.
+- e.g. Teams in Russia, Japan, the United States and Germany are trying to make elements 119 and 120. Theory suggests an 'island' of longer-lasting atoms somewhere near 114 to 126 protons.
 - **Chemists who study relativistic effects, such as Pekka Pyykkö in Finland:** The yellow of gold and the liquid state of mercury come mainly from relativity. So do many other differences between elements near the bottom of the table.
 - **Nuclear physicists:** An island of stability may exist, where nuclei with certain numbers of protons and neutrons last for a long time. Others think it may be only a small peninsula, reached by a few more atoms.
-### A metal's place in the table roughly tells how people had to win it from the Earth · *defined*
-**Definition:** Metals at the left of the table give up electrons most eagerly, and bind tightly in rocks, so they need electricity to free them. Metals in the middle and on the right are freed more easily by heat and carbon.
-
-Gold and platinum hardly react, so they are found as metal, and people have picked them up since ancient times. Copper, tin and iron lie in ores. A hot fire with charcoal takes the oxygen away and leaves the metal. Aluminium is a left-side metal that holds its oxygen so tightly that no fire works. Aluminium became cheap only in 1886. Then Charles Hall in the USA and Paul Héroult in France each found how to use electricity to break up its compound. India makes aluminium in Odisha and elsewhere from bauxite, using huge amounts of electricity. Sodium and potassium need electricity too, and were first made by Humphry Davy in 1807. So the table tells what a society could make, and when.
-- e.g. Bronze, from copper and tin, came before iron in many places, because copper and tin are easier to win than iron.
-- e.g. The foil and the cooker in an Indian kitchen are aluminium, a metal that was a costly rarity before 1886.
-- e.g. Gold from Kolar in Karnataka was dug out as the metal itself, mixed in rock. It needed crushing and washing, and no furnace to take oxygen away.
 ### The word 'element' has meant different things: five great elements, four roots, simple substances, and now a kind of atom · *debated*
 **Definition:** People have used the word element in three ways. It meant the basic materials of the world. Then it meant substances that cannot be broken down. Now it means a kind of atom with a fixed number of protons. Chemists and philosophers still discuss which meaning is the right one.
 
-Indian thinkers of the Samkhya and Vaisheshika schools named five great elements, earth, water, fire, air and space. Empedocles in Sicily, about 450 BCE, spoke of four roots. Chinese thinkers named five phases, wood, fire, earth, metal and water. In 1661 Robert Boyle suggested that an element is a substance that cannot be split into simpler ones. In 1789 Antoine Lavoisier listed 33, including light and heat, which are not substances at all. Today an element is a kind of atom with a fixed number of protons. But even now, 'carbon' can mean a piece of coal or a kind of atom. Friedrich Paneth in the 1930s noticed this double use.
-- e.g. A diamond and a pencil lead are both carbon, as a substance, though they look nothing alike.
-- e.g. Lavoisier's list of 1789 had 33 'simple substances', including light, heat and some compounds that he could not yet break down.
-- e.g. In a compound such as salt, there is no lump of sodium and no lump of chlorine. Yet we say that salt holds the elements sodium and chlorine, which is the second use of the word.
-- **Samkhya and Vaisheshika thinkers of India, in teachings from the first millennium BCE:** The five great elements are ways in which matter is experienced, as solid, flowing, hot, moving and the room in which things are. They sort the world by how things feel and behave.
-- **Robert Boyle, 1661:** An element is whatever cannot be broken down into simpler substances, and only experiments can tell which substances are elements.
-- **Friedrich Paneth, 1930s:** The word has two uses. One is a basic substance, as a pure lump. The other is a kind of atom, which stays the same when it is joined in a compound. In compounds, only the second use makes sense.
+People asked what the world is made of long before anyone knew of atoms. Indian thinkers of the Samkhya and Vaisheshika schools named five great elements: earth, water, fire, air and space. Empedocles, in Sicily about 450 BCE, spoke of four roots: earth, water, air and fire. Chinese thinkers named five phases: wood, fire, earth, metal and water. In 1661 Robert Boyle gave the word a new meaning. An element, he said, is a substance that no test can split into simpler ones. In 1789 Antoine Lavoisier listed 33 such substances. Today an element means a kind of atom with a fixed number of protons. Even now the word is used in two ways. 'Carbon' can mean a lump of coal, or a kind of atom inside sugar.
+- e.g. A diamond and a pencil lead are both the element carbon, as a material, though they look nothing alike.
+- e.g. Lavoisier's list of 1789 included light and heat, which are not substances at all, and some compounds that he could not yet break down.
+- e.g. In salt there is no lump of sodium and no lump of chlorine. Yet we say that salt holds the elements sodium and chlorine. Here the word means the kind of atom.
+- **Samkhya and Vaisheshika thinkers of India, in teachings from the first millennium BCE:** The five great elements are the ways in which matter is met. Matter is met as solid, as flowing, as hot, as moving, and as the room in which things are. They sort the world by how things feel and behave.
+- **Robert Boyle in England, 1661:** An element is whatever cannot be broken down into simpler substances. Only experiments can tell which substances are elements.
+- **Friedrich Paneth, a chemist, in the 1930s:** The word has two uses. One is a pure material, such as a lump of sulphur. The other is a kind of atom, which stays the same when joined in a compound. Inside a compound, only the second use makes sense.
 
 ## Mostly agreed
 - In nature, an element with an even number of protons is usually more plentiful than its odd-numbered neighbours. *How we know:* In 1914 Giuseppe Oddo in Italy measured the amounts of the elements in rocks and meteorites. In 1917 William Harkins in the USA did the same. For many neighbours, the even-numbered one is more common. Oxygen (8) is more plentiful than nitrogen (7) or fluorine (9). Iron (26) is more plentiful than manganese (25) or cobalt (27). One reason is that stars build many elements by adding helium nuclei, two protons at a time. Another is that nuclei with paired protons and neutrons tend to hold together well. Scientists still discuss how much each one counts.
-- It takes more energy to pull an electron off an atom as you move right along a row, with two small dips. *How we know:* Scientists measure how much energy it takes to pull one electron off an atom, using beams of electrons and of light. Here are the values along row 2, in kilojoules for a crowd of atoms. Lithium is 520, beryllium 900, boron 801, carbon 1,086, nitrogen 1,402, oxygen 1,314, fluorine 1,681 and neon 2,081. The dips at boron and oxygen come from the way electron places fill. This is why the metals at the left react so readily, and the gases at the right hold on to their electrons.
+- It takes more energy to pull an electron off an atom as you move right along a row, with two small dips. *How we know:* Scientists measure the energy needed to pull one electron off an atom, using beams of light. Along row 2 the values rise, in kilojoules for a standard crowd of atoms. Lithium is 520, beryllium 900, boron 801, carbon 1,086, nitrogen 1,402, oxygen 1,314, fluorine 1,681 and neon 2,081. The small dips at boron and oxygen come from the way the sets of electron places fill. The numbers show why metals at the left react so readily, and why the gases at the right keep their electrons.
+- Living bodies and the universe are each built mostly from a few elements near the top of the table. *How we know:* By weight, a human body is about 96 percent oxygen, carbon, hydrogen and nitrogen. Chemists find this by breaking down and weighing samples. Astronomers read the light of stars and gas clouds. They find that hydrogen and helium make up about 98 percent of the ordinary matter in the universe. Every other element together is the small remainder.
 
 ## How we found out
-**Dmitri Mendeleev, John Newlands, Julius Lothar Meyer, Clemens Winkler and Henry Moseley, 1829 CE to 1913 CE.** In 1869 Dmitri Mendeleev, a professor in St Petersburg, was writing a chemistry textbook and needed a way to teach the 63 known elements. He wrote each element's name, weight and habits on a card, and laid the cards out in rows by weight, like a game of patience. Again and again, similar ones landed in one column. Where a card did not fit, he left a space instead of forcing it, and wrote what the missing element should be like. Several chemists had come close. John Newlands had been laughed at in London in 1866 for his octaves. Julius Lothar Meyer in Germany reached a similar table at nearly the same time. But Mendeleev trusted the pattern more than the data. When Lecoq de Boisbaudran found gallium in 1875, and Winkler found germanium in 1886, and each matched Mendeleev's cards, chemists took the table seriously. In 1913 Henry Moseley showed that the true order is the number of protons, and Mendeleev's instinct was right.  
-*What people believed before:* That elements are only a list with no pattern in their habits, and that their weights alone fix their order.
+**Dmitri Mendeleev, John Newlands, Julius Lothar Meyer, Clemens Winkler and Henry Moseley, 1829 to 1913.** In 1869 chemists knew 63 elements and had no good way to arrange them. Most took the elements to be a plain list, with nothing linking one to the next. Dmitri Mendeleev, a professor in St Petersburg, was writing a textbook and needed an order. He wrote each element's name, weight and habits on a card. He laid the cards out in rows by weight, like a card game. Again and again, alike elements landed in one column. Where no card fitted, he left a space, and wrote what the missing element should be like. Others had come close. John Newlands had been laughed at in London in 1866, and Julius Lothar Meyer in Germany drew a similar table. Then gallium was found in 1875 and germanium in 1886. Each matched Mendeleev's notes, and chemists took the table seriously. In 1913 Henry Moseley showed that the true order is the number of protons.  
+*What people believed before:* That the elements are only a list, with no pattern in their habits, and that weight alone fixes their order. It was believable because nobody yet knew of protons or electrons.
 
 ## Challenging perspectives
 - **The noble gases do not form compounds.** (Chemists from 1894 until 1962; *rejected*)  
   For: For almost seventy years, no compound of any noble gas could be made. The full outer shell explained why, and the column was called inert.  
   Against: In 1962 Neil Bartlett, a British chemist working in Vancouver, made a compound of xenon and platinum fluoride. Soon after, a compound of xenon with fluorine was made. Krypton and radon have some compounds as well. The noble gases are very unreactive, though not inert.
-- **Quantum physics has fully explained the periodic table.** (Paul Dirac in 1929, and philosophers of chemistry such as Eric Scerri who disagree; *debated*)  
-  For: Dirac wrote that the laws needed for most of physics and all of chemistry were known. The only difficulty was that the sums were too hard to solve exactly. The row lengths of the table follow from the rules of electron places.  
-  Against: Scerri and others point out that the order in which places fill, such as 4s before 3d, can be shown only by approximate sums. It is not derived exactly. They say that the table is explained in broad outline and not in every detail.
-- **The periodic table ends at about element 170, because heavier atoms cannot exist.** (Some physicists, from Richard Feynman's calculation of about 137 to later calculations of about 173; *debated*)  
-  For: Beyond about 173 protons, the innermost electron would be pulled so close to the nucleus that it would create pairs of particles out of the vacuum. The atom would be a different kind of thing.  
-  Against: Nuclei that heavy would fall apart long before then, so the end is set by the nucleus and not by the electrons. Nobody has made even element 119, and some calculations disagree on where the limit lies.
+- **The rules of electrons have fully explained the periodic table.** (Paul Dirac in 1929, and philosophers of chemistry such as Eric Scerri who disagree; *debated*)  
+  For: Dirac wrote that the laws needed for the whole of chemistry were known. The only trouble, he said, was that the sums were too hard to solve exactly. The row lengths of the table do follow from the sets of electron places.  
+  Against: Scerri and others point out that the order in which the sets fill can be shown only by rough sums. For example, a set of 2 in the fourth shell fills before the set of 10 in the third. Nobody has derived that order exactly. They say the table is explained in outline, and not in every detail.
+- **The periodic table must end at about element 170, because heavier atoms cannot exist.** (Physicists who have done the sums for very heavy atoms, from a first rough answer of 137 to later answers near 173; *debated*)  
+  For: Past roughly 173 protons, the innermost electron would be pulled so hard that new particles would appear out of empty space. The atom would become a different kind of thing.  
+  Against: A centre with that many protons would fall apart long before then. So the end of the table may be set by the centre of the atom, and not by its electrons. Nobody has made even element 119, and the sums disagree about where the limit lies.
 
 ## Roots
 You have laid out the elements, left a gap, and predicted what was missing. Now we ask what a pattern that knows the unseen tells us about ourselves and the world.
@@ -288,11 +304,11 @@ It was the monsoon in Chennai, and the rain was so loud on the tin roof that Pre
 
 Nithya, who sat at the back, put up her hand. 'Miss, why did nobody just find it?'
 
-'Because it hides,' said Preethi miss. 'Let me tell you about the woman who found it.'
+'Because there is almost none of it in the whole world,' said Preethi miss, 'and what there is does not last. Let me tell you about the woman who found it.'
 
 In 1929, a nineteen-year-old named Marguerite Perey walked into Marie Curie's laboratory in Paris. She had no university degree. Her father had died, and there was no money for more study. She had trained at a technical school, and Marie Curie took her on as a laboratory assistant. She washed glass, she weighed, and she learned. Marie Curie died in 1934, and Marguerite stayed.
 
-In 1939, when she was twenty-nine, she was cleaning a sample of actinium, a radioactive element. Actinium gives out one kind of ray. But she found a second, weaker kind that would not go away. Each time she cleaned the sample, the strange rays stayed behind in a small part that she could separate.
+In 1939, when she was twenty-nine, she was cleaning a sample of actinium. Actinium is a radioactive element, which means its atoms fall apart by themselves and give out rays. Actinium gives out one kind of ray. But she found a second, weaker kind that would not go away. Each time she cleaned the sample, the strange rays stayed behind in a small part that she could separate.
 
 'Then she added a caesium salt,' said Preethi miss. 'The strange rays came out with the caesium. Not with barium. Not with lanthanum. Only with caesium. What does that tell you?'
 
@@ -529,7 +545,7 @@ Nithya looked at the empty box she had drawn in her notebook. 'Miss, how do you 
 ## Worksheets
 ### Reading the table: rows, columns and families (core) (core, 15 questions)
 1. (mcq) An element is in the same column as potassium but one row higher. Which is it?  
-   Options: Calcium / Sodium / Lithium / Argon  
+   Options: Sodium / Calcium / Lithium / Argon  
    **Answer:** Sodium. *Why:* A column holds one family. Sodium is directly above potassium. Lithium is two rows above, calcium is in the next column and argon is in group 18.
 2. (fill) The periodic table has ____ rows, and each is called a period.  
    **Answer:** ['7']. *Why:* The row lengths are 2, 8, 8, 18, 18, 32 and 32, so there are 7 rows.
@@ -538,7 +554,7 @@ Nithya looked at the empty box she had drawn in her notebook. 'Miss, how do you 
 4. (sort) Sort each element by its family.  
    **Answer:** sodium → Alkali metals; potassium → Alkali metals; chlorine → Halogens; fluorine → Halogens; neon → Noble gases; argon → Noble gases. *Why:* Alkali metals are soft metals that react hard with water. Halogens are pale poisonous non-metals. Noble gases hardly react.
 5. (match) Match each element to its habit.  
-   **Answer:** lithium → soft metal that reacts hard with water; chlorine → pale poisonous gas that attacks metals; neon → gas that almost never reacts; bromine → dark red-brown liquid. *Why:* Each family has its own habit, and bromine is one of only two elements that are liquid at room temperature.
+   **Answer:** lithium → soft metal that reacts hard with water; chlorine → pale poisonous gas that attacks metals; neon → gas that almost never reacts; bromine → dark red-brown liquid. *Why:* Each family has its own habit. Bromine is a dark red-brown liquid, while fluorine and chlorine are gases.
 6. (order) Put these in order of the width of their atoms, from narrowest to widest.  
    **Answer:** ['Lithium', 'Sodium', 'Potassium']. *Why:* Down a column, each atom has an extra shell, so atoms get wider.
 7. (write) Mendeleev left empty boxes in his table. Why was this better than forcing a card in?  
@@ -547,15 +563,15 @@ Nithya looked at the empty box she had drawn in her notebook. 'Miss, how do you 
    **Answer:** Row 1 has 2 boxes, at the far left and the far right. Rows 2 and 3 have 8 boxes each, two at the left and six at the right.. *Why:* The rows grow 2, 8, 8 because of how the electron places fill.
 9. (perspective) Which order should the table use?  
    **Answer:** Answers vary. A strong answer picks weight for 1869, since protons could not be counted, and protons today, and says why.. *Why:* Both are sensible for their time. The change came when scientists learned what protons are.
-10. (count) Lithium weighs 6.9 and potassium 39.1. In a triad the middle weight is their average. What does sodium weigh?  
-   **Answer:** 23. *Why:* (6.9 + 39.1) ÷ 2 = 23.0.
+10. (count) Rows 1, 2 and 3 hold 2, 8 and 8 elements. How many elements are in the three rows?  
+   **Answer:** 18. *Why:* 2 + 8 + 8 = 18. These are the elements from hydrogen to argon.
 11. (mcq) Why does potassium react harder than lithium?  
-   Options: It has fewer electrons / Its atom is smaller / Its outer electron is closer in / Its outer electron is farther out, held less tightly  
+   Options: It has fewer electrons / Its atom is smaller / Its outer electron is farther out, held less tightly / Its outer electron is closer in  
    **Answer:** Its outer electron is farther out, held less tightly. *Why:* Each step down a column adds a shell. The outer electron is farther from the nucleus and is let go more easily.
 12. (truefalse) The table is ordered by the number of protons in each atom.  
    **Answer:** True. *Why:* True. The number of protons is the atomic number, and ordering by it removes every mix-up that weight caused.
 13. (mcq) Which row lengths does the table have, in order?  
-   Options: 2, 8, 8, 18, 18, 32, 32 / 2, 8, 18, 32, 50, 72, 98 / 8, 8, 18, 18, 32, 32, 50 / 2, 4, 6, 8, 10, 12, 14  
+   Options: 2, 8, 18, 32, 50, 72, 98 / 2, 8, 8, 18, 18, 32, 32 / 8, 8, 18, 18, 32, 32, 50 / 2, 4, 6, 8, 10, 12, 14  
    **Answer:** 2, 8, 8, 18, 18, 32, 32. *Why:* The rows are 2, 8, 8, 18, 18, 32 and 32, which add to 118 elements.
 14. (odd) Which is the odd one out, and why? Fluorine, chlorine, bromine, sodium.  
    **Answer:** Sodium, because it is a soft metal of group 1. The other three are halogens of group 17.. *Why:* Sodium sits in a different column and has a different habit.
@@ -574,7 +590,7 @@ Nithya looked at the empty box she had drawn in her notebook. 'Miss, how do you 
 5. (write) Neighbours across weigh 40 and 60, up and down 20 and 80. Guess the box's weight and say why four beat two.  
    **Answer:** The average of all four is (40 + 60 + 20 + 80) ÷ 4 = 50. Using all four lets high and low errors cancel, as when one pair misses high and the other pair low.. *Why:* A strong answer finds 50 and explains that the pairs make opposite errors.
 6. (mcq) A new card is heavier than the next, but behaves like the family before it. What should a chemist do?  
-   Options: Trust the behaviour and swap the cards / Trust the weight and keep the order / Throw the card away / Start a new column  
+   Options: Trust the weight and keep the order / Trust the behaviour and swap the cards / Throw the card away / Start a new column  
    **Answer:** Trust the behaviour and swap the cards. *Why:* This is what Mendeleev did for tellurium and iodine. The behaviour pointed to the true order, which is the number of protons.
 7. (count) Of every 4 chlorine atoms, 3 weigh 35 and 1 weighs 37. What is the average weight?  
    **Answer:** 35.5. *Why:* (3 × 35 + 37) ÷ 4 = 142 ÷ 4 = 35.5.
@@ -585,10 +601,10 @@ Nithya looked at the empty box she had drawn in her notebook. 'Miss, how do you 
 10. (truefalse) A noble gas can never be made to form any compound.  
    **Answer:** False. *Why:* False. In 1962 a compound of xenon was made, and some compounds of krypton and radon are also known.
 11. (mcq) An atom has 17 protons and is one electron short of a full outer shell. Which family is it?  
-   Options: The noble gases / The halogens / The alkali metals / The alkaline earth metals  
+   Options: The noble gases / The alkaline earth metals / The alkali metals / The halogens  
    **Answer:** The halogens. *Why:* Seventeen protons make chlorine, a halogen. Halogens take an electron from other atoms to fill their shell.
 12. (mcq) A student says that the number of protons is a better order than weight. Which fact supports this?  
-   Options: Protons are lighter than neutrons / Neutrons decide the family / Weights cannot be measured / Weight depends on neutrons, but the family depends on protons  
+   Options: Weight depends on neutrons, but the family depends on protons / Neutrons decide the family / Weights cannot be measured / Protons are lighter than neutrons  
    **Answer:** Weight depends on neutrons, but the family depends on protons. *Why:* The number of protons sets the outer electrons, and so the family. The weight is an average over atoms with different neutron counts.
 13. (odd) Which is the odd one out, and why? Lithium, sodium, potassium, calcium.  
    **Answer:** Calcium, because it is in group 2 while the others are in group 1.. *Why:* The first three are alkali metals with one outer electron. Calcium has two.
@@ -600,8 +616,8 @@ Nithya looked at the empty box she had drawn in her notebook. 'Miss, how do you 
 1. (mcq) A missing box has neighbours of weight 30 above, 90 below, 55 left and 65 right. What is the best prediction?  
    Options: 45 / 60 / 75 / 240  
    **Answer:** 60. *Why:* (30 + 90 + 55 + 65) ÷ 4 = 240 ÷ 4 = 60. The other answers use one pair or add without dividing.
-2. (write) Why did chemists take Mendeleev's table seriously only after a missing element was found?  
-   **Answer:** A table that only arranges known facts can be a convenient list. A prediction that comes true shows the pattern is real. Winkler's germanium matched what Mendeleev had written.. *Why:* A strong answer says that a true prediction is a test the pattern could have failed.
+2. (write) Why is a prediction that comes true stronger evidence for a table than a neat list?  
+   **Answer:** A list only arranges known facts. A prediction could have failed, so when it comes true it shows the pattern is real. Winkler's germanium matched what Mendeleev had written.. *Why:* A strong answer says that a true prediction is a test the pattern could have failed.
 3. (count) Rows 4 and 5 of the table each have 18 elements. How many elements are in the two rows together?  
    **Answer:** 36. *Why:* 18 + 18 = 36.
 4. (count) 69 in every 100 copper atoms weigh 63 and 31 weigh 65. What is the average weight, to one decimal place?  
@@ -609,7 +625,7 @@ Nithya looked at the empty box she had drawn in her notebook. 'Miss, how do you 
 5. (perspective) What is an element?  
    **Answer:** Answers vary. A good answer says each map suits a job, and the table of atoms suits the study of chemistry.. *Why:* The question is still discussed by chemists and philosophers.
 6. (truefalse) The periodic table ends at element 118 for ever.  
-   **Answer:** False. *Why:* False. Scientists are trying to make elements 119 and 120, and some calculations suggest the table might go on to about 170.
+   **Answer:** False. *Why:* False. Scientists are trying to make elements 119 and 120, and some calculations suggest the table might go on to roughly 170.
 7. (write) A new element 120 might be made. What would you predict it to be like, and from what?  
    **Answer:** It would sit in group 2, below radium, so it would probably be a soft reactive metal like calcium and barium, with two outer electrons. The prediction would use the elements above it in the column.. *Why:* A strong answer uses the column to predict the family and says the prediction would need testing.
 8. (draw) Draw a strip of 20 elements wound on a tube, 8 places a turn. Show which elements line up.  
@@ -626,10 +642,10 @@ Nithya looked at the empty box she had drawn in her notebook. 'Miss, how do you 
 13. (mcq) Which gives the order of the elements with no mix-ups?  
    Options: The number of protons in each atom / The atomic weight / The year of discovery / The colour of the element  
    **Answer:** The number of protons in each atom. *Why:* Weight mixes up some pairs. The number of protons fixes every place.
-14. (odd) Which is the odd one out, and why? Gallium, scandium, germanium, tellurium.  
-   **Answer:** Tellurium, because it was already known when the table was made. The other three filled gaps that Mendeleev had left.. *Why:* Gallium, scandium and germanium were found after the predictions.
-15. (write) Rows are 2, 8, 8, 18, 18, 32 and 32. Show why dividing each by 2 gives square numbers.  
-   **Answer:** Halving gives 1, 4, 4, 9, 9, 16 and 16. These are 1 × 1, 2 × 2, 2 × 2, 3 × 3, 3 × 3, 4 × 4 and 4 × 4.. *Why:* A strong answer shows each halved number as a number times itself.
+14. (odd) Which is the odd one out, and why? Gold, silver, copper, aluminium.  
+   **Answer:** Aluminium, because it was not known to ancient peoples. The other three were known thousands of years ago.. *Why:* Gold, silver and copper are found as metal or are easy to free by fire. Aluminium holds oxygen so tightly that only electricity frees it.
+15. (write) Zinc boils away at the heat needed to free it from its ore. How did the workers at Zawar still collect it?  
+   **Answer:** They heated the ore in sealed clay vessels. The zinc vapour dripped into a cooler vessel below and was collected.. *Why:* A strong answer says the vessels were sealed and that the vapour was cooled below.
 
 ## Videos
 - **The Periodic Table Explained: Groups, Periods and Element Families** (Next Generation Science, 3 min) id `2fHwiEhra3M`: To see how the periodic table is a map, with rows, columns and families. *Check:* Found by search: "The Periodic Table Explained: Groups, Periods and Element Families" by Next Generation Science, 3 minutes, 16 seconds. Judged by title, channel and length; the description was not read.
@@ -638,45 +654,39 @@ Nithya looked at the empty box she had drawn in her notebook. 'Miss, how do you 
 
 ## Quiz
 1. (mcq) Sodium is in period 3 and group 1. Which statement is true?  
-   Options: It has 3 protons and 1 neutron / It is in the first row, third column / It is in the third row and behaves like lithium / It behaves like chlorine in the same row  
+   Options: It has 3 protons and 1 neutron / It is in the third row and behaves like lithium / It is in the first row, third column / It behaves like chlorine in the same row  
    **Answer:** It is in the third row and behaves like lithium. *Why:* A period is a row and a group is a column. Elements in one group behave alike, so sodium is like lithium. Sodium and chlorine sit in the same row but behave very differently.
-2. (mcq) Moving right along a row, from lithium to fluorine, what happens to the atoms?  
-   Options: They get smaller, as each has one more proton to pull in / They get bigger, as each has more electrons / They stay the same size / They get bigger and then smaller  
-   **Answer:** They get smaller, as each has one more proton to pull in. *Why:* Each element along the row adds a proton, which pulls the electrons in tighter. The new electron joins the same shell, so the atom does not grow.
-3. (mcq) A soft metal is kept under oil and reacts hard with water. Which family is it likely to be in?  
+2. (mcq) A soft metal is kept under oil and reacts hard with water. Which family is it likely to be in?  
    Options: The noble gases / The halogens / The metals that do not react / The alkali metals  
    **Answer:** The alkali metals. *Why:* Soft metals that react hard with water are the alkali metals of group 1. Noble gases hardly react and halogens are not soft metals.
-4. (mcq) Argon almost never reacts. Which element is it most like?  
-   Options: Chlorine, next to it in its row / Neon / Potassium, next after it / Sodium, above potassium  
+3. (mcq) Argon almost never reacts. Which element is it most like?  
+   Options: Neon / Chlorine, next to it in its row / Potassium, next after it / Sodium, above potassium  
    **Answer:** Neon. *Why:* Elements in one column behave alike, so argon is like neon. Neighbours in a row act very differently.
-5. (mcq) Elements in one column behave alike because their atoms have the same number of what?  
+4. (mcq) Elements in one column behave alike because their atoms have the same number of what?  
    Options: Neutrons / Protons / Outer electrons / Shells in all  
    **Answer:** Outer electrons. *Why:* Outer electrons meet other atoms first and decide how an atom reacts. Protons differ from row to row and neutrons do not set the behaviour.
-6. (mcq) Mendeleev left an empty box in his table. What was the box for?  
-   Options: An element not yet found, whose properties he could predict / A mistake in the weights / A place for a gas / A longer name  
+5. (mcq) Mendeleev left an empty box in his table. What was the box for?  
+   Options: A longer name / A mistake in the weights / A place for a gas / An element not yet found, whose properties he could predict  
    **Answer:** An element not yet found, whose properties he could predict. *Why:* The gap marked a pattern with a missing piece. He wrote what it should be like, and the prediction could be tested.
-7. (mcq) A box has neighbours with densities 4 and 6 across, and 3 and 7 up and down. What is a sensible guess?  
-   Options: About 10 / About 3 / About 20 / About 5  
-   **Answer:** About 5. *Why:* Add the four and divide by 4: (4 + 6 + 3 + 7) ÷ 4 = 5. The pairs miss in different directions, so the errors cancel.
-8. (mcq) A scientist finds a new element that matches a table's prediction. What does it show?  
-   Options: The table is the only possible table / The scientist made the element up / The pattern in the table is a real one / All gaps fill in the same way  
+6. (mcq) A scientist finds a new element that matches a table's prediction. What does it show?  
+   Options: The table is the only possible table / The pattern in the table is a real one / The scientist made the element up / All gaps fill in the same way  
    **Answer:** The pattern in the table is a real one. *Why:* A prediction that comes true is evidence that the pattern is real. It does not show that no other map is possible.
-9. (mcq) Atom A weighs more than atom B but has fewer protons. Which comes first in the table?  
-   Options: A, since the order follows protons / B, since it is lighter / They share a box / Whichever was found first  
+7. (mcq) Atom A weighs more than atom B but has fewer protons. Which comes first in the table?  
+   Options: They share a box / B, since it is lighter / A, since the order follows protons / Whichever was found first  
    **Answer:** A, since the order follows protons. *Why:* The table is ordered by the number of protons. Weight can be misleading, since the average depends on how many neutrons the atoms have.
-10. (mcq) Chlorine's atomic weight is 35.45. Every atom holds whole pieces. How can this be?  
-   Options: Some atoms hold half a neutron / It is an average over atoms with different numbers of neutrons / The weight includes light given off / Chlorine loses weight in air  
+8. (mcq) Chlorine's atomic weight in the table is about 35.5. Every atom holds whole pieces. How can this be?  
+   Options: It is an average over atoms with different numbers of neutrons / Some atoms hold half a neutron / The weight includes light given off / Chlorine loses weight in air  
    **Answer:** It is an average over atoms with different numbers of neutrons. *Why:* Chlorine has atoms of two main weights. The table shows their average, which is not a whole number.
-11. (mcq) The rows are 2, 8, 8, 18, 18, 32 and 32 long. Which pattern fits them?  
-   Options: Doubling each time / Adding 6 each time / Multiples of 10 / Twice the square numbers 1, 4, 4, 9, 9, 16, 16  
+9. (mcq) The rows are 2, 8, 8, 18, 18, 32 and 32 long. Which pattern fits them?  
+   Options: Doubling each time / Twice the square numbers 1, 4, 4, 9, 9, 16, 16 / Multiples of 10 / Adding 6 each time  
    **Answer:** Twice the square numbers 1, 4, 4, 9, 9, 16, 16. *Why:* Halve each row length and you get square numbers. This follows from the way electron places fill.
-12. (mcq) Places for electrons come in kinds that hold 2, 10 and 6. What does a row built from all three hold?  
-   Options: 16 / 22 / 18 / 36  
-   **Answer:** 18. *Why:* 2 + 10 + 6 = 18. This is the length of rows 4 and 5.
-13. (mcq) Hydrogen can sit above lithium or above fluorine. What does this tell us?  
-   Options: One of the maps is simply wrong / A table is a human map, and some places are a choice / Hydrogen is not an element / Hydrogen changes group each day  
+10. (mcq) Wootz steel was made by sealing iron with plant matter in clay pots and heating them. What does the plant matter supply?  
+   Options: Cold, which keeps the pot from cracking / Zinc, which makes the steel shine / Carbon, which makes the steel hard and tough / Iodine, which makes the steel soft  
+   **Answer:** Carbon, which makes the steel hard and tough. *Why:* The plant matter supplies carbon. Iron with a little carbon becomes steel, which is harder and tougher than plain iron.
+11. (mcq) Hydrogen can sit above lithium or above fluorine. What does this tell us?  
+   Options: One of the maps is simply wrong / Hydrogen changes group each day / Hydrogen is not an element / A table is a human map, and some places are a choice  
    **Answer:** A table is a human map, and some places are a choice. *Why:* Hydrogen has one outer electron like group 1 but acts like a non-metal gas. Chemists weigh the two and may place it differently.
-14. (mcq) Which question has no agreed answer yet?  
+12. (mcq) Which question has no agreed answer yet?  
    Options: Where the table ends, and whether the heaviest atoms follow the pattern / How many protons carbon has / Whether argon is a gas / Which family chlorine is in  
    **Answer:** Where the table ends, and whether the heaviest atoms follow the pattern. *Why:* No one has made elements far beyond 118, and calculations disagree on the limit. The other three are settled.
 
@@ -709,7 +719,7 @@ Nithya looked at the empty box she had drawn in her notebook. 'Miss, how do you 
 - What would you want to know about an element that nobody has ever seen?
 
 ## Jokes
-- Why are noble gases bad at group projects? *They never react to anything.*
+- Why did the girl say argon is the laziest gas? *Its name means lazy in Greek, and it hardly reacts with anything.*
 - Why was the periodic table such a good teacher? *It always put the right group in the right period.*
 - What did the teacher say to the student who left a gap in her table? *'Do not worry. A gap is just a prediction in disguise.'*
 - Why did the girl line up the elements in rows of eight? *She wanted every eighth one to behave the same, like a bus timetable.*
@@ -745,6 +755,8 @@ Atoms Change Partners (sci.chemistry.L5): Topic-level song
 - What makes atoms in a column alike? → The same number of outer electrons.
 - What did Mendeleev leave in his table? → Gaps for elements not yet found.
 - What is the table ordered by? → The number of protons in each atom.
+- What did Henry Moseley find he was counting? → The protons in the atoms.
+- Which element was the first made by people, and not found in nature? → Technetium.
 
 ## Plan
 - Start options: e1, story, big_questions, cards, g1, a1
@@ -769,3 +781,4 @@ Atoms Change Partners (sci.chemistry.L5): Topic-level song
 - G. Oddo, 1914, and W. D. Harkins, 1917, on the abundance of the elements
 - IUPAC Provisional Report on the composition of group 3, 2021
 - P. A. M. Dirac, 'Quantum mechanics of many-electron systems', Proceedings of the Royal Society, 1929
+- O. Hahn and L. Meitner, on the long-lived parent of actinium (protactinium), Physikalische Zeitschrift, 1918

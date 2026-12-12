@@ -732,7 +732,7 @@
    "monsoon"
   ]
  },
- "cards_mins": 15,
+ "cards_mins": 25,
  "terms": [
   {
    "term": "Migration",
@@ -763,12 +763,6 @@
    "meaning": "The pull that magnets have on iron, steel and each other. The Earth has it too.",
    "example": "A fridge magnet sticks to a fridge door because of magnetism.",
    "art": "A magnet pulling a paper clip."
-  },
-  {
-   "term": "Pressure",
-   "meaning": "A push spread over a surface, such as air pushing on your skin or a hand pressing on a table.",
-   "example": "A bird might feel a magnetic field as a pressure, though nobody knows.",
-   "art": "A hand pressing on a table with arrows."
   },
   {
    "term": "Magnet",
@@ -813,12 +807,6 @@
    "art": "A circle divided into four parts of 90 degrees."
   },
   {
-   "term": "Inclination",
-   "meaning": "The tilt of the Earth's magnetic field lines into the ground. It is level at the magnetic equator and steep near the magnetic poles.",
-   "example": "At Thumba, near Thiruvananthapuram, the field lines run almost level.",
-   "art": "A globe with arrows that are level near the middle and steep near the top."
-  },
-  {
    "term": "Polarised light",
    "meaning": "Light that wiggles mostly in one direction. The clear blue sky has a pattern of it that insects can see.",
    "example": "A desert ant reads the pattern of polarised light in the sky.",
@@ -849,12 +837,6 @@
    "art": "A band of stars arching across a dark sky."
   },
   {
-   "term": "Constellation",
-   "meaning": "A group of stars that people have given a name and a story.",
-   "example": "The Saptarishi, or Big Dipper, is a constellation people use to find the Pole Star.",
-   "art": "Seven stars in a ladle shape pointing to a bright star."
-  },
-  {
    "term": "Landmark",
    "meaning": "A feature of the land, such as a road, river, hill or tower, that helps you find your way.",
    "example": "A pigeon follows a main road and turns at a junction.",
@@ -874,7 +856,7 @@
   },
   {
    "term": "Microtesla",
-   "meaning": "A tiny unit for measuring how strong a magnetic field is. The Earth's field is about 25 to 65 microtesla.",
+   "meaning": "A tiny unit for measuring how strong a magnetic field is. The Earth's field is about 30 near the equator and about 60 near the poles.",
    "example": "A fridge magnet's field is far stronger than the Earth's.",
    "art": "A scale with two marks, one tiny for the Earth and one tall for a magnet."
   },
@@ -897,22 +879,10 @@
    "art": "A small dark crystal with arrows."
   },
   {
-   "term": "Hemisphere",
-   "meaning": "Half of the Earth. The Northern Hemisphere is north of the equator and the Southern Hemisphere is south of it.",
-   "example": "India lies in the Northern Hemisphere.",
-   "art": "A globe cut across the equator with each half shaded."
-  },
-  {
    "term": "Monsoon",
    "meaning": "Seasonal winds that blow from the sea in summer and back out to sea in winter, bringing rain.",
    "example": "Indian sailors rode the monsoon winds to cross the sea.",
    "art": "A sailing boat with the wind arrows from the sea."
-  },
-  {
-   "term": "Shielding",
-   "meaning": "A covering, such as metal, that blocks something from reaching the thing inside.",
-   "example": "Aluminium shielding stopped radio noise from reaching robins in a lab.",
-   "art": "A box wrapped in foil with waves bouncing off it."
   },
   {
    "term": "Radio noise",
@@ -921,22 +891,46 @@
    "art": "A city with faint wavy lines rising from it."
   },
   {
-   "term": "Orientation",
-   "meaning": "Knowing which way you are facing.",
-   "example": "A bird who finds her direction at dusk has her orientation.",
-   "art": "A bird with an arrow pointing in her direction."
-  },
-  {
    "term": "Crystal",
    "meaning": "A solid whose tiny parts are lined up in a regular pattern, such as salt or ice.",
    "example": "Sugar and salt are made of crystals.",
    "art": "A salt crystal drawn as a small cube."
   },
   {
-   "term": "Reinforcing bar",
-   "meaning": "A steel rod buried in concrete to make it strong. Many flats have them in the walls and floors.",
-   "example": "Steel bars inside a flat's walls can pull a compass needle off north.",
-   "art": "A cut-away wall with steel rods inside."
+   "term": "Horizon",
+   "meaning": "The line where the sky meets the ground or the sea. It is at 0 degrees.",
+   "example": "Four fists and a half, stacked up from the horizon, reach about 45 degrees.",
+   "art": "A flat horizon with the sky above it."
+  },
+  {
+   "term": "Sun compass",
+   "meaning": "Holding a direction by keeping the Sun at a chosen angle to your path.",
+   "example": "Starlings kept in a cage with mirrors turned their fluttering when the Sun's light seemed to come from a new place.",
+   "art": "A starling in a cage with a mirror outside the window."
+  },
+  {
+   "term": "Antenna",
+   "meaning": "One of the two feelers on an insect's head.",
+   "example": "A monarch butterfly keeps the clock for her Sun compass in her antennae.",
+   "art": "A butterfly with two long feelers."
+  },
+  {
+   "term": "Coil",
+   "meaning": "A loop of wire. A coil that carries an electric current makes a magnetic field.",
+   "example": "Coils of wire around a cage let scientists turn the field a robin senses.",
+   "art": "A cage inside two large loops of wire."
+  },
+  {
+   "term": "Tilt of the field (inclination)",
+   "meaning": "The angle at which the Earth's magnetic field lines dip into the ground. It is level near the equator and steeper near a pole.",
+   "example": "At Thumba, near Thiruvananthapuram, the field lines run almost level.",
+   "art": "A globe with arrows level near the middle and steep near the top."
+  },
+  {
+   "term": "Map",
+   "meaning": "A way of knowing where you are. A compass tells which way you face. A map tells where you are.",
+   "example": "An older starling carried far from her path turned towards her usual winter home.",
+   "art": "A bird on a hill with a small drawing of the land in a thought bubble."
   }
  ],
  "games": [
@@ -1802,7 +1796,7 @@
    ],
    "creative": [
     "Put a card wall or a row of paper shrubs between the road and the beach, to block the glow.",
-    "Use a dim warm light for the road, and a brighter one over the sea, as a model of a moon or a horizon glow.",
+    "Use a dim amber light for the road, and a brighter one over the sea, as a model of a moon or a horizon glow.",
     "Plan a path with low lights near the ground, where people walk.",
     "Add a timer idea: lights dim late at night, when fewer people walk."
    ],
@@ -1982,7 +1976,7 @@
       "Mark the north end"
      ],
      "why": "The needle must be magnetised before it can turn, and it needs time to settle before we mark it.",
-     "outcome": 5
+     "outcome": 6
     },
     {
      "t": "write",
@@ -1990,14 +1984,14 @@
      "lines": 2,
      "a": "To see whether the needle comes back to the same direction. One try could be a fluke.",
      "why": "A result that repeats is more trustworthy.",
-     "outcome": 5
+     "outcome": 6
     },
     {
      "t": "draw",
      "p": "Draw your needle test: the bowl, the foam, the needle, and three arrows for three trials. Show where the steel was.",
      "a": "A bowl with foam and a needle, three arrows on paper in about the same direction, and a steel thing near the bowl.",
      "why": "A good record shows the repeat and the disturbance.",
-     "outcome": 5
+     "outcome": 6
     },
     {
      "t": "mcq",
@@ -2028,7 +2022,7 @@
      "ask": "What could both sides agree on?",
      "a": "Answers vary. A good answer suggests lights that are hooded, lower, or switched off in the nesting season.",
      "why": "Both views come from caring. The question is how to keep people safe and turtles on course.",
-     "outcome": 6
+     "outcome": 7
     },
     {
      "t": "truefalse",
@@ -2051,11 +2045,11 @@
      "outcome": 3
     },
     {
-     "t": "count",
-     "p": "From 9 am to 2 pm, how many degrees does the Sun seem to move?",
-     "a": "75",
-     "why": "From 9 am to 2 pm is 5 hours. 5 × 15 = 75 degrees.",
-     "outcome": 1
+     "t": "truefalse",
+     "p": "From Chennai, at 13 degrees north, the Pole Star is about 13 degrees above the northern horizon.",
+     "a": true,
+     "why": "True. The Pole Star's height above the horizon is about equal to your latitude.",
+     "outcome": 2
     },
     {
      "t": "write",
@@ -2063,14 +2057,20 @@
      "lines": 2,
      "a": "Use no flash or torch, and do not touch hatchlings. Stay behind the line.",
      "why": "Lights and touching can harm hatchlings.",
-     "outcome": 6
+     "outcome": 7
     },
     {
-     "t": "odd",
-     "p": "Which is the odd one out as a clue? The Sun, the Milky Way, the Earth's field, a bright shop signboard.",
-     "a": "A bright shop signboard, because it is made by people and can mislead. The others are natural.",
-     "why": "The first three are natural clues. The signboard is a human-made light.",
-     "outcome": 0
+     "t": "mcq",
+     "p": "A young starling on her first journey is carried far sideways and released. What does she most likely do?",
+     "opts": [
+      "Keeps flying her old direction, and ends up in the wrong place",
+      "Flies straight to her usual winter home",
+      "Stops flying for ever",
+      "Flies back to where she was caught"
+     ],
+     "a": 0,
+     "why": "A young bird has a compass only, and no map yet. Older birds have both, and turn towards home.",
+     "outcome": 5
     }
    ]
   },
@@ -2104,7 +2104,7 @@
      ],
      "a": 0,
      "why": "A bird who can find direction without the sky must be using a different clue.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "truefalse",
@@ -2173,7 +2173,7 @@
      ],
      "a": "pairs as given",
      "why": "Each one hides or replaces a clue the animal uses.",
-     "outcome": 6
+     "outcome": 7
     },
     {
      "t": "order",
@@ -2189,16 +2189,16 @@
     },
     {
      "t": "mcq",
-     "p": "Which two features of the Earth's field could together act as a map?",
+     "p": "Which of these needs a map and not only a compass?",
      "opts": [
-      "Colour and sound",
-      "Strength and tilt",
-      "Weight and size",
-      "Smell and taste"
+      "Telling which way is north",
+      "Finding home after being carried to a place never seen",
+      "Keeping a straight line across a field",
+      "Holding the same angle to the Sun"
      ],
      "a": 1,
-     "why": "Strength and tilt both change from place to place.",
-     "outcome": 3
+     "why": "A compass says which way you face. Only a map says where you are, so you can work out which way home lies.",
+     "outcome": 5
     },
     {
      "t": "write",
@@ -2224,14 +2224,14 @@
      "ask": "What could a building do to keep both aims?",
      "a": "Answers vary. A good answer suggests switching off or dimming lights in migration seasons, and using patterned glass.",
      "why": "Both aims matter, and one change can serve both.",
-     "outcome": 6
+     "outcome": 7
     },
     {
      "t": "count",
      "p": "In three trials a needle settles 12, 8 and 16 degrees east of north. What is the mean error?",
      "a": "12",
      "why": "(12 + 8 + 16) ÷ 3 = 36 ÷ 3 = 12 degrees.",
-     "outcome": 5
+     "outcome": 6
     },
     {
      "t": "fill",
@@ -2241,7 +2241,7 @@
       "the same"
      ],
      "why": "Strokes in one direction line up the tiny magnets in the needle.",
-     "outcome": 5
+     "outcome": 6
     },
     {
      "t": "mcq",
@@ -2254,7 +2254,7 @@
      ],
      "a": 3,
      "why": "A fridge has steel and magnets in it. Move the bowl away from it.",
-     "outcome": 5
+     "outcome": 6
     },
     {
      "t": "truefalse",
@@ -2309,7 +2309,7 @@
      ],
      "a": 0,
      "why": "Hatchlings head for the brightest horizon. Cutting the glow from the town makes the sea the brightest side.",
-     "outcome": 6
+     "outcome": 7
     },
     {
      "t": "write",
@@ -2320,11 +2320,17 @@
      "outcome": 3
     },
     {
-     "t": "odd",
-     "p": "Which is the odd one out? The Sun, the Pole Star, the Milky Way, the Earth's field.",
-     "a": "The Earth's field, because it works under cloud. The others are seen in the sky.",
-     "why": "A cloud hides the sky clues, but not the field.",
-     "outcome": 0
+     "t": "mcq",
+     "p": "Young cranes who flew with older cranes kept closer to the straight route. What does this suggest?",
+     "opts": [
+      "Cranes are born with a full map",
+      "Maps can never be learned",
+      "The Sun draws the map",
+      "For some birds the map is learned from others"
+     ],
+     "a": 3,
+     "why": "The oldest bird in a group mattered most. So for some birds a map of the route is learned on the journey.",
+     "outcome": 5
     },
     {
      "t": "mcq",
@@ -2341,28 +2347,28 @@
     },
     {
      "t": "perspective",
-     "p": "Do people have a magnetic sense?",
+     "p": "When two clues disagree, which should a migrating bird trust?",
      "views": [
       {
-       "who": "Some researchers",
-       "says": "Brain waves changed when a magnetic field was turned in a dark chamber, though people felt nothing."
+       "who": "Researchers such as William Cochran and Henrik Mouritsen",
+       "says": "The sky at sunset is the standard. Each evening a bird sets her magnetic compass by the sunset sky."
       },
       {
-       "who": "Many other scientists",
-       "says": "The tests had few people, and nobody has shown that a person can use a field to find direction."
+       "who": "Wolfgang and Roswitha Wiltschko and colleagues",
+       "says": "In their tests the magnetic compass came first, and the stars were set against it."
       }
      ],
-     "ask": "What would convince you?",
-     "a": "Answers vary. A good answer asks for a bigger study and a test where people use the field to find a direction.",
-     "why": "The results are weak and disputed. A fair test is needed.",
-     "outcome": 4
+     "ask": "What test could help decide?",
+     "a": "Answers vary. A good answer suggests giving a bird a false sunset and a true field, or the other way round, and watching where she goes.",
+     "why": "Both groups have real results. The question is still open.",
+     "outcome": 0
     },
     {
      "t": "count",
      "p": "Needle trials settle 5 degrees west, then 10 and 15 degrees east of north. Counting east as plus, what is the mean?",
      "a": "6.7",
      "why": "−5 + 10 + 15 = 20. 20 ÷ 3 is about 6.7 degrees east.",
-     "outcome": 5
+     "outcome": 6
     },
     {
      "t": "write",
@@ -2370,7 +2376,7 @@
      "lines": 2,
      "a": "Bright light can lead hatchlings and nesting turtles astray, away from the sea.",
      "why": "Hatchlings follow the brightest horizon, so a flash can mislead them.",
-     "outcome": 6
+     "outcome": 7
     },
     {
      "t": "fill",
@@ -2423,14 +2429,14 @@
      "p": "A steel spoon held near the bowl can turn the needle without touching it.",
      "a": true,
      "why": "True, if the steel is magnetic. A needle that is a magnet is pulled by iron and steel near it.",
-     "outcome": 5
+     "outcome": 6
     },
     {
      "t": "draw",
      "p": "Draw a night beach with a lit signboard and a hatchling. Add her light-rule arrow and one helpful change.",
      "a": "A hatchling with an arrow towards the sign, and a change such as a hood or an off switch for the sign.",
      "why": "The change cuts the glow so the sea is the brightest side.",
-     "outcome": 6
+     "outcome": 7
     },
     {
      "t": "truefalse",
@@ -2484,27 +2490,14 @@
   },
   {
    "t": "mcq",
-   "p": "A traveller keeps the Sun at the same angle on her left all day. What happens to her path?",
-   "opts": [
-    "It stays straight",
-    "It curves round in a big circle",
-    "It zigzags",
-    "She stops moving"
-   ],
-   "a": 1,
-   "why": "The Sun moves across the sky. A traveller who does not allow for it will turn with it.",
-   "outcome": 1
-  },
-  {
-   "t": "mcq",
    "p": "A bird's inner clock is wrong by 2 hours. How wrong will her Sun direction be?",
    "opts": [
     "About 2 degrees",
+    "About 30 degrees",
     "About 15 degrees",
-    "About 60 degrees",
-    "About 30 degrees"
+    "About 60 degrees"
    ],
-   "a": 3,
+   "a": 1,
    "why": "The Sun moves 15 degrees an hour. A 2 hour error gives 2 × 15 = 30 degrees.",
    "outcome": 1
   },
@@ -2523,19 +2516,6 @@
   },
   {
    "t": "mcq",
-   "p": "Why is a planetarium good for testing a star compass?",
-   "opts": [
-    "Only the sky changes, nothing else",
-    "It always has clouds",
-    "It lets birds read maps",
-    "It makes birds fly faster"
-   ],
-   "a": 0,
-   "why": "A fair test changes one thing. A planetarium lets the sky change while the room, the bird and the time stay the same.",
-   "outcome": 2
-  },
-  {
-   "t": "mcq",
    "p": "Strength and tilt of the Earth's field differ by place. Why could that work as a map?",
    "opts": [
     "Every place has the same mix",
@@ -2545,19 +2525,6 @@
    ],
    "a": 1,
    "why": "Two things that vary give more information than one. Together they point to a place.",
-   "outcome": 3
-  },
-  {
-   "t": "mcq",
-   "p": "Suppose a turtle remembers the magnetic signature of her beach. The field drifts slowly over years. What may happen?",
-   "opts": [
-    "Her memory improves",
-    "The beach moves to the sea",
-    "Nothing can ever change",
-    "The field she remembers slowly goes out of date"
-   ],
-   "a": 3,
-   "why": "The field at a place changes slowly. A memory of it may drift away from the real beach.",
    "outcome": 3
   },
   {
@@ -2575,16 +2542,16 @@
   },
   {
    "t": "mcq",
-   "p": "A scientist says, 'Robins see the field as a pattern laid over what they see.' What is a fair reply?",
+   "p": "Anu is driven blindfolded to a strange town and handed a compass. She knows where north is. What does she still lack to find home?",
    "opts": [
-    "That is proven",
-    "Robins feel nothing",
-    "It is an idea, and nobody can ask the robin",
-    "It is the only possible idea"
+    "A bigger compass",
+    "A faster clock",
+    "A brighter Sun",
+    "A map, because she does not know where she is"
    ],
-   "a": 2,
-   "why": "We can say what she does and what her body responds to. What it is like for her is not known.",
-   "outcome": 4
+   "a": 3,
+   "why": "A compass tells which way you face. A map tells where you are. A traveller carried off course needs both.",
+   "outcome": 5
   },
   {
    "t": "mcq",
@@ -2597,7 +2564,7 @@
    ],
    "a": 1,
    "why": "Steel has a field of its own, which can beat the Earth's. Moving away tests the needle fairly.",
-   "outcome": 5
+   "outcome": 6
   },
   {
    "t": "mcq",
@@ -2610,7 +2577,7 @@
    ],
    "a": 3,
    "why": "Each stroke in one direction lines up tiny magnets in the needle. A stroke back would unwind them.",
-   "outcome": 5
+   "outcome": 6
   },
   {
    "t": "mcq",
@@ -2623,7 +2590,7 @@
    ],
    "a": 0,
    "why": "For millions of years the brightest horizon was the open sky over the sea. A bright sign can fool the rule.",
-   "outcome": 6
+   "outcome": 7
   },
   {
    "t": "mcq",
@@ -2636,7 +2603,7 @@
    ],
    "a": 2,
    "why": "Bright light can lead hatchlings astray, and touching can harm them. Only trained volunteers go near the nests.",
-   "outcome": 6
+   "outcome": 7
   }
  ],
  "applications": [
@@ -2672,7 +2639,9 @@
   "If you had to find your way without a phone or a map, which clues would you use?",
   "Have you ever got lost? What clue helped you find your way back?",
   "Which clue would you trust if the Sun, the stars and a compass all disagreed?",
-  "What would you want to ask a turtle about her journey, and how could you find out?"
+  "What would you want to ask a turtle about her journey, and how could you find out?",
+  "Why might a young bird need a map as well as a compass? How could a scientist test it?",
+  "If a salmon finds her home stream by smell, what would the map in her head be made of?"
  ],
  "jokes": [
   {
@@ -2889,12 +2858,12 @@
    "a": "The Earth's magnetic field."
   },
   {
-   "q": "Why do we not use a magnet to test a compass near the fridge?",
+   "q": "Why is a compass needle pulled away from north near a fridge?",
    "a": "The fridge has steel and magnets in it, which pull the needle."
   },
   {
-   "q": "Why should we not touch hatchlings?",
-   "a": "We could harm them, and their first crawl to the sea may be part of how they learn their way."
+   "q": "Why should we not touch hatchlings or shine a flash at them?",
+   "a": "We could harm them, and bright light can send them the wrong way."
   }
  ],
  "plan": {

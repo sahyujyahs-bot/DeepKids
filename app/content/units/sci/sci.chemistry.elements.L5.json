@@ -716,272 +716,266 @@
  },
  "terms": [
   {
-   "term": "Element",
-   "meaning": "One kind of atom, picked out by its number of protons. The word has also meant other things in the past.",
-   "example": "Every atom with 8 protons is oxygen.",
-   "art": "A simple labelled picture for the word 'Element': Every atom with 8 protons is oxygen."
-  },
-  {
-   "term": "Periodic table",
-   "meaning": "A map of all the kinds of atom, in rows and columns, so that atoms that behave alike sit together.",
-   "example": "Sodium and potassium sit in the same column and both react hard with water.",
-   "art": "A simple labelled picture for the word 'Periodic table': Sodium and potassium sit in the same column and both react hard with water."
-  },
-  {
-   "term": "Periodicity",
-   "meaning": "The way properties of the elements come back again and again when they are listed in order.",
-   "example": "Every eighth element in the first twenty is a gas that does almost nothing, or a soft metal, or a pale gas.",
-   "art": "A simple labelled picture for the word 'Periodicity': Every eighth element in the first twenty is a gas that does almost nothing, or a soft metal, or a pale gas."
-  },
-  {
-   "term": "Period",
-   "meaning": "One row of the periodic table.",
-   "example": "Sodium and chlorine are both in period 3.",
-   "art": "A simple labelled picture for the word 'Period': Sodium and chlorine are both in period 3."
-  },
-  {
-   "term": "Group",
-   "meaning": "One column of the periodic table. Elements in a group behave alike.",
-   "example": "Fluorine and chlorine are in group 17.",
-   "art": "A simple labelled picture for the word 'Group': Fluorine and chlorine are in group 17."
-  },
-  {
-   "term": "Family",
-   "meaning": "Another word for a group of elements that behave alike.",
-   "example": "Lithium, sodium and potassium are the alkali metals family.",
-   "art": "A simple labelled picture for the word 'Family': Lithium, sodium and potassium are the alkali metals family."
-  },
-  {
    "term": "Atom",
-   "meaning": "A tiny piece of matter. Each kind of atom is an element.",
+   "meaning": "An atom is a tiny piece of matter, and each kind of atom is an element.",
    "example": "A gold ring is made of gold atoms.",
    "art": "A simple labelled picture for the word 'Atom': A gold ring is made of gold atoms."
   },
   {
    "term": "Proton",
-   "meaning": "A piece of an atom with positive charge. The number of protons names the element.",
+   "meaning": "A proton is a piece of an atom with positive charge, and the number of protons names the element.",
    "example": "Every carbon atom has 6 protons.",
    "art": "A simple labelled picture for the word 'Proton': Every carbon atom has 6 protons."
   },
   {
    "term": "Electron",
-   "meaning": "A very light piece of an atom with negative charge. Electrons decide how atoms react.",
+   "meaning": "An electron is a very light piece of an atom with negative charge, and electrons decide how atoms react.",
    "example": "A sodium atom lets go of one electron very easily.",
    "art": "A simple labelled picture for the word 'Electron': A sodium atom lets go of one electron very easily."
   },
   {
    "term": "Neutron",
-   "meaning": "A piece of an atom with no charge, in the nucleus beside the protons.",
+   "meaning": "A neutron is a piece of an atom with no charge that sits in the centre beside the protons.",
    "example": "Carbon-12 has 6 neutrons and carbon-14 has 8.",
    "art": "A simple labelled picture for the word 'Neutron': Carbon-12 has 6 neutrons and carbon-14 has 8."
   },
   {
-   "term": "Atomic number",
-   "meaning": "The number of protons in an atom. The table is ordered by it.",
-   "example": "Oxygen has atomic number 8.",
-   "art": "A simple labelled picture for the word 'Atomic number': Oxygen has atomic number 8."
+   "term": "Element",
+   "meaning": "An element is one kind of atom, picked out by its number of protons.",
+   "example": "Every atom with 8 protons is oxygen.",
+   "art": "A simple labelled picture for the word 'Element': Every atom with 8 protons is oxygen."
   },
   {
-   "term": "Atomic weight",
-   "meaning": "The average weight of the atoms of an element, found by weighing atoms of all their kinds.",
-   "example": "Chlorine's atomic weight is 35.45.",
-   "art": "A simple labelled picture for the word 'Atomic weight': Chlorine's atomic weight is 35.45."
+   "term": "Compound",
+   "meaning": "A compound is a substance in which atoms of two or more elements are joined.",
+   "example": "Salt is a compound of sodium and chlorine.",
+   "art": "A simple labelled picture for the word 'Compound': Salt is a compound of sodium and chlorine."
   },
   {
-   "term": "Isotope",
-   "meaning": "One of the atoms of an element that has a different number of neutrons.",
-   "example": "Chlorine has two main isotopes, with 18 and 20 neutrons.",
-   "art": "A simple labelled picture for the word 'Isotope': Chlorine has two main isotopes, with 18 and 20 neutrons."
+   "term": "Periodic table",
+   "meaning": "The periodic table is a map of all the kinds of atom, in rows and columns, so that atoms that behave alike sit together.",
+   "example": "Sodium and potassium sit in the same column and both react hard with water.",
+   "art": "A simple labelled picture for the word 'Periodic table': Sodium and potassium sit in the same column and both react hard with water."
+  },
+  {
+   "term": "Periodicity",
+   "meaning": "Periodicity is the way the properties of the elements come back again and again when they are listed in order.",
+   "example": "Every eighth element in the first twenty is a gas that does almost nothing, or a soft metal, or a pale gas.",
+   "art": "A simple labelled picture for the word 'Periodicity': Every eighth element in the first twenty is a gas that does almost nothing, or a soft metal, or a pale gas."
+  },
+  {
+   "term": "Period",
+   "meaning": "A period is one row of the periodic table.",
+   "example": "Sodium and chlorine are both in period 3.",
+   "art": "A simple labelled picture for the word 'Period': Sodium and chlorine are both in period 3."
+  },
+  {
+   "term": "Group",
+   "meaning": "A group is one column of the periodic table, and its elements behave alike.",
+   "example": "Fluorine and chlorine are in group 17.",
+   "art": "A simple labelled picture for the word 'Group': Fluorine and chlorine are in group 17."
+  },
+  {
+   "term": "Family",
+   "meaning": "A family is another word for a group of elements that behave alike.",
+   "example": "Lithium, sodium and potassium are the alkali metals family.",
+   "art": "A simple labelled picture for the word 'Family': Lithium, sodium and potassium are the alkali metals family."
+  },
+  {
+   "term": "Shell",
+   "meaning": "A shell is a layer of electrons at one distance from the centre of an atom.",
+   "example": "A potassium atom has one more shell than a sodium atom.",
+   "art": "A simple labelled picture for the word 'Shell': A potassium atom has one more shell than a sodium atom."
+  },
+  {
+   "term": "Outer electron",
+   "meaning": "An outer electron is an electron in the outermost shell of an atom, and it decides how the atom reacts.",
+   "example": "Atoms in one column have the same number of outer electrons.",
+   "art": "A simple labelled picture for the word 'Outer electron': Atoms in one column have the same number of outer electrons."
   },
   {
    "term": "Metal",
-   "meaning": "A shiny material that carries heat and electricity well and can be hammered.",
+   "meaning": "A metal is a shiny material that carries heat and electricity well and can be hammered.",
    "example": "Copper, iron and sodium are metals.",
    "art": "A simple labelled picture for the word 'Metal': Copper, iron and sodium are metals."
   },
   {
    "term": "Non-metal",
-   "meaning": "An element that is not a metal. Many are gases or brittle solids.",
+   "meaning": "A non-metal is an element that is not a metal, and many are gases or brittle solids.",
    "example": "Oxygen, sulphur and chlorine are non-metals.",
    "art": "A simple labelled picture for the word 'Non-metal': Oxygen, sulphur and chlorine are non-metals."
   },
   {
+   "term": "Picometre",
+   "meaning": "A picometre is one millionth of a millionth of a metre, used for the width of atoms.",
+   "example": "A lithium atom is roughly 145 picometres wide.",
+   "art": "A simple labelled picture for the word 'Picometre': A lithium atom is roughly 145 picometres wide."
+  },
+  {
    "term": "Alkali metal",
-   "meaning": "One of the soft metals of group 1. Each has one outer electron that it lets go very easily.",
+   "meaning": "An alkali metal is one of the soft metals of group 1, each with one outer electron that it lets go very easily.",
    "example": "Sodium and potassium are alkali metals and are kept under oil.",
    "art": "A simple labelled picture for the word 'Alkali metal': Sodium and potassium are alkali metals and are kept under oil."
   },
   {
-   "term": "Halogen",
-   "meaning": "One of the elements of group 17. The name means salt-maker.",
-   "example": "Chlorine kills germs in drinking water.",
-   "art": "A simple labelled picture for the word 'Halogen': Chlorine kills germs in drinking water."
-  },
-  {
-   "term": "Noble gas",
-   "meaning": "One of the gases of group 18 that hardly ever react.",
-   "example": "Neon makes red-orange signs and helium fills party balloons.",
-   "art": "A simple labelled picture for the word 'Noble gas': Neon makes red-orange signs and helium fills party balloons."
-  },
-  {
-   "term": "Outer electron",
-   "meaning": "An electron in the outermost shell of an atom, also called a valence electron. It meets other atoms first and decides how the atom reacts.",
-   "example": "Atoms in one column have the same number of outer electrons.",
-   "art": "A simple labelled picture for the word 'Outer electron': Atoms in one column have the same number of outer electrons."
-  },
-  {
-   "term": "Shell",
-   "meaning": "A layer of electrons at one distance from the nucleus.",
-   "example": "A potassium atom has one more shell than a sodium atom.",
-   "art": "A simple labelled picture for the word 'Shell': A potassium atom has one more shell than a sodium atom."
+   "term": "Alkali",
+   "meaning": "An alkali is a slippery, soapy-feeling liquid that is the opposite of an acid.",
+   "example": "An alkali metal makes an alkali when it reacts with water.",
+   "art": "A simple labelled picture for the word 'Alkali': An alkali metal makes an alkali when it reacts with water."
   },
   {
    "term": "Reactive",
-   "meaning": "Quick to join with other things or to change.",
+   "meaning": "Something is reactive when it is quick to join with other things or to change.",
    "example": "Potassium is more reactive than lithium.",
    "art": "A simple labelled picture for the word 'Reactive': Potassium is more reactive than lithium."
   },
   {
-   "term": "Compound",
-   "meaning": "A substance in which atoms of two or more elements are joined.",
-   "example": "Salt is a compound of sodium and chlorine.",
-   "art": "A simple labelled picture for the word 'Compound': Salt is a compound of sodium and chlorine."
+   "term": "Halogen",
+   "meaning": "A halogen is one of the elements of group 17, and the name means salt-maker.",
+   "example": "Chlorine kills germs in drinking water.",
+   "art": "A simple labelled picture for the word 'Halogen': Chlorine kills germs in drinking water."
   },
   {
    "term": "Salt",
-   "meaning": "A compound made when a metal joins with a non-metal such as chlorine.",
+   "meaning": "A salt is a compound made when a metal joins with a non-metal such as chlorine.",
    "example": "The salt in your food is sodium chloride.",
    "art": "A simple labelled picture for the word 'Salt': The salt in your food is sodium chloride."
   },
   {
+   "term": "Noble gas",
+   "meaning": "A noble gas is one of the gases of group 18 that hardly ever react.",
+   "example": "Neon makes red-orange signs and helium fills party balloons.",
+   "art": "A simple labelled picture for the word 'Noble gas': Neon makes red-orange signs and helium fills party balloons."
+  },
+  {
    "term": "Formula",
-   "meaning": "A short way to write which atoms are in a compound and how many of each.",
+   "meaning": "A formula is a short way to write which atoms are in a compound and how many of each.",
    "example": "The formula of water is H2O.",
    "art": "A simple labelled picture for the word 'Formula': The formula of water is H2O."
   },
   {
+   "term": "Square number",
+   "meaning": "A square number is a number made by multiplying a whole number by itself, such as 4, 9 or 16.",
+   "example": "3 × 3 = 9, so 9 is a square number.",
+   "art": "A simple labelled picture for the word 'Square number': 3 × 3 = 9, so 9 is a square number."
+  },
+  {
+   "term": "Ion",
+   "meaning": "An ion is an atom that has gained or lost electrons, so it has a charge.",
+   "example": "Nerves signal with sodium and potassium ions.",
+   "art": "A simple labelled picture for the word 'Ion': Nerves signal with sodium and potassium ions."
+  },
+  {
+   "term": "Atomic number",
+   "meaning": "The atomic number is the number of protons in an atom, and the table is ordered by it.",
+   "example": "Oxygen has atomic number 8.",
+   "art": "A simple labelled picture for the word 'Atomic number': Oxygen has atomic number 8."
+  },
+  {
+   "term": "Atomic weight",
+   "meaning": "The atomic weight is the average weight of the atoms of an element, found by weighing atoms of all their kinds.",
+   "example": "Chlorine's atomic weight is 35.45.",
+   "art": "A simple labelled picture for the word 'Atomic weight': Chlorine's atomic weight is 35.45."
+  },
+  {
+   "term": "Isotope",
+   "meaning": "Isotopes are atoms of one element that have different numbers of neutrons.",
+   "example": "Chlorine has two main isotopes, with 18 and 20 neutrons.",
+   "art": "A simple labelled picture for the word 'Isotope': Chlorine has two main isotopes, with 18 and 20 neutrons."
+  },
+  {
+   "term": "Mass spectrometer",
+   "meaning": "A mass spectrometer is an instrument that weighs atoms one kind at a time and shows which isotopes an element has.",
+   "example": "It shows that chlorine has two main kinds of atom.",
+   "art": "A simple labelled picture for the word 'Mass spectrometer': It shows that chlorine has two main kinds of atom."
+  },
+  {
    "term": "Prediction",
-   "meaning": "A careful statement of what you expect to find before you look.",
+   "meaning": "A prediction is a careful statement of what you expect to find before you look.",
    "example": "Mendeleev's note on a missing element was a prediction.",
    "art": "A simple labelled picture for the word 'Prediction': Mendeleev's note on a missing element was a prediction."
   },
   {
+   "term": "Triad",
+   "meaning": "A triad is a set of three similar elements in which the middle weight is near the average of the other two.",
+   "example": "Lithium, sodium and potassium make a triad.",
+   "art": "A simple labelled picture for the word 'Triad': Lithium, sodium and potassium make a triad."
+  },
+  {
    "term": "Density",
-   "meaning": "How heavy a material is for its size. It is the mass in each cubic centimetre.",
+   "meaning": "Density is how heavy a material is for its size, the mass in each cubic centimetre.",
    "example": "Germanium has a density of 5.32 grams for each cubic centimetre.",
    "art": "A simple labelled picture for the word 'Density': Germanium has a density of 5.32 grams for each cubic centimetre."
   },
   {
    "term": "Melting point",
-   "meaning": "The heat at which a solid turns to liquid.",
+   "meaning": "The melting point is the heat at which a solid turns to liquid.",
    "example": "Gallium melts at 29.8 degrees, so it can melt in your hand.",
    "art": "A simple labelled picture for the word 'Melting point': Gallium melts at 29.8 degrees, so it can melt in your hand."
   },
   {
-   "term": "Picometre",
-   "meaning": "A length of one millionth of a millionth of a metre. Used for the width of atoms.",
-   "example": "A lithium atom is about 145 picometres wide.",
-   "art": "A simple labelled picture for the word 'Picometre': A lithium atom is about 145 picometres wide."
-  },
-  {
-   "term": "Relativity",
-   "meaning": "Einstein's theory that links space, time, mass and energy. It matters for very fast things.",
-   "example": "Relativity changes the colour of gold, because its inner electrons move very fast.",
-   "art": "A simple labelled picture for the word 'Relativity': Relativity changes the colour of gold, because its inner electrons move very fast."
-  },
-  {
-   "term": "Wootz",
-   "meaning": "A high-carbon steel made in South India in small clay pots.",
-   "example": "Wootz may take its name from the Kannada and Telugu word ukku.",
-   "art": "A simple labelled picture for the word 'Wootz': Wootz may take its name from the Kannada and Telugu word ukku."
-  },
-  {
-   "term": "Alloy",
-   "meaning": "A mix of two or more metals, or a metal and another element, made for useful properties.",
-   "example": "Bronze is an alloy of copper and tin.",
-   "art": "A simple labelled picture for the word 'Alloy': Bronze is an alloy of copper and tin."
-  },
-  {
-   "term": "Ore",
-   "meaning": "A rock from which a metal can be taken out.",
-   "example": "Iron is taken from an ore with charcoal and heat.",
-   "art": "A simple labelled picture for the word 'Ore': Iron is taken from an ore with charcoal and heat."
-  },
-  {
-   "term": "Radioactive",
-   "meaning": "Describes an atom whose nucleus changes by itself and gives out rays.",
-   "example": "Francium and technetium are radioactive.",
-   "art": "A simple labelled picture for the word 'Radioactive': Francium and technetium are radioactive."
-  },
-  {
-   "term": "Half-life",
-   "meaning": "The time in which half of a crowd of unstable atoms has changed.",
-   "example": "Half of the francium atoms Perey found were gone in about 22 minutes.",
-   "art": "A simple labelled picture for the word 'Half-life': Half of the francium atoms Perey found were gone in about 22 minutes."
-  },
-  {
-   "term": "Triad",
-   "meaning": "A set of three similar elements in which the middle weight is near the average of the other two.",
-   "example": "Lithium, sodium and potassium make a triad.",
-   "art": "A simple labelled picture for the word 'Triad': Lithium, sodium and potassium make a triad."
-  },
-  {
-   "term": "Ion",
-   "meaning": "An atom that has gained or lost electrons, so it has a charge.",
-   "example": "Nerves signal with sodium and potassium ions.",
-   "art": "A simple labelled picture for the word 'Ion': Nerves signal with sodium and potassium ions."
-  },
-  {
-   "term": "Goitre",
-   "meaning": "A swelling of the neck caused by too little iodine in the food.",
-   "example": "Iodised salt helped to stop goitre in India.",
-   "art": "A simple labelled picture for the word 'Goitre': Iodised salt helped to stop goitre in India."
-  },
-  {
-   "term": "Mass spectrometer",
-   "meaning": "An instrument that weighs atoms one kind at a time, and tells which isotopes an element has.",
-   "example": "It shows that chlorine has two main kinds of atom.",
-   "art": "A simple labelled picture for the word 'Mass spectrometer': It shows that chlorine has two main kinds of atom."
-  },
-  {
-   "term": "Quantum",
-   "meaning": "A word for the rules of the very small, in which energy comes in small packets and not in smooth amounts.",
-   "example": "The rules of quantum physics decide which places electrons can fill.",
-   "art": "A simple labelled picture for the word 'Quantum': The rules of quantum physics decide which places electrons can fill."
-  },
-  {
-   "term": "Eclipse",
-   "meaning": "A time when the Moon covers the Sun, or the Earth's shadow falls on the Moon.",
-   "example": "Pierre Janssen saw a new yellow line in the Sun's edge during an eclipse in Guntur in 1868.",
-   "art": "A simple labelled picture for the word 'Eclipse': Pierre Janssen saw a new yellow line in the Sun's edge during an eclipse in Guntur in 1868."
-  },
-  {
    "term": "Mineral",
-   "meaning": "A solid material found in the ground, usually a compound.",
+   "meaning": "A mineral is a solid material found in the ground, usually a compound.",
    "example": "Winkler found germanium in a mineral in 1886.",
    "art": "A simple labelled picture for the word 'Mineral': Winkler found germanium in a mineral in 1886."
   },
   {
-   "term": "Frequency",
-   "meaning": "How many times a wave or a swing repeats each second.",
-   "example": "A caesium atom vibrates 9,192,631,770 times a second, and this sets the length of a second.",
-   "art": "A simple labelled picture for the word 'Frequency': A caesium atom vibrates 9,192,631,770 times a second, and this sets the length of a second."
+   "term": "Ore",
+   "meaning": "An ore is a rock from which a metal can be taken out.",
+   "example": "Iron is taken from an ore with charcoal and heat.",
+   "art": "A simple labelled picture for the word 'Ore': Iron is taken from an ore with charcoal and heat."
+  },
+  {
+   "term": "Alloy",
+   "meaning": "An alloy is a mix of two or more metals, or a metal and another element, made for useful properties.",
+   "example": "Bronze is an alloy of copper and tin.",
+   "art": "A simple labelled picture for the word 'Alloy': Bronze is an alloy of copper and tin."
+  },
+  {
+   "term": "Crucible",
+   "meaning": "A crucible is a small clay pot in which metals are melted or made.",
+   "example": "Wootz steel was made in small clay crucibles.",
+   "art": "A simple labelled picture for the word 'Crucible': Wootz steel was made in small clay crucibles."
+  },
+  {
+   "term": "Wootz",
+   "meaning": "Wootz is a high-carbon steel made in South India in small clay pots.",
+   "example": "Wootz may take its name from the Kannada and Telugu word ukku.",
+   "art": "A simple labelled picture for the word 'Wootz': Wootz may take its name from the Kannada and Telugu word ukku."
+  },
+  {
+   "term": "Radioactive",
+   "meaning": "A radioactive atom has a nucleus that changes by itself and gives out rays.",
+   "example": "Francium and technetium are radioactive.",
+   "art": "A simple labelled picture for the word 'Radioactive': Francium and technetium are radioactive."
+  },
+  {
+   "term": "Relativity",
+   "meaning": "Relativity is Einstein's theory that links space, time, mass and energy, and it matters for very fast things.",
+   "example": "Relativity changes the colour of gold, because its inner electrons move very fast.",
+   "art": "A simple labelled picture for the word 'Relativity': Relativity changes the colour of gold, because its inner electrons move very fast."
+  },
+  {
+   "term": "Eclipse",
+   "meaning": "An eclipse is a time when the Moon covers the Sun, or the Earth's shadow falls on the Moon.",
+   "example": "Pierre Janssen saw a new yellow line in the Sun's edge during an eclipse in Guntur in 1868.",
+   "art": "A simple labelled picture for the word 'Eclipse': Pierre Janssen saw a new yellow line in the Sun's edge during an eclipse in Guntur in 1868."
+  },
+  {
+   "term": "Goitre",
+   "meaning": "Goitre is a swelling of the neck caused by too little iodine in the food.",
+   "example": "Iodised salt helped to stop goitre in India.",
+   "art": "A simple labelled picture for the word 'Goitre': Iodised salt helped to stop goitre in India."
   },
   {
    "term": "Particle",
-   "meaning": "A very small piece of matter, such as an atom, a proton or an electron.",
+   "meaning": "A particle is a very small piece of matter, such as an atom, a proton or an electron.",
    "example": "A neutron is a particle with no charge.",
    "art": "A simple labelled picture for the word 'Particle': A neutron is a particle with no charge."
   },
   {
-   "term": "Vacuum",
-   "meaning": "A space with no pieces of matter in it. Fields can still be there.",
-   "example": "Space between the stars is close to a vacuum.",
-   "art": "A simple labelled picture for the word 'Vacuum': Space between the stars is close to a vacuum."
-  },
-  {
    "term": "Energy",
-   "meaning": "A word we use for what it takes to make something change or move. Science has no single final definition of energy, but scientists can count how much there is before and after a change.",
+   "meaning": "Energy is a word for what it takes to make something change or move, and nobody has one final definition of it.",
    "example": "It takes energy to pull an electron off an atom.",
    "art": "A simple labelled picture for the word 'Energy': It takes energy to pull an electron off an atom."
   }
@@ -1936,12 +1930,12 @@
      "t": "mcq",
      "p": "An element is in the same column as potassium but one row higher. Which is it?",
      "opts": [
-      "Calcium",
       "Sodium",
+      "Calcium",
       "Lithium",
       "Argon"
      ],
-     "a": 1,
+     "a": 0,
      "why": "A column holds one family. Sodium is directly above potassium. Lithium is two rows above, calcium is in the next column and argon is in group 18.",
      "outcome": 0
     },
@@ -1952,14 +1946,14 @@
       "7"
      ],
      "why": "The row lengths are 2, 8, 8, 18, 18, 32 and 32, so there are 7 rows.",
-     "outcome": 4
+     "outcome": 0
     },
     {
      "t": "truefalse",
      "p": "Elements in one column of the table behave alike.",
      "a": true,
      "why": "True. A column is a family and its atoms have the same number of outer electrons.",
-     "outcome": 0
+     "outcome": 2
     },
     {
      "t": "sort",
@@ -2021,7 +2015,7 @@
       ]
      ],
      "a": "as given",
-     "why": "Each family has its own habit, and bromine is one of only two elements that are liquid at room temperature.",
+     "why": "Each family has its own habit. Bromine is a dark red-brown liquid, while fluorine and chlorine are gases.",
      "outcome": 1
     },
     {
@@ -2041,14 +2035,14 @@
      "lines": 2,
      "a": "A gap showed that an element had not been found, and he could say what it must be like. Forcing a card in would have hidden the pattern and made no prediction that could be tested.",
      "why": "A strong answer says that a gap allows a prediction that can be checked.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "draw",
      "p": "Draw the first three rows of the periodic table as boxes. Say how many boxes are in each row.",
      "a": "Row 1 has 2 boxes, at the far left and the far right. Rows 2 and 3 have 8 boxes each, two at the left and six at the right.",
      "why": "The rows grow 2, 8, 8 because of how the electron places fill.",
-     "outcome": 4
+     "outcome": 0
     },
     {
      "t": "perspective",
@@ -2066,14 +2060,14 @@
      "ask": "Which order would you choose in 1869, and which today? Why?",
      "a": "Answers vary. A strong answer picks weight for 1869, since protons could not be counted, and protons today, and says why.",
      "why": "Both are sensible for their time. The change came when scientists learned what protons are.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "count",
-     "p": "Lithium weighs 6.9 and potassium 39.1. In a triad the middle weight is their average. What does sodium weigh?",
-     "a": "23",
-     "why": "(6.9 + 39.1) ÷ 2 = 23.0.",
-     "outcome": 2
+     "p": "Rows 1, 2 and 3 hold 2, 8 and 8 elements. How many elements are in the three rows?",
+     "a": "18",
+     "why": "2 + 8 + 8 = 18. These are the elements from hydrogen to argon.",
+     "outcome": 5
     },
     {
      "t": "mcq",
@@ -2081,32 +2075,32 @@
      "opts": [
       "It has fewer electrons",
       "Its atom is smaller",
-      "Its outer electron is closer in",
-      "Its outer electron is farther out, held less tightly"
+      "Its outer electron is farther out, held less tightly",
+      "Its outer electron is closer in"
      ],
-     "a": 3,
+     "a": 2,
      "why": "Each step down a column adds a shell. The outer electron is farther from the nucleus and is let go more easily.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "truefalse",
      "p": "The table is ordered by the number of protons in each atom.",
      "a": true,
      "why": "True. The number of protons is the atomic number, and ordering by it removes every mix-up that weight caused.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "mcq",
      "p": "Which row lengths does the table have, in order?",
      "opts": [
-      "2, 8, 8, 18, 18, 32, 32",
       "2, 8, 18, 32, 50, 72, 98",
+      "2, 8, 8, 18, 18, 32, 32",
       "8, 8, 18, 18, 32, 32, 50",
       "2, 4, 6, 8, 10, 12, 14"
      ],
-     "a": 0,
+     "a": 1,
      "why": "The rows are 2, 8, 8, 18, 18, 32 and 32, which add to 118 elements.",
-     "outcome": 4
+     "outcome": 5
     },
     {
      "t": "odd",
@@ -2120,7 +2114,7 @@
      "p": "Scientists agree on exactly where every element belongs.",
      "a": false,
      "why": "False. Hydrogen, helium and the third column can be placed in more than one way, and chemists still discuss it.",
-     "outcome": 5
+     "outcome": 7
     }
    ]
   },
@@ -2142,7 +2136,7 @@
      ],
      "a": 2,
      "why": "Elements in group 2 have 2 outer electrons, which they give away easily. 20 is its number of protons.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "fill",
@@ -2151,7 +2145,7 @@
       "8"
      ],
      "why": "The first kind of place holds 2 and the next kind holds 6.",
-     "outcome": 4
+     "outcome": 5
     },
     {
      "t": "match",
@@ -2176,7 +2170,7 @@
      ],
      "a": "as given",
      "why": "Each person saw a part of the pattern. Mendeleev is remembered because his gaps made predictions that were tested.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "order",
@@ -2196,34 +2190,34 @@
      "lines": 2,
      "a": "The average of all four is (40 + 60 + 20 + 80) ÷ 4 = 50. Using all four lets high and low errors cancel, as when one pair misses high and the other pair low.",
      "why": "A strong answer finds 50 and explains that the pairs make opposite errors.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "mcq",
      "p": "A new card is heavier than the next, but behaves like the family before it. What should a chemist do?",
      "opts": [
-      "Trust the behaviour and swap the cards",
       "Trust the weight and keep the order",
+      "Trust the behaviour and swap the cards",
       "Throw the card away",
       "Start a new column"
      ],
-     "a": 0,
+     "a": 1,
      "why": "This is what Mendeleev did for tellurium and iodine. The behaviour pointed to the true order, which is the number of protons.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "count",
      "p": "Of every 4 chlorine atoms, 3 weigh 35 and 1 weighs 37. What is the average weight?",
      "a": "35.5",
      "why": "(3 × 35 + 37) ÷ 4 = 142 ÷ 4 = 35.5.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "draw",
      "p": "Draw dots to show that 1 + 3 + 5 + 7 = 16, as a square.",
      "a": "A square of 4 by 4 dots, built from layers of 1, 3, 5 and 7 dots, each layer an L-shape round the one before.",
      "why": "Odd numbers add into squares, and the row lengths are twice square numbers.",
-     "outcome": 4
+     "outcome": 5
     },
     {
      "t": "perspective",
@@ -2241,7 +2235,7 @@
      "ask": "What would you want to know before choosing?",
      "a": "Answers vary. A good answer asks what the groups share, such as outer electrons, or which choice keeps the table's shape regular.",
      "why": "Neither view is marked right, since chemists still discuss it.",
-     "outcome": 5
+     "outcome": 7
     },
     {
      "t": "truefalse",
@@ -2255,11 +2249,11 @@
      "p": "An atom has 17 protons and is one electron short of a full outer shell. Which family is it?",
      "opts": [
       "The noble gases",
-      "The halogens",
+      "The alkaline earth metals",
       "The alkali metals",
-      "The alkaline earth metals"
+      "The halogens"
      ],
-     "a": 1,
+     "a": 3,
      "why": "Seventeen protons make chlorine, a halogen. Halogens take an electron from other atoms to fill their shell.",
      "outcome": 1
     },
@@ -2267,14 +2261,14 @@
      "t": "mcq",
      "p": "A student says that the number of protons is a better order than weight. Which fact supports this?",
      "opts": [
-      "Protons are lighter than neutrons",
+      "Weight depends on neutrons, but the family depends on protons",
       "Neutrons decide the family",
       "Weights cannot be measured",
-      "Weight depends on neutrons, but the family depends on protons"
+      "Protons are lighter than neutrons"
      ],
-     "a": 3,
+     "a": 0,
      "why": "The number of protons sets the outer electrons, and so the family. The weight is an average over atoms with different neutron counts.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "odd",
@@ -2288,7 +2282,7 @@
      "p": "Rows 4 and 5 of the table hold the same number of elements.",
      "a": true,
      "why": "True. Both rows are 18 long, which is 2 + 10 + 6.",
-     "outcome": 4
+     "outcome": 5
     },
     {
      "t": "write",
@@ -2296,7 +2290,7 @@
      "lines": 2,
      "a": "The place sizes are twice the odd numbers 1, 3, 5 and 7. Adding odd numbers makes squares, so the rows come to twice the square numbers 1, 4, 9 and 16.",
      "why": "A strong answer links odd numbers to squares and says each place size is twice an odd number.",
-     "outcome": 4
+     "outcome": 5
     }
    ]
   },
@@ -2318,29 +2312,29 @@
      ],
      "a": 1,
      "why": "(30 + 90 + 55 + 65) ÷ 4 = 240 ÷ 4 = 60. The other answers use one pair or add without dividing.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "write",
-     "p": "Why did chemists take Mendeleev's table seriously only after a missing element was found?",
+     "p": "Why is a prediction that comes true stronger evidence for a table than a neat list?",
      "lines": 2,
-     "a": "A table that only arranges known facts can be a convenient list. A prediction that comes true shows the pattern is real. Winkler's germanium matched what Mendeleev had written.",
+     "a": "A list only arranges known facts. A prediction could have failed, so when it comes true it shows the pattern is real. Winkler's germanium matched what Mendeleev had written.",
      "why": "A strong answer says that a true prediction is a test the pattern could have failed.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "count",
      "p": "Rows 4 and 5 of the table each have 18 elements. How many elements are in the two rows together?",
      "a": "36",
      "why": "18 + 18 = 36.",
-     "outcome": 4
+     "outcome": 5
     },
     {
      "t": "count",
      "p": "69 in every 100 copper atoms weigh 63 and 31 weigh 65. What is the average weight, to one decimal place?",
      "a": "63.6",
      "why": "0.69 × 63 + 0.31 × 65 = 43.47 + 20.15 = 63.62, about 63.6.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "perspective",
@@ -2362,14 +2356,14 @@
      "ask": "Which map would you use to cook rice, and which to design a bridge? Why?",
      "a": "Answers vary. A good answer says each map suits a job, and the table of atoms suits the study of chemistry.",
      "why": "The question is still discussed by chemists and philosophers.",
-     "outcome": 5
+     "outcome": 6
     },
     {
      "t": "truefalse",
      "p": "The periodic table ends at element 118 for ever.",
      "a": false,
-     "why": "False. Scientists are trying to make elements 119 and 120, and some calculations suggest the table might go on to about 170.",
-     "outcome": 5
+     "why": "False. Scientists are trying to make elements 119 and 120, and some calculations suggest the table might go on to roughly 170.",
+     "outcome": 7
     },
     {
      "t": "write",
@@ -2377,14 +2371,14 @@
      "lines": 2,
      "a": "It would sit in group 2, below radium, so it would probably be a soft reactive metal like calcium and barium, with two outer electrons. The prediction would use the elements above it in the column.",
      "why": "A strong answer uses the column to predict the family and says the prediction would need testing.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "draw",
      "p": "Draw a strip of 20 elements wound on a tube, 8 places a turn. Show which elements line up.",
      "a": "A strip wound in a spiral with 8 spaces in each turn. Lithium, sodium and potassium sit in a line down the side, and so do the noble gases.",
      "why": "Elements that are 8 apart end up one above another, so families line up.",
-     "outcome": 4
+     "outcome": 0
     },
     {
      "t": "mcq",
@@ -2397,7 +2391,7 @@
      ],
      "a": 3,
      "why": "A full outer shell is a settled arrangement. The atom has no reason to take or give electrons.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "fill",
@@ -2406,21 +2400,21 @@
       "25"
      ],
      "why": "1 + 3 = 4, plus 5 = 9, plus 7 = 16, plus 9 = 25, which is 5 × 5.",
-     "outcome": 4
+     "outcome": 5
     },
     {
      "t": "truefalse",
      "p": "Five great elements and 118 kinds of atom cannot both be useful.",
      "a": false,
      "why": "False. Each map suits a job. The five great elements sort matter by how it behaves to the senses, and the table sorts atoms by protons.",
-     "outcome": 5
+     "outcome": 6
     },
     {
      "t": "truefalse",
      "p": "If Mendeleev's prediction had failed, it would have counted against his table.",
      "a": true,
      "why": "True. A prediction is a test. A failed test is evidence against the pattern.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "mcq",
@@ -2433,22 +2427,22 @@
      ],
      "a": 0,
      "why": "Weight mixes up some pairs. The number of protons fixes every place.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "odd",
-     "p": "Which is the odd one out, and why? Gallium, scandium, germanium, tellurium.",
-     "a": "Tellurium, because it was already known when the table was made. The other three filled gaps that Mendeleev had left.",
-     "why": "Gallium, scandium and germanium were found after the predictions.",
-     "outcome": 2
+     "p": "Which is the odd one out, and why? Gold, silver, copper, aluminium.",
+     "a": "Aluminium, because it was not known to ancient peoples. The other three were known thousands of years ago.",
+     "why": "Gold, silver and copper are found as metal or are easy to free by fire. Aluminium holds oxygen so tightly that only electricity frees it.",
+     "outcome": 6
     },
     {
      "t": "write",
-     "p": "Rows are 2, 8, 8, 18, 18, 32 and 32. Show why dividing each by 2 gives square numbers.",
+     "p": "Zinc boils away at the heat needed to free it from its ore. How did the workers at Zawar still collect it?",
      "lines": 2,
-     "a": "Halving gives 1, 4, 4, 9, 9, 16 and 16. These are 1 × 1, 2 × 2, 2 × 2, 3 × 3, 3 × 3, 4 × 4 and 4 × 4.",
-     "why": "A strong answer shows each halved number as a number times itself.",
-     "outcome": 4
+     "a": "They heated the ore in sealed clay vessels. The zinc vapour dripped into a cooler vessel below and was collected.",
+     "why": "A strong answer says the vessels were sealed and that the vapour was cooled below.",
+     "outcome": 6
     }
    ]
   }
@@ -2459,25 +2453,12 @@
    "p": "Sodium is in period 3 and group 1. Which statement is true?",
    "opts": [
     "It has 3 protons and 1 neutron",
-    "It is in the first row, third column",
     "It is in the third row and behaves like lithium",
+    "It is in the first row, third column",
     "It behaves like chlorine in the same row"
    ],
-   "a": 2,
+   "a": 1,
    "why": "A period is a row and a group is a column. Elements in one group behave alike, so sodium is like lithium. Sodium and chlorine sit in the same row but behave very differently.",
-   "outcome": 0
-  },
-  {
-   "t": "mcq",
-   "p": "Moving right along a row, from lithium to fluorine, what happens to the atoms?",
-   "opts": [
-    "They get smaller, as each has one more proton to pull in",
-    "They get bigger, as each has more electrons",
-    "They stay the same size",
-    "They get bigger and then smaller"
-   ],
-   "a": 0,
-   "why": "Each element along the row adds a proton, which pulls the electrons in tighter. The new electron joins the same shell, so the atom does not grow.",
    "outcome": 0
   },
   {
@@ -2497,12 +2478,12 @@
    "t": "mcq",
    "p": "Argon almost never reacts. Which element is it most like?",
    "opts": [
-    "Chlorine, next to it in its row",
     "Neon",
+    "Chlorine, next to it in its row",
     "Potassium, next after it",
     "Sodium, above potassium"
    ],
-   "a": 1,
+   "a": 0,
    "why": "Elements in one column behave alike, so argon is like neon. Neighbours in a row act very differently.",
    "outcome": 1
   },
@@ -2517,111 +2498,98 @@
    ],
    "a": 2,
    "why": "Outer electrons meet other atoms first and decide how an atom reacts. Protons differ from row to row and neutrons do not set the behaviour.",
-   "outcome": 1
+   "outcome": 2
   },
   {
    "t": "mcq",
    "p": "Mendeleev left an empty box in his table. What was the box for?",
    "opts": [
-    "An element not yet found, whose properties he could predict",
+    "A longer name",
     "A mistake in the weights",
     "A place for a gas",
-    "A longer name"
-   ],
-   "a": 0,
-   "why": "The gap marked a pattern with a missing piece. He wrote what it should be like, and the prediction could be tested.",
-   "outcome": 2
-  },
-  {
-   "t": "mcq",
-   "p": "A box has neighbours with densities 4 and 6 across, and 3 and 7 up and down. What is a sensible guess?",
-   "opts": [
-    "About 10",
-    "About 3",
-    "About 20",
-    "About 5"
+    "An element not yet found, whose properties he could predict"
    ],
    "a": 3,
-   "why": "Add the four and divide by 4: (4 + 6 + 3 + 7) ÷ 4 = 5. The pairs miss in different directions, so the errors cancel.",
-   "outcome": 2
+   "why": "The gap marked a pattern with a missing piece. He wrote what it should be like, and the prediction could be tested.",
+   "outcome": 3
   },
   {
    "t": "mcq",
    "p": "A scientist finds a new element that matches a table's prediction. What does it show?",
    "opts": [
     "The table is the only possible table",
-    "The scientist made the element up",
     "The pattern in the table is a real one",
+    "The scientist made the element up",
     "All gaps fill in the same way"
    ],
-   "a": 2,
+   "a": 1,
    "why": "A prediction that comes true is evidence that the pattern is real. It does not show that no other map is possible.",
-   "outcome": 2
+   "outcome": 3
   },
   {
    "t": "mcq",
    "p": "Atom A weighs more than atom B but has fewer protons. Which comes first in the table?",
    "opts": [
-    "A, since the order follows protons",
-    "B, since it is lighter",
     "They share a box",
+    "B, since it is lighter",
+    "A, since the order follows protons",
     "Whichever was found first"
    ],
-   "a": 0,
+   "a": 2,
    "why": "The table is ordered by the number of protons. Weight can be misleading, since the average depends on how many neutrons the atoms have.",
-   "outcome": 3
+   "outcome": 4
   },
   {
    "t": "mcq",
-   "p": "Chlorine's atomic weight is 35.45. Every atom holds whole pieces. How can this be?",
+   "p": "Chlorine's atomic weight in the table is about 35.5. Every atom holds whole pieces. How can this be?",
    "opts": [
-    "Some atoms hold half a neutron",
     "It is an average over atoms with different numbers of neutrons",
+    "Some atoms hold half a neutron",
     "The weight includes light given off",
     "Chlorine loses weight in air"
    ],
-   "a": 1,
+   "a": 0,
    "why": "Chlorine has atoms of two main weights. The table shows their average, which is not a whole number.",
-   "outcome": 3
+   "outcome": 4
   },
   {
    "t": "mcq",
    "p": "The rows are 2, 8, 8, 18, 18, 32 and 32 long. Which pattern fits them?",
    "opts": [
     "Doubling each time",
-    "Adding 6 each time",
+    "Twice the square numbers 1, 4, 4, 9, 9, 16, 16",
     "Multiples of 10",
-    "Twice the square numbers 1, 4, 4, 9, 9, 16, 16"
+    "Adding 6 each time"
    ],
-   "a": 3,
+   "a": 1,
    "why": "Halve each row length and you get square numbers. This follows from the way electron places fill.",
-   "outcome": 4
+   "outcome": 5
   },
   {
    "t": "mcq",
-   "p": "Places for electrons come in kinds that hold 2, 10 and 6. What does a row built from all three hold?",
+   "p": "Wootz steel was made by sealing iron with plant matter in clay pots and heating them. What does the plant matter supply?",
    "opts": [
-    "16",
-    "22",
-    "18",
-    "36"
+    "Cold, which keeps the pot from cracking",
+    "Zinc, which makes the steel shine",
+    "Carbon, which makes the steel hard and tough",
+    "Iodine, which makes the steel soft"
    ],
    "a": 2,
-   "why": "2 + 10 + 6 = 18. This is the length of rows 4 and 5.",
-   "outcome": 4
+   "why": "The plant matter supplies carbon. Iron with a little carbon becomes steel, which is harder and tougher than plain iron.",
+   "outcome": 6
   },
   {
    "t": "mcq",
    "p": "Hydrogen can sit above lithium or above fluorine. What does this tell us?",
    "opts": [
     "One of the maps is simply wrong",
-    "A table is a human map, and some places are a choice",
+    "Hydrogen changes group each day",
     "Hydrogen is not an element",
-    "Hydrogen changes group each day"
+    "A table is a human map, and some places are a choice"
    ],
-   "a": 1,
+   "a": 3,
    "why": "Hydrogen has one outer electron like group 1 but acts like a non-metal gas. Chemists weigh the two and may place it differently.",
-   "outcome": 5
+   "outcome": 7
   },
   {
    "t": "mcq",
@@ -2634,7 +2602,7 @@
    ],
    "a": 0,
    "why": "No one has made elements far beyond 118, and calculations disagree on the limit. The other three are settled.",
-   "outcome": 5
+   "outcome": 7
   }
  ],
  "maths": [
@@ -2709,8 +2677,8 @@
  ],
  "jokes": [
   {
-   "j": "Why are noble gases bad at group projects?",
-   "a": "They never react to anything."
+   "j": "Why did the girl say argon is the laziest gas?",
+   "a": "Its name means lazy in Greek, and it hardly reacts with anything."
   },
   {
    "j": "Why was the periodic table such a good teacher?",
@@ -2771,6 +2739,14 @@
   {
    "q": "What is the table ordered by?",
    "a": "The number of protons in each atom."
+  },
+  {
+   "q": "What did Henry Moseley find he was counting?",
+   "a": "The protons in the atoms."
+  },
+  {
+   "q": "Which element was the first made by people, and not found in nature?",
+   "a": "Technetium."
   }
  ],
  "warm": {
@@ -2823,7 +2799,7 @@
     "Some put it above lithium and some above fluorine."
    ],
    [
-    "By about the 12th century CE, workers at Zawar in Rajasthan made zinc by distilling.",
+    "Workers at Zawar in Rajasthan made zinc by heating ore in sealed clay vessels.",
     true,
     "They heated ore in sealed clay vessels, and zinc vapour dripped into a cooler one."
    ],
@@ -2886,7 +2862,7 @@
    ]
   ]
  },
- "cards_mins": 20,
+ "cards_mins": 25,
  "song": {
   "topic_level": "sci.chemistry.L5",
   "title": "Atoms Change Partners",

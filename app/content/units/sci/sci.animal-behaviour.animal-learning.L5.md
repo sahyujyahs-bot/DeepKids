@@ -1,37 +1,35 @@
 # How animals learn: signals, rewards, copying and solving problems
 `sci.animal-behaviour.animal-learning.L5`
 
-**Summary.** A dog runs to the kitchen at the sound of a biscuit tin, and a crow drops stones into a tube to reach a floating worm. Is that the same kind of learning? You play the Clap Game, where one person teaches another a secret action using only claps, and see how much the learner picks up. Then you meet the experiments of Pavlov and Skinner, the limits that other scientists found, and animals that solve problems nobody taught them. You will see that learning is a loop between a being and the world, and that scientists still argue about what happens inside the learner.
+**Summary.** A dog runs to the kitchen when a biscuit tin rattles. A crow drops stones into a tube of water until a floating worm rises within reach. Are these the same kind of learning? You play the Clap Game, in which one person teaches another a secret action using only claps, and you find out what the learner really used. Then you follow how scientists studied learning from signals, from rewards, from watching others and from solving new problems, and where they still disagree.
 
-**Intro.** *A friend leaves the room. You and the others pick a secret action, such as touching the water pot. When she comes back you may not speak or point. You may only clap when she moves closer. Could she find the pot?* Most people find the pot in a few minutes, and they cannot always say how. You will play this game today and watch what the learner really uses. Then you will see how scientists took the same idea into laboratories with dogs, rats and pigeons, and what they learned about signals, rewards and surprise. You will also meet crows, an octopus and an elephant who solved problems nobody had shown them. The big question is how much of learning is a lesson that goes in, and how much is a conversation between a being and the world.
+**Intro.** *A friend leaves the room. The rest of you pick a secret action, such as touching the water pot. When she comes back, nobody may speak or point. One person may clap each time she moves closer. Could she find the pot?* Most people find the pot within a few minutes, and many cannot say how they did it. You will play this game today and watch closely what the learner uses. Then you will see how scientists took the same idea into laboratories with dogs, rats and pigeons. They found that learning depends on signals, on rewards and, most of all, on surprise. You will also meet birds who pass a habit down the generations, and crows, an octopus and an elephant who solved problems nobody had shown them. One question runs through the lesson. What happens inside the learner?
 
 ## Learning outcomes
-0. You will be able to tell two kinds of learning apart. In one, a signal comes before something important, like the sizzle of a tadka before food. In the other, an action brings a result, like a reward. You will give one example of each from your own day.
-1. You will find out what Pavlov did with dogs and a bell. You will see that a sound must come before the food, and tell the dog something new, to be learned.
-2. You will find out how a new action is taught in small steps, each one rewarded (the word is shaping). You will also see why a reward that comes only now and then keeps a habit going the longest.
-3. You will find out two things that did not fit the first ideas. A raccoon rubbed coins together instead of dropping them in a box. Rats learned a maze with no reward at all.
-4. You will be able to tell three kinds of copying apart. One is going to the place where others are. One is copying the result. One is copying the exact move.
-5. You will find out how scientists test whether an animal understands a problem. You will see why they still disagree about what a crow or a chimpanzee understood.
-6. You will play the Clap Game, where one person teaches another a secret action using only claps. You will find out what the learner used besides the claps.
+0. You will be able to say what learning is, and how scientists can tell that a being has learned something.
+1. You will be able to tell two kinds of learning apart. In one, a signal comes before something important, like the splutter of mustard seeds before food. In the other, an action brings a result, like a biscuit after sitting.
+2. You will find out what Pavlov did with dogs and a sound. You will see that a signal is learned only when it comes first and tells the learner something new.
+3. You will find out how a new action is taught in small steps, each one rewarded (the word is shaping). You will see which kind of reward makes the most lasting habit: one that comes every time, or one that comes only sometimes.
+4. You will find out three things that rewards alone cannot explain. Rats learned a maze with no reward. A raccoon rubbed coins together and lost her food. Pigeons grew odd habits when food came by the clock.
+5. You will be able to tell three kinds of copying apart: going where others are, copying the result, and copying the exact move. You will find out how a copied habit can last for generations.
+6. You will find out how scientists test whether a crow, a chimpanzee or an elephant understands a problem, and why they still disagree about the answer.
+7. You will play the Clap Game and find out what a learner uses besides the claps. You will be able to say why nobody should feed or train a wild animal.
 
 ## Terms
 - **Learning**: A lasting change in what a being does, because of what happened to her. *e.g.* A crow who learns that the school bell means scraps now waits near the canteen at that time.
+- **Experience**: Everything that happens to a being in her own life: what she sees, hears, tries and feels. *e.g.* A puppy who has been fed at the sound of a tin has that experience.
 - **Signal**: Anything that comes before something important, so that a being can learn to expect it. *e.g.* The sizzle of a tadka is a signal that food is coming.
-- **Conditioning**: A learned link between two things, or between an action and its result. *e.g.* A dog who drools at a bell has been conditioned to the bell.
 - **Classical conditioning**: Learning that one thing predicts another, such as a sound that comes before food. *e.g.* Your mouth waters at the sound of a cooker whistle.
 - **Operant conditioning**: Learning that an action leads to a result, so the action becomes more or less likely. *e.g.* A pigeon pecks a disc and grain falls, so she pecks more often.
 - **Reward**: Something good that comes after an action and makes the action more likely next time. *e.g.* A biscuit after a dog sits is a reward.
 - **Reinforcement**: A result that makes the action before it more likely. Reward is the best-known kind. *e.g.* A rat presses a lever, food comes, and she presses more.
 - **Punishment**: A result that makes the action before it less likely. *e.g.* A hot tava teaches a child to keep her hand away.
 - **Shaping**: Teaching a new action by rewarding each small step towards it, until the whole action appears. *e.g.* Rewarding a dog's glance, then a step, then a half-turn, then a whole spin.
-- **Schedule of reinforcement**: The rule for when a reward comes: every time, every few tries, or at times nobody can predict. *e.g.* A phone that only sometimes shows a new message.
 - **Extinction**: The fading of a learned response when the signal no longer comes before the result. *e.g.* A dog hardly drools at a bell after many bells with no food.
 - **Spontaneous recovery**: The return of a faded response after a rest, even with no new lessons. *e.g.* A dog drools again at a bell after a day's rest.
 - **Generalisation**: Responding to signals that are like the one the being learned. *e.g.* A puppy first comes at any sharp call.
 - **Discrimination**: Learning to respond to one signal and not to others. *e.g.* A puppy learns to come at her own name and not at other words.
-- **Prediction**: A guess about what will come next, based on what has come before. *e.g.* A dog who hears the tin open predicts a biscuit.
 - **Surprise**: The gap between what a being expected and what happened. Learning follows surprise. *e.g.* A siren at an odd hour makes you look up, though the noon siren does not.
-- **Blocking**: When a new signal is ignored because another signal already predicts the result. *e.g.* A cat who knows the tin means food ignores a new light that comes with the tin.
 - **Dopamine**: A chemical messenger that some nerve cells release. Some dopamine cells fire, which means send a quick signal, for surprising rewards. *e.g.* Some dopamine cells fire when juice comes without warning.
 - **Nerve cell**: A cell in the body that carries messages by tiny electrical and chemical signals. Another word is neuron. *e.g.* Nerve cells carry the message of a touch from your finger to your brain.
 - **Law of effect**: The idea that actions followed by good results become more likely. *e.g.* A cat who escapes a box by pulling a loop pulls the loop more quickly next time.
@@ -42,197 +40,221 @@
 - **Emulation**: Copying the result and finding one's own way to reach it. *e.g.* A child sees a friend get water from a tap and finds her own way to turn it.
 - **Local enhancement**: Being drawn to a place where others are doing something. *e.g.* A crow lands at a bin because other crows are there.
 - **Insight**: Solving a problem suddenly, as if seeing the answer, rather than by slowly trying things. *e.g.* A chimpanzee joins two poles and reaches fruit, as if she saw the answer all at once.
-- **Aversive training**: Training that uses fear or pain to stop the wrong thing. *e.g.* Shouting loudly at a dog who runs off.
 - **Clicker**: A small tool that makes a click, used to mark the exact moment an animal does the right thing. *e.g.* A click marks the moment a dog touches the door handle.
 - **Saliva**: The watery liquid in the mouth that helps break down food. *e.g.* Your mouth makes more saliva when you smell hot food.
 - **Nobel Prize**: A famous prize given each year for great work in science and other fields. *e.g.* Ivan Pavlov won a Nobel Prize for his work on how the body digests food.
 - **Habit**: An action that has become easy and automatic through repeating. *e.g.* Brushing your teeth every morning is a habit.
-- **Trainer**: A person who teaches an animal a new action. *e.g.* A trainer rewards a dog for each small step.
+- **Predict**: To tell beforehand what will come next. A signal predicts something when it comes before it. *e.g.* A dog who hears the tin open predicts a biscuit.
+- **Schedule**: The rule for when a reward comes: every time, only sometimes, or at times nobody can predict. *e.g.* A phone that only sometimes shows a new message.
+- **Superstition**: A habit kept up because of a chance link between an action and a good result. *e.g.* A bowler who wears the same cap in every match after one good day.
+- **Tradition**: A habit that members of a group learn from one another and that lasts after its first users are gone. *e.g.* Macaques on Koshima island washing sweet potatoes in a stream.
+- **Culture**: The traditions of a group. Many scientists use the word for animals as well as people. *e.g.* Great tits in one wood slide a puzzle door left, and in another wood they slide it right.
+- **Morgan's canon**: A rule: explain an action by the simplest process in the mind that fits the facts. *e.g.* Clever Hans seemed to do sums, but he was reading tiny movements of people's heads.
+- **Anthropodenial**: Frans de Waal's word for refusing to see minds in other animals where the facts point to them. *e.g.* Saying a crow cannot possibly plan, without testing her.
 
 ## Explanations
+### Learning is a lasting change in what a being does, brought about by experience · *defined*
+**Definition:** When experience leaves a lasting change in what a being does or knows, that change is called learning. Experience means everything a being has seen, heard, tried and felt.
+
+A puppy brought home in Coimbatore does not know her name. Three weeks later she runs to anyone who calls it. Nothing in her body was swapped. Something she lived through changed what she does. That change is learning. Learning is different from growing. A child gets taller with no practice at all. Learning is different from tiredness, which is gone after a rest. Nobody can see learning directly. Scientists see a change in behaviour, and work backwards to what was learned. So every test of learning has the same shape. Watch what a being does, give her an experience, and watch again. The cards that follow ask what kinds of experience teach.
+- e.g. In the Clap Game, the learner wanders at first and later walks straight to the pot. That change in under five minutes is learning.
+- e.g. A crow who was shooed from one balcony in Mysuru avoids that balcony for weeks, and still visits the others.
+- e.g. A child's legs grow longer in a year. That is growth and not learning, because no experience was needed.
 ### The world teaches in two main ways: by what comes before, and by what follows what you did · *defined*
-**Definition:** Learning a link means a being learns that two things go together. Scientists call this conditioning. Classical conditioning is learning that one thing comes before another, such as a sound before food. Operant conditioning is learning that an action leads to a result, such as pressing a lever and getting food.
+**Definition:** Learning a signal means learning that one thing comes just before another. Its technical name is classical conditioning. Learning from results means learning that your own action brings something. Its technical name is operant conditioning.
 
-A dog hears a biscuit tin open, and her mouth waters before any biscuit appears. That is learning a signal: the sound has come before food many times. Another dog sits, and a biscuit follows. After some tries she sits more often. That is learning from a reward: her own action led to something. In the first kind, the dog does nothing to make the food come. In the second, her action matters. Real life mixes both. The next cards take them one at a time, then go on to copying and solving problems.
-- e.g. A child's mouth waters when she hears a tadka sizzling in the next room: a signal learned.
-- e.g. A street dog avoids a man who once threw a stone at her: the sight of him has become a signal.
-- e.g. A crow learns that tipping a loose bin lid opens a way to scraps: an action that led to a result.
-### Pavlov found that a sound can make a dog's mouth water, if the sound comes before food · *defined*
-**Definition:** A conditioned signal is a sound, sight or smell that a being has learned to answer. It came before something important, such as food. After many pairings, the body answers the signal alone.
+There are two main kinds of experience that teach. In the first, one thing reliably comes before another. In a kitchen in Madurai, mustard seeds splutter in hot oil. A child's mouth waters before any food is served. The splutter has come before food many times, and the child did nothing to bring the food. This is learning a signal. Its technical name is classical conditioning. In the second kind, what follows is caused by the learner's own action. A dog sits, and a biscuit follows. Soon she sits more often. This is learning from results. Its technical name is operant conditioning, because the learner operates on the world. Daily life mixes the two.
+- e.g. A street dog keeps away from a man who once threw a stone at her. The sight of him has become a signal.
+- e.g. A crow tips a loose bin lid and finds scraps. Next day she tips the lid again. Her own action brought the result.
+- e.g. A cat runs to the kitchen at the sound of a tin opening. That is a signal. Then the cat rubs against legs until fed. That is an action that has worked before.
+### Pavlov found that a sound can make a dog's mouth water, if the sound comes just before food · *defined*
+**Definition:** A learned signal is a sound, sight or smell that a body has come to answer. The body answers because the signal has come just before something important many times. The technical name is a conditioned signal.
 
-Ivan Pavlov, a Russian scientist, won a Nobel Prize in 1904 CE for his work on how the body digests food. He measured how much saliva dogs made when they ate. He noticed that his dogs began to drool when they saw the person who fed them, before any food came. So he tested it. He sounded a bell, a buzzer or a metronome just before giving food. After many pairings, the sound alone made a dog drool. The first drool needs no lesson. The drool to the sound is learned. His team collected saliva through a small opening made by an operation in a dog's cheek. We would not use that method today.
-- e.g. A dog drools at the sound of a bell that has come before food many times.
-- e.g. Your own mouth waters at a smell you have learned means food.
-- e.g. A cat comes at the sound of a tin opening, and not at the sound of a cupboard door.
-- **Ivan Pavlov, in Saint Petersburg, from about 1900 CE:** A learned link between a signal and food can be measured exactly in drops of saliva. This turned something thought of as mind into something that could be counted.
-- **Edwin Twitmyer, a young American psychologist, in 1902 CE:** While studying the knee-jerk reflex, he found that a bell sounded before the tap could make the leg kick by itself. He reported it in 1904 CE, but it was largely ignored, and Pavlov became famous for the same kind of result.
-- **Animal welfare scientists today:** Learning can be studied without surgery, by watching behaviour and using gentle measurements. Good knowledge does not need a method that hurts.
-### A learned signal first spreads to similar signals, then sharpens · *defined*
-**Definition:** Generalisation is responding to signals that are like the learned one. Discrimination is learning to respond to one signal only, when only that one is followed by the result.
+Learning a signal was first measured by accident. Ivan Pavlov, a Russian scientist, studied how bodies digest food. He won a Nobel Prize for that work in 1904 CE. He measured the saliva that dogs made while eating. Saliva is the watery liquid in the mouth. His dogs spoiled the measurements. They began to drool at the sight of the person who fed them, before any food came. Pavlov decided to study the nuisance. He sounded a buzzer, a bell or a ticking metronome just before food. After many pairings, the sound alone made a dog drool. Drooling at food needs no lesson. Drooling at a sound is learned. His team collected saliva through a small opening made in the cheek by an operation. Scientists would not do that today.
+- e.g. A dog drools at a buzzer that has sounded just before food many times.
+- e.g. Your own mouth waters at the smell of dosa batter on a hot tawa, because that smell has always come before eating.
+- e.g. If the sound comes after the food, almost nothing is learned. A signal has to come first.
+- **Ivan Pavlov, in Saint Petersburg, from about 1900 CE:** A learned link between a signal and food can be counted in drops of saliva. Something people had called 'mind' could now be measured.
+- **Edwin Twitmyer, a young American psychologist, in 1902 CE:** He was studying the knee jerk, the kick a leg gives when tapped below the knee. He rang a bell just before each tap. Later the bell alone made the leg kick. He reported this in 1904 CE and was largely ignored, while Pavlov became famous for the same kind of finding.
+- **Scientists who study animal welfare today:** Learning can be studied by watching behaviour, with no operation. Good knowledge does not need a method that hurts.
+### A learned signal first spreads to similar signals, and then sharpens · *defined*
+**Definition:** Answering signals that are like the learned one is called generalisation. Learning to answer one signal only, because only that one is followed by the result, is called discrimination.
 
-Imagine a dog who has learned that a high bell note is followed by food. She will drool at a slightly lower note too. That is generalisation. Now suppose the high note is always followed by food, and the lower note never is. Slowly she drools only at the high note. That is discrimination. So a learned signal begins wide and becomes narrow with practice. This is how a puppy learns to come to her own name and not to every word. It is how a child learns that the fridge hum is not the doorbell. The same wide-then-narrow shape shows up in many kinds of learning.
-- e.g. A puppy first comes at any sharp call, then only at her own name.
-- e.g. A child who flinched at one barking dog first flinches at all barking, then only at that dog's bark.
-- e.g. A bee who learned that blue flowers pay first visits blue-green flowers too, then only the true blue.
-### When a signal stops predicting food, the response fades, but fading does not erase the link · *defined*
-**Definition:** Extinction is the fading of a learned response when the signal no longer comes before the result. Spontaneous recovery is the return of the response after a rest.
+What exactly has the dog learned: one sound, or any sound? Suppose a high note has come before food many times. She now drools at a slightly lower note too. The learning has spread to similar sounds. This spreading is called generalisation. Now let the high note always be followed by food, and the lower note never. Over some days she drools at the high note only. This sharpening is called discrimination. So a learned signal starts wide and becomes narrow. Starting wide is useful, because no two bells or two snakes are exactly alike. Sharpening is useful too, because not every similar thing matters.
+- e.g. A puppy first runs to any sharp call. After some weeks she runs only to her own name.
+- e.g. A child bitten by one dog may fear every dog at first, and later only dogs who growl.
+- e.g. A honeybee who found sugar at a blue flower first visits blue-green flowers too. Later she visits only the blue that pays.
+### When a signal stops being followed by food, the response fades, but the link is not erased · *defined*
+**Definition:** The fading of a learned response, when the signal no longer comes before the result, is called extinction. The return of the response after a rest is called spontaneous recovery.
 
-Pavlov rang the bell again and again with no food. The dog drooled less each time, until she hardly drooled at all. That fading is called extinction. But after a rest of some hours or days, he rang the bell and the drool came back, weaker. That is called spontaneous recovery. Relearning is also quicker than the first time. So the link was not wiped out. Researchers such as Mark Bouton think that extinction is new learning, that the signal no longer means food here, laid over the old link. This is why a habit that seems gone can return in a new place.
-- e.g. A dog's drool to the bell fades with many bells and no food, then returns a day later.
-- e.g. A child who stopped fearing a loud tin returns to fear when it clangs in a new place.
-- e.g. A crow who stopped checking a window after weeks may check it again after a long break.
-- **Ivan Pavlov, in the early 1900s CE:** A learned response can be turned off and still come back, so the first learning is still there.
-- **Mark Bouton and other researchers who study extinction:** Extinction is a second lesson, 'this signal means no food now', that depends on the place and time. A new place can bring back the first lesson.
+Can a learned link be undone? Pavlov sounded the signal again and again with no food. The dog drooled less each time, and at last hardly at all. This fading is called extinction. The link seemed to be gone. Yet after a rest of a day, the same sound brought the drool back, though weaker. This return is called spontaneous recovery. Learning the link a second time was also much quicker than the first time. So the first learning was still there underneath. Researchers such as Mark Bouton think the dog learns a second thing on top: 'in this place, the sound no longer means food'. Take the dog to a new place, and the old response can return.
+- e.g. A dog's drool to a buzzer fades after many buzzers with no food, and returns the next morning.
+- e.g. A crow who gave up checking an empty window ledge checks that ledge again after a week away.
+- e.g. A person who has stopped checking a phone at every ping may start again in a new house.
+- **Ivan Pavlov, in the early 1900s CE:** A learned response can be switched off and still come back. So the first learning has not been wiped away.
+- **Researchers such as Mark Bouton, who study fading:** Fading is a second lesson laid over the first: 'here and now, this signal means nothing'. The second lesson is tied to the place where it was learned. Elsewhere, the first lesson can show again.
 ### Learning follows surprise: a signal is learned only if it tells the learner something new · *defined*
-**Definition:** A link forms when a signal predicts something that was not already expected. If something else already predicts it, the new signal is mostly ignored.
+**Definition:** A link forms when a signal predicts something the learner was not already expecting. To predict is to tell beforehand. A signal that tells nothing new is mostly ignored.
 
-Does a link form whenever two things simply happen together? In 1967 CE the American psychologist Robert Rescorla tested rats with a tone and a mild shock. For one group, shocks came only after the tone. For another group, shocks came just as often without the tone as with it. Both groups heard the tone and felt a shock together just as many times. Only the first group learned to fear the tone. In 1969 CE Leon Kamin found 'blocking': if a light already predicts a shock, a new tone added beside the light is mostly ignored. Learning follows surprise, not just togetherness.
-- e.g. A siren that sounds every day at noon tells you nothing about danger. The same siren at an odd hour makes you look up.
-- e.g. A dog who already knows the biscuit tin means a biscuit pays little attention to a new light that comes with the tin.
-- e.g. A bee who already knows that blue flowers pay does not learn much from a small smell that always comes with them.
-- **Robert Rescorla and Allan Wagner, in 1972 CE:** They wrote a rule that has been used for decades: the amount learned on each try depends on how surprising the result was.
-- **Researchers who prefer to speak of expectations:** An animal who is surprised must have had a picture of what was coming. They say animals form expectations about the world.
-- **Researchers who prefer to speak only of links:** The rule can be written without any picture inside the animal. They say that adding 'expectation' goes beyond what the tests show.
-### In monkeys, certain brain cells seem to signal the difference between what was expected and what came · *debated*
-**Definition:** Dopamine is a chemical messenger that some nerve cells release. A nerve cell 'fires' when it sends a quick signal. In some tests, dopamine cells fire for a surprising reward, and fall silent when an expected reward does not come.
+For sixty years people thought a link formed whenever two things happened together. In 1967 CE the American psychologist Robert Rescorla doubted it. He worked with rats, a tone and a mild electric shock to the feet. For one group, the shock came only after the tone. For a second group, shocks came just as often with no tone as with one. Both groups met tone and shock together equally often. Only the first group became afraid of the tone. For the second group the tone told nothing. In 1969 CE Leon Kamin went further. His rats first learned that a light predicted shock. Then a tone was added beside the light. The rats learned almost nothing about the tone, because the light had already told them.
+- e.g. A siren that sounds every day at noon tells you nothing about danger. The same siren at midnight makes everyone look up.
+- e.g. A dog who knows that the rattle of the tin means a biscuit learns little about a lamp switched on at the same moment.
+- e.g. In the Clap Game, a teacher who claps all the time, whatever the learner does, teaches nothing.
+- **Robert Rescorla and Allan Wagner, in 1972 CE:** They wrote a simple rule in numbers. How much is learned on each try depends on how surprising the result was. Scientists have used this rule for fifty years.
+- **Researchers who speak of expectations:** A being who can be surprised must have been expecting something. So rats and dogs carry expectations about what comes next.
+- **Researchers who speak only of links:** The rule works with numbers alone. Nothing in the tests requires an expectation inside the rat, so they prefer not to claim one.
+### Certain brain cells in monkeys seem to signal the gap between what was expected and what came · *debated*
+**Definition:** A brain is built of nerve cells, which pass quick signals to one another. A nerve cell 'fires' when it sends a signal. Some nerve cells release a chemical called dopamine. In tests, these cells fire at a surprising reward and go quiet when an expected reward is missing.
 
-The last card said that learning follows surprise. Can we see surprise inside a brain? In the 1990s CE, Wolfram Schultz and colleagues recorded from single dopamine cells in the brains of monkeys. First, a drop of juice came with no warning, and the cells fired. After the monkey learned that a light came before the juice, the cells fired at the light, and no longer at the juice. If the light came and the juice did not, the cells paused when the juice should have come. So the cells seem to signal the gap between what was expected and what happened. Many scientists think this is how the brain carries out the surprise rule. Others think dopamine is more about wanting than about learning.
-- e.g. A monkey's dopamine cells fire for juice she did not expect, and not for juice she did.
-- e.g. When expected juice does not come, the cells pause for a moment.
-- e.g. After learning, the cells fire at the light that comes before the juice.
-- **Wolfram Schultz and colleagues, in the 1990s CE:** Dopamine cells report the difference between a reward and what was expected. This is the signal the brain needs to learn from surprise.
-- **Kent Berridge and colleagues:** Dopamine is better understood as a signal of wanting, which makes a signal and the reward attractive. Wanting and liking can be separated in the brain.
-### Reward learning: Thorndike's cats and Skinner's boxes · *defined*
-**Definition:** Reinforcement is a result that makes the action before it more likely. Punishment is a result that makes the action before it less likely.
+If learning follows surprise, can surprise be found inside a brain? In the 1990s CE, Wolfram Schultz and colleagues recorded single nerve cells in the brains of monkeys. These cells release a chemical called dopamine. First, a drop of juice arrived with no warning. The cells fired. Then a light was switched on before each drop. Once the monkey had learned this, the cells fired at the light and stayed calm at the juice. The juice was no longer a surprise. Last, the light came on and no juice followed. At the moment the juice was due, the cells went quiet. So these cells seem to signal the difference between what was expected and what came.
+- e.g. Juice that comes without warning: the cells fire.
+- e.g. Juice that comes after a light that always brings juice: the cells fire at the light, and not at the juice.
+- e.g. A light with no juice after it: the cells go quiet at the moment the juice was due.
+- **Wolfram Schultz and colleagues, in the 1990s CE:** Dopamine cells report how much better or worse a result was than expected. This is the very signal a brain would need in order to learn from surprise.
+- **Kent Berridge and colleagues:** Dopamine is better understood as wanting. It makes a signal and its reward attractive, so that the animal works for them. On this view dopamine is less about learning and more about being drawn.
+### Learning from results: Thorndike's cats and Skinner's boxes · *defined*
+**Definition:** A result that makes the action before it more likely is called reinforcement. A result that makes the action before it less likely is called punishment.
 
-Now go back to the second kind of learning, from a reward. In 1898 CE the American psychologist Edward Thorndike put hungry cats into puzzle boxes. To reach the fish outside, a cat had to pull a loop or press a lever. Cats made many random moves, and slowly found the one that worked. Over many tries the time to escape fell steadily. Thorndike called this the law of effect: actions followed by good results become more likely. In the 1930s CE, B. F. Skinner built a box for rats and pigeons, with a lever or a disc that gave a food pellet, and recorded every press. Reinforcement ties an action to its result. The action must come first.
-- e.g. A pigeon pecks a disc and grain drops, so she pecks more often.
-- e.g. A dog sits and a biscuit follows, so sitting becomes more likely.
-- e.g. A rat learns that pressing a lever stops a mild buzz, so pressing becomes more likely.
-### Shaping: a whole new action can be built from small steps, each rewarded · *defined*
-**Definition:** Shaping is teaching a new action by rewarding each small step that goes the right way, until the whole action appears.
+Now the second kind of learning, from what follows an action. In 1898 CE the American psychologist Edward Thorndike shut hungry cats in wooden puzzle boxes, one at a time. A piece of fish lay outside. To get out, a cat had to pull a loop or press a bar. At first each cat scratched and pushed everywhere. By chance one movement opened the door. Over many tries the useless movements dropped away and the escape took less time. Thorndike called this the law of effect. Actions followed by a good result are done more often. In the 1930s CE, B. F. Skinner built a box in which a rat's lever press dropped a pellet of food. A machine recorded every press.
+- e.g. A pigeon pecks a disc and grain drops into a tray. She pecks the disc more often.
+- e.g. A child tries three ways to open a new lunch box. The next day she uses only the way that worked.
+- e.g. A dog who jumps on a visitor and is ignored each time jumps less often. Nothing good followed the action.
+### Shaping: a whole new action can be built from small steps, each one rewarded · *defined*
+**Definition:** Shaping is teaching a new action by rewarding each small step in the right direction, until the whole action appears.
 
-How do you teach a pigeon to turn a full circle? You cannot wait for her to do it by chance. Skinner and his students rewarded each small step in the right direction: a glance to the left, then a step, then a half-turn. This is called shaping. Marian Breland and Keller Breland, both trained by Skinner, built a business that trained thousands of animals for shows and films. Karen Pryor, who trained dolphins, brought a small clicker into dog training. The click marks the exact moment the animal did the right thing, so she knows which action earned the food. Shaping also happens with no trainer, as a toddler's words get closer to real words.
-- e.g. A toddler's 'baa' gets a smile, then 'bah-ee' gets a bigger smile, and slowly the word becomes 'baby'.
-- e.g. A dog trainer clicks as the dog's nose moves towards a door handle, then as she touches it, then as she pushes it.
-- e.g. In 1907 CE, Oskar Pfungst showed that Clever Hans, a horse in Berlin who seemed to do sums, was reading tiny movements of his questioners. A learner uses any signal that is there.
-- **B. F. Skinner and the Brelands, from the 1930s CE and 1940s CE:** Any behaviour can be built by rewarding tiny steps. They trained animals to do tricks that no animal would do alone.
-- **Karen Pryor, in her book Don't Shoot the Dog, 1984 CE:** Reward and a clear marker give a clear way of teaching without force. She trained dolphins first, and showed the method works for dogs, horses and people.
-### How often a reward comes decides how long a habit lasts · *defined*
-**Definition:** A schedule of reinforcement is the rule for when a reward comes. A reward that comes sometimes, at times that cannot be predicted, keeps behaviour going the longest.
+How could anyone teach a pigeon to turn a full circle? Waiting for a whole circle to happen by chance would take for ever. Skinner and his students rewarded a small part first. A glance to the left earned a grain. Next, only a step to the left earned one. Then a quarter turn, then a half, then the full circle. This is called shaping. It is what your claps did in the Clap Game. Two of Skinner's students, Marian Breland and Keller Breland, trained thousands of animals for shows and films in this way. Karen Pryor, who trained dolphins, later brought a small clicker to dog training. The click marks the exact moment of the right move.
+- e.g. A trainer clicks when a dog's nose turns towards a door handle. Later she clicks only when the nose touches the handle. At last she clicks only when the handle is pushed down.
+- e.g. A toddler's 'baa' earns a smile. Later only 'baa-bee' earns the big smile. Slowly the sound becomes 'baby'.
+- e.g. In the Clap Game, each clap rewards a step in the right direction. No clap ever rewards the whole action at once.
+- **B. F. Skinner and the Brelands, in the 1930s CE and 1940s CE:** Almost any action can be built by rewarding small steps. They trained animals to do things that no animal would do without help.
+- **Karen Pryor, in her book Don't Shoot the Dog, 1984 CE:** A reward and a clear marker teach without any force. She worked with dolphins first, and showed that the same method works for dogs, horses and people.
+### A reward that comes only now and then keeps a habit going the longest · *defined*
+**Definition:** The rule for when a reward comes is called a schedule. A reward may come every time, or only sometimes. A reward that comes at moments the learner cannot predict makes the most lasting habit.
 
-A rat gets food for every lever press. Then the food stops. The rat tries a few more times and gives up quickly. Another rat got food only after some presses, with the number changing each time. When the food stops, this rat goes on pressing for much longer. In 1957 CE, Charles Ferster and B. F. Skinner described many of these schedules in careful detail. So an unpredictable reward holds a habit the longest. This is why the pings of a phone are hard to put down. It is also why a trainer rewards every try while teaching, and only sometimes after.
-- e.g. A rat who got food for every press stops soon after food stops. A rat who got it now and then goes on much longer.
-- e.g. A crow who sometimes finds scraps at a window keeps checking it for weeks.
-- e.g. A phone that only sometimes shows a new message gets checked again and again.
-### Teaching with rewards works, and teaching with fear has costs · *defined*
-**Definition:** Reward-based training gives something wanted when an animal does the right thing. Aversive training uses fear or pain to stop the wrong thing. The evidence favours reward-based training for many animals.
+Must every right action be rewarded? Take two rats. The first gets a pellet for every lever press. The second gets a pellet only now and then, after 3 presses, then 9, then 5. Now stop all the food. The first rat presses a few more times and gives up. For her, one empty press is a clear sign that things have changed. The second rat goes on pressing for far longer. An empty press was always normal for her, so nothing seems to have changed. In 1957 CE, Charles Ferster and B. F. Skinner measured many such rules, called schedules. Rewards that cannot be predicted made the most lasting habits.
+- e.g. A crow who only sometimes finds scraps at one window keeps checking that window for weeks after the scraps stop.
+- e.g. A phone that only sometimes shows a new message gets picked up again and again.
+- e.g. A good trainer rewards every correct try while a dog is learning, and only some tries once the dog knows the action.
+### Teaching with rewards works well, and teaching with fear has costs · *defined*
+**Definition:** Reward-based training gives the animal something wanted when the right thing is done. Training with fear or pain tries to stop the wrong thing. The evidence so far favours rewards.
 
-Many trainers use rewards. Some use pain, loud noises or fear. In 2020 CE a team led by Ana Catarina Vieira de Castro in Portugal studied dogs in training schools. Dogs trained with fear showed more signs of stress during training, such as lip-licking and a lowered body. They were also more pessimistic in a test than dogs trained with rewards. Veterinary behaviour groups now advise reward-based training. Some trainers argue that mild corrections work too. Wildlife and zoo keepers also use rewards, because a frightened animal is harder to treat. Some animal welfare groups in India ask that elephants and other working animals be trained and kept without harsh tools.
-- e.g. A dog who is rewarded for coming back to a call learns to come back gladly.
-- e.g. A dog who is shouted at for running off may learn to hide from the shouting person, and not to stay.
-- e.g. A zoo keeper trains an animal to put out a foot for a check-up with rewards, with no force.
-- **Veterinary behaviour groups, and Vieira de Castro and colleagues in 2020 CE:** Rewards work at least as well as pain or fear. Fear-based training goes with more signs of stress in dogs.
-- **Trainers who defend mild corrections:** A gentle correction, used rarely and with care, can help when a dog is about to run into danger. They say the results depend on how it is used, and on the dog.
-### 'Superstition' in pigeons: did chance rewards teach them odd habits? · *debated*
-**Definition:** Suppose a reward comes at fixed times, whatever the animal does. Some animals then develop odd habits. Scientists argue about whether chance rewards taught them, or whether the habits come from the animals' own food-seeking.
+Should a dog be taught with biscuits or with scolding? In 2020 CE a team led by Ana Catarina Vieira de Castro studied 92 dogs at training schools in Portugal. Some schools used food and praise. Others used shouting, jerks on the lead and other harsh methods. Dogs from the harsh schools showed more signs of stress during lessons, such as lip-licking, yawning and a lowered body. Their saliva also held more of a chemical that bodies release under stress. In a later test, these dogs were slower to approach a bowl that might or might not hold food. Groups of animal doctors who study behaviour now advise training with rewards.
+- e.g. A dog rewarded for coming when called learns to come gladly.
+- e.g. A dog shouted at for running off may learn to keep away from the person who shouts.
+- e.g. A zoo keeper teaches an elephant to hold out a foot for a check-up, using fruit as a reward and no force.
+- **Ana Catarina Vieira de Castro and colleagues, in 2020 CE, and groups of veterinary behaviour doctors:** Rewards teach at least as well as fear, and dogs trained with fear show more stress. So rewards are the better choice.
+- **Trainers who defend mild corrections:** A gentle 'no', used rarely and with care, can help when a dog is about to run into danger. They say the result depends on how the correction is given, and on the dog.
+### 'Superstition' in pigeons: did rewards that came by the clock teach odd habits? · *debated*
+**Definition:** When food arrives at fixed times, whatever the animal does, some animals develop odd repeated actions. Scientists disagree about whether chance rewards taught these actions.
 
-Rewards can work even by chance. In 1948 CE, B. F. Skinner put hungry pigeons in boxes and gave them food every 15 seconds, whatever they did. Most of the pigeons developed odd habits. One turned in circles. One tossed her head. Another swung her head from side to side. Skinner said the pigeons acted as if their action had caused the food, as a person might do a lucky dance. In 1971 CE, John Staddon and Virginia Simmelhag watched again. They found that the odd actions were often natural food-seeking movements that came when food was due. So the pigeons may not have learned a superstition. They may have been doing what pigeons do as food draws near.
-- e.g. A pigeon turned in circles while waiting for the next food.
-- e.g. A person who wears the same shirt on a day their team won may do it again next time.
-- e.g. A bowler who rubs the ball in a special way before every over may feel it helps.
-- **B. F. Skinner, in 1948 CE:** Food that came by chance rewarded whatever the pigeon was doing, so she repeated that action. This is how a superstition could start in any animal.
-- **John Staddon and Virginia Simmelhag, in 1971 CE:** The odd actions were food-seeking movements that came when food was near. They were part of what pigeons do, and not habits made by chance.
-### Do animals learn only when rewarded? Rats learned a maze for no reward · *debated*
-**Definition:** Latent learning is learning that does not show until there is a reason to use it. A cognitive map is a picture of a place kept in the animal's brain.
+The next three cards show where rewards alone fall short. In 1948 CE, Skinner put hungry pigeons in boxes, one bird to a box. A machine dropped grain every 15 seconds, whatever the pigeon was doing. After a while, six of the eight pigeons were each repeating an odd action. One turned in circles. One kept pushing their head into a top corner. Skinner said the food had rewarded whatever each bird happened to be doing. He compared this to a person's lucky habit. In 1971 CE, John Staddon and Virginia Simmelhag repeated the test and watched more closely. Near the time food was due, every pigeon did much the same thing: pecking movements near the food tray. Those are what pigeons do when food is close.
+- e.g. One pigeon turned in circles between one delivery of grain and the next.
+- e.g. A bowler who took five wickets in a certain cap may wear that cap in every match afterwards.
+- e.g. A person who taps a lift button many times may feel the taps bring the lift sooner.
+- **B. F. Skinner, in 1948 CE:** Food that comes by chance rewards whatever the animal was doing at that moment. The action is repeated and rewarded by chance again. A superstition could start this way in any animal.
+- **John Staddon and Virginia Simmelhag, in 1971 CE:** The actions near feeding time were pigeons' own food-getting movements. The birds brought these with them. Chance rewards did not create them.
+### Rats learned a maze with no reward at all, and showed it only when food appeared · *debated*
+**Definition:** Learning that stays hidden until there is a reason to use it is called latent learning. A cognitive map is the name for a picture of a place held inside an animal.
 
-In 1930 CE, Edward Tolman and Charles Honzik at Berkeley put rats into a maze with many turns. One group always found food at the end. A second group never found food and wandered. A third group found no food for ten days, then found food on day 11. The first group improved steadily. The second improved only a little. But the third group, after their first food, quickly ran the maze as well as the first group within a day or two. So these rats had learned the maze all along, and showed it only when it paid. Tolman called it a cognitive map. In 1971 CE John O'Keefe found brain cells in rats that fire at particular places.
-- e.g. Rats that wandered a maze for ten days with no food ran it well within two days of food appearing.
-- e.g. You know the way to the shop from walking past it, though nothing rewarded you for it.
-- e.g. A crow who has flown over a town many times can fly straight to a new food source.
-- **Edward Tolman, in 1930 CE and later:** The rats had made a picture of the maze, and reward only decided whether to use it. Learning and doing are different.
-- **Followers of Skinner and Clark Hull:** The results can be explained without a picture in the head, by small links made during wandering. The word 'map' goes beyond what the test shows.
-- **John O'Keefe, May-Britt Moser and Edvard Moser, Nobel Prize 2014 CE:** They found cells in rats' brains that fire at particular places, and cells that fire in a grid pattern. They are used by the brain to track where an animal is, which fits the idea of a map.
-### A being's own habits can beat the reward: instinctive drift · *defined*
-**Definition:** Instinctive drift is a trained animal's return to her own natural habits, even when they cost her the reward.
+Does learning need a reward at all? In 1930 CE, Edward Tolman and Charles Honzik, at Berkeley in the United States, ran three groups of rats through a maze of many turns. Group one found food at the end every day, and made fewer wrong turns each day. Group two never found food, and improved only a little. Group three found no food for ten days. On day 11, food appeared. By day 12, group three ran the maze as well as group one. They could not have learned the whole maze in one day. They had been learning the maze during the ten unrewarded days. The reward only gave them a reason to show it. Tolman said the rats had built a map inside.
+- e.g. Rats who wandered a maze for ten days without food ran the maze almost without mistakes a day after food appeared.
+- e.g. You may know the way to a shop you have often passed and never entered. Nothing rewarded you for learning the way.
+- e.g. A new child at school learns where the library is in the first week, and uses that knowledge only a month later.
+- **Edward Tolman, from 1930 CE:** The rats built a picture of the maze while wandering. Reward decided whether the picture was used. So learning something and doing something are different.
+- **Followers of Skinner and of Clark Hull:** Small links formed at each turn during the wandering could explain the result. The word 'map' claims more than the test shows.
+- **John O'Keefe, May-Britt Moser and Edvard Moser, who shared a Nobel Prize in 2014 CE:** O'Keefe found nerve cells in a rat's brain that each fire at one place in a room. The Mosers found cells that fire in a regular grid across the floor. Together these cells track where the rat is, as a map would.
+### A being's own inborn habits can beat the reward · *defined*
+**Definition:** Sometimes a trained animal slips back into the natural habits of her kind, though this costs her the reward. The slip is called instinctive drift.
 
-Marian and Keller Breland trained raccoons to put coins into a small box for food. A raccoon who held two coins began to rub them together and dip them, instead of dropping them in, though this delayed her food. The Brelands reported this in 1961 CE and called it instinctive drift. Raccoons rub and dip food while feeding, and the coins had become like food in her behaviour. They found similar drift in pigs, who rooted the coins. So rewards do not write on a blank body. The body brings its own habits, and they pull.
-- e.g. A raccoon rubs coins together instead of dropping them into the box.
-- e.g. A pig roots a wooden coin along the ground instead of carrying it to a piggy bank.
-- e.g. A dog trained to fetch may still shake the toy as if she had caught prey.
-- **Marian Breland Bailey and Keller Breland, in 1961 CE:** Rewards shape behaviour, but they work inside a body that already has its own habits. Trainers must work with them.
-- **Strict followers of Skinner's view:** With the right rewards, any action can be built. They say the drift shows where the reward plan was weak, and not where the body overruled it.
-### Copying is not one thing: going where others go, copying the result, or copying the move · *defined*
-**Definition:** Local enhancement is being drawn to a place where others are doing something. Emulation is copying the result and finding one's own way. Imitation is copying the move itself.
+Can rewards build any action in any animal? Marian and Keller Breland found the limit. They trained a raccoon to pick up a coin and drop the coin into a metal box for food. With one coin, this went well. With two coins, the raccoon began to rub them together and dip them in and out of the box. She would not let go, though letting go was the only way to get fed. Raccoons rub and dip their food before eating. The coins had come to stand for food, and the food habit took over. Pigs trained with wooden coins began to push them along the ground with their snouts, as pigs do with food. The Brelands reported this in 1961 CE.
+- e.g. A raccoon rubs two coins together for minutes and loses her reward.
+- e.g. A pig drops a wooden coin and roots at the coin with their snout, when carrying it to a piggy bank would earn food.
+- e.g. A dog taught to fetch a toy may stop to shake the toy hard, as dogs do with caught prey.
+- **Marian Breland and Keller Breland, in 1961 CE:** Rewards work on a body that already has the habits of her kind. A trainer has to work with those habits and cannot write over them.
+- **Strict followers of Skinner:** With a better-planned set of rewards, the wanted action could still be built. To them the drift shows a weak training plan and not a limit of rewards.
+### Copying is three different things: going where others go, copying the result, and copying the move · *defined*
+**Definition:** Being drawn to a place where others are busy is called local enhancement. Copying what was achieved, in one's own way, is called emulation. Copying the move itself is called imitation.
 
-So far each animal learned from her own tries. Many also learn by watching others. In the 1920s CE in England, blue tits, small birds, began pecking through the foil tops of milk bottles left on doorsteps to drink the cream. The habit appeared in many towns and spread over the next decades. In 1949 CE James Fisher and Robert Hinde collected reports from across Britain. Did each bird watch another and copy the move? Or did she learn that bottles on steps were worth a visit, then find the trick alone? Both are possible. In the 1960s CE, a test was devised for the move itself. Budgerigars watched another bird open a food well with her beak or her foot. The watchers mostly used the same method.
-- e.g. A blue tit comes to a doorstep because she saw others there, then finds the bottle top by pecking.
-- e.g. A child sees someone get water from a tap and finds her own way to turn it.
-- e.g. A budgerigar who watched a beak-opener usually opens the food well with her beak.
-- **James Fisher and Robert Hinde, in 1949 CE:** The spread of the milk bottle habit across Britain looks like one bird learning from another. They could not say which kind of copying it was.
-- **Researchers who study how animals copy:** A habit that spreads may come from going where others go and then finding the trick by oneself. The two-action test is needed to show that a move itself was copied.
-### Solving a problem all at once, or by trying things? Köhler and the chimpanzee Sultan · *debated*
-**Definition:** Insight is solving a problem suddenly, as if seeing the answer, rather than by slowly trying things. Whether animals have insight, or just try quickly and notice what works, is argued.
+So far each learner learned from her own tries. Many animals also learn from others, and 'she copied' can mean three things. In 1921 CE, in England, small birds called blue tits were first seen pecking at milk bottles on doorsteps. They tore the foil caps and drank the cream. Over thirty years the habit appeared in towns all over Britain. Did each bird watch another and copy the pecking move? Or was she only drawn to bottles because others sat on them, and then found the trick alone? A test can tell. Let a watcher see a trained bird use one of two possible moves. If the watcher uses that same move, the move was copied.
+- e.g. Going where others go: a blue tit lands on a doorstep because other tits are there, then finds the cap by pecking about.
+- e.g. Copying the result: a child sees water coming from a tap and works out her own way to turn the tap on.
+- e.g. Copying the move: budgerigars watched a bird open a food cup with the beak or with a foot. In a test of 1965 CE, watchers mostly used the method they had seen.
+- **James Fisher and Robert Hinde, who gathered reports from across Britain in 1949 CE:** The habit spread from a few towns outwards, which looks like birds learning from birds. They could not say which kind of copying was at work.
+- **David Sherry and Bennett Galef, in 1984 CE:** They tested chickadees, relatives of the tits. A bird who simply found a tub already opened learned to open tubs. So the milk bottle habit could have spread without any bird copying a move.
+### A copied habit can spread through a group and outlast those who started it · *defined*
+**Definition:** A habit that members of a group learn from one another, and that lasts after its first users are gone, is called a tradition. Many scientists call the traditions of a group their culture.
 
-In 1917 CE, Wolfgang Köhler studied chimpanzees on Tenerife, an island in the Atlantic. Food was hung out of reach. A chimpanzee called Sultan looked, then pushed two bamboo poles together and used the long pole to pull the fruit in. Köhler said the chimpanzees seemed to see the answer all at once, an 'aha' he called insight. Thorndike's cats had found their answers slowly. So which is it? Later scientists point out that Sultan had played with sticks before and may have tried actions he already knew. Both views can be partly right, and a test with a new puzzle is needed.
-- e.g. Sultan joined two bamboo poles and pulled in a banana.
-- e.g. A cat in Thorndike's box found the loop by chance and learned it slowly.
-- e.g. A child looks at a jam jar, then at a spoon, then twists the lid with a cloth: a plan, or a quick trial?
-- **Wolfgang Köhler, in 1917 CE:** Chimpanzees solve some problems all at once, by seeing how things fit. This is different from the slow trial and error of Thorndike's cats.
-- **Thorndike's followers, and later critics:** The 'aha' can be fast trial and error with earlier practice. Without a record of what the animal tried before, we cannot say the answer was an insight.
-### Crows and the thirsty crow: dropping stones to raise the water · *debated*
-**Definition:** Researchers test whether animals understand a cause, by changing the problem. If an animal still solves the problem, she may follow a rule that fits. If she fails when the rule would mislead her, she may not understand why the rule works.
+A copied habit can last longer than any one animal. In 1953 CE, on Koshima island in Japan, a young female macaque was seen washing sandy sweet potatoes in a stream. The researchers called her Imo. Her playmates and her mother took up washing first. Within some years most of the troop washed their potatoes, and infants born later learned from their mothers. In 2014 CE, Lucy Aplin and colleagues tested copying in wild great tits near Oxford. A puzzle box had a small door that slid left or right. Either way, a bird reached the worm inside. The team taught two birds in each area one way only. Soon most local birds opened the box, nearly all in the way their own area's first birds used. A year later that way remained.
+- e.g. Imo, a young female macaque, began washing sweet potatoes. The habit passed to her playmates and later to infants.
+- e.g. In one wood, great tits slid the door left. In another, they slid the door right. Both ways gave the same worm.
+- e.g. Birds who moved to a new area often switched to the way used by the birds there.
+- **Japanese researchers on Koshima, among them Masao Kawai, who wrote about the troop in 1965 CE:** Monkeys learned potato washing from one another, along lines of play and family. They called this a kind of culture, at a time when the word was kept for people.
+- **Bennett Galef, a Canadian psychologist, in 1990 CE:** Washing spread slowly, over years. Each monkey may have found washing alone, helped by people handing out potatoes near water. Slow spread does not prove copying.
+- **Lucy Aplin and colleagues, in 2014 CE:** In the great tit test, both ways worked equally well, so only copying explains why each area kept one way. This answers the doubt for these birds.
+### Solving a problem by seeing the answer, or by fast trying? Köhler and the chimpanzee Sultan · *debated*
+**Definition:** Solving a problem suddenly, as if seeing the answer, is called insight. Whether non-human animals have insight, or try things quickly and keep what works, is argued.
 
-Children in India grow up with the story of the thirsty crow who drops pebbles into a pot to raise the water. Aesop told a version too. In 2009 CE Christopher Bird and Nathan Emery in England tested rooks, a kind of crow. They gave the rooks a tube of water with a worm floating out of reach. The rooks dropped stones in until the worm floated within reach. In 2014 CE, Sarah Jelbert and colleagues tested New Caledonian crows. The crows chose stones that sink rather than objects that float, and chose the tube where stones raise the water. They failed a trick tube in which a stone in one arm did not raise the water in the other. So they use a rule that works, but may not see the whole picture.
-- e.g. A rook dropped stones into a tube until a floating worm came within reach.
-- e.g. New Caledonian crows chose heavy objects that sink over light objects that float.
-- e.g. The crows failed a tube joined in a U-shape, where a stone in one arm did not help.
-- **Christopher Bird and Nathan Emery, in 2009 CE:** The rooks seemed to understand that stones push water up. This is a kind of understanding of cause and effect.
-- **Sarah Jelbert and colleagues, in 2014 CE:** The crows chose well on easy tasks and failed the trick one. They may use a simple rule, and not a full picture of why stones raise water.
-### Other bodies, other problems: an octopus with coconut shells and an elephant with a box · *debated*
-**Definition:** Animals with very different bodies solve problems in ways that suit their bodies. Whether they plan, or try things and notice, is still debated.
+Some learners solve problems nobody has shown them. From 1913 CE the German psychologist Wolfgang Köhler studied chimpanzees on Tenerife, an island off Africa. He put fruit outside the bars, too far for one stick to reach. A chimpanzee named Sultan had two hollow bamboo sticks. He tried each stick and failed, then sat for a while. Then he pushed the thin stick into the end of the thick one, ran to the bars and pulled the fruit in. Köhler said Sultan had seen the answer all at once, and named this insight. Thorndike's cats had found their answers slowly. Critics noted that Sultan had played with sticks for months before.
+- e.g. Sultan joined two bamboo sticks into one long stick and pulled in fruit.
+- e.g. Other chimpanzees in the same study stacked boxes to reach a banana hung from the roof.
+- e.g. A child stares at a tight jar lid, fetches a cloth and twists. Was that a plan, or a quick try of something she had done before?
+- **Wolfgang Köhler, in his book of 1917 CE:** Chimpanzees solve some problems in one go, by seeing how the parts fit. This is unlike the slow trying of Thorndike's cats.
+- **Followers of Thorndike, and later critics:** A sudden answer can be an old, practised action tried in a new place. Without a record of everything the animal did before, nobody can say the answer was new.
+### The thirsty crow tested: do crows understand why stones raise water? · *debated*
+**Definition:** To test whether an animal understands a cause, scientists change the problem. An animal who only follows a rule that has worked will fail when the rule misleads. An animal who understands should still succeed.
 
-In 2009 CE, Julian Finn, Tom Tregenza and Mark Norman reported on veined octopuses off Indonesia. An octopus found a discarded coconut shell on the sea floor. She carried it a long way while walking on the tips of her arms, though this slowed her. Later she used it as a shelter. In 2011 CE, Preston Foerder and colleagues reported on Kandula, a young Asian elephant in a zoo in Washington. She moved a box under a fruit that was out of reach and stood on it. She had not been shown how. After a pause and some trials, she did it. In both cases the animal had a body, and a history of play, that made the answer possible.
-- e.g. A veined octopus carried a coconut shell far across the sea floor to use later as a shelter.
-- e.g. Kandula the elephant rolled a box under hanging fruit and stood on it to reach.
-- e.g. Most of an octopus's nerve cells are in her arms, so each arm tastes and touches on its own.
-- **Julian Finn and colleagues, in 2009 CE:** The octopus carried a shell for later use, which looks like planning for a future need. The researchers called it tool use in an animal without a backbone, and other scientists debate whether that name fits.
-- **Scientists who urge caution:** A shell used as a shelter may be an extension of what an octopus does with any object that can hide her. Having a plan in mind is a bigger claim than the video shows.
-### How to read an animal's mind fairly: the rule of caution, and its critics · *debated*
-**Definition:** Morgan's canon is a rule: explain an action by the simplest mental process that fits. Anthropodenial is a name for refusing to see the minds that animals may have.
+Many children in India know the story of the thirsty crow who drops pebbles into a pot until the water rises. In 2009 CE Christopher Bird and Nathan Emery tested the story on four rooks, birds of the crow family. Each rook faced a tube of water with a worm floating too low to reach. Given stones, the rooks dropped them in until the worm came up. In 2014 CE Sarah Jelbert and colleagues gave harder versions to New Caledonian crows. The crows chose stones that sink over light things that float. They chose a tube of water over a tube of sand. Then came a trick tube, bent like the letter U, where a stone dropped in one arm raised water in the other. The crows failed.
+- e.g. A rook dropped stone after stone into a tube until the worm floated within reach of the beak.
+- e.g. New Caledonian crows chose heavy objects that sink, and left light ones that float.
+- e.g. The crows failed with a U-shaped tube, where the stone had to go into a different opening from the one with the worm.
+- **Christopher Bird and Nathan Emery, in 2009 CE:** The rooks solved the problem quickly and used bigger stones first. They seem to understand that stones push water up.
+- **Sarah Jelbert and colleagues, in 2014 CE:** The crows did well when the cause could be seen and failed when the cause was hidden. They may follow what they see working, without a full picture of why. A child of about eight passes the U-tube test.
+### Other bodies, other answers: an octopus with coconut shells and an elephant with a cube · *debated*
+**Definition:** Animals with very different bodies solve problems in ways that suit those bodies. Whether they plan ahead, or try things and keep what works, is still argued.
 
-In 1894 CE, the British psychologist Conwy Lloyd Morgan wrote a rule. Do not explain an action by a higher mental power if a lower one can explain it. It was meant to stop people from reading too much into an animal's actions. Frans de Waal, a Dutch-born primate scientist, argued in 1999 CE that over-caution is a mistake too. He called it anthropodenial, as if only human beings could think. Jain teaching, in the Tattvartha Sutra, chapter 2, sorts living beings by the senses they have, and says some have a mind. Scientists agree that we should test claims and not assume them, and still argue about where to start.
-- e.g. A dog who looks 'guilty' may be reading the owner's face, and not remembering a deed.
-- e.g. A crow who solves a puzzle may be using a rule, or may be planning. Tests can tell the two apart.
-- e.g. A bee who learns a route may be keeping a picture of the land, or small links. Tests can try to tell.
-- **Conwy Lloyd Morgan, in 1894 CE:** Explain an action by the simplest mental process that fits. Do not give an animal a clever thought when a simple link will do.
-- **Frans de Waal, in 1999 CE:** Refusing every sign of thought in animals is a bias of its own. Humans are animals too, and the same kinds of mind may be shared.
-- **Jain teaching in the Tattvartha Sutra, chapter 2:** Living beings are sorted by how many kinds of sense they have. Some of those with the most kinds also have a mind. Every being counts.
-### A reward is not one thing: wanting, liking and learning may be separate · *idea*
-**Definition:** Researchers such as Kent Berridge argue that three things are different. They are the wish for something, the pleasure in having it, and the learning of what to do next. They seem to use different parts of the brain.
+Crows and chimpanzees are not the only solvers. In 2009 CE, Julian Finn and colleagues reported on veined octopuses filmed off Indonesia. An octopus dug up half a coconut shell from the sea floor and carried the shell away, walking stiffly on arm tips. The shell was of no use while being carried. Later the octopus pulled two halves together and hid inside. In 2011 CE, Preston Foerder and colleagues reported on Kandula, a young male Asian elephant at a zoo in Washington. Fruit hung too high for his trunk. For several sessions he did not reach it. Then he rolled a big plastic cube under the fruit, stood on the cube with his front feet and took the fruit. Nobody had shown him.
+- e.g. A veined octopus carried coconut shell halves for up to 20 metres across open sand, and used them later as a shelter.
+- e.g. Kandula rolled a cube under hanging fruit and stood on the cube. Later he fetched the cube from another part of the yard.
+- e.g. Each of an octopus's eight arms can taste and feel what it touches, and holds a large share of the animal's nerve cells.
+- **Julian Finn and colleagues, in 2009 CE:** Carrying a shell that is useless now and useful later looks like planning. They called this tool use in an animal with no backbone.
+- **Scientists who ask for more tests:** An octopus hides under any object that fits. Carrying a shell may grow out of that habit, with no plan in mind. A film cannot show which is true.
+- **Preston Foerder and colleagues, in 2011 CE:** Earlier tests gave elephants sticks, which a trunk holds badly, and the elephants failed. Given something to stand on, Kandula succeeded. A fair test has to suit the body of the one tested.
+### How should we read another animal's mind? The rule of caution and its critics · *debated*
+**Definition:** Morgan's canon is a rule: explain an action by the simplest process in the mind that fits the facts. Anthropodenial is Frans de Waal's word for refusing to see minds in other animals where the facts point to them.
 
-The first cards spoke of rewards as if a reward were one thing. When a rat tastes something sweet, she makes tongue movements that are much the same in babies and in many other mammals. Researchers read these as signs of liking. Kent Berridge and colleagues found that they could change a rat's 'wanting', meaning how hard she worked to reach sugar. The 'liking' signs when she tasted it did not change. So wanting and liking can come apart. The learning of what to do, from the surprise rule, may be a third thing. What each is like to the being who has it is not known. We can measure what she does, and we do not know how it feels.
-- e.g. A rat works harder for sugar after a brain change, though her tongue signs of liking stay the same.
-- e.g. A person can want a snack she knows she will not enjoy.
-- e.g. A bee may keep returning to a flower that no longer pays, while her learning has moved on.
-- **Kent Berridge and colleagues:** Wanting, liking and learning use separate systems. A reward is a bundle, and we should not treat it as one thing.
-- **Scientists who think the split is too neat:** The systems overlap, and the signs used to read 'liking' in a rat may not mean the same thing as in a person. They say the three-part picture is a useful tool, not a final map.
-### We teach wild animals by accident, and the lesson can harm them · *defined*
-**Definition:** Any food that comes after an action rewards that action. So a wild animal who gets food from people learns to come to people.
+Every card so far ran into one difficulty. Nobody can look inside a learner. In 1904 CE a horse in Berlin, known as Clever Hans, seemed to do sums by tapping a hoof. Oskar Pfungst tested him. When no person who knew the answer was in sight, Hans failed. He had learned to read tiny movements of people's heads. Cases like this support a rule that Conwy Lloyd Morgan wrote in 1894 CE. Do not explain an action by a higher power of mind if a simpler one will do. In 1999 CE Frans de Waal, a Dutch-born scientist who studied apes, warned of the opposite mistake. Refusing every sign of thought in other animals is also a bias.
+- e.g. Clever Hans did not do sums. He did something else that is hard: he read tiny movements that people did not know they made.
+- e.g. A crow who solves a puzzle may be following a rule or making a plan. A changed puzzle, like the U-shaped tube, can tell the two apart.
+- e.g. A dog with a 'guilty look' may be reading a person's angry face. The test is described under the challenging views.
+- **Conwy Lloyd Morgan, a British psychologist, in 1894 CE:** Choose the simplest explanation that fits. Do not credit an animal with reasoning when a learned link explains the action.
+- **Frans de Waal, in 1999 CE:** People are animals too, and related animals are likely to share kinds of mind. To deny this without a test is as unscientific as to assume it.
+- **Jain teaching, in the Tattvartha Sutra, chapter 2:** Living beings are grouped by how many kinds of sense organ they have, starting from touch alone. The text says that some of the beings with the most kinds also have a mind. Every one of them counts as a living being who can be harmed.
+### A reward may be three things: wanting, liking and learning · *idea*
+**Definition:** Researchers such as Kent Berridge propose that wanting a thing, enjoying it, and learning how to get it are separate. In rats, each seems to depend on different parts of the brain.
 
-Reward learning does not need a trainer. A macaque who snatches a bag and finds biscuits learns that bags are worth snatching. A crow who finds scraps on one window ledge learns that ledge. A wild animal rewarded again and again by people learns to wait where people are, which puts her near roads, bins and anger. Every time visitors toss food from a car, they teach. This is why wildlife officers ask people not to feed wild or stray animals, and not to try to train them. A family that wants to train an animal should choose a pet dog or cat. A grown-up should lead, using rewards and short sessions, with a trainer's help for any problem.
-- e.g. A macaque beside a forest road learns that a car window may open and food may come.
-- e.g. A crow who finds scraps on one window ledge keeps returning to it.
-- e.g. A stray dog who is fed by one person every day waits in the same spot every day.
+This lesson has used the word 'reward' as if a reward were one thing. Look closer. When a rat tastes sugar water, the tongue makes small licking movements. Newborn human babies and monkeys make similar movements at a sweet taste. Researchers take these as signs of liking. Kent Berridge and colleagues changed the dopamine in rats' brains. With more dopamine, a rat worked much harder to get sugar. Yet the licking signs at the taste did not grow. So wanting went up while liking stayed the same. Learning what to do may be a third thing again. What any of the three is like for the rat is not known. Science can measure what she does. Science cannot yet measure what she feels.
+- e.g. A rat works twice as hard for sugar after a change in the brain, while the tongue signs at the taste stay the same.
+- e.g. A person can badly want one more sweet and find, on eating it, little enjoyment.
+- e.g. A person can go on scrolling on a phone, wanting the next picture, while enjoying none of them.
+- **Kent Berridge and colleagues, from the 1990s CE:** Wanting, liking and learning run on separate systems in the brain. A reward is a bundle of the three.
+- **Scientists who find the split too neat:** The systems overlap. Tongue movements in a rat may not mean what a smile means in a person. They treat the three-part picture as a useful tool and not as the final word.
+### People teach wild animals by accident, and the lesson can harm them · *defined*
+**Definition:** Food that follows an action rewards that action, whether or not anyone meant to teach. So a wild animal who gets food from people learns to come to people.
+
+Learning from results needs no trainer. A bonnet macaque on a ghat road snatches a bag and finds biscuits. She has been rewarded, and she will snatch again. Because food comes from only some cars, the habit lasts a long time, as the card on now-and-then rewards explains. A monkey who waits for cars is in danger from wheels. A monkey who snatches may bite or be beaten. So every packet thrown from a window is a lesson, and a harmful one. This is why forest departments ask visitors never to feed wild animals. The same goes for trying to train them. A family who wants to train an animal can work with their own dog, led by a grown-up, with rewards and short sessions.
+- e.g. A macaque beside a forest road learns that a car window may open and food may fly out.
+- e.g. A crow who finds scraps on one window ledge returns to that ledge every morning.
+- e.g. Gulls and kites at a beach learn to snatch food from hands, because snatching has worked before.
 
 ## Mostly agreed
 - A body can learn to avoid a food that came before illness, even if the illness came hours later. *How we know:* In 1978 CE, Ilene Bernstein worked with children having chemotherapy. This treatment can cause sickness. Before it, the children were offered an unusual ice cream. Those who felt sick afterwards were later less likely to choose that ice cream.
 - Fish can learn a route by following others, and the route can stay in a group as its members change. *How we know:* In 1997 CE, Kevin Laland and Kerry Williams trained some guppies to swim one of two equally good routes to food. They then swapped trained fish for untrained ones, a few at a time. The new fish learned to follow the route, and the small group kept to it.
 - Even fruit flies learn to avoid a smell linked to a mild shock. *How we know:* In 1985 CE, Tim Tully and William Quinn trained fruit flies in a tube with one smell paired with shocks and another not. The flies later avoided the shocked smell. Flies with changed genes learned less well, which began a long line of work on how learning is built.
+- A nerve cell that fires at one place in a room, and nowhere else, can be recorded in a rat's brain. *How we know:* John O'Keefe first recorded such cells in 1971 CE. Each cell fired when the rat was at one spot. Many laboratories have since found the same in rats, mice, bats and people.
 
 ## How we found out
-**Ivan Pavlov, Edwin Twitmyer, Edward Thorndike, B. F. Skinner, Marian Breland Bailey, Karen Pryor, Edward Tolman, Robert Rescorla and Leon Kamin, 1898 CE to 1984 CE.** For a long time, people thought that learning belonged to the mind, and that the mind could not be measured. Ivan Pavlov was not studying the mind. He was studying digestion, and he won a Nobel Prize in 1904 CE for it. He found that his dogs drooled before the food arrived, which spoiled his measurements. Instead of throwing the results away, he began to count the drops. He showed that a learned link could be measured. In 1902 CE, Edwin Twitmyer had found a similar result with a bell and the knee-jerk reflex, but his report was ignored. Edward Thorndike, in 1898 CE, and B. F. Skinner, in the 1930s CE, showed that rewards shape actions. Later, Edward Tolman, Robert Rescorla and Leon Kamin showed that learning is more than rewards and togetherness, and that surprise counts. Marian Breland Bailey and Karen Pryor turned the science into kind craft for training animals.  
-*What people believed before:* That learning belongs only to the mind and cannot be measured, and later, that learning needs nothing more than a reward.
+**Edward Thorndike, Ivan Pavlov, Edwin Twitmyer, B. F. Skinner, Edward Tolman, Marian Breland and Keller Breland, Robert Rescorla and Leon Kamin, 1898 CE to 1972 CE.** Can learning be measured at all? Around 1890 CE most people would have said no. Learning happened in the mind, and nobody could put a ruler to a mind. This was easy to believe, because the only way to study thinking was to ask people what they thought. In 1898 CE Edward Thorndike timed cats escaping from puzzle boxes, and drew the first graphs of learning. Soon after, Ivan Pavlov, who was studying digestion, found his dogs drooling before food arrived. He did not throw the spoiled results away. He counted the drops. In 1902 CE Edwin Twitmyer found the same kind of link with a bell and the knee jerk, and was ignored. From the 1930s CE, B. F. Skinner showed how rewards shape actions, and many concluded that rewards explain all learning. Then Edward Tolman's unrewarded rats, the Brelands' raccoon, and the surprise tests of Robert Rescorla and Leon Kamin showed that this picture was too small.  
+*What people believed before:* First, that learning belongs to the mind and so cannot be measured. Later, that learning needs nothing more than a reward.
 
 ## Challenging perspectives
 - **Animals learn only through rewards and punishments, and what happens inside them does not matter.** (B. F. Skinner and the behaviourists, from the 1930s CE to the 1950s CE; *rejected*)  
@@ -240,23 +262,26 @@ Reward learning does not need a trainer. A macaque who snatches a bag and finds 
   Against: Rats learned a maze with no reward, and animals solve problems they were not trained on. Brain recordings show cells for places and for surprise. Most scientists now accept that this view is incomplete.
 - **Crows and chimpanzees understand cause and effect in the way people do.** (Some researchers who study clever birds and apes; *debated*)  
   For: Crows make hooks from wire, rooks drop stones into water, and chimpanzees join sticks. These solutions look like understanding.  
-  Against: Crows failed trick versions of the water test, and fast trial and error can look like insight. Others say crows are good at rules, and the rules may be different from our understanding.
+  Against: New Caledonian crows failed the U-shaped tube, where the cause is hidden. Fast trying of practised actions can look like insight. Other researchers say crows may understand in their own way, by rules that differ from ours.
 - **A dog who looks guilty knows she did wrong.** (Many dog owners; *rejected*)  
   For: A dog often looks guilty after she has chewed a shoe, with a low head and tucked tail, and looks that way again next time.  
-  Against: In 2009 CE, Alexandra Horowitz tested dogs. She found that the 'guilty look' appeared mostly when owners scolded, whether or not the dog had done anything wrong. The look is a learned reaction to the owner's mood.
+  Against: In 2009 CE, Alexandra Horowitz tested dogs. She found that the 'guilty look' appeared mostly when owners scolded, whether or not the dog had done anything wrong. So the look seems to be a learned answer to an owner's scolding. What the dog feels at that moment is not known.
+- **Only human beings have culture.** (Many anthropologists and writers of the 1900s CE; *debated*)  
+  For: Human culture builds up over generations, each adding to the last, as in writing, cooking and machines. Nothing like a library has been found among other animals.  
+  Against: Macaques on Koshima and great tits near Oxford keep habits learned from others. So do some whales and chimpanzees. The habits differ from group to group. Many biologists now call these cultures. Whether other animals also build one improvement on another is still tested.
 
 ## Roots
 You played the Clap Game, and you followed the study of signals, rewards and problem-solving. Now we ask what this says about who we are and what the world is.
 
-**Deep truth.** In the Clap Game, the learner did not only listen to the claps. The teacher's eyes also pointed to the answer, and the teacher learned to clap sooner when the learner's feet turned. So who taught whom? Each one changed the other. Learning is a loop between a being and her world. She acts, the world answers, she changes, and the world changes with what she then does.  
-*Habit it breaks:* We picture teaching as a line, with one who gives and one who takes. The Clap Game shows that the teacher was also a learner, and the learner was also a teacher.  
-*Evidence:* With the teacher looking where she liked, the learner usually found the action faster. With the teacher's eyes on the floor, it usually took longer. Teachers often say they clapped sooner when the learner's feet turned.
+**Deep truth.** In the Clap Game the learner did not use the claps alone. The teacher's eyes also pointed to the answer, though the teacher never meant them to. The teacher changed too, and began to clap sooner as the learner's feet turned. So the lesson did not travel one way. Each person was changing the other the whole time.  
+*Habit it breaks:* We picture teaching as a line, with one who gives and one who receives. The game shows a loop: the one called 'teacher' was learning, and the one called 'learner' was teaching.  
+*Evidence:* With the teacher free to look anywhere, the learner usually found the action sooner. With the teacher's eyes on the floor, the search usually took longer. Teachers often report that their claps came sooner as the rounds went on.
 
-- *who am i:* You are made of loops. Everyone who smiled when you spoke, and every sound that came before something, has shaped you. And you have shaped them back.
-- *what is life:* A pigeon, a rat, a crow and an octopus all learn by acting and being answered. Living means being part of a loop of acting and being answered.
-- *what is this world:* A world where nothing repeated could not be learned. That a dog can learn a bell means that bells come before food in a steady way. The world has patterns, and learners find them.
+- *who am i:* Much of what you do was shaped by others: a smile when you first spoke, a sound that came before food. You shaped them in return. A baby's first word changes how the whole house talks. So you are a learner and a teacher at once, in loops you rarely notice.
+- *what is life:* A pigeon, a rat, a crow and an octopus all act, and the world answers, and they change what they do next. Fruit flies and sea slugs do the same. Wherever scientists have looked among animals, living includes this loop of acting and being answered.
+- *what is this world:* A dog can learn a buzzer only because the buzzer reliably comes before food. In a world where nothing repeated, nothing could be learned. So the fact that beings learn tells us one thing about the world: it has patterns that can be found.
 
-A bell comes before food and a dog learns the link. A lever press brings a pellet and a rat learns the habit. A teacher looks at a pot and a learner finds it. Each time, a being acts or senses, the world answers, and both change. Learning can happen because the world repeats itself in patterns, and living beings can notice them. The things of the world are joined in such a way that a learner and what she learns cannot be pulled fully apart. Consciousness is the ground from which learner and lesson both arise, and the loop is that ground learning about itself. Many scientists would say this last step goes beyond the evidence, and their view is below.
+A buzzer comes before food, and a dog learns the link. A lever press brings a pellet, and a rat learns the habit. A teacher glances at a pot, and a learner finds it. Each time a being acts or senses, the world answers, and both are changed. So a learner and what she learns from cannot be fully pulled apart. Consciousness is the ground from which learner and lesson both arise, and each loop of learning is that ground coming to know itself. Many scientists would say this last step goes beyond the evidence, and their view is given below.
 
 - **Dhammapada, verses 1 and 2:** Mind comes before all things. If someone speaks or acts with a troubled mind, suffering follows, like the wheel follows the foot of the ox. If someone speaks or acts with a clear mind, happiness follows, like a shadow that never leaves. (In the lesson, results follow actions and change what is done next. The Dhammapada says the same of a human life: actions bring results that follow them, and shape the mind that acts.)
 - **Bhagavad Gita 2.47:** You have a right to your action, and not to its fruits. Do not let the fruits be your reason for acting, and do not be attached to inaction. (Science finds that rewards pull on actions strongly, in rats, pigeons and people. The Gita invites a person to notice that pull and to act with care about what she does.)
@@ -277,8 +302,9 @@ A bell comes before food and a dog learns the link. A lever press brings a pelle
 - *deep:* A horse called Hans answered sums by reading tiny signs from the people who asked him. Who was teaching whom? (hint: Think about the people who gave the signs without knowing, and how each side changed.)
 - *deep:* A crow and a child solve the same puzzle by different routes. Did they solve the same problem? (hint: Compare what each was able to see, try and remember.)
 - *big:* A raccoon rubs coins together instead of dropping them in the box, though it costs her food. Is she making a mistake, or following something older than the box? (hint: Think about what raccoons do with food in the wild, and what the coin looks like to her.)
-- *deep:* Most of an octopus's nerve cells are in her arms. If an arm solves a problem, who has solved it? (hint: Think about whether the answer needs one place that decides, or can come from many places together.)
+- *deep:* About two-thirds of an octopus's nerve cells are in the arms. If an arm solves a problem, who has solved it? (hint: Think about whether solving needs one place that decides, or can come from many places working together.)
 - *big:* We should not feed wild monkeys, because they learn to expect it. What else do other animals learn from us without our meaning to teach? (hint: Think about crows near a market, stray dogs near a school, or pigeons near a temple.)
+- *big:* Rats learned a maze for ten days and showed nothing. How much have you learned that nobody, including you, has yet seen? (hint: Think of a place, a song or a skill you only found out you knew when you needed it.)
 
 ## Story: Who Is Teaching Whom?
 *A made-up story set in a school in Mysuru. The children and teacher are imagined. The science is real: a horse called Clever Hans, in Berlin, was shown by Oskar Pfungst in 1907 CE to be reading tiny movements of the people who asked him questions. The Clap Game is a real way to show shaping.*
@@ -305,7 +331,7 @@ Imran looked at his feet. 'Her eyes,' he said. 'After a while I stopped listenin
 
 The courtyard went quiet for a moment. Then everyone laughed.
 
-Shanta madam told them about a horse. 'In Berlin, in 1907, a horse called Clever Hans seemed to do sums. His owner asked, 'What is four plus three?' and Hans tapped his hoof seven times and stopped. A man named Oskar Pfungst tested him. When nobody who knew the answer stood where Hans could see them, Hans failed. He was not cheating. He had learned to read tiny movements, such as a nod or a change in how someone held their head, which came as he reached the right number. The people did not know they were teaching.'
+Shanta madam told them about a horse. 'In Berlin, more than a hundred years ago, a horse called Clever Hans seemed to do sums. His owner asked, 'What is four plus three?' and Hans tapped his hoof seven times and stopped. A man named Oskar Pfungst tested him. When nobody who knew the answer stood where Hans could see them, Hans failed. Hans was not cheating. He had learned to read tiny movements, such as a nod or a change in how someone held their head, which came as he reached the right number. The people did not know they were teaching.'
 
 'So Imran is Hans,' said a boy named Joseph.
 
@@ -315,7 +341,9 @@ Divya left the courtyard. The others chose a new action: pick up the chalk box. 
 
 'Divya went quiet when the claps stopped,' said Shanta madam. 'Then she came back. That is a very old thing in learning: a habit that fades can come back.'
 
-Imran put up his hand. 'I did not do it for the claps,' he said. 'I just wanted to find the pot. The claps helped, but I would have kept going without them.' 'That is another old finding,' said Shanta madam. 'In 1930, rats in a maze learned the whole maze even when nobody rewarded them. They showed it later, when food appeared at the end.'
+Imran put up his hand. 'I did not do it for the claps,' he said. 'I just wanted to find the pot. The claps helped, but I would have kept going without them.'
+
+'That is another old finding,' said Shanta madam. 'Long ago, rats in a maze learned the whole maze even when nobody rewarded them. They showed it later, when food appeared at the end.'
 
 'And what did you learn, Meera?' asked Joseph.
 
@@ -325,7 +353,13 @@ Meera thought. 'That I clap sooner when their feet turn. I was learning too.'
 
 Nobody answered. Then Joseph said, 'My neighbour's dog sits for a biscuit. But the biscuit also teaches my neighbour to carry biscuits.' Everybody groaned, and everybody laughed.
 
-Shanta madam pointed at a crow on the school wall. 'And what is that crow learning from us right now?' 'That the bell means the canteen is open,' said Joseph. 'And that nobody should feed her,' said Meera firmly, 'or she will wait at our gate every day.' 'Good,' said Shanta madam. 'We watch. We do not teach wild animals to expect us.'
+Shanta madam pointed at a crow on the school wall. 'And what is that crow learning from us right now?'
+
+'That the bell means the canteen is open,' said Joseph.
+
+'And nobody should feed her,' said Meera firmly, 'or she will wait at our gate every day.'
+
+'Good,' said Shanta madam. 'We watch. We do not teach wild animals to expect us.'
 
 The neem tree dropped a few leaves on the quiet courtyard, one by one. Meera looked at the water pot, and at the empty shelf beside it, and then at her own hands, which were still ready to clap.
 
@@ -529,14 +563,15 @@ The neem tree dropped a few leaves on the quiet courtyard, one by one. Meera loo
 11. (mcq) A child watches someone turn a tap, then finds her own way to turn it. Which kind of copying is this?  
    Options: Copying the move / Copying the result / Going where others go / An inborn reflex  
    **Answer:** Copying the result. *Why:* She copied the result, water from the tap, and found her own way to get it.
-12. (truefalse) In the Clap Game, the learner uses only the claps.  
-   **Answer:** False. *Why:* False. Learners also use the teacher's eyes, speed and face.
+12. (mcq) A trained raccoon rubs two coins together and loses her food. What does this show?  
+   Options: Raccoons cannot learn from food / Rewards never work / The coins were too heavy / Her own natural habit can beat a reward  
+   **Answer:** Her own natural habit can beat a reward. *Why:* Rewards do not write on a blank body. A trained animal can slip back into the habits of her kind. This is called instinctive drift.
 13. (count) A rat presses a lever 24 times and gets food 6 times. What fraction of presses were rewarded?  
    **Answer:** 1/4. *Why:* 6 ÷ 24 = 1/4.
 14. (write) In your Clap Game, how did the learner's time change when the teacher looked at the floor? Say what you saw.  
    **Answer:** Answers vary. Usually the time was longer, because the learner lost a signal from the teacher's eyes.. *Why:* A longer time with eyes on the floor suggests the learner used the teacher's gaze.
-15. (odd) Which is the odd one out? A clap, a click, a whistle, a biscuit.  
-   **Answer:** A biscuit, because it is the reward. The others are signals.. *Why:* A signal comes before or marks the action. The biscuit comes after.
+15. (truefalse) A child who gets taller over a year has learned to be taller.  
+   **Answer:** False. *Why:* False. Growing needs no experience. Learning is a lasting change brought about by experience.
 ### Limits, copying and problem-solving (stretch) (stretch, 15 questions)
 1. (mcq) A puppy first comes to any sharp call and later only to her own name. Which two words fit, in order?  
    Options: Discrimination, then generalisation / Generalisation, then discrimination / Extinction, then recovery / Shaping, then insight  
@@ -563,13 +598,13 @@ The neem tree dropped a few leaves on the quiet courtyard, one by one. Meera loo
    **Answer:** Answers vary. A good answer names both dangers and says tests can help.. *Why:* Over-reading and under-reading are both mistakes. A new test can help to tell them apart.
 11. (count) A dog is rewarded for 1 of every 4 sits. After 40 sits, how many rewards has she earned?  
    **Answer:** 10. *Why:* 40 ÷ 4 = 10.
-12. (fill) A result that makes the action before it more likely is called ____.  
-   **Answer:** ['reinforcement', 'a reward']. *Why:* Reinforcement ties an action to its result.
+12. (fill) Learning what a signal predicts is called ____ conditioning.  
+   **Answer:** ['classical']. *Why:* Classical conditioning is learning that one thing comes before another. Learning from results is operant conditioning.
 13. (mcq) In Round B of the Clap Game the learner is usually slower. What is the best explanation?  
    Options: The claps are quieter / The room is bigger / The learner loses a signal from the teacher's eyes / The teacher forgot the target  
    **Answer:** The learner loses a signal from the teacher's eyes. *Why:* In Round A, eyes gave away the target. In Round B, only claps remain.
-14. (truefalse) Rats can learn a maze only if they are rewarded with food each time.  
-   **Answer:** False. *Why:* False. They can learn it with no reward and show it later.
+14. (truefalse) Tiredness that goes after a rest counts as learning.  
+   **Answer:** False. *Why:* False. Learning is a lasting change brought about by experience, and tiredness is gone after a rest.
 15. (draw) Draw a graph: time across, habit strength up. Show two lines after rewards stop, 'every time' and 'sometimes'.  
    **Answer:** Two falling lines. The 'every time' line falls fast and the 'sometimes' line falls slowly.. *Why:* A habit that was rewarded now and then lasts longer after rewards stop.
 ### Faulty claims and open questions (challenge) (challenge, 15 questions)
@@ -590,8 +625,8 @@ The neem tree dropped a few leaves on the quiet courtyard, one by one. Meera loo
    **Answer:** Fear can cause stress and make an animal hide from the teacher. Rewarding the right action is a way without fear.. *Why:* Reward-based training is advised by many veterinary behaviour groups.
 7. (perspective) Did chance rewards teach pigeons a 'superstition'?  
    **Answer:** Answers vary. A good answer says both fit some facts and suggests a new test, such as a different timing.. *Why:* Scientists still argue, and the debate is a good example of how a fact is read in two ways.
-8. (count) A rat is rewarded about 1 in 5 presses. How many rewards would you expect after 150 presses?  
-   **Answer:** 30. *Why:* 150 ÷ 5 = 30.
+8. (sort) Did each being learn a signal, or learn from a result of her own action?  
+   **Answer:** A street dog keeps away from a man who once threw a stone at her → Signal learned; A crow tips a bin lid more often because scraps followed → Result learned; A cat rubs against legs until she is fed → Result learned; A cat runs to the kitchen at the sound of a tin opening → Signal learned. *Why:* In signal learning, one thing comes before another. In result learning, the being's own action brings the result.
 9. (mcq) In a Clap Game, Round A took 2 minutes and Round B took 4, with a different target. What can we conclude?  
    Options: Eyes may have helped, but one learner cannot prove it / Eyes did the whole job / Claps are useless / Round B was too easy  
    **Answer:** Eyes may have helped, but one learner cannot prove it. *Why:* Different targets and one learner mean the result is only a hint.
@@ -605,8 +640,8 @@ The neem tree dropped a few leaves on the quiet courtyard, one by one. Meera loo
    **Answer:** True. *Why:* True. Food after an action rewards the action.
 14. (write) Write one question about animal learning that nobody can answer yet. How could someone test it?  
    **Answer:** Examples: does a crow understand why stones raise water? A new puzzle could test it.. *Why:* A good question can be tested with a fair puzzle or experiment.
-15. (order) Put the Clap Game in order.  
-   **Answer:** ['Learner leaves the room, teacher and assistant choose a target', 'Learner returns and moves', 'Teacher claps when the learner moves closer', 'Learner touches the target and the time is written']. *Why:* Each step depends on the one before, as in any fair test.
+15. (write) A child grows taller and a dog rests after a run. Why is neither of these learning?  
+   **Answer:** Growth needs no experience, and tiredness goes after a rest. Learning is a lasting change brought about by experience.. *Why:* Learning is a lasting change in what a being does, brought about by experience.
 
 ## Videos
 - **Learned Behaviours in Animals** (Next Generation Science, 4 min) id `DMQwgHaQ0vI`: To see that many animal behaviours are learned, not born knowing. *Check:* Found by search: "Learned Behaviours in Animals" by Next Generation Science, 4 minutes, 18 seconds. Judged by title, channel and length; the description was not read.
@@ -614,46 +649,40 @@ The neem tree dropped a few leaves on the quiet courtyard, one by one. Meera loo
 - **Reward-based training with a click** (to be chosen: a veterinary behaviour group or TED-Ed, 5 min) id `to find`: To see how a click marks the right action in shaping. *Check:* Check that the film shows reward-based training only and no harsh methods.
 
 ## Quiz
-1. (mcq) A school bell rings before the canteen opens. Soon children feel hungry when it rings. What kind of learning is this?  
+1. (mcq) Which one of these is learning?  
+   Options: A kitten's legs grow longer / A tired dog lies down after a long run / A cat who now sleeps through the night trains / A calf's horns begin to show  
+   **Answer:** A cat who now sleeps through the night trains. *Why:* Learning is a lasting change brought about by experience. Growth needs no experience, and tiredness goes after a rest.
+2. (mcq) A school bell rings before the canteen opens. Soon children feel hungry when it rings. What kind of learning is this?  
    Options: Learning by being rewarded for an action / Learning a signal that comes before food / Copying a friend's move / Solving a problem by insight  
    **Answer:** Learning a signal that comes before food. *Why:* The bell came before food many times, so the body responds to the bell. No action earned the food.
-2. (mcq) A crow tips a loose bin lid and finds scraps. She now tips lids more often. What kind of learning is this?  
+3. (mcq) A crow tips a loose bin lid and finds scraps. She now tips lids more often. What kind of learning is this?  
    Options: Learning a signal that comes before food / Learning by copying a friend's move / Learning with no result at all / Learning from a reward after her own action  
    **Answer:** Learning from a reward after her own action. *Why:* Her own action led to scraps, so she repeats the action. That is reward learning.
-3. (mcq) A bell rings at random times, and food comes at other random times. What will a dog learn about the bell?  
+4. (mcq) A bell rings at random times, and food comes at other random times. What will a dog learn about the bell?  
    Options: Little, because the bell does not predict food / That the bell means food / That the bell means danger / That food makes bells ring  
    **Answer:** Little, because the bell does not predict food. *Why:* A signal is learned when it predicts something. If the bell is no use for guessing when food comes, the dog learns little about the bell.
-4. (mcq) A cat knows the tin means food. A new smell always comes with the tin. Why might she ignore the smell?  
+5. (mcq) A cat knows the tin means food. A new smell always comes with the tin. Why might she ignore the smell?  
    Options: Cats cannot smell new things / She is too full to learn / The smell adds no news after the tin / Smells cannot be signals  
    **Answer:** The smell adds no news after the tin. *Why:* Learning follows surprise. If another cue already predicts the result, a second cue is mostly ignored.
-5. (mcq) How would you teach a young dog to spin in a circle?  
+6. (mcq) How would you teach a young dog to spin in a circle?  
    Options: Wait until she spins by chance / Scold her until she spins / Reward her only for a full circle / Reward each small turn that goes the right way  
    **Answer:** Reward each small turn that goes the right way. *Why:* Shaping builds a new action from small rewarded steps. Waiting may take forever, and fear has costs.
-6. (mcq) Child A gets a sweet for every press, child B only now and then. The sweets stop. Who presses longer?  
+7. (mcq) Child A gets a sweet for every press, child B only now and then. The sweets stop. Who presses longer?  
    Options: The one who got a sweet every press / The one who got sweets now and then / Neither, because the button is broken / Both stop at the same time  
    **Answer:** The one who got sweets now and then. *Why:* A reward that comes now and then, at times that cannot be predicted, keeps a habit going the longest. The child who always got a sweet notices the change at once.
-7. (mcq) A dog is rewarded for carrying a toy to a box, but keeps shaking it as if she had caught prey. What does this show?  
+8. (mcq) A dog is rewarded for carrying a toy to a box, but keeps shaking it like prey. What does this show?  
    Options: The reward was too big / Dogs cannot learn from rewards / A body's own habits can pull against a reward / She is bored of the toy  
    **Answer:** A body's own habits can pull against a reward. *Why:* Rewards do not write on a blank body. A trained animal may return to her natural habits.
-8. (mcq) Mice wander a maze 10 days with no food. Once food appears, they soon match mice fed from day 1. What does this suggest?  
+9. (mcq) Rats wander a maze 10 days with no food. When food appears, they soon match rats fed from day 1. What does this suggest?  
    Options: They had learned the maze before food appeared / Food makes mice smarter at once / They learned the maze only on day 12 / They ran by luck  
    **Answer:** They had learned the maze before food appeared. *Why:* Learning can happen without a reward and show up when it pays. This is called latent learning.
-9. (mcq) A crow lands at a bin where others feed, then finds her own way in. Which kind of copying is this?  
+10. (mcq) A crow lands at a bin where others feed, then finds her own way in. Which kind of copying is this?  
    Options: Copying the move / Not copying at all / Copying the result / Going where others go  
    **Answer:** Going where others go. *Why:* She was drawn to the place. She then found her own method, so she did not copy the move.
-10. (mcq) A child sees a cousin tap a lock three times and turn the knob, and copies each step. Which copying is this?  
-   Options: Going where others go / Copying the move / Insight / Copying only the result  
-   **Answer:** Copying the move. *Why:* Imitation means copying the move itself, step by step.
-11. (mcq) A crow raises a worm by dropping stones, then keeps dropping stones in a trick tube where they do nothing. Why do scientists still argue about her understanding?  
-   Options: She may follow a rule that works, without seeing why / She plainly understands everything / Crows cannot learn anything / The worm was too heavy  
+11. (mcq) A crow raises a worm by dropping stones, then drops stones in a trick tube where they do nothing. Why do scientists still argue?  
+   Options: She plainly understands everything / She may follow a rule that works, without seeing why / Crows cannot learn anything / The worm was too heavy  
    **Answer:** She may follow a rule that works, without seeing why. *Why:* A rule that works in many cases looks like understanding. The trick tube tests the difference.
-12. (mcq) In a Clap Game, the learner always walks to where the teacher is looking. What should the teacher change?  
-   Options: Clap more loudly / Look at the learner's feet only / Talk quietly / Keep her eyes on one mark on the floor  
-   **Answer:** Keep her eyes on one mark on the floor. *Why:* Eyes are a signal the teacher gives without meaning to. A fixed gaze takes that signal away.
-13. (mcq) In a Clap Game, the teacher notices she claps sooner when the learner's feet turn. What does this show?  
-   Options: The teacher is cheating / Only the learner learns / The teacher is learning too, so each changes the other / Claps cannot teach  
-   **Answer:** The teacher is learning too, so each changes the other. *Why:* Teaching and learning form a loop. The learner's moves shape the teacher's claps, and the claps shape the learner's moves.
-14. (mcq) A visitor tosses biscuits to wild monkeys from a car. What does a monkey learn from this?  
+12. (mcq) A visitor tosses biscuits to wild monkeys from a car. What does a monkey learn from this?  
    Options: That cars may bring food, so she waits near roads / That biscuits are bad for her / That visitors want her to stay away / Nothing, because she is wild  
    **Answer:** That cars may bring food, so she waits near roads. *Why:* Any food after an action rewards the action. Monkeys who wait beside roads can be hurt.
 
@@ -672,16 +701,19 @@ The neem tree dropped a few leaves on the quiet courtyard, one by one. Meera loo
 - Watch a street dog near a tea stall. Notice whether she waits at a certain spot. Keep your distance and do not feed or call her.
 
 ## Open questions
-- **Do animals who solve problems understand why their solutions work?** Tests that change the problem give mixed results, and fast trial and error can look like insight. A test that cleanly separates the two has not yet been found.
+- **Do animals who solve problems understand why their solutions work?** Tests that change the problem give mixed results. Crows passed some versions of the water test and failed the U-shaped tube. Fast trying can look like insight, and no test yet separates the two cleanly.
 - **What does a reward feel like inside a rat, a bee or a crow?** Scientists can measure actions and brain cells, and see signs of liking and wanting. Nobody can yet say what, if anything, it is like for the animal.
 - **How does a brain decide which links are worth keeping?** Surprise seems to matter, and dopamine is involved. How the many signals are combined, and what stops a brain from keeping everything, is not known.
 - **Why do some links form in one try, and others never form?** A taste link can form after one bad meal, while a sound or a light linked to illness forms much less easily. Why bodies are ready for some links more than others is explained only in part.
+- **Do other animals build improvements on top of copied habits, as people do?** Traditions such as potato washing are well shown. Do non-human animals also improve a habit step by step over generations? This has been claimed for a few cases, such as the tools of New Caledonian crows. The claim is not settled.
 
 ## Questions to ask kids
 - What sound or smell makes you feel hungry before any food arrives? How do you think you learned it?
 - Have you ever kept trying something because it worked just once? What was it?
 - Who has taught you something without meaning to?
 - If you were the teacher in the Clap Game, what would you do to give nothing away?
+- Have you ever wanted something badly and found it less nice than you hoped? What might that tell scientists about wanting and liking?
+- Why is it fairer to test a crow with a puzzle that has changed than with one she has already solved?
 
 ## Jokes
 - What do you call a dog who drools whenever a bell rings? *Well trained, and a little damp.*
@@ -758,3 +790,7 @@ Every Creature Has a Way (sci.animal-behaviour.L5): Topic-level song
 - Tully, T., Quinn, W. G. (1985). Classical conditioning and retention in normal and mutant Drosophila melanogaster. Journal of Comparative Physiology A, 157.
 - Horowitz, A. (2009). Disambiguating the 'guilty look': salient prompts to a familiar dog behaviour. Behavioural Processes, 81.
 - Dhammapada verses 1 and 2. Bhagavad Gita 2.47. Tao Te Ching 17. Tattvartha Sutra chapter 2.
+- Kawai, M. (1965). Newly-acquired pre-cultural behavior of the natural troop of Japanese monkeys on Koshima islet. Primates, 6.
+- Galef, B. G. (1990). The question of animal culture. Human Nature, 3 (printed 1992).
+- Aplin, L. M. et al. (2015). Experimentally induced innovations lead to persistent culture via conformity in wild birds. Nature, 518 (online December 2014).
+- Sherry, D. F., Galef, B. G. (1984). Cultural transmission without imitation: milk bottle opening by birds. Animal Behaviour, 32.

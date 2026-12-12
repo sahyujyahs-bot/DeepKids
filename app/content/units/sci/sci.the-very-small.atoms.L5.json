@@ -1083,8 +1083,8 @@
   {
    "term": "Nanometre",
    "meaning": "A nanometre is one billionth of a metre, or a millionth of a millimetre.",
-   "example": "Red light has a wavelength of about 656 nanometres.",
-   "art": "A simple labelled picture for the word 'Nanometre': Red light has a wavelength of about 656 nanometres."
+   "example": "Red light from hydrogen has a wavelength of 656 nanometres.",
+   "art": "A simple labelled picture for the word 'Nanometre': Red light from hydrogen has a wavelength of 656 nanometres."
   },
   {
    "term": "Wavelength",
@@ -1163,7 +1163,7 @@
    "record": "Fill in the table for all ten atoms, gold and the sodium ion. Then write the hall length, the proton width and the hair width. Write one sentence each for what you think, what you saw and why.",
    "materials": [
     {
-     "item": "about 300 beads in three colours (about 85 red, 125 white and 85 black), or dried rajma, rice grains and kala chana, or paper dots",
+     "item": "300 or so beads in three colours (85 red, 125 white and 85 black), or dried rajma, rice grains and kala chana, or paper dots",
      "qty": 1,
      "buy": "b-beads"
     },
@@ -1301,7 +1301,7 @@
     {
      "id": "s6",
      "mins": 3,
-     "do": "Measure the length of your longest room or a corridor with a tape. Aim for about 8 metres, or use what you have. Write the length in millimetres. Divide it by 100,000 on a calculator. This is the width of a proton if the whole hydrogen atom is stretched across that length.",
+     "do": "Measure the length of your longest room or a corridor with a tape. Aim for about 8 metres, or use what you have. Write the length in millimetres. Divide it by 1 lakh (100,000) on a calculator. This is the width of a proton if the whole hydrogen atom is stretched across that length.",
      "say": "A hydrogen atom is about 100,000 times wider than its proton. Stretch the atom across this hall. Divide the length in millimetres by 100,000 to get the width of the proton.",
      "kid": "Measure the hall in millimetres. Divide by 100,000. That is the width of the proton.",
      "adult": false,

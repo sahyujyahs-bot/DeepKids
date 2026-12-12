@@ -821,7 +821,7 @@
    "Morgan's canon"
   ]
  },
- "cards_mins": 15,
+ "cards_mins": 25,
  "terms": [
   {
    "term": "Learning",
@@ -830,16 +830,16 @@
    "art": "A crow on a wall near a school gate with a bell above it."
   },
   {
+   "term": "Experience",
+   "meaning": "Everything that happens to a being in her own life: what she sees, hears, tries and feels.",
+   "example": "A puppy who has been fed at the sound of a tin has that experience.",
+   "art": "A puppy near a biscuit tin with sound lines."
+  },
+  {
    "term": "Signal",
    "meaning": "Anything that comes before something important, so that a being can learn to expect it.",
    "example": "The sizzle of a tadka is a signal that food is coming.",
    "art": "A pan with oil and mustard seeds sizzling, with sound lines."
-  },
-  {
-   "term": "Conditioning",
-   "meaning": "A learned link between two things, or between an action and its result.",
-   "example": "A dog who drools at a bell has been conditioned to the bell.",
-   "art": "A dog at a table with a small bell and a bowl."
   },
   {
    "term": "Classical conditioning",
@@ -878,12 +878,6 @@
    "art": "Four pictures of a dog turning a little more each time."
   },
   {
-   "term": "Schedule of reinforcement",
-   "meaning": "The rule for when a reward comes: every time, every few tries, or at times nobody can predict.",
-   "example": "A phone that only sometimes shows a new message.",
-   "art": "A phone with a message icon appearing now and then."
-  },
-  {
    "term": "Extinction",
    "meaning": "The fading of a learned response when the signal no longer comes before the result.",
    "example": "A dog hardly drools at a bell after many bells with no food.",
@@ -908,22 +902,10 @@
    "art": "A puppy turning her head at one voice and not at another."
   },
   {
-   "term": "Prediction",
-   "meaning": "A guess about what will come next, based on what has come before.",
-   "example": "A dog who hears the tin open predicts a biscuit.",
-   "art": "A dog's ears up near a biscuit tin."
-  },
-  {
    "term": "Surprise",
    "meaning": "The gap between what a being expected and what happened. Learning follows surprise.",
    "example": "A siren at an odd hour makes you look up, though the noon siren does not.",
    "art": "A child looking up at a siren from a window."
-  },
-  {
-   "term": "Blocking",
-   "meaning": "When a new signal is ignored because another signal already predicts the result.",
-   "example": "A cat who knows the tin means food ignores a new light that comes with the tin.",
-   "art": "A cat looking at a tin and ignoring a lamp."
   },
   {
    "term": "Dopamine",
@@ -986,12 +968,6 @@
    "art": "A chimpanzee holding two poles toward hanging fruit."
   },
   {
-   "term": "Aversive training",
-   "meaning": "Training that uses fear or pain to stop the wrong thing.",
-   "example": "Shouting loudly at a dog who runs off.",
-   "art": "A person raising a hand at a cringing dog."
-  },
-  {
    "term": "Clicker",
    "meaning": "A small tool that makes a click, used to mark the exact moment an animal does the right thing.",
    "example": "A click marks the moment a dog touches the door handle.",
@@ -1016,10 +992,46 @@
    "art": "A child brushing her teeth at a basin."
   },
   {
-   "term": "Trainer",
-   "meaning": "A person who teaches an animal a new action.",
-   "example": "A trainer rewards a dog for each small step.",
-   "art": "A woman with a dog and a treat pouch."
+   "term": "Predict",
+   "meaning": "To tell beforehand what will come next. A signal predicts something when it comes before it.",
+   "example": "A dog who hears the tin open predicts a biscuit.",
+   "art": "A dog's ears up near a biscuit tin."
+  },
+  {
+   "term": "Schedule",
+   "meaning": "The rule for when a reward comes: every time, only sometimes, or at times nobody can predict.",
+   "example": "A phone that only sometimes shows a new message.",
+   "art": "A phone with a message icon appearing now and then."
+  },
+  {
+   "term": "Superstition",
+   "meaning": "A habit kept up because of a chance link between an action and a good result.",
+   "example": "A bowler who wears the same cap in every match after one good day.",
+   "art": "A cricketer in a lucky cap."
+  },
+  {
+   "term": "Tradition",
+   "meaning": "A habit that members of a group learn from one another and that lasts after its first users are gone.",
+   "example": "Macaques on Koshima island washing sweet potatoes in a stream.",
+   "art": "A macaque washing a potato in a stream, with young watching."
+  },
+  {
+   "term": "Culture",
+   "meaning": "The traditions of a group. Many scientists use the word for animals as well as people.",
+   "example": "Great tits in one wood slide a puzzle door left, and in another wood they slide it right.",
+   "art": "Two woods, each with a bird opening a box in a different way."
+  },
+  {
+   "term": "Morgan's canon",
+   "meaning": "A rule: explain an action by the simplest process in the mind that fits the facts.",
+   "example": "Clever Hans seemed to do sums, but he was reading tiny movements of people's heads.",
+   "art": "A horse tapping a hoof while people watch."
+  },
+  {
+   "term": "Anthropodenial",
+   "meaning": "Frans de Waal's word for refusing to see minds in other animals where the facts point to them.",
+   "example": "Saying a crow cannot possibly plan, without testing her.",
+   "art": "A scientist covering her eyes while a crow solves a puzzle."
   }
  ],
  "games": [
@@ -1851,7 +1863,7 @@
      ],
      "a": 2,
      "why": "The fridge door came before food many times, so the cat now responds to the door.",
-     "outcome": 0
+     "outcome": 1
     },
     {
      "t": "fill",
@@ -1860,7 +1872,7 @@
       "operant"
      ],
      "why": "Operant conditioning is learning from the results of one's own action. Signal learning is classical conditioning.",
-     "outcome": 0
+     "outcome": 1
     },
     {
      "t": "sort",
@@ -1889,14 +1901,14 @@
      ],
      "a": "as given",
      "why": "In signal learning, something comes before the result. In reward learning, the action comes first and the result follows.",
-     "outcome": 0
+     "outcome": 1
     },
     {
      "t": "truefalse",
      "p": "A signal is learned whenever it happens together with the result, however often it also happens alone.",
      "a": false,
      "why": "False. A signal must predict the result. If it happens as often alone, it tells the learner nothing.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "mcq",
@@ -1909,7 +1921,7 @@
      ],
      "a": 0,
      "why": "A good signal comes before the result and is not common on its own.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "match",
@@ -1934,7 +1946,7 @@
      ],
      "a": "pairs as given",
      "why": "These four words describe how learned links start, grow and fade.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "order",
@@ -1946,7 +1958,7 @@
       "Reward a nose touch on it"
      ],
      "why": "Each step is closer to the whole action, so the trainer rewards the next step only after the last is easy.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "write",
@@ -1954,14 +1966,14 @@
      "lines": 2,
      "a": "At first every reward helps the new action start. Later, rewards that come sometimes keep the habit going longest.",
      "why": "Early rewards build the habit, and later rewards that cannot be predicted make it last.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "draw",
      "p": "Draw the Clap Game: the learner, the teacher, the target and the claps. Show where the teacher looks.",
      "a": "A learner walking, a teacher clapping with arrows showing where she looks, and a target on a shelf.",
      "why": "The picture shows that eyes are a signal too.",
-     "outcome": 6
+     "outcome": 7
     },
     {
      "t": "perspective",
@@ -1979,7 +1991,7 @@
      "ask": "Which do you agree with more, and what test would help?",
      "a": "Answers vary. A strong answer says both fit the facts so far and suggests a new puzzle that breaks the rule.",
      "why": "Both readings fit the facts so far, and a new test is needed to tell them apart.",
-     "outcome": 5
+     "outcome": 6
     },
     {
      "t": "mcq",
@@ -1992,21 +2004,27 @@
      ],
      "a": 1,
      "why": "She copied the result, water from the tap, and found her own way to get it.",
-     "outcome": 4
+     "outcome": 5
     },
     {
-     "t": "truefalse",
-     "p": "In the Clap Game, the learner uses only the claps.",
-     "a": false,
-     "why": "False. Learners also use the teacher's eyes, speed and face.",
-     "outcome": 6
+     "t": "mcq",
+     "p": "A trained raccoon rubs two coins together and loses her food. What does this show?",
+     "opts": [
+      "Raccoons cannot learn from food",
+      "Rewards never work",
+      "The coins were too heavy",
+      "Her own natural habit can beat a reward"
+     ],
+     "a": 3,
+     "why": "Rewards do not write on a blank body. A trained animal can slip back into the habits of her kind. This is called instinctive drift.",
+     "outcome": 4
     },
     {
      "t": "count",
      "p": "A rat presses a lever 24 times and gets food 6 times. What fraction of presses were rewarded?",
      "a": "1/4",
      "why": "6 ÷ 24 = 1/4.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "write",
@@ -2014,13 +2032,13 @@
      "lines": 2,
      "a": "Answers vary. Usually the time was longer, because the learner lost a signal from the teacher's eyes.",
      "why": "A longer time with eyes on the floor suggests the learner used the teacher's gaze.",
-     "outcome": 6
+     "outcome": 7
     },
     {
-     "t": "odd",
-     "p": "Which is the odd one out? A clap, a click, a whistle, a biscuit.",
-     "a": "A biscuit, because it is the reward. The others are signals.",
-     "why": "A signal comes before or marks the action. The biscuit comes after.",
+     "t": "truefalse",
+     "p": "A child who gets taller over a year has learned to be taller.",
+     "a": false,
+     "why": "False. Growing needs no experience. Learning is a lasting change brought about by experience.",
      "outcome": 0
     }
    ]
@@ -2042,7 +2060,7 @@
      ],
      "a": 1,
      "why": "A learned signal starts wide and then becomes narrow.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "mcq",
@@ -2055,14 +2073,14 @@
      ],
      "a": 0,
      "why": "Spontaneous recovery shows that fading is not erasing.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "truefalse",
      "p": "A second signal added to a signal that already predicts the result is usually learned fast.",
      "a": false,
      "why": "False. It is mostly ignored, because it adds no news.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "write",
@@ -2070,7 +2088,7 @@
      "lines": 2,
      "a": "Her own natural habit of shaking prey pulls against the training.",
      "why": "A body brings its own habits, and they can beat the reward.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "sort",
@@ -2100,7 +2118,7 @@
      ],
      "a": "as given",
      "why": "Place copying draws a being to a spot. Result copying aims at the same result. Move copying repeats the steps.",
-     "outcome": 4
+     "outcome": 5
     },
     {
      "t": "match",
@@ -2125,7 +2143,7 @@
      ],
      "a": "pairs as given",
      "why": "These four words name limits and surprises in learning.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "order",
@@ -2137,7 +2155,7 @@
       "See drool at the bell"
      ],
      "why": "The signal must come before the food many times. Then the bell alone shows the link.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "mcq",
@@ -2150,7 +2168,7 @@
      ],
      "a": 3,
      "why": "A reward that cannot be predicted keeps a habit going the longest.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "write",
@@ -2158,7 +2176,7 @@
      "lines": 2,
      "a": "She may not see why dropping stones works, or she may follow a rule that works in most tubes.",
      "why": "Both readings fit the fact that she failed.",
-     "outcome": 5
+     "outcome": 6
     },
     {
      "t": "perspective",
@@ -2176,24 +2194,23 @@
      "ask": "Which danger worries you more?",
      "a": "Answers vary. A good answer names both dangers and says tests can help.",
      "why": "Over-reading and under-reading are both mistakes. A new test can help to tell them apart.",
-     "outcome": 5
+     "outcome": 6
     },
     {
      "t": "count",
      "p": "A dog is rewarded for 1 of every 4 sits. After 40 sits, how many rewards has she earned?",
      "a": "10",
      "why": "40 ÷ 4 = 10.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "fill",
-     "p": "A result that makes the action before it more likely is called ____.",
+     "p": "Learning what a signal predicts is called ____ conditioning.",
      "a": [
-      "reinforcement",
-      "a reward"
+      "classical"
      ],
-     "why": "Reinforcement ties an action to its result.",
-     "outcome": 0
+     "why": "Classical conditioning is learning that one thing comes before another. Learning from results is operant conditioning.",
+     "outcome": 1
     },
     {
      "t": "mcq",
@@ -2206,21 +2223,21 @@
      ],
      "a": 2,
      "why": "In Round A, eyes gave away the target. In Round B, only claps remain.",
-     "outcome": 6
+     "outcome": 7
     },
     {
      "t": "truefalse",
-     "p": "Rats can learn a maze only if they are rewarded with food each time.",
+     "p": "Tiredness that goes after a rest counts as learning.",
      "a": false,
-     "why": "False. They can learn it with no reward and show it later.",
-     "outcome": 3
+     "why": "False. Learning is a lasting change brought about by experience, and tiredness is gone after a rest.",
+     "outcome": 0
     },
     {
      "t": "draw",
      "p": "Draw a graph: time across, habit strength up. Show two lines after rewards stop, 'every time' and 'sometimes'.",
      "a": "Two falling lines. The 'every time' line falls fast and the 'sometimes' line falls slowly.",
      "why": "A habit that was rewarded now and then lasts longer after rewards stop.",
-     "outcome": 2
+     "outcome": 3
     }
    ]
   },
@@ -2241,7 +2258,7 @@
      ],
      "a": 3,
      "why": "The drool is something we can measure. What the dog experiences is something science cannot yet say.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "mcq",
@@ -2254,14 +2271,14 @@
      ],
      "a": 1,
      "why": "A new puzzle can show whether she follows a rule or sees why it works.",
-     "outcome": 5
+     "outcome": 6
     },
     {
      "t": "truefalse",
      "p": "A reward that comes every time keeps a habit going longer than one that comes now and then.",
      "a": false,
      "why": "False. A reward that comes now and then, at unpredictable times, keeps a habit going longer.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "write",
@@ -2269,7 +2286,7 @@
      "lines": 2,
      "a": "Learning is not always shown at once. She may learn the layout by wandering and show it when food makes it worth using.",
      "why": "Learning and showing are different things.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "mcq",
@@ -2282,7 +2299,7 @@
      ],
      "a": 2,
      "why": "Copying an odd move that is not needed shows the move itself was copied.",
-     "outcome": 4
+     "outcome": 5
     },
     {
      "t": "write",
@@ -2290,7 +2307,7 @@
      "lines": 2,
      "a": "Fear can cause stress and make an animal hide from the teacher. Rewarding the right action is a way without fear.",
      "why": "Reward-based training is advised by many veterinary behaviour groups.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "perspective",
@@ -2308,14 +2325,36 @@
      "ask": "Which do you find stronger, and what would you test?",
      "a": "Answers vary. A good answer says both fit some facts and suggests a new test, such as a different timing.",
      "why": "Scientists still argue, and the debate is a good example of how a fact is read in two ways.",
-     "outcome": 3
+     "outcome": 4
     },
     {
-     "t": "count",
-     "p": "A rat is rewarded about 1 in 5 presses. How many rewards would you expect after 150 presses?",
-     "a": "30",
-     "why": "150 ÷ 5 = 30.",
-     "outcome": 2
+     "t": "sort",
+     "p": "Did each being learn a signal, or learn from a result of her own action?",
+     "cats": [
+      "Signal learned",
+      "Result learned"
+     ],
+     "items": [
+      [
+       "A street dog keeps away from a man who once threw a stone at her",
+       "Signal learned"
+      ],
+      [
+       "A crow tips a bin lid more often because scraps followed",
+       "Result learned"
+      ],
+      [
+       "A cat rubs against legs until she is fed",
+       "Result learned"
+      ],
+      [
+       "A cat runs to the kitchen at the sound of a tin opening",
+       "Signal learned"
+      ]
+     ],
+     "a": "as given",
+     "why": "In signal learning, one thing comes before another. In result learning, the being's own action brings the result.",
+     "outcome": 1
     },
     {
      "t": "mcq",
@@ -2328,7 +2367,7 @@
      ],
      "a": 0,
      "why": "Different targets and one learner mean the result is only a hint.",
-     "outcome": 6
+     "outcome": 7
     },
     {
      "t": "fill",
@@ -2337,7 +2376,7 @@
       "surprise"
      ],
      "why": "A signal is learned when it tells the learner something she did not already expect.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "match",
@@ -2362,21 +2401,21 @@
      ],
      "a": "pairs as given",
      "why": "These words help scientists speak about how far to read an animal's mind.",
-     "outcome": 5
+     "outcome": 6
     },
     {
      "t": "draw",
      "p": "Draw three arrows from a watcher to a doer to show three kinds of copying. Label each arrow.",
      "a": "Three arrows: to the place, to the result and to the move, each labelled.",
      "why": "The three kinds differ in what the watcher copies.",
-     "outcome": 4
+     "outcome": 5
     },
     {
      "t": "truefalse",
      "p": "A wild monkey fed from a car window may learn to wait beside roads.",
      "a": true,
      "why": "True. Food after an action rewards the action.",
-     "outcome": 0
+     "outcome": 7
     },
     {
      "t": "write",
@@ -2384,24 +2423,33 @@
      "lines": 2,
      "a": "Examples: does a crow understand why stones raise water? A new puzzle could test it.",
      "why": "A good question can be tested with a fair puzzle or experiment.",
-     "outcome": 5
+     "outcome": 6
     },
     {
-     "t": "order",
-     "p": "Put the Clap Game in order.",
-     "a": [
-      "Learner leaves the room, teacher and assistant choose a target",
-      "Learner returns and moves",
-      "Teacher claps when the learner moves closer",
-      "Learner touches the target and the time is written"
-     ],
-     "why": "Each step depends on the one before, as in any fair test.",
-     "outcome": 6
+     "t": "write",
+     "p": "A child grows taller and a dog rests after a run. Why is neither of these learning?",
+     "lines": 2,
+     "a": "Growth needs no experience, and tiredness goes after a rest. Learning is a lasting change brought about by experience.",
+     "why": "Learning is a lasting change in what a being does, brought about by experience.",
+     "outcome": 0
     }
    ]
   }
  ],
  "quiz": [
+  {
+   "t": "mcq",
+   "p": "Which one of these is learning?",
+   "opts": [
+    "A kitten's legs grow longer",
+    "A tired dog lies down after a long run",
+    "A cat who now sleeps through the night trains",
+    "A calf's horns begin to show"
+   ],
+   "a": 2,
+   "why": "Learning is a lasting change brought about by experience. Growth needs no experience, and tiredness goes after a rest.",
+   "outcome": 0
+  },
   {
    "t": "mcq",
    "p": "A school bell rings before the canteen opens. Soon children feel hungry when it rings. What kind of learning is this?",
@@ -2413,7 +2461,7 @@
    ],
    "a": 1,
    "why": "The bell came before food many times, so the body responds to the bell. No action earned the food.",
-   "outcome": 0
+   "outcome": 1
   },
   {
    "t": "mcq",
@@ -2426,7 +2474,7 @@
    ],
    "a": 3,
    "why": "Her own action led to scraps, so she repeats the action. That is reward learning.",
-   "outcome": 0
+   "outcome": 1
   },
   {
    "t": "mcq",
@@ -2439,7 +2487,7 @@
    ],
    "a": 0,
    "why": "A signal is learned when it predicts something. If the bell is no use for guessing when food comes, the dog learns little about the bell.",
-   "outcome": 1
+   "outcome": 2
   },
   {
    "t": "mcq",
@@ -2452,7 +2500,7 @@
    ],
    "a": 2,
    "why": "Learning follows surprise. If another cue already predicts the result, a second cue is mostly ignored.",
-   "outcome": 1
+   "outcome": 2
   },
   {
    "t": "mcq",
@@ -2465,7 +2513,7 @@
    ],
    "a": 3,
    "why": "Shaping builds a new action from small rewarded steps. Waiting may take forever, and fear has costs.",
-   "outcome": 2
+   "outcome": 3
   },
   {
    "t": "mcq",
@@ -2478,11 +2526,11 @@
    ],
    "a": 1,
    "why": "A reward that comes now and then, at times that cannot be predicted, keeps a habit going the longest. The child who always got a sweet notices the change at once.",
-   "outcome": 2
+   "outcome": 3
   },
   {
    "t": "mcq",
-   "p": "A dog is rewarded for carrying a toy to a box, but keeps shaking it as if she had caught prey. What does this show?",
+   "p": "A dog is rewarded for carrying a toy to a box, but keeps shaking it like prey. What does this show?",
    "opts": [
     "The reward was too big",
     "Dogs cannot learn from rewards",
@@ -2491,11 +2539,11 @@
    ],
    "a": 2,
    "why": "Rewards do not write on a blank body. A trained animal may return to her natural habits.",
-   "outcome": 3
+   "outcome": 4
   },
   {
    "t": "mcq",
-   "p": "Mice wander a maze 10 days with no food. Once food appears, they soon match mice fed from day 1. What does this suggest?",
+   "p": "Rats wander a maze 10 days with no food. When food appears, they soon match rats fed from day 1. What does this suggest?",
    "opts": [
     "They had learned the maze before food appeared",
     "Food makes mice smarter at once",
@@ -2504,7 +2552,7 @@
    ],
    "a": 0,
    "why": "Learning can happen without a reward and show up when it pays. This is called latent learning.",
-   "outcome": 3
+   "outcome": 4
   },
   {
    "t": "mcq",
@@ -2517,58 +2565,19 @@
    ],
    "a": 3,
    "why": "She was drawn to the place. She then found her own method, so she did not copy the move.",
-   "outcome": 4
-  },
-  {
-   "t": "mcq",
-   "p": "A child sees a cousin tap a lock three times and turn the knob, and copies each step. Which copying is this?",
-   "opts": [
-    "Going where others go",
-    "Copying the move",
-    "Insight",
-    "Copying only the result"
-   ],
-   "a": 1,
-   "why": "Imitation means copying the move itself, step by step.",
-   "outcome": 4
-  },
-  {
-   "t": "mcq",
-   "p": "A crow raises a worm by dropping stones, then keeps dropping stones in a trick tube where they do nothing. Why do scientists still argue about her understanding?",
-   "opts": [
-    "She may follow a rule that works, without seeing why",
-    "She plainly understands everything",
-    "Crows cannot learn anything",
-    "The worm was too heavy"
-   ],
-   "a": 0,
-   "why": "A rule that works in many cases looks like understanding. The trick tube tests the difference.",
    "outcome": 5
   },
   {
    "t": "mcq",
-   "p": "In a Clap Game, the learner always walks to where the teacher is looking. What should the teacher change?",
+   "p": "A crow raises a worm by dropping stones, then drops stones in a trick tube where they do nothing. Why do scientists still argue?",
    "opts": [
-    "Clap more loudly",
-    "Look at the learner's feet only",
-    "Talk quietly",
-    "Keep her eyes on one mark on the floor"
+    "She plainly understands everything",
+    "She may follow a rule that works, without seeing why",
+    "Crows cannot learn anything",
+    "The worm was too heavy"
    ],
-   "a": 3,
-   "why": "Eyes are a signal the teacher gives without meaning to. A fixed gaze takes that signal away.",
-   "outcome": 6
-  },
-  {
-   "t": "mcq",
-   "p": "In a Clap Game, the teacher notices she claps sooner when the learner's feet turn. What does this show?",
-   "opts": [
-    "The teacher is cheating",
-    "Only the learner learns",
-    "The teacher is learning too, so each changes the other",
-    "Claps cannot teach"
-   ],
-   "a": 2,
-   "why": "Teaching and learning form a loop. The learner's moves shape the teacher's claps, and the claps shape the learner's moves.",
+   "a": 1,
+   "why": "A rule that works in many cases looks like understanding. The trick tube tests the difference.",
    "outcome": 6
   },
   {
@@ -2582,7 +2591,7 @@
    ],
    "a": 0,
    "why": "Any food after an action rewards the action. Monkeys who wait beside roads can be hurt.",
-   "outcome": 0
+   "outcome": 7
   }
  ],
  "applications": [
@@ -2618,7 +2627,9 @@
   "What sound or smell makes you feel hungry before any food arrives? How do you think you learned it?",
   "Have you ever kept trying something because it worked just once? What was it?",
   "Who has taught you something without meaning to?",
-  "If you were the teacher in the Clap Game, what would you do to give nothing away?"
+  "If you were the teacher in the Clap Game, what would you do to give nothing away?",
+  "Have you ever wanted something badly and found it less nice than you hoped? What might that tell scientists about wanting and liking?",
+  "Why is it fairer to test a crow with a puzzle that has changed than with one she has already solved?"
  ],
  "jokes": [
   {

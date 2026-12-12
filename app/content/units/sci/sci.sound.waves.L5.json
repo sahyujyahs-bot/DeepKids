@@ -703,64 +703,100 @@
  },
  "terms": [
   {
+   "term": "Vibration",
+   "meaning": "A quick back-and-forth shaking.",
+   "example": "A plucked rubber band vibrates, and you see it blur.",
+   "art": "A rubber band blurring as it shakes."
+  },
+  {
    "term": "Wave",
-   "meaning": "A pattern of pushes or wobbles that moves from place to place while the stuff it passes through stays near where it was.",
-   "example": "A cloth shaken along a washing line sends a bump from one end to the other, and the cloth stays where it was.",
-   "art": "A rope with a bump moving along it."
+   "meaning": "A shake that is handed along from place to place while the material it passes through stays near where it was.",
+   "example": "A ripple crosses a bucket, and a floating leaf only bobs up and down.",
+   "art": "A pebble ring with a leaf bobbing in place."
   },
   {
-   "term": "Crest",
-   "meaning": "The highest point of a wave. A wave has one crest after another.",
-   "example": "On a pond, each ring of ripples is a crest.",
-   "art": "A wave drawn with the crests marked by dots."
+   "term": "Medium",
+   "meaning": "The material that a wave passes through.",
+   "example": "The air in a room is the medium for the sound of a dholak.",
+   "art": "Sound lines passing through air and then water."
   },
   {
-   "term": "Wavelength",
-   "meaning": "The distance from one crest to the next.",
-   "example": "Ripples in a bucket have crests 10 centimetres apart, so their wavelength is 10 centimetres.",
-   "art": "A wave with an arrow between two crests."
+   "term": "Amplitude",
+   "meaning": "How big a shake is. A bigger shake makes a louder sound.",
+   "example": "A hard tap on a steel plate shakes it more widely than a soft tap.",
+   "art": "Two waves, one tall and one small."
+  },
+  {
+   "term": "Energy",
+   "meaning": "What lets something move or change. A bigger wave carries more of it.",
+   "example": "A loud sound carries enough energy to rattle a window.",
+   "art": "A wave carrying a glow from a source to a window."
   },
   {
    "term": "Frequency",
-   "meaning": "How many waves pass a point each second. It is counted in hertz.",
-   "example": "A harmonium reed that shakes 440 times each second has a frequency of 440 hertz.",
+   "meaning": "How many shakes happen in one second.",
+   "example": "A short, tight band that shakes 400 times each second has a frequency of 400 hertz.",
    "art": "Crests passing a post with a clock showing one second."
   },
   {
    "term": "Hertz",
-   "meaning": "A unit that counts how many times something happens each second.",
-   "example": "A note of 200 hertz has 200 crests passing each second.",
+   "meaning": "The unit for frequency: one hertz is one complete shake each second.",
+   "example": "A note of 200 hertz makes 200 crests pass each second.",
    "art": "A tuning fork next to the number 200."
   },
   {
-   "term": "Speed of a wave",
-   "meaning": "How far a crest travels each second. For a steady wave, it equals the frequency times the wavelength.",
-   "example": "Crests 1.5 metres apart passing 2 times each second give a speed of 3 metres each second.",
-   "art": "A crest and a post with a clock."
-  },
-  {
    "term": "Pitch",
-   "meaning": "How high or low a note sounds. It is set by the frequency.",
-   "example": "A thin string gives a higher pitch than a thick string.",
+   "meaning": "How high or low a note sounds. More shakes each second give a higher pitch.",
+   "example": "A short rubber band gives a higher pitch than a long one.",
    "art": "A high note and a low note drawn as fast and slow waves."
   },
   {
+   "term": "Crest",
+   "meaning": "The top of a wave.",
+   "example": "On a pond, each ring of ripples is a crest.",
+   "art": "A wave drawn with its crests marked by dots."
+  },
+  {
+   "term": "Wavelength",
+   "meaning": "The distance from one crest to the next.",
+   "example": "Ripples with crests 10 centimetres apart have a wavelength of 10 centimetres.",
+   "art": "A wave with an arrow between two crests."
+  },
+  {
+   "term": "Speed of a wave",
+   "meaning": "How far a crest travels in one second, which is the frequency times the wavelength.",
+   "example": "Crests 1.5 metres apart passing 2 times each second give 3 metres each second.",
+   "art": "A crest and a post with a clock."
+  },
+  {
    "term": "Tuner",
-   "meaning": "A phone app or a small device that listens to a note and shows its frequency in hertz.",
-   "example": "A guitar player uses a tuner to check each string.",
+   "meaning": "A phone app that listens to a note and shows its frequency in hertz.",
+   "example": "A tuner shows close to 520 hertz when you slap a 30-centimetre tube.",
    "art": "A phone with a needle pointing to a note."
   },
   {
-   "term": "Swell",
-   "meaning": "A long, smooth wave on the sea made by a storm far away.",
-   "example": "A slow swell can reach a beach on a calm day with no wind.",
-   "art": "A long low wave rolling towards a beach."
+   "term": "Radio wave",
+   "meaning": "A wave of electric and magnetic pushes that can cross empty space, in the same family as light.",
+   "example": "An FM radio station sends out radio waves about 3 metres long.",
+   "art": "A tall aerial with waves leaving it."
   },
   {
-   "term": "Tsunami",
-   "meaning": "A set of very long sea waves, usually made by an earthquake under the sea.",
-   "example": "The waves of December 2004 crossed the Bay of Bengal after an earthquake.",
-   "art": "Long sea waves crossing an ocean towards a coast."
+   "term": "Ultraviolet",
+   "meaning": "Light with waves shorter than violet, which people cannot see and a honey bee can.",
+   "example": "A flower can have ultraviolet patterns that only a bee sees.",
+   "art": "A flower with a hidden pattern shown in purple."
+  },
+  {
+   "term": "Infrared",
+   "meaning": "Light with waves longer than red, which people cannot see.",
+   "example": "A television remote sends infrared light.",
+   "art": "A remote with faint rays leaving it."
+  },
+  {
+   "term": "Octave",
+   "meaning": "A doubling of frequency.",
+   "example": "People hear about ten octaves, from 20 to about 20,000 hertz.",
+   "art": "Two notes on a staircase, the higher one twice the frequency."
   },
   {
    "term": "Nanometre",
@@ -769,124 +805,76 @@
    "art": "A millimetre cut into a million parts."
   },
   {
-   "term": "Micrometre",
-   "meaning": "A unit of length that is a thousandth of a millimetre.",
-   "example": "A light wave is about half a micrometre long.",
-   "art": "A millimetre cut into a thousand parts."
+   "term": "Swell",
+   "meaning": "A long, smooth wave on the sea that was made by a storm far away.",
+   "example": "A swell can reach a beach on a calm sunny day.",
+   "art": "A long low wave rolling towards a beach."
   },
   {
-   "term": "Octave",
-   "meaning": "A doubling of pitch. In singing, it is the jump from sa to the upper sa.",
-   "example": "People hear about ten octaves, from 20 to about 20,000 hertz.",
-   "art": "Two notes on a staircase, the higher one twice the pitch."
-  },
-  {
-   "term": "Ultrasound",
-   "meaning": "Sound too high for people to hear, with more than about 20,000 vibrations each second.",
-   "example": "A hospital scan uses ultrasound to see a baby.",
-   "art": "A probe on a belly with sound lines."
+   "term": "Tsunami",
+   "meaning": "A set of very long sea waves, usually made when the sea floor suddenly shifts.",
+   "example": "In the open ocean a tsunami travels at about 700 kilometres an hour.",
+   "art": "Long sea waves crossing an ocean towards a coast."
   },
   {
    "term": "Diffraction",
-   "meaning": "The spreading of a wave after it passes an edge or a gap.",
-   "example": "You hear a friend talk in the next room because sound spreads round the doorway.",
+   "meaning": "The spreading of a wave after it passes through a gap.",
+   "example": "You hear a friend in the next room because sound spreads through the doorway.",
    "art": "A wave passing a gap and spreading out in a half circle."
   },
   {
-   "term": "Polarisation",
-   "meaning": "Choosing which direction a wave shakes. It can be done to light and not to sound in air.",
-   "example": "Polaroid sunglasses let through only light that shakes one way, which cuts glare.",
-   "art": "A rope passing through a picket fence."
-  },
-  {
-   "term": "Radio wave",
-   "meaning": "A wave of electric and magnetic pushes that can cross empty space. It is in the same family as light and is not sound.",
-   "example": "An FM radio station sends out radio waves about 3 metres long.",
-   "art": "A tall aerial with waves leaving it."
-  },
-  {
    "term": "Microwave",
-   "meaning": "A radio wave of short length, used in ovens and in phone and Wi-Fi signals.",
-   "example": "A microwave oven cooks with microwaves that are about as long as your hand.",
+   "meaning": "A radio wave of short length, used in ovens and for phone signals.",
+   "example": "A microwave oven uses waves about 12 centimetres long.",
    "art": "A microwave oven with waves inside."
   },
   {
-   "term": "Photon",
-   "meaning": "A single packet of light. Light sometimes acts like a stream of these packets.",
-   "example": "A solar cell works because each photon hands its energy to one electron.",
-   "art": "A small glowing packet hitting a metal plate."
+   "term": "Ultrasound",
+   "meaning": "Sound too high for people to hear, above about 20,000 hertz.",
+   "example": "A hospital scan uses ultrasound to show a baby.",
+   "art": "A probe on a belly with sound lines."
+  },
+  {
+   "term": "Transverse wave",
+   "meaning": "A wave that shakes across the way it travels.",
+   "example": "A flicked rope makes a transverse wave, and so does light.",
+   "art": "A rope with a hump running along it."
+  },
+  {
+   "term": "Longitudinal wave",
+   "meaning": "A wave that shakes forward and back along the way it travels.",
+   "example": "Sound in air is a longitudinal wave.",
+   "art": "Air squeezed and thinned along a line."
+  },
+  {
+   "term": "Polarisation",
+   "meaning": "Letting through only one direction of shake of a wave.",
+   "example": "Polaroid sunglasses let through light that shakes one way, which cuts glare.",
+   "art": "A rope passing through the bars of a gate."
+  },
+  {
+   "term": "Ether",
+   "meaning": "An unseen material that physicists of the 1800s CE thought filled space and carried light. No test ever found it.",
+   "example": "Michelson and Morley looked for the ether in 1887 CE and found no sign of it.",
+   "art": "Faint mist filling a starry sky with a question mark."
+  },
+  {
+   "term": "Atom",
+   "meaning": "A tiny piece of matter, far smaller than anything a light microscope can show.",
+   "example": "Every drop of water is made of atoms.",
+   "art": "A tiny ball with a dot circling it."
   },
   {
    "term": "Electron",
-   "meaning": "A tiny piece of matter, far smaller than an atom. Every atom has electrons moving round its middle.",
+   "meaning": "A tiny piece of matter, much smaller than an atom, that moves round the middle of an atom.",
    "example": "Electric current in a wire is a flow of electrons.",
    "art": "A tiny dot circling a bigger dot."
   },
   {
-   "term": "Energy",
-   "meaning": "What lets things move, heat up or change. There is no final definition of it. A swell crossing the sea carries it from a storm to a beach.",
-   "example": "A swell crossing the sea carries energy from a storm to a beach.",
-   "art": "A wave carrying a glow from a storm to a beach."
-  },
-  {
-   "term": "Pressure",
-   "meaning": "How hard something pushes on a surface. A sound wave is a pattern of small changes in the pressure of the air.",
-   "example": "When you press a balloon, the air inside pushes back on the rubber.",
-   "art": "A balloon pressed between two hands."
-  },
-  {
-   "term": "Gravitational wave",
-   "meaning": "A ripple in space itself, made when very heavy things such as neutron stars crash together.",
-   "example": "Detectors recorded gravitational waves from two neutron stars merging.",
-   "art": "Two stars spinning together with rings spreading out."
-  },
-  {
-   "term": "Neutron star",
-   "meaning": "A tiny, very heavy star left behind when a big star dies. A teaspoon of it would weigh millions of tonnes.",
-   "example": "Two neutron stars merged far away, and detectors on Earth felt the ripples.",
-   "art": "A small glowing ball with a city drawn beside it for size."
-  },
-  {
-   "term": "Reflection",
-   "meaning": "Waves bouncing off a surface and coming back.",
-   "example": "A mirror reflects light, and a wall reflects sound as an echo.",
-   "art": "A light ray bouncing off a mirror."
-  },
-  {
-   "term": "Mass",
-   "meaning": "A measure of how much matter a thing has. A heavier thing has more mass and is harder to push.",
-   "example": "A cricket ball has more mass than a table-tennis ball.",
-   "art": "Two balls of different size on a scale."
-  },
-  {
-   "term": "Gamma ray",
-   "meaning": "A very short wave of light, much shorter than any light we can see.",
-   "example": "A flash of gamma rays reached telescopes after the stars merged.",
-   "art": "A bright flash from a distant star."
-  },
-  {
-   "term": "Observer",
-   "meaning": "In physics, anything that measures, such as a camera or a detector. It does not need to be a mind.",
-   "example": "A detector is the observer in a test with light and two slits.",
-   "art": "A camera facing a screen."
-  },
-  {
-   "term": "Vibration",
-   "meaning": "A quick back-and-forth shaking.",
-   "example": "A plucked rubber band vibrates, and you can see it blur.",
-   "art": "A rubber band blurring as it shakes."
-  },
-  {
-   "term": "Medium",
-   "meaning": "The material that a wave passes through, such as air or water.",
-   "example": "The air in a room is the medium for the sound of a dholak.",
-   "art": "Sound lines passing through air and water."
-  },
-  {
-   "term": "Amplitude",
-   "meaning": "How big a shake is. A bigger shake makes a louder sound.",
-   "example": "A hard tap on a tabla shakes the skin more widely than a soft tap.",
-   "art": "Two waves, one tall and one small."
+   "term": "Photon",
+   "meaning": "A single packet of light.",
+   "example": "A solar panel works because each photon hands its energy to one electron.",
+   "art": "A small glowing packet hitting a metal plate."
   }
  ],
  "experiments": [
@@ -1831,36 +1819,56 @@
      "p": "Crests 0.5 metres apart pass a post, and 6 crests pass each second. How many metres each second does the wave travel?",
      "a": "3",
      "why": "Speed equals frequency times wavelength, so 6 × 0.5 = 3 metres each second.",
-     "outcome": 0
+     "outcome": 2
     },
     {
-     "t": "fill",
-     "p": "Speed of a wave = ____ × wavelength.",
-     "a": [
-      "frequency"
+     "t": "mcq",
+     "p": "A short rubber band shakes more times each second than a long one. Which statement is right?",
+     "opts": [
+      "The short band has the larger amplitude",
+      "The short band has the higher frequency and the higher pitch",
+      "The long band has the higher pitch",
+      "Both bands have the same frequency"
      ],
-     "why": "The speed is how many crests pass each second times the length of each one.",
-     "outcome": 0
+     "a": 1,
+     "why": "More shakes each second is a higher frequency, and a higher frequency sounds as a higher pitch.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A short rubber band and a long one are plucked with the same push. The short one blurs more times in each second. Which statement is right?",
+     "opts": [
+      "The short band has the larger amplitude",
+      "Both bands have the same frequency",
+      "The long band has the higher pitch",
+      "The short band has the higher frequency and the higher pitch"
+     ],
+     "a": 3,
+     "why": "More shakes each second is a higher frequency, and a higher frequency sounds as a higher pitch.",
+     "outcome": 2
     },
     {
      "t": "mcq",
      "p": "A wave has a frequency of 50 hertz and a speed of 340 metres each second. How long is each wave?",
      "opts": [
-      "0.15 metres",
       "6.8 metres",
+      "290 metres",
       "17,000 metres",
-      "290 metres"
+      "0.15 metres"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Wavelength is speed divided by frequency, so 340 ÷ 50 = 6.8. If you chose 0.15, you turned the sum upside down.",
-     "outcome": 0
+     "outcome": 2
     },
     {
-     "t": "truefalse",
-     "p": "Two waves travel at the same speed. The one with the higher frequency has the shorter wavelength.",
-     "a": true,
-     "why": "With the speed fixed, more crests each second means each crest must be closer to the next.",
-     "outcome": 0
+     "t": "fill",
+     "p": "The size of a shake is called its ____, and the number of shakes in one second is its ____.",
+     "a": [
+      "amplitude",
+      "frequency"
+     ],
+     "why": "A bigger shake is a bigger amplitude. The number of shakes each second is the frequency, counted in hertz.",
+     "outcome": 1
     },
     {
      "t": "order",
@@ -1873,20 +1881,20 @@
       "Multiply the pitch by the wavelength"
      ],
      "why": "You need the tube's size first. Then you collect readings and use the middle one, and then you do the sums.",
-     "outcome": 1
+     "outcome": 3
     },
     {
      "t": "mcq",
      "p": "A tube is 30 centimetres long and 4.5 centimetres wide. About how long is the wave inside it?",
      "opts": [
-      "About 0.3 metres",
-      "About 0.6 metres",
       "About 0.33 metres",
-      "About 0.65 metres"
+      "About 0.6 metres",
+      "About 0.65 metres",
+      "About 0.3 metres"
      ],
-     "a": 3,
+     "a": 2,
      "why": "The wave is 2 × (0.30 + 0.6 × 0.045), which is about 0.65 metres. 0.3 is only the length, and 0.6 forgets the end extras.",
-     "outcome": 1
+     "outcome": 3
     },
     {
      "t": "write",
@@ -1894,7 +1902,7 @@
      "lines": 3,
      "a": "A good answer says that a short pop is hard for a phone to read, so any one reading can be wrong. The middle of five is less likely to be a fluke. A rough reading in the middle is more trustworthy than the extremes.",
      "why": "A single reading can be off. The middle of several is steadier.",
-     "outcome": 1
+     "outcome": 3
     },
     {
      "t": "sort",
@@ -1927,34 +1935,34 @@
      ],
      "a": "as given",
      "why": "The source sets how often the wave begins, which is the frequency. The material it crosses sets how fast the wave goes.",
-     "outcome": 2
+     "outcome": 4
     },
     {
      "t": "mcq",
      "p": "In air, a high whistle and a low drum travel at what speeds?",
      "opts": [
+      "The drum is faster",
       "The same speed",
       "The whistle is faster",
-      "The drum is faster",
       "It depends on how loud they are"
      ],
-     "a": 0,
+     "a": 1,
      "why": "In the same air, every pitch travels at the same speed. If they did not, music from far away would arrive as a smear.",
-     "outcome": 2
+     "outcome": 4
     },
     {
-     "t": "truefalse",
-     "p": "When a sound goes from air into water, its frequency changes.",
-     "a": false,
-     "why": "The frequency stays the same. The speed and the wavelength are reset by the water.",
-     "outcome": 3
+     "t": "count",
+     "p": "Sound goes 1,480 metres each second in water. A note of 740 hertz enters a pool. How long is each wave?",
+     "a": "2",
+     "why": "Wavelength is speed divided by frequency, so 1,480 ÷ 740 = 2 metres. The frequency stayed 740 hertz when the note entered the water.",
+     "outcome": 5
     },
     {
      "t": "draw",
      "p": "Draw a wave going from air into water. Show equal crests arriving and leaving each second, but wider apart in water.",
      "a": "A line of crests in the left half, close together, and a line of crests in the right half, farther apart. A border between them, and the same number of crests marked per second on each side.",
      "why": "The wavelength is longer in water, but the frequency is the same.",
-     "outcome": 3
+     "outcome": 5
     },
     {
      "t": "match",
@@ -1979,15 +1987,15 @@
      ],
      "a": "as given",
      "why": "Each effect comes from the size of the wave compared with the size of the gap or the hole.",
-     "outcome": 4
+     "outcome": 6
     },
     {
      "t": "write",
-     "p": "Why can you hear a friend round a corner but not see them?",
+     "p": "A girl behind a doorway 1 metre wide talks and shines a torch through it. What reaches you, and why?",
      "lines": 3,
-     "a": "A good answer says that sound waves are metres long and spread a lot round a doorway or corner. Light waves are very much shorter than a doorway, so they hardly spread and make sharp shadows.",
+     "a": "A good answer says the voice spreads into the whole room behind the doorway, because its waves are about as long as the doorway is wide. The light goes almost straight through and makes a sharp patch, because its waves are far shorter than the doorway.",
      "why": "The size of the wave compared with the gap decides how much it spreads.",
-     "outcome": 4
+     "outcome": 6
     },
     {
      "t": "perspective",
@@ -2005,20 +2013,20 @@
      "ask": "Which would you choose? What more would you want to test?",
      "a": "Answers vary. A strong answer sees that both views fit all the tests and sums, and that nobody agrees on one picture of what light is between tests.",
      "why": "Physicists agree on the sums that predict each result. They disagree about the picture of what light is between tests.",
-     "outcome": 5
+     "outcome": 7
     },
     {
      "t": "mcq",
      "p": "Why can a light microscope not show a single atom?",
      "opts": [
       "Atoms are too bright",
+      "Atoms make no shadow",
       "Light moves too slowly",
-      "Light waves are far longer than an atom",
-      "Atoms make no shadow"
+      "Light waves are far longer than an atom"
      ],
-     "a": 2,
+     "a": 3,
      "why": "A wave cannot show detail much smaller than its own length. Light waves are thousands of times longer than an atom.",
-     "outcome": 5
+     "outcome": 6
     }
    ]
   },
@@ -2034,7 +2042,7 @@
      "p": "Sound goes 340 metres each second. A whistle makes 1,700 waves each second. How many centimetres long is each wave?",
      "a": "20",
      "why": "340 ÷ 1,700 = 0.2 metres, which is 20 centimetres.",
-     "outcome": 0
+     "outcome": 2
     },
     {
      "t": "fill",
@@ -2043,7 +2051,7 @@
       "100"
      ],
      "why": "300 million ÷ 3 = 100 million hertz.",
-     "outcome": 0
+     "outcome": 2
     },
     {
      "t": "mcq",
@@ -2051,12 +2059,12 @@
      "opts": [
       "About 1,700 hertz",
       "Roughly 340 hertz",
-      "Roughly 750 hertz",
-      "Roughly 400 hertz"
+      "Roughly 400 hertz",
+      "Roughly 750 hertz"
      ],
-     "a": 2,
+     "a": 3,
      "why": "The wave is 2 × (0.20 + 0.027), which is about 0.45 metres. 343 ÷ 0.45 is roughly 750. 1,700 comes from using the length alone.",
-     "outcome": 1
+     "outcome": 3
     },
     {
      "t": "mcq",
@@ -2069,7 +2077,7 @@
      ],
      "a": 0,
      "why": "The speed is frequency times wavelength. A reading that is half the true note gives a speed that is half as large. A tuner can read an octave low, so check against the expected notes.",
-     "outcome": 1
+     "outcome": 3
     },
     {
      "t": "order",
@@ -2081,22 +2089,22 @@
       "A dog whistle of 20,000 hertz"
      ],
      "why": "In the same air, a higher frequency means a shorter wavelength.",
-     "outcome": 0
-    },
-    {
-     "t": "write",
-     "p": "If you breathe warm air through a tube for a minute, the note rises a little. Explain why.",
-     "lines": 3,
-     "a": "A good answer says that sound goes faster in warmer air. The tube's wavelength stays about the same, so the frequency, which is speed divided by wavelength, goes up.",
-     "why": "Warmer air gives a higher speed, and the wave inside the tube is set by the tube, so the frequency rises.",
      "outcome": 2
     },
     {
-     "t": "truefalse",
-     "p": "Red light in glass is still red, though its waves are shorter.",
-     "a": true,
-     "why": "The frequency stays the same at the border, and the colour depends on the frequency.",
-     "outcome": 3
+     "t": "write",
+     "p": "A tsunami crosses the deep ocean at about 700 kilometres an hour. A pond ripple crawls. Why is a tsunami so fast?",
+     "lines": 3,
+     "a": "A good answer says that the speed of a very long wave depends on the depth of the water. In 4,000 metres of water such a wave goes about 200 metres each second. A tsunami is hundreds of kilometres long, so even the deep ocean is shallow for it. A pond ripple is short and slow.",
+     "why": "Speed depends on depth for very long waves, and deeper water means faster.",
+     "outcome": 4
+    },
+    {
+     "t": "count",
+     "p": "Red light has waves 700 nanometres long in air. In glass it goes two-thirds as fast. How long are its waves in glass?",
+     "a": "470",
+     "why": "The frequency stays the same, so the wavelength shrinks in the same ratio as the speed: 700 × 2/3 is near 470 nanometres.",
+     "outcome": 5
     },
     {
      "t": "mcq",
@@ -2104,12 +2112,12 @@
      "opts": [
       "Water makes the note lower",
       "The note gets four times louder",
-      "The frequency is four times higher",
-      "Sound goes about four times faster in water"
+      "Sound goes about four times faster in water",
+      "The frequency is four times higher"
      ],
-     "a": 3,
+     "a": 2,
      "why": "The frequency stays the same, so a faster wave must be longer. Wavelength is speed divided by frequency.",
-     "outcome": 3
+     "outcome": 5
     },
     {
      "t": "sort",
@@ -2138,7 +2146,7 @@
      ],
      "a": "as given",
      "why": "Crests cannot pile up or vanish at the border, so the beat stays. The new material changes the speed, and so the wavelength.",
-     "outcome": 3
+     "outcome": 5
     },
     {
      "t": "write",
@@ -2146,14 +2154,14 @@
      "lines": 3,
      "a": "A good answer says that the mesh holes are much smaller than the radio wave, so it cannot get through. Light has a far shorter wavelength than the holes are wide, so it passes. The size of the wave compared with the hole decides.",
      "why": "A hole much smaller than a wave stops it, and a hole much bigger lets it through.",
-     "outcome": 4
+     "outcome": 6
     },
     {
      "t": "draw",
      "p": "Draw a wave meeting a narrow gap and a wave meeting a wide gap. Show how the wave spreads after each.",
      "a": "A narrow gap with a half-circle of waves spreading behind it. A wide gap with straight waves in the middle and a little bending at the edges.",
      "why": "A wave spreads most when the gap is about as small as the wave is long.",
-     "outcome": 4
+     "outcome": 6
     },
     {
      "t": "perspective",
@@ -2171,39 +2179,39 @@
      "ask": "Which view would you choose? What would you test?",
      "a": "Answers vary. A strong answer says that science has no one agreed definition of what counts as a wave. Both views use the word in a useful way.",
      "why": "Both are reasonable. The word wave has no agreed edge, so the question is partly about how we use words.",
-     "outcome": 5
+     "outcome": 7
     },
     {
      "t": "match",
-     "p": "Match each tool to the detail its wave can show.",
+     "p": "Match each tool to the detail its waves can show.",
      "pairs": [
       [
        "A hospital ultrasound scan",
        "A baby's fingers"
       ],
       [
-       "A light microscope",
-       "A single bacterium"
+       "A bat's call",
+       "A moth a few millimetres wide"
       ],
       [
        "An electron microscope",
-       "Details far smaller than light shows"
+       "Details far smaller than light can show"
       ],
       [
-       "A bat's call",
-       "An insect a few millimetres wide"
+       "A light microscope",
+       "Details bigger than a light wave, though not a single atom"
       ]
      ],
      "a": "as given",
      "why": "The shorter the wave, the finer the detail it can show.",
-     "outcome": 5
+     "outcome": 6
     },
     {
      "t": "odd",
      "p": "Which is the odd one out: speed, frequency, wavelength, loudness?",
      "a": "Loudness",
      "why": "Speed, frequency and wavelength are the three numbers that describe a steady wave. Loudness is about the size of the push.",
-     "outcome": 0
+     "outcome": 1
     },
     {
      "t": "mcq",
@@ -2216,7 +2224,7 @@
      ],
      "a": 1,
      "why": "A wave spreads round an obstacle more when its wavelength is bigger. A low voice has a longer wave than a high one.",
-     "outcome": 4
+     "outcome": 6
     }
    ]
   },
@@ -2231,21 +2239,21 @@
      "t": "mcq",
      "p": "A person shakes a rope twice as often as before. The rope is the same. What happens to the waves?",
      "opts": [
-      "The speed doubles and the wavelength stays",
-      "Both double",
       "The speed stays and the wavelength halves",
+      "Both double",
+      "The speed doubles and the wavelength stays",
       "Both halve"
      ],
-     "a": 2,
+     "a": 0,
      "why": "The rope sets the speed. If the speed stays and the frequency doubles, the wavelength must halve.",
-     "outcome": 0
+     "outcome": 2
     },
     {
      "t": "count",
      "p": "In air at 340 metres each second, a note has waves 2 centimetres long. What is its frequency, in hertz?",
      "a": "17000",
      "why": "2 centimetres is 0.02 metres. 340 ÷ 0.02 = 17,000 hertz.",
-     "outcome": 0
+     "outcome": 2
     },
     {
      "t": "write",
@@ -2253,27 +2261,27 @@
      "lines": 3,
      "a": "A good answer works out 340 ÷ 520 = 0.65 metres, which is about twice the tube's length. A wave inside an open tube is about twice as long as the tube. If the wavelength were 0.30, the speed would be 520 × 0.30 = 156 metres each second, which is far too slow for sound.",
      "why": "The wavelength is about twice the length, not equal to it. A speed of 156 shows the mistake.",
-     "outcome": 1
+     "outcome": 3
     },
     {
      "t": "truefalse",
-     "p": "Red light turns violet inside glass, because its waves get shorter.",
+     "p": "Red light goes into glass. Its waves get shorter, and its frequency gets lower.",
      "a": false,
-     "why": "Colour depends on the frequency, and the frequency stays the same. The waves get shorter, but the colour does not change.",
-     "outcome": 3
+     "why": "The waves get shorter, but the frequency stays the same. That is why the colour does not change.",
+     "outcome": 5
     },
     {
      "t": "mcq",
      "p": "Why does a wave keep its frequency at a border?",
      "opts": [
-      "Crests cannot pile up or vanish there",
-      "The border is made of the same stuff",
       "Waves are not allowed to change",
+      "The border is made of the same stuff",
+      "Crests cannot pile up or vanish there",
       "The new material does not affect waves"
      ],
-     "a": 0,
+     "a": 2,
      "why": "As many crests leave each second as arrive. If not, crests would build up or vanish at the border.",
-     "outcome": 3
+     "outcome": 5
     },
     {
      "t": "order",
@@ -2285,7 +2293,7 @@
       "A bat's call in air"
      ],
      "why": "The shorter the wave, the finer the detail. Electron waves are far shorter than light waves, and light waves are shorter than ultrasound waves.",
-     "outcome": 5
+     "outcome": 6
     },
     {
      "t": "fill",
@@ -2294,7 +2302,7 @@
       "1.5"
      ],
      "why": "At the same speed, doubling the frequency halves the wavelength: 3 ÷ 2 = 1.5.",
-     "outcome": 0
+     "outcome": 2
     },
     {
      "t": "write",
@@ -2302,25 +2310,25 @@
      "lines": 3,
      "a": "A good answer says the frequency stays the same, because crests cannot pile up at the join. The speed and the wavelength change, because the new rope has a different speed.",
      "why": "The beat is kept by the join, and the new material sets the speed and wavelength.",
-     "outcome": 3
+     "outcome": 5
     },
     {
      "t": "perspective",
      "p": "Is the wave of an electron a real wave in space?",
      "views": [
       {
-       "who": "Erwin Schrodinger's hope",
-       "says": "The electron's wave is a real smooth wave in space, like a ripple in a tank."
+       "who": "Louis de Broglie, from 1924 CE",
+       "says": "An electron is a real particle that travels with a real wave. The wave guides where the particle goes."
       },
       {
-       "who": "Max Born's reading",
-       "says": "The wave tells you the chance of finding the electron in each place. It is a wave of chance, not a wave of stuff."
+       "who": "Max Born, in 1926 CE",
+       "says": "The wave gives the chance of finding the electron at each place. It is a wave of chance, and nothing material is waving."
       }
      ],
      "ask": "Which would you choose? What would settle it?",
-     "a": "Answers vary. A strong answer sees that physicists agree on the sums and still argue about what the wave is. Several readings fit every result so far.",
-     "why": "Both fit every result so far. Physicists have argued about it since 1926.",
-     "outcome": 5
+     "a": "Answers vary. A strong answer sees that physicists agree on the sums and still argue about what the wave is. Both readings fit every result so far.",
+     "why": "Both readings fit every test so far, and no test has chosen between them.",
+     "outcome": 7
     },
     {
      "t": "mcq",
@@ -2333,21 +2341,21 @@
      ],
      "a": 1,
      "why": "A wave cannot show detail much smaller than its length. A shorter wave can show finer detail.",
-     "outcome": 5
+     "outcome": 6
     },
     {
      "t": "draw",
      "p": "Draw a graph with frequency across and wavelength up, for sound in air. Mark 100, 200 and 400 hertz.",
      "a": "A curve that falls from left to right. At 100 hertz the wavelength is about 3.4 metres. At 200 hertz it is about 1.7 metres, and at 400 hertz about 0.85 metres.",
      "why": "Wavelength is speed divided by frequency, so doubling the frequency halves the wavelength.",
-     "outcome": 0
+     "outcome": 2
     },
     {
      "t": "odd",
-     "p": "Odd one out: the pitch of a drum, the colour of a lamp, a heartbeat, or a sound wave's length?",
-     "a": "The length of a sound wave",
-     "why": "The pitch, the colour and the heartbeat are set by the source. The wavelength also depends on the air or water the wave is in.",
-     "outcome": 3
+     "p": "Odd one out: speed of sound in air, speed of a pool ripple, speed of light in glass, frequency of a tabla note.",
+     "a": "The frequency of a tabla note",
+     "why": "The three speeds are set by the material the wave is in. The frequency is set by the source, which here is the tabla.",
+     "outcome": 4
     },
     {
      "t": "mcq",
@@ -2360,14 +2368,14 @@
      ],
      "a": 3,
      "why": "In deep water, long waves travel faster than short ones. So a far storm sends its long swells first.",
-     "outcome": 2
+     "outcome": 4
     },
     {
      "t": "truefalse",
      "p": "A traffic jam on a long road moves forward with the cars.",
      "a": false,
      "why": "A jam can move backwards along the road while every car moves forward, which is why it is compared with a wave.",
-     "outcome": 5
+     "outcome": 7
     },
     {
      "t": "write",
@@ -2375,7 +2383,7 @@
      "lines": 3,
      "a": "Answers vary. A good answer asks about something truly open, such as what a wave of an electron is. It names a test or a measurement that could begin to answer it.",
      "why": "Open questions have no single answer yet. A strong question names a test.",
-     "outcome": 5
+     "outcome": 7
     }
    ]
   }
@@ -2383,46 +2391,59 @@
  "quiz": [
   {
    "t": "mcq",
+   "p": "A cork floats on still water. A pebble is dropped in, and ripples reach the cork. What does the cork do?",
+   "opts": [
+    "It rides the ripples to the edge of the bucket",
+    "It bobs up and down and stays about where it was",
+    "It sinks as the ripples pass",
+    "It spins round the place where the pebble fell"
+   ],
+   "a": 1,
+   "why": "A wave is a pattern handed along the water. The water, and the cork on it, only move up and down and stay near where they were.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A steel thali is tapped softly, and then tapped hard. What changes about its wave, and what stays the same?",
+   "opts": [
+    "The pitch rises, and the amplitude stays the same",
+    "The wavelength grows, and the amplitude stays the same",
+    "The frequency doubles, and the amplitude halves",
+    "The amplitude grows, and the pitch stays the same"
+   ],
+   "a": 3,
+   "why": "A harder tap makes a wider shake, which is a bigger amplitude and a louder sound. The number of shakes each second, which sets the pitch, does not change.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
    "p": "A rope wave has crests 1.5 metres apart, and 4 crests pass each second. How fast does it travel?",
    "opts": [
+    "6 metres each second",
     "2.7 metres each second",
     "0.4 metres each second",
-    "6 metres each second",
     "5.5 metres each second"
    ],
-   "a": 2,
+   "a": 0,
    "why": "Speed equals frequency times wavelength, so 4 × 1.5 = 6. If you chose 2.7, you divided 4 by 1.5, which does not give a speed.",
-   "outcome": 0
+   "outcome": 2
   },
   {
    "t": "mcq",
    "p": "A wave goes 300 metres each second and each wave is 3 metres long. What is its frequency?",
    "opts": [
-    "100 hertz",
     "900 hertz",
     "0.01 hertz",
+    "100 hertz",
     "297 hertz"
    ],
-   "a": 0,
+   "a": 2,
    "why": "Frequency is speed divided by wavelength, so 300 ÷ 3 = 100. If you chose 900, you multiplied instead of dividing.",
-   "outcome": 0
+   "outcome": 2
   },
   {
    "t": "mcq",
-   "p": "A wave keeps its speed. Its frequency doubles. What happens to its wavelength?",
-   "opts": [
-    "It doubles",
-    "It stays the same",
-    "It becomes four times as long",
-    "It halves"
-   ],
-   "a": 3,
-   "why": "The speed is frequency times wavelength. If the speed stays and one number doubles, the other must halve.",
-   "outcome": 0
-  },
-  {
-   "t": "mcq",
-   "p": "A tube open at both ends rings with a wave. Which tube gives the lowest note?",
+   "p": "Three tubes open at both ends are slapped gently. Which one rings with the lowest note?",
    "opts": [
     "The shortest tube",
     "The longest tube",
@@ -2430,64 +2451,38 @@
     "The thinnest tube only"
    ],
    "a": 1,
-   "why": "A longer tube holds a longer wave. A longer wave at the same speed has a lower frequency, so the note is lower.",
-   "outcome": 1
+   "why": "A longer tube holds a longer wave. At the same speed, a longer wave has a lower frequency, so the note is lower.",
+   "outcome": 3
   },
   {
    "t": "mcq",
-   "p": "A tube's note is 500 hertz and its wave is 0.68 metres long. What speed of sound does this give?",
+   "p": "What mainly sets the speed of a sound in a room?",
    "opts": [
-    "340 metres each second",
-    "735 metres each second",
-    "34 metres each second",
-    "3,400 metres each second"
-   ],
-   "a": 0,
-   "why": "Speed is frequency times wavelength, so 500 × 0.68 = 340. If you chose 735, you divided 500 by 0.68, which does not give a speed.",
-   "outcome": 1
-  },
-  {
-   "t": "mcq",
-   "p": "Why do we add a little extra to a tube's length when working out the wave inside?",
-   "opts": [
-    "The tube stretches when slapped",
-    "Sound goes slower at the ends",
-    "Air just outside the open ends also moves",
-    "The palm adds to the length"
-   ],
-   "a": 2,
-   "why": "At an open end the wave does not stop sharply. The air just beyond moves too, so the wave is a bit longer than the tube.",
-   "outcome": 1
-  },
-  {
-   "t": "mcq",
-   "p": "What sets the speed of sound in air?",
-   "opts": [
-    "The pitch of the note",
-    "The size of the source",
+    "How high the note is",
     "How hard the source is struck",
-    "The air itself, mostly its temperature"
+    "The size of the source",
+    "The material it travels through"
    ],
    "a": 3,
-   "why": "In the same air, every note goes at the same speed. The source sets the note, and the air sets the speed.",
-   "outcome": 2
+   "why": "In the same air, every note goes at the same speed. The source sets the frequency, and the material sets the speed.",
+   "outcome": 4
   },
   {
    "t": "mcq",
-   "p": "A girl hums at 200 hertz and a boy whistles at 1,000 hertz in the same room. Whose sound wave is longer?",
+   "p": "A very long wave goes 3 metres each second in water 1 metre deep. How fast is it in water 100 metres deep?",
    "opts": [
-    "The boy's wave",
-    "The girl's wave",
-    "They are the same length",
-    "The girl's, and it also travels slower"
+    "About 30 metres each second",
+    "About 3 metres each second",
+    "About 300 metres each second",
+    "About 0.03 metres each second"
    ],
-   "a": 1,
-   "why": "Both waves travel at the same speed in the same air. The lower note has fewer crests each second, so each wave is longer. If you chose the boy, you took a higher note to mean a longer wave.",
-   "outcome": 2
+   "a": 0,
+   "why": "For long waves, 100 times deeper water gives 10 times the speed. So 3 × 10 = 30 metres each second.",
+   "outcome": 4
   },
   {
    "t": "mcq",
-   "p": "A 440-hertz note goes from air into water. What stays the same?",
+   "p": "A note of 440 hertz passes from air into water. What stays the same?",
    "opts": [
     "The wavelength",
     "The speed",
@@ -2495,73 +2490,60 @@
     "The wavelength and the speed"
    ],
    "a": 2,
-   "why": "Crests cannot pile up or vanish at the border. As many leave each second as arrive, so the frequency stays. The new material resets the speed and the wavelength.",
-   "outcome": 3
-  },
-  {
-   "t": "mcq",
-   "p": "Red light goes from air into glass. What happens to its colour?",
-   "opts": [
-    "It stays red",
-    "It turns blue as its waves shorten",
-    "It turns orange as it slows",
-    "It fades to white"
-   ],
-   "a": 0,
-   "why": "Colour depends on the frequency, and the frequency stays the same. The waves get shorter and the light slows, but the colour does not change.",
-   "outcome": 3
-  },
-  {
-   "t": "mcq",
-   "p": "You hear a friend round a corner but cannot see them. What is the main reason?",
-   "opts": [
-    "Light cannot travel through air",
-    "Sound is faster than light",
-    "Light is quieter than sound",
-    "Sound waves are much longer than light waves"
-   ],
-   "a": 3,
-   "why": "A wave spreads a lot when it passes an edge or gap about as small as the wave is long. Sound waves are metres long and light waves are far shorter.",
-   "outcome": 4
-  },
-  {
-   "t": "mcq",
-   "p": "A hole is much smaller than the wave that meets it. What happens to the wave?",
-   "opts": [
-    "It passes through unchanged",
-    "Most of it is stopped",
-    "It speeds up",
-    "It turns into light"
-   ],
-   "a": 1,
-   "why": "A wave cannot get through a hole much smaller than its wavelength. A bigger hole lets it through.",
-   "outcome": 4
-  },
-  {
-   "t": "mcq",
-   "p": "A bat wants to find an insect 3 millimetres wide. Which call suits better?",
-   "opts": [
-    "A deep call with long waves",
-    "A loud call of any pitch",
-    "A very high call with short waves",
-    "A slow call with long gaps"
-   ],
-   "a": 2,
-   "why": "A wave cannot show detail much smaller than its length. A high call has a short wave, so it bounces clearly off a small insect.",
+   "why": "Crests cannot pile up or vanish at the surface, so as many enter the water each second as arrive. The water resets the speed and the wavelength.",
    "outcome": 5
   },
   {
    "t": "mcq",
-   "p": "Which statement about light is true today?",
+   "p": "Red light goes from air into glass, and its waves get shorter. Why does it still look red?",
+   "opts": [
+    "Glass is clear and adds no colour of its own",
+    "Colour goes with frequency, and the frequency stays the same",
+    "Light cannot change its wavelength in glass",
+    "The eye cannot see short waves"
+   ],
+   "a": 1,
+   "why": "The source sets the frequency, and the frequency does not change at the surface. The speed and the wavelength change, but the colour does not.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A girl hears her friend talking round a bend in a lane, but cannot see her. What is the main reason?",
+   "opts": [
+    "Light moves much more slowly than sound",
+    "Light cannot travel through air",
+    "Sound is stronger than light",
+    "Sound waves are metres long and spread round the bend, and light waves are far too short to"
+   ],
+   "a": 3,
+   "why": "A wave spreads most when the gap or edge is about as small as the wave is long. Sound waves are about the size of a doorway. Light waves are thousands of times smaller.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "A hospital scan uses sound waves about half a millimetre long. Which of these can it show clearly?",
+   "opts": [
+    "A baby's finger, a few millimetres wide",
+    "A single cell of the body",
+    "A single atom",
+    "A speck a hundred times smaller than the wave"
+   ],
+   "a": 0,
+   "why": "A wave cannot show anything much smaller than its own length. A finger is far bigger than the wave, so it shows. A cell and an atom are far smaller.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Which statement about light do physicists agree on today?",
    "opts": [
     "Light is only a wave",
     "Light is only a stream of packets",
-    "It was proved that light is made of ether",
-    "Physicists agree on the sums, not on what light is between tests"
+    "The sums that predict each test are agreed, and the picture of what light is between tests is still argued",
+    "Space is filled with an ether that carries light"
    ],
-   "a": 3,
-   "why": "Light acts like a wave in some tests and like packets in others. The sums that predict each test are agreed, and the picture of what light is between tests is still argued.",
-   "outcome": 5
+   "a": 2,
+   "why": "Light spreads like a wave and arrives in packets. The sums are agreed. Physicists still disagree on the picture, and no test has found an ether.",
+   "outcome": 7
   }
  ],
  "spotted": [
@@ -2594,9 +2576,9 @@
   "FM radio stations use waves about 3 metres long, and their long waves bend round hills and buildings. The shorter waves used for phone data are stopped more easily by walls.",
   "A hospital ultrasound scan uses sound of very short wavelength so that it can show a baby's fingers. A longer wave would blur the picture.",
   "Electron microscopes at research institutes in Bengaluru and other cities use electrons. Their waves are much shorter than light waves, so they show finer detail.",
-  "Polaroid sunglasses cut glare off water and roads by letting through only one direction of shake. Fishing families use them to see into shallow water.",
-  "Coastal alerts about swell and rough seas use the fact that long waves travel fast and arrive first, so far-off storms can be spotted days ahead.",
-  "A microwave oven, a metal lift and a foil wrapper all use the same fact. A hole much smaller than a wave stops the wave.",
+  "Polaroid sunglasses cut glare off water and roads by letting through only one direction of shake. Some people wear them to see into shallow water.",
+  "Long swell travels fast and arrives first. So warnings about kallakkadal on the Kerala coast follow storms far off in the southern Indian Ocean.",
+  "A microwave oven door, a metal lift and a foil wrapper keep radio waves out the same way. Their gaps are far smaller than the waves.",
   "The bansuri and the nadaswaram use the length of an air column to set each note. Players cover and open holes to change that length."
  ],
  "ask_kids": [
@@ -2611,16 +2593,16 @@
  ],
  "jokes": [
   {
-   "j": "Why was the stadium wave so good at keeping a secret?",
-   "a": "Because nobody left their seat to pass it on."
+   "j": "Why is a stadium wave a good science lesson?",
+   "a": "Everyone takes part and nobody goes anywhere."
   },
   {
    "j": "Why did the teacher end the rope lesson with a wave?",
    "a": "She wanted to say goodbye, and the rope was already in her hand."
   },
   {
-   "j": "Why are sea swells like very patient postal workers?",
-   "a": "They deliver news of a storm from thousands of kilometres away, and they never lose a crest."
+   "j": "Why did the fisher not trust the calm morning?",
+   "a": "The big swell had set off from a storm far out at sea days before."
   },
   {
    "j": "How do bats read the smallest print?",
@@ -2636,11 +2618,11 @@
   },
   {
    "j": "Why was the traffic jam like a wave?",
-   "a": "It moved backwards, and nobody in it went anywhere."
+   "a": "It moved backwards, and every car in it moved forwards."
   },
   {
-   "j": "Why does a tube always feel short?",
-   "a": "The wave inside it is twice as long as it is."
+   "j": "Why is a tube never as long as the wave inside it?",
+   "a": "The wave is about twice as long as the tube, plus a bit."
   },
   {
    "j": "Why did the note end up on the top shelf?",
@@ -2674,6 +2656,24 @@
    "how": "g1",
    "context": "This problem uses the wave rule for light, as in the Wave Triples game.",
    "why_maths": "The same rule works for very small and very large numbers. The frequency of light is so large that it needs a new way to say it."
+  },
+  {
+   "problem": "A speaker beside a pool plays 440 hertz. Sound goes 343 metres each second in air and 1,480 metres each second in water. What is the wavelength in each?",
+   "answer": "About 0.78 metres in air and 3.4 metres in water.",
+   "explain": "In air, 343 ÷ 440 = 0.78 metres. In water, 1,480 ÷ 440 = 3.36, which is about 3.4 metres. The frequency stays 440 hertz.",
+   "math_unit": "math.multiplication.multiplication-facts.L5",
+   "how": "g1",
+   "context": "This problem follows one note from air into water, as the card on borders does.",
+   "why_maths": "The frequency stays fixed, so dividing a bigger speed by the same frequency gives a longer wave."
+  },
+  {
+   "problem": "A speaker beside a pool plays 440 hertz. Sound goes 343 metres each second in air and 1,480 metres each second in water. What is the wavelength in each?",
+   "answer": "About 0.78 metres in air and 3.4 metres in water.",
+   "explain": "In air, 343 ÷ 440 = 0.78 metres. In water, 1,480 ÷ 440 = 3.36, which is about 3.4 metres. The frequency stays 440 hertz.",
+   "math_unit": "math.multiplication.multiplication-facts.L5",
+   "how": "g1",
+   "context": "This problem follows one note from air into water, as the card on borders does.",
+   "why_maths": "The frequency stays fixed, so dividing a bigger speed by the same frequency gives a longer wave."
   }
  ],
  "song": {
@@ -2783,7 +2783,7 @@
    "used_in": [
     "a2"
    ],
-   "plan": "Use a steel pressure cooker with its lid on, or a steel pot with a tight lid."
+   "plan": "Use a steel pot or a steel dabba with a tight lid."
   },
   {
    "id": "b-foil",
@@ -2848,12 +2848,12 @@
    "a": "Yes. Every note in the same air goes at the same speed."
   },
   {
-   "q": "A wave goes from air into water. Does its frequency change?",
-   "a": "No. The speed and the wavelength change, and the frequency stays."
+   "q": "How many octaves of sound can people hear?",
+   "a": "About ten, from about 20 hertz to about 20,000 hertz."
   },
   {
-   "q": "Why can you hear round a doorway but not see round it?",
-   "a": "Sound waves are much longer than light waves, so they spread more."
+   "q": "Which has the higher pitch: a note of 200 hertz or a note of 400 hertz?",
+   "a": "The note of 400 hertz, because more shakes each second give a higher pitch."
   },
   {
    "q": "What stops a radio wave from leaving a microwave oven?",
