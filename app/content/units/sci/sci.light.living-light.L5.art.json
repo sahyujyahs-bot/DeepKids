@@ -3,8 +3,20 @@
   "src": "media/img/sci.light.living-light.L5/expl.2.webp",
   "drawn": true
  },
+ "expl.3": {
+  "src": "media/img/sci.light.living-light.L5/expl.3.webp",
+  "drawn": true
+ },
+ "expl.4": {
+  "src": "media/img/sci.light.living-light.L5/expl.4.webp",
+  "drawn": true
+ },
  "expl.5": {
   "src": "media/img/sci.light.living-light.L5/expl.5.webp",
+  "drawn": true
+ },
+ "expl.6": {
+  "src": "media/img/sci.light.living-light.L5/expl.6.webp",
   "drawn": true
  },
  "setup.e1.1": {

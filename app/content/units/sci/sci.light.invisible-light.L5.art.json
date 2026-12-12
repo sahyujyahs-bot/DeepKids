@@ -1,6 +1,18 @@
 {
+ "expl.1": {
+  "src": "media/img/sci.light.invisible-light.L5/expl.1.webp",
+  "drawn": true
+ },
  "expl.2": {
   "src": "media/img/sci.light.invisible-light.L5/expl.2.webp",
+  "drawn": true
+ },
+ "expl.5": {
+  "src": "media/img/sci.light.invisible-light.L5/expl.5.webp",
+  "drawn": true
+ },
+ "expl.6": {
+  "src": "media/img/sci.light.invisible-light.L5/expl.6.webp",
   "drawn": true
  },
  "setup.e1.0": {
