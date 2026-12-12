@@ -92,10 +92,13 @@
      instead of the database's address. Without it (or if Google's script can't load) the plain button above is used. */
   function googleButton(b){
     load("https://accounts.google.com/gsi/client").then(()=>{const g=window.google?.accounts?.id;if(!g)return;
-      g.initialize({client_id:C.googleClientId,ux_mode:"popup",callback:async r=>{showWait("Signing you in…");try{sessionStorage.setItem("dk-signin","1")}catch(e){}const {error}=await sb.auth.signInWithIdToken({provider:"google",token:r.credential});if(error)return signInScreen("Couldn't sign in with Google. Try again.");location.reload()}});
+      const raw=btoa(String.fromCharCode(...crypto.getRandomValues(new Uint8Array(16))));
+      // Google puts a nonce in the sign-in token (always, for its one-tap prompt), and the database insists on being given it: Google gets the hash, the database the original
+      crypto.subtle.digest("SHA-256",new TextEncoder().encode(raw)).then(h=>{const hex=[...new Uint8Array(h)].map(x=>x.toString(16).padStart(2,"0")).join("");
+      g.initialize({client_id:C.googleClientId,ux_mode:"popup",nonce:hex,callback:async r=>{showWait("Signing you in…");try{sessionStorage.setItem("dk-signin","1")}catch(e){}const {error}=await sb.auth.signInWithIdToken({provider:"google",token:r.credential,nonce:raw});if(error)return signInScreen("Couldn't sign in with Google. Try again.");location.reload()}});
       // Google offers the account already on this phone in one tap, instead of the long list of every account
       if(!matchMedia("(display-mode: standalone)").matches)g.prompt();
-      const d=document.createElement("div");d.className="dkgo gbtn";b.replaceWith(d);g.renderButton(d,{theme:"outline",size:"large",shape:"pill",text:"continue_with",width:Math.max(200,Math.min(320,innerWidth-40))})}).catch(()=>{})}
+      const d=document.createElement("div");d.className="dkgo gbtn";b.replaceWith(d);g.renderButton(d,{theme:"outline",size:"large",shape:"pill",text:"continue_with",width:Math.max(200,Math.min(320,innerWidth-40))})})}).catch(()=>{})}
 
   /* ---------- helpers ---------- */
   const err=(code,message)=>Object.assign(new Error(message||code),{code});

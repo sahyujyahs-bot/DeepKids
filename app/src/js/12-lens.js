@@ -48,7 +48,7 @@ function uwLens(day = dayNo) {
       day,
       () => {
         const P = lensLeft(),
-          began = P.find((x) => beganSt()[at(x)]),
+          began = P.find((x) => justBegan(at(x))),
           liked = P.filter((x) => likeOn(at(x))),
           from = liked.length ? liked : P;
         const one = began || from[uwSeed(day) % Math.max(1, from.length)];

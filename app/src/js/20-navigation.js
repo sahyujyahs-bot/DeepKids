@@ -473,7 +473,14 @@ function renderMain() {
 // Each part but the last is a button that goes back to that level; CRUMBGO holds what each one does.
 let CRUMBGO = [];
 function navTrail() {
-  const names = { today: "Today", week: "Plan", journey: "Progress", library: "Library", stream: "Streams", newunits: "New units" },
+  const names = {
+      today: "Today",
+      week: "Plan",
+      journey: "Progress",
+      library: "Library",
+      stream: "Streams",
+      newunits: "New units",
+    },
     T = [],
     leave = () => {
       if (isPage()) ui.sheet = null;
@@ -493,12 +500,27 @@ function navTrail() {
     grouped = (G, L, cur, pick) => {
       const g = G.find((x) => x[1].includes(cur));
       if (!g) return;
-      T.push({ t: g[0], go: () => { leave(); pick(g[1][0]); render(); scrollTo(0, 0); } });
+      T.push({
+        t: g[0],
+        go: () => {
+          leave();
+          pick(g[1][0]);
+          render();
+          scrollTo(0, 0);
+        },
+      });
       if (g[1].length > 1) T.push({ t: (L.find((x) => x[0] === cur) || [])[1] || "" });
     };
   if (isPage() && ui.sheet.mode === "profile") {
     const k = PROF[ui.prof] ? ui.prof : WIDEMQ.matches ? "child" : "";
-    T.push({ t: "Profile", go: () => { ui.prof = ""; render(); scrollTo(0, 0); } });
+    T.push({
+      t: "Profile",
+      go: () => {
+        ui.prof = "";
+        render();
+        scrollTo(0, 0);
+      },
+    });
     if (k) T.push({ t: PROF[k][0] });
     return T;
   }

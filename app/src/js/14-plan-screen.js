@@ -53,7 +53,9 @@ function daysName(L) {
     const r = runs[runs.length - 1];
     r && WK.indexOf(d) === WK.indexOf(r[r.length - 1]) + 1 ? r.push(d) : runs.push([d]);
   });
-  return runs.map((r) => (r.length > 2 ? `${DAYN[r[0]]}–${DAYN[r[r.length - 1]]}` : r.map((d) => DAYN[d]).join(", "))).join(", ");
+  return runs
+    .map((r) => (r.length > 2 ? `${DAYN[r[0]]}–${DAYN[r[r.length - 1]]}` : r.map((d) => DAYN[d]).join(", ")))
+    .join(", ");
 }
 function dayTimesCard() {
   const G = dayGroups(),
@@ -85,7 +87,10 @@ function dgApply() {
   S.day = rest;
   S.alarm = { ...(S.alarm || {}), on: alarm, time: wake };
   ui.dg = null;
-  ui.dgTab = Math.max(0, dayGroups().findIndex((x) => x.days.includes(days[0])));
+  ui.dgTab = Math.max(
+    0,
+    dayGroups().findIndex((x) => x.days.includes(days[0])),
+  );
 }
 /* add by hand: what kind, whose, when, and how it repeats */
 const QREP = {
@@ -272,7 +277,9 @@ function subjectsCard() {
           st = S.board === "waldorf" ? "" : subjState(S.board, boardsOn(), k)[0],
           head = `<div class="sech"><div style="min-width:0"><h4>${SUBJ[k]}</h4>${st && st !== "Opening soon" ? `<span class="xs muted">${esc(st)}</span>` : ""}</div>${open ? `<button class="btn sm ${on ? "" : "soft"}" aria-pressed="${on}" data-act="subtog" data-s="${k}">${on ? "✓ Added" : "+ Add"}</button>` : `<span class="pill">Opening soon</span>`}</div>`;
         if (!on || !open) return `<div class="card subjset ${subjClass(k)}">${head}</div>`;
-        const L = (S.board === "combined" ? [] : boardClasses(boardsOn(), k)).length ? boardClasses(boardsOn(), k) : [1, 2, 3, 4, 5],
+        const L = (S.board === "combined" ? [] : boardClasses(boardsOn(), k)).length
+            ? boardClasses(boardsOn(), k)
+            : [1, 2, 3, 4, 5],
           l = S.levels[k],
           cur = schedule(k).filter((x) => x.u.level === l);
         return `<div class="card subjset ${subjClass(k)}">${head}<div class="row chips lvlrow">${L.map((n) => `<button type="button" class="chip lvlchip" aria-pressed="${l === n}" data-act="lvlset" data-s="${k}" data-l="${n}" aria-label="${word} ${n}"><b>${word} ${n}</b></button>`).join("")}</div>
@@ -334,11 +341,11 @@ const upcomingKeys = () =>
   S.unschool
     ? [...uwGoingIds(), ...uwPicks().map((p) => p.id)].map((id) => "unit|" + id)
     : S.subjects.flatMap((s) =>
-    plannedUnits(s)
-      .filter((u) => rank[statusOf(u.k)] < 2)
-      .slice(0, 12)
-      .map((u) => u.k),
-  );
+        plannedUnits(s)
+          .filter((u) => rank[statusOf(u.k)] < 2)
+          .slice(0, 12)
+          .map((u) => u.k),
+      );
 function boardWorkItems(all) {
   const out = [],
     W = weekSt(),
@@ -708,7 +715,9 @@ function unitsNow() {
   return ids;
 }
 // a check-in project is left when it has gone two days without a check-in
-const expLeft = (e) => !e.closed && Math.round((parse(today) - parse(e.checks?.length ? e.checks[e.checks.length - 1] : e.start)) / 864e5) >= 2;
+const expLeft = (e) =>
+  !e.closed &&
+  Math.round((parse(today) - parse(e.checks?.length ? e.checks[e.checks.length - 1] : e.start)) / 864e5) >= 2;
 function startedItems() {
   const now = unitsNow(),
     inNow = (x) => now.has(x.u?.k?.slice(5));
@@ -721,13 +730,29 @@ function startedItems() {
   strmItems()
     .filter((B) => beganSt()["make:" + B.id] && !triedOut("make:" + B.id) && !shown.has("make:" + B.id))
     .forEach((B) =>
-      out.push({ ty: "proj", title: B.name, st: "going", sub: `Streams › ${strmOf(B).name} · Level ${B.level}`, open: `data-act="strmopen" data-id="${esc(B.id)}"`, go: "Continue", stream: 1 }),
+      out.push({
+        ty: "proj",
+        title: B.name,
+        st: "going",
+        sub: `Streams › ${strmOf(B).name} · Level ${B.level}`,
+        open: `data-act="strmopen" data-id="${esc(B.id)}"`,
+        go: "Continue",
+        stream: 1,
+      }),
     );
   lensAll().forEach((L) =>
     L.moments.forEach((m, i) => {
       const k = lensKey(L, m);
       if (beganSt()[k] && !triedOut(k) && k !== uxSt().stay?.v?.lens)
-        out.push({ ty: "proj", title: m.t, st: "going", sub: `Learn through ${L.name.toLowerCase()}`, open: `data-act="lens" data-k="${L.k}" data-m="${i}"`, go: "Continue", stream: 1 });
+        out.push({
+          ty: "proj",
+          title: m.t,
+          st: "going",
+          sub: `Learn through ${L.name.toLowerCase()}`,
+          open: `data-act="lens" data-k="${L.k}" data-m="${i}"`,
+          go: "Continue",
+          stream: 1,
+        });
     }),
   );
   return out;

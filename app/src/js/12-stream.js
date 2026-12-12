@@ -924,7 +924,9 @@ function strmFor(id) {
 const trackSt = () => (triedSt().track = triedSt().track || {});
 function strmOngoing(date) {
   return strmItems()
-    .filter((B) => B.days && trackSt()["make:" + B.id] && trackSt()["make:" + B.id] <= date && !triedOut("make:" + B.id))
+    .filter(
+      (B) => B.days && trackSt()["make:" + B.id] && trackSt()["make:" + B.id] <= date && !triedOut("make:" + B.id),
+    )
     .map((B) => {
       const day = Math.round((parse(date) - parse(trackSt()["make:" + B.id])) / 864e5) + 1,
         t = B.checks.filter((c) => c[0] <= day).pop(),
@@ -948,6 +950,8 @@ const strmTrackCard = (B) =>
   B.days
     ? `<div class="card"><span class="eyebrow">Takes ${B.days} days</span><p class="sm">Get a short check-in on Today each day, saying what to look at or write down.</p><button class="btn sm ${trackSt()["make:" + B.id] ? "soft" : "accent"}" data-act="strmtrack" data-id="${esc(B.id)}">${trackSt()["make:" + B.id] ? "Stop the check-ins" : "Get a check-in each day"}</button></div>`
     : "";
+// opened within the last three days: that one comes first on Today until it is done; one opened and left longer ago goes back into the rotation
+const justBegan = (k) => beganSt()[k] && Math.round((parse(today) - parse(beganSt()[k])) / 864e5) <= 3;
 const beganSt = () => (triedSt().began = triedSt().began || {});
 function strmGo(id) {
   beganSt()["make:" + id] ||= today;
@@ -994,7 +998,8 @@ function strmTrail() {
   const B = strmItems().find((b) => b.id === ui.strmOpen),
     now = B
       ? strmOf(B)
-      : STREAMS.find((x) => x.k === ui.strm) || (ui.strm === "trivia" ? TRIVIA : ui.strm === "lens" ? LENSCARD : ui.strm === "why" ? WHYCARD : null),
+      : STREAMS.find((x) => x.k === ui.strm) ||
+        (ui.strm === "trivia" ? TRIVIA : ui.strm === "lens" ? LENSCARD : ui.strm === "why" ? WHYCARD : null),
     top = { t: "Streams", s: "" };
   if (!now) return [top];
   const key = now.k || ui.strm;

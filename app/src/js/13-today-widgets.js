@@ -268,7 +268,7 @@ function uwMake(day = dayNo) {
       "make",
       day,
       () => {
-        const began = strmItems().find((B) => beganSt()["make:" + B.id] && !triedOut("make:" + B.id));
+        const began = strmItems().find((B) => justBegan("make:" + B.id) && !triedOut("make:" + B.id));
         if (began) return began.id;
         const pool = uwMakePool(),
           liked = pool.filter((x) => likeOn("make:" + x.id)),
@@ -317,7 +317,12 @@ function uwWhy(day = dayNo) {
     ),
     x = L.find((q) => q.n === n);
   return x
-    ? uwTried("k-warm", `data-act="why" data-n="${x.n}"`, `<span class="eyebrow">A big question</span><b>${esc(x.q)}</b>`, "why:" + x.n)
+    ? uwTried(
+        "k-warm",
+        `data-act="why" data-n="${x.n}"`,
+        `<span class="eyebrow">A big question</span><b>${esc(x.q)}</b>`,
+        "why:" + x.n,
+      )
     : "";
 }
 // when there is nothing left to make for their interests: a few more interests to add, one tap each

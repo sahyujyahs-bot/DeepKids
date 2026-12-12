@@ -230,11 +230,7 @@ function schedule(subj, limitDays = 420, fromTomorrow = false) {
   const doneToday = S.log.some((l) => l.date === today && l.subj === subj);
   for (let k = 0; k < limitDays && queue.length; k++) {
     const s = iso(d);
-    if (
-      days.includes(d.getDay()) &&
-      !S.skips[s + "|" + subj] &&
-      !(s === today && (doneToday || fromTomorrow))
-    )
+    if (days.includes(d.getDay()) && !S.skips[s + "|" + subj] && !(s === today && (doneToday || fromTomorrow)))
       out.push({ date: s, subj, ...fxTake(queue, s) });
     d.setDate(d.getDate() + 1);
   }

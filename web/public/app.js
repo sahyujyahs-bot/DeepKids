@@ -1402,11 +1402,7 @@ function schedule(subj, limitDays = 420, fromTomorrow = false) {
   const doneToday = S.log.some((l) => l.date === today && l.subj === subj);
   for (let k = 0; k < limitDays && queue.length; k++) {
     const s = iso(d);
-    if (
-      days.includes(d.getDay()) &&
-      !S.skips[s + "|" + subj] &&
-      !(s === today && (doneToday || fromTomorrow))
-    )
+    if (days.includes(d.getDay()) && !S.skips[s + "|" + subj] && !(s === today && (doneToday || fromTomorrow)))
       out.push({ date: s, subj, ...fxTake(queue, s) });
     d.setDate(d.getDate() + 1);
   }
@@ -8692,7 +8688,6 @@ function fxDraw(open, cards) {
     done = SL.filter((s) => fxSecState(u, s) === "done").length,
     pos = F.pos[u.id],
     cont = pos && typeof pos === "object" ? pos.s : -1,
-    tot = SL.reduce((a, s) => a + s.mins, 0),
     spent = Object.values(T).reduce((a, b) => a + b, 0),
     cls = +u.id.slice(-1),
     TR = fxTiers(u, SL),
@@ -9525,7 +9520,7 @@ function fxPS(id, p) {
 function fxAnsShare(id) {
   const I = DATA.units?.[id] || {},
     D = fxSt().done[id] || {},
-    tot = (I.parts || []).reduce((n, p) => n + (p[6] ? (p[4] || 0) : 0), 0),
+    tot = (I.parts || []).reduce((n, p) => n + (p[6] ? p[4] || 0 : 0), 0),
     got = Object.keys(D).filter((k) => k.startsWith("q:")).length;
   return tot ? got / tot : 0;
 }
@@ -9555,11 +9550,7 @@ function fxUnitStOf(k) {
   if (X.length && X.every((x) => x === "done")) return "mastered";
   // done: marked by the family, every main part finished (the extras are optional), or 70% of its questions answered
   const core = P.map((p, i) => [p, X[i]]).filter(([p]) => sp.has(p[0]));
-  if (
-    fxSt().done[id]?.["unit:man"] ||
-    (core.length && core.every(([, x]) => x === "done")) ||
-    fxAnsShare(id) >= 0.7
-  )
+  if (fxSt().done[id]?.["unit:man"] || (core.length && core.every(([, x]) => x === "done")) || fxAnsShare(id) >= 0.7)
     return "completed";
   return X.some((x) => x !== "none") || Object.keys(fxSt().done[id] || {}).some((d) => d.startsWith("open:"))
     ? "learning"
@@ -9571,8 +9562,6 @@ function fxLogSession(id) {
     F = fxSt(),
     g = u && fxDays(u)[0];
   if (g && !S.log.some((l) => l.date === today && l.key === u.k && l.kind !== "skipped")) {
-    const X = fxStates(id),
-      P = fxParts(u);
     if ((F.day[id]?.[today] || 0) >= fxCap(u) * 60) logSession(u, "plan");
   }
   save();
@@ -10063,7 +10052,7 @@ function uwLens(day = dayNo) {
       day,
       () => {
         const P = lensLeft(),
-          began = P.find((x) => beganSt()[at(x)]),
+          began = P.find((x) => justBegan(at(x))),
           liked = P.filter((x) => likeOn(at(x))),
           from = liked.length ? liked : P;
         const one = began || from[uwSeed(day) % Math.max(1, from.length)];
@@ -10591,7 +10580,11 @@ async function invFindPicture(id) {
       const w = await window.DK_PLATFORM.lookup(
         `${spaced} ${i.cat === "game" ? "game" : i.cat === "book" ? "book" : ""}`,
       );
-      if (!w.none) about = `${w.snippet} (${w.site})`.replace(/&quot;/g, '"').replace(/&#0?39;|&apos;/g, "'").replace(/&amp;/g, "&");
+      if (!w.none)
+        about = `${w.snippet} (${w.site})`
+          .replace(/&quot;/g, '"')
+          .replace(/&#0?39;|&apos;/g, "'")
+          .replace(/&amp;/g, "&");
     } catch (e) {}
   }
   const j = find();
@@ -10922,7 +10915,9 @@ function topicHits(q, min = 1, max = 12) {
 /* The rest of what DeepKids has on a word or a sentence: things to make (Streams), lens moments, games inside units and
    research papers. Searching a topic, or telling DeepKids "we played badminton", finds these next to the units. */
 function contentMatches(text, n = 3) {
-  const q = String(text || "").trim().toLowerCase(),
+  const q = String(text || "")
+      .trim()
+      .toLowerCase(),
     words = q ? searchWords(q) : [];
   if (!words.length) return { streams: [], lens: [], games: [], papers: [], why: [], n: 0 };
   const score = (hay, strong = "") => {
@@ -10953,9 +10948,21 @@ function contentMatches(text, n = 3) {
       (r) => [r.L.name, (r.L.match || []).join(" "), (r.L.for || []).join(" "), r.m.t, r.m.see].join(" "),
       (r) => r.L.name + " " + (r.L.match || []).join(" "),
     ),
-    games: top(gameRows, (r) => [r.g.t, r.u.title, r.u.topic].join(" "), (r) => r.g.t),
-    papers: top(rsAll(), (p) => [p.title, p.blurb, (p.tags || []).join(" ")].join(" "), (p) => p.title + " " + (p.tags || []).join(" ")),
-    why: top(whyAll(), (x) => [x.q, x.c].join(" "), (x) => x.q),
+    games: top(
+      gameRows,
+      (r) => [r.g.t, r.u.title, r.u.topic].join(" "),
+      (r) => r.g.t,
+    ),
+    papers: top(
+      rsAll(),
+      (p) => [p.title, p.blurb, (p.tags || []).join(" ")].join(" "),
+      (p) => p.title + " " + (p.tags || []).join(" "),
+    ),
+    why: top(
+      whyAll(),
+      (x) => [x.q, x.c].join(" "),
+      (x) => x.q,
+    ),
   };
   out.n = out.streams.length + out.lens.length + out.games.length + out.papers.length + out.why.length;
   return out;
@@ -10965,13 +10972,29 @@ const matchRow = (kind, title, act) =>
   `<div class="findrow"><button class="plain trow mrow" ${act}><span style="min-width:0;flex:1;overflow-wrap:anywhere"><span class="xs muted">${kind}</span><br><b>${esc(title)}</b></span>${icon("next")}</button></div>`;
 function contentRows(M) {
   const rows = [
-    ...M.lens.map((r) => matchRow(`Learn through ${esc(r.L.name.toLowerCase())}`, r.m.t, `data-act="lens" data-k="${r.L.k}" data-m="${r.i}"`)),
-    ...M.streams.map((B) => matchRow(`Streams › ${esc(strmOf(B).name)} · Level ${B.level}`, B.name, `data-act="strmopen" data-id="${esc(B.id)}"`)),
-    ...M.games.map((r) => matchRow(`Game · ${esc(r.u.title)}`, r.g.t, `data-act="qgame" data-u="${esc(r.id)}" data-g="${esc(r.g.id)}"`)),
+    ...M.lens.map((r) =>
+      matchRow(
+        `Learn through ${esc(r.L.name.toLowerCase())}`,
+        r.m.t,
+        `data-act="lens" data-k="${r.L.k}" data-m="${r.i}"`,
+      ),
+    ),
+    ...M.streams.map((B) =>
+      matchRow(
+        `Streams › ${esc(strmOf(B).name)} · Level ${B.level}`,
+        B.name,
+        `data-act="strmopen" data-id="${esc(B.id)}"`,
+      ),
+    ),
+    ...M.games.map((r) =>
+      matchRow(`Game · ${esc(r.u.title)}`, r.g.t, `data-act="qgame" data-u="${esc(r.id)}" data-g="${esc(r.g.id)}"`),
+    ),
     ...M.why.map((x) => matchRow("Why question", x.q, `data-act="why" data-n="${x.n}"`)),
     ...M.papers.map((p) => matchRow("Research paper", p.title, `data-act="paper" data-p="${esc(p.id)}"`)),
   ];
-  return rows.length ? `<div class="col" style="gap:8px"><b class="sm muted">Also in DeepKids</b>${rows.join("")}</div>` : "";
+  return rows.length
+    ? `<div class="col" style="gap:8px"><b class="sm muted">Also in DeepKids</b>${rows.join("")}</div>`
+    : "";
 }
 /* The one answer to anything a family types or tells us (the search bars, an interest, something they did, an item for the
    HomeShelf): the units, then streams, lens, games and papers that match, and for what has no perfect match the web, IAm
@@ -10979,7 +11002,11 @@ function contentRows(M) {
    caller shows its own); o.ai false: no web or AI offer. */
 // a question that wants an answer ("What is god", "why is the sky blue") rather than a topic to study
 const isQuestion = (q) =>
-  /\?\s*$/.test(q) || (/^(what|why|how|who|whom|whose|when|where|which|is|are|am|was|were|can|could|does|do|did|should|will|would)\b/i.test(q.trim()) && q.trim().split(/\s+/).length >= 3);
+  /\?\s*$/.test(q) ||
+  (/^(what|why|how|who|whom|whose|when|where|which|is|are|am|was|were|can|could|does|do|did|should|will|would)\b/i.test(
+    q.trim(),
+  ) &&
+    q.trim().split(/\s+/).length >= 3);
 function matchPanel(q, o = {}) {
   q = String(q || "").trim();
   if (!q) return "";
@@ -10989,7 +11016,9 @@ function matchPanel(q, o = {}) {
       L = liveHits(q);
     return (
       liveCard(q, false, true) +
-      (R.length || L.length ? `<b class="sm muted">Lessons that may help</b>${L.map(liveRow).join("")}${R.map(findRow).join("")}` : "") +
+      (R.length || L.length
+        ? `<b class="sm muted">Lessons that may help</b>${L.map(liveRow).join("")}${R.map(findRow).join("")}`
+        : "") +
       contentRows(contentMatches(q))
     );
   }
@@ -11000,7 +11029,8 @@ function matchPanel(q, o = {}) {
   return L.map(liveRow).join("") + U.map(findRow).join("") + contentRows(M) + (o.ai === false ? "" : liveCard(q, any));
 }
 // under a box where something was typed in: what DeepKids has on it (ui.mq says where it was typed)
-const matchAfter = (kind) => (ui.mq?.k === kind ? `<section class="sec matchafter">${matchPanel(ui.mq.q)}</section>` : "");
+const matchAfter = (kind) =>
+  ui.mq?.k === kind ? `<section class="sec matchafter">${matchPanel(ui.mq.q)}</section>` : "";
 function topicRow(u) {
   if (u.board === "combined") {
     const B = (u.c?.boards || []).map((x) => `${BNAME[x.b] || x.b} ${x.ref}`).join(", ");
@@ -11090,9 +11120,7 @@ function topicsTab() {
   let h = `<section class="sec"><div class="card"><div class="row nowrap"><input class="inp" id="tq" placeholder="Search any topic: volcanoes, fractions, Akbar…" value="${esc(q)}" maxlength="80"><button class="btn sm" data-act="tfind">Search</button></div>
     <p class="xs muted">${q ? `${hits.length} found in the syllabuses and DeepKids topics.` : "Search, or browse every chapter of every board below."}</p></div>`;
   if (q) {
-    h +=
-      matchPanel(q) +
-      `</section>`;
+    h += matchPanel(q) + `</section>`;
     return h;
   }
   const track = ui.btrack || (onDkTrack() ? "dk" : "board"),
@@ -12066,7 +12094,9 @@ function liveCard(q, any = false, ask = false) {
         : `<button class="btn sm line" data-act="freq" data-q="${esc(q)}">Ask DeepKids to write it · free, in 48 hours</button>`
     }</div>${asked ? `<p class="sm">You asked DeepKids to write this. The full lesson will come here within 48 hours.</p>` : ""}`,
     body = `${any || ask ? "" : `<p class="sm">Nothing on “${esc(q)}” yet.</p>`}${web ? webAnswer(q) : ""}${ui.live?.err ? `<p class="sm err">${esc(ui.live.err)}</p>` : ""}${btns}`;
-  return any ? `<details class="card moreopts"><summary class="sm"><b>Not quite what you wanted?</b></summary>${body}</details>` : body;
+  return any
+    ? `<details class="card moreopts"><summary class="sm"><b>Not quite what you wanted?</b></summary>${body}</details>`
+    : body;
 }
 function liveView(id) {
   const L = (S.live || {})[id];
@@ -13470,7 +13500,9 @@ function strmFor(id) {
 const trackSt = () => (triedSt().track = triedSt().track || {});
 function strmOngoing(date) {
   return strmItems()
-    .filter((B) => B.days && trackSt()["make:" + B.id] && trackSt()["make:" + B.id] <= date && !triedOut("make:" + B.id))
+    .filter(
+      (B) => B.days && trackSt()["make:" + B.id] && trackSt()["make:" + B.id] <= date && !triedOut("make:" + B.id),
+    )
     .map((B) => {
       const day = Math.round((parse(date) - parse(trackSt()["make:" + B.id])) / 864e5) + 1,
         t = B.checks.filter((c) => c[0] <= day).pop(),
@@ -13494,6 +13526,8 @@ const strmTrackCard = (B) =>
   B.days
     ? `<div class="card"><span class="eyebrow">Takes ${B.days} days</span><p class="sm">Get a short check-in on Today each day, saying what to look at or write down.</p><button class="btn sm ${trackSt()["make:" + B.id] ? "soft" : "accent"}" data-act="strmtrack" data-id="${esc(B.id)}">${trackSt()["make:" + B.id] ? "Stop the check-ins" : "Get a check-in each day"}</button></div>`
     : "";
+// opened within the last three days: that one comes first on Today until it is done; one opened and left longer ago goes back into the rotation
+const justBegan = (k) => beganSt()[k] && Math.round((parse(today) - parse(beganSt()[k])) / 864e5) <= 3;
 const beganSt = () => (triedSt().began = triedSt().began || {});
 function strmGo(id) {
   beganSt()["make:" + id] ||= today;
@@ -13540,7 +13574,8 @@ function strmTrail() {
   const B = strmItems().find((b) => b.id === ui.strmOpen),
     now = B
       ? strmOf(B)
-      : STREAMS.find((x) => x.k === ui.strm) || (ui.strm === "trivia" ? TRIVIA : ui.strm === "lens" ? LENSCARD : ui.strm === "why" ? WHYCARD : null),
+      : STREAMS.find((x) => x.k === ui.strm) ||
+        (ui.strm === "trivia" ? TRIVIA : ui.strm === "lens" ? LENSCARD : ui.strm === "why" ? WHYCARD : null),
     top = { t: "Streams", s: "" };
   if (!now) return [top];
   const key = now.k || ui.strm;
@@ -13845,14 +13880,18 @@ Object.assign(ACT, {
 const whyAll = () => DATA.why || [];
 const WHYCARD = {
   name: "Big why questions",
-  about: "Why do we breathe? How was the Moon made? The questions children ask, answered plainly, with the different views side by side.",
+  about:
+    "Why do we breathe? How was the Moon made? The questions children ask, answered plainly, with the different views side by side.",
   pic: { k: "cards", c: ["❓", "🌙", "💨"] },
 };
 const whyBy = (n) => whyAll().find((x) => x.n === +n);
 function whyList(inStreams) {
   return `${inStreams ? `<section class="sec pagetop"><h1>${WHYCARD.name}</h1><p class="sm muted">${WHYCARD.about}</p></section>` : `<section class="sec"><p class="sm muted">${WHYCARD.about}</p></section>`}
    <section class="sec strmlist">${whyAll()
-     .map((x) => `<button class="menurow" data-act="why" data-n="${x.n}"><span class="fs6">❓</span><span><b>${esc(x.q)}</b><br><span class="xs muted">${esc(DATA.units?.[x.u]?.title || "")}</span></span>${icon("next")}</button>`)
+     .map(
+       (x) =>
+         `<button class="menurow" data-act="why" data-n="${x.n}"><span class="fs6">❓</span><span><b>${esc(x.q)}</b><br><span class="xs muted">${esc(DATA.units?.[x.u]?.title || "")}</span></span>${icon("next")}</button>`,
+     )
      .join("")}</section>`;
 }
 // the explanation behind a question, found in its unit once that has loaded
@@ -13871,7 +13910,10 @@ function whyAnswer(x) {
   }
   const e = (U.explanations || []).find((y) => y.concept === x.c);
   if (!e) return `<p class="note">Open the unit to read the answer.</p>`;
-  const NOT_YET = { debated: "Scientists have not agreed on this yet, so the views are shown side by side.", idea: "This is an idea that fits the evidence so far. It is not settled." };
+  const NOT_YET = {
+    debated: "Scientists have not agreed on this yet, so the views are shown side by side.",
+    idea: "This is an idea that fits the evidence so far. It is not settled.",
+  };
   return `${NOT_YET[e.status] ? `<p class="sm muted">${NOT_YET[e.status]}</p>` : ""}${e.definition ? `<p><b>${esc(e.definition)}</b></p>` : ""}<p>${esc(e.description || "")}</p>${(e.examples || []).length ? `<ul class="sm">${e.examples.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}${(e.perspectives || []).map((p) => `<div class="card"><span class="eyebrow">${esc(p.who || "")}</span><p class="sm">${esc(p.explanation || p.view || "")}</p></div>`).join("")}`;
 }
 function whyView() {
@@ -14157,7 +14199,7 @@ function uwMake(day = dayNo) {
       "make",
       day,
       () => {
-        const began = strmItems().find((B) => beganSt()["make:" + B.id] && !triedOut("make:" + B.id));
+        const began = strmItems().find((B) => justBegan("make:" + B.id) && !triedOut("make:" + B.id));
         if (began) return began.id;
         const pool = uwMakePool(),
           liked = pool.filter((x) => likeOn("make:" + x.id)),
@@ -14206,7 +14248,12 @@ function uwWhy(day = dayNo) {
     ),
     x = L.find((q) => q.n === n);
   return x
-    ? uwTried("k-warm", `data-act="why" data-n="${x.n}"`, `<span class="eyebrow">A big question</span><b>${esc(x.q)}</b>`, "why:" + x.n)
+    ? uwTried(
+        "k-warm",
+        `data-act="why" data-n="${x.n}"`,
+        `<span class="eyebrow">A big question</span><b>${esc(x.q)}</b>`,
+        "why:" + x.n,
+      )
     : "";
 }
 // when there is nothing left to make for their interests: a few more interests to add, one tap each
@@ -14737,7 +14784,12 @@ function tRow(it, date, focus) {
       : "";
   const upNext =
     (it === focus ? it.kind !== "lesson" || open : it.kind === "lesson" && open) && date === today && !it.done;
-  return `<div class="tr ${col} ${it.done ? "done" : ""} ${it === focus ? "focus" : ""} ${missed ? "missed" : ""}" data-r="${esc(it.id)}"><span class="t num">${drag ? `<span class="dh" aria-label="Drag to change the order">⠿</span>` : ""}${hh}<small>${ap}</small></span><div class="tcard">${dayPic(it)}${mid}${L ? "" : `<button class="m plain" data-act="topen" data-id="${it.id}" aria-expanded="${open}"><b>${esc(it.kind === "lesson" ? chT(it.u) : it.title)}</b><span>${tag}${it.kind === "lesson" ? SUBJ[it.s] + " · " + (it.n ? lessonPos(it.u, it.n, it.tot) + " · " : "") : ""}${S.tl[date + "|" + it.id] === "skip" ? "skipped today" : S.tl[date + "|" + it.id] === "missed" ? "didn't happen" : it.skipped ? "skipped" : it.done && it.doneAt != null ? "done at " + clock(it.doneAt) : it.done && it.doneNoTime ? "done, time not recorded" : it.kind === "event" && it.ev ? evShort(it.ev) : it.kind === "exps" ? esc(it.sub) : esc(ROLE[it.who]) + " · " + mins(it.dur / 60)}</span></button>`}${(() => { const ck = `<button class="ck" data-act="tlcheck" ${a} aria-label="${it.done ? "Done. Tap to mark not done" : "Mark done"}: ${esc(it.title)}" title="${it.done ? "Done. Tap to mark not done" : "Mark done"}">${icon("check")}</button>`; return it.kind === "lesson" && it.u?.k ? `<span class="tcend">${likeBtn(it.u.k, chT(it.u), "inkheart")}${ck}</span>` : ck; })()}${upNext ? upNextActions(it, a, it === focus) : ""}${open ? `<div class="tdet">${itemDetail(it, date, upNext)}</div>` : ""}</div></div>`;
+  return `<div class="tr ${col} ${it.done ? "done" : ""} ${it === focus ? "focus" : ""} ${missed ? "missed" : ""}" data-r="${esc(it.id)}"><span class="t num">${drag ? `<span class="dh" aria-label="Drag to change the order">⠿</span>` : ""}${hh}<small>${ap}</small></span><div class="tcard">${dayPic(it)}${mid}${L ? "" : `<button class="m plain" data-act="topen" data-id="${it.id}" aria-expanded="${open}"><b>${esc(it.kind === "lesson" ? chT(it.u) : it.title)}</b><span>${tag}${it.kind === "lesson" ? SUBJ[it.s] + " · " + (it.n ? lessonPos(it.u, it.n, it.tot) + " · " : "") : ""}${S.tl[date + "|" + it.id] === "skip" ? "skipped today" : S.tl[date + "|" + it.id] === "missed" ? "didn't happen" : it.skipped ? "skipped" : it.done && it.doneAt != null ? "done at " + clock(it.doneAt) : it.done && it.doneNoTime ? "done, time not recorded" : it.kind === "event" && it.ev ? evShort(it.ev) : it.kind === "exps" ? esc(it.sub) : esc(ROLE[it.who]) + " · " + mins(it.dur / 60)}</span></button>`}${(() => {
+    const ck = `<button class="ck" data-act="tlcheck" ${a} aria-label="${it.done ? "Done. Tap to mark not done" : "Mark done"}: ${esc(it.title)}" title="${it.done ? "Done. Tap to mark not done" : "Mark done"}">${icon("check")}</button>`;
+    return it.kind === "lesson" && it.u?.k
+      ? `<span class="tcend">${likeBtn(it.u.k, chT(it.u), "inkheart")}${ck}</span>`
+      : ck;
+  })()}${upNext ? upNextActions(it, a, it === focus) : ""}${open ? `<div class="tdet">${itemDetail(it, date, upNext)}</div>` : ""}</div></div>`;
 }
 function timeline(date) {
   const items = dayPlan(date),
@@ -14988,18 +15040,82 @@ function offerList() {
    ask a why. One at a time, not every day, and never on the first day. [id, title, what, the button's attributes,
    done already without a tick] */
 const EXPLORE = [
-  ["photo", "Save a photo of your child's work", "A drawing, a model, a worksheet. It goes into Skills and photos in Progress.", 'data-act="uploads"'],
-  ["interests", "Add what your child loves", "Interests choose the lessons, things to make and trivia you see. Add a few.", 'data-act="profile" data-p="child"', () => intSt().length >= 6],
-  ["week", "Add a class or an outing to your plan", "Swimming on Tuesdays, a trip on Sunday. Lessons fit around them.", 'data-act="toplan"', () => S.events.length > 0],
-  ["shelf", "Add something to your HomeShelf", "Books, kits and games you already have. We match them to your lessons.", 'data-act="gotab" data-tab="library" data-lt="have"'],
-  ["books", "See books worth reading", "Book recommendations and free books to read online.", 'data-act="gotab" data-tab="library" data-lt="suggest"'],
-  ["games", "Check out a game", "Our own games, played right in the app.", 'data-act="gotab" data-tab="library" data-lt="games"'],
-  ["iam", "Ask the Guru a “why”", "Children ask one every day. Tap the lion in the corner and ask it together.", 'data-act="exploreiam"'],
-  ["streams", "Make something from Streams", "Pick one thing to make with what you have at home.", 'data-act="gotab" data-tab="stream"'],
-  ["parent", "Tell us about you", "Your name, wake-up and prep times, so the plan fits your day.", 'data-act="parent"', () => !!S.parent?.saved],
-  ["child", "Complete your child's profile", "A photo and the right age help us pick the right lessons.", 'data-act="profile" data-p="child"', () => !!S.photo],
-  ["print", "Print a worksheet", "Ten minutes at the table, away from the screen. Find one in the Library.", 'data-act="gotab" data-tab="library"'],
-  ["progress", "See how far you've come", "Open Progress: what is done, and how it matches the board.", 'data-act="gotab" data-tab="journey"'],
+  [
+    "photo",
+    "Save a photo of your child's work",
+    "A drawing, a model, a worksheet. It goes into Skills and photos in Progress.",
+    'data-act="uploads"',
+  ],
+  [
+    "interests",
+    "Add what your child loves",
+    "Interests choose the lessons, things to make and trivia you see. Add a few.",
+    'data-act="profile" data-p="child"',
+    () => intSt().length >= 6,
+  ],
+  [
+    "week",
+    "Add a class or an outing to your plan",
+    "Swimming on Tuesdays, a trip on Sunday. Lessons fit around them.",
+    'data-act="toplan"',
+    () => S.events.length > 0,
+  ],
+  [
+    "shelf",
+    "Add something to your HomeShelf",
+    "Books, kits and games you already have. We match them to your lessons.",
+    'data-act="gotab" data-tab="library" data-lt="have"',
+  ],
+  [
+    "books",
+    "See books worth reading",
+    "Book recommendations and free books to read online.",
+    'data-act="gotab" data-tab="library" data-lt="suggest"',
+  ],
+  [
+    "games",
+    "Check out a game",
+    "Our own games, played right in the app.",
+    'data-act="gotab" data-tab="library" data-lt="games"',
+  ],
+  [
+    "iam",
+    "Ask the Guru a “why”",
+    "Children ask one every day. Tap the lion in the corner and ask it together.",
+    'data-act="exploreiam"',
+  ],
+  [
+    "streams",
+    "Make something from Streams",
+    "Pick one thing to make with what you have at home.",
+    'data-act="gotab" data-tab="stream"',
+  ],
+  [
+    "parent",
+    "Tell us about you",
+    "Your name, wake-up and prep times, so the plan fits your day.",
+    'data-act="parent"',
+    () => !!S.parent?.saved,
+  ],
+  [
+    "child",
+    "Complete your child's profile",
+    "A photo and the right age help us pick the right lessons.",
+    'data-act="profile" data-p="child"',
+    () => !!S.photo,
+  ],
+  [
+    "print",
+    "Print a worksheet",
+    "Ten minutes at the table, away from the screen. Find one in the Library.",
+    'data-act="gotab" data-tab="library"',
+  ],
+  [
+    "progress",
+    "See how far you've come",
+    "Open Progress: what is done, and how it matches the board.",
+    'data-act="gotab" data-tab="journey"',
+  ],
 ];
 function exploreCard() {
   if (!S.setup) return "";
@@ -15023,9 +15139,7 @@ function exploreCard() {
 }
 // search at the top of Today: a topic in, the units we have out, each one to do now, tomorrow or later
 function findBar() {
-  const q = (ui.fq || "").trim(),
-    hits = q ? topicHits(q).slice(0, 6) : [],
-    mine = q ? liveHits(q) : [];
+  const q = (ui.fq || "").trim();
   return `<section class="sec findbar"><div class="row nowrap"><input class="inp" id="fq" placeholder="What shall we learn? volcanoes, fractions, Akbar…" value="${esc(ui.fq || "")}" maxlength="80"><button class="btn sm" data-act="ffind">${q ? "Clear" : "Find"}</button></div>${
     q ? matchPanel(q) : ""
   }</section>`;
@@ -15572,7 +15686,9 @@ function daysName(L) {
     const r = runs[runs.length - 1];
     r && WK.indexOf(d) === WK.indexOf(r[r.length - 1]) + 1 ? r.push(d) : runs.push([d]);
   });
-  return runs.map((r) => (r.length > 2 ? `${DAYN[r[0]]}–${DAYN[r[r.length - 1]]}` : r.map((d) => DAYN[d]).join(", "))).join(", ");
+  return runs
+    .map((r) => (r.length > 2 ? `${DAYN[r[0]]}–${DAYN[r[r.length - 1]]}` : r.map((d) => DAYN[d]).join(", ")))
+    .join(", ");
 }
 function dayTimesCard() {
   const G = dayGroups(),
@@ -15604,7 +15720,10 @@ function dgApply() {
   S.day = rest;
   S.alarm = { ...(S.alarm || {}), on: alarm, time: wake };
   ui.dg = null;
-  ui.dgTab = Math.max(0, dayGroups().findIndex((x) => x.days.includes(days[0])));
+  ui.dgTab = Math.max(
+    0,
+    dayGroups().findIndex((x) => x.days.includes(days[0])),
+  );
 }
 /* add by hand: what kind, whose, when, and how it repeats */
 const QREP = {
@@ -15791,7 +15910,9 @@ function subjectsCard() {
           st = S.board === "waldorf" ? "" : subjState(S.board, boardsOn(), k)[0],
           head = `<div class="sech"><div style="min-width:0"><h4>${SUBJ[k]}</h4>${st && st !== "Opening soon" ? `<span class="xs muted">${esc(st)}</span>` : ""}</div>${open ? `<button class="btn sm ${on ? "" : "soft"}" aria-pressed="${on}" data-act="subtog" data-s="${k}">${on ? "✓ Added" : "+ Add"}</button>` : `<span class="pill">Opening soon</span>`}</div>`;
         if (!on || !open) return `<div class="card subjset ${subjClass(k)}">${head}</div>`;
-        const L = (S.board === "combined" ? [] : boardClasses(boardsOn(), k)).length ? boardClasses(boardsOn(), k) : [1, 2, 3, 4, 5],
+        const L = (S.board === "combined" ? [] : boardClasses(boardsOn(), k)).length
+            ? boardClasses(boardsOn(), k)
+            : [1, 2, 3, 4, 5],
           l = S.levels[k],
           cur = schedule(k).filter((x) => x.u.level === l);
         return `<div class="card subjset ${subjClass(k)}">${head}<div class="row chips lvlrow">${L.map((n) => `<button type="button" class="chip lvlchip" aria-pressed="${l === n}" data-act="lvlset" data-s="${k}" data-l="${n}" aria-label="${word} ${n}"><b>${word} ${n}</b></button>`).join("")}</div>
@@ -15853,11 +15974,11 @@ const upcomingKeys = () =>
   S.unschool
     ? [...uwGoingIds(), ...uwPicks().map((p) => p.id)].map((id) => "unit|" + id)
     : S.subjects.flatMap((s) =>
-    plannedUnits(s)
-      .filter((u) => rank[statusOf(u.k)] < 2)
-      .slice(0, 12)
-      .map((u) => u.k),
-  );
+        plannedUnits(s)
+          .filter((u) => rank[statusOf(u.k)] < 2)
+          .slice(0, 12)
+          .map((u) => u.k),
+      );
 function boardWorkItems(all) {
   const out = [],
     W = weekSt(),
@@ -16227,7 +16348,9 @@ function unitsNow() {
   return ids;
 }
 // a check-in project is left when it has gone two days without a check-in
-const expLeft = (e) => !e.closed && Math.round((parse(today) - parse(e.checks?.length ? e.checks[e.checks.length - 1] : e.start)) / 864e5) >= 2;
+const expLeft = (e) =>
+  !e.closed &&
+  Math.round((parse(today) - parse(e.checks?.length ? e.checks[e.checks.length - 1] : e.start)) / 864e5) >= 2;
 function startedItems() {
   const now = unitsNow(),
     inNow = (x) => now.has(x.u?.k?.slice(5));
@@ -16240,13 +16363,29 @@ function startedItems() {
   strmItems()
     .filter((B) => beganSt()["make:" + B.id] && !triedOut("make:" + B.id) && !shown.has("make:" + B.id))
     .forEach((B) =>
-      out.push({ ty: "proj", title: B.name, st: "going", sub: `Streams › ${strmOf(B).name} · Level ${B.level}`, open: `data-act="strmopen" data-id="${esc(B.id)}"`, go: "Continue", stream: 1 }),
+      out.push({
+        ty: "proj",
+        title: B.name,
+        st: "going",
+        sub: `Streams › ${strmOf(B).name} · Level ${B.level}`,
+        open: `data-act="strmopen" data-id="${esc(B.id)}"`,
+        go: "Continue",
+        stream: 1,
+      }),
     );
   lensAll().forEach((L) =>
     L.moments.forEach((m, i) => {
       const k = lensKey(L, m);
       if (beganSt()[k] && !triedOut(k) && k !== uxSt().stay?.v?.lens)
-        out.push({ ty: "proj", title: m.t, st: "going", sub: `Learn through ${L.name.toLowerCase()}`, open: `data-act="lens" data-k="${L.k}" data-m="${i}"`, go: "Continue", stream: 1 });
+        out.push({
+          ty: "proj",
+          title: m.t,
+          st: "going",
+          sub: `Learn through ${L.name.toLowerCase()}`,
+          open: `data-act="lens" data-k="${L.k}" data-m="${i}"`,
+          go: "Continue",
+          stream: 1,
+        });
     }),
   );
   return out;
@@ -17791,7 +17930,13 @@ const likesNow = () => [...intSt(), ...(S.inv || []).map((i) => ({ t: i.name.rep
 // what a family searches for becomes an interest, with its units: any track, from Today or the Library
 function searchInterest(q) {
   q = (q || "").trim().slice(0, 40);
-  if (q.length < 3 || isQuestion(q) || q.split(/\s+/).length > 4 || intSt().some((x) => x.t.toLowerCase() === q.toLowerCase())) return;
+  if (
+    q.length < 3 ||
+    isQuestion(q) ||
+    q.split(/\s+/).length > 4 ||
+    intSt().some((x) => x.t.toLowerCase() === q.toLowerCase())
+  )
+    return;
   if (!lifeGuess(q).links.length && !topicHits(q).length) return;
   addInterest(q);
   save();
@@ -18177,7 +18322,6 @@ function profChild() {
 }
 // Plan settings, in the order a family thinks about it: the track, the subjects, the day's rhythm, and when it begins
 function profPlan() {
-  const head = (t, about) => `<div class="planhead"><h3 class="fs5">${t}</h3><p class="sm muted">${about}</p></div>`;
   return `<div class="planstack">
    <section class="sec">${trackCard()}${dayFitNote()}</section>
    ${subjectsCard()}
@@ -20544,9 +20688,13 @@ const remShop = () => REMSHOP.map((r) => [r, shopItems(r).filter((g) => !g.got).
 // daily check-ins not yet done today (a plant growing, a multi-day part of a unit), and streams or lens moments that were
 // started and not finished: a nudge to come back to them
 const remCheckins = () =>
-  [...(S.exps || []).filter((e) => !e.closed && e.start <= today && !e.checks.includes(today)), ...ongoingNow(today).filter((e) => !(e.checks || []).includes(today))].slice(0, 6);
+  [
+    ...(S.exps || []).filter((e) => !e.closed && e.start <= today && !e.checks.includes(today)),
+    ...ongoingNow(today).filter((e) => !(e.checks || []).includes(today)),
+  ].slice(0, 6);
 const remStarted = () => startedItems().filter((x) => x.stream);
-const remCount = () => remEvents().filter(remDue).length + remTodos().length + remShop().length + remCheckins().length + remStarted().length;
+const remCount = () =>
+  remEvents().filter(remDue).length + remTodos().length + remShop().length + remCheckins().length + remStarted().length;
 // the bell: how many things wait, and a ring when one is due
 function remBell() {
   const n = remCount();
@@ -23436,7 +23584,14 @@ function renderMain() {
 // Each part but the last is a button that goes back to that level; CRUMBGO holds what each one does.
 let CRUMBGO = [];
 function navTrail() {
-  const names = { today: "Today", week: "Plan", journey: "Progress", library: "Library", stream: "Streams", newunits: "New units" },
+  const names = {
+      today: "Today",
+      week: "Plan",
+      journey: "Progress",
+      library: "Library",
+      stream: "Streams",
+      newunits: "New units",
+    },
     T = [],
     leave = () => {
       if (isPage()) ui.sheet = null;
@@ -23456,12 +23611,27 @@ function navTrail() {
     grouped = (G, L, cur, pick) => {
       const g = G.find((x) => x[1].includes(cur));
       if (!g) return;
-      T.push({ t: g[0], go: () => { leave(); pick(g[1][0]); render(); scrollTo(0, 0); } });
+      T.push({
+        t: g[0],
+        go: () => {
+          leave();
+          pick(g[1][0]);
+          render();
+          scrollTo(0, 0);
+        },
+      });
       if (g[1].length > 1) T.push({ t: (L.find((x) => x[0] === cur) || [])[1] || "" });
     };
   if (isPage() && ui.sheet.mode === "profile") {
     const k = PROF[ui.prof] ? ui.prof : WIDEMQ.matches ? "child" : "";
-    T.push({ t: "Profile", go: () => { ui.prof = ""; render(); scrollTo(0, 0); } });
+    T.push({
+      t: "Profile",
+      go: () => {
+        ui.prof = "";
+        render();
+        scrollTo(0, 0);
+      },
+    });
     if (k) T.push({ t: PROF[k][0] });
     return T;
   }

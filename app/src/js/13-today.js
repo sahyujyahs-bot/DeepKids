@@ -313,7 +313,12 @@ function tRow(it, date, focus) {
       : "";
   const upNext =
     (it === focus ? it.kind !== "lesson" || open : it.kind === "lesson" && open) && date === today && !it.done;
-  return `<div class="tr ${col} ${it.done ? "done" : ""} ${it === focus ? "focus" : ""} ${missed ? "missed" : ""}" data-r="${esc(it.id)}"><span class="t num">${drag ? `<span class="dh" aria-label="Drag to change the order">⠿</span>` : ""}${hh}<small>${ap}</small></span><div class="tcard">${dayPic(it)}${mid}${L ? "" : `<button class="m plain" data-act="topen" data-id="${it.id}" aria-expanded="${open}"><b>${esc(it.kind === "lesson" ? chT(it.u) : it.title)}</b><span>${tag}${it.kind === "lesson" ? SUBJ[it.s] + " · " + (it.n ? lessonPos(it.u, it.n, it.tot) + " · " : "") : ""}${S.tl[date + "|" + it.id] === "skip" ? "skipped today" : S.tl[date + "|" + it.id] === "missed" ? "didn't happen" : it.skipped ? "skipped" : it.done && it.doneAt != null ? "done at " + clock(it.doneAt) : it.done && it.doneNoTime ? "done, time not recorded" : it.kind === "event" && it.ev ? evShort(it.ev) : it.kind === "exps" ? esc(it.sub) : esc(ROLE[it.who]) + " · " + mins(it.dur / 60)}</span></button>`}${(() => { const ck = `<button class="ck" data-act="tlcheck" ${a} aria-label="${it.done ? "Done. Tap to mark not done" : "Mark done"}: ${esc(it.title)}" title="${it.done ? "Done. Tap to mark not done" : "Mark done"}">${icon("check")}</button>`; return it.kind === "lesson" && it.u?.k ? `<span class="tcend">${likeBtn(it.u.k, chT(it.u), "inkheart")}${ck}</span>` : ck; })()}${upNext ? upNextActions(it, a, it === focus) : ""}${open ? `<div class="tdet">${itemDetail(it, date, upNext)}</div>` : ""}</div></div>`;
+  return `<div class="tr ${col} ${it.done ? "done" : ""} ${it === focus ? "focus" : ""} ${missed ? "missed" : ""}" data-r="${esc(it.id)}"><span class="t num">${drag ? `<span class="dh" aria-label="Drag to change the order">⠿</span>` : ""}${hh}<small>${ap}</small></span><div class="tcard">${dayPic(it)}${mid}${L ? "" : `<button class="m plain" data-act="topen" data-id="${it.id}" aria-expanded="${open}"><b>${esc(it.kind === "lesson" ? chT(it.u) : it.title)}</b><span>${tag}${it.kind === "lesson" ? SUBJ[it.s] + " · " + (it.n ? lessonPos(it.u, it.n, it.tot) + " · " : "") : ""}${S.tl[date + "|" + it.id] === "skip" ? "skipped today" : S.tl[date + "|" + it.id] === "missed" ? "didn't happen" : it.skipped ? "skipped" : it.done && it.doneAt != null ? "done at " + clock(it.doneAt) : it.done && it.doneNoTime ? "done, time not recorded" : it.kind === "event" && it.ev ? evShort(it.ev) : it.kind === "exps" ? esc(it.sub) : esc(ROLE[it.who]) + " · " + mins(it.dur / 60)}</span></button>`}${(() => {
+    const ck = `<button class="ck" data-act="tlcheck" ${a} aria-label="${it.done ? "Done. Tap to mark not done" : "Mark done"}: ${esc(it.title)}" title="${it.done ? "Done. Tap to mark not done" : "Mark done"}">${icon("check")}</button>`;
+    return it.kind === "lesson" && it.u?.k
+      ? `<span class="tcend">${likeBtn(it.u.k, chT(it.u), "inkheart")}${ck}</span>`
+      : ck;
+  })()}${upNext ? upNextActions(it, a, it === focus) : ""}${open ? `<div class="tdet">${itemDetail(it, date, upNext)}</div>` : ""}</div></div>`;
 }
 function timeline(date) {
   const items = dayPlan(date),
@@ -564,18 +569,82 @@ function offerList() {
    ask a why. One at a time, not every day, and never on the first day. [id, title, what, the button's attributes,
    done already without a tick] */
 const EXPLORE = [
-  ["photo", "Save a photo of your child's work", "A drawing, a model, a worksheet. It goes into Skills and photos in Progress.", 'data-act="uploads"'],
-  ["interests", "Add what your child loves", "Interests choose the lessons, things to make and trivia you see. Add a few.", 'data-act="profile" data-p="child"', () => intSt().length >= 6],
-  ["week", "Add a class or an outing to your plan", "Swimming on Tuesdays, a trip on Sunday. Lessons fit around them.", 'data-act="toplan"', () => S.events.length > 0],
-  ["shelf", "Add something to your HomeShelf", "Books, kits and games you already have. We match them to your lessons.", 'data-act="gotab" data-tab="library" data-lt="have"'],
-  ["books", "See books worth reading", "Book recommendations and free books to read online.", 'data-act="gotab" data-tab="library" data-lt="suggest"'],
-  ["games", "Check out a game", "Our own games, played right in the app.", 'data-act="gotab" data-tab="library" data-lt="games"'],
-  ["iam", "Ask the Guru a “why”", "Children ask one every day. Tap the lion in the corner and ask it together.", 'data-act="exploreiam"'],
-  ["streams", "Make something from Streams", "Pick one thing to make with what you have at home.", 'data-act="gotab" data-tab="stream"'],
-  ["parent", "Tell us about you", "Your name, wake-up and prep times, so the plan fits your day.", 'data-act="parent"', () => !!S.parent?.saved],
-  ["child", "Complete your child's profile", "A photo and the right age help us pick the right lessons.", 'data-act="profile" data-p="child"', () => !!S.photo],
-  ["print", "Print a worksheet", "Ten minutes at the table, away from the screen. Find one in the Library.", 'data-act="gotab" data-tab="library"'],
-  ["progress", "See how far you've come", "Open Progress: what is done, and how it matches the board.", 'data-act="gotab" data-tab="journey"'],
+  [
+    "photo",
+    "Save a photo of your child's work",
+    "A drawing, a model, a worksheet. It goes into Skills and photos in Progress.",
+    'data-act="uploads"',
+  ],
+  [
+    "interests",
+    "Add what your child loves",
+    "Interests choose the lessons, things to make and trivia you see. Add a few.",
+    'data-act="profile" data-p="child"',
+    () => intSt().length >= 6,
+  ],
+  [
+    "week",
+    "Add a class or an outing to your plan",
+    "Swimming on Tuesdays, a trip on Sunday. Lessons fit around them.",
+    'data-act="toplan"',
+    () => S.events.length > 0,
+  ],
+  [
+    "shelf",
+    "Add something to your HomeShelf",
+    "Books, kits and games you already have. We match them to your lessons.",
+    'data-act="gotab" data-tab="library" data-lt="have"',
+  ],
+  [
+    "books",
+    "See books worth reading",
+    "Book recommendations and free books to read online.",
+    'data-act="gotab" data-tab="library" data-lt="suggest"',
+  ],
+  [
+    "games",
+    "Check out a game",
+    "Our own games, played right in the app.",
+    'data-act="gotab" data-tab="library" data-lt="games"',
+  ],
+  [
+    "iam",
+    "Ask the Guru a “why”",
+    "Children ask one every day. Tap the lion in the corner and ask it together.",
+    'data-act="exploreiam"',
+  ],
+  [
+    "streams",
+    "Make something from Streams",
+    "Pick one thing to make with what you have at home.",
+    'data-act="gotab" data-tab="stream"',
+  ],
+  [
+    "parent",
+    "Tell us about you",
+    "Your name, wake-up and prep times, so the plan fits your day.",
+    'data-act="parent"',
+    () => !!S.parent?.saved,
+  ],
+  [
+    "child",
+    "Complete your child's profile",
+    "A photo and the right age help us pick the right lessons.",
+    'data-act="profile" data-p="child"',
+    () => !!S.photo,
+  ],
+  [
+    "print",
+    "Print a worksheet",
+    "Ten minutes at the table, away from the screen. Find one in the Library.",
+    'data-act="gotab" data-tab="library"',
+  ],
+  [
+    "progress",
+    "See how far you've come",
+    "Open Progress: what is done, and how it matches the board.",
+    'data-act="gotab" data-tab="journey"',
+  ],
 ];
 function exploreCard() {
   if (!S.setup) return "";
@@ -599,9 +668,7 @@ function exploreCard() {
 }
 // search at the top of Today: a topic in, the units we have out, each one to do now, tomorrow or later
 function findBar() {
-  const q = (ui.fq || "").trim(),
-    hits = q ? topicHits(q).slice(0, 6) : [],
-    mine = q ? liveHits(q) : [];
+  const q = (ui.fq || "").trim();
   return `<section class="sec findbar"><div class="row nowrap"><input class="inp" id="fq" placeholder="What shall we learn? volcanoes, fractions, Akbar…" value="${esc(ui.fq || "")}" maxlength="80"><button class="btn sm" data-act="ffind">${q ? "Clear" : "Find"}</button></div>${
     q ? matchPanel(q) : ""
   }</section>`;

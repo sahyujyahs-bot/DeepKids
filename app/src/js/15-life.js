@@ -25,7 +25,13 @@ const likesNow = () => [...intSt(), ...(S.inv || []).map((i) => ({ t: i.name.rep
 // what a family searches for becomes an interest, with its units: any track, from Today or the Library
 function searchInterest(q) {
   q = (q || "").trim().slice(0, 40);
-  if (q.length < 3 || isQuestion(q) || q.split(/\s+/).length > 4 || intSt().some((x) => x.t.toLowerCase() === q.toLowerCase())) return;
+  if (
+    q.length < 3 ||
+    isQuestion(q) ||
+    q.split(/\s+/).length > 4 ||
+    intSt().some((x) => x.t.toLowerCase() === q.toLowerCase())
+  )
+    return;
   if (!lifeGuess(q).links.length && !topicHits(q).length) return;
   addInterest(q);
   save();
@@ -411,7 +417,6 @@ function profChild() {
 }
 // Plan settings, in the order a family thinks about it: the track, the subjects, the day's rhythm, and when it begins
 function profPlan() {
-  const head = (t, about) => `<div class="planhead"><h3 class="fs5">${t}</h3><p class="sm muted">${about}</p></div>`;
   return `<div class="planstack">
    <section class="sec">${trackCard()}${dayFitNote()}</section>
    ${subjectsCard()}

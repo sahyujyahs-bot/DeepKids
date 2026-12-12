@@ -4,14 +4,18 @@
 const whyAll = () => DATA.why || [];
 const WHYCARD = {
   name: "Big why questions",
-  about: "Why do we breathe? How was the Moon made? The questions children ask, answered plainly, with the different views side by side.",
+  about:
+    "Why do we breathe? How was the Moon made? The questions children ask, answered plainly, with the different views side by side.",
   pic: { k: "cards", c: ["❓", "🌙", "💨"] },
 };
 const whyBy = (n) => whyAll().find((x) => x.n === +n);
 function whyList(inStreams) {
   return `${inStreams ? `<section class="sec pagetop"><h1>${WHYCARD.name}</h1><p class="sm muted">${WHYCARD.about}</p></section>` : `<section class="sec"><p class="sm muted">${WHYCARD.about}</p></section>`}
    <section class="sec strmlist">${whyAll()
-     .map((x) => `<button class="menurow" data-act="why" data-n="${x.n}"><span class="fs6">❓</span><span><b>${esc(x.q)}</b><br><span class="xs muted">${esc(DATA.units?.[x.u]?.title || "")}</span></span>${icon("next")}</button>`)
+     .map(
+       (x) =>
+         `<button class="menurow" data-act="why" data-n="${x.n}"><span class="fs6">❓</span><span><b>${esc(x.q)}</b><br><span class="xs muted">${esc(DATA.units?.[x.u]?.title || "")}</span></span>${icon("next")}</button>`,
+     )
      .join("")}</section>`;
 }
 // the explanation behind a question, found in its unit once that has loaded
@@ -30,7 +34,10 @@ function whyAnswer(x) {
   }
   const e = (U.explanations || []).find((y) => y.concept === x.c);
   if (!e) return `<p class="note">Open the unit to read the answer.</p>`;
-  const NOT_YET = { debated: "Scientists have not agreed on this yet, so the views are shown side by side.", idea: "This is an idea that fits the evidence so far. It is not settled." };
+  const NOT_YET = {
+    debated: "Scientists have not agreed on this yet, so the views are shown side by side.",
+    idea: "This is an idea that fits the evidence so far. It is not settled.",
+  };
   return `${NOT_YET[e.status] ? `<p class="sm muted">${NOT_YET[e.status]}</p>` : ""}${e.definition ? `<p><b>${esc(e.definition)}</b></p>` : ""}<p>${esc(e.description || "")}</p>${(e.examples || []).length ? `<ul class="sm">${e.examples.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}${(e.perspectives || []).map((p) => `<div class="card"><span class="eyebrow">${esc(p.who || "")}</span><p class="sm">${esc(p.explanation || p.view || "")}</p></div>`).join("")}`;
 }
 function whyView() {

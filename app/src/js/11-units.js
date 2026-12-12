@@ -1246,7 +1246,6 @@ function fxDraw(open, cards) {
     done = SL.filter((s) => fxSecState(u, s) === "done").length,
     pos = F.pos[u.id],
     cont = pos && typeof pos === "object" ? pos.s : -1,
-    tot = SL.reduce((a, s) => a + s.mins, 0),
     spent = Object.values(T).reduce((a, b) => a + b, 0),
     cls = +u.id.slice(-1),
     TR = fxTiers(u, SL),
@@ -2079,7 +2078,7 @@ function fxPS(id, p) {
 function fxAnsShare(id) {
   const I = DATA.units?.[id] || {},
     D = fxSt().done[id] || {},
-    tot = (I.parts || []).reduce((n, p) => n + (p[6] ? (p[4] || 0) : 0), 0),
+    tot = (I.parts || []).reduce((n, p) => n + (p[6] ? p[4] || 0 : 0), 0),
     got = Object.keys(D).filter((k) => k.startsWith("q:")).length;
   return tot ? got / tot : 0;
 }
@@ -2109,11 +2108,7 @@ function fxUnitStOf(k) {
   if (X.length && X.every((x) => x === "done")) return "mastered";
   // done: marked by the family, every main part finished (the extras are optional), or 70% of its questions answered
   const core = P.map((p, i) => [p, X[i]]).filter(([p]) => sp.has(p[0]));
-  if (
-    fxSt().done[id]?.["unit:man"] ||
-    (core.length && core.every(([, x]) => x === "done")) ||
-    fxAnsShare(id) >= 0.7
-  )
+  if (fxSt().done[id]?.["unit:man"] || (core.length && core.every(([, x]) => x === "done")) || fxAnsShare(id) >= 0.7)
     return "completed";
   return X.some((x) => x !== "none") || Object.keys(fxSt().done[id] || {}).some((d) => d.startsWith("open:"))
     ? "learning"
@@ -2125,8 +2120,6 @@ function fxLogSession(id) {
     F = fxSt(),
     g = u && fxDays(u)[0];
   if (g && !S.log.some((l) => l.date === today && l.key === u.k && l.kind !== "skipped")) {
-    const X = fxStates(id),
-      P = fxParts(u);
     if ((F.day[id]?.[today] || 0) >= fxCap(u) * 60) logSession(u, "plan");
   }
   save();

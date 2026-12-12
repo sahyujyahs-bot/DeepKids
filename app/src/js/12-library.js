@@ -477,7 +477,11 @@ async function invFindPicture(id) {
       const w = await window.DK_PLATFORM.lookup(
         `${spaced} ${i.cat === "game" ? "game" : i.cat === "book" ? "book" : ""}`,
       );
-      if (!w.none) about = `${w.snippet} (${w.site})`.replace(/&quot;/g, '"').replace(/&#0?39;|&apos;/g, "'").replace(/&amp;/g, "&");
+      if (!w.none)
+        about = `${w.snippet} (${w.site})`
+          .replace(/&quot;/g, '"')
+          .replace(/&#0?39;|&apos;/g, "'")
+          .replace(/&amp;/g, "&");
     } catch (e) {}
   }
   const j = find();
@@ -808,7 +812,9 @@ function topicHits(q, min = 1, max = 12) {
 /* The rest of what DeepKids has on a word or a sentence: things to make (Streams), lens moments, games inside units and
    research papers. Searching a topic, or telling DeepKids "we played badminton", finds these next to the units. */
 function contentMatches(text, n = 3) {
-  const q = String(text || "").trim().toLowerCase(),
+  const q = String(text || "")
+      .trim()
+      .toLowerCase(),
     words = q ? searchWords(q) : [];
   if (!words.length) return { streams: [], lens: [], games: [], papers: [], why: [], n: 0 };
   const score = (hay, strong = "") => {
@@ -839,9 +845,21 @@ function contentMatches(text, n = 3) {
       (r) => [r.L.name, (r.L.match || []).join(" "), (r.L.for || []).join(" "), r.m.t, r.m.see].join(" "),
       (r) => r.L.name + " " + (r.L.match || []).join(" "),
     ),
-    games: top(gameRows, (r) => [r.g.t, r.u.title, r.u.topic].join(" "), (r) => r.g.t),
-    papers: top(rsAll(), (p) => [p.title, p.blurb, (p.tags || []).join(" ")].join(" "), (p) => p.title + " " + (p.tags || []).join(" ")),
-    why: top(whyAll(), (x) => [x.q, x.c].join(" "), (x) => x.q),
+    games: top(
+      gameRows,
+      (r) => [r.g.t, r.u.title, r.u.topic].join(" "),
+      (r) => r.g.t,
+    ),
+    papers: top(
+      rsAll(),
+      (p) => [p.title, p.blurb, (p.tags || []).join(" ")].join(" "),
+      (p) => p.title + " " + (p.tags || []).join(" "),
+    ),
+    why: top(
+      whyAll(),
+      (x) => [x.q, x.c].join(" "),
+      (x) => x.q,
+    ),
   };
   out.n = out.streams.length + out.lens.length + out.games.length + out.papers.length + out.why.length;
   return out;
@@ -851,13 +869,29 @@ const matchRow = (kind, title, act) =>
   `<div class="findrow"><button class="plain trow mrow" ${act}><span style="min-width:0;flex:1;overflow-wrap:anywhere"><span class="xs muted">${kind}</span><br><b>${esc(title)}</b></span>${icon("next")}</button></div>`;
 function contentRows(M) {
   const rows = [
-    ...M.lens.map((r) => matchRow(`Learn through ${esc(r.L.name.toLowerCase())}`, r.m.t, `data-act="lens" data-k="${r.L.k}" data-m="${r.i}"`)),
-    ...M.streams.map((B) => matchRow(`Streams › ${esc(strmOf(B).name)} · Level ${B.level}`, B.name, `data-act="strmopen" data-id="${esc(B.id)}"`)),
-    ...M.games.map((r) => matchRow(`Game · ${esc(r.u.title)}`, r.g.t, `data-act="qgame" data-u="${esc(r.id)}" data-g="${esc(r.g.id)}"`)),
+    ...M.lens.map((r) =>
+      matchRow(
+        `Learn through ${esc(r.L.name.toLowerCase())}`,
+        r.m.t,
+        `data-act="lens" data-k="${r.L.k}" data-m="${r.i}"`,
+      ),
+    ),
+    ...M.streams.map((B) =>
+      matchRow(
+        `Streams › ${esc(strmOf(B).name)} · Level ${B.level}`,
+        B.name,
+        `data-act="strmopen" data-id="${esc(B.id)}"`,
+      ),
+    ),
+    ...M.games.map((r) =>
+      matchRow(`Game · ${esc(r.u.title)}`, r.g.t, `data-act="qgame" data-u="${esc(r.id)}" data-g="${esc(r.g.id)}"`),
+    ),
     ...M.why.map((x) => matchRow("Why question", x.q, `data-act="why" data-n="${x.n}"`)),
     ...M.papers.map((p) => matchRow("Research paper", p.title, `data-act="paper" data-p="${esc(p.id)}"`)),
   ];
-  return rows.length ? `<div class="col" style="gap:8px"><b class="sm muted">Also in DeepKids</b>${rows.join("")}</div>` : "";
+  return rows.length
+    ? `<div class="col" style="gap:8px"><b class="sm muted">Also in DeepKids</b>${rows.join("")}</div>`
+    : "";
 }
 /* The one answer to anything a family types or tells us (the search bars, an interest, something they did, an item for the
    HomeShelf): the units, then streams, lens, games and papers that match, and for what has no perfect match the web, IAm
@@ -865,7 +899,11 @@ function contentRows(M) {
    caller shows its own); o.ai false: no web or AI offer. */
 // a question that wants an answer ("What is god", "why is the sky blue") rather than a topic to study
 const isQuestion = (q) =>
-  /\?\s*$/.test(q) || (/^(what|why|how|who|whom|whose|when|where|which|is|are|am|was|were|can|could|does|do|did|should|will|would)\b/i.test(q.trim()) && q.trim().split(/\s+/).length >= 3);
+  /\?\s*$/.test(q) ||
+  (/^(what|why|how|who|whom|whose|when|where|which|is|are|am|was|were|can|could|does|do|did|should|will|would)\b/i.test(
+    q.trim(),
+  ) &&
+    q.trim().split(/\s+/).length >= 3);
 function matchPanel(q, o = {}) {
   q = String(q || "").trim();
   if (!q) return "";
@@ -875,7 +913,9 @@ function matchPanel(q, o = {}) {
       L = liveHits(q);
     return (
       liveCard(q, false, true) +
-      (R.length || L.length ? `<b class="sm muted">Lessons that may help</b>${L.map(liveRow).join("")}${R.map(findRow).join("")}` : "") +
+      (R.length || L.length
+        ? `<b class="sm muted">Lessons that may help</b>${L.map(liveRow).join("")}${R.map(findRow).join("")}`
+        : "") +
       contentRows(contentMatches(q))
     );
   }
@@ -886,7 +926,8 @@ function matchPanel(q, o = {}) {
   return L.map(liveRow).join("") + U.map(findRow).join("") + contentRows(M) + (o.ai === false ? "" : liveCard(q, any));
 }
 // under a box where something was typed in: what DeepKids has on it (ui.mq says where it was typed)
-const matchAfter = (kind) => (ui.mq?.k === kind ? `<section class="sec matchafter">${matchPanel(ui.mq.q)}</section>` : "");
+const matchAfter = (kind) =>
+  ui.mq?.k === kind ? `<section class="sec matchafter">${matchPanel(ui.mq.q)}</section>` : "";
 function topicRow(u) {
   if (u.board === "combined") {
     const B = (u.c?.boards || []).map((x) => `${BNAME[x.b] || x.b} ${x.ref}`).join(", ");
@@ -976,9 +1017,7 @@ function topicsTab() {
   let h = `<section class="sec"><div class="card"><div class="row nowrap"><input class="inp" id="tq" placeholder="Search any topic: volcanoes, fractions, Akbar…" value="${esc(q)}" maxlength="80"><button class="btn sm" data-act="tfind">Search</button></div>
     <p class="xs muted">${q ? `${hits.length} found in the syllabuses and DeepKids topics.` : "Search, or browse every chapter of every board below."}</p></div>`;
   if (q) {
-    h +=
-      matchPanel(q) +
-      `</section>`;
+    h += matchPanel(q) + `</section>`;
     return h;
   }
   const track = ui.btrack || (onDkTrack() ? "dk" : "board"),

@@ -21,9 +21,13 @@ const remShop = () => REMSHOP.map((r) => [r, shopItems(r).filter((g) => !g.got).
 // daily check-ins not yet done today (a plant growing, a multi-day part of a unit), and streams or lens moments that were
 // started and not finished: a nudge to come back to them
 const remCheckins = () =>
-  [...(S.exps || []).filter((e) => !e.closed && e.start <= today && !e.checks.includes(today)), ...ongoingNow(today).filter((e) => !(e.checks || []).includes(today))].slice(0, 6);
+  [
+    ...(S.exps || []).filter((e) => !e.closed && e.start <= today && !e.checks.includes(today)),
+    ...ongoingNow(today).filter((e) => !(e.checks || []).includes(today)),
+  ].slice(0, 6);
 const remStarted = () => startedItems().filter((x) => x.stream);
-const remCount = () => remEvents().filter(remDue).length + remTodos().length + remShop().length + remCheckins().length + remStarted().length;
+const remCount = () =>
+  remEvents().filter(remDue).length + remTodos().length + remShop().length + remCheckins().length + remStarted().length;
 // the bell: how many things wait, and a ring when one is due
 function remBell() {
   const n = remCount();
