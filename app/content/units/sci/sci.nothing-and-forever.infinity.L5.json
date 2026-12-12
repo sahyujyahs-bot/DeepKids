@@ -4,21 +4,23 @@
  "level": 5,
  "cards_mins": 20,
  "summary": {
-  "text": "A lodge has one room for every counting number, and every room is full. A new guest walks in, and the manager still gives them a room. In this lesson you pair things off instead of counting them, so you can compare two endless groups. You will find that the even numbers match all the counting numbers, but the endless decimals do not. You will also meet places where an answer of infinity shows that a theory has reached its limit.",
-  "art": "A tall lodge at night, its windows numbered 1, 2, 3 upwards. A girl with a bag stands at the door."
+  "text": "A lodge has a room for every counting number, and every room is taken. How does the manager still find a room for a new guest, without sending anyone away? In this lesson you learn to compare two groups by pairing them off, which works even when both groups never end. You find that the even numbers are exactly as many as all the counting numbers. The endless decimals are more, so one infinity is bigger than another. Then you see why an answer of 'infinity' in physics marks the edge of what a theory can tell us.",
+  "art": "A tall lodge at night, its windows numbered 1, 2, 3 upwards and out of the picture. A girl with a bag stands at the door."
  },
  "intro": {
-  "hook": "Every room in the lodge is full, and one more guest walks in. Can the manager still find them a room?",
-  "text": "Earlier you found that the counting numbers never end, and that very many is not the same as infinite. This lesson goes further. You will learn to compare two groups by pairing them off, the way you pair lids with boxes. That trick works even when both groups are endless. You will use it to show that the even numbers are as many as all the numbers. Then you will use a slanting line through a list of decimals to show that some infinities really are bigger.",
-  "art": "A girl pairing steel tiffin boxes with their lids on a kitchen floor, with a long numbered list of boxes stretching out of the picture."
+  "hook": "Which are there more of: counting numbers, or even numbers? Say your answer and your reason before you read on. Then ask a harder one. How could anyone find out, when neither list ever ends?",
+  "text": "Most people say there are more counting numbers, because the even numbers are only half of them. That reason works for a box of 20 crayons. It fails for groups that never end, and this lesson shows why. You will not count anything endless, because nobody can. You will use an older tool than counting: pairing things off, as you pair lids with tiffin boxes. With that one tool you will fit a new guest into a full lodge. You will give every fraction a place in a queue. Then you will build a number that no list can hold.",
+  "art": "A girl pairing steel tiffin boxes with their lids on a kitchen floor, the row of boxes stretching out of the picture."
  },
  "outcomes": [
-  "Compare two groups by pairing them one to one, and say what pairing shows that counting cannot.",
-  "Explain why a lodge with a room for every counting number can take one more guest, and why your own house cannot.",
-  "Show that the even numbers, the counting numbers and the fractions are all the same size of infinity.",
-  "Use the diagonal trick to show that the endless decimals cannot be put in one list.",
-  "Say what Bhaskara and Cantor each thought about infinity, and which of their ideas maths kept.",
-  "Give two places where an answer of infinity warns scientists that a theory is incomplete."
+  "You will be able to say what makes a set infinite, and why infinity is not a very big number.",
+  "You will be able to compare two groups by pairing them one to one, without counting either.",
+  "You will be able to explain how a full lodge with endless rooms takes one more guest, and then endlessly many more.",
+  "You will be able to show by pairing that the even numbers and the fractions are each as many as the counting numbers.",
+  "You will be able to use the diagonal trick to build a decimal that is missing from any list, and say what that proves.",
+  "You will find out what the Jaina scholars, Brahmagupta, Bhaskara and Madhava worked out about the endless, and which rules maths kept.",
+  "You will be able to explain why an answer of infinity warns physicists that a theory has reached its limit.",
+  "You will be able to give at least three views on whether infinity is real or an idea."
  ],
  "terms": [
   {
@@ -114,381 +116,564 @@
  ],
  "explanations": [
   {
-   "concept": "Comparing two groups without counting",
+   "concept": "Finite means there is a last one. Infinite means there is no last one",
    "status": "defined",
-   "description": "Put out six cups and six saucers. You can show they are the same number without counting either. Give each cup one saucer. If nothing is left over, the two groups match. Shepherds did this with pebbles and sheep long before anyone wrote numbers down. The trick has one big advantage. It still works when the groups are endless, where counting would never finish.",
+   "definition": "A set is a collection of things. A set is finite if listing its members would come to an end. A set is infinite if, however many members you have listed, there is always another.",
+   "description": "Mathematicians call any collection a set. The grains of rice in a sack are a set. So are the counting numbers 1, 2, 3 and onward. The grains are very many. A 25 kilogram sack holds about ten lakh. Still, if you took them out one at a time, a day would come when you took out the last grain. A set like that is finite. Now try the counting numbers. Name any number, even a crore of crores. Add 1, and you have a bigger one. So no counting number is the last. A set with no last member is infinite. Infinite does not mean huge. A huge set ends somewhere. An infinite set does not end at all.",
    "examples": [
-    "A lid for every tiffin box.",
-    "A pebble for every goat leaving the pen, checked again when they come home."
+    "Finite: the people in India, the hairs on your head, the grains of sand on Marina Beach.",
+    "Infinite: the counting numbers, the even numbers, the fractions.",
+    "The largest number you can write on a page is still finite, because you can add 1."
    ],
    "perspectives": [],
-   "art": "A hand placing one saucer under each cup, with lines joining the pairs.",
-   "context": "This is the one tool the whole lesson rests on.",
-   "definition": "A one-to-one pairing matches each thing in one set with exactly one thing in the other set, with nothing left over on either side.",
-   "one_view": "Mathematicians everywhere use pairing as the meaning of 'the same size'."
+   "one_view": "This is the standard meaning of finite and infinite in maths. The Class 3 lesson on infinity reaches it by counting.",
+   "art": "A sack of rice with one last grain held between finger and thumb, beside a row of numbers running off the edge of the page with an arrow.",
+   "context": "This card fixes the two words the whole lesson uses: finite and infinite."
   },
   {
-   "concept": "Finite and infinite",
+   "concept": "Infinity is not a number sitting at the far end of the number line",
    "status": "defined",
-   "description": "A finite set has a last member. The hairs on your head are finite. Nobody counts them, but a last hair exists. An infinite set has no last member. The counting numbers are infinite, because every number has a next one. The difference is not about being very large. A sack of rice holds a huge number of grains and is still finite.",
+   "definition": "Infinity is a word for having no end. It is not a counting number, and it has no place on the number line.",
+   "description": "Many people picture infinity as the biggest number of all, sitting at the far right of the number line. No such number can exist. Suppose there were a biggest number. Add 1 to it. Now you have a bigger one, so it was never the biggest. The number line has no far end for anything to sit at. So infinity is not a number. It is a word for how a set behaves: the set goes on. The sign for it, a sideways 8, was first printed by the English mathematician John Wallis in 1655. The sign looks like a number in a sum, and that misleads people. Sums such as 'infinity minus infinity' have no single answer.",
    "examples": [
-    "Finite: the people in India.",
-    "Infinite: the counting numbers."
+    "Nobody can count to infinity, however fast and however long they count.",
+    "A calculator asked for 'the biggest number' shows only the biggest its screen can hold.",
+    "Take the odd numbers away from the counting numbers and endless numbers remain. Take the numbers above 10 away and only 10 remain. Both are 'infinity minus infinity'."
    ],
    "perspectives": [],
-   "art": "A sack of rice beside a row of numbers running off the page.",
-   "context": "The Class 3 lesson met this. Here it does real work.",
-   "definition": "A set is infinite when, for every member you name, there is another member you have not named.",
-   "one_view": "This is the standard meaning in maths."
+   "one_view": "Mathematicians agree on this. They do give names to the sizes of endless sets, as later cards show, and those sizes are not counting numbers either.",
+   "art": "A number line with an arrowhead at its right end, and a sideways 8 floating beside it, crossed out as a point on the line.",
+   "context": "This card removes the commonest mistake about infinity before the lesson builds on the word."
   },
   {
-   "concept": "The lodge with no last room",
-   "status": "idea",
-   "description": "Imagine a lodge with one room for every counting number. Room 1, room 2, room 3, going on without end. Every room is full. A guest arrives. The manager asks each guest to move up one room. The guest in room 1 goes to room 2, room 2 goes to room 3. Everyone still has a room of their own. Room 1 is now empty for the new guest. No guest was thrown out, and no room was added.",
-   "examples": [
-    "Your own house cannot do this, because the person in the last room has nowhere to move to.",
-    "If a bus of ten guests arrives, everybody moves up ten rooms instead."
-   ],
-   "perspectives": [],
-   "art": "A tall lodge with arrows showing each guest stepping one door to the right.",
-   "context": "David Hilbert told this story in a lecture in Gottingen in 1924.",
-   "one_view": "Mathematicians agree about what happens in the story. They differ on whether such a lodge could ever exist."
-  },
-  {
-   "concept": "Adding one to infinity changes nothing",
-   "status": "idea",
-   "description": "The lodge story says something odd. An endless set plus one more member is still the same size. Bhaskara, who worked in India about 1150 CE, wrote something with an echo of this. He said a number divided by zero stays the same however much you add to it or take from it. His rule for dividing by zero was later dropped, as you will see. His feeling that the endless does not change when you add to it points the same way as the lodge.",
-   "examples": [
-    "The even numbers and the counting numbers have the same size, though the counting numbers hold all the odd ones too.",
-    "Take away the number 1 from the counting numbers and you still have the same size of set."
-   ],
-   "perspectives": [],
-   "art": "A balance with a long row of beads on one side and the same row plus one bead on the other, still level.",
-   "context": "This is why adding one to an endless size gives the same size back, and why 'infinity plus one' does not make a bigger number.",
-   "one_view": "This follows from the pairing rule, so mathematicians treat it as settled."
-  },
-  {
-   "concept": "As many even numbers as numbers",
-   "status": "idea",
-   "description": "It seems that half the counting numbers are even, so the even numbers should be a smaller set. Pair them off and that answer collapses. Match 1 with 2, 2 with 4, 3 with 6, and each number n with 2n. Every counting number has one partner. Every even number is somebody's partner. Nothing is left over, so the two sets are the same size. Galileo noticed the same thing with square numbers in 1638.",
-   "examples": [
-    "1 pairs with 2, 50 pairs with 100, 1,000 pairs with 2,000.",
-    "Galileo used 1 with 1, 2 with 4, 3 with 9 in 1638."
-   ],
-   "perspectives": [],
-   "art": "Two numbered lines joined by arrows, the lower line counting by twos.",
-   "context": "Here your sense of 'smaller' and the pairing rule disagree, and the rule wins.",
-   "one_view": "Every maths course today teaches the pairing answer."
-  },
-  {
-   "concept": "Every fraction gets a place in the queue",
-   "status": "idea",
-   "description": "Between 0 and 1 there are endless fractions. Between any two of them there are more. So the fractions look far too crowded to list. They can still be listed. Write them in a grid, with the top number down the side and the bottom number across. Then walk the grid in a zig-zag, starting at one corner. Every fraction sits somewhere in the grid, so every fraction gets a ticket in the queue. Here 'fractions' means the positive ones. The fractions are countable.",
-   "examples": [
-    "The zig-zag reaches 1/1, then 1/2, then 2/1, then 3/1, then 2/2.",
-    "Repeats such as 2/4 are skipped, because 1/2 already has a ticket."
-   ],
-   "perspectives": [],
-   "art": "A grid of fractions with a snaking arrow passing through every square.",
-   "context": "You will walk this path yourself in Zig-Zag Every Fraction.",
-   "one_view": "Cantor showed this in the 1870s and nobody has found a fault in it."
-  },
-  {
-   "concept": "The diagonal trick",
-   "status": "idea",
-   "description": "Now try to list every decimal between 0 and 1. Suppose somebody hands you a list. Read the first digit of the first number, the second digit of the second, the third of the third. That slanting line gives you a string of digits. Change every one of them, for example write 5 for any digit that is not 5, and write 6 for a 5. The number you have built differs from the first number in its first digit. It differs from the second in its second digit, and from each later row at its own place. So it is not on the list. Any list of decimals misses something, so the decimals are uncountable.",
-   "examples": [
-    "If the list starts 0.123, 0.456, 0.789, the diagonal digits are 1, 5, 9 and your new number can be 0.565.",
-    "This works for any list, however clever, which is what makes it a proof."
-   ],
-   "perspectives": [],
-   "art": "A list of decimals with the diagonal digits circled and a new number written below.",
-   "context": "Cantor published this argument in 1891.",
-   "one_view": "This proof is in standard university textbooks."
-  },
-  {
-   "concept": "Can you divide by zero?",
-   "status": "debated",
-   "description": "Six sweets shared between two children give three each. Shared between zero children, how many each? The question has no sensible answer. Brahmagupta, about 628 CE, wrote rules for zero in sums. For division by zero he wrote a fraction with zero below, and said zero divided by zero is zero. Bhaskara answered that a number divided by zero is an infinite quantity. Today maths leaves it undefined, and here is the reason. If 6 divided by 0 were a number, multiplying that number by 0 should give 6. But anything times 0 is 0. Try it on a calculator and you will see an error.",
-   "examples": [
-    "A calculator shows 'Error' or 'Infinity', depending on the machine.",
-    "0 divided by 0 is left undefined too."
-   ],
-   "perspectives": [
-    {
-     "who": "Brahmagupta, in his book Brahmasphutasiddhanta, written in India in 628 CE",
-     "explanation": "Zero divided by zero is zero, and another number divided by zero is a fraction with zero below it. The first rule was later dropped."
-    },
-    {
-     "who": "Bhaskara, in his book Bijaganita, written in India about 1150 CE",
-     "explanation": "A quantity divided by zero is an infinite quantity, and it does not change when you add to it."
-    },
-    {
-     "who": "School maths in India and elsewhere, including the NCERT textbooks",
-     "explanation": "Division by zero is left undefined, because no answer can be chosen without a contradiction."
-    }
-   ],
-   "art": "A plate of six sweets with two children, and beside it the same plate with nobody there.",
-   "context": "A rare case where two famous Indian mathematicians' rules were later dropped, after they had begun the long work of understanding zero."
-  },
-  {
-   "concept": "Infinity is not a number you can reach",
+   "concept": "Pairing compares two groups without counting either one",
    "status": "defined",
-   "description": "Infinity is not a very big number at the end of the counting numbers. There is no such number. Each counting number has a next one, so no number is last. Infinity is a word for how a set behaves, not a place on the number line. Mathematicians do name the sizes of endless sets, such as aleph-null. But those sizes are not counting numbers, and they do not follow the sums of counting numbers. That is why you cannot write infinity minus infinity and expect one answer.",
+   "definition": "A one-to-one pairing matches each member of one set with exactly one member of another, with nothing left over on either side. Two sets that can be paired this way are the same size.",
+   "description": "Put out some cups and some saucers. You can find out whether there are as many cups as saucers without counting. Stand each cup on one saucer. If no cup and no saucer is left over, the two groups are the same size. If a saucer is left over, there are more saucers. People did this long before anyone wrote numbers. A herder could drop one pebble in a bag for each goat leaving the pen at dawn. At dusk one pebble came out for each goat coming home. A pebble left in the bag meant a goat was missing. Pairing has one great advantage over counting. Counting an endless set never finishes. A pairing can be given by a rule, all at once.",
    "examples": [
-    "Nobody can count to infinity, however fast they count.",
-    "Ask a calculator for the biggest number and it will give you its own largest, not infinity."
+    "One lid for each tiffin box: if every box is covered and no lid is spare, the numbers match.",
+    "In a full bus with nobody standing, the seats and the passengers are the same in number, and you did not count either.",
+    "In Pair Them Off you compare two bowls of beans by taking one from each until a bowl is empty."
    ],
    "perspectives": [],
-   "art": "A number line with an arrow at the end instead of a final number.",
-   "context": "This saves children from treating the symbol as a number in sums.",
-   "definition": "Infinity means a set has no last member, so no counting number can stand for its size.",
-   "one_view": "Mathematicians agree on this, though they use several sizes of infinity for sets."
+   "one_view": "Since the work of Georg Cantor in the 1870s, mathematicians everywhere have used pairing as the meaning of 'the same size'.",
+   "art": "A hand standing cups on saucers, with a short line joining each pair and one saucer left bare at the end.",
+   "context": "This card gives the one tool that every later card uses."
   },
   {
-   "concept": "Endless pieces, one total",
-   "status": "idea",
-   "description": "Take a paper strip one hand long. Fold off half, then half of what is left, then half again, and go on. The pieces are one half, one quarter, one eighth, and endlessly more. Adding endlessly many pieces still gives a total you can name, which is one whole strip. In Kerala, from about 1350 CE to 1425 CE, Madhava of Sangamagrama found endless sums that give the value of pi. His school's texts, such as Nilakantha's Tantrasangraha and Jyesthadeva's Yuktibhasha, set them out. Europeans found similar sums in the 1600s CE. Historians do not agree on whether the knowledge travelled.",
+   "concept": "The lodge with no last room: a full lodge takes one more guest",
+   "status": "defined",
+   "description": "Imagine a lodge with a room for every counting number: room 1, room 2, room 3, without end. Every room has a guest. Late at night one more traveller arrives. In any real lodge the answer would be 'no rooms'. Here the manager makes an announcement. 'Each guest, please move to the room numbered one higher than your own.' The guest in room 1 goes to room 2. The guest in room 2 goes to room 3. The guest in room 500 goes to room 501. Every guest has a room to go to, because every number has a next number. Nobody is sent away, and no room is built. Room 1 is now empty, and the traveller takes it. The German mathematician David Hilbert told this story in 1924.",
    "examples": [
-    "One half plus one quarter plus one eighth, and on for ever, comes to one.",
-    "Sofia Kovalevskaya, who earned a doctorate in maths in 1874 and later taught in Stockholm, used endless sums to prove a theorem about equations."
+    "A lodge with 40 rooms cannot do this, because the guest in room 40 has no room 41 to go to.",
+    "If ten travellers arrive together, every guest moves up ten rooms, and rooms 1 to 10 fall empty.",
+    "After the move the lodge is full again, and the same announcement would work again."
    ],
    "perspectives": [],
-   "art": "A paper strip folded into halves, quarters and eighths, with the pieces laid end to end.",
-   "context": "Here endless adding gives a finite answer, which is a different matter from an endless set.",
-   "one_view": "Maths books credit Madhava and the Kerala school with these sums, and they are now taught in every calculus course.",
-   "definition": "A series is a row of numbers added together. An endless one sometimes gives a single total."
+   "one_view": "Nobody disputes what happens in the story. People do differ on whether anything endless could exist outside thought, and the last card gives their views.",
+   "art": "A tall lodge with numbered doors, an arrow from each door to the next door on the right, and door 1 standing open for a traveller with a bag.",
+   "context": "This card tells Hilbert's story, which shows in one picture how an endless set differs from a large one.",
+   "definition": "Hilbert's hotel is a thought experiment: an imagined lodge with one room for every counting number. It shows how a set with no last member behaves."
   },
   {
-   "concept": "A guess that cannot be settled",
-   "status": "debated",
-   "description": "Cantor knew the decimals are a bigger infinity than the counting numbers. He guessed that nothing sits between the two sizes. Nobody could prove it. Then two proofs arrived that were stranger than an answer. Kurt Godel showed in 1940 that the usual rules of maths cannot disprove the guess. Paul Cohen showed in 1963 that the same rules cannot prove it. So this is still an open question, and some mathematicians think the rules themselves need adding to.",
+   "concept": "A bus with endlessly many passengers also fits in",
+   "status": "defined",
+   "description": "The lodge is full again. Now a bus arrives with a passenger for every counting number: passenger 1, passenger 2, and onward without end. Moving everyone up by ten, or by a crore, will not do. No finite number of free rooms is enough. The manager makes a new announcement. 'Each guest, please move to the room whose number is double your own.' The guest in room 1 goes to room 2. Room 2 goes to room 4. Room 3 goes to room 6. Now the old guests fill only the even rooms. Every odd room is empty: 1, 3, 5, 7, without end. Passenger 1 takes room 1, passenger 2 takes room 3, and passenger 3 takes room 5. Every passenger gets a room of their own.",
    "examples": [
-    "Cohen's work won him the Fields Medal, one of the best known prizes in maths.",
-    "Mathematicians now say the guess is independent of the usual rules."
+    "The guest who was in room 25 is now in room 50.",
+    "Passenger 10 from the bus takes the tenth odd room, which is room 19.",
+    "Double any room number and you get an even number, so no two old guests ever end up in one room."
+   ],
+   "perspectives": [],
+   "one_view": "This is the second part of Hilbert's 1924 story, and it follows from the rules of arithmetic alone.",
+   "art": "The same lodge with long curved arrows from door 1 to 2, 2 to 4, 3 to 6, and every odd door standing open, with a queue from a bus walking towards them.",
+   "context": "This card takes the lodge one step further, and prepares the surprising result about even numbers.",
+   "definition": "An endless set of rooms can take in an endless set of new guests, if each old guest moves to the room with double the number."
+  },
+  {
+   "concept": "There are exactly as many even numbers as counting numbers",
+   "status": "defined",
+   "definition": "Two infinite sets are the same size when a rule pairs every member of one with exactly one member of the other.",
+   "description": "The bus story hides a result about numbers. Among the numbers 1 to 100, fifty are even. So it seems there must be fewer even numbers than counting numbers. Now use the pairing test. Pair 1 with 2, 2 with 4, 3 with 6, and each number with its double. Does every counting number have a partner? Yes, its double. Is every even number somebody's partner? Yes, the partner of its half. Nothing is left over on either side. By the only test available for endless sets, the two are the same size. The Italian scientist Galileo saw this kind of pairing in 1638. He paired each number with its square: 1 with 1, 2 with 4, 3 with 9. He was baffled by it.",
+   "examples": [
+    "1 pairs with 2, 50 pairs with 100, and ten lakh pairs with twenty lakh.",
+    "The multiples of 1,000 are also exactly as many as the counting numbers: pair each number with 1,000 times itself.",
+    "Within the first 100 numbers the even numbers are half. That stops being true only when the sets never end."
    ],
    "perspectives": [
     {
-     "who": "Kurt Godel, a mathematician at the Institute for Advanced Study in Princeton",
-     "explanation": "Godel thought the guess has a true answer, and that stronger rules of maths might one day show it."
+     "who": "Galileo, in his book Two New Sciences, 1638",
+     "explanation": "He concluded that the words 'more', 'fewer' and 'equal' simply do not apply to endless collections."
     },
     {
-     "who": "W. Hugh Woodin, a mathematician at Harvard University",
-     "explanation": "New rules can be found and studied, and the search for them is real mathematics, not a dead end."
+     "who": "Georg Cantor, a German mathematician, from 1874",
+     "explanation": "He said the words do apply, once 'equal' means 'can be paired off'. That one decision made it possible to measure infinite sets."
     }
    ],
-   "art": "Two shelves of different heights with an empty gap between them and a question mark in the gap.",
-   "context": "A good example of a question that is open for a reason, not from laziness."
+   "art": "Two rows of numbers, 1 2 3 4 5 above and 2 4 6 8 10 below, each joined to its partner by a straight line, both rows running off the page.",
+   "context": "This card states the first surprising result and shows that it comes from pairing alone."
   },
   {
-   "concept": "Is endlessness real, or only an idea?",
-   "status": "debated",
-   "description": "Nobody has ever met an endless pile of anything. So is the endless real, or a tool of thought? People have answered differently. Aristotle in Greece allowed only a going on for ever, never a finished endless whole. Jaina scholars in India sorted kinds of endlessness. Cantor treated endless sets as finished things that can be compared. Kronecker refused this, and some mathematicians today, called finitists, still avoid finished endless sets. Maths works either way, so the question stays open.",
+   "concept": "An endless set can be paired with a part of itself, and a finite set never can",
+   "status": "defined",
+   "definition": "A set is infinite exactly when all of it can be paired, one to one, with only a part of itself.",
+   "description": "The even numbers are only a part of the counting numbers, and still they pair off with all of them. For finite sets this can never happen. Remove 5 lids from 20 lids, and the 15 left cannot cover 20 boxes. In 1888 the German mathematician Richard Dedekind turned the oddity into a definition. A set is infinite, he said, exactly when the whole can be paired with a part. This also explains the lodge. Adding one guest, or endlessly many, left the lodge the same size. The Indian mathematician Bhaskara wrote of something similar about 1150 CE. He described an endless quantity that stays unchanged whatever is added to it or taken from it. The card on dividing by zero tells where he met that quantity.",
    "examples": [
-    "Euclid in Greece showed there is no last prime number, without ever listing the primes.",
-    "The lodge story treats an endless set as one finished thing."
+    "Take the number 1 away from the counting numbers. What remains, 2, 3, 4 onward, pairs off with all of them: 1 with 2, 2 with 3.",
+    "Take one grain from a sack of rice, and the sack holds fewer grains than before.",
+    "A lodge with endless rooms plus one guest is the same size. A lodge of 40 rooms plus one guest is 41."
    ],
    "perspectives": [
     {
-     "who": "Aristotle, a thinker in Greece in the 300s BCE",
-     "explanation": "Endlessness is only a count that can always go on, never a finished endless set."
+     "who": "Euclid, in Greece about 300 BCE",
+     "explanation": "He took 'the whole is greater than the part' as a truth so plain that it needed no proof. For finite things he was right."
     },
     {
-     "who": "Jaina mathematicians of ancient India",
-     "explanation": "Endlessness comes in kinds, and numbers can be sorted into countable, uncountable and endless."
-    },
-    {
-     "who": "A peace prayer linked to the Isha Upanishad, in paraphrase",
-     "explanation": "That is whole, this is whole, and when whole is taken from whole, whole remains."
-    },
-    {
-     "who": "A teaching told in Buddhist texts",
-     "explanation": "The Buddha set aside the question whether the world is endless, because it does not help anyone to be free from suffering."
-    },
-    {
-     "who": "Georg Cantor, in Halle",
-     "explanation": "A finished endless set is a real object of maths, and two such sets can be compared by pairing."
-    },
-    {
-     "who": "Leopold Kronecker, in Berlin, and the finitists after him",
-     "explanation": "Maths should deal only with what can be built step by step from whole numbers."
+     "who": "Richard Dedekind, 1888",
+     "explanation": "For endless sets Euclid's rule fails. Its failure is the very mark that tells an infinite set from a finite one."
     }
    ],
-   "art": "Four paths leading away from a lodge door, each with a different signpost.",
-   "context": "Maths uses endless sets without settling whether the endless exists outside our thinking.",
-   "one_view": "Mathematicians and physicists do not agree on whether infinity is real or an idea."
+   "art": "A balance: on one pan a row of beads that runs off the page, on the other the same row with one extra bead, the balance level.",
+   "context": "This card names what the lodge and the even numbers have in common: a whole matched with its own part."
   },
   {
-   "concept": "When an answer of infinity is a warning",
-   "status": "idea",
-   "description": "In science, infinity often means a theory has reached its limit. Our best theory of falling and circling says that at the middle of a black hole, everything is squeezed to a point. The equations then give infinity instead of a number. Physicists do not read that as a real measurement. They read it as a sign that the theory stops working there, and that something better is needed. Something like this happened once with the glow of hot objects, and a new theory fixed it.",
+   "concept": "Every fraction gets a place in one queue",
+   "status": "defined",
+   "definition": "A set is countable if its members can be arranged in one list, with a first, a second and a third. Every member must be reached sooner or later.",
+   "description": "A set that can be put in a single list is called countable. The even numbers are countable. Surely the fractions are not. Between 0 and 1 alone there are endlessly many, and between any two fractions there is another. They look far too crowded to list. Georg Cantor found a way. Write the fractions in a grid. Row 1 holds 1/1, 1/2, 1/3 and onward. Row 2 holds 2/1, 2/2, 2/3. Do not walk along a row, because a row never ends. Walk in a zig-zag along the slanting lines, starting at the corner. Each slanting line is finite, so you finish it and go on to the next. Every fraction sits in some square, and the walk reaches every square.",
    "examples": [
-    "The middle of a black hole.",
-    "The first instant of the universe, where the same equations give infinity."
+    "The walk goes 1/1, then 1/2 and 2/1, then 3/1, 2/2 and 1/3, and onward.",
+    "Fractions such as 2/4 are skipped, because 1/2 already has a place.",
+    "The fraction 37/1000 is reached on slanting line number 1036."
    ],
    "perspectives": [],
-   "art": "A graph line shooting straight up off the top of the page, with a torn edge drawn at the top.",
-   "context": "This turns infinity from a curiosity into a working tool for scientists.",
-   "one_view": "Most physicists treat these infinities as a sign of an incomplete theory."
+   "one_view": "Cantor showed this in the 1870s, and the argument is taught unchanged today. Here 'fractions' means the positive ones. The same walk can take in the negative ones too.",
+   "art": "A grid of fractions with a snaking arrow that passes through every square along the slanting lines.",
+   "context": "This card shows that even a very crowded endless set can be the same size as the counting numbers. You walk this path in Zig-Zag Every Fraction."
   },
   {
-   "concept": "Is the universe endless?",
-   "status": "debated",
-   "description": "Nobody knows whether the universe goes on without end. Telescopes see out about 46 billion light years, because light has had only so long to reach us. Beyond that we cannot look. Measurements show the universe is very close to flat, which fits a universe that never stops. It also fits one so large that its curve is too gentle to measure. Both answers agree with what we can see.",
+   "concept": "Endless decimals: can they all be put in one list?",
+   "status": "defined",
+   "definition": "An endless decimal is a number written with digits after the point that go on for ever, such as 0.3333 and onward.",
+   "description": "So far every endless set has been the same size. Is every infinity equal, then? Cantor tested one more set. Divide 1 by 3 and you get 0.3333, with threes that never stop. That is an endless decimal. Some endless decimals repeat, and they are the fractions. Others never settle into a repeat. The number pi, which begins 3.14159, is one of these. Every point on a ruler between 0 and 1 has its own endless decimal. A number that stops, like 0.5, counts too. It is 0.5000 with zeros for ever. Now the question. Could all the decimals between 0 and 1 be arranged in one list, as the fractions were? If they could, they would be the same size as the counting numbers.",
    "examples": [
-    "The Planck satellite measured the shape of the universe and found it flat to within a small error.",
-    "No measurement can show what lies beyond the part we can see."
+    "One third is 0.3333 and onward. One seventh is 0.142857 142857 and onward, repeating.",
+    "The square root of 2 begins 1.41421 and never falls into a repeat.",
+    "A list might begin 0.5000, 0.3333, 0.1415. The question is whether any list can hold them all."
+   ],
+   "perspectives": [],
+   "one_view": "What decimals are is agreed. The answer to the question is the diagonal trick on the next card.",
+   "art": "A ruler from 0 to 1 with three points marked and each point's endless decimal written beside it, the digits trailing off in dots.",
+   "context": "This card sets up the question that the diagonal trick answers, and explains the numbers the trick works on."
+  },
+  {
+   "concept": "The diagonal trick builds a decimal that any list has missed",
+   "status": "defined",
+   "definition": "A proof is an argument that shows something must be true in every case. An uncountable set is one that no list can hold.",
+   "description": "Suppose someone hands you a list and claims that every decimal between 0 and 1 is on it. Here is how to show them wrong. Look at the first digit of the first number, the second digit of the second, the third digit of the third. These digits lie on a slanting line, the diagonal. Build a new number, digit by digit. Wherever the diagonal digit is not 5, write 5. Wherever it is 5, write 6. Your number differs from the first number in its first digit. It differs from the second in its second digit, and from every number on the list at one place. So your number is not on the list. The trick works on any list at all. So no list is complete.",
+   "examples": [
+    "If a list starts 0.123, 0.456, 0.789, the diagonal digits are 1, 5 and 9. Your new number starts 0.565.",
+    "Add your new number to the list and run the trick again. It builds another missing number.",
+    "In the Diagonal Hunt you write eight decimals and build a ninth that your list missed."
    ],
    "perspectives": [
     {
-     "who": "The Planck satellite team in Europe, who measured the oldest light",
-     "explanation": "Space looks flat to within a small error, which is what an endless universe would look like."
+     "who": "Georg Cantor, who published this argument in 1891",
+     "explanation": "The decimals cannot be paired with the counting numbers, so they are a larger infinity. Infinities are not all equal."
     },
     {
-     "who": "George Ellis, a cosmologist at the University of Cape Town in South Africa",
-     "explanation": "Ellis has argued that claims about parts of the universe we can never test should be held loosely, however neat they look."
+     "who": "Mathematicians who have checked the argument for gaps",
+     "explanation": "One snag exists: 0.4999 for ever and 0.5 are the same number. Writing only 5 and 6 avoids it, because the new number never ends in nines or zeros."
     }
    ],
-   "art": "A circle of sky labelled 'what we can see' inside a much larger sheet with no edge drawn.",
-   "context": "This is the honest state of the question, not a gap in the lesson."
+   "art": "A list of eight decimals with the diagonal digits circled, an arrow from each circle to a changed digit below, and the new number written at the bottom.",
+   "context": "This card gives the central proof of the lesson: some infinities are bigger than others."
+  },
+  {
+   "concept": "There is no biggest infinity",
+   "status": "defined",
+   "definition": "A subset is any selection of members from a set, including none of them and all of them. The set of all subsets of a set is always bigger than the set itself.",
+   "description": "Two sizes of infinity now stand apart: the counting numbers, and the decimals above them. Are there only two? In the same 1891 paper Cantor showed there is no top. Take any set. Now think of all the selections you could make from it. From three fruits, a mango, a banana and a guava, you can make 8 selections, counting 'none' and 'all three'. From four fruits you can make 16. The selections always outnumber the things. Cantor proved, with a form of the diagonal trick, that this holds for infinite sets too. So the selections from the decimals form a bigger infinity still. The selections from those are bigger again. The sizes of infinity themselves never run out.",
+   "examples": [
+    "From 3 fruits: 8 selections. From 10 fruits: 1,024. From 20 fruits: more than ten lakh.",
+    "The smallest infinite size, that of the counting numbers, is named aleph-null, after the first letter of the Hebrew alphabet.",
+    "All the selections of counting numbers form a set the same size as the decimals."
+   ],
+   "perspectives": [],
+   "one_view": "This result is called Cantor's theorem and is proved in every university course on sets. What such towers of infinities mean is a matter of views, given in the last card.",
+   "art": "Three fruits on the left, their eight selections drawn as small plates on the right, and a staircase behind them rising out of the picture, each step labelled 'bigger'.",
+   "context": "This card answers 'how many sizes of infinity are there?' with a proof that the sizes never end."
+  },
+  {
+   "concept": "Jaina scholars in ancient India sorted kinds of the endless",
+   "status": "defined",
+   "definition": "Jaina mathematics is the mathematics written by scholars of the Jaina tradition in India, from about 2,300 years ago onward.",
+   "description": "Cantor was not the first to say that the endless comes in kinds. Jaina scholars in India took up the question about 2,000 years earlier. Their texts needed enormous numbers to describe time and space, so they thought hard about where numbers stop. They sorted all numbers into three groups. The first could be counted. The second were too many to count and still finite. The third were endless. They then named five kinds of the endless: endless in one direction, in two directions, in area, everywhere, and for ever. They held that these were not all the same. Their sorting was by shape and direction. It was not Cantor's sorting by pairing. Still, they were the first known to treat the endless as something with different kinds.",
+   "examples": [
+    "Endless in one direction: a line that starts at a point and goes on one way.",
+    "Endless in two directions: a line that goes on both ways.",
+    "A Jaina text describes a huge number found by filling vast pits with mustard seeds. The text says that number is still not endless."
+   ],
+   "perspectives": [
+    {
+     "who": "George Gheverghese Joseph, a historian of mathematics born in Kerala",
+     "explanation": "The Jaina scholars were the first to see that not all infinities are the same, an idea Europe reached only in the 1800s."
+    },
+    {
+     "who": "Historians who compare the two systems closely, such as Kim Plofker",
+     "explanation": "The Jaina kinds and Cantor's sizes sort by different tests. Credit the Jaina insight fully, and do not read Cantor's theorems back into it."
+    }
+   ],
+   "art": "Five small drawings in a row: a ray, a line with two arrowheads, a sheet with arrows outward, a cube with arrows on all sides, and a circle of days.",
+   "context": "This card credits the first known sorting of the endless, and says exactly how it differs from Cantor's."
+  },
+  {
+   "concept": "A guess about the gap between two infinities that the rules of maths cannot settle",
+   "status": "debated",
+   "description": "The counting numbers are one size of infinity, and the decimals are a bigger one. Is there a size in between? Cantor guessed there is none. He tried for years to prove it and could not. This guess is called the continuum hypothesis. All of maths is built from a short list of starting rules, called axioms. In 1940 Kurt Godel proved that the usual axioms can never show the guess to be false. In 1963 Paul Cohen proved that the same axioms can never show it to be true. So the guess can never be settled from those rules. You may add it as a new rule, or add its opposite. Either way, maths stays free of contradiction.",
+   "examples": [
+    "Cohen was given the Fields Medal, a leading prize in maths, in 1966.",
+    "The rules of chess do not say what colour the pieces must be. In the same way, the axioms do not say whether an in-between size exists.",
+    "Mathematicians say the guess is 'independent' of the usual axioms."
+   ],
+   "perspectives": [
+    {
+     "who": "Kurt Godel",
+     "explanation": "He held that the guess is really true or really false. For him the result only showed that the axioms are incomplete, and better ones should be sought."
+    },
+    {
+     "who": "Paul Cohen",
+     "explanation": "He leaned towards thinking the guess is false, and wrote that the decimals may be an extremely rich set, far above the counting numbers."
+    },
+    {
+     "who": "Joel David Hamkins, an American mathematician",
+     "explanation": "He argues there are many equally good worlds of sets. In some the guess holds and in others it fails, so it has no single answer."
+    }
+   ],
+   "art": "Two shelves at different heights, the lower labelled 'counting numbers' and the upper 'decimals', with an empty gap between them and a question mark in the gap.",
+   "context": "This card shows a question that stays open for a proved reason: the rules themselves cannot reach it."
+  },
+  {
+   "concept": "Endlessly many pieces can add up to a finite total",
+   "status": "defined",
+   "definition": "An infinite series is an endless row of numbers added together. Some infinite series come closer and closer to one fixed total.",
+   "description": "Infinity also appears in adding. Cut a paper strip in half and lay one half down. Cut the remaining piece in half and lay one piece beside it. Go on. The pieces are one half, one quarter, one eighth, without end. Yet together they never grow longer than the one strip you began with. Endlessly many pieces make a finite total of 1. In Kerala, about 1400 CE, Madhava of Sangamagrama found a remarkable sum of this kind. Take 1, subtract one third, add one fifth, subtract one seventh, and go on. The total comes closer and closer to a quarter of pi. Later scholars of his school wrote the sums down, among them Nilakantha and Jyesthadeva. Europeans found the same sum about 250 years later.",
+   "examples": [
+    "One half plus one quarter plus one eighth, continued for ever, comes to exactly 1.",
+    "After ten pieces the strip is short of whole by less than a thousandth part.",
+    "One plus one plus one, continued for ever, has no finite total. Only some endless sums settle."
+   ],
+   "perspectives": [
+    {
+     "who": "Historians such as George Gheverghese Joseph",
+     "explanation": "They suggest that Kerala's results may have reached Europe through Jesuit missionaries in Kochi in the 1500s CE."
+    },
+    {
+     "who": "Historians such as Kim Plofker",
+     "explanation": "No document showing such a journey has been found. Until one is, the Kerala and European discoveries are best treated as separate."
+    }
+   ],
+   "art": "A paper strip cut into a half, a quarter, an eighth and smaller pieces, laid end to end under an uncut strip of the same length.",
+   "context": "This card separates two ideas that are easy to mix up: an endless set, and an endless sum with a finite answer."
+  },
+  {
+   "concept": "Dividing by zero: Indian mathematicians asked first, and maths now leaves it undefined",
+   "status": "defined",
+   "definition": "Undefined means that no answer can be given without breaking the rules of arithmetic. Division by zero is undefined.",
+   "description": "Share 6 laddus among 2 children, and each gets 3. Now divide 6 by smaller and smaller numbers. Six divided by 1 is 6. Six divided by one tenth is 60. Six divided by one hundredth is 600. As the divider shrinks towards zero, the answer grows without limit. So what is 6 divided by zero itself? Indian mathematicians were the first to ask, because they were the first to treat zero as a number. Brahmagupta wrote in 628 CE that zero divided by zero is zero. Mahavira, in Karnataka about 850 CE, wrote that a number divided by zero stays unchanged. Bhaskara, about 1150 CE, called the result khahara, an endless quantity. Today none of these rules is kept. Division by zero is left undefined.",
+   "examples": [
+    "If 6 divided by 0 were some number, that number times 0 would have to be 6. But any number times 0 is 0.",
+    "A calculator asked for 6 divided by 0 shows 'Error'.",
+    "Zero divided by zero is undefined too, because every number times 0 gives 0, so every number would be an answer."
+   ],
+   "perspectives": [
+    {
+     "who": "Brahmagupta, in the Brahmasphutasiddhanta, 628 CE",
+     "explanation": "He gave the first written rules for sums with zero. For a number divided by zero he wrote only a fraction with zero below, and gave no value."
+    },
+    {
+     "who": "Bhaskara, in the Bijaganita, about 1150 CE",
+     "explanation": "A quantity divided by zero is endless, and no adding or taking away changes it. His picture fits the growing answers above, though it cannot serve as a rule of arithmetic."
+    },
+    {
+     "who": "Present-day mathematics, including India's school textbooks",
+     "explanation": "No value can be chosen without contradiction. So the question is left without an answer, and that is the correct, complete reply."
+    }
+   ],
+   "art": "Three plates: six laddus shared by two children, six laddus cut into tiny pieces shared out as tenths, and six laddus with no children at all and a question mark.",
+   "context": "This card explains where an answer of 'infinity' comes from in a sum, and credits the Indian mathematicians who opened the question."
+  },
+  {
+   "concept": "In physics, an answer of infinity has meant that a theory is incomplete",
+   "status": "defined",
+   "description": "Physics uses equations to say what will be measured. Sometimes an equation ends up dividing by something that shrinks to zero, and the answer comes out as infinity. No instrument has ever measured an infinite amount of anything. So physicists treat such an answer as a warning about the theory. A famous case came about 1900. Every hot object glows, as a heated tawa glows dull red. The physics of that time was used to work out how much light a hot object should give out. The sum came to an infinite amount, which is plainly false. Max Planck in Germany found the way out. Light, he proposed, is given out only in tiny packets. With packets the sum gives a finite answer that matches measurement. That proposal began quantum physics.",
+   "examples": [
+    "The old theory gave infinite light from a hot coal. A real coal gives a gentle, finite glow.",
+    "The infinity did not describe the coal. It showed which step of the theory was wrong.",
+    "A map that shows a road running into the sea tells you the map is wrong. It tells you nothing about the sea."
+   ],
+   "perspectives": [],
+   "one_view": "This history is well recorded, and physicists agree on its lesson. Whether every infinity in physics will be removed in the same way is an open question.",
+   "art": "A graph whose curve shoots straight up off the top of the page, labelled 'old theory', and a second curve that rises and falls gently, labelled 'measured'.",
+   "context": "This card shows how physicists read an infinite answer, with one case that has been resolved. The next card gives one that has not.",
+   "definition": "When the equations of a theory give an infinite answer for something that can be measured, physicists take the theory to be incomplete at that point."
+  },
+  {
+   "concept": "A singularity is where our best theory of gravity stops giving answers",
+   "status": "debated",
+   "definition": "A singularity is a place or moment where the equations of a theory give infinity, so the theory can say nothing more. A black hole is a region where gravity is so strong that even light cannot leave.",
+   "description": "When a very heavy star runs out of fuel, its own gravity crushes it inward. If the star is heavy enough, nothing known can stop the collapse, and a black hole forms. Einstein's theory of gravity is the best we have. It says that all the star's matter ends at a single point of no size. Dividing by that zero size, the equations say that the matter is packed infinitely tightly. This point is called a singularity. The same theory, run backwards to the first instant of the universe, gives another. In 1955 Amal Kumar Raychaudhuri of Kolkata found an equation for how matter is drawn together by gravity. In 1965 Roger Penrose used it to prove that such collapse must end in a singularity. Most physicists read this as the edge of the theory.",
+   "examples": [
+    "In 2019 the Event Horizon Telescope photographed the glowing ring of gas round a black hole. The centre cannot be seen.",
+    "In 1930 the young S. Chandrasekhar, who studied in Chennai, worked out that a heavy enough star must go on collapsing. For years the leading astronomer of his day called the result absurd.",
+    "Black holes are real and observed. What happens at their centres is unknown."
+   ],
+   "perspectives": [
+    {
+     "who": "Roger Penrose, whose 1965 proof built on Raychaudhuri's equation",
+     "explanation": "Within Einstein's theory the singularity cannot be avoided. So the theory itself announces the place where it fails."
+    },
+    {
+     "who": "Abhay Ashtekar, a physicist born in Maharashtra, and his co-workers",
+     "explanation": "In their theory, space comes in tiny grains. Collapse then stops while the matter still has some size, and the first instant becomes a bounce from an earlier universe."
+    },
+    {
+     "who": "String theorists such as Ashoke Sen of India",
+     "explanation": "They picture the smallest bits of matter as tiny strings in place of points, and hope the infinities vanish as Planck's did. No experiment has yet tested either new theory."
+    }
+   ],
+   "art": "A funnel-shaped surface narrowing to a point, the point covered by a torn-paper edge labelled 'theory stops here', with a glowing ring above the funnel's mouth.",
+   "context": "This card covers singularities: places where an infinite answer marks the edge of what present physics can say."
+  },
+  {
+   "concept": "Is the universe itself endless? Nobody can yet tell",
+   "status": "debated",
+   "description": "Does space go on for ever? Telescopes cannot settle it by looking, for a simple reason. Light takes time to travel, and the universe has a finite age, about 1,380 crore years. So we can receive light only from within a certain distance. That distance is now about 4,600 crore light years in every direction. A light year is the distance light travels in a year. Beyond it we cannot see. There is one clue. The Planck satellite measured the oldest light in the sky. From it, scientists worked out that space is flat, to within a small error. Flat means that lines which start parallel stay parallel. An endless universe would be flat. So would a finite one so huge that its curve is too gentle to measure.",
+   "examples": [
+    "From a boat in the middle of the sea you see water to the horizon. The view is the same whether the sea is large or endless.",
+    "A football field on the Earth looks flat, though the Earth is a ball, because the field is so small beside the Earth.",
+    "No measurement made from inside can show what lies beyond the part we can see."
+   ],
+   "perspectives": [
+    {
+     "who": "The Planck satellite team, 2018",
+     "explanation": "Space is flat to within about half a part in a hundred. That is what an endless universe would look like."
+    },
+    {
+     "who": "George Ellis, a cosmologist at the University of Cape Town",
+     "explanation": "Claims about regions we can never observe cannot be tested. They should be held loosely, however neat they seem."
+    },
+    {
+     "who": "Jean-Pierre Luminet, a French cosmologist",
+     "explanation": "Space could be finite and wrap round on itself, so that travelling far enough brings you back. He and others have searched the old light for signs of this and found none so far."
+    }
+   ],
+   "art": "A circle of sky labelled 'the part we can see', drawn inside a much larger sheet whose edges are not shown.",
+   "context": "This card asks whether anything physical is infinite, and reports honestly that the question is open."
+  },
+  {
+   "concept": "Is infinity real, or an idea we think with? Many views",
+   "status": "debated",
+   "description": "Nobody has ever met an endless collection of anything. Yet the proofs in this lesson are certain. So what is infinity? Thinkers have answered in very different ways. Some say there is only an endless process: you can always add one more, and there is never a finished endless whole. Some say finished infinite sets are as real as the number 7, and can be compared. Some say only what can be built in steps belongs in maths at all. Others place the endless at the root of everything, beyond counting. Maths works the same whichever view you hold, so proofs alone cannot settle the matter. Each view below is given in its strongest form. Think about which fits what you found with your own pencil.",
+   "examples": [
+    "Euclid proved that the prime numbers never end without ever listing them all. That is a process with no finished whole.",
+    "The lodge story treats all the rooms as existing at once. That is a finished whole.",
+    "A computer can hold only a finite number of digits, and still it helps to prove things about endless sets."
+   ],
+   "perspectives": [
+    {
+     "who": "Aristotle, in Greece in the 300s BCE",
+     "explanation": "The endless exists only as a possibility of going on. A count can always continue, and a completed endless total never exists."
+    },
+    {
+     "who": "Georg Cantor, in Germany from the 1870s",
+     "explanation": "A completed infinite set is a real object of thought. Such sets come in sizes, and the sizes can be compared by pairing."
+    },
+    {
+     "who": "Leopold Kronecker, Cantor's former teacher in Berlin, and finitists after him",
+     "explanation": "Maths should deal only with what can be built in a finite number of steps from whole numbers. Completed infinite sets describe nothing."
+    },
+    {
+     "who": "The peace verse recited with the Isha Upanishad, in paraphrase",
+     "explanation": "That is whole and this is whole. When the whole is taken from the whole, the whole remains. Many teachers read this as the endless ground of everything."
+    },
+    {
+     "who": "An early Buddhist teaching",
+     "explanation": "Asked whether the world is endless, the Buddha set the question aside. He said that answering it does not help to end suffering."
+    }
+   ],
+   "art": "Five paths leading away from the door of the lodge, each with a small signpost: 'always one more', 'finished sets', 'only what you can build', 'the whole', 'set the question aside'.",
+   "context": "This card gathers the views on what infinity is. Maths uses the endless without settling whether it exists outside thought."
   }
  ],
  "agreed": [
   {
-   "text": "The sideways eight sign has stood for infinity for more than 350 years.",
-   "evidence": "John Wallis printed it in 1655, and maths books have used the same sign ever since."
+   "text": "A line and a square have the same number of points.",
+   "evidence": "Cantor found a pairing between the points of a line and the points of a square in 1877. He wrote to Richard Dedekind, 'I see it, but I do not believe it.' Dedekind checked the proof and confirmed it."
   },
   {
-   "text": "Galileo met the pairing puzzle more than 200 years before Cantor did.",
-   "evidence": "In his last book, in 1638, he matched every number with its square, then wrote that the words larger and smaller fail for endless collections."
+   "text": "The story of the endless hotel was told aloud for more than twenty years before most people could read it.",
+   "evidence": "The historian Helge Kragh traced it to Hilbert's lecture of January 1924. The lecture notes were printed only in 2013. George Gamow's book of 1947 spread the story."
   },
   {
-   "text": "Cantor found one of his own results hard to believe.",
-   "evidence": "He wrote to Richard Dedekind in 1877 that he could see the result but did not believe it."
-  },
-  {
-   "text": "Scholars in ancient India sorted kinds of endlessness long before Europe did.",
-   "evidence": "Jaina texts list numbers as enumerable, unenumerable and infinite, about two thousand years ago."
+   "text": "The decimals of pi never fall into a repeat.",
+   "evidence": "In 1761 the Swiss mathematician Johann Lambert proved that pi cannot be written as a fraction, so its decimals can never repeat. Computers have since worked out more than a lakh crore of its digits, and no repeat appears."
   }
  ],
  "challenging": [
   {
-   "claim": "A quantity divided by zero is an infinite quantity.",
-   "who": "Bhaskara, the twelfth century mathematician of India, in his Bijaganita",
-   "for": "It feels right that sharing among nobody should give an endless answer, and the result does not change when you add to it.",
-   "against": "If it were a number, then zero times it would have to equal every number at once.",
+   "claim": "All infinities are the same size.",
+   "who": "Galileo's readers, and most people who meet the lodge story",
+   "for": "The even numbers, the fractions and the counting numbers all turn out equal, however different they look.",
+   "against": "The diagonal trick builds a decimal that is missing from any list. So the decimals are a strictly larger infinity, and Cantor's theorem gives larger ones without end.",
    "status": "rejected",
-   "context": "Maths kept his name and dropped this rule. His sense that the endless does not change when you add to it has an echo in Cantor's sizes."
+   "context": "This is the natural guess after the first half of the lesson. The diagonal trick is what overturns it."
   },
   {
-   "claim": "Talk of completed infinite sets does not belong in mathematics.",
-   "who": "Leopold Kronecker, a mathematician in Berlin who had taught Cantor",
-   "for": "Maths should deal with things you can build step by step from whole numbers.",
-   "against": "Cantor's results are used every day and have never been shown to be faulty.",
+   "claim": "A quantity divided by zero is an endless quantity.",
+   "who": "Bhaskara, the twelfth-century mathematician of India, in his Bijaganita",
+   "for": "Dividing by smaller and smaller numbers gives larger and larger answers without limit.",
+   "against": "If the result were a number, that number times zero would have to equal 6, and 7, and every other number at once.",
    "status": "rejected",
-   "context": "Cantor's work is now taught everywhere. Finitists, who share some of Kronecker's doubts, still exist."
+   "context": "Maths did not keep the rule. Bhaskara's picture of answers growing without limit lives on in the idea of a limit, used in every calculus course."
   },
   {
-   "claim": "Cantor's guess about the sizes in between has a true answer waiting to be found.",
-   "who": "W. Hugh Woodin, a mathematician at Harvard University",
-   "for": "Stronger rules can be studied, and some of them settle the guess.",
-   "against": "Others hold that the question simply has no answer, because the rules can go either way.",
+   "claim": "Completed infinite sets do not belong in mathematics.",
+   "who": "Leopold Kronecker of Berlin, and finitists since",
+   "for": "Nobody can build or inspect an endless set. Maths that sticks to finite steps can be checked by anyone.",
+   "against": "Cantor's methods are used throughout maths and physics and have never led to a contradiction.",
+   "status": "minority",
+   "context": "Cantor's work is taught everywhere. A small number of mathematicians still work without completed infinities, to see how much can be done."
+  },
+  {
+   "claim": "Cantor's guess about the in-between size has a true answer waiting to be found.",
+   "who": "Kurt Godel, and later W. Hugh Woodin of Harvard University",
+   "for": "New axioms can be studied for their fruitfulness, and some of them do settle the guess.",
+   "against": "Joel David Hamkins and others hold that there are many worlds of sets, and the guess is true in some and false in others.",
    "status": "debated",
    "context": "This argument is alive among mathematicians today."
   },
   {
    "claim": "The universe goes on without end.",
-   "who": "Some cosmologists who read the flatness measurements that way",
-   "for": "The universe measures very close to flat, which fits a universe with no edge.",
-   "against": "A finite universe far larger than the part we can see would measure flat too.",
+   "who": "Cosmologists who take the flatness measurement at face value",
+   "for": "Space measures flat to within a small error, which is what an endless universe would show.",
+   "against": "A finite universe much larger than the part we see would measure flat as well. No test from inside can tell the two apart.",
    "status": "debated",
-   "context": "No measurement can settle this from inside."
+   "context": "This may stay open for good, because light from beyond the visible part can never reach us."
   },
   {
-   "claim": "Infinity is a number that sits at the end of the counting numbers.",
-   "who": "Many children, and many adults, when they first meet the symbol",
-   "for": "The symbol is written in sums, so it looks like a number.",
-   "against": "Every counting number has a next one, so there is no last place for it to sit.",
-   "status": "rejected",
-   "context": "Worth saying out loud, because it is the commonest mistake here."
+   "claim": "The singularity inside a black hole is a real place of infinite density.",
+   "who": "A literal reading of Einstein's equations",
+   "for": "Penrose proved in 1965 that the equations lead there and cannot avoid it.",
+   "against": "Every earlier infinity in physics went away when a better theory came. Ashtekar's theory and string theory each replace the point with something finite.",
+   "status": "debated",
+   "context": "Until a theory joining gravity and quantum physics is tested, nobody knows what is at the centre."
   }
  ],
  "big_questions": [
   {
-   "q": "If adding one guest changes nothing, is the lodge really full?",
+   "q": "If one more guest always fits, is the lodge ever really full?",
    "kind": "deep",
-   "hint": "Full means every room has somebody. It does not mean nobody else can be fitted in."
+   "hint": "Write down what 'full' means for a lodge of 40 rooms. Then check each part of your meaning against the endless lodge."
   },
   {
-   "q": "Can something be true for every case when nobody can check every case?",
-   "kind": "big",
-   "hint": "That is what a proof does. Think about how the diagonal trick handles any list at all."
-  },
-  {
-   "q": "Is infinity something out in the world, or only in our heads?",
+   "q": "Nobody can check every list of decimals. How can the diagonal trick be certain about all of them?",
    "kind": "deep",
-   "hint": "We have never counted an endless pile of anything. We use infinity to talk about rules."
+   "hint": "Look at what the trick needs to know about the list before it starts. Is it anything at all?"
   },
   {
-   "q": "If two sizes of infinity exist, how many sizes are there?",
-   "kind": "big",
-   "hint": "Cantor showed there is always a bigger one, so the sizes themselves never run out."
+   "q": "Is infinity something out in the world, or something minds use to think?",
+   "kind": "deep",
+   "hint": "Ask the same question about the number 7. Have you ever met 7, or only seven things?"
   },
   {
-   "q": "When your maths gives an answer of infinity, what should you do?",
+   "q": "The whole is greater than the part: true for laddus, false for even numbers. What other rules might hold only because the things we handle are finite?",
    "kind": "big",
-   "hint": "Physicists usually take it as a sign to look for a better theory."
+   "hint": "Think of rules you have never seen broken. Would you know if they were only habits?"
+  },
+  {
+   "q": "Brahmagupta, Mahavira and Bhaskara each gave a rule for dividing by zero, and each rule was later dropped. Were they wrong, or were they doing what science needs?",
+   "kind": "big",
+   "hint": "Ask what would have happened if nobody had dared to write a first answer."
+  },
+  {
+   "q": "When a theory gives infinity, how should a scientist decide whether nature is strange or the theory is broken?",
+   "kind": "big",
+   "hint": "Remember the hot coal. What settled that case?"
+  },
+  {
+   "q": "Godel and Cohen proved that a clear question cannot be answered from the rules. Does such a question still have an answer?",
+   "kind": "deep",
+   "hint": "Compare 'What colour must chess pieces be?' with 'How many stars are there?'"
+  },
+  {
+   "q": "You have a finite brain and a finite life, and you just reasoned correctly about sets that never end. How is that possible?",
+   "kind": "deep",
+   "hint": "Notice that you never held the endless set. What did you hold in its place?"
+  },
+  {
+   "q": "If the universe is endless, would there be another lodge exactly like Lodge Kamatchi somewhere? Would that matter to you?",
+   "kind": "big",
+   "hint": "Think about whether endless space must repeat. Then ask what makes a thing 'this one'."
   }
  ],
  "story": {
   "title": "The Lodge With No Last Room",
   "mins": 9,
   "read_aloud": true,
-  "note": "Read it in two sittings if your child is tired. The turn comes at line 18.",
+  "note": "Ilakkiya, her mother, Miss Jeyanthi, the guests and Lodge Kamatchi are imagined. The endless lodge is David Hilbert's story of 1924, and the doubling rule at the end is his as well. The maths in the story is true.",
   "text": [
    "Lodge Kamatchi has forty rooms, a leaking tap on the second floor, and a brass bell on the desk that Ilakkiya is not allowed to ring.",
    "She rings it anyway when Amma is in the kitchen.",
    "In wedding season the lodge fills by eight in the evening. Madurai is full of weddings in the month of Thai, and every family needs beds for cousins who arrive late and complain about the pillows.",
-   "That evening Amma turned the cardboard sign over so it read NO ROOMS, and sat down with the account book.",
-   "Ilakkiya was on the floor with her maths notebook, drawing a picture her teacher had set her.",
-   "'Draw a lodge with a room for every counting number,' Miss Jeyanthi had said. 'Then tell me on Monday what happens when one more guest arrives.'",
-   "At a quarter to eleven a van stopped outside and eleven people got out, carrying a steel trunk and a garland in a plastic bag.",
+   "That evening Amma turned the cardboard sign over so that it read NO ROOMS, and sat down with the account book.",
+   "Ilakkiya was on the floor with her maths notebook, drawing what her teacher had set.",
+   "'Draw a lodge with a room for every counting number,' Miss Jeyanthi had said. 'Every room is taken. On Monday, tell me what happens when one more guest arrives.'",
+   "At a quarter to eleven a van stopped outside. Eleven people got out, carrying a steel trunk and a garland in a plastic bag.",
    "'No rooms,' said Amma, without looking up.",
-   "The oldest woman in the group put her hand on the desk. 'We have come from Virudhunagar. The wedding is at six tomorrow morning. The lodge near the station has sent us here.'",
-   "Amma looked up then. She looked at the trunk, and at a boy asleep on his father's shoulder, and she said what she always says, which is, 'Sit, I will see.'",
+   "The oldest woman in the group put her hand on the desk. 'We have come from Virudhunagar. The wedding is at six tomorrow morning. The lodge near the station sent us here.'",
+   "Amma looked up then. She looked at the trunk, and at a boy asleep on his father's shoulder. She said what she always says, which is, 'Sit. I will see.'",
    "Ilakkiya knew there was nothing to see. Forty rooms, forty families, and she had carried tea to most of them.",
    "But she had been drawing an endless lodge for an hour, and her head was still inside it.",
-   "'Amma,' she said. 'In my lodge nobody has to leave. Room one moves to room two. Room two moves to room three. Everybody moves up one.'",
+   "'Amma, in my lodge nobody has to leave. Room one moves to room two. Room two moves to room three. Everybody moves up one, and room one is free.'",
    "Amma kept writing. 'And room forty?'",
    "'Room forty moves to room forty-one.'",
    "'Show me room forty-one.'",
    "Ilakkiya went up the stairs anyway, past the leaking tap, to the end of the corridor. Room 40. Then a wall, with a calendar of a waterfall on it.",
-   "She put her hand flat on the calendar and understood what her teacher had actually asked her.",
-   "The trick had nothing to do with being clever. It worked in her drawing because the drawing had no last room. It failed here because the corridor had a wall.",
-   "'Infinite' did not mean enormous. It meant no wall.",
-   "Downstairs, Amma had found three rooms, by a method with no mathematics in it at all. She had moved two brothers in with their uncle, put the newly married couple from room 12 into the manager's room, and sent a boy to wake the caretaker of the Jain dharmasala across the road.",
-   "The eleven guests went up with their trunk. The old woman from Virudhunagar gave Ilakkiya a laddu from a tin, which was slightly squashed.",
+   "She put her hand flat on the calendar, and understood what her teacher had really asked.",
+   "The trick was not clever. It worked in her drawing for one reason only: the drawing had no last room. It failed here because the corridor had a wall.",
+   "Infinite did not mean enormous. A lodge with a crore of rooms would still have a wall. Infinite meant no wall.",
+   "Downstairs, Amma had found three rooms, by a method with no mathematics in it at all. She had moved two brothers in with their uncle. She had put the newly married couple from room 12 into the manager's room. She had sent a boy to wake the caretaker of the Jain dharmasala across the road.",
+   "The old woman from Virudhunagar had been listening to Ilakkiya. On her way up she stopped.",
+   "'Your lodge in the notebook,' she said. 'It is never full?'",
+   "'It is always full, Paati. Every room has somebody. And one more always fits.'",
+   "The old woman laughed. 'Then your full and my full are two different words. When my rice pot is full, the next grain falls on the floor.' She gave Ilakkiya a laddu from a tin. It was slightly squashed.",
    "At midnight Ilakkiya sat on the stairs and wrote in her notebook.",
-   "'In my lodge one more guest is easy. In our lodge Amma did it by asking people to share. Both are true. They are not the same thing.'",
-   "On Monday Miss Jeyanthi read it and did not say well done. She said, 'Now. A bus arrives with a passenger for every counting number. What do you tell them?'",
-   "Ilakkiya thought about the corridor with no wall, and started to draw."
+   "'In my lodge one more guest is easy, because every number has a next number. In our lodge Amma did it by asking people to share. Both worked. They are not the same thing. Paati says full means the next one falls out. In my lodge full only means every room has someone.'",
+   "On Monday Miss Jeyanthi read it and did not say well done. She said, 'Good. Now a bus arrives, with a passenger for every counting number. Moving up one will not do. Moving up a crore will not do. What do you tell your guests?'",
+   "Ilakkiya chewed her pencil through the whole of lunch. Up by any number freed only that many rooms. She needed endlessly many empty rooms, and nobody thrown out.",
+   "On the bus home she saw it. Every guest goes to double their number. One to two, two to four, three to six. Then every odd room stands empty, and the odd rooms never end.",
+   "She wrote it down, and under it one more line. 'Half of my lodge is as big as all of it. I checked twice. I do not think this is true of anything with a wall.'"
   ],
-  "epiphany": "The move-up-one trick works in the endless lodge and fails in a real one. That difference is exactly what infinite means.",
+  "epiphany": "The move-up trick works in the endless lodge and fails in a real one, and that difference is what 'infinite' means. In a set with no last member, 'full' no longer means 'no more can fit', and half can be as big as the whole.",
   "ask": [
-   "Why could Amma not do what Ilakkiya suggested, even though she wanted to?"
+   "Why could Amma not do what Ilakkiya suggested, although she wanted to help the guests?",
+   "The old woman said her 'full' and Ilakkiya's 'full' were two different words. What does each one mean?",
+   "Ilakkiya wrote that half of her lodge is as big as all of it. Can you say why, using the doubling rule?"
   ],
   "art": [
    "A narrow lodge desk with a brass bell, an account book and a cardboard sign turned to read NO ROOMS.",
    "A corridor ending in a wall with a waterfall calendar on it, and a girl's hand flat against the calendar.",
-   "A girl sitting on stairs at midnight writing in a notebook, a squashed laddu beside her."
+   "An old woman on a staircase holding out a tin of laddus to a girl with a notebook.",
+   "A girl on a bus seat drawing a row of doors with curved arrows from 1 to 2, 2 to 4 and 3 to 6."
   ]
  },
  "how_we_found_out": {
-  "story": "David Hilbert was one of the most respected mathematicians in the world. In January 1924 he gave a lecture in Gottingen. In it he described a hotel with a room for every counting number, and showed that it could take in one more guest. He never published the story. His assistant Lothar Nordheim wrote the lectures up, and those notes were printed only in 2013, in a collection of Hilbert's lectures. In the years before, Hilbert had argued for Emmy Noether to be allowed to teach in Gottingen, where she became a leading mathematician. The story travelled by word of mouth. The physicist George Gamow put it into his book One, Two, Three... Infinity in 1947, and that book sold widely. The hotel became the way most people first meet bigger and smaller infinities.",
-  "who": "David Hilbert, with notes taken by his assistant Lothar Nordheim, and the physicist George Gamow who put the story into print",
-  "when": "A lecture in Gottingen in January 1924, printed in 2013, with Gamow's book in 1947",
-  "wrong_idea": "That a full hotel has no room, which is true of every hotel you can walk into and false of this one.",
-  "context": "A famous idea that was told for more than twenty years before it was widely printed."
+  "story": "For more than two thousand years, most thinkers agreed that a part must be smaller than its whole. It was believable, because every heap, purse and herd they had ever handled obeyed it. In 1638 Galileo paired the numbers with their squares, and concluded that endless collections could not be compared at all. In 1874 Georg Cantor, a mathematician in Halle in Germany, decided to trust pairing. He proved that one endless set can be larger than another. His former teacher Leopold Kronecker attacked the work, and Cantor found it hard to get a hearing. David Hilbert defended him. In January 1924 Hilbert explained Cantor's ideas in a lecture at Gottingen, using a hotel with endless rooms. Hilbert had also fought for the mathematician Emmy Noether to be allowed to teach there. He never published the hotel story. His assistant's notes were printed only in 2013. George Gamow's popular book of 1947 carried the hotel round the world.",
+  "who": "Galileo, Georg Cantor, David Hilbert and George Gamow",
+  "when": "1638, 1874 to 1891, 1924 and 1947",
+  "wrong_idea": "A part is always smaller than its whole. So endless collections are either all equal or cannot be compared. It was believable because every finite collection anyone had handled obeyed the rule.",
+  "context": "Cantor's choice to trust pairing over the old rule opened the study of infinite sets. Hilbert's story made it possible to explain that choice to anyone."
  },
  "experiments": [
   {
@@ -2036,24 +2221,28 @@
  ],
  "open_questions": [
   {
-   "q": "Is there a size of infinity between the counting numbers and the endless decimals?",
-   "why_open": "Godel in 1940 and Cohen in 1963 showed together that the usual rules of maths cannot settle it either way."
+   "q": "Is there a size of infinity between the counting numbers and the decimals?",
+   "why_open": "Godel in 1940 and Cohen in 1963 proved that the usual axioms cannot settle it either way. Mathematicians disagree on whether new axioms should be sought."
   },
   {
-   "q": "Does the universe go on without end?",
-   "why_open": "We can only see a limited distance, and what lies beyond cannot be measured."
+   "q": "Does space go on without end?",
+   "why_open": "Light from beyond about 4,600 crore light years has not reached us and never will. A flat measurement fits both an endless universe and a very large finite one."
   },
   {
-   "q": "Does anything in the real world come in endless amounts?",
-   "why_open": "Every measurement anybody has made has given a finite number."
+   "q": "Does anything in nature come in an infinite amount?",
+   "why_open": "Every measurement ever made has given a finite number. Some theories use infinite quantities, and nobody knows whether those are features of nature or of the theories."
   },
   {
-   "q": "Is infinity real, or only a very useful idea?",
-   "why_open": "Mathematicians, physicists and philosophers disagree, and maths works without settling it."
+   "q": "What is at the centre of a black hole?",
+   "why_open": "Einstein's theory gives infinity there. Quantum physics should take over at such small sizes, and no tested theory yet joins the two."
   },
   {
-   "q": "What really happens at the centre of a black hole?",
-   "why_open": "The two theories that work elsewhere disagree there, and both give endless answers."
+   "q": "Is infinity real, or a very useful idea?",
+   "why_open": "Maths gives the same theorems on either view, so proofs cannot decide. The question belongs to philosophy as much as to maths."
+  },
+  {
+   "q": "Did the endless sums found in Kerala travel to Europe?",
+   "why_open": "The sums appear in Kerala about 250 years earlier, and there was contact through the port of Kochi. No document showing the knowledge being passed on has been found."
   }
  ],
  "ask_kids": [
@@ -2329,73 +2518,73 @@
   ]
  },
  "roots": {
-  "context": "This lesson compared endless collections and found that some are larger than others. It also found questions about endlessness that nobody can settle.",
+  "context": "We have been learning how to compare endless sets by pairing, and where an answer of infinity marks the edge of a theory. Now we ask what that tells us about ourselves and the world.",
   "deep_truth": {
-   "truth": "A careful question can be answered for certain, and still leave a neighbouring question that no proof can reach.",
-   "habit": "We expect every clear question to have an answer we could find with enough work.",
-   "evidence": "Cantor proved for certain that the decimals cannot be listed. The very next question, whether a size sits between the two, was shown to be beyond the rules of maths."
+   "truth": "The even numbers are only a part of the counting numbers. Yet pairing each number with its double leaves nothing over on either side. So here a part is exactly as large as the whole. 'A part is smaller than the whole' felt like a law of thought. It was a habit learnt from handling finite things.",
+   "habit": "We learn rules from finite heaps, such as 'a part is less than the whole'. Then we treat them as if they must hold of everything. The label 'obvious' hides where a rule came from.",
+   "evidence": "Pairing 1 with 2, 2 with 4 and 3 with 6 matches every counting number with an even number. In the lodge, doubling every room number empties endlessly many rooms and sends no guest away."
   },
   "three": {
-   "who_am_i": "You are someone who can reason about what you can never finish counting.",
-   "what_is_life": "A living thing is finite, with a last day, and can still hold an endless idea in mind.",
-   "what_is_this_world": "The world may or may not go on without end, and we can measure only a part of it."
+   "who_am_i": "Your body is finite, and your days can be counted. Yet with a pencil and one rule you proved something about sets that never end, and you were certain. So you are not limited to what you can hold or finish. A mind can reach, by reasoning, where no counting could ever go.",
+   "what_is_life": "Every living being is finite: so many cells, so many breaths. Still, each one meets a world with no last detail, since between any two points on a leaf there are more points. Life is the finite meeting the endless at every moment, and finding ways to act without ever finishing the count.",
+   "what_is_this_world": "Where the equations of physics give infinity, at the centre of a black hole and at the first instant, our theories stop. The world goes on past the edge of each theory. So an answer of infinity marks a limit of the theory and may not be a fact about the world. Whether the world itself is endless is still unknown."
   },
-  "thread": "The corridor with a wall, the queue that reaches every fraction, and the question nobody can settle all turn on one difference. Having no end is not the same as being very large.",
+  "thread": "You began with a full lodge that took one more guest. The reason was that an endless set has no last member. That broke a rule you had trusted, that a part is smaller than its whole. Then the diagonal trick showed that the endless comes in sizes, with no largest. At each step, something that seemed fixed turned out to be a habit of finite thinking. Many traditions speak of a whole from which nothing can be taken away. The maths does not prove them. It does show that such a thing is not nonsense.",
   "teachings": [
    {
-    "source": "Bhaskara II, Bijaganita, twelfth century",
-    "teaching": "Bhaskara gave the name khahara to a quantity divided by zero. He wrote that it does not change when you add to it or take from it. He compared this to the infinite, unchanging God, who does not change when worlds are made or unmade.",
-    "link": "His first idea has an echo in the lodge, where adding one guest leaves the lodge no fuller. His second idea, that dividing by zero gives this quantity, was dropped by later mathematicians."
+    "source": "The peace verse recited with the Isha Upanishad ('purnam adah, purnam idam')",
+    "teaching": "In paraphrase: that is whole, and this is whole. The whole comes out of the whole. When the whole is taken from the whole, the whole remains.",
+    "link": "Take the even numbers out of the counting numbers, and an equally endless set of odd numbers remains. The verse speaks of the ground of all things and not of sets. The maths shows only that 'take away and lose nothing' is not a contradiction."
    },
    {
-    "source": "Jaina mathematical texts, including the Anuyoga Dwara Sutra",
-    "teaching": "Jaina scholars in ancient India sorted numbers into three kinds. These were enumerable, unenumerable and infinite. They then listed five sorts of infinity. The sorts were endless in one direction, in two directions, in area, everywhere, and for ever.",
-    "link": "They were sorting kinds of endlessness about two thousand years before Cantor. That is close to what the sorting card game asks the family to do."
+    "source": "Bhaskara II, Bijaganita, about 1150 CE, on the quantity he called khahara",
+    "teaching": "Bhaskara wrote of a quantity that has zero as its divisor. Nothing added to it or taken from it changes it. He compared this to the unchanging Infinite, in which no change occurs when worlds appear or dissolve.",
+    "link": "His picture matches the lodge, which is no fuller after a guest arrives. His rule for dividing by zero was not kept. An idea can be dropped as arithmetic and still have seen something true."
    },
    {
-    "source": "A peace prayer linked to the Isha Upanishad",
-    "teaching": "In paraphrase: that is whole, this is whole, whole comes out of whole, and when whole is taken from whole, whole remains.",
-    "link": "Take the even numbers out of the counting numbers and endless odd numbers remain. But taking one endless set from another has no single answer, so infinity minus infinity is not a sum."
+    "source": "Jaina texts on number, including the Anuyogadvara Sutra",
+    "teaching": "Jaina scholars sorted numbers into those that can be counted, those beyond counting and those that are endless. They named five kinds of the endless: in one direction, in two directions, in area, everywhere, and for ever.",
+    "link": "They saw that 'endless' is not one thing, about two thousand years before Cantor proved it by pairing. Their test was different from his, and the shared insight is that the endless can be studied with care."
    }
   ],
   "science": [
    {
-    "text": "Two collections are the same size when their members can be paired off one to one.",
+    "text": "Two sets are the same size when their members can be paired off one to one.",
     "status": "settled"
    },
    {
-    "text": "Pairing shows that the fractions are no more numerous than the whole numbers.",
+    "text": "The decimals cannot be listed, so they form a larger infinity than the counting numbers.",
     "status": "settled"
    },
    {
-    "text": "The endless decimals cannot be put in one list, so they are a larger infinity.",
+    "text": "Whether a size lies between those two cannot be decided from the usual axioms.",
     "status": "settled"
    },
    {
-    "text": "Whether a size lies between those two cannot be settled by the usual rules of maths.",
-    "status": "settled"
+    "text": "Whether space is endless is not known.",
+    "status": "open"
    },
    {
-    "text": "Whether the universe goes on without end is argued about.",
+    "text": "Singularities are widely read as the limit of Einstein's theory, and what replaces them is argued.",
     "status": "debated"
    }
   ],
   "other_view": {
-   "who": "Leopold Kronecker, a mathematician in Berlin in Cantor's own time",
-   "view": "Only what can be built step by step from the whole numbers belongs in mathematics. A completed endless collection is not a thing at all, so Cantor's sizes describe nothing. Finitists after him have held similar views."
+   "who": "Leopold Kronecker, and finitist mathematicians since",
+   "view": "Only what can be built in finitely many steps from the whole numbers belongs in mathematics. On this view a 'completed' endless set is a way of speaking and not a thing. The pairing of all numbers with all even numbers shows only that a rule can be applied again and again. It does not show that a part equals a whole."
   },
   "practice": {
-   "title": "Name what has no end",
+   "title": "Between two points",
    "mins": 3,
-   "say": "Sit quietly. Name three things near you that have a last one, such as the steps to your door. Then name one thing you cannot find a last one of, such as the counting numbers. Notice how different the two feel.",
-   "kid": "Name three things with a last one, and one thing without."
+   "say": "Hold up one finger of each hand, a hand's width apart. Look at the gap. Halve it by moving one finger to the middle. Halve it again. And again. Go on until your fingers almost touch. Now stop and breathe slowly three times. Notice that you could have gone on halving, and that the gap was whole the entire time.",
+   "kid": "Hold two fingers a hand's width apart. Halve the gap, again and again, until they nearly touch. Breathe three times. Could you have gone on?"
   },
   "ask": [
-   "What have you been certain about, and what have you had to leave unsettled?",
-   "Does it bother you that a clear question can have no answer?",
-   "Which card in the game did you argue about most, and why?"
+   "Which rule that you call 'obvious' might be only a habit from the things you have handled?",
+   "You were certain about something you could never check one by one. Where did the certainty come from?",
+   "Does it trouble you, or please you, that a clear question can be beyond the reach of proof?"
   ],
-  "art": "A girl on a lodge staircase at night, a notebook on her knees, drawing a corridor of doors that runs off the page."
+  "art": "A girl on a lodge staircase at night, a notebook on her knees, drawing a corridor of doors that runs off the page, her two forefingers held a little apart."
  },
  "sources": {
   "founder": [
@@ -2417,7 +2606,7 @@
   ]
  },
  "playtest": {
-  "note": "Written in a Duet session and checked against the unit checker on a copy of the repository. Not yet tried at home. Facts checked: Hilbert's lecture course in Gottingen in the winter of 1924 with notes by Lothar Nordheim, printed in 2013, Gamow's 1947 book, Cantor's 1874 and 1891 papers and his 1877 letter to Dedekind, Wallis and the infinity sign in 1655, Galileo's pairing of numbers and squares, Godel in 1940 and Cohen in 1963 on the continuum hypothesis, Bhaskara's Bijaganita verse 2.20 on khahara and the claim later dropped, and the Jaina classification of numbers with five sorts of infinity. Duet review 11 Dec 2026: 24 claims listed; the Jaina, Bhaskara, Brahmagupta, Madhava (MacTutor) and Hilbert hotel (arXiv) claims were read at their sources, the rest are from memory and listed below.",
+  "note": "Deep parts rewritten 12 Dec 2026 for clear reading. The cards now run in this order: finite and infinite, infinity is not a number, pairing, the lodge, the bus (new), even numbers, a part matched with its whole (Dedekind, with Bhaskara's echo), fractions, what endless decimals are (new, split from the diagonal card), the diagonal trick (writes 5, or 6 for a 5, and says why), no biggest infinity (new), the Jaina sorting (new card, credited with its difference from Cantor stated), the continuum guess, endless sums (Madhava), dividing by zero (with Mahavira added and the 6, 60, 600 run), the hot-glow infinity (new, split out), singularities (expanded, with Raychaudhuri, Chandrasekhar, Ashtekar and Sen), the size of the universe, and views on whether infinity is real. 'All infinities are equal' is given only as a rejected claim. Written on paper and not yet tried at home. The main investigation is the Diagonal Hunt (e2), with pencil and paper only. Earlier source checks of 11 Dec 2026 stand for the items they covered.",
   "main_investigation": "e2",
   "verify": [
    "Galileo, Two New Sciences, 1638: pairing numbers with squares and the words equal, greater, less failing for endless collections.",
@@ -2444,18 +2633,47 @@
    "Planck's 1900 theory fixed the endless answer for the glow of hot objects.",
    "Event Horizon Telescope image of M87 in 2019.",
    "Videos: watch the Numberphile and Veritasium videos once for age 10 and for the counting-versus-uncountable wording; the Bhaskara video was dropped because its contents could not be checked.",
-   "Rajma pairing, the Diagonal Hunt and the 16-card game each take about the time written; try once at home."
+   "Rajma pairing, the Diagonal Hunt and the 16-card game each take about the time written; try once at home.",
+   "New in the rewrite and written from memory: Dedekind's 1888 definition of an infinite set; Euclid's 'the whole is greater than the part' as a common notion.",
+   "Mahavira (Ganita Sara Sangraha, Karnataka, about 850 CE): a number divided by zero remains unchanged (MacTutor).",
+   "Brahmagupta gave no value for a number divided by zero beyond writing the fraction; zero divided by zero as zero.",
+   "Cantor's theorem on subsets in the 1891 paper; aleph-null; subsets of the counting numbers being the same size as the decimals.",
+   "Fraction 37/1000 lies on slanting line 1036 of the grid (37 + 1000 - 1).",
+   "Jaina example of a huge finite number found by filling pits with mustard seeds; Joseph's claim that the Jainas first saw that not all infinities are the same; Kim Plofker's cautions on reading later maths back, and on Kerala-to-Europe transmission.",
+   "Madhava's series for a quarter of pi, 'about 1400 CE', and the European rediscovery about 250 years later (Gregory 1671, Leibniz 1674).",
+   "Cohen's own leaning that the continuum hypothesis is false; Hamkins's multiverse view.",
+   "Planck 1900 and the infinite answer of the older theory for a hot object's glow.",
+   "Raychaudhuri's equation (1955, Kolkata) and its use in Penrose's 1965 theorem; Chandrasekhar's 1930 result and Eddington's rejection; Ashtekar's bounce (2006, with Pawlowski and Singh); Ashoke Sen as a string theorist.",
+   "Katie Bouman's role in the 2019 black hole image.",
+   "Universe's age about 1,380 crore years; visible radius about 4,600 crore light years; Planck 2018 flatness to about half a percent; Luminet's finite wrapped-space proposal and searches.",
+   "Cantor's 1874 paper as the source for 'nearly all decimals are not fractions'.",
+   "A 25 kilogram sack of rice holding about ten lakh grains (at about 25 milligrams a grain).",
+   "Bhaskara's comparison of khahara with the unchanging Infinite: MacTutor wording was checked earlier; this rewrite paraphrases it again.",
+   "Lambert's 1761 proof that pi is not a fraction; pi computed to more than a lakh crore (a trillion) digits."
   ],
   "flashcard_words": [
-   "Infinite",
+   "Set",
    "Finite",
-   "Pairing",
+   "Infinite",
+   "Infinity sign",
+   "Pairing (one to one)",
    "Countable",
-   "Uncountable",
+   "Fraction grid",
+   "Endless decimal",
    "Diagonal",
+   "Proof",
+   "Uncountable",
+   "Subset",
+   "Aleph-null",
+   "Axiom",
+   "Continuum hypothesis",
+   "Infinite series",
+   "Undefined",
    "Khahara",
    "Singularity",
-   "Infinite series"
+   "Black hole",
+   "Light year",
+   "Flat space"
   ]
  }
 }
