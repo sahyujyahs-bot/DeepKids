@@ -565,8 +565,6 @@ Object.assign(ACT, {
     const g = (id) => document.getElementById(id)?.value;
     if (g("sName") != null) S.child = g("sName").trim();
     if (+g("sAge")) S.age = +g("sAge");
-    // only a later day (or bringing a later day back to today) changes it: the day the plan began stays as it was
-    if (g("sStart") && (g("sStart") > today || S.start > today)) S.start = g("sStart");
     sfx("ok");
     S.updatedAt = Date.now();
     render();
