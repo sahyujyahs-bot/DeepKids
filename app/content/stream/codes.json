@@ -163,7 +163,7 @@
   "level": 2,
   "idea": "Two signals, one short and one long, are enough to write every letter.",
   "need": "the printed Morse card, and beads, buttons or small stones in two sizes (or just a pencil)",
-  "about": "You will write your name in Morse code, using short and long beads or marks, and give it to a friend to read. Morse code writes every letter as dots and dashes. Samuel Morse and Alfred Vail made it nearly 200 years ago, to send messages along telegraph wires. Vail did much of the work on the code, and his name is often left out. Morse is not secret. Anyone can look it up. It is a way to send words as signals.",
+  "about": "You will write your name in Morse code, using short and long beads or marks, and give it to a friend to read. Morse code writes every letter as dots and dashes. Samuel Morse and Alfred Vail made it nearly 200 years ago, to send messages along telegraph wires. Many historians say Vail did much of the work on the code, and his name is often left out. Morse is not secret. Anyone can look it up. It is a way to send words as signals.",
   "cover": {
    "k": "morse",
    "s": "CAT"
@@ -522,7 +522,7 @@
     }
    }
   ],
-  "after": "You can now lock, unlock and break a shift code. Next, think about why a code with only 25 keys is not safe. A person can try all 25 in a few minutes. What if the small wheel's alphabet were in a jumbled order? That would give a number of keys too big to count in a day. Leon Battista Alberti, in Italy about 550 years ago, made a cipher disc like this wheel. A code hides a message, it does not make it safe. How could you make a wheel that is harder to break?",
+  "after": "You can now lock, unlock and break a shift code. Next, think about why a code with only 25 keys is not safe. A person can try all 25 in a few minutes. What if the small wheel's alphabet were in a jumbled order? That would give a number of keys too big to count in a day. Leon Battista Alberti, in Italy over 550 years ago, made a cipher disc like this wheel. A code hides a message, it does not make it safe. How could you make a wheel that is harder to break?",
   "topics": [
    "math.patterns",
    "sci.order-chaos",
@@ -603,7 +603,7 @@
     "t": "Lock a message of your own with two rows or three. Tell your friend only the number of rows. Can they unlock it? Show a grown-up what you made too."
    }
   ],
-  "after": "You can now lock a message by shuffling its letters. Next, count the Es before and after. Do the same letters come out? How is this different from Shift by three, where the letters change? Could you use both, one after the other? Would that be harder to break? The Spartans of ancient Greece, more than 2,000 years ago, shuffled letters by winding a strip of leather round a stick. You can try it with a strip of paper round a pencil. A shuffle hides a message from a quick look. It does not make a message safe. Why does keeping every letter make the code easier to break?",
+  "after": "You can now lock a message by shuffling its letters. Next, count the Es before and after. Do the same letters come out? How is this different from Shift by three, where the letters change? Could you use both, one after the other? Would that be harder to break? Ancient Greek writers said the Spartans, more than 2,000 years ago, wound a strip of leather round a stick to shuffle letters. Historians are not sure it was a secret code. You can try it with a strip of paper round a pencil. A shuffle hides a message from a quick look. It does not make a message safe. Why does keeping every letter make the code easier to break?",
   "topics": [
    "math.patterns",
    "sci.order-chaos",
@@ -693,7 +693,7 @@
   "level": 5,
   "idea": "If the rule keeps changing from letter to letter, counting letters no longer breaks the code.",
   "need": "your cipher wheel, paper and a pencil",
-  "about": "You will lock a message with a secret word instead of a single number. Every letter gets locked a different way. Counting letters cannot break it easily. Your friend unlocks it with the same word. About 450 years ago this code was described in Europe, and for about 300 years people believed it could not be broken. Codes are a game for friends and family. Show a grown-up what you make.",
+  "about": "You will lock a message with a secret word instead of a single number. Every letter gets locked a different way. Counting letters cannot break it easily. Your friend unlocks it with the same word. About 470 years ago this code was described in Europe, and for about 300 years people believed it could not be broken. Codes are a game for friends and family. Show a grown-up what you make.",
   "cover": {
    "k": "letters",
    "rows": [
@@ -751,7 +751,7 @@
     "t": "Choose a new key word with a friend and lock a message for them. Then unlock one from them. Show a grown-up what you made too."
    }
   ],
-  "after": "You can now lock a message with a key word. Next, try a longer key word. Does it make the code harder to break? This code was broken in the end, in the 1850s. The key word repeats, and the repeating leaves a pattern. What if the key were as long as the message and never used twice? That kind of code can be shown to be unbreakable. But then you and your friend must share a long secret key safely first. A code hides a message, it does not make it safe. What makes it hard to share a key?",
+  "after": "You can now lock a message with a key word. Next, try a longer key word. Does it make the code harder to break? This code was broken in the end, in the 1850s and 1860s. The key word repeats, and the repeating leaves a pattern. What if the key were as long as the message and never used twice? That kind of code can be shown to be unbreakable. But then you and your friend must share a long secret key safely first. A code hides a message, it does not make it safe. What makes it hard to share a key?",
   "topics": [
    "math.patterns",
    "sci.order-chaos",

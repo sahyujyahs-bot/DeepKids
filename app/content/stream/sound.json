@@ -1479,7 +1479,7 @@
   "id": "spoongong",
   "name": "Make a spoon gong that rings like a bell",
   "level": 3,
-  "idea": "Sound travels faster through solid things than through air. Sound goes about 15 times faster through steel than through air. A solid can also pass the shaking to your ear bones, with little lost on the way.",
+  "idea": "Sound travels faster through solid things than through air. Sound goes about 15 to 17 times faster through steel than through air. A solid can also pass the shaking to your ear bones, with little lost on the way.",
   "need": "a steel spoon, a second spoon, a fork, a steel ladle or katori with a handle, a wire coat hanger, about 1 metre of cotton string, some wool, a thin rubber band, a table. A grown-up ties the hanger and checks that its ends are not sharp. Keep string away from children under 5.",
   "about": "A small spoon can ring like a great temple bell, but only you can hear it. The trick is the path the sound takes to your ears. You will make a hanging spoon and listen to it two ways. Then you will find out which strings carry sound best.",
   "cover": {
@@ -2150,7 +2150,7 @@
     }
    }
   ],
-  "after": "You can now keep two talas and make your own. Beat 1 has its own name, sam, and musicians and listeners enjoy arriving on it together. Rupak has 7 beats in groups of 3, 2 and 2. It starts on a wave, not a clap. Can you keep it? Carnatic music also counts talas: adi tala has 8 beats. Try this next: listen to a tabla or mridangam solo and find the sam. Here is a question: where in your day do you hear a beat that repeats?",
+  "after": "You can now keep two talas and make your own. Beat 1 has its own name, sam, and musicians and listeners enjoy arriving on it together. Rupak has 7 beats in groups of 3, 2 and 2. Many teachers start it on a wave, not a clap. Can you keep it? Carnatic music also counts talas: adi tala has 8 beats. Try this next: listen to a tabla or mridangam solo and find the sam. Here is a question: where in your day do you hear a beat that repeats?",
   "topics": [
    "sci.sound",
    "math.patterns"

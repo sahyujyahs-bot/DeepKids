@@ -1380,7 +1380,7 @@
     "t": "On day 30, count the days from your first full moon to the next, or from one half to the next. Write the number. Then write one sentence for this: next week the moon will look like..."
    }
   ],
-  "after": "You now know that the moon's shape repeats in about 29 or 30 days. The moon makes no light of its own. The Sun lights half of it, and the shape we see depends on how much of that bright half faces us. Try to guess the date of the next full moon, then check it on your calendar. Look in it for purnima, amavasya and the names of the months, because many Indian calendars follow the moon. The Islamic calendar starts each month when the new crescent is first seen. Here is an honest question. The moon rises about fifty minutes later each day. Why do you think that is? Look at the times in your diary for a clue.",
+  "after": "You now know that the moon's shape repeats in about 29 or 30 days. The moon makes no light of its own. The Sun lights half of it, and the shape we see depends on how much of that bright half faces us. Try to guess the date of the next full moon, then check it on your calendar. Look in it for purnima, amavasya and the names of the months, because many Indian calendars follow the moon. The Islamic calendar starts each month when the new crescent is first seen. Here is an honest question. The moon rises about fifty minutes later each day, on average. Why do you think that is? Look at the times in your diary for a clue.",
   "topics": [
    "sci.sky",
    "sci.day-night-seasons"
@@ -1705,7 +1705,7 @@
     }
    },
    {
-    "t": "Check it with a compass or a phone compass, with a grown-up. Which end of the line is north? Was your true midday at 12:00 exactly? India keeps one clock time for the whole country. So the Sun is highest earlier in the east and later in the west: about 12:40 in Mumbai, 12:10 in Chennai, 11:35 in Kolkata, 11:25 in Guwahati.",
+    "t": "Check it with a compass or a phone compass, with a grown-up. Which end of the line is north? Was your true midday at 12:00 exactly? India keeps one clock time for the whole country. So the Sun is highest earlier in the east and later in the west: about 12:40 in Mumbai, 12:10 in Chennai, 11:35 in Kolkata, 11:25 in Guwahati. These are yearly averages. Through the year they move by up to 16 minutes.",
     "pic": {
      "k": "cards",
      "c": [
@@ -1717,7 +1717,7 @@
     }
    }
   ],
-  "after": "You now know how to find true midday and a north-south line with one stick. Leave the stick, or mark the spot, and repeat on the 21st of each month. Does the shortest shadow stay the same length through the year? Here is an honest question. In Chennai, around late April and late August, the noon shadow almost disappears. The Sun is almost overhead. Why would it be that in other months it is not? Jantar Mantar in Jaipur and Delhi are giant stone instruments built about 300 years ago to do what your stick does.",
+  "after": "You now know how to find true midday and a north-south line with one stick. Leave the stick, or mark the spot, and repeat on the 21st of each month. Does the shortest shadow stay the same length through the year? Here is an honest question. In Chennai, around late April and mid August, the noon shadow almost disappears. The Sun is almost overhead. Why would it be that in other months it is not? Jantar Mantar in Jaipur and Delhi are giant stone instruments built about 300 years ago to do what your stick does.",
   "topics": [
    "sci.day-night-seasons",
    "sci.light",

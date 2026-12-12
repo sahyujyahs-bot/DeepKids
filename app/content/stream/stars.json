@@ -285,7 +285,7 @@
     "t": "Write one sentence at the bottom of your page. Copy this and fill the blanks: Between ___ and ___ the Sun's place moved ___ fists towards the ___."
    }
   ],
-  "after": "You can now say from your own drawing which way the Sun's place is moving and how fast. From 21 December to 21 June it moves north along the skyline. From 21 June to 21 December it moves south. Try this next: keep your page going for a whole year, and watch the marks stop and turn back near 21 June and 21 December. In India the Sun's northward journey is called Uttarayana, and festivals such as Makar Sankranti and Pongal mark it. Varahamihira, about 1,500 years ago, wrote that the turning days had slipped from the dates in older books. So people were watching this carefully long before telescopes. A question to think about: why does the place slide along the skyline and come back? Scientists say the Earth's axis is tilted as it goes round the Sun. How could you test that with a lamp and a tilted ball?",
+  "after": "You can now say from your own drawing which way the Sun's place is moving and how fast. From 21 December to 21 June it moves north along the skyline. From 21 June to 21 December it moves south. Try this next: keep your page going for a whole year, and watch the marks stop and turn back near 21 June and 21 December. In India the Sun's northward journey is called Uttarayana, and festivals such as Makar Sankranti and Pongal fall soon after it begins. About 1,700 years ago Makar Sankranti fell on the solstice. The two have drifted apart, because the Earth's axis wobbles slowly. Indian sky watchers followed these turning days long before telescopes. A question to think about: why does the place slide along the skyline and come back? Scientists say the Earth's axis is tilted as it goes round the Sun. How could you test that with a lamp and a tilted ball?",
   "topics": [
    "sci.day-night-seasons",
    "sci.sky"
@@ -1537,7 +1537,7 @@
   },
   "steps": [
    {
-    "t": "Choose the night and the time. From south India, the Saptarishi are high in the north in the evening from March to July. From November to January they are high in the north before dawn, about 5 in the morning. In the other months they hide behind the northern skyline. From Delhi and farther north you can see them most of the year. You need a clear night and a view of the northern sky. If it is cloudy, try the next clear night. A grown-up must be with you on a roof, and you must stay away from the edge."
+    "t": "Choose the night and the time. From south India, the Saptarishi are high in the north in the evening from March to July. From November to January they are high in the north before dawn, about 5 in the morning. At those hours in the other months they are low or below the northern skyline. From Delhi and farther north you can see them most of the year. You need a clear night and a view of the northern sky. If it is cloudy, try the next clear night. A grown-up must be with you on a roof, and you must stay away from the edge."
    },
    {
     "t": "Before dark, find north roughly. At sunset, face the place where the Sun is setting. Then turn a quarter turn to your right. You now face north, more or less. The Sun sets up to about 25 degrees north or south of true west, which is two and a half fists, so this is not exact. Look at the northern skyline and notice a few landmarks, such as a tank, a tower or a tree. Stay on the same spot all evening."
@@ -2445,7 +2445,7 @@
     }
    }
   ],
-  "after": "You can now make a sky card and find three patterns in the real sky. Try this next: invent a pattern of your own from stars you can see, give it a name and tell its story. Ask older people what names and stories they know for these stars. The stars of one pattern are not close together. Some of Orion's stars are about 250 light-years from us, and others about 2,000. So the picture only exists from where we stand. Many peoples who never met drew the three belt stars as a line, or as three people. What does that tell us about the sky, and about us?",
+  "after": "You can now make a sky card and find three patterns in the real sky. Try this next: invent a pattern of your own from stars you can see, give it a name and tell its story. Ask older people what names and stories they know for these stars. The stars of one pattern are not close together. Some of Orion's stars are about 250 light-years from us, and others about 1,300. So the picture only exists from where we stand. Many peoples who never met drew the three belt stars as a line, or as three people. What does that tell us about the sky, and about us?",
   "topics": [
    "sci.sky",
    "sci.day-night-seasons"
@@ -2558,7 +2558,7 @@
     "t": "Choose your line. A corridor, a terrace, a school ground or a quiet lane will do. You need about 35 metres, but 6 metres is enough for the first part. In a lane, go with a grown-up, and keep out of the road. Put the chickpea on the ground at one end. Mark the spot with chalk. This is the Sun. At this size, the Sun is 1 centimetre wide."
    },
    {
-    "t": "Mark the four inner planets. Measure from the chickpea with your string, and make a chalk dot at each place. Write the letters beside the dots. Mercury is at 42 centimetres and Venus at 78 centimetres. Earth is at 1 metre and 7 centimetres. Mars is at 1 metre and 64 centimetres. All four are within the first two metres. They are far too small to show. The Earth would be a dot only a ninth of a millimetre wide. A sharp pencil dot is about four times too big.",
+    "t": "Mark the four inner planets. Measure from the chickpea with your string, and make a chalk dot at each place. Write the letters beside the dots. Mercury is at 42 centimetres and Venus at 78 centimetres. Earth is at 1 metre and 7 centimetres. Mars is at 1 metre and 64 centimetres. All four are within the first two metres. They are far too small to show. The Earth would be a dot only a tenth of a millimetre wide. A sharp pencil dot is about four times too big.",
     "pic": {
      "k": "cards",
      "c": [
@@ -2571,12 +2571,12 @@
     }
    },
    {
-    "t": "Mark the giants. Jupiter is the biggest planet. At this size it is a dot 1 millimetre wide, and it is 5.6 metres from the chickpea. Saturn is 10.2 metres away and 0.8 millimetre wide. Divide by your step length to count the steps. For example, if your step is 60 centimetres, Jupiter is 5.6 metres divided by 0.6, which is about 9 steps. Walk from the chickpea to Jupiter, and then to Saturn. Count your steps and chalk each place.",
+    "t": "Mark the giants. Jupiter is the biggest planet. At this size it is a dot 1 millimetre wide, and it is 5.6 metres from the chickpea. Saturn is 10.3 metres away and 0.8 millimetre wide. Divide by your step length to count the steps. For example, if your step is 60 centimetres, Jupiter is 5.6 metres divided by 0.6, which is about 9 steps. Walk from the chickpea to Jupiter, and then to Saturn. Count your steps and chalk each place.",
     "pic": {
      "k": "cards",
      "c": [
       "Jupiter: 5.6 m = ___ steps",
-      "Saturn: 10.2 m = ___ steps",
+      "Saturn: 10.3 m = ___ steps",
       "Jupiter: 1 mm dot",
       "Saturn: 0.8 mm dot"
      ],
@@ -3059,7 +3059,7 @@
     }
    },
    {
-    "t": "Notice the size of the spot. Only a very small part of the ball is in the dark spot, while the rest is in a lighter half-shadow. This matches the real Earth. The darkest part of the Moon's shadow is only about 100 to 250 kilometres wide, and it races across the Earth faster than an aeroplane. So only a narrow strip of the Earth sees the Sun fully covered. Everyone in the half-shadow sees only part of the Sun covered."
+    "t": "Notice the size of the spot. Only a very small part of the ball is in the dark spot, while the rest is in a lighter half-shadow. This matches the real Earth. The darkest part of the Moon's shadow is usually 100 to 160 kilometres wide, and never wider than about 270, and it races across the Earth faster than an aeroplane. So only a narrow strip of the Earth sees the Sun fully covered. Everyone in the half-shadow sees only part of the Sun covered."
    },
    {
     "t": "Make a lunar eclipse. Now move the Earth ball to the middle of the table. Put the marble on the far side of it, about 15 centimetres behind the ball. It must be exactly on the line from the torch through the ball. The marble falls into the Earth ball's shadow, and goes dark. This is a lunar eclipse. The real Moon does not go fully black. It turns a dull red or copper colour. A little sunlight is bent round the Earth by its air. That light is like all the sunrises and sunsets on the Earth at once.",
@@ -3415,7 +3415,7 @@
     }
    },
    {
-    "t": "Use moonset times when the sky is cloudy. On any night, a grown-up can look up the time of moonset in a weather app or newspaper. Write the moonset time for every night, whether it is cloudy or clear. Each night the Moon sets later than the night before. Subtract to find by how many minutes. Most nights the answer is between 30 and 70 minutes, about 50 on average. The Moon moves east against the stars, so it takes longer to catch up with the sky's daily turn.",
+    "t": "Use moonset times when the sky is cloudy. On any night, a grown-up can look up the time of moonset in a weather app or newspaper. Write the moonset time for every night, whether it is cloudy or clear. Each night the Moon sets later than the night before. Subtract to find by how many minutes. The answer often falls between 30 and 70 minutes, about 50 on average. The Moon moves east against the stars, so it takes longer to catch up with the sky's daily turn.",
     "pic": {
      "k": "cards",
      "c": [
@@ -3864,7 +3864,7 @@
     }
    }
   ],
-  "after": "You can now measure the height of a star with an instrument you made, and your latitude from Dhruva. Your readings will differ by a degree or two each time. Why? How would making the instrument bigger help? That is why Jai Singh built his in stone. Try this next: a friend in another city measures Dhruva on the same night. Suppose the angles differ by 9 degrees and the cities are 1,000 kilometres apart. Then 360 divided by 9 is 40, and 40 times 1,000 gives 40,000 kilometres, the distance round the whole Earth. Around 240 BCE Eratosthenes did a similar thing with shadows. Sailors of the Arabian Sea used a kamal, a small board with a knotted string, for the same job. What would you need to do this?",
+  "after": "You can now measure the height of a star with an instrument you made, and your latitude from Dhruva. Your readings will differ by a degree or two each time. Why? How would making the instrument bigger help? That is why Jai Singh built his in stone. Try this next: a friend in another city measures Dhruva on the same night. Suppose the angles differ by 9 degrees and the cities are 1,000 kilometres apart. Then 360 divided by 9 is 40, and 40 times 1,000 gives 40,000 kilometres, the distance round the whole Earth. More than 2,200 years ago Eratosthenes did a similar thing with shadows. Sailors of the Arabian Sea used a kamal, a small board with a knotted string, for the same job. What would you need to do this?",
   "topics": [
    "sci.sky",
    "sci.planet-earth",

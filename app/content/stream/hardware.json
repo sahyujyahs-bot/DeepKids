@@ -747,7 +747,7 @@
   "name": "Make a switch from a paper clip",
   "level": 2,
   "idea": "A switch is a gap in a circuit that you can close and open. When it is closed, the path is complete and the bulb is on. When it is open, the path is broken and the bulb is off.",
-  "need": "A holder for two AA cells with a red and a black wire (about 20 rupees). Two AA cells (about 20 rupees). One 2.5 volt torch bulb (about 10 rupees). One spare wire (about 3 rupees). One metal paper clip. Two metal paper fasteners (about 2 rupees). A piece of thick card. Sticky tape. A grown-up strips about 1 centimetre of plastic off each wire end. Substitute: a small bulb holder (about 15 rupees) makes joining the bulb easier.",
+  "need": "A holder for two AA cells with a red and a black wire (about 25 rupees). Two AA cells (about 20 rupees). One 2.5 volt torch bulb (about 10 rupees). One spare wire (about 3 rupees). One metal paper clip. Two metal paper fasteners (about 2 rupees). A piece of thick card. Sticky tape. A grown-up strips about 1 centimetre of plastic off each wire end. Substitute: a small bulb holder (about 15 rupees) makes joining the bulb easier.",
   "about": "You will make a switch, the same kind of part that is inside every torch, fan and bell. It is a paper clip that swings on a fastener and touches a second fastener. You will use it to turn a bulb on and off. It takes about fifteen minutes.",
   "cover": {
    "k": "draw",
@@ -1210,7 +1210,7 @@
   "name": "Test which things let electricity through",
   "level": 2,
   "idea": "Some materials let electricity pass through them easily. They are called conductors. Others let almost none through. They are called insulators. In your tester, a lit bulb tells you that electricity went through the thing.",
-  "need": "A holder for two AA cells with wires (about 20 rupees). Two AA cells (about 20 rupees). One 2.5 volt torch bulb (about 10 rupees). One spare wire (about 3 rupees). Sticky tape. A grown-up strips about 1 centimetre off each wire end. Things to test: a steel spoon, a coin, a key, a piece of kitchen foil, a pencil sharpened at both ends, a rubber, a plastic scale, a dry leaf, a piece of cloth, a piece of paper and a glass of water. Substitute: build the tester from Make a switch and leave out the paper clip.",
+  "need": "A holder for two AA cells with wires (about 25 rupees). Two AA cells (about 20 rupees). One 2.5 volt torch bulb (about 10 rupees). One spare wire (about 3 rupees). Sticky tape. A grown-up strips about 1 centimetre off each wire end. Things to test: a steel spoon, a coin, a key, a piece of kitchen foil, a pencil sharpened at both ends, a rubber, a plastic scale, a dry leaf, a piece of cloth, a piece of paper and a glass of water. Substitute: build the tester from Make a switch and leave out the paper clip.",
   "about": "You will build a tester. It is a bulb circuit with a gap in it. Put a thing across the gap. If the bulb lights, electricity went through the thing. You will test eleven things and write what happened. Then you will find out what the lit things have in common. It takes about twenty minutes.",
   "cover": {
    "k": "draw",
@@ -1580,7 +1580,7 @@
   "name": "Join two bulbs in a row and side by side",
   "level": 3,
   "idea": "Two bulbs can share one path, one after the other. This is called a series circuit. Or each bulb can have its own path to the cells. This is called a parallel circuit. The two ways behave very differently.",
-  "need": "A holder for two AA cells with wires (about 20 rupees). Two AA cells (about 20 rupees). Two torch bulbs of the same kind, marked 2.5 volts (about 10 rupees each). Four short wires (about 10 rupees for a metre). Sticky tape. A grown-up strips about 1 centimetre off each wire end. Use two bulbs that match, so that the test is fair. A 1.5 volt bulb could burn out on two cells.",
+  "need": "A holder for two AA cells with wires (about 25 rupees). Two AA cells (about 20 rupees). Two torch bulbs of the same kind, marked 2.5 volts (about 10 rupees each). Four short wires (about 10 rupees for a metre). Sticky tape. A grown-up strips about 1 centimetre off each wire end. Use two bulbs that match, so that the test is fair. A 1.5 volt bulb could burn out on two cells.",
   "about": "You will light two bulbs from one set of cells in two ways, in a row and side by side. You will see which way makes the bulbs brighter and what happens when one bulb goes out. It takes about twenty-five minutes. The lights in your home are joined side by side.",
   "cover": {
    "k": "draw",
@@ -2238,7 +2238,7 @@
   "name": "Make a hand fan driven by a motor",
   "level": 4,
   "idea": "A motor turns electricity into spinning. Inside it, a coil of wire becomes an electromagnet and is pushed round by fixed magnets. These are the same two ideas as in your nail magnet.",
-  "need": "A small toy motor for 1.5 to 3 volts (about 40 rupees, or take one from a broken toy). A holder for two AA cells with wires (about 20 rupees) and two AA cells. Your paper clip switch from Make a switch. Two spare wires. One plastic bottle cap. Stiff card from an old cereal box. Glue. Sticky tape. A small box. A strip of tissue paper. A grown-up makes the hole in the cap.",
+  "need": "A small toy motor for 1.5 to 3 volts (about 15 to 40 rupees, or take one from a broken toy). A holder for two AA cells with wires (about 25 rupees) and two AA cells. Your paper clip switch from Make a switch. Two spare wires. One plastic bottle cap. Stiff card from an old cereal box. Glue. Sticky tape. A small box. A strip of tissue paper. A grown-up makes the hole in the cap.",
   "about": "You will build a working hand fan. It has a motor, a switch, a battery holder and blades that you make yourself. Then you will test your blades and improve them. It takes about forty minutes.",
   "cover": {
    "k": "draw",
@@ -2649,7 +2649,7 @@
   "name": "Make a steady hand buzzer game",
   "level": 4,
   "idea": "A circuit can be closed by accident as well as by a switch. In this game the player must keep a gap open. One touch closes the gap and the buzzer sounds.",
-  "need": "A holder for two AA cells with wires (about 20 rupees) and two AA cells. A small 3 volt buzzer with a red and a black wire (about 20 rupees). About 60 centimetres of thick bare copper wire, or a wire coat hanger with the paint sanded off (about 20 rupees). Two spare wires. Sticky tape. A block of thermocol or a cardboard box. A grown-up cuts the thick wire. Substitute: a 2.5 volt torch bulb instead of the buzzer, joined in the same place.",
+  "need": "A holder for two AA cells with wires (about 25 rupees) and two AA cells. A small 3 volt buzzer with a red and a black wire (about 20 rupees). About 60 centimetres of thick bare copper wire, or a wire coat hanger with the paint sanded off (about 20 rupees). Two spare wires. Sticky tape. A block of thermocol or a cardboard box. A grown-up cuts the thick wire. Substitute: a 2.5 volt torch bulb instead of the buzzer, joined in the same place.",
   "about": "You will build a game. Bend a wavy wire track. Slide a wire ring along it without touching. If the ring touches the track, the buzzer sounds. Then make the game hard enough to challenge the grown-ups. It takes about thirty minutes.",
   "cover": {
    "k": "draw",
@@ -2979,7 +2979,7 @@
   "name": "Design and build a torch for someone at home",
   "level": 5,
   "idea": "Engineering is a loop of deciding what is needed, planning, building, testing and improving. The first version is never the last.",
-  "need": "A holder for two AA cells with wires (about 20 rupees) and two AA cells. One 2.5 volt torch bulb (about 10 rupees). Your paper clip switch from Make a switch, or a small slide switch (about 10 rupees). Wires. Kitchen foil. Sticky tape. Thin card or a card tube. Scissors. Substitute: a red LED (about 2 rupees) can replace the bulb, but it needs a resistor of about 100 ohms (about 1 rupee) in the loop. Without the resistor, an LED on two AA cells can burn out.",
+  "need": "A holder for two AA cells with wires (about 25 rupees) and two AA cells. One 2.5 volt torch bulb (about 10 rupees). Your paper clip switch from Make a switch, or a small slide switch (about 10 rupees). Wires. Kitchen foil. Sticky tape. Thin card or a card tube. Scissors. Substitute: a red LED (about 2 rupees) can replace the bulb, but it needs a resistor of about 100 ohms (about 1 rupee) in the loop. Without the resistor, an LED on two AA cells can burn out.",
   "about": "You know every part of a torch now. There is a cell, a light, a switch and a complete path. You will design and build a torch that someone in your home would really use in a power cut. Then you will test it with that person and improve it. It takes about an hour. A torch is also safer than a candle.",
   "cover": {
    "k": "draw",
@@ -3282,7 +3282,7 @@
   "name": "Run a motor on sunlight",
   "level": 5,
   "idea": "A solar panel turns light straight into electricity, with no moving parts and no fuel. How much electricity it gives depends on how much light falls on it.",
-  "need": "A small solar panel for 3 to 6 volts with two wires (about 100 to 150 rupees). A small toy motor for 1.5 to 3 volts (about 40 rupees). A piece of card for a small disc. A marker pen. Sticky tape. A sunny day. Substitute: a motor taken from a broken toy.",
+  "need": "A small solar panel for 3 to 6 volts with two wires (about 100 to 150 rupees). A small toy motor for 1.5 to 3 volts (about 15 to 40 rupees). A piece of card for a small disc. A marker pen. Sticky tape. A sunny day. Substitute: a motor taken from a broken toy.",
   "about": "India is building some of the largest solar parks on Earth, and lakhs of homes and farm pumps here already run on sunlight. You will join a small solar panel straight to a motor, with no battery. Then you will test what the sun can do. It takes about thirty minutes on a sunny day.",
   "cover": {
    "k": "draw",
