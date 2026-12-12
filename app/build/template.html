@@ -2198,6 +2198,23 @@ dialog.mini::backdrop {
 .rcardj b {
   font: 700 var(--fs-6) var(--display);
 }
+.webans {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.webrow {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  color: var(--ink);
+  text-decoration: none;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--line);
+}
+.webrow:last-of-type {
+  border-bottom: 0;
+}
 .livewait {
   display: flex;
   gap: 12px;
@@ -21265,14 +21282,39 @@ function liveRow(L) {
   return `<div class="findrow"><div class="topic ${subjClass(L.subj)}"><div class="trow"><span class="no">✎</span><span style="min-width:0;flex:1;overflow-wrap:anywhere"><b>${esc(L.title)}</b><br><span class="xs muted">${SUBJ[L.subj]} · Class ${L.level} · written for you${L.done ? " · done" : ""}</span></span></div></div><div class="row"><button class="btn xs accent" data-act="flive" data-id="${esc(L.id)}">${L.done ? "Open again" : "Do it now"}</button></div></div>`;
 }
 // what the search shows when nothing in DeepKids matches: the offer, the writing animation, or what went wrong
+// What the web says about a search no lesson matches: up to three pages found by Brave Search on the server (no AI, strict
+// safe search, signed-in families). Asked once per search and kept for the session; the page is drawn again when they arrive.
+function webAnswer(q) {
+  const A = (ui.webans = ui.webans || {}),
+    k = q.toLowerCase();
+  if (!(k in A) && window.DK_PLATFORM?.websearch) {
+    A[k] = "loading";
+    window.DK_PLATFORM.websearch(q)
+      .then(
+        (r) => (A[k] = r?.results || []),
+        () => (A[k] = []),
+      )
+      .then(() => {
+        if ((ui.fq || ui.libq || "").trim().toLowerCase() === k) render();
+      });
+  }
+  const R = A[k];
+  if (R === "loading") return `<p class="xs muted">Looking on the web…</p>`;
+  return Array.isArray(R) && R.length
+    ? `<section class="card webans"><span class="eyebrow">From the web · found without AI</span>${R.map(
+        (r) =>
+          `<a class="webrow" href="${esc(r.link)}" target="_blank" rel="noopener noreferrer"><b>${esc(r.title)}</b><span class="sm">${esc(r.snippet)}</span><span class="xs muted">${esc(r.site)}</span></a>`,
+      ).join("")}<p class="xs muted">Pages open in their own tab. Best read with a grown-up.</p></section>`
+    : "";
+}
 function liveCard(q) {
   if (ui.live?.q === q && !ui.live.err)
     return `<section class="card livewait">${iamFace("mini")}<div><b class="h5">Writing a lesson on “${esc(q)}”…</b><p class="xs muted">It is checked against our rules before you see it.</p><div class="lwlines"><i></i><i></i><i></i></div></div></section>`;
   const asked = (S.askedLesson || {})[q.toLowerCase()];
-  return `<p class="sm">Nothing on “${esc(q)}” yet.</p>${ui.live?.err ? `<p class="sm err">${esc(ui.live.err)}</p>` : ""}<div class="row">${
+  return `<p class="sm">Nothing on “${esc(q)}” yet.</p>${webAnswer(q)}${ui.live?.err ? `<p class="sm err">${esc(ui.live.err)}</p>` : ""}<div class="row"><button class="btn sm accent" data-act="iamask" data-q="${esc(q)}">Talk about it with IAm</button>${
     SAMPLE
-      ? `<button class="btn sm accent" data-act="fgen" data-q="${esc(q)}">Write this lesson for me</button>`
-      : lockBtn("topic", "btn sm accent", "Write this lesson for me")
+      ? `<button class="btn sm line" data-act="fgen" data-q="${esc(q)}">Write this lesson for me</button>`
+      : lockBtn("topic", "btn sm line", "Write this lesson for me")
   }${
     asked
       ? ""
@@ -31137,6 +31179,24 @@ const fxAIOn = () => (window.DK_PLATFORM ? !!window.DK_PLATFORM.plus?.()?.on : S
 
 /* What this file's buttons do, by their data-act name; the click handler in 21-actions.js calls ACT[name](button, event, name, b.dataset.k) */
 Object.assign(ACT, {
+  // a search no lesson matched: IAm takes the question on, knowing what the web search showed
+  iamask(b) {
+    const q = b.dataset.q,
+      R = (ui.webans || {})[q.toLowerCase()],
+      seen =
+        Array.isArray(R) && R.length
+          ? "\nPages the web search showed them:\n" + R.map((r) => `- ${r.title} (${r.site}): ${r.snippet}`).join("\n")
+          : "";
+    fxChat(`They searched for “${q}” and no DeepKids lesson matched.${seen}`, false, {
+      kind: "sheet",
+      where: "your search",
+    });
+    const ta = document.querySelector("#fxChat textarea");
+    if (ta && fxAIOn()) {
+      ta.value = q;
+      fxSend();
+    }
+  },
   qsend(b, e, a, k) {
     qSend();
   },

@@ -636,6 +636,24 @@ const fxAIOn = () => (window.DK_PLATFORM ? !!window.DK_PLATFORM.plus?.()?.on : S
 
 /* What this file's buttons do, by their data-act name; the click handler in 21-actions.js calls ACT[name](button, event, name, b.dataset.k) */
 Object.assign(ACT, {
+  // a search no lesson matched: IAm takes the question on, knowing what the web search showed
+  iamask(b) {
+    const q = b.dataset.q,
+      R = (ui.webans || {})[q.toLowerCase()],
+      seen =
+        Array.isArray(R) && R.length
+          ? "\nPages the web search showed them:\n" + R.map((r) => `- ${r.title} (${r.site}): ${r.snippet}`).join("\n")
+          : "";
+    fxChat(`They searched for “${q}” and no DeepKids lesson matched.${seen}`, false, {
+      kind: "sheet",
+      where: "your search",
+    });
+    const ta = document.querySelector("#fxChat textarea");
+    if (ta && fxAIOn()) {
+      ta.value = q;
+      fxSend();
+    }
+  },
   qsend(b, e, a, k) {
     qSend();
   },

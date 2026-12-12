@@ -32,6 +32,7 @@ node "$ROOT/app/tests/web.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/likes.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/todaystay.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/search.js" http://127.0.0.1:8777/app.html
+node "$ROOT/app/tests/websearch.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/bookshelf.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/itemshow.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/dayfixes.js" http://127.0.0.1:8777/app.html
