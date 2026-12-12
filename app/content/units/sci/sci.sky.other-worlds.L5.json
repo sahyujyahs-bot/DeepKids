@@ -146,11 +146,11 @@
    "concept": "The Sun blows a wind of charged particles that strips air from Mars",
    "status": "defined",
    "definition": "The solar wind is a thin stream of electrically charged particles that flows outward from the Sun all the time, at about 400 kilometres each second.",
-   "description": "Where did Mars's air go? Some of it froze into the ground and the polar caps. Much of it went to space. The Sun gives out more than light. A thin stream of charged particles, mostly the broken pieces of hydrogen atoms, flows from it in every direction. This is the solar wind. Where it strikes the top of a planet's air, it knocks atoms away and carries them off. In September 2014 two spacecraft arrived at Mars within two days of each other to study this. NASA's MAVEN measured the loss directly. Mars is losing close to 100 grams of air to space each second, and several times more during storms on the Sun.",
+   "description": "Where did Mars's air go? Some of it froze into the ground and the polar caps. Much of it went to space. The Sun gives out more than light. A thin stream of charged particles, mostly the broken pieces of hydrogen atoms, flows from it in every direction. This is the solar wind. Where it strikes the top of a planet's air, it knocks atoms away and carries them off. In September 2014 two spacecraft arrived at Mars within three days of each other to study this. NASA's MAVEN measured the loss directly. Mars is losing close to 100 grams of air to space each second, and several times more during storms on the Sun.",
    "examples": [
     "The other spacecraft was India's Mars Orbiter Mission, Mangalyaan. India became the first country to reach Mars orbit on its first try, at a cost of close to 450 crore rupees.",
     "Engineers such as Nandini Harinath and Ritu Karidhal were among those who planned and ran Mangalyaan's flight.",
-    "100 grams a second sounds small. Over 100 crore years it adds up to about 3 lakh crore tonnes, roughly a tenth of the air Mars has now. The loss was probably much faster long ago."
+    "100 grams a second sounds small. Over 100 crore years it adds up to about 3 lakh crore tonnes, roughly a seventh of the air Mars has now. The loss was probably much faster long ago."
    ],
    "perspectives": [],
    "one_view": "The solar wind and the present loss of air from Mars are measured. How much was lost this way in the past, compared with other ways, is estimated from models.",
@@ -176,10 +176,10 @@
    "concept": "A small planet cools sooner, and Mars's magnet switched off",
    "status": "defined",
    "definition": "A smaller body has more surface for each kilogram of its matter, so it loses its inner heat faster than a larger body made of the same stuff.",
-   "description": "Mars has no magnetic field round the whole planet today. It had one once. In 1997 a spacecraft found patches of Mars's oldest rock strongly magnetised, like faded stripes. Those rocks formed while a field was on. Rocks younger than close to 400 crore years show none. Why did it stop? A field needs churning, and churning needs heat flowing out of the core. Every planet starts hot inside and loses heat through its surface. A small body has a great deal of surface for the amount of matter inside it, so it cools quickly. Mars has only about a tenth of the Earth's mass. Its inside cooled until the churning in its core stopped. Its volcanoes died for the same reason.",
+   "description": "Mars has no magnetic field round the whole planet today. It had one once. In 1997 a spacecraft found patches of Mars's oldest rock strongly magnetised, like faded stripes. Those rocks formed while a field was on. Rocks younger than close to 400 crore years show none. Why did it stop? A field needs churning, and churning needs heat flowing out of the core. Every planet starts hot inside and loses heat through its surface. A small body has a great deal of surface for the amount of matter inside it, so it cools quickly. Mars has only about a tenth of the Earth's mass. Its inside cooled until the churning in its core stopped. Its great volcanoes went quiet for the same reason.",
    "examples": [
     "A small idli cools faster than a big pot of sambar taken off the stove at the same moment.",
-    "The Moon, smaller still, lost its magnetic field and its volcanoes even earlier.",
+    "The Moon, smaller still, has no magnetic field of its own today, and its volcanoes have long been quiet.",
     "Without volcanoes, a planet stops returning carbon dioxide to its air. That matters in a later card."
    ],
    "perspectives": [],
@@ -277,7 +277,7 @@
     },
     {
      "who": "The climate scientist James Hansen, in his book 'Storms of My Grandchildren' (2009)",
-     "explanation": "He wrote that burning all the coal, oil and tar could bring on a runaway greenhouse. Most climate scientists disagreed, and later calculations, some by Hansen himself, found the Earth too far from the Sun for that."
+     "explanation": "He wrote that burning all the coal, oil and tar could bring on a runaway greenhouse. Most climate scientists disagreed, and later calculations, such as those of Goldblatt and Watson in 2012, found the Earth too far from the Sun for that."
     }
    ],
    "art": "A graph rising from 280 at the year 1750 to above 420 today, with small drawings of Venus and Mars in the corners and the Earth in the middle.",
@@ -540,9 +540,9 @@
  "roots": {
   "context": "We have been learning how a planet keeps or loses its air and water. Now we ask what that tells us about ourselves and the world.",
   "deep_truth": {
-   "truth": "In the Small World Test, heat crossed the surface of each ice lump, and the smallest lump changed all the way through first. A planet's inner heat leaks out through its surface in the same way. Mars is small, and its inside went quiet long ago. The Earth is big enough to be still hot inside, and that heat drives the volcanoes and the moving iron that help keep our air. So the air you breathe is kept partly by the deep inside of the Earth.",
+   "truth": "In the Small World Test, heat should cross the surface of each ice lump, and the smallest lump should change all the way through first. A planet's inner heat leaks out through its surface in the same way. Mars is small, and its inside went quiet long ago. The Earth is big enough to be still hot inside, and that heat drives the volcanoes and the moving iron that help keep our air. So the air you breathe is kept partly by the deep inside of the Earth.",
    "habit": "We speak of the sky above and the ground below as two separate places, and of air as something that simply sits on top of the Earth. The planets show that a world's air depends on its core, its rock, its seas and its living beings, all working at once.",
-   "evidence": "The smallest ice lump vanished several times sooner than the largest, in the same water. Mars, with a tenth of the Earth's mass, has no planet-wide magnetic field, no active volcanoes and less than a hundredth of the Earth's air pressure."
+   "evidence": "The smallest ice lump should vanish several times sooner than the largest, in the same water. Mars, with a tenth of the Earth's mass, has no planet-wide magnetic field, no active volcanoes and less than a hundredth of the Earth's air pressure."
   },
   "three": {
    "who_am_i": "Each breath you take holds oxygen made by living beings, in air held by the Earth's gravity and stirred by its inner heat. You breathe out carbon dioxide that rain will one day carry into rock. You are not a visitor standing on a planet. You are one of the ways the planet's air moves.",
@@ -579,7 +579,7 @@
   ],
   "other_view": {
    "who": "The Earth scientist Toby Tyrrell, in a study of 2020, and others who think as he does",
-   "view": "The Earth's long livable history may be mostly good luck. If the same planet were run a thousand times with small random changes, it would stay livable in only a few runs. We find ourselves on a lucky planet because nobody is alive on the unlucky ones to ask. Seeing wholeness or purpose in it is a mistake of looking backwards."
+   "view": "The Earth's long livable history may be mostly good luck. If the same planet were run a thousand times with small random changes, it would stay livable in only a small share of the runs. We find ourselves on a lucky planet because nobody is alive on the unlucky ones to ask. Seeing wholeness or purpose in it is a mistake of looking backwards."
   },
   "practice": {
    "title": "One breath, traced",
@@ -639,36 +639,27 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. Nothing here has been tried by hand: the later writer must describe every result with 'should' or 'usually'. The main investigation needs ice frozen the night before, so the plan must show that lead time. It uses only tap water at room temperature and a freezer: no hot water, no flame, no mains electricity handled by the child. A grown-up cuts the balloons off the ice with scissors. Wipe up spilt water so nobody slips, and keep balloon pieces away from children under 5. Use the melt water for plants afterwards. Never look at the Sun. The parts on the Earth's changing climate are stated factually, without fear and without false comfort. Living beings, including cyanobacteria and other microbes, are 'they' throughout. Never assume a family shape. The story is made up and its people are imagined.",
+  "note": "Deep fields only. Nothing here has been tried by hand: the later writer must describe every result with 'should' or 'usually'. The main investigation needs ice frozen the night before, so the plan must show that lead time. It uses only tap water at room temperature and a freezer: no hot water, no flame, no mains electricity handled by the child. A grown-up cuts the balloons off the ice with scissors. Wipe up spilt water so nobody slips, and keep balloon pieces away from children under 5. Use the melt water for plants afterwards. Never look at the Sun. The parts on the Earth's changing climate are stated factually, without fear and without false comfort. Living beings, including cyanobacteria and other microbes, are 'they' throughout. Never assume a family shape. The story is made up and its people are imagined. Fact check 12 Dec 2026: about 28 items checked. Fine after a source check: MAVEN and Mangalyaan arrival dates (NASA, ISRO, Nature India), Hanle's CO2 flask station (IIA and a French laboratory). Worked by hand and by program: the ice-lump surface per millilitre (1.96 and 0.78), the 1.6 and 2.5 sphere ratios, the air-loss sum (about a seventh, not a tenth), the transit fractions, the escape-speed and pressure numbers. Corrected: an answer key (the carbon dioxide order: Mars's thin air still holds several times more than the Earth's, so the order is Earth, Mars, Venus), Mars's disc (6.8 cm, not 6.4), the Earth-transit fraction (about 1 in 11,900), the Moon's field claim, 'within two days' (three), Hansen's later view (now Goldblatt and Watson), four jokes where a lump, compass, thermometer or planet acted like a person. Also added: a seashell or limestone option for families who do not use eggs, a bin line for shell pieces, a rule that a game place holds one card, and 'should' in the deep-truth evidence.",
   "main_investigation": "The Small World Test. The evening before, the child and a grown-up fill three round balloons with water measured by spoon and cup: about 15 millilitres (one tablespoon), about 60 millilitres (four tablespoons) and about 240 millilitres (one cup). The balloons are knotted and frozen overnight on a plate. If the freezer has room, a second set of three is made, so that the test can be run twice, because one run can be a fluke. Next day a grown-up cuts the balloons away. The child fills a bucket or tub with at least 8 litres of tap water at room temperature, so that the ice hardly cools it. Before starting, the child is told that the big lump holds 16 times as much ice as the small one, and guesses: will the big one last 16 times as long? The child says why. All three lumps are put into the tub at the same moment. The child checks every 2 minutes, without stirring, and writes down the time at which each lump has completely gone. Expected: the small lump should vanish first, usually within 5 to 12 minutes. The middle lump should take roughly twice as long as the small one, and the big lump roughly 3 to 6 times as long. That is far less than 16 times. The child works out the minutes each lump lasted for each tablespoon of water in it, and should find that the small lump changed fastest for its size. The child then explains that heat passes through a surface, that a small lump has more surface for its amount of ice, and that a small planet such as Mars loses its inner heat sooner for the same reason. In the tub the heat flows into the ice. In a planet it flows out. The rule about size and surface is the same both ways. About 45 to 60 minutes of watching, with gaps for other things, plus the night of freezing. The child does not know the ratio beforehand. Backup: if there are no balloons, freeze the three amounts in a steel spoon rest or small lid, a small katori and a steel tumbler, and loosen each with a little tap water. The shapes then differ, so say so, and the pattern should still hold. If there is no freezer, buy ice from a shop and break it into one small, one middle and one large lump, weighing them on a kitchen scale if there is one. In cold weather the times will be longer: use a larger tub and check every 5 minutes.",
   "verify": [
-   "Venus 12,104 km, Earth 12,756 km, Mars about half the Earth's width; surface temperatures close to 465, 15 and minus 60 degrees Celsius; Mercury's day side close to 430; sunlight at Venus about twice and at Mars under half the Earth's.",
-   "More than 6,000 confirmed exoplanets by 2025.",
-   "Earth without greenhouse gases about minus 18 degrees Celsius, with them about 15; carbon dioxide about 4 parts in 10,000.",
-   "Eunice Foote's 1856 experiment, that her paper was read by a man (Joseph Henry) and was overlooked for about 150 years; Tyndall from 1859.",
-   "Venus's air about 96% carbon dioxide and 92 times the Earth's pressure ('as much as the sea a kilometre down'); sulphuric acid clouds; 243-day spin; 1950s radio measurements; Sagan 1960; Venera 7 in 1970 (about 20 minutes on the surface); Venera 13 in 1982, about two hours; ISRO's Venus mission approval and 2028 plan.",
-   "Pioneer Venus 1978: heavy hydrogen close to 100 times the Earth's or more.",
-   "The two families of early-Venus models (NASA Goddard Institute for Space Studies from 2016, Geneva-led study 2021) and 'perhaps 200 crore years' of possible seas; Greaves's 2020 phosphine report.",
-   "Mars: pressure under one hundredth of the Earth's, about minus 60 degrees Celsius, river and lake features older than 300 crore years; Curiosity at Gale since 2012; Perseverance at Jezero since 2021; Olympus Mons about 22 km.",
-   "Water boils at about 88 degrees Celsius at Leh (about 3,500 m) and close to 120 in a pressure cooker; water's behaviour at Mars's pressure; liquid water above 250 degrees at Venus's pressure.",
-   "Solar wind about 400 km per second; MAVEN and Mangalyaan arriving within two days in September 2014; Mars losing close to 100 grams per second; Mangalyaan's cost of close to 450 crore rupees and 'first country to reach Mars orbit on its first try'; the roles of Nandini Harinath and Ritu Karidhal; the sum that 100 grams a second over 100 crore years is about 3 lakh crore tonnes, near a tenth of Mars's present air (checked by program; the first draft said 'more than').",
-   "Earth's outer core begins about 2,900 km down; magnetic field for at least 350 crore years; animals that sense the field.",
-   "Mars Global Surveyor's 1997 finding of magnetised crust; field lost close to 400 crore years ago; Mars about a tenth of the Earth's mass.",
-   "Escape speeds: Earth 11.2, Venus 10.4, Mars 5.0 km per second; Gunell and others 2018; Bruce Jakosky as MAVEN's leader.",
-   "Liquid water on the Earth for close to 400 crore years; Walker, Hays and Kasting 1981.",
-   "Oxygen 21%; the rise of oxygen from close to 240 crore years ago; Lovelock 1965; Lovelock and Margulis 1974; Doolittle and Dawkins; Ward 2009; Tyrrell 2020; Atharva Veda 12.1.12 (check verse number and wording).",
-   "Carbon dioxide close to 280 parts per million before 1750 and above 420 now; heating of more than 1 degree Celsius; Venus's air holding more than a lakh times the Earth's carbon dioxide (about 1.4 lakh today by program); Sun's brightening and the 100 crore year figure; the monitoring station at Hanle; Hansen 2009 and the later calculations (Goldblatt and Watson 2012).",
-   "Sodium on HD 209458 b (observed 2001, David Charbonneau); carbon dioxide on WASP-39 b (2022), close to 700 light-years; 'less than 1 part in 10,000'.",
-   "Hydrogen tail seen in 2003; the radius gap at about 1.5 to 2 Earth widths (Benjamin Fulton, 2017); Owen and Wu 2013.",
-   "TRAPPIST-1 at about 40 light-years with seven planets; 2023 results for planets b (day side about 230 degrees Celsius) and c; LHS 3844 b in 2019.",
-   "K2-18 b: close to 124 light-years, 2.6 Earth widths, nearly 9 Earth masses; the 2023 and 2025 reports; Nikku Madhusudhan's engineering degree from Varanasi; the 2025 re-analyses; dimethyl sulphide on a comet (2024).",
-   "YZ Ceti radio bursts (2023); the Giant Metrewave Radio Telescope's exoplanet searches; the Neptune-sized planet with a possible field (HAT-P-11 b).",
-   "Jakosky and Edwards 2018 and 'about 7 parts in 100 of the Earth's pressure'; Robert Zubrin's and Carl Sagan's positions.",
-   "Agreed items: 'Snowball Earth' glacial rocks about 70 crore years old with cap limestones; last magnetic reversal about 7.8 lakh years ago; MAVEN's March 2015 storm result (about ten times).",
-   "How we found out: Arrhenius 1918, Lowell about 1900, Cornell Mayer 1956, Mariner 2 in 1962, Mariner 4 in 1965, Mariner 9 in 1971.",
-   "Taittiriya Upanishad 2.1, Thirukkural 20 and Marcus Aurelius, Meditations 4.40: check each paraphrase against a trusted translation.",
-   "Faint young Sun 'about a quarter dimmer'.",
-   "Expected results of the Small World Test with real balloons and tap water in warm and cool rooms, including the melt times and the ratio between the largest and smallest lumps."
+   "Venus, Earth, Mars sizes and temperatures; sunlight at Venus about twice and at Mars under half the Earth's; more than 6,000 confirmed exoplanets by 2025 (a changing number).",
+   "Eunice Foote 1856 (and that her paper was read by Joseph Henry); Tyndall from 1859.",
+   "Venus: 96% carbon dioxide, 92 times the Earth's pressure; Venera 7 about 20 minutes on the surface; Venera 13 about two hours; ISRO's Venus mission approval and 2028 plan; Pioneer Venus 1978 heavy hydrogen.",
+   "The two families of early-Venus models (Way and others 2016; Turbet and others 2021) and 'perhaps 200 crore years' of possible seas; Greaves's 2020 phosphine report and its later status.",
+   "Mars: pressure under one hundredth of the Earth's; lake and river features older than 300 crore years; Curiosity since 2012; Perseverance since 2021; Olympus Mons about 22 km.",
+   "Water boils at about 88 degrees Celsius at Leh and close to 120 in a pressure cooker; liquid water above 250 degrees at Venus's pressure.",
+   "MAVEN (21 September 2014, checked at NASA) and Mangalyaan (24 September 2014, checked at ISRO) arrived within three days; Mars losing close to 100 grams per second; Mangalyaan's cost close to 450 crore rupees; the roles of Nandini Harinath and Ritu Karidhal; the sum 100 grams a second over 100 crore years is about 3 lakh crore tonnes, roughly a seventh of Mars's present air (by program).",
+   "Earth's outer core begins about 2,900 km down; magnetic field for at least 350 crore years; animals that sense the field; Mars Global Surveyor 1997; Mars's field lost close to 400 crore years ago.",
+   "Escape speeds Earth 11.2, Venus 10.4, Mars 5.0 km per second; Gunell and others 2018; Bruce Jakosky as MAVEN's leader.",
+   "Walker, Hays and Kasting 1981; oxygen rise from close to 240 crore years ago; Lovelock 1965; Lovelock and Margulis 1974; Doolittle and Dawkins; Ward 2009; Tyrrell 2020 (the 'small share of runs' wording); Atharva Veda 12.1.12 (text and numbering as quoted; check a translation).",
+   "Carbon dioxide close to 280 ppm before 1750 and above 420 now; Venus's air holding more than a lakh times the Earth's carbon dioxide (about 1.4 lakh by program); the 100 crore year figure for the Sun's brightening; Hanle flask station (IIA and a French laboratory, checked); Hansen 2009 and Goldblatt and Watson 2012.",
+   "Sodium on HD 209458 b (observed 2001, Charbonneau); carbon dioxide on WASP-39 b (2022), close to 700 light-years; hydrogen tail 2003; the radius gap (Fulton 2017; Owen and Wu 2013).",
+   "TRAPPIST-1 and LHS 3844 b results (2019, 2023); K2-18 b numbers and the 2023 and 2025 reports; Nikku Madhusudhan's degree from Varanasi; dimethyl sulphide on a comet (2024); YZ Ceti radio bursts (2023); HAT-P-11 b.",
+   "Jakosky and Edwards 2018 and 'about 7 parts in 100 of the Earth's pressure'; Zubrin's and Sagan's positions.",
+   "Agreed items: 'Snowball Earth' about 70 crore years ago; last magnetic reversal about 7.8 lakh years ago; MAVEN's March 2015 storm result (about ten times).",
+   "How we found out: Arrhenius 1918, Lowell about 1900, Cornell Mayer 1956, Mariner 2 (1962), Mariner 4 (1965), Mariner 9 (1971).",
+   "Taittiriya Upanishad 2.1, Thirukkural 20 and Marcus Aurelius 4.40: check each paraphrase against a trusted translation. Faint young Sun 'about a quarter dimmer'.",
+   "Expected results of the Small World Test with real balloons and tap water (melt times of about 5 to 15 minutes for the small lump and 2 to 6 times as long for the big one), and of the eggshell, seashell or limestone test."
   ],
   "flashcard_words": [
    "planet",
@@ -1607,11 +1598,11 @@
      "t": "order",
      "p": "Put these in order of how much carbon dioxide each planet's air holds, least to most.",
      "a": [
-      "Mars's air",
       "The Earth's air",
+      "Mars's air",
       "Venus's air"
      ],
-     "why": "Venus's air holds more than a lakh times the Earth's carbon dioxide, and Mars's air has very little in total.",
+     "why": "The Earth's air holds only about 4 parts in 10,000 carbon dioxide. Mars's air is almost all carbon dioxide, but thin, and still holds several times more in total than the Earth's. Venus's air holds more than a lakh times the Earth's.",
      "outcome": 1
     },
     {
@@ -1674,9 +1665,9 @@
     },
     {
      "t": "count",
-     "p": "A planet as wide as the Earth crosses in front of a star as wide as the Sun, and hides about 1 part in 11,891 of its light. About how many parts in 10,000 is that, to the nearest whole number?",
+     "p": "A planet as wide as the Earth crosses in front of a star as wide as the Sun, and hides about 1 part in 11,900 of its light. About how many parts in 10,000 is that, to the nearest whole number?",
      "a": "1",
-     "why": "1 part in 11,891 is slightly less than 1 part in 10,000. It is about 0.8 parts in 10,000, which is about 1.",
+     "why": "1 part in 11,900 is slightly less than 1 part in 10,000. It is about 0.8 parts in 10,000, which is about 1.",
      "outcome": 6
     },
     {
@@ -1741,7 +1732,7 @@
      "t": "truefalse",
      "p": "Light gases escape from every planet, and heavy gases escape easily only from small ones.",
      "a": true,
-     "why": "True. Hydrogen escapes from every planet. A heavy gas such as carbon dioxide needs a lower escape speed to leave, so only small planets lose it easily.",
+     "why": "True. Hydrogen escapes from every planet. A heavy gas such as carbon dioxide moves slowly, so it can leave easily only a planet whose escape speed is low, which means a small one.",
      "outcome": 4
     },
     {
@@ -1980,7 +1971,7 @@
    ],
    "rules": [
     "Write Venus, Earth and Mars on three sheets and lay them out as rows with five places each. Shuffle the 15 cards and stack them with the steps face up.",
-    "Take turns round the table. On your turn, take the top card, read it aloud and place it in one of the three rows and in one of the five places. Say why in one sentence.",
+    "Take turns round the table. On your turn, take the top card, read it aloud and place it in one of the three rows and in one of the five places. A place holds one card, so choose an empty place. Say why in one sentence.",
     "You may move a card you placed earlier, but only instead of taking a new one, and only once each in the game.",
     "When all 15 cards are placed, turn each one over and read its back.",
     "Score 1 point for each card you placed in the right row and the right place. A card in the right row but the wrong place scores nothing.",
@@ -2205,7 +2196,7 @@
    ],
    "materials": [
     {
-     "item": "two clean eggshells, rinsed and broken into small pieces",
+     "item": "two clean eggshells, or a clean seashell or limestone chip, rinsed and broken into small pieces",
      "qty": 2
     },
     {
@@ -2231,7 +2222,7 @@
      "qty": 1
     }
    ],
-   "safety": "Vinegar is a weak acid. Keep it out of the eyes and wash hands after the test. Keep balloon pieces away from under-5s. Do not eat or drink the vinegar or the eggshell. Pour them down the sink afterwards.",
+   "safety": "Vinegar is a weak acid. Keep it out of the eyes and wash hands after the test. Keep balloon pieces away from under-5s. Do not eat or drink the vinegar or the eggshell. Pour the vinegar down the sink and put the shell pieces in the bin. Use shells from eggs that have been cooked or washed out well, and wash hands after touching them. If your family does not use eggs, use a clean seashell or a small chip of limestone instead.",
    "record": "Fill in the table. Write one sentence each for what you think, what you saw and why. Say what the bubbles are made of and where the carbon was before.",
    "context": "In this experiment you put eggshell in vinegar and in water and watch for bubbles. It shows how carbon locked in limestone can be set free again, a step of the Earth's slow thermostat.",
    "backup": "If the eggshell fizzes only a little, break it into smaller pieces and use fresh vinegar. If you have no eggshell, use a piece of white chalk that fizzes in vinegar, or a pinch of baking soda. Some school chalk is plaster and does not fizz.",
@@ -2335,9 +2326,9 @@
     {
      "id": "a1s1",
      "mins": 10,
-     "do": "At a scale of 1 centimetre for 1,000 kilometres, the Earth, which is 12,756 kilometres wide, is a disc about 12.8 centimetres wide. Venus, at 12,104 kilometres, is a disc about 12.1 centimetres wide. Mars is about half as wide as the Earth, so its disc is about 6.4 centimetres wide. Draw the three discs with a pin and string and colour them. Label each one.",
+     "do": "At a scale of 1 centimetre for 1,000 kilometres, the Earth, which is 12,756 kilometres wide, is a disc about 12.8 centimetres wide. Venus, at 12,104 kilometres, is a disc about 12.1 centimetres wide. Mars is 6,779 kilometres wide, so its disc is about 6.8 centimetres wide. Draw the three discs with a pin and string and colour them. Label each one.",
      "say": "Venus is nearly the Earth's twin in size. Is Mars bigger or smaller than half of the Earth?",
-     "kid": "Draw three discs: 12.8, 12.1 and 6.4 centimetres wide. Colour and label them.",
+     "kid": "Draw three discs: 12.8, 12.1 and 6.8 centimetres wide. Colour and label them.",
      "adult": false,
      "parent": "The Earth is 12.8 and Venus is 12.1 centimetres at this scale, since 12,756 ÷ 1,000 is 12.8 and 12,104 ÷ 1,000 is 12.1."
     },
@@ -2426,7 +2417,7 @@
     {
      "id": "a2s2",
      "mins": 12,
-     "do": "A planet like Jupiter is about one tenth as wide as the Sun. It hides about 1 part in 99 of the Sun's light. A planet the size of the Earth is about one hundred and nine times narrower than the Sun, so it hides only 1 part in about 11,891. Write the two fractions. Then say which planet would be easier to find, and why.",
+     "do": "A planet like Jupiter is about one tenth as wide as the Sun. It hides about 1 part in 99 of the Sun's light. A planet the size of the Earth is about one hundred and nine times narrower than the Sun, so it hides only 1 part in about 11,900. Write the two fractions. Then say which planet would be easier to find, and why.",
      "say": "An Earth-sized planet hides how much of its star's light? How would you find such a small dip?",
      "kid": "Write the two fractions. Say which planet is easier to find.",
      "adult": false,
@@ -2772,9 +2763,9 @@
    "why_maths": "The surface of a lump grows more slowly than its amount of ice, so time grows more slowly than the amount. A root is the sum that shows this."
   },
   {
-   "problem": "Venus is 12,104 kilometres wide, the Earth 12,756 and Mars about half as wide as the Earth. At a scale of 1 centimetre for 1,000 kilometres, how wide is each disc? Venus's air presses about 92 times as hard as the Earth's. If the Earth's pressure bar is 1 centimetre, how long is Venus's bar?",
-   "answer": "Venus 12.1 centimetres, the Earth 12.8 and Mars about 6.4. Venus's bar is 92 centimetres.",
-   "explain": "12,104 ÷ 1,000 = 12.1. 12,756 ÷ 1,000 = 12.8. Half of 12.8 is 6.4. 92 × 1 = 92 centimetres.",
+   "problem": "Venus is 12,104 kilometres wide, the Earth 12,756 and Mars 6,779. At a scale of 1 centimetre for 1,000 kilometres, how wide is each disc? Venus's air presses about 92 times as hard as the Earth's. If the Earth's pressure bar is 1 centimetre, how long is Venus's bar?",
+   "answer": "Venus 12.1 centimetres, the Earth 12.8 and Mars 6.8. Venus's bar is 92 centimetres.",
+   "explain": "12,104 ÷ 1,000 = 12.1. 12,756 ÷ 1,000 = 12.8. 6,779 ÷ 1,000 = 6.8. 92 × 1 = 92 centimetres.",
    "math_unit": "math.ratio.scale.L5",
    "how": "a1",
    "context": "This problem uses the discs and bars from the three-worlds activity.",
@@ -2782,8 +2773,8 @@
   },
   {
    "problem": "A planet as wide as Jupiter, which is about one tenth as wide as the Sun, crosses in front of the Sun. About what fraction of the light does it hide? A planet as wide as the Earth is close to 109 times narrower than the Sun. About what fraction does it hide?",
-   "answer": "Jupiter hides about 1 part in 99, and the Earth about 1 part in 11,891.",
-   "explain": "The area goes with the width multiplied by itself. (1/10) × (1/10) = 1/100. (1/109) × (1/109) = 1/11,881, which is about 1 in 11,891 with more exact sizes.",
+   "answer": "Jupiter hides about 1 part in 99, and the Earth about 1 part in 11,900.",
+   "explain": "The area goes with the width multiplied by itself. (1/10) × (1/10) = 1/100. (1/109) × (1/109) = 1/11,881, so about 1 in 11,900.",
    "math_unit": "math.fractions.fractions-of-a-whole.L5",
    "how": "a2",
    "context": "This problem works out how much starlight a planet hides when it crosses.",
@@ -2812,7 +2803,7 @@
    "art": "A hand holding a compass at a gate."
   },
   {
-   "text": "A sea turtle or a pigeon finding her way home uses the Earth's magnetic field, among other clues. Watch pigeons on a roof and notice how they all turn the same way.",
+   "text": "A sea turtle or a pigeon finding her way home uses the Earth's magnetic field, among other clues. Watch pigeons on a roof, and wonder how they find their way home.",
    "art": "A flock of pigeons turning together over a roof."
   },
   {
@@ -2854,24 +2845,24 @@
    "a": "Well wrapped and still cool."
   },
   {
-   "j": "Which planet is best at keeping secrets?",
-   "a": "Venus. Nobody can see through its clouds."
+   "j": "Why did the astronomer pack a sweater for Mars and a fan for Venus?",
+   "a": "One is a freezer and the other is an oven."
   },
   {
-   "j": "Why did the thermometer go to school?",
-   "a": "To get a degree."
+   "j": "What do you call a child who measures the heat of a pot of dal three times?",
+   "a": "A person with several degrees."
   },
   {
    "j": "Why do stargazers have mixed feelings about clouds?",
    "a": "Clouds keep the heat in, but they keep the stars out."
   },
   {
-   "j": "Why did the ice lump go to the doctor?",
-   "a": "It was feeling a little run down."
+   "j": "Why does the little ice lump always finish first?",
+   "a": "It has the most surface to lose."
   },
   {
-   "j": "Why did the compass need a holiday?",
-   "a": "It had lost its direction."
+   "j": "Why was the bar magnet invited to every party?",
+   "a": "Everyone found it attractive."
   },
   {
    "j": "Why was the cook in Leh so patient?",

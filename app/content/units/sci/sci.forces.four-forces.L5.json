@@ -614,41 +614,26 @@
   ]
  },
  "playtest": {
-  "note": "The hands-on parts are written on paper and not yet tried at home. Check: (1) the Reach Test with ordinary ceramic or fridge magnets. A typical gap for one magnet is expected to be 2 to 5 centimetres, and the gap for 2 and 3 magnets should grow by a tenth to a third each, clearly less than double and triple. This range comes from the idea that a clip's pull fades very fast with distance and should be checked. (2) The torch patch widths of about 6, 12 and 18 centimetres (checked by program for a point source) and the compass reach of about 10 to 30 centimetres. (3) Fall times from 10, 50 and 100 centimetres of about 0.14, 0.32 and 0.45 seconds, and the change in the Earth's pull of about 3 parts in 10 million at 100 centimetres, were computed. (4) Gravity at 400 kilometres, the Moon's 1 in 3,600 and the 1 in 44 at 36,000 kilometres were computed. No small, strong magnets are used. No quiz or worksheet answer rests on a fact in the verify list. The Class 4 lesson is pointed to and not repeated.",
+  "note": "The hands-on parts are written on paper and not yet tried at home. Check: (1) the Reach Test with ordinary ceramic or fridge magnets. A typical gap for one magnet is expected to be 2 to 5 centimetres, and the gap for 2 and 3 magnets should grow by a tenth to a third each, clearly less than double and triple. This range comes from the idea that a clip's pull fades very fast with distance and should be checked. (2) The torch patch widths of about 6, 12 and 18 centimetres (checked by program for a point source) and the compass reach of about 10 to 30 centimetres. (3) Fall times from 10, 50 and 100 centimetres of about 0.14, 0.32 and 0.45 seconds, and the change in the Earth's pull of about 3 parts in 10 million at 100 centimetres, were computed. (4) Gravity at 400 kilometres, the Moon's 1 in 3,600 and the 1 in 44 at 36,000 kilometres were computed. No small, strong magnets are used. No quiz or worksheet answer rests on a fact in the verify list. The Class 4 lesson is pointed to and not repeated. Fact check 12 Dec 2026: 32 items checked. 13 were fine or recomputed by program (gravity at 400 km, Everest, the Moon and 36,000 km; 230 newtons; 16 tonnes; W and Z mass ratios; fall times; quiz keys), 2 were confirmed by sources (the Kolar neutrino detection of 1965 with its depth, three institutions and the South African result; Chowdhuri and Bose published in Nature from 1940 to 1942 and were stopped by a lack of sensitive plates), 7 were corrected or softened (what Chowdhuri and Bose found, the neutrino count, lead and bismuth, 'stars burn out in less than a year', the hair-width test, a grain of salt, the story's anna coins and Mexico), 1 was removed (the anna coins check) and 9 stay listed because they were not rechecked today.",
   "main_investigation": "The Reach Test. Tie a steel paper clip to 30 centimetres of sewing thread and tape the other end of the thread to a table. Hold a flat fridge magnet or a small ring magnet above the clip so that the clip stands up on the thread without touching the magnet. Raise the magnet slowly, about a finger-width every two seconds, until the clip drops. Measure the gap between magnet and clip just before the drop with a ruler held beside it. Do this three times and take the middle value, because one try can be a fluke. Before going on, the child guesses what two magnets stacked together will do to the gap, and says why. Repeat with two and then three identical magnets stacked. The gap should grow each time, and by clearly less than double and triple. Then lift the clip by hand to 10, 50 and 100 centimetres above the table and let go each time: the Earth's pull brings it down from every height. What changes is the number of magnets. What stays the same is the clip, the thread, the ruler and the person reading. Backup: if the magnet is too feeble to hold the clip up at all, lay the clip on a smooth plate, slide the magnet towards it along a ruler, and record the distance at which the clip first jumps. Keep magnets away from phones, bank cards and anyone with a heart pacemaker. Small strong magnets must not be used where a child under five could swallow one.",
   "verify": [
-   "Gravity at 400 kilometres height being about 88 to 89 hundredths of the ground value, and about 99.7 hundredths at the top of Everest.",
-   "The Moon at about 60 Earth radii, giving about 1 part in 3,600.",
-   "Electric to gravitational force ratio for two protons of about 1.2 followed by 36 zeros.",
-   "The claim that a 1 per cent charge imbalance in two people one metre apart gives a force comparable to the weight of the Earth (from Feynman's Lectures, volume 2, chapter 1): check the wording.",
+   "Feynman's wording of the 1 per cent charge imbalance and the weight of the Earth (Lectures, volume 2, chapter 1).",
    "Kepler 1604 for the inverse-square rule of light. Coulomb 1785.",
-   "A magnet's far field falling with the cube of distance, so about one-eighth at double the distance.",
-   "Phobos about 22 kilometres and Mimas about 400 kilometres across. Olympus Mons about 22 kilometres high. Bodies rounding above a few hundred kilometres.",
-   "Electric repulsion of two protons at 1 femtometre of about 230 newtons. Strong force about 100 times the electric force at that distance and negligible beyond about 3 femtometres.",
-   "Sun's core temperature of about 15 million degrees Celsius. Nucleus about 100,000 times smaller than the atom.",
-   "Yukawa 1935 predicted mass of about 200 electron masses and the pion's measured mass of about 270. Powell's Nobel Prize in 1950.",
-   "Bibha Chowdhuri and D. M. Bose: dates of exposure (from about 1939), sites near Darjeeling, Nature papers of 1941 and 1942, and the wartime plate shortage.",
-   "W particle about 86 and Z about 97 times the proton's mass. Weak reach of about a thousandth of a proton's width. Discovery at CERN in 1983.",
-   "That at distances well below its reach the weak force is comparable in strength to the electromagnetic force.",
-   "About a hundred trillion solar neutrinos through a human body each second. Free neutron half-life of about 10 minutes.",
-   "Lead with 82 protons as the heaviest fully stable element. Meitner and Frisch, December 1938. Hahn's Nobel Prize for 1944.",
-   "Thorium in the beach sands of Kerala and Tamil Nadu. Kudankulam using uranium fuel.",
-   "Force between separated quarks of roughly 16 tonnes weight (about 160,000 newtons). Quark masses about 1 per cent of the proton's mass.",
-   "Carbon-14 half-life of 5,730 years. Keeladi carbon dates of about the 6th century BCE. A few thousand potassium decays a second in an adult body.",
-   "Sun's lifetime of about 10 billion years and the long wait of a proton for the first fusion step.",
-   "Usual relative strengths: 1, about 1 in 100, about 1 in a million, about 1 in 10 to the power 38. Electromagnetic strength of 1 in 137 rising to about 1 in 128 at the energy of the Z particle.",
-   "Chandrasekhar: age 19, voyage of 1930, Presidency College Madras, limit of about 1.4 solar masses, Eddington's 1935 remarks, Nobel Prize 1983.",
-   "Super-Kamiokande proton lifetime limit above 10 to the power 34 years. Kolar proton decay experiment starting about 1980. Georgi and Glashow 1974.",
+   "A magnet's far field falling with the cube of distance. Phobos and Mimas sizes, Olympus Mons height, and bodies rounding above a few hundred kilometres.",
+   "Strong force about 100 times the electric force at 1 femtometre and negligible beyond about 3 femtometres. Yukawa's predicted mass of about 200 electron masses and the pion's about 270. Powell's Nobel Prize in 1950.",
+   "Bibha Chowdhuri and D. M. Bose: the mass they estimated, whether the particle was the muon or the pion, and the exact years of exposure and Nature papers (sources list 1940 to 1942).",
+   "Weak reach of about a thousandth of a proton's width. About a hundred trillion solar neutrinos a second (now written as tens of trillions). Free neutron half-life of about 10 minutes.",
+   "Meitner and Frisch, December 1938. Hahn's Nobel Prize for 1944. Thorium in the beach sands of Kerala and Tamil Nadu. Kudankulam using uranium fuel.",
+   "Keeladi carbon dates of about the 6th century BCE. A few thousand potassium decays a second in an adult body. The Sun's lifetime of about 10 billion years.",
+   "Usual relative strengths and the electromagnetic strength of 1 in 137 rising to about 1 in 128 at the energy of the Z particle.",
+   "Chandrasekhar's voyage of 1930, Presidency College, Eddington's 1935 remarks, Nobel Prize 1983.",
+   "Super-Kamiokande proton lifetime limit above 10 to the power 34 years. The Kolar proton decay experiment starting about 1980. Georgi and Glashow 1974.",
    "Arkani-Hamed, Dimopoulos and Dvali 1998. Randall and Sundrum 1999. Eöt-Wash test of the inverse-square rule down to about 50 millionths of a metre.",
-   "Rubin and Ford's 1970s measurements. Milgrom 1983. The colliding 'Bullet' cluster evidence.",
-   "Vaisheshika Sutra chapter 5 on gurutva as the cause of falling and on the unseen cause of the needle's motion to the magnet.",
-   "Empedocles's date of about 450 BCE.",
-   "Gravity at geostationary height being about 1 part in 44 of ground value, at about 36,000 kilometres above the equator.",
-   "Kolar Gold Fields 1965: depth of about 7,600 feet or 2.3 kilometres, the three institutions, and the South African detection in the same year.",
-   "Apollo 15 hammer and feather in 1971. MICROSCOPE 2022 precision. The 2017 neutron star merger at about 130 million light years with a 2-second gap.",
-   "Fischbach 1986. The current state of the muon wobble measurement. ALPHA-g 2023 antimatter result.",
-   "Chandrayaan-3 in 2023. Annas as coins in use in 1965 in everyday speech after decimal coinage (story detail).",
-   "That the Reach Test gives a gap of roughly 1 to 4 centimetres with common fridge magnets and that stacking gives less than proportional growth."
+   "Rubin and Ford's 1970s measurements. Milgrom 1983. The Bullet cluster evidence.",
+   "Vaisheshika Sutra chapter 5 on gurutva and the unseen cause of the needle's motion. Empedocles's date of about 450 BCE.",
+   "Apollo 15 hammer and feather in 1971. MICROSCOPE 2022 precision. The 2017 neutron star merger and its 2-second gap. Fischbach 1986. The muon wobble result. ALPHA-g 2023.",
+   "Chandrayaan-3 in 2023 and how its path was steered.",
+   "That the Reach Test gives a gap of roughly 1 to 4 centimetres with common fridge magnets, that stacking gives less than proportional growth, and the compass reach in activity a2."
   ],
   "flashcard_words": [
    "force",
@@ -2055,8 +2040,8 @@
    "a": "The north pole and the south pole."
   },
   {
-   "q": "Which pull would you feel if a heavy rock fell on your toe: a strong pull or a weak one, and from where?",
-   "a": "The Earth's gravity pulled the rock down. The weight you feel is gravity at work."
+   "q": "Which is lighter, an electron or a proton?",
+   "a": "An electron. A proton is far heavier."
   }
  ],
  "plan": {

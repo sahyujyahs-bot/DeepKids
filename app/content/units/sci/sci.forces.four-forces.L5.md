@@ -729,7 +729,7 @@ Four Forces, Four Reaches (sci.forces.L5): Topic-level song
 - Which two kinds of particle sit in the nucleus of an atom? → Protons and neutrons.
 - Why does a rubbed comb pick up scraps of paper? → Rubbing moves electric charge, and the charged comb pulls on the paper by the electric force.
 - What are the two ends of a magnet called? → The north pole and the south pole.
-- Which pull would you feel if a heavy rock fell on your toe: a strong pull or a weak one, and from where? → The Earth's gravity pulled the rock down. The weight you feel is gravity at work.
+- Which is lighter, an electron or a proton? → An electron. A proton is far heavier.
 
 ## Plan
 - Start options: e1, story, big_questions, cards, g1, ch1

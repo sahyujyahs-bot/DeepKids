@@ -744,7 +744,7 @@ Malar thought about the student who had been right and had written that she was 
 - What do you call a rainbow that has been through a barcode scanner? *A spectrum with a price on it.*
 - What do you get if you cross a street lamp with a salt shaker? *A very sodium-ly lit road.*
 - Why did the scientist take a ladder to the spectrum? *She wanted to reach the high notes of violet.*
-- Why did the dark line get a job at the observatory? *It was very good at standing out by being absent.*
+- Why are dark lines in sunlight so useful to astronomers? *They stand out by being absent.*
 
 ## Connected maths
 - A strip of paper has 400 at the left end and 700 at the right end, with 1 millimetre for each nanometre. Where on the strip do hydrogen's four visible lines (410, 434, 486 and 656) fall, and how far apart are the two violet ones? **10, 34, 86 and 256 millimetres from the left. The violet ones are 24 millimetres apart.**. Each position is the wavelength minus 400: 410 gives 10, 434 gives 34, 486 gives 86 and 656 gives 256. The gap between the violet lines is 34 minus 10, which is 24. (queues `math.measurement-basics.scale-models.L5`)

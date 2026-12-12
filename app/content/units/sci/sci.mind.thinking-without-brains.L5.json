@@ -3,7 +3,7 @@
  "title": "Does thinking need a brain? Single cells, slime moulds, plants and fungi that sense, decide and remember",
  "level": 5,
  "summary": {
-  "text": "A moong sprout has no eyes, no nerves and no brain. Turn the sprout on one side, and within a day the root has bent to grow downwards again, so who sensed the change and who decided to turn? In this lesson you test that for yourself. Then you meet a bacterium who compares now with a few seconds ago, a slime mould who finds the shortest way through a maze, and plants and fungi who work as networks. Scientists agree on what these beings do, and they argue hard about whether to call it thinking.",
+  "text": "A moong sprout has no eyes, no nerves and no brain. Yet turn it on its side, and within a day the root bends down again: who sensed the change, and who decided? You test this yourself, then meet a bacterium who compares now with a moment ago and a slime mould who solves a maze. You also meet plants and fungi who work as networks. Scientists agree on what these beings do, and argue hard over whether this counts as thinking.",
   "art": "A clear plastic box with moong sprouts held against the wall by wet tissue, one root bent in a neat corner towards the floor, and a child's finger pointing at the bend."
  },
  "intro": {
@@ -153,11 +153,11 @@
    "concept": "A slime mould finds the shortest way through a maze",
    "status": "defined",
    "definition": "A maze test gives a being several routes between two places and checks which route they end up using.",
-   "description": "A body made of tubes can do something surprising. In the year 2000 Toshiyuki Nakagaki and his team in Japan cut a small maze from plastic film on a plate of jelly. They spread pieces of one slime mould all through it, and the pieces joined up. Then they put oat flakes, a food the slime mould likes, at the two ends. Within some hours the slime mould had pulled their body out of every dead end. Then they dropped the longer routes. What remained was one thick tube along the shortest path between the two foods. How? A tube that carries more flow grows wider. A tube that carries little flow thins and is taken back. The short route carries the most flow, so it wins.",
+   "description": "A body made of tubes can do something surprising. In the year 2000 Toshiyuki Nakagaki and his team in Japan cut a small maze from plastic film on a plate of jelly. They spread pieces of one slime mould all through the maze, and the pieces joined up. Then they put oat flakes, a food the slime mould likes, at the two ends. Within some hours the slime mould had pulled their body out of every dead end. Then they dropped the longer routes. What remained was one thick tube along the shortest path between the two foods. How? A tube that carries more flow grows wider. A tube that carries little flow thins and is taken back. The short route carries the most flow, so it wins.",
    "examples": [
     "The maze had four possible routes between the oat flakes, and the slime mould usually ended up on a short one.",
     "The same rule shapes a footpath across a field in your town: the more feet use a track, the clearer it becomes, and unused tracks grow over.",
-    "Your own blood vessels follow a similar rule. Vessels that carry more flow tend to widen over weeks."
+    "After a monsoon downpour, a stream that carries more water cuts a deeper channel in the mud. A trickle that carries little leaves only a shallow groove."
    ],
    "perspectives": [
     {
@@ -183,7 +183,7 @@
     "Ants laying scent trails reach short routes by a similar rule, with many bodies in place of one."
    ],
    "perspectives": [],
-   "one_view": "The measurements comparing the two networks were published in the journal Science in 2010 and are not disputed. What to call the slime mould's part in it is taken up in the debate card.",
+   "one_view": "The measurements comparing the two networks were published in the journal Science in 2010 and are not disputed. What to call the slime mould's part in this work is taken up in the debate card.",
    "art": "Two maps side by side with the same dots for towns: on the left yellow tubes joining oat flakes, on the right railway lines, with nearly the same pattern.",
    "context": "This card shows a decision made by a whole body with no control centre, and how engineers now borrow the method."
   },
@@ -223,7 +223,7 @@
    "perspectives": [
     {
      "who": "Jagadish Chandra Bose, in books such as 'The Nervous Mechanism of Plants', 1926",
-     "explanation": "Plants answer the world through electrical signals much as non-human animals and people do. Many scientists in Europe doubted his instruments at the time. Later work confirmed electrical signalling in plants."
+     "explanation": "Plants answer the world through electrical signals, much as animals do, people included. Many scientists in Europe doubted his instruments at the time. Later work confirmed electrical signalling in plants."
     },
     {
      "who": "Lincoln Taiz and other plant scientists who wrote against the term 'plant neurobiology'",
@@ -237,7 +237,7 @@
    "concept": "Do plants learn? The dropped touch-me-nots, and why scientists argue about them",
    "status": "debated",
    "definition": "To test for learning, a scientist checks whether a being's answer to the same event changes with experience, and whether the change lasts.",
-   "description": "Signals show that a plant passes news. Learning asks for more: a lasting change after experience. In 2014 Monica Gagliano and her team in Australia dropped potted touch-me-nots about 15 centimetres onto foam, again and again. A drop is a shock and does no harm. At first the leaves folded each time. After many drops in one day, the plants stopped folding. Were they just worn out? The team then shook the same plants sideways, and the leaves folded at once. So the plants could still fold. They had stopped answering the drop only. Some plants still ignored the drop four weeks later. The team concluded that the plants had learned. Many plant scientists accept the measurements and call the result a slow change in the plant's chemistry, and they do not call it learning.",
+   "description": "Signals show that a plant passes news. Learning asks for more: a lasting change after experience. In 2014 Monica Gagliano and her team in Australia dropped potted touch-me-nots about 15 centimetres onto foam, again and again. A drop is a shock and does no harm. At first the leaves folded each time. After many drops in one day, the plants stopped folding. Were they just worn out? The team then shook the same plants sideways, and the leaves folded at once. So the plants could still fold. They had stopped answering the drop only. Some plants still ignored the drop four weeks later. The team concluded that the plants had learned. Many plant scientists accept the measurements and call the result a slow change in the plant's chemistry, and they do not call the result learning.",
    "examples": [
     "A touch-me-not on a windy roadside often keeps their leaves open in a breeze that would fold the leaves of a plant raised indoors.",
     "Many trees need a count of cold days before they flower in spring. The count is kept as chemical tags on a gene.",
@@ -246,7 +246,7 @@
    "perspectives": [
     {
      "who": "Monica Gagliano and her co-workers, in the journal Oecologia, 2014",
-     "explanation": "The plants passed the standard checks for habituation that are used for snails and rats. If the same checks count as learning in a snail, it is fair to count them in a plant."
+     "explanation": "The plants passed the standard checks for habituation that are used for snails and rats. If the same checks count as learning in a snail, then counting them as learning in a plant is fair."
     },
     {
      "who": "Sceptical plant physiologists, who study how plants work",
@@ -254,7 +254,7 @@
     }
    ],
    "art": "A potted touch-me-not sliding down a short rail onto a foam pad, shown twice: leaves folded after the first drop and leaves open after the sixtieth.",
-   "context": "This card gives the best-known test of learning in a plant, and shows fairly why it is still argued over."
+   "context": "This card gives the best-known test of learning in a plant, and shows fairly why this is still argued over."
   },
   {
    "concept": "A root tip senses in one place and the root bends in another, so a signal must travel",
@@ -269,7 +269,7 @@
    "perspectives": [
     {
      "who": "Charles Darwin, in 'The Power of Movement in Plants', 1880",
-     "explanation": "He wrote that the tip of the young root acts like the brain of one of the lower animals. The tip takes in news from several senses and directs the movements of the parts behind."
+     "explanation": "He compared the tip of the young root to a small brain. The tip takes in news from several senses and directs the movements of the parts behind."
     },
     {
      "who": "Most plant physiologists today",
@@ -296,7 +296,7 @@
     },
     {
      "who": "Researchers who doubt reports of a fungal 'language'",
-     "explanation": "In 2022 Andrew Adamatzky reported electrical spikes in fungi and compared their patterns to words. Many fungus scientists answer that the spikes may only follow the pulsing flow of food and water, and that calling them a language runs far ahead of the evidence."
+     "explanation": "In 2022 Andrew Adamatzky reported electrical spikes in fungi and compared their patterns to words. Many fungus scientists answer that the spikes may only follow the pulsing flow of food and water. To call them a language, they say, runs far ahead of the evidence."
     }
    ],
    "art": "A top view of white threads spreading from one wood block to another, with thick cords along the link between the blocks and thin fading threads elsewhere.",
@@ -375,7 +375,7 @@
    "concept": "Does a cell feel anything? What it is like inside is a question science cannot yet test",
    "status": "idea",
    "definition": "Inner experience is what it is like, from the inside, to be a being: the hurt of a pinch, the taste of a mango.",
-   "description": "The debate so far was about doing: sensing, choosing, remembering. A second question hides behind it. Is there anything it is like to be a bacterium, a root or a slime mould? The word for this is consciousness, and science has no final definition of it. In 1995 the philosopher David Chalmers called it the hard problem. Science can follow what a brain or a cell does. It cannot yet say why any doing comes with an inner experience. There is no instrument that reads inner experience, even in another person. We trust each other's reports. A slime mould gives no report in words. Consciousness is the ground of everything, and every living being shares in it. Most scientists hold that this goes beyond what the evidence can show. Nobody knows what a root's bending is like for the plant.",
+   "description": "The debate so far was about doing: sensing, choosing, remembering. A second question hides behind it. Does a bacterium, a root or a slime mould have any inner experience at all? The word for this is consciousness, and science has no final definition of it. In 1995 the philosopher David Chalmers called it the hard problem. Science can follow what a brain or a cell does. It cannot yet say why any doing comes with an inner experience. There is no instrument that reads inner experience, even in another person. We trust each other's reports. A slime mould gives no report in words. Consciousness is the ground of everything, and every living being shares in it. Most scientists hold that this goes beyond what the evidence can show. Nobody knows what a root's bending is like for the plant.",
    "examples": [
     "You cannot prove that red looks the same to your friend as to you. You both only agree on the word.",
     "A person under deep anaesthetic for an operation still has working cells and reflexes. Something is switched off that science cannot yet point to exactly.",
@@ -436,7 +436,7 @@
  "agreed": [
   {
    "text": "The chemicals that carry signals between your neurons are far older than neurons.",
-   "evidence": "Glutamate, one of the main signal chemicals in the human brain, also carries the wound signal in the plant leaves of the 2018 glowing-calcium test. Sponges, who are animals with no neurons at all, have many of the genes that other animals use to build the joins between neurons."
+   "evidence": "Glutamate is one of the main signal chemicals in the human brain. It also carries the wound signal in the plant leaves of the 2018 glowing-calcium test. Sponges are animals with no neurons at all. They have many of the genes that other animals use to build the joins between neurons."
   },
   {
    "text": "A wild slime mould or fungus is not rare or exotic: they do most of the recycling of dead wood and leaves.",
@@ -488,7 +488,7 @@
    "hint": "Ask yourself if an explanation of how something happens removes the thing that happens."
   },
   {
-   "q": "In the slime mould's network, no part saw the whole plate. Where, then, was the decision made?",
+   "q": "In the slime mould's network, each bit of tube answered only its own flow. Where, then, was the decision made?",
    "kind": "deep",
    "hint": "Try the same question on a cricket team, an ant nest and your own brain, where no single neuron sees the whole picture."
   },
@@ -591,14 +591,14 @@
   },
   "three": {
    "who_am_i": "Your choices feel as if one 'you' makes them. Yet no single neuron in your brain decides anything. A choice of yours is made by billions of cells passing signals, like the root's choice with more cells. So 'I decided' is a true report about a whole community of cells.",
-   "what_is_life": "Every living being in this lesson senses, weighs and acts to keep going. The bacterium, the slime mould, the root and the fungus all do it. Thinking, in this working sense, looks like part of what being alive is.",
+   "what_is_life": "Every living being in this lesson senses, weighs and acts to keep going. The bacterium, the slime mould, the root and the fungus all do this. Thinking, in this working sense, looks like part of what being alive is.",
    "what_is_this_world": "The world is full of deciding that we walk past: in the soil under a footpath, in a pot of curd, in a wet log. A forest floor is a meeting of many kinds of knowing. We are one kind among them, made of the same kind of cells."
   },
   "thread": "This lesson began with a root that turned, and it found the same pattern at every size: sense, pass a signal, act, keep a record. The pattern does not depend on neurons, and it does not need a centre. Your own thinking is built from cells who each do a small version of it. Consciousness is the ground from which all of this sensing and choosing arises, in a bacterium as in a child. Most scientists stop before that last step, and their view is given below.",
   "teachings": [
    {
     "source": "Aitareya Upanishad, chapter 3",
-    "teaching": "The sage lists all beings: those born from eggs, from wombs, from moisture and from sprouts, those who walk, those who fly and those who stand still. All of them, he says, are led by awareness and rest in awareness.",
+    "teaching": "The sage lists all beings: those born from eggs, from wombs, from moisture and from sprouts. He names those who walk, those who fly and those who stand still. All of them, he says, are led by awareness and rest in awareness.",
     "link": "The list includes beings born from sprouts and beings who do not move, which means plants. The sage speaks of the ground of all beings. The lesson's science shows something smaller and testable: plants and single cells sense, signal and remember."
    },
    {
@@ -685,32 +685,23 @@
   ]
  },
  "playtest": {
-  "note": "The hands-on parts are written on paper and not yet tried at home. Check: (1) the Turned Sprout Test, the box turning and the 3-roots-in-each-box set-up, in a hot and a cold month, and that the roots bend to down within 24 to 48 hours with the bend a few millimetres behind the tip. (2) The Run and Tumble game was simulated by program: a run-and-tumble bacterium reaches the 9 column in about 10 or 11 turns on average, a tumble-only one needs more than ten times as long. (3) The race of the pulses, the roads challenge totals (50, 60 and 70 centimetres) and the Lean Log with mustard seeds still need a home trial. (4) No quiz or worksheet answer rests on a fact in the verify list. Plants, fungi, slime moulds and cells are never called 'it', and no card says what any being feels.",
+  "note": "The hands-on parts are written on paper and not yet tried at home. Check: (1) the Turned Sprout Test, the box turning and the 3-roots-in-each-box set-up, in a hot and a cold month, and that the roots bend to down within 24 to 48 hours with the bend a few millimetres behind the tip. (2) The Run and Tumble game was simulated by program: a run-and-tumble bacterium reaches the 9 column in about 10 or 11 turns on average, a tumble-only one needs more than ten times as long. (3) The race of the pulses, the roads challenge totals (50, 60 and 70 centimetres) and the Lean Log with mustard seeds still need a home trial. (4) No quiz or worksheet answer rests on a fact in the verify list. Plants, fungi, slime moulds and cells are never called 'it', and no card says what any being feels. Fact check 12 Dec 2026: 22 items checked. 6 were fine or recomputed by program (game simulated, roads and maths totals, keys), 2 were confirmed by sources (Jennings's Stentor and the 2019 repeat, including that the 1960s critics used a different species; the 2018 Science paper on glutamate), 7 were corrected or softened (Stentor size and heading, calcium speed, flytrap timing, maze routes, Gagliano wording, sal trees, nursery and termite claims, the Tamil name for touch-me-not), 1 removed (the signal speed) and 6 stay listed because they were not rechecked today.",
   "main_investigation": "The Turned Sprout Test. Soak whole green moong overnight and sprout them in a damp cloth until the roots are about 1 centimetre long, usually 1 to 2 days. Press 6 sprouts between wet tissue paper and the inside wall of a clear plastic box, roots pointing down, 3 on one wall and 3 on the opposite wall, and stand the box in a dim cupboard. After the roots have grown a little, turn the box a quarter turn so that 3 roots now lie sideways and mark each tip's place on the outside with a pen. The other 3 are the comparison, kept in a second box that is not turned. Before looking, the child guesses what the sideways roots will do and says why. Check at 24 and 48 hours and draw each root. The sideways roots should have bent to grow down, with the bend a few millimetres behind the tip. Then turn the box again and see whether the roots choose again. Backup: in cold weather roots grow slowly, so allow 3 days or keep the box in the least cold room. If moong fail to sprout, use chana or rajma, which take a day or two longer. Keep the tissue wet and never standing in water.",
   "verify": [
-   "E. coli length of about 2 thousandths of a millimetre and swimming speed of about 10 to 20 body lengths a second.",
-   "Macnab and Koshland 1972 as the source of the sudden-mixing test of comparing across time.",
-   "Nealson and Hastings 1970 for quorum sensing in glowing bacteria, and the current species name Aliivibrio fischeri.",
-   "Jennings 1906 on Stentor roeselii, the failed repeat of the 1960s using a different species, and the 2019 Current Biology confirmation by Dexter, Prabakaran and Gunawardena.",
-   "David Rogers's 1950s film of a neutrophil chasing a bacterium.",
+   "E. coli length of about 2 thousandths of a millimetre and swimming speed of about 10 to 20 body lengths a second. Macnab and Koshland 1972 as the source of the sudden-mixing test.",
+   "Nealson and Hastings 1970 for quorum sensing in glowing bacteria, and the current species name Aliivibrio fischeri. David Rogers's 1950s film of a neutrophil chasing a bacterium.",
    "Nakagaki 2000: four routes in the maze and oat flakes as food. Tero 2010: 36 food points for the towns around Tokyo and the use of light for hills and sea.",
-   "Saigusa 2008: three pulses about an hour apart and slowing at the time of the missing fourth.",
-   "Boisseau, Vogel and Dussutour 2016: quinine or caffeine on the bridge, days needed to habituate, and Vogel and Dussutour 2016 on passing the habituation by joining for about three hours. The one-month dried-crust result is from a later paper by the same group.",
-   "Reid 2012 slime-trail avoidance, done at the University of Sydney.",
-   "Toyota 2018: signal speed of about 1 millimetre a second, and glutamate as the wound signal.",
-   "Venus flytrap: two touches within about 20 to 30 seconds.",
+   "Saigusa 2008: three pulses about an hour apart and slowing at the time of the missing fourth. Boisseau, Vogel and Dussutour 2016: quinine or caffeine on the bridge, days needed to habituate, and the three-hour joining result. The one-month dried-crust result is from a later paper by the same group. Reid 2012 at the University of Sydney.",
+   "Toyota 2018: that a calcium signal reaches far leaves within minutes of a wound (the signal speed was removed because it could not be confirmed).",
    "Gagliano 2014: drop height of about 15 centimetres and memory lasting 28 days. The 2016 pea-plant result and the 2020 failed repeat by Kasey Markel.",
-   "Fukasawa, Savoury and Boddy 2020 details of the moved wood block.",
-   "Simard 1997 species: paper birch and Douglas fir. Karst, Jones and Hoeksema 2023 conclusions.",
-   "About nine in ten land plant species having root fungi. Sal trees depending on root fungi.",
-   "The Oregon honey fungus area of about 9 square kilometres.",
+   "Fukasawa, Savoury and Boddy 2020 details of the moved wood block. Simard 1997 species: paper birch and Douglas fir. Karst, Jones and Hoeksema 2023 conclusions.",
+   "About nine in ten land plant species having root fungi. The Oregon honey fungus area of about 9 square kilometres.",
    "The 2007 letter against 'plant neurobiology' signed by 36 scientists. Taiz 2019 having eight authors in all.",
    "Tolkappiyam, Marabiyal: the list of beings with one to six senses, and the date range scholars give the text.",
    "Tattvartha Sutra chapter 2 on one-sensed beings. Aitareya Upanishad chapter 3 listing beings born of sprouts. Chandogya Upanishad 6.11 on the tree. The Bhrigu and Bharadvaja dialogue in the Shanti Parva.",
-   "Arthur Reber's 'cellular basis of consciousness' date of 2016. The New York Declaration on Animal Consciousness, 2024.",
-   "The 2020 frog-cell clumps by Kriegman, Blackiston, Levin and Bongard, and that the pile-making behaviour was reported in their work.",
-   "That yellow slime moulds are commonly seen on monsoon logs in Kerala, Karnataka and the Northeast.",
-   "That the Turned Sprout Test gives a visible bend within 24 to 48 hours at room temperatures from about 18 to 35 degrees Celsius."
+   "Arthur Reber's 'cellular basis of consciousness' date of 2016. The New York Declaration on Animal Consciousness, 2024. The 2020 frog-cell clumps by Kriegman, Blackiston, Levin and Bongard.",
+   "That yellow slime moulds are commonly seen on monsoon logs in Kerala, Karnataka and the Northeast. That termite-hill mushrooms are eaten in parts of India.",
+   "That the Turned Sprout Test gives a visible bend within 24 to 48 hours at room temperatures from about 18 to 35 degrees Celsius, and that the Lean Log shoots lean within 3 to 4 days."
   ],
   "flashcard_words": [
    "cognition",
@@ -1263,7 +1254,7 @@
     {
      "id": "e1s7",
      "mins": 7,
-     "do": "Day 7. Look at Box A and Box B for the last time. Draw all 6 roots. Write three sentences: what I think, what I saw, why. Then write one thing this test cannot tell us. Put the sprouts in a compost pot, because they have sat for days at room warmth and are not for eating.",
+     "do": "Day 7. Look at Box A and Box B for the last time. Draw all 6 roots. Write three sentences: what I think, what I saw, why. Then write one thing this test cannot tell us. Put the sprouts in a compost pot, because they have sat for days at room temperature and are not for eating.",
      "say": "The roots chose a direction without eyes or a brain. What did they sense, and where? What can this test not tell us?",
      "kid": "Draw all 6 roots. Write what I think, what I saw and why. Write one thing the test cannot show.",
      "adult": false,
@@ -1725,7 +1716,7 @@
     {
      "id": "ch1s1",
      "mins": 10,
-     "do": "Place the six buttons. Make a network with the least thread that joins every hamlet to every other. Measure the total. Cut one road at a time in your head, or move the thread aside, and count how many hamlets can still reach each other.",
+     "do": "Place the six buttons. Make a network with the least thread that joins every hamlet to every other. Measure the total. Take away one road at a time, in your head or by moving the thread aside. Then count how many hamlets can still reach each other.",
      "say": "What is the shortest set of roads that joins everyone? What happens if one road is cut?",
      "kid": "Join all six buttons with the least thread. Test it by taking away one road.",
      "adult": false,

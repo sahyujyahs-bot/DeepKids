@@ -341,7 +341,7 @@
    "description": "This whole lesson has moved charge about without saying what charge is. Science has no final answer. We know that charge comes in two kinds. We know it comes in fixed lumps, and that every electron carries exactly the same amount. We know the total never changes. We can measure it to many decimal places. But why matter has this property at all, and why it comes in lumps of that size, is unknown. The word itself is very old. The Greek for amber is elektron, because rubbed amber picks up chaff, as Thales of Miletus is said to have noted about 600 BCE. Sanskrit has a similar name for amber, trinagrahi, 'the grass-catcher'. People named the effect long before anyone could explain it.",
    "examples": [
     "A proton is about 1,836 times as heavy as an electron, yet their charges are equal and opposite as exactly as anyone can measure. Nobody knows why.",
-    "The idea that charge comes in lumps was confirmed by Robert Millikan and Harvey Fletcher in about 1909, by balancing tiny charged oil drops between two plates. Fletcher, the student, was left off the paper.",
+    "The idea that charge comes in lumps was confirmed by Robert Millikan and Harvey Fletcher in about 1909, by balancing tiny charged oil drops between two plates. Fletcher, a student who helped develop the method, was not a named author of the 1913 paper.",
     "Ask what you would test: if charge were not exactly conserved, where would you look for the missing or extra bit?"
    ],
    "perspectives": [
@@ -602,34 +602,22 @@
   ]
  },
  "playtest": {
-  "note": "The hands-on parts are written on paper and not yet tried at home. The glow times in the Borrowed Glow Test and the challenge are calculated and have not been tried. For a typical red LED, 3 volts and a 1,000 ohm resistor, a calculation gives a glow of about 10 to 20 seconds for one 4,700 microfarad capacitor, depending on how dim a glow you can still see, and about twice that for two. With 330, 1,000 and 2,200 ohms the calculated glows are about 8, 14 and 20 seconds for one capacitor. Real times depend on the LED, the cells and the room, so the times must be checked at home. Check also that the charging time makes no difference. Energy figures were computed from half times capacitance times voltage squared: 0.021 joules at 3 volts, 5.4 joules for 120 microfarads at 300 volts. The story was trimmed to about 715 words. Only two pencil cells are used. Nothing is connected to the mains, no device is opened, no flash or fan capacitor is touched and no Leyden jar is built.",
+  "note": "The hands-on parts are written on paper and not yet tried at home. The glow times in the Borrowed Glow Test and the challenge are calculated and have not been tried. For a typical red LED, 3 volts and a 1,000 ohm resistor, a calculation gives a glow of about 10 to 20 seconds for one 4,700 microfarad capacitor, depending on how dim a glow you can still see, and about twice that for two. With 330, 1,000 and 2,200 ohms the calculated glows are about 8, 14 and 20 seconds for one capacitor. Real times depend on the LED, the cells and the room, so the times must be checked at home. Check also that the charging time makes no difference. Energy figures were computed from half times capacitance times voltage squared: 0.021 joules at 3 volts, 5.4 joules for 120 microfarads at 300 volts. The story was trimmed to about 715 words. Only two pencil cells are used. Nothing is connected to the mains, no device is opened, no flash or fan capacitor is touched and no Leyden jar is built. Fact check 12 Dec 2026: 29 items checked. 10 were fine or recomputed by program (electron counts, energy figures, glow times for a model red LED, quiz keys), 3 were confirmed by sources (Kleist's date and Cunaeus as a lawyer, Nollet's 180 soldiers, Shanghai bus recharge), 8 were corrected or softened (insulator thickness, defibrillator comparison, ordinary versus super capacitors, Edgerton, Fletcher, Shanghai buses, bicycle lamp, project glow times that did not match the maths card), none removed, and 8 could not be settled today and stay listed.",
   "main_investigation": "The Borrowed Glow Test. Parts: two electrolytic capacitors of 4,700 microfarads rated 16 volts or more, one red LED, one resistor of 1,000 ohms, two fresh pencil cells in a holder or taped end to end to give 3 volts, and a few wires with clips. Join the resistor to the LED's longer leg. Part 1, the question of time: touch the capacitor's legs to the cells for 1 second, the striped leg to the minus end, then move the capacitor to the LED and resistor, striped leg to the LED's shorter leg. In a dim room, time the glow until it is too faint to see. Before each new run the child guesses the time and says why. Repeat with charging times of 5 seconds and 20 seconds, three runs each, because one try can be a fluke. The glow should last about the same each time, roughly 10 to 20 seconds, since the capacitor fills in far less than a second. Part 2, the question of size: join the two capacitors side by side, stripe to stripe, charge for 5 seconds and time the glow. It should last about twice as long. Part 3, the One Wire check: empty the capacitor by joining its legs through the resistor for a minute, then touch only one leg to one end of the cells, and test it on the LED. There should be no glow. What changes in each part is one thing only. The LED, resistor, cells and room light stay the same. Backup: if there is no glow at all, check that the LED and the capacitor are the right way round and that the cells are fresh. If the glow is too short to time, use a 2,200 ohm resistor. If only smaller capacitors can be found, join several side by side. Empty the capacitors through the resistor before putting them away.",
   "verify": [
-   "Kleist's date of October 1745, Musschenbroek's of early 1746, Cunaeus's part, and Musschenbroek's 'kingdom of France' remark.",
-   "Nollet's line of about 180 soldiers.",
-   "Gralath joining jars in 1746. Franklin's use of 'battery' in 1749. Volta's word 'condenser' in 1782 and his pile in 1800.",
-   "Franklin's take-apart jar and the later explanation by charge spraying onto the glass surface.",
-   "Faraday 1837 on insulators raising capacitance.",
-   "One coulomb as about 6 billion billion electrons. Charge on 4,700 microfarads at 3 volts as about 0.014 coulombs, which is about 9 followed by 16 zeros electrons.",
-   "Typical Leyden jar capacitance of about one thousandth of a microfarad.",
-   "Insulator thickness in an aluminium electrolytic capacitor being of the order of a thousandth of a millimetre or less.",
-   "Energy figures: 0.021 joules for 4,700 microfarads at 3 volts, 5.4 joules for 120 microfarads at 300 volts, and typical flash values of 100 to 200 microfarads at about 300 volts with a discharge of about a thousandth of a second.",
-   "A pencil (AA) cell holding about 10,000 joules. A 3,000 farad supercapacitor at 2.7 volts holding about 11,000 joules.",
-   "Shanghai supercapacitor buses recharging at stops, and the recharge time.",
-   "Harold Edgerton's electronic flash, 1931.",
-   "Lightning: about a hundred million volts and about a billion joules for a stroke. Air breakdown at about 3 million volts a metre.",
-   "Cell membrane: about 70 thousandths of a volt, about 5 millionths of a millimetre thick, giving about 14 million volts a metre. The brain using about a fifth of resting energy.",
-   "Clarke and others 2013: bees positive, flowers negative, the field changing for a minute or two after a visit. The later hair-bending study of 2016 and Morley and Robert 2018 on spiders.",
-   "Working memory holding each bit as a capacitor with some tens of thousands of electrons, refreshed about every 64 thousandths of a second. 8 gigabytes as about 64 billion bits.",
-   "Defibrillator energies of 150 to 360 joules and pulse length of a few thousandths of a second.",
+   "Musschenbroek's 'kingdom of France' remark. Gralath joining jars in 1746. Franklin's use of 'battery' in 1749. Volta's word 'condenser' in 1782 and his pile in 1800.",
+   "Franklin's take-apart jar and the later explanation by charge spraying onto the glass. Faraday 1837 on insulators raising capacitance.",
+   "Typical Leyden jar capacitance of about one thousandth of a microfarad. Insulator thickness in an electrolytic capacitor being far less than a thousandth of a millimetre.",
+   "Typical flash values of 100 to 200 microfarads at about 300 volts with a discharge of about a thousandth of a second. Defibrillator energies of 150 to 360 joules and a pulse of a few thousandths of a second.",
+   "A pencil (AA) cell holding about 10,000 joules. A 3,000 farad supercapacitor holding about 11,000 joules. Supercapacitors holding roughly a twentieth of the energy of a lithium battery by weight. The Shanghai supercapacitor buses and their recharge time (sources say about 30 seconds to a minute at a stop for the first buses).",
+   "Edgerton's flash photography from the early 1930s. Lightning of about a hundred million volts and about a billion joules for a stroke. Air breakdown at about 3 million volts a metre. The Earth and upper air as a capacitor at about 300,000 volts and the Carnegie curve.",
+   "Cell membrane: about 70 thousandths of a volt across about 5 millionths of a millimetre. The brain using about a fifth of resting energy.",
+   "Clarke and others 2013 on bumblebees, the 2016 hair-bending study, Morley and Robert 2018 on spiders, and the honeybee dance charge claim.",
+   "Working memory holding each bit as a capacitor with some tens of thousands of electrons, refreshed about every 64 thousandths of a second.",
    "Weber's action-at-a-distance view. Hertz finding radio waves in 1887. Feynman's remark on the location of field energy.",
-   "Thales and amber, about 600 BCE. The Sanskrit word trinagrahi or trinamani for amber: confirm with a Sanskrit dictionary.",
-   "Proton to electron mass ratio of about 1,836. Millikan and Fletcher's oil drop work of about 1909 and Fletcher being left off the paper. Dirac 1931.",
-   "The Earth and upper air as a capacitor at about 300,000 volts, and the daily rhythm known as the Carnegie curve.",
-   "Wilhelm König 1938 and the 'Baghdad battery'.",
-   "Supercapacitors holding roughly a twentieth of the energy of a lithium battery by weight.",
-   "Heraclitus fragment 51, Tao Te Ching chapter 11 and Chandogya Upanishad 6.12 as paraphrased.",
-   "That the Borrowed Glow Test gives a glow of about 10 to 20 seconds with a 4,700 microfarad capacitor, a red LED and 1,000 ohms from 3 volts, and that the One Wire check gives no glow."
+   "Thales and amber, about 600 BCE. The Sanskrit word trinagrahi or trinamani for amber: confirm with a Sanskrit dictionary. Millikan's oil drop work of about 1909, Fletcher's part in it, and Dirac 1931.",
+   "Wilhelm König 1938 and the 'Baghdad battery'. Heraclitus fragment 51, Tao Te Ching chapter 11 and Chandogya Upanishad 6.12 as paraphrased.",
+   "That the Borrowed Glow Test gives a glow of about 10 to 20 seconds with a 4,700 microfarad capacitor, a red LED and 1,000 ohms from 3 volts, that the glow times in the project and challenge follow, and that the One Wire check gives no glow. The rubber band ball distances in activity a1."
   ],
   "flashcard_words": [
    "electric charge",
