@@ -1,7 +1,7 @@
 [
  {
   "id": "minibook",
-  "name": "A book from one sheet",
+  "name": "Fold a small book from one sheet",
   "level": 1,
   "topics": [
    "sci.making-things",
@@ -13,9 +13,9 @@
    "fold",
    "halves"
   ],
-  "idea": "A book is folded paper that is read in a fixed order. One sheet, three folds and one cut make eight pages.",
-  "need": "one sheet of plain paper, scissors, a pencil, colours",
-  "about": "No glue, no staples, no thread. One sheet of paper becomes a real small book with a cover and six pages inside, ready for your first story.",
+  "idea": "A book is paper that is read in a fixed order. One sheet, folds and one cut make a small book of eight pages.",
+  "need": "one sheet of plain paper (a used sheet is fine, use the clean side), scissors, a pencil, colours",
+  "about": "You will fold one sheet of paper into a small book with a front cover, six pages inside and a back cover. You need no glue, no staples and no thread. Then you can fill it with your own story. It takes about ten minutes.",
   "cover": {
    "k": "draw",
    "w": 180,
@@ -45,14 +45,61 @@
   },
   "steps": [
    {
-    "t": "Fold the sheet in half the long way, press the crease, and open it. Fold it in half the short way, and then in half the short way once more. Open it all out: you should see eight boxes."
-   },
-   {
-    "t": "Fold the sheet in half the short way once. Cut from the folded edge along the middle crease, as far as the next crease only.",
+    "t": "Lay the sheet flat, with the long side towards you. Fold it in half, top edge to bottom edge. Press the crease with your thumbnail. Open it again.",
     "pic": {
      "k": "draw",
      "w": 190,
-     "h": 90,
+     "h": 96,
+     "items": [
+      [
+       "paper",
+       "M15 10h160v70h-160Z"
+      ],
+      [
+       "fold",
+       "M15 45H175"
+      ]
+     ],
+     "text": [
+      [
+       95,
+       92,
+       "fold 1: top to bottom"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Fold it in half the other way, left edge to right edge. Press and open. Now fold each half in half again, and open. You should see 8 boxes. Count them.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 96,
+     "items": [
+      [
+       "paper",
+       "M15 10h160v70h-160Z"
+      ],
+      [
+       "fold",
+       "M55 10V80M95 10V80M135 10V80M15 45H175"
+      ]
+     ],
+     "text": [
+      [
+       95,
+       92,
+       "3 more creases: 8 boxes"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Fold the sheet in half, left edge to right edge. Now cut along the middle line, starting at the folded edge. Stop at the next crease. Cut only that one short line.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 96,
      "items": [
       [
        "paper",
@@ -70,40 +117,76 @@
      "text": [
       [
        95,
-       90,
+       92,
        "cut only the red line"
       ]
      ]
     }
    },
    {
-    "t": "Open the sheet, and fold it in half the long way. Hold the two ends and push them towards each other: the cut opens into a diamond. Keep pushing until the pages meet in a cross."
+    "t": "Open the sheet flat. Fold it in half, top edge to bottom edge, so the cut is on the fold. Hold both ends with your hands. Push them towards each other. The cut opens into a diamond. Keep pushing until the pages meet in a cross.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 96,
+     "items": [
+      [
+       "paper",
+       "M20 45L50 15L80 45L50 75Z"
+      ],
+      [
+       "paper",
+       "M125 10h20v25h25v20h-25v25h-20v-25h-25v-20h25Z"
+      ]
+     ],
+     "text": [
+      [
+       50,
+       92,
+       "a diamond"
+      ],
+      [
+       135,
+       92,
+       "a cross"
+      ]
+     ]
+    }
    },
    {
-    "t": "Fold the pages round into a book and press hard. Count: a front cover, six pages inside, a back cover."
+    "t": "Fold the four pages round, like a fan closing, and press the book flat. Count the pages.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "1 front cover",
+      "2 to 7: six pages inside",
+      "8 back cover"
+     ],
+     "wide": 1
+    }
    },
    {
-    "t": "Write the title and your name on the cover. Fill the six pages with one small story or one idea each: six animals, six things I love, my day.",
+    "t": "Write the title and your name on the front cover. Use pages 2 to 7 for a small story or six things you love, one on each page. Write 'The End' on the back.",
     "pic": {
      "k": "cards",
      "c": [
       "cover: title and my name",
-      "pages 1 to 6: a picture, a few words",
+      "pages 2 to 7: picture and words",
       "back cover: The End"
      ],
      "wide": 1
     }
    }
   ],
-  "after": "Unfold a finished book. Which pages are upside down on the flat sheet? Why? Could you plan a sheet so that it prints as a book? Make three books and you have a library. Give one away."
+  "after": "You can now fold one sheet into a book. Unfold it and look: some pages are upside down on the flat sheet. Why must they be? Try this next: make three books and give one away. Here is a question to think about: how would you plan a flat sheet so that every page prints the right way up?"
  },
  {
   "id": "nowords",
-  "name": "A story with no words",
+  "name": "Tell a story in six pictures",
   "level": 1,
-  "idea": "A story has a beginning, a problem and an ending. Pictures alone can tell all three.",
-  "need": "paper, a pencil, colours, someone to read your story back to you",
-  "about": "Long before most people could read, stories were told in pictures. The patua painters of Bengal still unroll a painted scroll, picture by picture, while they sing its story. Tell a story in six pictures and no words at all.",
+  "idea": "A story has a beginning, a problem and an ending. Pictures alone can show all three.",
+  "need": "one sheet of paper, a pencil, colours, someone to look at your story afterwards",
+  "about": "You will draw a whole story in six pictures, with no words. Long before most people read, stories were told in pictures. The patua painters of Bengal still unroll a painted scroll and sing its story, picture by picture. You will find out whether a stranger can read your pictures.",
   "cover": {
    "k": "draw",
    "w": 190,
@@ -142,94 +225,340 @@
   },
   "steps": [
    {
-    "t": "Think of someone, and something they want: a puppy who wants the ball on the shelf, a girl who wants to fly a kite on a day with no wind."
+    "t": "Think of a main character and one thing they want. Write one line on scrap paper. Example: 'A puppy wants the ball on the high shelf.'",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Who: a puppy",
+      "Wants: the ball on the shelf",
+      "Problem: the shelf is too high"
+     ],
+     "wide": 1
+    }
    },
    {
-    "t": "Draw six boxes. In the first, show who it is and where. In the second, show what they want.",
+    "t": "Take your sheet. Draw six boxes on it, three across and two down. Make each box about as big as your palm. Write 1 to 6 in the corners.",
     "pic": {
      "k": "draw",
-     "w": 200,
-     "h": 80,
+     "w": 204,
+     "h": 100,
      "items": [
       [
        "paper",
-       "M10.0 10h23.3v50h-23.3Z"
+       "M10 6h56v40h-56Z"
       ],
       [
        "paper",
-       "M41.3 10h23.3v50h-23.3Z"
+       "M74 6h56v40h-56Z"
       ],
       [
        "paper",
-       "M72.7 10h23.3v50h-23.3Z"
+       "M138 6h56v40h-56Z"
       ],
       [
        "paper",
-       "M104.0 10h23.3v50h-23.3Z"
+       "M10 54h56v40h-56Z"
       ],
       [
        "paper",
-       "M135.3 10h23.3v50h-23.3Z"
+       "M74 54h56v40h-56Z"
       ],
       [
        "paper",
-       "M166.7 10h23.3v50h-23.3Z"
+       "M138 54h56v40h-56Z"
       ]
      ],
      "text": [
       [
-       21.7,
-       74,
-       "who"
+       38,
+       40,
+       "1"
       ],
       [
-       53.0,
-       74,
-       "want"
+       102,
+       40,
+       "2"
       ],
       [
-       84.3,
-       74,
-       "try"
+       166,
+       40,
+       "3"
       ],
       [
-       115.7,
-       74,
-       "oh no"
+       38,
+       88,
+       "4"
       ],
       [
-       147.0,
-       74,
-       "idea"
+       102,
+       88,
+       "5"
       ],
       [
-       178.3,
-       74,
-       "end"
+       166,
+       88,
+       "6"
       ]
      ]
     }
    },
    {
-    "t": "In the third and fourth boxes, things go wrong. In the fifth, an idea or a helper arrives. In the sixth, the ending."
-   },
-   {
-    "t": "Use no words. Show feelings on faces, and show movement with the whole body."
-   },
-   {
-    "t": "Give your pictures to someone and ask them to tell the story aloud. Do not help. Where did they tell it differently from what you meant?",
+    "t": "Draw box 1: who it is, and where they are. Draw box 2: what they want, and the thing they want, in the same picture. Draw simply. Stick figures are fine.",
     "pic": {
      "k": "cards",
      "c": [
-      "They understood: ___",
-      "They missed: ___",
-      "The picture I will change: ___"
+      "Box 1: who and where",
+      "Box 2: who, and what they want"
      ],
      "wide": 1
     }
+   },
+   {
+    "t": "Draw box 3: they try, and it does not work. Draw box 4: it gets worse, or they feel sad. Show the feeling on the face and in how the body is held.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Box 3: they try, and it fails",
+      "Box 4: it gets worse, or sad"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Draw box 5: an idea, or a helper, arrives. Draw box 6: the ending. Use no words and no letters anywhere. Here is the whole puppy story drawn small.",
+    "pic": {
+     "k": "draw",
+     "w": 204,
+     "h": 102,
+     "items": [
+      [
+       "paper",
+       "M10 6h56v40h-56Z"
+      ],
+      [
+       "paper",
+       "M74 6h56v40h-56Z"
+      ],
+      [
+       "paper",
+       "M138 6h56v40h-56Z"
+      ],
+      [
+       "paper",
+       "M10 54h56v40h-56Z"
+      ],
+      [
+       "paper",
+       "M74 54h56v40h-56Z"
+      ],
+      [
+       "paper",
+       "M138 54h56v40h-56Z"
+      ],
+      [
+       "dark",
+       "M18 28h16v8h-16Z"
+      ],
+      [
+       "dark",
+       "M32 25a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+      ],
+      [
+       "dark",
+       "M35 21l-3 -4l6 2Z"
+      ],
+      [
+       "dark",
+       "M20 36h3v6h-3Z"
+      ],
+      [
+       "dark",
+       "M29 36h3v6h-3Z"
+      ],
+      [
+       "cut",
+       "M18 30l-5 -6"
+      ],
+      [
+       "cut",
+       "M14 42H62"
+      ],
+      [
+       "dark",
+       "M82 28h16v8h-16Z"
+      ],
+      [
+       "dark",
+       "M96 25a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+      ],
+      [
+       "dark",
+       "M99 21l-3 -4l6 2Z"
+      ],
+      [
+       "dark",
+       "M84 36h3v6h-3Z"
+      ],
+      [
+       "dark",
+       "M93 36h3v6h-3Z"
+      ],
+      [
+       "cut",
+       "M82 30l-5 -6"
+      ],
+      [
+       "cut",
+       "M102 22H126"
+      ],
+      [
+       "fill",
+       "M110.5 18a3.5 3.5 0 1 0 7.0 0a3.5 3.5 0 1 0 -7.0 0"
+      ],
+      [
+       "thin",
+       "M103 23L111 19"
+      ],
+      [
+       "dark",
+       "M148 20h16v8h-16Z"
+      ],
+      [
+       "dark",
+       "M162 17a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+      ],
+      [
+       "dark",
+       "M165 13l-3 -4l6 2Z"
+      ],
+      [
+       "dark",
+       "M150 28h3v6h-3Z"
+      ],
+      [
+       "dark",
+       "M159 28h3v6h-3Z"
+      ],
+      [
+       "cut",
+       "M148 22l-5 -6"
+      ],
+      [
+       "cut",
+       "M166 22H190"
+      ],
+      [
+       "fill",
+       "M174.5 18a3.5 3.5 0 1 0 7.0 0a3.5 3.5 0 1 0 -7.0 0"
+      ],
+      [
+       "dark",
+       "M18 76h16v8h-16Z"
+      ],
+      [
+       "dark",
+       "M32 79a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+      ],
+      [
+       "dark",
+       "M35 75l-3 -4l6 2Z"
+      ],
+      [
+       "dark",
+       "M20 84h3v6h-3Z"
+      ],
+      [
+       "dark",
+       "M29 84h3v6h-3Z"
+      ],
+      [
+       "cut",
+       "M18 78l-5 -6"
+      ],
+      [
+       "cut",
+       "M38 70H62"
+      ],
+      [
+       "fill",
+       "M46.5 66a3.5 3.5 0 1 0 7.0 0a3.5 3.5 0 1 0 -7.0 0"
+      ],
+      [
+       "cut",
+       "M14 90H62"
+      ],
+      [
+       "cut",
+       "M80 68a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ],
+      [
+       "cut",
+       "M84 72V84M84 84l-3 6M84 84l3 6M84 76l8 -2"
+      ],
+      [
+       "paper",
+       "M96 82h12v8h-12Z"
+      ],
+      [
+       "cut",
+       "M102 70H126"
+      ],
+      [
+       "fill",
+       "M110.5 66a3.5 3.5 0 1 0 7.0 0a3.5 3.5 0 1 0 -7.0 0"
+      ],
+      [
+       "dark",
+       "M146 76h16v8h-16Z"
+      ],
+      [
+       "dark",
+       "M160 73a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+      ],
+      [
+       "dark",
+       "M163 69l-3 -4l6 2Z"
+      ],
+      [
+       "dark",
+       "M148 84h3v6h-3Z"
+      ],
+      [
+       "dark",
+       "M157 84h3v6h-3Z"
+      ],
+      [
+       "cut",
+       "M146 78l-5 -6"
+      ],
+      [
+       "fill",
+       "M170.5 85a3.5 3.5 0 1 0 7.0 0a3.5 3.5 0 1 0 -7.0 0"
+      ],
+      [
+       "cut",
+       "M142 90H190"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Cover the page with your hand, then give it to someone. Ask them to tell the story out loud. Do not help them. Count how many boxes they read the way you meant. Write it down.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "They understood boxes: ___ of 6",
+      "They missed: ___",
+      "The box I will draw again: ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Pick the one box they missed. Draw it again on a new piece of paper, bigger, with fewer things in it. Show it to the same person. Do they get it now?"
    }
   ],
-  "after": "Which picture did your reader find hardest to read? What would make it clearer: a bigger face, fewer things, a closer view? Can the same six pictures tell two different stories? Ask a second person and see.",
+  "after": "You can now tell a whole story with pictures only. Next, make the same six pictures tell a different story. Change only one or two boxes. Here is a question to think about: which picture was hardest to read, and what would make it clearer, a bigger face, fewer things, or a closer view?",
   "topics": [
    "sci.me-and-others",
    "sci.mind",
@@ -243,11 +572,11 @@
  },
  {
   "id": "strip",
-  "name": "A three-panel comic",
+  "name": "Draw a three-panel comic",
   "level": 2,
-  "idea": "A comic is read in a fixed order: left to right, top to bottom. The gap between two panels is where the reader's own mind makes the action happen.",
-  "need": "paper, a ruler, a pencil, a black pen",
-  "about": "Three boxes are enough for a joke: set it up, build it, turn it. Newspaper comic strips have worked this way for more than a hundred years. Draw your first.",
+  "idea": "A comic is read in a fixed order: left to right, then top to bottom. Between two panels, the reader's own mind makes the action happen.",
+  "need": "one sheet of paper, a ruler, a pencil, a rubber, a black pen",
+  "about": "You will draw a three-panel comic with a joke in it. A panel is one box of a comic. Three panels are enough for a joke: set it up, build it, turn it. Newspaper comic strips have worked this way for more than a hundred years.",
   "cover": {
    "k": "draw",
    "w": 190,
@@ -286,10 +615,41 @@
   },
   "steps": [
    {
-    "t": "Rule three boxes in a row, the same size. These are panels. The white space between them is called the gutter."
+    "t": "Use the ruler. Draw three boxes in a row on the paper. Make each box 6 cm wide and 6 cm tall, with a gap of 1 cm between them. Each box is called a panel. The gap is called the gutter.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 96,
+     "items": [
+      [
+       "paper",
+       "M10 10h51.3v50h-51.3Z"
+      ],
+      [
+       "paper",
+       "M69.3 10h51.3v50h-51.3Z"
+      ],
+      [
+       "paper",
+       "M128.7 10h51.3v50h-51.3Z"
+      ]
+     ],
+     "text": [
+      [
+       35.7,
+       74,
+       "panel"
+      ],
+      [
+       65,
+       92,
+       "gutter"
+      ]
+     ]
+    }
    },
    {
-    "t": "Plan the joke in three beats: something ordinary, something that builds, and a surprise. Write the three beats in words first.",
+    "t": "Plan the joke in three beats. Beat 1: something ordinary. Beat 2: something that builds. Beat 3: a surprise. Write the three beats in words on scrap paper first.",
     "pic": {
      "k": "cards",
      "c": [
@@ -301,11 +661,11 @@
     }
    },
    {
-    "t": "Write the words before you draw. Speech goes in a balloon with a tail that points at the speaker's mouth. Thoughts go in a cloud with small bubbles.",
+    "t": "Write the words before you draw. In each panel, pencil the words at the top, in capital letters. Draw a balloon around the words. A speech balloon has a small tail that points to the mouth of whoever speaks. A thought cloud has small bubbles leading to the head.",
     "pic": {
      "k": "draw",
      "w": 180,
-     "h": 90,
+     "h": 96,
      "items": [
       [
        "paper",
@@ -321,7 +681,7 @@
       ],
       [
        "cut",
-       "M101.5 66a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+       "M103.5 66a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
       ]
      ],
      "text": [
@@ -336,32 +696,177 @@
        "thought"
       ],
       [
-       52,
-       78,
+       60,
+       90,
        "tail points to the mouth"
       ]
      ]
     }
    },
    {
-    "t": "In each panel, put the balloon of the one who speaks first at the top left: readers read balloons in the same order as panels."
+    "t": "If two people speak, put the balloon of whoever speaks first at the top left. Readers read balloons in the same order as panels: left to right, top to bottom.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M10 10h51.3v50h-51.3Z"
+      ],
+      [
+       "paper",
+       "M69.3 10h51.3v50h-51.3Z"
+      ],
+      [
+       "paper",
+       "M128.7 10h51.3v50h-51.3Z"
+      ]
+     ],
+     "text": [
+      [
+       35.7,
+       38,
+       "1"
+      ],
+      [
+       95,
+       38,
+       "2"
+      ],
+      [
+       154.3,
+       38,
+       "3"
+      ],
+      [
+       95,
+       76,
+       "read in this order"
+      ]
+     ]
+    }
    },
    {
-    "t": "Draw the pictures around the words. Keep them simple: stick figures are fine. Go over the pencil in pen and rub out the pencil."
+    "t": "Now draw the pictures below and around the words. Stick figures are fine. Keep each picture simple. Here is the cat and fish joke, drawn small.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M10 10h51.3v50h-51.3Z"
+      ],
+      [
+       "paper",
+       "M69.3 10h51.3v50h-51.3Z"
+      ],
+      [
+       "paper",
+       "M128.7 10h51.3v50h-51.3Z"
+      ],
+      [
+       "cut",
+       "M17 36a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+      ],
+      [
+       "cut",
+       "M18 32l-1 -4l4 2M26 32l1 -4l-4 2"
+      ],
+      [
+       "cut",
+       "M18 41h8v8h-8Z"
+      ],
+      [
+       "cut",
+       "M14 54H55"
+      ],
+      [
+       "paper",
+       "M38 44h14v10h-14Z"
+      ],
+      [
+       "cut",
+       "M41 49a4 2 0 1 0 8 0a4 2 0 1 0 -8 0"
+      ],
+      [
+       "cut",
+       "M83 26a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+      ],
+      [
+       "cut",
+       "M84 22l-1 -4l4 2M92 22l1 -4l-4 2"
+      ],
+      [
+       "cut",
+       "M84 31h8v8h-8Z"
+      ],
+      [
+       "cut",
+       "M75 54H115M80 34H100"
+      ],
+      [
+       "paper",
+       "M100 44h14v10h-14Z"
+      ],
+      [
+       "cut",
+       "M103 49a4 2 0 1 0 8 0a4 2 0 1 0 -8 0"
+      ],
+      [
+       "paper",
+       "M143 40h14v10h-14Z"
+      ],
+      [
+       "cut",
+       "M146 45a4 2 0 1 0 8 0a4 2 0 1 0 -8 0"
+      ],
+      [
+       "cut",
+       "M158.7 20V48"
+      ],
+      [
+       "paper",
+       "M153.7 14h22v10h-22Z"
+      ]
+     ],
+     "text": [
+      [
+       35.7,
+       76,
+       "1 looks"
+      ],
+      [
+       95,
+       76,
+       "2 climbs"
+      ],
+      [
+       154.3,
+       76,
+       "3 the sign"
+      ]
+     ]
+    }
    },
    {
-    "t": "Show the strip to three people without explaining. Did they laugh, or at least smile, at panel three?",
+    "t": "Go over the pencil lines in black pen. Wait a minute for the ink to dry. Rub out the pencil."
+   },
+   {
+    "t": "Show your comic to three people, without explaining. Watch their faces at panel 3. Did they laugh, or at least smile? Write down what happened.",
     "pic": {
      "k": "cards",
      "c": [
-      "Laughed: ___ of 3",
-      "They did not get: ___"
+      "Laughed or smiled: ___ of 3",
+      "They did not get: ___",
+      "What I will change: ___"
      ],
      "wide": 1
     }
    }
   ],
-  "after": "What happened between panel two and panel three? You did not draw it, and yet your reader saw it. Draw the same joke in two panels, then in five. Which is funniest? Find a comic strip in a newspaper and count its beats.",
+  "after": "You can now draw a comic and plan its joke. Next, find a comic strip in a newspaper or magazine and count its beats. Here is a question to think about: what happened between panel 2 and panel 3? You did not draw it, and yet your reader saw it. Then draw the same joke in two panels, and in five. Which is funniest?",
   "topics": [
    "sci.me-and-others",
    "sci.mind",
@@ -375,7 +880,7 @@
  },
  {
   "id": "faces",
-  "name": "Faces and feelings",
+  "name": "Draw six faces for six feelings",
   "level": 2,
   "topics": [
    "sci.me-and-others",
@@ -386,9 +891,9 @@
    "feeling",
    "face"
   ],
-  "idea": "Readers read a character's feelings from the eyebrows and the mouth first, and from the body second. A few lines are enough.",
-  "need": "paper, a pencil, a small mirror",
-  "about": "Two dots and a line can be happy, sad, furious or frightened. Comic artists keep a sheet of their character's faces beside them as they draw. Make yours.",
+  "idea": "We read a feeling mostly from the eyebrows and the mouth, and then from the body. A few lines are enough.",
+  "need": "paper, a pencil, a rubber, a small mirror (or a shiny steel plate)",
+  "about": "You will draw one face six times, and change only the eyebrows and the mouth each time. Two dots and a line can look glad, sad, cross or scared. Comic artists keep a sheet of their character's faces beside them as they draw. You will make that sheet.",
   "cover": {
    "k": "draw",
    "w": 200,
@@ -475,11 +980,100 @@
   },
   "steps": [
    {
-    "t": "Draw six circles. Give each two dots for eyes. Now change only the eyebrows and the mouth to make six feelings: glad, sad, cross, scared, surprised, sleepy.",
+    "t": "Take your paper. Draw six circles, two rows of three. Make each circle as wide as three fingers. In each circle, draw two small dots for eyes. Leave out the nose, the eyebrows and the mouth.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 108,
+     "items": [
+      [
+       "cut",
+       "M16 26a14 14 0 1 0 28 0a14 14 0 1 0 -28 0"
+      ],
+      [
+       "dark",
+       "M23.7 24a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0 -2.6 0"
+      ],
+      [
+       "dark",
+       "M33.7 24a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0 -2.6 0"
+      ],
+      [
+       "cut",
+       "M81 26a14 14 0 1 0 28 0a14 14 0 1 0 -28 0"
+      ],
+      [
+       "dark",
+       "M88.7 24a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0 -2.6 0"
+      ],
+      [
+       "dark",
+       "M98.7 24a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0 -2.6 0"
+      ],
+      [
+       "cut",
+       "M146 26a14 14 0 1 0 28 0a14 14 0 1 0 -28 0"
+      ],
+      [
+       "dark",
+       "M153.7 24a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0 -2.6 0"
+      ],
+      [
+       "dark",
+       "M163.7 24a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0 -2.6 0"
+      ],
+      [
+       "cut",
+       "M16 70a14 14 0 1 0 28 0a14 14 0 1 0 -28 0"
+      ],
+      [
+       "dark",
+       "M23.7 68a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0 -2.6 0"
+      ],
+      [
+       "dark",
+       "M33.7 68a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0 -2.6 0"
+      ],
+      [
+       "cut",
+       "M81 70a14 14 0 1 0 28 0a14 14 0 1 0 -28 0"
+      ],
+      [
+       "dark",
+       "M88.7 68a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0 -2.6 0"
+      ],
+      [
+       "dark",
+       "M98.7 68a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0 -2.6 0"
+      ],
+      [
+       "cut",
+       "M146 70a14 14 0 1 0 28 0a14 14 0 1 0 -28 0"
+      ],
+      [
+       "dark",
+       "M153.7 68a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0 -2.6 0"
+      ],
+      [
+       "dark",
+       "M163.7 68a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0 -2.6 0"
+      ]
+     ],
+     "text": [
+      [
+       95,
+       102,
+       "six circles, two dots each"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Make three feelings with only eyebrows and a mouth. Glad: both eyebrows high and level, mouth curving up. Sad: eyebrows slope up towards the middle, mouth curving down. Cross: eyebrows slope down towards the middle, mouth flat. Write the feeling under each face.",
     "pic": {
      "k": "draw",
      "w": 200,
-     "h": 80,
+     "h": 86,
      "items": [
       [
        "cut",
@@ -487,19 +1081,19 @@
       ],
       [
        "dark",
-       "M28.4 33a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+       "M27.4 33.0a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
       ],
       [
        "dark",
-       "M40.4 33a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+       "M41.4 33.0a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
       ],
       [
        "cut",
-       "M25 25L33 25M39 25L47 25"
+       "M25.0 25.0L33.0 25.0M39.0 25.0L47.0 25.0"
       ],
       [
        "cut",
-       "M29 44Q36 52 43 44"
+       "M29.0 44.0Q36.0 52.0 43.0 44.0"
       ],
       [
        "cut",
@@ -507,19 +1101,19 @@
       ],
       [
        "dark",
-       "M92.4 33a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+       "M91.4 33.0a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
       ],
       [
        "dark",
-       "M104.4 33a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+       "M105.4 33.0a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
       ],
       [
        "cut",
-       "M89 28L97 23M103 23L111 28"
+       "M89.0 28.0L97.0 23.0M103.0 23.0L111.0 28.0"
       ],
       [
        "cut",
-       "M93 44Q100 38 107 44"
+       "M93.0 46.0Q100.0 39.0 107.0 46.0"
       ],
       [
        "cut",
@@ -527,71 +1121,301 @@
       ],
       [
        "dark",
-       "M156.4 33a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+       "M155.4 33.0a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
       ],
       [
        "dark",
-       "M168.4 33a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+       "M169.4 33.0a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
       ],
       [
        "cut",
-       "M153 22L161 28M167 28L175 22"
+       "M153.0 22.0L161.0 28.0M167.0 28.0L175.0 22.0"
       ],
       [
        "cut",
-       "M157 44Q164 41 171 44"
+       "M157.0 45.0Q164.0 42.0 171.0 45.0"
       ]
      ],
      "text": [
       [
        36,
-       72,
+       78,
        "glad"
       ],
       [
        100,
-       72,
+       78,
        "sad"
       ],
       [
        164,
-       72,
+       78,
        "cross"
       ]
      ]
     }
    },
    {
-    "t": "Check each face in a mirror: make the feeling yourself and look at your own eyebrows and mouth. Fix your drawings."
+    "t": "Make the other three. Scared: eyebrows very high, eyes wide open, mouth wobbly. Surprised: eyebrows high and round, mouth a small round O. Sleepy: eyes shut as curved lines, mouth a short flat line. Write the feeling under each face.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 86,
+     "items": [
+      [
+       "cut",
+       "M18 36a18 18 0 1 0 36 0a18 18 0 1 0 -36 0"
+      ],
+      [
+       "cut",
+       "M25.8 33.0a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0"
+      ],
+      [
+       "dark",
+       "M27.8 33.0a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0 -2.4 0"
+      ],
+      [
+       "cut",
+       "M39.8 33.0a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0"
+      ],
+      [
+       "dark",
+       "M41.8 33.0a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0 -2.4 0"
+      ],
+      [
+       "cut",
+       "M25.0 24.0L33.0 19.0M39.0 19.0L47.0 24.0"
+      ],
+      [
+       "cut",
+       "M30.0 45.0Q33.0 42.0 36.0 45.0Q39.0 48.0 42.0 45.0"
+      ],
+      [
+       "cut",
+       "M82 36a18 18 0 1 0 36 0a18 18 0 1 0 -36 0"
+      ],
+      [
+       "cut",
+       "M89.8 33.0a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0"
+      ],
+      [
+       "dark",
+       "M91.8 33.0a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0 -2.4 0"
+      ],
+      [
+       "cut",
+       "M103.8 33.0a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0"
+      ],
+      [
+       "dark",
+       "M105.8 33.0a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0 -2.4 0"
+      ],
+      [
+       "cut",
+       "M89.0 24.0Q93.0 18.0 97.0 24.0M103.0 24.0Q107.0 18.0 111.0 24.0"
+      ],
+      [
+       "cut",
+       "M96.5 46.0a3.5 3.5 0 1 0 7.0 0a3.5 3.5 0 1 0 -7.0 0"
+      ],
+      [
+       "cut",
+       "M146 36a18 18 0 1 0 36 0a18 18 0 1 0 -36 0"
+      ],
+      [
+       "cut",
+       "M154.0 33.0Q157.0 36.0 160.0 33.0M168.0 33.0Q171.0 36.0 174.0 33.0"
+      ],
+      [
+       "cut",
+       "M161.0 45.0L167.0 45.0"
+      ]
+     ],
+     "text": [
+      [
+       36,
+       78,
+       "scared"
+      ],
+      [
+       100,
+       78,
+       "surprised"
+      ],
+      [
+       164,
+       78,
+       "sleepy"
+      ]
+     ]
+    }
    },
    {
-    "t": "Show the six faces to someone and ask them to name each feeling. Which ones did they get wrong?",
+    "t": "Hold up the mirror. Make each feeling with your own face. Look at your eyebrows and your mouth. Does your drawing match your face? Fix any face that does not."
+   },
+   {
+    "t": "Show the six faces to someone. Cover the words under them. Ask them to name each feeling. Write down which ones they got wrong.",
     "pic": {
      "k": "cards",
      "c": [
-      "glad: eyebrows ___, mouth ___",
-      "scared: eyebrows ___, mouth ___",
-      "The one people mixed up: ___"
+      "Faces they named right: ___ of 6",
+      "The two they mixed up: ___",
+      "Eyebrows I will change: ___"
      ],
      "wide": 1
     }
    },
    {
-    "t": "Now the body. Draw a stick figure standing. Then draw the same figure glad, sad, cross and scared, using only the lean of the back and the place of the arms."
+    "t": "Now the body. Draw a stick figure standing. Then draw the same figure four times, glad, sad, cross and scared. Change only the lean of the back and where the arms go. Give each a face.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 100,
+     "items": [
+      [
+       "cut",
+       "M18 18a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
+      ],
+      [
+       "dark",
+       "M22 17a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"
+      ],
+      [
+       "dark",
+       "M26 17a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"
+      ],
+      [
+       "cut",
+       "M25 25L25 56"
+      ],
+      [
+       "cut",
+       "M25 32L11 18M25 32L39 18"
+      ],
+      [
+       "cut",
+       "M25 56L19 76M25 56L31 76"
+      ],
+      [
+       "cut",
+       "M74 24a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
+      ],
+      [
+       "dark",
+       "M78 23a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"
+      ],
+      [
+       "dark",
+       "M82 23a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"
+      ],
+      [
+       "cut",
+       "M80 31L75 56"
+      ],
+      [
+       "cut",
+       "M80 36L84 54"
+      ],
+      [
+       "cut",
+       "M75 56L70 76M75 56L80 76"
+      ],
+      [
+       "cut",
+       "M122 20a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
+      ],
+      [
+       "dark",
+       "M126 19a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"
+      ],
+      [
+       "dark",
+       "M130 19a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"
+      ],
+      [
+       "cut",
+       "M128 27L125 56"
+      ],
+      [
+       "cut",
+       "M128 34L116 40L122 48M128 34L142 40L134 48"
+      ],
+      [
+       "cut",
+       "M125 56L117 76M125 56L133 76"
+      ],
+      [
+       "cut",
+       "M162 20a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
+      ],
+      [
+       "dark",
+       "M166 19a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"
+      ],
+      [
+       "dark",
+       "M170 19a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"
+      ],
+      [
+       "cut",
+       "M170 27L175 56"
+      ],
+      [
+       "cut",
+       "M170 34L184 34L184 24"
+      ],
+      [
+       "cut",
+       "M175 56L171 76M175 56L183 76"
+      ]
+     ],
+     "text": [
+      [
+       25,
+       94,
+       "glad"
+      ],
+      [
+       75,
+       94,
+       "sad"
+      ],
+      [
+       125,
+       94,
+       "cross"
+      ],
+      [
+       175,
+       94,
+       "scared"
+      ]
+     ]
+    }
    },
    {
-    "t": "Put face and body together for one character, in four feelings. Keep this sheet: you will use it for every story."
+    "t": "Pick one character. Draw it four times on one sheet, in four feelings, with the face and the body together. Keep this sheet. You will use it for every story.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "my character, glad",
+      "my character, sad",
+      "my character, cross",
+      "my character, scared"
+     ],
+     "wide": 1
+    }
    }
   ],
-  "after": "Which matters more for showing a feeling, the face or the body? Cover each in turn and test. Do people everywhere read these faces the same way? Scientists still argue about that. How do animals show feelings without eyebrows: a dog, a cat, a crow?"
+  "after": "You can now show six feelings with a few lines, in the face and in the body. Next, cover the face and test whether the body alone shows the feeling. Then cover the body and test the face. Here is a question to think about: do people everywhere read these faces in the same way? Scientists still argue about that. How do non-human animals show feelings without eyebrows? Watch a dog, a cat or a crow and see."
  },
  {
   "id": "character",
-  "name": "A character people remember",
+  "name": "Design your own comic character",
   "level": 3,
-  "idea": "A strong character can be recognised from its outline alone, and wants something. The shapes it is built from tell the reader what it is like before it speaks.",
-  "need": "paper, a pencil, a black pen or dark crayon",
-  "about": "Think of a character you love from a comic or a picture book. You would know them from their shadow. Design a character of your own who is that easy to know.",
+  "idea": "Many artists build a character from a few simple shapes, so that readers know the character at once, even as a plain black outline. Shapes only hint at what a character is like. The reader learns the rest from what the character wants.",
+  "need": "paper, a pencil, a rubber, a black pen or dark crayon, a ruler, a red pencil or crayon",
+  "about": "You will design a character of your own and draw her, him or them from the front, the side and the back. Then you will test the design: fill it in solid black and see whether someone can still tell who it is. Comic and picture-book artists do this so that readers know their characters at once. A set of drawings like this is called a model sheet.",
   "cover": {
    "k": "draw",
    "w": 180,
@@ -630,110 +1454,458 @@
   },
   "steps": [
    {
-    "t": "Draw the same simple character three times: once built from circles, once from squares, once from triangles. Which looks friendly? Which strong and steady? Which sharp or sly?",
+    "t": "Draw the same simple character three times on one page. Make each about 5 cm tall. Build the first only from circles. Build the second only from squares. Build the third only from triangles. Under each, write the word that fits best: friendly, steady or sharp. Artists often use circles for gentle characters, squares for steady ones and triangles for sharp or sly ones. It is a habit, not a rule.",
     "pic": {
      "k": "draw",
-     "w": 180,
-     "h": 90,
+     "w": 190,
+     "h": 80,
      "items": [
       [
        "cut",
-       "M14 40a22 22 0 1 0 44 0a22 22 0 1 0 -44 0"
+       "M27 22a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
       ],
       [
        "cut",
-       "M74 18h40v44h-40Z"
+       "M24 44a12 12 0 1 0 24 0a12 12 0 1 0 -24 0"
       ],
       [
        "cut",
-       "M150 16L174 62H126Z"
+       "M84 14h16v16h-16Z"
+      ],
+      [
+       "cut",
+       "M80 30h24v24h-24Z"
+      ],
+      [
+       "cut",
+       "M150 12L158 28H142Z"
+      ],
+      [
+       "cut",
+       "M150 26L164 56H136Z"
       ]
      ],
      "text": [
       [
        36,
-       80,
+       74,
        "circles"
       ],
       [
        94,
-       80,
+       74,
        "squares"
       ],
       [
        150,
-       80,
+       74,
        "triangles"
       ]
      ]
     }
    },
    {
-    "t": "Decide who your character is. Any being will do: a child, a street dog, a banyan tree, a pressure cooker. Fill in the sheet.",
+    "t": "Now decide who your character is. Any being will do: a child, a street dog, a crow, a banyan tree. Copy the five lines below onto a clean page and fill each in with a few words. Here is an example for Tara, a girl.",
     "pic": {
      "k": "cards",
      "c": [
-      "Name: ___",
-      "Wants more than anything: ___",
-      "Is afraid of: ___",
-      "Is good at: ___   Is bad at: ___"
+      "Name: Tara, a girl",
+      "Wants most: to fly the highest kite",
+      "Is afraid of: the dark stairs",
+      "Is good at: climbing",
+      "Is bad at: waiting"
      ],
      "wide": 1
     }
    },
    {
-    "t": "Choose the main shape to match. Give the character one thing nobody else has: a huge scarf, one bent ear, a hat that is too big."
-   },
-   {
-    "t": "Do the outline test. Fill your character in solid black. Can someone still tell who it is and what it is doing? If not, change the pose or the one special thing.",
+    "t": "Read your five lines again. Choose the main shape that fits: circles, squares or triangles. On a new page, use pencil to draw your character in the middle, about 8 cm tall. Build the head and the body from that shape. Tara is gentle, so she is built from circles.",
     "pic": {
      "k": "draw",
-     "w": 180,
+     "w": 190,
      "h": 90,
      "items": [
       [
-       "dark",
-       "M46 30a14 14 0 1 0 28 0a14 14 0 1 0 -28 0"
-      ],
-      [
-       "dark",
-       "M46 44H74L80 80H40Z"
-      ],
-      [
-       "dark",
-       "M70 20L92 6L84 28Z"
+       "cut",
+       "M87 14a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
       ],
       [
        "cut",
-       "M116 30a14 14 0 1 0 28 0a14 14 0 1 0 -28 0"
+       "M87 23Q84 42 88 44H102Q106 42 103 23Z"
       ],
       [
        "cut",
-       "M116 44H144L150 80H110Z"
+       "M89 44h4v8h-4Z"
+      ],
+      [
+       "cut",
+       "M97 44h4v8h-4Z"
+      ],
+      [
+       "dark",
+       "M90.8 13a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0 -2.4 0"
+      ],
+      [
+       "dark",
+       "M96.8 13a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0 -2.4 0"
+      ],
+      [
+       "cut",
+       "M95 52V54"
       ]
      ],
      "text": [
       [
-       60,
-       90,
-       "clear"
-      ],
-      [
-       130,
-       90,
-       "could be anyone"
+       95,
+       88,
+       "head: circle, body: rounded"
       ]
      ]
     }
    },
    {
-    "t": "Draw the character from the front, the side and the back, the same height each time. Then draw it in three poses: walking, reaching, hiding."
+    "t": "Give your character one thing that nobody else has. It could be a huge scarf, one bent ear, or a hat that is too big. Draw it large, with a red pencil, so that it sticks out past the body. Choose something that fits the five lines. Tara climbs, so her scarf flies behind her.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 90,
+     "items": [
+      [
+       "cut",
+       "M67 14a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+      ],
+      [
+       "cut",
+       "M67 23Q64 42 68 44H82Q86 42 83 23Z"
+      ],
+      [
+       "cut",
+       "M69 44h4v8h-4Z"
+      ],
+      [
+       "cut",
+       "M77 44h4v8h-4Z"
+      ],
+      [
+       "dark",
+       "M70.8 13a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0 -2.4 0"
+      ],
+      [
+       "dark",
+       "M76.8 13a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0 -2.4 0"
+      ],
+      [
+       "red",
+       "M66 24Q75 28 84 24"
+      ],
+      [
+       "red",
+       "M82 25Q99 24 107 40Q111 48 103 50"
+      ],
+      [
+       "red",
+       "M67 25Q51 26 45 36"
+      ]
+     ],
+     "text": [
+      [
+       95,
+       88,
+       "the one special thing, in red"
+      ]
+     ]
+    }
    },
    {
-    "t": "Add your faces-and-feelings sheet for this character. You now have a model sheet, as animation studios use."
+    "t": "Do the outline test. Colour your whole character in solid black with the pen. Show the black shape to someone for five seconds. Ask: who is it, and what is the character doing? If they cannot tell, change the shape or move the special thing so that it sticks out.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 90,
+     "items": [
+      [
+       "dark",
+       "M47 16a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+      ],
+      [
+       "dark",
+       "M47 25Q44 44 48 46H62Q66 44 63 25Z"
+      ],
+      [
+       "dark",
+       "M49 46h4v8h-4Z"
+      ],
+      [
+       "dark",
+       "M57 46h4v8h-4Z"
+      ],
+      [
+       "dark",
+       "M62 26Q80 24 88 40Q92 48 82 50L80 44Q82 38 62 30Z"
+      ],
+      [
+       "dark",
+       "M47 26Q30 28 24 38L28 40Q34 32 47 31Z"
+      ],
+      [
+       "dark",
+       "M137 16a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+      ],
+      [
+       "dark",
+       "M137 25Q134 44 138 46H152Q156 44 153 25Z"
+      ],
+      [
+       "dark",
+       "M139 46h4v8h-4Z"
+      ],
+      [
+       "dark",
+       "M147 46h4v8h-4Z"
+      ]
+     ],
+     "text": [
+      [
+       55,
+       88,
+       "scarf shows"
+      ],
+      [
+       145,
+       88,
+       "scarf hidden"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Draw your character from the front, the side and the back. Use the ruler. Draw one line across the page for the top of the heads, and one for the feet. Make all three drawings fit between the two lines, so they are the same height.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 92,
+     "items": [
+      [
+       "thin",
+       "M5 10H185M5 62H185"
+      ],
+      [
+       "cut",
+       "M32 16a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+      ],
+      [
+       "cut",
+       "M32 25Q29 44 33 46H47Q51 44 48 25Z"
+      ],
+      [
+       "cut",
+       "M34 46h4v8h-4Z"
+      ],
+      [
+       "cut",
+       "M42 46h4v8h-4Z"
+      ],
+      [
+       "dark",
+       "M35.8 15a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0 -2.4 0"
+      ],
+      [
+       "dark",
+       "M41.8 15a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0 -2.4 0"
+      ],
+      [
+       "red",
+       "M31 26Q40 30 49 26"
+      ],
+      [
+       "red",
+       "M46 27L54 42"
+      ],
+      [
+       "cut",
+       "M87 16a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+      ],
+      [
+       "cut",
+       "M87 25Q84 44 88 46H102Q106 44 103 25Z"
+      ],
+      [
+       "cut",
+       "M89 46h4v8h-4Z"
+      ],
+      [
+       "cut",
+       "M97 46h4v8h-4Z"
+      ],
+      [
+       "dark",
+       "M96.8 15a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0 -2.4 0"
+      ],
+      [
+       "cut",
+       "M103 16l3 2l-3 1"
+      ],
+      [
+       "red",
+       "M86 26Q95 30 104 26"
+      ],
+      [
+       "red",
+       "M89 27L79 40"
+      ],
+      [
+       "cut",
+       "M142 16a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+      ],
+      [
+       "cut",
+       "M142 25Q139 44 143 46H157Q161 44 158 25Z"
+      ],
+      [
+       "cut",
+       "M144 46h4v8h-4Z"
+      ],
+      [
+       "cut",
+       "M152 46h4v8h-4Z"
+      ],
+      [
+       "red",
+       "M141 26Q150 30 159 26"
+      ],
+      [
+       "red",
+       "M150 28L152 50"
+      ]
+     ],
+     "text": [
+      [
+       40,
+       78,
+       "front"
+      ],
+      [
+       95,
+       78,
+       "side"
+      ],
+      [
+       150,
+       78,
+       "back"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "On another page, draw your character in three poses: walking, reaching and hiding. Keep the same height and the same special thing in each.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 90,
+     "items": [
+      [
+       "cut",
+       "M28 14a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
+      ],
+      [
+       "dark",
+       "M31.5 13a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"
+      ],
+      [
+       "dark",
+       "M36.5 13a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"
+      ],
+      [
+       "cut",
+       "M35 21V42"
+      ],
+      [
+       "cut",
+       "M25 36L35 27L45 34"
+      ],
+      [
+       "cut",
+       "M35 42L27 56M35 42L43 56"
+      ],
+      [
+       "cut",
+       "M88 14a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
+      ],
+      [
+       "dark",
+       "M91.5 13a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"
+      ],
+      [
+       "dark",
+       "M96.5 13a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"
+      ],
+      [
+       "cut",
+       "M95 21V42"
+      ],
+      [
+       "cut",
+       "M95 27L107 11M95 27L86 38"
+      ],
+      [
+       "cut",
+       "M95 42L91 56M95 42L99 56"
+      ],
+      [
+       "thin",
+       "M107 5a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "cut",
+       "M151 18a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
+      ],
+      [
+       "paper",
+       "M144 22h28v34h-28Z"
+      ],
+      [
+       "dark",
+       "M154 17a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"
+      ],
+      [
+       "dark",
+       "M160 17a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"
+      ]
+     ],
+     "text": [
+      [
+       35,
+       86,
+       "walking"
+      ],
+      [
+       95,
+       86,
+       "reaching"
+      ],
+      [
+       158,
+       86,
+       "hiding"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Last, add the faces. Draw your character's face four times: glad, sad, cross and scared, as in 'Draw six faces for six feelings'. Put all of it on one sheet. You now have a model sheet, as animation studios use. It keeps a character looking the same on every page.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "front, side and back views",
+      "3 poses: walk, reach, hide",
+      "4 faces: glad, sad, cross, scared"
+     ],
+     "wide": 1
+    }
    }
   ],
-  "after": "What does your character want, and what stands in the way? That is already a story. Look at the heroes and the villains in the books you know: who gets round shapes and who gets sharp ones? Who gets dark skin and who gets light? Are those choices fair? Design a villain who breaks the pattern.",
+  "after": "You can now design a character that people know from the outline, and that wants something. Next, draw your character stuck in a problem with the thing she, he or they want just out of reach. That is already a story. Here is a question to think about: in the books you know, who gets round shapes and who gets sharp ones? Who gets dark skin and who gets light? Are those choices fair? Design a villain who breaks the pattern.",
   "topics": [
    "sci.me-and-others",
    "sci.mind",
@@ -747,7 +1919,7 @@
  },
  {
   "id": "flipbook",
-  "name": "A flip book",
+  "name": "Make a flip book",
   "level": 3,
   "topics": [
    "sci.senses",
@@ -759,9 +1931,9 @@
    "brain",
    "see"
   ],
-  "idea": "A row of still pictures, each slightly different, looks like movement when they pass quickly. Your brain joins them up.",
-  "need": "a small notepad or a stack of about twenty slips of paper clipped at one end, a pencil, a black pen",
-  "about": "Every cartoon and every film is a trick played on the eye: still pictures shown so fast that they seem to move. Make the simplest moving picture there is, in the corner of a notepad.",
+  "idea": "A row of still pictures, each a little different, seems to move when they pass quickly. Your brain builds the movement; none of it is on any page.",
+  "need": "about twenty slips of thin paper, each about 6 cm by 8 cm (cut up an old notebook or newspaper margin), a big clip or a stapler, a pencil, a black pen",
+  "about": "You will draw a ball bouncing, in ten small pictures, one on each page. When you flick the pages, the ball bounces. Every cartoon and every film uses this trick: still pictures shown fast enough seem to move. This is the simplest moving picture there is.",
   "cover": {
    "k": "draw",
    "w": 190,
@@ -800,87 +1972,176 @@
     [
      40,
      88,
-     "page 1"
+     "picture 1"
     ],
     [
      95,
      88,
-     "page 8"
+     "picture 5"
     ],
     [
      150,
      88,
-     "page 16"
+     "picture 10"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Start on the last page of the pad, near the bottom corner. Draw a ball resting on the ground."
+    "t": "Stack the slips so the edges line up. Clip or staple them along one short edge, on the left. This is the spine of your flip book. The pages should turn easily."
    },
    {
-    "t": "Turn to the page before. You can see the last drawing faintly through the paper. Draw the ball again, a little higher.",
+    "t": "Turn the pad over so the last page is on top. Near the right-hand corner of that page, draw a short ground line. Draw a small ball, about 1 cm wide, sitting on the line. This is picture 1. Draw the ground line in the same place on every page.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 92,
+     "items": [
+      [
+       "paper",
+       "M70 6h50v70h-50Z"
+      ],
+      [
+       "cut",
+       "M80 62H110"
+      ],
+      [
+       "dark",
+       "M91 58a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ]
+     ],
+     "text": [
+      [
+       95,
+       90,
+       "picture 1: ball on the ground"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Turn to the page before. You can see picture 1 faintly through the paper. Hold the page up to a window if you cannot. Draw the ball again, a little higher, about 1 cm above the first. Then go on, page by page, towards the front. Each time, draw the ground line again. Look at the ten ball positions below. Going up, the steps get smaller. Coming down, they get bigger.",
     "pic": {
      "k": "draw",
      "w": 190,
      "h": 90,
      "items": [
       [
-       "paper",
-       "M20 16h40v58h-40Z"
-      ],
-      [
-       "paper",
-       "M75 16h40v58h-40Z"
-      ],
-      [
-       "paper",
-       "M130 16h40v58h-40Z"
+       "dark",
+       "M10 62a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
       ],
       [
        "dark",
-       "M26 64a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+       "M28 48a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
       ],
       [
        "dark",
-       "M91 40a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+       "M46 38a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
       ],
       [
        "dark",
-       "M156 26a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+       "M64 32a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
       ],
       [
-       "thin",
-       "M30 64Q95 20 160 26"
+       "dark",
+       "M82 29a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ],
+      [
+       "dark",
+       "M100 28a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ],
+      [
+       "dark",
+       "M118 31a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ],
+      [
+       "dark",
+       "M136 37a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ],
+      [
+       "dark",
+       "M154 47a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ],
+      [
+       "dark",
+       "M170 63.5a6 2.5 0 1 0 12 0a6 2.5 0 1 0 -12 0"
+      ],
+      [
+       "cut",
+       "M4 66H186"
       ]
      ],
      "text": [
       [
-       40,
-       88,
-       "page 1"
+       14,
+       80,
+       "1"
       ],
       [
-       95,
-       88,
-       "page 8"
+       32,
+       80,
+       "2"
       ],
       [
-       150,
-       88,
-       "page 16"
+       50,
+       80,
+       "3"
+      ],
+      [
+       68,
+       80,
+       "4"
+      ],
+      [
+       86,
+       80,
+       "5"
+      ],
+      [
+       104,
+       80,
+       "6"
+      ],
+      [
+       122,
+       80,
+       "7"
+      ],
+      [
+       140,
+       80,
+       "8"
+      ],
+      [
+       158,
+       80,
+       "9"
+      ],
+      [
+       176,
+       80,
+       "10"
       ]
      ]
     }
    },
    {
-    "t": "Carry on, page by page, working towards the front: up, up, slower near the top, then down again, faster and faster, and a squash when it lands."
+    "t": "In picture 10, draw the ball flat and wide, like a squashed ball, touching the ground line. That is the squash when it lands. You now have ten pictures. The pages before them, nearest the front, stay blank."
    },
    {
-    "t": "Hold the pad at the spine and flick the pages with your thumb from back to front. The ball bounces."
+    "t": "Hold the pad by the spine in your left hand. Bend the free edges back with your right thumb. Let the pages slip off one at a time, from the back to the front, so you see picture 1 first. The ball bounces.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "1 hold the spine in your left hand",
+      "2 press the pages back with thumb",
+      "3 let them slip off, back to front"
+     ],
+     "wide": 1
+    }
    },
    {
-    "t": "Test the size of the steps. Make one flip book with tiny changes between pages and one with big changes. Which moves smoothly? Which moves fast?",
+    "t": "Test the size of the steps. Make a second flip book. Move the ball only a tiny bit between pages. Compare it with the first. Which moves more smoothly? Which moves faster?",
     "pic": {
      "k": "cards",
      "c": [
@@ -891,27 +2152,114 @@
     }
    },
    {
-    "t": "Now animate your own character from the last activity: a wave, a jump, a blink. Plan the first and last drawing, then the one in the middle, then fill the gaps.",
+    "t": "Now make a stick person wave. Use a new pad. Draw the first picture, the arm down. Draw the last picture, the arm up. Then draw the one in the middle. Then fill in the gaps between, one by one. Flick it.",
     "pic": {
-     "k": "cards",
-     "c": [
-      "1 first drawing and last drawing",
-      "2 the one in the middle",
-      "3 fill the gaps between"
+     "k": "draw",
+     "w": 200,
+     "h": 92,
+     "items": [
+      [
+       "cut",
+       "M28 10a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
+      ],
+      [
+       "dark",
+       "M31.5 9a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"
+      ],
+      [
+       "dark",
+       "M36.5 9a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"
+      ],
+      [
+       "cut",
+       "M35 17V38"
+      ],
+      [
+       "cut",
+       "M35 23L43 36M35 23L27 36"
+      ],
+      [
+       "cut",
+       "M35 38L30 52M35 38L40 52"
+      ],
+      [
+       "cut",
+       "M93 10a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
+      ],
+      [
+       "dark",
+       "M96.5 9a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"
+      ],
+      [
+       "dark",
+       "M101.5 9a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"
+      ],
+      [
+       "cut",
+       "M100 17V38"
+      ],
+      [
+       "cut",
+       "M100 23L112 24M100 23L92 36"
+      ],
+      [
+       "cut",
+       "M100 38L95 52M100 38L105 52"
+      ],
+      [
+       "cut",
+       "M158 10a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
+      ],
+      [
+       "dark",
+       "M161.5 9a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"
+      ],
+      [
+       "dark",
+       "M166.5 9a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"
+      ],
+      [
+       "cut",
+       "M165 17V38"
+      ],
+      [
+       "cut",
+       "M165 23L174 9M165 23L157 36"
+      ],
+      [
+       "cut",
+       "M165 38L160 52M165 38L170 52"
+      ]
      ],
-     "wide": 1
+     "text": [
+      [
+       35,
+       70,
+       "first: arm down"
+      ],
+      [
+       100,
+       70,
+       "middle"
+      ],
+      [
+       165,
+       70,
+       "last: arm up"
+      ]
+     ]
     }
    }
   ],
-  "after": "Where was the movement? Not on any page. A film shows 24 pictures every second. How many drawings would a one-minute cartoon need? Why does the ball look heavier when it squashes on landing? Spin a card with a bird on one side and a cage on the other: what do you see?"
+  "after": "You can now make a moving picture from still ones. Next, make a flip book of something that grows, such as a seed becoming a plant, drawn in twenty pictures. Here are two questions to think about. A film shows 24 pictures every second, so how many drawings would a one-minute cartoon need? And why does the ball look heavier when it squashes on landing? Scientists still argue about exactly how the brain turns still pictures into movement."
  },
  {
   "id": "thumbs",
-  "name": "Plan it small first",
+  "name": "Plan a picture book with tiny sketches",
   "level": 4,
-  "idea": "Writers and artists plan a whole book as tiny rough sketches before drawing a single finished page. Mistakes are cheap when the pictures are the size of a stamp.",
-  "need": "paper, a pencil, a ruler, your character sheet, a story idea",
-  "about": "A picture book is short, often about fourteen pictures across two open pages each, and every page turn is a small surprise. Plan one from start to finish in miniature.",
+  "idea": "Writers and artists plan a whole picture book as tiny rough sketches before they draw a single finished page. Mistakes are cheap when each picture is the size of a stamp.",
+  "need": "paper, a pencil, a rubber, a ruler, your character sheet (or a simple stick figure), a story idea",
+  "about": "You will plan a whole picture book from the first page to the last, in tiny sketches. Many picture books have 32 pages. Two pages side by side, when the book is open, are called a spread. A book has about a dozen spreads, and each page turn is a small surprise. These small sketches are called thumbnails.",
   "cover": {
    "k": "draw",
    "w": 190,
@@ -995,65 +2343,250 @@
   },
   "steps": [
    {
-    "t": "Write your story in five sentences, one for each part of the story mountain.",
+    "t": "Write your story in five sentences, one for each point of the story mountain. Example: 1 Meenu has a new kite. 2 The wind takes it. 3 It falls in a thorn bush. 4 Meenu climbs the wall to reach it. 5 She brings it home safe.",
     "pic": {
      "k": "draw",
      "w": 190,
-     "h": 90,
+     "h": 112,
      "items": [
       [
        "cut",
-       "M10 76L50 60L100 14L140 56L180 70"
+       "M10 90L50 76L80 54L100 28L180 86"
       ],
       [
        "dark",
-       "M47.5 60a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+       "M7.5 90a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
       ],
       [
        "dark",
-       "M97.5 14a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+       "M47.5 76a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
       ],
       [
        "dark",
-       "M137.5 56a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+       "M77.5 54a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "dark",
+       "M97.5 28a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "dark",
+       "M177.5 86a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
       ]
      ],
      "text": [
       [
-       30,
-       88,
-       "who, where"
+       40,
+       108,
+       "1 who, where"
       ],
       [
+       40,
        64,
+       "2 trouble"
+      ],
+      [
+       52,
        44,
-       "trouble"
+       "3 worse"
       ],
       [
-       128,
-       14,
-       "biggest moment"
+       100,
+       18,
+       "4 biggest moment"
       ],
       [
-       156,
-       88,
-       "how it ends"
+       150,
+       106,
+       "5 how it ends"
       ]
      ]
     }
    },
    {
-    "t": "Rule a page into twelve small boxes, each a pair of facing pages. Number them. These are thumbnails."
+    "t": "Take a clean page. Draw twelve boxes on it, three across and four down. Make each box 4 cm wide and 3 cm tall. Number the boxes 1 to 12. Each box stands for one spread, that is, two facing pages.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 96,
+     "items": [
+      [
+       "paper",
+       "M12 4h52v19h-52Z"
+      ],
+      [
+       "paper",
+       "M72 4h52v19h-52Z"
+      ],
+      [
+       "paper",
+       "M132 4h52v19h-52Z"
+      ],
+      [
+       "paper",
+       "M12 27h52v19h-52Z"
+      ],
+      [
+       "paper",
+       "M72 27h52v19h-52Z"
+      ],
+      [
+       "paper",
+       "M132 27h52v19h-52Z"
+      ],
+      [
+       "paper",
+       "M12 50h52v19h-52Z"
+      ],
+      [
+       "paper",
+       "M72 50h52v19h-52Z"
+      ],
+      [
+       "paper",
+       "M132 50h52v19h-52Z"
+      ],
+      [
+       "paper",
+       "M12 73h52v19h-52Z"
+      ],
+      [
+       "paper",
+       "M72 73h52v19h-52Z"
+      ],
+      [
+       "paper",
+       "M132 73h52v19h-52Z"
+      ]
+     ],
+     "text": [
+      [
+       38,
+       17,
+       "1"
+      ],
+      [
+       98,
+       17,
+       "2"
+      ],
+      [
+       158,
+       17,
+       "3"
+      ],
+      [
+       38,
+       40,
+       "4"
+      ],
+      [
+       98,
+       40,
+       "5"
+      ],
+      [
+       158,
+       40,
+       "6"
+      ],
+      [
+       38,
+       63,
+       "7"
+      ],
+      [
+       98,
+       63,
+       "8"
+      ],
+      [
+       158,
+       63,
+       "9"
+      ],
+      [
+       38,
+       86,
+       "10"
+      ],
+      [
+       98,
+       86,
+       "11"
+      ],
+      [
+       158,
+       86,
+       "12"
+      ]
+     ]
+    }
    },
    {
-    "t": "Spread the story across the twelve boxes. In each, write a few words about what happens. The biggest moment gets a whole box to itself, with very few words."
-   },
-   {
-    "t": "Sketch each box in under a minute: blobs and stick figures only. Decide where the words will sit, and leave that space empty.",
+    "t": "Spread your five sentences over the twelve boxes. Under each box, write a few words about what happens. Give the biggest moment a whole box to itself, with very few words. Here is part of Meenu's plan.",
     "pic": {
      "k": "cards",
      "c": [
-      "Is the main character easy to find?",
+      "Box 1: Meenu and her new kite",
+      "Box 4: the wind takes the kite",
+      "Box 9: biggest moment, 3 words"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Sketch each box in less than a minute. Use blobs and stick figures only. In each box, draw a dotted rectangle where the words will go, and keep it empty. Here is one box.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 92,
+     "items": [
+      [
+       "paper",
+       "M45 6h100v66h-100Z"
+      ],
+      [
+       "fold",
+       "M52 10H138V24H52Z"
+      ],
+      [
+       "cut",
+       "M64 50a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ],
+      [
+       "cut",
+       "M70 56V68M70 60L80 52M70 60L62 66"
+      ],
+      [
+       "cut",
+       "M125 32L132 42L125 52L118 42Z"
+      ],
+      [
+       "cut",
+       "M125 52Q110 62 82 56"
+      ]
+     ],
+     "text": [
+      [
+       95,
+       17,
+       "words go here"
+      ],
+      [
+       95,
+       88,
+       "stick figure + the kite"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Check every box with these three questions. Fix the box if the answer is no.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Is the main character easy to see?",
       "Does the view change: near, far?",
       "Is there room for the words?"
      ],
@@ -1061,21 +2594,21 @@
     }
    },
    {
-    "t": "Use the page turn. End a right-hand page with a question, a door, a reaching hand, so that the reader must turn to find out.",
+    "t": "Use the page turn. End a right-hand page with a question, a door or a reaching hand. The reader must turn the page to find out. Look at your boxes and change at least one.",
     "pic": {
      "k": "cards",
      "c": [
-      "Before: 'She opened the box and ...'",
-      "After: the surprise, big"
+      "Before: 'She opened the box ...'",
+      "After the turn: the surprise, big"
      ],
      "wide": 1
     }
    },
    {
-    "t": "Read your thumbnails aloud to someone, pointing at each box. Mark where they lose the thread or get bored. Move, cut or add boxes, and draw the plan again."
+    "t": "Read your thumbnails aloud to someone, pointing at each box. Watch where they lose the thread or get bored. Mark those boxes with a cross. Move, cut or add boxes. Draw the plan again, neatly, on a new page."
    }
   ],
-  "after": "How many boxes did you change after reading it aloud? Which was harder to cut: words or pictures? Open a picture book you like and count its page turns: what waits on the other side of each? Free picture books in many Indian languages are on Pratham Books' StoryWeaver: read three as a maker, not as a reader.",
+  "after": "You can now plan a whole picture book in tiny sketches. Next, open a picture book you like and count its page turns. What waits on the other side of each? Here is a question to think about: how many boxes did you change after reading it aloud, and what was harder to cut, words or pictures? Free picture books in many Indian languages are on Pratham Books' StoryWeaver. Read three as a maker, not as a reader.",
   "topics": [
    "sci.me-and-others",
    "sci.mind",
@@ -1089,7 +2622,7 @@
  },
  {
   "id": "showtell",
-  "name": "Words and pictures together",
+  "name": "Make words and pictures work together",
   "level": 4,
   "topics": [
    "sci.senses",
@@ -1101,9 +2634,9 @@
    "illusion",
    "see"
   ],
-  "idea": "In a comic or picture book the words and the pictures should each say something the other does not. The size and shape of a panel control how much time seems to pass.",
-  "need": "paper, a ruler, a pencil, a black pen, a comic to look at",
-  "about": "If the picture shows a girl running and the words say 'she ran', one of them is wasted. Learn the tools comic makers use to make every panel work: distance, panel size, and words that add.",
+  "idea": "In a comic or picture book the words and the pictures should each say something the other does not. The size and shape of a panel change how long a moment seems to last.",
+  "need": "paper, a ruler, a pencil, a black pen, a comic or picture book to look at (borrow one, or use a newspaper strip)",
+  "about": "You will try four tools that comic makers use: how far away you draw, words that add something, the size of a panel, and sound words. If the picture shows a girl running and the words say 'she ran', one of them is wasted. By the end you will have a page of your own that uses all four.",
   "cover": {
    "k": "draw",
    "w": 190,
@@ -1153,50 +2686,162 @@
   },
   "steps": [
    {
-    "t": "Draw one moment three ways: from far away, showing the whole place; from the middle, showing the whole body; and very close, showing only the eyes. What does each view make the reader feel?"
+    "t": "Draw three boxes in a row, each 5 cm wide. In each, draw the same girl on her way to school. In box 1, show the whole road, with her very small. In box 2, show her whole body. In box 3, show only her eyes. How does each view make you feel?",
+    "pic": {
+     "k": "draw",
+     "w": 204,
+     "h": 70,
+     "items": [
+      [
+       "paper",
+       "M10 8h56v48h-56Z"
+      ],
+      [
+       "cut",
+       "M12 44H64M18 44V30L28 22L38 30V44M44 44V34"
+      ],
+      [
+       "cut",
+       "M50 34a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "cut",
+       "M52 36V42"
+      ],
+      [
+       "paper",
+       "M74 8h56v48h-56Z"
+      ],
+      [
+       "cut",
+       "M95 20a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
+      ],
+      [
+       "cut",
+       "M102 27V42M102 32L94 38M102 32L110 38M102 42L97 53M102 42L107 53"
+      ],
+      [
+       "paper",
+       "M138 8h56v48h-56Z"
+      ],
+      [
+       "cut",
+       "M146 32a8 5 0 1 0 16 0a8 5 0 1 0 -16 0"
+      ],
+      [
+       "cut",
+       "M170 32a8 5 0 1 0 16 0a8 5 0 1 0 -16 0"
+      ],
+      [
+       "dark",
+       "M151.5 32a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "dark",
+       "M175.5 32a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "cut",
+       "M146 22Q154 17 162 22M170 22Q178 17 186 22"
+      ]
+     ],
+     "text": [
+      [
+       38,
+       66,
+       "far"
+      ],
+      [
+       102,
+       66,
+       "middle"
+      ],
+      [
+       166,
+       66,
+       "close"
+      ]
+     ]
+    }
    },
    {
-    "t": "Make the words and the picture disagree. Draw a kitchen in a terrible mess, and write underneath: 'Everything is fine, Amma!' Try three more of your own.",
+    "t": "Make the words and the picture disagree. Draw a kitchen in a terrible mess, with pots on the floor. Under it write: 'Everything is fine, Amma!' The joke is in the difference. Try three more of your own.",
     "pic": {
      "k": "cards",
      "c": [
-      "Picture shows: ___",
-      "Words say: ___",
-      "Together they mean: ___"
+      "Picture shows: pots and dal on floor",
+      "Words: 'Everything is fine, Amma!'",
+      "Together: a joke about a mess"
      ],
      "wide": 1
     }
    },
    {
-    "t": "Control time with panel size. Draw a ball falling off a table in one wide panel. Then draw the same fall in five thin panels. Which fall feels longer?",
+    "t": "Control time with panel size. Draw a ball falling off a table in one wide panel, 8 cm wide. Then draw the same fall in five thin panels, each 1.5 cm wide. Put the ball a little lower in each panel. Which fall feels longer?",
     "pic": {
      "k": "draw",
-     "w": 190,
-     "h": 80,
+     "w": 200,
+     "h": 78,
      "items": [
       [
        "paper",
-       "M10 10h70v50h-70Z"
+       "M10 8h70v52h-70Z"
+      ],
+      [
+       "cut",
+       "M12 28H40"
+      ],
+      [
+       "fill",
+       "M36.5 24a3.5 3.5 0 1 0 7.0 0a3.5 3.5 0 1 0 -7.0 0"
+      ],
+      [
+       "cut",
+       "M44 26L56 44"
+      ],
+      [
+       "fill",
+       "M62.5 53a3.5 3.5 0 1 0 7.0 0a3.5 3.5 0 1 0 -7.0 0"
       ],
       [
        "paper",
-       "M96 10h14v50h-14Z"
+       "M96 8h14v52h-14Z"
+      ],
+      [
+       "fill",
+       "M99.5 14a3.5 3.5 0 1 0 7.0 0a3.5 3.5 0 1 0 -7.0 0"
       ],
       [
        "paper",
-       "M114 10h14v50h-14Z"
+       "M114 8h14v52h-14Z"
+      ],
+      [
+       "fill",
+       "M117.5 24a3.5 3.5 0 1 0 7.0 0a3.5 3.5 0 1 0 -7.0 0"
       ],
       [
        "paper",
-       "M132 10h14v50h-14Z"
+       "M132 8h14v52h-14Z"
+      ],
+      [
+       "fill",
+       "M135.5 34a3.5 3.5 0 1 0 7.0 0a3.5 3.5 0 1 0 -7.0 0"
       ],
       [
        "paper",
-       "M150 10h14v50h-14Z"
+       "M150 8h14v52h-14Z"
+      ],
+      [
+       "fill",
+       "M153.5 46a3.5 3.5 0 1 0 7.0 0a3.5 3.5 0 1 0 -7.0 0"
       ],
       [
        "paper",
-       "M168 10h14v50h-14Z"
+       "M168 8h14v52h-14Z"
+      ],
+      [
+       "fill",
+       "M171.5 54a3.5 3.5 0 1 0 7.0 0a3.5 3.5 0 1 0 -7.0 0"
       ]
      ],
      "text": [
@@ -1206,7 +2851,7 @@
        "fast"
       ],
       [
-       139,
+       140,
        74,
        "slow"
       ]
@@ -1214,10 +2859,18 @@
     }
    },
    {
-    "t": "Add sound. Write the sound itself into the picture, in letters shaped like the sound: a tiny 'tik', a huge jagged 'DHADAAM'. Use the sound words of your own language."
+    "t": "Add sound. Write the sound into the picture, in letters shaped like the sound. Use a tiny, thin 'tik' for a small sound. Use a huge, jagged 'DHADAAM' for a crash. Use the sound words of your own language, such as 'chhapaak' for a splash.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "small sound: tiny letters, 'tik'",
+      "big sound: huge jagged 'DHADAAM'"
+     ],
+     "wide": 1
+    }
    },
    {
-    "t": "Take one page of a comic you like. For each panel, note the view, the size, and what the words add that the picture does not.",
+    "t": "Take one page of a comic you like. Draw this table and fill it in for each panel. Write the view, the size, and what the words add that the picture does not.",
     "pic": {
      "k": "cards",
      "c": [
@@ -1229,18 +2882,28 @@
     }
    },
    {
-    "t": "Redraw a page of your own story using all four tools: a change of view, words that add, one stretched moment, one sound."
+    "t": "Now draw one page of your own story, with four panels. Use all four tools once each. Check them off when you have done each.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "a change of view: far or close",
+      "words that add something new",
+      "one moment in several thin panels",
+      "one sound word, drawn loud"
+     ],
+     "wide": 1
+    }
    }
   ],
-  "after": "Which tool changed your page the most? English comics say 'bang' and 'woof'. What do sounds say in Hindi, Tamil, Bengali, Japanese? Why do languages hear the same sound differently? Remove all the words from your page: what is lost? Remove the pictures: what is lost?"
+  "after": "You can now use view, size, added words and sound words to make a page work. Next, find a page in a comic and name each tool you can see. Here are questions to think about. Which tool changed your page the most? What do sounds say in Hindi, Tamil, Bengali or Japanese, compared with English 'bang' and 'woof'? Why do languages hear the same sound in different ways? If you remove all the words from your page, what is lost? If you remove the pictures, what is lost?"
  },
  {
   "id": "comicbook",
-  "name": "Make your comic book",
+  "name": "Make a comic book",
   "level": 5,
-  "idea": "A comic is made in stages, each by a different kind of thinking: script, thumbnails, pencils, lettering, inks and colour. Doing them in order saves most of the redrawing.",
-  "need": "four sheets of paper folded and nested into a sixteen-page booklet (or two sheets for eight pages), a pencil, a ruler, a rubber, a black pen, colours, a stapler or needle and thread",
-  "about": "Amar Chitra Katha began in 1967 and Tinkle in 1980, and millions of children in India grew up on them. Now make a complete comic of your own, eight pages or more, from first idea to stapled copy.",
+  "idea": "A comic is made in stages: script, thumbnails, pencils, lettering, inks and colour. Each stage needs a different kind of thinking. Doing them in order saves most of the redrawing.",
+  "need": "two sheets of A4 paper folded in half and nested one inside the other (eight pages; use four sheets for sixteen), a pencil, a ruler, a rubber, a black pen, colours, a stapler (or a needle and thread)",
+  "about": "Amar Chitra Katha began in 1967 and Tinkle in 1980. Millions of children in India grew up reading them. You will make a complete comic of your own, from the first idea to a stapled copy. It has a front cover, six story pages and a back cover. Plan on several days. Do one stage at a time.",
   "cover": {
    "k": "draw",
    "w": 180,
@@ -1273,11 +2936,11 @@
   },
   "steps": [
    {
-    "t": "Write the script. For each page, list the panels: what we see, and what is said. Eight pages hold about thirty panels: keep the story small.",
+    "t": "Write the script. Take a plain page. For each story page, list the panels: what we see, and what is said. Six story pages hold about 24 panels, four to a page. Keep the story small. Here is the start of a script.",
     "pic": {
      "k": "cards",
      "c": [
-      "Panel 1: the lane at dawn, wide.",
+      "Page 1, panel 1: the lane, wide.",
       "Words: 'Nobody slept that night.'",
       "Panel 2: Meenu, close. 'Hear that?'"
      ],
@@ -1285,28 +2948,78 @@
     }
    },
    {
-    "t": "Thumbnail every page, as you learned in Plan it small first. Put the biggest moment on a page of its own. End right-hand pages on a small cliff."
+    "t": "Draw thumbnails of every page, as in 'Plan a picture book with tiny sketches'. Make six small page-shaped boxes. Sketch each page's panels in them. Give the biggest moment a page of its own. End right-hand pages on a small cliff, a moment that makes the reader turn the page."
    },
    {
-    "t": "Rule the panels on the real pages, lightly. Leave a margin all round and a gutter between panels."
+    "t": "Open your booklet. On each story page, use the ruler and a light pencil line. Leave a margin of 1.5 cm all round. Rule four panels, with a gap of half a centimetre between them. The gap is the gutter. Pencil lightly, so that you can rub the lines out.",
+    "pic": {
+     "k": "draw",
+     "w": 180,
+     "h": 92,
+     "items": [
+      [
+       "paper",
+       "M65 4h50v84h-50Z"
+      ],
+      [
+       "thin",
+       "M70 9h40v74h-40Z"
+      ],
+      [
+       "paper",
+       "M72 12h16v34h-16Z"
+      ],
+      [
+       "paper",
+       "M92 12h16v34h-16Z"
+      ],
+      [
+       "paper",
+       "M72 50h36v14h-36Z"
+      ],
+      [
+       "paper",
+       "M72 67h36v13h-36Z"
+      ],
+      [
+       "thin",
+       "M52 46H66M128 30H91"
+      ]
+     ],
+     "text": [
+      [
+       30,
+       50,
+       "margin"
+      ],
+      [
+       152,
+       34,
+       "gutter"
+      ]
+     ]
+    }
    },
    {
-    "t": "Letter first. Write all the words in pencil, in neat capitals between ruled lines, and draw the balloons around them. Then you know how much room is left for pictures.",
+    "t": "Letter first. Write all the words of one page in pencil, in neat capitals between ruled lines. Draw the balloons around them. Then you know how much room is left for the pictures. Do this for every page.",
     "pic": {
      "k": "cards",
      "c": [
       "1 words",
       "2 balloons around the words",
-      "3 pictures in the space that is left"
+      "3 pictures in the space left"
      ],
      "wide": 1
     }
    },
    {
-    "t": "Pencil the pictures, using your character sheet so that everyone looks the same on every page. Then ink: go over the lines you want to keep in pen, let it dry, and rub out the pencil."
+    "t": "Pencil the pictures. Keep your character sheet beside you, so everyone looks the same on every page. Then ink: go over the lines you want to keep in black pen, wait for it to dry, and rub out the pencil."
    },
    {
-    "t": "Colour, if you like, with flat colours and one colour for each character. Make a cover with the title, a picture that asks a question, and your name. Staple or stitch the spine.",
+    "t": "Colour, if you like. Use flat colours, with one colour for each character, so readers can follow them from panel to panel."
+   },
+   {
+    "t": "Make the cover on the front page. Write the title, draw a picture that asks a question, and write your name. Fill the back cover with a picture and credits. Open the booklet in the middle. Staple twice along the fold, or sew along it. Ask a grown-up for help with the stapler or needle.",
     "pic": {
      "k": "cards",
      "c": [
@@ -1318,7 +3031,7 @@
     }
    }
   ],
-  "after": "Which stage did you enjoy most: writing, planning, drawing, lettering? In comic studios these are often different people's jobs, and the colourists and letterers are rarely named on the cover. Whose names are on yours? Lend the comic to three readers and watch their faces at the page turns.",
+  "after": "You can now make a whole comic from idea to booklet, stage by stage. Next, lend it to three readers and watch their faces at the page turns. Here are questions to think about. Which stage did you enjoy most: writing, planning, drawing or lettering? In comic studios these are often different people's jobs, and the colourists and letterers are rarely named on the cover. Whose names are on yours?",
   "topics": [
    "sci.me-and-others",
    "sci.mind",
@@ -1332,7 +3045,7 @@
  },
  {
   "id": "picturebook",
-  "name": "A picture book for someone younger",
+  "name": "Make a picture book for a younger child",
   "level": 5,
   "topics": [
    "sci.me-and-others",
@@ -1344,9 +3057,9 @@
    "feeling",
    "paper"
   ],
-  "idea": "A book is finished only when a reader has read it. Testing a draft on a real reader, and changing it, is how every published book is made.",
-  "need": "your thumbnails, six to eight sheets of thick paper, a pencil, colours or cut paper, a needle and strong thread, a child younger than you to read to",
-  "about": "Write and draw a whole picture book for one real child you know, test it on them, improve it, and bind it with a stitch that bookbinders have used for centuries.",
+  "idea": "A book is finished only when a reader has read it. Testing a draft on a real reader, and changing it, is how books are made.",
+  "need": "your thumbnails, six sheets of A4 paper (and one thicker sheet for the cover), a pencil, colours or cut paper, a needle and strong thread, a pin or compass point for the holes (ask a grown-up), a child younger than you to read to",
+  "about": "You will write and draw a whole picture book for one real child you know. You will test it on that child, improve it, and sew it together with the pamphlet stitch, a binding that bookbinders use. Plan on several days.",
   "cover": {
    "k": "draw",
    "w": 180,
@@ -1376,22 +3089,31 @@
   },
   "steps": [
    {
-    "t": "Choose your reader: a real child younger than you. What do they love? What makes them laugh? What words do they know? Write for them and nobody else."
-   },
-   {
-    "t": "Plan twelve pairs of pages as thumbnails. Keep the words few: read them aloud, and cut every word the picture already shows.",
+    "t": "Choose your reader: a real child younger than you. Write three things about them. Write for them and nobody else.",
     "pic": {
      "k": "cards",
      "c": [
       "My reader: ___, who loves ___",
-      "The story in one sentence: ___",
-      "Words on each page: fewer than ___"
+      "What makes them laugh: ___",
+      "Words they know: ___"
      ],
      "wide": 1
     }
    },
    {
-    "t": "Make a rough copy on plain paper, quickly, and read it to your reader. Watch them, not the book. Where do they lean in? Where do they look away? What do they ask?",
+    "t": "Plan ten spreads as thumbnails. A spread is two facing pages. If your earlier plan has twelve, join or drop two. Keep the words few. Read them aloud and cut every word the picture already shows.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "The story in one sentence: ___",
+      "Spreads: 10",
+      "Words on a spread: fewer than ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Make a rough copy. Fold six sheets of plain paper in half and nest them. Staple along the fold. Draw each spread fast, in pencil. Read the book to your reader. Watch them, not the book. Write down what you see.",
     "pic": {
      "k": "cards",
      "c": [
@@ -1403,63 +3125,121 @@
     }
    },
    {
-    "t": "Change the book because of what you saw. Then make the real pages. Fold each sheet in half, and remember that each sheet holds four pages that are not next to each other. Number them in pencil first."
+    "t": "Change the book because of what you saw. Cut a part where they looked away. Make bigger the part where they leaned in. Answer what they asked, in the book. Do not change a part just because it was hard to draw."
    },
    {
-    "t": "Bind it with three holes. Nest the folded sheets. Make three holes along the fold: middle, top and bottom. Sew in through the middle, out through the top, in through the bottom, and back out through the middle, then tie the two ends over the long stitch.",
+    "t": "Make the real book. Fold six clean sheets in half. Nest them, with a thicker folded sheet around them as the cover. Open them at the middle. Ask a grown-up to press a pin or compass point through the fold, onto a folded cloth, to make three holes: one in the middle, one 3 cm from the top, one 3 cm from the bottom.",
     "pic": {
      "k": "draw",
-     "w": 180,
-     "h": 90,
+     "w": 220,
+     "h": 92,
      "items": [
       [
        "paper",
-       "M30 10h120v70h-120Z"
+       "M10 6h110v76h-110Z"
       ],
       [
        "fold",
-       "M90 10V80"
+       "M65 6V82"
       ],
       [
        "dark",
-       "M87.5 22a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+       "M62.5 19a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
       ],
       [
        "dark",
-       "M87.5 45a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+       "M62.5 44a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
       ],
       [
        "dark",
-       "M87.5 68a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+       "M62.5 69a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
       ],
       [
-       "red",
-       "M90 22V68"
+       "thin",
+       "M72 19H126M72 44H126M72 69H126"
       ]
      ],
      "text": [
       [
-       112,
-       25,
-       "2 out"
+       172,
+       22,
+       "3 cm from top"
       ],
       [
-       112,
-       48,
-       "1 in"
+       172,
+       47,
+       "middle"
       ],
       [
-       112,
-       71,
-       "3 in"
+       172,
+       72,
+       "3 cm from bottom"
       ]
      ]
     }
    },
    {
-    "t": "Add a last page about the author, with the date. Read the finished book to your reader, and then give it to them to keep."
+    "t": "Sew the book. Thread the needle with about 50 cm of thread. Start inside the middle of the book. Push the needle out through the middle hole, leaving a short tail inside. Go back in through the top hole. Run the thread down the inside to the bottom hole. Go out through the bottom hole. Go back in through the middle hole. Tie the two ends together over the long stitch. Cut the extra thread.",
+    "pic": {
+     "k": "draw",
+     "w": 220,
+     "h": 92,
+     "items": [
+      [
+       "paper",
+       "M10 6h110v76h-110Z"
+      ],
+      [
+       "fold",
+       "M65 6V82"
+      ],
+      [
+       "red",
+       "M65 19V69"
+      ],
+      [
+       "dark",
+       "M62.5 19a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "dark",
+       "M62.5 44a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "dark",
+       "M62.5 69a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "thin",
+       "M72 19H126M72 44H126M72 69H126"
+      ]
+     ],
+     "text": [
+      [
+       145,
+       22,
+       "2 in"
+      ],
+      [
+       172,
+       47,
+       "1 out, 4 in, tie"
+      ],
+      [
+       145,
+       72,
+       "3 out"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Open the book to the first two facing pages inside the cover. This is spread 1. Draw it in pencil, then colour it. Do the same for spreads 2 to 10. Write the words last, in the empty space you left."
+   },
+   {
+    "t": "On the last page, write a note about the author, with your name and the date. Read the finished book to your reader. Then give it to them to keep."
    }
   ],
-  "after": "What did your reader teach you that you could not have guessed? Did you keep anything they did not like, because you loved it? Should you have? Who is missing from the picture books you know: which children, families, homes and languages? Take a photo of every page before you give the book away, and add it to Progress."
+  "after": "You can now write, test, mend and bind a picture book. Next, take a photo of every page before you give the book away, and add it to Progress. Here are questions to think about. What did your reader teach you that you could not have guessed? Did you keep anything they did not like, because you loved it? Should you have? Who is missing from the picture books you know: which children, families, homes and languages?"
  }
 ]
