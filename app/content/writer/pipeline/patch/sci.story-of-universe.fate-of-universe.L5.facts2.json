@@ -1,0 +1,29 @@
+{
+ "unit": "sci.story-of-universe.fate-of-universe.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.17.examples.2",
+   "value": "In 1955 Amal Kumar Raychaudhuri, a researcher at a science institute in Kolkata, published an equation showing how gravity draws matter together. Work on collapse still rests on it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.24.description",
+   "value": "People in India are part of this work. Amal Kumar Raychaudhuri wrote his equation in Kolkata in 1955. Physicists use it wherever they study collapse. Govind Swarup built the Ooty Radio Telescope in the Nilgiris in 1970. Its hillside slopes at about 11 degrees, the same as the latitude of Ooty, so the long telescope lies in line with the axis on which the Earth turns. He then led the building of the Giant Metrewave Radio Telescope near Pune. It maps hydrogen gas in far galaxies. Annapurni Subramaniam leads the Indian Institute of Astrophysics in Bengaluru. She prepared and checked the ultraviolet telescope on India's AstroSat satellite. Priyamvada Natarajan, who was born in Coimbatore, maps dark matter from the way it bends the light of far galaxies. A new result is only as good as the care behind the measurement."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Needs a reader of the texts: the paraphrases of the Nasadiya hymn (Rig Veda 10.129), the Puranic kalpa, Aryabhata's mahayuga, Jain and Buddhist cyclic time, the Stoic return in fire, the Paripadal poem's order of sky, wind, fire, water and earth, Ecclesiastes and Zhuangzi's Autumn Floods. All are paraphrased without verse numbers.",
+    "WATCH BEFORE SHOWING: the three videos were chosen from titles and descriptions and not watched in full for this review.",
+    "Steady state: the figure of about one hydrogen atom in each cubic metre every thousand million years agrees with a sum from today's measured density and expansion rate; published figures vary by up to ten times, so 'about' is kept."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 40 confirmed, 2 corrected, 0 softened, 3 left."
+  }
+ ]
+}

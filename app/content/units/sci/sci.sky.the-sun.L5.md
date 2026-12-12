@@ -71,7 +71,7 @@
 
 Never look at the Sun. Not for a moment. Not through sunglasses, binoculars, a telescope, a phone or a camera. And do not catch its image on paper or a wall. Sunlight is strong enough to harm the eye, and the harm may not hurt at first. So how does anyone study the Sun? In safe ways. Spacecraft carry cameras with special filters and send pictures home. Shadows show where the Sun is in the sky. Sums link what we can measure to what we cannot reach. Tiny particles fly out of the Sun and are caught on the Earth. Waves make the Sun's surface rise and fall, and instruments measure that. Each clue tells a part. Together they show the inside of the Sun.
 - e.g. A stick standing in sunlight casts a shadow that turns round the stick through the day. It tells you where the Sun is without your looking up.
-- e.g. The Samrat Yantra at the Jantar Mantar in Jaipur, built about 300 years ago, tells the time from a shadow to within a few seconds.
+- e.g. The Samrat Yantra at the Jantar Mantar in Jaipur, built about 300 years ago, tells the time from a shadow. Its scale is marked in steps of 2 seconds, though real readings are less exact than that.
 - e.g. A doctor uses sound waves in a scan to see inside a body without opening it. Astronomers use waves in the Sun in the same way.
 ### The Sun is a star: a ball of hot gas 109 Earths wide, and yet only a little denser than water · *defined*
 **Definition:** The Sun is the star nearest to us. Density is how much mass is packed into a given space. The Sun's average density is about 1.4 times that of water.

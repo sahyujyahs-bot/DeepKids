@@ -1,0 +1,19 @@
+{
+ "unit": "sci.sky.stars-and-galaxies.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "STILL CONTESTED: Ardra as Betelgeuse (a 2024 paper reads the old star lists as pointing to a star in Gemini). The unit says the match is debated.",
+    "Isha Upanishad invocation, Thirukkural 336 and Dhammapada 277: the numbers match standard editions; the exact wording needs a reader of the text.",
+    "Home trials still needed: a bicycle pump barrel usually warms clearly after 30 strokes into a firm tyre and less with an open outlet."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 4 confirmed, 0 corrected, 0 softened, 3 left."
+  }
+ ]
+}

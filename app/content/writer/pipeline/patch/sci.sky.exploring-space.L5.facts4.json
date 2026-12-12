@@ -1,0 +1,21 @@
+{
+ "unit": "sci.sky.exploring-space.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Rig Veda 1.164.46, Thirukkural 423 and Udana 6.4: numbers match standard editions; the exact wording needs a reader of the text.",
+    "Voyager 1 reached one light-day (about 25.9 billion kilometres) on 18 November 2026 CE (NASA); its distance and the counts of moons of Jupiter and Saturn keep growing ('more than' is kept). Re-check once a year.",
+    "Home trials still needed: the Sealed Jar Survey results with real tubs; the whirled-moon times (computed about 9, 6.3 and 4.5 seconds for 10 laps).",
+    "Aryabhata's lines on the Moon and planets shining by sunlight and on the turning Earth (Aryabhatiya, Gola section) are paraphrased; Kusumapura as Patna is the usual reading.",
+    "The falling bottle example (water stops running from the hole while the bottle falls) should be tried outdoors over a bucket before it is shown."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 2 confirmed, 0 corrected, 0 softened, 5 left."
+  }
+ ]
+}

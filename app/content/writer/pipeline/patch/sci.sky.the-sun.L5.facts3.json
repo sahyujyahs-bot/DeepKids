@@ -1,0 +1,25 @@
+{
+ "unit": "sci.sky.the-sun.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.0.examples.1",
+   "value": "The Samrat Yantra at the Jantar Mantar in Jaipur, built about 300 years ago, tells the time from a shadow. Its scale is marked in steps of 2 seconds, though real readings are less exact than that."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Aditya-L1 launch video (RBAlcAl_Leg): needs a person to watch it and confirm that it shows no one looking at the Sun.",
+    "Rig Veda 3.62.10, Bhagavad Gita 15.12 and the Great Hymn to the Aten (about 1340 BCE, in the tomb of Ay at Amarna): numbers match standard editions; the exact wording needs a reader of the text.",
+    "Home trials still needed: steel tumblers usually ring lower with more water; a 30-step random walk usually ends about 5 squares from the start (re-run by program: mean 4.9).",
+    "Samrat Yantra: its scale has 2-second marks, but a scholarly review found real readings good only to tens of seconds; the unit now says so. A person who has used the instrument could confirm."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 7 confirmed, 0 corrected, 1 softened, 4 left."
+  }
+ ]
+}
