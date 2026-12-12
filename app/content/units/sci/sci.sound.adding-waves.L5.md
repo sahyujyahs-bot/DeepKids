@@ -1,267 +1,302 @@
 # When waves meet: how waves add and cancel, why strings ring in patterns, and how every sound splits into pure tones
 `sci.sound.adding-waves.L5`
 
-**Summary.** Two ripples cross in a puddle, and each carries on as if the other was never there. Yet where they meet, the water does something new. In this lesson you add waves point by point, and learn why noise-cancelling headphones can make a hum disappear. You hear two close notes make one swelling note, and see why a string rings in fixed patterns. Then you meet the idea that every steady sound is a mix of pure tones.
+**Summary.** Two ripples cross in a puddle, and each carries on as if the other had never been there. Yet where they meet, the water does something neither ripple does alone. In this lesson you add waves point by point and find out how headphones can remove a hum by adding more sound. You hear two close notes turn into one swelling note, and see why a string can ring only in certain patterns. Then you take a note apart and find that every steady sound is a mix of simple notes called pure tones.
 
-**Intro.** *Stand where two ceiling fans hum on almost the same note. You hear a slow wah, wah, wah. Neither fan is going wah. So where does the wobble come from?* When waves meet, they do not bump like balls. They add up. A crest and a crest make a bigger crest. A crest and a trough make a flat line. Today you will use this one idea to explain four things. One is the wobble between two fans. One is a headphone that removes a hum. One is a string that rings only in fixed patterns. The last is a veena note that can be taken apart into simple notes.
+**Intro.** *Stand where two ceiling fans hum on almost the same note. You hear a slow wah, wah, wah. Neither fan is going wah. So where does the wobble come from?* The wobble is made where the two hums meet. When two waves meet they do not bounce off each other like balls. They add. Two high points together make a higher point. A high point and a low point together make a flat one. Today you will use this one idea four times. You will explain the wobble between two fans and a headphone that removes a hum. You will explain why a string rings only in certain patterns. You will also take a veena note apart into simple notes.
 
 ## Learning outcomes
-0. You will be able to add two waves point by point, and say when they make a bigger wave and when they cancel.
-1. You will be able to explain how noise-cancelling headphones remove a hum, and why they work best on low, steady sounds.
-2. You will be able to explain why a string rings only in certain patterns, called standing waves.
-3. You will be able to explain why two close notes make one note that swells and fades, and work out how often it swells.
-4. You will be able to say what it means that every steady sound is a mix of simple, smooth waves called pure tones.
-5. You will be able to say why a very short sound has a blurry pitch.
+0. You will be able to say what a crest, a trough and a wavelength are, and use them to add two waves point by point.
+1. You will be able to say when two waves make a bigger wave and when they cancel, and where the energy goes when they cancel.
+2. You will be able to explain how noise-cancelling headphones remove a hum, and why they work best on low, steady sounds.
+3. You will be able to explain why a string or a tube of air rings only in certain patterns, called standing waves.
+4. You will be able to explain why two close notes are heard as one note that swells and fades, and work out how often it swells.
+5. You will find out what it means that every steady sound is a mix of pure tones. You will also read a picture of the mix, called a spectrum.
+6. You will find out how the ear takes a sound apart, and why people sometimes hear a note that is not in the air.
+7. You will be able to say why a very short sound cannot have a sharp pitch.
 
 ## Terms
-- **Wave**: A pattern of pushes or wobbles that moves from place to place while the stuff it passes through stays near where it was. *e.g.* A cloth shaken along a washing line sends a bump from one end to the other.
-- **Crest**: The highest point of a wave. *e.g.* On a pond, each ring of ripples is a crest.
-- **Trough**: The lowest point of a wave, between two crests. *e.g.* A trough is the dip between two ripples.
-- **Frequency**: The number of waves that pass each second. It is counted in hertz. *e.g.* A note of 600 hertz has 600 crests passing each second.
-- **Hertz**: A unit that counts how many times something happens each second. *e.g.* A note of 440 hertz has 440 waves each second.
-- **Wavelength**: The distance from one crest to the next. *e.g.* A note of 1,000 hertz has waves 34 centimetres long in air.
-- **Microwave**: A radio wave of short length, used in ovens and in phone and Wi-Fi signals. *e.g.* A microwave oven cooks with microwaves about as long as your hand.
-- **Reflection**: Waves bouncing off a surface and coming back. *e.g.* A mirror reflects light, and a wall reflects sound as an echo.
-- **Pure tone**: A smooth wave of one frequency, the simplest sound. *e.g.* A tuning fork gives a nearly pure tone.
-- **Interference**: The adding and cancelling of waves where they meet. *e.g.* Where two ripples meet, the water rises or stays flat.
-- **In step**: Waves whose crests arrive together. When waves are in step they add to a bigger wave. *e.g.* Two children swinging together are in step.
-- **Out of step**: Waves whose crests meet the other's troughs. When waves are out of step they cancel. *e.g.* Two children swinging opposite ways are out of step.
-- **Microphone**: A device that changes sound into an electrical signal. *e.g.* A phone has a tiny microphone to hear your voice.
-- **Chip**: A tiny part of a machine that calculates, such as the one in a phone or in noise-cancelling headphones. *e.g.* A chip in a headphone flips a wave upside down.
-- **Standing wave**: A wave pattern that stays in place, with still points and swinging places, made when waves bounce back and add to those still arriving. *e.g.* A skipping rope shaken at the right speed makes a neat loop that stays in place.
-- **Overtone**: A faint higher note that rings along with the main note. It is at 2, 3 or 4 times the main frequency. *e.g.* A veena string rings at its main note and at its overtones.
-- **Beats**: The swelling and fading you hear when two notes of nearby frequency sound together. *e.g.* Two ceiling fans on nearly the same note make a slow wah, wah, wah.
-- **Rogue wave**: A sea wave much taller than the waves around it. *e.g.* A wave of 25 metres among waves of 12 metres was measured at an oil platform.
-- **Spectrum**: A picture of how much of each pitch is in a sound, drawn as a row of bars. *e.g.* A flute note shows one tall bar and a few small ones.
-- **Spectrogram**: A picture of the pitches in a sound as time goes by, with bright lines for strong pitches. *e.g.* A koel's rising call shows as a climbing line.
-- **Cochlea**: The coiled part of the inner ear that turns sound into signals for the brain. *e.g.* Different places along the cochlea answer different pitches.
-- **Residue pitch**: A pitch you hear that is set by the gaps between several tones, even when no tone has that pitch. *e.g.* Tones of 200, 300 and 400 hertz are heard as a note of 100 hertz.
-- **Interferometer**: A device that splits a beam of light into two, sends them down different paths and adds them again to measure tiny changes. *e.g.* The LIGO detectors are interferometers with arms 4 kilometres long.
-- **Laser**: A narrow beam of light of one colour, with all its waves in step. *e.g.* A laser is used in interferometers to measure tiny distances.
-- **Proton**: A tiny piece of matter in the middle of every atom. It is far smaller than an atom. *e.g.* A hydrogen atom has one proton at its centre.
-- **Gravitational wave**: A ripple in space itself, made when very heavy things such as black holes crash together. *e.g.* LIGO detected gravitational waves from two black holes merging.
+- **Vibration**: A quick back-and-forth shaking. *e.g.* A struck steel plate vibrates, and you feel it buzz on a fingertip.
+- **Wave**: A shake handed along from place to place while the material it passes through stays where it was. *e.g.* Ripples cross a bucket, and the water only moves up and down.
+- **Medium**: The material that hands a wave along. *e.g.* The air in a room is the medium for a veena note.
+- **Crest**: The top of a hump of a wave. *e.g.* On a pond, each ring of ripples is a crest.
+- **Trough**: The bottom of a dip of a wave. *e.g.* Between two ripples on a pond lies a trough.
+- **Wavelength**: The distance from one crest to the next. *e.g.* A note of 1,000 hertz has waves about 34 centimetres long in air.
+- **Amplitude**: The height of a crest above the resting level. For sound, a bigger amplitude is a louder sound. *e.g.* Shaking a rope hard makes crests with a bigger amplitude.
+- **Frequency**: The number of waves sent each second, counted in hertz. *e.g.* A veena string playing 440 hertz sends 440 waves into the air each second.
+- **Hertz**: The unit for frequency: one hertz is one wave each second. *e.g.* A rope shaken 5 times each second makes waves of 5 hertz.
+- **Pitch**: How high or low a note sounds. A higher frequency is heard as a higher pitch. *e.g.* A thin sitar string has a higher pitch than a thick one.
+- **Interference**: The adding of waves where they meet, so that they make a bigger wave or a smaller one. *e.g.* Where two sets of ripples cross, some places are high and some are flat.
+- **In step**: Waves whose crests arrive together, so that they add to a bigger wave. *e.g.* Two children swinging together are in step.
+- **Out of step**: Waves whose crests meet the other's troughs, so that they cancel. *e.g.* Two children swinging in opposite ways are out of step.
+- **Energy**: What lets things move, heat up or change. A wave twice as tall carries four times as much. *e.g.* A loud sound carries energy that can rattle a window.
+- **Noise cancelling**: Removing a steady noise by adding a copy of it turned upside down. *e.g.* Noise-cancelling headphones make a bus engine's drone fade.
+- **Microphone**: A device that changes sound into an electric signal. *e.g.* A phone has a tiny microphone that hears your voice.
+- **Chip**: A tiny part of a machine that does sums very quickly. *e.g.* The chip in a headphone flips a wave upside down in a few millionths of a second.
+- **Rogue wave**: A sea wave far taller than the waves around it, made when many crests arrive together. *e.g.* In 1995 CE a wave about 26 metres high was measured among waves of about 12 metres.
+- **Standing wave**: A wave pattern that stays in place, with still points and swinging places, made when a wave bounces back and adds to itself. *e.g.* A rope shaken at the right speed makes one wide loop that stays in place.
+- **Node**: A still point of a standing wave. *e.g.* The two fixed ends of a veena string are nodes.
+- **Harmonic**: A pattern of a string or tube that rings at 2, 3 or 4 times its lowest frequency. *e.g.* A string with a lowest note of 100 hertz also rings at 200, 300 and 400 hertz.
+- **Overtone**: Another name for a harmonic above the lowest note. *e.g.* A veena string rings at its main note and at its overtones together.
+- **Microwave**: A radio wave of short length, used in ovens and for phone signals. *e.g.* A microwave oven has radio waves about 12 centimetres long.
+- **Beats**: The swelling and fading you hear when two notes of nearly the same frequency sound together. *e.g.* Two fans humming nearly together make a slow wah, wah, wah.
+- **Pure tone**: A smooth wave with one frequency only, the simplest sound. *e.g.* A tuning fork gives a nearly pure tone.
+- **Spectrum**: A picture that shows how much of each pure tone a sound holds, drawn as bars along a line of frequencies. *e.g.* A soft flute note shows one tall bar and a few short ones.
+- **Spectrogram**: A picture of a sound's pure tones as time goes by, with brighter marks for stronger tones. *e.g.* A free phone app can draw a spectrogram as you whistle.
+- **Cochlea**: The coiled tube deep in the ear that splits a sound into pure tones. *e.g.* The cochlea is shaped like a snail's shell.
+- **Basilar membrane**: A thin strip inside the cochlea, narrow and stiff near the entrance and wide and loose at the far end. *e.g.* A high note shakes the strip near the entrance, and a low note shakes it near the far end.
+- **Residue pitch**: A note you hear that is not in the air, found by the ear and brain from the gaps between several tones. *e.g.* Tones of 200, 300 and 400 hertz are heard as a note of 100 hertz.
+- **Laser**: A narrow beam of light of one colour with its waves in step. *e.g.* A laser beam is split in two inside an interferometer.
+- **Interferometer**: A device that splits a beam of light in two, sends the halves down different paths and adds them again to measure tiny changes. *e.g.* Each LIGO detector has two tunnels 4 kilometres long.
+- **Gravitational wave**: A stretching and squeezing of space itself that travels outward from a crash of very heavy things. *e.g.* LIGO caught one on 14 September 2015.
 - **Black hole**: A place where so much matter is packed together that nothing, not even light, can leave it. *e.g.* Two black holes merged far away and sent out gravitational waves.
-- **Energy**: What lets things move, heat up or change. There is no final definition of it. A wave twice as high has four times as much of it. *e.g.* A swinging bell has energy of movement that it hands on to the air as sound.
-- **Pressure**: How hard something pushes on a surface. A sound wave is a pattern of small changes in the pressure of the air. *e.g.* When you press a balloon, the air inside pushes back on the rubber.
-- **Tone colour**: What makes a veena sound different from a flute on the same note. It comes from the mix of pure tones in the sound. *e.g.* You can tell a veena from a flute even when both play sa.
-- **Vibration**: A quick back-and-forth shaking. *e.g.* A bell you have struck vibrates, and you can feel it buzz.
-- **Medium**: The material that a wave passes through, such as air or water. *e.g.* The air in a room is the medium for the sound of a dholak.
-- **Amplitude**: How big a shake is. A bigger shake makes a louder sound. *e.g.* A hard tap on a tabla shakes the skin more widely than a soft tap.
-- **Pitch**: How high or low a note sounds. A higher frequency gives a higher pitch. *e.g.* A thin sitar string has a higher pitch than a thick one.
+- **Atom**: A tiny piece of matter, far smaller than anything a light microscope can show. *e.g.* Every drop of water is made of atoms.
 
 ## Explanations
-### A sound is a wave made by a vibration, with crests and troughs · *defined*
-**Definition:** A vibration is a quick back-and-forth shaking. A wave is that shaking passed on through a material, which is called the medium. A crest is the top of a wave and a trough is the dip.
+### A sound is a shake handed through the air as a wave · *defined*
+**Definition:** A vibration is a quick back-and-forth shake. A wave is that shake handed on through a material. The material is called the medium.
 
-Strike a bell and touch it lightly. You can feel it buzz. That quick back-and-forth shaking is a vibration. The bell pushes the air next to it, and that air pushes the air beyond. A push passed on like this is a wave. The air that carries it is the medium. Shake a rope, and you see the wave. The top of a bump is a crest. The dip between two bumps is a trough.
-- e.g. A ghungroo on a dancer's ankle rings because tiny metal balls inside it shake. The shaking passes through the air as a wave.
-- e.g. Rest a hand on a dholak as it is played. The skin buzzes under your hand, and the air carries the wave to the listener.
-- e.g. Drop a pebble in a bucket. The ripples are waves in water, and the water is their medium.
-### How big a wave is, and how often it comes, set loudness and pitch · *defined*
-**Definition:** Amplitude is the height of a wave, which is how big the shake is. Frequency is how many waves come each second. Pitch is how high or low a note sounds.
+Strike a steel plate with a spoon and touch its rim. You feel a buzz. The plate is shaking back and forth very fast. A quick shake like this is called a vibration. The plate pushes the air beside it. That air pushes the air beyond, and the push crosses the room to your ear. The air itself stays in the room. Only the push travels. A shake handed along like this is called a wave. The material that hands it along is called the medium. For most sounds the medium is air. Water can be a medium too. Drop a pebble in a bucket and the ripples you see are waves in water.
+- e.g. A ghungroo on a dancer's ankle is a small metal bell. At each stamp the shell shakes, and the shake crosses the hall as a wave.
+- e.g. Rest a hand on a mridangam while a player plays. The skin buzzes under your palm.
+- e.g. A leaf floating in a bucket bobs up and down as a ripple passes, and stays where it was.
+### A wave has high points called crests, low points called troughs, and a length · *defined*
+**Definition:** A crest is the highest point of a wave and a trough is the lowest. Wavelength is a length, measured from crest to crest.
 
-Tap a tabla skin softly and then hard. A hard tap shakes the skin more widely, and the sound is louder. The size of the shake is the amplitude. Now pluck a short rubber band and a long one. The short one shakes more times each second. The number of waves each second is the frequency, counted in hertz. A higher frequency sounds like a higher note. How high or low a note sounds is its pitch. This lesson adds waves, so it needs these words.
-- e.g. A soft tap and a hard tap on a tabla have about the same pitch. Only the amplitude is different.
-- e.g. A thin sitar string has a higher frequency than a thick one, so it sounds higher.
-- e.g. A note of 440 hertz has 440 waves each second.
-### Waves add where they overlap, and then carry on as if nothing had happened · *defined*
-**Definition:** Where two waves overlap, the height at each point is the sum of the two heights. After they have passed, each goes on as before.
+To add waves you need names for their parts. Tie one end of a long rope to a gate and shake the other end up and down steadily. Humps and dips run along the rope. The top of a hump is called a crest. The bottom of a dip is called a trough. The distance from one crest to the next crest is the wavelength. Ripples on water have crests and troughs you can see. Sound has them too. In a sound wave the 'crest' is a place where the air is squeezed, and the 'trough' is a place where the air is thinned. A note you whistle has squeezed places about 30 centimetres apart.
+- e.g. Sea waves at Marina Beach in Chennai may have crests about 20 metres apart. Their wavelength is 20 metres.
+- e.g. Ripples from a dripping tap into a full bucket have a wavelength of about a centimetre.
+- e.g. A low hum from a fan has a wavelength of about 3 metres. A high whistle has a wavelength of about 10 centimetres.
+### A wave also has a size and a count: amplitude and frequency · *defined*
+**Definition:** Amplitude is the height of a crest above the rest level. Frequency is the number of waves that pass each second, counted in hertz. Pitch is how high or low a note sounds.
 
-Drop two pebbles into a puddle. The ripples spread and cross. Where a crest of one meets a crest of the other, the water rises higher. Where a crest meets a trough, they cancel. Suppose one crest is 3 centimetres high and the other 2. Where they meet, the water is 5 centimetres high. A 3-centimetre crest meeting a 3-centimetre trough leaves the water flat. Sound, light and radio do the same. After the waves have passed through each other, each goes on exactly as before. Two balls would collide and change direction, and two waves do not. That is why many voices, radio stations and phone calls can share the same air.
-- e.g. Two people talk across a table. Their sounds cross in the air between them, and you can hear both.
-- e.g. Beams from two torches cross on a wall, and each goes on unchanged.
-- e.g. Thousands of phone calls pass through the same place at the same time as radio waves, and each reaches its own phone.
-### Waves in step make a taller wave, waves out of step cancel, and the energy is not lost · *defined*
-**Definition:** Waves that line up are in step and add to a bigger wave. Waves that are half a wavelength apart are out of step and cancel. Energy only moves from the places where waves cancel to the places where they add.
+Two more words finish the kit. Shake the rope gently, and the crests are low. Shake it hard, and they are high. The height of a crest above the resting rope is called the amplitude. For sound, a bigger amplitude is a louder sound. Now shake the rope slowly and then quickly. The number of waves you send each second is called the frequency. It is counted in hertz, so 5 waves each second is 5 hertz. For sound, a higher frequency is heard as a higher note. How high or low a note sounds is called its pitch. A veena string playing 440 hertz sends 440 waves into the air every second.
+- e.g. A soft tap and a hard tap on a tabla have the same pitch. Only the amplitude differs.
+- e.g. The thin string of a violin has a higher frequency than the thick one, so its note is higher.
+- e.g. A mosquito's whine is near 500 hertz. A lorry's engine hum is near 100 hertz.
+### Where two waves overlap, their heights add, and afterwards each goes on unchanged · *defined*
+**Definition:** Where two waves overlap, the height at each point is the sum of the two heights. A trough counts as a height below zero. After passing through each other, each wave continues as it was.
 
-Take two equal sound waves, each of height 1. In step, they make a wave of height 2. A wave twice as high shakes things four times as hard. Scientists say it has four times the energy. Out of step, they make a wave of height 0, which has none. Now average the two cases. Four times the energy in some places and none in others gives, on average, twice the energy. That is exactly what two separate waves would carry. So energy is not destroyed when waves cancel. It moves to the places where they add up. This is called interference. 'Cancel' means 'cancel here', and not 'vanish from the world'.
-- e.g. Two fingertips tapping a tray of water together should make lines where the water stays still, with rippling water in between.
-- e.g. In step: height 2, energy 4. Out of step: height 0, energy 0. The average is 2, the same as two waves apart.
-- e.g. Light shows the same. A soap bubble's bands of colour come from light waves that add in some colours and cancel in others.
-### Two sources make loud and quiet places, and half a wavelength of extra distance gives a quiet one · *defined*
-**Definition:** A quiet place is where the paths from two sources differ by half a wavelength. A crest from one then meets a trough from the other.
+Drop two pebbles into a still tank, a little apart. Two sets of ripples spread and cross. Watch the place where they cross. Where a crest meets a crest, the water stands higher than either. A crest of 3 centimetres and a crest of 2 centimetres make 5 centimetres. Where a crest meets a trough, they take away from each other. A crest of 3 centimetres and a trough 3 centimetres deep leave the water flat. So the rule is simple: add the heights, and count a trough as a minus. Then something odd happens. Each set of ripples comes out the other side exactly as it went in. Two balls that meet bounce apart. Two waves pass through each other.
+- e.g. Two people talk across a table at the same time. Their sounds cross in the air, and each voice arrives unchanged.
+- e.g. The beams of two torches cross in a dark room, and each still lands where it was pointed.
+- e.g. Thousands of phone calls cross the same air as radio waves, and each reaches the right phone.
+### Waves in step make a bigger wave, and waves out of step cancel · *defined*
+**Definition:** Two waves are in step when their crests arrive together. They are out of step when the crests of one arrive with the troughs of the other. The adding of waves is called interference.
 
-Place two phones playing the same steady note 1 metre apart. At 1,000 hertz, the wave is 34 centimetres long. Walk along a line in front of them. Where you are 17 centimetres nearer to one phone than the other, a crest from one reaches you with a trough from the other. The note is quieter there. Where the difference is a whole 34 centimetres, the crests arrive together, and the note is louder. So as you walk, the note swells and fades in a pattern. Room walls reflect sound and blur the pattern, so listen near the phones and move your head slowly.
-- e.g. In a function hall with two loudspeakers, some seats get a weak bass because the two sounds arrive out of step there.
-- e.g. A ripple tray with two tapping fingers shows still lines in the water at the same kind of places.
-- e.g. Two radio stations on nearly the same frequency can make a wobbling hiss in places where their waves meet out of step.
-### Noise-cancelling headphones add a mirror-image wave to remove a steady hum · *defined*
-**Definition:** A microphone listens to the noise. A speaker plays the opposite wave, a crest where the noise has a trough. The two add to nearly nothing.
+Take two waves of the same wavelength and the same amplitude. Send them along the same path. If their crests travel side by side, we say the waves are in step. Crest adds to crest and trough to trough. The sum is a wave twice as tall. Now slide one wave back by half a wavelength. Its crests now sit beside the other's troughs. We say the waves are out of step. Each crest is taken away by a trough, and the sum is flat. Slide it by a whole wavelength, and the waves are in step again. Scientists call the adding of waves interference. In step gives the biggest sum. Out of step gives the smallest.
+- e.g. Two children push a swing. If both push at the same moment, the swing goes high. If one pushes while the other pulls back, the swing hardly moves.
+- e.g. A soap bubble shows bands of colour. Light bounces off the front and the back of the thin film. The two lots of light add for some colours and cancel for others.
+- e.g. Two fingertips tapping a tray of water together make lines where the water stays almost still.
+- **Thomas Young in London, in 1801 CE:** He named this adding 'interference' and used it to explain the coloured bands in soap films and the bright and dark bands behind two slits. He took it as proof that light is a wave.
+- **Isaac Newton, in his book Opticks of 1704 CE:** He had measured the coloured rings in thin films with great care, and explained them by 'fits' in tiny grains of light. His explanation was later given up, and his measurements were used by Young.
+### When waves cancel in one place, their energy has moved to another place · *defined*
+**Definition:** Energy is not destroyed when waves cancel. The places where waves add hold more energy, and the places where they cancel hold less. The total is unchanged.
 
-A noise-cancelling headphone has a tiny microphone near each ear cup. It listens to the noise, such as the drone of an aircraft engine. A chip flips the wave upside down and plays it from a speaker inside the cup. Each crest of the noise meets a trough of the copy, and the sum is close to flat.
-- e.g. A steady engine hum or a fan's drone is cancelled well. A sudden clap is not.
-- e.g. Some cars play the opposite of the engine's hum through the car's speakers to make the cabin quieter.
-- e.g. On a train, cancelling takes away the rumble of the wheels and leaves voices.
-- e.g. The German physicist Paul Lueg patented the idea in the 1930s. The Class 5 lesson on noise tells how engineers developed it.
-- e.g. In December 1986 the pilots Jeana Yeager and Dick Rutan flew the aircraft Voyager non-stop round the world. The flight took about nine days, with the engine just behind them. They wore early noise-cancelling headsets.
-### Cancelling works best for low, steady sounds, because the copy must arrive in time and in the right place · *defined*
-**Definition:** The opposite wave must reach the ear at the same moment as the noise. It makes quiet only in a small zone, about a tenth of a wavelength across.
+If two sounds can add to silence, where does their energy go? Energy is a number scientists calculate for the ability to make things move or change. It never disappears. A wave twice as tall carries four times the energy, since energy grows as the height times itself. Now take two equal waves, each of height 1. Where they are in step, the height is 2 and the energy is 4. Where they are out of step, the height is 0 and the energy is 0. Across the whole room there are as many places of one kind as of the other. The average is 2, exactly what two separate waves carry. So 'cancel' means 'cancel here'. The energy has moved to the loud places.
+- e.g. In a tray of water with two tapping fingers, the still lines lie between lines of extra-tall ripples.
+- e.g. In a hall with two loudspeakers, a seat with weak bass has a seat not far away where the bass is extra strong.
+- e.g. Inside a noise-cancelling headphone the speaker pushes against the incoming sound. Some of the sound's energy ends up as a tiny amount of heat.
+### Two speakers playing one note make loud places and quiet places in a room · *defined*
+**Definition:** A quiet place lies where the distances to the two sources differ by half a wavelength. A loud place lies where they differ by nothing or by a whole wavelength.
 
-Sound crosses 1 centimetre in about 29 millionths of a second. If the microphone is 1 centimetre from the ear, the chip has only that long to measure, flip and play the copy. Modern chips can do it. The quiet zone is small too. It is about a tenth of a wavelength across. A hum of 100 hertz has waves 3.4 metres long, so the zone is about 34 centimetres, big enough for a head. A shriek of 3,400 hertz has waves 10 centimetres long, so the zone is about 1 centimetre, smaller than an ear. So headphones are good at hum and poor at sudden, high sounds such as a horn. Cancelling also cannot cancel what it cannot predict.
-- e.g. On a bus, the engine's drone is cut well, and the conductor's whistle is not.
-- e.g. A cough or a clap gives the chip no time to learn the pattern, so it is not cancelled.
-- e.g. A person who wears the headphones in a quiet room may hear a faint hiss from the electronics.
-### Many waves adding by chance can make a freak wave, as in the Draupner wave of 1995 · *debated*
-**Definition:** A rogue wave is a wave more than twice as high as the waves around it. Scientists agree they exist and argue about how often they appear and what makes them.
+You can walk through this adding. Put two phones 1 metre apart, both playing the same steady note of 1,000 hertz. Its wavelength is about 34 centimetres. Stand where you are equally far from both phones. Crests from both reach you together, and the note is loud. Now move sideways until you are 17 centimetres nearer to one phone. That is half a wavelength. A crest from the near phone now reaches you with a trough from the far one. The note is quieter there. Move on until the difference is a whole 34 centimetres, and the note is loud again. So the room has a pattern of loud and quiet places. Walls bounce the sound about and blur the pattern.
+- e.g. In a wedding hall with two big loudspeakers, some chairs get a weak bass and chairs a few steps away get a strong one.
+- e.g. With one ear covered, moving your head slowly near two phones playing one note makes the note swell and fade.
+- e.g. Two radio masts sending the same signal are placed so that their waves add in the direction of the town.
+### Noise-cancelling headphones add an upside-down copy of the noise · *defined*
+**Definition:** A microphone on the headphone picks up the noise. A chip makes a copy with every crest turned into a trough. A small speaker plays the copy, and the noise and the copy add to almost nothing.
 
-Adding can make big waves too, and not only quiet places. Sea waves come in all lengths, and they add as they cross. Mostly the sum is ordinary. Now and then many crests meet at one place and one moment, and a very tall wave appears and passes. On 1 January 1995 a laser instrument on the Draupner oil platform in the North Sea measured a wave about 25 metres high. The waves around it were about 12 metres high. For many years such waves were called sailors' tales. Scientists now agree they are real. They disagree about how often they happen and why. Some say that chance adding of waves is enough. Others say that waves can also feed energy into each other and focus it.
-- e.g. A ship's captain who has seen waves of 5 metres all night can meet one of 12 metres without warning.
-- e.g. On a beach, a wave much taller than the ones before it is sometimes called a 'sneaker wave'. It can catch people at the water's edge.
-- e.g. Such waves are watched for by ship builders, who design for waves taller than the usual.
-- **Researchers who model the sea as many separate waves adding by chance:** With enough waves crossing, a tall one will turn up now and then by chance. This explains many cases without anything special.
-- **Howell Peregrine at Bristol University in 1983, and later researchers:** Waves in deep water can pass energy to each other and gather it into one tall crest. A single wave group can grow much taller than a chance sum would allow.
-### A string fixed at both ends can ring only in certain patterns, called standing waves · *defined*
-**Definition:** Waves bounce back from the fixed ends of a string and add to the waves still going out. Only waves that fit a whole number of half-wavelengths into the string survive.
+Engineers use cancelling to make quiet. A noise-cancelling headphone has a tiny microphone on each ear cup. The microphone picks up the noise outside, such as the drone of a bus engine. A small computer chip makes a copy of that wave turned upside down. Where the noise has a crest, the copy has a trough of the same size. A speaker inside the cup plays the copy. At your ear the noise and the copy arrive together and out of step. Crest meets trough, and the sum is nearly flat. So the headphone removes sound by adding sound. Music from the same speaker is not cancelled, because the chip leaves it out of the copy.
+- e.g. On a night train, the headphones remove the rumble of the wheels and leave the voices of people nearby.
+- e.g. Some cars play the upside-down copy of the engine's hum through the door speakers, to make the cabin quieter.
+- e.g. In December 1986 Jeana Yeager and Dick Rutan flew the aircraft Voyager round the world without landing, in about nine days. They wore early noise-cancelling headsets against the engine's roar.
+- **Paul Lueg, a German physicist, in a patent of the 1930s CE:** He wrote down the idea of cancelling a sound in a pipe with a second sound made out of step by a microphone and a loudspeaker. The electronics of his day were too slow to build it well.
+- **Engineers who favour blocking sound, such as makers of ear defenders:** Thick padded cups and foam plugs stop sound with no electronics at all. They work best on high notes, where cancelling works worst, so many headphones use both.
+### Cancelling works best on low, steady sounds · *defined*
+**Definition:** The copy must reach the ear at the same moment as the noise. It cancels only within a zone about a tenth of a wavelength wide. Low notes have long wavelengths, so they are cancelled well.
 
-A wave can also add to its own echo. That is how a string works. Stretch a string 65 centimetres long between two fixed points. A wave runs along it, reaches the end, and bounces back upside down. The returning wave adds to the wave still going out. Most wavelengths give a muddle. But if exactly one half wavelength fits the string, or two halves, or three, the sum is a neat pattern that stands in place. The ends do not move, and the places between them swing. The longest pattern has a wavelength of 130 centimetres, twice the string's length. The next has 65, then 43. The frequencies are 1, 2 and 3 times the lowest. These are the overtones of the Class 4 lesson. Now we see why they come in those numbers.
-- e.g. On a 65-centimetre string playing 330 hertz, the waves run along the string at about 430 metres each second, faster than sound in air.
-- e.g. Touch a string lightly at its middle. A still point is forced there. Only patterns with a still point in the middle survive, and these have 2, 4 or 6 times the lowest frequency.
-- e.g. A skipping rope shaken at the right speed forms one neat loop. Shaken faster, it makes two loops.
-### Air in a tube rings in patterns too, and open and closed tubes give different sets of notes · *defined*
-**Definition:** A tube open at both ends rings at 1, 2, 3, 4 times its lowest note, and higher multiples. A tube closed at one end rings only at 1, 3, 5 times its lowest note, and the higher odd multiples.
+Why do such headphones remove a drone and leave a whistle? There are two reasons. The first is size. The copy cancels the noise only in a small zone, about a tenth of a wavelength across. A drone of 100 hertz has a wavelength of 3.4 metres, so the quiet zone is about 34 centimetres wide. That covers the ear easily. A whistle of 3,400 hertz has a wavelength of 10 centimetres. Its quiet zone is 1 centimetre, smaller than an ear. The second reason is time. The chip must measure the noise, flip it and play it within a few millionths of a second. A steady drone repeats, so the chip can keep up. A sudden clap is over before the chip can copy it.
+- e.g. On a bus, the engine's drone is cut well and the conductor's whistle is not.
+- e.g. A cough or a dropped steel plate gets through, because nothing about it could be predicted.
+- e.g. In a very quiet room a wearer may hear a faint hiss, which is made by the headphone's own electronics.
+### At sea, many waves can add by chance into one giant wave · *debated*
+**Definition:** A rogue wave is a sea wave more than twice as high as the tall waves around it. Scientists agree that such waves exist. They disagree about how they form and how often.
 
-The same adding gives patterns in the air of a tube. At an open end the air is free to move, and at a closed end it cannot. A tube open at both ends, such as a flute or a bansuri, rings with every multiple: 1, 2, 3, 4 times its lowest note. A tube closed at one end, such as a clarinet, rings only with the odd multiples: 1, 3, 5. That gives the two instruments a different mix of notes inside each sound. Take a tube 17 centimetres long, closed at one end. Its lowest wave is 4 times the length, 68 centimetres, which is a note of roughly 500 hertz. The next note it can ring is not 1,000 but 1,500.
-- e.g. A clarinet sounds hollow because its sound lacks the even multiples.
-- e.g. A flute sounds bright and clear because its sound holds every multiple.
-- e.g. A straw with one end closed by a finger gives a lower note than the same straw open at both ends.
-### Rooms and ovens have standing waves too: bathrooms boom at some notes, and ovens cook unevenly · *defined*
-**Definition:** Waves bouncing between walls make standing waves in a room. Some notes are made louder by the room, and some radio waves in an oven make hot and cold spots.
+Adding can also make something very big. The sea carries waves of many wavelengths at once, travelling at different speeds. They cross and add all the time. Mostly the sum is ordinary. Now and then many crests arrive at one place at one moment. Their sum is a single wave far taller than the rest. On 1 January 1995 a laser on the Draupner gas platform in the North Sea measured such a wave. It was about 26 metres high, among waves of about 12 metres. Before that, many scientists had treated sailors' reports of giant waves as stories. The measurement showed that the sailors were right. How such waves form is still argued.
+- e.g. A ship that has met waves of 5 metres all night can meet one of 12 metres without warning.
+- e.g. On a beach, one wave now and then runs much farther up the sand than those before it. Stay well back from the water in rough weather.
+- e.g. The Indian National Centre for Ocean Information Services in Hyderabad issues high-wave alerts for the coasts of India.
+- **Researchers who treat the sea as many separate waves adding by chance, following Michael Longuet-Higgins in the 1950s CE:** With enough waves crossing, a very tall sum must turn up now and then. On this view rogue waves are rare and need no special cause.
+- **Howell Peregrine at Bristol University in 1983 CE, and later researchers:** Waves in deep water can also pass energy to one another and gather it into one crest. On this view a wave can grow taller than chance adding allows, and rogue waves are more common.
+### A wave on a string adds to its own reflection and makes a pattern that stays in place · *defined*
+**Definition:** A standing wave is a pattern made when a wave and its reflection add. Some points, called nodes, never move. The points between them swing the most.
 
-A bathroom 2 metres wide has a standing wave when half a wavelength fits between its walls. That is a wave of 4 metres, which is a note of 343 divided by 4 metres, about 86 hertz. There are more at 172 and 258 hertz. When you hum near one of these notes, the room joins in and the note booms. A microwave oven does the same with radio waves 12 centimetres long. A standing wave inside has hot spots about 6 centimetres apart, with cold spots between. That is why the plate turns, to carry food through the hot spots. Teachers sometimes use melted spots in chocolate to find the speed of light. This is for grown-ups only.
-- e.g. In a bare hall with parallel walls, certain notes ring and boom, and speech sounds muddy.
-- e.g. A singer in a bathroom finds one low note that is much louder than the rest.
-- e.g. Hot spots in an oven are about 6.1 centimetres apart, so the wave is about 12.2 centimetres long. Multiply 12.2 centimetres by 2,450 million hertz and you get about 300 million metres each second, the speed of light.
-### Beats: two close notes make one note at the middle pitch that swells and fades · *defined*
-**Definition:** Two steady notes with nearly the same frequency are heard as one note with a pitch halfway between them. Its loudness swells and fades as many times each second as the gap between the two frequencies.
+A wave can add to itself. Tie a rope to a gate and send a steady wave along it. At the gate the wave bounces back. Now two waves share the rope: one going out and one coming back. They add. If you shake at just the right speed, something striking appears. The rope forms one wide loop that swings up and down and does not travel. Shake faster and you can get two loops, with a point in the middle that hardly moves. A pattern like this is called a standing wave. The still points are called nodes. A plucked string of a veena or a guitar does the same, far too fast to see. Its two fixed ends are always nodes.
+- e.g. A skipping rope turned by two children is one loop of a standing wave. Turned twice as fast with a flick, it can form two loops.
+- e.g. Look closely at a plucked tambura string in good light. It looks like a wide blur in the middle that narrows to nothing at the ends.
+- e.g. The Class 4 lesson on waves met standing waves on a rope. Here we find out why only some patterns appear.
+### Only patterns that fit the string can last, so a string rings at 1, 2, 3 times its lowest frequency · *defined*
+**Definition:** A string fixed at both ends can hold only standing waves with a whole number of loops. Their frequencies are 1, 2, 3, 4 times the lowest one, and upwards. These are called harmonics or overtones.
 
-Play 440 and 444 hertz together. You do not hear two notes. You hear one note at roughly 442 hertz, swelling and fading 4 times each second. Why 4? In one second, one wave gains 4 whole crests on the other. So 4 times a second the two are in step and loud, and 4 times they are out of step and soft. Here is the picture. The sum of two waves is a fast wave with a slowly changing size. The fast part has the average frequency, and the slow part swells at the gap. Piano tuners count beats. On a well-tuned piano, the fifth from A to E beats about 1.5 times each second, on purpose. The beat comes from the 3rd multiple of A, which is 3 times its frequency, and the 2nd multiple of E.
+Why only one loop, or two, or three, and never one and a half? Both ends of the string are held, so both must be nodes. A pattern with one and a half loops would need one end to swing. Such a wave bounces back and forth and soon cancels itself. Only whole numbers of loops last. Each loop is half a wavelength. On a string 65 centimetres long, one loop means a wavelength of 130 centimetres. Two loops mean 65 centimetres. Three loops mean about 43. A shorter wave on the same string has a higher frequency. So the string can ring at its lowest frequency, and at 2 times, 3 times and 4 times that. These are called harmonics, or overtones. A plucked string rings in several of them together.
+- e.g. If the lowest note of a guitar string is 110 hertz, the same string also rings at 220, 330 and 440 hertz.
+- e.g. Touch a ringing string lightly at its exact middle. The one-loop pattern dies and the two-loop pattern stays, so the note jumps up.
+- e.g. A plain drum skin rings in patterns whose frequencies are not whole-number multiples, which is why most drums have no clear note.
+- **Marin Mersenne in France, in 1636 CE, and Joseph Sauveur in about 1700 CE:** Mersenne noticed faint higher notes inside the note of one string. Sauveur showed that they belong to the string ringing in 2, 3 or 4 loops at once, and named the still points nodes.
+- **C. V. Raman in Kolkata, in 1920 CE and after:** He showed that the mridangam and the tabla are unlike other drums. Their makers put a black patch on the skin, and the patch shifts the patterns. The overtones then fall close to 2, 3, 4 and 5 times the lowest. The makers had found this by ear, long before.
+### Air in a tube rings in standing waves too, and open and closed tubes give different sets · *defined*
+**Definition:** A tube open at both ends rings at 1, 2, 3, 4 times its lowest frequency. A tube closed at one end rings only at 1, 3, 5 times its lowest frequency.
+
+The air inside a tube can hold standing waves, as a string does. A sound wave runs down the tube, bounces at the end and adds to itself. What matters is the kind of end. At an open end the air is free to move. At a closed end the air cannot move, so there is a node. A bansuri is open at both ends in effect. It holds 1, 2, 3 or 4 loops, so it rings at every multiple of its lowest frequency. A tube closed at one end has one free end and one node. Only odd patterns fit. It rings at 1, 3 and 5 times its lowest frequency. Its lowest note is also lower than that of an open tube of the same length.
+- e.g. A straw blown across the top gives a note. Close the bottom with a finger, and the note drops by about an octave.
+- e.g. A clarinet behaves as a tube closed at one end. Its sound is short of the 2nd and 4th overtones, which gives it a hollow tone.
+- e.g. A tube 17 centimetres long, closed at one end, rings near 500 hertz. Its next note is near 1,500 hertz, and there is none at 1,000.
+### Rooms have standing waves, and so does a microwave oven · *defined*
+**Definition:** Sound bouncing between two walls makes a standing wave when a whole number of half-wavelengths fits between them. The room makes those notes louder.
+
+A room is a box of air, and its walls are ends. Take a bathroom 2 metres wide. A standing wave fits when half a wavelength equals 2 metres. That is a wavelength of 4 metres, which is a note of about 86 hertz. Patterns with 2 and 3 loops fit too, at 172 and 258 hertz. Hum slowly up from a low note in a bathroom. At certain notes the room booms. You have found its standing waves. A microwave oven is a metal box of radio waves about 12 centimetres long. Its standing wave has hot places about 6 centimetres apart, with cooler places between. The plate turns so that the food is carried through the hot places.
+- e.g. A singer in a tiled bathroom finds one or two low notes that come out far louder than the rest.
+- e.g. In a bare hall with flat, facing walls, some bass notes boom and speech sounds muddy.
+- e.g. Idlis reheated on a microwave plate that does not turn come out hot in patches and cold in others.
+### Beats: two notes of nearly the same frequency are heard as one note that swells and fades · *defined*
+**Definition:** Two steady notes close in frequency add to one note whose loudness rises and falls. The number of swells each second, called beats, equals the difference between the two frequencies.
+
+So far the two waves had the same frequency. Now let them differ a little. Play 440 hertz and 444 hertz together. You do not hear two notes. You hear one note that grows loud and soft, 4 times each second. Here is why. At one moment the two waves are in step, and they add. But one wave sends 4 more crests each second than the other. So the waves slip apart. An eighth of a second later they are out of step and cancel. Another eighth later, they are back in step. In each second this happens 4 times, because 444 minus 440 is 4. These swells are called beats. The note you hear has the frequency between the two, close to 442 hertz.
 - e.g. Two ceiling fans humming on nearly the same note make a slow wah, wah, wah.
-- e.g. On a plane with two engines, a slow throb in the cabin is the two engines' beats.
-- e.g. A tuner counts beats for 10 seconds. 40 beats means a gap of 4 hertz.
-### When the beats get fast enough, some listeners hear a new low note at the beat rate · *idea*
-**Definition:** Two loud notes more than about 20 hertz apart can seem to make a third, lower note at the gap. That note is not in the air.
+- e.g. A veena player tuning a string against the tambura listens for the beats to slow down and stop. No beats means the two notes match.
+- e.g. A piano tuner counts beats with a watch. 40 beats in 10 seconds means the two strings are 4 hertz apart.
+### When beats come too fast to count, some listeners hear a third, low note that is not in the air · *idea*
+**Definition:** Two loud notes far enough apart can make a listener hear a third note at the difference of their frequencies. A microphone in the room does not find that note.
 
-At 4 beats a second you can count the swells. At 30 they blur into a roughness. At 100 or more, some listeners hear a faint third note. Play 1,000 and 1,200 hertz together, softly. Many people hear a low note at 200 hertz, the gap between them. The violinist Giuseppe Tartini described such third sounds in about 1714 CE. Part of this seems to be made inside the ear, which does not respond evenly to every loudness. Part may be made in the brain. So this note is not in the air at all. The air holds only two notes. The third is made by the listener. How much comes from the ear and how much from the brain is still studied.
-- e.g. A violinist playing two high notes together hears a third, low note under them.
-- e.g. A pair of whistles blown softly can give a deep hum in the listener's head.
-- e.g. A rattle of cymbals can seem to carry a low throb that no instrument plays.
-- **Giuseppe Tartini, violinist, in about 1714 CE:** Tartini heard a third sound when he played two notes together on a violin. He used it to check that his two notes were in tune.
-- **Hermann von Helmholtz, in 1856 CE:** He explained third notes by the ear's response, which does not follow loudness in proportion. This makes the ear add and subtract the two notes itself.
-### Every steady sound is a recipe of pure tones, as Fourier showed · *defined*
-**Definition:** A pure tone is a smooth wave of one frequency. Any steady wave can be built by adding pure tones, each with the right size.
+Make the two notes move further apart. At 4 beats a second you can count the swells. At 30 a second they blur into a harsh buzz. Beyond that, something new can happen. Play 1,000 hertz and 1,200 hertz together, fairly loud. Many listeners hear a faint low note as well, at 200 hertz. That is the difference between the two. A microphone finds only two notes in the air. So the third note is made in the listener. The ear does not answer a loud sound in exact proportion, and that bends the sum. The brain may add something as well. How much comes from the ear and how much from the brain is still studied.
+- e.g. Two nadaswarams played loudly together on close high notes can seem to carry a low hum beneath them.
+- e.g. Violin teachers use the third note as a check. When two strings are played exactly in tune, the low note is steady.
+- e.g. Two whistles blown together by two people can make a buzz that seems to sit inside the listener's head.
+- **Giuseppe Tartini, an Italian violinist, in about 1714 CE:** He noticed a third sound when he played two notes together on the violin, and taught his students to listen for it. The German organist Georg Sorge described it in print before him, in 1745 CE.
+- **Hermann von Helmholtz in Germany, in 1856 CE:** He explained the third note by the ear itself. The ear's response is bent for loud sounds, and a bent response to two notes produces new notes at their difference and their sum.
+### Every steady sound can be built by adding pure tones · *defined*
+**Definition:** A pure tone is the simplest sound: a smooth wave with a single frequency. Any steady sound can be made by adding pure tones of the right frequencies and sizes.
 
-Now the other way round: can we take one sound apart into simple waves? A tuning fork gives a nearly pure tone, a smooth wave of one frequency. A veena note is not smooth. It is a sum of a pure tone and its multiples, each of a particular size. Take a steady wave with flat tops and flat bottoms, like a row of steps. Add a pure tone, then one at 3 times the frequency with one-third the size, then one at 5 times with one-fifth the size. Already the sum looks squarer. Adding more makes the corners sharper. The French mathematician Joseph Fourier began this idea in 1807 CE. Every steady sound has such a recipe, and the recipe decides how the sound sounds.
-- e.g. A flute played softly in its low range is close to a pure tone. A sitar note has a long row of tones.
-- e.g. A buzzer's square-looking wave is the 1st, 3rd and 5th tones, each smaller than the one before.
-- e.g. A veena note and a flute note at the same pitch have different recipes of tones. That is why we can tell them apart.
-- **Joseph Fourier, a French mathematician, in 1807 CE:** Any wave, even one with sharp corners, can be built by adding smooth waves. He had worked this out for the flow of heat in a bar.
-- **Hermann von Helmholtz, a German scientist, in 1863 CE:** The tone colour of an instrument comes from the sizes of the pure tones in its note. He tested the idea by building notes from tuning forks.
-### A spectrum is a picture of the recipe, and a spectrogram shows how it changes in time · *defined*
-**Definition:** A spectrum shows how much of each pitch is in a sound. A spectrogram shows the pitches across time.
+You have added waves together. Can a sound be taken apart? Start with the simplest sound there is. A tuning fork, or a soft whistle, gives a smooth wave with one frequency only. This is called a pure tone. A veena note is not smooth. Its wave has a jagged, repeating shape. In 1807 CE the French mathematician Joseph Fourier claimed something bold. Any repeating wave, however jagged, is a sum of pure tones. You need one at the lowest frequency, and others at 2, 3, 4 times that, each of the right size. These are the same harmonics a string rings in. So every steady sound has a recipe. The recipe says how much of each pure tone to add.
+- e.g. A flute played softly and low is close to one pure tone. A veena note has a long row of strong harmonics.
+- e.g. A veena and a flute playing the same sa have the same lowest frequency and different recipes. That is how you tell them apart.
+- e.g. The harsh note of a buzzer is built mostly from harmonics 1, 3 and 5, each smaller than the one before.
+- **Joseph Fourier in France, in 1807 CE:** Any wave, even one with sharp corners, can be built by adding smooth waves. He had found this while working out how heat spreads along a metal bar.
+- **Joseph-Louis Lagrange, one of the judges of Fourier's paper:** Smooth waves can never add up to a shape with a sharp corner. For this reason the Paris Academy did not print the paper. Later work showed that enough smooth waves come as close to a corner as anyone wishes.
+### A spectrum is a picture of a sound's recipe · *defined*
+**Definition:** A spectrum shows how much of each frequency a sound contains. A spectrogram shows how the spectrum changes from moment to moment.
 
-How can we draw this recipe on paper? A spectrum is a row of bars. Each bar is one pitch, and its height is how much of that pitch is in the sound. A flute note shows one tall bar and a few small ones. A veena note shows a tall bar and a long row of smaller ones at 2, 3 and 4 times the pitch. A spectrogram turns the picture on its side and lets time run along. Pitch goes up the page and brightness shows strength. A koel's rising call shows as a climbing line. A phone app can draw one as you listen. Apps that name a bird by listening to the song use these pictures. A spectrogram lets you see what the ear does without seeing.
-- e.g. A koel's call shows a rising row of bright lines.
-- e.g. Speech shows bands of brightness that move as the mouth changes shape.
-- e.g. A cough is a bright smear with no clear lines, because a short sound has a wide mix of tones.
-### The ear takes the recipe apart: different places along the cochlea answer different pitches · *defined*
-**Definition:** The strip inside the cochlea is stiff and narrow at one end and loose and wide at the other. So each pitch makes a different place shake most.
+A recipe can be drawn. Lay out the frequencies along a line, low on the left and high on the right. Above each frequency draw a bar. The height of the bar shows how much of that pure tone the sound holds. This picture is called a spectrum. The spectrum of a soft flute note is one tall bar and a few short ones. The spectrum of a veena note is a row of bars at 1, 2, 3, 4 times the lowest frequency. Sounds change, so there is a second picture. A spectrogram shows time running across the page and frequency running up it. Brighter marks mean stronger tones. Free phone apps draw one as you listen.
+- e.g. On a spectrogram, the rising 'ku-oo, ku-oo' of a male koel in April shows as lines that climb.
+- e.g. Speech shows as bright bands that slide up and down as the mouth changes shape.
+- e.g. Apps that name a bird from the song compare the spectrogram of what they hear with thousands of stored ones.
+### The ear takes a sound apart: each frequency shakes a different place inside it · *defined*
+**Definition:** The cochlea is a coiled, fluid-filled tube deep in the ear. A strip inside it, the basilar membrane, shakes near the entrance for high frequencies and near the far end for low ones.
 
-Does the ear do this splitting? Deep in the ear is the cochlea, a coiled tube like a snail shell. Inside it, a strip called the basilar membrane is narrow and stiff near the entrance, and wide and loose at the far end. A high pitch shakes the strip near the entrance. A low pitch shakes it near the far end. So every pitch has its own place, and a mixed sound shakes many places at once. The ear does Fourier's sum in reverse. It splits a sound into its pure tones before the brain sees it. The strip is about 3.5 centimetres long when unrolled.
-- e.g. Hearing loss from noise often takes the high notes first, because the hair cells near the entrance wear out first.
-- e.g. A whistle at 4,000 hertz shakes a place near the entrance, and a low drum at 100 hertz shakes a place near the far end.
-- e.g. A sound with many tones shakes many places at once, and the brain reads them together.
-- e.g. The Hungarian-born scientist Georg von Bekesy found this by watching the membrane in cochleas taken from people who had died. He won the Nobel Prize in 1961.
-### The missing note: tones at 200, 300 and 400 hertz are heard as a note of 100 hertz · *debated*
-**Definition:** The pitch we hear can be set by the steady gap between tones, even when no tone at that pitch is present.
+Your ear draws a spectrum too. Deep inside each ear is a tube coiled like a snail's shell. It is called the cochlea. Along the inside runs a thin strip called the basilar membrane. Near the entrance the strip is narrow and stiff. At the far end it is wide and loose. Stiff things shake fast and loose things shake slowly. So a high note shakes the strip most near the entrance, and a low note shakes it most near the far end. Every frequency has its own place. A veena note, with all its harmonics, shakes several places at once. Tiny sensing cells along the strip report which places are shaking. So the ear splits a sound into pure tones.
+- e.g. A whistle of 4,000 hertz shakes the strip near the entrance. A drum note of 100 hertz shakes it near the far end.
+- e.g. Years of loud noise usually take the high notes first, because the sensing cells near the entrance are damaged first. Keep the volume low in earphones.
+- e.g. Unrolled, the strip is about 3.5 centimetres long, shorter than a matchstick.
+- **Hermann von Helmholtz, in 1863 CE:** He proposed that the ear holds a row of tiny tuned strings. Each one answers a single frequency. Sing into an open piano, and its strings answer in the same way.
+- **Georg von Békésy, a Hungarian-born scientist, from the 1920s to the 1940s CE:** He watched the membrane in cochleas from people who had died. He saw no separate strings. A wave travels along the whole strip and is biggest at one place, which depends on the frequency. He received a Nobel Prize in 1961.
+### The missing note: people hear a low note when only its harmonics are played · *debated*
+**Definition:** Play tones at 200, 300 and 400 hertz together, and listeners hear a note of 100 hertz. No tone of 100 hertz is in the air. Scientists agree this happens and disagree about how.
 
-The ear can even hear a note that is not there. Play tones of 200, 300 and 400 hertz together, with nothing at 100. People hear a note of 100 hertz. The ear and brain take the steady gap between the tones as the pitch. Small phone speakers cannot make 100 hertz at all, yet a bass line on a phone still sounds low. The multiples are there, so the brain fills in the missing note. Scientists agree this happens. They do not agree how. One view says that the brain compares the spacing of the tones. Another says that the brain counts the repeating pattern of the wave in time. Both views have support.
-- e.g. A small radio with a tiny speaker still seems to play a deep voice.
-- e.g. A bass note on a veena is heard clearly on a phone recording that cannot hold the lowest tone.
-- e.g. A bell's note often seems lower than any tone that can be found in its sound.
-- **Georg Ohm in 1843 CE and Hermann von Helmholtz:** The ear hears a pitch only when a tone of that pitch is present. The ear splits sound into tones, and a missing tone cannot be heard.
-- **August Seebeck in 1841 CE:** The pitch comes from how often the wave repeats, even if no tone has that frequency. His siren with evenly spaced holes gave a pitch that no single tone made.
-- **Jan Schouten, a Dutch scientist, in 1938 CE:** The pitch of the missing note, called residue pitch, is set by the pattern of the higher tones together. His tests supported Seebeck in part.
-### Short sounds have blurry pitch: the shorter the sound, the wider its mix of tones · *defined*
-**Definition:** A short sound has a wide mix of tones. A sound that lasts 0.1 seconds is spread over about 10 hertz. In general, the spread is about 1 divided by the time in seconds.
+The ear and brain do more than split. Play three pure tones together: 200, 300 and 400 hertz. These are harmonics 2, 3 and 4 of a note of 100 hertz. The 100 itself is left out. Listeners still hear a low note at 100 hertz. A phone uses this every day. Its tiny speaker cannot make the lowest notes of a mridangam at all. It plays their harmonics, and you hear the low note anyway. Scientists agree on the effect. They have argued for more than 150 years about the cause. One side says the brain works from the spacing between the tones. The other says the brain times how often the whole wave repeats.
+- e.g. A small radio seems to carry a deep voice that its speaker cannot produce.
+- e.g. A big temple bell seems to ring on one low note. When its sound is taken apart, no tone at that note is found.
+- e.g. On a phone call, a man's low voice is heard as low, though the phone line cuts off its lowest tone.
+- **Georg Ohm in 1843 CE, later supported by Hermann von Helmholtz:** The ear hears a note only when a pure tone of that frequency is present. On this view a missing tone cannot be heard, and the low note must come from some fault in the ear.
+- **August Seebeck in Germany, in 1841 CE:** The heard note follows how often the wave pattern repeats, whether or not a tone of that frequency is present. He showed it with a siren, a spinning disc with holes that chops a jet of air.
+- **Jan Schouten in the Netherlands, in 1938 CE:** He cancelled the lowest tone exactly, and listeners still heard the low note. He showed that the higher harmonics together produce it, and named it the residue.
+### A very short sound cannot have a sharp pitch · *defined*
+**Definition:** The shorter a sound lasts, the wider the spread of pure tones in it. The spread in hertz is roughly 1 divided by the length of the sound in seconds.
 
-A tambura note rings for seconds, and its pitch is sharp. A quick tap on a tabla lasts about a hundredth of a second. So its mix of tones is spread over roughly 100 hertz or more, and its pitch is blurred. A hand clap is shorter and spreads wider still. You cannot have a very short sound with a very sharp pitch. The Hungarian-born scientist Dennis Gabor wrote this down in 1946 CE. Physicists see a likeness with a rule in quantum physics, in which position and speed cannot both be sharp. The likeness is a parallel in the sums of waves. It is not a proof of anything about minds or the quantum world.
-- e.g. A sharp click has a very wide mix of tones, and no clear pitch.
-- e.g. A note lasting 0.1 seconds is blurred by about 10 hertz, and one lasting 1 second by about 1 hertz.
-- e.g. A very fast trill of notes is hard to tune, because each note is too short to have a sharp pitch.
-### Adding light waves can measure a change smaller than a proton: the LIGO detectors · *defined*
-**Definition:** An interferometer splits light into two beams, sends them down two paths and adds them again. The sum changes with a tiny change in path length.
+A tambura string rings for several seconds, and its pitch is clear. A sharp clap has no pitch you could sing. Why? To have one exact frequency, a wave must repeat many times. A sound that lasts only a moment has no room to repeat. Fourier's sum shows that a short burst is a mix of many pure tones, spread over a range. The shorter the burst, the wider the range. A sound lasting one second is spread over roughly 1 hertz. A sound lasting a tenth of a second is spread over roughly 10 hertz. A click lasting a thousandth of a second is spread over roughly 1,000 hertz. So a sound cannot be both very short and very exact in pitch.
+- e.g. A finger snap and the tick of a clock have no clear note, because each is over in a few thousandths of a second.
+- e.g. In a very fast run of notes on a violin, each note is too short for a listener to judge its tuning exactly.
+- e.g. A slap on the edge of a kanjira is a sharp crack. A stroke that lets the skin ring gives a tone you can hum.
+- **Dennis Gabor, a Hungarian-born engineer in Britain, in 1946 CE:** He wrote an exact rule for the trade-off between how long a sound lasts and how sharp its pitch is. He proposed describing sounds as tiny grains, each with a time and a frequency.
+- **Physicists who compare this with Heisenberg's rule:** Quantum physics is the physics of atoms and smaller things. Werner Heisenberg's rule of 1927 CE says that where such a tiny thing is, and how it moves, cannot both be exact. The sums are of the same kind, because both involve waves. The likeness is a parallel in the mathematics and proves nothing about minds.
+### Adding two beams of light can measure a change far smaller than an atom · *defined*
+**Definition:** An interferometer splits a beam of light in two, sends the halves along two paths and adds them again. A tiny change in the length of either path changes the brightness of the sum.
 
-Adding waves can also work as a very fine ruler. Split a beam of laser light. Send the halves down two tunnels 4 kilometres long at right angles, bring them back and add them. If both paths stay equal, the halves add in the same way every time, and the brightness stays steady. If one path changes by a tiny fraction of a wavelength, the brightness changes. This is how the LIGO detectors in the United States caught gravitational waves on 14 September 2015. The change they measured was about a thousandth of the width of a proton, a millionth of a millionth of a millionth of a metre. Scientists from institutes in India took part, and a detector called LIGO-India has been approved near Aundha, in the Hingoli district of Maharashtra.
-- e.g. The same trick was used in 1887 by Albert Michelson and Edward Morley. They tested whether the speed of light changed with the Earth's motion.
-- e.g. A thin film of soap shows colours because light from its front and back surfaces adds, with each colour in step at a different thickness.
-- e.g. Some laser distance meters compare the light they send with the light that returns, to measure distance.
-- **Albert Michelson and Edward Morley in 1887 CE:** They used an interferometer to look for a change in the speed of light as the Earth moved. They found none, a result that later helped lead to Einstein's new ideas about space and time.
-- **Barry Barish, Kip Thorne and Rainer Weiss, who helped lead the LIGO project:** They built interferometers so steady and quiet that waves from two black holes merging, more than a billion light-years away, could be seen. They shared the Nobel Prize in 2017.
-### Is a sound one thing or many? A note is a sum, and yet we hear it as one · *idea*
-**Definition:** A sound can be taken apart into pure tones, yet the ear gives us one note. Where the 'one' comes from is not settled.
+Cancelling is very sensitive, and that makes it a fine ruler. Split a beam of laser light in two. Send the halves down two long tunnels and bounce them back with mirrors. Add them again, arranged so that they are out of step and cancel. The sum is dark. Now let one tunnel change in length by a tiny part of a wavelength. The halves no longer cancel exactly, and a little light appears. An instrument built this way is called an interferometer. The two LIGO detectors in the United States have tunnels 4 kilometres long. On 14 September 2015 they caught a passing gravitational wave, a stretching and squeezing of space itself. It changed the tunnels' length by far less than the width of an atom's centre.
+- e.g. The wave came from two black holes that merged more than a thousand million light-years away.
+- e.g. Scientists from many Indian institutes are part of the LIGO team. A detector called LIGO-India has been approved near Aundha in the Hingoli district of Maharashtra.
+- e.g. In 1887 CE Albert Michelson and Edward Morley used an interferometer to test whether the speed of light changes with the Earth's motion. It did not.
+- **Albert Michelson and Edward Morley in the United States, in 1887 CE:** They built an interferometer to find the Earth's motion through a medium that light was thought to need. They found no sign of it, and the result later supported Einstein's new account of space, time and light.
+- **Rainer Weiss, Kip Thorne, Barry Barish and Ronald Drever, from the 1970s CE:** They designed and led the building of interferometers steady enough to register gravitational waves. Weiss, Thorne and Barish received a Nobel Prize in 2017.
+### Is a note one thing or many? Nobody has a full account of how many tones become one heard sound · *idea*
+**Definition:** A musical note is a sum of pure tones, and the ear splits it into those tones. Yet a listener hears a single note. How the many become one in hearing is not settled.
 
-Last, a puzzle about all this adding and splitting. A veena note is a sum of many pure tones, and the ear can split it. Yet you hear a single note, and you can tell that it is sa. You do not hear a crowd. In the same way, two phones with two close notes give one swelling note and not two sounds. So what is a sound: the sum or the parts? Physics treats it as a sum that can be taken apart. Psychologists treat the heard note as a whole made by the brain. Some Indian thinkers said that the meaning of a word is carried by the whole word, and not by its separate sounds. Nobody has a single account of how many things become one heard thing.
-- e.g. A choir sings many voices and you hear a chord.
-- e.g. A taste of mango is many chemicals, and you taste one flavour.
-- e.g. A face is many features, and you see one person.
-- **Hermann von Helmholtz in 1863 CE:** With practice and tuned resonators, a listener can hear the separate tones inside a note. The parts are real, and the ear can learn to find them.
-- **Max Wertheimer and the Gestalt psychologists, from 1912 CE:** We hear whole shapes before we hear parts. The whole is not just the sum of the parts, because the brain makes it.
-- **Bhartrihari, a grammarian of the 5th century CE, in the Vakyapadiya:** A word's meaning is carried by the whole word at once, which he called sphota. The separate sounds in order are only the way it is heard.
+One puzzle is left. A veena note is a sum of many pure tones. Your cochlea splits it into those tones. And yet you hear one note, and you can name it as sa. You do not hear a crowd of tones. In the same way, two fans gave you one wobbling hum. So is a note one thing or many? Physics answers that it is a sum, which can be taken apart. Psychologists answer that the heard note is a whole, put together by the brain. An old Indian school of grammar answers that the meaning of a word comes as one whole, and its separate sounds only deliver it. No one has a full account of how many things become one in experience.
+- e.g. A choir of forty voices singing one note is heard as a single, rich sound.
+- e.g. A ripe Alphonso mango gives off hundreds of different scent chemicals, and you smell one thing: mango.
+- e.g. With practice, a listener can pick out the second and third harmonics inside a single tambura note.
+- **Hermann von Helmholtz, in 1863 CE:** With practice, and with hollow glass globes tuned to single tones, a listener can hear the separate harmonics inside a note. The parts are really there, and hearing them is a skill.
+- **Max Wertheimer and the Gestalt psychologists in Germany, from 1912 CE:** We hear and see whole shapes first, and parts only afterwards. Play a tune higher, so that every note changes. It is still the same tune. So the whole is something more than a list of its parts.
+- **Bhartrihari, a grammarian of about the 400s CE, in his Vakyapadiya:** The meaning of a word arrives whole, in one flash, which he called sphota. The separate sounds, coming one after another, only reveal it.
 
 ## Mostly agreed
-- On a piano, the higher multiples of a string are slightly sharper than exact multiples. So a piano is tuned a little sharp at the top and a little flat at the bottom. *How we know:* In 1964 Harvey Fletcher measured the multiples of real piano strings. He showed that a string's stiffness makes them slightly higher than exact multiples. Tuners apply 'stretch tuning' to match.
-- The whole Earth rings like a bell after a very large earthquake. *How we know:* After the Sumatra earthquake of 26 December 2004, instruments around the world recorded the Earth's own standing waves for months. One was a slow squeeze and stretch of about 54 minutes. Another was a swelling and shrinking of about 20 minutes.
-- A songbird can sing two notes at once, because the two sides of its voice organ can each make a sound. *How we know:* Researchers such as Roderick Suthers recorded the sound from each side of a songbird's voice organ, the syrinx. The two sounds add in the air, and the bird can use them separately.
+- The mridangam and the tabla ring with harmonics close to whole-number multiples, unlike most drums. *How we know:* In 1920 CE C. V. Raman and Sivakali Kumar reported this in the journal Nature. They sprinkled fine sand on the skins and saw the patterns of the standing waves. The black patch on the skin, made by the drum makers from a paste, shifts the frequencies into a harmonic row.
+- On a piano the overtones of a string are slightly higher than exact multiples, so pianos are tuned a little wide. *How we know:* In 1964 Harvey Fletcher measured the overtones of real piano strings. A stiff steel string does not bend as freely as an ideal one, and that raises each overtone a little. Tuners stretch the high notes slightly sharp and the low notes slightly flat to match.
+- The whole Earth rings in standing waves after a very large earthquake. *How we know:* The Sumatra earthquake struck on 26 December 2004. For months afterwards, instruments around the world recorded the Earth swelling and shrinking. One pattern repeated about every 54 minutes and another about every 20 minutes.
+- Many songbirds can sing two different notes at the same moment. *How we know:* A bird's voice organ, the syrinx, has two sides. In 1990 Roderick Suthers recorded the sound from each side separately in singing birds. Each side made its own note, and the two notes added in the air.
 
 ## How we found out
-**Joseph Fourier, Joseph-Louis Lagrange, Peter Dirichlet, Hermann von Helmholtz, 1807 CE to 1863 CE.** In 1807 a French mathematician, Joseph Fourier, sent a paper to the Paris Academy. He had been studying how heat flows along a metal bar. He claimed that any shape of wave, even one with sharp corners, could be built by adding smooth waves of different sizes. Many leaders of science doubted him. Joseph-Louis Lagrange argued that smooth waves could never add up to a shape with corners, and the Academy did not print the paper. Fourier kept working, and in 1822 he published his book on heat. In 1829 Peter Dirichlet showed exactly when the idea works. In 1863 Hermann von Helmholtz used it for sound. He showed that the tone colour of an instrument is the recipe of pure tones in its note. Today the idea is used in phones, music players and medical scans.  
-*What people believed before:* That smooth waves cannot add up to a shape with sharp corners, so a general wave cannot be built from them.
+**Joseph Fourier, Joseph-Louis Lagrange, Peter Dirichlet, Hermann von Helmholtz, 1807 to 1863 CE.** Can a jagged wave be built from smooth ones? The answer decides whether a sound can be taken apart at all. In 1807 CE Joseph Fourier, a French mathematician, was studying how heat spreads along a metal bar. He sent the Paris Academy a paper with a bold claim. Any repeating shape, even one with sharp corners, can be made by adding smooth waves of the right sizes. The judges were the leading mathematicians of France. One of them, Joseph-Louis Lagrange, objected. Smooth waves, he said, can never add up to a corner, and that seemed plain common sense. The Academy did not print the paper. Fourier kept working and published his book on heat in 1822 CE. In 1829 CE Peter Dirichlet proved exactly when Fourier's sums work. In 1863 CE Hermann von Helmholtz applied the idea to sound. He showed that the tone of an instrument is its recipe of pure tones. Phones, music files and hospital scanners all use Fourier's idea today.  
+*What people believed before:* That smooth waves can never add up to a shape with sharp corners, so most waves cannot be built from them. It was believable because any few smooth waves added together still look smooth.
 
 ## Challenging perspectives
-- **The ear hears only the tones that are really in the air.** (Georg Ohm in 1843 CE and Hermann von Helmholtz; *rejected*)  
-  For: The ear splits sound into tones along the cochlea. A tone that is absent should make no place shake, and so should not be heard.  
-  Against: People hear a missing note at 100 hertz from tones at 200, 300 and 400, and a third note from two loud notes. So some of what we hear is made by the ear and the brain.
-- **Rogue waves are only the chance adding of ordinary waves.** (Researchers who model the sea as many independent waves; *debated*)  
-  For: With many waves of different lengths crossing, a very tall wave will sometimes appear by chance. This explains most reports without anything special.  
-  Against: The Draupner wave and others seem too tall and too common for chance alone. Deep-water waves may also feed each other, which can focus energy into a single crest.
+- **The ear hears only the tones that are really present in the air.** (Georg Ohm in 1843 CE, supported by Hermann von Helmholtz; *rejected*)  
+  For: The cochlea splits a sound into pure tones, each at its own place. A tone that is absent shakes no place, so it should not be heard.  
+  Against: Listeners hear a note of 100 hertz from tones at 200, 300 and 400, and a third note from two loud ones. So part of what is heard is made by the ear and brain.
+- **Rogue waves are nothing more than ordinary waves adding by chance.** (Ocean researchers following Michael Longuet-Higgins, from the 1950s CE; *debated*)  
+  For: With many waves of different wavelengths crossing, a very tall sum must appear now and then. Tank tests in 2019 rebuilt the Draupner wave from two wave groups crossing at an angle.  
+  Against: Records suggest that such waves may be more common than chance adding predicts. Peregrine's account, in which waves feed one another, would explain the extra ones.
+- **The pitch we hear is worked out from where the cochlea is shaking.** (Researchers in the tradition of Helmholtz and Békésy; *debated*)  
+  For: Each frequency has its own place on the basilar membrane. Damage to one part of the membrane removes hearing for one range of pitch.  
+  Against: For low notes, the nerve signals also fire in time with the wave, and listeners can judge pitch more finely than place alone seems to allow. Many researchers think the brain uses timing as well.
 
 ## Roots
-We have added waves, cancelled a hum and taken a note apart into tones. Now we ask what it means that one sound can be many, and what that tells us about ourselves and the world.
+We have been learning how waves add, cancel and can be taken apart into pure tones. Now we ask what it means that one sound can be many, and many can be one.
 
-**Deep truth.** In Two Phones, One Wobble, the phones played two steady notes, 600 and 604 hertz. You heard a single note whose loudness rose and fell 4 times each second. Nobody pressed a button 4 times a second. The swelling was made where the two waves met. So two sources can make a sound that neither makes alone, and what you hear as one thing can be two. These numbers were worked out on paper. They have not yet been tried, so a real test should come out close to them.  
-*Habit it breaks:* We count sounds by their sources: two phones, two sounds. But the ear counts what arrives in the air, and what arrives is the sum.  
-*Evidence:* One phone alone should give a steady note. Both together should give a note that swells and fades, with the swells coming 4 times each second, the gap between 604 and 600.
+**Deep truth.** In Two Phones, One Wobble, each phone played a perfectly steady note. Together they gave one note that swelled and faded 4 times a second. Neither phone was swelling. The swelling existed only where the two waves met. So something you can hear and count may belong to no single source.  
+*Habit it breaks:* We count sounds by their sources and say 'two phones, two sounds'. We expect every feature of what we hear to come from one source or the other. The beats come from neither.  
+*Evidence:* One phone alone should give a steady note. The two together, at 600 and 604 hertz, should give about 40 swells in 10 seconds, the difference between the two frequencies.
 
-- *who am i:* Your own voice is a sum of many tones from your throat, your chest and your mouth, joined into one. What you call 'my voice' is made of parts that you cannot hear one by one. You are a sum that feels like one thing.
-- *what is life:* A choir, a forest at dawn and a body are many things adding up to one. A living being is not a single thing but many beats that keep together. Life is a sum that holds.
-- *what is this world:* Every wave in the world adds to every other wave where they meet. The sound in this room is one sum of everything that is sounding. The world is not a set of separate things, but a field in which each part adds to all the others.
+- *who am i:* Your voice is a sum of many tones shaped by your throat, mouth and chest, and people hear it as one voice that is yours. Even your own voice reaches you as a sum. What feels single about you is made of many parts adding together.
+- *what is life:* Many songbirds sing with two sides of the voice organ at once, and the two notes add in the air. A forest at dawn is thousands of such sums crossing without spoiling each other. Living beings share one air, and every call passes through every other.
+- *what is this world:* At each point in a room, the air carries one sum of every sound in that room. The separate sounds are still there, because the sum can be taken apart again. So the world at any point is both one thing and many.
 
-Every card in this lesson has made the same point from a new side. Waves add. A hum, a note, a room's boom and a string's pattern are sums, and a sum can be taken apart again into simple parts. What we hear as one is many, and what we hear as many may be one. That is a plain fact about waves. It also loosens the picture of a world made of separate things that only bump into each other. Consciousness is the ground from which every wave, every sum and every hearing arise. Many scientists accept the physics and not this last step, and their view is given below.
+Waves add. A hum, a note, the boom of a room and the pattern on a string are all sums. A sum can be taken apart again into pure tones, by a sum on paper or by the ear. So the same sound is truly one and truly many. Some of what is heard, such as beats, belongs to the meeting of waves and to no single source. Consciousness is the ground from which every wave, every sum and every hearing arise. Many scientists accept the physics and not this last sentence, and their view is given below.
 
-- **Rig Veda 1.164.46:** The truth is one, and the wise call it by many names. (Two phones gave one swelling note, and one note holds many tones. The lesson gives a small, exact picture of one thing said in many ways, and many things heard as one.)
-- **Chandogya Upanishad 6.1.4:** By knowing one lump of clay, one knows all things made of clay. The differences are only names, and what is real is the clay. (By knowing the recipe of pure tones, one knows all sounds. A veena, a flute and a voice are different names for different sums of the same simple waves.)
-- **Avatamsaka Sutra, with the image of Indra's net as told by the Chinese teacher Fazang, 643 to 712 CE:** Imagine a net of jewels, each of which reflects every other jewel, so that each holds all the rest. (Where waves meet, each point in the air carries the sum of all the waves that reach it. The air holds every sound in the room at every place.)
+- **Rig Veda 1.164.46:** What is real is one, and the wise speak of it in many ways. (One veena note holds many tones, and two phones give one swelling note. The lesson gives a small, exact case of one being many and many being one.)
+- **Chandogya Upanishad, chapter 6 (the teaching of the lump of clay):** By knowing one lump of clay, everything made of clay is known. The different shapes are names, and the clay is what is real. (Every steady sound is made of the same pure tones in different amounts. A veena, a flute and a voice are different recipes of one kind of ingredient.)
+- **The image of Indra's net, from the Avatamsaka Sutra tradition, as taught by the Chinese teacher Fazang (643 to 712 CE):** Picture a net with a jewel at every knot. Each jewel reflects every other jewel, so each holds the whole net. (Every point of that air holds the whole room's sound. A microphone at one point can recover them all.)
 - Science (settled): Waves add where they meet, and every steady sound is a sum of pure tones. This holds for sound, water, light and radio.
 - Science (open): How the ear and brain turn a sum of tones into one heard note, and where a missing note is made, is not fully understood.
 - Other view, Daniel Dennett, a philosopher who studied the mind: The unity we feel in hearing may be less mysterious than it seems. The brain stitches many parts into a story, and the 'one' we hear is a useful summary. On this view no ground of consciousness is needed to explain it.
-- Practice, Hum until the wobble stops (3 min): Sit with your child. Both of you hum the same low note. Then the child slowly slides their note up a tiny bit until a slow wobble appears. Slide it slowly closer again until the wobble slows and stops. Ask: where is the wobble, in your hum or in mine?
-- Ask: If your voice is a sum, which part of it is you?
-- Ask: A quiet can be made by adding a sound. Does that change what you think silence is?
-- Ask: What in your day is one thing that you know is really many?
+- Practice, Hum until the wobble stops (3 min): Sit facing your child. Both of you hum the same low note, softly. Now ask your child to slide their note up a tiny bit, very slowly, until a slow wobble appears between you. Then they slide back until the wobble slows and stops. Ask: where was the wobble, in your hum or in mine?
+- Ask: If your voice is a sum of many tones, which part of it is you?
+- Ask: The beats belonged to neither phone. What else in your life belongs to a meeting, and to neither side alone?
+- Ask: Quiet can be made by adding sound. What, then, is silence?
 
 ## Deep and big questions
-- *deep:* Two waves meet and cancel, and the water goes flat. The energy was not destroyed. Where did it go? (hint: Add up the energy at every place along the line, and not only at the quiet one.)
-- *deep:* You hear one swelling note from two phones. Is there one sound in the room, or two? (hint: Ask what reaches your ear, and then ask what each phone is doing.)
-- *big:* A noise-cancelling headphone adds sound to make quiet. Is quiet the absence of sound, or a sum that comes to zero? (hint: Think of a bank account where money comes in and goes out and the balance is zero.)
-- *deep:* A string rings only in certain patterns. Is that a rule the string follows, or just what is left after all the other waves cancel themselves out? (hint: Think about what happens to a wave that does not fit, after it has bounced back and forth many times.)
-- *deep:* You hear a note at 100 hertz that is not in the air. Where is the note: in the air, in the ear or in the brain? (hint: Ask what you could measure with a microphone, and what only a listener could report.)
-- *big:* A sound is a sum of pure tones, and yet we hear it as one. What else do you meet as a single thing that is really a sum? (hint: Think of a taste, a face or a crowd, and ask what its parts are.)
-- *deep:* A short sound has a blurry pitch, and a sharp pitch needs time. Why might the world have a trade-off like that? (hint: Try to make a sharp pitch with one single push, and see what is missing.)
-- *big:* Two laser beams added in a 4-kilometre tunnel can feel a change a thousand times smaller than a proton. What does that say about adding waves as a way of seeing? (hint: Think about how much a tiny change matters to a sum of two waves that is exactly balanced.)
-- *big:* A wave of 25 metres appeared among waves of 12 metres. Should a ship plan for waves that nobody has yet seen? (hint: Ask what a sailor knows about the sea that a chart does not.)
+- *deep:* Two waves meet and cancel, and the water lies flat. The energy was not destroyed. So where is it at that moment? (hint: Add up the energy at every place along the tray, and not only at the flat one.)
+- *deep:* Two waves pass through each other and come out unchanged. While they overlapped, were there two waves in the water or one? (hint: Ask what you could measure at the crossing place, and what you would need to know to tell them apart.)
+- *deep:* You hear one swelling note from two phones. Is there one sound in the room, or two? (hint: Ask what each phone is doing. Then ask what reaches your ear.)
+- *big:* A headphone makes quiet by adding sound. Is quiet the absence of sound, or a sum that comes to zero? (hint: Think of a see-saw with equal weights on both sides. Is nothing pushing on it?)
+- *deep:* A string rings only in whole numbers of loops. Is that a rule the string obeys, or simply what is left after every other wave has cancelled itself? (hint: Follow a wave that does not fit, as it bounces back and forth many times.)
+- *deep:* You hear a note of 100 hertz that no microphone can find. Where is that note: in the air, in the ear, or in you? (hint: List what a microphone could report, and what only a listener could report.)
+- *big:* A veena note is many tones, and you hear one. What else do you meet as a single thing that is really a sum? (hint: Think of a taste, a face, a crowd or a colour, and ask what the parts are.)
+- *deep:* A short sound cannot have a sharp pitch. Is that a limit of our ears and instruments, or a fact about what 'pitch' means? (hint: Try to say what the frequency of a single clap would even be.)
+- *big:* The makers of the mridangam found by ear what Raman later found by measuring. Are listening and measuring two ways of knowing the same thing? (hint: Ask what each one can find that the other cannot.)
 
 ## Story: Two Fans on the Night Train
-*A made-up story set on an overnight train from Chennai to Madurai. Deepa, Imran and Anjali are imagined. The science is real: two close notes beat, noise-cancelling headphones add an upside-down copy of a steady hum, a room has notes that boom, and the sound of a hum is a recipe of pure tones. What a hum feels like to anyone is not known.*
+*A made-up story set on an overnight train from Chennai to Madurai. Deepa, Imran and Anjali are imagined. The science is real: two close notes beat, noise-cancelling headphones add an upside-down copy of a steady hum, a compartment has notes that boom, a hum is a recipe of pure tones, and three harmonics can make a listener hear a lower note that is not played.*
 
 The night train from Chennai to Madurai rattled through the dark. In a sleeper compartment, ten-year-old Deepa lay on the lower berth with her eyes open. Across from her, Imran, who was nine, knelt on the seat with his nose to the window. Beside him sat Anjali, a sound engineer on her way to a recording job, with a bag of cables on her knees.
 
@@ -277,7 +312,7 @@ Anjali smiled and took a pair of headphones from her bag. 'Try these.' Imran put
 
 'But where does the sound go?' said Deepa. 'It cannot just vanish.'
 
-'Good question. Nothing is made from nothing. Where two waves cancel, others add up somewhere else.'
+'It does not vanish. Where two waves cancel, the energy has gone somewhere else. Here, the little speaker pushes back against the rumble and takes it up. A tiny bit of heat is all that is left of it.'
 
 Imran took the headphones off and began to hum, low. At one note the whole compartment seemed to hum back. 'Whoa!' he said.
 
@@ -289,7 +324,7 @@ Anjali opened an app on her phone and held it near him. 'Hum again.' On the scre
 
 'So everything I hear is a sum?' said Deepa.
 
-'The fans, the wheels, Imran's hum, the rattle of the window, all added together in the air,' said Anjali. 'Your ear takes them apart along a little coiled strip, and your brain puts them back together as one sound. We never hear the parts. We hear what arrives.'
+'The fans, the wheels, Imran's hum, the rattle of the window, all added together in the air,' said Anjali. 'Deep in your ear is a little coiled tube. It takes the sum apart, high notes at one end and low notes at the other. Then you hear the fans as fans and the wheels as wheels. How that last part happens, nobody fully knows.'
 
 'Here is a trick,' said Anjali. She played three tones at once from her phone, very softly, at two hundred, three hundred and four hundred hertz. 'What note do you hear?'
 
@@ -303,14 +338,14 @@ Deepa thought for a while. 'Then how do we know the parts are there?'
 
 Imran put the headphones on again, then took them off. 'The train sounds different without the rumble. Which one is the real train?'
 
-'Both are sums,' said Anjali. 'One has a part taken out.'
+'Both are sums,' said Anjali. 'One has a part taken out. My grandmother played the veena, and she used to say a note is never alone. I only understood her when I first saw a note on a screen.'
 
 Outside, the dark fields slid by. Over the wheels the two fans went on, wah, wah, wah, three times each second, slowly, until Deepa slept.
 
-**For the parent:** A sound we hear as one thing may be many things added together, and what we hear depends on which parts reach us.
+**For the parent:** A sound heard as one thing may be many things added together, and some of what is heard is made where the waves meet or in the listener.
 
-- Ask: If two fans can make a wobble that neither fan has, what other things in your day might be made where two things meet?
-- Ask: If quiet can be made by adding a sound, what would you say silence is?
+- Ask: Two fans made a wobble that neither fan has. What else in your day is made only where two things meet?
+- Ask: Anjali's grandmother said a note is never alone. Anjali saw it on a screen. Did they know the same thing?
 
 ## Games
 ### g1 · Add or Cancel: a card game of waves that meet (25 min)
@@ -553,22 +588,22 @@ Outside, the dark fields slid by. Over the wheels the two fans went on, wah, wah
 1. (count) Two crests meet. One is 3 centimetres high and the other 2. How high is the water there, in centimetres?  
    **Answer:** 5. *Why:* Heights add where waves overlap, so 3 + 2 = 5.
 2. (mcq) A crest 4 centimetres high meets a trough 1 centimetre deep. What is the water like there?  
-   Options: 5 centimetres high / Flat / 3 centimetres high / 3 centimetres deep  
+   Options: 5 centimetres high / 3 centimetres high / Flat / 3 centimetres deep  
    **Answer:** 3 centimetres high. *Why:* A crest of 4 and a trough of minus 1 add to 3, so the water is 3 centimetres high there.
 3. (truefalse) After two waves cross, each wave is changed by the meeting.  
    **Answer:** False. *Why:* Each wave carries on exactly as before. The adding happens only while they overlap.
 4. (fill) A noise-cancelling headphone plays an ____ copy of the noise.  
    **Answer:** ['upside-down', 'upside down', 'opposite']. *Why:* Each crest of the noise is met by a trough of the copy, and they add to nearly nothing.
 5. (mcq) Which sound would headphones cancel best?  
-   Options: The steady drone of a fan / A sudden clap / A shout / A short beep  
+   Options: A short beep / A sudden clap / A shout / The steady drone of a fan  
    **Answer:** The steady drone of a fan. *Why:* A steady sound repeats, so the chip can predict it and play the copy in time. A sudden sound is over before the chip can react.
 6. (write) Why do noise-cancelling headphones not cancel your friend's voice as well as a steady hum?  
    **Answer:** A good answer says that a hum repeats, so the chip can predict it and play the opposite wave in time. A voice changes all the time and cannot be predicted, so the copy cannot match it.. *Why:* Cancelling works best on sounds that repeat, because the chip can predict them.
 7. (mcq) A string is fixed at both ends. Which waves can ring on it?  
-   Options: Waves of any length / Waves that fit whole half-wavelengths into its length / Only the longest waves / Waves that are louder than the others  
+   Options: Waves that fit whole half-wavelengths into its length / Waves of any length / Only the longest waves / Waves that are louder than the others  
    **Answer:** Waves that fit whole half-wavelengths into its length. *Why:* Waves bounce back from the fixed ends and add. Only those that fit a whole number of half-wavelengths survive.
-8. (match) Match each one to the notes it rings at.  
-   **Answer:** A string fixed at both ends → 1, 2, 3, 4 times the lowest note; A tube closed at one end → 1, 3, 5 times the lowest note; A string touched lightly at its middle → 2, 4, 6 times the lowest note; A wave that does not fit the string → It fades into a muddle. *Why:* The still points decide which waves fit. Touching the middle forces a still point there, so only patterns with a still point in the middle survive.
+8. (match) Match each part of the ear to what it does.  
+   **Answer:** Cochlea → A coiled tube that splits a sound into pure tones; Basilar membrane → A strip, stiff near the entrance and loose at the far end; Near the entrance of the strip → Shakes most for a high note; Far end of the strip → Shakes most for a low note. *Why:* Stiff things shake fast and loose things shake slowly, so each frequency has its own place along the strip.
 9. (draw) Draw a string fixed at both ends with one loop, and another with two loops.  
    **Answer:** One drawing shows a single arch between two fixed ends. The other shows two arches, with a still point in the middle.. *Why:* The one-loop pattern has a half-wavelength on the string, and the two-loop pattern has a whole wavelength.
 10. (count) Two notes of 440 hertz and 446 hertz play together. How many swells each second?  
@@ -576,12 +611,11 @@ Outside, the dark fields slid by. Over the wheels the two fans went on, wah, wah
 11. (order) Put these pairs in order of how fast the swells come, slowest first.  
    **Answer:** ['600 and 601 hertz', '600 and 604 hertz', '600 and 606 hertz', '600 and 612 hertz']. *Why:* The swell rate equals the gap in hertz: 1, 4, 6 and 12 swells each second.
 12. (sort) Sort each sound by whether it is nearly a pure tone or a mix of many tones.  
-   **Answer:** a tuning fork → Close to a pure tone; a sitar note → A mix of many tones; a flute played softly → Close to a pure tone; a veena note → A mix of many tones; a loud clap → A mix of many tones. *Why:* A pure tone has one frequency. Most instruments and voices give a long row of tones, and a clap gives a wide smear.
+   **Answer:** a tuning fork → Close to a pure tone; a veena note → A mix of many tones; a soft whistle → Close to a pure tone; a hand clap → A mix of many tones; a click → A mix of many tones. *Why:* A pure tone has one frequency. A veena note has a row of tones, and a clap or click is a wide smear of tones.
 13. (perspective) Is a note one sound or many?  
    **Answer:** Answers vary. A strong answer sees that instruments can take a note apart, and that what we hear is one note made by the ear and brain. Nobody has a single account of how many tones become one note.. *Why:* Both have a point. The parts are real in the air, and the one note is real in hearing.
-14. (mcq) Which sound has the blurrier pitch?  
-   Options: A hum that lasts five seconds / A note on a flute held for two seconds / A long note on a tambura / A tap that lasts a hundredth of a second  
-   **Answer:** A tap that lasts a hundredth of a second. *Why:* A short sound has a wide mix of tones, so its pitch is spread out. A long note has a sharp pitch.
+14. (truefalse) A tambura string that rings for several seconds has a clearer pitch than a hand clap.  
+   **Answer:** True. *Why:* A clear pitch needs a wave to repeat many times. A long note has time to repeat, and a clap is over too soon.
 15. (write) Why can a very short click not have a clear pitch?  
    **Answer:** A good answer says that a very short sound is a mix of many tones, spread over a wide range of frequencies. A clear pitch needs time, so that one frequency can dominate.. *Why:* A sound that lasts a time t has a mix of tones spread over at least about 1 divided by t hertz.
 ### Energy, swells and the recipe of a sound (stretch) (stretch, 15 questions)
@@ -591,7 +625,7 @@ Outside, the dark fields slid by. Over the wheels the two fans went on, wah, wah
 2. (count) In step, two equal waves carry energy 4. Out of step, they carry 0. What is the average of the two cases?  
    **Answer:** 2. *Why:* The average of 4 and 0 is 2, which is what two separate waves of energy 1 would carry. So energy is moved, not lost.
 3. (mcq) Why can headphones cancel a 100 hertz hum over a head but not a 3,400 hertz shriek?  
-   Options: Low sounds are quieter / The microphone cannot hear high sounds / High sounds travel faster / A long wave gives a bigger quiet zone  
+   Options: Low sounds are quieter / The microphone cannot hear high sounds / A long wave gives a bigger quiet zone / High sounds travel faster  
    **Answer:** A long wave gives a bigger quiet zone. *Why:* A 100 hertz wave is 3.4 metres long, so the zone is about 34 centimetres. A 3,400 hertz wave is about 10 centimetres long, so the zone is about 1 centimetre, smaller than an ear.
 4. (fill) A hum has waves 3.4 metres long. The quiet zone is about a tenth of that, which is ____ centimetres.  
    **Answer:** ['34']. *Why:* 3.4 metres is 340 centimetres, and a tenth of that is 34 centimetres.
@@ -605,7 +639,7 @@ Outside, the dark fields slid by. Over the wheels the two fans went on, wah, wah
 8. (count) Two notes of 1,000 hertz and 1,012 hertz play together. How many swells do you hear in 5 seconds?  
    **Answer:** 60. *Why:* The gap is 12 hertz, so there are 12 swells each second and 12 × 5 = 60 in 5 seconds.
 9. (mcq) Two notes of 440 and 444 hertz play together. What single pitch do you hear, with swells?  
-   Options: Roughly 884 hertz / 4 hertz / Roughly 442 hertz / Roughly 440 hertz only  
+   Options: Roughly 884 hertz / 4 hertz / Roughly 440 hertz only / Roughly 442 hertz  
    **Answer:** Roughly 442 hertz. *Why:* The ear hears one note at about the middle of the two, swelling as often as the gap, which is 4 times each second.
 10. (write) Two phones are both set to 600 hertz. Why might you still hear a slow swell, once every 20 seconds?  
    **Answer:** A good answer says that no two phones are exactly the same. If one is off by a very small amount, such as 0.05 hertz, the gap is tiny, and the swells come very slowly. The swells equal the gap in hertz.. *Why:* A tiny gap in frequency gives a very slow swell.
@@ -622,7 +656,7 @@ Outside, the dark fields slid by. Over the wheels the two fans went on, wah, wah
    **Answer:** About 10 hertz. *Why:* The spread of a sound's tones is at least about 1 divided by its length, and 1 ÷ 0.1 = 10.
 ### Faulty sums and open questions about waves that meet (challenge) (challenge, 15 questions)
 1. (mcq) Wave A is 1, 2, 3, 2, 1 and wave B is -1, -2, -3, -2, -1. What is the sum?  
-   Options: Zero at every point / 2, 4, 6, 4, 2 / 1, 2, 3, 2, 1 / 0, 0, 6, 0, 0  
+   Options: 0, 0, 6, 0, 0 / 2, 4, 6, 4, 2 / 1, 2, 3, 2, 1 / Zero at every point  
    **Answer:** Zero at every point. *Why:* B is A turned upside down, so the heights add to zero at every point. This is how noise-cancelling headphones work.
 2. (write) Waves add where they meet, then each goes on as before. Why can many phone calls share the same air?  
    **Answer:** A good answer says that each wave adds to the others only while they overlap, and carries on unchanged. So many signals can cross the same space and a receiver can pick out its own.. *Why:* Waves do not bump, so they can share a space.
@@ -631,7 +665,7 @@ Outside, the dark fields slid by. Over the wheels the two fans went on, wah, wah
 4. (truefalse) Noise-cancelling headphones work best on low, steady sounds.  
    **Answer:** True. *Why:* A low steady sound repeats, and has a long wave, so the quiet zone is big enough to cover an ear.
 5. (mcq) A tube closed at one end rings at 300 hertz in its lowest pattern. What is the next note it can ring?  
-   Options: 600 hertz / 1,200 hertz / 900 hertz / 450 hertz  
+   Options: 900 hertz / 1,200 hertz / 600 hertz / 450 hertz  
    **Answer:** 900 hertz. *Why:* A tube closed at one end rings only at odd multiples of its lowest note. The next after 1 times is 3 times, and 3 × 300 = 900.
 6. (fill) A string 75 centimetres long is fixed at both ends. The third pattern has a wavelength of ____ centimetres.  
    **Answer:** ['50']. *Why:* The third pattern fits three half-wavelengths into the string, so the wavelength is 2 × 75 ÷ 3 = 50.
@@ -641,16 +675,16 @@ Outside, the dark fields slid by. Over the wheels the two fans went on, wah, wah
    **Answer:** 3. *Why:* 36 beats in 12 seconds is 3 beats each second, and the gap in hertz equals the beats each second.
 9. (order) Rank these note pairs by swells each second, fastest first.  
    **Answer:** ['600 and 612 hertz', '600 and 605 hertz', '600 and 604 hertz', '600 and 601 hertz']. *Why:* The rate equals the gap in hertz: 12, 5, 4 and 1 swells each second.
-10. (mcq) Tones at 1, 3, 5 times have sizes 1, 1/3, 1/5. What size at 7 times?  
-   Options: One ninth / One seventh / One half / One seventeenth  
-   **Answer:** One seventh. *Why:* The pattern is one over the multiple: 1, 1/3, 1/5, so the next in the row is 1/7.
-11. (perspective) Is a sound one thing or many?  
-   **Answer:** Answers vary. A strong answer sees that instruments can find the parts and that hearing makes one note. It also admits that nobody has a single account of how many things become one heard thing.. *Why:* Both are right about different things. Physics finds the parts, and hearing gives the whole.
+10. (mcq) A veena note has tones at 1, 2, 3 and 4 times its lowest. The lowest is 220 hertz. What is the fourth?  
+   Options: 224 hertz / 660 hertz / 880 hertz / 1,100 hertz  
+   **Answer:** 880 hertz. *Why:* The fourth tone is 4 times the lowest, and 4 × 220 = 880 hertz.
+11. (perspective) How does the brain find the missing 100 hertz note in tones of 200, 300 and 400 hertz?  
+   **Answer:** Answers vary. A strong answer sees that both ideas give the same note for these tones, so a test must use tones where they differ. Scientists have argued for more than 150 years.. *Why:* Both ideas fit the effect. No simple test has settled which one the brain uses.
 12. (draw) Draw a bathroom 2 metres wide and show how a standing wave fits between its walls. Mark where half a wavelength lies.  
    **Answer:** A box with two walls, a smooth curve across its width with a still point at each wall and the biggest swing in the middle. A label shows that this is half a wavelength and that the whole wavelength is 4 metres.. *Why:* A standing wave fits when half a wavelength is the width of the room.
-13. (mcq) A sound lasts 0.01 seconds. About how blurred is its pitch, at least?  
-   Options: About 0.01 hertz / About 1 hertz / About 10 hertz / Roughly 100 hertz  
-   **Answer:** Roughly 100 hertz. *Why:* The spread of a sound's tones is at least about 1 divided by its length, and 1 ÷ 0.01 = 100.
+13. (mcq) A click lasts 0.002 seconds. About how wide is the spread of its pure tones?  
+   Options: Near 5 hertz / Near 500 hertz / Near 0.5 hertz / Near 50,000 hertz  
+   **Answer:** Near 500 hertz. *Why:* The spread is about 1 divided by the time, and 1 ÷ 0.002 = 500 hertz.
 14. (odd) Which has no standing-wave patterns: a string fixed at both ends, a flute, a closed tube, or open air with no walls?  
    **Answer:** Open air with no walls. *Why:* Standing waves need bounces from ends or walls. In open air a wave travels on and does not return.
 15. (write) Write one question about adding waves that nobody can answer yet. Say how someone might begin to find out.  
@@ -664,53 +698,47 @@ Outside, the dark fields slid by. Over the wheels the two fans went on, wah, wah
 ## Quiz
 1. (mcq) A crest 3 centimetres high meets a trough 3 centimetres deep. How high is the water at that point?  
    Options: 6 centimetres / Flat, at zero / 3 centimetres / 1 centimetre  
-   **Answer:** Flat, at zero. *Why:* Where a crest meets a trough of the same size, the heights add to zero. If you chose 6, you added the sizes and ignored the trough.
-2. (mcq) Two waves pass through each other. What happens to each wave afterwards?  
-   Options: Each bounces back / They join into one wave / The smaller one disappears / Each carries on as before  
-   **Answer:** Each carries on as before. *Why:* Waves add where they overlap, and then each goes on unchanged. This is why many sounds and radio signals can share the same space.
+   **Answer:** Flat, at zero. *Why:* Where a crest meets a trough of the same size, the heights add to zero. If you chose 6, you ignored that the trough counts as a minus.
+2. (mcq) A wave twice as tall carries how much more energy than the first wave?  
+   Options: Twice as much / The same / Eight times as much / Four times as much  
+   **Answer:** Four times as much. *Why:* Energy grows as the height times itself, so doubling the height makes four times the energy.
 3. (mcq) Two equal sound waves are out of step and cancel at one spot. Where does their energy go?  
    Options: To other places where they add up / It is destroyed / It is stored at the quiet spot / It leaves as light  
-   **Answer:** To other places where they add up. *Why:* Energy is not destroyed. It is moved to the places where the waves are in step. On average the total is the same as for two separate waves.
-4. (mcq) Why do noise-cancelling headphones work well on an engine's drone and poorly on a sudden clap?  
-   Options: Claps are too quiet to copy / Engines are louder than claps / A steady sound can be predicted and copied in time / The microphone only hears low sounds  
-   **Answer:** A steady sound can be predicted and copied in time. *Why:* The chip must flip and play the copy in a tiny moment. A steady drone repeats, so the chip can keep up. A clap is over before it can be copied.
-5. (mcq) What does the speaker in a noise-cancelling headphone play to cancel a hum?  
-   Options: An upside-down copy of the hum / A louder copy of the hum / A steady high note / A quiet piece of music  
-   **Answer:** An upside-down copy of the hum. *Why:* Where the noise has a crest, the copy has a trough. They add to nearly nothing.
+   **Answer:** To other places where they add up. *Why:* Energy is not destroyed. It moves to the places where the waves are in step, so the average over the room is the same.
+4. (mcq) What does the speaker in a noise-cancelling headphone play to cancel a hum?  
+   Options: A steady high note / A louder copy of the hum / An upside-down copy of the hum / A quiet piece of music  
+   **Answer:** An upside-down copy of the hum. *Why:* Where the noise has a crest, the copy has a trough of the same size. At the ear they add to nearly nothing.
+5. (mcq) Why do noise-cancelling headphones work well on an engine's drone and poorly on a sudden clap?  
+   Options: Claps are too quiet to copy / A steady sound repeats, so the copy can be made in time / Engines are louder than claps / The microphone only hears low sounds  
+   **Answer:** A steady sound repeats, so the copy can be made in time. *Why:* The chip must flip and play the copy in a few millionths of a second. A drone repeats, so the chip keeps up. A clap is over before it can be copied.
 6. (mcq) A string fixed at both ends has a longest pattern with a wave 100 centimetres long. How long is the string?  
-   Options: 100 centimetres / 200 centimetres / 25 centimetres / 50 centimetres  
-   **Answer:** 50 centimetres. *Why:* The longest pattern fits half a wavelength between the fixed ends, so the string is half of 100, which is 50. If you chose 100, you took the whole wave for the string.
+   Options: 100 centimetres / 25 centimetres / 200 centimetres / 50 centimetres  
+   **Answer:** 50 centimetres. *Why:* The longest pattern fits half a wavelength between the fixed ends, so the string is half of 100. If you chose 100, you took the whole wave for the string.
 7. (mcq) A string rings at 200 hertz in its lowest pattern. Which of these can it also ring at?  
-   Options: 150 hertz / 600 hertz / 250 hertz / 350 hertz  
-   **Answer:** 600 hertz. *Why:* Standing waves fit whole numbers of half-wavelengths, so the string also rings at 2, 3 and 4 times the lowest and higher, which includes 600. The others are not whole multiples.
-8. (mcq) Why can a small bathroom boom at one particular hum?  
-   Options: Waves bounce between the walls and add up / Walls push the air in time with the hum / Humming heats the room / Tiles make a sound of their own  
-   **Answer:** Waves bounce between the walls and add up. *Why:* At some notes, half a wavelength fits between the walls, so the waves bounce back and add. The room joins in at that note.
+   Options: 600 hertz / 250 hertz / 350 hertz / 150 hertz  
+   **Answer:** 600 hertz. *Why:* Standing waves fit whole numbers of loops, so the string rings at 2, 3 and 4 times the lowest and higher. The other choices are not whole multiples of 200.
+8. (mcq) A tube closed at one end rings at 300 hertz in its lowest pattern. Which of these can it also ring at?  
+   Options: 1,200 hertz / 600 hertz / 900 hertz / 450 hertz  
+   **Answer:** 900 hertz. *Why:* A tube closed at one end rings only at odd multiples of its lowest note: 1, 3 and 5 times. So 3 × 300 = 900 hertz fits, and 600 does not.
 9. (mcq) Two notes of 500 hertz and 503 hertz play together. How many swells do you hear each second?  
-   Options: 6 / 503 / 3 / 1,003  
+   Options: 6 / 3 / 503 / 1,003  
    **Answer:** 3. *Why:* The swells come as often as the gap between the two frequencies, and 503 minus 500 is 3.
-10. (mcq) You count 25 swells in 5 seconds from two close notes. How far apart are the notes?  
-   Options: 25 hertz / 5 hertz / 30 hertz / 125 hertz  
-   **Answer:** 5 hertz. *Why:* 25 swells in 5 seconds is 5 swells each second. The gap in hertz equals the swells each second.
-11. (mcq) A veena and a flute play the same pitch but sound different. Why?  
-   Options: The veena is louder / Sound goes faster from a veena / The flute has a higher pitch / They have different mixes of pure tones  
-   **Answer:** They have different mixes of pure tones. *Why:* Both have the same lowest pitch, but the sizes of the tones above it differ. That mix gives each its tone colour.
-12. (mcq) What does the spectrum of a nearly pure tone from a tuning fork look like?  
-   Options: One tall bar and almost nothing else / A row of equal bars / A wide smear / A flat line with no bars  
-   **Answer:** One tall bar and almost nothing else. *Why:* A pure tone has a single frequency, so it shows one bar. A mix of tones shows more bars.
-13. (mcq) A tabla tap lasts a hundredth of a second. How does its pitch compare with a long tambura note?  
+10. (mcq) A veena and a flute play the same pitch but sound different. Why?  
+   Options: The flute has a higher pitch / The veena is louder / Sound goes faster from a veena / They have different mixes of pure tones  
+   **Answer:** They have different mixes of pure tones. *Why:* Both have the same lowest pure tone. The sizes of the tones above it differ, and that mix gives each its own sound.
+11. (mcq) Along the strip inside the cochlea, where does a low note shake the strip most?  
+   Options: Near the far end, where it is wide and loose / Everywhere equally / Only at the middle / Near the entrance, where it is narrow and stiff  
+   **Answer:** Near the far end, where it is wide and loose. *Why:* Loose things shake slowly, so low notes shake the far end. Stiff things shake fast, so high notes shake the entrance.
+12. (mcq) A tabla tap lasts a hundredth of a second. How does its pitch compare with a long tambura note?  
    Options: It is sharper / It is exactly the same / It is blurrier / It is always higher  
-   **Answer:** It is blurrier. *Why:* A very short sound has a wide mix of tones, so its pitch is spread out. A long note has a sharp pitch.
-14. (mcq) Which of these sounds has the sharpest pitch?  
-   Options: A hand clap / A long steady hum / A click / A tap on a table  
-   **Answer:** A long steady hum. *Why:* A sharp pitch needs time. Clicks, claps and taps are so short that their pitch is smeared.
+   **Answer:** It is blurrier. *Why:* A very short sound is a wide mix of pure tones, so its pitch is spread out. A long note has a sharp pitch.
 
 ## Applications
 - Noise-cancelling headphones add an upside-down copy of a steady hum. They work well for engine drones and train rumbles, and poorly for sudden sounds.
 - Piano tuners listen for beats between two strings and tune until the swells slow and stop. A tuner can count the swells in ten seconds and find the gap in hertz.
 - Room designers avoid parallel bare walls, because standing waves make some notes boom. Soft furnishings and angled walls reduce this.
 - Phones and music players store sound as recipes of pure tones. This idea of Fourier lets files be small, and lets apps name a song or a bird's call from the recording.
-- LIGO and other detectors add two laser beams. They can find a change in length far smaller than a proton. India has taken part, and a new detector is planned near Aundha in Maharashtra.
+- LIGO and other detectors add two laser beams. They can find a change in length far smaller than the centre of an atom. India has taken part, and a new detector is planned near Aundha in Maharashtra.
 - Radio stations and phone networks share the same air without mixing up. Waves add and carry on unchanged, and each receiver picks out its own signal.
 - Doctors read the spectrum of a heartbeat or of a voice to look for changes. Speech therapists use spectrograms to show a child how a vowel looks.
 
@@ -723,10 +751,10 @@ Outside, the dark fields slid by. Over the wheels the two fans went on, wah, wah
 - Look at the colours on a soap bubble or a thin film of oil on a puddle. Notice that the colours change as the film thins. Light reflected from the two surfaces adds in some colours and cancels in others.
 
 ## Open questions
-- **Where is the missing note made: in the ear or in the brain?** Some of it seems to arise in the ear and some in the brain's reading of the signals. Experiments give support to each idea, and nobody has a single account that fits every result.
-- **How do rogue waves form, and how often do they occur?** Chance adding and the focusing of energy can both make tall waves. Counting rare events at sea is hard, and scientists have not settled how much each cause matters.
-- **Does the brain really take sound apart into pure tones, or does it do something else as well?** The ear splits sound by place, and the brain also seems to use the timing of the waves. How the two are combined into a single pitch is not known.
-- **Can headphones ever cancel sudden, high sounds?** Cancelling needs the copy to arrive within a few millionths of a second and over a very small zone. Engineers keep improving it, and nobody knows if the limits can be passed.
+- **Where is the missing note made: in the ear, in the brain, or in both?** Tests support a part for the spacing of tones along the cochlea and a part for the timing of nerve signals. No single account fits every result.
+- **How do rogue waves form, and how often do they come?** Chance adding and the passing of energy between waves can both build a tall wave. Such waves are rare and hard to measure at sea, so the share of each cause is not known.
+- **How does the brain join many tones into one heard note, and keep two instruments apart?** Tones that start together and share a harmonic row are usually heard as one. Why this gives the experience of a single sound has no accepted explanation.
+- **Can sudden, high sounds ever be cancelled in open air?** The copy must arrive within millionths of a second, and the quiet zone for a high note is smaller than an ear. Engineers keep improving both, and nobody knows where the final limit lies.
 
 ## Questions to ask kids
 - Two ceiling fans make a wobble that neither fan has. Where is the wobble, and how could you show it?
@@ -745,14 +773,15 @@ Outside, the dark fields slid by. Over the wheels the two fans went on, wah, wah
 - Why does one low note sound huge in a small bathroom? *Half its wavelength fits between the walls, so the note adds to itself.*
 - Why can you not tune a very quick click? *It is over before there is time for a note.*
 - Why do piano tuners count to ten? *They need ten seconds to listen to the swells, so that they can tune the swells away.*
-- What is the best way to build a square wave? *One tone at a time, taking care to add each one in step.*
+- Where is a veena note taken apart into pure tones? *Inside your own ear, with no tools.*
 - Why was the party flat? *A crest met a trough, and the sum came to zero.*
-- Why does a tied rope send every wave back upside down? *So that the sum at the knot comes to zero.*
+- Why does a rope tied to a gate send each wave back upside down? *The knot cannot move, so a wave and its upside-down copy must add to zero there.*
 
 ## Connected maths
 - Wave A has heights 0, 2, 3, 2, 0, -2 at six points and wave B has heights 1, 1, -3, 2, 1, 1. Add them point by point. At which point is the sum largest, and at which is it zero? **The sums are 1, 3, 0, 4, 1, -1. The largest is 4, at the fourth point, and the sum is zero at the third point.**. Add each pair of heights. The sums are 1, 3, 0, 4, 1 and -1. The largest is 4 and the zero is at the third point. (queues `math.add-and-subtract.L5`)
 - A bathroom is 1.6 metres wide. A standing wave fits when half a wavelength fits between the walls. Find the wavelength and the note in hertz, using 343 metres each second. **A wavelength of 3.2 metres and a note of roughly 107 hertz.**. Half a wavelength is 1.6 metres, so the wavelength is 3.2 metres. The note is 343 ÷ 3.2 = 107.2 hertz. (queues `math.add-and-subtract.L5`)
 - A string is 80 centimetres long and fixed at both ends. Write the wavelengths of its first three standing patterns, and the frequencies if the first is 150 hertz. **160, 80 and about 53 centimetres, and 150, 300 and 450 hertz.**. The wavelength is 2 × 80 ÷ n for n = 1, 2, 3, which is 160, 80 and 53.3 centimetres. The frequencies are 1, 2 and 3 times 150. (queues `math.add-and-subtract.L5`)
+- A hum of 200 hertz is cancelled by headphones. Find its wavelength in air at 343 metres each second, and the quiet zone, which is about a tenth of a wavelength. **A wavelength of about 1.7 metres, and a quiet zone of about 17 centimetres.**. 343 ÷ 200 = 1.715 metres. A tenth of that is about 0.17 metres, or 17 centimetres. (queues `math.add-and-subtract.L5`)
 
 ## Song
 Back and Forth, Again and Again (sci.sound.L5): Topic-level song
@@ -788,6 +817,7 @@ Back and Forth, Again and Again (sci.sound.L5): Topic-level song
 - Core: e1, a1, g1
 
 ## Sources
+- DeepKids philosophy: oneness, many views, India first, no age-gating, living beings are never 'it'.
 - J. Fourier, Theorie analytique de la chaleur, 1822; and his memoir to the Paris Academy of 1807
 - P. G. L. Dirichlet, on the convergence of Fourier series, 1829
 - H. von Helmholtz, On the Sensations of Tone, 1863
@@ -804,3 +834,7 @@ Back and Forth, Again and Again (sci.sound.L5): Topic-level song
 - Paul Lueg, German patent 655,508 of 1933, and US patent 2,043,416 of 1936
 - Bhartrihari, Vakyapadiya, on sphota
 - Rig Veda 1.164.46, Chandogya Upanishad 6.1.4, and the Avatamsaka Sutra with Fazang's essay on the golden lion
+- C. V. Raman and S. Kumar, 'Musical drums with harmonic overtones', Nature 104, 1920; C. V. Raman, 'The Indian musical drums', Proceedings of the Indian Academy of Sciences A 1, 1934
+- T. Young, 'On the theory of light and colours', Philosophical Transactions of the Royal Society 92, 1802
+- M. L. McAllister and colleagues, 'Laboratory recreation of the Draupner wave and the role of breaking in crossing seas', Journal of Fluid Mechanics 860, 2019
+- M. S. Longuet-Higgins, 'On the statistical distribution of the heights of sea waves', Journal of Marine Research 11, 1952

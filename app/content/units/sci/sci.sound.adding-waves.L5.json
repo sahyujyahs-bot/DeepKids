@@ -754,208 +754,214 @@
  },
  "terms": [
   {
+   "term": "Vibration",
+   "meaning": "A quick back-and-forth shaking.",
+   "example": "A struck steel plate vibrates, and you feel it buzz on a fingertip.",
+   "art": "A steel plate with buzz marks."
+  },
+  {
    "term": "Wave",
-   "meaning": "A pattern of pushes or wobbles that moves from place to place while the stuff it passes through stays near where it was.",
-   "example": "A cloth shaken along a washing line sends a bump from one end to the other.",
-   "art": "A rope with a bump moving along it."
+   "meaning": "A shake handed along from place to place while the material it passes through stays where it was.",
+   "example": "Ripples cross a bucket, and the water only moves up and down.",
+   "art": "A pebble ring spreading on water."
+  },
+  {
+   "term": "Medium",
+   "meaning": "The material that hands a wave along.",
+   "example": "The air in a room is the medium for a veena note.",
+   "art": "Sound lines passing through air."
   },
   {
    "term": "Crest",
-   "meaning": "The highest point of a wave.",
+   "meaning": "The top of a hump of a wave.",
    "example": "On a pond, each ring of ripples is a crest.",
-   "art": "A wave with the crests marked by dots."
+   "art": "A wave with its crests marked by dots."
   },
   {
    "term": "Trough",
-   "meaning": "The lowest point of a wave, between two crests.",
-   "example": "A trough is the dip between two ripples.",
-   "art": "A wave with the troughs marked."
-  },
-  {
-   "term": "Frequency",
-   "meaning": "The number of waves that pass each second. It is counted in hertz.",
-   "example": "A note of 600 hertz has 600 crests passing each second.",
-   "art": "A line of waves with a clock showing one second."
-  },
-  {
-   "term": "Hertz",
-   "meaning": "A unit that counts how many times something happens each second.",
-   "example": "A note of 440 hertz has 440 waves each second.",
-   "art": "A tuning fork with 440 beside it."
+   "meaning": "The bottom of a dip of a wave.",
+   "example": "Between two ripples on a pond lies a trough.",
+   "art": "A wave with its troughs marked by dots."
   },
   {
    "term": "Wavelength",
    "meaning": "The distance from one crest to the next.",
-   "example": "A note of 1,000 hertz has waves 34 centimetres long in air.",
+   "example": "A note of 1,000 hertz has waves about 34 centimetres long in air.",
    "art": "A wave with an arrow between two crests."
   },
   {
-   "term": "Microwave",
-   "meaning": "A radio wave of short length, used in ovens and in phone and Wi-Fi signals.",
-   "example": "A microwave oven cooks with microwaves about as long as your hand.",
-   "art": "A microwave oven with waves inside."
+   "term": "Amplitude",
+   "meaning": "The height of a crest above the resting level. For sound, a bigger amplitude is a louder sound.",
+   "example": "Shaking a rope hard makes crests with a bigger amplitude.",
+   "art": "Two waves, one tall and one small."
   },
   {
-   "term": "Reflection",
-   "meaning": "Waves bouncing off a surface and coming back.",
-   "example": "A mirror reflects light, and a wall reflects sound as an echo.",
-   "art": "A light ray bouncing off a mirror."
+   "term": "Frequency",
+   "meaning": "The number of waves sent each second, counted in hertz.",
+   "example": "A veena string playing 440 hertz sends 440 waves into the air each second.",
+   "art": "Crests passing a post with a clock."
   },
   {
-   "term": "Pure tone",
-   "meaning": "A smooth wave of one frequency, the simplest sound.",
-   "example": "A tuning fork gives a nearly pure tone.",
-   "art": "A smooth wave drawn across a page."
+   "term": "Hertz",
+   "meaning": "The unit for frequency: one hertz is one wave each second.",
+   "example": "A rope shaken 5 times each second makes waves of 5 hertz.",
+   "art": "A tuning fork next to the number 440."
+  },
+  {
+   "term": "Pitch",
+   "meaning": "How high or low a note sounds. A higher frequency is heard as a higher pitch.",
+   "example": "A thin sitar string has a higher pitch than a thick one.",
+   "art": "A high note and a low note on a staircase."
   },
   {
    "term": "Interference",
-   "meaning": "The adding and cancelling of waves where they meet.",
-   "example": "Where two ripples meet, the water rises or stays flat.",
-   "art": "Two sets of ripples crossing in a tray."
+   "meaning": "The adding of waves where they meet, so that they make a bigger wave or a smaller one.",
+   "example": "Where two sets of ripples cross, some places are high and some are flat.",
+   "art": "Two sets of ripple rings crossing."
   },
   {
    "term": "In step",
-   "meaning": "Waves whose crests arrive together. When waves are in step they add to a bigger wave.",
+   "meaning": "Waves whose crests arrive together, so that they add to a bigger wave.",
    "example": "Two children swinging together are in step.",
-   "art": "Two waves with crests lined up."
+   "art": "Two waves with crests side by side."
   },
   {
    "term": "Out of step",
-   "meaning": "Waves whose crests meet the other's troughs. When waves are out of step they cancel.",
-   "example": "Two children swinging opposite ways are out of step.",
-   "art": "Two waves, one upside down against the other."
+   "meaning": "Waves whose crests meet the other's troughs, so that they cancel.",
+   "example": "Two children swinging in opposite ways are out of step.",
+   "art": "Two waves with crests beside troughs."
+  },
+  {
+   "term": "Energy",
+   "meaning": "What lets things move, heat up or change. A wave twice as tall carries four times as much.",
+   "example": "A loud sound carries energy that can rattle a window.",
+   "art": "A wave carrying a glow."
+  },
+  {
+   "term": "Noise cancelling",
+   "meaning": "Removing a steady noise by adding a copy of it turned upside down.",
+   "example": "Noise-cancelling headphones make a bus engine's drone fade.",
+   "art": "A headphone with a flipped wave inside."
   },
   {
    "term": "Microphone",
-   "meaning": "A device that changes sound into an electrical signal.",
-   "example": "A phone has a tiny microphone to hear your voice.",
-   "art": "A small round microphone with sound lines going in."
+   "meaning": "A device that changes sound into an electric signal.",
+   "example": "A phone has a tiny microphone that hears your voice.",
+   "art": "A small microphone beside a sound wave."
   },
   {
    "term": "Chip",
-   "meaning": "A tiny part of a machine that calculates, such as the one in a phone or in noise-cancelling headphones.",
-   "example": "A chip in a headphone flips a wave upside down.",
+   "meaning": "A tiny part of a machine that does sums very quickly.",
+   "example": "The chip in a headphone flips a wave upside down in a few millionths of a second.",
    "art": "A small square chip on a board."
   },
   {
+   "term": "Rogue wave",
+   "meaning": "A sea wave far taller than the waves around it, made when many crests arrive together.",
+   "example": "In 1995 CE a wave about 26 metres high was measured among waves of about 12 metres.",
+   "art": "A tall wave among small waves."
+  },
+  {
    "term": "Standing wave",
-   "meaning": "A wave pattern that stays in place, with still points and swinging places, made when waves bounce back and add to those still arriving.",
-   "example": "A skipping rope shaken at the right speed makes a neat loop that stays in place.",
-   "art": "A rope with one loop and a still point at each end."
+   "meaning": "A wave pattern that stays in place, with still points and swinging places, made when a wave bounces back and adds to itself.",
+   "example": "A rope shaken at the right speed makes one wide loop that stays in place.",
+   "art": "A rope with one loop between two fixed ends."
+  },
+  {
+   "term": "Node",
+   "meaning": "A still point of a standing wave.",
+   "example": "The two fixed ends of a veena string are nodes.",
+   "art": "A string with dots at the still points."
+  },
+  {
+   "term": "Harmonic",
+   "meaning": "A pattern of a string or tube that rings at 2, 3 or 4 times its lowest frequency.",
+   "example": "A string with a lowest note of 100 hertz also rings at 200, 300 and 400 hertz.",
+   "art": "A string with one, two and three loops."
   },
   {
    "term": "Overtone",
-   "meaning": "A faint higher note that rings along with the main note. It is at 2, 3 or 4 times the main frequency.",
-   "example": "A veena string rings at its main note and at its overtones.",
-   "art": "A string with a big loop and smaller loops."
+   "meaning": "Another name for a harmonic above the lowest note.",
+   "example": "A veena string rings at its main note and at its overtones together.",
+   "art": "A string with several loops."
+  },
+  {
+   "term": "Microwave",
+   "meaning": "A radio wave of short length, used in ovens and for phone signals.",
+   "example": "A microwave oven has radio waves about 12 centimetres long.",
+   "art": "A microwave oven with waves inside."
   },
   {
    "term": "Beats",
-   "meaning": "The swelling and fading you hear when two notes of nearby frequency sound together.",
-   "example": "Two ceiling fans on nearly the same note make a slow wah, wah, wah.",
-   "art": "A loudness line that swells and fades."
+   "meaning": "The swelling and fading you hear when two notes of nearly the same frequency sound together.",
+   "example": "Two fans humming nearly together make a slow wah, wah, wah.",
+   "art": "A wave that swells and fades."
   },
   {
-   "term": "Rogue wave",
-   "meaning": "A sea wave much taller than the waves around it.",
-   "example": "A wave of 25 metres among waves of 12 metres was measured at an oil platform.",
-   "art": "A tall wave among smaller ones."
+   "term": "Pure tone",
+   "meaning": "A smooth wave with one frequency only, the simplest sound.",
+   "example": "A tuning fork gives a nearly pure tone.",
+   "art": "A smooth wave next to a tuning fork."
   },
   {
    "term": "Spectrum",
-   "meaning": "A picture of how much of each pitch is in a sound, drawn as a row of bars.",
-   "example": "A flute note shows one tall bar and a few small ones.",
+   "meaning": "A picture that shows how much of each pure tone a sound holds, drawn as bars along a line of frequencies.",
+   "example": "A soft flute note shows one tall bar and a few short ones.",
    "art": "A row of bars of different heights."
   },
   {
    "term": "Spectrogram",
-   "meaning": "A picture of the pitches in a sound as time goes by, with bright lines for strong pitches.",
-   "example": "A koel's rising call shows as a climbing line.",
-   "art": "A screen with bright lines climbing."
+   "meaning": "A picture of a sound's pure tones as time goes by, with brighter marks for stronger tones.",
+   "example": "A free phone app can draw a spectrogram as you whistle.",
+   "art": "A picture with time across and pitch up."
   },
   {
    "term": "Cochlea",
-   "meaning": "The coiled part of the inner ear that turns sound into signals for the brain.",
-   "example": "Different places along the cochlea answer different pitches.",
-   "art": "A snail-shaped ear part."
+   "meaning": "The coiled tube deep in the ear that splits a sound into pure tones.",
+   "example": "The cochlea is shaped like a snail's shell.",
+   "art": "A coiled tube like a snail's shell."
+  },
+  {
+   "term": "Basilar membrane",
+   "meaning": "A thin strip inside the cochlea, narrow and stiff near the entrance and wide and loose at the far end.",
+   "example": "A high note shakes the strip near the entrance, and a low note shakes it near the far end.",
+   "art": "A strip that widens along the cochlea."
   },
   {
    "term": "Residue pitch",
-   "meaning": "A pitch you hear that is set by the gaps between several tones, even when no tone has that pitch.",
+   "meaning": "A note you hear that is not in the air, found by the ear and brain from the gaps between several tones.",
    "example": "Tones of 200, 300 and 400 hertz are heard as a note of 100 hertz.",
-   "art": "Three bars with a missing bar below them."
-  },
-  {
-   "term": "Interferometer",
-   "meaning": "A device that splits a beam of light into two, sends them down different paths and adds them again to measure tiny changes.",
-   "example": "The LIGO detectors are interferometers with arms 4 kilometres long.",
-   "art": "Two long tunnels at right angles with a laser."
+   "art": "Three tones with a missing low note drawn dotted."
   },
   {
    "term": "Laser",
-   "meaning": "A narrow beam of light of one colour, with all its waves in step.",
-   "example": "A laser is used in interferometers to measure tiny distances.",
-   "art": "A thin red beam crossing a table."
+   "meaning": "A narrow beam of light of one colour with its waves in step.",
+   "example": "A laser beam is split in two inside an interferometer.",
+   "art": "A thin beam of light."
   },
   {
-   "term": "Proton",
-   "meaning": "A tiny piece of matter in the middle of every atom. It is far smaller than an atom.",
-   "example": "A hydrogen atom has one proton at its centre.",
-   "art": "A tiny dot at the middle of a bigger circle."
+   "term": "Interferometer",
+   "meaning": "A device that splits a beam of light in two, sends the halves down different paths and adds them again to measure tiny changes.",
+   "example": "Each LIGO detector has two tunnels 4 kilometres long.",
+   "art": "A beam splitting along two long tunnels."
   },
   {
    "term": "Gravitational wave",
-   "meaning": "A ripple in space itself, made when very heavy things such as black holes crash together.",
-   "example": "LIGO detected gravitational waves from two black holes merging.",
-   "art": "Two dark circles spinning with rings spreading out."
+   "meaning": "A stretching and squeezing of space itself that travels outward from a crash of very heavy things.",
+   "example": "LIGO caught one on 14 September 2015.",
+   "art": "Rings spreading from two crashing stars."
   },
   {
    "term": "Black hole",
    "meaning": "A place where so much matter is packed together that nothing, not even light, can leave it.",
    "example": "Two black holes merged far away and sent out gravitational waves.",
-   "art": "A dark circle with bent starlight round it."
+   "art": "A dark round shape bending the stars behind it."
   },
   {
-   "term": "Energy",
-   "meaning": "What lets things move, heat up or change. There is no final definition of it. A wave twice as high has four times as much of it.",
-   "example": "A swinging bell has energy of movement that it hands on to the air as sound.",
-   "art": "A swinging bell passing its movement to the air."
-  },
-  {
-   "term": "Pressure",
-   "meaning": "How hard something pushes on a surface. A sound wave is a pattern of small changes in the pressure of the air.",
-   "example": "When you press a balloon, the air inside pushes back on the rubber.",
-   "art": "A balloon pressed between two hands."
-  },
-  {
-   "term": "Tone colour",
-   "meaning": "What makes a veena sound different from a flute on the same note. It comes from the mix of pure tones in the sound.",
-   "example": "You can tell a veena from a flute even when both play sa.",
-   "art": "Two bar pictures of different heights."
-  },
-  {
-   "term": "Vibration",
-   "meaning": "A quick back-and-forth shaking.",
-   "example": "A bell you have struck vibrates, and you can feel it buzz.",
-   "art": "A bell with small shake lines."
-  },
-  {
-   "term": "Medium",
-   "meaning": "The material that a wave passes through, such as air or water.",
-   "example": "The air in a room is the medium for the sound of a dholak.",
-   "art": "Sound lines passing through air and water."
-  },
-  {
-   "term": "Amplitude",
-   "meaning": "How big a shake is. A bigger shake makes a louder sound.",
-   "example": "A hard tap on a tabla shakes the skin more widely than a soft tap.",
-   "art": "Two waves, one tall and one small."
-  },
-  {
-   "term": "Pitch",
-   "meaning": "How high or low a note sounds. A higher frequency gives a higher pitch.",
-   "example": "A thin sitar string has a higher pitch than a thick one.",
-   "art": "A high note and a low note drawn as fast and slow waves."
+   "term": "Atom",
+   "meaning": "A tiny piece of matter, far smaller than anything a light microscope can show.",
+   "example": "Every drop of water is made of atoms.",
+   "art": "A tiny ball with a dot circling it."
   }
  ],
  "experiments": [
@@ -1976,11 +1982,11 @@
      "p": "A crest 4 centimetres high meets a trough 1 centimetre deep. What is the water like there?",
      "opts": [
       "5 centimetres high",
-      "Flat",
       "3 centimetres high",
+      "Flat",
       "3 centimetres deep"
      ],
-     "a": 2,
+     "a": 1,
      "why": "A crest of 4 and a trough of minus 1 add to 3, so the water is 3 centimetres high there.",
      "outcome": 0
     },
@@ -1989,7 +1995,7 @@
      "p": "After two waves cross, each wave is changed by the meeting.",
      "a": false,
      "why": "Each wave carries on exactly as before. The adding happens only while they overlap.",
-     "outcome": 0
+     "outcome": 1
     },
     {
      "t": "fill",
@@ -2000,20 +2006,20 @@
       "opposite"
      ],
      "why": "Each crest of the noise is met by a trough of the copy, and they add to nearly nothing.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "mcq",
      "p": "Which sound would headphones cancel best?",
      "opts": [
-      "The steady drone of a fan",
+      "A short beep",
       "A sudden clap",
       "A shout",
-      "A short beep"
+      "The steady drone of a fan"
      ],
-     "a": 0,
+     "a": 3,
      "why": "A steady sound repeats, so the chip can predict it and play the copy in time. A sudden sound is over before the chip can react.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "write",
@@ -2021,59 +2027,59 @@
      "lines": 3,
      "a": "A good answer says that a hum repeats, so the chip can predict it and play the opposite wave in time. A voice changes all the time and cannot be predicted, so the copy cannot match it.",
      "why": "Cancelling works best on sounds that repeat, because the chip can predict them.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "mcq",
      "p": "A string is fixed at both ends. Which waves can ring on it?",
      "opts": [
-      "Waves of any length",
       "Waves that fit whole half-wavelengths into its length",
+      "Waves of any length",
       "Only the longest waves",
       "Waves that are louder than the others"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Waves bounce back from the fixed ends and add. Only those that fit a whole number of half-wavelengths survive.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "match",
-     "p": "Match each one to the notes it rings at.",
+     "p": "Match each part of the ear to what it does.",
      "pairs": [
       [
-       "A string fixed at both ends",
-       "1, 2, 3, 4 times the lowest note"
+       "Cochlea",
+       "A coiled tube that splits a sound into pure tones"
       ],
       [
-       "A tube closed at one end",
-       "1, 3, 5 times the lowest note"
+       "Basilar membrane",
+       "A strip, stiff near the entrance and loose at the far end"
       ],
       [
-       "A string touched lightly at its middle",
-       "2, 4, 6 times the lowest note"
+       "Near the entrance of the strip",
+       "Shakes most for a high note"
       ],
       [
-       "A wave that does not fit the string",
-       "It fades into a muddle"
+       "Far end of the strip",
+       "Shakes most for a low note"
       ]
      ],
      "a": "as given",
-     "why": "The still points decide which waves fit. Touching the middle forces a still point there, so only patterns with a still point in the middle survive.",
-     "outcome": 2
+     "why": "Stiff things shake fast and loose things shake slowly, so each frequency has its own place along the strip.",
+     "outcome": 6
     },
     {
      "t": "draw",
      "p": "Draw a string fixed at both ends with one loop, and another with two loops.",
      "a": "One drawing shows a single arch between two fixed ends. The other shows two arches, with a still point in the middle.",
      "why": "The one-loop pattern has a half-wavelength on the string, and the two-loop pattern has a whole wavelength.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "count",
      "p": "Two notes of 440 hertz and 446 hertz play together. How many swells each second?",
      "a": "6",
      "why": "The swells each second equal the gap, and 446 minus 440 is 6.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "order",
@@ -2085,7 +2091,7 @@
       "600 and 612 hertz"
      ],
      "why": "The swell rate equals the gap in hertz: 1, 4, 6 and 12 swells each second.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "sort",
@@ -2100,25 +2106,25 @@
        "Close to a pure tone"
       ],
       [
-       "a sitar note",
-       "A mix of many tones"
-      ],
-      [
-       "a flute played softly",
-       "Close to a pure tone"
-      ],
-      [
        "a veena note",
        "A mix of many tones"
       ],
       [
-       "a loud clap",
+       "a soft whistle",
+       "Close to a pure tone"
+      ],
+      [
+       "a hand clap",
+       "A mix of many tones"
+      ],
+      [
+       "a click",
        "A mix of many tones"
       ]
      ],
      "a": "as given",
-     "why": "A pure tone has one frequency. Most instruments and voices give a long row of tones, and a clap gives a wide smear.",
-     "outcome": 4
+     "why": "A pure tone has one frequency. A veena note has a row of tones, and a clap or click is a wide smear of tones.",
+     "outcome": 5
     },
     {
      "t": "perspective",
@@ -2136,20 +2142,14 @@
      "ask": "Which would you choose? What would you try to find out?",
      "a": "Answers vary. A strong answer sees that instruments can take a note apart, and that what we hear is one note made by the ear and brain. Nobody has a single account of how many tones become one note.",
      "why": "Both have a point. The parts are real in the air, and the one note is real in hearing.",
-     "outcome": 4
+     "outcome": 5
     },
     {
-     "t": "mcq",
-     "p": "Which sound has the blurrier pitch?",
-     "opts": [
-      "A hum that lasts five seconds",
-      "A note on a flute held for two seconds",
-      "A long note on a tambura",
-      "A tap that lasts a hundredth of a second"
-     ],
-     "a": 3,
-     "why": "A short sound has a wide mix of tones, so its pitch is spread out. A long note has a sharp pitch.",
-     "outcome": 5
+     "t": "truefalse",
+     "p": "A tambura string that rings for several seconds has a clearer pitch than a hand clap.",
+     "a": true,
+     "why": "A clear pitch needs a wave to repeat many times. A long note has time to repeat, and a clap is over too soon.",
+     "outcome": 7
     },
     {
      "t": "write",
@@ -2157,7 +2157,7 @@
      "lines": 3,
      "a": "A good answer says that a very short sound is a mix of many tones, spread over a wide range of frequencies. A clear pitch needs time, so that one frequency can dominate.",
      "why": "A sound that lasts a time t has a mix of tones spread over at least about 1 divided by t hertz.",
-     "outcome": 5
+     "outcome": 7
     }
    ]
   },
@@ -2186,7 +2186,7 @@
      "p": "In step, two equal waves carry energy 4. Out of step, they carry 0. What is the average of the two cases?",
      "a": "2",
      "why": "The average of 4 and 0 is 2, which is what two separate waves of energy 1 would carry. So energy is moved, not lost.",
-     "outcome": 0
+     "outcome": 1
     },
     {
      "t": "mcq",
@@ -2194,12 +2194,12 @@
      "opts": [
       "Low sounds are quieter",
       "The microphone cannot hear high sounds",
-      "High sounds travel faster",
-      "A long wave gives a bigger quiet zone"
+      "A long wave gives a bigger quiet zone",
+      "High sounds travel faster"
      ],
-     "a": 3,
+     "a": 2,
      "why": "A 100 hertz wave is 3.4 metres long, so the zone is about 34 centimetres. A 3,400 hertz wave is about 10 centimetres long, so the zone is about 1 centimetre, smaller than an ear.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "fill",
@@ -2208,7 +2208,7 @@
       "34"
      ],
      "why": "3.4 metres is 340 centimetres, and a tenth of that is 34 centimetres.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "write",
@@ -2216,7 +2216,7 @@
      "lines": 3,
      "a": "A good answer says about twice as fast, 2 shakes each second. Two half-wavelengths must fit the rope, so the wavelength is half as long, and at the same wave speed the frequency is double.",
      "why": "Standing waves ring at whole-number multiples of the lowest frequency.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "mcq",
@@ -2229,21 +2229,21 @@
      ],
      "a": 1,
      "why": "The longest pattern fits half a wavelength between the ends, so the whole wavelength is twice the string, which is 120.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "truefalse",
      "p": "A tube closed at one end rings at 1, 3 and 5 times its lowest note, not 2 or 4 times.",
      "a": true,
      "why": "A closed end holds the air still and an open end lets it move. Only odd multiples fit this pattern.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "count",
      "p": "Two notes of 1,000 hertz and 1,012 hertz play together. How many swells do you hear in 5 seconds?",
      "a": "60",
      "why": "The gap is 12 hertz, so there are 12 swells each second and 12 × 5 = 60 in 5 seconds.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "mcq",
@@ -2251,12 +2251,12 @@
      "opts": [
       "Roughly 884 hertz",
       "4 hertz",
-      "Roughly 442 hertz",
-      "Roughly 440 hertz only"
+      "Roughly 440 hertz only",
+      "Roughly 442 hertz"
      ],
-     "a": 2,
+     "a": 3,
      "why": "The ear hears one note at about the middle of the two, swelling as often as the gap, which is 4 times each second.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "write",
@@ -2264,14 +2264,14 @@
      "lines": 3,
      "a": "A good answer says that no two phones are exactly the same. If one is off by a very small amount, such as 0.05 hertz, the gap is tiny, and the swells come very slowly. The swells equal the gap in hertz.",
      "why": "A tiny gap in frequency gives a very slow swell.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "odd",
      "p": "Which is the odd one out: a tuning fork, a sine wave, a pure tone, a veena note?",
      "a": "A veena note",
      "why": "The first three are about a single smooth wave. A veena note is a mix of many pure tones.",
-     "outcome": 4
+     "outcome": 5
     },
     {
      "t": "perspective",
@@ -2289,14 +2289,14 @@
      "ask": "Which would you choose? What would you want to measure?",
      "a": "Answers vary. A strong answer sees that the note is made in the ear and brain, and not in the air. It is real as an experience. Where it is made is still studied.",
      "why": "Both are right about different things. The air holds two notes, and the ear and brain make the third.",
-     "outcome": 4
+     "outcome": 6
     },
     {
      "t": "draw",
      "p": "Draw the spectrum as bars for a flute note and for a veena note at the same pitch.",
      "a": "A flute note with one tall bar and a few small bars. A veena note with a tall bar at the same place and a long row of smaller bars at 2, 3 and 4 times the pitch.",
      "why": "The same pitch has the same tall bar, and the rest of the mix differs.",
-     "outcome": 4
+     "outcome": 5
     },
     {
      "t": "order",
@@ -2308,7 +2308,7 @@
       "A click lasting a hundredth of a second"
      ],
      "why": "A longer sound has a narrower spread of tones, so its pitch is sharper.",
-     "outcome": 5
+     "outcome": 7
     },
     {
      "t": "mcq",
@@ -2321,7 +2321,7 @@
      ],
      "a": 0,
      "why": "The spread of a sound's tones is at least about 1 divided by its length, and 1 ÷ 0.1 = 10.",
-     "outcome": 5
+     "outcome": 7
     }
    ]
   },
@@ -2336,14 +2336,14 @@
      "t": "mcq",
      "p": "Wave A is 1, 2, 3, 2, 1 and wave B is -1, -2, -3, -2, -1. What is the sum?",
      "opts": [
-      "Zero at every point",
+      "0, 0, 6, 0, 0",
       "2, 4, 6, 4, 2",
       "1, 2, 3, 2, 1",
-      "0, 0, 6, 0, 0"
+      "Zero at every point"
      ],
-     "a": 0,
+     "a": 3,
      "why": "B is A turned upside down, so the heights add to zero at every point. This is how noise-cancelling headphones work.",
-     "outcome": 0
+     "outcome": 1
     },
     {
      "t": "write",
@@ -2351,34 +2351,34 @@
      "lines": 3,
      "a": "A good answer says that each wave adds to the others only while they overlap, and carries on unchanged. So many signals can cross the same space and a receiver can pick out its own.",
      "why": "Waves do not bump, so they can share a space.",
-     "outcome": 0
+     "outcome": 1
     },
     {
      "t": "count",
      "p": "Sound crosses 1 centimetre in 29 millionths of a second. A microphone 3 centimetres from the ear gives the chip how long?",
      "a": "87",
      "why": "3 × 29 = 87 millionths of a second.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "truefalse",
      "p": "Noise-cancelling headphones work best on low, steady sounds.",
      "a": true,
      "why": "A low steady sound repeats, and has a long wave, so the quiet zone is big enough to cover an ear.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "mcq",
      "p": "A tube closed at one end rings at 300 hertz in its lowest pattern. What is the next note it can ring?",
      "opts": [
-      "600 hertz",
-      "1,200 hertz",
       "900 hertz",
+      "1,200 hertz",
+      "600 hertz",
       "450 hertz"
      ],
-     "a": 2,
+     "a": 0,
      "why": "A tube closed at one end rings only at odd multiples of its lowest note. The next after 1 times is 3 times, and 3 × 300 = 900.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "fill",
@@ -2387,7 +2387,7 @@
       "50"
      ],
      "why": "The third pattern fits three half-wavelengths into the string, so the wavelength is 2 × 75 ÷ 3 = 50.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "write",
@@ -2395,14 +2395,14 @@
      "lines": 3,
      "a": "A good answer says that the two waves add in the air, so what reaches the ear is one wave. When the crests meet, it is loud, and when a crest meets a trough, it is soft. The swelling is the sum.",
      "why": "What the ear receives is the sum of the waves, so it hears one swelling note.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "count",
      "p": "A piano tuner counts 36 beats in 12 seconds between two strings. How many hertz apart are the strings?",
      "a": "3",
      "why": "36 beats in 12 seconds is 3 beats each second, and the gap in hertz equals the beats each second.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "order",
@@ -2414,65 +2414,65 @@
       "600 and 601 hertz"
      ],
      "why": "The rate equals the gap in hertz: 12, 5, 4 and 1 swells each second.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "mcq",
-     "p": "Tones at 1, 3, 5 times have sizes 1, 1/3, 1/5. What size at 7 times?",
+     "p": "A veena note has tones at 1, 2, 3 and 4 times its lowest. The lowest is 220 hertz. What is the fourth?",
      "opts": [
-      "One ninth",
-      "One seventh",
-      "One half",
-      "One seventeenth"
+      "224 hertz",
+      "660 hertz",
+      "880 hertz",
+      "1,100 hertz"
      ],
-     "a": 1,
-     "why": "The pattern is one over the multiple: 1, 1/3, 1/5, so the next in the row is 1/7.",
-     "outcome": 4
+     "a": 2,
+     "why": "The fourth tone is 4 times the lowest, and 4 × 220 = 880 hertz.",
+     "outcome": 5
     },
     {
      "t": "perspective",
-     "p": "Is a sound one thing or many?",
+     "p": "How does the brain find the missing 100 hertz note in tones of 200, 300 and 400 hertz?",
      "views": [
       {
-       "who": "The sum view (an imagined view)",
-       "says": "A note is many tones added together. The parts are real, and the ear can learn to hear them."
+       "who": "One side of a long argument",
+       "says": "The brain works from the spacing between the tones, which is 100 hertz."
       },
       {
-       "who": "The whole-first view (an imagined view)",
-       "says": "We hear a whole note first. The one note is what matters, and the parts are not what we hear."
+       "who": "The other side",
+       "says": "The brain times how often the whole wave repeats, which is every hundredth of a second."
       }
      ],
-     "ask": "Which would you choose? What example helps you decide?",
-     "a": "Answers vary. A strong answer sees that instruments can find the parts and that hearing makes one note. It also admits that nobody has a single account of how many things become one heard thing.",
-     "why": "Both are right about different things. Physics finds the parts, and hearing gives the whole.",
-     "outcome": 4
+     "ask": "Which would you choose? What test would help?",
+     "a": "Answers vary. A strong answer sees that both ideas give the same note for these tones, so a test must use tones where they differ. Scientists have argued for more than 150 years.",
+     "why": "Both ideas fit the effect. No simple test has settled which one the brain uses.",
+     "outcome": 6
     },
     {
      "t": "draw",
      "p": "Draw a bathroom 2 metres wide and show how a standing wave fits between its walls. Mark where half a wavelength lies.",
      "a": "A box with two walls, a smooth curve across its width with a still point at each wall and the biggest swing in the middle. A label shows that this is half a wavelength and that the whole wavelength is 4 metres.",
      "why": "A standing wave fits when half a wavelength is the width of the room.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "mcq",
-     "p": "A sound lasts 0.01 seconds. About how blurred is its pitch, at least?",
+     "p": "A click lasts 0.002 seconds. About how wide is the spread of its pure tones?",
      "opts": [
-      "About 0.01 hertz",
-      "About 1 hertz",
-      "About 10 hertz",
-      "Roughly 100 hertz"
+      "Near 5 hertz",
+      "Near 500 hertz",
+      "Near 0.5 hertz",
+      "Near 50,000 hertz"
      ],
-     "a": 3,
-     "why": "The spread of a sound's tones is at least about 1 divided by its length, and 1 ÷ 0.01 = 100.",
-     "outcome": 5
+     "a": 1,
+     "why": "The spread is about 1 divided by the time, and 1 ÷ 0.002 = 500 hertz.",
+     "outcome": 7
     },
     {
      "t": "odd",
      "p": "Which has no standing-wave patterns: a string fixed at both ends, a flute, a closed tube, or open air with no walls?",
      "a": "Open air with no walls",
      "why": "Standing waves need bounces from ends or walls. In open air a wave travels on and does not return.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "write",
@@ -2480,7 +2480,7 @@
      "lines": 3,
      "a": "Answers vary. A good answer asks about something truly open, such as where the missing note is made, in the ear or the brain. It names a test that could begin to answer it.",
      "why": "Open questions have no single answer yet. A strong question names a test.",
-     "outcome": 5
+     "outcome": 6
     }
    ]
   }
@@ -2496,21 +2496,21 @@
     "1 centimetre"
    ],
    "a": 1,
-   "why": "Where a crest meets a trough of the same size, the heights add to zero. If you chose 6, you added the sizes and ignored the trough.",
+   "why": "Where a crest meets a trough of the same size, the heights add to zero. If you chose 6, you ignored that the trough counts as a minus.",
    "outcome": 0
   },
   {
    "t": "mcq",
-   "p": "Two waves pass through each other. What happens to each wave afterwards?",
+   "p": "A wave twice as tall carries how much more energy than the first wave?",
    "opts": [
-    "Each bounces back",
-    "They join into one wave",
-    "The smaller one disappears",
-    "Each carries on as before"
+    "Twice as much",
+    "The same",
+    "Eight times as much",
+    "Four times as much"
    ],
    "a": 3,
-   "why": "Waves add where they overlap, and then each goes on unchanged. This is why many sounds and radio signals can share the same space.",
-   "outcome": 0
+   "why": "Energy grows as the height times itself, so doubling the height makes four times the energy.",
+   "outcome": 1
   },
   {
    "t": "mcq",
@@ -2522,125 +2522,112 @@
     "It leaves as light"
    ],
    "a": 0,
-   "why": "Energy is not destroyed. It is moved to the places where the waves are in step. On average the total is the same as for two separate waves.",
-   "outcome": 0
-  },
-  {
-   "t": "mcq",
-   "p": "Why do noise-cancelling headphones work well on an engine's drone and poorly on a sudden clap?",
-   "opts": [
-    "Claps are too quiet to copy",
-    "Engines are louder than claps",
-    "A steady sound can be predicted and copied in time",
-    "The microphone only hears low sounds"
-   ],
-   "a": 2,
-   "why": "The chip must flip and play the copy in a tiny moment. A steady drone repeats, so the chip can keep up. A clap is over before it can be copied.",
+   "why": "Energy is not destroyed. It moves to the places where the waves are in step, so the average over the room is the same.",
    "outcome": 1
   },
   {
    "t": "mcq",
    "p": "What does the speaker in a noise-cancelling headphone play to cancel a hum?",
    "opts": [
-    "An upside-down copy of the hum",
-    "A louder copy of the hum",
     "A steady high note",
+    "A louder copy of the hum",
+    "An upside-down copy of the hum",
     "A quiet piece of music"
    ],
-   "a": 0,
-   "why": "Where the noise has a crest, the copy has a trough. They add to nearly nothing.",
-   "outcome": 1
+   "a": 2,
+   "why": "Where the noise has a crest, the copy has a trough of the same size. At the ear they add to nearly nothing.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Why do noise-cancelling headphones work well on an engine's drone and poorly on a sudden clap?",
+   "opts": [
+    "Claps are too quiet to copy",
+    "A steady sound repeats, so the copy can be made in time",
+    "Engines are louder than claps",
+    "The microphone only hears low sounds"
+   ],
+   "a": 1,
+   "why": "The chip must flip and play the copy in a few millionths of a second. A drone repeats, so the chip keeps up. A clap is over before it can be copied.",
+   "outcome": 2
   },
   {
    "t": "mcq",
    "p": "A string fixed at both ends has a longest pattern with a wave 100 centimetres long. How long is the string?",
    "opts": [
     "100 centimetres",
-    "200 centimetres",
     "25 centimetres",
+    "200 centimetres",
     "50 centimetres"
    ],
    "a": 3,
-   "why": "The longest pattern fits half a wavelength between the fixed ends, so the string is half of 100, which is 50. If you chose 100, you took the whole wave for the string.",
-   "outcome": 2
+   "why": "The longest pattern fits half a wavelength between the fixed ends, so the string is half of 100. If you chose 100, you took the whole wave for the string.",
+   "outcome": 3
   },
   {
    "t": "mcq",
    "p": "A string rings at 200 hertz in its lowest pattern. Which of these can it also ring at?",
    "opts": [
-    "150 hertz",
     "600 hertz",
     "250 hertz",
-    "350 hertz"
+    "350 hertz",
+    "150 hertz"
    ],
-   "a": 1,
-   "why": "Standing waves fit whole numbers of half-wavelengths, so the string also rings at 2, 3 and 4 times the lowest and higher, which includes 600. The others are not whole multiples.",
-   "outcome": 2
+   "a": 0,
+   "why": "Standing waves fit whole numbers of loops, so the string rings at 2, 3 and 4 times the lowest and higher. The other choices are not whole multiples of 200.",
+   "outcome": 3
   },
   {
    "t": "mcq",
-   "p": "Why can a small bathroom boom at one particular hum?",
+   "p": "A tube closed at one end rings at 300 hertz in its lowest pattern. Which of these can it also ring at?",
    "opts": [
-    "Waves bounce between the walls and add up",
-    "Walls push the air in time with the hum",
-    "Humming heats the room",
-    "Tiles make a sound of their own"
+    "1,200 hertz",
+    "600 hertz",
+    "900 hertz",
+    "450 hertz"
    ],
-   "a": 0,
-   "why": "At some notes, half a wavelength fits between the walls, so the waves bounce back and add. The room joins in at that note.",
-   "outcome": 2
+   "a": 2,
+   "why": "A tube closed at one end rings only at odd multiples of its lowest note: 1, 3 and 5 times. So 3 × 300 = 900 hertz fits, and 600 does not.",
+   "outcome": 3
   },
   {
    "t": "mcq",
    "p": "Two notes of 500 hertz and 503 hertz play together. How many swells do you hear each second?",
    "opts": [
     "6",
-    "503",
     "3",
+    "503",
     "1,003"
    ],
-   "a": 2,
-   "why": "The swells come as often as the gap between the two frequencies, and 503 minus 500 is 3.",
-   "outcome": 3
-  },
-  {
-   "t": "mcq",
-   "p": "You count 25 swells in 5 seconds from two close notes. How far apart are the notes?",
-   "opts": [
-    "25 hertz",
-    "5 hertz",
-    "30 hertz",
-    "125 hertz"
-   ],
    "a": 1,
-   "why": "25 swells in 5 seconds is 5 swells each second. The gap in hertz equals the swells each second.",
-   "outcome": 3
+   "why": "The swells come as often as the gap between the two frequencies, and 503 minus 500 is 3.",
+   "outcome": 4
   },
   {
    "t": "mcq",
    "p": "A veena and a flute play the same pitch but sound different. Why?",
    "opts": [
+    "The flute has a higher pitch",
     "The veena is louder",
     "Sound goes faster from a veena",
-    "The flute has a higher pitch",
     "They have different mixes of pure tones"
    ],
    "a": 3,
-   "why": "Both have the same lowest pitch, but the sizes of the tones above it differ. That mix gives each its tone colour.",
-   "outcome": 4
+   "why": "Both have the same lowest pure tone. The sizes of the tones above it differ, and that mix gives each its own sound.",
+   "outcome": 5
   },
   {
    "t": "mcq",
-   "p": "What does the spectrum of a nearly pure tone from a tuning fork look like?",
+   "p": "Along the strip inside the cochlea, where does a low note shake the strip most?",
    "opts": [
-    "One tall bar and almost nothing else",
-    "A row of equal bars",
-    "A wide smear",
-    "A flat line with no bars"
+    "Near the far end, where it is wide and loose",
+    "Everywhere equally",
+    "Only at the middle",
+    "Near the entrance, where it is narrow and stiff"
    ],
    "a": 0,
-   "why": "A pure tone has a single frequency, so it shows one bar. A mix of tones shows more bars.",
-   "outcome": 4
+   "why": "Loose things shake slowly, so low notes shake the far end. Stiff things shake fast, so high notes shake the entrance.",
+   "outcome": 6
   },
   {
    "t": "mcq",
@@ -2652,21 +2639,8 @@
     "It is always higher"
    ],
    "a": 2,
-   "why": "A very short sound has a wide mix of tones, so its pitch is spread out. A long note has a sharp pitch.",
-   "outcome": 5
-  },
-  {
-   "t": "mcq",
-   "p": "Which of these sounds has the sharpest pitch?",
-   "opts": [
-    "A hand clap",
-    "A long steady hum",
-    "A click",
-    "A tap on a table"
-   ],
-   "a": 1,
-   "why": "A sharp pitch needs time. Clicks, claps and taps are so short that their pitch is smeared.",
-   "outcome": 5
+   "why": "A very short sound is a wide mix of pure tones, so its pitch is spread out. A long note has a sharp pitch.",
+   "outcome": 7
   }
  ],
  "spotted": [
@@ -2700,7 +2674,7 @@
   "Piano tuners listen for beats between two strings and tune until the swells slow and stop. A tuner can count the swells in ten seconds and find the gap in hertz.",
   "Room designers avoid parallel bare walls, because standing waves make some notes boom. Soft furnishings and angled walls reduce this.",
   "Phones and music players store sound as recipes of pure tones. This idea of Fourier lets files be small, and lets apps name a song or a bird's call from the recording.",
-  "LIGO and other detectors add two laser beams. They can find a change in length far smaller than a proton. India has taken part, and a new detector is planned near Aundha in Maharashtra.",
+  "LIGO and other detectors add two laser beams. They can find a change in length far smaller than the centre of an atom. India has taken part, and a new detector is planned near Aundha in Maharashtra.",
   "Radio stations and phone networks share the same air without mixing up. Waves add and carry on unchanged, and each receiver picks out its own signal.",
   "Doctors read the spectrum of a heartbeat or of a voice to look for changes. Speech therapists use spectrograms to show a child how a vowel looks."
  ],
@@ -2740,16 +2714,16 @@
    "a": "They need ten seconds to listen to the swells, so that they can tune the swells away."
   },
   {
-   "j": "What is the best way to build a square wave?",
-   "a": "One tone at a time, taking care to add each one in step."
+   "j": "Where is a veena note taken apart into pure tones?",
+   "a": "Inside your own ear, with no tools."
   },
   {
    "j": "Why was the party flat?",
    "a": "A crest met a trough, and the sum came to zero."
   },
   {
-   "j": "Why does a tied rope send every wave back upside down?",
-   "a": "So that the sum at the knot comes to zero."
+   "j": "Why does a rope tied to a gate send each wave back upside down?",
+   "a": "The knot cannot move, so a wave and its upside-down copy must add to zero there."
   }
  ],
  "maths": [
@@ -2779,6 +2753,15 @@
    "how": "e2",
    "context": "This problem finds the patterns of a string fixed at both ends.",
    "why_maths": "The patterns come from dividing the string into whole numbers of halves, which gives a family of wavelengths and a matching family of frequencies."
+  },
+  {
+   "problem": "A hum of 200 hertz is cancelled by headphones. Find its wavelength in air at 343 metres each second, and the quiet zone, which is about a tenth of a wavelength.",
+   "answer": "A wavelength of about 1.7 metres, and a quiet zone of about 17 centimetres.",
+   "explain": "343 ÷ 200 = 1.715 metres. A tenth of that is about 0.17 metres, or 17 centimetres.",
+   "math_unit": "math.add-and-subtract.L5",
+   "how": "a2",
+   "context": "This problem uses the size of the quiet zone from the card on headphones.",
+   "why_maths": "The wavelength comes from dividing speed by frequency, and the quiet zone is a tenth of it."
   }
  ],
  "song": {
@@ -2980,7 +2963,7 @@
     "It is moved to the places where the waves add."
    ],
    [
-    "Noise-cancelling headphones play an upside-down copy of the noise.",
+    "A headphone that cancels a hum plays the hum turned upside down.",
     true,
     "A crest of the noise meets a trough of the copy."
    ],

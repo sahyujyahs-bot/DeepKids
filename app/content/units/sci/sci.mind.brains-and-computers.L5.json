@@ -2,7 +2,7 @@
  "id": "sci.mind.brains-and-computers.L5",
  "title": "Brains and computers: nudged numbers, fooled machines and minds that type",
  "level": 5,
- "cards_mins": 15,
+ "cards_mins": 20,
  "summary": {
   "text": "Two saucers of beans and one simple rule can end up sorting ripe mangoes from hard ones, though nobody tells the beans the answer. Is that what your brain does when you learn? In this lesson you find out how living neurons pass signals, and how engineers turned one idea from neurons into small sums in a computer. You act out such a sum with beans, and meet people whose brain signals move robot arms and write their words. Then you weigh two open questions: is a brain a kind of computer, and could a computer ever have experience?",
   "art": "A girl and her grandmother at a kitchen table sorting mangoes into two baskets, with beans on two saucers and a notebook of tally marks."
@@ -24,10 +24,22 @@
  ],
  "terms": [
   {
-   "term": "Artificial neuron",
-   "meaning": "A tiny calculation inside a computer, loosely copied from a real neuron. It adds up its inputs and decides whether to fire.",
-   "example": "In the mango game, you acted as one artificial neuron.",
-   "art": "A small circle with three arrows coming in on the left and one arrow going out on the right."
+   "term": "Neuron",
+   "meaning": "A living cell of the brain and nerves that takes in signals on its branches and sends a signal out along one long fibre.",
+   "example": "A neuron in your eye fires faster in bright light.",
+   "art": "A tree-shaped cell with short branches on one side and a long fibre on the other."
+  },
+  {
+   "term": "Spike",
+   "meaning": "The quick, all-or-nothing electrical pulse that a neuron sends along its fibre.",
+   "example": "A neuron says more by firing more spikes each second.",
+   "art": "A tiny zigzag pulse running along a fibre."
+  },
+  {
+   "term": "Synapse",
+   "meaning": "The tiny gap where one neuron passes a signal to the next using chemicals.",
+   "example": "A synapse used often grows stronger, so its nudge counts for more.",
+   "art": "Two neurons almost touching, with a small gap between them."
   },
   {
    "term": "Input",
@@ -48,22 +60,34 @@
    "art": "A bar chart with a dashed line across it marked 6, and one bar reaching above it."
   },
   {
+   "term": "Artificial neuron",
+   "meaning": "A small sum in a computer that multiplies each input by a weight, adds the results and says yes if the total reaches the threshold.",
+   "example": "The Mango Machine is an artificial neuron made with beans.",
+   "art": "A circle with two arrows going in and one coming out."
+  },
+  {
    "term": "Perceptron",
-   "meaning": "An early program-and-machine built by Frank Rosenblatt in 1958. It changes its weights after each mistake, so that it makes fewer mistakes.",
-   "example": "You played a perceptron when you added or took away beans.",
-   "art": "A big old machine with wires and dials beside a simple circle diagram."
+   "meaning": "An artificial neuron with a rule that nudges its weights a little after each wrong answer, first built by Frank Rosenblatt in 1958.",
+   "example": "Your beans in the Mango Machine follow the perceptron rule.",
+   "art": "Two saucers of beans beside a mango card."
   },
   {
    "term": "Training",
-   "meaning": "Showing a program many examples, with the right answers, and nudging its weights to make fewer mistakes. Here 'learning' means only this.",
-   "example": "Going through the 12 mango cards three times was your training.",
-   "art": "A stack of cards with ticks and crosses beside a growing pile of beans."
+   "meaning": "Showing a program many examples with right answers, and nudging its weights until its mistakes are few.",
+   "example": "Here 'learning' means only that numbers were changed until mistakes became few.",
+   "art": "A hand moving a bean from one saucer to another."
   },
   {
    "term": "Layer",
-   "meaning": "A row of artificial neurons that all take inputs from the row before and pass outputs to the row after.",
-   "example": "A network reading handwriting may have several layers between the picture and the answer.",
-   "art": "Three columns of circles joined by many thin lines from left to right."
+   "meaning": "A row of artificial neurons that take their inputs from the row before and pass outputs to the row after.",
+   "example": "The first layer of a picture network picks out tiny edges.",
+   "art": "Rows of circles joined by lines."
+  },
+  {
+   "term": "Neural network",
+   "meaning": "A program made of many layers of artificial neurons joined together.",
+   "example": "A network that reads handwritten numbers has several layers.",
+   "art": "Three columns of circles with lines between them."
   },
   {
    "term": "Feature",
@@ -72,70 +96,52 @@
    "art": "The number 9 with its top loop and its straight tail circled separately."
   },
   {
-   "term": "Pixel",
-   "meaning": "One tiny square of colour in a digital picture.",
-   "example": "A phone photo is made of millions of pixels.",
-   "art": "A close-up of a picture showing it is made of small coloured squares."
-  },
-  {
    "term": "In parallel",
    "meaning": "Done at the same moment by many workers, instead of one step after another.",
    "example": "Four children adding five numbers each, all at once, are working in parallel.",
    "art": "Four children at one table each writing a sum at the same moment."
   },
   {
-   "term": "Brain-computer interface",
-   "meaning": "A device that reads signals from the brain and turns them into actions, such as moving a cursor, a robot arm or words on a screen.",
-   "example": "A brain-computer interface helped Cathy Hutchinson lift a bottle of coffee with a robot arm.",
-   "art": "A person in a wheelchair looking at a robot arm, with a thin cable running from their head to a computer."
+   "term": "Adversarial image",
+   "meaning": "A picture changed very slightly on purpose so that a machine gives a wrong answer while people see no change.",
+   "example": "A faint speckle pattern turned a network's 'panda' into 'gibbon'.",
+   "art": "Two identical panda pictures with different labels beneath."
   },
   {
-   "term": "Electrode",
-   "meaning": "A tiny wire or plate that picks up electrical signals.",
-   "example": "The BrainGate sensor had almost 100 hair-thin electrodes.",
-   "art": "A sensor smaller than a fingernail with a tiny grid of needles on it."
+   "term": "Training data",
+   "meaning": "The examples used to set a network's weights. Whatever is missing from them is missing from the network.",
+   "example": "A speech program trained mostly on one accent makes more mistakes with other speakers.",
+   "art": "A pile of labelled photographs."
+  },
+  {
+   "term": "Language model",
+   "meaning": "A very large network whose weights were set on huge amounts of writing, so that it produces a likely next word, again and again.",
+   "example": "Given 'Idli is eaten with sambar and', it will very likely continue with 'chutney'.",
+   "art": "A sentence with the last word hidden."
+  },
+  {
+   "term": "Brain-computer interface",
+   "meaning": "Sensors that pick up a person's brain signals, and a program that turns them into actions such as moving a cursor or a robot arm.",
+   "example": "A paralysed person guides a robot arm with an interface.",
+   "art": "A head drawing with wires leading to a screen."
   },
   {
    "term": "Motor cortex",
    "meaning": "The strip of the brain that plans and sends out signals for moving the body.",
-   "example": "Sensors on the motor cortex can pick up a plan to move a hand, even if the hand cannot move.",
-   "art": "A side view of a head with a narrow band across the top of the brain coloured orange."
-  },
-  {
-   "term": "Decoder",
-   "meaning": "A program that has been adjusted using many examples to match patterns of brain signals with movements or sounds, and turn them into actions or text.",
-   "example": "The decoder was adjusted, session by session, to match some patterns with 'move left' and others with 'grip'.",
-   "art": "A box with jagged lines going in on one side and letters coming out on the other."
-  },
-  {
-   "term": "Program",
-   "meaning": "A list of steps that tells a computer exactly what to do.",
-   "example": "Ada Lovelace wrote a program for a machine that was never finished. Margaret Hamilton led the team that wrote the flight programs for the Apollo Moon missions.",
-   "art": "An old handwritten table of steps and numbers on yellowed paper."
-  },
-  {
-   "term": "Adversarial image",
-   "meaning": "A picture changed in a tiny, careful way that people cannot notice but that makes a machine give a wrong answer.",
-   "example": "A panda photo with a hidden pattern added was labelled a gibbon by a machine.",
-   "art": "Two panda photos that look the same, one labelled panda and the other labelled gibbon."
-  },
-  {
-   "term": "Go",
-   "meaning": "An old board game from China, played with black and white stones on a grid of 19 by 19 lines.",
-   "example": "In 2016 a Go program called AlphaGo, made by a team at DeepMind, played five games against Lee Sedol, one of the world's best players.",
-   "art": "A wooden board with a grid of lines and black and white stones on it."
+   "example": "A sensor on the motor cortex picks up spikes when a person tries to move a hand.",
+   "art": "A brain drawing with a strip across the top shaded."
   },
   {
    "term": "AI (artificial intelligence)",
-   "meaning": "Computer programs that find patterns in large amounts of numbers, words or pictures. They use the patterns to sort, predict or make new text, pictures or sounds. Science and philosophy do not agree on whether any program has experience of its own.",
-   "example": "A phone that turns your voice into typed words uses a pattern-finding program.",
-   "art": "A phone showing a spoken sentence turning into typed words."
+   "meaning": "Computer programs that find patterns in large amounts of numbers, words or pictures and use them to sort, predict or make new text, pictures or sounds.",
+   "example": "A chat helper on a phone is an AI program.",
+   "art": "A phone showing a chat window."
   },
   {
    "term": "Experience",
-   "meaning": "The inner side of being alive: it feels like something to be you. Scientists and philosophers call it consciousness, and they do not agree on what has it or how it begins.",
-   "example": "You feel the heat of a sunny day. Whether a computer program feels anything at all is an open question.",
-   "art": "A child with eyes closed, a small glow in her chest, a mango held to her nose."
+   "meaning": "The inner side of being alive: it is like something to be you, which scientists and philosophers also call consciousness.",
+   "example": "Nobody agrees on what has experience or how it begins.",
+   "art": "A child tasting a mango, with a small glowing circle inside her head."
   },
   {
    "term": "Paralysis",
@@ -1073,7 +1079,7 @@
      "mins": 9,
      "context": "Now you connect the race to the brain.",
      "do": "Compare the two times. Then imagine 100 workers, each doing one sum.",
-     "say": "A neuron is slow, but billions work together at the same moment.",
+     "say": "A neuron is slow, but crores work together at the same moment.",
      "kid": "Write one sentence about why the brain can be fast with slow parts.",
      "check": {
       "t": "mcq",
@@ -1081,7 +1087,7 @@
       "options": [
        "Neurons are faster than chips",
        "The brain stores every face as a photo",
-       "Billions of neurons work in parallel"
+       "Crores of neurons work in parallel"
       ],
       "a": 2,
       "why": "Each neuron does a little, but all at the same moment, so the whole job is quick."
@@ -1153,8 +1159,8 @@
        "b": "Both. Synapses change in brains, and weights change in networks."
       },
       {
-       "f": "Works with billions of slow parts all at the same moment.",
-       "b": "Brain. Neurons are slow, but billions work in parallel."
+       "f": "Works with crores of slow parts all at the same moment.",
+       "b": "Brain. Neurons are slow, but crores work in parallel."
       },
       {
        "f": "Has reasons, wishes and feelings about a sweet mango.",
@@ -1178,7 +1184,7 @@
       },
       {
        "f": "Works eight arms, each partly by itself.",
-       "b": "Brain. An octopus has about 500 million neurons, about two thirds of them in her arms."
+       "b": "Brain. An octopus has most of her neurons in her arms, and each arm works partly by itself."
       }
      ]
     }
@@ -1477,63 +1483,93 @@
    "items": [
     {
      "t": "mcq",
-     "p": "What does an artificial neuron do with its inputs?",
+     "p": "How does a neuron send its signal onwards?",
      "opts": [
-      "Stores them as a photo",
-      "Sends them to the muscles",
-      "Multiplies each by a weight and adds them"
+      "As a slow stream of blood",
+      "As a quick all-or-nothing electrical pulse called a spike",
+      "As a louder pulse when the signal is stronger",
+      "As a photograph"
      ],
-     "a": 2,
-     "why": "It adds weighted inputs and compares the total with a threshold.",
+     "a": 1,
+     "why": "A spike is like a doorbell. A harder press does not ring louder.",
      "outcome": 0
     },
     {
      "t": "fill",
-     "p": "The total an artificial neuron must reach before it fires is called the ____.",
+     "p": "The tiny gap where one neuron passes a signal to the next is called a ____.",
      "a": [
-      "threshold"
+      "synapse"
      ],
-     "why": "Below the threshold, it says no.",
-     "outcome": 0
-    },
-    {
-     "t": "count",
-     "p": "Softness 2 with 1 bean, smell 3 with 2 beans. What is the total?",
-     "a": "8",
-     "why": "2 times 1 is 2, and 3 times 2 is 6. 2 plus 6 is 8.",
+     "why": "The fibre releases chemicals into the gap.",
      "outcome": 0
     },
     {
      "t": "truefalse",
-     "p": "A perceptron changes its weights when it gets an answer right.",
-     "a": false,
-     "why": "False. It changes its weights only after a mistake.",
-     "outcome": 1
-    },
-    {
-     "t": "write",
-     "p": "In the Mango Machine, what rule did the beans settle on?",
-     "lines": 2,
-     "a": "That smell counts about twice as much as softness for ripeness.",
-     "why": "The final weights were 1 bean for softness and 2 for smell.",
-     "outcome": 1
+     "p": "A neuron is a living cell.",
+     "a": true,
+     "why": "True. Neurons use food and oxygen and repair themselves.",
+     "outcome": 0
     },
     {
      "t": "mcq",
-     "p": "Which is faster at taking steps one after another?",
+     "p": "What does an artificial neuron do with its inputs?",
      "opts": [
-      "A neuron",
-      "A computer chip",
-      "Both the same"
+      "Stores them as a photograph",
+      "Sends them to the muscles",
+      "Eats them",
+      "Multiplies each by a weight, adds, and compares with a threshold"
      ],
-     "a": 1,
-     "why": "A chip takes billions of steps each second. A neuron fires at most a few hundred times.",
+     "a": 3,
+     "why": "It is only a small sum. Nothing in it is a cell or alive.",
+     "outcome": 1
+    },
+    {
+     "t": "count",
+     "p": "Softness 2 has weight 1, and smell 3 has weight 2. What is the total?",
+     "a": "8",
+     "why": "2 times 1 is 2, and 3 times 2 is 6. 2 plus 6 is 8.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "A perceptron changes its weights when its answer is right.",
+     "a": false,
+     "why": "False. After a right answer nothing changes.",
      "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "In the Mango Machine, what did the beans settle on?",
+     "lines": 2,
+     "a": "Smell counted about twice as much as softness for ripeness.",
+     "why": "The final weights were 1 bean for softness and 2 for smell.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Nerve signals are slower than chip signals. How can the brain still know a friend's face in half a second?",
+     "opts": [
+      "Crores of neurons each do a little, all at the same moment",
+      "Each neuron is faster than a chip",
+      "The brain keeps a photograph of every face",
+      "Faces are very simple"
+     ],
+     "a": 0,
+     "why": "This is working in parallel.",
+     "outcome": 4
     },
     {
      "t": "match",
      "p": "Match each word to its meaning.",
      "pairs": [
+      [
+       "Spike",
+       "a quick electrical pulse of a neuron"
+      ],
+      [
+       "Synapse",
+       "the tiny gap between two neurons"
+      ],
       [
        "Weight",
        "how much an input counts"
@@ -1541,46 +1577,38 @@
       [
        "Layer",
        "a row of artificial neurons"
-      ],
-      [
-       "Pixel",
-       "one tiny square of a picture"
-      ],
-      [
-       "Electrode",
-       "a tiny wire that picks up signals"
       ]
      ],
      "a": "pairs as given",
      "why": "These words appear throughout the lesson.",
-     "outcome": 3
+     "outcome": 1
     },
     {
      "t": "order",
-     "p": "Put the layers of a picture network in order.",
+     "p": "Put these in the order a layered network works on a picture.",
      "a": [
-      "Pixels",
-      "Edges",
-      "Curves and corners",
-      "Whole shapes"
+      "A picture goes in",
+      "Tiny edges are picked out",
+      "Edges join into curves",
+      "Curves join into whole shapes"
      ],
      "why": "Each layer builds bigger patterns from smaller ones.",
      "outcome": 3
     },
     {
      "t": "write",
-     "p": "What did the BrainGate sensor read from Cathy Hutchinson's brain?",
+     "p": "What did the sensor on Cathy Hutchinson's brain pick up, and what did the program do with it?",
      "lines": 2,
-     "a": "Signals from her motor cortex that showed how she planned to move.",
-     "why": "The decoder turned those plans into robot arm movements.",
-     "outcome": 4
+     "a": "It picked up spikes from neurons in her motor cortex. The program matched the patterns to intended movements and moved a robot arm.",
+     "why": "The neurons still fired when she tried to move.",
+     "outcome": 5
     },
     {
      "t": "sort",
-     "p": "Sort each as 'done by a brain-computer interface' or 'not done yet'.",
+     "p": "Sort each as 'done by a brain-computer interface' or 'not done'.",
      "cats": [
       "Done",
-      "Not done yet"
+      "Not done"
      ],
      "items": [
       [
@@ -1588,12 +1616,12 @@
        "Done"
       ],
       [
-       "turning attempted speech into words",
+       "turning attempted speech into words, with errors",
        "Done"
       ],
       [
        "reading any thought at all",
-       "Not done yet"
+       "Not done"
       ],
       [
        "moving a cursor on a screen",
@@ -1601,22 +1629,8 @@
       ]
      ],
      "a": "as given",
-     "why": "Today's implants read movement and speech plans in small areas.",
-     "outcome": 4
-    },
-    {
-     "t": "truefalse",
-     "p": "A network that calls a panda a gibbon after a faint change sees the way people do.",
-     "a": false,
-     "why": "False. People see no change at all, so the network uses different clues.",
+     "why": "Today's implants read movement and speech plans from small areas.",
      "outcome": 5
-    },
-    {
-     "t": "draw",
-     "p": "Draw an artificial neuron with two inputs, two weights and a threshold.",
-     "a": "A circle with two arrows in, each with a weight, a total inside, and one arrow out.",
-     "why": "Every artificial network is built from units like this.",
-     "outcome": 0
     },
     {
      "t": "label",
@@ -1636,29 +1650,35 @@
      "outcome": 1
     },
     {
-     "t": "perspective",
-     "p": "Was AlphaGo's Move 37 creative?",
-     "views": [
-      {
-       "who": "One view",
-       "says": "Yes. Nobody taught that move, and experts called it beautiful."
-      },
-      {
-       "who": "Another view",
-       "says": "No. The program only did what its learning rule led to."
-      }
+     "t": "mcq",
+     "p": "Which is a safe way to use an AI helper?",
+     "opts": [
+      "Type your school and address so it knows you",
+      "Believe every date it gives",
+      "Use it only with a grown-up you trust beside you",
+      "Keep chatting if it makes you uneasy"
      ],
-     "ask": "Which do you agree with more, and why?",
-     "a": "Answers vary. A strong answer explains what creative means to them.",
-     "why": "People still argue about this.",
-     "outcome": 5
+     "a": 2,
+     "why": "Keep private things private, check what matters, and stop if a chat upsets you.",
+     "outcome": 7
     },
     {
-     "t": "odd",
-     "p": "Odd one out, and why? Weight, threshold, input, mango juice.",
-     "a": "Mango juice, because it is not part of an artificial neuron.",
-     "why": "The others are parts of the calculation.",
-     "outcome": 0
+     "t": "perspective",
+     "p": "Is a brain a kind of computer?",
+     "views": [
+      {
+       "who": "Some scientists",
+       "says": "Yes. A brain is a computer made of cells."
+      },
+      {
+       "who": "Other scientists",
+       "says": "'Computer' is only the latest comparison, after water pipes, clocks and telephone exchanges."
+      }
+     ],
+     "ask": "Which do you agree with more, and what would you want to know?",
+     "a": "Answers vary. A strong answer names something brains and networks share and something they do not.",
+     "why": "The question is still open.",
+     "outcome": 4
     }
    ]
   },
@@ -1670,27 +1690,29 @@
    "items": [
     {
      "t": "mcq",
-     "p": "The machine said ripe, but the answer was not ripe. What should change?",
+     "p": "The Mango Machine said 'ripe', but the right answer was 'not ripe'. What does the rule do?",
      "opts": [
-      "Add beans to the inputs that were on",
-      "Take beans from the inputs that were on",
-      "Change nothing"
+      "Adds a bean to both saucers",
+      "Changes nothing",
+      "Throws the card away",
+      "Takes one bean from each saucer whose score was above zero"
      ],
-     "a": 1,
+     "a": 3,
      "why": "A wrong yes means the weights were too big.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "mcq",
-     "p": "Who built the first perceptron in 1958?",
+     "p": "Who gave a rule in 1958 that lets examples choose the weights?",
      "opts": [
+      "Frank Rosenblatt",
       "Ada Lovelace",
       "Yann LeCun",
-      "Frank Rosenblatt"
+      "Alan Turing"
      ],
-     "a": 2,
-     "why": "Rosenblatt's perceptron learned from its mistakes.",
-     "outcome": 1
+     "a": 0,
+     "why": "His perceptron nudges its weights after each mistake.",
+     "outcome": 2
     },
     {
      "t": "fill",
@@ -1699,56 +1721,56 @@
       "interface"
      ],
      "why": "BrainGate is one example.",
-     "outcome": 4
+     "outcome": 5
     },
     {
      "t": "fill",
-     "p": "A picture changed slightly so a machine gets it wrong is an ____ image.",
+     "p": "A picture changed slightly on purpose so that a machine gives a wrong answer is an ____ image.",
      "a": [
       "adversarial"
      ],
      "why": "The panda turned gibbon is the famous example.",
-     "outcome": 5
+     "outcome": 4
     },
     {
      "t": "truefalse",
-     "p": "Fukushima's neocognitron copied the layers found in the visual brain.",
+     "p": "Hubel and Wiesel found layers of neurons in the seeing part of a cat's brain.",
      "a": true,
-     "why": "True. He based its layers on Hubel and Wiesel's work.",
+     "why": "True. First-layer neurons fired for short edges, and neurons further in for corners and shapes.",
      "outcome": 3
     },
     {
      "t": "match",
-     "p": "Match each person to their work.",
+     "p": "Match each researcher to their work.",
      "pairs": [
       [
-       "Ada Lovelace",
-       "wrote a program for the Analytical Engine"
-      ],
-      [
-       "Kunihiko Fukushima",
-       "built the neocognitron"
+       "Donald Hebb",
+       "proposed that synapses used together grow stronger"
       ],
       [
        "Ian Goodfellow",
        "showed the panda and gibbon trick"
       ],
       [
-       "Leigh Hochberg",
-       "worked on BrainGate"
+       "Brenden Lake",
+       "tested learning new letters from one example"
+      ],
+      [
+       "Joy Buolamwini and Timnit Gebru",
+       "tested face programs and found they worked worse for some people"
       ]
      ],
      "a": "pairs as given",
-     "why": "Each person changed how we think about brains and machines.",
-     "outcome": 5
+     "why": "Each changed how we think about brains and machines.",
+     "outcome": 4
     },
     {
      "t": "write",
      "p": "Why must the brain work in parallel?",
      "lines": 2,
-     "a": "Neurons are slow, so only by working all at once can they recognise a face in under a second.",
-     "why": "Feldman and Ballard showed there is time for only roughly 100 steps in a row.",
-     "outcome": 2
+     "a": "Neurons are slow, so only by all working at once can they know a face in under half a second.",
+     "why": "Feldman and Ballard found there is time for only about a hundred steps in a row.",
+     "outcome": 4
     },
     {
      "t": "write",
@@ -1756,14 +1778,14 @@
      "lines": 2,
      "a": "You already knew about circles, dots and tails, so you only had to learn how they fit together.",
      "why": "People use what they already know to learn fast.",
-     "outcome": 2
+     "outcome": 4
     },
     {
      "t": "count",
      "p": "Round 1 had 3 mistakes, round 2 had 2 and round 3 had 0. What is the total?",
      "a": "5",
      "why": "3 plus 2 plus 0 is 5.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "sort",
@@ -1778,40 +1800,40 @@
        "Brain"
       ],
       [
-       "fooled by a faint pattern",
+       "fooled by a faint pattern nobody sees",
        "Computer"
       ],
       [
-       "billions of slow parts at once",
+       "crores of slow parts at once",
        "Brain"
       ],
       [
-       "billions of fast steps in a row",
+       "very many fast steps in a row",
        "Computer"
       ]
      ],
      "a": "as given",
      "why": "Each is fooled by different things and works in a different way.",
-     "outcome": 2
+     "outcome": 4
     },
     {
      "t": "order",
-     "p": "Put the BrainGate story in order.",
+     "p": "Put the movement interface story in order.",
      "a": [
-      "A stroke stops movement",
+      "Signals from the brain no longer reach the muscles",
       "A sensor is placed on the motor cortex",
-      "A decoder learns the signals",
-      "A robot arm lifts the coffee"
+      "A program is trained to match firing patterns to movements",
+      "Trying to move the hand moves a robot arm"
      ],
-     "why": "The plans stayed in the brain all along.",
-     "outcome": 4
+     "why": "The neurons kept firing all along.",
+     "outcome": 5
     },
     {
      "t": "draw",
      "p": "Draw two panda photos that look the same, and show what the network said for each.",
      "a": "Two matching pandas, one labelled panda 57.7 percent and one labelled gibbon 99.3 percent.",
      "why": "The change was too faint for people to see.",
-     "outcome": 5
+     "outcome": 4
     },
     {
      "t": "perspective",
@@ -1827,38 +1849,35 @@
       }
      ],
      "ask": "What would you want to know before choosing?",
-     "a": "Answers vary. A strong answer weighs benefits and risks.",
+     "a": "Answers vary. A strong answer weighs benefits, risks and the person's own free choice.",
      "why": "Both views care about patients.",
-     "outcome": 4
-    },
-    {
-     "t": "label",
-     "p": "Label the parts of a layered network.",
-     "labels": [
-      "the input layer",
-      "the hidden layers",
-      "the output"
-     ],
-     "art": "Rows of circles joined by lines, from a picture of a digit on the left to the number 7 on the right.",
-     "a": [
-      "the input layer: the pixels of the picture",
-      "the hidden layers: find edges, then curves",
-      "the output: the network's answer"
-     ],
-     "why": "Each layer builds on the one before.",
-     "outcome": 3
+     "outcome": 5
     },
     {
      "t": "mcq",
-     "p": "What did Beniaguev, Segev and London find?",
+     "p": "Beniaguev, Segev and London asked how big a network must be to act like one real neuron. What did they find?",
      "opts": [
-      "Real neurons are simpler than artificial ones",
-      "One real neuron is like a deep network",
-      "Neurons cannot be copied"
+      "One artificial neuron was enough",
+      "A thousand layers",
+      "It needed five to eight layers",
+      "It could not be copied at all"
+     ],
+     "a": 2,
+     "why": "One real neuron behaves more like a small network than like one artificial neuron.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "What did the 2024 New York Declaration say?",
+     "opts": [
+      "No animal has any experience",
+      "Strong evidence of experience in mammals and birds, and a realistic chance in insects",
+      "Only people have experience",
+      "Computers have experience"
      ],
      "a": 1,
-     "why": "They needed five to eight layers to copy one model neuron.",
-     "outcome": 3
+     "why": "For computers there is no agreement and no accepted test.",
+     "outcome": 6
     }
    ]
   },
@@ -1870,69 +1889,70 @@
    "items": [
     {
      "t": "write",
-     "p": "Explain to a younger child how the bean machine learned, using one card.",
+     "p": "Explain to a younger child how the beans were nudged, using one card.",
      "lines": 2,
-     "a": "When it said not ripe for a ripe mango, we added a bean to smell, so next time smell counted more.",
+     "a": "The machine said not ripe for a ripe mango. We added a bean to each saucer with a score above zero. Next time smell counted more.",
      "why": "A strong answer mentions a mistake and a change of weight.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "write",
-     "p": "Why might a car that reads road signs need to be tested against stickers?",
+     "p": "Why might a car that reads road signs be tested against stickers?",
      "lines": 2,
-     "a": "Small changes like stickers can fool a network even when people still read the sign easily.",
-     "why": "Adversarial changes are a real safety worry.",
-     "outcome": 5
-    },
-    {
-     "t": "perspective",
-     "p": "Was Ada Lovelace right that a machine cannot originate anything?",
-     "views": [
-      {
-       "who": "Ada Lovelace",
-       "says": "A machine only does what we know how to order it to do."
-      },
-      {
-       "who": "Alan Turing",
-       "says": "A machine can learn and surprise its makers."
-      }
-     ],
-     "ask": "Who do you agree with, and what example would you use?",
-     "a": "Answers vary. A strong answer uses an example such as Move 37.",
-     "why": "This argument is still alive today.",
-     "outcome": 5
-    },
-    {
-     "t": "mcq",
-     "p": "A neuron fires 200 times a second. How many times in half a second?",
-     "opts": [
-      "400",
-      "100",
-      "20"
-     ],
-     "a": 1,
-     "why": "Half of 200 is 100.",
-     "outcome": 2
-    },
-    {
-     "t": "truefalse",
-     "p": "A child sees and hears very little before the age of four.",
-     "a": false,
-     "why": "False. A child takes in a huge flow of sights and sounds every waking hour.",
-     "outcome": 2
-    },
-    {
-     "t": "fill",
-     "p": "Pat Bennett's implant put her attempted words on screen at ____ words a minute.",
-     "a": [
-      "62"
-     ],
-     "why": "This was more than three times the earlier record.",
+     "a": "Small changes such as stickers can fool a network even when people still read the sign easily.",
+     "why": "This is a real safety worry.",
      "outcome": 4
     },
     {
+     "t": "perspective",
+     "p": "Was Ada Lovelace right that a machine can originate nothing?",
+     "views": [
+      {
+       "who": "Ada Lovelace",
+       "says": "A machine can do whatever people know how to order it to do."
+      },
+      {
+       "who": "Alan Turing",
+       "says": "A machine shaped by examples can surprise its makers."
+      }
+     ],
+     "ask": "Who do you agree with, and what example would you use?",
+     "a": "Answers vary. A strong answer uses an example such as AlphaGo's 37th move.",
+     "why": "This argument is still alive today.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "A neuron fires 200 times a second. How many times does it fire in half a second?",
+     "opts": [
+      "400",
+      "20",
+      "100",
+      "1000"
+     ],
+     "a": 2,
+     "why": "Half of 200 is 100.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "A child of four has seen and heard very little of the world.",
+     "a": false,
+     "why": "False. A child of four has already had about 16,000 waking hours of seeing, hearing and touching.",
+     "outcome": 4
+    },
+    {
+     "t": "fill",
+     "p": "Pat Bennett's implant put her attempted words on a screen at ____ words a minute.",
+     "a": [
+      "62"
+     ],
+     "why": "Ordinary talk is over twice as fast.",
+     "outcome": 5
+    },
+    {
      "t": "sort",
-     "p": "Sort each as a feature of the number 8 or not.",
+     "p": "Sort each as a feature of a handwritten 8 or not.",
      "cats": [
       "Feature of 8",
       "Not a feature of 8"
@@ -1956,34 +1976,35 @@
       ]
      ],
      "a": "as given",
-     "why": "Networks learn features like these in their middle layers.",
+     "why": "Networks pick out features like these in their middle layers.",
      "outcome": 3
     },
     {
-     "t": "order",
-     "p": "Put these in the order they happened.",
-     "a": [
-      "Lovelace's notes",
-      "Rosenblatt's perceptron",
-      "Fukushima's neocognitron",
-      "AlphaGo plays Lee Sedol"
+     "t": "mcq",
+     "p": "A speech program trained mostly on one accent makes more mistakes with other speakers. Why?",
+     "opts": [
+      "Whatever is missing from the training examples is missing from the network",
+      "The program is tired",
+      "Other accents are harder for all programs",
+      "The program does not like them"
      ],
-     "why": "1843, 1958, 1980 and 2016.",
-     "outcome": 5
+     "a": 0,
+     "why": "The weights of a network come from its examples.",
+     "outcome": 4
     },
     {
      "t": "count",
      "p": "With weights 1 and 2 and threshold 6, what smell score makes a mango with softness 0 ripe?",
      "a": "3",
-     "why": "0 plus 3 times 2 is 6, which reaches the threshold.",
-     "outcome": 0
+     "why": "3 times 2 is 6, which reaches the threshold.",
+     "outcome": 1
     },
     {
      "t": "draw",
      "p": "Draw a blink board grid for the letters A to Z, with the most common letters first.",
      "a": "A grid of about 5 rows with letters such as A, E and I in the first row.",
      "why": "Common letters first means fewer blinks.",
-     "outcome": 4
+     "outcome": 5
     },
     {
      "t": "label",
@@ -1991,24 +2012,24 @@
      "labels": [
       "the branches",
       "the cell body",
-      "the long wire"
+      "the long fibre"
      ],
      "art": "A neuron with a tree of branches on the left, a round body in the middle and a long tail on the right.",
      "a": [
-      "the branches: collect thousands of inputs and do small sums",
-      "the cell body: joins the signals",
-      "the long wire: carries the output"
+      "the branches: take in signals from other neurons",
+      "the cell body: the main part of the cell",
+      "the long fibre: carries the neuron's own signal away"
      ],
-     "why": "A real neuron's branches can do their own calculations.",
-     "outcome": 3
+     "why": "One real neuron has thousands of synapses over its branches.",
+     "outcome": 0
     },
     {
      "t": "match",
-     "p": "Match each test to what it showed.",
+     "p": "Match each activity to what it showed.",
      "pairs": [
       [
        "Mango Machine",
-       "learning from mistakes"
+       "weights nudged after mistakes"
       ],
       [
        "One Look",
@@ -2031,28 +2052,35 @@
      "t": "write",
      "p": "Who should decide who may have a brain implant, and what should they ask first? Give one reason.",
      "lines": 2,
-     "a": "Answers vary. A strong answer weighs safety, privacy and fairness, and says that the person's own choice and a medical team matter.",
-     "why": "This is a real debate as the technology grows.",
-     "outcome": 4
+     "a": "Answers vary. A strong answer weighs safety, privacy and the person's own free choice, with a medical team.",
+     "why": "Only hospital teams do this, and only with the person's free agreement.",
+     "outcome": 5
     },
     {
      "t": "mcq",
-     "p": "Why did the neocognitron still recognise a shape when it moved?",
+     "p": "A chat helper says it is your friend. What is true?",
      "opts": [
-      "It memorised every position",
-      "It ignored the shape",
-      "Its layers looked for features anywhere in the picture"
+      "It is a person hiding behind the screen",
+      "It is your friend because it sounds kind",
+      "It checks that everything it says is true",
+      "It is a program producing likely words"
      ],
-     "a": 2,
-     "why": "Later layers combined features found in any place.",
-     "outcome": 3
+     "a": 3,
+     "why": "It is built to sound friendly.",
+     "outcome": 7
     },
     {
-     "t": "odd",
-     "p": "Odd one out, and why? Perceptron, neocognitron, AlphaGo, BrainGate.",
-     "a": "BrainGate, because it reads a real brain instead of being an artificial network.",
-     "why": "The others are learning programs.",
-     "outcome": 4
+     "t": "mcq",
+     "p": "Which is a fair statement about computers and experience?",
+     "opts": [
+      "Scientists have proved computers have experience",
+      "Views differ, and there is no agreed test",
+      "Scientists have proved computers have no experience",
+      "Only chat helpers can have experience"
+     ],
+     "a": 1,
+     "why": "In 2023 a group of 19 researchers judged that no present program was a strong candidate, and that nothing obvious rules out future ones.",
+     "outcome": 6
     }
    ]
   }
@@ -2060,147 +2088,159 @@
  "quiz": [
   {
    "t": "mcq",
-   "p": "What does a weight tell an artificial neuron?",
+   "p": "A neuron receives nudges from thousands of other neurons. When does does the neuron fire?",
    "opts": [
-    "How heavy the computer is",
-    "How much an input counts",
-    "When to switch off"
+    "Whenever one nudge arrives",
+    "Only when a nudge is very loud",
+    "When the nudges arriving together add up to enough",
+    "Never, because neurons do not touch"
    ],
-   "a": 1,
-   "why": "A bigger weight makes that input count more.",
+   "a": 2,
+   "why": "One nudge alone is too little. A neuron fires when the nudges add up.",
    "outcome": 0
   },
   {
    "t": "mcq",
-   "p": "A chat window asks where you go to school. What is best?",
+   "p": "After many rides on a bicycle, the neurons used for balancing work better. What did Donald Hebb propose happens?",
    "opts": [
-    "Do not share it, and tell a grown-up you trust",
-    "Type it, so the chat helps you better",
-    "Share it if the chat sounds friendly"
+    "A synapse used often when the next neuron fires grows stronger",
+    "New neurons grow in the legs",
+    "The skull gets larger",
+    "Spikes become louder"
    ],
    "a": 0,
-   "why": "Never share private details with a chat program, and tell a trusted grown-up if something feels wrong.",
+   "why": "This strengthening is one main way a brain changes when you learn.",
    "outcome": 0
   },
   {
    "t": "mcq",
-   "p": "How is a perceptron's rule improved?",
+   "p": "Weights are 3 for softness and 1 for smell. The threshold is 6. A mango scores softness 1, smell 2. What does it say?",
    "opts": [
-    "By reading a book",
-    "By guessing at random",
-    "By nudging weights after mistakes"
+    "Ripe, because the total is 5",
+    "Ripe, because the total is 7",
+    "Not ripe, because the total is 3",
+    "Not ripe, because the total is 5, under 6"
    ],
-   "a": 2,
-   "why": "Each mistake changes the weights a little.",
+   "a": 3,
+   "why": "1 times 3 is 3, and 2 times 1 is 2. The total is 5.",
    "outcome": 1
   },
   {
    "t": "mcq",
-   "p": "In the Mango Machine, what did the final beans show?",
+   "p": "Both weights are 2 and the threshold is 6. A mango scores softness 2, smell 1. What is the answer?",
    "opts": [
-    "Softness counts more than smell",
-    "Smell counts more than softness",
-    "Neither counts"
+    "Not ripe, because the total is 4",
+    "Ripe, because the total is 6",
+    "Not ripe, because the total is 3",
+    "Ripe, because the total is 8"
    ],
    "a": 1,
-   "why": "Smell ended with 2 beans and softness with 1.",
+   "why": "2 times 2 plus 1 times 2 is 6, which reaches the threshold.",
    "outcome": 1
   },
   {
    "t": "mcq",
-   "p": "Why can slow neurons recognise a face quickly?",
+   "p": "A perceptron said 'yes' for a card whose right answer was 'no'. What does Rosenblatt's rule do?",
    "opts": [
-    "Billions work in parallel",
-    "Each neuron is faster than a chip",
-    "Faces are simple"
+    "Makes those weights a little bigger",
+    "Changes nothing",
+    "Makes the weights of the inputs that were present a little smaller",
+    "Throws the card away"
    ],
-   "a": 0,
-   "why": "Each does a little, all at once.",
+   "a": 2,
+   "why": "A wrong yes means the weights were too big.",
    "outcome": 2
   },
   {
    "t": "mcq",
-   "p": "What is often true of how children learn new things?",
+   "p": "A layered network reads a handwritten 8. What does it pick out first?",
    "opts": [
-    "They need thousands of examples",
-    "They never make mistakes",
-    "They can learn from very few examples"
+    "Short strokes and edges",
+    "The whole numeral",
+    "The name of the writer",
+    "The two loops"
    ],
-   "a": 2,
-   "why": "One look at a new letter is often enough.",
-   "outcome": 2
-  },
-  {
-   "t": "mcq",
-   "p": "What does the first layer of a picture network often find?",
-   "opts": [
-    "Whole faces",
-    "Small edges",
-    "Names"
-   ],
-   "a": 1,
-   "why": "Later layers build edges into bigger shapes.",
+   "a": 0,
+   "why": "Early layers find small features. Later layers join them into loops and the whole numeral.",
    "outcome": 3
   },
   {
    "t": "mcq",
-   "p": "What did Yann LeCun's team teach a network to read in 1989?",
+   "p": "Neurons fire a few hundred times a second, yet you know a friend's face in half a second. What do the sums of Feldman and Ballard show?",
    "opts": [
-    "Chinese poems",
-    "Brain signals",
-    "Handwritten postcode digits"
+    "Neurons are faster than chips",
+    "The brain keeps every face as a photograph",
+    "The brain takes one step after another",
+    "Crores of neurons each do a little at the same moment"
    ],
-   "a": 2,
-   "why": "This led to programs that read bank cheques.",
-   "outcome": 3
-  },
-  {
-   "t": "mcq",
-   "p": "What did Cathy Hutchinson do in the BrainGate trial in 2011?",
-   "opts": [
-    "Drank coffee using a robot arm",
-    "Walked again",
-    "Played Go"
-   ],
-   "a": 0,
-   "why": "She guided the arm with signals from her motor cortex.",
+   "a": 3,
+   "why": "In half a second there is time for only about a hundred steps in a row, so the brain works in parallel.",
    "outcome": 4
   },
   {
    "t": "mcq",
-   "p": "What does a decoder do in a brain-computer interface?",
+   "p": "A faint pattern, too faint for anyone to see, made a network change 'panda' to 'gibbon'. What does this show?",
    "opts": [
-    "Cools the brain",
-    "Turns brain signals into actions",
-    "Records music"
+    "People can see the pattern if they look hard",
+    "It had found clues unlike the ones people use",
+    "The network is more careful than people",
+    "Pandas look like gibbons"
    ],
    "a": 1,
-   "why": "It is adjusted to match signal patterns with movements.",
+   "why": "The network's clues work on ordinary photographs and break in strange cases.",
    "outcome": 4
   },
   {
    "t": "mcq",
-   "p": "What did Ada Lovelace say about the Analytical Engine?",
+   "p": "In 2015 volunteers saw letters from alphabets they had never met. What could people do?",
    "opts": [
-    "It could think like a person",
-    "It would never work",
-    "It could not originate anything"
+    "Copy and recognise a new letter after one look",
+    "Nothing without a thousand examples",
+    "Only name the letters",
+    "Only copy letters they already knew"
+   ],
+   "a": 0,
+   "why": "Ordinary networks of that time could not do this from one example.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A brain-computer interface for movement reads signals. From where?",
+   "opts": [
+    "From the person's hand",
+    "From the person's eyes",
+    "From motor cortex neurons, which still fire when a person tries to move",
+    "From the muscles of the arm"
    ],
    "a": 2,
-   "why": "She said it does what we know how to order it to do.",
+   "why": "A program turns the firing patterns into a cursor or robot arm movement.",
    "outcome": 5
   },
   {
    "t": "mcq",
-   "p": "What happened when a faint pattern was added to the panda photo?",
+   "p": "A chat helper writes the words 'I feel sad'. What does that settle about whether it has experience?",
    "opts": [
-    "The network said gibbon",
-    "People saw a gibbon",
-    "Nothing changed"
+    "That it has experience",
+    "That it has none",
+    "That it is a person",
+    "Nothing, because it only produces words from patterns"
    ],
-   "a": 0,
-   "why": "The network changed its answer, but people saw no difference.",
-   "outcome": 5
+   "a": 3,
+   "why": "There is no agreed test for experience in a computer.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "A chat window asks for your phone number so it can 'help better'. What do you do?",
+   "opts": [
+    "Type it, since the chat sounds friendly",
+    "Do not type it. Close the window and tell a grown-up",
+    "Type half of it",
+    "Type it if the chat promises to keep it secret"
+   ],
+   "a": 1,
+   "why": "Keep private things private. The company running the helper may store what you type.",
+   "outcome": 7
   }
  ],
  "applications": [
@@ -2222,7 +2262,7 @@
    "art": "A woman at a fruit stall pressing and sniffing a mango, with baskets all around."
   },
   {
-   "text": "With a grown-up, try voice typing in your own language. Which words does it get wrong? Say nothing private.",
+   "text": "With a grown-up beside you, try voice typing in your own language. Which words does it get wrong? Say nothing private.",
    "art": "A child and a grown-up speaking toward a phone, with typed words on the screen and one word crossed out."
   }
  ],
@@ -2253,9 +2293,10 @@
   }
  ],
  "ask_kids": [
-  "What do you know about something that no two numbers could ever capture?",
+  "A mango expert notices colour, weight and smell all at once. What could you notice about something that two numbers could never capture?",
   "When did you last learn something new from just one example?",
-  "People with paralysis sometimes choose to join implant trials. What would you want to ask before deciding?"
+  "People with paralysis sometimes choose to join implant trials. What would you want to ask before deciding?",
+  "If a chat helper writes 'I feel happy', what would you want to know before believing it?"
  ],
  "jokes": [
   {
@@ -2280,7 +2321,7 @@
   },
   {
    "j": "Why is a brain like a kitchen at festival time?",
-   "a": "Billions of cooks, all working at the same moment."
+   "a": "Crores of cooks, all working at the same moment."
   },
   {
    "j": "What do beans and neurons have in common?",

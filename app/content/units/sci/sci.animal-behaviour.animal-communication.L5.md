@@ -1,190 +1,277 @@
 # Is it language? How animals join calls to make new meanings, and how scientists test what a call means
 `sci.animal-behaviour.animal-communication.L5`
 
-**Summary.** A Japanese tit has one call that means 'look out' and another that means 'come here', and when she joins them the other tits do both. Marmoset monkeys, dolphins and elephants use calls that work like names. Sperm whales build click patterns from parts, and honeybees dance a message about a faraway place. Scientists find out what a call means by playing it back, and whether any of this is 'language' is still argued.
+**Summary.** A small bird in Japan has one call for 'look out' and another for 'come here'. When a tit gives the two together, in that order, the listening tits do both things. Swap the order, and they mostly ignore the sound. You run the same test on people, and then follow the evidence from honeybees, dolphins, whales and apes on whether other animals have language.
 
-**Intro.** *If you shout 'Run!' your friend runs. If you shout 'Come!' your friend comes. What happens if you shout 'Run, come!' to someone who has never heard those two words together?* Many animals give calls that carry information about the world, such as which predator is near. Some go further. They join two calls to make a third message, and the listeners understand the new message the first time they hear it. In this lesson you will meet the birds, monkeys, bees and whales that do this. You will learn how scientists test what a call means, and you will run the same kind of test with people at home. Smell, colour and touch messages are in the Class 4 lesson on how animals send messages. Barks, purrs and birdsong are in the Class 2 lesson.
+**Intro.** *If a friend shouts 'Run!', you run. If she shouts 'Come!', you come. What would you do if she shouted 'Run, come!', and you had never heard those two words together before?* You would probably work it out, because you know each word and you know how words are joined. Can any other animal do that? To find out, scientists first had to learn what a single call means to the listening animal. Then they joined calls, swapped their order, and watched the listeners. Today you will run that test with people. Then you will meet honeybees who dance a message about a place far away. You will meet dolphins who answer to something like a name, and apes who were taught human signs. Messages of smell, colour and touch are in the Class 4 lesson on how animals send messages.
 
 ## Learning outcomes
-0. Tell apart a call that has one fixed meaning and two calls joined to make a new meaning.
-1. Describe how a playback experiment tests what a call means.
-2. Give three examples of animals that join calls, and say what changing the order does.
-3. Explain what a name-like call is, using marmosets and dolphins as examples.
-4. Run a fair test of a two-call code with people and read the results.
-5. Weigh both sides of the question 'Do other animals have language?' using the features of language.
-6. Describe how a honeybee's dance points to far-away food, and what apes taught human signs have shown.
-7. Say what science can measure about a call, and what it cannot yet tell us about the one who calls.
+0. You will be able to say what a signal, a sender and a receiver are. You will know how a playback test finds out what a call means to the listener.
+1. You will be able to tell apart a call that stands for one kind of thing and two calls joined to make a new message.
+2. You will find out what happened when scientists swapped the order of two bird calls. You will see why they then used a call from another kind of bird.
+3. You will be able to describe how a honeybee's dance gives the direction and the distance of flowers that are far away.
+4. You will find out what a name-like call is, with dolphins, marmosets and elephants as examples, and how sperm whales build click patterns from parts.
+5. You will find out what apes who were taught human signs could do, and what they could not be shown to do.
+6. You will be able to name three features of human language, and weigh both sides of the question 'do other animals have language?'
+7. You will run a fair test of a two-signal code with people. You will be able to say what science can measure about a call, and what it cannot yet tell us about the caller.
 
 ## Terms
-- **Signal**: Anything an animal does that carries a message to another animal. *e.g.* A myna's sharp alarm call is a signal that a cat is near.
+- **Signal**: Anything one animal does or shows that changes what another animal does. *e.g.* A myna's sharp alarm call is a signal that a cat is near.
+- **Sender**: The animal who gives a signal. *e.g.* A mynah who screeches when a cat comes is the sender.
+- **Receiver**: An animal who receives a signal and acts on that signal. *e.g.* Three mynahs fly up into a tree at the screech. They are the receivers.
+- **Communication**: The passing of a signal from a sender to a receiver. *e.g.* A baby cries, and a grown-up comes.
 - **Call**: A short sound an animal makes for one purpose, such as an alarm. *e.g.* A crow's harsh 'kaa-kaa-kaa' when an owl is near is a call.
-- **Alarm call**: A call given when a predator or other danger is near. *e.g.* Squirrels give a sharp 'chip-chip' alarm call when a cat walks under their tree.
+- **Alarm call**: A call given when a predator or other danger is near. *e.g.* Meerkats give different alarm calls for a hawk, a jackal and a snake.
 - **Referential call**: A call that points to something particular in the world, such as one kind of predator. *e.g.* A Japanese tit has a special alarm call that she gives only for snakes.
-- **Playback experiment**: A test where scientists play a recorded call through a speaker and watch what the listeners do. *e.g.* Scientists played a snake alarm call and watched whether tits searched the tree trunk.
-- **Recruitment call**: A call that asks others to come to the caller. *e.g.* A Japanese tit's 'D' call makes other tits fly towards her.
-- **Mobbing**: When a group of small animals gathers round a predator and calls loudly to drive the predator away. *e.g.* Babblers mob a snake by hopping round her and scolding together.
+- **Playback experiment**: A test where scientists play a recorded call through a speaker and watch what the listeners do. *e.g.* Scientists played the snake call to tits and watched whether they inspected a stick pulled along like a snake.
+- **Blind test**: A test where the person who records the results does not know which version was used. *e.g.* The watcher saw silent clips and did not know whether the clap or the whistle came first.
+- **Urgent**: Needing quick action, because the danger is close. *e.g.* A meerkat's call turns harsh and fast when a predator is close, and the group runs faster.
+- **Mob**: To gather round a predator and call loudly to drive her away. *e.g.* Southern pied babblers gather round a predator on the ground, scanning, ready to mob.
 - **Call combination**: Two or more calls given together in a fixed order to make one message. *e.g.* The tit's 'ABC-D' is two calls joined: 'look out' and 'come here'.
 - **Syntax**: Rules about the order in which parts are joined. *e.g.* In English 'dog bites man' and 'man bites dog' use the same words in a different order.
-- **Compositional**: Built from parts, so the meaning of the whole comes from the meanings of the parts. *e.g.* 'Blue sky' means a sky that is blue, so the phrase is compositional.
-- **Vocal label**: A call that stands for one particular individual, much like a name. *e.g.* A marmoset gives a slightly different call when she calls to each member of her family.
+- **Vocal label**: A call that stands for one particular individual, much like a name. *e.g.* The fine detail of a marmoset's 'phee' call depends on which marmoset she is calling.
 - **Signature whistle**: A whistle that each bottlenose dolphin invents when young, and keeps as her own. *e.g.* When scientists played a dolphin her own whistle, she whistled back.
-- **Coda**: A short pattern of clicks that a sperm whale makes, used when sperm whales meet and talk. *e.g.* A coda might be two slow clicks followed by three quick ones.
-- **Clan**: A large group of sperm whales who share the same set of codas. *e.g.* The whales of one Caribbean clan use 21 main coda types.
+- **Radar**: A machine that finds where things are by bouncing radio waves off them. *e.g.* Scientists followed bees by radar to see where they flew after a dance.
+- **Waggle dance**: The dance a honeybee does on the comb, with a shaking run that points to food and shows how far it is. *e.g.* A longer waggle tells the bees who follow that the flowers are farther away.
+- **Comb**: The wax shelves inside a hive where honeybees store food and raise young, and where they dance. *e.g.* A forager dances on the comb among her sisters, in the dark.
+- **Coda**: A short burst of clicks, 3 to 20 of them, that sperm whales exchange when they meet. *e.g.* A coda might be two slow clicks followed by three quick ones.
+- **Rhythm**: The pattern of gaps between sounds. *e.g.* Knock-knock, pause, knock is a different rhythm from knock, pause, knock-knock.
+- **Tempo**: How fast a whole pattern of sounds goes. *e.g.* The same rhythm can be tapped quickly or slowly.
+- **Clan**: A large group of sperm whale families who share some codas that other clans rarely use. *e.g.* A team found seven clans of sperm whales across the Pacific Ocean.
 - **Dialect**: A way of calling or speaking that one group shares and another group does not. *e.g.* Two sperm whale clans in the same sea use different codas, like two dialects.
 - **Displacement**: Talking about something that is not here or not happening now. *e.g.* You can tell a friend about a snake you saw yesterday.
 - **Productivity**: Being able to make new messages that nobody has made before, from parts you already have. *e.g.* You can say a sentence today that nobody has ever said, and still be understood.
-- **Species**: A group of living beings who are alike and can have young together. *e.g.* Japanese tits and willow tits are two species that feed in the same flocks.
-- **Waggle dance**: The dance a honeybee does on the comb, with a shaking run that points to food and shows how far it is. *e.g.* A longer waggle tells the bees who follow that the flowers are farther away.
-- **Lexigram**: A symbol on a board that stands for a word, used with apes such as Kanzi. *e.g.* Kanzi pointed to the lexigram for a food he wanted.
-- **Blind test**: A test where the person who records the results does not know which version was used. *e.g.* The watcher saw silent clips and did not know whether the clap or the whistle came first.
+- **Sign language**: A language made with the hands, face and body, and seen rather than heard. *e.g.* Washoe, a chimpanzee, was taught American Sign Language.
+- **Recursion**: Putting a sentence inside a sentence, again and again, without end. *e.g.* 'The girl who fed the cat saw the crow' has a sentence inside another.
 
 ## Explanations
-### A call can point to one thing in the world · *defined*
-**Definition:** A referential call reliably matches one kind of thing or event. Listeners can then act as if they know what is there.
+### Communication: one animal gives a signal, and another animal acts on that signal · *defined*
+**Definition:** A signal is anything one animal does or shows that changes what another animal does. The animal who gives the signal is the sender. The animal who picks the signal up is the receiver. Communication is the passing of a signal from sender to receiver.
 
-Many alarm calls are not just cries of alarm. They carry information. Gunnison's prairie dogs, small burrowing animals in North America, give different alarm calls for a hawk, a dog, a coyote and a person. Their calls also seem to change with the colour of a person's shirt. Japanese tits give one alarm call for crows and a different one for snakes. Scientists call this a referential call, because the call refers to something. We cannot know what the caller feels or pictures. We can only show that the call matches one kind of thing, and that listeners act as if they know what it is.
-- e.g. Prairie dogs called differently for a blue shirt and a yellow shirt, but not for green and yellow.
-- e.g. A Japanese tit gives her snake call only for snakes, and other tits then pay more attention to snake-shaped things.
-- e.g. Campbell's monkeys in West Africa give a 'krak' call for leopards.
-### Order matters: 'look out, come here' is not 'come here, look out' · *idea*
-Japanese tits have a call scientists named ABC, which means 'scan for danger'. They have another call, D, which means 'come here'. When a tit sees a predator she can mob, she gives ABC-D. Listeners do both things. They look around and they come closer. In 2016 the Japanese scientist Toshitaka Suzuki played the same two calls in the swapped order, D-ABC. The tits reacted much less. So the birds are not just adding two sounds. They pay attention to the order, which is the beginning of syntax.
-- e.g. ABC alone: tits look around.
+A mynah on a wire gives a harsh screech. Three mynahs feeding below fly up into a tree. A cat walks out from under a car. Something passed from the first bird to the other three, and changed what they did. That something is called a signal. The bird who gave the signal is the sender. The birds who acted on the signal are the receivers. A signal can be a sound, a colour, a smell, a touch or a movement. This lesson is mostly about sounds, called calls, and about one dance. Scientists ask three questions about any signal. What sets the sender off? What do receivers do? And does the signal stand for something in the world?
+- e.g. A street dog growls, and a second dog backs away from the bone.
+- e.g. A baby cries, and a grown-up comes.
+- e.g. A firefly flashes, and another firefly flashes in answer.
+### To find out what a call means, play the call back and watch the listeners · *defined*
+**Definition:** In a playback experiment, a scientist records a call, plays the recording from a hidden speaker, and measures what the listening animals do. What listeners do shows what the call means to them.
+
+Nobody can ask a bird what a call means. So scientists ask the listeners, with a playback experiment. First they record a call. Later, when no danger is about, they play the recording from a hidden speaker and film what the listeners do. Suppose hens look up at the sky when one call is played. At another call they stand tall and look around. Then the two calls mean different things to hens. A good test is fair. Each call is played equally loudly, in the same kind of place. A good test is also blind. The person who scores the film does not know which call was played, so hopes cannot bend the scoring. And the test is kept short, so that the animals are not disturbed for long.
+- e.g. Play call A to ten birds and call B to ten others, and compare what the two groups do.
+- e.g. One person chooses the call by tossing a coin. A different person scores the film with the sound switched off.
+- e.g. In the Two-Call Code Test at home, the watcher scores silent phone clips in a shuffled order.
+### Some calls stand for one kind of thing in the world · *defined*
+**Definition:** Some calls are reliably given for one kind of thing. Listeners act on such a call as if that thing were present. Such a call is called a referential call. To refer means to stand for something.
+
+Is an alarm call only a cry of fright? Chickens gave an early answer. Their wild ancestor, the red junglefowl, still lives in Indian forests. In 1993 CE, Christopher Evans, Linda Evans and Peter Marler showed male chickens a film of a hawk overhead. The males gave a long scream. Shown a film of a raccoon on the ground, they gave a string of clucks. Then the team played each call to hens who could see no film at all. At the scream, hens ran for cover and looked up. At the clucks, hens stood tall and looked from side to side. So each call told the hens where the danger was. Japanese tits, likewise, have one call they give only for snakes.
+- e.g. Male chickens called one way for a hawk shape overhead and another way for a raccoon on the ground. Hens who heard only the calls reacted correctly to each.
+- e.g. A Japanese tit who hears the snake call looks down at the ground and into the nest hole, where a snake would be.
+- e.g. Gunnison's prairie dogs of North America give different calls for a hawk, a dog, a coyote and a person.
+- **Scientists before the 1980s CE, following an old view:** An animal's call shows only how frightened or excited the caller is, as a scream does. On this view a call carries no news about the world.
+- **Peter Marler and his students, from 1980 CE:** Different predators bring different calls, and listeners act correctly on the call alone. So some calls work like labels. Marler also found that a male chicken gives alarm calls far more often when a hen is near than when alone. A cry of pure fright would not depend on who is listening.
+### One call can carry two things at once: what the danger is, and how urgent · *defined*
+**Definition:** The alarm calls of meerkats differ according to the kind of predator, and also according to how close the predator is. Listeners use both.
+
+A call can pack in more than a label. Meerkats are small mongooses of the Kalahari desert in southern Africa. They dig for insects with their heads down, while one meerkat stands guard. In 2001 CE, the Swiss scientist Marta Manser recorded their alarm calls. The call for a bird of prey sounded different from the call for a jackal on the ground. Both differed from the call for a snake. Within each kind, the call also changed as the predator came nearer. Far away, the call was clear and spaced out. Close by, the call turned harsh and fast. On playback, the kind of call decided where meerkats ran. The harshness decided how fast.
+- e.g. A far-off eagle: meerkats look up and move towards a burrow. An eagle close overhead: they dash to the nearest hole.
+- e.g. A snake call brings the group together to mob the snake, with tails up.
+- e.g. A cricket umpire's signal says what happened. How fast the fielders run tells you how urgent things are.
+### Listening is learned: forest macaques know the alarm calls of their neighbours · *defined*
+**Definition:** Many animals act on the alarm calls of other kinds of animal. Tests in South India show that this understanding is learned from experience.
+
+Calls are also heard by animals of other kinds. In a South Indian forest, a langur's bark or a sambar deer's sharp 'dhank' often means a leopard or a tiger is walking. Do other animals understand? Uma Ramakrishnan and Richard Coss tested bonnet macaques, the common monkeys of South India. They played recordings of langur and sambar alarm calls. Adult macaques in forests, who live beside langurs and sambar, fled or climbed at once. Macaques living in a city, who had never met those neighbours, hardly reacted. Young forest macaques reacted to almost any loud new sound. So the meaning of a neighbour's call is not inborn. Each macaque learns whose alarm to trust.
+- e.g. A forest macaque runs up a tree at a sambar's alarm call played from a hidden speaker.
+- e.g. A city macaque of the same kind hears the same recording and goes on feeding.
+- e.g. Trackers and forest guards in India's tiger reserves find tigers by listening for the alarm calls of chital, sambar and langurs.
+### Two calls joined: 'look out' and 'come here' together, and the order matters · *idea*
+**Definition:** When two calls that each have a meaning are given together, and listeners respond to both meanings, scientists speak of a call combination. A rule about the order of parts is called syntax.
+
+Now for joining. The Japanese tit is a small black, white and grey bird. Scientists label one of the tit's calls ABC. On playback of ABC, tits turn their heads from side to side, scanning for danger. Another call is labelled D. On playback of D, tits fly towards the speaker. A tit who finds a predator that can be driven off gives ABC-D. In 2016 CE the Japanese scientist Toshitaka Suzuki played ABC-D to wild tits. They scanned and they approached. Then he played the same recording with the parts swapped: D-ABC. The tits did little of either. So the tits were not just hearing two familiar sounds. The order mattered. A rule about order is called syntax.
+- e.g. ABC alone: tits scan from side to side.
 - e.g. D alone: tits fly towards the speaker.
-- e.g. ABC-D: tits look around and come closer.
-- e.g. D-ABC: tits mostly ignore it.
-- **Toshitaka Suzuki and his team:** The tits are reading two meanings and an order rule, which is a simple syntax.
-- **Researchers who asked whether the tits had simply learned ABC-D as one whole sound:** This was a fair worry, because ABC-D is a natural call. Suzuki's next test, in the next idea, was built to answer it.
-### A combination the birds had never heard · *idea*
-To check whether tits read each part, Suzuki needed a combination they had never heard. Japanese tits feed in mixed flocks with willow tits. The willow tit's 'come here' call sounds different and is called 'tää'. In 2017 Suzuki played Japanese tits a new mix, ABC-tää. Twelve of fourteen tits scanned around and came within two metres of the speaker. When he played tää-ABC, only two of fourteen came that close. Neither mix happens in the wild, so the tits had never heard it. They seem to have read the parts, and applied their own order rule to another species' word.
-- e.g. ABC-tää: 12 of 14 tits came close.
-- e.g. tää-ABC: 2 of 14 tits came close.
-- e.g. Neither sequence is used in the wild, so the birds could not have learned it as a whole.
-- **Toshitaka Suzuki, Michael Griesser and David Wheatcroft:** This shows the tits read each part and the order, the way you understand a new sentence.
-- **Philippe Schlenker and colleagues, linguists:** The tits may be treating the two calls as separate messages from one caller, with no combining rule. Fourteen birds per test is also a small number, so the test should be repeated.
-### Combining calls is common, but is it the same as our grammar? · *debated*
-Joined calls are turning up in many animals. Southern pied babblers in southern Africa join an alert call and a recruitment call when a ground predator is near. The group then gathers to mob. Campbell's monkeys add an 'oo' ending to some alarm calls, which changes 'leopard' into a wider 'predator'. In 2025 Mélissa Berthet followed wild bonobos in the Kokolopori forest in the Congo. She and her team found that each of seven common call types appears in at least one meaningful combination. In three of these, one call seems to change the meaning of the other, not just add to it. Scientists argue about how close this is to grammar.
-- e.g. Pied babblers: alert plus recruitment gives 'come and mob'.
-- e.g. Campbell's monkeys: 'krak' means leopard, 'krak-oo' means a wider predator.
-- e.g. Bonobos: three combinations where one call changes the other's meaning.
-- **Mélissa Berthet and her team, who studied the bonobos:** Bonobos have combinations where one part changes the other, which was once thought to be only human.
-- **Andreas Wartel and colleagues, who re-checked the maths in 2026:** The bonobo meanings were worked out from what was happening around the calls, not from playback tests. They say the method can find patterns that are not there, so the result is not settled.
-### Calls that work like names · *idea*
-People call each other by name. Some non-human animals do something like it. Each bottlenose dolphin develops a signature whistle when young. In 2013 Stephanie King and Vincent Janik played wild dolphins off Scotland a copy of their own whistle, and they whistled back. They did not answer other whistles. In 2024 a team in Israel led by David Omer recorded marmoset monkeys in a lab. They found that marmosets use 'phee' calls to address one particular family member, and a marmoset answers more consistently when the call is for her. Family members use similar calls for the same individual, so the labels seem to be learned. In Kenya, a team led by Mickey Pardo found that wild African elephants answered rumbles first addressed to them, more than rumbles meant for others.
-- e.g. A dolphin answers a copy of her own whistle.
-- e.g. Marmosets answer more consistently to calls aimed at them.
-- e.g. Elephants in Kenya reacted more to rumbles first addressed to them.
-- **David Omer, who led the marmoset study:** Marmosets label each other, which suggests naming may be older than people.
-- **Daniel Takahashi, a marmoset researcher in Brazil:** To show the labels are learned, we would need to see marmosets that did not know a label before joining a group, and then learn it.
-### The sperm whale's click alphabet · *idea*
-Sperm whales talk in codas, short patterns of clicks. Scientists had sorted them by rhythm, meaning the pattern of gaps, and tempo, meaning how long the whole coda lasts. In 2024 a team from Project CETI, led by Pratyusha Sharma, looked at nearly 9,000 codas from whales near the island of Dominica. They found two more features. One is rubato, a smooth stretching or squeezing of the coda, which whales often match with each other. The other is an ornament, an extra click added at the end. Mixing these four features gives far more kinds of coda than sorting by rhythm alone. Nobody yet knows what any coda means.
-- e.g. Rhythm: the pattern of gaps between clicks.
-- e.g. Tempo: how long the whole coda lasts.
-- e.g. Rubato: a coda stretched or squeezed in time.
-- e.g. Ornament: an extra click added at the end.
-- **Pratyusha Sharma and the Project CETI team:** Sperm whales build codas from a small set of features, much like we build words from a small set of sounds.
-- **The Project CETI team itself, in its own cautions:** They say they have found structure, not meaning, so 'alphabet' is a comparison and not a proven fact. The new features may carry timing or something else.
-### Learned calls: dialects, and who to listen to · *idea*
-Sperm whale families of females and their young live in clans that can share the same sea and never mix. In 2022 Taylor Hersh and a large team studied more than 23,000 codas from 23 places in the Pacific and found seven clans. Each clan has identity codas that mostly its own members use. Where two clans share waters, their identity codas are even more different. Scientists think the codas work like a flag, telling other whales which clan a whale belongs to. Learning shapes listening too. In southern India, Uma Ramakrishnan and Robert Coss played bonnet macaques the alarm calls of langurs and sambar deer. Adult macaques in forests, where they meet these animals, knew the calls. Macaques in a city did not.
-- e.g. Seven sperm whale clans in the Pacific, and every clan has identity codas.
-- e.g. Clans sharing waters have the most different identity codas.
-- e.g. Bonnet macaques in southern India learn to recognise the alarm calls of other species that live near them.
-- **Taylor Hersh and the team who studied the clans:** Identity codas are symbols of belonging, which is a kind of culture.
-- **Whale scientists who ask for playback tests:** We should not call this a symbol until we know what whales do on hearing another clan's coda. Those tests are still needed.
-### Bees dance a message about a place far away · *idea*
-Honeybees give a message with movement, not sound, and it is about a place that is not here. A bee who has found flowers returns to the nest and dances. In the waggle part she runs forward, shaking her body from side to side. The direction of the run tells the bees who follow where the food is, measured from the Sun. A longer waggle means farther flowers. Karl von Frisch decoded this over many years and shared a Nobel Prize in 1973. India has several dancing honeybees. The little dwarf bee dances on the flat top of her open comb and points straight at the food. In Bangalore, researchers found that each species has its own distance dialect. The giant bee's waggle grows slowest with distance, and the Asian honeybee's grows fastest.
-- e.g. The longer the waggle, the farther the flowers.
-- e.g. Dwarf honeybees dance on the flat top of the comb and point straight at the food.
-- e.g. Giant honeybees dance on a hanging comb and show direction as an angle from straight up.
-- **Karl von Frisch:** The dance gives direction and distance, so it is a message about a place that is not here.
-- **Adrian Wenner and others in the 1960s:** Bees may find food mostly by smell, not by reading the dance. Later work supported von Frisch, though the argument shaped how the dance was tested.
-### How to find out what a call means · *defined*
-**Definition:** A playback experiment plays a recorded sound to animals and measures what they do, to find out what the sound means to them.
+- e.g. ABC-D: tits scan and fly closer. D-ABC: tits mostly do neither.
+- **Toshitaka Suzuki and his colleagues, in 2016 CE:** The tits take two meanings and apply an order rule. This is a simple form of syntax, which had been thought to belong to human language alone.
+- **Linguists and biologists who raised a doubt:** ABC-D is a call the tits hear every day. Perhaps they know the whole of ABC-D as one sound meaning 'mob', and D-ABC is just a strange noise. A further test was needed.
+### A combination the birds had never heard before · *idea*
+**Definition:** If listeners respond correctly to a combination they have never heard, they cannot have learned that combination as a whole. They must be using the parts and the order.
 
-We cannot ask a bird what her call means. So scientists use a playback experiment. They record a call, play it from a hidden speaker, and watch what listeners do. A fair test plays different calls in the same way, at the same loudness, in the same kind of place. A good test also hides from the watcher which call was played, so the watcher cannot see what she hopes to see. Playback has limits. If it is played too often, it can scare animals or waste their time, so careful scientists keep each test short.
-- e.g. Play one call, then a different call, at the same loudness.
-- e.g. Swap the order the calls are played in for different listeners.
-- e.g. Have someone else choose the call, so the watcher does not know which one played.
-### Teaching apes human signs: what it showed and what it left open · *debated*
-Another way to ask the language question is to teach a non-human animal our language. From the late 1960s Beatrix and Allen Gardner taught a young chimpanzee, Washoe, signs from American Sign Language. Herbert Terrace later studied more than 19,000 sign combinations from a chimpanzee named Nim. He found that most followed a teacher's signs, so they did not show sentences. Sue Savage-Rumbaugh worked with Kanzi, a bonobo who used symbol boards and came to follow many spoken English requests, even new ones. These animals learned a human system. That does not tell us what their own calls mean.
-- e.g. Washoe learned signs from American Sign Language.
-- e.g. Nim's signs were often prompted by his teachers' signs.
-- e.g. Kanzi followed new spoken requests such as 'put the pine needles in the refrigerator'.
-- **Sue Savage-Rumbaugh and colleagues:** Kanzi understood new spoken sentences about as well as a child of about two. Apes raised among speakers can learn something close to language.
-- **Herbert Terrace and others:** Nim's results did not show real sentences, and Kanzi's grammar is still questioned. A fairer test listens to apes' own calls, as with the wild bonobos.
-### Do other animals have language? · *debated*
-In 1960 the American linguist Charles Hockett listed features of human language. Three matter most here. Language can talk about things that are not present, which is called displacement. Language can make new messages from old parts, which is called productivity. And language is learned from others, not just inborn. Tits, babblers and bonobos show some productivity. Marmosets and dolphins learn labels. Honeybees dance about food that is far away. But no other animal has yet been shown to have all the features at once, or to build long sentences inside sentences, as people do.
-- e.g. Displacement: a bee's dance points to flowers far away.
-- e.g. Productivity: tits understood a combination they had never heard.
-- e.g. Learning: marmosets learn the labels their families use.
-- **Noam Chomsky and linguists who follow him:** Human language is a different kind of thing, because people build sentences inside sentences without limit.
-- **Animal-communication researchers such as Con Slobodchikoff and Toshitaka Suzuki:** Language is many features, and other animals share some of them, so it is a matter of degree.
-- **Researchers who ask a different question:** 'Do they have language?' may be the wrong question. We can ask instead what each species' calls do for them, in their own lives.
-### What we cannot know from outside · *debated*
-Everything in this lesson comes from what animals do after a sound. Scientists can measure the call, the order and the listener's move. They cannot measure what it is like to make or hear a call. Science has no test for that yet, so 'we do not know' is the honest answer for a bird, a monkey or a whale. People are animals too, and share many senses with other animals. Several Indian traditions hold that awareness is not only in people. Saying 'the tit acts as if she knows there is a snake' is a claim about what she does. It does not claim to know what she feels.
-- e.g. A fair test can show that tits come closer to ABC-D.
-- e.g. No test yet shows what hearing ABC-D is like for a tit.
-- e.g. A call that works like a name does not tell us how a marmoset feels about the one named.
-- **Researchers who stay with behaviour:** Only what listeners do can be tested, so we should say only that.
-- **Several Indian traditions, including Advaita Vedanta:** Awareness is not only human. Other animals may well have inner lives, even if no test can show them yet.
+To answer the doubt, Suzuki needed a combination no tit had ever heard. In winter, Japanese tits feed in mixed flocks with willow tits, a different kind of bird. The willow tit's own 'come here' call sounds quite different, and is written tää. Japanese tits know what tää means. In 2017 CE Suzuki built two artificial mixes, ABC-tää and tää-ABC. Neither is ever given in the wild. On hearing ABC-tää, 12 of 14 tits scanned and came within two metres of the speaker. On hearing tää-ABC, only 2 of 14 did. The tits had applied their own order rule to a borrowed call, the first time they heard it.
+- e.g. ABC-tää: 12 of 14 tits scanned and came close.
+- e.g. tää-ABC: 2 of 14 tits came close.
+- e.g. You do the same when someone says 'careful, aao!', mixing two languages. You understand at once, though you may never have heard that exact pair.
+- **Toshitaka Suzuki, David Wheatcroft and Michael Griesser, in 2017 CE:** The tits read each part and the order, much as a person understands a sentence never heard before.
+- **Philippe Schlenker and other linguists:** The tits may be treating the mix as two separate messages from one caller, one after the other, with a habit that 'scan' comes first. That would not be combining in the full sense. They also note that 14 birds in each test is a small number, so the test should be repeated.
+### Babblers and monkeys join calls too · *idea*
+**Definition:** Call combinations have now been found in several birds and monkeys. In some, two whole calls are joined. In others, a small added sound changes the meaning of a call.
+
+Are the tits a one-off? Southern pied babblers are noisy black-and-white birds who live in family groups in southern Africa. They have an alert call for a mild threat, and a 'come to me' call used when the group moves. In 2016 CE Sabrina Engesser and colleagues found that babblers who meet a predator on the ground give the two together. On playback of the pair, the group gathered around the speaker, scanning, ready to mob. Monkeys do something different. Campbell's monkeys in the forests of Ivory Coast give a call written 'krak' for a leopard. With a small ending added, 'krak-oo' is given for almost any disturbance, such as a falling branch. The ending widens the meaning.
+- e.g. Pied babblers: alert call plus 'come to me' call brings the group in to mob.
+- e.g. Campbell's monkeys: 'krak' is given for a leopard, and 'krak-oo' for a general disturbance.
+- e.g. Jungle babblers, the 'seven sisters' of Indian gardens, call all day in groups. Nobody has yet tested whether they join calls.
+- **Sabrina Engesser, Simon Townsend and colleagues, in 2016 CE:** The babblers' pair works like a two-word phrase built from two meaningful parts, as the tits' ABC-D does.
+- **Karim Ouattara, Klaus Zuberbühler and colleagues, in 2009 CE:** The monkeys' '-oo' works like an ending added to a word, as '-ish' turns 'green' into 'greenish'. Other scientists reply that this shows a fixed set of calls. It does not show a rule that can make new ones.
+### Wild bonobos: can one call change the meaning of another? · *debated*
+**Definition:** In most animal combinations, the meaning of the pair is the sum of the two parts. In human phrases, one word often changes the meaning of another. A study of wild bonobos claims to have found this, and the claim is disputed.
+
+In 'look out, come here', the two meanings are simply added. Human language does something more. In 'bad dancer', the word 'bad' changes what 'dancer' means. Bonobos are apes of the Congo forest, and are among our closest living relatives. In 2025 CE Mélissa Berthet and colleagues reported on months of following wild bonobos at Kokolopori. For each of seven hundred recordings they noted some three hundred things happening around the caller. From these notes they worked out a meaning for each call type. They found four combinations whose meaning was built from the parts. In three of the four, one call seemed to change the meaning of the other. Other scientists have questioned the method.
+- e.g. A bonobo 'peep', roughly 'I would like to', joined with a 'whistle', roughly 'let us stay together', was used in tense social moments.
+- e.g. 'Look out' plus 'come here' is an added meaning. 'Bad dancer' is a changed meaning.
+- e.g. Meanings in this study were worked out from what was going on around the caller, and not from playback tests.
+- **Mélissa Berthet, Martin Surbeck and Simon Townsend, in 2025 CE:** Bonobos have combinations in which one part changes the other. This kind of combining was thought to be found in people only, and may be millions of years old.
+- **Andreas Wartel and colleagues, who re-checked the statistics in 2026 CE:** The meanings were never tested by playing calls to bonobos. They argue that the mathematical method can find patterns that are not really there. So the result is not settled.
+### Calls that work like names · *idea*
+**Definition:** A vocal label is a sound that stands for one particular individual. Dolphins, marmosets and elephants each use calls that work in this way.
+
+A name is a signal that stands for one individual. Do other animals have names? Each bottlenose dolphin invents a whistle of their own in the first year of life, called a signature whistle. In 2013 CE Stephanie King and Vincent Janik followed wild dolphins off Scotland. They played each dolphin a computer-made copy of that dolphin's own whistle. The dolphin whistled back. Copies of other dolphins' whistles got no answer. In 2024 CE a team in Jerusalem led by David Omer recorded pairs of marmosets, small monkeys, calling to each other. The fine detail of a marmoset's 'phee' call depended on which marmoset was being called. In Kenya, Mickey Pardo's team found something similar in the low rumbles of elephants.
+- e.g. A dolphin answers a copy of their own signature whistle, and ignores copies of other dolphins' whistles.
+- e.g. A marmoset answers more reliably when a 'phee' call is the version meant for them.
+- e.g. An elephant walked sooner towards a speaker playing a rumble first made for her than one first made for another elephant.
+- **Stephanie King, David Omer, Mickey Pardo and their teams:** These animals address one another as individuals. The elephants' labels do not copy the sound of the one named, so they may be invented labels, as human names are.
+- **Researchers who ask for more evidence:** To show that a label is learned, one would have to watch a newcomer join a group and pick the label up. And nobody has shown an animal using a label to 'talk about' an individual who is absent.
+### A honeybee's dance tells her sisters the direction and distance of far-away flowers · *defined*
+**Definition:** In the waggle dance, a honeybee who has found food runs in a straight line while shaking her body, then circles back and repeats. The direction of the run gives the direction of the food. The length of the run gives the distance.
+
+So far every signal was about something close at hand. A honeybee's signal is about a place far away. A worker bee who has found good flowers flies home and dances on the comb, in the dark, among her sisters. She runs a short straight line, waggling her body from side to side. She circles back and runs the line again. Inside a hive the comb hangs straight down. A run straight up the comb means 'fly towards the Sun'. A run 40 degrees to the right of straight up means 'fly 40 degrees to the right of the Sun'. The longer each waggle run lasts, the further the flowers. The sisters follow her closely with their antennae, then fly out. The Austrian scientist Karl von Frisch worked this out over about twenty years.
+- e.g. A waggle run straight up the comb: the flowers lie in the direction of the Sun.
+- e.g. A run lasting one second stands for flowers several hundred metres away. A longer run stands for a longer flight.
+- e.g. The little dwarf honeybee of India dances on the flat top of an open comb, and her run points straight at the flowers.
+- **Karl von Frisch, who shared a Nobel Prize in 1973 CE:** The dance is a message with two parts, direction and distance, about a place the watchers cannot see. He called it the language of the bees.
+- **Researchers at the National Centre for Biological Sciences in Bengaluru and their colleagues, in 2020 CE:** They compared three honeybees of South India. For the same distance, the Asian honeybee waggles longest, the dwarf honeybee less, and the giant rock bee least. Each kind has its own 'dialect', matched to how far that kind usually flies for food.
+### Do the watching bees really use the dance? An argument settled by radar · *debated*
+**Definition:** For decades some scientists held that bees who follow a dance find the food by smell alone. Tracking bees by radar showed that they do fly the direction and distance danced.
+
+Von Frisch's claim was astonishing, and it was challenged. In 1967 CE the American biologist Adrian Wenner pointed out a weakness. A dancer smells of the flowers she visited. Perhaps her sisters only learn that smell from her, fly out, and search downwind for it. Wenner's own tests seemed to fit this. The argument ran for decades and forced better tests. In 2005 CE Joe Riley and colleagues in England glued a tiny radar aerial to bees who had just followed a dance. Radar traced each flight. The bees flew straight in the danced direction, for about the danced distance. Bees carried 250 metres sideways before release flew the same direction and distance, and so arrived at the wrong place. Smell could not explain that.
+- e.g. Bees released from the hive flew a straight course in the direction the dancer had shown.
+- e.g. Bees moved sideways before release flew the same course from the new spot, and missed the feeder.
+- e.g. At the end of the flight, the bees circled and searched. There, smell and sight helped them find the flowers.
+- **Adrian Wenner and colleagues, from 1967 CE:** Recruits use smell. The dance may hold information that a human can read, but that does not prove the bees read it.
+- **Joe Riley and colleagues, in 2005 CE:** Radar tracks show that recruits fly the danced direction and distance. Smell matters at the end of the flight. So both sides had part of the truth, and the dance is read.
+### Sperm whales build click patterns from a small set of parts · *idea*
+**Definition:** Sperm whales exchange short patterns of clicks called codas. A coda can differ in four ways: rhythm, tempo, a slight stretching or squeezing, and an extra click at the end.
+
+In the deep sea, sound is the best signal. Sperm whales, the largest toothed whales, live in families of females and their young. When they meet at the surface they exchange codas. A coda is a short burst of 3 to 20 clicks, like a pattern knocked on a door. Scientists had sorted codas by rhythm, which is the pattern of gaps. In 2024 CE a team led by Pratyusha Sharma studied nearly 9,000 codas of whales near Dominica, an island in the Caribbean Sea. They found that codas also differ in tempo, which is overall speed. Whales also stretch or squeeze a coda slightly, to match a partner. And sometimes a whale adds one extra click. Combining these four features gives hundreds of possible codas.
+- e.g. Rhythm: knock-knock, pause, knock is a different coda from knock, pause, knock-knock.
+- e.g. Tempo: the same rhythm can be given quickly or slowly, as the Coda Test at home tries out.
+- e.g. Two whales calling together often stretch their codas by the same amount, like two singers keeping time.
+- **Pratyusha Sharma and the Project CETI team, in 2024 CE:** Codas are built from a few features that combine, somewhat as spoken words are built from a few sounds. They called this a 'phonetic alphabet' of the sperm whale.
+- **The same team, in its own cautions, and other whale scientists:** What has been found is structure. Nobody yet knows what a single coda means, or whether whales treat the four features as separate parts. 'Alphabet' is a comparison and not a finding.
+### Whale families learn their clan's codas, as people learn a dialect · *idea*
+**Definition:** Sperm whales belong to large groups called clans. Each clan has some codas that mostly its own members use. Young whales learn them from their families.
+
+Are codas inborn or learned? Sperm whale families belong to larger groups called clans. Two clans can swim through one stretch of sea and never mix. In 2022 CE Taylor Hersh and a large team compared more than 23,000 codas recorded at 23 places across the Pacific Ocean. They found seven clans. Each clan had 'identity codas' used mostly by its own members. There was a striking detail. Where two clans shared the same waters, their identity codas differed most. That is what one expects of a badge whose purpose is to tell groups apart. Calves babble for about two years before they give their clan's codas correctly. So codas are learned, as a dialect is.
+- e.g. Seven clans in the Pacific, each with identity codas of their own.
+- e.g. Clans who share waters have the most different identity codas.
+- e.g. A child from Madurai and a child from Chennai both speak Tamil, and a listener can often tell which city each comes from.
+- **Taylor Hersh, Shane Gero, Hal Whitehead and colleagues, in 2022 CE:** Identity codas are learned markers of belonging. Markers of this kind are a sign of culture.
+- **Whale scientists who ask for playback tests:** A badge is proved only by what others do on seeing it. Nobody has yet shown how a whale reacts to another clan's identity coda.
+### Chimpanzees taught human signs: many signs, but were there sentences? · *debated*
+**Definition:** From the 1960s CE, scientists raised young apes among people and taught them signs. The apes learned many signs. Whether they ever combined signs by rules, as children do, is disputed.
+
+Another way to ask the language question is to teach an ape a human language. Apes cannot shape their mouths for speech, so scientists used hand signs. From 1966 CE, Beatrix Gardner and Allen Gardner raised a young female chimpanzee, Washoe, among people who used American Sign Language. In four years Washoe used over 130 signs, and put some together. In the 1970s CE Herbert Terrace began a similar project with a male chimpanzee named Nim. Terrace expected to find sentences. Then he studied the videotapes frame by frame. Most of Nim's signing copied what his teacher had just signed. His strings grew longer and added nothing new: 'give orange me give eat orange me eat orange'.
+- e.g. Washoe learned signs for 'more', 'open', 'tickle' and over a hundred others, and used them to ask for things.
+- e.g. Washoe is reported to have signed 'water' and 'bird' on seeing a swan. Her teachers took this as a new compound. Critics say she may have named the water and then the bird.
+- e.g. A two-year-old child's strings of words get longer and add new information. Nim's got longer and repeated.
+- **Beatrix and Allen Gardner, and Roger Fouts, who cared for Washoe later:** Washoe used signs in new settings and combined them. An ape can take the first steps of a language.
+- **Herbert Terrace and colleagues, in 1979 CE:** Nim learned that signing brought rewards. He did not learn grammar. Teachers who love their apes can read too much into what they see, as happened with the horse Clever Hans.
+### Kanzi the bonobo understood new spoken requests · *debated*
+**Definition:** A bonobo named Kanzi, raised among people, came to act correctly on hundreds of spoken English requests that he had never heard before. What this shows about grammar is still argued.
+
+A stronger case came by accident. In the 1980s CE Sue Savage-Rumbaugh was trying to teach an adult bonobo to use a board of symbols. The adult learned little. Her infant, Kanzi, played nearby and picked the symbols up without lessons, as children pick up words. Kanzi also seemed to follow spoken English. So Savage-Rumbaugh ran a careful test. Kanzi, aged eight, and a human child, aged two, each heard some six hundred requests, all new and many of them odd. One was 'put the pine needles in the refrigerator'. The person speaking sat behind a one-way mirror, so that no glance could help. Kanzi acted correctly on about 7 requests in 10. The child managed slightly fewer.
+- e.g. Asked to 'put the pine needles in the refrigerator', Kanzi did so, though nobody had asked this before.
+- e.g. Kanzi told 'put the ball on the rock' apart from 'put the rock on the ball' more often than chance would allow.
+- e.g. Kanzi learned by growing up amid talk, and not from drills with rewards.
+- **Sue Savage-Rumbaugh and colleagues, in 1993 CE:** Kanzi understood new sentences about as well as a two-year-old child, and used word order to do so. An ape raised amid language takes in some of its structure.
+- **Linguists and psychologists who doubt the grammar:** Many requests can be carried out by knowing the words alone. Pine needles can go in a fridge, and a fridge cannot go in pine needles. Kanzi's own symbol messages stayed short. And none of this shows what bonobos' own calls mean.
+### What counts as language? Three features to check · *defined*
+**Definition:** In 1960 CE the linguist Charles Hockett listed features that human languages share. Three are most useful here. One is talking about things not present, called displacement. One is making new messages from known parts, called productivity. One is being learned from others.
+
+After all these cases, is any of this language? The answer depends on what the word requires. In 1960 CE the American linguist Charles Hockett made a checklist of features found in every human language. Three matter most here. One: a language can speak of things that are not here and not now. This is called displacement. Two: a language can make new messages from old parts, and be understood. This is called productivity. Three: a language is learned from others, and so differs from group to group. Now go down the list. The bee's dance has displacement, and is mostly inborn. The tits show a little productivity, with two parts. Whale codas and name-like calls are learned. No animal studied so far has all three in full.
+- e.g. Displacement: a bee dances about flowers a kilometre away.
+- e.g. Productivity: tits understood ABC-tää the first time they heard it.
+- e.g. Learning: sperm whale calves take about two years to learn their clan's codas.
+### Do other animals have language? A difference of kind, or of degree? · *debated*
+**Definition:** Some scientists hold that human language differs in kind from every animal signal. Others hold that the difference is one of degree. A third group thinks the question is badly put.
+
+Here are the three main answers. The first says no. Human sentences can hold sentences inside them without end. 'The girl saw the crow' can grow into 'the girl who fed the cat saw the crow', and grow again. This nesting is called recursion. No other animal has been shown to do this. The second answer says 'partly'. Language is a bundle of abilities, and other animals have some of them: labels, a little syntax, learned dialects, messages about distant things. The difference is one of amount. The third answer says the question starts from the wrong end. Asking whether a tit has 'our' language measures the tit against people. A better question asks what a tit's calls do in a tit's life.
+- e.g. 'The dog that chased the cat that ate the fish ran away' nests three small sentences in one. This is recursion.
+- e.g. Tits join two calls. Nobody has found a tit call nested inside another.
+- e.g. A sperm whale may be doing something with rhythm and timing for which human language has no match at all.
+- **Noam Chomsky, with Marc Hauser and Tecumseh Fitch, in a paper of 2002 CE:** Recursion is the core of language, and only humans have it. Animal signals, however rich, are a different kind of thing.
+- **Researchers such as Con Slobodchikoff and Toshitaka Suzuki:** Language is many features, and several are shared. Suzuki calls the new field 'animal linguistics'. Each new finding has moved the line that was said to divide humans from other animals.
+- **Researchers who study each animal's signals for their own sake:** Ranking animals by how human their signals are hides what is special in each. A bee's dance and a whale's coda should be understood on their own terms.
+### What a call is like for the caller, science cannot yet say · *idea*
+**Definition:** Science can measure a call, its order and what listeners do. Science has no test yet for what giving or hearing a call is like from the inside.
+
+Every finding in this lesson came from what listeners did after a sound. Scientists can measure the call, the order and the response. They cannot yet measure what the call is like for the one who gives it. When a tit gives the snake call, is there a picture of a snake for that tit? In 2018 CE Suzuki found a hint. Tits who heard the snake call went to inspect a stick being pulled along like a snake. Tits who heard other calls ignored the stick. So the call seems to prepare a tit to see a snake. That is as close as testing has come. People are animals too, with senses and brains built in the same way. Science has no final definition of consciousness, and no test for inner experience.
+- e.g. In one test, 12 of 14 tits approached on hearing ABC-tää. No test shows what hearing that call was like for any of the 12.
+- e.g. A call that works like a name does not tell us what one marmoset feels towards another.
+- e.g. 'The tit acts as if a snake were near' is a claim about what the tit does. It is all the evidence allows, and it denies nothing.
+- **Scientists who keep to behaviour:** Only what animals do can be tested. So careful reports say 'acts as if' and stop there.
+- **Advaita Vedanta and several other Indian schools of thought:** Awareness is not a property of humans alone. It is the ground of every living being. On this view the tit's inner life is certain, and only its details are hidden from us.
+- **The Cambridge Declaration on Consciousness, signed by a group of brain scientists in 2012 CE:** Mammals, birds and some other animals have the brain structures that go with conscious experience in people. The signers concluded that humans are not alone in having them.
 
 ## Mostly agreed
-- Chickens give different alarm calls for a hawk overhead and a fox on the ground. *How we know:* In tests with video screens, male chickens gave one alarm call to a hawk shape overhead and another to a raccoon on the ground. Hens who heard the calls reacted differently to each.
-- Many songbirds learn their songs from adults. *How we know:* Young sparrows raised away from adults sing a poor version of their song, and young birds raised with adults of another dialect learn that dialect.
-- Meerkats give alarm calls that tell how urgent a danger is. *How we know:* Marta Manser found that meerkat alarm calls change with the kind of predator and with how urgent the danger is. Listeners escape differently for each, with stronger escapes for urgent calls.
+- Many songbirds learn their songs by listening to adults. *How we know:* Young white-crowned sparrows raised where they hear no adult song grow up singing a poor, simple song. Young birds who hear adults of another region learn that region's version. Peter Marler showed this in California in the 1960s CE.
+- Vervet monkeys give different alarm calls for a leopard, an eagle and a snake. *How we know:* In 1980 CE Robert Seyfarth, Dorothy Cheney and Peter Marler played recorded calls to wild vervets in Kenya. At the leopard call the monkeys ran up trees. At the eagle call they looked up. At the snake call they stood and looked down. The Class 2 lesson on barks, purrs and birdsong tells this story.
+- A honeybee's dance changes through the day as the Sun moves. *How we know:* A bee who dances for the same flowers in the morning and in the afternoon runs at different angles on the comb. The flowers have not moved. The Sun has, and the dance is measured from the Sun.
+- Humpback whale songs spread from one group of whales to another across an ocean. *How we know:* Ellen Garland and colleagues followed songs recorded across the South Pacific over eleven years. A new song that began off eastern Australia was taken up, in later years, by whales further and further east. They reported this in 2011 CE.
 
 ## How we found out
-**Con Slobodchikoff and his team, in the United States, 1991, and a shirt colour test published in 2009.** Gunnison's prairie dogs live in big colonies of burrows in the dry grasslands of the western United States. When a predator comes, they stand up and give alarm calls, and the colony dives underground. For a long time people assumed these calls simply meant 'danger!' From the mid-1980s the American biologist Con Slobodchikoff began recording them. He and his team walked through colonies themselves, and recorded the calls for hawks, dogs, coyotes and people. The calls for each predator had a different structure. Then the team tried something stranger. Different people walked through the same colony, and the calls changed with each person's shape and clothes. In a later test, three women of about the same size walked through wearing blue, green and yellow shirts. The calls for the blue shirt and the yellow shirt were clearly different. The calls for green and yellow were not, which fits what prairie dogs can see. This suggested that the calls carry a description of a predator, not just a warning.  
-*What people believed before:* An alarm call only says 'danger', and carries no information about what the danger looks like.
+**Con Slobodchikoff and his team, in Arizona in the United States, 1991 CE, and a shirt-colour test published in 2009 CE.** Does an alarm call say anything more than 'danger'? For a long time almost everyone assumed not. An alarm call sounds like a scream, and after a scream every animal simply runs. Gunnison's prairie dogs are burrowing squirrels of the dry grasslands of the western United States. From the 1980s CE the biologist Con Slobodchikoff recorded their alarm calls for hawks, dogs, coyotes and people. On a screen that draws sound as a picture, each predator's call had a different shape. Then his team tried something odd. Different people walked through one colony, and the calls changed with each person. In a later test, three women of about the same size walked through in blue, green and yellow shirts. Calls for blue and yellow were clearly different. Calls for green and yellow were not, which fits the colours prairie dogs' eyes can tell apart. So the calls seemed to describe the intruder. Other scientists then began to look for detail inside calls, and for order between them.  
+*What people believed before:* That an alarm call only says 'danger', and carries no information about what the danger is or looks like.
 
 ## Challenging perspectives
-- **Animal calls are only cries of fear or excitement, with no information about the world.** (A common view in the past, and still heard today.; *rejected*)  
+- **Animal calls are only cries of fear or excitement, with no information about the world.** (Many scientists before the 1980s CE, and many people today; *rejected*)  
   For: Calls do change with how alarmed an animal is, and louder calls often mean greater danger.  
-  Against: Prairie dogs give different calls for a hawk, a dog and a person. Tits give one call only for snakes, and listeners then pay more attention to snake-shaped things.
-- **Only humans join sounds into new meanings.** (Many linguists until the 2010s.; *debated*)  
+  Against: Male chickens call differently for a hawk and for a ground predator, and hens act correctly on the call alone. Tits have a call given only for snakes. Meerkat calls carry the kind of danger and the urgency together.
+- **Only humans join sounds into new meanings.** (Many linguists until about 2010 CE; *debated*)  
   For: No other animal has been shown to build long sentences, or sentences inside sentences.  
-  Against: Japanese tits, pied babblers, Campbell's monkeys and bonobos all join calls, and tits understand combinations they have never heard.
+  Against: Japanese tits, pied babblers and Campbell's monkeys join calls, and tits responded correctly to a combination they had never heard. So far all of these have two parts only.
 - **Computers will soon translate what whales are saying.** (Some news stories about whale research.; *minority*)  
   For: Computers found new patterns in sperm whale codas that people had missed for years.  
-  Against: Finding patterns is not the same as finding meanings. We still do not know what a single coda means.
+  Against: Finding patterns is different from finding meanings. Nobody yet knows what a single coda means. Meaning can be shown only by what whales do on hearing a coda.
 - **A call that works like a name or a word shows that an animal thinks and feels as people do.** (Some news stories and some readers.; *debated*)  
   For: The calls act like names and words, and listeners answer them.  
-  Against: Tests show what listeners do. They do not show what it is like to call or to listen.
+  Against: Tests show what listeners do. They do not show that the caller's experience is like a person's. They do not show the opposite either.
 
 ## Roots
-This lesson asked whether other animals join sounds into new meanings, and what we mean by language.
+We have been learning how other animals join calls, name one another and dance directions. Now we ask what that tells us about ourselves and the world.
 
-**Deep truth.** Meaning does not live in single sounds. It lives in how sounds are joined, and many non-human animals do this too.  
-*Habit it breaks:* We picture language as a wall, with one animal, the human, on one side and all the other animals on the other.  
-*Evidence:* Japanese tits understood 'look out, come here' even when the 'come here' part came from another species, the willow tit, and mostly ignored the swapped order.
+**Deep truth.** In the Two-Call Code Test, people who knew a clap and a whistle should understand 'clap, whistle' the first time they hear the pair. Nobody taught them the pair. Japanese tits did the same with a call borrowed from another kind of bird. So a new meaning can come from how two known sounds are joined. This way of making meaning is shared by a person and a small bird.  
+*Habit it breaks:* We picture language as a wall, with humans on one side and every other animal on the other. The tits show at least one door in that wall.  
+*Evidence:* In the home test, most listeners who hear the taught order should do both actions. In Suzuki's test, 12 of 14 tits responded to ABC-tää and only 2 of 14 to tää-ABC.
 
-- *who am i:* You are an animal who joins sounds into meanings. So is a small bird in a Japanese forest.
-- *what is life:* Living beings keep each other safe by sharing what they notice. A call passes what one body senses to another body.
-- *what is this world:* The world is full of conversations we are only starting to hear, in forests, gardens and deep seas.
+- *who am i:* You are an animal who joins sounds into meanings, and you learned how from those around you. A tit joins calls, and a whale calf learns the family's codas. So your speech, which feels like the most human thing about you, has relatives in the forest and the sea.
+- *what is life:* A call passes what one body has sensed into another body. The meerkat on guard sees the eagle, and every meerkat knows. Among the animals in this lesson, living meant sharing what was noticed. No one sensed the world entirely alone.
+- *what is this world:* A forest macaque hears news in a deer's bark that a city macaque cannot hear. So the world holds more messages than any one listener receives. People have only begun to notice those of other animals.
 
-The babblers behind Anjali's kitchen and the whales off Dominica do one thing in two very different bodies. They join a few sounds to say many things.
+A tit joins two calls, a bee dances a direction, and a whale family keeps a pattern of clicks. Each time, something sensed by one becomes something known by many. So a meaning does not sit inside one head. A meaning happens between a sender and a receiver. Consciousness is the ground from which sender and receiver both arise, and each signal is that ground passing news to itself. Many scientists would say this last step goes beyond the evidence, and their view is given below.
 
-- **Panini, Ashtadhyayi, about 2,400 years ago:** Panini wrote about 4,000 short rules that build every Sanskrit word from a small set of roots and endings. (Sperm whales seem to build many codas from a few features. Panini saw the same power of combining in human speech.)
-- **Bhartrhari, Vakyapadiya, about 1,500 years ago:** Bhartrhari taught that we grasp the meaning of a sentence as a whole, in a flash, not word by word. (A tit hearing ABC-D grasps 'come and mob' at once, and the order of the parts shapes that whole.)
-- **Zhuangzi, chapter 26:** Zhuangzi wrote, in our own words: a fish trap is for catching fish, and once you have the fish you can forget the trap. Words are for meaning, and once you have the meaning you can forget the words. (Whales, tits and marmosets share meanings without written words. The meaning is what matters.)
+- **Panini, Ashtadhyayi, about 2,400 years ago:** Panini wrote about 4,000 short rules that build every Sanskrit word from a small set of roots and endings. (Sperm whales seem to build many codas from four features, and tits build messages from two calls. Panini had shown this same power of combining in human speech.)
+- **Bhartrhari, Vakyapadiya, about 1,500 years ago:** Bhartrhari taught that we grasp the meaning of a sentence as a whole, in a flash, not word by word. (A tit who hears ABC-D acts at once on the whole message. The swapped order shows that the arrangement of the parts shapes that whole.)
+- **Zhuangzi, chapter 26:** Zhuangzi wrote, in our own words: a fish trap is for catching fish, and once you have the fish you can forget the trap. Words are for meaning, and once you have the meaning you can forget the words. (Tits and bees share meanings with no words at all. The saying suggests that words are one tool for carrying meaning, and other tools may exist.)
 - Science (settled): Many animals give alarm calls that match different kinds of danger.
 - Science (idea): Japanese tits respond to call order, and understand new combinations.
 - Science (debated): Whether any animal combination is the same as human grammar is argued.
 - Science (open): What sperm whale codas mean is not known.
-- Other view, Linguists who hold that grammar is uniquely human: They see animal combinations as interesting. For them, language needs endless sentences inside sentences, and no other animal has been shown to do that.
+- Other view, Noam Chomsky and other linguists who hold that grammar is found in humans alone: They find animal combinations interesting and limited. For them, language requires sentences nested inside sentences without end. No other animal has been shown to do that, so they see a difference of kind.
 - Practice, Listen for a conversation (3 min): Sit near a window and close your eyes. Breathe slowly three times. Now listen for two birds calling back and forth. Do not name them. Just notice when one calls and another calls after.
-- Ask: If a bird understands a combination she has never heard, what might be happening inside her? What can science say, and what can it not say?
-- Ask: What is a meaning you have shared with someone without using words?
-- Ask: What would change if we found out what whales say to each other?
+- Ask: If a bird understands a combination she has never heard, what can science say about what happens inside her, and what can it not say?
+- Ask: What is a meaning you have shared with someone without using any words?
+- Ask: If the whales' codas were understood one day, what would you want people to do with that knowledge?
 
 ## Deep and big questions
-- *deep:* If a bird understands a call she has never heard before, is she thinking? (hint: Think about what you do when you hear a new sentence for the first time. Science cannot yet say what it is like for a bird.)
-- *deep:* Would we know if another animal had a language very different from ours? (hint: Think about how long it took people to notice the extra click at the end of a whale coda.)
-- *big:* Why might a small bird need order rules, when a single call could say 'come and mob'? (hint: Think about how many calls a bird would need if every message needed a separate call.)
-- *big:* Should we try to talk back to whales if we learn their codas? (hint: Think about what a whale might notice and do if a boat sent her sounds she could not place.)
-- *deep:* Is a name something you have, or something others give you? (hint: Think about the dolphin who makes her own whistle and the marmoset whose family makes the label.)
+- *deep:* If a bird understands a combination of calls the first time she hears it, is she thinking? (hint: Think about what you do when you hear a sentence for the first time. Then ask what a test could and could not show about the bird.)
+- *deep:* Would we even notice if another animal had a language very unlike ours? (hint: Think about how many years passed before anyone noticed the extra click at the end of some whale codas.)
+- *deep:* Why might a small bird join two calls, when one special call could mean 'come and mob'? (hint: Count how many separate calls a bird would need if every message had a call of its own.)
+- *big:* If we learn to make whale codas, should we send them to whales? (hint: Think about what a whale family might do on hearing a clan coda from a boat, and who would bear the result.)
+- *deep:* Is a name something you have, or something others give you? (hint: Compare the dolphin, who invents a whistle, with the marmoset, whose label is given by family members.)
+- *deep:* A bee's dance is about a place far away, and is mostly inborn. A whale's coda is learned, and nobody knows what it is about. Which is closer to language? (hint: Go back to the three features on the checklist and decide which one you would refuse to give up.)
+- *big:* Nim's teachers saw sentences that the videotape did not show. How can people who love an animal study that animal fairly? (hint: Think about what the one-way mirror did in Kanzi's test, and the silent clips in yours.)
+- *big:* Forest macaques understand sambar deer, and city macaques do not. What are you unable to hear, because of where you grew up? (hint: Think of a sound that means something to a fisherwoman, a farmer or a train guard and nothing to you.)
+- *big:* Is 'do they have language?' a question about other animals, or a question about what we want the word to mean? (hint: Ask what would change in the forest, and what would change in the dictionary, with each answer.)
 
 ## Story: The Babblers Behind the Kitchen
-*Anjali, her grandmother and the house in Thrissur are imagined. Jungle babblers are real and very common in Kerala, where people call them kariyilakkili. They live in noisy groups, and they do mob snakes. Their call combinations have not yet been tested the way pied babbler calls were tested in southern Africa, so the story imagines what such a test might find.*
+*Anjali, her grandmother, Dr. Meenakshi and the house in Thrissur are imagined. Jungle babblers are real and very common in Kerala, where people call them kariyilakkili. They live in noisy groups, and they do mob snakes. Their call combinations have not yet been tested the way pied babbler calls were tested in southern Africa, so the story imagines what such a test might find.*
 
 Behind Ammamma's kitchen in Thrissur there was a strip of red earth, a heap of dry leaves, and seven brown birds who were never quiet.
 
@@ -192,9 +279,9 @@ Behind Ammamma's kitchen in Thrissur there was a strip of red earth, a heap of d
 
 Anjali was ten, and she had a new phone with a voice recorder. She decided to find out what the leaf birds talked about.
 
-For three mornings she sat on the back step with a notebook. She wrote down every sound she could tell apart. There was a soft 'chik-chik' when they turned over leaves. There was a harsh rattle, 'kek-kek-kek-kek', when a crow landed on the wall. And there was a rising 'kwee?' that one bird gave when she hopped away from the others.
+For three mornings she sat on the back step with a notebook. She wrote down every sound she could tell apart. There was a soft 'chik-chik' when they turned over leaves. There was a harsh rattle, 'kek-kek-kek-kek', when a crow landed on the wall. And there was a rising 'kwee?' that a bird gave after hopping away from the others.
 
-After a 'kwee?', the other babblers always hopped towards her.
+After a 'kwee?', the other babblers always hopped towards the caller.
 
 'Kwee means come here,' Anjali wrote. 'Kek means look out.'
 
@@ -210,7 +297,7 @@ Ammamma wiped her hands. 'How do you know they did not just make a new noise for
 
 Anjali opened her mouth and shut it again. That was a good question.
 
-That night she read about a scientist in Japan who had asked the same question about small birds called tits. He had played the two calls joined together from a hidden speaker, and the tits did both things. Then he played them the wrong way round, come here then look out. The tits mostly ignored it.
+That night she read about a scientist in Japan who had asked the same question about small birds called tits. He had played two joined calls from a hidden speaker, 'look out' and then 'come here', and the tits did both things. Then he played them the wrong way round, come here then look out. The tits mostly ignored it.
 
 'If they were just one new noise,' Anjali said slowly, 'the backwards one would be a different noise, and they would not know it at all. But if the order matters, they must be listening to the parts.'
 
@@ -222,6 +309,14 @@ On Sunday she hid her phone under a coconut shell and played the joined call onc
 
 It was only two Sundays and one family of birds. Anjali knew that was not enough to be sure. But she wrote it down carefully anyway, with the date, the time and what each bird did.
 
+Anjali's teacher gave her the email address of Dr. Meenakshi, who studied birds at a college in Thrissur. Anjali sent her notes. A reply came in two days.
+
+'Your notes are careful,' Dr. Meenakshi wrote. 'Here is the hard part. When you watched the birds, you knew which order you had played, and you were hoping. Hoping eyes see more hops. Next time, let someone else press play, and film the birds. Then score the film without knowing which order it was. I do the same, because I hope too.'
+
+Anjali read the reply to Ammamma. 'She thinks I cheated?'
+
+'She thinks you are a person,' said Ammamma. 'I will press play. You will not know which. And I want to see this film also.'
+
 'What will you do with it?' Ammamma asked.
 
 'Send it to someone who studies birds,' said Anjali. 'Maybe nobody has tested our babblers yet.'
@@ -230,16 +325,16 @@ Ammamma looked out at the seven brown birds, turning over leaves and chattering.
 
 'Me too,' said Anjali. 'Now I think the order might matter. And I can only say what they do. I cannot say what it is like to be a babbler.'
 
-**For the parent:** Two calls joined in the right order can say something new, and the order is a clue that the listener is reading the parts.
+**For the parent:** A sound that has always been 'only noise' may have parts and an order. The way to find out is to change the order and watch the listeners, and then to say no more than the listeners showed.
 
-- Ask: What did Anjali find out about the order of the two calls?
-- Ask: Why did Ammamma's question make Anjali design a test?
-- Ask: Why did Anjali play each call only once to the babblers?
+- Ask: Ammamma asked how Anjali knew the joined call was not simply a new noise for snakes. What other test could answer her?
+- Ask: Two Sundays and one family of birds were not enough for Anjali to be sure. What would make you sure?
+- Ask: What sounds near your home have you always heard as 'only noise'?
 
 ## Games
 ### g1 · Word, Name, Mix or Mystery? 16 cards about animal calls (20 min)
 - **rules:** One person reads a card's front aloud.; Everyone hides a voting card, then shows it at the same time.; Turn the card over. Everyone who voted right scores 1 point.; If you voted wrong but give a good reason, and the others agree, score 1 point.; After all 16 cards, the player with the most points picks the card that surprised them most.
-- **Printable cards: 16 two-sided cards: an animal call on the front, the answer and a fact on the back:** A Japanese tit gives a special call when she sees a snake, and other tits then pay more attention to snake-shaped things. (back: Word. One call, one meaning: snake.); A Japanese tit gives 'look out' and then 'come here' when she sees a predator she can mob. (back: Mix. Joined, the two calls mean 'come and mob'. The swapped order gets much less response.); A wild bottlenose dolphin whistles back when she hears a copy of her own signature whistle. (back: Name. Each dolphin develops her own signature whistle when young.); In a lab, a marmoset gives a slightly different 'phee' call to each family member. (back: Name. A marmoset family shares the labels, so the labels seem to be learned.); A sperm whale adds an extra click at the end of a coda. (back: Mystery. Scientists call it an ornament, but nobody knows what it means.); A Campbell's monkey says 'krak' for a leopard, but 'krak-oo' for a wider kind of danger. (back: Mix. Adding 'oo' widens the meaning, like an ending on a word.); A pied babbler in southern Africa joins an alert call and a recruitment call when a ground predator is near. (back: Mix. The group gathers round and mobs the predator.); A Gunnison's prairie dog gives a different alarm call for a hawk and for a dog. (back: Word. Each call matches one kind of predator.); Sperm whales in one clan share codas that other clans rarely use. (back: Mystery, in part. Identity codas seem to mark which clan a whale belongs to, but what a whale does on hearing another clan's coda is still to be tested.); A humpback whale sings a long song that changes over the years. (back: Mystery. A song can spread from one group of whales to another, but nobody knows what it means.); In Kenya, an elephant answers a rumble first addressed to her, but not one addressed to another elephant. (back: Name. Elephants seem to use name-like calls that do not copy the other elephant's own voice.); In the Congo, a wild bonobo joins two calls, and the joined call means more than the two meanings added. (back: Mix. Berthet and colleagues found three such combinations in 2025, and other scientists are re-checking the method.); A crow gives harsh calls when an owl roosts nearby by day. (back: Word. Other crows come to mob the owl.); A koel calls 'ku-oo' again and again in the breeding season, each call higher than the last. (back: Mystery, in part. Males call to claim space and attract mates, but what each rise in pitch tells a listener is not well known.); A bonnet macaque in a southern Indian forest hears a sambar deer's alarm call and scans the surroundings. (back: Word, understood across species. Adult forest macaques knew the calls of langurs and sambar, but city macaques did not.); A prairie dog calls differently when a woman wears a blue shirt than when she wears a yellow one. (back: Word, with detail. The call seems to carry a description of the predator.)
+- **Printable cards: 16 two-sided cards: an animal call on the front, the answer and a fact on the back:** A Japanese tit gives a special call when she sees a snake, and other tits then pay more attention to snake-shaped things. (back: Word. One call, one meaning: snake.); A Japanese tit gives 'look out' and then 'come here' when she sees a predator she can mob. (back: Mix. Joined, the two calls mean 'come and mob'. The swapped order gets much less response.); A wild bottlenose dolphin whistles back when she hears a copy of her own signature whistle. (back: Name. Each dolphin develops her own signature whistle when young.); In a lab, a marmoset gives a slightly different 'phee' call to each family member. (back: Name. A marmoset's 'phee' call changes in fine detail with the one being called.); A sperm whale adds an extra click at the end of a coda. (back: Mystery. Whales sometimes add one extra click, but nobody knows what it means.); A Campbell's monkey says 'krak' for a leopard, but 'krak-oo' for a wider kind of danger. (back: Mix. Adding 'oo' widens the meaning, like an ending on a word.); A southern pied babbler in southern Africa joins an alert call and a come-to-me call when a ground predator is near. (back: Mix. The group gathers round and mobs the predator.); A Gunnison's prairie dog gives a different alarm call for a hawk and for a dog. (back: Word. Each call matches one kind of predator.); Sperm whales in one clan share codas that other clans rarely use. (back: Mystery, in part. Identity codas seem to mark which clan a whale belongs to, but what a whale does on hearing another clan's coda is still to be tested.); A meerkat's alarm call gets harsher and faster as a hawk comes nearer. (back: Word, with more. The kind of call tells what the danger is, and the harshness tells how urgent it is.); In Kenya, an elephant answers a rumble first addressed to her, but not one addressed to another elephant. (back: Name. Elephants seem to use name-like calls that do not copy the other elephant's own voice.); In the Congo, a wild bonobo joins two calls, and the joined call means more than the two meanings added. (back: Mix. Berthet and colleagues found three such combinations in 2025, and other scientists are re-checking the method.); A willow tit's 'come here' call, tää, is understood by Japanese tits who feed beside them. (back: Word, understood across kinds of bird. Japanese tits know what tää means.); A male chicken screams for a hawk overhead and clucks for a raccoon on the ground. (back: Word. Each call tells listeners where the danger is, and hens act correctly on the call alone.); A bonnet macaque in a southern Indian forest hears a sambar deer's alarm call and scans the surroundings. (back: Word, understood across species. Adult forest macaques knew the calls of langurs and sambar, but city macaques did not.); A Japanese tit hears ABC-tää, a mix she has never heard before. (back: Mix. Most tits scanned and came close, so they used the parts and their order.)
 - **s1 (3 min)**  
   *Parent does:* Explain word, name, mix and mystery, with one example of each from the cards.  
   *Parent says:* A word is one call, one meaning. A name is a call for one individual. A mix joins calls. A mystery is still unknown.  
@@ -374,60 +469,64 @@ Ammamma looked out at the seven brown birds, turning over leaves and chattering.
 ## Worksheets
 ### Is it language? (core) (core, 15 questions)
 1. (mcq) Which is a referential call?  
-   Options: A cry that is just louder when the bird is scared / A cat purring on a lap / A tit's call given only for snakes  
-   **Answer:** A tit's call given only for snakes. *Why:* A referential call matches one kind of thing in the world. The snake call is given only for snakes.
-2. (mcq) What does a Japanese tit's 'D' call mean?  
-   Options: Come here / Look out / Food here  
-   **Answer:** Come here. *Why:* The D call makes other tits fly towards the caller, so it means 'come here'.
+   Options: A cry that is just louder when a bird is scared / A cat purring on a lap / A tit's call given only for snakes / A bird sitting still  
+   **Answer:** A tit's call given only for snakes. *Why:* A referential call stands for one kind of thing in the world. The snake call is given only for snakes.
+2. (mcq) What does a Japanese tit's 'D' call make other tits do?  
+   Options: Fly towards the caller, which means 'come here' / Look out for danger / Fly away at once / Search for food  
+   **Answer:** Fly towards the caller, which means 'come here'. *Why:* The D call makes other tits fly towards the caller, so it means 'come here'.
 3. (fill) A test where scientists play a recorded call and watch the listeners is called a ____ experiment.  
    **Answer:** ['playback']. *Why:* In a playback experiment, a hidden speaker plays a call and scientists record what listeners do.
 4. (truefalse) When tits heard 'come here' then 'look out' (D-ABC), they reacted just as strongly as to ABC-D.  
    **Answer:** False. *Why:* False. They reacted much less to the swapped order, which shows the order matters to them.
 5. (match) Match each word to its meaning.  
-   **Answer:** Coda → a sperm whale's click pattern; Mobbing → small animals gathering to drive off a predator; Vocal label → a call that stands for one individual; Syntax → rules about the order of parts. *Why:* These four words come up again and again in this lesson.
+   **Answer:** Sender → the animal who gives a signal; Receiver → an animal who acts on a signal; Vocal label → a call that stands for one individual; Syntax → rules about the order of parts. *Why:* These four words come up again and again in this lesson.
 6. (sort) Sort each call into one meaning, a name, or a mix.  
    **Answer:** a prairie dog's hawk call → One meaning; a dolphin's signature whistle → A name; a tit's ABC-D → A mix; a monkey's 'krak-oo' → A mix; a marmoset's phee call to her sister → A name; a chicken's alarm call for a hawk overhead → One meaning. *Why:* One-meaning calls point to a thing. Names point to one individual. Mixes join two calls.
 7. (write) Why did Suzuki play the tits a combination they had never heard before?  
    **Answer:** To check whether they read each part, because they could not have learned that whole sound.. *Why:* A strong answer says the new combination rules out learning the whole thing as one sound.
 8. (order) Put a playback experiment in order.  
    **Answer:** ['Record the call', 'Hide a speaker near the animals', 'Play the call once', 'Watch and write what the listeners do', 'Play a different call the same way', 'Compare what listeners did']. *Why:* You record, play, watch and then compare with a control.
-9. (count) In the willow tit test, 12 of 14 tits came close to ABC-tää. How many did not come close?  
-   **Answer:** 2. *Why:* 14 take away 12 is 2.
+9. (mcq) A honeybee does a long waggle run on the comb. What does the length of the run tell her sisters?  
+   Options: How sweet the nectar is / How many flowers there are / What colour the flowers are / How far away the flowers are  
+   **Answer:** How far away the flowers are. *Why:* The direction of the run gives the direction of the food, and the length of the run gives the distance.
 10. (draw) Draw a sperm whale coda with 2 slow clicks and 3 fast clicks, as dots.  
    **Answer:** Two dots far apart, then three dots close together.. *Why:* Spacing shows rhythm. Wide gaps are slow and close gaps are fast.
-11. (odd) Odd one out, and why? A dolphin's whistle, a marmoset's phee call, an elephant's rumble, a tit's snake call.  
-   **Answer:** The tit's snake call, because the call points to a kind of predator. The other three work like names.. *Why:* Three are labels for individuals. The snake call is about a thing.
+11. (mcq) Washoe, a chimpanzee, was taught signs. Which is true?  
+   Options: She learned only two signs / She used over 130 signs, and put some together / Scientists agree she made full sentences / She refused all signs from her teachers  
+   **Answer:** She used over 130 signs, and put some together. *Why:* Washoe learned many signs. Whether she ever combined them by rules, as children do, is disputed.
 12. (label) Label the parts of this tit test drawing.  
    **Answer:** ['the hidden speaker: plays the recorded call', 'the tit flying in: the listener responding', 'the watcher: records what the listener does']. *Why:* Every playback test has a sound source, a listener and a recorder.
-13. (perspective) Do Japanese tits have grammar?  
-   **Answer:** Answers vary. A strong answer picks a side and names a test, such as trying longer combinations.. *Why:* Both sides use the same facts but disagree about what grammar needs.
-14. (write) Name one feature of language that marmosets seem to share with people.  
-   **Answer:** They use name-like calls for each other, which they learn from their family.. *Why:* Learned labels for individuals are one feature of language.
-15. (truefalse) Scientists have found patterns in sperm whale codas, but not yet what the codas mean.  
-   **Answer:** True. *Why:* True. They have found patterns, such as rubato and ornament, but not meanings.
+13. (mcq) Which is the best example of productivity, making new messages from known parts?  
+   Options: A dolphin answering her own whistle / A bee waggling straight up the comb / Tits understanding a mix they had never heard / A whale giving the same coda again  
+   **Answer:** Tits understanding a mix they had never heard. *Why:* Productivity means making new messages from parts you already have and being understood.
+14. (write) In a playback test, why does the person who scores the film not know which call was played?  
+   **Answer:** So her hopes cannot bend the scoring. She cannot favour what she expects to see.. *Why:* A blind test keeps the record fair.
+15. (truefalse) Scientists can measure what a tit does after a call. They cannot yet say what hearing the call is like for her.  
+   **Answer:** True. *Why:* True. Tests show what listeners do. There is no test yet for what it is like from the inside.
 ### Is it language? (stretch) (stretch, 15 questions)
-1. (mcq) What is rubato in sperm whale codas?  
-   Options: An extra click at the end / The number of clicks / Stretching or squeezing a coda in time  
-   **Answer:** Stretching or squeezing a coda in time. *Why:* Rubato is a smooth change of timing as two whales match each other.
+1. (mcq) A coda is played faster, with the same rhythm. Which of its four features changed?  
+   Options: The rhythm / An extra click at the end / The tempo / The stretching to match a partner  
+   **Answer:** The tempo. *Why:* Rhythm is the pattern of gaps. Tempo is how fast the whole coda goes.
 2. (mcq) Why do Campbell's monkeys add 'oo' to 'krak'?  
-   Options: To widen the meaning to a wider kind of danger / To make it louder / To make the call shorter  
-   **Answer:** To widen the meaning to a wider kind of danger. *Why:* 'Krak' means leopard. 'Krak-oo' means a wider predator, a wider meaning.
+   Options: To widen the meaning to almost any disturbance / To make it louder / To make the call shorter / To call a mate  
+   **Answer:** To widen the meaning to almost any disturbance. *Why:* 'Krak' is given for a leopard. 'Krak-oo' is given for almost any disturbance.
 3. (fill) Talking about something that is not here is called ____.  
    **Answer:** ['displacement']. *Why:* Displacement is one of Hockett's features of language.
-4. (fill) Making new messages from parts you already have is called ____.  
-   **Answer:** ['productivity']. *Why:* Productivity lets you say things nobody has said before.
-5. (truefalse) In 2013 wild dolphins whistled back when they heard a copy of their own whistle.  
-   **Answer:** True. *Why:* True. They did not answer whistles that were not their own.
+4. (mcq) Tits understanding ABC-tää the first time they heard it shows which feature of language?  
+   Options: Displacement / Productivity / Being learned from others / Recursion  
+   **Answer:** Productivity. *Why:* They made sense of a new message built from parts they knew.
+5. (truefalse) Kanzi, raised among people, understood many new spoken requests, so scientists now agree that he used grammar.  
+   **Answer:** False. *Why:* False. Many requests can be carried out by knowing the words alone, so the question is still argued.
 6. (match) Match each animal to what scientists found.  
-   **Answer:** Prairie dog → calls describe a person's clothes; Pied babbler → joins alert and come-here calls; Bonobo → one call changes another's meaning; Sperm whale → codas built from features. *Why:* Each animal adds a different piece to the picture.
+   **Answer:** Prairie dog → different calls for a hawk, a dog, a coyote and a person; Pied babbler → joins an alert call and a come-to-me call; Bonobo → combinations where one call may change another; Sperm whale → codas built from rhythm, tempo, stretching and an extra click. *Why:* Each animal adds a different piece to the picture.
 7. (write) In the Two-Call Code Test, why does each listener hear only one order?  
    **Answer:** Because hearing the first order would teach them, so the second test would not be a first hearing.. *Why:* A strong answer says the second hearing would not be new.
 8. (write) One bird flew away after you played a recording once. Why is that not enough to say what the call means?  
    **Answer:** The bird might have flown anyway. You need many plays and a different sound played the same way to compare.. *Why:* A strong answer asks for repeats and a comparison sound.
 9. (order) Put Suzuki's two tit tests in the order he did them.  
-   **Answer:** ['Find what ABC means alone', 'Find what D means alone', 'Play ABC-D and D-ABC', 'Play ABC-tää and tää-ABC', 'Publish that tits read the parts']. *Why:* First the meanings, then the order test, then the new combination.
-10. (count) Scientists studied about 23,000 codas from 23 places. About how many codas per place, on average?  
-   **Answer:** Roughly 1,000 codas. *Why:* 23,000 divided by 23 is 1,000.
+   **Answer:** ['Find what ABC means alone', 'Find what D means alone', 'Play ABC-D and D-ABC', 'Play ABC-tää and tää-ABC', 'Report that tits read the parts and the order']. *Why:* First the meanings, then the order test, then the new combination.
+10. (write) A honeybee's waggle run lasts 3 seconds, 40 degrees right of straight up. What does she tell her sisters?  
+   **Answer:** Fly 40 degrees to the right of the Sun, to flowers farther away than a short run would mean.. *Why:* The angle gives the direction and the length of the run gives the distance.
 11. (sort) Sort these into 'shown by a playback test' and 'worked out from watching only'.  
    **Answer:** tits read ABC-tää → Playback test; dolphins answer their own whistle → Playback test; bonobo combinations → Watching only; babblers react most to the mobbing sequence → Playback test. *Why:* Playback tests are stronger, because the scientist controls what is heard.
 12. (draw) Draw a chart of a three-whistle code, with at least four messages.  
@@ -435,43 +534,45 @@ Ammamma looked out at the seven brown birds, turning over leaves and chattering.
 13. (perspective) Should scientists play whale codas back to whales?  
    **Answer:** Answers vary. Good rules include short tests, few repeats and stopping if the whales change course.. *Why:* The question weighs what we learn against what the whales might lose.
 14. (label) Label this coda drawing.  
-   **Answer:** ['rhythm: the pattern of gaps', 'tempo: how long the whole coda lasts', 'ornament: the extra click at the end']. *Why:* Rhythm, tempo and ornament are three of the four coda features.
-15. (mcq) Which is the best evidence that a marmoset's label is learned?  
-   Options: Marmosets are small / Family members use similar labels for the same marmoset / Marmosets live in trees  
-   **Answer:** Family members use similar labels for the same marmoset. *Why:* If labels were inborn, families would not share them. Shared labels suggest learning from each other.
+   **Answer:** ['rhythm: the pattern of gaps', 'tempo: how fast the whole coda goes', 'extra click: one click added at the end']. *Why:* Rhythm, tempo and the extra click are three of the four coda features.
+15. (mcq) How could scientists show that a marmoset's name-like call is learned?  
+   Options: Weigh the marmosets / Count the marmosets in a tree / Play the call to a dolphin / Watch a newcomer join a group and pick up the label  
+   **Answer:** Watch a newcomer join a group and pick up the label. *Why:* If a newcomer picks up the group's label, it is learned. Nobody has shown this yet.
 ### Is it language? (challenge) (challenge, 15 questions)
 1. (write) A tit hears 'look out' then a foreign bird's 'come here' for the first time and comes. What does this suggest?  
    **Answer:** That she understands each part and joins their meanings, not that she learned the whole sound.. *Why:* The key point is that the combination is new to her.
-2. (write) Prairie dog calls differed for blue and yellow shirts, but not green and yellow. Why might that be?  
-   **Answer:** Prairie dogs may not see green and yellow as very different colours, so their calls do not tell them apart.. *Why:* The scientists linked the result to what prairie dogs can see.
+2. (write) A meerkat's alarm call changes with the predator's kind and distance. What two things can a listener read?  
+   **Answer:** What the danger is, and how urgent it is.. *Why:* The kind of call tells what, and its harshness tells how urgent.
 3. (perspective) Is a whale coda with an extra click a different word, or the same word said differently?  
    **Answer:** Answers vary. A strong answer suggests checking what whales do after each version.. *Why:* Nobody knows yet, which is why it is a good thinking question.
-4. (mcq) A friend says 'birds don't have language because they can't talk about yesterday'. Which feature is she using?  
-   Options: Displacement / Productivity / Mobbing  
+4. (mcq) A friend says, 'Birds have no language because they cannot talk about yesterday.' Which feature is she using?  
+   Options: Productivity / Displacement / Mobbing / Syntax  
    **Answer:** Displacement. *Why:* Talking about things not here or not now is displacement.
 5. (truefalse) If an animal has some features of language, scientists agree she has language.  
    **Answer:** False. *Why:* False. Scientists disagree about whether some features are enough.
-6. (fill) Building a whole meaning from the meanings of its parts is called being ____.  
-   **Answer:** ['compositional']. *Why:* A compositional message gets its meaning from its parts and how they are joined.
-7. (sort) Sort each into a design feature of language.  
-   **Answer:** a bee dancing about far-off flowers → Displacement; tits reading a new mix → Productivity; young sparrows copying adults' song → Learned; marmosets using the family's labels → Learned. *Why:* Each example shows one of Hockett's features.
+6. (fill) Rules about the order in which parts are joined are called ____.  
+   **Answer:** ['syntax']. *Why:* Syntax is a rule about order. The tits showed a simple form of it.
+7. (sort) Sort each into a feature of language.  
+   **Answer:** a bee dancing about far-off flowers → Displacement; tits reading a new mix → Productivity; sperm whale calves learning their clan's codas → Learned; two clans in one sea using different identity codas → Learned. *Why:* Each example shows one of Hockett's features.
 8. (order) Put the steps of a fair, blind playback test in order.  
    **Answer:** ['Write a prediction and reason', 'Choose the call by coin toss', 'Hide the choice from the watcher', 'Play the call once', 'Record the response', 'Reveal the call and compare']. *Why:* The blind step comes before playing, and the reveal comes last.
 9. (count) In a home test, 6 of 8 listeners did both actions for CW. What fraction is that?  
    **Answer:** 6/8, which is 3/4. *Why:* 6 out of 8 is the same as 3 out of 4.
 10. (draw) Draw a cartoon strip of four panels showing ABC, D, ABC-D and D-ABC, and what tits do each time.  
    **Answer:** Four panels: looking around; flying in; looking and flying in; ignoring.. *Why:* The strip shows the whole order test at a glance.
-11. (label) Label the parts of this playback setup in the sea.  
-   **Answer:** ['the boat: where scientists listen and record', 'the underwater speaker: plays the sound', 'the tag on the whale: records what the whale hears and does']. *Why:* Tags and speakers let whale scientists run playback tests at sea.
-12. (match) Match each finding to its year.  
-   **Answer:** Prairie dogs describe individual people → 1991; Dolphins answer their own whistles → 2013; Tits read the order ABC-D → 2016; Bonobos change meanings by combining → 2025. *Why:* Scientists have been adding pieces for more than 30 years.
-13. (write) Why might a small bird need order rules, when one call could mean 'come and mob'?  
-   **Answer:** With order rules, a few calls can make many messages, so the bird needs fewer separate calls to learn and remember.. *Why:* Combining saves calls, the way letters save us from needing a new symbol for every word.
+11. (mcq) Why do some scientists doubt that Kanzi showed grammar?  
+   Options: Kanzi refused every request / Kanzi was too old for the test / A child took the test as well / Many requests can be done by knowing the words alone  
+   **Answer:** Many requests can be done by knowing the words alone. *Why:* Pine needles can go in a fridge, and a fridge cannot go in pine needles. Word knowledge alone can do many requests.
+12. (write) How did radar settle the argument about whether bees use the dance?  
+   **Answer:** Bees who had followed a dance flew the danced direction and distance. Bees carried sideways before release flew the same course and missed the feeder, which smell could not explain.. *Why:* Radar showed that the dance is read, and that smell alone is not the answer.
+13. (mcq) Which of these can science measure about a call?  
+   Options: What listeners do after it / What the call feels like to the caller / Whether the caller is happy / What picture the caller sees  
+   **Answer:** What listeners do after it. *Why:* Scientists can measure the call, its order and the response. They have no test yet for what a call is like from the inside.
 14. (mcq) Which test would best show that a dolphin uses a whistle to talk about a dolphin who is not there?  
-   Options: Play her own whistle / Count her whistles / See if she gives another dolphin's whistle when that dolphin is missing  
-   **Answer:** See if she gives another dolphin's whistle when that dolphin is missing. *Why:* Using a name when that dolphin is absent would show displacement.
-15. (odd) Odd one out, and why? Rubato, ornament, rhythm, mobbing.  
-   **Answer:** Mobbing, because it is a group behaviour. The other three are features of sperm whale codas.. *Why:* Rubato, ornament and rhythm describe how a coda is built.
+   Options: Play her own whistle back / Count her whistles / See if she calls an absent dolphin / Play her a longer whistle  
+   **Answer:** See if she calls an absent dolphin. *Why:* Using a name when that dolphin is absent would show displacement. Nobody has shown this yet.
+15. (odd) Which is the odd one out? Rhythm, tempo, syntax, extra click.  
+   **Answer:** Syntax, because it is a rule about order. The other three are ways a sperm whale coda can differ.. *Why:* Rhythm, tempo and the extra click describe how a coda is built.
 
 ## Videos
 - **Japanese songbirds visualizing danger** (Kyoto University, 4 min) id `c7mfTYsO5dI`: To see a tit search around as if a snake were there, after hearing the snake call. *Check:* 
@@ -479,69 +580,70 @@ Ammamma looked out at the seven brown birds, turning over leaves and chattering.
 - **Scientists Call Elephant by Name, and She Calls Back** (Colorado State University, 3 min) id `MXITyX9PPJM`: To hear the name-like rumbles of elephants and see how researchers tested whether an elephant answers a rumble first addressed to her. *Check:* 
 
 ## Quiz
-1. (mcq) What does a referential call do?  
-   Options: Shows how loud an animal can be / Calls a mate / Points to one kind of thing in the world / Copies another animal's voice  
-   **Answer:** Points to one kind of thing in the world. *Why:* A referential call matches one kind of thing, such as a snake.
-2. (mcq) Japanese tits heard 'look out, come here'. What did they do?  
-   Options: Looked around and came closer / Only looked around / Flew away at once / Only came closer, without looking  
-   **Answer:** Looked around and came closer. *Why:* They did both, which is what ABC-D asks.
-3. (mcq) Why was ABC-tää a strong test?  
-   Options: It was very loud / It was played at night / It was recorded from the same tit species / The tits had never heard that mix, so it could not be a learned whole sound  
-   **Answer:** The tits had never heard that mix, so it could not be a learned whole sound. *Why:* A new combination cannot have been learned as a whole sound.
-4. (mcq) In a playback experiment, what do scientists measure?  
-   Options: The weather / What listeners do after the sound / The size of the speaker / How many speakers there are  
-   **Answer:** What listeners do after the sound. *Why:* The meaning of a call is judged from listeners' responses.
-5. (mcq) What do marmosets use their phee calls for, according to the 2024 study?  
-   Options: To label particular family members / To find fruit / To warn of rain / To warn of snakes  
-   **Answer:** To label particular family members. *Why:* Marmosets used phee calls to address particular individuals.
-6. (mcq) A dolphin's signature whistle is...  
-   Options: the same for all dolphins / only made by mothers / a sound only heard at night / developed by each dolphin when young  
-   **Answer:** developed by each dolphin when young. *Why:* Each dolphin develops her own whistle.
-7. (mcq) What did scientists find in sperm whale codas in 2024?  
-   Options: Their exact meanings / That codas are random / Features that combine, like rubato and ornament / How many whales live in the sea  
-   **Answer:** Features that combine, like rubato and ornament. *Why:* They found combinable features, but not meanings.
-8. (mcq) In the Two-Call Code Test, why toss a coin to choose the order?  
-   Options: To make it quicker / So the choice is fair and not picked by us / Because coins are noisy / To give the winner a prize  
-   **Answer:** So the choice is fair and not picked by us. *Why:* A coin toss stops us from choosing what we hope to see.
-9. (mcq) What is displacement?  
-   Options: Moving house / Calling loudly / Making a new call by joining two / Talking about things not here or not now  
-   **Answer:** Talking about things not here or not now. *Why:* A bee's dance about far-off flowers is one example.
-10. (mcq) Which statement do most scientists agree with today?  
-   Options: Some animals join calls, but it is argued whether this is grammar / No animal joins calls / All animals have full language / Only birds join calls  
-   **Answer:** Some animals join calls, but it is argued whether this is grammar. *Why:* The joining is agreed. Whether it is grammar is argued.
-11. (mcq) Prairie dogs gave different calls for blue and yellow shirts. What does this suggest?  
-   Options: Prairie dogs like yellow / Shirts make hawks come / Their calls can carry a description of what a predator looks like / Prairie dogs cannot see colour at all  
-   **Answer:** Their calls can carry a description of what a predator looks like. *Why:* The calls seem to carry a description, though what the callers feel is not known.
-12. (mcq) One bird flew away after a recording was played once. Why is that not enough to say what the call means?  
-   Options: Recordings are too quiet to count / The bird might have flown anyway, so a different sound played the same way is needed to compare / Birds only react to sounds from people / Only birds that stay are counted  
-   **Answer:** The bird might have flown anyway, so a different sound played the same way is needed to compare. *Why:* A fair test needs repeats and a comparison sound.
-13. (mcq) A tit comes closer when she hears a call. Which statement does science support?  
-   Options: The tit is happy to see her flock / The tit has no inner life at all / The tit acts as if she understands the call, but what hearing it is like for her is not known / Tits feel exactly what people feel  
-   **Answer:** The tit acts as if she understands the call, but what hearing it is like for her is not known. *Why:* Tests show what listeners do. They cannot yet show what it is like.
+1. (mcq) A crow caws and four other crows fly to her. What is the caw, and who are the four?  
+   Options: A receiver, and senders / A signal, and receivers / A playback, and senders / A sender, and signals  
+   **Answer:** A signal, and receivers. *Why:* The caw is a signal. The crow who gives the caw is the sender. The crows who act on the caw are the receivers.
+2. (mcq) A scientist records a hen's call, plays the recording from a hidden speaker and films the listeners. What does she find out?  
+   Options: How loud the speaker can be / What the calling hen is feeling / Which listener is oldest / What the call means to the listeners, from what they do  
+   **Answer:** What the call means to the listeners, from what they do. *Why:* In a playback experiment, what listeners do shows what a call means to them.
+3. (mcq) Male chickens scream for a hawk overhead. Hens who only hear the scream run for cover. What kind of call is it?  
+   Options: A referential call, which stands for one kind of danger / A name for one hen / A call that only shows how loud a chicken can be / A call joined from two parts  
+   **Answer:** A referential call, which stands for one kind of danger. *Why:* The scream is given for a hawk, and listeners act on it as if a hawk were there. That is a referential call.
+4. (mcq) Which one is two calls joined to make a new message?  
+   Options: A chicken's scream for a hawk / A dolphin's signature whistle / A tit's ABC-D, 'look out' then 'come here' / A meerkat's call for a snake  
+   **Answer:** A tit's ABC-D, 'look out' then 'come here'. *Why:* ABC is a 'look out' call and D is a 'come here' call. Joined, the pair asks tits to do both.
+5. (mcq) Japanese tits scan and fly closer to ABC-D. To D-ABC they do little. What does this show?  
+   Options: Tits dislike the call D / Tits cannot hear the call ABC / The speaker was too far away / The order of the two calls matters to the tits  
+   **Answer:** The order of the two calls matters to the tits. *Why:* The same two sounds in the swapped order did not work. A rule about order is called syntax.
+6. (mcq) Why did Suzuki mix a willow tit's call, tää, with ABC?  
+   Options: Willow tits are louder than Japanese tits / The mix was new, so the tits could not know it whole / The recording was cheaper to make / To frighten the tits away  
+   **Answer:** The mix was new, so the tits could not know it whole. *Why:* A combination never heard before cannot have been learned as one whole sound. The tits must have used the parts and the order.
+7. (mcq) Two bees both waggle straight up the comb. Bee A's run lasts 1 second, and Bee B's lasts 3. What differs?  
+   Options: Bee B's flowers are farther, in the same direction / Bee B's flowers are in another direction / Bee A's flowers are farther away / Nothing, because both runs mean the same  
+   **Answer:** Bee B's flowers are farther, in the same direction. *Why:* The direction of the run gives the direction of the food. The length of the run gives the distance.
+8. (mcq) A dolphin whistles back to a copy of her own whistle, but not to other dolphins' whistles. What does this suggest?  
+   Options: All dolphins share one whistle / Dolphins only whistle at night / Her signature whistle works like a name for her / The speaker was playing words  
+   **Answer:** Her signature whistle works like a name for her. *Why:* Each dolphin invents a whistle of her own in her first year. She answers it, as a person answers her name.
+9. (mcq) Sperm whale codas differ in rhythm, tempo, stretching and an extra click. What has been shown so far?  
+   Options: Each coda means 'food' / Codas are built from combining features, but meanings are unknown / Codas are random clicks / Whales speak a language like Tamil  
+   **Answer:** Codas are built from combining features, but meanings are unknown. *Why:* The team found structure. Nobody yet knows what a single coda means.
+10. (mcq) Nim, a chimpanzee taught signs, signed 'give orange me give eat orange me eat orange'. What did Terrace conclude?  
+   Options: Nim had made up long sentences / Nim refused to sign / Nim taught the signs to other chimpanzees / Nim mostly copied his teacher, and his strings added nothing new  
+   **Answer:** Nim mostly copied his teacher, and his strings added nothing new. *Why:* Terrace studied the videotapes frame by frame. A child's strings of words get longer and add new information. Nim's only got longer.
+11. (mcq) A bee's dance tells her sisters about flowers a kilometre away. Which feature of human language is this like?  
+   Options: Displacement, talking about things that are not here / Productivity, making new messages / Recursion, nesting a sentence in a sentence / Dialect, a way of speaking one group shares  
+   **Answer:** Displacement, talking about things that are not here. *Why:* Displacement means speaking of things that are not here and not now.
+12. (mcq) In the Two-Call Code Test, the watcher scores silent clips and does not know the order played. Why?  
+   Options: So the test takes less time / So the listeners cannot hear the whistle / So her hopes cannot change what she writes / Because the clips are too short  
+   **Answer:** So her hopes cannot change what she writes. *Why:* If she knew the order, she might count a small movement because she expects it. Not knowing keeps the record fair.
 
 ## Applications
 - Bird scientists use playback of alarm calls to count shy birds in forests, because birds answer recordings of their own kind.
 - Farmers and airports play recorded alarm calls to scare birds away from crops and runways, but birds get used to them if they never change.
 - Project CETI hopes its work will help protect sperm whales. It may show where they talk, so ships can keep away.
 - Teachers of deaf children and sign language scientists study how a small set of signs combine, the same question asked about animal calls.
+- Schools agree one or two clear signals, such as a bell or a whistle. Every child then knows at once what the signal means.
 
 ## Spotted around us
 - Listen to crows when an owl or a cat is near. Their calls change, and other crows arrive to join in.
 - Listen to jungle babblers or bulbuls at dawn. Count how many different calls you can hear in five minutes.
 - Notice how a family uses short words that only they understand, like a pet name or a code for 'time to go'.
+- Listen for a sound that makes every bird in a tree go quiet or fly off at once. Notice what happens next, and what the other birds seem to do with the news. Watch from a distance.
 
 ## Open questions
-- **What does any single sperm whale coda mean?** Scientists can now sort codas very finely, but they have not yet linked any coda to a clear meaning or action.
-- **Do Japanese tits understand longer combinations, with three or four parts?** Only two-part combinations have been tested, and longer ones would show whether their rules can grow.
-- **Do marmosets or dolphins use names to talk about someone who is not there?** Labels have been shown when the named animal is present, but not yet when the named animal is absent.
-- **Do Indian birds such as jungle babblers join calls the way pied babblers do?** Very few call-combination studies have been done in India, so nobody has tested this yet.
-- **Can an animal learn grammar from people, or only words?** Kanzi followed new spoken requests, but scientists still argue about how much of this is grammar.
-- **What, if anything, is it like for a tit to hear a call?** Science can test what listeners do. It has no test yet for what hearing is like.
+- **What does any single sperm whale coda mean?** Codas can now be sorted very finely. Nobody has yet linked one coda to one meaning or one action, and playback to whales at sea is hard.
+- **Can Japanese tits understand combinations of three or four parts?** Only two-part combinations have been tested. Longer ones would show whether the tits' rule can grow, as rules in human language do.
+- **Do dolphins, marmosets or elephants use a name-like call for an individual who is absent?** Labels have been shown in calls made to the one named. Using a label to refer to someone absent would be displacement, and has not been shown.
+- **Do Indian birds such as jungle babblers and racket-tailed drongos join calls into combinations?** Very few tests of call combinations have been done in India. The playback methods exist and could be used.
+- **Do wild bonobos really have combinations in which one call changes another?** The 2025 report rests on statistics drawn from what was happening around each call. A re-analysis disputes the method, and playback tests have not been done.
+- **What, if anything, is hearing a call like for a tit?** Playback shows what a listening tit does. Nobody has yet thought of a test that shows what the tit experiences.
 
 ## Questions to ask kids
 - What is a sound or word that only your family uses? What does it mean?
 - If you could ask one animal what her call means, which animal and which call would you choose?
 - Have you ever understood something new that nobody taught you? How did you work it out?
+- If every person at home had a name-like call, what would yours sound like?
+- Why can scientists say what a tit does after a call, but not what hearing the call is like for her?
 
 ## Jokes
 - Why did the scientist toss a coin before every playback? *So that luck, not hope, picked the order.*
@@ -613,3 +715,10 @@ Every Creature Has a Way (sci.animal-behaviour.L5): Topic-level song
 - Adaptive evolution of honeybee dance dialects (2020). Proceedings of the Royal Society B 287: 20200190.
 - The Nobel Prize in Physiology or Medicine 1973, press release (Karl von Frisch): nobelprize.org.
 - Science eLetter, September 2026, on the bonobo compositionality paper (Wartel and colleagues): reanalysis of the statistics.
+- Seyfarth, R. M., Cheney, D. L. and Marler, P. (1980). Monkey responses to three different alarm calls. Science 210: 801-803.
+- Karakashian, S. J., Gyger, M. and Marler, P. (1988). Audience effects on alarm calling in chickens. Journal of Comparative Psychology 102: 129-135.
+- Wenner, A. M. (1967). Honey bees: do they use the distance information contained in their dance maneuver? Science 155: 847-849.
+- Riley, J. R., Greggers, U., Smith, A. D., Reynolds, D. R. and Menzel, R. (2005). The flight paths of honeybees recruited by the waggle dance. Nature 435: 205-207.
+- Hauser, M. D., Chomsky, N. and Fitch, W. T. (2002). The faculty of language: what is it, who has it, and how did it evolve? Science 298: 1569-1579.
+- Garland, E. C. and others (2011). Dynamic horizontal cultural transmission of humpback whale song at the ocean basin scale. Current Biology 21: 687-691.
+- Low, P. and others (2012). The Cambridge Declaration on Consciousness.

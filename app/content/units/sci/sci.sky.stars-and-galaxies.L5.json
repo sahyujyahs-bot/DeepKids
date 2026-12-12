@@ -951,7 +951,7 @@
    "art": "A ring of the sky divided into 27 patches with the Moon in one of them."
   },
   {
-   "term": "Temperature of a star",
+   "term": "Temperature",
    "meaning": "How hot the outside of a star is, which sets the colour of its light.",
    "example": "A red star has a cooler surface than a blue-white star.",
    "art": "Three stars, red, yellow and blue-white, with the hottest marked."
@@ -1387,7 +1387,7 @@
      "qty": 1
     }
    ],
-   "safety": "The pump barrel and hose end can get warm. Touch them lightly with one finger, and stop pumping if the barrel feels too warm. Never pump a tyre past the pressure printed on its side. Hold the hose firmly on the valve so it cannot whip loose, and keep your face away from the pump. Keep fingers clear of the moving handle. A grown-up checks the tyre.",
+   "safety": "The pump barrel and hose end can get warm. Touch them lightly with one finger, and stop pumping if the barrel feels too warm. Never pump a tyre past the limit printed on its side. Hold the hose firmly on the valve so it cannot whip loose, and keep your face away from the pump. Keep fingers clear of the moving handle. A grown-up checks the tyre.",
    "record": "Fill in the table. Write how warm the barrel felt when the air was squeezed and when it was not. Then write what you think, what you saw and why. Last, write what this test cannot tell you. The pump shows that squeezing air warms it. It cannot show how hot a star's core gets. That number comes from calculations.",
    "context": "In this experiment you pump air into a tyre and feel the pump warm up. You find out why gas that is squeezed by gravity into a clump can glow before it is a star.",
    "setup": [
@@ -2444,12 +2444,12 @@
    "t": "mcq",
    "p": "Two galaxies pass through each other. Why do almost no stars hit one another?",
    "opts": [
-    "Stars are tiny compared with the gaps between them",
     "Stars push each other away",
+    "Stars are tiny compared with the gaps between them",
     "Gravity makes stars bounce off",
     "Galaxies stop before they meet"
    ],
-   "a": 0,
+   "a": 1,
    "why": "If the Sun were a marble in Chennai, the nearest star would be another marble in Bengaluru. Most of a galaxy is empty space, so stars rarely meet.",
    "outcome": 7
   }
@@ -2695,7 +2695,7 @@
     },
     {
      "t": "mcq",
-     "p": "A white dwarf is as wide as the Earth. A neutron star holds more mass than the Sun in a ball 20 kilometres wide. Which is packed more tightly?",
+     "p": "A white dwarf is Earth-wide. A neutron star holds more mass in 20 kilometres. Which is packed more tightly?",
      "opts": [
       "The white dwarf, because it is wider",
       "They are packed equally",

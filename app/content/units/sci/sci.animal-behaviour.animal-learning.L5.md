@@ -48,7 +48,7 @@
 - **Schedule**: The rule for when a reward comes: every time, only sometimes, or at times nobody can predict. *e.g.* A phone that only sometimes shows a new message.
 - **Superstition**: A habit kept up because of a chance link between an action and a good result. *e.g.* A bowler who wears the same cap in every match after one good day.
 - **Tradition**: A habit that members of a group learn from one another and that lasts after its first users are gone. *e.g.* Macaques on Koshima island washing sweet potatoes in a stream.
-- **Culture**: The traditions of a group. Many scientists use the word for animals as well as people. *e.g.* Great tits in one wood slide a puzzle door left, and in another wood they slide it right.
+- **Culture**: The traditions of a group. Many scientists use the word for non-human animals as well as people. *e.g.* Great tits in one wood slide a puzzle door left, and in another wood they slide it right.
 - **Morgan's canon**: A rule: explain an action by the simplest process in the mind that fits the facts. *e.g.* Clever Hans seemed to do sums, but he was reading tiny movements of people's heads.
 - **Anthropodenial**: Frans de Waal's word for refusing to see minds in other animals where the facts point to them. *e.g.* Saying a crow cannot possibly plan, without testing her.
 

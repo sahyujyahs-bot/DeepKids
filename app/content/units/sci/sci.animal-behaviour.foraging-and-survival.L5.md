@@ -596,7 +596,7 @@ Later, Pavithra drew a picture in her notebook. On one side was a bee leaving a 
 9. (mcq) Bag A: 9 bad-tasting, 1 copy. Bag B: 1 bad-tasting, 9 copies. Where does a bird learn 'this pattern is food'?  
    Options: Bag B / Bag A / Both / Neither  
    **Answer:** Bag B. *Why:* In Bag B, most butterflies with the pattern are tasty, so the bird learns they are food.
-10. (perspective) Do animals 'calculate' the best choice?  
+10. (perspective) Do non-human animals 'calculate' the best choice?  
    **Answer:** Answers vary. A good answer says models are useful tools that sometimes fail, and the failures show what else matters.. *Why:* A model that is sometimes wrong is still useful, since the failures show what else matters.
 11. (fill) A bird who acts hurt to lead a hunter from her nest is making a ____ display.  
    **Answer:** ['distraction']. *Why:* A distraction display draws the hunter away from the eggs or chicks.

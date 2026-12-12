@@ -1,17 +1,19 @@
 # The monsoon and the oceans: El Niño, La Niña and why some monsoons fail
 `sci.weather.monsoon-and-oceans.L5`
 
-**Summary.** The rain over a Tamil Nadu field can depend on a patch of sea 10,000 kilometres away, on the other side of the world. In this lesson you follow the winds of the Pacific and see how a small change in them becomes El Niño. Then you trace how that reaches India's monsoon. You also meet the other causes of a failed monsoon, and the scientists who still argue about them.
+**Summary.** The rain on a field in Tamil Nadu can depend on a stretch of sea 10,000 kilometres away. How can that be? In this lesson you follow the winds and warm water of the Pacific Ocean, and see how a small change in them grows into El Niño. You trace how that change reaches India's monsoon through the air, and why the Indian Ocean sometimes cancels it. You also see why the same year can bring a weak monsoon and a flood.
 
-**Intro.** *Blow gently along a tray of water for half a minute. Where does the water gather? Now stop blowing. What happens to the water?* The water may heap up a little at the far end while you blow, and slides back when you stop. The Pacific Ocean does something like this. Steady winds heap warm water at one side. When the winds ease, the water slides back, and the rain moves with it. This is El Niño. Today you will find out how it works. You will also see how a change on one side of the Earth can take the rain from a field on the other.
+**Intro.** *Blow gently along a tray of water for half a minute. Where does the water gather? Now stop blowing. What happens to the water?* While you blow, the water should heap up a little at the far end. When you stop, the water slides back. The Pacific Ocean does this on a huge scale. Steady winds heap warm water on one side of it. In some years the winds ease, the warm water slides back, and the rain over the Pacific moves with it. That is called El Niño. Today you will find out how it works. You will also follow the change all the way to India. There it can take the June rain from one field and bring a November flood to another.
 
 ## Learning outcomes
-0. You will be able to describe the usual Pacific: steady winds, warm water heaped in the west and cool water in the east.
-1. You will be able to say what changes in an El Niño and in a La Niña, the two swings away from the usual.
-2. You will find out how a warm Pacific can reduce India's monsoon rain, even though it lies thousands of kilometres away.
-3. You will be able to give reasons why not every El Niño brings a drought to India.
-4. You will find out why El Niño can bring more rain to Tamil Nadu in the winter northeast monsoon.
-5. You will be able to say how El Niño is now forecast months ahead, and what scientists still do not know.
+0. You will be able to say what a monsoon is, name India's two monsoons, and say what it means for a monsoon to fail.
+1. You will be able to describe the usual Pacific Ocean. It has steady winds, warm water heaped in the west, cold water rising in the east and one loop of air above.
+2. You will be able to say what changes in an El Niño and in a La Niña, and why a small change grows.
+3. You will be able to explain how a warm Pacific can weaken India's monsoon from 10,000 kilometres away.
+4. You will find out why some El Niño years still bring good rain, and what the Indian Ocean Dipole does.
+5. You will find out why El Niño can bring Tamil Nadu extra rain in the north-east monsoon. You will also see why a flood can come in a weak year.
+6. You will be able to say how El Niño is forecast months ahead, by buoys and models and by farmers watching the stars.
+7. You will be able to name two questions about El Niño and the monsoon that scientists still argue about.
 
 ## Terms
 - **Monsoon**: A wind that changes direction with the season and brings a rainy season. *e.g.* The wet south-west wind of June to September brings most of India's rain.
@@ -46,207 +48,234 @@
 - **Tropics**: The warm belt of the Earth on both sides of the Equator. *e.g.* India's south and the Pacific's centre are both in the tropics.
 
 ## Explanations
-### A monsoon 'fails' when the season's rain falls well short of the long-run average · *defined*
-**Definition:** India's weather office compares each June to September's rain with the long-run average. For the whole country the average is about 87 centimetres. Rain below 90 per cent of it is called deficient.
+### The monsoon is a season of wet wind from the sea, and India has two of them · *defined*
+**Definition:** A monsoon is a wind that changes direction with the season and brings a rainy season with it. India's south-west monsoon runs from June to September. The north-east monsoon runs from October to December.
 
-A failed monsoon is not one with no rain. It is a season with much less rain than farms and reservoirs count on. For the whole of India, a season below 90 per cent of the average is called deficient. The shortfall hurts most where farmers have no irrigation, as in much of the Deccan plateau. One of the worst famines on record came in 1876 to 1878 CE, and millions of people died. Historians say that failed rain was one cause, and that government policies, including grain exports, made it far worse. In the last forty years the monsoons of 1987, 2002, 2009, 2014 and 2015 fell short. Most of these years had a big warm patch in the Pacific Ocean, on the other side of the world.
-- e.g. A farmer in the Marathwada region who relies on one good June rain may lose a whole crop if the rain stops for four weeks.
-- e.g. The country's total can look normal while one district is in drought.
-- e.g. Reservoirs in the south, such as those on the Kaveri, drop low after a weak season and affect city water supply the next summer.
+In May the land of India is far hotter than the seas around it. Hot air over the land rises, and air from the sea flows in to take its place. That sea air is full of water vapour, which is water as an invisible gas. As the air rises over the land it cools, and the vapour turns into cloud and rain. This is the south-west monsoon. It reaches Kerala at about the start of June and brings about three-quarters of India's rain for the year. From October the wind turns round and blows from the north-east. It crosses the Bay of Bengal and brings rain to Tamil Nadu and the coast of Andhra Pradesh.
+- e.g. Kochi usually gets its first monsoon rain within a few days of 1 June. Delhi waits until about the end of June.
+- e.g. Tamil Nadu gets about half of its yearly rain from the north-east monsoon, between October and December.
+- e.g. The word monsoon comes from the Arabic word 'mausim', which means season.
+### A monsoon 'fails' when the season's rain falls well short of the usual amount · *defined*
+**Definition:** India's weather office compares the rain of each June to September with the average of many years, which is about 87 centimetres for the whole country. A season with less than 90 per cent of that is called deficient.
+
+A failed monsoon still brings rain. It brings much less than farms, tanks and reservoirs count on. For India as a whole, the usual June to September rain is about 87 centimetres. A season below 90 per cent of that is called deficient. In 2002 and 2009 the rain was about one-fifth short. That hurts most where fields have no canal or well, which is true of about half of India's farmland. Cities feel it later. In June 2019, after a poor north-east monsoon, the four main reservoirs of Chennai ran almost dry. Rain gauges tell us how big each shortfall was. Why it happens is a harder question, and the search leads far from India.
+- e.g. The monsoons of 1987, 2002, 2009, 2014 and 2015 were all deficient.
+- e.g. In the famine of 1876 to 1878 CE, millions of people died in the Deccan and the south. Historians say the rain failed, and that the government's choices, such as letting grain be sold abroad, made the famine far worse.
+- e.g. A farmer in Marathwada who depends on June rain may lose her seedlings if the rain stops for four weeks.
 ### In a usual year, steady winds heap warm water up in the western Pacific · *defined*
-**Definition:** The trade winds are steady winds that blow from east to west near the Equator. In the Pacific they push the warm surface water towards Indonesia.
+**Definition:** The trade winds are steady winds that blow from east to west near the Equator. In the Pacific Ocean they push the warm top layer of the sea towards Indonesia.
 
-The Equator is the imaginary line round the middle of the Earth. Along it, the Pacific Ocean is more than 15,000 kilometres wide, wider than the distance from Chennai to Cape Town. Steady winds, the trade winds, blow along it from east to west. They push the sun-warmed top layer of water the same way. The warm water piles up in the west, near Indonesia and Australia. There the sea is about 29 or 30 degrees Celsius, and it stands about half a metre higher than in the east. In the east, near Peru, the sea is cooler, about 22 to 25 degrees. So a usual Pacific is warm in the west, cool in the east, and tilted. You can see a small copy of this by blowing across a tray of water.
-- e.g. Blow across a tray of water for half a minute and the water heaps a little at the far end.
-- e.g. Sailors learned the trade winds long ago, and used them to cross the oceans.
-- e.g. The warm pool in the west is about as large as the whole of India many times over.
-### Cold water rises along the coast of Peru, and the surface layer is thin there · *defined*
-**Definition:** Upwelling is cold, deep water rising to the surface. The thermocline is the layer where the sea changes quickly from warm above to cold below.
+The search begins in the Pacific, the largest ocean. The Equator is the imaginary line round the middle of the Earth. Along it the Pacific is more than 15,000 kilometres wide. That is about twice the distance from Chennai to Cape Town. Steady winds called the trade winds blow along the Equator from east to west. The Sun heats the top of the sea, and the winds push that warm top layer westwards. So warm water piles up near Indonesia and Australia. The sea there is about 29 or 30 degrees Celsius, and stands about half a metre higher than on the other side. Near Peru, in the east, the sea is cooler, at about 22 to 25 degrees. A usual Pacific is warm in the west, cool in the east, and slightly tilted.
+- e.g. Blow steadily along a tray of water and the water heaps a little at the far end.
+- e.g. Sailors used the trade winds for centuries to cross the oceans under sail.
+- e.g. The pool of warm water in the west covers an area several times the size of India.
+### Cold water rises along the coast of Peru, and the warm layer is thin there · *defined*
+**Definition:** Upwelling is cold water from the deep rising to the surface. The thermocline is the level in the sea where warm water above meets cold water below.
 
-The trade winds push the warm top layer of the sea westwards. Deeper water rises to fill its place along the coast of Peru and along the Equator. This deep water is cold, and full of the food that tiny sea plants need. So the cold water near Peru is rich in life. Peru has one of the world's great fisheries, for a small silvery fish, the anchoveta. The layer that divides warm from cold is called the thermocline. It lies about 150 metres down in the west and only about 50 metres down in the east. The warm layer is thick in the west and thin in the east.
-- e.g. The anchoveta fishery of Peru catches more fish than almost any other.
-- e.g. Seabirds along the Peruvian coast live on these fish, and their droppings, called guano, were once shipped across the world as farm manure.
-- e.g. A thin warm layer in the east means that a small change in the wind can change the surface quickly.
-### Air rises over the warm west and sinks over the cool east, in a loop called the Walker circulation · *defined*
-**Definition:** The Walker circulation is a great loop of air along the Equator over the Pacific. Air rises over the warm west, flows east high up, sinks over the cool east, and flows back west near the sea.
+The sea is heated from the top, so warm water lies over cold water. In a bucket filled for a bath, the hot water floats at the top in the same way. The level where warm meets cold is called the thermocline. In the western Pacific, where warm water is heaped, the thermocline lies about 150 metres down. In the east the winds have pushed the warm layer away, so it lies only about 50 metres down. There, cold water from below rises to the surface along the coast of Peru. This rising is called upwelling. The cold water carries the food that tiny drifting sea plants need. Small silvery fish called anchoveta feed there in huge numbers, and seabirds and people feed on them.
+- e.g. Peru's anchoveta catch is one of the largest fish catches in the world.
+- e.g. Seabirds on Peru's coast live on these fish. The birds' droppings, called guano, were once shipped round the world as manure for farms.
+- e.g. Because the warm layer is so thin in the east, a small change in the wind can change the surface temperature there quickly.
+### Air rises over the warm west and sinks over the cool east, making one great loop · *defined*
+**Definition:** The Walker circulation is a loop of air along the Equator over the Pacific. Air rises over the warm west, flows east high up, sinks over the cool east and flows back west along the sea.
 
-Warm water heats the air above it. The warm air rises, cools, and its water vapour turns to cloud and heavy rain. So Indonesia, over the warm pool, is very wet. High up, the air flows east, and sinks over the cool eastern Pacific, where sinking air brings clear, dry weather. Then it returns west along the sea surface as the trade wind. So the trade wind, the warm pool, the rain and the sinking air are one loop. The loop is named for Sir Gilbert Walker, who headed India's weather observatories from 1904 CE. He found a link in the records, but he did not know of the loop. Jacob Bjerknes described the loop in 1969 CE.
-- e.g. The loop is about 15,000 kilometres long, round the Equator part of the Pacific.
-- e.g. Dal in a pot on the stove rises in the middle and sinks at the edges. It is a very small copy of such a loop.
-- e.g. Sinking air is dry because as it falls it is squeezed and gets warmer, so clouds melt away.
-### Air pressure rises in one place as it falls in another, in a see-saw called the Southern Oscillation · *defined*
-**Definition:** The Southern Oscillation is a see-saw in air pressure between the western and eastern tropical Pacific. When pressure is high in one, it is low in the other.
+Warm sea heats the air above it and fills it with water vapour. The heated air rises. As it rises it cools, and the vapour turns into cloud and heavy rain. So Indonesia, beside the warm pool, is one of the rainiest places on Earth. High up, the air spreads east. Over the cool eastern Pacific it sinks. Sinking air is squeezed and heats up, so cloud cannot form in it. The coast of Peru is a desert for this reason. Near the sea the air flows back west, and that returning flow is the trade wind. So the wind, the warm pool, the rain and the desert are parts of one loop. It is called the Walker circulation.
+- e.g. The loop is about 15,000 kilometres long and about 15 kilometres high.
+- e.g. Sambar heated in a pot rises in the middle and sinks at the edges. That is a loop of the same kind, a few centimetres across.
+- e.g. The loop is named after Gilbert Walker, who led India's weather office from 1904 CE. Jacob Bjerknes, a Norwegian-American scientist, described the loop and named it in 1969 CE.
+### Air pressure at the two ends of the Pacific goes up and down like a see-saw · *defined*
+**Definition:** Air pressure is the push of the air on everything below it. The Southern Oscillation is a see-saw of air pressure across the Pacific: when pressure is high at one end, it is low at the other.
 
-Air has weight. The air above you pushes down on you and on the ground, and this push is called air pressure. After the famine and weak monsoon of 1899 CE, Gilbert Walker and the staff of India's weather department began a search. They looked through old weather records from the whole world for a pattern that could forecast the monsoon. They found a see-saw. When air pressure was high over the eastern Pacific, near Tahiti, it was usually low over northern Australia and Indonesia. It was the other way round too. He named it the Southern Oscillation. He also saw that the monsoon was often weak in years when the pressure was high over Indonesia. Today the see-saw is measured as the difference between pressure at Tahiti and at Darwin in Australia.
-- e.g. Walker's team did their work with pencil and paper. Computers did not yet exist.
-- e.g. His see-saw was found by looking, with no knowledge yet of the sea beneath.
-- e.g. The Southern Oscillation is named 'Southern' because its centres lie south of the Equator.
-### In El Niño years the trade winds weaken and the warm water flows back east · *defined*
-**Definition:** El Niño is a time, once every few years, when the trade winds weaken and the warm surface water of the Pacific spreads east. The name means 'the boy' in Spanish.
+Air has weight, and its push on the ground is called air pressure. Where air sinks, pressure is high. Where air rises, pressure is low. India's weather office found the Pacific loop through pressure, long before anyone knew of the loop. After the monsoon failed in 1899 CE and famine followed, Gilbert Walker and his staff in India began a search. They copied out old weather records from all over the world and compared them by hand. They found a see-saw. When pressure was high over Tahiti in the eastern Pacific, it was low over Darwin in northern Australia, and the other way round. Walker named it the Southern Oscillation. India's monsoon tended to be weak when pressure was high at the Darwin end.
+- e.g. The Indian clerks and assistants in Walker's office did the sums with pencil and paper. Their names are mostly not recorded.
+- e.g. It is called 'Southern' because Tahiti and Darwin both lie south of the Equator.
+- e.g. Today the see-saw is still measured as the difference in pressure between Tahiti and Darwin.
+### In an El Niño year the trade winds weaken and the warm water spreads back east · *defined*
+**Definition:** El Niño is a spell that comes once every few years. The trade winds weaken, and the warm surface water of the Pacific spreads east along the Equator. The name is Spanish for 'the boy child'.
 
-When the trade winds ease, the heaped-up warm water is no longer held in the west. It slides east along the Equator, towards Peru, and the surface of the sea there warms by several degrees. The rain follows the warm water. Indonesia and Australia get dry, while Peru and Ecuador get floods. The thermocline flattens, so cold water no longer rises easily off Peru, and the anchoveta catch can drop. Fishers in Peru, who saw the warm water arrive around Christmas, named it El Niño after the Christ child. Scientists now call it an El Niño when one patch of the central Pacific stays warmer than usual. The patch must be at least half a degree warmer, for several months.
-- e.g. The strong El Niños of 1982 to 1983 CE and 1997 to 1998 CE changed rainfall on nearly every continent.
-- e.g. A warm patch of half a degree sounds small, but this much ocean water holds a vast amount of heat.
-- e.g. The anchoveta catch of Peru fell sharply in the El Niño of 1972 to 1973 CE, when heavy fishing also played a part.
-- **Fishers of Peru, who named El Niño:** They saw the warm sea arrive at Christmas and noticed that their fish went away. Their name has been used for more than a hundred years.
-- **Weather offices such as those of Australia and the United States:** They set a number to say when an El Niño begins, so that people agree. The cut-off is a choice and not a law of nature.
-### A small change in the winds can snowball, because the sea and the air feed each other · *defined*
-**Definition:** A feedback is a push that comes back and changes the thing that made it. Here, the weaker wind warms the east, which weakens the wind more.
+Every few years the trade winds weaken. Then nothing holds the heap of warm water in the west. Warm water spreads east along the Equator towards Peru, and the sea there warms by several degrees. The rain follows the warm water. Indonesia and Australia turn dry, and forests there can burn. The desert coast of Peru and Ecuador gets floods. Cold water stops rising off Peru, and the anchoveta move away or die. Fishers in Peru noticed the warm water arriving around Christmas in such years. They named it El Niño, after the child Jesus. Scientists watch one stretch of the central Pacific. They say an El Niño has begun when it stays at least half a degree warmer than usual for several months.
+- e.g. The El Niños of 1982 to 1983 CE and 1997 to 1998 CE were very strong and changed the rain on almost every continent.
+- e.g. Half a degree sounds small. Spread over a stretch of ocean thousands of kilometres wide, it is an enormous amount of heat.
+- e.g. Peru's anchoveta catch fell sharply in the El Niño of 1972 to 1973 CE. Heavy fishing in the years before also played a part.
+- **Fishers of the coast of Peru:** For generations they knew the warm current and the years when the fish went missing. They gave El Niño the name it still has. For them it was a matter of the sea and the catch.
+- **Weather offices of Australia, the United States and other countries:** They use a number, half a degree, to say when an El Niño begins, so that everyone means the same thing. The cut-off is a choice people made.
+### A small change grows because the wind and the sea push each other · *defined*
+**Definition:** A feedback is a change that comes back round and makes more of itself. In the Pacific, a weaker wind warms the east, and a warmer east weakens the wind further.
 
-Why does a small change in the winds turn into a huge event? Because the sea and the air feed each other. The trade winds keep the east cool. If they weaken a little, the east warms a little. The warmer east is less different from the west, and the loop of air weakens more. The weaker loop means weaker trade winds, and so the east warms more. Each turn makes the next one stronger. This is called Bjerknes feedback, after Jacob Bjerknes, who described it in 1969 CE. The same kind of loop, running the other way, builds up the cold of La Niña.
-- e.g. A shout in a hall with echoes grows louder as each echo adds to the next.
-- e.g. A push on a swing, repeated at the right moment, builds up a high swing.
-- e.g. A microphone held near its own speaker squeals louder and louder, because each round of sound feeds the next.
-### An El Niño starts with a burst of wind and a slow wave under the sea · *defined*
-**Definition:** A Kelvin wave is a slow, long wave that travels along the Equator under the sea surface and carries a bulge of warm water.
+Why should a slight easing of the wind turn into an event that changes the rain on many continents? The wind and the sea push each other. The trade winds blow because the west is warm and the east is cool. Suppose the winds weaken a little. Less cold water rises in the east, so the east warms a little. Now west and east differ less, so the loop of air weakens. A weaker loop means weaker trade winds, and the east warms more. Each round makes the next round stronger. A change that feeds itself like this is called a feedback. Jacob Bjerknes worked this one out in 1969 CE. The same feedback running the other way cools the east.
+- e.g. A microphone held near its own loudspeaker squeals louder and louder, because each round of sound feeds the next.
+- e.g. A small snowball rolling down a slope picks up snow, grows, and so picks up snow even faster.
+- e.g. The feedback needs both partners. A model of the sea alone, or of the air alone, makes no El Niño.
+### An El Niño often starts with a burst of wind and a slow wave under the sea · *defined*
+**Definition:** A Kelvin wave is a long, slow wave that travels east along the Equator below the surface of the sea, carrying a bulge of warm water.
 
-An El Niño often begins with bursts of wind from the west over the western Pacific. They blow for a week or two against the usual trade winds. They push a bulge of warm water eastwards beneath the surface. The bulge travels as a Kelvin wave at about 2 to 3 metres each second. That is roughly the speed of a person jogging, and it takes about two to three months to cross the Pacific. When it reaches Peru, the surface warms. A person on a ship would not see the wave at all. At the top it raises the sea by only a few centimetres. Far below, it shifts the warm layer by tens of metres. This slow travel is why forecasters see El Niño coming months ahead.
-- e.g. Moored buoys from the 1980s in the Pacific, and satellites that measure sea height, show the wave.
-- e.g. A wave in a long bath, started at one end, takes time to reach the other end.
-- e.g. Because the wave is slow, scientists have time to warn farmers and fishers.
-### La Niña is the other way: stronger winds, a cooler east and a warmer west · *defined*
-**Definition:** La Niña is a time when the trade winds are stronger than usual and the eastern Pacific is cooler than usual. The name means 'the girl'.
+What gives the first push? Often it is a burst of wind from the west over the western Pacific. For a week or two this wind blows against the trade winds. It shoves a bulge of warm water eastwards under the surface. The bulge travels as a wave, called a Kelvin wave, at about 2 to 3 metres each second. That is jogging speed. The wave takes two to three months to cross the Pacific. A sailor would notice nothing, because the wave raises the surface by only a few centimetres. Far below, it pushes the thermocline down by tens of metres. When the wave reaches Peru, the surface there warms. The slow crossing gives forecasters their warning time.
+- e.g. At 2.5 metres each second, a wave covers 15,000 kilometres in about 70 days.
+- e.g. Satellites that measure the height of the sea to within a few centimetres can follow the bulge all the way across.
+- e.g. Push the water at one end of a long tub, and the hump takes time to reach the other end.
+### La Niña is the opposite swing: stronger winds, a cooler east and a warmer west · *defined*
+**Definition:** La Niña is a spell when the trade winds are stronger than usual and the eastern Pacific is cooler than usual. The name is Spanish for 'the girl child'.
 
-In La Niña the loop of air is stronger. More cool water rises off Peru. More warm water is heaped in the west. So Indonesia gets even more rain, and Peru gets drier. The Pacific has three states: El Niño, La Niña and neutral, and it swings between them every two to seven years, with no fixed beat. An El Niño usually lasts about nine to twelve months. A La Niña can last two or three years. La Niña years are often, though not always, good for India's monsoon. Between 2020 and 2022 CE, India had three monsoons of normal or good rain during a long La Niña.
-- e.g. The word 'the girl' was chosen because it is the opposite of El Niño.
-- e.g. The three states are scored by the temperature of one patch of the central Pacific, with plus or minus half a degree as the cut-off.
-- e.g. No two events are the same size or shape.
+The Pacific also swings the other way. In a La Niña the trade winds blow harder than usual. More warm water is heaped in the west, and more cold water rises off Peru. Indonesia and Australia get even more rain, and Peru is drier still. So the Pacific has three states: El Niño, La Niña, and neutral in between. It moves among them every two to seven years, with no regular beat. An El Niño usually lasts 9 to 12 months. A La Niña can last two or three years. La Niña years are often good for India's summer monsoon, though not always. From 2020 to 2022 CE a long La Niña came with three monsoons of normal or good rain.
+- e.g. Scientists chose the name La Niña in the 1980s CE as the opposite of El Niño.
+- e.g. The three states are told apart by the temperature of one stretch of the central Pacific. It may be half a degree above usual, half a degree below, or in between.
+- e.g. No two El Niños or La Niñas are the same size or shape.
 ### Why does the Pacific swing back? Scientists give two answers · *debated*
-**Definition:** An oscillation is a repeated swing. Scientists do not agree on what keeps the Pacific swinging between El Niño and La Niña.
+**Definition:** Scientists agree that the Pacific swings between El Niño and La Niña. They do not agree on what makes it swing back each time.
 
-Why does an El Niño end and a La Niña follow? One answer is the recharge idea, from the oceanographers Klaus Wyrtki in 1975 CE and Fei-Fei Jin in 1997 CE. The Pacific stores warm water near the Equator. An El Niño spills much of it towards the poles. The ocean is then drained, cool water comes up, and a La Niña begins. Slowly the warm water builds up again. This would make the swing a natural cycle of the ocean. A second answer is that the ocean is mostly steady, and random bursts of wind give it kicks. Then the swing has no regular beat, and each event depends on luck in the wind. The truth may be a mix.
-- e.g. A swing keeps going if pushed again and again. Is the ocean a swing that pushes itself, or one that someone keeps pushing?
-- e.g. If the recharge idea is right, the amount of warm water in the ocean should warn of the next event a year ahead.
-- e.g. Forecasters watch both: the warm water store and the wind bursts.
-- **Klaus Wyrtki, 1975 CE, and Fei-Fei Jin, 1997 CE:** The tropical ocean stores and releases heat in a cycle, so El Niño and La Niña follow each other by the ocean's own rhythm.
-- **Researchers who study random wind bursts:** The ocean is fairly stable, and the wind bursts that start El Niño are chance events, so the timing is hard to know far ahead.
-- **Forecasters who combine both:** Both matter. The store of warm water decides how ready the Pacific is, and the wind decides when it goes.
-### A warm Pacific reaches India through the air, by changing where air rises and sinks · *defined*
-**Definition:** A teleconnection is a link between weather in two places far apart, carried by the air or sea in between.
+The feedback explains why an El Niño grows. It does not explain why an El Niño ends. Scientists give two answers. The first is the recharge idea. The Pacific slowly gathers warm water near the Equator, like a tank filling. An El Niño spills that warm water away towards the north and south. The tank is then empty, cold water comes up, and a La Niña begins. Then the tank fills again. On this view the swing belongs to the ocean itself. The second answer is that the ocean would stay fairly steady if left alone. Bursts of wind, which come by chance, kick it into an El Niño. On this view the timing is mostly luck. Many forecasters think both are partly right.
+- e.g. Is the ocean like a child on a swing who pumps her own legs, or like a swing that passers-by push at odd moments?
+- e.g. If the recharge idea is right, the amount of warm water stored near the Equator should give a warning about a year ahead.
+- e.g. Forecasters measure both: the store of warm water below the surface, and the bursts of wind above it.
+- **Klaus Wyrtki in 1975 CE and Fei-Fei Jin in 1997 CE:** The ocean near the Equator fills with warm water and empties again. El Niño and La Niña follow each other by the ocean's own slow rhythm.
+- **Researchers who study bursts of westerly wind:** The ocean is fairly steady. Chance bursts of wind set off each El Niño, so the timing cannot be known far ahead.
+- **Forecasters who use both ideas:** The store of warm water decides whether the Pacific is ready. The wind decides when it starts.
+### A warm Pacific reaches India through the air, by moving the places where air rises and sinks · *defined*
+**Definition:** A teleconnection is a link between the weather of two places far apart, carried by the air or the sea between them.
 
-The monsoon needs a great deal of air to rise over South Asia and draw wet wind in from the sea. In an El Niño year the warm water and the rising air have moved east, in the middle of the Pacific. For the loop to close, the air has to come down somewhere else. Some of it sinks over the Indian Ocean and India. Sinking air stops cloud from forming. So the monsoon gets weaker, and the rainy spells shorter. Notice the distance. The warm patch is about 10,000 kilometres from India. The link has been seen in measurements of the air since Walker's time, and every El Niño shows it a little differently.
-- e.g. The monsoon failed in 1987, 2002 and 2009, years with El Niño.
-- e.g. A change in the Pacific can start dry spells in places as far apart as India, Australia and southern Africa.
-- e.g. The monsoon's rising air is only a part of a loop that goes right round the Earth.
-### A weak monsoon can have other causes besides El Niño, and several can act at once · *idea*
-**Definition:** The monsoon is affected by many things at once, and El Niño is one of the biggest but not the only one.
+Now back to India. The summer monsoon needs air to rise over South Asia in huge amounts. Rising air draws in wet wind from the sea. In an El Niño year the warmest water has moved to the middle of the Pacific. The strongest rising of air has moved there with it. Air that rises must come down somewhere. In those years more of it sinks over Indonesia, the Indian Ocean and India. Sinking air stops cloud from forming. So the monsoon's rainy spells are weaker and shorter. The warm water is about 10,000 kilometres from India, and no water travels between them. The link is carried by the air alone. Scientists call such a long-distance link a teleconnection.
+- e.g. In 1987, 2002 and 2009 an El Niño came with a deficient monsoon in India.
+- e.g. The same El Niño can dry out India, eastern Australia and southern Africa in one year.
+- e.g. The air rising in the monsoon is part of loops of air that go right round the Earth.
+### The Indian Ocean has a see-saw of its own, which can cancel an El Niño or add to it · *debated*
+**Definition:** The Indian Ocean Dipole is a see-saw of sea temperature. One end is the western Indian Ocean, near Africa. The other end is the eastern Indian Ocean, near Sumatra. It is called positive when the west is the warmer side.
 
-Not every El Niño dries India. In 1997 a strong El Niño came with a good monsoon. And some failed monsoons came without any El Niño. Other causes are studied. A late start to the monsoon can shorten the season. Long 'breaks' in the middle, when the rain stops for two weeks, can ruin a crop. A slow pulse of cloud and rain travels east round the tropics every 30 to 60 days. It is called the Madden-Julian Oscillation, and it helps to switch the monsoon on and off. In the 1880s CE the British scientist Henry Blanford proposed heavy winter snow on the Himalaya as a cause of a weak monsoon. Later tests give mixed results. Scientists use the word 'idea' for such causes, because none has been proved to be the main one.
-- e.g. In the early part of June, a late arrival over Kerala can mean the whole season is short.
-- e.g. In August the line of low air pressure that pulls in the rain sometimes moves north to the foot of the Himalaya. Then central and southern India have a dry break.
-- e.g. Dust and smoke in the air may change the way clouds form, but how much is not yet agreed.
-- **Forecasters who study sub-seasonal pulses such as the Madden-Julian Oscillation:** These pulses decide the timing of the wet and dry spells inside a season.
-- **Henry Blanford, from the 1880s CE:** He proposed that heavy snow on the Himalaya and nearby lands could weaken the monsoon. Later tests have not settled it.
-### There is more than one kind of El Niño, and the link to India has been changing · *debated*
-**Definition:** A classic El Niño has its warmest water in the east, near Peru. A central Pacific El Niño, also called El Niño Modoki, has its warmest water in the middle of the ocean.
+In 1997 the Pacific had one of the strongest El Niños ever measured, and India's monsoon was normal. What protected it? Part of the answer lies in India's own ocean. In some years the Indian Ocean near Africa turns warmer than usual, while the sea near Sumatra turns cooler. This pattern is called a positive Indian Ocean Dipole. More air then rises over the western side, close to India, and the monsoon tends to get more rain. That happened in 1997, and again in 2019. In the opposite pattern, the monsoon tends to get less. So two oceans act on the monsoon together. They may pull the same way or against each other.
+- e.g. In 2019 a very strong positive dipole came with a monsoon about 10 per cent above the usual, and with floods in East Africa.
+- e.g. Sulochana Gadgil led a team in Bengaluru. In 2004 CE they showed that the winds and clouds over the Indian Ocean swing too. Taken together with El Niño, that swing explained every very wet and very dry monsoon in their records.
+- e.g. The dipole usually grows from about June and fades by December.
+- **N. H. Saji and co-workers, who named the dipole in 1999 CE:** The Indian Ocean has its own swing, made by its own winds and water, and it can arise with no El Niño at all.
+- **Scientists who doubt that the dipole stands alone:** Many dipoles come in El Niño years. The dipole may be largely the Pacific's swing showing up in a second ocean.
+- **Sulochana Gadgil and co-workers, in 2004 CE:** What matters most for India's rain is where cloud forms over the Indian Ocean. The Pacific and the Indian Ocean together decide that.
+### There is more than one kind of El Niño, and its link with India has been changing · *debated*
+**Definition:** In an eastern El Niño the warmest water lies near Peru. In a central Pacific El Niño, also called El Niño Modoki, the warmest water lies in the middle of the ocean.
 
-In 2007 CE researchers such as Karumuri Ashok described a second kind of El Niño, with the warmest patch in the middle of the Pacific. In 2006 CE, researchers such as K. Krishna Kumar and Balaji Rajagopalan compared the two kinds. The strong El Niño of 1997 had its warmest water near Peru, and India's monsoon was normal. The El Niño of 2002 had its warmest water in the middle of the Pacific, and the monsoon failed. Warm water in the central Pacific tends to hurt India more than warm water near Peru. A study in 1999 CE found that the link between El Niño and India's rain had weakened since about 1980. Why is debated. Researchers give three reasons, set out below. So even a famous link can change.
-- e.g. Two El Niños of the same size, but with the warm patch in two places, may bring different rain to India.
-- e.g. If the link keeps weakening, forecasters who rely on El Niño alone will do worse.
-- e.g. Indian scientists such as Karumuri Ashok and K. Krishna Kumar have written papers on El Niño that many others have read.
-- **Researchers of El Niño Modoki, from 2007 CE:** The place of the warm water matters as much as its size. The central Pacific kind is linked to droughts in India.
-- **Researchers of Indian Ocean warming:** A warmer Indian Ocean has reduced the contrast between land and sea, which may have weakened the link.
-- **Researchers who point to natural swings:** The link has strengthened and weakened before, over decades, without any new cause.
-### The same El Niño can give drought in one place and flood in another, even within India · *defined*
-**Definition:** The effects of El Niño differ from place to place, since each place depends on a different part of the circulation.
+A second reason for 1997 lies in the Pacific itself. El Niños differ in where the warmest water sits. In 1997 it sat far to the east, near Peru, and India's monsoon was normal. In 2002 the El Niño was much weaker, with its warmest water in the middle of the Pacific. India's monsoon failed. A study in 2006 CE compared many years and found the same pattern. Warm water in the central Pacific does more harm to India's rain than warm water near Peru, because the sinking air falls closer to India. There is a further puzzle. A study in 1999 CE found that the link between El Niño and India's rain had grown weaker since about 1980. Scientists give several reasons and do not agree.
+- e.g. Two El Niños of the same strength can bring India different rain, if the warm water sits in different places.
+- e.g. Researchers such as Karumuri Ashok named the central kind 'Modoki' in 2007 CE. It is a Japanese word meaning 'similar, yet different'.
+- e.g. The studies of 1999 and 2006 CE were led by K. Krishna Kumar of the Indian Institute of Tropical Meteorology in Pune.
+- **Researchers of the central Pacific El Niño, from 2006 and 2007 CE:** Where the warm water sits matters as much as how warm it is. The central kind is the one linked with drought in India.
+- **Researchers who study the warming of the Indian Ocean:** The Indian Ocean has warmed quickly. That changes the difference in temperature between land and sea, and may have loosened the link.
+- **Researchers who point to slow natural swings:** The link has grown stronger and weaker before over periods of twenty or thirty years. The change since 1980 may be one more such swing.
+### Inside one season the rain comes in spells, and a long dry spell can spoil a good year · *idea*
+**Definition:** An active spell is a run of rainy days in the monsoon. A break is a run of dry days in the middle of the season. The season's total depends on how long the breaks are.
 
-A strong El Niño brings floods to Peru and Ecuador, drought and forest fires to Indonesia in 1997 CE, and drought to eastern Australia. In India the summer monsoon of June to September is often weaker. But Tamil Nadu gets about half of its yearly rain in the northeast monsoon of October to December. There El Niño tends to bring more rain, not less. Chennai's heavy floods of November and December 2015 CE came in a strong El Niño year, though many other things also played a part. So a farmer in Madurai and a farmer in Marathwada may feel the same ocean in opposite ways. This is why forecasters give regional forecasts and not one number for the whole country.
-- e.g. The Sri Lankan and southern Indian coasts often receive more late-year rain in El Niño years.
-- e.g. A year can be dry in summer and wet in the following winter in the same district of Tamil Nadu.
-- e.g. El Niño also tends to make the whole world warmer for a year, and it helped to make 2024 CE the hottest year recorded.
-### Farmers in the Andes read the stars to forecast El Niño's rain · *defined*
-**Definition:** A forecast does not have to come from a machine. Careful, long observation can also carry knowledge, and sometimes science can test it.
+The oceans tilt the chances for a whole season. Inside the season, other things decide when rain falls. The monsoon does not rain every day. It rains in active spells of a week or two, with dry breaks between. One long break in July can ruin a crop, even when the total looks fine. Part of the timing comes from a pulse of cloud and rain that travels east round the tropics every 30 to 60 days. It is named the Madden-Julian Oscillation, after the two scientists who found it in 1971 CE. A late start over Kerala can also shorten the season. So a weak monsoon seldom has one cause. Scientists still test other possible causes, and none is proved.
+- e.g. In a break, the belt of low pressure that draws in the rain shifts north to the foot of the Himalaya. Central and southern India then turn dry.
+- e.g. Henry Blanford, the first head of India's weather office, proposed in the 1880s CE that heavy winter snow on the Himalaya weakens the next monsoon. Later tests give mixed results.
+- e.g. Dust and smoke in the air may change how clouds form over India. How much they change the rain is not agreed.
+- **Forecasters who follow the Madden-Julian Oscillation:** This travelling pulse helps to switch the monsoon's active spells and breaks on and off, and can be followed two to three weeks ahead.
+- **Henry Blanford, in the 1880s CE, and later researchers of snow:** Snow reflects sunlight and keeps the land cool, so a snowy winter could delay the heating that starts the monsoon. The records do not settle it.
+### One El Niño can dry the summer monsoon and add rain to the north-east monsoon · *defined*
+**Definition:** The effect of El Niño differs from place to place and from season to season. Each place gets its rain from a different part of the moving air.
 
-In the high Andes of Peru, Quechua farmers decide when to plant potatoes by looking at the Pleiades star cluster in June. If the stars look dim and hazy, they plant later. A study published in 2000 CE by the researchers Benjamin Orlove, John Chiang and Mark Cane found that this practice works. In El Niño years, thin high clouds that are hard to see spread over the sky, and the Pleiades look dim. El Niño also brings less rain to the Andes, so a late planting avoids the dry start. The farmers did not need to know about the Pacific warm patch. They had kept a careful watch for generations. The study checked the sign against satellite records of high cloud, rainfall and potato harvests.
-- e.g. A hazy sky in June is a clue the farmers could see, with no instrument.
-- e.g. In India too, farmers pass on sayings about winds, clouds and birds. Some have been checked against records and some have not.
-- e.g. A sign like this is a clue and not a promise, and it can be read together with other forecasts.
-- **Quechua farmers of the Andes:** They have watched the stars to time planting for generations, and trust the hazy sky as a sign.
-- **Orlove, Chiang and Cane, in 2000 CE:** They tested the sign against records and showed that it matches El Niño and the rain that follows.
-### El Niño can now be forecast months ahead, after one huge surprise · *defined*
-**Definition:** Forecasting El Niño means using ocean buoys, satellites and computer models of the sea and the air. They say, many months in advance, whether an El Niño will come.
+So far El Niño has meant less rain for India. For Tamil Nadu that is only half true. An El Niño often weakens the summer monsoon there, as elsewhere. Yet the north-east monsoon, from October to December, matters as much to Tamil Nadu as the summer one. In El Niño years the north-east monsoon tends to bring extra rain. The year 2015 had a strong El Niño. That November and December, Chennai had some of its heaviest rain in a hundred years, and large parts of the city flooded. The rain alone did not cause the flood. Lakes and marshes that once held rainwater had been built over. A farmer in Madurai and a farmer in Marathwada can feel the same ocean in opposite ways.
+- e.g. Sri Lanka and the far south of India often get more rain late in the year in El Niño years.
+- e.g. In the strong El Niño of 1997 to 1998 CE, Peru had floods while Indonesia had drought and forest fires.
+- e.g. An El Niño also heats the whole world a little for about a year. The El Niño of 2023 to 2024 CE helped make 2024 the hottest year yet measured.
+### A season's total can hide a flood: Kerala in 2018 · *defined*
+**Definition:** A season's rain is a total over four months and a whole country. Very heavy rain in one place for a few days can come in any kind of year.
 
-The huge El Niño of 1982 to 1983 CE was not noticed by scientists until it was well under way. After that, the world began the Tropical Ocean Global Atmosphere programme in 1985 CE. A line of anchored buoys was placed along the Equator in the Pacific to measure temperature, wind and water depth. In 1986 CE, researchers such as Mark Cane and Stephen Zebiak made a computer model of the sea and the air. They used it to forecast the El Niño of 1986 to 1987 CE months before it came. This was the first success of its kind. Today forecasters often give warning six months or more ahead, though forecasts made in spring are less sure. India also keeps ocean buoys in the Indian Ocean, and shares the data.
-- e.g. A warning in spring of an El Niño can help farmers and governments get ready, for example by saving grain and water.
-- e.g. The buoys made the Pacific the best-watched ocean in the world.
-- e.g. Forecasts of the actual strength of the event are less good than forecasts of whether it will come.
-- e.g. In India, the National Institute of Ocean Technology in Chennai deploys ocean buoys. The Indian National Centre for Ocean Information Services in Hyderabad shares the data.
-### Nobody knows yet how a warmer world will change El Niño · *idea*
-**Definition:** Climate scientists ask whether global warming will make El Niño and La Niña stronger, more frequent, or different in kind. The computer models do not agree.
+The total for a season says little about any one week in any one state. In 2018 there was no El Niño and no La Niña. India's summer monsoon ended a little below the usual. Yet in the middle of August, Kerala had its worst floods in almost a hundred years. In about three weeks the state received far more than its usual rain for that time. Dams filled, rivers overflowed and hillsides slipped. More than 400 people died. So 'weak monsoon' and 'flood' can be true in the same year. Warm air can also hold more water vapour, about 7 per cent more for each degree. As India warms, the heaviest bursts of rain are becoming heavier in many places.
+- e.g. In a flood or a landslide warning, move to higher ground as your district officials advise. In an emergency in India, call 112.
+- e.g. Researchers such as Roxy Mathew Koll in Pune have counted very heavy rain events over central India. They found about three times as many in recent years as in the 1950s.
+- e.g. Fishing families from the Kerala coast brought their boats inland in 2018 and rescued tens of thousands of people.
+### Farmers in the Andes forecast an El Niño year by looking at the stars · *defined*
+**Definition:** A forecast can come from long, careful watching as well as from instruments. Sometimes science can test such a forecast and find out why it works.
 
-The Earth is warming, and the Pacific is part of it. Some models say that El Niño's rain will become stronger, because warmer air holds more water vapour. Some say the number of strong events may rise in a warmer world. Some models show no clear change at all. The records are short, only about 150 years of useful ones, and a few huge events. A part of the trouble is that the models themselves are still poor at making the Pacific's tilt in the right way. So the honest answer is that nobody knows. What is clear is that the warm years of El Niño add heat on top of a warming world. So the hottest years come in such times.
-- e.g. The strong El Niño of 2023 to 2024 CE came with record world heat.
-- e.g. A long record from corals and tree rings may help in the years ahead. Such records stretch back hundreds of years.
-- e.g. Small changes in El Niño would matter for India's monsoon and for fisheries and floods worldwide.
-- **Climate modellers who find stronger swings in a warmer world:** A warmer atmosphere holds more water, and this could make El Niño's rain stronger.
-- **Climate modellers who find no clear change:** Models disagree with each other, and the past record is too short to be sure what the Pacific will do.
+People were forecasting El Niño's effects long before any buoy was built. In the high Andes of Peru and Bolivia, Quechua and Aymara farmers look at a small cluster of stars, the Pleiades, in late June. In Tamil the cluster is called Karthigai. If the stars look bright and clear, the farmers plant potatoes at the usual time. If the stars look dim, they plant several weeks later. In 2000 CE three scientists tested this. In El Niño years, thin high cloud that the eye cannot see spreads over the Andes and dims the stars. El Niño years also bring the Andes less rain, and it comes late. So planting late protects the crop. The farmers' sign is a true reading of the Pacific.
+- e.g. The scientists checked the sign against satellite records of high cloud, rain records and potato harvests.
+- e.g. Farmers in India also pass on sayings about winds, clouds, stars and birds. A few have been tested against records, and most have not.
+- e.g. A sign like this gives a chance, as every forecast does. It can be used together with the weather office's forecast.
+- **Quechua and Aymara farmers of the Andes:** Their families have timed planting by these stars for many generations. The sign is trusted because it has worked.
+- **Benjamin Orlove, John Chiang and Mark Cane, in 2000 CE:** They measured why it works. Thin high cloud in El Niño years dims the stars, and the same years bring late, poor rain.
+### El Niño can now be forecast months ahead, after one great surprise · *defined*
+**Definition:** El Niño is forecast with anchored ocean buoys, satellites and computer models that join the sea and the air. The forecast says, months ahead, how likely an El Niño or a La Niña is.
+
+In 1982 a huge El Niño grew for months before scientists were sure it was happening. Nobody was measuring the middle of the Pacific. After that, many countries together anchored a line of about 70 buoys along the Equator. Each buoy measures the wind above, and the temperature of the water down to 500 metres. In 1986 CE Mark Cane and Stephen Zebiak used a computer model of sea and air together. With it they forecast an El Niño months before it arrived. It was the first such success. Today forecasters can often warn six months ahead. Forecasts made between March and May are the least sure. That is the very time when India's weather office must make its first monsoon forecast.
+- e.g. With a warning in spring, a state can store water and grain. Farmers can choose a crop that needs less water, such as ragi or other millets.
+- e.g. India anchors buoys in the Indian Ocean through the National Institute of Ocean Technology in Chennai. The Indian National Centre for Ocean Information Services in Hyderabad shares the readings.
+- e.g. Whether an El Niño will come is easier to forecast than how strong it will be.
+### Nobody yet knows how a warmer world will change El Niño · *idea*
+**Definition:** Scientists ask whether the warming of the world will make El Niño and La Niña stronger, more frequent or different in kind. Their computer models do not agree.
+
+The world is warming, and the Pacific is warming with it. What will that do to the swing? Some models say that strong El Niños will come more often. Some say the rain that El Niño moves will get heavier, because warmer air holds more water vapour. Some show no clear change. Two things make the question hard. Good measurements of the Pacific go back only about 150 years, and those years hold only a few very strong events. The models are also still poor at getting the usual tilt of the Pacific right. One thing is clear. Each El Niño now adds its heat on top of a warmer world, so the hottest years on record tend to be El Niño years.
+- e.g. Corals lay down a thin layer each year, and the layers record the sea's temperature. Coral records of El Niño reach back hundreds of years and are being read now.
+- e.g. A small change in El Niño would matter for India's rain, for Peru's fish and for floods and fires on several continents.
+- e.g. The lesson on climate change in Class 5 explains why the world is warming.
+- **Climate modellers who find stronger or more frequent El Niños:** Many models show more strong events as the world warms, and warmer air makes the shifts of rain bigger.
+- **Climate modellers who find no clear change:** The models disagree with one another, and the measured record is too short to check them against.
 
 ## Mostly agreed
-- Buoys and satellites give the same picture of a strong El Niño. *How we know:* Buoys, satellites and rain gauges run by different countries show the same warm patch. They also show the same shift of rain in each strong event since the 1980s.
-- The El Niño of 1982 to 1983 CE was a surprise to scientists, and it led to the first lasting ocean watch. *How we know:* The Tropical Ocean Global Atmosphere programme started in 1985 CE and built a line of buoys along the Equator.
-- A sign read by eye can carry real knowledge. *How we know:* A study in 2000 CE compared the haziness of the Pleiades in June with later rain and potato harvests. It also used satellite records of high cloud. It found that the farmers' timing works.
+- Instruments run by different countries show the same El Niño. *How we know:* Buoys, ships, satellites and rain gauges belonging to many countries have measured every strong El Niño since the 1980s. They agree on where the warm water was and where the rain moved.
+- A weak monsoon lowers India's harvest, and less than it once did. *How we know:* Records of harvests kept by the government show a fall in food grain in every deficient year. The fall has been smaller in recent droughts, because more fields now have wells and canals and because forecasts give time to prepare.
+- Corals keep a record of past El Niños. *How we know:* A coral adds a thin layer of skeleton each year. The chemistry of each layer depends on the temperature of the sea when it formed. Cores drilled from old corals in the Pacific show swings like El Niño going back many hundreds of years.
 
 ## How we found out
-**Fishers of Peru, Gilbert Walker and the staff of India's weather department, Jacob Bjerknes, Klaus Wyrtki, Mark Cane and Stephen Zebiak, The 1800s CE to 1986 CE.** For hundreds of years, fishers along the coast of Peru noticed that in some years, around Christmas, the sea turned warm and the fish went away. They called it El Niño, the boy, after the Christ child. For scientists it was a local oddity. In 1904 CE Sir Gilbert Walker became head of India's weather observatories. After the monsoon failures and famine of 1899 and 1900 CE, he and his staff began to search records of weather from all round the world. They worked by hand, looking for anything that could forecast the monsoon. They found a see-saw of air pressure across the Pacific, which he named the Southern Oscillation. He did not know the sea was part of it. In 1969 CE the Norwegian-American scientist Jacob Bjerknes put the pieces together: the warm sea and the pressure see-saw were two sides of one process. Later the oceanographer Klaus Wyrtki showed in 1975 CE how the water moves. The great surprise of 1982 to 1983 CE then led to the buoys. In 1986 CE came the first forecast of an El Niño by a computer model.  
-*What people believed before:* That El Niño in Peru and the failed monsoon in India were two separate events with nothing to do with each other.
+**Fishers of Peru, Gilbert Walker and the staff of India's weather office, Jacob Bjerknes, Klaus Wyrtki, Mark Cane, Stephen Zebiak, N. H. Saji and Sulochana Gadgil, The 1800s CE to 2004 CE.** For generations, fishers on the coast of Peru saw that in some years, around Christmas, the sea turned warm and the fish went away. They called it El Niño. Scientists took it for a local oddity. In India the monsoon failed in 1899 CE and famine followed. In 1904 CE Gilbert Walker took charge of India's weather office. He and his Indian staff compared weather records from all over the world by hand, hoping to forecast the monsoon. They found a see-saw of air pressure across the Pacific, the Southern Oscillation. Walker could not say what drove it, and many scientists dismissed it. Nobody linked it with Peru's warm sea. That seemed reasonable, because the two places are half a world apart. In 1969 CE Jacob Bjerknes showed that the warm sea and the see-saw are two sides of one process. In 1975 CE Klaus Wyrtki showed how the warm water moves. The surprise El Niño of 1982 led to the line of buoys. In 1986 CE came the first forecast by computer. In 1999 CE N. H. Saji and others found the Indian Ocean's own see-saw.  
+*What people believed before:* That the warm sea off Peru and the failed monsoon in India were separate events with nothing to join them. It was believable because they are 15,000 kilometres apart.
 
 ## Challenging perspectives
-- **El Niño is the main cause of India's failed monsoons.** (Many forecasters and textbooks; *debated*)  
-  For: Most of the worst droughts since 1950 CE fell in El Niño years, and the air-sinking link is well understood.  
-  Against: Some El Niño years, such as 1997 CE, had good rain, and some failures had no El Niño. The Indian Ocean's own swings and the timing of wet and dry spells matter too.
-- **The Indian Ocean has its own swing, independent of the Pacific.** (Researchers such as N. H. Saji in 1999 CE and Sulochana Gadgil in 2004 CE; *debated*)  
-  For: A sea-temperature see-saw in the Indian Ocean has been measured, and it can cancel the effect of El Niño, as in 1997 CE.  
-  Against: Some scientists say it is partly set off by El Niño, and so is not fully separate.
-- **Eurasian snow in winter forecasts the monsoon.** (Henry Blanford, in the 1880s CE, and later researchers; *minority*)  
-  For: Snow reflects sunshine and cools the land, so it could delay the summer heating that powers the monsoon.  
-  Against: Tests over many years give mixed results, and the link has not held steadily.
+- **El Niño is the cause of India's failed monsoons.** (Many news reports and school textbooks; *debated*)  
+  For: Most of the deficient monsoons since 1950 came in El Niño years, and the way sinking air weakens the rain is understood.  
+  Against: Fewer than half of all El Niño years brought India a deficient monsoon. In 1997 a very strong El Niño came with normal rain. The Indian Ocean, the place of the warm water and the breaks inside the season all matter too.
+- **The Indian Ocean Dipole is a swing of the Indian Ocean alone, separate from El Niño.** (N. H. Saji and co-workers in 1999 CE; *debated*)  
+  For: The see-saw of sea temperature is measured. Some dipoles, such as that of 2019, grew with no El Niño in the Pacific.  
+  Against: Many dipoles come in El Niño years. Some scientists hold that the Pacific sets most of them off, so that they are not a separate cause.
+- **Snow on the Himalaya and across Asia in winter forecasts the monsoon.** (Henry Blanford in the 1880s CE, and later researchers; *minority*)  
+  For: Snow reflects sunlight and keeps the land cool. A cool land should delay the heating that draws the monsoon in.  
+  Against: Tests over many years give mixed results. The link shows in some periods and vanishes in others.
+- **A drought is caused by the weather alone.** (Officials of the British government of India in the 1870s CE, and some writers since; *rejected*)  
+  For: The rain did fail badly in 1876 and 1877, in one of the strongest El Niños known.  
+  Against: The economist Amartya Sen and many historians have shown that famines depend on who can get food. In 1876 to 1878 grain was still sold abroad and relief was kept small. A failed monsoon need not become a famine, and since 1947 none in India has.
 
 ## Roots
-We have followed one change in the Pacific to a field in India. Now we ask what this tells us about ourselves and the world.
+We have followed a change in the Pacific Ocean to a field in India. Now we ask what that tells us about ourselves and the world.
 
-**Deep truth.** In the Trade Wind Tray test, a steady breath should push the surface water along and heap it a little at the far end. The heap may be only a millimetre or two, and the paper bits should drift. When you stop, the water should slide back and slosh, so the tilt was held up only by your breath. The warm pool of the Pacific sits in the west for the same reason, held by steady winds. When the wind eases, the pool moves, and the rain moves with it. So a usual year is not a state of rest but a balance that something keeps up.  
-*Habit it breaks:* We call a usual year 'normal' as if it were the natural resting state, and an El Niño an 'upset'. The test shows that the usual year is also a balance held by a push.  
-*Evidence:* The water in the tray should stay tilted only while the breath continues, and slide back when it stops.
+**Deep truth.** In the Trade Wind Tray, a steady breath should push the surface water along and heap it slightly at the far end. Stop blowing, and the water should slide back. The heap was there only while the breath kept it there. The warm pool of the Pacific stays in the west in the same way, held by the trade winds. So the usual year is a balance that the wind holds up every day.  
+*Habit it breaks:* We call the usual year 'normal', as if it were how the sea rests when nothing is happening. Then we call El Niño an 'upset'. The tray shows that the usual state also needs a push to keep it.  
+*Evidence:* The water in the tray should stay heaped, and the paper bits should drift, only while the blowing goes on. When the blowing stops, the water should slide back.
 
-- *who am i:* You stand upright and still, and yet your body is making tiny movements all the time to keep you balanced. Being steady is something you do, and not something you are given.
-- *what is life:* Living beings keep a balance with their surroundings by constant small pushes. Plants open and close their pores to hold water. When the surroundings change, the balance changes with it, and the being must find a new one.
-- *what is this world:* The sea, the air and the rain are one system. A change in one place is carried to a place far away. A single world is more than the sum of places: every place is also part of every other.
+- *who am i:* You can stand still on one leg only because your muscles make small corrections all the time. Your steady temperature and your steady heartbeat are held in the same way. What feels like your resting state is something your body keeps doing.
+- *what is life:* Every living being holds a balance with the air and water around them. A neem tree opens and closes thousands of tiny pores in each leaf to keep water in. When the rains change, each being must find a new balance, and the anchoveta, the farmer and the tree all do.
+- *what is this world:* The sea, the air and the rain work as one system. A change in the wind over the Pacific shows up in a tank in Tamil Nadu and a river in Peru. No place has a weather that belongs to that place alone.
 
-The Pacific looks steady when it is usual, and the rain over each country looks like its own. The El Niño shows that they were always joined. A bit of heat moved by a weaker wind changes the sky over India. This is a plain fact of measurement. It points somewhere. Things we call separate, such as sea and sky, Peru and India, usual and unusual, are parts of one happening. Consciousness is the ground from which all this arises, and the sea, the air and the watcher are one ground meeting itself. Many scientists do not accept this last step, and their view is given below.
+You began with a tray of water that stayed heaped only while you blew. The Pacific is held in the same way, and when the hold weakens, the rain shifts over half the world. Peru's flood, Indonesia's fires and a dry June in Thanjavur turn out to be one event seen from three shores. The names 'sea' and 'sky', 'here' and 'there', 'usual' and 'unusual' are lines we draw on one moving whole. Consciousness is the ground from which the sea, the air and the one who watches them all arise. Many scientists do not take that last step, and their view is given below.
 
-- **Chandogya Upanishad 6.12 to 6.13:** Uddalaka teaches his son Shvetaketu by a banyan seed and by salt in water. What is fine and unseen is the whole of the tree, and the salt is in every sip though the salt cannot be seen. (The Pacific's heat is unseen in the air over India, yet it is there in every sip of rain. The one fine thing runs through the whole.)
-- **Indra's net, an image linked with the Avatamsaka Sutra and the Huayan school of Buddhism:** The world is a net with a jewel at each knot, and each jewel shows the reflections of all the others. (Each place's weather holds the marks of every other place's. Peru's flood and Thanjavur's dry field mirror each other.)
-- **Tirukkural, chapter 2, 'The Excellence of Rain', verse 11:** Rain keeps the world going, so it should be seen as nectar. (The steady rain that the poet trusts depends on a sea and a wind half a world away.)
-- Science (settled): The winds and warm water of the tropical Pacific form one loop with the air above, and a change in either changes the other.
-- Science (open): Whether global warming will change El Niño is not known.
-- Other view, Scientists who study the monsoon as a regional system: They say that the monsoon is built mainly from India's own land, ocean and Sun, and that El Niño is one nudge on a large engine. For them, the idea that everything is one whole is too broad to help a forecast. They would say that the link is real but modest and still being measured.
-- Practice, The tray breath (3 min): Sit with your child and a shallow tray of water on a towel. Breathe out gently along the tray for the count of ten, and watch where the water gathers. Then stop breathing out. Watch the water slide back. Ask your child: what held the water in place?
-- Ask: If a usual year is a balance that something keeps up, what would 'broken' mean?
-- Ask: Peru's flood and our dry field are two ends of one change. Which end do you stand on?
-- Ask: What else in your day looks still only because something keeps pushing?
+- **Chandogya Upanishad 6.13:** Uddalaka asks his son Shvetaketu to put salt in water and to look for it the next day. The salt cannot be seen. Yet every sip, from the top, the middle and the bottom, tastes of salt. (The heat of the Pacific cannot be seen in the air over India. Yet the measurements find its effect in the rain of a whole season. The teaching goes further than the science, and speaks of one being in all things.)
+- **Indra's net, an image linked with the Avatamsaka Sutra and the Huayan school of Buddhism in China:** The world is pictured as a net with a jewel at every knot. Each jewel reflects every other jewel. (The notebooks from Thanjavur and from Peru each held the mark of the other place's weather. The image says this of all things. The science shows it for the sea and the air.)
+- **Tirukkural, chapter 2, 'The Excellence of Rain', kural 11:** Because the rain does not fail, the world goes on. So the rain is to be thought of as nectar. (Tiruvalluvar wrote of the rain as the thing all life leans on. This lesson adds what the rain itself leans on: a wind and a sea half a world away.)
+- Science (settled): The winds and the warm water of the tropical Pacific form one loop with the air above, and a change in either changes the other.
+- Science (debated): Whether the Pacific's swing is the ocean's own rhythm or the result of chance bursts of wind is not settled.
+- Other view, Scientists who study the monsoon as India's own system: They hold that the monsoon is made mainly by India's own land, seas and sunshine, and that El Niño only nudges it. In more than half of El Niño years the monsoon was not deficient. For them, 'everything is one whole' is too wide a statement to forecast anything with. They would measure each link and claim no more than the numbers show.
+- Practice, The tray breath (3 min): Sit with your child at a shallow tray of water standing on a towel. Ask your child to breathe out gently along the water for a slow count of ten. They watch where the water gathers. Then they stop and watch the water slide back. Ask: what was holding the water there? Then sit still together for five breaths. Ask: what is holding you upright right now?
+- Ask: If the usual year is a balance that the wind holds up, what would it mean to call an El Niño year 'abnormal'?
+- Ask: Peru's flood and a dry field in Thanjavur are two ends of one change. Is there a place on Earth that is at neither end?
+- Ask: What else in your day looks still only because something keeps holding it?
 
 ## Deep and big questions
-- *deep:* The rain over a Tamil Nadu field can depend on the heat of a sea 10,000 kilometres away. Where does the weather of one place end? (hint: Follow the air and the water step by step, and ask where you could draw a line.)
-- *deep:* The Pacific swings between El Niño and La Niña with no fixed beat. Is it a clock that is slightly off, or a dice that is thrown again each time? (hint: Think of the two answers scientists give, and what you would measure to tell them apart.)
-- *big:* Quechua farmers read the Pleiades and were right, with no idea of the Pacific. Did they know about El Niño? (hint: Separate knowing that a sign works from knowing why it works.)
-- *big:* A forecast of a weak monsoon helps a government plan, and may also make food prices rise at once. Who should hear a forecast first? (hint: Think about who gains and who loses from early knowledge.)
-- *big:* El Niño brings drought to one place and floods to another. Is the 'bad' weather bad for the Earth, or only for the people and plants in a certain place? (hint: Think of the anchoveta, the Indonesian forest and the Chennai tank.)
-- *deep:* We name each El Niño and La Niña as if each were a thing. Are they things, or only our names for one sea doing one slow movement? (hint: Think of where one event ends and the next one begins.)
-- *big:* A modern computer model and a farmer's saying may both forecast the monsoon. What would you have to count to decide which to trust? (hint: Think of keeping score over many years, and how many years you would need.)
-- *deep:* The Pacific tilts and the air loops, and a small push on either grows. Is the ocean-and-air a single living-like whole, or two things that happen to meet? (hint: Think about whether you could understand the sea without the air, or the air without the sea.)
+- *deep:* A field in Tamil Nadu gets rain that was shaped by a sea 10,000 kilometres away. Where does the weather of one place end? (hint: Follow the air and the water from the field outward, and ask where you could draw a line.)
+- *deep:* The Pacific swings between El Niño and La Niña with no regular beat. Is it more like a clock that runs unevenly, or like dice thrown afresh each time? (hint: Think of the two answers scientists give, and what you would measure to tell them apart.)
+- *big:* Farmers in the Andes read the stars correctly without knowing about the Pacific. Did they know about El Niño? (hint: Keep 'knowing that a sign works' apart from 'knowing why it works'.)
+- *big:* A forecast of a weak monsoon helps a state to plan. It can also make food prices rise the same week. Who should hear a forecast first? (hint: Think about who gains and who loses when knowledge comes early.)
+- *big:* El Niño takes rain from one place and floods another. Is any of this weather 'bad', and bad for whom? (hint: Think of the anchoveta, a forest in Indonesia, a marsh in Chennai and a farmer in Marathwada.)
+- *deep:* We give each El Niño a year and a name, as if each were a separate thing. Is an El Niño a thing, or our name for part of one slow movement of the sea? (hint: Try to say exactly where one event ends and the next begins.)
+- *deep:* The wind moves the water, and the water moves the wind. If each causes the other, which one is the cause? (hint: Think of the feedback loop, and ask whether a circle has a first point.)
+- *big:* The same failed monsoon caused a famine in 1877 and no famine in 2009. So what does 'the monsoon caused it' leave out? (hint: Think about wells, grain stores, roads, forecasts and who decides how food is shared.)
+- *big:* Chennai ran short of water in 2019 and was flooded in 2015. If a city built over its lakes, is the trouble in the sky or on the ground? (hint: Ask where the rain used to go, and where it goes now.)
 
 ## Story: Two Notebooks, One Sea
-*A made-up story. Janani and Rosa, their schools, Mari akka and Doña Marta are imagined, and so is the weather exchange. What is real: El Niño years often bring floods to the coast of Peru and a weaker summer monsoon to much of India, with more rain in Tamil Nadu in the northeast monsoon. What the sea or the clouds know is not known to anyone.*
+*A made-up story. Janani and Rosa, their schools, Mari akka and Doña Marta are imagined, and so is the exchange of notebooks. What is real: El Niño years often bring floods to the coast of Peru after Christmas and a weaker summer monsoon to much of India, with more rain in Tamil Nadu in the north-east monsoon. Farmers in the Andes do read a cluster of stars in June.*
 
 The weather club at Janani's school in Thanjavur had a pen friend. She was Rosa, who was nine like Janani and lived in a town called Piura, in Peru. Their teachers had set it up, and every month a packet of photographed notebook pages went by post and email between the two clubs.
 
 In June, Janani wrote the first entry of the monsoon season. 'Day 12. No rain. Sky bright. The paddy nursery is waiting.' She wrote the same words on day 13, and on day 20. Her neighbour Mari akka, who farmed two acres, stood at the edge of her field each morning and said only, 'Late again.'
 
-Rosa's pages arrived in July. The first one was a photograph of a beach with fishing boats pulled up on the sand. 'Day 40. The sea is warm this year, as warm as a bath. The fishermen are not catching anchoveta. My father says the big rains may come after Christmas.'
+Rosa's pages arrived in July. The first one was a photograph of a beach with fishing boats pulled up on the sand. 'Day 40. The sea is warm this year, as warm as a bath. The fishing boats come back without anchoveta. My aunt, who sells fish, says the big rains may come after Christmas.'
 
 Janani showed the page to her teacher. 'Warm sea in Peru, no rain here,' said her teacher. 'Do you see a pattern?' Janani did not. She thought it must be chance.
 
-Her teacher drew the Pacific on the board. She drew the usual winds, pushing warm water to one side, near Indonesia. She drew them weakening, and the warm water sliding east to the coast of Peru, with the rain going along. 'It is like the tray you blew across last week,' she said. 'And the air that rose over that warm water has to come down somewhere. Some of it comes down near us.'
+Her teacher drew the Pacific on the board. She drew the usual winds, the trade winds, pushing warm water to one side, near Indonesia. She drew them weakening, and the warm water sliding east to the coast of Peru, with the rain going along. 'It is like the tray you blew across last week,' she said. 'And the air that rose over that warm water has to come down somewhere. Some of it comes down near us.'
 
 'Then Peru's warm sea and our dry field are one thing,' said Janani.
 
@@ -270,9 +299,9 @@ Janani put the letter into the notebook, between the page of dry June and the pa
 
 **For the parent:** Two places far apart wrote opposite weather in their notebooks, and both were true. They were two ends of one slow movement of sea and air, and what looked like bad luck in each place was the same cause seen from two sides.
 
-- Ask: Janani at first thought Rosa's flood and her own dry field were only chance. What did she need to see before she saw a pattern?
-- Ask: Doña Marta was often right about the dry year without knowing about the Pacific. Does that make her knowledge worth less or only different?
-- Ask: If a circle has no first push, how would you find out where to measure?
+- Ask: Janani first thought Rosa's warm sea and her own dry field were only chance. What did she need to see before she saw a pattern?
+- Ask: Doña Marta was usually right about the dry year without knowing about the Pacific. Is her knowledge of a different kind from the scientist's, or the same kind?
+- Ask: The scientist said the wind and the water push each other in a circle. If a circle has no first push, where would you start measuring?
 
 ## Games
 ### g1 · Two Ends of One Sea: a card game with 12 cards (25 min)
@@ -605,10 +634,11 @@ Janani put the letter into the notebook, between the page of dry June and the pa
 - In June, watch the sky from a window or doorway with a grown-up for the first monsoon clouds, and go inside if you hear thunder. Notice whether they come from the south-west and whether the wind has changed its smell or feel.
 
 ## Open questions
-- **Will global warming make El Niño stronger, more frequent, or different?** Climate models disagree, and the good records of ocean temperature are only about 150 years long.
-- **Why has the link between El Niño and India's monsoon changed since about 1980?** Researchers point to a warmer Indian Ocean, to new kinds of El Niño and to natural swings. None has been shown to be the main cause.
-- **Is the swing of the Pacific a cycle of the ocean or a result of random wind bursts?** Models that include one explanation can match some past events, and models with the other match others. Neither has been shown to be the whole story.
-- **Is the Indian Ocean's dipole truly independent of El Niño?** The sea-temperature pattern is measured, but how much it is set off by the Pacific is still argued.
+- **Will the warming of the world make El Niño stronger, more frequent or different in kind?** Computer models disagree. Good measurements of the Pacific go back only about 150 years, which is too short to check the models against.
+- **Why has the link between El Niño and India's monsoon weakened since about 1980?** Researchers point to a warmer Indian Ocean, to more El Niños of the central kind and to slow natural swings. Nobody has shown which matters most.
+- **Is the Pacific's swing a rhythm of the ocean itself, or is it set off by chance bursts of wind?** Models built on either idea can match some past El Niños and miss others.
+- **Is the Indian Ocean Dipole a separate swing, or mostly an echo of El Niño?** The pattern of sea temperature is measured. How often the Pacific sets it off is still argued, because the two often come together.
+- **Can the breaks in the monsoon be forecast more than two or three weeks ahead?** The pulse of cloud that helps to time the breaks can be followed for a few weeks. Beyond that, small errors in the starting measurements grow too large.
 
 ## Questions to ask kids
 - If the sea 10,000 kilometres away can change our rain, what else might be joined to our weather that we cannot see?
@@ -672,3 +702,9 @@ Which Way Does the Wind Go? (sci.weather.L5): Topic-level song
 - Orlove, B. S., Chiang, J. C. H. and Cane, M. A. (2000). Forecasting Andean rainfall and crop yield from the influence of El Niño on Pleiades visibility. Nature 403, 68 to 71.
 - Cane, M. A., Zebiak, S. E. and Dolan, S. C. (1986). Experimental forecasts of El Niño. Nature 321, 827 to 832.
 - India Meteorological Department and the Indian Institute of Tropical Meteorology, public descriptions of the monsoon and its forecasts.
+- Saji, N. H., Goswami, B. N., Vinayachandran, P. N. and Yamagata, T. (1999). A dipole mode in the tropical Indian Ocean. Nature 401, 360 to 363.
+- Gadgil, S., Vinayachandran, P. N., Francis, P. A. and Gadgil, S. (2004). Extremes of the Indian summer monsoon rainfall, ENSO and equatorial Indian Ocean oscillation. Geophysical Research Letters 31, L12213.
+- Roxy, M. K. and others (2017). A threefold rise in widespread extreme rain events over central India. Nature Communications 8, 708.
+- Sen, A. (1981). Poverty and Famines. Oxford University Press.
+- Madden, R. A. and Julian, P. R. (1971). Detection of a 40 to 50 day oscillation in the zonal wind in the tropical Pacific. Journal of the Atmospheric Sciences 28, 702 to 708.
+- Cobb, K. M. and others (2003). El Niño/Southern Oscillation and tropical Pacific climate during the last millennium. Nature 424, 271 to 276.

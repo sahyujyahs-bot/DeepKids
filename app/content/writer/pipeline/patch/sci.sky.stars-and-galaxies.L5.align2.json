@@ -1,0 +1,15 @@
+{
+ "unit": "sci.sky.stars-and-galaxies.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "experiments.1.safety",
+   "value": "The pump barrel and hose end can get warm. Touch them lightly with one finger, and stop pumping if the barrel feels too warm. Never pump a tyre past the limit printed on its side. Hold the hose firmly on the valve so it cannot whip loose, and keep your face away from the pump. Keep fingers clear of the moving handle. A grown-up checks the tyre."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.3.p",
+   "value": "A white dwarf is as wide as the Earth. A neutron star holds more mass in 20 kilometres. Which is packed more tightly?"
+  }
+ ]
+}

@@ -2,7 +2,7 @@
  "id": "sci.animal-behaviour.animal-communication.L5",
  "title": "Is it language? How animals join calls to make new meanings, and how scientists test what a call means",
  "level": 5,
- "cards_mins": 15,
+ "cards_mins": 22,
  "summary": {
   "text": "A small bird in Japan has one call for 'look out' and another for 'come here'. When a tit gives the two together, in that order, the listening tits do both things. Swap the order, and they mostly ignore the sound. You run the same test on people, and then follow the evidence from honeybees, dolphins, whales and apes on whether other animals have language.",
   "art": "A small black-and-white Japanese tit on a branch with two sound-wave shapes joined by a plus sign, one beside a pair of watching eyes and one beside an arrow pointing to her."
@@ -25,9 +25,27 @@
  "terms": [
   {
    "term": "Signal",
-   "meaning": "Anything an animal does that carries a message to another animal.",
+   "meaning": "Anything one animal does or shows that changes what another animal does.",
    "example": "A myna's sharp alarm call is a signal that a cat is near.",
    "art": "A myna on a wall calling, with lines showing the sound reaching other mynas."
+  },
+  {
+   "term": "Sender",
+   "meaning": "The animal who gives a signal.",
+   "example": "A mynah who screeches when a cat comes is the sender.",
+   "art": "A mynah on a wire with sound lines."
+  },
+  {
+   "term": "Receiver",
+   "meaning": "An animal who receives a signal and acts on that signal.",
+   "example": "Three mynahs fly up into a tree at the screech. They are the receivers.",
+   "art": "Three mynahs flying up into a tree."
+  },
+  {
+   "term": "Communication",
+   "meaning": "The passing of a signal from a sender to a receiver.",
+   "example": "A baby cries, and a grown-up comes.",
+   "art": "A baby in a cot and a grown-up coming."
   },
   {
    "term": "Call",
@@ -38,8 +56,8 @@
   {
    "term": "Alarm call",
    "meaning": "A call given when a predator or other danger is near.",
-   "example": "Squirrels give a sharp 'chip-chip' alarm call when a cat walks under their tree.",
-   "art": "A striped palm squirrel flat on a branch, tail flicking, calling down at a cat."
+   "example": "Meerkats give different alarm calls for a hawk, a jackal and a snake.",
+   "art": "A meerkat standing tall on guard, calling, with others looking up."
   },
   {
    "term": "Referential call",
@@ -50,20 +68,26 @@
   {
    "term": "Playback experiment",
    "meaning": "A test where scientists play a recorded call through a speaker and watch what the listeners do.",
-   "example": "Scientists played a snake alarm call and watched whether tits searched the tree trunk.",
+   "example": "Scientists played the snake call to tits and watched whether they inspected a stick pulled along like a snake.",
    "art": "A small speaker hidden at the foot of a tree, with a scientist watching through binoculars from far away."
   },
   {
-   "term": "Recruitment call",
-   "meaning": "A call that asks others to come to the caller.",
-   "example": "A Japanese tit's 'D' call makes other tits fly towards her.",
-   "art": "A tit calling from a branch while three tits fly in towards her."
+   "term": "Blind test",
+   "meaning": "A test where the person who records the results does not know which version was used.",
+   "example": "The watcher saw silent clips and did not know whether the clap or the whistle came first.",
+   "art": "A girl watching a silent phone clip while a coin and a list lie face down beside her."
   },
   {
-   "term": "Mobbing",
-   "meaning": "When a group of small animals gathers round a predator and calls loudly to drive the predator away.",
-   "example": "Babblers mob a snake by hopping round her and scolding together.",
-   "art": "Five jungle babblers hopping round a rat snake on the ground, beaks open."
+   "term": "Urgent",
+   "meaning": "Needing quick action, because the danger is close.",
+   "example": "A meerkat's call turns harsh and fast when a predator is close, and the group runs faster.",
+   "art": "A meerkat group running to a burrow."
+  },
+  {
+   "term": "Mob",
+   "meaning": "To gather round a predator and call loudly to drive her away.",
+   "example": "Southern pied babblers gather round a predator on the ground, scanning, ready to mob.",
+   "art": "Several babblers on the ground round a snake."
   },
   {
    "term": "Call combination",
@@ -78,15 +102,9 @@
    "art": "Three word cards in two rows, the same cards in a different order."
   },
   {
-   "term": "Compositional",
-   "meaning": "Built from parts, so the meaning of the whole comes from the meanings of the parts.",
-   "example": "'Blue sky' means a sky that is blue, so the phrase is compositional.",
-   "art": "A blue paint splash plus a sky with clouds, joined by a plus sign."
-  },
-  {
    "term": "Vocal label",
    "meaning": "A call that stands for one particular individual, much like a name.",
-   "example": "A marmoset gives a slightly different call when she calls to each member of her family.",
+   "example": "The fine detail of a marmoset's 'phee' call depends on which marmoset she is calling.",
    "art": "A small marmoset with white ear tufts calling towards another marmoset on a branch."
   },
   {
@@ -96,15 +114,45 @@
    "art": "Two dolphins underwater, with a wavy line between them showing a whistle."
   },
   {
+   "term": "Radar",
+   "meaning": "A machine that finds where things are by bouncing radio waves off them.",
+   "example": "Scientists followed bees by radar to see where they flew after a dance.",
+   "art": "A small radar dish beside a field of flowers."
+  },
+  {
+   "term": "Waggle dance",
+   "meaning": "The dance a honeybee does on the comb, with a shaking run that points to food and shows how far it is.",
+   "example": "A longer waggle tells the bees who follow that the flowers are farther away.",
+   "art": "A honeybee running a straight line on a comb while shaking her body, with two bees following."
+  },
+  {
+   "term": "Comb",
+   "meaning": "The wax shelves inside a hive where honeybees store food and raise young, and where they dance.",
+   "example": "A forager dances on the comb among her sisters, in the dark.",
+   "art": "A hanging honeycomb with a bee running a straight line across the comb."
+  },
+  {
    "term": "Coda",
-   "meaning": "A short pattern of clicks that a sperm whale makes, used when sperm whales meet and talk.",
+   "meaning": "A short burst of clicks, 3 to 20 of them, that sperm whales exchange when they meet.",
    "example": "A coda might be two slow clicks followed by three quick ones.",
    "art": "A sperm whale's square head with a row of dots showing clicks, some spaced out and some close together."
   },
   {
+   "term": "Rhythm",
+   "meaning": "The pattern of gaps between sounds.",
+   "example": "Knock-knock, pause, knock is a different rhythm from knock, pause, knock-knock.",
+   "art": "A row of dots with uneven gaps."
+  },
+  {
+   "term": "Tempo",
+   "meaning": "How fast a whole pattern of sounds goes.",
+   "example": "The same rhythm can be tapped quickly or slowly.",
+   "art": "Two rows of the same dots, one wider than the other."
+  },
+  {
    "term": "Clan",
-   "meaning": "A large group of sperm whales who share the same set of codas.",
-   "example": "The whales of one Caribbean clan use 21 main coda types.",
+   "meaning": "A large group of sperm whale families who share some codas that other clans rarely use.",
+   "example": "A team found seven clans of sperm whales across the Pacific Ocean.",
    "art": "Several sperm whales swimming together in a loose line near the surface."
   },
   {
@@ -126,28 +174,16 @@
    "art": "A pile of letter tiles being arranged into new words."
   },
   {
-   "term": "Species",
-   "meaning": "A group of living beings who are alike and can have young together.",
-   "example": "Japanese tits and willow tits are two species that feed in the same flocks.",
-   "art": "Two small birds side by side on a twig, one with a black cap and white cheeks, one plainer and brown."
+   "term": "Sign language",
+   "meaning": "A language made with the hands, face and body, and seen rather than heard.",
+   "example": "Washoe, a chimpanzee, was taught American Sign Language.",
+   "art": "Two hands making a sign."
   },
   {
-   "term": "Waggle dance",
-   "meaning": "The dance a honeybee does on the comb, with a shaking run that points to food and shows how far it is.",
-   "example": "A longer waggle tells the bees who follow that the flowers are farther away.",
-   "art": "A honeybee running a straight line on a comb while shaking her body, with two bees following."
-  },
-  {
-   "term": "Lexigram",
-   "meaning": "A symbol on a board that stands for a word, used with apes such as Kanzi.",
-   "example": "Kanzi pointed to the lexigram for a food he wanted.",
-   "art": "A board with rows of small abstract symbols and a bonobo's hand pointing at one."
-  },
-  {
-   "term": "Blind test",
-   "meaning": "A test where the person who records the results does not know which version was used.",
-   "example": "The watcher saw silent clips and did not know whether the clap or the whistle came first.",
-   "art": "A girl watching a silent phone clip while a coin and a list lie face down beside her."
+   "term": "Recursion",
+   "meaning": "Putting a sentence inside a sentence, again and again, without end.",
+   "example": "'The girl who fed the cat saw the crow' has a sentence inside another.",
+   "art": "A small box drawn inside a larger box inside a larger box."
   }
  ],
  "explanations": [
@@ -918,7 +954,7 @@
        "They never change it"
       ],
       "a": 0,
-      "why": "Whales stretch or squeeze codas in time. Scientists called this rubato."
+      "why": "The timing of a coda can change, and partners often change it together."
      }
     },
     {
@@ -1053,18 +1089,18 @@
       },
       {
        "f": "In a lab, a marmoset gives a slightly different 'phee' call to each family member.",
-       "b": "Name. A marmoset family shares the labels, so the labels seem to be learned."
+       "b": "Name. A marmoset's 'phee' call changes in fine detail with the one being called."
       },
       {
        "f": "A sperm whale adds an extra click at the end of a coda.",
-       "b": "Mystery. Scientists call it an ornament, but nobody knows what it means."
+       "b": "Mystery. Whales sometimes add one extra click, but nobody knows what it means."
       },
       {
        "f": "A Campbell's monkey says 'krak' for a leopard, but 'krak-oo' for a wider kind of danger.",
        "b": "Mix. Adding 'oo' widens the meaning, like an ending on a word."
       },
       {
-       "f": "A pied babbler in southern Africa joins an alert call and a recruitment call when a ground predator is near.",
+       "f": "A southern pied babbler in southern Africa joins an alert call and a come-to-me call when a ground predator is near.",
        "b": "Mix. The group gathers round and mobs the predator."
       },
       {
@@ -1076,8 +1112,8 @@
        "b": "Mystery, in part. Identity codas seem to mark which clan a whale belongs to, but what a whale does on hearing another clan's coda is still to be tested."
       },
       {
-       "f": "A humpback whale sings a long song that changes over the years.",
-       "b": "Mystery. A song can spread from one group of whales to another, but nobody knows what it means."
+       "f": "A meerkat's alarm call gets harsher and faster as a hawk comes nearer.",
+       "b": "Word, with more. The kind of call tells what the danger is, and the harshness tells how urgent it is."
       },
       {
        "f": "In Kenya, an elephant answers a rumble first addressed to her, but not one addressed to another elephant.",
@@ -1088,20 +1124,20 @@
        "b": "Mix. Berthet and colleagues found three such combinations in 2025, and other scientists are re-checking the method."
       },
       {
-       "f": "A crow gives harsh calls when an owl roosts nearby by day.",
-       "b": "Word. Other crows come to mob the owl."
+       "f": "A willow tit's 'come here' call, tää, is understood by Japanese tits who feed beside them.",
+       "b": "Word, understood across kinds of bird. Japanese tits know what tää means."
       },
       {
-       "f": "A koel calls 'ku-oo' again and again in the breeding season, each call higher than the last.",
-       "b": "Mystery, in part. Males call to claim space and attract mates, but what each rise in pitch tells a listener is not well known."
+       "f": "A male chicken screams for a hawk overhead and clucks for a raccoon on the ground.",
+       "b": "Word. Each call tells listeners where the danger is, and hens act correctly on the call alone."
       },
       {
        "f": "A bonnet macaque in a southern Indian forest hears a sambar deer's alarm call and scans the surroundings.",
        "b": "Word, understood across species. Adult forest macaques knew the calls of langurs and sambar, but city macaques did not."
       },
       {
-       "f": "A prairie dog calls differently when a woman wears a blue shirt than when she wears a yellow one.",
-       "b": "Word, with detail. The call seems to carry a description of the predator."
+       "f": "A Japanese tit hears ABC-tää, a mix she has never heard before.",
+       "b": "Mix. Most tits scanned and came close, so they used the parts and their order."
       }
      ]
     }
@@ -1377,21 +1413,23 @@
      "t": "mcq",
      "p": "Which is a referential call?",
      "opts": [
-      "A cry that is just louder when the bird is scared",
+      "A cry that is just louder when a bird is scared",
       "A cat purring on a lap",
-      "A tit's call given only for snakes"
+      "A tit's call given only for snakes",
+      "A bird sitting still"
      ],
      "a": 2,
-     "why": "A referential call matches one kind of thing in the world. The snake call is given only for snakes.",
-     "outcome": 0
+     "why": "A referential call stands for one kind of thing in the world. The snake call is given only for snakes.",
+     "outcome": 1
     },
     {
      "t": "mcq",
-     "p": "What does a Japanese tit's 'D' call mean?",
+     "p": "What does a Japanese tit's 'D' call make other tits do?",
      "opts": [
-      "Come here",
-      "Look out",
-      "Food here"
+      "Fly towards the caller, which means 'come here'",
+      "Look out for danger",
+      "Fly away at once",
+      "Search for food"
      ],
      "a": 0,
      "why": "The D call makes other tits fly towards the caller, so it means 'come here'.",
@@ -1418,12 +1456,12 @@
      "p": "Match each word to its meaning.",
      "pairs": [
       [
-       "Coda",
-       "a sperm whale's click pattern"
+       "Sender",
+       "the animal who gives a signal"
       ],
       [
-       "Mobbing",
-       "small animals gathering to drive off a predator"
+       "Receiver",
+       "an animal who acts on a signal"
       ],
       [
        "Vocal label",
@@ -1474,7 +1512,7 @@
      ],
      "a": "as given",
      "why": "One-meaning calls point to a thing. Names point to one individual. Mixes join two calls.",
-     "outcome": 0
+     "outcome": 4
     },
     {
      "t": "write",
@@ -1499,25 +1537,37 @@
      "outcome": 1
     },
     {
-     "t": "count",
-     "p": "In the willow tit test, 12 of 14 tits came close to ABC-tää. How many did not come close?",
-     "a": "2",
-     "why": "14 take away 12 is 2.",
-     "outcome": 2
+     "t": "mcq",
+     "p": "A honeybee does a long waggle run on the comb. What does the length of the run tell her sisters?",
+     "opts": [
+      "How sweet the nectar is",
+      "How many flowers there are",
+      "What colour the flowers are",
+      "How far away the flowers are"
+     ],
+     "a": 3,
+     "why": "The direction of the run gives the direction of the food, and the length of the run gives the distance.",
+     "outcome": 3
     },
     {
      "t": "draw",
      "p": "Draw a sperm whale coda with 2 slow clicks and 3 fast clicks, as dots.",
      "a": "Two dots far apart, then three dots close together.",
      "why": "Spacing shows rhythm. Wide gaps are slow and close gaps are fast.",
-     "outcome": 2
+     "outcome": 4
     },
     {
-     "t": "odd",
-     "p": "Odd one out, and why? A dolphin's whistle, a marmoset's phee call, an elephant's rumble, a tit's snake call.",
-     "a": "The tit's snake call, because the call points to a kind of predator. The other three work like names.",
-     "why": "Three are labels for individuals. The snake call is about a thing.",
-     "outcome": 3
+     "t": "mcq",
+     "p": "Washoe, a chimpanzee, was taught signs. Which is true?",
+     "opts": [
+      "She learned only two signs",
+      "She used over 130 signs, and put some together",
+      "Scientists agree she made full sentences",
+      "She refused all signs from her teachers"
+     ],
+     "a": 1,
+     "why": "Washoe learned many signs. Whether she ever combined them by rules, as children do, is disputed.",
+     "outcome": 5
     },
     {
      "t": "label",
@@ -1534,40 +1584,35 @@
       "the watcher: records what the listener does"
      ],
      "why": "Every playback test has a sound source, a listener and a recorder.",
-     "outcome": 1
+     "outcome": 0
     },
     {
-     "t": "perspective",
-     "p": "Do Japanese tits have grammar?",
-     "views": [
-      {
-       "who": "One scientist",
-       "says": "Yes. They follow an order rule, and they read new combinations."
-      },
-      {
-       "who": "A linguist",
-       "says": "Not yet proven. One order rule is not the same as human grammar."
-      }
+     "t": "mcq",
+     "p": "Which is the best example of productivity, making new messages from known parts?",
+     "opts": [
+      "A dolphin answering her own whistle",
+      "A bee waggling straight up the comb",
+      "Tits understanding a mix they had never heard",
+      "A whale giving the same coda again"
      ],
-     "ask": "Which view do you lean towards, and what test would help decide?",
-     "a": "Answers vary. A strong answer picks a side and names a test, such as trying longer combinations.",
-     "why": "Both sides use the same facts but disagree about what grammar needs.",
-     "outcome": 5
+     "a": 2,
+     "why": "Productivity means making new messages from parts you already have and being understood.",
+     "outcome": 6
     },
     {
      "t": "write",
-     "p": "Name one feature of language that marmosets seem to share with people.",
+     "p": "In a playback test, why does the person who scores the film not know which call was played?",
      "lines": 2,
-     "a": "They use name-like calls for each other, which they learn from their family.",
-     "why": "Learned labels for individuals are one feature of language.",
-     "outcome": 3
+     "a": "So her hopes cannot bend the scoring. She cannot favour what she expects to see.",
+     "why": "A blind test keeps the record fair.",
+     "outcome": 7
     },
     {
      "t": "truefalse",
-     "p": "Scientists have found patterns in sperm whale codas, but not yet what the codas mean.",
+     "p": "Scientists can measure what a tit does after a call. They cannot yet say what hearing the call is like for her.",
      "a": true,
-     "why": "True. They have found patterns, such as rubato and ornament, but not meanings.",
-     "outcome": 5
+     "why": "True. Tests show what listeners do. There is no test yet for what it is like from the inside.",
+     "outcome": 7
     }
    ]
   },
@@ -1579,27 +1624,29 @@
    "items": [
     {
      "t": "mcq",
-     "p": "What is rubato in sperm whale codas?",
+     "p": "A coda is played faster, with the same rhythm. Which of its four features changed?",
      "opts": [
+      "The rhythm",
       "An extra click at the end",
-      "The number of clicks",
-      "Stretching or squeezing a coda in time"
+      "The tempo",
+      "The stretching to match a partner"
      ],
      "a": 2,
-     "why": "Rubato is a smooth change of timing as two whales match each other.",
-     "outcome": 2
+     "why": "Rhythm is the pattern of gaps. Tempo is how fast the whole coda goes.",
+     "outcome": 4
     },
     {
      "t": "mcq",
      "p": "Why do Campbell's monkeys add 'oo' to 'krak'?",
      "opts": [
-      "To widen the meaning to a wider kind of danger",
+      "To widen the meaning to almost any disturbance",
       "To make it louder",
-      "To make the call shorter"
+      "To make the call shorter",
+      "To call a mate"
      ],
      "a": 0,
-     "why": "'Krak' means leopard. 'Krak-oo' means a wider predator, a wider meaning.",
-     "outcome": 2
+     "why": "'Krak' is given for a leopard. 'Krak-oo' is given for almost any disturbance.",
+     "outcome": 1
     },
     {
      "t": "fill",
@@ -1608,23 +1655,27 @@
       "displacement"
      ],
      "why": "Displacement is one of Hockett's features of language.",
-     "outcome": 5
+     "outcome": 6
     },
     {
-     "t": "fill",
-     "p": "Making new messages from parts you already have is called ____.",
-     "a": [
-      "productivity"
+     "t": "mcq",
+     "p": "Tits understanding ABC-tää the first time they heard it shows which feature of language?",
+     "opts": [
+      "Displacement",
+      "Productivity",
+      "Being learned from others",
+      "Recursion"
      ],
-     "why": "Productivity lets you say things nobody has said before.",
-     "outcome": 5
+     "a": 1,
+     "why": "They made sense of a new message built from parts they knew.",
+     "outcome": 6
     },
     {
      "t": "truefalse",
-     "p": "In 2013 wild dolphins whistled back when they heard a copy of their own whistle.",
-     "a": true,
-     "why": "True. They did not answer whistles that were not their own.",
-     "outcome": 3
+     "p": "Kanzi, raised among people, understood many new spoken requests, so scientists now agree that he used grammar.",
+     "a": false,
+     "why": "False. Many requests can be carried out by knowing the words alone, so the question is still argued.",
+     "outcome": 5
     },
     {
      "t": "match",
@@ -1632,24 +1683,24 @@
      "pairs": [
       [
        "Prairie dog",
-       "calls describe a person's clothes"
+       "different calls for a hawk, a dog, a coyote and a person"
       ],
       [
        "Pied babbler",
-       "joins alert and come-here calls"
+       "joins an alert call and a come-to-me call"
       ],
       [
        "Bonobo",
-       "one call changes another's meaning"
+       "combinations where one call may change another"
       ],
       [
        "Sperm whale",
-       "codas built from features"
+       "codas built from rhythm, tempo, stretching and an extra click"
       ]
      ],
      "a": "pairs as given",
      "why": "Each animal adds a different piece to the picture.",
-     "outcome": 2
+     "outcome": 1
     },
     {
      "t": "write",
@@ -1675,17 +1726,18 @@
       "Find what D means alone",
       "Play ABC-D and D-ABC",
       "Play ABC-tää and tää-ABC",
-      "Publish that tits read the parts"
+      "Report that tits read the parts and the order"
      ],
      "why": "First the meanings, then the order test, then the new combination.",
      "outcome": 2
     },
     {
-     "t": "count",
-     "p": "Scientists studied about 23,000 codas from 23 places. About how many codas per place, on average?",
-     "a": "Roughly 1,000 codas",
-     "why": "23,000 divided by 23 is 1,000.",
-     "outcome": 2
+     "t": "write",
+     "p": "A honeybee's waggle run lasts 3 seconds, 40 degrees right of straight up. What does she tell her sisters?",
+     "lines": 2,
+     "a": "Fly 40 degrees to the right of the Sun, to flowers farther away than a short run would mean.",
+     "why": "The angle gives the direction and the length of the run gives the distance.",
+     "outcome": 3
     },
     {
      "t": "sort",
@@ -1714,14 +1766,14 @@
      ],
      "a": "as given",
      "why": "Playback tests are stronger, because the scientist controls what is heard.",
-     "outcome": 1
+     "outcome": 0
     },
     {
      "t": "draw",
      "p": "Draw a chart of a three-whistle code, with at least four messages.",
      "a": "Three whistle symbols, with arrows joining them into at least four messages, each labelled.",
      "why": "Joining sounds in order makes more messages than single sounds.",
-     "outcome": 4
+     "outcome": 1
     },
     {
      "t": "perspective",
@@ -1739,7 +1791,7 @@
      "ask": "What rules would make a whale playback test kind and fair?",
      "a": "Answers vary. Good rules include short tests, few repeats and stopping if the whales change course.",
      "why": "The question weighs what we learn against what the whales might lose.",
-     "outcome": 1
+     "outcome": 7
     },
     {
      "t": "label",
@@ -1747,28 +1799,29 @@
      "labels": [
       "rhythm",
       "tempo",
-      "ornament"
+      "extra click"
      ],
      "art": "A row of five dots with uneven gaps, an arrow under the whole row, and a sixth dot set apart at the end.",
      "a": [
       "rhythm: the pattern of gaps",
-      "tempo: how long the whole coda lasts",
-      "ornament: the extra click at the end"
+      "tempo: how fast the whole coda goes",
+      "extra click: one click added at the end"
      ],
-     "why": "Rhythm, tempo and ornament are three of the four coda features.",
-     "outcome": 2
+     "why": "Rhythm, tempo and the extra click are three of the four coda features.",
+     "outcome": 4
     },
     {
      "t": "mcq",
-     "p": "Which is the best evidence that a marmoset's label is learned?",
+     "p": "How could scientists show that a marmoset's name-like call is learned?",
      "opts": [
-      "Marmosets are small",
-      "Family members use similar labels for the same marmoset",
-      "Marmosets live in trees"
+      "Weigh the marmosets",
+      "Count the marmosets in a tree",
+      "Play the call to a dolphin",
+      "Watch a newcomer join a group and pick up the label"
      ],
-     "a": 1,
-     "why": "If labels were inborn, families would not share them. Shared labels suggest learning from each other.",
-     "outcome": 3
+     "a": 3,
+     "why": "If a newcomer picks up the group's label, it is learned. Nobody has shown this yet.",
+     "outcome": 4
     }
    ]
   },
@@ -1788,11 +1841,11 @@
     },
     {
      "t": "write",
-     "p": "Prairie dog calls differed for blue and yellow shirts, but not green and yellow. Why might that be?",
+     "p": "A meerkat's alarm call changes with the predator's kind and distance. What two things can a listener read?",
      "lines": 2,
-     "a": "Prairie dogs may not see green and yellow as very different colours, so their calls do not tell them apart.",
-     "why": "The scientists linked the result to what prairie dogs can see.",
-     "outcome": 0
+     "a": "What the danger is, and how urgent it is.",
+     "why": "The kind of call tells what, and its harshness tells how urgent.",
+     "outcome": 1
     },
     {
      "t": "perspective",
@@ -1810,39 +1863,40 @@
      "ask": "How could you tell the difference with a test?",
      "a": "Answers vary. A strong answer suggests checking what whales do after each version.",
      "why": "Nobody knows yet, which is why it is a good thinking question.",
-     "outcome": 5
+     "outcome": 4
     },
     {
      "t": "mcq",
-     "p": "A friend says 'birds don't have language because they can't talk about yesterday'. Which feature is she using?",
+     "p": "A friend says, 'Birds have no language because they cannot talk about yesterday.' Which feature is she using?",
      "opts": [
-      "Displacement",
       "Productivity",
-      "Mobbing"
+      "Displacement",
+      "Mobbing",
+      "Syntax"
      ],
-     "a": 0,
+     "a": 1,
      "why": "Talking about things not here or not now is displacement.",
-     "outcome": 5
+     "outcome": 6
     },
     {
      "t": "truefalse",
      "p": "If an animal has some features of language, scientists agree she has language.",
      "a": false,
      "why": "False. Scientists disagree about whether some features are enough.",
-     "outcome": 5
+     "outcome": 6
     },
     {
      "t": "fill",
-     "p": "Building a whole meaning from the meanings of its parts is called being ____.",
+     "p": "Rules about the order in which parts are joined are called ____.",
      "a": [
-      "compositional"
+      "syntax"
      ],
-     "why": "A compositional message gets its meaning from its parts and how they are joined.",
-     "outcome": 0
+     "why": "Syntax is a rule about order. The tits showed a simple form of it.",
+     "outcome": 2
     },
     {
      "t": "sort",
-     "p": "Sort each into a design feature of language.",
+     "p": "Sort each into a feature of language.",
      "cats": [
       "Displacement",
       "Productivity",
@@ -1858,17 +1912,17 @@
        "Productivity"
       ],
       [
-       "young sparrows copying adults' song",
+       "sperm whale calves learning their clan's codas",
        "Learned"
       ],
       [
-       "marmosets using the family's labels",
+       "two clans in one sea using different identity codas",
        "Learned"
       ]
      ],
      "a": "as given",
      "why": "Each example shows one of Hockett's features.",
-     "outcome": 5
+     "outcome": 6
     },
     {
      "t": "order",
@@ -1882,14 +1936,14 @@
       "Reveal the call and compare"
      ],
      "why": "The blind step comes before playing, and the reveal comes last.",
-     "outcome": 1
+     "outcome": 0
     },
     {
      "t": "count",
      "p": "In a home test, 6 of 8 listeners did both actions for CW. What fraction is that?",
      "a": "6/8, which is 3/4",
      "why": "6 out of 8 is the same as 3 out of 4.",
-     "outcome": 4
+     "outcome": 7
     },
     {
      "t": "draw",
@@ -1899,73 +1953,58 @@
      "outcome": 2
     },
     {
-     "t": "label",
-     "p": "Label the parts of this playback setup in the sea.",
-     "labels": [
-      "the boat",
-      "the underwater speaker",
-      "the tag on the whale"
+     "t": "mcq",
+     "p": "Why do some scientists doubt that Kanzi showed grammar?",
+     "opts": [
+      "Kanzi refused every request",
+      "Kanzi was too old for the test",
+      "A child took the test as well",
+      "Many requests can be done by knowing the words alone"
      ],
-     "art": "A small boat with a cable to a speaker underwater, and a whale with a small suction-cup tag on her back.",
-     "a": [
-      "the boat: where scientists listen and record",
-      "the underwater speaker: plays the sound",
-      "the tag on the whale: records what the whale hears and does"
-     ],
-     "why": "Tags and speakers let whale scientists run playback tests at sea.",
-     "outcome": 1
-    },
-    {
-     "t": "match",
-     "p": "Match each finding to its year.",
-     "pairs": [
-      [
-       "Prairie dogs describe individual people",
-       "1991"
-      ],
-      [
-       "Dolphins answer their own whistles",
-       "2013"
-      ],
-      [
-       "Tits read the order ABC-D",
-       "2016"
-      ],
-      [
-       "Bonobos change meanings by combining",
-       "2025"
-      ]
-     ],
-     "a": "pairs as given",
-     "why": "Scientists have been adding pieces for more than 30 years.",
-     "outcome": 1
+     "a": 3,
+     "why": "Pine needles can go in a fridge, and a fridge cannot go in pine needles. Word knowledge alone can do many requests.",
+     "outcome": 5
     },
     {
      "t": "write",
-     "p": "Why might a small bird need order rules, when one call could mean 'come and mob'?",
-     "lines": 2,
-     "a": "With order rules, a few calls can make many messages, so the bird needs fewer separate calls to learn and remember.",
-     "why": "Combining saves calls, the way letters save us from needing a new symbol for every word.",
-     "outcome": 5
+     "p": "How did radar settle the argument about whether bees use the dance?",
+     "lines": 3,
+     "a": "Bees who had followed a dance flew the danced direction and distance. Bees carried sideways before release flew the same course and missed the feeder, which smell could not explain.",
+     "why": "Radar showed that the dance is read, and that smell alone is not the answer.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Which of these can science measure about a call?",
+     "opts": [
+      "What listeners do after it",
+      "What the call feels like to the caller",
+      "Whether the caller is happy",
+      "What picture the caller sees"
+     ],
+     "a": 0,
+     "why": "Scientists can measure the call, its order and the response. They have no test yet for what a call is like from the inside.",
+     "outcome": 7
     },
     {
      "t": "mcq",
      "p": "Which test would best show that a dolphin uses a whistle to talk about a dolphin who is not there?",
      "opts": [
-      "Play her own whistle",
+      "Play her own whistle back",
       "Count her whistles",
-      "See if she gives another dolphin's whistle when that dolphin is missing"
+      "See if she calls an absent dolphin",
+      "Play her a longer whistle"
      ],
      "a": 2,
-     "why": "Using a name when that dolphin is absent would show displacement.",
-     "outcome": 3
+     "why": "Using a name when that dolphin is absent would show displacement. Nobody has shown this yet.",
+     "outcome": 4
     },
     {
      "t": "odd",
-     "p": "Odd one out, and why? Rubato, ornament, rhythm, mobbing.",
-     "a": "Mobbing, because it is a group behaviour. The other three are features of sperm whale codas.",
-     "why": "Rubato, ornament and rhythm describe how a coda is built.",
-     "outcome": 2
+     "p": "Which is the odd one out? Rhythm, tempo, syntax, extra click.",
+     "a": "Syntax, because it is a rule about order. The other three are ways a sperm whale coda can differ.",
+     "why": "Rhythm, tempo and the extra click describe how a coda is built.",
+     "outcome": 4
     }
    ]
   }
@@ -1973,171 +2012,158 @@
  "quiz": [
   {
    "t": "mcq",
-   "p": "What does a referential call do?",
+   "p": "A crow caws and four other crows fly to her. What is the caw, and who are the four?",
    "opts": [
-    "Shows how loud an animal can be",
-    "Calls a mate",
-    "Points to one kind of thing in the world",
-    "Copies another animal's voice"
+    "A receiver, and senders",
+    "A signal, and receivers",
+    "A playback, and senders",
+    "A sender, and signals"
    ],
-   "a": 2,
-   "why": "A referential call matches one kind of thing, such as a snake.",
+   "a": 1,
+   "why": "The caw is a signal. The crow who gives the caw is the sender. The crows who act on the caw are the receivers.",
    "outcome": 0
   },
   {
    "t": "mcq",
-   "p": "Japanese tits heard 'look out, come here'. What did they do?",
+   "p": "A scientist records a hen's call, plays the recording from a hidden speaker and films the listeners. What does she find out?",
    "opts": [
-    "Looked around and came closer",
-    "Only looked around",
-    "Flew away at once",
-    "Only came closer, without looking"
-   ],
-   "a": 0,
-   "why": "They did both, which is what ABC-D asks.",
-   "outcome": 2
-  },
-  {
-   "t": "mcq",
-   "p": "Why was ABC-tää a strong test?",
-   "opts": [
-    "It was very loud",
-    "It was played at night",
-    "It was recorded from the same tit species",
-    "The tits had never heard that mix, so it could not be a learned whole sound"
+    "How loud the speaker can be",
+    "What the calling hen is feeling",
+    "Which listener is oldest",
+    "What the call means to the listeners, from what they do"
    ],
    "a": 3,
-   "why": "A new combination cannot have been learned as a whole sound.",
-   "outcome": 2
+   "why": "In a playback experiment, what listeners do shows what a call means to them.",
+   "outcome": 0
   },
   {
    "t": "mcq",
-   "p": "In a playback experiment, what do scientists measure?",
+   "p": "Male chickens scream for a hawk overhead. Hens who only hear the scream run for cover. What kind of call is it?",
    "opts": [
-    "The weather",
-    "What listeners do after the sound",
-    "The size of the speaker",
-    "How many speakers there are"
+    "A referential call, which stands for one kind of danger",
+    "A name for one hen",
+    "A call that only shows how loud a chicken can be",
+    "A call joined from two parts"
    ],
-   "a": 1,
-   "why": "The meaning of a call is judged from listeners' responses.",
+   "a": 0,
+   "why": "The scream is given for a hawk, and listeners act on it as if a hawk were there. That is a referential call.",
    "outcome": 1
   },
   {
    "t": "mcq",
-   "p": "What do marmosets use their phee calls for, according to the 2024 study?",
+   "p": "Which one is two calls joined to make a new message?",
    "opts": [
-    "To label particular family members",
-    "To find fruit",
-    "To warn of rain",
-    "To warn of snakes"
-   ],
-   "a": 0,
-   "why": "Marmosets used phee calls to address particular individuals.",
-   "outcome": 3
-  },
-  {
-   "t": "mcq",
-   "p": "A dolphin's signature whistle is...",
-   "opts": [
-    "the same for all dolphins",
-    "only made by mothers",
-    "a sound only heard at night",
-    "developed by each dolphin when young"
-   ],
-   "a": 3,
-   "why": "Each dolphin develops her own whistle.",
-   "outcome": 3
-  },
-  {
-   "t": "mcq",
-   "p": "What did scientists find in sperm whale codas in 2024?",
-   "opts": [
-    "Their exact meanings",
-    "That codas are random",
-    "Features that combine, like rubato and ornament",
-    "How many whales live in the sea"
+    "A chicken's scream for a hawk",
+    "A dolphin's signature whistle",
+    "A tit's ABC-D, 'look out' then 'come here'",
+    "A meerkat's call for a snake"
    ],
    "a": 2,
-   "why": "They found combinable features, but not meanings.",
+   "why": "ABC is a 'look out' call and D is a 'come here' call. Joined, the pair asks tits to do both.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Japanese tits scan and fly closer to ABC-D. To D-ABC they do little. What does this show?",
+   "opts": [
+    "Tits dislike the call D",
+    "Tits cannot hear the call ABC",
+    "The speaker was too far away",
+    "The order of the two calls matters to the tits"
+   ],
+   "a": 3,
+   "why": "The same two sounds in the swapped order did not work. A rule about order is called syntax.",
    "outcome": 2
   },
   {
    "t": "mcq",
-   "p": "In the Two-Call Code Test, why toss a coin to choose the order?",
+   "p": "Why did Suzuki mix a willow tit's call, tää, with ABC?",
    "opts": [
-    "To make it quicker",
-    "So the choice is fair and not picked by us",
-    "Because coins are noisy",
-    "To give the winner a prize"
+    "Willow tits are louder than Japanese tits",
+    "The mix was new, so the tits could not know it whole",
+    "The recording was cheaper to make",
+    "To frighten the tits away"
    ],
    "a": 1,
-   "why": "A coin toss stops us from choosing what we hope to see.",
+   "why": "A combination never heard before cannot have been learned as one whole sound. The tits must have used the parts and the order.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Two bees both waggle straight up the comb. Bee A's run lasts 1 second, and Bee B's lasts 3. What differs?",
+   "opts": [
+    "Bee B's flowers are farther, in the same direction",
+    "Bee B's flowers are in another direction",
+    "Bee A's flowers are farther away",
+    "Nothing, because both runs mean the same"
+   ],
+   "a": 0,
+   "why": "The direction of the run gives the direction of the food. The length of the run gives the distance.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A dolphin whistles back to a copy of her own whistle, but not to other dolphins' whistles. What does this suggest?",
+   "opts": [
+    "All dolphins share one whistle",
+    "Dolphins only whistle at night",
+    "Her signature whistle works like a name for her",
+    "The speaker was playing words"
+   ],
+   "a": 2,
+   "why": "Each dolphin invents a whistle of her own in her first year. She answers it, as a person answers her name.",
    "outcome": 4
   },
   {
    "t": "mcq",
-   "p": "What is displacement?",
+   "p": "Sperm whale codas differ in rhythm, tempo, stretching and an extra click. What has been shown so far?",
    "opts": [
-    "Moving house",
-    "Calling loudly",
-    "Making a new call by joining two",
-    "Talking about things not here or not now"
+    "Each coda means 'food'",
+    "Codas are built from combining features, but meanings are unknown",
+    "Codas are random clicks",
+    "Whales speak a language like Tamil"
    ],
-   "a": 3,
-   "why": "A bee's dance about far-off flowers is one example.",
-   "outcome": 6
+   "a": 1,
+   "why": "The team found structure. Nobody yet knows what a single coda means.",
+   "outcome": 4
   },
   {
    "t": "mcq",
-   "p": "Which statement do most scientists agree with today?",
+   "p": "Nim, a chimpanzee taught signs, signed 'give orange me give eat orange me eat orange'. What did Terrace conclude?",
    "opts": [
-    "Some animals join calls, but it is argued whether this is grammar",
-    "No animal joins calls",
-    "All animals have full language",
-    "Only birds join calls"
+    "Nim had made up long sentences",
+    "Nim refused to sign",
+    "Nim taught the signs to other chimpanzees",
+    "Nim mostly copied his teacher, and his strings added nothing new"
    ],
-   "a": 0,
-   "why": "The joining is agreed. Whether it is grammar is argued.",
+   "a": 3,
+   "why": "Terrace studied the videotapes frame by frame. A child's strings of words get longer and add new information. Nim's only got longer.",
    "outcome": 5
   },
   {
    "t": "mcq",
-   "p": "Prairie dogs gave different calls for blue and yellow shirts. What does this suggest?",
+   "p": "A bee's dance tells her sisters about flowers a kilometre away. Which feature of human language is this like?",
    "opts": [
-    "Prairie dogs like yellow",
-    "Shirts make hawks come",
-    "Their calls can carry a description of what a predator looks like",
-    "Prairie dogs cannot see colour at all"
+    "Displacement, talking about things that are not here",
+    "Productivity, making new messages",
+    "Recursion, nesting a sentence in a sentence",
+    "Dialect, a way of speaking one group shares"
    ],
-   "a": 2,
-   "why": "The calls seem to carry a description, though what the callers feel is not known.",
-   "outcome": 0
+   "a": 0,
+   "why": "Displacement means speaking of things that are not here and not now.",
+   "outcome": 6
   },
   {
    "t": "mcq",
-   "p": "One bird flew away after a recording was played once. Why is that not enough to say what the call means?",
+   "p": "In the Two-Call Code Test, the watcher scores silent clips and does not know the order played. Why?",
    "opts": [
-    "Recordings are too quiet to count",
-    "The bird might have flown anyway, so a different sound played the same way is needed to compare",
-    "Birds only react to sounds from people",
-    "Only birds that stay are counted"
-   ],
-   "a": 1,
-   "why": "A fair test needs repeats and a comparison sound.",
-   "outcome": 1
-  },
-  {
-   "t": "mcq",
-   "p": "A tit comes closer when she hears a call. Which statement does science support?",
-   "opts": [
-    "The tit is happy to see her flock",
-    "The tit has no inner life at all",
-    "The tit acts as if she understands the call, but what hearing it is like for her is not known",
-    "Tits feel exactly what people feel"
+    "So the test takes less time",
+    "So the listeners cannot hear the whistle",
+    "So her hopes cannot change what she writes",
+    "Because the clips are too short"
    ],
    "a": 2,
-   "why": "Tests show what listeners do. They cannot yet show what it is like.",
+   "why": "If she knew the order, she might count a small movement because she expects it. Not knowing keeps the record fair.",
    "outcome": 7
   }
  ],
@@ -2145,7 +2171,8 @@
   "Bird scientists use playback of alarm calls to count shy birds in forests, because birds answer recordings of their own kind.",
   "Farmers and airports play recorded alarm calls to scare birds away from crops and runways, but birds get used to them if they never change.",
   "Project CETI hopes its work will help protect sperm whales. It may show where they talk, so ships can keep away.",
-  "Teachers of deaf children and sign language scientists study how a small set of signs combine, the same question asked about animal calls."
+  "Teachers of deaf children and sign language scientists study how a small set of signs combine, the same question asked about animal calls.",
+  "Schools agree one or two clear signals, such as a bell or a whistle. Every child then knows at once what the signal means."
  ],
  "spotted": [
   {
@@ -2159,6 +2186,10 @@
   {
    "text": "Notice how a family uses short words that only they understand, like a pet name or a code for 'time to go'.",
    "art": "A grown-up at a door holding up two fingers, and two children grabbing their shoes."
+  },
+  {
+   "text": "Listen for a sound that makes every bird in a tree go quiet or fly off at once. Notice what happens next, and what the other birds seem to do with the news. Watch from a distance.",
+   "art": "Birds in a tree, some lifting off, with a child at a window."
   }
  ],
  "open_questions": [
@@ -2190,7 +2221,9 @@
  "ask_kids": [
   "What is a sound or word that only your family uses? What does it mean?",
   "If you could ask one animal what her call means, which animal and which call would you choose?",
-  "Have you ever understood something new that nobody taught you? How did you work it out?"
+  "Have you ever understood something new that nobody taught you? How did you work it out?",
+  "If every person at home had a name-like call, what would yours sound like?",
+  "Why can scientists say what a tit does after a call, but not what hearing the call is like for her?"
  ],
  "jokes": [
   {

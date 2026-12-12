@@ -28,7 +28,7 @@
 - **Red dwarf**: A small, cool, dim star with only a fraction of the Sun's mass. *e.g.* Proxima Centauri is a red dwarf. Nobody can see it without a telescope.
 - **Giant**: A star that has swelled to many times the Sun's width, and the biggest ones are called supergiants. *e.g.* Betelgeuse is a red supergiant, and Aldebaran is a giant.
 - **Nakshatra**: One of the 27 star patches of the Indian sky that the Moon passes through in a month. *e.g.* Ardra is the nakshatra of the red star Betelgeuse, and Rohini is the nakshatra of Aldebaran.
-- **Temperature of a star**: How hot the outside of a star is, which sets the colour of its light. *e.g.* A red star has a cooler surface than a blue-white star.
+- **Temperature**: How hot the outside of a star is, which sets the colour of its light. *e.g.* A red star has a cooler surface than a blue-white star.
 - **True brightness**: The light a star really gives out, counted in Suns, while how bright it looks also depends on its distance. *e.g.* Betelgeuse gives out about 1 lakh times as much light as the Sun.
 - **Hertzsprung-Russell diagram**: A graph of stars with colour along the bottom and true brightness up the side. *e.g.* The Star Lineup you plot is a small Hertzsprung-Russell diagram.
 - **Main sequence**: The slanting band on that graph where most stars spend most of their lives. *e.g.* The Sun sits in the middle of the main sequence.
@@ -470,7 +470,7 @@ Akhila looked at the band for a long time. She was thinking of the baby stars in
 - **question:** Does air get warmer when it is squeezed into a smaller space? A new star starts as gas squeezed by its own gravity.
 - **predict:** Pumping air into a firm tyre squeezes the air. Pumping with the outlet open does not squeeze it much. Which will warm the pump barrel more, and why do you think so?
 - **fair test:** The same pump is used, with 30 strokes at one stroke each second, and the barrel starts at room temperature each time. Only one thing changes: the outlet is joined to a firm tyre (the air is squeezed), or left open (the air flows out freely). The rubbing of the pump rod is the same in both. You do each round twice, in the order open, tyre, tyre, open, because one try can be a fluke.
-- **safety:** The pump barrel and hose end can get warm. Touch them lightly with one finger, and stop pumping if the barrel feels too warm. Never pump a tyre past the pressure printed on its side. Hold the hose firmly on the valve so it cannot whip loose, and keep your face away from the pump. Keep fingers clear of the moving handle. A grown-up checks the tyre.
+- **safety:** The pump barrel and hose end can get warm. Touch them lightly with one finger, and stop pumping if the barrel feels too warm. Never pump a tyre past the limit printed on its side. Hold the hose firmly on the valve so it cannot whip loose, and keep your face away from the pump. Keep fingers clear of the moving handle. A grown-up checks the tyre.
 - **record:** Fill in the table. Write how warm the barrel felt when the air was squeezed and when it was not. Then write what you think, what you saw and why. Last, write what this test cannot tell you. The pump shows that squeezing air warms it. It cannot show how hot a star's core gets. That number comes from calculations.
 - **results table:** Round | Outlet: open or joined to the tyre | Strokes | How warm the barrel feels near the outlet (0 no change, 1 slightly warm, 2 clearly warm)
 - **e2s1 (3 min)**  
@@ -681,7 +681,7 @@ Akhila looked at the band for a long time. She was thinking of the baby stars in
    **Answer:** ['32']. *Why:* It has 4 times the fuel and burns it 128 times as fast. So its life is 4 divided by 128, which is 1 over 32. Its life is one thirty-second of the Sun's 10 billion years, about 300 million years.
 3. (truefalse) A star twice as heavy as the Sun has twice the fuel, so it lives twice as long.  
    **Answer:** False. *Why:* False. It has twice the fuel but shines about 11 times as bright, so it uses its fuel up faster. Its life is about one fifth of the Sun's.
-4. (mcq) A white dwarf is as wide as the Earth. A neutron star holds more mass than the Sun in a ball 20 kilometres wide. Which is packed more tightly?  
+4. (mcq) A white dwarf is Earth-wide. A neutron star holds more mass in 20 kilometres. Which is packed more tightly?  
    Options: The white dwarf, because it is wider / They are packed equally / Neither, because both are empty / The neutron star, in a far smaller ball  
    **Answer:** The neutron star, in a far smaller ball. *Why:* A neutron star squeezes at least as much matter as the Sun into a ball the size of a city. The white dwarf holds about half the Sun's mass in a ball as wide as the Earth.
 5. (match) Match each atom to where it was made.  
@@ -786,7 +786,7 @@ Akhila looked at the band for a long time. She was thinking of the baby stars in
    Options: Infrared is brighter than visible light / The middle makes only infrared / Dust glows in infrared only / Infrared passes through dust that blocks visible light  
    **Answer:** Infrared passes through dust that blocks visible light. *Why:* Dust grains take in and bounce away visible light, so the middle is hidden. Infrared has a longer wave and passes through the dust.
 12. (mcq) Two galaxies pass through each other. Why do almost no stars hit one another?  
-   Options: Stars are tiny compared with the gaps between them / Stars push each other away / Gravity makes stars bounce off / Galaxies stop before they meet  
+   Options: Stars push each other away / Stars are tiny compared with the gaps between them / Gravity makes stars bounce off / Galaxies stop before they meet  
    **Answer:** Stars are tiny compared with the gaps between them. *Why:* If the Sun were a marble in Chennai, the nearest star would be another marble in Bengaluru. Most of a galaxy is empty space, so stars rarely meet.
 
 ## Applications

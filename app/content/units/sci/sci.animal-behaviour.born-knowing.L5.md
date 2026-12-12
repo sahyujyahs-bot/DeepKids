@@ -29,7 +29,7 @@
 - **Generation**: One step in a family line, from parents to their young. *e.g.* Grandparents, parents and children are three generations.
 - **Ancestor**: A parent, grandparent or earlier relative far back in a family line. *e.g.* Your great-great-grandparents are ancestors of yours.
 - **Newborn**: A baby, or a young animal, in her first hours or days of life. *e.g.* A calf that stands within hours of being born is a newborn.
-- **Selective breeding**: People choosing which animals have young, so that more of the young show a trait the people want. *e.g.* A farmer who keeps only the calmest hens to have chicks is doing selective breeding.
+- **Selective breeding**: People choosing which non-human animals have young, so that more of the young show a trait the people want. *e.g.* A farmer who keeps only the calmest hens to have chicks is doing selective breeding.
 - **Tame**: Not afraid of people, and willing to stay near them. *e.g.* The silver foxes bred for calm came to wag their tails and seek people out.
 - **Starting guess**: A liking for some things over others that a newborn has before any experience, and that experience can change. *e.g.* A bee who has never visited a flower goes more readily to violet or blue.
 - **Womb**: The place inside a mother's body where a baby grows before birth. *e.g.* A baby in the womb can hear voices from the world outside.
