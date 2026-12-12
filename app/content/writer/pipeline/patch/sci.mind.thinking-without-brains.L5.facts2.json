@@ -1,0 +1,54 @@
+{
+ "unit": "sci.mind.thinking-without-brains.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "Fungal threads do not stop at their own edge. About eight in ten kinds of land plant have fungi living on or in their roots. One fungus can be joined to several trees at once, so the trees are linked through the fungus. In 1997 the Canadian forester Suzanne Simard fed marked carbon to paper birch trees. Some of the marked carbon later turned up in Douglas fir trees nearby. This became known as the 'wood wide web'. It grew into popular claims that mother trees feed their young and warn their neighbours. In 2023 Justine Karst and two other ecologists went through the published studies. They found that the links are real. They also found that the evidence for trees sharing food in useful amounts, or sending warnings, in real forests is thin so far."
+  },
+  {
+   "op": "set",
+   "path": "terms.24.example",
+   "value": "About eight in ten kinds of land plant have fungus partners on or in their roots."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.0",
+   "value": "In a second test by Dussutour's team, the unwelcome substance was salt. A slime mould who had learned to ignore salt was joined to one who had not. After about three hours joined, the new one ignored it too."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.1",
+   "value": "Slime moulds who had learned to ignore salt, and were then dried into a crust for a month, still ignored salt when woken."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "The question in this lesson is not new. Long before microscopes, thinkers sorted living beings by their senses. The Tolkappiyam, an old Tamil grammar that most scholars date to more than 1,500 years ago, though the date is argued over, has a section that counts senses. Grass and trees know by touch. Snails add taste. Ants add smell. Crabs and bees add sight. Larger animals add hearing, and people add mind. Jain teachers went further. The Tattvartha Sutra says every living being has a soul with awareness, and that plants are beings with one sense, touch. Jains therefore take care not to harm plants more than they must. In Greece, Aristotle, about 350 BCE, gave plants only the powers to feed and grow, and kept sensing for animals and reasoning for people. His ladder shaped European science for about two thousand years."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.0",
+   "value": "The maze had several possible routes between the oat flakes, some shorter than others, and the slime mould usually ended up on a short one."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "E. coli length of about 2 thousandths of a millimetre and swimming speed of about 10 to 20 body lengths a second (not on the page read). Macnab and Koshland 1972: the paper was confirmed, the sudden-mixing detail was not.",
+    "Nakagaki 2000: the number of routes in the maze (the text now says 'several'). Tero 2010: the use of light for hills and sea (the 36 food points were confirmed).",
+    "Vogel and Dussutour 2016: the three-hour joining time (the paper says only that joining must last a certain time). Reid 2012 at the University of Sydney.",
+    "Toyota 2018: that the calcium signal reaches far leaves within minutes (the paper was confirmed, the timing is not in its summary).",
+    "Gagliano 2014: the drop height of about 15 centimetres (memory lasting a month and the failed 2020 repeat by Kasey Markel were confirmed).",
+    "Aitareya Upanishad chapter 3 listing beings born of sprouts. Chandogya Upanishad 6.11 on the tree. The Bhrigu and Bharadvaja dialogue in the Shanti Parva: needs a reader of the text (the pages tried would not open).",
+    "That yellow slime moulds are commonly seen on monsoon logs in Kerala, Karnataka and the Northeast.",
+    "Needs a home trial: that the Turned Sprout Test gives a visible bend within 24 to 48 hours at room temperatures from about 18 to 35 degrees Celsius, and that the Lean Log shoots lean within 3 to 4 days."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 21 confirmed, 3 corrected (root fungi are on about eight in ten kinds of land plant and not nine in ten; the joining test and the dried-crust test used salt and not the bitter chemical), 2 softened (the Tolkappiyam's date, the number of maze routes), 8 left."
+  }
+ ]
+}

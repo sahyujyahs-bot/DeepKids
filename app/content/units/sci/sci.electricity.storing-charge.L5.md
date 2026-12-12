@@ -42,7 +42,7 @@
 - **Polarity**: The matter of which leg is plus and which is minus. A capacitor with a stripe must have the striped leg joined to the minus side. *e.g.* Putting a capacitor in the wrong way round can ruin it.
 - **Battery**: Two or more cells joined together. The word was first used by Franklin for joined jars. *e.g.* Two pencil cells in a holder make a battery of 3 volts.
 - **Fair test**: A test in which one thing changes, everything else stays the same, and the test is repeated. *e.g.* In the Borrowed Glow Test only the charging time, the number of capacitors or the legs touched change.
-- **Condenser**: Alexandro Volta's old word for a capacitor, because it seemed to condense charge into a small space. *e.g.* An old radio manual may call a capacitor a condenser.
+- **Condenser**: Alessandro Volta's old word for a capacitor, because it seemed to condense charge into a small space. *e.g.* An old radio manual may call a capacitor a condenser.
 - **Microwave**: A kind of invisible light with a longer wave than visible light. Microwave ovens and phones use it. *e.g.* A phone talks to a mast using microwaves.
 - **Electromagnetic**: To do with electricity and magnetism together. Light is an electromagnetic wave. *e.g.* An electromagnetic wave carries light from the Sun.
 - **Atom**: A tiny piece of matter made of a nucleus with electrons round it. *e.g.* A copper wire is made of copper atoms with electrons that can move.
@@ -82,7 +82,7 @@ This is the surprise of the lesson. We say a jar or capacitor 'stores charge'. C
 ### A capacitor is a Leyden jar made flat, thin and rolled up · *defined*
 **Definition:** A capacitor is any two conductors separated by an insulator, made in order to hold separated charge. The two conductors are called plates.
 
-The jar's shape does not matter. What matters is two conductors close together and an insulator between. Engineers flattened the idea into two metal sheets with a very thin layer of insulator, and then rolled the sandwich into a small can or pressed it into a chip. That is a capacitor. In a circuit drawing its symbol is two short lines side by side with a gap. The gap is a true picture. No charge ever passes through a capacitor. Charge flows onto one plate and off the other, through the wires outside. The older name for the part was 'condenser', given by the Italian scientist Alessandro Volta in 1782. Some car mechanics and fan repairers in India still say condenser.
+The jar's shape does not matter. What matters is two conductors close together and an insulator between. Engineers flattened the idea into two metal sheets with a very thin layer of insulator, and then rolled the sandwich into a small can or pressed it into a chip. That is a capacitor. In a circuit drawing its symbol is two short lines side by side with a gap. The gap is a true picture. No charge ever passes through a capacitor. Charge flows onto one plate and off the other, through the wires outside. The older name for the part was 'condenser', from 'condensatore', the word the Italian scientist Alessandro Volta used for his device from about 1780 to 1782. Some car mechanics and fan repairers in India still say condenser.
 - e.g. The small can-shaped part you use in the investigation holds two long strips of aluminium foil, rolled up, with a layer of insulator between them far thinner than a thousandth of a millimetre.
 - e.g. A phone's circuit board carries hundreds of capacitors, many smaller than a grain of rice.
 - e.g. A ceiling fan has a capacitor that helps the motor start turning. It runs on mains electricity, so it is a job for an electrician only.
@@ -92,7 +92,7 @@ The jar's shape does not matter. What matters is two conductors close together a
 Some capacitors hold more than others at the same push. Three things decide it. First, the area of the plates. Larger plates have more room for charge. Second, the gap. With the plates closer together, the opposite charges attract each other more strongly and hold more in place. Third, the material in the gap, which the next card explains. The unit is the farad, named after the English scientist Michael Faraday. One farad is very large. A capacitor of one farad charged to one volt has about 6 billion billion electrons moved from one plate to the other. Most capacitors are measured in microfarads, which are millionths of a farad. Two capacitors joined side by side act as one with the plate areas added, so the capacitance adds too.
 - e.g. The capacitor in the investigation is marked 4700 µF. The sign µF means microfarads.
 - e.g. A Leyden jar the size of a jam jar has a capacitance of about one thousandth of a microfarad. Its glass is thick, so the gap is wide.
-- e.g. In 1746 Daniel Gralath in Gdansk joined several jars side by side to get a bigger shock. Franklin later called such a set a 'battery', borrowing the word for a row of cannons.
+- e.g. In 1746 Daniel Gralath in Gdansk joined two or three jars together to get a bigger shock. Franklin later called such a set a 'battery', borrowing the word for a row of cannons.
 ### The insulator in the gap helps: its molecules turn and stretch · *defined*
 **Definition:** A dielectric is the insulating material between the plates of a capacitor. A molecule is a group of atoms joined together.
 
@@ -122,7 +122,7 @@ Pulling charges apart takes work, and that work can be had back. How much? The f
 So is a capacitor a kind of cell? No. A cell holds its energy in chemicals. Giving it out means running a chemical reaction, and reactions take time. A capacitor holds its energy in separated charge that is already sitting on metal, straining to get back. Nothing has to react. So a capacitor can be emptied in a thousandth of a second, and filled as fast. The price is size. One pencil cell holds about 10,000 joules. An ordinary capacitor of the same size holds a few joules at most. A cell is a marathon runner and a capacitor is a sprinter. Engineers often use both together: a cell for the long supply, and a capacitor for sudden bursts.
 - e.g. A pencil cell could run a small torch bulb for several hours. It cannot deliver its energy in a single second however it is connected.
 - e.g. A special part called a supercapacitor can reach 3,000 farads. At 2.7 volts it holds about 11,000 joules, about the same as a pencil cell, and can take it in or give it out in seconds.
-- e.g. Some electric buses in Shanghai, China, have run on supercapacitors, recharging at bus stops in under a minute.
+- e.g. Some electric buses in Shanghai, China, have run on supercapacitors, topping up at bus stops in about half a minute to a couple of minutes.
 ### A camera flash fills slowly from the cells and empties in about a thousandth of a second · *defined*
 **Definition:** A flash tube is a glass tube of xenon gas that gives out a burst of white light when a large current is sent through the gas.
 
@@ -140,7 +140,7 @@ Because energy rises with the square of the voltage, a small capacitor at a few 
 ### A thundercloud and the ground make a capacitor many kilometres wide · *defined*
 **Definition:** Lightning is the breakdown of air between separated charges in a cloud, or between a cloud and the ground.
 
-The lessons on static electricity describe how charge is pulled apart inside a storm cloud. Look at the result with new eyes. The bottom of the cloud is one plate. The ground is the other. The air between is the insulator. It is a capacitor. Its plates are very far apart, so its capacitance is small for its size. But the voltage is enormous, around a hundred million volts, and energy goes with the square of the voltage. When the air can no longer stand the strain, it breaks down along a narrow path. That is lightning. One stroke lets go of roughly a billion joules. Nature's capacitor fills over many minutes and empties in a fraction of a second, as a camera flash does.
+The lessons on static electricity describe how charge is pulled apart inside a storm cloud. Look at the result with new eyes. The bottom of the cloud is one plate. The ground is the other. The air between is the insulator. It is a capacitor. Its plates are very far apart, so its capacitance is small for its size. But the voltage is enormous, perhaps a hundred million volts or more, and energy goes with the square of the voltage. When the air can no longer stand the strain, it breaks down along a narrow path. That is lightning. One stroke lets go of roughly a billion joules. Nature's capacitor fills over many minutes and empties in a fraction of a second, as a camera flash does.
 - e.g. Dry air breaks down when the voltage reaches about 3 million volts for each metre of gap.
 - e.g. The spark from a finger to a door handle in dry weather is the same breakdown across a gap of a millimetre or two.
 - e.g. A lightning conductor on a temple tower or a mobile tower gives the charge an easy path to the ground.
@@ -172,7 +172,7 @@ A phone is full of capacitors doing quieter jobs than a flash. Under the glass o
 ### Saving up and releasing quickly: restarting a heart, catching a bus's braking energy · *defined*
 **Definition:** A defibrillator is a medical machine that sends one short, strong pulse of current through a heart that has lost its rhythm.
 
-Wherever a lot of energy is needed for a very short time, engineers reach for a capacitor. A defibrillator charges a capacitor over a few seconds to about 150 to 360 joules. Trained helpers then release it across a person's chest in a few thousandths of a second. The pulse stops the heart's muddled signals so that its own rhythm can start again. Many airports, metro stations and large offices in India keep one on the wall. The same idea works in reverse on the road. When an electric bus or a metro train brakes, its motors act as generators for a few seconds. A battery cannot take in energy that fast. A bank of supercapacitors can, and it gives the energy back when the vehicle starts moving again.
+Wherever a lot of energy is needed for a very short time, engineers reach for a capacitor. A defibrillator charges a capacitor over a few seconds to about 150 to 360 joules. Trained helpers then release it across a person's chest in about a hundredth of a second. The pulse stops the heart's muddled signals so that its own rhythm can start again. Many airports, metro stations and large offices in India keep one on the wall. The same idea works in reverse on the road. When an electric bus or a metro train brakes, its motors act as generators for a few seconds. A battery cannot take in energy that fast. A bank of supercapacitors can, and it gives the energy back when the vehicle starts moving again.
 - e.g. A defibrillator's energy is thousands of times that of the capacitor in the Borrowed Glow Test. It is used only by trained people or under the machine's own spoken instructions.
 - e.g. Camera flashes, some lasers and some spot welders all work from a charged capacitor.
 - e.g. Some bicycle lamps keep glowing for a short time after the rider stops, using a small capacitor.
@@ -189,7 +189,7 @@ A charged capacitor holds energy. Where exactly? One answer says it is in the ch
 ### What is charge? We know exactly what it does, and nobody knows what it is · *idea*
 **Definition:** Electric charge is known only by its effects: charged things push and pull on each other, and the total amount of charge never changes.
 
-This whole lesson has moved charge about without saying what charge is. Science has no final answer. We know that charge comes in two kinds. We know it comes in fixed lumps, and that every electron carries exactly the same amount. We know the total never changes. We can measure it to many decimal places. But why matter has this property at all, and why it comes in lumps of that size, is unknown. The word itself is very old. The Greek for amber is elektron, because rubbed amber picks up chaff, as Thales of Miletus is said to have noted about 600 BCE. Sanskrit has a similar name for amber, trinagrahi, 'the grass-catcher'. People named the effect long before anyone could explain it.
+This whole lesson has moved charge about without saying what charge is. Science has no final answer. We know that charge comes in two kinds. We know it comes in fixed lumps, and that every electron carries exactly the same amount. We know the total never changes. We can measure it to many decimal places. But why matter has this property at all, and why it comes in lumps of that size, is unknown. The word itself is very old. The Greek for amber is elektron, because rubbed amber picks up chaff, as Thales of Miletus is said to have noted about 600 BCE. Sanskrit dictionaries give a similar name, trinamani or trinagrahi, 'the grass-catching gem', for amber and for gems that behave like amber. People named the effect long before anyone could explain it.
 - e.g. A proton is about 1,836 times as heavy as an electron, yet their charges are equal and opposite as exactly as anyone can measure. Nobody knows why.
 - e.g. The idea that charge comes in lumps was confirmed by Robert Millikan and Harvey Fletcher in about 1909, by balancing tiny charged oil drops between two plates. Fletcher, a student who helped develop the method, was not a named author of the 1913 paper.
 - e.g. Ask what you would test: if charge were not exactly conserved, where would you look for the missing or extra bit?
@@ -197,7 +197,7 @@ This whole lesson has moved charge about without saying what charge is. Science 
 - **Theoretical physicists such as Paul Dirac, in 1931:** Dirac showed that if even one particle with a single magnetic pole exists anywhere, charge would have to come in lumps. No such particle has been found, so the reason for the lumps is still open.
 
 ## Mostly agreed
-- The Earth itself is one plate of a giant capacitor, and thunderstorms keep it charged. *How we know:* The ground carries a negative charge and a layer of the upper air, about 50 to 80 kilometres up, carries a positive one, with about 300,000 volts between them. Measurements from ships, balloons and mountain stations since the 1920s show that this voltage rises and falls each day in step with the world's thunderstorm activity.
+- The Earth itself is one plate of a giant capacitor, and thunderstorms keep it charged. *How we know:* The ground carries a negative charge and a layer of the upper air, about 50 to 80 kilometres up, carries a positive one, with about 300,000 to 400,000 volts between them. Measurements from ships, balloons and mountain stations since the 1920s show that this voltage rises and falls each day in step with the world's thunderstorm activity.
 - A capacitor slowly loses its charge even when nothing is connected to it. *How we know:* No insulator is perfect. A small leakage current passes through the insulator of every capacitor. Makers print the leakage on the data sheet, and a charged capacitor left on a shelf reads a lower voltage on a meter each day.
 - The first 'electric battery' was a row of Leyden jars, and a chemical cell took over the word later. *How we know:* Franklin used 'battery' in letters of 1749 for a set of charged glass plates or jars. Alessandro Volta's pile of metal discs, the first chemical source of steady current, was announced in 1800.
 
@@ -217,7 +217,7 @@ This whole lesson has moved charge about without saying what charge is. Science 
   Against: No wires or electroplated objects have been found with such jars. Most archaeologists think they held scrolls. A weak cell is also not a device for storing charge.
 - **Supercapacitors will replace batteries in vehicles.** (Some engineers and companies since the 2000s; *debated*)  
   For: Supercapacitors charge in seconds, last for hundreds of thousands of charges and work well in heat and cold.  
-  Against: Weight for weight they hold perhaps a twentieth of the energy of a modern battery, so a vehicle could not go far. Most engineers expect them to work beside batteries and not in place of them.
+  Against: Weight for weight they hold a twentieth or less of the energy of a modern battery, so a vehicle could not go far. Most engineers expect them to work beside batteries and not in place of them.
 
 ## Roots
 You have charged a capacitor and watched it light an LED with no cell in the loop. Now we ask what was really held in it, and what that says about your own living cells and about the world.
@@ -666,7 +666,7 @@ From the stage came one last beat of the drum.
 ## Applications
 - A camera flash charges a capacitor for a few seconds and releases it in a thousandth of a second. Ask a photographer to show you a flash, and notice the pause before it is ready again.
 - A defibrillator charges a capacitor over a few seconds and releases it across a person's chest. It is used only by trained helpers. Look for a defibrillator in a railway station or an airport.
-- Some buses use supercapacitors that recharge in seconds at a stop. Ask a grown-up whether there is such a bus or a metro train in your city, and what it does when it brakes.
+- Some buses use supercapacitors that recharge at a stop in a minute or two. Ask a grown-up whether there is such a bus or a metro train in your city, and what it does when it brakes.
 - Phones and computers use tiny capacitors in their screens and memory chips. Look at your phone's screen and notice that it responds to a finger and not to a plastic pen.
 - Living cells keep charges apart across their membranes, so every living being is full of capacitors. Look at a leaf or at your own hand and think about the billions of cells.
 - Ceiling fans and some mains appliances use large capacitors inside. Never open them. Call an electrician if a fan hums or stops, and ask them to explain what the part does.

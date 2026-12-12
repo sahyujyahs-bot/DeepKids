@@ -92,7 +92,7 @@
    "concept": "A capacitor is a Leyden jar made flat, thin and rolled up",
    "status": "defined",
    "definition": "A capacitor is any two conductors separated by an insulator, made in order to hold separated charge. The two conductors are called plates.",
-   "description": "The jar's shape does not matter. What matters is two conductors close together and an insulator between. Engineers flattened the idea into two metal sheets with a very thin layer of insulator, and then rolled the sandwich into a small can or pressed it into a chip. That is a capacitor. In a circuit drawing its symbol is two short lines side by side with a gap. The gap is a true picture. No charge ever passes through a capacitor. Charge flows onto one plate and off the other, through the wires outside. The older name for the part was 'condenser', given by the Italian scientist Alessandro Volta in 1782. Some car mechanics and fan repairers in India still say condenser.",
+   "description": "The jar's shape does not matter. What matters is two conductors close together and an insulator between. Engineers flattened the idea into two metal sheets with a very thin layer of insulator, and then rolled the sandwich into a small can or pressed it into a chip. That is a capacitor. In a circuit drawing its symbol is two short lines side by side with a gap. The gap is a true picture. No charge ever passes through a capacitor. Charge flows onto one plate and off the other, through the wires outside. The older name for the part was 'condenser', from 'condensatore', the word the Italian scientist Alessandro Volta used for his device from about 1780 to 1782. Some car mechanics and fan repairers in India still say condenser.",
    "examples": [
     "The small can-shaped part you use in the investigation holds two long strips of aluminium foil, rolled up, with a layer of insulator between them far thinner than a thousandth of a millimetre.",
     "A phone's circuit board carries hundreds of capacitors, many smaller than a grain of rice.",
@@ -111,7 +111,7 @@
    "examples": [
     "The capacitor in the investigation is marked 4700 µF. The sign µF means microfarads.",
     "A Leyden jar the size of a jam jar has a capacitance of about one thousandth of a microfarad. Its glass is thick, so the gap is wide.",
-    "In 1746 Daniel Gralath in Gdansk joined several jars side by side to get a bigger shock. Franklin later called such a set a 'battery', borrowing the word for a row of cannons."
+    "In 1746 Daniel Gralath in Gdansk joined two or three jars together to get a bigger shock. Franklin later called such a set a 'battery', borrowing the word for a row of cannons."
    ],
    "perspectives": [],
    "one_view": "Capacitance and the farad are definitions, and the effects of area and gap are measured and agreed.",
@@ -179,7 +179,7 @@
    "examples": [
     "A pencil cell could run a small torch bulb for several hours. It cannot deliver its energy in a single second however it is connected.",
     "A special part called a supercapacitor can reach 3,000 farads. At 2.7 volts it holds about 11,000 joules, about the same as a pencil cell, and can take it in or give it out in seconds.",
-    "Some electric buses in Shanghai, China, have run on supercapacitors, recharging at bus stops in under a minute."
+    "Some electric buses in Shanghai, China, have run on supercapacitors, topping up at bus stops in about half a minute to a couple of minutes."
    ],
    "perspectives": [],
    "one_view": "These are measured properties of cells and capacitors.",
@@ -220,7 +220,7 @@
    "concept": "A thundercloud and the ground make a capacitor many kilometres wide",
    "status": "defined",
    "definition": "Lightning is the breakdown of air between separated charges in a cloud, or between a cloud and the ground.",
-   "description": "The lessons on static electricity describe how charge is pulled apart inside a storm cloud. Look at the result with new eyes. The bottom of the cloud is one plate. The ground is the other. The air between is the insulator. It is a capacitor. Its plates are very far apart, so its capacitance is small for its size. But the voltage is enormous, around a hundred million volts, and energy goes with the square of the voltage. When the air can no longer stand the strain, it breaks down along a narrow path. That is lightning. One stroke lets go of roughly a billion joules. Nature's capacitor fills over many minutes and empties in a fraction of a second, as a camera flash does.",
+   "description": "The lessons on static electricity describe how charge is pulled apart inside a storm cloud. Look at the result with new eyes. The bottom of the cloud is one plate. The ground is the other. The air between is the insulator. It is a capacitor. Its plates are very far apart, so its capacitance is small for its size. But the voltage is enormous, perhaps a hundred million volts or more, and energy goes with the square of the voltage. When the air can no longer stand the strain, it breaks down along a narrow path. That is lightning. One stroke lets go of roughly a billion joules. Nature's capacitor fills over many minutes and empties in a fraction of a second, as a camera flash does.",
    "examples": [
     "Dry air breaks down when the voltage reaches about 3 million volts for each metre of gap.",
     "The spark from a finger to a door handle in dry weather is the same breakdown across a gap of a millimetre or two.",
@@ -296,7 +296,7 @@
    "concept": "Saving up and releasing quickly: restarting a heart, catching a bus's braking energy",
    "status": "defined",
    "definition": "A defibrillator is a medical machine that sends one short, strong pulse of current through a heart that has lost its rhythm.",
-   "description": "Wherever a lot of energy is needed for a very short time, engineers reach for a capacitor. A defibrillator charges a capacitor over a few seconds to about 150 to 360 joules. Trained helpers then release it across a person's chest in a few thousandths of a second. The pulse stops the heart's muddled signals so that its own rhythm can start again. Many airports, metro stations and large offices in India keep one on the wall. The same idea works in reverse on the road. When an electric bus or a metro train brakes, its motors act as generators for a few seconds. A battery cannot take in energy that fast. A bank of supercapacitors can, and it gives the energy back when the vehicle starts moving again.",
+   "description": "Wherever a lot of energy is needed for a very short time, engineers reach for a capacitor. A defibrillator charges a capacitor over a few seconds to about 150 to 360 joules. Trained helpers then release it across a person's chest in about a hundredth of a second. The pulse stops the heart's muddled signals so that its own rhythm can start again. Many airports, metro stations and large offices in India keep one on the wall. The same idea works in reverse on the road. When an electric bus or a metro train brakes, its motors act as generators for a few seconds. A battery cannot take in energy that fast. A bank of supercapacitors can, and it gives the energy back when the vehicle starts moving again.",
    "examples": [
     "A defibrillator's energy is thousands of times that of the capacitor in the Borrowed Glow Test. It is used only by trained people or under the machine's own spoken instructions.",
     "Camera flashes, some lasers and some spot welders all work from a charged capacitor.",
@@ -338,7 +338,7 @@
    "concept": "What is charge? We know exactly what it does, and nobody knows what it is",
    "status": "idea",
    "definition": "Electric charge is known only by its effects: charged things push and pull on each other, and the total amount of charge never changes.",
-   "description": "This whole lesson has moved charge about without saying what charge is. Science has no final answer. We know that charge comes in two kinds. We know it comes in fixed lumps, and that every electron carries exactly the same amount. We know the total never changes. We can measure it to many decimal places. But why matter has this property at all, and why it comes in lumps of that size, is unknown. The word itself is very old. The Greek for amber is elektron, because rubbed amber picks up chaff, as Thales of Miletus is said to have noted about 600 BCE. Sanskrit has a similar name for amber, trinagrahi, 'the grass-catcher'. People named the effect long before anyone could explain it.",
+   "description": "This whole lesson has moved charge about without saying what charge is. Science has no final answer. We know that charge comes in two kinds. We know it comes in fixed lumps, and that every electron carries exactly the same amount. We know the total never changes. We can measure it to many decimal places. But why matter has this property at all, and why it comes in lumps of that size, is unknown. The word itself is very old. The Greek for amber is elektron, because rubbed amber picks up chaff, as Thales of Miletus is said to have noted about 600 BCE. Sanskrit dictionaries give a similar name, trinamani or trinagrahi, 'the grass-catching gem', for amber and for gems that behave like amber. People named the effect long before anyone could explain it.",
    "examples": [
     "A proton is about 1,836 times as heavy as an electron, yet their charges are equal and opposite as exactly as anyone can measure. Nobody knows why.",
     "The idea that charge comes in lumps was confirmed by Robert Millikan and Harvey Fletcher in about 1909, by balancing tiny charged oil drops between two plates. Fletcher, a student who helped develop the method, was not a named author of the 1913 paper.",
@@ -361,7 +361,7 @@
  "agreed": [
   {
    "text": "The Earth itself is one plate of a giant capacitor, and thunderstorms keep it charged.",
-   "evidence": "The ground carries a negative charge and a layer of the upper air, about 50 to 80 kilometres up, carries a positive one, with about 300,000 volts between them. Measurements from ships, balloons and mountain stations since the 1920s show that this voltage rises and falls each day in step with the world's thunderstorm activity."
+   "evidence": "The ground carries a negative charge and a layer of the upper air, about 50 to 80 kilometres up, carries a positive one, with about 300,000 to 400,000 volts between them. Measurements from ships, balloons and mountain stations since the 1920s show that this voltage rises and falls each day in step with the world's thunderstorm activity."
   },
   {
    "text": "A capacitor slowly loses its charge even when nothing is connected to it.",
@@ -401,7 +401,7 @@
    "claim": "Supercapacitors will replace batteries in vehicles.",
    "who": "Some engineers and companies since the 2000s",
    "for": "Supercapacitors charge in seconds, last for hundreds of thousands of charges and work well in heat and cold.",
-   "against": "Weight for weight they hold perhaps a twentieth of the energy of a modern battery, so a vehicle could not go far. Most engineers expect them to work beside batteries and not in place of them.",
+   "against": "Weight for weight they hold a twentieth or less of the energy of a modern battery, so a vehicle could not go far. Most engineers expect them to work beside batteries and not in place of them.",
    "status": "debated",
    "context": "A live engineering argument in which the answer depends on what the vehicle has to do."
   }
@@ -602,22 +602,20 @@
   ]
  },
  "playtest": {
-  "note": "The hands-on parts are written on paper and not yet tried at home. The glow times in the Borrowed Glow Test and the challenge are calculated and have not been tried. For a typical red LED, 3 volts and a 1,000 ohm resistor, a calculation gives a glow of about 10 to 20 seconds for one 4,700 microfarad capacitor, depending on how dim a glow you can still see, and about twice that for two. With 330, 1,000 and 2,200 ohms the calculated glows are about 8, 14 and 20 seconds for one capacitor. Real times depend on the LED, the cells and the room, so the times must be checked at home. Check also that the charging time makes no difference. Energy figures were computed from half times capacitance times voltage squared: 0.021 joules at 3 volts, 5.4 joules for 120 microfarads at 300 volts. The story was trimmed to about 715 words. Only two pencil cells are used. Nothing is connected to the mains, no device is opened, no flash or fan capacitor is touched and no Leyden jar is built. Fact check 12 Dec 2026: 29 items checked. 10 were fine or recomputed by program (electron counts, energy figures, glow times for a model red LED, quiz keys), 3 were confirmed by sources (Kleist's date and Cunaeus as a lawyer, Nollet's 180 soldiers, Shanghai bus recharge), 8 were corrected or softened (insulator thickness, defibrillator comparison, ordinary versus super capacitors, Edgerton, Fletcher, Shanghai buses, bicycle lamp, project glow times that did not match the maths card), none removed, and 8 could not be settled today and stay listed.",
+  "note": "The hands-on parts are written on paper and not yet tried at home. The glow times in the Borrowed Glow Test and the challenge are calculated and have not been tried. For a typical red LED, 3 volts and a 1,000 ohm resistor, a calculation gives a glow of about 10 to 20 seconds for one 4,700 microfarad capacitor, depending on how dim a glow you can still see, and about twice that for two. With 330, 1,000 and 2,200 ohms the calculated glows are about 8, 14 and 20 seconds for one capacitor. Real times depend on the LED, the cells and the room, so the times must be checked at home. Check also that the charging time makes no difference. Energy figures were computed from half times capacitance times voltage squared: 0.021 joules at 3 volts, 5.4 joules for 120 microfarads at 300 volts. The story was trimmed to about 715 words. Only two pencil cells are used. Nothing is connected to the mains, no device is opened, no flash or fan capacitor is touched and no Leyden jar is built. Fact check 12 Dec 2026: 29 items checked. 10 were fine or recomputed by program (electron counts, energy figures, glow times for a model red LED, quiz keys), 3 were confirmed by sources (Kleist's date and Cunaeus as a lawyer, Nollet's 180 soldiers, Shanghai bus recharge), 8 were corrected or softened (insulator thickness, defibrillator comparison, ordinary versus super capacitors, Edgerton, Fletcher, Shanghai buses, bicycle lamp, project glow times that did not match the maths card), none removed, and 8 could not be settled today and stay listed. Second fact check (12 Dec 2026): 22 confirmed, 6 corrected (Volta's word and date, Gralath's jars, the Shanghai bus recharge time, the defibrillator pulse length, the Earth and air voltage, Volta's first name), 3 softened (lightning voltage, supercapacitor energy by weight, the Sanskrit name for amber), 11 left.",
   "main_investigation": "The Borrowed Glow Test. Parts: two electrolytic capacitors of 4,700 microfarads rated 16 volts or more, one red LED, one resistor of 1,000 ohms, two fresh pencil cells in a holder or taped end to end to give 3 volts, and a few wires with clips. Join the resistor to the LED's longer leg. Part 1, the question of time: touch the capacitor's legs to the cells for 1 second, the striped leg to the minus end, then move the capacitor to the LED and resistor, striped leg to the LED's shorter leg. In a dim room, time the glow until it is too faint to see. Before each new run the child guesses the time and says why. Repeat with charging times of 5 seconds and 20 seconds, three runs each, because one try can be a fluke. The glow should last about the same each time, roughly 10 to 20 seconds, since the capacitor fills in far less than a second. Part 2, the question of size: join the two capacitors side by side, stripe to stripe, charge for 5 seconds and time the glow. It should last about twice as long. Part 3, the One Wire check: empty the capacitor by joining its legs through the resistor for a minute, then touch only one leg to one end of the cells, and test it on the LED. There should be no glow. What changes in each part is one thing only. The LED, resistor, cells and room light stay the same. Backup: if there is no glow at all, check that the LED and the capacitor are the right way round and that the cells are fresh. If the glow is too short to time, use a 2,200 ohm resistor. If only smaller capacitors can be found, join several side by side. Empty the capacitors through the resistor before putting them away.",
   "verify": [
-   "Musschenbroek's 'kingdom of France' remark. Gralath joining jars in 1746. Franklin's use of 'battery' in 1749. Volta's word 'condenser' in 1782 and his pile in 1800.",
-   "Franklin's take-apart jar and the later explanation by charge spraying onto the glass. Faraday 1837 on insulators raising capacitance.",
-   "Typical Leyden jar capacitance of about one thousandth of a microfarad. Insulator thickness in an electrolytic capacitor being far less than a thousandth of a millimetre.",
-   "Typical flash values of 100 to 200 microfarads at about 300 volts with a discharge of about a thousandth of a second. Defibrillator energies of 150 to 360 joules and a pulse of a few thousandths of a second.",
-   "A pencil (AA) cell holding about 10,000 joules. A 3,000 farad supercapacitor holding about 11,000 joules. Supercapacitors holding roughly a twentieth of the energy of a lithium battery by weight. The Shanghai supercapacitor buses and their recharge time (sources say about 30 seconds to a minute at a stop for the first buses).",
-   "Edgerton's flash photography from the early 1930s. Lightning of about a hundred million volts and about a billion joules for a stroke. Air breakdown at about 3 million volts a metre. The Earth and upper air as a capacitor at about 300,000 volts and the Carnegie curve.",
-   "Cell membrane: about 70 thousandths of a volt across about 5 millionths of a millimetre. The brain using about a fifth of resting energy.",
-   "Clarke and others 2013 on bumblebees, the 2016 hair-bending study, Morley and Robert 2018 on spiders, and the honeybee dance charge claim.",
-   "Working memory holding each bit as a capacitor with some tens of thousands of electrons, refreshed about every 64 thousandths of a second.",
-   "Weber's action-at-a-distance view. Hertz finding radio waves in 1887. Feynman's remark on the location of field energy.",
-   "Thales and amber, about 600 BCE. The Sanskrit word trinagrahi or trinamani for amber: confirm with a Sanskrit dictionary. Millikan's oil drop work of about 1909, Fletcher's part in it, and Dirac 1931.",
-   "Wilhelm König 1938 and the 'Baghdad battery'. Heraclitus fragment 51, Tao Te Ching chapter 11 and Chandogya Upanishad 6.12 as paraphrased.",
-   "That the Borrowed Glow Test gives a glow of about 10 to 20 seconds with a 4,700 microfarad capacitor, a red LED and 1,000 ohms from 3 volts, that the glow times in the project and challenge follow, and that the One Wire check gives no glow. The rubber band ball distances in activity a1."
+   "Faraday 1837 on insulators raising capacitance (the date is the standard one for his eleventh series; not fetched in the second check). Volta's pile in 1800 (standard date, not fetched).",
+   "Insulator thickness in an electrolytic capacitor being far less than a thousandth of a millimetre (no source found in the second check).",
+   "Typical flash values of 100 to 200 microfarads at about 300 volts with a discharge of about a thousandth of a second (one search found no source; the text says 'about' and 'may').",
+   "Lightning voltage: the text now says 'perhaps a hundred million volts or more'. The energy of about a billion joules and air breakdown at about 3 million volts a metre were confirmed; the voltage was not on the page read.",
+   "The Earth and upper air as a capacitor: one reference gives about 400,000 volts and others 250,000 to 300,000, so the text now gives 300,000 to 400,000. The height of 50 to 80 kilometres was not checked.",
+   "Cell membrane: about 70 thousandths of a volt across about 5 millionths of a millimetre. The brain using about a fifth of resting energy (standard figures, not fetched).",
+   "The 2016 hair-bending study of bumblebees (Sutton and others) and the honeybee dance charge claim (Greggers and others, 2013): only a second-hand mention was found. The text says 'may sense'.",
+   "Working memory holding each bit with some tens of thousands of electrons (a rough calculation; the 64 thousandths of a second refresh was confirmed).",
+   "Weber's action-at-a-distance view. Feynman's remark on the location of field energy (the Lectures page refused the request). Thales and amber, about 600 BCE. Dirac 1931.",
+   "Heraclitus fragment 51, Tao Te Ching chapter 11 and Chandogya Upanishad 6.12 as paraphrased: needs a reader of the text.",
+   "Needs a home trial: that the Borrowed Glow Test gives a glow of about 10 to 20 seconds with a 4,700 microfarad capacitor, a red LED and 1,000 ohms from 3 volts (calculated, not tried), that the glow times in the project and challenge follow, and that the One Wire check gives no glow. The rubber band ball distances in activity a1."
   ],
   "flashcard_words": [
    "electric charge",
@@ -834,7 +832,7 @@
   },
   {
    "term": "Condenser",
-   "meaning": "Alexandro Volta's old word for a capacitor, because it seemed to condense charge into a small space.",
+   "meaning": "Alessandro Volta's old word for a capacitor, because it seemed to condense charge into a small space.",
    "example": "An old radio manual may call a capacitor a condenser.",
    "art": "An old radio with a labelled part."
   },
@@ -1856,7 +1854,7 @@
  "applications": [
   "A camera flash charges a capacitor for a few seconds and releases it in a thousandth of a second. Ask a photographer to show you a flash, and notice the pause before it is ready again.",
   "A defibrillator charges a capacitor over a few seconds and releases it across a person's chest. It is used only by trained helpers. Look for a defibrillator in a railway station or an airport.",
-  "Some buses use supercapacitors that recharge in seconds at a stop. Ask a grown-up whether there is such a bus or a metro train in your city, and what it does when it brakes.",
+  "Some buses use supercapacitors that recharge at a stop in a minute or two. Ask a grown-up whether there is such a bus or a metro train in your city, and what it does when it brakes.",
   "Phones and computers use tiny capacitors in their screens and memory chips. Look at your phone's screen and notice that it responds to a finger and not to a plastic pen.",
   "Living cells keep charges apart across their membranes, so every living being is full of capacitors. Look at a leaf or at your own hand and think about the billions of cells.",
   "Ceiling fans and some mains appliances use large capacitors inside. Never open them. Call an electrician if a fan hums or stops, and ask them to explain what the part does."
@@ -2624,7 +2622,7 @@
      "views": [
       {
        "who": "Engineers who favour supercapacitors",
-       "says": "Capacitors recharge in seconds at a stop, and they last many years."
+       "says": "Capacitors recharge in a minute or two at a stop, and they last many years."
       },
       {
        "who": "Engineers who prefer batteries",
