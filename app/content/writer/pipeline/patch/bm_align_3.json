@@ -1,0 +1,27 @@
+{
+ "unit": "sci.making-things.biomimicry.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "terms.27",
+   "value": {
+    "term": "Cocoon",
+    "meaning": "The case of silk that a silkworm spins to cover her body before she changes into a moth.",
+    "example": "A single silkworm cocoon unwinds into a thread several hundred metres long.",
+    "art": "A simple drawing for: A single silkworm cocoon unwinds into a thread several hundred metres long."
+   }
+  },
+  {
+   "op": "set",
+   "path": "terms.28",
+   "value": {
+    "term": "Pupa",
+    "meaning": "The stage between caterpillar and moth, spent inside the cocoon.",
+    "example": "Eri cocoons are open at one end, so the moth can leave before the silk is spun.",
+    "art": "A simple drawing for: Eri cocoons are open at one end, so the moth can leave before the silk is spun."
+   }
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

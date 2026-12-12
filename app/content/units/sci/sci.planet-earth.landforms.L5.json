@@ -30,7 +30,7 @@
    "examples": [
     "The Himalaya are being pushed up by a few millimetres a year and worn down by rain and ice at almost the same pace.",
     "A sandcastle on Marina Beach is built up by hands and worn down by wind and waves in a single afternoon.",
-    "The Class 5 lesson on inside the Earth explains the push from within."
+    "The Class 5 lesson on the structure of the Earth explains the push from within."
    ],
    "perspectives": [],
    "one_view": "That landforms are raised by forces inside the Earth and worn down at the surface is agreed among geologists.",
@@ -86,7 +86,7 @@
    "concept": "India has neighbours on land and across the sea, and maps disagree about a few lines",
    "status": "defined",
    "definition": "A border is a line on a map that marks where one country's land ends and the next begins. A coastline is the line where land meets sea.",
-   "description": "Where does India end? On land, India touches Pakistan, China, Nepal, Bhutan, Bangladesh and Myanmar. Across narrow seas lie Sri Lanka and the Maldives. The land border is about 15,000 kilometres long. The coastline was long given as about 7,500 kilometres. In 2024 the government measured it again on more detailed maps and got about 11,100 kilometres. The coast had not grown. A finer measure follows every small bay and creek, so the total comes out longer. In a few places in the north and north-east, India and a neighbour do not agree where the border runs. Maps printed in different countries show those lines differently. The land carries no lines. People draw them, and people sometimes disagree.",
+   "description": "Where does India end? On land, India touches Pakistan, China, Nepal, Bhutan, Bangladesh and Myanmar. Across narrow seas lie Sri Lanka and the Maldives. The land border is about 15,000 kilometres long. The coastline was long given as about 7,500 kilometres. In 2025 the government confirmed a new length, about 11,100 kilometres, from more detailed maps. The coast had not grown. A finer measure follows every small bay and creek, so the total comes out longer. In a few places in the north and north-east, India and a neighbour do not agree where the border runs. Maps printed in different countries show those lines differently. The land carries no lines. People draw them, and people sometimes disagree.",
    "examples": [
     "Measure a curly line with a long stick and then with a short one. The short stick gives a longer answer.",
     "The sea border with Sri Lanka runs through the Palk Strait, where fishing boats of both countries work.",
@@ -268,7 +268,7 @@
     "The hot source of the lava now lies under the island of Réunion in the Indian Ocean. India has moved north since then."
    ],
    "perspectives": [],
-   "one_view": "That the Deccan Traps are lava flows is agreed. Their effect on life at the time is argued in the card after the next.",
+   "one_view": "That the Deccan Traps are lava flows is agreed. Their effect on life at the time is argued in a later card.",
    "art": "A hillside showing flat steps of dark rock, each a lava flow, with a faint glow of lava pouring from a crack in the ground.",
    "context": "This card describes how the lava country of the Deccan was made."
   },
@@ -348,7 +348,7 @@
    "concept": "The Thar is a desert because the rain-bearing wind passes it by",
    "status": "defined",
    "definition": "A desert is a place that gets very little rain. The Thar is a desert of sand, gravel and rock in western Rajasthan, reaching into Gujarat, Haryana, Punjab and Pakistan.",
-   "description": "West of the Aravalli hills the land turns dry. The Thar gets less than 25 centimetres of rain in a year. Mumbai can get that much in two days. Why so little? Rain falls when wet wind is forced to rise and cool. The monsoon wind from the Arabian Sea does blow across Rajasthan. The Aravalli hills, though, lie along the direction of that wind and not across it. The wind slides past and is not forced up. The little rain that falls soon dries in the heat. With few plants to hold it, the weathered sand is moved by wind. The wind heaps the sand into hills called dunes, which creep forward a few metres a year.",
+   "description": "West of the Aravalli hills the land turns dry. Much of the Thar gets less than 25 centimetres of rain in a year. Mumbai can get that much in two days. Why so little? Rain falls when wet wind is forced to rise and cool. The monsoon wind from the Arabian Sea does blow across Rajasthan. The Aravalli hills, though, lie along the direction of that wind and not across it. The wind slides past and is not forced up. The little rain that falls soon dries in the heat. With few plants to hold it, the weathered sand is moved by wind. The wind heaps the sand into hills called dunes, which creep forward a few metres a year.",
    "examples": [
     "Jaisalmer can pass 45 degrees Celsius on a May afternoon and drop close to freezing on a January night.",
     "Much of the Thar is gravel plain and bare rock, with dunes only in some parts.",
@@ -2369,7 +2369,7 @@
     },
     {
      "t": "truefalse",
-     "p": "India's coastline was measured longer in 2024 because the coast grew.",
+     "p": "India's coastline was measured longer in 2025 because the coast grew.",
      "a": false,
      "why": "False. A finer measure follows every small bay and creek, so the total comes out longer. The coast had not grown.",
      "outcome": 1

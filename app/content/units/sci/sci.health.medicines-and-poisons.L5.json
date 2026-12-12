@@ -30,7 +30,7 @@
    "examples": [
     "Grapes and raisins are a snack for people and are poisonous to dogs.",
     "Oxygen keeps you alive. Divers and doctors know that breathing pure oxygen for too long harms the lungs.",
-    "A cobra's venom is harmless on unbroken skin and deadly in a bite. How a substance gets in matters."
+    "A cobra's venom is mostly harmless on unbroken skin, and can be deadly in a bite. How a substance gets in matters."
    ],
    "perspectives": [
     {
@@ -89,7 +89,7 @@
     },
     {
      "who": "People who speak for the animals used in tests",
-     "explanation": "They ask that fewer animals be used and that the animals be spared pain. Many countries, including India, now require scientists to show that no other method would answer the question."
+     "explanation": "They ask that fewer animals be used and that the animals be spared pain. Rules in India and many other countries ask scientists to use as few animals as possible."
     }
    ],
    "art": "A funnel with many small bottles pouring in at the top, fewer at each of four stages marked cells, animals, small groups of people and large groups of people, and one bottle coming out at the bottom.",
@@ -149,14 +149,14 @@
    "concept": "Germs are tiny living beings, and only a few kinds make people ill",
    "status": "defined",
    "definition": "A microbe is a living being too small to see without a microscope. Bacteria are microbes made of one single cell. A germ is a microbe who can cause illness.",
-   "description": "Before we come to antibiotics, we need to know whom they act on. Bacteria are living beings made of one single cell. They are far too small to see. A spoonful of garden soil holds more bacteria than there are people in India. Most bacteria do people no harm, and many help. Bacteria turn milk into curd, and bacteria in your gut help you digest food. A few kinds make people ill when they multiply inside the body. Those few are called germs. Viruses are different from bacteria. Viruses are much smaller, and they multiply only inside the cells of other beings. Colds and flu are caused by viruses. This difference matters a great deal. A medicine that stops bacteria does nothing to a virus.",
+   "description": "Before we come to antibiotics, we need to know whom they act on. Bacteria are living beings made of one single cell. They are far too small to see. A spoonful of garden soil can hold hundreds of millions of bacteria, or more. Most bacteria do people no harm, and many help. Bacteria turn milk into curd, and bacteria in your gut help you digest food. A few kinds make people ill when they multiply inside the body. Those few are called germs. Viruses are different from bacteria. Viruses are much smaller, and they multiply only inside the cells of other beings. Colds and flu are caused by viruses. This difference matters a great deal. A medicine that stops bacteria does nothing to a virus.",
    "examples": [
     "Curd sets because bacteria in the spoonful of old curd multiply in the warm milk and turn it sour and thick.",
     "A sore throat with a cold is caused by a virus. Typhoid is caused by bacteria. Only a doctor's test can tell which kind of germ is at work.",
     "Fungi such as moulds and yeasts are microbes too. The grey fuzz on old bread is a mould."
    ],
    "perspectives": [],
-   "one_view": "That bacteria and viruses exist and differ in these ways has been seen under microscopes for more than a century. Whether viruses count as alive is still argued, because nobody has a final definition of life.",
+   "one_view": "Scientists have seen bacteria and viruses under microscopes for more than a hundred years, and they know how the two differ. Whether viruses count as alive is still argued, because nobody has a final meaning for the word alive.",
    "art": "A zoom-in from a spoon of soil to rod-shaped and round bacteria, with a much smaller virus drawn beside one bacterium for scale.",
    "context": "This card says what bacteria and viruses are, so that the cards on antibiotics and resistance can be followed."
   },
@@ -167,8 +167,8 @@
    "description": "Soil is crowded, and the microbes living there compete for food and space. Many of them make substances that harm their rivals. People have borrowed these substances as medicines. In 1928 in London, Alexander Fleming found a mould growing by accident on a dish of bacteria. Around the mould was a clear ring where the bacteria had died. The mould was making a substance that Fleming named penicillin. It took twelve more years before anyone could make enough to treat a patient. Howard Florey, Ernst Chain and Norman Heatley did that in Oxford in the 1940s. After that, scientists searched soil on purpose. In 1943 a research student, Albert Schatz, found streptomycin in a soil bacterium. It was the first medicine that worked against tuberculosis.",
    "examples": [
     "The smell of the first rain on dry soil comes partly from a substance made by Streptomyces, the soil bacteria who make many antibiotics.",
-    "In 1945 the chemist Dorothy Hodgkin worked out the shape of the penicillin molecule with X-rays. This helped chemists make new forms of it.",
-    "Yellapragada Subbarow, born at Bhimavaram in Andhra Pradesh, led a laboratory in the USA. In 1945 his team found the antibiotic aureomycin in a sample of soil."
+    "In 1945 the chemist Dorothy Hodgkin worked out the shape of penicillin itself with X-rays. This helped chemists make new forms of it.",
+    "Yellapragada Subbarow, born at Bhimavaram in Andhra Pradesh, led a laboratory in the USA. In 1945 his laboratory found the antibiotic aureomycin in a sample of soil."
    ],
    "perspectives": [
     {
@@ -187,9 +187,9 @@
    "concept": "Germs become resistant through variety, survival and copying",
    "status": "defined",
    "definition": "A resistant germ is one whom a medicine can no longer kill or stop. Resistance arises by natural selection: those who survive are the ones who multiply.",
-   "description": "An antibiotic that once cured an illness may stop working. Here is how that happens. With food and room, one bacterium splits into two about every 20 minutes. After 8 hours, one bacterium has become about 1.6 crore. The copies are not perfect, so among so many there is variety. By chance, a very few may have a change that lets them survive a certain antibiotic. Now a person takes that antibiotic. The many bacteria without the change die. The rare survivors are left with all the food and room. They multiply, and their young carry the change. Soon nearly all the bacteria are resistant. The medicine did not teach the bacteria anything. The medicine removed the others, and the few who could survive filled the space.",
+   "description": "An antibiotic that once cured an illness may stop working. Here is how that happens. With food and room, one bacterium splits into two about every 20 minutes. After 8 hours, one bacterium has become about 1.7 crore. The copies are not perfect, so among so many there is variety. By chance, a very few may have a change that lets them survive a certain antibiotic. Now a person takes that antibiotic. The many bacteria without the change die. The rare survivors are left with all the food and room. They multiply, and their young carry the change. Soon nearly all the bacteria are resistant. The medicine did not teach the bacteria anything. The medicine removed the others, and the few who could survive filled the space.",
    "examples": [
-    "One bacterium splitting every 20 minutes becomes 512 after 3 hours, and about 1.6 crore after 8 hours.",
+    "One bacterium splitting every 20 minutes becomes 512 after 3 hours, and about 1.7 crore after 8 hours.",
     "Suppose one bacterium in ten lakh can survive a medicine. Among 100 crore bacteria, about a thousand survivors are there from the start.",
     "Weeds in a field sprayed year after year with one weedkiller become harder to kill, by the same process."
    ],
@@ -226,7 +226,7 @@
    "concept": "Bacteria can hand resistance to their neighbours, even to other kinds of bacteria",
    "status": "defined",
    "definition": "A plasmid is a small ring of genes that one bacterium can pass to another. A gene is one instruction in a living cell, such as the instruction for resisting a medicine.",
-   "description": "Bacteria pass resistance down to their young. They can also pass it sideways. Many bacteria carry small rings of genes called plasmids, apart from their main set of genes. A bacterium can copy a plasmid and hand the copy to a neighbour through a thin tube. The neighbour may even be a different kind of bacterium. If the plasmid carries a gene for resisting an antibiotic, the neighbour becomes resistant at once. In the late 1950s, doctors in Japan found gut bacteria who resisted four medicines together. The researcher Tsutomu Watanabe showed that it passed on by contact. So resistance spreads far faster than splitting alone would allow. It travels in water, in soil, and in the guts of people and other animals as they move around the world.",
+   "description": "Bacteria pass resistance down to their young. They can also pass it sideways. Many bacteria carry small rings of genes called plasmids, apart from their main set of genes. A bacterium can copy a plasmid and hand the copy to a neighbour through a thin tube. The neighbour may even be a different kind of bacterium. If the plasmid carries a gene for resisting an antibiotic, the neighbour becomes resistant at once. In the late 1950s, doctors in Japan found gut bacteria who resisted four medicines together. Researchers such as Tsutomu Watanabe showed that it passed on by contact. So resistance spreads far faster than splitting alone would allow. It travels in water, in soil, and in the guts of people and other animals as they move around the world.",
    "examples": [
     "A harmless bacterium in the gut can hand a resistance gene to a harmful one who arrives later.",
     "Resistant bacteria have been found in rivers and sewage in many countries, including near factories that make medicines.",
@@ -239,7 +239,7 @@
     },
     {
      "who": "The World Health Organization, in 2015",
-     "explanation": "It advised that new diseases should not be named after places, because such names can unfairly blame people and harm them. Many scientists say the same applies to genes."
+     "explanation": "It advised that new diseases should not be named after places, because such names can unfairly blame people and harm them. Some scientists say the same applies to genes."
     }
    ],
    "art": "Two bacteria touching with a small ring passing across, and in a map behind them, arrows of the ring travelling between cities, rivers and a ship.",
@@ -249,7 +249,7 @@
    "concept": "Slowing resistance takes everyone: doctors, hospitals, farms, factories and families",
    "status": "defined",
    "definition": "Antimicrobial resistance is the loss of power of medicines against germs of every kind: bacteria, viruses, fungi and others.",
-   "description": "Every use of an antibiotic gives the rare resistant bacteria their chance. So the aim is to need antibiotics less often, and to use them well. Fewer infections mean fewer antibiotics. Vaccines, clean water, handwashing and clean hospitals all prevent infections. Antibiotics are used only when a doctor prescribes them. They do nothing for a cold, because a cold is caused by a virus. A medicine prescribed for one person is never shared with another or saved for later. Farms matter too. In many countries antibiotics are mixed into the feed of healthy farm animals. Factories that make medicines must also keep them out of rivers. In 2018, Kerala became the first state in India with its own plan against resistance. The plan joins hospitals, farms, fisheries and schools.",
+   "description": "Every use of an antibiotic gives the rare resistant bacteria their chance. So the aim is to need antibiotics less often, and to use them well. Fewer infections mean fewer antibiotics. Vaccines, clean water, handwashing and clean hospitals all prevent infections. Antibiotics are used only when a doctor prescribes them. They do nothing for a cold, because a cold is caused by a virus. A medicine prescribed for one person is never shared with another or saved for later. Farms matter too. In many countries antibiotics are mixed into the feed of healthy farm animals. Factories that make medicines must also keep them out of rivers. In 2018, Kerala became the first state in India with its own plan against resistance. The plan joins hospitals, farms and other fields.",
    "examples": [
     "Handwashing in a hospital ward means fewer infections, and so fewer antibiotics are needed.",
     "Kerala's plan includes training for doctors, rules on selling antibiotics and work with farmers.",
@@ -272,10 +272,10 @@
    "concept": "The search for new antibiotics goes on: in soil, in computers and among viruses who attack bacteria",
    "status": "idea",
    "definition": "A bacteriophage, or phage, is a virus who infects only bacteria.",
-   "description": "For many years, hardly any new kind of antibiotic reached patients. Now scientists are searching in three places. The first is soil again. Most soil bacteria will not grow in a laboratory dish. In 2015 a team led by Kim Lewis and Slava Epstein grew them in a small chamber buried in the soil itself. One of these bacteria makes teixobactin, a new kind of antibiotic. The second place is the computer. In 2020 a team that included Regina Barzilay and James Collins had a computer program search millions of molecules. The program picked one, now called halicin, which killed many kinds of bacteria in mice. The third place is viruses. Phages are viruses who infect and burst bacteria. None of the three has yet given a medicine that doctors can prescribe widely.",
+   "description": "For many years, hardly any new kind of antibiotic reached patients. Now scientists are searching in three places. The first is soil again. Most soil bacteria will not grow in a laboratory dish. In 2015 a team led by Kim Lewis and Slava Epstein grew them in a small chamber buried in the soil itself. One of these bacteria makes teixobactin, a new kind of antibiotic. The second place is the computer. In 2020 a team that included Regina Barzilay and James Collins had a computer program search millions of substances. The program picked one, now called halicin, which killed many kinds of bacteria in mice. The third place is viruses. Phages are viruses who infect and burst bacteria. None of the three has yet given a medicine that doctors can prescribe widely.",
    "examples": [
     "Teixobactin was found by letting soil bacteria grow in their own home in the ground.",
-    "Halicin is an old molecule, first studied for another use. The program picked it out as likely to harm bacteria.",
+    "Halicin is an old substance, first studied for another use. The program picked it out as likely to harm bacteria.",
     "Felix d'Herelle described phages in 1917. Doctors in Georgia have treated infections with them for about a hundred years, and new trials are under way."
    ],
    "perspectives": [
@@ -294,8 +294,8 @@
   {
    "concept": "Venom is a mixture of many proteins, and each one acts on one part of a body",
    "status": "defined",
-   "definition": "Venom is a mixture of substances that an animal injects with a bite or a sting. A protein is a large molecule made by living cells, and each kind of protein has its own shape and its own job.",
-   "description": "Now we turn from medicines to poisons that animals make. Venom is a poison that an animal injects through a fang or a sting. A snake's venom is a mixture of dozens of different proteins. Proteins are large molecules that living cells make, each with its own shape. Each venom protein fits one particular part of the bitten animal's body, as a key fits one lock. Some fit the place on a muscle where a nerve's message arrives, and block the message. Then the muscle cannot move. Some act on blood, so that the blood clots when it should not. Others break down flesh around the bite. A cobra's venom acts mostly on nerves. A Russell's viper's venom acts mostly on blood. So no two kinds of snakebite are quite alike.",
+   "definition": "Venom is a mixture of substances that an animal injects with a bite or a sting. A protein is a tiny building piece made by living cells, and each kind of protein has its own shape and its own job.",
+   "description": "Now we turn from medicines to poisons that animals make. Venom is a poison that an animal injects through a fang or a sting. A snake's venom is a mixture of dozens of different proteins. Proteins are tiny building pieces that living cells make, each kind with its own shape. Each venom protein fits one particular part of the bitten animal's body, as a key fits one lock. Some fit the place on a muscle where a nerve's message arrives, and block the message. Then the muscle cannot move. Some act on blood, so that the blood clots when it should not. Others break down flesh around the bite. A cobra's venom acts mostly on nerves. A Russell's viper's venom acts mostly on blood. So no two kinds of snakebite are quite alike.",
    "examples": [
     "The place on a muscle cell where a nerve's message arrives is called a receptor. Cobra and krait venoms block that receptor.",
     "A scorpion's sting carries a small amount of venom with proteins that act on nerves.",
@@ -310,7 +310,7 @@
    "concept": "Venom arose separately in many kinds of animals, and some animals resist it",
    "status": "defined",
    "definition": "To evolve is to change slowly over many generations. Beings with a helpful difference leave more young, so that difference spreads.",
-   "description": "Venom is not found in snakes alone. Scorpions, spiders, jellyfish, bees, cone snails and some fish make venom. So does one mammal, the platypus. The male platypus has a venom spur on each hind leg. These animals are not close relatives. So venom has evolved separately many times. Some animals have evolved to resist venom. Mongooses, including the grey mongoose of India, are one example. The receptors on a mongoose's muscles have a slightly different shape. A cobra's nerve venom hardly sticks to them. Dora Barchan and colleagues showed this in 1992. Even so, a bite can kill a mongoose. Speed and skill matter as much as resistance. A meeting of a cobra and a mongoose is dangerous for both, and people should keep well away.",
+   "description": "Venom is not found in snakes alone. Scorpions, spiders, jellyfish, bees, cone snails and some fish make venom. So does one mammal, the platypus. The male platypus has a venom spur on each hind leg. These animals are not close relatives. So venom has evolved separately many times. Some animals have evolved to resist venom. Mongooses, including the grey mongoose of India, are one example. The receptors on a mongoose's muscles have a slightly different shape. A cobra's nerve venom hardly sticks to them. Researchers in Israel showed this in a mongoose in 1992. Even so, a bite can kill a mongoose. Speed and skill matter as much as resistance. A meeting of a cobra and a mongoose is dangerous for both, and people should keep well away.",
    "examples": [
     "A cone snail harpoons fish with a venom that stops them moving, and some cone snail venoms act on human nerves too.",
     "Honey badgers, hedgehogs and opossums are reported to resist some snake venoms in various ways, and researchers are still working out how.",
@@ -470,7 +470,7 @@
    "concept": "A poison can come from the ground itself: arsenic in the well water of Bengal",
    "status": "defined",
    "definition": "Groundwater is water held in the soil and rock under the ground, which wells and hand pumps bring up. Arsenic is a poisonous substance found naturally in some rocks and sands.",
-   "description": "Not every poison comes from a factory. In the 1970s and 1980s, lakhs of tube wells were sunk across West Bengal and Bangladesh. They gave people water free of the germs in ponds and rivers. But in the early 1980s, doctors in Kolkata began to see patients with unusual marks on the skin. The cause was arsenic in the well water. The arsenic was in the sand that rivers had carried down from the Himalayas long ago. Arsenic has no colour, no smell and no taste. Only a test can show it. Dipankar Chakraborti's group at Jadavpur University went on to test many thousands of wells. Today wells are tested and marked. The wells were sunk to help, and they brought a harm nobody had foreseen.",
+   "description": "Not every poison comes from a factory. In the 1970s and 1980s, lakhs of tube wells were sunk across West Bengal and Bangladesh. They gave people water free of the germs in ponds and rivers. But in the early 1980s, doctors in Kolkata, among them the skin doctor K. C. Saha, began to see patients with unusual marks on the skin. The cause was arsenic in the well water. The arsenic was in the sand that rivers had carried down from the Himalayas long ago. Arsenic has no colour, no smell and no taste. Only a test can show it. Dipankar Chakraborti's group at Jadavpur University went on to test many thousands of wells. Today wells are tested and marked. The wells were sunk to help, and they brought a harm nobody had foreseen.",
    "examples": [
     "A test kit or a laboratory can tell whether well water holds arsenic, and tasting cannot.",
     "In Bangladesh, a red-painted tube well is unsafe for drinking, and a green one is safe.",
@@ -555,12 +555,12 @@
    "concept": "For a snakebite, keep the person still and go to a hospital at once",
    "status": "defined",
    "definition": "First aid is what people nearby do in the first minutes to keep a hurt person safe until a doctor takes over.",
-   "description": "A snakebite needs a hospital, and it needs one fast. Tell a grown-up and call 112. Keep the bitten person calm and as still as possible, because movement spreads venom through the body sooner. Carry the person if you can, and keep the bitten arm or leg still. Take off rings, bangles and tight shoes near the bite, because the limb may swell. Go straight to a hospital that has antivenom. Some things people do make matters worse. Do not cut the bite. Do not suck the bite. Do not tie a tight band above it. Do not put on herbs, stones or ice. Do not try to catch or kill the snake. Doctors treat by the signs they see in the patient, so they do not need the snake.",
+   "description": "A snakebite needs a hospital, and it needs one fast. Tell a grown-up and call 112. Keep the bitten person calm and as still as possible, because movement spreads venom through the body sooner. The person should not walk or run: carry them, or go by vehicle. Keep the bitten arm or leg still, as a broken one is kept, with a flat stick or rolled newspaper held along it loosely. Give nothing to eat or drink. Take off rings, bangles and tight shoes near the bite, because the limb may swell. Go straight to a hospital that has antivenom. Some things people do make matters worse. Do not cut the bite. Do not suck the bite. Do not tie a tight band above it. Do not put on herbs, stones or ice. Do not try to catch or kill the snake. Doctors treat by the signs they see in the patient, so they do not need the snake.",
    "examples": [
     "A tight band cuts off the blood and can badly damage the arm or leg. It does not stop the venom.",
     "Cutting or sucking removes almost no venom. It adds a wound and wastes minutes.",
     "People who chase the snake are often bitten themselves.",
-    "Most snakebites in India happen at night or in fields. A torch after dark and covered footwear prevent many of them."
+    "Many snakebites in India happen at night or in fields. A torch after dark and covered footwear prevent many of them."
    ],
    "perspectives": [],
    "one_view": "The World Health Organization and India's health ministry give the same steps. Antivenom in a hospital is the only treatment shown to work against venom.",
@@ -678,7 +678,7 @@
    "'It is how kappa is made,' said Nirmala. 'The first water goes. And nobody eats it raw.'",
    "'But you can eat a banana raw,' said Fathima.",
    "'Kappa is not a banana.' Nirmala laughed and turned the pieces with her ladle. 'The bitter kind can make you ill. We learned to cook it right.'",
-   "Dr. Anitha opened her notebook and drew two small boxes. 'May I tell you what I think is going on inside the root? In one box there is a chemical, stored in the cells. In the other there is an enzyme, a protein that cuts other molecules apart. While the root is whole, they are kept apart. When the root is cut, grated or chewed, the two meet. The enzyme breaks the chemical, and out comes cyanide, a fast poison.'",
+   "Dr. Anitha opened her notebook and drew two small boxes. 'May I tell you what I think is going on inside the root? In one box there is a chemical, stored in the cells. In the other there is an enzyme, a protein that cuts other substances apart. While the root is whole, they are kept apart. When the root is cut, grated or chewed, the two meet. The enzyme breaks the chemical, and out comes cyanide, a fast poison.'",
    "Fathima stared at the pot. 'So kappa has poison?'",
    "'The cassava plant makes it. An insect who chews a leaf gets a mouthful and is harmed. So a plant who makes it loses fewer leaves. People found that the root is rich food all the same.'",
    "'And the cooking?' asked Fathima.",
@@ -710,7 +710,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "In the late 1990s, vultures across India were dying in huge numbers. Birds sat with drooping necks and fell from their trees. Vibhu Prakash and colleagues at the Bombay Natural History Society counted the losses year by year. Most researchers suspected an infectious disease, because the birds died in groups, as in an epidemic. They searched for viruses and bacteria and found none that explained the deaths. In 2003 a team led by Lindsay Oaks, with Munir Virani and others, examined dead vultures in Pakistan. The birds had died of kidney failure. Their bodies held diclofenac, a medicine that vets gave to cattle for pain. Vultures who fed on the bodies of treated cattle had taken it in. The team then fed vultures meat from treated animals, and those vultures fell ill in the same way. So the cause was a medicine and no germ at all. India banned diclofenac for cattle in 2006.",
+  "story": "In the late 1990s, vultures across India were dying in huge numbers. Birds sat with drooping necks and fell from their trees. Vibhu Prakash and colleagues at the Bombay Natural History Society counted the losses year by year. Most researchers suspected an infectious disease, because the birds died in groups, as in an epidemic. They searched for viruses and bacteria and found none that explained the deaths. Around 2003 a team led by Lindsay Oaks, with Munir Virani and others, examined dead vultures in Pakistan. The birds had died of kidney failure. Their bodies held diclofenac, a medicine that vets gave to cattle for pain. Vultures who fed on the bodies of treated cattle had taken it in. Tests in which vultures were given the medicine caused the same kidney failure. So the cause was a medicine and no germ at all. India banned diclofenac for cattle in 2006.",
   "who": "Vibhu Prakash, Lindsay Oaks, Munir Virani and their colleagues",
   "when": "About 1990s CE to 2006 CE",
   "wrong_idea": "That vultures were dying of an infectious disease, since they died in groups like victims of an epidemic."
@@ -718,9 +718,9 @@
  "roots": {
   "context": "We have been learning how medicines are found and how poisons act. Now we ask what this tells us about ourselves and the world.",
   "deep_truth": {
-   "truth": "In the Leaf Screen, one leaf water usually slowed the seeds more than another, and the plain tap water was a chemical too. Every leaf was natural. Looking at a leaf told you nothing about which water would slow a seed. Only the test showed it. So 'natural' and 'chemical' do not sort things into safe and harmful. Each substance has to be tested against the question you ask.",
-   "habit": "We sort things into 'natural' and 'chemical', and treat the first as safe and the second as harmful. The test shows that a natural leaf can slow a seed, and that nothing about a leaf's look says what it will do.",
-   "evidence": "In the Leaf Screen, you set 10 green gram seeds on each of four damp cloths. One cloth gets plain water. Three get water in which different leaves soaked overnight. After three days, you counted sprouts and measured the longest root. Usually at least one leaf water gave fewer or shorter roots than plain water. If all four looked alike, that is a result too. It may mean the leaf waters were too weak to matter to a seed."
+   "truth": "In the Leaf Screen, one leaf water may slow the seeds more than another, and the plain tap water is a chemical too. Every leaf is natural. Looking at a leaf tells you nothing about which water would slow a seed. Only the test can show it. So 'natural' and 'chemical' do not sort things into safe and harmful. Each substance has to be tested against the question you ask.",
+   "habit": "We sort things into 'natural' and 'chemical', and treat the first as safe and the second as harmful. The test can show that a natural leaf slows a seed, and that nothing about a leaf's look says what it will do.",
+   "evidence": "In the Leaf Screen, you set 10 green gram seeds on each of four damp cloths. One cloth gets plain water. Three get water in which different leaves soaked overnight. After three days, you count sprouts and measure the longest root. Usually at least one leaf water gave fewer or shorter roots than plain water. If all four looked alike, that is a result too. It may mean the leaf waters were too weak to matter to a seed."
   },
   "three": {
    "who_am_i": "Your body is a place where substances meet living cells all day: food, air, water and sometimes medicines. What you are made of is also what you take in, and that line is crossed every minute.",
@@ -731,7 +731,7 @@
   "teachings": [
    {
     "source": "The story of Jivaka and his teacher at Taxila, told in the Pali Vinaya, Mahavagga",
-    "teaching": "Jivaka later became the Buddha's physician. In the story, his teacher sent him to look around Taxila for any plant that was of no medical use. After a week he came back and said that he had found none. The story is a tradition and is not tested history.",
+    "teaching": "Jivaka later became the Buddha's physician. In the story, his teacher sent him to look around Taxila for any plant that was of no medical use. He came back and said that he had found none. The story is a tradition and is not tested history.",
     "link": "The story says that a plant becomes a medicine in the right use. The lesson adds that finding the right use takes testing. A leaf that slows a seed may be useful for one question and harmful for another."
    },
    {
@@ -813,7 +813,7 @@
    "Tewksbury, J. J. and Nabhan, G. P. (2001), Directed deterrence by capsaicin in chilies, Nature",
    "Carson, R. (1962), Silent Spring",
    "Oaks, J. L. and colleagues (2004), Diclofenac residues as the cause of vulture population decline in Pakistan, Nature",
-   "Chakraborti, D. and colleagues, on arsenic in groundwater in West Bengal, from 1983",
+   "Chakraborti, D. and colleagues, on arsenic in groundwater in West Bengal, from the late 1980s",
    "World Health Organization, global air quality guidelines (2021)",
    "Larsson, D. G. J., de Pedro, C. and Paxeus, N. (2007), Effluent from drug manufactures contains extremely high levels of pharmaceuticals, Journal of Hazardous Materials",
    "Patterson, C. C. (1965), Contaminated and natural lead environments of man, Archives of Environmental Health",
@@ -827,7 +827,7 @@
   ]
  },
  "playtest": {
-  "note": "Written as a deep part only. There is no dosing, no 'try this' on a person or animal, and no tasting or smelling of unknown things. Only seeds are used as the test living being. Emergency lines name 112 and the national poisons helpline, and say that no home remedy replaces a doctor. The Class 4 lesson's cards on antibiotics, venom and the Irula cooperative are pointed to and not repeated. Names of real researchers are given only where I am fairly sure, and are listed to verify. Fact check 8 Dec 2026: 26 items checked. Safety review: 112 first, helpline 1800 116 117, snakebite lines (no cutting, sucking, tying, tight band, herbs, stones; do not catch the snake), no dosing or tasting kept. The Leaf Screen now lists only neem, tulsi, curry leaf and mint, with 'not for drinking' (eucalyptus removed). The bean model and the warning-label bottle were made safe and workable (spare dark beans added, no-medicine step done on paper, bottle must only have held water). Corrected or softened: DDT in India (kala-azar spray switched in 2015 per a WHO India page; rules change); the Bhopal company claim is worded as a disputed claim; Kani sharing noted as still discussed; the Jivaka story marked as tradition. Other items are from memory and still need a person's check. Second fact check (11 Dec 2026): 14 confirmed, 0 corrected, 1 softened, 3 left. Fable rewrite of the deep parts (12 Dec 2026): three foundation cards were added (what the words medicine and poison mean; what bacteria and viruses are; healers' plants that became tested medicines, with Tu Youyou, Rustom Jal Vakil and the periwinkle). The old card on healers and patents was a list of dates and is now built around the Kani agreement. The old antibiotics card held five names and is now built around Fleming's dish, with Hodgkin and Subbarow as examples. The card 'Who decides what is safe?' moved to the debates list, and Clair Patterson and lead moved to the agreed facts. Safety lines kept: no dosing, no tasting, no home remedy as treatment, 112 first, helpline 1800 116 117, and the snakebite steps (keep still, hospital, no cutting, no sucking, no tight band, no herbs or stones, do not catch the snake). The Bhopal company claim stays worded as a disputed claim, the Kani sharing as still argued, and the NDM-1 name as objected to.",
+  "note": "Written as a deep part only. There is no dosing, no 'try this' on a person or animal, and no tasting or smelling of unknown things. Only seeds are used as the test living being. Emergency lines name 112 and the national poisons helpline, and say that no home remedy replaces a doctor. The Class 4 lesson's cards on antibiotics, venom and the Irula cooperative are pointed to and not repeated. Names of real researchers are given only where I am fairly sure, and are listed to verify. Fact check 8 Dec 2026: 26 items checked. Safety review: 112 first, helpline 1800 116 117, snakebite lines (no cutting, sucking, tying, tight band, herbs, stones; do not catch the snake), no dosing or tasting kept. The Leaf Screen now lists only neem, tulsi, curry leaf and mint, with 'not for drinking' (eucalyptus removed). The bean model and the warning-label bottle were made safe and workable (spare dark beans added, no-medicine step done on paper, bottle must only have held water). Corrected or softened: DDT in India (kala-azar spray switched in 2015 per a WHO India page; rules change); the Bhopal company claim is worded as a disputed claim; Kani sharing noted as still discussed; the Jivaka story marked as tradition. Other items are from memory and still need a person's check. Second fact check (11 Dec 2026): 14 confirmed, 0 corrected, 1 softened, 3 left. Fable rewrite of the deep parts (12 Dec 2026): three foundation cards were added (what the words medicine and poison mean; what bacteria and viruses are; healers' plants that became tested medicines, with Tu Youyou, Rustom Jal Vakil and the periwinkle). The old card on healers and patents was a list of dates and is now built around the Kani agreement. The old antibiotics card held five names and is now built around Fleming's dish, with Hodgkin and Subbarow as examples. The card 'Who decides what is safe?' moved to the debates list, and Clair Patterson and lead moved to the agreed facts. Safety lines kept: no dosing, no tasting, no home remedy as treatment, 112 first, helpline 1800 116 117, and the snakebite steps (keep still, hospital, no cutting, no sucking, no tight band, no herbs or stones, do not catch the snake). The Bhopal company claim stays worded as a disputed claim, the Kani sharing as still argued, and the NDM-1 name as objected to. Review 12 Dec 2026: snakebite card checked against the national Standard Treatment Guidelines for Management of Snake Bite (NCDC, MoHFW): keep still, splint like a fracture, remove rings, no walking, nil by mouth, no cutting, suction, tourniquet, herbs, stones or ice, do not catch the snake; all match. Softened: soil bacteria count, animal-testing rule, Barchan's first name, Kerala plan fields, Jivaka 'a week', Oaks fed vultures; corrected 1.6 crore to 1.7 crore (2 to the power 24).",
   "main_investigation": "The Leaf Screen. Materials: whole green gram (moong) seeds, not split dal, about 40. Three kinds of fresh leaves that a grown-up helps you name and that are safe to touch, such as neem, mint, curry leaf or tulsi. Four cups of about 250 millilitres, four plates, four pieces of clean cloth or kitchen paper, a marker, a spoon, a ruler, a second plate to cover each. Day 0, evening: in each of three cups, crush about 10 leaves with the back of a spoon and add about 150 millilitres of water. Label each cup with its leaf and 'not for drinking'. Fill the fourth cup with the same amount of plain water. Leave all four overnight, about 12 hours. Day 1, morning: strain each leaf water through a clean cloth into its cup. Lay a cloth in each plate and wet it with 3 tablespoons from its own cup. Place 10 seeds on each cloth, spread apart. Cover each plate with a second plate and keep them all in the same dim place. Before you start, write a guess: which cup will give the fewest and shortest sprouts, and why. Day 2: look, and add one tablespoon from the same cup to any cloth that is drying. Day 3: count the seeds with a root showing and measure the longest root in each plate with the ruler. In cool weather, count again on Day 4 or Day 5. Nothing is tasted or smelled closely. Wash hands after crushing leaves. Keep the cups away from small children and pets. Backup: if fewer than 7 of the 10 plain-water seeds have sprouted by Day 5, the seeds are old, so start again with a new packet. If all four plates look alike, that is a result. Try more leaves, about 20 in the cup, or a different leaf, and test again. When done, pour the leaf waters on soil or down the sink and put the seeds in the compost or the bin.",
   "verify": [
    "About one in ten medicines in tests on people approved; ten years or more.",
@@ -840,16 +840,13 @@
    "Kani: 1987 meeting, half of the licence money to the trust, the fruit eaten.",
    "Fleming 1928; twelve years to the first patients; Hodgkin 1945; Subbarow and aureomycin 1945.",
    "Tsutomu Watanabe and resistance to four medicines in Japan in the late 1950s.",
-   "Kerala plan 2018 includes fisheries.",
    "Halicin tested in mice; teixobactin 2015.",
-   "Barchan's first name (Dora) and the grey mongoose.",
    "Venom medicines: 2004, 2005 and 1981 (captopril, Brazilian pit viper).",
    "Snakebite deaths about 58,000 a year (Suraweera and colleagues 2020).",
-   "Arsenic: skin cases first seen by Kolkata doctors in the early 1980s (K. C. Saha); Chakraborti's group from the late 1980s; 'lakhs of tube wells'.",
    "Oaks team: dead vultures examined in Pakistan, feeding test.",
    "Clair Patterson: sea water and polar ice.",
-   "A spoonful of soil holds more bacteria than India has people (about 1.4 billion).",
-   "Snakebite first-aid card: remove rings and tight things, no ice, carrying the person, doctors treat by signs (WHO and health-ministry guidance)."
+   "Barchan 1992 study: mongoose type (Israel team); the grey mongoose is named only as an example.",
+   "Arsenic: K. C. Saha's first cases were recorded in 1982 or 1983 (his own account says 1982); the card says early 1980s."
   ],
   "flashcard_words": [
    "medicine",
@@ -1155,12 +1152,6 @@
    "art": "A person sitting still while another calls for help on a phone."
   },
   {
-   "term": "Pressure",
-   "meaning": "The push of air or water on a surface.",
-   "example": "Deep in a swimming pool you feel the pressure of the water on your ears.",
-   "art": "A diver with arrows of water pushing on her ears."
-  },
-  {
    "term": "Evidence",
    "meaning": "What we observe or measure that helps us decide whether an idea is true.",
    "example": "Counting sprouts on four plates is evidence about what each leaf water does.",
@@ -1171,6 +1162,12 @@
    "meaning": "The most of a substance that experts allow in something such as drinking water or air.",
    "example": "A country sets a limit for lead in drinking water.",
    "art": "A water glass with a line and a number beside it."
+  },
+  {
+   "term": "Blood pressure",
+   "meaning": "How hard the blood pushes on the insides of the blood tubes in a body.",
+   "example": "Sarpagandha was found to lower high blood pressure, which a doctor measures with a cuff on the arm.",
+   "art": "A doctor's cuff on an arm, with a dial beside it."
   }
  ],
  "games": [

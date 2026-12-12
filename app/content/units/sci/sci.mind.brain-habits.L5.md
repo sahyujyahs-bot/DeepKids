@@ -263,9 +263,9 @@ Most brain tests need the person to follow instructions. A resting scan needs no
 ## Roots
 We have been learning about the resting brain, daydreams and the story the brain tells about me. Now we ask what this tells us about ourselves and the world.
 
-**Deep truth.** In the Beep and Check test, your mind is often away more when you copy words you know by heart. It is away less when you copy them in a new way. Nobody sent it away. Part of you was copying, and another part was making thoughts of its own. So some of your thoughts arrive without being chosen, and you only find them by noticing.  
+**Deep truth.** In the Beep and Check test, your mind should often be away more when you copy words you know by heart, and less when you copy them in a new way. Nobody sent it away. Part of you was copying, and another part was making thoughts of its own. So some of your thoughts arrive without being chosen, and you only find them by noticing.  
 *Habit it breaks:* We say 'I think' as if one boss chose every thought. The test shows thoughts arriving by themselves, and a second step, which is noticing them.  
-*Evidence:* In the Beep and Check test, a grown-up tapped the table at six surprise moments in each round. Each time, you said whether your mind had been on the writing or somewhere else. Usually there were more 'elsewhere' answers during the practised writing than during the new one. If your counts were equal, that is a result too. It may mean that the new task was not very new.
+*Evidence:* In the Beep and Check test, a grown-up taps the table at six surprise moments in each round. Each time, you say whether your mind had been on the writing or somewhere else. Usually there are more 'elsewhere' answers during the practised writing than during the new one. If your counts are equal, that is a result too. It may mean that the new task was not very new.
 
 - *who am i:* Part of what you call 'me' is a story that your brain builds from memory each time it is asked. You can notice the story, and see that it is not the same as what happened. So you are both the one inside the story and the one who can see it.
 - *what is life:* A living brain does not rest. Even in sleep, a rat's brain cells replay the order of her day's run. A living being is a process that keeps going, with a rhythm of focus and wandering, and both are useful.
@@ -521,10 +521,10 @@ Saraswathi smiled and reached for the rope. 'That,' she said, 'is a question for
   - Ask: Why is sliding a bead not a failure? (good: It shows the person noticed the wandering, which is the useful skill.; Nearly everyone's mind wanders.)
   - Note: No one is scolded and no count is a score. The beads show how often a person noticed, not how badly they did. Do not compare people.
 - **ch1s2 (10 min)**  
-  *Parent does:* Make a usual second tool, such as a small bookmark with a calm picture. When the person notices their mind has gone, they look at the picture for one breath. Then they go back to the page. Test it on a second person. Ask how it felt.  
+  *Parent does:* Make a simple second tool, such as a small bookmark with a calm picture. When the person notices their mind has gone, they look at the picture for one breath. Then they go back to the page. Test it on a second person. Ask how it felt.  
   *Parent says:* Which tool did the person like better? What did they say?  
   *Child mode:* Make a bookmark tool. Test it on a second person.
-  - Note: The bookmark is a usual idea, like a mark on a page that people use to look up and return.
+  - Note: A bookmark is a simple, everyday tool. It marks a place on the page to come back to.
 - **ch1s3 (10 min)**  
   *Parent does:* Make a creative tool of your own. For example, turn a paper ring on the wrist once at each noticing. Or tie a knot in a string. Test it on a third person. Ask how it felt.  
   *Parent says:* What new idea did you try? What happened when the person used it?  
@@ -648,7 +648,6 @@ Saraswathi smiled and reached for the rope. 'That,' she said, 'is a question for
 ## Videos
 - **The benefits of daydreaming** (Elizabeth Cox | TED-Ed, 4 min) id `oiAQlDBJ88U`: To see why the mind wanders, and how daydreams can help with planning and ideas. *Check:* 
 - **Why is it so hard to break a bad habit?** (TED-Ed, 5 min) id `wr6fQ4KpbRM`: To see how a habit starts by itself, and why noticing it comes before changing it. *Check:* 
-- **Why does the mind wander?** (A science magazine channel, 5 min) id `to find`: To see studies on mind-wandering and what they do and do not show. *Check:* Search by title. Not watched. A parent should preview it.
 
 ## Quiz
 1. (mcq) A brain is 2 parts per 100 of body weight but uses 20 parts per 100 of fuel at rest. What does this show?  

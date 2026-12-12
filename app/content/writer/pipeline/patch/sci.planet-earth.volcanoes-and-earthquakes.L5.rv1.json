@@ -1,0 +1,85 @@
+{
+ "unit": "sci.planet-earth.volcanoes-and-earthquakes.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "The Earth has earthquakes every day. Almost all are too small to feel. In 1944 CE two scientists in California, Beno Gutenberg and Charles Richter, counted earthquakes of each size. They found a pattern that holds nearly everywhere. Go one step down in magnitude, and there are about 10 times as many earthquakes. In a usual year the whole world has about 1 earthquake of magnitude 8 or more. It has about 15 of magnitude 7, about 130 of magnitude 6, and about 1,300 of magnitude 5. So a small earthquake nearby is ordinary. The pattern also carries a serious message. In a region with many small earthquakes, a large one will come one day, though nobody can name the day."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "The shaking of the ground seldom hurts anyone directly. Most people who die in earthquakes die because a building falls. So the most useful thing a country can do is build well. At Latur in 1993, many houses had thick walls of loose stone and heavy roofs. They fell in the night, and about 10,000 people died. At Bhuj in Gujarat, on 26 January 2001, more than 13,000 people died, many in badly built blocks of flats. India's building code, IS 1893, puts every place into a zone from II to V. More than half of India's land lies in zones III, IV and V. The code tells engineers how strong a building in each zone must be."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.0",
+   "value": "On the zone map in long use, Guwahati, Srinagar, Bhuj and the Andaman and Nicobar Islands are in zone V. Delhi is in zone IV. Chennai, Mumbai and Kolkata are in zone III. Bengaluru and Hyderabad are in zone II."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.0",
+   "value": "Advice for people near the coast, in line with the NDMA: if the ground shakes strongly, drop, cover and hold on. Then go at once to higher ground or well inland, and keep away from the shore and from rivers. Do not wait for a siren."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "A volcano is an opening where melted rock from below, called magma, reaches the surface. Magma has to force a path upwards, and that gives notice. It cracks rock as it rises, which makes swarms of small earthquakes. It pushes the mountain outwards, so the slopes bulge and tilt by amounts that instruments can measure. Gases such as sulphur dioxide leak from vents in growing amounts. In March 1980, small earthquakes began under Mount St Helens in the United States. The north side of the mountain then bulged outwards by more than a metre a day. Officials, advised by scientists, moved people away. Two months later that side slid off and the volcano exploded sideways. The signs are clues. Many volcanoes show them and then go quiet again."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.1.explanation",
+   "value": "They did not blame anyone for failing to predict. They blamed a calming message. Some said at the trial that without it they would have spent that night outdoors."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.source",
+   "value": "Terada Torahiko, Japanese physicist and writer, in an essay of the 1930s"
+  },
+  {
+   "op": "set",
+   "path": "story.text.4",
+   "value": "'Paati! My feet are sinking!'"
+  },
+  {
+   "op": "set",
+   "path": "story.text.30",
+   "value": "On the ninth tap, the bottle leaned over and lay down in the sand, slowly."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.5.p",
+   "value": "A magnitude 5 and a magnitude 7 earthquake: how many times more energy does the magnitude 7 release? Use 32 per step, and give your answer to the nearest thousand."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.9.p",
+   "value": "A year has about 15 magnitude 7 quakes and 130 magnitude 6 ones. About how many times more is that? Give a whole number."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.8.p",
+   "value": "Day 5 after a big quake had 40 aftershocks. By Omori's rule, about how many come on day 10? Give a whole number."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.15.p",
+   "value": "You are at a beach and feel strong shaking. Write what you do, in order."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.9.a",
+   "value": 9
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.8.a",
+   "value": 20
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.parent",
+   "value": "If even the soaked sand does not let the house tip, stir the sand to loosen it, add a little more water, tap a little harder or use a lighter bottle, and try again. Write what you really see. An honest 'it did not tip' is also a result."
+  }
+ ]
+}

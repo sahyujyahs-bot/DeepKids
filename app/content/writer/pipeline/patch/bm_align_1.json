@@ -1,0 +1,889 @@
+{
+ "unit": "sci.making-things.biomimicry.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "terms",
+   "value": [
+    {
+     "term": "Biomimicry",
+     "meaning": "Taking an idea from how a living being solves a problem and testing it in something people make.",
+     "example": "A stand with three feet copies the idea that three points always touch a floor.",
+     "art": "A simple drawing for: A stand with three feet copies the idea that three points always touch a floor."
+    },
+    {
+     "term": "Robot",
+     "meaning": "A machine that moves or works by itself, following a plan that people have given it.",
+     "example": "RHex is a robot that walks on six springy legs.",
+     "art": "A simple drawing for: RHex is a robot that walks on six springy legs."
+    },
+    {
+     "term": "Rubble",
+     "meaning": "Broken stone and concrete in a heap, such as after an earthquake.",
+     "example": "After the Bhuj earthquake of 2001, rescuers faced heaps of rubble with people trapped beneath.",
+     "art": "A simple drawing for: After the Bhuj earthquake of 2001, rescuers faced heaps of rubble with people trapped beneath."
+    },
+    {
+     "term": "Wheel",
+     "meaning": "A round part that turns on an axle, which can climb a step only if the step is lower than about its radius.",
+     "example": "A toy car stops at a pencil because the pencil is taller than its wheel's radius.",
+     "art": "A simple drawing for: A toy car stops at a pencil because the pencil is taller than its wheel's radius."
+    },
+    {
+     "term": "Axle",
+     "meaning": "The rod that a wheel turns on.",
+     "example": "A bullock cart's wheels turn freely on their axles.",
+     "art": "A simple drawing for: A bullock cart's wheels turn freely on their axles."
+    },
+    {
+     "term": "Gait",
+     "meaning": "The pattern of leg movements when an animal or a robot walks or runs.",
+     "example": "A horse's walk, trot and gallop are three gaits.",
+     "art": "A simple drawing for: A horse's walk, trot and gallop are three gaits."
+    },
+    {
+     "term": "Tripod",
+     "meaning": "A stand with three legs, whose three feet always touch a flat surface and never rock.",
+     "example": "A camera tripod stands firm on uneven ground.",
+     "art": "A simple drawing for: A camera tripod stands firm on uneven ground."
+    },
+    {
+     "term": "Alternating tripod gait",
+     "meaning": "A way of walking on six legs, with three legs pushing on the ground while the other three swing forward, and then they swap.",
+     "example": "A cockroach runs with two groups of three legs taking turns.",
+     "art": "A simple drawing for: A cockroach runs with two groups of three legs taking turns."
+    },
+    {
+     "term": "Insect",
+     "meaning": "A small animal with six legs and a body in three parts, such as a beetle, an ant, a cockroach or a bee.",
+     "example": "An ant has six legs, and a spider has eight, so a spider is not an insect.",
+     "art": "A simple drawing for: An ant has six legs, and a spider has eight, so a spider is not an insect."
+    },
+    {
+     "term": "Springy",
+     "meaning": "Able to bend and then spring back, storing a little energy each time.",
+     "example": "A bicycle tyre soaks up a small stone because it is springy.",
+     "art": "A simple drawing for: A bicycle tyre soaks up a small stone because it is springy."
+    },
+    {
+     "term": "Scaling",
+     "meaning": "How a thing changes when a body is made larger, where weight grows faster than strength, so big bodies are weaker for their weight.",
+     "example": "A cube with sides twice as long weighs 8 times as much.",
+     "art": "A simple drawing for: A cube with sides twice as long weighs 8 times as much."
+    },
+    {
+     "term": "Cross-section",
+     "meaning": "The flat shape you see if you cut straight across a leg, a rod or a thread, where a bigger one can carry more load.",
+     "example": "The cut end of a straw shows a ring, which is its cross-section.",
+     "art": "A simple drawing for: The cut end of a straw shows a ring, which is its cross-section."
+    },
+    {
+     "term": "Swarm",
+     "meaning": "A group of many simple robots or animals, each following simple rules, which together do something that none of them plans.",
+     "example": "A line of ants finds a short path to food without any ant seeing the whole trail.",
+     "art": "A simple drawing for: A line of ants finds a short path to food without any ant seeing the whole trail."
+    },
+    {
+     "term": "Stigmergy",
+     "meaning": "Teamwork through the marks left behind, where each worker responds to what the earlier ones did.",
+     "example": "A termite adds a pellet of mud where she senses one placed by another.",
+     "art": "A simple drawing for: A termite adds a pellet of mud where she senses one placed by another."
+    },
+    {
+     "term": "Propeller",
+     "meaning": "A set of blades that spins to push water or air backward.",
+     "example": "A ship's propeller throws water backward, as a fish's tail does by swinging.",
+     "art": "A simple drawing for: A ship's propeller throws water backward, as a fish's tail does by swinging."
+    },
+    {
+     "term": "Soft robot",
+     "meaning": "A robot made of rubber or other bendable material, which bends and squeezes instead of using stiff joints.",
+     "example": "A soft gripper lifts a ripe tomato without bruising it.",
+     "art": "A simple drawing for: A soft gripper lifts a ripe tomato without bruising it."
+    },
+    {
+     "term": "Lateral line",
+     "meaning": "A row of tiny sensors along each side of a fish, which sense water moving past.",
+     "example": "A fish in a stream holds her place behind a stone by sensing the swirls.",
+     "art": "A simple drawing for: A fish in a stream holds her place behind a stone by sensing the swirls."
+    },
+    {
+     "term": "Vortex",
+     "meaning": "A swirl of water or air.",
+     "example": "Water flowing past a post breaks into vortices, first on the left and then on the right.",
+     "art": "A simple drawing for: Water flowing past a post breaks into vortices, first on the left and then on the right."
+    },
+    {
+     "term": "Protein",
+     "meaning": "A long chain of small units, folded into a shape, that a living body makes to do a job.",
+     "example": "Silk is a protein, and so is the white of an egg.",
+     "art": "A simple drawing for: Silk is a protein, and so is the white of an egg."
+    },
+    {
+     "term": "Silk",
+     "meaning": "A thread made of protein by some animals, such as spiders and silk moths.",
+     "example": "A garden spider's web is made of silk.",
+     "art": "A simple drawing for: A garden spider's web is made of silk."
+    },
+    {
+     "term": "Gland",
+     "meaning": "A part of a body that makes and gives out a substance.",
+     "example": "A spider has several silk glands, and each makes a different kind of silk.",
+     "art": "A simple drawing for: A spider has several silk glands, and each makes a different kind of silk."
+    },
+    {
+     "term": "Orb web",
+     "meaning": "The wheel-shaped web of a garden spider.",
+     "example": "An orb web has a frame, spokes and a sticky spiral.",
+     "art": "A simple drawing for: An orb web has a frame, spokes and a sticky spiral."
+    },
+    {
+     "term": "Dragline silk",
+     "meaning": "The strong silk that a spider trails behind her as a safety line and uses for the frame of a web.",
+     "example": "A spider drops from a branch on a dragline and climbs back up.",
+     "art": "A simple drawing for: A spider drops from a branch on a dragline and climbs back up."
+    },
+    {
+     "term": "Strength",
+     "meaning": "How hard a thread can be pulled before it breaks.",
+     "example": "Dragline silk is about as strong as steel wire of the same thickness.",
+     "art": "A simple drawing for: Dragline silk is about as strong as steel wire of the same thickness."
+    },
+    {
+     "term": "Toughness",
+     "meaning": "How much energy a thread soaks up before it breaks.",
+     "example": "A thread that is strong and stretchy is tough, and it holds a flying beetle without tearing.",
+     "art": "A simple drawing for: A thread that is strong and stretchy is tough, and it holds a flying beetle without tearing."
+    },
+    {
+     "term": "Spinneret",
+     "meaning": "The small nozzle at the rear of a spider where the silk comes out.",
+     "example": "The silk is drawn through a narrowing tube to the spinneret.",
+     "art": "A simple drawing for: The silk is drawn through a narrowing tube to the spinneret."
+    },
+    {
+     "term": "Silkworm",
+     "meaning": "The caterpillar of a silk moth, which spins a cocoon of silk.",
+     "example": "A silkworm eats mulberry leaves.",
+     "art": "A simple drawing for: A silkworm eats mulberry leaves."
+    },
+    {
+     "term": "Cocoon",
+     "meaning": "The case of silk that a caterpillar spins round itself before it changes into a moth.",
+     "example": "A single silkworm cocoon unwinds into a thread several hundred metres long.",
+     "art": "A simple drawing for: A single silkworm cocoon unwinds into a thread several hundred metres long."
+    },
+    {
+     "term": "Pupa",
+     "meaning": "The stage between caterpillar and moth, spent inside the cocoon.",
+     "example": "Eri cocoons are open at one end, so the moth can leave before the silk is spun.",
+     "art": "A simple drawing for: Eri cocoons are open at one end, so the moth can leave before the silk is spun."
+    },
+    {
+     "term": "DNA",
+     "meaning": "The long molecule in every cell that carries instructions, written in genes.",
+     "example": "A cell reads its DNA to make proteins.",
+     "art": "A simple drawing for: A cell reads its DNA to make proteins."
+    },
+    {
+     "term": "Gene",
+     "meaning": "A stretch of DNA that holds the instruction for building one protein.",
+     "example": "A spider's silk gene holds the instruction for a silk protein.",
+     "art": "A simple drawing for: A spider's silk gene holds the instruction for a silk protein."
+    },
+    {
+     "term": "Bacteria",
+     "meaning": "Very small living beings made of one cell each.",
+     "example": "Bacteria in a tank can make silk protein when they are given a silk gene.",
+     "art": "A simple drawing for: Bacteria in a tank can make silk protein when they are given a silk gene."
+    },
+    {
+     "term": "Yeast",
+     "meaning": "A tiny living fungus made of one cell, which makes bread rise and can also be used to make proteins.",
+     "example": "Yeast cells in dough make the bubbles that lift the bread.",
+     "art": "A simple drawing for: Yeast cells in dough make the bubbles that lift the bread."
+    },
+    {
+     "term": "Molecule",
+     "meaning": "A group of atoms joined together, too small to see.",
+     "example": "A silk protein is a very long molecule.",
+     "art": "A simple drawing for: A silk protein is a very long molecule."
+    },
+    {
+     "term": "Nacre",
+     "meaning": "Mother-of-pearl, the shining lining of some shells, made of thin tablets of chalk with soft protein between them.",
+     "example": "The inside of a pearl oyster's shell is nacre.",
+     "art": "A simple drawing for: The inside of a pearl oyster's shell is nacre."
+    },
+    {
+     "term": "Natural selection",
+     "meaning": "The way beings whose bodies suit their place leave more young, so those bodies become more common.",
+     "example": "A spider whose silk is a little stretchier catches more insects and leaves more young.",
+     "art": "A simple drawing for: A spider whose silk is a little stretchier catches more insects and leaves more young."
+    },
+    {
+     "term": "Evolution",
+     "meaning": "The slow change in living beings over many generations, brought about by natural selection.",
+     "example": "Over a very long time, spiders came to spin several kinds of silk.",
+     "art": "A simple drawing for: Over a very long time, spiders came to spin several kinds of silk."
+    },
+    {
+     "term": "Fossil",
+     "meaning": "A trace of a long-dead living being, kept in rock.",
+     "example": "The oldest known fossil of a silk-spinning organ is about 38 crore years old.",
+     "art": "A simple drawing for: The oldest known fossil of a silk-spinning organ is about 38 crore years old."
+    },
+    {
+     "term": "Convergence",
+     "meaning": "When living beings who are not closely related arrive at the same solution because they face the same problem.",
+     "example": "A dolphin and a shark have the same smooth pointed body, though they are not close relatives.",
+     "art": "A simple drawing for: A dolphin and a shark have the same smooth pointed body, though they are not close relatives."
+    },
+    {
+     "term": "Prototype",
+     "meaning": "A cheap, quick first version made to answer one question.",
+     "example": "A paper stand built to test if three feet stop wobbling is a prototype.",
+     "art": "A simple drawing for: A paper stand built to test if three feet stop wobbling is a prototype."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz",
+   "value": [
+    {
+     "t": "mcq",
+     "p": "A designer paints a drone like a dragonfly, and it flies no better. What should she copy instead?",
+     "opts": [
+      "The colours of the wings",
+      "The size of the eyes",
+      "How the wings flex as the dragonfly flies",
+      "The name of the dragonfly"
+     ],
+     "a": 2,
+     "why": "The useful thing to copy is what the body does. A look that does no job adds nothing to the design.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "A three-legged stand sits on a bumpy floor, and a coin is slid under one leg. What does the stand do?",
+     "opts": [
+      "It tilts a little and stays put",
+      "It rocks between two positions",
+      "It falls over at once",
+      "It sinks into the floor"
+     ],
+     "a": 0,
+     "why": "Any three points lie in one flat plane, so the three feet still touch. A fourth foot would be left hanging, and the stand would rock.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A cockroach runs fast on six legs. Which describes her feet?",
+     "opts": [
+      "All six land together",
+      "Only two are ever down",
+      "One leg moves at a time",
+      "Two sets of three legs take turns, so three feet are always down"
+     ],
+     "a": 3,
+     "why": "The sets of three form a triangle on the ground under her body, so she stands on a steady tripod even at full speed.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "RHex crosses sand and stairs with a timer that turns its springy legs in two sets of three. What did its builders copy?",
+     "opts": [
+      "The look of a beetle",
+      "The idea of a gait with springy legs",
+      "A cockroach's brain",
+      "The colour of a cockroach"
+     ],
+     "a": 1,
+     "why": "They copied what the legs do, and not the shape or the brain. The springy legs steady the robot with no plan for each step.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A matchstick model of a bridge is strong, but the same design in full-size wood breaks. Why?",
+     "opts": [
+      "Wood is always weaker than matchsticks",
+      "Full-size bridges are built in a hurry",
+      "Weight grows faster than strength when a design is made bigger",
+      "Matchsticks are never used in bridges"
+     ],
+     "a": 2,
+     "why": "Make a body twice as big and its weight grows 8 times, but the strength of its legs grows only 4 times. A bigger design needs fresh work.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A tuna has a stiff body. Which part swings from side to side to push her forward?",
+     "opts": [
+      "Her whole body in a wave",
+      "Her front half",
+      "Her fins, like oars",
+      "The narrow stalk and the stiff tail"
+     ],
+     "a": 3,
+     "why": "An eel bends all along her length, and a mackerel bends her rear half. A tuna swings only the narrow stalk and the stiff tail.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "SoFi, a soft robot fish, swims with no propeller. What bends its rubber tail?",
+     "opts": [
+      "A pump that fills one chamber and then the other with water",
+      "A tiny motor on the tail",
+      "The muscles of a real fish",
+      "A magnet"
+     ],
+     "a": 0,
+     "why": "Water pushed into one hollow chamber and then the other bends the tail left and right, as a fish's tail swings.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Dragline silk is about as strong as steel wire of the same thickness. What else makes it special?",
+     "opts": [
+      "It is much heavier than steel",
+      "It stretches far, and is about six times lighter",
+      "It is made of metal",
+      "It melts in water"
+     ],
+     "a": 1,
+     "why": "A thread that is both strong and stretchy soaks up a great deal of energy. That is what a web needs to hold a flying beetle.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Why are spiders not farmed for silk as silkworms are?",
+     "opts": [
+      "Spiders give more silk than silkworms",
+      "Spiders cannot spin",
+      "Spiders live only in water",
+      "Most spiders live alone and attack one another"
+     ],
+     "a": 3,
+     "why": "Silkworms can live crowded together. Spiders penned together fight, and each gives little silk, so engineers looked for another way.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "How did spiders come to spin such good silk, with no designer?",
+     "opts": [
+      "Natural selection kept small gains that helped spiders leave more young",
+      "Each spider chose her silk",
+      "Engineers once designed her",
+      "Every web is exactly alike"
+     ],
+     "a": 0,
+     "why": "Spiders whose silk worked a little better left more young. Over a great many generations the small gains added up, with no plan.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Dolphins and sharks have the same smooth pointed body, though they are not close relatives. Why?",
+     "opts": [
+      "They copied each other",
+      "They share a recent ancestor with that shape",
+      "The same rules of moving through water favour the same shape",
+      "A designer made both"
+     ],
+     "a": 2,
+     "why": "This is convergence. When the same answer turns up again and again, the answer belongs to the problem and not to one kind of living being.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "A news story says a robot 'copies a cockroach' and names only the engineers. Whom does it leave out?",
+     "opts": [
+      "Nobody, since only engineers do the work",
+      "The biologists who studied the cockroaches, and the cockroaches themselves",
+      "The price of the robot",
+      "The inventor of the wheel"
+     ],
+     "a": 1,
+     "why": "Behind every borrowed idea are the people who watched, measured and tested, and the living beings who were studied. They are owed care.",
+     "outcome": 7
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.0.outcome",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.1.outcome",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.2.outcome",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.3.outcome",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.4.outcome",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.5.outcome",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.6.outcome",
+   "value": 4
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.7.outcome",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.8.outcome",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.9.outcome",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.10.outcome",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.11.outcome",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.12.outcome",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.13.outcome",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.14.outcome",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.0.outcome",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.1.outcome",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.2.outcome",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.3.outcome",
+   "value": 5
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.4.outcome",
+   "value": 5
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.5.outcome",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.6.outcome",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.7.outcome",
+   "value": 7
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.8.outcome",
+   "value": 6
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.9.outcome",
+   "value": 5
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.10.outcome",
+   "value": 7
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.11.outcome",
+   "value": 5
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.12.outcome",
+   "value": 4
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.13.outcome",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.14.outcome",
+   "value": 5
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0.outcome",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.1.outcome",
+   "value": 6
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.2.outcome",
+   "value": 6
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.3.outcome",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.4.outcome",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.5.outcome",
+   "value": 6
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.6.outcome",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.7.outcome",
+   "value": 7
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.8.outcome",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.9.outcome",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.10.outcome",
+   "value": 6
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.11.outcome",
+   "value": 5
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.12.outcome",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.13.outcome",
+   "value": 6
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.14.outcome",
+   "value": 7
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.6",
+   "value": {
+    "t": "match",
+    "p": "Match each fish to how she swims.",
+    "pairs": [
+     [
+      "eel",
+      "bends along her whole length in a wave"
+     ],
+     [
+      "mackerel",
+      "keeps her front half straight and bends her rear half"
+     ],
+     [
+      "tuna",
+      "swings only a narrow stalk and a stiff tail"
+     ]
+    ],
+    "a": "as given",
+    "why": "All three throw water backward. They differ in how much of the body takes part, from the whole body of an eel to the tail of a tuna.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.7",
+   "value": {
+    "t": "match",
+    "p": "Match each person to what they built or found.",
+    "pairs": [
+     [
+      "Robert Full",
+      "measured how cockroaches run"
+     ],
+     [
+      "Cecilia Laschi",
+      "built an octopus-like soft arm"
+     ],
+     [
+      "Radhika Nagpal",
+      "led the team of termite-like building robots"
+     ],
+     [
+      "Ram Chandra Sharma",
+      "made the Jaipur foot with a surgeon"
+     ]
+    ],
+    "a": "as given",
+    "why": "Each added a step. Behind every borrowed idea are the people who studied it and built the copy.",
+    "outcome": 7
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.13",
+   "value": {
+    "t": "mcq",
+    "p": "A designer says her robot arm copies an octopus arm because it is soft. What should she test?",
+    "opts": [
+     "Whether it is the same colour",
+     "How heavy it is when empty",
+     "Whether it bends and grips as the octopus arm does"
+    ],
+    "a": 2,
+    "why": "A copy keeps the idea, so the test checks the jobs of the arm: bending anywhere and gripping.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.fair_test",
+   "value": "Both stands are made from card squares of the same size and straws cut to the same length. The same folded paper is put under one leg each time. Each stand is pressed gently with one finger on the top, above each leg in turn, so that a press can never tip the three-legged stand over."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.do",
+   "value": "Stand each stand on a flat table. Slide the folded paper under one leg of the four-legged stand. Press gently on the top with one finger, above each leg in turn, and watch. Write what it does. Do the same with the three-legged stand. Repeat in three different places, such as the table, a book and the floor."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.parent",
+   "value": "The four-legged stand should rock between two positions, because the lifted leg's opposite leg and its two neighbours take turns. The three-legged stand should tilt a little and then stay still. If the four-legged stand rocks even without the paper, trim its longest leg until it does not. Count the rocks in 5 presses and write the number."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.results_table",
+   "value": [
+    "Spot",
+    "Stand",
+    "Did it rock between two positions? (yes or no)",
+    "Number of rocks in 5 gentle presses, one above each leg in turn"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.4.do",
+   "value": "Put a coin under one leg for a thicker test, and press again on each stand above each leg in turn. Notice what happens with the bigger bump."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.results_table",
+   "value": [
+    "Cube (side length)",
+    "Weight (grams)",
+    "Footprint (squares of 1 square centimetre)",
+    "Weight ÷ weight of the 2 centimetre cube",
+    "Footprint ÷ footprint of the 2 centimetre cube"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.materials.0",
+   "value": {
+    "item": "modelling clay or atta dough, about 250 grams",
+    "qty": 1,
+    "buy": "b-clay"
+   }
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.record",
+   "value": "Fill in the table for the 2, 3 and 4 centimetre cubes. Work out how many times heavier each cube is, and how many times bigger its footprint is, than the 2 centimetre cube. Then write what you think, what you saw, and why."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.context",
+   "value": "In this experiment you make clay cubes with sides of 2, 3 and 4 centimetres and compare their weights and footprints. You find out why a bigger body is weaker for its weight, which is why tiny robots and big robots need different designs."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.setup.0",
+   "value": {
+    "art": "Three clay cubes of different sizes beside a ruler, with sides 2, 3 and 4 centimetres.",
+    "caption": "1. Make cubes with sides of 2, 3 and 4 centimetres from the same clay."
+   }
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.setup.2",
+   "value": {
+    "art": "Squared paper with a 2 by 2 square, a 3 by 3 square and a 4 by 4 square drawn on it.",
+    "caption": "3. Draw each cube's footprint on squared paper and count the squares."
+   }
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.0.do",
+   "value": "A grown-up shapes the clay into three cubes with sides of 2, 3 and 4 centimetres. Check each side with the ruler. Trim and pat the clay until the edges are straight."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.0.parent",
+   "value": "Cubes made by hand are not exact. They only need to be within about 1 millimetre on each side. If the clay is soft, rest each cube on a plate for a minute. The three cubes need about 100 cubic centimetres of clay in all, which is about 150 to 200 grams."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.1.do",
+   "value": "Ask your child to guess how many times heavier the 4 centimetre cube will be than the 2 centimetre cube. Ask why. Do not correct the guess."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.1.say",
+   "value": "The sides are twice as long. How many times as heavy will the big cube be? Why?"
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.2.do",
+   "value": "Weigh each cube three times on the kitchen scale and write the middle weight. Then divide the weight of each cube by the weight of the 2 centimetre cube."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.2.ask.0.q",
+   "value": "How many times heavier is the 4 centimetre cube?"
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.2.parent",
+   "value": "Expect the 4 centimetre cube to be about 8 times the weight of the 2 centimetre cube, and the 3 centimetre cube about 3.4 times. A 2 centimetre cube of clay weighs about 12 grams, so the scale can read it well. Real cubes give somewhere between 7 and 9, and between 3 and 3.8. If you have no scale, balance a ruler on a pencil and use coins on the other side as weights."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.3.parent",
+   "value": "The footprints are 4, 9 and 16 squares. So the footprint grows 4 times when the sides double, and the weight grows 8 times. A leg carries a load through its footprint, so the footprint stands for strength."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.3.say",
+   "value": "The weight went up 8 times when the sides doubled. How many times did the footprint go up?"
+  },
+  {
+   "op": "set",
+   "path": "buy.3.item",
+   "value": "Modelling clay or atta dough, about 250 grams"
+  },
+  {
+   "op": "set",
+   "path": "buy.3.why",
+   "value": "For the cubes in the doubling test. About ₹40 to ₹60 a pack."
+  },
+  {
+   "op": "set",
+   "path": "maths.0.context",
+   "value": "This problem uses the cube idea from the doubling test, with bigger numbers."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.setup.0.art",
+   "value": "Five small cards on a table, each with a heading such as walking legs, swimming bend, silk, nacre and soft arm."
+  },
+  {
+   "op": "insert",
+   "list": "maths",
+   "after": "end",
+   "item": {
+    "problem": "An American cockroach 4 centimetres long runs 50 body lengths each second. A sprinter 1.8 metres tall runs 6 body lengths each second. How many metres each second does each one cover? Who is faster for her size, and how many times?",
+    "answer": "The cockroach covers 2 metres each second and the sprinter about 10.8 metres. The cockroach is faster for her size, by about 8 times.",
+    "explain": "50 × 4 = 200 centimetres, which is 2 metres. 6 × 1.8 = 10.8 metres. 50 ÷ 6 = 8.3, so about 8 times.",
+    "math_unit": "math.division.division-facts.L5",
+    "how": "e1",
+    "context": "This problem uses the speeds in the lesson to compare a cockroach and a sprinter by body length.",
+    "why_maths": "Dividing a speed by body length lets us compare animals of different sizes fairly."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "applications",
+   "after": "end",
+   "item": "The Jaipur foot, made in 1968 by Ram Chandra Sharma and the surgeon P. K. Sethi, is a rubber foot that bends as a living foot does. It has been fitted free to lakhs of people, who can squat, sit cross-legged and walk barefoot."
+  },
+  {
+   "op": "insert",
+   "list": "applications",
+   "after": "end",
+   "item": "Rows of small robots that follow simple rules, as termites do, have been taught to build towers and staircases. The same idea is studied for tasks in places that are hard to reach."
+  },
+  {
+   "op": "insert",
+   "list": "ask_kids",
+   "after": "end",
+   "item": "Is nature a great engineer? What would you say, and what would a biologist add?"
+  },
+  {
+   "op": "insert",
+   "list": "ask_kids",
+   "after": "end",
+   "item": "Why do you think no large animal has wheels?"
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

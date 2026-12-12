@@ -1,0 +1,32 @@
+{
+ "unit": "sci.light.invisible-light.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "quiz.5.opts",
+   "value": [
+    "It makes the galaxy brighter",
+    "It saves fuel for the satellite",
+    "It lets the satellite last longer",
+    "A flicker in one kind of light can be matched with the others in the same moment"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "applications.6",
+   "value": "A camera lens or binoculars with a wide front lens show finer detail than a small one. A wide dish sees finer detail than a small dish for the same reason."
+  },
+  {
+   "op": "set",
+   "path": "applications.7",
+   "value": "Dark sky reserves such as Hanle in Ladakh protect the night sky from bright lamps. They help astronomers and the villages around them."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.parent",
+   "value": "With a bright chart, the 0.5 millimetre hole should make the 1 and 2 millimetre pairs run together. The 4 millimetre pair is right at the limit. The 1.5 millimetre hole should separate the 2 millimetre pair and not the 1 millimetre pair. The 3 millimetre hole should be close to your bare eye, whose limit is set by the eye itself. Your numbers may differ. Backup: if the pinhole is too dim, use brighter daylight, or step closer to 1.5 metres and then every gap you can see halves."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

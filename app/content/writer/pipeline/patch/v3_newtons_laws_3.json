@@ -1,0 +1,296 @@
+{
+ "unit": "sci.motion.newtons-laws.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "terms",
+   "value": [
+    {
+     "term": "Force",
+     "meaning": "A push or a pull, counted in newtons.",
+     "example": "A hand pushing a wall.",
+     "art": "A hand pushing a wall with an arrow."
+    },
+    {
+     "term": "Newton",
+     "meaning": "The unit for measuring a force, where one newton is about the weight of a 100 gram tomato.",
+     "example": "A hand pushing with 50 newtons.",
+     "art": "A tomato in a hand."
+    },
+    {
+     "term": "Net force",
+     "meaning": "What is left when all the forces on one thing are added, taking direction into account.",
+     "example": "Two pulls of 5 newtons in opposite directions give a net force of zero.",
+     "art": "A box with two arrows pulling opposite ways."
+    },
+    {
+     "term": "Friction",
+     "meaning": "The rubbing force of a surface, which slows things that slide on it.",
+     "example": "A carrom striker stops sooner on a rough floor because of friction.",
+     "art": "A foot on the floor with arrows."
+    },
+    {
+     "term": "Inertia",
+     "meaning": "The tendency of every thing to keep its motion, which is bigger for a bigger mass.",
+     "example": "A heavy cart is harder to start and to stop.",
+     "art": "A heavy cart and a light cart."
+    },
+    {
+     "term": "First law",
+     "meaning": "The rule that a thing keeps doing what it is doing, at rest or moving straight at a steady speed, until a net force acts.",
+     "example": "A puck on smooth ice keeps sliding.",
+     "art": "A puck sliding on ice."
+    },
+    {
+     "term": "Mass",
+     "meaning": "How much matter is in something, counted in kilograms.",
+     "example": "A 40 kilogram girl has less mass than a 60 kilogram man.",
+     "art": "Two skaters of different size."
+    },
+    {
+     "term": "Acceleration",
+     "meaning": "How much the speed of something changes in each second.",
+     "example": "A car going from 0 to 10 metres per second in 5 seconds has an acceleration of 2 metres per second each second.",
+     "art": "A car with speed marks each second."
+    },
+    {
+     "term": "Second law",
+     "meaning": "The rule that acceleration equals the net force divided by the mass.",
+     "example": "The same push gives a light trolley a bigger acceleration than a heavy trolley.",
+     "art": "A light and a heavy cart with equal arrows."
+    },
+    {
+     "term": "Third law",
+     "meaning": "The rule that if A pushes B, then B pushes A just as hard in the opposite direction.",
+     "example": "A swimmer pushes the water back, and the water pushes the swimmer forward.",
+     "art": "Two arrows between a swimmer and the water."
+    },
+    {
+     "term": "Pair",
+     "meaning": "Two forces that two things put on each other, with the same size and opposite directions.",
+     "example": "A hand pushes the wall, and the wall pushes the hand.",
+     "art": "A hand and a wall with two arrows."
+    },
+    {
+     "term": "Weight",
+     "meaning": "The pull of gravity on something.",
+     "example": "A 1 kilogram bag weighs about 10 newtons on Earth.",
+     "art": "A bag with a down arrow."
+    },
+    {
+     "term": "Gravity",
+     "meaning": "The pull between the Earth and everything on it, which science can describe although it has no final answer on what gravity is.",
+     "example": "A mango falls because the Earth pulls it.",
+     "art": "A mango falling."
+    },
+    {
+     "term": "Streamer",
+     "meaning": "A thin strip of tissue paper that shows which way air moves.",
+     "example": "A tissue streamer blows backward behind the balloon's nozzle.",
+     "art": "A tissue strip near a nozzle."
+    },
+    {
+     "term": "Nozzle",
+     "meaning": "The narrow opening that air or gas goes out of.",
+     "example": "The nozzle of a balloon is where you tie the knot.",
+     "art": "A balloon with the nozzle marked."
+    },
+    {
+     "term": "Thrust",
+     "meaning": "The push that moves a rocket forward, which equals the mass of gas thrown out each second times its speed.",
+     "example": "A rocket's thrust comes from its hot gas thrown backward.",
+     "art": "A rocket with a thrust arrow up."
+    },
+    {
+     "term": "Thruster",
+     "meaning": "A small rocket engine used to move a spacecraft a little.",
+     "example": "An astronaut's backpack has small thrusters.",
+     "art": "A spacecraft with small jets."
+    },
+    {
+     "term": "Rocket",
+     "meaning": "A machine that moves by throwing gas out backward, so it does not need air to push on.",
+     "example": "A rocket carries its fuel and burns it.",
+     "art": "A rocket in space."
+    },
+    {
+     "term": "Space",
+     "meaning": "The emptiness above the Earth's air, where rockets and satellites travel, and science has no final answer on what space itself is.",
+     "example": "A rocket in space has no air to push on.",
+     "art": "A dark sky with the Earth's edge and a small rocket."
+    },
+    {
+     "term": "Sodium vapour",
+     "meaning": "Sodium metal turned into a gas, which glows orange.",
+     "example": "The first Thumba rocket let out a cloud of sodium vapour that glowed orange in the dusk.",
+     "art": "A rocket leaving an orange cloud in the evening sky."
+    },
+    {
+     "term": "Magnetic equator",
+     "meaning": "A line round the Earth where the Earth's magnetic field runs level with the ground.",
+     "example": "Thumba was chosen because it lies close to the magnetic equator.",
+     "art": "The Earth with a line round the middle and small arrows lying flat."
+    },
+    {
+     "term": "Chandrayaan",
+     "meaning": "India's series of Moon missions, of which Chandrayaan-3 landed near the Moon's south pole in 2023 CE.",
+     "example": "Rockets lift Chandrayaan into space.",
+     "art": "A rocket on a launch pad."
+    },
+    {
+     "term": "Steady viewpoint",
+     "meaning": "A place to watch from that is not speeding up, slowing down or turning, which physicists call an inertial frame.",
+     "example": "A passenger in a braking bus is not in a steady viewpoint, but a person at the roadside is.",
+     "art": "A bus and a road observer."
+    },
+    {
+     "term": "Foucault pendulum",
+     "meaning": "A heavy weight on a long wire, free to swing in any direction, whose line of swing slowly turns because the Earth turns beneath it.",
+     "example": "A Foucault pendulum hangs in the new Parliament building in New Delhi.",
+     "art": "A heavy ball on a long wire over a floor marked with a clock face."
+    },
+    {
+     "term": "Cyclone",
+     "meaning": "A huge spinning storm of wind and cloud.",
+     "example": "Cyclones over the Bay of Bengal spiral anticlockwise.",
+     "art": "A spiral of cloud seen from above."
+    },
+    {
+     "term": "Orbit",
+     "meaning": "The curved path of one thing around another, such as a moon around a planet.",
+     "example": "The Moon is in orbit around the Earth.",
+     "art": "The Moon circling the Earth."
+    },
+    {
+     "term": "Comet",
+     "meaning": "A ball of ice and rock that travels round the Sun on a long path.",
+     "example": "A comet has a long tail of gas when near the Sun.",
+     "art": "A comet with a tail."
+    },
+    {
+     "term": "Impetus",
+     "meaning": "An old idea that a moving thing carries a push inside it that slowly wears out.",
+     "example": "Some thinkers before Newton used the idea of impetus.",
+     "art": "A ball with a glow inside."
+    },
+    {
+     "term": "Vega",
+     "meaning": "An old Indian word for the push that a bow gives an arrow, which keeps the arrow going until something stops it.",
+     "example": "Thinkers of the Vaisheshika school used vega to explain why an arrow keeps flying.",
+     "art": "An arrow leaving a bow."
+    },
+    {
+     "term": "Relativity",
+     "meaning": "Einstein's theory, which is needed for things near the speed of light and near very heavy things.",
+     "example": "Relativity matters for satellite clocks.",
+     "art": "A clock on the ground and on a satellite."
+    },
+    {
+     "term": "Satellite",
+     "meaning": "A thing that travels round a planet.",
+     "example": "A satellite carries a clock that runs slightly differently from clocks on the ground.",
+     "art": "A satellite near the Earth."
+    },
+    {
+     "term": "Quantum physics",
+     "meaning": "The theory of very small things such as atoms, where Newton's laws are not enough.",
+     "example": "The quantum world is where Newton's laws stop working well.",
+     "art": "A tiny atom with a question mark."
+    },
+    {
+     "term": "Dark matter",
+     "meaning": "Matter that nobody can see, which many astronomers think gives extra pull to stars at the edges of galaxies.",
+     "example": "Stars at the edges of galaxies move faster than the matter we can see would allow.",
+     "art": "A galaxy with a faint ring of dots around it."
+    },
+    {
+     "term": "Momentum",
+     "meaning": "How much motion a thing has, found by multiplying its mass by its velocity.",
+     "example": "A bus has far more momentum than a bicycle at the same speed.",
+     "art": "A bus and a bicycle with arrows."
+    },
+    {
+     "term": "Field",
+     "meaning": "The electric and magnetic pushes and pulls that surround electric charges.",
+     "example": "For fast-moving charges, some momentum is carried for a while by the field between them.",
+     "art": "Two charges with curved lines running between them."
+    },
+    {
+     "term": "Solar sail",
+     "meaning": "A huge thin sheet that sunlight pushes along high above the Earth.",
+     "example": "Some spacecraft have been pushed along by sunlight on solar sails.",
+     "art": "A spacecraft with a large thin square sail."
+    },
+    {
+     "term": "Energy",
+     "meaning": "A number that scientists work out for a thing, which stays the same when things change, although science has no final definition of energy.",
+     "example": "A rocket turns fuel energy into motion.",
+     "art": "A rocket with a flame arrow."
+    },
+    {
+     "term": "Electron",
+     "meaning": "A very tiny particle in an atom.",
+     "example": "Electrons are in every piece of matter.",
+     "art": "A dot circling a ball."
+    },
+    {
+     "term": "Particle",
+     "meaning": "A tiny piece of matter.",
+     "example": "A dust speck is made of many particles.",
+     "art": "Dots in a box."
+    },
+    {
+     "term": "Squid",
+     "meaning": "A sea animal who moves by squirting water out one way and being pushed the other.",
+     "example": "A squid squirts water out of her body and zips backward.",
+     "art": "A squid with a jet of water."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.14.opts",
+   "value": [
+    "The air inside has stopped pushing",
+    "The air inside pushes only on the table",
+    "The tied nozzle holds the balloon down",
+    "Opposite outward pushes cancel, so the net force is zero"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.11.opts",
+   "value": [
+    "They were written by a famous person",
+    "They predicted what nobody had yet seen, like Neptune",
+    "They were taught in every school",
+    "Nobody ever tested them"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.opts",
+   "value": [
+    "The nail does not really push back",
+    "The hammer pushes harder than the nail does",
+    "Only heavy things feel forces",
+    "The forces on the nail decide how the nail moves"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.4.f",
+   "value": "If the Earth pulls you down with 600 newtons, how hard do you pull the Earth, and which way?"
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.17.f",
+   "value": "A horse pulls a cart, and the cart pulls back on the horse. Why does the cart still move?"
+  },
+  {
+   "op": "set",
+   "path": "maths.4.problem",
+   "value": "Gravity pulls a person of 60 kilograms down with close to 600 newtons. The Earth has a mass of about 6 followed by 24 zeros kilograms. Say, without a full calculation, how much smaller the Earth's acceleration is than the person's."
+  }
+ ]
+}

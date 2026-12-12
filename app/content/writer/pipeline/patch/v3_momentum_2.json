@@ -1,0 +1,75 @@
+{
+ "unit": "sci.motion.momentum.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "terms.12.meaning",
+   "value": "A number that physicists work out for a situation and that stays the same as things change, though nobody knows what energy is underneath."
+  },
+  {
+   "op": "set",
+   "path": "terms.17.meaning",
+   "value": "The amount of turning in a thing, which grows with the mass, its distance from the middle and its speed of turning."
+  },
+  {
+   "op": "set",
+   "path": "terms.29.meaning",
+   "value": "A property of matter that makes some things attract and others push apart."
+  },
+  {
+   "op": "set",
+   "path": "terms.29.example",
+   "value": "Rubbing a balloon on hair moves charge from the hair to the balloon."
+  },
+  {
+   "op": "set",
+   "path": "terms.37.meaning",
+   "value": "The time when one thing in the sky moves in front of another and hides it."
+  },
+  {
+   "op": "set",
+   "path": "terms.37.example",
+   "value": "In a solar eclipse the Moon hides the Sun."
+  },
+  {
+   "op": "set",
+   "path": "terms.39.meaning",
+   "value": "Time is how long something lasts or when it happens, which we measure with clocks, though science has no final definition of it."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.4.p",
+   "value": "A 3 kg trolley at 4 metres per second sticks to a 1 kg trolley at rest. How many joules become heat?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.7.p",
+   "value": "A 0.16 kg ball hits a wall at 10 metres per second and bounces back at 5. How much momentum does the wall gain?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.7.p",
+   "value": "A 0.16 kg ball hits a wall at 10 metres per second and bounces back at 5. What momentum does the wall gain?"
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.p",
+   "value": "A ball bounces straight back from a wall at its arrival speed. How much more momentum does the wall gain than from a clay ball that sticks?"
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.opts",
+   "value": [
+    "In the middle",
+    "Nearer the light car's start",
+    "Nearer the heavy car; the light one goes three times as far",
+    "At the heavy car's start"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "maths.3.problem",
+   "value": "A marble falls into flour from 10 centimetres, and then from 40 centimetres. How many times faster does it arrive from 40? How many times deeper should the dent be?"
+  }
+ ]
+}

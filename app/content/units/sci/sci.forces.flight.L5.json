@@ -1068,7 +1068,7 @@
   },
   {
    "t": "mcq",
-   "p": "A pilot tilts the nose up more and more. The air tumbles over the top and the lift drops suddenly. What is this called?",
+   "p": "A pilot keeps raising the nose. The air tumbles over the top and the lift drops suddenly. What is this called?",
    "opts": [
     "A stall",
     "A glide",
@@ -2242,7 +2242,7 @@
      "t": "write",
      "p": "Why does an airliner slide out flaps before landing, and draw them in again after take-off?",
      "lines": 3,
-     "a": "Flaps make the wing bigger and more curved, so it makes enough lift at the slow landing speed. They add a lot of drag, so the pilots draw them in once the plane has climbed away.",
+     "a": "Flaps make the wing bigger, with a deeper curve, so it makes enough lift at the slow landing speed. They add a lot of drag, so the pilots draw them in once the plane has climbed away.",
      "why": "A strong answer says what flaps do for lift at slow speed and what they cost in drag.",
      "outcome": 0
     },

@@ -1,0 +1,12 @@
+{
+ "unit": "sci.making-things.biomimicry.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "cards_mins",
+   "value": 30
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

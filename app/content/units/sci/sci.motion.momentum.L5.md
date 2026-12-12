@@ -15,43 +15,46 @@
 6. You will be able to explain, with an example, how a sameness in nature gives a conserved amount, and where that sameness may fail.
 
 ## Terms
-- **Momentum**: The amount of motion in a thing. You find it by multiplying the thing's mass by its velocity. *e.g.* A 2 kilogram trolley rolling at 3 metres per second has a momentum of 6 kilogram metres per second.
-- **Mass**: How much matter a thing holds. It shows how hard the thing is to push, and it is counted in kilograms. *e.g.* A full steel bucket has more mass than an empty one, so it is harder to get moving.
-- **Velocity**: A speed together with its direction. *e.g.* A cart going 2 metres per second to the right and a cart going 2 metres per second to the left have the same speed. Their velocities differ.
-- **Conserved**: Kept the same in total. A conserved amount can move between things or change its form, and the total stays put. *e.g.* The money in a shop's till and credit book adds up to the same total, even when it moves from one to the other.
-- **Ledger**: A book of accounts. In this lesson, the list of what a total was before and after, one line for each thing. *e.g.* Padma akka's bahi-khata lists every rupee that came in and every rupee that went out.
+- **Conserved**: Kept the same in total, so that a conserved amount can move between things or change its form while the total stays put. *e.g.* The money in a shop's till and credit book adds up to the same total, even when it moves from one to the other.
+- **Ledger**: A book of accounts, which in this lesson lists what a total was before and after, one line for each thing. *e.g.* Padma akka's bahi-khata lists every rupee that came in and every rupee that went out.
 - **Closed account**: A count that includes everything that can take part, so nothing can come in or go out unseen. *e.g.* A marble and the table together form a closed account for the marble's movement, but the marble alone does not.
-- **Collision**: The moment two things hit or bump each other. *e.g.* Two carrom coins clicking together on the board are in a collision.
-- **Perfect bounce**: A collision that keeps both momentum and movement energy, with nothing lost to heat or sound. Real bounces come close but are never perfect. *e.g.* A steel ball dropped on a steel plate comes close to a perfect bounce.
-- **Kinetic energy**: Movement energy: half the mass multiplied by the speed multiplied by itself. It is counted in joules. *e.g.* A 2 kilogram trolley at 3 metres per second has half of 2 times 3 times 3, which is 9 joules.
-- **Joule**: The unit in which energy is counted. One joule is about the energy to lift a small apple one metre. *e.g.* Lifting a 100 gram apple from a table to the height of your eyes takes about one joule.
-- **Energy**: A number that physicists work out for a situation and that stays the same as things change. Nobody has a final answer to what energy is underneath the number. *e.g.* Energy in food, in a stretched band and in a rolling car are counted as one kind of number.
-- **Heat**: Energy in the jiggling of the tiny parts a thing is made of. *e.g.* Rub your palms together fast and they warm, because the movement became jiggling of tiny parts.
-- **Pocket**: A place where a conserved amount can be kept. Energy has many pockets, such as movement, height, springs, heat and sound. *e.g.* A spring pulled back holds energy in the spring pocket, and letting go moves it to the movement pocket.
-- **Bounciness number**: The speed at which two things move apart, divided by the speed at which they came together. It runs from 0 for sticking to 1 for a perfect bounce. *e.g.* Wet clay that sticks has a bounciness number of 0.
-- **Balance point**: The average of the places of all the parts of a thing, counting each part by its mass. It is also called the centre of mass. *e.g.* A ladle balanced on one finger rests at its balance point.
-- **Angular momentum**: The amount of turning in a thing. It grows with the mass, with how far the mass is from the middle and with how fast it turns. *e.g.* A skater pulling in her arms keeps her angular momentum, so she spins faster.
-- **Spin**: Turning round and round on the spot. *e.g.* A Kathak dancer's chakkar is a spin.
-- **Tide**: The rise and fall of the sea, caused mostly by the Moon's pull on the oceans. *e.g.* At Mumbai's Marine Drive the sea comes up the wall at high tide and goes far down at low tide.
-- **Orbit**: The path of one thing round another that pulls it, such as the Moon round the Earth. *e.g.* The Moon takes about a month to go once round the Earth in its orbit.
-- **Symmetry**: A change that leaves something looking or working the same. This lesson also calls it a sameness. *e.g.* A kolam looks the same after a quarter turn, so a quarter turn is one of its symmetries.
-- **Conservation law**: A rule that says a certain amount keeps the same total. Momentum, energy and electric charge each have one. *e.g.* The rule that total momentum stays the same in a closed account is a conservation law.
-- **Electric charge**: A property of matter that makes some things attract and others push apart. Rubbing a balloon on hair moves charge from one to the other. *e.g.* A balloon rubbed on hair gains charge, and the hair loses exactly as much.
-- **Mechanical equivalent of heat**: The fixed number of joules that make a given amount of warming. For water it is about 4.2 joules for each gram warmed by one degree. *e.g.* Joule found it by letting falling weights turn a paddle in water.
-- **Universe**: Everything there is that we know of: all space, all matter and all energy. *e.g.* The Earth, the Sun and the far galaxies are all in the universe.
-- **Redshift**: The stretching of light's waves, which makes the light redder, as space grows while the light crosses it. *e.g.* Light from a far galaxy arrives redder than it left.
-- **Newton's cradle**: A row of hanging steel balls. Lift one, let it hit the row, and one ball at the far end swings away. *e.g.* On a desk toy, one ball in and one ball out shows momentum passing along the row.
-- **Recoil**: The backward movement of a thing that has pushed something forward. *e.g.* A cannon moves back a little when the shell leaves forward.
+- **Pocket**: A place where a conserved amount can be kept, such as movement, height, springs, heat and sound for energy. *e.g.* A spring pulled back holds energy in the spring pocket, and letting go moves it to the movement pocket.
+- **Mass**: How much matter a thing holds, which shows how hard it is to push and is counted in kilograms. *e.g.* A full steel bucket has more mass than an empty one, so it is harder to get moving.
+- **Velocity**: A speed together with its direction. *e.g.* A cart going 2 metres per second to the right and a cart going 2 metres per second to the left have the same speed. Their velocities differ.
+- **Momentum**: The amount of motion in a thing, found by multiplying its mass by its velocity. *e.g.* A 2 kilogram trolley rolling at 3 metres per second has a momentum of 6 kilogram metres per second.
 - **Plus and minus**: A way to show direction: one direction counts as plus and the opposite counts as minus. *e.g.* Rightward momentum is plus 6 and leftward momentum is minus 6, so together they make 0.
-- **Galaxy**: A huge family of stars, gas and dust held together by gravity. Our Sun is one star in the Milky Way galaxy. *e.g.* On a dark night away from city lights, a pale band of the Milky Way crosses the sky.
-- **Eclipse**: The time when one thing in the sky moves in front of another and hides it. A solar eclipse is when the Moon hides the Sun. *e.g.* During a lunar eclipse the Earth's shadow falls on the Moon.
-- **Spectrum**: The spread of colours when light is split, as a prism or a rainbow does. Each kind of atom adds its own pattern of lines. *e.g.* A prism turns a beam of sunlight into a band of colours from red to violet.
+- **Collision**: The moment two things hit or bump each other. *e.g.* Two carrom coins clicking together on the board are in a collision.
+- **Conservation law**: A rule that says a certain amount keeps the same total, as momentum, energy and electric charge each do. *e.g.* The rule that total momentum stays the same in a closed account is a conservation law.
+- **Kinetic energy**: Movement energy, which is half the mass multiplied by the speed and by the speed again, counted in joules. *e.g.* A 2 kilogram trolley at 3 metres per second has half of 2 times 3 times 3, which is 9 joules.
+- **Joule**: The unit in which energy is counted, where one joule is about the energy to lift a 100 gram tomato by one metre. *e.g.* Lifting a 100 gram tomato from a table to a shelf one metre higher takes about one joule.
+- **Energy**: A number that physicists work out for a situation and that stays the same as things change, though nobody knows what energy is underneath. *e.g.* Energy in food, in a stretched band and in a rolling car are counted as one kind of number.
+- **Heat**: Energy in the jiggling of the tiny parts a thing is made of. *e.g.* Rub your palms together fast and they get hot, because the movement became jiggling of tiny parts.
+- **Bounciness number**: The speed at which two things move apart divided by the speed at which they came together, which scientists also call the coefficient of restitution. *e.g.* Wet clay that sticks has a bounciness number of 0, and a perfect bounce would have 1.
+- **Perfect bounce**: A collision that keeps both momentum and movement energy, which scientists call an elastic collision. *e.g.* A steel ball dropped on a steel plate comes close to a perfect bounce, though no real bounce is perfect.
+- **Balance point**: The average of the places of all the parts of a thing, counting each part by its mass, which is also called the centre of mass. *e.g.* A ladle balanced on one finger rests at its balance point.
+- **Angular momentum**: The amount of turning in a thing, which grows with the mass, its distance from the middle and its speed of turning. *e.g.* A skater pulling in her arms keeps her angular momentum, so she spins faster.
+- **Spin**: Turning round and round on the spot. *e.g.* A Kathak dancer's chakkar is a spin.
+- **Chakkar**: A fast run of turns on the spot in Kathak dance. *e.g.* A Kathak dancer pulls her arms in during a chakkar to turn faster.
+- **Pambaram**: A wooden top that is spun with a string in Tamil Nadu. *e.g.* A pambaram keeps turning for a long time, because very little outside twist acts on it.
+- **Tide**: The rise and fall of the sea, which is caused mostly by the Moon's pull on the oceans. *e.g.* At Mumbai's Marine Drive the sea comes up the wall at high tide and goes far down at low tide.
+- **Orbit**: The path of one thing round another that pulls it, such as the Moon round the Earth. *e.g.* The Moon takes about a month to go once round the Earth in its orbit.
+- **Laser**: A very narrow, strong beam of light of one colour. *e.g.* Scientists time a laser flash that bounces off mirrors on the Moon to measure how far away it is.
 - **Fossil**: The remains or marks of a living being from long ago, kept in rock. *e.g.* A coral fossil can show growth lines, one for each day, in the rock.
-- **Atom**: A very small piece of matter. Everything we touch is made of atoms, and each kind of atom is a different element. *e.g.* A drop of water holds more atoms than there are grains of sand on a beach.
-- **Inertia**: The way a thing keeps going as it is, standing still or moving in a straight line, until something pushes it. *e.g.* A passenger lurches forward when a bus brakes, because her body keeps moving.
+- **Pendulum**: A weight that swings to and fro on a string or a rod. *e.g.* A pendulum clock keeps time with the steady swing of a pendulum.
+- **Symmetry**: A change that leaves something looking or working the same, which this lesson also calls a sameness. *e.g.* A kolam looks the same after a quarter turn, so a quarter turn is one of its symmetries.
+- **Kolam**: A pattern drawn with rice flour at a doorstep in South India, often with matching sides. *e.g.* Many kolams look exactly the same after a quarter turn.
+- **Noether's theorem**: Emmy Noether's proof, from 1918, that each sameness in nature's laws gives one conserved amount. *e.g.* Sameness of place gives momentum, and sameness in time gives energy.
+- **Electric charge**: A property of matter that makes some things attract and others push apart. *e.g.* Rubbing a balloon on hair moves charge from the hair to the balloon.
+- **Neutrino**: A tiny particle with no electric charge, which passes through almost everything. *e.g.* Pauli guessed in 1930 that an unseen particle carried away missing energy, and it was found in 1956.
+- **Hydrogen**: The lightest kind of atom, which is common in stars and gives light of its own pattern of colours. *e.g.* Light from far galaxies shows the same pattern of colours from hydrogen as a lamp in a laboratory.
+- **Atom**: A very small piece of matter, so that everything we touch is made of atoms. *e.g.* A drop of water holds more atoms than there are grains of sand on a beach.
 - **Particle**: A very small piece of something, such as an atom or a smaller part of an atom. *e.g.* Dust in a sunbeam is made of tiny particles.
-- **Relativity**: A theory by Albert Einstein about space, time and how things move, and how they look to different watchers. *e.g.* Relativity says that moving clocks tick more slowly as seen by a watcher who is not moving along with them.
-- **Time**: We use the word to mean how long something lasts or when it happens, and we measure it with clocks. Science has no final definition of time, and nobody yet knows whether time is basic or comes from something deeper. What do you think time is? *e.g.* A pendulum clock counts seconds, yet nobody can say what a second is made of.
+- **Galaxy**: A huge family of stars, gas and dust held together by gravity. *e.g.* On a dark night away from city lights, a pale band of the Milky Way crosses the sky.
+- **Universe**: Everything there is that we know of, which includes all space, all matter and all energy. *e.g.* The Earth, the Sun and the far galaxies are all in the universe.
+- **Cosmologist**: A scientist who studies the whole universe, how it began and how it changes. *e.g.* Cosmologists disagree about the total energy of the whole universe.
+- **Eclipse**: The time when one thing in the sky moves in front of another and hides it. *e.g.* In a solar eclipse the Moon hides the Sun.
+- **Newton's cradle**: A row of hanging steel balls in which one ball swings in, and one ball at the far end swings away. *e.g.* On a desk toy, one ball in and one ball out shows momentum passing along the row.
+- **Time**: Time is how long something lasts or when it happens, which we measure with clocks, though science has no final definition of it. *e.g.* A pendulum clock counts seconds, yet nobody can say what a second is made of.
 
 ## Explanations
 ### A conserved amount can move from place to place, and the total stays the same · *defined*
@@ -345,7 +348,7 @@ Sowmya looked at the two books side by side on the counter. One total was kept b
 ## Games
 ### g1 · The Ledger Duel: a card game of before and after (25 min)
 - **rules:** There are 12 cards. Each card is a collision, with a question on the front and the answer with its working on the back.; Players take turns as the Keeper. The player on the Keeper's left is the Reader. With two players, the other player is always the Reader. When playing alone, read a card, write your answer and then check the back.; The Reader takes the top card, reads the front aloud and keeps the back hidden. The Keeper writes an answer with the working on a slip of paper.; The Reader turns the card over. A right answer scores 1 point and the Keeper keeps the card. A wrong answer sends the card to the tricky pile and scores 0.; Energy bonus: on a sticking or bouncing card, the Keeper may say before the turn-over whether movement energy was kept or lost. A right call scores 1 extra point.; The main round is over when the pile is empty. Every player has had the same number of turns, because 12 cards divide evenly. That is 6 turns each for 2 players, 4 for 3 players and 3 for 4 players.; Tricky round: shuffle the tricky pile and play it once more in the same way. The Keeper of each tricky card scores 1 point for a right answer. A wrong answer in this round is simply set aside, and the card is not played again. This round ends when the tricky pile is empty.; The player with the most points wins. If players are tied, they share the win, because a ledger game is about getting the totals right.
-- **Printable cards: 12 ledger cards:** Sticking. A 2 kg trolley at 3 metres per second hits a 1 kg trolley at rest and they stick. How fast is the pair? (back: Momentum before: 2 × 3 = 6. The pair has mass 3, so 6 ÷ 3 = 2 metres per second. Movement energy was lost to heat and sound.); Sticking. A 1 kg trolley at 9 metres per second hits a 2 kg trolley at rest and they stick. How fast is the pair? (back: Momentum before: 1 × 9 = 9. The pair has mass 3, so 9 ÷ 3 = 3 metres per second. Movement energy was lost.); Sticking. A 3 kg trolley at 4 metres per second hits a 1 kg trolley at rest and they stick. How fast is the pair? (back: Momentum before: 3 × 4 = 12. The pair has mass 4, so 12 ÷ 4 = 3 metres per second. Movement energy was lost.); Head on, sticking. A 3 kg trolley goes right at 2 metres per second. A 2 kg trolley goes left at 3 metres per second. They stick. What happens? (back: Right is plus: 3 × 2 = +6. Left is minus: 2 × 3 = −6. The total is 0, so the pair stops. Movement energy was lost.); Head on, sticking. A 2 kg trolley goes right at 4 metres per second. A 2 kg trolley goes left at 2 metres per second. They stick. Which way, and how fast? (back: Right is plus: +8 and −4 make +4. The pair has mass 4, so 4 ÷ 4 = 1 metre per second, to the right. Movement energy was lost.); Pulling apart. A 2 kg car and a 1 kg car start still. A band throws them apart, and the 1 kg car leaves at 4 metres per second to the left. How fast does the 2 kg car go? (back: The total must stay 0. The light car has −4. The heavy car must have +4, so 4 ÷ 2 = 2 metres per second to the right.); Perfect bounce. A 3 kg trolley at 2 metres per second hits a 1 kg trolley at rest. How fast is each one afterwards? (back: The heavy trolley goes on at 1 metre per second and the light one leaves at 3. Check: 3 × 1 + 1 × 3 = 6, which was the momentum before. Movement energy is kept.); Perfect bounce. A 1 kg trolley at 2 metres per second hits a 3 kg trolley at rest. How fast is each one afterwards, and which way? (back: The light trolley comes back at 1 metre per second, which is −1. The heavy one moves forward at 1. Check: −1 + 3 = 2, as before. Movement energy is kept.); Perfect bounce. A 2 kg trolley at 3 metres per second hits a 2 kg trolley at rest. How fast is each one afterwards? (back: The first stops and the second leaves at 3 metres per second, like the end balls in a Newton's cradle. Momentum 6 passes along. Movement energy is kept.); Energy. A 2 kg trolley at 3 metres per second sticks to a 1 kg trolley at rest. How many joules of movement energy go into heat and sound? (back: Before: half of 2 × 3 × 3 = 9 joules. After: the pair at 2 metres per second has half of 3 × 2 × 2 = 6 joules. So 3 joules were lost.); Energy. A 4 kg trolley at 2 metres per second sticks to a 4 kg trolley at rest. How many joules go into heat and sound? (back: Before: half of 4 × 2 × 2 = 8 joules. After: the pair at 1 metre per second has half of 8 × 1 × 1 = 4 joules. So 4 joules were lost.); Bounciness. A ball is dropped from 100 centimetres and bounces back up to 64 centimetres. What is its bounciness number? (back: The bounciness number is the square root of 64 ÷ 100, which is the square root of 0.64. That is 0.8.)
+- **Printable cards: 12 ledger cards:** Sticking. A 2 kg trolley at 3 metres per second hits a 1 kg trolley at rest and they stick. How fast is the pair? (back: Momentum before: 2 × 3 = 6. The pair has mass 3, so 6 ÷ 3 = 2 metres per second. Movement energy was lost to heat and sound.); Bounce or stick. A 0.5 kg ball hits a wall at 4 metres per second. A clay ball of this size sticks. A rubber one bounces straight back at 4. How much momentum does the wall gain in each case? (back: Clay: 0.5 × 4 = 2. Rubber: the momentum goes from +2 to −2, a change of 4. The bouncing ball hands over twice as much.); Sticking. A 3 kg trolley at 4 metres per second hits a 1 kg trolley at rest and they stick. How fast is the pair? (back: Momentum before: 3 × 4 = 12. The pair has mass 4, so 12 ÷ 4 = 3 metres per second. Movement energy was lost.); Head on, sticking. A 3 kg trolley goes right at 2 metres per second. A 2 kg trolley goes left at 3 metres per second. They stick. What happens? (back: Right is plus: 3 × 2 = +6. Left is minus: 2 × 3 = −6. The total is 0, so the pair stops. Movement energy was lost.); Head on, sticking. A 2 kg trolley goes right at 4 metres per second. A 2 kg trolley goes left at 2 metres per second. They stick. Which way, and how fast? (back: Right is plus: +8 and −4 make +4. The pair has mass 4, so 4 ÷ 4 = 1 metre per second, to the right. Movement energy was lost.); Pulling apart. A 2 kg car and a 1 kg car start still. A band throws them apart, and the 1 kg car leaves at 4 metres per second to the left. How fast does the 2 kg car go? (back: The total must stay 0. The light car has −4. The heavy car must have +4, so 4 ÷ 2 = 2 metres per second to the right.); Perfect bounce. A 3 kg trolley at 2 metres per second hits a 1 kg trolley at rest. How fast is each one afterwards? (back: The heavy trolley goes on at 1 metre per second and the light one leaves at 3. Check: 3 × 1 + 1 × 3 = 6, which was the momentum before. Movement energy is kept.); Perfect bounce. A 1 kg trolley at 2 metres per second hits a 3 kg trolley at rest. How fast is each one afterwards, and which way? (back: The light trolley comes back at 1 metre per second, which is −1. The heavy one moves forward at 1. Check: −1 + 3 = 2, as before. Movement energy is kept.); Perfect bounce. A 2 kg trolley at 3 metres per second hits a 2 kg trolley at rest. How fast is each one afterwards? (back: The first stops and the second leaves at 3 metres per second, like the end balls in a Newton's cradle. Momentum 6 passes along. Movement energy is kept.); Energy. A 2 kg trolley at 3 metres per second sticks to a 1 kg trolley at rest. How many joules of movement energy go into heat and sound? (back: Before: half of 2 × 3 × 3 = 9 joules. After: the pair at 2 metres per second has half of 3 × 2 × 2 = 6 joules. So 3 joules were lost.); Spin. Two weights turn once each second, 0.9 metres from the middle of a stool. They are pulled in to 0.3 metres. How many turns each second now? (back: 9 turns each second. The distance is a third, so its effect is a ninth, and the turning must go 9 times as fast to keep the same total.); Bounciness. A ball is dropped from 100 centimetres and bounces back up to 64 centimetres. What is its bounciness number? (back: The bounciness number is the square root of 64 ÷ 100, which is the square root of 0.64. That is 0.8.)
 - **Printable score sheet: Score sheet, to copy by hand: one row for each player and columns for the main round, the energy bonus and the tricky round:** Player name. Main round points. Energy bonus points. Tricky round points. Total.
 - **g1s1 (5 min)**  
   *Parent does:* Cut out the 12 cards and shuffle them. Read the rules together. Put the cards in one face-down pile and give each player a slip of paper and a pencil.  
@@ -537,6 +540,11 @@ Sowmya looked at the two books side by side on the counter. One total was kept b
   *Parent says:* Is there another way to keep the passenger on that does not touch the bumper at all?  
   *Child mode:* Try a rougher roof or a small rim. Test three times. Which design is best?
   - Note: A rougher roof holds the passenger by friction, and a rim blocks it. These solve the problem with a different pocket in the ledger.
+- **ch1s4 (3 min)**  
+  *Parent does:* Write your best design and how many times out of three the passenger stayed on. Say what you would change next.  
+  *Parent says:* Which design kept the passenger on best? What would you change next?  
+  *Child mode:* Write your best design and the count. Say what you would change.
+  - Think: Why might a longer, softer stop be gentler on the passenger?
 
 ## Worksheets
 ### Keeping the ledger (core) (core, 15 questions)
@@ -550,8 +558,8 @@ Sowmya looked at the two books side by side on the counter. One total was kept b
 4. (mcq) After two clay lumps stick, how does the pair's movement energy compare with before?  
    Options: More, because the pair is heavier / Exactly the same / Less, because some went to heat and sound  
    **Answer:** Less, because some went to heat and sound. *Why:* The pair is heavier but slower, and some movement energy went into heat, sound and dents. Momentum is the one that stays the same.
-5. (count) Two 4 kg trolleys stick, one at 2 metres per second and one at rest. How many joules turn into heat?  
-   **Answer:** 4. *Why:* Before: half of 4 × 2 × 2 = 8 joules. After: the pair at 1 metre per second has half of 8 × 1 × 1 = 4 joules. So 4 joules were lost.
+5. (count) A 3 kg trolley at 4 metres per second sticks to a 1 kg trolley at rest. How many joules become heat?  
+   **Answer:** 6. *Why:* Before: half of 3 × 4 × 4 = 24 joules. The pair has mass 4 and a speed of 3, so after: half of 4 × 3 × 3 = 18 joules. So 6 joules were lost.
 6. (sort) Sort each collision by what it does with movement energy.  
    **Answer:** a steel ball bouncing off a steel plate → Gives back almost all; wet clay lumps clapped together → Loses much to heat and sound; a car crumpling in a crash → Loses much to heat and sound; two carrom coins clicking apart → Gives back almost all; railway wagons coupling with a clank → Loses much to heat and sound. *Why:* Hard, springy things give most of the energy back. Soft or bending things turn it into heat, sound and dents.
 7. (match) Match each word to its meaning.  
@@ -562,7 +570,7 @@ Sowmya looked at the two books side by side on the counter. One total was kept b
    Options: 20 centimetres from each start / 10 centimetres from each start / At one car's start  
    **Answer:** 20 centimetres from each start. *Why:* Equal cars get equal momentum in opposite directions and travel equal distances. Together they cover 40, so each covers 20.
 10. (mcq) One car is twice as heavy as the other. They start 30 centimetres apart. How far does the heavy car go?  
-   Options: 15 centimetres / 20 centimetres / 10 centimetres  
+   Options: 15 centimetres / 20 centimetres / 30 centimetres / 10 centimetres  
    **Answer:** 10 centimetres. *Why:* The heavy car goes half as fast, so half as far as the light car. The light car goes 20 and the heavy car goes 10, which add to 30.
 11. (write) Why does the lighter car travel farther in the Meeting Point test?  
    **Answer:** Both cars get the same amount of momentum, one the opposite of the other. The lighter car has less mass, so it needs more speed to hold the same momentum, and in the same time it goes farther.. *Why:* A strong answer says the momentum is equal and opposite and links the lighter mass to the higher speed.
@@ -587,8 +595,8 @@ Sowmya looked at the two books side by side on the counter. One total was kept b
    **Answer:** True. *Why:* With a 3 kg trolley at 2 metres per second, the light 1 kg trolley leaves at 3. The heavy trolley passes on a lot of its movement to a small mass.
 5. (count) Two weights turn once a second, 0.6 metres from the middle. They are pulled in to 0.3 metres. Turns each second now?  
    **Answer:** 4. *Why:* The distance halved, and the turning amount depends on the distance times itself, so it needs 2 × 2 = 4 times the spin.
-6. (count) Suppose the Moon moved 4 centimetres further away each year. After 1,000 years, how many metres further away would it be?  
-   **Answer:** 40. *Why:* 4 × 1,000 = 4,000 centimetres, which is 40 metres.
+6. (count) The Earth's day grows longer by about 0.002 seconds in a century. How many seconds longer after 500 centuries?  
+   **Answer:** 1. *Why:* 500 × 0.002 = 1 second. A change too small to notice can add up over a long time.
 7. (match) Match each sameness to the amount it gives.  
    **Answer:** sameness from place to place → momentum; sameness through time → energy; sameness of direction → angular momentum. *Why:* Noether's theorem pairs each smooth sameness with one ledger. Where there is no sameness, there is no ledger.
 8. (order) Order these from the least to the most momentum.  
@@ -596,9 +604,9 @@ Sowmya looked at the two books side by side on the counter. One total was kept b
 9. (mcq) Which statement about energy do physicists agree on?  
    Options: Energy is a fluid that flows between things / We can count it, but nobody agrees what it is underneath / Energy is the ability to do work, and that is all  
    **Answer:** We can count it, but nobody agrees what it is underneath. *Why:* The number works very well. What lies underneath the number has no agreed answer, so no one-line definition settles it.
-10. (mcq) A ball dropped from four times the height reaches twice the speed. Which number grows fourfold?  
-   Options: Mass times speed times speed / Mass times speed / The speed alone  
-   **Answer:** Mass times speed times speed. *Why:* Doubling the speed doubles mass times speed, but it quadruples mass times speed times speed. Half of this is the movement energy that Leibniz counted.
+10. (mcq) A firework shell bursts and the sparks fly out every way. Which path does the balance point of all the sparks follow?  
+   Options: It stays where the shell burst / It flies off with the biggest spark / It carries on along the shell's own path / It falls straight down  
+   **Answer:** It carries on along the shell's own path. *Why:* Forces inside a group cannot change how its balance point moves. Only outside forces such as gravity steer it, so it carries on along the shell's own path.
 11. (write) A friend says: 'In a sticky crash, energy is destroyed.' How would you reply?  
    **Answer:** Energy is not destroyed. The pair's movement energy is less, but the difference went into heat, sound and dents. The count only looks short if we leave those pockets out of the account.. *Why:* A strong answer names the other pockets and says the total is kept.
 12. (draw) Draw before and after: a 3 kg trolley at 2 metres per second bounces perfectly off a 1 kg trolley at rest.  
@@ -608,7 +616,7 @@ Sowmya looked at the two books side by side on the counter. One total was kept b
 14. (truefalse) A cat dropped upside down can turn herself over in the air without anything pushing her.  
    **Answer:** True. *Why:* She moves the front and back of her body in turn, so the whole body's turning amount stays zero while she turns over. Spin has its own ledger.
 15. (mcq) A pulled-back toy car is let go. Which pockets of energy are involved?  
-   Options: The movement pocket gives to the spring pocket / The spring pocket gives to the movement pocket / Nothing moves between pockets  
+   Options: Nothing moves between pockets / The movement pocket gives to the spring pocket / The spring pocket gives only to the heat pocket / The spring pocket gives to the movement pocket  
    **Answer:** The spring pocket gives to the movement pocket. *Why:* The pulled-back spring holds the energy. When it is let go, the energy moves to the car's movement, with a little to heat and sound.
 ### Faulty sums and open questions (challenge) (challenge, 15 questions)
 1. (mcq) A moving 3 kg trolley sticks to a still 3 kg trolley. Why can the pair not keep the first speed?  
@@ -628,15 +636,15 @@ Sowmya looked at the two books side by side on the counter. One total was kept b
    **Answer:** ['A ball that does not bounce', 'A ball that comes back to 16 centimetres', 'A ball that comes back to 49 centimetres', 'A ball that comes back to 81 centimetres']. *Why:* Their bounciness numbers are 0, 0.4, 0.7 and 0.9.
 7. (sort) Sort each claim by how solid it is.  
    **Answer:** total momentum stays the same in a closed account → Solid and tested; what energy is underneath the number → Still open; a smooth sameness gives a conserved amount → Solid and tested; whether energy is kept for the whole expanding universe → Still open. *Why:* Noether's theorem and the ledgers are tested very well. The meaning of energy and the whole universe's total are still argued about.
-8. (mcq) A 0.16 kg ball hits a wall at 10 metres per second and bounces back at 5. Momentum gained by the wall?  
-   Options: 1.6 kilogram metres per second / 2.4 kilogram metres per second / 0.8 kilogram metres per second  
+8. (mcq) A 0.16 kg ball hits a wall at 10 metres per second and rebounds at 5. What momentum does the wall gain?  
+   Options: 1.6 kilogram metres per second / 0.8 kilogram metres per second / 3.2 kilogram metres per second / 2.4 kilogram metres per second  
    **Answer:** 2.4 kilogram metres per second. *Why:* The ball's momentum goes from +1.6 to −0.8. The change is 2.4, and the wall gains exactly that.
 9. (count) A 1 kg trolley goes right and a 3 kg one goes left, both at 2 metres per second. They stick. Speed?  
    **Answer:** 1. *Why:* Right is plus: +2 and −6 make −4. The pair has mass 4, so 4 ÷ 4 = 1 metre per second, to the left.
 10. (truefalse) Because the universe is the same today as in its early days, energy is certainly kept for the whole universe.  
    **Answer:** False. *Why:* False. The early universe was not the same as today. Some cosmologists say energy need not be kept for the whole universe, and others add a gravity pocket. It is still discussed.
-11. (write) Explain, with the Meeting Point test, why the total momentum is zero even though both cars move.  
-   **Answer:** The cars start still, so the total is 0. After the release, one has plus momentum and the other has the same amount of minus. They add to 0, so neither car made motion from nothing.. *Why:* A strong answer counts directions as plus and minus.
+11. (match) Match each thinker with what they found.  
+   **Answer:** Rumford → Saw a cannon drill keep making heat, and argued that heat is a kind of motion; Joule → Measured how much heat falling weights make; Descartes → Said a total of motion is kept, but left out direction; Noether → Tied each sameness in nature's laws to one conserved amount. *Why:* Each of them helped to work out which amounts nature keeps, and why.
 12. (draw) Sketch a pattern that looks the same after a quarter turn, and mark one change that would not leave it the same.  
    **Answer:** A pattern such as a four-pointed kolam, with a note that a quarter turn leaves it the same and a slide sideways does not.. *Why:* A sameness is a change that leaves something the same. The sketch should show both a change that works and one that does not.
 13. (perspective) Imagined views on the energy of the whole expanding universe.  
@@ -654,53 +662,48 @@ Sowmya looked at the two books side by side on the counter. One total was kept b
 
 ## Quiz
 1. (mcq) A 2 kg trolley at 4 metres per second sticks to a 2 kg trolley at rest. How fast is the pair?  
-   Options: 4 metres per second / 2 metres per second / 8 metres per second  
-   **Answer:** 2 metres per second. *Why:* Momentum before is 2 × 4 = 8. The pair has mass 4, so the speed is 8 ÷ 4 = 2. If you chose 4, you forgot the new mass joins the count.
+   Options: 4 metres per second / 8 metres per second / 2 metres per second / 1 metre per second  
+   **Answer:** 2 metres per second. *Why:* Momentum before is 2 × 4 = 8. The pair has mass 4, so the speed is 8 ÷ 4 = 2. If you chose 4, you forgot that the second trolley joins the count.
 2. (mcq) Two equal toy cars roll towards each other at the same speed and stick. What happens?  
-   Options: They go on at the same speed / They roll off at double speed / They stop  
-   **Answer:** They stop. *Why:* One car has plus momentum and the other has the same amount of minus. The total is 0, so the stuck pair stops. If you chose another answer, count one direction as minus.
+   Options: They stop / They go on at the same speed / They roll off at double speed / They go on at half the speed  
+   **Answer:** They stop. *Why:* One car has plus momentum and the other has the same amount of minus. The total is 0, so the stuck pair stops.
 3. (mcq) Two trolleys stick together and roll slower than before. Where did the missing movement energy go?  
-   Options: Into heat, sound and dents / It vanished / Into extra momentum  
-   **Answer:** Into heat, sound and dents. *Why:* Energy is not destroyed. A little went to heat, sound and bending. If you said it vanished, look for the pocket you left out of the account.
+   Options: It vanished / Into extra momentum / Into the Earth's spin / Into heat, sound and dents  
+   **Answer:** Into heat, sound and dents. *Why:* Energy is not destroyed. Some went to heat, sound and bending. If you said it vanished, look for the pocket you left out of the account.
 4. (mcq) Which collision loses the most movement energy?  
-   Options: A steel ball on a steel plate / Two carrom coins that click apart / Two wet clay lumps that stick  
-   **Answer:** Two wet clay lumps that stick. *Why:* Sticking has a bounciness number of 0 and hands much movement energy to heat and sound. Steel on steel and clicking coins give most of it back.
+   Options: A steel ball on a steel plate / Two wet clay lumps that stick / Two carrom coins that click apart / A table tennis ball on a hard table  
+   **Answer:** Two wet clay lumps that stick. *Why:* Sticking has a bounciness number of 0 and turns much movement energy into heat and sound. Steel on steel and clicking coins give most of it back.
 5. (mcq) A heavy trolley hits a light one at rest in a perfect bounce. What is true afterwards?  
-   Options: The light one leaves faster than the heavy one arrived / Both leave at the same speed / The light one stays still  
-   **Answer:** The light one leaves faster than the heavy one arrived. *Why:* The two ledgers together fix the speeds. A 3 kg trolley at 2 metres per second sends a 1 kg trolley off at 3. If you chose the same speed, check momentum with the numbers.
-6. (mcq) A ball dropped from 100 centimetres bounces back up to 25 centimetres. What is its bounciness number?  
-   Options: 0.25 / 0.5 / 0.75  
-   **Answer:** 0.5. *Why:* The number is the square root of 25 ÷ 100, which is the square root of 0.25. That is 0.5. If you chose 0.25, you used the heights and forgot the square root.
-7. (mcq) A ball bounces straight back from a wall at its arrival speed. Compared with a clay ball that sticks, the wall gets...  
-   Options: Twice as much momentum / The same momentum / No momentum  
-   **Answer:** Twice as much momentum. *Why:* Sticking changes the ball's momentum from p to 0. Bouncing back changes it from p to minus p, which is a change of 2p. So the wall gains twice as much.
-8. (mcq) Two cars are pulled apart from rest by a band. One car is three times heavier. Where do they meet?  
-   Options: In the middle / Nearer the heavy car's start, with the light car going three times as far / Nearer the light car's start  
-   **Answer:** Nearer the heavy car's start, with the light car going three times as far. *Why:* Both cars get equal momentum in opposite directions, so the light car needs three times the speed and goes three times as far. If you chose the middle, you counted only the band's pull.
-9. (mcq) Two equal skaters stand still on smooth ice, holding a rope between them. One pulls. Where do they meet?  
-   Options: All the way at the puller's start / Nearer the puller / Halfway between them, since both move  
-   **Answer:** Halfway between them, since both move. *Why:* The pull is shared between both. Each gets equal momentum in opposite directions, and equal masses meet halfway. If you chose the puller's start, you left the second skater out of the account.
-10. (mcq) A skater spinning with her arms out pulls them in. What happens to her spin?  
-   Options: It slows down / It speeds up / It stays the same  
-   **Answer:** It speeds up. *Why:* Her turning amount stays the same, and with her mass closer to the middle she needs a faster spin to keep it. Try it on a swivel seat with two water bottles.
-11. (mcq) Tides slow the Earth's spin a little. Where does the lost spin go?  
-   Options: It vanishes / Into the Sun / Into the Moon's orbit  
-   **Answer:** Into the Moon's orbit. *Why:* The spin ledger must balance. The Earth loses spin and the Moon's orbit gains it, which is why the Moon drifts away. If you said it vanishes, look for the pocket that gained.
-12. (mcq) Physicists use the energy number every day. What do they agree about what energy is?  
-   Options: They do not agree what it is underneath the number / A fluid that flows between things / The ability to do work, and nothing more to ask  
-   **Answer:** They do not agree what it is underneath the number. *Why:* The number works, and its total is kept in a closed account. What energy is underneath has no agreed answer, as Feynman wrote. A fluid is a picture, not a finding.
-13. (mcq) A pendulum clock keeps the same energy from one swing to the next. Which sameness does this link to?  
-   Options: The laws are the same at both ends of the swing / Nothing slows the pendulum at all / The laws of nature are the same today as tomorrow  
-   **Answer:** The laws of nature are the same today as tomorrow. *Why:* Noether's theorem pairs sameness through time with the energy ledger. A real pendulum loses a little to air, but that goes to another pocket.
-14. (mcq) A thrown ball keeps its sideways speed, but its up-and-down speed keeps changing. Why?  
-   Options: Sideways places are alike, but up and down has Earth below / Air pushes only upwards / Gravity pulls sideways too  
-   **Answer:** Sideways places are alike, but up and down has Earth below. *Why:* Sameness from place to place gives momentum, which is kept sideways. Up and down is not the same everywhere, because the Earth is below, so vertical momentum is not kept.
+   Options: Both leave at the same speed / The light one stays still / The heavy one stops dead / The light one leaves faster than the heavy one arrived  
+   **Answer:** The light one leaves faster than the heavy one arrived. *Why:* The two ledgers together fix the speeds. A 3 kg trolley at 2 metres per second sends a 1 kg trolley off at 3. Check momentum with the numbers if you chose the same speed.
+6. (mcq) A ball bounces straight back from a wall at its arrival speed. How much more momentum does the wall gain than from a clay ball that sticks?  
+   Options: Twice as much / The same / None / Half as much  
+   **Answer:** Twice as much. *Why:* Sticking changes the ball's momentum from p to 0. Bouncing back changes it from p to minus p, which is a change of 2p. So the wall gains twice as much.
+7. (mcq) Two cars are pulled together from rest by a band. One car is three times heavier. Where do they meet?  
+   Options: In the middle / Nearer the light car's start / Nearer the heavy car; the light one goes three times as far / At the heavy car's start  
+   **Answer:** Nearer the heavy car; the light one goes three times as far. *Why:* Both cars get equal momentum in opposite directions, so the light car needs three times the speed and goes three times as far. The middle would be right only for equal cars.
+8. (mcq) A skater spinning with her arms out pulls them in. What happens to her spin?  
+   Options: It slows down / It speeds up / It stays the same / It stops  
+   **Answer:** It speeds up. *Why:* Her turning amount stays the same, and with her mass closer to the middle she must spin faster to keep it. Try it on a swivel seat with two water bottles.
+9. (mcq) Tides slow the Earth's spin a little. Where does the lost spin go?  
+   Options: It vanishes / Into the Sun / Into the sea floor for good / Into the Moon's orbit  
+   **Answer:** Into the Moon's orbit. *Why:* The spin ledger must balance. The Earth loses spin and the Moon's orbit gains it, which is why the Moon drifts away.
+10. (mcq) Physicists use the energy number every day. What do they agree about what energy is?  
+   Options: They have no agreed answer to what it is underneath / It is a fluid that flows between things / It is the ability to do work, and nothing more to ask / It is made of tiny lumps  
+   **Answer:** They have no agreed answer to what it is underneath. *Why:* The number works, and its total is kept in a closed account. What energy is underneath the number has no agreed answer, as Feynman wrote. A fluid is a picture, not a finding.
+11. (mcq) A pendulum clock keeps the same energy from one swing to the next. Which sameness does this link to?  
+   Options: The laws are the same at both ends of the swing / Nothing slows the pendulum at all / The laws of nature are the same today as tomorrow / The pendulum is very heavy  
+   **Answer:** The laws of nature are the same today as tomorrow. *Why:* Noether's theorem pairs sameness through time with the energy ledger. A real pendulum loses a little to the air, but that goes to another pocket.
+12. (mcq) A thrown ball keeps its sideways speed, but its up-and-down speed keeps changing. Why?  
+   Options: Air pushes only upwards / Sideways places are alike, but up and down has the Earth below / Gravity pulls sideways too / The ball spins  
+   **Answer:** Sideways places are alike, but up and down has the Earth below. *Why:* Sameness from place to place gives momentum, which is kept sideways. Up and down is not the same everywhere, because the Earth is below, so vertical momentum is not kept.
 
 ## Applications
 - Water-wheel cups in a hill power station, such as a Pelton wheel, turn the jet of water round so that it leaves backwards. Look at a picture of one and notice the double cup. The turned-round jet hands over close to twice the push of a jet that only stops.
 - Crash investigators use the momentum ledger with the length of skid marks to find how fast cars were going. Next time you pass a speed breaker or a toll gate, ask what a driver loses by stopping suddenly.
 - A Kathak dancer, a diver and a skater all change their shape to change their spin. Watch a chakkar online and find the moment when the arms come in.
 - Newton's cradle on a desk shows momentum passing along a row of steel balls. Lift one ball and let go, and one ball at the far end swings away. Look at how the middle balls hardly move.
+- A fielder draws her hands back as she catches a hard ball, and a car is built to crumple in a crash. Both make the stop last longer, so the force on a hand or a person is smaller.
 
 ## Spotted around us
 - On a carrom board, flick a striker at a coin and watch the two. Notice how the striker slows and the coin goes off at a different angle. Try it with two equal coins and look for a right angle.
@@ -718,6 +721,8 @@ Sowmya looked at the two books side by side on the counter. One total was kept b
 - When you slide a steel tumbler along a table and it stops, where might its motion have gone? Is it gone, or is it somewhere else?
 - Two friends stand on skateboards and pull on a rope between them. Where would they meet if one is much lighter?
 - A shopkeeper's total is wrong at night. What would you look for before you say the money vanished?
+- A kolam looks the same after a quarter turn. What changes could you make to the Meeting Point test that leave its result the same?
+- When a cricket ball stops in a fielder's hands, where does its movement energy go?
 
 ## Jokes
 - What do you get when two lumps of clay collide? *A sticky situation.*
@@ -733,6 +738,7 @@ Sowmya looked at the two books side by side on the counter. One total was kept b
 - A 2 kg cart at 6 metres per second runs into a 4 kg cart standing still, and the two lock together. Find the speed of the pair, then the joules of movement energy that turn into heat and sound. **2 metres per second, and 36 − 12 = 24 joules.**. Momentum before: 2 × 6 = 12. The pair has mass 6, so 12 ÷ 6 = 2. Movement energy before: half of 2 × 6 × 6 = 36 joules. After: half of 6 × 2 × 2 = 12 joules. So 24 joules are lost to heat and sound. (queues `math.division.division-facts.L5`)
 - Two cars joined by a band start 36 centimetres apart. One has a mass of 40 grams and the other a mass of 120 grams. How far does each car travel before they meet? **The light car travels 27 centimetres and the heavy car 9 centimetres.**. The distances are in the ratio of the masses the other way round: 120 to 40, which is 3 to 1. The 36 centimetres split into 4 equal shares of 9. The light car takes 3 shares and the heavy car takes 1. (queues `math.multiplication.multiplication-facts.L5`)
 - Suppose the Moon moves 4 centimetres further away each year. How many years does it take to move away by 1 metre, and by 1 kilometre? **25 years for 1 metre and 25,000 years for 1 kilometre.**. 1 metre is 100 centimetres, and 100 ÷ 4 = 25. 1 kilometre is 100,000 centimetres, and 100,000 ÷ 4 = 25,000. (queues `math.length.standard-units-length.L5`)
+- A marble falls into flour from 10 centimetres, and then from 40 centimetres. How many times faster does it arrive from 40? How many times deeper should the dent be? **Twice as fast, and about four times as deep.**. The speed goes with the square root of the height, and the square root of 4 is 2. The dent goes with the movement energy, which grows with the square of the speed, so 2 × 2 = 4 times as deep. (queues `math.algebra.graphs-of-rules.L5`)
 
 ## Song
 How Fast, How Far, How Long? (sci.motion.L5): Topic-level song

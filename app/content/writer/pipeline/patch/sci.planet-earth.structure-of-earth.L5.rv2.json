@@ -1,0 +1,10 @@
+{
+ "unit": "sci.planet-earth.structure-of-earth.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "Something must supply the push for all this. The source is heat. The Earth has kept heat from the time it formed. Some of the materials in its rock also give off a little heat all the time. Hot rock deep in the mantle rises very slowly, and cooler rock sinks, as sambar circles in a pot over a flame. In 1931 CE the British geologist Arthur Holmes proposed that this slow circling carries the continents. Most geologists now think the plates do much of the work themselves, and a towel on a table shows how. A wet towel hanging over the edge of a table pulls the dry part after it. In the same way, a cold, heavy edge of sea floor sinks into the mantle and drags the plate behind it."
+  }
+ ]
+}

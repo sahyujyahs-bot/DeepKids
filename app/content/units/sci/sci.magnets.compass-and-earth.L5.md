@@ -758,7 +758,7 @@ Ritu took the compass and held it level. She moved it towards the watch, and awa
 - Your compass shows a sum. What else in your day shows a sum that you cannot take apart?
 - Why do you think the gap between magnetic north and true north is small in India?
 - A robin's compass tells poleward from equatorward. Why might that be enough to find her way?
-- If a robin could tell us, what would we want to ask about how she senses the field? How could we find out without her telling us?
+- How could anyone find out what a robin's magnetic sense is like, when she cannot say?
 
 ## Jokes
 - Why did the physics teacher refuse to lend her compass to the ship's captain? *She said she did not want to lose her bearings.*

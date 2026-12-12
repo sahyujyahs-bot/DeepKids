@@ -4,7 +4,7 @@
  "level": 5,
  "cards_mins": 20,
  "summary": {
-  "text": "At the edge of the sea, hard wet sand turns soft when you wiggle your feet. An earthquake can do the same to the ground under a town. In this lesson you find out why the ground shakes and how the size of an earthquake is measured. You see why one building falls while the next one stands, and learn the calm, tested steps that India's disaster authority gives for an earthquake and a tsunami. You also see how warnings reach people, through instruments and through stories such as Smong.",
+  "text": "Wet sand at the sea's edge turns soft when you wiggle your feet, and an earthquake can do the same to the ground under a town. In this lesson you find out why the ground shakes and how the size of an earthquake is measured. You see why one building falls while the next one stands. You learn the calm, tested steps that India's disaster authority gives for an earthquake and a tsunami. You also see how warnings reach people, through instruments and through stories such as Smong.",
   "art": "A beach at the water's edge with a girl's feet sinking into soft wet sand, and far behind her a tall city and a distant smoking mountain."
  },
  "intro": {
@@ -289,7 +289,7 @@
    "concept": "Small earthquakes are common and large ones are rare, in a steady pattern",
    "status": "defined",
    "definition": "For each whole step down in magnitude, there are about 10 times as many earthquakes. This is called the Gutenberg-Richter rule.",
-   "description": "The Earth has earthquakes every day. Almost all are too small to feel. In 1944 CE two scientists in California, Beno Gutenberg and Charles Richter, counted earthquakes of each size. They found a pattern that holds nearly everywhere. Go one step down in magnitude, and there are about 10 times as many earthquakes. In a usual year the whole world has about 1 earthquake of magnitude 8 or more. It has about 15 of magnitude 7, about 130 of magnitude 6, and about 1,300 of magnitude 5. So a small earthquake nearby is ordinary. The pattern also says something sober. In a region with many small earthquakes, a large one will come one day, though nobody can name the day.",
+   "description": "The Earth has earthquakes every day. Almost all are too small to feel. In 1944 CE two scientists in California, Beno Gutenberg and Charles Richter, counted earthquakes of each size. They found a pattern that holds nearly everywhere. Go one step down in magnitude, and there are about 10 times as many earthquakes. In a usual year the whole world has about 1 earthquake of magnitude 8 or more. It has about 15 of magnitude 7, about 130 of magnitude 6, and about 1,300 of magnitude 5. So a small earthquake nearby is ordinary. The pattern also carries a serious message. In a region with many small earthquakes, a large one will come one day, though nobody can name the day.",
    "examples": [
     "Open any list of the past month's earthquakes. You should find about ten times as many of magnitude 5 as of magnitude 6.",
     "Because each step up is 32 times the energy, the few large earthquakes release far more energy than all the small ones together.",
@@ -364,9 +364,9 @@
    "concept": "Buildings cause most of the harm in an earthquake, so India maps the risk and sets building rules",
    "status": "defined",
    "definition": "A seismic zone is an area marked on India's official map by how strong its earthquake shaking is likely to be. The zones run from II, the lowest, to V, the highest.",
-   "description": "The shaking of the ground seldom hurts anyone directly. Most people who die in earthquakes die because a building falls. So the most useful thing a country can do is build well. At Latur in 1993, many houses had thick walls of loose stone and heavy roofs. They fell in the night, and about 10,000 people died. At Bhuj in Gujarat, on 26 January 2001, about 20,000 people died, many in badly built blocks of flats. India's building code, IS 1893, puts every place into a zone from II to V. More than half of India's land lies in zones III, IV and V. The code tells engineers how strong a building in each zone must be.",
+   "description": "The shaking of the ground seldom hurts anyone directly. Most people who die in earthquakes die because a building falls. So the most useful thing a country can do is build well. At Latur in 1993, many houses had thick walls of loose stone and heavy roofs. They fell in the night, and about 10,000 people died. At Bhuj in Gujarat, on 26 January 2001, more than 13,000 people died, many in badly built blocks of flats. India's building code, IS 1893, puts every place into a zone from II to V. More than half of India's land lies in zones III, IV and V. The code tells engineers how strong a building in each zone must be.",
    "examples": [
-    "Guwahati, Srinagar, Bhuj and the Andaman and Nicobar Islands are in zone V. Delhi is in zone IV. Chennai, Mumbai and Kolkata are in zone III. Bengaluru and Hyderabad are in zone II.",
+    "On the zone map in long use, Guwahati, Srinagar, Bhuj and the Andaman and Nicobar Islands are in zone V. Delhi is in zone IV. Chennai, Mumbai and Kolkata are in zone III. Bengaluru and Hyderabad are in zone II.",
     "A safe building is tied together. Its walls, floors and roof are joined by bands and steel so that they move as one box.",
     "Some round mud houses of Kutch, called bhungas, are reported to have stood in 2001 where newer buildings fell. In Himachal Pradesh, old kath-kuni houses lace timber through stone."
    ],
@@ -404,7 +404,7 @@
    "definition": "A tsunami is a series of very long waves in the sea. Most tsunamis are made when an earthquake lifts or drops a wide area of sea floor.",
    "description": "When a large earthquake under the sea lifts the sea floor, all the water above is lifted too. The water spreads out as long, low waves. In the deep ocean they travel at about 700 kilometres an hour, as fast as a jet plane. A ship there would hardly notice them. Near the shore the waves slow down and grow tall. On 26 December 2004 an earthquake of about magnitude 9.1 struck off Sumatra. The waves reached the Andaman and Nicobar Islands in minutes and the coast of Tamil Nadu in about two hours. More than 225,000 people died in 14 countries. The Indian Ocean then had no warning system. India now has one, at Hyderabad, working day and night.",
    "examples": [
-    "NDMA advice near the coast: if strong shaking lasts 20 seconds or more, drop, cover and hold on. Then go at once to higher ground, about 30 metres up or 3 kilometres inland, and keep away from rivers.",
+    "Advice for people near the coast, in line with the NDMA: if the ground shakes strongly, drop, cover and hold on. Then go at once to higher ground or well inland, and keep away from the shore and from rivers. Do not wait for a siren.",
     "If the sea suddenly pulls far back from the beach, leave the beach at once. Do not wait for a siren, and do not go to look.",
     "The Indian Tsunami Early Warning Centre at Hyderabad, set up in 2007, can send a warning within about 10 minutes of a large undersea earthquake."
    ],
@@ -490,7 +490,7 @@
    "concept": "A volcano usually gives signs before erupting, which makes volcanoes easier to forecast than earthquakes",
    "status": "defined",
    "definition": "Magma is melted rock under the ground. As magma rises under a volcano, it causes swarms of small earthquakes, makes the ground bulge, and lets out more gas.",
-   "description": "A volcano is an opening where melted rock from below, called magma, reaches the surface. Magma has to force a path upwards, and that gives notice. It cracks rock as it rises, which makes swarms of small earthquakes. It pushes the mountain outwards, so the slopes bulge and tilt by amounts that instruments can measure. Gases such as sulphur dioxide leak from vents in growing amounts. In March 1980, small earthquakes began under Mount St Helens in the United States. The north side of the mountain then bulged outwards by more than a metre a day. Scientists moved people away. Two months later that side slid off and the volcano exploded sideways. The signs are clues. Many volcanoes show them and then go quiet again.",
+   "description": "A volcano is an opening where melted rock from below, called magma, reaches the surface. Magma has to force a path upwards, and that gives notice. It cracks rock as it rises, which makes swarms of small earthquakes. It pushes the mountain outwards, so the slopes bulge and tilt by amounts that instruments can measure. Gases such as sulphur dioxide leak from vents in growing amounts. In March 1980, small earthquakes began under Mount St Helens in the United States. The north side of the mountain then bulged outwards by more than a metre a day. Officials, advised by scientists, moved people away. Two months later that side slid off and the volcano exploded sideways. The signs are clues. Many volcanoes show them and then go quiet again.",
    "examples": [
     "Runny magma lets gas escape, so lava flows out fairly quietly, as in Hawaii. Sticky magma traps gas, so the eruption can be explosive.",
     "Satellites watch Barren Island, India's one active volcano, because nobody lives close enough to see it.",
@@ -553,7 +553,7 @@
     },
     {
      "who": "Some families of L'Aquila",
-     "explanation": "They did not blame anyone for failing to predict. They blamed a calming message. Some said that without it they would have slept outdoors that night, as their grandparents used to do."
+     "explanation": "They did not blame anyone for failing to predict. They blamed a calming message. Some said at the trial that without it they would have spent that night outdoors."
     },
     {
      "who": "Researchers who study how risk is explained",
@@ -677,7 +677,7 @@
    "That Sunday the sea was calm. Small waves slid up the sand, hissed, and slid back.",
    "Meenakshi stood right at the edge, where the sand was dark and shiny. A wave washed over her toes. When the water ran back, the sand pulled at her heels.",
    "She wiggled her feet. The hard sand went soft, like halwa. Her heels sank in, then her ankles.",
-   "'Paati! The beach is swallowing me!'",
+   "'Paati! My feet are sinking!'",
    "Paati laughed and came to stand beside her. 'Stand very still for a moment.'",
    "She stood still. The sand around her ankles went firm again. She could hardly pull her feet out.",
    "'Now wiggle again,' said Paati.",
@@ -703,7 +703,7 @@
    "'Testing the ground. You cannot see what is under a city. But you can learn to read it.'",
    "That night she filled a steel dabba with sand from the beach bag, poured in water until it shone, and stood a little bottle in the middle. She tapped the side of the dabba with a spoon.",
    "Tap. Tap. Tap.",
-   "On the ninth tap, the bottle leaned over and lay down in the sand, slowly, like a tired child."
+   "On the ninth tap, the bottle leaned over and lay down in the sand, slowly."
   ],
   "epiphany": "Meenakshi had taken the ground to be the one thing that never changes. The beach showed her that wet, loose sand holds a person up only while its grains press on one another. Shake the grains apart, and the same sand flows.",
   "ask": [
@@ -836,7 +836,8 @@
         "Often it floats up to the surface, as buried pipes did in real quakes."
        ]
       }
-     ]
+     ],
+     "parent": "If even the soaked sand does not let the house tip, try these. Stir the sand to loosen it, add a little more water, tap a little harder or use a lighter bottle. Write what you really see. An honest 'it did not tip' is also a result."
     },
     {
      "id": "s4",
@@ -1846,7 +1847,7 @@
     },
     {
      "t": "count",
-     "p": "A magnitude 5 and a magnitude 7 earthquake: how many times more energy does the magnitude 7 release? Use 32 per step.",
+     "p": "Magnitude 7 against magnitude 5: how many times more energy? Use 32 per step, rounded to the nearest thousand.",
      "a": "1000",
      "why": "32 times 32 is 1,024, which is about 1,000.",
      "outcome": 1
@@ -1886,8 +1887,8 @@
     },
     {
      "t": "count",
-     "p": "A year has about 15 magnitude 7 quakes and 130 magnitude 6 ones. How many times more is that?",
-     "a": "About 9",
+     "p": "A year has about 15 magnitude 7 quakes and 130 magnitude 6 ones. About how many times more is that? Give a whole number.",
+     "a": 9,
      "why": "130 divided by 15 is about 8.7, close to 10.",
      "outcome": 2
     },
@@ -2087,8 +2088,8 @@
     },
     {
      "t": "count",
-     "p": "Day 5 after a big quake had 40 aftershocks. By Omori's rule, about how many come on day 10?",
-     "a": "About 20",
+     "p": "Day 5 after a big quake had 40 aftershocks. By Omori's rule, about how many come on day 10? Give a whole number.",
+     "a": 20,
      "why": "Twice the time means about half as many aftershocks.",
      "outcome": 2
     },
@@ -2173,7 +2174,7 @@
     },
     {
      "t": "write",
-     "p": "You are at a beach and feel shaking for more than 20 seconds. Write what you do, in order.",
+     "p": "You are at a beach and feel strong shaking. Write what you do, in order.",
      "lines": 3,
      "a": "Drop, cover and hold on until it stops. Then go quickly to higher ground or inland, away from rivers and the beach, without waiting for a siren. Call 112 if someone needs help.",
      "why": "This follows India's NDMA advice.",
@@ -2710,7 +2711,7 @@
     "link": "The hymn knows that the ground shakes and still calls the Earth mother. The lesson found that the movement which shakes the land also made the land. The hymn speaks to the Earth as a being, which science cannot test."
    },
    {
-    "source": "Terada Torahiko, Japanese physicist and writer, in an essay of 1935",
+    "source": "Terada Torahiko, Japanese physicist and writer, in an essay of the 1930s",
     "teaching": "It is easy to fear a thing too little or too much. To fear it rightly is quite difficult.",
     "link": "The calming message at L'Aquila feared too little. A rumour that empties a city fears too much. Drop, cover and hold on, and a plan made on a calm day, are ways of fearing rightly."
    }
@@ -2772,7 +2773,7 @@
   ]
  },
  "playtest": {
-  "note": "Deep parts rewritten on 12 Dec 2026 and told calmly. The ladder went from 12 cards to 18 and now starts with foundations: why the ground shakes, where India's earthquakes and its one volcano come from, seismic waves (with Inge Lehmann), and magnitude (32 times the energy for each step). Then come the pattern of sizes, aftershocks, soft ground, liquefaction, resonance, buildings and zones II to V, the NDMA steps and 112 on their own card, tsunamis, Smong with the Moken and the Onge, prediction against forecast and early warning (new), Koyna, volcano signs, Pinatubo and L'Aquila. The 2025 map with a Zone VI was withdrawn, so the text says zones II to V: recheck before print. The Aneyoshi stone moved from roots to the Smong card. Roots now has a deep truth drawn from the Sinking House. Written on paper: the Sinking House and Swaying Strings have not been tried by a person, so the deep truth says 'should'. No flame, no heat, no mains electricity. Earlier checks by the Duet reviewer are kept in verify. New facts added in this rewrite are listed at the end of verify. Videos must be watched by a person before use.",
+  "note": "Deep parts rewritten on 12 Dec 2026 and told calmly. The ladder went from 12 cards to 18 and now starts with foundations: why the ground shakes, where India's earthquakes and its one volcano come from, seismic waves (with Inge Lehmann), and magnitude (32 times the energy for each step). Then come the pattern of sizes, aftershocks, soft ground, liquefaction, resonance, buildings and zones II to V, the NDMA steps and 112 on their own card, tsunamis, Smong with the Moken and the Onge, prediction against forecast and early warning (new), Koyna, volcano signs, Pinatubo and L'Aquila. The 2025 map with a Zone VI was withdrawn, so the text says zones II to V: recheck before print. The Aneyoshi stone moved from roots to the Smong card. Roots now has a deep truth drawn from the Sinking House. Written on paper: the Sinking House and Swaying Strings have not been tried by a person, so the deep truth says 'should'. No flame, no heat, no mains electricity. Earlier checks by the Duet reviewer are kept in verify. New facts added in this rewrite are listed at the end of verify. Videos must be watched by a person before use. Review 12 Dec 2026 (Sonnet): NDMA tsunami numbers softened; Bhuj deaths softened to 'more than 13,000'; L'Aquila 'grandparents' line and a simile for the bottle removed; Mount St Helens bulge, Pinatubo, Koyna, Smong, Tilly Smith and magnitude sums checked and fine.",
   "main_investigation": "e1. The Sinking House: a box half full of sand is tested dry, then damp, then soaked until it shines. A small bottle weighted with coins stands on the sand as the house. The child first guesses, with a reason, which sand will let the house tip first. The child taps the side of the box with a spoon, one tap each second, and counts the taps until the house tips or sinks, up to 60. Do each three times. Fair test: the same box, sand, house and tapping, with only the water changed.",
   "verify": [
    "Sinking House: soaked sand tips the coin bottle within 60 taps and dry sand clearly takes longer (not tried yet).",
@@ -2795,7 +2796,7 @@
    "Checked: Koyna dam, 11 December 1967 at 4:21, magnitude 6.3, about 180 died, largest reservoir-triggered quake, more than 20 quakes of magnitude 5 or more (Gupta 2002).",
    "Checked: L'Aquila, meeting 31 March 2009, magnitude 6.3 on 6 April, 309 dead, 2012 verdict, 2014 appeal (six cleared, official's sentence reduced).",
    "CHECK: some L'Aquila families said they would have slept outside without the calming message (reported at the trial; confirm wording).",
-   "Checked: Bhuj 26 January 2001 at 8:46, magnitude 7.6 to 7.7, about 20,000 dead (USGS PAGER).",
+   "Checked: Bhuj 26 January 2001 at 8:46, magnitude 7.6 to 7.7; deaths counted as about 13,800 to about 20,000 (the text now says more than 13,000).",
    "CHECK: bhungas of Kutch stood where newer buildings fell (widely reported; the Wikipedia page did not say so) and Latur's heavy stone houses.",
    "Checked: Latur 30 September 1993, magnitude 6.2, about 10,000 dead, 'stable continental' region.",
    "Checked: Barren Island, about 138 km north-east of Port Blair, the only confirmed active volcano in the Indian subcontinent, uninhabited, erupting again from January 2022.",
@@ -2803,7 +2804,7 @@
    "Checked: 2004 tsunami 26 December, about magnitude 9.1, about 227,898 dead in 14 countries, almost all Onge survived, Simeulue islanders fled uphill after the shaking.",
    "CHECK: Moken survival on the Surin Islands (sources say all, or one death) and the Simeulue figure of 7 deaths (not used in the text).",
    "CHECK: INCOIS Indian Tsunami Early Warning Centre set up 2007.",
-   "Checked: NDMA tsunami guidelines: sea receding means leave the beach; shaking of 20 seconds or more near the coast means drop, cover and hold on, then higher ground; 30 m or 3 km inland; stay away from rivers.",
+   "NDMA tsunami guidance: the exact numbers (shaking time, 30 m up, 3 km inland) could not be confirmed on 12 Dec 2026 because the NDMA pages did not load, so the text now says go to higher ground or well inland, keep away from the shore and rivers, and do not wait for a siren. A person should read the NDMA tsunami page and, if the numbers are there, they may be added back.",
    "CHECK: NDMA earthquake page wording for drop, cover and hold on and for wheelchair users (lock, cover, hold on); the site did not load.",
    "Checked: Kural 429 in the Arivudaimai chapter; Terada's 1935 essay line about fearing rightly; Aneyoshi stone (tsunamis of 1896 and 1933; check the 2011 claim that the water stopped just below it).",
    "Checked: Inge Lehmann 1936 inner core; Marie Tharp sea-floor maps with Bruce Heezen in the 1950s.",
@@ -2815,7 +2816,7 @@
    "NEW: sand and water spouting in the Rann of Kutch in 2001 (liquefaction).",
    "NEW: zone list: Guwahati, Srinagar, Bhuj, Andaman and Nicobar in V; Delhi in IV; Chennai, Mumbai, Kolkata in III; Bengaluru and Hyderabad in II (IS 1893: 2016). Recheck before print.",
    "NEW: Bhuj survey finding that banded and code-built buildings mostly stood (Jain and others 2002); many deaths in badly built flats.",
-   "NEW: NDMA wording: do not run out during shaking, do not use lifts, stay away from windows; school drills in zones IV and V.",
+   "NEW: NDMA wording: do not run out during shaking, do not use lifts (lift advice agrees with other agencies), stay away from windows; school drills in zones IV and V (the NDMA page did not load; confirm).",
    "NEW: tsunami reached the Andaman and Nicobar Islands in minutes and Tamil Nadu in about two hours; INCOIS can warn within about 10 minutes.",
    "NEW: Simeulue about 60 km from the start of the 2004 earthquake; Smong sung to children (McAdoo and others 2006).",
    "NEW: Tilly Smith, aged ten, Phuket, 2004.",
@@ -2824,7 +2825,8 @@
    "NEW: St Helens bulge 'more than a metre a day' (earlier text: about 1.5 m); people moved away before 18 May.",
    "NEW: Atharva Veda 12.1 (Bhumi Sukta): 'the Earth is my mother, I am her child', and the line on the Earth trembling. Paraphrased; needs a reader of the text.",
    "NEW: animal behaviour before earthquakes: review by Woith and others 2018; studies with sensors on farm animals.",
-   "NEW: 'as their grandparents used to do' for sleeping outdoors at L'Aquila (reported at the trial; confirm)."
+   "NEW: 'as their grandparents used to do' for sleeping outdoors at L'Aquila (reported at the trial; confirm).",
+   "Terada's line about fearing rightly: confirm the essay and year before print."
   ],
   "flashcard_words": [
    "Plate",

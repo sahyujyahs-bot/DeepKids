@@ -1,296 +1,390 @@
 # Living light: three kinds of glow, from a jellyfish's green protein to the sea that shines from space
 `sci.light.living-light.L5`
 
-**Summary.** A yellow highlighter glows under a blue light, a sticker on the ceiling keeps glowing after the lamp is off. A jellyfish makes light with no lamp at all. These are three different kinds of glow, and they look alike. In this lesson you tell them apart with one test in a dim room. Then you follow the green glow of a jellyfish into laboratories, and the glow of the sea into photographs taken from space.
+**Summary.** A yellow highlighter line glows green under a blue light. A star sticker on the ceiling goes on glowing after the lamp is off, and a firefly glows with no lamp at all. These are three different kinds of glow, and to the eye they can look the same. In this lesson you tell them apart with one test in a dim room. Then you ask why so many living beings make or change light.
 
-**Intro.** *Draw a line with a yellow highlighter on a page. In a dim room, shine only a blue light on it. The line glows a soft green, brighter than the paper around it. Where did the green come from, when the light was blue?* Some things make light by chemistry, as a firefly does. Some take in light and give out a different colour at once. Some store light and give it back slowly. All three can look the same to the eye. This lesson starts from a puzzle that is easy to try at home: how can you tell one kind of glow from another? Then it follows the answer to a jellyfish, to a laboratory, and to the open sea.
+**Intro.** *Draw a line with a yellow highlighter on white paper. In a dim room, set a phone screen to plain blue and hold it over the line. The line glows green, brighter than the paper around it. The light going in was blue. So where did the green come from?* The ink took in blue light and gave out green. That is one way of glowing. There are two more. A glow sticker stores light and lets it out slowly. A firefly makes light inside the body, by chemistry. Today you will learn one simple test that tells the three apart. Then you will follow living light to jellyfish, squid, fungi and whole glowing seas, and ask what the light is for.
 
 ## Learning outcomes
-0. I can say what fluorescence is, and why the glow is always a longer wavelength than the light that fed it.
-1. I can tell fluorescence, phosphorescence and bioluminescence apart with one test: what happens when the lamp is switched off.
-2. I can explain how a jellyfish makes a green glow from a blue chemical light, and why that protein changed biology.
-3. I can give three examples of animals or plants that glow, and say which kind of glow each one has.
-4. I can say several reasons why living beings glow, and say which reasons are well tested and which are still guesses.
-5. I can say what is argued about when people change living things to make them glow.
-6. I can say how to watch glowing living beings without harming them.
+0. You will be able to explain what fluorescence is, and why the glow always has a longer wavelength than the light that feeds it.
+1. You will be able to tell fluorescence, phosphorescence and bioluminescence apart by one test: what happens when the lamp goes off.
+2. You will be able to explain how a living body makes light by chemistry, with almost no heat.
+3. You will be able to give four tested reasons why living beings glow, with an example of each.
+4. You will find out how a jellyfish's green protein became a tool for seeing inside living cells, and who was left out of the prize.
+5. You will be able to name animals and plants that fluoresce, and say what is known and not known about why.
+6. You will be able to explain what people argue about when living beings are changed to make them glow.
+7. You will be able to watch glowing living beings without harming them.
 
 ## Terms
-- **Fluorescence**: Light given out by a substance while it is being lit by light of a shorter wavelength. It stops almost at once when the lighting stops. *e.g.* A yellow highlighter glows yellow-green under blue light and goes dark the moment the blue light is off.
+- **Wavelength**: The distance from the top of one light wave to the top of the next, which sets the colour. *e.g.* Blue light has a shorter wavelength than green light, and green is shorter than red.
+- **Energy**: What lets things move, heat up, glow or change, which science counts with working rules and has no final definition for. *e.g.* A bit of blue light carries more energy than a bit of green light.
+- **Ultraviolet**: Light a little shorter than violet, which our eyes cannot see. *e.g.* Sunlight has ultraviolet in it, and washing powders use it to make white cloth look whiter.
+- **Fluorescence**: Light given out by a substance while light of a shorter wavelength shines on it, which stops almost at once when the lighting stops. *e.g.* A yellow highlighter glows green under blue light and goes dark the moment the blue light is off.
+- **Molecule**: A group of atoms joined together, too small to see. *e.g.* Ink on a highlighter is made of molecules that take in blue light.
+- **Stokes shift**: The rule that a fluorescent glow always has a longer wavelength than the light that feeds it. *e.g.* Blue light can feed a green glow, and red light cannot feed a blue one.
 - **Phosphorescence**: A glow that is stored and let out slowly, so it keeps shining for seconds to hours after the lamp goes off. *e.g.* A glow star on a ceiling shines for a long time after the room light is switched off.
 - **Bioluminescence**: Light made by a chemical reaction inside a living being, with no lamp needed. *e.g.* A firefly flashes in complete darkness and has never been lit by a lamp.
-- **Wavelength**: The distance from one crest of a light wave to the next. It sets the colour. *e.g.* Blue light has a shorter wavelength than green light, and green is shorter than red.
-- **Energy**: What lets things move, heat up, glow or change. Science has no final definition of energy, only working rules for counting it. *e.g.* The blue light that feeds a highlighter carries more energy than the green glow it gives out.
-- **Molecule**: A group of atoms joined together, too small to see. *e.g.* Ink on a highlighter is made of molecules that take in blue light.
-- **Protein**: A long molecule, made by living cells, that does a job such as carrying a signal or making a glow. *e.g.* Green fluorescent protein is a protein that glows green.
-- **Gene**: A stretch of DNA that holds the instructions for one protein. *e.g.* The gene for green fluorescent protein can be joined to another gene.
-- **DNA**: The long molecule in cells that carries the instructions for building the body, written in genes. *e.g.* A cell reads its DNA to make proteins.
-- **Green fluorescent protein**: A protein from a jellyfish that gives out green light when blue light falls on it. It is often called GFP. *e.g.* Biologists add GFP to cells so they can see where a protein goes.
-- **Aequorin**: A protein in a jellyfish that gives out blue light when calcium is present. *e.g.* The blue light of aequorin feeds the green glow of GFP in the jellyfish.
-- **Luciferin**: The name for the chemicals in living beings that give out light when they react with oxygen. *e.g.* Fireflies and many sea animals use luciferin to make light.
-- **Calcium**: A mineral that cells use as a switch for many jobs. *e.g.* Calcium turns on the blue light of aequorin.
-- **Oxygen**: A gas in the air that living beings use, and that is needed for most glowing chemistry. *e.g.* A firefly's flash needs oxygen.
+- **Luciferin**: A substance in a living being that gives out light when it joins with oxygen. *e.g.* A firefly's luciferin joins with oxygen in her light organ.
+- **Luciferase**: The enzyme that helps luciferin join with oxygen and give out light. *e.g.* Laboratories use firefly luciferase to find living germs on a surface.
+- **Enzyme**: A protein that makes one chemical reaction go faster. *e.g.* Luciferase is an enzyme that speeds up the making of light.
+- **Oxygen**: A gas in the air that living beings use, and that most glowing chemistry needs. *e.g.* A firefly's flash needs oxygen.
+- **Protein**: A long molecule, made by living cells, that does a job such as making a glow. *e.g.* Green fluorescent protein is a protein that glows green.
+- **Optical brightener**: A substance added to washing powders and paper that takes in invisible ultraviolet light and gives out blue, so that white looks whiter. *e.g.* A newly washed white shirt can look bluish in sunlight because of brighteners.
 - **Plankton**: Tiny living beings that drift in water, so small that many cannot be seen one by one. *e.g.* Sea sparkle at night is made by plankton that flash when the water moves.
-- **Copepod**: A tiny animal, about as long as a grain of rice or less, that lives in water and is food for many fish. *e.g.* Copepods eat plankton and are eaten by small fish.
+- **Sea sparkle**: The blue flashing of plankton in waves at night. *e.g.* Sea sparkle has been seen at beaches near Chennai, Udupi and Mumbai.
+- **Signal**: Something one living being does that changes what another does. *e.g.* A firefly's flash pattern is a signal that helps a male and a female of her kind find each other.
+- **Counter-illumination**: A way of hiding in which an animal makes light on the underside to match the dim light from above. *e.g.* Lanternfish light their bellies so that they cast no shadow.
+- **Bacteria**: Very small living beings made of one cell each. *e.g.* Glowing bacteria live in a pouch of the bobtail squid.
+- **Quorum sensing**: The way bacteria detect how many of their own kind are near, by a chemical they all release. *e.g.* Glowing bacteria switch on their light only when they are crowded.
+- **Copepod**: A tiny water animal, about as long as a grain of rice or less, that is food for many fish. *e.g.* Copepods eat plankton and are eaten by small fish.
+- **Burglar alarm idea**: A researchers' name for the finding that the flash of touched plankton may make the hunter easier for bigger hunters to see. *e.g.* The name is only a picture, since plankton do not plan anything.
+- **Aequorin**: A protein in the crystal jellyfish that gives out blue light when calcium is present. *e.g.* The blue light of aequorin feeds the green glow of GFP in the jellyfish.
+- **Calcium**: A mineral that cells use as a switch for many jobs. *e.g.* Calcium turns on the blue light of aequorin.
+- **Green fluorescent protein**: A protein from a jellyfish that gives out green light when blue light falls on it, often called GFP. *e.g.* Biologists add GFP to cells so they can see where a protein goes.
+- **DNA**: The long molecule in cells that carries the instructions for building a body, written in genes. *e.g.* A cell reads its DNA to make proteins.
+- **Gene**: A stretch of DNA that holds the instructions for one protein. *e.g.* The gene for GFP can be joined to another gene.
+- **Genetic engineering**: Changing the DNA of a living being on purpose. *e.g.* Giving a fish the gene for a fluorescent protein is genetic engineering.
 - **Chlorophyll**: The green substance in leaves that takes in sunlight for making sugar. *e.g.* A leaf gives back a little of the light it takes in as a faint red glow, from chlorophyll.
-- **Optical brightener**: A substance added to washing powders and paper that takes in invisible light and gives out blue, so that white looks whiter. *e.g.* A newly washed white shirt can look bluish in sunlight because of brighteners.
-- **Ultraviolet**: Light a little shorter than violet, which our eyes cannot see. *e.g.* Sunlight has ultraviolet in it, and brighteners use it.
-- **Biofluorescence**: Fluorescence in a living being, such as a scorpion's shell or a coral. *e.g.* Some corals give out green light when lit with blue light.
-- **Milky sea**: A rare event in which the sea surface shines evenly for nights over thousands of square kilometres. *e.g.* A milky sea was seen from space in 2019 south of Java.
-- **Radium**: A radioactive element that was once used in glowing paint, and that harmed the people who handled it. *e.g.* Old watch dials with radium paint glowed for years, and are no longer made.
-- **Genetic engineering**: Changing the DNA of a living being on purpose. *e.g.* Putting a glowing gene into a fish is genetic engineering.
-- **Burglar alarm idea**: A researchers' name for the finding that a flash from touched plankton may make a hunting animal easier for bigger hunters to see. *e.g.* The name is only a picture, since plankton do not plan anything.
-- **Antioxidant**: A chemical that removes harmful forms of oxygen before they damage a cell. *e.g.* One idea is that glow chemicals first worked as antioxidants.
-- **Predator**: An animal that hunts and eats other animals. *e.g.* A fish that eats copepods is a predator.
-- **Fungus**: A living being, neither plant nor animal, that grows from threads under the ground and wood. A mushroom is only the part that rises up. *e.g.* A glowing mushroom is part of a fungus that lives in rotting wood.
-- **Spore**: A tiny speck that a fungus sends out so that new fungi can grow elsewhere. *e.g.* Insects may carry spores from a glowing fungus.
-- **Evolution**: The slow change in the kinds of living beings over many generations. *e.g.* Over very long times, glowing chemistry arose many times in the sea.
-- **Photon**: A tiny packet of light. *e.g.* A very faint glow is made of a small number of photons each second.
-- **Atom**: A tiny building block of matter, far too small to see. *e.g.* A molecule of ink is a group of atoms.
 - **Satellite**: A machine that circles the Earth in space. *e.g.* A satellite can read the faint red glow of leaves across a forest.
-- **Signal**: Something an animal does that gives information to another. *e.g.* A firefly's flash pattern is a signal.
-- **Mucus**: A slippery fluid made by many animals. *e.g.* A vampire squid sends out a cloud of glowing mucus.
-- **Particle**: A very small bit of matter, such as an atom or a smaller thing. *e.g.* A particle of radium gives out harmful rays.
-- **Habitat**: The place where a living being lives and finds what she or he needs. *e.g.* Many places where fireflies once lived are now brightly lit at night.
-- **Bacterium**: A very small living being made of one cell. *e.g.* Glowing bacteria on tiny algae may make a milky sea.
-- **Mass**: How much matter something has. *e.g.* A brick has more mass than a sponge of the same size.
+- **Biofluorescence**: Fluorescence in a living being, such as a scorpion's shell or a coral. *e.g.* Some corals give out green light when lit with blue light.
+- **Fungus**: A living being, neither plant nor animal, that grows from threads in wood and soil, where a mushroom is only the part that rises up. *e.g.* A glowing mushroom is part of a fungus that lives in rotting wood.
+- **Spore**: A tiny speck that a fungus sends out so that new fungi can grow elsewhere. *e.g.* Insects may carry spores away from a glowing fungus.
+- **Milky sea**: A rare event in which the sea surface shines evenly for nights over thousands of square kilometres. *e.g.* A milky sea was seen from space in 2019 south of Java.
+- **By-product**: Something that comes out of a process without being the reason for the process. *e.g.* Some researchers think the first living light was a by-product of chemistry that made oxygen safe.
+- **Reactive oxygen**: Forms of oxygen that react very readily and can damage proteins and DNA. *e.g.* Cells use substances such as luciferins to make reactive oxygen safe.
+- **Radium**: A radioactive metal that was once used in glowing paint, and that harmed the people who handled it. *e.g.* Old watch dials with radium paint glowed for years, and are no longer made.
+- **Radioactive**: Giving out harmful rays by itself all the time. *e.g.* Radium is radioactive.
 
 ## Explanations
-### Fluorescence: a thing takes in light of one colour and gives out light of a longer wavelength, almost at once · *defined*
-**Definition:** Fluorescence is light given out by a substance while it is being lit by light of a shorter wavelength. It stops within about a billionth of a second after the lighting stops.
+### Light of each colour has its own wavelength, and the shorter the wavelength, the more energy each bit of light carries · *defined*
+**Definition:** Light travels as a wave. The wavelength is the distance from one wave top to the next. Blue light has a shorter wavelength than green, and green has a shorter wavelength than red.
 
-A yellow highlighter takes in blue light. The molecules in the ink are lifted to a higher energy. They lose a little of that energy as heat, and then give out the rest as light. Because some energy was lost on the way, the light given out has less energy than the light taken in. Less energy means a longer wavelength. So blue light can make a green glow, but, in ordinary conditions, red light cannot make a blue one. The green is not stored or made by chemistry. It is the blue light, changed. When the blue is switched off, the green stops at once, because the molecules fall back in about a billionth of a second. Fluorescence needs a light to feed it all the time.
-- e.g. Blue light on a yellow highlighter gives a green or yellow-green glow, and red light on the same ink gives almost none.
-- e.g. Tonic water, which has a bitter substance called quinine in it, glows blue under ultraviolet light. Ultraviolet is made by special lamps and by sunlight, and the lesson does not use such lamps.
-- e.g. A banknote has threads and marks that glow under ultraviolet light, which shops use to check it.
-### Three kinds of glow can look the same, and one test tells them apart: switch the lamp off · *defined*
-**Definition:** Fluorescence stops at once when the lamp goes off. Phosphorescence fades slowly, over seconds to hours. Bioluminescence needs no lamp at all, because living chemistry makes the light.
+Three ideas about light come first. One: light travels as a wave, like ripples on a pond but far smaller. The gap between two ripple tops is called the wavelength. Two: the wavelength decides the colour. Violet and blue have the shortest wavelengths we can see. Green and yellow are in the middle. Orange and red have the longest. Three: light arrives in tiny separate bits, and the bits are not all equal. A bit of blue light carries more energy than a bit of green, and green carries more than red. Just beyond violet lies ultraviolet, which we cannot see and which carries more energy still. This is why ultraviolet from the Sun can burn skin and red light cannot.
+- e.g. A rainbow lays the colours out in order of wavelength, with red on the outside and violet on the inside.
+- e.g. A phone screen makes every colour by mixing just three kinds of tiny lamp: red, green and blue.
+- e.g. This lesson uses no ultraviolet lamp. Nobody should ever look at the Sun.
+### Fluorescence: some substances take in light of one colour and at once give out light of another colour · *defined*
+**Definition:** Fluorescence is light given out by a substance while light of a shorter wavelength is shining on it. The glow stops within about a billionth of a second after the light is taken away.
 
-Fluorescence is borrowed light that is returned at once. Phosphorescence is borrowed light that is stored and let out slowly. The molecules are lifted to an energy level from which they fall back only very slowly. Glow-in-the-dark stars on a ceiling work this way. Bioluminescence is not borrowed at all. A chemical reaction inside a living being gives out light, as in a firefly or a glowing mushroom. So the test is simple. Cover the light source, or switch it off. If the glow stops at once, it was fluorescence. If it fades over minutes, it was phosphorescence. If the glow goes on in complete darkness and has never been lit, it is bioluminescence. The same green can come from any of the three. The colour does not tell you which.
-- e.g. A highlighter stops glowing the moment the blue light is off. A glow star on the ceiling shines for a long time, fading over an hour or more.
-- e.g. A firefly's flash needs no lamp. It carries on in the dark of a night garden.
-- e.g. A white shirt in sunlight may glow blue by fluorescence, and a clock dial with a glow paint may glow by phosphorescence.
-### A jellyfish makes a blue chemical light, and a green protein changes it to green · *defined*
-**Definition:** The crystal jellyfish Aequorea victoria makes a blue light with a protein called aequorin. A second protein, the green fluorescent protein or GFP, takes in that blue light and gives out green.
+Most things only bounce light back. A red tomato under white light sends back the red part and takes in the rest. Under pure blue light the tomato looks nearly black, because there is no red to send back. A yellow highlighter line behaves differently. Under pure blue light the line shines green. There was no green in the light that went in. The ink took in the blue and gave out new light of its own colour. That is fluorescence. The ink is not burning, and nothing in it is used up. The ink changes one colour of light into another, for as long as the light shines on it. Take the blue light away and the green stops at once.
+- e.g. In the Three Kinds of Glow test, a highlighter line should glow under a blue phone screen. A line of ordinary yellow crayon should not.
+- e.g. Tonic water contains quinine, a bitter substance from the bark of the cinchona tree. Quinine glows pale blue in sunlight, because sunlight carries ultraviolet.
+- e.g. Bright safety jackets worn by road workers use fluorescent colours, so they stand out at dawn and dusk.
+### A fluorescent glow always has a longer wavelength than the light that feeds it, because a little energy is lost as heat on the way · *defined*
+**Definition:** In fluorescence, each bit of light given out carries less energy than the bit taken in. Less energy means a longer wavelength. This rule is called the Stokes shift.
 
-In the 1960s, Osamu Shimomura, a Japanese chemist working in the United States, studied a jellyfish that glows at the rim of its bell. He and his team collected jellyfish in very large numbers from a dock in Washington State. They found a protein that makes blue light when calcium is present, and named it aequorin. They also found a second protein that glows green, which they named GFP. In the living jellyfish, the blue light made by the first protein feeds the second, and the second gives out green. So one jellyfish uses both kinds of glow in turn: first made by chemistry, then shifted by fluorescence. Out of the jellyfish and in a dish, GFP does not glow green unless blue or ultraviolet light is shone on it.
-- e.g. Calcium is the key that sets aequorin glowing, and calcium moves in and out of living cells when they are stirred or touched.
-- e.g. GFP is a barrel-shaped protein. The part that glows sits inside the barrel. Three of the protein's own building blocks join up there, with the help of oxygen.
-- e.g. Shimomura had not planned to find a tool for biology. He wanted to know how the jellyfish glowed.
-- **Osamu Shimomura and his colleagues, from the 1960s:** They worked out the chemistry of two glowing proteins of the jellyfish, and showed that one passes its light to the other.
-- **Marine ecologists who ask about jellyfish collecting:** They point out that large catches of wild animals have a cost, and that research since then has looked for ways to use fewer. A modern lab makes GFP in bacteria and not from jellyfish.
-### The green protein became a lamp biologists can add to any gene, and its story includes a person who was left out · *defined*
-**Definition:** A gene is a stretch of DNA that carries instructions to make a protein. If the gene for GFP is joined to another gene, the cell makes a glowing version of the second protein. The glow shows where that protein is.
+Why green from blue, and never blue from red? Follow one bit of blue light into the ink. A molecule is the smallest piece of a substance. A molecule of the ink takes in the bit of light and is lifted to a higher energy. Picture a ball thrown up onto a high shelf. Almost at once the molecule shakes, and loses a little of that energy as heat. Now the ball is on a slightly lower shelf. Then the molecule drops back and gives out a bit of light. That bit carries less energy than the one that came in. Less energy means a longer wavelength. So blue can feed a green glow, and green can feed a red glow. Red light cannot feed a green one.
+- e.g. A red phone screen should leave the highlighter line dark. A bit of red light has too little energy to lift the ink's molecules.
+- e.g. Under a green screen the line should glow only weakly.
+- e.g. Banknotes have threads and marks that glow under ultraviolet, and shopkeepers and banks check notes with them.
+- **George Gabriel Stokes, an Irish physicist, in 1852:** He found that the glow of the mineral fluorspar and of quinine always has a longer wavelength than the light that causes it. He named the glow fluorescence, after fluorspar.
+- **Physicists who use very strong lasers:** With a strong laser, a molecule can take in two bits of red light together and give out one bit of green. So the rule holds for ordinary light and has this known exception.
+### Phosphorescence: some materials store the energy of light and let it out slowly, for minutes or hours · *defined*
+**Definition:** Phosphorescence is a glow that continues after the light that fed it is taken away. The material lets the stored energy out slowly.
 
-In 1992, Douglas Prasher worked out the gene for GFP. His grant then ran out, and he could not continue. He generously sent his sample to two other researchers. Martin Chalfie, in 1994, put the gene into the cells of a tiny worm, and the worm's touch cells glowed green. Roger Tsien worked out how the glow forms, and made versions in many other colours. With such tags, scientists can watch a protein move in a living cell, or a nerve grow in a living fish, without harming them. Three scientists shared the Nobel Prize in Chemistry in 2008. Prasher was not included. For a time he drove a courtesy shuttle bus for a car dealer. Two of the winners, Chalfie and Tsien, invited him to the ceremony as their guest, and later he returned to laboratory work.
-- e.g. A cancer researcher can tag one protein with GFP and watch it move into the middle of a cell, in a living dish.
-- e.g. A zebrafish with a glowing blood vessel lets scientists watch a heart form under the microscope.
-- e.g. Tsien's group made glowing proteins in cyan, yellow and other colours, so that several things can be watched at once. A red one was found in a coral and improved by his group.
-- **The Nobel Committee, 2008:** A Nobel Prize can be shared by three people at most. The committee honoured the discovery of the protein, the first use as a tag and the making of new colours.
-- **Scientists who say Prasher's part was left out:** He worked out the gene and gave it away, and without it the others could not have done their experiments. They say that a prize that cannot hold four people leaves out someone who mattered.
-### People have made glowing fish and plants, and whether that is a good use of the knowledge is argued · *debated*
-**Definition:** Genetic engineering means changing the DNA of a living being on purpose. Glowing pets and plants made this way have been sold, and some people question whether they should be.
+A glow star on a ceiling does something a highlighter cannot. Hold the star under a lamp for a minute, then switch the lamp off. The star goes on shining pale green in the dark, and fades over an hour or more. Like the highlighter, the star takes in light, and its molecules are lifted to a higher energy. But here they are caught in a state from which they can drop back only now and then. It is like a hall with one narrow door, where people leave one at a time. So the light trickles out slowly. This is phosphorescence. The star makes no light of its own. Kept in a closed drawer for a day, a glow star is dark.
+- e.g. The hands of some watches and the 'EXIT' signs in cinema halls glow this way.
+- e.g. Today's glow stickers use a mineral powder that is safe to touch. They should still be kept out of the mouths of small children.
+- e.g. A second experiment in this lesson tests which colour of light charges a glow star best.
+### Bioluminescence: living beings make light inside their bodies by chemistry, with almost no heat · *defined*
+**Definition:** Bioluminescence is light that a living being makes by chemistry. A substance called a luciferin joins with oxygen and gives out light. A protein called a luciferase helps.
 
-In the early 2000s, a small fish called a zebrafish went on sale in the United States as a pet. She had a gene for a glowing protein. It is allowed in some countries and not in others. A team from Russia and several other countries found that a fungus that glows makes their light from a chemical, caffeic acid, which plants also make. So in 2020 they put the fungus's genes into tobacco plants, and the plants glowed faintly, all the time. By 2024, a petunia that glows was reported on sale in the United States. Supporters say these are harmless, and fund research. Others ask whether a living being should be changed just for decoration, and what happens if the plant or fish escapes. The same technique is also used for medicines, and the debate is about uses.
-- e.g. A glowing zebrafish carries a fluorescent protein, so it glows brightly only when lit with the right light. The glowing petunia is different. It makes its own faint light, as a fungus does.
-- e.g. A fungus's glow comes from a few steps of chemistry, and the discovery that the steps can work in a plant surprised many researchers.
-- **Companies and researchers who make glowing pets and plants:** They say the changes are small and safe, that the animals and plants are healthy, and that the sales fund work on glowing proteins for medicine.
-- **Some animal welfare groups and environmental groups:** They say a being should not be changed as a decoration, and that many such animals may later be released into rivers and lakes.
-- **Regulators in different countries:** They disagree. Some allow sales after a safety check, others do not allow the animals to be sold as pets.
-### You meet fluorescence every day in highlighters, white clothes and some banknotes · *defined*
-**Definition:** Optical brighteners are molecules added to detergents and paper that take in invisible ultraviolet light and give out blue light, so that white things look whiter.
+A firefly in a dark garden has no lamp and no stored light. The light is made on the spot. Inside the firefly's light organ is a substance called luciferin. When luciferin joins with oxygen from the air, energy is released as light. The joining is speeded up by a helper called luciferase. Luciferase is an enzyme, which means a protein that makes one chemical reaction go faster. The names come from a Latin word for 'light-bringer'. A flame also gives light from a reaction with oxygen, but most of a flame's energy becomes heat. In a firefly nearly all of it becomes light. That is why this glow is called cold light. A firefly does not burn the leaf they sit on.
+- e.g. Different glowing beings use different luciferins. A firefly's is unlike a jellyfish's, and both are unlike a fungus's.
+- e.g. Fireflies are beetles. India has many kinds, and in Tamil a firefly is called minmini.
+- e.g. Doctors and food inspectors use firefly luciferase, now made in laboratories, to detect living germs on a surface.
+- **Robert Boyle, in England, 1668:** He put glowing wood and glowing fish under a glass jar and pumped out the air. The glow faded, and it returned when air was let back in. So living light needs air.
+- **Raphaël Dubois, a French scientist, in 1885:** He ground up the light organs of glowing beetles and showed that two things are needed, one that is used up and one that survives. He named them luciferin and luciferase.
+### Three kinds of glow can look the same, and one test tells them apart: take the lamp away · *defined*
+**Definition:** When the lamp goes off, fluorescence stops at once, phosphorescence fades slowly, and bioluminescence carries on, because it was never fed by a lamp.
 
-Cotton goes slightly yellow as it ages. A hundred years ago, families in India and elsewhere added a small drop of blue, called neel, to the last rinse. A little blue cancels a little yellow, so whites looked whiter. Modern washing powders do this in a cleverer way. They leave on the cloth a substance that takes in ultraviolet light in the sunlight and gives out blue light. The cloth then sends back more blue light than it receives, so it looks brighter than plain white. A highlighter does the same trick, so that it seems to glow even in daylight. Many white papers also contain brighteners. This is fluorescence, hidden in plain sight.
-- e.g. A new white shirt in sunlight can look almost bluish white, beside an old cotton cloth that looks cream.
-- e.g. A highlighted line on a page looks brighter than the paper, even in daylight, because the ink adds its own glow to the light it reflects.
-- e.g. Many safety jackets and signs use fluorescent colours, so that they stand out at dawn and dusk.
-### A leaf also glows very faintly red, and satellites use that glow to see how busy the plants are · *defined*
-**Definition:** Chlorophyll, the green substance in leaves, gives back a small part of the light it takes in as faint red and far-red light. This is called chlorophyll fluorescence.
+Put a highlighter line, a glow star and a firefly side by side, and each gives a soft green light. The colour cannot tell you which kind of glow you are seeing. One test can. Take away the light that might be feeding the glow, and watch. If the glow stops at that instant, it was fluorescence, which is light changed and returned at once. If the glow lingers and slowly fades, it was phosphorescence, which is light stored and let out. If the glow appears in darkness, with no light shone on it before, it is bioluminescence, which is light made by chemistry. Scientists use this same test when they find a new glowing animal. They ask whether the animal glows in the dark, or only when a lamp shines.
+- e.g. A highlighter line goes dark the moment the blue screen is switched off.
+- e.g. A glow sticker charged under a lamp should still be seen several minutes after the lamp is off.
+- e.g. A firefly flashes in a dark garden where no lamp has shone.
+### Fluorescence is hidden in every wash day: washing powders make white cloth glow faintly blue · *defined*
+**Definition:** An optical brightener is a fluorescent substance added to washing powder and paper. It takes in invisible ultraviolet from daylight and gives out blue light.
 
-A leaf takes in sunlight and uses most of the energy to make sugar. A little, perhaps one or two parts in a hundred of what it takes in, is given back out as a faint red glow. We cannot see it in daylight, because the sunlight is so much brighter. When a leaf is hard at work, the glow changes in a way that is linked to how busy the leaf is. Plant scientists use small instruments to read this glow from single leaves. Since about 2014, instruments on satellites have also read it across whole forests and fields. These show where plants are growing well and where they are short of water. The link between the glow and the amount of sugar made is complicated, and scientists are still working out how to read it exactly.
-- e.g. In a dim room, a leaf lit by a blue light gives out a faint red glow that a camera with a red filter can catch.
-- e.g. Satellite maps of the glow over India show the green wave of the monsoon and the fall in the glow in a dry season.
-- e.g. The glow also changes when a leaf is stressed by heat, so farmers and researchers watch it.
-### Scorpions, flying squirrels, corals and sharks fluoresce, and nobody sees it without special light · *defined*
-**Definition:** Biofluorescence is fluorescence in a living being. The animal takes in blue or ultraviolet light from the environment and gives out light of a longer wavelength.
+Once you know fluorescence, you find it at home. White cotton turns slightly yellow with age. For generations, families across India added a few drops of blue, called neel, to the last rinse. A little blue cancels a little yellow, and the cloth looks whiter. Washing powders now use fluorescence for the same job. They leave an invisible substance on the cloth. In daylight that substance takes in ultraviolet, which our eyes cannot see, and gives out blue, which they can. So the cloth sends out more visible light than fell on it as visible light. It looks 'whiter than white'. White paper is often treated the same way. A highlighter line looks so bright in daylight for the same reason.
+- e.g. A new white school shirt in sunlight can look almost blue-white beside an old cotton towel.
+- e.g. Under a blue phone screen in a dim room, white paper with brightener may glow a little, and a brown paper bag will not.
+### On land only a few kinds of living beings make light, and in the deep sea most do · *defined*
+**Definition:** Bioluminescence is rare on land and very common in the sea. It has arisen separately in many unrelated groups of living beings.
 
-Under an ultraviolet lamp, a scorpion glows blue-green, because the hard outer layer of its body fluoresces. Several kinds of flying squirrels glow pink, and in 2020, researchers found that the platypus glows blue-green. Many corals glow in green, orange and red, and some of their fluorescent proteins are used as tags in laboratories. In the deep sea, the only light is blue. Researchers such as John Sparks and David Gruber found that more than a hundred kinds of fish glow green or red when lit by blue light. Some sharks do this. Their skin takes in the blue light and gives out green. We see these glows only when a researcher lights them with the right light. Whether the animals themselves see them is a separate question.
-- e.g. A scorpion's glow under ultraviolet light is used by researchers to find scorpions at night. Please never look for them without a trained adult.
-- e.g. The sunlight at a depth of 30 metres in the sea is mostly blue. A fish with green fluorescent skin stands out from its surroundings there.
-- e.g. Several parrots, such as budgerigars, have feathers that fluoresce yellow under ultraviolet light.
-### Is an animal's fluorescence a signal, or just a side effect? Researchers disagree · *debated*
-**Definition:** A trait is a signal if it gives information to someone who sees it, and an evolved use is shown when animals respond to it. For most fluorescent animals this has not been shown.
+On land you could list the light-makers quickly: fireflies and a few other insects, some fungi, some earthworms and millipedes. In the sea the list hardly ends. There are glowing bacteria, plankton, jellyfish, worms, shrimp, squid, fish and sharks. Below about 200 metres the sea is dim, and below 1,000 metres no sunlight arrives at all. One team filmed animals in deep water off California for 17 years. About three-quarters of the animals they counted could make light. These light-makers are not close relatives. A firefly, a squid and a fungus each make light with different chemicals. So the ability did not arise once and spread. It arose again and again, dozens of separate times. One recent count is more than 90.
+- e.g. Sea sparkle is the blue flashing of plankton in waves at night. It has been seen at beaches near Chennai, Udupi and Mumbai, and in the backwaters at Kumbalangi near Kochi.
+- e.g. No flowering plant, bird or mammal is known to make light. Some of them fluoresce, which is a different thing.
+- e.g. Fresh water has very few light-makers. Nobody is sure why.
+### Why glow? One tested reason is to find a mate: each kind of firefly flashes a pattern of their own · *defined*
+**Definition:** A signal is something one living being does that changes what another does. A firefly's flash pattern is a signal that lets a male and a female of the same kind find each other in the dark.
 
-A budgerigar's yellow patches glow under ultraviolet light. In a study in 2002, researchers led by Kathryn Arnold found that when the glow was blocked by a sunscreen, the birds' choices of mates changed. That points to a signal. For a scorpion, one idea is that the glow helps the animal sense light at night. Another is that it is a side effect of a hard shell, with no use at all. For the green sharks in the deep sea, some researchers think the green glow helps the sharks see each other against the blue. Their eyes seem to be tuned to that colour. Others say it is also possible that the glow does nothing. Testing the idea needs an experiment, and few have been done. It is easy to guess a use, and harder to show one.
-- e.g. A tooth or a fingernail can glow under ultraviolet light, and this is not a signal. It simply happens.
-- e.g. A trait that helps may begin by accident, and later be used.
-- **Kathryn Arnold, Ian Owens and Anne Goldizen, who studied budgerigars in 2002:** They showed that fluorescent plumage affected which mates the birds picked. They say it is a case where the glow is used for signalling.
-- **John Sparks, David Gruber and their colleagues, who studied fish:** They found that some fish have eyes that are most sensitive to the colour of their own glow. The glow is brightest in the places where they would be seen. They say this fits a use for the glow, and call for more tests.
-- **Researchers who are careful about guessing uses:** They point out that a glow can be a side effect of a body's materials. They say a use is shown only when an experiment changes the glow and watches what animals do.
-### Glow can also be an alarm, a decoy and a smoke screen, as well as a lure · *defined*
-**Definition:** In the sea, many glowing beings make light when they are touched or attacked. Researchers have tested several uses, including a call for a bigger hunter and a flash that confuses a predator.
+Making light costs a body food and effort. So what is it for? For fireflies the answer has been tested. In many kinds, the male flies and flashes, and the female waits on a leaf or in the grass. Each kind has a pattern: one long glow, or two quick flashes, or a row of five. A female answers only the pattern of her own kind, after a pause of a set length. Researchers have copied the patterns with small lamps. A female answers the lamp when the timing is right, and a male flies down to a lamp that gives the right reply. In a few places, thousands of males flash in step with one another. Forests in Maharashtra and in the Anamalai hills of Tamil Nadu have such displays before the monsoon.
+- e.g. The females of one group of North American fireflies copy the reply of another kind. A male of that kind who flies down is caught and eaten.
+- e.g. Bright lamps at night drown the flashes, so the fireflies cannot find each other.
+- e.g. Nobody should catch or collect fireflies. They are watched from a path, with torches and phones off.
+- **James Lloyd, an American firefly researcher, from the 1960s:** He mapped the flash patterns of many kinds of firefly, answered them with a penlight, and discovered the females who copy the replies of other kinds.
+- **Researchers who study firefly larvae:** The young of all fireflies glow, long before they are old enough to mate. Experiments suggest that this glow warns toads and mice that the larva tastes bad. So the glow may have begun as a warning and become a mating signal later.
+### A second reason is to hide: many sea animals light their bellies so that they cast no shadow · *defined*
+**Definition:** Counter-illumination is a way of hiding in which an animal makes light on the underside to match the dim light coming down from above. Seen from below, the animal's dark outline disappears.
 
-When a tiny glowing plankton is brushed, it flashes. In experiments, a copepod that was eating glowing plankton was found and eaten by fish more often than one eating dark plankton. The flash seems to make the copepod, the hunter, easier to see for something bigger. Researchers call this the burglar alarm idea. It is only a name. The plankton is not calling for help. Some squid let go of the glowing tip of an arm, which keeps shining and twitching while the squid swims away. The vampire squid lets out a cloud of glowing mucus instead of ink. In the dark deep sea, ink would not be seen, but light can confuse an attacker.
-- e.g. When you swing your hand through glowing sea water at night, the flashes come from plankton that are touched. They are not meant for you.
-- e.g. A glowing mucus cloud can hang in the water for several seconds, while the squid has already moved away.
-- e.g. Some shrimp spit out a glowing liquid at an attacker, as a startling flash.
-### A deep-sea dragonfish makes red light that most animals cannot see, and may use chlorophyll to see it · *idea*
-**Definition:** Most deep-sea light is blue, and most deep-sea animals cannot see red. A few dragonfish make red light and have eyes that can see it, giving them a private lamp.
+It seems odd to hide by glowing. But think of a fish in the dim middle depths of the sea, 300 metres down. A faint blue glow comes from the surface far above. Any animal there shows up from below as a dark shape against that glow, and hunters look upward for such shapes. So many fish, shrimp and squid carry rows of small light organs along their bellies. They give out a blue glow of the same colour and brightness as the light from above. Their shadow is filled in. Some can turn the glow up and down as a cloud passes overhead. Lanternfish do this. They are small fish, and may be the most numerous animals with backbones on Earth.
+- e.g. Some sharks no longer than your arm have glowing bellies, with one dark band left unlit near the throat.
+- e.g. In tank tests, squid placed under a brighter overhead light turned their belly glow up, and turned it down when the light was dimmed.
+- e.g. From the side or from above, the belly lights cannot be seen at all.
+### Some animals do not make their own light: they keep glowing bacteria, and the bacteria glow only when crowded · *defined*
+**Definition:** Quorum sensing is the way bacteria detect how many of their own kind are nearby, by the build-up of a chemical they all release. Glowing bacteria switch on their light only when the count is high.
 
-In the deep sea, red light from the surface cannot get through, so animals have lost the ability to see it. Some dragonfish have a glowing organ under the eye that gives out far-red light. A study in 1998 by Ron Douglas and colleagues suggested a new idea about these fish. They have a pigment in their eyes, made from a chlorophyll-like substance, that makes them sensitive to red. Chlorophyll comes from the plants of the surface, and the fish probably get the pigment from the small animals they eat, which eat algae. If this is right, a fish at the bottom of the sea sees a private world. The light is made from the green of a leaf far above. The idea has been tested only on a few specimens, and researchers still discuss how the system works.
-- e.g. The red lamp is like a torch that only the fish can see. An animal nearby that sees only blue does not notice it.
-- e.g. Chlorophyll, that makes plants green, is also in the food chain of the deep sea, since the food falls from above.
-### Glowing fungi may be lighting the forest floor for insects, which then carry the spores · *idea*
-**Definition:** Some fungi glow green in the dark forest. Researchers have tested whether the glow draws in insects, and the first experiments say it does.
+Where do belly lights come from? Some animals make the light themselves. Others keep helpers. The Hawaiian bobtail squid is about as long as a thumb. A pouch on the squid's underside holds millions of glowing bacteria, and the squid feeds them sugar. The bacteria give light that hides the squid's shadow on moonlit nights. One of these bacteria alone in the sea stays dark. A single bacterium's glow would be far too faint to matter, and making light is costly. Each bacterium lets out a little of a certain chemical. When many are packed together, the chemical builds up. Above a set level, all of them switch on their light together. Each dawn the squid pushes most of the bacteria out, and the rest multiply by evening.
+- e.g. A female deep-sea anglerfish carries glowing bacteria in the lure that hangs in front of her mouth.
+- e.g. A newly hatched bobtail squid has no bacteria. Within hours the right kind is taken in from the sea water, and other kinds are kept out.
+- e.g. Medical researchers study quorum sensing, because some disease bacteria also act only when they are many.
+- **Kenneth Nealson and J. Woodland Hastings, United States, 1970:** They found that glowing bacteria in a flask stay dark while few and light up together when many. Most biologists then thought bacteria could not act as a group, and the finding was doubted for years.
+- **Margaret McFall-Ngai and Edward Ruby, from the late 1980s:** They showed how the squid and the bacteria find each other and change each other's bodies. McFall-Ngai argues that most animals, including people, depend on partner bacteria in ways we are only beginning to see.
+### Living light is also used as an alarm, a decoy and a smoke screen · *defined*
+**Definition:** Many sea beings flash when they are touched or attacked. Experiments support several uses: the flash may startle the attacker, draw the attacker's own hunters, or leave a glowing decoy behind.
 
-In a forest in Brazil, a fungus that glows green grows on dead palm stems. In 2015, researchers led by Cassius Stevani made models of the fungus out of clear plastic, with a green light inside. They put them in the forest with models that did not glow. The glowing models caught more insects on sticky traps than the dark ones. That suggests that a fungus may use light to draw insects to the spot, which carry away the spores that the fungus uses to spread. Not all glowing fungi have been tested. In India, researchers have reported a glowing mushroom from the forests of Meghalaya in the Northeast, and glowing fungi from the Konkan coast of Maharashtra. Studies are still few.
-- e.g. A bright fungus under dead wood, called foxfire in old English, was noticed by people for centuries, and was said to light the way of travellers.
-- e.g. A forest at night can be a very dark place, so even a faint glow could be seen from a distance by a small insect.
-- **Cassius Stevani and colleagues, Brazil, 2015:** Their experiment suggests that the glow draws insects, and the insects spread spores. They say this may be one reason why fungi evolved to glow.
-- **Researchers who think there may be other reasons:** The same glow may be a by-product of chemistry that clears away harmful forms of oxygen. Both may be true, and other fungi need to be tested.
-### Milky seas: glowing patches the size of countries, seen from space, and nobody knows exactly what makes them · *idea*
-**Definition:** A milky sea is a rare event. The surface of the sea shines with an even white or blue-green glow for several nights, over thousands of square kilometres.
+Run a hand through the sea on a sparkling night and the water flashes blue. The flashes come from plankton who light up when the water around them is stirred. Why flash when disturbed? Tiny animals called copepods eat these plankton. In tank experiments, copepods feeding on glowing plankton were caught by fish more often than copepods feeding on plankton that did not glow. The flash showed the fish where the copepod was. Researchers call this the burglar alarm idea. The name is only a comparison. Nobody claims that a plankton plans anything. Other animals leave light behind. One deep-sea squid drops the glowing tip of an arm, which goes on twitching while the squid swims off. The vampire squid lets out a cloud of glowing slime.
+- e.g. In the dark of the deep sea, black ink would be useless. A glowing cloud gives the same cover.
+- e.g. Some deep-sea shrimp spit a glowing liquid towards an attacker.
+- e.g. A flash can also simply startle. Some fish turn away from a sudden light.
+### A jellyfish makes blue light by chemistry, and a second protein in the same jellyfish turns that blue into green · *defined*
+**Definition:** The crystal jellyfish makes blue light with a protein called aequorin. A second protein, called green fluorescent protein or GFP, takes in the blue light and gives out green.
 
-For hundreds of years, sailors have written about nights when the whole sea turned white. It glowed evenly to the horizon, as if it were covered in snow. Most reports come from the north-west Indian Ocean, including the Arabian Sea, and from waters near Indonesia. For a long time, no scientist saw one. In 2021, Steven Miller and colleagues found one in satellite pictures taken at night, in 2019, south of Java. It covered close to 100,000 square kilometres, more than two and a half times Kerala, and it lasted for at least 45 nights. A ship's sample from a milky sea in 1985 held glowing bacteria on tiny algae. Researchers think that the bacteria shine when they are crowded together. But nobody has watched the start of one from above and below at the same time.
-- e.g. A sailor's note from the Arabian Sea in the 1800s might say that the sea shone with a pale light like snow.
-- e.g. A ship that happens to enter a milky sea is a lucky event for scientists, since the sea cannot be forecast.
-- **Steven Miller and colleagues, who used satellite pictures in 2021:** They showed that the glow is real and large enough to see from space. They think it may be possible to find milky seas in the pictures and send ships to them.
-- **Researchers who study glowing bacteria:** They say the bacteria may glow when they are crowded, as other researchers have described. They want a sample from the middle of a milky sea, which has been taken only once.
-### The chemistry of glow may have started as a way to clear away harmful oxygen, and the light came as a side effect · *idea*
-**Definition:** Some researchers think the first chemical glows were not meant to give light. But to remove a harmful form of oxygen, and that the light was a by-product that later found uses.
+One animal uses two kinds of glow together. The crystal jellyfish of the north Pacific is clear as glass, with a ring of green light round the rim of the bell. In the 1960s the Japanese chemist Osamu Shimomura wanted to know how the ring glows. He and his family and colleagues spent many summers at a pier in the United States. They scooped up hundreds of thousands of jellyfish for the tiny amount of glowing material in each. He found a protein that gives blue light when it meets calcium, and named it aequorin. Then why was the ring green? There was a second protein beside the first. This one turned the blue light into green, by fluorescence. He described it in 1962. Its name today is GFP.
+- e.g. Taken out of the jellyfish, GFP does not glow in the dark. It glows green only when blue or ultraviolet light shines on it.
+- e.g. A protein is a long chain folded into a shape. GFP is shaped like a barrel, and the part that glows sits inside the barrel.
+- e.g. Laboratories now make GFP with the help of bacteria, so no jellyfish need to be caught.
+- **Osamu Shimomura and his colleagues, from 1961:** They worked out the chemistry of both proteins and showed that one hands its light to the other. Shimomura said he only wanted to understand the jellyfish, and had no use in mind.
+- **Marine ecologists looking back at the collecting:** They point out that so large a catch of wild animals has a cost, and would be questioned today. Crystal jellyfish later became scarce at that pier, for reasons that are not known.
+### The green protein became a lamp for seeing inside living cells, and one person who made that possible was left out of the prize · *defined*
+**Definition:** A gene is a stretch of DNA that carries the instructions for building one protein. If the gene for GFP is joined to the gene for another protein, the cell builds that protein with a green lamp attached.
 
-Oxygen is useful, and also harmful. In a cell, it can form very reactive forms that damage proteins and DNA. The chemicals that glow, such as luciferin and coelenterazine, react with oxygen very easily. Some researchers have suggested that they first helped by catching reactive oxygen, as a kind of sponge, and that light was given out as a spare. Light would later be used for signals, lures and alarms. The idea fits the fact that glowing began many times, in the sea first, after oxygen had risen in the air. But it has not been tested for most of the cases, and in some beings the chemistry looks too complex to be a simple sponge. Nobody can go back to watch.
-- e.g. An apple turns brown when its inside meets oxygen. Chemistry with oxygen is common, and some of it gives out light.
-- e.g. Many fish and squid take in their glowing chemical from their food, and some may also use it for protection against oxygen.
-- **Researchers who study luciferin as an antioxidant:** The chemicals of glow may have had a job in protecting cells from harmful oxygen before they were used for light.
-- **Researchers who study how light-making enzymes arose:** Some enzymes look as if they were shaped by selection for making light, since they are very efficient. Both may be true: a chemical first used as a sponge, later shaped to give light.
-### Old reports of living light: Aristotle, a poor student and a navigator's flash in the water · *idea*
-**Definition:** People noticed living light long before they knew its chemistry, and different cultures made different use of it.
+For thirty years GFP was a curiosity. Then it changed biology. Inside every cell, long molecules called DNA carry instructions. One stretch of DNA with the instructions for one protein is called a gene. In 1992 Douglas Prasher found and copied the gene for GFP. His research money then ran out. He posted samples of the gene to two scientists who had asked for it. In 1994 Martin Chalfie's laboratory put the gene into a tiny clear worm, and six of the worm's nerve cells glowed green. Roger Tsien worked out how the glow forms and made versions in many colours. Now a scientist can watch one chosen protein move about inside a living cell. The 2008 Nobel Prize in Chemistry went to Shimomura, Chalfie and Tsien.
+- e.g. A clear young zebrafish with glowing blood vessels lets researchers watch a heart forming under a microscope.
+- e.g. In Chalfie's laboratory, a student named Ghia Euskirchen was the first to make bacteria glow green with the gene.
+- e.g. By 2008 Prasher had left science and was driving a customer bus for a car dealer. Chalfie and Tsien invited him to the prize ceremony and paid for his journey. He later returned to research.
+- **The Nobel committee for chemistry, 2008:** A Nobel Prize can be shared by at most three people. The committee honoured the finding of the protein, its first use as a tag, and the making of new colours.
+- **Martin Chalfie, Roger Tsien and many other scientists:** Both winners said that the work could not have been done without Prasher's gene, and that he could as fairly have been chosen. A rule of three, they point out, cannot fit work done by many hands.
+### People have made fish and plants that glow, and whether that is a good use of the knowledge is argued · *debated*
+**Definition:** Genetic engineering means changing the DNA of a living being on purpose. Some fish have been given genes for fluorescent proteins, and some plants have been given a fungus's genes for making light.
 
-In On the Soul, book 2, chapter 7, Aristotle noted that some things are seen only in the dark. He gave fungus and the heads and scales of fish as examples. In China, a story tells of Che Yin, a poor student of the 4th century CE. He could not afford lamp oil, so he is said to have studied by the light of fireflies kept in a thin bag. We tell the story, but we do not copy it, since fireflies are living beings and are never to be collected. In the Pacific, some navigators spoke of te lapa, flashes of light in the deep water, which they used as a sign of land. Whether and how it works is not settled.
-- e.g. The old English word foxfire named the pale light of rotting wood.
-- e.g. A sailor seeing glowing water under a ship's bow knew that something, wind or a fish, was stirring the water.
-- **Aristotle, Greece, 4th century BCE, in On the Soul, book 2:** He observed that some things give out light without heat, and that they shine only in the dark. He did not have a way to explain it, but he listed what he saw.
-- **Navigators of the Pacific, as reported by modern researchers:** They describe lines of light under the water that are said to point to land. Researchers have not been able to say how this is made, and some doubt that it is a single thing.
-- **Some fishing families on India's coasts, in local accounts:** Some say that a glow in the water at night marks fish on the move, and use that to cast nets. Marine scientists say that in many places this may be true, because fish stir the plankton.
-### A glow that stores light has its own story: the stone of Bologna, and women who were harmed by a glowing paint · *defined*
-**Definition:** Phosphorescent materials take in light and give it out slowly. Today's glow stickers use safe minerals, and earlier glow paints were made with a dangerous radioactive element, radium.
+A gene that makes a worm's cells glow can make a whole animal glow. About 1999 scientists in Singapore gave zebrafish a gene for a fluorescent protein. They hoped to breed fish that would light up in polluted water. From 2003 such fish were sold as pets in the United States. These fish do not glow in the dark. They fluoresce, so they shine only under a blue or ultraviolet lamp. Plants came later. Scientists found that glowing fungi make their light from a substance that plants also contain. In 2020 a team put the fungus's genes into tobacco plants. The plants gave a faint green light of their own, day and night. In 2024 a petunia made this way went on sale in the United States.
+- e.g. The pet fish are fluorescent, and need a lamp. The petunia is bioluminescent, and needs none. The lamp-off test tells them apart.
+- e.g. The European Union, Canada and Australia do not allow the sale of the fluorescent pet fish.
+- e.g. The same methods are used to make medicines such as insulin, and that use is argued about much less.
+- **The companies and scientists who make glowing pets and plants:** They say the change is one small addition, that the animals and plants are healthy, and that people who enjoy them become curious about science.
+- **Some animal welfare and environmental groups:** They say a living being should not be changed to serve as an ornament. They also ask what happens when such fish or plants get into rivers and gardens.
+- **Government regulators in different countries:** They have reached different decisions. Some allow sale after safety checks. Others do not allow such animals to be sold as pets at all.
+### Every green leaf gives back a little of its sunlight as a faint red glow, and satellites high above the Earth read that glow · *defined*
+**Definition:** Chlorophyll is the green substance with which a leaf catches sunlight. Chlorophyll gives back a small part of that light as red and far-red light. This is called chlorophyll fluorescence.
 
-About 1602, a shoemaker in Bologna, Vincenzo Casciarolo, who also practised alchemy, found a heavy stone that glowed in the dark after sunlight fell on it. Visitors called it the Bologna stone, and wondered at it. Hundreds of years later, in the 1910s and 1920s, factories in the United States made watch dials that glowed, using paint that contained radium. Young women, who painted the dials by hand, were told to point their brushes with their lips. Many became very ill. Several, including Grace Fryer, took the company to court. In 1928 the case was settled and the women were paid, and it led to better rules for workers. Modern glow stickers use a mineral that stores light, and contain no radium. They are safe to touch, and should be kept out of the mouths of small children.
-- e.g. A glow star charges in a few minutes under a lamp, and fades over several hours.
-- e.g. A clock face that glows for many years without charging used to be made of radium paint, which is no longer used.
-- **Vincenzo Casciarolo and the scholars of Bologna, early 1600s:** They were fascinated by a stone that seemed to hold light, and some thought it kept the light of the Sun inside. Later study showed that it stored energy and gave it slowly back.
-- **The dial painters, including Grace Fryer, 1920s:** They showed through the courts that the paint had harmed them, even though the company said otherwise. Their cases helped change the law on how workers are protected from poisons.
-### To watch living light without harming it, keep lights off, keep your hands and nets away, and stay on the path · *defined*
-**Definition:** Living beings that glow are easily disturbed by light, noise and touch. Watching them well means giving them room and darkness.
+Plants fluoresce too. A leaf catches sunlight with chlorophyll and uses most of the energy to make sugar. A small part, about one or two parts in a hundred, is given back as a deep red glow. In daylight nobody notices it, because the sunlight is far brighter. The glow carries news. When a leaf is making sugar steadily, the glow behaves in one way. When the leaf is short of water or too hot, the glow changes. Plant scientists measure this glow with small hand-held meters. Since about 2014, instruments on satellites have picked out this red glow from whole forests and farmlands. Their maps show where plants are growing strongly. How exactly the glow relates to the sugar made is still being worked out.
+- e.g. In a dim room, a healthy leaf under blue light gives a faint red glow that a camera with a red filter can record.
+- e.g. Satellite maps of the glow over India brighten as the monsoon moves north and the fields turn green.
+- e.g. Researchers use the glow to spot crops under stress before the leaves show any sign.
+### Scorpions, flying squirrels, corals and some sharks fluoresce, and people noticed only when they shone the right light · *defined*
+**Definition:** Biofluorescence is fluorescence in the body of a living being. The body takes in blue or ultraviolet light from the surroundings and gives out light of a longer wavelength.
 
-A firefly flashes a pattern, and another firefly answers. A torch, a phone screen or a street lamp can confuse the pattern, so that the fireflies cannot find each other. Many places where fireflies were once common now have far fewer, because of lost habitat and bright light at night. So the best way to watch is from a path, with torches and phones switched off. Give your eyes time to get used to the dark. On a beach at night, you can see sea sparkle from the dry sand, well back from the waves, with a grown-up and away from lamps. Do not scoop up the water or collect the plankton or jellyfish, which are living beings that cannot live in a jar. Leave mushrooms in place, since a mushroom is only part of a fungus.
-- e.g. A red cloth over a torch is less disturbing than a white light, to many night animals, and a grown-up can keep one for walking safely.
-- e.g. Many places that now have far fewer fireflies have lost them to habitat loss and bright light at night.
+Many animals fluoresce, and for most of them nobody knew until recently. A scorpion under an ultraviolet lamp shines blue-green, because a substance in the hard outer skin fluoresces. In 2019 researchers reported that North American flying squirrels shine pink under ultraviolet. In 2020 others found that the platypus shines blue-green. Many corals fluoresce green, orange and red. The sea offers a natural lamp. Below about 30 metres, sea water has soaked up the red and yellow of sunlight, and what is left is blue. In 2014 a team led by John Sparks and David Gruber reported on fish in that blue light. More than 180 kinds shine green, orange or red. Some small sharks are among them. Their skin turns the sea's blue into green.
+- e.g. Researchers find scorpions at night with ultraviolet torches. This is work for trained adults, with eye protection, and is not for children.
+- e.g. The yellow crown feathers of budgerigars fluoresce under ultraviolet.
+- e.g. A red fluorescent protein from a coral is now used in laboratories alongside the jellyfish's green one.
+### Is an animal's fluorescence a signal, or only something that happens? For most animals nobody has tested it · *debated*
+**Definition:** A glow counts as a signal only if other animals can see it and act differently because of it. That has been shown for very few fluorescent animals.
+
+It is tempting to say that every glow must have a use. Teeth and fingernails fluoresce under ultraviolet, and nobody thinks that is a signal. Many body materials fluoresce simply because of what they are made of. So a use has to be shown by experiment. For budgerigars it was. In 2002 Kathryn Arnold and her colleagues dulled the fluorescence of some birds' crown feathers with sunscreen. Other birds were given a cream that left the glow alone. Budgerigars of both sexes preferred partners whose feathers still glowed. For the green sharks, the evidence is thinner. Their eyes are most sensitive to blue-green, and the glow would make them stand out to one another. Whether they respond to it has not been tested.
+- e.g. One idea for scorpions is that the glowing skin helps them detect faint light and stay hidden. Another is that it does nothing. Tests have given mixed results.
+- e.g. A fair test changes only the glow and keeps everything else the same, and harms no animal.
+- **Kathryn Arnold, Ian Owens and Justin Marshall, with budgerigars, 2002:** They showed by experiment that fluorescent feathers affect the choice of a mate. It remains one of the few cases in which a fluorescent signal has been shown.
+- **David Gruber, John Sparks and colleagues, with sharks and other fish:** They found that fluorescent fish often have yellow filters in their eyes that would make the glow easier to see. They say this fits a use, and that tests of behaviour are needed.
+- **Researchers who urge caution, in reviews of this field:** Under natural light most of these glows are extremely faint. They argue that much animal fluorescence may be a side effect of body chemistry, and that each case needs its own experiment.
+### A deep-sea dragonfish makes red light that almost no other deep-sea animal can see · *idea*
+**Definition:** Most deep-sea light is blue, and most deep-sea eyes see only blue. A few dragonfish make far-red light and can also see it.
+
+Here bioluminescence and fluorescence meet again, in one fish. Red light from the Sun never reaches the deep sea. So most animals there have eyes that detect only blue and green. Many of those animals are red or black, and the two look alike in blue light. A few kinds of dragonfish have, under each eye, a light organ that gives out deep red. To their neighbours this lamp is invisible. To the dragonfish, a red shrimp nearby shows up clearly. How does a deep-sea eye see red? In 1998 Ron Douglas and his colleagues found something unexpected in one dragonfish's eye. It was a substance closely related to chlorophyll. It seems to catch the red light and pass the energy to the eye's ordinary sensors. No animal makes chlorophyll.
+- e.g. The dragonfish probably gets the substance from food. Small animals eat tiny algae near the surface, and the fish eats those animals or their eaters.
+- e.g. The red lamp starts as blue-green chemical light. A fluorescent layer and a filter inside the organ shift it to red.
+- e.g. Deep-sea fish are hard to keep alive at the surface, so the idea has been tested on few of them.
+- **Ron Douglas, Julian Partridge and colleagues, 1998:** They proposed that the fish uses a substance from chlorophyll, taken in with food, to see their own red light. Measurements on the eyes they studied support this.
+- **Other researchers who study how eyes work:** They accept the measurements and point out that nobody has followed the substance from food into a living fish's eye. How the energy is handed on inside the eye is not settled.
+### Some fungi glow green on the forest floor, and one experiment suggests that the glow draws insects who carry their spores · *idea*
+**Definition:** A fungus spreads by spores, which are tiny grains that can grow into a new fungus. About a hundred kinds of fungi are known to give out a steady green light.
+
+On land, the strangest light-makers are fungi. In wet forests, some mushrooms and the threads of fungus inside rotting wood shine a steady green all night. What could light do for a fungus? In a Brazilian forest a glowing mushroom grows at the foot of palm trees. In 2015 a team including the chemist Cassius Stevani made plastic copies of the mushroom. Some had a small green lamp inside and some had none. Sticky copies with lamps caught more beetles, flies and ants than the dark ones. So the glow may bring insects, and insects that crawl over a mushroom carry spores away. The same team found that this fungus glows mainly at night, which saves effort by day. Other glowing fungi have not been tested.
+- e.g. In 2020 a glowing mushroom new to science was described from bamboo forests in Meghalaya. Local people already knew of glowing bamboo sticks and used them to find their way at night.
+- e.g. Glowing fungi are also seen in the forests of the Western Ghats during the monsoon.
+- e.g. Leave all mushrooms where they grow. A mushroom is only the fruit of a much larger fungus living in the wood or soil.
+- **Cassius Stevani, Jay Dunlap and colleagues, 2015:** Their lamp experiment suggests that the glow attracts insects that spread spores. They also showed that the fungus's own daily clock controls the glow.
+- **Researchers who doubt that this explains every glowing fungus:** In many kinds the hidden threads glow and the mushroom does not, and threads make no spores. They suggest that the light may be a by-product of chemistry that deals with oxygen.
+### Milky seas: now and then the ocean glows evenly for weeks over an area larger than a state, and nobody has fully explained it · *idea*
+**Definition:** A milky sea is a rare event. The surface of the ocean gives a steady, even glow all night, for days or weeks. The glow covers thousands of square kilometres.
+
+Sea sparkle flashes where the water is stirred. A milky sea is something else. For centuries sailors wrote of nights when the whole sea shone a steady white to the horizon. Most of these reports come from the Arabian Sea and from near Indonesia. They said it was like sailing over snow. Scientists could not study what they could not find. In 1985 a research ship happened to cross one in the Arabian Sea. A water sample held glowing bacteria living on tiny algae. In 2021 Steven Miller and colleagues found a milky sea in night pictures taken by satellite. It lay south of Java in 2019. It covered about 1 lakh square kilometres, more than two and a half times the area of Kerala. It lasted at least 45 nights.
+- e.g. The crew of a sailing boat that crossed that sea in 2019 later confirmed the glow, and said it seemed to come from below the surface.
+- e.g. The leading idea uses quorum sensing. Bacteria multiplying on a huge bloom of algae become crowded enough to switch on their light together.
+- e.g. The glow is steady and does not flash when stirred, which fits bacteria and not sea-sparkle plankton.
+- e.g. Satellites fly in space, the region beyond the air. Science has no final definition of space, and physicists still argue about what space is.
+- **Steven Miller, Steven Haddock and colleagues:** They think glowing bacteria on algae are the cause. They hope satellites can now spot a milky sea early enough for a research ship to reach it.
+- **Researchers who call the question open:** Only one water sample has ever been taken inside a milky sea. Nobody knows why the bacteria gather in such numbers, why mostly in these waters, or how the glow ends.
+### Where did living light come from? One idea is that the light began as a side effect of chemistry that protects cells from oxygen · *idea*
+**Definition:** A by-product is something that comes out of a process without being the reason for the process. Some researchers think the first living light was a by-product of chemistry that made harmful forms of oxygen safe.
+
+Living light arose dozens of times. That suggests it is easy to stumble into. Why would it be? One idea starts with oxygen. Cells use oxygen, and oxygen is also dangerous. Inside a cell some of it turns into very reactive forms that damage proteins and DNA. Cells defend themselves with substances that join with those forms and make them safe. Luciferins are substances of exactly that kind. They join with oxygen very readily. So perhaps luciferins were first kept as protection. When they met oxygen, a little light escaped, with no use at all. Later, in the dark sea, any living being whose faint glow happened to help would have left more young. Over a very long time the glow grew brighter and came under control.
+- e.g. A cut apple browns as substances in the apple join with oxygen. Reactions with oxygen are everywhere, and a few of them give out light.
+- e.g. The luciferin used by many jellyfish, shrimp and fish is a strong protector against reactive oxygen in laboratory tests.
+- e.g. No remains in rock record a glow, so this history has to be worked out from living beings.
+- **Jean-François Rees and colleagues, 1998:** They proposed that the commonest luciferin of the sea began as a defence against reactive oxygen. Deeper water has less light and less oxygen damage. There the substance was free to take on a new job, making light.
+- **Researchers who study luciferases:** They point out that each group of glowing beings has its own luciferase, often shaped very exactly for making light. The protection idea may explain the first step. It does not explain how such exact light-making followed.
+### Older accounts of living light: herbs that shine like lamps, a student who read by fireflies, and flashes that point to land · *idea*
+**Definition:** People noticed living light long before its chemistry was known, and wrote it into poems, stories and the craft of finding the way at sea.
+
+Long before luciferin had a name, people watched living light closely. In Greece, Aristotle wrote that some things can be seen only in darkness. He listed fungus, and the heads, scales and eyes of fish. He noticed that this light comes without fire. In India, the poet Kalidasa wrote of herbs on the Himalaya that shine at night like lamps needing no oil. In China, a much-told story says that Che Yin, a poor student of the 4th century CE, read at night by the light of fireflies. We tell the story and do not copy it, because nobody should collect fireflies. In the Pacific, some island navigators speak of te lapa, streaks of light under the water that are said to point towards land.
+- e.g. The old English word 'foxfire' means the glow of rotting wood. The glow comes from fungus threads in the wood.
+- e.g. Some fishing families on India's coasts say that a glow in the night sea shows where fish are moving. Marine scientists agree that this can be so, because moving fish stir the plankton.
+- **Aristotle, Greece, 4th century BCE, in On the Soul, book 2:** He recorded that certain things shine in the dark without heat. He had no explanation and did not invent one.
+- **Kalidasa, in the first canto of the Kumarasambhava, about the 5th century CE:** The poem treats glowing herbs as one of the wonders of the mountain. Whether it records glowing fungi on forest plants that people really saw, or a poet's picture, cannot be known.
+- **Navigators of the Santa Cruz Islands in the Pacific, as recorded by the sailor and scholar David Lewis in the 1970s:** They describe te lapa as flashes that dart from the direction of land, seen far out at sea. Scientists have not agreed on what it is, and some doubt that it is one single thing.
+### Stored glow has a history too: a glowing stone from Bologna, and the dial painters who were harmed by glowing paint · *defined*
+**Definition:** Radium is a radioactive metal, which means that it gives out harmful rays by itself all the time. Early glow paints used radium to keep a phosphorescent powder shining. Today's glow materials contain no radium.
+
+The glow star has an older story, and part of it is hard. About 1602 a shoemaker of Bologna in Italy, Vincenzo Casciarolo, heated a heavy stone he had found. Afterwards the stone glowed in the dark whenever it had been left in sunlight. Scholars across Europe came to see the 'Bologna stone' and argued about how a stone could hold light. Three hundred years later a paint was sold that glowed all night with no charging. It held a pinch of radium. In factories in the United States, young women painted watch dials with it. They were taught to point the brush with their lips. Many fell gravely ill, and some died. Five of them, among them Grace Fryer, took their employer to court. The case was settled in 1928.
+- e.g. The settlement paid the women money and their medical costs. The publicity led to laws that protect workers from harmful substances.
+- e.g. The radium paint glowed without charging because rays from the radium kept feeding the powder. So that glow was not self-made either.
+- e.g. A glow sticker sold today uses a mineral powder that stores ordinary light, and is safe to handle.
+- **The scholars who studied the Bologna stone in the 1600s:** Some thought the stone soaked up sunlight as a sponge soaks up water. That was not far from the modern account, in which the stone stores the light's energy and lets it out slowly.
+- **The dial painters and the doctors who supported them, 1920s:** The company said the paint was harmless. The women's illnesses, and tests by doctors such as Harrison Martland, showed otherwise. Their case changed how workplaces are held to account.
+### To watch living light without harming anyone: lights off, hands and nets away, and stay on the path · *defined*
+**Definition:** Living beings that glow are disturbed by lamps, by touch and by being moved. Watching them well means giving them darkness and room.
+
+Fireflies find mates by reading faint flashes. A torch, a phone screen or a street lamp can drown those flashes. In many parts of the world, including parts of India, people report far fewer fireflies than a generation ago. Researchers name three main causes: lost wetlands and woods, lights at night, and insect poisons. So watch from a path, with torches and phones off. Give your eyes ten minutes to get used to the dark. On a beach, sea sparkle can be seen from the dry sand, with a grown-up, well back from the waves. Do not scoop the water into a bottle. The plankton cannot live in a bottle. Leave glowing mushrooms where they are. Take away only what you saw.
+- e.g. A torch covered with red cloth disturbs most night animals less than a white one. A grown-up can carry one for walking safely.
+- e.g. During the firefly season, some forest villages in Maharashtra limit the number of visitors and ask that cars stay outside the forest.
+- e.g. Fireflies kept in a jar soon die. Nobody collects them.
 
 ## Mostly agreed
-- Brightening powder in washing soap and paper works by turning invisible light into blue. *How we know:* Makers add it on purpose, and a shirt washed with it looks bluer in sunlight than an old cloth.
-- A glow stick or paint that stores light needs charging first, and a firefly does not. *How we know:* Anyone can check this at home with a glow star and a lamp. Charge the star under a lamp and it glows afterwards. A firefly needs no lamp at all.
+- Firefly light is among the most efficient light sources known. *How we know:* Chemists count the bits of light that come out for each molecule of luciferin used. For fireflies the answer is roughly four in ten. A filament bulb does far worse, and turns most of its energy into heat.
+- The same glowing bacteria light up a squid's pouch, an anglerfish's lure and a flask in a laboratory. *How we know:* Bacteria taken from light organs can be grown in flasks, where they stay dark while few and glow when many. Put back with a newly hatched squid, they light the pouch again.
+- A glow sticker needs charging first, and a firefly does not. *How we know:* Anyone can check the sticker: kept in a closed drawer for a day, it is dark, and after a minute under a lamp it glows. Fireflies flash in forests where no lamp has shone.
+- Sea sparkle in Indian waters has become more common in recent years. *How we know:* Scientists have followed winter blooms of the plankton Noctiluca in the Arabian Sea since the early 2000s, by ship and by satellite. They link the change to less oxygen in the water. The blooms are beautiful at night and can be bad for fish.
 
 ## How we found out
-**Robert Boyle, George Gabriel Stokes, Osamu Shimomura, Douglas Prasher, Martin Chalfie, Roger Tsien, 1668 CE to 2021 CE.** For centuries, people saw things glow and did not know why. In 1668 CE, Robert Boyle showed that glowing wood needs air, and he took the glow to be a kind of slow burning. In 1852 CE, George Gabriel Stokes showed that fluorescent things give out light of a longer wavelength than the light that lights them. He gave the glow its name. In the 1960s CE, Osamu Shimomura worked out the two glowing proteins of a jellyfish. In 1992, Douglas Prasher found the gene for the green one. In 1994, Martin Chalfie put the gene in worm cells and they glowed, and Roger Tsien explained how it works and made it in many colours. The 2008 Nobel Prize went to Shimomura, Chalfie and Tsien. Since then, researchers have found a way fungi make light, and satellites have caught a milky sea. Each step came from asking why something glows.  
-*What people believed before:* That every glow is the same kind of thing, and that anything which shines in the dark must be making light of its own.
+**Robert Boyle, George Gabriel Stokes, Raphaël Dubois, Osamu Shimomura, Kenneth Nealson, J. Woodland Hastings, Douglas Prasher, Martin Chalfie, Roger Tsien, 1668 CE to 1994 CE.** For most of history, people took every glow in the dark to be one kind of thing. Rotting wood, a firefly and a stone that shone after sunlight were all called 'cold fire'. It was a fair belief, because they look alike. In 1668 CE Robert Boyle sealed glowing wood in a glass jar and drew the air out. The glow died, and came back with the air. So that glow was chemistry needing air. In 1852 George Gabriel Stokes showed that some substances only change light, giving out a longer wavelength than they take in, and he named this fluorescence. In 1885 Raphaël Dubois found the two substances behind living light and named them luciferin and luciferase. In the 1960s Osamu Shimomura found that a jellyfish uses both chemistry and fluorescence. In 1970 Kenneth Nealson and Woodland Hastings found that bacteria glow only in a crowd. In 1992 Douglas Prasher copied the gene for the jellyfish's green protein, and by 1994 it was lighting up cells in living animals.  
+*What people believed before:* That every glow is the same thing, and that anything shining in the dark makes light of its own. It was believable because the eye cannot tell a changed, a stored and a made light apart.
 
 ## Challenging perspectives
-- **The fluorescence of animals is a signal that they use to find each other, and not just a side effect of their bodies.** (Researchers who study fluorescent birds and fish, such as Kathryn Arnold and John Sparks; *debated*)  
-  For: Budgerigars choose mates by their glowing feathers, and some fish have eyes tuned to the colour of their own glow.  
-  Against: In most fluorescent animals, nobody has tested whether the glow is used. A glow can be a side effect of a hard shell or a skin pigment.
-- **People should not change living beings to make them glow for pets and decoration.** (Some animal welfare groups and environmental groups, and the companies who disagree; *debated*)  
-  For: A being should not be changed just as an ornament, and glowing animals or plants might escape and spread.  
-  Against: The changes are small and the companies say the animals and plants are healthy, with sales that fund research for medicine.
-- **Milky seas are made by glowing bacteria growing on tiny algae.** (Steven Miller, Steven Haddock and other researchers who study the sea's glow; *debated*)  
-  For: A sample from one milky sea in 1985 held glowing bacteria on algae, and bacteria shine when crowded together.  
-  Against: Only one sample has ever been taken in the middle of a milky sea, and the full start of one has never been watched.
+- **Anything that shines in the dark is making light of its own.** (Most people, before they have tried the lamp-off test; *rejected*)  
+  For: A glow star, a highlighter line and a firefly look much alike, and all seem to shine by themselves.  
+  Against: The highlighter stops the instant its lamp goes off, and the glow star stays dark if never charged. Only the firefly makes light.
+- **The fluorescence of animals is a signal they use to find or judge one another.** (Researchers who study fluorescent birds and fish, such as Kathryn Arnold, John Sparks and David Gruber; *debated*)  
+  For: Budgerigars prefer mates with fluorescent crown feathers. Many fluorescent fish have yellow eye filters that would make the glow easier to see.  
+  Against: For most fluorescent animals nobody has tested whether others respond. Many body materials fluoresce for no reason, and under natural light most of these glows are very faint.
+- **People should not change living beings to make them glow as pets or decorations.** (Some animal welfare and environmental groups. The companies that sell such fish and plants disagree; *debated*)  
+  For: A living being should not be altered to be an ornament, and such fish or plants could spread outside tanks and gardens.  
+  Against: The added gene is a small change, and the fish and plants are healthy. Safety checks have been passed in some countries, and people enjoy and learn from them.
+- **Milky seas are caused by glowing bacteria crowded on blooms of tiny algae.** (Steven Miller, Steven Haddock and other researchers of the sea's light; *debated*)  
+  For: The one sample ever taken, in 1985, held glowing bacteria on algae. A steady glow fits bacteria, which switch on together when crowded.  
+  Against: One sample is very thin evidence. Nobody has watched a milky sea begin, and nobody can say why such vast numbers would gather.
+- **Living light first arose as a by-product of protection against oxygen.** (Jean-François Rees and colleagues, 1998; *minority*)  
+  For: Luciferins join readily with reactive oxygen, and the commonest sea luciferin protects cells in tests.  
+  Against: Each group has its own finely shaped luciferase, which protection alone does not explain. The history cannot be watched, and remains in rock do not record light.
 
 ## Roots
-You have sorted three kinds of glow by one test, and followed a jellyfish's green into laboratories and the sea. Now we ask what that tells us about ourselves and the world.
+We have been learning to tell three kinds of glow apart, and why living beings make and change light. Now we ask what that tells us about ourselves and the world.
 
-**Deep truth.** A highlighter, a glow star and a firefly can all give a soft green light. You cannot tell which is which by looking. Switch off what feeds each one. The highlighter goes dark at once, the star fades slowly, and the firefly goes on. So what a glow is depends on what it is joined to, and not on the thing alone.  
-*Habit it breaks:* We say 'it glows' as if the light belonged to the object, like its colour. The label hides that every glow is a meeting between the thing and whatever feeds it.  
-*Evidence:* In the Three Kinds of Glow investigation, the highlighter line under a blue screen glowed green and went dark the moment the screen went off. The glow sticker kept shining for minutes after the screen went off. Under red light, the highlighter did not glow.
+**Deep truth.** A highlighter line, a glow star and a firefly can all give the same soft green light. Looking cannot tell them apart. Take away what feeds each one, and the line goes dark at once, the star fades, and the firefly carries on. So what a glow is depends on what the glowing thing is joined to. It is not a fact about the thing alone.  
+*Habit it breaks:* We say 'it glows' as if the light belonged to the object, the way its weight does. The words hide that every glow is fed by something else: a lamp now, a lamp earlier, or food and air.  
+*Evidence:* In the Three Kinds of Glow test, the highlighter line should go dark the moment the blue screen is switched off. The glow sticker should keep shining for minutes. Under a red screen the highlighter should not glow at all.
 
-- *who am i:* Everything you do is fed from outside. Your body runs on food, which is stored light from the Sun, and on air and water. If you ask what you are by switching off what feeds you, you find that you are a meeting between a body and the world.
-- *what is life:* Life makes light in its own way. Life also borrows it, as a leaf does when it takes in sunlight and gives a little back as red glow. Life is a skill of turning one kind of energy into another, and some of that comes out as light.
-- *what is this world:* From the Sun to a leaf to a fish at the bottom of the sea, light is passed along and changed into other forms. The world is made of exchanges, where one thing is fed by another.
+- *who am i:* Your body is at 37 degrees and moves and thinks. That looks like something you do by yourself, as the firefly's light looks self-made. Switch off the supply in your mind: the food, the air, the Sun behind the food. What you call 'I' turns out to be joined to all of them.
+- *what is life:* A leaf takes in sunlight and gives a little back as red. A firefly turns food into flashes. Bacteria light up only together. In this lesson, living meant taking energy in one form and passing it on in another, and often doing it in company.
+- *what is this world:* Sunlight feeds an alga, the alga feeds a shrimp, and far below a dragonfish may see by what the alga made. Light is handed on and changed all the way down. The world in this lesson is a chain of givers and receivers, with no glow standing alone.
 
-The test for a glow is to take away what feeds it. A glow that stops was borrowed light, one that fades was stored, and one that continues was made by living chemistry. The same is true of almost anything. What it is shows in what happens when its supply is cut. This is a plain finding about glows, and it points somewhere. If a being is known by what feeds her, then she is a meeting of many things, and not a lone one. One view holds that consciousness is the ground in which the glow, the supply and the looker all arise. On that view, the supply and the glow are one awareness showing as many. Many scientists do not accept this last step, and their view is given below.
+The test for a glow is to take away what feeds it. Light that stops was being changed. Light that fades was stored. Light that carries on is being made, and even that is fed by food and air. So each glow turned out to be a joining of the glowing thing and its supply. One view holds that this is true of everything. On that view the glow, the supply and the one who looks all arise in one ground, consciousness, and none exists by itself. Many scientists do not take that step, and their view is given below.
 
-- **Brihadaranyaka Upanishad 4.3, the dialogue between the sage Yajnavalkya and King Janaka, read as a paraphrase:** The king asks what is the light of a person when the Sun has set, the Moon has set and the fire is out. The sage says that the self is their light. (The lesson sorted glows by what feeds them: a lamp, a stored charge, or chemistry inside. The text asks what feeds the one who looks, and the lesson cannot answer, but it shows how the question can be put.)
-- **Dhammapada, verse 387, paraphrased:** By day the Sun shines, and by night the Moon. The warrior shines in armour, and the thinker in thought. But the awakened one shines day and night by their own radiance. (The highlighter shines in someone else's light. The firefly shines in their own. The verse uses the same difference to ask about people.)
-- **Suhrawardi, Hikmat al-Ishraq (The Philosophy of Illumination), written in Persia about 1186 CE, paraphrased:** Suhrawardi taught that all things are lights of different strengths. Each is lit by a brighter light. The whole chain leads back to a first light that is lit by nothing. (The lesson found a chain of lights, from a lamp to a highlighter, from the Sun to a leaf to a deep-sea fish. The text asks whether the chain has an end.)
-- Science (settled): A glow is known to be fluorescence, phosphorescence or bioluminescence by what happens when its supply is cut, and not by its colour.
-- Science (open): Why many animals fluoresce, and whether the glow is a signal, is not yet known for most of them.
-- Other view, Physicalists and plain chemists: A glow is photons given out by molecules, and the supply is only the energy the molecules happen to be given. There is no deeper unity, and the test is just a good way to track where the energy came from.
-- Practice, Switch Off the Supply (3 min): Sit in a dim room. Look at the glow star, if you have one. Then shut your eyes and take three slow breaths. Think of the last meal you ate and the sunlight in it. Open your eyes, and say out loud one thing in the room that is shining by borrowed light. One thing that is shining by its own.
-- Ask: If you could switch off what feeds you, what would you find that you are?
-- Ask: Is there any light that is not borrowed from somewhere?
-- Ask: What do you give back to the world, as the leaf gives back a little red?
+- **Brihadaranyaka Upanishad, chapter 4, section 3, the dialogue of the sage Yajnavalkya and King Janaka:** The king asks what serves a person as light. The Sun, says the sage. And when the Sun has set? The Moon. Then fire, then speech. And when all of these are gone? Then the self is the light. (The king does what this lesson does. He takes away one supply after another and asks what still shines. The lesson stops at chemistry. The text carries the same question inward.)
+- **Dhammapada, verse 387:** The Sun shines by day and the Moon by night. The awakened one shines by day and by night with a light of their own. (The verse separates borrowed shining from shining that needs no lamp, as the lamp-off test separates a highlighter from a firefly. The verse is speaking of a person's mind.)
+- **Suhrawardi, Hikmat al-Ishraq, 'The Philosophy of Illumination' (Persia, about 1186 CE):** Suhrawardi taught that everything that exists is light of some strength. Each light is lit by a brighter one, back to a first light that nothing lights. (The lesson found chains of light: lamp to ink, Sun to leaf, alga to deep-sea fish. Suhrawardi asks whether such a chain has a first link. Science has not answered that.)
+- Science (settled): The three kinds of glow are told apart by what feeds them and what happens when the supply is removed. The colour of the glow does not tell them apart.
+- Science (open): What most fluorescent animals' glow does for them, and what any glowing being senses of their own light, is not known.
+- Other view, Physicalism, held by most chemists and biologists: A glow is bits of light given out by molecules, and the 'supply' is simply where the energy came from. Tracing energy is good bookkeeping. It does not show that things lack an existence of their own, and no ground of consciousness is needed to explain any glow.
+- Practice, Take Away the Supply (3 min): Sit in a dim room. Look at one thing that seems to shine: a glow star, a white wall, the Moon through the window. Ask yourself what feeds its light, and what feeds that. Now close your eyes and take three slow breaths. With each breath, name one thing that feeds you. Open your eyes and say aloud the furthest-back supply you reached.
+- Ask: If you took away everything that feeds you, what would be left to call 'you'?
+- Ask: Is there any light that is not fed by something else?
+- Ask: A leaf gives back a little red. What do you give back?
 
 ## Deep and big questions
-- *deep:* The same green glow can come from borrowed light, stored light or light made by life, and your eyes cannot tell which. How can you know what something is, if looking is not enough? (hint: Think about what you did in the dim room, and what the test changed.)
-- *deep:* A fluorescent animal glows only when someone lights her or him with the right light, and many may never be lit in the wild. Is a glow nobody sees still a glow? (hint: Think about what a glow is made of, and whether it needs someone to look.)
-- *big:* A jellyfish, three prize winners and a man who later drove a shuttle bus all had a part in the green protein. A Nobel Prize has room for only three. Who should a discovery belong to? (hint: Think about who found the thing, who made it useful, who gave it away. Whether a prize should be shared by the work done or by a number.)
-- *big:* A fish at the bottom of the sea may see by a light made from the green of a far-off leaf. What does that say about how separate the sea and the land really are? (hint: Follow the chlorophyll from the leaf to the algae to the small animals to the fish, and see where the chain would break.)
-- *big:* A milky sea can cover an area larger than a state, glowing for weeks, and has been seen only a few times by people. What else might be going on in the sea that nobody has ever watched? (hint: Think about how much of the sea has ever been seen, and what you would need to see a rare event.)
-- *big:* A glowing petunia can be made by joining a fungus's chemistry to a plant. Should a being be changed so people can enjoy its light, and who gets to decide? (hint: Think about the plant, the garden, the wild plants nearby and the company that makes it, and ask what each would say.)
-- *deep:* Researchers cannot tell whether a scorpion's glow is used, or just happens. How would you test whether a glow has a use without harming the animal? (hint: Think about an experiment in which only the glow changes, and the rest stays the same.)
-- *deep:* Living light began many times, perhaps to clear away oxygen. Later it became signals and lures. Can something that began by accident become a purpose, or was the purpose always there? (hint: Think about a thing that was first made for one job and then used for another, such as a hand used for climbing and for writing.)
+- *deep:* The same green glow can come from light changed, light stored or light made, and your eyes cannot tell which. How can you know what something is when looking is not enough? (hint: Think about what you did in the dim room that your eyes alone could not do.)
+- *deep:* A platypus fluoresces under ultraviolet, and may never have been lit that way by anything but a researcher's lamp. Is a glow that nobody ever sees still a glow? (hint: Ask what the glow is made of, and whether it needs a watcher.)
+- *big:* A jellyfish, a man who posted his gene to strangers, a student and three prize winners all had a part in the green protein. The prize has room for three. To whom does a discovery belong? (hint: Try taking each one away in turn, and ask what would then have happened.)
+- *big:* A dragonfish in the deep sea may see by a substance first made in a sunlit alga. How separate are the surface and the deep? (hint: Follow the substance from the alga, to the animal that ate the alga, to the fish. Where could the chain be cut?)
+- *deep:* One bacterium alone stays dark, and a crowd of them lights up together. Who decided to glow? (hint: Ask whether the answer has to be one of the bacteria, or could be all of them at once.)
+- *big:* A milky sea bigger than Kerala glowed for 45 nights, and almost nobody saw it. What else might be happening in the ocean that no one has watched? (hint: Think about how much of the sea a ship can see in a night, and how much a satellite can.)
+- *big:* A petunia can be made to glow with a fungus's genes. Should a living being be changed so that people can enjoy the light, and who should decide? (hint: List everyone and everything the change touches: the plant, wild plants nearby, the buyer, the maker.)
+- *deep:* Living light may have begun as a by-product and later become a signal. Can something that began with no purpose come to have one? (hint: Think of a thing first used for one job and later for another. Feathers may have kept bodies warm before they were used for flight.)
+- *big:* Fireflies have flashed for millions of years, and in a few decades our lamps have made it hard for them to find each other. Whose night is it? (hint: Think about who needs darkness, who needs light, and whether both can be had.)
 
 ## Story: Three Glows at Kovalam
-*A made-up story set on the beach at Kovalam, near Thiruvananthapuram. The people are imagined. What is real: a yellow highlighter glows green under blue light, a glow sticker keeps shining after the lamp is off, and jellyfish and plankton make light. Some fishing families say a glow in the water shows where fish are moving. What a plankton senses when it is stirred is not known.*
+*A made-up story set on the beach at Kovalam, near Thiruvananthapuram. The people are imagined. What is real: a yellow highlighter line glows green under blue light and stops at once when the light goes off, a glow sticker keeps shining after its lamp is off, and plankton in the sea flash when the water is stirred. Some fishing families do say that a glow in the water shows where fish are moving. What a plankton senses is not known.*
 
-The power went out all over the beach at Kovalam, and for a moment everyone laughed in the dark. Sunita, who was nine, held her aunt's sleeve. Her aunt Revathi was a marine biologist, and she had a bag with her. 'Good,' said Revathi. 'Now we can do the experiment.'
+The power went off all along the beach at Kovalam. For a moment the tea stalls and the lodge windows were black, and everyone laughed in the dark.
 
-They sat on a rock above the wet sand. The sky was full of stars, and the waves came in, one after the other, and each one broke with a faint white edge, like chalk.
+Sunita, who was ten, felt for the rock she had been sitting on. Next to her, Revathi was already unzipping her cloth bag. Revathi studied plankton at the fisheries institute, and she was Sunita's mother's cousin, and she never went anywhere without that bag.
 
-'What is that?' said Sunita.
+'Good,' said Revathi. 'Now we can do it properly.'
 
-'Wait,' said Revathi. 'First, three things.' She took out a glow star from the bag, the kind you stick on a ceiling. 'I lit this one under the lamp this evening.' It gave off a soft green light in her palm. 'Now this.' She took out a yellow highlighter and a small torch with a blue cover. 'And now we have to find out what the sea is.'
+'Do what?'
 
-She drew a line with the highlighter on a card, and shone the blue torch on it. The line glowed green, a bright, almost electric green. Then she switched off the torch. The line went dark at once.
+'Find out what the sea is doing.' She pointed. Each wave, as it broke, had a thin pale edge, as if someone had drawn along it with chalk.
 
-Sunita gasped. 'It stopped!'
+'Foam,' said Sunita.
 
-'It stopped because it was never making light of its own,' said Revathi. 'It was taking the blue and giving back green. Switch off the blue, and there is no green. That is fluorescence. Now the star.' She held up the glow star. 'This one took in light this afternoon and has been letting it out slowly. It will still be shining when we leave. That is phosphorescence. One returns light at once. One keeps it for later.'
+'Maybe. First, two other things.' Revathi took a plastic star from the bag. It shone a soft green in her palm. 'I held this under the lamp in the lodge before we came out.' Then she took out a card with a yellow line drawn across it, and her phone. She turned her back to the sea, so that the screen faced the land, and set it to plain blue. Under the blue light the yellow line blazed green.
+
+'Two green lights,' said Sunita. 'They are the same.'
+
+'Are they? Watch.' Revathi switched the screen off.
+
+The line vanished. The star went on shining.
+
+'Oh,' said Sunita.
+
+'The line was only handing the phone's light back, changed from blue to green. No phone, no green. The star is different. It soaked up light an hour ago and is still letting it out. By midnight it will be empty.'
+
+'So neither of them makes light.'
+
+'Neither. They only look as if they do.' Revathi put the phone away. 'Now. Which kind is the sea?'
+
+They walked down to where the last thin water slid back over the sand. Revathi stopped Sunita well short of the waves. Then she drew her own foot slowly through the wet sheen. A trail of blue-green sparks swirled behind her heel and went out.
+
+Sunita stared. 'There is no lamp. Nobody charged it.' She looked up at the black lodge windows. 'It is making light by itself.'
+
+'They are,' said Revathi. 'Plankton. Each one smaller than a full stop. When the water around them is shaken, they flash, by chemistry inside their bodies. That is the third kind of glow. It is the only one of the three that is not borrowed.'
+
+An old man had come down to check the rope on his boat. He had a towel round his neck, and he had been listening. 'Kavaru,' he said. 'That is our name for it. When the sea burns like this, the fish are moving underneath. My mother could read it like a newspaper. She would tell us where to put the net.'
+
+'She was probably right,' said Revathi. 'Fish stir the water, and the plankton flash. Some scientists think the flash even helps the plankton. A small animal that is eating them gets lit up, and then a fish finds that small animal.'
+
+'So they flash to call the fish?' asked Sunita.
+
+'Nobody would say they call. They flash, and it has that effect. What a plankton senses when the water shakes, I cannot tell you. Nobody can yet.'
+
+The old man laughed. 'My mother said the sea was showing us its mind. You say it is small animals being bumped.'
+
+'I say the flashes are small beings being bumped,' said Revathi. 'About the sea's mind, I have no instrument.'
+
+Sunita was looking from the star in Revathi's hand to the dark card and then to the sea. 'I could not tell them apart by looking,' she said. 'I had to take the light away. Then each one showed what it was joined to. The line was joined to the phone. The star was joined to the lamp in the lodge.'
 
 'And the sea?'
 
-Revathi stood and walked to the water's edge, and Sunita followed. At the edge of a wave, where the water slid back down the sand, small sparks flashed as it moved. Sunita, holding her aunt's hand, scuffed her foot through the thin wet foam at the edge, and a bright blue-green trail swirled across the sand and faded.
+Sunita thought. 'The plankton eat something. And that something grew in sunlight.' She frowned. 'So even they are joined to a lamp. Only a very far one.'
 
-'No torch,' said Sunita slowly. 'No lamp. It is lighting itself.'
+Revathi said nothing for a while. Behind them the power came back, and the lodge windows lit up yellow, one by one. At the water's edge the sparks became harder to see.
 
-'It is,' said Revathi. 'These are tiny plankton, most of them smaller than a grain of rice. When the water moves, they make a flash of light, using chemistry inside their bodies. Nobody has put light into them. That is bioluminescence.'
+**For the parent:** A glow cannot be understood by looking at the glowing thing alone. What a glow is shows when you find what feeds it, and even light that a living being makes can be traced further back.
 
-A fisherman, who had come to check his boat, heard them. He was an old man with a towel round his neck. 'Madam, when the sea shines like this, the fish are moving,' he said. 'My father said so, and his father. We cast the net where the shine is thickest.'
-
-'That may be true,' said Revathi. 'The fish stir the water, and the plankton flash. A little bit of science, and a lot of knowing the sea.' She smiled. 'But I wonder what the plankton feel when they flash. We do not know that. They are living beings, and I would like to find out.'
-
-'Do the plankton flash for us?' said Sunita.
-
-'Not for us,' said Revathi. 'Some researchers think the flash helps a small animal that is being eaten, because the flash makes the hunter easier to see for something bigger. But I should say that this is an idea, and the experiments are still going on.'
-
-'So there are three glows,' said Sunita, 'and I cannot tell them apart by looking.'
-
-'Exactly. The colour does not tell you. The test does. Switch off the supply and see what happens.' Revathi sat on the sand. 'The green protein in a jellyfish started this way. A man named Shimomura wanted to know why a jellyfish glowed. He did not know that it would let scientists see inside a living cell. And a man named Prasher gave away the gene that made it possible, and then had to drive a bus for a living.'
-
-'That is not fair,' said Sunita.
-
-'No,' said Revathi. 'It is why we tell his name.'
-
-Sunita looked at the glow star, which was still shining. She looked at the line of green on the card, which had gone dark. She looked at the sea, which was making its own light in a thousand tiny places.
-
-'Three glows,' she said. 'One gives light back at once, one stores it, and one makes it. And none of them is the glow itself. They are what feeds it.'
-
-'Good,' said Revathi. 'Now write that down, before the lights come back.'
-
-**For the parent:** A glow is not a property of the thing alone. It is the thing together with what feeds it, and the way to know is to switch off the supply.
-
-- Ask: What else in your day looks as if it makes its own light, and might be borrowing it?
-- Ask: If a plankton flashes when it is stirred, what might it be like to be stirred?
+- Ask: Sunita decided that even the plankton are joined to a lamp, 'only a very far one'. Is she right?
+- Ask: The old man's mother read the glowing sea to find fish. Revathi explains it with plankton. Are these two kinds of knowing, or one?
+- Ask: When the lodge lights came back, the sparks were harder to see. What does that tell you about where to watch living light?
 
 ## Games
 ### g1 · Glow Detective: a question game about kinds of glow (25 min)
@@ -358,7 +452,7 @@ Sunita looked at the glow star, which was still shining. She looked at the line 
 ### e2 · Which colour charges a glow star best? (30 min)
 - **question:** Does a glow sticker glow brighter after blue, green or red light, when each is shone for the same time?
 - **predict:** Guess before you charge them. Which colour will charge the stickers best, and which worst? Say why you think so.
-- **fair test:** Three identical stickers from the same pack are kept in a dark drawer for an hour first. Each is lit by one colour, from the same phone at full brightness, 2 centimetres away, for 60 seconds. Then all three are looked at together in the dark, side by side. The only thing that changes is the colour.
+- **fair test:** Three identical stickers from the same pack are kept in a dark drawer for an hour first. Each is lit by one colour, from the same phone at full brightness, 2 centimetres away, for 60 seconds. Blue goes first and red last, so any fading counts against blue and not for it. Then all three are looked at together in the dark, side by side. The only thing that changes is the colour.
 - **safety:** Keep glow stickers away from small children. No ultraviolet lamp.
 - **record:** Fill in the table with a brightness from 0 (dark) to 5 (brightest) for each sticker. Then write what you think, what you saw and why.
 - **results table:** Screen colour | Brightness after 10 seconds (0 to 5) | Brightness after 2 minutes (0 to 5) | Brightness after 10 minutes (0 to 5)
@@ -376,7 +470,7 @@ Sunita looked at the glow star, which was still shining. She looked at the line 
   *Parent does:* In a dim room, hold the blue screen 2 centimetres over sticker B for 60 seconds. Then hold the green screen over G for 60 seconds, and the red screen over R for 60 seconds. Keep the other two stickers covered with a book while you do each one. Put the card in a dim room with all the lamps off.  
   *Parent says:* Which sticker do you think will shine most?  
   *Child mode:* Light each sticker with its own colour for 60 seconds. Keep the others covered.
-  - Note: Keep the timings equal. Do the three one after the other, and then look at all three at once.
+  - Note: Keep the timings equal. Do the three one after the other, and then look at all three at once. The blue sticker was lit about two minutes before the red one, and a sticker fades slowly, so this order is fair to red.
 - **e2s4 (8 min)**  
   *Parent does:* Look at the three stickers together after 10 seconds, after 2 minutes and after 10 minutes. Give each a brightness from 0 to 5 each time. Write it in the table.  
   *Parent says:* Which is the brightest now? Is the order the same after 10 minutes?  
@@ -512,14 +606,14 @@ Sunita looked at the glow star, which was still shining. She looked at the line 
    **Answer:** Stand back from the water with lights off. *Why:* Quiet watching leaves the plankton alone. Capture and bright light disturb them.
 14. (draw) Draw the three kinds of glow with an arrow showing what each needs.  
    **Answer:** Three pictures, such as a highlighter with a lamp, a glow star after a lamp and a firefly with no lamp.. *Why:* Each kind has a different link to a light that feeds it.
-15. (write) Say one reason a fish or a plant might glow. Say whether the reason is well tested.  
-   **Answer:** For example, the fungus that attracts insects, which has had a test with models. A glow as a signal in fish is not yet well tested.. *Why:* A good answer separates what has been tested from guesses.
+15. (match) Match each light-maker to what its light is for.  
+   **Answer:** firefly → finding a mate; lanternfish → hiding the shadow of its belly; touched plankton → an alarm that may draw bigger hunters; vampire squid → a glowing cloud as cover. *Why:* Each use has been supported by experiments or by film from deep-sea vehicles, in at least a few kinds of animal.
 ### Who glows, and why? (stretch) (stretch, 15 questions)
 1. (mcq) Which of these needs oxygen to make its light?  
    Options: A glow star / A highlighter line / A firefly's flash  
    **Answer:** A firefly's flash. *Why:* Bioluminescence is chemistry that uses oxygen. A highlighter and a glow star only need light.
-2. (truefalse) A white shirt that looks bluish in sunlight may be using fluorescence.  
-   **Answer:** True. *Why:* True. Brighteners take in invisible ultraviolet light from the sunlight and give out blue.
+2. (fill) A firefly's reaction turns nearly all its energy into light and almost none into heat, so it is called ____ light.  
+   **Answer:** ['cold']. *Why:* A flame loses most of its energy as heat. A firefly's chemistry gives out nearly all of it as light.
 3. (fill) Fluorescence in a living being, such as a coral, is called ____.  
    **Answer:** ['biofluorescence', 'bio-fluorescence']. *Why:* Bio means life. Biofluorescence is fluorescence in a living being.
 4. (mcq) A researcher blocks a bird's glow under ultraviolet, and the birds then choose mates differently. What does this suggest?  
@@ -571,9 +665,9 @@ Sunita looked at the glow star, which was still shining. She looked at the line 
    **Answer:** ['pigment', 'substance']. *Why:* The idea is that the fish eye has a pigment made from a chlorophyll-like substance that makes it sensitive to red.
 10. (mcq) A fisherman says a glow in the water means fish. What is the best scientific reply?  
    Options: It is certainly right / It is certainly wrong / An idea to test by counting fish  
-   **Answer:** An idea to test by counting fish. *Why:* Local knowledge is a good starting point for a test. We do not call it wrong or right before checking.
+   **Answer:** An idea to test by counting fish. *Why:* Local knowledge is a good place to start a test. Moving fish do stir the plankton, so the idea may be right, and counting fish would show how often.
 11. (match) Match each place to the glow story that is told there.  
-   **Answer:** the deep sea → a dragonfish with a red lamp; south of Java → a milky sea seen from space in 2019; Bologna → a stone that glowed after sunlight; Washington State dock → jellyfish that gave us the green protein. *Why:* Each is a real place where a kind of glow was found or watched.
+   **Answer:** the deep sea → a dragonfish with a red lamp; south of Java → a milky sea seen from space in 2019; Bologna → a stone that glowed after sunlight; a pier in the United States → jellyfish that gave us the green protein. *Why:* Each is a real place where a kind of glow was found or watched.
 12. (sort) Sort each into 'Likely to harm' or 'Not likely to harm' a glowing being.  
    **Answer:** shining a torch at fireflies → Likely to harm; watching from a path with lights off → Not likely to harm; scooping sea sparkle into a jar → Likely to harm; taking a photograph with no flash → Not likely to harm; picking a glowing mushroom → Likely to harm. *Why:* Light, touch and collecting harm them. A quiet watch does not.
 13. (write) Why does it matter that the burglar alarm idea is only a name?  
@@ -590,42 +684,42 @@ Sunita looked at the glow star, which was still shining. She looked at the line 
 - **Four Creatures That Glow** (SciShow, 4 min) id `SwYpWjKjrcI`: To see several animals that glow, and the different ways they make light. *Check:* 
 
 ## Quiz
-1. (mcq) Blue light shines on a yellow highlighter and a green glow appears. Which is NOT possible with this ink?  
-   Options: Red light making a blue glow / Blue light making a green glow / Green light making a weak glow  
-   **Answer:** Red light making a blue glow. *Why:* A glow has less energy than the light that feeds it. Red has less energy than blue, so it cannot make a blue glow.
-2. (mcq) Why is the glow of a highlighter a longer wavelength than the blue light that feeds it?  
-   Options: The ink makes new energy / The paper adds energy / Some energy is lost as heat first  
-   **Answer:** Some energy is lost as heat first. *Why:* Less energy means a longer wavelength, and some of the energy is lost before the light is given out.
-3. (mcq) A glow star shines for an hour after the room light goes off. What kind is it?  
-   Options: Bioluminescence / Phosphorescence / Fluorescence  
-   **Answer:** Phosphorescence. *Why:* A glow that stores light and fades slowly is phosphorescence.
-4. (mcq) A green glow stops the instant you switch the lamp off. What kind is it?  
-   Options: Fluorescence / Phosphorescence / Bioluminescence  
-   **Answer:** Fluorescence. *Why:* The instant stop shows that the light was only being returned while the lamp fed it.
-5. (mcq) In the jellyfish, what does GFP do?  
-   Options: It makes the blue light / It stings fish / It takes in the blue light made by aequorin and gives out green  
-   **Answer:** It takes in the blue light made by aequorin and gives out green. *Why:* Aequorin, with calcium, makes blue light. GFP shifts it to green.
-6. (mcq) Why did GFP become so useful in biology?  
-   Options: It kills germs / Its gene can be joined to another gene, so the cell shows where that protein goes / It makes cells bigger  
-   **Answer:** Its gene can be joined to another gene, so the cell shows where that protein goes. *Why:* The glowing tag lets scientists watch proteins and nerves in living cells.
-7. (mcq) A mushroom glows in a dark forest and has never been lit by a lamp. What kind of glow is it?  
-   Options: Phosphorescence / Fluorescence / Bioluminescence  
-   **Answer:** Bioluminescence. *Why:* A glow that needs no lamp is made by chemistry in a living being.
-8. (mcq) Which of these has a fluorescent glow?  
-   Options: A coral lit by blue light / A firefly / A glow star  
-   **Answer:** A coral lit by blue light. *Why:* A coral takes in blue light and gives out green or red. A firefly makes her own light, and a glow star stores light.
-9. (mcq) A researcher says a fish's green glow is a signal. What evidence would best support this?  
-   Options: Fish live in the sea / Fish change their behaviour when the glow is changed / The glow is green  
-   **Answer:** Fish change their behaviour when the glow is changed. *Why:* A signal is shown when others respond to it. The colour of the glow alone does not show it.
-10. (mcq) Why do researchers say that, for most fluorescent animals, a use for the glow has not been shown?  
-   Options: The glow is too bright / Nobody has seen the glow / Few experiments have tested it  
-   **Answer:** Few experiments have tested it. *Why:* Finding a glow needs only a lamp. Showing a use needs a test.
-11. (mcq) Some people object to selling glowing pets and plants. What is one reason they give?  
-   Options: A changed living being could escape and spread / The glow is too dim / The pets cost less  
-   **Answer:** A changed living being could escape and spread. *Why:* The debate is about the uses of the knowledge, and about the living beings that are changed.
-12. (mcq) What is the best way to watch fireflies?  
-   Options: With a net / From a path, with lights off / With a torch and a jar  
-   **Answer:** From a path, with lights off. *Why:* Light and capture disturb them. A quiet watch lets them find each other.
+1. (mcq) A dye glows green when lit by blue light. Which of these could NOT make it glow green?  
+   Options: Violet light / Red light / Ultraviolet light / Blue light  
+   **Answer:** Red light. *Why:* A glow always has a longer wavelength, and less energy, than the light that feeds it. Red light has too little energy to lift the dye's molecules.
+2. (mcq) A green glow is still shining ten minutes after the lamp that lit it was switched off. Which kind is it most likely to be?  
+   Options: Fluorescence / Bioluminescence / Biofluorescence / Phosphorescence  
+   **Answer:** Phosphorescence. *Why:* Fluorescence stops at once. A glow that stores light and fades slowly is phosphorescence. Bioluminescence needs no lamp to begin with.
+3. (mcq) Why is a firefly's glow called cold light?  
+   Options: Nearly all the energy of the reaction becomes light, and very little becomes heat / Fireflies live only in cold places / The light is always blue / The light is made only at night  
+   **Answer:** Nearly all the energy of the reaction becomes light, and very little becomes heat. *Why:* A flame turns most of its energy into heat. In a firefly nearly all of it becomes light, so the glow stays cool.
+4. (mcq) Lanternfish carry rows of small lights on their bellies. Which tested reason fits?  
+   Options: Finding a mate / Warning hunters of a bad taste / Hiding their shadow from hunters below / Lighting the sea floor  
+   **Answer:** Hiding their shadow from hunters below. *Why:* Their belly lights match the dim light from above, so the shadow is filled in. This is called counter-illumination.
+5. (mcq) Glowing bacteria in a bobtail squid's pouch stay dark when few and glow when crowded. What is this called?  
+   Options: Counter-illumination / Fluorescence / Phosphorescence / Quorum sensing  
+   **Answer:** Quorum sensing. *Why:* Each bacterium releases a chemical. When many are packed together it builds up, and they all switch on their light together.
+6. (mcq) Douglas Prasher copied the gene for GFP but did not share the 2008 Nobel Prize. Why?  
+   Options: His gene did not work / A prize can be shared by at most three people, and the committee chose three others / He was not a scientist / He refused it  
+   **Answer:** A prize can be shared by at most three people, and the committee chose three others. *Why:* Both winners said that the work needed Prasher's gene. A rule of three cannot fit work done by many hands.
+7. (mcq) How does a scientist use GFP to watch one protein in a living cell?  
+   Options: She paints the cell green / She feeds the cell jellyfish / She joins the GFP gene to the protein's gene / She shines a laser on the cell  
+   **Answer:** She joins the GFP gene to the protein's gene. *Why:* The cell builds the protein with a green lamp attached, so she can see where the protein goes.
+8. (mcq) Which animals does the lesson say fluoresce under blue or ultraviolet light?  
+   Options: Scorpions, corals and some small sharks / Only fireflies / Only jellyfish / No animal at all  
+   **Answer:** Scorpions, corals and some small sharks. *Why:* Many animals fluoresce, and most were found only when someone shone the right light on them.
+9. (mcq) What is true of the faint red glow of leaves?  
+   Options: It is a signal that tells bees where to land / Satellites read it to see where plants grow strongly / It is made only at night / It is made by bacteria on the leaf  
+   **Answer:** Satellites read it to see where plants grow strongly. *Why:* Chlorophyll gives back a little of the sunlight as red glow. Satellite maps of the glow show where forests and crops grow well.
+10. (mcq) People disagree about selling glowing pets and plants. What is one reason given by those who object?  
+   Options: Glowing animals are too dim to see / They cost more than ordinary ones / They glow in the dark / A living being should not be changed just as an ornament  
+   **Answer:** A living being should not be changed just as an ornament. *Why:* The argument is about values as well as science. Others say the change is small and the beings are healthy.
+11. (mcq) You want to watch fireflies on a monsoon evening. Which choice helps them most?  
+   Options: Stay on the path with torches and phones off / Carry a net to look closely / Use a bright torch to follow them / Take a few home in a jar  
+   **Answer:** Stay on the path with torches and phones off. *Why:* Light drowns their flashes, and capture harms them. A quiet watch from a path leaves them to find each other.
+12. (mcq) Why are there fewer fireflies in many places than a generation ago?  
+   Options: Fireflies have learned to hide / Nights have grown darker / Lost wetlands and woods, bright night lights, and insect poisons / Fireflies no longer need to find each other  
+   **Answer:** Lost wetlands and woods, bright night lights, and insect poisons. *Why:* Researchers name these three main causes. We help by keeping lights off where they live.
 
 ## Applications
 - Biologists add GFP to a gene to watch where a protein goes inside living cells. Some of the colours used came from corals and from Roger Tsien's work.
@@ -634,6 +728,8 @@ Sunita looked at the glow star, which was still shining. She looked at the line 
 - Glow stickers and glow paints on stair edges and exit signs store light and fade slowly. They help people to see for a while when a light goes off.
 - Researchers use the lamp-off test to tell the three kinds of glow apart, in a laboratory or in the field.
 - Groups that watch over beaches, such as the Students' Sea Turtle Conservation Network in Chennai, ask visitors to keep lights off at night. This keeps the beings on the beach undisturbed.
+- Firefly luciferase, now made in laboratories, lights up when living cells are present. Food inspectors use it to find living germs on a surface.
+- Clear young zebrafish whose blood vessels carry GFP let researchers watch a heart forming under a microscope, with no cutting.
 
 ## Spotted around us
 - Look at a yellow highlighter line on a page in sunlight. Notice that it looks brighter than the paper, because the ink adds its own glow to the light it reflects.
@@ -643,10 +739,11 @@ Sunita looked at the glow star, which was still shining. She looked at the line 
 - On a monsoon evening, look at a hedge from a path, with lights off. If you see small flashing lights, notice the pattern and do not touch them.
 
 ## Open questions
-- **What is the glow of an animal for, in the many that fluoresce?** Only a few, such as budgerigars, have been shown to use the glow in choosing mates. For scorpions, sharks and most others, no experiment has yet changed the glow and watched what animals do.
-- **What makes a milky sea, and why does it appear only now and then?** A single sample from one milky sea in 1985 suggests glowing bacteria on algae. Nobody has watched one begin, and the satellites show that they come and go for reasons that are not yet known.
-- **Did glowing begin as a way to clear away oxygen, as a signal, or as both?** The first glowing beings left no clear record, and glow arose separately many times. A chemical that is useful for two things at once is hard to sort out after the event.
-- **Do glowing beings sense their own light, and what is it like for them?** We can measure the flash and the eye's response. What the flash is like for a plankton or a firefly cannot be reached by any instrument we have.
+- **What does fluorescence do for the many animals whose bodies fluoresce?** A use has been shown by experiment in very few, such as budgerigars. For scorpions, sharks, flying squirrels and the platypus, nobody has yet changed only the glow and watched how other animals respond.
+- **What makes a milky sea, and why does it appear so rarely?** The single sample, from 1985, points to glowing bacteria on algae. Nobody has watched one begin or end, and no sample has been taken since.
+- **How did living light begin, so many separate times?** A glow leaves no trace in rock. The chemistry differs between groups, so each beginning may have its own story. The idea of protection against oxygen fits some groups and is untested in most.
+- **Why is living light so rare in fresh water and so common in the sea?** Several reasons have been suggested: rivers and lakes are younger, cloudier and shallower than the ocean. None has been tested well.
+- **What, if anything, does a glowing being sense of their own light?** Instruments can measure a flash and an eye's response to it. Many glowing beings, such as bacteria and fungi, have no eyes. What they sense, and what any of this is like for them, is beyond present methods.
 
 ## Questions to ask kids
 - A green glow can come from three different things. How could you tell which one it is?
@@ -656,6 +753,7 @@ Sunita looked at the glow star, which was still shining. She looked at the line 
 - What would you like to find out about one glowing being that nobody knows yet?
 - How might a scientist test whether a fungus's glow draws insects?
 - When a researcher gives a flash a name like 'burglar alarm', what should we remember?
+- Living light arose again and again in the sea. Why do you think the deep sea made so many light-makers?
 
 ## Jokes
 - Why did the student take her highlighter to the dim room? *She wanted to see her notes in a new light.*
@@ -693,6 +791,7 @@ Follow the Light (sci.light.L5): Topic-level song
 - What does GFP stand for? → Green fluorescent protein.
 - Do fireflies need a lamp to glow? → No. They make their own light.
 - What should you never do when watching fireflies? → Collect them, or shine a torch at them.
+- Name two tested reasons living beings make light. → To find a mate, and to hide their shadow. Also as an alarm or a smoke screen.
 
 ## Plan
 - Start options: e1, story, big_questions, cards, g1, ch1
@@ -714,3 +813,12 @@ Follow the Light (sci.light.L5): Topic-level song
 - Haddock, Moline and Case, 'Bioluminescence in the sea', Annual Review of Marine Science, 2010
 - Radium Girls accounts: Kate Moore, 'The Radium Girls', 2016, and United States court records of 1927 and 1928
 - Central Marine Fisheries Research Institute, Kochi, pages on plankton and sea sparkle
+- G. G. Stokes, 'On the change of refrangibility of light', Philosophical Transactions (1852).
+- K. H. Nealson, T. Platt and J. W. Hastings, 'Cellular control of the synthesis and activity of the bacterial luminescent system', Journal of Bacteriology (1970).
+- M. J. McFall-Ngai and E. G. Ruby, 'Symbiont recognition and subsequent morphogenesis as early events in an animal-bacterial mutualism', Science (1991).
+- S. Martini and S. H. D. Haddock, 'Quantification of bioluminescence from the surface to the deep sea demonstrates its predominance as an ecological trait', Scientific Reports (2017).
+- J. E. Lloyd, 'Aggressive mimicry in Photuris: firefly femmes fatales', Science (1965).
+- T. Mitiouchkina and others, 'Plants with genetically encoded autoluminescence', Nature Biotechnology (2020).
+- S. Karunarathna and others, 'Roridomyces phyllostachydis, a new bioluminescent fungus from Northeast India', Phytotaxa (2020).
+- S. M. Lewis and others, 'A global perspective on firefly extinction threats', BioScience (2020).
+- D. C. Prasher and others, 'Primary structure of the Aequorea victoria green-fluorescent protein', Gene (1992).

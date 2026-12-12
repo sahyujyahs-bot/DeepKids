@@ -56,7 +56,7 @@
    "concept": "In a usual year, steady winds heap warm water up in the western Pacific",
    "status": "defined",
    "definition": "The trade winds are steady winds that blow from east to west near the Equator. In the Pacific Ocean they push the warm top layer of the sea towards Indonesia.",
-   "description": "The search begins in the Pacific, the largest ocean. The Equator is the imaginary line round the middle of the Earth. Along it the Pacific is more than 15,000 kilometres wide. That is about twice the distance from Chennai to Cape Town. Steady winds called the trade winds blow along the Equator from east to west. The Sun heats the top of the sea, and the winds push that warm top layer westwards. So warm water piles up near Indonesia and Australia. The sea there is about 29 or 30 degrees Celsius, and stands about half a metre higher than on the other side. Near Peru, in the east, the sea is cooler, at about 22 to 25 degrees. A usual Pacific is warm in the west, cool in the east, and slightly tilted.",
+   "description": "The search begins in the Pacific, the largest ocean. The Equator is the imaginary line round the middle of the Earth. Along it the Pacific is more than 15,000 kilometres wide. That is nearly twice the distance from Chennai to Cape Town. Steady winds called the trade winds blow along the Equator from east to west. The Sun heats the top of the sea, and the winds push that warm top layer westwards. So warm water piles up near Indonesia and Australia. The sea there is about 29 or 30 degrees Celsius, and stands about half a metre higher than on the other side. Near Peru, in the east, the sea is cooler, at about 22 to 25 degrees. A usual Pacific is warm in the west, cool in the east, and slightly tilted.",
    "examples": [
     "Blow steadily along a tray of water and the water heaps a little at the far end.",
     "Sailors used the trade winds for centuries to cross the oceans under sail.",
@@ -103,7 +103,7 @@
    "definition": "Air pressure is the push of the air on everything below it. The Southern Oscillation is a see-saw of air pressure across the Pacific: when pressure is high at one end, it is low at the other.",
    "description": "Air has weight, and its push on the ground is called air pressure. Where air sinks, pressure is high. Where air rises, pressure is low. India's weather office found the Pacific loop through pressure, long before anyone knew of the loop. After the monsoon failed in 1899 CE and famine followed, Gilbert Walker and his staff in India began a search. They copied out old weather records from all over the world and compared them by hand. They found a see-saw. When pressure was high over Tahiti in the eastern Pacific, it was low over Darwin in northern Australia, and the other way round. Walker named it the Southern Oscillation. India's monsoon tended to be weak when pressure was high at the Darwin end.",
    "examples": [
-    "The Indian clerks and assistants in Walker's office did the sums with pencil and paper. Their names are mostly not recorded.",
+    "Clerks and assistants in Walker's office did much of the work of copying and adding with pencil and paper. Most of their names are not recorded.",
     "It is called 'Southern' because Tahiti and Darwin both lie south of the Equator.",
     "Today the see-saw is still measured as the difference in pressure between Tahiti and Darwin."
    ],
@@ -169,9 +169,9 @@
    "concept": "La Niña is the opposite swing: stronger winds, a cooler east and a warmer west",
    "status": "defined",
    "definition": "La Niña is a spell when the trade winds are stronger than usual and the eastern Pacific is cooler than usual. The name is Spanish for 'the girl child'.",
-   "description": "The Pacific also swings the other way. In a La Niña the trade winds blow harder than usual. More warm water is heaped in the west, and more cold water rises off Peru. Indonesia and Australia get even more rain, and Peru is drier still. So the Pacific has three states: El Niño, La Niña, and neutral in between. It moves among them every two to seven years, with no regular beat. An El Niño usually lasts 9 to 12 months. A La Niña can last two or three years. La Niña years are often good for India's summer monsoon, though not always. From 2020 to 2022 CE a long La Niña came with three monsoons of normal or good rain.",
+   "description": "The Pacific also swings the other way. In a La Niña the trade winds blow harder than usual. More warm water is heaped in the west. Also, more cold water rises off Peru. Indonesia and Australia get even more rain, and Peru is drier still. So the Pacific has three states: El Niño, La Niña, and neutral in between. It moves among them every two to seven years, with no regular beat. An El Niño usually lasts 9 to 12 months. A La Niña can last two or three years. La Niña years are often good for India's summer monsoon, though not always. From 2020 to 2022 CE a long La Niña came with three monsoons of normal or good rain.",
    "examples": [
-    "Scientists chose the name La Niña in the 1980s CE as the opposite of El Niño.",
+    "Scientists chose the name La Niña as the opposite of El Niño.",
     "The three states are told apart by the temperature of one stretch of the central Pacific. It may be half a degree above usual, half a degree below, or in between.",
     "No two El Niños or La Niñas are the same size or shape."
    ],
@@ -229,7 +229,7 @@
    "description": "In 1997 the Pacific had one of the strongest El Niños ever measured, and India's monsoon was normal. What protected it? Part of the answer lies in India's own ocean. In some years the Indian Ocean near Africa turns warmer than usual, while the sea near Sumatra turns cooler. This pattern is called a positive Indian Ocean Dipole. More air then rises over the western side, close to India, and the monsoon tends to get more rain. That happened in 1997, and again in 2019. In the opposite pattern, the monsoon tends to get less. So two oceans act on the monsoon together. They may pull the same way or against each other.",
    "examples": [
     "In 2019 a very strong positive dipole came with a monsoon about 10 per cent above the usual, and with floods in East Africa.",
-    "Sulochana Gadgil led a team in Bengaluru. In 2004 CE they showed that the winds and clouds over the Indian Ocean swing too. Taken together with El Niño, that swing explained every very wet and very dry monsoon in their records.",
+    "Sulochana Gadgil led a team in Bengaluru. In 2004 CE they showed that the winds and clouds over the Indian Ocean swing too. Taken together with El Niño, that swing explained all the very wet and very dry monsoons in their records.",
     "The dipole usually grows from about June and fades by December."
    ],
    "perspectives": [
@@ -375,7 +375,7 @@
    "examples": [
     "Corals lay down a thin layer each year, and the layers record the sea's temperature. Coral records of El Niño reach back hundreds of years and are being read now.",
     "A small change in El Niño would matter for India's rain, for Peru's fish and for floods and fires on several continents.",
-    "The lesson on climate change in Class 5 explains why the world is warming."
+    "The Class 5 lesson on climate science explains why the world is warming."
    ],
    "perspectives": [
     {
@@ -408,9 +408,9 @@
  "challenging": [
   {
    "claim": "El Niño is the cause of India's failed monsoons.",
-   "who": "Many news reports and school textbooks",
+   "who": "Journalists and teachers who say 'El Niño means drought'",
    "for": "Most of the deficient monsoons since 1950 came in El Niño years, and the way sinking air weakens the rain is understood.",
-   "against": "Fewer than half of all El Niño years brought India a deficient monsoon. In 1997 a very strong El Niño came with normal rain. The Indian Ocean, the place of the warm water and the breaks inside the season all matter too.",
+   "against": "In about 4 of every 10 El Niño years since 1950, by one count, the monsoon was not deficient. In 1997 a very strong El Niño came with normal rain. The Indian Ocean, the place of the warm water and the breaks inside the season all matter too.",
    "status": "debated",
    "context": "One famous cause can be too simple an answer."
   },
@@ -434,7 +434,7 @@
    "claim": "A drought is caused by the weather alone.",
    "who": "Officials of the British government of India in the 1870s CE, and some writers since",
    "for": "The rain did fail badly in 1876 and 1877, in one of the strongest El Niños known.",
-   "against": "The economist Amartya Sen and many historians have shown that famines depend on who can get food. In 1876 to 1878 grain was still sold abroad and relief was kept small. A failed monsoon need not become a famine, and since 1947 none in India has.",
+   "against": "The economist Amartya Sen and many historians have shown that famines depend on who can get food. In 1876 to 1878 grain was still sold abroad and relief was kept small. A failed monsoon need not become a famine. India has had no famine on that scale since 1947.",
    "status": "rejected",
    "context": "This separates what the oceans do from what people decide."
   }
@@ -521,7 +521,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "For generations, fishers on the coast of Peru saw that in some years, around Christmas, the sea turned warm and the fish went away. They called it El Niño. Scientists took it for a local oddity. In India the monsoon failed in 1899 CE and famine followed. In 1904 CE Gilbert Walker took charge of India's weather office. He and his Indian staff compared weather records from all over the world by hand, hoping to forecast the monsoon. They found a see-saw of air pressure across the Pacific, the Southern Oscillation. Walker could not say what drove it, and many scientists dismissed it. Nobody linked it with Peru's warm sea. That seemed reasonable, because the two places are half a world apart. In 1969 CE Jacob Bjerknes showed that the warm sea and the see-saw are two sides of one process. In 1975 CE Klaus Wyrtki showed how the warm water moves. The surprise El Niño of 1982 led to the line of buoys. In 1986 CE came the first forecast by computer. In 1999 CE N. H. Saji and others found the Indian Ocean's own see-saw.",
+  "story": "For generations, fishers on the coast of Peru saw that in some years, around Christmas, the sea turned warm and the fish went away. They called it El Niño. For a long time it was thought of as a local event. In India the monsoon failed in 1899 CE and famine followed. In 1904 CE Gilbert Walker took charge of India's weather office. He and his Indian staff compared weather records from all over the world by hand, hoping to forecast the monsoon. They found a see-saw of air pressure across the Pacific, the Southern Oscillation. Walker could not say what drove it, and many scientists dismissed it. Nobody linked it with Peru's warm sea. That seemed reasonable, because the two places are half a world apart. In 1969 CE Jacob Bjerknes showed that the warm sea and the see-saw are two sides of one process. In 1975 CE Klaus Wyrtki showed how the warm water moves. The surprise El Niño of 1982 led to the line of buoys. In 1986 CE came the first forecast by computer. In 1999 CE N. H. Saji and others found the Indian Ocean's own see-saw.",
   "who": "Fishers of Peru, Gilbert Walker and the staff of India's weather office, Jacob Bjerknes, Klaus Wyrtki, Mark Cane, Stephen Zebiak, N. H. Saji and Sulochana Gadgil",
   "when": "The 1800s CE to 2004 CE",
   "wrong_idea": "That the warm sea off Peru and the failed monsoon in India were separate events with nothing to join them. It was believable because they are 15,000 kilometres apart."
@@ -568,7 +568,7 @@
   ],
   "other_view": {
    "who": "Scientists who study the monsoon as India's own system",
-   "view": "They hold that the monsoon is made mainly by India's own land, seas and sunshine, and that El Niño only nudges it. In more than half of El Niño years the monsoon was not deficient. For them, 'everything is one whole' is too wide a statement to forecast anything with. They would measure each link and claim no more than the numbers show."
+   "view": "They hold that the monsoon is made mainly by India's own land, seas and sunshine, and that El Niño only nudges it. Even in El Niño years the monsoon was often not deficient. For them, 'everything is one whole' is too wide a statement to forecast anything with. They would measure each link and claim no more than the numbers show."
   },
   "practice": {
    "title": "The tray breath",
@@ -630,7 +630,7 @@
   ]
  },
  "playtest": {
-  "note": "Deep parts rewritten on 12 Dec 2026 for reading order. The ladder now starts with what a monsoon is and what 'fail' means, then the usual Pacific, El Niño, La Niña, the path to India, the Indian Ocean Dipole (a new card), the spells inside a season, Tamil Nadu's north-east monsoon and Chennai 2015, and Kerala 2018 (a new card). Written on paper and not tried at home, so the deep truth says 'should'. The Trade Wind Tray is only a model: the real Pacific is also shaped by the Earth's turning and the Sun's heat, and the tray water carries no heat. The heap may be only a millimetre or two, so the drifting paper bits are the clearer sign. The tray stands on a towel on a table, away from sockets. The tray's waves are ordinary water waves, not Kelvin waves. Earlier fact checks (11 and 12 Dec 2026) confirmed the rain figures of the India Meteorological Department (87 cm average, deficient below 90 per cent, the years 1987, 2002, 2009, 2014, 2015, and 2020 to 2022), the Peru flood season, Walker, Bjerknes, Wyrtki and the buoy institutes. New facts added in this rewrite are listed in verify.",
+  "note": "Deep parts rewritten on 12 Dec 2026 for reading order. The ladder now starts with what a monsoon is and what 'fail' means, then the usual Pacific, El Niño, La Niña, the path to India, the Indian Ocean Dipole (a new card), the spells inside a season, Tamil Nadu's north-east monsoon and Chennai 2015, and Kerala 2018 (a new card). Written on paper and not tried at home, so the deep truth says 'should'. The Trade Wind Tray is only a model: the real Pacific is also shaped by the Earth's turning and the Sun's heat, and the tray water carries no heat. The heap may be only a millimetre or two, so the drifting paper bits are the clearer sign. The tray stands on a towel on a table, away from sockets. The tray's waves are ordinary water waves, not Kelvin waves. Earlier fact checks (11 and 12 Dec 2026) confirmed the rain figures of the India Meteorological Department (87 cm average, deficient below 90 per cent, the years 1987, 2002, 2009, 2014, 2015, and 2020 to 2022), the Peru flood season, Walker, Bjerknes, Wyrtki and the buoy institutes. New facts added in this rewrite are listed in verify. Review 12 Dec 2026 (Sonnet): the claim that fewer than half of El Nino years failed was wrong and was changed; Kelvin-wave joke made literal-free; Gadgil 2004 claim softened.",
   "main_investigation": "The Trade Wind Tray. Put about 2 centimetres of water in a long shallow tray on a towel. Float a few small bits of paper. The child first guesses, with a reason, where the water will gather. Then the child blows gently and steadily along the water for 30 seconds through a straw, marks the water level at the far end, stops, and watches the water slide back. Do it three times, because one try can mislead. Fair test: the same tray, the same depth and the same blowing time, with only the blowing changed between 'on' and 'off'.",
   "verify": [
    "Pacific half-metre sea height difference, 150 m and 50 m thermocline depths and 29 to 30 and 22 to 25 degree sea temperatures are rounded textbook values; not checked against a page (NOAA pages blocked). A parent may glance at NOAA's El Nino pages.",
@@ -638,7 +638,7 @@
    "Chandogya Upanishad 6.12 to 6.13 and Tirukkural 11 and the Indra's net wording: paraphrased without wording; needs a reader of the text.",
    "South-west monsoon brings about three-quarters of India's yearly rain; about half of India's farmland has no irrigation.",
    "Chennai's four reservoirs almost dry in June 2019 after a poor north-east monsoon in 2018.",
-   "Fewer than half of El Niño years brought India a deficient monsoon (count from the India Meteorological Department's table).",
+   "About 4 in 10 El Nino years since 1950 had a monsoon that was not deficient, by one count (9 of 16 deficient, Deccan Herald 2023); IMD says the link is not deterministic. The text says 'about 4 of every 10, by one count'.",
    "Indian Ocean Dipole: positive in 1997 and 2019; 2019 monsoon about 110 per cent of the average; East Africa floods in 2019; dipole season June to December.",
    "Gadgil and co-workers 2004: El Niño plus the equatorial Indian Ocean swing explains all extreme monsoons in their record (1958 to 2003).",
    "2002 El Niño weaker and central; 1997 warmest water in the east (Krishna Kumar and others 2006).",
@@ -649,11 +649,12 @@
    "Chennai November to December 2015: among the heaviest rain in about 100 years; lakes and marshes built over.",
    "About 70 buoys in the Pacific line, measuring to 500 metres; forecasts made from March to May are least sure.",
    "Pleiades watched by Quechua and Aymara farmers in late June; Tamil name Karthigai for the cluster.",
-   "Madden and Julian 1971; the name La Niña adopted in the 1980s.",
+   "Madden and Julian 1971 (the text no longer gives a date for the name La Nina).",
    "Harvest falls smaller in recent droughts; no famine in India since 1947 after a failed monsoon (Sen); the 1877 to 1878 El Niño among the strongest known.",
    "Walker's finding dismissed by many scientists of his time.",
    "Coral records of El Niño over many hundreds of years (Cobb and others 2003).",
-   "Kural 11 paraphrase needs a reader of the Tamil text."
+   "Kural 11 paraphrase needs a reader of the Tamil text.",
+   "Walker's Indian clerks: the text says only that clerks and assistants did much of the copying and adding, and that most names are not recorded; confirm with a history of Walker's office."
   ],
   "flashcard_words": [
    "monsoon",
@@ -1818,7 +1819,7 @@
       "Colder at the ground"
      ],
      "a": 0,
-     "why": "Sinking air is squeezed and warms a little, so clouds melt away and rain is less likely.",
+     "why": "Sinking air is squeezed and warms a little, so clouds clear and rain is less likely.",
      "outcome": 3
     },
     {
@@ -2372,8 +2373,8 @@
    "a": "Because every good experiment has a bit of a spill-over."
   },
   {
-   "j": "Why does the Kelvin wave never win a race?",
-   "a": "It only jogs, but it still crosses a whole ocean."
+   "j": "What is the quietest traveller across the Pacific?",
+   "a": "The Kelvin wave. It takes two months, lifts the sea by a few centimetres, and no sailor notices it."
   },
   {
    "j": "What does a farmer say when the monsoon is late?",

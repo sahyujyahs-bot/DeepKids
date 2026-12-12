@@ -66,7 +66,7 @@
 Look out of a bus window on a long journey. The ground rises into hills, flattens into fields and drops to a river. Each of these shapes is a landform. A mountain is land that rises high and steep. A plateau is high too, with a wide level top. A plain is low, flat land. India has every main kind, from snow peaks to coral islands. No landform is finished. Two sets of forces work on each one all the time. Forces from inside the Earth push land up and pour out lava. Sun, rain, ice, wind and rivers break the land down and carry the pieces away. The shape you see today is the balance between the two so far.
 - e.g. The Himalaya are being pushed up by a few millimetres a year and worn down by rain and ice at almost the same pace.
 - e.g. A sandcastle on Marina Beach is built up by hands and worn down by wind and waves in a single afternoon.
-- e.g. The Class 5 lesson on inside the Earth explains the push from within.
+- e.g. The Class 5 lesson on the structure of the Earth explains the push from within.
 ### Weathering breaks rock into pieces in the place where it stands · *defined*
 **Definition:** Weathering is the slow breaking down of rock by heat and cold, water, air and living beings. The rock is broken where it stands and is not carried away.
 
@@ -91,7 +91,7 @@ Before touring India's landforms, find India on the globe. The Equator is the im
 ### India has neighbours on land and across the sea, and maps disagree about a few lines · *defined*
 **Definition:** A border is a line on a map that marks where one country's land ends and the next begins. A coastline is the line where land meets sea.
 
-Where does India end? On land, India touches Pakistan, China, Nepal, Bhutan, Bangladesh and Myanmar. Across narrow seas lie Sri Lanka and the Maldives. The land border is about 15,000 kilometres long. The coastline was long given as about 7,500 kilometres. In 2024 the government measured it again on more detailed maps and got about 11,100 kilometres. The coast had not grown. A finer measure follows every small bay and creek, so the total comes out longer. In a few places in the north and north-east, India and a neighbour do not agree where the border runs. Maps printed in different countries show those lines differently. The land carries no lines. People draw them, and people sometimes disagree.
+Where does India end? On land, India touches Pakistan, China, Nepal, Bhutan, Bangladesh and Myanmar. Across narrow seas lie Sri Lanka and the Maldives. The land border is about 15,000 kilometres long. The coastline was long given as about 7,500 kilometres. In 2025 the government confirmed a new length, about 11,100 kilometres, from more detailed maps. The coast had not grown. A finer measure follows every small bay and creek, so the total comes out longer. In a few places in the north and north-east, India and a neighbour do not agree where the border runs. Maps printed in different countries show those lines differently. The land carries no lines. People draw them, and people sometimes disagree.
 - e.g. Measure a curly line with a long stick and then with a short one. The short stick gives a longer answer.
 - e.g. The sea border with Sri Lanka runs through the Palk Strait, where fishing boats of both countries work.
 - e.g. The Survey of India, set up in 1767 CE, makes India's official maps.
@@ -202,7 +202,7 @@ The tilt of the plateau explains a puzzle on the map. The Godavari rises near Na
 ### The Thar is a desert because the rain-bearing wind passes it by · *defined*
 **Definition:** A desert is a place that gets very little rain. The Thar is a desert of sand, gravel and rock in western Rajasthan, reaching into Gujarat, Haryana, Punjab and Pakistan.
 
-West of the Aravalli hills the land turns dry. The Thar gets less than 25 centimetres of rain in a year. Mumbai can get that much in two days. Why so little? Rain falls when wet wind is forced to rise and cool. The monsoon wind from the Arabian Sea does blow across Rajasthan. The Aravalli hills, though, lie along the direction of that wind and not across it. The wind slides past and is not forced up. The little rain that falls soon dries in the heat. With few plants to hold it, the weathered sand is moved by wind. The wind heaps the sand into hills called dunes, which creep forward a few metres a year.
+West of the Aravalli hills the land turns dry. Much of the Thar gets less than 25 centimetres of rain in a year. Mumbai can get that much in two days. Why so little? Rain falls when wet wind is forced to rise and cool. The monsoon wind from the Arabian Sea does blow across Rajasthan. The Aravalli hills, though, lie along the direction of that wind and not across it. The wind slides past and is not forced up. The little rain that falls soon dries in the heat. With few plants to hold it, the weathered sand is moved by wind. The wind heaps the sand into hills called dunes, which creep forward a few metres a year.
 - e.g. Jaisalmer can pass 45 degrees Celsius on a May afternoon and drop close to freezing on a January night.
 - e.g. Much of the Thar is gravel plain and bare rock, with dunes only in some parts.
 - e.g. More people live in the Thar than in almost any other desert of its size.
@@ -638,7 +638,7 @@ In Delhi, her cousin's family met them on the platform. Meenakshi hugged them, a
    **Answer:** A good answer says that melting snow and ice feed the northern rivers, most of all in summer. The plateau rivers depend on the monsoon, and shrink in the dry season.. *Why:* Where the water comes from decides when a river runs.
 14. (odd) Which is the odd one out, and why? Zoji La, Nathu La, Khardung La, Palakkad Gap.  
    **Answer:** The Palakkad Gap. The first three are passes in the Himalaya. The Palakkad Gap is in the Western Ghats.. *Why:* The others are Himalayan passes. The Palakkad Gap is a gap in a different mountain range.
-15. (truefalse) India's coastline was measured longer in 2024 because the coast grew.  
+15. (truefalse) India's coastline was measured longer in 2025 because the coast grew.  
    **Answer:** False. *Why:* False. A finer measure follows every small bay and creek, so the total comes out longer. The coast had not grown.
 
 ## Videos

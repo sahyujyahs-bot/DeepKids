@@ -1,7 +1,7 @@
 # Reading the ground: shaking sand, swaying towers and waking volcanoes
 `sci.planet-earth.volcanoes-and-earthquakes.L5`
 
-**Summary.** At the edge of the sea, hard wet sand turns soft when you wiggle your feet. An earthquake can do the same to the ground under a town. In this lesson you find out why the ground shakes and how the size of an earthquake is measured. You see why one building falls while the next one stands, and learn the calm, tested steps that India's disaster authority gives for an earthquake and a tsunami. You also see how warnings reach people, through instruments and through stories such as Smong.
+**Summary.** Wet sand at the sea's edge turns soft when you wiggle your feet, and an earthquake can do the same to the ground under a town. In this lesson you find out why the ground shakes and how the size of an earthquake is measured. You see why one building falls while the next one stands. You learn the calm, tested steps that India's disaster authority gives for an earthquake and a tsunami. You also see how warnings reach people, through instruments and through stories such as Smong.
 
 **Intro.** *Stand at the edge of the sea where the waves wash in, and wiggle your feet. Why does the hard sand suddenly turn soft and swallow your heels?* The sand goes soft because your wiggling shakes the grains apart for a moment. In this lesson you will make the same thing happen in a tray, and tip a small bottle over without touching it. Most earthquakes are small, and most places in India feel a strong one very rarely. People who understand the ground can build well and know what to do, and that is why this lesson is worth learning calmly. You will find out why the ground shakes and why soft ground shakes more. You will find out why some buildings sway most, and how a warning saves lives when people act on it.
 
@@ -83,7 +83,7 @@ How big was an earthquake? Scientists give one number for the whole event, calle
 ### Small earthquakes are common and large ones are rare, in a steady pattern · *defined*
 **Definition:** For each whole step down in magnitude, there are about 10 times as many earthquakes. This is called the Gutenberg-Richter rule.
 
-The Earth has earthquakes every day. Almost all are too small to feel. In 1944 CE two scientists in California, Beno Gutenberg and Charles Richter, counted earthquakes of each size. They found a pattern that holds nearly everywhere. Go one step down in magnitude, and there are about 10 times as many earthquakes. In a usual year the whole world has about 1 earthquake of magnitude 8 or more. It has about 15 of magnitude 7, about 130 of magnitude 6, and about 1,300 of magnitude 5. So a small earthquake nearby is ordinary. The pattern also says something sober. In a region with many small earthquakes, a large one will come one day, though nobody can name the day.
+The Earth has earthquakes every day. Almost all are too small to feel. In 1944 CE two scientists in California, Beno Gutenberg and Charles Richter, counted earthquakes of each size. They found a pattern that holds nearly everywhere. Go one step down in magnitude, and there are about 10 times as many earthquakes. In a usual year the whole world has about 1 earthquake of magnitude 8 or more. It has about 15 of magnitude 7, about 130 of magnitude 6, and about 1,300 of magnitude 5. So a small earthquake nearby is ordinary. The pattern also carries a serious message. In a region with many small earthquakes, a large one will come one day, though nobody can name the day.
 - e.g. Open any list of the past month's earthquakes. You should find about ten times as many of magnitude 5 as of magnitude 6.
 - e.g. Because each step up is 32 times the energy, the few large earthquakes release far more energy than all the small ones together.
 - e.g. The pattern counts earthquakes over a whole region and many years. It says nothing about one fault next week.
@@ -118,8 +118,8 @@ Push a child on a swing. If you push each time the swing comes back, small pushe
 ### Buildings cause most of the harm in an earthquake, so India maps the risk and sets building rules · *defined*
 **Definition:** A seismic zone is an area marked on India's official map by how strong its earthquake shaking is likely to be. The zones run from II, the lowest, to V, the highest.
 
-The shaking of the ground seldom hurts anyone directly. Most people who die in earthquakes die because a building falls. So the most useful thing a country can do is build well. At Latur in 1993, many houses had thick walls of loose stone and heavy roofs. They fell in the night, and about 10,000 people died. At Bhuj in Gujarat, on 26 January 2001, about 20,000 people died, many in badly built blocks of flats. India's building code, IS 1893, puts every place into a zone from II to V. More than half of India's land lies in zones III, IV and V. The code tells engineers how strong a building in each zone must be.
-- e.g. Guwahati, Srinagar, Bhuj and the Andaman and Nicobar Islands are in zone V. Delhi is in zone IV. Chennai, Mumbai and Kolkata are in zone III. Bengaluru and Hyderabad are in zone II.
+The shaking of the ground seldom hurts anyone directly. Most people who die in earthquakes die because a building falls. So the most useful thing a country can do is build well. At Latur in 1993, many houses had thick walls of loose stone and heavy roofs. They fell in the night, and about 10,000 people died. At Bhuj in Gujarat, on 26 January 2001, more than 13,000 people died, many in badly built blocks of flats. India's building code, IS 1893, puts every place into a zone from II to V. More than half of India's land lies in zones III, IV and V. The code tells engineers how strong a building in each zone must be.
+- e.g. On the zone map in long use, Guwahati, Srinagar, Bhuj and the Andaman and Nicobar Islands are in zone V. Delhi is in zone IV. Chennai, Mumbai and Kolkata are in zone III. Bengaluru and Hyderabad are in zone II.
 - e.g. A safe building is tied together. Its walls, floors and roof are joined by bands and steel so that they move as one box.
 - e.g. Some round mud houses of Kutch, called bhungas, are reported to have stood in 2001 where newer buildings fell. In Himachal Pradesh, old kath-kuni houses lace timber through stone.
 - **Structural engineers who write the building code:** Every design, old or new, must be tested by calculation and on shaking tables. A tradition by itself is not proof of safety.
@@ -135,7 +135,7 @@ Most earthquakes that a person feels are small and do no harm. It still helps to
 **Definition:** A tsunami is a series of very long waves in the sea. Most tsunamis are made when an earthquake lifts or drops a wide area of sea floor.
 
 When a large earthquake under the sea lifts the sea floor, all the water above is lifted too. The water spreads out as long, low waves. In the deep ocean they travel at about 700 kilometres an hour, as fast as a jet plane. A ship there would hardly notice them. Near the shore the waves slow down and grow tall. On 26 December 2004 an earthquake of about magnitude 9.1 struck off Sumatra. The waves reached the Andaman and Nicobar Islands in minutes and the coast of Tamil Nadu in about two hours. More than 225,000 people died in 14 countries. The Indian Ocean then had no warning system. India now has one, at Hyderabad, working day and night.
-- e.g. NDMA advice near the coast: if strong shaking lasts 20 seconds or more, drop, cover and hold on. Then go at once to higher ground, about 30 metres up or 3 kilometres inland, and keep away from rivers.
+- e.g. Advice for people near the coast, in line with the NDMA: if the ground shakes strongly, drop, cover and hold on. Then go at once to higher ground or well inland, and keep away from the shore and from rivers. Do not wait for a siren.
 - e.g. If the sea suddenly pulls far back from the beach, leave the beach at once. Do not wait for a siren, and do not go to look.
 - e.g. The Indian Tsunami Early Warning Centre at Hyderabad, set up in 2007, can send a warning within about 10 minutes of a large undersea earthquake.
 ### A warning can be a story: Smong, the Moken and the Onge · *defined*
@@ -169,7 +169,7 @@ Plates build up the strain in rock. People cannot do that. Yet people can give t
 ### A volcano usually gives signs before erupting, which makes volcanoes easier to forecast than earthquakes · *defined*
 **Definition:** Magma is melted rock under the ground. As magma rises under a volcano, it causes swarms of small earthquakes, makes the ground bulge, and lets out more gas.
 
-A volcano is an opening where melted rock from below, called magma, reaches the surface. Magma has to force a path upwards, and that gives notice. It cracks rock as it rises, which makes swarms of small earthquakes. It pushes the mountain outwards, so the slopes bulge and tilt by amounts that instruments can measure. Gases such as sulphur dioxide leak from vents in growing amounts. In March 1980, small earthquakes began under Mount St Helens in the United States. The north side of the mountain then bulged outwards by more than a metre a day. Scientists moved people away. Two months later that side slid off and the volcano exploded sideways. The signs are clues. Many volcanoes show them and then go quiet again.
+A volcano is an opening where melted rock from below, called magma, reaches the surface. Magma has to force a path upwards, and that gives notice. It cracks rock as it rises, which makes swarms of small earthquakes. It pushes the mountain outwards, so the slopes bulge and tilt by amounts that instruments can measure. Gases such as sulphur dioxide leak from vents in growing amounts. In March 1980, small earthquakes began under Mount St Helens in the United States. The north side of the mountain then bulged outwards by more than a metre a day. Officials, advised by scientists, moved people away. Two months later that side slid off and the volcano exploded sideways. The signs are clues. Many volcanoes show them and then go quiet again.
 - e.g. Runny magma lets gas escape, so lava flows out fairly quietly, as in Hawaii. Sticky magma traps gas, so the eruption can be explosive.
 - e.g. Satellites watch Barren Island, India's one active volcano, because nobody lives close enough to see it.
 - e.g. Many Native Hawaiian families honour the volcano Kilauea as the home of Pele, and watch the mountain closely, as scientists do.
@@ -193,7 +193,7 @@ From December 2008, hundreds of small earthquakes shook the city of L'Aquila in 
 - e.g. 'We do not know' is honest. People still need to hear what they can do, such as checking their house and making a plan.
 - e.g. In the One-Minute Warning challenge you write a short notice for a town in the same position.
 - **Many seismologists around the world:** Scientists cannot predict earthquakes. Putting them on trial will make experts afraid to say anything at all.
-- **Some families of L'Aquila:** They did not blame anyone for failing to predict. They blamed a calming message. Some said that without it they would have slept outdoors that night, as their grandparents used to do.
+- **Some families of L'Aquila:** They did not blame anyone for failing to predict. They blamed a calming message. Some said at the trial that without it they would have spent that night outdoors.
 - **Researchers who study how risk is explained:** Give the chance as a number, say plainly what is not known, and always add something people can do.
 
 ## Mostly agreed
@@ -237,7 +237,7 @@ You began with your feet sinking in wet sand, and found that firm ground is grai
 
 - **Tirukkural, kural 429:** “எதிரதாக் காக்கும் அறிவினார்க் கில்லை / அதிர வருவதோர் நோய்” Tiruvalluvar says that the wise, who see what is coming and guard against it, are spared the trouble that makes others tremble. (The scientists at Pinatubo saw the trouble coming and moved people in time. So did the elders of Simeulue with a story. The kural is about wisdom in all of life, and the lesson gives two plain cases.)
 - **Atharva Veda, book 12, hymn 1, the Bhumi Sukta:** The hymn praises the Earth who bears all that lives, and who shakes and trembles. The singer says: the Earth is my mother, and I am her child. (The hymn knows that the ground shakes and still calls the Earth mother. The lesson found that the movement which shakes the land also made the land. The hymn speaks to the Earth as a being, which science cannot test.)
-- **Terada Torahiko, Japanese physicist and writer, in an essay of 1935:** It is easy to fear a thing too little or too much. To fear it rightly is quite difficult. (The calming message at L'Aquila feared too little. A rumour that empties a city fears too much. Drop, cover and hold on, and a plan made on a calm day, are ways of fearing rightly.)
+- **Terada Torahiko, Japanese physicist and writer, in an essay of the 1930s:** It is easy to fear a thing too little or too much. To fear it rightly is quite difficult. (The calming message at L'Aquila feared too little. A rumour that empties a city fears too much. Drop, cover and hold on, and a plan made on a calm day, are ways of fearing rightly.)
 - Science (settled): Loose sand full of water can flow like a liquid when shaken, and becomes firm again when the water drains.
 - Science (settled): A building sways most when the ground shakes in time with the building's own sway.
 - Science (debated): Whether the day of an earthquake can ever be predicted is not known. Most seismologists doubt it.
@@ -269,7 +269,7 @@ Meenakshi stood right at the edge, where the sand was dark and shiny. A wave was
 
 She wiggled her feet. The hard sand went soft, like halwa. Her heels sank in, then her ankles.
 
-'Paati! The beach is swallowing me!'
+'Paati! My feet are sinking!'
 
 Paati laughed and came to stand beside her. 'Stand very still for a moment.'
 
@@ -321,7 +321,7 @@ That night she filled a steel dabba with sand from the beach bag, poured in wate
 
 Tap. Tap. Tap.
 
-On the ninth tap, the bottle leaned over and lay down in the sand, slowly, like a tired child.
+On the ninth tap, the bottle leaned over and lay down in the sand, slowly.
 
 **For the parent:** Meenakshi had taken the ground to be the one thing that never changes. The beach showed her that wet, loose sand holds a person up only while its grains press on one another. Shake the grains apart, and the same sand flows.
 
@@ -371,6 +371,7 @@ On the ninth tap, the bottle leaned over and lay down in the sand, slowly, like 
   *Parent says:* Look for water rising to the surface and for the cap popping up.  
   *Child mode:* Test damp sand, then soaked sand. Write each try.
   - Ask: What happened to the buried bottle cap in the soaked sand? (good: Often it floats up to the surface, as buried pipes did in real quakes.)
+  - Note: If even the soaked sand does not let the house tip, try these. Stir the sand to loosen it, add a little more water, tap a little harder or use a lighter bottle. Write what you really see. An honest 'it did not tip' is also a result.
 - **s4 (12 min)**  
   *Parent does:* Find the average taps for dry, damp and soaked sand. Draw a bar chart. Compare with your guess.  
   *Parent says:* Damp sand can be surprisingly strong, because a little water holds the grains together. Soaked sand has water filling every gap.  
@@ -546,7 +547,7 @@ On the ninth tap, the bottle leaned over and lay down in the sand, slowly, like 
    **Answer:** ['tilt']. *Why:* A bulge and a tilt of the slopes are signs that something is pushing up from below.
 5. (truefalse) At Koyna, quakes rise after the monsoon fills the lake.  
    **Answer:** True. *Why:* True. This pattern is strong evidence that the lake triggers quakes.
-6. (count) A magnitude 5 and a magnitude 7 earthquake: how many times more energy does the magnitude 7 release? Use 32 per step.  
+6. (count) Magnitude 7 against magnitude 5: how many times more energy? Use 32 per step, rounded to the nearest thousand.  
    **Answer:** 1000. *Why:* 32 times 32 is 1,024, which is about 1,000.
 7. (write) In the Swaying Strings test, why did one string swing much more than the others?  
    **Answer:** The shaking was in time with its own sway, so each push made the swing bigger.. *Why:* This is resonance.
@@ -555,8 +556,8 @@ On the ninth tap, the bottle leaned over and lay down in the sand, slowly, like 
    **Answer:** Their sway is slower than the clay's 2-second beat. *Why:* A tall tower's slow sway is out of time with the ground's beat, so the swings do not add up. Matching the beat is what makes a building sway most.
 9. (order) Put the Mount St Helens story of 1980 in order.  
    **Answer:** ['Small earthquakes begin under the mountain', 'The north side bulges outwards', 'Scientists move people away', 'The side slides off and the volcano explodes']. *Why:* The signs came first. People were moved before the great eruption, two months later.
-10. (count) A year has about 15 magnitude 7 quakes and 130 magnitude 6 ones. How many times more is that?  
-   **Answer:** About 9. *Why:* 130 divided by 15 is about 8.7, close to 10.
+10. (count) A year has about 15 magnitude 7 quakes and 130 magnitude 6 ones. About how many times more is that? Give a whole number.  
+   **Answer:** 9. *Why:* 130 divided by 15 is about 8.7, close to 10.
 11. (sort) Sort each as 'helps people act' or 'stops people acting'.  
    **Answer:** a clear hazard map → Helps; a film of a real eruption → Helps; a calming message during a swarm → Stops; simple alert levels → Helps. *Why:* Warnings work when people understand them and trust them.
 12. (draw) Draw the Bulging Mountain with five toothpicks, showing which ones tilt.  
@@ -587,8 +588,8 @@ On the ninth tap, the bottle leaned over and lay down in the sand, slowly, like 
    **Answer:** aftershocks fade with time → Omori; many small quakes, few big ones → Gutenberg and Richter; the Pinatubo forecast → Punongbayan and Newhall; a rule from the 1891 Japan quake → Omori. *Why:* Each found one pattern or saved lives in one place.
 8. (order) Put the Koyna story in order.  
    **Answer:** ['The dam is built', 'The lake begins to fill', 'Small quakes begin', 'A magnitude 6.3 quake strikes', 'Quakes keep rising after each monsoon']. *Why:* The quakes followed the water.
-9. (count) Day 5 after a big quake had 40 aftershocks. By Omori's rule, about how many come on day 10?  
-   **Answer:** About 20. *Why:* Twice the time means about half as many aftershocks.
+9. (count) Day 5 after a big quake had 40 aftershocks. By Omori's rule, about how many come on day 10? Give a whole number.  
+   **Answer:** 20. *Why:* Twice the time means about half as many aftershocks.
 10. (draw) Draw a map of danger places of a volcano with two valleys, one red for hot flows and one yellow for ash.  
    **Answer:** A mountain with a red valley and a yellow area, and a safe village marked away from both.. *Why:* Maps of danger places show where not to be.
 11. (label) Label this drawing of a waking volcano.  
@@ -603,7 +604,7 @@ On the ninth tap, the bottle leaned over and lay down in the sand, slowly, like 
 15. (mcq) Bhuj in 2001 was magnitude 7.7 and Latur in 1993 was 6.2. About how many times more energy did Bhuj release?  
    Options: About 5 times / About 32 times / Roughly 180 times / About 1.5 times  
    **Answer:** Roughly 180 times. *Why:* The difference is 1.5 steps, and each step is about 32 times the energy, so roughly 180 times.
-16. (write) You are at a beach and feel shaking for more than 20 seconds. Write what you do, in order.  
+16. (write) You are at a beach and feel strong shaking. Write what you do, in order.  
    **Answer:** Drop, cover and hold on until it stops. Then go quickly to higher ground or inland, away from rivers and the beach, without waiting for a siren. Call 112 if someone needs help.. *Why:* This follows India's NDMA advice.
 
 ## Videos

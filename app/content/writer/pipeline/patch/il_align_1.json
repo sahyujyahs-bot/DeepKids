@@ -1,0 +1,853 @@
+{
+ "unit": "sci.light.invisible-light.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "terms",
+   "value": [
+    {
+     "term": "Wave",
+     "meaning": "A regular pattern of ups and downs that travels from place to place.",
+     "example": "Rings spreading on a temple tank after a pebble drops in are a wave.",
+     "art": "A simple drawing for: Rings spreading on a temple tank after a pebble drops in are a wave."
+    },
+    {
+     "term": "Wavelength",
+     "meaning": "The distance from the top of one wave to the top of the next.",
+     "example": "A radio wave that shows hydrogen gas is about 21 centimetres long.",
+     "art": "A simple drawing for: A radio wave that shows hydrogen gas is about 21 centimetres long."
+    },
+    {
+     "term": "Photon",
+     "meaning": "One separate packet of light, which is how light arrives when it is caught.",
+     "example": "A telescope's detector counts the photons that reach it from a faint star.",
+     "art": "A simple drawing for: A telescope's detector counts the photons that reach it from a faint star."
+    },
+    {
+     "term": "Infrared",
+     "meaning": "Light with a wavelength a little longer than red, which people feel as heat.",
+     "example": "A TV remote sends its signal as flashes of infrared.",
+     "art": "A simple drawing for: A TV remote sends its signal as flashes of infrared."
+    },
+    {
+     "term": "Ultraviolet",
+     "meaning": "Light with a wavelength a little shorter than violet, which the air mostly blocks.",
+     "example": "Very hot young stars give out most of their light as ultraviolet.",
+     "art": "A simple drawing for: Very hot young stars give out most of their light as ultraviolet."
+    },
+    {
+     "term": "Electromagnetic spectrum",
+     "meaning": "The whole family of light, set in order of wavelength from radio waves to gamma rays.",
+     "example": "Visible light is one small slice of the electromagnetic spectrum.",
+     "art": "A simple drawing for: Visible light is one small slice of the electromagnetic spectrum."
+    },
+    {
+     "term": "Radio wave",
+     "meaning": "The longest kind of light, from a few centimetres to many metres long.",
+     "example": "A radio dish collects radio waves from a distant galaxy.",
+     "art": "A simple drawing for: A radio dish collects radio waves from a distant galaxy."
+    },
+    {
+     "term": "Microwave",
+     "meaning": "Light with a wavelength from about a millimetre to a few centimetres.",
+     "example": "The faint glow left from the early universe is mostly microwaves.",
+     "art": "A simple drawing for: The faint glow left from the early universe is mostly microwaves."
+    },
+    {
+     "term": "X-ray",
+     "meaning": "Light with a wavelength about the size of an atom.",
+     "example": "Gas heated to millions of degrees shines in X-rays.",
+     "art": "A simple drawing for: Gas heated to millions of degrees shines in X-rays."
+    },
+    {
+     "term": "Gamma ray",
+     "meaning": "The shortest kind of light, from the most violent events.",
+     "example": "A gamma-ray burst is a flash of gamma rays from a far galaxy.",
+     "art": "A simple drawing for: A gamma-ray burst is a flash of gamma rays from a far galaxy."
+    },
+    {
+     "term": "Light-year",
+     "meaning": "The distance light travels in one year, about 9.5 lakh crore kilometres.",
+     "example": "Light from a star 100 light-years away shows the star as it was 100 years ago.",
+     "art": "A simple drawing for: Light from a star 100 light-years away shows the star as it was 100 years ago."
+    },
+    {
+     "term": "Galaxy",
+     "meaning": "A huge family of stars, gas and dust held together by gravity.",
+     "example": "The Milky Way is our own galaxy.",
+     "art": "A simple drawing for: The Milky Way is our own galaxy."
+    },
+    {
+     "term": "Atmosphere",
+     "meaning": "The layer of air that wraps the Earth.",
+     "example": "The atmosphere lets visible light through and stops X-rays.",
+     "art": "A simple drawing for: The atmosphere lets visible light through and stops X-rays."
+    },
+    {
+     "term": "Ozone",
+     "meaning": "A gas in the upper air that absorbs most of the Sun's harmful ultraviolet.",
+     "example": "The ozone layer lies about 15 to 35 kilometres above the ground.",
+     "art": "A simple drawing for: The ozone layer lies about 15 to 35 kilometres above the ground."
+    },
+    {
+     "term": "Diffraction",
+     "meaning": "The spreading of a wave as it passes through an opening, which blurs a point into a small blob.",
+     "example": "Looking through a pinhole blurs two close dots into one.",
+     "art": "A simple drawing for: Looking through a pinhole blurs two close dots into one."
+    },
+    {
+     "term": "Opening",
+     "meaning": "The hole or the width through which an eye, a camera or a telescope takes in light.",
+     "example": "Your pupil, a lens and a dish are all openings.",
+     "art": "A simple drawing for: Your pupil, a lens and a dish are all openings."
+    },
+    {
+     "term": "Pupil",
+     "meaning": "The dark round opening in the eye that lets light in.",
+     "example": "In bright light your pupil is about 3 millimetres wide.",
+     "art": "A simple drawing for: In bright light your pupil is about 3 millimetres wide."
+    },
+    {
+     "term": "Degree",
+     "meaning": "One of the 360 equal parts of a full turn, used to measure angles.",
+     "example": "The Moon is about half a degree wide.",
+     "art": "A simple drawing for: The Moon is about half a degree wide."
+    },
+    {
+     "term": "Arcminute",
+     "meaning": "A sixtieth of a degree, used to measure small angles in the sky.",
+     "example": "A normal eye can just tell apart two dots that are one arcminute apart.",
+     "art": "A simple drawing for: A normal eye can just tell apart two dots that are one arcminute apart."
+    },
+    {
+     "term": "Arcsecond",
+     "meaning": "A sixtieth of an arcminute.",
+     "example": "The GMRT can see detail of about 2 arcseconds.",
+     "art": "A simple drawing for: The GMRT can see detail of about 2 arcseconds."
+    },
+    {
+     "term": "Radio astronomy",
+     "meaning": "The study of the sky by the radio waves that reach us from it.",
+     "example": "Karl Jansky began radio astronomy when he traced a hiss to the Milky Way.",
+     "art": "A simple drawing for: Karl Jansky began radio astronomy when he traced a hiss to the Milky Way."
+    },
+    {
+     "term": "Aerial",
+     "meaning": "A piece of metal in which a passing radio wave drives a tiny electric current, also called an antenna.",
+     "example": "A roof aerial for a television turns radio waves into a tiny current.",
+     "art": "A simple drawing for: A roof aerial for a television turns radio waves into a tiny current."
+    },
+    {
+     "term": "Dish",
+     "meaning": "A curved surface that gathers waves over a wide area and brings them to one spot.",
+     "example": "A satellite television dish on a roof is a small radio telescope.",
+     "art": "A simple drawing for: A satellite television dish on a roof is a small radio telescope."
+    },
+    {
+     "term": "Mesh",
+     "meaning": "A net of wire with holes.",
+     "example": "A mesh dish has holes much smaller than the radio waves it collects.",
+     "art": "A simple drawing for: A mesh dish has holes much smaller than the radio waves it collects."
+    },
+    {
+     "term": "Electron",
+     "meaning": "A tiny particle with an electric charge that moves in metal and makes a current.",
+     "example": "A radio wave pushes electrons to and fro in an aerial.",
+     "art": "A simple drawing for: A radio wave pushes electrons to and fro in an aerial."
+    },
+    {
+     "term": "Atom",
+     "meaning": "A tiny building block of matter, far too small to see.",
+     "example": "An X-ray has a wavelength about the size of an atom.",
+     "art": "A simple drawing for: An X-ray has a wavelength about the size of an atom."
+    },
+    {
+     "term": "Hydrogen",
+     "meaning": "The commonest atom in the universe, and the lightest.",
+     "example": "Cold hydrogen gas in space sends out a radio wave 21 centimetres long.",
+     "art": "A simple drawing for: Cold hydrogen gas in space sends out a radio wave 21 centimetres long."
+    },
+    {
+     "term": "Interferometry",
+     "meaning": "Joining the timed signals of several dishes so that they act as one very wide telescope.",
+     "example": "The GMRT's thirty dishes work together by interferometry.",
+     "art": "A simple drawing for: The GMRT's thirty dishes work together by interferometry."
+    },
+    {
+     "term": "Black hole",
+     "meaning": "A place where so much matter is packed together that not even light can leave it.",
+     "example": "The Event Horizon Telescope made a picture of the surroundings of a black hole.",
+     "art": "A simple drawing for: The Event Horizon Telescope made a picture of the surroundings of a black hole."
+    },
+    {
+     "term": "Neutron star",
+     "meaning": "The tightly squeezed remains of a heavy star, a ball about 20 kilometres wide.",
+     "example": "The pulsar in the Crab Nebula is a neutron star.",
+     "art": "A simple drawing for: The pulsar in the Crab Nebula is a neutron star."
+    },
+    {
+     "term": "Pulsar",
+     "meaning": "A spinning neutron star whose beam sweeps past the Earth, giving a regular pulse.",
+     "example": "Jocelyn Bell noticed a pulsar whose pulse repeated every 1.3 seconds.",
+     "art": "A simple drawing for: Jocelyn Bell noticed a pulsar whose pulse repeated every 1.3 seconds."
+    },
+    {
+     "term": "Nebula",
+     "meaning": "A cloud of gas and dust in space.",
+     "example": "The Crab Nebula is the cloud left by a star that exploded.",
+     "art": "A simple drawing for: The Crab Nebula is the cloud left by a star that exploded."
+    },
+    {
+     "term": "Sunshield",
+     "meaning": "A layered screen that keeps the Sun's heat off a telescope.",
+     "example": "The Webb telescope's sunshield is about the size of a tennis court.",
+     "art": "A simple drawing for: The Webb telescope's sunshield is about the size of a tennis court."
+    },
+    {
+     "term": "Observatory",
+     "meaning": "A place where telescopes and instruments are used to watch the sky.",
+     "example": "The Kodaikanal Solar Observatory has recorded the Sun for a hundred years.",
+     "art": "A simple drawing for: The Kodaikanal Solar Observatory has recorded the Sun for a hundred years."
+    },
+    {
+     "term": "Satellite",
+     "meaning": "A machine that circles the Earth in space.",
+     "example": "AstroSat is an Indian satellite that carries telescopes.",
+     "art": "A simple drawing for: AstroSat is an Indian satellite that carries telescopes."
+    },
+    {
+     "term": "Cluster",
+     "meaning": "A great group of galaxies held together by gravity.",
+     "example": "Gas between the galaxies of a cluster glows in X-rays.",
+     "art": "A simple drawing for: Gas between the galaxies of a cluster glows in X-rays."
+    },
+    {
+     "term": "Gamma-ray burst",
+     "meaning": "A flash of gamma rays from an exploding or colliding star in a distant galaxy.",
+     "example": "In October 2022 a burst from some 240 crore light-years away overloaded detectors on several spacecraft.",
+     "art": "A simple drawing for: In October 2022 a burst from some 240 crore light-years away overloaded detectors on several spacecraft."
+    },
+    {
+     "term": "Cherenkov light",
+     "meaning": "A faint blue flash made when very fast particles move through the air quicker than light does in air.",
+     "example": "A gamma ray hitting the upper air makes a flash of Cherenkov light.",
+     "art": "A simple drawing for: A gamma ray hitting the upper air makes a flash of Cherenkov light."
+    },
+    {
+     "term": "Particle",
+     "meaning": "A very small bit of matter, such as an atom or something smaller.",
+     "example": "A neutrino is a particle.",
+     "art": "A simple drawing for: A neutrino is a particle."
+    },
+    {
+     "term": "Neutrino",
+     "meaning": "A tiny particle that passes through the whole Earth almost untouched.",
+     "example": "Detectors deep underground catch a few neutrinos from space.",
+     "art": "A simple drawing for: Detectors deep underground catch a few neutrinos from space."
+    },
+    {
+     "term": "Gravitational wave",
+     "meaning": "A ripple in space itself, set off when very heavy things speed up or collide, and not a kind of light.",
+     "example": "LIGO caught the ripple from two black holes that merged long ago.",
+     "art": "A simple drawing for: LIGO caught the ripple from two black holes that merged long ago."
+    },
+    {
+     "term": "Energy",
+     "meaning": "What lets things move, heat up, glow or change, which science counts with working rules and has no final definition for.",
+     "example": "Each gamma ray carries far more energy than a radio wave.",
+     "art": "A simple drawing for: Each gamma ray carries far more energy than a radio wave."
+    },
+    {
+     "term": "Expanding universe",
+     "meaning": "The finding that distant galaxies are moving apart, and the further apart they are, the faster they separate.",
+     "example": "Two galaxies about 33 lakh light-years apart move apart at about 70 kilometres each second.",
+     "art": "A simple drawing for: Two galaxies about 33 lakh light-years apart move apart at about 70 kilometres each second."
+    },
+    {
+     "term": "Hubble constant",
+     "meaning": "The rate at which the universe is expanding.",
+     "example": "Two good ways of measuring the Hubble constant give about 67 and about 73.",
+     "art": "A simple drawing for: Two good ways of measuring the Hubble constant give about 67 and about 73."
+    },
+    {
+     "term": "Dark sky reserve",
+     "meaning": "A place with rules that limit night lights so the stars stay easy to see.",
+     "example": "Hanle in Ladakh is a dark sky reserve.",
+     "art": "A simple drawing for: Hanle in Ladakh is a dark sky reserve."
+    },
+    {
+     "term": "Reflection",
+     "meaning": "Light or a wave bouncing off a surface.",
+     "example": "A dish reflects radio waves to one spot, and a mirror reflects light.",
+     "art": "A simple drawing for: A dish reflects radio waves to one spot, and a mirror reflects light."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz",
+   "value": [
+    {
+     "t": "mcq",
+     "p": "A prism spreads sunlight into colours. What decides which colour a ray of light is?",
+     "opts": [
+      "Its speed",
+      "Its brightness",
+      "Its place in the Sun",
+      "Its wavelength"
+     ],
+     "a": 3,
+     "why": "Light travels as a wave, and its wavelength sets its colour. Red has the longest wavelength we can see, and violet the shortest.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "A dust cloud far below freezing and a very hot young star both give out light. How do their light differ?",
+     "opts": [
+      "The cloud gives out shorter waves",
+      "The cloud gives out longer waves, such as radio and long infrared",
+      "They give out the same waves",
+      "The star gives out longer waves"
+     ],
+     "a": 1,
+     "why": "The hotter a thing is, the shorter the wavelength of the light it mostly gives out. A cold cloud gives long waves, and a hot young star gives ultraviolet.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A team wants to catch ultraviolet light from hot young stars. Where must they put their telescope?",
+     "opts": [
+      "Above the air, in space",
+      "On a high dry mountain",
+      "Beside a radio dish",
+      "Under thick cloud"
+     ],
+     "a": 0,
+     "why": "The air, and the ozone in it, absorbs nearly all ultraviolet. Only a telescope above the air can catch it.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "The same telescope looks at one star in blue light, and then in red light. In which does it show finer detail?",
+     "opts": [
+      "Red, because red waves are longer",
+      "Red, because red is brighter",
+      "Blue, because blue has the shorter wavelength",
+      "Both the same"
+     ],
+     "a": 2,
+     "why": "The finest detail goes with the wavelength divided by the width of the opening. A shorter wavelength gives finer detail.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Thirty dishes 25 kilometres apart each record the same wave with exact clocks. How is one sharp picture made?",
+     "opts": [
+      "A computer lines up the recordings by their tiny delays and adds them",
+      "A computer averages the brightness of the dishes",
+      "The best dish is chosen",
+      "The dishes are turned towards each other"
+     ],
+     "a": 0,
+     "why": "A wave reaches each dish a tiny moment apart. Lined up and added, the signals act like one dish as wide as the whole spread.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "ISRO's AstroSat watches one galaxy in ultraviolet, visible light and X-rays at once. Why is that useful?",
+     "opts": [
+      "It makes the galaxy brighter",
+      "It saves fuel for the satellite",
+      "It lets the satellite stay in orbit longer",
+      "A flicker in one kind of light can be matched with the others in the same moment"
+     ],
+     "a": 3,
+     "why": "Many things in the sky flicker. Watching in several kinds of light at the same moment shows what each did during the flicker.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "In 1967 Jocelyn Bell saw a tiny smudge on a long paper chart. What mattered most about what she did?",
+     "opts": [
+      "She ignored it as a fault",
+      "She kept checking it and showed that it came from the sky and repeated",
+      "She sold the chart",
+      "She built a new telescope that night"
+     ],
+     "a": 1,
+     "why": "She would not dismiss the odd signal. She followed it up, showed that it was real, and found three more pulsars.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Ruby Payne-Scott helped begin a method of joining aerials. Why did her research career end early?",
+     "opts": [
+      "She lost interest in the Sun",
+      "Her telescope broke",
+      "A rule of the time made a married woman leave her permanent post",
+      "She moved to another science"
+     ],
+     "a": 2,
+     "why": "She lost her permanent post in 1950 under the rules for married women in public service. Her work was little known for decades.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Two careful teams measure how fast the universe is growing and get about 67 and about 73. What is a fair thing to say?",
+     "opts": [
+      "The first team must have made a mistake",
+      "The gap is bigger than the known errors, and nobody yet knows why",
+      "The second team is right because it used more telescopes",
+      "The universe is not growing"
+     ],
+     "a": 1,
+     "why": "Both teams have checked their work for years. The disagreement is real, and it may mean a hidden error or new science.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "How does the argument about a telescope on Mauna Kea differ from the one about 67 and 73?",
+     "opts": [
+      "It is only about money",
+      "It is only about the weather",
+      "It is only about the size of the mirror",
+      "It is about whose values and rights count, as well as about science"
+     ],
+     "a": 3,
+     "why": "No measurement can settle whether a sacred mountain should be built on. The people of the land, and all who are affected, must be heard.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "Which statement is true of all seven kinds of light in empty space?",
+     "opts": [
+      "Radio waves travel faster than gamma rays",
+      "Gamma rays travel faster than visible light",
+      "They all travel at the same speed",
+      "Each kind has a speed of its own"
+     ],
+     "a": 2,
+     "why": "The kinds differ in wavelength and not in speed. Every one covers about 3 lakh kilometres each second in empty space.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "A telescope's opening is made half as wide, with the same light. What happens to the finest detail it can show?",
+     "opts": [
+      "It becomes twice as coarse",
+      "It becomes twice as fine",
+      "It stays the same",
+      "It becomes four times as fine"
+     ],
+     "a": 0,
+     "why": "The finest detail goes with the wavelength divided by the width. Half the width spreads the waves twice as much.",
+     "outcome": 3
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.0.outcome",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.1.outcome",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.2.outcome",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.3.outcome",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.4.outcome",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.5.outcome",
+   "value": 5
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.6.outcome",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.7.outcome",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.8.outcome",
+   "value": 4
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.9.outcome",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.10.outcome",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.11.outcome",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.12.outcome",
+   "value": 7
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.13.outcome",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.14.outcome",
+   "value": 6
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.0.outcome",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.1.outcome",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.2.outcome",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.3.outcome",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.4.outcome",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.5.outcome",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.6.outcome",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.7.outcome",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.8.outcome",
+   "value": 6
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.9.outcome",
+   "value": 6
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.10.outcome",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.11.outcome",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.12.outcome",
+   "value": 5
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.13.outcome",
+   "value": 4
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.14.outcome",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0.outcome",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.1.outcome",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.2.outcome",
+   "value": 4
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.3.outcome",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.4.outcome",
+   "value": 7
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.5.outcome",
+   "value": 6
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.6.outcome",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.7.outcome",
+   "value": 4
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.8.outcome",
+   "value": 5
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.9.outcome",
+   "value": 4
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.10.outcome",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.11.outcome",
+   "value": 7
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.12.outcome",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.13.outcome",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.14.outcome",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.5",
+   "value": {
+    "t": "match",
+    "p": "Match each telescope to the kind of light it reads.",
+    "pairs": [
+     [
+      "GMRT near Pune",
+      "radio waves"
+     ],
+     [
+      "Webb telescope",
+      "infrared"
+     ],
+     [
+      "AstroSat",
+      "ultraviolet, visible light and X-rays"
+     ],
+     [
+      "MACE at Hanle",
+      "blue flashes made by gamma rays"
+     ]
+    ],
+    "a": "as given",
+    "why": "Each telescope is built for the kind of light it reads, and for the place where that light can be caught.",
+    "outcome": 5
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.10",
+   "value": {
+    "t": "sort",
+    "p": "Sort each by the kind of light it gives out most.",
+    "cats": [
+     "Radio or infrared",
+     "Visible, ultraviolet or X-ray"
+    ],
+    "items": [
+     [
+      "a dust cloud far below freezing",
+      "Radio or infrared"
+     ],
+     [
+      "a person's body",
+      "Radio or infrared"
+     ],
+     [
+      "the surface of the Sun",
+      "Visible, ultraviolet or X-ray"
+     ],
+     [
+      "a very hot young star",
+      "Visible, ultraviolet or X-ray"
+     ],
+     [
+      "gas heated to millions of degrees",
+      "Visible, ultraviolet or X-ray"
+     ]
+    ],
+    "a": "as given",
+    "why": "The hotter a thing is, the shorter the wavelength of the light it mostly gives out. Cold things give long waves.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.12",
+   "value": {
+    "t": "mcq",
+    "p": "Why does a wide dish need a quiet place, away from mobile phones and TV towers?",
+    "opts": [
+     "They make the dish heavier",
+     "They make the dish turn",
+     "Their radio waves drown out the faint signals from space",
+     "They block the view of the sky"
+    ],
+    "a": 2,
+    "why": "A galaxy's signal is far weaker than a phone's. Even a small nearby sender can swamp it.",
+    "outcome": 5
+   }
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.7",
+   "value": "Microwave (the air): the longer ones pass through the air, and water vapour absorbs the shorter ones, so detectors go high or up into space"
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.9",
+   "value": "Infrared (shows): baby stars hidden in dust, and hot things"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.parent",
+   "value": "With a bright chart, the 0.5 millimetre hole should make the 1 and 2 millimetre pairs run together, and the 4 millimetre pair is right at the limit. The 1.5 millimetre hole should separate the 2 millimetre pair and not the 1 millimetre pair. The 3 millimetre hole should be close to your bare eye, whose limit is set by the eye itself. Your numbers may differ. Backup: if the pinhole is too dim, use brighter daylight, or step closer to 1.5 metres and then every gap you can see halves."
+  },
+  {
+   "op": "set",
+   "path": "applications.2",
+   "value": "Some phone cameras and night-vision cameras pick up infrared light that our eyes cannot see, and thermal cameras show which parts of a building leak heat."
+  },
+  {
+   "op": "insert",
+   "list": "applications",
+   "after": "end",
+   "item": "A camera or binoculars with a wide front lens show finer detail than a small one in the same light, for the same reason that a wide dish sees finer detail than a small one."
+  },
+  {
+   "op": "insert",
+   "list": "applications",
+   "after": "end",
+   "item": "In 2022 Hanle in Ladakh became a dark sky reserve. People in the villages there take part in running it and host visitors who come for the stars."
+  },
+  {
+   "op": "set",
+   "path": "spotted.3.art",
+   "value": "A hand held near a sunlit wall with wavy lines for infrared reaching the skin."
+  },
+  {
+   "op": "insert",
+   "list": "spotted",
+   "after": "end",
+   "item": {
+    "text": "Tilt a CD or DVD under a room lamp. Notice the bands of colour, set in the order of their wavelength, as in a rainbow.",
+    "art": "A CD held under a lamp showing a rainbow of colour bands."
+   }
+  },
+  {
+   "op": "set",
+   "path": "warmup",
+   "value": [
+    {
+     "q": "What decides the colour of a light wave?",
+     "a": "Its wavelength."
+    },
+    {
+     "q": "Which has the longer wavelength, radio or X-ray?",
+     "a": "Radio."
+    },
+    {
+     "q": "What is a dish for?",
+     "a": "To gather waves over a wide area and bring them to one spot."
+    },
+    {
+     "q": "What happens to the finest detail if the opening gets wider?",
+     "a": "It gets finer."
+    },
+    {
+     "q": "Why can the air be both a shield and a window?",
+     "a": "It lets some kinds of light through and blocks others, such as X-rays."
+    },
+    {
+     "q": "What is a light-year?",
+     "a": "The distance light travels in one year."
+    },
+    {
+     "q": "Which kind of light shows things hidden in dust?",
+     "a": "Infrared."
+    }
+   ]
+  },
+  {
+   "op": "insert",
+   "list": "maths",
+   "after": "end",
+   "item": {
+    "problem": "The Sun is 150 million kilometres away. Light travels 3 lakh kilometres each second. How many seconds, and about how many minutes, does sunlight take to reach us?",
+    "answer": "500 seconds, which is about 8 minutes 20 seconds.",
+    "explain": "150,000,000 ÷ 300,000 = 500 seconds. 500 ÷ 60 = 8.3, so about 8 minutes and 20 seconds.",
+    "math_unit": "math.time.speed.L5",
+    "how": "e1",
+    "context": "This problem uses the speed of light from the lesson to find how old the news from the Sun is.",
+    "why_maths": "Distance divided by speed gives time, which is how astronomers turn distance into looking back in time."
+   }
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

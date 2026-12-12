@@ -73,7 +73,7 @@
    "concept": "Real throwers let go below 45 degrees, because of the height of the hand and the build of the body",
    "status": "defined",
    "definition": "The release angle is the angle above level ground at which a ball or javelin leaves the hand. For real throwers, the best release angle is below 45 degrees.",
-   "description": "The sum made two quiet assumptions, and neither is true for a person. First, it assumed the ball starts at ground level. A hand lets go about 2 metres up. The extra height gives extra time in the air, and a flatter throw uses that time better. For a throw at 12 metres per second from 2 metres up, the best angle is about 42 degrees. Second, the sum assumed the thrower throws equally hard at every angle. No body does. Legs, back and arm can drive much harder forward than steeply upward. So a lower throw leaves faster, and speed matters more than angle. Javelin throwers let go at about 30 to 40 degrees, and shot-putters at about 35 to 40. Each thrower has her own best angle.",
+   "description": "The sum made two quiet assumptions, and neither is true for a person. First, it assumed the ball starts at ground level. A hand lets go about 2 metres up. The extra height gives extra time in the air, and a flatter throw uses that time better. For a throw at 12 metres per second from 2 metres up, the best angle is about 42 degrees. Second, the sum assumed the thrower throws equally hard at every angle. No body does. Legs, back and arm can drive much harder forward than steeply upward. So a lower throw leaves faster, and speed matters more than angle. Javelin throwers let go at roughly 30 to 36 degrees, and shot-putters at roughly 34 to 38. Each thrower has her own best angle.",
    "examples": [
     "Annu Rani of Uttar Pradesh won the javelin gold at the Asian Games in Hangzhou in 2023 CE with a throw of 62.92 metres.",
     "Neeraj Chopra of Haryana has thrown the javelin more than 89 metres.",
@@ -168,7 +168,7 @@
    "concept": "Reverse swing: an old, rough ball bowled very fast swings the other way",
    "status": "defined",
    "definition": "Reverse swing is swing in the opposite direction to the one the seam would normally give. It happens with an old ball that is rough on one side, bowled very fast.",
-   "description": "After many overs, one side of the ball is rough and scuffed, and the bowlers keep the other side polished. Bowl this old ball very fast, and something odd happens. The ball swings the opposite way, towards the shiny side. This is called reverse swing. At high speed, the roughness stirs up the thin layer of air on the rough side very early. The stirred-up layer now clings well on the rough side, and the seam on the other side makes the air let go sooner there. So the push on the ball changes sides. The Pakistani bowler Sarfraz Nawaz is often named as an early user in the 1970s. Wasim Akram and Waqar Younis made it famous.",
+   "description": "After many overs, one side of the ball is rough and scuffed, and the bowlers keep the other side polished. Bowl this old ball very fast, and something odd happens. The ball swings the opposite way, towards the shiny side. This is called reverse swing. Researchers such as Rabindra Mehta explain it like this. At very high speed the air on the smooth, shiny side is stirred up as well, and it now clings longer there. Over the rough side, the thick stirred-up layer lets go early. So the air is thrown off towards the rough side, and the push on the ball changes sides. The exact details are still studied. The Pakistani bowler Sarfraz Nawaz is often named as an early user in the 1970s. Wasim Akram and Waqar Younis made it famous.",
    "examples": [
     "A ball bowled at about 140 kilometres per hour with one rough side can swing towards its shiny side.",
     "Jhulan Goswami of West Bengal, a fast bowler, took 255 wickets in one-day internationals, more than any woman before her.",
@@ -206,7 +206,7 @@
    "concept": "A spinning ball drifts in the air, and then turns where it lands",
    "status": "defined",
    "definition": "A spin bowler makes the ball spin with her fingers or wrist as she lets go. Spin makes the ball drift sideways in the air, and makes it turn when it grips the pitch.",
-   "description": "A spin bowler makes the ball spin at about 20 to 30 turns each second. The spin does two things. In the air, the spinning surface drags the thin layer of air round with it. Air is thrown off to one side, and the ball is pushed to the other. Batters call this drift. Then the ball lands. Its spinning surface grips the pitch for an instant, and the pitch pushes it sideways. The ball leaves in a new direction. That is turn. A dry, rough pitch grips well and gives a lot of turn. A damp or very smooth pitch gives less. One ball is named after another game. The 'carrom ball' is flicked out between thumb and finger, as a carrom player flicks the striker.",
+   "description": "A spin bowler makes the ball spin at roughly 20 to 30 turns each second. The spin does two things. In the air, the spinning surface drags the thin layer of air round with it. Air is thrown off to one side, and the ball is pushed to the other. Batters call this drift. Then the ball lands. Its spinning surface grips the pitch for an instant, and the pitch pushes it sideways. The ball leaves in a new direction. That is turn. A dry, rough pitch grips well and gives a lot of turn. A damp or very smooth pitch gives less. One ball is named after another game. The 'carrom ball' is flicked out between thumb and finger, as a carrom player flicks the striker.",
    "examples": [
     "Poonam Yadav, Rajeshwari Gayakwad and Deepti Sharma have all bowled spin for India's women.",
     "Bishan Singh Bedi, Erapalli Prasanna and B. S. Chandrasekhar bowled spin for India in the 1960s and 1970s. Chandrasekhar bowled with an arm that polio had weakened in childhood.",
@@ -239,7 +239,7 @@
    "definition": "A runner pushes backward on the ground with her foot. Friction lets the ground push her forward. The greatest push the ground can give is the grip number multiplied by her weight.",
    "description": "What pushes a sprinter forward? Her legs push backward on the ground. The ground pushes forward on her, through friction. That forward push from the ground is the only thing that speeds her up. So the grip sets a limit. Take a runner who weighs 400 newtons, with all her weight on one shoe. On a dry track with a grip number of 0.9, the ground can push her with at most 0.9 times 400, which is 360 newtons. Push harder than that and her foot slips back. On a wet floor with a grip number of 0.5, the limit falls to 200 newtons. So she has to start more gently, or she slips. Spikes solve this. They dig into the track, and the shoe can no longer simply slide.",
    "examples": [
-    "P. T. Usha of Payyoli in Kerala missed a medal in the 400 metres hurdles at the 1984 Olympic Games by one hundredth of a second. A start matters that much.",
+    "P. T. Usha of Payyoli in Kerala missed a medal in the 400 metres hurdles at the 1984 Olympic Games by one hundredth of a second. In a sprint, every small push from the ground counts.",
     "Dutee Chand of Odisha, a 100 metres sprinter, uses starting blocks. The blocks let her push backward on a surface that cannot slip.",
     "Try to run on a freshly mopped floor and your foot slides backward. The floor cannot give enough forward push.",
     "A cyclist on a wet road has to start gently for the same reason."
@@ -274,7 +274,7 @@
     "Sakshi Malik of Haryana won an Olympic wrestling medal in 2016 CE on a mat. Village akharas use raked earth.",
     "In a hockey drag-flick, players such as Gurjit Kaur keep the ball pressed against the stick for a long sweep. The ball leaves much faster than from a short hit.",
     "A yoga mat keeps a hand or foot from sliding during a pose.",
-    "The oars of a snake boat in a Kerala vallam kali push against water, which gives far less grip than land. So a hundred rowers pull together."
+    "The oars of a snake boat in a Kerala vallam kali push against water, which gives far less grip than land. So many rowers pull together, in time."
    ],
    "perspectives": [],
    "one_view": "That sports tune grip to their needs is agreed, and the friction rule behind it is the same in every sport.",
@@ -313,7 +313,7 @@
    "concept": "A kite stays up when the forces on it balance",
    "status": "defined",
    "definition": "Lift is the upward push of the wind on a kite. A kite hangs steady when the wind's push, the kite's weight and the pull of the string all cancel out.",
-   "description": "A steady kite is not moving, so the forces on it must cancel. The wind lifts the kite up and also pushes the kite along. Suppose the lift is 2 newtons and the push along is 1.5 newtons. The kite weighs 0.5 newtons. Weight cancels part of the lift, and 1.5 newtons of upward force is left over. The string must cancel what is left. So the string pulls down with 1.5 newtons and pulls back with 1.5 newtons. Equal pulls down and back mean the string slants at 45 degrees. The pull in your fingers is about 2.1 newtons, the weight of a large mug. Use plain cotton thread only. Glass-coated or nylon manja cuts birds and people, and was banned across India in 2017 CE.",
+   "description": "A steady kite is not moving, so the forces on it must cancel. The wind lifts the kite up and also pushes the kite along. Suppose the lift is 2 newtons and the push along is 1.5 newtons. The kite weighs 0.5 newtons. Weight cancels part of the lift, and 1.5 newtons of upward force is left over. The string must cancel what is left. So the string pulls down with 1.5 newtons and pulls back with 1.5 newtons. Equal pulls down and back mean the string slants at 45 degrees. The pull in your fingers is about 2.1 newtons, the weight of two guavas. Use plain cotton thread only. Glass-coated or nylon manja cuts birds and people, and was banned in India by the National Green Tribunal in 2017 CE, yet still hurts people.",
    "examples": [
     "At Uttarayan in Gujarat, a flier feels the string pull harder each time a gust arrives.",
     "A tail on a kite adds a little drag at the bottom, which keeps the kite pointing steadily into the wind.",
@@ -361,7 +361,7 @@
    "concept": "Players found the best methods by trying, and the sums came later",
    "status": "idea",
    "definition": "A technique is a particular way of doing a movement. Many techniques were found by athletes and teachers through practice, and were explained by physics only afterwards.",
-   "description": "Until 1968 CE, high jumpers went over the bar face down or sideways. Then Dick Fosbury won the Olympic gold by going over backwards, head first, with his back arched. Coaches had told him it was wrong. The physics came later. With the body arched over the bar, the balance point can pass below the bar while every part of the body clears it. Much older knowledge was built in the same way. Teachers of kalaripayattu in Kerala, of silambam in Tamil Nadu and of wrestling in the akharas passed on tested ways of moving for many generations. Today the sums give something back. A coach with a camera and a calculation can suggest a change that a player would never have tried.",
+   "description": "Until 1968 CE, high jumpers went over the bar face down or sideways. Then Dick Fosbury won the Olympic gold by going over backwards, head first, with his back arched. Many coaches doubted that it would work. The physics came later. With the body arched over the bar, the balance point can pass below the bar while every part of the body clears it. Much older knowledge was built in the same way. Teachers of kalaripayattu in Kerala, of silambam in Tamil Nadu and of wrestling in the akharas passed on tested ways of moving for many generations. Today the sums give something back. A coach with a camera and a calculation can suggest a change that a player would never have tried.",
    "examples": [
     "The kalari teacher Meenakshi Amma of Vadakara in Kerala taught kalaripayattu into her seventies and eighties.",
     "A village wrestler learns a hold from an elder. A scientist may later measure why the hold works.",
@@ -511,9 +511,9 @@
  "roots": {
   "context": "You have thrown balls, watched a ball bend and felt grip under your feet. Now we ask what these tell us about ourselves and the world.",
   "deep_truth": {
-   "truth": "In the Throw Test, a very high throw hung in the air a long time but went little sideways. A very flat throw went fast sideways but landed soon. The longest throws were between the two. The best throw was a balance of two opposite things, and not the most of either.",
-   "habit": "We say 'the best throw' as if more height or more speed were always better. The test shows that pushing one thing to its limit shortens the throw.",
-   "evidence": "The throws at the middle angle went farther than the throws at the highest and the lowest angle. The 30 and 60 degree pair from the sums land in the same place, on either side of the best."
+   "truth": "In the Throw Test, a very high throw should hang in the air a long time but go little sideways. A very flat throw should go fast sideways but land soon. The longest throws are usually between the two. The best throw was a balance of two opposite things, and not the most of either.",
+   "habit": "We say 'the best throw' as if more height or more speed were always better. The test can show that pushing one thing to its limit shortens the throw.",
+   "evidence": "Usually the throws at the middle angle go farther than the throws at the highest angle. If your result differs, that is a result too, and the air and your arm are the likely reasons. In the sums, the 30 and 60 degree pair land in the same place, on either side of the best."
   },
   "three": {
    "who_am_i": "You are a thrower, a runner and a balancer. Your body finds a balance of opposite pulls every time you stand or throw. Your best way of doing something is something you find, and it is yours.",
@@ -549,7 +549,7 @@
    }
   ],
   "other_view": {
-   "who": "The Olympic motto 'Faster, Higher, Stronger', adopted in 1894 CE, and many athletes who follow it",
+   "who": "The Olympic motto 'Faster, Higher, Stronger', proposed in 1894 CE, and many athletes who follow it",
    "view": "Sport is about pushing a limit as far as it goes. A balance may describe a single throw, but athletes train to go past what looks like the middle, and records fall when someone does."
   },
   "practice": {
@@ -603,25 +603,25 @@
   ]
  },
  "playtest": {
-  "note": "Only the deep fields are written here. The Throw Test is described on paper and has not been tried, so results are hedged. Throw only a soft paper ball, in one direction, with nobody in front of the thrower and nobody throwing at people or animals. No unsafe jumping is described or asked for. Kites use plain thread only, never manja, and are flown away from roads, power lines and roof edges. In an emergency call 112. Many names, records and dates are written from memory and are listed for checking. Fact check 11 Dec 2026: about 30 items checked; Satwik 565 km/h (2023) and the 2025 Kho Kho World Cup (both teams won) confirmed; 2017 NGT manja ban confirmed and added; kho-kho pole rule corrected (two poles at the ends of the lane); throw ranges recomputed by program with and without air (paper-ball claims hold); flour only in the grip test (no baby powder); Galileo ink detail and Dutee Chand record softened. Second fact check (11 Dec 2026): 12 confirmed (Neeraj over 89 m, Anju 6.70 m, Sreeshankar 8.08 m, Goswami 255 wickets, Chandrasekhar, Sarfraz, Mehta 2005, Hoogkamer 4 percent and 40 mm, ICC 15 degrees, women's kabaddi golds, Mary Kom, Jhajharia, Usha, Satwik 565 km/h, Kho Kho 2025, NGT 2017), 1 corrected (Asian Games were held in 2023, distance 62.92 m), 0 softened, 2 left. Fable rewrite of the deep parts (12 Dec 2026): the first card was split into the plain idea (two movements) and the worked numbers. The balance point is now explained, with the gilli, before the long jumper uses it. A new card explains friction, the newton and the grip number before the cards on starting and turning. Reverse swing and the weather debate are now two cards. Athletes' names moved out of the physics paragraphs into the examples, with more women and more sports (archery, gymnastics, wrestling, weightlifting, table tennis, football, mallakhamb, silambam, para archery).",
+  "note": "Only the deep fields are written here. The Throw Test is described on paper and has not been tried, so results are hedged. Throw only a soft paper ball, in one direction, with nobody in front of the thrower and nobody throwing at people or animals. No unsafe jumping is described or asked for. Kites use plain thread only, never manja, and are flown away from roads, power lines and roof edges. In an emergency call 112. Many names, records and dates are written from memory and are listed for checking. Fact check 11 Dec 2026: about 30 items checked; Satwik 565 km/h (2023) and the 2025 Kho Kho World Cup (both teams won) confirmed; 2017 NGT manja ban confirmed and added; kho-kho pole rule corrected (two poles at the ends of the lane); throw ranges recomputed by program with and without air (paper-ball claims hold); flour only in the grip test (no baby powder); Galileo ink detail and Dutee Chand record softened. Second fact check (11 Dec 2026): 12 confirmed (Neeraj over 89 m, Anju 6.70 m, Sreeshankar 8.08 m, Goswami 255 wickets, Chandrasekhar, Sarfraz, Mehta 2005, Hoogkamer 4 percent and 40 mm, ICC 15 degrees, women's kabaddi golds, Mary Kom, Jhajharia, Usha, Satwik 565 km/h, Kho Kho 2025, NGT 2017), 1 corrected (Asian Games were held in 2023, distance 62.92 m), 0 softened, 2 left. Fable rewrite of the deep parts (12 Dec 2026): the first card was split into the plain idea (two movements) and the worked numbers. The balance point is now explained, with the gilli, before the long jumper uses it. A new card explains friction, the newton and the grip number before the cards on starting and turning. Reverse swing and the weather debate are now two cards. Athletes' names moved out of the physics paragraphs into the examples, with more women and more sports (archery, gymnastics, wrestling, weightlifting, table tennis, football, mallakhamb, silambam, para archery). Review 12 Dec 2026: numbers recomputed by program (ranges at 20 m/s, best angles from 2 m, 3 m roof and 5 m balcony, 4.6 m and 1.15 m bends, kite pull 2.1 N, grip table for a 40 cm board, both connected maths sums) and all match. Corrected: reverse swing explanation (it contradicted the direction of swing), kite pull compared to a large mug, P. T. Usha example, manja ban wording. Softened: javelin angles, Fosbury coaches, Olympic motto date.",
   "main_investigation": "The Throw Test: which angle goes farthest? Crumple a sheet of newspaper into a ball about the size of a tennis ball and tape it. Use a long corridor, a terrace or a park, with a clear line of about 10 metres and nobody in front. Mark a throwing line with tape. A helper holds a card with three angle lines drawn at 30, 45 and 60 degrees with a protractor, standing to the side of the thrower and never in front. The thrower throws five balls at each angle, as hard as feels comfortable and about the same effort each time, aiming along the angle line. Mark each landing with chalk or tape, measure from the throwing line, and write the five distances in a table. Find the middle value for each angle. The middle angle should usually go farthest, and the 60 degree throws should land shorter than the 30 degree throws, unlike the sums. Write down why you think this happens. If there is no room, squeeze a bottle gently from a balcony or a bathroom and mark where the water stream lands at the three angles. Works in a city flat or building, in any season.",
   "verify": [
-   "Spin rates of 20 to 30 turns each second; typical release angles for javelin and shot put (not searched).",
-   "Verses: Yoga Sutra 2.46, Bhagavad Gita 6.16 to 6.17 (needs a reader of the text).",
    "Shuttlecock about 5 grams; table tennis ball under 3 grams (2.7 grams).",
    "Deepika Kumari and the 70 metre target.",
    "Dipa Karmakar (Tripura), Sakshi Malik 2016, Mirabai Chanu lifting about twice her body weight, Manika Batra, Bala Devi (Manipur).",
    "Sheetal Devi: Paralympic medal in 2024, shoots with her feet.",
    "Meenakshi Amma of Vadakara, kalaripayattu teacher.",
    "Jhulan Goswami: 255 one-day wickets, most by a woman.",
-   "Reverse swing explanation (rough side and seam) against Mehta 2005; conventional swing towards the seam side.",
    "Wind-tunnel tests with damp air found no clear change; damp air is not heavier than dry air.",
    "Amontons 1699.",
    "Carrom ball flicked between thumb and finger.",
    "World Athletics 40 millimetre limit dates from 2020.",
    "Bob Beamon 1968: 8.90 metres, Mexico City at 2,240 metres.",
    "Mallakhamb players use chalk powder on the hands.",
-   "Runner example: 400 newtons, grip 0.9 gives 360 newtons; half speed gives a bend four times as tight."
+   "Runner example: 400 newtons, grip 0.9 gives 360 newtons; half speed gives a bend four times as tight.",
+   "Reverse swing: the explanation follows Mehta (2005) in simple form; a swing specialist should read it.",
+   "Verses: Yoga Sutra 2.46 and Bhagavad Gita 6.16 to 6.17 (needs a reader of the text).",
+   "Typical release angles for javelin and shot put (about 30 to 36 and 34 to 38), spin rates of about 20 to 30 turns a second."
   ],
   "flashcard_words": [
    "gravity",
@@ -833,7 +833,7 @@
   {
    "term": "Manja",
    "meaning": "Kite string coated with glass or made of nylon, which cuts birds and people.",
-   "example": "Manja was banned across India in 2017 CE, and plain cotton thread is the safe kind.",
+   "example": "The National Green Tribunal banned manja in India in 2017 CE, and plain cotton thread is the safe kind.",
    "art": "A tangle of thread with a bird caught in the thread and a red cross over it."
   },
   {
@@ -882,7 +882,8 @@
    "materials": [
     {
      "item": "sheets of newspaper, crumpled and taped into balls about the size of a tennis ball",
-     "qty": 3
+     "qty": 3,
+     "buy": "at home"
     },
     {
      "item": "masking tape for the throwing line and for marking landings",
@@ -901,15 +902,18 @@
     },
     {
      "item": "a corridor, terrace or park with a clear line of about 10 metres",
-     "qty": 1
+     "qty": 1,
+     "buy": "at home"
     },
     {
      "item": "chalk or paper tape for marking landings",
-     "qty": 1
+     "qty": 1,
+     "buy": "at home"
     },
     {
      "item": "paper and a pencil for the table",
-     "qty": 1
+     "qty": 1,
+     "buy": "at home"
     }
    ],
    "safety": "Throw only soft balls, in one direction, with nobody in front. Nobody throws at people or other animals. The helper stands to the side.",
@@ -1034,11 +1038,13 @@
    "materials": [
     {
      "item": "a chappal or a rubber-soled shoe, clean and dry",
-     "qty": 1
+     "qty": 1,
+     "buy": "at home"
     },
     {
      "item": "a flat board or tray about 40 centimetres long",
-     "qty": 1
+     "qty": 1,
+     "buy": "at home"
     },
     {
      "item": "a rough cover for the board, such as a non-slip shelf liner",
@@ -1047,7 +1053,8 @@
     },
     {
      "item": "2 spoonfuls of plain flour",
-     "qty": 1
+     "qty": 1,
+     "buy": "at home"
     },
     {
      "item": "a 30 centimetre ruler to hold upright",
@@ -1056,7 +1063,8 @@
     },
     {
      "item": "a newspaper to catch the powder, and a cloth to wipe up",
-     "qty": 1
+     "qty": 1,
+     "buy": "at home"
     }
    ],
    "safety": "Do the flour test over a sheet of newspaper, on a table and not on the floor. Wipe up every trace of flour afterwards, because it is very slippery. Do not breathe in the flour.",
@@ -1135,7 +1143,8 @@
    "materials": [
     {
      "item": "two paper cups of the same size",
-     "qty": 2
+     "qty": 2,
+     "buy": "at home"
     },
     {
      "item": "a rubber band that fits round the cups",
@@ -1149,7 +1158,8 @@
     },
     {
      "item": "a clear room or corridor about 5 metres long",
-     "qty": 1
+     "qty": 1,
+     "buy": "at home"
     }
    ],
    "safety": "Fly it only along a clear room, with nobody in front. Keep rubber bands and small parts away from children under 5.",
@@ -1221,7 +1231,8 @@
     },
     {
      "item": "a red pencil and a blue pencil",
-     "qty": 1
+     "qty": 1,
+     "buy": "at home"
     }
    ],
    "schedule": [
@@ -1281,11 +1292,13 @@
    "materials": [
     {
      "item": "six small cards or squares of paper",
-     "qty": 6
+     "qty": 6,
+     "buy": "at home"
     },
     {
      "item": "a pencil",
-     "qty": 1
+     "qty": 1,
+     "buy": "at home"
     }
    ],
    "schedule": [
@@ -1347,7 +1360,8 @@
    "materials": [
     {
      "item": "a crumpled newspaper ball and a rolled-sock ball, both soft",
-     "qty": 2
+     "qty": 2,
+     "buy": "at home"
     },
     {
      "item": "a tape measure",
@@ -1366,7 +1380,8 @@
     },
     {
      "item": "paper and a pencil for the log",
-     "qty": 1
+     "qty": 1,
+     "buy": "at home"
     }
    ],
    "safety": "Use the same care as in the Throw Test: soft balls only, a clear space and nobody in front.",
@@ -1460,7 +1475,8 @@
    "materials": [
     {
      "item": "a smooth tray or a plastic board about 40 centimetres long",
-     "qty": 1
+     "qty": 1,
+     "buy": "at home"
     },
     {
      "item": "a card sole about 12 centimetres long, cut from a cereal box by the grown-up",
@@ -1479,7 +1495,8 @@
     },
     {
      "item": "erasers cut in small pieces by the grown-up, or bits of a rubber sole",
-     "qty": 1
+     "qty": 1,
+     "buy": "at home"
     },
     {
      "item": "masking tape",
@@ -2380,7 +2397,7 @@
      "t": "truefalse",
      "p": "Glass-coated or nylon manja is safe to use for kite flying.",
      "a": false,
-     "why": "False. Manja cuts birds and people, and was banned across India in 2017 CE. Use plain cotton thread only.",
+     "why": "False. Manja cuts birds and people, and was banned in India by the National Green Tribunal in 2017 CE. Use plain cotton thread only.",
      "outcome": 6
     },
     {
@@ -2534,7 +2551,7 @@
   "Watch a kho-kho match or a video. Find the two poles at the ends of the central lane and see how a chaser runs round one to change direction.",
   "A carrom board is dusted with fine powder so that coins slide far. Flick a striker on a powdered board and then on a plain table, and notice how far each goes.",
   "Footballers' studs, sprinters' spikes and kabaddi players' bare feet each tune the grip. Look at a pair of sports shoes and find what they add to the sole.",
-  "Kite flying at Uttarayan in Gujarat and on 15 August in Delhi uses plain cotton string for the fun and the skill. Look at a kite and find the forces on it: lift, wind push, weight and the string's pull."
+  "Kite flying at Uttarayan in Gujarat and on 15 August in Delhi should use plain cotton string, which is the safe kind. Look at a kite and find the forces on it: lift, wind push, weight and the string's pull."
  ],
  "spotted": [
   {

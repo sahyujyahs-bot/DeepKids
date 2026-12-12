@@ -1,0 +1,10 @@
+{
+ "unit": "sci.planet-earth.volcanoes-and-earthquakes.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.1.items.5.p",
+   "value": "Magnitude 7 against magnitude 5: how many times more energy? Use 32 per step, rounded to the nearest thousand."
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "unit": "sci.planet-earth.structure-of-earth.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Chandogya Upanishad 6.1.4, Purananuru 192 and Dhammapada 277: numbers match standard references but the paraphrases need a reader of the text.",
+    "The dough ridge and neck depths: a parent must try the Squeeze and Stretch Test once (even-spread figures recomputed by program: 10 mm strip pushed to 25 cm gives 12 mm, pulled to 35 cm gives 8.6 mm, shown as about 9).",
+    "Earth's centre about 5,000 degrees Celsius or more; crust 35 km under land and about 6 km under sea; deepest hole about 12 km (Kola).",
+    "Mohorovicic 1909; Oldham 1906 (he had worked at the Geological Survey of India); Gutenberg 1913. (Lehmann 1936, the 1929 New Zealand earthquake and the title P' were checked on Wikipedia, 12 Dec 2026.)",
+    "National Centre for Seismology: more than a hundred seismographs.",
+    "Bruce Heezen's 'girl talk' remark and the earthquake map that changed his mind were checked on Wikipedia (12 Dec 2026); Lawrence Morley's paper turned down by two journals is still from memory.",
+    "Lawrence Morley's paper turned down by two journals.",
+    "San Andreas 1906 slip of up to 6 metres; India met Asia about 50 million years ago (range 55 to 35).",
+    "Holmes 1931; Pacific plate 7 to 10 cm a year and African plate about 2; Indian plate once about 15 cm a year or more.",
+    "Gondwana named after the Gond country of central India; Glossopteris seeds too heavy to cross an ocean (the usual textbook statement).",
+    "India almost the only source of diamonds until the 1700s CE; Andaman ophiolite.",
+    "Hawaiian source drifted south (Tarduno and others 2003); Le Pichon's six plates 1968; Wilson 1965 on transform faults.",
+    "Seychelles separated from India about 65 million years ago; purple frogs above ground only a few days a year; caecilians studied for 'out of India'.",
+    "The Earth rang for weeks after the December 2004 earthquake; the Earth's size changes by no more than about a millimetre a year (a NASA study of 2011 gave about 0.1 mm, with a larger error).",
+    "Harold Jeffreys's objection to drift; three future supercontinent maps (Pangaea Proxima, Novopangaea, Amasia); the middle of Pangaea a desert."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep parts rewritten on 12 Dec 2026 for reading order. The ladder now starts with the three layers (the mango), then two new cards on how earthquake waves show the layers and how Inge Lehmann found the inner core, then what a plate is, the speed, the three edges, each edge in turn, a new card on what moves the plates, and then the evidence that continents moved. Marie Tharp is credited on the ridge card. Written on paper and not tried at home, so the deep truth says 'should'. The Squeeze and Stretch Test uses atta dough with thin coloured layers (turmeric, beetroot) and flour between: no flame, no heat. Dough is a model. Real rock folds because it is hot, under great pressure and given millions of years. Backup if the dough sticks: a stack of folded cloths, or clay. Earlier fact checks (11 and 12 Dec 2026) confirmed the Atlantic ridge length, the last magnetic reversal, Barren Island, the Talchir ice scratches, the Réunion trail, Bird 2003, the purple frog and the Europa report. New facts added in this rewrite are listed in verify. Review 12 Dec 2026 (Sonnet): Tharp, Heezen and Lehmann checked; the 'width of a hair' claim softened; forward references to other cards removed; the towel picture is now described before it is used."
+  }
+ ]
+}

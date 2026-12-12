@@ -45,7 +45,7 @@
 - **Radius**: The distance from the centre of a circle to its edge, so a smaller radius means a tighter bend. *e.g.* A runner at 6 metres per second can hold a bend of radius about 4.6 metres.
 - **Energy**: A number that physicists work out for a situation and that stays the same as things change. Science has no final definition of what energy is underneath the number. *e.g.* A ball thrown upwards turns movement energy into height energy and back again.
 - **Lift**: The upward push of the wind on a kite. *e.g.* A kite rises when the wind's lift is greater than its weight.
-- **Manja**: Kite string coated with glass or made of nylon, which cuts birds and people. *e.g.* Manja was banned across India in 2017 CE, and plain cotton thread is the safe kind.
+- **Manja**: Kite string coated with glass or made of nylon, which cuts birds and people. *e.g.* The National Green Tribunal banned manja in India in 2017 CE, and plain cotton thread is the safe kind.
 - **Stance**: How a player stands, with the feet apart and the knees bent, and the body low or high. *e.g.* A kabaddi defender crouches in a wide stance.
 - **Base**: The area on the ground under a body's feet, beyond which the body tips over if its balance point moves. *e.g.* A kabaddi defender plants her feet wide apart to make her base large.
 - **Weight class**: A group in a sport such as boxing or wrestling for people of similar weight, so that they meet fairly. *e.g.* Mary Kom boxed in a light weight class.
@@ -78,7 +78,7 @@ Keep the throwing speed at 20 metres per second and change only the angle. At 45
 ### Real throwers let go below 45 degrees, because of the height of the hand and the build of the body · *defined*
 **Definition:** The release angle is the angle above level ground at which a ball or javelin leaves the hand. For real throwers, the best release angle is below 45 degrees.
 
-The sum made two quiet assumptions, and neither is true for a person. First, it assumed the ball starts at ground level. A hand lets go about 2 metres up. The extra height gives extra time in the air, and a flatter throw uses that time better. For a throw at 12 metres per second from 2 metres up, the best angle is about 42 degrees. Second, the sum assumed the thrower throws equally hard at every angle. No body does. Legs, back and arm can drive much harder forward than steeply upward. So a lower throw leaves faster, and speed matters more than angle. Javelin throwers let go at about 30 to 40 degrees, and shot-putters at about 35 to 40. Each thrower has her own best angle.
+The sum made two quiet assumptions, and neither is true for a person. First, it assumed the ball starts at ground level. A hand lets go about 2 metres up. The extra height gives extra time in the air, and a flatter throw uses that time better. For a throw at 12 metres per second from 2 metres up, the best angle is about 42 degrees. Second, the sum assumed the thrower throws equally hard at every angle. No body does. Legs, back and arm can drive much harder forward than steeply upward. So a lower throw leaves faster, and speed matters more than angle. Javelin throwers let go at roughly 30 to 36 degrees, and shot-putters at roughly 34 to 38. Each thrower has her own best angle.
 - e.g. Annu Rani of Uttar Pradesh won the javelin gold at the Asian Games in Hangzhou in 2023 CE with a throw of 62.92 metres.
 - e.g. Neeraj Chopra of Haryana has thrown the javelin more than 89 metres.
 - e.g. A goalkeeper's long kick in football leaves the boot low and fast, well below 45 degrees.
@@ -125,7 +125,7 @@ A thin layer of air clings to a flying ball, and lets go towards the back. A fas
 ### Reverse swing: an old, rough ball bowled very fast swings the other way · *defined*
 **Definition:** Reverse swing is swing in the opposite direction to the one the seam would normally give. It happens with an old ball that is rough on one side, bowled very fast.
 
-After many overs, one side of the ball is rough and scuffed, and the bowlers keep the other side polished. Bowl this old ball very fast, and something odd happens. The ball swings the opposite way, towards the shiny side. This is called reverse swing. At high speed, the roughness stirs up the thin layer of air on the rough side very early. The stirred-up layer now clings well on the rough side, and the seam on the other side makes the air let go sooner there. So the push on the ball changes sides. The Pakistani bowler Sarfraz Nawaz is often named as an early user in the 1970s. Wasim Akram and Waqar Younis made it famous.
+After many overs, one side of the ball is rough and scuffed, and the bowlers keep the other side polished. Bowl this old ball very fast, and something odd happens. The ball swings the opposite way, towards the shiny side. This is called reverse swing. Researchers such as Rabindra Mehta explain it like this. At very high speed the air on the smooth, shiny side is stirred up as well, and it now clings longer there. Over the rough side, the thick stirred-up layer lets go early. So the air is thrown off towards the rough side, and the push on the ball changes sides. The exact details are still studied. The Pakistani bowler Sarfraz Nawaz is often named as an early user in the 1970s. Wasim Akram and Waqar Younis made it famous.
 - e.g. A ball bowled at about 140 kilometres per hour with one rough side can swing towards its shiny side.
 - e.g. Jhulan Goswami of West Bengal, a fast bowler, took 255 wickets in one-day internationals, more than any woman before her.
 - e.g. Fielders are careful to return the old ball without wetting or scuffing its polished side.
@@ -141,7 +141,7 @@ Ask almost any fast bowler, and she will say the ball swings more under cloud. C
 ### A spinning ball drifts in the air, and then turns where it lands · *defined*
 **Definition:** A spin bowler makes the ball spin with her fingers or wrist as she lets go. Spin makes the ball drift sideways in the air, and makes it turn when it grips the pitch.
 
-A spin bowler makes the ball spin at about 20 to 30 turns each second. The spin does two things. In the air, the spinning surface drags the thin layer of air round with it. Air is thrown off to one side, and the ball is pushed to the other. Batters call this drift. Then the ball lands. Its spinning surface grips the pitch for an instant, and the pitch pushes it sideways. The ball leaves in a new direction. That is turn. A dry, rough pitch grips well and gives a lot of turn. A damp or very smooth pitch gives less. One ball is named after another game. The 'carrom ball' is flicked out between thumb and finger, as a carrom player flicks the striker.
+A spin bowler makes the ball spin at roughly 20 to 30 turns each second. The spin does two things. In the air, the spinning surface drags the thin layer of air round with it. Air is thrown off to one side, and the ball is pushed to the other. Batters call this drift. Then the ball lands. Its spinning surface grips the pitch for an instant, and the pitch pushes it sideways. The ball leaves in a new direction. That is turn. A dry, rough pitch grips well and gives a lot of turn. A damp or very smooth pitch gives less. One ball is named after another game. The 'carrom ball' is flicked out between thumb and finger, as a carrom player flicks the striker.
 - e.g. Poonam Yadav, Rajeshwari Gayakwad and Deepti Sharma have all bowled spin for India's women.
 - e.g. Bishan Singh Bedi, Erapalli Prasanna and B. S. Chandrasekhar bowled spin for India in the 1960s and 1970s. Chandrasekhar bowled with an arm that polio had weakened in childhood.
 - e.g. Manika Batra's table tennis ball dips and kicks forward off the table because of the spin she puts on it.
@@ -157,7 +157,7 @@ Turn depends on grip, and so does every step a player takes. Grip between two su
 **Definition:** A runner pushes backward on the ground with her foot. Friction lets the ground push her forward. The greatest push the ground can give is the grip number multiplied by her weight.
 
 What pushes a sprinter forward? Her legs push backward on the ground. The ground pushes forward on her, through friction. That forward push from the ground is the only thing that speeds her up. So the grip sets a limit. Take a runner who weighs 400 newtons, with all her weight on one shoe. On a dry track with a grip number of 0.9, the ground can push her with at most 0.9 times 400, which is 360 newtons. Push harder than that and her foot slips back. On a wet floor with a grip number of 0.5, the limit falls to 200 newtons. So she has to start more gently, or she slips. Spikes solve this. They dig into the track, and the shoe can no longer simply slide.
-- e.g. P. T. Usha of Payyoli in Kerala missed a medal in the 400 metres hurdles at the 1984 Olympic Games by one hundredth of a second. A start matters that much.
+- e.g. P. T. Usha of Payyoli in Kerala missed a medal in the 400 metres hurdles at the 1984 Olympic Games by one hundredth of a second. In a sprint, every small push from the ground counts.
 - e.g. Dutee Chand of Odisha, a 100 metres sprinter, uses starting blocks. The blocks let her push backward on a surface that cannot slip.
 - e.g. Try to run on a freshly mopped floor and your foot slides backward. The floor cannot give enough forward push.
 - e.g. A cyclist on a wet road has to start gently for the same reason.
@@ -176,7 +176,7 @@ Friction is neither good nor bad. Each sport sets the grip it needs. A sprinter 
 - e.g. Sakshi Malik of Haryana won an Olympic wrestling medal in 2016 CE on a mat. Village akharas use raked earth.
 - e.g. In a hockey drag-flick, players such as Gurjit Kaur keep the ball pressed against the stick for a long sweep. The ball leaves much faster than from a short hit.
 - e.g. A yoga mat keeps a hand or foot from sliding during a pose.
-- e.g. The oars of a snake boat in a Kerala vallam kali push against water, which gives far less grip than land. So a hundred rowers pull together.
+- e.g. The oars of a snake boat in a Kerala vallam kali push against water, which gives far less grip than land. So many rowers pull together, in time.
 ### Modern running shoes add spring as well as grip, and people argue about whether that is fair · *debated*
 **Definition:** A springy shoe gives back part of the energy of each step. Since 2020 CE, the rules of athletics have limited how thick the sole of a road racing shoe may be.
 
@@ -191,7 +191,7 @@ Grip is one job of a running shoe. Since about 2016 CE, some shoes do a second j
 ### A kite stays up when the forces on it balance · *defined*
 **Definition:** Lift is the upward push of the wind on a kite. A kite hangs steady when the wind's push, the kite's weight and the pull of the string all cancel out.
 
-A steady kite is not moving, so the forces on it must cancel. The wind lifts the kite up and also pushes the kite along. Suppose the lift is 2 newtons and the push along is 1.5 newtons. The kite weighs 0.5 newtons. Weight cancels part of the lift, and 1.5 newtons of upward force is left over. The string must cancel what is left. So the string pulls down with 1.5 newtons and pulls back with 1.5 newtons. Equal pulls down and back mean the string slants at 45 degrees. The pull in your fingers is about 2.1 newtons, the weight of a large mug. Use plain cotton thread only. Glass-coated or nylon manja cuts birds and people, and was banned across India in 2017 CE.
+A steady kite is not moving, so the forces on it must cancel. The wind lifts the kite up and also pushes the kite along. Suppose the lift is 2 newtons and the push along is 1.5 newtons. The kite weighs 0.5 newtons. Weight cancels part of the lift, and 1.5 newtons of upward force is left over. The string must cancel what is left. So the string pulls down with 1.5 newtons and pulls back with 1.5 newtons. Equal pulls down and back mean the string slants at 45 degrees. The pull in your fingers is about 2.1 newtons, the weight of two guavas. Use plain cotton thread only. Glass-coated or nylon manja cuts birds and people, and was banned in India by the National Green Tribunal in 2017 CE, yet still hurts people.
 - e.g. At Uttarayan in Gujarat, a flier feels the string pull harder each time a gust arrives.
 - e.g. A tail on a kite adds a little drag at the bottom, which keeps the kite pointing steadily into the wind.
 - e.g. When the wind drops, the lift goes, and the kite's weight brings the kite down.
@@ -215,7 +215,7 @@ Long arms move the hand faster at the end of a throw. Short arms and legs make i
 ### Players found the best methods by trying, and the sums came later · *idea*
 **Definition:** A technique is a particular way of doing a movement. Many techniques were found by athletes and teachers through practice, and were explained by physics only afterwards.
 
-Until 1968 CE, high jumpers went over the bar face down or sideways. Then Dick Fosbury won the Olympic gold by going over backwards, head first, with his back arched. Coaches had told him it was wrong. The physics came later. With the body arched over the bar, the balance point can pass below the bar while every part of the body clears it. Much older knowledge was built in the same way. Teachers of kalaripayattu in Kerala, of silambam in Tamil Nadu and of wrestling in the akharas passed on tested ways of moving for many generations. Today the sums give something back. A coach with a camera and a calculation can suggest a change that a player would never have tried.
+Until 1968 CE, high jumpers went over the bar face down or sideways. Then Dick Fosbury won the Olympic gold by going over backwards, head first, with his back arched. Many coaches doubted that it would work. The physics came later. With the body arched over the bar, the balance point can pass below the bar while every part of the body clears it. Much older knowledge was built in the same way. Teachers of kalaripayattu in Kerala, of silambam in Tamil Nadu and of wrestling in the akharas passed on tested ways of moving for many generations. Today the sums give something back. A coach with a camera and a calculation can suggest a change that a player would never have tried.
 - e.g. The kalari teacher Meenakshi Amma of Vadakara in Kerala taught kalaripayattu into her seventies and eighties.
 - e.g. A village wrestler learns a hold from an elder. A scientist may later measure why the hold works.
 - e.g. A bowler changes the angle of the seam after slow-motion film shows what the seam was doing.
@@ -244,9 +244,9 @@ Until 1968 CE, high jumpers went over the bar face down or sideways. Then Dick F
 ## Roots
 You have thrown balls, watched a ball bend and felt grip under your feet. Now we ask what these tell us about ourselves and the world.
 
-**Deep truth.** In the Throw Test, a very high throw hung in the air a long time but went little sideways. A very flat throw went fast sideways but landed soon. The longest throws were between the two. The best throw was a balance of two opposite things, and not the most of either.  
-*Habit it breaks:* We say 'the best throw' as if more height or more speed were always better. The test shows that pushing one thing to its limit shortens the throw.  
-*Evidence:* The throws at the middle angle went farther than the throws at the highest and the lowest angle. The 30 and 60 degree pair from the sums land in the same place, on either side of the best.
+**Deep truth.** In the Throw Test, a very high throw should hang in the air a long time but go little sideways. A very flat throw should go fast sideways but land soon. The longest throws are usually between the two. The best throw was a balance of two opposite things, and not the most of either.  
+*Habit it breaks:* We say 'the best throw' as if more height or more speed were always better. The test can show that pushing one thing to its limit shortens the throw.  
+*Evidence:* Usually the throws at the middle angle go farther than the throws at the highest angle. If your result differs, that is a result too, and the air and your arm are the likely reasons. In the sums, the 30 and 60 degree pair land in the same place, on either side of the best.
 
 - *who am i:* You are a thrower, a runner and a balancer. Your body finds a balance of opposite pulls every time you stand or throw. Your best way of doing something is something you find, and it is yours.
 - *what is life:* Every living being keeps a balance of opposites: take in and give out, move and rest, grip and let go. Life stays alive by finding a balance, not by pushing one thing to its limit.
@@ -259,7 +259,7 @@ The best throw, the steady pose and the kite on its string all come from two opp
 - **Yoga Sutra of Patanjali 2.46:** A posture should be sthira and sukha, steady and at ease. (A body on one foot makes tiny corrections between too stiff and too loose. The sutra describes what the balance feels like from inside.)
 - Science (settled): With no air, a ball thrown at a given speed goes farthest at 45 degrees. Two angles that add up to 90 degrees go equally far. This is settled mechanics.
 - Science (debated): Why cloud and humidity might affect the swing of a cricket ball, and whether they do, is not settled.
-- Other view, The Olympic motto 'Faster, Higher, Stronger', adopted in 1894 CE, and many athletes who follow it: Sport is about pushing a limit as far as it goes. A balance may describe a single throw, but athletes train to go past what looks like the middle, and records fall when someone does.
+- Other view, The Olympic motto 'Faster, Higher, Stronger', proposed in 1894 CE, and many athletes who follow it: Sport is about pushing a limit as far as it goes. A balance may describe a single throw, but athletes train to go past what looks like the middle, and records fall when someone does.
 - Practice, Steady and at Ease (3 min): Sit up tall on a chair or on the floor. Notice where your body is stiff and where it is slack. Make the stiff part a little softer and the slack part a little firmer, until you are steady and at ease. Take three slow breaths in this middle. Notice how it feels to be neither too tight nor too loose.
 - Ask: In what part of your own day do you push one thing as far as it goes, and what happens?
 - Ask: Is the middle always the best place, or is it only the best place for a throw?
@@ -600,7 +600,7 @@ Jaya laid the three paper balls side by side along the marks in the sand, from t
    Options: The pulls down and back are equal / The kite is heavy / The wind is steady / The string is thin  
    **Answer:** The pulls down and back are equal. *Why:* Equal pulls down and back make a 45 degree slant.
 11. (truefalse) Glass-coated or nylon manja is safe to use for kite flying.  
-   **Answer:** False. *Why:* False. Manja cuts birds and people, and was banned across India in 2017 CE. Use plain cotton thread only.
+   **Answer:** False. *Why:* False. Manja cuts birds and people, and was banned in India by the National Green Tribunal in 2017 CE. Use plain cotton thread only.
 12. (count) A runner weighs 600 newtons and the grip number is 0.9. What is the most the ground can push her forward?  
    **Answer:** 540. *Why:* 0.9 × 600 = 540 newtons.
 13. (mcq) A kho-kho chaser may not turn back, but she grips the pole and swings round. What does the pole give her?  
@@ -659,7 +659,7 @@ Jaya laid the three paper balls side by side along the marks in the sand, from t
 - Watch a kho-kho match or a video. Find the two poles at the ends of the central lane and see how a chaser runs round one to change direction.
 - A carrom board is dusted with fine powder so that coins slide far. Flick a striker on a powdered board and then on a plain table, and notice how far each goes.
 - Footballers' studs, sprinters' spikes and kabaddi players' bare feet each tune the grip. Look at a pair of sports shoes and find what they add to the sole.
-- Kite flying at Uttarayan in Gujarat and on 15 August in Delhi uses plain cotton string for the fun and the skill. Look at a kite and find the forces on it: lift, wind push, weight and the string's pull.
+- Kite flying at Uttarayan in Gujarat and on 15 August in Delhi should use plain cotton string, which is the safe kind. Look at a kite and find the forces on it: lift, wind push, weight and the string's pull.
 
 ## Spotted around us
 - Watch a stream of water from a garden hose, a tap or a squeezed bottle. Notice how a flat stream and a steep stream land at different places, and that two angles can land in the same place.

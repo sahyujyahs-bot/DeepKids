@@ -1,0 +1,20 @@
+{
+ "unit": "sci.motion.momentum.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.2.items.7.p",
+   "value": "A 0.16 kg ball hits a wall at 10 metres per second and rebounds at 5. What momentum does the wall gain?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.9.opts",
+   "value": [
+    "It stays where the shell burst",
+    "It flies off with the biggest spark",
+    "It carries on along the shell's own path",
+    "It falls straight down"
+   ]
+  }
+ ]
+}
