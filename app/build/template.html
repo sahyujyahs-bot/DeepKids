@@ -20217,7 +20217,7 @@ const searchWords = (q) =>
     .filter((w) => w.length > 2 && !SEARCHSKIP.has(w));
 // the word starts a word in the text (so "fraction" finds "fractions", and "use" does not find "because")
 const startsWord = (hay, w) => new RegExp("\\b" + w).test(hay);
-function topicHits(q) {
+function topicHits(q, min = 1) {
   q = q.trim().toLowerCase();
   if (!q) return [];
   const words = searchWords(q);
@@ -20247,7 +20247,7 @@ function topicHits(q) {
       });
       return { u, sc };
     })
-    .filter((x) => x.sc > 0)
+    .filter((x) => x.sc >= min)
     .sort((a, b) => b.sc - a.sc)
     .slice(0, 12)
     .map((x) => x.u);
@@ -20308,9 +20308,22 @@ function contentRows(M) {
    HomeShelf): the units, then streams, lens, games and papers that match, and for what has no perfect match the web, IAm
    and the ways to get a lesson written. Every place that takes such text calls this. o.units false: no unit rows (the
    caller shows its own); o.ai false: no web or AI offer. */
+// a question that wants an answer ("What is god", "why is the sky blue") rather than a topic to study
+const isQuestion = (q) =>
+  /\?\s*$/.test(q) || (/^(what|why|how|who|whom|whose|when|where|which|is|are|am|was|were|can|could|does|do|did|should|will|would)\b/i.test(q.trim()) && q.trim().split(/\s+/).length >= 3);
 function matchPanel(q, o = {}) {
   q = String(q || "").trim();
   if (!q) return "";
+  // a question: the web and IAm answer it first, then the units that may help. A topic: our content first, then the fall-backs.
+  if (o.ai !== false && isQuestion(q)) {
+    const R = topicHits(q, 5),
+      L = liveHits(q);
+    return (
+      liveCard(q, false, true) +
+      (R.length || L.length ? `<b class="sm muted">Lessons that may help</b>${L.map(liveRow).join("")}${R.map(findRow).join("")}` : "") +
+      contentRows(contentMatches(q))
+    );
+  }
   const U = o.units === false ? [] : topicHits(q),
     L = liveHits(q),
     M = contentMatches(q),
@@ -21365,7 +21378,7 @@ function webAnswer(q) {
 }
 // What to offer when what was typed has no perfect match: pages from the web (Brave, no AI), the IAm to talk it through,
 // a lesson written right now, or one DeepKids writes and sends within 48 hours. any = something already matched above.
-function liveCard(q, any = false) {
+function liveCard(q, any = false, ask = false) {
   if (ui.live?.q === q && !ui.live.err)
     return `<section class="card livewait">${iamFace("mini")}<div><b class="h5">Writing a lesson on “${esc(q)}”…</b><p class="xs muted">It is checked against our rules before you see it.</p><div class="lwlines"><i></i><i></i><i></i></div></div></section>`;
   const asked = (S.askedLesson || {})[q.toLowerCase()],
@@ -21381,7 +21394,7 @@ function liveCard(q, any = false) {
         ? ""
         : `<button class="btn sm line" data-act="freq" data-q="${esc(q)}">Ask DeepKids to write it · free, in 48 hours</button>`
     }</div>${asked ? `<p class="sm">You asked DeepKids to write this. The full lesson will come here within 48 hours.</p>` : ""}`,
-    body = `${any ? "" : `<p class="sm">Nothing on “${esc(q)}” yet.</p>`}${web ? webAnswer(q) : ""}${ui.live?.err ? `<p class="sm err">${esc(ui.live.err)}</p>` : ""}${btns}`;
+    body = `${any || ask ? "" : `<p class="sm">Nothing on “${esc(q)}” yet.</p>`}${web ? webAnswer(q) : ""}${ui.live?.err ? `<p class="sm err">${esc(ui.live.err)}</p>` : ""}${btns}`;
   return any ? `<details class="card moreopts"><summary class="sm"><b>Not quite what you wanted?</b></summary>${body}</details>` : body;
 }
 function liveView(id) {
@@ -26976,7 +26989,7 @@ const intSt = () => (S.interests = S.interests || []);
 // what a family searches for becomes an interest, with its units: any track, from Today or the Library
 function searchInterest(q) {
   q = (q || "").trim().slice(0, 40);
-  if (q.length < 3 || intSt().some((x) => x.t.toLowerCase() === q.toLowerCase())) return;
+  if (q.length < 3 || isQuestion(q) || q.split(/\s+/).length > 4 || intSt().some((x) => x.t.toLowerCase() === q.toLowerCase())) return;
   if (!lifeGuess(q).links.length && !topicHits(q).length) return;
   addInterest(q);
   save();

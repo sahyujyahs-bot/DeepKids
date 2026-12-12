@@ -760,7 +760,7 @@ const searchWords = (q) =>
     .filter((w) => w.length > 2 && !SEARCHSKIP.has(w));
 // the word starts a word in the text (so "fraction" finds "fractions", and "use" does not find "because")
 const startsWord = (hay, w) => new RegExp("\\b" + w).test(hay);
-function topicHits(q) {
+function topicHits(q, min = 1) {
   q = q.trim().toLowerCase();
   if (!q) return [];
   const words = searchWords(q);
@@ -790,7 +790,7 @@ function topicHits(q) {
       });
       return { u, sc };
     })
-    .filter((x) => x.sc > 0)
+    .filter((x) => x.sc >= min)
     .sort((a, b) => b.sc - a.sc)
     .slice(0, 12)
     .map((x) => x.u);
@@ -851,9 +851,22 @@ function contentRows(M) {
    HomeShelf): the units, then streams, lens, games and papers that match, and for what has no perfect match the web, IAm
    and the ways to get a lesson written. Every place that takes such text calls this. o.units false: no unit rows (the
    caller shows its own); o.ai false: no web or AI offer. */
+// a question that wants an answer ("What is god", "why is the sky blue") rather than a topic to study
+const isQuestion = (q) =>
+  /\?\s*$/.test(q) || (/^(what|why|how|who|whom|whose|when|where|which|is|are|am|was|were|can|could|does|do|did|should|will|would)\b/i.test(q.trim()) && q.trim().split(/\s+/).length >= 3);
 function matchPanel(q, o = {}) {
   q = String(q || "").trim();
   if (!q) return "";
+  // a question: the web and IAm answer it first, then the units that may help. A topic: our content first, then the fall-backs.
+  if (o.ai !== false && isQuestion(q)) {
+    const R = topicHits(q, 5),
+      L = liveHits(q);
+    return (
+      liveCard(q, false, true) +
+      (R.length || L.length ? `<b class="sm muted">Lessons that may help</b>${L.map(liveRow).join("")}${R.map(findRow).join("")}` : "") +
+      contentRows(contentMatches(q))
+    );
+  }
   const U = o.units === false ? [] : topicHits(q),
     L = liveHits(q),
     M = contentMatches(q),

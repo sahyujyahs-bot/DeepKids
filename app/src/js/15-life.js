@@ -23,7 +23,7 @@ const intSt = () => (S.interests = S.interests || []);
 // what a family searches for becomes an interest, with its units: any track, from Today or the Library
 function searchInterest(q) {
   q = (q || "").trim().slice(0, 40);
-  if (q.length < 3 || intSt().some((x) => x.t.toLowerCase() === q.toLowerCase())) return;
+  if (q.length < 3 || isQuestion(q) || q.split(/\s+/).length > 4 || intSt().some((x) => x.t.toLowerCase() === q.toLowerCase())) return;
   if (!lifeGuess(q).links.length && !topicHits(q).length) return;
   addInterest(q);
   save();
