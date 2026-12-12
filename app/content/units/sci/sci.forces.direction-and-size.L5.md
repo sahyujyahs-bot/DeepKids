@@ -787,7 +787,7 @@ Grip and Glide (sci.forces.L5): Topic-level song
 - Baudhayana Sulba Sutra, the rule of the rope on the diagonal of a rectangle, composed about 800 to 500 BCE.
 - Plimpton 322, a Babylonian clay tablet, about 1800 BCE.
 - Zhoubi Suanjing, the Chinese text on the gougu rule.
-- Niccolo Tartaglia, 'Nova Scientia', 1537 CE.
+- Niccolo Tartaglia, 'Nova Scientia', 1537 CE, and 'Quesiti et inventioni diverse', 1546 CE.
 - Galileo Galilei, 'Discorsi e dimostrazioni matematiche intorno a due nuove scienze', 1638 CE.
 - Émilie du Châtelet, French translation and commentary on Newton's Principia, published in 1759 CE.
 - The Leibniz and Clarke correspondence, 1715 to 1716 CE.

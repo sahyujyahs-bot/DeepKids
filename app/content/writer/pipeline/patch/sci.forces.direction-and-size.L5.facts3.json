@@ -1,0 +1,24 @@
+{
+ "unit": "sci.forces.direction-and-size.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "sources.science.4",
+   "value": "Niccolo Tartaglia, 'Nova Scientia', 1537 CE, and 'Quesiti et inventioni diverse', 1546 CE."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The example band from the Band Balance numbers gives a third-band stretch of about 8 centimetres; real bands differ.",
+    "Thin bands must be at least 15 centimetres long flat; backup of 10 and 5 centimetres is given.",
+    "The ruler and two coins test (rewritten 12 Dec 2026, coin 1 on the ruler's end, coin 2 knocked off the table) should give one landing sound on a hard floor; not tried."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 2 confirmed, 0 corrected, 0 softened, 3 left. Tartaglia: the 1537 book still has a straight start, and the 1546 book says that no part of the path is straight, so the card's 'in the 1500s' is right and the 1546 book was added to the sources. The Mundaka verse is 2.2.11 in Max Müller's and most English editions and 2.2.12 in some Sanskrit ones, as the card says. The three items left need a home trial."
+  }
+ ]
+}

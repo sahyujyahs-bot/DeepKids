@@ -170,7 +170,7 @@ A straight wire is a spring too, a very stiff one. How far a wire stretches depe
 - e.g. Two rubber bands side by side stretch about half as far as one band under the same cup.
 - e.g. The thick steel cables of the Bandra-Worli Sea Link in Mumbai are bundles of many thin wires, each sharing the pull.
 - **Thomas Young, an English doctor and scientist, in lectures printed in 1807:** He described a number for each material that says how stiff the material itself is, whatever the shape of the piece. It is now called Young's modulus. Steel has a high number and rubber a very low one. The shape of the piece is counted separately.
-- **Makers of wootz steel in South India, from about two thousand years ago:** They made steel in small clay pots in what are now Tamil Nadu, Karnataka, Telangana and Andhra Pradesh. Their steel was traded across Asia for blades. Their blades were prized in many lands. The makers learned how to make good steel by trial, long before anyone measured a stiffness.
+- **Makers of wootz steel in South India, from about two thousand years ago:** They made steel in small clay pots in what are now Tamil Nadu, Karnataka and Telangana. Their steel was traded across Asia for blades. Their blades were prized in many lands. The makers learned how to make good steel by trial, long before anyone measured a stiffness.
 ### Every solid thing is a very stiff spring: a table dips under a book · *defined*
 **Definition:** Solid things squash, bend or stretch a little under a load and push back. The change is tiny because solids are very stiff.
 
@@ -490,7 +490,7 @@ The iron weights settled, and the two pans hung level. Fourteen and a half kilos
   *Parent does:* Add 100 millilitres of water to the cup. Wait 10 seconds and read how far the middle has dipped.  
   *Parent says:* How far did the middle go down?  
   *Child mode:* Pour 100 millilitres. Read the dip.
-  - Note: Many thin plastic rulers dip about 1 centimetre for each newton on this span. Rulers differ, so use your own numbers.
+  - Note: A thin plastic ruler may dip anything from a few millimetres to 2 centimetres for each newton on this span. Rulers differ a lot, so use your own numbers.
 - **a2s3 (5 min)**  
   *Parent does:* Add another 100 millilitres, so there are 200 in all. Read the dip. Take the water off and check that the ruler comes back to where it began.  
   *Parent says:* Is the dip twice as big? Does the ruler come back?  

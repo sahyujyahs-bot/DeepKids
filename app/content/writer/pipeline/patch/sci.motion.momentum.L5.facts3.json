@@ -1,0 +1,19 @@
+{
+ "unit": "sci.motion.momentum.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Tattvartha Sutra chapter 5 (the line on arising, ceasing and lasting) and Prashastapada on vega could not be opened in a standard translation online: needs a reader of the text. The Isha peace verse, Tao Te Ching 42 and Gita 2.16 were confirmed.",
+    "Marble in flour: from four times the height the dent should be about four times as deep; not tried, and flour dents are rough guides.",
+    "Weight of one-rupee coins for the taped-on load: weigh the car on a kitchen scale; not tried (one-rupee coins weigh about 3.1 or 3.8 grams, by year)."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 10 confirmed, 0 corrected, 0 softened, 3 left. Confirmed: du Chatelet 1740 and 's Gravesande's clay tests, Thomson hearing Joule at Oxford in 1847, Pauli 1930 and Cowan and Reines 1956, Poincaré's 'there is something which remains constant', Wells 1963 (about 400 days in a Devonian year), Newton's cradle needing both ledgers, Pelton cups turning the jet back, Sivakasi (about 70 parts in 100 of India's fireworks), Noether's dates. Descartes 1644, Leibniz 1686, d'Alembert 1743 and Rumford 1798 are standard dates that the pages opened did not restate."
+  }
+ ]
+}
