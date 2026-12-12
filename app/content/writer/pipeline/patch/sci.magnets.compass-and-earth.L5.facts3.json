@@ -1,0 +1,27 @@
+{
+ "unit": "sci.magnets.compass-and-earth.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.2.perspectives.1.who",
+   "value": "William Sturgeon in England about 1825, and Joseph Henry in the United States soon after"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Yuktikalpataru and the iron fish in oil: date, author and reading are disputed; the lesson says only 'is said to describe'.",
+    "Kanada (Vaisheshika Sutra) magnet remark and Thales as reported by Aristotle: paraphrase; Kanada's date given as a scholars' range: needs a reader of the text.",
+    "Chandogya Upanishad 6, Nagarjuna chapter 1 and Zhuangzi chapter 2: paraphrase, no quoted wording: needs a reader of the text.",
+    "Students' Sea Turtle Conservation Network in Chennai: still active and walks still held: needs a person to phone or check.",
+    "Home trial still needed: the 20-turn coil with bulb and one AA cell is estimated at 10 to 20 microtesla, so the needle should turn roughly 15 to 30 degrees; this is calculated, not measured",
+    "Jain anekantavada perspective on the last card and ayaskanta glossed as 'loved by iron': a reader of the texts should confirm the gloss."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 9 confirmed, 0 corrected, 1 softened, 6 left."
+  }
+ ]
+}

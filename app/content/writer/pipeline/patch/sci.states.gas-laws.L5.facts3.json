@@ -1,0 +1,36 @@
+{
+ "unit": "sci.states.gas-laws.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.3.perspectives.1.explanation",
+   "value": "Linus held that air alone could not hold the mercury up. By the usual account, he said an invisible thread inside the tube pulls it up. Boyle's bent-tube test was his answer, because no thread could explain it. Most readers sided with Boyle, since his numbers fitted one simple rule."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.1",
+   "value": "Many fish and prawn farmers in India run paddle wheels in their ponds. The splashing mixes more air into the water."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "In 1866 James Clerk Maxwell and Katherine Maxwell hung discs in a sealed case and timed how air slowed their swinging. From measurements of how air drags on moving things, Maxwell worked out a distance between bumps of roughly 60 billionths of a metre for air in a room. Later measurements by other methods give about 70."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Home trial of Squeeze and Scale: the 1.8 kilogram reading at 5 millilitres and the 0.45, 1.2 and 2.7 readings at 8, 6 and 4 millilitres, which depend on the real plunger area.",
+    "The Straw Slide numbers (slide of about 3 to 15 centimetres in 60 seconds) and whether the drop can be placed near the clay by squeezing and letting go.",
+    "Wording of Brihadaranyaka Upanishad 3.7, Majjhima Nikaya 28 and Tao Te Ching 5, against good translations: needs a reader of the text.",
+    "Linus's 'invisible thread' (funiculus) answer to Boyle: not found on the Wikipedia pages for Francis Line or Boyle's law (12 Dec 2026), which confirm only that he challenged Boyle and that Boyle printed a defence against him in 1662; the text now says 'by the usual account'.",
+    "Maxwell's figure for the distance between bumps (about 60 billionths of a metre): believed to come from his 1860 paper, worked from other people's drag measurements, and not from the 1866 disc experiment; not found in two searches, so the text no longer ties the figure to 1866. Check against his papers."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 7 confirmed, 0 corrected, 3 softened, 5 left."
+  }
+ ]
+}

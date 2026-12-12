@@ -75,7 +75,7 @@ Roll a toy car at a pencil. The pencil stands higher than the middle of the smal
 - e.g. A goat crosses a Himalayan slope of loose stones where no cart can go.
 - e.g. Wheeled rovers on Mars have become stuck in soft sand, and their drivers plan each route with great care.
 - e.g. A person in a wheelchair is stopped by one step that a walker hardly notices, which is why ramps matter.
-- e.g. In 2001 in New York, a team led by Robin Murphy sent small robots on tracks into the rubble of fallen towers. It was the first recorded search of that kind, and the tracks often jammed.
+- e.g. In 2001 in New York, rescue teams that included Robin Murphy sent small robots on tracks into the rubble of fallen towers. It was the first recorded search of that kind, and the tracks often jammed.
 ### Three feet always stand firm, and four feet can rock · *defined*
 **Definition:** Any three points lie together on one flat surface. Four points usually do not. So a stand on three feet touches the ground with all its feet, on any ground.
 
@@ -130,7 +130,7 @@ Now from land to water. Nothing in water can be gripped. To go forward, a swimme
 ### A robot fish swims with a soft swinging tail where a ship would use a propeller · *defined*
 **Definition:** A soft robot is a robot whose moving parts are made of bendable materials such as rubber, and not of rigid metal joints.
 
-A propeller is noisy, stirs up the water and can cut whatever it strikes. A swinging tail is quiet and gentle. In 1994 a team at the Massachusetts Institute of Technology, with David Barrett and Michael Triantafyllou, built RoboTuna. It was a metal skeleton in a stretchy skin that swung its tail as a tuna does, built to measure how well such swimming works. In 2018 a team led by Robert Katzschmann and Daniela Rus, also at that institute, went further with SoFi, a soft robot fish. SoFi's tail is rubber with two hollow chambers. A pump pushes water into one chamber and then the other, and the tail bends left and right. SoFi swam among coral reefs in Fiji, as deep as 18 metres. Reef fish swam close by and did not flee.
+A propeller is noisy, stirs up the water and can cut whatever it strikes. A swinging tail is quiet and gentle. In the middle of the 1990s a team at the Massachusetts Institute of Technology, with David Barrett and Michael Triantafyllou, built RoboTuna. It was a metal skeleton in a stretchy skin that swung its tail as a tuna does, built to measure how well such swimming works. In 2018 a team led by Robert Katzschmann and Daniela Rus, also at that institute, went further with SoFi, a soft robot fish. SoFi's tail is rubber with two hollow chambers. A pump pushes water into one chamber and then the other, and the tail bends left and right. SoFi swam among coral reefs in Fiji, as deep as 18 metres. Reef fish swam close by and did not flee.
 - e.g. SoFi was steered by a diver using sound signals, because radio waves do not travel far in sea water.
 - e.g. Researchers hope such robots can film reef life without disturbing those who live there.
 - e.g. A robot fish's battery lasts a much shorter time than a real fish's meal does.
@@ -184,7 +184,7 @@ If the silk is so good, why not farm spiders? People have farmed silkworms for a
 **Definition:** A gene is a stretch of DNA, the long molecule in every cell that carries instructions. One gene holds the instruction for building one protein. A cell given a spider's silk gene can build silk protein.
 
 Every living cell builds proteins by reading instructions. The instructions are written along a very long molecule called DNA. The stretch that describes one protein is called a gene. All living beings read genes in the same way. So a gene taken from a spider can be read by a bacterium. From the 1990s, scientists put spider silk genes into other living beings. One company put them into goats, whose milk then held silk protein. Others used bacteria and yeast grown in steel tanks. Two problems remained. The real gene is enormously long and repeats itself, and cells tend to cut it short. And the protein must still be spun. In 2017 Anna Rising and her colleagues in Sweden spun a shortened silk protein in water, much as a spider does.
-- e.g. Their thread reached about a fifth to a quarter of the strength of real dragline.
+- e.g. Their thread was still much weaker than real dragline.
 - e.g. Spiber in Japan and Bolt Threads in the United States have sold jackets and ties made from such proteins. The numbers were small and the prices high.
 - e.g. The medicine insulin has been made in this way, by bacteria given a human gene, since the 1980s.
 - **Anna Rising, Jan Johansson and colleagues, 2017:** Spinning in water under gentle conditions, as the spider does, is possible in a laboratory. They see this as the route to strong fibres made without harsh chemicals.

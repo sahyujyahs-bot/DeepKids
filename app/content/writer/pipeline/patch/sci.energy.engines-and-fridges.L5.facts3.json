@@ -1,0 +1,41 @@
+{
+ "unit": "sci.energy.engines-and-fridges.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.3.examples.1",
+   "value": "A power station by the sea, as at Kudankulam in Tamil Nadu, takes in sea water as its cold place. It sends the water back a few degrees hotter."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.0",
+   "value": "The Fairy Queen, a steam locomotive built in Leeds in 1855, has been kept at the rail museum in Delhi and at the steam shed in Rewari, and has been run for visitors. An engine of that kind used about 7 of every 100 joules."
+  },
+  {
+   "op": "set",
+   "path": "terms.14.example",
+   "value": "The Fairy Queen is an old steam locomotive that has been run for tourists."
+  },
+  {
+   "op": "set",
+   "path": "terms.14.art",
+   "value": "A labelled drawing that shows this scene: The Fairy Queen is an old steam locomotive that has been run for tourists."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Home trial of the Ice-Water Engine: the lift of 5 to 15 millimetres, and the 63, 95 and 99 per cent cooling model, which is a design and not a measurement.",
+    "Wording of Bhagavad Gita 3.14 to 3.16, Ecclesiastes 1:7 and Tao Te Ching 77: needs a reader of the text.",
+    "Share figure for steam locomotives (about 7, or 6 to 8, of every 100): the usual textbook figure, not found in three sources read on 12 Dec 2026. Newcomen (about 0.5 to 1), Watt (about 3), petrol cars (about 25) and combined-cycle stations (about 60) were confirmed.",
+    "Stirling's 'could not burst' motive: not on the Wikipedia page, which gives only a wish to rival the steam engine; the text keeps 'it is often said'. The heat-saving part in the 1816 patent is confirmed.",
+    "Whether the Fairy Queen is running for visitors this year, and where she is stabled (Delhi museum or Rewari shed): needs a person to check."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 12 confirmed, 2 corrected, 0 softened, 5 left."
+  }
+ ]
+}

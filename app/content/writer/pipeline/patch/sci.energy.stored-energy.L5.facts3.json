@@ -1,0 +1,25 @@
+{
+ "unit": "sci.energy.stored-energy.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "agreed.3.evidence",
+   "value": "Clockmakers have relied on this for more than three centuries. A pendulum clock keeps time because the bob gets back, at every swing, the energy of movement it had before. Careful pendulums swinging in jars with the air pumped out lose so little that they keep swinging for a very long time."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Home trial of the Nail Pendulum (rise within about 1 to 3 centimetres of the release height) and the marble ramps.",
+    "Wording of Chandogya Upanishad 6.12, Heraclitus fragment 51 and Tao Te Ching 40: needs a reader of the text.",
+    "Saliva's enzyme making chewed idli taste faintly sweet within a minute: a home check is needed.",
+    "How long a pendulum swings in a pumped-out jar (the text said 'for days'): not checked against a source, so the text now says 'a very long time'."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 14 confirmed, 0 corrected, 1 softened, 4 left."
+  }
+ ]
+}

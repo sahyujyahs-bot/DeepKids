@@ -30,7 +30,7 @@
 - **Efficiency**: The share of the heat taken in that an engine turns into work. We call it the share of heat used. *e.g.* A petrol car turns about 27 out of every 100 units of fuel heat into work.
 - **Exhaust**: The used gas that an engine pushes out, still carrying heat. *e.g.* The exhaust from a diesel pump set is hot.
 - **Steam engine**: An engine that uses the push of steam to move a piston or turn a wheel. *e.g.* The Nilgiri Mountain Railway has steam locomotives.
-- **Locomotive**: An engine that pulls a train. *e.g.* The Fairy Queen is an old steam locomotive still run for tourists.
+- **Locomotive**: An engine that pulls a train. *e.g.* The Fairy Queen is an old steam locomotive that has been run for tourists.
 - **Turbine**: A wheel with blades that is turned by moving steam, gas or water. *e.g.* A power station's steam turns a turbine.
 - **Fridge**: A machine that uses work to carry heat out of a cold box into a warmer room. *e.g.* A fridge makes the kitchen warmer a little as it cools the box.
 - **Heat pump**: A machine like a fridge that carries heat from a cold place into a place to be warmed. *e.g.* A heat pump can warm a room with about 3 units of heat for each unit of electricity.
@@ -91,7 +91,7 @@ Engineers have a drawing that shows a whole cycle at once. Along the bottom they
 
 Why did the gas push back with only 1,000 newtons on the return? Because it had been cooled. A cooler gas pushes less hard. Think what happens without cooling. The gas stays hot. It pushes back with the full 3,000 newtons all the way. The return costs 150 joules, exactly what the push out gave. The net work is nothing, and the loop is squashed flat. So an engine needs two places. It needs a hot place, to heat the gas so that it pushes hard on the way out. It also needs a cold place, to take heat from the gas so that the return is cheap. The heat given to the cold place does no work. Every engine has to throw that heat away.
 - e.g. A car's cold place is the air. Heat leaves through the hot exhaust pipe and through the radiator at the front.
-- e.g. A power station by the sea, as at Kudankulam or Ennore, takes in sea water as its cold place. It sends the water back a few degrees hotter.
+- e.g. A power station by the sea, as at Kudankulam in Tamil Nadu, takes in sea water as its cold place. It sends the water back a few degrees hotter.
 - e.g. The tall, wide towers at many power stations are cooling towers. The white cloud above them is water mist, carrying thrown-away heat.
 ### In a steam engine the boiler is the hot place and the condenser is the cold place · *defined*
 **Definition:** A steam engine boils water in a boiler and lets the steam push a piston. The used steam is then cooled back to water in a separate cold chamber called a condenser. Cooling it there is what makes the return stroke cheap.
@@ -147,7 +147,7 @@ An engine that runs very slowly wastes little, and delivers almost nothing each 
 **Definition:** Over about three centuries, engineers have raised the share of heat that engines turn into work, mostly by making the hot place hotter. Every engine remains below the limit for its own two temperatures.
 
 The history of engines can be read as a climb in share. Newcomen's mine pump of 1712 turned about 1 joule of every 100 into work. Watt's engines reached about 3. A steam locomotive managed about 7. Then came engines that burn fuel inside the cylinder, where the gas gets far hotter than steam in a boiler. A petrol car turns about 25 to 30 of every 100 into work. A diesel lorry reaches about 40, and the huge diesel engines of cargo ships about 50. A modern coal power station gives about 40. The record belongs to power stations that burn gas and then use the hot exhaust a second time. They reach about 60. At each stage, engineers made the hot place hotter or cut down the leaks and the rubbing.
-- e.g. The Fairy Queen, a steam locomotive built in Leeds in 1855, is kept at the rail museum in Delhi and has been run for visitors. An engine of that kind used about 7 of every 100 joules.
+- e.g. The Fairy Queen is a steam locomotive built in Leeds in 1855. It has been kept at the rail museum in Delhi and at the steam shed in Rewari, and has been run for visitors. An engine of that kind used about 7 of every 100 joules.
 - e.g. The Nilgiri Mountain Railway, opened between 1899 and 1908, still climbs to Ooty with steam on its steepest part. It is a World Heritage railway.
 - e.g. An electric motor is not a heat engine, so this limit does not apply to it. The Class 4 lesson tells where the heat is thrown away for an electric vehicle.
 ### Engines differ in where the heat comes from, and all obey the same rule: Stirling's sealed air, Otto's four strokes, Diesel's squeeze · *defined*

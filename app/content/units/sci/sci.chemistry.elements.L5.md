@@ -256,8 +256,8 @@ People asked what the world is made of long before anyone knew of atoms. Indian 
 - **The rules of electrons have fully explained the periodic table.** (Paul Dirac in 1929, and philosophers of chemistry such as Eric Scerri who disagree; *debated*)  
   For: Dirac wrote that the laws needed for the whole of chemistry were known. The only trouble, he said, was that the sums were too hard to solve exactly. The row lengths of the table do follow from the sets of electron places.  
   Against: Scerri and others point out that the order in which the sets fill can be shown only by rough sums. For example, a set of 2 in the fourth shell fills before the set of 10 in the third. Nobody has derived that order exactly. They say the table is explained in outline, and not in every detail.
-- **The periodic table must end at about element 170, because heavier atoms cannot exist.** (Physicists who have done the sums for very heavy atoms, from a first rough answer of 137 to later answers near 173; *debated*)  
-  For: Past roughly 173 protons, the innermost electron would be pulled so hard that new particles would appear out of empty space. The atom would become a different kind of thing.  
+- **The periodic table must end at about element 170, because heavier atoms cannot exist.** (Physicists who have done the sums for very heavy atoms, from a first rough answer of 137 to later answers of about 170; *debated*)  
+  For: Past roughly 170 protons, the innermost electron would be pulled so hard that new particles would appear out of empty space. The atom would become a different kind of thing.  
   Against: A centre with that many protons would fall apart long before then. So the end of the table may be set by the centre of the atom, and not by its electrons. Nobody has made even element 119, and the sums disagree about where the limit lies.
 
 ## Roots

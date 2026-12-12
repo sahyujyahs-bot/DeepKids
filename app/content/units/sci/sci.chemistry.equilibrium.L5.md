@@ -71,7 +71,7 @@ You can build a balance from water. Stand two tumblers side by side, A full and 
 In the tumblers you can see your own hands moving the water. In a real reaction nobody can see the molecules. So how do we know a settled reaction is still running? Chemists use marked atoms. Some atoms of an element are slightly heavier than the usual kind, or give out faint rays. Instruments can pick them out, and they react in the same way as ordinary atoms. Let a reaction settle. Then add a tiny amount of one substance made with marked atoms. The total amounts do not change. But after a while the marked atoms are found in the substances on both sides. They can only have got there by being carried forwards and backwards. So both directions are still running.
 - e.g. Put a drop of ink in tumbler A after the levels have settled. Keep doing rounds. The levels stay put, and the colour spreads into B.
 - e.g. Drop a salt crystal made with marked sodium atoms into salt water that can dissolve no more. Marked atoms soon appear in the water, though the amount of solid stays the same.
-- e.g. George de Hevesy, a Hungarian chemist, developed the use of marked atoms from 1913. He received the Nobel Prize in Chemistry in 1943.
+- e.g. George de Hevesy, a Hungarian chemist, developed the use of marked atoms from about 1913 CE. He received the Nobel Prize in Chemistry in 1943 CE.
 ### Where a reaction settles is its own fact, and it is rarely halfway · *defined*
 **Definition:** Each reversible reaction, at a given temperature, settles at its own point. Chemists write that point as a number, called the equilibrium constant. It does not depend on which side you start from.
 
@@ -173,7 +173,7 @@ Not every steady thing is at balance. Fill a bucket with a small hole from a run
 **Definition:** Le Chatelier's rule is a short guide in words. It gives the right direction for most pushes. In some cases its usual wording is unclear or points the wrong way, and only the sums with rates and amounts give the answer.
 
 A rule in words is quick to use, and words can mislead. Le Chatelier's rule gives the right answer for adding and removing substances. For heating and squeezing, the usual wording is harder to apply. What counts as 'undoing' a squeeze? Students often predict the shift backwards. Chemists have also found cases where the plain wording points the wrong way. One happens when a gas is added to a mixture that is free to swell. The full answer always comes from the sums with rates and amounts, which never fail. So some teachers say the rule should be dropped from school. Others say that a quick guide which is nearly always right is worth keeping, with a warning. Both sides agree about the chemistry. They disagree about teaching.
-- e.g. Le Chatelier himself reworded his rule more than once after 1884.
+- e.g. By the usual account, Le Chatelier himself reworded his rule after 1884 CE.
 - e.g. In the tumblers you never need the rule. You can always ask which straw is carrying more, and the answer follows.
 - e.g. A weather saying such as 'red sky at night' is a quick guide too: often right, and no replacement for measuring.
 - **Teachers and writers on chemistry who want the rule dropped:** The wording differs from book to book, and it leads students to wrong predictions for heating and squeezing. They would teach the two rates and the settling number directly.

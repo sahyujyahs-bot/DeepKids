@@ -83,7 +83,7 @@ Magnets and steel are not the only things that move a compass. Join a cell, a sm
 - e.g. A doorbell, a fan motor and a loudspeaker each have a coil that becomes a magnet when current flows.
 - e.g. Safety: always keep a torch bulb in the loop, and use one AA cell. A wire joined straight across a cell gets hot.
 - **Hans Christian Ørsted, a Danish scientist, in 1820:** He saw a compass needle move when a current was switched on in a wire near it. It was the first clear sign that electricity and magnetism are linked.
-- **William Sturgeon in England in 1825, and Joseph Henry in the United States soon after:** Sturgeon wound wire round a piece of iron and made the first electromagnet. Henry wound many more turns and made electromagnets that could lift heavy loads.
+- **William Sturgeon in England about 1825, and Joseph Henry in the United States soon after:** Sturgeon wound wire round a piece of iron and made the first electromagnet. Henry wound many more turns and made electromagnets that could lift heavy loads.
 ### Put a coil's field across the Earth's field, and the needle settles in between: this turns a compass into a measuring tool · *defined*
 **Definition:** When two fields point at right angles, a compass needle settles at an angle between them. The angle shows how the strength of one field compares with the other.
 

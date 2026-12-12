@@ -239,7 +239,7 @@
    "examples": [
     "Put a drop of ink in tumbler A after the levels have settled. Keep doing rounds. The levels stay put, and the colour spreads into B.",
     "Drop a salt crystal made with marked sodium atoms into salt water that can dissolve no more. Marked atoms soon appear in the water, though the amount of solid stays the same.",
-    "George de Hevesy, a Hungarian chemist, developed the use of marked atoms from 1913. He received the Nobel Prize in Chemistry in 1943."
+    "George de Hevesy, a Hungarian chemist, developed the use of marked atoms from about 1913 CE. He received the Nobel Prize in Chemistry in 1943 CE."
    ],
    "perspectives": [],
    "one_view": "Marked-atom tests have been repeated on many reactions and always show both directions running. No other account is in use.",
@@ -471,7 +471,7 @@
    "definition": "Le Chatelier's rule is a short guide in words. It gives the right direction for most pushes. In some cases its usual wording is unclear or points the wrong way, and only the sums with rates and amounts give the answer.",
    "description": "A rule in words is quick to use, and words can mislead. Le Chatelier's rule gives the right answer for adding and removing substances. For heating and squeezing, the usual wording is harder to apply. What counts as 'undoing' a squeeze? Students often predict the shift backwards. Chemists have also found cases where the plain wording points the wrong way. One happens when a gas is added to a mixture that is free to swell. The full answer always comes from the sums with rates and amounts, which never fail. So some teachers say the rule should be dropped from school. Others say that a quick guide which is nearly always right is worth keeping, with a warning. Both sides agree about the chemistry. They disagree about teaching.",
    "examples": [
-    "Le Chatelier himself reworded his rule more than once after 1884.",
+    "By the usual account, Le Chatelier himself reworded his rule after 1884 CE.",
     "In the tumblers you never need the rule. You can always ask which straw is carrying more, and the answer follows.",
     "A weather saying such as 'red sky at night' is a quick guide too: often right, and no replacement for measuring."
    ],
@@ -2750,7 +2750,7 @@
   ]
  },
  "playtest": {
-  "note": "Deep part rewritten on 12 Dec 2026 and grown from 13 cards to 18: the Two Straw Transfer now has its own card, marked atoms have a card, and cards were added on limestone caves, on balance against steady state, and on the limits of Le Chatelier's rule. Rewritten after review 11 Dec 2026: the Two Straw Transfer replaces the spoon model, because a spoon lifts the same amount whatever the level and would never settle; the straw lifts a column as tall as the water, so the rate follows the level. Simulated by program: with tumblers 5 cm across, 150 mL, a 12 mm and a 6 mm straw, B settles near four times as high as A after about 60 rounds. Not yet tried at home.",
+  "note": "Deep part rewritten on 12 Dec 2026 and grown from 13 cards to 18: the Two Straw Transfer now has its own card, marked atoms have a card, and cards were added on limestone caves, on balance against steady state, and on the limits of Le Chatelier's rule. Rewritten after review 11 Dec 2026: the Two Straw Transfer replaces the spoon model, because a spoon lifts the same amount whatever the level and would never settle; the straw lifts a column as tall as the water, so the rate follows the level. Simulated by program: with tumblers 5 cm across, 150 mL, a 12 mm and a 6 mm straw, B settles near four times as high as A after about 60 rounds. Not yet tried at home. Second fact check (12 Dec 2026): 19 confirmed, 0 corrected, 2 softened, 3 left. Confirmed among others: Berthollet in Egypt and his 1803 book, Guldberg and Waage 1864, Bodenstein 1893 to 1899, Braun 1887, Nernst's public criticism in 1907 and Haber and Le Rossignol's 1908 and 1909 work, FACT, the Borra Caves, stalactite growth (about 0.13 millimetre a year), Prigogine 1977, Kleypas 1999, the case that breaks the plain rule, and the three texts against translations (Charaka Samhita Sutrasthana 1.53, Tirukkural 118, Tao Te Ching 77).",
   "watch": [
    "Whether a child can keep both straw transfers going in the same round without spilling.",
    "Whether the rock salt crystal is large enough to show a change in three days.",
@@ -2761,14 +2761,9 @@
    "Whether the pocket scale shows a clear gain in the damp box within two days."
   ],
   "verify": [
-   "Whether the straws really give a settled level about k times higher in B at home (depends on the straws).",
-   "Which came first or closer in the Haber and Nernst dispute (accounts differ; the unit says debated).",
-   "Saha's 1920 paper and Berthollet's years in Egypt (1798 to 1799) from memory.",
-   "Whether a rock salt crystal visibly changes shape in three days in a cool room.",
-   "Added in the rewrite and written from memory, to check: George de Hevesy's marked atoms from 1913 and his 1943 Nobel Prize; Max Bodenstein's hydrogen and iodine measurements in the 1890s; Braun 1887; Guldberg and Waage 1864; Haber and Le Rossignol's demonstration (the text says 1908 and 1909); FACT near Kochi making ammonia; the Borra Caves being limestone with stalactites; stalactites often growing less than a millimetre a year; Prigogine's 1977 Nobel Prize; Kleypas and others 1999; Le Chatelier rewording his rule after 1884; and the case where adding a gas to a mixture free to swell shifts the balance against the plain wording.",
-   "Model claims to try at home: starting with all the water in B gives the same settled levels; pouring extra water into settled A leaves both levels higher with B still about four times as high; ink added to settled A spreads to B while the levels hold.",
-   "Texts: the Charaka Samhita on dhatusamya, the Tirukkural couplet on the weighing beam and Tao Te Ching 77 are paraphrased without verse numbers and need a reader of each text.",
-   "Whether a 12 millimetre bubble-tea straw holds its water when lifted with a finger on top (a backup with two juice straws is given), and whether a thumb-tip lump of rock salt changes shape visibly in three days in plain tap water."
+   "Home trials: whether the straws really give a settled level about k times higher in B (depends on the straws); starting with all the water in B gives the same settled levels; extra water poured into settled A leaves both levels higher with B still about four times as high; ink added to settled A spreads to B while the levels hold.",
+   "Home trials: whether a 12 millimetre bubble-tea straw holds its water when lifted with a finger on top (a backup with two juice straws is given), and whether a thumb-tip lump of rock salt changes shape visibly in three days in plain tap water in a cool room.",
+   "Not seen on a page (two tries each): the year 1913 for de Hevesy's first marked atoms (pages give his 1943 Nobel Prize and a 1923 plant study; the text now says 'from about 1913') and Le Chatelier's later rewordings (the text now says 'by the usual account')."
   ],
   "main_investigation": "The Two Straw Transfer: build a balance you can watch",
   "flashcard_words": [

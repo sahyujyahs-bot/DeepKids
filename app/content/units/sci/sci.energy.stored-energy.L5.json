@@ -499,7 +499,7 @@
   },
   {
    "text": "The energy that comes out of a fall does not depend on the path, to within the tiny amount taken by rubbing.",
-   "evidence": "Clockmakers have relied on this for more than three centuries. A pendulum clock keeps time because the bob gets back, at every swing, the energy of movement it had before. Careful pendulums swinging in jars with the air pumped out lose so little that they swing for days."
+   "evidence": "Clockmakers have relied on this for more than three centuries. A pendulum clock keeps time because the bob gets back, at every swing, the energy of movement it had before. Careful pendulums swinging in jars with the air pumped out lose so little that they keep swinging for a very long time."
   }
  ],
  "challenging": [
@@ -724,27 +724,13 @@
   ]
  },
  "playtest": {
-  "note": "All sums were checked by calculation. No home test has been run by a family yet. The Nail Pendulum needs a thread about 50 centimetres long, a small heavy bob, and a pencil held out sideways, with a ruler taped on the wall for the height. Never use a real nail or any sharp thing. Keep the pencil's place no more than about 28 centimetres under the pivot, because a shorter thread than the release height makes the thread go slack. Boulders, hills, flasks of fuel and any real lightning are described, never tried. Review and fact check 11 Dec 2026: answer keys rechecked by hand and by program, quiz positions respread by hand, numbers recomputed; claims that could not be confirmed were softened or removed. Second fact check (11 Dec 2026): 6 confirmed, 0 corrected, 1 softened, 6 left. Deep parts rewritten for reading flow on 12 Dec 2026: energy, the newton and the joule are explained before the sums use them, one idea a card, 23 cards. The example of a phone charger sparking was removed (mains, and not supported). A third challenging view and two open questions were added. Review 12 Dec 2026 (Sonnet): pointer to a rubber-band test in another lesson removed; 'in step with' replaced; lightning figure widened; counterweight rice added to the project list.",
+  "note": "All sums were checked by calculation. No home test has been run by a family yet. The Nail Pendulum needs a thread about 50 centimetres long, a small heavy bob, and a pencil held out sideways, with a ruler taped on the wall for the height. Never use a real nail or any sharp thing. Keep the pencil's place no more than about 28 centimetres under the pivot, because a shorter thread than the release height makes the thread go slack. Boulders, hills, flasks of fuel and any real lightning are described, never tried. Review and fact check 11 Dec 2026: answer keys rechecked by hand and by program, quiz positions respread by hand, numbers recomputed; claims that could not be confirmed were softened or removed. Second fact check (11 Dec 2026): 6 confirmed, 0 corrected, 1 softened, 6 left. Deep parts rewritten for reading flow on 12 Dec 2026: energy, the newton and the joule are explained before the sums use them, one idea a card, 23 cards. The example of a phone charger sparking was removed (mains, and not supported). A third challenging view and two open questions were added. Review 12 Dec 2026 (Sonnet): pointer to a rubber-band test in another lesson removed; 'in step with' replaced; lightning figure widened; counterweight rice added to the project list. Second fact check (12 Dec 2026): 14 confirmed, 0 corrected, 1 softened, 4 left.",
   "main_investigation": "The Nail Pendulum: a bob of three steel nuts or a small steel washer stack hangs from a doorframe or the edge of a shelf on 50 centimetres of thread. A strip of tape on the wall marks a release height 15 centimetres above the lowest point. The bob is let go, and a pencil held out sideways, either 15 or 25 centimetres below the pivot, catches the thread. The bob should rise to within about 1 to 3 centimetres of the release height on the other side, whichever pencil place is used. As a contrast, the child drags a book along a straight and a wiggly path with a rubber band or a newton scale and compares the pull. If the bob falls well short, the thread may be rubbing, or the bob may be too light. A heavier bob and a thinner thread are the backup.",
   "verify": [
    "Home trial of the Nail Pendulum (rise within about 1 to 3 centimetres of the release height) and the marble ramps.",
-   "Krishna's Butter Ball weight: sources give about 250 tonnes but as an estimate, never measured; the text says 'said to weigh about'.",
-   "Catalase speed: one source read says 'millions per second'; the 'up to tens of millions' figure (about 40 million) was not re-sourced here.",
-   "Lightning energy: Wikipedia gives a range of about 200 million to 7 billion joules per flash, about 1 billion for a typical negative strike; the text now says 'hundreds of millions to billions'.",
    "Wording of Chandogya Upanishad 6.12, Heraclitus fragment 51 and Tao Te Ching 40: needs a reader of the text.",
-   "Mayer's later illness and Leibniz's dates: standard history, not re-fetched.",
-   "Which day of Galileo's Two New Sciences holds the pendulum and the nail (the old source line said the first day; it is usually placed in the third day), so the day is no longer named.",
-   "Christiaan Huygens's rule that the centre of a set of weights cannot rise above its starting height (1650s to 1670s).",
-   "Émilie du Châtelet's use of the clay experiments (done by Willem 's Gravesande): a ball with twice the speed sinks four times as deep.",
-   "Flea: about 2 millimetres long, jump of about 100 times body length, leg straightening in about a thousandth of a second, and Bennet-Clark's 1967 analysis.",
-   "Kangaroo and human heel tendons returning energy at each step, grasshopper knee springs, and resilin in dragonfly wing hinges.",
-   "Marie-Anne Paulze Lavoisier's part in the oxygen work (drawings, records, translations) and Georg Stahl's phlogiston account.",
-   "Eyring and Polanyi's 1935 account of the top of the hill, and the lifetime of that arrangement (less than a millionth of a millionth of a second).",
-   "ATP found in 1929 by Lohmann and by Fiske and Subbarow, Subbarow's birthplace (Bhimavaram), Lipmann's 1941 proposal, each ATP recharged about a thousand times a day, and Jennifer Moyle's work with Mitchell.",
-   "Thundercloud charging by collisions of ice and soft hail, and the open question of how a flash starts.",
-   "Luna 1 (1959) as the first made object to leave the Earth for good, and pendulums in pumped-out jars swinging for days.",
-   "Thomas Young's 1807 account of a stiffness number for each material, and Franklin's lightning proposal of about 1750.",
-   "Saliva's enzyme making chewed idli taste faintly sweet within a minute: a home check is needed."
+   "Saliva's enzyme making chewed idli taste faintly sweet within a minute: a home check is needed.",
+   "How long a pendulum swings in a pumped-out jar (the text said 'for days'): not checked against a source, so the text now says 'a very long time'."
   ],
   "flashcard_words": [
    "energy",

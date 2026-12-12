@@ -1,0 +1,18 @@
+{
+ "unit": "sci.states.phase-maps.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Home trial of the Cold Boil Test and the Drying Cloth: bubbles seen, and gram losses, depend on the syringe seal and the freezer.",
+    "Wording of Chandogya Upanishad 6.1.4, Tao Te Ching 78 and Dhammapada 277, and the accounts of Aristotle's elements and the five phases: needs a reader of the text."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 13 confirmed, 0 corrected, 0 softened, 2 left."
+  }
+ ]
+}

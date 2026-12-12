@@ -1,0 +1,21 @@
+{
+ "unit": "sci.making-things.design-and-build.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Verses: Chandogya Upanishad 6.12, Bhagavad Gita 15.1, Tao Te Ching 76 (needs a reader of the text).",
+    "Home trial of e1 (lift readings) and e2 (tube loads) is still needed.",
+    "The rice tube: 100 grams of rice in the bottom of the plain tube, closed with a card circle, balance point about 2.5 centimetres up, tipping at about 53 degrees (3.35 divided by 2.5). A home trial is needed, because the rice shifts as the tube tilts (the text now says so).",
+    "The four-feet stand: 14.7 centimetres across, balance point about 13 centimetres up, about 30 degrees with no load.",
+    "For most A4 copier paper the grain runs along the long side (long-grain): check on the paper actually used, with the tear test."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 11 confirmed, 0 corrected, 0 softened, 5 left."
+  }
+ ]
+}

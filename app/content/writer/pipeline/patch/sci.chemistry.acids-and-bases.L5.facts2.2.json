@@ -1,0 +1,36 @@
+{
+ "unit": "sci.chemistry.acids-and-bases.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.2.perspectives.0.who",
+   "value": "The Sushruta Samhita, an Indian medical text composed over many centuries, with scholars' dates for its oldest layers running from about 600 BCE to the last centuries BCE"
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.perspectives.1.who",
+   "value": "Manfred Eigen and Georg Zundel, 1950s and 1960s CE"
+  },
+  {
+   "op": "set",
+   "path": "explanations.21.description",
+   "value": "How strong can an acid be? Far stronger than anything in a kitchen or a school. A superacid is an acid stronger than pure sulphuric acid. In the 1960s CE chemists mixed two very strong substances and made one. George Olah, a Hungarian-born chemist in the United States, worked with it. The story goes that at a party in his laboratory in 1966 CE a candle was dropped into it and dissolved, so the mixture was named magic acid. Olah used superacids to study forms of carbon molecules that last only a split second in water. He received the Nobel Prize in Chemistry in 1994. The strongest known superacid is more than a million million times stronger than pure sulphuric acid. Such acids are made and kept only by trained chemists, in special containers."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The Drop Count numbers are reasoned and not tested. Cup A about 3 to 15 drops, cup B about 30 to 150 and cup C about 70 to 200 come from sums; the text says only the ratio between the cups is to be trusted. Try it with a real lemon, straw and tap water before relying on any count.",
+    "Colours not tried at home: the clear blue-green, purple and pink sequence of cold-brewed cabbage water, turmeric with baking soda (faint), tea turning paler with lemon, butterfly pea tea, and the effect of hard tap water on cup A.",
+    "Not seen on a page after three tries: Boyle's violet syrup turning red in acid and green in alkali (pages confirm only his 1664 book on colours). Curd at about pH 4 is a usual figure and was not seen on a page; the card calls its values rough.",
+    "A person should still read the IPCC AR6 chapter 5 for the exact wording on shell and coral builders and for total alkalinity.",
+    "Chandogya Upanishad 5.1: a page confirms the quarrel of the faculties, each leaving in turn, and breath as chief; the horse and pegs image was not on that page and needs a reader of the text."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check after the rewrite (12 Dec 2026): 22 confirmed, 2 corrected, 1 softened, 5 left. Confirmed among others: Sørensen 1909, neutral at about 6.1 in water at 100 degrees, Kohlrausch and Heydweiller 1894, Good 1966, Descroizilles 1791, the kshara chapter of the Sushruta Samhita (Sutrasthana 11), the papers of Brooks and Robergs, Sowa Rigpa's three forces. Corrected: magic acid was first made by other chemists and named in Olah's laboratory after a party in 1966; Eigen's and Zundel's pictures date from the 1950s and 1960s. Softened: the dating of the Sushruta Samhita."
+  }
+ ]
+}

@@ -191,7 +191,7 @@
     "From the side or from above, the belly lights cannot be seen at all."
    ],
    "perspectives": [],
-   "one_view": "Counter-illumination has been measured in tanks and in the sea in several kinds of fish and squid, and is accepted. It was first proposed in the early 1900s and tested from the 1960s.",
+   "one_view": "Counter-illumination has been measured in tanks and in the sea in several kinds of fish and squid, and is accepted. It was first proposed in the early 1900s and tested later in that century.",
    "art": "Two fish seen from below against a dim blue glow from the surface: one a dark outline, the other with belly lights switched on and almost invisible.",
    "context": "This card gives a second tested use of living light: hiding a shadow."
   },
@@ -286,7 +286,7 @@
    "description": "A gene that makes a worm's cells glow can make a whole animal glow. About 1999 scientists in Singapore gave zebrafish a gene for a fluorescent protein. They hoped to breed fish that would light up in polluted water. From 2003 such fish were sold as pets in the United States. These fish do not glow in the dark. They fluoresce, so they shine only under a blue or ultraviolet lamp. Plants came later. Scientists found that glowing fungi make their light from a substance that plants also contain. In 2020 a team put the fungus's genes into tobacco plants. The plants gave a faint green light of their own, day and night. In 2024 a petunia made this way went on sale in the United States.",
    "examples": [
     "The pet fish are fluorescent, and need a lamp. The petunia is bioluminescent, and needs none. The lamp-off test tells them apart.",
-    "The European Union, Canada and Australia do not allow the sale of the fluorescent pet fish.",
+    "The European Union does not allow the sale of the fluorescent pet fish.",
     "The same methods are used to make medicines such as insulin, and that use is argued about much less."
    ],
    "perspectives": [
@@ -766,7 +766,7 @@
    "Shimomura, 'Discovery of green fluorescent protein', Journal of Microscopy, 2005 and Nobel lecture 2008",
    "Chalfie and others, 'Green fluorescent protein as a marker for gene expression', Science, 1994",
    "Sparks and others, 'The covert world of fish biofluorescence', PLOS ONE, 2014",
-   "Arnold, Owens and Goldizen, 'Fluorescent signaling in parrots', Science, 2002",
+   "Arnold, Owens and Marshall, 'Fluorescent signaling in parrots', Science, 2002",
    "Douglas and others, work on red light in the deep-sea dragonfish Malacosteus, Nature, 1998",
    "Oliveira and others, 'Circadian control sheds light on fungal bioluminescence', Current Biology, 2015",
    "Kotlobay and others, 'Genetically encodable bioluminescent system from fungi', PNAS, 2018",
@@ -787,35 +787,15 @@
   ]
  },
  "playtest": {
-  "note": "Deep part rewritten 12 Dec 2026 for reading order and clarity: the lesson now begins with wavelength and energy, then fluorescence, the reason for the colour shift, phosphorescence and bioluminescence as separate cards, and only then the lamp-off test. Cards were added on how living chemistry makes light, who glows, and three tested reasons for glowing (mates, hiding a shadow, partner bacteria that glow when crowded), which the curriculum asks for. Written on paper and not yet tried by a person. The investigation uses only a phone screen as the light source, in a dim room, and no ultraviolet lamp. Nobody looks at the Sun. Nobody collects fireflies, jellyfish, plankton or fungi. Glow stickers are safe to touch and are kept from small children. The pet zebrafish are described as fluorescent: they do not glow in the dark. The radium case is described as settled in 1928, not won. Glowing pets and plants are presented for discussion and the lesson takes no side. No animal, plankton, fungus or bacterium is given human feelings or speech, and 'burglar alarm' is marked as a researcher's comparison. Earlier fact checks (11 Dec 2026) confirmed the Prasher account and the 2019 milky sea figures. New facts added in this rewrite are listed in verify. Review 12 Dec 2026 (Sonnet): the invented local word 'kavaru' removed from the story; Meghalaya fungus (2020, locals used the mushrooms as torches) and the deep-sea three-quarters figure (240 dives, over 350,000 animals) confirmed from news and the paper's abstract; the Anamalai firefly claim, the 17-year figure and wording about Prasher softened; the game and keys checked.",
+  "note": "Deep part rewritten 12 Dec 2026 for reading order and clarity: the lesson now begins with wavelength and energy, then fluorescence, the reason for the colour shift, phosphorescence and bioluminescence as separate cards, and only then the lamp-off test. Cards were added on how living chemistry makes light, who glows, and three tested reasons for glowing (mates, hiding a shadow, partner bacteria that glow when crowded), which the curriculum asks for. Written on paper and not yet tried by a person. The investigation uses only a phone screen as the light source, in a dim room, and no ultraviolet lamp. Nobody looks at the Sun. Nobody collects fireflies, jellyfish, plankton or fungi. Glow stickers are safe to touch and are kept from small children. The pet zebrafish are described as fluorescent: they do not glow in the dark. The radium case is described as settled in 1928, not won. Glowing pets and plants are presented for discussion and the lesson takes no side. No animal, plankton, fungus or bacterium is given human feelings or speech, and 'burglar alarm' is marked as a researcher's comparison. Earlier fact checks (11 Dec 2026) confirmed the Prasher account and the 2019 milky sea figures. New facts added in this rewrite are listed in verify. Review 12 Dec 2026 (Sonnet): the invented local word 'kavaru' removed from the story; Meghalaya fungus (2020, locals used the mushrooms as torches) and the deep-sea three-quarters figure (240 dives, over 350,000 animals) confirmed from news and the paper's abstract; the Anamalai firefly claim, the 17-year figure and wording about Prasher softened; the game and keys checked. Second fact check (12 Dec 2026): 19 confirmed, 1 corrected, 2 softened, 6 left.",
   "main_investigation": "Three Kinds of Glow. In a dim room the child sets a phone screen to plain blue, then plain green, then plain red. Under each colour in turn the child holds a line drawn with a yellow highlighter on white paper, a line of ordinary yellow crayon, and a glow sticker that has been under a lamp for five minutes. Before each one the child guesses whether it will glow, and why. Then the child switches the screen off and counts the seconds for which each glow can still be seen, three times each. The child records which screen colour gave the strongest glow on the highlighter and what colour the glow was. Last, the child sorts the glows by the lamp-off test and says where a firefly would belong. Expected: the highlighter glows yellow-green under blue, weakly under green and not under red, and goes dark the instant the screen is off. The crayon does not glow. The sticker keeps glowing and fades over minutes. Backup: if the screen is too dim, use a torch with blue cellophane over the lens and give the eyes five minutes to adjust. If the highlighter is pink or orange, change to yellow, which is the most reliable.",
   "verify": [
-   "Fluorescence lifetime about a billionth of a second; phosphorescence lasting seconds to hours: standard physics, not sourced.",
-   "Glowing zebrafish sold in the United States from the early 2000s (softened); legal status in different countries; the 2018 fungal pathway paper; the 2020 glowing tobacco paper; the glowing petunia on sale in 2024: not re-fetched.",
-   "Optical brighteners in detergents and paper; neel as a historic blue rinse; chlorophyll fluorescence about one to two per cent and satellite readings since about 2011.",
-   "Scorpions, flying squirrels (2019 study), platypus (2020 study), corals, sharks and more than a hundred fluorescent fish species; budgerigar study of 2002: studies named from memory, not re-fetched.",
-   "Burglar alarm experiments with copepods; detaching glowing arm tips of squid; vampire squid mucus; glowing shrimp spit; dragonfish red light and the 1998 study of a chlorophyll-derived pigment in the eye: not re-fetched.",
-   "Brazil fungus experiment 2015 (Stevani); glowing fungi in Meghalaya and the Konkan: reported in news and journals, re-check.",
-   "Milky sea of 1985 with glowing bacteria on algae: not re-fetched (the 2019 Java sea of about 100,000 square kilometres lasting about 45 nights is in the news record and NASA).",
    "Aristotle, On the Soul, book 2, chapter 7; Che Yin story of the 4th century CE; te lapa in the Pacific; fishing families' use of the glow ('some say'): needs a reader of the text.",
-   "Bologna stone about 1602 and Vincenzo Casciarolo: standard history, not re-fetched. Boyle 1668 on glowing wood and air; Stokes 1852 and the naming of fluorescence: not re-fetched.",
    "Brihadaranyaka Upanishad 4.3, Dhammapada 387 and Suhrawardi's Hikmat al-Ishraq: paraphrase, no quoted wording: needs a reader of the text.",
    "Home trial still needed: highlighter, crayon and glow sticker under blue, green and red phone light; a phone screen may charge the sticker only weakly, so keep the 60 second backup",
-   "New in the 12 Dec rewrite, from memory of standard references and needing a check: quinine from cinchona bark glowing blue in sunlight; two-photon exception to the Stokes shift; Dubois 1885 and the names luciferin and luciferase; firefly light yield 'roughly four in ten'; firefly luciferase used to detect living germs.",
-   "About three-quarters of more than 350,000 animals counted in film of 240 dives off California could make light (Martini and Haddock 2017, abstract read); living light arose 'dozens of times, one recent count more than 90' (Lau and Oakley 2021); 'about a hundred kinds' of glowing fungi; no flowering plant, bird or mammal makes light; few light-makers in fresh water.",
-   "Fireflies: Lloyd's penlight work and the females who copy other kinds' replies; larvae glow as a warning; synchronous displays in Maharashtra before the monsoon; visitor limits at some firefly-watching places; firefly decline causes (Lewis and others 2020).",
-   "Counter-illumination: lanternfish as perhaps the most numerous animals with backbones; small sharks with an unlit throat band; squid tank tests; 'first proposed in the early 1900s and tested from the 1960s'.",
-   "Bobtail squid: thumb length, expels most bacteria each dawn, hatchlings take in the right bacteria within hours; Nealson and Hastings 1970; McFall-Ngai and Ruby; female anglerfish lure bacteria.",
-   "Shimomura: 'hundreds of thousands' of jellyfish, GFP described 1962, jellyfish later scarce at the pier; Chalfie 1994 'six nerve cells'; Ghia Euskirchen first made bacteria glow; Chalfie and Tsien paid for Prasher's journey; what the two winners said about Prasher (now phrased loosely).",
-   "Fluorescent zebrafish made in Singapore about 1999 for pollution sensing, sold in the United States from 2003, not allowed in the European Union, Canada and Australia; glowing tobacco 2020; glowing petunia on sale 2024.",
-   "Flying squirrels 2019, platypus 2020, 'more than 180 kinds' of fluorescent fish (Sparks and others 2014), sea light below about 30 metres mostly blue; Arnold, Owens and Marshall 2002 (author list corrected from the earlier version: check); yellow eye filters in fluorescent fish; scorpion light-detection idea with mixed results.",
-   "Dragonfish red organ: blue-green chemical light shifted by a fluorescent layer and filter; Douglas and Partridge 1998.",
-   "Stevani 2015: beetles, flies and ants on lamp models; Meghalaya glowing mushroom (Phytotaxa, 2020; local people used the mushrooms as natural torches, confirmed by news reports); glowing fungi in the Western Ghats in the monsoon.",
-   "Milky sea: 1985 sample in the Arabian Sea; sailing boat crew of 2019 confirming the glow and saying it came from below the surface.",
-   "Rees and others 1998 summary; Kalidasa, Kumarasambhava canto 1, herbs like lamps without oil (needs a reader of the text); te lapa and David Lewis; Aristotle's list.",
-   "Radium: five women in the 1928 settlement, Harrison Martland's tests, settlement terms.",
-   "Agreed list: Noctiluca blooms in the Arabian Sea increasing since the early 2000s and the link to low oxygen (Gomes and others 2014).",
-   "Sea sparkle places: beaches near Chennai, Udupi and Mumbai, and Kumbalangi near Kochi. The story no longer uses a local word for the glow."
+   "Kalidasa, Kumarasambhava canto 1, herbs like lamps without oil: needs a reader of the text.",
+   "Fluorescent pet fish outside the European Union: the ban in the European Union is confirmed; Canada and Australia were not confirmed (Canada is believed to have allowed some kinds since about 2018), so the text now names only the European Union. Needs a current source.",
+   "Counter-illumination 'tested from the 1960s': the decade of the first tank tests was not found, so the text now says 'later in that century'."
   ],
   "flashcard_words": [
    "wavelength",

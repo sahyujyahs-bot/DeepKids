@@ -170,7 +170,7 @@ For thirty years GFP was a curiosity. Then it changed biology. Inside every cell
 
 A gene that makes a worm's cells glow can make a whole animal glow. About 1999 scientists in Singapore gave zebrafish a gene for a fluorescent protein. They hoped to breed fish that would light up in polluted water. From 2003 such fish were sold as pets in the United States. These fish do not glow in the dark. They fluoresce, so they shine only under a blue or ultraviolet lamp. Plants came later. Scientists found that glowing fungi make their light from a substance that plants also contain. In 2020 a team put the fungus's genes into tobacco plants. The plants gave a faint green light of their own, day and night. In 2024 a petunia made this way went on sale in the United States.
 - e.g. The pet fish are fluorescent, and need a lamp. The petunia is bioluminescent, and needs none. The lamp-off test tells them apart.
-- e.g. The European Union, Canada and Australia do not allow the sale of the fluorescent pet fish.
+- e.g. The European Union does not allow the sale of the fluorescent pet fish.
 - e.g. The same methods are used to make medicines such as insulin, and that use is argued about much less.
 - **The companies and scientists who make glowing pets and plants:** They say the change is one small addition, that the animals and plants are healthy, and that people who enjoy them become curious about science.
 - **Some animal welfare and environmental groups:** They say a living being should not be changed to serve as an ornament. They also ask what happens when such fish or plants get into rivers and gardens.
@@ -804,7 +804,7 @@ Follow the Light (sci.light.L5): Topic-level song
 - Shimomura, 'Discovery of green fluorescent protein', Journal of Microscopy, 2005 and Nobel lecture 2008
 - Chalfie and others, 'Green fluorescent protein as a marker for gene expression', Science, 1994
 - Sparks and others, 'The covert world of fish biofluorescence', PLOS ONE, 2014
-- Arnold, Owens and Goldizen, 'Fluorescent signaling in parrots', Science, 2002
+- Arnold, Owens and Marshall, 'Fluorescent signaling in parrots', Science, 2002
 - Douglas and others, work on red light in the deep-sea dragonfish Malacosteus, Nature, 1998
 - Oliveira and others, 'Circadian control sheds light on fungal bioluminescence', Current Biology, 2015
 - Kotlobay and others, 'Genetically encodable bioluminescent system from fungi', PNAS, 2018

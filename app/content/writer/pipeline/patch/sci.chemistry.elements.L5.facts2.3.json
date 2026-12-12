@@ -1,0 +1,29 @@
+{
+ "unit": "sci.chemistry.elements.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "challenging.2.who",
+   "value": "Physicists who have done the sums for very heavy atoms, from a first rough answer of 137 to later answers of about 170"
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.for",
+   "value": "Past roughly 170 protons, the innermost electron would be pulled so hard that new particles would appear out of empty space. The atom would become a different kind of thing."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Newlands: pages confirm that his idea was mocked, that someone asked about alphabetical order, and the 1887 Davy Medal; the year 1866 for the Chemical Society meeting is from standard histories and was not seen on a page.",
+    "Texts: the Vaisheshika list of five elements among its nine substances was not seen on a page this pass (Samkhya's five great elements and Indra's net in the Avatamsaka Sutra and the Huayan school are confirmed).",
+    "Home trials not yet done: the time to copy 24 cards, the bar graph scale of 25 picometres to a centimetre, and the tube wrap (a tube 2.5 centimetres across gives about 8 centimetres round)."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check after the rewrite (12 Dec 2026): 24 confirmed, 0 corrected, 1 softened, 3 left. Confirmed among others: Meyer 1864 and 1870, Chancourtois 1862, Dirac 1929, Perey (aged 19 in 1929, francium in 1939), about 3,000 trapped francium atoms in 1996, wootz, Kodumanal (about 500 BCE), Zawar (12th century CE, purest zinc from the 9th), protactinium 1917 to 1918. Softened: the heavy-atom limit, now 'about 170' (pages give 168 to 172)."
+  }
+ ]
+}

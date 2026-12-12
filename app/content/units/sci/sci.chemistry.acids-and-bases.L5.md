@@ -83,7 +83,7 @@ People put acids and bases to work long before anyone knew what they were. Cooks
 - e.g. Papad khar, called appalakaram in Tamil, is an alkaline salt from plant ash that some Indian kitchens add to papad dough.
 - e.g. Tamarind holds tartaric acid, lemon holds citric acid, and curd and buttermilk hold lactic acid.
 - e.g. In the 1660s Robert Boyle listed tests for acids. They taste sour, dissolve some metals, turn some plant dyes red, and lose these powers when mixed with an alkali.
-- **The Sushruta Samhita, an Indian medical text composed over many centuries, with some scholars dating its oldest layers to about 600 BCE:** It describes how to make kshara from the ash of certain plants, to test it, and to use it for treating wounds and growths. It treats alkali as a useful tool and not as a mystery.
+- **The Sushruta Samhita, an Indian medical text composed over many centuries, with its oldest layers dated from about 600 BCE to the last centuries BCE:** It describes how to make kshara from the ash of certain plants, to test it, and to use it for treating wounds and growths. It treats alkali as a useful tool and not as a mystery.
 - **Arabic and Persian writers of the medieval Islamic world, from about the 8th century CE:** They gave the word al-qali, the ashes, to the material that cleaned and made soap. The word went into Latin and then into English as alkali.
 - **Robert Boyle, in the 1660s:** Instead of asking what acids are made of, he listed what they do and how to test for them. This was a first step towards the idea of an indicator.
 ### Every acid can give away a hydrogen ion, which is a bare proton, and in water the proton sits on a water molecule · *defined*
@@ -101,7 +101,7 @@ A proton sitting on a water molecule does not stay there. The water molecule han
 - e.g. Friedrich Kohlrausch in Germany, from the 1870s, measured how fast each kind of ion moves in water. Hydrogen ions came out far ahead of every other ion.
 - e.g. Living cells use streams of protons to drive their power machines.
 - **Theodor von Grotthuss, 1806:** He suggested that electricity passes through water by a chain of swaps, with each water molecule passing something on to the next. The picture is the first sketch of the proton relay.
-- **Manfred Eigen and Georg Zundel, 1960s:** Eigen pictured the proton as sitting on one water molecule, surrounded by three others. Zundel pictured it shared between two. Computer sums today suggest that it flickers between both shapes, very quickly.
+- **Manfred Eigen and Georg Zundel, 1950s and 1960s CE:** Eigen pictured the proton as sitting on one water molecule, surrounded by three others. Zundel pictured it shared between two. Computer sums today suggest that it flickers between both shapes, very quickly.
 ### An acid gives a proton and a base takes one, so the same molecule can be an acid in one meeting and a base in another · *defined*
 **Definition:** In the view of Johannes Brønsted and Thomas Lowry, from 1923, an acid is a proton giver and a base is a proton taker.
 
@@ -229,7 +229,7 @@ So what is an acid, really? Chemists keep three answers. Svante Arrhenius, in th
 ### The strongest acids ever made are in no kitchen, and the record keeps being broken · *defined*
 **Definition:** A superacid is an acid stronger than 100 percent sulphuric acid. It gives protons to molecules that no ordinary acid can touch.
 
-How strong can an acid be? Far stronger than anything in a kitchen or a school. A superacid is an acid stronger than pure sulphuric acid. In the 1960s George Olah, a Hungarian-born chemist in the United States, mixed two very strong substances and made one. The story goes that a candle from a party was dropped into it and dissolved, so the mixture was named magic acid. Olah used superacids to study forms of carbon molecules that last only a split second in water. He received the Nobel Prize in Chemistry in 1994. The strongest known superacid is more than a million million times stronger than pure sulphuric acid. Such acids are made and kept only by trained chemists, in special containers.
+How strong can an acid be? Far stronger than anything in a kitchen or a school. A superacid is an acid stronger than pure sulphuric acid. In the 1960s CE chemists mixed two very strong substances and made one. George Olah, a Hungarian-born chemist in the United States, worked with it. The story goes that a candle was dropped into it at a party in his laboratory in 1966 CE. The candle dissolved, so the mixture was named magic acid. Olah used superacids to study forms of carbon molecules that last only a split second in water. He received the Nobel Prize in Chemistry in 1994. The strongest known superacid is more than a million million times stronger than pure sulphuric acid. Such acids are made and kept only by trained chemists, in special containers.
 - e.g. To measure such acids, Louis Hammett made a scale in 1932 that runs far below pH 0.
 - e.g. Superacids help to make fuels and medicines in factories, always in sealed equipment.
 - e.g. No test in this lesson uses a strong acid or a strong base. Everything here is done cold, with kitchen materials.

@@ -54,7 +54,7 @@
     "A goat crosses a Himalayan slope of loose stones where no cart can go.",
     "Wheeled rovers on Mars have become stuck in soft sand, and their drivers plan each route with great care.",
     "A person in a wheelchair is stopped by one step that a walker hardly notices, which is why ramps matter.",
-    "In 2001 in New York, a team led by Robin Murphy sent small robots on tracks into the rubble of fallen towers. It was the first recorded search of that kind, and the tracks often jammed."
+    "In 2001 in New York, rescue teams that included Robin Murphy sent small robots on tracks into the rubble of fallen towers. It was the first recorded search of that kind, and the tracks often jammed."
    ],
    "perspectives": [],
    "one_view": "That wheels suit smooth ground and legs suit rough ground is measured and agreed. Why no large animal has wheels is a separate question taken up in its own card.",
@@ -188,7 +188,7 @@
    "concept": "A robot fish swims with a soft swinging tail where a ship would use a propeller",
    "status": "defined",
    "definition": "A soft robot is a robot whose moving parts are made of bendable materials such as rubber, and not of rigid metal joints.",
-   "description": "A propeller is noisy, stirs up the water and can cut whatever it strikes. A swinging tail is quiet and gentle. In 1994 a team at the Massachusetts Institute of Technology, with David Barrett and Michael Triantafyllou, built RoboTuna. It was a metal skeleton in a stretchy skin that swung its tail as a tuna does, built to measure how well such swimming works. In 2018 a team led by Robert Katzschmann and Daniela Rus, also at that institute, went further with SoFi, a soft robot fish. SoFi's tail is rubber with two hollow chambers. A pump pushes water into one chamber and then the other, and the tail bends left and right. SoFi swam among coral reefs in Fiji, as deep as 18 metres. Reef fish swam close by and did not flee.",
+   "description": "A propeller is noisy, stirs up the water and can cut whatever it strikes. A swinging tail is quiet and gentle. In the middle of the 1990s a team at the Massachusetts Institute of Technology, with David Barrett and Michael Triantafyllou, built RoboTuna. It was a metal skeleton in a stretchy skin that swung its tail as a tuna does, built to measure how well such swimming works. In 2018 a team led by Robert Katzschmann and Daniela Rus, also at that institute, went further with SoFi, a soft robot fish. SoFi's tail is rubber with two hollow chambers. A pump pushes water into one chamber and then the other, and the tail bends left and right. SoFi swam among coral reefs in Fiji, as deep as 18 metres. Reef fish swam close by and did not flee.",
    "examples": [
     "SoFi was steered by a diver using sound signals, because radio waves do not travel far in sea water.",
     "Researchers hope such robots can film reef life without disturbing those who live there.",
@@ -311,7 +311,7 @@
    "definition": "A gene is a stretch of DNA, the long molecule in every cell that carries instructions. One gene holds the instruction for building one protein. A cell given a spider's silk gene can build silk protein.",
    "description": "Every living cell builds proteins by reading instructions. The instructions are written along a very long molecule called DNA. The stretch that describes one protein is called a gene. All living beings read genes in the same way. So a gene taken from a spider can be read by a bacterium. From the 1990s, scientists put spider silk genes into other living beings. One company put them into goats, whose milk then held silk protein. Others used bacteria and yeast grown in steel tanks. Two problems remained. The real gene is enormously long and repeats itself, and cells tend to cut it short. And the protein must still be spun. In 2017 Anna Rising and her colleagues in Sweden spun a shortened silk protein in water, much as a spider does.",
    "examples": [
-    "Their thread reached about a fifth to a quarter of the strength of real dragline.",
+    "Their thread was still much weaker than real dragline.",
     "Spiber in Japan and Bolt Threads in the United States have sold jackets and ties made from such proteins. The numbers were small and the prices high.",
     "The medicine insulin has been made in this way, by bacteria given a human gene, since the 1980s."
    ],
@@ -763,31 +763,11 @@
   ]
  },
  "playtest": {
-  "note": "Deep part rewritten 12 Dec 2026 for reading order and clarity. The lesson now opens with what biomimicry is, gives the three-point rule its own card before the insect's walk, explains protein, gene and natural selection before they are used, and separates how fish swim from the robot fish. Cards were added on natural selection and on convergence, because the question 'is nature a great engineer?' and the deep truth both depend on them. A tuna is described as swinging her tail on a stiff body, not as bending in a wave. The Wobble Test is described on paper and has not been tried, so results are written with 'should'. A grown-up cuts the straws and card. Straws and small parts are kept from children under five. Nobody puts two spiders together, and no living being is collected. In an emergency call 112. The Jaipur foot is included as a confirmed Indian design that copies what a living foot does. Mitticool was not included, because a clay cooler copies no living being. New facts added in this rewrite are listed in verify. Review 12 Dec 2026 (Sonnet): the three flagged 'it' sentences reworded; the story no longer touches the spider's web; the clay-cube steps and kid lines now say 2, 3 and 4 centimetres; the fold of the paper pad corrected to 3 folds (8 layers); the match game and a worksheet pair now use the eel and the tuna as the cards describe.",
+  "note": "Deep part rewritten 12 Dec 2026 for reading order and clarity. The lesson now opens with what biomimicry is, gives the three-point rule its own card before the insect's walk, explains protein, gene and natural selection before they are used, and separates how fish swim from the robot fish. Cards were added on natural selection and on convergence, because the question 'is nature a great engineer?' and the deep truth both depend on them. A tuna is described as swinging her tail on a stiff body, not as bending in a wave. The Wobble Test is described on paper and has not been tried, so results are written with 'should'. A grown-up cuts the straws and card. Straws and small parts are kept from children under five. Nobody puts two spiders together, and no living being is collected. In an emergency call 112. The Jaipur foot is included as a confirmed Indian design that copies what a living foot does. Mitticool was not included, because a clay cooler copies no living being. New facts added in this rewrite are listed in verify. Review 12 Dec 2026 (Sonnet): the three flagged 'it' sentences reworded; the story no longer touches the spider's web; the clay-cube steps and kid lines now say 2, 3 and 4 centimetres; the fold of the paper pad corrected to 3 folds (8 layers); the match game and a worksheet pair now use the eel and the tuna as the cards describe. Second fact check (12 Dec 2026): 17 confirmed, 1 corrected, 3 softened, 2 left.",
   "main_investigation": "The Wobble Test: three feet or four. Cut two squares of stiff card, each about 10 centimetres across. A grown-up cuts seven pieces of drinking straw to exactly the same length, about 5 centimetres, by laying them side by side and cutting them together. Tape four straws as legs under the corners of one card. Tape three straws under the other card, spread evenly round the edge. Stand both on a flat table. The child first guesses, with a reason, which stand will cope better with a bump. Then slide a folded paper about 1 millimetre thick under one leg of each stand and press gently on different parts of the top. The four-legged stand should rock between two positions. The three-legged stand should tilt slightly and stay put. Repeat at three places on the table and once with a coin, and write down what happens each time. If the four-legged stand rocks even on the bare table, trim its longest leg until it does not. Works in any flat in any season.",
   "verify": [
-   "Nacre figure: 3,000 times is from older tests (Currey, Jackson); newer methods give a smaller gain, so text says up to about.",
-   "Reaumur's report of about 1710 was not found in the pages read; Bon 1709 confirmed.",
    "Verses: Mundaka Upanishad 1.1.7, Indra's net, Tattvartha Sutra chapter 5 (needs a reader of the text).",
-   "New in the 12 Dec rewrite, from memory of standard references and needing a check: Otto Schmitt and 'biomimetics' (1950s); wheel climbing a bump lower than about half its height; robots first used in disaster search at the World Trade Center in 2001 under Robin Murphy, on tracks.",
-   "Full and Tu 1991 (cockroach about 50 body lengths a second, two-legged at top speed); Hughes 1952 and Wilson 1966 on the tripod gait; RHex 2001 builders named as Saranlı, Buehler and Koditschek, and RHex crossing railway tracks and stairs; 'preflex'.",
-   "Galileo 1638; Haldane 1926 and his later Indian citizenship and work in Kolkata and Bhubaneswar; weaver ant loads.",
-   "Scott Turner on termite mounds; Kilobots forming a star and a letter K.",
-   "Fish: eel, mackerel and tuna swimming modes; RoboTuna 1994 (Barrett, Triantafyllou); SoFi in Fiji to 18 metres steered by sound (Katzschmann, Rus 2018).",
-   "Kier and Smith 1985; Cecilia Laschi's octopus arm from about 2009.",
-   "Silk: giant wood spider webs 'more than a metre across'; Kevlar invented 1965 by Stephanie Kwolek and spun from sulphuric acid; nylon made at several hundred degrees; Rising's thread at 'a fifth to a quarter' of dragline strength; Jan Johansson as co-leader; Spiber and Bolt Threads products; insulin from bacteria since the 1980s; social spiders in India.",
-   "Madagascar cloth: about eighty people, four years, more than a million spiders, released each evening.",
-   "India: second largest silk maker; Karnataka first in mulberry silk; eri cocoons open-ended; 'ahimsa silk'; pearl oysters of the Gulf of Mannar.",
-   "Nacre: range 'tens to about 3,000 times'; bricks fired at about 1,000 degrees.",
-   "Natural selection card: silk-spinning fossil about 38 crore years old (Attercopus, Devonian); Darwin and Wallace 1858. Life about 380 crore years old.",
-   "Convergence card: silk arising separately in weaver ants and others; cactus and spurge lookalikes; Conway Morris against Gould.",
-   "Jacob 1977 'tinkerer'; giraffe nerve route; LaBarbera 1983; Rechenberg's cartwheeling spider; Nobel Prize 1997 for the cell's rotating fuel-maker.",
-   "Jaipur foot: 1968, Ram Chandra Sharma and P. K. Sethi, rubber, fitted free to lakhs of people. Kaushik Jayaram 'grew up in India' needs confirming.",
-   "Agreed list: cockroach slit of about 3 millimetres (Jayaram and Full 2016); spiders tuning dragline with drawing speed, temperature and food.",
-   "Euclid 'about 2,300 years ago' for three points and a plane; Fazang and Indra's net; Tattvartha Sutra line now cited by chapter only.",
-   "New in the 12 Dec rewrite, from memory of standard references and needing a check: Otto Schmitt and 'biomimetics' (1950s); wheel climbing a bump lower than about half its height; robots first used in disaster search at the World Trade Center in 2001 under Robin Murphy, on tracks that often jammed.",
-   "Agreed list: cockroach slit of about 3 millimetres (Jayaram and Full 2016); sidewinder robot (Marvi and others, Science 2014, filmed at a zoo); humpback flipper bumps (Miklosovic, Murray, Howle and Fish 2004) and bumpy blades on sale. Dragline card: silk properties changing with spinning speed.",
-   "Otto Schmitt's 1934 switch modelled on squid nerve (the Schmitt trigger)."
+   "Rising's 2017 thread against real dragline: the paper's strength figure was not read (believed to be about a sixth of dragline), so the text now says only 'much weaker'. Check the 2017 paper."
   ],
   "flashcard_words": [
    "biomimicry",

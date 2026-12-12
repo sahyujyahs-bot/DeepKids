@@ -110,7 +110,7 @@ Why should one object shine in radio and another in X-rays? The main reason is t
 
 Not all of this light reaches the ground. The air is like a wall with two windows. Visible light comes through one window. Radio waves from about a centimetre to about 10 metres long come through the other. So ordinary telescopes and radio dishes can stand on the ground. Water vapour in the air soaks up most infrared. Infrared telescopes are therefore built on high, dry mountains, above most of the vapour. India's observatory at Hanle in Ladakh stands at about 4,500 metres. Ultraviolet, X-rays and gamma rays are stopped high up. Telescopes for those must fly above the air, in space. This is lucky for living beings. Strong ultraviolet and X-rays break up the molecules that cells are made of.
 - e.g. A layer of ozone gas, about 15 to 35 kilometres up, absorbs most of the Sun's harmful ultraviolet.
-- e.g. The Kodaikanal Solar Observatory in Tamil Nadu, about 2,300 metres up, has photographed the Sun since 1899. Its staff use special instruments, and nobody looks at the Sun directly.
+- e.g. The Kodaikanal Solar Observatory in Tamil Nadu stands about 2,300 metres up. It has photographed the Sun since the early 1900s. Its staff use special instruments, and nobody looks at the Sun directly.
 - e.g. We use the word 'space' for the region beyond the air. Science has no final definition of space, and physicists still argue about whether space is a thing or only the distances between things.
 ### A wave spreads out when it passes through an opening, so a narrow opening gives a blurred view · *defined*
 **Definition:** Diffraction is the spreading of a wave as it passes through an opening. The narrower the opening compared with the wavelength, the more the wave spreads.
