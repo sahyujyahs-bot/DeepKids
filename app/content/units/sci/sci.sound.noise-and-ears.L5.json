@@ -12,13 +12,13 @@
   "art": "A child sitting with closed eyes while small labelled sound-lines arrive from a fan, a pressure cooker, a crow, a horn and a far-off loudspeaker."
  },
  "outcomes": [
-  "I can say why 'noise' depends on the listener and 'loudness' can be measured.",
-  "I can measure sound levels around my home in decibels and compare them with safe limits.",
-  "I can explain what loud sound does to the hair cells in the ear, and why the damage stays.",
-  "I can name harms of noise beyond the ear, for people and for other animals.",
-  "I can state India's main rules on noise from loudspeakers, crackers and horns.",
-  "I can protect my ears in three ways: a quieter source, more distance or a barrier, and less time.",
-  "I can say what makes a good warning sound, and why too many warnings stop working."
+  "You will be able to say why 'noise' depends on the listener and 'loudness' can be measured.",
+  "You will be able to measure sound levels around your home in decibels and compare them with safe limits.",
+  "You will be able to explain what loud sound does to the hair cells in the ear, and why the damage stays.",
+  "You will be able to name harms of noise beyond the ear, for people and for other animals.",
+  "You will be able to state India's main rules on noise from loudspeakers, crackers and horns.",
+  "You will be able to protect your ears in three ways: a quieter source, more distance or a barrier, and less time.",
+  "You will be able to say what makes a good warning sound, and why too many warnings stop working."
  ],
  "explanations": [
   {
@@ -49,10 +49,24 @@
    "context": "This card separates sound, which can be measured, from noise, which is a listener's judgement."
   },
   {
+   "concept": "Sound strength is counted in decibels: a whisper is about 30 and a mixer-grinder about 90",
+   "status": "defined",
+   "definition": "The decibel, written dB, is the unit for how strong a sound is. Zero is the faintest sound a young, healthy ear can just hear, and a bigger number means a stronger sound.",
+   "description": "The last card said that a meter can tell you how strong a sound is. The number it shows is in decibels, written dB. Zero is the faintest sound a young, healthy ear can just hear. Rustling leaves are about 20. A whisper is about 30, and talk at arm's length is about 60. A mixer-grinder at arm's length is around 90, and a bus horn close by is about 100. Above about 85, hours of listening can harm the ear. A firecracker can reach 125 at 4 metres. The numbers climb in an unusual way, which the next card explains.",
+   "examples": [
+    "The sounds in one home sit on a ladder of numbers: a fan about 50, talk about 60, a mixer-grinder about 90.",
+    "The exact number depends on how far you stand and on the make of the thing. A meter or a phone app gives the number for the place where it is held."
+   ],
+   "perspectives": [],
+   "one_view": "The decibel scale is an agreed standard, so there is one honest view. The numbers for everyday sounds are rough and vary with distance and make.",
+   "art": "A ladder of sounds from a rustling leaf at the bottom to a firecracker at the top, each rung with its decibel number.",
+   "context": "This card says what a decibel number means before the next card shows how decibels add."
+  },
+  {
    "concept": "Decibels do not add like ordinary numbers: two horns are 3 decibels more than one",
    "status": "defined",
    "definition": "The decibel is the unit for how strong a sound is. Every 10 decibels more means 10 times the sound energy, and doubling the energy adds about 3 decibels.",
-   "description": "Sound strength is measured in decibels, written dB. The scale is built so that each step of 10 decibels means 10 times as much sound energy reaching the ear. That gives the scale an odd arithmetic. Suppose one auto horn measures 90 decibels where you stand. Two such horns together do not make 180. They make about 93. Ten horns make 100, and a hundred horns make 110. This has a hopeful side and a hard side. The hard side is that removing half the vehicles from a road lowers the level by only 3 decibels. The hopeful side is that every 3 decibels you do remove halves the energy reaching the ear.",
+   "description": "Decibel numbers behave in an odd way. The scale is built so that each rise of 10 decibels means 10 times as much sound energy reaching the ear. That gives the scale an odd arithmetic. Suppose one auto horn measures 90 decibels where you stand. Two such horns together do not make 180. They make about 93. Ten horns make 100, and a hundred horns make 110. This has a hopeful side and a hard side. The hard side is that removing half the vehicles from a road lowers the level by only 3 decibels. The hopeful side is that every 3 decibels you do remove halves the energy reaching the ear.",
    "examples": [
     "A whisper is about 30 decibels and ordinary talk about 60. Talk carries about 1,000 times the sound energy of a whisper.",
     "A mixer-grinder at arm's length is often 85 to 95 decibels.",
@@ -67,7 +81,7 @@
    "concept": "A sound-level meter listens the way a human ear does, and a phone can be one",
    "status": "defined",
    "definition": "A sound-level meter is a microphone joined to a display that shows decibels. Most readings are 'A-weighted', written dB(A), which means the meter counts each pitch about as strongly as a human ear hears it.",
-   "description": "A human ear does not hear every pitch equally well. We hear the pitches of speech best, and very low rumbles poorly. So most sound-level meters are set to copy this. Such a reading is called A-weighted and is written dB(A). India's noise rules use it. A phone has a microphone, and free apps turn a phone into a rough meter. In 2014 two scientists at the safety institute of the United States, Chucri Kardous and Peter Shaw, tested many such apps. A few read within about 2 decibels of a proper meter, and many were far off. So a phone is good for comparing one place with another, and poor for proving that a law was broken.",
+   "description": "Pitch means how high or low a sound is. A mosquito's whine has a high pitch, and a truck's rumble has a low one. A human ear does not hear every pitch equally well. We hear the pitches of speech best, and very low rumbles poorly. So most sound-level meters are set to copy this. Such a reading is called A-weighted and is written dB(A). India's noise rules use it. A phone has a microphone, and free apps turn a phone into a rough meter. In 2014 two American safety scientists, Chucri Kardous and Peter Shaw, tested many such apps. A few read within about 2 decibels of a proper meter, and many were far off. So a phone is good for comparing one place with another, and poor for proving that a law was broken.",
    "examples": [
     "Hold the phone at arm's length, with the microphone end towards the sound, and read the average over 30 seconds, not the jumping number.",
     "A dog hears much higher pitches than we do, so a meter set for human ears leaves out sounds that matter to a dog."
@@ -81,9 +95,9 @@
    "concept": "Deep in the ear, about 15,000 hair cells turn vibration into nerve signals",
    "status": "defined",
    "definition": "Hair cells are sensing cells in the cochlea, the coiled part of the inner ear. Each carries a tuft of tiny stiff hairs. When sound bends the tuft, the cell sends a signal to the brain.",
-   "description": "Sound entering the ear ends its journey in the cochlea, a coiled tube about the size of a pea, filled with liquid. Along the inside stand rows of hair cells, about 15,000 in each ear. They are named for the tuft of very fine, stiff hairs on top of each cell. A sound makes the liquid move, the movement bends the tufts, and each bent cell sends a signal along a nerve. A quiet sound bends the tufts a little. A loud sound bends them a lot. A very loud sound bends them too far. Tufts go limp, break or fuse together. With enough loud sound, over minutes or over years, the hair cells themselves die.",
+   "description": "Sound goes into the ear canal and shakes the eardrum, a thin skin like the skin of a drum. Three tiny bones pass the shaking on to the cochlea. It is a coiled tube, the size of a pea, filled with liquid. Along the inside stand rows of hair cells, about 15,000 in each ear. They are named for the tuft of very fine, stiff hairs on top of each cell. A sound makes the liquid move, the movement bends the tufts, and each bent cell sends a signal along a nerve. A quiet sound bends the tufts a little. A loud sound bends them a lot. A very loud sound bends them too far. Tufts go limp, break or fuse together. With enough loud sound, over minutes or over years, the hair cells themselves die.",
    "examples": [
-    "The hair cells nearest the cochlea's entrance sense high pitches, and loud sound usually harms them first. People with noise damage often first lose the hearing of pitches around 4,000 hertz.",
+    "The hair cells nearest the cochlea's entrance sense high pitches, and loud sound usually harms them first. People with noise damage often first lose the hearing of pitches around 4,000 hertz. Hertz counts how many times the air shakes in one second, so 4,000 hertz is a very high whistle.",
     "Under a powerful microscope, healthy tufts stand in neat rows like combs, and noise-damaged ones lie flat or tangled."
    ],
    "perspectives": [],
@@ -187,7 +201,7 @@
     },
     {
      "who": "Ear doctors, and people who care for babies, the old, the sick and animals",
-     "explanation": "One night is enough to cause a loss that lasts for life. Babies cannot cover their ears or move away. Dogs, cats, cattle and roosting birds are terrified, and cannot know that it will end. They ask for light without the bang, or for one shared display at a distance."
+     "explanation": "One night is enough to cause a loss that lasts for life. Babies cannot cover their ears or move away. Dogs, cats, cattle and roosting birds show signs of fear, and have no way of being told that it will end. They ask for light without the bang, or for one shared display at a distance."
     }
    ],
    "art": "A cracker with circles spreading from it, a mark at 4 metres labelled '125 dB limit', and a child standing much closer at 1 metre.",
@@ -197,7 +211,7 @@
    "concept": "Noise harms more than the ears: sleep, the heart and the body's alarm system",
    "status": "defined",
    "definition": "Long-lasting noise, even at levels too low to damage hearing, raises the body's stress responses, breaks up sleep, and is linked with heart disease.",
-   "description": "Hearing never switches off, not even in sleep. That served our ancestors well, because a sound in the night could mean danger. So when a lorry passes at night, your heart beats faster and your blood pressure rises, though you may not wake or remember it. If this happens night after night for years, the body pays. In 2018 the World Health Organization reviewed the studies for Europe. It advised that road traffic noise outside homes should average below 53 decibels over the day and below 45 at night. It judged that the evidence was strong that road noise raises the risk of heart disease. India's rule for homes, 55 by day and 45 by night, is not far from these values, though the two are measured in different ways.",
+   "description": "Hearing never switches off, not even in sleep. That served our ancestors well, because a sound in the night could mean danger. So when a lorry passes at night, your heart beats faster and your blood pressure rises, though you may not wake or remember it. If this happens night after night for years, the body pays. In 2018 the World Health Organization reviewed European studies and advised that road traffic noise outside homes should average below 53 decibels over the day and below 45 at night. It judged the evidence strong that road noise raises the risk of heart disease. India's noise rules, which a later card sets out, allow 55 decibels by day and 45 by night outside a home. That is not far from these values, though the two are measured in different ways.",
    "examples": [
     "You can 'get used to' the trains passing your house and stop noticing them. Measurements show the sleeping body still responds to each one.",
     "In 1859 Florence Nightingale wrote in 'Notes on Nursing' that unnecessary noise is the cruellest absence of care. She said it harms the sick and the well alike."
@@ -233,7 +247,7 @@
    "concept": "Other animals live inside our noise, and some change their voices because of it",
    "status": "defined",
    "definition": "Human-made noise changes how other animals communicate, find food, and cope with stress, on land and in the sea.",
-   "description": "Most animals depend on sound more than we do. A bird's song tells other birds, 'This patch is mine,' and calls a mate. A whale's call keeps a group together across many kilometres of dark water. Our noise covers these sounds. In 2003 Hans Slabbekoorn and Margriet Peet reported something surprising in the journal Nature. Great tits, small songbirds, sing at a higher pitch in the noisy parts of a Dutch city. Traffic rumble is low, so a higher song gets through. In the sea, a team led by Rosalind Rolland was collecting dung from right whales near Canada in September 2001. Ship traffic dropped for some days, and the water became quieter. The stress chemicals in the whales' dung fell.",
+   "description": "Most animals depend on sound more than we do. A bird's song tells other birds that a patch is taken, and calls a mate. A whale's call keeps a group together across many kilometres of dark water. Our noise covers these sounds. In 2003 Hans Slabbekoorn and Margriet Peet reported something surprising in the journal Nature. Great tits, small songbirds, sing at a higher pitch in the noisy parts of a Dutch city. Traffic rumble is low, so a higher song gets through. In the sea, a team led by Rosalind Rolland was collecting dung from right whales near Canada in September 2001. Ship traffic dropped for some days, and the water became quieter. The stress chemicals in the whales' dung fell.",
    "examples": [
     "In many Indian cities, magpie-robins, koels and other birds sing well before dawn, when the roads are quiet.",
     "Street dogs and pet dogs hide, shake and run during cracker nights, and many are lost.",
@@ -1963,7 +1977,7 @@
       {
        "q": "What is the safe time at 81 decibels, and how did you work it out?",
        "good": [
-        "10 hours. 81 is 6 decibels more than 75, which is two steps of 3, so 40 halved twice is 10.",
+        "10 hours. 81 is 6 decibels more than 75, which is two lots of 3, so 40 halved twice is 10.",
         "Any answer that halves the time for each 3 decibels."
        ]
       }
@@ -2388,7 +2402,7 @@
     "This is a team game. All the players win together or lose together. You can play alone, with a parent or with friends.",
     "Choose a zone card and put it above the street. For one or two players, choose Commercial. For three or four, choose Residential. Use an easier zone if the street keeps winning against you and a harder one if you win every time.",
     "Shuffle the 12 sound cards and put them in a pile. Shuffle the 20 fix cards and deal four to each player. Put the rest in a pile for drawing.",
-    "Each round has two steps. First, turn the top sound card over and put it in the next empty box on the street. Second, the players take turns. Each plays one fix card from their hand on any sound in the street and puts it under that card. Then each draws a new card to bring their hand back to four. A player playing alone may play two fix cards on their turn. Then the next round starts.",
+    "Each round has two parts. First, turn the top sound card over and put it in the next empty box on the street. Second, the players take turns. Each plays one fix card from their hand on any sound in the street and puts it under that card. Then each draws a new card to bring their hand back to four. A player playing alone may play two fix cards on their turn. Then the next round starts.",
     "A fix card changes the level of the sound it is placed under: take that many decibels off. A 'Stop it for now' card takes the sound out of the street altogether. Several fix cards can go on one sound. You can also choose not to play a card.",
     "After the fifth sound has joined the street and the players have played their cards for that round, the game ends. Work out the street's level with the adding table card. Start with the loudest sound after its fixes and add each next one, loudest to quietest.",
     "If the street's level is the same as or lower than the zone card's number, the team wins. If not, the street is too loud and the team loses. Talk about which fix cards would have helped.",
@@ -2818,7 +2832,7 @@
      "a": [
       "10"
      ],
-     "why": "81 is 6 decibels above 75, which is two steps of 3. Each step halves the time, so 40 → 20 → 10.",
+     "why": "81 is 6 decibels above 75, which is two lots of 3. Each extra 3 decibels halves the time, so 40 → 20 → 10.",
      "outcome": 5
     },
     {
@@ -2917,7 +2931,7 @@
     },
     {
      "t": "order",
-     "p": "Put the steps of a fair noise test in order.",
+     "p": "Put the parts of a fair noise test in order.",
      "a": [
       "Write a guess for each place",
       "Play the same steady sound at the same volume",
@@ -3364,7 +3378,7 @@
     "5 hours"
    ],
    "a": 2,
-   "why": "84 is 9 decibels above 75, which is three steps of 3. The time halves three times: 40 → 20 → 10 → 5.",
+   "why": "84 is 9 decibels above 75, which is three lots of 3. The time halves three times: 40 → 20 → 10 → 5.",
    "outcome": 5
   },
   {
@@ -3666,7 +3680,7 @@
   {
    "problem": "A child's safe weekly listening is 40 hours at 75 decibels, and every 3 decibels more halves the time. Fill in the safe hours for 75, 78, 81, 84, 87 and 90 decibels. Then say how long is safe at 100 decibels, which many phones can reach at full volume.",
    "answer": "40, 20, 10, 5, 2.5 and 1.25 hours. At 100 decibels, only about 7 minutes in a week.",
-   "explain": "Each step of 3 halves the time. From 75 to 100 is 25 decibels, about 8 steps of 3 and a bit more. Halving 8 times gives 40 ÷ 256, about 0.16 hours. The extra third of a step makes it about 0.12 hours, or about 7 minutes.",
+   "explain": "Each extra 3 decibels halves the time. From 75 to 100 is 25 decibels, about 8 lots of 3 and a bit more. Halving 8 times gives 40 ÷ 256, about 0.16 hours. The extra third of a lot makes it about 0.12 hours, or about 7 minutes.",
    "math_unit": "math.division.division-facts.L4",
    "how": "p1",
    "context": "This problem works out the weekly allowance for earphones at several volumes.",

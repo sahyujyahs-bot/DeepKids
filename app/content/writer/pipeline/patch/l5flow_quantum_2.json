@@ -1,0 +1,12 @@
+{
+ "unit": "sci.the-very-small.quantum.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "Quantum theory is not only a puzzle. It is the most used theory in engineering. The chip in a phone works because engineers know the energy levels of electrons in silicon. A laser works because photons tend to join others of exactly the same kind. A hospital MRI scanner reads a quantum property, called spin, of the hydrogen nuclei in the body's water. Atomic clocks keep time by counting the very regular waves that caesium atoms give off. India's official time is kept this way at the National Physical Laboratory in New Delhi. Newer tools use entanglement itself. Two people who share entangled photons can make a secret key, and anyone listening in disturbs the link and is found out. In 2023 India began a National Quantum Mission, with about ₹6,000 crore, to build such tools."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}
