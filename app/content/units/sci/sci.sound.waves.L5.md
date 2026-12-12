@@ -6,11 +6,11 @@
 **Intro.** *A ripple spreads on a pond. A note leaves a harmonium. A sunbeam crosses a room. One is water, one is air, and one needs no material at all. Could the same short sum describe all three?* Today you meet that sum. It joins how often a wave comes, how long it is, and how fast it goes. You will use it to catch the wavelength of a note and work out the speed of sound. Then you will check that it works for water and light. Last, you will find where the three kinds of wave behave very differently, and ask what a wave is.
 
 ## Learning outcomes
-0. You will be able to use the sum 'speed equals frequency times wavelength' (how fast, how often and how long) to find any one of the three when you know the other two.
-1. You will be able to measure the speed of sound with a tube, a note and a ruler, and to say why your answer is close but not exact.
-2. You will be able to say what sets the speed of a sound wave, a water wave and a light wave, and why the three are different.
+0. You will be able to use the sum 'speed equals frequency times wavelength'. It joins how fast, how often and how long. You can find any one of the three when you know the other two.
+1. You will be able to measure the speed of sound with a tube, a note and a ruler. You will also say why your answer is close but not exact.
+2. You will be able to say what sets the speed of a sound wave, a water wave and a light wave. You will also say why the three are different.
 3. You will be able to explain what stays the same and what changes when a wave passes from one material into another.
-4. You will be able to explain why you can hear round a corner but cannot see round it, and why a microwave oven door keeps radio waves in while letting light out.
+4. You will be able to explain why you can hear round a corner but cannot see round it. You will also explain why a microwave oven door keeps radio waves in while letting light out.
 5. You will be able to explain why a wave cannot show detail much smaller than its own length, and give an example.
 
 ## Terms

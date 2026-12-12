@@ -3,17 +3,17 @@
 
 **Summary.** Four small rocky planets circle close to the Sun, and four giants circle far away. Why are they sorted like this, if one cloud made them all? In this lesson you find the line in the old cloud where ice could survive. You follow how dust grew into planet cores, and see why some cores caught gas and others did not. You also see why scientists still argue about how giant planets begin, and why planet families round other stars do not look like ours.
 
-**Intro.** *List the eight planets by their distance from the Sun. The first four are small and rocky. The next four are huge, made mostly of gas and ice. Nothing in the list says why they are sorted this way. If one cloud made them all, why did it not make a jumble?* The answer begins with a line in the old cloud. It was a place where the cold began to be deep enough for ice. In this lesson you find that line, with a ruler and some ice. Then you follow how dust grew into planet cores, how some cores caught gas, and where the best ideas still disagree. You also see why our own family of planets may be only one of many kinds.
+**Intro.** *List the eight planets by their distance from the Sun. The first four are small and rocky. The next four are huge, made mostly of gas and ice. Nothing in the list says why they are sorted this way. If one cloud made them all, why did it not make a jumble?* A planet is a big ball that goes round a star. The answer begins with a line in the old cloud. It was a place where the cold began to be deep enough for ice. In this lesson you find that line, with a ruler and some ice. Then you follow how dust grew into planet cores, how some cores caught gas, and where the best ideas still disagree. You also see why our own family of planets may be only one of many kinds.
 
 ## Learning outcomes
-0. I can list the clues that any story of the solar system's birth has to explain.
-1. I can say why the cloud idea beat its rivals, and what problem about spin it had to solve.
-2. I can say where each planet sits in astronomical units, and what each is made of.
-3. I can explain what a frost line is and why there was more than one.
-4. I can explain why the old cloud was hot near the Sun and cold far away.
-5. I can describe how a core grows, and why only some cores caught gas.
-6. I can name two ways that giant planets may form, and one reason each is doubted.
-7. I can say why planet families round other stars do not look like ours.
+0. You will be able to list the clues that any story of how the solar system was born has to explain.
+1. You will find out why the idea of one spinning cloud beat its rivals, and what problem about spin it had to solve.
+2. You will be able to say how far each planet is from the Sun, using a unit called the astronomical unit, and what each is made of.
+3. You will explain what a frost line is, the distance where water turned to ice, and why there was more than one.
+4. You will explain why the old cloud was hot near the Sun and cold far away.
+5. You will describe how a core of rock and ice grew into a planet, and why only some cores caught gas.
+6. You will name two ways that giant planets may form, and one reason each is doubted.
+7. You will find out why planet families round other stars do not look like ours.
 
 ## Terms
 - **Nebula**: A cloud of gas and dust in space. The Sun and planets formed from one. *e.g.* The Orion Nebula is a cloud where stars are being born.
@@ -56,7 +56,7 @@
 - **Pressure**: How hard something pushes on each bit of a surface. Gas in a disc is held up partly by its pressure. *e.g.* Air pressure pushes on the sides of a balloon.
 - **Solid**: A material that keeps its own shape, such as rock and ice. *e.g.* Ice is the solid form of water.
 - **Gas**: A material with no fixed shape that spreads to fill any space. Hydrogen and helium are gases. *e.g.* The air is a mixture of gases.
-- **Planet**: A large body that goes round a star and has cleared its path. *e.g.* The Earth is a planet.
+- **Planet**: A big ball that goes round a star and shines only by the star's light. It has swept its path clear of other big bodies. *e.g.* The Earth is a planet.
 - **Moon**: A natural body that goes round a planet. *e.g.* Jupiter has four large moons.
 - **Telescope**: An instrument that collects light or radio waves to show faraway things. *e.g.* The ALMA telescope in Chile photographed discs round young stars.
 
@@ -64,14 +64,14 @@
 ### Any story of the solar system's birth has to explain seven clues · *defined*
 **Definition:** A theory has to explain all the clues, not only one. The solar system gives at least seven.
 
-Look at the solar system from above the Sun's north pole. Clue one: all eight planets go round the Sun the same way. Clue two: their orbits lie almost in one flat plane, within about 7 degrees of each other. Clue three: the orbits are nearly circles. Clue four: the Sun spins the same way too. Clue five: the four planets near the Sun are small and rocky, and the four far away are large. Clue six: the oldest meteorites, and rocks from the Moon and the Earth, are all about 4.4 to 4.57 billion years old. Clue seven: the Sun holds 99.86 percent of the mass but only a tiny share of the spin. A theory that explains only one clue is weak. One that explains all seven is strong.
+Look at the solar system from above the Sun's north pole. Clue one: all eight planets go round the Sun the same way. Clue two: their orbits, the paths they follow, lie almost in one flat plane, like a table top. Clue three: the orbits are nearly circles. Clue four: the Sun spins the same way too. Clue five: the four planets near the Sun are small and rocky, and the four far away are large. Clue six: the oldest meteorites, and rocks from the Moon and the Earth, are all about 4.4 to 4.57 billion years old. Clue seven: the Sun holds 99.86 percent of the mass but only a tiny share of the spin. A later card explains spin. A theory that explains only one clue is weak. One that explains all seven is strong.
 - e.g. Most moons go round their planets in that same direction too, in a flat plane.
 - e.g. Think of seven witnesses in a case. A story that fits one witness and not the rest is not enough.
-- e.g. Comets fall in from every direction. That shows that the far cloud they come from is round, while the planets come from a flat disc.
+- e.g. Comets are lumps of ice and rock that grow tails near the Sun. They fall in from every direction. That shows that the far cloud they come from is round, while the planets come from a flat disc.
 ### Several stories were tried, and one spinning cloud won · *defined*
 **Definition:** The nebular hypothesis says the Sun and planets formed from one spinning cloud of gas and dust. It was proposed in the 1700s and rebuilt in the 1900s.
 
-In 1734 Emanuel Swedenborg, and in 1755 Immanuel Kant, suggested that the Sun and planets grew from one spinning cloud. In 1796 Pierre-Simon Laplace described it in more detail. Rivals appeared. In 1749 Georges-Louis Leclerc de Buffon said a comet hit the Sun and flung out the matter for the planets. Around 1900, Thomas Chamberlin and Forest Moulton said a star passing close pulled out a stream of gas. These ideas explained a few clues but made planet families very rare. In 1939 Lyman Spitzer showed that hot gas torn from the Sun would spread out and not clump. By the 1970s the cloud idea was back, rebuilt with more careful physics.
+People have long asked how the planets began, and the answers have changed. A hypothesis is a first idea that can be tested. In 1734 Emanuel Swedenborg, and in 1755 Immanuel Kant, suggested that the Sun and planets grew from one spinning cloud. In 1796 Pierre-Simon Laplace described it in more detail. Rivals appeared. In 1749 Georges-Louis Leclerc de Buffon said a comet hit the Sun and flung out the matter for the planets. Around 1900, Thomas Chamberlin and Forest Moulton said a star passing close pulled out a stream of gas. These ideas explained a few clues but made planet families very rare. In 1939 Lyman Spitzer showed that hot gas torn from the Sun would spread out and not clump. By the 1970s the cloud idea was back, rebuilt with more careful physics.
 - e.g. Buffon's idea needs one rare crash. The cloud idea needs only what clouds do all the time.
 - e.g. A good theory sticks its neck out. The cloud idea predicted discs round young stars, and the discs were found.
 - e.g. Telescopes now show discs of gas and dust round hundreds of young stars.
@@ -82,7 +82,7 @@ In 1734 Emanuel Swedenborg, and in 1755 Immanuel Kant, suggested that the Sun an
 ### The Sun holds almost all the mass but almost none of the spin, and that nearly sank the cloud idea · *idea*
 **Definition:** Angular momentum is the amount of spin a system has. It cannot just vanish. The Sun holds 99.86 percent of the mass of the solar system but only a tiny share of its spin.
 
-When a cloud shrinks, it must spin faster, like a skater who pulls in her arms. If the Sun had kept all the spin of the cloud, it would spin so fast that it would fly apart. In fact, the Sun turns once in about 25 days, quite slowly. Almost all the spin of the solar system, about 99 percent, is in the orbits of the planets. Jupiter alone holds about 60 percent. So spin must have been carried out of the middle into the disc. Laplace's version failed here. Today scientists think that magnetic fields and winds carry the spin out, though the details are still being worked out.
+Anything that turns has spin. A spinning top keeps spinning unless something slows it. Scientists call the amount of spin angular momentum, and it cannot just disappear. When a cloud shrinks, it must spin faster, like a skater who pulls in her arms. If the Sun had kept all the spin of the cloud, it would spin so fast that it would fly apart. In fact, the Sun turns once in about 25 days, quite slowly. Almost all the spin of the solar system, about 99 percent, is in the orbits of the planets. Jupiter alone holds about 60 percent. So spin must have been carried out of the middle into the disc. Laplace's version failed here. Today scientists think that magnetic fields and winds carry the spin out. A magnetic field is the push and pull round a magnet. The details are still being worked out.
 - e.g. Turn slowly on the spot with your arms stretched out, then pull them in. You turn faster.
 - e.g. The Sun's equator turns at about 2 kilometres each second, while Jupiter moves round the Sun at about 13 kilometres each second.
 - e.g. In 1974 Donald Lynden-Bell and Jim Pringle showed how material moves in a disc. A little material can move out and carry away the spin while most falls inward.
@@ -92,21 +92,21 @@ When a cloud shrinks, it must spin faster, like a skater who pulls in her arms. 
 ### A table of the planets shows the pattern: distance, density and weight · *defined*
 **Definition:** An astronomical unit, or AU, is the average distance from the Earth to the Sun, about 150 million kilometres. It is a handy ruler for the planets.
 
-Measure the planets in AU. Mercury is 0.39, Venus 0.72, Earth 1, Mars 1.52, Jupiter 5.2, Saturn 9.6, Uranus 19.2 and Neptune 30.1. Now look at density, how much is packed into each cubic centimetre. The four near ones are 3.9 to 5.5 grams, rock and metal. The giants are 0.7 to 1.6 grams, mostly gas and ice. Now weigh them. The four rocky planets together weigh only about 2 Earths. The four giants together weigh about 445 Earths, about 225 times as much. The sorting is sharp. Between Mars and Jupiter lies the asteroid belt, at about 2.2 to 3.3 AU.
+Measure the planets in AU. Mercury is 0.39, Venus 0.72, Earth 1, Mars 1.52, Jupiter 5.2, Saturn 9.6, Uranus 19.2 and Neptune 30.1. Now look at density, how much is packed into each cubic centimetre. The four near ones are 3.9 to 5.5 grams, rock and metal. The giants are 0.7 to 1.6 grams, mostly gas and ice. Now weigh them. The four rocky planets together weigh only about 2 Earths. The four giants together weigh about 445 Earths, about 225 times as much. The sorting is sharp. Between Mars and Jupiter lies the asteroid belt, a ring of rocky lumps called asteroids, at about 2.2 to 3.3 AU.
 - e.g. Light takes about 8 minutes from the Sun to the Earth, about 43 minutes to Jupiter and about 4 hours to Neptune.
 - e.g. Jupiter alone weighs about 2.5 times as much as all the other planets together.
 - e.g. The Earth is the densest of the eight planets, because its own weight squeezes its rock and metal.
 ### The cloud round the young Sun was hot near the Sun and cold far away · *defined*
 **Definition:** A dark rock in sunlight settles at a temperature that depends on how strong the sunlight is. The farther from the Sun, the weaker the sunlight, and the colder the rock.
 
-Sunlight spreads out as it travels. At twice the distance it is four times weaker, and at 5 times the distance it is 25 times weaker. A dark rock at the Earth's distance, with no air to warm it, settles near 5 degrees Celsius. At Jupiter's distance, where sunlight is 27 times weaker, the same rock settles near minus 150 degrees. At Neptune's distance it settles near minus 220 degrees. This is a simple model. The real young disc also had heat from falling gas, and its thick layers shaded its middle. The young Sun was only about 70 percent as bright as today. But the main pattern holds: hot inside, cold outside.
+Sunlight spreads out as it travels. At twice the distance it is four times weaker, and at 5 times the distance it is 25 times weaker. A dark rock at the Earth's distance, with no air to warm it, settles near 5 degrees Celsius. At Jupiter's distance, where sunlight is 27 times weaker, the same rock settles near minus 150 degrees. At Neptune's distance it settles near minus 220 degrees. This is a simple guess worked out by sums. The real young disc also had heat from falling gas, and its thick layers shaded its middle. The young Sun was only about 70 percent as bright as today. But the main pattern holds: hot inside, cold outside.
 - e.g. A patch of sunlight on a floor feels warm and the shade beside it feels cool. Move far from a source of heat and the heat fades.
 - e.g. Telescopes can map the temperature of discs round young stars, and they find the heat falling outward.
 - e.g. The same fall with distance is why Mercury is baked and Neptune is frozen.
 ### At about 3 AU, water turned from vapour to ice: the frost line · *defined*
 **Definition:** The frost line, or snow line, is the distance from the Sun beyond which water is frozen into ice grains instead of staying as vapour.
 
-In the thin gas of the young cloud, water freezes at about minus 120 degrees Celsius, much colder than in a freezer. In the cloud round the young Sun, that temperature was reached at about 3 AU, or about 450 million kilometres. That is in the middle of today's asteroid belt. Inside the line, water stayed as vapour, and only rock and metal were solid. Outside the line, water also became ice grains. So the building material changed at a line. The line was not fixed. It moved inward as the cloud cooled and outward as the Sun grew brighter. Best estimates put it between 2 and 5 AU at different stages.
+In the thin gas of the young cloud, water freezes at about minus 120 degrees Celsius, much colder than in a freezer. In the cloud round the young Sun, that temperature was reached at about 3 AU, or about 450 million kilometres. That is in the middle of today's asteroid belt. Water vapour is water as an invisible gas, like the steam above a pot. Inside the line, water stayed as vapour, and only rock and metal were solid. Outside the line, water also became ice grains. So the building material changed at a line. The line was not fixed. It moved inward as the cloud cooled and outward as the Sun grew brighter. Best estimates put it between 2 and 5 AU at different stages.
 - e.g. Ceres, the biggest object in the asteroid belt, is about a quarter water by weight.
 - e.g. The asteroids in the inner belt are mostly dry rock, and those in the outer belt are darker and richer in water-bearing minerals.
 - e.g. In the Cold Ruler Line, breath fogged only on the cold part of a steel ruler, and a sharp line divided the fog from no fog.
@@ -145,7 +145,7 @@ Ice-coated pebbles from farther out drift inward on the headwind. When they cros
 ### A giant planet begins as a core of about ten Earths, then catches gas in a race against the clock · *idea*
 **Definition:** Core accretion is the idea that a giant planet first builds a solid core. When the core is heavy enough, its gravity pulls in a thick layer of gas.
 
-A growing core pulls on the gas around it. While the core is small, the gas leaks away. When the core reaches about 10 times the mass of the Earth, its gravity can hold a thick atmosphere. Then the gas piles on faster and faster. Jupiter ended with about 318 Earth masses, most of it gas. But there is a deadline. The gas of a disc lasts only a few million years, and by about 10 million years most is gone. A core that finishes too late finds the gas gone. So a giant planet is the winner of a race between a growing core and a fading disc.
+A growing core pulls on the gas around it. While the core is small, the gas leaks away. When the core reaches about 10 times the mass of the Earth, its gravity can hold a thick atmosphere, a deep layer of gas. Then the gas piles on faster and faster. Jupiter ended with about 318 Earth masses, most of it gas. But there is a deadline. The gas of a disc lasts only a few million years, and by about 10 million years most is gone. A core that finishes too late finds the gas gone. So a giant planet is the winner of a race between a growing core and a fading disc.
 - e.g. Saturn has about 95 Earth masses, and its core is estimated at a few to a few tens of Earth masses.
 - e.g. Among young stars, about half still have discs at about 3 million years, and almost none by about 10 million years.
 - e.g. Measurements by the Juno spacecraft since 2016 suggest that Jupiter's core is not a hard solid ball but a fuzzy mix.
@@ -159,7 +159,7 @@ Far from the Sun, everything takes longer. A planet's orbit is longer, and the m
 ### How are giant planets made: from a core growing up, or from a clump of gas collapsing at once? · *debated*
 **Definition:** Core accretion builds a giant from a solid core that catches gas. Disc instability says a clump of gas in the disc can collapse directly into a giant planet.
 
-Scientists have two main ideas. Core accretion, developed by James Pollack and colleagues in 1996, grows a core first and then catches gas. It takes a few million years. Disc instability was proposed by Gerard Kuiper in 1951 and revived by Alan Boss in 1997. It says a heavy, cool disc can break into clumps. Each clump shrinks into a giant planet in only a few thousand years. The evidence is mixed. Giants are more common round stars rich in heavy elements, which favours cores. But some giants circle far out, where cores would take too long. Four planets of the star HR 8799 lie 15 to 70 AU out. The first three were photographed in 2008, and a fourth in 2010.
+Scientists have two main ideas. Core accretion, developed by James Pollack and colleagues in 1996, grows a core first and then catches gas. It takes a few million years. Disc instability was proposed by Gerard Kuiper in 1951 and revived by Alan Boss in 1997. It says a heavy, cool disc can break into clumps. Each clump shrinks into a giant planet in only a few thousand years. The evidence is mixed. Giants are more common round stars rich in heavy elements, which are all atoms other than hydrogen and helium, which favours cores. But some giants circle far out, where cores would take too long. Four planets of the star HR 8799 lie 15 to 70 AU out. The first three were photographed in 2008, and a fourth in 2010.
 - e.g. In 2005 Debra Fischer and Jeff Valenti showed that stars with more heavy elements are much more likely to have giant planets.
 - e.g. The Sun's four giants fit core accretion, but that does not prove the idea.
 - e.g. A newer idea, pebble accretion, from Michiel Lambrechts and Anders Johansen in 2012, lets cores grow fast by sweeping up drifting pebbles. It fits both quick growth and far-out giants.
@@ -170,7 +170,7 @@ Scientists have two main ideas. Core accretion, developed by James Pollack and c
 **Definition:** Planetary embryos are bodies about the size of the Moon or Mars that formed early. Rocky planets grew by embryos colliding and merging over tens of millions of years.
 
 The inner disc held very little solid material. Embryos grew to about the size of the Moon or Mars within a few million years. Then, as the gas faded, embryos pulled on one another, crashed and merged. The Earth took tens of millions of years to finish, and the Moon-forming crash came perhaps 50 to 100 million years after the start. Radioactive clocks in meteorites suggest that Mars formed within only a few million years and then stopped growing. So Mars may be an embryo that never merged into something bigger, a survivor of the earliest days. Meanwhile, the core of Jupiter may have formed within about a million years.
-- e.g. A clock in the rocks: hafnium-182 turns into tungsten-182 with a half-life of about 9 million years. The tungsten in a planet's rock shows how early its metal core formed.
+- e.g. A clock in the rocks: hafnium-182 turns into tungsten-182 with a half-life of about 9 million years. A half-life is the time for half of the atoms to change. The tungsten in a planet's rock shows how early its metal core formed.
 - e.g. In Earth masses: Earth 1, Venus 0.82, Mars 0.11, Mercury 0.055.
 - e.g. Mercury is only 0.055 Earth masses but about 70 percent of it is iron, a puzzle that crashes may help to explain.
 - **Nicolas Dauphas and Ann Pourmand, in 2011:** Hafnium and tungsten clocks in Mars rocks show that Mars grew to about half its size in about 2 million years or less. That is far faster than the Earth, so Mars looks like a leftover early embryo.
@@ -182,7 +182,7 @@ Atoms of one kind can come in several weights, called isotopes. For oxygen, the 
 - e.g. A small share of the carbon-rich group may have helped to bring water to the Earth, which is one reason the question matters.
 - e.g. The oldest solid bits in meteorites, called calcium-aluminium-rich inclusions, are about 4.567 billion years old.
 - e.g. Two atoms of oxygen can have the same chemistry but different weights. Two bags of rice can also look the same and weigh 1 and 1.1 kilograms.
-- **Thomas Kruijer and colleagues, in 2017:** Jupiter's core formed within about a million years and grew big enough to open a gap in the disc. This kept the inner and outer reservoirs apart.
+- **Thomas Kruijer and colleagues, in 2017:** Jupiter's core formed within about a million years and grew big enough to open a gap in the disc. This kept the inner and outer regions apart.
 - **Ramon Brasser and Stephen Mojzsis, in 2020:** A pressure bump in the gas near the snow line could keep the two kinds apart, without needing a giant planet so early.
 ### Jupiter has its own small solar system of moons, built and sorted the same way · *defined*
 **Definition:** Jupiter's four big moons are Io, Europa, Ganymede and Callisto. They formed in a disc of gas and dust round the young Jupiter, much as the planets formed round the Sun.

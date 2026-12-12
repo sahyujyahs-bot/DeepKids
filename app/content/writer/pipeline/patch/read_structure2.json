@@ -1,0 +1,45 @@
+{
+ "unit": "sci.planet-earth.structure-of-earth.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.11.examples.0",
+   "value": "The coasts of South America and Africa fit best at the edge of the continental shelf. This is the shallow sea floor just off the coast, and it fits better than the shoreline."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "The Earth acts like a giant magnet because of the iron churning in its core. Every few hundred thousand years, on average, its north and south poles swap places. When lava cools into new sea floor, tiny grains of iron mineral in it line up with the field of that time, and freeze. Ships towing instruments found stripes on the sea floor. One strip of rock has its field pointing one way, the next strip points the other way, and then the first way again. The stripes are the same on both sides of a ridge, like a mirror. In 1963 CE Fred Vine, Drummond Matthews and Lawrence Morley explained them: the ridge makes new rock, which records the field, and then moves away. The stripes are a tape recording of the spreading."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "The centre of the Earth cannot be visited, but it can be copied. Deep down, the rock above squeezes everything very hard. This squeeze is called pressure. In a diamond-anvil cell, a speck of rock smaller than a grain of salt is placed between the flat tips of two diamonds. Then the diamonds are pressed together. A laser heats the speck through the clear diamond. In this way, laboratories have reached the pressure at the Earth's centre, which is about 3.6 million times the air pressure at the ground. They have also reached heat of thousands of degrees. Scientists then see how the speck behaves, and how fast waves go through it. They compare the results with earthquake waves. Where they match, they have a good guess of what the deep Earth is made of."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.4.parent",
+   "value": "The strip should thin into a neck. Our estimate, not a measured result, is a thinnest place of perhaps 3 to 7 millimetres. An even spread would be thicker, at roughly 9 millimetres (8.6 worked out). Your dough may differ. It may split. A strip that is too dry splits too early, and one too wet sags. If the ends slip off the cards, press harder or use a little water."
+  },
+  {
+   "op": "insert",
+   "list": "quiz",
+   "after": "end",
+   "item": {
+    "t": "mcq",
+    "p": "A mango has a thin skin, thick flesh and a stone. Which layer of the Earth is like the thin skin?",
+    "opts": [
+     "The core",
+     "The crust",
+     "The mantle",
+     "The plate"
+    ],
+    "a": 1,
+    "why": "The crust is the thin outer skin of rock. The mantle is the thick flesh, and the core is the stone at the centre. A plate is a piece of the stiff shell, not a layer.",
+    "outcome": 0
+   }
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

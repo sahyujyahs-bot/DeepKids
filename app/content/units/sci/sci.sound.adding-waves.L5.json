@@ -12,14 +12,44 @@
   "art": "Two ceiling fans with wavy lines leaving each, and in between the lines add into a slowly swelling wave."
  },
  "outcomes": [
-  "I can add two waves point by point and say when they make a bigger wave and when they cancel.",
-  "I can explain how noise-cancelling headphones remove a hum, and why they work best on low, steady sounds.",
-  "I can explain why a string rings only in certain patterns, called standing waves.",
-  "I can explain why two close notes make one note that swells and fades, and work out how often.",
-  "I can say what it means that every steady sound is a mix of pure tones.",
-  "I can say why a short sound has a blurry pitch."
+  "You will be able to add two waves point by point, and say when they make a bigger wave and when they cancel.",
+  "You will be able to explain how noise-cancelling headphones remove a hum, and why they work best on low, steady sounds.",
+  "You will be able to explain why a string rings only in certain patterns, called standing waves.",
+  "You will be able to explain why two close notes make one note that swells and fades, and work out how often it swells.",
+  "You will be able to say what it means that every steady sound is a mix of simple, smooth waves called pure tones.",
+  "You will be able to say why a very short sound has a blurry pitch."
  ],
  "explanations": [
+  {
+   "concept": "A sound is a wave made by a vibration, with crests and troughs",
+   "definition": "A vibration is a quick back-and-forth shaking. A wave is that shaking passed on through a material, which is called the medium. A crest is the top of a wave and a trough is the dip.",
+   "description": "Strike a bell and touch it lightly. You can feel it buzz. That quick back-and-forth shaking is a vibration. The bell pushes the air next to it, and that air pushes the air beyond. A push passed on like this is a wave. The air that carries it is the medium. Shake a rope, and you see the wave. The top of a bump is a crest. The dip between two bumps is a trough.",
+   "examples": [
+    "A ghungroo on a dancer's ankle rings because tiny metal balls inside it shake. The shaking passes through the air as a wave.",
+    "Rest a hand on a dholak as it is played. The skin buzzes under your hand, and the air carries the wave to the listener.",
+    "Drop a pebble in a bucket. The ripples are waves in water, and the water is their medium."
+   ],
+   "one_view": "That a vibration passes on as a wave through a medium is measured and agreed.",
+   "art": "A hand lightly touching a ringing bell, with rings spreading through the air, and beside it a rope with one crest and one trough marked.",
+   "context": "This card says in plain words what a vibration, a wave, a medium, a crest and a trough are.",
+   "perspectives": [],
+   "status": "defined"
+  },
+  {
+   "concept": "How big a wave is, and how often it comes, set loudness and pitch",
+   "definition": "Amplitude is the height of a wave, which is how big the shake is. Frequency is how many waves come each second. Pitch is how high or low a note sounds.",
+   "description": "Tap a tabla skin softly and then hard. A hard tap shakes the skin more widely, and the sound is louder. The size of the shake is the amplitude. Now pluck a short rubber band and a long one. The short one shakes more times each second. The number of waves each second is the frequency, counted in hertz. A higher frequency sounds like a higher note. How high or low a note sounds is its pitch. This lesson adds waves, so it needs these words.",
+   "examples": [
+    "A soft tap and a hard tap on a tabla have about the same pitch. Only the amplitude is different.",
+    "A thin sitar string has a higher frequency than a thick one, so it sounds higher.",
+    "A note of 440 hertz has 440 waves each second."
+   ],
+   "one_view": "Amplitude, frequency and pitch are measured and agreed. Pitch is what we hear, and frequency is what we count, so the two are close but not the same thing.",
+   "art": "A tabla skin tapped softly and hard, with a small and a large wave beside it, and two rubber bands, one short and one long.",
+   "context": "This card says in plain words what amplitude, frequency and pitch are.",
+   "perspectives": [],
+   "status": "defined"
+  },
   {
    "concept": "Waves add where they overlap, and then carry on as if nothing had happened",
    "status": "defined",
@@ -36,10 +66,10 @@
    "context": "This card gives the one rule that this whole lesson is built on."
   },
   {
-   "concept": "Waves that meet crest to crest make a wave twice as high, and crest to trough make none, and no energy is lost",
+   "concept": "Waves in step make a taller wave, waves out of step cancel, and the energy is not lost",
    "status": "defined",
    "definition": "Waves that line up are in step and add to a bigger wave. Waves that are half a wavelength apart are out of step and cancel. Energy only moves from the places where waves cancel to the places where they add.",
-   "description": "Take two equal sound waves, each of height 1. In step they make a wave of height 2. A wave twice as high carries four times the energy. Out of step they make a wave of height 0, which carries none. Now average the two cases. Four times the energy in some places and none in others gives, on average, twice the energy. That is exactly what two separate waves would carry. So energy is not destroyed when waves cancel. It is moved to the places where they add up. This is called interference. 'Cancel' means 'cancel here', and not 'vanish from the world'.",
+   "description": "Take two equal sound waves, each of height 1. In step, they make a wave of height 2. A wave twice as high shakes things four times as hard. Scientists say it has four times the energy. Out of step, they make a wave of height 0, which has none. Now average the two cases. Four times the energy in some places and none in others gives, on average, twice the energy. That is exactly what two separate waves would carry. So energy is not destroyed when waves cancel. It moves to the places where they add up. This is called interference. 'Cancel' means 'cancel here', and not 'vanish from the world'.",
    "examples": [
     "Two fingertips tapping a tray of water together should make lines where the water stays still, with rippling water in between.",
     "In step: height 2, energy 4. Out of step: height 0, energy 0. The average is 2, the same as two waves apart.",
@@ -69,11 +99,13 @@
    "concept": "Noise-cancelling headphones add a mirror-image wave to remove a steady hum",
    "status": "defined",
    "definition": "A microphone listens to the noise. A speaker plays the opposite wave, a crest where the noise has a trough. The two add to nearly nothing.",
-   "description": "A noise-cancelling headphone has a tiny microphone near each ear cup. It listens to the noise, such as the drone of an aircraft engine. A chip flips the wave upside down and plays it from a speaker inside the cup. Each crest of the noise meets a trough of the copy, and the sum is close to flat. The German physicist Paul Lueg patented the idea in the 1930s, and the Class 5 lesson on noise tells how engineers developed it. In December 1986 the pilots Jeana Yeager and Dick Rutan flew the aircraft Voyager non-stop round the world. The flight took about nine days, with the engine just behind them. They wore early noise-cancelling headsets.",
+   "description": "A noise-cancelling headphone has a tiny microphone near each ear cup. It listens to the noise, such as the drone of an aircraft engine. A chip flips the wave upside down and plays it from a speaker inside the cup. Each crest of the noise meets a trough of the copy, and the sum is close to flat.",
    "examples": [
     "A steady engine hum or a fan's drone is cancelled well. A sudden clap is not.",
     "Some cars play the opposite of the engine's hum through the car's speakers to make the cabin quieter.",
-    "On a train, cancelling takes away the rumble of the wheels and leaves voices."
+    "On a train, cancelling takes away the rumble of the wheels and leaves voices.",
+    "The German physicist Paul Lueg patented the idea in the 1930s. The Class 5 lesson on noise tells how engineers developed it.",
+    "In December 1986 the pilots Jeana Yeager and Dick Rutan flew the aircraft Voyager non-stop round the world. The flight took about nine days, with the engine just behind them. They wore early noise-cancelling headsets."
    ],
    "perspectives": [],
    "one_view": "That a copy of a wave turned upside down cancels the wave is plain adding. How well it works depends on the sound, which is the next card.",
@@ -99,7 +131,7 @@
    "concept": "Many waves adding by chance can make a freak wave, as in the Draupner wave of 1995",
    "status": "debated",
    "definition": "A rogue wave is a wave more than twice as high as the waves around it. Scientists agree they exist and argue about how often they appear and what makes them.",
-   "description": "Sea waves come in all lengths, and they add as they cross. Mostly the sum is ordinary. Now and then many crests meet at one place and one moment, and a very tall wave appears and passes. On 1 January 1995 a laser instrument on the Draupner oil platform in the North Sea measured a wave about 25 metres high. The waves around it were about 12 metres high. For many years such waves were called sailors' tales. Scientists now agree they are real. They disagree about how often they happen and why. Some say that chance adding of waves is enough. Others say that waves can also feed energy into each other and focus it.",
+   "description": "Adding can make big waves too, and not only quiet places. Sea waves come in all lengths, and they add as they cross. Mostly the sum is ordinary. Now and then many crests meet at one place and one moment, and a very tall wave appears and passes. On 1 January 1995 a laser instrument on the Draupner oil platform in the North Sea measured a wave about 25 metres high. The waves around it were about 12 metres high. For many years such waves were called sailors' tales. Scientists now agree they are real. They disagree about how often they happen and why. Some say that chance adding of waves is enough. Others say that waves can also feed energy into each other and focus it.",
    "examples": [
     "A ship's captain who has seen waves of 5 metres all night can meet one of 12 metres without warning.",
     "On a beach, a wave much taller than the ones before it is sometimes called a 'sneaker wave'. It can catch people at the water's edge.",
@@ -122,10 +154,10 @@
    "concept": "A string fixed at both ends can ring only in certain patterns, called standing waves",
    "status": "defined",
    "definition": "Waves bounce back from the fixed ends of a string and add to the waves still going out. Only waves that fit a whole number of half-wavelengths into the string survive.",
-   "description": "Stretch a string 65 centimetres long between two fixed points. A wave runs along it, reaches the end, and bounces back upside down. The returning wave adds to the wave still going out. Most wavelengths give a muddle. But if exactly one half wavelength fits the string, or two halves, or three, the sum is a neat pattern that stands in place. The ends do not move, and the places between them swing. The longest pattern has a wavelength of 130 centimetres, twice the string's length. The next has 65, then 43. The frequencies are 1, 2 and 3 times the lowest. These are the overtones of the Class 4 lesson. Now we see why they come in those numbers.",
+   "description": "A wave can also add to its own echo. That is how a string works. Stretch a string 65 centimetres long between two fixed points. A wave runs along it, reaches the end, and bounces back upside down. The returning wave adds to the wave still going out. Most wavelengths give a muddle. But if exactly one half wavelength fits the string, or two halves, or three, the sum is a neat pattern that stands in place. The ends do not move, and the places between them swing. The longest pattern has a wavelength of 130 centimetres, twice the string's length. The next has 65, then 43. The frequencies are 1, 2 and 3 times the lowest. These are the overtones of the Class 4 lesson. Now we see why they come in those numbers.",
    "examples": [
     "On a 65-centimetre string playing 330 hertz, the waves run along the string at about 430 metres each second, faster than sound in air.",
-    "Touch a string lightly at its middle. A still point is forced there, so only patterns with a still point in the middle survive. These are the 2nd, 4th and 6th multiples.",
+    "Touch a string lightly at its middle. A still point is forced there. Only patterns with a still point in the middle survive, and these have 2, 4 or 6 times the lowest frequency.",
     "A skipping rope shaken at the right speed forms one neat loop. Shaken faster, it makes two loops."
    ],
    "perspectives": [],
@@ -156,7 +188,7 @@
    "examples": [
     "In a bare hall with parallel walls, certain notes ring and boom, and speech sounds muddy.",
     "A singer in a bathroom finds one low note that is much louder than the rest.",
-    "Hot spots 6 centimetres apart, doubled to a wave of 12.2 centimetres and multiplied by 2,450 million hertz, give about 300 million metres each second."
+    "Hot spots in an oven are about 6.1 centimetres apart, so the wave is about 12.2 centimetres long. Multiply 12.2 centimetres by 2,450 million hertz and you get about 300 million metres each second, the speed of light."
    ],
    "perspectives": [],
    "one_view": "That rooms and ovens have standing waves is plain geometry and measurement, and is used by acoustics designers and oven makers.",
@@ -166,8 +198,8 @@
   {
    "concept": "Beats: two close notes make one note at the middle pitch that swells and fades",
    "status": "defined",
-   "definition": "Frequency means how many waves each second. Two steady notes of nearby frequencies are heard as one note with a pitch halfway between them. Its loudness swells and fades as many times each second as the gap between the frequencies.",
-   "description": "Play 440 and 444 hertz together. You do not hear two notes. You hear one note at roughly 442 hertz, swelling and fading 4 times each second. Why 4? In one second, one wave gains 4 whole crests on the other. So 4 times a second the two are in step and loud, and 4 times they are out of step and soft. The Class 4 lesson counted the swells. Here is the picture. The sum of two waves is a fast wave with a slowly changing size. The fast part has the average frequency, and the slow part swells at the gap. Piano tuners count beats. On a well-tuned piano, the fifth from A to E beats about 1.5 times each second, on purpose. The beat is between the third multiple of A and the second multiple of E.",
+   "definition": "Two steady notes with nearly the same frequency are heard as one note with a pitch halfway between them. Its loudness swells and fades as many times each second as the gap between the two frequencies.",
+   "description": "Play 440 and 444 hertz together. You do not hear two notes. You hear one note at roughly 442 hertz, swelling and fading 4 times each second. Why 4? In one second, one wave gains 4 whole crests on the other. So 4 times a second the two are in step and loud, and 4 times they are out of step and soft. Here is the picture. The sum of two waves is a fast wave with a slowly changing size. The fast part has the average frequency, and the slow part swells at the gap. Piano tuners count beats. On a well-tuned piano, the fifth from A to E beats about 1.5 times each second, on purpose. The beat comes from the 3rd multiple of A, which is 3 times its frequency, and the 2nd multiple of E.",
    "examples": [
     "Two ceiling fans humming on nearly the same note make a slow wah, wah, wah.",
     "On a plane with two engines, a slow throb in the cabin is the two engines' beats.",
@@ -182,7 +214,7 @@
    "concept": "When the beats get fast enough, some listeners hear a new low note at the beat rate",
    "status": "idea",
    "definition": "Two loud notes more than about 20 hertz apart can seem to make a third, lower note at the gap. That note is not in the air.",
-   "description": "At 4 beats a second you can count the swells. At 30 they blur into a roughness. At 100 or more, some listeners hear a faint third note. Play 1,000 and 1,200 hertz together, softly. Many people hear a low note at 200 hertz, the gap between them. The violinist Giuseppe Tartini described such third sounds in about 1714 CE. Part of this seems to be made inside the ear, which does not respond in a perfectly straight-line way. Part may be made in the brain. So this note is not in the air at all. The air holds only two notes. The third is made by the listener. How much comes from the ear and how much from the brain is still studied.",
+   "description": "At 4 beats a second you can count the swells. At 30 they blur into a roughness. At 100 or more, some listeners hear a faint third note. Play 1,000 and 1,200 hertz together, softly. Many people hear a low note at 200 hertz, the gap between them. The violinist Giuseppe Tartini described such third sounds in about 1714 CE. Part of this seems to be made inside the ear, which does not respond evenly to every loudness. Part may be made in the brain. So this note is not in the air at all. The air holds only two notes. The third is made by the listener. How much comes from the ear and how much from the brain is still studied.",
    "examples": [
     "A violinist playing two high notes together hears a third, low note under them.",
     "A pair of whistles blown softly can give a deep hum in the listener's head.",
@@ -195,7 +227,7 @@
     },
     {
      "who": "Hermann von Helmholtz, in 1856 CE",
-     "explanation": "He explained third notes by the ear's response, which does not follow loudness in a straight line. This makes the ear add and subtract the two notes itself."
+     "explanation": "He explained third notes by the ear's response, which does not follow loudness in proportion. This makes the ear add and subtract the two notes itself."
     }
    ],
    "art": "A listener's ear with two thin waves going in and a thicker third, slower wave drawn inside the ear.",
@@ -205,7 +237,7 @@
    "concept": "Every steady sound is a recipe of pure tones, as Fourier showed",
    "status": "defined",
    "definition": "A pure tone is a smooth wave of one frequency. Any steady wave can be built by adding pure tones, each with the right size.",
-   "description": "A tuning fork gives a nearly pure tone, a smooth wave of one frequency. A veena note is not smooth. It is a sum of a pure tone and its multiples, each of a particular size. Take a steady, square-looking wave. Add a pure tone, then one at 3 times the frequency with one-third the size, then one at 5 times with one-fifth the size. Already the sum looks squarer. Adding more makes the corners sharper. The French mathematician Joseph Fourier began this idea in 1807 CE. He was not studying sound. He was studying how heat flows in a metal bar. Every steady sound has such a recipe, and the recipe decides how the sound sounds.",
+   "description": "Now the other way round: can we take one sound apart into simple waves? A tuning fork gives a nearly pure tone, a smooth wave of one frequency. A veena note is not smooth. It is a sum of a pure tone and its multiples, each of a particular size. Take a steady wave with flat tops and flat bottoms, like a row of steps. Add a pure tone, then one at 3 times the frequency with one-third the size, then one at 5 times with one-fifth the size. Already the sum looks squarer. Adding more makes the corners sharper. The French mathematician Joseph Fourier began this idea in 1807 CE. Every steady sound has such a recipe, and the recipe decides how the sound sounds.",
    "examples": [
     "A flute played softly in its low range is close to a pure tone. A sitar note has a long row of tones.",
     "A buzzer's square-looking wave is the 1st, 3rd and 5th tones, each smaller than the one before.",
@@ -228,7 +260,7 @@
    "concept": "A spectrum is a picture of the recipe, and a spectrogram shows how it changes in time",
    "status": "defined",
    "definition": "A spectrum shows how much of each pitch is in a sound. A spectrogram shows the pitches across time.",
-   "description": "A spectrum is a row of bars. Each bar is one pitch, and its height is how much of that pitch is in the sound. A flute note shows one tall bar and a few small ones. A veena note shows a tall bar and a long row of smaller ones at 2, 3 and 4 times the pitch. A spectrogram turns the picture on its side and lets time run along. Pitch goes up the page and brightness shows strength. A koel's rising call shows as a climbing line. A phone app can draw one as you listen. Apps that name a bird by listening to the song use these pictures. A spectrogram lets you see what the ear does without seeing.",
+   "description": "How can we draw this recipe on paper? A spectrum is a row of bars. Each bar is one pitch, and its height is how much of that pitch is in the sound. A flute note shows one tall bar and a few small ones. A veena note shows a tall bar and a long row of smaller ones at 2, 3 and 4 times the pitch. A spectrogram turns the picture on its side and lets time run along. Pitch goes up the page and brightness shows strength. A koel's rising call shows as a climbing line. A phone app can draw one as you listen. Apps that name a bird by listening to the song use these pictures. A spectrogram lets you see what the ear does without seeing.",
    "examples": [
     "A koel's call shows a rising row of bright lines.",
     "Speech shows bands of brightness that move as the mouth changes shape.",
@@ -243,11 +275,12 @@
    "concept": "The ear takes the recipe apart: different places along the cochlea answer different pitches",
    "status": "defined",
    "definition": "The strip inside the cochlea is stiff and narrow at one end and loose and wide at the other. So each pitch makes a different place shake most.",
-   "description": "Inside the coiled cochlea, a strip called the basilar membrane is narrow and stiff near the entrance, and wide and loose at the far end. A high pitch shakes the strip near the entrance. A low pitch shakes it near the far end. So every pitch has its own place, and a mixed sound shakes many places at once. The ear does Fourier's sum in reverse. It splits a sound into its pure tones before the brain sees it. The Hungarian-born scientist Georg von Bekesy found this by watching the membrane in cochleas taken from people who had died. He won the Nobel Prize in 1961. The strip is about 3.5 centimetres long when unrolled.",
+   "description": "Does the ear do this splitting? Deep in the ear is the cochlea, a coiled tube like a snail shell. Inside it, a strip called the basilar membrane is narrow and stiff near the entrance, and wide and loose at the far end. A high pitch shakes the strip near the entrance. A low pitch shakes it near the far end. So every pitch has its own place, and a mixed sound shakes many places at once. The ear does Fourier's sum in reverse. It splits a sound into its pure tones before the brain sees it. The strip is about 3.5 centimetres long when unrolled.",
    "examples": [
     "Hearing loss from noise often takes the high notes first, because the hair cells near the entrance wear out first.",
     "A whistle at 4,000 hertz shakes a place near the entrance, and a low drum at 100 hertz shakes a place near the far end.",
-    "A sound with many tones shakes many places at once, and the brain reads them together."
+    "A sound with many tones shakes many places at once, and the brain reads them together.",
+    "The Hungarian-born scientist Georg von Bekesy found this by watching the membrane in cochleas taken from people who had died. He won the Nobel Prize in 1961."
    ],
    "perspectives": [],
    "one_view": "That different places along the cochlea answer different pitches is measured and agreed. How the brain reads these signals is covered in the cards that follow.",
@@ -258,7 +291,7 @@
    "concept": "The missing note: tones at 200, 300 and 400 hertz are heard as a note of 100 hertz",
    "status": "debated",
    "definition": "The pitch we hear can be set by the steady gap between tones, even when no tone at that pitch is present.",
-   "description": "Play tones of 200, 300 and 400 hertz together, with nothing at 100. People hear a note of 100 hertz. The ear and brain take the steady gap between the tones as the pitch. Small phone speakers cannot make 100 hertz at all, yet a bass line on a phone still sounds low. The multiples are there, so the brain fills in the missing note. Scientists agree this happens. They do not agree how. One view says that the brain compares the spacing of the tones. Another says that the brain counts the repeating pattern of the wave in time. Both views have support.",
+   "description": "The ear can even hear a note that is not there. Play tones of 200, 300 and 400 hertz together, with nothing at 100. People hear a note of 100 hertz. The ear and brain take the steady gap between the tones as the pitch. Small phone speakers cannot make 100 hertz at all, yet a bass line on a phone still sounds low. The multiples are there, so the brain fills in the missing note. Scientists agree this happens. They do not agree how. One view says that the brain compares the spacing of the tones. Another says that the brain counts the repeating pattern of the wave in time. Both views have support.",
    "examples": [
     "A small radio with a tiny speaker still seems to play a deep voice.",
     "A bass note on a veena is heard clearly on a phone recording that cannot hold the lowest tone.",
@@ -284,7 +317,7 @@
   {
    "concept": "Short sounds have blurry pitch: the shorter the sound, the wider its mix of tones",
    "status": "defined",
-   "definition": "A sound that lasts a time t has a mix of tones spread over at least about 1 divided by t hertz.",
+   "definition": "A short sound has a wide mix of tones. A sound that lasts 0.1 seconds is spread over about 10 hertz. In general, the spread is about 1 divided by the time in seconds.",
    "description": "A tambura note rings for seconds, and its pitch is sharp. A quick tap on a tabla lasts about a hundredth of a second. So its mix of tones is spread over roughly 100 hertz or more, and its pitch is blurred. A hand clap is shorter and spreads wider still. You cannot have a very short sound with a very sharp pitch. The Hungarian-born scientist Dennis Gabor wrote this down in 1946 CE. Physicists see a likeness with a rule in quantum physics, in which position and speed cannot both be sharp. The likeness is a parallel in the sums of waves. It is not a proof of anything about minds or the quantum world.",
    "examples": [
     "A sharp click has a very wide mix of tones, and no clear pitch.",
@@ -300,7 +333,7 @@
    "concept": "Adding light waves can measure a change smaller than a proton: the LIGO detectors",
    "status": "defined",
    "definition": "An interferometer splits light into two beams, sends them down two paths and adds them again. The sum changes with a tiny change in path length.",
-   "description": "Split a beam of laser light. Send the halves down two tunnels 4 kilometres long at right angles, bring them back and add them. If the paths are equal, the two halves arrive in a fixed relation, and the sum has a fixed brightness. If one path changes by a tiny fraction of a wavelength, the brightness changes. This is how the LIGO detectors in the United States caught gravitational waves on 14 September 2015. The change they measured was about a thousandth of the width of a proton, a millionth of a millionth of a millionth of a metre. Scientists from institutes in India took part, and a detector called LIGO-India has been approved near Aundha, in the Hingoli district of Maharashtra.",
+   "description": "Adding waves can also work as a very fine ruler. Split a beam of laser light. Send the halves down two tunnels 4 kilometres long at right angles, bring them back and add them. If both paths stay equal, the halves add in the same way every time, and the brightness stays steady. If one path changes by a tiny fraction of a wavelength, the brightness changes. This is how the LIGO detectors in the United States caught gravitational waves on 14 September 2015. The change they measured was about a thousandth of the width of a proton, a millionth of a millionth of a millionth of a metre. Scientists from institutes in India took part, and a detector called LIGO-India has been approved near Aundha, in the Hingoli district of Maharashtra.",
    "examples": [
     "The same trick was used in 1887 by Albert Michelson and Edward Morley. They tested whether the speed of light changed with the Earth's motion.",
     "A thin film of soap shows colours because light from its front and back surfaces adds, with each colour in step at a different thickness.",
@@ -323,7 +356,7 @@
    "concept": "Is a sound one thing or many? A note is a sum, and yet we hear it as one",
    "status": "idea",
    "definition": "A sound can be taken apart into pure tones, yet the ear gives us one note. Where the 'one' comes from is not settled.",
-   "description": "A veena note is a sum of many pure tones, and the ear can split it. Yet you hear a single note, and you can tell that it is sa. You do not hear a crowd. In the same way, two phones with two close notes give one swelling note and not two sounds. So what is a sound: the sum or the parts? Physics treats it as a sum that can be taken apart. Psychologists treat the heard note as a whole made by the brain. Some Indian thinkers said that the meaning of a word is carried by the whole word, and not by its separate sounds. Nobody has a single account of how many things become one heard thing.",
+   "description": "Last, a puzzle about all this adding and splitting. A veena note is a sum of many pure tones, and the ear can split it. Yet you hear a single note, and you can tell that it is sa. You do not hear a crowd. In the same way, two phones with two close notes give one swelling note and not two sounds. So what is a sound: the sum or the parts? Physics treats it as a sum that can be taken apart. Psychologists treat the heard note as a whole made by the brain. Some Indian thinkers said that the meaning of a word is carried by the whole word, and not by its separate sounds. Nobody has a single account of how many things become one heard thing.",
    "examples": [
     "A choir sings many voices and you hear a chord.",
     "A taste of mango is many chemicals, and you taste one flavour.",
@@ -755,7 +788,7 @@
   },
   {
    "term": "Energy",
-   "meaning": "A word scientists use for what lets things move, heat up or change. There is no final definition. We use it as a number that stays the same when things change.",
+   "meaning": "What lets things move, heat up or change. There is no final definition of it. A wave twice as high has four times as much of it.",
    "example": "A swinging bell has energy of movement that it hands on to the air as sound.",
    "art": "A swinging bell passing its movement to the air."
   },
@@ -770,6 +803,30 @@
    "meaning": "What makes a veena sound different from a flute on the same note. It comes from the mix of pure tones in the sound.",
    "example": "You can tell a veena from a flute even when both play sa.",
    "art": "Two bar pictures of different heights."
+  },
+  {
+   "term": "Vibration",
+   "meaning": "A quick back-and-forth shaking.",
+   "example": "A bell you have struck vibrates, and you can feel it buzz.",
+   "art": "A bell with small shake lines."
+  },
+  {
+   "term": "Medium",
+   "meaning": "The material that a wave passes through, such as air or water.",
+   "example": "The air in a room is the medium for the sound of a dholak.",
+   "art": "Sound lines passing through air and water."
+  },
+  {
+   "term": "Amplitude",
+   "meaning": "How big a shake is. A bigger shake makes a louder sound.",
+   "example": "A hard tap on a tabla shakes the skin more widely than a soft tap.",
+   "art": "Two waves, one tall and one small."
+  },
+  {
+   "term": "Pitch",
+   "meaning": "How high or low a note sounds. A higher frequency gives a higher pitch.",
+   "example": "A thin sitar string has a higher pitch than a thick one.",
+   "art": "A high note and a low note drawn as fast and slow waves."
   }
  ],
  "experiments": [
