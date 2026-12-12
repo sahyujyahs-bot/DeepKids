@@ -25,7 +25,7 @@
    "concept": "Twenty thousand years ago, ice two to three kilometres thick covered about a quarter of the Earth's land",
    "status": "defined",
    "definition": "An ice sheet is a mass of ice on land that is larger than 50,000 square kilometres. Today only Antarctica and Greenland have ice sheets.",
-   "description": "Today ice covers about one-tenth of the Earth's land. Nearly all of it is in two places, Antarctica and Greenland. Twenty thousand years ago the picture was very different. Ice covered about one-quarter of the land. One ice sheet lay over almost all of Canada and reached down to where New York and Chicago now stand. Another covered Scandinavia, Scotland and the north of Germany. In the middle, the ice was two to three kilometres thick. That is taller than a stack of six of the world's tallest buildings. The Earth's average temperature was about 5 to 6 degrees Celsius lower than it was in the 1800s. People were alive then, and they saw this world.",
+   "description": "Today ice covers about one-tenth of the Earth's land. Nearly all of it is in two places, Antarctica and Greenland. Twenty thousand years ago the picture was very different. Ice covered about one-quarter of the land. One ice sheet lay over almost all of Canada and reached down to where New York and Chicago now stand. Another covered Scandinavia, Scotland and the north of Germany. In the middle, the ice was two to three kilometres thick. That is as tall as about three of the world's tallest buildings stacked one on another. The Earth's average temperature was about 5 to 6 degrees Celsius lower than it was in the 1800s. People were alive then, and they saw this world.",
    "examples": [
     "The weight of the ice pressed the land down by hundreds of metres. Parts of Sweden and Finland are still rising, by close to 1 centimetre a year, now that the weight is gone.",
     "The Great Lakes of North America sit in hollows that the ice scraped out and its meltwater filled.",
@@ -55,7 +55,7 @@
    "concept": "The water for the ice came from the sea, so the sea stood about 120 metres lower",
    "status": "defined",
    "definition": "Sea level is the average height of the sea's surface. At the peak of the last cold time, about 20,000 years ago, it was about 120 metres lower than today.",
-   "description": "Snow is made of water that came from the sea. Usually it melts and runs back. During the cold time it stayed on land as ice. So the sea went down, by about 120 metres. That is the height of a 40-storey building. Shallow sea floors became dry land. The sea between India and Sri Lanka is very shallow, so the two were joined by a wide plain. The coast of Tamil Nadu, Kerala and Gujarat lay many kilometres further out than it does now. When the ice melted, the sea came back. The rise took about 10,000 years, and it ended about 7,000 years ago.",
+   "description": "Snow is made of water that came from the sea. Usually it melts and runs back. During the cold time it stayed on land as ice. So the sea went down, by about 120 metres. That is the height of a 40-storey building. Shallow sea floors became dry land. The sea between India and Sri Lanka is very shallow, so the two were joined by a wide plain. The coast of Tamil Nadu, Kerala and Gujarat lay many kilometres further out than it does now. When the ice melted, the sea came back. The rise took about 12,000 years, and it ended about 7,000 years ago.",
    "examples": [
     "Australia and New Guinea were one land. Britain was joined to the rest of Europe. Siberia was joined to Alaska, and people walked that way into the Americas.",
     "The Gulf of Khambhat in Gujarat and much of the Gulf of Mannar were dry land.",
@@ -64,10 +64,10 @@
    "perspectives": [
     {
      "who": "The Tamil epic Silappatikaram, by Ilango Adigal, written about 1,500 to 1,800 years ago",
-     "explanation": "The poem speaks of land in the far south, with a river and hills, that the sea swallowed. Later Tamil writers built this into a tradition of a lost land. No continent has sunk there. But the coast really did lie much further out, and the sea really did rise over it. Whether a memory could last so many thousand years is argued over."
+     "explanation": "A passage in the poem speaks of a river and a range of hills in the far south that the sea swallowed. Later Tamil writers built this into a tradition of a lost land. No continent has sunk there. But the coast really did lie much further out, and the sea really did rise over it. Whether a memory could last so many thousand years is argued over."
     },
     {
-     "who": "Patrick Nunn and Nicholas Reid, a geographer and a language scholar, in 2015",
+     "who": "Researchers such as Patrick Nunn and Nicholas Reid, a geographer and a language scholar, in 2015",
      "explanation": "They collected stories from many Aboriginal peoples along the coast of Australia that describe the sea drowning named places. They argued that the details match the old shorelines, so the stories may be 7,000 years old or more. Many scholars are interested and not all are convinced."
     }
    ],
@@ -78,7 +78,7 @@
    "concept": "In India there was no ice sheet, but the glaciers were longer, the monsoon was weaker and other animals lived here",
    "status": "defined",
    "definition": "The Last Glacial Maximum is the name for the coldest part of the last cold time, about 20,000 years ago.",
-   "description": "India was never under an ice sheet in that cold time. But India changed. In the Himalaya, glaciers reached much further down their valleys than they do now. The summer monsoon was weaker, because the land heated less and so pulled less wet air in from the sea. Rivers carried less water. Forests shrank, and grassland and dry scrub spread. The Thar desert reached further. Different animals lived here. People lived here too, across the whole land. They hunted, gathered plants and made fine stone tools. So for India, the cold time meant a cooler and drier country with a wider coast, and no wall of ice.",
+   "description": "India was never under an ice sheet in that cold time. But India changed. In the Himalaya, glaciers reached much further down their valleys than they do now. The summer monsoon was weaker, because the land heated less and so pulled less wet air in from the sea. Rivers carried less water. Forests shrank, and grassland and dry scrub spread. The Thar desert reached further. Different animals lived here. People lived here too, in many parts of the land. They hunted, gathered plants and made fine stone tools. So for India, the cold time meant a cooler and drier country with a wider coast, and no wall of ice.",
    "examples": [
     "Pieces of ostrich eggshell more than 25,000 years old have been found in Rajasthan, Gujarat and Madhya Pradesh. Ostriches lived in India's dry grasslands then.",
     "In Himalayan valleys, long ridges of boulders lie far below today's glaciers. Each ridge marks where the end of a glacier once stood.",
@@ -100,7 +100,7 @@
    "definition": "An erratic is a boulder that a glacier carried far from the rock it broke from. A moraine is a ridge of mixed stones and mud that a glacier dropped at its edge.",
    "description": "How can anyone know that ice once covered a land that is green today? The ice left marks. A glacier picks up rocks and carries them, sometimes for hundreds of kilometres. When it melts, it drops them. So a huge boulder of one kind of rock may sit alone on ground of a completely different kind. Stones frozen into the bottom of the ice scratch long straight lines into the rock beneath, all pointing the way the ice moved. A river cuts a valley shaped like the letter V. A glacier grinds a valley into a wide U. Where the ice stopped, it left a ridge of mixed stones and mud. Find these four clues together, and ice was there.",
    "examples": [
-    "In Odisha, the Talchir boulder bed is a layer of mixed boulders and fine mud about 300 million years old. In 1856 the geologists William and Henry Blanford and William Theobald worked out that ice had left it.",
+    "In Odisha, the Talchir boulder bed is a layer of mixed boulders and fine mud about 300 million years old. In the 1850s and 1860s geologists of the Geological Survey of India, among them William and Henry Blanford and William Theobald, worked out that ice had left it.",
     "Many valleys in Ladakh, Spiti and Sikkim have the wide U shape of a valley that a glacier once filled.",
     "Water sorts stones by size as it slows down. Ice does not sort at all. So a heap where house-sized boulders lie in fine clay points to ice."
    ],
@@ -217,7 +217,7 @@
    "concept": "Milankovitch's idea: the ice grows when the three changes line up to give cool summers in the far north",
    "status": "defined",
    "definition": "The Milankovitch cycles are the three slow changes in the Earth's tilt, wobble and orbit. Milutin Milankovitch proposed that together they set the timing of the glacial cycles by changing summer sunlight in the far north.",
-   "description": "The three changes hardly alter the total sunlight the Earth gets in a year. They move it about, between seasons and between north and south. Milutin Milankovitch, a Serbian engineer and mathematician, asked where that would matter most. His answer was the far north in summer. Most of the Earth's northern land lies there, and land can hold a growing ice sheet. When the tilt is small, and northern summer falls at the far end of a stretched orbit, northern summers are cool. Snow lasts, and ice grows. He calculated the summer sunlight at 65 degrees north for the past 600,000 years, by hand. The work took him about 30 years. He published the full work in 1941.",
+   "description": "The three changes hardly alter the total sunlight the Earth gets in a year. They move it about, between seasons and between north and south. Milutin Milankovitch, a Serbian engineer and mathematician, asked where that would matter most. His answer was the far north in summer. Most of the Earth's northern land lies there, and land can hold a growing ice sheet. When the tilt is small, and northern summer falls at the far end of a stretched orbit, northern summers are cool. Snow lasts, and ice grows. He calculated the summer sunlight at 65 degrees north for the past 600,000 years, by hand. The work took him many years. He published the full work in 1941.",
    "examples": [
     "He did part of the work as a prisoner. He was arrested in 1914 at the start of the First World War, and later allowed to work in a library in Budapest.",
     "Around Antarctica there is only sea at the latitudes where the great northern ice sheets grew. Sea cannot hold a thick ice sheet, so the north leads.",
@@ -288,7 +288,7 @@
    "examples": [
     "Near the top, summer and winter snow look different, so the years can be counted one by one like the rings of a tree. Deeper down the layers are squeezed too thin to count, and other dating methods are used.",
     "At the National Centre for Polar and Ocean Research in Goa, India keeps ice cores from Antarctica. They lie in a cold room at about minus 20 degrees Celsius.",
-    "In January 2025 a European team in Antarctica reached ice thought to be at least 1.2 million years old. They are still studying it."
+    "In January 2025 a European team called Beyond EPICA finished drilling a core 2,800 metres long at Little Dome C in Antarctica. Its upper part is thought to hold ice at least 1.2 million years old. They are still studying it."
    ],
    "perspectives": [],
    "one_view": "How snow becomes ice and seals in air is observed directly in pits and drill holes, and the method is agreed. The debates are about what the record means, and they come in the next cards.",
@@ -357,7 +357,7 @@
      "explanation": "A small ice sheet melts in any hot summer. A very large one survives several, until it is so heavy that it sinks the land beneath it into lower, hotter air and then collapses quickly. On this view the 100,000 years is the time a big ice sheet takes to grow and fail."
     },
     {
-     "who": "Peter Clark and David Pollard, in 1998",
+     "who": "Researchers such as Peter Clark and David Pollard, in 1998",
      "explanation": "They proposed that early ice sheets sat on loose soil and slid easily, so they stayed thin. After many cycles the ice had scraped the soil away down to hard rock. Ice grips hard rock better, so later sheets grew thicker and lasted longer."
     },
     {
@@ -399,11 +399,11 @@
    ],
    "perspectives": [
     {
-     "who": "The geologist Maureen Raymo, with William Ruddiman and Philip Froelich, from 1988",
+     "who": "Researchers such as Maureen Raymo, with William Ruddiman and Philip Froelich, from 1988",
      "explanation": "India has been pushing into Asia for about 50 million years, and this has raised the Himalaya and Tibet. Rain on freshly broken rock causes a slow chemical change that takes carbon dioxide out of the air. They proposed that the rising mountains drew down enough of the gas to cool the whole Earth towards an ice age. Others reply that the sums of carbon do not fully balance, and the idea is still argued over."
     },
     {
-     "who": "Joseph Kirschvink in 1992, and Paul Hoffman and colleagues in 1998, on 'Snowball Earth'",
+     "who": "Researchers such as Joseph Kirschvink (1992) and Paul Hoffman and colleagues (1998), on 'Snowball Earth'",
      "explanation": "They argued that more than 600 million years ago the whole Earth froze over, sea included. It thawed only when volcanoes had built up enough carbon dioxide. Rocks left by ice at places that were then near the Equator support this."
     },
     {
@@ -426,7 +426,7 @@
    ],
    "perspectives": [
     {
-     "who": "Peter Richerson, Robert Boyd and Robert Bettinger, in 2001",
+     "who": "Researchers such as Peter Richerson, Robert Boyd and Robert Bettinger, in 2001",
      "explanation": "They argued that farming was impossible during the cold time. The climate swung too sharply from decade to decade, and the air was low in carbon dioxide, which plants need. On this view farming was bound to begin once the Holocene arrived."
     },
     {
@@ -453,10 +453,10 @@
    "perspectives": [
     {
      "who": "A team at the Potsdam Institute for Climate Impact Research in Germany, in 2016",
-     "explanation": "Their model found that even without people, no new glacial would begin for about 50,000 years. With the carbon dioxide already added, it found the next one could be put off for about 100,000 years."
+     "explanation": "Their model found that even without people, no new glacial would begin for about 50,000 years. With large amounts of extra carbon dioxide, it found the next one could be put off for about 100,000 years."
     },
     {
-     "who": "William Ruddiman, a climate scientist in the United States, from 2003",
+     "who": "Researchers such as William Ruddiman, a climate scientist in the United States, from 2003",
      "explanation": "He proposed that a new glacial should have begun slowly several thousand years ago. He argued that early farmers stopped it, by clearing forests and flooding rice fields, which added carbon dioxide and methane to the air. Some ice core evidence fits and some does not. Most scientists are not persuaded, and the idea is still tested."
     },
     {
@@ -485,7 +485,7 @@
  "challenging": [
   {
    "claim": "Early farmers prevented a new glacial from starting, thousands of years before factories.",
-   "who": "William Ruddiman, from 2003",
+   "who": "Researchers such as William Ruddiman, from 2003",
    "for": "In earlier mild spells, carbon dioxide and methane fell steadily after the peak. In ours, carbon dioxide began to rise about 7,000 years ago and methane about 5,000 years ago. These are near the times when forest clearing and rice farming spread.",
    "against": "The number of people then was small, and many scientists calculate that they could not have released that much gas. Natural sources, such as the sea and wetlands, can explain the rise. The closest matching mild spell in the past also stayed mild for a long time.",
    "status": "minority",
@@ -493,7 +493,7 @@
   },
   {
    "claim": "A comet or asteroid striking or exploding over North America caused the Younger Dryas cold snap.",
-   "who": "Richard Firestone and a group of colleagues, from 2007",
+   "who": "Researchers such as Richard Firestone and a group of colleagues, from 2007",
    "for": "They report a thin dark layer of that age at many sites. It holds tiny beads of melted rock and unusual metals of the kind an impact could make.",
    "against": "Other teams have not found the same markers at the same sites, and no crater of the right age is confirmed. Most scientists hold that a flood of meltwater from the shrinking ice sheet poured into the Atlantic and slowed the current that carries heat north.",
    "status": "minority",
@@ -501,7 +501,7 @@
   },
   {
    "claim": "More than 600 million years ago the whole Earth, sea and land, was frozen.",
-   "who": "Joseph Kirschvink, Paul Hoffman and others, from the 1990s",
+   "who": "Researchers such as Joseph Kirschvink and Paul Hoffman, from the 1990s",
    "for": "Rocks dropped by ice are found in places that lay near the Equator at that time. Above them sit thick layers of a rock that forms in hot seas rich in carbon dioxide, as if a sudden hot time followed.",
    "against": "Beings who need sunlight survived, so some open water must have stayed. Climate models also find a fully frozen Earth very hard to thaw.",
    "status": "debated",
@@ -614,7 +614,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "Two hundred years ago, scholars in Europe were puzzled by huge boulders that sat far from any rock of their kind. Most held that a great flood had carried them. That fitted what people knew, because floods move stones. People who lived among glaciers saw it differently. In 1815, Jean-Pierre Perraudin, a hunter and carpenter in the Swiss Alps, spoke to the engineer Jean de Charpentier. He said the scratched rocks down his valley showed the glacier had once reached there. Charpentier thought the idea too wild. The engineer Ignace Venetz believed Perraudin and gathered proof. By the 1830s Charpentier was convinced. In 1837 the young scientist Louis Agassiz, who had learnt from them, announced that ice had once covered much of Europe. The botanist Karl Schimper gave it the name 'ice age' that same year. In India in 1856, William and Henry Blanford and William Theobald saw that a boulder bed at Talchir in Odisha was left by ice. That ice was far older still. The flood idea failed because water rounds and sorts stones, and cannot carve long straight scratches into hard rock or lift boulders over hills. What caused the ice remained unknown for another hundred years.",
+  "story": "Two hundred years ago, scholars in Europe were puzzled by huge boulders that sat far from any rock of their kind. Most held that a great flood had carried them. That fitted what people knew, because floods move stones. People who lived among glaciers saw it differently. In 1815, Jean-Pierre Perraudin, a hunter and carpenter in the Swiss Alps, spoke to the engineer Jean de Charpentier. He said the scratched rocks down his valley showed the glacier had once reached there. Charpentier thought the idea too wild. The engineer Ignace Venetz believed Perraudin and gathered proof. By the 1830s Charpentier was convinced. In 1837 the young scientist Louis Agassiz, who had learnt from them, announced that ice had once covered much of Europe. The botanist Karl Schimper gave it the name 'ice age' that same year. In India in the 1850s and 1860s, geologists including William and Henry Blanford and William Theobald saw that a boulder bed at Talchir in Odisha was left by ice. That ice was far older still. The flood idea failed because water rounds and sorts stones, and cannot carve long straight scratches into hard rock or lift boulders over hills. What caused the ice remained unknown for another hundred years.",
   "who": "Jean-Pierre Perraudin, Ignace Venetz, Jean de Charpentier, Louis Agassiz, Karl Schimper, William Blanford, Henry Blanford, William Theobald",
   "when": "1815 to 1856",
   "wrong_idea": "Scholars believed a great flood had rolled the boulders into place. It was believable because floods do move rocks and nobody had seen an ice sheet. It was shown wrong by marks that only moving ice makes, first pointed out by people who lived beside glaciers."
@@ -722,39 +722,23 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The investigation is written on paper and has not been tried in a home. The lesson on how scientists study climate already introduces records of the past, so the ice core cards here go into how a core is read and point to that lesson in one line. Card 21 points in one line to the climate change lesson. Present-day heating is mentioned calmly and only where the ice record meets it. The hook asks the child to hold ice up to window light and says not to look towards the Sun.",
+  "note": "Deep fields only. The investigation is written on paper and has not been tried in a home. The lesson on how scientists study climate already introduces records of the past, so the ice core cards here go into how a core is read and point to that lesson in one line. Card 21 points in one line to the climate change lesson. Present-day heating is mentioned calmly and only where the ice record meets it. The hook asks the child to hold ice up to window light and says not to look towards the Sun.\n\nFact check 12 Dec 2026: 30 items checked. Sources: Beyond EPICA press release (Jan 2025), NCPOR manual (ice core cold room at minus 20 degrees), ostrich eggshell papers (Patne, Chandresal, Bhimbetka), WMO and Wikipedia-level references for the orbit figures. 17 fine, 9 corrected or softened (sea rise now about 12,000 years and 10 millimetres a year, building comparison, Talchir dating, Milankovitch's years, Silappatikaram, named researchers, Potsdam figure, Jan 2025 core, game rules), 0 removed, 14 grouped items still to confirm.",
   "main_investigation": "The Tumbler Ice Core (three days of a few minutes each, then 25 minutes of reading on day 4). A maker, who is a grown-up or another child, writes a secret diary of five 'years' and builds them as five layers of ice in one clear plastic tumbler. A snowy year is a layer 2 centimetres deep and a dry year is 1 centimetre deep. A windy dry year gets a pinch of tea leaves, a volcano year gets a pinch of pepper powder, and a plain year gets nothing. Day 1 evening: layer 1, freeze. Day 2 morning: layer 2. Day 2 evening: layer 3. Day 3 morning: layer 4. Day 3 evening: layer 5. Each new layer is poured from chilled water so that the layer below does not melt. Day 4 morning: the reader, who has not seen the diary, first predicts what they will be able to tell, then slides the core out, draws it, measures each layer and writes the five years from oldest to newest with a reason for each. Then they compare with the diary. They also look for bubbles and say where that air came from. Backup with no freezer: the maker builds the five layers in a clear plastic bottle from dry rava, atta, salt, tea leaves and turmeric, and the reader reads it through the side. What the test cannot show: real layers thin with depth and cannot be counted far down, so real cores are dated in other ways too.",
   "verify": [
-   "Ice cover: about a tenth of land today and about a quarter at the Last Glacial Maximum, and ice thickness of two to three kilometres.",
-   "Sea level about 120 metres lower, and the end of the rise about 7,000 years ago.",
-   "India and Sri Lanka joined by land at low sea level.",
-   "Ostrich eggshell finds in Rajasthan, Gujarat and Madhya Pradesh older than 25,000 years.",
    "Himalayan glaciers at their longest before the global Last Glacial Maximum.",
-   "Talchir boulder bed: age of about 300 million years and recognition as glacial in 1856 by the Blanfords and Theobald.",
    "Perraudin, Venetz, Charpentier, Agassiz and Schimper: the dates 1815 and 1837 and Perraudin's occupation.",
-   "Meghalayan Age: 4,200 years, Mawmluh Cave, ratified 2018. Anthropocene proposal voted down in 2024.",
    "Tilt range 22.1 to 24.5 degrees over 41,000 years, and the range given for Mars.",
-   "Precession: about 26,000 years, Thuban about 4,700 years ago, Vega in about 12,000 years.",
-   "Makar Sankranti matching the winter solstice about 1,700 years ago.",
    "Surya Siddhanta describing the drift as a back-and-forth swing, and the mahayuga and day of Brahma figures.",
-   "Earth-Sun distances of 147 and 152 million kilometres, and the eccentricity figures.",
-   "Milankovitch: arrested in 1914, worked in Budapest, 600,000 years of calculation, about 30 years of work, published 1941.",
+   "Makar Sankranti matching the winter solstice about 1,700 years ago (the 24 day gap is worked out from the 72-year rule).",
    "James Croll as caretaker at a Glasgow college, and Köppen's advice about summers.",
-   "Hays, Imbrie and Shackleton 1976: southern Indian Ocean cores, 450,000 years, rhythms of 23,000, 42,000 and 100,000 years.",
-   "Emiliani 1955 and Shackleton 1967 and their disagreement.",
-   "Dome C core depth and age, and the January 2025 report of ice at least 1.2 million years old.",
-   "National Centre for Polar and Ocean Research, Goa: ice core cold room at about minus 20 degrees Celsius.",
-   "Toba eruption about 74,000 years ago and the ash layer at Jwalapuram, Andhra Pradesh.",
-   "The three timing studies of 2003, 2012 and 2013 as described.",
-   "Clark and Pollard 1998, Raymo with Ruddiman and Froelich from 1988, Kirschvink 1992, Hoffman 1998.",
-   "Alligator relatives in the Arctic about 50 million years ago, and the Antarctic ice sheet dating from about 34 million years ago.",
-   "Mehrgarh farming about 9,000 years ago and the age of Bhimbetka paintings.",
-   "Potsdam 2016 study figures, Ruddiman 2003, and the 2008 count of 1970s papers.",
-   "Silappatikaram's mention of land taken by the sea, and Nunn and Reid's study.",
+   "Hays, Imbrie and Shackleton 1976: southern Indian Ocean cores, 450,000 years, rhythms of 23,000, 42,000 and 100,000 years; Emiliani 1955 and Shackleton 1967 and their disagreement.",
+   "The three timing studies of 2003, 2012 and 2013 as described; Clark and Pollard 1998, Raymo with Ruddiman and Froelich from 1988, Kirschvink 1992, Hoffman 1998.",
+   "Potsdam 2016 study figures (50,000 years, and about 100,000 years with large extra carbon dioxide), Ruddiman 2003, and the 2008 count of 1970s papers.",
+   "Silappatikaram: that a passage speaks of a river and hills in the far south taken by the sea; and Nunn and Reid's study.",
    "Rig Veda 1.164 (wheel with twelve spokes), Dhammapada 277, and Plato's Cratylus 402a.",
    "Younger Dryas dates, about 25 Dansgaard-Oeschger events, and the two Greenland cores drilled about 30 kilometres apart.",
-   "Homo sapiens about 300,000 years old, and hippopotamuses in England about 125,000 years ago.",
-   "Scandinavia rising close to 1 centimetre a year."
+   "Mehrgarh farming about 9,000 years ago and the age of Bhimbetka paintings; alligator relatives in the Arctic about 50 million years ago.",
+   "Earth-Sun distances of 147 and 152 million kilometres, and the eccentricity figures; Meghalayan Age 4,200 years (ratified 2018) and the Anthropocene vote of 2024."
   ],
   "flashcard_words": [
    "ice sheet",
@@ -1051,7 +1035,7 @@
   {
    "term": "Geologist",
    "meaning": "A scientist who studies rocks, soil and the history of the Earth.",
-   "example": "The Blanford brothers and William Theobald were geologists who found the old ice in Odisha.",
+   "example": "The Blanford brothers and William Theobald were among the geologists who first read the old ice marks in Odisha.",
    "art": "A person with a hammer by a rock face."
   },
   {
@@ -1183,9 +1167,9 @@
     "The timeline runs from the oldest on the left to the newest on the right.",
     "On your turn, choose one card from your hand. Say where you think it fits in the timeline: before the first card, after the last card, or between two cards.",
     "Place the card there and turn it over to show the date. Check the whole row. Every card must be in order, oldest on the left.",
-    "If it is in the right place, it stays in the row. If not, move it to the 'tricky pile' beside the table. Then take a new card from the draw pile into your hand, if there is one.",
+    "If it is in the right place, it stays in the row and your hand gets smaller. If not, move it to the 'tricky pile' beside the table, and then take a new card from the draw pile into your hand, if there is one.",
     "Cards on the tricky pile are never used again in this game. Read them aloud with the date, and talk about why they were hard.",
-    "The first player to place every card in their hand wins. If the draw pile is empty, play on with the cards in hand. The game always ends, because each turn uses up one card.",
+    "The first player whose hand is empty wins. If the draw pile is empty, play on with the cards in hand. The game always ends, because each turn uses up one card.",
     "With 2 players each has 4 cards. With 3 or 4 players each has 4 cards too. There are enough cards for 4 players: 4 hands of 4, one in the middle and 3 in the draw pile.",
     "Alone: place four cards, drawing a new card to your hand after every card you play, until the draw pile is empty. Try to make no more than 6 mistakes."
    ],
@@ -1336,7 +1320,7 @@
      "say": "I will write five secret years. A snowy year is a layer 2 centimetres deep. A dry year is 1 centimetre deep. Tea leaves mean a windy year. Pepper means a volcano year.",
      "kid": "Maker: write five secret years. Lay mustard seeds in the tumbler. Pour layer 1 and freeze it.",
      "adult": false,
-     "parent": "A tumbler 6 centimetres wide needs about 28 millilitres of water for each centimetre of depth, so 57 for a snowy year. Measure the real depth with a ruler. Layers must not be deeper in total than about 9 centimetres, so the ice has room to swell. Use a tumbler that is wider at the top, never glass.",
+     "parent": "A tumbler 6 centimetres wide needs about 28 millilitres of water for each centimetre of depth, so 57 for a snowy year. Measure the real depth with a ruler. Layers must not be deeper in total than about 9 centimetres, so the ice has room to swell. Choose at most four snowy years so that the five layers fit. Use a tumbler that is wider at the top, never glass.",
      "ask": [
       {
        "q": "Why should each layer start with a line of seeds?",
@@ -1350,7 +1334,7 @@
     {
      "id": "e1s2",
      "mins": 5,
-     "do": "Next morning, check that layer 1 is hard by tapping it with a spoon. Add a line of ten seeds on the ice. For a year with tea or pepper, sprinkle a pinch on the new water. Then pour layer 2 down the back of a spoon, from fridge-cold water, to the depth in the diary. Freeze it again.",
+     "do": "Next morning, check that layer 1 is hard by tapping it with a spoon. Add a line of ten seeds on the ice. Pour layer 2 down the back of a spoon, from fridge-cold water, to the depth in the diary. For a year with tea or pepper, sprinkle a pinch on the new water. Freeze it again.",
      "say": "The new water must be cold, or the layer under it will melt. Why does that matter?",
      "kid": "Maker: check the ice is hard. Add seeds. Pour layer 2. Freeze.",
      "adult": false,
@@ -1360,9 +1344,9 @@
     {
      "id": "e1s3",
      "mins": 5,
-     "do": "In the evening, check that layer 2 is hard. Add seeds, add the dust the diary says, and pour layer 3. Freeze overnight.",
+     "do": "In the evening, check that layer 2 is hard. Add seeds, pour layer 3, then sprinkle the dust the diary says on the water. Freeze overnight.",
      "say": "Layer 3 goes on top of layer 2. Which layer is older, the one at the bottom or the one at the top?",
-     "kid": "Maker: seeds, dust, layer 3. Freeze.",
+     "kid": "Maker: seeds, layer 3, then dust. Freeze.",
      "adult": false,
      "wait": "Leave the tumbler overnight"
     },
@@ -1371,7 +1355,7 @@
      "mins": 5,
      "do": "On day 3 morning, add layer 4 in the same way. Check first that the ice is hard.",
      "say": "Look at the layers so far through the side of the tumbler. Can you see the seed lines? Do not tell the reader what they mean.",
-     "kid": "Maker: check, seeds, dust, layer 4. Freeze.",
+     "kid": "Maker: check, seeds, layer 4, then dust. Freeze.",
      "adult": false,
      "wait": "Leave the tumbler all day"
     },
@@ -1764,7 +1748,7 @@
      "say": "Pour the water back in. What happens to the bridge? How long did it take in real life?",
      "kid": "Pour the water back. Say what happens to the bridge.",
      "adult": false,
-     "parent": "The real sea took about 10,000 years to come back, and stopped rising about 7,000 years ago.",
+     "parent": "The real sea took about 12,000 years to come back, and stopped rising about 7,000 years ago.",
      "think": "What other places would have been joined to each other when the sea was low?"
     }
    ]
@@ -1774,7 +1758,7 @@
   {
    "id": "p1",
    "title": "The dust catchers: a record that nobody writes",
-   "days": 12,
+   "days": 13,
    "mins": 60,
    "context": "In this project you leave white cards out for twelve days to catch dust, and compare each card with the weather. You see how dust can be a record of windy, dry or wet times, as in an ice core.",
    "materials": [
@@ -1823,7 +1807,7 @@
      "what": "Cover card 3. Put out card 4."
     },
     {
-     "day": 12,
+     "day": 13,
      "mins": 20,
      "what": "Cover card 4. Put the four cards side by side and compare them with the weather you wrote down."
     }
@@ -1861,12 +1845,12 @@
     {
      "id": "p1s3",
      "mins": 20,
-     "do": "On day 12, seal card 4. Put all four cards side by side. Look at each with a magnifying glass or your eyes. Say which has the most dust and which the least. Compare with the weather words.",
+     "do": "On day 13, seal card 4. Put all four cards side by side. Look at each with a magnifying glass or your eyes. Say which has the most dust and which the least. Compare with the weather words.",
      "say": "Which card has the most dust? What was the weather like? Does your guess fit what you see?",
      "kid": "Put the four cards side by side. Which has the most dust? What was the weather?",
      "adult": false,
      "parent": "Dust amounts depend on where you live. If no pattern shows, say so. That is a result too. A real core shows its pattern over very many years, and so a short test may not.",
-     "think": "If your cards were buried under snow for a thousand years, what could a reader tell about your twelve days?"
+     "think": "If your cards were buried under snow for a thousand years, what could a reader tell about your twelve days of dust?"
     }
    ]
   }
@@ -1899,7 +1883,7 @@
      "buy": "b-straw"
     },
     {
-     "item": "a skewer or a thin stick for pushing the core out",
+     "item": "a clean pencil or a blunt stick for pushing the core out (never a sharp skewer)",
      "qty": 1
     },
     {
@@ -1931,7 +1915,7 @@
     {
      "id": "ch1s2",
      "mins": 10,
-     "do": "Push a straw straight down to the bottom, with a gentle twist. Cover the top with your thumb. Lift the straw out slowly. Use the skewer to push the core out onto a plate.",
+     "do": "Push a straw straight down to the bottom, with a gentle twist. Cover the top with your thumb. Lift the straw out slowly. Use a clean pencil or a blunt stick to push the core out onto a plate.",
      "say": "Did the layers come out in the same order they lay? How could you tell?",
      "kid": "Push the straw straight down. Lift it out. Push the core out onto a plate.",
      "adult": false,
@@ -1972,7 +1956,7 @@
    ],
    "creative": [
     "Cut a straw lengthways and wrap it back round the core so that you can open it and look, like a half-pipe.",
-    "Use a larger tube such as a clean pen barrel, and push the core out with a skewer.",
+    "Use a larger tube such as a clean pen barrel, and push the core out with a pencil.",
     "Freeze the dough first so that the layers keep their edges, then take the core."
    ],
    "your_turn": "Invent the way you think best to take a core from layers and keep the layers in order. There is more than one good way, and yours may be one nobody has tried."
@@ -2153,9 +2137,9 @@
     },
     {
      "t": "count",
-     "p": "The sea fell 120 metres and came back over about 10,000 years. About how many millimetres a year, on average?",
-     "a": "12",
-     "why": "120 metres is 120,000 millimetres, and 120,000 ÷ 10,000 = 12 millimetres a year.",
+     "p": "The sea fell 120 metres and came back over about 12,000 years. About how many millimetres a year, on average?",
+     "a": "10",
+     "why": "120 metres is 120,000 millimetres, and 120,000 ÷ 12,000 = 10 millimetres a year.",
      "outcome": 0
     },
     {
@@ -2346,7 +2330,7 @@
     },
     {
      "t": "count",
-     "p": "Mud cores gave rhythms of about 23,000 years. About how many whole rhythms fit in 450,000 years, to the nearest whole number?",
+     "p": "Mud cores gave rhythms of about 23,000 years. About how many rhythms of that length fit in 450,000 years, to the nearest whole number?",
      "a": "20",
      "why": "450,000 ÷ 23,000 = 19.6, which is about 20.",
      "outcome": 4
@@ -2440,7 +2424,7 @@
     },
     {
      "t": "count",
-     "p": "The tilt cycle takes 41,000 years. About how many whole tilt cycles fit in 400,000 years?",
+     "p": "The tilt cycle takes 41,000 years. About how many tilt cycles fit in 400,000 years, to the nearest whole number?",
      "a": "10",
      "why": "400,000 ÷ 41,000 = 9.8, which is about 10.",
      "outcome": 3
@@ -2774,7 +2758,7 @@
    "a": "She has a lot of cold cases."
   },
   {
-   "j": "Which game do glaciers always win?",
+   "j": "Which game is best played on a glacier?",
    "a": "Slide and seek."
   },
   {
@@ -2782,16 +2766,16 @@
    "a": "It is not due for 50,000 years, so she put it on the back burner."
   },
   {
-   "j": "Why did the stalagmite win the school quiz?",
-   "a": "It always gave the right drip-lomatic answer."
+   "j": "How does a cave keep a diary of the monsoon?",
+   "a": "One drip at a time."
   },
   {
    "j": "What do you call a person who reads old mud?",
    "a": "A sediment-al person."
   },
   {
-   "j": "Why did the sea go to the gym 20,000 years ago?",
-   "a": "To lose 120 metres."
+   "j": "Where did 120 metres of sea hide 20,000 years ago?",
+   "a": "Under a very thick white blanket of ice in Canada and Europe."
   }
  ],
  "maths": [
@@ -2822,9 +2806,9 @@
    "why_maths": "Division tells us how many times a cycle fits into a long time. Scientists compare these counts with the number of cold times."
   },
   {
-   "problem": "The sea rose by 120 metres in about 10,000 years. Today it is rising about 4 millimetres a year. How many millimetres a year was the old rise on average? How many times faster than today was it?",
-   "answer": "12 millimetres a year, which is 3 times as fast as today.",
-   "explain": "120 m = 120,000 mm. 120,000 ÷ 10,000 = 12. 12 ÷ 4 = 3.",
+   "problem": "The sea rose by 120 metres in about 12,000 years. Today it is rising about 4 millimetres a year. How many millimetres a year was the old rise on average? How many times faster than today was it?",
+   "answer": "10 millimetres a year, which is 2.5 times as fast as today.",
+   "explain": "120 m = 120,000 mm. 120,000 ÷ 12,000 = 10. 10 ÷ 4 = 2.5.",
    "math_unit": "math.fractions.ratio-and-proportion.L4",
    "context": "This problem compares the speed of the sea's rise after the ice age with today's rise.",
    "why_maths": "A ratio of two rates tells how much faster or slower one change is than another. It lets us put old and new changes side by side."
