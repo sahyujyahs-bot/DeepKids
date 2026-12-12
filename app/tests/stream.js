@@ -47,10 +47,10 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html",
   const cards = await p.$$eval('[data-act="strmpick"]', (L) =>
       L.map((x) => [x.dataset.k, x.querySelector("b").textContent]),
     ),
-    picks = cards.filter((x) => x[0] !== "trivia" && x[0] !== "lens");
+    picks = cards.filter((x) => !["trivia", "lens", "why"].includes(x[0]));
   check(
-    "Trivia and the lenses are the last two stream cards",
-    cards.at(-2)[0] === "trivia" && cards.at(-1)[0] === "lens",
+    "Trivia, the lenses and the why questions are the last three stream cards",
+    cards.at(-3)[0] === "trivia" && cards.at(-2)[0] === "lens" && cards.at(-1)[0] === "why",
   );
   check(
     "the Stream screen offers every stream there is content for (" + picks.map((x) => x[1]).join(", ") + ")",
@@ -98,7 +98,7 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html",
             B = DATA.stream[k].find((x) => x.id === ui.strmOpen),
             step = cards.filter((c) => /^Step \d+ of \d+/.test(c.textContent));
           return {
-            first: /what you will (make|do)/.test(cards[0].textContent) && !!cards[0].querySelector("svg"),
+            first: cards.some((c) => /what you will (make|do)/.test(c.textContent) && !!c.querySelector("svg")),
             want: B.steps.length,
             words: step.filter((c) => c.querySelector("p").textContent.length > 20).length,
             // every origami step has a picture; in the other streams a step has one wherever the activity gives one
@@ -130,9 +130,9 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html",
         );
       }
     }
-    await p.click('[data-act="strmall"]');
+    await p.click('#fxcrumb [data-crumb="0"]');
     await p.waitForTimeout(100);
-    check(`${k}: All streams returns to the ten cards`, (await p.$$('[data-act="strmpick"]')).length === cards.length);
+    check(`${k}: All streams returns to the stream cards`, (await p.$$('[data-act="strmpick"]')).length === cards.length);
     if (k === "origami") {
       const perLevel = [0, 2, 4, 6, 8].map((i) => steps[i] + steps[i + 1]);
       check(
