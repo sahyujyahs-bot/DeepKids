@@ -299,6 +299,8 @@
         const {data}=await sb.auth.getSession();session=data?.session}
       if(session){try{localStorage.removeItem("dk-guest")}catch(e){}
         uid=session.user.id;if(location.search.includes("code="))history.replaceState(null,"",location.pathname);
+        // the founder is emailed about each new sign-up and sign-in (once for each time the app is opened in a tab)
+        try{if(!sessionStorage.getItem("dk-visit")){sessionStorage.setItem("dk-visit","1");sb.functions.invoke("unit-request",{body:{action:"visit"}}).catch(()=>{})}}catch(e){}
         sb.auth.onAuthStateChange((ev,s)=>{if(ev==="SIGNED_OUT")location.reload();if(s)session=s})}
       else if(wantGuest&&!guestOver()){GUEST=true;guestSince()}
       else return signInScreen(guestOver()?"Your 3-day try-out is over. Sign in with Google to keep your plan and start your free trial period.":new URLSearchParams(location.search).get("error_description")||"")}

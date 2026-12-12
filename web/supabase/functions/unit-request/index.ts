@@ -4,6 +4,7 @@
 //   "mini"      a quick lesson was written for them (saved with the row)
 //   "request"   they asked for the full lesson: the founder is emailed at once and these are written first
 //   "mine"      their own rows, so the app can say "your lesson is ready"
+// Also: "visit" (the app opened: the founder is emailed about a new sign-up or a sign-in).
 // One row per family and topic in public.topic_gaps; status only moves forward: searched -> mini -> requested -> ready.
 // Secrets (Supabase dashboard -> Edge Functions -> Secrets): FOUNDER_EMAIL, where the "new request" email goes. The email is sent
 // with formsubmit.co, the same free service the DeepKids shop's order form uses, so no API key is needed.
@@ -52,6 +53,14 @@ Deno.serve(async (req) => {
   try { b = await req.json(); } catch { return reply(req, 400, { code: "bad_request", message: "Bad request" }); }
   const action = String(b.action ?? "");
 
+  // the app says a family has opened it: the founder hears about every new sign-up, and every sign-in after it
+  if (action === "visit") {
+    const fresh = !user.app_metadata?.signup_mailed;
+    if (fresh) await admin.auth.admin.updateUserById(user.id, { app_metadata: { ...user.app_metadata, signup_mailed: true } });
+    await emailFounder(fresh ? "DeepKids: new sign-up" : "DeepKids: sign-in", `${fresh ? "A new family signed up." : "A family signed in."}\nWho: ${user.email ?? user.id}`);
+    return reply(req, 200, { ok: true, signup: fresh });
+  }
+
   if (action === "mine") {
     const { data, error } = await admin.from("topic_gaps").select("id,topic,status,unit_id,first_seen,ready_at").eq("user_id", user.id).order("last_seen", { ascending: false }).limit(60);
     if (error) return reply(req, 500, { code: "db_error", message: error.message });
@@ -82,6 +91,8 @@ Deno.serve(async (req) => {
   const { data: saved, error } = await admin.from("topic_gaps").upsert(row, { onConflict: "user_id,topic_key" }).select("id").single();
   if (error) return reply(req, 500, { code: "db_error", message: error.message });
   let emailed = false;
+  if (action === "searched" && !old)
+    await emailFounder(`DeepKids: nothing matched "${topic}"`, `A family searched and found no lesson.\n\nSearched for: ${topic}\nFrom: ${user.email ?? user.id}`);
   if (want === "requested" && old?.status !== "requested")
     emailed = await emailFounder(
       `New lesson request: ${topic}`,

@@ -17,6 +17,24 @@ const HOOK_SECRET = Deno.env.get("RAZORPAY_WEBHOOK_SECRET") ?? "";
 const ORIGINS = (Deno.env.get("ALLOWED_ORIGINS") ?? "https://app.deepkids.in,https://deepkids.in,http://localhost:8788").split(",").map((s) => s.trim());
 const admin = createClient(Deno.env.get("SUPABASE_URL")!, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!);
 
+
+// An email to the founder (FOUNDER_EMAIL) about something that happened, sent with formsubmit.co like the lesson requests; it never blocks or fails the family's request
+async function emailFounder(subject: string, message: string): Promise<void> {
+  const to = Deno.env.get("FOUNDER_EMAIL");
+  if (!to) return;
+  try {
+    await fetch("https://formsubmit.co/ajax/" + encodeURIComponent(to), {
+      method: "POST",
+      headers: { "content-type": "application/json", accept: "application/json" },
+      body: JSON.stringify({ _subject: subject, _template: "box", message }),
+    });
+  } catch { /* the email is a courtesy */ }
+}
+async function emailOf(userId: string): Promise<string> {
+  const { data } = await admin.auth.admin.getUserById(userId);
+  return data?.user?.email ?? userId;
+}
+
 const TRIAL_DAYS = Number(Deno.env.get("TRIAL_DAYS") ?? "7");
 const GRACE_MS = 2 * 86400000; // a renewal's webhook can arrive a little after the new period starts
 type Price = { months: number; inr: number };
@@ -167,6 +185,7 @@ Deno.serve(async (req) => {
       if (row) {
         await applySub(row.user_id, sub);
         if (ev.event === "subscription.charged" && pay?.id) {
+          await emailFounder("DeepKids: subscription payment received", `Payment received: ${Math.round((pay.amount ?? 0) / 100)} ${pay.currency ?? "INR"}\nFrom: ${await emailOf(row.user_id)}\nPlan: ${row.plan_key}`);
           const months = Number(String(row.plan_key).replace("m", "")) || 1;
           await admin.from("payments").upsert({ order_id: pay.id, user_id: row.user_id, amount: pay.amount, currency: pay.currency ?? "INR", kind: "member", months, status: "paid", payment_id: pay.id, paid_at: new Date().toISOString() }, { ignoreDuplicates: true });
         }
@@ -226,6 +245,7 @@ Deno.serve(async (req) => {
     if (!pay || pay.user_id !== user.id) return reply(req, 404, { code: "not_found" });
     if (!same(await hmacHex(KEY_SECRET, `${o}|${p}`), s)) return reply(req, 400, { code: "bad_signature", message: "We couldn't confirm that payment." });
     await markPaid(o, p);
+    await emailFounder("DeepKids: AI credits bought", `A family bought AI credits.\nFrom: ${user.email ?? user.id}\nPayment: ${p}`);
     return reply(req, 200, { ...(await planOf(user.id)), credits: await creditsOf(user.id) });
   }
 
@@ -274,6 +294,7 @@ Deno.serve(async (req) => {
     if (!same(await hmacHex(KEY_SECRET, `${p}|${s}`), sig)) return reply(req, 400, { code: "bad_signature", message: "We couldn't confirm that payment." });
     if (cur.razorpay_subscription_id === s) await syncSub(user.id, s);
     else if (!(await adoptSwitch(user.id, s))) return reply(req, 502, { code: "unavailable", message: "Couldn't finish the switch. Nothing was charged." });
+    await emailFounder("DeepKids: new subscription", `A family subscribed.\nFrom: ${user.email ?? user.id}\nPlan: ${cur.plan_key}\nSubscription: ${s}`);
     return reply(req, 200, { ...(await planOf(user.id)), credits: await creditsOf(user.id) });
   }
 
@@ -286,6 +307,7 @@ Deno.serve(async (req) => {
     const { ok } = await rzp("POST", `/subscriptions/${cur.razorpay_subscription_id}/cancel`, { cancel_at_cycle_end: atEnd ? 1 : 0 });
     if (!ok) return reply(req, 502, { code: "unavailable", message: "Couldn't cancel just now. Try again." });
     await admin.from("subscriptions").update(atEnd ? { cancel_at_period_end: true, updated_at: new Date().toISOString() } : { status: "cancelled", updated_at: new Date().toISOString() }).eq("user_id", user.id);
+    await emailFounder("DeepKids: subscription cancelled", `A family cancelled.\nFrom: ${user.email ?? user.id}\n${atEnd ? "They keep access until the period ends." : "It had not been charged yet."}`);
     return reply(req, 200, { ok: true, ...(await planOf(user.id)) });
   }
 
