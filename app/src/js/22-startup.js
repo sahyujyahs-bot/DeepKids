@@ -778,23 +778,6 @@ document.addEventListener(
 document.addEventListener(
   "click",
   (e) => {
-    const b = e.target.closest("[data-fxwt]");
-    if (b) {
-      e.preventDefault();
-      e.stopPropagation();
-      const d = +b.dataset.fxwt,
-        nx = fxWT(d) === "free" ? "full" : "free";
-      S.weekType = { ...(S.weekType || FXWT0), [d]: nx };
-      // a day made free is free for every subject: it leaves the days they picked
-      if (nx === "free")
-        Object.keys(S.days || {}).forEach((k) => {
-          const L = S.days[k].filter((x) => x !== d);
-          if (L.length) S.days = { ...S.days, [k]: L };
-        });
-      commit();
-      render();
-      return;
-    }
     const a = e.target.closest("[data-fxai]");
     if (a) {
       e.preventDefault();

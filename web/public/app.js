@@ -1395,7 +1395,6 @@ function schedule(subj, limitDays = 420, fromTomorrow = false) {
     const s = iso(d);
     if (
       days.includes(d.getDay()) &&
-      (fxWT(d.getDay()) !== "free" || S.days?.[subj]?.includes(d.getDay())) && // a day picked for the subject itself beats a free day
       !S.skips[s + "|" + subj] &&
       !(s === today && (doneToday || fromTomorrow))
     )
@@ -3415,14 +3414,6 @@ function prepView() {
       ? `<section class="sec"><div class="sech"><h3>Know before you start</h3><span class="xs muted">${lessons.length} lesson${lessons.length > 1 ? "s" : ""}</span></div>${briefs.join("")}</section>`
       : "")
   );
-}
-const FXWT0 = { 0: "free", 1: "full", 2: "full", 3: "full", 4: "full", 5: "full", 6: "full" };
-// a lesson day ("full") or a free day with no lessons
-const fxWT = (wd) => ((S.weekType || FXWT0)[wd] === "free" ? "free" : "full");
-function fxWeekRow() {
-  const N = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"],
-    L = { full: "Lessons", free: "Free" };
-  return `<div class="field"><label>Your week (tap a day to change it)</label><div class="row" style="gap:6px;flex-wrap:wrap">${[1, 2, 3, 4, 5, 6, 0].map((d) => `<button class="chip fxwt-${fxWT(d)}" data-fxwt="${d}">${N[d]} · ${L[fxWT(d)]}</button>`).join("")}</div><p class="xs muted">Free: no lessons that day.</p></div>`;
 }
 // on the website AI is paid for with credits; elsewhere it can be switched on by hand for testing
 const fxAIRow = () =>
@@ -15695,7 +15686,7 @@ function dayTimesCard() {
   return `<section class="sec"><div class="sech"><h3>Day times</h3><span class="xs muted">Your usual day, and changes for some days</span></div>
    <div class="row chips"><button class="chip" aria-pressed="${sc === "all"}" data-act="dts" data-s="all">Usual</button>${[1, 2, 3, 4, 5, 6, 0].map((d) => `<button class="chip" aria-pressed="${wd === d}" data-act="dts" data-s="w${d}">${DAYN[d]}${Object.keys((S.dayW || {})[d] || {}).length ? " ✱" : ""}</button>`).join("")}<label class="chip pointer" aria-pressed="${isD}">📅 ${isD ? esc(fmt(dt)) : "A date"}<input type="date" id="dtDate" value="${dt || today}" class="unseen"></label></div>
    <div class="card"><p class="xs muted">${sc === "all" ? "Your usual times, every day." : wd != null ? `Every ${DAYFULL[wd]}. Change only what's different; the rest stays as usual.` : `Only on ${esc(fmt(dt))}. This beats the usual and the weekday times.`}</p>
-    <div class="fgrid">${DTF.map(field).join("")}</div>${sc === "all" ? fxWeekRow() : ""}${n ? `<button class="link xs self-start" data-act="dtreset">Back to usual times${wd != null ? " for " + DAYN[wd] : isD ? " for this date" : ""} (${n} changed)</button>` : ""}</div>
+    <div class="fgrid">${DTF.map(field).join("")}</div>${n ? `<button class="link xs self-start" data-act="dtreset">Back to usual times${wd != null ? " for " + DAYN[wd] : isD ? " for this date" : ""} (${n} changed)</button>` : ""}</div>
    ${
      Object.keys(S.dayOver || {}).filter((d) => d >= today && Object.keys(S.dayOver[d]).length).length
        ? `<p class="xs muted">Dates with their own times: ${Object.keys(S.dayOver)
@@ -15841,18 +15832,6 @@ function trackCard() {
   }${S.unschool ? intBox() + planFold("All interests", "The full list, to pick from", profInterests()) : bandNote(boardsOn())}</div></section>`;
 }
 // the class (or level) each chosen subject starts at: tap one to change it; the plan follows at once
-function levelCard() {
-  const word = obLvlWord({ board: S.board }),
-    S1 = S.subjects.filter((s) => subjOpen(S.board, boardsOn(), s));
-  return `<section class="sec"><div class="sech"><h3>${word} for each subject</h3><span class="xs muted">Tap to change</span></div><div class="card">${S1.map(
-    (s) => {
-      const L = (S.board === "combined" ? [] : boardClasses(boardsOn(), s)).length
-        ? boardClasses(boardsOn(), s)
-        : [1, 2, 3, 4, 5];
-      return `<div class="lvset ${subjClass(s)}"><b>${SUBJ[s]}</b><div class="row chips lvlrow">${L.map((l) => `<button type="button" class="chip lvlchip" aria-pressed="${S.levels[s] === l}" data-act="lvlset" data-s="${s}" data-l="${l}" aria-label="${word} ${l}"><b>${word} ${l}</b></button>`).join("")}</div></div>`;
-    },
-  ).join("")}</div></section>`;
-}
 // what changed in the plan settings since the family last pressed Update plan: the snapshot is taken when they first look
 const planSnap = () => ({
   track: trackName(),
@@ -15893,17 +15872,23 @@ function trackApply(d) {
   obBuild(true);
   render();
 }
-function subjCard() {
-  return `<section class="sec"><div class="sech"><h3>Subjects</h3><span class="xs muted">Tap to add or leave out</span></div><div class="row chips">${visSubj(
-    S.board,
-  )
-    .map(
-      (k) =>
-        `<button class="chip subjchip ${subjClass(k)}${subjOpen(S.board, boardsOn(), k) ? "" : " locked"}" aria-pressed="${S.subjects.includes(k)}"${subjOpen(S.board, boardsOn(), k) ? ` data-act="subtog" data-s="${k}"` : " disabled"}>${S.subjects.includes(k) ? "✓ " : "+ "}${SUBJ[k]}${S.board === "waldorf" ? "" : ` <small>· ${subjState(S.board, boardsOn(), k)[0]}</small>`}</button>`,
-    )
-    .join(
-      "",
-    )}</div></section>${S.board === "waldorf" ? `<button class="menurow" data-act="wfguide">${blob("var(--sun)", 31, "happy", "", 'width="40" height="40"')}<span><b>Waldorf at home</b><br><span class="xs muted">Rhythm, festivals, materials and books for each class</span></span>${icon("next")}</button>` : ""}`;
+// every subject in one card: add or leave it out, then its class, its hours a day and its days
+function subjectsCard() {
+  const word = obLvlWord({ board: S.board });
+  return `<section class="sec" id="paceSec"><div class="sech"><h3>Subjects</h3><span class="xs muted">Tap to add or leave out. Then set the ${word.toLowerCase()}, time and days for each</span></div><div class="col" style="gap:12px">${visSubj(S.board)
+    .map((k) => {
+      const open = subjOpen(S.board, boardsOn(), k),
+        on = S.subjects.includes(k),
+        chip = `<button class="chip subjchip ${subjClass(k)}${open ? "" : " locked"}" aria-pressed="${on}"${open ? ` data-act="subtog" data-s="${k}"` : " disabled"}>${on ? "✓ " : "+ "}${SUBJ[k]}${S.board === "waldorf" ? "" : ` <small>· ${subjState(S.board, boardsOn(), k)[0]}</small>`}</button>`;
+      if (!on || !open) return `<div class="card subjset ${subjClass(k)}">${chip}</div>`;
+      const L = (S.board === "combined" ? [] : boardClasses(boardsOn(), k)).length ? boardClasses(boardsOn(), k) : [1, 2, 3, 4, 5],
+        l = S.levels[k],
+        cur = schedule(k).filter((x) => x.u.level === l);
+      return `<div class="card subjset ${subjClass(k)}">${chip}<div class="row chips lvlrow">${L.map((n) => `<button type="button" class="chip lvlchip" aria-pressed="${l === n}" data-act="lvlset" data-s="${k}" data-l="${n}" aria-label="${word} ${n}"><b>${word} ${n}</b></button>`).join("")}</div>
+     <div class="row"><select class="inp" style="width:auto;height:40px" id="hpd-${k}" data-hpd="${k}" aria-label="${SUBJ[k]} hours a day">${[0.25, 0.5, 0.75, 1, 1.5, 2, 3].map((v) => `<option value="${v}" ${hpdOf(k) === v ? "selected" : ""}>${v} h a day</option>`).join("")}</select><div class="dpick">${[1, 2, 3, 4, 5, 6, 0].map((dd) => `<button aria-pressed="${daysOf(k).includes(dd)}" data-act="day" data-s="${k}" data-d="${dd}">${DAYN[dd]}</button>`).join("")}</div></div>
+     <p class="xs muted">${cur.length} lesson days left at this level${cur.length ? `, finishing around ${fmt(cur[cur.length - 1].date)}` : ""}</p></div>`;
+    })
+    .join("")}</div></section>${S.board === "waldorf" ? `<button class="menurow" data-act="wfguide">${blob("var(--sun)", 31, "happy", "", 'width="40" height="40"')}<span><b>Waldorf at home</b><br><span class="xs muted">Rhythm, festivals, materials and books for each class</span></span>${icon("next")}</button>` : ""}`;
 }
 // one to-do: tick it, send it to tomorrow, or remove it
 const tdRow = (t) => {
@@ -16815,18 +16800,6 @@ function plPart(p) {
       tds = (S.todos || []).filter((x) => !x.done);
     h += `<section class="sec"><div class="sech"><h3>Classes, outings and to-dos</h3><button class="link" data-act="toplan">+ Add</button></div>${evs.length || tds.length ? `<div class="tt">${evs.map((e) => `<div class="tcard ${e.kind === "outing" ? "r-out" : "r-" + e.who}"><span class="ic">${icon("event")}</span><span class="m"><b>${esc(e.title)}</b><span>${clock(toMins(e.start))} · ${e.rep === "weekly" ? "every " + e.days.map((d) => DAYN[d]).join(", ") : fmt(e.date)} · ${ROLE[e.kind === "outing" ? "out" : e.who]}</span></span><button class="iconbtn" style="width:38px;height:38px" data-act="delev" data-e="${e.id}" aria-label="Remove ${esc(e.title)}">${icon("close")}</button></div>`).join("")}${tds.map((x) => `<div class="tcard r-${x.who}"><span class="ic">${icon("prep")}</span><span class="m"><b>${esc(x.title)}</b><span>${fmt(x.date)} · any time · ${ROLE[x.who]}</span></span><button class="iconbtn" style="width:38px;height:38px" data-act="tododel" data-t="${x.id}" aria-label="Remove ${esc(x.title)}">${icon("close")}</button></div>`).join("")}</div>` : `<p class="note">Nothing yet. Type them in “Plan your days” above, or add them by hand.</p>`}</section>`;
   }
-  if (p === "pace") {
-    h += `<section class="sec"><div class="sech"><h3>Pace</h3><span class="xs muted">Change anything and the year re-plans</span></div>${S.subjects
-      .map((s) => {
-        const sc = schedule(s),
-          cur = sc.filter((x) => x.u.level === S.levels[s]),
-          l = S.levels[s];
-        return `<div class="card ${subjClass(s)}"><div class="sech"><div class="row" style="gap:8px">${sblob(s, "happy", "", 'width="34" height="34"')}<h3>${SUBJ[s]}</h3></div><div class="stepper"><button data-act="lvl" data-s="${s}" data-d="-1" ${l <= 1 ? "disabled" : ""} aria-label="Class down">−</button><span class="sm" style="min-width:64px;text-align:center">Class ${l}</span><button data-act="lvl" data-s="${s}" data-d="1" ${l >= 5 ? "disabled" : ""} aria-label="Class up">+</button></div></div>
-     <div class="row"><select class="inp" style="width:auto;height:40px" id="hpd-${s}" data-hpd="${s}" aria-label="${SUBJ[s]} hours a day">${[0.25, 0.5, 0.75, 1, 1.5, 2, 3].map((v) => `<option value="${v}" ${hpdOf(s) === v ? "selected" : ""}>${v} h a day</option>`).join("")}</select><div class="dpick">${[1, 2, 3, 4, 5, 6, 0].map((dd) => `<button aria-pressed="${daysOf(s).includes(dd)}" data-act="day" data-s="${s}" data-d="${dd}">${DAYN[dd]}</button>`).join("")}</div></div>
-     <p class="xs muted">${lvlLabel(l)} · ${cur.length} lesson days left at this level${cur.length ? `, finishing around ${fmt(cur[cur.length - 1].date)}` : ""}</p></div>`;
-      })
-      .join("")}</section>`;
-  }
   return h;
 }
 const qPos = (u) =>
@@ -17121,8 +17094,6 @@ function planPart(k) {
     );
   }
   // how the plan is made: times, subjects, levels, pace and the refresher (Plan settings)
-  if (k === "tell")
-    return `<div id="paceSec">${trackCard()}${dayFitNote()}${subjCard()}${levelCard()}${planFold("Daily timetable", "Morning prep, when lessons start, lunch, and which days are free", dayTimesCard())}${planFold("Hours and days for each subject", "How long each subject takes a day, and on which days", plPart("pace"))}<section class="sec">${rfTiming()}</section></div>${planUpdateCard()}<section class="sec">${acctLine()}</section>`;
   if (k === "cal")
     return `<section class="sec"><div class="seg">${Object.entries(PLAN_VIEWS)
       .map(([kk, nm]) => `<button aria-pressed="${v === kk}" data-act="pv" data-v="${kk}">${nm}</button>`)
@@ -18282,9 +18253,8 @@ function profPlan() {
   const head = (t, about) => `<div class="planhead"><h3 class="fs5">${t}</h3><p class="sm muted">${about}</p></div>`;
   return `<div class="planstack">
    <section class="sec">${trackCard()}${dayFitNote()}</section>
-   <section class="sec">${subjCard()}</section>
-   ${levelCard()}
-   <section class="sec">${head("Daily rhythm", "When lessons happen and how long each takes.")}${planFold("Daily timetable", "Morning prep, when lessons start, lunch, and which days are free", dayTimesCard())}${planFold("Hours and days for each subject", "How long each subject takes a day, and on which days", plPart("pace"))}${rfTiming()}</section>
+   ${subjectsCard()}
+   <section class="sec">${head("Daily rhythm", "When lessons happen and how long each takes.")}${planFold("Daily timetable", "Morning prep, when lessons start and lunch", dayTimesCard())}${rfTiming()}</section>
    ${planUpdateCard()}
    ${acctLine()}</div>`;
 }
@@ -24620,23 +24590,6 @@ document.addEventListener(
 document.addEventListener(
   "click",
   (e) => {
-    const b = e.target.closest("[data-fxwt]");
-    if (b) {
-      e.preventDefault();
-      e.stopPropagation();
-      const d = +b.dataset.fxwt,
-        nx = fxWT(d) === "free" ? "full" : "free";
-      S.weekType = { ...(S.weekType || FXWT0), [d]: nx };
-      // a day made free is free for every subject: it leaves the days they picked
-      if (nx === "free")
-        Object.keys(S.days || {}).forEach((k) => {
-          const L = S.days[k].filter((x) => x !== d);
-          if (L.length) S.days = { ...S.days, [k]: L };
-        });
-      commit();
-      render();
-      return;
-    }
     const a = e.target.closest("[data-fxai]");
     if (a) {
       e.preventDefault();

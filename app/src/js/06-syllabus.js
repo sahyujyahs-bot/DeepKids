@@ -223,7 +223,6 @@ function schedule(subj, limitDays = 420, fromTomorrow = false) {
     const s = iso(d);
     if (
       days.includes(d.getDay()) &&
-      (fxWT(d.getDay()) !== "free" || S.days?.[subj]?.includes(d.getDay())) && // a day picked for the subject itself beats a free day
       !S.skips[s + "|" + subj] &&
       !(s === today && (doneToday || fromTomorrow))
     )

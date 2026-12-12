@@ -1359,19 +1359,6 @@ dialog.sheet::backdrop {
   width: 26px;
   height: 26px;
 }
-.stepper {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-}
-.stepper button {
-  width: 38px;
-  height: 38px;
-  border-radius: 12px;
-  border: 0;
-  background: var(--sunk);
-  font: 600 var(--fs-6) var(--display);
-}
 .dpick {
   display: flex;
   gap: 5px;
@@ -5431,13 +5418,6 @@ body.ai-locked [data-fx="askcard"]::after,
 body.ai-locked [data-fx="thinkcard"]::after,
 body.ai-locked [data-fx="photo"]::after {
   content: " 🔒";
-}
-.fxwt-full {
-  background: var(--leaf, #3f8f5f) !important;
-  color: #fff;
-}
-.fxwt-free {
-  opacity: 0.6;
 }
 body {
   -webkit-font-smoothing: antialiased;
@@ -9499,10 +9479,4 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 .planupdate ul {
   margin: 0;
   padding-left: 20px;
-}
-.lvset {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-  padding: 8px 0;
 }

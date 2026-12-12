@@ -408,9 +408,8 @@ function profPlan() {
   const head = (t, about) => `<div class="planhead"><h3 class="fs5">${t}</h3><p class="sm muted">${about}</p></div>`;
   return `<div class="planstack">
    <section class="sec">${trackCard()}${dayFitNote()}</section>
-   <section class="sec">${subjCard()}</section>
-   ${levelCard()}
-   <section class="sec">${head("Daily rhythm", "When lessons happen and how long each takes.")}${planFold("Daily timetable", "Morning prep, when lessons start, lunch, and which days are free", dayTimesCard())}${planFold("Hours and days for each subject", "How long each subject takes a day, and on which days", plPart("pace"))}${rfTiming()}</section>
+   ${subjectsCard()}
+   <section class="sec">${head("Daily rhythm", "When lessons happen and how long each takes.")}${planFold("Daily timetable", "Morning prep, when lessons start and lunch", dayTimesCard())}${rfTiming()}</section>
    ${planUpdateCard()}
    ${acctLine()}</div>`;
 }
