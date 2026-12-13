@@ -1,4 +1,8 @@
 {
+ "summary": {
+  "src": "media/img/sci.electricity.switches.L3/summary.webp",
+  "credit": "Oleg Alexandrov · Public domain · Wikimedia Commons"
+ },
  "term.1": {
   "src": "media/img/sci.electricity.switches.L3/term.1.webp",
   "drawn": true
@@ -19,6 +23,10 @@
   "src": "media/img/sci.electricity.switches.L3/term.13.webp",
   "drawn": true
  },
+ "term.14": {
+  "src": "media/img/sci.electricity.switches.L3/term.14.webp",
+  "drawn": true
+ },
  "term.15": {
   "src": "media/img/sci.electricity.switches.L3/term.15.webp",
   "drawn": true
@@ -35,12 +43,20 @@
   "src": "media/img/sci.electricity.switches.L3/term.21.webp",
   "drawn": true
  },
+ "term.22": {
+  "src": "media/img/sci.electricity.switches.L3/term.22.webp",
+  "drawn": true
+ },
  "term.23": {
   "src": "media/img/sci.electricity.switches.L3/term.23.webp",
   "drawn": true
  },
  "term.24": {
   "src": "media/img/sci.electricity.switches.L3/term.24.webp",
+  "drawn": true
+ },
+ "term.25": {
+  "src": "media/img/sci.electricity.switches.L3/term.25.webp",
   "drawn": true
  },
  "term.28": {
@@ -67,12 +83,28 @@
   "src": "media/img/sci.electricity.switches.L3/term.34.webp",
   "drawn": true
  },
+ "term.35": {
+  "src": "media/img/sci.electricity.switches.L3/term.35.webp",
+  "drawn": true
+ },
+ "term.36": {
+  "src": "media/img/sci.electricity.switches.L3/term.36.webp",
+  "drawn": true
+ },
+ "term.39": {
+  "src": "media/img/sci.electricity.switches.L3/term.39.webp",
+  "drawn": true
+ },
  "term.4": {
   "src": "media/img/sci.electricity.switches.L3/term.4.webp",
   "drawn": true
  },
  "term.40": {
   "src": "media/img/sci.electricity.switches.L3/term.40.webp",
+  "drawn": true
+ },
+ "term.42": {
+  "src": "media/img/sci.electricity.switches.L3/term.42.webp",
   "drawn": true
  },
  "term.46": {
@@ -87,6 +119,18 @@
   "src": "media/img/sci.electricity.switches.L3/term.5.webp",
   "drawn": true
  },
+ "term.51": {
+  "src": "media/img/sci.electricity.switches.L3/term.51.webp",
+  "drawn": true
+ },
+ "term.54": {
+  "src": "media/img/sci.electricity.switches.L3/term.54.webp",
+  "drawn": true
+ },
+ "term.55": {
+  "src": "media/img/sci.electricity.switches.L3/term.55.webp",
+  "drawn": true
+ },
  "term.6": {
   "src": "media/img/sci.electricity.switches.L3/term.6.webp",
   "drawn": true
@@ -99,8 +143,8 @@
   "src": "media/img/sci.electricity.switches.L3/term.8.webp",
   "drawn": true
  },
- "summary": {
-  "src": "media/img/sci.electricity.switches.L3/summary.webp",
-  "credit": "Oleg Alexandrov · Public domain · Wikimedia Commons"
+ "term.9": {
+  "src": "media/img/sci.electricity.switches.L3/term.9.webp",
+  "drawn": true
  }
 }
