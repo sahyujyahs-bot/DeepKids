@@ -1,0 +1,27 @@
+{
+ "unit": "sci.chemistry-detectives.finding-out-whats-inside.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Mass Spectrometry explained – how it works",
+    "channel": "Henrik's Lab",
+    "mins": 5,
+    "youtube": "6O_85tKfZHc",
+    "why": "To see how molecules are charged, bent by a magnet and sorted by mass, in a short animated explainer."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Seeing the Invisible with Electron Microscopy",
+    "channel": "The Francis Crick Institute",
+    "mins": 3,
+    "youtube": "YMAe5-FIZuo",
+    "why": "To see why electrons show finer detail than light, in a short look at electron microscopes."
+   }
+  }
+ ]
+}

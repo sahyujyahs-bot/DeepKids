@@ -599,7 +599,7 @@ Kayal looked at her row of pebbles and caps, and then at the street. She had bee
    **Answer:** Keep the way of splitting, the way of counting runs and the number of slips the same. Change only the number of riffles. Do at least three runs and use the average, since each run differs.. *Why:* A strong answer changes only the number of riffles and uses several runs.
 
 ## Videos
-- **Not Fibonacci, but Piṅgala** (Nityānanda Miśra, 3 min) id `gB9WENCKw5Q`: To hear how Pingala counted the patterns of short and long beats in Sanskrit verse, long before Fibonacci. *Check:* 
+- **The Virahāṅka– Fibonacci Numbers!** (Khan Academy India, 9 min) id `tIOo7qySqEw`: To see how the Virahanka numbers grow one step at a time, long before Fibonacci wrote his book. *Check:* 
 - **The Best (and Worst) Ways to Shuffle Cards** (Numberphile, 9 min) id `AxJubaijQbI`: To see how a riffle shuffle mixes a pack in layers, and why the way you shuffle matters. *Check:* 
 - **What is entropy? - Jeff Phillips** (TED-Ed, 5 min) id `YM-uykVfq_E`: To hear why entropy is a count of the many ways energy and particles can be arranged. *Check:* 
 

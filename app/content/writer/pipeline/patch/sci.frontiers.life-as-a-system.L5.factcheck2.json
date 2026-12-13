@@ -1,0 +1,28 @@
+{
+ "unit": "sci.frontiers.life-as-a-system.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "If a heartbeat can be computed from a loop, why not a whole cell? In 2012 a team at Stanford University led by Markus Covert and Jonathan Karr published a model of one of the smallest known bacteria. It had 525 genes. The model joined 28 smaller programs, one for each kind of activity in the cell. It took a large computer cluster to follow one cell through one division, and it matched many measurements. It also had to guess a great many numbers that nobody had measured. A human cell has about forty times as many genes and far more connections. A model of one is still out of reach."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.4.p",
+   "value": "Suppose a model takes ten hours to follow one cell division. How many divisions fit in 30 days of nonstop running?"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Whole-cell model of 2012: the exact computing time per cell division could not be found in the paper or press pages (the 'about ten hours' wording was removed; the worksheet sum now says 'Suppose').",
+    "Seedling project may show no clear difference in nine days; wick-pot behaviour in a city flat."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep fields only. Nothing has been tried at home, and the main investigation is a paper game whose numbers must be checked by a short program before it is printed. Care taken: mystical or traditional ideas are marked as views and never as science, diabetes is written as a condition people live with, no blood or sugar test is asked of the child or family, and no medical advice is given. Plants, animals, cells and proteins are 'they' or 'who'. Later parts must not ask the child to test their own or anyone's blood, pulse medicines or food as treatment, must not make loops, cells or proteins speak or feel in jokes, and must keep the grove and Chipko material respectful of every community. Existing lessons already use the Daisy Planet Test, Dark Cloth Pale Cloth, the Balancing Stick, the Rice Heap, a World in a Jar, Push Back or Push On, the Dome and Bowl test, the Shaken Jar, One rule many rows, the Patchwork Test, the Potato Colour Test, the Coin Walk, the Thread Line and the Clip Test. Do not repeat them. Fact check 8 Dec 2026 (pass 1): about 11 items checked. Fine: ICMR-INDIAB 2023 (about 10.1 crore with diabetes, Lancet Diabetes and Endocrinology), astronaut bone loss of 1 to 1.5 percent a month (NASA), 525 genes and 28 processes in the Mycoplasma genitalium model. Softened: Reni dates in the Chipko story. Late News runs A (5,12,12,12,12), B (5,12,19,19,12,5 repeating) and C (5 then 12 for ever) were re-run by program from the unit rules and agree; the 12-dot network averages (6.56 and 7.91) and the paper protein scores (best 2 and 3) were also re-run and agree. Review 1: six quiz items replaced, comparison pot and seedling schedule fixed. Second fact check (13 Dec 2026): 11 confirmed (Brangwynne 2009 P granules in worm embryos, Engler 2006 brain, muscle and bone gels, Noble 1960 paper, Sterling and Eyer 1988, Fabry 2001 paper, Reni 1974 and Gaura Devi, Appiko Sept 1983 at Salkani near Sirsi, yeast about 18 percent essential of about 6000 genes, 525 genes and 28 modules), 0 corrected, 1 softened (ten hours of computing removed; worksheet sum made hypothetical), 1 left. Gadgil and Vartak 1975 rests on the unit's own citation; its details were not opened."
+  }
+ ]
+}

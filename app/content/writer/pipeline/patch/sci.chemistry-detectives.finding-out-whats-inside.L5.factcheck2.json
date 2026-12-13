@@ -1,0 +1,28 @@
+{
+ "unit": "sci.chemistry-detectives.finding-out-whats-inside.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.5.examples.0",
+   "value": "Asima Chatterjee studied substances from plants such as the periwinkle. She helped to develop an epilepsy medicine whose main plants include a water fern, Marsilea minuta."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.examples.1",
+   "value": "The structure of the bitter medicine quinine took chemists many decades to work out. The flat pattern of its atoms was reported in 1908, and the full three-dimensional shape was settled only in the 1940s and after."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Straw readings (about 100, 93, 88 millimetres) and the sugar-water match of 5 to 6 tablespoons are worked out from density tables, not tried at home; the dried-drop clue may fail in damp weather.",
+    "The Arthashastra touchstone test of gold, for a reader of that text."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep fields only. Nothing here has been tried at home, and the main investigation is planned on paper. Safety wording used throughout: nothing unknown is tasted, sniffed, heated, burned or mixed. Flame colours, acids, furnaces, lasers and X-rays appear only as things read about in laboratories. The grown-up makes up and labels every liquid from kitchen salt and sugar, so no liquid is unknown to the grown-up. Later parts must keep to this. A possible second activity is a damp-paper test of kolam colour powders or kumkum, but many of these powders do not dissolve in water, so it must be tried first and hedged. Existing lessons already use the Which Pen test, Does Every Colour Split, the flame-colour reading, One Dot Five Minutes, the Chalk Column, Ink Flowers, Three White Powders, the Home Ink Library, the Disc Spectrum Survey, the box spectroscope, the Dilution Ladder and Count by Weighing. Do not repeat them. Fact check 8 Dec 2026 (pass 1): about 11 items checked. Fine: Chandrayaan-3 laser elements (ISRO), CHACE (ISRO/VSSC), CSE honey report (10 of 13 brands failed NMR), arsenic paper retracted July 2025 with authors objecting, Chatterjee DSc 1944, BIS hallmarking uses X-ray fluorescence and fire assay. Corrected: Cremer paper history (accepted, printing office bombed, printed 1976). Review 1: straw depth note, melting-point claims in the pick-the-tests activity, seven quiz and worksheet items replaced. Second fact check (13 Dec 2026): 3 confirmed (Todd and isotope 1913, Cremer proofs and 1976 printing, Chatterjee and Marsilea in Ayush-56), 2 corrected (epilepsy medicine has more than one plant, Ayush-56 is made from Marsilea minuta and jatamansi; the quinine 'fifty years' claim replaced by the 1908 and 1940s dates), 0 softened, 2 left (home trial, Arthashastra text)."
+  }
+ ]
+}
