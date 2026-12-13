@@ -1,0 +1,1 @@
+roots.0 | A child sitting cross-legged with eyes closed, a faint line of small bright dots running from a bowl of rice, through the child's chest, to the air in front of her. | warm flat illustration, notebook look, cream paper, no text
