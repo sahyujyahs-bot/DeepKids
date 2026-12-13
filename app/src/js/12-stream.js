@@ -923,29 +923,31 @@ function strmFor(id) {
    on it, and Today and the plan then say what to check that day, as for a seed sprouting. It stops when it is marked done or its days are over. */
 const trackSt = () => (triedSt().track = triedSt().track || {});
 function strmOngoing(date) {
-  return strmItems()
-    .filter(
-      (B) => B.days && trackSt()["make:" + B.id] && trackSt()["make:" + B.id] <= date && !triedOut("make:" + B.id),
-    )
-    .map((B) => {
-      const day = Math.round((parse(date) - parse(trackSt()["make:" + B.id])) / 864e5) + 1,
-        t = B.checks.filter((c) => c[0] <= day).pop(),
-        key = "make:" + B.id + "|" + date;
-      return { B, day, t, key };
-    })
-    // some are weekly (a tree visited once a week): a check-in only on the days it is due
-    .filter((x) => x.day <= x.B.days && (x.day - 1) % x.B.every === 0)
-    .map(({ B, day, t, key }) => ({
-      title: `${B.name} · day ${day} of ${B.days}` + (t ? ": " + t[2] : ""),
-      name: B.name,
-      day,
-      of: B.days,
-      look: day === 1 ? "Set it up today. Open it and follow the steps." : t ? t[2] : "",
-      key,
-      checks: (S.fxck || {})[key] || [],
-      mins: t ? +t[1] || 5 : 5,
-      open: `data-act="strmopen" data-id="${esc(B.id)}"`,
-    }));
+  return (
+    strmItems()
+      .filter(
+        (B) => B.days && trackSt()["make:" + B.id] && trackSt()["make:" + B.id] <= date && !triedOut("make:" + B.id),
+      )
+      .map((B) => {
+        const day = Math.round((parse(date) - parse(trackSt()["make:" + B.id])) / 864e5) + 1,
+          t = B.checks.filter((c) => c[0] <= day).pop(),
+          key = "make:" + B.id + "|" + date;
+        return { B, day, t, key };
+      })
+      // some are weekly (a tree visited once a week): a check-in only on the days it is due
+      .filter((x) => x.day <= x.B.days && (x.day - 1) % x.B.every === 0)
+      .map(({ B, day, t, key }) => ({
+        title: `${B.name} · day ${day} of ${B.days}` + (t ? ": " + t[2] : ""),
+        name: B.name,
+        day,
+        of: B.days,
+        look: day === 1 ? "Set it up today. Open it and follow the steps." : t ? t[2] : "",
+        key,
+        checks: (S.fxck || {})[key] || [],
+        mins: t ? +t[1] || 5 : 5,
+        open: `data-act="strmopen" data-id="${esc(B.id)}"`,
+      }))
+  );
 }
 const strmTrackCard = (B) =>
   B.days

@@ -13499,29 +13499,31 @@ function strmFor(id) {
    on it, and Today and the plan then say what to check that day, as for a seed sprouting. It stops when it is marked done or its days are over. */
 const trackSt = () => (triedSt().track = triedSt().track || {});
 function strmOngoing(date) {
-  return strmItems()
-    .filter(
-      (B) => B.days && trackSt()["make:" + B.id] && trackSt()["make:" + B.id] <= date && !triedOut("make:" + B.id),
-    )
-    .map((B) => {
-      const day = Math.round((parse(date) - parse(trackSt()["make:" + B.id])) / 864e5) + 1,
-        t = B.checks.filter((c) => c[0] <= day).pop(),
-        key = "make:" + B.id + "|" + date;
-      return { B, day, t, key };
-    })
-    // some are weekly (a tree visited once a week): a check-in only on the days it is due
-    .filter((x) => x.day <= x.B.days && (x.day - 1) % x.B.every === 0)
-    .map(({ B, day, t, key }) => ({
-      title: `${B.name} · day ${day} of ${B.days}` + (t ? ": " + t[2] : ""),
-      name: B.name,
-      day,
-      of: B.days,
-      look: day === 1 ? "Set it up today. Open it and follow the steps." : t ? t[2] : "",
-      key,
-      checks: (S.fxck || {})[key] || [],
-      mins: t ? +t[1] || 5 : 5,
-      open: `data-act="strmopen" data-id="${esc(B.id)}"`,
-    }));
+  return (
+    strmItems()
+      .filter(
+        (B) => B.days && trackSt()["make:" + B.id] && trackSt()["make:" + B.id] <= date && !triedOut("make:" + B.id),
+      )
+      .map((B) => {
+        const day = Math.round((parse(date) - parse(trackSt()["make:" + B.id])) / 864e5) + 1,
+          t = B.checks.filter((c) => c[0] <= day).pop(),
+          key = "make:" + B.id + "|" + date;
+        return { B, day, t, key };
+      })
+      // some are weekly (a tree visited once a week): a check-in only on the days it is due
+      .filter((x) => x.day <= x.B.days && (x.day - 1) % x.B.every === 0)
+      .map(({ B, day, t, key }) => ({
+        title: `${B.name} · day ${day} of ${B.days}` + (t ? ": " + t[2] : ""),
+        name: B.name,
+        day,
+        of: B.days,
+        look: day === 1 ? "Set it up today. Open it and follow the steps." : t ? t[2] : "",
+        key,
+        checks: (S.fxck || {})[key] || [],
+        mins: t ? +t[1] || 5 : 5,
+        open: `data-act="strmopen" data-id="${esc(B.id)}"`,
+      }))
+  );
 }
 const strmTrackCard = (B) =>
   B.days
@@ -15663,7 +15665,8 @@ function dayFitNote() {
   if (!f.n || f.need <= f.have) return "";
   return `<div class="needai"><span class="lk">⏰</span><div><b>The day is too short for this plan.</b><p class="sm">On ${DAYFULL[f.w]}s, ${f.n} subject${f.n > 1 ? "s" : ""} and the warm-up make ${hmTxt(f.need)} of study. Your day runs ${dayDefaults().start} to ${dayDefaults().endAt}; after lunch and breaks that leaves ${hmTxt(Math.max(0, f.have))}. Shorten the time for some subjects, spread them over more days, or end the day later.</p></div></div>`;
 }
-/* Your day (Parent settings). The week is split into groups of days that share their times; the groups are the tabs. At
+/* Your day (Parent settings). The week is split into groups of days that share their times; the groups are the tabs, and each
+   day remembers its group (g), so two groups stay two tabs even when their times are the same. At
    the start all seven days are one group on the usual times. Edit one group: pick its days and set its times; the days
    left out become their own group on the usual times. Up to seven groups, one for each day. */
 const WK = [1, 2, 3, 4, 5, 6, 0];
@@ -15672,7 +15675,7 @@ function dayGroups() {
   const G = new Map();
   WK.forEach((d) => {
     const t = dayWk(d),
-      k = DTF.map(([f]) => t[f]).join("|"),
+      k = t.g || 0,
       g = G.get(k) || { days: [], t };
     g.days.push(d);
     G.set(k, g);
@@ -15714,10 +15717,13 @@ function dgApply() {
   const { days, t, alarm, orig } = ui.dg,
     W = {};
   WK.forEach((d) => (W[d] = dayWk(d)));
-  orig.filter((d) => !days.includes(d)).forEach((d) => (W[d] = { ...DEF_DAY, wake: "06:30" }));
-  days.forEach((d) => (W[d] = { ...t }));
+  const mine = dayWk(orig[0]).g || 0,
+    fresh = Math.max(0, ...WK.map((d) => dayWk(d).g || 0)) + 1;
+  orig.filter((d) => !days.includes(d)).forEach((d) => (W[d] = { ...DEF_DAY, wake: "06:30", g: fresh }));
+  days.forEach((d) => (W[d] = { ...t, g: mine }));
   S.dayW = W;
   const { wake, ...rest } = W[1];
+  delete rest.g;
   S.day = rest;
   S.alarm = { ...(S.alarm || {}), on: alarm, time: wake };
   ui.dg = null;
