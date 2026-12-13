@@ -723,13 +723,11 @@ Nandana looked again at the shining water. It no longer looked flat to her. Long
 
 ## Jokes
 - Why is a stadium wave a good science lesson? *Everyone takes part and nobody goes anywhere.*
-- Why did the teacher end the rope lesson with a wave? *She wanted to say goodbye, and the rope was already in her hand.*
-- Why did the fisher not trust the calm morning? *The big swell had set off from a storm far out at sea days before.*
-- How do bats read the smallest print? *With the shortest waves.*
-- Why did the low voice get round the door better than the high one? *Its longer waves spread round the corner more.*
-- Why does a microwave oven door have a metal screen? *So you can watch the show while the radio waves stay inside.*
+- What did the ocean say to the beach? *Nothing, it just waved.*
+- What is the favourite game of waves? *Crest and seek.*
+- Why did the water wave go to the doctor? *It had a lot of ups and downs.*
 - Why was the traffic jam like a wave? *It moved backwards, and every car in it moved forwards.*
-- Why is a tube never as long as the wave inside it? *The wave is about twice as long as the tube, plus a bit.*
+- What did the pond say when the stone dropped in? *'That really made waves!'*
 - Why did the note end up on the top shelf? *Its frequency had gone up.*
 
 ## Connected maths

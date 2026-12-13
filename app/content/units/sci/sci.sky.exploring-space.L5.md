@@ -782,13 +782,13 @@ On the far side of the lake, across the water, a rocket stood on its pad at Srih
 - Would you send a person or a robot to Mars first? Give one reason for each side.
 
 ## Jokes
-- How do you weigh a planet without a scale? *Time its moon.*
+- How long has the Moon been going round the Earth? *Billions of years, and it still has not got dizzy.*
 - What kind of music do geologists on Mars like? *Rock.*
-- Why do mission planners love squared paper? *It keeps their plans on the grid.*
+- What is an astronaut's favourite key on the keyboard? *The space bar.*
 - How does an astronaut organise a party in space? *She plan-ets.*
-- Why is a call to Mars like sending a letter? *You may wait up to 22 minutes for the reply.*
-- Why do astronauts on the space station never miss a sunrise? *They see 16 of them every day.*
-- Why does an astronaut never trip in orbit? *Everything around her is falling at the same pace.*
+- What is Earth's oldest satellite? *The Moon. No rocket needed.*
+- What did the Mars rover say to the scientist? *'I have a lot of ground to cover.'*
+- How does the space station stay up? *It keeps falling and missing the Earth.*
 - Why do mission engineers put all their questions in one message to Mars? *Because the answer takes longer than the joke.*
 
 ## Connected maths

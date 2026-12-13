@@ -675,14 +675,13 @@ Kavya wrote: 9.40. Old female and new male groom. Then she stopped. She thought 
 - Would you choose to be a hawk or a dove when everyone else is a dove? And when everyone else is a hawk?
 
 ## Jokes
-- What is a scientist's favourite seat at a bird feeder? *One far away, with a notebook and a quiet pencil.*
-- How many cousins make one brother, by Hamilton's rule? *Four, because one half is four times one eighth.*
+- Which bird is best at standing in a queue? *A hen. She knows her place in the pecking order.*
 - Why do scientists write 'about' before a number? *Because nature never gives exact change.*
 - Why did the scientist watch the stags from far away? *Antlers are sharp, and a notebook is a poor shield.*
-- What is the best way to count give-ways? *One tally at a time.*
-- Why does the hawk and dove game use a bag? *So nobody can peek at who is drawn next.*
+- Why did the little crow give way to the big crow? *Nobody likes to be crowded!*
+- Why did two hawks go home hungry? *They spent the whole day arguing over one crumb.*
 - What do you call a rank order drawn in a notebook? *A ladder with no climbing.*
-- Why do ant trail counters bring a timer? *Because one minute is the same length for everyone.*
+- What do you call an ant who is always on time? *Punct-ant-ual!*
 
 ## Connected maths
 - In a bag of 7 hawks and 3 doves, hawks scored these points in 5 contests: minus 3, minus 3, 4, minus 3, 4. What was the hawks' average? **Minus 0.2 points**. Minus 3 three times is minus 9. Plus 4 twice is plus 8. Total minus 1. Minus 1 divided by 5 is minus 0.2. (queues `math.data.averages.L5`)

@@ -744,15 +744,14 @@ The red lamps burned low as the tide came in. The volunteers stood quietly for a
 - If a brain builds one picture from many senses, who is looking at the picture?
 
 ## Jokes
-- Why can a flatfish buried in sand still be found by a shark? *Sand hides her from eyes, but not from her faint electric field.*
-- Who did the talking in the sock puppet show? *The helper behind the book, and nobody noticed because the sock's mouth moved.*
+- Why do sharks always win hide-and-seek? *They can feel the tiny electric buzz of anyone hiding.*
+- What did the brain say to the eyes and ears? *'Thanks for the signals. I will make the picture.'*
 - How is a bat's click like a boomerang? *Both come back to the one who sent them.*
-- Why does a pit viper never need a torch? *Her pits can tell a warm mouse from a cool stone in the dark.*
+- Why does the pit viper not need glasses in the dark? *Her heat pits do the seeing.*
 - What do you call a film that is dubbed by your own brain? *A one-person show.*
-- What do a bumblebee's body hairs and your hair near a charged comb have in common? *Both bend towards the charge, and neither needs a touch.*
-- What is 'bouba' when it is at home? *Round about the house.*
-- Why does a migrating robin not need a phone compass? *She may carry a magnetic one in her body, though nobody has found it yet.*
-- Why does a knifefish not mind muddy water? *She carries her own electric field and feels what bends it, so she needs no torch.*
+- What did the bee say to the flower with an electric field? *'You have charm, and a bit of charge!'*
+- Why does a platypus swim with her eyes shut? *Her bill does the looking.*
+- Which fish never needs a battery for its night sense? *The knifefish. It makes its own electric field.*
 
 ## Connected maths
 - If people pick at random, the chance that a person gives 'kiki' to the spiky shape is 1 in 2, like a coin toss. In 10 people, 9 give 'kiki' to the spiky shape. Of the 1,024 ways that 10 coin tosses can fall, 11 give 9 or more heads. How likely is it to get 9 or more by luck alone? **11 out of 1,024, which is about 1 in 93. So it is unlikely to be luck.**. Ten coin tosses can fall in 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 ways. That is 1,024 ways. Nine or more heads can happen in 10 + 1 = 11 ways. 11 ÷ 1,024 is about 0.011, or about 1 in 93. A result that would happen by luck about 1 time in 93 is a good reason to look for a cause. (queues `math.number-sense.place-value.L5`)

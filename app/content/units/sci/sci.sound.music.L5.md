@@ -777,15 +777,14 @@ Amudha thought. 'We test it on the thing. And then we listen.'
 - If music has no agreed definition, what would you call the sound of rain on a tin roof, and why?
 
 ## Jokes
-- How did the ruler win the high jump? *Its free end was halved, and it went up two octaves.*
-- Why did the drummer carry a calculator to the concert? *To check that her last phrase would land on sam.*
+- Why did the ruler join the band? *It had a lot of twang.*
+- Why did the drummer never lose her way? *She always came back to the beat.*
 - What do you get if you multiply a note by two? *An octave, and a happy singer.*
-- Why is a five-note scale easy on the ear? *It has no one-step gaps, so no two of its notes sit too close together.*
+- Why is a bell a good friend? *It always rings you back.*
 - Why did the school bell get a five at half past three and a one at eight? *It was the same bell. The listener had changed.*
-- Why did the music teacher say that halved rulers do not follow the rules? *A halved string doubles its pitch, but a halved ruler quadruples it.*
-- What is a tabla player's favourite sum? *Three phrases plus two rests equals the cycle plus one.*
-- How many one-step gaps does a five-note scale have? *None, and that is why it sounds smooth.*
-- Why did the girl count to seventeen before her last drum stroke? *Sam is the beat after sixteen, and she wanted to land on it.*
+- Why do musicians never mind a rest? *Even the silence is part of the beat.*
+- Why are tabla players good at maths? *They count on their fingers all day.*
+- What do you call a song that everyone sings one after another? *A round.*
 
 ## Connected maths
 - A string sounds 220 hertz. Each of the twelve equal steps multiplies the pitch by about 1.0595. What is the pitch after 7 steps? Round to the nearest hertz. **Roughly 330 hertz.**. 1.0595 multiplied by itself 7 times is about 1.498. 220 × 1.498 = 329.6, which is roughly 330 hertz. After 12 steps it would be 440. (queues `math.fractions.fractions-of-a-whole.L5`)

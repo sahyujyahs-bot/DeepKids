@@ -123,7 +123,18 @@
     "t": "Do this for 14 days, one slip a day. If you miss a day, catch two the next day. Keep going until the jar holds 14 slips."
    },
    {
-    "t": "On day 7 and on day 14, tip the jar out. Pick three slips without looking. Say each word. Say what it means before you read the back. Then check. Put a tick on every slip you remembered."
+    "t": "On day 7 and on day 14, tip the jar out. Pick three slips without looking. Say each word. Say what it means before you read the back. Then check. Put a tick on every slip you remembered.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "DAY 7 and DAY 14: tip out the jar",
+      "pick 3 slips without looking",
+      "say the word, say its meaning",
+      "then read the back and check",
+      "tick every slip you remembered"
+     ],
+     "wide": 1
+    }
    },
    {
     "t": "Sort the 14 slips into three piles: things (names of things), doing words, and describing words. Count each pile and write the three numbers on a sheet. Add them up. They must come to 14.",
@@ -139,10 +150,31 @@
     }
    },
    {
-    "t": "Sort the slips a second way, by language. Count each pile. Which language has the most words? Is there a word that two languages share?"
+    "t": "Sort the slips a second way, by language. Count each pile. Which language has the most words? Is there a word that two languages share?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Example only: Tamil 5",
+      "Hindi 4",
+      "English 3",
+      "Kannada 2",
+      "5 + 4 + 3 + 2 = 14 slips"
+     ],
+     "wide": 1
+    }
    },
    {
-    "t": "Play with a friend. Put the slips face down. Your friend picks one and reads you the meaning from the back. You guess the word. Count how many you guess right out of 14."
+    "t": "Play with a friend. Put the slips face down. Your friend picks one and reads you the meaning from the back. You guess the word. Count how many you guess right out of 14.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "friend reads the back:",
+      "  a pattern drawn at the door",
+      "I guess the word: kolam",
+      "score: ___ right out of 14"
+     ],
+     "wide": 1
+    }
    }
   ],
   "after": "You can now catch a word, draw it, explain it and use it. Try this next: keep the jar going for a whole month and see how many slips you reach. Here is an honest question. Is a word really yours if you can say it, but cannot explain what it means? Some words have no single matching word in another language. Which of your slips was hardest to explain?",
@@ -245,7 +277,44 @@
     "t": "Walk through your home with a pencil and a sheet. Choose ten things you can touch. For example: door, pot, window, bed, lamp, plate, broom, cup, clock, water. Write the ten names on the sheet. Use the name you say most at home."
    },
    {
-    "t": "Take one card for each thing. Draw the thing big, in the top half of the card. Draw what you can see in your own home, not what you see in a book."
+    "t": "Take one card for each thing. Draw the thing big, in the top half of the card. Draw what you can see in your own home, not what you see in a book.",
+    "pic": {
+     "k": "draw",
+     "w": 180,
+     "h": 90,
+     "items": [
+      [
+       "paper",
+       "M50 6h80v78h-80Z"
+      ],
+      [
+       "fold",
+       "M50 45H130"
+      ]
+     ],
+     "text": [
+      [
+       90,
+       28,
+       "top half:"
+      ],
+      [
+       90,
+       40,
+       "big drawing"
+      ],
+      [
+       90,
+       64,
+       "bottom half:"
+      ],
+      [
+       90,
+       76,
+       "names"
+      ]
+     ]
+    }
    },
    {
     "t": "Under the picture, write the name you chose. Use the script you know best. If you are not sure of a script, write the sound in letters you know.",
@@ -275,7 +344,18 @@
     }
    },
    {
-    "t": "Add one more line to each card. Write a sentence that someone at home really said with that word. If it is in another language, write it as it sounds, and then what it means."
+    "t": "Add one more line to each card. Write a sentence that someone at home really said with that word. If it is in another language, write it as it sounds, and then what it means.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "CARD: door",
+      "door (English)",
+      "  ...other names...",
+      "Example only, said at home:",
+      "  \"Close the door.\""
+     ],
+     "wide": 1
+    }
    },
    {
     "t": "Tape each card beside the real thing for one week. Each time you pass it, say all its names aloud. After a week, you should know every name without reading."
@@ -340,7 +420,17 @@
   },
   "steps": [
    {
-    "t": "Write 20 different words on 20 slips, one word per slip. Use English or any script you know. Spread the slips on a table. Every word in one pile must start with the same letter. Make one pile for each first letter."
+    "t": "Write 20 different words on 20 slips, one word per slip. Use English or any script you know. Spread the slips on a table. Every word in one pile must start with the same letter. Make one pile for each first letter.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Example only: pile a: ant, apple",
+      "pile b: bat, bee, bird",
+      "pile c: cat, cow",
+      "one pile for each first letter"
+     ],
+     "wide": 1
+    }
    },
    {
     "t": "Lay the piles in the order of the alphabet: a, b, c and so on. Words with different first letters are now in order. The first letter decides first. Here is an example where every word has a different first letter.",
@@ -383,7 +473,16 @@
     "t": "Sort all 20 slips by these rules into one long line. Check each pair that touches: is the left word before the right word? Fix any pair that is wrong. Now write the 20 words in order on a sheet."
    },
    {
-    "t": "Race. Ask a friend to call a word from your slips. Find its slip and time yourself. Do five words. Write the total seconds. Then mix the slips and do the same five words again. Write that total too. Compare the two numbers. The sorted line should win by far."
+    "t": "Race. Ask a friend to call a word from your slips. Find its slip and time yourself. Do five words. Write the total seconds. Then mix the slips and do the same five words again. Write that total too. Compare the two numbers. The sorted line should win by far.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "5 words, sorted slips: ___ seconds",
+      "5 words, mixed slips: ___ seconds",
+      "the sorted line should win by far"
+     ],
+     "wide": 1
+    }
    },
    {
     "t": "Open a printed dictionary. At the top of each page are two words, the first and the last on that page. They are called guide words. If your word falls between them in alphabetical order, it is on that page. Check these.",
@@ -399,7 +498,18 @@
     }
    },
    {
-    "t": "Use guide words to find five words in the printed dictionary. Open near where the first letter should be. Read the guide words. If your word comes earlier, turn back. If later, turn forward. Count how many page-turns you needed for each word."
+    "t": "Use guide words to find five words in the printed dictionary. Open near where the first letter should be. Read the guide words. If your word comes earlier, turn back. If later, turn forward. Count how many page-turns you needed for each word.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "word 1: ___ page-turns",
+      "word 2: ___ page-turns",
+      "word 3: ___ page-turns",
+      "word 4: ___ page-turns",
+      "word 5: ___ page-turns"
+     ],
+     "wide": 1
+    }
    },
    {
     "t": "Look at an alphabet chart for a script you know, such as Hindi, Tamil, Kannada or Bengali. Many Indian scripts put vowels first. Then the consonants go by where the sound is made in the mouth: from the back of the mouth to the lips. Sort five words in that script. Here are five Hindi words in order.",
@@ -556,7 +666,49 @@
   },
   "steps": [
    {
-    "t": "Make the table. Turn a sheet sideways. With a ruler, draw 4 columns and 8 rows. Write the headings in the top row: language, mother, water, two. Write the headings in the left column later, one language in each row."
+    "t": "Make the table. Turn a sheet sideways. With a ruler, draw 4 columns and 8 rows. Write the headings in the top row: language, mother, water, two. Write the headings in the left column later, one language in each row.",
+    "pic": {
+     "k": "draw",
+     "w": 240,
+     "h": 112,
+     "items": [
+      [
+       "paper",
+       "M10 6h220v88h-220Z"
+      ],
+      [
+       "thin",
+       "M10 17H230M10 28H230M10 39H230M10 50H230M10 61H230M10 72H230M10 83H230M80 6V94M130 6V94M180 6V94"
+      ]
+     ],
+     "text": [
+      [
+       45,
+       15,
+       "language"
+      ],
+      [
+       105,
+       15,
+       "mother"
+      ],
+      [
+       155,
+       15,
+       "water"
+      ],
+      [
+       205,
+       15,
+       "two"
+      ],
+      [
+       120,
+       108,
+       "4 columns, 8 rows"
+      ]
+     ]
+    }
    },
    {
     "t": "Ask people, one language at a time. Say: how do you say mother, water and two in your language? Write each language in the left box. Write the words as they sound, in letters you know. If the person can write in their script, ask them to write it too. Thank everyone."
@@ -578,10 +730,33 @@
     }
    },
    {
-    "t": "Mark each language on the map. Write a small number on the map where the language is spoken. Write the same number beside that language in your table. Use a pencil, so you can fix the place."
+    "t": "Mark each language on the map. Write a small number on the map where the language is spoken. Write the same number beside that language in your table. Use a pencil, so you can fix the place.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "table: 1 = Tamil",
+      "on the map, write 1",
+      "  where Tamil is spoken",
+      "table: 2 = Hindi",
+      "on the map, write 2",
+      "  where Hindi is spoken"
+     ],
+     "wide": 1
+    }
    },
    {
-    "t": "Read down each column. Circle words that sound alike. In the example, three words for mother are amma. Three words for two are alike: irandu, eradu, rendu. Water has two alike pairs: neeru and neellu, and pani and paani."
+    "t": "Read down each column. Circle words that sound alike. In the example, three words for mother are amma. Three words for two are alike: irandu, eradu, rendu. Water has two alike pairs: neeru and neellu, and pani and paani.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "mother: amma, amma, amma",
+      "two: irandu, eradu, rendu",
+      "water: neeru, neellu",
+      "water: pani, paani",
+      "circle the words that sound alike"
+     ],
+     "wide": 1
+    }
    },
    {
     "t": "Count the alike words. Write the count for each word. Here is the count for mother in the example. Do the count for your own table, for every column.",
@@ -598,7 +773,18 @@
     "t": "Look at the map. Do languages with alike words sit near each other? Often yes. Hindi, Marathi and Bengali sound alike for one and two. Tamil, Kannada and Telugu sound alike for two and for mother. That is no accident."
    },
    {
-    "t": "Sort your languages into groups. The groups you will meet are called families. Scholars group languages by shared words, grammar and sounds. The northern languages, like Hindi, Bengali and Marathi, are mostly Indo-Aryan. The southern ones, like Tamil, Kannada, Telugu and Malayalam, are Dravidian. Others belong to the Austroasiatic family, such as Santali and Khasi, and to the Tibeto-Burman family, such as Meitei and Bodo. Write which group each of your languages is in."
+    "t": "Sort your languages into groups. The groups you will meet are called families. Scholars group languages by shared words, grammar and sounds. The northern languages, like Hindi, Bengali and Marathi, are mostly Indo-Aryan. The southern ones, like Tamil, Kannada, Telugu and Malayalam, are Dravidian. Others belong to the Austroasiatic family, such as Santali and Khasi, and to the Tibeto-Burman family, such as Meitei and Bodo. Write which group each of your languages is in.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Indo-Aryan: Hindi, Bengali, Marathi",
+      "Dravidian: Tamil, Kannada, Telugu,",
+      "  Malayalam",
+      "Austroasiatic: Santali, Khasi",
+      "Tibeto-Burman: Meitei, Bodo"
+     ],
+     "wide": 1
+    }
    },
    {
     "t": "Find a word that nearly every language in your table shares. In many languages, mother begins with m or has an a-sound, like maa and amma. One idea is that babies make these sounds first, so the words for mother follow them. Scholars still discuss this. Write your own idea."
@@ -784,7 +970,17 @@
   },
   "steps": [
    {
-    "t": "For one week, keep a slip or notebook with you. Each time you or a friend say a slang word, write it down. Include words from games, songs, messages and mixed languages. Collect at least 15. If a word hurts a person, do not write it. Write: a hurtful word, and leave it out."
+    "t": "For one week, keep a slip or notebook with you. Each time you or a friend say a slang word, write it down. Include words from games, songs, messages and mixed languages. Collect at least 15. If a word hurts a person, do not write it. Write: a hurtful word, and leave it out.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "slang word: timepass",
+      "a hurtful word:",
+      "  write only \"a hurtful word\"",
+      "  and leave the word out"
+     ],
+     "wide": 1
+    }
    },
    {
     "t": "Write a full entry for each word. Write four things: the word and what kind of word it is, its meaning in plain words, a sentence someone really said, and who says it. Here is an example.",
@@ -820,7 +1016,17 @@
     "t": "Test each entry on a grown-up. Read the meaning and the sentence, without the word. Ask them to guess the word. If they cannot, your meaning needs work. Fix it."
    },
    {
-    "t": "Interview a parent and a grandparent. Ask: what words did you use at my age, and what did they mean? Write their words in their own section, with the same four parts. Their words may be in another language, and that is welcome."
+    "t": "Interview a parent and a grandparent. Ask: what words did you use at my age, and what did they mean? Write their words in their own section, with the same four parts. Their words may be in another language, and that is welcome.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "MY WORDS",
+      "MY PARENT'S WORDS",
+      "MY GRANDPARENT'S WORDS",
+      "each entry has the same four parts"
+     ],
+     "wide": 1
+    }
    },
    {
     "t": "Mark each word as still used, fading or gone. Ask your friends and your grandparent. Count each group and add them up. Here is an example count for 15 words.",
@@ -836,14 +1042,22 @@
     }
    },
    {
-    "t": "Put all your entries in alphabetical order. Look at the first letter, then the second. Make a cover and tie the pages. Write on the first page: how I collected these words, and the dates."
+    "t": "Put all your entries in alphabetical order. Look at the first letter, then the second. Make a cover and tie the pages. Write on the first page: how I collected these words, and the dates.",
+    "pic": {
+     "k": "letters",
+     "rows": [
+      "prepone",
+      "sus",
+      "timepass"
+     ]
+    }
    }
   ],
   "after": "You made a record of how people really talk. Try this next: put your dictionary away for ten years, and see which words have gone. Here is an honest question. Why does each generation make its own words? Who is slang for, and whom does it leave out? Could any word in your book hurt someone? A dictionary records such words too, and says so."
  },
  {
   "id": "origins",
-  "name": "Follow a word on its journey",
+  "name": "Trace English words back to Indian languages",
   "level": 4,
   "topics": [
    "sci.india",
@@ -982,7 +1196,17 @@
     }
    },
    {
-    "t": "Words are joined in many languages. In Sanskrit, pustak (book) and alay (house) make pustakalaya, a library. In German, Hand (hand) and Schuh (shoe) make Handschuh, a glove. Find two joined words in a language you know."
+    "t": "Words are joined in many languages. In Sanskrit, pustak (book) and alay (house) make pustakalaya, a library. In German, Hand (hand) and Schuh (shoe) make Handschuh, a glove. Find two joined words in a language you know.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "pustak (book) + alay (house)",
+      "  = pustakalaya, a library",
+      "Hand (hand) + Schuh (shoe)",
+      "  = Handschuh, a glove"
+     ],
+     "wide": 1
+    }
    },
    {
     "t": "Make a word for each thing on your list, using a different method each time. Say each one aloud. If it is hard to say, make it easier. Pick your best five words."
@@ -1036,7 +1260,7 @@
  },
  {
   "id": "publish",
-  "name": "Bind your own dictionary",
+  "name": "Make your own dictionary and bind it into a book",
   "level": 5,
   "topics": [
    "sci.how-we-know",
@@ -1179,7 +1403,17 @@
     }
    },
    {
-    "t": "Lend your dictionary to three people. Ask each to find one word that you missed. Write the new words on a page called The next edition."
+    "t": "Lend your dictionary to three people. Ask each to find one word that you missed. Write the new words on a page called The next edition.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "THE NEXT EDITION",
+      "word 1: ___ found by ___",
+      "word 2: ___ found by ___",
+      "word 3: ___ found by ___"
+     ],
+     "wide": 1
+    }
    }
   ],
   "after": "You can now collect words, set a rule, write entries, put them in order and bind a dictionary. Try this next: start the second edition with the words your three readers gave you. Here is an honest question. Who decides whether something is a real word: a dictionary, a teacher, or the people who use it? For a long time, many dictionaries were written by a few people about the language of the powerful. Whose words were left out? Many Indian languages, such as Sanskrit, Tamil and Kannada, have word books of great age. What does that tell you?"

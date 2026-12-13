@@ -1053,7 +1053,7 @@
  },
  {
   "id": "tiling",
-  "name": "Find which shapes cover a page",
+  "name": "Find which shapes cover a page with no gaps",
   "level": 1,
   "idea": "Some shapes fit together with no gaps and no overlaps, and some never can. You will test five shapes and find out which are which.",
   "need": "thin card, blunt scissors, a pencil, a ruler, paper, a coin, a katori or glass base, a paper strip, colours. About 40 minutes.",
@@ -2807,7 +2807,7 @@
  },
  {
   "id": "flexagon",
-  "name": "Make a hexaflexagon",
+  "name": "Make a hexaflexagon, a paper toy with a hidden face",
   "level": 3,
   "idea": "A flat paper hexagon can have a hidden third face. It shows up only when you flex the paper, folding it through itself.",
   "need": "a strip of paper 3 cm wide and 20 cm long, a ruler, a pencil, glue or tape, scissors, three colours. About 30 minutes.",
@@ -3691,7 +3691,7 @@
  },
  {
   "id": "rhythm",
-  "name": "Count the rhythms of a line",
+  "name": "Count the beat patterns in a poem line",
   "level": 4,
   "idea": "Each number in a famous pattern is the sum of the two numbers before it. Indian scholars found it by counting the rhythms of poetry.",
   "need": "your hands, paper, a pencil, about 20 short sticks and 10 long sticks, or beads in two sizes. A long stick is twice as long as a short one. About 30 minutes.",
@@ -3953,7 +3953,7 @@
  },
  {
   "id": "solids",
-  "name": "Build solids and count their corners",
+  "name": "Build solid shapes and count their corners",
   "level": 5,
   "idea": "For any solid with flat faces and no hole through it, corners minus edges plus faces is always 2.",
   "need": "a handful of chana soaked overnight, or small balls of clay, about 40 toothpicks or short sticks, paper, a pencil. About 60 minutes. A grown-up should help with the sticks, which are sharp. Keep chana and small pieces away from children under five.",
@@ -4707,7 +4707,7 @@
  },
  {
   "id": "onestroke",
-  "name": "Draw figures in one stroke",
+  "name": "Draw shapes without lifting your pencil",
   "level": 5,
   "idea": "Whether you can draw a figure without lifting your pencil depends only on how many corners have an odd number of lines.",
   "need": "paper, a pencil, chalk for the ground. About 30 minutes.",

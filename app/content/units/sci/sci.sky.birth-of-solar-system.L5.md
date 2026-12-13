@@ -715,10 +715,10 @@ The next morning, she went back to the hill before dawn. The line was a little h
 - Which planet is also a chocolate bar? *Mars. The real one has no caramel.*
 - What do you call a breath that turned to fog? *A condensed version.*
 - Why is the Sun a poor place to keep ice cream? *It lies far inside the frost line.*
-- Why was the skater good at science? *She knew when to pull things in.*
-- How do astronomers keep cool? *They stay beyond the frost line.*
+- How did the cloud of dust and gas become as flat as a dosa? *By spinning round and round.*
+- Why did Jupiter grow so big? *Lots of ice and gas to eat, and nobody to say 'that is enough'.*
 - What do you call a trip round the Sun? *A round trip.*
-- Why do astronomers prefer AU to kilometres when they measure the planets? *Because 30 beats 4.5 billion in a hurry.*
+- Why do all the planets go round the Sun the same way? *Nobody wants to be the odd one out on a family trip.*
 - What do you call a planet made of ice and gas? *A very cool giant.*
 
 ## Connected maths

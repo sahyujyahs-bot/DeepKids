@@ -1641,7 +1641,56 @@
     "t": "Over the sink, put a finger on the hole. Turn the tap to a thin, steady trickle. Hold the bottle under it. Take your finger off. Watch for one minute. If it overflows, turn the tap down."
    },
    {
-    "t": "The level rises, slows, and stops at one height. Mark that height on the bottle with the marker, or slide a rubber band to it. Call it mark 1. Write it on your paper."
+    "t": "The level rises, slows, and stops at one height. Mark that height on the bottle with the marker, or slide a rubber band to it. Call it mark 1. Write it on your paper.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 120,
+     "items": [
+      [
+       "soft",
+       "M52.4 78H127.6L122 110H58Z"
+      ],
+      [
+       "cut",
+       "M44 30L58 110H122L136 30"
+      ],
+      [
+       "red",
+       "M90 4V26M84 20L90 28L96 20"
+      ],
+      [
+       "red",
+       "M124 100H158M150 94L160 100L150 106"
+      ],
+      [
+       "thin",
+       "M50 78H132"
+      ]
+     ],
+     "text": [
+      [
+       120,
+       14,
+       "water in"
+      ],
+      [
+       150,
+       118,
+       "water out"
+      ],
+      [
+       165,
+       76,
+       "mark 1"
+      ],
+      [
+       165,
+       88,
+       "stops here"
+      ]
+     ]
+    }
    },
    {
     "t": "Why does it stop? Deeper water pushes harder, so more leaves by the hole. The level settles where the water going out equals the water coming in. Write the three rules under your bottle.",
@@ -1703,7 +1752,57 @@
     }
    },
    {
-    "t": "Now change the flow out. Ask the grown-up for a second hole, the same size and height as the first. Go back to the first tap setting. Watch, and mark the new height as mark 3. Did the level go up or down?"
+    "t": "Now change the flow out. Ask the grown-up for a second hole, the same size and height as the first. Go back to the first tap setting. Watch, and mark the new height as mark 3. Did the level go up or down?",
+    "pic": {
+     "k": "draw",
+     "w": 180,
+     "h": 120,
+     "items": [
+      [
+       "cut",
+       "M44 30L58 110H122L136 30"
+      ],
+      [
+       "red",
+       "M90 4V26M84 20L90 28L96 20"
+      ],
+      [
+       "red",
+       "M124 100H158M150 94L160 100L150 106"
+      ],
+      [
+       "red",
+       "M56 100H22M30 94L20 100L30 106"
+      ]
+     ],
+     "text": [
+      [
+       120,
+       14,
+       "water in"
+      ],
+      [
+       150,
+       118,
+       "hole 1 out"
+      ],
+      [
+       30,
+       118,
+       "hole 2 out"
+      ],
+      [
+       90,
+       64,
+       "same size"
+      ],
+      [
+       90,
+       76,
+       "same height"
+      ]
+     ]
+    }
    },
    {
     "t": "Draw the bottle once more, big, with the three marks and the two arrows. Write below it: the level stays still when ___. Catch the water in a basin and pour it on a plant.",
@@ -1761,7 +1860,7 @@
  },
  {
   "id": "iceberg",
-  "name": "Draw an iceberg of one problem",
+  "name": "Draw one problem as an iceberg with four layers",
   "level": 4,
   "idea": "What we notice is only the tip. Under it lie the pattern, the way things are set up, and what people believe.",
   "need": "paper, a pencil, and one small problem from your own week",

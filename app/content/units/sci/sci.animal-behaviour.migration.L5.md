@@ -685,13 +685,13 @@ Nila stayed a long time, looking at the dark water and the faint line where it m
 - If a salmon finds her home stream by smell, what would the map in her head be made of?
 
 ## Jokes
-- Why did the student's floating needle keep pointing at the kitchen? *Because of the magnets on the fridge. The student's stomach was pointing there too.*
-- Why is the Sun such a good compass? *It is always up at the right time, as long as you have a watch.*
+- Why do birds fly all the way to India for the winter? *It is too far to walk!*
+- Why did the bird trust the Sun to guide it? *Because the Sun always rises to the occasion.*
 - What is the difference between a stroked needle and a hungry child at home? *The needle points north. The child points at the fridge.*
 - Which star is best at standing still? *The Pole Star. The whole sky turns round it and it hardly moves.*
 - What is a moonless night to a dung beetle? *A good night for rolling, with the Milky Way for a streetlamp.*
-- What does a scientist put under a bird to test her star compass? *A dome, and not a pillow.*
-- Why should a beach town switch off a bright signboard in turtle season? *So the brightest thing for the hatchlings to follow is the sea.*
+- What do you call a bird that finds its way by the stars? *A star-ling!*
+- Why did the baby turtle walk towards the hotel lights? *She thought the Moon had come down to the beach.*
 - How many steel cupboards does it take to confuse a compass? *Just one, if it is close enough.*
 
 ## Connected maths

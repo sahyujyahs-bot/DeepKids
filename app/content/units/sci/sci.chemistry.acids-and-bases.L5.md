@@ -649,7 +649,6 @@ Outside, the snow on the high peaks turned gold, and then pink, and then grey.
 
 ## Videos
 - **Acid and Base | Acids, Bases & pH | Video for Kids** (learning junction, 3 min) id `V5Mq_cL9Bck`: To see what acids and bases are, and how pH tells them apart. *Check:* Found by search: "Acid and Base | Acids, Bases & pH | Video for Kids" by learning junction, 3 minutes, 13 seconds. Judged by title, channel and length; the description was not read.
-- **A short video on how a buffer keeps acid and base steady** (To find: a short clip made for children, 4 min) id `to find`: To see how a buffer keeps a liquid steady. *Check:* Blanked on 12 Dec 2026: the Crash Course buffers lesson is 12 minutes, made for older students and talks of strong acids and bases, which this lesson keeps to words and numbers only. Find a short clip that uses kitchen things only, shows no strong acid, no tasting, no heating and no mixing of cleaners, and have a parent preview it.
 - **Acid Base Balance, Animation.** (Alila Medical Media, 6 min) id `VzEEs00v-JU`: To see how the body keeps its blood's pH steady, shown as an animation. *Check:* Found by search: "Acid Base Balance, Animation." by Alila Medical Media, 5 minutes, 45 seconds. Judged by title, channel and length; the description was not read.
 
 ## Quiz
@@ -720,13 +719,13 @@ Outside, the snow on the high peaks turned gold, and then pink, and then grey.
 
 ## Jokes
 - Why did the student bring a lemon and baking soda to the party? *She wanted to make some fizz.*
-- How do you stop a cup of cabbage water from changing colour for a long time? *Give it a good buffer, and a lot of patience.*
+- What did the lemon say to the baking soda? *You take the sour out of me!*
 - What did the girl say about her three cups of cabbage water? *'One turned pink at once. One took forever. The third I am still counting.'*
-- Why did the student count 125 drops? *She wanted her buffer to be as steady as her patience.*
+- Why did the cabbage water blush? *Somebody added lemon!*
 - Why was the tamarind so good at the drop count? *It always brought a lot of sour to the table.*
-- Why is a strong acid like a generous cook? *It gives away everything it has.*
+- Why is a bar of soap so hard to hold? *Bases are slippery characters.*
 - What did the teacher say when the cup turned pink? *'It is an acid test.'*
-- Why did the buffer make a good sponge? *It soaked up all the drops until it was full.*
+- What did the child say about the nimbu pani with no sugar? *What a sour-prise!*
 
 ## Connected maths
 - Two glasses hold the same number of molecules. In the first, a strong acid gives pH 1. In the second, a weak acid gives pH 2.87. How many times fewer free hydrogen ions does the second glass hold? **About 74 times fewer.**. Each whole number of pH is a factor of 10. The pH differs by 2.87 − 1 = 1.87. 10 to the power 1.87 is about 74. (queues `math.number-sense.comparing-ordering.L5`)

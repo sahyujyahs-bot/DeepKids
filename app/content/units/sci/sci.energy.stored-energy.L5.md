@@ -733,7 +733,7 @@ On the bus home Ishita wrote in her notebook. The energy belongs to the place an
 - Why did the student bring a ladder to physics class? *She wanted to raise her potential.*
 - What do you call a lazy kangaroo? *A pouch potato.*
 - What did the physics student say after climbing the stairs? *That was an uplifting experience.*
-- Why did the cook put sugar on a high shelf? *She wanted it to have a little potential.*
+- Why is a dam like a piggy bank? *Both save up for later.*
 - Why did the physics teacher keep a rubber band in her pocket? *For a stretch of the imagination.*
 - Why is a coconut on a tall palm like a good student? *Both have lots of potential and may drop in at any moment.*
 - Why was the pendulum clock so well liked in the family? *Everyone said it had perfect timing.*

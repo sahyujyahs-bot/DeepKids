@@ -631,14 +631,13 @@ Vaishnavi looked at her for a long moment. 'You should say that to my professor,
 
 ## Jokes
 - What is the hardest typo in biology to find? *One missing letter in a million. You only notice when nothing grows.*
-- Why did the builders use short pieces of DNA? *Long ones kept getting mistakes in them.*
+- What is a DNA builder's favourite craft? *Paper chains, because they join short pieces into long ones.*
 - How do you find the smallest dough recipe? *Leave out the water and see what is left. Crumbs.*
-- What is a watermark in DNA? *A signature that never washes off, typos included.*
+- What did the cell say about its maker's name written in its DNA? *It's in my genes!*
 - Why was the mirror bacterium never built? *The scientists said it was the wrong way round.*
-- Why did the dough fail the test? *Somebody left the water out.*
 - Why do builders of DNA love overlaps? *Because the pieces finally have something in common.*
-- What is the safest kind of laboratory joke? *One written on paper, never in a flask.*
-- Why is a dough with no water like a cell with no food? *Neither gets anywhere.*
+- Why was the first lab-made cell never lonely? *One cell became two, two became four.*
+- What did the new cell say after her first meal? *Now I'm cell-ebrating!*
 
 ## Connected maths
 - Suppose a team has 1,075 short printed pieces and puts them in groups of 10. How many groups are needed, and how many pieces are in the last group? **108 groups, with 5 pieces in the last one**. 1,075 divided by 10 is 107 with 5 left over. Those 5 still need a group, so 107 plus 1 is 108. (queues `math.division.remainders-and-cycles.L5`)

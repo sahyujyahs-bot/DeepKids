@@ -238,7 +238,7 @@
  },
  {
   "id": "shift3",
-  "name": "Lock a message with a shift of three",
+  "name": "Lock a message by shifting each letter three places",
   "level": 2,
   "idea": "Swap every letter for another by one fixed rule. The rule is the key that locks and unlocks the message.",
   "need": "paper and a pencil",
@@ -345,10 +345,23 @@
     }
    },
    {
-    "t": "Now choose your own word of three letters, such as CAT. Write its dots and dashes on paper from the card. Practise the flashes alone, with the torch pointing at a wall."
+    "t": "Now choose your own word of three letters, such as CAT. Write its dots and dashes on paper from the card. Practise the flashes alone, with the torch pointing at a wall.",
+    "pic": {
+     "k": "morse",
+     "s": "CAT"
+    }
    },
    {
-    "t": "Sit across a dark room from your friend. Point the torch at the floor in front of them, not at their face. Flash your word. Your friend writes down only dots and dashes, with a slash between letters. After the word ends, they use the Morse card to turn the signs into letters."
+    "t": "Sit across a dark room from your friend. Point the torch at the floor in front of them, not at their face. Flash your word. Your friend writes down only dots and dashes, with a slash between letters. After the word ends, they use the Morse card to turn the signs into letters.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "I flash: CAT",
+      "friend writes: -.-. / .- / -",
+      "then reads: C A T"
+     ],
+     "wide": 1
+    }
    },
    {
     "t": "Swap places. Go slowly. Slow and even is much easier to read than fast and wobbly. If your friend cannot read it, send it again, a little slower."
@@ -378,7 +391,7 @@
  },
  {
   "id": "pigpen",
-  "name": "Write a secret note in pigpen shapes",
+  "name": "Write a secret note in shapes instead of letters",
   "level": 3,
   "idea": "A code does not have to use letters. Each letter can become a shape, as long as both sides hold the same key.",
   "need": "paper and a pencil",
@@ -453,7 +466,7 @@
  },
  {
   "id": "wheel",
-  "name": "Make a cipher wheel and use it",
+  "name": "Make a paper code wheel and use it",
   "level": 4,
   "idea": "A code with few possible keys can be broken by simply trying every key.",
   "need": "the printed wheels (or cardboard from a biscuit box, a plate and a small katori to draw round), scissors, a split pin or a needle and thread, a pencil, a grown-up to help with the pin",
@@ -689,7 +702,7 @@
  },
  {
   "id": "keyword",
-  "name": "Lock a message with a key word",
+  "name": "Lock a message with a secret word",
   "level": 5,
   "idea": "If the rule keeps changing from letter to letter, counting letters no longer breaks the code.",
   "need": "your cipher wheel, paper and a pencil",
@@ -742,10 +755,30 @@
     }
    },
    {
-    "t": "Look at the two Es in MEET. One stayed E and the other became X. The two Os in NOON also became different letters. This is why counting letters does not break it so easily."
+    "t": "Look at the two Es in MEET. One stayed E and the other became X. The two Os in NOON also became different letters. This is why counting letters does not break it so easily.",
+    "pic": {
+     "k": "letters",
+     "rows": [
+      "MEET",
+      "CATC",
+      "OEXV",
+      "",
+      "NOON",
+      "CATC",
+      "POHP"
+     ]
+    }
    },
    {
-    "t": "To unlock, use the same key word. Write the key word under the locked message. For each letter, set the wheel to the key letter. Find the locked letter on the small wheel. Read the big-wheel letter beside it. O with key C gives M."
+    "t": "To unlock, use the same key word. Write the key word under the locked message. For each letter, set the wheel to the key letter. Find the locked letter on the small wheel. Read the big-wheel letter beside it. O with key C gives M.",
+    "pic": {
+     "k": "letters",
+     "rows": [
+      "OEXVAMPOHP",
+      "CATCATCATC",
+      "MEETATNOON"
+     ]
+    }
    },
    {
     "t": "Choose a new key word with a friend and lock a message for them. Then unlock one from them. Show a grown-up what you made too."

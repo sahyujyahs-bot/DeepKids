@@ -646,14 +646,13 @@ Ammamma looked out at the seven brown birds, turning over leaves and chattering.
 - Why can scientists say what a tit does after a call, but not what hearing the call is like for her?
 
 ## Jokes
-- Why did the scientist toss a coin before every playback? *So that luck, not hope, picked the order.*
+- How does a bird make a new call from two old ones? *Chirp and paste!*
 - What do you call a long story about whales? *A tale with a tail.*
 - What did the child write on page one of her babbler dictionary? *'Kek'. Page two was a bit longer.*
-- What did the researcher say after the tits ignored the backwards call? *Well, that's the wrong order of things.*
+- What did the bird say when the scientist played its call backwards? *Say that again, the right way round!*
 - What did the sound recordist say as she left the whale research boat? *Click you later!*
-- Why did the linguist love the Japanese bird study? *Order mattered, and so did the rules.*
-- Why did the bird scientist bring a stopwatch to the playback? *Because in this test, timing was everything.*
-- What does a whale scientist call a very good ending? *A coda.*
+- Why does the order of a bird's calls matter? *Because 'brush your teeth, then sleep' is not the same as 'sleep, then brush your teeth'.*
+- What did the whale say when it met an old friend? *Whale, whale, whale! Look who it is!*
 
 ## Connected maths
 - Suppose that in a test like the willow tit test, 12 of 14 tits come close to ABC-tää, and 2 of 14 come close to tää-ABC. These numbers are made up for practice. What percentage comes close each time? **About 86 percent and about 14 percent**. 12 divided by 14 is about 0.86, which is 86 percent. 2 divided by 14 is about 0.14, which is 14 percent. (queues `math.fractions.percentages.L5`)

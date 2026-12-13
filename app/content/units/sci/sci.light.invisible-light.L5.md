@@ -721,12 +721,12 @@ She turned towards the room where the dead star was still purring. It had been s
 
 ## Jokes
 - Why did the astronomer take a ladder to the radio telescope? *She wanted to reach the long waves.*
-- What do you call a telescope made from a pinhole? *A very small window on a very big sky.*
+- What is the biggest dish you cannot eat? *A radio telescope.*
 - What did the telescope maker say to the pinhole? *Nothing. She just widened her view.*
 - Why did the radio astronomer move her dish away from the town? *The mobile phones were drowning out the galaxies.*
 - How do you tell a pulsar from a clock? *A pulsar never needs winding, and it has not been late for a million years.*
 - What did the infrared astronomer say about her cold telescope? *'It works best when it is the coolest thing in the room.'*
-- What did the student say about the long queue for the telescope? *'It is a wide window, but the line is still very narrow!'*
+- Why did the X-ray telescope go up into space? *It needed a break from the atmosphere.*
 - Why did the astronomer bring a ruler to the radio telescope? *To measure the long waves, all 21 centimetres of them.*
 
 ## Connected maths

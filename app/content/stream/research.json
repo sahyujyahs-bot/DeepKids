@@ -1644,7 +1644,7 @@
  },
  {
   "id": "fairwrite",
-  "name": "Test three papers and write it up",
+  "name": "Test three papers by how high water climbs",
   "level": 3,
   "topics": [
    "sci.how-we-know"
@@ -2326,7 +2326,7 @@
  },
  {
   "id": "truegraph",
-  "name": "Draw one graph two ways",
+  "name": "Draw the same numbers as two very different graphs",
   "level": 4,
   "topics": [
    "math.data",

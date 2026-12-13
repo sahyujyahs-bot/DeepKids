@@ -662,14 +662,14 @@ Then Paati gave her a slice, and for a while she stopped writing.
 - If a chat helper writes 'I feel happy', what would you want to know before believing it?
 
 ## Jokes
-- What do you call a mango card with softness 3 and smell 3? *A perfect score.*
+- Why did the picture-sorting computer call a zebra a barcode? *It was only reading the stripes.*
 - What is the crunchiest part of a computer? *The microchips.*
-- Why is an octopus a good example of working in parallel? *About two thirds of her neurons are in her arms, so each arm does part of the work.*
-- Why did Kavya go through the cards three times? *Because the third round had no mistakes.*
+- Why does an octopus never have to nag her arms? *They already have plenty of brain of their own.*
+- Why did the learning machine never mind being told it was wrong? *It only got a little nudge each time.*
 - How many crows does it take to make a hook? *One crow and one twig.*
-- Why is a brain like a kitchen at festival time? *Crores of cooks, all working at the same moment.*
-- What do beans and neurons have in common? *Both are small, and many together can do big jobs.*
-- Which saucer ended up heavier in the Mango Machine? *Smell, with two beans to softness's one.*
+- What does your brain run on, while a big computer needs a power station? *Idli.*
+- What do neurons do at a wedding? *Pass on the news, as usual.*
+- How does a computer learn which mango is ripe? *By being nudged, not by taking a bite.*
 
 ## Connected maths
 - The bean machine made 3 mistakes in round 1, 2 in round 2 and 0 in round 3. What is the average number of mistakes per round? **Between 1 and 2 mistakes, about 1.7 per round**. 3 plus 2 plus 0 is 5. 5 divided by 3 rounds is about 1.7. (queues `math.data.averages.L5`)

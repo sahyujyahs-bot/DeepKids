@@ -684,13 +684,13 @@ She wrote it down, and under it one more line. 'Half of my lodge is as big as al
 ## Jokes
 - Why was the endless lodge never full? *There was always one more door.*
 - What did the guest in room 1 say when the bus arrived? *Not again.*
-- Why did the desk clerk at the endless lodge look so calm? *No arrival was ever a problem.*
+- What is infinity plus one? *Still infinity, but with one more cup of chai to pour.*
 - What do you get if you share six sweets among zero children? *An error on the calculator and six sweets for the cook.*
-- What is the surest way to lose at listing every decimal? *Hand over your list and let somebody read along the slant.*
-- How do you seat the even numbers in a lodge with a room for every counting number? *Number n goes in room 2n, and every number still gets a room.*
-- How does the diagonal trick settle an argument about who has the longest list? *It builds a number that the list does not have.*
+- Why did the child give up writing the biggest number? *Someone just wrote one more.*
+- What does the manager of the endless lodge say all day? *'Please move along, there is room for everyone.'*
+- How many numbers are hiding between 0 and 1? *More than all the counting numbers. It is a very crowded little gap.*
 - Why do the square numbers get thinner along the number line? *They are spreading out, not running out.*
-- What is the trouble with counting to infinity? *You never get to say finished.*
+- Why did the child stop counting to infinity? *It was past bedtime and she had only just started.*
 
 ## Connected maths
 - A lodge has 40 rooms and all of them are full. The move-up-one rule is tried. How many guests end up with no room, and which room were they in? **1 guest, from room 40**. Rooms 1 to 39 each move into the room above. Room 40 has no room above it, so that one guest is left out. (queues `math.number-sense.infinity.L5`)

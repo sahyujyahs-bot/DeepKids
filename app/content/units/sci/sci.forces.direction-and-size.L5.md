@@ -739,8 +739,8 @@ Mathi wiped the slate with her sleeve, and watched the herons wading along the e
 - Why did the teacher draw arrows to scale? *Because drawing them life-size would not fit in the classroom.*
 - Which sport is all about vectors? *Cricket, because every shot has a speed and a direction.*
 - Why was the boat captain good at maths? *She pointed upstream and still got across.*
-- Why do two friends pulling a cart from the same side work better than two from opposite sides? *Because they are on the same side.*
-- Why did the bridge builder love triangles? *A triangle keeps its shape without any help.*
+- What is the difference between speed and velocity? *Velocity knows where it is going.*
+- Why did the tug-of-war end in a tie? *Both teams pulled just as hard, and went nowhere.*
 - How many pulls does it take to move a cart? *Just one, if it is the resultant of all the others.*
 
 ## Connected maths

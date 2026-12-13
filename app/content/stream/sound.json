@@ -2435,10 +2435,93 @@
     "t": "Press a small square of tape over one end of every straw, so that no air leaks. This is the closed end. Hold each pipe with the open end up."
    },
    {
-    "t": "Test the idea first. Blow across the sa pipe and across the last pipe, sa again. The short pipe is half as long. Does it sound like the same note, higher? Then sing your sa and blow re. Do they sound like the first two notes of do re mi?"
+    "t": "Test the idea first. Blow across the sa pipe and across the last pipe, sa again. The short pipe is half as long. Does it sound like the same note, higher? Then sing your sa and blow re. Do they sound like the first two notes of do re mi?",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 112,
+     "items": [
+      [
+       "paper",
+       "M40 16h14v80h-14Z"
+      ],
+      [
+       "paper",
+       "M130 16h14v40h-14Z"
+      ]
+     ],
+     "text": [
+      [
+       47,
+       10,
+       "sa"
+      ],
+      [
+       47,
+       108,
+       "20 cm"
+      ],
+      [
+       137,
+       10,
+       "sa again"
+      ],
+      [
+       137,
+       68,
+       "10 cm"
+      ],
+      [
+       92,
+       40,
+       "half as long"
+      ]
+     ]
+    }
    },
    {
-    "t": "Tune by ear. Play the pipes in order, sa up to sa. Listen for a note that sounds too low. Ask a grown-up to trim 2 mm off its open end, then blow again. If a note sounds too high, cut a spare straw 2 mm longer than that pipe, seal it, and use it instead. Repeat until the steps sound right."
+    "t": "Tune by ear. Play the pipes in order, sa up to sa. Listen for a note that sounds too low. Ask a grown-up to trim 2 mm off its open end, then blow again. If a note sounds too high, cut a spare straw 2 mm longer than that pipe, seal it, and use it instead. Repeat until the steps sound right.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 112,
+     "items": [
+      [
+       "paper",
+       "M20 26h14v70h-14Z"
+      ],
+      [
+       "soft",
+       "M20 16h14v6h-14Z"
+      ],
+      [
+       "fold",
+       "M16 24H38"
+      ]
+     ],
+     "text": [
+      [
+       27,
+       10,
+       "open end"
+      ],
+      [
+       120,
+       26,
+       "too low? trim 2 mm"
+      ],
+      [
+       120,
+       38,
+       "off the open end"
+      ],
+      [
+       27,
+       108,
+       "closed end"
+      ]
+     ]
+    }
    },
    {
     "t": "Lay the pipes in a row, longest on the left, with the open tops level. Tape across them in two places. Keep the pipes in this order: sa re ga ma pa dha ni sa.",
@@ -2732,7 +2815,56 @@
     }
    },
    {
-    "t": "Start at the far end of the room, about 6 metres away, facing the box. Walk slowly towards it, one step at a time, and stop each step to listen. Stop at the first spot where you can just hear the ticking. Measure the distance from your feet to the box with the tape. Write it in the table. Do not walk backward. Do not hold the box."
+    "t": "Start at the far end of the room, about 6 metres away, facing the box. Walk slowly towards it, one step at a time, and stop each step to listen. Stop at the first spot where you can just hear the ticking. Measure the distance from your feet to the box with the tape. Write it in the table. Do not walk backward. Do not hold the box.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 100,
+     "items": [
+      [
+       "cut",
+       "M10 36h30v28h-30Z"
+      ],
+      [
+       "soft",
+       "M165 50a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+      ],
+      [
+       "cut",
+       "M164 50H128M136 44L126 50L136 56"
+      ],
+      [
+       "dark",
+       "M87 50a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "red",
+       "M42 78H88M42 73V83M88 73V83"
+      ]
+     ],
+     "text": [
+      [
+       25,
+       30,
+       "box"
+      ],
+      [
+       150,
+       34,
+       "start: 6 m away"
+      ],
+      [
+       90,
+       44,
+       "stop"
+      ],
+      [
+       65,
+       94,
+       "measure feet to box"
+      ]
+     ]
+    }
    },
    {
     "t": "Do the no-lining test a second time. Write both numbers. Then find the average: add them, and halve the total. A small distance means a quieter box, because you had to come close to hear it.",
@@ -2754,7 +2886,42 @@
     "t": "Before testing, write your guess. Put the materials in order, from best to worst at keeping the sound in. Newspaper, cloth, cotton wool, egg tray, foil, thermocol."
    },
    {
-    "t": "Line the box all round with one material: the floor, the four sides and the inside of the lid. Stick it with tape. Put the clock on its cloth. Close the lid. Walk in from 6 metres and measure. Do it twice. Write the numbers. Take the lining out and test the next material in the same way."
+    "t": "Line the box all round with one material: the floor, the four sides and the inside of the lid. Stick it with tape. Put the clock on its cloth. Close the lid. Walk in from 6 metres and measure. Do it twice. Write the numbers. Take the lining out and test the next material in the same way.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 96,
+     "items": [
+      [
+       "cut",
+       "M20 10h60v60h-60Z"
+      ],
+      [
+       "soft",
+       "M26 16h48v48h-48Z"
+      ],
+      [
+       "cut",
+       "M110 10h60v60h-60Z"
+      ],
+      [
+       "soft",
+       "M116 16h48v48h-48Z"
+      ]
+     ],
+     "text": [
+      [
+       50,
+       84,
+       "floor, 4 sides"
+      ],
+      [
+       140,
+       84,
+       "inside of lid"
+      ]
+     ]
+    }
    },
    {
     "t": "Draw a bar for each material, with the average distance as its height. Which bar is the shortest? Which is the tallest? What do the best materials have in common? Soft? Thick? Full of air?",

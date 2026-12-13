@@ -1,7 +1,7 @@
 [
  {
   "id": "sitspot",
-  "name": "Sit spot journal",
+  "name": "Keep a five-day journal from one spot",
   "level": 1,
   "idea": "Sit still in one place for ten minutes and you will see far more than when you walk past. Small beings carry on with their day when you are quiet.",
   "need": "a notebook, a pencil, a watch or clock, a safe place to sit outside or at an open window, a grown-up nearby",
@@ -54,7 +54,17 @@
   },
   "steps": [
    {
-    "t": "Day 1. Choose your spot. It must be safe: not near a road or water, and not under a coconut palm or a dead branch. A step, a balcony corner, a school-yard bench or an open window all work. A grown-up should be able to see you."
+    "t": "Day 1. Choose your spot. It must be safe: not near a road or water, and not under a coconut palm or a dead branch. A step, a balcony corner, a school-yard bench or an open window all work. A grown-up should be able to see you.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "safe: not near a road or water",
+      "not under a coconut palm",
+      "not under a dead branch",
+      "a grown-up can see me"
+     ],
+     "wide": 1
+    }
    },
    {
     "t": "Make your page before you sit. At the top, write the date, the time, the place and the weather. Draw a box for your drawing. Leave room under it for three sentences.",
@@ -106,7 +116,17 @@
     }
    },
    {
-    "t": "Sit down and keep still for five minutes. Do not write yet. Put your phone away. Look far away for one minute. Look near for one minute. Look at the ground for one minute. Then close your eyes and just listen for two minutes."
+    "t": "Sit down and keep still for five minutes. Do not write yet. Put your phone away. Look far away for one minute. Look near for one minute. Look at the ground for one minute. Then close your eyes and just listen for two minutes.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "far away: 1 minute",
+      "near: 1 minute",
+      "the ground: 1 minute",
+      "eyes closed, listening: 2 minutes"
+     ],
+     "wide": 1
+    }
    },
    {
     "t": "Now open your journal and draw one thing you saw. It can be a bird, an ant, a leaf, a crack in the wall or a cloud. If nothing is moving, draw a leaf or a stone. A rough drawing is fine. Drawing makes you look closely."
@@ -175,7 +195,75 @@
     "t": "Days 2 to 5. Come to the same spot at the same time and use a new page each day. If it rains, sit under a roof or at a window. If it is very hot, go early in the morning or sit in shade. If you see no animals at all, write no animals today, and draw the plants, the sky or the ground. That is a real result too."
    },
    {
-    "t": "On day 5, put your five pages side by side. At the bottom of the last page write two lines. What was the same every day? What changed?"
+    "t": "On day 5, put your five pages side by side. At the bottom of the last page write two lines. What was the same every day? What changed?",
+    "pic": {
+     "k": "draw",
+     "w": 250,
+     "h": 108,
+     "items": [
+      [
+       "paper",
+       "M4 10h42v56h-42Z"
+      ],
+      [
+       "paper",
+       "M52 10h42v56h-42Z"
+      ],
+      [
+       "paper",
+       "M100 10h42v56h-42Z"
+      ],
+      [
+       "paper",
+       "M148 10h42v56h-42Z"
+      ],
+      [
+       "paper",
+       "M196 10h42v56h-42Z"
+      ],
+      [
+       "thin",
+       "M201 54H233M201 59H233"
+      ]
+     ],
+     "text": [
+      [
+       25,
+       78,
+       "day 1"
+      ],
+      [
+       73,
+       78,
+       "day 2"
+      ],
+      [
+       121,
+       78,
+       "day 3"
+      ],
+      [
+       169,
+       78,
+       "day 4"
+      ],
+      [
+       217,
+       78,
+       "day 5"
+      ],
+      [
+       125,
+       92,
+       "at the bottom of the last page:"
+      ],
+      [
+       125,
+       104,
+       "what was the same? what changed?"
+      ]
+     ]
+    }
    }
   ],
   "after": "You now know that one small place changes from day to day, and that ten quiet minutes show more than a quick look. Try one more page at dusk, from the same spot, and compare it with the morning. Here is an honest question. When a bird or squirrel looked at you, did they notice you? Nobody can say for sure what another animal feels. What could you watch for to find out more?",
@@ -289,10 +377,152 @@
     }
    },
    {
-    "t": "Hold the paper still with one hand. With the other hand, rub the long side of the crayon over the leaf. Rub softly, in one direction, until the whole leaf shows. The veins come up as lines. Do not press hard, because the paper will tear."
+    "t": "Hold the paper still with one hand. With the other hand, rub the long side of the crayon over the leaf. Rub softly, in one direction, until the whole leaf shows. The veins come up as lines. Do not press hard, because the paper will tear.",
+    "pic": {
+     "k": "draw",
+     "w": 170,
+     "h": 108,
+     "items": [
+      [
+       "paper",
+       "M8 14h154v76h-154Z"
+      ],
+      [
+       "dark",
+       "M8 14h8v8h-8Z"
+      ],
+      [
+       "dark",
+       "M154 14h8v8h-8Z"
+      ],
+      [
+       "dark",
+       "M8 82h8v8h-8Z"
+      ],
+      [
+       "dark",
+       "M154 82h8v8h-8Z"
+      ],
+      [
+       "soft",
+       "M33 52C59 28 111 28 137 52C111 76 59 76 33 52Z"
+      ],
+      [
+       "thin",
+       "M33 52H137"
+      ],
+      [
+       "cut",
+       "M52 70H122M116 65L122 70L116 75"
+      ]
+     ],
+     "text": [
+      [
+       85,
+       9,
+       "paper taped down"
+      ],
+      [
+       85,
+       104,
+       "rub softly, one way"
+      ]
+     ]
+    }
    },
    {
-    "t": "Make five or six rubbings, each on a clean part of the same page, with room under each one. Under each, write where the leaf came from, such as peepal, near the gate. If you do not know the name, write a plain description and ask someone later."
+    "t": "Make five or six rubbings, each on a clean part of the same page, with room under each one. Under each, write where the leaf came from, such as peepal, near the gate. If you do not know the name, write a plain description and ask someone later.",
+    "pic": {
+     "k": "draw",
+     "w": 210,
+     "h": 142,
+     "items": [
+      [
+       "paper",
+       "M0 0h210v142h-210Z"
+      ],
+      [
+       "soft",
+       "M30 20C41 6 63 6 74 20C63 34 41 34 30 20Z"
+      ],
+      [
+       "thin",
+       "M32 20H72"
+      ],
+      [
+       "soft",
+       "M135 20C146 6 168 6 179 20C168 34 146 34 135 20Z"
+      ],
+      [
+       "thin",
+       "M137 20H177"
+      ],
+      [
+       "soft",
+       "M30 64C41 50 63 50 74 64C63 78 41 78 30 64Z"
+      ],
+      [
+       "thin",
+       "M32 64H72"
+      ],
+      [
+       "soft",
+       "M135 64C146 50 168 50 179 64C168 78 146 78 135 64Z"
+      ],
+      [
+       "thin",
+       "M137 64H177"
+      ],
+      [
+       "soft",
+       "M30 108C41 94 63 94 74 108C63 122 41 122 30 108Z"
+      ],
+      [
+       "thin",
+       "M32 108H72"
+      ],
+      [
+       "soft",
+       "M135 108C146 94 168 94 179 108C168 122 146 122 135 108Z"
+      ],
+      [
+       "thin",
+       "M137 108H177"
+      ]
+     ],
+     "text": [
+      [
+       52,
+       46,
+       "peepal, near the gate"
+      ],
+      [
+       157,
+       46,
+       "where from: ___"
+      ],
+      [
+       52,
+       90,
+       "where from: ___"
+      ],
+      [
+       157,
+       90,
+       "where from: ___"
+      ],
+      [
+       52,
+       134,
+       "where from: ___"
+      ],
+      [
+       157,
+       134,
+       "where from: ___"
+      ]
+     ]
+    }
    },
    {
     "t": "Choose your best rubbing. Find the stalk, the midrib down the middle, and the veins that branch off it. Write these three names on the rubbing with arrows.",
@@ -832,13 +1062,41 @@
     }
    },
    {
-    "t": "Watch for exactly ten minutes by the clock. Write each kind of bird in a new row. Beside it, write the most you see at the same moment. Three crows on the wall at once is 3. If later you see five at once, change the 3 to 5. Do not add up each arrival, because you would count the same bird again and again."
+    "t": "Watch for exactly ten minutes by the clock. Write each kind of bird in a new row. Beside it, write the most you see at the same moment. Three crows on the wall at once is 3. If later you see five at once, change the 3 to 5. Do not add up each arrival, because you would count the same bird again and again.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "3 crows at once on the wall: write 3",
+      "later 5 at once: change the 3 to 5",
+      "do not add up each arrival"
+     ],
+     "wide": 1
+    }
    },
    {
-    "t": "If you do not know a bird's name, do not skip them. Give a nickname such as the brown one. Draw them quickly, or write: size compared with a crow or a sparrow, colours, the beak, and what they were doing. Ask someone or look in a bird book later. Common ones in India are crow, myna, house sparrow, parakeet, pigeon, koel, bulbul and black kite."
+    "t": "If you do not know a bird's name, do not skip them. Give a nickname such as the brown one. Draw them quickly, or write: size compared with a crow or a sparrow, colours, the beak, and what they were doing. Ask someone or look in a bird book later. Common ones in India are crow, myna, house sparrow, parakeet, pigeon, koel, bulbul and black kite.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "no name? nickname: the brown one",
+      "size: like a crow or a sparrow?",
+      "colours, beak, what it was doing"
+     ],
+     "wide": 1
+    }
    },
    {
-    "t": "If you see no birds, write 0 in your table. A zero is a real count. Write what you can hear, too. Birds flying over count. In rain, count from inside, behind the window, and write rain beside the day."
+    "t": "If you see no birds, write 0 in your table. A zero is a real count. Write what you can hear, too. Birds flying over count. In rain, count from inside, behind the window, and write rain beside the day.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "no birds seen: write 0, a real count",
+      "write what you can hear too",
+      "birds flying over count",
+      "rain: count inside, write rain"
+     ],
+     "wide": 1
+    }
    },
    {
     "t": "Do this for seven days. Keep the place and the time the same, so that the days can be compared fairly. Write the weather beside each day."
@@ -1368,13 +1626,33 @@
     }
    },
    {
-    "t": "If you cannot see the moon, write why: cloudy, hidden by a building, or not up yet. A day or two near the new moon you will not see it at all, because it is in the same part of the sky as the Sun. Write not seen. Never copy the shape from a phone or a calendar. This diary is what you saw."
+    "t": "If you cannot see the moon, write why: cloudy, hidden by a building, or not up yet. A day or two near the new moon you will not see it at all, because it is in the same part of the sky as the Sun. Write not seen. Never copy the shape from a phone or a calendar. This diary is what you saw.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "cloudy: write cloudy",
+      "hidden by a building: write why",
+      "not up yet: write not up yet",
+      "near new moon: write not seen"
+     ],
+     "wide": 1
+    }
    },
    {
     "t": "After one week, look at your row. Is the bright part growing or shrinking? On which side of the moon does the bright part grow, the left or the right? Write your answer under the row. In India you will find it grows on the right side."
    },
    {
-    "t": "From day 8, before you look each day, draw your guess for today in pencil in the circle. Then look. If you were wrong, shade the real shape over it in pen. Count how many guesses were right at the end."
+    "t": "From day 8, before you look each day, draw your guess for today in pencil in the circle. Then look. If you were wrong, shade the real shape over it in pen. Count how many guesses were right at the end.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "pencil: my guess, before I look",
+      "then look at the real moon",
+      "wrong? shade the real shape in pen",
+      "count the right guesses at the end"
+     ],
+     "wide": 1
+    }
    },
    {
     "t": "On day 30, count the days from your first full moon to the next, or from one half to the next. Write the number. Then write one sentence for this: next week the moon will look like..."
@@ -1730,7 +2008,7 @@
  },
  {
   "id": "adopttree",
-  "name": "One tree journal",
+  "name": "Keep a journal about one tree near home",
   "level": 3,
   "idea": "A tree is not alone. A tree is a home, a food store and a meeting place for many other beings.",
   "need": "a notebook, a pencil, a crayon, thin paper, a long piece of string, a ruler or tape measure, a tree you can visit often",
@@ -2214,7 +2492,7 @@
  },
  {
   "id": "weather",
-  "name": "Two-week weather record",
+  "name": "Record the weather every day for two weeks",
   "level": 4,
   "idea": "Weather feels random from one day to the next. When you measure it the same way every day and write it down, patterns begin to show.",
   "need": "a straight-sided plastic bottle, scissors (a grown-up cuts), a ruler, a waterproof marker, tape, a ribbon about 30 cm long, a stick, some stones, a notebook, a compass or phone compass",
@@ -2659,7 +2937,7 @@
  },
  {
   "id": "seasonwheel",
-  "name": "Season wheel of my place",
+  "name": "Make a wheel of six seasons for my place",
   "level": 5,
   "idea": "The year goes round in a circle. Plants, animals and people each follow their own calendar inside it. Writing them on one wheel lets you compare them.",
   "need": "a large sheet of paper, a plate to draw round, scissors, colours, a pencil, a ruler, any journal pages you have, and someone older to ask: a grandparent, a neighbour, a farmer or gardener",
@@ -2722,7 +3000,55 @@
   },
   "steps": [
    {
-    "t": "Day 1. Draw round a plate to make a circle, and cut it out. Fold it in half. Then fold the half into three equal parts, like folding a letter. Open it. The folds divide the circle into six slices. Draw over the folds with a ruler. Write year in the middle."
+    "t": "Day 1. Draw round a plate to make a circle, and cut it out. Fold it in half. Then fold the half into three equal parts, like folding a letter. Open it. The folds divide the circle into six slices. Draw over the folds with a ruler. Write year in the middle.",
+    "pic": {
+     "k": "draw",
+     "w": 240,
+     "h": 92,
+     "items": [
+      [
+       "paper",
+       "M7 42a28 28 0 1 0 56 0a28 28 0 1 0 -56 0"
+      ],
+      [
+       "fold",
+       "M7 42H63"
+      ],
+      [
+       "paper",
+       "M92 62A28 28 0 0 1 148 62Z"
+      ],
+      [
+       "fold",
+       "M120 62L134 37.8M120 62L106 37.8"
+      ],
+      [
+       "paper",
+       "M177 42a28 28 0 1 0 56 0a28 28 0 1 0 -56 0"
+      ],
+      [
+       "thin",
+       "M177 42H233M191 17.8L219 66.2M219 17.8L191 66.2"
+      ]
+     ],
+     "text": [
+      [
+       35,
+       84,
+       "fold in half"
+      ],
+      [
+       120,
+       84,
+       "fold in 3 parts"
+      ],
+      [
+       205,
+       84,
+       "6 slices"
+      ]
+     ]
+    }
    },
    {
     "t": "Name the slices. Many Indian traditions count six seasons, not four. Write one name in each slice, going round. Around the outside write the months. Here are the common names and months for much of India.",
@@ -2817,7 +3143,17 @@
     "t": "Your place may be different. Kerala and Tamil Nadu get rain at different times, Ladakh has snow, and Bengal has its own calendar. In Tamil the six seasons are ilavenil, mudhuvenil, kaar, koothir, munpani and pinpani. Rename the slices and change the months to match what you see and what elders tell you. The slices do not have to be equal."
    },
    {
-    "t": "Days 2 and 3. Ask three older people the same three questions. When does the first rain come? Which tree flowers first? When do the cool mornings begin? Write what they say in pencil in the right slice, and write who said it. If they disagree, write both."
+    "t": "Days 2 and 3. Ask three older people the same three questions. When does the first rain come? Which tree flowers first? When do the cool mornings begin? Write what they say in pencil in the right slice, and write who said it. If they disagree, write both.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "first rain: when does it come?",
+      "which tree flowers first?",
+      "cool mornings: when do they begin?",
+      "write what they say, and who said it"
+     ],
+     "wide": 1
+    }
    },
    {
     "t": "Days 4 to 6. Add what you know yourself. When did the koel start calling? When did the mango or neem flower? When did the first mosquitoes, dragonflies and frogs come? Use your own journal pages, bird counts and weather record. Here is an example filled slice by slice. No journal yet? Write three things you see today in the slice we are in now.",
@@ -2939,7 +3275,18 @@
     }
    },
    {
-    "t": "Day 7. Add what people do in each season: festivals, foods, crops sown and harvested, clothes. Ask a farmer or gardener what tells them it is time to sow. Write the sign beside the slice. How do these follow what plants, animals and weather are doing?"
+    "t": "Day 7. Add what people do in each season: festivals, foods, crops sown and harvested, clothes. Ask a farmer or gardener what tells them it is time to sow. Write the sign beside the slice. How do these follow what plants, animals and weather are doing?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "festivals",
+      "foods",
+      "crops: sown and harvested",
+      "clothes",
+      "the sign to sow: ask a farmer"
+     ],
+     "wide": 1
+    }
    },
    {
     "t": "Put the wheel on a wall. Put a paper arrow on the season we are in. Add something to the wheel every week for a year. Next year, make a second wheel beside it and compare the two."
@@ -3046,7 +3393,17 @@
   },
   "steps": [
    {
-    "t": "Day 1. Choose a question that can be answered by counting or measuring, and that compares two things. Not: why are crows clever? But one of these. Do more birds visit my window in the morning or the evening? Which of two kinds of flower gets more visitors in five minutes? Do ants find a biscuit crumb faster in shade or in sun? Look but do not touch the insects and birds. Never look at the Sun."
+    "t": "Day 1. Choose a question that can be answered by counting or measuring, and that compares two things. Not: why are crows clever? But one of these. Do more birds visit my window in the morning or the evening? Which of two kinds of flower gets more visitors in five minutes? Do ants find a biscuit crumb faster in shade or in sun? Look but do not touch the insects and birds. Never look at the Sun.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "more birds: morning or evening?",
+      "which flower: more visitors?",
+      "ants find crumb: shade or sun?",
+      "not this: why are crows clever?"
+     ],
+     "wide": 1
+    }
    },
    {
     "t": "Write your page. Write these headings and fill them in: question, my guess and why, what I change, what stays the same, what I count, for how many days. Here is an example. A guess with a reason is called a hypothesis.",
@@ -3104,7 +3461,16 @@
     }
    },
    {
-    "t": "Make it fair. Change only one thing, such as morning or evening. Keep everything else the same: the place, the number of minutes, and how you count. If you change two things you cannot tell which one made the difference. Decide now how you will count, and do not change it halfway."
+    "t": "Make it fair. Change only one thing, such as morning or evening. Keep everything else the same: the place, the number of minutes, and how you count. If you change two things you cannot tell which one made the difference. Decide now how you will count, and do not change it halfway.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "I change: one thing only",
+      "same: place, minutes, how I count",
+      "decide how to count now"
+     ],
+     "wide": 1
+    }
    },
    {
     "t": "Days 2 to 6 or longer. Do your count each day. Write down every number in a table, even the ones that spoil your guess. Those are the most interesting. Write the weather too. If you see none, write 0. If you miss a day, leave it empty. Do not make a number up.",
@@ -3338,7 +3704,40 @@
     }
    },
    {
-    "t": "Add up each column. Which total is bigger? On how many of the days was morning bigger than evening? Write both numbers. A few days is not many, so a small difference may be just chance. Say that too."
+    "t": "Add up each column. Which total is bigger? On how many of the days was morning bigger than evening? Write both numbers. A few days is not many, so a small difference may be just chance. Say that too.",
+    "pic": {
+     "k": "draw",
+     "w": 210,
+     "h": 70,
+     "items": [
+      [
+       "paper",
+       "M0 0h210v56h-210Z"
+      ]
+     ],
+     "text": [
+      [
+       105,
+       14,
+       "morning total: 4+5+2+3+6 = 20"
+      ],
+      [
+       105,
+       30,
+       "evening total: 6+3+5+4+5 = 23"
+      ],
+      [
+       105,
+       46,
+       "morning bigger on 2 of the 5 days"
+      ],
+      [
+       105,
+       67,
+       "example only"
+      ]
+     ]
+    }
    },
    {
     "t": "Write what you found, in two or three sentences. Was your guess right? What would you do differently next time? What new question has come up?"

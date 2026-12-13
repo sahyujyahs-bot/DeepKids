@@ -754,13 +754,11 @@ She wrote the four counts in the back of her notebook so she would not forget th
 - What is red in a ruby and green in an emerald? *Chromium, the same atom with different neighbours.*
 - What is the difference between your blood and an octopus's blood? *Iron on one side, copper on the other, and red against blue.*
 - What do a leaf and your blood have in common? *The same kind of ring, with different metals in the middle.*
-- How do you tell a ruby from a sapphire? *Same corundum, different atoms: chromium for red, iron and titanium for blue.*
+- Why is a ruby always blushing? *It has a pinch of chromium in it.*
 - How cold does a one molecule magnet need to be? *Far colder than your freezer, so keep the ice cream out of the experiment.*
-- What turns yellow cloth black in one dip? *A little iron, held by the dye.*
-- Why is turmeric not in the metal pile? *Its yellow comes from a carbon based substance, with no metal at the middle.*
-- What does a rusty nail add to a dye pot? *A little bit of black.*
-- Why does a copper tap go green? *Years of air and water at the tap.*
-- What is the dyer's favourite metal question? *What is holding the colour?*
+- Why do dyers say a rusty nail has a dark sense of humour? *It turns everything dark.*
+- What did the turmeric say to the metals? *I'm yellow all by myself, thank you.*
+- Why did the old copper tap turn green? *It was green with envy of the shiny new ones.*
 
 ## Connected maths
 - Suppose a stone holds chromium in one aluminium place in every hundred. How many chromium atoms sit in 2,500 aluminium places? **25**. One in every hundred means 2,500 divided by one hundred, which is 25. (queues `math.fractions.percentages.L5`)

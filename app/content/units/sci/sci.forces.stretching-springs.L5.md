@@ -768,7 +768,7 @@ The iron weights settled, and the two pans hung level. Fourteen and a half kilos
 - Why did the teacher hang a cup of water from a band? *She said it would give the class a real stretch of the imagination.*
 - What do you call a spring that never bounces back? *A spring with no comeback.*
 - Why was weighing mangoes on the Moon an easy job? *The work was light.*
-- What do you say to a child who stretches a band for a whole minute? *Well done, but please stop at double length.*
+- What did the spring say to the heavy mango? *You are really pulling me down!*
 
 ## Connected maths
 - In the Band Balance, one band stretched 2.0 centimetres for 100 millilitres and 4.8 for 200. It stretched 6.1 for 250 and 7.1 for 300. How many centimetres for each newton, in the middle, between 100 and 250 millilitres? **Between 100 and 250 millilitres the band stretched 4.1 centimetres for 1.5 newtons, so about 2.7 centimetres for each newton.**. Between 100 and 250 millilitres the pull goes up by 1.5 newtons and the stretch by 6.1 − 2.0 = 4.1 centimetres. 4.1 ÷ 1.5 is about 2.7 centimetres for each newton. (queues `math.algebra.graphs-of-rules.L5`)

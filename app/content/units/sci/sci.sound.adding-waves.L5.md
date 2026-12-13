@@ -767,15 +767,14 @@ Outside, the dark fields slid by. Over the wheels the two fans went on, wah, wah
 - Where does the energy of two cancelling waves go? How would you explain it with a bank account?
 
 ## Jokes
-- What do two fans humming almost together give you? *A wobble that neither fan has, and a free counting lesson.*
+- Why do waves make good friends? *They add to each other.*
 - What do you get from a hum plus its upside-down copy? *A very quiet sum.*
-- How do two ripples share one puddle? *They add up where they meet, and then each carries on.*
-- Why does one low note sound huge in a small bathroom? *Half its wavelength fits between the walls, so the note adds to itself.*
-- Why can you not tune a very quick click? *It is over before there is time for a note.*
-- Why do piano tuners count to ten? *They need ten seconds to listen to the swells, so that they can tune the swells away.*
+- What did the two crests say when they met? *'Let us stay positive and add up!'*
+- What is the best place to find your own backing singers? *The bathroom, where the echoes join in.*
+- Why did the wave get a job in the band? *It was good at carrying a tune.*
+- What did one string say to the other when they matched? *'Finally, we are on the same wavelength!'*
 - Where is a veena note taken apart into pure tones? *Inside your own ear, with no tools.*
 - Why was the party flat? *A crest met a trough, and the sum came to zero.*
-- Why does a rope tied to a gate send each wave back upside down? *The knot cannot move, so a wave and its upside-down copy must add to zero there.*
 
 ## Connected maths
 - Wave A has heights 0, 2, 3, 2, 0, -2 at six points and wave B has heights 1, 1, -3, 2, 1, 1. Add them point by point. At which point is the sum largest, and at which is it zero? **The sums are 1, 3, 0, 4, 1, -1. The largest is 4, at the fourth point, and the sum is zero at the third point.**. Add each pair of heights. The sums are 1, 3, 0, 4, 1 and -1. The largest is 4 and the zero is at the third point. (queues `math.add-and-subtract.L5`)
