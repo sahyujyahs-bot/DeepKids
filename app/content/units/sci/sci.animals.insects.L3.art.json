@@ -59,6 +59,10 @@
   "src": "media/img/sci.animals.insects.L3/expl.9.webp",
   "drawn": true
  },
+ "summary": {
+  "src": "media/img/sci.animals.insects.L3/summary.webp",
+  "credit": "Tanner Smida · CC BY 4.0 · Wikimedia Commons"
+ },
  "term.0": {
   "src": "media/img/sci.animals.insects.L3/term.0.webp",
   "drawn": true
@@ -103,6 +107,10 @@
   "src": "media/img/sci.animals.insects.L3/term.20.webp",
   "drawn": true
  },
+ "term.24": {
+  "src": "media/img/sci.animals.insects.L3/term.24.webp",
+  "credit": "Subhadra Devi, CC BY, via iNaturalist"
+ },
  "term.28": {
   "src": "media/img/sci.animals.insects.L3/term.28.webp",
   "drawn": true
@@ -130,9 +138,5 @@
  "term.41": {
   "src": "media/img/sci.animals.insects.L3/term.41.webp",
   "drawn": true
- },
- "summary": {
-  "src": "media/img/sci.animals.insects.L3/summary.webp",
-  "credit": "Tanner Smida · CC BY 4.0 · Wikimedia Commons"
  }
 }
