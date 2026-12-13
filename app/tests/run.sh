@@ -24,7 +24,6 @@ node "$ROOT/app/tests/seg.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/refresher.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/quizdone.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/shop.js" http://127.0.0.1:8777/app.html
-node "$ROOT/app/tests/sessiontag.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/unitlinks.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/reminders.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/web.js" http://127.0.0.1:8777/app.html

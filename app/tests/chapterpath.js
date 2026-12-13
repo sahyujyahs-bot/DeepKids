@@ -45,10 +45,10 @@ const { chromium } = require("playwright");
   if (await on('[data-act="logk"], [data-act="qnext"]'))
     bad.push("the chapter still has the old log and queue buttons");
   await p.click('[data-act="cpdone"]');
-  if (!(await p.textContent('[data-act="cpdone"]')).includes("Marked as done"))
+  if (!(await p.textContent('[data-act="cpdone"]')).includes("Done"))
     bad.push("the done button does not mark the chapter");
   await p.click('[data-act="cpdone"]');
-  if ((await p.textContent('[data-act="cpdone"]')).includes("Marked as done"))
+  if ((await p.textContent('[data-act="cpdone"]')).includes("Done"))
     bad.push("the done button does not unmark the chapter");
   if (await on('.cpfilter [data-f=""]')) bad.push("the All tab is still there");
   await p.click('.cpfilter [data-f="ws"]');
