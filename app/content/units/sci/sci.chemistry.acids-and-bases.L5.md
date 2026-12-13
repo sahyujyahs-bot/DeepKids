@@ -63,19 +63,30 @@
 
 ## Explanations
 ### Acids and bases · *defined*
-**Definition:** An acid is a kind of material that is often sour, such as lemon juice, vinegar and tamarind. A base is a kind of material that is often slippery and bitter, such as soap and baking soda. A base that dissolves in water is called an alkali.
+**Definition:** Acids are often sour, like lemon, tamarind and curd. Bases are often slippery, like soap and baking soda.
 
-Start in your kitchen. Lemon, vinegar, tamarind, kokum and curd are sour. They are sour because they hold materials called acids. Baking soda and washing soap are different. In water they feel slippery, and they are called bases. Acids and bases work against each other. Put a pinch of baking soda in a cup and add lemon juice. The cup fizzes. The acid and the base are reacting, and the bubbles are carbon dioxide gas. When enough of each has been used up, the sourness and the slipperiness are both gone. Never taste a liquid to find out what it is. Some acids and bases burn skin and eyes. So this lesson uses only kitchen materials, all of them cold.
+Mix a pinch of baking soda into lemon juice and the cup fizzes. The acid and the base are working against each other, and the bubbles are carbon dioxide gas. Never taste a liquid to find out what it is. Some acids and bases burn skin and eyes, so this lesson uses only cold kitchen materials.
 - e.g. Tamarind, lemon and curd are acids that you eat. Each is sour in its own way.
-- e.g. Soap and baking soda are bases. Soap feels slippery on wet fingers.
-- e.g. A pinch of baking soda in a cup of lemon juice fizzes. The fizz is carbon dioxide gas.
+- e.g. Soap feels slippery on wet fingers. Soap and baking soda are bases.
 ### Indicators · *defined*
 **Definition:** An indicator is a dye that has one colour in an acid and another colour in a base.
 
-How can you tell an acid from a base without tasting? Some plant dyes change colour. Soak chopped red cabbage in cold water for an hour, and the water turns purple. Add a few drops of lemon juice to a little of it, and the purple turns pink. Add a pinch of baking soda to another cup, and the purple turns blue or green. A dye that changes colour like this is called an indicator. Turmeric is an indicator too. Turmeric stays yellow in lemon juice and turns red-brown in soapy water. So a colour can tell you which kind of material is in a cup. A colour can also show the moment when an acid has used up all of a base.
+Soak chopped red cabbage in cold water for an hour, and the water turns purple. Add lemon juice and it turns pink. Add baking soda and it turns blue-green. So a colour can tell you what is in a cup without tasting it. Turmeric is an indicator too: it turns red-brown in soapy water.
 - e.g. Red cabbage water is pink in lemon juice, purple in plain water and blue-green with baking soda.
-- e.g. A turmeric stain on a white shirt turns red in soapy wash water, and yellow again in lemon juice.
-- e.g. In the 1660s Robert Boyle noticed that a syrup made from violets turned red in acid and green in alkali. It was one of the first indicators written about.
+- e.g. In the 1660s Robert Boyle saw a violet syrup turn red in an acid and green in a base. It was one of the first indicators written about.
+### What every acid gives away · *defined*
+**Definition:** A hydrogen atom is one proton and one electron. An acid gives away the proton and keeps the electron. The lone proton is a hydrogen ion, written H+.
+
+Lemon, vinegar and tamarind hold different acids, and each one gives away a proton. A bare proton pulls hard on anything negative, so in water it never floats alone. It attaches at once to a water molecule, and the pair is written H3O+. Chemists often write just H+ for short. Here is the whole reaction for hydrochloric acid: HCl + H2O → Cl− + H3O+. The acid gives its proton to the water and keeps the electron, so it becomes Cl−.
+- e.g. For vinegar: CH3COOH + H2O → CH3COO− + H3O+.
+- e.g. A water molecule is H2O. With an extra proton it becomes H3O+.
+- e.g. A bare proton is about 1 lakh times narrower than a hydrogen atom.
+### What a base does · *defined*
+**Definition:** A base takes a proton. So an acid is a proton giver and a base is a proton taker.
+
+If an acid gives a proton, something must take it. Put vinegar in water. Acetic acid transfers a proton to a water molecule, so acetic acid is the acid and water is the base. Baking soda works the other way. Its working part, bicarbonate, takes a proton from water, so here water is the acid. When water gives a proton away, what is left is a hydroxide ion, written OH−. One molecule can play either part, depending on what it meets. Johannes Brønsted in Denmark and Thomas Lowry in England each published this idea in 1923.
+- e.g. In a fizzing cup of lemon juice and baking soda, citric acid gives protons to bicarbonate. The carbonic acid that forms falls apart into water and carbon dioxide gas, and that is the fizz.
+- e.g. A person can be a teacher in one room and a student in another. Being an acid is a part that a molecule plays in a meeting.
 ### Old names for acids and alkalis · *defined*
 **Definition:** 'Acid' comes from the Latin word acidus, sour. 'Alkali' comes from the Arabic al-qali, the ashes of a plant. An alkali is a base that dissolves in water. Both words describe what the materials do, and not what they are made of.
 
@@ -86,13 +97,6 @@ People put acids and bases to work long before anyone knew what they were. Cooks
 - **The Sushruta Samhita, an Indian medical text composed over many centuries, with its oldest layers dated from about 600 BCE to the last centuries BCE:** It describes how to make kshara from the ash of certain plants, to test it, and to use it for treating wounds and growths. It treats alkali as a useful tool and not as a mystery.
 - **Arabic and Persian writers of the medieval Islamic world, from about the 8th century CE:** They gave the word al-qali, the ashes, to the material that cleaned and made soap. The word went into Latin and then into English as alkali.
 - **Robert Boyle, in the 1660s:** Instead of asking what acids are made of, he listed what they do and how to test for them. This was a first step towards the idea of an indicator.
-### What every acid gives away · *defined*
-**Definition:** A hydrogen atom is one proton and one electron. An acid gives away the proton and keeps the electron. The lone proton is a hydrogen ion, written H+. In water it attaches to a water molecule: HCl + H2O → Cl− + H3O+.
-
-What do lemon juice, vinegar and tamarind water share? To answer, look at the smallest atom. Everything is made of atoms. Hydrogen is the smallest. A hydrogen atom has one proton in the centre, with positive charge, and one electron around it, with negative charge. A lone proton, with no electron, is called a hydrogen ion, written H+. An acid does not give away its electron. It gives away the proton, and the electron stays behind with the rest of the acid. That is what makes it an acid. A bare proton is tiny and pulls hard on anything negative. So in water it never floats alone. It attaches at once to a water molecule, and chemists write the pair as H3O+, or just H+ for short. Here is the whole reaction for hydrochloric acid: HCl + H2O → Cl− + H3O+. The acid gives its proton to the water and keeps the electron, so it becomes Cl−. For vinegar: CH3COOH + H2O → CH3COO− + H3O+.
-- e.g. Citric acid in a lemon, acetic acid in vinegar and lactic acid in curd are different molecules. Each one has hydrogen that it can transfer to another substance as a proton.
-- e.g. A water molecule is one oxygen atom joined to two hydrogen atoms, written H2O. With an extra proton it becomes H3O+.
-- e.g. A bare proton is about 1 lakh times narrower than a hydrogen atom.
 ### How a proton moves through water · *defined*
 **Definition:** A proton in water does not swim. It is passed from one water molecule to the next, so it moves much faster than other ions.
 
@@ -102,13 +106,6 @@ A proton sitting on a water molecule does not stay there. The water molecule pas
 - e.g. Living cells use streams of protons to drive their power machines.
 - **Theodor von Grotthuss, 1806:** He suggested that electricity passes through water by a chain of swaps, with each water molecule passing something on to the next. The picture is the first sketch of the proton relay.
 - **Manfred Eigen and Georg Zundel, 1950s and 1960s CE:** Eigen pictured the proton as sitting on one water molecule, surrounded by three others. Zundel pictured it shared between two. Computer sums today suggest that it flickers between both shapes, very quickly.
-### Acid as giver, base as taker · *defined*
-**Definition:** In the view of Johannes Brønsted and Thomas Lowry, from 1923, an acid is a proton giver and a base is a proton taker.
-
-If an acid gives a proton, something must take it. The taker is the base. Put acetic acid, the acid of vinegar, in water. In the chemical reaction, acetic acid transfers a proton to a water molecule. Here acetic acid is the acid, and water is the base. Now look at baking soda in water. Its working part is called bicarbonate. Bicarbonate takes a proton from a water molecule. Here water is the acid, and bicarbonate is the base. Water has played both parts, giver in one meeting and taker in the other. When a water molecule gives away a proton, what remains is called a hydroxide ion, written OH−. Bases fill water with hydroxide ions. Johannes Brønsted in Denmark and Thomas Lowry in England each published this giver-and-taker idea in 1923.
-- e.g. In a fizzing cup of lemon juice and baking soda, citric acid gives protons to bicarbonate. The carbonic acid that forms falls apart into water and carbon dioxide gas, and that is the fizz.
-- e.g. Bicarbonate can play both parts as well. Meeting lemon juice, bicarbonate takes a proton. Meeting a strong base, bicarbonate gives one away.
-- e.g. A person can be a teacher in one room and a student in another. Being an acid is a part that a molecule plays in a meeting.
 ### The pH number · *defined*
 **Definition:** pH is a number that tells how many hydrogen ions a liquid holds. Plain water at room temperature is 7. Below 7 is acid, and above 7 is base. Each whole number lower means 10 times more hydrogen ions.
 

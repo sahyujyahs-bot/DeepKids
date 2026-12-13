@@ -24,12 +24,11 @@
   {
    "concept": "Acids and bases",
    "status": "defined",
-   "definition": "An acid is a kind of material that is often sour, such as lemon juice, vinegar and tamarind. A base is a kind of material that is often slippery and bitter, such as soap and baking soda. A base that dissolves in water is called an alkali.",
-   "description": "Start in your kitchen. Lemon, vinegar, tamarind, kokum and curd are sour. They are sour because they hold materials called acids. Baking soda and washing soap are different. In water they feel slippery, and they are called bases. Acids and bases work against each other. Put a pinch of baking soda in a cup and add lemon juice. The cup fizzes. The acid and the base are reacting, and the bubbles are carbon dioxide gas. When enough of each has been used up, the sourness and the slipperiness are both gone. Never taste a liquid to find out what it is. Some acids and bases burn skin and eyes. So this lesson uses only kitchen materials, all of them cold.",
+   "definition": "Acids are often sour, like lemon, tamarind and curd. Bases are often slippery, like soap and baking soda.",
+   "description": "Mix a pinch of baking soda into lemon juice and the cup fizzes. The acid and the base are working against each other, and the bubbles are carbon dioxide gas. Never taste a liquid to find out what it is. Some acids and bases burn skin and eyes, so this lesson uses only cold kitchen materials.",
    "examples": [
     "Tamarind, lemon and curd are acids that you eat. Each is sour in its own way.",
-    "Soap and baking soda are bases. Soap feels slippery on wet fingers.",
-    "A pinch of baking soda in a cup of lemon juice fizzes. The fizz is carbon dioxide gas."
+    "Soap feels slippery on wet fingers. Soap and baking soda are bases."
    ],
    "perspectives": [],
    "one_view": "That acids and bases work against each other is agreed. Chemists keep three exact meanings of the words, which a later card compares.",
@@ -40,16 +39,44 @@
    "concept": "Indicators",
    "status": "defined",
    "definition": "An indicator is a dye that has one colour in an acid and another colour in a base.",
-   "description": "How can you tell an acid from a base without tasting? Some plant dyes change colour. Soak chopped red cabbage in cold water for an hour, and the water turns purple. Add a few drops of lemon juice to a little of it, and the purple turns pink. Add a pinch of baking soda to another cup, and the purple turns blue or green. A dye that changes colour like this is called an indicator. Turmeric is an indicator too. Turmeric stays yellow in lemon juice and turns red-brown in soapy water. So a colour can tell you which kind of material is in a cup. A colour can also show the moment when an acid has used up all of a base.",
+   "description": "Soak chopped red cabbage in cold water for an hour, and the water turns purple. Add lemon juice and it turns pink. Add baking soda and it turns blue-green. So a colour can tell you what is in a cup without tasting it. Turmeric is an indicator too: it turns red-brown in soapy water.",
    "examples": [
     "Red cabbage water is pink in lemon juice, purple in plain water and blue-green with baking soda.",
-    "A turmeric stain on a white shirt turns red in soapy wash water, and yellow again in lemon juice.",
-    "In the 1660s Robert Boyle noticed that a syrup made from violets turned red in acid and green in alkali. It was one of the first indicators written about."
+    "In the 1660s Robert Boyle saw a violet syrup turn red in an acid and green in a base. It was one of the first indicators written about."
    ],
    "perspectives": [],
    "one_view": "That these dyes change colour with acids and bases is seen in any kitchen. Why each dye changes where it does is explained in the card on switch points.",
    "art": "Three glasses of red cabbage water: pink with lemon juice, purple with plain water and blue-green with baking soda.",
    "context": "This card gives the tool used all through the lesson: a dye whose colour shows acid or base."
+  },
+  {
+   "concept": "What every acid gives away",
+   "status": "defined",
+   "definition": "A hydrogen atom is one proton and one electron. An acid gives away the proton and keeps the electron. The lone proton is a hydrogen ion, written H+.",
+   "description": "Lemon, vinegar and tamarind hold different acids, and each one gives away a proton. A bare proton pulls hard on anything negative, so in water it never floats alone. It attaches at once to a water molecule, and the pair is written H3O+. Chemists often write just H+ for short. Here is the whole reaction for hydrochloric acid: HCl + H2O → Cl− + H3O+. The acid gives its proton to the water and keeps the electron, so it becomes Cl−.",
+   "examples": [
+    "For vinegar: CH3COOH + H2O → CH3COO− + H3O+.",
+    "A water molecule is H2O. With an extra proton it becomes H3O+.",
+    "A bare proton is about 1 lakh times narrower than a hydrogen atom."
+   ],
+   "perspectives": [],
+   "one_view": "That acids in water give hydrogen ions has been agreed since the work of Svante Arrhenius in the 1880s. Wider meanings of the word acid are compared in a later card.",
+   "art": "A hydrogen atom drawn as a proton with an electron cloud, an arrow to a bare proton, and the proton sitting on a bent water molecule marked H3O+.",
+   "context": "This card says what acids have in common: each gives away a proton."
+  },
+  {
+   "concept": "What a base does",
+   "status": "defined",
+   "definition": "A base takes a proton. So an acid is a proton giver and a base is a proton taker.",
+   "description": "If an acid gives a proton, something must take it. Put vinegar in water. Acetic acid transfers a proton to a water molecule, so acetic acid is the acid and water is the base. Baking soda works the other way. Its working part, bicarbonate, takes a proton from water, so here water is the acid. When water gives a proton away, what is left is a hydroxide ion, written OH−. One molecule can play either part, depending on what it meets. Johannes Brønsted in Denmark and Thomas Lowry in England each published this idea in 1923.",
+   "examples": [
+    "In a fizzing cup of lemon juice and baking soda, citric acid gives protons to bicarbonate. The carbonic acid that forms falls apart into water and carbon dioxide gas, and that is the fizz.",
+    "A person can be a teacher in one room and a student in another. Being an acid is a part that a molecule plays in a meeting."
+   ],
+   "perspectives": [],
+   "one_view": "The Brønsted–Lowry idea is the one chemists use most for reactions in water. Other definitions are compared in a later card.",
+   "art": "Three small scenes, acetic acid transferring a proton to water, water transferring a proton to ammonia, and bicarbonate taking one from lemon juice, each with an arrow for the proton.",
+   "context": "This card gives the most used meaning of acid and base: proton giver and proton taker."
   },
   {
    "concept": "Old names for acids and alkalis",
@@ -79,21 +106,6 @@
    "context": "This card credits the cooks, healers and soap-makers who knew acids and alkalis by what they do."
   },
   {
-   "concept": "What every acid gives away",
-   "status": "defined",
-   "definition": "A hydrogen atom is one proton and one electron. An acid gives away the proton and keeps the electron. The lone proton is a hydrogen ion, written H+. In water it attaches to a water molecule: HCl + H2O → Cl− + H3O+.",
-   "description": "What do lemon juice, vinegar and tamarind water share? To answer, look at the smallest atom. Everything is made of atoms. Hydrogen is the smallest. A hydrogen atom has one proton in the centre, with positive charge, and one electron around it, with negative charge. A lone proton, with no electron, is called a hydrogen ion, written H+. An acid does not give away its electron. It gives away the proton, and the electron stays behind with the rest of the acid. That is what makes it an acid. A bare proton is tiny and pulls hard on anything negative. So in water it never floats alone. It attaches at once to a water molecule, and chemists write the pair as H3O+, or just H+ for short. Here is the whole reaction for hydrochloric acid: HCl + H2O → Cl− + H3O+. The acid gives its proton to the water and keeps the electron, so it becomes Cl−. For vinegar: CH3COOH + H2O → CH3COO− + H3O+.",
-   "examples": [
-    "Citric acid in a lemon, acetic acid in vinegar and lactic acid in curd are different molecules. Each one has hydrogen that it can transfer to another substance as a proton.",
-    "A water molecule is one oxygen atom joined to two hydrogen atoms, written H2O. With an extra proton it becomes H3O+.",
-    "A bare proton is about 1 lakh times narrower than a hydrogen atom."
-   ],
-   "perspectives": [],
-   "one_view": "That acids in water give hydrogen ions has been agreed since the work of Svante Arrhenius in the 1880s. Wider meanings of the word acid are compared in a later card.",
-   "art": "A hydrogen atom drawn as a proton with an electron cloud, an arrow to a bare proton, and the proton sitting on a bent water molecule marked H3O+.",
-   "context": "This card says what acids have in common: each can transfer a proton to another substance."
-  },
-  {
    "concept": "How a proton moves through water",
    "status": "defined",
    "definition": "A proton in water does not swim. It is passed from one water molecule to the next, so it moves much faster than other ions.",
@@ -115,21 +127,6 @@
    ],
    "art": "A row of water molecules drawn as small bent shapes, with a single bright proton jumping from one to the next like a baton in a relay.",
    "context": "This card shows how the proton of an acid travels through water."
-  },
-  {
-   "concept": "Acid as giver, base as taker",
-   "status": "defined",
-   "definition": "In the view of Johannes Brønsted and Thomas Lowry, from 1923, an acid is a proton giver and a base is a proton taker.",
-   "description": "If an acid gives a proton, something must take it. The taker is the base. Put acetic acid, the acid of vinegar, in water. In the chemical reaction, acetic acid transfers a proton to a water molecule. Here acetic acid is the acid, and water is the base. Now look at baking soda in water. Its working part is called bicarbonate. Bicarbonate takes a proton from a water molecule. Here water is the acid, and bicarbonate is the base. Water has played both parts, giver in one meeting and taker in the other. When a water molecule gives away a proton, what remains is called a hydroxide ion, written OH−. Bases fill water with hydroxide ions. Johannes Brønsted in Denmark and Thomas Lowry in England each published this giver-and-taker idea in 1923.",
-   "examples": [
-    "In a fizzing cup of lemon juice and baking soda, citric acid gives protons to bicarbonate. The carbonic acid that forms falls apart into water and carbon dioxide gas, and that is the fizz.",
-    "Bicarbonate can play both parts as well. Meeting lemon juice, bicarbonate takes a proton. Meeting a strong base, bicarbonate gives one away.",
-    "A person can be a teacher in one room and a student in another. Being an acid is a part that a molecule plays in a meeting."
-   ],
-   "perspectives": [],
-   "one_view": "The Brønsted–Lowry idea is the one chemists use most for reactions in water. Other definitions are compared in a later card.",
-   "art": "Three small scenes, acetic acid transferring a proton to water, water transferring a proton to ammonia, and bicarbonate taking one from lemon juice, each with an arrow for the proton.",
-   "context": "This card gives the most used meaning of acid and base: proton giver and proton taker."
   },
   {
    "concept": "The pH number",
