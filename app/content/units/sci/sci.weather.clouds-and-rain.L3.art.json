@@ -1,4 +1,28 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.weather.clouds-and-rain.L3/expl.0.webp",
+  "drawn": true
+ },
+ "expl.11": {
+  "src": "media/img/sci.weather.clouds-and-rain.L3/expl.11.webp",
+  "drawn": true
+ },
+ "expl.12": {
+  "src": "media/img/sci.weather.clouds-and-rain.L3/expl.12.webp",
+  "drawn": true
+ },
+ "expl.14": {
+  "src": "media/img/sci.weather.clouds-and-rain.L3/expl.14.webp",
+  "drawn": true
+ },
+ "expl.2": {
+  "src": "media/img/sci.weather.clouds-and-rain.L3/expl.2.webp",
+  "drawn": true
+ },
+ "summary": {
+  "src": "media/img/sci.weather.clouds-and-rain.L3/summary.webp",
+  "credit": "NASA/Expedition 40 crew member · Public domain · Wikimedia Commons"
+ },
  "term.0": {
   "src": "media/img/sci.weather.clouds-and-rain.L3/term.0.webp",
   "drawn": true
@@ -126,9 +150,5 @@
  "term.9": {
   "src": "media/img/sci.weather.clouds-and-rain.L3/term.9.webp",
   "drawn": true
- },
- "summary": {
-  "src": "media/img/sci.weather.clouds-and-rain.L3/summary.webp",
-  "credit": "NASA/Expedition 40 crew member · Public domain · Wikimedia Commons"
  }
 }
