@@ -685,13 +685,13 @@
  "terms": [
   {
    "term": "Acid",
-   "meaning": "An acid is a sour kind of material that gives a proton to something else, and a test liquid is never tasted.",
+   "meaning": "An acid is a material that gives a proton to something else. Many acids taste sour.",
    "example": "Lemon juice, tamarind and curd all hold acids.",
    "art": "A simple labelled picture for the word 'Acid': Lemon juice, tamarind and curd all hold acids."
   },
   {
    "term": "Base",
-   "meaning": "A base is a material that takes a proton from something else, such as soap or baking soda.",
+   "meaning": "A base is a material that takes a proton from something else.",
    "example": "Baking soda in water is a base, and so is soapy water.",
    "art": "A simple labelled picture for the word 'Base': Baking soda in water is a base, and so is soapy water."
   },
@@ -703,7 +703,7 @@
   },
   {
    "term": "Indicator",
-   "meaning": "An indicator is a plant dye that changes colour when the acid in a liquid changes.",
+   "meaning": "An indicator is a dye that shows one colour in an acid and another colour in a base.",
    "example": "Red cabbage water is red-pink in sour liquids and blue-green in baking soda water.",
    "art": "A simple labelled picture for the word 'Indicator': Red cabbage water is red-pink in sour liquids and blue-green in baking soda water."
   },
@@ -751,7 +751,7 @@
   },
   {
    "term": "Bicarbonate",
-   "meaning": "Bicarbonate is the working part of baking soda, the partner base of carbonic acid, and it takes protons.",
+   "meaning": "Bicarbonate is the working part of baking soda. It is a base that takes protons.",
    "example": "Bicarbonate in your blood helps to keep its pH steady.",
    "art": "A simple labelled picture for the word 'Bicarbonate': Bicarbonate in your blood helps to keep its pH steady."
   },
@@ -776,7 +776,7 @@
   {
    "term": "Hydrochloric acid",
    "meaning": "Hydrochloric acid is a strong acid, and it is the acid inside a stomach.",
-   "example": "Hydrochloric acid in your stomach is a strong acid.",
+   "example": "Factories use strong hydrochloric acid to clean steel.",
    "art": "A simple labelled picture for the word 'Hydrochloric acid': Hydrochloric acid in your stomach is a strong acid."
   },
   {
@@ -787,7 +787,7 @@
   },
   {
    "term": "Weak acid",
-   "meaning": "A weak acid is an acid whose molecules keep most of their protons and let only a few go.",
+   "meaning": "A weak acid is an acid whose molecules keep most of their protons and give up only a few.",
    "example": "In a glass of acetic acid at pH 2.9, only about 1 molecule in 75 transfers its proton to water.",
    "art": "A simple labelled picture for the word 'Weak acid': In a glass of acetic acid at pH 2.9, only about 1 molecule in 75 transfers its proton to water."
   },

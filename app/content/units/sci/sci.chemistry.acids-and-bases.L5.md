@@ -15,10 +15,10 @@
 6. You will find out two things about acids and bases that scientists still argue about.
 
 ## Terms
-- **Acid**: An acid is a sour kind of material that gives a proton to something else, and a test liquid is never tasted. *e.g.* Lemon juice, tamarind and curd all hold acids.
-- **Base**: A base is a material that takes a proton from something else, such as soap or baking soda. *e.g.* Baking soda in water is a base, and so is soapy water.
+- **Acid**: An acid is a material that gives a proton to something else. Many acids taste sour. *e.g.* Lemon juice, tamarind and curd all hold acids.
+- **Base**: A base is a material that takes a proton from something else. *e.g.* Baking soda in water is a base, and so is soapy water.
 - **Alkali**: An alkali is a base that dissolves in water, and the word comes from the Arabic for the ashes of a plant. *e.g.* Ash from burnt plants, mixed with water, makes an alkali that cleans cloth.
-- **Indicator**: An indicator is a plant dye that changes colour when the acid in a liquid changes. *e.g.* Red cabbage water is red-pink in sour liquids and blue-green in baking soda water.
+- **Indicator**: An indicator is a dye that shows one colour in an acid and another colour in a base. *e.g.* Red cabbage water is red-pink in sour liquids and blue-green in baking soda water.
 - **Kshara**: Kshara is a plant-ash alkali described in the Sushruta Samhita, an old Indian medical text. *e.g.* Papad khar is a kitchen salt made from plant ash.
 - **Atom**: An atom is a tiny piece of matter, and hydrogen is the smallest kind. *e.g.* A hydrogen atom is one proton with one electron around it.
 - **Proton**: A proton is a very small positive piece in the middle of every atom. *e.g.* A hydrogen atom without its electron is one proton.
@@ -26,13 +26,13 @@
 - **Hydrogen ion**: A hydrogen ion is a hydrogen atom that has lost its electron, so it is a bare proton with positive charge. *e.g.* More hydrogen ions in a liquid means more acid.
 - **Hydronium**: Hydronium is a water molecule with a proton hooked on, written H3O+. *e.g.* In vinegar, each free hydrogen ion sits on a water molecule as hydronium.
 - **Hydroxide ion**: A hydroxide ion is what is left of a water molecule that has given away a proton, written OH−. *e.g.* Bases fill water with hydroxide ions.
-- **Bicarbonate**: Bicarbonate is the working part of baking soda, the partner base of carbonic acid, and it takes protons. *e.g.* Bicarbonate in your blood helps to keep its pH steady.
+- **Bicarbonate**: Bicarbonate is the working part of baking soda. It is a base that takes protons. *e.g.* Bicarbonate in your blood helps to keep its pH steady.
 - **pH**: The pH is a number that tells how many hydrogen ions a liquid holds, and each whole number lower means 10 times more. *e.g.* Lemon juice has a lower pH than plain water.
 - **Neutral**: A liquid is neutral when its hydrogen ions and hydroxide ions are equal in number, which is pH 7 at 25 degrees. *e.g.* Pure water is neutral.
 - **Acetic acid**: Acetic acid is the weak acid of vinegar. *e.g.* Vinegar is a few parts in a hundred acetic acid in water.
-- **Hydrochloric acid**: Hydrochloric acid is a strong acid, and it is the acid inside a stomach. *e.g.* Hydrochloric acid in your stomach is a strong acid.
+- **Hydrochloric acid**: Hydrochloric acid is a strong acid, and it is the acid inside a stomach. *e.g.* Factories use strong hydrochloric acid to clean steel.
 - **Strong acid**: A strong acid is an acid whose molecules transfer their protons to water almost every time. *e.g.* Hydrochloric acid in your stomach is a strong acid.
-- **Weak acid**: A weak acid is an acid whose molecules keep most of their protons and let only a few go. *e.g.* In a glass of acetic acid at pH 2.9, only about 1 molecule in 75 transfers its proton to water.
+- **Weak acid**: A weak acid is an acid whose molecules keep most of their protons and give up only a few. *e.g.* In a glass of acetic acid at pH 2.9, only about 1 molecule in 75 transfers its proton to water.
 - **Concentrated**: A concentrated liquid has a lot of the material in each litre, and a dilute liquid has only a little. *e.g.* Kitchen vinegar is a fairly concentrated weak acid.
 - **Dilute**: A dilute liquid has only a little of the material in it, because water was added. *e.g.* A few drops of lemon juice in a bucket of water make a dilute liquid.
 - **Partner base**: A partner base is what is left when an acid has transferred its proton, and it can take a proton back. *e.g.* Acetate is the partner base of vinegar's acid.
