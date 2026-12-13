@@ -1,0 +1,20 @@
+{
+ "unit": "sci.chemistry.computers-and-chemistry.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "quiz.11.opts",
+   "value": [
+    "To make devices that cannot be opened",
+    "To sell a new device every year",
+    "To build things so that a battery or a screen can be replaced, and to supply parts",
+    "To stop making batteries"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.a",
+   "value": 2
+  }
+ ]
+}

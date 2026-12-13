@@ -1,0 +1,45 @@
+{
+ "unit": "sci.chemistry.computers-and-chemistry.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.0.explanation",
+   "value": "In 2020 he said that, for single protein chains, the problem of predicting the shape was in some sense solved."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.perspectives.1.who",
+   "value": "Geoffrey Hinton, a computer scientist and 2024 Nobel prize winner in physics"
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.perspectives.1.explanation",
+   "value": "He has argued that large language programs do understand the words they use, in a way close to how people do, because to predict the next word well they must build up features of what the words mean. Many other computer scientists disagree."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.0",
+   "value": "By 2025 several medicines found with the help of learning programs were in trials in people. By late 2026, reports said that none had yet been approved."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.perspectives.1.who",
+   "value": "Derek Lowe, a medicinal chemist who writes about drug discovery"
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.perspectives.1.explanation",
+   "value": "He has written that early discovery is a small part of the time and money, compared with trials in people. Most candidates fail there, often because the target is wrong or the medicine does harm, and no program yet predicts these well. Until those failures fall, he expects the speed-up to be modest."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": []
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep part only, written on paper and never tried at home. Main investigation, The Folding Chain Test: squared paper with squares about 2 centimetres wide, and ten counters, five dark and five light (buttons, or rajma and white beans), numbered 1 to 10 with a sketch pen. The chain order is dark, dark, light, light, dark, light, light, dark, light, dark. The child lays counter 1 on a square, then each next counter on a square that shares a side with the one before, never using a square twice. The score is one point for every pair of dark counters that sit side by side and are not next to each other in the chain. The child draws each fold and its score, for up to fifteen tries. Checked by a program that tried every fold: a ten-counter chain has 2,034 different folds, counting turned and flipped copies once. For this chain the highest score is 4, exactly one fold reaches it, and about seven folds in ten score 0. The best fold, as rows of counter numbers, is: top row 3, 4; next row 2, 5, 6; next row 1, 8, 7; bottom row 10, 9. Other checked chains for a second round or a game, writing D for dark and L for light: DLLDLLDLLD has a best score of 4 with one best fold; DLDLLDDLDD has a best of 4 with three best folds; LDDLDLLDLD has a best of 3 with nine best folds. An eight-counter chain has 272 folds. Weakness: the model is flat and has only two kinds of bead, so it shows the search problem and the 'oily parts gather inside' idea and nothing else about real proteins, and the steps must say so. Some children find the scoring rule fiddly at first, so the first two tries are done together. Under-five safety: small counters. The routine helper must not reuse the Mango Machine perceptron, the Training Set project, Garland chains, the bead chain that carries a message, the key and the lock, Spread the Points, the marble on the energy hill, the One-Way Test, the Chip Census or the lemon cells, which other lessons already have. No activity uses an AI chatbot. No activity opens, heats or takes apart any device or battery, and any e-waste activity is a look-and-list from the outside only. Fact check pass 1, 13 Dec 2026: 10 items checked. Fine 3 (AlphaFold 2 score of about 92 and 1,70,000 training shapes, 20 crore predictions, Nobel 2024). Softened 3 (Foldit years of failure, the AlphaFold 3 letter, DNA storage). Corrected 1 (CASP scores rose from about 20 to about 40). Still unverified 3 (Rahman, GNoME and e-waste figures, named views). Second fact check (13 Dec 2026): 6 confirmed, 0 corrected, 3 softened, 0 left."
+  }
+ ]
+}

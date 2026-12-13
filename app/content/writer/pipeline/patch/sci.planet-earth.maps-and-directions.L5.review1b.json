@@ -1,0 +1,25 @@
+{
+ "unit": "sci.planet-earth.maps-and-directions.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0.p",
+   "value": "A surveyor checks a triangle with corners at three places. Whose triangle is more likely to show corners adding up to more than 180 degrees?"
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.0.do",
+   "value": "Stick two tapes on the floor, A and B, exactly 3 metres apart. Choose a target 4 to 6 metres away, such as a door handle. Spread the newspaper or cloth between the baseline and the target as the pretend river. Tape one end of a thread at A. Pull it tight to the target and tape it to the floor about 1 metre from A. Do the same at B with a second thread."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.0.parent",
+   "value": "Do not measure the distance to the target yet. Keep the threads tight, because the lines they make are the angles. A thread is better than a stick. A short stick is hard to line up, and a 2 degree slip changes the answer by half a metre or more. Do not let anyone step on a thread."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.1.do",
+   "value": "Lay the tape measure on the floor from A to B. Put the protractor's centre on A with its zero line along the tape, and read the angle up to the thread. Do the same at B, measuring from the line B to A. Draw the baseline on paper as 6 centimetres. Draw the two angles from its ends and extend the lines until they cross."
+  }
+ ]
+}

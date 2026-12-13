@@ -1,0 +1,10 @@
+{
+ "unit": "sci.planet-earth.earth-shared-home.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "From a spacecraft by day, an astronaut sees one blue ball with brown and green land, and no borders at all. So where are the borders that every map shows? In this lesson you draw a map and walk away from it, to find what disappears first. You follow the air and the ocean round the planet, meet a living Earth and its doubters, and hear how people share forests, rivers, seeds and knowledge. Then you ask who is counted in 'one family'."
+  }
+ ]
+}

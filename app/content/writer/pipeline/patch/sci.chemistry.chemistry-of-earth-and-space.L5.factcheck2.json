@@ -1,0 +1,32 @@
+{
+ "unit": "sci.chemistry.chemistry-of-earth-and-space.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "story.note",
+   "value": "A made-up story set in Coimbatore, Tamil Nadu. Amudha, Rahmath, Vennila and Amudha's grandmother are imagined. What is real: the Kolar gold mines in Karnataka were worked for more than a century and closed in 2001, the rock there that held the gold is more than 250 crore years old, gold has only one lasting kind of atom and so carries no decay clock, zircon crystals can be dated by their uranium and lead, and gold is thought to be made in the collisions of neutron stars and in rare exploding stars."
+  },
+  {
+   "op": "set",
+   "path": "story.text.7",
+   "value": "Amudha's cousin Vennila was waiting by the door with her scooter helmet. She was a geology student, home for Pongal. 'And before it was any ornament,' she said, 'it was in a rock. A lot of old South Indian gold came from Kolar. People mined there for more than a hundred years. The rock that held the gold is more than two hundred and fifty crore years old.'"
+  },
+  {
+   "op": "set",
+   "path": "story.text.16",
+   "value": "Amudha looked at the thin bangle. 'So is it eighty years old, or more than two hundred and fifty crore, or older than the Sun?'"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The Chandogya Upanishad clay teaching and the Rig Veda hymn of creation (book 10, hymn 129), as paraphrases: a reader of those texts to confirm."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep part only, written on paper and never tried at home. Main investigation, The Two Clocks Test: 40 red and 40 blue squares of thin card, each about 2 centimetres wide and marked with a dot on one side, a shoebox with a lid, and two cups. Half of the floor of the box is shaded with a sketch pen. One round is: put all unchanged squares in the box, close the lid, shake ten times, open. A red square has changed if it lies dot up. A blue square has changed only if it lies dot up and on the shaded half. Changed squares go into the cup of their colour and stay there. So about half of the red squares change each round and about a quarter of the blue ones. A helper runs a secret number of rounds, between 2 and 5, out of the child's sight. The child counts unchanged and changed squares of each colour, and reads the number of rounds from a table: the fraction of red left is about one half, one quarter, one eighth, one sixteenth and one thirty-second after 1 to 5 rounds, and the fraction of blue left is about 0.75, 0.56, 0.42, 0.32 and 0.24. Expected pattern: the two colours point to the same number of rounds, within one. In a second run the helper secretly throws away some changed red squares, and the two colours should then disagree. Weakness: with 40 squares, chance scatter is large and a reading can be one round off, card squares may not flip freely unless the box is roomy, and the idea is close to the Dice Clock Test in the lesson on the family tree of life and the half-life model in the lesson on atoms. The new parts are the second clock and the disturbed box. Backup: coins for the fast clock and pairs of coins for the slow clock, where a pair changes only if both show tails. Small card squares are kept away from children under five. The routine helper must not reuse the saltier plate, the bottle of sea, layers in a bottle, the dotted-bean half-life model, Read the Starlight, the Dice Clock Test, the Sour Air test, the Tumbler Ice Core or the kitchen's star family, which other lessons already have. Nothing in this lesson is mixed, heated, tasted or sniffed. Fact check pass 1, 13 Dec 2026: 10 items checked. Fine 6 (half-lives, the 2017 neutron star collision and strontium, Bennu bases, Odisha zircons, Chandrayaan-3 sulphur, pH change by sum). Corrected 1 (Curie heat of radium dated 1903). Softened 3 (about 300 molecules, dozens of amino acids in Murchison, gold in the core). Still unverified 2 (Kolar age, Mukundpura). Second fact check (13 Dec 2026): 2 confirmed, 0 corrected, 1 softened, 1 left."
+  }
+ ]
+}
