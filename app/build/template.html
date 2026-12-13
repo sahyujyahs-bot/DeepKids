@@ -29636,7 +29636,7 @@ function learnView() {
         }).join("") || `<p class="note">No lessons planned.</p>`
       }</section>`;
     };
-  return `<section class="card r-you tint"><h2 class="fs6">Parent prep</h2><p class="sm muted">What to know, read, gather and buy for the lessons in your plan, today and tomorrow. Nothing here is required.</p></section>
+  return `<section class="card r-you tint"><p class="sm">What to know, read, gather and buy for the lessons in your plan, today and tomorrow. Nothing here is required.</p></section>
    ${day(today, "Today")}${day(tomorrow(), "Tomorrow")}
    ${help.length ? `<section class="card"><span class="eyebrow">Subjects you asked for help with</span>${help.map((s) => `<p class="sm"><b>${SUBJ[s]}:</b> ${esc(DATA.prepgen.guide[s])}</p>`).join("")}</section>` : ""}`;
 }
