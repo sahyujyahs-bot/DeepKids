@@ -1439,83 +1439,163 @@
      "items": [
       {
        "f": "1. The hydrogen in a glass of water.",
-       "b": "Main answer: The first minutes of the universe. Why: It formed in the first minutes of the universe."
+       "b": "Main answer: The first minutes of the universe. Why: It formed in the first minutes of the universe.",
+       "img": {
+        "src": "media/cards/L5-chemistry-of-earth-and-space-g1-0-e1.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "2. The trace of lithium in the oldest gas clouds.",
-       "b": "Main answer: The first minutes of the universe. Why: A little lithium formed in the first minutes."
+       "b": "Main answer: The first minutes of the universe. Why: A little lithium formed in the first minutes.",
+       "img": {
+        "src": "media/cards/L5-chemistry-of-earth-and-space-g1-0-e2.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "3. Most of the helium in the universe.",
-       "b": "Main answer: The first minutes of the universe. Also fair: Inside stars, or when a big star explodes. Why: Most formed in the first minutes. Stars make some more."
+       "b": "Main answer: The first minutes of the universe. Also fair: Inside stars, or when a big star explodes. Why: Most formed in the first minutes. Stars make some more.",
+       "img": {
+        "src": "media/cards/L5-chemistry-of-earth-and-space-g1-0-e3.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "4. The helium that the Sun is making today.",
-       "b": "Main answer: Inside stars, or when a big star explodes. Why: The Sun joins hydrogen into helium."
+       "b": "Main answer: Inside stars, or when a big star explodes. Why: The Sun joins hydrogen into helium.",
+       "img": {
+        "src": "media/cards/L5-chemistry-of-earth-and-space-g1-0-e4.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "5. The carbon in your body.",
-       "b": "Main answer: Inside stars, or when a big star explodes. Why: Older hotter stars join helium into carbon."
+       "b": "Main answer: Inside stars, or when a big star explodes. Why: Older hotter stars join helium into carbon.",
+       "img": {
+        "src": "media/cards/L5-chemistry-of-earth-and-space-g1-0-e5.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "6. The oxygen that you breathe.",
-       "b": "Main answer: Inside stars, or when a big star explodes. Why: Stars build oxygen from helium."
+       "b": "Main answer: Inside stars, or when a big star explodes. Why: Stars build oxygen from helium.",
+       "img": {
+        "src": "media/cards/L5-chemistry-of-earth-and-space-g1-0-e6.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "7. The calcium in your bones.",
-       "b": "Main answer: Inside stars, or when a big star explodes. Why: Calcium was made in stars."
+       "b": "Main answer: Inside stars, or when a big star explodes. Why: Calcium was made in stars.",
+       "img": {
+        "src": "media/cards/L5-chemistry-of-earth-and-space-g1-0-e7.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "8. The iron in a steel spoon.",
-       "b": "Main answer: Inside stars, or when a big star explodes. Why: Big stars build elements up to iron and then explode."
+       "b": "Main answer: Inside stars, or when a big star explodes. Why: Big stars build elements up to iron and then explode.",
+       "img": {
+        "src": "media/cards/L5-chemistry-of-earth-and-space-g1-0-e8.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "9. The technetium found in old red giant stars.",
-       "b": "Main answer: Inside stars, or when a big star explodes. Why: It cannot be older than a few million years, so stars made it recently."
+       "b": "Main answer: Inside stars, or when a big star explodes. Why: It cannot be older than a few million years, so stars made it recently.",
+       "img": {
+        "src": "media/cards/L5-chemistry-of-earth-and-space-g1-0-e9.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "10. The barium in some green fireworks.",
-       "b": "Main answer: Inside stars, or when a big star explodes. Why: Red giant stars add neutrons slowly to iron to make barium."
+       "b": "Main answer: Inside stars, or when a big star explodes. Why: Red giant stars add neutrons slowly to iron to make barium.",
+       "img": {
+        "src": "media/cards/L5-chemistry-of-earth-and-space-g1-0-e10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "11. The gold in a ring.",
-       "b": "Main answer: Colliding neutron stars. Also fair: Inside stars, or when a big star explodes. Why: Colliding neutron stars make gold, but where most is made is still argued. Exploding stars were the older guess."
+       "b": "Main answer: Colliding neutron stars. Also fair: Inside stars, or when a big star explodes. Why: Colliding neutron stars make gold, but where most is made is still argued. Exploding stars were the older guess.",
+       "img": {
+        "src": "media/cards/L5-chemistry-of-earth-and-space-g1-0-e11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "12. The platinum in a car's exhaust cleaner.",
-       "b": "Main answer: Colliding neutron stars. Also fair: Inside stars, or when a big star explodes. Why: It is made in a flood of neutrons, probably in neutron star collisions."
+       "b": "Main answer: Colliding neutron stars. Also fair: Inside stars, or when a big star explodes. Why: It is made in a flood of neutrons, probably in neutron star collisions.",
+       "img": {
+        "src": "media/cards/L5-chemistry-of-earth-and-space-g1-0-e12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "13. The uranium that heats the inside of the Earth.",
-       "b": "Main answer: Colliding neutron stars. Also fair: Inside stars, or when a big star explodes. Why: It was made in a flood of neutrons before the Sun formed."
+       "b": "Main answer: Colliding neutron stars. Also fair: Inside stars, or when a big star explodes. Why: It was made in a flood of neutrons before the Sun formed.",
+       "img": {
+        "src": "media/cards/L5-chemistry-of-earth-and-space-g1-0-e13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "14. The strontium found in the glow of a neutron star collision.",
-       "b": "Main answer: Colliding neutron stars. Why: It was picked out of the light in 2019."
+       "b": "Main answer: Colliding neutron stars. Why: It was picked out of the light in 2019.",
+       "img": {
+        "src": "media/cards/L5-chemistry-of-earth-and-space-g1-0-e14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "15. Most of the boron and beryllium in space.",
-       "b": "Main answer: Cosmic rays smashing bigger atoms. Why: It is thought to form when fast particles smash carbon and oxygen nuclei."
+       "b": "Main answer: Cosmic rays smashing bigger atoms. Why: It is thought to form when fast particles smash carbon and oxygen nuclei.",
+       "img": {
+        "src": "media/cards/L5-chemistry-of-earth-and-space-g1-0-e15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "16. The beryllium-10 in the surface of a bare rock.",
-       "b": "Main answer: Cosmic rays smashing bigger atoms. Why: Cosmic rays hitting the air and rock make it."
+       "b": "Main answer: Cosmic rays smashing bigger atoms. Why: Cosmic rays hitting the air and rock make it.",
+       "img": {
+        "src": "media/cards/L5-chemistry-of-earth-and-space-g1-0-e16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "17. The helium in a party balloon.",
-       "b": "Main answer: Slow breakdown of radioactive atoms in rock. Why: It formed underground from the slow breaking up of uranium and thorium."
+       "b": "Main answer: Slow breakdown of radioactive atoms in rock. Why: It formed underground from the slow breaking up of uranium and thorium.",
+       "img": {
+        "src": "media/cards/L5-chemistry-of-earth-and-space-g1-0-e17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "18. The argon in the air.",
-       "b": "Main answer: Slow breakdown of radioactive atoms in rock. Why: It was made in rocks by radioactive potassium and leaked out."
+       "b": "Main answer: Slow breakdown of radioactive atoms in rock. Why: It was made in rocks by radioactive potassium and leaked out.",
+       "img": {
+        "src": "media/cards/L5-chemistry-of-earth-and-space-g1-0-e18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "19. The lead inside a billion-year-old zircon crystal.",
-       "b": "Main answer: Slow breakdown of radioactive atoms in rock. Why: It was made there by uranium breaking down over a long time."
+       "b": "Main answer: Slow breakdown of radioactive atoms in rock. Why: It was made there by uranium breaking down over a long time.",
+       "img": {
+        "src": "media/cards/L5-chemistry-of-earth-and-space-g1-0-e19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "20. The silicon in sand.",
-       "b": "Main answer: Inside stars, or when a big star explodes. Why: Heavy stars build silicon on the way to iron."
+       "b": "Main answer: Inside stars, or when a big star explodes. Why: Heavy stars build silicon on the way to iron.",
+       "img": {
+        "src": "media/cards/L5-chemistry-of-earth-and-space-g1-0-e20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1523,11 +1603,41 @@
      "kind": "cards",
      "title": "5 origin cards",
      "items": [
-      "The first minutes of the universe",
-      "Inside stars, or when a big star explodes",
-      "Colliding neutron stars",
-      "Cosmic rays smashing bigger atoms",
-      "Slow breakdown of radioactive atoms in rock"
+      {
+       "f": "The first minutes of the universe",
+       "img": {
+        "src": "media/cards/L5-chemistry-of-earth-and-space-g1-1-o0.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Inside stars, or when a big star explodes",
+       "img": {
+        "src": "media/cards/L5-chemistry-of-earth-and-space-g1-1-o1.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Colliding neutron stars",
+       "img": {
+        "src": "media/cards/L5-chemistry-of-earth-and-space-g1-1-o2.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cosmic rays smashing bigger atoms",
+       "img": {
+        "src": "media/cards/L5-chemistry-of-earth-and-space-g1-1-o3.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Slow breakdown of radioactive atoms in rock",
+       "img": {
+        "src": "media/cards/L5-chemistry-of-earth-and-space-g1-1-o4.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     },
     {

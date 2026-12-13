@@ -1472,30 +1472,174 @@
      "kind": "cards",
      "title": "24 cards: 12 clue cards and 12 meaning cards",
      "items": [
-      "Clue: Dark lines in starlight, always at the same places",
-      "Clue: Every line in a far galaxy is moved towards red by the same fraction",
-      "Clue: Twice as far, about twice as fast",
-      "Clue: An age younger than the rocks of the Earth",
-      "Clue: Two kinds of stars that brighten and dim had been mixed up",
-      "Clue: Dark patches in the glow where clusters stand",
-      "Clue: Spots about one degree across in the glow",
-      "Clue: One neutron for every seven protons",
-      "Clue: Heavy hydrogen left over in far gas clouds",
-      "Clue: No steady centre with 5 or 8 particles",
-      "Clue: Opposite sides of the sky are at the same temperature",
-      "Clue: A radio on a lake finds no deep dip",
-      "Means: Each kind of atom has its own set of lines",
-      "Means: Red shift",
-      "Means: Hubble's graph of 1929",
-      "Means: Hubble's first age, from distances that were too small",
-      "Means: Baade's correction of 1952",
-      "Means: The glow comes from behind the clusters",
-      "Means: Space is flat",
-      "Means: About a quarter of the weight becomes helium",
-      "Means: A gauge of how crowded matter was at first",
-      "Means: Carbon had to wait for stars",
-      "Means: The horizon puzzle",
-      "Means: A test of the first-stars claim"
+      {
+       "f": "Clue: Dark lines in starlight, always at the same places",
+       "img": {
+        "src": "media/cards/L5-big-bang-g1-0-c-lines.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Clue: Every line in a far galaxy is moved towards red by the same fraction",
+       "img": {
+        "src": "media/cards/L5-big-bang-g1-0-c-shift.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Clue: Twice as far, about twice as fast",
+       "img": {
+        "src": "media/cards/L5-big-bang-g1-0-c-twice.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Clue: An age younger than the rocks of the Earth",
+       "img": {
+        "src": "media/cards/L5-big-bang-g1-0-c-young.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Clue: Two kinds of stars that brighten and dim had been mixed up",
+       "img": {
+        "src": "media/cards/L5-big-bang-g1-0-c-stars.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Clue: Dark patches in the glow where clusters stand",
+       "img": {
+        "src": "media/cards/L5-big-bang-g1-0-c-patches.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Clue: Spots about one degree across in the glow",
+       "img": {
+        "src": "media/cards/L5-big-bang-g1-0-c-spots.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Clue: One neutron for every seven protons",
+       "img": {
+        "src": "media/cards/L5-big-bang-g1-0-c-n1p7.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Clue: Heavy hydrogen left over in far gas clouds",
+       "img": {
+        "src": "media/cards/L5-big-bang-g1-0-c-deut.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Clue: No steady centre with 5 or 8 particles",
+       "img": {
+        "src": "media/cards/L5-big-bang-g1-0-c-no58.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Clue: Opposite sides of the sky are at the same temperature",
+       "img": {
+        "src": "media/cards/L5-big-bang-g1-0-c-sides.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Clue: A radio on a lake finds no deep dip",
+       "img": {
+        "src": "media/cards/L5-big-bang-g1-0-c-lake.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Means: Each kind of atom has its own set of lines",
+       "img": {
+        "src": "media/cards/L5-big-bang-g1-0-m-own.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Means: Red shift",
+       "img": {
+        "src": "media/cards/L5-big-bang-g1-0-m-red.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Means: Hubble's graph of 1929",
+       "img": {
+        "src": "media/cards/L5-big-bang-g1-0-m-hubble.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Means: Hubble's first age, from distances that were too small",
+       "img": {
+        "src": "media/cards/L5-big-bang-g1-0-m-small.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Means: Baade's correction of 1952",
+       "img": {
+        "src": "media/cards/L5-big-bang-g1-0-m-baade.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Means: The glow comes from behind the clusters",
+       "img": {
+        "src": "media/cards/L5-big-bang-g1-0-m-behind.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Means: Space is flat",
+       "img": {
+        "src": "media/cards/L5-big-bang-g1-0-m-flat.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Means: About a quarter of the weight becomes helium",
+       "img": {
+        "src": "media/cards/L5-big-bang-g1-0-m-helium.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Means: A gauge of how crowded matter was at first",
+       "img": {
+        "src": "media/cards/L5-big-bang-g1-0-m-crowd.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Means: Carbon had to wait for stars",
+       "img": {
+        "src": "media/cards/L5-big-bang-g1-0-m-carbon.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Means: The horizon puzzle",
+       "img": {
+        "src": "media/cards/L5-big-bang-g1-0-m-horizon.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Means: A test of the first-stars claim",
+       "img": {
+        "src": "media/cards/L5-big-bang-g1-0-m-test.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     },
     {

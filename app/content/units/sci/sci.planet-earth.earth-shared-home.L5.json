@@ -1417,67 +1417,131 @@
      "items": [
       {
        "f": "1. The air in your room.",
-       "b": "Main answer: Shared by everyone. Why: It mixes with the air outside within hours or days and then travels round the world."
+       "b": "Main answer: Shared by everyone. Why: It mixes with the air outside within hours or days and then travels round the world.",
+       "img": {
+        "src": "media/cards/L5-earth-shared-home-g1-0-air.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "2. Your own toothbrush.",
-       "b": "Main answer: Mine alone. Why: Some things are used by one person alone."
+       "b": "Main answer: Mine alone. Why: Some things are used by one person alone.",
+       "img": {
+        "src": "media/cards/L5-earth-shared-home-g1-0-toothbrush.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "3. The kitchen at home.",
-       "b": "Main answer: Shared by a family. Why: The people who live there share it."
+       "b": "Main answer: Shared by a family. Why: The people who live there share it.",
+       "img": {
+        "src": "media/cards/L5-earth-shared-home-g1-0-kitchen.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "4. A river that crosses three states.",
-       "b": "Main answer: Shared by a group, such as a village, a town or a country. Also fair: Shared by everyone. Why: Many people along it use it, and the water flows on to the next group."
+       "b": "Main answer: Shared by a group, such as a village, a town or a country. Also fair: Shared by everyone. Why: Many people along it use it, and the water flows on to the next group.",
+       "img": {
+        "src": "media/cards/L5-earth-shared-home-g1-0-river.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "5. A sacred grove kept by a village.",
-       "b": "Main answer: Shared by a group, such as a village, a town or a country. Also fair: Shared by everyone. Why: The village keeps it. The beings who live in it are also part of the wider Earth."
+       "b": "Main answer: Shared by a group, such as a village, a town or a country. Also fair: Shared by everyone. Why: The village keeps it. The beings who live in it are also part of the wider Earth.",
+       "img": {
+        "src": "media/cards/L5-earth-shared-home-g1-0-grove.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "6. The open ocean far from any coast.",
-       "b": "Main answer: Shared by everyone. Why: Most of it is owned by no country, and a treaty to protect living beings there was agreed in 2023."
+       "b": "Main answer: Shared by everyone. Why: Most of it is owned by no country, and a treaty to protect living beings there was agreed in 2023.",
+       "img": {
+        "src": "media/cards/L5-earth-shared-home-g1-0-ocean.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "7. The continent of Antarctica.",
-       "b": "Main answer: Shared by everyone. Also fair: Shared by a group, such as a village, a town or a country. Why: The Antarctic Treaty sets it aside for peace and science, and some countries still keep old claims."
+       "b": "Main answer: Shared by everyone. Also fair: Shared by a group, such as a village, a town or a country. Why: The Antarctic Treaty sets it aside for peace and science, and some countries still keep old claims.",
+       "img": {
+        "src": "media/cards/L5-earth-shared-home-g1-0-antarctica.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "8. The Moon.",
-       "b": "Main answer: Shared by everyone. Why: A treaty of 1967 says it belongs to no country."
+       "b": "Main answer: Shared by everyone. Why: A treaty of 1967 says it belongs to no country.",
+       "img": {
+        "src": "media/cards/L5-earth-shared-home-g1-0-moon.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "9. A recipe passed down in a family.",
-       "b": "Main answer: Shared by a family. Also fair: Shared by everyone. Why: The family keeps it, but a recipe can be shared at any time."
+       "b": "Main answer: Shared by a family. Also fair: Shared by everyone. Why: The family keeps it, but a recipe can be shared at any time.",
+       "img": {
+        "src": "media/cards/L5-earth-shared-home-g1-0-recipe.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "10. A rice variety kept in a village seed bank.",
-       "b": "Main answer: Shared by a group, such as a village, a town or a country. Also fair: Shared by everyone. Why: The village keeps it, and seed banks also lend seeds to other places."
+       "b": "Main answer: Shared by a group, such as a village, a town or a country. Also fair: Shared by everyone. Why: The village keeps it, and seed banks also lend seeds to other places.",
+       "img": {
+        "src": "media/cards/L5-earth-shared-home-g1-0-seeds.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "11. Weather measurements sent between countries.",
-       "b": "Main answer: Shared by everyone. Why: Weather services have shared them free of charge for about 150 years."
+       "b": "Main answer: Shared by everyone. Why: Weather services have shared them free of charge for about 150 years.",
+       "img": {
+        "src": "media/cards/L5-earth-shared-home-g1-0-weather.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "12. A school playground.",
-       "b": "Main answer: Shared by a group, such as a village, a town or a country. Why: A school community shares it."
+       "b": "Main answer: Shared by a group, such as a village, a town or a country. Why: A school community shares it.",
+       "img": {
+        "src": "media/cards/L5-earth-shared-home-g1-0-playground.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "13. The knowledge of how smallpox was stopped.",
-       "b": "Main answer: Shared by everyone. Why: Health workers of many countries shared it, and anyone may learn it."
+       "b": "Main answer: Shared by everyone. Why: Health workers of many countries shared it, and anyone may learn it.",
+       "img": {
+        "src": "media/cards/L5-earth-shared-home-g1-0-smallpox.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "14. The night sky.",
-       "b": "Main answer: Shared by everyone. Why: Anyone can look up at it."
+       "b": "Main answer: Shared by everyone. Why: Anyone can look up at it.",
+       "img": {
+        "src": "media/cards/L5-earth-shared-home-g1-0-sky.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "15. Your own diary.",
-       "b": "Main answer: Mine alone. Also fair: Shared by a family. Why: It is private unless you decide to share it."
+       "b": "Main answer: Mine alone. Also fair: Shared by a family. Why: It is private unless you decide to share it.",
+       "img": {
+        "src": "media/cards/L5-earth-shared-home-g1-0-diary.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "16. A bench in a town park.",
-       "b": "Main answer: Shared by a group, such as a village, a town or a country. Why: The town looks after it for everyone who comes."
+       "b": "Main answer: Shared by a group, such as a village, a town or a country. Why: The town looks after it for everyone who comes.",
+       "img": {
+        "src": "media/cards/L5-earth-shared-home-g1-0-bench.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1485,10 +1549,34 @@
      "kind": "cards",
      "title": "4 zone cards",
      "items": [
-      "Mine alone",
-      "Shared by a family",
-      "Shared by a group, such as a village, a town or a country",
-      "Shared by everyone"
+      {
+       "f": "Mine alone",
+       "img": {
+        "src": "media/cards/L5-earth-shared-home-g1-1-mine.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Shared by a family",
+       "img": {
+        "src": "media/cards/L5-earth-shared-home-g1-1-family.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Shared by a group, such as a village, a town or a country",
+       "img": {
+        "src": "media/cards/L5-earth-shared-home-g1-1-group.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Shared by everyone",
+       "img": {
+        "src": "media/cards/L5-earth-shared-home-g1-1-everyone.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     },
     {
