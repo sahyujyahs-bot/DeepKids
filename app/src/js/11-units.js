@@ -349,13 +349,17 @@ function fxBack(e) {
 // put a page in the unit dialog and show it
 function fxShow(html) {
   const d = fxDialog();
+  const fab = document.getElementById("fxFab");
+  if (fab) document.body.appendChild(fab); // IAm rides inside the open dialog: park him while its page is replaced
   d.innerHTML = html;
-  if (d.open) return d;
-  if (matchMedia("(min-width: 900px)").matches) {
-    FXSHEET = sheet.open ? ui.sheet : null;
-    if (sheet.open) sheet.close();
-    d.show();
-  } else d.showModal();
+  if (!d.open) {
+    if (matchMedia("(min-width: 900px)").matches) {
+      FXSHEET = sheet.open ? ui.sheet : null;
+      if (sheet.open) sheet.close();
+      d.show();
+    } else d.showModal();
+  }
+  iamFollow();
   return d;
 }
 // scroll to a card or a part, gently unless the family has asked their device for less motion
