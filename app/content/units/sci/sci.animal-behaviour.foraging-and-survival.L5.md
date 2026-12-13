@@ -718,14 +718,14 @@ Later, Pavithra drew a picture in her notebook. On one side was a bee leaving a 
 - Why might a gazelle leap high when she sees a hunter, instead of running at once?
 
 ## Jokes
-- Why is the last bean in the bowl the most expensive? *It costs the most time.*
+- What did the bee say when the flower ran out of nectar? *Time to buzz off!*
 - What is a forager's favourite rule? *Leave while the going is good.*
 - Why are Common Mormons good at hide and seek? *They look like somebody else.*
 - What is good about two bitter butterflies sharing one pattern? *A bird needs only one lesson.*
-- What is the chair for in the Patch Test? *It makes the walk between patches.*
+- Why did the monkey leave a bare banana tree for another one? *The next one was more a-peel-ing.*
 - What do you get if you empty every bowl? *A tired picker and a lot of rice.*
-- How does a slime mould make a map? *She spreads out and keeps what works.*
-- How many orders can a bee visit five flowers in? *120, which is why she learns a short way.*
+- Why does a slime mould never ask for directions? *No brain, and still finds the shortest way.*
+- What is the shortest way between two flowers? *A bee-line!*
 
 ## Connected maths
 - A forager gets 5, 4, 3 and 1 units in minutes 1 to 4 (made up). The walk to the next patch takes 2 minutes. Work out the rate for staying 1, 2, 3 and 4 minutes. Which is best? **1.67, 2.25, 2.4 and 2.17 a minute. Staying 3 minutes is best**. Stay 1: 5 ÷ 3 = 1.67. Stay 2: 9 ÷ 4 = 2.25. Stay 3: 12 ÷ 5 = 2.4. Stay 4: 13 ÷ 6 = 2.17. (queues `math.ratio.rate.L5`)

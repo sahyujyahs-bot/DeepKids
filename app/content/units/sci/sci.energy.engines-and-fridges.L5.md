@@ -743,12 +743,9 @@ On the ferry back, Anagha tipped the tin out on to the harbour pile. The boat ha
 ## Jokes
 - Why did the engineering student get such good marks? *She knew how to keep her cool.*
 - Why did the girl write 'Carnot' on her fridge? *It was the coolest idea in physics.*
-- Why can you never buy a perfect engine? *The shop never has enough time to deliver it.*
 - Why did the physics teacher bring ice to class? *She wanted to give her engine a cold shoulder.*
-- Why is a heat pump so good at its job? *It never makes heat. It just moves it to the right place.*
+- Why is a fridge a little rude to the kitchen? *It dumps all its heat there.*
 - Why did the student's engine never start the race? *She was waiting for the perfect cycle.*
-- Why do engineers love a cold winter morning? *It gives their engines a bigger gap to work with.*
-- What do you call a student who works hard on engines and fridges? *Someone with a hot place and a cool side.*
 
 ## Connected maths
 - A gas pushes out at 250 kilopascals while it grows from 0.4 to 0.8 litre, and is pushed back at 100 kilopascals. Find the net work of the turn in joules, and say how many squares of 5 joules the loop covers. **60 joules, which is 12 squares of 5 joules.**. Out: 250 × 0.4 = 100 joules. Back: 100 × 0.4 = 40 joules. Net = 100 − 40 = 60. 60 ÷ 5 = 12 squares. (queues `math.area-perimeter.area.L5`)

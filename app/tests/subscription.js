@@ -147,6 +147,25 @@ const STATES = {
       if ((await p.evaluate("window.__cancelled")) !== 1) bad.push(`${name}: the cancel button did not cancel`);
     }
   }
+  // tapping one Subscribe: only that plan says "Opening…" and both wait, while the payment window opens
+  await p.evaluate(
+    ([prices]) => {
+      window.DK_PLATFORM = {
+        plus: () => ({ loaded: true, credits: 0, history: [], prices, packs: [], until: null, trial: null }),
+        user: () => ({ email: "me@example.com" }),
+        subscribe: () => new Promise(() => {}),
+      };
+      ui.prof = "sub";
+      openSheet({ mode: "profile" });
+    },
+    [PRICES],
+  );
+  await p.evaluate("document.querySelector('[data-act=subscribe][data-m=\"12\"]').click()");
+  const busyLabels = await p.evaluate(() =>
+    [...document.querySelectorAll("[data-act=subscribe]")].map((e) => e.innerText.trim() + (e.disabled ? "*" : "")),
+  );
+  if (busyLabels.join("|") !== "Subscribe*|Opening…*")
+    bad.push("billing: the buttons while opening should read Subscribe*|Opening…*, saw " + busyLabels.join("|"));
   // someone who has not signed in sees the plans and prices, and signs in on the spot
   await p.evaluate(() => {
     ui.plans = undefined;

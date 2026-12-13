@@ -1,0 +1,15 @@
+{
+ "unit": "sci.how-we-know.questioning-evidence.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "quiz.11.why",
+   "value": "To test a claim you compare. Count the centuries with that bat and with other bats, and see whether the bat makes any difference. We remember the hits and forget the misses."
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.p",
+   "value": "In a district, about half of all borewells give water wherever they are drilled. A diviner has found water in two hundred of them. What does that show?"
+  }
+ ]
+}

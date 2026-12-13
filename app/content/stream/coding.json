@@ -280,7 +280,7 @@
  },
  {
   "id": "rangoli",
-  "name": "Draw a kolam flower with a repeat",
+  "name": "Draw a kolam flower by repeating one shape",
   "level": 2,
   "idea": "A loop does the same small thing again and again, so you write it only once and say how many times.",
   "need": "paper and a pencil (or white chalk on the floor outside: then walk round the dots instead of turning the paper)",

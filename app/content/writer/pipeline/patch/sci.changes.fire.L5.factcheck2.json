@@ -1,0 +1,49 @@
+{
+ "unit": "sci.changes.fire.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "Why does a stove flame sit just above the burner and not wander? Burning spreads through a mixture of fuel gas and air at a certain speed. For cooking gas mixed with air it is roughly 40 centimetres each second, a round figure that changes with the gas and the mixture. Meanwhile the gas is flowing out of the burner holes. The flame settles at the place where the two speeds match. It is like a person walking up an escalator that is moving down at the same pace. They stay at one height, though the steps under them keep changing. If the gas flows too fast, the flame is carried away and goes out. If it flows too slowly, the flame can run back into the burner. Burner makers choose the size of the holes to prevent both."
+  },
+  {
+   "op": "set",
+   "path": "explanations.21.examples.0",
+   "value": "A fire sprinkler has a small glass bulb of liquid that bursts at a set temperature, often about 68 degrees Celsius (bulbs for hotter places are made too) and lets the water out. Only the sprinklers near the fire open."
+  },
+  {
+   "op": "set",
+   "path": "applications.1",
+   "value": "Fire doors and sprinklers in buildings take away a side of the triangle. A sprinkler's small glass bulb bursts at a set temperature, often about 68 degrees Celsius (bulbs for hotter places are made too) and lets water out only near the fire."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.against",
+   "value": "The oldest firm signs of controlled fire are about 10 lakh years old or a little more, from Wonderwerk Cave in South Africa, and regular hearths appear only about 4 lakh years ago. That leaves a long gap with no evidence."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "Lavoisier's theory of burning replaced phlogiston, and it has stood. Two of his other ideas did not. He believed oxygen was the thing that makes acids sour. The name he chose says so: 'oxygen' is from Greek words meaning 'acid maker'. Around 1810 Humphry Davy showed that the acid in our stomachs contains no oxygen at all. The name stayed anyway. Lavoisier also listed heat among the elements, as a weightless fluid he called caloric, which flowed from hot things to cold. In 1798 Benjamin Thompson, known as Count Rumford, watched cannon barrels being bored in Munich. Heat poured out for as long as the drill turned, with no limit. A fluid would have run out. Heat had to be a kind of motion."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.5.a",
+   "value": "A good answer says Lavoisier thought oxygen made acids sour, but Davy showed around 1810 that the acid in our stomachs has no oxygen at all. The name stayed even though the idea was wrong."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Rig Veda's first hymn being addressed to Agni, and about one hymn in five being to Agni (a reader of the Rig Veda should confirm)",
+    "Jain teaching on fire-bodied beings in the Acaranga Sutra (a reader of Jain texts should confirm)",
+    "Burning speed of cooking gas in air of roughly 40 centimetres each second (searched twice, no table found; propane and methane values near 35 to 45 cm/s from memory)"
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (13 Dec 2026): 6 confirmed, 3 corrected, 1 softened, 3 left."
+  }
+ ]
+}

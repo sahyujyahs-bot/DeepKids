@@ -720,13 +720,13 @@ Saraswathi smiled and reached for the rope. 'That,' she said, 'is a question for
 - If a friend says her mind wanders a lot and it bothers her, who could she tell?
 
 ## Jokes
-- Why did the ferry captain never get bored of the same crossing? *Her hands steered while her mind visited the market.*
+- Why is a resting brain like a shop on Sunday? *The sign says closed, but the lights are still on.*
 - Why is mind-wandering the cheapest holiday? *No ticket, no luggage, and you are back before the bell.*
-- Why did the girl write the days of the week backwards? *She wanted to find out if her mind would take a day off.*
+- Why did the girl's thoughts leave the classroom? *They wanted a window seat.*
 - Why is a habit like a good chappal? *After enough wear, it slips on without you thinking.*
-- Why did the cook never forget the onions? *She had chopped them so many times that her hands remembered, even when her mind went to the market.*
+- Why did the brain take the same road to school every day? *It had stopped asking for directions.*
 - How can you tell a daydreamer is a good traveller? *She visits last year's festival and tomorrow's art class before breakfast.*
-- Why did the student keep a diary of her habits? *She wanted to read the story and not just live it.*
+- Who is the star of the story your brain tells all day? *You, though it sometimes forgets to mention lunch.*
 - What do you call a brain that is doing nothing? *Busy.*
 
 ## Connected maths

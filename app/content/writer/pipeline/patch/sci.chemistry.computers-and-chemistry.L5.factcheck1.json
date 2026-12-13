@@ -1,0 +1,44 @@
+{
+ "unit": "sci.chemistry.computers-and-chemistry.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.6.examples.0",
+   "value": "A score of 100 in the contest would be a perfect match to the measured shape. On the hardest chains the best scores rose only from about 20 in 1994 to about 40 by 2016."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "Before learning programs took the lead, people did something surprising. In 2008 a team at the University of Washington, including David Baker, Zoran Popović and Seth Cooper, released a free game called Foldit. Players pull and twist a protein chain on screen and score points for shapes that real chemistry would favour. Most players had never studied biochemistry. In 2011 Foldit players worked out the shape of a protein from a virus that infects monkeys, in about three weeks. Scientists had tried for years and failed. The players' shape was good enough for the experimenters to finish the job. The paper listed the player groups among its authors. People turned out to be very good at seeing where a tangled shape could be improved."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "News reports said the folding problem was solved. Scientists are more careful. The program predicts the final shape and says nothing about the path by which a real chain folds. So the question Levinthal raised is still open. Many proteins have no single shape. Some have floppy parts, and some switch between two shapes as they work. The program draws one answer anyway. It is weaker at saying how a single changed amino acid alters a protein, which is what doctors often need. And it is weaker for kinds of proteins that are scarce in its training data. In 2024 the company announced AlphaFold 3 without at first releasing the program. Many scientists protested in an open letter. It was released to researchers some months later."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "If computers can model molecules, can molecules be made to compute? In 1994 the computer scientist Leonard Adleman encoded seven cities, and the roads between them, as short strands of DNA. He mixed the strands in a test tube. Strands for joined cities stuck end to end, and so the mixture built every possible route at once. He then fished out the one route that visited each city exactly once. It took a week, and a person could do it faster with a pencil. But it proved the principle. In 2012 George Church's group wrote a whole book into DNA and read it back. Researchers estimate that a few grams of DNA could in principle hold as much data as a very large data centre."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.description",
+   "value": "The simplest useful shortcut treats each atom as a small ball and each bond as a spring. Balls that are not bonded attract each other weakly from a distance and repel when they come too close. The computer adds up the pushes and pulls on every ball. It moves each ball a tiny step in the direction of the total push. Then it does the whole sum again. Run this millions of times and the balls behave much like a real liquid. In 1964 Aneesur Rahman, a physicist born in Hyderabad, simulated 864 atoms of liquid argon in this way. His results matched measurements of real argon. In 1971 he and Frank Stillinger simulated liquid water. Rahman is sometimes called the father of molecular dynamics."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Aneesur Rahman, born in Hyderabad; 864 argon atoms in 1964.",
+    "GNoME numbers (22 lakh predicted, 3,80,000 stable) and the critics named; Global E-waste Monitor 2024 figures; Tokyo 2020 medals. Checked from memory only, not re-searched.",
+    "The views given for Geoffrey Hinton, Derek Lowe and John Moult, and that no medicine found mainly by a learning program is approved."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep part only, written on paper and never tried at home. Main investigation, The Folding Chain Test: squared paper with squares about 2 centimetres wide, and ten counters, five dark and five light (buttons, or rajma and white beans), numbered 1 to 10 with a sketch pen. The chain order is dark, dark, light, light, dark, light, light, dark, light, dark. The child lays counter 1 on a square, then each next counter on a square that shares a side with the one before, never using a square twice. The score is one point for every pair of dark counters that sit side by side and are not next to each other in the chain. The child draws each fold and its score, for up to fifteen tries. Checked by a program that tried every fold: a ten-counter chain has 2,034 different folds, counting turned and flipped copies once. For this chain the highest score is 4, exactly one fold reaches it, and about seven folds in ten score 0. The best fold, as rows of counter numbers, is: top row 3, 4; next row 2, 5, 6; next row 1, 8, 7; bottom row 10, 9. Other checked chains for a second round or a game, writing D for dark and L for light: DLLDLLDLLD has a best score of 4 with one best fold; DLDLLDDLDD has a best of 4 with three best folds; LDDLDLLDLD has a best of 3 with nine best folds. An eight-counter chain has 272 folds. Weakness: the model is flat and has only two kinds of bead, so it shows the search problem and the 'oily parts gather inside' idea and nothing else about real proteins, and the steps must say so. Some children find the scoring rule fiddly at first, so the first two tries are done together. Under-five safety: small counters. The routine helper must not reuse the Mango Machine perceptron, the Training Set project, Garland chains, the bead chain that carries a message, the key and the lock, Spread the Points, the marble on the energy hill, the One-Way Test, the Chip Census or the lemon cells, which other lessons already have. No activity uses an AI chatbot. No activity opens, heats or takes apart any device or battery, and any e-waste activity is a look-and-list from the outside only. Fact check pass 1, 13 Dec 2026: 10 items checked. Fine 3 (AlphaFold 2 score of about 92 and 1,70,000 training shapes, 20 crore predictions, Nobel 2024). Softened 3 (Foldit years of failure, the AlphaFold 3 letter, DNA storage). Corrected 1 (CASP scores rose from about 20 to about 40). Still unverified 3 (Rahman, GNoME and e-waste figures, named views)."
+  }
+ ]
+}

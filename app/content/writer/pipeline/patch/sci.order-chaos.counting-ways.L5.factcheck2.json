@@ -1,0 +1,27 @@
+{
+ "unit": "sci.order-chaos.counting-ways.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.18.examples.0",
+   "value": "Three sets of roughly 40, 25 and 6 pieces give about 6,000 versions of one half of an antibody. A second half adds a few hundred more choices, and the two counts multiply."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "From 4 fruits you may pack 2 in your tiffin. First fruit: 4 choices. Second: 3 choices. That is 12. But 'mango then banana' and 'banana then mango' are the same tiffin. Every pair was counted twice, so divide by 2. There are 6 pairs. To choose 3 from 5, take 5 times 4 times 3, which is 60, and divide by the 6 orders of three things. That gives 10. Indian scholars used this early. The medical texts of Charaka and Sushruta count the mixtures of six tastes as 63. About 850 CE the Jain mathematician Mahavira, in Karnataka, wrote the general rule in his Ganita Sara Sangraha."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Samantabhadra's Aptamimamsa as an early source for the seven statements; the Vaisheshika and Lucretius paraphrases (no verse numbers given): need a reader of those texts."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (13 Dec 2026): 6 confirmed (Lilavati Vishnu 24 and Shiva 3,628,800; Varahamihira 1,820 as 4 of 16; Siromoney, Siromoney and Krithivasan 1974 kolam paper; Boltzmann 1895 crediting his assistant Schuetz; Eddington 1931; Albrecht and Sorbo 2004), 2 corrected (antibody pieces now 'roughly 40, 25 and 6, about 6,000' because textbooks and databases differ; the 63 taste mixtures credited to the texts of Charaka and Sushruta), 0 softened, 1 left for a reader of the Jain, Vaisheshika and Lucretius texts."
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "unit": "sci.nothing-and-forever.zero.L5",
+ "ops": [
+  {
+   "op": "append_text",
+   "path": "explanations.3.description",
+   "text": " In October 2024 Oxford scientists published a fuller report on five leaves. It gives dates between about 773 and 1032 CE and says one 2017 result was inaccurate. Scholars are still weighing what this means for the age of the dots."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.examples.1",
+   "value": "In 1997 the American warship USS Yorktown was reported to have stopped dead in the water for about two hours. By the Navy's account, a zero entered into a computer made a program try to divide by it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "Zero on the Celsius scale is only a chosen starting point, the freezing of water. Ice at 0 degrees Celsius still holds plenty of heat, and things can be much colder. But temperature does have a true bottom. Temperature measures the jiggling of atoms, and jiggling can only lessen so far. The bottom is minus 273.15 degrees Celsius. In the early 1900s the German chemist Walther Nernst showed why it cannot be reached. Each cooling step removes only a part of the heat that is left, so no number of steps finishes the job. In 2021 a laboratory in Bremen, Germany, reached an effective temperature of about 38 trillionths of a degree above it, in a cloud of atoms falling inside a tall tower. The oldest light in space keeps the universe about 2.7 degrees above absolute zero."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "Al-Khwarizmi described the Indian system in Baghdad about 825 CE, and Fibonacci explained it in Latin in 1202 CE. A rule of the money-changers' guild of Florence in 1299 CE forbade the new numerals in account books, and one reason often given is that a zero is easy to change into a 6 or a 9, though the rule itself gives no reason."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Chandogya Upanishad, Nagarjuna and Parmenides: paraphrases only, no verse numbers; need a reader of those texts.",
+    "Brahmagupta's, Mahavira's and Bhaskara's rules on dividing by zero are confirmed in outline (Brahmasphutasiddhanta, Ganita Sara Sangraha, Lilavati); the exact Sanskrit wording, and the word khahara, still need a reader of the texts."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (13 Dec 2026): 5 confirmed (Brahmagupta 0/0 = 0; Mahavira unchanged; Bhaskara infinite; Bremen 38 picokelvin 2021 effective temperature; Oxford 2024 report on five Bakhshali leaves found in the Oxford research archive, with ranges 773 to 1032 CE), 3 corrected or added (2024 Bakhshali line added with hedge; Bremen figure now says effective temperature; Florence evidence says the rule gives no reason), 1 softened (USS Yorktown 1997 now 'reported', with the Navy's account), 2 left for a reader of the texts."
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "unit": "sci.day-night-seasons.day-and-night.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Day and Night - The Rotation of the Earth",
+    "channel": "Next Generation Science",
+    "mins": 2,
+    "youtube": "MtRzy2TJAOQ",
+    "why": "To see how the turning Earth brings each place into sunlight and then into night."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "24 Time Zones, One Planet: Understanding Time Zones Made Easy",
+    "channel": "TVO Learn",
+    "mins": 2,
+    "youtube": "-Gd2HQU1MuQ",
+    "why": "To see why the world is split into time zones, and how the hour changes from place to place."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Sunset, Nighttime and Sunrise from the International Space Station",
+    "channel": "NASA",
+    "mins": 1,
+    "youtube": "6jq8-UjhHh4",
+    "why": "To see the edge of night move across the Earth as seen from a space station."
+   }
+  }
+ ]
+}

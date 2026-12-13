@@ -1,0 +1,17 @@
+{
+ "unit": "sci.chemistry.names-and-formulas.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.2.items.4",
+   "value": {
+    "t": "write",
+    "p": "In the paper-circle test, one card was nicknamed 'the crab'. Why could a stranger not build it from that name? What would fix the problem?",
+    "lines": 3,
+    "a": "The nickname holds no rule. It does not say which colour sits in which ring, or which ring is empty. Agreeing on an order, such as centre, top, right, bottom, left, lets a name carry the parts.",
+    "why": "A strong answer says that the knowledge sits in a rule both people share, not in the sound of the name.",
+    "outcome": 0
+   }
+  }
+ ]
+}

@@ -745,10 +745,10 @@ Nobody answered straight away. Far above the field, the kite tipped one wing and
 - Why might a bigger bird need to fly faster than a smaller one?
 
 ## Jokes
-- Why did the pilot take a ruler on the plane? *To measure the length of the flight.*
+- What did the wing say to the air? *Thanks for the lift!*
 - Why did the student take a paper plane to the exam? *Because he wanted to pass with flying colours.*
 - Why did Bunty's paper plane keep diving? *He put two clips on its nose, and that was a heavy mistake.*
-- What kind of test does a pilot like best? *A flight test.*
+- What do you call a paper plane that will not fly? *A letter.*
 - Why was the kite flyer invited to every party? *Because she always rose to the occasion.*
 - Why did the glider pilot have such a good attitude? *She always knew when to level off.*
 - Why do hot-air balloon teachers give such good lessons? *They always lift your spirits.*

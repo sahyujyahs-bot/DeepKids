@@ -1,0 +1,2855 @@
+{
+ "id": "sci.chemistry.chemistry-of-earth-and-space.L5",
+ "title": "The chemistry of Earth and space: where the elements were made, molecules between the stars, and how atoms tell the Earth's age",
+ "level": 5,
+ "summary": {
+  "text": "The universe is almost all hydrogen and helium, yet the ground under your feet is mostly oxygen, silicon and iron. So where did the Earth's elements come from, and how can anyone know the age of a planet nobody saw being born? In this lesson you run two paper clocks side by side and read a hidden length of time from each. You learn how stars build elements and what molecules float in the cold gas between stars. You learn why the Earth's age was read from a stone that fell from the sky. Then you look at the chemistry that keeps the sea and the air steady, and at what scientists still argue about.",
+  "art": "A night sky with a glowing cloud of gas and stars above, and below it a cut-away of the Earth showing crust, mantle and a glowing iron core."
+ },
+ "intro": {
+  "hook": "Hold up a steel spoon. The iron in it is older than the Earth. How could anyone know that?",
+  "text": "The spoon was made in a factory a few years ago. Its iron was dug from rock that formed more than two hundred crore years ago. The iron atoms themselves were built inside stars that died before the Sun was born. Nobody was there to watch any of it. Yet scientists can say all three things with confidence, and say how sure they are. Today you find out how. It takes starlight, radio waves, stones from the sky, and atoms that change at a steady rate.",
+  "art": "A steel spoon held up against a window, with a faint star drawn inside its bowl."
+ },
+ "outcomes": [
+  "I can say which elements make up most of the universe and which make up most of the Earth, and explain why the two lists differ.",
+  "I can explain where hydrogen and helium came from, how stars build elements up to iron, and what is still argued about gold.",
+  "I can describe how astronomers find molecules in the gas between stars, and name two that have been found.",
+  "I can explain why the Earth's crust is not a fair sample of the whole Earth.",
+  "I can use two decay clocks to read a hidden length of time, and say what it means when the two clocks disagree.",
+  "I can explain why the Earth's age was measured from a meteorite.",
+  "I can say how the sea keeps its salt steady and what happens when sea water takes up carbon dioxide.",
+  "I can give one claim about the chemistry of another world that scientists are still testing."
+ ],
+ "explanations": [
+  {
+   "concept": "The universe is mostly hydrogen and helium, and the Earth is the odd one out",
+   "status": "defined",
+   "definition": "The abundance of an element is how much of it there is compared with the others. In the universe as a whole, about 74 parts out of 100 by mass are hydrogen and about 24 are helium.",
+   "description": "Count the atoms in the Sun, or in almost any star, and you get nearly the same answer. Out of every 100 atoms, about 92 are hydrogen and about 8 are helium. All the other elements together, including the carbon, oxygen and iron that we are made of, come to fewer than 1 atom out of 100. Astronomers know this from starlight, which carries dark lines at exact colours for each element. Cecilia Payne worked this out in 1925, using an equation found by Meghnad Saha in 1920. The lesson on atoms lets you read such lines yourself. The Earth is very different. It is mostly iron, oxygen, silicon and magnesium. So the Earth is a tiny leftover of the rarer elements, gathered in one place.",
+   "examples": [
+    "Imagine the Sun's atoms as 1,000 grains of rice. Some 920 would be hydrogen and some 79 would be helium. One grain would stand for everything else.",
+    "Jupiter and Saturn kept their hydrogen and helium. The small, hot inner planets, the Earth among them, could not hold these light gases.",
+    "All of this is ordinary matter. Measurements suggest that ordinary matter is only about 5 parts out of 100 of what the universe holds. Science has no final answer to what matter is, or to what the rest is."
+   ],
+   "perspectives": [],
+   "one_view": "The make-up of stars is measured from their light and has been checked in many ways. The open part, what the unseen 95 parts are, is listed in the open questions.",
+   "art": "A large jar of 1,000 grains with 920 coloured pale blue, 79 yellow and a single red grain, beside a small ball marked Earth coloured mostly red and grey.",
+   "context": "This card compares what the universe is made of with what the Earth is made of."
+  },
+  {
+   "concept": "Hydrogen and helium were made in the first few minutes",
+   "status": "defined",
+   "definition": "The lightest elements, hydrogen and most helium, formed in the first minutes of the universe, when all of it was hot and dense enough for nuclei to join.",
+   "description": "Where did the hydrogen and helium come from? The universe has been expanding and cooling for some 1,380 crore years. In its first few minutes it was hotter than the centre of any star. Protons and neutrons collided and stuck together. After about twenty minutes everything had cooled too much. The sums say that this should leave about three-quarters hydrogen and one-quarter helium by mass, with a trace of lithium. That is what astronomers measure in the oldest gas clouds. Ralph Alpher worked this out in 1948 as a student of George Gamow. Gamow added a third name, Hans Bethe, to the paper as a joke on the Greek letters alpha, beta, gamma. Alpher felt ever after that the joke had hidden his work.",
+   "examples": [
+    "Every hydrogen atom in a glass of water has a nucleus that has existed since those first minutes.",
+    "The helium in a party balloon is different. It formed underground, from the slow breaking up of uranium and thorium atoms in rock.",
+    "The lesson on antimatter tells what happened in the instants before this."
+   ],
+   "perspectives": [
+    {
+     "who": "Ralph Alpher and George Gamow, 1948",
+     "explanation": "The amounts of the light elements are a record of the first minutes. Their sums predicted a quarter helium before it was well measured."
+    },
+    {
+     "who": "Fred Hoyle and others who doubted a beginning",
+     "explanation": "Hoyle preferred a universe with no beginning and tried to make all elements in stars. Stars turned out to make far too little helium to explain a quarter of all matter. The helium count became strong evidence against his view."
+    }
+   ],
+   "art": "A timeline strip: a bright hot flash at the left, small paired and four-part clusters forming in the first minutes, then a long dark stretch.",
+   "context": "This card says where hydrogen and helium came from, and tells how one discoverer's credit was hidden."
+  },
+  {
+   "concept": "Stars build the elements from helium up to iron",
+   "status": "defined",
+   "definition": "Fusion is the joining of light nuclei into heavier ones. Inside stars, fusion builds carbon, oxygen and the other elements up to iron, and gives out the energy that makes stars shine.",
+   "description": "If the beginning made only the lightest elements, who made the rest? In 1957 four scientists answered in one long paper: Margaret Burbidge, Geoffrey Burbidge, William Fowler and Fred Hoyle. Stars are the factories. The Sun joins hydrogen into helium. Older, hotter stars join helium into carbon and oxygen. The heaviest stars go on, through neon, magnesium, silicon and sulphur, to iron. Each step gives out energy, and there the chain stops. Joining iron nuclei takes energy in. A big star that has filled its centre with iron collapses and explodes, and throws the new elements into space. Later stars and planets form from that gas. The calcium in your bones and the oxygen you breathe were made this way.",
+   "examples": [
+    "The Sun turns some 60 crore tonnes of hydrogen into helium every second and has enough for several hundred crore years more.",
+    "Hoyle predicted in 1953 that the carbon nucleus must have a special energy level, or stars could make almost no carbon. A team at the California Institute of Technology looked for it and found it.",
+    "The lesson on the nucleus has a coin test that shows why iron sits at the top of the hill."
+   ],
+   "perspectives": [
+    {
+     "who": "The Nobel committee of 1983",
+     "explanation": "It gave half of the physics prize to William Fowler for this work. The other half went to Subrahmanyan Chandrasekhar for his theory of how stars end."
+    },
+    {
+     "who": "Many astronomers since",
+     "explanation": "Margaret Burbidge was the first author and made the telescope measurements, and Fred Hoyle had the founding ideas. Neither shared the prize. Alastair Cameron in Canada reached much the same theory alone in the same year and is seldom named."
+    }
+   ],
+   "art": "A cut-away of a huge star with rings like an onion labelled from the outside in: hydrogen, helium, carbon, oxygen, silicon, and an iron centre.",
+   "context": "This card explains how stars build elements up to iron, and who was and was not credited."
+  },
+  {
+   "concept": "Proof that stars are making elements now: the element that should not be there",
+   "status": "defined",
+   "definition": "Technetium is an element with no lasting form. Every kind of technetium atom breaks down, the longest-lived within a few million years.",
+   "description": "A good theory should predict something that could prove it wrong. Here is such a test. Technetium atoms all fall apart, quickly on the scale of a star's age. No technetium is left in the rocks of the Earth from the planet's birth. So if stars were only carrying elements made long ago, no star should show any. In 1952 the astronomer Paul Merrill found the dark lines of technetium in the light of certain old red giant stars. Those stars are thousands of millions of years old. The technetium in them cannot be older than a few million years. So it was made recently, inside those very stars, and stirred up to the surface.",
+   "examples": [
+    "Technetium is made on Earth in reactors and is used in hospital scans, because it disappears from the body within days.",
+    "The same red giant stars make barium, strontium and lead by adding neutrons to iron one at a time, over thousands of years.",
+    "The barium in the green of some fireworks was built this slow way inside old stars."
+   ],
+   "perspectives": [],
+   "one_view": "Merrill's observation has been repeated in many stars and is accepted as direct evidence that stars build elements.",
+   "art": "A red giant star with a strip of its light spread into colours, and three dark lines on the strip circled and labelled technetium.",
+   "context": "This card gives the observation that showed stars are making new elements today."
+  },
+  {
+   "concept": "Where does gold come from? Colliding stars, and an argument that is not finished",
+   "status": "debated",
+   "definition": "Elements much heavier than iron, such as gold, platinum and uranium, form when nuclei are flooded with neutrons in a very short time. Where in the universe this happens most is still being worked out.",
+   "description": "Fusion stops at iron, and the slow adding of neutrons in red giants cannot reach gold or uranium. Those need a flood of neutrons within about a second. For sixty years the leading guess was exploding stars. Then, on 17 August 2017, detectors felt a ripple in space from two neutron stars colliding, some 13 crore light years away. A neutron star is the crushed core of a dead star, made almost wholly of neutrons. Telescopes everywhere turned to the spot, including the Giant Metrewave Radio Telescope near Pune. The fading glow matched what freshly made heavy elements should give. In 2019 a team picked out the lines of strontium in it. Estimates suggest that this one collision made several Earth-masses of gold.",
+   "examples": [
+    "All the gold people have ever mined would make a cube about 22 metres on each side.",
+    "Gold has only one lasting kind of atom, with 79 protons and 118 neutrons.",
+    "The uranium that heats the inside of the Earth, and powers reactors, was made in events of this kind before the Sun formed."
+   ],
+   "perspectives": [
+    {
+     "who": "Astronomers who studied the 2017 collision",
+     "explanation": "This was the first time anyone watched heavy elements being made. Collisions of neutron stars can account for much, perhaps most, of the gold and platinum in the universe."
+    },
+    {
+     "who": "Astronomers who model how galaxies fill up with elements",
+     "explanation": "Neutron stars take a long time to spiral together. Yet some of the very oldest stars already hold gold-like elements. So a faster source is also needed, such as a rare kind of exploding star. The shares of each are not settled."
+    }
+   ],
+   "art": "Two small bright balls spiralling together and a burst of glowing cloud, with a few yellow specks in the cloud labelled gold.",
+   "context": "This card tells how the 2017 collision of two neutron stars was observed, and what is still argued about the making of gold."
+  },
+  {
+   "concept": "A pattern in the amounts: even-numbered elements are commoner than their odd neighbours",
+   "status": "defined",
+   "definition": "The Oddo-Harkins rule says that an element with an even number of protons is more abundant than the elements just before and after it, which have odd numbers.",
+   "description": "The way the elements were made has left a fingerprint in how much of each there is. Line the elements up by their number of protons and plot their amounts. The line zigzags like the teeth of a saw. Carbon, with 6 protons, is commoner than boron with 5 or nitrogen with 7. Oxygen, with 8, is many thousands of times commoner than fluorine with 9. Giuseppe Oddo noticed this in 1914 and William Harkins in 1917. The reason lies in the nucleus. Protons hold more firmly in pairs. And stars build mostly by adding helium nuclei, which carry two protons each. Three elements break the trend by being extremely rare: lithium, beryllium and boron. Stars destroy them more easily than they make them.",
+   "examples": [
+    "The six commonest elements after hydrogen and helium are oxygen, carbon, neon, iron, nitrogen and silicon. Five of the six have even numbers of protons.",
+    "Most boron and beryllium is thought to form in open space, when fast particles called cosmic rays smash carbon and oxygen nuclei into pieces.",
+    "The lesson on the periodic table as a map has the gaps that Mendeleev left."
+   ],
+   "perspectives": [],
+   "one_view": "The saw-tooth pattern is measured in the Sun, in meteorites and in other stars, and its cause in the nucleus is agreed.",
+   "art": "A zigzag line graph of element amounts against proton number, with even-numbered points high and odd-numbered points low, and a deep dip at lithium, beryllium and boron.",
+   "context": "This card shows the saw-tooth pattern in the amounts of the elements and what it reveals about how they were made."
+  },
+  {
+   "concept": "The gas between the stars holds molecules, found by radio",
+   "status": "defined",
+   "definition": "The interstellar medium is the very thin gas and dust that lies between the stars. In its cold, dark clouds, atoms are joined into molecules.",
+   "description": "Astronomers once thought that the gaps between stars were empty, or held only single atoms. Starlight would break any molecule apart, they reasoned. Then radio telescopes opened a new window. A molecule tumbling in space gives out radio waves at exact wavelengths, different for every kind. In 1963 the pair of atoms called hydroxyl was found this way. In 1968 and 1969 came ammonia, water and formaldehyde. Today close to 300 kinds of molecules, and a growing number more, are known in space. Among them are alcohol, a simple sugar-like molecule, and balls of 60 carbon atoms. The clouds that hold them are about 260 degrees below zero Celsius and far thinner than air. 'Space' here means the region between the stars. Science has no final definition of what space itself is.",
+   "examples": [
+    "One gas cloud near the centre of our galaxy holds enough ethyl alcohol, spread unimaginably thin, to outweigh the Earth many times.",
+    "Harold Kroto was trying to copy the chemistry of carbon stars in a laboratory in 1985 when he, Robert Curl and Richard Smalley found the 60-atom carbon ball. It was detected in space in 2010.",
+    "The amino acid glycine was reported in a star-forming cloud in 2003. The claim was not confirmed. Glycine has since been found in comet dust."
+   ],
+   "perspectives": [],
+   "one_view": "The radio fingerprints of these molecules are matched against laboratory measurements, and the detections are accepted. How the molecules form is less settled, and the next card takes that up.",
+   "art": "A large radio dish pointed at a dark cloud among stars, with small drawings of a water molecule, an ammonia molecule and a carbon ball floating in the cloud.",
+   "context": "This card tells how molecules were found in the gas between the stars, and how many are now known."
+  },
+  {
+   "concept": "How do molecules form in such cold, thin gas? Dust grains, and a hundred-year puzzle",
+   "status": "idea",
+   "definition": "Interstellar dust is made of tiny solid grains of rock-like and carbon-rich material, each far smaller than the width of a hair, often coated with ice.",
+   "description": "In a cold cloud, two atoms may drift for years before they meet, and when they meet they usually bounce apart. So how does anything get built? The leading idea is that dust grains do the work. An atom lands on an icy grain and sticks. It wanders over the surface until it meets another. The grain takes up the spare energy, so the pair can stay together. Over thousands of years a grain gathers a coat of water ice, ammonia and methanol. In 1919 Mary Lea Heger, a student at Lick Observatory, noticed dark bands in starlight that no known atom or molecule explains. More than 500 such bands are now listed. Only a few have been matched, to the carbon ball with one electron missing.",
+   "examples": [
+    "In laboratories, scientists chill a metal plate to the cold of space, let gases freeze on it and shine ultraviolet light on the ice. Amino acids and other carbon molecules appear.",
+    "Takeshi Oka spent years searching for a molecule of three hydrogen atoms with a charge, which was predicted to start much of this chemistry. It was detected in interstellar clouds in 1996.",
+    "The lesson on reaction speed explains why two molecules usually need a push of energy before they will react. In space that push is scarce."
+   ],
+   "perspectives": [
+    {
+     "who": "Astrochemists who study icy grains",
+     "explanation": "Most larger molecules in space were assembled on grain surfaces and released when a young star heated the ice."
+    },
+    {
+     "who": "Astrochemists who study reactions in gas",
+     "explanation": "Some large molecules are now found in clouds too cold for ice to release anything. Reactions between charged and uncharged molecules in the gas must be doing more than was thought."
+    }
+   ],
+   "art": "A greatly enlarged dust grain with a coat of ice, and single atoms landing on it, sliding about and joining into small molecules.",
+   "context": "This card gives the main ideas for how molecules form in space, and the unexplained bands found by Mary Lea Heger."
+  },
+  {
+   "concept": "Stones from the sky carry carbon chemistry",
+   "status": "defined",
+   "definition": "A meteorite is a piece of rock or metal from space that has fallen to the ground. Some kinds, called carbonaceous, are rich in carbon and hold many carbon molecules.",
+   "description": "The chemistry of space can be held in the hand. In 1969 a meteorite broke up over the town of Murchison in Australia. Inside its black pieces, chemists found dozens of kinds of amino acids. Amino acids are the small molecules that living cells join into proteins. Most of the kinds in the stone are not used by any living being on Earth, which showed that they had not crept in after the fall. Because stones on the ground can pick up Earth's molecules, space agencies now fetch clean samples. Japan's Hayabusa2 brought back grains from the asteroid Ryugu in 2020, and an American craft returned samples from the asteroid Bennu in 2023. Both held amino acids, and Bennu's held all five of the bases used in DNA and RNA.",
+   "examples": [
+    "Some tiny grains inside the Murchison stone formed around other stars before the Sun existed. A study in 2020 dated some of them at 500 to 700 crore years.",
+    "In 2017 a carbon-rich meteorite fell at Mukundpura village near Jaipur and was studied by Indian laboratories.",
+    "The lesson on carbon the builder has a test of mirror-twin molecules. Some amino acids in meteorites show a slight excess of the left-handed twin, and nobody knows why."
+   ],
+   "perspectives": [
+    {
+     "who": "Scientists who think the young Earth was supplied from space",
+     "explanation": "Meteorites and comets rained carbon molecules and water onto the early Earth. The first living beings may have started from this ready-made stock."
+    },
+    {
+     "who": "Scientists who think the Earth made its own",
+     "explanation": "The same molecules form easily on a young planet, at hot vents and in pools. Finding them in meteorites shows the chemistry is common, and does not show that Earth needed the delivery."
+    },
+    {
+     "who": "A caution that both groups share",
+     "explanation": "Amino acids are not alive. Science has no agreed definition of life, and no sample from space has shown any sign of a living being."
+    }
+   ],
+   "art": "A black, crusted stone cut open to show pale specks inside, with a magnified circle showing small molecule drawings.",
+   "context": "This card describes the carbon molecules found in meteorites and in samples fetched from asteroids, and what they do and do not show."
+  },
+  {
+   "concept": "The Earth sorted itself, so the crust is not a fair sample",
+   "status": "defined",
+   "definition": "Differentiation is the sorting of a young, hot planet into layers. Dense iron sinks to the centre and lighter rocky material stays above.",
+   "description": "Now turn to our own planet. Analyse every rock on the surface and you would find the Earth is nearly half oxygen and over a quarter silicon. Only about 5 parts out of 100 would be iron. You would be badly wrong. When the Earth was young and largely molten, most of the iron sank to the centre. It took with it the elements that dissolve readily in iron. The Norwegian scientist Victor Goldschmidt sorted the elements in the 1920s by which company they keep: iron-loving, rock-loving, sulphur-loving and gas-loving. Gold and platinum are iron-loving. So nearly all of the Earth's gold is in the core, far beyond any mine. The crust we live on is a thin skin of the lighter material that stayed above.",
+   "examples": [
+    "Scientists think most of the Earth's gold is in the core, far beyond any mine.",
+    "Goldschmidt was of a Jewish family and was arrested in Norway in 1942. He escaped to Sweden and then Britain, and is remembered as a founder of the science of geochemistry.",
+    "The Class 4 lesson on the inside of the Earth has a bottle of layers to try."
+   ],
+   "perspectives": [
+    {
+     "who": "Most geochemists",
+     "explanation": "The gold and platinum we mine arrived after the core had formed, in a late shower of meteorites that added a thin top-up to the outer Earth."
+    },
+    {
+     "who": "Other geochemists",
+     "explanation": "Deep in the Earth, under great pressure, these metals are less iron-loving than they are in laboratory tests at the surface. Some may never have sunk. On this view less of a late top-up is needed."
+    }
+   ],
+   "art": "A cut-away Earth with a thin brown crust, a thick orange layer and a large grey-yellow core, with small gold specks drawn only in the core.",
+   "context": "This card explains why the rocks at the surface give a misleading picture of what the whole Earth is made of."
+  },
+  {
+   "concept": "The recipe of the whole Earth is read from meteorites and the Sun",
+   "status": "defined",
+   "definition": "A chondrite is a common kind of stony meteorite that was never melted and sorted. Its mix of elements is close to the mix from which the planets formed.",
+   "description": "If nobody can sample the core, how do we know what the whole Earth is made of? The answer comes from two places far from the Earth. The first is the Sun. Its light shows the proportions of its elements, and the Sun holds almost all the material of the solar system. The second is the chondrite meteorites. These stones are leftover building rubble that never became part of a planet, so they never melted and sorted. Apart from the gases, the proportions of elements in chondrites match those in the Sun closely. So the Earth, built from the same rubble, should have that recipe overall. By mass it comes to about 32 parts iron, 30 oxygen, 15 silicon and 14 magnesium in every 100.",
+   "examples": [
+    "Subtract the crust and the rocky layer below it from the whole-Earth recipe. What is left over is the core, mostly iron with some nickel.",
+    "Earthquake waves confirm that the core is as dense as iron under pressure. The lesson on the moving plates shows how.",
+    "The American chemist Frank Wigglesworth Clarke spent over thirty years, from the 1880s, analysing thousands of rocks to find the average make-up of the crust."
+   ],
+   "perspectives": [],
+   "one_view": "The match between the Sun and the chondrites is measured for dozens of elements. Which exact kind of chondrite the Earth was built from is still discussed by specialists.",
+   "art": "Three bar charts side by side labelled Sun, chondrite and Earth's crust: the first two alike, the third clearly different, with far less iron.",
+   "context": "This card says how scientists know the make-up of the whole Earth without reaching its core."
+  },
+  {
+   "concept": "Atoms that change at a steady rate are clocks, and a zircon holds two of them",
+   "status": "defined",
+   "definition": "A radioactive isotope is a kind of atom whose nucleus breaks down into another kind at a fixed rate. Its half-life is the time in which half of any sample changes.",
+   "description": "The lessons on atoms and on the nucleus explain isotopes: atoms of one element with different numbers of neutrons. Some are radioactive. Uranium-238 turns, step by step, into lead-206, with a half-life of some 447 crore years. Uranium-235 turns into lead-207, with a half-life of some 70 crore years. A mineral called zircon is the perfect holder. When a zircon crystal grows in hot rock, it takes in uranium and shuts out lead. So any lead found inside later was made there. Measure the uranium and the lead, and you can work out how long the crystal has existed. Because there are two kinds of uranium, each crystal carries two clocks. If both give the same age, the crystal has kept its record.",
+   "examples": [
+    "In the Two Clocks Test, a fast paper clock and a slow paper clock run for the same hidden number of rounds. You read that number from each.",
+    "If a crystal was heated later and lost some lead, the fast clock and the slow clock give different ages. The mismatch tells the scientist that the record was disturbed.",
+    "Clocks measure time, and they work very well. What time itself is has no agreed definition in science."
+   ],
+   "perspectives": [],
+   "one_view": "Half-lives are measured in laboratories and do not change with heat, pressure or chemistry. The dating method is checked by its two clocks and by other isotope pairs.",
+   "art": "A small glassy crystal cut open, with two sand timers drawn inside, one running fast and one slow, both showing the same hour on a clock face behind them.",
+   "context": "This card explains radioactive clocks and why a zircon crystal, with two kinds of uranium, can check its own answer."
+  },
+  {
+   "concept": "Why the Earth's age was read from a stone that fell from the sky",
+   "status": "defined",
+   "definition": "The Earth is some 455 crore years old. The figure comes from lead isotopes in meteorites that formed with the Earth and have stayed unchanged since.",
+   "description": "You might expect to date the Earth by finding its oldest rock. That cannot work. The Earth melts, crushes and remakes its rocks all the time, and nothing is left from the first days. The oldest whole rocks known, in northern Canada, are some 400 crore years old. The oldest single crystals are zircons from the Jack Hills in Australia, some 440 crore years old. In 2018 zircons of some 420 crore years, found in a granite of about 340 crore years, were reported from Kendujhar in Odisha, in eastern India. For the true starting date, scientists turned to iron meteorites, which formed with the planets and were never remade. Other lessons tell how Clair Patterson measured the lead in one such meteorite in 1956. His number has hardly changed since.",
+   "examples": [
+    "Patterson's date assumes that the Earth and the meteorites formed together from one batch of material. Lead from the deep sea floor fits the same line as the meteorites, which supports the assumption.",
+    "Rocks brought back from the Moon gave ages up to some 445 crore years, close to the same date.",
+    "For far younger things there are faster clocks. Carbon-14, with a half-life of 5,730 years, dates wood, cloth and bone."
+   ],
+   "perspectives": [],
+   "one_view": "Several isotope clocks in many meteorites give the same age within about one part in a hundred. No rival figure has scientific support.",
+   "art": "A lump of dark iron meteorite on a laboratory bench beside a globe of the Earth, joined by a dotted line marked 'same batch'.",
+   "context": "This card explains why Earth rocks cannot give the Earth's age and meteorites can."
+  },
+  {
+   "concept": "Moon rocks have the Earth's oxygen fingerprint, and that is a puzzle",
+   "status": "debated",
+   "definition": "Oxygen has three lasting isotopes. The exact proportions of the three differ from one body of the solar system to another, like a fingerprint.",
+   "description": "Between 1969 and 1972 astronauts brought back 382 kilograms of Moon rock. Mars rocks and most meteorites each have their own oxygen fingerprint. The Moon's is almost exactly the Earth's. The Moon is also poor in iron and very dry. In 1975 William Hartmann and Donald Davis proposed that a body the size of Mars struck the young Earth, and that the Moon gathered from the spray. That explains the missing iron. But in most computer models the Moon is built mainly from the body that struck, which should have had a different fingerprint. So scientists have proposed a faster-spinning Earth, a blow that turned both bodies into one cloud of hot vapour, or many smaller blows. None is settled.",
+   "examples": [
+    "India's Chandrayaan-1 was launched in 2008. By 2009 its instruments had found signs of water and of hydroxyl across the Moon's surface. This changed the picture of a completely dry Moon.",
+    "In August 2023 the Chandrayaan-3 rover measured sulphur in the soil near the Moon's south pole. It fired a laser at the ground and read the light that came back.",
+    "China's Chang'e missions returned new samples in 2020 and, from the far side, in 2024. Some of the 2020 rocks are some 200 crore years old, far younger than any lava from the earlier missions."
+   ],
+   "perspectives": [
+    {
+     "who": "William Hartmann, Donald Davis and Alastair Cameron, from 1975",
+     "explanation": "One giant impact explains the Moon's size, its lack of iron and the way the Earth and Moon turn."
+    },
+    {
+     "who": "Sarah Stewart and Simon Lock, 2018",
+     "explanation": "A harder blow turned the outer Earth and the impactor into a single spinning cloud of rock vapour. The Moon condensed inside it, which would give both the same fingerprint."
+    },
+    {
+     "who": "Raluca Rufu and colleagues, 2017",
+     "explanation": "A series of smaller impacts, each making a small moon that later merged, would average out the differences."
+    }
+   ],
+   "art": "The young Earth being struck by a smaller glowing body, with a ring of hot debris and a small Moon forming in the ring.",
+   "context": "This card tells what Moon samples and India's Moon missions found, and why the Moon's origin is still argued about."
+  },
+  {
+   "concept": "The sea's chemistry is a balance between what comes in and what goes out",
+   "status": "defined",
+   "definition": "A substance in the sea is in a steady state when the amount arriving each year equals the amount leaving. Its level then stays the same although the water is always changing.",
+   "description": "The Class 4 lesson shows how rivers carry salt to the sea and evaporation leaves it there. In 1899 the Irish scientist John Joly used that idea as a clock. He divided the salt in the sea by the salt that rivers bring each year and got an age of some 9 crore years for the oceans. It was far too young. His mistake was to assume that salt only goes in. Salt also leaves. Sea spray carries it to land. Drying lagoons bury it as rock salt. And in 1977 a diving craft found hot springs on the sea floor. Sea water sinks into the hot rock there, loses its magnesium and gains other elements, and returns. Over geological time the whole ocean passes through such rock again and again.",
+   "examples": [
+    "A sodium atom is estimated to spend several crore years in the sea, on average, before being buried. A calcium atom spends about ten lakh years, because shell-builders take calcium out quickly.",
+    "The proportions of the main salts are the same in every ocean, which shows that the sea is well mixed.",
+    "Thick beds of rock salt under Rajasthan and under the Himalayan foothills are the salt of seas that dried up long ago."
+   ],
+   "perspectives": [],
+   "one_view": "That the sea's salt is in near balance is shown by old sea-floor sediments. The exact size of each way out is still being measured.",
+   "art": "A sea in cross-section with arrows bringing salt in from a river, and arrows taking it out as spray, as a buried salt bed, and into a hot spring on the sea floor.",
+   "context": "This card explains why the sea's saltiness stays steady, and why an early attempt to date the ocean by its salt failed."
+  },
+  {
+   "concept": "The sea takes up carbon dioxide, and its chemistry shifts",
+   "status": "defined",
+   "definition": "Carbon dioxide dissolves in sea water and reacts with it to form a weak acid. This lowers the water's pH slightly, a change called ocean acidification.",
+   "description": "The sea and the air trade gases across the whole surface of the ocean. The sea holds about fifty times as much carbon as the air. Of the carbon dioxide that people's burning of fuel has added to the air, the sea has taken up about a quarter. That has slowed the heating of the climate. It has also changed the sea. Since about 1750 the average pH of surface water has fallen from about 8.2 to about 8.1. The sea is still on the basic side of neutral. But the pH scale counts in tens, so this small step means about 30 per cent more of the hydrogen ions that make water acidic. Beings who build shells from calcium carbonate have to work harder in such water.",
+   "examples": [
+    "The lesson on carbon and nitrogen has a test that shows carbon dioxide changing water.",
+    "Corals, oysters and tiny swimming snails called sea butterflies are among the shell-builders that scientists are watching. Some kinds cope better than others.",
+    "India measures the chemistry of the Arabian Sea and the Bay of Bengal from research ships and from floats that drift and report by satellite."
+   ],
+   "perspectives": [],
+   "one_view": "The fall in pH is measured directly at long-running ocean stations. How each kind of sea being will respond over many generations is an open question, listed below.",
+   "art": "A cross-section of sea surface with carbon dioxide molecules crossing from air to water, a pH strip showing 8.2 and 8.1, and a small spiral-shelled snail swimming.",
+   "context": "This card explains what happens to sea water as it takes up carbon dioxide, with the measured numbers and without alarm."
+  },
+  {
+   "concept": "The air is chemistry in motion: argon from rocks, and a cleaner that lasts one second",
+   "status": "defined",
+   "definition": "The gases of the air are made, used and replaced all the time. The amount of each depends on how fast it is made and how fast it is removed.",
+   "description": "The Class 4 lesson gives the recipe of air. Here is where two of its ingredients come from. Almost 1 part out of 100 of the air is argon. Nearly all of that argon was made inside rocks by the slow breakdown of a radioactive kind of potassium. It leaked out over the whole age of the Earth. So you are breathing a product of radioactivity, and it is harmless. The second ingredient is the rarest and busiest. Sunlight and water vapour make a fragment called the hydroxyl radical, one oxygen atom joined to one hydrogen. Each one lasts about a second before it reacts. Hydroxyl attacks methane, carbon monoxide and many pollutants, and starts their removal. Without it these gases would build up.",
+   "examples": [
+    "Among every ten lakh crore molecules of air there is, on average, less than one hydroxyl radical. Yet together they remove some 50 crore tonnes of methane each year.",
+    "The ozone layer high in the air is made and broken by sunlight in a cycle that Sydney Chapman worked out in 1930.",
+    "Helium made in rocks also leaks into the air, but helium atoms are so light that they escape to space. That is why helium is scarce and argon is not."
+   ],
+   "perspectives": [],
+   "one_view": "The sources of argon and the role of hydroxyl are measured and agreed. How hydroxyl levels are changing is harder to measure and is still studied.",
+   "art": "A slice of rock with small arrows of argon rising from it into the sky, and high above, a tiny two-atom fragment bumping into a methane molecule.",
+   "context": "This card shows two surprising parts of the air's chemistry: argon that leaked from rocks, and the short-lived cleaner called hydroxyl."
+  },
+  {
+   "concept": "Reading the chemistry of other worlds from far away, and getting it wrong",
+   "status": "debated",
+   "definition": "Remote sensing of a planet means working out what its air or surface is made of from the light or radio waves that reach us, without touching it.",
+   "description": "Everything in this lesson about stars and clouds was learned from far away. The method is powerful, and it can mislead. In 2020 a team led by Jane Greaves reported the radio fingerprint of phosphine in the clouds of Venus. On Earth, phosphine is made mainly by microbes and by factories, so the news travelled fast. Other scientists re-examined the same data. Some found a much weaker signal. Some found none. Some said the feature fitted sulphur dioxide, a common gas on Venus. On Mars, the Curiosity rover has measured small puffs of methane at ground level. A European craft in orbit, with more sensitive instruments, finds none in the air above. Each case is still open. Each shows science checking a striking claim.",
+   "examples": [
+    "A single faint dip in a wiggly line can appear or vanish depending on how the background wiggles are removed. That was the centre of the Venus argument.",
+    "The lesson on life beyond Earth asks how sure a sign must be before anyone should believe it.",
+    "The surest way to settle such a question is to go there. Several spacecraft to Venus are being prepared in the United States, Europe and India."
+   ],
+   "perspectives": [
+    {
+     "who": "Jane Greaves and her team",
+     "explanation": "After reworking the data they say they still find phosphine, at a lower level than first reported, and they point to later observations with another telescope."
+    },
+    {
+     "who": "Critics such as Geronimo Villanueva and colleagues",
+     "explanation": "With the same data handled differently, no phosphine signal remains. A claim this large needs a detection that every method of analysis shows."
+    }
+   ],
+   "art": "A radio dish aimed at a pale cloudy planet, and beside it a wiggly graph with one small dip circled and a question mark.",
+   "context": "This card gives two recent disputed claims about the chemistry of Venus and Mars, to show how remote readings are tested."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "Radioactive potassium inside your own body gives off a few thousand tiny bursts of energy every second, and always has.",
+   "evidence": "About one potassium atom in 8,500 is the radioactive kind, potassium-40, with a half-life of some 125 crore years. Potassium is in every living cell. Sensitive counters detect its rays from any person, any banana and any coconut. This natural level has been part of living bodies for as long as there have been bodies."
+  },
+  {
+   "text": "Rare isotopes made by cosmic rays can date ice, mud and bare rock.",
+   "evidence": "Devendra Lal, who was born in Varanasi, worked out from the 1950s how fast cosmic rays make isotopes such as beryllium-10 in the air and in rock surfaces. Counting these atoms now tells scientists how long a boulder has lain uncovered or how fast mud built up on the sea floor."
+  },
+  {
+   "text": "Lead from human activity was once in the air, the sea and people's bodies everywhere, and fell when leaded petrol was banned.",
+   "evidence": "Clair Patterson had to build an ultra-clean laboratory to measure meteorite lead, because ordinary dust carried so much. He then measured lead in sea water and polar snow and traced it to petrol. Countries banned leaded petrol one by one, India in 2000, and lead in people's blood fell sharply afterwards."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "The oldest stars hold about three times less lithium than the theory of the first minutes predicts, so something in the theory or in the stars is missing.",
+   "who": "Astronomers since the measurements of François and Monique Spite in 1982",
+   "for": "The same theory predicts hydrogen, helium and heavy hydrogen correctly. For lithium the prediction and the measurement have disagreed for forty years, with small errors on both.",
+   "against": "Old stars may slowly mix lithium down into hotter layers where it is destroyed, so that what we see is less than what they began with. Models of that mixing can close much of the gap but need careful tuning.",
+   "status": "debated",
+   "context": "This is called the lithium problem. It is a real, unsolved mismatch inside one of the best-tested theories in science."
+  },
+  {
+   "claim": "Earth's water was brought by comets.",
+   "who": "Many planetary scientists from the 1980s to the 2010s",
+   "for": "The young Earth formed close to the Sun, where it was too hot for ice. Comets are full of ice and must have struck the Earth.",
+   "against": "Water has a fingerprint: the share of its hydrogen that is the heavy kind. The Rosetta craft found in 2014 that one comet's water had about three times the Earth's share. Carbon-rich asteroids match the Earth better. In 2020 Laurette Piani's team showed that the dry-looking meteorites most like the Earth's building blocks hold enough hydrogen to have supplied the oceans.",
+   "status": "minority",
+   "context": "The comet idea is in many books. The evidence has moved towards asteroids and the Earth's own building material."
+  },
+  {
+   "claim": "Life's building blocks came from space, so life itself began in space and was carried here.",
+   "who": "Supporters of 'panspermia', including Fred Hoyle and Chandra Wickramasinghe from the 1970s",
+   "for": "Amino acids and the bases of DNA are found in meteorites and asteroid samples. Some microbes survive for a time in space conditions.",
+   "against": "Building blocks are not living beings. No meteorite or returned sample has held a cell. And moving the beginning to another place does not explain how it happened.",
+   "status": "minority",
+   "context": "This is here because it is often confused with the well-supported finding that carbon molecules are common in space."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "The iron in a spoon was made in a star, gathered into a planet, dug from a hill and shaped in a factory. How old is the spoon?",
+   "kind": "deep",
+   "hint": "Ask 'old since what?' for each answer you could give."
+  },
+  {
+   "q": "We know the Earth's age only from stones that are not from the Earth. What does that say about trying to understand a thing by studying only that thing?",
+   "kind": "deep",
+   "hint": "Think of a fact about yourself that you could learn only from someone or something else."
+  },
+  {
+   "q": "Every atom in your body, apart from hydrogen, was made in a star that no longer exists. Does that make you part of those stars, or them part of you, or neither?",
+   "kind": "big",
+   "hint": "Think about what stays the same when a thing is taken apart and its pieces are used again."
+  },
+  {
+   "q": "Two clocks that agree give an age scientists trust. Why should agreement between two measurements count as evidence that both are right? Could both be wrong together?",
+   "kind": "deep",
+   "hint": "Imagine what would have to go wrong for two different clocks to be wrong by exactly the same amount."
+  },
+  {
+   "q": "Margaret Burbidge led the paper that explained where the elements come from, and the prize went to one of her co-authors. Who decides who made a discovery?",
+   "kind": "big",
+   "hint": "List everyone who must do something before a discovery counts as made. Then see who gets named."
+  },
+  {
+   "q": "Amino acids form in cold space with no living being to make them. Where, then, is the line between chemistry and life?",
+   "kind": "deep",
+   "hint": "Try to name one thing a living cell does that a loose amino acid does not. Then ask if that one thing could come by small steps."
+  },
+  {
+   "q": "The sea has stayed about equally salty for hundreds of crores of years while every drop in it was replaced many times. Is it the same sea?",
+   "kind": "deep",
+   "hint": "Think of a flame, a river or your own body, which also keep their form while their material changes."
+  },
+  {
+   "q": "A faint dip in a graph was read by some as a sign of living beings on Venus and by others as nothing. How sure should scientists be before they tell the world?",
+   "kind": "big",
+   "hint": "Weigh the harm of announcing something false against the harm of keeping quiet about something true."
+  },
+  {
+   "q": "Nearly all the Earth's gold is in the core, where nobody will ever reach it. Does that change what gold is worth?",
+   "kind": "big",
+   "hint": "Ask what makes a thing valuable: how much of it exists, or how much of it people can get."
+  }
+ ],
+ "story": {
+  "title": "How Old Is the Bangle?",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in Coimbatore, Tamil Nadu. Amudha, Rahmath, Vennila and Amudha's grandmother are imagined. What is real: the Kolar gold mines in Karnataka were worked for more than a century and closed in 2001, the rock there that held the gold is more than 250 crore years old, gold has only one lasting kind of atom and so carries no decay clock, zircon crystals can be dated by their uranium and lead, and gold is thought to be made in the collisions of neutron stars and in rare exploding stars.",
+  "text": [
+   "The bangle lay on a square of red cloth on Rahmath's workbench. It was thin and plain, and one side was worn almost flat.",
+   "Amudha, who was nine, had carried it to the shop in both hands. Her grandmother wanted it made a little bigger, because Amudha's wrist had grown.",
+   "Rahmath had been a goldsmith for twenty-six years. She turned the bangle under her lamp. 'Old work,' she said. 'See how the join is hammered and not soldered.'",
+   "'How old?' asked Amudha.",
+   "'Your grandmother can tell you better than I can.'",
+   "'She says three weddings old. Hers, my mother's, and before hers, her own mother's.'",
+   "'Then about eighty years,' said Rahmath. 'But only as a bangle. Your great-grandmother's goldsmith did not dig this gold. He melted something older. A chain, perhaps, or coins. Gold is never thrown away. Some of the gold in this shop has been a hundred different ornaments.'",
+   "Amudha's cousin Vennila was waiting by the door with her scooter helmet. She was a geology student, home for Pongal. 'And before it was any ornament,' she said, 'it was in a rock. A lot of old South Indian gold came from Kolar. People mined there for more than a hundred years. The rock that held the gold is more than two hundred and fifty crore years old.'",
+   "Amudha tried to hold that number and could not. 'How can anybody know a rock's birthday?'",
+   "'The rock has tiny hard crystals called zircons. When a zircon forms, it lets uranium atoms in and keeps lead atoms out. Then, very slowly, the uranium turns into lead. Half of it changes in about four hundred and fifty crore years. So you count the uranium and count the lead. The more lead, the longer the crystal has been shut.'",
+   "'Like sand in a timer,' said Amudha.",
+   "'A timer that started itself when the crystal closed. And it has two kinds of uranium, one slow and one faster. Two timers in one crystal. If they agree, you believe them.'",
+   "'Then do that to the gold,' said Amudha. 'Count the gold's timer.'",
+   "Vennila shook her head. 'That is the strange part. Gold has no timer. Every gold atom is the lasting kind. It does not turn into anything. You can date the rock around the gold. You cannot date the gold.'",
+   "Rahmath had stopped working to listen. 'So the stone knows its age and the gold does not?'",
+   "'The gold is older than the stone,' said Vennila. 'It is older than the Earth. Gold atoms are made when two dead stars crash together, or when a rare kind of star explodes. That happened before the Sun was born. Then the gold drifted in a cloud for nobody knows how long. Then it was part of the young Earth. Then it was in a rock at Kolar. Then a chain. Then this.'",
+   "Amudha looked at the thin bangle. 'So is it eighty years old, or more than two hundred and fifty crore, or older than the Sun?'",
+   "'Yes,' said Vennila.",
+   "'That is not an answer.'",
+   "'It is three answers. Each one is counted from a different beginning. From the day a goldsmith closed the circle. From the day a rock closed round the gold. From the day the atoms were made. When you ask how old something is, you have to say: since what?'",
+   "Rahmath laughed. 'When a customer asks me how old a jewel is, I look at the workmanship. I never thought I was choosing a beginning.' She picked up her small hammer. 'I am about to give it a new one. After today, will it be one day old?'",
+   "Amudha thought about her grandmother, who would say the bangle was still three weddings old, whatever was done to it, and would be four weddings old one day.",
+   "'Paatti counts from the first wedding,' she said. 'She would say you are only mending it.'",
+   "'And the atoms would say none of this has happened to them at all,' said Vennila. 'They have not changed since before there was a Sun.'",
+   "Rahmath set the bangle on the iron ring and tapped once, gently. 'Four clocks, then, for one small bangle. Which one is ticking right now?'",
+   "Nobody in the shop could say."
+  ],
+  "epiphany": "The bangle had several true ages, each counted from a different beginning: the making of the atoms, the closing of the rock, the first wedding, the goldsmith's join. A clock in a rock measures the time since something was shut in. So 'how old?' always carries a second question: since what?",
+  "ask": [
+   "Amudha's grandmother counts the bangle's age in weddings and Vennila counts in crores of years. Is one of them more right?",
+   "The gold has no timer inside, but the zircon beside it does. What would have to be true of a thing for it to carry its own clock?",
+   "If the bangle is melted and made into a ring, which of its ages start again and which carry on?",
+   "How old are you, counted from three different beginnings?"
+  ],
+  "art": [
+   "A thin worn gold bangle on a square of red cloth on a goldsmith's workbench under a lamp.",
+   "A young woman drawing a small crystal with two sand timers inside it on a scrap of paper, while a girl watches.",
+   "A row of four small pictures joined by arrows: two stars colliding, a rock with a gold streak, a chain, and a bangle.",
+   "A goldsmith's hand holding a small hammer above a bangle on an iron ring."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "In the 1860s the most respected estimate of the Earth's age came from the physicist William Thomson, later Lord Kelvin. He treated the Earth as a hot ball cooling in space and worked out how long it would take to reach its present state. His answer was between two crore and forty crore years, and he later favoured the lower end. It was careful physics, and it fitted the heat that miners feel deep underground. Geologists and Charles Darwin felt it was too short, but could not fault the sums. In 1896 Henri Becquerel discovered radioactivity, and in 1898 Marie Curie and Pierre Curie found new radioactive elements. In 1903 Pierre Curie showed that radium gives out heat all the time. Radioactive atoms in rock are a source of heat that Kelvin had not known about. They are also clocks. In 1907 Bertram Boltwood measured the uranium and lead in minerals and got ages of up to 220 crore years. The young English geologist Arthur Holmes spent his working life, from 1911, refining the method against much doubt. In the 1930s Alfred Nier learned to measure the separate isotopes of lead. In 1956 Clair Patterson, using meteorites, reached some 455 crore years.",
+  "who": "William Thomson (Lord Kelvin), Henri Becquerel, Marie Curie, Pierre Curie, Bertram Boltwood, Arthur Holmes, Alfred Nier, Clair Patterson",
+  "when": "1862 to 1956",
+  "wrong_idea": "People believed, on Kelvin's authority, that the Earth was at most a few tens of crores of years old. It was believable because the cooling sums were correct for what was then known, and nobody knew that rocks make their own heat."
+ },
+ "roots": {
+  "context": "You have read hidden time from two paper clocks and learned that the Earth's age was found in a stone from the sky. Now we ask what that tells us about where anything, and anyone, comes from.",
+  "deep_truth": {
+   "truth": "In the Two Clocks Test, the fast clock and the slow clock should give about the same number of rounds when nobody has touched the box. When some pieces are taken away in secret, the two clocks should disagree, and you know the record is spoiled. The Earth has melted and remade nearly all its first rocks, so their clocks were reset. The planet's age was read from a meteorite, a piece of the same batch that stayed untouched. So the Earth's own beginning could be learned only from something that is not the Earth.",
+   "habit": "We treat 'the Earth' and 'space' as two separate places with two separate sciences. That split makes it seem that a planet can be understood from inside. The dating of the Earth shows that the ground and the sky are one batch of material with one history.",
+   "evidence": "In the test, the undisturbed box should give matching answers from both clocks and the disturbed box should not. In the same way, Earth rocks give many ages, and only undisturbed meteorites give one."
+  },
+  "three": {
+   "who_am_i": "The hydrogen in your body dates from the first minutes of the universe. Your carbon and oxygen were built in stars, and the iron in your blood in the last days of large ones. Learning where the elements were made, you find that your body's history did not begin at your birth, or even with the Earth.",
+   "what_is_life": "The small molecules that living cells use form in cold clouds between the stars and ride in meteorites. So the chemistry that living beings are made of is not special to one planet. What turns that chemistry into a living being is still unknown, and science has no agreed definition of life.",
+   "what_is_this_world": "The Earth is a small gathering of the universe's rarer elements, sorted into core, rock, sea and air. Its age, its recipe and its water were each worked out from the sky. The world under your feet and the sky over your head are one material, with one story."
+  },
+  "thread": "The lesson began with a spoon and ended in the first minutes of the universe. Along the way, each question about the Earth had to be answered from outside the Earth. Its recipe came from the Sun and from meteorites. Its age came from a meteorite. Its gold came from colliding stars. The same holds for a person. To say where the atoms of one body came from, you have to tell the history of stars. This is a plain finding of chemistry. It also loosens the feeling that 'here' and 'out there' are two different kinds of place.",
+  "teachings": [
+   {
+    "source": "Chandogya Upanishad, chapter 6, the teaching of Uddalaka to his son Shvetaketu",
+    "teaching": "Uddalaka says that by knowing one lump of clay, everything made of clay is known. The pot, the plate and the toy are names and shapes. What is real in all of them is the clay.",
+    "link": "The lesson's science shows one material, made in stars, taking the shapes of rock, sea, air and bodies. Uddalaka goes further than chemistry does. He says the one reality behind all shapes is also the self of the listener."
+   },
+   {
+    "source": "Rig Veda, book 10, hymn 129, the Hymn of Creation",
+    "teaching": "The hymn asks where this creation came from. It says that the gods came later than the beginning, so who can truly know? It ends by saying that perhaps the one who looks down from the highest heaven knows, or perhaps even that one does not.",
+    "link": "The hymn is honest about the limits of knowing beginnings. The lesson's science has pushed some of those limits back, to the first minutes. Before that, and for the lithium puzzle, scientists say 'we do not know' in the same spirit."
+   },
+   {
+    "source": "Carl Sagan, 'Cosmos', 1980",
+    "teaching": "Sagan wrote that the nitrogen in our DNA, the calcium in our teeth and the iron in our blood were made inside collapsing stars. He said we are made of star-stuff.",
+    "link": "This is the lesson's central finding said in one line. It rests on the 1957 paper led by Margaret Burbidge."
+   }
+  ],
+  "science": [
+   {
+    "text": "The elements heavier than helium were built inside stars and in the violent deaths and collisions of stars. Margaret Burbidge, Geoffrey Burbidge, William Fowler and Fred Hoyle set this out in 1957.",
+    "status": "settled"
+   },
+   {
+    "text": "The carbon molecules that living beings are built from form readily in space. Whether the young Earth needed them delivered is not known.",
+    "status": "debated"
+   }
+  ],
+  "other_view": {
+   "who": "Physicalist scientists and philosophers",
+   "view": "They accept every fact in this lesson and draw no further meaning from it. That your atoms were made in stars is true of a stone and a spoon as well. On this view it is a fact about material, interesting and beautiful, and it says nothing about who you are. What a person is depends on how the atoms are arranged now, and not on where they have been."
+  },
+  "practice": {
+   "title": "Three ages of one hand",
+   "mins": 3,
+   "say": "Ask your child to hold out one hand and look at it quietly. Say: this hand is as old as you are. Wait for one slow breath. Say: the water in this hand has been rain, river and sea for hundreds of crores of years. Wait for one breath. Say: the carbon in this hand was made in a star before the Sun was born. Wait for one breath. Then ask: which of the three is the age of your hand?",
+   "kid": "Hold out one hand and look at it. It is as old as you are. Take one slow breath. The water in it has been rain and sea for hundreds of crores of years. Take one breath. The carbon in it was made in a star. Take one breath. Which one is the age of your hand?"
+  },
+  "ask": [
+   "If a fact about the Earth could be learned only from the sky, is there something about you that can be learned only from outside you?",
+   "When a thing has many true ages, what decides which one we use?",
+   "What changes, and what does not change, when star material becomes a rock, then a bangle, then part of a person's body?"
+  ],
+  "art": "A child looking at their open hand, with faint pictures above it of a raindrop, a river and a star."
+ },
+ "open_questions": [
+  {
+   "q": "Where is most of the universe's gold and platinum made?",
+   "why_open": "One collision of neutron stars has been watched making heavy elements. Very old stars that already hold such elements suggest a second, faster source. The share from each is not yet known."
+  },
+  {
+   "q": "Why do the oldest stars have about a third of the lithium that theory predicts?",
+   "why_open": "Either stars destroy lithium in ways the models miss, or something in the physics of the first minutes is incomplete. Forty years of work have not settled which."
+  },
+  {
+   "q": "What molecules cause the hundreds of unexplained dark bands in starlight?",
+   "why_open": "Mary Lea Heger first saw them in 1919. Only a few bands have been matched, to a charged ball of 60 carbon atoms. The carriers of the rest are unknown, though large carbon molecules are suspected."
+  },
+  {
+   "q": "How did the Moon come to have the same oxygen fingerprint as the Earth?",
+   "why_open": "A giant impact explains much, but the standard version predicts a different fingerprint. Several revised versions fit the data, and nothing yet tells them apart."
+  },
+  {
+   "q": "What is the unseen 95 per cent of the universe made of?",
+   "why_open": "The pull of gravity on galaxies and the way the universe expands point to forms of matter and energy that do not show up as atoms. Nobody has caught a particle of either, and some scientists think the law of gravity needs changing."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "The Class 4 lesson gives the recipes of air, sea water and soil and the saltier plate. This lesson starts past it, with where the ingredients came from and how the balance is kept.",
+   "The lessons on atoms, the nucleus, stars and galaxies, the birth of the solar system and rocks already teach isotopes, half-life, the lives of stars, Clair Patterson's measurement and starlight lines. Each is pointed to in one line. Saha, Payne and Chandrasekhar appear in one line each.",
+   "Credit is given where the usual story leaves people out: Ralph Alpher, Margaret Burbidge, Alastair Cameron, Mary Lea Heger, Victor Goldschmidt, Devendra Lal."
+  ],
+  "science": [
+   "E. M. Burbidge, G. R. Burbidge, W. A. Fowler and F. Hoyle, 'Synthesis of the Elements in Stars', Reviews of Modern Physics, 1957.",
+   "C. Patterson, 'Age of meteorites and the earth', Geochimica et Cosmochimica Acta, 1956.",
+   "P. W. Merrill, 'Technetium in the stars', Science, 1952.",
+   "D. Watson and others, 'Identification of strontium in the merger of two neutron stars', Nature, 2019.",
+   "B. A. McGuire, 'Census of interstellar, circumstellar, extragalactic, protoplanetary disk and exoplanetary molecules', Astrophysical Journal Supplement, 2022.",
+   "P. R. Heck and others, 'Lifetimes of interstellar dust from cosmic ray exposure ages of presolar silicon carbide', Proceedings of the National Academy of Sciences, 2020.",
+   "L. Piani and others, 'Earth's water may have been inherited from material similar to enstatite chondrite meteorites', Science, 2020.",
+   "S. J. Lock and others, 'The origin of the Moon within a terrestrial synestia', Journal of Geophysical Research: Planets, 2018.",
+   "Indian Space Research Organisation, results of Chandrayaan-1 (2009) and of the Chandrayaan-3 rover's laser instrument (2023).",
+   "J. S. Greaves and others, 'Phosphine gas in the cloud decks of Venus', Nature Astronomy, 2020, and the published replies.",
+   "Cherry Lewis, 'The Dating Game: One Man's Search for the Age of the Earth', 2000."
+  ]
+ },
+ "playtest": {
+  "note": "Deep part only, written on paper and never tried at home. Main investigation, The Two Clocks Test: 40 red and 40 blue squares of thin card, each about 2 centimetres wide and marked with a dot on one side, a shoebox with a lid, and two cups. Half of the floor of the box is shaded with a sketch pen. One round is: put all unchanged squares in the box, close the lid, shake ten times, open. A red square has changed if it lies dot up. A blue square has changed only if it lies dot up and on the shaded half. Changed squares go into the cup of their colour and stay there. So about half of the red squares change each round and about a quarter of the blue ones. A helper runs a secret number of rounds, between 2 and 5, out of the child's sight. The child counts unchanged and changed squares of each colour, and reads the number of rounds from a table: the fraction of red left is about one half, one quarter, one eighth, one sixteenth and one thirty-second after 1 to 5 rounds, and the fraction of blue left is about 0.75, 0.56, 0.42, 0.32 and 0.24. Expected pattern: the two colours point to the same number of rounds, within one. In a second run the helper secretly throws away some changed red squares, and the two colours should then disagree. Weakness: with 40 squares, chance scatter is large and a reading can be one round off, card squares may not flip freely unless the box is roomy, and the idea is close to the Dice Clock Test in the lesson on the family tree of life and the half-life model in the lesson on atoms. The new parts are the second clock and the disturbed box. Backup: coins for the fast clock and pairs of coins for the slow clock, where a pair changes only if both show tails. Small card squares are kept away from children under five. The routine helper must not reuse the saltier plate, the bottle of sea, layers in a bottle, the dotted-bean half-life model, Read the Starlight, the Dice Clock Test, the Sour Air test, the Tumbler Ice Core or the kitchen's star family, which other lessons already have. Nothing in this lesson is mixed, heated, tasted or sniffed. Fact check pass 1, 13 Dec 2026: 10 items checked. Fine 6 (half-lives, the 2017 neutron star collision and strontium, Bennu bases, Odisha zircons, Chandrayaan-3 sulphur, pH change by sum). Corrected 1 (Curie heat of radium dated 1903). Softened 3 (about 300 molecules, dozens of amino acids in Murchison, gold in the core). Still unverified 2 (Kolar age, Mukundpura). Second fact check (13 Dec 2026): 2 confirmed, 0 corrected, 1 softened, 1 left.",
+  "main_investigation": "The Two Clocks Test: can a fast clock and a slow clock tell the same hidden time?",
+  "verify": [
+   "The Chandogya Upanishad clay teaching and the Rig Veda hymn of creation (book 10, hymn 129), as paraphrases: a reader of those texts to confirm."
+  ],
+  "flashcard_words": [
+   "element",
+   "abundance",
+   "hydrogen",
+   "helium",
+   "nucleus",
+   "proton",
+   "neutron",
+   "fusion",
+   "red giant",
+   "technetium",
+   "neutron star",
+   "cosmic ray",
+   "interstellar medium",
+   "molecule",
+   "radio telescope",
+   "dust grain",
+   "meteorite",
+   "carbonaceous",
+   "amino acid",
+   "asteroid",
+   "differentiation",
+   "core",
+   "crust",
+   "geochemistry",
+   "chondrite",
+   "isotope",
+   "radioactive",
+   "half-life",
+   "zircon",
+   "oxygen fingerprint",
+   "steady state",
+   "hot spring on the sea floor",
+   "pH",
+   "ocean acidification",
+   "argon",
+   "hydroxyl radical",
+   "ozone",
+   "remote sensing",
+   "phosphine"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Orbit",
+   "meaning": "The curved path of something that circles a planet or star.",
+   "example": "The Moon is in orbit round the Earth.",
+   "art": "The Moon circling the Earth."
+  },
+  {
+   "term": "Galaxy",
+   "meaning": "A huge group of stars, gas and dust held together by gravity.",
+   "example": "Our Sun is one star in the Milky Way galaxy.",
+   "art": "A spiral of stars."
+  },
+  {
+   "term": "Spectrum",
+   "meaning": "The rainbow of colours that light spreads into, with dark or bright lines that tell what made it.",
+   "example": "A star's spectrum shows which elements it holds.",
+   "art": "A rainbow strip with dark lines."
+  },
+  {
+   "term": "Evaporation",
+   "meaning": "Water turning into a gas and leaving a surface.",
+   "example": "When sea water evaporates, its salt stays behind.",
+   "art": "A shallow dish of salty water drying in the sun."
+  },
+  {
+   "term": "Electron",
+   "meaning": "A tiny particle with a negative charge that moves around the nucleus of an atom.",
+   "example": "An atom with one electron is hydrogen.",
+   "art": "A nucleus with a small dot circling it."
+  },
+  {
+   "term": "Gravity",
+   "meaning": "The pull that things with mass have on each other. Newton said how it acts, and science still has no final explanation of why.",
+   "example": "Gravity holds the air round the Earth.",
+   "art": "An apple and the Earth with arrows."
+  },
+  {
+   "term": "Element",
+   "meaning": "One kind of atom, with its own number of protons, such as hydrogen, carbon or iron.",
+   "example": "The iron in a spoon is made of one element.",
+   "art": "Three different atoms drawn as labelled balls."
+  },
+  {
+   "term": "Abundance",
+   "meaning": "How much there is of something compared with the others.",
+   "example": "Hydrogen has the highest abundance in the universe.",
+   "art": "A bar chart with one very tall bar and many short ones."
+  },
+  {
+   "term": "Hydrogen",
+   "meaning": "The lightest element, with one proton, and the most common in the universe.",
+   "example": "The Sun is mostly hydrogen.",
+   "art": "A single proton with one electron."
+  },
+  {
+   "term": "Helium",
+   "meaning": "The second lightest element, with two protons. It is the second most common in the universe.",
+   "example": "A party balloon holds helium.",
+   "art": "A balloon floating beside the Sun."
+  },
+  {
+   "term": "Nucleus",
+   "meaning": "The tiny centre of an atom, made of protons and neutrons.",
+   "example": "Fusion joins two nuclei into one.",
+   "art": "A small dense centre with an empty cloud around it."
+  },
+  {
+   "term": "Proton",
+   "meaning": "A particle in a nucleus with a positive charge. The number of protons decides which element an atom is.",
+   "example": "Carbon has 6 protons.",
+   "art": "A nucleus with six marked protons."
+  },
+  {
+   "term": "Neutron",
+   "meaning": "A particle in a nucleus with no charge.",
+   "example": "Atoms of one element can have different numbers of neutrons.",
+   "art": "A nucleus with protons and grey neutrons."
+  },
+  {
+   "term": "Fusion",
+   "meaning": "The joining of light nuclei into heavier ones, which gives out energy.",
+   "example": "The Sun joins hydrogen into helium by fusion.",
+   "art": "Two small nuclei joining into a bigger one."
+  },
+  {
+   "term": "Red giant",
+   "meaning": "A very large old star that has swollen and cooled to a red colour.",
+   "example": "Technetium was found in red giant stars.",
+   "art": "A big red star beside a small yellow one."
+  },
+  {
+   "term": "Technetium",
+   "meaning": "An element with no lasting form, because every atom of it breaks down.",
+   "example": "Its lines in old red giants showed that new elements were still being made.",
+   "art": "A star with a lit line at one colour."
+  },
+  {
+   "term": "Neutron star",
+   "meaning": "The crushed core of a dead star, made almost wholly of neutrons.",
+   "example": "The 2017 collision of two neutron stars made heavy elements.",
+   "art": "Two small bright spheres spiralling together."
+  },
+  {
+   "term": "Cosmic ray",
+   "meaning": "A very fast particle from space that can smash atoms apart.",
+   "example": "Cosmic rays make beryllium-10 in rock surfaces.",
+   "art": "A fast particle hitting a nucleus."
+  },
+  {
+   "term": "Interstellar medium",
+   "meaning": "The very thin gas and dust between the stars.",
+   "example": "Cold clouds of it hold molecules.",
+   "art": "A dark cloud between bright stars."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "A tiny group of atoms joined together, too small to see.",
+   "example": "Water is a molecule of two hydrogen atoms and one oxygen atom.",
+   "art": "Three balls joined in a V."
+  },
+  {
+   "term": "Radio telescope",
+   "meaning": "A dish that listens for radio waves from space.",
+   "example": "Radio telescopes found molecules in clouds between stars.",
+   "art": "A large white dish pointing at the sky."
+  },
+  {
+   "term": "Dust grain",
+   "meaning": "A tiny solid speck of rock or carbon in space, often coated with ice.",
+   "example": "Atoms meet and join on the icy coat of a dust grain.",
+   "art": "A speck with a rough icy coat."
+  },
+  {
+   "term": "Meteorite",
+   "meaning": "A piece of rock or metal from space that has fallen to the ground.",
+   "example": "The Murchison meteorite fell in Australia in 1969.",
+   "art": "A dark stone on the ground."
+  },
+  {
+   "term": "Carbonaceous",
+   "meaning": "Rich in carbon.",
+   "example": "Carbonaceous meteorites hold many carbon molecules.",
+   "art": "A dark crumbly stone."
+  },
+  {
+   "term": "Amino acid",
+   "meaning": "A small molecule that living cells join into proteins.",
+   "example": "The Murchison stone held more than seventy kinds of amino acid.",
+   "art": "A short chain of balls with a special end."
+  },
+  {
+   "term": "Asteroid",
+   "meaning": "A small rocky world that circles the Sun.",
+   "example": "Samples from the asteroids Ryugu and Bennu were brought to Earth.",
+   "art": "A lumpy rock in space."
+  },
+  {
+   "term": "Differentiation",
+   "meaning": "The sorting of a young hot planet into layers, with dense iron sinking to the centre.",
+   "example": "Most of the Earth's gold sank into the core.",
+   "art": "A planet cut open to show layers."
+  },
+  {
+   "term": "Core",
+   "meaning": "The centre of a planet, which for the Earth is mostly iron.",
+   "example": "Nearly all the Earth's gold is in the core.",
+   "art": "A glowing ball at the centre of a planet."
+  },
+  {
+   "term": "Crust",
+   "meaning": "The thin outer skin of rock on which we live.",
+   "example": "The crust is only a thin skin of lighter material.",
+   "art": "A thin line at the edge of a circle."
+  },
+  {
+   "term": "Geochemistry",
+   "meaning": "The science of what the Earth is made of and how its chemicals move.",
+   "example": "Victor Goldschmidt is called a founder of geochemistry.",
+   "art": "A scientist with a rock and a table of elements."
+  },
+  {
+   "term": "Chondrite",
+   "meaning": "A common stony meteorite that was never melted and sorted.",
+   "example": "Its mix of elements is close to the mix the planets formed from.",
+   "art": "A rough stone with tiny round grains."
+  },
+  {
+   "term": "Isotope",
+   "meaning": "One of several kinds of atoms of the same element that differ in their number of neutrons.",
+   "example": "Uranium-238 and uranium-235 are isotopes of uranium.",
+   "art": "Two nuclei with the same protons and different neutrons."
+  },
+  {
+   "term": "Radioactive",
+   "meaning": "Breaking down into another kind of atom at a steady rate.",
+   "example": "Uranium is radioactive.",
+   "art": "A nucleus changing into another kind."
+  },
+  {
+   "term": "Half-life",
+   "meaning": "The time in which half of any sample of a radioactive atom changes.",
+   "example": "Carbon-14 has a half-life of 5,730 years.",
+   "art": "A bar halved again and again."
+  },
+  {
+   "term": "Zircon",
+   "meaning": "A hard mineral crystal that takes in uranium and shuts out lead when it forms.",
+   "example": "Zircons from Australia are some 440 crore years old.",
+   "art": "A tiny crystal under a magnifier."
+  },
+  {
+   "term": "Oxygen fingerprint",
+   "meaning": "The exact proportions of the three lasting kinds of oxygen in a rock, which differ between worlds.",
+   "example": "The Moon's oxygen fingerprint is almost the same as the Earth's.",
+   "art": "Three bars of different heights."
+  },
+  {
+   "term": "Steady state",
+   "meaning": "A level that stays the same because the amount coming in equals the amount going out.",
+   "example": "The saltiness of the sea stays steady while the water changes.",
+   "art": "A bucket with a tap and a drain."
+  },
+  {
+   "term": "Hot spring on the sea floor",
+   "meaning": "A place where sea water sinks into hot rock and comes back out changed.",
+   "example": "The whole ocean passes through such rock every few crore years.",
+   "art": "Hot water rising from a crack on the sea floor."
+  },
+  {
+   "term": "pH",
+   "meaning": "A number that tells how acidic or basic a liquid is.",
+   "example": "Sea water has a pH of about 8.1, a little on the basic side.",
+   "art": "A scale from 0 to 14."
+  },
+  {
+   "term": "Ocean acidification",
+   "meaning": "The fall in the pH of sea water as it takes up carbon dioxide.",
+   "example": "Shell-builders have to work harder in more acidic water.",
+   "art": "A shell dissolving in water."
+  },
+  {
+   "term": "Argon",
+   "meaning": "A gas that makes up about 1 part out of 100 of the air, mostly made by radioactive potassium in rocks.",
+   "example": "You breathe argon with every breath.",
+   "art": "A rock with a gas leaking out."
+  },
+  {
+   "term": "Hydroxyl radical",
+   "meaning": "A fragment of one oxygen and one hydrogen atom that lasts about a second and starts the removal of many gases.",
+   "example": "It removes methane from the air.",
+   "art": "A tiny fragment attacking a larger molecule."
+  },
+  {
+   "term": "Ozone",
+   "meaning": "A form of oxygen with three atoms that forms a thin layer high in the air.",
+   "example": "The ozone layer blocks much of the Sun's harmful ultraviolet light.",
+   "art": "A blue layer above the Earth."
+  },
+  {
+   "term": "Remote sensing",
+   "meaning": "Working out what something is made of from the light or radio waves that reach us.",
+   "example": "Astronomers know what stars are made of this way.",
+   "art": "A telescope looking at a distant planet."
+  },
+  {
+   "term": "Phosphine",
+   "meaning": "A gas of one phosphorus and three hydrogen atoms, made on Earth by microbes and factories.",
+   "example": "A 2020 report of phosphine on Venus is still argued about.",
+   "art": "A cloud with a question mark."
+  },
+  {
+   "term": "Energy",
+   "meaning": "The thing that physicists calculate and find stays the same when things change. Science has no final definition of what energy is.",
+   "example": "Fusion gives out energy as light and heat.",
+   "art": "The Sun with arrows of light."
+  },
+  {
+   "term": "Mass",
+   "meaning": "How much matter something holds. What matter finally is remains an open question in science.",
+   "example": "A star has a huge mass.",
+   "art": "A pan balance with a planet."
+  },
+  {
+   "term": "Space",
+   "meaning": "The region beyond the Earth's air and between the stars. Science has no final definition of what space is.",
+   "example": "Molecules float in the space between stars.",
+   "art": "A dark sky with stars."
+  },
+  {
+   "term": "Time",
+   "meaning": "What clocks measure. Science has no agreed definition of what time is.",
+   "example": "Radioactive clocks measure time very well.",
+   "art": "A clock face on a rock."
+  },
+  {
+   "term": "Life",
+   "meaning": "A word for living things. Science has no agreed definition of life, only working definitions.",
+   "example": "Amino acids form in space with no life to make them.",
+   "art": "A seedling beside a stone."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Two Clocks Test: can a fast clock and a slow clock tell the same hidden time?",
+   "mins": 50,
+   "days": 1,
+   "question": "Two clocks that run at different speeds are started together. Can both be read to give the same hidden length of time, and what happens when one of them is spoiled?",
+   "predict": "Before you read the clocks, guess. Will the fast clock and the slow clock give the same number of rounds? What will happen if someone secretly throws away some of the changed squares? Say why you think so.",
+   "fair_test": "The same box, the same 40 red squares and 40 blue squares and the same ten shakes are used in every round. The helper picks a secret number of rounds, between 2 and 5, and the reader does not know it. The reader counts, then reads the table, and only then is the real number told. Do the test at least four times, because with only 40 squares one reading can be a round out.",
+   "results_table": [
+    "Run",
+    "Unchanged red / changed red",
+    "Red clock reads (rounds)",
+    "Unchanged blue / changed blue",
+    "Blue clock reads (rounds)",
+    "Real number of rounds"
+   ],
+   "materials": [
+    {
+     "item": "thin card, cut into squares about 2 centimetres wide: 40 red squares and 40 blue squares, each with a dot on one side",
+     "qty": 80,
+     "buy": "b-card"
+    },
+    {
+     "item": "a shoebox with a lid, or a roomy tray",
+     "qty": 1
+    },
+    {
+     "item": "cups, one for red and one for blue",
+     "qty": 2
+    },
+    {
+     "item": "a sketch pen to shade half of the floor of the box",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a second person as helper",
+     "qty": 1
+    }
+   ],
+   "safety": "Keep the small card squares and any coins away from children under five. If anyone swallows one, call 112 first.",
+   "record": "For each run write the counts, the reading from each clock and the real number. In the second run say which clock was spoiled. Finish: I thought... I saw... because...",
+   "context": "This is the main hands-on test. You make two card clocks that run at different speeds. You read a hidden length of time from both and see what a spoiled clock does.",
+   "setup": [
+    {
+     "art": "A shoebox with half its floor shaded, and piles of red and blue squares.",
+     "caption": "1. Shade half of the floor of the box. Colour 40 squares red and 40 blue and put a dot on one side of each."
+    },
+    {
+     "art": "A box being shaken, then opened to show some squares dot up.",
+     "caption": "2. The helper puts all squares in the box, shuts the lid, shakes ten times and opens. Red squares with the dot up change. Blue squares change only if the dot is up and the square is on the shaded half. Changed squares go into the cup of their colour."
+    },
+    {
+     "art": "A child counting squares in two cups and a table beside her.",
+     "caption": "3. The reader counts the unchanged and changed squares of each colour and reads the number of rounds from the table."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e1s1",
+     "mins": 8,
+     "do": "Cut 40 red and 40 blue squares about 2 centimetres wide. Mark a dot on one side of each. Shade half of the floor of the box with the sketch pen. Put the two cups beside the box. Copy the table of what is left from the parent note.",
+     "say": "We will make two clocks. A red square changes if it lands dot up, so about half of them change each round. A blue square changes only if it lands dot up and on the shaded half, so about a quarter of them change. The fast clock uses up its squares faster.",
+     "kid": "Cut the red and blue squares. Put a dot on one side of each. Shade half of the box floor. Copy the table.",
+     "adult": false,
+     "parent": "The table of the fraction of squares left after 1, 2, 3, 4 and 5 rounds is as follows. Red: 1/2, 1/4, 1/8, 1/16, 1/32. Blue: about 0.75, 0.56, 0.42, 0.32, 0.24. This model works like radioactive atoms that change at a steady rate. If squares do not flip freely, use a bigger box or tray. Or toss them from a cupped hand onto a table with a shaded half drawn on paper. Backup with coins: use heads and tails for the fast clock. For the slow clock use pairs of coins, which change only if both are tails. The model shows chance and a steady rate. It does not show real atoms."
+    },
+    {
+     "id": "e1s2",
+     "mins": 3,
+     "do": "Ask for the prediction and the reason. Write both at the top of the results page.",
+     "say": "Do you think the fast clock and the slow clock will give the same answer? What would make them disagree? Why do you think so?",
+     "kid": "Guess whether the two clocks will agree. Write why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why would two different clocks agreeing be good evidence?",
+       "good": [
+        "If two clocks that run at different speeds both give the same answer, it is hard for both to be wrong in the same way.",
+        "They check each other."
+       ]
+      }
+     ],
+     "parent": "Do not say who is right. The squares will answer."
+    },
+    {
+     "id": "e1s3",
+     "mins": 15,
+     "do": "Run 1. The helper picks a secret number of rounds from 2 to 5 and runs them, out of the reader's sight. Then the reader counts the unchanged squares and the changed squares of each colour. For each colour, the reader divides the unchanged count by unchanged plus changed. Then the reader reads the rounds from the table and writes both readings. The helper then tells the real number.",
+     "say": "Count the squares left in the box and the squares in each cup. For each colour work out how much is left by dividing the unchanged count by unchanged plus changed. Then find the nearest row in the table.",
+     "kid": "Count unchanged and changed squares for red and for blue. Work out the fraction left. Read the rounds from the table.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do the red clock and the blue clock each say, and do they agree?",
+       "good": [
+        "They should agree within one round, because both clocks have been running for the same time.",
+        "If they differ by two or more, run it again."
+       ]
+      }
+     ],
+     "parent": "Use unchanged ÷ (unchanged + changed), not unchanged ÷ 40, because a real scientist does not know how many atoms there were at the start. With 40 squares the scatter is large. In computer runs of this model the two readings agreed within one round about 9 times in 10. If they differ by two or more, repeat the same number of rounds with fresh squares before you decide. Expect the red clock and the blue clock to point to about the same number, not exactly the same."
+    },
+    {
+     "id": "e1s4",
+     "mins": 12,
+     "do": "Run 2, the spoiled clock. The helper picks 4 or 5 rounds secretly. After the rounds, before the reader counts, the helper secretly throws away all the changed red squares from the red cup. The reader counts and reads both clocks as before.",
+     "say": "This time something has happened to one of the clocks. Read both and tell me if they agree.",
+     "kid": "Count and read both clocks again. Do they agree this time?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does it mean if the two clocks disagree?",
+       "good": [
+        "One of the clocks has been spoiled, so the record cannot be trusted.",
+        "The red clock reads far too young because its changed squares were lost."
+       ]
+      },
+      {
+       "q": "Which clock would you trust, and why?",
+       "good": [
+        "The one that can be checked against the other, and a third if there is one."
+       ]
+      }
+     ],
+     "parent": "In computer runs of this model the two readings differed by two rounds or more almost every time (about 99 in 100) once all the changed red squares were thrown away, because the red clock then reads far too young. If they still agree, check that every changed red square was removed, and run again with 5 rounds. Real zircon crystals work the same way. If a crystal is heated and loses some lead, the fast and slow uranium clocks give different ages. That tells the scientist that the record was disturbed."
+    },
+    {
+     "id": "e1s5",
+     "mins": 10,
+     "do": "Repeat run 1 two more times with new secret numbers. Fill in the table. Write the claim, the evidence and the reason. Then say what this test shows and what it does not show.",
+     "say": "What do you think now, what did you see, and why? What can this test not tell us about the real Earth?",
+     "kid": "Write: I thought... I saw... because... Then write one thing the test cannot show.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does the test not show?",
+       "good": [
+        "It does not show how old the Earth is. It only shows how two clocks can agree or disagree.",
+        "Real atoms change by their own rules and not by shaking a box."
+       ]
+      }
+     ],
+     "parent": "This test shows how two different clocks that agree give a result you can trust, and how a disagreement reveals that a record was spoiled. It cannot show the age of any real rock. The card clocks are an idea, and a real radioactive clock needs real measurements of uranium and lead."
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Two portraits: what the universe is made of and what the Earth is made of",
+   "mins": 30,
+   "days": 1,
+   "context": "This activity draws the recipe of the universe and the recipe of the Earth side by side. You see why the two lists differ.",
+   "materials": [
+    {
+     "item": "two sheets of squared paper with a 10 by 10 grid",
+     "qty": 1
+    },
+    {
+     "item": "colour pencils in about six colours",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and a ruler",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 30,
+     "what": "Colour the two 100-square portraits and compare."
+    }
+   ],
+   "record": "Two coloured grids with a key and one sentence that says how they differ.",
+   "setup": [
+    {
+     "art": "A grid with three colours, mostly one.",
+     "caption": "1. Colour the universe grid: 74 squares hydrogen, 24 squares helium and 2 squares for all the other elements."
+    },
+    {
+     "art": "A grid with five colours in several big blocks.",
+     "caption": "2. Colour the Earth grid: 32 squares iron, 30 oxygen, 15 silicon, 14 magnesium and 9 other."
+    },
+    {
+     "art": "Two grids side by side with a pencil.",
+     "caption": "3. Look at the two grids side by side and write one sentence."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 15,
+     "do": "Colour the first grid for the universe, by mass: 74 squares hydrogen, 24 squares helium and 2 squares of everything else together. Colour the second grid for the whole Earth by mass: 32 squares iron, 30 oxygen, 15 silicon, 14 magnesium and 9 everything else.",
+     "say": "Each grid has 100 squares and stands for 100 parts of mass. Colour them in the amounts given.",
+     "kid": "Colour the universe grid and the Earth grid. Make a key.",
+     "adult": false,
+     "parent": "These are rounded figures by mass. Counting atoms in the Sun gives about 92 hydrogen atoms in every 100 and 8 helium atoms. A helium atom is about four times as heavy as a hydrogen atom, so the shares by mass differ. In both pictures hydrogen and helium are almost everything."
+    },
+    {
+     "id": "a1s2",
+     "mins": 15,
+     "do": "Compare the grids. Which elements are big in one and tiny in the other? Write one sentence about how the Earth differs from the universe. Then talk about why the Earth could not hold much hydrogen and helium.",
+     "say": "What is big in one grid and small in the other? Why might a small hot planet lose its lightest gases?",
+     "kid": "Look at both grids. Write what is big in one and small in the other.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which elements are big in the Earth's grid but tiny in the universe's?",
+       "good": [
+        "Iron, oxygen, silicon and magnesium."
+       ]
+      },
+      {
+       "q": "Why does the Earth hold so little hydrogen and helium?",
+       "good": [
+        "They are light gases and a small hot planet could not keep them. Jupiter and Saturn kept theirs."
+       ]
+      }
+     ],
+     "parent": "The universe's grid shows what is common everywhere. The Earth's grid shows what stuck together in one small place. The lesson's ladder of cards says where each came from."
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "A leaky cup: steady while the water changes",
+   "mins": 30,
+   "days": 1,
+   "context": "This activity builds a model of a steady state. Water pours into a cup with a small hole. The level stops rising when the water going out equals the water coming in, as the sea's salt stays steady.",
+   "materials": [
+    {
+     "item": "a clear plastic cup",
+     "qty": 1
+    },
+    {
+     "item": "a pin or needle to make a hole, used by a grown-up",
+     "qty": 1
+    },
+    {
+     "item": "a teaspoon",
+     "qty": 1
+    },
+    {
+     "item": "a jug of water",
+     "qty": 1
+    },
+    {
+     "item": "a marker pen",
+     "qty": 1
+    },
+    {
+     "item": "a sink or a tray",
+     "qty": 1
+    },
+    {
+     "item": "a timer",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 30,
+     "what": "Make the hole, pour at two speeds and mark the steady level each time."
+    }
+   ],
+   "record": "A table of the pouring rate and the steady level of water, and a drawing of the cup with the two marks.",
+   "setup": [
+    {
+     "art": "A cup held over a sink with a small hole near the bottom.",
+     "caption": "1. A grown-up makes a hole about as wide as a pencil lead near the bottom of the cup, with a pin, over the sink."
+    },
+    {
+     "art": "A cup with a water level marked by a pen.",
+     "caption": "2. Pour one teaspoon every 5 seconds into the cup until the level stops rising. Mark the level."
+    },
+    {
+     "art": "A cup with two marks, one above the other.",
+     "caption": "3. Pour one teaspoon every 2 or 3 seconds. Wait for the level to settle. Mark the new level."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 8,
+     "do": "A grown-up makes one hole near the bottom of the cup with a pin and turns it to make it a little wider. Do this over a sink. Test with a little water.",
+     "say": "The grown-up makes the hole because the pin is sharp. The water should come out in a thin stream or a fast drip.",
+     "kid": "A grown-up makes a small hole near the bottom. Do not touch the pin.",
+     "adult": true,
+     "parent": "The pin is sharp. Keep it away from children under five. If water runs out so fast that you cannot raise the level at all, cover half the hole with a small piece of tape. If it never runs out, make the hole a little wider."
+    },
+    {
+     "id": "a2s2",
+     "mins": 15,
+     "do": "Hold the cup over the sink. Pour a thin steady trickle with a teaspoon, about one spoonful every 4 seconds. Watch the level. When it stops rising, mark it with the pen. Then pour about one and a half times as fast, one spoonful every 3 seconds, and mark the new level when it stops rising.",
+     "say": "Is the level steady even though the water in the cup is always changing? What do you think will happen if we pour faster?",
+     "kid": "Pour a teaspoon every 5 seconds. Mark the level when it stops rising. Then pour faster and mark again.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What stays the same at the steady level, and what changes?",
+       "good": [
+        "The level stays the same. The water in the cup changes all the time."
+       ]
+      },
+      {
+       "q": "What happens when you pour faster?",
+       "good": [
+        "The level should settle higher, because more water pushes out of the hole when the water is deeper."
+       ]
+      }
+     ],
+     "parent": "Expect the level to rise at first and then stop. A faster pour should give a higher steady level. The hole and the pour must suit each other. If the water reaches the rim, pour more slowly or widen the hole a little. If it never rises above the hole, pour faster or cover half the hole with tape. The level is steady when what comes in equals what goes out. This is the idea behind the sea's saltiness: salt comes in with rivers and goes out as shells, rock salt and hot sea floor rock."
+    },
+    {
+     "id": "a2s3",
+     "mins": 7,
+     "do": "Talk about how this is like the sea. What comes in, what goes out and what stays steady?",
+     "say": "If salt is the water, which is the river and which is the hole?",
+     "kid": "What does the pour stand for? What does the hole stand for?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does the model not show?",
+       "good": [
+        "It does not show how the sea's salt is really removed or how long it spends there."
+       ]
+      }
+     ],
+     "parent": "Salt also leaves the sea, which is why the sea's level of salt stays steady. Salt also goes out."
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "The spoon's biography: a 1.4-metre strip of time",
+   "days": 3,
+   "mins": 70,
+   "context": "This project makes a timeline on a long paper strip that is as long as the history of the universe. You place the life of a steel spoon on it, from the first minutes to its use in your kitchen.",
+   "materials": [
+    {
+     "item": "sheets of plain paper, A4, and tape to join them into a long strip about 1.5 metres",
+     "qty": 1
+    },
+    {
+     "item": "a ruler or measuring tape",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and colours",
+     "qty": 1
+    },
+    {
+     "item": "a steel spoon to look at",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Join the paper into a strip and mark the scale and the age of the universe."
+    },
+    {
+     "day": 2,
+     "mins": 30,
+     "what": "Place the Earth, the iron ore and the spoon's life on the strip."
+    },
+    {
+     "day": 3,
+     "mins": 20,
+     "what": "Add the star where the iron was made and write one sentence on each event."
+    }
+   ],
+   "record": "A strip of paper with five or more marked events and one sentence for each.",
+   "setup": [
+    {
+     "art": "A long strip of paper with a mark at one end.",
+     "caption": "1. Join A4 sheets end to end into a strip about 1.5 metres long. Mark the left end Big Bang."
+    },
+    {
+     "art": "A strip with a mark at 45.5 centimetres from the right.",
+     "caption": "2. Use 1 centimetre for each 10 crore years. Mark the Earth's birth at 45.5 centimetres from the right end."
+    },
+    {
+     "art": "A strip with five labelled marks and a small dot at the right end.",
+     "caption": "3. Mark the iron ore, the stars that made the iron and the last tiny mark for the spoon."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 20,
+     "do": "Join A4 sheets into a strip about 1.5 metres long. Mark the right end 'now'. Use 1 centimetre for 10 crore years. The universe is some 1,380 crore years old, so mark 138 centimetres from the right end as the Big Bang. Write Big Bang there.",
+     "say": "One centimetre stands for ten crore years. How long should the strip be for the whole age of the universe?",
+     "kid": "Join the sheets. Mark 'now' at the right end. Mark the Big Bang 138 centimetres away.",
+     "adult": false,
+     "parent": "138 centimetres is 1,380 crore years divided by 10 crore years for each centimetre. Tape the sheets neatly and check the length with a tape."
+    },
+    {
+     "id": "p1s2",
+     "mins": 30,
+     "do": "Mark the Earth's birth at 45.5 centimetres from the right end, since the Earth is some 455 crore years old. Mark where the iron ore of Karnataka and Odisha formed, more than 200 crore years ago, at 20 centimetres or more from the right end. Write the first stars somewhere left of the Earth's mark.",
+     "say": "The iron in the spoon was made in a star before the Sun was born. Where on the strip should the star's mark go?",
+     "kid": "Mark the Earth's birth and the iron ore. Where should the star that made the iron go?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why must the star mark be to the left of the Earth's mark?",
+       "good": [
+        "The iron atoms were made in stars that died before the Sun and Earth formed."
+       ]
+      },
+      {
+       "q": "How long ago was the spoon made?",
+       "good": [
+        "A few years ago, which is much too small to see on this strip."
+       ]
+      }
+     ],
+     "parent": "The star that made the iron must be to the left of 45.5 centimetres, but we cannot say exactly where. Put a bracket and a question mark. The oldest people, who lived about 3 lakh years ago, are 0.003 centimetres from the right end, thinner than a pencil line."
+    },
+    {
+     "id": "p1s3",
+     "mins": 20,
+     "do": "Add a dot at the very right end for the spoon. Write one sentence for each event on the strip. Then say how old the spoon is.",
+     "say": "How old is the spoon? The metal or the shape?",
+     "kid": "Put a dot for the spoon. Write one sentence for each event. How old is the spoon?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How old is the spoon?",
+       "good": [
+        "The shape is a few years old. The iron atoms are older than the Earth."
+       ]
+      },
+      {
+       "q": "What does the strip show about the ground and the sky?",
+       "good": [
+        "That they are one batch of material with one history."
+       ]
+      }
+     ],
+     "parent": "The question has no single answer. A thing can have a new shape and old atoms. Many families keep the strip on a wall."
+    }
+   ]
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Where was it made? A game of 20 element cards",
+   "mins": 25,
+   "players": "2 to 4 players. A parent and a child are enough.",
+   "context": "In this card game you decide where an element was made. A few answers are still argued about.",
+   "setup": [
+    {
+     "art": "A table with five origin cards in a row.",
+     "caption": "1. Cut out the 20 cards and the 5 origin cards. Lay the origin cards in a row."
+    },
+    {
+     "art": "A pile of face down cards beside five origin cards.",
+     "caption": "2. Shuffle the 20 cards and put them face down in a pile."
+    },
+    {
+     "art": "A card placed on an origin card and a reader holding the back.",
+     "caption": "3. Draw a card, place it on an origin and give a reason. The player on your left reads the back."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "20 element cards. The front names the element or the sample, and the back gives the answer.",
+     "items": [
+      {
+       "f": "1. The hydrogen in a glass of water.",
+       "b": "Main answer: The first minutes of the universe. Why: It formed in the first minutes of the universe."
+      },
+      {
+       "f": "2. The trace of lithium in the oldest gas clouds.",
+       "b": "Main answer: The first minutes of the universe. Why: A little lithium formed in the first minutes."
+      },
+      {
+       "f": "3. Most of the helium in the universe.",
+       "b": "Main answer: The first minutes of the universe. Also fair: Inside stars, or when a big star explodes. Why: Most formed in the first minutes. Stars make some more."
+      },
+      {
+       "f": "4. The helium that the Sun is making today.",
+       "b": "Main answer: Inside stars, or when a big star explodes. Why: The Sun joins hydrogen into helium."
+      },
+      {
+       "f": "5. The carbon in your body.",
+       "b": "Main answer: Inside stars, or when a big star explodes. Why: Older hotter stars join helium into carbon."
+      },
+      {
+       "f": "6. The oxygen that you breathe.",
+       "b": "Main answer: Inside stars, or when a big star explodes. Why: Stars build oxygen from helium."
+      },
+      {
+       "f": "7. The calcium in your bones.",
+       "b": "Main answer: Inside stars, or when a big star explodes. Why: Calcium was made in stars."
+      },
+      {
+       "f": "8. The iron in a steel spoon.",
+       "b": "Main answer: Inside stars, or when a big star explodes. Why: Big stars build elements up to iron and then explode."
+      },
+      {
+       "f": "9. The technetium found in old red giant stars.",
+       "b": "Main answer: Inside stars, or when a big star explodes. Why: It cannot be older than a few million years, so stars made it recently."
+      },
+      {
+       "f": "10. The barium in some green fireworks.",
+       "b": "Main answer: Inside stars, or when a big star explodes. Why: Red giant stars add neutrons slowly to iron to make barium."
+      },
+      {
+       "f": "11. The gold in a ring.",
+       "b": "Main answer: Colliding neutron stars. Also fair: Inside stars, or when a big star explodes. Why: Colliding neutron stars make gold, but where most is made is still argued. Exploding stars were the older guess."
+      },
+      {
+       "f": "12. The platinum in a car's exhaust cleaner.",
+       "b": "Main answer: Colliding neutron stars. Also fair: Inside stars, or when a big star explodes. Why: It is made in a flood of neutrons, probably in neutron star collisions."
+      },
+      {
+       "f": "13. The uranium that heats the inside of the Earth.",
+       "b": "Main answer: Colliding neutron stars. Also fair: Inside stars, or when a big star explodes. Why: It was made in a flood of neutrons before the Sun formed."
+      },
+      {
+       "f": "14. The strontium found in the glow of a neutron star collision.",
+       "b": "Main answer: Colliding neutron stars. Why: It was picked out of the light in 2019."
+      },
+      {
+       "f": "15. Most of the boron and beryllium in space.",
+       "b": "Main answer: Cosmic rays smashing bigger atoms. Why: It is thought to form when fast particles smash carbon and oxygen nuclei."
+      },
+      {
+       "f": "16. The beryllium-10 in the surface of a bare rock.",
+       "b": "Main answer: Cosmic rays smashing bigger atoms. Why: Cosmic rays hitting the air and rock make it."
+      },
+      {
+       "f": "17. The helium in a party balloon.",
+       "b": "Main answer: Slow breakdown of radioactive atoms in rock. Why: It formed underground from the slow breaking up of uranium and thorium."
+      },
+      {
+       "f": "18. The argon in the air.",
+       "b": "Main answer: Slow breakdown of radioactive atoms in rock. Why: It was made in rocks by radioactive potassium and leaked out."
+      },
+      {
+       "f": "19. The lead inside a billion-year-old zircon crystal.",
+       "b": "Main answer: Slow breakdown of radioactive atoms in rock. Why: It was made there by uranium breaking down over a long time."
+      },
+      {
+       "f": "20. The silicon in sand.",
+       "b": "Main answer: Inside stars, or when a big star explodes. Why: Heavy stars build silicon on the way to iron."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "5 origin cards",
+     "items": [
+      "The first minutes of the universe",
+      "Inside stars, or when a big star explodes",
+      "Colliding neutron stars",
+      "Cosmic rays smashing bigger atoms",
+      "Slow breakdown of radioactive atoms in rock"
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: a row for every turn and a column for each player",
+     "items": [
+      "Turn 1 to turn 10. Card number, origin chosen, points.",
+      "Total for each player."
+     ]
+    }
+   ],
+   "rules": [
+    "Shuffle the 20 cards face down. With 3 players, take away two cards unseen, so that each player has 6 turns. With 2 players each has 10 turns and with 4 players each has 5 turns.",
+    "On your turn, draw the top card and read the front aloud. Place it on one of the five origin cards and say one reason in a sentence.",
+    "The player on your left turns the card over and reads the back. If you chose the main answer, score 2 points. If you chose an answer marked 'also fair', score 1 point. Otherwise score 0.",
+    "If a card scored 0 or 1, any other player may name an origin with a reason. If it is on the back, that player scores 1 point.",
+    "The game ends when every card has been placed. No cards are redrawn, so the game always ends. The player with the most points wins. If there is a tie, they share the win.",
+    "Some answers are still argued about by scientists. The back will say so."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 20 cards and the 5 origin cards. Write the back of each card on its reverse. Lay out the origin cards.",
+     "say": "Elements are made in different places. Let us read the five origins before we begin.",
+     "kid": "Cut out the cards. Read the five origins.",
+     "adult": false,
+     "parent": "Cutting is for the grown-up if the child is under 8. Keep the backs hidden."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Take turns to draw, place and say why. The player on the left reads the back and gives points.",
+     "say": "Where do you think this was made? Say one reason.",
+     "kid": "Draw a card. Put it on an origin. Say why. Then your helper reads the back.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why did you choose that origin?",
+       "good": [
+        "Because that is where the element is built, as far as I know."
+       ]
+      },
+      {
+       "q": "Which cards are still argued about?",
+       "good": [
+        "Gold and platinum, because scientists are still working out where most of them are made."
+       ]
+      }
+     ],
+     "parent": "Do not argue about a main answer before the back is read. Praise good reasoning even when the choice is wrong."
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Add the points. Pick one card whose answer surprised you and say why.",
+     "say": "Which answer surprised you most?",
+     "kid": "Add your points. Which answer surprised you?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where were most of the elements in your body made?",
+       "good": [
+        "Inside stars that died before the Sun was born."
+       ]
+      }
+     ],
+     "parent": "The idea that stars make elements was set out in 1957 by Margaret Burbidge, Geoffrey Burbidge, William Fowler and Fred Hoyle. Cecilia Payne found in 1925 that stars are mostly hydrogen and helium."
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "The Earth to scale: a cut-away whose crust is as thin as a pencil line",
+   "mins": 40,
+   "context": "This is a design problem. You make a paper model of the Earth cut open, with every layer in its true proportion. You see why the crust is such a small sample.",
+   "problem": "Make a paper cut-away of the Earth 30 centimetres across, with the core, the mantle and the crust each drawn at the right thickness. Then show where gold and iron are.",
+   "constraints": [
+    "The model is 30 centimetres across, so its radius is 15 centimetres.",
+    "Use these sizes. The core's radius is 3,480 kilometres. The mantle and crust together are 2,891 kilometres thick, and the crust is the top 30 kilometres of that. The Earth's radius is 6,371 kilometres.",
+    "Work out each layer's size on the model with a calculation before you draw.",
+    "Label gold and iron and say where most of each is."
+   ],
+   "materials": [
+    {
+     "item": "a large sheet of plain paper",
+     "qty": 1
+    },
+    {
+     "item": "a pencil, a ruler and a compass or a round plate and a bowl for circles",
+     "qty": 1
+    },
+    {
+     "item": "colour pencils",
+     "qty": 1
+    },
+    {
+     "item": "a calculator or paper for sums",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A page with the working shown.",
+     "caption": "1. Work out the model's sizes: multiply each size in kilometres by 15 and divide by 6,371."
+    },
+    {
+     "art": "Two circles, one inside the other.",
+     "caption": "2. Draw a circle of radius 15 centimetres, then a circle of radius about 8.2 centimetres for the core."
+    },
+    {
+     "art": "A cut-away with the crust as a thin outer line.",
+     "caption": "3. Mark the crust as one thin pen line and label gold, iron and where we live."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 12,
+     "do": "Work out each size on the model. The core's radius is 3,480 × 15 ÷ 6,371. The mantle and crust together are 2,891 × 15 ÷ 6,371 thick. The crust is the top 30 × 15 ÷ 6,371 of that. Write the answers.",
+     "say": "If the whole Earth is 6,371 kilometres from the centre to the surface and the model is 15 centimetres, what do the layers measure?",
+     "kid": "Work out the core, mantle and crust sizes on your model.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How thick is the crust on your model?",
+       "good": [
+        "About 0.07 centimetres, which is 0.7 millimetres, about the width of a pencil line."
+       ]
+      }
+     ],
+     "parent": "The core is about 8.2 centimetres in radius, the mantle and crust together about 6.8 centimetres and the crust about 0.07 centimetres. The crust is no wider on the model than a pencil line. Its real thickness varies from about 5 to 70 kilometres."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 20,
+     "do": "Draw the model. Draw the whole circle, the core circle and a thin line for the crust. Label the core as mostly iron and the mantle as rock. Mark where nearly all the gold is and where we live.",
+     "say": "Where do we live on this picture? Where is nearly all the gold?",
+     "kid": "Draw the three layers. Label the core, the mantle and the crust. Mark where we live and where the gold is.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why is the crust not a fair sample of the whole Earth?",
+       "good": [
+        "It is a thin skin of the lighter material that stayed on top. Most of the iron and the iron-loving elements sank to the core."
+       ]
+      }
+     ],
+     "parent": "When the Earth was young and molten, dense iron sank to the centre and took iron-loving elements such as gold with it. Gold in the core is far beyond any mine."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 8,
+     "do": "Show your model to a friend and ask what surprised them. Make one change to the model.",
+     "say": "What surprised them? What would you change?",
+     "kid": "Show a friend. What surprised them?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does the model not show?",
+       "good": [
+        "It does not show the details of the layers, such as the liquid outer core, or how we know about them."
+       ]
+      }
+     ],
+     "parent": "There is no single best model. Many children choose a different way to show the thin crust, such as a pen line or a strip of tracing paper."
+    }
+   ],
+   "general": [
+    "Draw the crust as a single thin pen line round the whole circle.",
+    "Cut a paper circle for the core and tape it onto the larger circle.",
+    "Make a pie-chart style cut-away with the three layers coloured."
+   ],
+   "creative": [
+    "Make the model as a nested set of paper discs that can be taken apart.",
+    "Fold a long strip of paper into a spiral to show the radius from the centre to the surface.",
+    "Draw the model on a plate and make the crust from a thin line of tape."
+   ],
+   "your_turn": "Choose another scale for your model, such as a 1 metre Earth. What would the crust be then? How would you show the layers so that a younger child sees what is thin and what is thick?"
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "What stars and planets are made of, and what clocks can tell us (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can say what the universe and the Earth are made of, how elements formed and how two clocks work.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Which two elements make up almost all of a star like the Sun?",
+     "opts": [
+      "Iron and oxygen",
+      "Hydrogen and helium",
+      "Carbon and silicon",
+      "Oxygen and hydrogen"
+     ],
+     "a": 1,
+     "why": "Hydrogen is about 92 atoms in every 100 in the Sun, and helium about 8. Iron and oxygen are common on the Earth and rare in stars.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "The Earth is mostly iron, oxygen, silicon and ____.",
+     "a": [
+      "magnesium"
+     ],
+     "why": "By mass the whole Earth is about 32 parts iron, 30 oxygen, 15 silicon and 14 magnesium in every 100.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "Jupiter holds far more hydrogen than the Earth because a small hot planet could not keep light gases.",
+     "a": true,
+     "why": "True. Jupiter and Saturn kept their hydrogen and helium. The Earth, small and hot when young, lost them.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Where were the hydrogen atoms in a glass of water made?",
+     "opts": [
+      "Inside the Sun",
+      "In a lightning bolt",
+      "In the Earth's core",
+      "In the first minutes of the universe"
+     ],
+     "a": 3,
+     "why": "The nuclei of hydrogen formed when the universe was a few minutes old and hot enough for them to form.",
+     "outcome": 1
+    },
+    {
+     "t": "order",
+     "p": "Put these in order, from the earliest to the latest.",
+     "a": [
+      "The first minutes make hydrogen and helium",
+      "Stars join helium into carbon and oxygen",
+      "A big star explodes and scatters the new elements",
+      "New stars and planets form from the gas"
+     ],
+     "why": "Each step needs the one before. The elements must be made and scattered before a planet can gather them.",
+     "outcome": 1
+    },
+    {
+     "t": "match",
+     "p": "Match each thing to what it is or what it does.",
+     "pairs": [
+      [
+       "radio telescope",
+       "listens for waves at exact wavelengths"
+      ],
+      [
+       "dust grain",
+       "a surface where atoms can meet and join"
+      ],
+      [
+       "interstellar cloud",
+       "cold, very thin gas between stars"
+      ],
+      [
+       "meteorite",
+       "a piece of rock from space"
+      ]
+     ],
+     "a": "as given",
+     "why": "These tools and places are how we learn about the chemistry of space from far away.",
+     "outcome": 2
+    },
+    {
+     "t": "sort",
+     "p": "Sort each one by where most of it is on the Earth.",
+     "cats": [
+      "Mostly in the core",
+      "Mostly in the crust"
+     ],
+     "items": [
+      [
+       "iron",
+       "Mostly in the core"
+      ],
+      [
+       "gold",
+       "Mostly in the core"
+      ],
+      [
+       "oxygen",
+       "Mostly in the crust"
+      ],
+      [
+       "silicon",
+       "Mostly in the crust"
+      ]
+     ],
+     "a": "as given",
+     "why": "Dense iron and the iron-loving elements sank to the centre when the Earth was young. Oxygen and silicon are in the lighter rock that stayed above.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "If you analysed every rock on the Earth's surface, you would get the recipe of the whole Earth.",
+     "a": false,
+     "why": "False. The crust is a thin skin that holds more oxygen and silicon, and much less iron, than the whole Earth.",
+     "outcome": 3
+    },
+    {
+     "t": "count",
+     "p": "A clock loses half of its atoms every 10 years. Starting with 80 atoms, how many are left after 30 years?",
+     "a": "10",
+     "why": "After 10 years 40 are left, after 20 years 20 and after 30 years 10.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "The fast clock and the slow clock in a crystal give very different ages. What does this suggest?",
+     "opts": [
+      "The crystal's record was disturbed",
+      "Both clocks are exact",
+      "The crystal is brand new",
+      "Time runs at two speeds"
+     ],
+     "a": 0,
+     "why": "If a crystal was heated and lost some lead, the two clocks no longer agree, and that tells the scientist the record was spoiled.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Why is a reading from two clocks that agree more trustworthy than a reading from one clock?",
+     "lines": 2,
+     "a": "Two clocks that run at different speeds are hard to fool in the same way. If both give the same time, the result is checked, and if they disagree, the scientist learns the record was disturbed.",
+     "why": "A strong answer says that agreement is a check, and disagreement is a warning.",
+     "outcome": 4
+    },
+    {
+     "t": "perspective",
+     "p": "A faint gas signal on Venus.",
+     "views": [
+      {
+       "who": "A scientist who reported it (an imagined view)",
+       "says": "The signal is real, and it should be tested and shared widely."
+      },
+      {
+       "who": "A scientist who doubts it (an imagined view)",
+       "says": "The same data fit other gases, so we must not claim more than we know."
+      }
+     ],
+     "ask": "How sure should scientists be before they tell the world?",
+     "a": "Answers vary. A good answer says that striking claims must be checked, shared and repeated.",
+     "why": "Both views carry real evidence. Checking a striking claim is how science works.",
+     "outcome": 7
+    },
+    {
+     "t": "odd",
+     "p": "Odd one out? Oldest whole rock, oldest zircon, young volcano rock, a meteorite that formed with the Earth.",
+     "a": "A meteorite that formed with the Earth, because it is the only one never remade by the Earth. The others have been melted, crushed or formed later.",
+     "why": "The meteorite is a piece of the original batch that stayed unchanged, so only it gives the starting date.",
+     "outcome": 5
+    },
+    {
+     "t": "draw",
+     "p": "Draw a sea with arrows for the salt coming in and the salt going out. Show what keeps the amount steady.",
+     "a": "Arrows into the sea from rivers, and arrows out for sea spray, drying lagoons that bury rock salt, and hot rock on the sea floor. The in and out arrows balance.",
+     "why": "The sea's saltiness is steady when what comes in equals what goes out.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Sea water takes up more carbon dioxide. What happens to its pH?",
+     "opts": [
+      "It rises a lot",
+      "It stays exactly the same",
+      "It falls slightly",
+      "It becomes pure water"
+     ],
+     "a": 2,
+     "why": "Carbon dioxide reacts with water to form a weak acid. This lowers the pH a little, which is called ocean acidification.",
+     "outcome": 6
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Stars, molecules, dust and a salty sea (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet asks you to use the evidence for where elements come from and how a steady state works.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Technetium has no lasting form, yet was found in old red giants. What does that show?",
+     "opts": [
+      "New elements were being made inside those stars",
+      "Technetium was made at the Big Bang",
+      "The stars are very young",
+      "Astronomers made an error"
+     ],
+     "a": 0,
+     "why": "Technetium atoms break down within a few million years, but the stars are thousands of millions of years old. So the technetium must have been made recently inside them.",
+     "outcome": 1
+    },
+    {
+     "t": "count",
+     "p": "About 92 of every 100 atoms in the Sun are hydrogen. How many of 1,000 atoms are hydrogen?",
+     "a": "920",
+     "why": "92 ÷ 100 × 1,000 = 920. About 80 are helium and about 1 is anything else.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "A star can make elements heavier than iron by fusion and gain energy at each step.",
+     "a": false,
+     "why": "False. Joining iron nuclei takes energy in, so the chain of fusion in a star stops at iron. Gold needs a flood of neutrons.",
+     "outcome": 1
+    },
+    {
+     "t": "sort",
+     "p": "Sort each way of knowing by where the thing is.",
+     "cats": [
+      "Found from far away",
+      "Held in the hand"
+     ],
+     "items": [
+      [
+       "a radio signal from a gas cloud",
+       "Found from far away"
+      ],
+      [
+       "a piece of the asteroid Bennu",
+       "Held in the hand"
+      ],
+      [
+       "dark lines in starlight",
+       "Found from far away"
+      ],
+      [
+       "the Murchison meteorite",
+       "Held in the hand"
+      ]
+     ],
+     "a": "as given",
+     "why": "Radio and light tell us about places we cannot reach. Meteorites and samples can be tested in a laboratory.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Why do dust grains help molecules form in cold, thin gas?",
+     "opts": [
+      "The grains are hot",
+      "Atoms stick to the surface and meet there",
+      "The grains make new atoms",
+      "The grains stop starlight"
+     ],
+     "a": 1,
+     "why": "In thin gas two atoms may drift for years without meeting. On an icy grain they wander on the surface until they meet.",
+     "outcome": 2
+    },
+    {
+     "t": "fill",
+     "p": "When the young Earth was molten, dense iron sank to the centre. This sorting is called ____.",
+     "a": [
+      "differentiation"
+     ],
+     "why": "Differentiation is the sorting of a young hot planet into layers.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Why is a zircon crystal a good clock?",
+     "opts": [
+      "It is very old",
+      "It is made of gold",
+      "It takes in uranium and shuts out lead when it forms",
+      "It never changes colour"
+     ],
+     "a": 2,
+     "why": "Any lead found in a zircon later was made there by uranium breaking down, so measuring both gives the age.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Why can the Earth's age not be read from its oldest rock?",
+     "lines": 2,
+     "a": "The Earth melts, crushes and remakes its rocks all the time, so none of the first rocks is left. The oldest rock gives a younger date than the planet's start.",
+     "why": "A strong answer says that the Earth recycles its rocks, so a stone that has stayed unchanged must be used.",
+     "outcome": 5
+    },
+    {
+     "t": "match",
+     "p": "Match each scientist to what they used.",
+     "pairs": [
+      [
+       "Lord Kelvin",
+       "a cooling hot ball"
+      ],
+      [
+       "Bertram Boltwood",
+       "uranium and lead in minerals"
+      ],
+      [
+       "Clair Patterson",
+       "lead in a meteorite"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each tried to date the Earth. Kelvin's cooling sums gave too young an age because he did not know that rocks make their own heat.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "The salt in the sea only goes in and never comes out.",
+     "a": false,
+     "why": "False. Salt leaves with sea spray, as rock salt in drying lagoons and in hot rock on the sea floor.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "A bath has an open tap and an open drain, and the level stays steady. What is the best description?",
+     "opts": [
+      "Nothing is moving",
+      "The tap has stopped",
+      "What comes in equals what goes out",
+      "The water is the same water"
+     ],
+     "a": 2,
+     "why": "A steady state is a level that stays the same although the water is always changing.",
+     "outcome": 6
+    },
+    {
+     "t": "perspective",
+     "p": "Where is most of the universe's gold made?",
+     "views": [
+      {
+       "who": "Researchers who point to neutron star collisions (an imagined view)",
+       "says": "A collision in 2017 showed heavy elements being made, so collisions can do it."
+      },
+      {
+       "who": "Researchers who point to exploding stars (an imagined view)",
+       "says": "Some kinds of exploding star may also make a flood of neutrons, and may make more."
+      }
+     ],
+     "ask": "What would you need to see to decide?",
+     "a": "Answers vary. A good answer asks for more events, measured amounts and counts of how often each kind happens.",
+     "why": "Both views are open. The question has not been settled.",
+     "outcome": 1
+    },
+    {
+     "t": "odd",
+     "p": "Which is not learning from far away? Radio waves from a cloud, starlight, a rock in your hand, dark lines.",
+     "a": "A rock in your hand, because it is held and tested directly.",
+     "why": "The other three are remote sensing, which works out what something is made of from the light or waves that reach us.",
+     "outcome": 7
+    },
+    {
+     "t": "draw",
+     "p": "Draw how an atom sticks on a dust grain and meets another atom.",
+     "a": "A tiny grain with an icy coat. Two atoms land on its surface, wander and join into a molecule. The grain takes up the spare energy.",
+     "why": "The grain does the work of catching atoms and carrying away extra energy so that the pair can stay together.",
+     "outcome": 2
+    },
+    {
+     "t": "fill",
+     "p": "Carbon has 6 protons. It is more common than boron with 5 and ____ with 7.",
+     "a": [
+      "nitrogen"
+     ],
+     "why": "Elements with an even number of protons tend to be commoner than their odd neighbours.",
+     "outcome": 1
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Disagreeing clocks, hard sums and striking claims (challenge)",
+   "tier": "challenge",
+   "mins": 30,
+   "context": "This sheet asks you to use half-lives, to argue about evidence and to check striking claims.",
+   "items": [
+    {
+     "t": "perspective",
+     "p": "Two clocks in one crystal disagree.",
+     "views": [
+      {
+       "who": "A scientist who throws the sample away (an imagined view)",
+       "says": "The record is spoiled, so the sample tells us nothing."
+      },
+      {
+       "who": "A scientist who studies the disagreement (an imagined view)",
+       "says": "The mismatch itself is data. It tells us when the crystal was heated."
+      }
+     ],
+     "ask": "Which would you choose, and why?",
+     "a": "Answers vary. A good answer sees that a spoiled record can still teach, if the two clocks are used together.",
+     "why": "Both are fair. The disagreement shows that the record was disturbed and may show when.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Why did the Earth's age have to be read from a stone that is not from the Earth?",
+     "lines": 2,
+     "a": "The Earth has remade nearly all of its first rocks, so their clocks were reset. A meteorite formed with the Earth and was never remade, so it keeps the original record.",
+     "why": "A strong answer links remaking of rock with the need for something untouched.",
+     "outcome": 5
+    },
+    {
+     "t": "count",
+     "p": "A sample of a radioactive atom has 1 sixteenth of its atoms left. How many half-lives have passed?",
+     "a": "4",
+     "why": "Each half-life halves the amount, and 1/2, 1/4, 1/8, 1/16 takes four steps.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "The pH of sea water falls by 1 unit. Roughly how much more hydrogen ion is there?",
+     "opts": [
+      "10 times as much",
+      "1 per cent more",
+      "The same amount",
+      "2 times as much"
+     ],
+     "a": 0,
+     "why": "The pH scale counts in tens, so each step of 1 means 10 times as many hydrogen ions. A small fall of about 0.1 means about 26 per cent more.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "Nearly all of the Earth's gold is in its core.",
+     "a": true,
+     "why": "True. Gold is iron-loving. It sank with the iron to the core and is far beyond any mine.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Why can fusion in a star not make gold?",
+     "opts": [
+      "Gold is too rare",
+      "Stars have no neutrons",
+      "Joining nuclei heavier than iron takes energy in",
+      "Gold is too cold"
+     ],
+     "a": 2,
+     "why": "Fusion gives out energy up to iron, and then it stops. Heavier nuclei need a flood of neutrons.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "Scientists report a faint sign of a gas on another world. What would make you believe it?",
+     "lines": 2,
+     "a": "Answers vary. A strong answer asks for checks by other teams and instruments. Other explanations must be ruled out and the signal seen again.",
+     "why": "This is how science checks a striking claim.",
+     "outcome": 7
+    },
+    {
+     "t": "order",
+     "p": "Put these layers in order from the surface to the centre.",
+     "a": [
+      "Crust",
+      "Mantle",
+      "Outer core",
+      "Inner core"
+     ],
+     "why": "The crust is a thin skin. Below it lies the thick mantle and then a core of mostly iron.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Lead from the deep sea floor falls on the same line as the meteorites. What does that support?",
+     "opts": [
+      "The Moon is made of lead",
+      "The Earth and the meteorites formed from one batch",
+      "The sea is younger than the land",
+      "Meteorites are from the Earth"
+     ],
+     "a": 1,
+     "why": "The date assumes that the Earth and the meteorites formed together. Matching lead supports that assumption.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "The amino acids in the Murchison meteorite were brought in later by the air, not made in space.",
+     "a": false,
+     "why": "False. Most of the kinds in the stone are not used by any living being on Earth, which shows they did not creep in after the fall.",
+     "outcome": 2
+    },
+    {
+     "t": "fill",
+     "p": "Amino acids in a meteorite that nobody on Earth uses show that they were not put there by ____.",
+     "a": [
+      "contamination"
+     ],
+     "why": "If they had come from Earth, they would be the kinds that living beings on Earth use.",
+     "outcome": 2
+    },
+    {
+     "t": "draw",
+     "p": "Graph the fraction of red and blue squares left from 0 to 5 rounds. Which line falls faster?",
+     "a": "Two curves starting at 1, with the red one falling faster. At 1 round red is 1/2 and blue 0.75, and at 3 rounds red is 1/8 and blue 0.42.",
+     "why": "The red clock has a shorter half-life, so its curve falls faster.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A friend says the universe is mostly iron because the Earth is. What would you say?",
+     "opts": [
+      "The universe is mostly hydrogen and helium. The Earth is odd",
+      "She is right",
+      "The Earth is made of hydrogen",
+      "Iron is rare on the Earth"
+     ],
+     "a": 0,
+     "why": "Starlight shows hydrogen and helium make up almost all of ordinary matter. The Earth is a small leftover of the rarer elements.",
+     "outcome": 0
+    },
+    {
+     "t": "perspective",
+     "p": "Telling the world about a faint signal.",
+     "views": [
+      {
+       "who": "A scientist who says to announce it at once (an imagined view)",
+       "says": "Other teams can only test it when they know. Waiting could slow the work."
+      },
+      {
+       "who": "A scientist who says to wait (an imagined view)",
+       "says": "A claim that proves wrong can lose trust and mislead the public."
+      }
+     ],
+     "ask": "What would you do, and what would you add to the announcement?",
+     "a": "Answers vary. A good answer says to share the data and say plainly how sure we are.",
+     "why": "Both views have a point. Hedged language and open data help science check the claim.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "Lithium, beryllium and boron are far rarer than their neighbours. Why?",
+     "opts": [
+      "They are too heavy",
+      "Stars destroy them more easily than they make them",
+      "They sank into the core",
+      "They were never made"
+     ],
+     "a": 1,
+     "why": "These three break down in stars. Most boron and beryllium is thought to form in open space, when cosmic rays smash bigger nuclei.",
+     "outcome": 1
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "In 1925 Cecilia Payne reported what stars are made of. What was surprising about her result?",
+   "opts": [
+    "Stars are made of iron like the Earth",
+    "Stars are almost all hydrogen and helium, a very different mix from the Earth",
+    "Stars hold no hydrogen at all",
+    "Stars are made of rock"
+   ],
+   "a": 1,
+   "why": "Many astronomers had expected stars to be like the Earth. Her result, using starlight, showed they are almost all hydrogen and helium.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "What is the best evidence that hydrogen and helium formed in the first minutes of the universe?",
+   "opts": [
+    "Stars make a lot of helium today",
+    "The Earth is mostly iron",
+    "Helium is lighter than air",
+    "The oldest gas clouds hold about three-quarters hydrogen and one-quarter helium, as the sums predict"
+   ],
+   "a": 3,
+   "why": "The sums for the first minutes predicted these shares before they were well measured. Stars make far too little helium to explain a quarter of all matter.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "In 1953 Fred Hoyle said that the carbon nucleus must have a special energy level, or stars could make almost no carbon. What did a laboratory team find?",
+   "opts": [
+    "The level exists, so stars can make carbon",
+    "The level does not exist",
+    "Stars cannot make carbon",
+    "Carbon was made in the first minutes"
+   ],
+   "a": 0,
+   "why": "The team looked for the level and found it. It is one of the ways a theory shows it can predict something that could have been wrong.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Why did astronomers once think the space between stars held no molecules?",
+   "opts": [
+    "There is no space between stars",
+    "They thought starlight would break any molecule apart",
+    "Molecules are too heavy to float",
+    "Telescopes could not see light"
+   ],
+   "a": 1,
+   "why": "Radio telescopes opened a new window. Molecules in cold dark clouds give out radio waves at exact wavelengths, and today hundreds of kinds are known.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "An astronomer wants to find a molecule in a cold dark cloud. What does she listen for?",
+   "opts": [
+    "Sounds",
+    "Heat",
+    "Radio waves at exact wavelengths",
+    "Visible light"
+   ],
+   "a": 2,
+   "why": "A tumbling molecule gives out radio waves at wavelengths that are the same every time for each kind.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Glycine was reported in a star-forming cloud in 2003, and the claim was not confirmed. What does this show about science?",
+   "opts": [
+    "A first report can be wrong, so other teams check it",
+    "Glycine cannot exist in space",
+    "Scientists should never report a faint signal",
+    "The claim was proved"
+   ],
+   "a": 0,
+   "why": "Glycine has since been found in comet dust. Striking claims need checks by other teams, as the Venus phosphine case also shows.",
+   "outcome": 7
+  },
+  {
+   "t": "mcq",
+   "p": "A geologist finds surface rocks have much less iron than chondrite meteorites. What does she conclude?",
+   "opts": [
+    "The Earth lost its iron to space",
+    "Meteorites are not rock",
+    "Iron is rare on the Earth",
+    "Much of the Earth's iron lies deeper, in the core"
+   ],
+   "a": 3,
+   "why": "Chondrites show the recipe from which planets formed. The Earth's missing surface iron sank to the centre when the planet was young.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A zircon's uranium-238 clock reads 440 crore years and its uranium-235 clock reads 439 crore years. What does this suggest?",
+   "opts": [
+    "One clock is broken",
+    "The crystal is brand new",
+    "The crystal has kept its record and the age can be trusted",
+    "The two clocks run at the same speed"
+   ],
+   "a": 2,
+   "why": "Two clocks that run at different speeds and agree check each other. Disagreement would warn that the crystal was heated and lost lead.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Carbon-14 has a half-life of 5,730 years. Why can it not date a rock that is 300 crore years old?",
+   "opts": [
+    "Rocks contain no carbon",
+    "Carbon-14 is too heavy",
+    "Carbon-14 only works in the sea",
+    "Almost none would be left after so many half-lives"
+   ],
+   "a": 3,
+   "why": "Carbon-14 is a fast clock for wood, cloth and bone. After hundreds of thousands of half-lives nothing could be measured, so a slow clock such as uranium is needed.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Moon rocks brought back by astronauts gave ages up to some 445 crore years. What does this support?",
+   "opts": [
+    "The Moon is older than the universe",
+    "Rocks on the Moon are made of lead",
+    "Bodies of the solar system formed at about the same early time",
+    "Moon rocks are younger than Earth rocks"
+   ],
+   "a": 2,
+   "why": "The Moon rocks, the meteorites and the Earth's starting date agree closely. That agreement supports the idea of one batch of material with one history.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Why did Lord Kelvin's cooling sums give an age that was too young?",
+   "opts": [
+    "He measured the Sun wrongly",
+    "He did not know that rocks make their own heat",
+    "He used the wrong clock",
+    "He ignored the sea"
+   ],
+   "a": 1,
+   "why": "Radioactive atoms in rock produce heat, so the Earth cooled more slowly than the sums predicted.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A sodium atom spends several crore years in the sea before being buried, but a calcium atom only about ten lakh years. Why?",
+   "opts": [
+    "Calcium is heavier",
+    "Rivers carry no calcium",
+    "Shell-builders take calcium out of the water quickly",
+    "Sodium sinks"
+   ],
+   "a": 2,
+   "why": "Corals, shellfish and tiny shell-builders use calcium carbonate. Sodium has no such quick way out, so it stays longer.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "A coral reef grows in sea water that has taken up extra carbon dioxide. What is the likely effect?",
+   "opts": [
+    "Building shells and skeletons becomes harder",
+    "Corals grow faster",
+    "The sea turns fresh",
+    "Nothing at all can change"
+   ],
+   "a": 0,
+   "why": "Extra carbon dioxide makes the water a little more acidic, so building from calcium carbonate takes more work. Some kinds cope better than others.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "A rover on Mars measures puffs of methane at ground level, but a craft in orbit finds none in the air above. What does this show?",
+   "opts": [
+    "Methane cannot be measured",
+    "The rover is always right",
+    "The orbiter is always right",
+    "One kind of measurement is not enough, so more checks are needed"
+   ],
+   "a": 3,
+   "why": "Each case is still open. A striking claim is trusted only when several instruments and teams agree.",
+   "outcome": 7
+  }
+ ],
+ "applications": [
+  "Look at a steel spoon or a stainless steel vessel in your kitchen. Notice that its iron atoms were made in stars that died before the Sun formed, and its shape was made a few years ago.",
+  "A packet of star anise in the spice box has the name of a star. It makes a good reminder that the atoms in food were also made in stars.",
+  "Hold a banana or a coconut and remember that every living body holds a tiny amount of a radioactive form of potassium. Nobody is harmed, because it has been part of living bodies since there have been bodies.",
+  "A balloon at a party holds helium. Notice that this helium formed underground from slow breakdown of uranium and thorium in rock, and was found with natural gas.",
+  "On a news page about the Moon or Mars, look for the words 'sample', 'signal' and 'sure'. Notice how scientists say how sure they are about a claim.",
+  "Look at the salt in your kitchen or at a salt pan on the coast of Tamil Nadu. Notice that this salt is the sea's salt, left behind when water dried.",
+  "An old rock or boulder on a hill near you may be hundreds of crores of years old. Look at its crystals and notice that some may be zircons too small to see."
+ ],
+ "spotted": [
+  {
+   "text": "Look at a bright star on a clear night with a grown-up. Notice that its light carries dark lines that tell us what it is made of.",
+   "art": "A bright star in a night sky."
+  },
+  {
+   "text": "Look at a steel spoon in sunlight. Notice its iron, and think of a star where it was made.",
+   "art": "A steel spoon in sunlight."
+  },
+  {
+   "text": "Look at a granite kitchen slab or a stone step. Notice the tiny shiny crystals, and think of a hot rock that cooled.",
+   "art": "A close-up of a granite slab with crystals."
+  },
+  {
+   "text": "Sprinkle some sea salt on a plate and look closely. Notice the tiny cubes left by drying sea water.",
+   "art": "Salt crystals on a dark plate."
+  },
+  {
+   "text": "Look at a coconut or a tin of coconut oil. Notice that sea and land trade matter, and that coconuts float across seas.",
+   "art": "A coconut on a beach."
+  },
+  {
+   "text": "Listen to the radio and notice that radio waves carry information across distances. Think of a dish listening to a cold cloud.",
+   "art": "A radio beside a drawing of a dish."
+  }
+ ],
+ "ask_kids": [
+  "If the iron in your spoon is older than the Sun, how old is your spoon?",
+  "Which would you trust more: one very careful clock or two clocks that agree? Why?",
+  "Why do you think the Earth has so little hydrogen compared with the Sun?",
+  "If you could ask a meteorite one question, what would you ask?",
+  "What would you want to know before you believed a report of a gas on another world?",
+  "If every atom of your body except hydrogen was made in a star, what does that make you?",
+  "How might you check that a clock has not been spoiled?",
+  "What would you do with a stone that fell from the sky?"
+ ],
+ "jokes": [
+  {
+   "j": "Why did the astronomer bring a spoon to the party?",
+   "a": "To show the oldest thing in the kitchen."
+  },
+  {
+   "j": "Why did the scientist always carry two clocks?",
+   "a": "Because with one clock you know the time, but with two you can be sure."
+  },
+  {
+   "j": "Why did the astronomer add star anise to the soup?",
+   "a": "She wanted to cook with ingredients made in stars."
+  },
+  {
+   "j": "A teacher asked, 'How old is the spoon?' What did the student say?",
+   "a": "'The shape is new, but the iron is older than the Sun.'"
+  },
+  {
+   "j": "A teacher asked, 'Where did gold come from?' What did the student say?",
+   "a": "'From a very expensive collision.'"
+  },
+  {
+   "j": "Why do scientists check results twice?",
+   "a": "Once is a fluke and twice is a pattern."
+  },
+  {
+   "j": "A physicist asked a waiter the price of a neutron meal. What did the waiter say?",
+   "a": "'For a neutron, no charge.'"
+  },
+  {
+   "j": "How many half-lives does it take for a party to end?",
+   "a": "About three, when only an eighth of the guests are left."
+  }
+ ],
+ "maths": [
+  {
+   "problem": "The half-life of uranium-235 is some 70 crore years. A zircon formed 455 crore years ago. About how many half-lives is that? About what share of the original uranium-235 is left?",
+   "answer": "About 6.5 half-lives, so about 1 per cent is left.",
+   "explain": "455 ÷ 70 = 6.5. Each half-life halves the amount. After 6 half-lives 1/64 is left and after 7 half-lives 1/128, so about 1 per cent after 6.5.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "context": "This problem uses the half-life of one kind of uranium to see how much of it a very old crystal still holds.",
+   "why_maths": "A half-life is a rate of halving, so the amount left after a time is found by halving once for each half-life."
+  },
+  {
+   "problem": "In the card clocks, half of the red squares change each round, and a quarter of the blue ones. How many rounds until at most a quarter of each colour is left?",
+   "answer": "Red takes 2 rounds. Blue takes 5 rounds.",
+   "explain": "Red left: 1/2 after 1 round and 1/4 after 2 rounds, which is a quarter. Blue left: 0.75, 0.56, 0.42, 0.32 and 0.24, which is under a quarter after 5 rounds.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "context": "This problem compares the speeds of the two paper clocks.",
+   "why_maths": "Repeated multiplication by a fraction, such as 1/2 or 3/4, shows how a fast clock and a slow clock differ in their speed."
+  },
+  {
+   "problem": "In the Sun, about 92 atoms in every 100 are hydrogen and 8 are helium. A helium atom is about 4 times as heavy as a hydrogen atom. What share of the mass is helium? Why is this different from 8 out of 100?",
+   "answer": "About 26 in every 100 by mass. A helium atom weighs 4 times as much, so a few atoms weigh a lot.",
+   "explain": "Mass of hydrogen is 92 × 1 = 92 and of helium 8 × 4 = 32. The total is 124. 32 ÷ 124 = 0.26, so about 26 per cent, close to the 24 per cent the lesson quotes after small corrections.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "context": "This problem shows why a count of atoms and a weighing of the same star give different shares.",
+   "why_maths": "A share depends on what is counted. Counting atoms and weighing them are two measurements that give two different answers about the same star."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.chemistry.chemistry-of-earth-and-space.L5",
+  "title": "Made in a Star",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "Star Death and the Creation of Elements - Wonders of the Universe: Stardust, preview",
+   "channel": "BBC",
+   "mins": 6,
+   "youtube": "DEw6X2BhIy8",
+   "why": "To see how stars and their deaths build the elements that the Earth is made of."
+  },
+  {
+   "title": "How do we know the age of the Earth?",
+   "channel": "to be found",
+   "mins": 8,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how radioactive clocks and meteorites give the age.",
+   "check": "Find a video that credits Clair Patterson and explains half-life simply."
+  },
+  {
+   "title": "Molecules in Space: An Introduction to Astrochemistry",
+   "channel": "National Radio Astronomy Observatory (NRAO)",
+   "mins": 5,
+   "youtube": "dU11DO08H5k",
+   "why": "To see how radio telescopes find molecules in the clouds between the stars."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-card",
+   "item": "Thin card or old greeting cards for 80 squares",
+   "kind": "material",
+   "why": "For the red and blue squares in the Two Clocks Test.",
+   "url": "https://www.amazon.in/s?k=chart+paper+colour+pack",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "About ₹30 to ₹60 for coloured chart paper. Instead, use old cereal boxes and colour them with crayons."
+  },
+  {
+   "id": "b-sketchpen",
+   "item": "A sketch pen set or a thick marker",
+   "kind": "material",
+   "why": "For shading the box floor and marking the dots.",
+   "url": "https://www.amazon.in/s?k=sketch+pens+set",
+   "used_in": [
+    "e1",
+    "ch1",
+    "a1"
+   ],
+   "plan": "About ₹40 to ₹100. Instead, use crayons or any dark pen."
+  },
+  {
+   "id": "b-cups",
+   "item": "Clear plastic cups",
+   "kind": "material",
+   "why": "For the leaky cup and for the two collecting cups.",
+   "url": "https://www.amazon.in/s?k=plastic+cups+clear",
+   "used_in": [
+    "e1",
+    "a2"
+   ],
+   "plan": "About ₹30 for a pack. Instead, use a small clean plastic container or a cut-down clear bottle."
+  },
+  {
+   "id": "b-graph",
+   "item": "Squared paper, 10 sheets",
+   "kind": "material",
+   "why": "For the two 100-square portraits.",
+   "url": "https://www.amazon.in/s?k=graph+paper+a4",
+   "used_in": [
+    "a1"
+   ],
+   "plan": "About ₹10 to ₹20 a sheet. Instead, rule a 10 by 10 grid on plain paper."
+  },
+  {
+   "id": "b-tape3",
+   "item": "Masking tape and a measuring tape",
+   "kind": "tool",
+   "why": "To join the strip of time and check the lengths.",
+   "url": "https://www.amazon.in/s?k=masking+tape",
+   "used_in": [
+    "p1",
+    "ch1"
+   ],
+   "plan": "About ₹50 to ₹100 for both. Instead, join paper with a little ordinary tape and use a ruler."
+  },
+  {
+   "id": "b-compass",
+   "item": "A compass or a round plate and a bowl",
+   "kind": "tool",
+   "why": "To draw the circles of the Earth model.",
+   "url": "https://www.amazon.in/s?k=geometry+box+compass",
+   "used_in": [
+    "ch1"
+   ],
+   "plan": "About ₹30 to ₹60 as part of a geometry box. Instead, trace round a plate and a bowl."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "Which element is the commonest in the universe?",
+   "a": "Hydrogen."
+  },
+  {
+   "q": "Where is most of the Earth's iron?",
+   "a": "In the core."
+  },
+  {
+   "q": "What is a half-life?",
+   "a": "The time in which half of a sample of radioactive atoms change."
+  },
+  {
+   "q": "Name one thing stars make.",
+   "a": "Carbon, oxygen or iron."
+  },
+  {
+   "q": "Name two ways salt leaves the sea.",
+   "a": "With sea spray and as rock salt in drying lagoons, or into hot rock on the sea floor."
+  },
+  {
+   "q": "What does a radio telescope listen for?",
+   "a": "Radio waves from space, such as those given out by molecules."
+  }
+ ],
+ "warm": {
+  "words": [
+   "HELIUM",
+   "STARS",
+   "CRUST",
+   "CLOCK",
+   "SALTY"
+  ],
+  "quiz": [
+   [
+    "The Earth is mostly hydrogen.",
+    false,
+    "It is mostly iron, oxygen, silicon and magnesium."
+   ],
+   [
+    "Stars make elements up to iron.",
+    true,
+    "Fusion gives out energy up to iron."
+   ],
+   [
+    "Radio waves can find molecules in space.",
+    true,
+    "Each kind gives out waves at exact wavelengths."
+   ],
+   [
+    "The Earth's crust is a fair sample of the whole Earth.",
+    false,
+    "Most iron sank to the core."
+   ],
+   [
+    "Two clocks that agree are more trusted.",
+    true,
+    "They check each other."
+   ],
+   [
+    "A meteorite can date the Earth.",
+    true,
+    "It formed with the Earth and was not remade."
+   ],
+   [
+    "The sea only gains salt.",
+    false,
+    "Salt also leaves."
+   ],
+   [
+    "The sea's pH is rising.",
+    false,
+    "It is falling slightly."
+   ],
+   [
+    "Phosphine on Venus is settled.",
+    false,
+    "It is still argued about."
+   ],
+   [
+    "Helium in a balloon came from the Big Bang.",
+    false,
+    "It formed from breakdown of radioactive atoms in rock."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Hydrogen",
+     "Helium",
+     "Iron",
+     "Water"
+    ],
+    "Water",
+    "The first three are elements."
+   ],
+   [
+    [
+     "Zircon",
+     "Meteorite",
+     "Chondrite",
+     "Wood"
+    ],
+    "Wood",
+    "The first three are used in dating the Earth."
+   ],
+   [
+    [
+     "Core",
+     "Mantle",
+     "Crust",
+     "Cloud"
+    ],
+    "Cloud",
+    "The first three are layers of the Earth."
+   ],
+   [
+    [
+     "Fusion",
+     "Neutron star",
+     "Cosmic ray",
+     "Sandwich"
+    ],
+    "Sandwich",
+    "The first three are processes or objects in space."
+   ],
+   [
+    [
+     "Joly",
+     "Kelvin",
+     "Patterson",
+     "Newton"
+    ],
+    "Newton",
+    "The first three tried to date things on the Earth or sea."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "terms",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "a1",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a2",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "a1",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
+  ]
+ }
+}

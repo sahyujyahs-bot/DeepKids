@@ -1,0 +1,23 @@
+{
+ "unit": "sci.the-very-small.inside-the-atom.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "experiments.0.flow.4.do",
+   "value": "Now read this list of what each atom usually does, and copy it beside your predictions. Lithium gives 1. Beryllium is awkward: it gives 2 in water, but its compounds mostly share. Boron mostly shares. Carbon shares. Nitrogen mostly shares, and takes 3 in a few salts. Oxygen takes 2. Fluorine takes 1. Neon does nothing. Sodium gives 1. Magnesium gives 2. Aluminium gives 3. Silicon shares. Phosphorus mostly shares, and takes 3 in a few salts. Sulphur takes 2. Chlorine takes 1. Argon does nothing. Helium does nothing. Hydrogen gives 1 in acids, and in a few metal compounds takes 1. Mark each row as a match or a miss."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Vasubandhu's argument, the Vaisheshika reply and the Chandogya Upanishad passage (all paraphrased; need a reader of the texts)",
+    "Rust Race: the expected speed of rust in the salt cup (1 to 3 days) has not been tried"
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (13 Dec 2026): 1 confirmed, 0 corrected, 1 softened, 2 left."
+  }
+ ]
+}

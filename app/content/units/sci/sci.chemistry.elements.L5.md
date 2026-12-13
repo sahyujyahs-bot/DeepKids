@@ -649,7 +649,6 @@ Nithya looked at the empty box she had drawn in her notebook. 'Miss, how do you 
 
 ## Videos
 - **The Periodic Table Explained: Groups, Periods and Element Families** (Next Generation Science, 3 min) id `2fHwiEhra3M`: To see how the periodic table is a map, with rows, columns and families. *Check:* Found by search: "The Periodic Table Explained: Groups, Periods and Element Families" by Next Generation Science, 3 minutes, 16 seconds. Judged by title, channel and length; the description was not read.
-- **A video on iodised salt in India** (To find: an Indian health or science channel, 5 min) id `to find`: To see why iodine is added to salt in India and what goitre is. *Check:* Find a short video on iodised salt. Check it is accurate on goitre and iodine, and that a parent previews it.
 - **Marguerite Perey and the Element That Vanished in 22 Minutes** (Stories of Time, 6 min) id `doaFHp12lDI`: To hear how a woman scientist found francium, one of the last elements to be discovered. *Check:* Found by search: "Marguerite Perey and the Element That Vanished in 22 Minutes" by Stories of Time, 6 minutes, 2 seconds. Judged by title, channel and length; the description was not read.
 
 ## Quiz
@@ -721,11 +720,11 @@ Nithya looked at the empty box she had drawn in her notebook. 'Miss, how do you 
 ## Jokes
 - Why did the girl say argon is the laziest gas? *Its name means lazy in Greek, and it hardly reacts with anything.*
 - Why was the periodic table such a good teacher? *It always put the right group in the right period.*
-- What did the teacher say to the student who left a gap in her table? *'Do not worry. A gap is just a prediction in disguise.'*
-- Why did the girl line up the elements in rows of eight? *She wanted every eighth one to behave the same, like a bus timetable.*
+- What does helium say when it laughs? *He, he, he!*
+- Why are elements in the same column like cousins? *They look different, but they behave in the same way.*
 - Why did the student draw hydrogen twice on her table? *She could not decide where it belonged, and neither can the chemists.*
 - Why did the gallium spoon vanish at tea time? *It could not take the heat. It melts at 29.8 degrees.*
-- What is a chemist's favourite kind of map? *One with 118 places and a few gaps.*
+- Why did Mendeleev leave empty seats in his table? *He was saving them for guests who had not arrived yet.*
 - What did the girl write when asked for the fifth element? *'Earth, water, fire, air, and space to think.'*
 
 ## Connected maths

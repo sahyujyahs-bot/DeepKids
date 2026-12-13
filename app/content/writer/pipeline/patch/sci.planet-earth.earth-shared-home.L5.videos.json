@@ -1,0 +1,7 @@
+{"unit": "sci.planet-earth.earth-shared-home.L5", "ops": [
+{"op": "set", "path": "videos.0", "value": {"title": "Down To Earth - The Overview Effect", "channel": "NASA Johnson", "mins": 2, "youtube": "5L6eqgnmlPo", "why": "To hear astronauts describe what the Earth looks like from space, with no borders on it."}},
+{"op": "set", "path": "videos.1", "value": {"title": "How do ocean currents work?", "channel": "TED-Ed", "mins": 5, "youtube": "p4pWafuvdrY", "why": "To see how currents carry water and warmth around the whole world."}},
+{"op": "set", "path": "videos.2", "value": {"title": "Smallpox eradication: Science, solutions, solidarity", "channel": "World Health Organization (WHO)", "mins": 3, "youtube": "Di3T2-IiFTs", "why": "To see how countries shared knowledge and work to end a disease for everyone."}}
+],
+"dropped": [],
+"leftover": []}

@@ -1,0 +1,60 @@
+{
+ "unit": "sci.india.unity-in-diversity.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.0.description",
+   "value": "India holds roughly 140 crore people, more than any other country. To say that they are diverse is easy. To say how, with numbers, takes a census. India has held one about every ten years since 1881. The last complete one was in 2011, and most of the figures in this lesson come from it. A new census, Census 2027, is under way: the houses were listed in 2026, and the count of people is set for early 2027. A census does more than count. It decides which boxes a person may tick, and so it shapes how a country sees itself. A person who speaks three languages at home must still name one mother tongue."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.examples.1",
+   "value": "Counting by caste for all communities was last done in 1931. In 2025 the government decided that the new census will count caste again, and people argue over whether that will reduce unfairness or harden divisions."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.0.parent",
+   "value": "The shares come from the 2011 census, the last complete one, as reported. A new census, Census 2027, is under way, and its figures are not out yet."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "A slogan that everyone repeats deserves a hard look. Followers of Ambedkar say that 'diversity' makes caste sound like one more pleasant variety, when it was a ranking that crushed people. Voices from the South have said that the unity on offer was designed in Delhi, in Hindi. People of the North-East report that the rest of India knows little about them. In 2014 a government committee, led by M. P. Bezbaruah, reported that they face insults and attacks in big cities, and made recommendations for their safety and for better knowledge of the region. From another side, some thinkers hold that real unity needs one shared culture, and that too much stress on difference weakens the country."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.perspectives.1.who",
+   "value": "Leaders of the Dravidian movement, and many voices from the North-East"
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.perspectives.2.who",
+   "value": "Thinkers of the Hindu nationalist movement"
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "The same Akbar who preached peace with all conquered kingdom after kingdom. When the fort of Chittor fell in 1568, he ordered a general killing of those inside. Accounts give a figure of around thirty thousand dead, and they differ on how many were fighters and how many were not. That was before the years of debate, and some historians think the memory shaped his later change. Others see a clever ruler who knew that an empire of many faiths could not be held by one faith's law. In 1582 he drew a small circle of courtiers into a set of beliefs of his own. Strict Muslim scholars of his day called him a heretic for all of this."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "When India became free in 1947, the land was divided into India and Pakistan. About one and a half crore people, by some estimates more, left their homes to cross the new borders. Estimates of the dead run from about two lakh to twenty lakh, killed by neighbours and mobs. Since then, riots have taken many lives. They happened in Delhi in 1984, in Mumbai in 1992 and 1993, in Gujarat in 2002, in Manipur from 2023, and in other places. Dalit and adivasi families are still attacked in some villages for claiming equal rights. These are painful facts, and they are also not the usual day. On most days, in most places, people of different communities buy, sell, study, travel and work together."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Ashoka and Akbar: edict wording is as usually read in translation, and the Kalinga edicts omitting the regret edict is the scholars' account; a historian of the period could confirm the wording.",
+    "Chittor 1568: sources differ on the number killed and on who they were; the text now says so.",
+    "Crop origin table: rice, coconut, tamarind, sesame, sugarcane, ginger, onion and lime are left as 'argued' by design; the other regions are broad and from standard sources.",
+    "Views of the Dravidian movement and of Hindu nationalist thinkers are given as movements' views, with no named person or work; a reader of their works could add named sources."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep fields only. Nothing has been tried at home. The main investigation is a survey of one family meal against a printed table of crop origins, which the later helper must write out and check. Care taken: no ranking of religions, regions, languages, castes or genders, census numbers given as counts in every thousand, caste named plainly as unjust, violence told in one brief card with a note on what to do if a child feels unsafe, and rival political views stated in their own strongest words. Later parts must keep to this: no quiz, game or activity may ask the child's own religion, caste or community, no item may mark an opinion about unity as right or wrong, no joke may touch a faith, food habit, accent or community, and food activities must work for vegetarian and non-vegetarian homes alike and involve no tasting of anything unfamiliar. Existing lessons already use Made Where (a survey of 20 home things), the variety count on a plate, the Two Calendars Test, a festival of care, and Map the Anthem. Do not repeat them. Topics kept for the other India lessons of this class and touched here in one line only: national symbols and languages on the banknote, states and their features, heritage sites, the freedom struggle, government and rights. Fact check 8 Dec 2026 (pass 1): about 20 items checked. Fine: Census 2011 religion shares (PIB: 79.8, 14.2, 2.3, 1.7, 0.7, 0.4, 0.7, 0.2 percent), 121 languages from 1,369 mother tongues, Kollam copper plates of 849 CE with Arabic, Pahlavi and Hebrew signatures, Varshney city pairs (Calicut and Aligarh), Lowe 2021 cricket experiment, harmonium ban on All India Radio 1940 to 1971, Dwarkanath Ghose 1875, and the origins of mango, pepper, brinjal (domesticated in more than one place), cucumber, okra (thought African). Corrected or softened: sweet orange card replaced by apricot (origin spans NE India and China), tamarind and brinjal wording, Ashoka apology claim, Gond/Bhil/Santal sizes, sample meal counts recomputed by program, game win rates re-simulated (about 9, 8 and 7 teams in 10 within eight rounds for 2, 3 and 4 players). Review 1: nine quiz items replaced, Childline 1098 added. Second fact check (13 Dec 2026): 15 confirmed (ST 8.6 and SC 16.6 percent and 705 listed tribes; Parsis 57,264; Census 2027 under way with caste in the second phase; Bezbaruah committee of 2014; Akbar pilgrim tax 1563, jizya 1564, Ibadat Khana 1575, Jesuits at Fatehpur Sikri 1580; Ashoka Thirteenth Rock Edict figures of 100,000 killed and 150,000 carried away; Ajivika caves at Barabar; Partition ranges; toor, ragi and bajra origins), 0 corrected, 5 softened (census wording now sourced; Chittor number and who died; Partition ranges; Bezbaruah recommendations; named Annadurai and Golwalkar removed), 4 left."
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "unit": "sci.genetics.genes-switch.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "In the winter of 1944 to 1945, part of the Netherlands was cut off by war, and people starved for about five months. Decades later, scientists found people who had been in the womb then, by now about sixty. In 2008 Bastiaan Heijmans and colleagues reported a small difference. People whose mothers were starving around the time of conception had slightly fewer methyl marks on one growth gene. Their brothers or sisters of the same sex had slightly more. In India, Chittaranjan Yajnik's team in Pune followed village mothers and their babies. They reported that a mother's levels of two vitamins in pregnancy went with how her child's body handled sugar at six years old. By twelve years part of that link had faded. These studies show a link. They cannot show that the marks caused later illness."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.1.who",
+   "value": "Plant scientists such as Lincoln Taiz, who doubt that plants are conscious"
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.1.explanation",
+   "value": "This is a chemical response that follows from temperature. The words memory and decision are borrowed from animal minds, and this view holds that they explain nothing more."
+  }
+ ]
+}

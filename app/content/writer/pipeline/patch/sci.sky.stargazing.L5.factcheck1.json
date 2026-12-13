@@ -1,0 +1,136 @@
+{
+ "unit": "sci.sky.stargazing.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "About 130 BCE the Greek astronomer Hipparchus sorted the stars into six classes. The brightest were first class and the faintest he could see were sixth. In 1856 Norman Pogson, an English astronomer who later ran the Madras Observatory, made this exact. At Madras he worked with the Indian astronomer Chinthamani Ragoonatha Chary, who in 1867 found that a star in the southern sky changes in brightness. That is perhaps the first discovery of its kind by an Indian in modern times. A star of magnitude 1 is 100 times as bright as one of magnitude 6. Each step is about two and a half times. Things brighter than first class get zero or negative numbers. Sirius, the brightest star of the night, is about minus 1.5. Venus at her brightest is about minus 4.6. The number of the faintest star you can see tells how dark your sky is."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "No star moves when you see a 'shooting star'. Count the stars afterwards, and all are in place. The streak is close to home, about 80 to 120 kilometres above the ground. A grain, often no bigger than a grain of sand, has met the Earth's air. It arrives at between 11 and 72 kilometres each second. That is about 10 to 80 times as fast as a rifle bullet. At such a speed the grain squeezes and heats the air in front of it, and the grain itself boils away. The glowing trail of hot air and vapour is what you see. It lasts about a second. On any dark night a patient watcher sees a few of these each hour."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.0",
+   "value": "A bright meteor may come from a piece no bigger than a grape."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.1",
+   "value": "A piece the size of a fist can sometimes survive to reach the ground as a meteorite."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "A comet is a lump of ice and dust. Each time one passes near the Sun, some ice turns to gas and sets dust free. The dust spreads along the comet's whole path, like sand leaking from a lorry along a road. The Earth's path crosses some of these roads. We reach each crossing on the same date every year. In 1866 the Italian astronomer Giovanni Schiaparelli showed that the August meteors follow the same path as a comet seen four years earlier. The strongest showers are the Perseids, about 12 August, and the Geminids, about 14 December. For most of India the August nights are cloudy with monsoon. For most of India December skies are clearer, so the Geminids are often the best shower to watch, though the northeast monsoon can cloud the Tamil Nadu coast."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.examples.2",
+   "value": "A Chinese record of stars falling like rain in 687 BCE is often taken to be the Lyrids."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.perspectives.1.explanation",
+   "value": "In many Indian homes people fast, stay indoors or bathe when an eclipse ends. These customs carry many meanings for the families who keep them. One of them, staying in, also protects eyes. Science finds no physical reason for the others, and a family may still keep them for its own reasons."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "A star rises at the same point on the horizon every night of the year. A sailor who knows a chain of stars that rise at one point has a compass that needs no magnet. The lesson on reading the night sky tells how Pacific navigators found small islands this way. Sailors of the Indian Ocean did the same. Arab and Indian pilots measured the height of the Pole Star with a small wooden board on a knotted string, called a kamal. The knots stood for known ports. Indian coastal pilots kept handwritten sailing guides and charts that give Pole Star heights for many ports. Fishing communities on the Tamil and Kerala coasts still name stars that mark seasons and directions."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.0.who",
+   "value": "Researchers such as Marie Dacke, who study how animals find their way"
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "The sky changes. In July of 1054 CE, court astronomers in China recorded a 'guest star' near the horn of Taurus. It was bright enough to see in daylight for about three weeks. Today a glowing cloud of gas lies at that spot. On the night of 23 February 1987, at an observatory in Chile, a telescope operator named Oscar Duhalde stepped outside. He looked up at a faint neighbouring galaxy and noticed a star that should not be there. The same night Ian Shelton found the star on a photograph, and Albert Jones, an amateur in New Zealand, saw it too. It was the nearest supernova in almost four hundred years. Several people noticed it within hours, some by eye and some on photographs."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "The sky changes. In July of 1054 CE, court astronomers in China recorded a 'guest star' near the horn of Taurus. It was bright enough to see in daylight for about three weeks. Today a glowing cloud of gas lies at that spot. On the night of 23 February 1987, at an observatory in Chile, a telescope operator named Oscar Duhalde may have been the first to notice a star that should not be there, beside a faint neighbouring galaxy. The same night Ian Shelton found the star on a photograph, and Albert Jones, an amateur in New Zealand, saw it too. It was the nearest supernova in almost four hundred years. Nobody's telescope found it before a person's eye did."
+  },
+  {
+   "op": "set",
+   "path": "applications.4",
+   "value": "Sailors of the Indian Ocean measured the height of the Pole Star with a small wooden board on a knotted string, called a kamal. The knots stood for known ports. Indian coastal pilots kept handwritten sailing guides with Pole Star heights for many ports."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.against",
+   "value": "The pull of a planet on a newborn is far smaller than the pull of the people in the room. In 1985 the physicist Shawn Carlson ran a test, published in the journal Nature, in which astrologers matched birth charts to personality reports no better than by chance. Later tests have not found a different result."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.claim",
+   "value": "A rock carving at Burzahom in Kashmir is a record of an exploding star."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.who",
+   "value": "Researchers such as Mayank Vahia and Hrishikesh Joglekar, in papers from about 2011"
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.for",
+   "value": "The carving shows two bright round objects in the sky above hunters. The supernova remnant they name, HB9, is dated to about 5700 BCE, give or take a thousand years, and lies in a part of the sky that fits the star patterns they read."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.against",
+   "value": "The carving is thought to date from about 3000 to 1500 BCE, thousands of years after that supernova, so the match is uncertain. Other scholars say the two discs could be the Sun and the Moon, and that the star-pattern reading cannot be tested."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.who",
+   "value": "Researchers such as Duane Hamacher, who worked with elders, in a paper of 2018"
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.for",
+   "value": "Stories written down in the 1800s and 1900s describe the red stars Betelgeuse, Aldebaran and Antares as growing brighter and fainter. These red giant stars really do vary, slowly and slightly. Europeans first wrote about Betelgeuse varying in the 1830s."
+  },
+  {
+   "op": "set",
+   "path": "spotted.1.text",
+   "value": "In some months, before sunrise, look east for a very bright steady light low over the rooftops. A sky column will tell you if it is Venus. In Tamil the morning star is vidivelli. Notice that it does not twinkle much, and that in other months Venus shows in the west after sunset."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.2.why_open",
+   "value": "Betelgeuse is a huge red star near the end of its life. Most estimates say within about a lakh (100,000) years, and nobody can say whether it will be much sooner or later. Astronomers cannot see the core of the star, where the answer lies."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.source",
+   "value": "The Nasadiya hymn, the creation hymn of the Rig Veda"
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.source",
+   "value": "A teaching of the Chandogya Upanishad about the space in the heart"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Home trial: how to make the dot faint enough with a phone or small torch, and whether ten tries each way show a clear difference.",
+    "Shower dates and parent bodies (Perseids, Geminids and Phaethon, Leonids), the 1833 Olmsted report, and Emlen 1967: standard values, not searched in pass 1.",
+    "Hamacher's 2018 reading of Betelgeuse, Aldebaran and Antares in Aboriginal stories.",
+    "The Indian use of the kamal, and the Indian pilot books with Pole Star heights: check a history of Indian Ocean navigation.",
+    "Wording of the Nasadiya hymn and the Chandogya teaching, as paraphrased."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Written from reading and working out on paper, not yet tried at home. The main investigation is done indoors at night, so it works in any season and under cloud. It needs a room that can be made dark, two people, and a very faint dot of light. To make the dot, prick one small hole with a pin in a piece of thick dark paper or card, and tape it over a small torch or over a phone screen set to its lowest brightness. Add sheets of white paper under the card until the dot is only just visible from across the room. Both people sit in the dark for at least 15 minutes first, with no screens. The hard part is getting the dot faint enough: if the child can see it easily with a straight look, add paper or step farther back. Some children find it hard to hold their gaze to one side, so stick a small glow mark or a pale paper spot a fist-width beside the dot as a place to look. Outdoor follow-up from a window or terrace with a grown-up: count the stars of Krittika, or of any faint group, with a straight look and a sideways look. Never look at the Sun, and do not use binoculars in this lesson.\n\nFact check 8 Dec 2026 (pass 1): 13 items checked. 6 fine (Falchi 2016, Kyba 2023 at 9.6 per cent a year, the Hanle Dark Sky Reserve notified December 2022, the 1987 supernova sightings, Pogson's 1856 rule and his Madras post, Dacke 2013 and the 2008 harbour seal report, the Emu in the Sky and its egg timing), 4 corrected or softened (the Burzahom carving is thought to be 3000 to 1500 BCE and the supernova it is linked to is about 5700 BCE; the Lakshadweep pilot books were not found and are now general Indian pilot guides; the Chinese record of 687 BCE; the rifle-bullet comparison), 1 added credit (Chinthamani Ragoonatha Chary), 5 left open."
+  }
+ ]
+}

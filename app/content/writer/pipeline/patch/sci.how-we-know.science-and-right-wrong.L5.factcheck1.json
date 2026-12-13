@@ -1,0 +1,55 @@
+{
+ "unit": "sci.how-we-know.science-and-right-wrong.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "Dolly the sheep was born in Scotland on 5 July 1996. Scientists took the nucleus, the part holding the genes, from an udder cell of an adult ewe. They put it into an egg whose own nucleus had been removed. The egg grew into a lamb with the adult ewe's genes. Until then most biologists thought a grown-up body cell could never start again from the beginning. The team fused 277 eggs. Only 29 began to grow, and one lamb was born. Ian Wilmut and Keith Campbell led the team, and accounts differ on who deserves more of the credit. Cloning has since been done in India too."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "The great Indian bustard is a tall, heavy bird of the dry grasslands of Rajasthan and Gujarat. Around 130 to 150 are thought to be left in the wild. The same open land is among India's best for solar and wind power, which the country needs in order to burn less coal. The birds see poorly straight ahead, and they fly into power lines and die. In 2021 the Supreme Court ordered power lines across a huge area to be put underground. Power companies said this would cost so much that clean energy would slow down. In 2024 the Court withdrew the blanket order and set up a committee of experts to decide place by place. In December 2025 it gave a final order for named priority areas."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.0.parent",
+   "value": "The great Indian bustard numbers about 130 to 150 in the wild. The Supreme Court ordered lines buried in 2021 and withdrew its blanket order in 2024. Do not tell the child the court's answer unless asked."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "Care for the patient is an old rule in India. The Charaka Samhita, compiled about 2,000 years ago, includes an oath for students of medicine. Each student promises to work for the good of the sick and to be faithful to them. The exact words are for a reader of the text to check. Today the Indian Council of Medical Research publishes national guidelines, and every study needs an ethics committee's approval. Rules can still fail. In 2009 and 2010 a project gave a new vaccine to about 23,000 girls in Andhra Pradesh and Gujarat. Many lived in hostels, and wardens signed consent forms in place of parents. The government stopped the project, and a committee of Parliament later criticised it sharply."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.0.do",
+   "value": "Write each case on a card. 1. In 1984, a gas leak from a pesticide factory in Bhopal harmed thousands of people who lived beside it. 2. From 1932 to 1972, doctors in Tuskegee, in the United States, watched men with a curable illness. They did not treat the men or tell them the truth. 3. In 1951 a hospital in Baltimore took cells from Henrietta Lacks, a patient, without asking. Her cells are still used in laboratories. 4. In 2009 and 2010, a vaccine project in India reached about 23,000 girls. Some consent forms were signed by hostel wardens."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "In 1971 the philosopher John Rawls proposed a test for fair rules. Imagine choosing the rules before you know who you will be: rich or poor, healthy or ill, owner or worker. Behind this 'veil' you would protect the worst-off place, because it might be yours. Amartya Sen replied with two Sanskrit words. Niti is the correctness of rules. Nyaya is the justice of the lives people actually end up living. Martha Nussbaum added that Rawls's choosers are all adult humans. A mouse, a river and a child of the year 2200 can never take a seat. Some courts have tried another way: in April 2022 a judge of the Madras High Court at Madurai declared 'Mother Nature' a living being with the status of a legal person."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.fair_test",
+   "value": "The number of beans, the four roles and the type of case stay the same. The one thing that changes is whether the person knows their own role. Each person does both rounds, and each round uses a new but similar case card. At least two people take part, and four are better. With four people, let two use Card 2 in Round 1 and Card 1 in Round 2, so the cards are not the only difference between rounds."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Bhopal: about 40 tonnes of methyl isocyanate and the government's count of about 3,800 immediate deaths (from memory of standard sources; one more check).",
+    "Golden rice: Philippines approval 2021, court reversal 2024. GM mustard: approval 2022, split verdict 2024.",
+    "The Charaka Samhita's oath for medical students (exact wording); Jaimini's sutras on perception and dharma; the Tattvartha Sutra line in chapter 5.",
+    "Rashida Bee and Champa Devi Shukla, prize of 2004; Esvelt 2014; 2018 Moral Machine figure of about 4 crore answers."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "All parts are planned on paper and have never been tried at home. The Class 4 lesson already teaches the two kinds of question, values, hard choices, the steps of medicine testing, the 1937 syrup and the 1957 pill, pain in laboratory animals, the case for and against animal testing, the three Rs, Rukmini Devi Arundale, consent, Bt cotton, the Bt brinjal hearings and waiting or acting. This lesson gives none of those more than a line. No part may preach an answer: each dilemma must leave at least two views standing. Bhopal, Tuskegee and the vaccine project are told as facts without frightening detail. The embryo card gives both views of when a human life gains standing, and no part should ask a child to rule on it. The story is built on a real elephant and real places with imagined people. Later parts must not repeat: the Same Facts Test, Is or Should sorting, the Empty Chair, Say It Back, the Choice Diary, A Fair Way to Decide, Check or Weigh, the One-in-Fifty Bean Test, Four Voices, Plan a Fair Trial of a Kashaya, the Key and Thread Blind Test, the Sharing Game, the Add-Up Test, the Swap Market. Fact check 8 Dec 2026: 22 items checked; 14 fine (Dolly 277 eggs, 29 embryos, one lamb; Tuskegee 1932 and 600 men; Lacks 1951; Samrupa and Noori; Arikomban dates; Madras High Court April 2022; Bhopal waste moved 2025; HPV project 2009-10 and seven deaths; bustard counts and Supreme Court orders); 5 corrected or softened (HPV girls about 23,000, bustard 130 to 150, Wilmut and Campbell credit, Charaka oath wording, December 2025 final order added); 4 left open for pass 2."
+  }
+ ]
+}

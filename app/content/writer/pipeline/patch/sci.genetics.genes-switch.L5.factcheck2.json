@@ -1,0 +1,29 @@
+{
+ "unit": "sci.genetics.genes-switch.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "The lesson on inheritance tells how the food given to a bee grub decides whether she grows into a queen or a worker. Mice gave a sharper test. One breed of mouse carries a gene that, when switched on everywhere, makes the fur yellow and the body fat. In 2003 Robert Waterland and Randy Jirtle fed some pregnant mice of this breed extra helpings of four things in food. They were folic acid, vitamin B12, choline and betaine. These supply the raw material for methyl marks. Their pups carried the same gene, letter for letter. But more of the pups were brown and lean. The gene had been marked shut while the pups were forming. Pups of the same breed whose pregnant mothers ate the ordinary food were mostly yellow."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "A desert locust living alone is green or sandy, walks slowly and avoids other locusts. Crowd the same locust together with others, and within hours they begin to seek company. Their young grow up black and yellow, with larger brains and stronger flight muscles. These are the swarming locusts who crossed Rajasthan and Gujarat in 2019 and 2020. For a long time people held that the two were different kinds of insect. From 1921 Boris Uvarov showed that such forms are one kind. The DNA is the same. Being touched again and again on the hind legs is one of the signals. That touch sets off a chemical in the locust's nerves, and many genes change how busy they are."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The 'whole' invocation opens chapter 5 of the Brihadaranyaka Upanishad, and Indra's net was developed by Huayan teachers from the Avatamsaka Sutra: for a reader of those texts.",
+    "Aristotle argues for parts forming one after another in 'On the Generation of Animals', book 2: for a reader of that text.",
+    "Uvarov: the unit now says 'from 1921'; the 1921 paper (a revision of the genus Locusta) is confirmed, but a page that says when he first showed this for the desert locust itself was not found."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (13 Dec 2026): 11 confirmed (CC the cloned kitten, Waterland and Jirtle 2003, Nature 2014 comment by Richardson and colleagues, Tonegawa 1976, Waddington 1942, Ge 2018 turtle gene, Jensen 2018 green turtles, Coen 1999 with Linnaeus, Dias and Ressler 2014 with the criticism, Vavilov, Weismann), 1 corrected (the nutrients fed to the mice named), 1 softened (Uvarov), 3 left."
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "unit": "sci.india.states-and-features.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "challenging.2.against",
+   "value": "Some model experiments suggest that the mountains matter most for the summer monsoon, by keeping cold, dry northern air away from the warm, wet air over India. India's low latitude may already keep its winters fairly mild. How much the mountains add in winter is less tested."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The model studies on the Himalaya and winter cold (challenging view 3): the summer-monsoon blocking studies (Boos and Kuang, 2010) were found; a model study on winter cold in India was not. Needs a reader of the papers."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (13 Dec 2026): 3 confirmed (Kanyakumari May maximum 32.5 degrees and Hyderabad 38.8 degrees, from IMD 1991 to 2020 normals as shown on Wikipedia, agree with the card ranges; the 1948 Hyderabad report, whose estimate of 27,000 to 40,000 deaths agrees with 'many thousands'), 0 corrected, 1 softened (the Himalaya model sentence), 1 left."
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "unit": "sci.nothing-and-forever.zero.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.4.perspectives.1.who",
+   "value": "Some writers who stress philosophy"
+  }
+ ]
+}

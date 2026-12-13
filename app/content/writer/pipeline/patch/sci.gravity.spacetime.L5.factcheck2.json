@@ -1,0 +1,45 @@
+{
+ "unit": "sci.gravity.spacetime.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.16.examples.0",
+   "value": "Sanjeev Dhurandhar at IUCAA in Pune, with B. S. Sathyaprakash, published in 1991 a way to choose which expected wave patterns to match against the noisy data, so that a faint wave could be found."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.1",
+   "value": "In 1995, Bala Iyer of the Raman Research Institute in Bengaluru, with French and American scientists, helped calculate the shape of the wave from two circling black holes more exactly. The detectors search for that shape."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.2",
+   "value": "The Indian physicist C. V. Vishveshwara showed in 1970 how a disturbed black hole rings. The lesson on black holes tells his story."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.4.do",
+   "value": "In a fourth colour, mark India's part: 1955 Raychaudhuri's equation, 1970 C. V. Vishveshwara and the ringing black hole, 1991 Dhurandhar and Sathyaprakash's matching idea, 1995 Bala Iyer's wave shapes, and 2023 the approval of LIGO-India."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.2.do",
+   "value": "Below the line, in a second colour, mark the first tests: 1919 the eclipse, 1964 the radar test with Venus (proposed 1964, echoes timed in 1966 and 1967), 1974 the two dead stars of Hulse and Taylor."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.9.why",
+   "value": "Le Verrier found Mercury's extra turn in 1859. Light-bending came in 1919, the radar delay in 1966 and 1967 (Shapiro proposed the test in 1964) and gravitational waves in 2015."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": []
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (13 Dec 2026): 9 confirmed, 3 corrected, 1 softened, 0 left."
+  }
+ ]
+}

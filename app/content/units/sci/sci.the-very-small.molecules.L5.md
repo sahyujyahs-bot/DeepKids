@@ -756,13 +756,13 @@ The bulbul swallowed a seed and flew away.
 - Which would you rather have for finding a shape: a camera, or a feeling tip? Why?
 
 ## Jokes
-- Why did the four dots on the paper ball get full marks? *They were the best spread.*
+- Why do the four hydrogens in methane stand as far apart as they can? *Even atoms need their space.*
 - What do you call a chilli that is not hot? *A bird's snack.*
-- Why does the smell of tadka reach the door so slowly? *Its molecules zigzag by random bumps, like a walk with no map.*
-- What is the difference between an enzyme's pocket and a crowded bus? *On the bus everyone bumps and nothing happens. In the pocket, every bump is aimed right.*
-- Why did the girl drink curd after the chilli and not water? *Water just spreads the news.*
+- Why do molecules make bad drivers? *They bump into everything.*
+- Why is an enzyme a fussy eater? *Only one kind of molecule fits its pocket.*
+- Why did the chilli fall out with the water? *They never mix, but with curd it gets on fine.*
 - Who really makes the sweetness in a chewed roti? *The enzyme in your own saliva, and nobody ever says thank you to it.*
-- How does a chemist stop her model of methane from rolling off the table? *She stands it on its tripod, with the fourth leg pointing up.*
+- Why is carbon so popular? *It has four hands for four friends.*
 - What did the student say about her cooked egg white? *'It unfolded in the heat, just like me in the exam.'*
 
 ## Connected maths

@@ -1,0 +1,45 @@
+{
+ "unit": "sci.how-we-know.questioning-evidence.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "The more a claim would overturn, the stronger its evidence must be. In 1996 a man in Tamil Nadu announced that he could turn water into petrol with a herbal mixture. His supporters pointed to his public demonstrations and to the hope of a cheap fuel for ordinary people. If he had been right, the chemistry of fuels would have needed rewriting, because water holds no energy to burn. Scientists at a leading institute watched him work under their own conditions and reported that petrol was being slipped in. Later investigations found no sign that water had become fuel, and the claim was widely judged a fraud. A video, a stage demonstration or a famous person's praise is small evidence. A result repeated by strangers, with their own equipment, is large evidence."
+  },
+  {
+   "op": "set",
+   "path": "quiz.1.p",
+   "value": "A poster says 'Quantum water tunes your frequency by 40 per cent', with no unit and no instrument. Which warning sign fits best?"
+  },
+  {
+   "op": "set",
+   "path": "quiz.1.why",
+   "value": "'Quantum' and 'frequency' have exact meanings in physics, and the poster gives no way to measure either. The words are decoration."
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.p",
+   "value": "A commentator says a certain cricket bat brings centuries. What would you need to know to test the claim?"
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.opts.0",
+   "value": "How many centuries the same player scored with other bats"
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.p",
+   "value": "In a district, about half of all borewells give water wherever they are drilled. A diviner has found water in 200 of them. What does that show?"
+  },
+  {
+   "op": "set",
+   "path": "terms.27.example",
+   "value": "Meteorites, rocks of the Earth and rocks of the Moon all give ages that agree with roughly 455 crore years for the Earth."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.concept",
+   "value": "Even scientists argue about the label: the 2023 quarrel over theories of consciousness"
+  }
+ ]
+}

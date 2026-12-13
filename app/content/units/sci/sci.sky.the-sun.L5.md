@@ -802,14 +802,13 @@ Dr. Sarala thought. 'That is a good question,' she said, 'and I think it has mor
 - When a big space storm is on its way, who should be told first, and why?
 
 ## Jokes
-- How is the Sun's core like the exit of a temple festival crowd? *Getting out takes forever, because everybody goes in a different direction.*
+- Why would the Sun make a great cricketer? *It has been batting for billions of years and is still not out.*
 - Why does the Sun never need a crown? *It already has a corona.*
-- Why does a coin walk not get far from home? *Because half its steps undo the other half.*
+- Why does light from the Sun's core take so long to get out? *It keeps stopping to chat in the crowd.*
 - How many neutrinos does it take to change a light bulb? *None. They go straight through.*
-- What did the doctor say about the Sun's spots? *'Do not worry. They come and go every 11 years.'*
-- How much mass does the Sun lose every second? *About 4 million tonnes. Yet it weighs almost the same as it did last year.*
-- Why can a tree ring tell you about the Sun's past? *Quiet years and busy years leave different amounts of carbon-14 in each year's ring, so every ring is a page of the record.*
-- Why does a good astronomer never look at the Sun? *Because the best views come from a spacecraft.*
+- Why are sunspots so cool? *They really are cooler than the rest of the Sun's surface.*
+- Why is the Sun always on a diet? *It turns millions of tonnes of itself into light every second.*
+- What did the sunspot say to the solar flare? *'Why are you always so hot-headed?'*
 
 ## Connected maths
 - A day shows 5 spot groups and 19 spots in all. What is the Wolf number? Another day has 3 groups and a Wolf number of 52. How many spots did it have? **69 for the first day, and 22 spots on the second.**. Count 10 for each group, then add the spots. 10 times 5 is 50, and 50 plus 19 is 69. For the second day, 10 times 3 is 30, and 52 minus 30 is 22. (queues `math.number-sense.big-numbers.L5`)

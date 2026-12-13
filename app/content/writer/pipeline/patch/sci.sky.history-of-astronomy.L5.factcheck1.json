@@ -1,0 +1,120 @@
+{
+ "unit": "sci.sky.history-of-astronomy.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.0.description",
+   "value": "About 270 BCE Aristarchus of Samos proposed that the Earth spins and goes round the Sun. Almost nobody accepted it, and they had reasons. First, we feel no motion and no rushing wind. Second, a stone dropped from a tower lands at its foot. If the ground were racing eastward, the stone should be left behind. Third, if the Earth moved round the Sun, the stars should seem to shift through the year, and no one saw any shift. Ptolemy of Alexandria set out these points about 150 CE. Each was a fair reading of the evidence then at hand. The second can be tested at home. The careful test on a moving ship was made only in 1640, by Pierre Gassendi in France."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Walking Drop test, you may have guessed that the ball would land behind you. It landed beside your foot. Varahamihira and Brahmagupta made the same kind of guess about a turning Earth, and they were among the best astronomers of their age. The careful test was made only in 1640. So for a thousand years Aryabhata's idea was true and was also the less well supported one."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.perspectives.1.explanation",
+   "value": "Aryabhata's turning Earth deserved to be taken seriously. Prithudaka supported it in his commentary on Brahmagupta's book, at a time when most astronomers rejected it."
+  },
+  {
+   "op": "set",
+   "path": "quiz.2.p",
+   "value": "Why is a turning Earth a simpler way to explain the daily motion of the sky than a turning sky?"
+  },
+  {
+   "op": "set",
+   "path": "quiz.2.why",
+   "value": "One small movement of the Earth explains the daily motion of the whole sky, in place of a vast movement of everything else. About 860 CE Prithudaka was one of those who took Aryabhata's side."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "The Class 4 lesson gave Aryabhata's own picture: a person in a boat sees the bank slide backwards. He also gave the length of one turn as about 23 hours, 56 minutes and 4 seconds, which is very close to today's value. What followed is less often told. Varahamihira, in the next century, objected that birds leaving their nests could never get back to them. Brahmagupta, in 628 CE, asked why tall things do not topple. These were the leading astronomers of India, and their objections were the same as Ptolemy's. About 860 CE Prithudaka supported the turning Earth in his commentary on Brahmagupta. But some later commentators on Aryabhata read his verse to mean that the stars turn, and the Earth only seems to."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "Astronomers need exact tables for circles and angles. About 1400 CE Madhava of Sangamagrama, in what is now Kerala, found a way to write such values as endless sums. One of them gives the distance round a circle from the distance across it. Multiply by 4 times this sum: 1, minus a third, plus a fifth, minus a seventh, and on without end. He also found how to estimate the small remainder when you stop early. His students and their students kept the work going for two centuries. Nilakantha used it for the planets, as the Class 4 lesson tells. In the 1500s Jyeshthadeva wrote out the proofs in a book called Yuktibhasha. In Europe, James Gregory, Isaac Newton and Gottfried Leibniz found the same series in the 1660s and 1670s."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "A calendar drifts unless the length of the year is known very exactly. Guo Shoujing built a tower with a shadow-stick about 12 metres tall, so that the tip of its noon shadow could be read finely. He set up 27 observing stations across the empire. From their records he confirmed the year as 365.2425 days, a value an earlier Chinese calendar of 1199 had also used. That is the same value as the Gregorian calendar, which Europe adopted in 1582 and which we use today. China's state astronomers kept the longest unbroken record of the sky anywhere, with eclipses, comets and new stars dated to the day. European astronomy took almost no notice of any of this until Jesuit visitors began to translate it in the 1600s."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "In 1650 Maria Cunitz, in Silesia, published a book that made Kepler's difficult planet tables far simpler to use. Her husband wrote in the preface that the work was hers alone. In 1702 Maria Winkelmann Kirch, in Berlin, discovered a comet. The report went out under the name of her husband Gottfried, the royal astronomer. He said some years later that the find was hers. When he died in 1710, she asked for the post of assistant astronomer, whose work she had long been doing. The great mathematician Leibniz supported her. The Academy refused, saying it would be laughed at for employing a woman. She later worked at the observatory under her own son, and, by one account, was told to keep out of sight when visitors came."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "In 1650 Maria Cunitz, in Silesia, published a book that made Kepler's difficult planet tables far simpler to use. Some readers assumed her husband had written it, and he had to add a note saying he had not. In 1702 Maria Winkelmann Kirch, in Berlin, discovered a comet. The report went out under the name of her husband Gottfried, the royal astronomer. He said some years later that the find was hers. When he died in 1710, she asked the Academy for a minor post, to go on with the calendar work she had long done. Its president, the great mathematician Leibniz, admired her skill. The Academy still refused. She later worked at the observatory under her own son, and, by one account, was told to keep out of sight when visitors came."
+  },
+  {
+   "op": "set",
+   "path": "story.text.19",
+   "value": "'No.' Athai told them about Maria Kirch of Berlin, who found a comet in 1702. The report was sent in her husband's name. Later she asked for the post whose work she was already doing, and the academy refused."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.5.items.4.0",
+   "value": "An academy that turned down a woman for work she already did"
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "The Madras Observatory was founded in 1786, and for most of a century its Indian staff were listed as assistants. One of them, Chintamani Raghunathachari, worked there for many years. In 1867 he found that a star in the southern sky changes in brightness. It is reported to be the first discovery of its kind credited to an Indian in modern astronomy. Before the eclipse of 1871, and before Venus crossed the Sun in 1874, he wrote booklets in Indian languages. He wanted ordinary people to understand these events. Far away in Odisha, Samanta Chandrasekhar never saw a telescope. With instruments he made of wood and bamboo, he measured the sky for decades and wrote a great book on palm leaves. Scholars outside learned of it only in 1899."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "The Madras Observatory was founded in 1786, and for most of a century its Indian staff were listed as assistants. One of them, Chintamani Raghunathachari, worked there for about 35 years. In 1867 he found that a star in the southern sky changes in brightness. It is reported to be the first discovery of its kind credited to an Indian in modern astronomy. His account of the eclipse of 1871 was put into Indian languages. In 1874 he wrote a book about Venus crossing the Sun, as a talk between two people, in English and in Indian languages including Tamil and Telugu. So more people could read about these events. Far away in Odisha, Samanta Chandrasekhar never saw a telescope. With instruments he made of wood and bamboo, he measured the sky for decades and wrote a great book on palm leaves. Scholars outside learned of it only in 1899."
+  },
+  {
+   "op": "set",
+   "path": "terms.24.example",
+   "value": "Raghunathachari's account of the eclipse of 1871 was put into Indian languages so more people could read it."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.6.p",
+   "value": "Raghunathachari wrote a book on Venus crossing the Sun in 1874, in English and in Indian languages. Why might that matter for who hears about science?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.6.a",
+   "value": "Most science is written in English, so many people cannot read it. A book in a local language lets ordinary people understand an event and ask their own questions."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "Radha Gobinda Chandra was born in 1878 in a village in Jessore, in Bengal. He failed his school-leaving examination and took a job in the government treasury. Halley's Comet in 1910 made him want a telescope, and he bought a small one. In June 1918 he noticed a bright new star in the constellation Aquila and reported it. Others around the world had seen it that same night. He began estimating the brightness of variable stars and posting his results to the American Association of Variable Star Observers. Its members saw the quality of his work, and in 1926 the Association lent him a larger telescope. Over about 35 years he sent more than 37,000 observations. His neighbours reportedly thought the hobby odd for a clerk."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "Radha Gobinda Chandra was born in 1878 in a village in Jessore, in Bengal. He failed his school-leaving examination three times and took a job as a clerk in the government treasury. He watched Halley's Comet in 1910 and bought a small telescope. In June 1918 he noticed a bright new star in the constellation Aquila and reported it. Others around the world had seen it that same night. He began estimating the brightness of variable stars and posting his results to the American Association of Variable Star Observers. Its members saw the quality of his work, and the Association later lent him a larger telescope. Over about 35 years he sent more than 37,000 observations. His neighbours reportedly thought the hobby odd for a clerk."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.4.q",
+   "value": "A clerk who failed his school examination produced measurements that scientists trusted. What does an examination measure, and what does it miss?"
+  },
+  {
+   "op": "set",
+   "path": "story.text.11",
+   "value": "She told them about Radha Gobinda Chandra. He had failed his school examination. He counted coins by day and stars by night. He posted his estimates across the sea to a society of star-watchers in America."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "In 1920 Meghnad Saha, aged 26, published the equation that lets astronomers read a star's temperature from its light. He had grown up in a poor family near Dhaka, and had once been expelled from school for joining a protest against British rule. His equation could be tested only with a large telescope and a fine instrument for spreading starlight. India had neither. So the testing, and the discoveries that followed, were done in America. A generation later, Vainu Bappu returned from study abroad determined that Indian astronomers should test their own ideas. He chose a site at Kavalur in the Javadi Hills of Tamil Nadu, and had a large telescope designed and built in India."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "In 1961 the sociologist Robert Merton showed that independent, matching discoveries are common in science, and not rare. Madhava's series and Gregory's, and the limit found by Stoner and by Chandrasekhar, fit the pattern."
+  }
+ ]
+}

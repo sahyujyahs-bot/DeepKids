@@ -1,0 +1,38 @@
+{
+ "unit": "sci.light.light-tricks.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "The Original Double Slit Experiment",
+    "channel": "Veritasium",
+    "mins": 7,
+    "youtube": "Iuv6hY6zsd0",
+    "why": "To see light through two narrow openings make bright and dark bands, as Thomas Young showed."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "How 3D holograms work",
+    "channel": "Physics Girl",
+    "mins": 4,
+    "youtube": "0ics3RVSn9w",
+    "why": "To see how a hologram records light and rebuilds a whole picture from a patch of fringes."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "What Gives the Morpho Butterfly Its Magnificent Blue?",
+    "channel": "Deep Look",
+    "mins": 3,
+    "youtube": "29Ts7CsJDpg",
+    "why": "To see how fine rows of structure in a butterfly's wing make a colour that changes with the angle."
+   }
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "unit": "sci.sky.stargazing.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "A star rises at the same point on the horizon every night of the year. A sailor who knows a chain of stars that rise at one point has a compass that needs no magnet. The lesson on reading the night sky tells how Pacific navigators found small islands this way. Sailors of the Indian Ocean did the same. Arab and Indian pilots measured the height of the Pole Star with a small wooden board on a knotted string, called a kamal. The knots stood for known ports. Fishing communities on the Tamil and Kerala coasts still name stars that mark seasons and directions."
+  },
+  {
+   "op": "set",
+   "path": "applications.4",
+   "value": "Sailors of the Indian Ocean measured the height of the Pole Star with a small wooden board on a knotted string, called a kamal. The knots stood for known ports."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Home trial: how to make the dot faint enough with a phone or small torch, and whether ten tries each way show a clear difference.",
+    "The kamal in Indian use (Tamil and Malayalam rapalagai) rests on general histories only; whether Indian pilots kept written guides with Pole Star heights was not supported, so that claim was removed. A reader of Indian Ocean navigation history could add detail.",
+    "Wording of the Nasadiya hymn and the Chandogya teaching, as paraphrased."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Written from reading and working out on paper, not yet tried at home. The main investigation is done indoors at night, so it works in any season and under cloud. It needs a room that can be made dark, two people, and a very faint dot of light. To make the dot, prick one small hole with a pin in a piece of thick dark paper or card, and tape it over a small torch or over a phone screen set to its lowest brightness. Add sheets of white paper under the card until the dot is only just visible from across the room. Both people sit in the dark for at least 15 minutes first, with no screens. The hard part is getting the dot faint enough: if the child can see it easily with a straight look, add paper or step farther back. Some children find it hard to hold their gaze to one side, so stick a small glow mark or a pale paper spot a fist-width beside the dot as a place to look. Outdoor follow-up from a window or terrace with a grown-up: count the stars of Krittika, or of any faint group, with a straight look and a sideways look. Never look at the Sun, and do not use binoculars in this lesson.\n\nFact check 8 Dec 2026 (pass 1): 13 items checked. 6 fine (Falchi 2016, Kyba 2023 at 9.6 per cent a year, the Hanle Dark Sky Reserve notified December 2022, the 1987 supernova sightings, Pogson's 1856 rule and his Madras post, Dacke 2013 and the 2008 harbour seal report, the Emu in the Sky and its egg timing), 4 corrected or softened (the Burzahom carving is thought to be 3000 to 1500 BCE and the supernova it is linked to is about 5700 BCE; the Lakshadweep pilot books were not found and are now general Indian pilot guides; the Chinese record of 687 BCE; the rifle-bullet comparison), 1 added credit (Chinthamani Ragoonatha Chary), 5 left open. Second fact check (13 Dec 2026): 4 confirmed (shower dates and parent bodies, Olmsted 1833, Emlen 1967, Hamacher 2018, Ragoonatha Chary 1867 as R Reticuli, Burzahom dating as already softened), 0 corrected, 1 softened (handwritten Indian pilot guides removed), 3 left."
+  }
+ ]
+}

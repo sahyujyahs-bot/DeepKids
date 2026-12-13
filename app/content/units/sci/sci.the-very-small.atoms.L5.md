@@ -778,13 +778,13 @@ Nobody answered. Rukmini poured the beads back into their bowls and began counti
 
 ## Jokes
 - Why did the girl bring a ladder to the atom lesson? *Her teacher said the electrons would be on different levels.*
-- What do a proton and a hair in an 8 metre hall have in common? *Both are very hard to see from the other end.*
-- A girl counted 6 red, 6 white and 6 black beads and said, 'Carbon!' Her friend counted 6 red, 8 white and 6 black. What did the girl say? *'Carbon again, only heavier.'*
-- Why did the scientist take a gold ring to the bead stall? *She wanted to check that it had no gold beads in it.*
+- What did the electron say to the proton? *'I find you very attractive.'*
+- Why can you never trust an atom? *They make up everything.*
+- Why did the neutron never pick a side in the cricket match? *It is neutral.*
 - What did the teacher say about the tidy desk? *'It is mostly empty space, just like an atom, but with more pencils.'*
 - Why did the physicist always carry a pencil dot to the hall? *She wanted a proton she could point at.*
 - How many quarks have ever been found alone? *None. They only turn up in groups, like a school trip.*
-- Which rice is the heaviest in the universe? *Neutron-star rice. One teaspoon weighs billions of tonnes.*
+- What did the atom say when it lost an electron? *'I am positive I lost one!'*
 
 ## Connected maths
 - A proton is 100,000 times narrower than its hydrogen atom. Stretch the atom across a 6 metre room. How wide is the proton in millimetres? Is it thinner than a hair of 0.08 millimetre? **0.06 millimetre. Yes, it is thinner than a hair of 0.08 millimetre.**. 6 metres is 6,000 millimetres. 6,000 ÷ 100,000 = 0.06. 0.06 is less than 0.08, so the proton is thinner. (queues `math.fractions.fractions-of-a-whole.L5`)

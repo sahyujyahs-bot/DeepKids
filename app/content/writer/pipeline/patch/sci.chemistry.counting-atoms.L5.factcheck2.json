@@ -1,0 +1,18 @@
+{
+ "unit": "sci.chemistry.counting-atoms.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The paraphrases of the Tattvartha Sutra, the Samkhya Karika, Lucretius and Dharmakirti need a reader of those texts.",
+    "The home tests have not been tried. The cup where the colour fades depends on the dye."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (13 Dec 2026): 3 confirmed (cup 6 estimate of about 1.2 x 10^14 dye molecules recomputed from the stated 2 g per 100 mL and molar mass 500; rajma bean about 0.4 g from 100-seed weights of 38 to 47 g; rice grain 0.02 to 0.03 g from 1000-grain weights, average 27 g), 0 corrected, 0 softened, 2 left (old-text paraphrases and the home tests); Lomonosov wording already limited to reporting no weight gain in sealed glass."
+  }
+ ]
+}

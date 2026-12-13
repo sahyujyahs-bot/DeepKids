@@ -717,12 +717,12 @@ In Delhi, her cousin's family met them on the platform. Meenakshi hugged them, a
 - Why did the geography teacher bring a ladder to class? *To reach the high plateau.*
 - Why do geologists never say the Himalaya is finished? *Because it is still on the rise.*
 - What is the one clock in the Thar that never needs a battery? *A sand clock, because the sand keeps running.*
-- Why are mountain passes so popular? *Everyone wants to go through them.*
-- Why is a delta like a maths lesson? *It is triangular and it is all about change.*
+- Why did the plateau win the quiz? *It was top of the class and very level-headed.*
+- What did the river bring the sea as a gift? *A delta, and a little bit of the mountain.*
 - Why did the farmer from the plains win the quiz? *She was very well grounded.*
 - Why was the surveyor never lonely? *She always had a good triangle of friends.*
 - What do you call a river that flows only in July? *A seasonal worker.*
-- Why did the farmer choose cotton for the black soil? *It was good ground for the job.*
+- Why did the sand dune keep changing its address? *The wind kept telling it to move along.*
 
 ## Connected maths
 - One degree of latitude is about 111 kilometres. India's mainland runs from 8 degrees north to 37 degrees north. How many kilometres is that? **About 3,200 kilometres.**. 37 minus 8 is 29 degrees. 29 times 111 is 3,219, which is about 3,200 kilometres. (queues `math.position.maps.L5`)

@@ -1,0 +1,23 @@
+{
+ "unit": "sci.states.strange-states.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "Measurements since 1944 show that heat crosses superfluid helium as a wave, at about 20 metres per second, where in other materials it spreads slowly. This is the 'second sound' that the two-fluid theories of Laszlo Tisza (1938) and Lev Landau (1941) predicted. Vasily Peshkov first detected it in Moscow in 1944."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Crowded Sticks Test: the expected counts (5 to 7, then 6 to 8, then 8 to 10 out of 10) and the lining up in a hand-sized tray are untried; broken vermicelli of about 2 cm; may need 40 slides; vermicelli for round 3 (about 500 pieces for a 12 centimetre tray) is a calculation, not tried",
+    "Chandogya Upanishad chapter 6 section 1, Jain syadvada and Tao Te Ching chapter 8 (paraphrases; need a reader of the texts)"
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (13 Dec 2026): 5 confirmed, 1 corrected, 0 softened, 2 left."
+  }
+ ]
+}

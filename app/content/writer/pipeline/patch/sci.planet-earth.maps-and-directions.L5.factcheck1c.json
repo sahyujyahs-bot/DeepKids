@@ -1,0 +1,15 @@
+{
+ "unit": "sci.planet-earth.maps-and-directions.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.6.examples.2",
+   "value": "In 2025 the African Union backed the Correct the Map campaign. It asks governments and schools to use the Equal Earth map in place of the Mercator map."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "A perfect flat copy of the globe would show every triangle with the same angles and sides. You have just seen that it cannot. In the 1770s the mathematician Leonhard Euler proved that no flat map of a ball can be perfect. It cannot keep every distance in the right proportion. In 1827 Carl Friedrich Gauss proved a wider rule about every curved surface. So a mapmaker does not ask how to avoid error. She asks which error to accept. There are hundreds of projections, and each is one answer. A map is a way of describing where things are in space. Science has no final definition of what space is, and a map does not need one."
+  }
+ ]
+}

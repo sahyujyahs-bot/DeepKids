@@ -695,8 +695,8 @@ Arun looked across the stream, along the bamboo frame, to the far bank that the 
 - Why did the mathematician like her scoring table? *It all added up.*
 - What do you say about a really good paper tube? *It's tubular!*
 - How did the paper stand do in its first tipping test? *It had its ups and downs, mostly downs, until it got feet.*
-- What did the engineers say about the wobbly paper stand? *'Back to the drawing board.'*
-- What do engineers and cooks have in common? *Both try a small spoonful before they make the whole pot.*
+- Why did the engineers give their paper stand some feet? *So it could finally stand on its own two feet.*
+- What did the tree say to the strong wind? *You can't push me around, I've got roots!*
 - What do you call a bamboo with no nodes? *Weak at the knees.*
 
 ## Connected maths

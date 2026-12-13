@@ -1,0 +1,256 @@
+{
+ "unit": "sci.chemistry.names-and-formulas.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.0.examples.1",
+   "value": "Saltpetre, shora and vedi uppu are names for potassium nitrate. For a long time India was one of the main sources of saltpetre for the traders of Europe."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.description",
+   "value": "A grouping by behaviour still left a stranger guessing what was inside. In 1787 Louis-Bernard Guyton de Morveau, Antoine Lavoisier, Claude Berthollet and Antoine Fourcroy published a new plan in Paris. Each element would get one simple name. Each compound would be named from its elements. Blue vitriol became 'sulfate of copper'. The name now told a reader what the crystal held. Marie-Anne Paulze Lavoisier translated English chemistry papers for the group and drew the plates for Lavoisier's textbook of 1789, which spread the new names. Within a few decades most chemists in Europe had switched."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.perspectives.1.who",
+   "value": "Torbern Bergman of Sweden and Guyton de Morveau of France, in the years before 1787"
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "H, O and NaCl are written the same way in every classroom on Earth. The spoken words are not. German says Sauerstoff, 'sour stuff', for oxygen. Chinese gives every element a single character, and new characters are made for new elements. In India the question was argued hard after 1947. Should a Hindi or Tamil textbook say 'oxygen', or use a word built from its own roots? Both kinds of word are in use today. Tamil textbooks print uyirvali, 'life-air', beside 'oxygen'. Hindi has amlajan for oxygen and udjan for hydrogen, though most people say the international words."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.1.explanation",
+   "value": "It took chemists many decades of honest argument to settle on H₂O, and other systems also explained the evidence for a time. A formula is a very successful choice, and science is healthier when it remembers the choices it made."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.2",
+   "value": "An orange plate on a tanker lorry carries code numbers that tell emergency workers what is inside."
+  },
+  {
+   "op": "set",
+   "path": "story.text.21",
+   "value": "Mary laughed. 'Will that name tell me which month the mathi are fat and which month they are thin? Will it tell me to fry the fat ones and curry the thin ones? Keep your office name, mole. Mine has thirty years of mornings in it.'"
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.definition",
+   "value": "In the name of a negative ion, -ide means a single element on its own, with no oxygen joined to it (the oxide ion is the one exception, because it is the oxygen itself). The ending -ate means the element joined to oxygen. The ending -ite means the same element with one oxygen fewer than the -ate ion."
+  },
+  {
+   "op": "set",
+   "path": "terms.23.meaning",
+   "value": "Three endings for negative ions. On a single element, -ide means no oxygen joined to it (oxide is the oxygen itself). -ate means the element with oxygen. -ite means the same element with one oxygen fewer than -ate."
+  },
+  {
+   "op": "set",
+   "path": "terms.2.meaning",
+   "value": "A very small piece of matter (science has no final definition of matter; we use the word for whatever has mass and takes up room), such as an atom, a molecule or an ion."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_life",
+   "value": "Living beings share signs too. A bee's dance points other bees to flowers, and it works because the bees share its rule. Science has no final definition of life. One thing we can see is that living beings who share signs can read each other."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "Chemists began with thousands of names that divided people: one substance looked like many, and one town could not understand another. They ended with rules that any person can learn, so that one substance is known as one everywhere. That is a small picture of a larger move. Names separate things so that we can speak. Understanding puts back together what the names separated. Consciousness is the one ground in which every substance and every namer appears. A shared language is one way that ground comes to know itself across many minds. Science has no final definition of consciousness, so this is a view to question. Many scientists would stop before this last step, and their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.0.who",
+   "value": "The IUPAC committees that approve element names"
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.2",
+   "value": "You may lay down one set. A set has at least one positive ion and one negative ion, with one kind of each only, and the charges must add up to zero. Lay down the smallest set that cancels: never four Na⁺ and two O²⁻ when Na₂O (two Na⁺ and one O²⁻) is the set. For example, Na⁺, Na⁺ and O²⁻."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.1.do",
+   "value": "Make a set for each pair: Na⁺ with Cl⁻, Mg²⁺ with Cl⁻, Al³⁺ with Cl⁻, Mg²⁺ with O²⁻, Na⁺ with O²⁻ and Al³⁺ with O²⁻. Use as many tiles as you need for each, so that no bump sticks out and no notch is left empty. Build one set at a time. Draw it, write the formula and the name under it, then put the tiles back in the pile before the next pair, so that 2 Al³⁺ tiles and 3 O²⁻ tiles are enough."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.do",
+   "value": "Lay the six cards face up on the writer's side and stand the large book up in front of them, so the builder cannot see the cards. The empty board lies on the table where both of you can see it. The writer gives the nickname of card 1. The builder lays paper circles on the empty board to build what the nickname tells. The writer looks at the board and at the card, and quietly writes down how many of the five rings are right. Say nothing. The builder clears the board. Do all six."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.safety",
+   "value": "A grown-up holds the medicine pack. The child only reads. No tablet is opened, touched or taken. If a child ever swallows a tablet or a small piece of paper by mistake, call 112 first."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.safety",
+   "value": "A grown-up uses the scissors. Keep small paper circles away from children under five. If one is swallowed and the child coughs or struggles, call 112 first."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.3.parent",
+   "value": "Some food additives have names that fit no rule, or old names such as monosodium glutamate that mix the systems. That is real, and it is a good thing to point out. The Class 4 lesson on formulas read a toothpaste tube and an ORS packet to find the elements in a name; here you sort names by rule and hunt for the ones that break it."
+  },
+  {
+   "op": "set",
+   "path": "warmup.1",
+   "value": {
+    "q": "What are the tiny negative pieces that move when an atom becomes an ion?",
+    "a": "Electrons. A positive ion has lost some, and a negative ion has gained some."
+   }
+  },
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "The same white tablet is called paracetamol in India and acetaminophen in the United States. How can one substance have two names, and does it matter? In this lesson you learn the rules that turn a formula into a name. They cover metal first, endings such as -ide and -ate, Roman numerals and counting words. You meet ions, the charged atoms whose charges decide every formula of a salt. You also find out who writes the rules, where people still disagree, and what a name can never tell you."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "Indian workers did more than list names. A text called the Rasaratna Samuccaya, from about the 13th century CE, sorts minerals into groups. Two of them are the maharasas and the uparasas, with eight in each. Gandhaka is sulfur, kasisa is green vitriol and tuttha is blue vitriol. The grouping came from use: how a mineral looked, how it changed when heated, and what it did to mercury. So the old Indian names carried real knowledge of behaviour. What they did not carry was a list of the elements inside, because nobody yet knew which substances were elements."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.examples.0",
+   "value": "The chemist Prafulla Chandra Ray read these Sanskrit texts and described their methods. His book 'A History of Hindu Chemistry' came out in two parts, in 1902 and 1909."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "Not every ion is a single atom. In blue vitriol, the copper ion Cu²⁺ is paired with a group. The group is one sulfur atom bonded to four oxygen atoms, with two negative charges on the whole group. This group is the sulfate ion, SO₄²⁻. The group stays together when the crystal dissolves. Other common groups are carbonate CO₃²⁻, nitrate NO₃⁻, hydroxide OH⁻ and the positive ion ammonium NH₄⁺. The zero rule still works. Calcium, Ca²⁺, needs two hydroxide ions, so we put the group in brackets: Ca(OH)₂. The 2 outside the brackets counts the whole group."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.definition",
+   "value": "A compound of two non-metals is named with Greek counting words in front of each element. The words show how many atoms of each are in one molecule."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "In 1997 a school student in the United States, Nathan Zohner, described 'dihydrogen monoxide' truthfully. He said it is found in acid rain and can kill if breathed in. Most of the classmates he asked wanted it banned. It is the rule-built name for water."
+  },
+  {
+   "op": "set",
+   "path": "agreed.3.evidence",
+   "value": "Indian drug rules require the generic name on the pack along with any brand name. That is why the small print on a strip names the substance."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.6.q",
+   "value": "A medicine comes from a forest plant. Who should be honoured in its name: the chemist who purified it, or the people who knew the plant for centuries?"
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.who",
+   "value": "Michael Faraday and William Whewell (England), Svante Arrhenius (Sweden), Wilhelm Ostwald, Jacobus van 't Hoff, and William and Lawrence Bragg (England)"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.setup.0.art",
+   "value": "A sheet with a plus-shaped group of five rings, one in the middle and one at each arm. Beside it lie fifteen loose paper circles in three colours."
+  },
+  {
+   "op": "set",
+   "path": "quiz.0",
+   "value": {
+    "t": "mcq",
+    "p": "A zinc ion is Zn²⁺, and the nitrate ion is NO₃⁻. What is the formula of zinc nitrate?",
+    "opts": [
+     "ZnNO₃",
+     "Zn₂NO₃",
+     "Zn(NO₃)₂",
+     "Zn(NO₃)₃"
+    ],
+    "a": 2,
+    "why": "Zn²⁺ has two plus charges and each NO₃⁻ has one minus charge, so two nitrate groups cancel one zinc ion. The 2 outside the brackets counts the whole group. ZnNO₃ leaves one plus charge uncancelled.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.5",
+   "value": {
+    "t": "mcq",
+    "p": "The lithium ion is Li⁺. How many Li⁺ ions cancel one CO₃²⁻ ion?",
+    "opts": [
+     "Two",
+     "One",
+     "Three",
+     "Four"
+    ],
+    "a": 0,
+    "why": "One carbonate ion has two minus charges, and each lithium ion has one plus charge, so two cancel it. The formula is Li₂CO₃.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.8",
+   "value": {
+    "t": "mcq",
+    "p": "Chlorine gas is poisonous, yet the chloride in sea water is safe to swim in. What is the best reason?",
+    "opts": [
+     "Chloride is chlorine that has gained an electron, so it behaves very differently",
+     "Sea water has no chlorine atoms in any form",
+     "The sea spreads the poison out until none is left",
+     "Chloride is a mixture of chlorine and water"
+    ],
+    "a": 0,
+    "why": "An atom and its ion have the same nucleus and different numbers of electrons. Cl⁻ has already taken an electron, so it does not act like the poisonous gas. Chloride is one of the two kinds of particle in table salt.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.9",
+   "value": {
+    "t": "mcq",
+    "p": "A dissolved salt lowers the freezing point of water about twice as much as the same number of sugar molecules. What does this suggest?",
+    "opts": [
+     "Salt is heavier than sugar",
+     "Salt dissolves faster than sugar",
+     "Salt water is always colder",
+     "Each unit of salt splits into two ions, so there are about twice as many particles"
+    ],
+    "a": 3,
+    "why": "Freezing point drops with the number of particles. Sugar stays as whole molecules, and salt splits into Na⁺ and Cl⁻. This was one of the clues that ions are already there in water, with no current needed.",
+    "outcome": 5
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.11",
+   "value": {
+    "t": "mcq",
+    "p": "Tin forms a compound with the formula SnCl₄. What is its name?",
+    "opts": [
+     "tin(II) chloride",
+     "tin chloride four",
+     "tin(IV) chloride",
+     "tin(I) chloride"
+    ],
+    "a": 2,
+    "why": "Four Cl⁻ give four minus charges, so the tin ion is Sn⁴⁺. The Roman numeral IV names that charge. Tin can also form Sn²⁺, so the numeral is needed.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Mayil thutham as a Tamil name for blue vitriol, and the Sanskrit names tuttha, gandhaka and kasisa, with eight maharasas and eight uparasas in the Rasaratna Samuccaya (about the 13th century CE).",
+    "Hindi amlajan (oxygen) and udjan (hydrogen), Tamil uyirvali, and that Meghnad Saha argued for international terms against Raghu Vira's approach.",
+    "Arrhenius's 1884 thesis received a very low pass at Uppsala, and Henry Armstrong opposed the theory for decades.",
+    "The CAS Registry number of baking soda (144-55-8) and the count of over 200 million substances.",
+    "India as one of the main historical sources of saltpetre for European traders.",
+    "The paraphrases of the Milindapanha chariot passage, Bhartrihari's Vakyapadiya, Zhuangzi chapter 2 and the Mimamsa view of word and meaning need a reader of those texts.",
+    "The paper-circle test and the Zero Sum game (42 cards) have not been played at home. Al₂(CO₃)₃ is noted on the Check Sheet as not known as a stable substance."
+   ]
+  }
+ ]
+}

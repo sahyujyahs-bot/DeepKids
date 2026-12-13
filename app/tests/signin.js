@@ -109,12 +109,12 @@ const { chromium } = require("playwright");
     `({ days: document.querySelectorAll(".uwdays h3")[0]?.textContent, prep: !!document.querySelector(".uwlist .uw-prep") })`,
   );
   if (nx.days === "Today" || !nx.prep) bad.push("Plan day arrows are wrong: " + JSON.stringify(nx));
-  // the parent prep opens with today and tomorrow shut, and each thing to get is listed once
+  // the parent prep is one page: Today and Tomorrow, with its title shown once
   await p.evaluate("openSheet({ mode: 'uwprep' })");
   const pp = await p.evaluate(
-    `(() => { const d = [...document.querySelectorAll("#main details")]; return { n: d.length, shut: d.every((x) => !x.open), gather: (document.getElementById("main").innerText.match(/Gather:/g) || []).length }; })()`,
+    `(() => { const h = [...document.querySelectorAll("#main h1,#main h2,#main h3")].map((x) => x.textContent.trim()); return { title: h.filter((x) => x === "Parent prep").length, days: h.filter((x) => x === "Today" || x === "Tomorrow").length }; })()`,
   );
-  if (pp.n !== 2 || !pp.shut || pp.gather) bad.push("parent prep screen is wrong: " + JSON.stringify(pp));
+  if (pp.title !== 1 || pp.days !== 2) bad.push("parent prep screen is wrong: " + JSON.stringify(pp));
   // the interests sit in a bar, which opens the list
   await p.evaluate("goBack?.()");
   await p.evaluate("tab = 'today'; render()");

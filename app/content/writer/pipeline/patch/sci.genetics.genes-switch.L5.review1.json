@@ -1,0 +1,409 @@
+{
+ "unit": "sci.genetics.genes-switch.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "experiments.0.materials.3.qty",
+   "value": 24
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials.3.item",
+   "value": "sticky notes or paper flaps, cut to cover one line: 6 for each of the 4 pages"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials.4.item",
+   "value": "paper clips, counted, one for each paper flap (not needed with sticky notes)"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials.4.qty",
+   "value": 24
+  },
+  {
+   "op": "set",
+   "path": "buy.0.item",
+   "value": "Sticky notes, one pad of 100"
+  },
+  {
+   "op": "set",
+   "path": "buy.0.plan",
+   "value": "Cut small flaps from plain paper and use a clip to hold each. You need 24 flaps in all."
+  },
+  {
+   "op": "set",
+   "path": "buy.1.why",
+   "value": "To hold paper flaps in the Clip Test if you have no sticky notes. A box costs about ₹10 to 30."
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.1.mins",
+   "value": 10
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.2.mins",
+   "value": 10
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.1.do",
+   "value": "Lay out four labels: heat, food, crowd and care. Place each slip under the label that fits. If a slip could fit two labels, say why you chose."
+  },
+  {
+   "op": "set",
+   "path": "activities.3.flow.1.do",
+   "value": "Colour every generation who was present for case 1: the pregnant mother is exposed. Then do case 2: an unusual smell is given to a male mouse before mating. Colour the male, and his sperm cells who will become pups. Then case 3: a female mouse who is not pregnant is exposed, and has pups later. Colour her, and her egg cells who will become pups. Find the first white figure each time."
+  },
+  {
+   "op": "set",
+   "path": "activities.3.flow.2.parent",
+   "value": "Answers: case 1, F3 (great-grandchildren). Case 2, F2 (grandchildren). Case 3, F2 (grandchildren), as in case 2, because her egg cells were present but her pups' own young were not. Being pregnant adds one generation to the count. Accept any account that counts who was present."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.title",
+   "value": "Warm Sand, Cool Sand: nest temperatures in sun and shade"
+  },
+  {
+   "op": "set",
+   "path": "projects.0.materials.0.item",
+   "value": "two tall steel tins or tumblers, each about 10 centimetres wide and 15 centimetres deep"
+  },
+  {
+   "op": "set",
+   "path": "projects.0.materials.1.item",
+   "value": "dry sand or fine garden soil, about 3 kilograms"
+  },
+  {
+   "op": "set",
+   "path": "projects.0.materials.2.item",
+   "value": "a digital kitchen thermometer with a probe at least 12 centimetres long"
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.do",
+   "value": "Fill each tin with dry sand to about 13 centimetres. Put one tin in a sunny window, on a balcony or on a terrace. Put the other in a shaded spot in the same room or outside. After one hour, push the probe into the middle of each tin, 2 centimetres deep. Wait two minutes and read. Then push it 10 centimetres deep, wait two minutes and read. Write all four readings."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.parent",
+   "value": "If your home has no sunny spot, put the tin as near a bright window as you can. On a cloudy day the differences may be very small, and 'no clear difference' is a true result. Fallback for a cloudy week: the three days need not follow each other. Take the readings on any three days within two weeks, and choose days with some sun. If the sun never comes, compare the 2 centimetre and 10 centimetre readings and write that cloud kept both tins at the same heat. Use a thermometer with no mercury."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.setup.0.caption",
+   "value": "1. Fill two tins with dry sand and put one in the sun and one in the shade."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.setup.0.art",
+   "value": "Two tall steel tins of sand, one on a sunny window ledge and one in a shaded corner."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.schedule.0.what",
+   "value": "Fill both tins with sand. Put one in a sunny window or on a balcony and one in the shade. After one hour, take readings at two depths."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.1.parent",
+   "value": "If the sun moves, put the tin back in the same spot each day. If day 2 is cloudy, wait for a sunnier day and write the sky."
+  },
+  {
+   "op": "set",
+   "path": "buy.4.item",
+   "value": "Dry sand or fine garden soil, 3 kilograms"
+  },
+  {
+   "op": "set",
+   "path": "buy.4.why",
+   "value": "For the nest temperature project and the shade challenge. Sand costs about ₹20 to 40 a kilogram at a hardware or pet shop."
+  },
+  {
+   "op": "set",
+   "path": "buy.5.item",
+   "value": "A digital thermometer with a probe at least 12 centimetres long"
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.materials",
+   "value": [
+    {
+     "item": "two steel bowls of dry sand, each at least 8 centimetres deep",
+     "qty": 2,
+     "buy": "b-sand"
+    },
+    {
+     "item": "card, newspaper or a cloth for the cover",
+     "qty": 1
+    },
+    {
+     "item": "sticks or books to hold the cover up",
+     "qty": 4
+    },
+    {
+     "item": "a digital thermometer with a probe",
+     "qty": 1,
+     "buy": "b-thermometer"
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.0.parent",
+   "value": "If your home has no sunny place at all, do the test on a clear day on a terrace or balcony. On a cloudy day a difference may not show, and the result is still true. Fallback: wait for a clear day, or test near the brightest window, and the two tests need not be on days in a row."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.examples.0",
+   "value": "A study of 2012 found that in India the stay-on version of the lactase switch is more common in the north-west than in the south and east. Neither version is better. Why the versions differ by region is still debated. One idea is that they follow how long people's ancestors kept cattle and drank milk."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.definition",
+   "value": "In many turtles and in crocodiles, the temperature of the nest during the middle weeks of growth decides whether an egg becomes female or male."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.examples.1",
+   "value": "The work of Guha and Maheshwari is now used around the world to breed new crop varieties quickly. Sipra Guha's name is much less known than the method her work began."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.one_view",
+   "value": "Mary Lyon's proposal has been confirmed in many mammals, including people. Many textbooks still call it 'lyonisation' in her honour."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.0",
+   "value": "This may be one reason why one identical twin can develop an illness that the other never gets."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.0",
+   "value": "A medicine that strips marks acts on genes everywhere, so it also has side effects. Newer tools try to change the marks on one chosen gene only."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.definition",
+   "value": "Medicines that strip marks from DNA are used for some blood cancers. Scientists have also mapped the marks in more than a hundred kinds of human cell."
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.say",
+   "value": "Sit with your child. Say: 'Look at the tip of one finger. Now touch your hair, and then your eyelid.' Wait. Say: 'These three feel nothing alike. Each one carries the same instructions. Each has opened a different part.' Ask your child to close their eyes and take five slow breaths. On each breath, name one part: skin, bone, heart, eye, tongue. Then say: 'All of these are one set of instructions, unfolded five ways.' Sit quietly for a moment."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "One fertilised egg becomes eye, bone and skin without gaining or losing instructions. The difference between the parts is a difference in what each has unfolded. That is a finding of biology. It gives a picture for an old thought, that the many can come from one and still carry the one within them. Consciousness is the ground from which all beings arise, and each being carries that whole ground, opened in their own way. Science has no final definition of consciousness, so this is a view to question. Many scientists accept the biology and not this last step. Their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_life",
+   "value": "A living being is DNA together with a history of what was opened and closed along the way. Sand, food, cold and company all took part in that history. So the surroundings are written into the body. Science has no agreed definition of life, so this is one picture of it."
+  },
+  {
+   "op": "set",
+   "path": "applications.2",
+   "value": "Volunteers in Chennai walk the beach at night in the nesting season and move at-risk turtle nests into fenced hatcheries. Notice that the depth and shade of a nest matters, since the sand's temperature works the switches. Leave nests and hatchlings to the trained volunteers: touching or moving them can harm them, and it can be against the law."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.for",
+   "value": "The study found a difference in the marks on one stress gene in a small group of survivors of the Nazi camps, and also in their grown children. Mouse studies had reported similar things."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.who",
+   "value": "Rachel Yehuda and colleagues, reported in 2015, and many news reports"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.14",
+   "value": {
+    "t": "count",
+    "p": "Near a gene there are 50 C letters that can carry a methyl mark. In a closed gene, 4 of every 5 carry one. How many carry a mark?",
+    "a": 40,
+    "why": "50 ÷ 5 = 10, and 10 × 4 = 40. Many marks near a gene usually keep it switched off. The letters stay the same.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.0",
+   "value": {
+    "t": "mcq",
+    "p": "Mature red blood cells push out their nucleus and hold no DNA. What does this say about the rule 'every cell has the same DNA'?",
+    "opts": [
+     "The rule is completely false",
+     "The rule is nearly true, with a few exceptions",
+     "Red blood cells are not real cells",
+     "All other cells must lack DNA too"
+    ],
+    "a": 1,
+    "why": "Nearly all cells carry the same complete DNA. Mature red blood cells, some defence cells and small copying slips are exceptions, so the simple rule has edges.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.1",
+   "value": {
+    "t": "mcq",
+    "p": "A scientist wants to know if the insulin gene is switched on in a cell. What should she look for?",
+    "opts": [
+     "The number of letters in the gene",
+     "The colour of the cell",
+     "Whether the cell has a nucleus",
+     "RNA copied from the insulin gene"
+    ],
+    "a": 3,
+    "why": "A gene is switched on when the cell copies it into RNA, so RNA from that gene shows that it is on. Almost every cell carries the gene, so finding the gene alone tells her nothing.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.2",
+   "value": {
+    "t": "mcq",
+    "p": "Two adults have the same lactase gene. One makes lactase all through life and the other stopped after childhood. Where is the likely difference?",
+    "opts": [
+     "One letter in a switch far from the gene",
+     "The gene is missing in one adult",
+     "One adult drinks more water",
+     "Their cells are different sizes"
+    ],
+    "a": 0,
+    "why": "The gene is the same in both. A switch about 14,000 letters away decides whether it stays on. Neither version is better.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.3",
+   "value": {
+    "t": "mcq",
+    "p": "A gene has many methyl marks beside it in a skin cell and almost none in a nerve cell. In which cell is the gene more likely to be copied?",
+    "opts": [
+     "The skin cell",
+     "Both the same",
+     "The nerve cell",
+     "Neither, because marks do nothing"
+    ],
+    "a": 2,
+    "why": "Many marks near a gene usually keep it off, and few marks leave it open to be read. The DNA letters are the same in both cells.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.4",
+   "value": {
+    "t": "mcq",
+    "p": "A hatchery shades half its nests and leaves half in open sun. What should differ when the eggs hatch?",
+    "opts": [
+     "The shaded nests give more females",
+     "The shaded nests give more males, and the open ones more females",
+     "Only the open nests hatch",
+     "The shaded eggs have different DNA"
+    ],
+    "a": 1,
+    "why": "In many turtles, cooler sand gives more males and warmer sand more females. The DNA is the same in every egg.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.6",
+   "value": {
+    "t": "mcq",
+    "p": "Early in a female cat's growth, a cell shuts one X chromosome. What do that cell's descendants do?",
+    "opts": [
+     "Keep the same X shut",
+     "Swap to the other X at each division",
+     "Shut both X chromosomes",
+     "Open both X chromosomes"
+    ],
+    "a": 0,
+    "why": "The choice is made once and copied to all the descendants. Each patch of coat comes from one early cell, so a patch is all one colour.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.7",
+   "value": {
+    "t": "mcq",
+    "p": "About a hundred human genes keep a mark that says whether the copy came through the egg or the sperm. What does this show?",
+    "opts": [
+     "Wiping is perfect",
+     "All marks are inherited",
+     "A few genes escape the wiping",
+     "Wiping never happens"
+    ],
+    "a": 2,
+    "why": "Nearly all marks are wiped in the young embryo. A few genes escape, and these keep a mark from the egg or the sperm.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.8",
+   "value": {
+    "t": "mcq",
+    "p": "A crowded mother locust passes a signal to her eggs, so her young hatch ready for crowds. What kind of effect is this?",
+    "opts": [
+     "A change in her DNA letters",
+     "An effect across one generation, by way of the egg",
+     "Proof that marks last for ever",
+     "A trick of the eye"
+    ],
+    "a": 1,
+    "why": "The signal reaches the egg that is already inside her, so it crosses one generation. That is not yet a mark that lasts for many generations.",
+    "outcome": 6
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.10",
+   "value": {
+    "t": "mcq",
+    "p": "A woman is pregnant with a daughter during a famine. Later her grandchild differs in health. Why is this not yet proof of an inherited mark?",
+    "opts": [
+     "The grandchild grew from an egg that was inside the daughter during the famine",
+     "Famines change the DNA letters of the whole family",
+     "Grandchildren are never affected",
+     "Famines are rare"
+    ],
+    "a": 0,
+    "why": "A baby girl carries all her egg cells before birth. So her child grew from a cell that was already present when the famine came. Only the next generation was never there.",
+    "outcome": 6
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.12",
+   "value": {
+    "t": "mcq",
+    "p": "A plant has a gene that blocks flowering until it has felt cold. A two-day cold snap does not help it. What does this show?",
+    "opts": [
+     "Cold has no effect on flowering",
+     "The plant adds up cold over weeks",
+     "Any cold, even for an hour, counts the same",
+     "The gene is cut out by cold"
+    ],
+    "a": 1,
+    "why": "The plant counts weeks of cold, and a short snap does not close the blocking gene. This is a memory made by marks on the gene.",
+    "outcome": 2
+   }
+  }
+ ]
+}

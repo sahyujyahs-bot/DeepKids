@@ -1,0 +1,27 @@
+{
+ "unit": "sci.the-very-small.inside-the-atom.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Bohr Model of the Hydrogen Atom",
+    "channel": "Professor Dave Explains",
+    "mins": 5,
+    "youtube": "au2HCVn9IJI",
+    "why": "To see the staircase of energy levels and the coloured lines that glowing hydrogen gives out."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "The Periodic Table: Crash Course Chemistry #4",
+    "channel": "CrashCourse",
+    "mins": 11,
+    "youtube": "0RRVV4Diomg",
+    "why": "To see how the periodic table is laid out in rows and columns by its atoms."
+   }
+  }
+ ]
+}

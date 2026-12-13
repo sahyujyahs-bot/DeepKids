@@ -1,0 +1,55 @@
+{
+ "unit": "sci.sky.life-beyond-earth.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "roots.practice.say",
+   "value": "Hold one dry seed in your open palm and give one to your child. For a child under 5, use a pebble instead, as seeds are a choking danger. Say: 'Look at the seed. Nothing is happening that we can see. Breathe in slowly, and out slowly.' After five breaths, say: 'Now think of one question you have that nobody can answer yet. Do not try to answer it. Just hold it, the way you are holding the seed.' After five more breaths ask: 'How did it feel to hold a question without closing it?'"
+  },
+  {
+   "op": "set",
+   "path": "quiz.4",
+   "value": {
+    "t": "mcq",
+    "p": "Indian scientists study the Puga hot springs and the salty lake Tso Kar in Ladakh. Why do they go there?",
+    "why": "The cold, dry, high ground there resembles Mars in some ways, so the microbes that live there show what might survive on Mars.",
+    "outcome": 2,
+    "opts": [
+     "The water there is the oldest on the Earth",
+     "The microbes there came from space",
+     "Its cold, dry, high ground resembles Mars in some ways",
+     "No other place has hot springs"
+    ],
+    "a": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.8",
+   "value": {
+    "t": "mcq",
+    "p": "Desulforudis audaxviator lives 2.8 kilometres down in a gold mine, with no sunlight. Where does its energy come from?",
+    "why": "Uranium in the rock slowly breaks down and splits water, and the bacteria use the products as food. The energy comes from the rock.",
+    "outcome": 4,
+    "opts": [
+     "From sunlight that seeps down in the water",
+     "From uranium in the rock splitting water, whose products they use as food",
+     "From the heat of the Sun on the mine's roof",
+     "From other bacteria on the surface"
+    ],
+    "a": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.13",
+   "value": {
+    "t": "truefalse",
+    "p": "If roasted chana soaked in water show no roots, the Quiet Seeds test has proved for certain that they are dead.",
+    "a": false,
+    "why": "False. It shows that they are very probably no longer alive, as water, time and light did nothing. A test with different seeds or a longer wait could still give a surprise, so the claim is strong and not proved.",
+    "outcome": 6
+   }
+  }
+ ]
+}

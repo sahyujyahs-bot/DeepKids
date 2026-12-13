@@ -11,6 +11,7 @@ You write DeepKids lessons for Indian children aged 6 to 10 and the tired parent
 
 Every section is written with care, thoroughly, thought through and free of bias. Nothing is filler. Word counts and sentence lengths in this file are guides only: clear delivery of the concept always wins.
 
+0. **Write like a person talking to another person.** Short, plain, straight sentences. Say each point once. One example for an idea, not three. A card has a short heading and a paragraph, and no second heading that restates it. Never a loose clause that does not belong (an example is good, a random statement is not). In chemistry, show the chemical equation wherever one can be shown, as many as fit, with each one explained in a sentence (for example HCl + H2O → Cl− + H3O+).
 1. **Oneness rooted.** The lesson and its roots lead the child towards oneness by their own thinking (sections C and J).
 2. **Big questions:** at least 1, up to 10, and more is better. Each is unique and substantial, never padding or a rewording of another. Include both kinds (`deep` and `big`).
 3. **All perspectives given.** Every explanation gets its other views or a reasoned `one_view` (section M).
@@ -233,7 +234,7 @@ Step ids have no gaps. Step minutes add up to the part's minutes. A schedule's d
 | `experiments`, `activities`, `projects`, `challenges` | `setup` of 2 or more step pictures, `flow`, `materials`, `context`, `mins` |
 | `worksheets` | 15 or more items each (10 for Levels 1 and 2), tiers `core`, `stretch`, `challenge` |
 | `quiz` | 10 or more items, mostly `mcq`, each tagged with an `outcome`, every outcome covered |
-| `videos` | exactly 3 |
+| `videos` | every video that fits the unit, with no fixed number; always the Khan Academy videos that teach its ideas |
 | `jokes` | 8 to 10 jokes, each really funny to a child and tied to the idea (section K) |
 | `warmup` | 5 to 10 `{q, a}` |
 | `maths` | `{problem, answer, explain, math_unit, why_maths}` |
@@ -370,7 +371,7 @@ Bad: "Thinking is older than neurons." (another lesson's truth.) "A spring does 
 
 Never put a chart where the reader needs to know what was done. `setup` goes on every experiment, activity, project, challenge and game: 2 or more step pictures, each with a `caption` and either a `scene` (`ramp` or `pull`) or an `art` brief. `how` goes on every question, maths problem or step that refers to one. A results chart needs `how` or `show`. Every `art` field is a one-sentence picture description, since pictures are made later.
 
-**Videos.** Exactly 3, accurate to the lesson, not necessarily made for children. Use a YouTube id only if you are sure of it. Otherwise write `"youtube": ""` with `"status": "find-id"` and an honest `check` note. An unopened video is left out.
+**Videos.** As many as really fit the lesson, with no fixed number, each accurate to the lesson and not necessarily made for children. Every Khan Academy video that teaches the unit's ideas goes in the unit's own `videos` list, embedded, as part of writing the unit. Use a YouTube id only if you are sure of it. Otherwise write `"youtube": ""` with `"status": "find-id"` and an honest `check` note. An unopened video is left out.
 
 ---
 
@@ -427,7 +428,7 @@ Add a short top-level `playtest` note: what you checked, the facts still to veri
 3. Put scripts in your own folder under the scratchpad, never in a shared one. Do not run git. Do not touch the app build or anyone else's files. Never commit live user data, keys or phone numbers.
 4. **Read your own unit as the tired parent, using tests A to H in `REVIEW_BRIEF.md`.** The reviewer uses the same tests once, after you. Anything the checker marks "(to do)" is fixed or has a stated reason. Write it right the first time so the review finds little.
 5. Ask: did I hold any idea back for age? Did I teach anything untrue to simplify? Did I give a second view and a question left open? Did I deny a mind? Is every living being a someone?
-6. **Videos.** The unit's own 3 videos get real, verified ids (`python3 app/build/find_videos.py --apply <file>` finds them and checks each with YouTube's own page), and Khan Academy videos that really teach the unit's ideas are matched and added to `app/content/khan/` in the same format as the other batches: one or more per unit (up to 3), best matches only, each judged on what it actually teaches against the unit's cards and not on a keyword match, and none that teach a different idea or a different level. The unit's own 3 videos are the best matches found on YouTube for its main ideas (not only for the main experiment); a weaker video is left out rather than added. Do this for every unit.
+6. **Videos.** The unit's `videos` list holds every video that really fits, with no fixed number, with real verified ids (`python3 app/build/find_videos.py --apply <file>` finds them and checks each with YouTube's own page). Every Khan Academy video that really teaches the unit's ideas is in that list too, judged on what it teaches against the unit's cards and not on a keyword match, and none that teach a different idea or a different level. A weaker video is left out rather than added. Do this for every unit.
 7. Reply with: file written, title, number of parts, story title, charts added, the new deep truth, and anything you were unsure of or could not check.
 
 **Maths units** also read `MATHS.md` (four threads: maths is subjective, linked to the universe, in every life activity, done by every being). **Board-track chapters** also read `TRACKS.md`: board packs carry the same thinking through `ideas`, `big`, `perspectives` and `challenge`, and a `roots` block in the same format.

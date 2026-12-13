@@ -1,0 +1,38 @@
+{
+ "unit": "sci.sky.stargazing.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "How to Make a Box Pinhole Projector",
+    "channel": "NASA Goddard",
+    "mins": 2,
+    "youtube": "PI1ttQxXt5s",
+    "why": "To see a safe way to watch an eclipse: a pinhole throws the Sun's image onto a card, so no one looks at the Sun."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "What's a Meteor Shower? | Astronomy for Kids",
+    "channel": "SciShow Kids",
+    "mins": 4,
+    "youtube": "F4xavj2hqSU",
+    "why": "To see why meteors come in showers on the same dates each year, from the dust of a comet."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Why is it Dark at Night?",
+    "channel": "minutephysics",
+    "mins": 4,
+    "youtube": "gxJ4M7tyLRE",
+    "why": "To see why the night sky is dark even though there are so many stars, which says something about the age of the universe."
+   }
+  }
+ ]
+}

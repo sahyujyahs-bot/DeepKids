@@ -1,0 +1,15 @@
+{
+ "unit": "sci.sky.history-of-astronomy.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.4.definition",
+   "value": "An infinite series is a sum of endlessly many terms, such as 1 − 1/3 + 1/5 − 1/7 with more added for ever, that gets closer and closer to one fixed value."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.0.p",
+   "value": "Madhava's terms have the odd numbers 1, 3, 5, 7 ... at the bottom. How many terms are added when the last is 1/21?"
+  }
+ ]
+}

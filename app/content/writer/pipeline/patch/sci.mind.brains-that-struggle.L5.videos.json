@@ -1,0 +1,38 @@
+{
+ "unit": "sci.mind.brains-that-struggle.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "What is Alzheimer's disease? - Ivan Seah Yu Jun",
+    "channel": "TED-Ed",
+    "mins": 4,
+    "youtube": "yJXTXN4xrI8",
+    "why": "To hear plainly what Alzheimer's disease does to the brain, and why new memories fade first."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "What is depression? - Helen M. Farrell",
+    "channel": "TED-Ed",
+    "mins": 4,
+    "youtube": "z-IR48Mb3W0",
+    "why": "To hear how depression differs from ordinary sadness, in plain words."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "What is neurodiversity?",
+    "channel": "Differing Minds",
+    "mins": 2,
+    "youtube": "xsfml3yVh1g",
+    "why": "To hear what neurodiversity means, and how brains can work differently with respect."
+   }
+  }
+ ]
+}

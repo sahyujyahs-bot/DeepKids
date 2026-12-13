@@ -1,0 +1,10 @@
+{
+"unit": "sci.the-very-small.inside-the-atom.L5",
+"ops": [
+{
+"op": "set",
+"path": "summary.text",
+"value": "Sodium is a soft metal that fizzes in water. Chlorine is a green gas that harms lungs. Together they make the salt on your plate. You fill the shells of the first 18 atoms with seeds and find which atoms give electrons and which take them. Then you follow the atom's picture from John Dalton's hard ball to today's map of chances, and test the rule 'atoms want a full shell'."
+}
+]
+}

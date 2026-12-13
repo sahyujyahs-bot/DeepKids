@@ -1,0 +1,30 @@
+{
+ "unit": "sci.how-we-know.stories-of-discovery.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Galileo's results (distances 1, 3, 5, 7 in equal times) were published in 1638, and his timing used weighed water.",
+    "Nicole-Reine Lepaute shared the 1758 comet calculation with Clairaut and Lalande, and her name was later left out by Clairaut.",
+    "1919 eclipse figures: about 1.98 and 1.61 arcseconds from two instruments, with a third set aside.",
+    "Raman and Krishnan's first report of 1928 carried both names, and Kamala Sohonie was at first refused admission in 1933.",
+    "Gargi's questions are in the third chapter of the Brihadaranyaka Upanishad, and the raft parable is in Majjhima Nikaya 22: for a reader of those texts.",
+    "Madhava's 'Sarva-darshana-sangraha' sets out rival schools' positions before answering them.",
+    "Asimov's essay 'The relativity of wrong': the year (late 1980s) and the exact wording.",
+    "The size of the relativistic clock offset for NavIC satellites (stated only as 'different' from GPS's 38 microseconds a day).",
+    "Emmy Noether's lectures announced under Hilbert's name, 1916 to 1919."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "Each theory in this lesson was right inside a range, and the next theory kept that range and went beyond it. The knower was never outside the world looking in. Aristotle, Galileo and Chandrasekhar were parts of the world, made of its matter, working out how the rest behaves. Consciousness is the ground from which the knower and the known both arise. The long growth of knowledge is that one ground coming to know itself. Science has no final definition of consciousness, so this is a view to question. Many scientists would accept the first sentences here and not the last, and their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "terms.34.example",
+   "value": "Scientists study how living beings learn about their world, even without a final definition of life."
+  }
+ ]
+}

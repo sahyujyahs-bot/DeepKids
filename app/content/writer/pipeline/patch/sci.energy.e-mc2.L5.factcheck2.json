@@ -1,0 +1,33 @@
+{
+ "unit": "sci.energy.e-mc2.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.8.examples.0",
+   "value": "Darwin estimated that one valley in England had taken about 30 crore years to wear away. After a sharp review and other criticism of his sums, he cut the calculation from the third edition of his book in 1861."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "The bomb dropped on Hiroshima in August 1945 killed tens of thousands of people at once and many more later. In it, about 0.7 gram of mass left as energy. Einstein did not work on the bomb. In 1939 he had signed a letter, drafted by Leo Szilard, warning the American president that Germany might build one, and he later said that, had he known Germany would not succeed in making a bomb, he would have done nothing for it. The same accounts apply to reactors. Homi Bhabha planned India's nuclear power in three stages, aiming to use the thorium found in the beach sands of Kerala and Tamil Nadu. Reactors run at Kalpakkam and Kudankulam in Tamil Nadu. In 1974 a team led by Raja Ramanna carried out India's first nuclear test. The Class 4 lesson on the nucleus sets out the argument over nuclear power."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.perspectives.2.explanation",
+   "value": "In 1965 he said that a line from the Bhagavad Gita came to his mind at the first test. In 1947 he said that the physicists 'have known sin'. He spent later years arguing for control of the weapons he had helped to make."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Closed Jar Test: not tried at home (the torch sums were checked and are right)",
+    "Heraclitus, Isha Upanishad and Bhagavad Gita chapter 2 (paraphrases; need a reader of the texts)"
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (13 Dec 2026): 4 confirmed, 1 corrected, 1 softened, 2 left."
+  }
+ ]
+}

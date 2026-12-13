@@ -690,8 +690,8 @@ Dolma took the dough strip home in a cloth. She pushed the ends towards each oth
 ## Jokes
 - How fast do plates move? *About as fast as a fingernail, so there is no need to hurry.*
 - Why did the dough strip get a ridge? *It was under pressure.*
-- Why are geologists bad at keeping secrets? *It all comes out in the strata.*
-- What plate can never sit still on the table? *A plate of the Earth. It moves about as fast as a fingernail grows.*
+- Why is the Earth like a boiled egg? *A thin shell, a thick middle and a yolk in the centre.*
+- What did one tectonic plate say to the other? *'Stop pushing me around!'*
 - What music do geologists play at a ridge party? *Rift and roll.*
 - How does Iceland keep fit? *A little ridge-ercise, pulling apart a few centimetres each year.*
 - Why did the geologist keep her bicycle away from the fault? *She did not want it to slip.*

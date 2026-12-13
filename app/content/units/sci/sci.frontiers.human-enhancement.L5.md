@@ -683,14 +683,14 @@ Nila pushed her glasses up and opened her notebook. She wrote: Everyone uses som
 - Who should decide whether a person gets a helper, and who should be asked first?
 
 ## Jokes
-- What do glasses and a map have in common? *Both help you see where you are going.*
-- What is the best tool for picking up a pea? *It depends on how much you have practised.*
+- Why are glasses such good friends? *They always help you see things clearly.*
+- Why did the girl wear a hearing aid to the concert? *She did not want to miss a beat.*
 - Why did the long jumper bring a ruler to the sand pit? *To measure up.*
 - What kind of race has no loser? *One where everyone tries to beat their own time.*
-- What do a pacemaker and a metronome have in common? *Both keep a steady beat.*
-- Why do coaches like stopwatches? *A stopwatch counts the same for every runner.*
+- What is a pacemaker's favourite music? *Anything with a steady beat.*
+- What did the runner say when her new running blade arrived? *Now I can really spring into action!*
 - What do a bicycle and a pair of spectacles have in common? *Both help people go further, and nobody calls them cheating.*
-- Why is a ramp good at its job? *It lets everyone take the same way in.*
+- What did the ramp say to the staircase? *I take everyone up, and I let everyone come along.*
 
 ## Connected maths
 - In the Pea Race, a child moved 20 peas with fingers in 42, 38 and 40 seconds. What was the average time? **40 seconds**. 42 plus 38 plus 40 is 120. 120 divided by 3 tries is 40. (queues `math.data.averages.L5`)

@@ -1,0 +1,35 @@
+{
+ "unit": "sci.the-very-small.nucleus.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "quiz.5.opts",
+   "value": [
+    "the beam method is certainly right",
+    "the bottle method is certainly right",
+    "the difference proves that neutrons last for ever",
+    "nobody yet knows why: an unfound error, or something new"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.a",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.opts",
+   "value": [
+    "people react in ten-thousandths of a second",
+    "the reactor is run by chance",
+    "a small fraction of neutrons come late, which slows the change",
+    "the control rods are made of glass"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.a",
+   "value": 2
+  }
+ ]
+}

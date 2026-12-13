@@ -1,0 +1,38 @@
+{
+ "unit": "sci.genetics.genes-switch.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "How Cells Become Specialized [Featuring Stem Cells]",
+    "channel": "Amoeba Sisters",
+    "mins": 7,
+    "youtube": "t3g26p9Mh_k",
+    "why": "To see how cells become different types, and why a cell's type depends on which genes it uses."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "X Inactivation",
+    "channel": "Bozeman Science",
+    "mins": 6,
+    "youtube": "Y9vXhmI5FXM",
+    "why": "To see how one X chromosome is switched off in each cell of a female mammal, which gives the patched coat."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Temperature-Dependent Sex Determination in Reptiles",
+    "channel": "WWU Animal Behavior",
+    "mins": 3,
+    "youtube": "hPg0_iZqRcs",
+    "why": "To see how the temperature of a reptile's egg decides whether the hatchling is male or female."
+   }
+  }
+ ]
+}

@@ -681,13 +681,11 @@ On the ninth tap, the bottle leaned over and lay down in the sand, slowly.
 
 ## Jokes
 - Why did the bridge builder dig deep before building on the beach? *She wanted a firm foundation for her argument.*
-- How can you tell a tall tower from a short house in an earthquake? *Count the sways: the tower takes its time.*
-- Why are aftershocks like the washing-up? *They always come after the main event, and the small ones are the most common.*
+- What did the Earth say after the earthquake? *'It is all my fault.'*
+- Why does a volcano make a bad secret keeper? *Sooner or later it blows its top.*
 - Why did the volcano scientist bring a ladder to work? *To reach a higher alert level.*
-- Why did the scientist put a tiltmeter on the mountain? *To keep an eye on anything that was leaning.*
+- Why did the scientist put her ear to the mountain? *It was rumbling about something.*
 - What do you call sand that cannot stand up? *A bit liquid about it.*
-- Why did the swing go so high? *Somebody finally pushed it in time.*
-- Why did the scientist take a swing to the lab? *To study resonance, and because it is more fun than a chair.*
 
 ## Connected maths
 - Imagine that in the Sinking House test, soaked sand needed 6, 9 and 9 taps. Dry sand needed 42, 51 and 48 taps. What was the average for each? **Soaked sand 8 taps, dry sand 47 taps**. 6 plus 9 plus 9 is 24, and 24 divided by 3 is 8. 42 plus 51 plus 48 is 141, and 141 divided by 3 is 47. (queues `math.data.averages.L5`)

@@ -759,7 +759,7 @@ Revathi said nothing for a while. Behind them the power came back, and the lodge
 - Why did the student take her highlighter to the dim room? *She wanted to see her notes in a new light.*
 - Why did the scientist stick a glow star on her textbook? *So that the lessons would stay bright after the lamp went off.*
 - How do you test a glow? *Switch off the lamp and see who is left in the dark.*
-- Why did the biologist add a GFP tag to her notes? *She wanted to follow her ideas wherever they went.*
+- What did the jellyfish say when the lights went out? *No problem, I'm a glow-getter!*
 - A researcher said, 'Show me a lamp that needs no switch.' What did her friend point to? *A firefly, who needs no switch at all.*
 - Why did the girl put a red cloth over her torch on the beach? *She did not want to make a glowing scene.*
 - Red light did not make the highlighter glow. What did the teacher say? *'That is a red flag!'*

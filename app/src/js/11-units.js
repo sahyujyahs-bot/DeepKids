@@ -349,13 +349,17 @@ function fxBack(e) {
 // put a page in the unit dialog and show it
 function fxShow(html) {
   const d = fxDialog();
+  const fab = document.getElementById("fxFab");
+  if (fab) document.body.appendChild(fab); // IAm rides inside the open dialog: park him while its page is replaced
   d.innerHTML = html;
-  if (d.open) return d;
-  if (matchMedia("(min-width: 900px)").matches) {
-    FXSHEET = sheet.open ? ui.sheet : null;
-    if (sheet.open) sheet.close();
-    d.show();
-  } else d.showModal();
+  if (!d.open) {
+    if (matchMedia("(min-width: 900px)").matches) {
+      FXSHEET = sheet.open ? ui.sheet : null;
+      if (sheet.open) sheet.close();
+      d.show();
+    } else d.showModal();
+  }
+  iamFollow();
   return d;
 }
 // scroll to a card or a part, gently unless the family has asked their device for less motion
@@ -656,8 +660,8 @@ function fxCards(u) {
         u.explanations.forEach((x, i) =>
           add(
             "expl." + i,
-            `${fxImg(u, "expl." + i, x.art)}<div class="fxtxt"><span class="fxeb">💡 ${x.status === "defined" ? (x.perspectives?.length ? "Agreed, with other ways to see it" : "Agreed definition") : x.status === "idea" ? "Best idea so far, not settled" : fxWho(u)[0] + " disagree"}</span><h2>${esc(x.concept)}</h2>${x.definition ? `<p><b>${esc(x.definition)}</b></p>` : ""}<p>${esc(x.description || "")}</p>${fxChart(x.chart)}${x.perspectives.map((p) => `<div class="fxvoice"><b>${esc(p.who)}</b><p>${esc(p.explanation)}</p></div>`).join("")}${fxChart(x.chart)}<ul class="fxsm">${x.examples.map((e) => `<li>${esc(e)}</li>`).join("")}</ul>${(folded.of[i] || []).map((a) => `<p class="fxsm"><b>How we know:</b> ${esc(a.evidence)}</p>${fxChart(a.chart)}`).join("")}</div>`,
-            x.concept + ". " + (x.definition || "") + " " + (x.description || ""),
+            `${fxImg(u, "expl." + i, x.art)}<div class="fxtxt"><span class="fxeb">💡 ${x.status === "defined" ? (x.perspectives?.length ? "Agreed, with other ways to see it" : "Agreed definition") : x.status === "idea" ? "Best idea so far, not settled" : fxWho(u)[0] + " disagree"}</span><h2>${esc(x.concept)}</h2><p>${esc(x.description || "")}</p>${fxChart(x.chart)}${x.perspectives.map((p) => `<div class="fxvoice"><b>${esc(p.who)}</b><p>${esc(p.explanation)}</p></div>`).join("")}${fxChart(x.chart)}<ul class="fxsm">${x.examples.map((e) => `<li>${esc(e)}</li>`).join("")}</ul>${(folded.of[i] || []).map((a) => `<p class="fxsm"><b>How we know:</b> ${esc(a.evidence)}</p>${fxChart(a.chart)}`).join("")}</div>`,
+            x.concept + ". " + (x.description || ""),
           ),
         );
         if (folded.rest.length)

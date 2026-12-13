@@ -1,0 +1,38 @@
+{
+ "unit": "sci.electricity.special-materials.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "What is a Semiconductor? Band Gap, Doping & How Semiconductors work",
+    "channel": "Engineeringness",
+    "mins": 6,
+    "youtube": "nJsRUju_dQc",
+    "why": "To see how a band gap and a little doping let silicon conduct only sometimes."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Meissner Effect",
+    "channel": "Harvard Natural Sciences Lecture Demonstrations",
+    "mins": 3,
+    "youtube": "HRLvVkkq5GE",
+    "why": "To see a superconductor push a magnetic field out of itself, shown in a lecture demonstration."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "How To Make Graphene",
+    "channel": "Veritasium",
+    "mins": 4,
+    "youtube": "PifL8bAybyc",
+    "why": "To see how a sheet of carbon one atom thick is made from the pencil material with tape."
+   }
+  }
+ ]
+}

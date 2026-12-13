@@ -1,0 +1,22 @@
+{
+ "unit": "sci.chemistry.chemistry-in-industry.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "quiz.9",
+   "value": {
+    "t": "mcq",
+    "p": "A tablet looks clean. Why can the route that made it leave a lot of waste?",
+    "opts": [
+     "Tablets are made from waste",
+     "Waste is never weighed",
+     "A medicine needs many steps, and much of the waste is solvent that never becomes part of the tablet",
+     "The waste is always recycled"
+    ],
+    "a": 2,
+    "why": "Medicine making needs many steps and many solvents. Its E-factor can be 25 to over 100 kilograms of waste for each kilogram of product, far above oil refining.",
+    "outcome": 5
+   }
+  }
+ ]
+}

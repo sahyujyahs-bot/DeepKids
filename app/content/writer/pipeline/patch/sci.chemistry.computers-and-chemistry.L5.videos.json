@@ -1,0 +1,7 @@
+{"unit": "sci.chemistry.computers-and-chemistry.L5", "ops": [
+{"op": "set", "path": "videos.0", "value": {"title": "What Is AlphaFold?", "channel": "NEJM", "mins": 5, "youtube": "7q8Uw3rmXyE", "why": "To see what a computer program learned from known protein shapes, and what it can and cannot do."}},
+{"op": "set", "path": "videos.1", "value": {"title": "QUICK Foldit Tutorial Walkthrough", "channel": "Foldit", "mins": 6, "youtube": "bIc-FoHLtjY", "why": "To see how ordinary people play a game that helps scientists fold proteins."}},
+{"op": "set", "path": "videos.2", "value": {"title": "What is E-WASTE Pollution? What Causes Electronic Waste?", "channel": "The Dr. Binocs Show", "mins": 7, "youtube": "MQLadfsvfLo", "why": "To see why old phones and gadgets are a problem for the environment and need careful recycling."}}
+],
+"dropped": [],
+"leftover": []}

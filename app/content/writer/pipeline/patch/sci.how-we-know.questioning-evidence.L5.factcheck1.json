@@ -1,0 +1,35 @@
+{
+ "unit": "sci.how-we-know.questioning-evidence.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "Water diviners walk a field with a forked stick, which dips where they say there is water underground. Many are sincere, and the stick really does dip. In 1987 and 1988 physicists in Munich tested diviners with care. More than 500 applied, and 43 were chosen for the main tests. A pipe of flowing water was placed under the floor of a barn, in a spot chosen by chance and unknown to everyone upstairs. Across 843 tries, the diviners' marks were scattered much as guesses would be. When a diviner can see the lie of the land, they may choose well. When nobody present knows the answer, the stick knows nothing. An effect that needs the tester's knowledge comes from the tester."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "Some claims are worded so that every outcome fits. 'You will face a challenge this month, and you have the strength to meet it' is true of nearly everyone in nearly every month. To test such a practice, the claim must first be made exact. In a test reported in 2009, the astronomer Jayant Narlikar and three colleagues in Maharashtra did this with astrologers' consent. They collected the birth details of 200 schoolchildren belonging to two clearly different groups. Each astrologer received 40 birth charts and was asked to say which group each child belonged to. Twenty-seven astrologers sent back their answers. They were right for about 43 charts in every 100. Tossing a coin gives 50. A similar test in the United States in 1985 gave the same kind of result."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.0",
+   "value": "Afterwards, the astrologers who took part could not point to any unclear step in the task."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "The more a claim would overturn, the stronger its evidence must be. In 1996 a man in Tamil Nadu announced that he could turn water into petrol with a herbal mixture. His supporters pointed to his public demonstrations and to the hope of a cheap fuel for ordinary people. If he had been right, the chemistry of fuels would have needed rewriting, because water holds no energy to burn. In a test at IIT Madras, under the scientists' own conditions, he produced no fuel, and they reported that fuel had been slipped in through a hollow stirrer. Nobody found any sign that water had become fuel, and the claim was widely judged a hoax. A video, a stage demonstration or a famous person's praise is small evidence. A result repeated by strangers, with their own equipment, is large evidence."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "By the 1950s, studies had shown that smoking causes lung cancer. Tobacco companies knew it. They paid for research and advertisements whose aim was to keep the public unsure. A 1969 paper from one tobacco company, Brown and Williamson, says so plainly, in the words 'Doubt is our product'. The method was to demand ever more proof and to insist that scientists were still debating. The same was done with lead. From the 1920s, lead was added to petrol. In 1965 the geochemist Clair Patterson showed, from ancient ice and deep sea water, that lead in the air had risen enormously since then. The lead industry's own experts insisted that such levels were natural, and his funding was cut. Leaded petrol was banned in India only in 2000."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "Centuries of use make a remedy a good place to begin looking, and are not yet evidence that the remedy works. In 1971 the Chinese scientist Tu Youyou was searching old medical books for a malaria cure. A handbook written by Ge Hong in the 4th century CE described soaking sweet wormwood in cold water and wringing out the juice. Earlier tests with boiled extracts had given poor results. She saw that heat might spoil the medicine, tried a gentle method without strong heat, and it worked. Her medicine, made in laboratories, has saved millions of lives, and she received the Nobel Prize in 2015. This is history: nobody should try such a mixture at home. In India, the root sarpagandha had long been used to calm patients. In 1949 Dr Rustom Jal Vakil in Mumbai showed by a careful trial that it lowers blood pressure. Other old remedies have been tested and have not passed so far."
+  }
+ ]
+}

@@ -1,0 +1,291 @@
+{
+ "unit": "sci.chemistry.chemistry-of-earth-and-space.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.parent",
+   "value": "In computer runs of this model the two readings differed by two rounds or more almost every time (about 99 in 100) once all the changed red squares were thrown away, because the red clock then reads far too young. If they still agree, check that every changed red square was removed, and run again with 5 rounds. Real zircon crystals work the same way. If a crystal is heated and loses some lead, the fast and slow uranium clocks give different ages. That tells the scientist that the record was disturbed."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.parent",
+   "value": "Use unchanged ÷ (unchanged + changed), not unchanged ÷ 40, because a real scientist does not know how many atoms there were at the start. With 40 squares the scatter is large. In computer runs of this model the two readings agreed within one round about 9 times in 10. If they differ by two or more, repeat the same number of rounds with fresh squares before you decide. Expect the red clock and the blue clock to point to about the same number, not exactly the same."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Two Clocks Test, the fast clock and the slow clock should give about the same number of rounds when nobody has touched the box. When some pieces are taken away in secret, the two clocks should disagree, and you know the record is spoiled. The Earth has melted and remade nearly all its first rocks, so their clocks were reset. The planet's age was read from a meteorite, a piece of the same batch that stayed untouched. So the Earth's own beginning could be learned only from something that is not the Earth."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "In the test, the undisturbed box should give matching answers from both clocks and the disturbed box should not. In the same way, Earth rocks give many ages, and only undisturbed meteorites give one."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.1.do",
+   "value": "Hold the cup over the sink. Pour a thin steady trickle with a teaspoon, about one spoonful every 4 seconds. Watch the level. When it stops rising, mark it with the pen. Then pour about one and a half times as fast, one spoonful every 3 seconds, and mark the new level when it stops rising."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.1.parent",
+   "value": "Expect the level to rise at first and then stop. A faster pour should give a higher steady level. The hole and the pour must suit each other. If the water reaches the rim, pour more slowly or widen the hole a little. If it never rises above the hole, pour faster or cover half the hole with tape. The level is steady when what comes in equals what goes out. This is the idea behind the sea's saltiness: salt comes in with rivers and goes out as shells, rock salt and hot sea floor rock."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.title",
+   "value": "The Earth to scale: a cut-away whose crust is as thin as a pencil line"
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.constraints.1",
+   "value": "Use these sizes. The core's radius is 3,480 kilometres. The mantle and crust together are 2,891 kilometres thick, and the crust is the top 30 kilometres of that. The Earth's radius is 6,371 kilometres."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.0.do",
+   "value": "Work out each size on the model. The core's radius is 3,480 × 15 ÷ 6,371. The mantle and crust together are 2,891 × 15 ÷ 6,371 thick. The crust is the top 30 × 15 ÷ 6,371 of that. Write the answers."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.0.ask.0.good",
+   "value": [
+    "About 0.07 centimetres, which is 0.7 millimetres, about the width of a pencil line."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.0.parent",
+   "value": "The core is about 8.2 centimetres in radius, the mantle and crust together about 6.8 centimetres and the crust about 0.07 centimetres. The crust is no wider on the model than a pencil line. Its real thickness varies from about 5 to 70 kilometres."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "In the 1860s the most respected estimate of the Earth's age came from the physicist William Thomson, later Lord Kelvin. He treated the Earth as a hot ball cooling in space and worked out how long it would take to reach its present state. His answer was between two crore and forty crore years, and he later favoured the lower end. It was careful physics, and it fitted the heat that miners feel deep underground. Geologists and Charles Darwin felt it was too short, but could not fault the sums. In 1896 Henri Becquerel discovered radioactivity, and in 1898 Marie Curie and Pierre Curie found new radioactive elements. In 1903 Pierre Curie showed that radium gives out heat all the time. Radioactive atoms in rock are a source of heat that Kelvin had not known about. They are also clocks. In 1907 Bertram Boltwood measured the uranium and lead in minerals and got ages of up to 220 crore years. The young English geologist Arthur Holmes spent his working life, from 1911, refining the method against much doubt. In the 1930s Alfred Nier learned to measure the separate isotopes of lead. In 1956 Clair Patterson, using meteorites, reached some 455 crore years."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "The Class 4 lesson shows how rivers carry salt to the sea and evaporation leaves it there. In 1899 the Irish scientist John Joly used that idea as a clock. He divided the salt in the sea by the salt that rivers bring each year and got an age of some 9 crore years for the oceans. It was far too young. His mistake was to assume that salt only goes in. Salt also leaves. Sea spray carries it to land. Drying lagoons bury it as rock salt. And in 1977 a diving craft found hot springs on the sea floor. Sea water sinks into the hot rock there, loses its magnesium and gains other elements, and returns. Over geological time the whole ocean passes through such rock again and again."
+  },
+  {
+   "op": "set",
+   "path": "quiz.0",
+   "value": {
+    "t": "mcq",
+    "p": "In 1925 Cecilia Payne reported what stars are made of. What was surprising about her result?",
+    "opts": [
+     "Stars are made of iron like the Earth",
+     "Stars are almost all hydrogen and helium, a very different mix from the Earth",
+     "Stars hold no hydrogen at all",
+     "Stars are made of rock"
+    ],
+    "a": 1,
+    "why": "Many astronomers had expected stars to be like the Earth. Her result, using starlight, showed they are almost all hydrogen and helium.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.1",
+   "value": {
+    "t": "mcq",
+    "p": "What is the best evidence that hydrogen and helium formed in the first minutes of the universe?",
+    "opts": [
+     "Stars make a lot of helium today",
+     "The Earth is mostly iron",
+     "Helium is lighter than air",
+     "The oldest gas clouds hold about three-quarters hydrogen and one-quarter helium, as the sums predict"
+    ],
+    "a": 3,
+    "why": "The sums for the first minutes predicted these shares before they were well measured. Stars make far too little helium to explain a quarter of all matter.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.2",
+   "value": {
+    "t": "mcq",
+    "p": "In 1953 Fred Hoyle said that the carbon nucleus must have a special energy level, or stars could make almost no carbon. What did a laboratory team find?",
+    "opts": [
+     "The level exists, so stars can make carbon",
+     "The level does not exist",
+     "Stars cannot make carbon",
+     "Carbon was made in the first minutes"
+    ],
+    "a": 0,
+    "why": "The team looked for the level and found it. It is one of the ways a theory shows it can predict something that could have been wrong.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.3",
+   "value": {
+    "t": "mcq",
+    "p": "Why did astronomers once think the space between stars held no molecules?",
+    "opts": [
+     "There is no space between stars",
+     "They thought starlight would break any molecule apart",
+     "Molecules are too heavy to float",
+     "Telescopes could not see light"
+    ],
+    "a": 1,
+    "why": "Radio telescopes opened a new window. Molecules in cold dark clouds give out radio waves at exact wavelengths, and today hundreds of kinds are known.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.5",
+   "value": {
+    "t": "mcq",
+    "p": "Glycine was reported in a star-forming cloud in 2003, and the claim was not confirmed. What does this show about science?",
+    "opts": [
+     "A first report can be wrong, so other teams check it",
+     "Glycine cannot exist in space",
+     "Scientists should never report a faint signal",
+     "The claim was proved"
+    ],
+    "a": 0,
+    "why": "Glycine has since been found in comet dust. Striking claims need checks by other teams, as the Venus phosphine case also shows.",
+    "outcome": 7
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.7",
+   "value": {
+    "t": "mcq",
+    "p": "A zircon's uranium-238 clock reads 440 crore years and its uranium-235 clock reads 439 crore years. What does this suggest?",
+    "opts": [
+     "One clock is broken",
+     "The crystal is brand new",
+     "The crystal has kept its record and the age can be trusted",
+     "The two clocks run at the same speed"
+    ],
+    "a": 2,
+    "why": "Two clocks that run at different speeds and agree check each other. Disagreement would warn that the crystal was heated and lost lead.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.8",
+   "value": {
+    "t": "mcq",
+    "p": "Carbon-14 has a half-life of 5,730 years. Why can it not date a rock that is 300 crore years old?",
+    "opts": [
+     "Rocks contain no carbon",
+     "Carbon-14 is too heavy",
+     "Carbon-14 only works in the sea",
+     "Almost none would be left after so many half-lives"
+    ],
+    "a": 3,
+    "why": "Carbon-14 is a fast clock for wood, cloth and bone. After hundreds of thousands of half-lives nothing could be measured, so a slow clock such as uranium is needed.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.9",
+   "value": {
+    "t": "mcq",
+    "p": "Moon rocks brought back by astronauts gave ages up to some 445 crore years. What does this support?",
+    "opts": [
+     "The Moon is older than the universe",
+     "Rocks on the Moon are made of lead",
+     "Bodies of the solar system formed at about the same early time",
+     "Moon rocks are younger than Earth rocks"
+    ],
+    "a": 2,
+    "why": "The Moon rocks, the meteorites and the Earth's starting date agree closely. That agreement supports the idea of one batch of material with one history.",
+    "outcome": 5
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.11",
+   "value": {
+    "t": "mcq",
+    "p": "A sodium atom spends several crore years in the sea before being buried, but a calcium atom only about ten lakh years. Why?",
+    "opts": [
+     "Calcium is heavier",
+     "Shell-builders take calcium out of the water quickly",
+     "Sodium sinks",
+     "Rivers carry no calcium"
+    ],
+    "a": 1,
+    "why": "Corals, shellfish and tiny shell-builders use calcium carbonate. Sodium has no such quick way out, so it stays longer.",
+    "outcome": 6
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.13",
+   "value": {
+    "t": "mcq",
+    "p": "A rover on Mars measures puffs of methane at ground level, but a craft in orbit finds none in the air above. What does this show?",
+    "opts": [
+     "Methane cannot be measured",
+     "The rover is always right",
+     "The orbiter is always right",
+     "One kind of measurement is not enough, so more checks are needed"
+    ],
+    "a": 3,
+    "why": "Each case is still open. A striking claim is trusted only when several instruments and teams agree.",
+    "outcome": 7
+   }
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "Astronomers once thought that the gaps between stars were empty, or held only single atoms. Starlight would break any molecule apart, they reasoned. Then radio telescopes opened a new window. A molecule tumbling in space gives out radio waves at exact wavelengths, different for every kind. In 1963 the pair of atoms called hydroxyl was found this way. In 1968 and 1969 came ammonia, water and formaldehyde. Today close to 300 kinds of molecules, and a growing number more, are known in space. Among them are alcohol, a simple sugar-like molecule, and balls of 60 carbon atoms. The clouds that hold them are about 260 degrees below zero Celsius and far thinner than air. 'Space' here means the region between the stars. Science has no final definition of what space itself is."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "The chemistry of space can be held in the hand. In 1969 a meteorite broke up over the town of Murchison in Australia. Inside its black pieces, chemists found dozens of kinds of amino acids. Amino acids are the small molecules that living cells join into proteins. Most of the kinds in the stone are not used by any living being on Earth, which showed that they had not crept in after the fall. Because stones on the ground can pick up Earth's molecules, space agencies now fetch clean samples. Japan's Hayabusa2 brought back grains from the asteroid Ryugu in 2020, and an American craft returned samples from the asteroid Bennu in 2023. Both held amino acids, and Bennu's held all five of the bases used in DNA and RNA."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.0",
+   "value": "Scientists think most of the Earth's gold is in the core, far beyond any mine."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.0",
+   "value": "India's Chandrayaan-1 was launched in 2008. By 2009 its instruments had found signs of water and of hydroxyl across the Moon's surface. This changed the picture of a completely dry Moon."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "You might expect to date the Earth by finding its oldest rock. That cannot work. The Earth melts, crushes and remakes its rocks all the time, and nothing is left from the first days. The oldest whole rocks known, in northern Canada, are some 400 crore years old. The oldest single crystals are zircons from the Jack Hills in Australia, some 440 crore years old. In 2018 zircons of some 420 crore years, found in a granite of about 340 crore years, were reported from Kendujhar in Odisha, in eastern India. For the true starting date, scientists turned to iron meteorites, which formed with the planets and were never remade. Other lessons tell how Clair Patterson measured the lead in one such meteorite in 1956. His number has hardly changed since."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.0.explanation",
+   "value": "After reworking the data they say they still find phosphine, at a lower level than first reported, and they point to later observations with another telescope."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.examples.0",
+   "value": "Some tiny grains inside the Murchison stone formed around other stars before the Sun existed. A study in 2020 dated some of them at 500 to 700 crore years."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The Chandogya Upanishad clay teaching and the Rig Veda hymn of creation (book 10, hymn 129), as paraphrases: a reader of those texts to confirm.",
+    "Kolar gold-bearing rock some 270 crore years old; mines closed in 2001.",
+    "Mukundpura meteorite fall near Jaipur in 2017."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep part only, written on paper and never tried at home. Main investigation, The Two Clocks Test: 40 red and 40 blue squares of thin card, each about 2 centimetres wide and marked with a dot on one side, a shoebox with a lid, and two cups. Half of the floor of the box is shaded with a sketch pen. One round is: put all unchanged squares in the box, close the lid, shake ten times, open. A red square has changed if it lies dot up. A blue square has changed only if it lies dot up and on the shaded half. Changed squares go into the cup of their colour and stay there. So about half of the red squares change each round and about a quarter of the blue ones. A helper runs a secret number of rounds, between 2 and 5, out of the child's sight. The child counts unchanged and changed squares of each colour, and reads the number of rounds from a table: the fraction of red left is about one half, one quarter, one eighth, one sixteenth and one thirty-second after 1 to 5 rounds, and the fraction of blue left is about 0.75, 0.56, 0.42, 0.32 and 0.24. Expected pattern: the two colours point to the same number of rounds, within one. In a second run the helper secretly throws away some changed red squares, and the two colours should then disagree. Weakness: with 40 squares, chance scatter is large and a reading can be one round off, card squares may not flip freely unless the box is roomy, and the idea is close to the Dice Clock Test in the lesson on the family tree of life and the half-life model in the lesson on atoms. The new parts are the second clock and the disturbed box. Backup: coins for the fast clock and pairs of coins for the slow clock, where a pair changes only if both show tails. Small card squares are kept away from children under five. The routine helper must not reuse the saltier plate, the bottle of sea, layers in a bottle, the dotted-bean half-life model, Read the Starlight, the Dice Clock Test, the Sour Air test, the Tumbler Ice Core or the kitchen's star family, which other lessons already have. Nothing in this lesson is mixed, heated, tasted or sniffed. Fact check pass 1, 13 Dec 2026: 10 items checked. Fine 6 (half-lives, the 2017 neutron star collision and strontium, Bennu bases, Odisha zircons, Chandrayaan-3 sulphur, pH change by sum). Corrected 1 (Curie heat of radium dated 1903). Softened 3 (about 300 molecules, dozens of amino acids in Murchison, gold in the core). Still unverified 2 (Kolar age, Mukundpura)."
+  }
+ ]
+}

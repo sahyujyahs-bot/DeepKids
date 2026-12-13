@@ -1,0 +1,26 @@
+{
+ "unit": "sci.forces.fields.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "jokes.4",
+   "value": {
+    "j": "Why did the foil-wrapped phone get such strange looks at lunch?",
+    "a": "It looked like a leftover dosa that kept ringing."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.2",
+   "value": {
+    "j": "How long does a message from Voyager 1 take to reach India?",
+    "a": "About a day, so nobody ever gets a quick reply."
+   }
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.general.1",
+   "value": "Rest a wooden plank across two plastic buckets on the floor, with the phone on the plank. Keep it 30 centimetres or more above the floor and away from the steel table."
+  }
+ ]
+}

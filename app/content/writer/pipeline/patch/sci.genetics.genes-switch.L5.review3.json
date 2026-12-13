@@ -1,0 +1,10 @@
+{
+ "unit": "sci.genetics.genes-switch.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.3.examples.0",
+   "value": "A study of 2012 found that the stay-on version of the lactase switch is more common in north-west India than in the south and east. Neither version is better. Why the versions differ by region is still debated. One idea follows how long people's ancestors kept cattle."
+  }
+ ]
+}

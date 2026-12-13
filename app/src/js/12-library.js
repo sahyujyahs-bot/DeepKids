@@ -765,15 +765,59 @@ const SEARCHSKIP = new Set(
   ),
 );
 // "EscapeGravity" is two words; "dreams", "dreaming" and "dream" are one (the plural and -ing are dropped, and a word start finds the rest)
+const stemWord = (w) => w.replace(/(ies|ing|es|s)$/, (m) => (w.length - m.length >= 4 ? "" : m));
 const searchWords = (q) =>
   String(q)
     .replace(/([a-z])([A-Z])/g, "$1 $2")
     .toLowerCase()
     .split(/[^a-z0-9]+/)
     .filter((w) => w.length > 2 && !SEARCHSKIP.has(w))
-    .map((w) => w.replace(/(ies|ing|es|s)$/, (m) => (w.length - m.length >= 4 ? "" : m)));
+    .map((w) => spellFix(stemWord(w)));
+// the words our own content uses (stemmed), found once, so a slip of the keys still finds things
+let _vocab = null;
+function vocab() {
+  const U = allUnits();
+  if (_vocab?.U !== U) {
+    const set = new Set();
+    [...U.map(unitHay), ...strmItems().map((B) => `${B.name} ${B.idea || ""} ${B.need || ""}`.toLowerCase())].forEach(
+      (t) => t.split(/[^a-z0-9]+/).forEach((w) => w.length > 3 && set.add(stemWord(w))),
+    );
+    _vocab = { U, set };
+  }
+  return _vocab.set;
+}
+// a slip of the keys: letters wrong, missing, extra or swapped (one slip, two in a word of 7 or more letters), same first letter
+function nearWord(a, b, max) {
+  if (a[0] !== b[0] || Math.abs(a.length - b.length) > max) return false;
+  const D = Array.from({ length: a.length + 1 }, (_, i) => [i, ...Array(b.length).fill(0)]);
+  for (let j = 1; j <= b.length; j++) D[0][j] = j;
+  for (let i = 1; i <= a.length; i++)
+    for (let j = 1; j <= b.length; j++) {
+      D[i][j] = Math.min(D[i - 1][j] + 1, D[i][j - 1] + 1, D[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1])
+        D[i][j] = Math.min(D[i][j], D[i - 2][j - 2] + 1);
+    }
+  return D[a.length][b.length] <= max;
+}
+function spellFix(w) {
+  if (w.length < 5 || vocab().has(w)) return w;
+  for (const v of vocab()) if (nearWord(w, v, w.length >= 7 ? 2 : 1)) return v;
+  return w;
+}
 // the word starts a word in the text (so "fraction" finds "fractions", and "use" does not find "because")
 const startsWord = (hay, w) => new RegExp("\\b" + w).test(hay);
+function unitHay(u) {
+  const X = u.board === "unit" ? DATA.units?.[u.c?.unit] : null;
+  return (
+    u.title +
+    " " +
+    (u.c?.covers || "") +
+    " " +
+    (u.gen?.summary || "") +
+    " " +
+    [X?.topic, X?.subtopic, X?.summary?.text].join(" ")
+  ).toLowerCase();
+}
 function topicHits(q, min = 1, max = 12) {
   q = q.trim().toLowerCase();
   if (!q) return [];
@@ -782,16 +826,7 @@ function topicHits(q, min = 1, max = 12) {
   return allUnits()
     .filter((u) => !chapterBoards.includes(u.board) || (onBoardTrack() && boardsOn().includes(u.board)))
     .map((u) => {
-      const X = u.board === "unit" ? DATA.units?.[u.c?.unit] : null,
-        hay = (
-          u.title +
-          " " +
-          (u.c?.covers || "") +
-          " " +
-          (u.gen?.summary || "") +
-          " " +
-          [X?.topic, X?.subtopic, X?.summary?.text].join(" ")
-        ).toLowerCase();
+      const hay = unitHay(u);
       let sc = hay.includes(q) ? 5 : 0;
       words.forEach((w) => {
         if (startsWord(hay, w)) sc++;

@@ -1,0 +1,38 @@
+{
+ "unit": "sci.how-we-know.science-and-right-wrong.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "The Story of Dolly the cloned Sheep - Animal Cloning",
+    "channel": "Henrik's Lab",
+    "mins": 3,
+    "youtube": "fqeCUY42A-E",
+    "why": "To see how Dolly was made by moving one cell's nucleus into an egg, and why it took many tries."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Induced Pluripotent Stem Cell iPSC",
+    "channel": "NIE SINGAPORE",
+    "mins": 5,
+    "youtube": "YdjQz4urDjM",
+    "why": "To see how four genes can wind an ordinary skin cell back to an early, flexible state."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "What do Research Ethics Committees review?",
+    "channel": "PAHO TV",
+    "mins": 2,
+    "youtube": "Xd2cntkhllQ",
+    "why": "To hear how ethics committees check that volunteers are told the facts and can say no."
+   }
+  }
+ ]
+}

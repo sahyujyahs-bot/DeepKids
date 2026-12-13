@@ -748,12 +748,12 @@ Mercy looked down at her own bare feet, pressed into the hot sand, and at the de
 - Is there a push with no push back?
 
 ## Jokes
-- Why was the skater so good at physics? *She knew every push has a push back, like falling down and getting up.*
-- Why do rowers face the back of the boat? *So they can see where they have been, while they push the water behind them.*
+- What did the wall say to the boy who leaned on it? *'You push, I push back. Sorry, it is the law.'*
+- Why does a swimmer shove the water backwards? *Because the water is kind enough to shove her forwards.*
 - Why did the astronaut throw her wrench? *She wanted to get a move on.*
 - How do you start a rocket race? *On your marks, get set, thrust!*
 - What did the fisher say to the squid? *You really know how to push off!*
-- Why was the balloon race so short? *The balloon ran out of air before the finish line.*
+- What did the balloon say as it zoomed away? *'Air I go!'*
 - Why did the rocket scientist bring a ladder to the launch? *To reach the next stage.*
 - How did the teacher test the third law at the school gate? *She gave the gate a push and got a pushback.*
 

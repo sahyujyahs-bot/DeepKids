@@ -1,0 +1,3675 @@
+[
+ {
+  "id": "paperboard",
+  "name": "Draw a board on paper and switch its pins on and off",
+  "level": 1,
+  "idea": "A microcontroller is a tiny computer on a single chip. It has pins, which are little metal legs. A program tells each pin to be on or off, and a lamp joined to a pin glows when the pin is on. The program is a list of lines, and the board does them one after another.",
+  "need": "A sheet of paper. A pencil, a ruler and a red pencil or crayon. About ten small pieces of paper for cards. A grown-up or an older brother or sister, who will be the chip. No electronics are needed.",
+  "about": "You will draw the pins of a board on paper, with a lamp joined to each. Then you will write a program on cards, and a grown-up will act as the chip and do the cards one by one. You colour the lamps red when they are on. You will see why the order of the cards matters. It takes about twenty minutes.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 128,
+   "items": [
+    [
+     "paper",
+     "M4 8h70v112h-70Z"
+    ],
+    [
+     "dark",
+     "M71.5 38a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+    ],
+    [
+     "cut",
+     "M74 38H118"
+    ],
+    [
+     "fill",
+     "M118 38a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+    ],
+    [
+     "cut",
+     "M138 38H168"
+    ],
+    [
+     "dark",
+     "M71.5 66a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+    ],
+    [
+     "cut",
+     "M74 66H118"
+    ],
+    [
+     "soft",
+     "M118 66a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+    ],
+    [
+     "cut",
+     "M138 66H168"
+    ],
+    [
+     "dark",
+     "M71.5 94a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+    ],
+    [
+     "cut",
+     "M74 94H118"
+    ],
+    [
+     "soft",
+     "M118 94a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+    ],
+    [
+     "cut",
+     "M138 94H168"
+    ],
+    [
+     "dark",
+     "M71.5 112a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+    ],
+    [
+     "cut",
+     "M168 38V112H74"
+    ]
+   ],
+   "text": [
+    [
+     39,
+     22,
+     "paper board"
+    ],
+    [
+     39,
+     42,
+     "pin 8"
+    ],
+    [
+     39,
+     70,
+     "pin 9"
+    ],
+    [
+     39,
+     98,
+     "pin 10"
+    ],
+    [
+     39,
+     116,
+     "GND"
+    ],
+    [
+     128,
+     14,
+     "lamps"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Copy the picture onto your paper. Draw a big rectangle for the board, three pins on its right side marked 8, 9 and 10, and one more pin marked GND. GND is short for ground. It is the way back for the electricity. Draw a small circle for each lamp, and join each pin to its lamp with a line. Join the other side of the three lamps to GND. A pin that is on pushes electricity out along its line, through the lamp and back to GND.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 128,
+     "items": [
+      [
+       "paper",
+       "M4 8h70v112h-70Z"
+      ],
+      [
+       "dark",
+       "M71.5 38a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "cut",
+       "M74 38H118"
+      ],
+      [
+       "soft",
+       "M118 38a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ],
+      [
+       "cut",
+       "M138 38H168"
+      ],
+      [
+       "dark",
+       "M71.5 66a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "cut",
+       "M74 66H118"
+      ],
+      [
+       "soft",
+       "M118 66a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ],
+      [
+       "cut",
+       "M138 66H168"
+      ],
+      [
+       "dark",
+       "M71.5 94a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "cut",
+       "M74 94H118"
+      ],
+      [
+       "soft",
+       "M118 94a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ],
+      [
+       "cut",
+       "M138 94H168"
+      ],
+      [
+       "dark",
+       "M71.5 112a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "cut",
+       "M168 38V112H74"
+      ]
+     ],
+     "text": [
+      [
+       39,
+       22,
+       "paper board"
+      ],
+      [
+       39,
+       42,
+       "pin 8"
+      ],
+      [
+       39,
+       70,
+       "pin 9"
+      ],
+      [
+       39,
+       98,
+       "pin 10"
+      ],
+      [
+       39,
+       116,
+       "GND"
+      ],
+      [
+       128,
+       14,
+       "lamps"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "A pin can be in only two states. It is either on or off. A real board says HIGH for on and LOW for off, and we will use those words later. Make four cards and write on them: pin 8 ON, pin 8 OFF, pin 9 ON, pin 9 OFF. Make two more for pin 10. The cards are the words the chip understands. It knows nothing else.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "pin 8 ON",
+      "pin 8 OFF",
+      "pin 9 ON",
+      "pin 9 OFF",
+      "pin 10 ON",
+      "pin 10 OFF"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Now lay out a program. Put the cards in a row from top to bottom, in this order. Your helper is the chip. They read one card at a time, from the top, and say it aloud. You colour a lamp red when it is on, and leave it empty when it is off. Before you start, guess which lamps will be red at the end. Then do it.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "pin 8 ON",
+      "pin 9 ON",
+      "pin 10 ON",
+      "pin 9 OFF"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Check. At the end, lamps 8 and 10 should be red, and lamp 9 should be empty. Lamp 9 was turned on and then turned off again. If your picture is different, do the cards again slowly, and colour after each card. A pin stays as it is until a card changes it.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 128,
+     "items": [
+      [
+       "paper",
+       "M4 8h70v112h-70Z"
+      ],
+      [
+       "dark",
+       "M71.5 38a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "cut",
+       "M74 38H118"
+      ],
+      [
+       "fill",
+       "M118 38a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ],
+      [
+       "cut",
+       "M138 38H168"
+      ],
+      [
+       "dark",
+       "M71.5 66a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "cut",
+       "M74 66H118"
+      ],
+      [
+       "soft",
+       "M118 66a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ],
+      [
+       "cut",
+       "M138 66H168"
+      ],
+      [
+       "dark",
+       "M71.5 94a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "cut",
+       "M74 94H118"
+      ],
+      [
+       "fill",
+       "M118 94a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ],
+      [
+       "cut",
+       "M138 94H168"
+      ],
+      [
+       "dark",
+       "M71.5 112a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "cut",
+       "M168 38V112H74"
+      ]
+     ],
+     "text": [
+      [
+       39,
+       22,
+       "paper board"
+      ],
+      [
+       39,
+       42,
+       "pin 8"
+      ],
+      [
+       39,
+       70,
+       "pin 9"
+      ],
+      [
+       39,
+       98,
+       "pin 10"
+      ],
+      [
+       39,
+       116,
+       "GND"
+      ],
+      [
+       128,
+       14,
+       "lamps"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Now make the lamps blink. A board needs a way to wait. Make two more cards, wait one second and go back to the top. You will need the wait card twice, so write it on two pieces of paper. Lay your cards like this, and let the chip run them. The chip does the first four cards, then goes back to the top and does them again, for ever. A list that goes back to the top again and again is called a loop. Colour lamp 8 on and off each time the chip does a pin 8 card.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "pin 8 ON",
+      "wait one second",
+      "pin 8 OFF",
+      "wait one second",
+      "go back to the top"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Make your own program. Use all three lamps so that only one is on at a time, in the order 8, then 9, then 10, and then back to 8 again. Write down the cards you need before you try it. You will need an OFF card for each lamp, and some waits. Let the chip run it twice round, and see if it works. If two lamps are red at the same time, a card is missing or in the wrong place."
+   },
+   {
+    "t": "Last, meet the real words. A real board reads lines of writing, not cards. The line for each card looks like this. The word digitalWrite means set a pin on or off. The word delay means wait, and its number is in thousandths of a second, so 1000 is one second. You will use these exact lines on a real board, or in a free browser simulator, in the next activities.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "pin 8 ON = digitalWrite(8, HIGH);",
+      "pin 8 OFF = digitalWrite(8, LOW);",
+      "wait one second = delay(1000);",
+      "loop back = the loop() part"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "after": "Now you can say what a pin is, what a program is, and why the order of the lines matters. Try next: make a program that blinks two lamps one after the other, like the two lights on a railway crossing, and let your helper run it. Here is a question to think about. The helper did exactly what the cards said, even when the cards were silly. Does following a list mean the same as not choosing? People do not agree. Some say a board only follows its lines. Others say that each living being also follows habits, and that where following ends and choosing begins is hard to say. Arduino boards began as a teaching tool for art and design students in Italy, around the year 2005.",
+  "topics": [
+   "sci.electricity",
+   "math.logic",
+   "math.patterns"
+  ],
+  "words": [
+   "circuit",
+   "pattern",
+   "logic",
+   "code",
+   "electric"
+  ]
+ },
+ {
+  "id": "readcode",
+  "name": "Read five lines of code and say what the light will do",
+  "level": 1,
+  "idea": "A program is a few lines that a board follows in order. You can read the lines and work out what the light will do, before any board or screen shows you. Change one number, and the light changes in a way you can predict.",
+  "need": "A pencil and paper. A watch or a clock with a second hand, or a phone showing seconds. No electronics are needed.",
+  "about": "You will read a real Arduino program, line by line. You will guess what a light does, and then work it out on a strip of paper. Then you will change a number or two and guess again. It takes about twenty minutes.",
+  "cover": {
+   "k": "cards",
+   "c": [
+    "void setup() {",
+    "  pinMode(8, OUTPUT); // power out",
+    "}",
+    "void loop() {",
+    "  digitalWrite(8, HIGH); // light on",
+    "  delay(1000); // wait 1 second",
+    "  digitalWrite(8, LOW); // light off",
+    "  delay(1000); // wait 1 second",
+    "}"
+   ],
+   "wide": 1
+  },
+  "steps": [
+   {
+    "t": "Here is a real program for an Arduino board. It is written in a language called C plus plus, and the free Arduino program understands it. A light is joined to pin 8. Read it slowly, one line at a time. The words after two slashes are notes for people, and the board ignores them.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "void setup() {",
+      "  pinMode(8, OUTPUT); // power out",
+      "}",
+      "void loop() {",
+      "  digitalWrite(8, HIGH); // light on",
+      "  delay(1000); // wait 1 second",
+      "  digitalWrite(8, LOW); // light off",
+      "  delay(1000); // wait 1 second",
+      "}"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Now see how it is built. The part called setup runs once, when the board starts. The part called loop runs again and again, for as long as the board has power. Each instruction line ends with a semicolon, which tells the board the line is finished. The curly brackets hold a group of lines together. The line pinMode(8, OUTPUT) says that pin 8 will give power out to a light.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "setup() = once, at the start",
+      "loop() = again and again",
+      "{ } = holds a group of lines",
+      "; = this line is finished"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "The word delay means wait. The number is in thousandths of a second, which are called milliseconds. So delay(1000) means wait for 1000 thousandths, which is one whole second. Count this out with a friend. One of you taps the table every second. The other says on when the light comes on and off when it goes off. Do four rounds."
+   },
+   {
+    "t": "Draw what the light does. Make a strip of paper with eight boxes, each one second long. Colour the box when the light is on, and leave it empty when it is off. Start with the first box. In the first second the light is on, in the second it is off, and so on. Your strip should have a colour, a gap, a colour, a gap.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 46,
+     "items": [
+      [
+       "fill",
+       "M4 6h21v22h-21Z"
+      ],
+      [
+       "soft",
+       "M27 6h21v22h-21Z"
+      ],
+      [
+       "fill",
+       "M50 6h21v22h-21Z"
+      ],
+      [
+       "soft",
+       "M73 6h21v22h-21Z"
+      ],
+      [
+       "fill",
+       "M96 6h21v22h-21Z"
+      ],
+      [
+       "soft",
+       "M119 6h21v22h-21Z"
+      ],
+      [
+       "fill",
+       "M142 6h21v22h-21Z"
+      ],
+      [
+       "soft",
+       "M165 6h21v22h-21Z"
+      ]
+     ],
+     "text": [
+      [
+       14,
+       40,
+       "1"
+      ],
+      [
+       37,
+       40,
+       "2"
+      ],
+      [
+       60,
+       40,
+       "3"
+      ],
+      [
+       83,
+       40,
+       "4"
+      ],
+      [
+       106,
+       40,
+       "5"
+      ],
+      [
+       129,
+       40,
+       "6"
+      ],
+      [
+       152,
+       40,
+       "7"
+      ],
+      [
+       175,
+       40,
+       "8"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Now two new programs. Only the numbers have changed. Read each one and guess before you draw the strip. Program A has delay(250) in both places. How many times does the light blink in one second? Program B waits 1000 after turning the light on and 3000 after turning it off. How long is it on, and how long is it off? Write your guesses.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "A: blinks in 1 second: ___",
+      "B: light on for ___ seconds",
+      "B: light off for ___ seconds"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Check. In program A, each wait is a quarter of a second. One on and one off take half a second. So the light blinks twice in one second. In program B, the light is on for 1 second and off for 3 seconds. That makes 4 seconds for one round, so the light is on for a quarter of the time. If your guess was different, draw the strip for four seconds and count the boxes.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "A: 2 blinks in 1 second",
+      "B: on for 1 second",
+      "B: off for 3 seconds"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Last, find the mistakes. A computer is strict. Read these three. In the first, the semicolon at the end of a line is missing. The board will refuse the program and show an error. In the second, the light is joined to pin 9 but the program says pin 8. The program works, but the light stays dark. In the third, the word HIGH is written as high in small letters. The board does not know that word. Which mistake would you find easiest to spot, and why?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "1: digitalWrite(8, HIGH)",
+      "2: light on pin 9, code says 8",
+      "3: digitalWrite(8, high);"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "after": "Now you can read a short program and say what the light will do. Try next: write down a program that makes a light stay on for 2 seconds and off for half a second, and check it on a strip of paper. Here is a question to think about. The board does what the lines say, even when the lines are wrong. A person who follows a recipe can notice that something is wrong and change it. How would you teach a board to notice? People who build robots work on this question today. In the 1840s Ada Lovelace wrote what many people call the first program for a machine, long before any board like this existed.",
+  "topics": [
+   "sci.electricity",
+   "math.logic",
+   "math.patterns"
+  ],
+  "words": [
+   "circuit",
+   "pattern",
+   "logic",
+   "code",
+   "electric"
+  ]
+ },
+ {
+  "id": "wokwiblink",
+  "name": "Blink a light on screen in the free Wokwi simulator",
+  "level": 2,
+  "idea": "A simulator is a program that pretends to be a real board, so you can try wiring and code before you buy anything. Wokwi is a free website that shows an Arduino Uno, and lets you join an LED and a resistor to it and run your program. The wires and lines are the same ones you would use on a real board.",
+  "need": "A laptop or computer with a browser and internet. A phone screen is too small for this. A grown-up beside you, because the website may ask you to sign in. You may be able to try it without an account, and without saving anything. Paper and pencil.",
+  "about": "You will open Wokwi, join a light and a resistor to an Arduino Uno on the screen, and type in the blink program. Then you will press start and watch the light. You will also change the numbers and see the light change. It takes about thirty minutes.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 108,
+   "items": [
+    [
+     "paper",
+     "M4 8h50v100h-50Z"
+    ],
+    [
+     "dark",
+     "M51.5 40a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+    ],
+    [
+     "dark",
+     "M51.5 92a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+    ],
+    [
+     "cut",
+     "M54 40H86"
+    ],
+    [
+     "paper",
+     "M86 35h30v10h-30Z"
+    ],
+    [
+     "cut",
+     "M116 40H141"
+    ],
+    [
+     "fill",
+     "M141 40a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
+    ],
+    [
+     "cut",
+     "M150 49V92H54"
+    ]
+   ],
+   "text": [
+    [
+     29,
+     20,
+     "Arduino"
+    ],
+    [
+     29,
+     44,
+     "pin 8"
+    ],
+    [
+     29,
+     96,
+     "GND"
+    ],
+    [
+     101,
+     30,
+     "220 Ω"
+    ],
+    [
+     150,
+     24,
+     "LED"
+    ],
+    [
+     112,
+     68,
+     "short leg"
+    ],
+    [
+     112,
+     80,
+     "to GND"
+    ],
+    [
+     134,
+     32,
+     "+"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Ask a grown-up to open wokwi.com in a browser. Websites change, so the page may look a little different from what we say here. Look for a way to start a new Arduino Uno project. When it opens, you should see a drawing of a green board on one side and a place to type code on the other. Do not sign in unless the grown-up decides to. You can usually try it without saving."
+   },
+   {
+    "t": "Look at the code area. It already holds a few lines of a starter program, in setup and loop. Select all the lines and delete them. Then type the blink program below, exactly as it is. Capital letters and brackets matter. The words after two slashes are notes. You can leave them out if you like.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "void setup() {",
+      "  pinMode(8, OUTPUT); // power out",
+      "}",
+      "void loop() {",
+      "  digitalWrite(8, HIGH); // light on",
+      "  delay(1000); // wait 1 second",
+      "  digitalWrite(8, LOW); // light off",
+      "  delay(1000); // wait 1 second",
+      "}"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Add the parts. Look for a button with a plus sign, usually near the top of the drawing, that adds a new part. Choose the part called LED and place it near the board. Add the part called Resistor too, and click it to look for a box where you can set its size to 220 ohms. Ohms measure how much a resistor holds the electricity back. The resistor protects the LED. In the real world, an LED without a resistor can burn out in seconds.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 108,
+     "items": [
+      [
+       "paper",
+       "M4 8h50v100h-50Z"
+      ],
+      [
+       "dark",
+       "M51.5 40a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "dark",
+       "M51.5 92a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "cut",
+       "M54 40H86"
+      ],
+      [
+       "paper",
+       "M86 35h30v10h-30Z"
+      ],
+      [
+       "cut",
+       "M116 40H141"
+      ],
+      [
+       "fill",
+       "M141 40a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
+      ],
+      [
+       "cut",
+       "M150 49V92H54"
+      ]
+     ],
+     "text": [
+      [
+       29,
+       20,
+       "Arduino"
+      ],
+      [
+       29,
+       44,
+       "pin 8"
+      ],
+      [
+       29,
+       96,
+       "GND"
+      ],
+      [
+       101,
+       30,
+       "220 Ω"
+      ],
+      [
+       150,
+       24,
+       "LED"
+      ],
+      [
+       112,
+       68,
+       "short leg"
+      ],
+      [
+       112,
+       80,
+       "to GND"
+      ],
+      [
+       134,
+       32,
+       "+"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Join the wires. Click on a tiny dot at the end of a part, and then click the dot you want to reach. A wire appears. Make three wires. First, from pin 8 on the board to one end of the resistor. Second, from the other end of the resistor to the LED leg marked A, which is the long leg and the plus side. Third, from the LED leg marked C, the short leg, to a pin marked GND on the board. Follow the picture.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 108,
+     "items": [
+      [
+       "paper",
+       "M4 8h50v100h-50Z"
+      ],
+      [
+       "dark",
+       "M51.5 40a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "dark",
+       "M51.5 92a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "cut",
+       "M54 40H86"
+      ],
+      [
+       "paper",
+       "M86 35h30v10h-30Z"
+      ],
+      [
+       "cut",
+       "M116 40H141"
+      ],
+      [
+       "fill",
+       "M141 40a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
+      ],
+      [
+       "cut",
+       "M150 49V92H54"
+      ]
+     ],
+     "text": [
+      [
+       29,
+       20,
+       "Arduino"
+      ],
+      [
+       29,
+       44,
+       "pin 8"
+      ],
+      [
+       29,
+       96,
+       "GND"
+      ],
+      [
+       101,
+       30,
+       "220 Ω"
+      ],
+      [
+       150,
+       24,
+       "LED"
+      ],
+      [
+       112,
+       68,
+       "short leg"
+      ],
+      [
+       112,
+       80,
+       "to GND"
+      ],
+      [
+       134,
+       32,
+       "+"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Look for a green start button, a triangle, and press it. Then watch. What should you see? The LED in the drawing should glow red for about one second, then go dark for about one second, and keep doing that. If nothing happens, look at three things. Is each wire joined to a dot at both ends? Does the code say pin 8, and is the wire on pin 8? Is there any error message in the box at the bottom of the screen? Fix one thing at a time and press start again."
+   },
+   {
+    "t": "Change the numbers. Press the stop button, change the two delay numbers to 250, and press start. Before you do, guess how fast the light will blink. Then try 100, and then 2000. Write what you see for each number, and say what a smaller number does and what a bigger number does.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "delay 250: ___",
+      "delay 100: ___",
+      "delay 2000: ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Break it on purpose, and find it. Move the wire that is on pin 8 to pin 9, but do not change the code. Guess what the light does, then press start. The light should stay dark, because the code talks to pin 8 and nothing is joined there. Now change the 8 in the code to 9 in all three places. The light should blink again. A wire and a line of code must agree on the number."
+   }
+  ],
+  "after": "Now you can build and run a tiny circuit on a screen, and change its behaviour with numbers. Try next: add a second LED on pin 9 with its own resistor, and make the two blink one after the other. Here is a question to think about. A simulator is a pretend board. What does a pretend board not tell you that a real one would, like heat, a loose wire or a flat battery? Wokwi is a free website run by people outside India. If you want to keep your work, ask a grown-up to think about what an account shares, before signing in.",
+  "topics": [
+   "sci.electricity",
+   "math.logic"
+  ],
+  "words": [
+   "circuit",
+   "logic",
+   "code",
+   "electric"
+  ]
+ },
+ {
+  "id": "wokwibell",
+  "name": "Make a doorbell light with a button in Wokwi",
+  "level": 2,
+  "idea": "A board can read a button as well as switch a light. With INPUT_PULLUP, the board holds the button pin up at HIGH by itself. When you press the button, it joins the pin to GND, and the pin reads LOW. So pressed means LOW, which feels backwards but works well. An if line then decides what the light does.",
+  "need": "A laptop with a browser and internet, and a grown-up beside you. The blink project from Blink a light on screen in the free Wokwi simulator, or a new Arduino Uno project. Paper and pencil.",
+  "about": "You will add a push button to your simulated board, so that the light glows only while the button is pressed, like the light at a doorbell. You will read the button with an if line. It takes about thirty minutes.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 124,
+   "items": [
+    [
+     "paper",
+     "M4 8h50v116h-50Z"
+    ],
+    [
+     "dark",
+     "M51.5 40a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+    ],
+    [
+     "dark",
+     "M51.5 70a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+    ],
+    [
+     "dark",
+     "M51.5 108a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+    ],
+    [
+     "cut",
+     "M54 40H80"
+    ],
+    [
+     "paper",
+     "M80 35h28v10h-28Z"
+    ],
+    [
+     "cut",
+     "M108 40H131"
+    ],
+    [
+     "fill",
+     "M131 40a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
+    ],
+    [
+     "cut",
+     "M140 49V108H54"
+    ],
+    [
+     "cut",
+     "M54 70H100"
+    ],
+    [
+     "dark",
+     "M97.5 70a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+    ],
+    [
+     "cut",
+     "M100 70L122 60"
+    ],
+    [
+     "dark",
+     "M121.5 70a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+    ],
+    [
+     "cut",
+     "M124 70H140"
+    ]
+   ],
+   "text": [
+    [
+     29,
+     20,
+     "Arduino"
+    ],
+    [
+     29,
+     44,
+     "pin 8"
+    ],
+    [
+     29,
+     74,
+     "pin 2"
+    ],
+    [
+     29,
+     112,
+     "GND"
+    ],
+    [
+     94,
+     30,
+     "220 Ω"
+    ],
+    [
+     140,
+     24,
+     "LED"
+    ],
+    [
+     112,
+     86,
+     "button"
+    ],
+    [
+     166,
+     68,
+     "all the way"
+    ],
+    [
+     166,
+     79,
+     "to GND"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Open your Wokwi blink project, or start a new Arduino Uno project and build the LED again. Pin 8 goes through a 220 ohm resistor to the LED's long leg, and the LED's short leg goes back to GND, as in the picture. Run the blink code once to check that it blinks, before you add anything.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 108,
+     "items": [
+      [
+       "paper",
+       "M4 8h50v100h-50Z"
+      ],
+      [
+       "dark",
+       "M51.5 40a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "dark",
+       "M51.5 92a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "cut",
+       "M54 40H86"
+      ],
+      [
+       "paper",
+       "M86 35h30v10h-30Z"
+      ],
+      [
+       "cut",
+       "M116 40H141"
+      ],
+      [
+       "fill",
+       "M141 40a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
+      ],
+      [
+       "cut",
+       "M150 49V92H54"
+      ]
+     ],
+     "text": [
+      [
+       29,
+       20,
+       "Arduino"
+      ],
+      [
+       29,
+       44,
+       "pin 8"
+      ],
+      [
+       29,
+       96,
+       "GND"
+      ],
+      [
+       101,
+       30,
+       "220 Ω"
+      ],
+      [
+       150,
+       24,
+       "LED"
+      ],
+      [
+       112,
+       68,
+       "short leg"
+      ],
+      [
+       112,
+       80,
+       "to GND"
+      ],
+      [
+       134,
+       32,
+       "+"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Add a push button. Use the plus button to add the part called Pushbutton. A button has four legs, in two pairs. Use two legs that are in opposite corners, corner to corner. Those two are always on different sides of the switch. Wire one of them to pin 2 on the board. Wire the other one to a pin marked GND. Follow the picture. The button's job is to join pin 2 to GND when pressed.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 124,
+     "items": [
+      [
+       "paper",
+       "M4 8h50v116h-50Z"
+      ],
+      [
+       "dark",
+       "M51.5 40a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "dark",
+       "M51.5 70a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "dark",
+       "M51.5 108a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "cut",
+       "M54 40H80"
+      ],
+      [
+       "paper",
+       "M80 35h28v10h-28Z"
+      ],
+      [
+       "cut",
+       "M108 40H131"
+      ],
+      [
+       "fill",
+       "M131 40a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
+      ],
+      [
+       "cut",
+       "M140 49V108H54"
+      ],
+      [
+       "cut",
+       "M54 70H100"
+      ],
+      [
+       "dark",
+       "M97.5 70a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "cut",
+       "M100 70L122 60"
+      ],
+      [
+       "dark",
+       "M121.5 70a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "cut",
+       "M124 70H140"
+      ]
+     ],
+     "text": [
+      [
+       29,
+       20,
+       "Arduino"
+      ],
+      [
+       29,
+       44,
+       "pin 8"
+      ],
+      [
+       29,
+       74,
+       "pin 2"
+      ],
+      [
+       29,
+       112,
+       "GND"
+      ],
+      [
+       94,
+       30,
+       "220 Ω"
+      ],
+      [
+       140,
+       24,
+       "LED"
+      ],
+      [
+       112,
+       86,
+       "button"
+      ],
+      [
+       166,
+       68,
+       "all the way"
+      ],
+      [
+       166,
+       79,
+       "to GND"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Now replace the code with this program. Read each part before you type. The line with INPUT_PULLUP sets pin 2 to read the button. The line with digitalRead looks at pin 2. Two equals signs in a row mean is it equal to. So the line asks whether pin 2 reads LOW, which means the button is pressed. If it does, the light goes on. If not, the else part runs and the light goes off.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "void setup() {",
+      "  pinMode(8, OUTPUT); // the light",
+      "  // the button on pin 2",
+      "  pinMode(2, INPUT_PULLUP);",
+      "}",
+      "void loop() {",
+      "  if (digitalRead(2) == LOW) {",
+      "    digitalWrite(8, HIGH); // on",
+      "  } else {",
+      "    digitalWrite(8, LOW); // off",
+      "  }",
+      "}"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Check. Press start. The light should be dark. Now click and hold the button in the drawing. The light should glow while you hold it, and go dark when you let go. If the light is on all the time, you may have joined two legs of the same side of the button, so move one wire to the opposite corner. If it never lights, check that the button wire is on pin 2 and the other is on GND."
+   },
+   {
+    "t": "Predict, then try. Swap the words HIGH and LOW in the two lines that touch the light. Guess what happens before you press start. Then try. The light should now be on all the time, and go dark while you hold the button. Write what you saw. Which version would you want for a doorbell, and which for a fridge door light?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "light on when pressed: ___",
+      "after the swap: ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Change the code to make a doorbell that rings once for two seconds, and never more. Put delay(2000) after the light goes on, and a line that turns it off again. Press the button briefly and let go. The light should stay on for about two seconds, even if you let go at once. Why does the light stay on, when you let go? Because the board is busy waiting during the delay, and it does not look at the button.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "void setup() {",
+      "  pinMode(8, OUTPUT);",
+      "  pinMode(2, INPUT_PULLUP);",
+      "}",
+      "void loop() {",
+      "  if (digitalRead(2) == LOW) {",
+      "    digitalWrite(8, HIGH);",
+      "    delay(2000); // 2 seconds",
+      "    digitalWrite(8, LOW);",
+      "  }",
+      "}"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "after": "Now you can read a button and decide what to do with a light. Try next: make the light blink three times each time the button is pressed. Here is a question to think about. While the board waits in a delay, it cannot notice the button. Is there a way to wait and still keep an eye on something? People do this all the time, when they cook and listen for the whistle of a cooker together. A grown-up who knows Arduino may show you a way called millis.",
+  "topics": [
+   "sci.electricity",
+   "math.logic"
+  ],
+  "words": [
+   "circuit",
+   "logic",
+   "code",
+   "electric"
+  ]
+ },
+ {
+  "id": "blinkreal",
+  "name": "Blink a real LED with your Arduino board",
+  "level": 3,
+  "idea": "A board turns a program into electricity at its pins. When a pin is set HIGH, it pushes electricity out, through a resistor and an LED, and back in at GND. The LED glows only while the pin is HIGH. A resistor holds the electricity back, so that the LED is not damaged.",
+  "need": "An Arduino Uno or Nano clone board (about 500 to 900 rupees) and a USB cable that fits it. A laptop with the free Arduino IDE program, which you download from the Arduino website. A small breadboard, one LED, one 220 ohm resistor and a few jumper wires. A grown-up can buy a kit in a shop that sells electronics hobby kits, or online. One kit does all the projects in this stream: the breadboard, LEDs, resistors, push button, piezo buzzer, light sensor module and jumper wires together cost about 300 to 600 rupees, on top of the board. All prices here are about, and they change. A 220 ohm resistor has the colour bands red, red, brown. Any colour LED works, and a resistor from 220 to 330 ohms is fine. An Uno has sockets, so jumper wires with a pin at both ends fit it. A Nano has pins, so it needs wires with a socket at one end; ask the shop. Cheap clone boards may need a small free driver program called CH340 before the laptop can see them. If the laptop does not see the board, ask the shop, or search for CH340 driver with a grown-up.",
+  "about": "You will plug a real board into a laptop and make its own small light blink. Then you will build a light of your own on a breadboard and make that blink too. You will see the same lines of code from the paper and screen versions work on real hardware. It takes about forty-five minutes. A grown-up helps with the first set-up.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 108,
+   "items": [
+    [
+     "paper",
+     "M4 8h50v100h-50Z"
+    ],
+    [
+     "dark",
+     "M51.5 40a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+    ],
+    [
+     "dark",
+     "M51.5 92a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+    ],
+    [
+     "cut",
+     "M54 40H86"
+    ],
+    [
+     "paper",
+     "M86 35h30v10h-30Z"
+    ],
+    [
+     "cut",
+     "M116 40H141"
+    ],
+    [
+     "fill",
+     "M141 40a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
+    ],
+    [
+     "cut",
+     "M150 49V92H54"
+    ]
+   ],
+   "text": [
+    [
+     29,
+     20,
+     "Arduino"
+    ],
+    [
+     29,
+     44,
+     "pin 8"
+    ],
+    [
+     29,
+     96,
+     "GND"
+    ],
+    [
+     101,
+     30,
+     "220 Ω"
+    ],
+    [
+     150,
+     24,
+     "LED"
+    ],
+    [
+     112,
+     68,
+     "short leg"
+    ],
+    [
+     112,
+     80,
+     "to GND"
+    ],
+    [
+     134,
+     32,
+     "+"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Safety first, before you plug anything in. A grown-up stays near the whole time. The board gets its power only from the USB cable, plugged into a laptop. Never connect the board, or any wire from it, to anything that plugs into a wall socket, and never add a battery. Volts say how hard electricity pushes, and the 5 volts from USB is gentle. Every LED must have a resistor in line with it. Keep wires short and tidy, so that two bare wire ends do not touch by mistake. Unplug the USB cable before you change any wire. LEDs, resistors, buttons and other small parts can be swallowed by a young child, so keep them in a box, and a grown-up keeps the box when you are not using them."
+   },
+   {
+    "t": "Meet the board. The metal box at one end is the USB socket, where the cable plugs in. The two rows of small holes along the long edges are the pins. One row has pins 13 down to 0. Another has 5V, GND and A0 to A5. The board also has a tiny light marked L joined inside to pin 13. Look at the picture and find each part on your board. If your board is a Nano, it is smaller, and the pin names are printed beside the pins.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 112,
+     "items": [
+      [
+       "paper",
+       "M30 12h150v80h-150Z"
+      ],
+      [
+       "paper",
+       "M4 30h26v24h-26Z"
+      ],
+      [
+       "dark",
+       "M60 46h36v16h-36Z"
+      ],
+      [
+       "paper",
+       "M46 20h126v5h-126Z"
+      ],
+      [
+       "paper",
+       "M46 80h126v5h-126Z"
+      ],
+      [
+       "dark",
+       "M48.6 22a1.4 1.4 0 1 0 2.8 0a1.4 1.4 0 1 0 -2.8 0"
+      ],
+      [
+       "dark",
+       "M57.0 22a1.4 1.4 0 1 0 2.8 0a1.4 1.4 0 1 0 -2.8 0"
+      ],
+      [
+       "dark",
+       "M65.39999999999999 22a1.4 1.4 0 1 0 2.8 0a1.4 1.4 0 1 0 -2.8 0"
+      ],
+      [
+       "dark",
+       "M73.8 22a1.4 1.4 0 1 0 2.8 0a1.4 1.4 0 1 0 -2.8 0"
+      ],
+      [
+       "dark",
+       "M82.19999999999999 22a1.4 1.4 0 1 0 2.8 0a1.4 1.4 0 1 0 -2.8 0"
+      ],
+      [
+       "dark",
+       "M90.6 22a1.4 1.4 0 1 0 2.8 0a1.4 1.4 0 1 0 -2.8 0"
+      ],
+      [
+       "dark",
+       "M99.0 22a1.4 1.4 0 1 0 2.8 0a1.4 1.4 0 1 0 -2.8 0"
+      ],
+      [
+       "dark",
+       "M107.4 22a1.4 1.4 0 1 0 2.8 0a1.4 1.4 0 1 0 -2.8 0"
+      ],
+      [
+       "dark",
+       "M115.8 22a1.4 1.4 0 1 0 2.8 0a1.4 1.4 0 1 0 -2.8 0"
+      ],
+      [
+       "dark",
+       "M124.2 22a1.4 1.4 0 1 0 2.8 0a1.4 1.4 0 1 0 -2.8 0"
+      ],
+      [
+       "dark",
+       "M132.6 22a1.4 1.4 0 1 0 2.8 0a1.4 1.4 0 1 0 -2.8 0"
+      ],
+      [
+       "dark",
+       "M141.0 22a1.4 1.4 0 1 0 2.8 0a1.4 1.4 0 1 0 -2.8 0"
+      ],
+      [
+       "dark",
+       "M149.4 22a1.4 1.4 0 1 0 2.8 0a1.4 1.4 0 1 0 -2.8 0"
+      ],
+      [
+       "dark",
+       "M157.79999999999998 22a1.4 1.4 0 1 0 2.8 0a1.4 1.4 0 1 0 -2.8 0"
+      ],
+      [
+       "dark",
+       "M118.6 82a1.4 1.4 0 1 0 2.8 0a1.4 1.4 0 1 0 -2.8 0"
+      ],
+      [
+       "dark",
+       "M127.0 82a1.4 1.4 0 1 0 2.8 0a1.4 1.4 0 1 0 -2.8 0"
+      ],
+      [
+       "dark",
+       "M135.4 82a1.4 1.4 0 1 0 2.8 0a1.4 1.4 0 1 0 -2.8 0"
+      ],
+      [
+       "dark",
+       "M143.79999999999998 82a1.4 1.4 0 1 0 2.8 0a1.4 1.4 0 1 0 -2.8 0"
+      ],
+      [
+       "dark",
+       "M152.2 82a1.4 1.4 0 1 0 2.8 0a1.4 1.4 0 1 0 -2.8 0"
+      ],
+      [
+       "dark",
+       "M160.6 82a1.4 1.4 0 1 0 2.8 0a1.4 1.4 0 1 0 -2.8 0"
+      ],
+      [
+       "fill",
+       "M146 50a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ]
+     ],
+     "text": [
+      [
+       17,
+       45,
+       "USB"
+      ],
+      [
+       111,
+       8,
+       "pins 13 down to 0"
+      ],
+      [
+       78,
+       106,
+       "5V and GND"
+      ],
+      [
+       140,
+       106,
+       "A0 to A5"
+      ],
+      [
+       78,
+       71,
+       "the chip"
+      ],
+      [
+       150,
+       62,
+       "L light"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Install the free Arduino IDE from the Arduino website. A grown-up helps. IDE means the program where you write, check and send code to the board. Plug the USB cable into the board and into the laptop. In the Tools menu, look for Board and choose Arduino Uno or Arduino Nano. Then in Tools look for Port, and choose the name the laptop gives the board. A port with a name like COM3, or one with usbserial in it, appears when the board is plugged in. Menus change between versions, so look around if yours is different. If a Nano clone refuses the upload, a grown-up can look in Tools for a Processor choice and try the one that says old bootloader."
+   },
+   {
+    "t": "Send a first program, with no wires at all. In the File menu, open Examples, then 01.Basics, then Blink. Click the arrow button called Upload. After a few seconds, two tiny lights on the board flicker as the code is sent. Then the little L light should blink, on for one second and off for one second. This is the same program you read, using LED_BUILTIN as the name of the L light. If nothing happens, check the board and the port in Tools, and try another USB socket or cable. Some cables only charge and carry no data.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "// blink the small L light",
+      "void setup() {",
+      "  pinMode(LED_BUILTIN, OUTPUT);",
+      "}",
+      "void loop() {",
+      "  digitalWrite(LED_BUILTIN, HIGH);",
+      "  delay(1000); // wait 1 second",
+      "  digitalWrite(LED_BUILTIN, LOW);",
+      "  delay(1000);",
+      "}"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Now the breadboard. It is a plastic board with many small holes, and metal strips hidden underneath. The five holes in one short column are joined inside. So if you plug a wire leg and an LED leg into the same column, they are joined. That is how you join things without any soldering. The picture shows three columns. We will use column 1, column 2 and column 3.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 118,
+     "items": [
+      [
+       "paper",
+       "M4 6h160v76h-160Z"
+      ],
+      [
+       "thin",
+       "M30 14V74"
+      ],
+      [
+       "dark",
+       "M28 14a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "dark",
+       "M28 26a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "dark",
+       "M28 38a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "dark",
+       "M28 50a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "dark",
+       "M28 62a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "thin",
+       "M84 14V74"
+      ],
+      [
+       "dark",
+       "M82 14a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "dark",
+       "M82 26a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "dark",
+       "M82 38a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "dark",
+       "M82 50a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "dark",
+       "M82 62a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "thin",
+       "M138 14V74"
+      ],
+      [
+       "dark",
+       "M136 14a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "dark",
+       "M136 26a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "dark",
+       "M136 38a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "dark",
+       "M136 50a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "dark",
+       "M136 62a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ]
+     ],
+     "text": [
+      [
+       30,
+       98,
+       "column 1"
+      ],
+      [
+       84,
+       98,
+       "column 2"
+      ],
+      [
+       138,
+       98,
+       "column 3"
+      ],
+      [
+       84,
+       112,
+       "the five holes in a column are joined"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Build the light. Unplug the USB cable first. Take a jumper wire from pin 8 on the board to column 1. Put one leg of the resistor in column 1 and the other leg in column 2. Put the LED's long leg in column 2 and the short leg in column 3. Then take a jumper wire from column 3 to a GND pin. The LED has a flat edge on the round rim, on the short leg side. The path is now pin 8, resistor, LED, GND. Check each wire before you plug in.",
+    "pic": {
+     "k": "draw",
+     "w": 210,
+     "h": 118,
+     "items": [
+      [
+       "paper",
+       "M4 18h160v76h-160Z"
+      ],
+      [
+       "thin",
+       "M30 26V86"
+      ],
+      [
+       "dark",
+       "M28 26a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "dark",
+       "M28 38a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "dark",
+       "M28 50a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "dark",
+       "M28 62a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "dark",
+       "M28 74a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "thin",
+       "M84 26V86"
+      ],
+      [
+       "dark",
+       "M82 26a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "dark",
+       "M82 38a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "dark",
+       "M82 50a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "dark",
+       "M82 62a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "dark",
+       "M82 74a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "thin",
+       "M138 26V86"
+      ],
+      [
+       "dark",
+       "M136 26a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "dark",
+       "M136 38a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "dark",
+       "M136 50a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "dark",
+       "M136 62a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "dark",
+       "M136 74a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "cut",
+       "M30 26V10"
+      ],
+      [
+       "cut",
+       "M30 50H40"
+      ],
+      [
+       "paper",
+       "M40 45h34v10h-34Z"
+      ],
+      [
+       "cut",
+       "M74 50H84"
+      ],
+      [
+       "cut",
+       "M84 62H102"
+      ],
+      [
+       "fill",
+       "M102 62a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
+      ],
+      [
+       "cut",
+       "M120 62H138"
+      ],
+      [
+       "cut",
+       "M138 86H170"
+      ]
+     ],
+     "text": [
+      [
+       70,
+       8,
+       "from pin 8"
+      ],
+      [
+       57,
+       41,
+       "220 Ω"
+      ],
+      [
+       111,
+       84,
+       "LED"
+      ],
+      [
+       182,
+       99,
+       "to GND"
+      ],
+      [
+       95,
+       57,
+       "+"
+      ],
+      [
+       127,
+       57,
+       "−"
+      ],
+      [
+       30,
+       110,
+       "column 1"
+      ],
+      [
+       84,
+       110,
+       "column 2"
+      ],
+      [
+       138,
+       110,
+       "column 3"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Send the pin 8 program. Plug in the USB cable, type the program below into the IDE, replacing what is there, and click Upload. What should you see? Your own LED should glow for one second and go dark for one second, again and again. If it does not, look at three things. First, is the LED round the right way, with the long leg on the resistor side? If not, unplug the cable, turn the LED round and plug in again. Second, does each leg sit in the right column? Third, does the code say pin 8 and does the wire go to pin 8?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "void setup() {",
+      "  pinMode(8, OUTPUT); // power out",
+      "}",
+      "void loop() {",
+      "  digitalWrite(8, HIGH); // light on",
+      "  delay(1000); // wait 1 second",
+      "  digitalWrite(8, LOW); // light off",
+      "  delay(1000); // wait 1 second",
+      "}"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Change it. Change the two numbers in delay to 100 and upload again. Then try 500 and then 2000. Write what you see each time. Then try 10. When the delay is that small, the blinking is too fast for the eye to follow, so the light seems to stay on all the time. Which delay do you like best for a pretend lighthouse?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "delay 100: ___",
+      "delay 500: ___",
+      "delay 2000: ___",
+      "delay 10: ___"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "after": "Now you can send a program to a real board and make a light of your own blink. Try next: use pin 9 for a second LED with its own resistor, and make the two lights take turns. Here is a question to think about. The same lines made the same light blink on paper, on a screen and on a real board. What is the program then? Is it the lines, the board, or what happens at the pin? People who write software do not all agree. A grown-up who knows Arduino can check that every LED has a resistor, and that no wire is loose.",
+  "topics": [
+   "sci.electricity",
+   "sci.making-things"
+  ],
+  "words": [
+   "circuit",
+   "current",
+   "electric"
+  ]
+ },
+ {
+  "id": "buttonlamp",
+  "name": "Make a button that lights an LED",
+  "level": 3,
+  "idea": "A button is a gap in a wire that closes when you press it. With INPUT_PULLUP, the board holds the button pin HIGH until you press, which joins it to GND and makes it read LOW. An if line in the program turns that reading into a light.",
+  "need": "The board, USB cable, laptop with the Arduino IDE and breadboard from Blink a real LED with your Arduino board. One LED, one 220 ohm resistor, one small push button with four legs, and some jumper wires, all from the same kit.",
+  "about": "You will build a button and a light on a breadboard, so that the light glows only while the button is pressed, like the light on a doorbell. Then you will make the light stay on for two seconds after one press. It takes about thirty minutes.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 124,
+   "items": [
+    [
+     "paper",
+     "M4 8h50v116h-50Z"
+    ],
+    [
+     "dark",
+     "M51.5 40a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+    ],
+    [
+     "dark",
+     "M51.5 70a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+    ],
+    [
+     "dark",
+     "M51.5 108a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+    ],
+    [
+     "cut",
+     "M54 40H80"
+    ],
+    [
+     "paper",
+     "M80 35h28v10h-28Z"
+    ],
+    [
+     "cut",
+     "M108 40H131"
+    ],
+    [
+     "fill",
+     "M131 40a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
+    ],
+    [
+     "cut",
+     "M140 49V108H54"
+    ],
+    [
+     "cut",
+     "M54 70H100"
+    ],
+    [
+     "dark",
+     "M97.5 70a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+    ],
+    [
+     "cut",
+     "M100 70L122 60"
+    ],
+    [
+     "dark",
+     "M121.5 70a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+    ],
+    [
+     "cut",
+     "M124 70H140"
+    ]
+   ],
+   "text": [
+    [
+     29,
+     20,
+     "Arduino"
+    ],
+    [
+     29,
+     44,
+     "pin 8"
+    ],
+    [
+     29,
+     74,
+     "pin 2"
+    ],
+    [
+     29,
+     112,
+     "GND"
+    ],
+    [
+     94,
+     30,
+     "220 Ω"
+    ],
+    [
+     140,
+     24,
+     "LED"
+    ],
+    [
+     112,
+     86,
+     "button"
+    ],
+    [
+     166,
+     68,
+     "all the way"
+    ],
+    [
+     166,
+     79,
+     "to GND"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Safety first, before you plug anything in. A grown-up stays near the whole time. The board gets its power only from the USB cable, plugged into a laptop. Never connect the board, or any wire from it, to anything that plugs into a wall socket, and never add a battery. Volts say how hard electricity pushes, and the 5 volts from USB is gentle. Every LED must have a resistor in line with it. Keep wires short and tidy, so that two bare wire ends do not touch by mistake. Unplug the USB cable before you change any wire. LEDs, resistors, buttons and other small parts can be swallowed by a young child, so keep them in a box, and a grown-up keeps the box when you are not using them."
+   },
+   {
+    "t": "Build the light first, in the same way as in Blink a real LED with your Arduino board. Pin 8 goes to a resistor, then the LED's long leg, and the short leg goes to GND. Upload the blink program for pin 8 and check that it blinks. Then you know that the light part works. Unplug the cable before you add the button.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 108,
+     "items": [
+      [
+       "paper",
+       "M4 8h50v100h-50Z"
+      ],
+      [
+       "dark",
+       "M51.5 40a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "dark",
+       "M51.5 92a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "cut",
+       "M54 40H86"
+      ],
+      [
+       "paper",
+       "M86 35h30v10h-30Z"
+      ],
+      [
+       "cut",
+       "M116 40H141"
+      ],
+      [
+       "fill",
+       "M141 40a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
+      ],
+      [
+       "cut",
+       "M150 49V92H54"
+      ]
+     ],
+     "text": [
+      [
+       29,
+       20,
+       "Arduino"
+      ],
+      [
+       29,
+       44,
+       "pin 8"
+      ],
+      [
+       29,
+       96,
+       "GND"
+      ],
+      [
+       101,
+       30,
+       "220 Ω"
+      ],
+      [
+       150,
+       24,
+       "LED"
+      ],
+      [
+       112,
+       68,
+       "short leg"
+      ],
+      [
+       112,
+       80,
+       "to GND"
+      ],
+      [
+       134,
+       32,
+       "+"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Add the button. A push button has four legs. Push it into the breadboard so that it sits across the long gap in the middle, with two legs on each side. Now run one jumper wire from pin 2 to the column of one leg on the left side. Run a second wire from the column of a leg on the right side to a GND pin. Pressing the button joins the two sides, and so joins pin 2 to GND.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 124,
+     "items": [
+      [
+       "paper",
+       "M4 8h50v116h-50Z"
+      ],
+      [
+       "dark",
+       "M51.5 40a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "dark",
+       "M51.5 70a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "dark",
+       "M51.5 108a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "cut",
+       "M54 40H80"
+      ],
+      [
+       "paper",
+       "M80 35h28v10h-28Z"
+      ],
+      [
+       "cut",
+       "M108 40H131"
+      ],
+      [
+       "fill",
+       "M131 40a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
+      ],
+      [
+       "cut",
+       "M140 49V108H54"
+      ],
+      [
+       "cut",
+       "M54 70H100"
+      ],
+      [
+       "dark",
+       "M97.5 70a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "cut",
+       "M100 70L122 60"
+      ],
+      [
+       "dark",
+       "M121.5 70a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "cut",
+       "M124 70H140"
+      ]
+     ],
+     "text": [
+      [
+       29,
+       20,
+       "Arduino"
+      ],
+      [
+       29,
+       44,
+       "pin 8"
+      ],
+      [
+       29,
+       74,
+       "pin 2"
+      ],
+      [
+       29,
+       112,
+       "GND"
+      ],
+      [
+       94,
+       30,
+       "220 Ω"
+      ],
+      [
+       140,
+       24,
+       "LED"
+      ],
+      [
+       112,
+       86,
+       "button"
+      ],
+      [
+       166,
+       68,
+       "all the way"
+      ],
+      [
+       166,
+       79,
+       "to GND"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Send this program. The line with INPUT_PULLUP sets pin 2 up as a button input. The line with digitalRead looks at the button. Two equals signs ask is it equal to. A pressed button reads LOW, so the light goes on when the reading is LOW and off otherwise.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "void setup() {",
+      "  pinMode(8, OUTPUT); // the light",
+      "  // the button on pin 2",
+      "  pinMode(2, INPUT_PULLUP);",
+      "}",
+      "void loop() {",
+      "  if (digitalRead(2) == LOW) {",
+      "    digitalWrite(8, HIGH); // on",
+      "  } else {",
+      "    digitalWrite(8, LOW); // off",
+      "  }",
+      "}"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Check. What should you see? The light should be dark until you press the button. It should glow as long as you hold the button, and go dark when you let go. If the light is on all the time, or the button does nothing, turn the button a quarter turn and push it in again, because it may sit the wrong way round. If it still does not work, check that the wire from pin 2 and the wire to GND are in the right columns."
+   },
+   {
+    "t": "Predict, then try. Hold the button for three seconds, and then tap it quickly three times. Guess what the light does each time, and write it. Then try. Then swap HIGH and LOW in the two lines for the light, and upload again. Write what is different.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "held 3 seconds: ___",
+      "three quick taps: ___",
+      "after the swap: ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Make a doorbell light that stays on for two seconds after one press, even if you let go. Change the program to this one. Press the button once and let go. The light should stay on for about two seconds. While the board waits in the delay, it does not look at the button, so a second press in that time is missed. Try it and see.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "void setup() {",
+      "  pinMode(8, OUTPUT);",
+      "  pinMode(2, INPUT_PULLUP);",
+      "}",
+      "void loop() {",
+      "  if (digitalRead(2) == LOW) {",
+      "    digitalWrite(8, HIGH);",
+      "    delay(2000); // 2 seconds",
+      "    digitalWrite(8, LOW);",
+      "  }",
+      "}"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "after": "Now you can read a button and use it to switch a light. Try next: add a second LED on pin 9 with its own 220 ohm resistor, and make one button turn on one light while you hold it and another light when you let go. Here is a question to think about. A doorbell has a button, a wire and a bell. A real doorbell in a home may be joined to the wall supply, which is far stronger than this board. Why must a child never experiment with that kind of doorbell? Because the wall supply can badly hurt a person, and the USB power of a board is far gentler.",
+  "topics": [
+   "sci.electricity",
+   "sci.making-things"
+  ],
+  "words": [
+   "circuit",
+   "current",
+   "electric"
+  ]
+ },
+ {
+  "id": "buzzertune",
+  "name": "Play a tune on a buzzer, like a cycle bell",
+  "level": 4,
+  "idea": "Sound is air shaking. A piezo buzzer has a thin disc that shakes when electricity is switched on and off quickly. How many times it shakes in one second sets the note. That count is called the frequency, and it is measured in hertz. The tone line makes the pin switch on and off at the frequency you choose, so a list of numbers becomes a tune.",
+  "need": "The Arduino board, USB cable and laptop with the free Arduino IDE from Blink a real LED with your Arduino board. The breadboard and jumper wires from before. One piezo buzzer, with a plus mark if it has one, and one 220 ohm resistor, from the same kit. Check the kind of buzzer you have. A passive buzzer, which is often a bare disc or a module marked passive, plays any note you choose. An active buzzer has a circuit inside and plays one fixed beep, whatever the number. With an active buzzer, mostly the rhythm will change, and this is not a wiring mistake.",
+  "about": "You will join a buzzer to a pin and play five notes of the Indian scale, Sa, Re, Ga, Ma and Pa, one after another. Then you will add the other notes, change the speed, and make a cycle bell sound. It takes about forty minutes.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 108,
+   "items": [
+    [
+     "paper",
+     "M4 8h50v100h-50Z"
+    ],
+    [
+     "dark",
+     "M51.5 40a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+    ],
+    [
+     "dark",
+     "M51.5 92a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+    ],
+    [
+     "cut",
+     "M54 40H86"
+    ],
+    [
+     "paper",
+     "M86 35h30v10h-30Z"
+    ],
+    [
+     "cut",
+     "M116 40H152V48"
+    ],
+    [
+     "paper",
+     "M138 62a14 14 0 1 0 28 0a14 14 0 1 0 -28 0"
+    ],
+    [
+     "cut",
+     "M152 76V92H54"
+    ]
+   ],
+   "text": [
+    [
+     29,
+     20,
+     "Arduino"
+    ],
+    [
+     29,
+     44,
+     "pin 9"
+    ],
+    [
+     29,
+     96,
+     "GND"
+    ],
+    [
+     101,
+     30,
+     "220 Ω"
+    ],
+    [
+     152,
+     104,
+     "buzzer"
+    ],
+    [
+     176,
+     34,
+     "+ leg"
+    ],
+    [
+     100,
+     86,
+     "other leg"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Safety first, before you plug anything in. A grown-up stays near the whole time. The board gets its power only from the USB cable, plugged into a laptop. Never connect the board, or any wire from it, to anything that plugs into a wall socket, and never add a battery. Volts say how hard electricity pushes, and the 5 volts from USB is gentle. Every LED, and the buzzer, must have a resistor in line with it. Keep wires short and tidy, so that two bare wire ends do not touch by mistake. Unplug the USB cable before you change any wire. LEDs, resistors, buttons and other small parts can be swallowed by a young child, so keep them in a box, and a grown-up keeps the box when you are not using them. Also, keep the buzzer away from your ears. A loud sound close to the ear can hurt."
+   },
+   {
+    "t": "Wire the buzzer. Unplug the cable first. Join pin 9 to a 220 ohm resistor, and join the other end of the resistor to the buzzer leg marked plus, or to either leg of a bare disc. Join the other buzzer leg to GND. Use a breadboard and jumper wires, in the same way as for an LED. The resistor keeps the sound gentle and protects the pin.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 108,
+     "items": [
+      [
+       "paper",
+       "M4 8h50v100h-50Z"
+      ],
+      [
+       "dark",
+       "M51.5 40a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "dark",
+       "M51.5 92a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "cut",
+       "M54 40H86"
+      ],
+      [
+       "paper",
+       "M86 35h30v10h-30Z"
+      ],
+      [
+       "cut",
+       "M116 40H152V48"
+      ],
+      [
+       "paper",
+       "M138 62a14 14 0 1 0 28 0a14 14 0 1 0 -28 0"
+      ],
+      [
+       "cut",
+       "M152 76V92H54"
+      ]
+     ],
+     "text": [
+      [
+       29,
+       20,
+       "Arduino"
+      ],
+      [
+       29,
+       44,
+       "pin 9"
+      ],
+      [
+       29,
+       96,
+       "GND"
+      ],
+      [
+       101,
+       30,
+       "220 Ω"
+      ],
+      [
+       152,
+       104,
+       "buzzer"
+      ],
+      [
+       176,
+       34,
+       "+ leg"
+      ],
+      [
+       100,
+       86,
+       "other leg"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Send this program. The tone line takes three numbers: the pin, the frequency in hertz and how long to play in thousandths of a second. The list called notes holds five frequencies. The for line repeats the lines inside five times. The counter i starts at 0 and goes up by one each time. The first note is notes[0], because counting starts from 0 in code. The note plays for 400, and the delay is 500, which leaves a small gap.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "int notes[] = {262, 294, 330,",
+      "  349, 392}; // Sa Re Ga Ma Pa",
+      "void setup() {",
+      "  pinMode(9, OUTPUT);",
+      "}",
+      "void loop() {",
+      "  for (int i = 0; i < 5; i++) {",
+      "    tone(9, notes[i], 400); // play",
+      "    delay(500); // small gap",
+      "  }",
+      "  delay(2000); // rest, then again",
+      "}"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Check. What should you see and hear? Five notes should climb upwards, like Sa Re Ga Ma Pa, then a pause of two seconds, and again. If it is silent, check that the buzzer's two legs are in the circuit, and that the wire goes to pin 9. If every note sounds the same, you may have an active buzzer, which has only one sound. If the sound is very faint, a bare disc is quiet and works better pressed against a table."
+   },
+   {
+    "t": "Add all eight notes of the scale. Replace the program with this one. The notes are Sa, Re, Ga, Ma, Pa, Dha, Ni and Sa again, one octave higher. An octave is the jump to a note that sounds like the same note but higher, and its frequency is twice as big. Sa is 262 here and the high Sa is 523. Your Sa can really be any pitch you like, and these numbers are just one fixed choice.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "int notes[] = {262, 294, 330, 349,",
+      "  392, 440, 494, 523};",
+      "void setup() {",
+      "  pinMode(9, OUTPUT);",
+      "}",
+      "void loop() {",
+      "  for (int i = 0; i < 8; i++) {",
+      "    tone(9, notes[i], 400);",
+      "    delay(500);",
+      "  }",
+      "  delay(2000);",
+      "}"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Now compose. Choose five or more notes from this list and write them in the curly brackets in your own order. Then change the 8 in the for line to the number of notes you wrote, or the board will read past the end of the list. Try to play a tune you know, like a short piece of a song from home. Write down the numbers you chose and the name of the tune.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Sa 262",
+      "Re 294",
+      "Ga 330",
+      "Ma 349",
+      "Pa 392",
+      "Dha 440",
+      "Ni 494",
+      "high Sa 523"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Make a cycle bell. A bell sounds like tring tring, two quick high beeps, and then a long rest. Try this program. The high note is 2000 hertz, each ring is a tenth of a second, and the rest is two seconds. Change the numbers until it sounds like the bell on a cycle you know. The sound should be short and sharp.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "void setup() {",
+      "  pinMode(9, OUTPUT);",
+      "}",
+      "void loop() {",
+      "  tone(9, 2000, 100); // tring",
+      "  delay(150);",
+      "  tone(9, 2000, 100); // tring",
+      "  delay(2000); // wait for next ring",
+      "}"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "after": "Now you can turn numbers into notes and write a tune in code. Try next: add the button from Make a button that lights an LED, so that the tune plays only when you press it, like a doorbell. Here is a question to think about. The board plays only the numbers you give it. Indian music also uses tiny steps between these notes, called shrutis, and singers and the veena slide through them. Can a list of whole numbers hold a song like that? Different people answer in different ways. Many teachers say a tune lives in the singer as well as the notes.",
+  "topics": [
+   "sci.sound",
+   "sci.electricity"
+  ],
+  "words": [
+   "sound",
+   "pitch",
+   "note",
+   "music",
+   "circuit"
+  ]
+ },
+ {
+  "id": "nightlamp",
+  "name": "Make a night lamp that comes on when it gets dark",
+  "level": 4,
+  "idea": "A light sensor module gives the board a number that depends on how much light falls on it. The board can read that number with analogRead. A program can then compare the number with a limit of your own, and switch a lamp on when it is dark. Many streetlights and outdoor lamps work this way, and some use a timer instead.",
+  "need": "The board, USB cable, laptop with the Arduino IDE, breadboard and jumper wires from before. A light sensor module with three or four pins marked VCC, GND and AO from the same kit, one LED and one 220 ohm resistor. A phone torch for testing. Ignore any pin marked DO and the small blue dial on the module. We will not use them. If your module has only the three pins, that is right.",
+  "about": "You will join a light sensor to the board and print the numbers it gives in bright light and in the dark. Then you will choose a halfway number and write a program, so that the LED lamp glows when the room is dark. It takes about forty-five minutes.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 156,
+   "items": [
+    [
+     "paper",
+     "M4 8h50v146h-50Z"
+    ],
+    [
+     "dark",
+     "M51.5 40a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+    ],
+    [
+     "dark",
+     "M51.5 66a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+    ],
+    [
+     "dark",
+     "M51.5 92a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+    ],
+    [
+     "dark",
+     "M51.5 118a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+    ],
+    [
+     "dark",
+     "M51.5 140a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+    ],
+    [
+     "paper",
+     "M110 28h78v72h-78Z"
+    ],
+    [
+     "cut",
+     "M54 40H110"
+    ],
+    [
+     "cut",
+     "M54 66H110"
+    ],
+    [
+     "cut",
+     "M54 92H110"
+    ],
+    [
+     "cut",
+     "M54 118H84"
+    ],
+    [
+     "paper",
+     "M84 113h24v10h-24Z"
+    ],
+    [
+     "cut",
+     "M108 118H131"
+    ],
+    [
+     "fill",
+     "M131 118a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
+    ],
+    [
+     "cut",
+     "M149 118H194V140H54"
+    ]
+   ],
+   "text": [
+    [
+     29,
+     20,
+     "Arduino"
+    ],
+    [
+     29,
+     44,
+     "5V"
+    ],
+    [
+     29,
+     70,
+     "A0"
+    ],
+    [
+     29,
+     96,
+     "GND"
+    ],
+    [
+     29,
+     122,
+     "pin 8"
+    ],
+    [
+     29,
+     144,
+     "GND"
+    ],
+    [
+     126,
+     44,
+     "VCC"
+    ],
+    [
+     126,
+     70,
+     "AO"
+    ],
+    [
+     126,
+     96,
+     "GND"
+    ],
+    [
+     164,
+     62,
+     "light"
+    ],
+    [
+     164,
+     74,
+     "sensor"
+    ],
+    [
+     96,
+     110,
+     "220 Ω"
+    ],
+    [
+     140,
+     134,
+     "LED"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Safety first, before you plug anything in. A grown-up stays near the whole time. The board gets its power only from the USB cable, plugged into a laptop. Never connect the board, or any wire from it, to anything that plugs into a wall socket, and never add a battery. Volts say how hard electricity pushes, and the 5 volts from USB is gentle. Every LED must have a resistor in line with it. Keep wires short and tidy, so that two bare wire ends do not touch by mistake. Unplug the USB cable before you change any wire. LEDs, resistors, buttons and other small parts can be swallowed by a young child, so keep them in a box, and a grown-up keeps the box when you are not using them. This LED is your lamp. Never join a real lamp or any wire from a wall socket to the board."
+   },
+   {
+    "t": "Wire the sensor and the lamp. Unplug the cable first. The module has three or four small pins. Plug them into the breadboard in different columns. Use jumper wires. VCC goes to the 5V pin, GND goes to a GND pin, and AO goes to the pin marked A0. Take care: on the module it is the letter O, AO, and on the board it is the number zero, A0. VCC is where the module takes its power, and AO sends back the number that tells how bright it is. Read the tiny labels on your module and check them against the picture. Then wire an LED with its resistor from pin 8 to GND, the way you did for the blink, with the long leg on the resistor side.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 156,
+     "items": [
+      [
+       "paper",
+       "M4 8h50v146h-50Z"
+      ],
+      [
+       "dark",
+       "M51.5 40a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "dark",
+       "M51.5 66a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "dark",
+       "M51.5 92a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "dark",
+       "M51.5 118a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "dark",
+       "M51.5 140a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "paper",
+       "M110 28h78v72h-78Z"
+      ],
+      [
+       "cut",
+       "M54 40H110"
+      ],
+      [
+       "cut",
+       "M54 66H110"
+      ],
+      [
+       "cut",
+       "M54 92H110"
+      ],
+      [
+       "cut",
+       "M54 118H84"
+      ],
+      [
+       "paper",
+       "M84 113h24v10h-24Z"
+      ],
+      [
+       "cut",
+       "M108 118H131"
+      ],
+      [
+       "fill",
+       "M131 118a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
+      ],
+      [
+       "cut",
+       "M149 118H194V140H54"
+      ]
+     ],
+     "text": [
+      [
+       29,
+       20,
+       "Arduino"
+      ],
+      [
+       29,
+       44,
+       "5V"
+      ],
+      [
+       29,
+       70,
+       "A0"
+      ],
+      [
+       29,
+       96,
+       "GND"
+      ],
+      [
+       29,
+       122,
+       "pin 8"
+      ],
+      [
+       29,
+       144,
+       "GND"
+      ],
+      [
+       126,
+       44,
+       "VCC"
+      ],
+      [
+       126,
+       70,
+       "AO"
+      ],
+      [
+       126,
+       96,
+       "GND"
+      ],
+      [
+       164,
+       62,
+       "light"
+      ],
+      [
+       164,
+       74,
+       "sensor"
+      ],
+      [
+       96,
+       110,
+       "220 Ω"
+      ],
+      [
+       140,
+       134,
+       "LED"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "First, only look at the numbers. Send this program. Then click the small magnifying glass at the top right of the IDE, or choose Serial Monitor in the Tools menu. This opens a window where the board writes to the laptop. Set the speed to 9600 baud at the bottom, which is just the speed they talk at. You should see a new number twice a second. The numbers go from 0 to 1023.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "void setup() {",
+      "  // talk to the laptop",
+      "  Serial.begin(9600);",
+      "}",
+      "void loop() {",
+      "  // a number from 0 to 1023",
+      "  int level = analogRead(A0);",
+      "  Serial.println(level);",
+      "  delay(500); // twice a second",
+      "}"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Test the sensor. Write down the numbers for three cases. First, in the normal room light. Second, with your hand cupped tightly over the sensor. Third, with a phone torch held close. Some modules give bigger numbers in the dark and some give smaller numbers. Yours may be either way, so write which way your module goes.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "normal room light: ___",
+      "hand over it: ___",
+      "phone torch close: ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Choose your limit. Pick a number halfway between the room number and the dark number. For example, if the room gave 300 and the dark gave 800, then halfway is 550. These are made-up numbers. Use your own. Type your number in the first line of this program, where it says 500. The program switches the lamp on when the reading is bigger than the limit. If your module gives smaller numbers in the dark, change the greater than sign to a less than sign.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "int limit = 500; // your number",
+      "void setup() {",
+      "  pinMode(8, OUTPUT);",
+      "}",
+      "void loop() {",
+      "  int level = analogRead(A0);",
+      "  if (level > limit) { // dark side",
+      "    digitalWrite(8, HIGH); // on",
+      "  } else {",
+      "    digitalWrite(8, LOW); // off",
+      "  }",
+      "  delay(200);",
+      "}"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Check. What should you see? Cover the sensor with your hand, and the lamp should glow. Take your hand away, and the lamp should go dark. If it is backwards, change the sign, as the last step said. If the lamp flickers, its own light may be reaching the sensor and fooling it. Turn the lamp away, or put a small piece of card between them. If nothing happens, check the three sensor wires and the number on the first line."
+   },
+   {
+    "t": "Test it like a streetlight. Switch off the room light, with a grown-up. What happens as the room gets darker? Put your hand over the sensor slowly and watch where the lamp turns on. Then change the limit number a little and see how the point where it turns on moves. Write what you found. Why is a limit with no gap, one number, likely to make a lamp flicker at dusk?"
+   }
+  ],
+  "after": "Now you can read a sensor, choose a limit and make a lamp that decides for itself. Try next: make the lamp turn on only when it is dark and a button has been pressed, like a lamp that waits for you. Here is a question to think about. A streetlight that comes on by itself needs a sensor, a limit and a lamp. Plants also sense light: a young sunflower turns towards the Sun, and the leaves of a tamarind tree fold at night. A sensor and a decision do not need to be made of electronics. What do living beings do with light that a board does not?",
+  "topics": [
+   "sci.electricity",
+   "sci.light",
+   "sci.day-night-seasons"
+  ],
+  "words": [
+   "light",
+   "dark",
+   "night",
+   "circuit",
+   "electric"
+  ]
+ },
+ {
+  "id": "reaction",
+  "name": "Build a reaction-time game with a light and a button",
+  "level": 5,
+  "idea": "Your reaction time is the gap between seeing a signal and acting on it. A board can measure that gap in thousandths of a second. It waits a random time, switches a light on, starts a stopwatch, and stops the stopwatch when the button is pressed. The program keeps track of the time with a counter called millis.",
+  "need": "The board, USB cable, laptop with the Arduino IDE, breadboard and jumper wires from before. One LED, one 220 ohm resistor and one push button, from the same kit. Paper and pencil to write the scores. A grown-up who knows Arduino is useful for this one.",
+  "about": "You will build a game on your board. A light comes on after a surprise wait, and you press the button as fast as you can. The laptop shows how many thousandths of a second you took. You will play five rounds, find your average and try to improve it. It takes about an hour.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 124,
+   "items": [
+    [
+     "paper",
+     "M4 8h50v116h-50Z"
+    ],
+    [
+     "dark",
+     "M51.5 40a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+    ],
+    [
+     "dark",
+     "M51.5 70a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+    ],
+    [
+     "dark",
+     "M51.5 108a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+    ],
+    [
+     "cut",
+     "M54 40H80"
+    ],
+    [
+     "paper",
+     "M80 35h28v10h-28Z"
+    ],
+    [
+     "cut",
+     "M108 40H131"
+    ],
+    [
+     "fill",
+     "M131 40a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
+    ],
+    [
+     "cut",
+     "M140 49V108H54"
+    ],
+    [
+     "cut",
+     "M54 70H100"
+    ],
+    [
+     "dark",
+     "M97.5 70a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+    ],
+    [
+     "cut",
+     "M100 70L122 60"
+    ],
+    [
+     "dark",
+     "M121.5 70a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+    ],
+    [
+     "cut",
+     "M124 70H140"
+    ]
+   ],
+   "text": [
+    [
+     29,
+     20,
+     "Arduino"
+    ],
+    [
+     29,
+     44,
+     "pin 8"
+    ],
+    [
+     29,
+     74,
+     "pin 2"
+    ],
+    [
+     29,
+     112,
+     "GND"
+    ],
+    [
+     94,
+     30,
+     "220 Ω"
+    ],
+    [
+     140,
+     24,
+     "LED"
+    ],
+    [
+     112,
+     86,
+     "button"
+    ],
+    [
+     168,
+     68,
+     "to GND"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Safety first, before you plug anything in. A grown-up stays near the whole time. The board gets its power only from the USB cable, plugged into a laptop. Never connect the board, or any wire from it, to anything that plugs into a wall socket, and never add a battery. Volts say how hard electricity pushes, and the 5 volts from USB is gentle. Every LED must have a resistor in line with it. Keep wires short and tidy, so that two bare wire ends do not touch by mistake. Unplug the USB cable before you change any wire. LEDs, resistors, buttons and other small parts can be swallowed by a young child, so keep them in a box, and a grown-up keeps the box when you are not using them."
+   },
+   {
+    "t": "Build the parts. This is the same wiring as the button and light you built before. Pin 8 goes through a resistor to the LED, and the LED's short leg goes to GND. Pin 2 goes to one side of the button, and the other side goes to GND. Pin A1 is left alone, with nothing joined, and we will use it to start the random numbers off differently each time. Check every wire, then plug in the cable.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 124,
+     "items": [
+      [
+       "paper",
+       "M4 8h50v116h-50Z"
+      ],
+      [
+       "dark",
+       "M51.5 40a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "dark",
+       "M51.5 70a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "dark",
+       "M51.5 108a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "cut",
+       "M54 40H80"
+      ],
+      [
+       "paper",
+       "M80 35h28v10h-28Z"
+      ],
+      [
+       "cut",
+       "M108 40H131"
+      ],
+      [
+       "fill",
+       "M131 40a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
+      ],
+      [
+       "cut",
+       "M140 49V108H54"
+      ],
+      [
+       "cut",
+       "M54 70H100"
+      ],
+      [
+       "dark",
+       "M97.5 70a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "cut",
+       "M100 70L122 60"
+      ],
+      [
+       "dark",
+       "M121.5 70a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "cut",
+       "M124 70H140"
+      ]
+     ],
+     "text": [
+      [
+       29,
+       20,
+       "Arduino"
+      ],
+      [
+       29,
+       44,
+       "pin 8"
+      ],
+      [
+       29,
+       74,
+       "pin 2"
+      ],
+      [
+       29,
+       112,
+       "GND"
+      ],
+      [
+       94,
+       30,
+       "220 Ω"
+      ],
+      [
+       140,
+       24,
+       "LED"
+      ],
+      [
+       112,
+       86,
+       "button"
+      ],
+      [
+       168,
+       68,
+       "to GND"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Read the first part of the program. In setup, the light is an output and the button is an input with INPUT_PULLUP. The Serial.begin line lets the board write to the laptop. The randomSeed line reads pin A1, which has nothing joined to it, so it gives a jumpy number. That number starts the random numbers off in a different place each time, so that the wait is a real surprise.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "void setup() {",
+      "  pinMode(8, OUTPUT); // the light",
+      "  // the button on pin 2",
+      "  pinMode(2, INPUT_PULLUP);",
+      "  Serial.begin(9600);",
+      "  // A1 is left alone",
+      "  randomSeed(analogRead(A1));",
+      "}"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "The second part is the wait. The random line picks a number from 200 up to 499. The for line then waits that many steps of 10 thousandths of a second each. That is a wait of about 2 to 5 seconds. In each step, the if line checks the button. If you press too soon, the board says Too early, waits two seconds and starts the loop again. The word return means go back to the top of the loop.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "void loop() {",
+      "  digitalWrite(8, LOW);",
+      "  Serial.println(\"Get ready\");",
+      "  // 200 to 499 steps of 10 ms",
+      "  int steps = random(200, 500);",
+      "  for (int i = 0; i < steps; i++) {",
+      "    if (digitalRead(2) == LOW) {",
+      "      Serial.println(\"Too early!\");",
+      "      delay(2000);",
+      "      return; // start again",
+      "    }",
+      "    delay(10);",
+      "  }"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "The third part is the stopwatch. The light goes on and the board writes down the time on its clock, t0. The words unsigned long just name a kind of number big enough to hold a clock reading. The word millis gives the thousandths of a second since the board started. The while line waits here for as long as the button reads HIGH, which means not pressed. When you press, the board takes the time again and subtracts t0 to get how long you took. Then it prints the answer. Put all three parts together in one program and upload.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "  digitalWrite(8, HIGH); // GO",
+      "  unsigned long t0 = millis();",
+      "  while (digitalRead(2) == HIGH) {",
+      "  } // wait for the press",
+      "  unsigned long t = millis() - t0;",
+      "  digitalWrite(8, LOW);",
+      "  Serial.print(\"Your time in ms: \");",
+      "  Serial.println(t);",
+      "  delay(2000);",
+      "}"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Check. Open the Serial Monitor at 9600 baud. What should you see? The words Get ready appear. Then, after a surprise wait, the LED lights, and you press. A line like Your time in ms followed by a number appears. If it says Too early every time, you may be holding the button, or the button wires may be on the same side of the button. If the light never comes on, check the wire to pin 8 and the LED's direction."
+   },
+   {
+    "t": "Play five rounds and write each time. Then add the five numbers and divide by five to get your average. A time of around 250 thousandths of a second is often quoted for a light, but yours may be quite different, and it is not a race. Then ask someone else to play, and compare. Is the average of five tries a better measure of you than the best single try? Why?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "try 1: ___ ms",
+      "try 2: ___ ms",
+      "try 3: ___ ms",
+      "try 4: ___ ms",
+      "try 5: ___ ms",
+      "total ÷ 5 = average: ___ ms"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "after": "Now you can build a game that measures time and writes the answer to a screen. Try next: join the buzzer with its 220 ohm resistor, as in Play a tune on a buzzer, and add a tone line when the light comes on, so that you hear the signal as well. Do people react faster to a sound or to a light? Test ten tries of each and see, before you read what others found. Here is a question to think about. The delay you measure includes your eye, your thumb and the board itself. How could you find out how much time is the board's, and how much is yours? This is a hard question, and a grown-up who knows electronics may know a way.",
+  "topics": [
+   "sci.mind",
+   "sci.senses",
+   "sci.electricity"
+  ],
+  "words": [
+   "reaction",
+   "sense",
+   "mind",
+   "circuit",
+   "electric"
+  ]
+ },
+ {
+  "id": "traffic",
+  "name": "Build a traffic light with a walk button",
+  "level": 5,
+  "idea": "A traffic light is a program that goes through a fixed order of lights, and a walk button can change that order. Making a bigger project means splitting it up, building and testing one part at a time. Giving each pin a name, such as RED or WALK, helps you and others read the code.",
+  "need": "The board, USB cable, laptop with the Arduino IDE, breadboard and jumper wires from before. One red, one yellow and one green LED. Three 220 ohm resistors for the LEDs and one more for the buzzer. One push button and one piezo buzzer. A few more jumper wires. Everything comes from the same kit. The button and buzzer are the same ones you used earlier.",
+  "about": "You will build a traffic light with three LEDs. Green is on for up to five seconds, then yellow, then red. The buzzer beeps while the red light is on, as at some crossings for people who cannot see the light. A push button, the walk button, ends the green early. It takes about an hour. Build and test one part at a time.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 166,
+   "items": [
+    [
+     "paper",
+     "M4 8h50v160h-50Z"
+    ],
+    [
+     "dark",
+     "M51.5 36a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+    ],
+    [
+     "dark",
+     "M51.5 60a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+    ],
+    [
+     "dark",
+     "M51.5 84a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+    ],
+    [
+     "dark",
+     "M51.5 104a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+    ],
+    [
+     "dark",
+     "M51.5 134a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+    ],
+    [
+     "dark",
+     "M51.5 158a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+    ],
+    [
+     "cut",
+     "M54 36H78"
+    ],
+    [
+     "paper",
+     "M78 31h26v10h-26Z"
+    ],
+    [
+     "cut",
+     "M104 36H142"
+    ],
+    [
+     "fill",
+     "M142 36a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+    ],
+    [
+     "cut",
+     "M158 36H184"
+    ],
+    [
+     "cut",
+     "M54 60H78"
+    ],
+    [
+     "paper",
+     "M78 55h26v10h-26Z"
+    ],
+    [
+     "cut",
+     "M104 60H142"
+    ],
+    [
+     "fill",
+     "M142 60a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+    ],
+    [
+     "cut",
+     "M158 60H184"
+    ],
+    [
+     "cut",
+     "M54 84H78"
+    ],
+    [
+     "paper",
+     "M78 79h26v10h-26Z"
+    ],
+    [
+     "cut",
+     "M104 84H142"
+    ],
+    [
+     "fill",
+     "M142 84a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+    ],
+    [
+     "cut",
+     "M158 84H184"
+    ],
+    [
+     "cut",
+     "M184 36V158H54"
+    ],
+    [
+     "cut",
+     "M54 104H90"
+    ],
+    [
+     "dark",
+     "M87.5 104a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+    ],
+    [
+     "cut",
+     "M90 104L110 95"
+    ],
+    [
+     "dark",
+     "M109.5 104a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+    ],
+    [
+     "cut",
+     "M112 104H184"
+    ],
+    [
+     "cut",
+     "M54 134H70"
+    ],
+    [
+     "paper",
+     "M70 129h24v10h-24Z"
+    ],
+    [
+     "cut",
+     "M94 134H124"
+    ],
+    [
+     "paper",
+     "M124 134a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+    ],
+    [
+     "cut",
+     "M144 134H184"
+    ]
+   ],
+   "text": [
+    [
+     29,
+     20,
+     "Arduino"
+    ],
+    [
+     29,
+     40,
+     "10 red"
+    ],
+    [
+     29,
+     64,
+     "9 yellow"
+    ],
+    [
+     29,
+     88,
+     "8 green"
+    ],
+    [
+     29,
+     108,
+     "pin 2"
+    ],
+    [
+     29,
+     138,
+     "pin 6"
+    ],
+    [
+     29,
+     162,
+     "GND"
+    ],
+    [
+     91,
+     28,
+     "220 Ω"
+    ],
+    [
+     146,
+     98,
+     "button"
+    ],
+    [
+     134,
+     122,
+     "buzzer"
+    ],
+    [
+     82,
+     126,
+     "220 Ω"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Safety first, before you plug anything in. A grown-up stays near the whole time. The board gets its power only from the USB cable, plugged into a laptop. Never connect the board, or any wire from it, to anything that plugs into a wall socket, and never add a battery. Volts say how hard electricity pushes, and the 5 volts from USB is gentle. Every LED must have a resistor in line with it. Keep wires short and tidy, so that two bare wire ends do not touch by mistake. Unplug the USB cable before you change any wire. LEDs, resistors, buttons and other small parts can be swallowed by a young child, so keep them in a box, and a grown-up keeps the box when you are not using them."
+   },
+   {
+    "t": "Plan before you build. The picture shows all the parts. Each LED has its own resistor, and all the LEDs and the button and the buzzer return to the same GND. Pin 10 is red, pin 9 is yellow and pin 8 is green. The button is on pin 2 and the buzzer is on pin 6. Draw your own copy and colour each LED. Having a drawing helps you find a mistake later.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 166,
+     "items": [
+      [
+       "paper",
+       "M4 8h50v160h-50Z"
+      ],
+      [
+       "dark",
+       "M51.5 36a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "dark",
+       "M51.5 60a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "dark",
+       "M51.5 84a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "dark",
+       "M51.5 104a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "dark",
+       "M51.5 134a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "dark",
+       "M51.5 158a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "cut",
+       "M54 36H78"
+      ],
+      [
+       "paper",
+       "M78 31h26v10h-26Z"
+      ],
+      [
+       "cut",
+       "M104 36H142"
+      ],
+      [
+       "fill",
+       "M142 36a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+      ],
+      [
+       "cut",
+       "M158 36H184"
+      ],
+      [
+       "cut",
+       "M54 60H78"
+      ],
+      [
+       "paper",
+       "M78 55h26v10h-26Z"
+      ],
+      [
+       "cut",
+       "M104 60H142"
+      ],
+      [
+       "fill",
+       "M142 60a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+      ],
+      [
+       "cut",
+       "M158 60H184"
+      ],
+      [
+       "cut",
+       "M54 84H78"
+      ],
+      [
+       "paper",
+       "M78 79h26v10h-26Z"
+      ],
+      [
+       "cut",
+       "M104 84H142"
+      ],
+      [
+       "fill",
+       "M142 84a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+      ],
+      [
+       "cut",
+       "M158 84H184"
+      ],
+      [
+       "cut",
+       "M184 36V158H54"
+      ],
+      [
+       "cut",
+       "M54 104H90"
+      ],
+      [
+       "dark",
+       "M87.5 104a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "cut",
+       "M90 104L110 95"
+      ],
+      [
+       "dark",
+       "M109.5 104a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "cut",
+       "M112 104H184"
+      ],
+      [
+       "cut",
+       "M54 134H70"
+      ],
+      [
+       "paper",
+       "M70 129h24v10h-24Z"
+      ],
+      [
+       "cut",
+       "M94 134H124"
+      ],
+      [
+       "paper",
+       "M124 134a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ],
+      [
+       "cut",
+       "M144 134H184"
+      ]
+     ],
+     "text": [
+      [
+       29,
+       20,
+       "Arduino"
+      ],
+      [
+       29,
+       40,
+       "10 red"
+      ],
+      [
+       29,
+       64,
+       "9 yellow"
+      ],
+      [
+       29,
+       88,
+       "8 green"
+      ],
+      [
+       29,
+       108,
+       "pin 2"
+      ],
+      [
+       29,
+       138,
+       "pin 6"
+      ],
+      [
+       29,
+       162,
+       "GND"
+      ],
+      [
+       91,
+       28,
+       "220 Ω"
+      ],
+      [
+       146,
+       98,
+       "button"
+      ],
+      [
+       134,
+       122,
+       "buzzer"
+      ],
+      [
+       82,
+       126,
+       "220 Ω"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Build the lights first. Unplug the cable. Put the three LEDs on the breadboard in a row, red, yellow and green, with a little space between. Give each one its own resistor and its own jumper wire from its pin. Join the short legs of all three to one long side rail of the breadboard, and join that rail to a GND pin with one jumper wire. Then check each LED by itself, using the program below. It runs green, yellow and red in turn, with nothing else.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "void setup() {",
+      "  pinMode(10, OUTPUT); // red",
+      "  pinMode(9, OUTPUT); // yellow",
+      "  pinMode(8, OUTPUT); // green",
+      "}",
+      "void loop() {",
+      "  digitalWrite(8, HIGH); // green on",
+      "  delay(4000);",
+      "  digitalWrite(8, LOW);",
+      "  digitalWrite(9, HIGH); // yellow",
+      "  delay(1500);",
+      "  digitalWrite(9, LOW);",
+      "  digitalWrite(10, HIGH); // red on",
+      "  delay(4000);",
+      "  digitalWrite(10, LOW);",
+      "}"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Check. What should you see? Green should glow for about four seconds, then yellow for a second and a half, then red for four seconds, and again. If one light never comes on, look at its resistor, its leg direction and its pin number. Test the wires one by one. Do not go on until all three lights work."
+   },
+   {
+    "t": "Now add the button and the buzzer. Unplug the cable first. Push the button into the breadboard across the long gap in the middle, as before. Join pin 2 to one leg of the button and the other side to GND. Join pin 6 through a resistor to the buzzer's plus leg, and the other buzzer leg to GND. The program has two pieces. Type piece one, then piece two straight under it, and upload both together. Piece one gives each pin a name, using const int, which means a whole number that never changes. Then it sets up each pin.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "const int RED = 10;",
+      "const int YELLOW = 9;",
+      "const int GREEN = 8;",
+      "const int WALK = 2;",
+      "const int BUZZER = 6;",
+      "void setup() {",
+      "  pinMode(RED, OUTPUT);",
+      "  pinMode(YELLOW, OUTPUT);",
+      "  pinMode(GREEN, OUTPUT);",
+      "  pinMode(BUZZER, OUTPUT);",
+      "  pinMode(WALK, INPUT_PULLUP);",
+      "}"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Piece two is the loop. Green goes on, and the board checks the button 100 times, waiting 50 thousandths of a second each time, which is 5 seconds. If you press, the word break ends the check at once. Then green goes off, yellow stays for one and a half seconds, and red goes on while the buzzer beeps six times, one each second. At the end, red goes off and the loop starts again with green.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "void loop() {",
+      "  digitalWrite(GREEN, HIGH);",
+      "  for (int i = 0; i < 100; i++) {",
+      "    if (digitalRead(WALK) == LOW) {",
+      "      break; // walker pressed",
+      "    }",
+      "    delay(50); // 5 seconds in all",
+      "  }",
+      "  digitalWrite(GREEN, LOW);",
+      "  digitalWrite(YELLOW, HIGH);",
+      "  delay(1500);",
+      "  digitalWrite(YELLOW, LOW);",
+      "  digitalWrite(RED, HIGH);",
+      "  for (int i = 0; i < 6; i++) {",
+      "    tone(BUZZER, 880, 200); // beep",
+      "    delay(1000); // 6 beeps",
+      "  }",
+      "  digitalWrite(RED, LOW);",
+      "}"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Test it. Watch the light for one whole round, without pressing. Green should last about five seconds. Then press the button and let go, while green is on. Green should end at once and yellow should follow. The buzzer should beep six times with red on. If the buzzer is silent, check pin 6 and its resistor. If the green never ends early, the button's wires may be on the same side. Turn the button a quarter turn."
+   },
+   {
+    "t": "Improve it. Pick one change, and make it by yourself. You could make green shorter at night, with the light sensor, or make the red time longer. Or make the buzzer beep faster during the last two seconds. Change one thing, upload it and test. If it stops working, undo the last change. Write what you changed and what happened.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "I changed: ___",
+      "I expected: ___",
+      "what happened: ___"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "after": "Now you can build a project in parts, test each part, and name the pins so the code reads clearly. Try next: add a second walk button on the other side of the crossing. Here is a question to think about. A traffic light decides who waits. A bus, a car, a person on a cycle and a grandmother with a stick all want a turn. Different cities give different answers about who waits and for how long. Who should the green favour, and why? A grown-up who knows Arduino should check that all the grounds are joined, and that each LED has a resistor.",
+  "topics": [
+   "sci.electricity",
+   "sci.community",
+   "sci.making-things"
+  ],
+  "words": [
+   "circuit",
+   "road",
+   "traffic",
+   "electric"
+  ]
+ }
+]

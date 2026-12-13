@@ -1,0 +1,10 @@
+{
+ "unit": "sci.mind.brains-that-struggle.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "games.0.rules.3",
+   "value": "The other player turns both cards over and reads the backs. If both backs name the same family, you keep the pair, and score 1 point. Either way, the turn then passes, so every player gets the same number of tries, and a player who knows the clues well gets no extra turns."
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "unit": "sci.genetics.genes-switch.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "In people, sex chromosomes usually set a baby's sex at the start. Sea turtles have no such chromosomes. Olive ridley turtles nest on the beaches of Odisha and Tamil Nadu. An egg in warm sand usually becomes a female. An egg in cooler sand usually becomes a male. Around the middle temperature, a nest gives both. That middle temperature is about 29 to 31 degrees Celsius, and it differs a little from beach to beach. In 2018 scientists studying a freshwater turtle found one gene that responds to cool temperature. Its protein removes tags from the DNA spools near a male-making gene, and so opens that gene. On some beaches of northern Australia, nearly all young green turtles are now female, because the sand has grown hotter."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.0.do",
+   "value": "Write these eight examples on eight slips. 1: nest sand warmer than the middle temperature, about 30 degrees, gives more female turtles. 2: young locusts that are crowded grow dark and yellow. 3: pups licked more by their mother grow calmer. 4: pregnant mice that eat different food have browner pups. 5: carrots must feel weeks of cold before they flower. 6: people in a famine in the Netherlands had slightly different marks years later. 7: kept alone, a locust turns green again. 8: nest in shade gives more male turtles."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "In the winter of 1944 to 1945, part of the Netherlands was cut off by war, and people starved for about five months. Decades later, scientists found the people who had been in the womb at that time. By then these people were about sixty. In 2008 Bastiaan Heijmans and colleagues reported that they carried slightly fewer methyl marks on one growth gene than their brothers or sisters of the same sex, who had not been in the womb during the famine. In India, Chittaranjan Yajnik's team in Pune followed village mothers and their babies. They reported that the mother's levels of two vitamins in pregnancy went with how the child's body handled sugar at six years old. By twelve years part of that link had faded. These studies show a link. They cannot show that the marks caused later illness."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "Identical twins grow from one fertilised egg, so they begin with the same DNA. In 2005 Mario Fraga and Manel Esteller's team in Madrid compared the marks in forty pairs. Young twins had nearly the same marks. Twins of fifty differed in many places, most of all if they had lived apart. Some of the drift comes from different food, work and illness. Some is plain chance, as marks are miscopied. One part of the change is very regular. In 2013 Steve Horvath showed that the marks at a few hundred chosen places shift with age in every person. From a blood sample, his method estimates a person's age, typically to within about four years."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.perspectives.1.who",
+   "value": "Researchers who study human growth, such as authors who wrote in the journal Nature in 2014 against blaming mothers"
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.0.who",
+   "value": "Plant scientists such as Monica Gagliano and Anthony Trewavas, who report learning and memory in plants"
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.0.explanation",
+   "value": "Plants sense, learn and remember. On this view, a plant who counts the weeks of cold, and acts on the count months later, is remembering in a real sense. The remembering is done by cells and not by a brain."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.1.who",
+   "value": "Plant scientists such as Lincoln Taiz, who argue that plants have no mind"
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.1.explanation",
+   "value": "This is a chemical response that follows automatically from temperature. Calling it memory or decision borrows words from animal minds, and they hold that it adds nothing to the explanation."
+  }
+ ]
+}

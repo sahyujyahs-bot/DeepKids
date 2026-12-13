@@ -43,7 +43,43 @@
   },
   "steps": [
    {
-    "t": "Put the bowl on a towel. Fill it with water, three quarters full. Choose ten small things that can get wet. Keep the lemon with its peel on."
+    "t": "Put the bowl on a towel. Fill it with water, three quarters full. Choose ten small things that can get wet. Keep the lemon with its peel on.",
+    "pic": {
+     "k": "draw",
+     "w": 150,
+     "h": 100,
+     "items": [
+      [
+       "paper",
+       "M6 76h138v7h-138Z"
+      ],
+      [
+       "soft",
+       "M21 29.5h108v46.5h-108Z"
+      ],
+      [
+       "cut",
+       "M20 14V76H130V14"
+      ]
+     ],
+     "text": [
+      [
+       75,
+       52,
+       "water: three"
+      ],
+      [
+       75,
+       63,
+       "quarters full"
+      ],
+      [
+       75,
+       95,
+       "bowl on a towel"
+      ]
+     ]
+    }
    },
    {
     "t": "On paper, copy this table for all ten things. Write each name. Guess sink or float for each, and write it in the guess column. Do not test yet.",
@@ -100,7 +136,50 @@
     "t": "Count your wrong guesses. Did a heavy thing float? Did a small thing sink? Pick up the lemon and the coin. Which is heavier in your hand?"
    },
    {
-    "t": "Peel the lemon and test it again. Write what happened. A lemon usually floats with its peel and sinks without it. The peel holds tiny pockets of air."
+    "t": "Peel the lemon and test it again. Write what happened. A lemon usually floats with its peel and sinks without it. The peel holds tiny pockets of air.",
+    "pic": {
+     "k": "draw",
+     "w": 150,
+     "h": 84,
+     "items": [
+      [
+       "cut",
+       "M8 24V76H68V24"
+      ],
+      [
+       "soft",
+       "M9 32h58v43h-58Z"
+      ],
+      [
+       "cut",
+       "M82 24V76H142V24"
+      ],
+      [
+       "soft",
+       "M83 32h58v43h-58Z"
+      ],
+      [
+       "fill",
+       "M28 33a10 7 0 1 0 20 0a10 7 0 1 0 -20 0"
+      ],
+      [
+       "dark",
+       "M96 66a10 7 0 1 0 20 0a10 7 0 1 0 -20 0"
+      ]
+     ],
+     "text": [
+      [
+       38,
+       14,
+       "with peel: floats"
+      ],
+      [
+       112,
+       14,
+       "no peel: sinks"
+      ]
+     ]
+    }
    },
    {
     "t": "Roll a lump of clay into a ball the size of a big marble. Drop it in the water. It sinks. Now press the same lump flat, then pinch up the edges into a boat. Lay it on the water. If your clay is soft atta dough, use a piece of aluminium foil instead.",
@@ -141,7 +220,47 @@
     }
    },
    {
-    "t": "Load your boat with coins, one at a time. Count how many it carries before it sinks. Write the number. Make the sides higher and try again."
+    "t": "Load your boat with coins, one at a time. Count how many it carries before it sinks. Write the number. Make the sides higher and try again.",
+    "pic": {
+     "k": "draw",
+     "w": 150,
+     "h": 84,
+     "items": [
+      [
+       "soft",
+       "M21 29.5h108v46.5h-108Z"
+      ],
+      [
+       "cut",
+       "M20 14V76H130V14"
+      ],
+      [
+       "paper",
+       "M44 24h36l-6 10h-24Z"
+      ],
+      [
+       "fill",
+       "M50 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M59 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M68 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ]
+     ],
+     "text": [
+      [
+       62,
+       10,
+       "boat with coins"
+      ],
+      [
+       84,
+       56,
+       "count the coins,"
+      ],
+      [
+       84,
+       67,
+       "write how many"
+      ]
+     ]
+    }
    }
   ],
   "after": "The lump did not get lighter. Its shape pushed away more water, so the water pushed it up. What changed when you made the sides higher? A big steel ship weighs more than a thousand elephants, and it floats. Why do you think it does? Try a lemon with peel and without, and a boat of foil.",
@@ -403,7 +522,55 @@
   },
   "steps": [
    {
-    "t": "Count out three piles of twenty moong beans, one pile in each bowl. Write 1, 2 and 3 on paper and put one under each bowl. Look closely at one dry bean and draw it."
+    "t": "Count out three piles of twenty moong beans, one pile in each bowl. Write 1, 2 and 3 on paper and put one under each bowl. Look closely at one dry bean and draw it.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "cut",
+       "M10 30V66H60V30"
+      ],
+      [
+       "cut",
+       "M75 30V66H125V30"
+      ],
+      [
+       "cut",
+       "M140 30V66H190V30"
+      ],
+      [
+       "fill",
+       "M20 52a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M30 52a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M20 60a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M30 60a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "fill",
+       "M85 52a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M95 52a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M85 60a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M95 60a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "fill",
+       "M150 52a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M160 52a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M150 60a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M160 60a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ]
+     ],
+     "text": [
+      [
+       35,
+       78,
+       "1: 20 beans"
+      ],
+      [
+       100,
+       78,
+       "2: 20 beans"
+      ],
+      [
+       165,
+       78,
+       "3: 20 beans"
+      ]
+     ]
+    }
    },
    {
     "t": "Bowl 1: leave the beans dry. Bowl 2: pour in water until it is one finger above the beans. Bowl 3: do the same as bowl 2. Leave all three overnight, about eight hours.",
@@ -524,7 +691,16 @@
     }
    },
    {
-    "t": "Keep all three bowls in the same warm place, out of direct sun. Each morning and evening, rinse bowl 3 with fresh water, drain it and cover it again with the damp cloth."
+    "t": "Keep all three bowls in the same warm place, out of direct sun. Each morning and evening, rinse bowl 3 with fresh water, drain it and cover it again with the damp cloth.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "bowl 1: stays dry",
+      "bowl 2: stays under water",
+      "bowl 3: rinse and cover, twice a day"
+     ],
+     "wide": 1
+    }
    },
    {
     "t": "Each day, count the beans with a small white tail in each bowl. The tail is the first root. Write the numbers. Also smell bowl 2. Draw one bean from each bowl on day 3.",
@@ -539,7 +715,16 @@
     }
    },
    {
-    "t": "After three days, compare. Expect bowl 3 to have many tails, and bowl 1 none. Bowl 2 may have a few short ones and smell sour. If bowl 3 grew none, your beans are old. Try again with fresher whole moong."
+    "t": "After three days, compare. Expect bowl 3 to have many tails, and bowl 1 none. Bowl 2 may have a few short ones and smell sour. If bowl 3 grew none, your beans are old. Try again with fresher whole moong.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Expect: bowl 3 has many tails",
+      "bowl 1: no tails",
+      "bowl 2: a few short tails"
+     ],
+     "wide": 1
+    }
    },
    {
     "t": "Write the answer. Which beans woke up? What did they get that the others did not? Why did the beans in bowl 2 not do well? Hint: they had water but little air."
@@ -611,10 +796,126 @@
     "t": "A grown-up boils the milk and lets it cool. Test a drop on your wrist: it must feel just warm, like bath water. Hot milk would kill the bacteria."
    },
    {
-    "t": "Pour half a cup of milk into each bowl. Write A on one lid and B on the other."
+    "t": "Pour half a cup of milk into each bowl. Write A on one lid and B on the other.",
+    "pic": {
+     "k": "draw",
+     "w": 150,
+     "h": 86,
+     "items": [
+      [
+       "cut",
+       "M14 31V66H64V31"
+      ],
+      [
+       "soft",
+       "M15 40h48v25h-48Z"
+      ],
+      [
+       "paper",
+       "M11 24h56v4h-56Z"
+      ],
+      [
+       "cut",
+       "M86 31V66H136V31"
+      ],
+      [
+       "soft",
+       "M87 40h48v25h-48Z"
+      ],
+      [
+       "paper",
+       "M83 24h56v4h-56Z"
+      ]
+     ],
+     "text": [
+      [
+       39,
+       18,
+       "lid A"
+      ],
+      [
+       111,
+       18,
+       "lid B"
+      ],
+      [
+       39,
+       78,
+       "half cup milk"
+      ],
+      [
+       111,
+       78,
+       "half cup milk"
+      ]
+     ]
+    }
    },
    {
-    "t": "Stir half a spoonful of fresh curd into each bowl. Use a clean spoon. Curd that is a day old and a little sour is best. The curd carries the bacteria."
+    "t": "Stir half a spoonful of fresh curd into each bowl. Use a clean spoon. Curd that is a day old and a little sour is best. The curd carries the bacteria.",
+    "pic": {
+     "k": "draw",
+     "w": 150,
+     "h": 90,
+     "items": [
+      [
+       "cut",
+       "M14 31V66H64V31"
+      ],
+      [
+       "soft",
+       "M15 40h48v25h-48Z"
+      ],
+      [
+       "dark",
+       "M34 52a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+      ],
+      [
+       "cut",
+       "M86 31V66H136V31"
+      ],
+      [
+       "soft",
+       "M87 40h48v25h-48Z"
+      ],
+      [
+       "dark",
+       "M106 52a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+      ]
+     ],
+     "text": [
+      [
+       39,
+       24,
+       "A"
+      ],
+      [
+       111,
+       24,
+       "B"
+      ],
+      [
+       39,
+       76,
+       "+ half spoon"
+      ],
+      [
+       39,
+       86,
+       "of curd"
+      ],
+      [
+       111,
+       76,
+       "+ half spoon"
+      ],
+      [
+       111,
+       86,
+       "of curd"
+      ]
+     ]
+    }
    },
    {
     "t": "Put the lids on. Put bowl A in a warm, closed cupboard, wrapped in a cloth. Put bowl B in the fridge. Do not move or shake them.",
@@ -677,7 +978,54 @@
     "t": "With a clean spoon, taste a tiny bit of A only if it smells pleasantly sour. If it smells bad or has colour spots, throw it away. If A did not set, wrap it again and wait four more hours."
    },
    {
-    "t": "Now take bowl B out of the fridge and leave it in the warm cupboard until tomorrow. Does it set now? Then answer: what was the only difference between A and B?"
+    "t": "Now take bowl B out of the fridge and leave it in the warm cupboard until tomorrow. Does it set now? Then answer: what was the only difference between A and B?",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 86,
+     "items": [
+      [
+       "cut",
+       "M20 31V66H70V31"
+      ],
+      [
+       "soft",
+       "M21 40h48v25h-48Z"
+      ],
+      [
+       "thin",
+       "M17 28H73"
+      ],
+      [
+       "cut",
+       "M82 52H112M106 47L112 52L106 57"
+      ],
+      [
+       "cut",
+       "M130 31V66H180V31"
+      ],
+      [
+       "soft",
+       "M131 40h48v25h-48Z"
+      ],
+      [
+       "thin",
+       "M127 28H183"
+      ]
+     ],
+     "text": [
+      [
+       45,
+       78,
+       "B: fridge"
+      ],
+      [
+       155,
+       78,
+       "B: warm cupboard"
+      ]
+     ]
+    }
    }
   ],
   "after": "The bacteria in bowl B were asleep in the cold, not dead. Warmth woke them. Why does curd set faster in summer? Why do we keep set curd in the fridge? What would happen with no spoonful of old curd? Test it with a third bowl.",
@@ -850,7 +1198,48 @@
   },
   "steps": [
    {
-    "t": "Stand the bottle on a tray. Pour in vinegar, about three fingers deep. Blow up the balloon by mouth a few times, then let the air out. This makes it stretchy."
+    "t": "Stand the bottle on a tray. Pour in vinegar, about three fingers deep. Blow up the balloon by mouth a few times, then let the air out. This makes it stretchy.",
+    "pic": {
+     "k": "draw",
+     "w": 150,
+     "h": 128,
+     "items": [
+      [
+       "paper",
+       "M12 112h86v6h-86Z"
+      ],
+      [
+       "cut",
+       "M40 50V112H70V50L62 38H48Z"
+      ],
+      [
+       "soft",
+       "M41 92h28v19h-28Z"
+      ]
+     ],
+     "text": [
+      [
+       55,
+       127,
+       "bottle on a tray"
+      ],
+      [
+       112,
+       86,
+       "vinegar,"
+      ],
+      [
+       112,
+       97,
+       "three fingers"
+      ],
+      [
+       112,
+       108,
+       "deep"
+      ]
+     ]
+    }
    },
    {
     "t": "Roll a paper into a cone to make a funnel. Put two spoonfuls of baking soda through the funnel into the balloon. Keep the balloon hanging down so nothing falls out.",
@@ -891,7 +1280,47 @@
     }
    },
    {
-    "t": "Stretch the mouth of the balloon over the neck of the bottle. Let the balloon flop to one side. The baking soda must stay in the balloon."
+    "t": "Stretch the mouth of the balloon over the neck of the bottle. Let the balloon flop to one side. The baking soda must stay in the balloon.",
+    "pic": {
+     "k": "draw",
+     "w": 170,
+     "h": 120,
+     "items": [
+      [
+       "cut",
+       "M40 50V112H70V50L62 38H48Z"
+      ],
+      [
+       "soft",
+       "M41 92h28v19h-28Z"
+      ],
+      [
+       "paper",
+       "M55 38C70 30 100 28 118 42C122 54 108 60 94 54C80 48 66 44 55 40Z"
+      ],
+      [
+       "fill",
+       "M104 44h10v8h-10Z"
+      ]
+     ],
+     "text": [
+      [
+       85,
+       18,
+       "balloon flops to one side"
+      ],
+      [
+       125,
+       76,
+       "soda stays"
+      ],
+      [
+       125,
+       87,
+       "in the balloon"
+      ]
+     ]
+    }
    },
    {
     "t": "Lift the balloon up so the baking soda falls into the vinegar. Watch, listen, and feel the bottle with your hand.",
@@ -936,7 +1365,48 @@
     }
    },
    {
-    "t": "Measure around the balloon at its fattest part with a string. Write down the length. Is the bottle warmer or cooler? If the balloon grew very little, try again with more baking soda."
+    "t": "Measure around the balloon at its fattest part with a string. Write down the length. Is the bottle warmer or cooler? If the balloon grew very little, try again with more baking soda.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 96,
+     "items": [
+      [
+       "paper",
+       "M72 38a28 28 0 1 0 56 0a28 28 0 1 0 -56 0"
+      ],
+      [
+       "paper",
+       "M96 66h8l-4 6Z"
+      ],
+      [
+       "fold",
+       "M68 38H132"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       10,
+       "string around"
+      ],
+      [
+       100,
+       86,
+       "the fattest part"
+      ],
+      [
+       165,
+       42,
+       "write the"
+      ],
+      [
+       165,
+       53,
+       "length"
+      ]
+     ]
+    }
    },
    {
     "t": "The fizz made carbon dioxide, a gas. It fills the balloon. It is the same gas you breathe out, and the one in soda water bubbles. Do not taste anything in the bottle."
@@ -1001,13 +1471,120 @@
   },
   "steps": [
    {
-    "t": "Cut a thread a little shorter than the jar is tall. Wet it, roll it in dry sugar and let it dry for an hour. These grains are seeds for the crystals. Tie the thread to the middle of a pencil."
+    "t": "Cut a thread a little shorter than the jar is tall. Wet it, roll it in dry sugar and let it dry for an hour. These grains are seeds for the crystals. Tie the thread to the middle of a pencil.",
+    "pic": {
+     "k": "draw",
+     "w": 150,
+     "h": 90,
+     "items": [
+      [
+       "paper",
+       "M25 8h100v8h-100Z"
+      ],
+      [
+       "cut",
+       "M75 16V70"
+      ],
+      [
+       "fill",
+       "M73.2 30a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0M73.2 40a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0M73.2 50a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0M73.2 60a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0M73.2 68a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0"
+      ]
+     ],
+     "text": [
+      [
+       75,
+       86,
+       "thread rolled in sugar"
+      ],
+      [
+       110,
+       42,
+       "sugar"
+      ],
+      [
+       110,
+       53,
+       "grains"
+      ]
+     ]
+    }
    },
    {
-    "t": "A grown-up heats one cup of water in a pan. Then the grown-up stirs in sugar, one spoon at a time, until some sugar will not dissolve. This takes two to three cups. The syrup is very hot, so the grown-up handles it."
+    "t": "A grown-up heats one cup of water in a pan. Then the grown-up stirs in sugar, one spoon at a time, until some sugar will not dissolve. This takes two to three cups. The syrup is very hot, so the grown-up handles it.",
+    "pic": {
+     "k": "draw",
+     "w": 170,
+     "h": 100,
+     "items": [
+      [
+       "cut",
+       "M20 30V70H110V30"
+      ],
+      [
+       "soft",
+       "M21 40h88v29h-88Z"
+      ],
+      [
+       "cut",
+       "M110 38H148"
+      ],
+      [
+       "fill",
+       "M26 69l8 -8l8 8zM38 69l8 -7l8 7zM62 69l7 -6l7 6z"
+      ]
+     ],
+     "text": [
+      [
+       65,
+       22,
+       "1 cup hot water"
+      ],
+      [
+       85,
+       88,
+       "some sugar will not dissolve"
+      ]
+     ]
+    }
    },
    {
-    "t": "Wait about fifteen minutes for the syrup to cool a little. The grown-up pours it slowly into the clean jar. Leave a gap of two fingers at the top. Do not use a thin glass, which can crack."
+    "t": "Wait about fifteen minutes for the syrup to cool a little. The grown-up pours it slowly into the clean jar. Leave a gap of two fingers at the top. Do not use a thin glass, which can crack.",
+    "pic": {
+     "k": "draw",
+     "w": 170,
+     "h": 120,
+     "items": [
+      [
+       "cut",
+       "M30 20V100H90V20"
+      ],
+      [
+       "soft",
+       "M31 44h58v55h-58Z"
+      ],
+      [
+       "thin",
+       "M96 22H102V44H96"
+      ]
+     ],
+     "text": [
+      [
+       60,
+       114,
+       "clean jar, syrup poured in"
+      ],
+      [
+       136,
+       30,
+       "gap of"
+      ],
+      [
+       136,
+       41,
+       "two fingers"
+      ]
+     ]
+    }
    },
    {
     "t": "Rest the pencil across the jar so the thread hangs in the syrup. It must not touch the sides or the bottom. Cover the top loosely with a paper napkin to keep dust out.",
@@ -1144,7 +1721,56 @@
     "t": "A grown-up heats the milk in a pan until it rises, then turns off the flame. Wait two minutes. Everything hot in this activity is the grown-up's job."
    },
    {
-    "t": "Squeeze the lemons. Add the juice one spoonful at a time while the grown-up stirs gently. You need about three spoonfuls for half a litre. Watch closely."
+    "t": "Squeeze the lemons. Add the juice one spoonful at a time while the grown-up stirs gently. You need about three spoonfuls for half a litre. Watch closely.",
+    "pic": {
+     "k": "draw",
+     "w": 150,
+     "h": 92,
+     "items": [
+      [
+       "cut",
+       "M20 36V70H80V36"
+      ],
+      [
+       "soft",
+       "M21 46h58v23h-58Z"
+      ],
+      [
+       "paper",
+       "M40 10a10 5 0 1 0 20 0a10 5 0 1 0 -20 0"
+      ],
+      [
+       "cut",
+       "M60 10H96"
+      ],
+      [
+       "fill",
+       "M47.5 24a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ]
+     ],
+     "text": [
+      [
+       50,
+       86,
+       "milk"
+      ],
+      [
+       116,
+       28,
+       "lemon juice,"
+      ],
+      [
+       116,
+       39,
+       "one spoon"
+      ],
+      [
+       116,
+       50,
+       "at a time"
+      ]
+     ]
+    }
    },
    {
     "t": "The milk breaks into white lumps, called curds, floating in a pale liquid, called whey. If it stays milky, add one more spoon of lemon juice.",
@@ -1189,7 +1815,51 @@
     }
    },
    {
-    "t": "Put the cloth over the strainer on top of the bowl. The grown-up pours the mixture through. Rinse the curds under cool tap water for a few seconds to wash off the lemon. Keep the whey."
+    "t": "Put the cloth over the strainer on top of the bowl. The grown-up pours the mixture through. Rinse the curds under cool tap water for a few seconds to wash off the lemon. Keep the whey.",
+    "pic": {
+     "k": "draw",
+     "w": 130,
+     "h": 112,
+     "items": [
+      [
+       "cut",
+       "M20 60V100H110V60"
+      ],
+      [
+       "soft",
+       "M21 86h88v13h-88Z"
+      ],
+      [
+       "thin",
+       "M10 58H120"
+      ],
+      [
+       "paper",
+       "M32 56Q65 86 98 56Z"
+      ],
+      [
+       "fill",
+       "M52 62h10v8h-10zM66 63h12v8h-12z"
+      ]
+     ],
+     "text": [
+      [
+       65,
+       16,
+       "cloth over strainer"
+      ],
+      [
+       65,
+       28,
+       "over the bowl"
+      ],
+      [
+       65,
+       110,
+       "whey drips into bowl"
+      ]
+     ]
+    }
    },
    {
     "t": "When cool enough to touch, gather the corners of the cloth and squeeze out the water. Put the bundle on a plate and flatten it. Put a heavy pot on top for half an hour.",
@@ -1448,10 +2118,119 @@
     }
    },
    {
-    "t": "Pour half a cup of water into each bottle: warm in bottles 1 and 2, cold in bottle 3. A grown-up checks the warm water: it must feel pleasant on the wrist, not hot. Hot water kills yeast."
+    "t": "Pour half a cup of water into each bottle: warm in bottles 1 and 2, cold in bottle 3. A grown-up checks the warm water: it must feel pleasant on the wrist, not hot. Hot water kills yeast.",
+    "pic": {
+     "k": "draw",
+     "w": 170,
+     "h": 86,
+     "items": [
+      [
+       "cut",
+       "M14 26V72H40V26L34 18H20Z"
+      ],
+      [
+       "soft",
+       "M15 56h24v15h-24Z"
+      ],
+      [
+       "cut",
+       "M72 26V72H98V26L92 18H78Z"
+      ],
+      [
+       "soft",
+       "M73 56h24v15h-24Z"
+      ],
+      [
+       "cut",
+       "M130 26V72H156V26L150 18H136Z"
+      ],
+      [
+       "soft",
+       "M131 56h24v15h-24Z"
+      ]
+     ],
+     "text": [
+      [
+       85,
+       8,
+       "half cup of water in each"
+      ],
+      [
+       27,
+       82,
+       "1: warm"
+      ],
+      [
+       85,
+       82,
+       "2: warm"
+      ],
+      [
+       143,
+       82,
+       "3: cold"
+      ]
+     ]
+    }
    },
    {
-    "t": "Add one spoonful of sugar to bottles 2 and 3 only. Swirl each bottle for ten seconds. Bottle 1 gets no sugar."
+    "t": "Add one spoonful of sugar to bottles 2 and 3 only. Swirl each bottle for ten seconds. Bottle 1 gets no sugar.",
+    "pic": {
+     "k": "draw",
+     "w": 170,
+     "h": 86,
+     "items": [
+      [
+       "cut",
+       "M14 26V72H40V26L34 18H20Z"
+      ],
+      [
+       "soft",
+       "M15 56h24v15h-24Z"
+      ],
+      [
+       "cut",
+       "M72 26V72H98V26L92 18H78Z"
+      ],
+      [
+       "soft",
+       "M73 56h24v15h-24Z"
+      ],
+      [
+       "cut",
+       "M130 26V72H156V26L150 18H136Z"
+      ],
+      [
+       "soft",
+       "M131 56h24v15h-24Z"
+      ],
+      [
+       "fill",
+       "M78.5 68a1.5 1.5 0 1 0 3.0 0a1.5 1.5 0 1 0 -3.0 0M84.5 68a1.5 1.5 0 1 0 3.0 0a1.5 1.5 0 1 0 -3.0 0"
+      ],
+      [
+       "fill",
+       "M136.5 68a1.5 1.5 0 1 0 3.0 0a1.5 1.5 0 1 0 -3.0 0M142.5 68a1.5 1.5 0 1 0 3.0 0a1.5 1.5 0 1 0 -3.0 0"
+      ]
+     ],
+     "text": [
+      [
+       27,
+       82,
+       "1: no sugar"
+      ],
+      [
+       85,
+       82,
+       "2: add sugar"
+      ],
+      [
+       143,
+       82,
+       "3: add sugar"
+      ]
+     ]
+    }
    },
    {
     "t": "Stretch a balloon over the neck of each bottle. Stand all three in the same place. In an hour, you should see a gas fill the balloons.",
@@ -1535,7 +2314,15 @@
     "t": "If bottle 2 shows no bubbles in half an hour, your yeast is old. Start again with fresh yeast."
    },
    {
-    "t": "Compare 1 with 2: only the sugar differs. Compare 2 with 3: only the warmth differs. What does each pair tell you?"
+    "t": "Compare 1 with 2: only the sugar differs. Compare 2 with 3: only the warmth differs. What does each pair tell you?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "1 and 2: only the sugar differs",
+      "2 and 3: only the warmth differs"
+     ],
+     "wide": 1
+    }
    }
   ],
   "after": "Why would comparing bottle 1 with bottle 3 tell you nothing clear? Both things differ. Design a fourth bottle to test a new idea: salt, more sugar, or hotter water. What do you expect, and why? Then knead a little atta with yeast and watch the dough rise.",

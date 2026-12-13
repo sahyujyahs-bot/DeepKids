@@ -1,0 +1,27 @@
+{
+ "unit": "sci.how-we-know.stories-of-discovery.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "General Relativity Explained in 7 Levels of Difficulty",
+    "channel": "minutephysics",
+    "mins": 6,
+    "youtube": "eNhJY-R3Gwg",
+    "why": "To see how Einstein's idea of gravity differs from Newton's, told one level at a time."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Galileo's Famous Gravity Experiment",
+    "channel": "Brian Cox | BBC Two",
+    "mins": 4,
+    "youtube": "QyeF-_QPSbk",
+    "why": "To see Galileo's test of how falling objects move, shown by Brian Cox."
+   }
+  }
+ ]
+}

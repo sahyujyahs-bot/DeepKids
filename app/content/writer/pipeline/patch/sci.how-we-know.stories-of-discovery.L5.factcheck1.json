@@ -1,0 +1,20 @@
+{
+ "unit": "sci.how-we-know.stories-of-discovery.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.11.examples.1",
+   "value": "The writer Isaac Asimov put it this way in a 1989 essay. Thinking the Earth is flat is wrong, and thinking it a perfect ball is wrong. But the second is far less wrong than the first."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "On 28 February 1928, in Kolkata, C. V. Raman and his student K. S. Krishnan found that light changes colour very slightly when it bounces off the molecules of a liquid. A molecule is a group of atoms joined together, and atoms are the tiny pieces that all things are built from. The first report carried both their names. Krishnan kept a diary of the experiments of that month, and many of them were his own work. The Nobel Prize of 1930 went to Raman alone, and the effect bears only his name. In 1933 Kamala Sohonie applied to study at the Indian Institute of Science in Bengaluru, where Raman was the director. He refused her at first because she was a woman. She protested, was admitted on trial, and went on to earn a doctorate at Cambridge. She is often called the first Indian woman with a doctorate in science, though Janaki Ammal earned a science doctorate in the United States in 1931."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "In 1930 a nineteen-year-old student from Madras, Subrahmanyan Chandrasekhar, sailed to England. At that time astronomers held that every star ends as a white dwarf: a dense, cooling ball about the size of the Earth. It was believable, because the stars that had been seen dying did end this way, and a new theory explained what holds a white dwarf up. On the ship, Chandrasekhar combined that theory with Einstein's work on very fast particles. His sums gave a startling answer. A dying star heavier than about 1.4 Suns cannot hold itself up as a white dwarf, and must go on collapsing. On 11 January 1935 he presented this in London. Arthur Eddington, the most famous astronomer in Britain, rose and ridiculed the result. He said that some law of nature must prevent a star from behaving so absurdly. Several leading physicists told Chandrasekhar privately that he was right, and would not say so in public. He moved to the United States and turned to other problems. In 1967 Jocelyn Bell found the first pulsar. It was soon shown to be a neutron star, a star that has collapsed further than a white dwarf. Chandrasekhar received the Nobel Prize in 1983."
+  }
+ ]
+}

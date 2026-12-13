@@ -1,0 +1,38 @@
+{
+ "unit": "sci.story-of-universe.black-holes.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "He Worked Out How Stars Die, at 19 | Chandrasekhar's Limit",
+    "channel": "aapka-physics-tutor",
+    "mins": 6,
+    "youtube": "4Z1SkSYL2os",
+    "why": "To see how Chandrasekhar worked out the largest weight a dead star can have before it collapses further."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "First Image of a Black Hole!",
+    "channel": "Veritasium",
+    "mins": 5,
+    "youtube": "S_GVbuddri8",
+    "why": "To see the first photograph of a black hole and how telescopes spread across the world made it possible."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "The Gravitational Waves of Colliding Blackholes!",
+    "channel": "Science Channel",
+    "mins": 8,
+    "youtube": "BVDj0Qtw08A",
+    "why": "To see how ripples in space from two black holes colliding were picked up by detectors on Earth."
+   }
+  }
+ ]
+}

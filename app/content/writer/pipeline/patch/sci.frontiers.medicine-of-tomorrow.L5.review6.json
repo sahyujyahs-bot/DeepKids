@@ -1,0 +1,19 @@
+{
+ "unit": "sci.frontiers.medicine-of-tomorrow.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Vellore haemophilia A gene therapy trial: five adults, reported in 2024, no bleeds over the reported follow-up.",
+    "KJ's base editing treatment: Philadelphia, reported 2025, about six months to design, three doses, tested in animals first.",
+    "Kadam knee from IIT Madras: launched 2022, four-bar linkage, team led by Sujatha Srinivasan.",
+    "The prices in explanation cards (SMA therapy about 17 crore rupees, sickle cell edited-cell therapy about 18 crore, haemophilia B therapy about 3.5 million dollars, India's rare disease support up to 50 lakh rupees): a person must check them against a recent source.",
+    "The Charaka Samhita, Tirukkural and Bodhicharyavatara lines in roots: for a reader of those texts.",
+    "Whether doctors in India test NUDT15 before 6-mercaptopurine, and how common the risky versions are in South Asia.",
+    "The lock-and-key pictures of Emil Fischer and Paul Ehrlich about 1900 (roots.other_view).",
+    "India's rare disease policy limit of 50 lakh rupees (raised from 20 lakh in 2022)."
+   ]
+  }
+ ]
+}

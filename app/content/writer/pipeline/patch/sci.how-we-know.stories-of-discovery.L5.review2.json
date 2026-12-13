@@ -1,0 +1,35 @@
+{
+ "unit": "sci.how-we-know.stories-of-discovery.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0.p",
+   "value": "A guesser offers only 3, 5, 7 and 10, 12, 14, hears yes, and says 'add 2'. What went wrong?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.1.p",
+   "value": "How many going-up sets of three numbers from 1 to 9 are there, such as 2, 5, 8? Use 9 × 8 × 7 ÷ 6."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.12.p",
+   "value": "Asimov said a flat Earth and a perfect ball are both wrong, but the ball far less. What is the lesson?"
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.opts.0",
+   "value": "5, 3, 8"
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.3.do",
+   "value": "Test the patch on one more case. First put an egg in a tumbler of plain water. Then put it in a tumbler of strong salt water. Make this by stirring in about four spoons of salt until no grains show. Add more salt if the egg still sinks. Write what happens. Say whether the patched rule fits the egg."
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.say",
+   "value": "Sit with your child. Say: 'Think of one thing you are completely sure of. Do not tell me yet.' Wait. Then say: 'Take three slow breaths. With each breath, ask quietly where you have not looked.' Afterwards, ask: 'Is there any case where it might not hold?' Listen without correcting. Then do the same yourself, aloud, with something you are sure of. Sit for a moment in silence together."
+  }
+ ]
+}

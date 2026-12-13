@@ -1,0 +1,50 @@
+{
+ "unit": "sci.genetics.reading-genomes.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "terms.0.example",
+   "value": "The human genome is a text of roughly 310 crore letters."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.5.parent",
+   "value": "Expected pattern: B against A should show 2 differences. B against C should show 3. C against A should show 5, if you changed different squares. At most positions the count should be about 4 of 16, sometimes up to 7 or 8, and one place should give 14. If a wrong position gives 10 or more, which happens about once in every hundred strips, make a new strip A. The model cannot show that real genomes have repeats and crores of letters, or that real programs weigh many alignments at once."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.2.parent",
+   "value": "By calculation, with both letters equally likely, five reads show only one letter about 6 times in every hundred. Fewer than two of one letter turn up about 38 times in every hundred. Five reads are cheap but miss some true differences. Thirty reads are the usual standard."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.1.do",
+   "value": "The human genome has roughly 310 crore letters. That is 3,100,000,000. Divide by your letters per page to find the pages. Then divide by 400 pages to find the books. Write both numbers."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.1.do",
+   "value": "The human genome has about 310 crore letters. That is 3,100,000,000. Divide by your letters per page to find the pages. Then divide by the 400 pages of one book to find the books. Write both numbers."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.1.kid",
+   "value": "Divide 3,100,000,000 by your letters per page. Then divide by the 400 pages of one book."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.1.parent",
+   "value": "With 20,000 letters on a page, the answer is 155,000 pages, which is roughly 390 books of 400 pages. Check the sum with a calculator."
+  },
+  {
+   "op": "set",
+   "path": "maths.4.problem",
+   "value": "Two people differ in about 1 letter in every 1,000. Across 310 crore letters, how many letters differ? Write it in lakhs."
+  },
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "No machine can read a chromosome from one end to the other in a single go. So how was a text of 310 crore letters ever read? In this lesson you find out how a genome is read in millions of short pieces, and how computers put them in order and compare genomes. You follow the argument over whose genome became the world's reference, and learn how broken DNA is read from bones thousands of years old. You also slide paper strips past each other to find out what a computer really does when it 'compares DNA'."
+  }
+ ]
+}

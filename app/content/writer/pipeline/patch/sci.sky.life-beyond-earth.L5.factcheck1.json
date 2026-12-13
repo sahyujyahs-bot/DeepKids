@@ -1,0 +1,90 @@
+{
+ "unit": "sci.sky.life-beyond-earth.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "Headlines tend to say 'life found' or 'no life'. Real evidence comes in grades. In 2021 James Green and colleagues proposed seven steps. Step one: a signal is detected that life is known to produce. Step two: contamination from the Earth is ruled out. Step three: it is shown that life could make this signal in that place. Step four: all known sources that are not alive are shown to be unlikely there. Step five: a second, separate kind of signal is found. Step six: other teams fail to explain it away. Step seven: follow-up observations confirm the predicted behaviour of living things there. So far, no claim from any world has climbed past the first few steps."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "Headlines tend to say 'life found' or 'no life'. Real evidence comes in grades. In 2021 James Green and colleagues proposed seven steps. Step one: a signal is detected that life is known to produce. Step two: contamination from the Earth is ruled out. Step three: it is shown that life could make this signal in that place. Step four: every source that is not alive is ruled out. Step five: a second, separate kind of signal is found. Step six: later observations rule out any new non-living explanations offered after the announcement. Step seven: follow-up observations confirm the predicted behaviour of living things there. So far, no claim from any world has climbed past the first few steps."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "Headlines tend to say 'life found' or 'no life'. Real evidence comes in grades. In 2021 James Green and colleagues proposed seven steps. Step one: a signal is detected that life is known to produce. Step two: contamination from the Earth is ruled out. Step three: it is shown that life could make this signal in that place. Step four: every source that is not alive is ruled out. Step five: a second, separate kind of signal is found. Step six: other teams fail to explain it away. Step seven: independent follow-up observations confirm the behaviour of living things that was predicted there. So far, no claim from any world has climbed past the first few steps."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "In the 1970s Fred Hoyle and Chandra Wickramasinghe argued that microbes drift between the stars and fall on to planets. Most scientists doubted it. In 2001 and 2005 a team that included Jayant Narlikar, working with the Indian Space Research Organisation and Indian laboratories, tested one part of it. They flew sterilised steel flasks on balloons from Hyderabad, and opened them as high as 41 kilometres up. The flasks came back with living bacteria. Three were species new to science. One was named after Hoyle, one after ISRO and one after Aryabhata. So bacteria do live high in the stratosphere. Did they fall from space, or rise from the ground? The experiment could not say. One of the three species was later found in soil in many countries."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "In the 1970s Fred Hoyle and Chandra Wickramasinghe argued that microbes drift between the stars and fall on to planets. Most scientists doubted it. In 2001 and 2005 a team that included Jayant Narlikar, working with the Indian Space Research Organisation and Indian laboratories, tested one part of it. They flew sterilised steel flasks on balloons from Hyderabad, and opened them between 20 and 41 kilometres up. The flasks came back with living bacteria. Three were species new to science. One was named after Hoyle, one after ISRO and one after Aryabhata. So bacteria do live high in the stratosphere. Did they fall from space, or rise from the ground? The experiment could not say. One of the three species was later found in soil too."
+  },
+  {
+   "op": "set",
+   "path": "terms.20.example",
+   "value": "Balloon flights from Hyderabad collected bacteria from as high as 41 kilometres up."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "Rocks travel between planets. A large impact can throw pieces of a planet's surface into space, and some land on a neighbour. Hundreds of meteorites found on the Earth came from Mars. Tests suggest that bacterial spores sealed inside such a rock might survive the launch, the journey and the fall. So Mars and the Earth may have swapped living cells long ago, when both had seas. If traces of life are one day found on Mars, scientists will ask at once what the cells were built from. If they used the same molecules and the same code as ours, we are probably one family. If they used something else, life began twice in one solar system. That would suggest it begins easily, and that the universe is full of it."
+  },
+  {
+   "op": "set",
+   "path": "terms.30.example",
+   "value": "Hundreds of meteorites found on the Earth came from Mars."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.0",
+   "value": "Astronomers in India have begun a search for such signals with the upgraded Giant Metrewave Radio Telescope near Pune."
+  },
+  {
+   "op": "set",
+   "path": "terms.33.example",
+   "value": "Radio telescopes such as the Giant Metrewave Radio Telescope near Pune are being used to look for them."
+  },
+  {
+   "op": "set",
+   "path": "applications.5",
+   "value": "The Giant Metrewave Radio Telescope near Pune is being used to start a search for technosignatures. Find it on a map and see how far it is from where you live."
+  },
+  {
+   "op": "set",
+   "path": "links.3.why",
+   "value": "The centre that runs the Giant Metrewave Radio Telescope, which is being used to start a search for signals."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "On 15 August 1977 a radio telescope in Ohio recorded a strong, narrow signal for 72 seconds. The volunteer who found it on the printout, Jerry Ehman, wrote 'Wow!' beside it. People have pointed telescopes at that spot many times since. It has never come back, and one unrepeated signal cannot be studied. In 2015 Tabetha Boyajian reported a star that dimmed in deep, uneven dips. Volunteers had spotted it. Some wondered about vast structures built round it. Later measurements showed that the dimming is stronger in blue light than in red, as dust would make it. In 2019 a telescope in Australia caught a narrow signal from the direction of the nearest star. A year of checking by Sofia Sheikh and colleagues traced it to electronics on the Earth."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "On 15 August 1977 a radio telescope in Ohio recorded a strong, narrow signal for 72 seconds. The volunteer who found it on the printout, Jerry Ehman, wrote 'Wow!' beside it. People have pointed telescopes at that spot more than a hundred times since. It has never come back, and one unrepeated signal cannot be studied. In 2015 Tabetha Boyajian reported a star that dimmed in deep, uneven dips. Volunteers had spotted it. Some wondered about vast structures built round it. Later measurements showed that the dimming is stronger in blue light than in red, as dust would make it. In 2019 a telescope in Australia caught a narrow signal from the direction of the nearest star. Careful checking by Sofia Sheikh and colleagues traced it to electronics on the Earth."
+  },
+  {
+   "op": "set",
+   "path": "story.note",
+   "value": "A made-up story set in Kochi, Kerala. Nandini, Joel, Ammini ammachi and Sreelatha teacher are imagined, and so is the sound on the recording. What is real: on 15 August 1977 the Big Ear radio telescope of Ohio State University recorded a strong narrow signal for 72 seconds. Jerry Ehman, a volunteer, circled it on the printout and wrote 'Wow!'. The spot has been searched many times since and the signal has not been found again. In 2024 a team proposed that a hydrogen cloud had suddenly brightened, which is not yet confirmed. All India Radio is real, and the grandmother's career there is imagined."
+  },
+  {
+   "op": "set",
+   "path": "story.text.10",
+   "value": "'Here is what they did. They pointed the telescope back at that spot the next night. Nothing. They tried again for weeks. Other telescopes tried, for years. Many searches. Nothing, ever again.'"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.12.pairs.0.1",
+   "value": "Searched many times and never repeated"
+  }
+ ]
+}

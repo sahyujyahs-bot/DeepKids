@@ -1,0 +1,18 @@
+{
+ "unit": "sci.day-night-seasons.day-and-night.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Home trial: whether the gap between the edge of the light and the pencil halfway mark can be measured to a few millimetres with a phone torch.",
+    "The Aryabhatiya Gola section's four cities (Lanka, Yavakoti, Siddhapura, Romaka), the Vishnu Purana second book on the Sun and Meru, the Surya Prajnapti's two Suns, the Aitareya Brahmana and Chandogya passages: check the wording of the paraphrases against translations."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Written from reading and working out on paper, not yet tried at home. The main investigation needs a dark room, a ball about 7 centimetres across such as a tennis ball or a round orange, a rubber band that fits round the ball's middle, a small torch or phone torch, a ruler and two small stickers. A fuzzy or matt ball shows the edge of the light best. Stand the ball on a steel tumbler so that it does not roll. Sums done by program for a ball 7 centimetres across: with the torch 10 centimetres from the ball's centre, the light should stop about 1.2 centimetres short of the band. At 20 centimetres it should stop about 0.6 centimetres short. At 2 metres the gap is under a millimetre. The stickers go on the band about 9.4 centimetres apart for India and New York. Nothing in this lesson needs the Sun. If the family wants to see real sunrise or sunset light, look at a wall or a building that the light falls on, and never at the Sun.\n\nFact check 8 Dec 2026 (pass 1): 9 items checked. Checked by program: the sunrise at Thanjavur about 5:52 and the sunset in New York about 8:30 in the evening in late June, the 55 and 35 parts in 100 of the Earth in twilight and full night, and the 1.2 and 0.6 centimetre gaps. Found in sources: al-Biruni and Abu al-Wafa on 24 May 997 (one hour apart in local time, true gap about 1 hour 5 minutes), Ptolemy's Arbela and Carthage hours (Pliny gives other hours, so softened and marked as rough), Mitra's Calcutta ionosphere work from about 1930. Corrected: the space station has about an hour of sunlight and half an hour of shadow in each round. 4 items left for a reader of the old texts or for pass 2. Second fact check (13 Dec 2026): 3 confirmed (Johnson and the deep scattering layer, the 1870 cable, the ATS-3 colour full-disc picture of 10 November 1967, which is not the 1972 Blue Marble), 0 corrected, 0 softened, 2 left."
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "unit": "sci.how-we-know.science-and-right-wrong.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "The factory, owned by the American company Union Carbide, kept about 42 tonnes of a liquid called methyl isocyanate in one tank. Water entered a tank, and the liquid boiled into gas. The cooling unit for the tank had been switched off months earlier. The burner meant to destroy escaping gas was out of service. The cloud rolled over the crowded settlements beside the wall, where the poorest families lived. The government's count of deaths from the gas is about 3,800. Other estimates, from health groups, run to 8,000 in the first weeks and over 16,000 in all. Over 5 lakh people were exposed. A local journalist, Rajkumar Keswani, had warned in print for two years that this would happen."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.examples.1",
+   "value": "In 2018 a team asked people around the world, online, whom a driverless car should save in a crash. They gathered about 4 crore choices from millions of people. The answers differed by region. A survey shows what people think is right, which is a fact about people, and Hume's gap remains."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The Charaka Samhita's oath for medical students (exact wording); Jaimini's sutras on perception and dharma; the Tattvartha Sutra line in chapter 5 (need a reader of the texts; no verse numbers or quotations given)."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (13 Dec 2026): 6 confirmed (Bhopal tank about 42 tonnes; golden rice Philippines 2021 and court 2024; GM mustard approved Oct 2022 and split Supreme Court verdict July 2024; Goldman Prize 2004 for Rashida Bee and Champa Devi Shukla; Esvelt 2014 eLife paper; Moral Machine 2018), 2 corrected (Bhopal deaths now a range: government count about 3,800, other estimates 8,000 in the first weeks and over 16,000 in all; Moral Machine 'answers' became 'choices from millions of people'), 0 softened, 1 left for a reader of the Charaka, Jaimini and Tattvartha texts."
+  }
+ ]
+}

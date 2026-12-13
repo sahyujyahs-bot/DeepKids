@@ -1,0 +1,273 @@
+{
+ "unit": "sci.chemistry.counting-atoms.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A full cooking gas cylinder holds about 14 kilograms of gas and is empty a month later, so where did the 14 kilograms go? In this lesson you learn that atoms are never lost in a reaction. You use that fact to balance a chemical equation, the way a cook balances a recipe. You meet the mole, the chemist's counting word for a number of atoms far too large to count one by one. Then you measure how strong a solution is, down to one part in a million, and ask what it means to say that none is left."
+  },
+  {
+   "op": "set",
+   "path": "outcomes.5",
+   "value": "I can explain why failing to see a substance does not show that none of it is there."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.materials.0.item",
+   "value": "counters in four colours: 12 white, 12 red, 4 black and 4 blue, made with a hole punch or from four kinds of dry seed"
+  },
+  {
+   "op": "set",
+   "path": "activities.0.materials.0.qty",
+   "value": 32
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.0.do",
+   "value": "Choose four colours of counter: white for hydrogen, red for oxygen, black for carbon, blue for nitrogen. Punch 12 white, 12 red, 4 black and 4 blue circles from coloured paper, or use four kinds of dry seed. Draw an arrow on a sheet of paper."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.0.kid",
+   "value": "Make 12 white, 12 red, 4 black and 4 blue counters. Draw an arrow on a sheet of paper."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.1.do",
+   "value": "Build one equation at a time, and clear the sheet before the next one. First build H₂ + O₂ → H₂O. On the left, put 2 white counters in one cluster and 2 red counters in another. On the right, put 2 white and 1 red in one cluster. Count the red counters on both sides. Now add whole clusters only, never change a cluster, until nothing is left over. Write the balanced equation. Do the same for CH₄ + O₂ → CO₂ + H₂O, then N₂ + H₂ → NH₃."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.2.do",
+   "value": "Try one harder equation: C₂H₄ + O₂ → CO₂ + H₂O. You have 4 black, 8 white and 12 red counters, enough for both sides. Then answer: in your balanced equations, did the number of molecules stay the same on both sides? Did the number of atoms?"
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.2.parent",
+   "value": "The answer is C₂H₄ + 3O₂ → 2CO₂ + 2H₂O. Each side needs 2 black, 4 white and 6 red counters. In 2H₂ + O₂ → 2H₂O there are 3 molecules on the left and 2 on the right, but 6 atoms on each side. The molecule count can change, and the atom count cannot."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.safety",
+   "value": "Small counters and seeds are a choking danger for children under five. Do not eat the seeds. If a child swallows one or chokes, call 112 first."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.safety",
+   "value": "Beans and rice grains are small parts, a choking danger for children under five. If a child swallows one or chokes, call 112 first."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.safety",
+   "value": "Rice and lentils are small parts, a choking danger for children under five. If a child swallows one or chokes, call 112 first."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.safety",
+   "value": "Liquid food colour stains clothes and surfaces, so wear old clothes. Nothing is tasted or drunk. Pour the cups down the sink and rinse them. Keep the cups away from children under five."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.perspectives.2.explanation",
+   "value": "Mass and energy are linked. A reaction that gives out heat loses a very small amount of mass with it. For a flame the loss is roughly one part in ten billion, far too small for any kitchen or laboratory scale. The atoms are all still there."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "If no atom is lost, the total mass cannot change. Yet a log weighs kilograms and its ash weighs grams. The answer is that most of the log left as gases that nobody weighed. In 1756 Mikhail Lomonosov in Russia heated metals in sealed glass vessels and found that the weight of the whole vessel did not change. From 1772 Antoine Lavoisier in France did the same with great care. With Marie-Anne Paulze Lavoisier keeping the laboratory records, he showed that a burning thing gains exactly the weight of the oxygen it takes from the air. So the cooking gas did not vanish. A full cylinder, burned with about 50 kilograms of oxygen, makes over 40 kilograms of carbon dioxide and over 20 kilograms of water vapour."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "A balanced equation is a promise that both sides hold the same atoms. Your senses cannot check the promise, because gases and dilute solutions slip past them. So the lesson asks you to trust a count over an appearance. Once you do, 'throwing away' stops making sense, since there is no place outside the count for things to go. The things of the world then look less like separate objects that begin and end, and closer to one stock of matter that keeps changing form. Consciousness is the ground in which all these forms arise and pass. Science has no final definition of consciousness, so this is a view to question. Many scientists would accept the stock of matter and not the ground, and their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_life",
+   "value": "A living being never stops trading atoms with the world. A leaf takes in the carbon that an animal breathed out. Science has no final definition of life. One thing we can see is that a living being keeps this exchange going and does not hold on to any one atom."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Dilution Ladder, the colour should fade from sight by about the fourth cup. Yet each cup was made from a tenth of the cup before, so some dye went into every one. The sixth cup, at one part per million, most likely still holds more than a million million dye molecules in each teaspoon. Not seeing dye in a cup is different from there being none. The dye went beyond your eyes, and stayed in the cup."
+  },
+  {
+   "op": "set",
+   "path": "story.note",
+   "value": "Nila, Visalakshi and Kannamma are made up, and so is the workshop. These facts are real. Coimbatore in Tamil Nadu has many gold jewellery workshops. A 916 stamp means 916 parts of gold in 1,000 by weight. Goldsmiths collect their filings, and people buy workshop sweepings and wash water to recover the gold dust. A gold atom is about three times as heavy as a copper atom. Astronomers think much of the gold in the universe was made when neutron stars, the dense remains of dead stars, collided."
+  },
+  {
+   "op": "set",
+   "path": "story.text.25",
+   "value": "'Some astronomers say much of it was made when two dead stars struck each other, long before there was an Earth. It has been in rock, in rivers, in a queen's earring perhaps, in my bar this morning.' Athai slid the bangle into its paper packet. 'I do not own it, kanna. It is passing through my workshop.'"
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "The balanced equations for burning coal, oil and gas give the mass of carbon dioxide made. About half of it stays in the air, where the Mauna Loa record measures it. The rest is taken up by the sea and by plants."
+  },
+  {
+   "op": "set",
+   "path": "roots.other_view.view",
+   "value": "They held that nothing at all stays. Each thing exists for one moment and gives rise to a new thing that resembles it. On this view even the 'same atom' on both sides of an equation is a chain of fresh events. Lasting substance is an idea that the mind adds."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.2.why_open",
+   "value": "About half stays in the air. The rest is shared between the sea and living things on land. The land share changes from year to year and is still uncertain. So is how long forests and soils will go on taking it up."
+  },
+  {
+   "op": "set",
+   "path": "maths.2.answer",
+   "value": "3 batches. H₂ is the limiting reactant, because it cannot make a fourth batch. 1 H₂ and 1 N₂ are left over. Score 3 × 2 = 6 molecules, with no bonus because H₂ is not all used."
+  },
+  {
+   "op": "set",
+   "path": "quiz.0",
+   "value": {
+    "t": "mcq",
+    "p": "Which is the balanced equation for carbon monoxide burning to carbon dioxide?",
+    "opts": [
+     "CO + O₂ → CO₂",
+     "2CO + O₂ → 2CO₂",
+     "2CO + 2O₂ → 2CO₂",
+     "CO + 2O₂ → 2CO₂"
+    ],
+    "a": 1,
+    "why": "2CO + O₂ → 2CO₂ has 2 carbon and 4 oxygen atoms on each side. CO + O₂ → CO₂ has 3 oxygen atoms on the left and only 2 on the right.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.1",
+   "value": {
+    "t": "mcq",
+    "p": "C₃H₈ + 5O₂ → 3CO₂ + __H₂O. This is the main gas in a cooking cylinder, balanced on paper. What number fills the gap?",
+    "opts": [
+     "4",
+     "2",
+     "3",
+     "8"
+    ],
+    "a": 0,
+    "why": "Propane has 8 hydrogen atoms, and each H₂O holds 2, so 4 water molecules are made. Check the oxygen: 5 × 2 = 10 on the left, and 3 × 2 + 4 = 10 on the right.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.2",
+   "value": {
+    "t": "mcq",
+    "p": "A cooking gas cylinder is used up over a month. Where did most of its mass go?",
+    "opts": [
+     "It was destroyed in the burning",
+     "It stayed inside the stove",
+     "It turned into heat only",
+     "Into the air, as gases such as carbon dioxide and water vapour"
+    ],
+    "a": 3,
+    "why": "The atoms of the gas joined with oxygen from the air and became carbon dioxide and water vapour. They were not lost, only no longer in the cylinder.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.3",
+   "value": {
+    "t": "mcq",
+    "p": "For 2H₂ + O₂ → 2H₂O you have 12 H₂ and 5 O₂. What happens?",
+    "opts": [
+     "H₂ runs out first, making 12 water",
+     "Both run out together, making 10 water",
+     "O₂ runs out first, making 10 water",
+     "O₂ runs out first, making 5 water"
+    ],
+    "a": 2,
+    "why": "Each batch uses 2 H₂ and 1 O₂. The 5 O₂ allow 5 batches, and the 12 H₂ allow 6. So 5 batches are made, giving 10 water, and 2 H₂ are left.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.5",
+   "value": {
+    "t": "mcq",
+    "p": "How much does one mole of methane, CH₄, weigh? (Carbon is 12 and hydrogen is 1.)",
+    "opts": [
+     "20 grams",
+     "16 grams",
+     "12 grams",
+     "4 grams"
+    ],
+    "a": 1,
+    "why": "Add the masses in the formula: one carbon is 12 and four hydrogens are 4, so 16 grams. Choosing 12 forgets the hydrogen atoms.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.8",
+   "value": {
+    "t": "mcq",
+    "p": "A test strip finds iron in water only above 0.3 ppm. The strip shows no colour. What can you say?",
+    "opts": [
+     "The water has no iron at all",
+     "The water holds less than 0.3 ppm of iron",
+     "The water holds exactly 0.3 ppm of iron",
+     "The strip is broken"
+    ],
+    "a": 1,
+    "why": "Every test has a smallest amount it can find. No colour means the iron is below that amount, which could be a little or none.",
+    "outcome": 5
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.9",
+   "value": {
+    "t": "mcq",
+    "p": "A tree grows from a small seed to a tall plant. Where does most of its new mass come from?",
+    "opts": [
+     "From the soil only",
+     "From sunlight, which has weight",
+     "From carbon dioxide in the air, joined with water",
+     "From the pot it grew in"
+    ],
+    "a": 2,
+    "why": "A leaf builds sugar from carbon dioxide and water, so most of a tree's mass was once carbon dioxide in the air. Jan van Helmont's willow gained about 74 kilograms while its soil lost only about 57 grams.",
+    "outcome": 5
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.11",
+   "value": {
+    "t": "mcq",
+    "p": "The old phlogiston idea said that burning lets out a substance. Which fact did it fail to explain?",
+    "opts": [
+     "Wood shrinks to ash",
+     "A candle burns away",
+     "Smoke rises from a fire",
+     "Metals weigh more after they burn"
+    ],
+    "a": 3,
+    "why": "If burning let something out, a burnt thing should weigh less. Metals weigh more after burning, because they take oxygen from the air.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Lomonosov's sealed-vessel experiments of 1756, and that Marie-Anne Paulze Lavoisier kept the laboratory records and drew the apparatus.",
+    "The Lalitavistara's tallakshana as 10 to the power 53, and the Jain three-fold sorting of numbers.",
+    "Indian drinking water standard for fluoride (1.0 and 1.5 milligrams per litre), the WHO arsenic guide value of 10 parts per billion and Bangladesh's 50.",
+    "A standard ORS packet in India weighs about 20.5 grams for one litre.",
+    "The paraphrases of the Tattvartha Sutra, the Samkhya Karika, Lucretius and Dharmakirti need a reader of those texts.",
+    "The home tests have not been tried. The estimate of about 10¹⁴ dye molecules in a teaspoon of cup 6 assumes about 2 grams of dye in 100 millilitres of food colour and a molar mass near 500. One rajma bean is taken as about 0.4 grams and a grain of rice as about 0.02 to 0.03 grams. The cup where the colour fades depends on the dye."
+   ]
+  }
+ ]
+}

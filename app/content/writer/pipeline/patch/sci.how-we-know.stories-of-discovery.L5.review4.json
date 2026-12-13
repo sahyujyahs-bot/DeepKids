@@ -1,0 +1,10 @@
+{
+ "unit": "sci.how-we-know.stories-of-discovery.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "After 1919, was Newton simply wrong? Engineers do not act as if he was. The path of Chandrayaan-3 to the Moon in 2023 was worked out largely with Newton's laws, and the lander arrived where it was aimed. Where speeds are low and gravity is weak, Einstein's equations give Newton's answers, to more decimal places than anyone can measure. The difference shows in special cases. Clocks on the American GPS satellites run about 38 millionths of a second a day ahead of clocks on the ground. Uncorrected, the positions they give would drift by kilometres each day. India's NavIC satellites fly at other heights and gain a different amount, so they need their own correction. So the old idea is still right for the range it was tested in, and the new idea reaches further."
+  }
+ ]
+}

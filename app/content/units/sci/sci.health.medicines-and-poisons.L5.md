@@ -770,14 +770,12 @@ A boat horn sounded out on the backwater. Nirmala wiped her hands on her cloth a
 - If a medicine given to cattle can poison a vulture, what other far-away effects of a medicine could there be?
 
 ## Jokes
-- Why did the scientist test 10,000 substances and keep only one? *Because most of the others did nothing, and that is a good thing to find out.*
+- What do you call someone waiting for a new medicine to be found? *A very patient patient.*
 - Why do vultures not need a dustbin? *They are the clean-up crew, so nothing is left to put in it.*
-- Why did the girl bring a ruler to the leaf experiment? *She wanted to measure the roots, not just guess.*
-- Why did the leaf test need four plates and not one? *One plate shows a result, and four plates show a comparison.*
+- What did the neem leaf say to the germ? *Bitter luck!*
 - What is the best way to share leftover tablets? *Don't. Share a story instead.*
 - Why did the pharmacist smile at the strip of tablets? *She knew the date was on her side.*
-- What do vultures and recyclers have in common? *Both turn leftovers into a clean start.*
-- Why is the first water of boiled kappa poured away? *Because that water carries the cyanide away with it.*
+- Why do some plants taste so bitter? *They do not want to be someone's lunch.*
 
 ## Connected maths
 - A bacterium splits into two every 20 minutes. How many bacteria come from one after 8 hours, which is 24 splits? How long does it take to pass one billion? **After 8 hours there are 2 to the power 24, which is 16,777,216, about 16.8 million. One billion is passed after 30 splits, which is 10 hours.**. Each split doubles the number. 8 hours is 24 splits of 20 minutes. Doubling 24 times gives 16,777,216. After 30 splits, 2 to the power 30 is 1,073,741,824, which is just over a billion. 30 × 20 minutes is 600 minutes, which is 10 hours. (queues `math.number-sense.place-value.L5`)

@@ -1,0 +1,35 @@
+{
+ "unit": "sci.how-we-know.stories-of-discovery.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "On 18 August 1868 the Sun was fully eclipsed over southern India. The French astronomer Pierre Janssen had set up at Guntur, in today's Andhra Pradesh, with a new instrument called a spectroscope. A spectroscope spreads light into its colours and shows bright lines that tell which substances are glowing. In the light from the Sun's edge he saw bright lines, among them a yellow one. The English astronomer Norman Lockyer saw the same yellow line that October and judged that it matched no substance known on Earth. He proposed a new element and named it helium, from the Greek word for the Sun. An element is a basic substance that cannot be broken into simpler ones. Many chemists doubted him for 27 years. In 1895 William Ramsay found helium on Earth, in a mineral."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "After 1919, was Newton simply wrong? Engineers do not act as if he was. The path of Chandrayaan-3 to the Moon in 2023 was worked out largely with Newton's laws, and the lander arrived where it was aimed. Where speeds are low and gravity is weak, Einstein's equations give Newton's answers, to more decimal places than anyone can measure. The difference shows in special cases. Clocks on the American GPS satellites run about 38 millionths of a second a day ahead of clocks on the ground. Uncorrected, the positions they give would drift by kilometres each day. India's NavIC satellites fly at other heights and gain about 46 millionths of a second a day, by one published sum. So the old idea is still right for the range it was tested in, and the new idea reaches further."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.5.q",
+   "value": "Max Planck said that new ideas win mainly because the old generation dies out. If that is so, is science really led by evidence?"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Gargi's questions are in the third chapter of the Brihadaranyaka Upanishad, and the raft parable is in Majjhima Nikaya 22: for a reader of those texts; no verse numbers or exact quotations are given.",
+    "Madhava's 'Sarva-darshana-sangraha' sets out rival schools' positions before answering them: for a reader of that text.",
+    "Xenophanes' fragment about gods and searching (about 500 BCE): for a reader of the fragments.",
+    "NavIC clock gain of about 46 millionths of a second a day comes from one published calculation (Kulbiej 2016, Scientific Journals of the Maritime University of Szczecin); the ISRO documents found give the correction formula but no daily figure. A person at ISRO or in satellite timing may confirm."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (13 Dec 2026): 14 confirmed (Lockyer and Ramsay dates, Hilbert and Einstein 1997 paper, Planck's sentence, Azoulay 452, Weinberg 1992, Milgrom 1983, Stevin 1586, Philoponus, Hubble tension about 8 in 100, the 2015 detectors about 3,000 km apart, Guntur eclipse of 1868 and Lockyer's sighting, and the GPS 38 millionths), 3 corrected or softened (Janssen's yellow line now credited to Lockyer's judgement, Planck 'only' to 'mainly', NavIC figure added with its source), 4 left."
+  }
+ ]
+}

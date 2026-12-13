@@ -1,0 +1,18 @@
+{
+ "unit": "sci.planet-earth.earth-shared-home.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Hitopadesha: the unit tells only the jackal-and-deer tale and does not say who speaks the 'one family' verse (two searches did not find the verse in the text): a reader of the Sanskrit text can check whether it should be added.",
+    "The Atharva Veda hymn to the Earth, the Tattvartha Sutra line and the Purananuru lines, as paraphrases (no verse numbers given): a reader of those texts to confirm."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep part only, written on paper and never tried at home. Main investigation, The Vanishing Borders Test: on an A4 sheet the child draws a simple map with a blue sea, brown and green land, five thin pencil border lines, ten small dots for cities, and one border drawn over with a bright highlighter or a thick sketch pen. The sheet is taped to a wall at the end of the longest clear stretch in the home, such as a corridor. The child walks back one step at a time and notes the step at which the pencil borders, the dots, the bright border and the colours can no longer be made out. Expected pattern: pencil lines and dots go first, usually within a few steps, the bright line lasts longer, and the sea and land colours are still clear at the far end. Three tries, with a different person as the looker if possible. Weakness: the test models only how size decides what is seen from far away. It does not show that real borders are mostly absent from the ground, which the steps must say in words. It is also close in method to the Dots Test in the lesson on unfinished theories, though the question is different. Backup for a small flat: use a smaller map and thinner lines. Nothing here is unsafe. The routine helper must not reuse the Daisy Planet, the Gaia Council, the Pond Council game, the river parliament, the Closed Box Test or a bottle world, which other lessons already have. Fact check pass 1, 13 Dec 2026: 10 items checked. Fine 7 (Sharma on Salyut 7 and his reply, Shukla's words, the 2011 NASA border photograph, Bar-On 2018 shares, Sahara phosphorus, six of nine boundaries, Antarctic snow plastic). Corrected 2 (Chipko ban date, per-person figures kept as about). Softened 1 (the Hitopadesha verse, now only the jackal and deer tale). Removed 0. Also removed the Hanle station and Chawla remark. Second fact check (13 Dec 2026): 0 confirmed, 0 corrected, 0 softened, 2 left."
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "unit": "sci.chemistry.computers-and-chemistry.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "quiz.10.opts",
+   "value": [
+    "Molecules hurry on purpose",
+    "Copies can change over rounds when the fastest are kept",
+    "RNA cannot be copied",
+    "Viruses are not made of RNA"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.a",
+   "value": 1
+  }
+ ]
+}

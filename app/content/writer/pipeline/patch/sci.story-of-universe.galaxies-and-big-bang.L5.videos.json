@@ -1,0 +1,5 @@
+{"unit": "sci.story-of-universe.galaxies-and-big-bang.L5", "ops": [
+{"op":"set","path":"videos.0","value":{"title":"The Cosmic Ladder That Lets Us Map the Universe","channel":"SciShow Space","mins":6,"youtube":"rV-Z6jk9Fkw","why":"To see the rungs of the distance ladder, from radar bounced off Venus to exploding stars in far galaxies."}},
+{"op":"set","path":"videos.1","value":{"title":"Henrietta Leavitt: The Stars That Measured the Universe","channel":"SciShow","mins":4,"youtube":"2FrY6gRPC7k","why":"To hear how Henrietta Leavitt found the rule that let astronomers measure distances to far galaxies."}},
+{"op":"set","path":"videos.2","value":{"title":"Expansion Rate: The Hubble Tension","channel":"NASA Goddard","mins":5,"youtube":"Jam61H0SA3Q","why":"To see why two careful ways of measuring the universe's expansion give different answers."}}
+]}

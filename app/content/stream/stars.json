@@ -168,7 +168,50 @@
     "t": "Find out when the Sun comes up. Look at a weather app or the newspaper the evening before. Write the sunrise time on your page. Depending on your town and the month, it is somewhere between 4:30 and 7:15 in the morning. Be on your spot ten minutes early, with your page and a pencil."
    },
    {
-    "t": "Mark the glow. About 15 minutes before sunrise, the sky above the skyline turns bright. Find the middle of the brightest glow. Do not look for the Sun. When its bright edge appears, look down at your paper at once. Draw a small circle on your page, straight above the place on the skyline where the glow was brightest. Write the date beside it."
+    "t": "Mark the glow. About 15 minutes before sunrise, the sky above the skyline turns bright. Find the middle of the brightest glow. Do not look for the Sun. When its bright edge appears, look down at your paper at once. Draw a small circle on your page, straight above the place on the skyline where the glow was brightest. Write the date beside it.",
+    "pic": {
+     "k": "draw",
+     "w": 220,
+     "h": 100,
+     "items": [
+      [
+       "paper",
+       "M0 0h220v104h-220Z"
+      ],
+      [
+       "soft",
+       "M118 74a32 32 0 0 1 64 0Z"
+      ],
+      [
+       "thin",
+       "M6 74H214"
+      ],
+      [
+       "cut",
+       "M6 74V64H26V50H44V64H66V42L74 32L82 42V64H110V54H128V64H146V46H174V64H188V56H214V74"
+      ],
+      [
+       "fill",
+       "M147 30a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "thin",
+       "M150 36V70"
+      ]
+     ],
+     "text": [
+      [
+       150,
+       20,
+       "my mark + date"
+      ],
+      [
+       110,
+       92,
+       "mark above the brightest glow"
+      ]
+     ]
+    }
    },
    {
     "t": "Measure with your fist. Stretch your arm straight out. Hold up your fist, with your thumb on top. One fist is about 10 degrees of sky. The width of your little finger is about 1 degree. Count how many fists fit between your landmark and the middle of the glow, and then the extra little fingers. Write it under your mark. Say left or right of the landmark. Here is an example record.",
@@ -282,7 +325,15 @@
     }
    },
    {
-    "t": "Write one sentence at the bottom of your page. Copy this and fill the blanks: Between ___ and ___ the Sun's place moved ___ fists towards the ___."
+    "t": "Write one sentence at the bottom of your page. Copy this and fill the blanks: Between ___ and ___ the Sun's place moved ___ fists towards the ___.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Between ___ and ___ the Sun's place",
+      "moved ___ fists towards the ___."
+     ],
+     "wide": 1
+    }
    }
   ],
   "after": "You can now say from your own drawing which way the Sun's place is moving and how fast. From 21 December to 21 June it moves north along the skyline. From 21 June to 21 December it moves south. Try this next: keep your page going for a whole year, and watch the marks stop and turn back near 21 June and 21 December. In India the Sun's northward journey is called Uttarayana, and festivals such as Makar Sankranti and Pongal fall soon after it begins. About 1,700 years ago Makar Sankranti fell on the solstice. The two have drifted apart, because the Earth's axis wobbles slowly. Indian sky watchers followed these turning days long before telescopes. A question to think about: why does the place slide along the skyline and come back? Scientists say the Earth's axis is tilted as it goes round the Sun. How could you test that with a lamp and a tilted ball?",
@@ -419,10 +470,65 @@
   },
   "steps": [
    {
-    "t": "Make your frame. Cut a square hole 15 centimetres wide in a sheet of stiff card. Tie one end of the string to a corner of the card. Hold the other end of the string against your cheek and pull the string straight. The card is now always the same distance from your eye, and the hole always shows the same size of sky, about 15 degrees. That is one and a half fists."
+    "t": "Make your frame. Cut a square hole 15 centimetres wide in a sheet of stiff card. Tie one end of the string to a corner of the card. Hold the other end of the string against your cheek and pull the string straight. The card is now always the same distance from your eye, and the hole always shows the same size of sky, about 15 degrees. That is one and a half fists.",
+    "pic": {
+     "k": "draw",
+     "w": 210,
+     "h": 134,
+     "items": [
+      [
+       "paper",
+       "M6 10h100v100h-100Z"
+      ],
+      [
+       "soft",
+       "M28 32h56v56h-56Z"
+      ],
+      [
+       "thin",
+       "M106 10L164 53"
+      ],
+      [
+       "fill",
+       "M164 56a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ]
+     ],
+     "text": [
+      [
+       56,
+       64,
+       "hole 15 cm"
+      ],
+      [
+       175,
+       30,
+       "string 55 cm"
+      ],
+      [
+       170,
+       76,
+       "my cheek"
+      ],
+      [
+       105,
+       128,
+       "card with a square hole"
+      ]
+     ]
+    }
    },
    {
-    "t": "Look up the time of sunset on a weather app or in the newspaper. Be at your spot ten minutes early. Sit facing east, away from where the Sun sets. The east sky goes dark first, because that is where the Earth's own shadow rises. A grown-up must be with you on a roof, and you must stay away from the edge."
+    "t": "Look up the time of sunset on a weather app or in the newspaper. Be at your spot ten minutes early. Sit facing east, away from where the Sun sets. The east sky goes dark first, because that is where the Earth's own shadow rises. A grown-up must be with you on a roof, and you must stay away from the edge.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "sunset time: ___",
+      "I sit facing east, away from sunset",
+      "at my spot 10 minutes early",
+      "grown-up with me on the roof"
+     ],
+     "wide": 1
+    }
    },
    {
     "t": "Pick the patch you will watch. Aim the frame at a place about three fists above the eastern skyline. Choose one landmark, such as the top of a tank or a tree. Put it at the bottom edge of the frame, so that you can find the same patch every time. On paper, draw a square 10 centimetres wide for the frame. Draw the landmark at the bottom. Write the date and the sunset time above it.",
@@ -1540,7 +1646,52 @@
     "t": "Choose the night and the time. From south India, the Saptarishi are high in the north in the evening from March to July. From November to January they are high in the north before dawn, about 5 in the morning. At those hours in the other months they are low or below the northern skyline. From Delhi and farther north you can see them most of the year. You need a clear night and a view of the northern sky. If it is cloudy, try the next clear night. A grown-up must be with you on a roof, and you must stay away from the edge."
    },
    {
-    "t": "Before dark, find north roughly. At sunset, face the place where the Sun is setting. Then turn a quarter turn to your right. You now face north, more or less. The Sun sets up to about 25 degrees north or south of true west, which is two and a half fists, so this is not exact. Look at the northern skyline and notice a few landmarks, such as a tank, a tower or a tree. Stay on the same spot all evening."
+    "t": "Before dark, find north roughly. At sunset, face the place where the Sun is setting. Then turn a quarter turn to your right. You now face north, more or less. The Sun sets up to about 25 degrees north or south of true west, which is two and a half fists, so this is not exact. Look at the northern skyline and notice a few landmarks, such as a tank, a tower or a tree. Stay on the same spot all evening.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 124,
+     "items": [
+      [
+       "fill",
+       "M95 70a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+      ],
+      [
+       "cut",
+       "M92 70H34M42 64L34 70L42 76"
+      ],
+      [
+       "cut",
+       "M100 62V24M94 32L100 24L106 32"
+      ],
+      [
+       "red",
+       "M76 70A24 24 0 0 1 100 46"
+      ]
+     ],
+     "text": [
+      [
+       48,
+       90,
+       "west: Sun sets"
+      ],
+      [
+       100,
+       16,
+       "north"
+      ],
+      [
+       158,
+       38,
+       "quarter turn"
+      ],
+      [
+       158,
+       50,
+       "to the right"
+      ]
+     ]
+    }
    },
    {
     "t": "Make your page before it gets dark. Draw a wide box. Along the bottom, draw the northern skyline with the landmarks you noticed. Write the date and the time, and the words I face north. Leave the rest of the box empty for the stars.",
@@ -1753,7 +1904,17 @@
     }
    },
    {
-    "t": "You have found Dhruva. It is a star of middle brightness, with no bright star close to it. It is not one of the brightest stars. Draw it on your page and ring it. Its height above the northern skyline is about the same as your latitude. That is about one fist from Kochi, one fist and a bit from Chennai or Bengaluru, and about three fists from Delhi. A grown-up can check with a phone compass: the needle should point to within a fist of Dhruva. Haze can hide Dhruva near the skyline, so find a clear gap."
+    "t": "You have found Dhruva. It is a star of middle brightness, with no bright star close to it. It is not one of the brightest stars. Draw it on your page and ring it. Its height above the northern skyline is about the same as your latitude. That is about one fist from Kochi, one fist and a bit from Chennai or Bengaluru, and about three fists from Delhi. A grown-up can check with a phone compass: the needle should point to within a fist of Dhruva. Haze can hide Dhruva near the skyline, so find a clear gap.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "no bright star close to Dhruva",
+      "Kochi: about 1 fist high",
+      "Chennai, Bengaluru: 1 fist and a bit",
+      "Delhi: about 3 fists high"
+     ],
+     "wide": 1
+    }
    },
    {
     "t": "Mark north. Stand on your spot and use chalk to draw a long arrow on the floor, pointing straight at Dhruva. Write N at the tip. Now stand at the tail of the arrow and face N. Your right hand points east and your left hand points west. Behind you is south. Write E, W and S on the floor. Take a photo of the floor, so you can find north any time, even in daylight.",
@@ -2045,7 +2206,44 @@
   },
   "steps": [
    {
-    "t": "Get your paper ready. Cut three squares of white paper, each 10 centimetres by 10 centimetres. On each one, draw faint lines 2 centimetres apart, across and down, so that you have 25 small squares. This grid helps you put every star in the right place. The pictures that follow show the grid and the stars. One small square in the picture is one small square on your paper."
+    "t": "Get your paper ready. Cut three squares of white paper, each 10 centimetres by 10 centimetres. On each one, draw faint lines 2 centimetres apart, across and down, so that you have 25 small squares. This grid helps you put every star in the right place. The pictures that follow show the grid and the stars. One small square in the picture is one small square on your paper.",
+    "pic": {
+     "k": "draw",
+     "w": 215,
+     "h": 100,
+     "items": [
+      [
+       "paper",
+       "M0 0h100v100h-100Z"
+      ],
+      [
+       "thin",
+       "M20 0V100M40 0V100M60 0V100M80 0V100M0 20H100M0 40H100M0 60H100M0 80H100"
+      ]
+     ],
+     "text": [
+      [
+       160,
+       30,
+       "paper: 10 cm"
+      ],
+      [
+       160,
+       43,
+       "by 10 cm"
+      ],
+      [
+       160,
+       62,
+       "lines 2 cm apart"
+      ],
+      [
+       160,
+       75,
+       "25 small squares"
+      ]
+     ]
+    }
    },
    {
     "t": "Copy Mriga, the deer, which is the group the Greeks call Orion. Make a dot for each star in the same small square as in the picture. Make a big dot for a bright star and a small dot for a dim one. Join the dots with light lines. Write the name Mriga above the dots. Betelgeuse, the red star, is at the top left. Rigel, a blue-white star, is at the bottom right. The three stars in the middle are the belt.",
@@ -2413,7 +2611,68 @@
     "t": "Make the holes. Tape each paper square on a piece of dark card, the same size or bigger. Lay them on a folded towel. Push a pin straight through the middle of each dot, through the paper and the card. Use the pin tip for dim stars. For bright stars, press the pin in and wiggle it a little, to make a bigger hole. Keep the pin pointing away from your fingers, and ask a grown-up to be nearby. Then pull off the paper. The card now has holes."
    },
    {
-    "t": "Make them shine. Put a card over the glass of a torch and hold it on with a rubber band. In a dark room, point the torch at the ceiling or a wall, with the torch about 1 metre from it. The pattern shines as bright dots. Do the same with the other two cards. Write the name of each pattern on the back of its card."
+    "t": "Make them shine. Put a card over the glass of a torch and hold it on with a rubber band. In a dark room, point the torch at the ceiling or a wall, with the torch about 1 metre from it. The pattern shines as bright dots. Do the same with the other two cards. Write the name of each pattern on the back of its card.",
+    "pic": {
+     "k": "draw",
+     "w": 210,
+     "h": 98,
+     "items": [
+      [
+       "fill",
+       "M6 34h30v20h-30Z"
+      ],
+      [
+       "dark",
+       "M38 26h4v36h-4Z"
+      ],
+      [
+       "thin",
+       "M42 28L190 10M42 60L190 82"
+      ],
+      [
+       "thin",
+       "M190 8V84"
+      ],
+      [
+       "dark",
+       "M184.4 28a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+      ],
+      [
+       "dark",
+       "M184.4 44a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+      ],
+      [
+       "dark",
+       "M184.4 62a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+      ],
+      [
+       "dark",
+       "M180.4 52a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+      ]
+     ],
+     "text": [
+      [
+       20,
+       70,
+       "torch"
+      ],
+      [
+       50,
+       20,
+       "card + rubber band"
+      ],
+      [
+       115,
+       48,
+       "about 1 metre"
+      ],
+      [
+       190,
+       94,
+       "wall"
+      ]
+     ]
+    }
    },
    {
     "t": "Play a memory game. One person shines a card for three seconds, and then switches the torch off. The others say the name of the pattern, or draw it from memory. Then swap roles. Do it until you know all three cards."
@@ -2940,7 +3199,7 @@
  },
  {
   "id": "eclipse",
-  "name": "Make a solar and a lunar eclipse with a lamp and two balls",
+  "name": "Make solar and lunar eclipses with a lamp and balls",
   "level": 4,
   "idea": "An eclipse happens when the Sun, the Moon and the Earth line up, and the shadow of one falls on another. You can make both kinds on a table, and find out why they are rare.",
   "need": "a torch (or phone torch) that you can prop up, a tennis ball for the Earth, a marble for the Moon, a pencil with a little clay or tape to hold the marble, a dark room, a table, a coin, paper, a pencil",
@@ -3000,7 +3259,51 @@
   },
   "steps": [
    {
-    "t": "Set up in a dark room. Put the torch on one end of a table, pointing along the table, and switch it on. The torch is the Sun. Put the tennis ball on a small cup or a ring of paper at the other end of the table. It should be about 1 and a half metres from the torch, so that the torch shines on it. The tennis ball is the Earth. Do not look into the torch."
+    "t": "Set up in a dark room. Put the torch on one end of a table, pointing along the table, and switch it on. The torch is the Sun. Put the tennis ball on a small cup or a ring of paper at the other end of the table. It should be about 1 and a half metres from the torch, so that the torch shines on it. The tennis ball is the Earth. Do not look into the torch.",
+    "pic": {
+     "k": "draw",
+     "w": 210,
+     "h": 88,
+     "items": [
+      [
+       "thin",
+       "M0 62H210"
+      ],
+      [
+       "fill",
+       "M26 52a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+      ],
+      [
+       "paper",
+       "M148 48a12 12 0 1 0 24 0a12 12 0 1 0 -24 0"
+      ],
+      [
+       "thin",
+       "M42 48L148 42M42 56L148 56"
+      ],
+      [
+       "thin",
+       "M34 70H160M34 66V74M160 66V74"
+      ]
+     ],
+     "text": [
+      [
+       34,
+       36,
+       "torch: Sun"
+      ],
+      [
+       160,
+       26,
+       "tennis ball: Earth"
+      ],
+      [
+       97,
+       84,
+       "about 1 and a half metres"
+      ]
+     ]
+    }
    },
    {
     "t": "Make a solar eclipse. Fix the marble on the pencil with a little clay. Hold it between the torch and the Earth ball, about 15 centimetres in front of the ball. It must be exactly on the line from the torch to the ball. Move it a little until its shadow lands on the ball. Look for a small dark spot on the tennis ball, about as wide as the marble. A person standing in that spot on the real Earth would see the Sun covered by the Moon: a solar eclipse. Mark the spot with a pencil dot.",
@@ -3127,7 +3430,17 @@
     }
    },
    {
-    "t": "Test the sizes. Hold a coin at arm's length with one eye shut, and cover a far-off light, such as a street light or the torch across the room. A small near thing can cover a big far thing. In the sky, the Sun is about 400 times wider than the Moon, and about 400 times farther away. So the Moon covers the Sun almost exactly. The Moon and the Sun both look about half a degree wide. That is a lucky chance, and it will not last for ever, because the Moon is slowly moving away from the Earth."
+    "t": "Test the sizes. Hold a coin at arm's length with one eye shut, and cover a far-off light, such as a street light or the torch across the room. A small near thing can cover a big far thing. In the sky, the Sun is about 400 times wider than the Moon, and about 400 times farther away. So the Moon covers the Sun almost exactly. The Moon and the Sun both look about half a degree wide. That is a lucky chance, and it will not last for ever, because the Moon is slowly moving away from the Earth.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "coin at arm's length, one eye shut",
+      "Sun: about 400 times wider than Moon",
+      "Sun: about 400 times farther away",
+      "so both look about half a degree wide"
+     ],
+     "wide": 1
+    }
    },
    {
     "t": "Now the puzzle. The Moon goes round the Earth every month, so why is there no eclipse every month? Hold the marble, and take it once round the Earth ball in a flat circle level with the torch. Every lap it would pass through the torch's line twice, giving two eclipses a lap. That does not happen. Now take it round again, but tilt the circle. Let one side go about 3 centimetres above the line, and the other side 3 centimetres below it. Count how many times the marble touches the line from torch to ball on each lap.",

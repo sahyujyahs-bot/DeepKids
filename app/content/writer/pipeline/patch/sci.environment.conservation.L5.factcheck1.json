@@ -1,0 +1,54 @@
+{
+ "unit": "sci.environment.conservation.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "quiz.13.why",
+   "value": "A hurt wild animal is best helped by trained people. Never touch, feed or keep a wild animal. Almost all of them may not be kept by law."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "Every phone, bus, cooking pot and solar panel is made of mined metal. India has large stores of iron ore, coal and bauxite, the ore of aluminium. Many of them lie under forested hills where Adivasi communities live. The Niyamgiri hills of Odisha hold bauxite. They are also the home of the Dongria Kondh people, who hold the hills sacred. A company planned to mine there. In 2013 the Supreme Court asked the village assemblies to decide. All twelve assemblies that were consulted said no, and the mine did not go ahead. In Karnataka, the Supreme Court allowed mining in the Kudremukh national park only until the end of 2005, and the mine then closed. Many workers and their town lost their living."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.examples.1",
+   "value": "The great Indian bustard lives only in open dry grassland in western India. A survey by the Wildlife Institute of India found about 130 birds, give or take 21."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "Some of the hardest cases set one kind of care for nature against another. The great Indian bustard is a tall, heavy bird of the open grasslands of Rajasthan and Gujarat. The same open land is among the best in India for solar and wind power, which the country needs in place of coal. Power lines now cross the grassland. Bustards have eyes on the sides of their heads and see poorly straight ahead while flying. They strike the wires and die. In 2021 the Supreme Court ordered many lines to be put underground. Power companies said this would cost too much and slow clean energy. In 2024 the court changed its order and asked experts to find a balance. In December 2025 it gave a narrower final order for a priority area, with some lines to go underground and others to be moved."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.0",
+   "value": "All of the world's wild Asiatic lions, 891 in the 2025 count, live in and around the Gir forest of Gujarat. In 2013 the Supreme Court ordered that some be moved to a second home, and the move has long been delayed."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "Heritage also grows in fields. Indian farmers bred tens of thousands of kinds of rice: for flood, for drought, for salty soil, for scent. In the 1960s new high-yielding varieties spread fast, grain harvests rose steeply, and the country stopped depending on food from abroad. Most of the old kinds stopped being grown. The rice scientist R. H. Richharia collected thousands of them in central India and argued that they should be improved, not replaced. Today the ecologist Debal Deb keeps hundreds of old rice kinds growing each year on a small farm in Odisha. Vandana Shiva founded Navdanya, a network of seed savers, in 1987. Her wider claims about modern farming are disputed."
+  },
+  {
+   "op": "set",
+   "path": "sources.science.9",
+   "value": "Supreme Court of India, orders in the Niyamgiri case (2013), the Kudremukh case (2002 to 2006) and the great Indian bustard case (2021, 2024 and 2025)."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Nilgiri grasslands more than 20,000 years old, from peat bog studies (not found in a source check).",
+    "Hilsa almost vanishing above the Farakka barrage after 1975.",
+    "The Tirukkural chapter on rain and the Bishnoi twenty-nine rules of about 1485 CE, as paraphrases: a reader of those texts to confirm."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep part only, written on paper and never tried at home. Main investigation, The Biscuit Mine: one biscuit with visible chips or fruit pieces for each miner (a chocolate-chip biscuit, or a slice of fruit bun with tutti-frutti), a toothpick, a sheet of squared paper and a pencil. The child traces the biscuit's outline, guesses how many chips there are, then mines for ten minutes, placing each chip in a row and noting the minute. Afterwards the child tries to restore the land by pushing all the crumbs back inside the outline and then tries to lift it as one piece. Expected pattern: the first chips come out quickly from the surface, later chips take longer and break more biscuit, and the crumb heap fills the outline but cannot be lifted whole. Three biscuits, or three miners, because one biscuit can be unusual. Weakness: this is a well-known classroom activity, and a biscuit is not rock or forest, so the steps must say what the model shows and what it does not. A dry, crumbly biscuit works. A soft cake does not. Backup: a thick disc of stiff atta dough with fifteen raisins pressed inside, dried for two hours. An adult supervises the toothpick. Mined food that has touched the table is not eaten. The routine helper must not reuse Beans in the Jar, the Borewell in a Tub, the Kitchen Seed Bank, Fingerprints and Stripes, the Shrinking Forest Test, the Coin Years Test, the Bread Forest, the Village Meeting, the Tilted Tray Rain Test, Hold the Hill, the Pond Council game or How Many Tigers Can a Forest Feed, which other lessons already have. No activity sends a child into a forest or near wild animals. Fact check pass 1, 13 Dec 2026: 10 items checked. Fine 5 (tiger estimates and 58 reserves, 15 lakh package, Soliga rights of 2011, Niyamgiri twelve assemblies, Costanza 1997). Corrected 3 (Kudremukh wording, bustard count and court orders, lions 891). Softened 1 (Richharia and Deb figures). Still unverified 1 (Nilgiri grassland age)."
+  }
+ ]
+}

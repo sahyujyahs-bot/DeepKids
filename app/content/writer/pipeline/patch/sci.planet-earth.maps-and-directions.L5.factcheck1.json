@@ -1,0 +1,113 @@
+{
+ "unit": "sci.planet-earth.maps-and-directions.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "A perfect flat copy of the globe would show every triangle with the same angles and sides. You have just seen that it cannot. In the 1770s the mathematician Leonhard Euler proved that no flat map of a ball can be perfect, because it cannot keep every distance in the right proportion. In 1827 Carl Friedrich Gauss proved a wider rule about every curved surface. So a mapmaker does not ask how to avoid error. She asks which error to accept. There are hundreds of projections, and each is one answer. A map is a way of describing where things are in space. Science has no final definition of what space is, and a map does not need one."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For many centuries mapmakers believed that a perfect flat map of the world was possible, if only the drawing were done with enough care. It was a fair belief. Maps of a town or a district came out right, so it seemed that a map of the world should too. Sailors were the first to feel the trouble. Lines of steady compass direction would not stay straight on their charts. In 1569 Gerardus Mercator made a map that fixed the compass lines by stretching the north and south. He knew it spoiled the sizes. In 1599 the English mathematician Edward Wright worked out the exact rule for the stretching. Mapmakers kept inventing new projections, each curing one fault and causing another. In the 1770s Leonhard Euler proved that the search could never succeed, because a flat sheet cannot keep all the distances of a ball. In 1827 Carl Friedrich Gauss showed why, with a rule that holds for every curved surface. In 1859 Nicolas Tissot gave mapmakers a way to draw the error of any map, using small circles. After that the question changed from 'how do we remove the error?' to 'which error shall we choose?'"
+  },
+  {
+   "op": "set",
+   "path": "roots.science.0.text",
+   "value": "No flat map of a ball can keep all distances true. Leonhard Euler proved this in the 1770s, and Carl Friedrich Gauss gave the general rule in 1827."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.2",
+   "value": "In 2025 the African Union backed the Correct the Map campaign, which asks governments, schools and organisations to use the Equal Earth map in place of the Mercator map."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "The triangles reached the Himalaya, and surveyors measured angles to far snow peaks from the plains, more than 150 kilometres away. The sums were long. Air bends light, and the Earth curves, and both had to be corrected by hand. Radhanath Sikdar of Calcutta was the Survey's Chief Computer, a person who computes. A well-known account says that in 1852 he was the first to work out that Peak XV was the highest. In 1856 the Surveyor General, Andrew Waugh, announced a height of 29,002 feet and proposed naming the peak after George Everest, who had retired. Tibetans already called the mountain Chomolungma. In 2020 Nepal and China measured it together as 8,848.86 metres."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.0",
+   "value": "The Survey's own table gives six heights from six stations on the plains, from 28,990 to 29,026 feet, and their mean is about 29,002 feet. A popular story says the answer was exactly 29,000 and that Waugh added two feet, but the tables show no such step and historians doubt it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.0.explanation",
+   "value": "Sikdar was the Survey's finest mathematician, and George Everest himself praised his skill. As Chief Computer in Calcutta he checked the field figures and worked out how to correct for the bending of light in air. A later edition of the Survey's manual is reported to have dropped his name from chapters he had written, and a newspaper of the time, the Friend of India, protested."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.1.explanation",
+   "value": "Mason wrote in 1955 that the story of Sikdar rushing in with the news had no foundation, and that the result was a joint effort of observers in the field and computers in the office. Other historians add that the first heights were worked out at the Survey's office in Dehra Dun, while Sikdar was in Calcutta. On this view the result belonged to a team."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "In the 1860s Tibet was closed to the Survey's officers. So the Survey trained people of the Himalayan border to map it in disguise. Nain Singh Rawat was a schoolteacher from Milam in Kumaon. The Survey trained him to walk so that 2,000 of his paces made one mile, on any slope. He counted paces on a string of 100 beads, moving one bead at every hundredth step. In 1865 and 1866 he walked about 2,000 kilometres to Lhasa and back, and fixed the position of the city for the first time. The Class 3 lesson on maps tells of his pacing. Here the question is a different one: whose map was this?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "In the 1860s Tibet was closed to the Survey's officers. So the Survey trained people of the Himalayan border to map it in disguise. Nain Singh Rawat was a schoolteacher from Milam in Kumaon. The Survey trained him to walk so that 2,000 of his paces made one mile, on any slope. He counted paces on a string of 100 beads, moving one bead at every hundredth step. In 1865 and 1866 he walked about 1,200 miles, nearly 2,000 kilometres, from Kathmandu to Lhasa and back to India, and fixed the position of the city for the first time. The Class 3 lesson on maps tells of his pacing. Here the question is a different one: whose map was this?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.2",
+   "value": "In 1877 the Royal Geographical Society in London gave him its Patron's Medal."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.perspectives.1.explanation",
+   "value": "A man who enters a closed country in disguise and maps its roads for a foreign power is a spy. Tibetans who helped such travellers could be punished severely."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "People crossed oceans long before paper charts. In 1025 CE the fleet of the Chola king Rajendra crossed the Bay of Bengal to Southeast Asia. No Chola sea chart is known today, so historians think the pilots carried the routes in memory, timed to the monsoon winds. Arab pilots such as Ibn Majid, in the 1400s CE, wrote pilot books with star positions and coast views. Sailors of the Arabian Sea and the Indian Ocean, Arab and Indian, measured the height of the Pole Star with a kamal. This is a small wooden card on a knotted string, held out at arm's length. In the Marshall Islands of the Pacific, navigators tied sticks and shells into charts of the ocean swells. They studied the chart on land and left it at home."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.who",
+   "value": "Researchers of spatial memory, such as teams in London in 2000 and in Montreal in 2020"
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.for",
+   "value": "In some studies, people who used turn-by-turn directions the most did worse at remembering routes. A Canadian study followed 13 drivers for three years and found a steeper drop in those who used GPS more. An earlier study found that London taxi drivers who knew the city's streets had a larger back part of the hippocampus. This is a part of the brain."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.against",
+   "value": "The studies are small, and most compare groups at one moment, which cannot show which came first. Nobody has followed a large group for many years."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.1.why_open",
+   "value": "A few small studies point that way, but nobody has followed a large group of people over many years."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.perspectives.1.explanation",
+   "value": "Psychologists who study how people read maps have suggested that 'up' on a page can feel like 'better'. The evidence is thin and the result is not settled, so 'top' may not be a harmless choice."
+  },
+  {
+   "op": "set",
+   "path": "sources.science.8",
+   "value": "Reports of the 2022 bar-tailed godwit flight from Alaska to Tasmania, tracked with a satellite tag by the US Geological Survey and partners."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The Udana story of the blind men and the elephant, and the Tao Te Ching chapter 1 line, as paraphrases: a reader of those texts to confirm.",
+    "Seabed 2030: about a quarter of the sea floor mapped in detail by 2024."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep part only, written on paper and never tried at home. Main investigation, The Three Right Angles Test: a smooth ball about the size of a large orange or bigger (a plastic ball is best), three rubber bands or a thread and tape, a sketch pen, and a sheet of paper. One rubber band round the middle is the equator. A second band runs through the top and bottom. A third runs through the top and bottom a quarter turn away. The child checks each of the three corners of one triangle with the corner of a sheet of paper. All three should fit a right angle. Then the child draws any triangle on paper, tears off the corners and lays them together, which should make a straight line. A second part traces a coin three times on the ball, at the middle, halfway up and near the top, and compares with what a printed Mercator map does to circles. Weakness: bands slip on a smooth ball and a small orange is too small to judge corners, so the steps must say to tape the bands and use the largest ball in the home. Backup: a round steel pot turned upside down, with thread and tape. Nothing here is unsafe. The routine helper must not reuse the orange peel, the vote on the zero line, the three distances, the Pole Star fist or the floating needle, which other lessons already have. Fact check pass 1, 13 Dec 2026: 10 items checked. Fine 4 (Lambton baseline, African Union 2025, godwit flight, Mercator stretch by sum). Corrected 3 (the two-feet story is not supported by the Survey tables; Sikdar and Mason views; Nain Singh details). Softened 2 (Euler date, map-reading studies). Removed 1 (Kutch pothi and Lakshadweep kamal, now stated for the Arabian Sea and Indian Ocean)."
+  }
+ ]
+}

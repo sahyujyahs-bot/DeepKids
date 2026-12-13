@@ -1,0 +1,7 @@
+{"unit": "sci.environment.conservation.L5", "ops": [
+{"op": "set", "path": "videos.0", "value": {"title": "Camera Traps \"Capture\" Elusive Tigers", "channel": "National Geographic", "mins": 4, "youtube": "vDYVCVgSANg", "why": "To see how camera traps photograph tigers, which is one way scientists count them."}},
+{"op": "set", "path": "videos.1", "value": {"title": "Honey from the Forest: How the Soliga Community Is Protecting BR Hills", "channel": "ATREE USA", "mins": 4, "youtube": "VBsEfQcLVfU", "why": "To hear how the Soliga people look after the forest they live in."}},
+{"op": "set", "path": "videos.2", "value": {"title": "Nilgiris revival: How grasslands & shola forests are making a comeback", "channel": "The Hindu", "mins": 7, "youtube": "oTylHXQJGvE", "why": "To see why the grasslands of the Nilgiri hills are natural and worth keeping."}}
+],
+"dropped": [{"point": "Tiger census with camera traps, India (slot 1 alternative)", "why": "Chose the National Geographic clip; the Indian census video found was a TV survival special and not a clear match."}],
+"leftover": []}

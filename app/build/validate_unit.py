@@ -418,7 +418,7 @@ def check(path):
     longq = [x for x in qs if nw(x.get("p") or x.get("q")) > 22]
     longo = [x for x in qs if any(nw(o) > 12 for o in (x.get("opts") or x.get("options") or []))]
     if longq or longo: W.append(f"questions that are not plain (WRITING.md rule 30): {len(longq)} over 22 words, {len(longo)} with an answer option over 12 words. E.g. {str((longq or longo)[0].get('p') or (longq or longo)[0].get('q'))[:70]}")
-    if len(u["videos"]) != 3: W.append(f"videos: {len(u['videos'])} found, 3 wanted")
+    if not u["videos"]: W.append("videos: none found; add every video that fits the unit, Khan Academy videos included")
     for v in u["videos"]:
         if v.get("status") == "find-id": W.append(f"video id still to find: {v.get('title')}")
         elif not re.match(r'^[\w-]{11}$', v.get("youtube", "")): P(f"video needs an 11-character YouTube id: {v.get('title')}")

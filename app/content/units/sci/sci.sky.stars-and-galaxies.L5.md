@@ -825,12 +825,12 @@ Akhila looked at the band for a long time. She was thinking of the baby stars in
 
 ## Jokes
 - How much does a teaspoon of neutron star weigh? *About a billion tonnes. Please do not stir your chai with it.*
-- Why is all news from Proxima Centauri old news? *The light carrying it needs 4.24 years to reach us.*
+- Why did the star always get good marks? *It was bright and it shone at everything.*
 - Why is a spiral galaxy like a dosa? *Both are flat and round, and the best part is in the middle.*
 - Why did the astronomer give up counting the Milky Way's stars one by one? *At one star each second it would take about 3,200 years, and the tea would go cold.*
 - When should you send invitations to the party where the Milky Way meets Andromeda? *Early. It may be in 4 billion years, or it may never happen.*
 - What did the astronomer say about the old photograph of an exploding star? *'That was a blast from the past.'*
-- Why does an astronomer bring a very long book to watch a red dwarf? *It may take trillions of years to get to the end.*
+- Why is a red dwarf like the tortoise in the story? *Slow and steady, it outlasts the big stars.*
 - Why is a traffic jam like a spiral arm? *The cars keep changing, but the jam stays in the same place.*
 - Which sweet is also a galaxy? *The Milky Way. The real one has about 100 billion stars and no wrapper.*
 

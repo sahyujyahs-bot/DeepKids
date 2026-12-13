@@ -683,14 +683,14 @@ The mynah took off over the canteen roof. Ilakkiya wondered which of her three g
 - Why might a scientist say 'she acts in a steady way' about a bird, and avoid saying what she feels?
 
 ## Jokes
-- Why is the same joke less funny the third time? *Because by the third time you have got used to it.*
+- Why did the newly hatched chick skip school? *She was born knowing how to peck.*
 - Why do scientists ask four questions about a kitten's pounce? *Because one question can't catch a kitten.*
 - Why did the baby not need a lesson to grip a finger? *She was born with a good hold on things.*
 - What is the quietest thing in your house? *The fridge hum. You stopped hearing it years ago.*
-- Why did the scientist tie a knot in the wristband? *To give her skin some news.*
+- What does a cat do when the pressure cooker whistles for the hundredth time? *Yawns. Cats get used to everything.*
 - Why can't you ask which ingredient made the dosa batter rise? *Because they all rose to the occasion.*
-- What do you call a canteen shutter that crows always wait for? *A breakfast bell that nobody bought.*
-- Why did the bird scientist sit so far from the bird? *The best seat for watching is the one that changes nothing.*
+- Why does a rooster never oversleep? *He was born with an alarm clock.*
+- Who taught the spider to spin a web? *Nobody. She was born a web designer.*
 
 ## Connected maths
 - A field is 10 metres long and 6 wide. A second field is the same length but 3 metres wide. How many times bigger is the first field's area? **2 times**. 10 × 6 = 60 and 10 × 3 = 30. 60 ÷ 30 = 2. Doubling one side doubles the area. (queues `math.geometry.area.L5`)

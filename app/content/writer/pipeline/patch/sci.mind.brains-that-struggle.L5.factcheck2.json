@@ -1,0 +1,4 @@
+{"unit":"sci.mind.brains-that-struggle.L5","ops":[
+{"op":"set","path":"playtest.verify","value":["The Charaka Samhita's chapter on illnesses of the mind (needs a reader of the text; no verse numbers given)."]},
+{"op":"append_text","path":"playtest.note","text":" Second fact check (13 Dec 2026): 4 confirmed (kampavata as a later Ayurvedic name for a shaking illness, SCARF 1984, The Banyan 1993, Action for Autism 1991), 0 corrected, 0 softened, 1 left for a reader of the Charaka text."}
+]}

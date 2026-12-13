@@ -1,0 +1,45 @@
+{
+ "unit": "sci.frontiers.medicine-of-tomorrow.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "experiments.0.flow.5.parent",
+   "value": "By calculation, about 8 in 10 small trials miss the white bean, and about 1 in 8 large trials misses the white bean too. These are expected patterns, not promises, and your results will vary. The model cannot show that real trials need a comparison group, careful follow-up for years, and people who are asked and free to say no. Real harms are not spread as evenly as beans."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.11.p",
+   "value": "Sketch how meeting a 1-in-50 harm grows more likely. Mark 18 out of 100 at 10 volunteers and 95 out of 100 at 150."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.12.p",
+   "value": "Rule of three: a harm of 1 out of N needs 3 × N volunteers. How many for 1 out of 150?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.12.why",
+   "value": "3 × 150 = 450. Three times N volunteers give about a 95 out of 100 chance of meeting a harm of 1 out of N. At only 150 volunteers the chance is about 63 out of 100, which is why three times N is needed."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.examples.0",
+   "value": "Methotrexate came from Yellapragada Subbarow's team. It was among the first chemotherapy medicines. Leukaemia is a cancer of the blood. In 1947 and 1948 the doctor Sidney Farber used a close relative of methotrexate. It brought short recoveries to children with leukaemia."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.1.do",
+   "value": "Play four rounds. In each round, add one new square beside each calm cell who gets a slip. Then double the separate cell: add as many squares as she has. After each round, count the squares in each group. Then take away two calm cells, to show that a body also loses cells every day."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.0.do",
+   "value": "Cut two strips of card, a thigh and a shin, about 30 centimetres long. Fold each in half along its length so that it stays stiff. Join the shin to the thigh with one paper fastener, to make a single hinge. Tape a card square about 8 centimetres wide under the foot end of the shin, as a base."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.0.explanation",
+   "value": "They sorted healthy volunteers by prakriti. They reported differences between the groups in blood measures and in which genes were active. They see this as a bridge between Ayurveda and modern biology."
+  }
+ ]
+}

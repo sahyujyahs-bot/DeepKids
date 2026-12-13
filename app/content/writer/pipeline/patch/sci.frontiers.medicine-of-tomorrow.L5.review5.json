@@ -1,0 +1,200 @@
+{
+ "unit": "sci.frontiers.medicine-of-tomorrow.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "quiz.0.opts",
+   "value": [
+    "A gene test can be used only once in a lifetime",
+    "Genes do not affect medicines at all",
+    "The gene versions common here may be missing from the test",
+    "Tests only work on people over fifty"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.0.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.1.opts",
+   "value": [
+    "A cancer cell",
+    "A stem cell in a bone marrow transplant",
+    "A virus carrying a gene",
+    "A T cell hunting germs"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.1.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.2.opts",
+   "value": [
+    "It is a stronger kind of chemotherapy",
+    "Hair roots never divide, so no medicine reaches them",
+    "It is taken by mouth, so it cannot reach hair",
+    "It acts on a protein that hair roots do not depend on"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.2.a",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.opts",
+   "value": [
+    "The carrier will work better, because the body knows it",
+    "Their defences may destroy the carrier, so another route may be needed",
+    "It means they already have the working gene",
+    "Their genes will change to match the virus"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.opts",
+   "value": [
+    "Yes, after about a year",
+    "Yes, every cell passes it on",
+    "Yes, but only to daughters",
+    "No, only the treated body cells changed"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.a",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.opts",
+   "value": [
+    "The message breaks down in days, so the cells stop making the protein",
+    "The message is stored in the liver for ever",
+    "The message makes the wrong protein",
+    "The message cannot enter any cell"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.opts",
+   "value": [
+    "Skin cells are always cancer cells",
+    "Stem cells can be used only once",
+    "Cells grown in a dish can pick up DNA changes",
+    "Each batch must be the same colour"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.opts",
+   "value": [
+    "Hide it so people stay hopeful",
+    "Pause, find out why, and build safer methods",
+    "Give the treatment to more people at once",
+    "Stop all medical research for ever"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.opts",
+   "value": [
+    "That no harm will ever appear",
+    "That the harm will appear in everyone",
+    "What happened in six months, and nothing yet about later harms",
+    "That the treatment is useless"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.opts",
+   "value": [
+    "Only the three people did any work",
+    "A prize is always shared by everyone",
+    "Credit always goes to the right people",
+    "Credit can be unfair, because a prize names a few of many"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.a",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.opts",
+   "value": [
+    "It rises, because there are more sellers",
+    "It usually falls, so more patients can afford the medicine",
+    "The medicine stops working",
+    "Each patient must pay the first maker"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.opts",
+   "value": [
+    "Keep the medicine, ask the four questions, and talk to a trusted grown-up",
+    "Stop the medicine for a week",
+    "Share the video with everyone",
+    "Try the powder in a small amount"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.13.opts",
+   "value": [
+    "Search for a home remedy",
+    "Wait to see if they wake",
+    "Call 112, then tell a trusted grown-up",
+    "Give them a medicine you find"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.13.a",
+   "value": 2
+  }
+ ]
+}

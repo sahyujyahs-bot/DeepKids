@@ -740,7 +740,7 @@ Nobody answered. The rain began again, and every thread of the web filled with d
 - Why do engineers like cockroaches? *They always keep three feet on the ground.*
 - What do you call a six-legged robot with no bugs? *A rare find.*
 - What is the best subject to study before you build a robot fish? *Current affairs.*
-- What do you call a four-legged stool on a bumpy floor? *A rocking stool, until someone folds a paper under one leg.*
+- Why was the six-legged robot never wobbly? *It always had a leg to stand on.*
 - What is the difference between a spider and a cockroach? *One is on the web, and the other is on the run.*
 - What do you call a clay cube that has grown twice as long on every side? *Eight times heavier.*
 

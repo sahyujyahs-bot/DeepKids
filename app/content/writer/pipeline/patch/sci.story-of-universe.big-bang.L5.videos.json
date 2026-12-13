@@ -1,0 +1,27 @@
+{
+ "unit": "sci.story-of-universe.big-bang.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Hubble Constant: An Expanding Universe",
+    "channel": "NASA Goddard",
+    "mins": 3,
+    "youtube": "G03N5_13Os0",
+    "why": "To see why distant galaxies are moving away from us and how the expansion of the universe was found."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Cosmic Microwave Background Explained",
+    "channel": "PBS Space Time",
+    "mins": 7,
+    "youtube": "3tCMd1ytvWg",
+    "why": "To see the faint leftover glow from the early universe and why it looks the same in every direction."
+   }
+  }
+ ]
+}
