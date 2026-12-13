@@ -383,8 +383,15 @@ const { chromium } = require("playwright");
   check("Later puts the card away", await p.evaluate(() => !document.querySelector('[data-act="fready"]')), "");
   await p.evaluate(() => ACT.tsearch({ dataset: { q: "magnet" } }));
   await p.waitForTimeout(400);
-  await p.fill("#tq", "volcano");
-  await p.click('[data-act="tfind"]');
+  await p.click('[data-act="ffind"]');
+  await p.waitForTimeout(300);
+  check(
+    "Clear in the library empties the search and shows the browse list",
+    await p.evaluate(() => !document.getElementById("fq").value && !document.querySelector(".findrow")),
+    "",
+  );
+  await p.fill("#fq", "volcano");
+  await p.click('[data-act="ffind"]');
   await p.waitForTimeout(400);
   check(
     "the library search has the same three buttons",

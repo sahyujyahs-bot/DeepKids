@@ -171,7 +171,7 @@ function webAnswer(q) {
         () => (A[k] = []),
       )
       .then(() => {
-        if ((ui.fq || ui.libq || "").trim().toLowerCase() === k) render();
+        if ((ui.fq || "").trim().toLowerCase() === k) render();
       });
   }
   const R = A[k];

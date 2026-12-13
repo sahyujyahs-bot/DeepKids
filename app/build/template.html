@@ -7036,7 +7036,9 @@ header.top #backTop {
 }
 .fxpage {
   height: 100%;
+  overflow-x: hidden; /* a unit never pans sideways, whatever is inside it */
   overflow-y: auto;
+  overflow-wrap: break-word;
   overscroll-behavior: contain;
   padding-bottom: 200px;
   background: var(--bg);
@@ -7181,6 +7183,15 @@ header.top #backTop {
   min-width: 0;
   max-width: 760px;
   margin: 0 auto;
+}
+.fxcol > * {
+  min-width: 0;
+}
+.fxpage img,
+.fxpage svg,
+.fxpage video,
+.fxpage canvas {
+  max-width: 100%;
 }
 .fxcol > .fxbar + .fxsm {
   margin: -6px 0 0;
@@ -20511,18 +20522,12 @@ function readyCard() {
     .join("");
 }
 function topicsTab() {
-  const q = ui.libq || "",
-    hits = topicHits(q),
-    gen = SHARED.topics
-      .slice()
-      .sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0))
-      .slice(0, 8);
-  let h = `<section class="sec"><div class="card"><div class="row nowrap"><input class="inp" id="tq" placeholder="Search any topic: volcanoes, fractions, Akbar…" value="${esc(q)}" maxlength="80"><button class="btn sm" data-act="tfind">Search</button></div>
-    <p class="xs muted">${q ? `${hits.length} found in the syllabuses and DeepKids topics.` : "Search, or browse every chapter of every board below."}</p></div>`;
-  if (q) {
-    h += matchPanel(q) + `</section>`;
-    return h;
-  }
+  if ((ui.fq || "").trim()) return findBar();
+  const gen = SHARED.topics
+    .slice()
+    .sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0))
+    .slice(0, 8);
+  let h = findBar() + `<section class="sec">`;
   const track = ui.btrack || (onDkTrack() ? "dk" : "board"),
     trackSeg = `<div class="pick t"><span class="pickl">Track</span><div class="seg">${[
       ["dk", "DeepKids track"],
@@ -20943,15 +20948,8 @@ Object.assign(ACT, {
     toast("Plan chosen");
     commit();
   },
-  tfind(b, e, a, k) {
-    ui.libq = document.getElementById("tq")?.value || "";
-    sfx("tap");
-    render();
-    noteGap(ui.libq);
-    searchInterest(ui.libq);
-  },
   tsearch(b, e, a, k) {
-    ui.libq = b.dataset.q;
+    ui.fq = b.dataset.q;
     ui.lt = "topics";
     tab = "library";
     if (sheet.open) sheet.close();
@@ -21463,7 +21461,7 @@ function webAnswer(q) {
         () => (A[k] = []),
       )
       .then(() => {
-        if ((ui.fq || ui.libq || "").trim().toLowerCase() === k) render();
+        if ((ui.fq || "").trim().toLowerCase() === k) render();
       });
   }
   const R = A[k];
@@ -34389,18 +34387,14 @@ document.addEventListener(
 document.addEventListener(
   "click",
   (e) => {
-    const b = e.target.closest('[data-act="tfind"],[data-act="invnew"]');
+    const b = e.target.closest('[data-act="invnew"]');
     if (!b) return;
-    const id = b.dataset.act === "tfind" ? "tq" : "invName",
-      v = (document.getElementById(id)?.value || "").trim();
-    if (!v) {
+    if (!(document.getElementById("invName")?.value || "").trim()) {
       e.preventDefault();
       e.stopPropagation();
       sfx("no");
-      toast(
-        b.dataset.act === "tfind" ? "Type a topic to search for, like volcanoes" : "Type the name of the thing first",
-      );
-      document.getElementById(id)?.focus();
+      toast("Type the name of the thing first");
+      document.getElementById("invName")?.focus();
     }
   },
   true,

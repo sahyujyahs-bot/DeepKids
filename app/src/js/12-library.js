@@ -1048,18 +1048,12 @@ function readyCard() {
     .join("");
 }
 function topicsTab() {
-  const q = ui.libq || "",
-    hits = topicHits(q),
-    gen = SHARED.topics
-      .slice()
-      .sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0))
-      .slice(0, 8);
-  let h = `<section class="sec"><div class="card"><div class="row nowrap"><input class="inp" id="tq" placeholder="Search any topic: volcanoes, fractions, Akbar…" value="${esc(q)}" maxlength="80"><button class="btn sm" data-act="tfind">Search</button></div>
-    <p class="xs muted">${q ? `${hits.length} found in the syllabuses and DeepKids topics.` : "Search, or browse every chapter of every board below."}</p></div>`;
-  if (q) {
-    h += matchPanel(q) + `</section>`;
-    return h;
-  }
+  if ((ui.fq || "").trim()) return findBar();
+  const gen = SHARED.topics
+    .slice()
+    .sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0))
+    .slice(0, 8);
+  let h = findBar() + `<section class="sec">`;
   const track = ui.btrack || (onDkTrack() ? "dk" : "board"),
     trackSeg = `<div class="pick t"><span class="pickl">Track</span><div class="seg">${[
       ["dk", "DeepKids track"],
@@ -1480,15 +1474,8 @@ Object.assign(ACT, {
     toast("Plan chosen");
     commit();
   },
-  tfind(b, e, a, k) {
-    ui.libq = document.getElementById("tq")?.value || "";
-    sfx("tap");
-    render();
-    noteGap(ui.libq);
-    searchInterest(ui.libq);
-  },
   tsearch(b, e, a, k) {
-    ui.libq = b.dataset.q;
+    ui.fq = b.dataset.q;
     ui.lt = "topics";
     tab = "library";
     if (sheet.open) sheet.close();

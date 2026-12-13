@@ -982,18 +982,14 @@ document.addEventListener(
 document.addEventListener(
   "click",
   (e) => {
-    const b = e.target.closest('[data-act="tfind"],[data-act="invnew"]');
+    const b = e.target.closest('[data-act="invnew"]');
     if (!b) return;
-    const id = b.dataset.act === "tfind" ? "tq" : "invName",
-      v = (document.getElementById(id)?.value || "").trim();
-    if (!v) {
+    if (!(document.getElementById("invName")?.value || "").trim()) {
       e.preventDefault();
       e.stopPropagation();
       sfx("no");
-      toast(
-        b.dataset.act === "tfind" ? "Type a topic to search for, like volcanoes" : "Type the name of the thing first",
-      );
-      document.getElementById(id)?.focus();
+      toast("Type the name of the thing first");
+      document.getElementById("invName")?.focus();
     }
   },
   true,
