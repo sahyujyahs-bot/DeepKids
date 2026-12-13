@@ -661,8 +661,8 @@
   {
    "term": "Reaction",
    "meaning": "A change in which atoms in some substances are rearranged to make new substances.",
-   "example": "Iron, oxygen and water making rust: 4Fe + 3O₂ → 2Fe₂O₃.",
-   "art": "A simple drawing for the card 'Reaction': iron, oxygen and water making rust: 4Fe + 3O₂ → 2Fe₂O₃."
+   "example": "Baking soda fizzing in vinegar is a reaction.",
+   "art": "A simple drawing for the card 'Reaction': baking soda fizzing in vinegar is a reaction."
   },
   {
    "term": "Substance",
@@ -684,21 +684,21 @@
   },
   {
    "term": "Chemical equation",
-   "meaning": "A line that shows what goes into a reaction and what comes out, with an arrow that means 'changes into'. The same number of each atom is on both sides.",
-   "example": "2H₂ + O₂ → 2H₂O shows hydrogen and oxygen making water.",
-   "art": "A simple drawing for the card 'Chemical equation': 2H₂ + O₂ → 2H₂O shows hydrogen and oxygen making water."
+   "meaning": "A line that shows what goes into a reaction and what comes out, with an arrow that means 'changes into'.",
+   "example": "Iron + oxygen → iron oxide, or 4Fe + 3O₂ → 2Fe₂O₃, is an equation for rusting.",
+   "art": "A simple drawing for the card 'Chemical equation': iron + oxygen → iron oxide, or 4Fe + 3O₂ → 2Fe₂O₃, is an equation for rusting."
   },
   {
    "term": "Combination reaction",
    "meaning": "A reaction in which two or more substances join to make one new substance.",
-   "example": "C + O₂ → CO₂, charcoal joining oxygen.",
-   "art": "A simple drawing for the card 'Combination reaction': c + O₂ → CO₂, charcoal joining oxygen."
+   "example": "Hydrogen and oxygen combine to make water: 2H₂ + O₂ → 2H₂O.",
+   "art": "A simple drawing for the card 'Combination reaction': hydrogen and oxygen combine to make water: 2H₂ + O₂ → 2H₂O."
   },
   {
    "term": "Decomposition reaction",
    "meaning": "A reaction in which one substance splits into two or more simpler substances.",
-   "example": "2NaHCO₃ → Na₂CO₃ + H₂O + CO₂, baking soda heated in a cake.",
-   "art": "A simple drawing for the card 'Decomposition reaction': 2NaHCO₃ → Na₂CO₃ + H₂O + CO₂, baking soda heated in a cake."
+   "example": "Baking soda heated in a cake splits into washing soda, water and carbon dioxide: 2NaHCO₃ → Na₂CO₃ + H₂O + CO₂.",
+   "art": "A simple drawing for the card 'Decomposition reaction': baking soda heated in a cake splits into washing soda, water and carbon dioxide: 2NaHCO₃ → Na₂CO₃ + H₂O + CO₂."
   },
   {
    "term": "Limestone",
@@ -708,9 +708,9 @@
   },
   {
    "term": "Quicklime",
-   "meaning": "A white solid made by heating limestone, such as the lime of old kilns. It gets very hot with water and burns skin, so it is for reading only.",
-   "example": "CaO + H₂O → Ca(OH)₂, quicklime making a wall paste.",
-   "art": "A simple drawing for the card 'Quicklime': caO + H₂O → Ca(OH)₂, quicklime making a wall paste."
+   "meaning": "A white solid made by heating limestone. It gets very hot with water and burns skin, so it is for reading only.",
+   "example": "Builders add water to quicklime to make a paste for walls: CaO + H₂O → Ca(OH)₂.",
+   "art": "A simple drawing for the card 'Quicklime': builders add water to quicklime to make a paste for walls: CaO + H₂O → Ca(OH)₂."
   },
   {
    "term": "Slaked lime",
@@ -727,8 +727,8 @@
   {
    "term": "Displacement reaction",
    "meaning": "A reaction in which an element takes the place of another element in a compound.",
-   "example": "Fe + CuSO₄ → FeSO₄ + Cu, iron taking copper's place in blue copper sulphate.",
-   "art": "A simple drawing for the card 'Displacement reaction': fe + CuSO₄ → FeSO₄ + Cu, iron taking copper's place in blue copper sulphate."
+   "example": "Iron takes copper's place in blue copper sulphate: Fe + CuSO₄ → FeSO₄ + Cu.",
+   "art": "A simple drawing for the card 'Displacement reaction': iron takes copper's place in blue copper sulphate: Fe + CuSO₄ → FeSO₄ + Cu."
   },
   {
    "term": "Copper sulphate",
@@ -739,8 +739,8 @@
   {
    "term": "Reactivity series",
    "meaning": "A list of metals in order of how readily they react. A metal in the list displaces any metal below it.",
-   "example": "Copper is above silver, so Cu + 2AgNO₃ → Cu(NO₃)₂ + 2Ag.",
-   "art": "A simple drawing for the card 'Reactivity series': copper is above silver, so Cu + 2AgNO₃ → Cu(NO₃)₂ + 2Ag."
+   "example": "Zinc is above iron, so zinc displaces iron: Zn + FeSO₄ → ZnSO₄ + Fe.",
+   "art": "A simple drawing for the card 'Reactivity series': zinc is above iron, so zinc displaces iron: Zn + FeSO₄ → ZnSO₄ + Fe."
   },
   {
    "term": "Ore",
@@ -751,8 +751,8 @@
   {
    "term": "Double displacement reaction",
    "meaning": "A reaction in which two compounds swap partners to make two new compounds.",
-   "example": "Soap and hard water swap partners: 2C₁₇H₃₅COONa + CaSO₄ → (C₁₇H₃₅COO)₂Ca + Na₂SO₄.",
-   "art": "A simple drawing for the card 'Double displacement reaction': soap and hard water swap partners: 2C₁₇H₃₅COONa + CaSO₄ → (C₁₇H₃₅COO)₂Ca + Na₂SO₄."
+   "example": "Soap and hard water swap partners and make scum.",
+   "art": "A simple drawing for the card 'Double displacement reaction': soap and hard water swap partners and make scum."
   },
   {
    "term": "Precipitate",
@@ -775,20 +775,20 @@
   {
    "term": "Oxidation",
    "meaning": "In its first meaning, a substance combining with oxygen. In its deeper meaning, a substance losing electrons.",
-   "example": "2Mg + O₂ → 2MgO, magnesium burning with a white flash.",
-   "art": "A simple drawing for the card 'Oxidation': 2Mg + O₂ → 2MgO, magnesium burning with a white flash."
+   "example": "Burning wood and rusting iron are both oxidation, and so is magnesium burning: 2Mg + O₂ → 2MgO.",
+   "art": "A simple drawing for the card 'Oxidation': burning wood and rusting iron are both oxidation, and so is magnesium burning: 2Mg + O₂ → 2MgO."
   },
   {
    "term": "Rust",
    "meaning": "The red-brown powder that forms when iron combines with oxygen and water.",
-   "example": "A gate left out in the rain slowly turns red-brown, as iron becomes iron oxide.",
-   "art": "A simple drawing for the card 'Rust': a gate left out in the rain slowly turns red-brown, as iron becomes iron oxide."
+   "example": "Rust forms on a gate left out in the rain.",
+   "art": "A simple drawing for the card 'Rust': rust forms on a gate left out in the rain."
   },
   {
    "term": "Reduction",
    "meaning": "In its first meaning, a compound losing oxygen. In its deeper meaning, a substance gaining electrons.",
-   "example": "Fe₂O₃ + 3CO → 2Fe + 3CO₂, iron oxide losing its oxygen.",
-   "art": "A simple drawing for the card 'Reduction': fe₂O₃ + 3CO → 2Fe + 3CO₂, iron oxide losing its oxygen."
+   "example": "Iron ore is reduced to iron metal in a furnace: Fe₂O₃ + 3CO → 2Fe + 3CO₂.",
+   "art": "A simple drawing for the card 'Reduction': iron ore is reduced to iron metal in a furnace: Fe₂O₃ + 3CO → 2Fe + 3CO₂."
   },
   {
    "term": "Smelting",
@@ -805,14 +805,14 @@
   {
    "term": "Redox",
    "meaning": "A reaction in which one substance is oxidised while another is reduced.",
-   "example": "CH₄ + 2O₂ → CO₂ + 2H₂O: methane is oxidised and oxygen is reduced.",
-   "art": "A simple drawing for the card 'Redox': cH₄ + 2O₂ → CO₂ + 2H₂O: methane is oxidised and oxygen is reduced."
+   "example": "A burning candle is a redox reaction, and so is burning methane: CH₄ + 2O₂ → CO₂ + 2H₂O.",
+   "art": "A simple drawing for the card 'Redox': A burning candle is a redox reaction, and so is burning methane: CH₄ + 2O₂ → CO₂ + 2H₂O."
   },
   {
    "term": "Electron",
    "meaning": "A tiny particle with a negative charge on the outside of every atom.",
-   "example": "Fe → Fe²⁺ + 2e−: an iron atom gives two electrons to a copper particle in the liquid.",
-   "art": "A simple drawing for the card 'Electron': fe → Fe²⁺ + 2e−: an iron atom gives two electrons to a copper particle in the liquid."
+   "example": "An iron atom gives two electrons to a copper particle in the liquid: Fe → Fe²⁺ + 2e−.",
+   "art": "A simple drawing for the card 'Electron': an iron atom gives two electrons to a copper particle in the liquid: Fe → Fe²⁺ + 2e−."
   },
   {
    "term": "Enzyme",
@@ -840,9 +840,9 @@
   },
   {
    "term": "Glucose",
-   "meaning": "A sugar that cells use as fuel. Its formula is C₆H₁₂O₆, such as the sugar in rice and fruit.",
-   "example": "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O is glucose being used in your cells.",
-   "art": "A simple drawing for the card 'Glucose': c₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O is glucose being used in your cells."
+   "meaning": "A sugar that cells use as fuel. Its formula is C₆H₁₂O₆.",
+   "example": "The glucose in rice and fruit is carried by your blood to your cells. There C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O is the reaction that uses it.",
+   "art": "A simple drawing for the card 'Glucose': the glucose in rice and fruit is carried by your blood to your cells. There C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O is the reaction that uses it."
   },
   {
    "term": "Mitochondria",
@@ -853,8 +853,8 @@
   {
    "term": "Photosynthesis",
    "meaning": "The reactions in which plants, algae and some bacteria use light to turn carbon dioxide and water into sugar and oxygen.",
-   "example": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ in a tulsi leaf, with light.",
-   "art": "A simple drawing for the card 'Photosynthesis': 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ in a tulsi leaf, with light."
+   "example": "A tulsi leaf photosynthesises in the sun: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂.",
+   "art": "A simple drawing for the card 'Photosynthesis': A tulsi leaf photosynthesises in the sun: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂."
   },
   {
    "term": "Cyanobacteria",
@@ -871,8 +871,8 @@
   {
    "term": "Oxide layer",
    "meaning": "A thin coat of metal joined with oxygen on the surface of a metal.",
-   "example": "4Al + 3O₂ → 2Al₂O₃ is the clear layer on an aluminium vessel.",
-   "art": "A simple drawing for the card 'Oxide layer': 4Al + 3O₂ → 2Al₂O₃ is the clear layer on an aluminium vessel."
+   "example": "Aluminium vessels are covered by a very thin clear oxide layer: 4Al + 3O₂ → 2Al₂O₃.",
+   "art": "A simple drawing for the card 'Oxide layer': Aluminium vessels are covered by a very thin clear oxide layer: 4Al + 3O₂ → 2Al₂O₃."
   },
   {
    "term": "Stainless steel",
@@ -883,20 +883,20 @@
   {
    "term": "Oxidising agent",
    "meaning": "A substance that takes electrons from another substance, and is reduced.",
-   "example": "Oxygen takes electrons from the fuel when a candle burns.",
-   "art": "A simple drawing for the card 'Oxidising agent': oxygen takes electrons from the fuel when a candle burns."
+   "example": "Oxygen is the oxidising agent when a fuel burns.",
+   "art": "A simple drawing for the card 'Oxidising agent': oxygen is the oxidising agent when a fuel burns."
   },
   {
    "term": "Reducing agent",
    "meaning": "A substance that gives electrons to another substance, and is oxidised.",
-   "example": "Vitamin C is a reducing agent for the oxygen in a cut apple.",
-   "art": "A simple drawing for the card 'Reducing agent': vitamin C is a reducing agent for the oxygen in a cut apple."
+   "example": "Vitamin C gives electrons to oxygen in a cut apple, so it is a reducing agent.",
+   "art": "A simple drawing for the card 'Reducing agent': vitamin C gives electrons to oxygen in a cut apple, so it is a reducing agent."
   },
   {
    "term": "Zinc",
    "meaning": "A bluish-white metal that is above iron in the reactivity series. It boils at 907 degrees Celsius.",
-   "example": "A zinc block bolted to a boat's hull is eaten in place of the steel.",
-   "art": "A simple drawing for the card 'Zinc': a zinc block bolted to a boat's hull is eaten in place of the steel."
+   "example": "A zinc block on a boat's hull is eaten instead of the steel.",
+   "art": "A simple drawing for the card 'Zinc': a zinc block on a boat's hull is eaten instead of the steel."
   },
   {
    "term": "Vapour",
@@ -908,7 +908,7 @@
    "term": "Oxidation state",
    "meaning": "A number chemists give each atom in a compound, as a way of keeping track of electrons.",
    "example": "Carbon in methane is counted as minus 4, and in carbon dioxide as plus 4.",
-   "art": "A simple drawing for the card 'Oxidation state': carbon in methane is counted as minus 4, and in carbon dioxide as plus 4."
+   "art": "A simple drawing for the card 'Oxidation state': Carbon in methane is counted as minus 4, and in carbon dioxide as plus 4."
   },
   {
    "term": "Classification",
@@ -955,8 +955,8 @@
   {
    "term": "Particle",
    "meaning": "A very small piece of matter, such as an atom or a molecule.",
-   "example": "A copper particle in blue liquid takes two electrons from the iron.",
-   "art": "A simple drawing for the card 'Particle': a copper particle in blue liquid takes two electrons from the iron."
+   "example": "One iron atom and one water molecule are each a particle.",
+   "art": "A simple drawing for the card 'Particle': one iron atom and one water molecule are each a particle."
   }
  ],
  "experiments": [
