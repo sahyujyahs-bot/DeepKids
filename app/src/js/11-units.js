@@ -1273,7 +1273,7 @@ function fxDraw(open, cards) {
       head = `<span class="fxpe">${icon(st === "done" ? "check" : ki)}</span><span class="fxpt"><b>${esc(s.title)}</b><span class="fxmeta"><i class="fxtier" data-t="${TR[s.id]}">${FXTIER[TR[s.id]]}</i> ${meta(s)}</span></span>${icon("next")}`;
     return i === open
       ? `<li class="fxpart open ${st}" data-s="${i}" style="--kc:${kc}"><div class="fxpbar"><button class="fxph" data-fx="map" aria-expanded="true">${head}</button>${likeBtn("unit|" + u.id, u.title, "fxpheart", 'data-fx="like"')}<div class="fxbar"><i style="width:0"></i></div></div><div class="fxstack">${cards}</div></li>`
-      : `<li class="fxpart ${st}" data-s="${i}" style="--kc:${kc}"><button class="fxph" data-fx="sec" data-s="${i}" aria-expanded="false">${head}</button></li>`;
+      : `<li class="fxpart ${st}" data-s="${i}" style="--kc:${kc}"><button class="fxph" data-fx="sec" data-s="${i}" aria-expanded="false">${head}</button>${doneBtn(!!fxSt().done[u.id]?.["man:" + s.id], `data-fx="did" data-id="${esc(s.id)}"${st !== "done" && (T[s.id] || 0) < FXSTAY ? ' disabled title="Open it and stay a minute to mark it done"' : ""}`)}</li>`;
   };
   const d =
     fxShow(`<div class="fxpage"><div class="fxclock" role="status">${fxClock(u)}</div><header class="fxhd">${likeBtn("unit|" + u.id, u.title, "fxlike", 'data-fx="like"')}<button class="fxround" data-fx="close" aria-label="Close this unit">${icon("close")}</button><div class="fxcover">${fxImg(u, "summary", u.summary.art, "fxhero")}</div>
@@ -1337,6 +1337,8 @@ function fxDoneRow(u, s) {
   const on = !!fxSt().done[u.id]?.["man:" + s.id];
   return `<div class="fxrow">${doneBtn(on, `data-fx="did" data-id="${esc(s.id)}"`)}</div>`;
 }
+// a folded part's row has its own Done button beside the arrow; it waits until the family has spent a minute inside that part
+const FXSTAY = 60;
 function fxShowSection(si, ci) {
   const u = FXU,
     F = fxSt(),

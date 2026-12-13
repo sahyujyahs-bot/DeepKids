@@ -3,12 +3,12 @@
  "title": "Chemical formulas: how H₂O, CO₂ and NaCl say which atoms and how many",
  "level": 4,
  "summary": {
-  "text": "Salt, table salt and sodium chloride are one thing, and NaCl is a fourth way to write it. What does a formula tell you? In this lesson you will collect the names of one substance, count drops of lemon juice, and build water, carbon dioxide and salt from dough.",
+  "text": "A formula is a short code that says which atoms are in a substance and how many. Salt, uppu, namak and sodium chloride are four names for one substance, and NaCl is the way chemists write it. The small numbers matter: change one and you have a different substance. Atoms join in fixed whole numbers, so a pure substance always has the same formula.",
   "art": "Three small bowls of white salt with paper labels reading uppu, namak and nun, and one larger card behind them that reads NaCl."
  },
  "intro": {
   "hook": "The symbol for hydrogen is H, and the symbol for oxygen is O. So why is the symbol for sodium Na? The word sodium has neither an N nor an A in it.",
-  "text": "Chemists write every substance with a short code called a formula. Water is H₂O. Carbon dioxide, the gas you breathe out, is CO₂. Table salt is NaCl. The letters stand for kinds of atoms, and some of them come from old Latin names. Sodium was called natrium, so its symbol is Na. The small numbers say how many atoms there are. In this lesson you collect the many names of one substance. You count drops of iodine to find out why the numbers are fixed. You also build molecules from dough and read the formulas of things in your kitchen.",
+  "text": "You will list the many names of one substance. You will count drops of iodine into lemon juice and see that the amounts come in fixed steps. You will heat two white powders, with a grown-up, to see which one gives off water. You will build water, carbon dioxide and salt from dough, and read the formulas on things in your kitchen.",
   "art": "A child looking at a salt jar, a steel tumbler of water and a fizzing glass of soda, each with a small card in front: NaCl, H₂O and CO₂."
  },
  "outcomes": [
@@ -25,50 +25,50 @@
  "terms": [
   {
    "term": "Atom",
-   "meaning": "One of the tiny particles that every substance is made of. Atoms are far too small to see.",
+   "meaning": "One of the tiny particles that every substance is made of. Atoms are far too small to see, such as the ones in a drop of water.",
    "example": "A single drop of water holds more than a thousand million million million atoms.",
    "art": "A drop of water with a magnifying circle beside it showing many tiny round balls."
   },
   {
    "term": "Element",
-   "meaning": "A substance made of only one kind of atom. 118 elements are known, and about 90 of them are found in nature.",
-   "example": "Gold is an element. Every atom in a pure gold ring is a gold atom.",
+   "meaning": "A substance made of only one kind of atom. 118 elements are known, and about 90 of them are found in nature, such as gold, iron and oxygen.",
+   "example": "Every atom in a pure gold ring is a gold atom.",
    "art": "A gold ring with a magnifying circle showing identical balls packed together."
   },
   {
    "term": "Chemical symbol",
-   "meaning": "One or two letters that stand for an element. The first letter is a capital, and the second letter is small.",
-   "example": "O stands for oxygen, C stands for carbon and Na stands for sodium.",
+   "meaning": "One or two letters that stand for an element. The first letter is a capital and the second is small.",
+   "example": "O stands for oxygen, and Na stands for sodium.",
    "art": "Three cards in a row reading O, C and Na, with the element names written small underneath."
   },
   {
    "term": "Chemical formula",
    "meaning": "A short code for a substance. Its symbols say which atoms are in the substance, and its small numbers say how many.",
-   "example": "The formula H₂O says that water has two hydrogen atoms for each oxygen atom.",
+   "example": "H₂O says that water has two hydrogen atoms for each oxygen atom.",
    "art": "The formula H₂O written large, with an arrow from each part to a small drawing of the atoms it stands for."
   },
   {
    "term": "Subscript",
    "meaning": "The small number written low after a symbol in a formula. It says how many atoms of that element there are. No number means one atom.",
-   "example": "In CO₂ the small 2 belongs to the O. There are two oxygen atoms and one carbon atom.",
+   "example": "In CO₂ the small 2 belongs to the O, so there are two oxygen atoms and one carbon atom.",
    "art": "The formula CO₂ with the small 2 circled and an arrow from it to two red balls."
   },
   {
    "term": "Molecule",
-   "meaning": "A group of atoms joined together. A molecule is the smallest piece of many substances.",
+   "meaning": "A group of atoms joined together. A molecule is the smallest piece of many substances, such as water or oxygen gas.",
    "example": "One molecule of water is two hydrogen atoms joined to one oxygen atom.",
    "art": "One large ball joined to two small balls in a wide V shape."
   },
   {
    "term": "Compound",
-   "meaning": "A substance made of two or more elements joined in fixed numbers.",
-   "example": "Water is a compound of hydrogen and oxygen. Salt is a compound of sodium and chlorine.",
+   "meaning": "A substance made of two or more elements joined in fixed numbers, such as water or salt.",
+   "example": "Salt is a compound of sodium and chlorine.",
    "art": "Two different kinds of balls joined into a group, beside a jar of each kind of ball on its own."
   },
   {
    "term": "Hydrogen (H)",
    "meaning": "The lightest element. As a gas, its atoms come joined in pairs, written H₂.",
-   "example": "Every water molecule holds two hydrogen atoms.",
+   "example": "Hydrogen burns with oxygen to make water: 2 H₂ + O₂ → 2 H₂O.",
    "art": "Two small white balls joined as a pair, labelled H₂."
   },
   {
@@ -110,7 +110,7 @@
   {
    "term": "Ratio",
    "meaning": "A way to say how many of one thing there are for each of another.",
-   "example": "In water the ratio is two hydrogen atoms to one oxygen atom. In salt it is one to one.",
+   "example": "In salt the ratio is one sodium to one chlorine. In water it is two hydrogen to one oxygen.",
    "art": "Two small balls beside one large ball, with the words 2 to 1 written underneath."
   },
   {
@@ -121,49 +121,48 @@
   },
   {
    "term": "Crystal",
-   "meaning": "A solid whose atoms are packed in a pattern that repeats in every direction.",
-   "example": "A grain of salt is a crystal. Its sodium and chlorine atoms sit in rows, one after the other.",
+   "meaning": "A solid whose atoms are packed in a pattern that repeats in every direction, such as a grain of salt.",
+   "example": "In a grain of salt, the sodium and chlorine atoms sit in rows, one after the other.",
    "art": "A cube built of two colours of balls that alternate like a chessboard."
   },
   {
    "term": "Isomers",
-   "meaning": "Different substances that have the same formula. The same atoms are joined in a different arrangement.",
+   "meaning": "Different substances that have the same formula, because the same atoms are joined in a different arrangement.",
    "example": "Glucose and fructose are two sugars. Both have the formula C₆H₁₂O₆.",
    "art": "Two different shapes built from the same set of coloured balls, side by side."
   }
  ],
  "explanations": [
   {
-   "concept": "A symbol is one or two letters for one element",
+   "concept": "Symbols for elements",
    "status": "defined",
    "definition": "A chemical symbol is one or two letters that stand for an element. The first letter is always a capital, and a second letter is always small.",
-   "description": "An element is a substance made of only one kind of atom. Each element has its own symbol. Many symbols are the first letter of the English name: H for hydrogen, O for oxygen, C for carbon. There are 118 elements and only 26 letters, so most symbols need a second letter. Chlorine is Cl and calcium is Ca. Some symbols come from old Latin names. Sodium was natrium, so it is Na. Iron was ferrum, so it is Fe. Gold was aurum, so it is Au. The rule about capitals matters. Co is one atom of the metal cobalt. CO is two atoms, carbon and oxygen, joined as a poisonous gas. The symbols are the same in every country and every language.",
+   "description": "A symbol is one or two letters that stand for one element. An element is a substance made of only one kind of atom. Many symbols are the first letter of the English name: H for hydrogen, O for oxygen, C for carbon. There are 118 elements and only 26 letters, so most symbols need a second letter. Chlorine is Cl and calcium is Ca. Some symbols come from old Latin names. Sodium was natrium, so it is Na. Iron was ferrum, so it is Fe. Gold was aurum, so it is Au. The first letter is a capital and the second is small, and this matters. Co is one atom of the metal cobalt. CO is carbon and oxygen joined, a poisonous gas. The symbols are the same in every country and language.",
    "examples": [
     "K is potassium, from the Latin name kalium. The K on a fertiliser bag marked NPK is potassium.",
-    "Ag is silver, from argentum. Cu is copper, from cuprum.",
-    "No element's symbol uses the letter J or the letter Q."
+    "Ag is silver, from argentum. Cu is copper, from cuprum."
    ],
    "perspectives": [],
    "art": "A row of element cards reading H, O, C, Na, Fe and Au, each with its English name and its old Latin name underneath."
   },
   {
-   "concept": "A formula says which atoms and how many",
+   "concept": "What a formula tells you",
    "status": "defined",
    "definition": "A chemical formula is a short code for a substance. The symbols say which kinds of atoms are in it. A small number after a symbol says how many of that atom there are.",
-   "description": "Read a formula from left to right, one symbol at a time. A small number, called a subscript, belongs to the symbol just before it. If a symbol has no number, there is one atom. H₂O has two symbols, H and O. The small 2 comes after the H, so there are two hydrogen atoms. The O has no number, so there is one oxygen atom. One water molecule has three atoms in all. CO₂ has one carbon atom and two oxygen atoms. A formula is the same wherever the substance comes from. Water from the Kaveri, from a cloud and from your tap is H₂O.",
+   "description": "A formula says which atoms are in a substance and how many of each. Read it from left to right, one symbol at a time. A small number, called a subscript, belongs to the symbol just before it. No number means one atom. In H₂O, the small 2 comes after the H, so there are two hydrogen atoms. The O has no number, so there is one oxygen atom. One water molecule has three atoms in all. CO₂ has one carbon atom and two oxygen atoms. A formula is the same wherever the substance comes from. Water from the Kaveri, from a cloud and from your tap is H₂O. The formula also shows what happens when hydrogen burns in oxygen: 2 H₂ + O₂ → 2 H₂O. Four hydrogen atoms and two oxygen atoms on the left make two water molecules on the right. The same atoms are there before and after. They are only joined differently.",
    "examples": [
     "H₂O is water: 2 hydrogen atoms and 1 oxygen atom.",
     "CO₂ is carbon dioxide: 1 carbon atom and 2 oxygen atoms.",
-    "CH₄ is methane, the main gas in CNG: 1 carbon atom and 4 hydrogen atoms."
+    "CH₄ is methane, the main gas in CNG: 1 carbon atom and 4 hydrogen atoms. It burns like this: CH₄ + 2 O₂ → CO₂ + 2 H₂O. One methane molecule and two oxygen molecules make one carbon dioxide and two water molecules."
    ],
    "perspectives": [],
    "art": "The formula H₂O with a line from the H and the small 2 to two small white balls, and a line from the O to one red ball."
   },
   {
-   "concept": "Elements have formulas too",
+   "concept": "Formulas for elements",
    "status": "defined",
    "definition": "An element's formula shows how its atoms come. Some come as single atoms, and some come joined in pairs or in larger groups.",
-   "description": "Oxygen gas is written O₂, because its atoms come joined in pairs. The nitrogen in air is N₂, and hydrogen gas is H₂. Their molecules hold two atoms of the same kind. So a molecule does not have to be a compound. A metal such as gold has no molecules. Its atoms are packed together in one big crystal, so its formula is just Au. The air in your room is mostly two formulas. About four fifths of it is N₂, and about one fifth is O₂. Carbon dioxide is only about 4 molecules in every 10,000.",
+   "description": "Elements have formulas too. Oxygen gas is written O₂, because its atoms come joined in pairs. The nitrogen in air is N₂, and hydrogen gas is H₂. So a molecule does not have to be a compound. Its two atoms can be of the same kind. A metal such as gold has no molecules. Its atoms are packed together in one big crystal, so its formula is just Au. The air in your room is mostly two formulas. About four fifths of it is N₂, and about one fifth is O₂. Carbon dioxide is only about 4 molecules in every 10,000. When an element takes part in a reaction, its formula goes into the equation as it comes. Iron rusts like this: 4 Fe + 3 O₂ → 2 Fe₂O₃. Iron is written Fe, and oxygen is written O₂.",
    "examples": [
     "O₂ is the oxygen you breathe: 2 oxygen atoms.",
     "N₂ is nitrogen gas: 2 nitrogen atoms.",
@@ -173,10 +172,10 @@
    "art": "A room with a child in it, and three kinds of small molecule floating: many blue pairs, fewer red pairs, and one black ball with two red balls."
   },
   {
-   "concept": "One atom more makes a different substance",
+   "concept": "One number changes the substance",
    "status": "defined",
    "definition": "Two substances can be made of the same elements and still be different. If the numbers in their formulas differ, they are different substances.",
-   "description": "Water is H₂O. Hydrogen peroxide is H₂O₂. It has one more oxygen atom in each molecule. Water is safe to drink. Hydrogen peroxide bleaches hair and kills microbes on a cut. Carbon dioxide is CO₂, and you breathe it out all day. Carbon monoxide is CO, with one oxygen atom fewer. It forms when fuel burns without enough air, and it is a deadly poison. Oxygen gas is O₂. Ozone is O₃, and it has a sharp smell and harms the lungs. So every number in a formula matters. Changing one small number gives a different substance with different behaviour.",
+   "description": "Two substances can be made of the same elements and still be different. Water is H₂O. Hydrogen peroxide is H₂O₂, with one more oxygen atom in each molecule. Water is safe to drink. Hydrogen peroxide bleaches hair and kills microbes on a cut. Carbon dioxide is CO₂, and you breathe it out all day. Carbon monoxide is CO, with one oxygen atom fewer. It forms when fuel burns without enough air: 2 C + O₂ → 2 CO. It is a deadly poison. Oxygen gas is O₂. Ozone is O₃, with a sharp smell that harms the lungs. Hydrogen peroxide slowly breaks down into water and oxygen: 2 H₂O₂ → 2 H₂O + O₂. So every number in a formula matters. Change one small number and you have a different substance that behaves differently.",
    "examples": [
     "H₂O is water. H₂O₂ is hydrogen peroxide.",
     "CO₂ is carbon dioxide. CO is carbon monoxide.",
@@ -186,10 +185,10 @@
    "art": "Two pairs of molecule drawings side by side: water beside hydrogen peroxide, and carbon dioxide beside carbon monoxide, with the extra atom in each pair circled."
   },
   {
-   "concept": "The formula of salt gives a ratio",
+   "concept": "The formula of salt",
    "status": "defined",
    "definition": "Salt has no separate molecules. Its formula, NaCl, says that there is one sodium atom for every chlorine atom.",
-   "description": "A grain of salt is a crystal. Its sodium and chlorine atoms are packed in rows that alternate, like the squares of a chessboard, in every direction. Each sodium atom has chlorine atoms on all six sides. No sodium atom belongs to one chlorine atom more than to the others. So there is no small piece that you could call one molecule of salt. The formula gives the ratio. For every sodium atom in the grain there is one chlorine atom. One grain holds about a million million million atoms. The atoms in salt carry electric charges, and chemists call such charged atoms ions. You will meet ions in a later unit.",
+   "description": "Salt has no separate molecules. Its formula, NaCl, says there is one sodium atom for every chlorine atom. A grain of salt is a crystal. Its sodium and chlorine atoms sit in rows that alternate, like the squares of a chessboard, in every direction. Each sodium atom has chlorine atoms on all six sides. No sodium atom belongs to one chlorine atom more than to the others. So there is no small piece you could call one molecule of salt. One grain holds about a million million million atoms. The atoms in salt carry electric charges, and chemists call such charged atoms ions. You will meet ions in a later unit. Salt can be made from its two elements: 2 Na + Cl₂ → 2 NaCl. Two sodium atoms and one chlorine molecule make two units of salt, each one sodium to one chlorine.",
    "examples": [
     "NaCl is table salt: 1 sodium for every 1 chlorine.",
     "CaCO₃ is the substance of chalk, marble and eggshell: 1 calcium and 1 carbon for every 3 oxygen.",
@@ -199,23 +198,23 @@
    "art": "A cube-shaped salt grain, and beside it an enlarged corner showing two colours of balls alternating in rows."
   },
   {
-   "concept": "Why the numbers in a formula are fixed",
+   "concept": "Why the numbers are fixed",
    "status": "defined",
    "definition": "Atoms join and react in fixed whole numbers. So a pure compound always has the same proportions, wherever it comes from.",
-   "description": "An atom cannot join with half of another atom. Atoms join one to one, one to two, two to three, and so on. In the experiment Count the Drops, you can see this at work. Lemon juice holds vitamin C. One molecule of vitamin C changes exactly one molecule of iodine and takes away its colour. So twice as much lemon juice uses up about twice as many drops of iodine. In 1799 the French chemist Joseph Proust showed the same thing by weighing. A copper compound from a mine and the same compound made in his laboratory had the same proportions. Fixed proportions were the first strong clue that substances are made of atoms.",
+   "description": "Atoms join and react in fixed whole numbers. An atom cannot join with half of another atom. So a pure compound always has the same proportions, wherever it comes from. In 1799 the French chemist Joseph Proust showed this by weighing. A copper compound from a mine and the same compound made in his laboratory had the same proportions. Fixed proportions were the first strong clue that substances are made of atoms. The experiment Count the Drops shows it too. Lemon juice holds vitamin C, and iodine turns starch dark. C₆H₈O₆ + I₂ → C₆H₆O₆ + 2 HI. One vitamin C molecule changes exactly one iodine molecule, and the colour goes. So twice as much lemon juice uses up about twice as many drops of iodine. Water follows the same rule: 2 H₂ + O₂ → 2 H₂O always takes two hydrogen for each oxygen.",
    "examples": [
     "Water always has 2 hydrogen atoms for each oxygen atom.",
     "Twice the lemon juice uses up about twice the iodine.",
-    "A cook can change the amounts in a recipe and still make a dish. A pure compound has only one set of amounts, and it can never change."
+    "A cook can change the amounts in a recipe and still make a dish. A pure compound has only one set of amounts."
    ],
    "perspectives": [],
    "art": "Two glasses of pale liquid, the second holding twice as much lemon juice, with eight drops falling into the first and sixteen into the second."
   },
   {
-   "concept": "Everyday names, chemical names and formulas",
+   "concept": "Everyday names, chemical names, formulas",
    "status": "defined",
    "definition": "An everyday name is what people call a substance at home. A chemical name says which elements are in it. A formula also says how many atoms of each.",
-   "description": "One substance can have hundreds of everyday names, one in each language. Salt is uppu, namak, nun and salt. An everyday name tells you nothing about what the substance is made of. A chemical name does. Sodium chloride holds sodium and chlorine. When a metal joins a non-metal, the metal is named first and the other name ends in ide. Small words inside a name count atoms. Mono means one, di means two and tri means three. So carbon dioxide has two oxygen atoms and carbon monoxide has one. In 1787 four French chemists, among them Antoine Lavoisier, proposed naming substances by what they are made of. Since 1919 a world body of chemists called IUPAC has agreed the rules.",
+   "description": "One substance can have hundreds of everyday names, one in each language. Salt is uppu, namak, nun and salt. An everyday name tells you nothing about what the substance is made of. A chemical name does: sodium chloride holds sodium and chlorine. When a metal joins a non-metal, the metal is named first and the other name ends in ide. Small words inside a name count atoms. Mono means one, di means two and tri means three. So carbon dioxide has two oxygen atoms, and carbon monoxide has one. The formula then writes it down: CO₂ and CO. In 1787 four French chemists, among them Antoine Lavoisier, proposed naming substances by what they are made of. Since 1919 a world body of chemists called IUPAC has agreed the rules. With names and formulas you can write a reaction in a way that every chemist can read: 2 Na + Cl₂ → 2 NaCl is sodium and chlorine making sodium chloride.",
    "examples": [
     "Everyday name: baking soda. Chemical name: sodium hydrogen carbonate. Formula: NaHCO₃.",
     "Everyday name: dry ice. Chemical name: solid carbon dioxide. Formula: CO₂.",
@@ -225,10 +224,10 @@
    "art": "A packet of baking soda with three labels beside it: an everyday name, a chemical name and a formula."
   },
   {
-   "concept": "A formula shows what a substance can never give",
+   "concept": "What a formula rules out",
    "status": "defined",
    "definition": "A chemical change rearranges atoms. It cannot make a new kind of atom. So a substance heated alone can give off only what its own atoms can build.",
-   "description": "Salt and baking soda are both dry white powders. Salt is NaCl. Baking soda is NaHCO₃, so it holds hydrogen, carbon and oxygen atoms as well as sodium. Water is H₂O and carbon dioxide is CO₂. Baking soda has the atoms to build both. Salt has the atoms for neither. In the experiment Water from a Dry Powder, a grown-up heats each powder. Baking soda gives off water, which wets a cold steel plate. Salt gives off none. No water was hiding in the baking soda. Heat rearranged its atoms into three new substances: water, carbon dioxide and washing soda.",
+   "description": "A chemical change rearranges atoms. It cannot make a new kind of atom. So a substance can give off only what its own atoms can build. Salt and baking soda are both dry white powders. Salt is NaCl. Baking soda is NaHCO₃, so it holds hydrogen, carbon and oxygen as well as sodium. Water is H₂O and carbon dioxide is CO₂. Baking soda has the atoms to build both, and salt has the atoms for neither. In the experiment Water from a Dry Powder, a grown-up heats each powder. Heated baking soda breaks down: 2 NaHCO₃ → Na₂CO₃ + H₂O + CO₂. Two units of baking soda make washing soda, water and carbon dioxide. The water wets a cold steel plate. Salt gives off none. No water was hiding in the baking soda. Heat rearranged its atoms into three new substances.",
    "examples": [
     "Heated baking soda gives off water and carbon dioxide.",
     "Heated salt gives off neither, because it has no hydrogen, carbon or oxygen atoms.",
@@ -241,7 +240,7 @@
    "concept": "What a formula leaves out",
    "status": "defined",
    "definition": "A formula says which atoms and how many. It does not say how the atoms are arranged.",
-   "description": "Glucose is the sugar in your blood. Fructose is a sugar in fruit and honey. Both have the formula C₆H₁₂O₆. Each molecule has 6 carbon, 12 hydrogen and 6 oxygen atoms. But the atoms are joined in a different arrangement, so the two sugars are different substances. Fructose tastes sweeter. Substances like these are called isomers. To know a substance fully, chemists must also find its arrangement. The British chemist Dorothy Hodgkin did this with X-rays. She worked out the arrangement of the atoms in penicillin in 1945 and in vitamin B12 in the 1950s. Vitamin B12 has 181 atoms in each molecule.",
+   "description": "A formula says which atoms and how many. It does not say how the atoms are arranged. Glucose is the sugar in your blood. Fructose is a sugar in fruit and honey. Both have the formula C₆H₁₂O₆, with 6 carbon, 12 hydrogen and 6 oxygen atoms in each molecule. But the atoms are joined in a different arrangement, so the two sugars are different substances. Fructose tastes sweeter. Substances like these are called isomers. To know a substance fully, chemists must also find its arrangement. The British chemist Dorothy Hodgkin did this with X-rays. She worked out the arrangement of the atoms in penicillin in 1945 and in vitamin B12 in the 1950s. Vitamin B12 has 181 atoms in each molecule.",
    "examples": [
     "Glucose and fructose are both C₆H₁₂O₆, and they are different sugars.",
     "Diamond and pencil lead are both written C, and they are arranged differently.",
@@ -251,10 +250,10 @@
    "art": "Two different ball-and-stick shapes built from the same set of balls, with the same formula written under each."
   },
   {
-   "concept": "Formulas in living bodies, on the Earth and in space",
+   "concept": "Formulas in bodies, Earth and space",
    "status": "defined",
    "definition": "The same symbols can write every substance yet found, in a living body, in a rock or between the stars.",
-   "description": "About 99 of every 100 atoms in your body are of just four kinds: hydrogen, oxygen, carbon and nitrogen. A plant takes in CO₂ and H₂O and builds glucose, C₆H₁₂O₆. You eat the glucose and breathe out CO₂ and H₂O again. Astronomers can tell which substances are far away, because each substance takes in its own colours of light. The air of Venus and of Mars is mostly CO₂. In 2009 an instrument on India's Chandrayaan-1 spacecraft found signs of water on the Moon. In 1969 radio telescopes found water molecules in clouds between the stars. In 2022 the James Webb Space Telescope found CO₂ in the air of a planet that orbits another star.",
+   "description": "The same symbols write every substance found so far, in a living body, in a rock or between the stars. About 99 of every 100 atoms in your body are of just four kinds: hydrogen, oxygen, carbon and nitrogen. A plant takes in CO₂ and H₂O and builds glucose: 6 CO₂ + 6 H₂O → C₆H₁₂O₆ + 6 O₂, using light. You eat the glucose, and your body uses it with oxygen: C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O. You breathe out the CO₂, and the water leaves too. Astronomers can tell which substances are far away, because each substance takes in its own colours of light. The air of Venus and of Mars is mostly CO₂. In 2009 an instrument on India's Chandrayaan-1 spacecraft found signs of water on the Moon. In 1969 radio telescopes found water molecules in clouds between the stars. In 2022 the James Webb Space Telescope found CO₂ in the air of a planet that orbits another star.",
    "examples": [
     "Photosynthesis in words: carbon dioxide and water become glucose and oxygen.",
     "The air of Mars is about 95 parts CO₂ in every 100.",
@@ -264,10 +263,10 @@
    "art": "A child, a mango tree, the Moon and a distant planet in one picture, each tagged with a small label reading H₂O or CO₂."
   },
   {
-   "concept": "Is a formula a fact about nature, or a tool that people made?",
+   "concept": "Fact of nature or human tool?",
    "status": "debated",
    "definition": "Chemists agree on how to write and use formulas. People who study science disagree about what a formula really is.",
-   "description": "A formula has two parts. The letters were chosen by people, and they could have been different. The numbers were found by measuring, and nobody could choose them. So is the whole formula a fact, or a tool?",
+   "description": "A formula has two parts. The letters were chosen by people, and they could have been different. The numbers were found by measuring, and nobody could choose them. So is the whole formula a fact, or a tool? People who study science disagree.",
    "examples": [
     "H was chosen for hydrogen. In a different history it might have been a picture or another letter.",
     "Some early chemists wrote water as HO. Measurements showed that the 2 was needed, so they had to give up HO and write H₂O."
@@ -1040,7 +1039,7 @@
        ]
       }
      ],
-     "parent": "Usually 2 teaspoons clear about twice as many drops as 1 teaspoon. 3 teaspoons clear about three times as many. A count may be 1 or 2 drops out, because the end is hard to judge. Write down what you really found. The reason: lemon juice holds vitamin C. Its formula is C₆H₈O₆. Iodine comes as molecules of two atoms, I₂. One vitamin C molecule changes exactly one iodine molecule into something with no colour. It can do this only once. So twice as many vitamin C molecules clear twice as many iodine molecules. Substances always react in fixed counts like this. That is why a formula can carry fixed numbers.",
+     "parent": "Usually 2 teaspoons clear about twice as many drops as 1 teaspoon. 3 teaspoons clear about three times as many. A count may be 1 or 2 drops out, because the end is hard to judge. Write down what you really found. The reason: lemon juice holds vitamin C. Its formula is C₆H₈O₆. Iodine comes as molecules of two atoms, I₂. One vitamin C molecule changes exactly one iodine molecule into something with no colour: C₆H₈O₆ + I₂ → C₆H₆O₆ + 2 HI. Each vitamin C molecule can do this only once. So twice as many vitamin C molecules clear twice as many iodine molecules. Substances always react in fixed counts like this. That is why a formula can carry fixed numbers.",
      "think": "A lemon from another tree may clear more drops, or fewer. Would 2 teaspoons of its juice still clear twice as many drops as 1 teaspoon?",
      "context": "This is the last step of Count the Drops. You say what your drop counts show about 1, 2 and 3 teaspoons of lemon juice."
     }
@@ -1215,7 +1214,7 @@
        ]
       }
      ],
-     "parent": "The reason: baking soda is NaHCO₃. Heat rearranges its atoms into three new substances. They are water, carbon dioxide gas and washing soda, Na₂CO₃. The water leaves as steam and turns back to drops on the cold plate. The carbon dioxide is what lifts the powder in puffs. Salt is NaCl. It has no hydrogen and no oxygen, so it has nothing to build water from. If you own a kitchen scale, weigh the baking soda before and after. About 10 grams becomes about 6 grams, which is too big a loss to be dampness.",
+     "parent": "The reason: baking soda is NaHCO₃. Heat rearranges its atoms into three new substances. They are water, carbon dioxide gas and washing soda, Na₂CO₃. In symbols: 2 NaHCO₃ → Na₂CO₃ + H₂O + CO₂. Two units of baking soda make one of washing soda, one water and one carbon dioxide. The water leaves as steam and turns back to drops on the cold plate. The carbon dioxide is what lifts the powder in puffs. Salt is NaCl. It has no hydrogen and no oxygen, so it has nothing to build water from. If you own a kitchen scale, weigh the baking soda before and after. About 10 grams becomes about 6 grams, which is too big a loss to be dampness.",
      "think": "Sugar is C₁₂H₂₂O₁₁. Does its formula hold the atoms that water needs?",
      "context": "This is the last step of Water from a Dry Powder. You say why heated baking soda wet the plate and heated salt did not."
     }
@@ -2182,7 +2181,7 @@
      "t": "write",
      "p": "In Water from a Dry Powder, only the heated baking soda wet the plate. Explain why, using NaHCO₃ and NaCl.",
      "lines": 3,
-     "a": "Water is H₂O, so it needs hydrogen and oxygen atoms. Baking soda has both, and heat rearranged them into water. Salt has neither, so it cannot make water.",
+     "a": "Water is H₂O, so it needs hydrogen and oxygen atoms. Baking soda has both, and heat rearranged them into water. Salt has neither, so it cannot make water. The change is 2 NaHCO₃ → Na₂CO₃ + H₂O + CO₂.",
      "why": "A strong answer says that heating only rearranges atoms. A substance can give off only what its own atoms can build.",
      "outcome": 6,
      "how": "e2"
@@ -2599,13 +2598,37 @@
    "mins": 5,
    "why": "To see Dalton's own page of circle symbols and hear why letters replaced them.",
    "check": "Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it."
+  },
+  {
+   "title": "Compounds and chemical formulas | Middle school chemistry | Khan Academy",
+   "channel": "Khan Academy",
+   "youtube": "36nlbUdRvUM",
+   "mins": 6,
+   "why": "You will see how a formula shows which atoms, and how many, make a compound.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Molecules, crystals, and diatomic elements | Middle school chemistry | Khan Academy",
+   "channel": "Khan Academy",
+   "youtube": "thXilnp5UNQ",
+   "mins": 6,
+   "why": "You will see molecules built from atoms, and why oxygen is written O₂.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Elements | Middle school chemistry | Khan Academy",
+   "channel": "Khan Academy",
+   "youtube": "PeNjuIQFd9U",
+   "mins": 5,
+   "why": "You will see what an element is and how each one gets its symbol.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
   }
  ],
  "applications": [
   "A medicine label lists its contents by chemical name. A pharmacist in any country can read what is in the strip.",
   "A fertiliser bag is marked NPK. The letters are the symbols of nitrogen, phosphorus and potassium, and the numbers say how much of each.",
   "A fire extinguisher marked CO₂ holds carbon dioxide. Fire fighters choose it for electrical fires, because the gas leaves no water behind.",
-  "A vehicle's pollution check measures CO, carbon monoxide, in the exhaust. Too much shows that the fuel is not burning fully.",
+  "A vehicle's pollution check measures CO, carbon monoxide, in the exhaust. Too much shows that the fuel is not burning fully. Burning without enough air gives CO: 2 C + O₂ → 2 CO. Burning with plenty of air gives CO₂: C + O₂ → CO₂.",
   "Astronomers find H₂O and CO₂ on other worlds from the colours of light that each formula takes in.",
   "A food chemist checks that the salt in a packet is NaCl with a little iodine compound added."
  ],

@@ -3,12 +3,12 @@
  "title": "Combination, decomposition, displacement, and the electrons underneath: oxidation and reduction",
  "level": 5,
  "summary": {
-  "text": "A cut apple turns brown in the air, and a slice dipped in lemon juice stays pale. What is the air doing to the apple, and what is the lemon doing to stop it? In this lesson you race four slices and find the answer. You sort reactions into combination, decomposition and displacement by what happens to the partners. Then you look underneath and find electrons passing from one substance to another, in rusting, in burning, in a browning apple and in your own breathing.",
+  "text": "Chemists sort reactions by what happens to the partners: they combine, split, or swap places. Underneath, many of these reactions pass electrons from one substance to another, and that is what oxidation and reduction mean. Rusting, burning, a browning apple and your own breathing are all oxidation. The lesson also tells how Indian smelters won iron and zinc from rock, and why sorting is a human choice.",
   "art": "Four apple slices on a steel plate, one bare and brown, one wrapped, one wet and one shining with lemon juice and still pale, with a clock beside them."
  },
  "intro": {
   "hook": "Look at an iron gate, a window grille or an old cycle chain. Find a patch of rust. Rub it with a finger and look at the red-brown powder. A magnet picks up iron filings easily. Would it pick up this powder as well as it picks up iron?",
-  "text": "Rust comes from iron, and it is no longer iron. It is a new substance with a new colour, and it crumbles where iron bends. Something from the air has joined the iron. In the Class 4 lesson on kinds of reactions, you sorted changes into joining, splitting, swapping and burning. Today you ask a deeper question. When substances change partners, what passes between them?",
+  "text": "You will race four slices of one apple, bare, wrapped and dipped, and watch which ones brown. You will read how an iron nail gets a red coat of copper in blue liquid. Then you will write each change as an equation and follow the electrons.",
   "art": "A child's finger with red-brown rust powder on it beside a rusty window grille."
  },
  "outcomes": [
@@ -23,14 +23,14 @@
  ],
  "explanations": [
   {
-   "concept": "Combination: two or more substances join into one new substance",
+   "concept": "Combination reactions",
    "status": "defined",
    "definition": "In a combination reaction, two or more substances react and form a single new substance. A substance made of two or more kinds of atom bonded together is called a compound.",
-   "description": "Chemists sort reactions by what happens to the partners. The first kind is combination. Two substances go in, and one comes out. Hydrogen gas and oxygen gas combine to make water. Carbon in charcoal combines with oxygen to make carbon dioxide. Iron combines slowly with oxygen and water from the air to make rust. In each case the atoms that were in two substances are now bonded in one. No atom is made and none is destroyed. Chemists write this as an equation with an arrow. Iron plus oxygen gives iron oxide. The arrow means 'changes into'.",
+   "description": "In a combination reaction, two or more substances join to make one new substance. Hydrogen and oxygen combine to make water: 2H₂ + O₂ → 2H₂O. This says that four hydrogen atoms and two oxygen atoms end up as two water molecules. Carbon in charcoal combines with oxygen to make carbon dioxide: C + O₂ → CO₂. Iron combines slowly with oxygen and water from the air to make rust. In short, 4Fe + 3O₂ → 2Fe₂O₃, though real rust also holds water. No atom is made and none is destroyed. They are only bonded in a new way. The arrow means 'changes into'.",
    "examples": [
-    "2H₂ + O₂ → 2H₂O. Four hydrogen atoms and two oxygen atoms go in, and the same atoms come out as two water molecules.",
-    "C + O₂ → CO₂, when charcoal burns.",
-    "Quicklime and water combine to make slaked lime, the chuna of whitewash, and give out a lot of heat. This one is for reading only, because quicklime burns skin."
+    "2H₂ + O₂ → 2H₂O. Hydrogen and oxygen join to make water.",
+    "C + O₂ → CO₂. Charcoal burns and makes carbon dioxide.",
+    "CaO + H₂O → Ca(OH)₂. Quicklime and water combine to make slaked lime, the chuna of whitewash, and give out a lot of heat. This one is for reading only, because quicklime burns skin."
    ],
    "perspectives": [],
    "one_view": "This is a way of sorting that chemists agree on. Its limits come in a later card.",
@@ -38,14 +38,14 @@
    "context": "This card names the first kind of reaction, in which substances join into one."
   },
   {
-   "concept": "Decomposition: one substance splits into two or more, and it needs energy",
+   "concept": "Decomposition reactions",
    "status": "defined",
    "definition": "In a decomposition reaction, a single compound breaks down into two or more simpler substances. Energy must be supplied as heat, light or electricity.",
-   "description": "Decomposition is the opposite pattern. One substance goes in, and two or more come out. Bonds must be broken, so energy has to be put in. Heat does it for baking soda. In a hot oven, the baking soda in a cake batter splits into washing soda, water and carbon dioxide gas. The gas makes the bubbles that lift the cake. Electricity does it for water, which splits into hydrogen and oxygen, as the Class 3 lesson on bonds shows with a pencil and a battery. Light does it for silver bromide, the pale compound on old camera film. Where light falls, tiny grains of dark silver form, and that makes the picture.",
+   "description": "In a decomposition reaction, one substance splits into two or more simpler ones, and energy must be put in. Heat does it for baking soda: 2NaHCO₃ → Na₂CO₃ + H₂O + CO₂. In a hot oven, the powder gives washing soda, water and carbon dioxide gas. The gas makes the bubbles that lift a cake. Electricity splits water: 2H₂O → 2H₂ + O₂. The Class 3 lesson on bonds does this with a pencil and a battery. Light splits silver bromide, the pale compound on old camera film: 2AgBr → 2Ag + Br₂. The dark grains of silver make the picture.",
    "examples": [
     "2NaHCO₃ → Na₂CO₃ + H₂O + CO₂, when baking soda is heated above about 80 degrees Celsius.",
     "2H₂O → 2H₂ + O₂, with electricity.",
-    "Dead leaves on a forest floor are broken down by fungi and bacteria into simpler substances that plants take up again. This is decomposition done by living beings, in many small steps."
+    "Dead leaves on a forest floor are broken down by fungi and bacteria into simpler substances that plants take up again. Living beings do this decomposition in many small steps."
    ],
    "perspectives": [],
    "one_view": "Chemists agree on this pattern and on the need for an energy supply.",
@@ -53,10 +53,10 @@
    "context": "This card names the second kind of reaction, in which one substance splits, and says it needs energy."
   },
   {
-   "concept": "Combination can undo decomposition: the lime that turns back into stone",
+   "concept": "Lime that turns back to stone",
    "status": "defined",
    "definition": "A cycle of reactions is a chain of changes that ends with the substance it began with.",
-   "description": "Limestone is a rock made of calcium carbonate. For thousands of years people have heated it in kilns to about 900 degrees Celsius. It decomposes into quicklime and carbon dioxide. Builders add water, and the quicklime combines with it to make slaked lime, a soft white paste. They spread the paste on a wall. Over months and years, the slaked lime combines with carbon dioxide from the air. It turns back into calcium carbonate, the same compound as the rock. One decomposition and then two more changes make a full circle. The wall is, in the end, a sheet of limestone that people shaped while it was soft.",
+   "description": "A decomposition can be undone by combinations. Limestone is calcium carbonate. For thousands of years, people have heated it in kilns to about 900 degrees Celsius: CaCO₃ → CaO + CO₂. The rock splits into quicklime and carbon dioxide. Builders add water, and the quicklime combines with it: CaO + H₂O → Ca(OH)₂. This soft white paste is slaked lime. Spread on a wall, it slowly takes carbon dioxide from the air: Ca(OH)₂ + CO₂ → CaCO₃ + H₂O. It becomes calcium carbonate again, the same compound as the rock. One decomposition and two more changes make a full circle.",
    "examples": [
     "Heat: CaCO₃ → CaO + CO₂. Water: CaO + H₂O → Ca(OH)₂. Air: Ca(OH)₂ + CO₂ → CaCO₃ + H₂O.",
     "The smooth white lime plaster on old houses in Chettinad, Tamil Nadu, hardened in this way.",
@@ -76,13 +76,13 @@
    "context": "This card joins the first two kinds of reaction in one real cycle, from limestone to wall plaster and back."
   },
   {
-   "concept": "Displacement: one element takes another's place in a compound",
+   "concept": "Displacement reactions",
    "status": "defined",
    "definition": "In a displacement reaction, an element reacts with a compound and takes the place of another element in it. The element that was displaced is set free.",
-   "description": "In the third kind of reaction, an element meets a compound and pushes one partner out. Copper sulphate is a blue compound of copper, sulphur and oxygen. Dissolve it in water and put in a clean iron nail. Within minutes a red-brown coat of copper metal covers the nail. Over an hour the blue of the liquid fades to pale green. Iron has gone into the liquid and taken copper's place in the compound. The copper has come out as metal. Iron plus copper sulphate gives iron sulphate plus copper. The same number of each atom is there before and after. Only the partners have changed.",
+   "description": "In a displacement reaction, an element takes the place of another element in a compound, and the other element is set free. Copper sulphate is a blue compound of copper, sulphur and oxygen. Put a clean iron nail into its solution. Within minutes, a red-brown coat of copper metal covers the nail. Over an hour, the blue fades to pale green: Fe + CuSO₄ → FeSO₄ + Cu. Iron has taken copper's place, and copper has come out as metal. The same number of each atom is there before and after. Only the partners have changed.",
    "examples": [
     "Fe + CuSO₄ → FeSO₄ + Cu.",
-    "Zinc dropped into the same blue liquid also gets a copper coat.",
+    "Zn + CuSO₄ → ZnSO₄ + Cu. Zinc dropped into the same blue liquid also gets a copper coat.",
     "A piece of copper put into iron sulphate solution does nothing. The reaction goes one way only."
    ],
    "perspectives": [],
@@ -91,12 +91,12 @@
    "context": "This card names the third kind of reaction, in which one element pushes another out of a compound."
   },
   {
-   "concept": "The reactivity series says which metal displaces which",
+   "concept": "The reactivity series",
    "status": "defined",
    "definition": "The reactivity series is a list of metals in order of how readily they react. A metal displaces any metal below it in the list from that metal's compounds.",
-   "description": "Iron displaces copper, and copper cannot displace iron. Chemists tested many pairs like this and put the metals in order. The list runs from the most reactive to the least: potassium, sodium, calcium, magnesium, aluminium, zinc, iron, lead, copper, silver, gold. Any metal can displace the ones below it. The list also explains where metals are found. Gold is at the bottom. It hardly reacts with anything, so people find it in rock and river sand as shining metal. Iron is higher up. In nature it is always found combined with oxygen, as red and black rock called ore. Aluminium is higher still, and holds its oxygen so firmly that nobody could free the metal until the 1800s.",
+   "description": "The reactivity series lists metals from most reactive to least: potassium, sodium, calcium, magnesium, aluminium, zinc, iron, lead, copper, silver, gold. A metal displaces any metal below it. Iron displaces copper, and copper cannot displace iron. Zinc displaces iron: Zn + FeSO₄ → ZnSO₄ + Fe. Copper displaces silver: Cu + 2AgNO₃ → Cu(NO₃)₂ + 2Ag. The list also tells where metals are found. Gold hardly reacts with anything, so people find it as shining metal in rock and river sand. Iron is found as red and black ore, joined with oxygen. Aluminium holds its oxygen so firmly that nobody freed the metal until the 1800s.",
    "examples": [
-    "Zinc is above iron, so zinc displaces iron. Silver is below copper, so copper displaces silver.",
+    "Zn + FeSO₄ → ZnSO₄ + Fe, because zinc is above iron.",
     "Gold jewellery in museums, more than 2,000 years old, still shines. Iron tools of the same age are mostly rust.",
     "Sodium is so reactive that it is never found as a metal in nature, only in compounds such as common salt."
    ],
@@ -106,14 +106,14 @@
    "context": "This card gives the order of metals that predicts every displacement."
   },
   {
-   "concept": "Double displacement: two compounds swap partners",
+   "concept": "Double displacement reactions",
    "status": "defined",
    "definition": "In a double displacement reaction, two compounds exchange parts and form two new compounds. Often one of the new compounds does not dissolve, and it appears as a solid called a precipitate.",
-   "description": "Sometimes no free element is involved. Two compounds meet in water, and each gives its partner to the other. Water in many places in India, especially borewell water, is 'hard'. It holds dissolved calcium compounds. Soap is a compound of sodium. When soap meets hard water, the calcium and the sodium swap places. The new calcium compound does not dissolve. It shows up as grey-white scum on the bucket. One fizz in the kitchen holds two kinds of reaction. Baking soda and vinegar first swap partners and make carbonic acid. The carbonic acid then decomposes at once into water and carbon dioxide gas. So sorting a reaction sometimes means finding the steps inside it.",
+   "description": "In a double displacement reaction, two compounds meet in water and swap partners. Often one new compound does not dissolve, and it shows up as a solid. Borewell water in many places in India is 'hard', which means it holds dissolved calcium compounds. Soap is a compound of sodium. In hard water, calcium and sodium swap places: 2C₁₇H₃₅COONa + CaSO₄ → (C₁₇H₃₅COO)₂Ca + Na₂SO₄. The calcium soap does not dissolve, and it floats as grey-white scum. Calcium sulphate is one example of a calcium compound in hard water. A reaction can also hold two kinds of step. Baking soda and vinegar swap partners first: NaHCO₃ + CH₃COOH → CH₃COONa + H₂CO₃. The carbonic acid then splits at once: H₂CO₃ → H₂O + CO₂. That is the fizz.",
    "examples": [
-    "Soap in rainwater or filtered soft water lathers easily. In hard borewell water the same soap makes scum first.",
-    "Step 1: baking soda + vinegar → sodium acetate + carbonic acid. Step 2: carbonic acid → water + carbon dioxide.",
-    "The white crust inside a kettle forms when dissolved calcium compounds change into calcium carbonate, which does not dissolve."
+    "Soap in rainwater lathers easily. In hard borewell water, the same soap makes scum first.",
+    "Step 1: NaHCO₃ + CH₃COOH → CH₃COONa + H₂CO₃. Step 2: H₂CO₃ → H₂O + CO₂.",
+    "The white crust inside a kettle forms when heat turns dissolved calcium compounds into calcium carbonate: Ca(HCO₃)₂ → CaCO₃ + H₂O + CO₂."
    ],
    "perspectives": [],
    "one_view": "Chemists agree on this pattern. Whether a reaction counts as one step or two depends on how closely it is examined.",
@@ -121,13 +121,13 @@
    "context": "This card adds the pattern in which two compounds exchange partners, and shows that one fizz can hold two kinds of reaction."
   },
   {
-   "concept": "Oxidation first meant gaining oxygen, and rusting and burning are both oxidation",
+   "concept": "Oxidation: gaining oxygen",
    "status": "defined",
    "definition": "In its first meaning, oxidation is a reaction in which a substance combines with oxygen.",
-   "description": "About one-fifth of the air is oxygen gas. Many combination reactions are reactions with this oxygen, and they have their own name, oxidation. When a candle or firewood burns, the fuel combines with oxygen quickly, with heat and light. When iron rusts, the iron combines with oxygen slowly, over weeks, with water helping. The speeds are very different. The kind of reaction is the same. One test shows that rusting really adds something from the air. Weigh clean iron, let all of it rust, and weigh again. It has become heavier. Ten grams of iron make about fourteen grams of dry iron oxide. The extra four grams are oxygen.",
+   "description": "Oxidation first meant a substance combining with oxygen, which is about one-fifth of the air. Burning and rusting are both oxidation. A fuel burning combines with oxygen quickly, giving heat and light: CH₄ + 2O₂ → CO₂ + 2H₂O. Methane, the gas in many kitchens, burns this way. Iron rusting combines with oxygen slowly, over weeks, with water helping: 4Fe + 3O₂ → 2Fe₂O₃. The speeds differ, but the kind of reaction is the same. A weighing shows that rusting adds something from the air. Ten grams of iron make about fourteen grams of dry iron oxide. The extra four grams are oxygen.",
    "examples": [
-    "A cycle left out through one monsoon in Mumbai or Kochi shows rust on every scratch.",
     "Burning: fast oxidation, finished in minutes. Rusting: slow oxidation, taking weeks to years.",
+    "2Mg + O₂ → 2MgO. Magnesium ribbon burns with a white flash.",
     "Wet steel wool in an upturned tumbler standing in water uses up oxygen as it rusts. In a few days the water inside rises by about one-fifth of the tumbler's height."
    ],
    "perspectives": [
@@ -141,10 +141,10 @@
    "one_view": "Burning and rusting were weighed by many chemists after Lavoisier, and all of them found that both add something from the air."
   },
   {
-   "concept": "Reduction first meant taking oxygen away, and it is how metal is won from rock",
+   "concept": "Reduction: losing oxygen",
    "status": "defined",
    "definition": "In its first meaning, reduction is a reaction in which a compound loses oxygen. An ore is a rock from which a metal can be obtained.",
-   "description": "Iron ore is iron already combined with oxygen. To get iron metal, the oxygen must be taken away. This is called reduction. For about three thousand years people have done it with charcoal, which is nearly pure carbon. In a very hot furnace, carbon takes the oxygen from the ore. The ore is 'led back' to metal, which is what the old word reduce meant. Indian smelters were among the best in the world. The iron pillar in Delhi was made about 400 CE. It is over seven metres long, with about one metre of that under the ground, and weighs more than six tonnes. After sixteen centuries in the open it has hardly rusted.",
+   "description": "Reduction first meant a compound losing oxygen. This is how people win metal from rock. Iron ore is iron already joined with oxygen. In a very hot furnace, charcoal, which is nearly pure carbon, burns to carbon monoxide: 2C + O₂ → 2CO. The carbon monoxide takes the oxygen from the ore: Fe₂O₃ + 3CO → 2Fe + 3CO₂. The ore is 'led back' to metal, which is what the old word reduce meant. People have done this for about three thousand years. Indian smelters were among the best in the world. The iron pillar in Delhi, made about 400 CE, is over seven metres long and weighs more than six tonnes. After sixteen centuries in the open, it has hardly rusted.",
    "examples": [
     "Fe₂O₃ + 3CO → 2Fe + 3CO₂. The carbon monoxide comes from the charcoal.",
     "The Agaria, an Adivasi community of central India, smelted iron in small clay furnaces for many generations.",
@@ -164,13 +164,13 @@
    "context": "This card gives the first meaning of reduction, and shows it in the old Indian craft of making iron."
   },
   {
-   "concept": "Oxidation and reduction always happen together",
+   "concept": "Redox: always a pair",
    "status": "defined",
    "definition": "A redox reaction is a reaction in which one substance is oxidised while another is reduced. The word joins 'reduction' and 'oxidation'.",
-   "description": "Look again at the furnace. The ore loses oxygen, so the ore is reduced. Where does the oxygen go? The carbon takes it and becomes carbon dioxide. The carbon has gained oxygen, so the carbon is oxidised. The two changes are one event seen from two sides. Oxygen atoms cannot vanish, so anything that loses them must hand them to something else. This is true every time. When a candle burns, the wax is oxidised and the oxygen gas is reduced. Chemists call the pair a redox reaction. If you find an oxidation, you can always ask what was reduced. There is always an answer.",
+   "description": "Oxidation and reduction always happen together, and the pair is called a redox reaction. Look again at the furnace: Fe₂O₃ + 3CO → 2Fe + 3CO₂. The ore loses oxygen, so it is reduced. The carbon monoxide gains that oxygen, so it is oxidised. These are one event seen from two sides. Oxygen atoms cannot vanish, so whatever loses them must hand them to something else. In burning methane, CH₄ + 2O₂ → CO₂ + 2H₂O, the methane is oxidised and the oxygen is reduced. If you find an oxidation, you can always ask what was reduced. There is always an answer.",
    "examples": [
-    "Furnace: iron oxide is reduced, carbon is oxidised.",
-    "Rusting: iron is oxidised, oxygen from the air is reduced.",
+    "Furnace: the iron oxide is reduced, and the carbon monoxide is oxidised.",
+    "Rusting, 4Fe + 3O₂ → 2Fe₂O₃: iron is oxidised, and oxygen from the air is reduced.",
     "A see-saw: one end cannot go up unless the other end goes down."
    ],
    "perspectives": [],
@@ -179,12 +179,12 @@
    "context": "This card shows that oxidation and reduction are two halves of one event."
   },
   {
-   "concept": "The deeper meaning: oxidation is losing electrons, and reduction is gaining them",
+   "concept": "Oxidation as losing electrons",
    "status": "defined",
    "definition": "Oxidation is the loss of electrons. Reduction is the gain of electrons. Electrons are the tiny negatively charged particles on the outside of every atom.",
-   "description": "Chemists then met reactions that looked just like oxidation but had no oxygen in them. Sodium metal reacts with chlorine gas to make common salt. They asked what is the same in all these cases. The answer is electrons. An oxygen atom attracts electrons strongly. When iron combines with oxygen, each iron atom gives up electrons and the oxygen takes them. So the deeper meaning is this. To be oxidised is to lose electrons. To be reduced is to gain them. Now look at the nail in copper sulphate. Each iron atom gives two electrons to a copper particle in the liquid. Iron is oxidised, copper is reduced, and no oxygen moves at all. Batteries use this passing of electrons, as the lessons on electrochemistry show.",
+   "description": "In the deeper meaning, oxidation is losing electrons and reduction is gaining them. Chemists found reactions that looked like oxidation but had no oxygen. Sodium metal reacts with chlorine gas to make common salt: 2Na + Cl₂ → 2NaCl. Each sodium atom gives an electron to a chlorine atom. Now look at the nail in copper sulphate. Each iron atom gives two electrons to a copper particle in the liquid. Fe → Fe²⁺ + 2e− shows iron being oxidised. Cu²⁺ + 2e− → Cu shows copper being reduced. No oxygen moves at all. Batteries use this passing of electrons, as the lessons on electrochemistry show.",
    "examples": [
-    "Sodium and chlorine: each sodium atom loses one electron and each chlorine atom gains one.",
+    "2Na + Cl₂ → 2NaCl. Each sodium atom loses one electron and each chlorine atom gains one.",
     "A displacement of one metal by another is always a redox reaction.",
     "A memory aid in English: 'OIL RIG', for Oxidation Is Loss, Reduction Is Gain."
    ],
@@ -202,14 +202,14 @@
    "context": "This card gives the modern meaning of oxidation and reduction, by electrons lost and gained."
   },
   {
-   "concept": "Some reactions are not redox, so there are two ways of sorting",
+   "concept": "Redox and not redox",
    "status": "defined",
    "definition": "A reaction is redox if electrons pass from one substance to another. If no substance gains or loses electrons, the reaction is not redox.",
-   "description": "Not every reaction passes electrons. When soap meets hard water, calcium and sodium swap partners. Each keeps the same number of electrons that it had before. Nothing is oxidised and nothing is reduced. The same is true of baking soda and vinegar. So there are now two ways to sort a reaction. One asks about the pattern of partners: combination, decomposition, displacement or double displacement. The other asks about electrons: redox or not. The two ways cut across each other. Rusting is a combination and a redox reaction. Quicklime joining water is a combination and not redox. Each way of sorting shows something the other hides.",
+   "description": "Redox needs electrons to pass between substances, and many reactions pass none. When soap meets hard water, calcium and sodium swap partners. Each keeps the same number of electrons, so nothing is oxidised or reduced. The same is true of baking soda and vinegar. So there are two ways to sort a reaction. One asks about the partners: combination, decomposition, displacement or double displacement. The other asks about electrons: redox or not. The two ways cut across each other. 4Fe + 3O₂ → 2Fe₂O₃ is a combination and redox. CaO + H₂O → Ca(OH)₂ is a combination and not redox.",
    "examples": [
-    "Iron + oxygen → rust: combination, redox.",
-    "Quicklime + water → slaked lime: combination, not redox.",
-    "Iron + copper sulphate: displacement, redox. Soap + hard water: double displacement, not redox."
+    "4Fe + 3O₂ → 2Fe₂O₃: combination, redox.",
+    "CaO + H₂O → Ca(OH)₂: combination, not redox.",
+    "Fe + CuSO₄ → FeSO₄ + Cu: displacement, redox. Soap with hard water: double displacement, not redox."
    ],
    "perspectives": [],
    "one_view": "Both ways of sorting are standard. Which one a chemist uses depends on the question being asked.",
@@ -217,14 +217,14 @@
    "context": "This card shows that the four patterns and the redox test are two separate ways of sorting the same reactions."
   },
   {
-   "concept": "A cut apple browns by oxidation, and lemon juice is oxidised in its place",
+   "concept": "Why a cut apple browns",
    "status": "defined",
    "definition": "An enzyme is a protein made by a living cell. It speeds up one particular reaction. An antioxidant is oxidised easily, so it protects other substances from oxidation.",
-   "description": "Inside an apple's cells are colourless substances and, kept apart from them, an enzyme. A knife breaks the cells open. Now the enzyme, the colourless substances and oxygen from the air all meet. The enzyme helps the oxygen take electrons from the colourless substances. They are oxidised, and they join into brown compounds. Lemon juice stops this in two ways. Lemon juice holds vitamin C, which gives up electrons very easily. The oxygen takes electrons from the vitamin C first, and the apple's own substances are left alone. Lemon juice is also acidic, and the enzyme works slowly in acid. A wrapped slice stays pale for a simpler reason. Little oxygen can reach it.",
+   "description": "A cut apple browns because oxygen oxidises substances in it, and lemon juice stops this. Inside an apple's cells are colourless substances and, kept apart from them, an enzyme. A knife breaks the cells open, and the enzyme, the colourless substances and oxygen from the air all meet. The enzyme helps the oxygen take electrons from the colourless substances. They join into brown compounds. Lemon juice has vitamin C, which gives up electrons very easily. So the oxygen takes electrons from the vitamin C first, and the apple is left alone. Lemon juice is also acidic, and the enzyme works slowly in acid. A wrapped slice stays pale because little oxygen can reach it.",
    "examples": [
     "Brinjal, potato, banana and raw plantain brown in the same way.",
     "Cooks in Tamil Nadu and Kerala drop cut raw banana and brinjal into water with a little buttermilk or tamarind. The water keeps oxygen out and the acid slows the enzyme.",
-    "Green tea leaves are rolled and left in air to make black tea in Assam and the Nilgiris. The browning is the same enzyme at work."
+    "Tea leaves are rolled and left in air to make black tea in Assam and the Nilgiris. The browning is the same enzyme at work."
    ],
    "perspectives": [
     {
@@ -237,10 +237,10 @@
    "one_view": "Browning of cut fruit by an enzyme and oxygen has been studied in many laboratories, and the account here is the one chemists agree on."
   },
   {
-   "concept": "Breathing feeds a slow, stepwise oxidation in every cell",
+   "concept": "Breathing is slow oxidation",
    "status": "defined",
    "definition": "Respiration is the set of reactions in living cells that oxidises food, such as the sugar glucose, and releases energy the cell can use.",
-   "description": "You breathe in oxygen and breathe out carbon dioxide. A burning candle does the same. Inside your cells, glucose from your food is oxidised. Overall, glucose and oxygen become carbon dioxide and water, and energy is released. That is the same overall reaction as burning sugar. The difference is in the steps. A flame releases the energy all at once as heat and light. A cell passes the electrons from glucose down a chain of many small steps. At each step the cell catches a little of the energy and stores it. Most of these steps happen in mitochondria, small parts inside the cell. So your body is carrying out oxidation every second, at body temperature, with no flame.",
+   "description": "In every cell, your body oxidises food slowly, in many small steps. You breathe in oxygen and breathe out carbon dioxide, as a burning candle does. Inside your cells, glucose from food is oxidised: C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O. This is the same overall reaction as burning sugar, and it releases energy. A flame releases the energy all at once as heat and light. A cell passes the electrons from glucose down a chain of many small steps. At each step, the cell catches a little energy and stores it. Most steps happen in mitochondria, small parts inside the cell. So your body does oxidation every second, at body temperature, with no flame.",
    "examples": [
     "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O, the overall reaction of both burning glucose and respiration.",
     "Breathe onto a cold steel plate. The mist is water, and some of that water was made in your cells in this reaction.",
@@ -260,10 +260,10 @@
    "context": "This card shows that respiration in living cells is oxidation carried out in many small steps."
   },
   {
-   "concept": "Plants run the reaction the other way, and living beings filled the air with oxygen",
+   "concept": "Photosynthesis and oxygen",
    "status": "defined",
    "definition": "Photosynthesis is the set of reactions in which plants, algae and some bacteria use light to turn carbon dioxide and water into sugar and oxygen gas.",
-   "description": "Respiration oxidises sugar to carbon dioxide. Photosynthesis goes the opposite way. A leaf uses the energy of sunlight to reduce carbon dioxide to sugar. The electrons for this are taken from water. The water is oxidised, and oxygen gas is released. The young Earth had almost no oxygen gas in its air. Then tiny living beings called cyanobacteria began to photosynthesise. At first the oxygen did not stay in the air. Iron dissolved in the old seas was oxidised and sank as rust. It lies today in red-banded rocks, including the iron ore hills of Karnataka, Odisha and Jharkhand, mostly over 2.5 billion years old. About 2.4 billion years ago, oxygen at last built up in the air. So the ore in the furnace was most likely oxidised with the help of living beings long ago.",
+   "description": "Photosynthesis runs respiration backwards: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂, with light. A leaf uses sunlight to reduce carbon dioxide to sugar. The electrons come from water. The water is oxidised, and oxygen gas is released: 2H₂O → O₂ + 4H⁺ + 4e−. The young Earth had almost no oxygen gas in its air. Then tiny living beings called cyanobacteria began to photosynthesise. At first, the oxygen did not stay in the air. Iron dissolved in the old seas was oxidised and sank as rust. It lies today in red-banded rocks, including the iron ore hills of Karnataka, Odisha and Jharkhand, mostly over 2.5 billion years old. About 2.4 billion years ago, oxygen at last built up in the air. So the ore in the furnace was most likely oxidised with the help of living beings long ago.",
    "examples": [
     "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂, with light. It is the respiration equation read backwards.",
     "The oxygen you breathe in now was released by a plant, an alga or a cyanobacterium.",
@@ -275,14 +275,14 @@
    "context": "This card shows photosynthesis as the reverse redox reaction to respiration, and tells how living beings put oxygen in the air."
   },
   {
-   "concept": "Some metals are protected by their own oxide, and iron is not",
+   "concept": "Oxide layers and corrosion",
    "status": "defined",
    "definition": "Corrosion is the slow damage of a metal by reaction with its surroundings. Some metals form an oxide layer that seals the surface and stops further reaction.",
-   "description": "Aluminium is above iron in the reactivity series. So it should corrode faster than iron. Yet an aluminium vessel lasts for decades and an iron one rusts in a season. The reason is the oxide itself. Fresh aluminium reacts with air within seconds. The aluminium oxide that forms is a hard, clear layer, a few millionths of a millimetre thick. It clings to the metal and seals it, so no more oxygen gets through. Iron oxide behaves differently. Rust is loose and flaky. It lets water and air through, and it falls away and bares fresh iron. So iron goes on rusting until nothing is left. What matters is how the product of the reaction sits on the metal.",
+   "description": "Some metals are sealed by their own oxide, and iron is not. Aluminium is above iron in the reactivity series, so it should corrode faster. Yet an aluminium vessel lasts for decades, and an iron one rusts in a season. Fresh aluminium reacts with air within seconds: 4Al + 3O₂ → 2Al₂O₃. The aluminium oxide is a hard, clear layer, a few millionths of a millimetre thick. It clings to the metal and stops more oxygen getting through. Rust is different. It is loose and flaky. It lets water and air through, and it falls away and bares fresh iron. So iron goes on rusting until nothing is left. What matters is how the product of the reaction sits on the metal.",
    "examples": [
     "Stainless steel is iron with at least about one-tenth chromium. The chromium forms a thin sealing oxide, which is why a steel tumbler does not rust.",
     "Old copper roofs and statues turn green. The green layer is a copper compound that also protects the metal below.",
-    "Silver anklets turn black. That layer is silver sulphide, made with sulphur compounds in the air, and no oxygen is in it. It is still an oxidation, because the silver has lost electrons."
+    "4Ag + 2H₂S + O₂ → 2Ag₂S + 2H₂O. Silver anklets turn black with sulphur compounds in the air. The black layer is silver sulphide, with no oxygen in it. It is still oxidation, because the silver has lost electrons."
    ],
    "perspectives": [],
    "one_view": "These layers have been measured and chemists agree on how they protect.",
@@ -290,10 +290,10 @@
    "context": "This card explains why a more reactive metal such as aluminium can outlast iron."
   },
   {
-   "concept": "A flame is a redox reaction, and oxygen is not the only substance that can take the electrons",
+   "concept": "Oxidising and reducing agents",
    "status": "defined",
    "definition": "An oxidising agent is a substance that takes electrons from another substance, and is reduced. A reducing agent is a substance that gives electrons, and is oxidised.",
-   "description": "In a flame, the fuel gives electrons and oxygen takes them. Chemists call the taker the oxidising agent and the giver the reducing agent. Oxygen from the air is the usual taker on Earth. Other substances can do the same work. A rocket flies above the air, so it carries its own oxidising agent in a tank. The top stage of the LVM3 rocket of the Indian Space Research Organisation, which launched Chandrayaan-3 in 2023, burns liquid hydrogen with liquid oxygen. The only product is water. Because a fire needs a giver, a taker and enough heat to start, removing any one of the three puts it out.",
+   "description": "An oxidising agent takes electrons and is reduced. A reducing agent gives electrons and is oxidised. In a flame, the fuel is the giver and oxygen is the taker. On Earth, oxygen from the air is the usual taker. Other substances can do the same work. A rocket flies above the air, so it carries its own oxidising agent in a tank. ISRO's LVM3 rocket launched Chandrayaan-3 in 2023. Its upper stage burns liquid hydrogen with liquid oxygen: 2H₂ + O₂ → 2H₂O. The only product is water. A fire needs fuel, oxygen and enough heat to start. Removing any one of the three puts it out.",
    "examples": [
     "A fire blanket and a carbon dioxide extinguisher keep the oxidising agent, oxygen, away from the fuel.",
     "Water on a wood fire takes away heat.",
@@ -305,10 +305,10 @@
    "context": "This card names the giver and the taker of electrons in a redox reaction, using fire and a rocket."
   },
   {
-   "concept": "Indian metal workers reduced zinc ore centuries before the chemistry was written",
+   "concept": "Zinc from Zawar",
    "status": "defined",
    "definition": "Zinc is a metal that boils at 907 degrees Celsius, which is below the temperature needed to reduce its ore. So zinc leaves the furnace as a vapour, a gas, and must be cooled and caught.",
-   "description": "Zinc was one of the hardest metals to win from rock. In a furnace hot enough to reduce the ore, the zinc comes off as a vapour. If the vapour meets air, it is oxidised straight back. At Zawar in Rajasthan, workers solved this by about the 12th century CE, and perhaps earlier. They packed ore and charcoal into clay pots, sealed them, and placed them upside down over a cool chamber. The zinc vapour passed down a clay tube, away from the air, and dripped out as liquid metal. Archaeologists found rows of these pots still in place. Europe learnt to make zinc in the 1700s, by a method much like this one. Some historians think the idea came from Asia, since zinc from India was sold in Europe from about 1600. No record shows how it travelled.",
+   "description": "Indian metal workers made zinc centuries before the chemistry was written. Carbon reduces zinc oxide: 2ZnO + C → 2Zn + CO₂. But the furnace is hotter than 907 degrees Celsius, where zinc boils, so the zinc leaves as a vapour. Meeting air, the vapour is oxidised straight back: 2Zn + O₂ → 2ZnO. At Zawar in Rajasthan, workers solved this by about the 12th century CE, and perhaps earlier. They sealed ore and charcoal in clay pots and set them upside down over a cool chamber. The vapour passed down a clay tube, away from the air, and dripped out as liquid metal. Europe learnt to make zinc in the 1700s. Zinc from India was sold there from about 1600. Some historians think the idea came from Asia, but no record shows how it travelled.",
    "examples": [
     "Zinc and copper together make brass, the metal of many lamps and vessels.",
     "The heaps of used clay pots at Zawar show that zinc was made there on a large scale.",
@@ -328,10 +328,10 @@
    "context": "This card shows an Indian solution to a hard reduction problem, getting zinc from its ore."
   },
   {
-   "concept": "In many redox reactions no electron fully leaves, and chemists count as if it did",
+   "concept": "Oxidation states: bookkeeping",
    "status": "idea",
    "definition": "An oxidation state is a number chemists give to an atom in a compound. It is the charge the atom would have if every shared electron were handed wholly to the atom that attracts it more.",
-   "description": "When sodium meets chlorine, an electron really does move from one atom to the other. Burning methane is less clear. Carbon dioxide and water are made, and in them every electron is still shared between atoms. Nothing has been handed over completely. The shared electrons have only shifted nearer to oxygen. To keep track, chemists use a rule. They pretend that each shared pair belongs wholly to the atom that attracts it more. Then they work out a number for each atom, called its oxidation state. If the number goes up, they say the atom was oxidised. The rule works very well. But it is bookkeeping, and the world body of chemists revised its definition as recently as 2016.",
+   "description": "An oxidation state is a number chemists give each atom to keep track of electrons. When sodium meets chlorine, an electron really moves. Burning methane is less clear: CH₄ + 2O₂ → CO₂ + 2H₂O. In carbon dioxide and water, every electron is still shared between atoms. Nothing is handed over completely. The shared electrons have only shifted nearer to oxygen. So chemists pretend each shared pair belongs wholly to the atom that attracts it more. Then they work out a number for each atom. If the number goes up, the atom is said to be oxidised. The rule works very well. But it is bookkeeping, and the world body of chemists revised its definition as recently as 2016.",
    "examples": [
     "Carbon in methane is counted as minus 4. Carbon in carbon dioxide is counted as plus 4. So carbon is said to be oxidised.",
     "No instrument can read an oxidation state straight off an atom.",
@@ -351,10 +351,10 @@
    "context": "This card says honestly that 'losing electrons' is often a way of counting shared electrons, and not a full hand-over."
   },
   {
-   "concept": "The kinds of reaction are our way of sorting, and nature does not always fit them",
+   "concept": "Sorting reactions: a human choice",
    "status": "debated",
    "definition": "A classification is a set of groups that people make to organise what they observe. A good one helps prediction, and none is final.",
-   "description": "This lesson has used two ways of sorting reactions. Both are useful, and both leak. A candle flame involves hundreds of separate steps, and no single box holds them. Many reactions in living cells are no clear combination, decomposition or displacement. Some chemists think the four patterns should be dropped from school books. They would sort every reaction by what moves: an electron, a proton or a pair of electrons. Others reply that the four patterns are the easiest way to begin, because a learner can see the partners change. There is no experiment that can settle this. It is a disagreement about which way of looking helps most.",
+   "description": "The kinds of reaction are our way of sorting, and nature does not always fit them. This lesson used two ways of sorting, and both leak. A candle flame involves hundreds of separate steps, and no single box holds them. Baking soda with vinegar is a double displacement and then a decomposition: NaHCO₃ + CH₃COOH → CH₃COONa + H₂CO₃, then H₂CO₃ → H₂O + CO₂. Some chemists think the four patterns should be dropped from school books. They would sort every reaction by what moves: an electron, a proton or a pair of electrons. Others reply that the four patterns are the easiest way to begin, because a learner can see the partners change. No experiment can settle this. It is a disagreement about which way of looking helps most.",
    "examples": [
     "Baking soda and vinegar: double displacement, then decomposition.",
     "A burning candle: a combination with oxygen overall, a decomposition of wax on the way, and redox throughout.",
@@ -661,8 +661,8 @@
   {
    "term": "Reaction",
    "meaning": "A change in which atoms in some substances are rearranged to make new substances.",
-   "example": "Iron turning to rust is a reaction.",
-   "art": "A simple drawing for the card 'Reaction': iron turning to rust is a reaction."
+   "example": "Iron, oxygen and water making rust: 4Fe + 3O₂ → 2Fe₂O₃.",
+   "art": "A simple drawing for the card 'Reaction': iron, oxygen and water making rust: 4Fe + 3O₂ → 2Fe₂O₃."
   },
   {
    "term": "Substance",
@@ -684,21 +684,21 @@
   },
   {
    "term": "Chemical equation",
-   "meaning": "A line that shows what goes into a reaction and what comes out, with an arrow that means 'changes into'.",
-   "example": "Iron + oxygen → iron oxide is an equation for rusting.",
-   "art": "A simple drawing for the card 'Chemical equation': iron + oxygen → iron oxide is an equation for rusting."
+   "meaning": "A line that shows what goes into a reaction and what comes out, with an arrow that means 'changes into'. The same number of each atom is on both sides.",
+   "example": "2H₂ + O₂ → 2H₂O shows hydrogen and oxygen making water.",
+   "art": "A simple drawing for the card 'Chemical equation': 2H₂ + O₂ → 2H₂O shows hydrogen and oxygen making water."
   },
   {
    "term": "Combination reaction",
    "meaning": "A reaction in which two or more substances join to make one new substance.",
-   "example": "Iron, oxygen and water from the air combine to make rust.",
-   "art": "A simple drawing for the card 'Combination reaction': iron, oxygen and water from the air combine to make rust."
+   "example": "C + O₂ → CO₂, charcoal joining oxygen.",
+   "art": "A simple drawing for the card 'Combination reaction': c + O₂ → CO₂, charcoal joining oxygen."
   },
   {
    "term": "Decomposition reaction",
    "meaning": "A reaction in which one substance splits into two or more simpler substances.",
-   "example": "Baking soda heated in a cake splits into washing soda, water and carbon dioxide.",
-   "art": "A simple drawing for the card 'Decomposition reaction': baking soda heated in a cake splits into washing soda, water and carbon dioxide."
+   "example": "2NaHCO₃ → Na₂CO₃ + H₂O + CO₂, baking soda heated in a cake.",
+   "art": "A simple drawing for the card 'Decomposition reaction': 2NaHCO₃ → Na₂CO₃ + H₂O + CO₂, baking soda heated in a cake."
   },
   {
    "term": "Limestone",
@@ -708,9 +708,9 @@
   },
   {
    "term": "Quicklime",
-   "meaning": "A white solid made by heating limestone. It gets very hot with water and burns skin, so it is for reading only.",
-   "example": "Builders add water to quicklime to make a paste for walls.",
-   "art": "A simple drawing for the card 'Quicklime': builders add water to quicklime to make a paste for walls."
+   "meaning": "A white solid made by heating limestone, such as the lime of old kilns. It gets very hot with water and burns skin, so it is for reading only.",
+   "example": "CaO + H₂O → Ca(OH)₂, quicklime making a wall paste.",
+   "art": "A simple drawing for the card 'Quicklime': caO + H₂O → Ca(OH)₂, quicklime making a wall paste."
   },
   {
    "term": "Slaked lime",
@@ -727,8 +727,8 @@
   {
    "term": "Displacement reaction",
    "meaning": "A reaction in which an element takes the place of another element in a compound.",
-   "example": "Iron takes copper's place in blue copper sulphate.",
-   "art": "A simple drawing for the card 'Displacement reaction': iron takes copper's place in blue copper sulphate."
+   "example": "Fe + CuSO₄ → FeSO₄ + Cu, iron taking copper's place in blue copper sulphate.",
+   "art": "A simple drawing for the card 'Displacement reaction': fe + CuSO₄ → FeSO₄ + Cu, iron taking copper's place in blue copper sulphate."
   },
   {
    "term": "Copper sulphate",
@@ -739,8 +739,8 @@
   {
    "term": "Reactivity series",
    "meaning": "A list of metals in order of how readily they react. A metal in the list displaces any metal below it.",
-   "example": "Zinc is above iron, so zinc displaces iron.",
-   "art": "A simple drawing for the card 'Reactivity series': zinc is above iron, so zinc displaces iron."
+   "example": "Copper is above silver, so Cu + 2AgNO₃ → Cu(NO₃)₂ + 2Ag.",
+   "art": "A simple drawing for the card 'Reactivity series': copper is above silver, so Cu + 2AgNO₃ → Cu(NO₃)₂ + 2Ag."
   },
   {
    "term": "Ore",
@@ -751,8 +751,8 @@
   {
    "term": "Double displacement reaction",
    "meaning": "A reaction in which two compounds swap partners to make two new compounds.",
-   "example": "Soap and hard water swap partners and make scum.",
-   "art": "A simple drawing for the card 'Double displacement reaction': soap and hard water swap partners and make scum."
+   "example": "Soap and hard water swap partners: 2C₁₇H₃₅COONa + CaSO₄ → (C₁₇H₃₅COO)₂Ca + Na₂SO₄.",
+   "art": "A simple drawing for the card 'Double displacement reaction': soap and hard water swap partners: 2C₁₇H₃₅COONa + CaSO₄ → (C₁₇H₃₅COO)₂Ca + Na₂SO₄."
   },
   {
    "term": "Precipitate",
@@ -775,44 +775,44 @@
   {
    "term": "Oxidation",
    "meaning": "In its first meaning, a substance combining with oxygen. In its deeper meaning, a substance losing electrons.",
-   "example": "Burning wood and rusting iron are both oxidation.",
-   "art": "A simple drawing for the card 'Oxidation': burning wood and rusting iron are both oxidation."
+   "example": "2Mg + O₂ → 2MgO, magnesium burning with a white flash.",
+   "art": "A simple drawing for the card 'Oxidation': 2Mg + O₂ → 2MgO, magnesium burning with a white flash."
   },
   {
    "term": "Rust",
    "meaning": "The red-brown powder that forms when iron combines with oxygen and water.",
-   "example": "Rust forms on a gate left out in the rain.",
-   "art": "A simple drawing for the card 'Rust': rust forms on a gate left out in the rain."
+   "example": "A gate left out in the rain slowly turns red-brown, as iron becomes iron oxide.",
+   "art": "A simple drawing for the card 'Rust': a gate left out in the rain slowly turns red-brown, as iron becomes iron oxide."
   },
   {
    "term": "Reduction",
    "meaning": "In its first meaning, a compound losing oxygen. In its deeper meaning, a substance gaining electrons.",
-   "example": "Iron ore is reduced to iron metal in a furnace.",
-   "art": "A simple drawing for the card 'Reduction': iron ore is reduced to iron metal in a furnace."
+   "example": "Fe₂O₃ + 3CO → 2Fe + 3CO₂, iron oxide losing its oxygen.",
+   "art": "A simple drawing for the card 'Reduction': fe₂O₃ + 3CO → 2Fe + 3CO₂, iron oxide losing its oxygen."
   },
   {
    "term": "Smelting",
    "meaning": "Heating an ore to get the metal out of it.",
-   "example": "Indian smelters made iron in small clay furnaces.",
-   "art": "A simple drawing for the card 'Smelting': indian smelters made iron in small clay furnaces."
+   "example": "The Agaria of central India smelted iron in small clay furnaces.",
+   "art": "A simple drawing for the card 'Smelting': the Agaria of central India smelted iron in small clay furnaces."
   },
   {
    "term": "Charcoal",
    "meaning": "A black solid that is nearly pure carbon, made by heating wood without much air.",
-   "example": "Charcoal took the oxygen out of iron ore in old furnaces.",
-   "art": "A simple drawing for the card 'Charcoal': charcoal took the oxygen out of iron ore in old furnaces."
+   "example": "Charcoal burns in the furnace to make carbon monoxide, which takes the oxygen out of iron ore.",
+   "art": "A simple drawing for the card 'Charcoal': charcoal burns in the furnace to make carbon monoxide, which takes the oxygen out of iron ore."
   },
   {
    "term": "Redox",
    "meaning": "A reaction in which one substance is oxidised while another is reduced.",
-   "example": "A burning candle is a redox reaction.",
-   "art": "A simple drawing for the card 'Redox': a burning candle is a redox reaction."
+   "example": "CH₄ + 2O₂ → CO₂ + 2H₂O: methane is oxidised and oxygen is reduced.",
+   "art": "A simple drawing for the card 'Redox': cH₄ + 2O₂ → CO₂ + 2H₂O: methane is oxidised and oxygen is reduced."
   },
   {
    "term": "Electron",
    "meaning": "A tiny particle with a negative charge on the outside of every atom.",
-   "example": "An iron atom gives two electrons to a copper particle in the liquid.",
-   "art": "A simple drawing for the card 'Electron': an iron atom gives two electrons to a copper particle in the liquid."
+   "example": "Fe → Fe²⁺ + 2e−: an iron atom gives two electrons to a copper particle in the liquid.",
+   "art": "A simple drawing for the card 'Electron': fe → Fe²⁺ + 2e−: an iron atom gives two electrons to a copper particle in the liquid."
   },
   {
    "term": "Enzyme",
@@ -840,9 +840,9 @@
   },
   {
    "term": "Glucose",
-   "meaning": "A sugar that cells use as fuel. Its formula is C₆H₁₂O₆.",
-   "example": "The glucose in rice and fruit is carried by your blood to your cells.",
-   "art": "A simple drawing for the card 'Glucose': the glucose in rice and fruit is carried by your blood to your cells."
+   "meaning": "A sugar that cells use as fuel. Its formula is C₆H₁₂O₆, such as the sugar in rice and fruit.",
+   "example": "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O is glucose being used in your cells.",
+   "art": "A simple drawing for the card 'Glucose': c₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O is glucose being used in your cells."
   },
   {
    "term": "Mitochondria",
@@ -853,8 +853,8 @@
   {
    "term": "Photosynthesis",
    "meaning": "The reactions in which plants, algae and some bacteria use light to turn carbon dioxide and water into sugar and oxygen.",
-   "example": "A tulsi leaf photosynthesises in the sun.",
-   "art": "A simple drawing for the card 'Photosynthesis': a tulsi leaf photosynthesises in the sun."
+   "example": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ in a tulsi leaf, with light.",
+   "art": "A simple drawing for the card 'Photosynthesis': 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ in a tulsi leaf, with light."
   },
   {
    "term": "Cyanobacteria",
@@ -871,8 +871,8 @@
   {
    "term": "Oxide layer",
    "meaning": "A thin coat of metal joined with oxygen on the surface of a metal.",
-   "example": "Aluminium vessels are covered by a very thin clear oxide layer.",
-   "art": "A simple drawing for the card 'Oxide layer': aluminium vessels are covered by a very thin clear oxide layer."
+   "example": "4Al + 3O₂ → 2Al₂O₃ is the clear layer on an aluminium vessel.",
+   "art": "A simple drawing for the card 'Oxide layer': 4Al + 3O₂ → 2Al₂O₃ is the clear layer on an aluminium vessel."
   },
   {
    "term": "Stainless steel",
@@ -883,8 +883,8 @@
   {
    "term": "Oxidising agent",
    "meaning": "A substance that takes electrons from another substance, and is reduced.",
-   "example": "Oxygen is the oxidising agent when a fuel burns.",
-   "art": "A simple drawing for the card 'Oxidising agent': oxygen is the oxidising agent when a fuel burns."
+   "example": "Oxygen takes electrons from the fuel when a candle burns.",
+   "art": "A simple drawing for the card 'Oxidising agent': oxygen takes electrons from the fuel when a candle burns."
   },
   {
    "term": "Reducing agent",
@@ -895,8 +895,8 @@
   {
    "term": "Zinc",
    "meaning": "A bluish-white metal that is above iron in the reactivity series. It boils at 907 degrees Celsius.",
-   "example": "A zinc block on a boat's hull is eaten instead of the steel.",
-   "art": "A simple drawing for the card 'Zinc': a zinc block on a boat's hull is eaten instead of the steel."
+   "example": "A zinc block bolted to a boat's hull is eaten in place of the steel.",
+   "art": "A simple drawing for the card 'Zinc': a zinc block bolted to a boat's hull is eaten in place of the steel."
   },
   {
    "term": "Vapour",
@@ -907,8 +907,8 @@
   {
    "term": "Oxidation state",
    "meaning": "A number chemists give each atom in a compound, as a way of keeping track of electrons.",
-   "example": "Carbon in carbon dioxide is counted as plus 4.",
-   "art": "A simple drawing for the card 'Oxidation state': carbon in carbon dioxide is counted as plus 4."
+   "example": "Carbon in methane is counted as minus 4, and in carbon dioxide as plus 4.",
+   "art": "A simple drawing for the card 'Oxidation state': carbon in methane is counted as minus 4, and in carbon dioxide as plus 4."
   },
   {
    "term": "Classification",
@@ -949,8 +949,8 @@
   {
    "term": "Mass",
    "meaning": "How much matter something holds. It is measured in grams and kilograms.",
-   "example": "Ten grams of iron have a mass of ten grams.",
-   "art": "A simple drawing for the card 'Mass': ten grams of iron have a mass of ten grams."
+   "example": "Ten grams of iron have a mass of ten grams, and rust made from it weighs about fourteen.",
+   "art": "A simple drawing for the card 'Mass': ten grams of iron have a mass of ten grams, and rust made from it weighs about fourteen."
   },
   {
    "term": "Particle",
@@ -1913,7 +1913,7 @@
       "Double displacement"
      ],
      "a": 1,
-     "why": "Two substances go in and one comes out. That is the pattern of a combination.",
+     "why": "Two substances go in and one comes out. That is the pattern of a combination. For example, 2H₂ + O₂ → 2H₂O.",
      "outcome": 0
     },
     {
@@ -1929,7 +1929,7 @@
      "t": "truefalse",
      "p": "Splitting a compound needs energy to be put in.",
      "a": true,
-     "why": "Bonds must be broken, so heat, light or electricity is needed.",
+     "why": "Bonds must be broken, so heat, light or electricity is needed. For example, 2H₂O → 2H₂ + O₂ with electricity.",
      "outcome": 0
     },
     {
@@ -2022,7 +2022,7 @@
       "Iron took copper's place, and copper came out as metal"
      ],
      "a": 3,
-     "why": "Iron is above copper, so iron displaces copper from its compound. The copper comes out as a coat of metal.",
+     "why": "Iron is above copper, so iron displaces copper from its compound. The copper comes out as a coat of metal. Fe + CuSO₄ → FeSO₄ + Cu.",
      "outcome": 1
     },
     {
@@ -2141,7 +2141,7 @@
       "It turns into copper"
      ],
      "a": 2,
-     "why": "Hydrogen gains oxygen, which is oxidation. The copper oxide loses oxygen, which is reduction.",
+     "why": "Hydrogen gains oxygen, which is oxidation. The copper oxide loses oxygen, which is reduction. CuO + H₂ → Cu + H₂O.",
      "outcome": 4
     },
     {
@@ -2233,7 +2233,7 @@
       "A cell uses a different sugar"
      ],
      "a": 1,
-     "why": "A flame releases all the energy at once. A cell passes electrons down a chain of steps and catches some energy at each one.",
+     "why": "A flame releases all the energy at once. A cell passes electrons down a chain of steps and catches some energy at each one. C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O.",
      "outcome": 5
     },
     {
@@ -2448,7 +2448,7 @@
       "Sodium joining chlorine"
      ],
      "a": 2,
-     "why": "Quicklime and water join to make slaked lime, and no electrons pass. The other three pass electrons.",
+     "why": "Quicklime and water join to make slaked lime, and no electrons pass. The other three pass electrons. CaO + H₂O → Ca(OH)₂.",
      "outcome": 0
     },
     {
@@ -2492,7 +2492,7 @@
     "Double displacement"
    ],
    "a": 1,
-   "why": "One substance in, several out: that is decomposition, and heat is what supplies the energy.",
+   "why": "One substance in, several out: that is decomposition, and heat is what supplies the energy. 2NaHCO₃ → Na₂CO₃ + H₂O + CO₂.",
    "outcome": 0
   },
   {
@@ -2518,7 +2518,7 @@
     "Nothing, since iron is a stronger metal"
    ],
    "a": 0,
-   "why": "A metal displaces any metal below it. Zinc takes iron's place in the compound and iron comes out as metal.",
+   "why": "A metal displaces any metal below it. Zinc takes iron's place in the compound and iron comes out as metal. Zn + FeSO₄ → ZnSO₄ + Fe.",
    "outcome": 1
   },
   {
@@ -2570,7 +2570,7 @@
     "Nothing changes in the magnesium"
    ],
    "a": 2,
-   "why": "Magnesium joins oxygen and gives up electrons. Both are oxidation.",
+   "why": "Magnesium joins oxygen and gives up electrons. Both are oxidation. 2Mg + O₂ → 2MgO.",
    "outcome": 3
   },
   {
@@ -2583,7 +2583,7 @@
     "Redox needs a flame"
    ],
    "a": 1,
-   "why": "Each iron atom gives up electrons and so is oxidised. Copper takes them and is reduced.",
+   "why": "Each iron atom gives up electrons and so is oxidised. Copper takes them and is reduced. Fe + CuSO₄ → FeSO₄ + Cu.",
    "outcome": 3
   },
   {
@@ -2596,7 +2596,7 @@
     "It gains oxygen and is oxidised"
    ],
    "a": 3,
-   "why": "The oxygen that leaves the ore has to go somewhere. The carbon takes it.",
+   "why": "The oxygen that leaves the ore has to go somewhere. The carbon takes it. Fe₂O₃ + 3CO → 2Fe + 3CO₂.",
    "outcome": 4
   },
   {
@@ -2635,7 +2635,7 @@
     "It happens only in plants"
    ],
    "a": 2,
-   "why": "A flame releases energy all at once. A cell steps down in stages and captures energy as it goes.",
+   "why": "A flame releases energy all at once. A cell steps down in stages and captures energy as it goes. C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O.",
    "outcome": 5
   },
   {
@@ -2661,7 +2661,7 @@
     "Its oxide forms a hard clear layer that seals the metal"
    ],
    "a": 3,
-   "why": "Aluminium reacts at once, and the thin oxide clings and stops the reaction. Rust is flaky and lets air through.",
+   "why": "Aluminium reacts at once, and the thin oxide clings and stops the reaction. Rust is flaky and lets air through. 4Al + 3O₂ → 2Al₂O₃.",
    "outcome": 5
   },
   {
@@ -2749,12 +2749,12 @@
  ],
  "applications": [
   "In some Kerala and Tamil kitchens, cut raw banana and brinjal wait in sour water before cooking. The water keeps oxygen away and the sourness slows the enzyme.",
-  "A zinc block bolted to a ship's steel hull is eaten in place of the steel. Boat yards replace the blocks when they are mostly eaten, often every year or two.",
+  "A zinc block bolted to a ship's steel hull is eaten in place of the steel. Boat yards replace the blocks when they are mostly eaten, often every year or two. The zinc is oxidised first: Zn → Zn²⁺ + 2e−.",
   "Aluminium vessels, steel tumblers and copper pots each protect themselves with a thin oxide layer, but iron does not and has to be painted.",
   "Fire fighters put out fires by taking away fuel, heat or oxygen. Fire blankets and carbon dioxide extinguishers smother a fire so that oxygen cannot reach the fuel.",
   "Chip packets and tins of food are filled with nitrogen gas, so that oxygen does not oxidise the oil and food.",
-  "Rockets carry their own oxidising agent. The upper stage of ISRO's LVM3 rocket burns liquid hydrogen with liquid oxygen.",
-  "Metals were won from ore by reduction in small clay furnaces by the Agaria of central India and in sealed pots at Zawar in Rajasthan."
+  "Rockets carry their own oxidising agent. The upper stage of ISRO's LVM3 rocket burns liquid hydrogen with liquid oxygen. The reaction is 2H₂ + O₂ → 2H₂O.",
+  "Metals were won from ore by reduction in small clay furnaces by the Agaria of central India and in sealed pots at Zawar in Rajasthan. For iron, Fe₂O₃ + 3CO → 2Fe + 3CO₂. For zinc, 2ZnO + C → 2Zn + CO₂. Each is a reduction."
  ],
  "ask_kids": [
   "A cut piece of fruit has turned brown. What would you do to keep another piece pale, and why?",
@@ -2808,7 +2808,8 @@
    "channel": "SciShow",
    "mins": 3,
    "youtube": "gbArE5dv0W4",
-   "why": "To see why a cut apple turns brown in the air, a chemical change."
+   "why": "To see why a cut apple turns brown in the air, a chemical change.",
+   "check": "SciShow video; YouTube's own page confirms the title and channel. The description was not read."
   },
   {
    "title": "Rusting of Iron",
@@ -2823,7 +2824,128 @@
    "channel": "The Hindu",
    "mins": 5,
    "youtube": "m2-zzc1pkP4",
-   "why": "To see what makes the iron pillar at Qutub Minar in Delhi special, a famous Indian example of iron that has rusted very little for centuries."
+   "why": "To see what makes the iron pillar at Qutub Minar in Delhi special, a famous Indian example of iron that has rusted very little for centuries.",
+   "check": "The Hindu video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Combination and decomposition reaction",
+   "channel": "Khan Academy India - English",
+   "mins": 13,
+   "youtube": "6esN2vQCwrY",
+   "why": "To see two kinds of reaction, joining and splitting, worked through with equations.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "All types of reactions: Solved examples",
+   "channel": "Khan Academy India - English",
+   "mins": 8,
+   "youtube": "kAKDFNWMixU",
+   "why": "To see combination, decomposition and displacement reactions sorted with solved examples.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Displacement reactions",
+   "channel": "Khan Academy India - English",
+   "mins": 5,
+   "youtube": "UOzT6deiMGo",
+   "why": "To see one metal take another's place in a compound, as iron does in copper sulphate.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Single replacement reactions",
+   "channel": "Khan Academy",
+   "mins": 14,
+   "youtube": "l1xCT77_UY4",
+   "why": "To see how an element replaces another in a compound and how to write the equation.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Double displacement reaction",
+   "channel": "Khan Academy India - English",
+   "mins": 12,
+   "youtube": "zEnY9lUPDec",
+   "why": "To see two compounds swap partners and sometimes make a solid.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Reactivity series",
+   "channel": "Khan Academy India - English",
+   "mins": 7,
+   "youtube": "UH4b57cMKCM",
+   "why": "To see the metals in order of how readily they react.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Rusting of iron",
+   "channel": "Khan Academy India - English",
+   "mins": 6,
+   "youtube": "5Dq9GEQUNhU",
+   "why": "To see iron rust and what rusting needs.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Corrosion",
+   "channel": "Khan Academy India - English",
+   "mins": 5,
+   "youtube": "AymDlBseqkg",
+   "why": "To see how metals are slowly damaged by air and water.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Introduction to Combustion",
+   "channel": "Khan Academy India - English",
+   "mins": 6,
+   "youtube": "8czI_1mTgeI",
+   "why": "To see burning as a reaction with oxygen.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Oxidation and reduction (Conventional definition)",
+   "channel": "Khan Academy India - English",
+   "mins": 10,
+   "youtube": "RM2fwQvC7ZI",
+   "why": "To see oxidation and reduction as gaining and losing oxygen.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Oxidation and reduction",
+   "channel": "Khan Academy",
+   "mins": 11,
+   "youtube": "DvYs1HILq1g",
+   "why": "To see oxidation and reduction as losing and gaining electrons.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Oxidizing and reducing agents",
+   "channel": "Khan Academy Organic Chemistry",
+   "mins": 9,
+   "youtube": "TOdHMORp4is",
+   "why": "To see which substance gives electrons and which takes them.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Introduction to Oxidation States",
+   "channel": "Khan Academy",
+   "mins": 18,
+   "youtube": "_fNNQfGGYr4",
+   "why": "To see how chemists count oxidation states to keep track of electrons.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Cellular respiration",
+   "channel": "Khan Academy",
+   "mins": 4,
+   "youtube": "1RXk1NJpRDI",
+   "why": "To see cells use oxygen and sugar and give out carbon dioxide and water.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Photosynthesis",
+   "channel": "Khan Academy",
+   "mins": 10,
+   "youtube": "Yxm-WMYEpHg",
+   "why": "To see plants make sugar and oxygen from carbon dioxide and water with light.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
   }
  ],
  "buy": [

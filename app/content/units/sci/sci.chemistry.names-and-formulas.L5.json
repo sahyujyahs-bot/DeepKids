@@ -3,12 +3,12 @@
  "title": "Naming compounds and ions: how chemists in every country came to share one language",
  "level": 5,
  "summary": {
-  "text": "The same white tablet is called paracetamol in India and acetaminophen in the United States. How can one substance have two names, and does it matter? In this lesson you learn the rules for turning a formula into a name: metal first, -ide and -ate endings, Roman numerals and counting words. You meet ions, the charged atoms whose charges decide every formula of a salt. You also find out who writes the rules, where people still disagree, and what a name can never tell you.",
+  "text": "This lesson is about how a formula becomes a name. The rules put the metal first and use -ide and -ate endings, Roman numerals and counting words. Ions are atoms that carry a charge, and their charges decide the formula of every salt. Names are agreed by people, so the rules can change, and a name cannot tell you everything about a substance.",
   "art": "Two medicine strips side by side, one printed 'paracetamol' and one 'acetaminophen', with a child looking from one to the other."
  },
  "intro": {
   "hook": "Think of a friend who has a pet name at home and a full name at school. If you wrote only the pet name on a letter, would the postal worker find your friend?",
-  "text": "A pet name works among people who already know the person. A full name with an address works for a stranger. Substances are the same. Kitchen names such as 'washing soda' work at home. A chemist in Chennai, Nairobi or Tokyo needs a name that tells her what the substance is made of, even if she has never seen it. The lesson on chemical formulas showed how H₂O and NaCl list atoms. This lesson starts where that one stops. It asks how a formula becomes a name that anyone can say, write and build from, and why the charges on ions decide the numbers.",
+  "text": "You will start with old names such as blue vitriol and sajji khar and see what they leave out. Then you will meet ions and use their charges to work out formulas, such as Na⁺ + Cl⁻ → NaCl. You will practise naming compounds with -ide, -ate, Roman numerals and counting words. You will also look at who keeps the rules and where people still disagree.",
   "art": "A letter addressed only to 'Chinnu' beside a letter with a full name and address, and a puzzled postal worker holding the first."
  },
  "outcomes": [
@@ -21,14 +21,14 @@
  ],
  "explanations": [
   {
-   "concept": "Old names said where a substance came from or how it looked, and one substance had many names",
+   "concept": "Old names and their limits",
    "status": "defined",
    "definition": "A traditional name is a name given by habit. It usually describes a substance's look, source or use, and it does not say what the substance is made of.",
-   "description": "Three hundred years ago a blue crystal used by dyers was called blue vitriol in England. In Sanskrit books the same crystal was tuttha. Many Tamil speakers still call it mayil thutham, the peacock-coloured one. These names tell you the colour. None tells you that the crystal holds copper, sulfur and oxygen. A buyer in another town could not know if two names meant one substance or two. Some old names even misled. 'Oil of vitriol' is not an oil, and 'sugar of lead' is a poison that only tastes sweet. So a name based on looks can hide what matters most.",
+   "description": "An old name tells you how a substance looked or where it came from. It does not tell you what is inside. Long ago a blue crystal used by dyers was called blue vitriol in England and tuttha in Sanskrit books. Many Tamil speakers still call it mayil thutham, the peacock-coloured one. None of these names says the crystal holds copper, sulfur and oxygen. A buyer in another town could not tell if two names meant one substance or two. Some old names even misled. 'Oil of vitriol' is not an oil, and 'sugar of lead' is a poison that only tastes sweet. The crystal is copper sulfate with five water molecules built into it, CuSO₄·5H₂O. Heat it and the water leaves: CuSO₄·5H₂O → CuSO₄ + 5 H₂O. The blue crystal turns white.",
    "examples": [
-    "Washing soda, soda ash and sajji khar have all been used for the same substance, sodium carbonate.",
-    "Saltpetre, shora and vedi uppu are names for potassium nitrate. For a long time India was one of the main sources of saltpetre for the traders of Europe.",
-    "'Spirit of hartshorn' was a liquid that people first made by heating the horns of deer. Its chemical name is ammonia solution."
+    "Washing soda, soda ash and sajji khar have all been used for the same substance, Na₂CO₃, sodium carbonate.",
+    "Saltpetre, shora and vedi uppu are names for potassium nitrate, KNO₃. For a long time India was one of the main sources of saltpetre for the traders of Europe.",
+    "'Spirit of hartshorn' was a liquid first made by heating the horns of deer. Its chemical name is ammonia solution."
    ],
    "perspectives": [
     {
@@ -44,10 +44,10 @@
    "context": "This card shows the problem that shared chemical names were invented to solve."
   },
   {
-   "concept": "Indian rasashastra texts grouped and named substances by what they did in the fire",
+   "concept": "Naming in rasashastra",
    "status": "defined",
    "definition": "Rasashastra is the Indian tradition of working with mercury, minerals and metals for medicine. Its texts sort substances into named groups.",
-   "description": "Indian workers did more than list names. A text called the Rasaratna Samuccaya, from about the 13th century CE, sorts minerals into groups. Two of them are the maharasas and the uparasas, with eight in each. Gandhaka is sulfur, kasisa is green vitriol and tuttha is blue vitriol. The grouping came from use: how a mineral looked, how it changed when heated, and what it did to mercury. So the old Indian names carried real knowledge of behaviour. What they did not carry was a list of the elements inside, because nobody yet knew which substances were elements.",
+   "description": "Indian workers sorted minerals into named groups, and the groups came from what the minerals did in the fire. The Rasaratna Samuccaya, from about the 13th century CE, has two such groups, the maharasas and the uparasas, with eight in each. Gandhaka is sulfur, kasisa is green vitriol and tuttha is blue vitriol. The sorting used how a mineral looked, how it changed when heated and what it did to mercury. One of those actions was grinding mercury with gandhaka until it became a black powder: Hg + S → HgS. In words, mercury and sulfur join to make mercury sulfide. Mercury is poisonous, so this is only to read about. So the old Indian names carried real knowledge of behaviour. They did not carry a list of the elements inside, because nobody yet knew which substances were elements.",
    "examples": [
     "The chemist Prafulla Chandra Ray read these Sanskrit texts and described their methods. His book 'A History of Hindu Chemistry' came out in two parts, in 1902 and 1909.",
     "The Tamil Siddha tradition has its own lists of salts, minerals and metals used in medicine."
@@ -66,14 +66,14 @@
    "context": "This card shows that India had its own careful system of naming and grouping substances, and what that system was built on."
   },
   {
-   "concept": "In 1787 four French chemists proposed that a name should say what the substance is made of",
+   "concept": "Names that show the parts",
    "status": "defined",
    "definition": "A systematic name is a name built by rule from the parts of a substance, so that the name tells you the parts.",
-   "description": "A grouping by behaviour still left a stranger guessing what was inside. In 1787 Louis-Bernard Guyton de Morveau, Antoine Lavoisier, Claude Berthollet and Antoine Fourcroy published a new plan in Paris. Each element would get one simple name. Each compound would be named from its elements. Blue vitriol became 'sulfate of copper'. The name now told a reader what the crystal held. Marie-Anne Paulze Lavoisier translated English chemistry papers for the group and drew the plates for Lavoisier's textbook of 1789, which spread the new names. Within a few decades most chemists in Europe had switched.",
+   "description": "In 1787 four French chemists proposed that a name should say what a substance is made of. Louis-Bernard Guyton de Morveau, Antoine Lavoisier, Claude Berthollet and Antoine Fourcroy published the plan in Paris. Each element would get one simple name, and each compound would be named from its elements. Blue vitriol became 'sulfate of copper', so the name told a reader what the crystal held. Marie-Anne Paulze Lavoisier translated English chemistry papers for the group. She also drew the plates for Lavoisier's textbook of 1789, which spread the new names. Within a few decades most chemists in Europe had switched. The new names matched what reactions showed. The old 'flowers of zinc' is made when zinc burns: 2 Zn + O₂ → 2 ZnO. The product holds zinc and oxygen, so its name became zinc oxide.",
    "examples": [
-    "'Flowers of zinc' became zinc oxide: zinc joined with oxygen.",
+    "'Flowers of zinc' became zinc oxide, ZnO: zinc joined with oxygen.",
     "'Liver of sulfur' became a sulfide of potassium.",
-    "The word 'oxygen' itself was coined in this period. It means 'acid maker', because Lavoisier wrongly thought every acid held oxygen. The name stayed after the idea was dropped."
+    "The word 'oxygen' was coined in this period. It means 'acid maker', because Lavoisier wrongly thought every acid held oxygen. The name stayed after the idea was dropped."
    ],
    "perspectives": [
     {
@@ -89,13 +89,13 @@
    "context": "This card tells when and why chemists first agreed to name substances by rule."
   },
   {
-   "concept": "A metal joined to a non-metal: the metal comes first, and the non-metal ends in -ide",
+   "concept": "Metal plus non-metal: the -ide rule",
    "status": "defined",
    "definition": "A compound of one metal and one non-metal is named with the metal's name unchanged, followed by the non-metal's name with its ending changed to -ide.",
-   "description": "The 1787 plan grew into rules you can use today. Start with the simplest kind of compound, a metal joined to a non-metal. Say the metal first and leave its name alone. Then say the non-metal, and change its ending to -ide. Sodium and chlorine give sodium chloride, which is table salt. Magnesium and oxygen give magnesium oxide. Calcium and fluorine give calcium fluoride. The ending -ide is a signal. It tells you that the second part is a single element and that nothing else is hiding in the name.",
+   "description": "For a metal joined to a non-metal, say the metal first and leave its name alone. Then say the non-metal and change its ending to -ide. This rule grew out of the 1787 plan and you can use it today. Sodium burns in chlorine: 2 Na + Cl₂ → 2 NaCl. Sodium and chlorine give sodium chloride, which is table salt. Magnesium burns in air: 2 Mg + O₂ → 2 MgO. This gives magnesium oxide. Calcium and fluorine give calcium fluoride: Ca + F₂ → CaF₂. The ending -ide is a signal. It tells you that the second part is a single element and that nothing else is hiding in the name.",
    "examples": [
-    "Potassium iodide is added to salt in India, so that people get enough iodine.",
-    "Zinc oxide is the white powder in many sun creams and nappy creams.",
+    "Potassium iodide, KI, is added to salt in India, so that people get enough iodine.",
+    "Zinc oxide, ZnO, is the white powder in many sun creams and nappy creams.",
     "Chlorine becomes chloride, oxygen becomes oxide, sulfur becomes sulfide and nitrogen becomes nitride."
    ],
    "perspectives": [],
@@ -104,14 +104,14 @@
    "context": "This card gives the first naming rule, for a metal joined to a non-metal."
   },
   {
-   "concept": "An ion is an atom that has gained or lost electrons, so it carries an electric charge",
+   "concept": "What an ion is",
    "status": "defined",
    "definition": "An ion is an atom, or a group of atoms, with an electric charge. Losing electrons gives a positive ion, and gaining electrons gives a negative ion.",
-   "description": "The name sodium chloride does not say how many of each atom there are. To find that, you need to know about ions. An atom has electrons, and each electron carries one negative charge. A sodium atom easily gives away one electron. With one negative charge gone, what remains has one positive charge. We write it Na⁺ and call it a sodium ion. A chlorine atom takes one extra electron and becomes Cl⁻, a chloride ion. So the -ide ending has a second meaning. It marks a non-metal atom that has become a negative ion. The lesson on ionic bonds shows how these ions hold each other in a crystal.",
+   "description": "An ion is an atom that has gained or lost electrons, so it carries an electric charge. The name sodium chloride does not say how many of each atom there are. To find that, you need ions. Each electron carries one negative charge. A sodium atom easily gives away one electron: Na → Na⁺ + e⁻. With one negative charge gone, what remains has one positive charge. We call it a sodium ion. A chlorine atom takes one extra electron: Cl + e⁻ → Cl⁻. This is a chloride ion. So the -ide ending has a second meaning. It marks a non-metal atom that has become a negative ion. The lesson on ionic bonds shows how these ions hold each other in a crystal.",
    "examples": [
-    "A magnesium atom gives away two electrons and becomes Mg²⁺.",
-    "An oxygen atom takes two electrons and becomes the oxide ion, O²⁻.",
-    "An aluminium atom gives away three electrons and becomes Al³⁺."
+    "A magnesium atom gives away two electrons: Mg → Mg²⁺ + 2 e⁻.",
+    "An oxygen atom takes two electrons and becomes the oxide ion: O + 2 e⁻ → O²⁻.",
+    "An aluminium atom gives away three electrons: Al → Al³⁺ + 3 e⁻."
    ],
    "perspectives": [],
    "one_view": "That ions exist and carry these charges has been measured in many ways, so chemists hold one view on it. How the idea was fought over comes in a later card.",
@@ -119,13 +119,13 @@
    "context": "This card explains what an ion is, which the next rules all depend on."
   },
   {
-   "concept": "The charges in a compound add up to zero, and that fixes the formula",
+   "concept": "Charges add up to zero",
    "status": "defined",
    "definition": "A compound made of ions has no overall charge. The numbers in its formula are the smallest numbers of each ion that make the positive and negative charges equal.",
-   "description": "A grain of salt does not give you an electric shock, because its charges cancel. One Na⁺ and one Cl⁻ add up to zero, so the formula is NaCl. Now take magnesium and chlorine. Mg²⁺ has two positive charges, and each Cl⁻ has one negative charge. It takes two chloride ions to cancel one magnesium ion. The formula is MgCl₂. For aluminium oxide, Al³⁺ meets O²⁻. Two aluminium ions give six positive charges, and three oxide ions give six negative charges. The formula is Al₂O₃. So you do not have to memorise these formulas. You can work them out from the charges.",
+   "description": "The charges in a compound add up to zero, and that fixes the formula. A grain of salt does not give you an electric shock, because its charges cancel. One Na⁺ and one Cl⁻ add up to zero: Na⁺ + Cl⁻ → NaCl. Now take magnesium and chlorine. Mg²⁺ has two positive charges and each Cl⁻ has one negative charge. It takes two chloride ions to cancel one magnesium ion: Mg²⁺ + 2 Cl⁻ → MgCl₂. For aluminium oxide, Al³⁺ meets O²⁻. Two aluminium ions give six positive charges, and three oxide ions give six negative charges: 2 Al³⁺ + 3 O²⁻ → Al₂O₃. So you do not have to memorise these formulas. You can work them out from the charges.",
    "examples": [
-    "Calcium oxide, Ca²⁺ with O²⁻: two plus and two minus cancel one to one, so the formula is CaO.",
-    "Sodium oxide, Na⁺ with O²⁻: two sodium ions are needed for each oxide ion, so the formula is Na₂O.",
+    "Calcium oxide: Ca²⁺ + O²⁻ → CaO. Two plus and two minus cancel one to one.",
+    "Sodium oxide: 2 Na⁺ + O²⁻ → Na₂O. Two sodium ions are needed for each oxide ion.",
     "Calcium chloride, CaCl₂, is the white pellets in some damp-absorbing packets for cupboards."
    ],
    "perspectives": [],
@@ -134,13 +134,13 @@
    "context": "This card shows how the charges of ions decide the small numbers in a formula."
   },
   {
-   "concept": "An ion behaves very differently from its atom, so 'sodium' on a food packet does not mean sodium metal",
+   "concept": "Atoms and ions behave differently",
    "status": "defined",
    "definition": "An atom and its ion have the same nucleus and different numbers of electrons. That difference changes how they behave.",
-   "description": "Sodium metal is soft and silvery, and it reacts so strongly with water that chemists store it under oil. Chlorine is a green, poisonous gas. Yet you eat sodium chloride every day. How can that be safe? The sodium in salt is the ion Na⁺, which has already given its electron away. The chlorine is the ion Cl⁻, which has already taken one. Neither is looking for an electron any more, so both are calm in your food and in your blood. When a packet of chips lists 'sodium', it means sodium ions. Chemistry names keep the two apart with one small change: chlorine for the element, chloride for the ion.",
+   "description": "'Sodium' on a food packet does not mean sodium metal. It means sodium ions, which behave very differently from the atoms. Sodium metal is soft and silvery. It reacts so strongly with water that chemists store it under oil: 2 Na + 2 H₂O → 2 NaOH + H₂. Chlorine is a green, poisonous gas. Yet you eat sodium chloride every day. The sodium in salt is the ion Na⁺, which has already given its electron away. The chlorine is the ion Cl⁻, which has already taken one. Neither is looking for an electron any more, so both are calm in your food and in your blood. Chemistry names keep the two apart with one small change: chlorine for the element, chloride for the ion.",
    "examples": [
     "Your blood holds about 9 grams of dissolved salt in every litre, and your nerves send signals by moving sodium and potassium ions.",
-    "Calcium metal fizzes in water. Calcium ions build your bones and teeth.",
+    "Calcium metal fizzes in water: Ca + 2 H₂O → Ca(OH)₂ + H₂. Calcium ions, Ca²⁺, build your bones and teeth.",
     "Fluorine is one of the most reactive gases known. Fluoride ions are in toothpaste."
    ],
    "perspectives": [],
@@ -149,14 +149,14 @@
    "context": "This card clears up a common mix-up between an element and its ion."
   },
   {
-   "concept": "Some ions are groups of atoms that stay together: sulfate, carbonate, nitrate, hydroxide and ammonium",
+   "concept": "Ions that are groups of atoms",
    "status": "defined",
    "definition": "A polyatomic ion is a group of atoms that are bonded together and carry a charge as one unit.",
-   "description": "Not every ion is a single atom. In blue vitriol, the copper ion Cu²⁺ is paired with a group. The group is one sulfur atom bonded to four oxygen atoms, with two negative charges on the whole group. This group is the sulfate ion, SO₄²⁻. The group stays together when the crystal dissolves. Other common groups are carbonate CO₃²⁻, nitrate NO₃⁻, hydroxide OH⁻ and the positive ion ammonium NH₄⁺. The zero rule still works. Calcium, Ca²⁺, needs two hydroxide ions, so we put the group in brackets: Ca(OH)₂. The 2 outside the brackets counts the whole group.",
+   "description": "Some ions are groups of atoms that stay together, such as sulfate, carbonate, nitrate, hydroxide and ammonium. In blue vitriol, the copper ion Cu²⁺ is paired with one sulfur atom bonded to four oxygen atoms. The whole group has two negative charges. It is the sulfate ion, SO₄²⁻, and it stays together when the crystal dissolves: CuSO₄ → Cu²⁺ + SO₄²⁻. Other common groups are carbonate CO₃²⁻, nitrate NO₃⁻, hydroxide OH⁻ and the positive ion ammonium NH₄⁺. The zero rule still works. Calcium, Ca²⁺, needs two hydroxide ions: Ca²⁺ + 2 OH⁻ → Ca(OH)₂. We put the group in brackets, and the 2 outside counts the whole group.",
    "examples": [
-    "Calcium carbonate, CaCO₃, is chalk, marble, eggshell and the kolam powder made from ground shells or stone.",
+    "Calcium carbonate, CaCO₃, is chalk, marble, eggshell and the kolam powder made from ground shells or stone. Heat it hard and it gives quicklime: CaCO₃ → CaO + CO₂.",
     "Sodium hydrogen carbonate, NaHCO₃, is baking soda. Its older name is sodium bicarbonate.",
-    "Ammonium sulfate, (NH₄)₂SO₄, is a fertiliser: two ammonium ions for each sulfate ion."
+    "Ammonium sulfate is a fertiliser: 2 NH₄⁺ + SO₄²⁻ → (NH₄)₂SO₄. That is two ammonium ions for each sulfate ion."
    ],
    "perspectives": [],
    "one_view": "These groups have been weighed, measured and pictured with X-rays, and chemists agree on them.",
@@ -164,10 +164,10 @@
    "context": "This card introduces ions made of several atoms and shows how brackets are used in a formula."
   },
   {
-   "concept": "The endings -ide, -ate and -ite tell you about oxygen",
+   "concept": "The endings -ide, -ate, -ite",
    "status": "defined",
    "definition": "In the name of a negative ion, -ide means a single element with no oxygen joined to it. The oxide ion is the one exception, because it is the oxygen itself. The ending -ate means the element joined to oxygen. The ending -ite means the same element with one oxygen fewer than the -ate ion.",
-   "description": "Once you know the groups, the endings of names start to carry information. Sodium sulfide holds sodium and sulfur only. Sodium sulfate holds sodium, sulfur and oxygen, because -ate signals oxygen in the group. Sodium sulfite also holds oxygen, but one oxygen atom fewer in each group: SO₃²⁻ in place of SO₄²⁻. The same pattern gives nitrate, NO₃⁻, and nitrite, NO₂⁻. So three endings sort a whole shelf of bottles. One warning is needed. Hydroxide and cyanide end in -ide and are groups all the same. They were named before the rule settled, and the old names were kept.",
+   "description": "The endings -ide, -ate and -ite tell you about oxygen. Sodium sulfide, Na₂S, holds sodium and sulfur only. Sodium sulfate, Na₂SO₄, holds sodium, sulfur and oxygen, because -ate signals oxygen in the group: 2 Na⁺ + SO₄²⁻ → Na₂SO₄. Sodium sulfite also holds oxygen, but one oxygen atom fewer in each group: 2 Na⁺ + SO₃²⁻ → Na₂SO₃. The same pattern gives nitrate, NO₃⁻, and nitrite, NO₂⁻. So three endings sort a whole shelf of bottles. One warning is needed. Hydroxide and cyanide end in -ide and are groups all the same. They were named before the rule settled, and the old names were kept.",
    "examples": [
     "Calcium sulfate, CaSO₄, is in plaster and blackboard chalk sticks.",
     "Sodium nitrite is used in small amounts to keep some packed meats pink.",
@@ -179,14 +179,14 @@
    "context": "This card shows how the ending of a name tells you if oxygen is present."
   },
   {
-   "concept": "Roman numerals for metals that form more than one ion: iron(II) and iron(III)",
+   "concept": "Roman numerals for metals",
    "status": "defined",
    "definition": "When a metal can form ions with different charges, the charge is written as a Roman numeral in brackets after the metal's name.",
-   "description": "Sodium always forms Na⁺, so 'sodium chloride' can mean only one thing. Iron is different. An iron atom can give away two electrons or three. So 'iron oxide' could be FeO or Fe₂O₃, which are different substances. In 1919 the German chemist Alfred Stock proposed a fix. Write the charge as a Roman numeral straight after the metal. FeO is iron(II) oxide, said 'iron two oxide'. Fe₂O₃ is iron(III) oxide. Before Stock, chemists said ferrous for the lower charge and ferric for the higher. Those words tell you which is lower, but they do not tell you the number.",
+   "description": "Some metals form more than one ion, so their names carry a Roman numeral for the charge. Sodium always forms Na⁺, so 'sodium chloride' can mean only one thing. Iron can give away two electrons or three. So 'iron oxide' could be FeO or Fe₂O₃, which are different substances. In 1919 the German chemist Alfred Stock proposed a fix. Write the charge as a Roman numeral straight after the metal. Fe²⁺ + O²⁻ → FeO is iron(II) oxide, said 'iron two oxide'. 2 Fe³⁺ + 3 O²⁻ → Fe₂O₃ is iron(III) oxide. Before Stock, chemists said ferrous for the lower charge and ferric for the higher. Those words tell you which is lower, but they do not tell you the number.",
    "examples": [
-    "Rust is mostly iron(III) oxide joined with water.",
+    "Rust is mostly iron(III) oxide joined with water. Iron forms it with air: 4 Fe + 3 O₂ → 2 Fe₂O₃.",
     "Iron tablets for anaemia often hold iron(II) sulfate, still sold under the old name ferrous sulfate.",
-    "Copper(I) oxide is red and copper(II) oxide is black."
+    "Copper(I) oxide is red and copper(II) oxide is black: 4 Cu + O₂ → 2 Cu₂O and 2 Cu + O₂ → 2 CuO."
    ],
    "perspectives": [
     {
@@ -202,13 +202,13 @@
    "context": "This card explains the Roman numerals you see in some chemical names."
   },
   {
-   "concept": "Two non-metals: the name counts the atoms with mono, di, tri and tetra",
+   "concept": "Two non-metals: counting words",
    "status": "defined",
    "definition": "A compound of two non-metals is named with Greek counting words in front of each element. The words show how many atoms of each are in one molecule.",
-   "description": "Carbon and oxygen are both non-metals. They share electrons and do not form ions with each other, so the zero rule cannot give the formula. Carbon and oxygen make two different gases, CO and CO₂. The name must say which one is meant. So chemists count inside the name. Mono means one, di two, tri three, tetra four, penta five and hexa six. CO is carbon monoxide and CO₂ is carbon dioxide. One atom of oxygen separates a poisonous gas from the gas in your breath, and the name carries that count.",
+   "description": "When two non-metals join, the name counts the atoms with mono, di, tri and tetra. Mono means one, di two, tri three, tetra four, penta five and hexa six. Carbon and oxygen are both non-metals. They share electrons and do not form ions with each other, so the zero rule cannot give the formula. They make two different gases. Burning with little air gives 2 C + O₂ → 2 CO, carbon monoxide. Burning with plenty of air gives C + O₂ → CO₂, carbon dioxide. One atom of oxygen separates a poisonous gas from the gas in your breath, and the name carries that count.",
    "examples": [
     "N₂O is dinitrogen monoxide, also called laughing gas, which dentists in some places use to ease pain.",
-    "SO₃ is sulfur trioxide, a gas that helps make acid rain.",
+    "SO₃ is sulfur trioxide, a gas that helps make acid rain: SO₃ + H₂O → H₂SO₄.",
     "CCl₄ is carbon tetrachloride: one carbon atom and four chlorine atoms."
    ],
    "perspectives": [],
@@ -217,13 +217,13 @@
    "context": "This card gives the naming rule for compounds of two non-metals."
   },
   {
-   "concept": "Names of carbon compounds begin by counting the carbon atoms: meth, eth, prop, but",
+   "concept": "Counting carbons: meth, eth, prop, but",
    "status": "defined",
    "definition": "In the name of a carbon compound, the first part counts the carbon atoms in the main chain. Meth means one, eth means two, prop means three and but means four.",
-   "description": "Carbon makes millions of compounds, far too many for the rules so far. In 1892 chemists from several countries met in Geneva to agree on a way to name them. The heart of it is another count. The start of the name gives the number of carbon atoms in the chain. Methane has one carbon atom, ethane two, propane three and butane four. After four, the Greek counting words return: pentane, hexane, heptane, octane. The end of the name tells the family that the molecule belongs to. The lesson on carbon the builder takes up those families.",
+   "description": "In a carbon compound, the start of the name counts the carbon atoms in the chain. Carbon makes millions of compounds, far too many for the rules so far. In 1892 chemists from several countries met in Geneva to agree on a way to name them. Methane has one carbon atom, ethane two, propane three and butane four, from meth, eth, prop and but. After four, the Greek counting words return: pentane, hexane, heptane, octane. The end of the name tells the family that the molecule belongs to. The lesson on carbon the builder takes up those families. Burning shows the count: CH₄ + 2 O₂ → CO₂ + 2 H₂O. One carbon in methane gives one CO₂. For propane, C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O, three carbons give three CO₂.",
    "examples": [
-    "A red LPG cylinder holds mostly propane and butane: chains of three and four carbon atoms.",
-    "Ethanol, in hand sanitiser, has two carbon atoms. Methanol has one.",
+    "A red LPG cylinder holds mostly propane and butane: chains of three and four carbon atoms. Butane burns as 2 C₄H₁₀ + 13 O₂ → 8 CO₂ + 10 H₂O.",
+    "Ethanol, in hand sanitiser, has two carbon atoms: C₂H₅OH + 3 O₂ → 2 CO₂ + 3 H₂O. Methanol has one.",
     "'Octane' on a petrol pump comes from a molecule with eight carbon atoms."
    ],
    "perspectives": [],
@@ -232,13 +232,13 @@
    "context": "This card shows how the names of carbon compounds count carbon atoms."
   },
   {
-   "concept": "Ions are already there in salt water before any electricity is passed: the idea that nearly failed its examination",
+   "concept": "Ions in salt water: Arrhenius",
    "status": "defined",
    "definition": "When a salt dissolves in water, its ions separate and move freely. No electric current is needed to make them.",
-   "description": "The rules lean on ions, so how sure are we that ions exist? In 1834 Michael Faraday named them. With the scholar William Whewell he coined 'ion', Greek for 'goer', for whatever carried charge through a liquid. Faraday thought the electric current tore molecules into ions. In 1884 a Swedish student, Svante Arrhenius, claimed something bolder. He said a salt breaks into ions the moment it dissolves, with no current at all. His examiners at Uppsala found this hard to believe and gave his thesis a very low pass. Other measurements, such as how much salt lowers the freezing point of water, later agreed with him. He won a Nobel Prize in 1903.",
+   "description": "Ions are already there in salt water before any electric current is passed. This idea nearly failed its examination. The rules lean on ions, so how sure are we that ions exist? In 1834 Michael Faraday and the scholar William Whewell coined 'ion', Greek for 'goer', for whatever carried charge through a liquid. Faraday thought the current tore molecules into ions. In 1884 a Swedish student, Svante Arrhenius, claimed something bolder: NaCl → Na⁺ + Cl⁻ in water, with no current at all. His examiners at Uppsala found this hard to believe and gave his thesis a very low pass. Other measurements later agreed with him, such as how much salt lowers the freezing point of water. He won a Nobel Prize in 1903.",
    "examples": [
-    "A dissolved salt lowers the freezing point of water about twice as much as the same number of sugar molecules would. Each salt pair gives two ions, and sugar gives one molecule.",
-    "A bottle of mineral water lists calcium, magnesium, chloride and other ions on its label, each in milligrams per litre."
+    "A dissolved salt lowers the freezing point of water about twice as much as the same number of sugar molecules would. NaCl → Na⁺ + Cl⁻ gives two ions, while sugar stays whole.",
+    "A bottle of mineral water lists calcium, magnesium, chloride and other ions on its label, each in milligrams per litre. Calcium chloride gives CaCl₂ → Ca²⁺ + 2 Cl⁻."
    ],
    "perspectives": [
     {
@@ -258,10 +258,10 @@
    "context": "This card tells how the idea of free ions in water was first doubted and then accepted."
   },
   {
-   "concept": "One group, called IUPAC, keeps the rule book, and the rules still change",
+   "concept": "IUPAC keeps the rule book",
    "status": "defined",
    "definition": "IUPAC is the International Union of Pure and Applied Chemistry, the body of chemists from many countries that agrees on names, symbols and atomic weights.",
-   "description": "Rules need someone to keep them. In 1919 chemists set up a union, IUPAC, to do this work across countries. Its committees publish the rules in books known by the colours of their covers. A Red Book covers compounds without carbon chains, and a Blue Book covers carbon compounds. Members argue for years before a rule changes, and the rules do change. In 1990 IUPAC chose the spelling 'sulfur' over 'sulphur'. It accepts both 'aluminium' and 'aluminum'. So the shared language is not finished. Like any living language, it is kept up by people who meet, disagree and vote.",
+   "description": "One group, called IUPAC, keeps the rule book for chemical names, and the rules still change. In 1919 chemists set up this union to do the work across countries. Its committees publish the rules in books known by the colours of their covers. A Red Book covers compounds without carbon chains, and a Blue Book covers carbon compounds. Members argue for years before a rule changes. In 1990 IUPAC chose the spelling 'sulfur' over 'sulphur'. It accepts both 'aluminium' and 'aluminum'. So the shared language is not finished. Like any living language, it is kept up by people who meet, disagree and vote.",
    "examples": [
     "India is a member of IUPAC through the Indian National Science Academy.",
     "IUPAC also sets the standard atomic weights printed on every periodic table and revises them when better measurements arrive."
@@ -272,10 +272,10 @@
    "context": "This card tells who decides the rules of chemical naming."
   },
   {
-   "concept": "One substance can have several correct names, and each suits a different reader",
+   "concept": "One substance, several names",
    "status": "defined",
    "definition": "A substance may have a systematic name built by rule, a common name kept by long use, and a code number in a registry.",
-   "description": "You might expect IUPAC to allow one name for each substance. It does not. The fully systematic name for H₂O is 'oxidane', and hardly anyone uses it. IUPAC itself keeps 'water' and 'ammonia' as accepted names, because everyone knows them. What matters is that each name points to one substance only. For computers and customs officers there is a third kind of name. Since 1965 the Chemical Abstracts Service has given every reported substance a registry number. It has passed 290 million numbers. A number tells you nothing about the substance, but it can never be confused with another.",
+   "description": "One substance can have several correct names, and each suits a different reader. The fully systematic name for H₂O is 'oxidane', and hardly anyone uses it. IUPAC itself keeps 'water' and 'ammonia' as accepted names, because everyone knows them. What matters is that each name points to one substance only. For computers and customs officers there is a third kind of name. Since 1965 the Chemical Abstracts Service has given every reported substance a registry number. It has passed 290 million numbers. A number tells you nothing about the substance, but it can never be confused with another. Every name gives the same chemistry. Baking soda, sodium bicarbonate and sodium hydrogen carbonate all break down in heat: 2 NaHCO₃ → Na₂CO₃ + H₂O + CO₂.",
    "examples": [
     "Baking soda is the kitchen name, sodium hydrogen carbonate is the systematic name, sodium bicarbonate is the older name, and its registry number is 144-55-8.",
     "Vitamin C is also ascorbic acid, and has a long systematic name that describes its ring and its four -OH groups.",
@@ -295,10 +295,10 @@
    "context": "This card explains why having several names is allowed, and what keeps them from causing confusion."
   },
   {
-   "concept": "Shared names keep people safe: medicine names and hazard labels",
+   "concept": "Shared names for safety",
    "status": "defined",
    "definition": "An International Nonproprietary Name is the one official name that the World Health Organization gives to each medicine substance, free for everyone to use.",
-   "description": "A mix-up over a name can hurt someone. A company sells a medicine under its own brand name, and one substance may have hundreds of brand names. So since the 1950s the World Health Organization has given each medicine substance one official name. A doctor in Madurai and a pharmacist in Nairobi can then be sure they mean the same thing. Lorries that carry chemicals use shared signs too. Under a United Nations system, the same diamond-shaped pictures mark a flammable or poisonous load in every member country. A fire fighter can read them without knowing the local language.",
+   "description": "A mix-up over a name can hurt someone, so medicines and hazards use shared names. A company sells a medicine under its own brand name, and one substance may have hundreds of brand names. So since the 1950s the World Health Organization has given each medicine substance one official name. A doctor in Madurai and a pharmacist in Nairobi can then be sure they mean the same thing. Lorries that carry chemicals use shared signs too. Under a United Nations system, the same diamond-shaped pictures mark a flammable or poisonous load in every member country. A fire fighter can read them without knowing the local language.",
    "examples": [
     "Look for the small print under the brand name on a medicine strip. That is the official name of the substance.",
     "A few gaps remain. One common fever medicine has one official name in most countries and a different one in the United States and Japan.",
@@ -310,10 +310,10 @@
    "context": "This card shows two places where shared chemical names protect people every day."
   },
   {
-   "concept": "Should every language make its own chemical words? Chemists and language planners disagree",
+   "concept": "Chemical words in every language",
    "status": "debated",
    "definition": "The symbols and formulas are the same in every country. The spoken names of elements and compounds differ from language to language.",
-   "description": "H, O and NaCl are written the same way in every classroom on Earth. The spoken words are not. German says Sauerstoff, 'sour stuff', for oxygen. Chinese gives every element a single character, and new characters are made for new elements. In India the question was argued hard after 1947. Should a Hindi or Tamil textbook say 'oxygen', or use a word built from its own roots? Both kinds of word are in use today. Tamil has words of its own for oxygen too, though 'oxygen' is the one most people say. Hindi has amlajan for oxygen and udjan for hydrogen, though most people say the international words.",
+   "description": "Symbols and formulas are the same in every country, but the spoken names are not. H, O and NaCl are written the same way in every classroom on Earth. So is 2 H₂ + O₂ → 2 H₂O, whatever the language of the book. German says Sauerstoff, 'sour stuff', for oxygen. Chinese gives every element a single character, and new characters are made for new elements. In India the question was argued hard after 1947. Should a Hindi or Tamil textbook say 'oxygen', or use a word built from its own roots? Both kinds of word are in use today. Hindi has amlajan for oxygen and udjan for hydrogen, though most people say the international words. Tamil has words of its own for oxygen too, though 'oxygen' is the one most people say.",
    "examples": [
     "Chinese characters for metals share a part that means 'metal', so a reader can tell a metal from a gas at a glance.",
     "Tamil uses kari, the old word for charcoal, in its word for carbon."
@@ -336,10 +336,10 @@
    "context": "This card sets out a real argument about chemical words in Indian languages, with the reasons on each side."
   },
   {
-   "concept": "Who gets to name a new element? Discoverers propose, IUPAC decides, and quarrels have lasted decades",
+   "concept": "Who names a new element",
    "status": "defined",
    "definition": "A new element is named by its discoverers, subject to IUPAC's approval. The name must come from a myth, a mineral, a place, a property or a scientist.",
-   "description": "Naming can be a fight over credit. From the 1960s, laboratories in the United States, the Soviet Union and Germany each claimed to have made elements 104 to 109 first. Each used its own names. For about thirty years one element could have two or three names, depending on whose book you read. IUPAC settled the list in 1997. The quarrel shows that a name records who is honoured. In 2016 element 113 was named nihonium, after Nihon, the Japanese word for Japan. It was the first element named by a team in Asia.",
+   "description": "Discoverers propose a name for a new element, IUPAC decides, and quarrels have lasted decades. Naming can be a fight over credit. From the 1960s, laboratories in the United States, the Soviet Union and Germany each claimed to have made elements 104 to 109 first. Each used its own names. For about thirty years one element could have two or three names, depending on whose book you read. IUPAC settled the list in 1997. The quarrel shows that a name records who is honoured. In 2016 element 113 was named nihonium, after Nihon, the Japanese word for Japan. It was the first element named by a team in Asia.",
    "examples": [
     "Element 106, seaborgium, was named after Glenn Seaborg while he was alive, which many chemists at first opposed.",
     "Of 118 elements, two are named for women scientists: curium for Marie Curie, with Pierre Curie, and meitnerium for Lise Meitner."
@@ -358,10 +358,10 @@
    "context": "This card shows that naming an element is also a decision about whom to honour."
   },
   {
-   "concept": "Where names run out: what counts as 'one substance' is not always clear",
+   "concept": "Where names run out",
    "status": "debated",
    "definition": "Chemical naming assumes that the world is made of separate pure substances. Some real materials do not fit that picture neatly.",
-   "description": "Every rule so far assumed that we know what one substance is. Often we do. Sometimes the edges blur. Wood, milk and air are mixtures, and no single name can be built for them. A plastic bag is made of chains of many different lengths, yet it has one name. Even a glass of pure water is never only H₂O molecules. A few molecules are always split into ions, and some hold a heavier kind of hydrogen. So is water H₂O? Most chemists say yes, as a very good summary. Some philosophers of chemistry say the question shows that 'substance' is a tool of ours, and that nature has no sharp edges there.",
+   "description": "Naming assumes we know what one substance is. Often we do, but sometimes the edges blur. Wood, milk and air are mixtures, and no single name can be built for them. A plastic bag is made of chains of many different lengths, yet it has one name. Even a glass of pure water is never only H₂O molecules. A few molecules are always split into ions: 2 H₂O ⇌ H₃O⁺ + OH⁻. Some molecules hold a heavier kind of hydrogen. So is water H₂O? Most chemists say yes, as a very good summary. Some philosophers of chemistry say the question shows that 'substance' is a tool of ours, and that nature has no sharp edges there.",
    "examples": [
     "About one hydrogen atom in every 6,400 in tap water is the heavier kind called deuterium.",
     "Glass has no fixed formula. Its recipe changes from factory to factory.",
@@ -667,7 +667,7 @@
   {
    "term": "particle",
    "meaning": "A very small piece of matter, such as an atom, a molecule or an ion. Matter is whatever has mass and takes up room. Science has no final definition of it.",
-   "example": "Salt dissolved in water has separate particles of sodium and chloride in the water.",
+   "example": "A spoon of iron is made of iron atoms, and a glass of water is made of water molecules.",
    "art": "Tiny dots floating in a glass of water."
   },
   {
@@ -685,19 +685,19 @@
   {
    "term": "traditional name",
    "meaning": "A name given by habit. It usually tells a substance's look, source or use, and not what it is made of.",
-   "example": "Blue vitriol is a traditional name. It tells you the colour of the crystal and nothing about the parts.",
+   "example": "Washing soda is a traditional name. It tells you what the substance is used for and nothing about its parts.",
    "art": "A blue crystal beside a label reading blue vitriol."
   },
   {
    "term": "systematic name",
    "meaning": "A name built by rule from the parts of a substance, so that the name tells you the parts.",
-   "example": "Copper(II) sulfate is the systematic name of blue vitriol. A chemist can build the substance from the name.",
+   "example": "Copper(II) sulfate, CuSO₄, is the systematic name of blue vitriol. A chemist can build the substance from the name.",
    "art": "The same blue crystal beside two labels, a kitchen name and a rule name."
   },
   {
    "term": "compound",
    "meaning": "A substance made of two or more elements joined together.",
-   "example": "Table salt is a compound of the elements sodium and chlorine.",
+   "example": "Carbon dioxide, CO₂, is a compound of the elements carbon and oxygen.",
    "art": "Two element jars with an arrow to one salt jar."
   },
   {
@@ -715,7 +715,7 @@
   {
    "term": "electron",
    "meaning": "A very small piece of every atom that carries a negative charge.",
-   "example": "When a sodium atom turns into the sodium ion in salt, it gives away one electron.",
+   "example": "Every oxygen atom holds eight electrons.",
    "art": "An atom drawn as a dot with tiny dots around it."
   },
   {
@@ -727,7 +727,7 @@
   {
    "term": "ion",
    "meaning": "An atom, or a group of atoms, that carries an electric charge because it has gained or lost electrons.",
-   "example": "In salt there are sodium ions with a positive charge and chloride ions with a negative charge.",
+   "example": "A calcium ion, Ca²⁺, is a calcium atom that has lost two electrons.",
    "art": "A ball marked plus and a ball marked minus touching."
   },
   {
@@ -745,13 +745,13 @@
   {
    "term": "chloride",
    "meaning": "The name of the negative ion of chlorine, Cl⁻, and of compounds that hold it.",
-   "example": "Sodium chloride is table salt, and calcium chloride is a salt that dries damp air.",
+   "example": "Sodium chloride is table salt. Calcium chloride is a salt that dries damp air.",
    "art": "A salt packet labelled sodium chloride."
   },
   {
    "term": "oxide",
    "meaning": "The name of the negative ion of oxygen, O²⁻, and of compounds of oxygen with one other element.",
-   "example": "Zinc oxide is the white powder in many sun creams.",
+   "example": "Zinc oxide, ZnO, is the white powder in many sun creams.",
    "art": "A white cream tube labelled zinc oxide."
   },
   {
@@ -763,19 +763,19 @@
   {
    "term": "sulfate",
    "meaning": "The negative ion SO₄²⁻: one sulfur atom joined to four oxygen atoms, with two negative charges on the whole group.",
-   "example": "Blue vitriol is copper sulfate. The sulfate stays together when the crystal dissolves.",
+   "example": "Epsom salt is magnesium sulfate, MgSO₄. The sulfate group stays together when it dissolves.",
    "art": "A sulfate ion drawn as a centre dot with four dots around it."
   },
   {
    "term": "carbonate",
    "meaning": "The negative ion CO₃²⁻: one carbon atom joined to three oxygen atoms, with two negative charges.",
-   "example": "Chalk, marble and eggshell are all mostly calcium carbonate.",
+   "example": "Chalk, marble and eggshell are all mostly calcium carbonate, CaCO₃.",
    "art": "A piece of chalk, an eggshell and a marble tile."
   },
   {
    "term": "nitrate",
    "meaning": "The negative ion NO₃⁻: one nitrogen atom joined to three oxygen atoms, with one negative charge.",
-   "example": "Saltpetre is potassium nitrate.",
+   "example": "Saltpetre is potassium nitrate, KNO₃.",
    "art": "A heap of white crystals labelled potassium nitrate."
   },
   {
@@ -805,7 +805,7 @@
   {
    "term": "iron(II) and iron(III)",
    "meaning": "Two different ions of iron, with two and three positive charges, that make different compounds.",
-   "example": "Iron(II) chloride is FeCl₂ and iron(III) chloride is FeCl₃.",
+   "example": "Fe²⁺ + 2 Cl⁻ → FeCl₂ is iron(II) chloride. Fe³⁺ + 3 Cl⁻ → FeCl₃ is iron(III) chloride.",
    "art": "Two iron tiles, one with two plus signs and one with three."
   },
   {
@@ -847,7 +847,7 @@
   {
    "term": "brand name",
    "meaning": "The name that a company gives to its own product.",
-   "example": "The same tablet may be sold under many brand names but has only one generic name.",
+   "example": "Crocin and Dolo are brand names for paracetamol tablets sold in India.",
    "art": "Three medicine boxes with different large names."
   },
   {
@@ -1732,7 +1732,7 @@
       "0",
       "zero"
      ],
-     "why": "One plus charge and one minus charge cancel. A compound made of ions has no overall charge.",
+     "why": "One plus charge and one minus charge cancel. A compound made of ions has no overall charge. Na⁺ + Cl⁻ → NaCl.",
      "outcome": 2
     },
     {
@@ -1808,7 +1808,7 @@
      "t": "count",
      "p": "How many Cl⁻ ions are needed to cancel one Al³⁺ ion?",
      "a": "3",
-     "why": "Al³⁺ has three positive charges, and each Cl⁻ has one negative charge. Three Cl⁻ cancel it, so the formula is AlCl₃.",
+     "why": "Al³⁺ has three positive charges, and each Cl⁻ has one negative charge. Three Cl⁻ cancel it, so the formula is AlCl₃. Written as an equation: Al³⁺ + 3 Cl⁻ → AlCl₃.",
      "outcome": 2
     },
     {
@@ -1849,14 +1849,14 @@
      "p": "Sodium metal reacts fiercely with water, yet table salt is safe to eat. Explain in two sentences, using the word ion.",
      "lines": 3,
      "a": "In salt the sodium is an ion, Na⁺, which has already given away its electron. An ion behaves very differently from the atom it came from.",
-     "why": "A strong answer says the atom and the ion have the same nucleus and a different number of electrons, so they behave differently.",
+     "why": "A strong answer says the atom and the ion have the same nucleus and a different number of electrons, so they behave differently. The metal reacts as 2 Na + 2 H₂O → 2 NaOH + H₂. The Na⁺ in salt has already lost its electron: NaCl → Na⁺ + Cl⁻ in water.",
      "outcome": 1
     },
     {
      "t": "draw",
      "p": "Draw paper tiles to show why magnesium chloride is MgCl₂. Show the charges.",
      "a": "One tile for Mg²⁺ with two plus signs and two tiles for Cl⁻, each with one minus sign, so that two plus and two minus cancel.",
-     "why": "The picture must show two chloride tiles for one magnesium tile.",
+     "why": "The picture must show two chloride tiles for one magnesium tile. Mg²⁺ + 2 Cl⁻ → MgCl₂.",
      "outcome": 2
     },
     {
@@ -1903,7 +1903,7 @@
      "a": [
       "CaO"
      ],
-     "why": "Two positive and two negative charges cancel one to one, so no small numbers are needed.",
+     "why": "Two positive and two negative charges cancel one to one, so no small numbers are needed. Ca²⁺ + O²⁻ → CaO.",
      "outcome": 2
     }
    ]
@@ -2159,7 +2159,7 @@
       "3",
       "three"
      ],
-     "why": "Two Fe³⁺ give 6 positive charges, and each sulfate has 2 negative charges, so three sulfates cancel them.",
+     "why": "Two Fe³⁺ give 6 positive charges, and each sulfate has 2 negative charges, so three sulfates cancel them. 2 Fe³⁺ + 3 SO₄²⁻ → Fe₂(SO₄)₃.",
      "outcome": 2
     },
     {
@@ -2253,7 +2253,7 @@
      "t": "draw",
      "p": "Draw tiles to show why Al₂O₃ balances. Show every charge.",
      "a": "Two Al³⁺ tiles with 3 plus signs each, 6 plus in all, and three O²⁻ tiles with 2 minus signs each, 6 minus in all.",
-     "why": "The picture must show 6 plus and 6 minus.",
+     "why": "The picture must show 6 plus and 6 minus. 2 Al³⁺ + 3 O²⁻ → Al₂O₃.",
      "outcome": 2
     },
     {
@@ -2501,9 +2501,9 @@
  ],
  "applications": [
   "A pharmacist in Madurai checks the official name of a medicine against a doctor's note from another country. The shared name means no one has to guess what is meant.",
-  "A farmer in Punjab reads the bag of plant food and sees ammonium sulfate. She can look up how much nitrogen the name implies and so how much to spread.",
+  "A farmer in Punjab reads the bag of plant food and sees ammonium sulfate. She can look up how much nitrogen the name implies and so how much to spread. The name also gives the formula, (NH₄)₂SO₄, from 2 NH₄⁺ + SO₄²⁻ → (NH₄)₂SO₄.",
   "A customs officer at the port of Kochi reads a number on a form, and finds the right substance whatever the language of the sender. The registry number does the work that a name cannot.",
-  "A food-safety inspector reads a list of ingredients with names that end in -ate and -ite, and can tell which ones hold oxygen.",
+  "A food-safety inspector reads a list of ingredients with names that end in -ate and -ite, and can tell which ones hold oxygen, such as the nitrate NO₃⁻ and the nitrite NO₂⁻.",
   "A science teacher in Chennai writes a name on the board. A student in another school can draw the molecule from it, without ever seeing the substance.",
   "A chemist designs a new molecule on paper and names it by the rules. Another laboratory then makes it from the name."
  ],
@@ -2702,21 +2702,64 @@
    "channel": "Professor Dave Explains",
    "mins": 6,
    "youtube": "mKo72RnN37E",
-   "why": "To hear the rule that the metal is named first and the non-metal ends in -ide, in a short video."
+   "why": "To hear the rule that the metal is named first and the non-metal ends in -ide, in a short video.",
+   "check": "Kept from the earlier list; YouTube's own page confirms the title and channel."
   },
   {
    "title": "What is an Ion? Why Atoms Lose Their Electrons?",
    "channel": "Free Animated Education",
    "mins": 4,
    "youtube": "e3avPgopL-o",
-   "why": "To see how an atom that loses or gains electrons becomes an ion with a charge."
+   "why": "To see how an atom that loses or gains electrons becomes an ion with a charge.",
+   "check": "Kept from the earlier list; YouTube's own page confirms the title and channel."
   },
   {
    "title": "Generic vs. Brand-Name Drugs: What's the Difference?",
    "channel": "Cleveland Clinic",
    "mins": 3,
    "youtube": "KnzV2eyr92o",
-   "why": "To see why one medicine can have a generic name and a brand name, and that they hold the same medicine."
+   "why": "To see why one medicine can have a generic name and a brand name, and that they hold the same medicine.",
+   "check": "Kept from the earlier list; YouTube's own page confirms the title and channel."
+  },
+  {
+   "title": "Naming ions and ionic compounds",
+   "channel": "Khan Academy",
+   "mins": 4,
+   "youtube": "ptAw20kem90",
+   "why": "You see how the metal is named first and the non-metal ends in -ide, with the ion charges shown.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Example naming ionic compound",
+   "channel": "Khan Academy",
+   "mins": 4,
+   "youtube": "YLRypVr164g",
+   "why": "You watch one ionic compound being named step by step from its formula.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Naming ionic compound with polyvalent ion",
+   "channel": "Khan Academy",
+   "mins": 4,
+   "youtube": "vVTwzjvWySs",
+   "why": "You see why a metal such as iron needs a Roman numeral in its name.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Common polyatomic ions",
+   "channel": "Khan Academy",
+   "mins": 6,
+   "youtube": "DpnUrVXSLaQ",
+   "why": "You meet groups of atoms such as sulfate, nitrate and ammonium that carry one charge together.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Formation of ionic compounds",
+   "channel": "Khan Academy India",
+   "mins": 8,
+   "youtube": "nAW4qf5Krvs",
+   "why": "You see atoms give and take electrons to become ions that make a compound.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
   }
  ],
  "buy": [
