@@ -20299,6 +20299,11 @@ function topicHits(q, min = 1, max = 12) {
       words.forEach((w) => {
         if (startsWord(ti, w)) sc += 4;
       });
+      // the name before the colon is what the unit is about: "Atoms: how small they are…" is the atoms unit
+      const head = ti.split(":")[0];
+      words.forEach((w) => {
+        if (startsWord(head, w)) sc += 4;
+      });
       return { u, sc };
     })
     .filter((x) => x.sc >= min)
