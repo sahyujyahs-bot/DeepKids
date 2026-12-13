@@ -53,3 +53,15 @@ story.0 | A girl sitting in a doorway at dusk, studying the back of a ten-rupee 
 story.2 | Children crowded round a school desk pointing at a banknote, one girl standing a little apart. | warm flat illustration, notebook look, cream paper, no text
 story.3 | A girl at a blackboard writing three round upright letters in the Ol Chiki script while classmates watch in silence. | warm flat illustration, notebook look, cream paper, no text
 story.4 | A flower seller with closed eyes running her thumb along the edge of a banknote, baskets of jasmine beside her. | warm flat illustration, notebook look, cream paper, no text
+flow.e1 | The Seventeen Languages Test: how many languages and scripts does one note carry? :: In this investigation you read one banknote closely and count the languages on it. You then sort their writing into groups, and find that a langu | warm flat illustration, notebook look, cream paper, no text
+setup.e1.0 | A ten-rupee note held flat on a table with a magnifier above one small panel of writing. | warm flat illustration, notebook look, cream paper, no text
+flow.a1 | Read a note line by line: six clues and four questions :: In this activity you read a banknote like a detective. You find six clues in turn, from the value to a mark that guards against copying. You then draw one clue from life. | warm flat illustration, notebook look, cream paper, no text
+setup.a1.0 | A note held flat with six small numbered circles drawn around it on the page beside it. | warm flat illustration, notebook look, cream paper, no text
+setup.a1.1 | A note held up to a window with a faint portrait showing through its blank space. | warm flat illustration, notebook look, cream paper, no text
+setup.a1.2 | A child drawing the picture of a monument from the back of a note on a sheet of paper. | warm flat illustration, notebook look, cream paper, no text
+setup.a2.0 | Twenty-two slips in a heap with a banknote at the side. | warm flat illustration, notebook look, cream paper, no text
+setup.a3.2 | A larger drawing of the chosen picture on the back of an empty note outline. | warm flat illustration, notebook look, cream paper, no text
+spot.0 | A shopkeeper holding a note up to a tube light with a faint portrait showing. | warm flat illustration, notebook look, cream paper, no text
+spot.3 | A coin with the lion emblem drawn showing three lions. | warm flat illustration, notebook look, cream paper, no text
+spot.4 | A school assembly with children standing in rows facing a flag. | warm flat illustration, notebook look, cream paper, no text
+spot.5 | A market scene with people in several ways of dressing. | warm flat illustration, notebook look, cream paper, no text

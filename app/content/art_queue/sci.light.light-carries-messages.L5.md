@@ -8,3 +8,4 @@ expl.18 | Single small arrows of light, tilted four different ways, travelling o
 expl.19 | A row of portraits in simple line drawing with dates under them, from a water jet in 1841 to a glass fibre in 1970, with one portrait of a man in a turban in the centre. | warm flat illustration, notebook look, cream paper, no text
 story.0 | Two children on a veranda by a flat green lagoon at dusk, a phone on a mat between them showing an older woman's face. | warm flat illustration, notebook look, cream paper, no text
 story.2 | A woman holding a clear tumbler of water above a small boy's head while he looks up through the side at the silvery underside of the water. | warm flat illustration, notebook look, cream paper, no text
+spot.5 | A map of India with dots on Chennai, Mumbai and Kochi and lines going out to sea | warm flat illustration, notebook look, cream paper, no text

@@ -22,3 +22,5 @@ expl.16 | A sedated tusker on a lorry on a hill road, with villagers watching fr
 expl.17 | A tall bustard walking in dry grass with rows of solar panels and overhead power lines behind, and small bright markers hung on one wire. | warm flat illustration, notebook look, cream paper, no text
 expl.18 | A wooden hall by the sea with scientists around tables, and outside the window a small crowd of ordinary people looking in. | warm flat illustration, notebook look, cream paper, no text
 expl.19 | A round table with four people whose faces are hidden by a hanging cloth, and beyond the table a mouse, a river and the faint outline of a child not yet born. | warm flat illustration, notebook look, cream paper, no text
+spot.0 | A notice board with a printed plan and a crowd reading it. | warm flat illustration, notebook look, cream paper, no text
+spot.3 | A street with an elephant walking beside a market. | warm flat illustration, notebook look, cream paper, no text
