@@ -42,3 +42,8 @@ story.0 | A drummer reading from a paper under a banyan tree while villagers and
 story.2 | An old woman raking white salt into heaps in shallow square pans by the sea, a girl running along the bund towards her. | warm flat illustration, notebook look, cream paper, no text
 story.3 | A constable with a lathi talking at a doorway at dusk while a girl peers from behind her grandmother. | warm flat illustration, notebook look, cream paper, no text
 story.5 | A column of dusty marchers reaching up to untie leaf parcels from a tree, while a constable sits facing the other way. | warm flat illustration, notebook look, cream paper, no text
+flow.a2 | A map of India with twelve freedom fighters pinned to places across the regions | warm flat illustration, notebook look, cream paper, no text
+setup.a2.0 | A map of India with twelve dots spread from Kerala to Assam to Punjab | warm flat illustration, notebook look, cream paper, no text
+setup.a2.1 | A child holding a pencil above a map of India and drawing a line to the dots in the south | warm flat illustration, notebook look, cream paper, no text
+spot.0 | A stamp showing a face and a flag | warm flat illustration, notebook look, cream paper, no text
+spot.5 | A statue in a park with a plaque | warm flat illustration, notebook look, cream paper, no text

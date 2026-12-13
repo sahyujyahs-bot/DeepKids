@@ -20,3 +20,5 @@ story.0 | A girl carrying a basket of pebbles between rows of villagers seated u
 story.2 | A woman panchayat president standing up at a table for the first time, her husband beside her looking startled. | warm flat illustration, notebook look, cream paper, no text
 story.4 | A blackboard with three columns of numbers, a woman in a sari pointing at it with chalk. | warm flat illustration, notebook look, cream paper, no text
 story.5 | A girl walking home along a village path at dusk, swinging an empty basket and looking thoughtful. | warm flat illustration, notebook look, cream paper, no text
+spot.1 | Children raising hands in a classroom vote. | warm flat illustration, notebook look, cream paper, no text
+spot.4 | A newspaper page with several photographs. | warm flat illustration, notebook look, cream paper, no text

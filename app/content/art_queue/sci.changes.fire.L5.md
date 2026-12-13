@@ -9,3 +9,4 @@ expl.18 | A woman walking through open woodland trailing a low line of small fla
 story.0 | An old woman on a doorstep with a tray of small clay lamps, and two girls standing ready beside her on a narrow city road at dusk. | warm flat illustration, notebook look, cream paper, no text
 story.2 | A row of thirty-two small lamp flames along the edge of a road, all leaning the same way, with a woman bending to set down the last one. | warm flat illustration, notebook look, cream paper, no text
 story.3 | A girl looking at her own open hands in lamplight, with the row of flames stretching away behind her. | warm flat illustration, notebook look, cream paper, no text
+setup.p1.1 | A map of India with coloured dots on places where fires were reported. | warm flat illustration, notebook look, cream paper, no text
