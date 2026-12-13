@@ -607,6 +607,7 @@ That evening, Arjun drew a picture for Revathi Chithi. It showed a glass, two pe
 - **Molecules, crystals, and diatomic elements | Middle school chemistry | Khan Academy** (Khan Academy, 6 min) id `thXilnp5UNQ`: You see how atoms join into molecules and crystals, and why oxygen gas is two atoms joined. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
 - **Dissolving substances in water | Middle school chemistry | Khan Academy** (Khan Academy, 7 min) id `DITV5Nhmxas`: You see why salt and sugar dissolve in water, like the soda and sugar glasses in our test. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
 - **Introduction to Atoms and Molecules | Middle School Science | Khan Academy** (Khan Academy India - English, 6 min) id `EXCa58rcIKc`: A simple start on atoms and molecules, with everyday examples. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
+- **Metallic bonds | AP Chemistry | Khan Academy** (Khan Academy, 3 min) id `N5MAFQlnu18`: Metallic bonds in metals. *Check:* Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it.
 
 ## Quiz
 1. (mcq) What holds two atoms together in a bond?  

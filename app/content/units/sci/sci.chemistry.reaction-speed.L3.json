@@ -1636,6 +1636,30 @@
    "mins": 7,
    "why": "You will see examples of changes that make new substances and how to tell them from changes that do not.",
    "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Catalysts | Chemistry | Khan Academy",
+   "channel": "Khan Academy",
+   "youtube": "8TuPmpNfoX8",
+   "mins": 5,
+   "why": "Catalysts speed up reactions.",
+   "check": "Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it."
+  },
+  {
+   "title": "Introduction to reaction rates | Kinetics | AP Chemistry | Khan Academy",
+   "channel": "Khan Academy Organic Chemistry",
+   "youtube": "8wIodo1HD4Y",
+   "mins": 9,
+   "why": "What reaction rate means and how it is measured.",
+   "check": "Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it."
+  },
+  {
+   "title": "Introduction to reaction rates | Chemical Kinetics | Chemistry | Khan Academy",
+   "channel": "Khan Academy India - English",
+   "youtube": "pIBEOHNj4gw",
+   "mins": 12,
+   "why": "Reactions go at different speeds.",
+   "check": "Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it."
   }
  ],
  "quiz": [

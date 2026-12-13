@@ -649,6 +649,7 @@ She ran to the gate. Mumtaz, who sold fish from a basket on her head, stood ther
 - **Metallic solids | Intermolecular forces and properties** (Khan Academy, 5 min) id `eJqBMPE1PLw`: You will see why metals bend, shine and carry electricity, and how an alloy differs. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
 - **Electronegativity and bond type** (Khan Academy, 6 min) id `xv9igHCrnzQ`: You will see how the difference between two atoms decides whether a bond is ionic or covalent. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
 - **Predicting bond type (electronegativity)** (Khan Academy, 5 min) id `AHUHpVQXRsw`: You will see worked examples that guess the bond type from the two atoms. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
+- **Molecules, crystals, and diatomic elements | Middle school chemistry | Khan Academy** (Khan Academy, 6 min) id `thXilnp5UNQ`: Atoms join into molecules. *Check:* Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it.
 
 ## Quiz
 1. (mcq) How does an atom become a plus ion?  

@@ -63,11 +63,11 @@
 
 ## Explanations
 ### Acids and bases · *defined*
-**Definition:** Acids are often sour, like lemon, tamarind and curd. Bases are often slippery, like soap and baking soda.
+**Definition:** Acids are often sour, like lemon, tamarind and curd. Bases are often slippery once they are in water, like soapy water or baking soda stirred into water.
 
-Acids are often sour, like lemon, tamarind and curd. Bases are often slippery, like soap and baking soda. Mix a pinch of baking soda into lemon juice and the cup fizzes. The acid and the base are working against each other, and the bubbles are carbon dioxide gas. With vinegar, the fizz is NaHCO3 + CH3COOH → CH3COONa + H2O + CO2. Baking soda and vinegar make sodium acetate, water and carbon dioxide gas. Never taste a liquid to find out what it is. Some acids and bases burn skin and eyes, so this lesson uses only cold kitchen materials.
+Acids are often sour, like lemon, tamarind and curd. Bases are often slippery once they are in water, like soapy water or baking soda stirred into water. Mix a pinch of baking soda into lemon juice and the cup fizzes. The acid and the base are working against each other, and the bubbles are carbon dioxide gas. With vinegar, the fizz is NaHCO3 + CH3COOH → CH3COONa + H2O + CO2. Baking soda and vinegar make sodium acetate, water and carbon dioxide gas. Never taste a liquid to find out what it is. Some acids and bases burn skin and eyes, so this lesson uses only cold kitchen materials.
 - e.g. Tamarind, lemon and curd are acids that you eat. Each is sour in its own way.
-- e.g. Soap feels slippery on wet fingers. Soap and baking soda are bases.
+- e.g. Soap feels slippery on wet fingers. Baking soda is dry and powdery, and it feels slippery only when stirred into water. Soap and baking soda are bases.
 ### Indicators · *defined*
 **Definition:** An indicator is a dye that has one colour in an acid and another colour in a base.
 
@@ -660,6 +660,8 @@ Outside, the snow on the high peaks turned gold, and then pink, and then grey.
 - **Acid Base Balance, Animation.** (Alila Medical Media, 6 min) id `VzEEs00v-JU`: To see how the body keeps its blood's pH steady, shown as an animation. *Check:* Found by search: "Acid Base Balance, Animation." by Alila Medical Media, 5 minutes, 45 seconds. Judged by title, channel and length; the description was not read.
 - **Intro to acids and bases | Chemistry | Khan Academy** (Khan Academy, 12 min) id `ja7p_tzTTEA`: To see the basic idea of acids and bases explained in a lesson, as a way in or a second look. *Check:* Added by the founder. YouTube's own page confirms the title and channel. The length is from the Khan Academy match already made for the lesson's earlier levels. The description was not read.
 - **Properties of acids and bases | Middle school chemistry | Khan Academy** (Khan Academy, 7 min) id `028VyNbK2bY`: To see how acids and bases differ and how to tell them apart. *Check:* Added by the founder. YouTube's own page confirms the title and channel. The length is from the Khan Academy match already made for the lesson's earlier levels. The description was not read.
+- **The pH scale | Middle school chemistry | Khan Academy** (Khan Academy, 8 min) id `qCDSfihEhno`: The pH scale. *Check:* Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it.
+- **Neutralization Reaction | Middle School Science | Khan Academy** (Khan Academy India - English, 6 min) id `sra__tR7QZE`: Neutralising an acid with a base, as an antacid does. *Check:* Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it.
 
 ## Quiz
 1. (mcq) Soap turns a turmeric stain on a cloth red-brown. What does that tell you about the soap?  

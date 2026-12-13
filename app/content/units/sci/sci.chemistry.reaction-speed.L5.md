@@ -675,6 +675,9 @@ Khadija aunty turned the jar a quarter turn towards the wall, as she always did,
 - **How does milk turn into curd?** (Kitchen Chemistry | Pratham Open School English, 7 min) id `1mJjajDylxA`: To see how bacteria turn milk into curd overnight, a change that is quick because it is warm. *Check:* Long for the slot; a parent may skip ahead. Not watched.
 - **Catalysts** (Khan Academy, 5 min) id `8TuPmpNfoX8`: To see how a catalyst speeds up a reaction without being used up. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
 - **Enzymes** (Khan Academy, 8 min) id `A90HKrgUOg0`: To see how an enzyme's pocket fits one molecule and lowers the energy hill. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
+- **Introduction to reaction rates | Kinetics | AP Chemistry | Khan Academy** (Khan Academy Organic Chemistry, 9 min) id `8wIodo1HD4Y`: What reaction rate means and how it is measured. *Check:* Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it.
+- **Introduction to reaction rates | Chemical Kinetics | Chemistry | Khan Academy** (Khan Academy India - English, 12 min) id `pIBEOHNj4gw`: Reactions go at different speeds. *Check:* Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it.
+- **Rusting of iron | Middle school chemistry | Khan Academy** (Khan Academy India - English, 6 min) id `5Dq9GEQUNhU`: Rusting, a slow reaction. *Check:* Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it.
 
 ## Quiz
 1. (mcq) Two molecules collide gently with the wrong ends together. What happens?  

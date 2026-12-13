@@ -651,6 +651,7 @@ The driver did not know Tamil either. He had nodded kindly, and driven on.
 - **Compounds and chemical formulas | Middle school chemistry | Khan Academy** (Khan Academy, 6 min) id `36nlbUdRvUM`: You will see how a formula shows which atoms, and how many, make a compound. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
 - **Molecules, crystals, and diatomic elements | Middle school chemistry | Khan Academy** (Khan Academy, 6 min) id `thXilnp5UNQ`: You will see molecules built from atoms, and why oxygen is written O₂. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
 - **Elements | Middle school chemistry | Khan Academy** (Khan Academy, 5 min) id `PeNjuIQFd9U`: You will see what an element is and how each one gets its symbol. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
+- **Chemical equations | Middle school chemistry | Khan Academy** (Khan Academy, 10 min) id `_c6wm4jl8BU`: A second, clear explanation of this idea, from Khan Academy. It may go further than the lesson. *Check:* Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it.
 
 ## Quiz
 1. (mcq) What does the formula H₂O say?  

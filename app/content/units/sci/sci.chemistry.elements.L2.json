@@ -1882,6 +1882,22 @@
    "mins": 6,
    "why": "Shows iron joining with oxygen and water to make rust.",
    "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "The periodic table | Atoms, elements, and the periodic table | High school chemistry | Khan Academy",
+   "channel": "Khan Academy Organic Chemistry",
+   "youtube": "t_f8bB1kf6M",
+   "mins": 9,
+   "why": "The periodic table of elements.",
+   "check": "Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it."
+  },
+  {
+   "title": "Intro to physical properties of metals | Metals and non metals | Chemistry | Khan Academy",
+   "channel": "Khan Academy India - English",
+   "youtube": "AdXN2OTBxG0",
+   "mins": 5,
+   "why": "Properties of metals versus non-metals.",
+   "check": "Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it."
   }
  ],
  "applications": [

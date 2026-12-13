@@ -476,6 +476,8 @@ On Pongal morning, Lakshmi walked round the kolam in the courtyard, and her kolu
 - **Atoms | Middle school chemistry** (Khan Academy, 4 min) id `KyBgxe-rU48`: Shows what atoms are and how small they are. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
 - **Introduction to Atoms and Molecules** (Khan Academy India - English, 6 min) id `EXCa58rcIKc`: Shows atoms joining into molecules, so you see why most things are not elements. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
 - **Rusting of iron | Middle school chemistry** (Khan Academy India - English, 6 min) id `5Dq9GEQUNhU`: Shows iron joining with oxygen and water to make rust. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
+- **The periodic table | Atoms, elements, and the periodic table | High school chemistry | Khan Academy** (Khan Academy Organic Chemistry, 9 min) id `t_f8bB1kf6M`: The periodic table of elements. *Check:* Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it.
+- **Intro to physical properties of metals | Metals and non metals | Chemistry | Khan Academy** (Khan Academy India - English, 5 min) id `AdXN2OTBxG0`: Properties of metals versus non-metals. *Check:* Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it.
 
 ## Quiz
 1. (mcq) What is everything around us made of?  

@@ -597,6 +597,9 @@ Arjun looked from the black sparkler wire to the rusty grill to the dark sky ful
 - **Rusting of iron | Middle school chemistry** (Khan Academy India - English, 6 min) id `5Dq9GEQUNhU`: You will see why iron rusts and what iron, oxygen and water need to make rust. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
 - **Heating iron vs rusting iron | Middle school chemistry** (Khan Academy India - English, 2 min) id `myVAl8ThR80`: You will see that iron joins with oxygen both when it burns fast and when it rusts slowly. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
 - **Chemical changes | Middle school chemistry** (Khan Academy, 7 min) id `CT5CVpOVAoY`: You will see examples of changes that make new substances and how to tell them from changes that do not. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
+- **Catalysts | Chemistry | Khan Academy** (Khan Academy, 5 min) id `8TuPmpNfoX8`: Catalysts speed up reactions. *Check:* Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it.
+- **Introduction to reaction rates | Kinetics | AP Chemistry | Khan Academy** (Khan Academy Organic Chemistry, 9 min) id `8wIodo1HD4Y`: What reaction rate means and how it is measured. *Check:* Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it.
+- **Introduction to reaction rates | Chemical Kinetics | Chemistry | Khan Academy** (Khan Academy India - English, 12 min) id `pIBEOHNj4gw`: Reactions go at different speeds. *Check:* Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it.
 
 ## Quiz
 1. (mcq) Which of these is a chemical reaction?  

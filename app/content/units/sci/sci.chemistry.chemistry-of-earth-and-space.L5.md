@@ -598,6 +598,10 @@ Nobody in the shop could say.
 - **Potassium-argon (K-Ar) dating** (Khan Academy, 11 min) id `NMZ5kJEviD0`: You will see how argon trapped in rock tells how old the rock is. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
 - **Carbon 14 dating 1** (Khan Academy, 10 min) id `8wYvKeSK1IY`: You will see how carbon-14 dates wood and bone, a faster clock than uranium. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
 - **Ocean acidification** (Khan Academy, 5 min) id `8JUEga3MYsM`: You will see how carbon dioxide changes sea water and affects shell-builders. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
+- **Acid rain | Science | Khan Academy (IN accent)** (Khan Academy India - English, 7 min) id `7HWPyHlHNBg`: What acid rain is and where it comes from. *Check:* Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it.
+- **Acid Rain| Atmospheric Pollution| AP Environmental science| Khan Academy** (Khan Academy, 8 min) id `P4I-abHPa-I`: Acid rain from polluted air. *Check:* Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it.
+- **Air | Introduction to Natural Resources | Middle School | Science | Khan Academy** (Khan Academy India - English, 6 min) id `rJIfJN6jdBo`: What air is and why it matters. *Check:* Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it.
+- **Nuclear fusion | Physics | Khan Academy** (Khan Academy, 10 min) id `b9qxAFLpz9U`: A second, clear explanation of this idea, from Khan Academy. It may go further than the lesson. *Check:* Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it.
 
 ## Quiz
 1. (mcq) In 1925 Cecilia Payne reported what stars are made of. What was surprising about her result?  

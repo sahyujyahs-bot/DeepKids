@@ -606,6 +606,7 @@ Farhan closed his notebook. He had come with three questions, and he was leaving
 - **Plastics & Types of Plastics** (Khan Academy India - English, 6 min) id `oI1bhCaEWR8`: You will see how plastics are polymers and how their kinds differ. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
 - **How are plastics made?** (Khan Academy India - English, 4 min) id `qAxurWgc__w`: You will see how small molecules are joined into the long chains of plastic. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
 - **Plastics and environment** (Khan Academy India - English, 6 min) id `cyQPaXuHKDU`: You will see why plastics last in the environment and what that means. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
+- **Crystalline and amorphous polymers | AP Chemistry | Khan Academy** (Khan Academy, 5 min) id `p5mXv39n9GM`: How lined-up (crystalline) versus tangled (amorphous) chains change a material's properties. *Check:* Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it.
 
 ## Quiz
 1. (mcq) A chain is made by letting go of one water molecule at each join. What could break it apart again?  

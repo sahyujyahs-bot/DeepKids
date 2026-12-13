@@ -663,6 +663,10 @@ The sun came over the gopuram. On the stone bottom of the tank, under the skater
 - **Electronegativity and bond type | Chemistry | Khan Academy** (Khan Academy, 6 min) id `xv9igHCrnzQ`: To see how an atom's pull on shared electrons makes a bond polar. *Check:* Khan Academy video; found by a YouTube search, and YouTube's own page confirms the title and channel. The description was not read.
 - **Molecular polarity | Chemistry | Khan Academy** (Khan Academy, 14 min) id `NfXITji_xw4`: To see how shape decides whether a molecule has a charged side. *Check:* Khan Academy video; found by a YouTube search, and YouTube's own page confirms the title and channel. The description was not read.
 - **London dispersion forces introduction | Chemistry | Khan Academy** (Khan Academy, 7 min) id `h-BiBeydkys`: To see the weakest pulls, between molecules with no charged sides. *Check:* Khan Academy video; found by a YouTube search, and YouTube's own page confirms the title and channel. The description was not read.
+- **Ionic bonds | AP Chemistry | Khan Academy** (Khan Academy, 4 min) id `FaeAurHnQJs`: Atoms stick together by giving and taking electrons. *Check:* Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it.
+- **Covalent bonds | AP Chemistry | Khan Academy** (Khan Academy, 6 min) id `kS5iU4v0QZk`: Atoms share electrons to bond. *Check:* Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it.
+- **Metallic bonds | AP Chemistry | Khan Academy** (Khan Academy, 3 min) id `N5MAFQlnu18`: Metallic bonds in metals. *Check:* Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it.
+- **Molecules, crystals, and diatomic elements | Middle school chemistry | Khan Academy** (Khan Academy, 6 min) id `thXilnp5UNQ`: Atoms join into molecules. *Check:* Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it.
 
 ## Quiz
 1. (mcq) Carbon dioxide and water both have three atoms. Why can their shapes differ?  

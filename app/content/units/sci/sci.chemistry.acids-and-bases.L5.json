@@ -24,11 +24,11 @@
   {
    "concept": "Acids and bases",
    "status": "defined",
-   "definition": "Acids are often sour, like lemon, tamarind and curd. Bases are often slippery, like soap and baking soda.",
-   "description": "Acids are often sour, like lemon, tamarind and curd. Bases are often slippery, like soap and baking soda. Mix a pinch of baking soda into lemon juice and the cup fizzes. The acid and the base are working against each other, and the bubbles are carbon dioxide gas. With vinegar, the fizz is NaHCO3 + CH3COOH → CH3COONa + H2O + CO2. Baking soda and vinegar make sodium acetate, water and carbon dioxide gas. Never taste a liquid to find out what it is. Some acids and bases burn skin and eyes, so this lesson uses only cold kitchen materials.",
+   "definition": "Acids are often sour, like lemon, tamarind and curd. Bases are often slippery once they are in water, like soapy water or baking soda stirred into water.",
+   "description": "Acids are often sour, like lemon, tamarind and curd. Bases are often slippery once they are in water, like soapy water or baking soda stirred into water. Mix a pinch of baking soda into lemon juice and the cup fizzes. The acid and the base are working against each other, and the bubbles are carbon dioxide gas. With vinegar, the fizz is NaHCO3 + CH3COOH → CH3COONa + H2O + CO2. Baking soda and vinegar make sodium acetate, water and carbon dioxide gas. Never taste a liquid to find out what it is. Some acids and bases burn skin and eyes, so this lesson uses only cold kitchen materials.",
    "examples": [
     "Tamarind, lemon and curd are acids that you eat. Each is sour in its own way.",
-    "Soap feels slippery on wet fingers. Soap and baking soda are bases."
+    "Soap feels slippery on wet fingers. Baking soda is dry and powdery, and it feels slippery only when stirred into water. Soap and baking soda are bases."
    ],
    "perspectives": [],
    "one_view": "That acids and bases work against each other is agreed. Chemists keep three exact meanings of the words, which a later card compares.",
@@ -2892,6 +2892,22 @@
    "mins": 7,
    "why": "To see how acids and bases differ and how to tell them apart.",
    "check": "Added by the founder. YouTube's own page confirms the title and channel. The length is from the Khan Academy match already made for the lesson's earlier levels. The description was not read."
+  },
+  {
+   "title": "The pH scale | Middle school chemistry | Khan Academy",
+   "channel": "Khan Academy",
+   "youtube": "qCDSfihEhno",
+   "mins": 8,
+   "why": "The pH scale.",
+   "check": "Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it."
+  },
+  {
+   "title": "Neutralization Reaction | Middle School Science | Khan Academy",
+   "channel": "Khan Academy India - English",
+   "youtube": "sra__tR7QZE",
+   "mins": 6,
+   "why": "Neutralising an acid with a base, as an antacid does.",
+   "check": "Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it."
   }
  ],
  "buy": [

@@ -604,6 +604,9 @@ Akka swung the sack onto her shoulder. 'Thirty years I have known which way a ch
 - **Peptide bond formation | Macromolecules | Biology | Khan Academy** (Khan Academy, 8 min) id `nv2kfBFkv4s`: To see two amino acids join and let go of water, like an ester. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
 - **Introduction to chirality | Stereochemistry | Organic chemistry | Khan Academy** (Khan Academy, 6 min) id `tk-SNvCPLCE`: To see why a carbon with four different groups has a mirror twin. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
 - **Chiral vs achiral | Stereochemistry | Organic chemistry | Khan Academy** (Khan Academy Organic Chemistry, 4 min) id `yChPRfm4yvg`: To see which molecules are handed and which are the same as their mirror image. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
+- **Carbon as a building block of life | Properties of carbon | Biology | Khan Academy** (Khan Academy, 9 min) id `JgYlogdtJDo`: Carbon as the building block of living things. *Check:* Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it.
+- **Hydrocarbon overview | Properties of carbon | Biology | Khan Academy** (Khan Academy, 8 min) id `oPqq3Ex6viM`: Carbon chains and rings in hydrocarbons, the backbone of fuels. *Check:* Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it.
+- **Plastics & Types of Plastics | Middle School Science | Khan Academy** (Khan Academy India - English, 6 min) id `oI1bhCaEWR8`: Plastics, long carbon-based chains. *Check:* Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it.
 
 ## Quiz
 1. (mcq) Which part decides most of how a carbon molecule behaves?  

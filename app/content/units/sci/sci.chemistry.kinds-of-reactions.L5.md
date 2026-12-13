@@ -693,6 +693,8 @@ Nobody in the boatyard had an answer ready. The rain began again.
 - **Introduction to Oxidation States** (Khan Academy, 18 min) id `_fNNQfGGYr4`: To see how chemists count oxidation states to keep track of electrons. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
 - **Cellular respiration** (Khan Academy, 4 min) id `1RXk1NJpRDI`: To see cells use oxygen and sugar and give out carbon dioxide and water. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
 - **Photosynthesis** (Khan Academy, 10 min) id `Yxm-WMYEpHg`: To see plants make sugar and oxygen from carbon dioxide and water with light. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
+- **Chemical reactions | Middle school chemistry | Khan Academy** (Khan Academy, 4 min) id `a9RJZqG9qJo`: Chemical reactions: atoms rearranged into new substances. *Check:* Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it.
+- **Dissolution and precipitation | Chemical reactions and stoichiometry | Chemistry | Khan Academy** (Khan Academy Organic Chemistry, 10 min) id `g_snytB7iQ0`: Precipitation: a solid forming when two solutions mix (the curds idea). *Check:* Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it.
 
 ## Quiz
 1. (mcq) A cook heats baking soda in a cake. One substance splits into three. Which pattern is this?  
