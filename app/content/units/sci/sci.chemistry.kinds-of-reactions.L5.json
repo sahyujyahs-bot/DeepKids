@@ -8,7 +8,7 @@
  },
  "intro": {
   "hook": "Look at an iron gate, a window grille or an old cycle chain. Find a patch of rust. Rub it with a finger and look at the red-brown powder. A magnet picks up iron filings easily. Would it pick up this powder as well as it picks up iron?",
-  "text": "You will race four slices of one apple, bare, wrapped and dipped, and watch which ones brown. You will read how an iron nail gets a red coat of copper in blue liquid. Then you will write each change as an equation and follow the electrons.",
+  "text": "Rust comes from iron, and it is no longer iron. It is a new substance with a new colour, and it crumbles where iron bends. Something from the air has joined the iron. In the Class 4 lesson on kinds of reactions, you sorted changes into joining, splitting, swapping and burning. Today you ask a deeper question. When substances change partners, what passes between them?",
   "art": "A child's finger with red-brown rust powder on it beside a rusty window grille."
  },
  "outcomes": [
@@ -2596,7 +2596,7 @@
     "It gains oxygen and is oxidised"
    ],
    "a": 3,
-   "why": "The oxygen that leaves the ore has to go somewhere. The carbon takes it. Fe₂O₃ + 3CO → 2Fe + 3CO₂.",
+   "why": "The oxygen that leaves the ore has to go somewhere. The carbon takes it, as carbon monoxide: Fe₂O₃ + 3CO → 2Fe + 3CO₂.",
    "outcome": 4
   },
   {
@@ -2754,7 +2754,7 @@
   "Fire fighters put out fires by taking away fuel, heat or oxygen. Fire blankets and carbon dioxide extinguishers smother a fire so that oxygen cannot reach the fuel.",
   "Chip packets and tins of food are filled with nitrogen gas, so that oxygen does not oxidise the oil and food.",
   "Rockets carry their own oxidising agent. The upper stage of ISRO's LVM3 rocket burns liquid hydrogen with liquid oxygen. The reaction is 2H₂ + O₂ → 2H₂O.",
-  "Metals were won from ore by reduction in small clay furnaces by the Agaria of central India and in sealed pots at Zawar in Rajasthan. For iron, Fe₂O₃ + 3CO → 2Fe + 3CO₂. For zinc, 2ZnO + C → 2Zn + CO₂. Each is a reduction."
+  "Metals were won from ore by reduction in small clay furnaces by the Agaria of central India and in sealed pots at Zawar in Rajasthan. For iron, Fe₂O₃ + 3CO → 2Fe + 3CO₂. For zinc, ZnO + C → Zn + CO. Each is a reduction."
  ],
  "ask_kids": [
   "A cut piece of fruit has turned brown. What would you do to keep another piece pale, and why?",

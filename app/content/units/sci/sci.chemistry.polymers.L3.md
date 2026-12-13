@@ -1,9 +1,9 @@
 # Polymers: the very long molecules in plastic, rubber, silk and wool
 `sci.chemistry.polymers.L3`
 
-**Summary.** Glue is made of very long chain molecules called polymers. A little borax water ties the chains to each other, and runny glue becomes slime. The same idea explains stretchy plastic, silk, and rubber tyres. In this lesson you make slime, test how much borax gives the firmest slime, and stretch a strip of milk packet plastic.
+**Summary.** White glue pours like a liquid, yet a little borax water turns it into slime you can stretch. Why? In this lesson you will make slime, test how much borax gives the firmest slime, and stretch a plastic milk packet strip to see whether every part stretches the same.
 
-**Intro.** *Hold a spoonful of white glue over a plate and tip it slowly. Watch it drip. Glue flows like a liquid. Today the same glue will become something you can pick up and roll into a ball. What could change inside it?* You will compare glue with water, then stir borax water into glue and watch it clump. You will roll balls of slime from three recipes and measure how far each spreads on a plate. Last, you stretch a strip of milk packet plastic and feel which part pulls out first.
+**Intro.** *Hold a spoonful of white glue over a plate and tip it slowly. Watch it drip. Glue flows like a liquid. Today the same glue will become something you can pick up and roll into a ball. What could change inside it?* Water and glue are both liquids, but glue drips slowly and makes threads. That is a clue about what glue is made of. Its molecules are not small and round like water molecules. They are very long chains. In this lesson you find out what happens when long chains tangle, and when they are tied to each other.
 
 ## Learning outcomes
 0. I can say what a polymer is: a very long molecule made of many small pieces joined in a chain.
@@ -17,32 +17,32 @@
 ## Terms
 - **Atom**: An atom is one of the tiny pieces that everything is made of. Atoms are far too small to see, even with a school microscope. *e.g.* Water is made of hydrogen atoms and oxygen atoms.
 - **Molecule**: A molecule is a group of atoms held tightly together. It is the smallest piece of a substance that is still that substance. *e.g.* One water molecule, H2O, is one oxygen atom joined to two hydrogen atoms.
-- **Polymer**: A polymer is a very long molecule made of many small pieces joined end to end, like beads on a string. A polymer can have thousands of pieces. *e.g.* Polythene, made when many ethene molecules join: n CH2=CH2 → (CH2−CH2)n.
+- **Polymer**: A polymer is a very long molecule made of many small pieces joined end to end, like beads on a string. A polymer can have thousands of pieces. *e.g.* The plastic of a milk packet is a polymer. So is the silk in a silk saree. Polythene is made when many ethene molecules join: n CH2=CH2 → (CH2−CH2)n.
 - **Monomer**: A monomer is one of the small pieces that join up to make a polymer. 'Mono' means one, and 'poly' means many. *e.g.* Starch in rice is a polymer. Its monomer is glucose, a kind of sugar.
 - **Chain**: In chemistry, a chain is a row of atoms or pieces joined one after another. A long chain can bend, coil and tangle with other chains. *e.g.* A chain of paper clips hooked together is a good model of a polymer chain.
 - **Tangle**: Long chains tangle when they wind around each other, so pulling one drags others along. Short pieces cannot tangle. *e.g.* Pull one strand of cooked noodles from a bowl and other strands come with it. Grains of rice do not do that.
-- **Cross-link**: A cross-link is a tie between two polymer chains. It joins one chain to another at one point. A few cross-links turn many loose chains into one net. *e.g.* Sulfur ties between rubber chains in a tyre, and borate ties between glue chains in slime.
-- **Borax**: Borax is a white powder that dissolves in water, and in India it is also called suhaga. In water it forms borate ions, B(OH)4−, which can tie polymer chains together. It is harmful if swallowed, so a grown-up handles it. *e.g.* Borax water stirred into runny white glue gives slime.
+- **Cross-link**: A cross-link is a tie between two polymer chains. It joins one chain to another at one point. A few cross-links turn many loose chains into one net. *e.g.* In slime, borax makes cross-links between the glue's long molecules.
+- **Borax**: Borax is a white powder that dissolves in water. In India it is also called suhaga. In water it forms borate ions, B(OH)4−, which can tie certain polymer chains together. It is harmful if swallowed, so a grown-up handles it. *e.g.* A few spoons of borax water turn runny white glue into slime.
 - **Latex**: Latex is the milky white liquid that some plants make inside them. The latex of the rubber tree is tiny drops of rubber floating in water. *e.g.* When a rubber tapper in Kerala cuts the bark, white latex drips into a cup.
-- **Protein**: A protein is a polymer that living beings make. Its small pieces are called amino acids. Proteins build hair, skin, muscles, silk and wool. *e.g.* Your hair and a sheep's wool are made of protein.
-- **Fibre**: A fibre is a long, thin, bendy strand. Many fibres are made of polymer chains lying side by side along the strand. *e.g.* Cotton, jute and nylon are spun into thread.
-- **Plastic**: Plastic is a material made in factories from polymers. Most plastic is made from oil or natural gas. There are many kinds of plastic. *e.g.* A bucket, a water bottle and a toothbrush are made of different plastics.
-- **Vulcanised rubber**: Vulcanised rubber is rubber that has been heated with sulfur. The sulfur makes cross-links between the rubber chains, so the rubber stays springy in heat and cold. *e.g.* Bicycle tyres and car tyres are made of vulcanised rubber.
+- **Protein**: A protein is a polymer that living beings make. Its small pieces are called amino acids. Proteins build hair, skin, muscles, silk and wool. *e.g.* Your hair, a sheep's wool and a silkworm's silk are all made of protein.
+- **Fibre**: A fibre is a long, thin, bendy strand. Many fibres are made of polymer chains lying side by side along the strand. *e.g.* Cotton, wool, silk, jute and nylon are fibres. They are spun into thread.
+- **Plastic**: Plastic is a material made in factories from polymers. Most plastic is made from oil or natural gas. There are many kinds of plastic. *e.g.* A bucket, a milk packet, a water bottle and a toothbrush are made of different plastics.
+- **Vulcanised rubber**: Vulcanised rubber is rubber that has been heated with sulfur. The sulfur makes cross-links between the rubber chains, so the rubber stays springy in heat and cold. *e.g.* Bicycle tyres and car tyres are made of vulcanised rubber. The sulfur ties are short bridges: chain–S–S–chain.
 
 ## Explanations
 ### What a polymer is · *defined*
 **Definition:** A polymer is a very long molecule made of many small pieces, called monomers, joined end to end by chemical bonds.
 
-A polymer is a very long molecule made of many small pieces, called monomers, joined in a row. A water molecule has just 3 atoms. A polymer molecule can have tens of thousands. It is thousands of times longer than it is wide, yet still far too small to see. Think of beads on a string. Polythene is made when many ethene molecules join: n CH2=CH2 → (CH2−CH2)n. Here n is a huge number, so one small gas molecule becomes one very long chain. This length is why polymer materials bend, stretch, make threads and are hard to tear.
-- e.g. Polythene, the plastic of a milk packet, is a long chain of carbon atoms with hydrogen atoms along its sides: n CH2=CH2 → (CH2−CH2)n.
-- e.g. Starch in rice and atta is a long chain of glucose, a sugar.
+A polymer is a very long molecule made of many small pieces, called monomers, joined end to end by chemical bonds. Most molecules are tiny and short. A water molecule has just 3 atoms. A polymer molecule can have tens of thousands of atoms in a row. It is thousands of times longer than it is wide. Polymers are still far too small to see. Polythene is made when many ethene molecules join: n CH2=CH2 → (CH2−CH2)n. Here n is a huge number, so small gas molecules become one very long chain. The length of the chains changes how a material behaves. Materials made of polymers bend, stretch, make threads and are hard to tear.
+- e.g. The plastic in a milk packet, called polythene, is long chains of carbon atoms with hydrogen atoms along their sides.
+- e.g. Starch in rice and atta is long chains of glucose, a sugar.
 - e.g. Silk, wool and your hair are proteins, long chains of amino acids.
 - **Many chemists before the 1920s:** Believed rubber and starch were small molecules clumped together.
 - **Hermann Staudinger (1920s):** Said they are truly very long molecules. Many chemists opposed him for years until the evidence won.
 ### Why long chains tangle · *defined*
 **Definition:** Long chain molecules wind around each other and tangle. A pull on one chain drags its neighbours along.
 
-Long chains tangle, and tangled chains drag each other along. Small molecules like water or sugar slide past each other easily, so water pours fast. Long chains are wound together like cooked noodles in a bowl. So a liquid made of long chains, like glue, flows slowly and makes threads. A solid made of long chains, like a plastic bag, stretches before it breaks.
+Long chains tangle, and tangled chains drag each other along. Small molecules, like water or sugar, slide past each other easily. That is why water pours fast. Long chains cannot slide past each other easily. They are wound together like cooked noodles in a bowl. So a liquid made of long chains, like glue, flows slowly and makes threads. A solid made of long chains, like a plastic bag, can stretch instead of breaking at once.
 - e.g. Lift a forkful of rice and the grains fall off. Lift a forkful of noodles, or idiyappam, and a whole clump hangs down.
 - e.g. Honey flows slowly too, but it breaks into drops. Glue makes long threads because its molecules are long chains.
 - **Early chemists:** Many thought rubber and similar stuff were clumps of small molecules held by loose forces. They doubted that molecules could be so long.
@@ -50,15 +50,15 @@ Long chains tangle, and tangled chains drag each other along. Small molecules li
 ### How borax turns glue into slime · *defined*
 **Definition:** Borax in water makes cross-links: ties that join the glue's long molecules to each other. Many tied chains make one stretchy net, which is slime.
 
-Borax ties the glue's long chains to each other, and tied chains make slime. In plain glue the chains are loose. They tangle, but they slowly slide apart, so glue flows. When borax dissolves in water it makes borate ions: Na2B4O7 + 7 H2O → 4 B(OH)3 + 2 NaOH, and then B(OH)3 + 2 H2O ⇌ B(OH)4− + H3O+. This says borax breaks up in water, and the borate ion B(OH)4− is the piece that ties one chain to another. Soon every chain is tied to others and the whole cup becomes one net. More borax means more ties, so the slime is firmer and spreads less. The ties keep breaking and joining again. Pull slowly and they have time to let go and re-join, so slime stretches. Pull fast and they break first, so slime snaps.
+Borax ties the glue's long chains to each other, and tied chains make slime. In glue, the long chains are loose. They tangle, but they can slowly slide apart, so glue flows. Borax ties one chain to another at a few places along its length. In water, borax breaks up: Na2B4O7 + 7 H2O → 4 B(OH)3 + 2 NaOH, and then B(OH)3 + 2 H2O ⇌ B(OH)4− + H3O+. This says that the borate ion, B(OH)4−, is the piece that ties one chain to another. Soon every chain is tied to others, and the whole cup becomes one net. That is why the glue suddenly clumped. More borax makes more ties, so the slime is firmer and spreads less. The ties in slime keep breaking and joining again. Pull slowly, and the ties have time to let go and re-join, so slime stretches. Pull fast, and they break before they can re-join, so slime snaps.
 - e.g. In the borax test, the cup with the most borax water gave the firmest slime, which spread least on the plate.
 - e.g. Slime pulled slowly made a long thread. Pulled with a quick tug, it snapped with a clean edge.
 - **Borax slime chemists:** Say the borate links are weak and come apart again. That is why slime flows slowly yet stretches and snaps.
 - **Charles Goodyear:** In 1839 he found that heating rubber with sulphur makes strong, lasting links between chains. His rubber does not flow, unlike slime.
-### Polymers made by living beings · *defined*
+### Polymers that living beings make · *defined*
 **Definition:** Living beings make many polymers in their bodies: proteins, starch, cellulose and DNA.
 
-Living beings made long chains long before people did. A silkworm caterpillar spins a cocoon around herself from one long silk thread, to stay safe while her body changes into a moth. Inside her body the silk is a liquid. As she pulls it out, its protein chains line up side by side and it becomes a strong solid thread. A rubber tree needs protection too, because insects bite into the bark. When the bark is cut, milky latex flows out and thickens into sticky rubber. Scientists think this seals the wound and gums up biting jaws. People collect it to make rubber. Plants store starch, a chain of glucose. Digestion cuts it into sugars: (C6H10O5)n + n H2O → n C6H12O6. Water breaks each link and frees one glucose.
+Living beings make many polymers in their bodies: proteins, starch, cellulose and DNA. A silkworm caterpillar must keep safe while their body changes into a moth. So they spin a cocoon around themselves from one long silk thread. The silk is a liquid inside their body. As the silkworm pulls it out, its long protein chains line up side by side, and it becomes a strong solid thread. A rubber tree has a problem too: insects bite into their bark. When the bark is cut, milky latex flows out and thickens into sticky rubber. Scientists think this seals the wound and gums up the jaws of biting insects. People collect this same latex to make rubber. Plants store starch, a chain of glucose. Digestion cuts it into sugars: (C6H10O5)n + n H2O → n C6H12O6. This says that water breaks each link and frees one glucose.
 - e.g. Cotton and paper are cellulose, the polymer that makes plant walls stiff.
 - e.g. A sheep's wool and your hair are keratin, a protein.
 - e.g. A spider's web is silk, a protein. Weight for weight, spider silk is stronger than steel wire.
@@ -67,15 +67,15 @@ Living beings made long chains long before people did. A silkworm caterpillar sp
 ### Plastics: polymers people make · *defined*
 **Definition:** Plastics are polymers made in factories, mostly from oil and natural gas. Small molecules from the oil are joined into long chains.
 
-A factory takes small molecules from oil or natural gas and joins them into long chains. That is plastic. Different small molecules make different plastics. A milk packet is polythene, made from ethene: n CH2=CH2 → (CH2−CH2)n. A bucket is often polypropylene, made the same way from propene: n CH2=CH–CH3 → (CH2−CH(CH3))n. Each equation says many small molecules join into one long chain. A water bottle is usually PET. All of these are long chains, so they bend and stretch instead of shattering. Plastic is cheap, light and waterproof, and it lasts a very long time. That is also its problem. Very few living beings can yet break plastic chains, so thrown-away plastic stays in soil, rivers and the sea.
+Plastics are polymers made in factories, mostly from oil and natural gas. Different small molecules make different plastics. A milk packet is polythene, made from ethene: n CH2=CH2 → (CH2−CH2)n. A bucket is often polypropylene, made the same way from propene: n CH2=CH–CH3 → (CH2−CH(CH3))n. Each equation says that many small molecules join into one long chain. A water bottle is usually PET. All of them are long chains, so they bend and stretch instead of shattering. Plastic is cheap, light and waterproof, and it lasts a very long time. That is also its problem. Very few living beings can yet break plastic chains, so thrown-away plastic stays in soil, rivers and the sea.
 - e.g. Look for a small triangle with a number from 1 to 7 on plastic things. The number says which plastic it is.
 - e.g. Nylon was the first fibre made entirely in a factory. It was made in 1935. It is used for toothbrush bristles and ropes.
 - **Leo Baekeland:** Made Bakelite in 1907, the first fully man-made plastic. It was hailed as the material of a thousand uses.
 - **Environmental scientists:** Today find plastic waste in oceans and even tiny bits of plastic inside living beings. The same long chains that make plastic strong make it slow to break down.
-### Vulcanised rubber · *defined*
+### Tying rubber's chains: vulcanised rubber · *defined*
 **Definition:** Vulcanising means heating rubber with sulfur. The sulfur makes cross-links between the rubber chains, much as borax ties the chains in slime.
 
-Vulcanised rubber is rubber heated with sulfur. The sulfur ties the rubber chains together, as borax ties the chains in slime. Raw rubber from latex gets soft and sticky on a hot day and stiff on a cold one, because its chains slide past each other too easily. In 1839, in the United States, Charles Goodyear found that heating rubber with sulfur fixed this. The ties let the rubber stretch, then pull it back to its shape. Unlike the ties in slime, these ties do not keep breaking, so a tyre does not slowly flow flat. Each sulfur tie is a short bridge of sulfur atoms between two chains: chain–S–S–chain.
+Vulcanised rubber is rubber heated with sulfur, which ties the rubber chains together, as borax ties the chains in slime. Raw rubber from latex gets soft and sticky on a hot day and stiff on a cold one. Its chains slide past each other too easily. In 1839, in the United States, Charles Goodyear found that heating rubber with sulfur fixed this. Sulfur ties the chains together. The ties let the rubber stretch, then pull it back to its shape. Unlike the ties in slime, these ties do not keep breaking, so a tyre does not slowly flow flat. Each sulfur tie is a short bridge of sulfur atoms between two chains: chain–S–S–chain.
 - e.g. A rubber band springs back. A blob of slime slowly spreads out. Both are tied chains, but the rubber band's ties are permanent.
 - e.g. Tyres, chappal soles and rubber gloves are made of vulcanised rubber.
 - **Charles Goodyear (1839):** Found that heating rubber with sulfur makes it strong and springy.

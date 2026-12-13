@@ -3,7 +3,7 @@
 
 **Summary.** Water can boil into steam and come back as water, so heat does not change what water is made of. A battery can split it into two gases, hydrogen and oxygen. This lesson is about the bonds that hold atoms together in molecules, and how breaking and making bonds gives new substances. You will see this with a pencil and a battery, with melting wax and browning sugar, and with models of molecules.
 
-**Intro.** *Next time someone cooks rice or boils milk, look under the lid. It is covered in drops. Touch one. It is plain water. The water went up as steam and came back as water.* You will boil water and catch the steam on a plate. Then you will join two pencils to a 9-volt battery and watch bubbles of hydrogen and oxygen rise in a glass. You will also heat wax and sugar, and build molecule models from chana and toothpicks.
+**Intro.** *Next time someone cooks rice or boils milk, look under the lid. It is covered in drops. Touch one. It is plain water. The water went up as steam and came back as water.* So heating moves water around, but it does not change water into something else. Is water a single, simple stuff that can never be broken? People thought so for over two thousand years.
 
 ## Learning outcomes
 0. I can say what a chemical bond is: atoms holding on to each other, using their electrons.
@@ -18,13 +18,13 @@
 - **Element**: A substance made of only one kind of atom. There are 118 known elements. *e.g.* Oxygen, hydrogen, carbon, iron and gold are elements.
 - **Electron**: A tiny particle with a negative electric charge, found on the outside of every atom. Electrons make the bonds between atoms. *e.g.* When two atoms share a pair of electrons, both atoms hold on to that pair.
 - **Chemical bond**: The way two atoms hold on to each other. Their electrons are attracted by both atoms at once, so the atoms stay together. *e.g.* In water, each hydrogen atom has one bond with the oxygen atom.
-- **Molecule**: A group of atoms held together by bonds, such as water or sugar. It is the smallest piece of such a substance. *e.g.* One carbon atom and two oxygen atoms make one carbon dioxide molecule, CO2.
+- **Molecule**: A group of atoms held together by bonds. It is the smallest piece of a substance like water or sugar. *e.g.* A water molecule is one oxygen atom with two hydrogen atoms held on to it. It is written H2O.
 - **Compound**: A substance made of two or more kinds of atom held together by bonds. *e.g.* Water is a compound of hydrogen and oxygen. Sugar is a compound of carbon, hydrogen and oxygen.
-- **Hydrogen**: The lightest element. A hydrogen atom usually makes one bond. Hydrogen gas burns easily. *e.g.* Hydrogen gas is made when water is split: 2 H2O → 2 H2 + O2.
+- **Hydrogen**: The lightest element. A hydrogen atom usually makes one bond. Hydrogen gas burns easily. *e.g.* In the experiment Split Water with a Pencil and a Battery, the bubbles at the pencil joined to the minus side of the battery are hydrogen. Hydrogen gas is written H2.
 - **Oxygen**: An element. The oxygen gas in air is what we breathe in. An oxygen atom usually makes two bonds. *e.g.* Air has oxygen molecules, O2, each made of two oxygen atoms held together.
-- **Carbon**: An element. A carbon atom usually makes four bonds. Diamond and pencil lead are both pure carbon. *e.g.* Methane, CH4, is one carbon atom holding four hydrogen atoms.
-- **Electrolysis**: Splitting a substance using electricity. Electro means electricity, and lysis means splitting. *e.g.* A 9-volt battery and two pencils split water: 2 H2O → 2 H2 + O2.
-- **Chemical change**: A change where atoms let go of their partners and make new bonds, so a new substance is made. It is often hard to undo. *e.g.* Methane burning makes new substances: CH4 + 2 O2 → CO2 + 2 H2O.
+- **Carbon**: An element. A carbon atom usually makes four bonds. Diamond and pencil lead are both pure carbon. *e.g.* Carbon is in sugar, in wood, in rice and in every living thing. Methane, CH4, is one carbon atom holding four hydrogen atoms.
+- **Electrolysis**: Splitting a substance using electricity. Electro means electricity, and lysis means splitting. *e.g.* A 9-volt battery and two pencils split water into hydrogen and oxygen: 2 H2O → 2 H2 + O2.
+- **Chemical change**: A change where atoms let go of the atoms they were bonded to and make new bonds, so a new substance is made. It is often hard to undo. *e.g.* Sugar heated on a spoon turns into brown caramel, which does not turn back into white sugar. Methane burning is another: CH4 + 2 O2 → CO2 + 2 H2O.
 - **Physical change**: A change where molecules move apart or closer, but each molecule stays whole. No new substance is made. *e.g.* Ice melting into water, and water boiling into steam, are physical changes.
 - **Graphite**: A soft, grey form of carbon. Its atoms are held in flat sheets that slide over each other. Pencil lead is graphite mixed with clay. *e.g.* When you write, sheets of graphite slide off the pencil and stay on the paper.
 
@@ -32,50 +32,50 @@
 ### What a chemical bond is · *defined*
 **Definition:** A chemical bond is the way two atoms hold on to each other. It is made by electrons, which are attracted by both atoms at once.
 
-A chemical bond is the way two atoms hold on to each other. Every atom has a centre with a positive charge and electrons around it with a negative charge. Opposite charges attract. When two atoms come close, some electrons are pulled by both centres at once, so the atoms stay together. Nothing like glue or hooks is involved. The holding is the electric force. Two hydrogen atoms and one oxygen atom bond like this: 2 H + O → H2O. In words, three separate atoms join into one water molecule.
+A chemical bond is the way two atoms hold on to each other. Every atom has a centre with a positive electric charge, and electrons around it with a negative charge. Opposite charges attract. When two atoms come close, some of their electrons are attracted by both centres at once. So the two atoms stay together. Nothing like glue or hooks is involved. The holding is the electric force. Two hydrogen atoms and one oxygen atom bond like this: 2 H + O → H2O. In words, three separate atoms join into one water molecule.
 - e.g. In a water molecule, the oxygen atom shares a pair of electrons with each hydrogen atom. Those two shared pairs are the two bonds.
 - e.g. The oxygen you breathe is two oxygen atoms bonded together: O + O → O2. They stay paired as they float in the air.
 ### Molecules: atoms in a group · *defined*
 **Definition:** A molecule is a group of atoms held together by bonds. It is the smallest piece of a substance like water.
 
-A molecule is a group of atoms held together by bonds. It is the smallest piece of a substance like water. Scientists write a molecule with letters and small numbers. H stands for hydrogen, O for oxygen, C for carbon and N for nitrogen. H2O means two hydrogen atoms and one oxygen atom. One drop of water is a huge crowd of H2O molecules, and every molecule is the same, wherever the water came from. Burning methane shows molecules being rebuilt: CH4 + 2 O2 → CO2 + 2 H2O. One methane and two oxygen molecules turn into one carbon dioxide and two water molecules.
+A molecule is a group of atoms held together by bonds. It is the smallest piece of a substance like water. Scientists write a molecule with letters and small numbers. H stands for hydrogen, O for oxygen, C for carbon and N for nitrogen. H2O means two hydrogen atoms and one oxygen atom. So one drop of water is a huge crowd of H2O molecules. Each molecule is the same, wherever the water came from. Burning methane shows molecules being rebuilt: CH4 + 2 O2 → CO2 + 2 H2O. One methane and two oxygen molecules turn into one carbon dioxide and two water molecules.
 - e.g. Water is written H2O. One water molecule has 3 atoms: two hydrogen and one oxygen.
 - e.g. Carbon dioxide, the gas you breathe out, is written CO2. One molecule has 3 atoms: one carbon and two oxygen.
 - e.g. Table sugar is written C12H22O11. One sugar molecule has 45 atoms: 12 carbon, 22 hydrogen and 11 oxygen.
 ### Bonds are like hands · *defined*
 **Definition:** Each kind of atom usually makes the same number of bonds. Hydrogen makes 1, oxygen makes 2, nitrogen makes 3 and carbon makes 4.
 
-Think of bonds as hands. Hydrogen has one hand, oxygen two, nitrogen three and carbon four. In a molecule, every hand is held by another atom's hand. Oxygen has two hands, so it holds two hydrogens. That makes H2O, and not HO or H3O. Carbon has four hands, so it holds four hydrogens: C + 2 H2 → CH4. In words, one carbon and four hydrogen atoms make methane. Sometimes two atoms hold each other with two hands, or even three. This is called a double or triple bond.
+Each kind of atom usually makes the same number of bonds. Think of bonds as hands. Hydrogen has one hand, oxygen two, nitrogen three and carbon four. In a molecule, every hand is held by another atom's hand. Oxygen has two hands, so it holds two hydrogens. That makes H2O, and not HO or H3O. Carbon has four hands, so it holds four hydrogens: C + 2 H2 → CH4. In words, one carbon and four hydrogen atoms make methane. Sometimes two atoms hold each other with two hands, or even three. This is called a double or triple bond.
 - e.g. Methane is the main gas in biogas and in piped cooking gas. One carbon atom holds four hydrogen atoms, so methane is written CH4.
 - e.g. In carbon dioxide, one carbon atom holds each oxygen atom with two hands. That uses all four of the carbon's hands.
 - e.g. Most of the air is nitrogen gas, N2. Two nitrogen atoms hold each other with all three of their hands.
 ### Inside and between molecules · *defined*
 **Definition:** Bonds hold the atoms inside a molecule together very strongly. Molecules also pull on each other, but much more weakly.
 
-Bonds inside a molecule are very strong. Molecules also pull on each other, but much more weakly. When ice melts or water boils, only the weak pulls between molecules give way: H2O (liquid) → H2O (steam). The molecules move further apart, but each one is still a whole H2O molecule. That is why steam drips back from a lid as water. Splitting the molecule itself means breaking the strong bonds inside it: 2 H2O → 2 H2 + O2. This turns water into two different gases, hydrogen and oxygen. It takes several times more energy than boiling the same water away. In the water-splitting test, the battery gave that energy, a little at a time.
+Bonds hold the atoms inside a molecule together very strongly. Molecules also pull on each other, but much more weakly. When ice melts, or water boils, the weak pulls between molecules give way: H2O (liquid) → H2O (steam). The molecules move further apart, but each one is still a whole H2O molecule. That is why steam drips back from a lid as water. Splitting the molecule itself means breaking the strong bonds inside it: 2 H2O → 2 H2 + O2. This turns water into two different gases, hydrogen and oxygen. That takes several times more energy than boiling the same water away. In the water-splitting test, the battery gave that energy, a little at a time.
 - e.g. Ice, water and steam are all H2O molecules. Only the spacing and the movement of the molecules change.
 - e.g. Sugar dissolving in water: the sugar molecules move apart among the water molecules, but each sugar molecule stays whole. C12H22O11 (solid) → C12H22O11 (dissolved) shows that nothing new is made.
 ### Breaking and making bonds · *defined*
 **Definition:** In a chemical change, atoms let go of some partners and make bonds with new ones. The atoms are all still there, but they now form new substances.
 
-In a chemical change, atoms let go of some partners and make bonds with new ones. No atom is made or destroyed. The same atoms are joined in a new way. Breaking bonds takes in energy. Making new bonds gives energy out. A gas flame is hot because the gas's atoms make strong new bonds with oxygen from the air: CH4 + 2 O2 → CO2 + 2 H2O. In words, methane and oxygen become carbon dioxide and water, and heat is given out.
+In a chemical change, atoms let go of some of the atoms they were bonded to and make bonds with new ones. The atoms are all still there, but they now form new substances. No atom is made or destroyed in a chemical change. The same atoms are just joined in a new way. Breaking bonds takes in energy. Making new bonds gives energy out. A gas flame is hot because the gas's atoms make new, strong bonds with oxygen from the air: CH4 + 2 O2 → CO2 + 2 H2O. In words, methane and oxygen become carbon dioxide and water, and heat is given out. The new molecules are carbon dioxide and water.
 - e.g. Sugar heated on a spoon breaks down and forms brown caramel. Some of its hydrogen and oxygen atoms leave as steam.
-- e.g. An iron gate rusts: 4 Fe + 3 O2 + 6 H2O → 4 Fe(OH)3. Iron, oxygen and water make rust. Real rust is a mix of iron oxides and water, so this is the simplest way to write it.
+- e.g. An iron gate rusts: iron atoms bond with oxygen, with help from water, and make brown rust. 4 Fe + 3 O2 + 6 H2O → 4 Fe(OH)3 is the simplest way to write it; real rust is a mix of iron oxides and water.
 - e.g. A dosa turns golden brown on the tava, as molecules in the batter break and join in new ways.
 ### Pencil lead and diamond · *defined*
 **Definition:** Graphite and diamond are both made only of carbon atoms. They are different because their atoms are bonded in different patterns.
 
-Graphite and diamond are both made only of carbon atoms. They differ because their atoms are bonded in different patterns. In diamond, every carbon atom holds four others in every direction, so the whole crystal is one strong frame. Diamond is the hardest natural material. In graphite, each carbon atom holds three others in a flat sheet. The sheets lie on top of each other and hold on only weakly, so they slide apart and leave a grey mark on paper. Both burn to the same gas: C + O2 → CO2. This shows that both are the same atoms, carbon.
+Graphite and diamond are both made only of carbon atoms. They are different because their atoms are bonded in different patterns. In diamond, every carbon atom holds four others in every direction, so the whole crystal is one strong frame. Diamond is the hardest natural material. In graphite, each carbon atom holds three others in a flat sheet. The sheets lie on top of each other and hold on only weakly. So they slide apart easily, and leave a grey mark on paper. Both burn to the same gas: C + O2 → CO2. This shows that both are the same atoms, carbon.
 - e.g. A pencil leaves a mark because sheets of graphite slide off onto the paper.
 - e.g. Diamond-tipped tools cut glass and stone, because no natural material is harder.
 ### Water that carries electricity · *defined*
 **Definition:** Water carries the battery's electricity well only when it has charged particles dissolved in it.
 
-Water carries the battery's electricity well only when charged particles are dissolved in it. Cooking soda and salt are not made of molecules. They are made of charged particles held together by their opposite charges. In water these particles move apart: NaCl → Na+ + Cl−. They can then drift towards the battery's wires and carry the electricity across. Sugar dissolves as whole molecules with no charge. So sugar water carries almost no electricity, and very little water splits.
+Water carries the battery's electricity well only when it has charged particles dissolved in it. Cooking soda and salt are not made of molecules. They are made of particles with electric charges, held together by their opposite charges. In water, these charged particles move apart: NaCl → Na+ + Cl−. They can drift towards the battery's wires. That carries the electricity across. Sugar dissolves as whole molecules with no charge. So sugar water carries almost no electricity, and very little water splits.
 - e.g. Soda water makes many bubbles in the water-splitting test. Salt water does too, but it also makes a little chlorine gas, so we do not use it at home.
-- e.g. Pure water and sugar water make very few bubbles with a 9-volt battery.
+- e.g. Pure water, and sugar water, make very few bubbles with a 9-volt battery.
 ### Is a bond real? · *debated*
-We draw bonds as sticks, but no atom has a stick. Electrons spread round atoms as a cloud, not as little dots in a line. Since 2009, special microscopes have made pictures of single molecules where the bonds show up as lines. People still disagree about what those lines are.
+We draw bonds as sticks. But no atom has a stick. Electrons spread round atoms as a cloud, not as little dots in a line. Since 2009, special microscopes have made pictures of single molecules where the bonds show up as lines. People still disagree about what those lines are.
 - e.g. In 1955, the chemist Charles Coulson wrote that no one has ever seen a bond, and that it is an idea people made up.
 - e.g. In 2009, scientists at IBM in Zurich made a picture of one pentacene molecule, and its bonds showed up as lines.
 - **Many chemists:** A bond is real. You can measure its length and how much energy it takes to break. You can now see it in pictures.
