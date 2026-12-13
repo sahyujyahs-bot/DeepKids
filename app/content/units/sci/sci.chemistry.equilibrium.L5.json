@@ -168,7 +168,7 @@
   },
   {
    "term": "Acid",
-   "meaning": "A sour substance that gives a proton to water, turns certain dyes a particular colour, and reacts with chalk and with metals, such as lemon juice and vinegar.",
+   "meaning": "A sour substance that gives a proton to water. It turns certain dyes a particular colour and reacts with chalk and with metals, such as lemon juice and vinegar.",
    "example": "Hydrochloric acid, the acid in a stomach, gives a proton to water: HCl + H2O → Cl− + H3O+.",
    "art": "A simple labelled picture for the word 'Acid': Hydrochloric acid, the acid in a stomach, gives a proton to water: HCl + H2O → Cl− + H3O+."
   },
@@ -466,7 +466,7 @@
    "concept": "The limits of Le Chatelier's rule",
    "status": "debated",
    "definition": "Le Chatelier's rule is a short guide in words. It gives the right direction for most pushes. In some cases its usual wording is unclear or points the wrong way, and only the sums with rates and amounts give the answer.",
-   "description": "A rule in words is quick to use, and words can mislead. Le Chatelier's rule gives the right answer for adding and removing substances. For heating and squeezing, the usual wording is harder to apply. What counts as 'undoing' a squeeze? Students often predict the shift backwards. Chemists have also found cases where the plain wording points the wrong way, such as when a gas is added to a mixture that is free to swell. The full answer always comes from the sums with rates and amounts, which never fail. So some teachers say the rule should be dropped from school. Others say that a quick guide which is nearly always right is worth keeping, with a warning. Both sides agree about the chemistry. They disagree about teaching.",
+   "description": "A rule in words is quick to use, and words can mislead. Le Chatelier's rule gives the right answer for adding and removing substances. For heating and squeezing, the usual wording is harder to apply. What counts as 'undoing' a squeeze? Students often predict the shift backwards. Chemists have also found cases where the plain wording points the wrong way. One is a gas added to a mixture that is free to swell. The full answer always comes from the sums with rates and amounts, which never fail. So some teachers say the rule should be dropped from school. Others say that a quick guide which is nearly always right is worth keeping, with a warning. Both sides agree about the chemistry. They disagree about teaching.",
    "examples": [
     "By the usual account, Le Chatelier himself reworded his rule after 1884 CE.",
     "In the tumblers you never need the rule. You can always ask which straw is carrying more, and the answer follows.",
@@ -2472,6 +2472,70 @@
    "mins": 7,
    "youtube": "dvvNJaO2tgo",
    "why": "To see the salt pans of Thoothukudi, where the story is set, and the work done there."
+  },
+  {
+   "title": "Reversible reactions and equilibrium",
+   "channel": "Khan Academy",
+   "mins": 3,
+   "youtube": "i_LCF8gmcWQ",
+   "why": "To see a reaction run both ways and settle where the two directions match.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Dynamic equilibrium",
+   "channel": "Khan Academy",
+   "mins": 8,
+   "youtube": "zaHM74k9Z1w",
+   "why": "To see why a settled reaction is still busy, with both directions running at equal rates.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Le Châtelier's principle",
+   "channel": "Khan Academy",
+   "mins": 6,
+   "youtube": "B2pP02GEZL4",
+   "why": "To see how a balance moves to undo part of a push.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Saturated solutions",
+   "channel": "Khan Academy India - English",
+   "mins": 6,
+   "youtube": "vLT46L48orE",
+   "why": "To see what a saturated solution is, the balance of dissolving and coming back out.",
+   "check": "Khan Academy India video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Le Chȃtelier's principle: Changing concentration",
+   "channel": "Khan Academy",
+   "mins": 9,
+   "youtube": "jjmAGbcKEZY",
+   "why": "To see a balance move when a substance is added or taken away.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Le Chȃtelier's principle: Changing temperature",
+   "channel": "Khan Academy",
+   "mins": 11,
+   "youtube": "j7FOzKIDrg8",
+   "why": "To see a balance move when the mixture is heated or cooled.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Le Chȃtelier's principle: Changing volume",
+   "channel": "Khan Academy",
+   "mins": 11,
+   "youtube": "FmqyKCQo7Tk",
+   "why": "To see a balance of gases move when the container is squeezed.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Le-Chatelier's Principle: Adding a catalyst",
+   "channel": "Khan Academy India - English",
+   "mins": 5,
+   "youtube": "aLqb_wSQoKs",
+   "why": "To see that a catalyst speeds both directions and leaves the settling point alone.",
+   "check": "Khan Academy India video; YouTube's own page confirms the title and channel. The description was not read."
   },
   {
    "title": "Reversible reactions and equilibrium",

@@ -1847,7 +1847,7 @@
      "t": "truefalse",
      "p": "Copper sulphate crystals are blue because water is among the neighbours packed around each copper atom.",
      "a": true,
-     "why": "A laboratory can drive the water off, and then the same copper is a white powder.",
+     "why": "A laboratory can drive the water off, and then the same copper is a white powder: CuSO4·5H2O → CuSO4 + 5 H2O. Water put back turns it blue again.",
      "outcome": 3
     },
     {
@@ -1966,7 +1966,7 @@
       "Salt left by the water"
      ],
      "a": 1,
-     "why": "Copper atoms joined with oxygen, water and a gas from the air. The crust is a new compound with its own colour, and the copper under it is unchanged.",
+     "why": "Copper atoms joined with oxygen, water and a gas from the air. The crust is a new compound with its own colour: 2 Cu + O2 + H2O + CO2 → Cu2(OH)2CO3. The copper under it is unchanged.",
      "outcome": 2
     },
     {
@@ -2582,7 +2582,7 @@
  "applications": [
   "Dyers in Andhra Pradesh and Gujarat choose alum or iron to get three colours from one dye pot. That is the oldest working use of this chemistry.",
   "Gem laboratories measure which colours a stone absorbs, to tell a natural stone from one grown in a factory.",
-  "Doctors measure the colour of blood through a fingertip clip, because haemoglobin with oxygen and without it absorb light differently. Written simply, haemoglobin + O2 ⇌ haemoglobin·O2: the two forms have different colours.",
+  "Doctors clip a light to your fingertip to read your blood. Haemoglobin with oxygen and without it take in light differently. Written simply: haemoglobin + O2 ⇌ haemoglobin·O2.",
   "Paint makers test new pigments in trays of real samples, because a strong colour that fades in sunlight is no use on a wall.",
   "Families of metalworkers keep old crafts alive at Aranmula, Bidar, Swamimalai and Zawar. Their alloys and patinas give colour and shine without paint. At Zawar the zinc was caught as a vapour: ZnO + C → Zn + CO."
  ],
