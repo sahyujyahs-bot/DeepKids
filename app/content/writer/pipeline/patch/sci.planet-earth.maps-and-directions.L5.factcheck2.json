@@ -1,0 +1,17 @@
+{
+ "unit": "sci.planet-earth.maps-and-directions.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The Udana story of the blind men and the elephant, and the Tao Te Ching chapter 1 line, as paraphrases: a reader of those texts to confirm."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep part only, written on paper and never tried at home. Main investigation, The Three Right Angles Test: a smooth ball about the size of a large orange or bigger (a plastic ball is best), three rubber bands or a thread and tape, a sketch pen, and a sheet of paper. One rubber band round the middle is the equator. A second band runs through the top and bottom. A third runs through the top and bottom a quarter turn away. The child checks each of the three corners of one triangle with the corner of a sheet of paper. All three should fit a right angle. Then the child draws any triangle on paper, tears off the corners and lays them together, which should make a straight line. A second part traces a coin three times on the ball, at the middle, halfway up and near the top, and compares with what a printed Mercator map does to circles. Weakness: bands slip on a smooth ball and a small orange is too small to judge corners, so the steps must say to tape the bands and use the largest ball in the home. Backup: a round steel pot turned upside down, with thread and tape. Nothing here is unsafe. The routine helper must not reuse the orange peel, the vote on the zero line, the three distances, the Pole Star fist or the floating needle, which other lessons already have. Fact check pass 1, 13 Dec 2026: 10 items checked. Fine 4 (Lambton baseline, African Union 2025, godwit flight, Mercator stretch by sum). Corrected 3 (the two-feet story is not supported by the Survey tables; Sikdar and Mason views; Nain Singh details). Softened 2 (Euler date, map-reading studies). Removed 1 (Kutch pothi and Lakshadweep kamal, now stated for the Arabian Sea and Indian Ocean). Second fact check (13 Dec 2026): 1 confirmed, 0 corrected, 0 softened, 1 left."
+  }
+ ]
+}

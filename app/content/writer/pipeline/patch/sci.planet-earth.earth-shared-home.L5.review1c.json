@@ -1,0 +1,20 @@
+{
+ "unit": "sci.planet-earth.earth-shared-home.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "From a spacecraft by day, an astronaut sees one blue ball with brown and green land, and no borders at all. So where are the borders that every map shows? In this lesson you draw a map and walk away from it, to find what disappears first. You follow the air and the ocean round the planet. You meet the idea of a living Earth and the scientists who doubt it. You hear how people share forests, rivers, seeds and knowledge. Then you ask what 'one family' means and who is counted in it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.examples.0",
+   "value": "A study led by Hongbin Yu in 2015 estimated that Sahara dust brings the Amazon about 22,000 tonnes of phosphorus a year. The margin of error is wide. Plants need this mineral. That is about what the forest loses to rain and rivers."
+  },
+  {
+   "op": "set",
+   "path": "applications.1",
+   "value": "A cyclone warning on the news for Odisha or Tamil Nadu comes from measurements that countries share over several days. Watch how a storm over the Bay of Bengal is tracked before it reaches the coast."
+  }
+ ]
+}

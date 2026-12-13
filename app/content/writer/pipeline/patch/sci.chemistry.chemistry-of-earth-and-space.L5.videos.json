@@ -1,0 +1,6 @@
+{"unit": "sci.chemistry.chemistry-of-earth-and-space.L5", "ops": [
+{"op": "set", "path": "videos.0", "value": {"title": "Star Death and the Creation of Elements - Wonders of the Universe: Stardust, preview", "channel": "BBC", "mins": 6, "youtube": "DEw6X2BhIy8", "why": "To see how stars and their deaths build the elements that the Earth is made of."}},
+{"op": "set", "path": "videos.2", "value": {"title": "Molecules in Space: An Introduction to Astrochemistry", "channel": "National Radio Astronomy Observatory (NRAO)", "mins": 5, "youtube": "dU11DO08H5k", "why": "To see how radio telescopes find molecules in the clouds between the stars."}}
+],
+"dropped": [{"point": "Age of the Earth (slot 2)", "why": "The videos found on Clair Patterson were from small channels that could not be checked for accuracy, and the SciShow one is 14 minutes; left blank."}],
+"leftover": []}
