@@ -1269,7 +1269,7 @@ function fxDraw(open, cards) {
       head = `<span class="fxpe">${icon(st === "done" ? "check" : ki)}</span><span class="fxpt"><b>${esc(s.title)}</b><span class="fxmeta"><i class="fxtier" data-t="${TR[s.id]}">${FXTIER[TR[s.id]]}</i> ${meta(s)}</span></span>${icon("next")}`;
     return i === open
       ? `<li class="fxpart open ${st}" data-s="${i}" style="--kc:${kc}"><div class="fxpbar"><button class="fxph" data-fx="map" aria-expanded="true">${head}</button>${likeBtn("unit|" + u.id, u.title, "fxpheart", 'data-fx="like"')}<div class="fxbar"><i style="width:0"></i></div></div><div class="fxstack">${cards}</div></li>`
-      : `<li class="fxpart ${st}" data-s="${i}" style="--kc:${kc}"><button class="fxph" data-fx="sec" data-s="${i}" aria-expanded="false">${head}</button>${fxDoneRow(u, s, st !== "done" && (T[s.id] || 0) < FXSTAY)}</li>`;
+      : `<li class="fxpart ${st}" data-s="${i}" style="--kc:${kc}"><button class="fxph" data-fx="sec" data-s="${i}" aria-expanded="false">${head}</button>${fxDoneRow(u, s)}</li>`;
   };
   const d =
     fxShow(`<div class="fxpage"><div class="fxclock" role="status">${fxClock(u)}</div><header class="fxhd">${likeBtn("unit|" + u.id, u.title, "fxlike", 'data-fx="like"')}<button class="fxround" data-fx="close" aria-label="Close this unit">${icon("close")}</button><div class="fxcover">${fxImg(u, "summary", u.summary.art, "fxhero")}</div>
@@ -1329,11 +1329,9 @@ const FXDO = ["experiments", "projects", "activities", "games", "challenges"];
 // parts whose work is the answers: answering what they ask is as good as reading to the end
 const FXANS = ["quiz", "worksheets"];
 // the one Done button, at the foot of a part's last card: tap it to mark the part done, tap again to take it back
-// on a folded part's row it waits (locked) until the family has spent a minute inside that part
-const FXSTAY = 60;
-function fxDoneRow(u, s, locked = false) {
+function fxDoneRow(u, s) {
   const on = !!fxSt().done[u.id]?.["man:" + s.id];
-  return `<div class="fxrow">${doneBtn(on, `data-fx="did" data-id="${esc(s.id)}"${locked ? " disabled" : ""}`)}${locked ? `<span class="fxsm">Open it and stay a minute to mark it done</span>` : ""}</div>`;
+  return `<div class="fxrow">${doneBtn(on, `data-fx="did" data-id="${esc(s.id)}"`)}</div>`;
 }
 function fxShowSection(si, ci) {
   const u = FXU,
