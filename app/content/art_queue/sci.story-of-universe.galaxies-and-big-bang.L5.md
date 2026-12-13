@@ -1,0 +1,8 @@
+summary | A child at a window holding a thumb up at arm's length towards a far rooftop, with a ruler and a line of footprints on the floor behind. | warm flat illustration, notebook look, cream paper, no text
+intro | A child's face with one eye closed and a thumb held up, drawn twice, with the thumb appearing against two different places on a far wall. | warm flat illustration, notebook look, cream paper, no text
+roots.0 | A child holding up a thumb towards a window, with a faint ladder of four rungs rising from the thumb out through the window to a spiral galaxy. | warm flat illustration, notebook look, cream paper, no text
+term.23 | A footprint leading the eye to a creature. | warm flat illustration, notebook look, cream paper, no text
+expl.3 | A woman at a desk with a magnifier over a glass photographic plate of stars, and beside her a graph of dots rising along a line from 'quick pulse, dim' to 'slow pulse, bright'. | warm flat illustration, notebook look, cream paper, no text
+expl.5 | A table with two columns, 'how fast' and 'how far', with small portraits of Slipher and Humason beside the first column and Leavitt and Hubble beside the second. | warm flat illustration, notebook look, cream paper, no text
+expl.16 | Two seated thinkers facing each other, one pointing at smoke rising from a distant hill and one pointing at their own eye, with a star-filled sky above both. | warm flat illustration, notebook look, cream paper, no text
+story.3 | A tailor and a girl looking at five folded blouses on a shelf, with the old tape hanging between them. | warm flat illustration, notebook look, cream paper, no text

@@ -1,0 +1,3 @@
+expl.5 | A woman chemist in a sari at a wooden laboratory bench with flasks and dried plants, and on the board behind her a molecule drawn as pieces with arrows joining them. | warm flat illustration, notebook look, cream paper, no text
+expl.12 | Four small portraits in a row, of Kathleen Lonsdale, Dorothy Hodgkin, G. N. Ramachandran and Venkatraman Ramakrishnan, each beside the molecule they mapped. | warm flat illustration, notebook look, cream paper, no text
+story.0 | A girl on a stool by a window above a street of gold shops in Thrissur, watching a woman in a lab coat open a sealed pouch. | warm flat illustration, notebook look, cream paper, no text
