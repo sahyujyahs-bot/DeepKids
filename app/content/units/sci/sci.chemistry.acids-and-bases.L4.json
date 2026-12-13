@@ -3,12 +3,12 @@
  "title": "The pH scale, stomach acid and antacids: why does the burning go away?",
  "level": 4,
  "summary": {
-  "text": "In this lesson you will test which powder cancels the same acid with the fewest scoops, find out if fruit salt is an acid or a base, and place liquids on the pH ladder.",
+  "text": "Your stomach makes strong acid, so why does a spoonful of antacid stop the burning? In this lesson you will test which powder cancels the same acid with the fewest scoops, find out if fruit salt is an acid or a base, and place liquids on the pH ladder.",
   "art": "A glass of pink cabbage-water acid with a hand adding a scoop of white powder, and the colour turning purple in a row of four glasses beside it."
  },
  "intro": {
   "hook": "After a big wedding feast, a grown-up chews a white tablet, and the burning in their chest goes away within minutes. The burning is in the chest, but the tablet goes down into the stomach. So how did it stop the burn?",
-  "text": "You make a glass of pretend stomach acid from vinegar and cabbage water, then race four powders to see which one turns it purple with the fewest scoops. You fade a colour ten times at a time, to feel what one step on the pH scale means. Then you place real liquids on the scale and learn how the stomach keeps itself safe.",
+  "text": "A burning in the chest after a meal is called heartburn. It has nothing to do with the heart. Acid from the stomach has splashed up into the food pipe, and the food pipe has no shield against it. A tablet that stops the burning must change that acid. In this lesson you make a glass of 'stomach acid' with vinegar and cabbage water. You also learn to read the pH scale with real numbers, and you find out why the stomach does not burn itself.",
   "art": "A grown-up at a wedding feast table with a banana-leaf plate, holding a hand to the chest and chewing a white tablet, with a glass of water nearby."
  },
  "outcomes": [
@@ -115,11 +115,11 @@
  ],
  "explanations": [
   {
-   "concept": "What pH counts",
+   "concept": "pH counts hydrogen ions",
    "status": "defined",
    "context": "Last year you used red cabbage water to sort liquids by colour, from sour to soapy. This card says what the pH number is really counting.",
    "definition": "pH is a number that tells how many free hydrogen ions a watery liquid holds. The more hydrogen ions, the lower the pH.",
-   "description": "pH counts the free hydrogen ions in a watery liquid. The more hydrogen ions, the lower the pH. An acid gives out hydrogen ions when it dissolves in water: HCl + H2O → H3O+ + Cl−. Here a hydrogen ion rides on a water molecule as H3O+, and the acid, hydrochloric acid, leaves behind chloride, Cl−. So an acid pushes the pH below 7. Even pure water has a very few hydrogen ions. About one water molecule in every 550 million splits: 2 H2O ⇌ H3O+ + OH−. The two-way arrow ⇌ means the change runs both ways all the time. Each split makes one hydrogen ion and one hydroxide ion, OH−, so the two are always equal. That balance is why pure water has a pH of 7. A base adds hydroxide ions or takes hydrogen ions out of the water, so the pH rises above 7. Most everyday liquids lie between 0 and 14. Very strong acids go below 0, and very strong bases go above 14.",
+   "description": "pH is a number that tells how many free hydrogen ions a watery liquid holds. The more hydrogen ions, the lower the pH. Acids give out tiny charged particles of hydrogen when they dissolve in water. Those are hydrogen ions, and pH counts them. For example, hydrochloric acid does this: HCl + H2O → H3O+ + Cl−. The hydrogen ion rides on a water particle as H3O+, and the acid leaves behind chloride, Cl−. Even pure water has a very few hydrogen ions. About one water particle in every 550 million splits in two: 2 H2O ⇌ H3O+ + OH−. The two-way arrow ⇌ means the change runs both ways all the time. It makes one hydrogen ion and one partner particle called a hydroxide ion, OH−, always in equal numbers. So pure water is balanced, and its pH is 7. An acid adds hydrogen ions, so the pH falls below 7. A base takes hydrogen ions out of the water or adds hydroxide ions, so the pH rises above 7. Most everyday liquids lie between 0 and 14. Very strong acids go below 0, and very strong bases go above 14.",
    "examples": [
     "Lemon juice has a pH of about 2. It holds a great many hydrogen ions.",
     "Pure water has a pH of 7. Its hydrogen ions and hydroxide ions are equal in number.",
@@ -133,7 +133,7 @@
    "status": "defined",
    "context": "The pH scale looks like a ruler from 0 to 14. This card says why it does not work like a ruler.",
    "definition": "When the pH goes down by one number, the liquid has ten times as many hydrogen ions. When the pH goes up by one number, it has ten times fewer.",
-   "description": "The pH scale is not like a ruler, where every step is the same size. On this scale, each step multiplies by ten. Vinegar at pH 3 has ten times as many hydrogen ions as a drink at pH 4. Lemon juice at pH 2 has a hundred times as many as that drink. From lemon juice at pH 2 up to pure water at pH 7 is five steps: 10 × 10 × 10 × 10 × 10 = 100,000. So lemon juice has 100,000 times as many hydrogen ions as pure water. In symbols, pH = −log10[H+], where [H+] is the amount of hydrogen ions in a litre of liquid. At pH 2 that is 0.01 mole, and at pH 7 it is 0.0000001 mole. Scientists use scales like this when numbers run from very small to very large. Earthquake magnitudes work in a similar way, because each whole number is about ten times more shaking.",
+   "description": "On a ruler, every step is the same size. The pH scale is different. Each step multiplies by ten. Vinegar at pH 3 has ten times as many hydrogen ions as a drink at pH 4. Lemon juice at pH 2 has ten times as many as vinegar, and a hundred times as many as the drink at pH 4. From lemon juice at pH 2 up to pure water at pH 7 is five steps. That is ten times ten times ten times ten times ten, which is 100,000. So lemon juice has 100,000 times as many hydrogen ions as pure water. In symbols, pH = −log10[H+], where [H+] is the amount of hydrogen ions in a litre of liquid, in moles. At pH 2 that is 0.01 mole, and at pH 7 it is 0.0000001 mole. Scientists use scales like this when the numbers they measure run from very small to very large. The small numbers on the pH scale hide huge differences. Earthquake magnitudes work in a similar way, because each whole number is about ten times more shaking.",
    "examples": [
     "pH 3 holds 100 times as many hydrogen ions as pH 5.",
     "The acid in an empty stomach, at pH 2, holds about 250,000 times as many hydrogen ions as blood, at pH 7.4.",
@@ -147,7 +147,7 @@
    "status": "defined",
    "context": "You used red cabbage water to sort liquids last year. This card says why a dye can change colour, and what other indicators do.",
    "definition": "An indicator is a dye whose colour changes with the number of hydrogen ions around it.",
-   "description": "An indicator is a dye whose colour changes as the hydrogen ions around it change. A dye molecule is atoms joined in a shape. When a hydrogen ion attaches to it or lets go, the shape changes a little: HIn ⇌ H+ + In−. Here HIn is the dye with its hydrogen ion on, and In− is the dye with it off. A different shape soaks up different colours of light, so we see a different colour. Red cabbage holds a dye called anthocyanin. It is red at pH 1 to 3, purple near pH 6 to 7, blue near pH 8 to 9, green near pH 10 to 12, and yellow above that. Litmus, a dye from lichens, is red in acids and blue in bases. Turmeric is yellow in acids and turns red in bases. That is why kumkum, which is made from turmeric and lime, is red. Universal indicator is a mixture of several dyes, so it gives a different colour at almost every number. Cabbage colours are only rough. They change with the cabbage, the water and the light.",
+   "description": "A dye particle is made of atoms joined in a shape. When hydrogen ions attach to it, or let go of it, the shape changes a little: HIn ⇌ H+ + In−. Here HIn is the dye with its hydrogen ion on, and In− is the dye with it off. A different shape soaks up different colours of light, so we see a different colour. Red cabbage holds a dye called anthocyanin. It is red at pH 1 to 3, purple near pH 6 to 7, blue near pH 8 to 9, green near pH 10 to 12, and yellow above that. Litmus, a dye from lichens, is red in acids and blue in bases. Turmeric is yellow in acids and turns red in bases. That is why kumkum, which is made from turmeric and lime, is red. Universal indicator is a mixture of several dyes, so it gives a different colour at almost every number. Cabbage colours are only rough. They change with the cabbage, the water and the light.",
    "examples": [
     "Red cabbage water turns pink in vinegar and green in washing powder water.",
     "Turmeric water turns red when a pinch of cooking soda is stirred in.",
@@ -161,7 +161,7 @@
    "status": "defined",
    "context": "A colour gives only a rough idea of pH. This card is about how scientists get an exact number.",
    "definition": "A pH strip gives a number by matching its colour to a chart. A pH meter gives a number by measuring a tiny electric voltage.",
-   "description": "pH paper is a strip soaked in several indicators. You dip it, wait a few seconds, and match its colour to the chart on the pack. Most strips read whole numbers, so they are right to within about one step. A step is ten times, so even that is a useful reading. A pH meter has a thin glass bulb on a probe. The glass makes a tiny voltage that changes with the number of hydrogen ions in the liquid. The meter turns the voltage into a number, and a good one reads to one hundredth of a step. A dark or coloured liquid can hide a strip's colour, and a dirty probe gives a wrong number. So scientists measure again, rinse between samples, and say how sure they are.",
+   "description": "pH paper is a strip soaked in several indicators. You dip it, wait a few seconds, and match its colour to the chart on the pack. Most strips read whole numbers, so they are right to within about one step. A step is ten times, so even that is a very useful reading. A pH meter has a thin glass bulb on a probe. The glass makes a tiny voltage that changes with the number of hydrogen ions in the liquid it is dipped in. The meter turns the voltage into a number, and a good one reads to one hundredth of a step. A dark or coloured liquid can hide a strip's colour, and a dirty probe gives a wrong number. So scientists measure again, rinse between samples, and say how sure they are.",
    "examples": [
     "A strip dipped in lemon juice turns red-orange and reads about 2.",
     "A school pH meter reads a glass of plain water at 7.1 and a glass of left-open water at 6.4. The open glass is lower because carbon dioxide from the air dissolves in it: CO2 + H2O ⇌ H+ + HCO3−.",
@@ -171,15 +171,15 @@
    "art": "A pH strip dipped in a glass beside its colour chart, and a pH meter with a thin glass probe in a second glass."
   },
   {
-   "concept": "Stomach acid, made on purpose",
+   "concept": "Stomach acid: an acid made on purpose",
    "status": "defined",
    "context": "The burning in heartburn comes from stomach acid. This card says what that acid is and why the stomach makes it.",
    "definition": "Stomach acid is hydrochloric acid, which cells in the stomach wall make and pour into the stomach.",
-   "description": "Stomach acid is hydrochloric acid. Cells in the wall of your stomach pump hydrogen ions and chloride ions into it, so it holds HCl: HCl + H2O → H3O+ + Cl−. On an empty stomach the pH is about 1 to 2. While food is inside, the pH rises for a while, and then the stomach makes more. The acid does three jobs. It kills many germs that arrive on food. It unfolds the long protein chains in dal, egg and paneer, so they can be cut. And it wakes up pepsin, an enzyme that the stomach makes in a sleeping form. Pepsin cuts protein into smaller pieces.",
+   "description": "Cells in the wall of your stomach pump hydrogen ions and chloride ions into the stomach, so it holds hydrochloric acid: HCl + H2O → H3O+ + Cl−. On an empty stomach the pH is about 1 to 2. While food is inside, the pH rises for a while, and then the stomach makes more. The acid does three jobs. It kills many germs that arrive on food. It unfolds the long protein chains in dal, egg and paneer, so they can be cut. And it wakes up pepsin, an enzyme that the stomach makes in a sleeping form. Pepsin cuts protein into smaller pieces. The stomach can start making acid before the food even arrives. The sight and smell of a hot sambar are enough.",
    "examples": [
     "Pepsin works best at about pH 2. In plain water, pepsin hardly works at all.",
     "People with too little stomach acid get some infections of the gut more easily.",
-    "The sight and smell of a hot sambar can start the stomach making acid, a few minutes before the first bite."
+    "The sight and smell of food can start the stomach making acid, a few minutes before the first bite."
    ],
    "perspectives": [],
    "art": "A cut-open stomach with a plate of dal and rice approaching, pump cells in the wall pushing hydrogen ions in, and pepsin scissors cutting a protein chain."
@@ -189,9 +189,10 @@
    "status": "defined",
    "context": "The stomach holds an acid that can sting a cut. This card is about how it avoids being burnt.",
    "definition": "The stomach wall is protected by a coat of mucus that holds a base, and by cells that are replaced every few days.",
-   "description": "The stomach wall has three defences. First, a thick coat of mucus covers the wall like a wet gel. Second, the mucus traps bicarbonate, a base. The middle of the stomach is at about pH 2, but the layer touching the wall is close to pH 7. The acid is used up on its way through the coat: HCO3− + H3O+ → 2 H2O + CO2. The bicarbonate takes the hydrogen ions and they end up as water and carbon dioxide. Third, the cells of the wall live only a few days, and new cells keep replacing the worn ones. So the stomach is not safe because it is tough. It is safe because it is being made again, all the time. If the coat thins or the cells are damaged, acid reaches them, and a sore patch called an ulcer can form.",
+   "description": "The stomach wall has three defences. First, a thick coat of mucus covers the wall, like a wet gel. Second, the mucus traps bicarbonate, which is a base. The middle of the stomach is at about pH 2, but the layer touching the wall is close to pH 7. The acid is neutralised on its way through the coat: HCO3− + H3O+ → 2 H2O + CO2. The bicarbonate takes the hydrogen ions, and they end up as water and carbon dioxide. Third, the cells of the wall live only a few days. New cells keep replacing the worn ones. So the stomach is not safe because it is tough. It is safe because it is being made again, all the time. If the coat thins or the cells are damaged, acid reaches them, and a sore patch called an ulcer can form.",
    "examples": [
     "Painkillers such as aspirin can thin the mucus, which is why a doctor says to take them after food.",
+    "A small crack in the mucus lets acid reach the cells, and an ulcer can start there.",
     "The mucus coat is a thin gel layer, less than a millimetre thick."
    ],
    "perspectives": [],
@@ -202,10 +203,11 @@
    "status": "defined",
    "context": "A tablet stops the burning in minutes. This card says what the tablet does and what it cannot do.",
    "definition": "An antacid is a base. It reacts with acid and uses some of it up, so the pH rises.",
-   "description": "At the top of your stomach, a ring of muscle works like a door. It lets food in and keeps acid down. Sometimes it opens when it should not, and a little acid splashes up into the food pipe. The food pipe has no mucus shield, so it burns. That is heartburn. Lying down straight after a big meal makes it easier. An antacid is a base that reacts with the acid and uses it up. Each one makes a salt and water: NaHCO3 + HCl → NaCl + H2O + CO2 for sodium bicarbonate, CaCO3 + 2 HCl → CaCl2 + H2O + CO2 for calcium carbonate, Mg(OH)2 + 2 HCl → MgCl2 + 2 H2O for magnesium hydroxide, and Al(OH)3 + 3 HCl → AlCl3 + 3 H2O for aluminium hydroxide. The carbonates also make carbon dioxide gas, which may bring a burp. With a hydroxide, the real change is H3O+ + OH− → 2 H2O: the hydrogen ions of the acid are taken up by the base. Antacids do not stop the stomach making acid. They only use up what is already there, so the relief lasts from less than an hour to a few hours. Heartburn that comes often needs a doctor, because it can hide other problems. Children should not be given medicines without asking a doctor.",
+   "description": "At the top of your stomach, a ring of muscle works like a door. It lets food in and keeps acid down. Sometimes it opens when it should not, and a little acid splashes up into the food pipe. The food pipe has no mucus shield, so it burns. That is heartburn. An antacid is a base such as sodium bicarbonate, calcium carbonate, magnesium hydroxide or aluminium hydroxide. It reacts with the acid and makes a salt and water: NaHCO3 + HCl → NaCl + H2O + CO2 for sodium bicarbonate, CaCO3 + 2 HCl → CaCl2 + H2O + CO2 for calcium carbonate, Mg(OH)2 + 2 HCl → MgCl2 + 2 H2O for magnesium hydroxide, and Al(OH)3 + 3 HCl → AlCl3 + 3 H2O for aluminium hydroxide. With a hydroxide, the real change is H3O+ + OH− → 2 H2O: the hydrogen ions of the acid are taken up by the base. The carbonates also make carbon dioxide gas, which may bring a burp. Antacids do not stop the stomach making acid. They only use up what is already there, so the relief lasts from less than an hour to a few hours. Heartburn that comes often needs a doctor, because it can hide other problems. Children should not be given medicines without asking a doctor.",
    "examples": [
     "Cooking soda in water, milk of magnesia and chewable tablets all work as antacids.",
-    "Eno fruit salt holds bicarbonate and a dry acid. In water, they react and fizz: H+ + HCO3− → H2O + CO2. The liquid left is usually a little basic."
+    "Eno fruit salt holds bicarbonate and a dry acid. In water, they react and fizz: H+ + HCO3− → H2O + CO2. The liquid left is usually a little basic.",
+    "Lying down straight after a big meal makes it easier for acid to splash up."
    ],
    "perspectives": [],
    "art": "A stomach with its top door slightly open and a few drops of acid rising into the food pipe, and a white tablet dissolving in the acid below."
@@ -215,7 +217,7 @@
    "status": "defined",
    "context": "Acids and bases are not good or bad in the body. This card is about how the body uses both.",
    "definition": "Different parts of the body are held at different pH, because each part does a job that needs its own pH.",
-   "description": "Saliva in your mouth is close to neutral. The stomach is a pool of acid, at pH 1 to 3. Just after the stomach, the pancreas and the gut wall pour out bicarbonate, which neutralises the acid: HCO3− + H3O+ → 2 H2O + CO2. So the small intestine is near neutral or slightly basic. The enzymes of the intestine work best there. They would stop working in the stomach's acid, and pepsin stops working in the intestine. Your blood is held between pH 7.35 and 7.45. That is a very narrow range, and the lungs, the kidneys and chemicals called buffers all work to keep it there. One buffer is carbon dioxide and bicarbonate: CO2 + H2O ⇌ H+ + HCO3−. Breathing out more carbon dioxide pulls hydrogen ions out of the blood, and breathing less lets them build up. The skin is a little acidic, at about pH 5, and that keeps many germs down. So the body does not have one pH. It is like a row of rooms, each held at the pH its job needs.",
+   "description": "Saliva in your mouth is close to neutral. The stomach is a pool of acid, at pH 1 to 3. Just after the stomach, the pancreas and the gut wall pour out bicarbonate. It neutralises the acid: HCO3− + H3O+ → 2 H2O + CO2. So the small intestine is near neutral or slightly basic. The enzymes of the intestine work best there. They would stop working in the stomach's acid, and pepsin stops working in the intestine. Your blood is held between pH 7.35 and 7.45. That is a very narrow range, and the lungs, the kidneys and chemicals called buffers all work to keep it there. One buffer is carbon dioxide and bicarbonate: CO2 + H2O ⇌ H+ + HCO3−. Breathing out more carbon dioxide pulls hydrogen ions out of the blood, and breathing less lets them build up. The skin is a little acidic, at about pH 5, and that keeps many germs down. So the body does not have one pH. It is like a row of rooms, each held at the pH its job needs.",
    "examples": [
     "Pepsin is at work in the stomach at pH 2 and stops working in the intestine at about pH 7.",
     "A person whose blood pH falls to 7.0 or rises to 7.8 is seriously ill.",
@@ -229,7 +231,7 @@
    "status": "defined",
    "context": "Doctors once thought no living being could survive stomach acid. This card is about a bacterium that does.",
    "definition": "Helicobacter pylori is a spiral-shaped bacterium that lives in the mucus of the stomach and makes a base to protect herself from the acid.",
-   "description": "Helicobacter pylori swims through the mucus until she reaches the layer near the wall, where the pH is close to neutral. On the way, she makes an enzyme called urease. Urease breaks down urea, a chemical that is always present in the stomach: (NH2)2CO + H2O → 2 NH3 + CO2. Urea and water become ammonia and carbon dioxide. Ammonia is a base that takes up hydrogen ions: NH3 + H+ → NH4+. It makes a little cloud of neutral liquid around her. More than half of all people carry this bacterium, and most people notice nothing. Sometimes she irritates the wall, and the damage can become an ulcer. Other living beings also thrive in acid. The bacteria that make curd work at pH 4. Some tiny microbes live in volcanic hot springs at a pH close to 0.",
+   "description": "Helicobacter pylori swims through the mucus until she reaches the layer near the wall, where the pH is close to neutral. On the way, she makes an enzyme called urease. Urease breaks down urea, a chemical that is always present in the stomach, into ammonia: (NH2)2CO + H2O → 2 NH3 + CO2. Urea and water become ammonia and carbon dioxide. Ammonia is a base that takes up hydrogen ions: NH3 + H+ → NH4+. It makes a little cloud of neutral liquid around her. More than half of all people carry this bacterium, and most people notice nothing. Sometimes she irritates the wall, and the damage can become an ulcer. Other living beings also thrive in acid. The bacteria that make curd work at pH 4. Some tiny microbes live in volcanic hot springs at a pH close to 0.",
    "examples": [
     "The urea breath test looks for Helicobacter pylori by checking a person's breath for the carbon dioxide that her urease makes.",
     "Lactic acid bacteria in curd grow at pH 4, and their own acid slows them down.",
@@ -243,7 +245,7 @@
    "status": "idea",
    "context": "The stomach acid of humans is strong compared with many other animals. This card gives one idea about why.",
    "definition": "Nobody knows for certain why human stomachs are so acidic. One recent idea is that our ancestors often ate old meat that held many microbes.",
-   "description": "In 2015, a group of scientists led by DeAnna Beasley compared the stomach acidity of many animals. They found that humans are more acidic than most animals that eat meat. Our stomachs are more like those of scavengers such as vultures, which eat old meat. The scientists suggested that strong acid protects a scavenger from the germs in food that has been lying around. They think our ancestors may have eaten old meat, called carrion, often enough that the acid was worth having. But this is an idea and not a settled fact. Other scientists say the strong acid may also help us get the most from protein, or protect against the many microbes in all food.",
+   "description": "In 2015, a group of scientists led by DeAnna Beasley compared the stomach acidity of many animals. They found that humans are more acidic than most animals that eat meat. Our stomachs are more like those of scavengers such as vultures, which eat old meat. The scientists suggested that strong acid protects a scavenger from the germs in food that has been lying around. They think our ancestors may have eaten old meat, called carrion, often enough that the acid was worth having. But this is an idea and not a settled fact. Other scientists say the strong acid may also help us get the most from protein, or protect against the huge number of microbes in all food.",
    "examples": [
     "A vulture can eat old meat that would make most animals ill.",
     "Humans, vultures and some other scavengers all have very acidic stomachs.",
@@ -262,7 +264,7 @@
    "art": "A vulture beside a human at a table, each with a drawing of a very acidic stomach, and a question mark between them."
   },
   {
-   "concept": "Hydrogen ions power every cell",
+   "concept": "Hydrogen ions power every living cell",
    "status": "defined",
    "context": "Hydrogen ions do more than make things sour. This card is about the job they do in all living cells, including yours.",
    "definition": "Living cells keep a difference in hydrogen ions across a thin wall, and use it like a battery.",
@@ -280,7 +282,7 @@
    "status": "defined",
    "context": "pH matters outside the body too. This card is about soil, flowers and the dyer's vat.",
    "definition": "Soil and dye vats each have a pH, and the plants and microbes that live in them do best in a certain range.",
-   "description": "Tea plants grow best in acidic soil, at about pH 4.5 to 5.5, and the hills of the Nilgiris and Assam have soil like that. Many vegetables do better in soil closer to pH 6 to 7. A farmer can spread lime on soil that is too acidic. The lime is an antacid for the soil: CaCO3 + 2 H+ → Ca2+ + H2O + CO2. The hydrangea flowers of Ooty and Kodaikanal are blue in acidic soil and pink in less acidic soil, because soil acidity changes how much aluminium the roots can take up. A traditional indigo dye vat is kept basic, at about pH 10 to 11, and the dye stops working if the vat turns sour. Dyers add slaked lime, which gives hydroxide ions: Ca(OH)2 → Ca2+ + 2 OH−.",
+   "description": "Tea plants grow best in acidic soil, at about pH 4.5 to 5.5, and the hills of the Nilgiris and Assam have soil like that. Many vegetables do better in soil closer to pH 6 to 7. A farmer can spread lime on soil that is too acidic, and the lime acts as an antacid for the soil: CaCO3 + 2 H+ → Ca2+ + H2O + CO2. The hydrangea flowers of Ooty and Kodaikanal are blue in acidic soil and pink in less acidic soil, because soil acidity changes how much aluminium the roots can take up. A traditional indigo dye vat is kept basic, at about pH 10 to 11, and the dye stops working if the vat turns sour. Dyers add slaked lime to keep it right, which gives hydroxide ions: Ca(OH)2 → Ca2+ + 2 OH−.",
    "examples": [
     "Tea in the Nilgiris grows in acidic soil, at about pH 5.",
     "Blue hydrangeas grow where the soil is acidic. Pink ones grow where it is less acidic.",

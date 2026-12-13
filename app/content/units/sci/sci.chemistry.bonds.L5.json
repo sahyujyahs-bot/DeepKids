@@ -63,8 +63,8 @@
   {
    "concept": "Methane and the tetrahedron",
    "status": "defined",
-   "definition": "A tetrahedron is a solid shape with four corners and four triangle faces. Four electron pairs around one atom point to its four corners, 109.5 degrees apart.",
-   "description": "A tetrahedron is a solid shape with four corners and four triangle faces. Methane, CH₄, is the main gas in cooking gas pipes. It has one carbon atom bonded to four hydrogen atoms. On paper people draw it as a flat cross with angles of 90 degrees. But the four pairs can get farther apart than that if they leave the flat page. They point to the four corners of a tetrahedron, and the angle between any two bonds becomes 109.5 degrees. You can build this. Push four toothpicks into one marshmallow so that every toothpick is as far as possible from the other three. Put a small marshmallow on each end. Set it down and it stands on three legs with one pointing up. The same molecule burns on a gas stove: CH₄ + 2 O₂ → CO₂ + 2 H₂O. It shows one methane molecule and two oxygen molecules turning into one carbon dioxide and two water molecules.",
+   "definition": "Four electron pairs around one atom point to its four corners, 109.5 degrees apart.",
+   "description": "Methane, CH₄, is the main gas in cooking gas pipes. It has one carbon atom bonded to four hydrogen atoms. On paper people draw it as a flat cross with angles of 90 degrees. But the four pairs can get farther apart than that if they leave the flat page. They point to the four corners of a tetrahedron, and the angle between any two bonds becomes 109.5 degrees. You can build this. Push four toothpicks into one marshmallow so that every toothpick is as far as possible from the other three. Put a small marshmallow on each end. Set it down and it stands on three legs with one pointing up. The same molecule burns on a gas stove: CH₄ + 2 O₂ → CO₂ + 2 H₂O. It shows one methane molecule and two oxygen molecules turning into one carbon dioxide and two water molecules.",
    "examples": [
     "A flat cross gives 90 degrees between bonds. A tetrahedron gives 109.5 degrees, so the pairs are farther apart.",
     "In diamond, every carbon atom is bonded to four others in this same tetrahedron pattern.",
@@ -719,8 +719,8 @@
   {
    "term": "Molecule",
    "meaning": "A group of atoms joined by bonds that moves about as one piece.",
-   "example": "A carbon dioxide molecule is one carbon atom joined to two oxygen atoms.",
-   "art": "A simple drawing for the card 'Molecule': A carbon dioxide molecule is one carbon atom joined to two oxygen atoms."
+   "example": "One water molecule is two hydrogen atoms and one oxygen atom joined together.",
+   "art": "A simple drawing for the card 'Molecule': One water molecule is two hydrogen atoms and one oxygen atom joined together."
   },
   {
    "term": "Atom",
@@ -779,18 +779,18 @@
   {
    "term": "Tetrahedron",
    "meaning": "A solid shape with four corners and four triangle faces, like a pyramid with a triangle for its floor.",
-   "example": "In diamond, each carbon atom has four neighbours at the corners of a tetrahedron.",
-   "art": "A simple drawing for the card 'Tetrahedron': In diamond, each carbon atom has four neighbours at the corners of a tetrahedron."
+   "example": "The four hydrogen atoms of methane sit at the four corners of a tetrahedron.",
+   "art": "A simple drawing for the card 'Tetrahedron': The four hydrogen atoms of methane sit at the four corners of a tetrahedron."
   },
   {
    "term": "Methane",
-   "meaning": "A gas made of one carbon atom and four hydrogen atoms, written CH₄. It burns: CH₄ + 2 O₂ → CO₂ + 2 H₂O.",
-   "example": "Methane is the main gas in biogas from cow dung and in piped cooking gas.",
-   "art": "A simple drawing for the card 'Methane': Methane is the main gas in biogas from cow dung and in piped cooking gas."
+   "meaning": "A gas made of one carbon atom and four hydrogen atoms, written CH₄.",
+   "example": "Methane is the main gas in biogas from cow dung and in piped cooking gas. It burns: CH₄ + 2 O₂ → CO₂ + 2 H₂O.",
+   "art": "A simple drawing for the card 'Methane': Methane is the main gas in biogas from cow dung and in piped cooking gas. It burns: CH₄ + 2 O₂ → CO₂ + 2 H₂O."
   },
   {
    "term": "Ammonia",
-   "meaning": "A gas with a sharp smell, made of one nitrogen atom and three hydrogen atoms, written NH₃.",
+   "meaning": "A gas made of one nitrogen atom and three hydrogen atoms, written NH₃, with a sharp smell.",
    "example": "Fertiliser factories make ammonia in huge amounts.",
    "art": "A simple drawing for the card 'Ammonia': Fertiliser factories make ammonia in huge amounts."
   },

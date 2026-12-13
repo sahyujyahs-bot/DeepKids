@@ -30,25 +30,25 @@
   },
   {
    "term": "Element",
-   "meaning": "A substance made of only one kind of atom, such as carbon, oxygen, iron or gold.",
-   "example": "Gold is an element. Water is not, because it has two kinds of atom.",
+   "meaning": "A substance made of only one kind of atom.",
+   "example": "Carbon, oxygen, iron and gold are elements. Water is not, because it has two kinds of atom.",
    "art": "Four small heaps labelled carbon, iron, gold and sulfur, each drawn with dots of a single colour."
   },
   {
    "term": "Carbon",
-   "meaning": "An element whose atoms each make four bonds, such as charcoal, soot, pencil graphite and diamond.",
+   "meaning": "An element whose atoms each make four bonds. Charcoal, soot, pencil graphite and diamond are forms of carbon.",
    "example": "The black on a burnt roti is mostly carbon.",
    "art": "A lump of charcoal, a pencil and a diamond in a row, each with an arrow to the same small black ball."
   },
   {
    "term": "Bond",
    "meaning": "The hold that joins one atom to another atom.",
-   "example": "In methane, four bonds hold one carbon atom to four hydrogen atoms.",
+   "example": "In a molecule of cooking gas, bonds hold carbon atoms to hydrogen atoms. In methane, four bonds hold one carbon atom to four hydrogen atoms, CH4.",
    "art": "Two small balls joined by a short stick."
   },
   {
    "term": "Molecule",
-   "meaning": "A group of atoms joined together by bonds, such as water or sugar.",
+   "meaning": "A group of atoms joined together by bonds.",
    "example": "A molecule of water is two hydrogen atoms joined to one oxygen atom, H2O.",
    "art": "One larger red ball with two small white balls joined to it by sticks."
   },
@@ -60,7 +60,7 @@
   },
   {
    "term": "Ring",
-   "meaning": "A chain of atoms whose two ends are joined into a closed loop.",
+   "meaning": "A chain of atoms whose two ends are joined, so that the atoms form a closed loop.",
    "example": "A molecule of glucose is a ring of five carbon atoms and one oxygen atom.",
    "art": "Six balls joined into a closed hexagon, five black and one red."
   },
@@ -72,13 +72,13 @@
   },
   {
    "term": "Hydrocarbon",
-   "meaning": "A substance whose molecules are made of only carbon and hydrogen atoms, such as cooking gas, petrol and candle wax.",
-   "example": "Propane, C3H8, the gas in an LPG cylinder, burns to carbon dioxide and water.",
+   "meaning": "A substance whose molecules are made of only carbon and hydrogen atoms.",
+   "example": "Cooking gas, petrol, diesel and candle wax are hydrocarbons. Propane, C3H8, the gas in an LPG cylinder, burns to carbon dioxide and water.",
    "art": "A gas cylinder, a petrol pump and a candle in a row, each with a small chain of black and white balls above it."
   },
   {
    "term": "Charring",
-   "meaning": "Turning black from heat, when the other atoms leave as gases and a solid that is mostly carbon stays behind.",
+   "meaning": "Turning black from heat. Heat drives the other atoms out as gases, and a solid that is mostly carbon stays behind.",
    "example": "The bottom of a dosa chars when the tawa is too hot.",
    "art": "A dosa on a tawa with one black patch and thin smoke rising from it."
   },
@@ -97,7 +97,7 @@
   {
    "term": "Starch",
    "meaning": "A food store made by plants. Each molecule is a long chain of glucose rings.",
-   "example": "Rice, potato and atta are mostly starch.",
+   "example": "Rice, potato, cornflour and atta are mostly starch.",
    "art": "A long coiled chain of small hexagons beside a heap of rice."
   },
   {
@@ -118,7 +118,7 @@
    "concept": "Carbon is an element",
    "status": "defined",
    "definition": "Carbon is an element. Every carbon atom is the same kind of atom. Heating or mixing cannot break carbon into anything simpler.",
-   "description": "Carbon is an element, which means a substance made of only one kind of atom. Everything is made of atoms, and there are about a hundred kinds. Carbon cannot be split into anything simpler by heating or mixing. Carbon shows up in many forms. Charcoal and lamp soot are mostly carbon. The grey core of a pencil is graphite, which is carbon atoms joined in flat sheets. A diamond is carbon atoms joined in a tight network, where every atom holds four others. Graphite is soft and diamond is very hard, yet both are pure carbon. The atoms are the same. Only the way they are joined is different. Carbon also hides in things that are not black at all, such as sugar, cotton, oil, wax and plastic. About 18 kilograms of every 100 kilograms of a human body is carbon. Only oxygen makes up more of you. When carbon burns in plenty of air, it joins with oxygen: C + O2 → CO2. One carbon atom and one oxygen molecule make one carbon dioxide molecule.",
+   "description": "Everything is made of atoms, and there are about a hundred kinds. A substance made of only one kind of atom is called an element. Carbon is one of the elements, and heating or mixing cannot break carbon into anything simpler. You have already met carbon in several forms. Charcoal and the soot from a lamp are mostly carbon. The grey core of a pencil is graphite, which is carbon atoms joined in flat sheets. A diamond is carbon atoms joined in a network where every atom holds four others. Graphite is soft and diamond is very hard, yet both are pure carbon. The atoms are the same, and only the way they are joined is different. Carbon atoms also sit inside many substances that are not black at all. Sugar, cotton, oil, wax and plastic all hold carbon joined to other atoms. About 18 kilograms of every 100 kilograms of a human body is carbon. Only oxygen makes up more of you. When carbon burns in plenty of air, it joins with oxygen: C + O2 → CO2. One carbon atom and one oxygen molecule make one carbon dioxide molecule.",
    "examples": [
     "Charcoal, soot, pencil graphite and diamond are all forms of carbon.",
     "White sugar holds carbon atoms joined to hydrogen and oxygen atoms.",
@@ -131,10 +131,10 @@
    "concept": "Each carbon atom makes four bonds",
    "status": "defined",
    "definition": "A bond is the hold between two atoms. A carbon atom makes four bonds, a hydrogen atom makes one, and an oxygen atom makes two.",
-   "description": "A bond is the hold between two atoms, and each kind of atom makes a set number of them. Hydrogen makes one bond, oxygen makes two, nitrogen makes three and carbon makes four. Two hydrogen atoms can join, but then neither has a bond left, so the molecule stops at two atoms: H–H. One carbon atom can hold four hydrogen atoms. That molecule is methane, the main gas in piped cooking gas: C + 2 H2 → CH4. This shows that carbon uses all four of its bonds to hold four hydrogen atoms. A carbon atom can also use one bond to hold another carbon atom and still keep three bonds free. The next carbon can hold a third, and so the chain keeps growing. Chains last because the bond between two carbon atoms is strong. Long rows of oxygen atoms fall apart, so such chains are not found. You draw molecules with these rules in the activity One Bond or Four.",
+   "description": "Atoms join to each other by bonds. Each kind of atom makes a set number of bonds. A hydrogen atom makes one bond. An oxygen atom makes two, and a nitrogen atom makes three. A carbon atom makes four. In the activity One Bond or Four, you draw molecules with these rules. Two hydrogen atoms can join, H–H. Then neither of them has a bond left over, so the molecule stops at just two atoms. A carbon atom is different. One carbon atom can hold four hydrogen atoms. This molecule is called methane, and it is the main gas in piped cooking gas: C + 2 H2 → CH4. This shows that carbon uses all four of its bonds to hold four hydrogen atoms. A carbon atom can also use one bond to hold a second carbon atom and still have three bonds free. The second carbon atom can hold a third, and so on. So the chain can keep growing. There is a second reason carbon builds chains. The bond between two carbon atoms is strong, so a long row of carbon atoms does not fall apart easily. Rows of oxygen atoms do fall apart, which is why long oxygen chains are not found.",
    "examples": [
     "Methane is one carbon atom bonded to four hydrogen atoms.",
-    "Water is one oxygen atom bonded to two hydrogen atoms: 2 H2 + O2 → 2 H2O.",
+    "Water is one oxygen atom bonded to two hydrogen atoms. In symbols: 2 H2 + O2 → 2 H2O.",
     "In the gas propane, three carbon atoms in a row hold eight hydrogen atoms."
    ],
    "perspectives": [],
@@ -144,9 +144,9 @@
    "concept": "Chains, branches and rings",
    "status": "defined",
    "definition": "Carbon atoms can join in a straight chain, in a chain with branches, or in a closed ring. The pattern is called the carbon skeleton.",
-   "description": "Carbon atoms can join in a straight chain, in a chain with branches, or in a closed ring. This pattern is the carbon skeleton. A carbon atom in the middle of a chain uses two bonds for its two neighbours. Its other two bonds can hold hydrogen atoms, or another carbon atom that starts a branch. The two ends of a chain can also bond to each other and close into a ring. Five carbon atoms can be joined in three different skeletons, as you find in the activity Five Carbons. All three are real liquids with the same atoms, C5H12. They boil at 36, 28 and 10 degrees Celsius. Substances with the same atoms joined in different patterns are called isomers. Ten carbon atoms can make 75 different skeletons. Chemists have recorded more than 100 million different substances, and most are built on carbon chains or rings.",
+   "description": "A carbon atom in the middle of a chain uses two bonds to hold its two neighbours. It still has two bonds left. Each of those can hold a hydrogen atom, or it can hold another carbon atom and start a branch. The two ends of a chain can also bond to each other and close into a ring. So carbon atoms can be arranged in a huge number of ways. In the activity Five Carbons, you find that five carbon atoms can be joined in three different skeletons. Each one is a real liquid with its own boiling point: 36, 28 and 10 degrees Celsius. All three have exactly the same atoms, 5 carbon and 12 hydrogen, written C5H12. Substances like these, with the same atoms joined in different patterns, are called isomers. Ten carbon atoms can make 75 different skeletons. Chemists have recorded more than 100 million different substances, and most of them are built on carbon chains or rings.",
    "examples": [
-    "Butane, a gas in the LPG cylinder, is a straight chain of four carbon atoms, C4H10.",
+    "Butane, a gas in the LPG cylinder, is a straight chain of four carbon atoms. Its symbols are C4H10.",
     "Five carbon atoms make three different skeletons: a row, a row with one branch, and a cross.",
     "A glucose molecule holds a ring. So does the molecule that gives camphor its smell."
    ],
@@ -157,7 +157,7 @@
    "concept": "Why things turn black when heated",
    "status": "defined",
    "definition": "Charring is turning black from heat. Heat drives hydrogen and oxygen out of a carbon-chain substance as gases. A black solid that is mostly carbon stays behind.",
-   "description": "Heat breaks the molecules of plant-made things, and a black solid that is mostly carbon stays behind. This is called charring. Sugar, atta, cotton thread, paper and dry onion skin turn black in the experiment The Black Inside. Salt, baking soda and a steel coin do not. The five that turn black were all made by plants, and their molecules are chains and rings of carbon with hydrogen and oxygen attached. Heat drives the hydrogen and oxygen out as water vapour and other gases. Many carbon atoms stay behind, bonded to each other. In a simple picture for sugar: C12H22O11 → 12 C + 11 H2O. One sugar molecule gives twelve carbon atoms and eleven water molecules. Real charring is messier, but the black is carbon. Salt holds no carbon, so it leaves nothing black. Baking soda does hold carbon, but each carbon atom sits alone, held by oxygen. When heated: 2 NaHCO3 → Na2CO3 + H2O + CO2. Part of its carbon leaves as carbon dioxide gas and part stays in a white solid, never as black carbon.",
+   "description": "Heat breaks the molecules of plant-made things, and a black solid that is mostly carbon stays behind. In the experiment The Black Inside, you heat eight things on a tawa. Sugar, atta, cotton thread, paper and dry onion skin turn black. Salt, baking soda and a steel coin do not. The five that turn black were all made by plants. Their molecules are chains and rings of carbon atoms with hydrogen and oxygen atoms attached. Strong heat breaks these molecules. The hydrogen and oxygen leave as water vapour and other gases, which is some of the smoke you see. Many carbon atoms stay behind, bonded to each other, as a black solid. This is called charring. In a simple picture for sugar: C12H22O11 → 12 C + 11 H2O. One sugar molecule gives twelve carbon atoms and eleven water molecules. Real charring is messier, but the black is carbon. Salt holds no carbon, so it has nothing black to leave. Baking soda is a puzzle, because it does hold carbon. But each of its carbon atoms sits alone, held by oxygen atoms. When baking soda is heated, part of its carbon leaves as carbon dioxide gas. The rest stays in a white solid, never as black carbon: 2 NaHCO3 → Na2CO3 + H2O + CO2. So a black solid is a sign of carbon atoms that were joined in chains or rings.",
    "examples": [
     "Milk that boils dry leaves a black crust on the pan.",
     "A roti held on the flame too long gets black spots.",
@@ -170,10 +170,10 @@
    "concept": "Fuels are carbon chains",
    "status": "defined",
    "definition": "A hydrocarbon is a substance made only of carbon and hydrogen. Cooking gas, petrol, diesel and wax are hydrocarbons with chains of different lengths.",
-   "description": "Fuels are hydrocarbons, which are substances made only of carbon and hydrogen. The length of the chain decides whether a fuel is a gas, a liquid or a solid. The gas in a kitchen pipe is mostly methane, with 1 carbon atom in each molecule. The LPG in a cylinder is propane and butane, with 3 and 4 carbon atoms. Petrol has about 5 to 12, kerosene about 10 to 16, diesel a little more, and candle wax about 20 to 40. Short chains hold each other weakly, so they are gases. Longer chains hold each other along their whole length, so they are liquids, then thick liquids, then solids. You sort them in the game Chain Line. Petroleum and natural gas formed from tiny sea plants and other sea creatures buried for millions of years. Coal formed from buried swamp forests. When a hydrocarbon burns, its carbon joins with oxygen and its hydrogen joins with oxygen. For methane: CH4 + 2 O2 → CO2 + 2 H2O. For the propane in LPG: C3H8 + 5 O2 → 3 CO2 + 4 H2O. Every fuel gives carbon dioxide and water. The carbon dioxide stays in the air and traps heat, which is why burning fuels is warming the Earth.",
+   "description": "A hydrocarbon is a substance made only of carbon and hydrogen, and the fuels here are hydrocarbons. The gas in a kitchen pipe is mostly methane, with 1 carbon atom in each molecule. The LPG in a cylinder is propane and butane, with 3 and 4 carbon atoms. Petrol molecules have about 5 to 12 carbon atoms. Kerosene molecules have about 10 to 16, and diesel molecules are a little longer. Candle wax molecules have about 20 to 40. Short chains hold on to each other weakly, so the substance is a gas. Longer chains hold on to each other along their whole length. So the substance is a liquid, then a thick liquid, then a solid. You sort these in the game Chain Line. Most of these fuels come from petroleum and natural gas. Petroleum and natural gas formed from tiny sea plants and other sea creatures that were buried for millions of years. Coal formed from buried swamp forests. When a hydrocarbon burns, its carbon joins with oxygen and becomes carbon dioxide, and its hydrogen becomes water. For methane: CH4 + 2 O2 → CO2 + 2 H2O. For the propane in LPG: C3H8 + 5 O2 → 3 CO2 + 4 H2O. Every fuel gives carbon dioxide and water. The carbon dioxide stays in the air and traps heat. That is why burning fuels is warming the Earth.",
    "examples": [
     "Methane, with 1 carbon atom, boils at 162 degrees below zero.",
-    "Octane in petrol, with 8 carbon atoms, is a liquid that boils at 126 degrees Celsius: 2 C8H18 + 25 O2 → 16 CO2 + 18 H2O.",
+    "Octane in petrol, with 8 carbon atoms, is a liquid that boils at 126 degrees Celsius. Burning it: 2 C8H18 + 25 O2 → 16 CO2 + 18 H2O.",
     "Candle wax, with about 25 carbon atoms in a chain, is a solid in the room."
    ],
    "perspectives": [],
@@ -183,7 +183,7 @@
    "concept": "Sugars are rings that join into chains",
    "status": "defined",
    "definition": "Glucose is a sugar whose molecule is one small ring. Starch and cellulose are long chains made of many glucose rings joined together.",
-   "description": "Glucose is one small ring, and starch and cellulose are long chains of many glucose rings. A glucose molecule has 6 carbon, 12 hydrogen and 6 oxygen atoms, written C6H12O6. Five carbons and one oxygen form the ring. Plants make glucose from carbon dioxide and water, using light: 6 CO2 + 6 H2O → C6H12O6 + 6 O2. Six carbon dioxide and six water molecules make one glucose and six oxygen. Then the plant joins rings together, and every join releases one water molecule: n C6H12O6 → (C6H10O5)n + n H2O. Joined one way, the rings make starch. A starch chain coils, and the plant packs the coils into tiny grains as a food store. Joined the other way, with every second ring turned over, they make cellulose. Cellulose chains are straight, lie side by side and hold each other tightly. That makes strong fibres such as cotton. Table sugar is two rings joined: C6H12O6 + C6H12O6 → C12H22O11 + H2O, a glucose and a fructose. In the experiment One Ring, Three Materials, you test all three. Glucose dissolves and tastes sweet. Cornflour, which is starch, clouds cold water and thickens hot water. Cotton does neither.",
+   "description": "Glucose is a sugar whose molecule is one small ring, and starch and cellulose are long chains of many glucose rings. A glucose molecule has 6 carbon atoms, 12 hydrogen atoms and 6 oxygen atoms, written C6H12O6. Five of the carbon atoms and one oxygen atom form a ring. Plants make glucose from carbon dioxide and water, using light: 6 CO2 + 6 H2O → C6H12O6 + 6 O2. Six carbon dioxide and six water molecules make one glucose and six oxygen. Then they join the rings together. Each time two rings join, one molecule of water is released. Rings joined one way make starch. A starch chain coils, and the plant packs the coils into tiny grains as a food store. Rings joined the other way make cellulose, where every second ring is turned over. A cellulose chain is straight, and straight chains lie side by side and hold each other tightly. That makes strong fibres, such as cotton. In the experiment One Ring, Three Materials, you test all three. Glucose dissolves and tastes sweet. Cornflour, which is starch, clouds cold water and thickens hot water. Cotton does neither. Table sugar is two rings joined: one glucose and one ring of a sugar called fructose. The join is C6H12O6 + C6H12O6 → C12H22O11 + H2O, with one water released.",
    "examples": [
     "Glucose powder is single rings. It dissolves at once and tastes sweet.",
     "Rice and potato are mostly starch, a coiled chain of glucose rings.",
@@ -196,7 +196,7 @@
    "concept": "Plastics are long chains made by people",
    "status": "defined",
    "definition": "A plastic is a material made of very long molecules. In most plastics, the frame of each molecule is a chain of carbon atoms.",
-   "description": "A plastic is a material made of very long molecules, and in most plastics the frame of each molecule is a chain of carbon atoms. The plastic of a milk packet is polythene. Factories make it from ethene, a gas with 2 carbon atoms in each molecule, which comes from petroleum or natural gas. Thousands of ethene molecules are joined end to end: n C2H4 → (C2H4)n. The result is one chain with many thousands of carbon atoms. A polythene chain is built like candle wax but is hundreds of times longer. Long chains tangle and hold each other, so the plastic is tough and bends without breaking. Polyester, nylon and the plastic of water bottles have carbon frames too, with a few oxygen or nitrogen atoms in the chain. Plastics are light, cheap and waterproof. They are also a problem. Soil microbes have enzymes, the tools their cells use to cut molecules, and these cut the chains of wood and food. Almost no microbe has an enzyme for a chain that people invented less than a hundred years ago. So plastic stays in the soil and the sea for a very long time.",
+   "description": "A plastic is a material made of very long molecules, and in most plastics the frame of each molecule is a chain of carbon atoms. The plastic of a milk packet is called polythene. Factories make it from a gas called ethene, which has 2 carbon atoms in each molecule. The ethene comes from petroleum or natural gas. In the factory, thousands of ethene molecules are joined end to end: n C2H4 → (C2H4)n. The result is a chain with many thousands of carbon atoms. A polythene chain is built like candle wax, but it is hundreds of times longer. Long chains tangle and hold each other, so the plastic is tough and bends without breaking. Polyester, nylon and the plastic of water bottles also have carbon frames. Their chains hold a few oxygen or nitrogen atoms too. Plastics are light, cheap and waterproof. They are also a problem. Soil microbes have enzymes, which are the tools their cells use to cut molecules. These enzymes cut the chains of wood and food. Almost no microbe has an enzyme for a chain that people invented less than a hundred years ago. So plastic stays in the soil and the sea for a very long time.",
    "examples": [
     "A milk packet and a carry bag are polythene.",
     "A water bottle is a plastic called PET. A polyester sari is the same plastic spun into thread.",
@@ -209,7 +209,7 @@
    "concept": "Living bodies are built on carbon",
    "status": "defined",
    "definition": "The main substances of every living body are carbon-chain molecules: sugars, starch and cellulose, fats, proteins and DNA.",
-   "description": "The main substances of every living body are carbon-chain molecules: sugars, starch, cellulose, fats, proteins and DNA. A fat molecule has three carbon chains, each usually 12 to 18 carbon atoms long. A protein is a long chain of small carbon units called amino acids, joined with the loss of water: amino acid + amino acid → two joined units + H2O. Muscles, hair, silk and enzymes are proteins. DNA carries the instructions for building a body, and their long frame holds a carbon ring in every step. So a mango tree, a crow, a mushroom and a child are all built on carbon. Plants take their carbon from the air: 6 CO2 + 6 H2O → C6H12O6 + 6 O2, with light. Animals cannot do this, so we get carbon by eating plants or animals who ate plants. Our cells use glucose and oxygen and give carbon back with every breath: C6H12O6 + 6 O2 → 6 CO2 + 6 H2O. A tree may hold a carbon atom for a hundred years, until the wood rots or burns and the atom returns to the air. You follow one atom on such a journey in the game Carbon Trail.",
+   "description": "The main substances of every living body are carbon-chain molecules: sugars, starch, cellulose, fats, proteins and DNA. A fat molecule has three carbon chains, each usually 12 to 18 carbon atoms long. A protein is a long chain built from small carbon units called amino acids. When two join, a water molecule is lost: amino acid + amino acid → two joined units + H2O. Muscles, hair, silk and enzymes are proteins. DNA carries the instructions for building a body, and their long frame holds a carbon ring in every step. So a mango tree, a crow, a mushroom and a child are all built on carbon. Plants take their carbon from the air. A leaf takes in carbon dioxide and joins the carbon into glucose: 6 CO2 + 6 H2O → C6H12O6 + 6 O2, with light. Animals, including humans, cannot do this. We get our carbon by eating plants, or by eating other animals who ate plants. We give carbon back with every breath, as carbon dioxide. Our cells use glucose and oxygen: C6H12O6 + 6 O2 → 6 CO2 + 6 H2O. A tree may hold a carbon atom for a hundred years. Then the wood rots or burns, and the atom returns to the air. You follow one atom on such a journey in the game Carbon Trail.",
    "examples": [
     "Coconut oil and ghee are fats, with three carbon chains in each molecule.",
     "The protein in dal and in egg is a chain of amino acids.",
@@ -222,7 +222,7 @@
    "concept": "Carbon atoms were made in stars",
    "status": "defined",
    "definition": "Carbon atoms are made in the hot centres of old stars. There, three helium atoms are pressed together into one carbon atom.",
-   "description": "Carbon atoms are made in the hot centres of old stars, where three helium atoms are pressed into one carbon atom: 3 ⁴He → ¹²C. The small raised numbers count the protons and neutrons in each atom. The first stars were made only of hydrogen and helium, the two lightest elements, so there was no carbon. Deep inside a star, hydrogen is pressed into helium, and that gives the star its light. When an old star runs low on hydrogen, the centre grows even hotter, and then helium atoms can join. The step is hard, because all three must meet at almost the same moment. In 1953 the astronomer Fred Hoyle worked out that it can happen only if carbon has one particular high-energy state. A team in California tested carbon and found that state, just as he had predicted. When old stars die, they throw their carbon out into space, and new stars and planets form from that dust and gas. In 1957 Margaret Burbidge, Geoffrey Burbidge, William Fowler and Fred Hoyle showed how stars make nearly all the elements. So the carbon in sugar, in a pencil and in you is older than the Sun.",
+   "description": "The first stars were made of hydrogen and helium, the two lightest elements. There was no carbon. Deep inside a star, hydrogen atoms are pressed together into helium, and this gives the star its light. When an old star runs low on hydrogen, the centre grows even hotter. Then three helium atoms can join into one carbon atom: 3 ⁴He → ¹²C. The small raised numbers count the protons and neutrons in each atom. This step is hard, because all three must meet at almost the same moment. In 1953 the astronomer Fred Hoyle worked out that this step can only happen if carbon atoms have one particular high-energy state. A team in California tested carbon and found that state, just as he had predicted. When old stars die, they throw their carbon out into space. New stars and planets form from that dust and gas. In 1957 Margaret Burbidge, Geoffrey Burbidge, William Fowler and Fred Hoyle showed how stars make nearly all the elements. So the carbon in sugar, in a pencil and in you is older than the Sun. It was made in stars that died before the Sun was born.",
    "examples": [
     "The Sun is turning hydrogen into helium now. It will make carbon near the end of its life.",
     "Dust clouds in space hold carbon thrown out by old stars.",
@@ -858,7 +858,7 @@
        ]
       }
      ],
-     "parent": "The five that turned black were all made by plants. Their molecules are chains and rings of carbon atoms, with hydrogen and oxygen atoms attached. Heat drives the hydrogen and oxygen out as water vapour and smoke. A black solid that is mostly carbon stays behind. Salt holds no carbon. Baking soda does hold carbon, but each carbon atom sits alone and leaves as carbon dioxide gas. Write down what you really saw, even if one heap only went brown. In a simple picture for sugar: C12H22O11 → 12 C + 11 H2O. One sugar molecule gives twelve carbon atoms and eleven water molecules, which leave as steam. Baking soda: 2 NaHCO3 → Na2CO3 + H2O + CO2. It gives a white solid, water vapour and carbon dioxide gas, so no black carbon is left.",
+     "parent": "The five that turned black were all made by plants. Their molecules are chains and rings of carbon atoms, with hydrogen and oxygen atoms attached. Heat drives the hydrogen and oxygen out as water vapour and smoke. A black solid that is mostly carbon stays behind. Salt holds no carbon. Baking soda does hold carbon, but each carbon atom sits alone. When heated, part of it leaves as carbon dioxide gas and part stays in a white solid, so no black is left. Write down what you really saw, even if one heap only went brown. In a simple picture for sugar: C12H22O11 → 12 C + 11 H2O. One sugar molecule gives twelve carbon atoms and eleven water molecules, which leave as steam. Baking soda: 2 NaHCO3 → Na2CO3 + H2O + CO2. It gives a white solid, water vapour and carbon dioxide gas.",
      "think": "Milk is white, and it leaves a black crust when it boils dry. What does that tell you about milk?",
      "context": "This is the last step of The Black Inside. You say which things turned black and what they have in common."
     }
@@ -1031,7 +1031,7 @@
        ]
       }
      ],
-     "parent": "Glucose is single rings. They are small, so water molecules surround each one and carry it off. That is dissolving. They also fit the sweet sensors on the tongue. Starch is a coiled chain of hundreds or thousands of rings, packed into tiny grains. The grains are too big to dissolve in cold water. Hot water gets in between the chains, the grains swell and burst, and the loose chains tangle. That thickens the water. Cellulose is a straight chain in which every second ring is turned over. Straight chains lie side by side and hold each other tightly, so water cannot separate them. Plants join glucose rings with n C6H12O6 → (C6H10O5)n + n H2O. Many rings give one long chain and release water at every join.",
+     "parent": "Glucose is single rings. They are small, so water molecules surround each one and carry it off. That is dissolving. They also fit the sweet sensors on the tongue. Starch is a coiled chain of hundreds or thousands of rings, packed into tiny grains. The grains are too big to dissolve in cold water. Hot water gets in between the chains, the grains swell and burst, and the loose chains tangle. That thickens the water. Cellulose is a straight chain in which every second ring is turned over. Straight chains lie side by side and hold each other tightly, so water cannot separate them. Each join between two rings releases one water molecule: C6H12O6 + C6H12O6 → C12H22O11 + H2O.",
      "think": "A cotton shirt is washed in water hundreds of times and does not dissolve. What would happen if cotton were single rings?",
      "context": "This is the last step of One Ring, Three Materials. You say why three materials built from one ring behave so differently."
     }
@@ -1985,7 +1985,7 @@
      "t": "truefalse",
      "p": "Baking soda holds carbon, so it turns black on a hot tawa.",
      "a": false,
-     "why": "False. Each carbon atom in baking soda sits alone, held by oxygen atoms. When heated, it leaves as carbon dioxide gas. A black solid needs carbon atoms joined to each other. The change is 2 NaHCO3 → Na2CO3 + H2O + CO2: a white solid, water vapour and carbon dioxide.",
+     "why": "False. Each carbon atom in baking soda sits alone, held by oxygen atoms. When heated, only part of its carbon leaves as carbon dioxide gas, and part stays in a white solid. A black solid needs carbon atoms joined to each other. The change is 2 NaHCO3 → Na2CO3 + H2O + CO2: a white solid, water vapour and carbon dioxide.",
      "outcome": 2,
      "how": "e1"
     },
