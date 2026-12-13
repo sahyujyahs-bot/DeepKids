@@ -1,0 +1,11 @@
+summary | A child looking down into a clear tumbler of water whose side wall looks silvery, with one fingertip pressed on the outside showing through as a clear print. | warm flat illustration, notebook look, cream paper, no text
+intro | A map of the world with a thin line running along the sea floor from India to North America, and a small phone at each end. | warm flat illustration, notebook look, cream paper, no text
+roots.0 | A child at a window at dusk, seeing both a tree outside and their own faint reflection in the same pane. | warm flat illustration, notebook look, cream paper, no text
+expl.0 | A row of marching children crossing at a slant from a road onto sand, the row bending, beside a light beam bending as it enters water. | warm flat illustration, notebook look, cream paper, no text
+expl.1 | An old manuscript page with a geometric drawing of a ray bending through a curved lens, and a small map marking Baghdad. | warm flat illustration, notebook look, cream paper, no text
+expl.15 | A cable lying on the sea floor with a sponge and an anemone growing on it, and a ray swimming just above it. | warm flat illustration, notebook look, cream paper, no text
+expl.18 | Single small arrows of light, tilted four different ways, travelling one by one along a fibre from one person to another, with a third figure reaching in and one arrow changing tilt. | warm flat illustration, notebook look, cream paper, no text
+expl.19 | A row of portraits in simple line drawing with dates under them, from a water jet in 1841 to a glass fibre in 1970, with one portrait of a man in a turban in the centre. | warm flat illustration, notebook look, cream paper, no text
+story.0 | Two children on a veranda by a flat green lagoon at dusk, a phone on a mat between them showing an older woman's face. | warm flat illustration, notebook look, cream paper, no text
+story.2 | A woman holding a clear tumbler of water above a small boy's head while he looks up through the side at the silvery underside of the water. | warm flat illustration, notebook look, cream paper, no text
+spot.5 | A map of India with dots on Chennai, Mumbai and Kochi and lines going out to sea | warm flat illustration, notebook look, cream paper, no text

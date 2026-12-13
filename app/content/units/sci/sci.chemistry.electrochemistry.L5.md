@@ -18,41 +18,41 @@
 ## Terms
 - **Conductor**: A material that lets electric charge flow through it, such as a metal or salt water. *e.g.* A copper wire is a good conductor.
 - **Proton**: A tiny particle with a positive charge, found in the middle of every atom. *e.g.* A proton has exactly the same amount of charge as an electron, but the opposite kind.
-- **Neutron**: A tiny particle with no charge, found in the middle of most atoms. *e.g.* Neutrons are given off in some nuclear reactions.
+- **Neutron**: A tiny particle with no charge, found in the middle of most atoms. *e.g.* A carbon atom has six protons and six neutrons in its nucleus.
 - **Electron**: A tiny particle with a negative charge on the outside of every atom. *e.g.* In a lemon cell, electrons leave the zinc and travel through the wire.
 - **Electric current**: A flow of electric charge, such as electrons moving through a wire. *e.g.* A current runs through a torch bulb when the switch is on.
 - **Circuit**: A closed loop that electrons can go round. *e.g.* A torch has a circuit from the cell, through the bulb and back.
-- **Cell**: A device in which a chemical reaction pushes electrons round an outside wire. *e.g.* A torch cell is a cell.
+- **Cell**: A device in which a chemical reaction pushes electrons round an outside wire. *e.g.* The small coin-shaped cell in a wrist watch.
 - **Battery**: Two or more cells joined together. People also call a single cell a battery. *e.g.* Volta's first battery was a stack of metal discs.
 - **Electrode**: A piece of metal or carbon in a cell where electrons enter or leave. *e.g.* A zinc nail in a lemon is an electrode.
 - **Anode**: The electrode where a substance loses electrons. *e.g.* In a lemon cell, the zinc is the anode.
 - **Cathode**: The electrode where a substance gains electrons. *e.g.* In a lemon cell, the copper is the cathode.
 - **Electrolyte**: The liquid or paste between the electrodes that carries ions. *e.g.* Lemon juice is the electrolyte in a lemon cell.
-- **Ion**: An atom or group of atoms with an electric charge. *e.g.* A zinc atom that has lost two electrons is a zinc ion.
-- **Oxidation**: A substance losing electrons. It can also mean joining with oxygen. *e.g.* Zinc is oxidised at the anode.
-- **Reduction**: A substance gaining electrons. *e.g.* Oxygen is reduced at the edge of a drop on iron.
-- **Voltage**: A measure of how strongly a cell pushes electrons round a circuit. *e.g.* A torch cell has a voltage of 1.5.
+- **Ion**: An atom or group of atoms with an electric charge. *e.g.* A zinc atom that has lost two electrons is a zinc ion, Zn2+.
+- **Oxidation**: A substance losing electrons. It can also mean joining with oxygen. *e.g.* Zinc is oxidised at the anode: Zn → Zn2+ + 2 e−.
+- **Reduction**: A substance gaining electrons. *e.g.* Oxygen is reduced at the edge of a drop on iron: O2 + 2 H2O + 4 e− → 4 OH−.
+- **Voltage**: A measure of how strongly a cell pushes electrons round a circuit. *e.g.* A torch cell has a voltage of 1.5 volts.
 - **Volt**: The unit of voltage. It is named after Alessandro Volta. *e.g.* A phone cell gives about 3.7 volts.
-- **Volta's pile**: The first battery, a stack of zinc and silver discs with salt-water card between them, made in 1800. *e.g.* Volta's pile made a steady current.
-- **Primary cell**: A cell that can be used only once. *e.g.* A zinc and carbon torch cell is a primary cell.
+- **Volta's pile**: The first battery, a stack of zinc and silver discs with salt-water card between them, made in 1800. *e.g.* Twenty pairs of discs in a pile give about twenty times the voltage of one pair.
+- **Primary cell**: A cell that can be used only once. *e.g.* A single-use alkaline cell in a wall clock is a primary cell.
 - **Dry cell**: A cell whose electrolyte is a damp paste and not a liquid. *e.g.* A common torch cell is a dry cell.
-- **Zinc**: A bluish-white metal that gives up electrons more easily than iron does. *e.g.* Zinc coats galvanised buckets and roofing sheets.
+- **Zinc**: A bluish-white metal that gives up electrons more easily than iron does. *e.g.* The outer can of a cheap torch cell is made of zinc.
 - **Rechargeable cell**: A cell whose reaction can be run backwards by pushing electrons into it from outside. *e.g.* A phone battery is a rechargeable cell.
 - **Charger**: A device that pushes electrons into a rechargeable cell the wrong way round, to store energy. *e.g.* A phone charger plugs into a socket and pushes electrons into the battery.
 - **Inverter**: A box that keeps lights and fans running in a power cut, using a large battery. *e.g.* Many Indian homes have an inverter battery.
-- **Lithium**: The lightest metal. It gives up an electron more easily than almost any other. *e.g.* Lithium is in phone and scooter batteries.
+- **Lithium**: The lightest metal. It gives up an electron more easily than almost any other. *e.g.* In 2023 the Geological Survey of India reported lithium in Reasi, in Jammu and Kashmir.
 - **Lithium-ion cell**: A rechargeable cell in which lithium ions move back and forth between two layered materials. *e.g.* Phones and electric scooters use lithium-ion cells.
 - **Graphite**: The soft black form of carbon that is in pencil leads. It has flat layers. *e.g.* Lithium ions slip between the layers of graphite in a phone battery.
 - **Capacity**: How much charge a battery can store. *e.g.* A phone battery's capacity falls slowly with use.
 - **E-waste**: Old electrical and electronic things, such as phones and batteries, that are thrown away. *e.g.* Worn batteries go to an e-waste collection point.
 - **Cobalt**: A hard metal used in many lithium-ion cells. *e.g.* More than half of the world's cobalt is mined in the Democratic Republic of the Congo.
-- **Electrolysis**: Breaking a compound apart by passing an electric current through it when it is melted or dissolved. *e.g.* A battery can split water into hydrogen and oxygen.
+- **Electrolysis**: Breaking a compound apart by passing an electric current through it when it is melted or dissolved. *e.g.* A battery can split water: 2 H2O → 2 H2 + O2.
 - **Aluminium**: A light metal that is made from its ore by electrolysis. *e.g.* Aluminium foil and many pots are made of aluminium.
 - **Faraday's laws**: Rules found by Michael Faraday: the mass of substance set free in electrolysis is in proportion to the charge passed. *e.g.* Double the current for the same time and you set free double the metal.
 - **Electric charge**: A property of some particles that makes them attract or repel each other. There are two kinds, positive and negative. Science has no final definition of what charge is. *e.g.* A comb rubbed on dry hair picks up scraps of paper.
 - **Electroplating**: Using electrolysis to put a thin layer of one metal on another object. *e.g.* A steel spoon can be plated with silver.
 - **Plating**: A thin layer of metal on the surface of another metal. *e.g.* A bathroom tap is brass with a plating of chromium.
-- **Corrosion**: The slow eating away of a metal by reaction with its surroundings. *e.g.* Rusting is the corrosion of iron.
+- **Corrosion**: The slow eating away of a metal by reaction with its surroundings. *e.g.* A green crust on an old copper pot is corrosion.
 - **Rust**: The red-brown flaky substance that forms on wet iron in air. *e.g.* Rust grows on a gate where the paint has chipped.
 - **Barrier coating**: A layer that keeps water and oxygen away from a metal. *e.g.* Paint on a gate is a barrier coating.
 - **Galvanised**: Iron or steel coated with zinc. *e.g.* A grey GI bucket is galvanised.
@@ -61,7 +61,7 @@
 - **Stainless steel**: Steel mixed with at least about one-tenth chromium, which forms a thin layer that stops rust. *e.g.* Most Indian kitchen vessels are stainless steel.
 - **Membrane**: The thin outer wall of a living cell. *e.g.* A nerve cell keeps a small voltage across its membrane.
 - **Nerve signal**: A brief flip of the voltage across a nerve cell's membrane that travels along the cell. *e.g.* A nerve signal travels from your finger to your brain.
-- **Electric eel**: A fish of South American rivers with thousands of flat cells stacked along their body. *e.g.* A large electric eel can give a shock of more than 600 volts for an instant.
+- **Electric eel**: A fish of South American rivers with thousands of flat cells stacked along her body. *e.g.* A large electric eel can give a shock of more than 600 volts for an instant.
 - **Fuel cell**: A cell that is fed with a fuel, such as hydrogen, and with oxygen, and so does not run down. *e.g.* A fuel cell gives out only water and some heat.
 - **Hydrogen**: The lightest gas, which burns or reacts with oxygen to make water. *e.g.* Hydrogen is fed to the anode of a fuel cell.
 - **Watt-hour**: A unit of energy. A device that uses 1 watt for 1 hour uses 1 watt-hour. *e.g.* A 2 watt bulb uses 2 watt-hours in an hour.
@@ -70,153 +70,153 @@
 - **Life**: What living beings have and stones do not. Science has no final definition of life. We use the word for beings that grow, sense their world and make more of themselves. *e.g.* A mango tree is alive and a zinc block is not.
 
 ## Explanations
-### A cell keeps two halves of one reaction apart, so the electrons must travel through a wire · *defined*
+### A cell splits one reaction · *defined*
 **Definition:** An electrochemical cell is a device in which a chemical reaction pushes electrons through an outside wire. It has two different electrodes and an electrolyte between them.
 
-Drop a piece of zinc into a liquid that holds dissolved copper. The zinc atoms give electrons straight to the copper, and all you get is a little heat. Now keep the two apart. Put the zinc in one place and the copper in another, with a liquid between them that lets charged atoms drift but not electrons. Join the two metals outside with a wire. The zinc still gives up electrons. But now the only path to the copper side is through the wire. Electrons moving through a wire are an electric current. The same reaction that gave heat now lights a bulb on the way. That arrangement is a cell.
-- e.g. A zinc-coated nail and a copper wire pushed into a lemon, a few centimetres apart, make a cell of about 0.9 volts.
+An electrochemical cell is a device in which a chemical reaction pushes electrons through an outside wire. It has two different electrodes and an electrolyte between them. Drop a piece of zinc into a liquid that holds dissolved copper. The zinc atoms give electrons straight to the copper, and all you get is a little heat: Zn + Cu2+ → Zn2+ + Cu. In words, zinc turns into zinc ions and copper ions turn into copper metal. Now keep the two apart. Put the zinc in one place and the copper in another, with a liquid between them that lets ions, which are charged atoms, drift but not electrons. Join the two metals outside with a wire. The zinc still gives up electrons. But now the only path to the copper side is through the wire. Electrons moving through a wire are an electric current. The same reaction that gave heat now lights a bulb on the way. The equation is still Zn + Cu2+ → Zn2+ + Cu. That arrangement is a cell.
+- e.g. A zinc-coated nail and a copper wire pushed into a lemon, a few centimetres apart, make a cell of about 0.9 volts. The nail gives Zn → Zn2+ + 2 e−, and the electrons run round the wire to the copper.
 - e.g. A potato, a tomato or a tumbler of salt water works too. The lemon is only the liquid in between.
 - e.g. A water tank on a roof gives a useful flow only if the water must go down through the pipe. If the tank simply bursts, the water falls and does no work.
-### The three parts have names: anode, cathode and electrolyte · *defined*
+### Anode, cathode and electrolyte · *defined*
 **Definition:** The anode is the electrode where a substance loses electrons. The cathode is the electrode where a substance gains electrons. The electrolyte is the liquid or paste between them that carries ions. An ion is an atom or group of atoms with an electric charge.
 
-Each part of a cell has a name and a job. At the anode, atoms lose electrons, which chemists call oxidation. In the lemon cell the anode is the zinc. Each zinc atom leaves two electrons behind in the metal and goes into the juice as a zinc ion. The electrons go out along the wire. At the cathode, something gains those electrons, which is called reduction. In the lemon cell this happens on the copper. The electrolyte closes the loop. Ions drift through it so that charge does not pile up at either end. A break in the wire, or a dry electrolyte, stops the whole reaction. That is why a cell can sit unused for years.
+The anode is the electrode where a substance loses electrons. The cathode is the electrode where a substance gains electrons. The electrolyte is the liquid or paste between them that carries ions. An ion is an atom or group of atoms with an electric charge. Each part of a cell has a name and a job. At the anode, atoms lose electrons, which chemists call oxidation. In the lemon cell the anode is the zinc. Each zinc atom leaves two electrons behind in the metal and goes into the juice as a zinc ion: Zn → Zn2+ + 2 e−. The electrons go out along the wire. At the cathode, something gains those electrons, which is called reduction. In the lemon cell this happens on the copper, where hydrogen ions from the acid juice take the electrons up: 2 H+ + 2 e− → H2. The first line is oxidation and the second is reduction. The electrolyte closes the loop. Ions drift through it so that charge does not pile up at either end. A break in the wire, or a dry electrolyte, stops the whole reaction. That is why a cell can sit unused for years.
 - e.g. In a torch cell, the minus end is joined to the anode and the plus end to the cathode.
 - e.g. A lemon that has dried out gives almost no current, because ions can no longer move.
-- e.g. A game of passing the parcel stops if one person leaves the circle.
+- e.g. A game of passing the parcel stops if one child leaves the circle, and a cell stops if the loop is broken in the same way.
 - **Michael Faraday, with the scholar William Whewell, in 1834:** Faraday needed new words that carried no old theory with them. He wrote to Whewell, who built them from Greek. Anode means 'the way up', cathode 'the way down', ion 'a goer', and electrolyte 'what can be loosened by electricity'.
-### Voltage measures how hard a pair of materials pushes the electrons · *defined*
+### Voltage: the push of a pair · *defined*
 **Definition:** Voltage is a measure of how strongly a cell pushes electrons round a circuit. It is measured in volts.
 
-Some metals give up electrons more readily than others. Zinc gives them up more readily than copper does. The bigger the difference between the two electrodes, the harder the cell pushes. The push is called voltage. A zinc and copper cell gives about 1.1 volts in the best case. Swap the copper for another piece of zinc, and the voltage is zero. Two identical metals push equally in both directions, and nothing flows. So the voltage of a cell is set by the pair of materials. Size does not change it. A fat D cell and a thin AAA cell use the same materials, and both give 1.5 volts. The bigger cell only lasts longer.
+Voltage is a measure of how strongly a cell pushes electrons round a circuit. It is measured in volts. Some metals give up electrons more readily than others. Zinc gives them up more readily than copper does. The bigger the difference between the two electrodes, the harder the cell pushes. The push is called voltage. A zinc and copper cell gives about 1.1 volts in the best case, from Zn + Cu2+ → Zn2+ + Cu. Swap the copper for another piece of zinc, and the voltage is zero. Two identical metals push equally in both directions, and nothing flows. So the voltage of a cell is set by the pair of materials. Size does not change it. A fat D cell and a thin AAA cell use the same materials, and both give 1.5 volts. The bigger cell only lasts longer.
 - e.g. Zinc with copper: about 1.1 volts. A common torch cell: 1.5 volts. A lithium-ion phone cell: about 3.7 volts.
 - e.g. Three lemon cells joined in a row give about three times the voltage of one.
 - e.g. A steep slope and a gentle slope: voltage is like the steepness. How much water the tank holds is a different question.
-### Galvani saw electricity in a frog's leg, and Volta built the first battery to answer him · *defined*
+### Galvani, Volta and the first battery · *defined*
 **Definition:** A battery is two or more cells joined together. The first battery, built by Alessandro Volta in 1800, was a stack of pairs of metal discs separated by card soaked in salt water.
 
-In the 1780s in Bologna, Italy, Luigi Galvani found that a dead frog's leg kicked when touched with two different metals joined together. He concluded that animals hold a special 'animal electricity' in their muscles. Alessandro Volta, at the University of Pavia, repeated the tests. He came to think the frog was only a wet conductor and a sensitive detector. The electricity, he said, came from the two metals. To prove it he left the frog out. He stacked discs of zinc and silver in pairs, with brine-soaked card between each pair. The stack gave a steady current. He announced it in 1800. It was the first battery, and the first source of a current that kept flowing.
+A battery is two or more cells joined together. In the 1780s in Bologna, Italy, Luigi Galvani found that a dead frog's leg kicked when touched with two different metals joined together. He concluded that animals hold a special 'animal electricity' in their muscles. Alessandro Volta, at the University of Pavia, repeated the tests. He came to think the frog was only a wet conductor and a sensitive detector. The electricity, he said, came from the two metals. To prove it he left the frog out. He stacked discs of zinc and silver in pairs, with brine-soaked card between each pair. At every zinc disc, Zn → Zn2+ + 2 e−, and the electrons pushed round the stack. The stack gave a steady current. He announced it in 1800. It was the first battery, and the first source of a current that kept flowing.
 - e.g. A stack of 20 pairs gives roughly 20 times the voltage of one pair.
 - e.g. The word 'battery' first meant a row of things used together, such as a row of cannon. Benjamin Franklin used it for a row of electrical jars.
 - e.g. The unit of voltage, the volt, is named after Volta.
 - **Luigi Galvani, working with Lucia Galeazzi Galvani, who assisted in the experiments, and their nephew Giovanni Aldini:** Electricity is made inside the animal's own body and stored in the muscles. Galvani showed a leg could be made to twitch using a nerve and a muscle alone, with no metal at all.
 - **Alessandro Volta:** Two different metals touching through a wet conductor make electricity. The animal is not needed.
 - **Physiologists from the 1840s onwards, starting with Carlo Matteucci and Emil du Bois-Reymond:** Both were right. Metals and brine make a current, as Volta said. And nerves and muscles do carry their own electrical signals, as Galvani said.
-### An ordinary dry cell runs down because the reaction uses up the anode · *defined*
+### Why a dry cell runs down · *defined*
 **Definition:** A primary cell is a cell that can be used once. When the substances that react are used up, the cell is finished.
 
-A common torch cell is called a dry cell, because its electrolyte is a damp paste and not a liquid. In the cheapest kind, the outer can under the label is made of zinc. The can is the anode. As the cell is used, zinc atoms give up electrons and become zinc ions, and the can is slowly eaten from the inside. In the middle is a carbon rod, surrounded by a black paste that takes up the electrons. When most of the zinc near the paste has reacted, the voltage drops and the cell is 'dead'. The reaction has run to its end. In a very old cell the zinc can may be eaten right through, and the paste leaks out.
+A primary cell is a cell that can be used once. When the substances that react are used up, the cell is finished. A common torch cell is called a dry cell, because its electrolyte is a damp paste and not a liquid. In the cheapest kind, the outer can under the label is made of zinc. The can is the anode. As the cell is used, zinc atoms give up electrons and become zinc ions, and the can is slowly eaten from the inside: Zn → Zn2+ + 2 e−. In the middle is a carbon rod, surrounded by a black paste that takes up the electrons. When most of the zinc near the paste has reacted, the voltage drops and the cell is 'dead'. The reaction has run to its end. In a very old cell the zinc can may be eaten right through, and the paste leaks out.
 - e.g. A white or brown crust on old cells in a toy is leaked paste. A grown-up should remove such cells with a tissue and wash their hands, because the paste can irritate or burn skin and eyes.
 - e.g. Zinc and carbon cells were invented by Georges Leclanché in France in 1866, with a liquid electrolyte at first.
-- e.g. Alkaline cells use zinc powder in place of a zinc can, and last several times longer.
-### A rechargeable cell can be driven backwards · *defined*
+- e.g. Alkaline cells use zinc powder in place of a zinc can, and last several times longer. Overall: Zn + 2 MnO2 → ZnO + Mn2O3, zinc and manganese dioxide turning into two oxides.
+### Recharging runs the reaction backwards · *defined*
 **Definition:** A secondary cell, or rechargeable cell, is a cell whose reaction can be reversed. An outside supply pushes electrons through it in the opposite direction.
 
-In some cells, the products of the reaction stay in place on the electrodes. Then the reaction can be undone. A charger pushes electrons into the cell backwards, with more voltage than the cell gives. The reaction runs in reverse, and the starting substances form again. Energy is stored once more. The first cell of this kind was the lead and acid cell, made by Gaston Planté in France in 1859. It is still under the bonnet of most cars and inside the inverter that keeps the fan running in many Indian homes during a power cut. Each of its cells gives about 2 volts, and six in a row give 12. It is heavy, because lead is a very dense metal.
+A secondary cell, or rechargeable cell, is a cell whose reaction can be reversed. An outside supply pushes electrons through it in the opposite direction. In some cells, the products of the reaction stay in place on the electrodes. Then the reaction can be undone. A charger pushes electrons into the cell backwards, with more voltage than the cell gives. The reaction runs in reverse, and the starting substances form again. Energy is stored once more. The first cell of this kind was the lead and acid cell, made by Gaston Planté in France in 1859. In use it runs like this: Pb + PbO2 + 2 H2SO4 → 2 PbSO4 + 2 H2O. Charging runs it backwards: 2 PbSO4 + 2 H2O → Pb + PbO2 + 2 H2SO4. Lead and lead dioxide are the two electrodes, and the acid is the electrolyte. It is still under the bonnet of most cars and inside the inverter that keeps the fan running in many Indian homes during a power cut. Each of its cells gives about 2 volts, and six in a row give 12. It is heavy, because lead is a very dense metal.
 - e.g. An inverter battery is charged from the mains when power is on, and discharged when power is off, many hundreds of times over.
 - e.g. Charging is like pumping water back up to the roof tank.
 - e.g. Lead and acid batteries must be returned to the shop when worn out. Lead is poisonous, and almost all of it can be recovered and used again.
-### In a lithium-ion cell, lithium ions move back and forth between two layered materials · *defined*
+### How a lithium-ion cell works · *defined*
 **Definition:** A lithium-ion cell is a rechargeable cell. Lithium ions move through the electrolyte from one electrode to the other, while electrons travel through the outside circuit.
 
-Lithium is the lightest of all metals. Lithium atoms also give up an electron more readily than almost any other. So a cell built on lithium can be light and can push hard, at about 3.7 volts. In a lithium-ion cell, both electrodes are made of layers, like the pages of a book. One is graphite, the carbon of pencil leads. The other is a compound of a metal and oxygen. When the phone is in use, lithium ions slip out from between the graphite layers. They cross the electrolyte and slip in between the layers of the other electrode. The electrons go round through the phone. Charging sends both back. Neither electrode is eaten away.
+A lithium-ion cell is a rechargeable cell. Lithium ions move through the electrolyte from one electrode to the other, while electrons travel through the outside circuit. Lithium is the lightest of all metals. Lithium atoms also give up an electron more readily than almost any other. So a cell built on lithium can be light and can push hard, at about 3.7 volts. In a lithium-ion cell, both electrodes are made of layers, like the pages of a book. One is graphite, the carbon of pencil leads. The other is a compound of a metal and oxygen. When the phone is in use, lithium ions slip out from between the graphite layers. They cross the electrolyte and slip in between the layers of the other electrode. In symbols, the graphite gives LiC6 → C6 + Li+ + e−, and the other electrode, here cobalt oxide, takes them in: CoO2 + Li+ + e− → LiCoO2. These two lines show lithium leaving one layered electrode and entering the other. The electrons go round through the phone. Charging sends both back. Neither electrode is eaten away.
 - e.g. A phone battery of 4,000 milliampere-hours at 3.7 volts stores about 15 watt-hours, enough to run a small LED bulb for a few hours.
 - e.g. An electric scooter's battery pack holds a few hundred such cells, or fewer large ones.
 - e.g. Books sliding from one shelf to another and back: the shelves stay, and only the books move.
 - **Stanley Whittingham in the 1970s, John Goodenough in 1980 and Akira Yoshino in 1985, who shared the Nobel Prize in Chemistry in 2019:** Whittingham built the first rechargeable lithium cell. Goodenough found a metal oxide that doubled its voltage. Yoshino replaced pure lithium metal, which could catch fire, with a carbon material, and made the first safe, practical cell.
 - **Rachid Yazami, a Moroccan scientist working in France, in about 1980:** He showed that lithium ions can be moved in and out of graphite again and again by electricity. Nearly every lithium-ion cell today has a graphite anode. He was not among the Nobel laureates.
-### Lithium-ion cells wear out, can catch fire if damaged, and have a cost far from the user · *defined*
+### Wear, fire risk and hidden cost · *defined*
 **Definition:** The capacity of a battery is how much charge it can store. Capacity falls slowly as a rechargeable battery is used.
 
-A lithium-ion cell does not last for ever. On each charge, a few lithium ions get stuck in a thin layer that grows on the graphite, and are lost to the cell. After roughly 500 to 1,000 full charges, a phone battery holds clearly less than when new. The electrolyte is a liquid that burns. If a cell is crushed, pierced or badly overcharged, the two electrodes can touch inside. The cell heats, and it can catch fire. So a swollen battery is never charged or pressed, and old batteries go to an e-waste collection point and never into a dustbin. There is a cost elsewhere too. Many cells use cobalt. More than half the world's cobalt is mined in the Democratic Republic of the Congo, some of it by hand, by children.
+The capacity of a battery is how much charge it can store. Capacity falls slowly as a rechargeable battery is used. A lithium-ion cell does not last for ever. On each charge, a few lithium ions get stuck in a thin layer that grows on the graphite, and are lost to the cell. After roughly 500 to 1,000 full charges, a phone battery holds clearly less than when new. The electrolyte is a liquid that burns. If a cell is crushed, pierced or badly overcharged, the two electrodes can touch inside. The cell heats, and it can catch fire. So a swollen battery is never charged or pressed, and old batteries go to an e-waste collection point and never into a dustbin. There is a cost elsewhere too. Many cells use cobalt. More than half the world's cobalt is mined in the Democratic Republic of the Congo, some of it by hand, by children.
 - e.g. A phone that lasted two days when new and one day after three years has lost about half its capacity.
 - e.g. Airlines do not allow power banks in checked luggage, because a fire in the hold cannot be reached.
 - e.g. In 2023 the Geological Survey of India reported lithium in Reasi, in Jammu and Kashmir. This is an early estimate, and no mine has been proved. Mining it would bring its own costs to the land and the people there.
 - **Engineers and governments planning electric transport:** Batteries let vehicles run without burning petrol or diesel in the street, which cleans city air and can cut carbon dioxide if the electricity is clean.
 - **Mining communities, and groups such as Amnesty International in a report of 2016:** The people who dig cobalt and lithium often gain least and bear the harm: unsafe work, child labour, used-up water and damaged land. A clean street in one country can mean a damaged valley in another.
-### Electrolysis uses electricity to force a reaction that would not go by itself · *defined*
+### Electrolysis: electricity forces a reaction · *defined*
 **Definition:** Electrolysis is the breaking down of a compound by passing an electric current through it when it is melted or dissolved.
 
-A cell turns a reaction into a current. Electrolysis does the opposite. A current from outside is pushed through a liquid that holds ions, and it forces a reaction uphill. Within weeks of Volta's news in 1800, William Nicholson and Anthony Carlisle in London used a battery to split water into hydrogen and oxygen. In 1807 Humphry Davy used a huge battery to pull two new metals, potassium and sodium, out of compounds that nothing else could break. Aluminium is made this way today. Its ore is dissolved in a molten salt and a very large current is passed through. Each kilogram of new aluminium needs about 14 units of electricity. That is about what a ceiling fan uses if it runs day and night for a week.
+Electrolysis is the breaking down of a compound by passing an electric current through it when it is melted or dissolved. A cell turns a reaction into a current. Electrolysis does the opposite. A current from outside is pushed through a liquid that holds ions, and it forces a reaction uphill. Within weeks of Volta's news in 1800, William Nicholson and Anthony Carlisle in London used a battery to split water into hydrogen and oxygen: 2 H2O → 2 H2 + O2. In 1807 Humphry Davy used a huge battery to pull two new metals, potassium and sodium, out of compounds that nothing else could break. Sodium ions simply take electrons: Na+ + e− → Na. Aluminium is made this way today. Its ore is dissolved in a molten salt and a very large current is passed through: 2 Al2O3 → 4 Al + 3 O2. The aluminium oxide is split into aluminium metal and oxygen. Each kilogram of new aluminium needs about 14 units of electricity. That is about what a ceiling fan uses if it runs day and night for a week.
 - e.g. Splitting water with a pencil and a battery, in the Class 3 lesson on bonds, is electrolysis.
 - e.g. India's large aluminium smelters, such as the one at Angul in Odisha, are built beside their own power stations.
 - e.g. Recycling an aluminium can takes about one-twentieth of the electricity needed to make new metal, because the hard step is already done.
-### Faraday found that the amount of substance set free depends exactly on the charge passed · *defined*
+### Faraday's laws of electrolysis · *defined*
 **Definition:** Faraday's laws of electrolysis say that the mass of a substance set free at an electrode is in proportion to the electric charge that has passed.
 
-In 1833 and 1834 Michael Faraday in London measured electrolysis with great care. He found two rules. First, twice the charge sets free twice the mass. Second, when the same charge passes through different liquids, the masses set free are in fixed ratios. The charge that frees 1 gram of hydrogen frees 108 grams of silver, but only about 32 grams of copper. Why the odd numbers? Counted as atoms, they are simple. That charge frees the same number of silver atoms as hydrogen atoms, and exactly half that number of copper atoms. Each silver ion needs one unit of charge to become an atom. Each copper ion needs two. So electricity itself comes in equal small units.
+Faraday's laws of electrolysis say that the mass of a substance set free at an electrode is in proportion to the electric charge that has passed. In 1833 and 1834 Michael Faraday in London measured electrolysis with great care. He found two rules. First, twice the charge sets free twice the mass. Second, when the same charge passes through different liquids, the masses set free are in fixed ratios. The charge that frees 1 gram of hydrogen frees 108 grams of silver, but only about 32 grams of copper. Why the odd numbers? Counted as atoms, they are simple. That charge frees the same number of silver atoms as hydrogen atoms, and exactly half that number of copper atoms. Each silver ion needs one unit of charge to become an atom. Each copper ion needs two. In symbols, Ag+ + e− → Ag and Cu2+ + 2 e− → Cu. So electricity itself comes in equal small units.
 - e.g. Double the current, or double the time, and double the metal is deposited.
-- e.g. Silver: one unit of charge per atom. Copper: two units per atom. Aluminium: three.
+- e.g. Silver: one unit of charge per atom. Copper: two units per atom. Aluminium: three, as in Al3+ + 3 e− → Al.
 - e.g. A platform ticket machine that gives one ticket for each coin. Count the tickets and you know the coins.
 - **Michael Faraday himself:** He saw that his results pointed to atoms carrying fixed amounts of electricity. He was cautious. He wrote that he was wary of the word atom, because it was easy to talk about atoms and hard to know what they are.
 - **Hermann von Helmholtz in 1881, and George Johnstone Stoney, who proposed the name 'electron' in 1891:** They argued that Faraday's laws mean electricity is made of separate particles. J. J. Thomson found the particle in 1897.
-### Electroplating coats an object with a thin layer of metal by electrolysis · *defined*
+### Electroplating: a thin metal coat · *defined*
 **Definition:** Electroplating is the use of electrolysis to put a thin, even layer of one metal on the surface of another object.
 
-Faraday's laws made a new craft possible. Suppose a steel spoon is to be coated with silver. The spoon is made the cathode, the electrode where ions gain electrons. A bar of silver is made the anode. Both hang in a liquid that holds silver ions. When the current flows, silver ions at the spoon gain electrons and become silver atoms, which stick to the spoon. At the silver bar, atoms lose electrons and go into the liquid as new ions. So silver travels from the bar to the spoon, a layer of atoms at a time. The layer is often only a few thousandths of a millimetre thick. By Faraday's laws, the plater controls the thickness by setting the current and the time.
+Electroplating is the use of electrolysis to put a thin, even layer of one metal on the surface of another object. Faraday's laws made a new craft possible. Suppose a steel spoon is to be coated with silver. The spoon is made the cathode, the electrode where ions gain electrons. A bar of silver is made the anode. Both hang in a liquid that holds silver ions. When the current flows, silver ions at the spoon gain electrons and become silver atoms, which stick to the spoon: Ag+ + e− → Ag. At the silver bar, atoms lose electrons and go into the liquid as new ions: Ag → Ag+ + e−. So silver travels from the bar to the spoon, a layer of atoms at a time. The layer is often only a few thousandths of a millimetre thick. By Faraday's laws, the plater controls the thickness by setting the current and the time.
 - e.g. 'One-gram gold' jewellery is brass or copper with a very thin plated layer of gold.
 - e.g. Shiny bathroom taps are brass plated with nickel and then chromium.
 - e.g. A 'tin' for food is steel plated with a thin layer of tin, which does not react with the food.
 - **Kalaiwalas, the travelling tinners of Indian towns:** For centuries they have coated the inside of brass and copper cooking vessels with tin, so that sour food does not react with the copper. They do it with heat, by wiping molten tin over the hot vessel. This is coating without electricity. It solves the same problem, and is much older.
-### Rust is made by tiny cells on the surface of wet iron · *defined*
+### Rust: a cell on wet iron · *defined*
 **Definition:** Corrosion is the slow eating away of a metal by reaction with its surroundings. On wet iron, one spot acts as an anode and a nearby spot acts as a cathode, with the iron itself as the wire.
 
-A drop of water on iron makes a cell. Under the middle of the drop, iron atoms give up electrons and go into the water as iron ions. That spot is an anode. The electrons travel through the iron to the edge of the drop, where there is more oxygen from the air. There, oxygen and water take up the electrons. That spot is a cathode. The iron is both electrode and wire. The water is the electrolyte. The iron ions then react further and settle as rust. This is why rust needs water as well as air. It is also why salt makes it worse. Salt water is full of ions and is a much better electrolyte than rain water.
+Corrosion is the slow eating away of a metal by reaction with its surroundings. On wet iron, one spot acts as an anode and a nearby spot acts as a cathode, with the iron itself as the wire. Rust is the corrosion of iron. A drop of water on iron makes a cell. Under the middle of the drop, iron atoms give up electrons and go into the water as iron ions: Fe → Fe2+ + 2 e−. That spot is an anode. The electrons travel through the iron to the edge of the drop, where there is more oxygen from the air. There, oxygen and water take up the electrons: O2 + 2 H2O + 4 e− → 4 OH−. That spot is a cathode. The iron is both electrode and wire. The water is the electrolyte. Together: 2 Fe + O2 + 2 H2O → 2 Fe(OH)2. This then reacts further with air, 4 Fe(OH)2 + O2 + 2 H2O → 4 Fe(OH)3, and settles as rust. This is why rust needs water as well as air. It is also why salt makes it worse. Salt water is full of ions and is a much better electrolyte than rain water.
 - e.g. Window grilles in Chennai, Mumbai and Kochi rust faster than those in Mysuru or Bhopal, because sea air leaves salt on them.
 - e.g. A rust pit is often deepest under the middle of where a drop sat, and not at its edge.
 - e.g. Dry iron in dry air hardly rusts, because there is no electrolyte.
 - **Ulick Evans at Cambridge, in the 1920s:** He put drops of salt water with colour-changing dyes on clean iron. One colour appeared at the centre of each drop, where iron was dissolving, and another round the rim, where oxygen was taking electrons. This showed the two halves of the reaction happening in two places.
-### The first way to stop corrosion is a barrier · *defined*
+### Barriers against rust · *defined*
 **Definition:** A barrier coating is a layer that keeps water and oxygen away from a metal surface.
 
-The rust cell needs iron, water and oxygen to meet. Take one away and the cell cannot run. The simplest way is a barrier. Paint covers gates and railings. Oil and grease cover cycle chains and tools. Plastic coats the wires of a clothes rack. Enamel, a layer of glass, covers some steel plates and mugs. A plated layer of tin or chromium is also a barrier. All barriers share one weakness. A scratch lets water in, and rust begins there and spreads sideways under the coating. With a tin layer it is worse. Iron gives up electrons more readily than tin. So at a scratch, the exposed iron becomes the anode and rusts faster than bare iron would.
+A barrier coating is a layer that keeps water and oxygen away from a metal surface. The rust cell needs iron, water and oxygen to meet. Take one away and the cell cannot run. The simplest way is a barrier. Paint covers gates and railings. Oil and grease cover cycle chains and tools. Plastic coats the wires of a clothes rack. Enamel, a layer of glass, covers some steel plates and mugs. A plated layer of tin or chromium is also a barrier. All barriers share one weakness. A scratch lets water in, and rust begins there and spreads sideways under the coating. With a tin layer it is worse. Iron gives up electrons more readily than tin. So at a scratch, the exposed iron becomes the anode and rusts faster than bare iron would: Fe → Fe2+ + 2 e−.
 - e.g. Paint that has bubbled on a gate has rust growing underneath.
 - e.g. The old Pamban rail bridge at Rameswaram, opened in 1914, stood in salt spray and needed repainting again and again.
 - e.g. A dented food tin with a scratch inside should not be used.
-### The second way is a sacrificial metal that corrodes in place of the iron · *defined*
+### A sacrificial metal · *defined*
 **Definition:** Sacrificial protection is the joining of iron to a metal that gives up electrons more readily. That metal becomes the anode and corrodes, and the iron is protected.
 
-Zinc gives up electrons more readily than iron. Join a piece of zinc to iron and wet them both. Now the cell has a new anode. The zinc atoms give up electrons and dissolve. The electrons flow into the iron, and the iron becomes the cathode everywhere. Iron atoms stay where they are. The iron is safe for as long as any zinc is left. This works even if the zinc is only touching the iron and does not cover it. Iron or steel coated with zinc is called galvanised. A scratch through the zinc does not matter much, because the zinc around the scratch still protects the bare steel. This is the reverse of the tin case. The Class 4 lesson followed a zinc block on a boat's hull; this card gives the rule behind it.
+Sacrificial protection is the joining of iron to a metal that gives up electrons more readily. That metal becomes the anode and corrodes, and the iron is protected. Zinc gives up electrons more readily than iron. Join a piece of zinc to iron and wet them both. Now the cell has a new anode. The zinc atoms give up electrons and dissolve: Zn → Zn2+ + 2 e−. The electrons flow into the iron, and the iron becomes the cathode everywhere, where O2 + 2 H2O + 4 e− → 4 OH−. Iron atoms stay where they are. The iron is safe for as long as any zinc is left. This works even if the zinc is only touching the iron and does not cover it. Iron or steel coated with zinc is called galvanised. A scratch through the zinc does not matter much, because the zinc around the scratch still protects the bare steel. This is the reverse of the tin case. The Class 4 lesson followed a zinc block on a boat's hull; this card gives the rule behind it.
 - e.g. GI buckets, roofing sheets and water pipes are galvanised iron, grey with a pattern like frost.
 - e.g. Blocks of zinc are bolted to the steel hulls of ships and to boat propellers, and replaced when eaten away.
 - e.g. Underground steel pipelines have blocks of magnesium buried beside them and joined by a wire.
 - **Humphry Davy in 1824, for the British Navy:** Wooden ships had copper sheets on their hulls, and the sea was eating the copper. Davy fixed small blocks of zinc or iron to the copper, and the corrosion stopped. Then came a surprise. The dissolving copper had been poisoning barnacles and weeds. With the copper protected, these beings grew thickly on the hulls and slowed the ships. The Navy took his protectors off.
-### The third way is to feed the iron electrons, or to change the metal itself · *defined*
+### Fed electrons, and stainless steel · *defined*
 **Definition:** Impressed current protection uses an outside power supply. It pushes electrons into a steel structure, so that the steel cannot act as an anode. An alloy is a mixture of a metal with other elements.
 
-A sacrificial block works by supplying electrons to the iron. A power supply can do the same job with no block to replace. One terminal is joined to the steel pipeline or bridge. The other is joined to a long-lasting electrode buried nearby. A small, steady current keeps the steel supplied with electrons, and it does not corrode. Long gas and oil pipelines across India are protected this way. A different answer is to change the metal. Steel mixed with at least about one-tenth chromium forms a very thin, tight layer of chromium oxide on its surface. If scratched, the layer forms again in moments. This is stainless steel, the metal of most Indian kitchen vessels.
+Impressed current protection uses an outside power supply. It pushes electrons into a steel structure, so that the steel cannot act as an anode. An alloy is a mixture of a metal with other elements. A sacrificial block works by supplying electrons to the iron. A power supply can do the same job with no block to replace. One terminal is joined to the steel pipeline or bridge. The other is joined to a long-lasting electrode buried nearby. A small, steady current keeps the steel supplied with electrons, and it does not corrode, because Fe → Fe2+ + 2 e− cannot happen. Long gas and oil pipelines across India are protected this way. A different answer is to change the metal. Steel mixed with at least about one-tenth chromium forms a very thin, tight layer of chromium oxide on its surface: 4 Cr + 3 O2 → 2 Cr2O3. If scratched, the layer forms again in moments. This is stainless steel, the metal of most Indian kitchen vessels.
 - e.g. Stainless steel was developed for use in 1913 by Harry Brearley in Sheffield, England.
 - e.g. The Central Electrochemical Research Institute at Karaikudi, Tamil Nadu, studies corrosion, batteries and plating.
 - e.g. A steel tumbler used daily for forty years shows no rust.
-### Living cells are batteries too, and an electric eel stacks thousands of them · *defined*
+### Living cells are batteries · *defined*
 **Definition:** Every living cell keeps different amounts of ions inside and outside its thin outer wall, called a membrane. This gives a small voltage across the membrane.
 
-Volta's two metals are one way to separate charge. Living cells found another, long before. Proteins in the cell's membrane pump certain ions out and others in. The two sides end up with different charges, and a voltage of about 0.07 volts stands across the membrane. A nerve signal is a brief flip of this voltage, travelling along the cell. An electric eel, a fish of South American rivers, has thousands of flat cells stacked in rows along their body. When the eel fires them all together, the small voltages add up, just as in Volta's pile. A large eel can give more than 600 volts for an instant. Volta knew of such fish, and he called his own pile an 'artificial electric organ'.
+Every living cell keeps different amounts of ions inside and outside its thin outer wall, called a membrane. This gives a small voltage across the membrane. Volta's two metals are one way to separate charge. Living cells found another, long before. Proteins in the cell's membrane pump certain ions out and others in. The two sides end up with different charges, and a voltage of about 0.07 volts stands across the membrane. A nerve signal is a brief flip of this voltage, travelling along the cell. An electric eel, a fish of South American rivers, has thousands of flat cells stacked in rows along her body. When the eel fires them all together, the small voltages add up, just as in Volta's pile. A large eel can give more than 600 volts for an instant. Volta knew of such fish, and he called his own pile an 'artificial electric organ'.
 - e.g. 0.07 volts for one cell. Several thousand cells in a row give hundreds of volts.
 - e.g. Your heartbeat is set off by a wave of voltage change. An ECG machine reads this wave from the skin.
 - e.g. Sharks and rays can sense the very faint voltages made by the muscles of other fish hidden in sand.
 - **J. C. Bose in Kolkata, in the early 1900s:** He measured electrical signals in plants such as the touch-me-not, and argued that plants respond through electricity much as animals do. His measurements were sound and ahead of their time. His wider view, that one kind of response runs through metals, plants and animals alike, is not accepted by most scientists.
-### A fuel cell is a cell that is fed from outside and does not run down · *defined*
+### A fuel cell is fed from outside · *defined*
 **Definition:** A fuel cell is an electrochemical cell that is supplied continuously with a fuel, such as hydrogen, and with oxygen. It turns their reaction directly into electric current.
 
-A battery carries all its reacting substances inside, so it runs down. A fuel cell is supplied from outside as it works. Hydrogen gas is fed to the anode, where each hydrogen atom gives up an electron. The electrons go round the outside circuit and do work. At the cathode, oxygen from the air takes up the electrons and joins the hydrogen ions. The only product is water. It is the burning of hydrogen, with the two halves kept apart and no flame. William Grove in Britain built the first one in 1839. Fuel cells gave electricity and drinking water to the Apollo spacecraft. Hydrogen fuel cell buses run in Leh in Ladakh, and India's first hydrogen train, between Jind and Sonipat in Haryana, was flagged off in July 2026.
+A fuel cell is an electrochemical cell that is supplied continuously with a fuel, such as hydrogen, and with oxygen. It turns their reaction directly into electric current. A battery carries all its reacting substances inside, so it runs down. A fuel cell is supplied from outside as it works. Hydrogen gas is fed to the anode, where each hydrogen atom gives up an electron: H2 → 2 H+ + 2 e−. The electrons go round the outside circuit and do work. At the cathode, oxygen from the air takes up the electrons and joins the hydrogen ions: O2 + 4 H+ + 4 e− → 2 H2O. Together this is 2 H2 + O2 → 2 H2O. The only product is water. It is the burning of hydrogen, with the two halves kept apart and no flame. William Grove in Britain built the first one in 1839. Fuel cells gave electricity and drinking water to the Apollo spacecraft. Hydrogen fuel cell buses run in Leh in Ladakh, and India's first hydrogen train, between Jind and Sonipat in Haryana, was flagged off in July 2026.
 - e.g. A fuel cell is quiet, and gives out only water and some heat.
 - e.g. The hard part is the hydrogen. Most hydrogen today is made from natural gas, which releases carbon dioxide.
-- e.g. 'Green hydrogen' is hydrogen made by splitting water with electricity from the Sun or wind. It is electrolysis followed, later, by the reverse reaction in the fuel cell.
-### A clay jar from Iraq, and a Sanskrit verse, have each been claimed as an ancient battery · *debated*
+- e.g. 'Green hydrogen' is hydrogen made by splitting water with electricity from the Sun or wind: 2 H2O → 2 H2 + O2. It is electrolysis followed, later, by the reverse reaction in the fuel cell, 2 H2 + O2 → 2 H2O.
+### Ancient batteries? Two claims · *debated*
 **Definition:** A claim about the past needs evidence from the object itself, from where it was found, and from writings of the time.
 
-In the 1930s a clay jar about 13 to 15 centimetres tall was reported from a site near Baghdad, in Iraq. Inside was a copper tube, and inside that an iron rod, eaten away. It is roughly two thousand years old, though the exact date is disputed. Wilhelm König, who worked at the museum in Baghdad, suggested in 1938 that it was a cell. Fill it with vinegar or grape juice, and it does give about half a volt. But no wires were found, and no plated objects. Nothing written at the time speaks of it. Most archaeologists think such jars held scrolls. In India, a verse said to be from a text called the Agastya Samhita is often quoted as describing a cell.
+A claim about the past needs evidence from the object itself, from where it was found, and from writings of the time. In the 1930s a clay jar about 13 to 15 centimetres tall was reported from a site near Baghdad, in Iraq. Inside was a copper tube, and inside that an iron rod, eaten away. It is roughly two thousand years old, though the exact date is disputed. Wilhelm König, who worked at the museum in Baghdad, suggested in 1938 that it was a cell. Fill it with vinegar or grape juice, and it does give about half a volt. The iron would be the anode, Fe → Fe2+ + 2 e−, and the acid would take the electrons at the copper: 2 H+ + 2 e− → H2. But no wires were found, and no plated objects. Nothing written at the time speaks of it. Most archaeologists think such jars held scrolls. In India, a verse said to be from a text called the Agastya Samhita is often quoted as describing a cell.
 - e.g. Modern copies of the jar, filled with vinegar, give about 0.5 volts and a very small current.
 - e.g. The verse speaks of a clean copper plate in an earthen pot, covered with copper sulphate, wet sawdust and zinc.
 - e.g. A thing that could work as a cell is not proof that anyone used it as one.
 - **Wilhelm König in 1938, and later popular writers:** The copper, the iron and the sealed jar look designed. People may have used it to plate small objects with gold or to give a tingle for healing.
 - **Most archaeologists who have written on it:** Similar jars elsewhere held rolled documents. The asphalt seal covers the top completely, which would make refilling or wiring awkward. With no wires and no writings, 'battery' is a guess.
 - **Those who quote the Agastya Samhita verse, and scholars who have looked for the source:** The verse does read like a working cell. But it became known in the 1920s, through copies of copies of a manuscript said to have been found in Ujjain. No one who wrote about it is known to have held the original pages. Accounts differ on the manuscript's date, and no independent dating has been shown, so historians cannot say when the verse was written. Until one is found, it cannot be counted as ancient knowledge.
-### What electric charge is, nobody can say · *idea*
+### What electric charge is · *idea*
 **Definition:** Electric charge is a property of some particles that makes them attract or repel each other. It comes in two kinds, called positive and negative.
 
-This whole lesson has been about charge moving. So what is charge? Physicists can say a great deal about what charge does. Like charges repel and unlike charges attract. Charge is never made or destroyed. Every electron carries exactly the same amount, and it has been measured to many decimal places. But ask what charge is, and the honest answer is that it is a property some particles have. That is a name, and it explains nothing. Nobody knows why charge comes in two kinds. Nobody knows why it comes in equal units, or why the unit has the size it has. So science has no final definition of electric charge. It has rules for how charge behaves, and they work extremely well.
+Electric charge is a property of some particles that makes them attract or repel each other. It comes in two kinds, called positive and negative. This whole lesson has been about charge moving. So what is charge? Physicists can say a great deal about what charge does. Like charges repel and unlike charges attract. Charge is never made or destroyed. Every electron carries exactly the same amount, and it has been measured to many decimal places. But ask what charge is, and the honest answer is that it is a property some particles have. That is a name, and it explains nothing. Nobody knows why charge comes in two kinds. Nobody knows why it comes in equal units, or why the unit has the size it has. So science has no final definition of electric charge. It has rules for how charge behaves, and they work extremely well.
 - e.g. The words 'positive' and 'negative' were chosen by Benjamin Franklin in 1747. He could have picked them the other way round, and electrons would now be called positive.
 - e.g. A proton's charge matches an electron's exactly, though the two particles are quite different. Nobody knows why.
 - e.g. You can ask the same of mass, or of energy. Physics describes how they behave and does not say what they finally are.
@@ -396,7 +396,7 @@ Arul pressed his thumb against his wrist, feeling for the beat.
   *Parent does:* Day 4. Look at all five nails. Score and draw each one. Look at the foil as well.  
   *Parent says:* What has happened to the foil?  
   *Child mode:* Look, score and draw. Look at the foil.
-  - Note: The foil may turn dull or grow white flecks. That would mean it is the one being eaten.
+  - Note: The foil may turn dull or grow white flecks. That would mean it is the one being eaten. If so, the foil is the anode: Al → Al3+ + 3 e−. The electrons pass into the nail, which then cannot rust, as with zinc on iron.
   - Wait: Leave the nails until tomorrow
 - **s7 (5 min)**  
   *Parent does:* Day 5. Look at all five nails. Score and draw each one.  
@@ -415,7 +415,7 @@ Arul pressed his thumb against his wrist, feeling for the beat.
   *Child mode:* Look, score and draw. Say what you thought, saw and why.
   - Ask: Why did the salt water nail rust faster than the tap water nail? (good: Salt makes the water a better electrolyte, with many ions.; The tiny cells on the nail run faster.)
   - Ask: Why might the foil nail stay clean? (good: Aluminium gives up electrons more easily than iron.; The foil is eaten, and the iron is spared.)
-  - Note: If the foil nail rusted, check that the foil touched the nail firmly. That is a real result too. This test cannot tell which part of the foil's effect comes from the nail touching it and which from its coating. Wash hands after touching the nails. Pour the salt water down the sink.
+  - Note: If the foil nail rusted, check that the foil touched the nail firmly. That is a real result too. This test cannot tell which part of the foil's effect comes from the nail touching it and which from its coating. For a rusted nail the reaction is 2 Fe + O2 + 2 H2O → 2 Fe(OH)2, and then more air turns this into rust. Wash hands after touching the nails. Pour the salt water down the sink.
 
 ## Activities
 ### a1 · Lemon cells in a row: do more lemons push harder? (25 min)
@@ -537,7 +537,7 @@ Arul pressed his thumb against his wrist, feeling for the beat.
    Options: The wire pulls harder than the electrolyte / The electrolyte lets ions through but not electrons / Electrons cannot be inside a cell / The electrolyte is made of metal  
    **Answer:** The electrolyte lets ions through but not electrons. *Why:* The two electrodes are kept apart, so the only path for electrons between them is round the outside circuit.
 2. (fill) The electrode where a substance loses electrons is called the ____.  
-   **Answer:** ['anode']. *Why:* At the anode atoms give up electrons, which is oxidation. In a lemon cell the zinc is the anode.
+   **Answer:** ['anode']. *Why:* At the anode atoms give up electrons, which is oxidation. In a lemon cell the zinc is the anode. In a lemon cell, Zn → Zn2+ + 2 e−.
 3. (truefalse) Joining the two ends of a cell with a bare wire is a good way to get more power from it.  
    **Answer:** False. *Why:* False. The electrons take the short road, and the cell empties fast into heat. It can get hot enough to burn, leak or burst, so never do it.
 4. (sort) Sort each item by its job in a lemon cell.  
@@ -545,18 +545,18 @@ Arul pressed his thumb against his wrist, feeling for the beat.
 5. (match) Match each cell to its type.  
    **Answer:** a torch cell → used once, then thrown away; an inverter battery → rechargeable lead and acid cells, about 2 volts each; a phone battery → rechargeable lithium-ion cell; a fuel cell → fed from outside and does not run down. *Why:* A primary cell is used once. Rechargeable cells can be driven backwards. A fuel cell is supplied while it works.
 6. (order) Put these steps of rusting in order.  
-   **Answer:** ['A drop of water sits on iron', 'Iron atoms in the middle give up electrons', 'The electrons travel through the iron to the edge of the drop', 'Oxygen and water at the edge take up the electrons', 'Iron ions settle as rust']. *Why:* The iron is both the electrode and the wire, and the water is the electrolyte.
+   **Answer:** ['A drop of water sits on iron', 'Iron atoms in the middle give up electrons', 'The electrons travel through the iron to the edge of the drop', 'Oxygen and water at the edge take up the electrons', 'Iron ions settle as rust']. *Why:* The iron is both the electrode and the wire, and the water is the electrolyte. The steps are Fe → Fe2+ + 2 e− in the middle, then O2 + 2 H2O + 4 e− → 4 OH− at the edge.
 7. (write) Explain in two sentences why a nail in salt water rusts faster than one in tap water.  
    **Answer:** Salt water has many ions, so it is a much better electrolyte. The tiny rust cells on the nail then run faster.. *Why:* A strong answer names the electrolyte and says that ions carry the charge.
 8. (mcq) Each cell in a torch gives 1.5 volts. About how many volts do four in a row give?  
    Options: About 1.5 volts / About 3 volts / About 0.4 volts / About 6 volts  
    **Answer:** About 6 volts. *Why:* Cells joined in a row add their voltages. 4 × 1.5 = 6.
 9. (truefalse) Paint stops rust by keeping water and oxygen away from the iron.  
-   **Answer:** True. *Why:* A barrier coating works by keeping the parts of the rust cell apart, until a scratch lets water in.
+   **Answer:** True. *Why:* A barrier coating works by keeping the parts of the rust cell apart, until a scratch lets water in. Without the barrier, the rust cell runs: Fe → Fe2+ + 2 e−.
 10. (draw) Draw a lemon cell with a wire. Label the anode, the cathode and the electrolyte. Draw arrows for the electrons.  
    **Answer:** A lemon with a zinc nail and a copper wire in it. A wire joins them outside. Arrows show electrons going from the nail through the wire to the copper. The nail is the anode, the copper the cathode and the juice the electrolyte.. *Why:* Electrons leave from the anode, go round the outside wire and arrive at the cathode.
 11. (count) Each copper ion needs 2 units of charge to become an atom. How many units free 6 copper atoms?  
-   **Answer:** 12. *Why:* 6 × 2 = 12 units of charge.
+   **Answer:** 12. *Why:* 6 × 2 = 12 units of charge. The equation Cu2+ + 2 e− → Cu shows two units for each atom.
 12. (perspective) Is the electricity in a frog's leg 'animal electricity'?  
    **Answer:** Answers vary. A strong answer says that Volta's pile showed that two metals and salt water are enough. It also says that nerves make electrical signals of their own.. *Why:* Both were partly right. Volta showed that metals can make a current. Later work showed that nerves and muscles make their own.
 13. (mcq) A torch has two cells in a row, but one is turned the wrong way round. The bulb stays dark. Why?  
@@ -565,7 +565,7 @@ Arul pressed his thumb against his wrist, feeling for the beat.
 14. (odd) Which is the odd one out? Paint, oil, enamel, a zinc block.  
    **Answer:** The zinc block, because it protects by being eaten in place of the iron. The other three are barriers.. *Why:* A barrier keeps water and oxygen away. A sacrificial metal gives up electrons first.
 15. (fill) Iron rusts only when it is touched by oxygen and ____.  
-   **Answer:** ['water']. *Why:* Water acts as the electrolyte for the tiny rust cells. Dry iron in dry air hardly rusts.
+   **Answer:** ['water']. *Why:* Water acts as the electrolyte for the tiny rust cells. Dry iron in dry air hardly rusts. Overall, 2 Fe + O2 + 2 H2O → 2 Fe(OH)2, and more air turns this into rust.
 ### Batteries, plating and living cells (stretch) (stretch, 15 questions)
 1. (mcq) Why must a worn phone battery go to an e-waste point?  
    Options: It holds metals that burn or poison if dumped or crushed / It is made of plain paper / It cannot be recycled / It turns into rust  
@@ -573,10 +573,10 @@ Arul pressed his thumb against his wrist, feeling for the beat.
 2. (truefalse) A lithium-ion cell wears out because all its lithium is used up.  
    **Answer:** False. *Why:* False. On each charge a few lithium ions get stuck in a thin layer on the graphite, so the capacity falls slowly.
 3. (fill) Six lead and acid cells of 2 volts each in a row give ____ volts.  
-   **Answer:** ['12']. *Why:* 6 × 2 = 12. Car and inverter batteries are built like this.
+   **Answer:** ['12']. *Why:* 6 × 2 = 12. Car and inverter batteries are built like this. Each cell runs on Pb + PbO2 + 2 H2SO4 → 2 PbSO4 + 2 H2O.
 4. (mcq) Why are aluminium smelters built next to power stations?  
    Options: Aluminium is found next to power stations / Power stations make aluminium ore / Making aluminium by electrolysis uses huge amounts of electricity / The smelters need no electricity  
-   **Answer:** Making aluminium by electrolysis uses huge amounts of electricity. *Why:* About 14 units of electricity go into each kilogram, about what a ceiling fan uses running day and night for a week.
+   **Answer:** Making aluminium by electrolysis uses huge amounts of electricity. *Why:* About 14 units of electricity go into each kilogram, about what a ceiling fan uses running day and night for a week. The reaction is 2 Al2O3 → 4 Al + 3 O2.
 5. (sort) Sort each protection by its type.  
    **Answer:** paint on a gate → Barrier; a zinc block on a ship → Sacrificial metal; stainless steel → Changed metal; grease on a cycle chain → Barrier; zinc-coated roofing → Sacrificial metal. *Why:* A barrier keeps water out. A sacrificial metal gives up electrons first. Stainless steel is a different metal mixture.
 6. (match) Match each person to what they did.  
@@ -584,7 +584,7 @@ Arul pressed his thumb against his wrist, feeling for the beat.
 7. (order) Put these discoveries in order from earliest to latest.  
    **Answer:** ["Galvani's frog tests", "Volta's pile", 'Davy frees sodium and potassium', "Faraday's laws of electrolysis"]. *Why:* Galvani worked in the 1780s, Volta in 1800, Davy in 1807 and Faraday in 1833 and 1834.
 8. (write) A food tin is scratched through to the iron. Explain why it may rust faster than a bare iron nail.  
-   **Answer:** Iron gives up electrons more easily than tin. At the scratch the iron becomes the anode and is eaten, and the large tin layer around it is the cathode.. *Why:* A strong answer says that tin is below iron, which is the reverse of zinc.
+   **Answer:** Iron gives up electrons more easily than tin. At the scratch the iron becomes the anode and is eaten, and the large tin layer around it is the cathode.. *Why:* A strong answer says that tin is below iron, which is the reverse of zinc. At the scratch, Fe → Fe2+ + 2 e−.
 9. (mcq) A tap's plating has worn off, and a magnet sticks to the bare patch. What is under it?  
    Options: Brass / Iron or steel / Gold / Copper  
    **Answer:** Iron or steel. *Why:* A magnet sticks to iron and steel, not to brass, copper or gold. So the tap is plated steel, which rusts if the layer wears through.
@@ -641,6 +641,13 @@ Arul pressed his thumb against his wrist, feeling for the beat.
 - **How Do Batteries Work? (With Narration)** (Mocomi Kids, 2 min) id `gWKOjncBMCQ`: To see how a battery's chemicals push electrons round a circuit. *Check:* Animation only; no wiring shown. Not watched.
 - **Rust: Prevention & Treatment** (FuseSchool, 5 min) id `jQoE_9x37mQ`: To see how rust is stopped, the idea behind the foil and nail test. *Check:* Secondary-school channel; a little advanced. Not watched.
 - **How can we recycle Lithium ion batteries?** (Climate Club, 7 min) id `Bhs6v7_Buvw`: To see why used batteries must be recycled and not thrown away. *Check:* Small channel; check the facts and that nothing is shown being burnt. Not watched.
+- **Electric Cell Intro | Current Electricity | Middle School | Science | Khan Academy** (Khan Academy India - English, 7 min) id `ZuL_OIdOcGo`: To see what an electric cell is and how it makes a bulb light. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
+- **Electric Cell and Battery | Electricity: Circuits and Components | Grade 7 | Science | Khan Academy** (Khan Academy India - English, 6 min) id `oy98Pzsn284`: To see how cells joined together make a battery. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
+- **Introduction to galvanic/voltaic cells | Chemistry | Khan Academy** (Khan Academy, 6 min) id `9Xncz_mMc5g`: To see a zinc and copper cell send electrons round a wire. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
+- **Introduction to electrolysis | Redox reactions and electrochemistry | Chemistry | Khan Academy** (Khan Academy Organic Chemistry, 7 min) id `1tvvSUySfls`: To see electricity split a compound apart. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
+- **Electroplating| Middle School Science| Khan Academy** (Khan Academy India - English, 6 min) id `xxhSuIIJFTM`: To see a thin layer of metal put onto an object by electricity. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
+- **Rusting of iron | Middle school chemistry | Khan Academy** (Khan Academy India - English, 6 min) id `5Dq9GEQUNhU`: To see why iron rusts and what it needs. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
+- **Corrosion | Metallurgy | MH Grade 10 | Science | Khan Academy** (Khan Academy India - English, 5 min) id `AymDlBseqkg`: To see how corrosion eats metals and how it is slowed. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
 
 ## Quiz
 1. (mcq) In a lemon cell, what does the lemon juice do?  
@@ -693,13 +700,13 @@ Arul pressed his thumb against his wrist, feeling for the beat.
    **Answer:** Why charge comes in two kinds. *Why:* Physicists can say much about what charge does, and nobody knows what it is or why it comes in two kinds.
 
 ## Applications
-- Inverter batteries keep lights and fans on in a power cut. They are lead and acid cells, charged when the mains power is on, and they last for several years.
+- Inverter batteries keep lights and fans on in a power cut. They are lead and acid cells, charged when the mains power is on, and they last for several years. In use, Pb + PbO2 + 2 H2SO4 → 2 PbSO4 + 2 H2O. Charging runs it backwards.
 - Phones, laptops, power banks and electric scooters use lithium-ion cells. They store a lot of energy for their weight, wear out slowly and must be handled with care.
-- Taps, bangles and cutlery are given a thin plated layer by electrolysis. A food tin is steel plated with a thin layer of tin.
-- Ships and boats have zinc blocks on their hulls. Pipelines have magnesium blocks buried beside them. Each block is eaten in place of the steel.
-- Aluminium is made by electrolysis, which uses a great deal of electricity. Recycling an aluminium can takes about one-twentieth as much.
+- Taps, bangles and cutlery are given a thin plated layer by electrolysis. A food tin is steel plated with a thin layer of tin. At the object being plated, a metal ion takes electrons, for example Ag+ + e− → Ag.
+- Ships and boats have zinc blocks on their hulls. Pipelines have magnesium blocks buried beside them. Each block is eaten in place of the steel. At a zinc block, Zn → Zn2+ + 2 e−.
+- Aluminium is made by electrolysis, which uses a great deal of electricity. Recycling an aluminium can takes about one-twentieth as much. The reaction is 2 Al2O3 → 4 Al + 3 O2.
 - Hospitals use an ECG machine to read the voltage changes of a beating heart from the skin.
-- Hydrogen fuel cells give electricity and only water as waste. Hydrogen buses run in Leh, and a hydrogen train was flagged off between Jind and Sonipat in Haryana in 2026. Other countries are trying them too.
+- Hydrogen fuel cells give electricity and only water as waste. Hydrogen buses run in Leh, and a hydrogen train was flagged off between Jind and Sonipat in Haryana in 2026. Other countries are trying them too. The reaction inside is 2 H2 + O2 → 2 H2O.
 
 ## Spotted around us
 - Open the cover of a torch, a remote or a clock with a grown-up and look at one cell. Notice the plus bump and the flat minus end, and read the voltage printed on the side. Do not open the cell itself.

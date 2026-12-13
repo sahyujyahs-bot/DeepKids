@@ -1,9 +1,9 @@
 # Reactions that give heat and take heat: how a hand-warmer gets hot and an instant ice pack gets cold
 `sci.chemistry.reaction-energy.L4`
 
-**Summary.** A hand-warmer pouch and an instant ice pack can lie in the same bag all day, both at the temperature of the bag. Open one and it is hot for hours, and squeeze the other and it is cold in seconds. Where was the heat hiding, and where does it go? In this lesson you stir kitchen powders into water to find which ones heat the water and which ones cool it. Then you find out what is inside the two pouches, and why a thermometer cannot show all the energy a thing holds.
+**Summary.** Some chemical reactions give out heat and some take heat in. A hand-warmer gets hot because iron rusts fast: 4 Fe + 3 O2 → 2 Fe2O3 + heat. An instant ice pack gets cold because its grains dissolve and take heat from the water: NH4NO3 → NH4+ + NO3−. The heat of a hand-warmer was stored in the iron and oxygen before the wrapper was torn, and a thermometer cannot show that store.
 
-**Intro.** *Rub your palms together hard, ten times, and hold them to your cheeks. Now wet one fingertip and blow on it. You made one thing hotter and one thing colder, with no stove and no ice. What did you really do each time?* Your palms grew hot because rubbing made their tiny particles move faster. Your wet finger grew cold because the water that left took heat away with it. In both cases energy moved from one place to another. Some pouches sold in shops do this in a cleverer way. A hand-warmer gets hot, and an instant ice pack gets cold, with nothing but what is sealed inside. Today you will find the same thing happening in steel tumblers on your kitchen floor.
+**Intro.** *Rub your palms together hard, ten times, and hold them to your cheeks. Now wet one fingertip and blow on it. You made one thing hotter and one thing colder, with no stove and no ice. What did you really do each time?* Your palms grew hot because rubbing made their tiny particles move faster. Your wet finger grew cold because the water that left took heat away with it. In both cases energy moved from one place to another. Some pouches sold in shops do this in a cleverer way, with nothing but what is sealed inside. Today you will find the same thing happening in steel tumblers on your kitchen floor.
 
 ## Learning outcomes
 0. I can tell temperature from heat, and say which one a thermometer measures.
@@ -22,11 +22,11 @@
 - **particle**: A particle is a bit of matter far too small to see, such as an atom or a small group of atoms. *e.g.* A drop of water holds a huge number of particles that never stop moving.
 - **heat**: Heat is energy that moves from a hotter thing to a cooler thing. *e.g.* Heat passes from a hot cup of tea into your cooler hands.
 - **energy**: Energy is what a thing needs in order to move, heat up or change. Science can count it, and nobody has a final answer to what it is. *e.g.* A battery holds energy that a torch turns into light.
-- **chemical reaction**: A chemical reaction is a change in which substances turn into different substances. *e.g.* Milk turning to curd and iron turning to rust are chemical reactions.
+- **chemical reaction**: A chemical reaction is a change in which substances turn into different substances. *e.g.* Milk turning to curd and iron turning to rust are chemical reactions. Charcoal burning is one too: C + O2 → CO2, carbon and oxygen joining to make carbon dioxide.
 - **substance**: A substance is one kind of material, such as water, iron or salt. *e.g.* Rust is a different substance from the iron it came from.
 - **exothermic**: An exothermic reaction gives out heat. 'Exo' means out. *e.g.* Wet plaster setting on a broken arm is exothermic. The cast feels hot.
 - **endothermic**: An endothermic change takes in heat. 'Endo' means in. *e.g.* Ice melting in a drink takes in heat from the drink, so the drink cools.
-- **rust**: Rust is the brown, flaky substance that forms when iron joins with oxygen and water. *e.g.* An iron gate left in the rain turns brown with rust.
+- **rust**: Rust is the brown, flaky substance that forms when iron joins with oxygen and water. *e.g.* An iron gate left in the rain turns brown with rust. Its main part is iron oxide, Fe2O3, made by 4 Fe + 3 O2 → 2 Fe2O3.
 - **oxygen**: Oxygen is a gas that makes up about a fifth of the air. Fires and living beings use it. *e.g.* A flame goes out in a closed jar when the oxygen is used up.
 - **iron powder**: Iron powder is iron ground very fine, so that a great deal of its surface is open to the air. *e.g.* A hand-warmer holds iron powder, which rusts fast when air reaches it.
 - **vermiculite**: Vermiculite is a crumbly mineral that holds water and keeps a powder damp but loose. *e.g.* Gardeners also add vermiculite to soil to hold water.
@@ -34,42 +34,42 @@
 - **chemical energy**: Chemical energy is energy stored in the way the particles of substances hold on to each other. *e.g.* Iron and oxygen kept apart hold chemical energy that comes out as heat when they join.
 - **stored energy**: Stored energy is energy held in something, ready to be given back. *e.g.* A stretched rubber band holds stored energy.
 - **dissolve**: To dissolve is to break up and spread through a liquid until you cannot see the pieces. *e.g.* Sugar dissolves in tea.
-- **urea**: Urea is a white grain that farmers use as a fertiliser. Some instant ice packs hold it. *e.g.* The grains in an ice pack are sealed in a bag and never opened or tasted.
-- **grain**: A grain is one small hard piece of a powder or a crystal. *e.g.* A grain of salt is a tiny crystal.
+- **urea**: Urea is a white grain that farmers use as a fertiliser. Some instant ice packs hold it. *e.g.* Urea dissolving in the water of an ice pack makes the pack cold.
+- **grain**: A grain is one small hard piece of a powder or a crystal. *e.g.* A grain of urea in an ice pack is a tiny solid piece.
 - **physical change**: A physical change keeps the same substance and only changes its form. *e.g.* Ice melting into water is a physical change.
-- **chemical change**: A chemical change makes new substances. *e.g.* Iron turning to rust is a chemical change.
-- **baking soda**: Baking soda is a white powder used in cooking. It cools water a little as it dissolves. *e.g.* Cooks add baking soda to dhokla batter.
+- **chemical change**: A chemical change makes new substances. *e.g.* Baking soda meeting vinegar makes carbon dioxide gas, which is a new substance.
+- **baking soda**: Baking soda is a white powder used in cooking, such as in dhokla batter. It cools water a little as it dissolves. *e.g.* Baking soda stirred into vinegar fizzes: NaHCO3 + CH3COOH → CH3COONa + H2O + CO2.
 - **glucose**: Glucose is a kind of sugar that the body uses as fuel. Shops sell it as a white powder. *e.g.* Glucose powder cools water as it dissolves.
 - **calorimeter**: A calorimeter is a vessel in which a reaction heats a known amount of water. The rise in temperature shows how much heat came out. *e.g.* Scientists once measured the energy in food by burning a bit in a calorimeter.
 - **calorie**: One calorie is the heat that raises 1 gram of water by 1 degree Celsius. It is about 4.2 joules. *e.g.* It takes 200 calories to raise 200 grams of water by 1 degree.
 - **joule**: A joule is the unit of energy that scientists prefer. One calorie is about 4.2 joules. *e.g.* A resting person gives out a hundred joules each second.
 - **kilocalorie**: A kilocalorie is a thousand calories. Food packets give their energy in kilocalories. *e.g.* A biscuit packet shows energy in kilocalories.
-- **melt**: To melt is to change from a solid to a liquid. Melting takes in heat. *e.g.* An ice cube melts in a glass of juice.
-- **freeze**: To freeze is to change from a liquid to a solid. Freezing gives out heat. *e.g.* Water freezes in a freezer tray.
-- **crystal**: A crystal is a solid whose particles sit in neat rows. *e.g.* A grain of salt is a tiny crystal.
+- **melt**: To melt is to change from a solid to a liquid. Melting takes in heat. *e.g.* An ice cube melts in a glass of juice: H2O (ice) + heat → H2O (water).
+- **freeze**: To freeze is to change from a liquid to a solid. Freezing gives out heat. *e.g.* Water freezes in a freezer tray: H2O (water) → H2O (ice) + heat.
+- **crystal**: A crystal is a solid whose particles sit in neat rows, such as salt or sugar. *e.g.* The white crystals that spread through a click-disc hand-warmer after the click.
 - **microbe**: A microbe is a living being too small to see alone, such as a bacterium or a yeast. *e.g.* Microbes feed on kitchen peels in a compost heap.
 - **compost**: Compost is rotted leaves and kitchen peels that microbes have turned into food for soil. *e.g.* A heap of compost feels hot in the middle.
-- **quicklime**: Quicklime is a white solid that gets very hot when water is added. It can burn skin and is never handled by a child. *e.g.* Some self-heating meal packs use quicklime and water.
+- **quicklime**: Quicklime is a white solid that gets very hot when water is added. It can burn skin and is never handled by a child. *e.g.* Some self-heating meal packs use quicklime and water: CaO + H2O → Ca(OH)2 + heat.
 - **swelling**: Swelling is the puffing up of a hurt part of the body, as the body sends repair cells to it. *e.g.* A twisted ankle swells in the first hours.
 - **first aid**: First aid is the first help given to someone who is hurt, before a doctor comes. *e.g.* A grown-up wraps a cold pack in cloth as first aid for a bump.
 - **caloric**: Caloric was an old guess that heat was a fluid that flowed from hot things to cold things. Later experiments showed that heat is energy, not a fluid. *e.g.* People who believed in caloric thought a hot spoon poured its caloric into cold water.
 
 ## Explanations
-### Your skin feels heat moving, and a thermometer measures temperature · *defined*
+### Feeling heat and measuring temperature · *defined*
 **Definition:** Temperature is a number that says how hot or cold a thing is, measured in degrees Celsius. A thermometer is the tool that measures it.
 
-Touch a steel tumbler and a cotton towel that have been in the same room all day. The steel feels colder. Yet both are at the same temperature, as a thermometer would show. Your skin does not measure temperature. Your skin senses how fast heat is leaving your finger or coming into it. Steel carries heat away from your finger quickly, so it feels cold. Cotton carries heat away slowly. That is why we need a thermometer when we want to know how hot a thing really is. Your fingers are still useful for one job. They are good at telling which of two things of the same material is hotter.
+Temperature is a number that says how hot or cold a thing is, in degrees Celsius, and a thermometer measures it. Touch a steel tumbler and a cotton towel that have been in the same room all day. The steel feels colder. Yet both are at the same temperature, as a thermometer would show. Your skin does not measure temperature. Your skin senses how fast heat is leaving your finger or coming into it. Steel carries heat away from your finger quickly, so it feels cold. Cotton carries heat away slowly. That is why we need a thermometer when we want to know how hot a thing really is. Your fingers are still useful for one job. They are good at telling which of two things of the same material is hotter.
 - e.g. Put one hand in cool water and the other in comfortably hot tap water for a minute, then put both in room-temperature water. The same water feels hot to one hand and cold to the other.
 - e.g. A healthy human body stays close to 37 degrees Celsius. A room on a pleasant day is about 25 degrees.
 - **Ayurveda, in the Charaka Samhita, and the Unani and Chinese traditions of medicine:** These traditions sort foods and medicines as heating or cooling by their effect on the body. In many families' lists, mango and ginger are called heating, and cucumber and tender coconut water cooling, whatever temperature they are served at. This is a different meaning of hot and cold from the one a thermometer gives.
 - **Scientists who study the senses:** Skin has separate sensors for heat and for cold. The cold sensors also answer to menthol in mint, and the heat sensors to the capsaicin in chilli. So a feeling of hot or cold can arise with no change of temperature at all.
-### Temperature tells how fast the particles of a thing are jiggling · *defined*
+### What temperature measures · *defined*
 **Definition:** Everything is made of particles far too small to see, and they never stop moving. The higher the temperature, the faster they move.
 
 What is the thermometer's number really counting? Every solid, liquid and gas is made of tiny particles. In a solid they shake in place. In a liquid they slide past each other. In a gas they fly about. They are never still. When a thing is hotter, its particles are jiggling faster. When it is colder, they are jiggling more slowly. Temperature is a measure of that jiggling. Put a drop of ink into a tumbler of hot water and a drop into cold water, without stirring. The ink should spread faster in the hot water, because the faster water particles knock the ink about more.
 - e.g. At room temperature, the particles of the air in your room move at about 500 metres each second, and bump into each other after a very short distance.
 - e.g. The lowest temperature there can be is about minus 273 degrees Celsius, where the jiggling is as small as it can get.
-### Heat is energy passing from a hotter thing to a cooler thing · *defined*
+### Heat moves from hot to cool · *defined*
 **Definition:** Heat is energy on the move because of a difference in temperature. Left alone, it goes from the hotter thing to the cooler thing, until both are at the same temperature.
 
 Put a hot steel spoon in a tumbler of cool water. The fast particles of the spoon knock against the slower particles of the water. The spoon's particles slow down, and the water's speed up. Soon both are at one temperature. Energy passed from the spoon to the water, and that passing energy is what we call heat. It never goes the other way by itself. A cool spoon never gets colder while making the water hotter. So there is no separate thing called 'cold' that flows. When an ice cube chills your hand, heat is leaving your hand and going into the ice.
@@ -77,108 +77,108 @@ Put a hot steel spoon in a tumbler of cool water. The fast particles of the spoo
 - e.g. A refrigerator does move heat from its cold inside to the hotter kitchen, but only because a motor keeps working to push it.
 - **Kanada's Vaisheshika Sutra in India, and European chemists up to about 1800:** Fire or heat, called tejas in the Vaisheshika list of nine basic substances, was treated as a kind of matter in its own right. European chemists later spoke of a weightless fluid, named caloric, that flowed from hot things into cold ones. The picture explained a great deal of what people saw.
 - **Physicists since the 1840s:** Heat is not a substance. It is energy being passed on through the motion of particles. Rubbing can make heat without end, which no stored fluid could do.
-### Heat and temperature are different things: a bucket of lukewarm water holds more heat than a cup of hot tea · *defined*
+### Heat is not temperature · *defined*
 **Definition:** Temperature says how fast each particle is jiggling. The amount of heat energy in a thing also depends on how many particles there are.
 
 A cup of tea at 70 degrees is hotter than a bucket of bath water at 40 degrees. But the bucket has about a hundred times as many particles. If you count all the jiggling in each, the bucket holds far more energy. You can test this in your head. Pour the cup of tea into a tub of cold water, and the tub hardly changes. Pour in the bucket of bath water, and the tub is clearly less cold. So one number is not enough. To know how much heat has gone into something, we must know the amount of stuff as well as the change in temperature.
 - e.g. A spark from a sparkler is at more than a thousand degrees, and hardly hurts a hand it lands on, because it is so tiny. A cup of water just off the boil is at only 100 degrees and can burn badly.
 - e.g. The same heat that raises a gram of water by 1 degree raises a gram of iron by about 9 degrees. Water needs more heat than almost any other common material.
-### In a chemical reaction new substances form, and heat always goes out or comes in · *defined*
+### Heat from chemical reactions · *defined*
 **Definition:** A chemical reaction is a change in which substances turn into different substances. A reaction that gives out heat is called exothermic. A reaction that takes in heat is called endothermic.
 
-So far the heat came from something that was already hot. There is another source. When milk turns to curd, or iron turns to rust, the particles let go of their old partners and join new ones. A new substance has formed. This kind of change is a chemical reaction. In every reaction that has been measured, energy either comes out or goes in. If it comes out as heat, the things around get hotter. If heat is taken in, the things around get colder. The Greek word 'exo' means out, and 'endo' means in. 'Thermic' is about heat.
-- e.g. A plaster cast put on a broken arm feels hot for some minutes while the wet plaster sets hard. The setting is an exothermic reaction.
-- e.g. Baking soda stirred into vinegar fizzes, and the tumbler should turn a little colder. That reaction is endothermic.
+So far the heat came from something that was already hot. There is another source. When milk turns to curd, or iron turns to rust, the particles let go of their old partners (the links between them break) and join new ones. A new substance has formed. This kind of change is a chemical reaction. In every reaction that has been measured, energy either comes out or goes in. If it comes out as heat, the things around get hotter, and the reaction is called exothermic. If heat is taken in, the things around get colder, and the reaction is called endothermic. The Greek word 'exo' means out, and 'endo' means in. 'Thermic' is about heat. Chemists write a reaction as an equation, with the starting substances on the left and the new ones on the right. Burning charcoal, which is carbon, is exothermic: C + O2 → CO2. It shows carbon and oxygen joining to make carbon dioxide, and heat coming out.
+- e.g. A plaster cast put on a broken arm feels hot for some minutes while the wet plaster sets hard. The setting is an exothermic reaction: 2 CaSO4·½H2O + 3 H2O → 2 CaSO4·2H2O. Dry plaster of Paris takes in water and turns into hard gypsum.
+- e.g. Baking soda stirred into vinegar fizzes, and the tumbler should turn a little colder. That reaction is endothermic: NaHCO3 + CH3COOH → CH3COONa + H2O + CO2. It shows baking soda and vinegar making a new salt, water and carbon dioxide gas.
 ### Rusting gives out heat, too slowly to feel · *defined*
 **Definition:** Rusting is a chemical reaction in which iron joins with oxygen from the air, with water present, to make a new brown substance called rust.
 
-Now look at a reaction you have seen all your life. An iron gate left in the rain turns brown and flaky. The iron has joined with oxygen, a gas that makes up about a fifth of the air. Rusting is exothermic. Each gram of iron that rusts gives out about as much heat as would raise a tumbler of water by about 8 degrees. But nobody has ever felt a hot gate from rust. The reason is time. A gate takes years to rust, so the heat comes out a tiny bit each day and drifts off into the air. The heat is real, and the slowness hides it.
+Now look at a reaction you have seen all your life. An iron gate left in the rain turns brown and flaky. The iron has joined with oxygen, a gas that makes up about a fifth of the air: 4 Fe + 3 O2 → 2 Fe2O3. Iron and oxygen make iron oxide, which is the main part of rust. Real rust also holds water, but the idea is the same. Rusting is exothermic. Each gram of iron that rusts gives out about as much heat as would raise a tumbler of water by about 8 degrees. But nobody has ever felt a hot gate from rust. The reason is time. A gate takes years to rust, so the heat comes out a tiny bit each day and drifts off into the air. The heat is real, and the slowness hides it.
 - e.g. Iron needs both water and oxygen to rust. A nail in dry air, or under boiled water sealed with oil, stays bright for a long time.
 - e.g. Near the sea, in Chennai or Kochi, iron railings rust faster, because salt in the damp air speeds the reaction.
 ### A hand-warmer is rusting made fast · *defined*
 **Definition:** A disposable hand-warmer is a pouch of iron powder, water, salt and two materials that hold water and spread heat. When air reaches the iron, it rusts within hours and gives out its heat.
 
-A hand-warmer takes the gate's slow reaction and hurries it. Inside the cloth pouch is iron ground to a fine black powder. A powder has far more surface open to the air than a solid bar of the same weight. The pouch also holds a little water, salt to speed the rusting, and powdered charcoal to spread the heat. A crumbly mineral called vermiculite holds the water so that the powder stays damp but loose. The pouch is sold inside a sealed plastic wrapper that keeps air out. Tear the wrapper, and oxygen reaches the iron. Within minutes the pouch should reach up to about 50 to 60 degrees, and it stays hot for several hours.
+A hand-warmer takes the gate's slow reaction and hurries it: 4 Fe + 3 O2 → 2 Fe2O3 + heat. Inside the cloth pouch is iron ground to a fine black powder. A powder has far more surface open to the air than a solid bar of the same weight. The pouch also holds a little water, salt to speed the rusting, and powdered charcoal to spread the heat. A crumbly mineral called vermiculite holds the water so that the powder stays damp but loose. The pouch is sold inside a sealed plastic wrapper that keeps air out. Tear the wrapper, and oxygen reaches the iron. Within minutes the pouch should reach up to about 50 to 60 degrees, and it stays hot for several hours.
 - e.g. Trekkers and soldiers in the high passes of Ladakh carry these pouches inside gloves and boots.
-- e.g. In Kashmir, people have long carried a kangri under a long woollen cloak. It is a clay pot of glowing embers in a wicker basket. The kangri burns charcoal, which is also a reaction with oxygen that gives out heat.
-### The pouch sets its own temperature by letting air in slowly · *defined*
+- e.g. In Kashmir, people have long carried a kangri under a long woollen cloak. It is a clay pot of glowing embers in a wicker basket. The kangri burns charcoal, which is also a reaction with oxygen that gives out heat: C + O2 → CO2.
+### Controlling the speed of the heat · *defined*
 **Definition:** The speed of a reaction can be controlled by controlling how fast one of the reacting substances arrives.
 
-If all the iron powder met plenty of air at once, the pouch would get dangerously hot and be spent in minutes. The makers prevent this with the pouch itself. Its cloth has very fine holes that let oxygen through only slowly. The iron can rust only as fast as oxygen arrives. So the heat comes out at a steady rate for hours. Put the pouch in a pocket, where less air reaches it, and it runs cooler and lasts longer. Seal it in an airtight bag, and it stops. Even at 50 degrees, a pouch held against bare skin for hours can burn, so it is always used over cloth.
+If all the iron powder met plenty of air at once, the pouch would get dangerously hot and be spent in minutes. The makers prevent this with the pouch itself. Its cloth has very fine holes that let oxygen through only slowly. The iron can rust only as fast as oxygen arrives: 4 Fe + 3 O2 → 2 Fe2O3. So the heat comes out at a steady rate for hours. Put the pouch in a pocket, where less air reaches it, and it runs cooler and lasts longer. Seal it in an airtight bag, and it stops. Even at 50 degrees, a pouch held against bare skin for hours can burn, so it is always used over cloth.
 - e.g. A campfire is controlled in the same way: opening it up to the air makes it blaze, and covering it makes it die down.
 - e.g. Some pouches made for boots, where there is little air, have cloth with more holes than pouches made for open hands.
-### The heat was stored before the wrapper was torn, and a spent pouch cannot be restarted · *defined*
+### Where the heat was stored · *defined*
 **Definition:** Chemical energy is energy stored in the way the particles of substances hold on to each other. A reaction can change stored chemical energy into heat.
 
-Before the wrapper was torn, the pouch was at room temperature. So where was the heat? It was stored. Iron and oxygen, kept apart, hold more stored energy than the rust they can make together. When they join, the difference comes out as heat. Energy is never made from nothing, and it never vanishes. It only changes form or moves. When all the iron has turned to rust, the store is used up. The pouch goes cold and hard, and shaking it does nothing. Scientists can count energy exactly through all these changes. They have no final answer to what energy itself is.
-- e.g. The iron got its store of energy in a furnace. Iron ore is a compound of iron and oxygen, much like rust. A steel plant uses the great heat of burning coke to pull the oxygen away.
-- e.g. Food is a store of the same kind. A biscuit at room temperature holds energy that your body releases by reaction with oxygen.
-### An instant ice pack turns cold when the grains inside dissolve · *defined*
+Chemical energy is the energy stored in how particles of different substances cling to each other. Before the wrapper was torn, the pouch was at room temperature. So where was the heat? It was stored. Iron and oxygen, kept apart, hold more stored energy than the rust they can make together: 4 Fe + 3 O2 → 2 Fe2O3 + energy. When they join, the difference comes out as heat. Energy is never made from nothing, and it never vanishes. It only changes form or moves. When all the iron has turned to rust, the store is used up. The pouch goes cold and hard, and shaking it does nothing. Scientists can count energy exactly through all these changes. They have no final answer to what energy itself is.
+- e.g. The iron got its store of energy in a furnace. Iron ore is a compound of iron and oxygen, much like rust. A steel plant uses the great heat of burning coke, which is mostly carbon, to pull the oxygen away: 2 Fe2O3 + 3 C → 4 Fe + 3 CO2.
+- e.g. Food is a store of the same kind. A biscuit at room temperature holds energy that your body releases by reaction with oxygen: C6H12O6 + 6 O2 → 6 CO2 + 6 H2O. This is glucose, a sugar, joining with oxygen to make carbon dioxide and water.
+### How an instant ice pack works · *defined*
 **Definition:** An instant ice pack holds a small bag of water inside a larger bag of dry grains. When the inner bag is burst, the grains dissolve in the water and take in heat, so the pack turns cold.
 
-The cold pouch works the other way round. Feel one before use, and you find loose grains and a soft inner bag of water. The grains are usually urea, which is also used as a fertiliser, or a salt called ammonium nitrate. Squeeze hard, and the inner bag bursts. The grains dissolve, which means they break up and spread through the water until they cannot be seen. This dissolving is endothermic. Within seconds the pack should fall to between 0 and 5 degrees, and it stays cold for 10 to 20 minutes. Nothing cold was put in. The pack began at room temperature and made itself cold.
+The cold pouch works the other way round. Feel one before use, and you find loose grains and a soft inner bag of water. The grains are usually urea, which is also used as a fertiliser, or a salt called ammonium nitrate. Squeeze hard, and the inner bag bursts. The grains dissolve, which means they break up and spread through the water until they cannot be seen. This dissolving is endothermic. For ammonium nitrate it is written NH4NO3 → NH4+ + NO3−: the solid grain splits into two kinds of charged particles that spread through the water. Within seconds the pack should fall to between 0 and 5 degrees, and it stays cold for 10 to 20 minutes. Nothing cold was put in. The pack began at room temperature and made itself cold.
 - e.g. First-aid kits at football and kabaddi matches carry these packs, because they need no freezer.
 - e.g. The grains and the water are sealed and must never be opened or tasted. A burst pack is thrown away and hands are washed.
-### Pulling the grain's particles apart takes energy, and the water gives up heat · *defined*
+### Why dissolving takes heat · *defined*
 **Definition:** In a solid grain, particles hold on to each other. Separating them needs energy. In an ice pack that energy comes from the motion of the water particles, which slow down.
 
-Why should dissolving make anything cold? In a dry grain, the particles are packed in neat rows and hold each other firmly. To pull one free takes energy. The water particles do the pulling as they knock against the grain. Each time one helps to pull a particle free, it loses some of its own speed. Slower water particles mean a lower temperature. So the water's heat has not been destroyed. It has gone into the work of separating the grain, and it is now stored in the way the dissolved particles sit apart in the water. Then heat flows from your ankle into the cold pack, and your ankle cools.
-- e.g. If the used liquid were left in an open dish until the water dried up, the grains would form again.
-- e.g. Table salt cools water very slightly when it dissolves, for the same reason, but its effect is too small to use in a pack.
-### Is dissolving a chemical reaction? Chemists do not agree on the label · *debated*
+Why should dissolving make anything cold? In a dry grain, the particles are packed in neat rows and hold each other firmly. To pull one free takes energy. The water particles do the pulling as they knock against the grain. Each time one helps to pull a particle free, it loses some of its own speed. Slower water particles mean a lower temperature. Written out: NH4NO3 + heat from the water → NH4+ + NO3−. So the water's heat has not been destroyed. It has gone into the work of separating the grain, and it is now stored in the way the dissolved particles sit apart in the water. Held on a hurt ankle, the cold pack then takes heat from the ankle, and the ankle cools.
+- e.g. If the used liquid were left in an open dish until the water dried up, the grains would form again: NH4+ + NO3− → NH4NO3.
+- e.g. Table salt cools water very slightly when it dissolves, for the same reason: NaCl → Na+ + Cl−. Its effect is too small to use in a pack.
+### Is dissolving a reaction? · *debated*
 **Definition:** A physical change keeps the same substance in a new form. A chemical change makes a new substance. Dissolving has features of both.
 
-This lesson is called 'reactions that give heat and take heat', yet the ice pack only dissolves. Is that a reaction? School books usually say no. They call dissolving a physical change, because drying the water brings the same grains back. Many working chemists are less sure. When salt dissolves, the particles of the solid are pulled apart, and each is surrounded and held by water particles. Old attachments are broken and new ones are made, which is what happens in a reaction. Nature does not come sorted into 'physical' and 'chemical'. People drew that line, and dissolving sits on it.
-- e.g. Sugar dissolved in water can be got back by drying, and its particles stay whole in the water. Most chemists call that physical.
-- e.g. Washing soda that has been dried takes water into its solid grains and gives out heat. Many chemists call that a reaction, because a new solid forms.
+A physical change keeps the same substance in a new form, and a chemical change makes a new substance. This lesson is called 'reactions that give heat and take heat', yet the ice pack only dissolves. Is that a reaction? School books usually say no. They call dissolving a physical change, because drying the water brings the same grains back. Many working chemists are less sure. When salt dissolves, the particles of the solid are pulled apart, and each is surrounded and held by water particles. Old attachments are broken and new ones are made, which is what happens in a reaction. Nature does not come sorted into 'physical' and 'chemical'. People drew that line, and dissolving sits on it.
+- e.g. Sugar dissolved in water can be got back by drying, and its particles stay whole in the water: C12H22O11 (solid) → C12H22O11 (in water). Most chemists call that physical.
+- e.g. Washing soda that has been dried takes water into its solid grains and gives out heat: Na2CO3 + 10 H2O → Na2CO3·10H2O. Many chemists call that a reaction, because a new solid forms.
 - **Most school textbooks, including those used in India:** Dissolving is a physical change, because no new substance is formed and the change can be undone by drying.
 - **Many university chemists, and writers on the teaching of chemistry:** When a salt dissolves, the forces holding the solid together are broken and new attachments to water are made. By the usual test of a chemical change, that counts. They would rather teach that the two labels shade into each other.
-### Kitchen powders do the same: some heat the water and some cool it · *defined*
+### Kitchen powders in water · *defined*
 **Definition:** When a powder is stirred into water, the temperature of the water usually changes. For some powders it rises, and for others it falls.
 
-You do not need a shop pouch to see this. Take water that has stood in the room, so that it is at room temperature. Stir washing powder into a little of it in a steel tumbler. In many brands the tumbler should turn slightly hot, though some brands give hardly any rise. Many washing powders contain dried washing soda, which takes up water and gives out heat. Stir baking soda into a second tumbler, and it should turn cooler. Glucose powder should cool the water even more. Salt cools it a little, and sugar hardly at all. Always keep one tumbler of plain water beside the others. Your fingers judge best by comparing each tumbler with that one.
+You do not need a shop pouch to see this. Take water that has stood in the room, so that it is at room temperature. Stir washing powder into a little of it in a steel tumbler. In many brands the tumbler should turn slightly hot, though some brands give hardly any rise. Many washing powders contain dried washing soda, which takes up water and gives out heat: Na2CO3 + 10 H2O → Na2CO3·10H2O. Stir baking soda into a second tumbler, and it should turn cooler. Glucose powder should cool the water even more. Salt cools it a little, and sugar hardly at all. Always keep one tumbler of plain water beside the others. Your fingers judge best by comparing each tumbler with that one.
 - e.g. A spoon of glucose powder on the tongue feels cool as it dissolves, for the same reason.
 - e.g. A grown-up measures the washing powder, because it stings eyes and dries skin. Nobody tastes anything in this test.
-### More powder gives more heat, and more water shares it out · *defined*
+### Amount of powder and water · *defined*
 **Definition:** The heat given out or taken in grows in step with the amount that reacts or dissolves. The change in temperature also depends on how much water the heat is shared among.
 
-Suppose two spoons of a powder cool four spoons of water by 4 degrees. With four spoons of powder, about twice as much heat is taken in, so the same water should cool by about 8 degrees. Now keep two spoons of powder and use eight spoons of water. The same heat is taken from twice as much water, so each part gives up half as much, and the water cools by about 2 degrees. This is why an ice pack holds a lot of grains and only a little water. It is also why the kitchen test uses very little water in each tumbler.
+Suppose two spoons of a powder cool four spoons of water by 4 degrees. With four spoons of powder, about twice as much heat is taken in, so the same water should cool by about 8 degrees. Now keep two spoons of powder and use eight spoons of water. The same heat is taken from twice as much water, so each part gives up half as much, and the water cools by about 2 degrees. This is why an ice pack holds a lot of grains and only a little water. It is also why the kitchen test uses very little water in each tumbler. The equation counts the same way: 2 NH4NO3 → 2 NH4+ + 2 NO3− takes twice the heat of NH4NO3 → NH4+ + NO3−.
 - e.g. One hand-warmer pouch can keep a pair of hands hot inside gloves. The same pouch dropped into a bucket of water would hardly change its temperature.
 - e.g. A cook who adds one spoon of chilli powder to a small pan and to a large pot gets two very different dishes. The amount is shared out.
-### The heat of a reaction can be counted, and the numbers on a food packet are such a count · *defined*
+### Counting heat: calories and joules · *defined*
 **Definition:** A calorimeter is a vessel in which a reaction heats a known amount of water. From the rise in the water's temperature, the heat given out is worked out. Heat is counted in joules or in calories.
 
-Because heat depends on amounts, it can be counted. Let a reaction heat a known weight of water inside a well-wrapped vessel, and read the rise in temperature. One calorie is the heat that raises 1 gram of water by 1 degree. It equals about 4.2 joules, the unit scientists prefer. Look at a biscuit packet. It gives the energy in kilocalories, each of which is a thousand calories. To find that number, food was once burnt in pure oxygen inside a steel vessel sitting in water, and the heating of the water was measured. Your body releases the same energy from the biscuit, slowly and in many small steps.
+Heat can be counted with a calorimeter, a vessel in which a reaction heats a known amount of water. Because heat depends on amounts, it can be counted. Let a reaction heat a known weight of water inside a well-wrapped vessel, and read the rise in temperature. One calorie is the heat that raises 1 gram of water by 1 degree. It equals about 4.2 joules, the unit scientists prefer. Look at a biscuit packet. It gives the energy in kilocalories, each of which is a thousand calories. To find that number, food was once burnt in pure oxygen inside a steel vessel sitting in water, and the heating of the water was measured. For sugar, this is C6H12O6 + 6 O2 → 6 CO2 + 6 H2O + heat. Your body releases the same energy from the biscuit, slowly and in many small steps.
 - e.g. A gram of fat gives about 9 kilocalories and a gram of sugar about 4, as Wilbur Atwater measured in the United States in the 1890s.
 - e.g. A resting person gives out heat about as fast as an old 100-watt light bulb.
-### Freezing gives out heat and melting takes heat in: the click-disc hand-warmer and the kulfi maker's salted ice · *defined*
+### Freezing gives heat, melting takes it · *defined*
 **Definition:** When a liquid turns solid, its particles lock into place and give out heat. When a solid melts, its particles are pulled loose and heat is taken in.
 
-There is a hand-warmer that can be used again and again. It is a clear pouch of liquid with a small metal disc inside. Click the disc, and white crystals spread through the liquid in seconds. The pouch goes hard and heats to about 50 degrees. The liquid is a salt called sodium acetate dissolved in a little water, cooled below the temperature at which it should already be solid. The click starts the freezing, and freezing gives out heat. A grown-up resets the pouch by heating it in very hot water until it is liquid again. The kulfi seller uses the reverse. Salt makes ice melt, melting takes in heat, and salted ice falls far below zero.
+There is a hand-warmer that can be used again and again. It is a clear pouch of liquid with a small metal disc inside. Click the disc, and white crystals spread through the liquid in seconds. The pouch goes hard and heats to about 50 degrees. The liquid is a salt called sodium acetate dissolved in a little water, cooled below the temperature at which it should already be solid. The click starts the freezing, and freezing gives out heat. In words: liquid sodium acetate → solid sodium acetate + heat. A grown-up resets the pouch by heating it in very hot water until it is liquid again. The kulfi seller uses the reverse. Salt makes ice melt: H2O (ice) + heat → H2O (water). Melting takes in heat, and salted ice falls far below zero.
 - e.g. A mix of crushed ice and salt can reach about minus 15 degrees, cold enough to freeze the sweet milk in a kulfi mould.
-- e.g. Fruit growers in cold countries spray water on blossoms on frosty nights. As the water freezes, it gives out heat that protects the flowers.
-### A reaction can give out its energy as light or as electricity instead of heat · *defined*
+- e.g. Fruit growers in cold countries spray water on blossoms on frosty nights. As the water freezes, it gives out heat that protects the flowers: H2O (water) → H2O (ice) + heat.
+### Energy as light or electricity · *defined*
 **Definition:** The energy released by a reaction does not have to leave as heat. Some reactions release part of it as light, and some as an electric current.
 
-Heat is the commonest way out for a reaction's energy, and it is not the only one. Bend a glow stick, and two liquids mix and react. The stick shines for hours and stays at room temperature. Most of the energy that leaves is leaving as light. A firefly does this inside their own body and gives off almost no heat with the light. In a torch cell, the reaction is arranged so that the energy drives an electric current through a wire. So a reaction is a store being emptied, and the form in which the energy leaves depends on how the reaction is set up.
+Heat is the commonest way out for a reaction's energy, and it is not the only one. Bend a glow stick, and two liquids mix and react. The stick shines for hours and stays at room temperature. Most of the energy that leaves is leaving as light. A firefly does this inside their own body and gives off almost no heat with the light. In a torch cell, the reaction is arranged so that the energy drives an electric current through a wire. In a zinc cell, zinc atoms give up electrons, which are tiny charged particles: Zn → Zn2+ + 2 e−. Those electrons run through the wire as the current. So a reaction is a store being emptied, and the form in which the energy leaves depends on how the reaction is set up.
 - e.g. A candle flame gives out both heat and light from one reaction, and far more heat than light.
 - e.g. When a phone battery is being charged, electricity is pushing a reaction backwards and storing energy again.
-### A heap of living microbes heats itself, and some birds use that heat · *defined*
+### Microbes make heat · *defined*
 **Definition:** Microbes are living beings too small to see singly, such as bacteria and fungi. When they break down dead leaves and food scraps, the reactions inside them give out heat.
 
-Reactions that give out heat also run inside living beings. A compost heap is a pile of dead leaves and kitchen peelings where countless microbes are feeding. The reactions by which they take energy from the scraps release heat. In a large heap the heat cannot escape quickly. The middle can reach 55 to 65 degrees, hot enough to feel with a hand held above it. On the Nicobar Islands of India lives a bird called the Nicobar megapode. Megapodes do not sit on their eggs. They build a large mound of sand and rotting leaves and bury the eggs inside, and the heat of the mound, which comes largely from the rotting leaves, warms the eggs until they hatch.
+Microbes, such as bacteria and yeast, are tiny living beings that we cannot see one by one. Reactions that give out heat also run inside living beings. A compost heap is a pile of dead leaves and kitchen peelings where countless microbes are feeding. The reactions by which they take energy from the scraps release heat. With oxygen, a sugar in the scraps goes like this: C6H12O6 + 6 O2 → 6 CO2 + 6 H2O + heat. This is the same reaction as in your own cells. In a large heap the heat cannot escape quickly. The middle can reach 55 to 65 degrees, hot enough to feel with a hand held above it. On the Nicobar Islands of India lives a bird called the Nicobar megapode. Megapodes do not sit on their eggs. They build a large mound of sand and rotting leaves and bury the eggs inside, and the heat of the mound, which comes largely from the rotting leaves, warms the eggs until they hatch.
 - e.g. Damp hay stacked too tightly can heat so much from the microbes inside that it begins to smoulder. Farmers leave gaps for air.
 - e.g. Your own body keeps close to 37 degrees with heat from the reactions in your cells.
-### Heat from a reaction is sometimes unwanted, and engineers must carry it away · *defined*
+### Heat that must be carried away · *defined*
 **Definition:** When a large amount of material reacts, the heat inside cannot escape quickly, so the temperature can rise high enough to cause damage.
 
 The compost heap shows a problem that engineers know well. Wet cement sets hard by an exothermic reaction with water. In a garden path the heat escapes at once. In a dam many metres thick, the heat in the middle is trapped. The inside swells with heat while the outside cools and shrinks, and the concrete can crack. So the builders of large dams mix crushed ice into the wet concrete and run pipes of cold water through it for months. A phone battery that is charged too fast heats in the same way. A good design gives the heat of a reaction somewhere to go.
 - e.g. Chemical factories that make fertiliser put cooling coils inside their reaction tanks.
-- e.g. A self-heating meal pack uses this heat on purpose: water is let onto a pouch of quicklime, the same substance as chuna, and the reaction heats the food. Chuna and water get hot enough to burn skin, so this is never tried at home.
-### Does a cold pack help an injury to heal? Doctors disagree · *debated*
+- e.g. A self-heating meal pack uses this heat on purpose: water is let onto a pouch of quicklime, the same substance as chuna, and the reaction heats the food: CaO + H2O → Ca(OH)2 + heat. Quicklime and water make slaked lime. Chuna and water get hot enough to burn skin, so this is never tried at home.
+### Does a cold pack help healing? · *debated*
 **Definition:** Cooling a fresh injury numbs the pain and narrows the blood vessels. Whether it makes healing faster or slower is not settled.
 
-For decades, anyone who twisted an ankle was told: rest, ice, squeeze and raise the leg. The advice came from a book of 1978 by an American sports doctor, Gabe Mirkin. Cooling does ease pain, and it limits swelling for a while. But swelling is part of how the body repairs itself. Blood brings repair cells to the injury. In 2014 Mirkin himself wrote that ice may delay healing, and that he had changed his mind. Some sports doctors now advise ice only for pain, for a few minutes. Others still use it as before. The cold pack does exactly what its chemistry says. What the body should be given is the open part.
+For decades, anyone who twisted an ankle was told: rest, ice, squeeze and raise the leg. The advice came from a book of 1978 by an American sports doctor, Gabe Mirkin. Cooling does ease pain, and it limits swelling for a while. But swelling is part of how the body repairs itself. Blood brings repair cells to the injury. In 2014 Mirkin himself wrote that ice may delay healing, and that he had changed his mind. Some sports doctors now advise ice only for pain, for a few minutes. Others still use it as before. The cold pack does exactly what its chemistry says: NH4NO3 → NH4+ + NO3− takes heat in. What the body should be given is the open part.
 - e.g. Many homes in India use a cloth bundle of heated salt or sand for old aches, and a cold wet cloth for a fresh bump. Whoever prepares the hot bundle is a grown-up.
 - e.g. A cold pack is always wrapped in cloth and used for about 10 minutes at a time, because very cold skin can be harmed too.
 - **Gabe Mirkin since 2014, and the physiotherapists Blaise Dubois and Jean-François Esculier in 2019:** Swelling brings the cells that rebuild tissue. Cooling slows them. Use ice briefly if pain is strong, and otherwise let the body work and start gentle movement early.
@@ -363,7 +363,7 @@ She wondered where his heat would be in a year. Then she wondered where the heat
   *Parent does:* Look at the table. Which powders heated and which cooled? Did any show no change you could feel? Write what the test cannot tell us. It cannot say by how many degrees, or which part of the washing powder gave out the heat.  
   *Parent says:* The powders and the water were at room temperature before we mixed them. Where do you think the heat came from, or went to?  
   *Child mode:* Write what you found and what you cannot tell.
-  - Note: This test cannot show how many degrees the water changed unless you used a thermometer. Washing powder is a mix of many things, so the test cannot tell which one gives out the heat. If no tumbler felt hotter, that is a true result for your brand. Do not add anything stronger to get a rise. Try another washing powder, or write down that your brand gave no rise. Different brands hold different amounts of the part that heats the water.
+  - Note: This test cannot show how many degrees the water changed unless you used a thermometer. Washing powder is a mix of many things, so the test cannot tell which one gives out the heat. Washing soda is a likely one: Na2CO3 + 10 H2O → Na2CO3·10H2O + heat, where dry soda takes in water and gives out heat. If no tumbler felt hotter, that is a true result for your brand. Do not add anything stronger to get a rise. Try another washing powder, or write down that your brand gave no rise. Different brands hold different amounts of the part that heats the water.
   - Think: A thermometer showed the water at room temperature before mixing. Was there any heat in the powder that the thermometer could not show?
 - **e1s8 (2 min)**  
   *Parent does:* Pour all the liquids down the sink with plenty of water. Wash the tumblers, spoons and hands. Put the powders away out of reach.  
@@ -406,7 +406,7 @@ She wondered where his heat would be in a year. Then she wondered where the heat
   *Parent does:* Compare all four nails with the photographs. Rank them from most rust to least. Say what each nail was missing or had too much of. Then say how this fits the hand-warmer, which is rusting made fast. Wash your hands, and throw away the tissue, nails and rust.  
   *Parent says:* Which nail rusted first? What does that tell us about what rust needs? What does salt do?  
   *Child mode:* Rank the nails. Say what rusting needs.
-  - Note: Expect the salty damp nail to rust most and the damp nail less. The dry and oiled nails should rust least or not at all. This test cannot show the heat of rusting, which is far too small and slow to feel. A hand-warmer hurries it with iron powder, salt and air. Throw the nails away in the bin.
+  - Note: Expect the salty damp nail to rust most and the damp nail less. The dry and oiled nails should rust least or not at all. This test cannot show the heat of rusting, which is far too small and slow to feel. The nail's reaction is 4 Fe + 3 O2 → 2 Fe2O3 + heat: iron and oxygen make iron oxide. A hand-warmer hurries it with iron powder, salt and air. Throw the nails away in the bin.
   - Think: Rusting gives out heat, though you cannot feel a nail get hot. Why can you not feel it?
 
 ## Activities
@@ -524,7 +524,7 @@ She wondered where his heat would be in a year. Then she wondered where the heat
 3. (fill) A reaction that gives out heat is called ____.  
    **Answer:** ['exothermic']. *Why:* 'Exo' means out and 'thermic' is about heat. Plaster setting and rusting are exothermic.
 4. (sort) Sort each change by whether it gives out heat or takes in heat.  
-   **Answer:** plaster setting on a broken arm → Gives out heat; iron rusting on a gate → Gives out heat; grains dissolving in an ice pack → Takes in heat; a hand-warmer pouch opened to air → Gives out heat; ice melting in a drink → Takes in heat. *Why:* Setting, rusting and an opened hand-warmer give out heat. Dissolving the ice pack's grains and melting ice take heat in.
+   **Answer:** plaster setting on a broken arm → Gives out heat; iron rusting on a gate → Gives out heat; grains dissolving in an ice pack → Takes in heat; a hand-warmer pouch opened to air → Gives out heat; ice melting in a drink → Takes in heat. *Why:* Setting, rusting (4 Fe + 3 O2 → 2 Fe2O3 + heat) and an opened hand-warmer give out heat. Dissolving the ice pack's grains (NH4NO3 → NH4+ + NO3−) and melting ice take heat in.
 5. (match) Match each part of a hand-warmer to its job.  
    **Answer:** iron powder → rusts and gives out the heat; salt → speeds up the rusting; charcoal → spreads the heat; vermiculite → holds the water. *Why:* Each part has a job. The iron is the fuel, and the others help it rust steadily.
 6. (order) Put these steps of a hand-warmer in order.  
@@ -622,9 +622,19 @@ She wondered where his heat would be in a year. Then she wondered where the heat
    **Answer:** An exothermic reaction.. *Why:* The setting gives out heat, so the cast feels hot. Every reaction measured so far has either given out or taken in energy.
 
 ## Videos
-- **How Hand Warmers Work (THERMAL IMAGING) - Periodic Table of Videos** (Periodic Videos, 5 min) id `QfC9kifJyWI`: To see the reaction inside a hand-warmer that gives off heat slowly, as iron takes in oxygen. *Check:* 
-- **The chemistry of cold packs - John Pollard** (TED-Ed, 5 min) id `hVh-bpAv4_E`: To see how a salt dissolving in water takes heat in, so the pack turns cold. *Check:* 
-- **Rusting Steel Wool** (Cardiff University School of Chemistry, 2 min) id `DT69oPtMRfs`: To see steel wool rust slowly in air, a reaction between iron and oxygen. *Check:* 
+- **How Hand Warmers Work (THERMAL IMAGING) - Periodic Table of Videos** (Periodic Videos, 5 min) id `QfC9kifJyWI`: To see the reaction inside a hand-warmer that gives off heat slowly, as iron takes in oxygen. *Check:* Found earlier. YouTube's own page confirms the title and channel. The description was not read.
+- **The chemistry of cold packs - John Pollard** (TED-Ed, 5 min) id `hVh-bpAv4_E`: To see how a salt dissolving in water takes heat in, so the pack turns cold. *Check:* Found earlier. YouTube's own page confirms the title and channel. The description was not read.
+- **Rusting Steel Wool** (Cardiff University School of Chemistry, 2 min) id `DT69oPtMRfs`: To see steel wool rust slowly in air, a reaction between iron and oxygen. *Check:* Found earlier. YouTube's own page confirms the title and channel. The description was not read.
+- **Energy changes in chemical reactions (part 1) | Middle school chemistry** (Khan Academy, 7 min) id `Xu8S3aC8YWk`: To see how a reaction can give out energy as heat or take it in. *Check:* Khan Academy video. YouTube's own page confirms the title and channel. The description was not read.
+- **Energy changes in chemical reactions (part 2) | Middle school chemistry** (Khan Academy, 8 min) id `ZCVcPikgki0`: To go further with reactions that give out and take in energy, and what that does to the temperature around them. *Check:* Khan Academy video. YouTube's own page confirms the title and channel. The description was not read.
+- **Thermal energy and heat transfer | Middle school chemistry** (Khan Academy, 7 min) id `n3boAYB7T3k`: To see that heat is energy passing from a hotter thing to a cooler one. *Check:* Khan Academy video. YouTube's own page confirms the title and channel. The description was not read.
+- **Temperature and Celsius | Middle school chemistry** (Khan Academy, 8 min) id `K0nXYm9DiEo`: To see what temperature measures and how the Celsius scale works. *Check:* Khan Academy video. YouTube's own page confirms the title and channel. The description was not read.
+- **Heat capacity | Middle school chemistry** (Khan Academy, 7 min) id `7L1EaURmvDs`: To see why the same heat warms different amounts and materials by different numbers of degrees. *Check:* Khan Academy video. YouTube's own page confirms the title and channel. The description was not read.
+- **Rusting of iron | Middle school chemistry** (Khan Academy, 6 min) id `5Dq9GEQUNhU`: To see iron joining with oxygen and water to make rust. *Check:* Khan Academy video. YouTube's own page confirms the title and channel. The description was not read.
+- **Heating iron vs rusting iron | Middle school chemistry** (Khan Academy, 2 min) id `myVAl8ThR80`: To compare iron heated in a flame with iron that rusts slowly. *Check:* Khan Academy video. YouTube's own page confirms the title and channel. The description was not read.
+- **Dissolving substances in water | Middle school chemistry** (Khan Academy, 7 min) id `DITV5Nhmxas`: To see what happens to the particles of a solid when it dissolves in water. *Check:* Khan Academy video. YouTube's own page confirms the title and channel. The description was not read.
+- **Phase changes | Middle school chemistry** (Khan Academy, 8 min) id `Aeddl02frBE`: To see melting and freezing as heat going into or out of the particles. *Check:* Khan Academy video. YouTube's own page confirms the title and channel. The description was not read.
+- **Chemical changes | Middle school chemistry** (Khan Academy, 7 min) id `CT5CVpOVAoY`: To see how a chemical change makes new substances. *Check:* Khan Academy video. YouTube's own page confirms the title and channel. The description was not read.
 
 ## Quiz
 1. (mcq) Why does a steel spoon feel colder than a wooden spoon in the same room?  
@@ -650,13 +660,13 @@ She wondered where his heat would be in a year. Then she wondered where the heat
    **Answer:** Less air reaches the iron, so it rusts more slowly.. *Why:* The pouch's heat comes from rusting, which needs oxygen. Less oxygen means a slower reaction and cooler heat.
 8. (mcq) Why does an instant ice pack get cold when its grains dissolve?  
    Options: Pulling the grains apart takes energy from the water's heat. / The grains are very cold. / The bag takes heat from the room.  
-   **Answer:** Pulling the grains apart takes energy from the water's heat.. *Why:* The water's particles lose speed as they pull the grains apart. Nothing cold was put into the pack.
+   **Answer:** Pulling the grains apart takes energy from the water's heat.. *Why:* The water's particles lose speed as they pull the grains apart: NH4NO3 → NH4+ + NO3− takes in heat. Nothing cold was put into the pack.
 9. (mcq) Which change is endothermic?  
    Options: Plaster setting on an arm. / A candle burning. / Baking soda stirred into vinegar.  
-   **Answer:** Baking soda stirred into vinegar.. *Why:* The tumbler turns colder, so heat is taken in. Setting and burning give out heat.
+   **Answer:** Baking soda stirred into vinegar.. *Why:* The tumbler turns colder, so heat is taken in: NaHCO3 + CH3COOH → CH3COONa + H2O + CO2. Setting and burning give out heat.
 10. (mcq) A hand-warmer in its wrapper is at room temperature, but gets hot when opened. Where was the heat before?  
    Options: It was hiding as heat in the wrapper. / Stored as chemical energy in the iron and oxygen. / It came from your hand.  
-   **Answer:** Stored as chemical energy in the iron and oxygen.. *Why:* Iron and oxygen kept apart hold more stored energy than the rust they make. When they join, the difference comes out as heat.
+   **Answer:** Stored as chemical energy in the iron and oxygen.. *Why:* Iron and oxygen kept apart hold more stored energy than the rust they make: 4 Fe + 3 O2 → 2 Fe2O3 + heat. When they join, the difference comes out as heat.
 11. (mcq) Rusting gives out heat. Why can nobody feel a rusty gate warm?  
    Options: Rusting is so slow that the heat drifts into the air. / Rusting gives out no heat. / Gates are too big to warm.  
    **Answer:** Rusting is so slow that the heat drifts into the air.. *Why:* The heat comes out a little each day, over years. It never builds up.
@@ -665,10 +675,10 @@ She wondered where his heat would be in a year. Then she wondered where the heat
    **Answer:** Does a cold pack speed or slow healing of a fresh injury?. *Why:* Doctors still disagree about healing. The other two have been tested and have agreed answers.
 
 ## Applications
-- Trekkers, soldiers and pilgrims in the cold mountains of Ladakh and Himachal use disposable hand-warmers inside gloves and boots. Each pouch is rusting iron, made fast.
-- First-aid kits at kabaddi and football matches carry instant ice packs, because the grains and water inside make cold without a freezer.
+- Trekkers, soldiers and pilgrims in the cold mountains of Ladakh and Himachal use disposable hand-warmers inside gloves and boots. Each pouch is rusting iron, made fast: 4 Fe + 3 O2 → 2 Fe2O3 + heat. Iron and oxygen make iron oxide and give out heat.
+- First-aid kits at kabaddi and football matches carry instant ice packs, because the grains and water inside make cold without a freezer. The grains dissolve and take in heat: NH4NO3 → NH4+ + NO3−.
 - People in Kashmir carry a kangri, a clay pot of glowing charcoal in a wicker basket, under a long woollen cloak in winter.
-- Dam builders cool wet concrete with ice and cold-water pipes, because setting cement gives out heat that could crack it.
+- Dam builders cool wet concrete with ice and cold-water pipes, because setting cement gives out heat that could crack it. Quicklime does the same when slaked: CaO + H2O → Ca(OH)2 + heat.
 - Food companies find the energy in a biscuit with a calorimeter, then print it on the packet in kilocalories.
 - Farmers and compost makers use the heat of a rotting heap. Farmers also leave gaps when stacking damp hay, so that the heat can escape.
 

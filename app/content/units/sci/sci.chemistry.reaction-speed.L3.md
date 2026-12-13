@@ -15,55 +15,55 @@
 6. I can tell how Eduard Buchner showed in 1897 that the juice squeezed from ground yeast can still change sugar, although the juice holds no whole cells.
 
 ## Terms
-- **Chemical reaction**: A change in which substances turn into new substances. You usually cannot get the old substances back easily. *e.g.* When an iron nail rusts, the iron joins with oxygen and water to make rust, a new brown substance.
+- **Chemical reaction**: A change in which substances turn into new substances. You usually cannot get the old substances back easily. *e.g.* When an iron nail rusts, the iron joins with oxygen and water to make rust, a new brown substance: 4 Fe + 3 O2 + 6 H2O → 4 Fe(OH)3.
 - **Fast reaction**: A reaction that is over in seconds or a few minutes. *e.g.* A sparkler burns from end to end in less than a minute, with sparks flying all the time.
-- **Slow reaction**: A reaction that takes hours, days, months or years. *e.g.* A silver anklet slowly turns dark over many months as the silver joins with tiny amounts of sulfur in the air.
-- **Particles**: The tiny bits that every substance is made of. They are far too small to see, and they are always moving. *e.g.* In warm water the particles move faster than in cold water.
+- **Slow reaction**: A reaction that takes hours, days, months or years. *e.g.* A silver anklet slowly turns dark over many months as the silver joins with tiny amounts of sulfur gas in the air: 4 Ag + 2 H2S + O2 → 2 Ag2S + 2 H2O.
+- **Particles**: The tiny bits that every substance is made of. They are far too small to see, and they are always moving. *e.g.* In warm water the particles move faster than in cold water, so a spoon of sugar dissolves sooner.
 - **Catalyst**: A substance that makes a reaction go faster and is not used up. It comes out of the reaction the same as it went in, so it can work again. *e.g.* Raw potato makes hydrogen peroxide break down fast. Strain the potato out and drop it into fresh peroxide, and it makes that foam too.
 - **Enzyme**: A catalyst made by a living being. Every cell makes thousands of different enzymes. *e.g.* Your saliva has an enzyme that breaks starch into sugar. Chew plain rice for a long time and it starts to taste a little sweet.
-- **Catalase**: An enzyme that breaks hydrogen peroxide into water and oxygen, very fast. Potatoes, yeast and your own blood all carry this enzyme. *e.g.* Grated raw potato in hydrogen peroxide is soon covered in white foam full of oxygen bubbles.
+- **Catalase**: An enzyme that breaks hydrogen peroxide into water and oxygen, very fast. Potatoes, yeast and your own blood all carry this enzyme. *e.g.* In grated raw potato, catalase turns 2 H2O2 into 2 H2O + O2, and the cup fills with white foam.
 - **Hydrogen peroxide**: A clear liquid that looks like water. On its own it slowly breaks down into water and oxygen over months. A weak kind is sold at chemists' shops. *e.g.* Its bottle is usually brown or white plastic and says 'store in a cool place', because light and heat speed up its breakdown.
-- **Oxygen**: A gas in the air. Living beings use it to get energy from food, and fire needs it to burn. *e.g.* The bubbles in the potato foam are oxygen gas.
+- **Oxygen**: A gas in the air. Living beings use it to get energy from food, and fire needs it to burn. *e.g.* The bubbles in the potato foam are oxygen gas, the O2 in 2 H2O2 → 2 H2O + O2.
 - **Surface**: The outside of a thing, where it touches whatever is around it. Breaking a thing into small pieces gives it much more surface. *e.g.* Powdered eggshell has far more surface than one big piece of shell, so vinegar can touch more of it at once.
 
 ## Explanations
-### Chemical reactions make new substances · *defined*
+### What a chemical reaction is · *defined*
 **Definition:** A chemical reaction is a change in which the particles of some substances rearrange to make new substances.
 
-When ice melts, it is still water. That is a change of state, not a reaction. When a dosa browns, new substances with new smells and tastes are made. That is a chemical reaction. Signs of a reaction are a new colour, a new smell, bubbles of gas, light, or heat. Reactions happen everywhere: in the kitchen, on the balcony grill, and inside every cell of your body.
+A chemical reaction is a change in which the particles of some substances rearrange to make new substances. When ice melts, it is still water. That is a change of state, not a reaction. When a dosa browns, new substances with new smells and tastes are made. That is a chemical reaction. Signs of a reaction are a new colour, a new smell, bubbles of gas, light, or heat. Reactions happen everywhere: in the kitchen, on the balcony grill, and inside every cell of your body. Chemists write a reaction as an equation. The substances you start with go on the left, and the new substances go on the right. Rusting looks like this: 4 Fe + 3 O2 + 6 H2O → 4 Fe(OH)3. Iron, oxygen and water turn into rust. Rust is really a mix of iron compounds, and this is the simplest way to write it.
 - e.g. Burning a matchstick makes ash, smoke and gases. You cannot turn them back into a matchstick.
-- e.g. Iron joins with oxygen and water to make rust.
-- e.g. Vinegar poured on eggshell makes bubbles of a new gas, carbon dioxide.
-### Some reactions are fast and some are slow · *defined*
+- e.g. Iron joins with oxygen and water to make rust: 4 Fe + 3 O2 + 6 H2O → 4 Fe(OH)3.
+- e.g. Vinegar poured on eggshell makes bubbles of a new gas, carbon dioxide: CaCO3 + 2 CH3COOH → Ca(CH3COO)2 + H2O + CO2. The eggshell and the vinegar turn into a new salt, water and carbon dioxide.
+### Fast and slow reactions · *defined*
 **Definition:** The speed of a reaction is how much new substance it makes in a given time.
 
-Reactions run at very different speeds. The powder in a cracker reacts in a tiny part of a second, so it bangs. A sparkler burns for less than a minute. A dosa browns in about two minutes. A banana skin goes from yellow to spotty in a few days. An iron gate rusts over months. A copper roof or a bronze statue turns green over many years. Scientists measure speed by how fast a new substance appears, or how fast an old one disappears. In the Potato and the Peroxide test, you measure it by how high the foam rises in 2 minutes.
-- e.g. Fast reactions include crackers, sparklers, a matchstick flaring, and baking soda fizzing in lemon juice.
+The speed of a reaction is how much new substance it makes in a given time. Reactions run at very different speeds. The powder in a cracker reacts in a tiny part of a second, so it bangs. A sparkler burns for less than a minute. A dosa browns in about two minutes. A banana skin goes from yellow to spotty in a few days. An iron gate rusts over months. A copper roof or a bronze statue turns green over many years. Scientists measure speed by how fast a new substance appears, or how fast an old one disappears. In the Potato and the Peroxide test, you measure it by how high the foam rises in 2 minutes. A slow reaction can have the same kind of equation as a fast one. Silver darkens slowly when it meets sulfur gas in the air: 4 Ag + 2 H2S + O2 → 2 Ag2S + 2 H2O. Silver, a sulfur gas and oxygen make black silver sulfide and water.
+- e.g. Fast reactions include crackers, sparklers, a matchstick flaring, and baking soda fizzing in lemon juice or vinegar: NaHCO3 + CH3COOH → CH3COONa + H2O + CO2.
 - e.g. In-between reactions include a dosa browning, a papad roasting, and milk turning brown when it is boiled down for payasam.
 - e.g. Slow reactions include a banana ripening, an iron grill rusting, a silver anklet turning dark, and a copper vessel going dull.
-### Why heat and small pieces speed up a reaction · *defined*
+### Heat and small pieces · *defined*
 **Definition:** Particles react only when they meet and bump into each other hard enough. Anything that makes them bump more often, or harder, makes the reaction faster.
 
-For two substances to react, their particles must touch. In warm things the particles move faster, so they bump more often and harder. That is why food cooks on the stove and keeps for longer in the fridge. Breaking something into small pieces gives it much more surface, so more particles can meet at once. That is why eggshell powder fizzes in vinegar all at once, while a big piece fizzes slowly for hours. Rust is slow partly because the air touches only the outside of the iron, and partly because iron and oxygen react slowly at room warmth.
+Particles react only when they meet and bump into each other hard enough. Anything that makes them bump more often, or harder, makes the reaction faster. For two substances to react, their particles must touch. In warm things the particles move faster, so they bump more often and harder. That is why food cooks on the stove and keeps for longer in the fridge. Breaking something into small pieces gives it much more surface, so more particles can meet at once. That is why eggshell powder fizzes in vinegar all at once, while a big piece fizzes slowly for hours. The equation is the same for both: CaCO3 + 2 CH3COOH → Ca(CH3COO)2 + H2O + CO2. Only the speed changes. Rust is slow partly because the air touches only the outside of the iron, and partly because iron and oxygen react slowly at room warmth.
 - e.g. Idli batter rises overnight in a warm Chennai kitchen. In a cold hill-town winter, such as Shillong or Ooty, it can take much longer.
 - e.g. Milk kept in the fridge stays fresh for longer than milk on the kitchen shelf.
 - e.g. A heap of fine sawdust can burn in a flash, but a thick log of the same wood burns slowly.
-### A catalyst speeds up a reaction and is not used up · *defined*
+### What a catalyst does · *defined*
 **Definition:** A catalyst is a substance that makes a reaction go faster without being used up. It is the same at the end as at the start.
 
-Hydrogen peroxide breaks down into water and oxygen on its own, but very slowly. Raw potato holds a catalyst called catalase. Catalase holds a peroxide particle in just the right way, so it breaks apart easily, and then lets go of the water and oxygen. Then it is free to take the next one. One catalase can do this millions of times every second. That is why the foam rises so fast in the Potato and the Peroxide test. It is also why raw potato that has been strained out of one cup makes fresh peroxide foam again. Boiled potato hardly works, because heat changes the shape of catalase, and its shape is what lets it work.
-- e.g. Catalase in raw potato and in yeast breaks hydrogen peroxide into water and oxygen.
-- e.g. A car's catalytic converter holds a little platinum and other metals. They help turn poisonous exhaust gases into less harmful ones.
-- e.g. Factories make fertiliser from the nitrogen in air, using iron as a catalyst.
-### Enzymes: how living beings make changes fast at body warmth · *defined*
+A catalyst is a substance that makes a reaction go faster without being used up. It is the same at the end as at the start. Hydrogen peroxide breaks down into water and oxygen on its own, but very slowly: 2 H2O2 → 2 H2O + O2. Two peroxide particles make two water particles and one oxygen particle. Raw potato holds a catalyst called catalase, and with it the same equation finishes in seconds. Catalase holds a peroxide particle in just the right way, so it breaks apart easily, and then lets go of the water and oxygen. Then it is free to take the next one. One catalase can do this millions of times every second. That is why the foam rises so fast in the Potato and the Peroxide test. It is also why raw potato that has been strained out of one cup makes fresh peroxide foam again. Boiled potato hardly works, because heat changes the shape of catalase, and its shape is what lets it work.
+- e.g. Catalase in raw potato and in yeast breaks hydrogen peroxide into water and oxygen: 2 H2O2 → 2 H2O + O2.
+- e.g. A car's catalytic converter holds a little platinum and other metals. They help turn poisonous exhaust gases into less harmful ones: 2 CO + 2 NO → 2 CO2 + N2. Poisonous carbon monoxide and nitrogen oxide become carbon dioxide and nitrogen gas.
+- e.g. Factories make ammonia for fertiliser from the nitrogen in air, using iron as a catalyst: N2 + 3 H2 → 2 NH3. They also need high pressure as well as heat.
+### Enzymes · *defined*
 **Definition:** An enzyme is a catalyst made by a living being. Most enzymes are proteins with a special folded shape.
 
-Living beings have a problem. They need thousands of reactions to happen fast: to break food down, to build new parts and to clean up harmful leftovers. But a cell cannot heat itself up like a stove. Enzymes solve this. Each one speeds up one kind of reaction at body warmth. Cells make a little hydrogen peroxide as they use oxygen, and peroxide can harm a cell. So cells, from potatoes and yeast to you, make catalase, which breaks peroxide down at once. Your saliva has another enzyme, amylase, which starts breaking starch into sugar while you chew.
+An enzyme is a catalyst made by a living being. Most enzymes are proteins with a special folded shape. Living beings have a problem. They need thousands of reactions to happen fast: to break food down, to build new parts and to clean up harmful leftovers. But a cell cannot heat itself up like a stove. Enzymes solve this. Each one speeds up one kind of reaction at body warmth. Cells make a little hydrogen peroxide as they use oxygen, and peroxide can harm a cell. So cells, from potatoes and yeast to you, make catalase, which breaks peroxide down at once: 2 H2O2 → 2 H2O + O2. Your saliva has another enzyme, amylase, which starts breaking starch into sugar while you chew: (C6H10O5)n + n H2O → n C6H12O6. Starch and water become sugar.
 - e.g. Amylase in your saliva turns some of the starch in rice into sugar as you chew.
-- e.g. Catalase in your blood breaks down hydrogen peroxide. That is why peroxide fizzes on a cut.
+- e.g. Catalase in your blood breaks down hydrogen peroxide: 2 H2O2 → 2 H2O + O2. That is why peroxide fizzes on a cut.
 - e.g. Enzymes from microbes turn sugar into gas in idli and dosa batter, which makes it rise.
-### Were the first catalysts of life made of RNA? · *idea*
-Today most enzymes are proteins. But in 1982 Thomas Cech's team found that some RNA can act as a catalyst too. RNA is a substance that cells use to carry instructions. Some scientists think the very first living things used RNA both to carry instructions and as their catalysts, before protein enzymes existed. This is called the RNA world idea. It is an idea, not settled. Nobody knows yet how the first life began.
+### Catalysts made of RNA? · *idea*
+Today most enzymes are proteins. But in 1982 Thomas Cech's team found that some RNA can act as a catalyst too. RNA is a substance that cells use to carry instructions. Some scientists think the first living beings used RNA both to carry instructions and as their catalysts, before protein enzymes existed. This is called the RNA world idea. It is an idea, not settled. Nobody knows yet how the first life began.
 - e.g. Every cell has a tiny machine called the ribosome that builds proteins. The ribosome uses RNA to join the building blocks together.
 - e.g. Scientists have made new RNA catalysts in the lab.
 - **Scientists who support the RNA world idea:** RNA can both carry instructions and speed up reactions, so it could have done both jobs before proteins came along.
@@ -491,7 +491,7 @@ Arjun looked from the black sparkler wire to the rusty grill to the dark sky ful
 1. (sort) Here is a list of changes in a home. Sort them: fast (seconds or minutes) or slow (hours or longer).  
    **Answer:** a match head flaring → Fast; an iron grill rusting → Slow; a papad roasting → Fast; a banana getting spots → Slow; a sparkler burning → Fast; a silver anklet turning dark → Slow. *Why:* The match, papad and sparkler take seconds. Rust, banana spots and darkening silver take days or months. A strong answer also says what new substance each change makes, such as rust or ash.
 2. (truefalse) A catalyst is used up in the reaction it speeds up.  
-   **Answer:** False. *Why:* False. A catalyst comes out the same at the end. In the potato test, the raw potato was strained out and it made fresh peroxide foam again.
+   **Answer:** False. *Why:* False. A catalyst comes out the same at the end. In the potato test, the raw potato was strained out and it made fresh peroxide foam again. Catalase turns 2 H2O2 into 2 H2O + O2 and comes out unchanged.
 3. (mcq) In the potato test, which cup was the control, the cup we compare the others with?  
    Options: The raw potato cup / The boiled potato cup / The cup with nothing added  
    **Answer:** The cup with nothing added. *Why:* The cup with no potato shows what the peroxide does on its own. Comparing with it shows what the potato changed.
@@ -509,7 +509,7 @@ Arjun looked from the black sparkler wire to the rusty grill to the dark sky ful
    Options: The tava is a catalyst that gets used up / Heat makes the particles bump faster and harder, so the browning reaction speeds up / Batter on the shelf has no particles  
    **Answer:** Heat makes the particles bump faster and harder, so the browning reaction speeds up. *Why:* Heat speeds up the browning reaction. The tava is not used up, and it is the heat, not the iron, that does the work here.
 10. (truefalse) Rust and a burning sparkler both use oxygen from the air.  
-   **Answer:** True. *Why:* True. Both are reactions with oxygen. One is very slow and one is very fast.
+   **Answer:** True. *Why:* True. Both are reactions with oxygen. One is very slow and one is very fast. Rust: 4 Fe + 3 O2 + 6 H2O → 4 Fe(OH)3. Both use O2, and the equation shows iron joining with it.
 11. (label) Label the picture of the potato test: hydrogen peroxide, grated raw potato, foam, oxygen bubbles.  
    **Answer:** ['hydrogen peroxide (the clear liquid)', 'grated raw potato (at the bottom)', 'foam (on top)', 'oxygen bubbles (inside the foam)']. *Why:* A strong answer puts each label in the right place and says that the bubbles hold oxygen.
 12. (fill) Small pieces react faster than one big piece because they have more ____.  
@@ -594,6 +594,12 @@ Arjun looked from the black sparkler wire to the rusty grill to the dark sky ful
 - **Potato Catalyzed H2O2 Decomposition** (North Carolina School of Science and Mathematics, 3 min) id `RY0aHmyo98E`: A school chemistry demonstration of potato breaking down hydrogen peroxide, the same reaction as the unit's main test. *Check:* Id, title and channel confirmed through YouTube's public oEmbed lookup. Not watched from here: a parent should preview it and check its length.
 - **What Are Catalysts?** (FuseSchool - Global Education, 4 min) id `m_9bpZep1QM`: For the parent and curious older children: a short cartoon explaining that a catalyst speeds up a reaction and is not used up. *Check:* Id, title and channel confirmed through YouTube's public oEmbed lookup (title 'What Are Catalysts? | Reactions | Chemistry | FuseSchool'). Not watched from here: a parent should preview it and check its length.
 - **How to speed up chemical reactions (and get a date)** (TED-Ed, 5 min) id `OttRV5ykP7A`: For the parent: a cartoon about how heat, surface, amount and catalysts change the speed of a reaction. The framing is a dating joke, so watch it first and decide. *Check:* Id, title and channel confirmed through YouTube's public oEmbed lookup (title 'How to speed up chemical reactions (and get a date) - Aaron Sams'). Not watched from here: a parent should preview it.
+- **Rusting of iron | Middle school chemistry** (Khan Academy India - English, 6 min) id `5Dq9GEQUNhU`: You will see why iron rusts and what iron, oxygen and water need to make rust. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
+- **Heating iron vs rusting iron | Middle school chemistry** (Khan Academy India - English, 2 min) id `myVAl8ThR80`: You will see that iron joins with oxygen both when it burns fast and when it rusts slowly. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
+- **Chemical changes | Middle school chemistry** (Khan Academy, 7 min) id `CT5CVpOVAoY`: You will see examples of changes that make new substances and how to tell them from changes that do not. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
+- **Catalysts | Chemistry | Khan Academy** (Khan Academy, 5 min) id `8TuPmpNfoX8`: Catalysts speed up reactions. *Check:* Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it.
+- **Introduction to reaction rates | Kinetics | AP Chemistry | Khan Academy** (Khan Academy Organic Chemistry, 9 min) id `8wIodo1HD4Y`: What reaction rate means and how it is measured. *Check:* Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it.
+- **Introduction to reaction rates | Chemical Kinetics | Chemistry | Khan Academy** (Khan Academy India - English, 12 min) id `pIBEOHNj4gw`: Reactions go at different speeds. *Check:* Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it.
 
 ## Quiz
 1. (mcq) Which of these is a chemical reaction?  
@@ -632,10 +638,10 @@ Arjun looked from the black sparkler wire to the rusty grill to the dark sky ful
 
 ## Applications
 - Cooks use heat to speed up cooking, and fridges to slow down spoiling.
-- A car's catalytic converter uses metals such as platinum to turn poisonous exhaust gases into less harmful ones.
-- Fertiliser factories use iron as a catalyst to make ammonia from the nitrogen in air.
+- A car's catalytic converter uses metals such as platinum to turn poisonous gases into less harmful ones: 2 CO + 2 NO → 2 CO2 + N2.
+- Fertiliser factories use iron as a catalyst to make ammonia from the nitrogen in air: N2 + 3 H2 → 2 NH3. They also need high pressure as well as heat.
 - Washing powders contain enzymes that break down food and other stains in cool water.
-- Paint and oil on iron grills, gates and bridges slow down rusting.
+- Paint and oil on iron grills, gates and bridges keep out oxygen and water, so the rusting reaction 4 Fe + 3 O2 + 6 H2O → 4 Fe(OH)3 goes slower.
 - Medicines are kept in cool, dark places, so the slow reactions that spoil them go even slower.
 - In 2018, Frances Arnold shared the Nobel Prize in Chemistry for ways of making new enzymes that do useful jobs.
 

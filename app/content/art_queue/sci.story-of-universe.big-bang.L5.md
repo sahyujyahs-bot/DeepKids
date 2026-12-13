@@ -1,0 +1,2 @@
+expl.19 | Four figures from different lands and centuries seated in a circle, each holding out a hand as if making a point, with a night sky above them. | warm flat illustration, notebook look, cream paper, no text
+story.2 | A scientist under a tarpaulin on the bank with a laptop, talking to a girl and an older woman holding a tiffin carrier. | warm flat illustration, notebook look, cream paper, no text

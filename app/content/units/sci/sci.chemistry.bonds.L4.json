@@ -3,7 +3,7 @@
  "title": "Ionic, covalent and metallic bonds: why salt shatters, wax melts and metal bends",
  "level": 4,
  "summary": {
-  "text": "Atoms hold on to each other in three main ways. In an ionic bond, atoms give and take electrons. In a covalent bond, two atoms share them. In a metallic bond, a whole crowd of atoms shares them. The way atoms hold on decides whether a solid shatters, melts easily, bends or carries electricity.",
+  "text": "A paper clip bends, but a salt crystal shatters. What is different inside them?",
   "art": "A steel plate seen from above with a cracked salt crystal in several pieces on one side and a flattened disc of aluminium foil on the other, and a steel spoon between them."
  },
  "intro": {
@@ -26,31 +26,31 @@
   {
    "term": "Electron",
    "meaning": "A very tiny particle with a minus electric charge. Electrons move around the centre of every atom.",
-   "example": "A sodium atom has eleven electrons. Only its outermost one takes part in bonding.",
+   "example": "The outer electrons of an atom are the ones that make bonds.",
    "art": "A small centre marked plus with a few dots marked minus spread around it, and the outermost dots drawn in a brighter colour."
   },
   {
    "term": "Chemical bond",
    "meaning": "The way atoms hold on to each other. Every bond comes from plus charges and minus charges attracting each other.",
-   "example": "A steel spoon, a drop of water and a salt crystal are all held together by bonds.",
+   "example": "Bonds hold the atoms of a salt crystal, a drop of water and a steel spoon together.",
    "art": "Two round atoms close together with a glowing band between them."
   },
   {
    "term": "Metal and non-metal",
-   "meaning": "Metals are elements whose atoms hold their outer electrons weakly, such as iron, copper, sodium and gold. Non-metals are elements whose atoms hold electrons strongly, such as oxygen, chlorine and carbon.",
+   "meaning": "Metals are elements such as iron, copper, sodium and gold. Their atoms hold their outer electrons weakly. Non-metals are elements such as oxygen, chlorine and carbon. Their atoms hold electrons strongly.",
    "example": "Sodium is a metal. Chlorine is a non-metal.",
    "art": "Two groups of labelled circles: iron, copper, sodium and gold on the left, oxygen, chlorine and carbon on the right."
   },
   {
    "term": "Ion",
    "meaning": "An atom that has lost or gained electrons, so it has an electric charge. Losing electrons makes a plus ion. Gaining electrons makes a minus ion.",
-   "example": "A sodium atom that gives away one electron becomes Na+, a sodium ion.",
+   "example": "A sodium atom that gives away one electron becomes a sodium ion, Na+, with a plus charge.",
    "art": "A circle marked Na with a plus sign beside a larger circle marked Cl with a minus sign."
   },
   {
    "term": "Ionic bond",
    "meaning": "The attraction between plus ions and minus ions. It forms when metal atoms give electrons to non-metal atoms.",
-   "example": "In quicklime, CaO, Ca2+ ions and O2− ions hold each other.",
+   "example": "Table salt is Na+ ions and Cl− ions held by ionic bonds.",
    "art": "A small plus circle and a large minus circle with short lines of attraction drawn between them."
   },
   {
@@ -68,7 +68,7 @@
   {
    "term": "Molecule",
    "meaning": "A group of atoms joined by covalent bonds. It is the smallest piece of a substance such as water or sugar.",
-   "example": "A sugar molecule, C12H22O11, is 45 atoms joined together.",
+   "example": "A water molecule, H2O, is one oxygen atom joined to two hydrogen atoms.",
    "art": "One large ball with two small balls attached to it at an angle."
   },
   {
@@ -80,7 +80,7 @@
   {
    "term": "Brittle",
    "meaning": "Breaking suddenly into pieces when pressed or hit, without bending first.",
-   "example": "A clay diya or a piece of chalk dropped on the floor.",
+   "example": "A salt crystal and a piece of chalk are brittle.",
    "art": "A crystal under the back of a spoon with crack lines running through it."
   },
   {
@@ -92,13 +92,13 @@
   {
    "term": "Conductor",
    "meaning": "A material that lets electricity pass through it.",
-   "example": "A steel spoon and a glass of salt water.",
+   "example": "Copper, steel and salt water are conductors.",
    "art": "A wire leading into a metal spoon and out again, with small arrows passing through the spoon."
   },
   {
    "term": "Insulator",
    "meaning": "A material that does not let electricity pass through it.",
-   "example": "Candle wax and dry sugar.",
+   "example": "Candle wax, dry sugar and dry salt are insulators.",
    "art": "A wire leading into a candle, with the small arrows stopping at the candle."
   },
   {
@@ -125,7 +125,7 @@
    "concept": "One attraction makes every bond",
    "status": "defined",
    "definition": "A chemical bond is the way atoms hold on to each other. Every bond comes from the attraction between plus charges and minus charges.",
-   "description": "Every chemical bond comes from plus attracting minus. The centre of an atom, the nucleus, has a plus charge. The electrons around it have a minus charge. An electron is pulled by its own nucleus, and by the nucleus of any atom that comes close. That double pull holds atoms together. Only the outer electrons take part, because they are furthest from their own nucleus. They can do three things. One atom can give them to another, which makes an ionic bond: Na + Cl → Na+ + Cl−. Two atoms can share them, which makes a covalent bond: H + H → H2. A whole crowd of atoms can share them together, which makes a metallic bond. The first line says a sodium atom hands one electron to a chlorine atom. The second says two hydrogen atoms share a pair.",
+   "description": "Every chemical bond comes from plus attracting minus. Every atom has a centre called the nucleus, which has a plus charge. Around it move electrons, which have a minus charge. Plus and minus attract each other. An electron is attracted to its own nucleus. If another atom comes close, the electron is attracted to that nucleus too. That double attraction is what holds atoms together. Only the outer electrons take part, because they are the furthest from their own nucleus. There are three main things the outer electrons can do. One atom can give electrons to another. That makes an ionic bond. For example, Na + Cl → Na+ + Cl−: a sodium atom hands one electron to a chlorine atom. Two atoms can share electrons between them. That makes a covalent bond. For example, H + H → H2: two hydrogen atoms share one pair of electrons. A whole crowd of atoms can share their electrons together. That makes a metallic bond. Salt, water and copper are held in these three ways.",
    "examples": [
     "Salt is held by ionic bonds.",
     "Water, wax and sugar are held by covalent bonds.",
@@ -138,11 +138,11 @@
    "concept": "Ionic bonds: one atom gives, another takes",
    "status": "defined",
    "definition": "An ion is an atom with an electric charge, because it has lost or gained electrons. An ionic bond is the attraction between plus ions and minus ions.",
-   "description": "An ionic bond is the attraction between plus ions and minus ions. It starts when a metal atom gives an electron to a non-metal atom. A sodium atom holds its one outer electron weakly. A chlorine atom pulls on one more electron strongly. So the electron moves across. Sodium: Na → Na+ + e−. Chlorine: Cl + e− → Cl−. Together, 2 Na + Cl2 → 2 NaCl. The sodium has lost a minus, so it is a plus ion. The chlorine has gained one, so it is a minus ion called chloride. A sodium ion is not like a sodium atom. The atom reacts fiercely because it gives its electron away so easily. The ion has already given it away. This is how a fiery metal and a poisonous gas become table salt. The ions do not pair off. Each plus ion attracts every minus ion near it, so they pack into a pattern called a lattice, plus next to minus in every direction. In salt, every sodium ion has six chloride ions around it, and every chloride ion has six sodium ions around it. There is no salt molecule. The formula NaCl only says there is one sodium ion for every chloride ion.",
+   "description": "An ionic bond is the attraction between plus ions and minus ions, and it starts when a metal atom gives an electron to a non-metal atom. A sodium atom holds its one outer electron weakly. A chlorine atom attracts one more electron strongly. When they meet, the electron moves from the sodium to the chlorine. In symbols, Na → Na+ + e− and Cl + e− → Cl−, so 2 Na + Cl2 → 2 NaCl. These show sodium losing one electron and chlorine gaining it. The sodium now has one electron too few, so it has a plus charge. The chlorine has one too many, so it has a minus charge. Both are now ions. The chlorine ion is called chloride. A sodium ion is not like a sodium atom. The atom reacts fiercely because it gives its electron away so easily. The ion has already given it away, so it does not react in that way. This is how a fiery metal and a poisonous gas become table salt. The ions do not pair off. Each plus ion attracts every minus ion near it. So they pack into a pattern called a lattice, plus next to minus in every direction. In salt, every sodium ion has six chloride ions around it. Every chloride ion has six sodium ions around it. There is no salt molecule. The formula NaCl only says there is one sodium ion for every chloride ion.",
    "examples": [
-    "Table salt is Na+ ions and Cl− ions in a lattice.",
-    "Sodium fluoride, in some toothpastes, is Na+ and F− ions.",
-    "A sea shell is mostly calcium carbonate, CaCO3: Ca2+ ions and CO3 2− ions held by ionic bonds."
+    "Table salt is sodium ions and chloride ions.",
+    "Baking soda, NaHCO3, is made of Na+ ions and HCO3− ions. Toothpaste often has sodium fluoride, which is made of ions too.",
+    "A sea shell is mostly calcium carbonate, which is held together by ionic bonds."
    ],
    "perspectives": [],
    "art": "A cube of small and large balls placed in turns, with one small ball in the middle picked out and lines drawn to its six nearest large neighbours."
@@ -152,11 +152,11 @@
    "status": "defined",
    "context": "This card explains the experiment Three Solids, Three Tests. In it, salt cracked when pressed and stayed solid over a candle flame.",
    "definition": "An ionic solid is hard and brittle, and it melts only at a very high temperature. This is because every ion is held by strong attractions on all sides.",
-   "description": "Salt is hard, brittle and hard to melt, because every ion is held by strong pulls on all sides. In Three Solids, Three Tests, the salt cracked under the spoon, did not melt over the candle, and dissolved in water. To melt salt, the ions must break free of all their neighbours: NaCl (solid) → NaCl (liquid). That needs about 800 degrees Celsius, and a spoon over a candle does not get that hot. The equation shows that melting only frees the ions. It does not change them. Salt is brittle because of the way its ions sit in a regular pattern. Press hard, and one layer slips one place sideways. Now plus ions sit next to plus ions, and minus next to minus. Like charges repel, so the two layers push apart and the crystal splits along a flat face. Water takes salt apart more gently. Water molecules attract the ions and pull them out of the lattice one by one: NaCl (solid) → Na+ (in water) + Cl− (in water). The equation shows salt dissolving into separate ions.",
+   "description": "Salt is hard, brittle and hard to melt, because every ion is held by strong attractions on all sides. In Three Solids, Three Tests, the salt cracked under the spoon. It did not melt over the candle, and it dissolved in water. To melt salt, the ions must break free of all their neighbours. That needs about 800 degrees Celsius. A spoon held over a candle does not get that hot. Melting is NaCl (solid) → NaCl (liquid), which only frees the ions and does not change them. Salt is hard for the same reason, because every ion is held tightly by its neighbours. Salt is brittle because of the way its ions sit in a regular pattern. Press hard, and one layer of ions slips one place sideways. Now plus ions sit next to plus ions, and minus next to minus. Like charges repel each other. So the two layers push apart, and the crystal splits along a flat face. Water takes salt apart more gently. Water molecules attract the ions and pull them out of the lattice one by one. In symbols, NaCl (solid) → Na+ (in water) + Cl− (in water), which shows salt dissolving into separate ions.",
    "examples": [
     "A crystal of rock salt breaks into pieces with flat faces.",
     "Salt stays solid on a hot dosa tawa.",
-    "Factories melt salt and pass electricity through it to make sodium metal: 2 NaCl → 2 Na + Cl2."
+    "Factories melt salt and pass electricity through it to make sodium metal.: 2 NaCl → 2 Na + Cl2."
    ],
    "perspectives": [],
    "art": "Two drawings of a checkerboard of plus and minus circles: one in order, and one with the top half slid one place so that like signs face each other along a crack."
@@ -165,11 +165,11 @@
    "concept": "Covalent bonds: two atoms share",
    "status": "defined",
    "definition": "A covalent bond is a pair of electrons shared by two atoms. Atoms joined by covalent bonds make a molecule.",
-   "description": "A covalent bond is a pair of electrons shared by two atoms. It forms between non-metal atoms. They all attract electrons strongly, so neither can take an electron from the other. They share. In a water molecule, the oxygen atom shares a pair with each of two hydrogen atoms: 2 H2 + O2 → 2 H2O. The shared pair is pulled by both atoms, and that holds them together. Covalent bonds inside a molecule are very strong. But one molecule attracts the next only weakly. Melting breaks no covalent bonds. It only lets whole molecules slide past each other. So most substances made of molecules melt easily. Ice melts at 0 degrees Celsius, and candle wax at about 60. In Three Solids, Three Tests, the wax melted within seconds. Molecules have no charge, and their electrons stay in their bonds. So wax and sugar do not carry electricity. A few covalent solids are not small molecules. In a diamond, every carbon atom is bonded to four others, all through the stone. To melt it, covalent bonds themselves must break. That is why diamond is the hardest natural material.",
+   "description": "A covalent bond is a pair of electrons shared by two atoms, and it forms between non-metal atoms. Non-metal atoms all attract electrons strongly, so neither atom can take an electron from the other. They share. In a water molecule, the oxygen atom shares a pair of electrons with each of two hydrogen atoms. The shared pair is attracted by both atoms, and that holds them together. The sharing in water is 2 H2 + O2 → 2 H2O, which shows hydrogen and oxygen atoms joining by sharing. Covalent bonds inside a molecule are very strong. But one molecule attracts the next molecule only weakly. Melting does not break any covalent bonds. It only lets whole molecules slide past each other. So most substances made of molecules melt easily. Ice melts at 0 degrees Celsius, and candle wax at about 60. In Three Solids, Three Tests, the wax melted within seconds. Molecules have no charge, and their electrons stay in their bonds. So wax and sugar do not carry electricity. A few covalent solids are not made of small molecules. In a diamond, every carbon atom is bonded to four others, all through the stone. To break or melt a diamond, covalent bonds themselves must break. That is why diamond is the hardest natural material.",
    "examples": [
-    "Water, H2O, and sugar, C12H22O11, are made of covalent molecules.",
+    "Water, H2O, sugar, C12H22O11, cooking oil, wax and plastic are made of covalent molecules.",
     "The oxygen and nitrogen in air are molecules of two atoms each, O2 and N2.",
-    "Diamond, and the quartz in sand, are covalent all the way through."
+    "Diamond and the quartz in sand are covalent all the way through."
    ],
    "perspectives": [],
    "art": "A water molecule drawn as one large ball and two small balls, with two dots in each place where the balls overlap, beside a candle with a magnified circle showing long chain molecules lying side by side."
@@ -178,7 +178,7 @@
    "concept": "Metallic bonds: all the atoms share",
    "status": "defined",
    "definition": "In a metallic bond, every atom gives its outer electrons to a pool shared by the whole piece of metal. The electrons move freely, and they hold all the atoms together.",
-   "description": "In a metal, every atom gives its outer electrons to a pool shared by the whole piece. Metal atoms hold their outer electrons weakly. In sodium metal each atom lets one go: Na → Na+ + e−. The electron does not leave the metal. It joins the pool and moves freely among all the atoms. What is left of each atom has a plus charge, and the moving minus electrons hold them together. This explains what metals do. A metal bends because its atoms can slide to new places and the electrons still hold them. So a ball of foil flattens and a paper clip bends. A metal carries electricity because its free electrons can flow along it. A metal shines because the free electrons send light back from its surface. Free electrons carry heat too, so a steel spoon in hot rasam soon feels hot. Metals melt at very different temperatures. Mercury is a liquid at room temperature. Aluminium melts at 660 degrees Celsius, and iron at about 1,540. An alloy is a metal mixed with other elements. Atoms of a different size make it harder for the layers to slide. So steel is harder than pure iron.",
+   "description": "In a metallic bond, every atom gives its outer electrons to a pool shared by the whole piece of metal. Metal atoms hold their outer electrons weakly. In a piece of metal, these electrons leave their own atoms. They move freely among all the atoms. In sodium metal each atom lets one go: Na → Na+ + e−, which shows one atom giving an electron to the pool. What is left of each atom has a plus charge. The plus atoms are held together by the minus electrons moving between them. This explains what metals do. A metal bends because its atoms can slide to new places and the electrons still hold them. So a ball of foil flattens and a paper clip bends. A metal carries electricity because its free electrons can flow along it. A metal shines because the free electrons send light back from its surface. Free electrons carry heat too, so a steel spoon in hot rasam soon feels hot. Metals melt at very different temperatures. Mercury is a liquid at room temperature. Aluminium melts at 660 degrees Celsius, and iron at about 1,540. An alloy is a metal mixed with other elements. Atoms of a different size make it harder for the layers to slide. So steel is harder than pure iron.",
    "examples": [
     "Gold is beaten into leaf only a few hundred atoms thick.",
     "Copper is pulled into wire for every house.",
@@ -192,7 +192,7 @@
    "status": "defined",
    "context": "This card explains the experiment Dry Salt, Wet Salt. In it, dry salt carried no electricity, and the same salt carried it when wet.",
    "definition": "Electricity passes through a material only if it has charged particles that are free to move. In a metal these are electrons. In salt water they are ions.",
-   "description": "Electricity passes through a material only if it has charged particles that are free to move. In a metal they are electrons. In salt water they are ions. In Dry Salt, Wet Salt, the steel spoon carried electricity and the candle did not. Dry salt did not. Wet salt did. Dry salt is full of ions, but each one is held in place by its neighbours. Water pulls the ions out of the lattice: NaCl → Na+ + Cl−. Now they drift through the water. The plus sodium ions drift towards the minus wire, and the minus chloride ions towards the plus wire. That moving charge is the current. Sugar dissolves as whole molecules with no charge: C12H22O11 (solid) → C12H22O11 (in water). So sugar water carries hardly any electricity, and neither does pure water. Tap water carries a little, because it has some salts dissolved in it. Melting frees ions too. In 1807 Humphry Davy melted a white solid called potash and passed electricity through it. Shining drops of a new metal appeared. At the minus wire, K+ + e− → K. The equation shows plus potassium ions taking electrons and becoming potassium metal. A substance that carries electricity through its moving ions is called an electrolyte. Your nerves and muscles work by moving sodium and potassium ions through water.",
+   "description": "Electricity passes through a material only if it has charged particles that are free to move. In a metal these are electrons, and in salt water they are ions. In Dry Salt, Wet Salt, the steel spoon carried electricity and the candle did not. Dry salt did not carry it. Wet salt did. Dry salt is full of charged ions, but each one is held in place by its neighbours. Charges that cannot move cannot carry electricity. Water pulls the ions out of the lattice. In symbols, NaCl → Na+ + Cl−, which shows salt splitting into ions. Now they can drift through the water. The plus sodium ions drift towards the minus wire. The minus chloride ions drift towards the plus wire. That moving charge is the current. Sugar dissolves as whole molecules with no charge: C12H22O11 (solid) → C12H22O11 (in water), which shows no ions form. So sugar water carries hardly any electricity. Pure water carries hardly any either. Tap water carries a little, because it always has some salts dissolved in it. Melting frees ions too. In 1807 Humphry Davy melted a white solid called potash and passed electricity through it. Shining drops of a new metal, potassium, appeared. At the minus wire, K+ + e− → K, which shows plus potassium ions taking electrons and becoming potassium metal. A substance that carries electricity through its moving ions is called an electrolyte. Your nerves and muscles work by moving sodium and potassium ions through water.",
    "examples": [
     "Salt water carries electricity, and dry salt does not.",
     "ORS puts back the electrolytes that a sick child loses.",
@@ -205,7 +205,7 @@
    "concept": "Which bond is it? The kinds of atoms, and four tests",
    "status": "defined",
    "definition": "The kinds of atoms in a substance tell you which bond to expect. Tests then check it.",
-   "description": "Start with the kinds of atoms. A metal with a non-metal usually makes ionic bonds: 2 Na + F2 → 2 NaF. Non-metals alone make covalent bonds: C + O2 → CO2. Metals alone make metallic bonds. The two equations show sodium fluoride as ions, and carbon dioxide as molecules. Then test. An ionic solid is brittle, and it does not melt on a kitchen flame. It often dissolves in water, and then the water carries electricity. A solid made of covalent molecules is soft or brittle, and it melts easily. It does not carry electricity, dry or dissolved. A metal bends or flattens, and it carries electricity as a dry solid. No single test is enough. Sugar is brittle like salt, and it dissolves like salt. Only the electricity test tells them apart. There are exceptions. Pencil lead is graphite, which is covalent, yet it carries electricity, because each carbon atom has one electron free to move. The acids in lemon juice and vinegar are covalent molecules. In water, some of them split into ions, so they carry some electricity: CH3COOH + H2O ⇌ CH3COO− + H3O+. The two-way arrow shows that only some molecules split, and the rest stay whole.",
+   "description": "The kinds of atoms in a substance tell you which bond to expect, and tests then check it. Start with the atoms. Metal atoms with non-metal atoms usually make ionic bonds. For example, 2 Na + F2 → 2 NaF. Non-metal atoms alone make covalent bonds. For example, C + O2 → CO2. The two equations show sodium fluoride as ions and carbon dioxide as molecules. Metal atoms alone make metallic bonds. Then test. An ionic solid is brittle, and it does not melt on a kitchen flame. It often dissolves in water, and then the water carries electricity. A solid made of covalent molecules is soft or brittle, and it melts easily. It does not carry electricity, dry or dissolved. A metal bends or flattens, and it carries electricity as a dry solid. No single test is enough. Sugar is brittle like salt, and it dissolves like salt. Only the electricity test tells them apart. There are exceptions. Pencil lead is graphite, which is covalent, yet it carries electricity. Each carbon atom in graphite has one electron that is free to move. Lemon juice and vinegar are made of covalent molecules. In water some of these molecules split into ions, so they carry some electricity. CH3COOH + H2O ⇌ CH3COO− + H3O+ shows vinegar: the two-way arrow means only some molecules split and the rest stay whole.",
    "examples": [
     "Sodium fluoride is a metal with a non-metal, so it is ionic.",
     "Carbon dioxide is two non-metals, so it is covalent.",
@@ -218,7 +218,7 @@
    "concept": "Why water dissolves salt but not wax",
    "status": "defined",
    "definition": "The electrons in a water molecule are not shared equally. This gives each water molecule a slightly minus end and a slightly plus end, which attract ions.",
-   "description": "Water dissolves salt because each water molecule has a slightly minus end and a slightly plus end. In a water molecule, the oxygen atom pulls the shared electrons harder than the hydrogen atoms do. So the oxygen end is slightly minus, and the hydrogen ends are slightly plus. When salt meets water, the oxygen ends turn towards the plus sodium ions, and the hydrogen ends turn towards the minus chloride ions. Many water molecules together pull on an ion harder than the lattice does. The ion comes away with a coat of water molecules: NaCl (solid) → Na+ (in water) + Cl− (in water). Wax molecules share their electrons almost equally, so they have no charged ends. Water molecules attract each other far more than they attract wax. So wax stays out of the water. In Three Solids, Three Tests, the salt dissolved and the wax floated unchanged.",
+   "description": "The electrons in a water molecule are not shared equally, so each water molecule has a slightly minus end and a slightly plus end, which attract ions. In a water molecule, the oxygen atom attracts the shared electrons more strongly than the hydrogen atoms do. So the electrons spend more time near the oxygen. The oxygen end of the molecule is slightly minus. The hydrogen ends are slightly plus. When salt meets water, the oxygen ends turn towards the plus sodium ions. The hydrogen ends turn towards the minus chloride ions. Many water molecules together attract an ion more strongly than the lattice holds it. The ion comes away with a coat of water molecules around it. In symbols, NaCl (solid) → Na+ (in water) + Cl− (in water), which shows the ions coming apart. Wax molecules share their electrons almost equally, so they have no charged ends. Water molecules attract each other far more than they attract wax. So wax stays out of the water. In Three Solids, Three Tests, the salt dissolved and the wax floated unchanged.",
    "examples": [
     "Salt and sugar dissolve in water.",
     "Oil, ghee and wax do not dissolve in water.",
@@ -231,7 +231,7 @@
    "concept": "Most real bonds are a mixture",
    "status": "defined",
    "definition": "Ionic, covalent and metallic are three pure types. Most real bonds lie somewhere between them.",
-   "description": "Most real bonds sit somewhere between the pure types. In 1932 the American chemist Linus Pauling gave each element a number that says how strongly its atoms attract shared electrons. If two atoms have the same number, they share equally. That is a pure covalent bond, as in oxygen gas: O + O → O2. If the numbers differ a little, the sharing is unequal, as in water: 2 H + O → H2O. If they differ a lot, one atom takes the electron almost fully, as in salt: Na + Cl → Na+ + Cl−. So there is no sharp line between sharing and giving. Even in salt, the electron is not given completely. Later chemists drew a triangle with the three pure types at its corners. Salt sits near the ionic corner, and copper near the metallic corner. Most substances sit somewhere inside the triangle.",
+   "description": "Ionic, covalent and metallic are three pure types, and most real bonds lie somewhere between them. In 1932 the American chemist Linus Pauling gave each element a number. The number says how strongly its atoms attract shared electrons. If two atoms have the same number, they share equally. That is a pure covalent bond, as in oxygen gas. O + O → O2 shows two atoms sharing equally. If the numbers differ a little, the sharing is unequal, as in water. 2 H + O → H2O shows the oxygen pulling harder. If they differ a lot, one atom takes the electron almost fully, as in salt. Na + Cl → Na+ + Cl− shows the electron moving almost fully across. So there is no sharp line between sharing and giving. Even in salt, the electron is not given completely. Later chemists drew a triangle with the three pure types at its corners. Salt sits near the ionic corner, and copper near the metallic corner. Most substances sit somewhere inside the triangle.",
    "examples": [
     "In oxygen gas, the two atoms share their electrons equally.",
     "In water, the oxygen atom pulls the shared electrons harder than the hydrogen atoms do.",
@@ -244,7 +244,7 @@
    "concept": "Bonds can change under pressure: hydrogen inside Jupiter",
    "status": "idea",
    "definition": "Hydrogen on Earth is a gas of covalent molecules. Scientists think that deep inside Jupiter, it is squeezed into a liquid metal.",
-   "description": "The kind of bond is not fixed for ever by the kind of atom. It also depends on how hard the atoms are pressed together. Hydrogen on Earth is a gas of two-atom molecules. In 1935 Eugene Wigner and Hillard Huntington worked out that under great pressure hydrogen should become a metal. The atoms would be pushed so close that all of them would share their electrons. In 1996 a team in California squeezed liquid hydrogen with a shock for a tiny moment. It carried electricity like a metal. Deep inside Jupiter the pressure is millions of times greater than our air pressure. Scientists think most of Jupiter's hydrogen is a liquid metal. Currents in it would explain Jupiter's very strong magnetism. Nobody has been there to check. In 2017 two scientists at Harvard reported solid metallic hydrogen made in a laboratory. Other teams doubt the result, and it has not been confirmed.",
+   "description": "Hydrogen on Earth is a gas of two-atom molecules, but scientists think that deep inside Jupiter it is squeezed into a liquid metal. The kind of bond is not fixed for ever by the kind of atom. It also depends on how hard the atoms are pressed together. In 1935 Eugene Wigner and Hillard Huntington worked out that hydrogen should become a metal under great pressure. The atoms would be pushed so close that their electrons would be shared by all. In 1996 a team in California squeezed liquid hydrogen with a shock for a tiny moment. It carried electricity like a metal. Deep inside Jupiter the pressure is millions of times greater than our air pressure. Scientists think most of Jupiter's hydrogen is a liquid metal. Currents in it would explain Jupiter's very strong magnetism. Nobody has been there to check. In 2017 two scientists at Harvard reported solid metallic hydrogen made in a laboratory. Other teams doubt the result, and it has not been confirmed.",
    "examples": [
     "Hydrogen gas in a balloon is made of molecules of two atoms.",
     "Jupiter has the strongest magnetism of any planet in our Sun's family.",
@@ -257,7 +257,7 @@
    "concept": "Is a bond a thing?",
    "status": "debated",
    "definition": "Chemists draw a bond as a line between two atoms. They disagree about whether that line stands for a real object.",
-   "description": "Chemists draw a bond as a line between two atoms, and they disagree about whether that line is a real thing. Nobody has ever picked up a bond. What exists for certain is the nuclei and the electrons. A bond is the place where electrons gather between two nuclei, which makes the atoms steadier together than apart. People argue about whether that place should be called a thing.",
+   "description": "Chemists draw a bond as a line between two atoms, and they disagree about whether that line stands for a real object. Nobody has ever picked up a bond. What exists for certain is the nuclei and the electrons. A bond is the place where electrons gather between two nuclei, and this makes the atoms steadier together than apart. People argue about whether that place should be called a thing.",
    "examples": [
     "A chemist draws a water molecule as an H, a line, an O, another line, and a second H. Each line stands for one bond.",
     "In 2009 a microscope picture of a molecule showed bright lines where chemists draw bonds."
@@ -2719,10 +2719,18 @@
    "mins": 5,
    "why": "You will see worked examples that guess the bond type from the two atoms.",
    "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Molecules, crystals, and diatomic elements | Middle school chemistry | Khan Academy",
+   "channel": "Khan Academy",
+   "youtube": "thXilnp5UNQ",
+   "mins": 6,
+   "why": "Atoms join into molecules.",
+   "check": "Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it."
   }
  ],
  "applications": [
-  "A tank-full alarm has two metal probes near the top of a water tank. When the water reaches them, its ions carry a small current and a buzzer sounds.",
+  "A tank-full alarm has two metal probes near the top of a water tank. When the water reaches them, the ions in the water carry a small current and a buzzer sounds.",
   "Electricity companies near the sea wash salt off the insulators on their power lines. Damp salt would let electricity leak across them.",
   "A phone battery works by moving lithium ions through a liquid from one side to the other. The electrons go round through the phone. At one side, Li → Li+ + e−: the lithium atom gives up an electron, which goes round the phone while the ion goes through the liquid.",
   "ORS holds sodium and potassium salts. In water they split into ions, which the body needs for nerves and muscles to work: NaCl → Na+ + Cl− and KCl → K+ + Cl−. The equations show each salt coming apart into its ions.",

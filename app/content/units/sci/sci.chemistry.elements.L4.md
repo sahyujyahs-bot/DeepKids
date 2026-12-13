@@ -1,7 +1,7 @@
 # Elements: the 118 kinds of atom, metals and non-metals, and the elements in your body
 `sci.chemistry.elements.L4`
 
-**Summary.** Your body is made of just a few kinds of atom, out of 118 known. Which ones? In this lesson you will fill a hundred square with the elements you are made of, test kitchen things for carbon, and test which metal tests pencil lead passes.
+**Summary.** Your body is made of just a few kinds of atom, out of 118 known. Which ones?
 
 **Intro.** *Sugar is white. Salt is white. A grown-up heats a pinch of each on a tawa, and one of them turns black. Which one, and where did the black come from?* The black is an element called carbon. It was inside the sugar before the heating, joined with two other elements. There is carbon in rice, in cotton, in paper and in you. In this lesson you find out which kitchen things hold carbon. You colour the elements of your own body on a hundred square. You number all 118 elements on a grid and see how many are metals. You also put pencil lead through three tests for a metal.
 
@@ -18,28 +18,28 @@
 ## Terms
 - **Atom**: A tiny particle that everything is made of. Atoms are far too small to see. *e.g.* A grain of sugar holds more atoms than there are grains of sand on a beach.
 - **Element**: A substance made of only one kind of atom. *e.g.* Pure gold has only gold atoms. Oxygen gas has only oxygen atoms.
-- **Compound**: A substance made of two or more elements joined together. *e.g.* Water is hydrogen joined with oxygen. Sugar is carbon, hydrogen and oxygen joined together.
+- **Compound**: A substance made of two or more elements joined together, such as water or salt. *e.g.* Water is hydrogen joined with oxygen: 2 H2 + O2 → 2 H2O. Sugar is carbon, hydrogen and oxygen joined together.
 - **Atomic number**: The number that each element has, from 1 to 118. It counts the protons, which are particles in the centre of the atom. *e.g.* Hydrogen is number 1. Carbon is number 6. Gold is number 79.
 - **Symbol**: The one or two letters that scientists everywhere use for an element. *e.g.* O is oxygen, C is carbon, and Na is sodium.
 - **Metal**: An element that is usually shiny, bends without breaking, and carries heat and electricity well. *e.g.* Iron, copper, aluminium, gold and silver are metals.
-- **Non-metal**: An element that lacks most of the properties of metals. Many non-metals are gases, and the solid ones are usually brittle. *e.g.* Oxygen, nitrogen, carbon and sulfur are non-metals.
+- **Non-metal**: An element that lacks most of the properties of metals. Many non-metals are gases, and the solid ones are usually brittle. *e.g.* Oxygen, nitrogen, carbon and sulfur are non-metals. Charcoal burns in oxygen: C + O2 → CO2.
 - **Metalloid**: An element with some properties of a metal and some of a non-metal. *e.g.* Silicon is shiny like a metal but breaks like glass. It is used in the chips inside phones.
 - **Lustre**: The shine of a clean metal surface. *e.g.* A steel plate shines again when you scrub it.
 - **Malleable**: Able to be beaten or pressed into a new shape without breaking. *e.g.* Silver is beaten into the thin leaf, called varak, that covers some sweets.
-- **Brittle**: Breaking or crumbling when it is hit or bent. *e.g.* Pencil lead and charcoal are brittle. They snap and do not bend.
+- **Brittle**: Breaking or crumbling when it is hit or bent, such as glass or chalk. *e.g.* Pencil lead and charcoal are brittle. They snap and do not bend.
 - **Conductor**: A material that lets heat or electricity pass through it easily. *e.g.* Copper is a good conductor, so electric wires are made of copper.
-- **Carbon**: A non-metal element, number 6. Every living thing is built around carbon atoms. *e.g.* Charcoal, pencil lead and diamond are carbon. The black on burnt toast is mostly carbon.
-- **Trace element**: An element that the body needs in a very small amount. *e.g.* Your body holds only a few grams of iron, but your blood needs it to carry oxygen.
+- **Carbon**: A non-metal element, number 6. Every living thing is built around carbon atoms. *e.g.* Charcoal, pencil lead and diamond are carbon. The black on burnt toast is mostly carbon. Burning charcoal makes carbon dioxide: C + O2 → CO2.
+- **Trace element**: An element that the body needs in a very small amount, such as iron or iodine. *e.g.* Your body holds only a few grams of iron, but your blood needs it to carry oxygen.
 
 ## Explanations
 ### An element is one kind of atom · *defined*
 **Definition:** An element is a substance made of only one kind of atom. It cannot be broken down into anything simpler by heating or by mixing.
 
-Everything is made of atoms, which are particles far too small to see. There are different kinds of atom. A substance with only one kind is called an element. Gold is an element, because every atom in pure gold is a gold atom. Water is a compound, because it is hydrogen atoms joined with oxygen atoms. Sugar is a compound of carbon, hydrogen and oxygen. A compound can look nothing like the elements in it. Sugar is white and sweet. The carbon in it is black, and the hydrogen and oxygen are gases with no colour. Most things around you are compounds or mixtures. Only a few things at home are nearly pure elements.
+Everything is made of atoms, which are particles far too small to see. There are different kinds of atom. A substance with only one kind is called an element. An element cannot be broken down into anything simpler by heating or by mixing. Gold is an element, because every atom in pure gold is a gold atom. Water is a compound, because it is hydrogen atoms joined with oxygen atoms. Sugar is a compound of carbon, hydrogen and oxygen. An equation shows the joining: 2 H2 + O2 → 2 H2O. Two molecules of hydrogen and one of oxygen make two molecules of water. A compound can look nothing like the elements in it. Sugar is white and sweet. The carbon in it is black, and the hydrogen and oxygen are gases with no colour. Most things around you are compounds or mixtures. Only a few things at home are nearly pure elements.
 - e.g. The aluminium in kitchen foil is an element.
 - e.g. The copper inside an electric wire is an element.
-- e.g. Salt is a compound of two elements, sodium and chlorine.
-### There are 118 elements, numbered 1 to 118 · *defined*
+- e.g. Salt is a compound of two elements: 2 Na + Cl2 → 2 NaCl. Sodium, a soft metal, joins chlorine, a poisonous gas, and makes the white salt you eat.
+### 118 elements, numbered · *defined*
 **Definition:** Scientists know 118 elements. Each has an atomic number from 1 to 118, which counts the protons in the centre of its atom.
 
 The centre of an atom holds particles called protons. Hydrogen has 1 proton, so it is element number 1. Carbon has 6, and oxygen has 8. An atom with 79 protons is always gold. There is no element with 6 and a half protons, so there are no gaps in the list. About 90 of the 118 elements are found in nature on the Earth. People made the rest in laboratories, by smashing lighter atoms together. Many of those last less than one second before they break apart. The newest four were named in 2016. Number 118 is oganesson, and only a few atoms of it have ever been made. Nobody knows yet whether more elements can be made.
@@ -49,7 +49,7 @@ The centre of an atom holds particles called protons. Hydrogen has 1 proton, so 
 ### Every element has a symbol · *defined*
 **Definition:** A symbol is one or two letters that stand for an element. The first letter is a capital and the second is small.
 
-People speak thousands of languages, but all scientists use the same symbols. Many symbols are the first letters of the English name. H is hydrogen, C is carbon, and Ca is calcium. Some come from the old Latin name. Sodium is Na, from natrium. Potassium is K, from kalium. Iron is Fe, from ferrum. Gold is Au, from aurum, and silver is Ag, from argentum. The symbols let a chemist in Chennai read the work of a chemist in Japan. You can find symbols on labels at home. A packet of fertiliser marked NPK holds nitrogen, phosphorus and potassium.
+A symbol is one or two letters that stand for an element, with a capital first and a small second. People speak thousands of languages, but all scientists use the same symbols. Many symbols are the first letters of the English name. H is hydrogen, C is carbon, and Ca is calcium. Some come from the old Latin name. Sodium is Na, from natrium. Potassium is K, from kalium. Iron is Fe, from ferrum. Gold is Au, from aurum, and silver is Ag, from argentum. The symbols let a chemist in Chennai read the work of a chemist in Japan. You can find symbols on labels at home. A packet of fertiliser marked NPK holds nitrogen, phosphorus and potassium. Symbols also make equations short. Salt is NaCl, one sodium atom with one chlorine atom, and water is H2O. The small number says how many atoms of that element are joined.
 - e.g. O is oxygen and N is nitrogen.
 - e.g. Fe is iron. The word 'ferrous' on iron tablets comes from ferrum, the Latin name for iron.
 - e.g. Hg is mercury, from a Latin name that means liquid silver.
@@ -60,45 +60,46 @@ Metals behave alike because of their atoms. In a metal, some electrons are free 
 - e.g. One gram of gold can be beaten into a sheet nearly one square metre in size.
 - e.g. Temple bells and ghungroos are made of metal because metal rings.
 - e.g. Aluminium is rolled into foil thinner than a hair.
+- e.g. Sodium reacts fiercely with water: 2 Na + 2 H2O → 2 NaOH + H2. The metal and water make sodium hydroxide and hydrogen gas. Never try this at home.
 ### Non-metals · *defined*
 **Definition:** Non-metals are the elements that lack most of the properties of metals. Only 17 of the elements are non-metals.
 
-Eleven non-metals are gases at room temperature. Oxygen and nitrogen make up almost all of the air. Helium, neon and argon are gases too. One non-metal, bromine, is a liquid. The rest, such as carbon, sulfur, phosphorus and iodine, are solids. A solid non-metal is usually brittle, which means it snaps or crumbles when you hit it. Most non-metals are poor conductors of heat and electricity. They do not ring. There are few non-metals, but they matter a great deal. The air, the water and almost all of every living body are made of non-metals.
+Non-metals are the elements that lack most of the properties of metals. Only 17 of the elements are non-metals. Eleven non-metals are gases at room temperature. Oxygen and nitrogen make up almost all of the air. Helium, neon and argon are gases too. One non-metal, bromine, is a liquid. The rest, such as carbon, sulfur, phosphorus and iodine, are solids. A solid non-metal is usually brittle, which means it snaps or crumbles when you hit it. Most non-metals are poor conductors of heat and electricity. They do not ring. There are few non-metals, but they matter a great deal. The air, the water and almost all of every living body are made of non-metals. Many burn in oxygen. Charcoal is carbon: C + O2 → CO2. One carbon atom and one oxygen molecule make one molecule of carbon dioxide gas.
 - e.g. Air is about 78 parts nitrogen and 21 parts oxygen in every 100.
 - e.g. The brown striking strip on the side of a matchbox holds phosphorus.
 - e.g. The gas inside many light bulbs and tube lights is argon.
-### Where is the line between metals and non-metals? · *debated*
+### Between metal and non-metal · *debated*
 Some elements do not sit clearly on one side. Six elements, such as silicon, are called metalloids. Silicon shines like a metal but shatters like glass, and it carries a little electricity. Carbon is a non-metal, yet one form of it behaves partly like a metal. Pencil lead is graphite, a form of carbon. Graphite is shiny and carries electricity, but it snaps when you bend it. Diamond is also pure carbon, and it carries no electricity at all. The atoms are the same, and only their arrangement differs. Hydrogen is a non-metal gas on the Earth. Deep inside the planet Jupiter it is squeezed so hard that it behaves as a liquid metal.
 - e.g. Graphite carries electricity, and diamond does not. Both are carbon.
-- e.g. Silicon is used in computer chips because it carries electricity only a little.
+- e.g. Silicon is used in computer chips because it carries electricity only a little. It is made from sand: SiO2 + 2 C → Si + 2 CO. Carbon takes the oxygen away from the sand in a very hot furnace, and silicon is left.
 - e.g. Tin is a metal, but in great cold it slowly crumbles to a grey powder.
 - **Most chemists:** Sort each element by how it behaves in an ordinary room. Then carbon is a non-metal and iron is a metal. A few elements in between are called metalloids.
 - **Many physicists:** A substance is a metal whenever some of its electrons are free to move. That depends on how the atoms are arranged and how hard they are squeezed. So 'metal' describes a state that an element is in.
-### The elements in your body, by weight · *defined*
+### Elements in your body by weight · *defined*
 **Definition:** In every 100 parts of a human body's weight, about 65 are oxygen, 18 carbon, 10 hydrogen and 3 nitrogen.
 
-Six elements make up 99 parts in every 100 of your weight. They are oxygen, carbon, hydrogen, nitrogen, calcium and phosphorus. Oxygen comes first because more than half of your body is water. Most of the weight of water is oxygen. Carbon is the frame of fat, protein and sugar. Nitrogen is in every protein. Calcium and phosphorus make your bones and teeth hard. The last 1 part holds about 20 more elements. Sodium and potassium help nerves carry signals. Iron in the blood carries oxygen. Iodine is needed by a gland in the neck, which is why salt is iodised. Almost none of these elements are loose in your body. They are joined into compounds such as water, protein and bone.
+In every 100 parts of a human body's weight, about 65 are oxygen, 18 carbon, 10 hydrogen and 3 nitrogen. Six elements make up 99 parts in every 100 of your weight. They are oxygen, carbon, hydrogen, nitrogen, calcium and phosphorus. Oxygen comes first because more than half of your body is water. Most of the weight of water is oxygen. Carbon is the frame of fat, protein and sugar. Nitrogen is in every protein. Calcium and phosphorus make your bones and teeth hard. The last 1 part holds about 20 more elements. Sodium and potassium help nerves carry signals. Iron in the blood carries oxygen. Iodine is needed by a gland in the neck, which is why salt is iodised. Almost none of these elements are loose in your body. They are joined into compounds such as water, protein and bone.
 - e.g. A child of 30 kilograms holds about 19 and a half kilograms of oxygen.
 - e.g. A grown-up holds about 1 kilogram of calcium, nearly all of it in bones and teeth.
 - e.g. A grown-up holds only 3 to 4 grams of iron, about the weight of a small nail.
 ### Weighing atoms or counting atoms · *defined*
 **Definition:** If you count the atoms in a body one by one, hydrogen comes first. About 62 of every 100 atoms in you are hydrogen.
 
-Atoms of different elements have different weights. An oxygen atom weighs about 16 times as much as a hydrogen atom. A carbon atom weighs about 12 times as much. Water is two hydrogen atoms joined to one oxygen atom. So two of every three atoms in water are hydrogen. But the one oxygen atom holds eight ninths of the weight. Your body is the same. Count the atoms, and about 62 in every 100 are hydrogen, 24 are oxygen and 12 are carbon. Weigh them, and oxygen is 65 parts in every 100. Both counts are correct. They answer two different questions: which atoms are most common, and which atoms carry most weight.
+Atoms of different elements have different weights. An oxygen atom weighs about 16 times as much as a hydrogen atom. A carbon atom weighs about 12 times as much. Water is two hydrogen atoms joined to one oxygen atom. So two of every three atoms in water are hydrogen. The equation is 2 H2 + O2 → 2 H2O, and each water molecule has two hydrogen atoms and one oxygen atom. But the one oxygen atom holds eight ninths of the weight. Your body is the same. Count the atoms, and about 62 in every 100 are hydrogen, 24 are oxygen and 12 are carbon. Weigh them, and oxygen is 65 parts in every 100. Both counts are correct. They answer two different questions: which atoms are most common, and which atoms carry most weight.
 - e.g. In water, hydrogen makes up 2 of every 3 atoms. Yet hydrogen is only 1 ninth of the weight of the water.
 - e.g. In your body, 62 of every 100 atoms are hydrogen. Yet hydrogen is only 10 parts in every 100 of your weight.
 - e.g. Think of a lorry and three cycles on a road. There are more cycles than lorries, so the cycles win if you count. The lorry weighs far more than the three cycles together, so the lorry wins if you weigh.
-### Carbon, the element living things are built around · *defined*
+### Carbon, the element of life · *defined*
 **Definition:** Every living thing is made of compounds built around chains and rings of carbon atoms.
 
-A carbon atom can join to four other atoms at once, and carbon atoms join easily to each other. So carbon makes long chains and rings. Sugar, fat, protein, wood, cotton and paper are all carbon chains with hydrogen and oxygen attached. Strong heat breaks these compounds. The hydrogen and oxygen leave as water vapour and other gases. Much of the carbon stays behind as a black solid. That is why sugar, rice, bread and cotton all turn black on a hot tawa. Salt holds no carbon, so it stays white. A few things hold carbon that does not show as black. Chalk and cooking soda hold carbon joined tightly to oxygen, and they stay white when heated.
+Every living thing is made of compounds built around chains and rings of carbon atoms. A carbon atom can join to four other atoms at once, and carbon atoms join easily to each other. So carbon makes long chains and rings. Sugar, fat, protein, wood, cotton and paper are all carbon chains with hydrogen and oxygen attached. Strong heat breaks these compounds. Sugar loses its water: C12H22O11 → 12 C + 11 H2O. A real tawa also makes smoke and other gases, but this shows where the black comes from. The hydrogen and oxygen leave as water vapour and other gases. Much of the carbon stays behind as a black solid. That is why sugar, rice, bread and cotton all turn black on a hot tawa. Salt holds no carbon, so it stays white. A few things hold carbon that does not show as black. Chalk and cooking soda hold carbon joined tightly to oxygen, and they stay white when heated. Chalk breaks only far above tawa heat: CaCO3 → CaO + CO2. Cooking soda breaks more easily: 2 NaHCO3 → Na2CO3 + H2O + CO2. Both leave a white powder. In your body, the same kind of sugar burns slowly with oxygen: C6H12O6 + 6 O2 → 6 CO2 + 6 H2O.
 - e.g. A burnt dosa edge is black because the carbon of the batter is left behind.
 - e.g. Charcoal is wood that was heated with very little air, so mostly carbon remains.
 - e.g. Salt and a steel pin on the same hot tawa do not turn black.
 ### Where the elements were made · *defined*
 **Definition:** Hydrogen was made soon after the universe began. Almost all other elements were made later inside stars or when stars exploded or collided.
 
-The universe began about 13.8 billion years ago. In its first few minutes it made hydrogen, helium and a tiny amount of lithium. Stars formed later from this gas. Deep inside a star, hydrogen atoms are pressed together to make helium, and this gives out the star's light. Older stars press helium into carbon and oxygen. Very large stars build elements up to iron and then explode. The explosion scatters these elements into space. Elements heavier than iron, such as gold, are made in such explosions and when two dead stars collide. The Sun, the Earth and your body formed from this scattered matter. Margaret Burbidge and three other scientists worked this out in 1957. Today hydrogen and helium are still about 98 parts in every 100 of the ordinary matter in the universe.
+The universe began about 13.8 billion years ago. In its first few minutes it made hydrogen, helium and a tiny amount of lithium. Stars formed later from this gas. Deep inside a star, hydrogen atoms are pressed together to make helium, and this gives out the star's light: 4 ¹H → ⁴He + 2 e⁺ + 2 ν + energy. Four hydrogen nuclei make one helium nucleus. The e⁺ and ν are tiny particles that fly away. Older stars press helium into carbon and oxygen: 3 ⁴He → ¹²C, then ¹²C + ⁴He → ¹⁶O. Very large stars build elements up to iron and then explode. The explosion scatters these elements into space. Elements heavier than iron, such as gold, are made in such explosions and when two dead stars collide. The Sun, the Earth and your body formed from this scattered matter. Margaret Burbidge and three other scientists worked this out in 1957. Today hydrogen and helium are still about 98 parts in every 100 of the ordinary matter in the universe.
 - e.g. Every hydrogen atom in your body is about 13.8 billion years old.
 - e.g. The calcium in your teeth was made inside large stars.
 - e.g. In 2017 astronomers watched two dead stars collide and saw the light of freshly made heavy elements.
@@ -328,7 +329,7 @@ The baby slept through everything, growing.
   *Parent does:* Open a window. Heat the tawa on a medium flame for 10 minutes. Your child watches from an arm's length and says what changes. Then switch off the flame.  
   *Parent says:* Stay where you are and tell me what you see. Which heap changed first? What is the salt doing?  
   *Child mode:* Stand back and watch. Say what changes.
-  - Note: Sugar melts in a minute or two, bubbles, turns brown and then black. Bread, paper and thread darken next. Press the thread and paper flat with a spoon if they curl. Rice and dal are slowest and may only reach dark brown. If so, heat them for 5 minutes more. Salt may crackle.
+  - Note: Sugar melts in a minute or two, bubbles, turns brown and then black. It is losing water, as in C12H22O11 → 12 C + 11 H2O. Bread, paper and thread darken next. Press the thread and paper flat with a spoon if they curl. Rice and dal are slowest and may only reach dark brown. If so, heat them for 5 minutes more. Salt may crackle.
 - **s4 (5 min) · grown-up needed**  
   *Parent does:* Wait 10 minutes for the foil to cool. Then your child fills in the table. They rub a black crumb of sugar or bread on white paper.  
   *Parent says:* Now it is cool. Look at each heap and write what it looks like. Then rub a black crumb on the white paper. What does the mark remind you of?  
@@ -341,7 +342,7 @@ The baby slept through everything, growing.
   *Child mode:* Tell what you guessed, what you saw, and why.
   - Ask: What do all the things that turned black have in common? (good: They all came from plants.; They all came from living things.; They all have carbon in them.)
   - Ask: Sugar is white. Where was the black before the heating? (good: Inside the sugar, joined to other elements.; It was hidden, and the heat left it behind.)
-  - Note: The reason: everything that came from a living thing is made of compounds built around carbon. Heat breaks the compounds. Hydrogen and oxygen leave as water vapour and other gases, and black carbon stays. Salt and steel hold no carbon. Be honest about one limit. Chalk and cooking soda hold carbon joined tightly to oxygen, and they stay white. So black shows carbon, but white does not prove there is none.
+  - Note: The reason: everything that came from a living thing is made of compounds built around carbon. Heat breaks the compounds. In sugar the change looks like this: C12H22O11 → 12 C + 11 H2O. The sugar gives out water vapour and leaves black carbon. Real heating also makes smoke and other gases, but the black is carbon. Salt and steel hold no carbon. Be honest about one limit. Chalk and cooking soda hold carbon joined tightly to oxygen, and they stay white. Chalk, CaCO3, breaks only far above tawa heat: CaCO3 → CaO + CO2. The white powder CaO is left. So black shows carbon, but white does not prove there is none.
   - Think: Your body grew from food like this rice and dal. What would the Black Test show about you?
 ### e2 · Shine, Bend, Ring: which metal tests does pencil lead pass? (25 min)
 - **question:** Pencil lead is carbon, a non-metal. If it goes through three tests for a metal, how many will it pass? How many will a burnt matchstick pass, which is also carbon?
@@ -524,7 +525,7 @@ The baby slept through everything, growing.
 7. (order) Put these body elements in order, from the most weight to the least.  
    **Answer:** ['Oxygen', 'Carbon', 'Hydrogen', 'Nitrogen']. *Why:* In every 100 parts of weight, oxygen is 65, carbon is 18, hydrogen is 10 and nitrogen is 3.
 8. (write) Sugar turns black on a hot tawa. Salt stays white. Explain why in two sentences.  
-   **Answer:** Sugar is a compound that holds carbon. Heat drives off the hydrogen and oxygen as water vapour, and black carbon is left. Salt holds no carbon, so nothing black is left.. *Why:* A strong answer says the carbon was inside the sugar before the heating. It also says that salt has no carbon.
+   **Answer:** Sugar is a compound that holds carbon. Heat drives off the hydrogen and oxygen as water vapour, and black carbon is left: C12H22O11 → 12 C + 11 H2O. Salt, NaCl, holds no carbon, so nothing black is left.. *Why:* A strong answer says the carbon was inside the sugar before the heating. It also says that salt has no carbon.
 9. (odd) Three of these are properties of most metals. Which is the odd one out?  
    Options: Shines when clean / Rings when struck / Bends without breaking / Crumbles when hit  
    **Answer:** 3. *Why:* Metals shine, ring and bend. Crumbling when hit is being brittle, which is a property of solid non-metals such as charcoal.
@@ -545,7 +546,7 @@ The baby slept through everything, growing.
    Options: One test is not enough to decide / Pencil lead is a metal / The bend test was done wrongly / Shine is not a real property  
    **Answer:** One test is not enough to decide. *Why:* Pencil lead passes one metal test and fails others. Chemists sort an element by all its properties together.
 2. (write) Chalk stays white on a hot tawa. Does that prove chalk holds no carbon? Explain.  
-   **Answer:** No. The Black Test shows carbon only when heat leaves it behind as a black solid. Chalk holds carbon joined tightly to oxygen, and a tawa is not hot enough to break that.. *Why:* A strong answer sees the limit of the test. Black shows that carbon is there. White does not show that carbon is absent.
+   **Answer:** No. The Black Test shows carbon only when heat leaves it behind as a black solid. Chalk, CaCO3, holds carbon joined tightly to oxygen, and a tawa is not hot enough to break that. Only far greater heat does it: CaCO3 → CaO + CO2.. *Why:* A strong answer sees the limit of the test. Black shows that carbon is there. White does not show that carbon is absent.
 3. (sort) Sort these elements by their state at room temperature.  
    **Answer:** iron → Solid; carbon → Solid; mercury → Liquid; bromine → Liquid; oxygen → Gas; helium → Gas. *Why:* Most elements are solids. Only mercury and bromine are liquids. Eleven elements, such as oxygen and helium, are gases.
 4. (match) Match each element to its job in your body.  
@@ -553,7 +554,7 @@ The baby slept through everything, growing.
 5. (truefalse) By number of atoms, hydrogen is the most common element in your body.  
    **Answer:** True. *Why:* True. About 62 of every 100 atoms in you are hydrogen. Hydrogen atoms are so light that they are only 10 parts in 100 of your weight.
 6. (count) One particle of water has 2 hydrogen atoms. How many hydrogen atoms are in 5 particles of water?  
-   **Answer:** 10. *Why:* 2 hydrogen atoms in each particle, times 5 particles, is 10 hydrogen atoms. There are also 5 oxygen atoms.
+   **Answer:** 10. *Why:* 2 hydrogen atoms in each particle, times 5 particles, is 10 hydrogen atoms. There are also 5 oxygen atoms. The equation for making water is 2 H2 + O2 → 2 H2O.
 7. (fill) Fe is the symbol for ____.  
    **Answer:** ['iron']. *Why:* Fe comes from ferrum, the Latin name for iron.
 8. (order) Put these elements in order of atomic number, smallest first.  
@@ -562,7 +563,7 @@ The baby slept through everything, growing.
    **Answer:** Any view with a reason. Chemists call carbon a non-metal because of all its properties together. The physicist's view explains why graphite still shines and carries electricity.. *Why:* A strong answer uses at least one test result. It also sees that the answer depends on what 'metal' is taken to mean.
 10. (mcq) Salt holds the metal sodium. Why does salt not look like a metal?  
    Options: Its sodium is joined to chlorine / Its sodium has been used up / Sodium is not a real metal / Salt grains are too small  
-   **Answer:** Its sodium is joined to chlorine. *Why:* In a compound the atoms are joined, and the compound has its own properties. The sodium is still there, and it can be taken out again.
+   **Answer:** Its sodium is joined to chlorine. *Why:* In a compound the atoms are joined, and the compound has its own properties. The sodium is still there, and it can be taken out again. Salt is made like this: 2 Na + Cl2 → 2 NaCl.
 11. (draw) Draw a strip of 10 squares to stand for the first 108 elements. Colour the share that are metals.  
    **Answer:** About 8 of the 10 squares are coloured. 85 of the first 108 elements are metals, which is close to 8 in every 10.. *Why:* A strong drawing colours 8 squares and says how the number was reached.
 12. (odd) Three of these are gases at room temperature. Which is the odd one out?  
@@ -572,7 +573,7 @@ The baby slept through everything, growing.
    **Answer:** A grown-up's body holds only 3 to 4 grams of iron, spread through all the blood. Each iron atom is joined into a compound. That compound is not magnetic the way a piece of iron is.. *Why:* A strong answer gives both reasons: the amount is tiny, and the iron is joined in a compound that behaves differently from iron metal.
 14. (mcq) Where were the carbon atoms in your body first made?  
    Options: Inside the Earth / In green leaves / In the sea / Inside stars  
-   **Answer:** Inside stars. *Why:* Stars build carbon from helium. Leaves take carbon from the air and join it into sugar, but they do not make the atoms.
+   **Answer:** Inside stars. *Why:* Stars build carbon from helium: 3 ⁴He → ¹²C. Leaves take carbon from the air and join it into sugar, but they do not make the atoms.
 15. (label) Label each thing with the element it is mostly made of: kitchen foil, electric wire, pencil lead, a floating balloon.  
    **Answer:** ['Kitchen foil: aluminium', 'Electric wire: copper', 'Pencil lead: carbon', 'A floating balloon: helium inside']. *Why:* Foil and wire are metals. Pencil lead is carbon, a non-metal solid. Helium is a non-metal gas lighter than air.
 ### Thinking like a chemist (challenge, 15 questions)
@@ -611,9 +612,14 @@ The baby slept through everything, growing.
    **Answer:** ['1: H, hydrogen', '6: C, carbon', '8: O, oxygen', '20: Ca, calcium', '26: Fe, iron']. *Why:* All five are in your body. Fe is the only one of these whose symbol comes from a Latin name.
 
 ## Videos
+- **Elements | Middle school chemistry | Khan Academy** (Khan Academy, 5 min) id `PeNjuIQFd9U`: You hear what an element is and see how elements differ from one another. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
+- **Elements and atomic number | Chemistry | Khan Academy** (Khan Academy, 5 min) id `OQi8FwPSu5o`: You see how the number of protons decides which element an atom is. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
+- **Intro to physical properties of metals | Metals and non metals | Chemistry | Khan Academy** (Khan Academy India - English, 5 min) id `AdXN2OTBxG0`: You see the shine, bending and ringing of metals compared with non-metals. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
+- **The periodic table | Atoms, elements, and the periodic table | High school chemistry | Khan Academy** (Khan Academy Organic Chemistry, 9 min) id `t_f8bB1kf6M`: You see how the elements are laid out in a table by their atomic numbers and their behaviour. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read. It is pitched a little above this unit, so a parent may watch first.
 - **Sodium metal is soft and squishy** (NileRed, 4 min) id `bej9ECbaKuw`: To see a metal that is soft, light and quick to lose its shine. It widens the idea of what a metal is. *Check:* Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it.
 - **How Are We Made of Star Stuff? We Asked a NASA Expert** (NASA, 6 min) id `63uNNcCpxHI`: To see where the oxygen, carbon and calcium of the body were made. *Check:* Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it.
-- **Mendeleev's Periodic Table** (SciShow, 4 min) id `-wu0LixSBpk`: The child sees how Mendeleev lined up the elements by weight and by how they behave, and left gaps for ones not yet found, which shows how the table is organised. *Check:* Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it.
+- **Mendeleev's Periodic Table** (SciShow, 4 min) id `-wu0LixSBpk`: You see how Mendeleev lined up the elements by weight and behaviour. He left gaps for ones not yet found. *Check:* Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it.
+- **Introduction to Atoms and Molecules | Middle School Science | Khan Academy** (Khan Academy India - English, 6 min) id `EXCa58rcIKc`: Atoms and what substances are made of. *Check:* Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it.
 
 ## Quiz
 1. (mcq) Which of these is an element?  
@@ -648,7 +654,7 @@ The baby slept through everything, growing.
    **Answer:** Hydrogen. *Why:* About 62 of every 100 atoms in you are hydrogen. Oxygen wins by weight, because each oxygen atom is 16 times as heavy.
 11. (mcq) Bread turns black when it burns. What is the black?  
    Options: Paint from the flame / Dirt from the tawa / Carbon left behind from the bread / Iron from the bread  
-   **Answer:** Carbon left behind from the bread. *Why:* Bread is made of carbon compounds. Heat drives off the other elements and leaves carbon. Salt on the same tawa stays white, so the flame adds no black.
+   **Answer:** Carbon left behind from the bread. *Why:* Bread is made of carbon compounds. Heat drives off the other elements and leaves carbon, as sugar does: C12H22O11 → 12 C + 11 H2O. Salt on the same tawa stays white, so the flame adds no black.
 12. (truefalse) The elements in a living body are different from the elements in rocks and air.  
    **Answer:** False. *Why:* False. Every element in a body is also found in rocks, air or sea. A body differs in how its elements are joined together.
 
@@ -657,8 +663,9 @@ The baby slept through everything, growing.
 - A little iodine is added to salt, because the body needs iodine and many foods hold too little.
 - Doctors measure the sodium, potassium, calcium and iron in a drop of blood to see how a body is working.
 - Recycling centres lift iron and steel out of mixed waste with magnets, and push aluminium out with a spinning magnet.
-- Computer chips are made of the metalloid silicon, because it carries electricity only a little and can be controlled.
+- Computer chips are made of the metalloid silicon, because it carries electricity only a little and can be controlled. Silicon is made from sand: SiO2 + 2 C → Si + 2 CO. Carbon takes the oxygen from the sand, and silicon is left.
 - Astronomers find which elements a star holds by studying the colours missing from its light.
+- Charcoal gives heat for an ironing box by burning with oxygen: C + O2 → CO2. The gas that leaves is carbon dioxide.
 
 ## Spotted around us
 - The letters NPK on a bag of fertiliser at a plant nursery. They stand for nitrogen, phosphorus and potassium.

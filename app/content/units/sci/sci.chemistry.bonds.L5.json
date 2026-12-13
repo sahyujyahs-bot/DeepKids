@@ -26,7 +26,7 @@
    "concept": "Molecules have a shape",
    "status": "defined",
    "definition": "A molecule is a group of atoms held together by bonds. The atoms sit at fixed angles to each other, so every molecule has a shape in three directions.",
-   "description": "A formula counts atoms. It does not say where they sit. H₂O has two hydrogen atoms and one oxygen atom. CO₂ has one carbon atom and two oxygen atoms. Both have three atoms, so you might guess they look alike. They do not. In carbon dioxide the three atoms sit in a straight line. In water they make a bend, like a boomerang, with an angle of close to 104.5 degrees. So every molecule has a shape, and the shape decides how it behaves. How atoms bond in the first place is taught in the lessons on chemical bonds for Class 3 and Class 4.",
+   "description": "A molecule is a group of atoms held together by bonds, and the atoms sit at fixed angles to each other, so every molecule has a shape in three directions. The formula H₂O says a water molecule has two hydrogen atoms and one oxygen atom. The formula CO₂ says carbon dioxide has one carbon atom and two oxygen atoms. Both have three atoms. So you might guess they look alike. They do not. In carbon dioxide the three atoms sit in a straight line. In water they make a bend, like a boomerang, with an angle of close to 104.5 degrees. A formula counts atoms. It says nothing about where they sit. This lesson is about where they sit, and why that matters. How atoms bond in the first place is taught in the lessons on chemical bonds for Class 3 and Class 4.",
    "examples": [
     "Carbon dioxide, CO₂: three atoms in a straight line, an angle of 180 degrees.",
     "Water, H₂O: three atoms in a bend of close to 104.5 degrees.",
@@ -41,7 +41,7 @@
    "concept": "Electron pairs push apart",
    "status": "defined",
    "definition": "Electrons are tiny particles with a negative charge. Like charges repel, so the pairs of electrons around an atom spread out as far from each other as possible.",
-   "description": "A bond is a pair of electrons that two atoms share. Every electron has a negative charge, and negative charges repel. So the pairs around one atom push each other away and settle as far apart as they can. You can feel this with balloons. Tie two long balloons together at their knots and they point opposite ways. Tie three and they spread into a flat triangle. Nobody arranges them. They have no room to do anything else. The same rule gives every molecule its shape.",
+   "description": "A bond between two atoms is a pair of electrons that the atoms share. Every electron has a negative charge, and two negative charges repel each other. So the pairs of electrons around one atom push each other away. They settle where they are as far apart as they can get. You can feel this with balloons. Tie two long balloons together at their knots and they point opposite ways. Tie three and they spread into a flat triangle. Nobody arranges them. They simply have no room to do anything else. The same rule gives each molecule its shape.",
    "examples": [
     "Two pairs around an atom point opposite ways: a straight line, as in carbon dioxide.",
     "Three pairs spread into a flat triangle, with angles of 120 degrees.",
@@ -63,12 +63,12 @@
   {
    "concept": "Methane and the tetrahedron",
    "status": "defined",
-   "definition": "A tetrahedron is a solid shape with four corners and four triangle faces. Four electron pairs around one atom point to its four corners, 109.5 degrees apart.",
-   "description": "Methane, CH₄, is the main gas in cooking gas pipes. One carbon atom is bonded to four hydrogen atoms. On paper it is drawn as a flat cross with angles of 90 degrees. But four pairs can get farther apart if they leave the flat page. They point to the four corners of a tetrahedron, and the angle between any two bonds is 109.5 degrees. You can build it. Push four toothpicks into one marshmallow, each as far as possible from the other three, and put a small marshmallow on each end. It stands on three legs, with one pointing up. The same molecule burns on a gas stove: CH₄ + 2 O₂ → CO₂ + 2 H₂O. It gives one carbon dioxide and two water molecules.",
+   "definition": "Four electron pairs around one atom point to its four corners, 109.5 degrees apart.",
+   "description": "Methane, CH₄, is the main gas in cooking gas pipes. It has one carbon atom bonded to four hydrogen atoms. On paper people draw it as a flat cross with angles of 90 degrees. But the four pairs can get farther apart than that if they leave the flat page. They point to the four corners of a tetrahedron, and the angle between any two bonds becomes 109.5 degrees. You can build this. Push four toothpicks into one marshmallow so that every toothpick is as far as possible from the other three. Put a small marshmallow on each end. Set it down and it stands on three legs with one pointing up. The same molecule burns on a gas stove: CH₄ + 2 O₂ → CO₂ + 2 H₂O. It shows one methane molecule and two oxygen molecules turning into one carbon dioxide and two water molecules.",
    "examples": [
     "A flat cross gives 90 degrees between bonds. A tetrahedron gives 109.5 degrees, so the pairs are farther apart.",
     "In diamond, every carbon atom is bonded to four others in this same tetrahedron pattern.",
-    "A stove flame: CH₄ + 2 O₂ → CO₂ + 2 H₂O, with the methane molecule as the tetrahedron that burns."
+    "If you have no marshmallows, use balls of atta dough, soaked chana or pieces of banana."
    ],
    "perspectives": [
     {
@@ -84,11 +84,12 @@
    "concept": "Lone pairs: ammonia and water",
    "status": "defined",
    "definition": "A lone pair is a pair of electrons that belongs to one atom and is not shared in a bond. A lone pair repels other pairs just as a bonding pair does.",
-   "description": "Methane, ammonia and water each have four pairs of electrons around the middle atom. In ammonia, NH₃, the nitrogen has three bonds to hydrogen and one lone pair, a pair that is not shared with any atom. The four pairs still point to the corners of a tetrahedron, but only three corners hold atoms. So the atoms make a low pyramid. Oxygen in water has two bonds and two lone pairs. Only two corners hold atoms, so the atoms make a bend. That is why water is bent. Lone pairs push a little harder than bonding pairs. They squeeze the angle to close to 107 degrees in ammonia and close to 104.5 in water. To build them, pull the small marshmallows off the methane model one at a time. The bare toothpick is the lone pair.",
+   "description": "Nitrogen in ammonia, NH₃, has four pairs of electrons around it. Three are bonds to hydrogen atoms. The fourth is a lone pair, a pair that is not shared with any atom. Around the nitrogen, four pairs still point to the corners of a tetrahedron. But only three corners hold atoms. So the atoms make a low pyramid. Oxygen in water also has four pairs. Two are bonds and two are lone pairs. Only two corners hold atoms, so the atoms make a bend. That is the reason water is bent. Lone pairs push a little harder than bonding pairs. They squeeze the angle below 109.5 degrees to close to 107 in ammonia and close to 104.5 in water.",
    "examples": [
     "Methane: four bonds, no lone pair, 109.5 degrees.",
     "Ammonia: three bonds, one lone pair, about 107 degrees, a pyramid.",
-    "Water: two bonds, two lone pairs, close to 104.5 degrees, a bend."
+    "Water: two bonds, two lone pairs, close to 104.5 degrees, a bend.",
+    "Build each one from the methane model by pulling off one small marshmallow at a time and leaving the bare toothpick as the lone pair."
    ],
    "perspectives": [],
    "one_view": "These angles are measured values, and the lone-pair explanation is the one chemists agree on for these three molecules.",
@@ -99,7 +100,7 @@
    "concept": "Electronegativity and polar bonds",
    "status": "defined",
    "definition": "Electronegativity is a number that says how strongly an atom attracts the electrons in a bond. A higher number means a stronger attraction.",
-   "description": "Two atoms share the pair of electrons in a bond, but not always equally. Oxygen attracts the shared pair more strongly than hydrogen does. So in each bond of a water molecule, the pair sits closer to the oxygen. Chemists give each kind of atom a number for this pull, called electronegativity. Oxygen's number is about 3.4 and hydrogen's is about 2.2. Electrons are negative, so the oxygen end of each bond becomes slightly negative and the hydrogen end slightly positive. These charges are small, much less than the charge of one whole electron. A bond with two such ends is called a polar bond.",
+   "description": "Two atoms share a pair of electrons in a bond. They do not always share equally. An oxygen atom attracts the shared pair more strongly than a hydrogen atom does. So in each bond of a water molecule, the pair sits closer to the oxygen. Chemists give each kind of atom a number for this attraction, called electronegativity. Oxygen's number is about 3.4 and hydrogen's is about 2.2. Electrons carry negative charge. So the oxygen end of each bond becomes slightly negative, and the hydrogen end becomes slightly positive. The charges are small, much less than the charge of one whole electron. A bond with two such ends is called a polar bond.",
    "examples": [
     "Carbon is about 2.6 and hydrogen about 2.2. They share almost equally, so the bonds in methane are hardly polar.",
     "Fluorine has the highest number, about 4.0.",
@@ -122,7 +123,7 @@
    "concept": "Shape and polar molecules",
    "status": "defined",
    "definition": "A polar molecule has one side that is slightly positive and another side that is slightly negative. Polar bonds make a polar molecule only when the shape does not cancel them out.",
-   "description": "Carbon dioxide has two polar bonds. Each oxygen pulls electrons away from the carbon in the middle. But the molecule is straight, so the two pulls point in exactly opposite directions and cancel, like two equal teams in a tug of war. Taken as a whole, the molecule has no charged side. Water also has two polar bonds. But water is bent, so its two pulls do not cancel. The oxygen corner is slightly negative and the side with the two hydrogen atoms is slightly positive. Water is a polar molecule because of its bend. If water were straight, almost nothing else in this lesson would happen.",
+   "description": "A polar molecule has one side that is slightly positive and another side that is slightly negative, and polar bonds make a polar molecule only when the shape does not cancel them out. Carbon dioxide has two polar bonds. Each oxygen attracts electrons away from the carbon in the middle. But the molecule is straight, so the two pulls point in exactly opposite directions. They cancel, like two equal teams in a tug of war. Taken as a whole, the molecule has no charged side at all. Water also has two polar bonds. But water is bent, so the two pulls do not cancel. The oxygen corner is slightly negative. The side with the two hydrogen atoms is slightly positive. Water is a polar molecule, and it is polar because of the bend. If water were straight, almost nothing else in this lesson would happen.",
    "examples": [
     "Straight carbon dioxide: polar bonds, but a molecule with no charged sides.",
     "Bent water: polar bonds and a polar molecule.",
@@ -145,7 +146,7 @@
    "concept": "The hydrogen bond",
    "status": "defined",
    "definition": "A hydrogen bond is a weak pull. It acts between a slightly positive hydrogen atom and a slightly negative atom, such as oxygen or nitrogen. The two atoms sit in different molecules, or in different parts of one big molecule.",
-   "description": "Opposite charges attract. The slightly positive hydrogen of one water molecule is attracted to the slightly negative oxygen of the water molecule next to it. This pull is called a hydrogen bond. We write it H₂O ··· H₂O, with dots for the bond. It acts between molecules, and it is much weaker than the bonds inside a molecule. Breaking one takes about one-twentieth of the energy needed to break an O–H bond inside water. Each water molecule can hold up to four neighbours. In liquid water each hydrogen bond lasts only about a millionth of a millionth of a second. Then it breaks, and a new one forms with another neighbour. Sources differ, from about one to about ten of these spans, depending on what counts as a bond.",
+   "description": "Opposite charges attract. So the slightly positive hydrogen of one water molecule is attracted to the slightly negative oxygen of the water molecule next to it. This attraction is called a hydrogen bond. We write it H₂O ··· H₂O, with dots for the bond. It acts between molecules, and it is much weaker than the bonds inside a molecule. Breaking a hydrogen bond in water takes about one-twentieth of the energy needed to break one of the bonds that hold a water molecule together. Each water molecule can hold up to four neighbours this way. In liquid water each hydrogen bond lasts only about a millionth of a millionth of a second. Then it breaks, and a new one forms with another neighbour. Sources differ here: measurements and computer models give anything from about one to about ten of these tiny spans of time, depending on what counts as a bond.",
    "examples": [
     "Inside one water molecule: strong bonds that heat from a stove cannot break.",
     "Between two water molecules: hydrogen bonds that break and form again all the time.",
@@ -165,7 +166,7 @@
    "concept": "Cohesion and surface tension",
    "status": "defined",
    "definition": "Cohesion is the attraction between molecules of the same kind. Surface tension is the tightness of a liquid's surface, caused by cohesion.",
-   "description": "A water molecule deep inside a drop is pulled by neighbours on every side. A molecule at the surface has no water above it, so its neighbours pull it sideways and inwards only. The surface pulls tight and takes the smallest area it can. That is why a small drop is round, and why water can heap up on a coin in a dome. Each hydrogen bond is weak and brief. But a drop holds more molecules than you could count in a lifetime, and at every instant most of them are bonded. Soap molecules push in between the water molecules at the surface. The tightness falls, and the dome spills.",
+   "description": "Cohesion is the attraction between molecules of the same kind, and surface tension is the tightness of a liquid's surface that cohesion causes. A water molecule deep inside a drop is attracted by neighbours on every side. A molecule at the surface has no water above it. Its neighbours attract it sideways and inwards only. So the surface pulls tight and takes the smallest area it can. That is why a small drop is round, and why water can heap up on a coin in a dome. Each hydrogen bond is weak and brief. But a drop holds more molecules than you could count in a lifetime, and at every instant most of them are bonded. Soap molecules push in between the water molecules at the surface. The tightness falls, and the dome spills.",
    "examples": [
     "A pond skater, an insect of ponds and tanks, stands on water. Their feet dent the surface but do not break it.",
     "Dew sits as round beads on a colocasia leaf or a lotus leaf.",
@@ -185,7 +186,7 @@
    "concept": "Adhesion and climbing water",
    "status": "defined",
    "definition": "Adhesion is the attraction between molecules of different kinds. Capillary action is the rise of a liquid in a narrow space, caused by adhesion and cohesion together.",
-   "description": "Water also forms hydrogen bonds with other materials that have slightly charged atoms, such as glass, paper and cotton. Dip the corner of a tissue in water and the water climbs, against gravity. Water molecules are drawn to the fibres and creep up along them. They bring their neighbours along, because water also holds on to water. The narrower the gaps, the higher the water climbs. A tree uses both holds. As water evaporates from the leaves, the water behind is drawn up through very thin tubes in the wood. The column holds together like a chain, all the way from the roots.",
+   "description": "Adhesion is the attraction between molecules of different kinds, and capillary action is the rise of a liquid in a narrow space, caused by adhesion and cohesion together. Water molecules also form hydrogen bonds with other materials that have slightly charged atoms, such as glass, paper and cotton. Dip the corner of a tissue in water. The water climbs, against gravity. Water molecules are attracted to the fibres and creep upwards along them. They bring their neighbours along, because water also holds on to water. The narrower the gaps, the higher the water climbs. A tree uses both holds. As water evaporates from the leaves, the water molecules behind are drawn up through very thin tubes in the wood. The column of water holds together like a chain, all the way from the roots.",
    "examples": [
     "A cotton towel dries you because cotton fibres form hydrogen bonds with water. A polyester cloth has few places for them and feels less thirsty.",
     "A cotton wick draws oil up in a lamp in the same way, though oil's pulls are of a weaker kind.",
@@ -208,11 +209,11 @@
    "concept": "Boiling point and hydrogen bonds",
    "status": "defined",
    "definition": "The boiling point is the temperature at which a liquid turns to gas throughout. The stronger the pulls between molecules, the higher the boiling point.",
-   "description": "To boil a liquid, you must give its molecules enough energy to break away from each other. Boiling water is H₂O(l) → H₂O(g), where (l) means liquid and (g) means gas. The molecules stay H₂O. Only the hydrogen bonds between them break. Compare water with hydrogen sulphide, H₂S. Sulphur sits just below oxygen in the periodic table, and the molecule is bent like water. It is also almost twice as heavy, and heavier molecules usually boil at higher temperatures. Yet hydrogen sulphide boils at about 60 degrees below zero Celsius, and water at 100 degrees. That is a difference of 160 degrees. Sulphur attracts electrons less strongly than oxygen, so hydrogen sulphide forms almost no hydrogen bonds. Water's molecules hold each other, and a great deal of heat is needed to pull them apart.",
+   "description": "The boiling point is the temperature at which a liquid turns to gas throughout, and the stronger the pulls between molecules, the higher it is. To boil a liquid, you must give its molecules enough energy to break away from each other. Boiling water is H₂O(l) → H₂O(g), where (l) means liquid and (g) means gas. The molecules stay H₂O. Only the hydrogen bonds between them break. Compare water with hydrogen sulphide, H₂S. Sulphur sits just below oxygen in the periodic table, and the molecule is bent like water. It is also almost twice as heavy. Heavier molecules usually boil at higher temperatures. Yet hydrogen sulphide boils at about 60 degrees below zero Celsius, and water boils at 100 degrees. The difference is 160 degrees. Sulphur attracts electrons less strongly than oxygen, so hydrogen sulphide forms almost no hydrogen bonds. Water's molecules hold each other, and a great deal of heat is needed to pull them apart.",
    "examples": [
-    "Methane, CH₄(l) → CH₄(g), has no charged sides and boils at about 162 degrees below zero Celsius.",
+    "Methane, CH₄(l) → CH₄(g), with no charged sides, boils at about 162 degrees below zero Celsius.",
     "Sweat cools you because each bit of water that leaves your skin as vapour carries away the heat needed to break its hydrogen bonds.",
-    "The sea heats up and cools down slowly for the same reason. So day and night temperatures near the sea, in places such as Kochi and Chennai, change less than far inland."
+    "The sea heats up and cools down slowly for the same reason. This makes day and night temperatures near the sea, in places such as Kochi and Chennai, change less than they do far inland."
    ],
    "perspectives": [],
    "one_view": "These boiling points are measured, and chemists agree that hydrogen bonding explains water's high value.",
@@ -223,7 +224,7 @@
    "concept": "Why ice floats",
    "status": "defined",
    "definition": "In ice, every water molecule is held by four hydrogen bonds in a fixed six-sided pattern with empty space inside it. This makes ice about 8 per cent less dense than liquid water. The same water takes up about 9 per cent more room as ice.",
-   "description": "Most solids sink in their own liquid, because the molecules pack closer when they freeze. Water does the opposite. Freezing is H₂O(l) → H₂O(s), where (s) means solid, and the same molecules take up more room. In liquid water the hydrogen bonds keep breaking, so molecules can crowd in close. In ice, each molecule settles into four steady hydrogen bonds. These point to the corners of a tetrahedron, the shape that four pairs always take. The pattern is open, with six-sided rings and gaps in the middle. So ice is lighter than the same volume of water, and it floats. How crystals stack is taught in the Class 5 lesson on crystals.",
+   "description": "In ice, every water molecule is held by four hydrogen bonds in a fixed six-sided pattern with empty space inside it, so ice is about 8 per cent less dense than liquid water, and the same water takes up about 9 per cent more room as ice. Most solids sink in their own liquid, because the molecules pack closer when they freeze. Water does the opposite. Freezing is H₂O(l) → H₂O(s), where (s) means solid. In liquid water the hydrogen bonds keep breaking, so molecules can crowd in close. As water freezes, each molecule settles into four steady hydrogen bonds. These point to the corners of a tetrahedron, the shape that four pairs always take. The pattern that results is open, with six-sided rings and gaps in the middle. The same number of molecules now takes up more room. So ice is lighter than the same volume of water, and it floats. How crystals stack is taught in the Class 5 lesson on crystals.",
    "examples": [
     "A sealed plastic bottle filled to the brim with water bulges or splits in the freezer.",
     "Snowflakes have six sides because of the six-sided rings.",
@@ -238,7 +239,7 @@
    "concept": "Dispersion forces",
    "status": "defined",
    "definition": "Dispersion forces are very weak attractions between all atoms and molecules. They come from electrons shifting about, which makes brief, tiny charges.",
-   "description": "Methane has no positive side and no negative side. Yet when it is cooled enough, CH₄(g) → CH₄(l): the gas turns to liquid. So something holds its molecules together. The electrons in a molecule are always moving. At one instant, slightly more of them are on one side. For that instant, the molecule has a tiny negative side and a tiny positive side. This pushes the electrons in the next molecule out of balance too, and the two attract. An instant later the pattern has changed, but a new attraction has formed. These are the weakest pulls of all. They add up with size, because bigger molecules have more electrons and a larger surface.",
+   "description": "Dispersion forces are very weak attractions between all atoms and molecules, and they come from electrons shifting about, which makes brief, tiny charges. Methane has no positive side and no negative side. Yet when methane is made cold enough, it turns to liquid, CH₄(g) → CH₄(l). So something must hold its molecules together. The electrons in a molecule are always moving. At one instant, slightly more of them are on one side. For that instant, the molecule has a tiny negative side and a tiny positive side. This pushes the electrons in the next molecule out of balance too, and the two attract. An instant later the pattern has changed, but a new attraction has formed. These are the weakest pulls of all. They add up with size. Bigger molecules have more electrons, plus more surface, so they hold each other better.",
    "examples": [
     "Methane, one carbon atom: a gas at room temperature.",
     "The molecules in cooking oil have chains of about 16 to 18 carbon atoms: a liquid.",
@@ -251,7 +252,7 @@
     },
     {
      "who": "Fritz London, in 1930",
-     "explanation": "He used the new quantum mechanics, the physics of very small things to explain the attraction through shifting electrons."
+     "explanation": "He used the new quantum mechanics to explain the attraction through shifting electrons. In physics the word 'observer' in quantum mechanics means anything that measures, such as a detector. The theory says nothing about minds."
     }
    ],
    "art": "Two round molecules side by side, each with its electron cloud bunched a little to the left, and a dotted line of attraction between them.",
@@ -261,7 +262,7 @@
    "concept": "How a gecko sticks",
    "status": "defined",
    "definition": "A gecko's toes are covered in millions of tiny hairs. Each hair comes so close to the surface that dispersion forces hold it, and millions of these holds add up.",
-   "description": "A house gecko can run up a painted wall and across the ceiling. Her feet are dry. She has no glue and no suction cups. Under a microscope, each toe pad shows rows of very fine hairs, and each hair splits into hundreds of flat tips. The tips are so small and soft that they come extremely close to the wall. At that closeness, the weak pulls between molecules act between tip and wall. One tip holds almost nothing, but a gecko has many millions of them. To let go, she peels each toe from the end, as you peel tape, so that only a few tips release at a time.",
+   "description": "A house gecko can run up a painted wall and across the ceiling. Her feet are dry. She has no glue and no suction cups. Under a microscope, each toe pad shows rows of very fine hairs, and each hair splits into hundreds of flat tips. The tips are so small and so soft that they come extremely close to the wall. At that closeness, the weak pulls between molecules act between tip and wall. One tip holds almost nothing. A gecko has many millions of tips. To let go, the gecko peels each toe from the end, as you peel tape, so that only a few tips release at a time.",
    "examples": [
     "A gecko can hang from polished glass by a single toe.",
     "On a dusty or wet surface the tips cannot come close enough, and a gecko slips more easily.",
@@ -284,9 +285,9 @@
    "concept": "Oil, water and soap",
    "status": "defined",
    "definition": "Polar liquids mix with polar liquids, and non-polar liquids with non-polar ones. A non-polar molecule has no positive side and no negative side.",
-   "description": "Pour a spoon of cooking oil into a tumbler of water and stir hard. In a minute the oil is back on top. People say oil and water repel each other. They do not. They attract each other weakly. But water molecules attract each other much more strongly, through hydrogen bonds. An oil molecule has no charged sides and cannot join in. So the water draws together and leaves the oil outside. Polar water does dissolve things that have charged parts. Salt, NaCl(s) → Na+(aq) + Cl−(aq), splits into ions that water's charged sides pull apart. Here (aq) means spread through water. A soap molecule has one charged end that joins the water and a long oily end that joins the oil, so it holds on to both. What water dissolves is taught in the Class 3 lesson on dissolving.",
+   "description": "Polar liquids mix with polar liquids, and non-polar liquids with non-polar ones, and a non-polar molecule has no positive side and no negative side. Pour a spoon of cooking oil into a tumbler of water and stir hard. In a minute the oil is back on top. People say oil and water repel each other. They do not. Oil molecules and water molecules attract each other weakly. But water molecules attract each other much more strongly, through hydrogen bonds. An oil molecule has no charged sides and cannot join in. So the water molecules draw together and leave the oil outside. Polar water does dissolve things that have charged parts. Salt, NaCl(s) → Na⁺(aq) + Cl⁻(aq), splits into ions that water's charged sides pull apart. Here (aq) means spread through water. A soap molecule is different. One of its ends is charged and joins the water. The other end is a long oily chain that joins the oil. Soap holds on to both. What water dissolves is taught in the Class 3 lesson on dissolving.",
    "examples": [
-    "Sugar dissolves in water: C₁₂H₂₂O₁₁(s) → C₁₂H₂₂O₁₁(aq). Each sugar molecule has many oxygen–hydrogen groups that form hydrogen bonds with water.",
+    "Sugar dissolves in water, C₁₂H₂₂O₁₁(s) → C₁₂H₂₂O₁₁(aq), because a sugar molecule has many oxygen–hydrogen groups that form hydrogen bonds with water.",
     "An oily steel plate does not come clean under plain water, and does with soap.",
     "The thin wall of each cell in your body is built of molecules with one water-loving end and one oily end, lined up in two layers."
    ],
@@ -302,7 +303,7 @@
    "description": "DNA molecules carry the instructions that a cell uses to build and run a body. They are made of two long strands wound round each other. Along each strand, the atoms are joined by strong bonds, so the order of the bases is safe. Between the two strands there are only hydrogen bonds. Base A always pairs with base T, through two hydrogen bonds, written A ··· T. Base G always pairs with base C, through three, written G ··· C. The shapes fit only in these pairs. This is the right strength for the job. Millions of hydrogen bonds in a row hold the strands firmly. Yet a cell can part them a few at a time, like a zip, to read or copy the instructions.",
    "examples": [
     "One full set of human DNA has about 3 billion base pairs, and a body cell holds two sets.",
-    "Heating DNA in water to about 90 degrees Celsius parts the strands: double strand → two single strands. Neither strand breaks. Laboratories use this to copy DNA.",
+    "Heating DNA in water to about 90 degrees Celsius parts the two strands without breaking either strand: double strand → two single strands. Laboratories use this to copy DNA.",
     "A zip: each tooth holds weakly, the whole row holds well, and the slider opens it tooth by tooth."
    ],
    "perspectives": [
@@ -319,7 +320,7 @@
    "concept": "Weak pulls fold proteins",
    "status": "defined",
    "definition": "A protein is a long chain of small units called amino acids. Weak pulls between parts of the chain fold the chain into one particular shape, and the shape decides what the protein does.",
-   "description": "Your body makes tens of thousands of kinds of protein. Each is a chain held by strong bonds. A chain alone does nothing. Hydrogen bonds and other weak pulls between different parts of the chain fold it into coils and sheets, and then into one exact shape. That shape lets a protein carry oxygen, digest food or build hair. Break an egg into a hot pan and the clear part turns white and firm: folded protein → unfolded, tangled protein. Heat has broken the weak pulls. The strong bonds of each chain are still whole, so the egg is still good food. But the proteins cannot go back to the shapes they had.",
+   "description": "A protein is a long chain of small units called amino acids, and weak pulls between parts of the chain fold it into one particular shape that decides what the protein does. Your body makes tens of thousands of kinds of protein. Each is a chain held by strong bonds. A chain alone does nothing. Hydrogen bonds and other weak pulls between different parts of the chain fold the chain into coils and sheets, and then into one exact shape. That shape lets a protein carry oxygen, digest food or build hair. Break an egg into a hot pan. The clear part turns white and firm: folded protein → unfolded, tangled protein. The heat has broken the weak pulls, and the proteins have unfolded and tangled. The strong bonds of each chain are still whole. So the egg is still good food, but the proteins cannot go back to the shapes they had.",
    "examples": [
     "Milk curdles when lemon juice is added to make paneer. The acid changes the weak pulls, and the milk proteins clump.",
     "Hair changes shape when wet and sets again as it dries, because water breaks and re-forms hydrogen bonds between hair proteins.",
@@ -342,7 +343,7 @@
    "concept": "How the nose tells smells apart",
    "status": "debated",
    "definition": "Smell begins when a molecule from the air meets a receptor protein in the nose. Scientists agree on that, and disagree about what feature of the molecule the receptor detects.",
-   "description": "A molecule called carvone comes in two forms. They have the same atoms joined in the same order. One is the mirror image of the other, as your left hand is of your right. One smells of spearmint. The other smells of caraway seed, a spice like jeera. So shape must matter to the nose. Most scientists think a smell molecule sits in a pocket of a receptor protein, held by weak pulls, and the fit decides the smell. But some molecules with very different shapes smell alike, and nobody can yet predict a smell from a shape. A second idea says the nose also detects how a molecule's bonds vibrate. Scientists disagree.",
+   "description": "A molecule called carvone comes in two forms. They have the same atoms joined in the same order. One form is the mirror image of the other, as your left hand is of your right. One smells of spearmint. The other smells of caraway seed, a spice like jeera. So shape must matter to the nose. Most scientists think a smell molecule sits in a pocket of a receptor protein, held by weak pulls, and the fit decides the smell. But some molecules with very different shapes smell alike, and nobody can yet predict a smell from a shape. A second idea says the nose also detects how a molecule's bonds vibrate.",
    "examples": [
     "Spearmint and caraway: mirror-image molecules with different smells.",
     "People have about 400 kinds of smell receptor. A dog has about twice as many kinds, and far more receptor cells.",
@@ -365,7 +366,7 @@
    "concept": "Engineers copy weak pulls",
    "status": "defined",
    "definition": "Engineers design surfaces so that the weak pulls between the surface and another material are as large or as small as the job needs.",
-   "description": "Once people understood weak pulls, they began to design with them. Some teams have made 'gecko tape', a plastic sheet covered in millions of tiny stalks. It holds strongly, leaves no mark and can be used again and again. Others went the opposite way. A lotus leaf is covered in tiny waxy bumps. A water drop touches only the tips of the bumps, so its hold on the leaf is very small. The drop stays round, rolls off and carries dust away. Paints, cloth and glass are now made with this kind of surface. A non-stick pan uses a coating whose molecules have very weak pulls for almost everything.",
+   "description": "Once people understood weak pulls, they began to design with them. Some teams have made 'gecko tape', a plastic sheet covered in millions of tiny stalks. It holds strongly, leaves no mark and can be used again and again. Others went the opposite way. A lotus leaf is covered in tiny waxy bumps. A water drop touches only the tips of the bumps, so its hold on the leaf is very small. The drop keeps its round shape, rolls off and carries dust away. Paints, cloth and glass are now made with this kind of surface. A non-stick pan uses a coating whose molecules have very weak pulls for almost everything.",
    "examples": [
     "A raincoat sheds water in beads. A cotton shirt soaks it up.",
     "Sticky notes use a weak glue that holds by many small pulls and peels off cleanly.",
@@ -388,7 +389,7 @@
    "concept": "Old ideas of why particles join",
    "status": "idea",
    "definition": "Several old schools of thought held that matter is made of very small particles, and each gave a reason why the particles join.",
-   "description": "The question in this lesson is old. If matter is made of tiny particles, why do they hold together at all? The Vaisheshika school of India taught that the smallest particles, called paramanu, join first in twos and then in larger groups. Jain thinkers gave a rule for the joining. Particles combine because of two opposite qualities, snigdha and ruksha, often translated as smooth and rough. Two particles with unlike amounts of these qualities bind. In Greece, later writers report that Democritus pictured atoms with hooks and hollows that catch on each other. None of these thinkers could test the idea. The Jain rule of opposites is close in spirit to positive and negative charge: unlike charges attract.",
+   "description": "The question in this lesson is old. If matter is made of tiny particles, why do they hold together at all? The Vaisheshika school of India taught that the smallest particles, called paramanu, join first in twos and then in larger groups. Jain thinkers gave a rule for the joining. They said particles combine because of two opposite qualities, called snigdha and ruksha, often translated as smooth and rough. Two particles with unlike amounts of these qualities bind. In Greece, later writers report that Democritus pictured atoms with hooks and hollows that catch on each other. None of these thinkers could test the idea. The Jain rule of opposites that attract is close in spirit to positive and negative charge.",
    "examples": [
     "Vaisheshika: two paramanu make a pair, and three pairs make the smallest thing that can be seen.",
     "Jain rule: unlike degrees of smooth and rough bind.",
@@ -415,7 +416,7 @@
    "concept": "Where a bond begins",
    "status": "debated",
    "definition": "Chemists use the word 'bond' for a hold between atoms. There is no single measurement that separates a bond from a weaker pull.",
-   "description": "This lesson has used two words, bond and pull, as if a clear line ran between them. Nature has no such line. Holds between atoms come in every strength. The strongest hydrogen bonds known are as strong as some ordinary bonds. The weakest are hardly stronger than the pulls between methane molecules. In 2011 the world body of chemists, IUPAC, wrote a new definition of the hydrogen bond. The group that wrote it was led by Elangannan Arunan of the Indian Institute of Science in Bengaluru. It took years of argument. The new definition lists the evidence to look for and gives no single cut-off number. So science has no final definition of a chemical bond.",
+   "description": "This lesson has used two words, bond and pull, as if a clear line ran between them. Nature has no such line. Holds between atoms come in every strength. The strongest hydrogen bonds known are as strong as some ordinary bonds. The weakest are hardly stronger than the pulls between methane molecules. In 2011 the world body of chemists, called IUPAC, wrote a new definition of the hydrogen bond. The group that wrote it was led by Elangannan Arunan of the Indian Institute of Science in Bengaluru. It took years of argument. The new definition lists the evidence to look for, and it does not give one cut-off number. So science has no final definition of a chemical bond.",
    "examples": [
     "The bond inside a water molecule: strong.",
     "A hydrogen bond between water molecules: about one-twentieth as strong.",
@@ -718,8 +719,8 @@
   {
    "term": "Molecule",
    "meaning": "A group of atoms joined by bonds that moves about as one piece.",
-   "example": "A carbon dioxide molecule is one carbon atom joined to two oxygen atoms.",
-   "art": "A simple drawing for the card 'Molecule': A carbon dioxide molecule is one carbon atom joined to two oxygen atoms."
+   "example": "One water molecule is two hydrogen atoms and one oxygen atom joined together.",
+   "art": "A simple drawing for the card 'Molecule': One water molecule is two hydrogen atoms and one oxygen atom joined together."
   },
   {
    "term": "Atom",
@@ -778,18 +779,18 @@
   {
    "term": "Tetrahedron",
    "meaning": "A solid shape with four corners and four triangle faces, like a pyramid with a triangle for its floor.",
-   "example": "In diamond, each carbon atom has four neighbours at the corners of a tetrahedron.",
-   "art": "A simple drawing for the card 'Tetrahedron': In diamond, each carbon atom has four neighbours at the corners of a tetrahedron."
+   "example": "The four hydrogen atoms of methane sit at the four corners of a tetrahedron.",
+   "art": "A simple drawing for the card 'Tetrahedron': The four hydrogen atoms of methane sit at the four corners of a tetrahedron."
   },
   {
    "term": "Methane",
-   "meaning": "A gas made of one carbon atom and four hydrogen atoms, written CH₄. It burns: CH₄ + 2 O₂ → CO₂ + 2 H₂O.",
-   "example": "Methane is the main gas in biogas from cow dung and in piped cooking gas.",
-   "art": "A simple drawing for the card 'Methane': Methane is the main gas in biogas from cow dung and in piped cooking gas."
+   "meaning": "A gas made of one carbon atom and four hydrogen atoms, written CH₄.",
+   "example": "Methane is the main gas in biogas from cow dung and in piped cooking gas. It burns: CH₄ + 2 O₂ → CO₂ + 2 H₂O.",
+   "art": "A simple drawing for the card 'Methane': Methane is the main gas in biogas from cow dung and in piped cooking gas. It burns: CH₄ + 2 O₂ → CO₂ + 2 H₂O."
   },
   {
    "term": "Ammonia",
-   "meaning": "A gas with a sharp smell, made of one nitrogen atom and three hydrogen atoms, written NH₃.",
+   "meaning": "A gas made of one nitrogen atom and three hydrogen atoms, written NH₃, with a sharp smell.",
    "example": "Fertiliser factories make ammonia in huge amounts.",
    "art": "A simple drawing for the card 'Ammonia': Fertiliser factories make ammonia in huge amounts."
   },
@@ -2850,6 +2851,38 @@
    "youtube": "h-BiBeydkys",
    "why": "To see the weakest pulls, between molecules with no charged sides.",
    "check": "Khan Academy video; found by a YouTube search, and YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Ionic bonds | AP Chemistry | Khan Academy",
+   "channel": "Khan Academy",
+   "youtube": "FaeAurHnQJs",
+   "mins": 4,
+   "why": "Atoms stick together by giving and taking electrons.",
+   "check": "Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it."
+  },
+  {
+   "title": "Covalent bonds | AP Chemistry | Khan Academy",
+   "channel": "Khan Academy",
+   "youtube": "kS5iU4v0QZk",
+   "mins": 6,
+   "why": "Atoms share electrons to bond.",
+   "check": "Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it."
+  },
+  {
+   "title": "Metallic bonds | AP Chemistry | Khan Academy",
+   "channel": "Khan Academy",
+   "youtube": "N5MAFQlnu18",
+   "mins": 3,
+   "why": "Metallic bonds in metals.",
+   "check": "Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it."
+  },
+  {
+   "title": "Molecules, crystals, and diatomic elements | Middle school chemistry | Khan Academy",
+   "channel": "Khan Academy",
+   "youtube": "thXilnp5UNQ",
+   "mins": 6,
+   "why": "Atoms join into molecules.",
+   "check": "Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it."
   }
  ],
  "buy": [

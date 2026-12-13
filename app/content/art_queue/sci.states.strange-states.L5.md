@@ -1,0 +1,4 @@
+expl.3 | On one side a fish under sea ice with small hooked molecules sitting on a tiny ice crystal in a zoom circle. On the other side a frog in leaf litter with frost on their back. | warm flat illustration, notebook look, cream paper, no text
+expl.19 | A child's hand holding a short list reading 'solid, liquid, gas', with a long scroll unrolling behind it covered in small pictures of many arrangements of dots, rods and waves. | warm flat illustration, notebook look, cream paper, no text
+story.0 | A small wooden fishing boat on green water with a girl leaning over the side, and below the surface a great silver cloud of small fish all facing one way. | warm flat illustration, notebook look, cream paper, no text
+story.2 | A woman at the back of the boat holding up a grey calculator, its black numbers showing, with the shoal visible in the water behind her hand. | warm flat illustration, notebook look, cream paper, no text
