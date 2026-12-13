@@ -3,12 +3,12 @@
  "title": "Chemical formulas: how H₂O, CO₂ and NaCl say which atoms and how many",
  "level": 4,
  "summary": {
-  "text": "A formula is a short code that says which atoms are in a substance and how many. Salt, uppu, namak and sodium chloride are four names for one substance, and NaCl is the way chemists write it. The small numbers matter: change one and you have a different substance. Atoms join in fixed whole numbers, so a pure substance always has the same formula.",
+  "text": "Salt, uppu, namak and sodium chloride are four names for one substance, and NaCl is the way chemists write it. What does a formula tell you? In this lesson you will collect the names of one substance, count drops of iodine into lemon juice, and build water, carbon dioxide and salt from dough.",
   "art": "Three small bowls of white salt with paper labels reading uppu, namak and nun, and one larger card behind them that reads NaCl."
  },
  "intro": {
   "hook": "The symbol for hydrogen is H, and the symbol for oxygen is O. So why is the symbol for sodium Na? The word sodium has neither an N nor an A in it.",
-  "text": "You will list the many names of one substance. You will count drops of iodine into lemon juice and see that the amounts come in fixed steps. You will heat two white powders, with a grown-up, to see which one gives off water. You will build water, carbon dioxide and salt from dough, and read the formulas on things in your kitchen.",
+  "text": "Chemists write every substance with a short code called a formula. Water is H₂O. Carbon dioxide, the gas you breathe out, is CO₂. Table salt is NaCl. The letters stand for kinds of atoms, and some of them come from old Latin names. Sodium was called natrium, so its symbol is Na. The small numbers say how many atoms there are.",
   "art": "A child looking at a salt jar, a steel tumbler of water and a fizzing glass of soda, each with a small card in front: NaCl, H₂O and CO₂."
  },
  "outcomes": [
@@ -202,7 +202,7 @@
    "concept": "Why the numbers in a formula are fixed",
    "status": "defined",
    "definition": "Atoms join and react in fixed whole numbers. So a pure compound always has the same proportions, wherever it comes from.",
-   "description": "Atoms join and react in fixed whole numbers, so a pure compound always has the same proportions, wherever it comes from. An atom cannot join with half of another atom. Atoms join one to one, one to two, two to three, and so on. In the experiment Count the Drops, you can see this at work. Lemon juice holds vitamin C. One molecule of vitamin C changes exactly one molecule of iodine and takes away its colour. So twice as much lemon juice uses up about twice as many drops of iodine. In 1799 the French chemist Joseph Proust showed the same thing by weighing. A copper compound from a mine and the same compound made in his laboratory had the same proportions. Fixed proportions were the first strong clue that substances are made of atoms. Water follows the same rule: 2 H₂ + O₂ → 2 H₂O always takes two hydrogen for each oxygen.",
+   "description": "Atoms join and react in fixed whole numbers, so a pure compound always has the same proportions, wherever it comes from. An atom cannot join with half of another atom. Atoms join one to one, one to two, two to three, and in other whole-number ratios. In the experiment Count the Drops, you can see this at work. Lemon juice holds vitamin C. One molecule of vitamin C changes exactly one molecule of iodine and takes away its colour. So twice as much lemon juice uses up about twice as many drops of iodine. In 1799 the French chemist Joseph Proust showed the same thing by weighing. A copper compound from a mine and the same compound made in his laboratory had the same proportions. Fixed proportions were the first strong clue that substances are made of atoms. Water follows the same rule: 2 H₂ + O₂ → 2 H₂O always takes two hydrogen for each oxygen.",
    "examples": [
     "Water always has 2 hydrogen atoms for each oxygen atom.",
     "Twice the lemon juice uses up about twice the iodine.",

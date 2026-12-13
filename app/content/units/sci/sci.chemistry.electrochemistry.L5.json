@@ -702,8 +702,8 @@
   {
    "term": "Electron",
    "meaning": "A tiny particle with a negative charge on the outside of every atom.",
-   "example": "In a lemon cell, electrons leave the zinc nail and travel through the wire.",
-   "art": "A simple drawing for the card 'Electron': in a lemon cell, electrons leave the zinc nail and travel through the wire."
+   "example": "In a lemon cell, electrons leave the zinc and travel through the wire.",
+   "art": "A simple drawing for the card 'Electron': in a lemon cell, electrons leave the zinc and travel through the wire."
   },
   {
    "term": "Electric current",
@@ -732,8 +732,8 @@
   {
    "term": "Electrode",
    "meaning": "A piece of metal or carbon in a cell where electrons enter or leave.",
-   "example": "The carbon rod in the middle of a torch cell is an electrode.",
-   "art": "A simple drawing for the card 'Electrode': the carbon rod in the middle of a torch cell is an electrode."
+   "example": "A zinc nail in a lemon is an electrode.",
+   "art": "A simple drawing for the card 'Electrode': a zinc nail in a lemon is an electrode."
   },
   {
    "term": "Anode",
@@ -750,8 +750,8 @@
   {
    "term": "Electrolyte",
    "meaning": "The liquid or paste between the electrodes that carries ions.",
-   "example": "The damp paste inside a torch cell is its electrolyte.",
-   "art": "A simple drawing for the card 'Electrolyte': the damp paste inside a torch cell is its electrolyte."
+   "example": "Lemon juice is the electrolyte in a lemon cell.",
+   "art": "A simple drawing for the card 'Electrolyte': lemon juice is the electrolyte in a lemon cell."
   },
   {
    "term": "Ion",
@@ -762,8 +762,8 @@
   {
    "term": "Oxidation",
    "meaning": "A substance losing electrons. It can also mean joining with oxygen.",
-   "example": "Iron is oxidised under the middle of a wet drop: Fe → Fe2+ + 2 e−.",
-   "art": "A simple drawing for the card 'Oxidation': iron is oxidised under the middle of a wet drop: Fe → Fe2+ + 2 e−."
+   "example": "Zinc is oxidised at the anode: Zn → Zn2+ + 2 e−.",
+   "art": "A simple drawing for the card 'Oxidation': zinc is oxidised at the anode: Zn → Zn2+ + 2 e−."
   },
   {
    "term": "Reduction",
@@ -798,8 +798,8 @@
   {
    "term": "Dry cell",
    "meaning": "A cell whose electrolyte is a damp paste and not a liquid.",
-   "example": "The cells in a TV remote are dry cells.",
-   "art": "A simple drawing for the card 'Dry cell': the cells in a TV remote are dry cells."
+   "example": "A common torch cell is a dry cell.",
+   "art": "A simple drawing for the card 'Dry cell': a common torch cell is a dry cell."
   },
   {
    "term": "Zinc",
@@ -834,8 +834,8 @@
   {
    "term": "Lithium-ion cell",
    "meaning": "A rechargeable cell in which lithium ions move back and forth between two layered materials.",
-   "example": "A laptop battery pack is made of lithium-ion cells.",
-   "art": "A simple drawing for the card 'Lithium-ion cell': a laptop battery pack is made of lithium-ion cells."
+   "example": "Phones and electric scooters use lithium-ion cells.",
+   "art": "A simple drawing for the card 'Lithium-ion cell': phones and electric scooters use lithium-ion cells."
   },
   {
    "term": "Graphite",
@@ -870,8 +870,8 @@
   {
    "term": "Aluminium",
    "meaning": "A light metal that is made from its ore by electrolysis.",
-   "example": "Kitchen foil is a thin sheet of aluminium.",
-   "art": "A simple drawing for the card 'Aluminium': kitchen foil is a thin sheet of aluminium."
+   "example": "Aluminium foil and many pots are made of aluminium.",
+   "art": "A simple drawing for the card 'Aluminium': aluminium foil and many pots are made of aluminium."
   },
   {
    "term": "Faraday's laws",
@@ -953,7 +953,7 @@
   },
   {
    "term": "Electric eel",
-   "meaning": "A fish of South American rivers with thousands of flat cells stacked along their body.",
+   "meaning": "A fish of South American rivers with thousands of flat cells stacked along her body.",
    "example": "A large electric eel can give a shock of more than 600 volts for an instant.",
    "art": "A simple drawing for the card 'Electric eel': a large electric eel can give a shock of more than 600 volts for an instant."
   },
