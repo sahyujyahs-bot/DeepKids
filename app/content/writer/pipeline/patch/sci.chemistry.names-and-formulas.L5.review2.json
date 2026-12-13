@@ -1,0 +1,52 @@
+{
+ "unit": "sci.chemistry.names-and-formulas.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "The same white tablet is called paracetamol in India and acetaminophen in the United States. How can one substance have two names, and does it matter? In this lesson you learn the rules for turning a formula into a name: metal first, -ide and -ate endings, Roman numerals and counting words. You meet ions, the charged atoms whose charges decide every formula of a salt. You also find out who writes the rules, where people still disagree, and what a name can never tell you."
+  },
+  {
+   "op": "set",
+   "path": "terms.2.meaning",
+   "value": "A very small piece of matter, such as an atom, a molecule or an ion. Matter is whatever has mass and takes up room. Science has no final definition of it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.definition",
+   "value": "In the name of a negative ion, -ide means a single element with no oxygen joined to it. The oxide ion is the one exception, because it is the oxygen itself. The ending -ate means the element joined to oxygen. The ending -ite means the same element with one oxygen fewer than the -ate ion."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.do",
+   "value": "Lay the six cards face up on the writer's side. Stand the large book up in front of them, so the builder cannot see them. The empty board lies on the table where both of you can see it. The writer gives the nickname of card 1. The builder lays paper circles on the empty board to build what the nickname tells. The writer looks at the board and at the card, and quietly writes down how many of the five rings are right. Say nothing. The builder clears the board. Do all six."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.1.do",
+   "value": "Make a set for each pair: Na⁺ with Cl⁻, Mg²⁺ with Cl⁻, Al³⁺ with Cl⁻, Mg²⁺ with O²⁻, Na⁺ with O²⁻ and Al³⁺ with O²⁻. Use as many tiles as you need for each, so that no bump sticks out and no notch is left empty. Build one set at a time. Draw it, then write the formula and the name under it. Put the tiles back in the pile before the next pair, so that 2 Al³⁺ tiles and 3 O²⁻ tiles are enough."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.3.parent",
+   "value": "Some food additives have names that fit no rule, or old names such as monosodium glutamate that mix the systems. That is real, and it is a good thing to point out. The Class 4 lesson on formulas read a toothpaste tube and an ORS packet to find the elements in a name. Here you sort names by rule and hunt for the ones that break it."
+  },
+  {
+   "op": "set",
+   "path": "quiz.9",
+   "value": {
+    "t": "mcq",
+    "p": "A dissolved salt lowers the freezing point of water about twice as much as the same number of sugar molecules. What does this suggest?",
+    "opts": [
+     "Salt is heavier than sugar",
+     "Salt dissolves faster than sugar",
+     "Salt water is always colder",
+     "Each bit of salt splits into two ions, so there are about twice as many particles"
+    ],
+    "a": 3,
+    "why": "Freezing point drops with the number of particles. Sugar stays as whole molecules, and salt splits into Na⁺ and Cl⁻. This was one of the clues that ions are already there in water, with no current needed.",
+    "outcome": 5
+   }
+  }
+ ]
+}
