@@ -83,7 +83,7 @@ and may have `art`.
 | 11 | `projects` | `[{id, title, days, mins, materials:[{item, qty, buy}], safety, schedule:[{day, mins, what}], flow:[step], record}]` | `days` > 1 makes the planner bring it back each day until done |
 | 12 | `experiments` | same as projects, plus `{question, predict, fair_test, results_table}` | |
 | 13 | `activities` | same as projects | many per unit, each with its own flow |
-| 14 | `videos` | `[{title, channel, youtube, mins, why, check}]` | top 3, not necessarily made for children, accurate to the unit; `youtube` is the video id (embedded); `check` says what was verified and what to verify |
+| 14 | `videos` | `[{title, channel, youtube, mins, why, check}]` | every video that fits the unit (no fixed number), Khan Academy videos that teach its ideas included, not necessarily made for children, accurate to the unit; `youtube` is the video id (embedded); `check` says what was verified and what to verify |
 | 15 | `quiz` | `[item ≥10]`, mostly mcq, each tagged with an `outcome` | a wrong answer adds the unit to the refresher list and lowers topic-level mastery |
 | 16 | `applications` | `["Where this idea is used"]` | |
 | 17 | `spotted` | `[{text, art}]`: where to spot it around us, in India | |

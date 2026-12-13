@@ -34,7 +34,7 @@ You are writing one DeepKids unit for Indian homeschooling families with childre
 - **Life and philosophy:** big questions that connect the science to life, fairness and how we know things. Credit to women and underdogs where the evidence supports it.
 - **Original story:** 600–1300 words, literary, the concept hidden as the key to the turn. Real history is welcome; mark what is imagined in `note`. Do not reuse the water-pourer story or themes listed in `app/content/combined/BRIEF.md`.
 - **Accuracy:** real people, dates, books and findings only. If unsure, leave it out. Put the papers behind surprising claims in `sources.science`.
-- **Videos:** exactly 3. Only use a YouTube id you are sure of; otherwise `"youtube": ""` with `"status": "find-id"` and an honest `check` note.
+- **Videos:** as many as fit the unit, with every fitting Khan Academy video included. Only use a YouTube id you are sure of; otherwise `"youtube": ""` with `"status": "find-id"` and an honest `check` note.
 - **Links and buy:** real sites only (homepages or amazon.in search URLs like the example). Places in India with the city.
 - **Song:** `{"topic_level": "<your topic-level id>", "title": "<a title for the topic's song>", "note": "Topic-level song"}`. No lyrics needed; units of the same topic share one song title.
 - **Art briefs:** every `art` field is a one-sentence picture description (pictures are made later). Charts are data, as in WRITING.md.
