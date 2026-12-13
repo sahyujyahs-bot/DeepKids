@@ -1,4 +1,8 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.plants.flower-parts-and-sexes.L5/expl.0.webp",
+  "drawn": true
+ },
  "expl.13": {
   "src": "media/img/sci.plants.flower-parts-and-sexes.L5/expl.13.webp",
   "drawn": true
@@ -11,6 +15,14 @@
   "src": "media/img/sci.plants.flower-parts-and-sexes.L5/expl.3.webp",
   "drawn": true
  },
+ "summary": {
+  "src": "media/img/sci.plants.flower-parts-and-sexes.L5/summary.webp",
+  "drawn": true
+ },
+ "term.0": {
+  "src": "media/img/sci.plants.flower-parts-and-sexes.L5/term.0.webp",
+  "drawn": true
+ },
  "term.1": {
   "src": "media/img/sci.plants.flower-parts-and-sexes.L5/term.1.webp",
   "drawn": true
@@ -19,8 +31,44 @@
   "src": "media/img/sci.plants.flower-parts-and-sexes.L5/term.10.webp",
   "drawn": true
  },
+ "term.11": {
+  "src": "media/img/sci.plants.flower-parts-and-sexes.L5/term.11.webp",
+  "drawn": true
+ },
+ "term.15": {
+  "src": "media/img/sci.plants.flower-parts-and-sexes.L5/term.15.webp",
+  "drawn": true
+ },
+ "term.16": {
+  "src": "media/img/sci.plants.flower-parts-and-sexes.L5/term.16.webp",
+  "drawn": true
+ },
  "term.17": {
   "src": "media/img/sci.plants.flower-parts-and-sexes.L5/term.17.webp",
+  "drawn": true
+ },
+ "term.18": {
+  "src": "media/img/sci.plants.flower-parts-and-sexes.L5/term.18.webp",
+  "drawn": true
+ },
+ "term.19": {
+  "src": "media/img/sci.plants.flower-parts-and-sexes.L5/term.19.webp",
+  "drawn": true
+ },
+ "term.2": {
+  "src": "media/img/sci.plants.flower-parts-and-sexes.L5/term.2.webp",
+  "drawn": true
+ },
+ "term.20": {
+  "src": "media/img/sci.plants.flower-parts-and-sexes.L5/term.20.webp",
+  "drawn": true
+ },
+ "term.26": {
+  "src": "media/img/sci.plants.flower-parts-and-sexes.L5/term.26.webp",
+  "drawn": true
+ },
+ "term.29": {
+  "src": "media/img/sci.plants.flower-parts-and-sexes.L5/term.29.webp",
   "drawn": true
  },
  "term.31": {
@@ -35,16 +83,20 @@
   "src": "media/img/sci.plants.flower-parts-and-sexes.L5/term.35.webp",
   "drawn": true
  },
+ "term.39": {
+  "src": "media/img/sci.plants.flower-parts-and-sexes.L5/term.39.webp",
+  "drawn": true
+ },
+ "term.42": {
+  "src": "media/img/sci.plants.flower-parts-and-sexes.L5/term.42.webp",
+  "drawn": true
+ },
  "term.6": {
   "src": "media/img/sci.plants.flower-parts-and-sexes.L5/term.6.webp",
   "drawn": true
  },
  "term.9": {
   "src": "media/img/sci.plants.flower-parts-and-sexes.L5/term.9.webp",
-  "drawn": true
- },
- "summary": {
-  "src": "media/img/sci.plants.flower-parts-and-sexes.L5/summary.webp",
   "drawn": true
  }
 }
