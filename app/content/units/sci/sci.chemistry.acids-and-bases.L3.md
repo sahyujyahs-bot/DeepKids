@@ -1,9 +1,9 @@
 # Acids and bases: how red cabbage water tells sour things from soapy things
 `sci.chemistry.acids-and-bases.L3`
 
-**Summary.** Lemon juice tastes sour and soap feels slippery. How can you tell which is which without tasting? In this lesson you will make a colour-changing liquid from red cabbage, test kitchen liquids with it, and watch lemon juice fizz on cooking soda.
+**Summary.** An acid tastes sour and a base feels slippery, and red cabbage water shows which is which by its colour. Acids give hydrogen ions to water, as in HCl + H2O → Cl− + H3O+. Bases give hydroxide ions or take hydrogen ions. When the two meet they use each other up and make water, as in H3O+ + OH− → 2 H2O. The pH scale puts every watery liquid on one line from 0 to 14.
 
-**Intro.** *Blend two red cabbage leaves with water and strain it. The water is deep purple. Now squeeze in a few drops of lemon juice. It turns pink at once. Why does a sour lemon change the colour of cabbage water?* Red cabbage leaves hold a purple colour that changes when it meets something sour or something soapy. In this lesson you make cabbage water and test liquids from your own kitchen. You line them up from pinkest to greenest. You find out what acids and bases are, which living beings make acids, and why strong acids and bases are never used in experiments.
+**Intro.** *Blend two red cabbage leaves with water and strain it. The water is deep purple. Now squeeze in a few drops of lemon juice. It turns pink at once. Why does a sour lemon change the colour of cabbage water?* You make cabbage water and test eight liquids from your own kitchen. You line them up from pinkest to greenest. You drip lemon juice on cooking soda and watch it fizz, then add soda water to pink cabbage water and see it turn purple again. You also meet living beings who make acids, such as curd bacteria and weaver ants, and learn why strong acids and bases are never tested by touch or taste.
 
 ## Learning outcomes
 0. I can say that sour foods like lemon, vinegar, tamarind and curd contain acids, and that soap, detergent and cooking soda are bases.
@@ -15,51 +15,49 @@
 6. I can tell how Nicolas Lémery's idea of spiky acid particles was replaced when chemists found what all acids share.
 
 ## Terms
-- **Acid**: A substance that tastes sour and turns red cabbage water pink or red. Weak acids are in many foods. Strong acids burn. *e.g.* Lemon juice has citric acid in it. That is why it tastes sour.
-- **Base**: A substance that is the opposite of an acid. Bases in water feel slippery, and they turn red cabbage water blue, green or yellow. Strong bases burn too. *e.g.* Soapy water is a base. It feels slippery between your fingers.
-- **Alkali**: A base that dissolves in water. The word comes from Arabic and means 'the ashes', because people once made alkalis from burnt plants. *e.g.* Cooking soda dissolved in water makes an alkali.
-- **Neutral**: Neither an acid nor a base. A neutral liquid leaves red cabbage water purple. *e.g.* Pure water, sugar water and salt water are neutral.
-- **Indicator**: Something that changes colour to show whether a liquid is an acid, a base or neutral. *e.g.* Red cabbage water is an indicator. So is turmeric, which turns red in soapy water.
+- **Acid**: A substance that gives hydrogen ions to water. It tastes sour and turns red cabbage water pink or red, such as lemon juice, vinegar and curd. *e.g.* Hydrochloric acid in water: HCl + H2O → Cl− + H3O+. The H3O+ makes the liquid acidic.
+- **Base**: A substance that is the opposite of an acid. It feels slippery in water and turns red cabbage water blue, green or yellow, such as soap, detergent and cooking soda. *e.g.* Soapy water is a base. It feels slippery between your fingers.
+- **Alkali**: A base that dissolves in water. The word comes from the Arabic al-qaly, 'the ashes', because people once made alkalis from burnt plants, such as chuna and washing soda. *e.g.* Chuna in water: Ca(OH)2 → Ca2+ + 2 OH−. The OH− makes the water an alkali.
+- **Neutral**: Neither an acid nor a base. A neutral liquid leaves red cabbage water purple, such as pure water. *e.g.* Sugar water and salt water are neutral.
+- **Indicator**: Something that changes colour to show whether a liquid is an acid, a base or neutral, such as red cabbage water or turmeric. *e.g.* Turmeric turns red in soapy water, so a turmeric stain shows that the water is a base.
 - **Pigment**: A substance that gives something its colour. The purple pigment in red cabbage is called anthocyanin. *e.g.* Anthocyanin pigments also colour jamun, black grapes and butterfly pea flowers.
-- **pH scale**: A line of numbers from 0 to 14 that says how acidic or basic a liquid is. 7 is neutral. Below 7 is acid. Above 7 is base. *e.g.* Lemon juice is about 2 on the pH scale. Pure water is 7. Soapy water is about 10.
-- **Neutralise**: To mix an acid and a base so that they use each other up, and the mixture comes closer to neutral. *e.g.* Add soda water to pink, lemony cabbage water, and it turns purple again.
-- **Carbon dioxide**: A gas with no colour. It makes the bubbles when an acid meets cooking soda. *e.g.* Lemon juice on cooking soda fizzes. The bubbles are carbon dioxide.
+- **pH scale**: A line of numbers from 0 to 14 that says how acidic or basic a liquid is. 7 is neutral, below 7 is acid, and above 7 is base. *e.g.* Lemon juice is about 2 on the pH scale, pure water is 7, and soapy water is about 10.
+- **Neutralise**: To mix an acid and a base so that they use each other up and the mixture comes closer to neutral, as H3O+ + OH− → 2 H2O. *e.g.* Add soda water to pink, lemony cabbage water, and it turns purple again.
+- **Carbon dioxide**: A gas with no colour, written CO2. It makes the bubbles when an acid meets cooking soda, such as vinegar on soda. *e.g.* Vinegar on cooking soda fizzes: CH3COOH + NaHCO3 → CH3COONa + H2O + CO2.
 
 ## Explanations
 ### What an acid is · *defined*
-**Definition:** An acid is a substance that tastes sour, turns red cabbage water pink or red, and fizzes with cooking soda. In water, an acid gives out tiny charged particles of hydrogen.
+**Definition:** An acid is a substance that tastes sour, turns red cabbage water pink or red, and fizzes with cooking soda. In water, an acid gives out tiny charged hydrogen particles.
 
-The word acid comes from the Latin word acidus, which means sour. Many foods we eat every day contain weak acids. Lemon juice has citric acid. Vinegar has acetic acid. Tamarind has tartaric acid. Curd and buttermilk have lactic acid. These acids are weak, so they are safe to eat. Strong acids are a different matter. The acid in a car battery and many toilet cleaners can burn skin and eyes. So we never taste or touch a liquid to find out if it is an acid. We use an indicator instead.
+An acid is a substance that gives hydrogen ions to water. That is why it tastes sour and turns red cabbage water pink or red. The word comes from the Latin acidus, which means sour. Hydrochloric acid shows the idea: HCl + H2O → Cl− + H3O+. Each HCl particle hands a hydrogen ion to a water particle. The water turns into H3O+, and that is what makes the liquid acidic. Foods hold weak acids, which are safe to eat. Lemon has citric acid, vinegar has acetic acid, tamarind has tartaric acid, and curd has lactic acid. Strong acids, like the one in a car battery or a toilet cleaner, burn skin and eyes. So we never taste or touch an unknown liquid to find out. We use an indicator.
 - e.g. Rasam tastes sour because of the tamarind and tomato in it.
 - e.g. Raw mango and amla taste sour because they contain acids.
-- e.g. Toilet cleaners often contain a strong acid. They are kept high up, away from children.
-- e.g. Kokum, which is used in Konkan curries and sol kadhi, tastes sour too.
+- e.g. Toilet cleaners often contain a strong acid, so they are kept high up, away from children.
 - **Lavoisier (1770s):** Thought oxygen is what makes a substance an acid. Later this was shown wrong.
 - **Arrhenius (1884), Brønsted and Lowry (1923), and Lewis (1923):** Gave three growing meanings of acid: gives hydrogen ions in water; gives a hydrogen ion to something; takes a pair of electrons. Chemists use whichever fits the job.
 ### What a base is · *defined*
-**Definition:** A base is a substance that is the opposite of an acid. Bases turn red cabbage water blue, green or yellow. In water, bases feel slippery. A base that dissolves in water is called an alkali.
+**Definition:** A base is a substance that is the opposite of an acid. Bases turn red cabbage water blue, green or yellow, and feel slippery in water. A base that dissolves in water is called an alkali.
 
-Soap, detergent powder and cooking soda are bases. Soapy water feels slippery between your fingers. Bases also taste bitter, but we never taste them to find out. A weak base like cooking soda is safe in small amounts, and we cook with it. Strong bases burn. Chuna, the white lime paste used on betel leaves and for whitewash, is a strong base. Drain cleaners are strong bases too. A strong base can hurt the eyes even more than an acid, so these stay with grown-ups only. Long ago, people made alkalis by soaking the ashes of burnt plants in water. That is where the word alkali comes from: the Arabic al-qaly, the ashes. Cooks in Assam still do this to make khar, a dish of raw papaya and pulses, using water filtered through burnt banana peel.
+A base takes hydrogen ions from water or from an acid, and many bases give out hydroxide ions, OH−, when they dissolve. Chuna, the white lime paste, shows it: Ca(OH)2 → Ca2+ + 2 OH−. The OH− is what makes the water basic. Soap, detergent powder and cooking soda are bases, and soapy water feels slippery between your fingers. Bases taste bitter, but we never taste them to find out. Cooking soda is a weak base, safe in small amounts, but strong bases burn. Chuna and drain cleaners are strong bases, and they can hurt the eyes even more than an acid does, so they stay with grown-ups. Long ago, people made alkalis by soaking plant ashes in water, and the word alkali comes from the Arabic al-qaly, the ashes. Cooks in Assam still do this to make khar, a dish of raw papaya and pulses, using water filtered through burnt banana peel.
 - e.g. Cooking soda makes bajji and dhokla batter puff up.
-- e.g. Detergent powder in water feels slippery, because it is a base.
 - e.g. Chuna in a paan shop is a strong base. It can burn the mouth and eyes if it is used carelessly.
 - e.g. In Assam, khar is cooked with the ashy water from burnt banana peel, which is an alkali.
 - **Ayurveda and Sushruta:** Used kshara, an alkali made from the ash of plants, to treat wounds and growths.
 - **Modern chemistry:** A base takes a hydrogen ion from an acid, which is why the two cancel each other.
-### How red cabbage water shows acids and bases · *defined*
+### Red cabbage water as an indicator · *defined*
 **Definition:** An indicator is a substance whose colour changes with how acidic or basic a liquid is. Red cabbage water is an indicator because of its purple pigment, anthocyanin.
 
-Red cabbage leaves are full of a purple pigment called anthocyanin. When you blend the leaves with water, the pigment comes out into the water. Each tiny particle of the pigment changes its shape a little when it meets an acid or a base. A particle with a different shape soaks up different colours of light. So the light that reaches your eye has a different colour, and we see a different colour. In a strong acid the water turns red. In a weak acid it turns pink. In plain water it stays purple. In a weak base it turns blue, then blue-green. In a strong base it turns green and then yellow. Turmeric is an indicator too, but it shows only two colours: yellow, or red in a base. Cabbage water shows many.
+Red cabbage water is an indicator, a liquid that changes colour to show an acid or a base. Red cabbage leaves are full of a purple pigment called anthocyanin. When you blend the leaves with water, the pigment comes out into the water. Each tiny particle of the pigment changes its shape a little when it meets an acid or a base. A particle with a different shape soaks up different colours of light, so we see a different colour. In a strong acid the water turns red, and in a weak acid pink. In plain water it stays purple. In a weak base it turns blue, then blue-green. In a strong base it turns green and then yellow. Turmeric is an indicator too, but it shows only two colours: yellow, or red in a base.
 - e.g. Lemon juice turns cabbage water pink.
 - e.g. Cooking soda water turns cabbage water blue or blue-green.
 - e.g. Detergent water turns cabbage water green.
 - **Robert Boyle:** In the 1600s he found that syrup of violets turned red with acid and green with base. This was an early indicator.
 - **Indian households:** Have long used turmeric, which turns red with soap or lime. The kumkum used in worship is made from turmeric and slaked lime, a chemical test used as a tradition.
-### One line from sour to soapy: the pH scale · *defined*
+### The pH scale · *defined*
 **Definition:** The pH scale is a line of numbers from 0 to 14. It says how acidic or basic a watery liquid is. 7 is neutral. The smaller the number, the stronger the acid. The bigger the number, the stronger the base.
 
-People used to sort liquids into two boxes: acids and alkalis. But liquids are not all equally sour or equally soapy. In 1909, a Danish chemist called Søren Sørensen, working at the Carlsberg Laboratory in Copenhagen, gave each liquid a number. He called it pH. Today we know that even plain water holds a tiny number of charged hydrogen particles, which are the acid kind. It also holds a tiny number of another kind of charged particle, which is the base kind. In plain water there are equal amounts of both. An acid adds more of the acid kind. A base adds more of the base kind. So every watery liquid has a place on the line. Lemon juice is about 2. Vinegar is about 3. Buttermilk is about 4 or 5. Milk is about 6 or 7. Pure water is 7. Cooking soda water is about 8. Soapy water is about 9 or 10. Detergent water is about 10 or 11. Red cabbage water lets you see these places as colours.
-- e.g. Rainwater is a little acidic, about 5 to 6, because it takes in carbon dioxide from the air.
+The pH scale is a line of numbers from 0 to 14 that says how acidic or basic a watery liquid is. 7 is neutral, below 7 is acid, and above 7 is base. In 1909, a Danish chemist called Søren Sørensen, working at the Carlsberg Laboratory in Copenhagen, gave each liquid a number and called it pH. Even plain water holds a tiny number of hydrogen ions and hydroxide ions, because a few water particles split: 2 H2O ⇌ H3O+ + OH−. The two arrows mean the change runs both ways. In plain water the two kinds are equal in number. An acid adds more H3O+, and a base adds more OH−. So every watery liquid has a place on the line. Lemon juice is about 2, vinegar about 3, and buttermilk about 4 or 5. Milk is about 6 or 7, pure water is 7, and cooking soda water is about 8. Soapy water is about 9 or 10, and detergent water about 10 or 11.
+- e.g. Rainwater is a little acidic, about 5 to 6, because it takes in carbon dioxide from the air: CO2 + H2O ⇌ H2CO3. The H2CO3 is carbonic acid, a weak acid.
 - e.g. Sea water is a little basic, about 8.
 - e.g. Your blood stays very close to 7.4, whatever you eat.
 - **Soren Sorensen:** A Danish chemist who invented the pH scale in 1909 at the Carlsberg brewery, to keep track of acids in beer making.
@@ -67,24 +65,24 @@ People used to sort liquids into two boxes: acids and alkalis. But liquids are n
 ### When an acid meets a base · *defined*
 **Definition:** When an acid and a base are mixed, they react and use each other up. This is called neutralising. The mixture moves towards neutral. Water is made, and so is a new substance called a salt.
 
-Drop lemon juice on cooking soda and it fizzes. The acid and the base react, and the bubbles are a gas called carbon dioxide. Now try it in cabbage water. Pink lemony cabbage water turns purple again when you add enough soda water. Add more soda water, and it goes on to blue and then green. So you can move a liquid along the colour line in both directions. The acid particles from the lemon join up with base particles from the soda and make water. Later units go further into this, with antacid tablets and the acid in our stomach.
+When an acid meets a base, they use each other up. This is called neutralising. The hydrogen ions of the acid join the hydroxide ions of the base and make water: H3O+ + OH− → 2 H2O. The mixture moves towards neutral, and a salt is left behind. Drop vinegar on cooking soda and it fizzes: CH3COOH + NaHCO3 → CH3COONa + H2O + CO2. The acid and the base make a salt, water and carbon dioxide, and the bubbles are the carbon dioxide. Lemon juice fizzes the same way, because citric acid is an acid too. Try it in cabbage water. Pink lemony cabbage water turns purple when you add enough soda water, and then blue and green if you add more. So you can move a liquid along the colour line in both directions.
 - e.g. Lemon juice dripped on cooking soda fizzes for a few seconds.
-- e.g. Dosa and idli batter sometimes get a pinch of cooking soda. It reacts with the sour batter and makes extra bubbles of gas, so the idlis come out light.
+- e.g. Dosa and idli batter sometimes get a pinch of cooking soda. It reacts with the acid in the sour batter: H3O+ + HCO3− → 2 H2O + CO2. The extra gas bubbles make the idlis light.
 - **Svante Arrhenius:** In the 1880s he explained neutralising as acid's hydrogen ions joining with base's hydroxide ions to make water.
 - **Johannes Bronsted and Thomas Lowry:** In 1923 each independently said an acid hands a hydrogen ion to a base. This also works in liquids that are not water.
 ### Living beings that make acids · *defined*
 **Definition:** Many living beings make acids in their bodies and use them to protect themselves, to keep their food, or to break food down.
 
-The bacteria who turn milk into curd have a problem. Many other microbes want to eat the same milk. So curd bacteria eat the milk sugar and give out lactic acid. The milk turns sour and thick. Many of the microbes that would spoil milk grow badly in sour milk, so the curd bacteria keep the milk for themselves. That is also why curd keeps longer than milk. Weaver ants, the orange-red ants who build nests of leaves in mango trees, must guard their nests against much bigger animals. They bite, and then they squirt formic acid into the bite. It stings, so the attacker goes away. Formic acid is named after ants: formica is the Latin word for ant. Your own stomach makes a strong acid too. It helps break down food and kills many germs that you swallow.
+Many living beings make acids and use them to protect themselves, to keep their food, or to break food down. The bacteria who turn milk into curd eat the milk sugar, lactose, and give out lactic acid: C12H22O11 + H2O → 4 C3H6O3. One lactose and one water make four lactic acid particles. The milk turns sour and thick. Many microbes that would spoil milk grow badly in sour milk, so the curd bacteria keep the milk for themselves. Weaver ants, the orange-red ants who build leaf nests in mango trees, guard their nests with formic acid, HCOOH. They bite, and then squirt formic acid into the bite. It stings, so the attacker goes away. Formic acid is named after ants: formica is the Latin word for ant. Your own stomach makes hydrochloric acid, HCl. It helps break down food and kills many germs that you swallow.
 - e.g. Curd set overnight in a warm kitchen is more sour than curd set for a few hours.
 - e.g. A weaver ant's bite stings because of the formic acid squirted into it.
-- e.g. Idli, dosa and white dhokla batter turn sour as the batter ferments, because the bacteria in the batter make acid.
+- e.g. Idli, dosa and white dhokla batter turn sour as they ferment, because the bacteria in the batter make acid.
 - **Ants and stinging nettles:** Make formic acid to hurt or warn off a predator. The word formic comes from formica, the Latin for ant.
 - **Curd-making microbes:** Bacteria that turn milk to curd make lactic acid. The sour acid keeps harmful microbes out, so the curd keeps.
 ### Why red cabbage is purple · *idea*
 **Definition:** Scientists think the purple anthocyanin pigments help protect a plant's leaves from strong sunlight and from cold. They are still studying exactly how.
 
-Green cabbage and red cabbage are the same kind of plant. Red cabbage makes a lot of anthocyanin. Many plants make more of these pigments when they are in bright sun or cold weather. The pigment sits near the surface of the leaf and seems to work like a light shade. It soaks up some of the strongest light before it reaches the parts of the leaf that make food. It may also help the leaf cope with cold. Anthocyanins also colour many fruits and flowers, such as jamun and black grapes. Those bright colours help call birds and insects. Scientists agree that anthocyanins do several jobs, and they still argue about which job matters most for each plant.
+Red cabbage and green cabbage are the same kind of plant. Red cabbage makes a lot of anthocyanin, the purple pigment. Scientists think the pigment helps protect the leaves from strong sunlight and from cold, and they are still studying exactly how. Many plants make more of these pigments in bright sun or cold weather. The pigment sits near the surface of the leaf and seems to work like a light shade. It soaks up some of the strongest light before it reaches the parts of the leaf that make food. It may also help the leaf cope with cold. Anthocyanins also colour fruits and flowers, and those bright colours help call birds and insects. Scientists agree that anthocyanins do several jobs, and they still argue about which job matters most for each plant.
 - e.g. Young mango leaves are often reddish-brown before they turn green. Scientists think the red pigment shades the soft new leaf.
 - e.g. Jamun fruit stains your tongue purple with anthocyanin.
 - **Sun-protection idea:** The purple pigments (anthocyanins) shield the leaves from strong light and cold.
@@ -601,6 +599,12 @@ Thatha took out his old recipe notebook. Under 'Red cabbage poriyal' he wrote: "
 - **How To Make Red Cabbage Indicator With Kids At Home** (MEL Science, 4 min) id `xhEKyuY_SCA`: Shows how to make red cabbage water and test liquids with it, much like the Cabbage Colour Line test. Good to watch before you start, or after, to compare colours. *Check:* Id, title and channel confirmed through YouTube's public oEmbed lookup. Not watched from here, so the length is a guess and the liquids used may differ from ours: a parent should preview it.
 - **Color changing Tea** (Reactions, 3 min) id `ORl6EKQI1ws`: Shows butterfly pea flower tea changing colour when lemon juice is added. Useful with the Colour Changer Without Cabbage challenge. *Check:* Id, title and channel confirmed through YouTube's public oEmbed lookup. Reactions is the video channel of the American Chemical Society. Not watched from here, so the length is a guess: a parent should preview it.
 - **Acids and Bases for Kids | Learn the difference between an acid and a base** (Learn Bright, 9 min) id `ivRczDkilAI`: A plain explanation for children of what acids and bases are, with everyday examples and the pH scale. *Check:* Id, title and channel confirmed through YouTube's public oEmbed lookup. A search listing gave the length as about 9 minutes. Not watched from here: a parent should preview it.
+- **Properties of acids and bases | Middle school chemistry** (Khan Academy, 7 min) id `028VyNbK2bY`: You see how sour acids and slippery bases behave, and how to tell them apart. *Check:* Khan Academy video; YouTube's own oEmbed page confirms the title and channel. The description was not read. Length from the search listing.
+- **The pH scale | Middle school chemistry** (Khan Academy, 8 min) id `qCDSfihEhno`: You see the pH line from 0 to 14 and where everyday liquids sit on it. *Check:* Khan Academy video; YouTube's own oEmbed page confirms the title and channel. The description was not read. Length from the search listing.
+- **Neutralization Reaction | Middle School Science** (Khan Academy India - English, 6 min) id `sra__tR7QZE`: You see an acid and a base use each other up, as in neutralising with an antacid. *Check:* Khan Academy video; YouTube's own oEmbed page confirms the title and channel. The description was not read. Length from the search listing.
+- **Intro to acids and bases | Chemistry** (Khan Academy, 12 min) id `ja7p_tzTTEA`: You see what acids and bases do in water, with the hydrogen ions and the equations written out. *Check:* Khan Academy video; YouTube's own oEmbed page confirms the title and channel. The description was not read. Length from the search listing.
+- **Litmus solution (Natural indicator) | Acids, bases, and salts | Chemistry** (Khan Academy India - English, 10 min) id `uwfSiFlqt10`: You see how a natural indicator changes colour in an acid and in a base, like cabbage water. *Check:* Khan Academy video; YouTube's own oEmbed page confirms the title and channel. The description was not read. Length from the search listing.
+- **Baking soda | Acids, bases, and salts | Chemistry** (Khan Academy India - English, 8 min) id `UHRIptTczTI`: You see what cooking soda is and how it fizzes when it meets an acid. *Check:* Khan Academy video; YouTube's own oEmbed page confirms the title and channel. The description was not read. Length from the search listing.
 
 ## Quiz
 1. (mcq) Which of these tastes sour because it contains an acid?  
@@ -629,7 +633,7 @@ Thatha took out his old recipe notebook. Under 'Red cabbage poriyal' he wrote: "
    **Answer:** Chuna (lime paste). *Why:* Chuna is a strong base and can burn skin and eyes. Cooking soda is a weak base and curd is a weak acid, both safe in food.
 9. (mcq) Soda water is added spoon by spoon to pink lemony cabbage water. What happens to the colour?  
    Options: It gets pinker / It turns red and stays red / It turns purple, then blue  
-   **Answer:** It turns purple, then blue. *Why:* The base uses up the acid, so the colour moves back to purple, then on to blue as more base is added.
+   **Answer:** It turns purple, then blue. *Why:* The base uses up the acid: H3O+ + OH− → 2 H2O. So the colour moves back to purple, then on to blue as more base is added.
 10. (mcq) Curd bacteria turn milk sour. How does the sourness help the bacteria?  
    Options: It makes the milk sweeter for them / It keeps the milk warm / Many other microbes grow badly in sour milk, so the bacteria keep the milk for themselves  
    **Answer:** Many other microbes grow badly in sour milk, so the bacteria keep the milk for themselves. *Why:* The acid keeps many other microbes away, so the curd bacteria have the milk sugar to themselves.
@@ -639,13 +643,14 @@ Thatha took out his old recipe notebook. Under 'Red cabbage poriyal' he wrote: "
 
 ## Applications
 - Cooks add lemon, tamarind or curd to give food a sour taste and to help it keep.
-- Cooking soda reacts with the sour in batter and makes gas bubbles, so bajji, dhokla and some idlis come out light.
+- Cooking soda reacts with the acid in batter and makes carbon dioxide bubbles, as in H3O+ + HCO3− → 2 H2O + CO2. That is why bajji, dhokla and some idlis come out light.
 - Soap and detergent are bases that help lift grease and dirt off skin and clothes.
 - Farmers test the pH of their soil, because many crops grow best in soil that is close to neutral.
 - Water works test drinking water's pH to keep it safe and to stop pipes from rusting.
 - Swimming pools are checked with indicators every day so the water does not sting eyes.
 - Doctors measure the pH of blood, because the body must keep it close to 7.4.
 - Pickles stay good for months because their acid and salt stop many microbes from growing.
+- An antacid tablet for a sour stomach is a weak base that neutralises extra stomach acid. For example, Mg(OH)2 + 2 HCl → MgCl2 + 2 H2O: the base and the acid make a salt and water.
 
 ## Spotted around us
 - The lemon squeezed over poriyal, a plate of bhel or a plate of biryani.

@@ -1,9 +1,9 @@
 # Polymers: how lined-up chains, twists and ties decide whether a material bends, stretches or snaps
 `sci.chemistry.polymers.L4`
 
-**Summary.** A sheet of newspaper tears straight one way and crooked the other. Why? In this lesson you will tear newspaper both ways, make a cornflour film with and without glycerine to see what changes, and twist cotton wisps into a thread that holds.
+**Summary.** Many materials are polymers: very long chains of small pieces joined together. When the chains line up, the material is strong in that direction, like paper tearing straight along its grain. Twist holds short fibres together into a thread. Water, heat and plasticisers let chains slide, and ties between chains, called cross-links, stop them sliding at all.
 
-**Intro.** *Take a sheet of newspaper. Tear it from top to bottom. Now tear another sheet from side to side. One tear runs as straight as a ruler. The other wanders about. It is the same kind of paper, and you tore it the same way. So what is different?* Paper is a mat of tiny plant fibres. When it is made, most of the fibres end up lying in one direction. A tear finds it easy to go between lined-up fibres, so it runs straight. Across them, the tear has to break fibres and wanders. In this lesson you find out why lined-up fibres matter, and what the fibres are made of. You twist cotton into thread, cook a plastic-like film from cornflour, and heat plastic strips in hot water. You meet the chemist who found a fibre stronger than steel in a bowl of cloudy liquid.
+**Intro.** *Take a sheet of newspaper. Tear it from top to bottom. Now tear another sheet from side to side. One tear runs as straight as a ruler. The other wanders about. It is the same kind of paper, and you tore it the same way. So what is different?* You will tear newspaper both ways and compare the tears. You will twist wisps of cotton into a thread and pull it to see whether it holds. You will cook a cornflour film with and without glycerine and test which one bends. You will heat plastic strips in hot water and watch what they do. Along the way you meet Stephanie Kwolek, who found a fibre stronger than steel in a bowl of cloudy liquid.
 
 ## Learning outcomes
 0. I can explain that a polymer is a long chain of small pieces called monomers, and give examples that living things make and examples that people make.
@@ -17,65 +17,65 @@
 ## Terms
 - **Monomer**: One small piece that can join to others to make a chain. Mono means one. *e.g.* Glucose, a sugar, is the monomer of starch and cellulose.
 - **Polymer**: A very long molecule made of many monomers joined in a chain. Poly means many. *e.g.* Cotton, hair, rubber and a plastic carry bag are all made of polymers.
-- **Polymerisation**: The joining of monomers, one after another, to make a polymer. *e.g.* A cotton plant joins glucose pieces into cellulose, and a factory joins ethylene pieces into polythene.
-- **Cellulose**: A polymer made of glucose pieces joined into long straight chains. Plants build their walls and fibres from it. *e.g.* Cotton thread and paper are mostly cellulose.
-- **Starch**: A polymer made of the same glucose pieces as cellulose, but joined so the chains coil and branch. Plants store food as starch. *e.g.* Rice, potato and cornflour are mostly starch.
-- **Protein**: A polymer made of pieces called amino acids joined in a chain. Every cell builds proteins. *e.g.* Hair, wool and silk are made of protein.
+- **Polymerisation**: The joining of monomers, one after another, to make a polymer. *e.g.* Ethylene becoming polythene: n CH2=CH2 → (−CH2−CH2−)n. Cotton plants do the same with glucose, making cellulose.
+- **Cellulose**: A polymer made of glucose pieces joined into long straight chains. Plants build their walls and fibres from it. *e.g.* Cotton thread and paper, made of (C6H10O5)n chains.
+- **Starch**: A polymer made of the same glucose pieces as cellulose, but joined so the chains coil and branch. Plants store food as starch. *e.g.* Rice, potato and cornflour.
+- **Protein**: A polymer made of pieces called amino acids joined in a chain. Every cell builds proteins. *e.g.* Hair, wool and silk.
 - **Fibre**: A very thin, thread-like piece of material, much longer than it is wide. *e.g.* A cotton fibre is about as long as your thumb joint. A silk fibre can be hundreds of metres long.
 - **Yarn**: A long thread made by twisting fibres together. *e.g.* The thread in a sari or a cotton towel is yarn.
 - **Spinning**: Twisting loose fibres into a yarn. *e.g.* A takli, a charkha and a coir wheel are all used for spinning.
-- **Plasticiser**: A small molecule that sits between polymer chains and lets them slide past each other, so the material bends more easily. *e.g.* Glycerine makes a cornflour film bend instead of crack.
+- **Plasticiser**: A small molecule that sits between polymer chains and lets them slide past each other, so the material bends more easily. *e.g.* Glycerine in a cornflour film, which lets the film bend instead of crack.
 - **Thermoplastic**: A plastic that softens when heated and hardens again when cooled, so it can be melted and shaped again. *e.g.* A polythene bag and a PET water bottle are thermoplastics.
 - **Thermoset**: A plastic whose chains are tied to each other in many places during making. Once set, it does not melt again, and it burns or cracks if heated too much. *e.g.* The black handle of a pressure cooker is often a thermoset.
 - **Cross-link**: A tie that joins one polymer chain to another. *e.g.* Sulfur makes cross-links in tyre rubber.
 
 ## Explanations
-### How a polymer is built: monomers joined in a chain · *defined*
+### How a polymer is built · *defined*
 **Definition:** A polymer is a very long molecule made of many small pieces, called monomers, joined one after another. Making the chain is called polymerisation.
 
-A chain of paper clips is a good picture. One clip is a monomer. Link thousands together and you have a polymer. In a real polymer, each link is a strong chemical bond between atoms. A polythene bag is made of ethylene monomers joined thousands of times. A PET bottle is made of two kinds of monomer, joined in turn, one kind then the other. Living things build polymers too. A cotton plant joins glucose pieces into cellulose. Every cell in your body joins amino acids into proteins, in the order written in your genes. A chain in a plastic often has ten thousand pieces or more. If each piece were a paper clip, one chain would be about three hundred metres long.
-- e.g. Ethylene monomers joined into polythene, the plastic of a carry bag.
-- e.g. Amino acid monomers joined into silk, wool and hair.
-- e.g. Glucose monomers joined into starch in rice and cellulose in cotton.
-### Same pieces, different chains: starch and cellulose · *defined*
+A chain of paper clips is a good picture. One clip is a monomer, and thousands of clips linked together are a polymer. In a real polymer, each link is a strong chemical bond between atoms. Polythene, the plastic of a carry bag, is made of ethylene monomers: n CH2=CH2 → (−CH2−CH2−)n. This says that n ethylene molecules open their double bonds and join into one long chain. A PET bottle uses two kinds of monomer, joined one kind then the other. Living things build polymers too. A cotton plant joins glucose into cellulose. Every cell joins amino acids into proteins, in the order written in the genes. Two amino acids join like this: 2 C2H5NO2 → C4H8N2O3 + H2O. That shows two glycine molecules making one bond and letting go of one water. A plastic chain often has ten thousand pieces or more. If each piece were a paper clip, one chain would be about three hundred metres long.
+- e.g. Ethylene joined into polythene: n CH2=CH2 → (−CH2−CH2−)n.
+- e.g. Amino acids joined into silk, wool and hair.
+- e.g. Glucose joined into starch in rice and cellulose in cotton: n C6H12O6 → (C6H10O5)n + n H2O.
+### Starch and cellulose · *defined*
 **Definition:** Starch and cellulose are both chains of glucose. The pieces are joined in a slightly different way, so starch chains coil and cellulose chains lie straight.
 
-Rice and cotton are both made of glucose chains. The difference is in the join between one glucose and the next. In starch the join makes the chain curl into a coil, and a coil is easy to pull apart. In cellulose the join keeps the chain straight, so many chains can lie side by side and hold each other tightly. That is why cotton makes a strong fibre and rice makes soft food. Your saliva and your gut have enzymes, which are tools made by cells, that cut the starch joins. When you chew rice for a while, the chains are cut into small sugars, and the rice tastes sweeter. You have no enzyme for the cellulose joins, so you cannot digest cotton. A cow can eat grass because microbes in her stomach cut cellulose for her.
+Rice and cotton are both made of glucose chains: n C6H12O6 → (C6H10O5)n + n H2O. This says that glucose pieces join, each join letting go of one water. The difference is in the join between one glucose and the next. In starch the join makes the chain curl into a coil, and a coil is easy to pull apart. In cellulose the join keeps the chain straight, so many chains lie side by side and hold each other tightly. That is why cotton makes a strong fibre and rice makes soft food. Saliva and the gut have enzymes, tools made by cells, that cut the starch joins: (C6H10O5)n + n H2O → n C6H12O6. This says that water cuts the chain back into sugar, so chewed rice tastes sweeter. People have no enzyme for the cellulose joins, so we cannot digest cotton. A cow can eat grass because microbes in her stomach cut cellulose for her.
 - e.g. Chewed rice tastes sweeter because saliva cuts starch chains into small sugars.
 - e.g. Cotton cannot be digested by people, because we have no tool to cut cellulose.
 - e.g. Termites and cows depend on microbes to digest cellulose.
-### Lined-up chains make a material strong in one direction · *defined*
+### Lined-up chains, strong direction · *defined*
 **Definition:** A material made of chains or fibres is strongest along the direction they line up in, and weakest across it.
 
-Pulling along a chain pulls on strong bonds. Pulling across chains only pulls on the weak holds between neighbours. Newspaper has a grain because most of its fibres lie one way, so it tears straight along the grain. In a factory, plastics are often stretched on purpose, so that the chains line up. A stretched nylon thread is much stronger than the same nylon before it is stretched. Stephanie Kwolek found that her stiff polymer chains lined up by themselves in a liquid, and the fibre she spun was stronger than steel for the same weight. Wood works in the same way. It is hard to snap across the grain, and easy to split along it. Bone is also built of lined-up fibres, so it too is stronger in some directions than in others.
+Pulling along a chain pulls on strong bonds. Pulling across chains only pulls on the weak holds between neighbours. Newspaper has a grain because most of its fibres lie one way, so it tears straight along the grain. Wood is the same: hard to snap across the grain, easy to split along it. Bone is built of lined-up fibres too, so bone is stronger in some directions than others. In a factory, plastics are often stretched on purpose so the chains line up. A stretched nylon thread is much stronger than the same nylon before it is stretched. Stephanie Kwolek found that her stiff polymer chains lined up by themselves in a liquid. The fibre she spun was stronger than steel for the same weight.
 - e.g. Newspaper tears straight along its grain.
 - e.g. Wood splits easily along the grain and is hard to snap across.
 - e.g. Nylon thread is stretched in the factory so the chains line up.
-### Short fibres, long thread: why twist holds · *defined*
+### Short fibres, long thread · *defined*
 **Definition:** A yarn is made of short fibres twisted together. Twisting presses the fibres against each other, and the grip between them holds the yarn together.
 
-A cotton fibre is usually only about two to three centimetres long. A cotton thread on a spool can be hundreds of metres long. No fibre runs from one end of the thread to the other. Each fibre overlaps the ones next to it. When you pull the yarn, the fibres try to slide past each other. The twist squeezes them together, so they grip, and the harder you pull, the harder they grip. With too little twist, the fibres slide out. With too much twist, the yarn curls into loops and kinks. Silk is different. A silkworm spins one fibre hundreds of metres long, so silk needs far less twist. A rope breaks where its twist has been worn loose, because the fibres slide out.
-- e.g. Cotton yarn is made of short fibres that are twisted together.
-- e.g. A coir rope is made of coconut fibres about a hand long, twisted together, and it is strong enough to hold a boat.
-- e.g. Silk is different. A silkworm's cocoon gives one very long fibre.
-### Water, heat and plasticisers loosen the holds between chains · *defined*
+A cotton fibre is usually only about two to three centimetres long, yet a cotton thread on a spool can be hundreds of metres long. No fibre runs from one end to the other. Each fibre overlaps its neighbours. When you pull the yarn, the fibres try to slide past each other. The twist squeezes them together, so they grip, and the harder you pull, the harder they grip. With too little twist, the fibres slide out. With too much, the yarn curls into loops and kinks. Silk is different: a silkworm spins one fibre hundreds of metres long, so silk needs far less twist. A rope breaks where its twist has worn loose, because the fibres slide out.
+- e.g. Cotton yarn: short fibres twisted together.
+- e.g. A coir rope: coconut fibres about a hand long, twisted together, strong enough to hold a boat.
+- e.g. Silk: a silkworm's cocoon gives one very long fibre.
+### Water, heat and plasticisers · *defined*
 **Definition:** Chains in a material are held to each other by weak ties. Water, heat or a plasticiser such as glycerine loosen the ties, so the chains slide and the material bends.
 
-In hair, wool and cotton, chains are held side by side by weak ties called hydrogen bonds. Water gets between the chains and loosens the ties. That is why a curl stretches when wet. In a dry cornflour film, the starch chains stick tightly to each other, so the film is stiff and cracks when you fold it. Glycerine is a small molecule that sits between the chains and keeps them a little apart. Now the chains can slide, and the film bends. Heat does the same thing. Warm chains wiggle more, and holds between them break and form again. That is why a thermoplastic softens in heat. Plastic makers add a lot of plasticiser to PVC to make soft hose, and leave it out to make stiff pipe.
+In hair, wool and cotton, chains are held side by side by weak ties called hydrogen bonds. Water gets between the chains and loosens the ties, so a wet curl stretches. In a dry cornflour film, the starch chains stick tightly to each other, so the film is stiff and cracks when folded. Glycerine, C3H8O3, is a small molecule that sits between the chains and keeps them a little apart. Now the chains slide, and the film bends. Heat does the same. Warm chains wiggle more, and the holds between them break and form again, so a thermoplastic softens in heat. Makers add a lot of plasticiser to PVC for soft hose, and leave it out for stiff pipe.
 - e.g. A wet curl stretches and springs back when dry.
 - e.g. Glycerine turns a stiff starch film into a bendy one.
-- e.g. A soft PVC garden hose has plasticiser added, and a stiff PVC pipe is the same polymer without it.
-### Thermoplastics and thermosets: tied loosely or tied everywhere · *defined*
+- e.g. Soft PVC garden hose has plasticiser added. Stiff PVC pipe is the same polymer without it.
+### Thermoplastics and thermosets · *defined*
 **Definition:** A thermoplastic has chains that are free to slide when heated, so it softens and can be shaped again. A thermoset has chains tied to each other in many places, so it does not melt.
 
-A thermoplastic is like a bowl of cooked noodles. Warm it and the noodles slide. Cool it and they hold their new shape. Polythene, PET and polystyrene are thermoplastics, and so they can be melted and recycled. A thermoset is like a fishing net. The strands are tied at every crossing, so heat cannot make them slide. Leo Baekeland made the first fully man-made plastic, Bakelite, in 1907, and it was a thermoset. Pressure cooker handles are often made of a similar kind of plastic, because they must not soften on the stove. A thermoset cannot be melted and moulded again. Heated too much, it chars. Tyre rubber is a lightly tied thermoset. Ties placed here and there keep it stretchy, and many ties make it hard.
+A thermoplastic is like a bowl of cooked noodles. Warm it and the noodles slide. Cool it and they hold their new shape. Polythene, PET and polystyrene are thermoplastics, so they can be melted and recycled. A thermoset is like a fishing net, tied at every crossing, so heat cannot make the strands slide. Leo Baekeland made the first fully man-made plastic, Bakelite, in 1907, and it was a thermoset. Pressure cooker handles are often a similar plastic, because they must not soften on the stove. Heated too much, a thermoset chars instead of melting. Tyre rubber is a lightly tied thermoset. Sulfur ties join the chains here and there, which keeps the rubber stretchy. Many ties make it hard.
 - e.g. A PET bottle is a thermoplastic and can be melted and reshaped.
 - e.g. A black pressure cooker handle is a thermoset and does not soften on the stove.
-- e.g. Tyre rubber is tied by cross-links made with sulfur.
-### Is a pressure cooker handle one giant molecule? · *debated*
-In a thermoset, the strong ties run through the whole piece. Every atom is joined to the others by strong bonds. If you trace a path along the bonds, you can reach almost any atom from any other. So some chemists say that a thermoset handle is one single giant molecule. Others say that a molecule is a particular group of atoms with a particular size, and a net of unknown size is not one. Nobody has to settle this to use the handle, but it shows how a word like molecule gets stretched when we look closely.
+- e.g. Tyre rubber: chains tied by cross-links made with sulfur.
+### Is a handle one giant molecule? · *debated*
+In a thermoset, the strong ties run through the whole piece. If you trace a path along the bonds, you can reach almost any atom from any other. So some chemists say a thermoset handle is one single giant molecule. Others say a molecule is a particular group of atoms with a particular size, and a net of unknown size is not one. Nobody has to settle this to use the handle. It shows how a word like molecule gets stretched when we look closely.
 - e.g. A pressure cooker handle is made of a thermoset.
-- e.g. A rubber band that has been treated with sulfur has its chains tied together in a loose net.
+- e.g. A rubber band treated with sulfur has its chains tied together in a loose net.
 - **Some chemists:** Yes. All the atoms are joined by strong bonds into one connected piece, so it is one giant molecule.
 - **Other chemists:** No. A molecule means a group of atoms with a set size and shape. A net that could be any size is a network, not a molecule.
 
@@ -621,6 +621,8 @@ The next storm came a week later. Anitha stood on the steps with a torch. The wi
 - **Spinning Cotton on a Takli Support Spindle** (Spin2Weave, 5 min) id `RUHMTsfhshY`: To watch fibres being drawn out and twisted into yarn, as in the Takli project. *Check:* Id confirmed with YouTube (title and channel match). A parent should preview it first.
 - **Stephanie Kwolek: the discovery of Kevlar** (Marloes Peeters, 5 min) id `OehW5i8AMBc`: To hear how Stephanie Kwolek spun a cloudy liquid into a fibre stronger than steel. *Check:* Id confirmed with YouTube (title and channel match). A parent should preview it first.
 - **Why does Shrink Plastic... Shrink?** (Super Science with Simon, 5 min) id `NjUp_nAJC9M`: To see stretched chains coil up again when heated. *Check:* Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it.
+- **Introduction to Polymers and Synthetic Fibers | Middle School Science | Khan Academy** (Khan Academy India - English, 5 min) id `e1PDpTKJtGY`: You will see that polymers are long chains of repeating units, and meet natural and man-made fibres. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
+- **Plastics & Types of Plastics | Middle School Science | Khan Academy** (Khan Academy India - English, 6 min) id `oI1bhCaEWR8`: You will see how plastics are polymers and how thermoplastics and thermosets differ. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
 
 ## Quiz
 1. (mcq) Which of these describes a polymer best?  

@@ -1,9 +1,9 @@
 # Kinds of chemical reactions: joining, splitting, swapping and burning
 `sci.chemistry.kinds-of-reactions.L4`
 
-**Summary.** Squeeze lemon into milk and curds form, and a second squeeze makes no more. Why does it stop? In this lesson you will find out which ran out, heat a powder to see if it splits, and build one reaction each of four kinds.
+**Summary.** Reactions can be sorted by what the atoms do: they join, split, swap or burn with oxygen. In every kind, the atoms stay the same and only change partners. A reaction stops as soon as one reactant is used up. An equation such as 2 H2 + O2 → 2 H2O shows what goes in and what comes out.
 
-**Intro.** *A cook squeezes lemon juice into hot milk to make paneer. The milk was a liquid, and the lemon juice was a liquid. So where did the solid curds come from?* The curds were in the milk all along, as tiny clusters too small to see. The acid in the lemon juice changed them, so they stuck together and came out as a solid. That is one kind of chemical reaction. In this lesson you meet four kinds. In a joining reaction, two substances become one. In a splitting reaction, one substance becomes two or more. In a swapping reaction, substances exchange parts. In burning, a fuel reacts with oxygen and gives out heat and light. You make curds, heat baking soda under a cold lid, mix plaster and shake soap with vinegar.
+**Intro.** *A cook squeezes lemon juice into hot milk to make paneer. The milk was a liquid, and the lemon juice was a liquid. So where did the solid curds come from?* You will make curds from hot milk and lemon juice, then test the leftover whey to see which one ran out. You will mix plaster of Paris with water and feel it grow warm and hard. You will shake soap with vinegar and watch the water turn milky. Along the way you will heat baking soda under a cold lid, see water drops form, and write each reaction as an equation.
 
 ## Learning outcomes
 0. I can say what reactants and products are, and that a reaction breaks old bonds and makes new ones.
@@ -16,94 +16,94 @@
 7. I can sort a reaction into its kind, and say when one reaction fits two kinds.
 
 ## Terms
-- **Chemical reaction**: A change in which substances turn into new substances. The atoms stay the same, but they end up with new partners. *e.g.* Lemon juice and hot milk react. They make curds and whey, which are new substances.
-- **Reactant**: A substance that you start with in a reaction. It is used up as the reaction goes on. *e.g.* In making curds, the reactants are the milk protein and the acid in lemon juice.
+- **Chemical reaction**: A change in which substances turn into new substances. The atoms stay the same, but they get new partners. *e.g.* Lemon juice and hot milk react and make curds and whey, which are new substances.
+- **Reactant**: A substance you start with in a reaction. It is used up as the reaction goes on. *e.g.* In 2 H2 + O2 → 2 H2O, hydrogen and oxygen are the reactants.
 - **Product**: A new substance that a reaction makes. *e.g.* When plaster of Paris sets, the product is a hard solid called gypsum.
-- **Bond**: The hold between two atoms that are joined. A reaction breaks some bonds and makes new ones. *e.g.* In water, one oxygen atom has a bond to each of two hydrogen atoms.
-- **Joining reaction**: A reaction in which two or more substances become one new substance. Chemists also call it a combination reaction. *e.g.* Plaster of Paris and water join and become one hard solid.
-- **Splitting reaction**: A reaction in which one substance becomes two or more new substances. Chemists also call it a decomposition reaction. *e.g.* Heat splits baking soda into washing soda, water and carbon dioxide.
-- **Swapping reaction**: A reaction in which substances exchange parts. Chemists also call it a displacement reaction. *e.g.* Soap and vinegar swap parts. They make a white fatty solid and a salt that stays dissolved.
-- **Burning**: A fast reaction between a fuel and oxygen that gives out heat and light. Chemists also call it combustion. *e.g.* Candle wax burns with oxygen from the air and makes carbon dioxide and water.
-- **Fuel**: A substance that can burn. Most fuels contain carbon and hydrogen. *e.g.* Wax, wood, cooking gas, petrol and dry leaves are fuels.
-- **Precipitate**: A solid that forms inside a liquid during a reaction. It forms because one product does not dissolve in water. *e.g.* The white bits that appear when vinegar is added to soap water are a precipitate.
+- **Bond**: The hold between two joined atoms. A reaction breaks some bonds and makes new ones. *e.g.* In water, the oxygen atom has a bond to each of two hydrogen atoms.
+- **Joining reaction**: A reaction in which two or more substances become one new substance. Chemists also call it a combination reaction. *e.g.* Quicklime and water join: CaO + H2O → Ca(OH)2.
+- **Splitting reaction**: A reaction in which one substance becomes two or more new substances. Chemists also call it a decomposition reaction. *e.g.* Heat splits baking soda: 2 NaHCO3 → Na2CO3 + H2O + CO2.
+- **Swapping reaction**: A reaction in which substances exchange parts. Chemists also call it a displacement reaction. *e.g.* Iron takes the place of copper: Fe + CuSO4 → Cu + FeSO4.
+- **Burning**: A fast reaction between a fuel and oxygen that gives out heat and light. Chemists also call it combustion. *e.g.* Cooking gas burns: C3H8 + 5 O2 → 3 CO2 + 4 H2O.
+- **Fuel**: A substance that can burn, such as wax, wood, cooking gas or petrol. Most fuels contain carbon and hydrogen. *e.g.* Dry leaves are a fuel. They burn with oxygen and make carbon dioxide and water.
+- **Precipitate**: A solid that forms inside a liquid during a reaction, because one product does not dissolve in water. *e.g.* The milky white bits that appear when vinegar meets soap water.
 - **Curds**: The soft white solid that comes out of milk when an acid is added. Curds are mostly milk protein and fat. *e.g.* Paneer is made by pressing the curds from hot milk and lemon juice.
-- **Whey**: The thin, pale yellow-green liquid left after the curds come out of milk. It is mostly water, with milk sugar and minerals. *e.g.* After paneer is strained, the liquid left in the bowl is whey.
-- **Casein**: The main protein in milk. It floats in milk as tiny clusters that are too small to see. *e.g.* Lemon juice makes the casein clusters stick together, and they become curds.
-- **Used up**: A reactant is used up when none of it is left to react. Then the reaction stops. *e.g.* Once all the casein has become curds, more lemon juice makes no more curds.
-- **Plaster of Paris**: A white powder made by heating a rock called gypsum. Mixed with water, it joins with the water and sets hard. *e.g.* Doctors use plaster of Paris for casts, and artists use it for statues.
-- **Word equation**: A short way to write a reaction in words. The reactants go before the arrow and the products go after it. *e.g.* Plaster of Paris + water → gypsum.
+- **Whey**: The thin, pale yellow-green liquid left after the curds come out of milk. It is mostly water, with milk sugar and minerals. *e.g.* The liquid left in the bowl after paneer is strained.
+- **Casein**: The main protein in milk. It floats in milk as tiny clusters too small to see. *e.g.* Lemon juice makes the casein clusters stick together, and they become curds.
+- **Used up**: A reactant is used up when none of it is left to react. Then the reaction stops. *e.g.* A candle under a glass goes out when the oxygen is used up, even though wax is left.
+- **Plaster of Paris**: A white powder made by heating gypsum. Mixed with water, it joins with the water and sets hard. *e.g.* Doctors use plaster of Paris for casts, and artists use it for statues.
+- **Word equation**: A short way to write a reaction in words, with the reactants before the arrow and the products after it. Chemists also write it with symbols, such as 2 H2 + O2 → 2 H2O. *e.g.* Plaster of Paris + water → gypsum.
 
 ## Explanations
-### A reaction breaks old bonds and makes new ones · *defined*
+### A reaction makes new bonds · *defined*
 **Definition:** A chemical reaction is a change in which substances turn into new substances. Bonds between atoms break, and new bonds form.
 
-Everything is made of atoms. In most substances the atoms are joined to each other, and each join is called a bond. In a chemical reaction, some bonds break and new bonds form. The atoms themselves do not change, and none is made or lost. They only end up with new partners. The substances you start with are the reactants. The new substances are the products. Breaking a bond takes energy in. Making a bond gives energy out. That is why some reactions feel warm and others need heating. There are millions of known reactions. Chemists sort them into kinds by what the atoms do. This lesson uses four kinds: joining, splitting, swapping and burning.
-- e.g. Milk protein and lemon acid are reactants. Curds and whey are products.
-- e.g. When plaster sets, new bonds form, and the cup feels warm.
-- e.g. Baking soda splits only when heat is put in.
-### Joining: two substances become one · *defined*
+In a chemical reaction, substances turn into new substances. Everything is made of atoms, and in most substances the atoms are joined to each other. Each join is called a bond. In a reaction, some bonds break and new bonds form. The atoms do not change, and none is made or lost. They only get new partners. The substances you start with are the reactants, and the new ones are the products. Hydrogen and oxygen make water like this: 2 H2 + O2 → 2 H2O. The equation shows four hydrogen atoms and two oxygen atoms on each side, only joined differently. Breaking a bond takes energy in, and making a bond gives energy out. So some reactions feel warm, and others need heating. The next cards go through four kinds: joining, splitting, swapping and burning.
+- e.g. Milk protein and lemon acid are the reactants. Curds and whey are the products.
+- e.g. 2 H2 + O2 → 2 H2O: the same atoms, in new partnerships.
+- e.g. When plaster sets, new bonds form and the cup feels warm.
+### Joining reactions · *defined*
 **Definition:** In a joining reaction, two or more substances join and make one new substance. Chemists call it a combination reaction.
 
-The pattern of a joining reaction is A + B → AB. Plaster of Paris is a good example. The powder and the water join, and the product is one solid called gypsum. The water does not dry away. It becomes part of the solid, which is why plaster sets hard while it is still wet. Rusting is a joining reaction too. Iron joins with oxygen and water, and the product is rust. Joining reactions make new bonds, so many of them give out heat. A cup of setting plaster feels warm. Quicklime joins with water so strongly that the water can boil. Lime plaster on a wall slowly joins with carbon dioxide from the air, and turns hard.
-- e.g. Plaster of Paris + water → gypsum.
-- e.g. Iron + oxygen + water → rust.
-- e.g. Quicklime + water → slaked lime, which is the chuna used in whitewash.
-### Splitting: one substance becomes two or more · *defined*
+In a joining reaction, two or more substances become one. The pattern is A + B → AB. Plaster of Paris is a good example: the powder joins with water and makes one solid called gypsum. In symbols, 2 CaSO4·½H2O + 3 H2O → 2 CaSO4·2H2O. The water becomes part of the solid, so plaster sets hard while still wet. Joining makes new bonds, so a cup of setting plaster feels warm. Quicklime joins with water so strongly that the water can boil: CaO + H2O → Ca(OH)2. The product, slaked lime, is the chuna in whitewash. Rusting is a joining reaction too: 4 Fe + 3 O2 + 6 H2O → 4 Fe(OH)3, a simple way to write rust. Iron, oxygen and water become one reddish-brown solid.
+- e.g. Plaster of Paris + water → gypsum, written 2 CaSO4·½H2O + 3 H2O → 2 CaSO4·2H2O.
+- e.g. Quicklime + water → slaked lime, written CaO + H2O → Ca(OH)2.
+- e.g. Iron + oxygen + water → rust, written 4 Fe + 3 O2 + 6 H2O → 4 Fe(OH)3.
+### Splitting reactions · *defined*
 **Definition:** In a splitting reaction, one substance breaks into two or more new substances. Chemists call it a decomposition reaction.
 
-The pattern of a splitting reaction is AB → A + B. Bonds must break, so many splitting reactions need energy put in. The energy can be heat, electricity or light. Heat splits baking soda into three substances: washing soda, water and carbon dioxide. The water leaves as steam, and the carbon dioxide leaves as a gas. That gas is what makes a cake or a dhokla rise. Electricity splits water into hydrogen and oxygen. Heat splits seashells and limestone into quicklime and carbon dioxide. Splitting is the opposite of joining. Heat drives the water out of gypsum and makes plaster of Paris. Adding water joins them again.
-- e.g. Baking soda, heated → washing soda + water + carbon dioxide.
-- e.g. Water, with electricity → hydrogen + oxygen.
-- e.g. Limestone, heated strongly → quicklime + carbon dioxide.
-### Swapping: substances exchange parts · *defined*
+In a splitting reaction, one substance becomes two or more. The pattern is AB → A + B. Bonds must break, so many splitting reactions need energy put in, as heat, electricity or light. Heat splits baking soda into washing soda, water and carbon dioxide: 2 NaHCO3 → Na2CO3 + H2O + CO2. The water leaves as steam and the carbon dioxide leaves as a gas. That gas makes a cake or a dhokla rise. Electricity splits water into hydrogen and oxygen: 2 H2O → 2 H2 + O2. Strong heat splits limestone and seashells: CaCO3 → CaO + CO2. Splitting is the opposite of joining. Heat drives water out of gypsum and makes plaster of Paris. Adding water joins them again.
+- e.g. Baking soda, heated: 2 NaHCO3 → Na2CO3 + H2O + CO2.
+- e.g. Water, with electricity: 2 H2O → 2 H2 + O2.
+- e.g. Limestone, heated strongly: CaCO3 → CaO + CO2.
+### Swapping reactions · *defined*
 **Definition:** In a swapping reaction, substances exchange parts and make new substances. Chemists call it a displacement reaction.
 
-The pattern of a swapping reaction is AB + CD → AD + CB. Each substance has two parts, and the parts change partners. Soap is made of a long fatty part joined to sodium. Vinegar is an acid, and an acid has hydrogen to give. When they meet, the sodium and the hydrogen change places. The fatty part with hydrogen is a waxy solid that does not dissolve, so the water turns milky. The sodium ends up in a salt that stays dissolved. Sometimes only one part moves. An iron nail in blue copper sulphate water slowly gets a brown coat of copper. The iron takes the place of the copper.
+In a swapping reaction, two substances trade parts. The pattern is AB + CD → AD + CB. Soap is a long fatty part joined to sodium. Vinegar is an acid, and an acid has hydrogen to give. When they meet, the sodium and the hydrogen change places: C17H35COONa + CH3COOH → C17H35COOH + CH3COONa. The fatty part with hydrogen is a waxy solid that does not dissolve, so the water turns milky. The sodium ends up in a salt, sodium acetate, that stays dissolved. Sometimes only one part moves. An iron nail in blue copper sulphate water slowly gets a brown coat of copper: Fe + CuSO4 → Cu + FeSO4. The iron takes the place of the copper.
 - e.g. Soap + vinegar → a white fatty solid + a dissolved salt.
-- e.g. Stomach acid + an antacid → a salt + water.
-- e.g. Iron + copper sulphate → copper + iron sulphate.
-### Precipitation: why milk and lemon make curds · *defined*
+- e.g. Fe + CuSO4 → Cu + FeSO4, an iron nail in copper sulphate.
+- e.g. Mg(OH)2 + 2 HCl → MgCl2 + 2 H2O, an antacid meeting stomach acid.
+### Precipitation and curds · *defined*
 **Definition:** Precipitation is the forming of a solid inside a liquid during a reaction. The solid is called a precipitate.
 
-Milk looks like one smooth liquid, but it is water with many things in it. The main protein, casein, floats as tiny clusters. Each cluster carries a small electric charge of the same kind. Charges of the same kind repel, so the clusters push each other away and stay spread out. An acid gives hydrogen to the clusters, and the hydrogen cancels their charge. Some calcium leaves the clusters and goes into the liquid. Now nothing keeps the clusters apart. They stick together, trap the fat, and come out as curds. The curds are a precipitate. Hot milk curdles with less acid than cold milk. Sour milk curdles in the same way, because bacteria in the milk have made an acid.
+A precipitate is a solid that forms inside a liquid during a reaction. Curds are one. Milk looks smooth, but it is water with many things in it. Its main protein, casein, floats as tiny clusters. Each cluster carries a small electric charge of the same kind, and the same kinds of charge push each other away. So the clusters stay spread out. Acid gives hydrogen to the clusters, and the hydrogen cancels their charge. Now nothing keeps the clusters apart. They stick together, trap the fat, and come out as curds. Hot milk curdles with less acid than cold milk. Sour milk curdles the same way, because bacteria in the milk have made an acid. Other precipitates come from swapping: Pb(NO3)2 + 2 KI → PbI2 + 2 KNO3 makes bright yellow lead iodide, the golden rain.
 - e.g. Hot milk + lemon juice → curds + whey.
-- e.g. Soap + hard water → a grey scum on the bucket.
-- e.g. Dripping water in a cave leaves solid limestone behind, which grows into a stalactite.
-### Burning: a fuel reacts with oxygen · *defined*
+- e.g. Soap + hard water → a grey scum: 2 C17H35COONa + Ca2+ → (C17H35COO)2Ca + 2 Na+.
+- e.g. Dripping cave water leaves limestone: Ca2+ + 2 HCO3− → CaCO3 + CO2 + H2O. It grows into a stalactite.
+### Burning · *defined*
 **Definition:** Burning is a fast reaction between a fuel and oxygen. It gives out heat and light. Chemists call it combustion.
 
-A fuel is a substance that can burn. Wax, wood, cooking gas and petrol are fuels, and they are made mostly of carbon and hydrogen. When a fuel burns, its bonds break. The carbon joins with oxygen and makes carbon dioxide. The hydrogen joins with oxygen and makes water, which leaves as steam. These new bonds are very strong, so burning gives out a lot of energy. Burning needs three things: a fuel, oxygen and enough heat to start. Water, sand and ash do not burn, because their atoms are already joined with oxygen. Your cells also react sugar with oxygen and make carbon dioxide and water. They do it in many small steps, with no flame.
-- e.g. Wax + oxygen → carbon dioxide + water, with heat and light.
-- e.g. Cooking gas + oxygen → carbon dioxide + water.
-- e.g. Hydrogen + oxygen → water. Some rocket engines burn hydrogen.
-### A reaction stops when one reactant is used up · *defined*
-**Definition:** A reaction goes on only while every reactant is present. When one reactant is used up, the reaction stops, however much of the others is left.
+Burning is a fast reaction between a fuel and oxygen that gives out heat and light. A fuel is a substance that can burn. Wax, wood, cooking gas and petrol are fuels, made mostly of carbon and hydrogen. When a fuel burns, its bonds break. The carbon joins with oxygen and makes carbon dioxide. The hydrogen joins with oxygen and makes water, which leaves as steam. Cooking gas, mostly propane, burns like this: C3H8 + 5 O2 → 3 CO2 + 4 H2O. The new bonds are very strong, so burning gives out a lot of energy. Burning needs a fuel, oxygen and enough heat to start. Water, sand and ash do not burn, because their atoms are already joined with oxygen. Your cells burn sugar slowly, with no flame.
+- e.g. Cooking gas: C3H8 + 5 O2 → 3 CO2 + 4 H2O.
+- e.g. Hydrogen: 2 H2 + O2 → 2 H2O. Some rocket engines burn hydrogen.
+- e.g. Candle wax + oxygen → carbon dioxide + water, with heat and light.
+### A reaction stops when a reactant runs out · *defined*
+**Definition:** Every reactant is needed. When any one of them runs out, the reaction ends, and the others are left over.
 
-Reactants are used in fixed amounts. A cup of milk holds a fixed amount of casein. Once all of the casein has become curds, extra lemon juice has nothing to work on. The leftover acid stays in the whey. If fresh milk is added, the leftover acid makes new curds, until the acid is used up too. The reactant that runs out first decides how much product is made. Chemists call it the limiting reactant. A candle under a glass goes out for the same reason: the oxygen runs low while wax is still left. Cooks, medicine makers and factory engineers all measure reactants, so that little is wasted.
+A reaction goes on only while every reactant is there. When one is used up, the reaction stops, however much of the others is left. Reactants are used in fixed amounts. A cup of milk holds a fixed amount of casein. Once all of it has become curds, extra lemon juice has nothing to work on. The leftover acid stays in the whey. Fresh milk added to the whey makes new curds, until that acid is used up too. The reactant that runs out first decides how much product is made. Chemists call it the limiting reactant. A candle under a glass goes out because the oxygen runs low while wax is still left. In C3H8 + 5 O2 → 3 CO2 + 4 H2O, each propane molecule needs 5 oxygen molecules.
 - e.g. More lemon in whey makes no new curds, because the casein is used up.
 - e.g. A candle under a glass goes out with wax still left.
 - e.g. Baking soda that has been fully heated gives no more water when it is heated again.
-### One reaction can fit two kinds · *debated*
-The four kinds are a way of sorting, and some reactions fit two kinds. A burning candle is an example. The wax comes apart, and its atoms join with oxygen. So this one burning reaction is a splitting and a joining at the same time. When hydrogen burns, two substances become one, so it is a burning and a joining at once. Vinegar and baking soda first swap parts. One product, carbonic acid, then splits into water and carbon dioxide, which makes the fizz. People who study chemistry do not all sort reactions in the same way.
-- e.g. Hydrogen + oxygen → water is both burning and joining.
+### One reaction, two kinds · *debated*
+The four kinds are a way of sorting, and some reactions fit two kinds. Hydrogen burning is both a burning and a joining, because two substances become one: 2 H2 + O2 → 2 H2O. A burning candle is a splitting and a joining at once. The wax comes apart, and its atoms join with oxygen. Vinegar and baking soda first swap parts: NaHCO3 + CH3COOH → CH3COONa + H2CO3. One product, carbonic acid, then splits: H2CO3 → H2O + CO2. That carbon dioxide is the fizz. People who study chemistry do not all sort reactions in the same way.
+- e.g. 2 H2 + O2 → 2 H2O is both burning and joining.
 - e.g. Vinegar and baking soda swap parts, and then one product splits.
 - e.g. Heating gypsum splits off water. Adding water joins the two again.
 - **Many school books:** They sort reactions by their pattern: joining, splitting, swapping and burning. The pattern is easy to see in a word equation, and it helps you guess the products.
 - **Many working chemists:** They sort reactions by what moves between the substances. In some reactions electrons move, and in others hydrogen moves. By this sorting, burning and rusting are the same kind.
 - **Chemists who study how reactions happen:** They say every reaction is a chain of small steps. In each step a bond breaks or a bond forms. For them, the kinds are names for common chains of steps.
-### The four kinds inside living bodies · *defined*
+### Reactions inside living bodies · *defined*
 **Definition:** Living cells run thousands of reactions every second. Most of them are joining, splitting or swapping reactions.
 
-Your body uses every kind of reaction in this lesson. Digestion is mostly splitting. Long chains of starch and protein are cut into small units, and each cut uses one water molecule. Growing is mostly joining. Your cells join small units into long chains of protein, and so build muscle, skin and hair. Your cells also react sugar with oxygen. The products are the same as in burning: carbon dioxide and water. Plants do the reverse. A green leaf joins carbon dioxide and water into sugar, using the energy of light, and gives out oxygen. Living beings make precipitates too. A clam builds their shell from calcium and carbon dioxide dissolved in sea water. Your bone cells lay down a hard solid from substances dissolved in your blood.
+Living cells run thousands of reactions every second, and use all the kinds in this lesson. Digestion is mostly splitting. Long chains of starch are cut into sugar, and each cut uses one water molecule: starch + water → sugar. Growing is mostly joining. Cells join small units into long chains of protein, and so build muscle and hair. Cells also react sugar with oxygen, with the same products as burning: C6H12O6 + 6 O2 → 6 CO2 + 6 H2O. Plants do the reverse. A green leaf joins carbon dioxide and water into sugar, using the energy of light: 6 CO2 + 6 H2O → C6H12O6 + 6 O2. Living beings make precipitates too. A clam builds her shell from calcium and carbon dioxide dissolved in sea water.
 - e.g. Starch + water → sugar, in your mouth and gut.
-- e.g. Carbon dioxide + water, with light → sugar + oxygen, in a leaf.
-- e.g. A hen builds the shell of each egg from calcium dissolved in her blood.
-### The four kinds on the Earth and in space · *defined*
-**Definition:** The same kinds of reaction shape rocks, air and the clouds between the stars.
+- e.g. 6 CO2 + 6 H2O → C6H12O6 + 6 O2, in a leaf, with light.
+- e.g. A hen builds each eggshell from calcium dissolved in her blood.
+### Reactions on Earth and in space · *defined*
+**Definition:** Reactions of these kinds shape rocks, air and the clouds between the stars.
 
-Rain joins with carbon dioxide from the air and becomes a very weak acid. Over thousands of years this acid dissolves limestone and makes caves. Inside the cave, dripping water loses carbon dioxide, and solid limestone precipitates. It grows into stalactites, as in the Borra Caves in Andhra Pradesh. High above the Earth, sunlight splits oxygen molecules into single atoms. Each atom joins another oxygen molecule and makes ozone, which shields life from harsh sunlight. Astronomers have found more than 200 kinds of molecule in the clouds between the stars, including water. The Sun itself does not burn. Inside the Sun, the centres of atoms join. That is a nuclear reaction, and it changes the atoms themselves.
-- e.g. Carbon dioxide + water → carbonic acid, in rain.
-- e.g. Sunlight splits oxygen high in the air, and the atoms join to make ozone.
+The same kinds of reaction shape rocks, air and the clouds between the stars. Rain joins with carbon dioxide from the air and becomes a very weak acid: CO2 + H2O → H2CO3. Over thousands of years it dissolves limestone and makes caves. Inside the cave, dripping water loses carbon dioxide, and solid limestone precipitates. It grows into stalactites, as in the Borra Caves in Andhra Pradesh. High above the Earth, sunlight splits oxygen molecules: O2 → 2 O. Each atom then joins another oxygen molecule: O + O2 → O3, which is ozone. Ozone shields living beings from harsh sunlight. Astronomers have found more than 200 kinds of molecule between the stars, including water. The Sun itself does not burn. Inside the Sun, the centres of atoms join. That is a nuclear reaction, and it changes the atoms themselves.
+- e.g. CO2 + H2O → H2CO3, in rain.
+- e.g. O2 → 2 O, then O + O2 → O3, high in the air.
 - e.g. Water and other molecules form on dust grains in clouds between the stars.
 
 ## Mostly agreed
@@ -353,7 +353,7 @@ Behind her, Aaya lit the kiln.
   *Child mode:* Look at your table. Tell your grown-up what each cup and each lump did.
   - Ask: What three things show that the plaster and the water made a new substance? (good: The cup got warm.; It went hard while it was still wet.; The lump stayed hard in water the next day.)
   - Ask: Where did the water in the sand cup go? (good: It dried into the air.; The sand is the same sand as before, so the water just dried away.)
-  - Note: The reason: plaster of Paris joins with water. The two become one new solid called gypsum, and the water is locked inside it. Making the new bonds gives out heat, so the cup felt warm. This is a joining reaction. Sand does not react with water. The water only dried away, and the same sand was left. Stick chalk is often made of gypsum, so it is plaster that has already joined with water.
+  - Note: The reason: plaster of Paris joins with water. The two become one new solid called gypsum, and the water is locked inside it. Making the new bonds gives out heat, so the cup felt warm. This is a joining reaction. In symbols: 2 CaSO4·½H2O + 3 H2O → 2 CaSO4·2H2O. Plaster and water become gypsum. Sand does not react with water. The water only dried away, and the same sand was left. Stick chalk is often made of gypsum, so it is plaster that has already joined with water.
   - Think: A doctor wraps a wet plaster bandage round a broken arm. Why does the cast feel warm for a few minutes?
 ### e3 · Soap and Sour: what does vinegar do to soap? (25 min)
 - **question:** Soap water makes foam when it is shaken. If vinegar is added, does the soap water still foam? Does dish wash liquid behave in the same way?
@@ -390,7 +390,7 @@ Behind her, Aaya lit the kiln.
   *Child mode:* Look at your table. Tell your grown-up what each bottle looked like.
   - Ask: What shows that the white bits in bottle B are a new substance and not soap? (good: They do not dissolve in the water.; They do not make foam.; They feel waxy, not slippery.)
   - Ask: Why did the dish wash liquid still foam with vinegar? (good: It is a different substance from soap.; It does not make a solid with vinegar.)
-  - Note: The reason: soap has a long fatty part joined to sodium. Vinegar is an acid, and it has hydrogen to give. The sodium and the hydrogen swap places. The fatty part with hydrogen is a waxy solid that does not dissolve, so it shows as white bits. A solid that forms like this is called a precipitate. The sodium stays dissolved as a salt. This is a swapping reaction. Dish wash liquid is made of other substances, which stay dissolved in sour water and in hard water.
+  - Note: The reason: soap has a long fatty part joined to sodium. Vinegar is an acid, and it has hydrogen to give. The sodium and the hydrogen swap places. The fatty part with hydrogen is a waxy solid that does not dissolve, so it shows as white bits. A solid that forms like this is called a precipitate. The sodium stays dissolved as a salt. This is a swapping reaction. In symbols: C17H35COONa + CH3COOH → C17H35COOH + CH3COONa. Soap and vinegar swap sodium and hydrogen, and the fatty acid is the white solid. Dish wash liquid is made of other substances, which stay dissolved in sour water and in hard water.
   - Think: Soap leaves a grey ring on a bucket in homes with hard water. What might be happening to the soap?
 
 ## Activities
@@ -541,27 +541,27 @@ Behind her, Aaya lit the kiln.
    **Answer:** plaster of Paris and water become gypsum → Joining; iron, oxygen and water become rust → Joining; quicklime and water become slaked lime → Joining; heated baking soda becomes three substances → Splitting; electricity turns water into hydrogen and oxygen → Splitting; a heated seashell becomes quicklime and a gas → Splitting. *Why:* In a joining, there are fewer substances after the reaction than before. In a splitting, there are more.
 6. (mcq) Heat turns baking soda into washing soda and two other substances. Which two?  
    Options: Water and carbon dioxide / Oxygen and salt / Smoke and ash / Hydrogen and oxygen  
-   **Answer:** Water and carbon dioxide. *Why:* The water leaves as steam and can be caught on a cold lid. The carbon dioxide leaves as a gas you cannot see.
+   **Answer:** Water and carbon dioxide. *Why:* The water leaves as steam and can be caught on a cold lid. The carbon dioxide leaves as a gas you cannot see. In symbols: 2 NaHCO3 → Na2CO3 + H2O + CO2.
 7. (fill) The thin, pale liquid left after curds come out of milk is called ____.  
    **Answer:** ['whey']. *Why:* Whey is mostly water, with milk sugar and minerals. The curds hold most of the protein and fat.
 8. (truefalse) Burning needs oxygen.  
    **Answer:** True. *Why:* True. Burning is a reaction between a fuel and oxygen. A flame goes out when the oxygen around it runs low.
 9. (mcq) Vinegar is added to soap water. What do you see?  
    Options: The foam gets taller / The water turns milky white / A flame appears / Nothing changes  
-   **Answer:** The water turns milky white. *Why:* Soap and vinegar swap parts. One product is a waxy solid that does not dissolve, so the water turns milky.
+   **Answer:** The water turns milky white. *Why:* Soap and vinegar swap parts. One product is a waxy solid that does not dissolve, so the water turns milky. In symbols: C17H35COONa + CH3COOH → C17H35COOH + CH3COONa.
 10. (order) Lemon juice is stirred into hot milk. Put what happens in order.  
    **Answer:** ['The acid cancels the charge on the casein clusters', 'The clusters stop repelling each other', 'The clusters stick together', 'Curds separate from the whey']. *Why:* The charge keeps the clusters apart. Once the acid cancels it, they can stick together and come out as a solid.
 11. (write) More lemon juice is added to whey, and no new curds form. Explain why in two sentences.  
    **Answer:** Curds are made from casein and acid. All the casein in the milk had already become curds, so the extra lemon juice had nothing to react with.. *Why:* A strong answer names the reactant that was used up, the casein. It says that a reaction needs every reactant.
 12. (write) A cup of setting plaster feels warm. Where does the heat come from?  
-   **Answer:** The plaster and the water join and make new bonds. Making bonds gives out energy, and we feel it as heat.. *Why:* A strong answer says that a reaction is happening, and that making new bonds gives out energy.
+   **Answer:** The plaster and the water join and make new bonds. Making bonds gives out energy, and we feel it as heat.. *Why:* A strong answer says that a reaction is happening, and that making new bonds gives out energy. The equation 2 CaSO4·½H2O + 3 H2O → 2 CaSO4·2H2O shows the joining.
 13. (draw) Draw a swapping reaction with four shapes. Show the two substances before and the two substances after.  
    **Answer:** Before: two pairs of joined shapes, for example a circle with a square and a triangle with a star. After: the same four shapes in new pairs, such as the circle with the star and the triangle with the square.. *Why:* A strong drawing uses the same four shapes before and after. Only the partners change.
 14. (perspective) Is burning a splitting or a joining?  
    **Answer:** Any view can be argued well. The first child is right that the fuel comes apart. The second is right that oxygen is taken in. The chemist joins the two views.. *Why:* A strong answer uses evidence, such as the need for oxygen or the gases given off. It also answers another view fairly.
 15. (mcq) Which of these is a fuel?  
    Options: Water / Sand / Candle wax / Ash  
-   **Answer:** Candle wax. *Why:* Wax is made of carbon and hydrogen, which can join with oxygen. Water, sand and ash are already joined with oxygen.
+   **Answer:** Candle wax. *Why:* Wax is made of carbon and hydrogen, which can join with oxygen. Water, sand and ash are already joined with oxygen. Burning hydrogen makes water: 2 H2 + O2 → 2 H2O.
 ### Why each kind happens (stretch, 15 questions)
 1. (mcq) Why do many splitting reactions need heat or electricity?  
    Options: Breaking bonds takes energy / Heat adds new atoms / Heat makes substances heavier / Cold substances have no bonds  
@@ -637,6 +637,14 @@ Behind her, Aaya lit the kiln.
 - **Types of Chemical Reactions (synthesis, decomposition, single & double replacement, combustion)** (Imagine Jenkins, 5 min) id `OYW4pJvs3AU`: To see atoms join, split and change partners, which cannot be seen in a kitchen. *Check:* Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it. Lecture-style: covers the four types plus combustion, but atom-level models were not confirmed.
 - **Calcium Carbonate - Disintegrating quicklime (short version)** (The Royal Institution, 3 min) id `um3gIqFq8Zw`: To see a joining reaction that gives out a great deal of heat. It is too dangerous to do at home, and it is the reaction in the story. *Check:* Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it.
 - **Golden rain - ionic bonding demo** (Royal Society of Chemistry, 4 min) id `zJkv0HiqApo`: To see precipitates far brighter than curds, such as the yellow solid called golden rain. *Check:* Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it.
+- **Chemical reactions | Middle school chemistry** (Khan Academy, 4 min) id `a9RJZqG9qJo`: You will see atoms rearranged into new substances. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
+- **All types of reactions: Solved examples** (Khan Academy India - English, 8 min) id `kAKDFNWMixU`: You will see joining, splitting and swapping reactions worked through with equations. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
+- **Combination and decomposition reaction** (Khan Academy India - English, 13 min) id `6esN2vQCwrY`: You will see joining and splitting reactions written as equations. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
+- **Dissolution and precipitation** (Khan Academy Organic Chemistry, 10 min) id `g_snytB7iQ0`: You will see a solid forming when two clear solutions mix, as curds do in milk. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
+- **Introduction to Combustion** (Khan Academy India - English, 6 min) id `8czI_1mTgeI`: You will see what burning is, and why it needs oxygen. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
+- **Requirements of Combustion** (Khan Academy India - English, 6 min) id `w3th6WckaH0`: You will see why a flame needs a fuel, oxygen and enough heat. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
+- **Chemical changes | Middle school chemistry** (Khan Academy, 7 min) id `CT5CVpOVAoY`: You will see how to tell a chemical change from a physical one. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
+- **Chemical equations | Middle school chemistry** (Khan Academy, 8 min) id `_c6wm4jl8BU`: You will see how to write a reaction as an equation with reactants and products. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
 
 ## Quiz
 1. (mcq) Which pattern shows a joining reaction?  
@@ -677,11 +685,11 @@ Behind her, Aaya lit the kiln.
 
 ## Applications
 - Paneer and cheese makers add an acid or an enzyme to milk. They measure it, so that all the casein becomes curds and little acid is left over.
-- Doctors set broken bones in casts of plaster of Paris. The wet bandage joins with water and turns hard within minutes.
-- Bakers use baking soda because heat splits it and gives off carbon dioxide. The gas makes cakes, dhoklas and biscuits rise.
+- Doctors set broken bones in casts of plaster of Paris. The wet bandage joins with water and turns hard within minutes. In symbols: 2 CaSO4·½H2O + 3 H2O → 2 CaSO4·2H2O.
+- Bakers use baking soda because heat splits it and gives off carbon dioxide. The gas makes cakes, dhoklas and biscuits rise. The reaction is 2 NaHCO3 → Na2CO3 + H2O + CO2.
 - Water works add alum to muddy water. The alum forms a fluffy precipitate, which traps the fine mud and sinks. The clear water is drawn off the top.
 - Shampoos and dish wash liquids were invented because soap swaps parts with hard water and makes scum. These cleaners do not make scum, because they stay dissolved in hard water.
-- Engines and stoves are built to mix fuel with enough oxygen. With too little oxygen, burning makes soot and a poisonous gas called carbon monoxide.
+- Engines and stoves are built to mix fuel with enough oxygen. With too little oxygen, burning makes soot and a poisonous gas called carbon monoxide. With enough oxygen, methane burns as CH4 + 2 O2 → CO2 + 2 H2O. With too little, 2 CH4 + 3 O2 → 2 CO + 4 H2O makes carbon monoxide.
 
 ## Spotted around us
 - A sweet shop where cooks split hot milk with sour whey to make chhena for rasgulla and sandesh.
