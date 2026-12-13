@@ -7,6 +7,26 @@
   "src": "media/img/sci.energy.using-the-sun.L3/expl.1.webp",
   "drawn": true
  },
+ "expl.10": {
+  "src": "media/img/sci.energy.using-the-sun.L3/expl.10.webp",
+  "drawn": true
+ },
+ "expl.11": {
+  "src": "media/img/sci.energy.using-the-sun.L3/expl.11.webp",
+  "drawn": true
+ },
+ "expl.12": {
+  "src": "media/img/sci.energy.using-the-sun.L3/expl.12.webp",
+  "drawn": true
+ },
+ "expl.13": {
+  "src": "media/img/sci.energy.using-the-sun.L3/expl.13.webp",
+  "drawn": true
+ },
+ "expl.17": {
+  "src": "media/img/sci.energy.using-the-sun.L3/expl.17.webp",
+  "drawn": true
+ },
  "expl.2": {
   "src": "media/img/sci.energy.using-the-sun.L3/expl.2.webp",
   "drawn": true
@@ -17,6 +37,26 @@
  },
  "expl.4": {
   "src": "media/img/sci.energy.using-the-sun.L3/expl.4.webp",
+  "drawn": true
+ },
+ "expl.5": {
+  "src": "media/img/sci.energy.using-the-sun.L3/expl.5.webp",
+  "drawn": true
+ },
+ "expl.6": {
+  "src": "media/img/sci.energy.using-the-sun.L3/expl.6.webp",
+  "drawn": true
+ },
+ "expl.7": {
+  "src": "media/img/sci.energy.using-the-sun.L3/expl.7.webp",
+  "drawn": true
+ },
+ "expl.9": {
+  "src": "media/img/sci.energy.using-the-sun.L3/expl.9.webp",
+  "drawn": true
+ },
+ "flow.e1": {
+  "src": "media/img/sci.energy.using-the-sun.L3/flow.e1.webp",
   "drawn": true
  },
  "intro": {
@@ -31,6 +71,14 @@
   "src": "media/img/sci.energy.using-the-sun.L3/story.webp",
   "credit": "Illustration made with Canva AI"
  },
+ "summary": {
+  "src": "media/img/sci.energy.using-the-sun.L3/summary.webp",
+  "credit": "NASA/Terry Virts · Public domain · Wikimedia Commons"
+ },
+ "term.10": {
+  "src": "media/img/sci.energy.using-the-sun.L3/term.10.webp",
+  "drawn": true
+ },
  "term.19": {
   "src": "media/img/sci.energy.using-the-sun.L3/term.19.webp",
   "credit": "R. Henrik Nilsson, CC BY 4.0, via Wikimedia Commons"
@@ -43,6 +91,14 @@
   "src": "media/img/sci.energy.using-the-sun.L3/term.27.webp",
   "credit": "OpenStax, Biology (2013), CC BY 4.0, Figure 2.9"
  },
+ "term.31": {
+  "src": "media/img/sci.energy.using-the-sun.L3/term.31.webp",
+  "credit": "NASA/Carla Thomas, public domain"
+ },
+ "term.5": {
+  "src": "media/img/sci.energy.using-the-sun.L3/term.5.webp",
+  "drawn": true
+ },
  "term.7": {
   "src": "media/img/sci.energy.using-the-sun.L3/term.7.webp",
   "credit": "OpenStax, College Physics for AP Courses (2015), CC BY 4.0, Figure 25.6"
@@ -50,9 +106,5 @@
  "term.9": {
   "src": "media/img/sci.energy.using-the-sun.L3/term.9.webp",
   "credit": "OpenStax, University Physics Volume 2 (2016), CC BY 4.0, Figure 9.17"
- },
- "summary": {
-  "src": "media/img/sci.energy.using-the-sun.L3/summary.webp",
-  "credit": "NASA/Terry Virts · Public domain · Wikimedia Commons"
  }
 }

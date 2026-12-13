@@ -1,4 +1,8 @@
 {
+ "expl.12": {
+  "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/expl.12.webp",
+  "drawn": true
+ },
  "expl.14": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/expl.14.webp",
   "drawn": true
@@ -7,8 +11,36 @@
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/expl.4.webp",
   "drawn": true
  },
+ "expl.6": {
+  "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/expl.6.webp",
+  "drawn": true
+ },
  "expl.8": {
   "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/expl.8.webp",
+  "drawn": true
+ },
+ "term.11": {
+  "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/term.11.webp",
+  "drawn": true
+ },
+ "term.15": {
+  "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/term.15.webp",
+  "drawn": true
+ },
+ "term.19": {
+  "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/term.19.webp",
+  "drawn": true
+ },
+ "term.24": {
+  "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/term.24.webp",
+  "drawn": true
+ },
+ "term.30": {
+  "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/term.30.webp",
+  "drawn": true
+ },
+ "term.9": {
+  "src": "media/img/sci.how-we-know.science-and-right-wrong.L4/term.9.webp",
   "drawn": true
  }
 }

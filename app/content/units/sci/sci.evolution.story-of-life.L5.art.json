@@ -1,6 +1,122 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.evolution.story-of-life.L5/expl.0.webp",
+  "drawn": true
+ },
+ "expl.1": {
+  "src": "media/img/sci.evolution.story-of-life.L5/expl.1.webp",
+  "drawn": true
+ },
+ "expl.2": {
+  "src": "media/img/sci.evolution.story-of-life.L5/expl.2.webp",
+  "drawn": true
+ },
+ "expl.3": {
+  "src": "media/img/sci.evolution.story-of-life.L5/expl.3.webp",
+  "drawn": true
+ },
+ "expl.4": {
+  "src": "media/img/sci.evolution.story-of-life.L5/expl.4.webp",
+  "drawn": true
+ },
+ "expl.5": {
+  "src": "media/img/sci.evolution.story-of-life.L5/expl.5.webp",
+  "drawn": true
+ },
+ "expl.6": {
+  "src": "media/img/sci.evolution.story-of-life.L5/expl.6.webp",
+  "drawn": true
+ },
+ "expl.7": {
+  "src": "media/img/sci.evolution.story-of-life.L5/expl.7.webp",
+  "drawn": true
+ },
+ "expl.8": {
+  "src": "media/img/sci.evolution.story-of-life.L5/expl.8.webp",
+  "drawn": true
+ },
+ "expl.9": {
+  "src": "media/img/sci.evolution.story-of-life.L5/expl.9.webp",
+  "drawn": true
+ },
+ "story.0": {
+  "src": "media/img/sci.evolution.story-of-life.L5/story.0.webp",
+  "drawn": true
+ },
+ "story.3": {
+  "src": "media/img/sci.evolution.story-of-life.L5/story.3.webp",
+  "drawn": true
+ },
+ "story.5": {
+  "src": "media/img/sci.evolution.story-of-life.L5/story.5.webp",
+  "drawn": true
+ },
+ "story.6": {
+  "src": "media/img/sci.evolution.story-of-life.L5/story.6.webp",
+  "drawn": true
+ },
+ "story.7": {
+  "src": "media/img/sci.evolution.story-of-life.L5/story.7.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.evolution.story-of-life.L5/summary.webp",
   "credit": "PaleoNeolitic (montage creator) · CC BY 4.0 · Wikimedia Commons"
+ },
+ "term.0": {
+  "src": "media/img/sci.evolution.story-of-life.L5/term.0.webp",
+  "drawn": true
+ },
+ "term.1": {
+  "src": "media/img/sci.evolution.story-of-life.L5/term.1.webp",
+  "drawn": true
+ },
+ "term.10": {
+  "src": "media/img/sci.evolution.story-of-life.L5/term.10.webp",
+  "drawn": true
+ },
+ "term.11": {
+  "src": "media/img/sci.evolution.story-of-life.L5/term.11.webp",
+  "drawn": true
+ },
+ "term.12": {
+  "src": "media/img/sci.evolution.story-of-life.L5/term.12.webp",
+  "drawn": true
+ },
+ "term.16": {
+  "src": "media/img/sci.evolution.story-of-life.L5/term.16.webp",
+  "drawn": true
+ },
+ "term.2": {
+  "src": "media/img/sci.evolution.story-of-life.L5/term.2.webp",
+  "drawn": true
+ },
+ "term.3": {
+  "src": "media/img/sci.evolution.story-of-life.L5/term.3.webp",
+  "drawn": true
+ },
+ "term.4": {
+  "src": "media/img/sci.evolution.story-of-life.L5/term.4.webp",
+  "drawn": true
+ },
+ "term.5": {
+  "src": "media/img/sci.evolution.story-of-life.L5/term.5.webp",
+  "drawn": true
+ },
+ "term.6": {
+  "src": "media/img/sci.evolution.story-of-life.L5/term.6.webp",
+  "drawn": true
+ },
+ "term.7": {
+  "src": "media/img/sci.evolution.story-of-life.L5/term.7.webp",
+  "drawn": true
+ },
+ "term.8": {
+  "src": "media/img/sci.evolution.story-of-life.L5/term.8.webp",
+  "drawn": true
+ },
+ "term.9": {
+  "src": "media/img/sci.evolution.story-of-life.L5/term.9.webp",
+  "drawn": true
  }
 }
