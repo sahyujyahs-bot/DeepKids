@@ -147,3 +147,127 @@ put(U1, 'expl.11', title('Do they know what they do?') + sc(dial(90, 5, 35), 200
 put(U1, 'expl.12', title('The Earth has a slow loop too') + stars(60) + circ(400, 320, 110, '#3d8fd0') + el(370, 290, 40, 30, '#7ab648', -20) + el(440, 350, 30, 45, '#7ab648', 15) + el(350, 365, 24, 16, '#7ab648', 10)
     + DEFB + ''.join(arc(400, 320, 185, a, a + 62).replace('class="o n"', 'class="o n" style="stroke:#ffd84a;stroke-width:6"').replace('url(#a)', 'url(#b)') for a in (-20, 70, 160, 250))
     + T(400, 112, 'air', 't') + T(700, 340, 'rain', 't') + T(400, 560, 'sea', 't') + T(100, 340, 'rock', 't'), '#1f2440')
+
+# ---------- shared pieces for the forces and magnet units ----------
+def barrow(x1, y1, x2, y2, col, w=20):
+    dx, dy = x2 - x1, y2 - y1; L = math.hypot(dx, dy); ux, uy = dx / L, dy / L; nx, ny = -uy, ux; hl = min(2 * w, L * .6); hw = 1.4 * w
+    sx, sy = x2 - ux * hl, y2 - uy * hl; h = w / 2
+    pts = [(x1 + nx * h, y1 + ny * h), (sx + nx * h, sy + ny * h), (sx + nx * hw, sy + ny * hw), (x2, y2), (sx - nx * hw, sy - ny * hw), (sx - nx * h, sy - ny * h), (x1 - nx * h, y1 - ny * h)]
+    return poly([(round(a), round(b)) for a, b in pts], col)
+GR, UP, FR, DR = '#e8593b', '#4aa3df', '#f28c28', '#7ab648'
+def water(x, y, w, h, op=1): return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="#7cc4ee" opacity="{op}"/>'
+def waveline(x0, x1, y, amp=6, wlen=60): return wl(sine(x0, y, x1 - x0, amp, wlen, 0, 4), '#fff', 4)
+def lunchbox(x, y, w=170, h=90):
+    return rect(x, y, w, h, '#4aa3df', 12) + rect(x - 4, y - 14, w + 8, 30, '#2f7fb5', 8) + rect(x + w / 2 - 25, y - 30, 50, 22, GREY, 8) + circ(x + w / 2, y + 28, 7, YEL)
+def mango(x, y, s=1): return sc(el(0, 0, 44, 56, '#f6a43a', 20) + el(-10, -14, 16, 26, '#d8e86a', 20) + thin(8, -50, 14, -66, '#6b4a3a', 5) + el(36, -58, 24, 10, '#5fae4a', -20), x, y, s)
+def coin(x, y, r=22): return circ(x, y, r, '#f2c14e') + circ(x, y, r * .6, '#f6d57a')
+def fish(x, y, s=1, f='#e0a64a'):
+    b = poly([(150, 0), (230, -55), (225, 55)], '#d98a2a') + el(0, 0, 160, 62, f) + path('M-30,-58 Q20,-100 90,-52Z', '#d98a2a') + circ(-110, -12, 9, '#fff') + dot(-112, -12, 4) + path('M-150,10 Q-130,22 -112,10', 'none', 3)
+    b += f'<path d="M-60,-30 Q0,10 -60,40" fill="none" stroke="#b97a22" stroke-width="3"/>'
+    return sc(b, x, y, s)
+def hand(x, y, s=1, f='#e9b48e'):
+    b = rect(-45, -10, 90, 100, f, 24)
+    for k, (dx, h) in enumerate(((-38, 70), (-13, 90), (12, 94), (36, 78))): b += rect(dx - 11, -10 - h, 22, h + 20, f, 11)
+    b += sc(rect(-11, 0, 22, 70, f, 11), -40, 50, 1).replace('<g transform="translate(-40 50) scale(1)">', '<g transform="translate(-40 50) rotate(60)">')
+    return sc(b, x, y, s)
+def bucket(x, y, w, h, wlvl, f='#c9ced8'):
+    return f'<path d="M{x},{y} L{x+w},{y} L{x+w-40},{y+h} L{x+40},{y+h}Z" fill="#fff"/>' + (f'<path d="M{x+(wlvl-y)*40/h:.0f},{wlvl} L{x+w-(wlvl-y)*40/h:.0f},{wlvl} L{x+w-40},{y+h} L{x+40},{y+h}Z" fill="#7cc4ee"/>') + f'<path class="o n" d="M{x},{y} L{x+40},{y+h} L{x+w-40},{y+h} L{x+w},{y}"/>'
+def tumbler(x, y, w=80, h=110, f=STEEL): return f'<path class="o" d="M{x},{y} L{x+w},{y} L{x+w-10},{y+h} L{x+10},{y+h}Z" fill="{f}"/>'
+def boat(x, y, s=1): return sc(f'<path class="o" d="M-110,-20 L110,-20 L80,35 L-80,35Z" fill="#c9a06a"/>', x, y, s)
+def chip(x, y, f='#e8e0d0'): return ''
+def para(x, y, r=110, f=RED, vent=False, tilt=0):
+    b = f'<path class="o" d="M{-r},0 A{r},{r*.8} 0 0 1 {r},0 Q{r*.5},{r*.2} 0,{0} Q{-r*.5},{r*.2} {-r},0Z" fill="{f}"/>'
+    for k in (-.5, 0, .5): b += f'<path d="M{k*r*.9:.0f},{-r*.77:.0f} Q{k*r*.8:.0f},{-r*.2:.0f} {k*r*.8:.0f},{r*.05:.0f}" fill="none" stroke="#fff6e0" stroke-width="3" opacity=".7"/>'
+    if vent: b += el(0, -r * .78, 14, 6, '#fff6e0')
+    b += ''.join(thin(sx * r * .95, 4, 0, r * 1.5, INK, 2.5) for sx in (-1, -.35, .35, 1)) + coin(0, r * 1.6, 16)
+    return f'<g transform="translate({x} {y}) rotate({tilt})">{b}</g>'
+def swirls(x, y, n=3, s=1, col='#fff'):
+    b = ''
+    for k in range(n): b += f'<path d="M{x+k*55*s},{y+(k%2)*24*s} a{22*s},{22*s} 0 1 1 {-10*s},{30*s} a{12*s},{12*s} 0 1 0 {10*s},{-18*s}" fill="none" stroke="{INK}" stroke-width="3.5" stroke-linecap="round" opacity=".85"/>'
+    return b
+def hyac(x, y, s=1):
+    b = ''.join(el(dx, dy, 34, 20, '#5fae4a', r) for dx, dy, r in ((-30, 0, -20), (30, 0, 20), (0, -14, 0), (-12, 12, 10), (14, 12, -10))) + thin(0, -10, 0, -52, '#3b7a2c', 5)
+    b += ''.join(circ(dx, -52 + dy, 7, '#b58be0') for dx, dy in ((0, 0), (-8, 10), (8, 10), (0, 18)))
+    return sc(b, x, y, s)
+
+# ---------- story pictures (keeping balance) ----------
+rivb = '#a9794a'
+put(U1, 'story.2', rect(-10, 0, 820, 190, '#bfe3f5', 0) + rect(-10, 150, 820, 70, '#7ab648', 0) + rect(-10, 210, 820, 400, '#b0885a', 0)
+    + ''.join(wl(sine(40 + (k * 190) % 600, 250 + k * 55, 170, 6, 56, k), '#8c6a43', 5) for k in range(6)) + ''.join(arrow(430 + k * 20, 300 + k * 90, 600 + k * 20, 300 + k * 90) for k in range(3)) + T(560, 590, 'fast, brown water', 's')
+    + hyac(290, 330, 1.3) + hyac(480, 440, 1.1) + hyac(140, 250, .9) + hyac(640, 330, .8) + hyac(260, 480, .8)
+    + f'<path class="o" d="M-10,420 L120,360 L250,470 L180,610 L-10,610Z" fill="#8c5a2b"/>' + rect(78, 268, 16, 120, RED, 3) + circ(86, 266, 12, '#c0392b') + T(110, 585, 'mud landing', 's', 'start') + T(660, 545, 'water hyacinth', 's') + thin(640, 530, 520, 475, INK, 2))
+put(U1, 'story.4', rect(-10, 0, 820, 250, '#bfe3f5', 0) + rect(-10, 250, 820, 95, '#7ab648', 0) + f'<path class="o" d="M300,345 L330,300 L470,300 L500,345Z" fill="#a9794a"/>'
+    + rect(330, 190, 140, 100, '#fffdf5', 2) + poly([(320, 190), (400, 120), (480, 190)], '#c0583b') + thin(400, 120, 400, 70, INK, 5) + thin(384, 88, 416, 88, INK, 5)
+    + rect(394, 280, 12, 50, '#fff', 2) + dashed([(400, 60), (400, 335)], INK, 3) + T(560, 100, 'cross on church roof', 's') + thin(545, 100, 410, 90, INK, 2) + T(580, 310, 'white post', 's') + thin(525, 305, 412, 310, INK, 2)
+    + rect(-10, 345, 820, 270, '#b0885a', 0) + wl(sine(0, 400, 800, 7, 90), '#8c6a43', 5) + wl(sine(0, 470, 800, 7, 90, 2), '#8c6a43', 5)
+    + f'<path class="o" d="M-10,600 L-10,540 Q400,500 810,540 L810,600Z" fill="#c9a06a"/>' + T(400, 580, 'the two marks stay in line', 's'))
+put(U1, 'story.6', rect(-10, -10, 820, 160, '#7ab648', 0) + rect(-10, 450, 820, 160, '#7ab648', 0) + rect(-10, 150, 820, 300, '#7cc4ee', 0)
+    + ''.join(arrow(60 + k * 160, 210 + (k % 2) * 50, 160 + k * 160, 210 + (k % 2) * 50) for k in range(5)).replace('class="o"', 'class="o" style="stroke:#2f7fb5"') + T(120, 190, 'current', 's')
+    + ''.join(sc(thin(0, 0, 0, -40, '#3b7a2c', 6) + ''.join(el(dx, -44, 34, 12, '#5fae4a', r) for dx, r in ((-30, -30), (30, 30), (0, 0))), 170 + k * 30, 120 + (k % 2) * 10) for k in range(3)) + T(165, 40, 'banana plants', 's')
+    + rect(392, 135, 14, 40, RED, 3) + T(480, 120, 'landing', 's')
+    + dashed([(400, 410), (200, 160)], INK, 4) + barrow(400, 420, 400, 190, '#fff', 14).replace('fill="#fff"', 'fill="#fff6e0"')
+    + g(f'<path class="o" d="M0,-70 Q26,-20 18,50 L-18,50 Q-26,-20 0,-70Z" fill="#c9a06a"/>' + thin(0, -40, 0, 40, INK, 3), 400, 420, 1, -40)
+    + T(250, 360, 'bow points here', 's') + T(580, 395, 'yet the boat moves straight across', 's') + T(400, 510, 'seen from above', 's'))
+
+# ================= air and water resistance (L5) =================
+U2 = 'sci.forces.air-water-resistance.L5'
+def tbl(y=400): return rect(100, y, 600, 40, '#c9a06a', 4)
+put(U2, 'term.4', title('Upthrust: water pushes up') + bucket(220, 230, 360, 270, 300) + tumbler(360, 220, 80, 110) + hand(400, 160, .55).replace('fill="#e9b48e"', 'fill="#e9b48e"') + barrow(400, 140, 400, 215, GR, 16)
+    + barrow(400, 420, 400, 320, UP, 30) + T(520, 400, 'upthrust', 't', 'start') + T(560, 190, 'push down', 's') + T(400, 560, 'the water pushes back up on the tumbler', 's'))
+put(U2, 'term.5', title('Displace: water moves out of the way') + rect(160, 500, 480, 40, '#d8dde6', 6) + water(176, 515, 448, 22) + bucket(250, 210, 300, 270, 232) + f'<path d="M388,150 L388,300" stroke="{INK}" stroke-width="4"/>'
+    + f'<path class="o" d="M360,300 L416,300 L420,400 Q388,425 356,400Z" fill="#7ab648"/>' + rect(372, 276, 32, 26, GREY, 4) + thin(388, 150, 388, 276, INK, 3)
+    + ''.join(drop(x, y, .7) for x, y in ((250, 270), (230, 320), (565, 300), (580, 360), (255, 390))) + T(150, 430, 'spills over', 's') + T(620, 440, 'displaced water', 's') + thin(610, 450, 600, 495, INK, 2))
+put(U2, 'term.6', title('Friction: the table drags back') + tbl(380) + lunchbox(300, 290) + barrow(480, 335, 680, 335, GREEN, 18) + T(600, 305, 'pull', 't') + barrow(300, 392, 130, 392, FR, 18) + T(215, 440, 'friction', 't'))
+put(U2, 'term.8', title('Gravity pulls down') + para(400, 200, 95, RED) + barrow(400, 395, 400, 530, GR, 26) + T(500, 480, 'gravity', 't', 'start'))
+put(U2, 'term.9', title('Normal force: the table pushes up') + tbl(380) + lunchbox(315, 290) + barrow(400, 380, 400, 215, '#9b59b6', 26) + T(520, 300, 'normal force', 't', 'start'))
+put(U2, 'term.10', title('Force diagram: one dot, two arrows') + rect(80, 330, 640, 220, '#7cc4ee', 0) + waveline(80, 720, 340) + rect(330, 270, 140, 110, '#c9a06a', 10) + barrow(400, 325, 400, 480, GR, 22) + T(450, 480, 'gravity', 's', 'start') + barrow(400, 325, 400, 175, UP, 22) + T(450, 190, 'upthrust', 's', 'start') + circ(400, 325, 8, INK))
+put(U2, 'term.11', title('Balanced forces: the boat stays still') + rect(40, 330, 20, 220, '#8c5a2b', 2) + rect(-10, 330, 260, 24, '#c9a06a', 3) + rect(130, 354, 14, 200, '#8c5a2b', 2) + rect(80, 354, 14, 200, '#8c5a2b', 2) + water(0, 400, 800, 200, .9) + waveline(0, 800, 410) + boat(520, 380, 1.3)
+    + barrow(520, 400, 520, 530, GR, 20) + T(560, 540, 'gravity', 's', 'start') + barrow(520, 400, 520, 270, UP, 20) + T(560, 300, 'upthrust', 's', 'start'))
+put(U2, 'term.12', title('Unbalanced forces: speeding up') + mango(400, 270, 1.2) + barrow(400, 340, 400, 545, GR, 26) + T(450, 500, 'gravity', 's', 'start') + barrow(400, 195, 400, 130, UP, 14) + T(430, 150, 'air resistance (small)', 's', 'start'))
+put(U2, 'term.13', title('Terminal speed: forces equal') + f'<path class="o" d="M250,150 C270,190 300,230 300,255 A50,50 0 0 1 200,255 C200,230 230,190 250,150Z" fill="{UP}"/>' + barrow(250, 290, 250, 400, GR, 20) + T(250, 440, 'gravity', 's') + barrow(250, 235, 250, 120, DR, 20) + T(250, 100, 'air resistance', 's')
+    + f'<path class="o n" d="M430,500 L430,160 M430,500 L720,500"/>' + wl([(430, 500), (480, 400), (540, 330), (600, 300), (660, 295), (710, 295)], RED, 6) + dashed([(600, 300), (720, 300)], INK, 2) + T(430, 135, 'speed', 's') + T(700, 535, 'time', 's') + T(620, 270, 'stays level', 's'))
+put(U2, 'term.14', title('Front area: wide or thin?') + hand(230, 330, 1.5, '#f6c744') + T(230, 500, 'flat: wide front', 's') + rect(548, 130, 24, 300, '#f6c744', 12) + T(560, 500, 'edge-on: thin front', 's') + T(400, 560, 'seen from the front', 's'))
+put(U2, 'term.15', title('Streamlined: the water slides past') + fish(400, 300, 1.2) + ''.join(f'<path d="M30,{300+sgn*d} C200,{300+sgn*d} 260,{300+sgn*(d*.62+30)} 420,{300+sgn*(d*.62+30)} C600,{300+sgn*(d*.62+30)} 700,{300+sgn*d*.3} 770,{300+sgn*d*.2}" fill="none" stroke="#2f7fb5" stroke-width="4" stroke-linecap="round"/>' for sgn in (-1, 1) for d in (130, 180)) + T(400, 560, 'rohu', 't') + T(400, 100, 'flow lines join again behind the tail', 's'), '#cfeaf8')
+lor = rect(250, 250, 270, 170, '#f6c744', 6) + rect(520, 310, 100, 110, '#4aa3df', 12) + rect(540, 325, 55, 38, '#cfe9f7', 6) + circ(320, 430, 36, '#2a2f45') + circ(560, 430, 36, '#2a2f45') + circ(320, 430, 14, GREY) + circ(560, 430, 14, GREY)
+put(U2, 'term.16', title('Wake: swirling air behind') + ground(465, '#8f8f98') + sc(lor, 100, 0, 1).replace('translate(100 0)', 'translate(90 -10)') + swirls(60, 270, 3, 1.5) + swirls(40, 370, 3, 1.2) + T(130, 220, 'wake', 't') + arrow(700, 200, 640, 200) + T(700, 175, 'air', 's'), SKY)
+put(U2, 'term.17', title('Canopy: the sheet that catches air') + f'<polygon class="o" points="250,200 560,170 620,260 300,300" fill="#f6c744"/>' + ''.join(thin(x, y, 420, 440, INK, 2.5) for x, y in ((250, 200), (560, 170), (620, 260), (300, 300))) + coin(420, 462, 24)
+    + T(180, 120, 'canopy', 't') + arrow(230, 135, 330, 215) + T(600, 420, 'four threads', 's') + thin(590, 410, 520, 330, INK, 2) + T(420, 540, 'coin', 's'))
+put(U2, 'term.18', title('Vent: a small hole at the top') + circ(400, 330, 190, RED) + ''.join(thin(400, 330, *pol(400, 330, 190, a), '#fff6e0', 3) for a in range(0, 360, 30)) + circ(400, 330, 190, 'none').replace('fill="none"', 'fill="none"')
+    + circ(400, 330, 34, '#fff6e0') + circ(400, 330, 8, INK) + ''.join(circ(*c, 14, '#fff6e0') + dot(*c, 4) for c in ((340, 250), (460, 250), (340, 370), (460, 370))).replace('', '') + T(400, 565, 'air rises up through the vent', 's') + T(400, 112, 'seen from above', 's') + T(620, 330, 'vent', 't', 'start') + thin(610, 305, 438, 330, INK, 3))
+put(U2, 'expl.1', title('A small pull moves a floating box') + ground(420, '#c9a06a')
+    + rect(150, 330, 170, 90, '#4aa3df', 8) + T(235, 385, 'loaded', 's') + barrow(320, 375, 380, 375, GREEN, 14) + barrow(150, 405, 60, 405, FR, 14) + T(200, 460, 'friction holds it still', 's')
+    + rect(430, 360, 350, 240, '#7cc4ee', 0) + waveline(430, 780, 368) + rect(500, 310, 150, 70, '#4aa3df', 8) + barrow(650, 345, 740, 345, GREEN, 14) + T(600, 470, 'afloat: nothing pushes', 's') + T(600, 500, 'back against the pull', 's') + thin(400, 90, 400, 590, INK, 3))
+def streamrow(y, shape, wake, label, wlabel):
+    b = rect(0, y - 70, 800, 140, '#cfeaf8', 0) + thin(0, y - 70, 800, y - 70, INK, 2) + ''.join(arrow(40 + k * 4, y - 40 + k * 0, 100, y - 40 + k * 0).replace('M', 'M') for k in (0,)) + T(70, y + 55, label, 's') + T(620, y + 55, wlabel, 's')
+    b += shape
+    for k in range(wake): b += f'<path d="M{350+k*60},{y+((k%2)*2-1)*22} a{22},{22} 0 1 1 {-8},{22} a{12},{12} 0 1 0 {8},{-14}" fill="none" stroke="{INK}" stroke-width="3.5" stroke-linecap="round" opacity="{max(.35, 1-k*.12)}"/>'
+    return b
+put(U2, 'expl.3', title('Shape decides the wake') + streamrow(155, rect(280, 95, 24, 120, GREY, 4), 5, 'flat plate', 'big wake') + streamrow(310, circ(290, 310, 42, '#e8593b'), 3, 'ball', 'medium wake')
+    + streamrow(465, f'<path class="o" d="M230,465 C250,420 330,420 380,465 C330,510 250,510 230,465Z" fill="#7ab648"/>' + poly([(380, 465), (410, 450), (410, 480)], '#7ab648').replace('class="o"', 'class="o"'), 0, 'fish shape', 'almost none')
+bk = f'<path class="o" d="M-18,-90 L18,-90 L16,-60 Q40,-50 40,-20 L40,80 Q40,100 20,100 L-20,100 Q-40,100 -40,80 L-40,-20 Q-40,-50 -16,-60Z" fill="#7ab648"/>'
+def pushes(cx, cy, hw=40, top=-90, bot=100):
+    b = ''
+    for k in (-1, 0, 1): b += barrow(cx + k * 26, cy + bot + 60, cx + k * 26, cy + bot + 8, UP, 8)
+    for sgn in (-1, 1):
+        for yy in (-20, 40): b += barrow(cx + sgn * (hw + 60), cy + yy, cx + sgn * (hw + 8), cy + yy, UP, 8)
+    return b
+put(U2, 'expl.4', title('A bottle takes the place of water') + bucket(60, 180, 300, 300, 230) + bucket(440, 180, 300, 300, 230) + sc(bk, 210, 330, 1.0).replace('fill="#7ab648"', 'fill="#7cc4ee" stroke-dasharray="9 7" opacity=".9"') + sc(bk, 590, 330, 1.0) + pushes(210, 330) + pushes(590, 330)
+    + T(210, 560, 'water-shaped space: pushed up', 's') + T(590, 560, 'same push on the real bottle', 's'))
+put(U2, 'expl.5', title('Deeper means a bigger push') + rect(0, 120, 800, 480, '#7cc4ee', 0) + waveline(0, 800, 125) + tumbler(300, 230, 160, 170, STEEL) + ''.join(barrow(325 + k * 50, 195, 325 + k * 50, 228, GR, 8) for k in range(4)) + T(540, 215, 'small push from above', 's', 'start')
+    + ''.join(barrow(335 + k * 40, 530, 335 + k * 40, 405, UP, 12) for k in range(4)) + T(540, 520, 'big push from below', 's', 'start')
+    + thin(90, 125, 90, 560, INK, 4) + ''.join(thin(80, y, 100, y, INK, 3) for y in (125, 230, 335, 440, 545)) + T(130, 150, 'surface', 's', 'start') + T(130, 555, 'deep', 's', 'start'))
+def bottle(x, y, s=1, f='#7ab648'): return sc(bk.replace('#7ab648', f), x, y, s)
+put(U2, 'expl.6', title('Gravity and upthrust, three bottles') + rect(60, 110, 680, 470, '#7cc4ee', 6) + waveline(60, 740, 200) + rect(60, 560, 680, 20, '#a9794a', 0)
+    + bottle(180, 240, .8) + barrow(180, 240, 180, 320, GR, 14) + barrow(180, 240, 180, 160, UP, 14) + T(180, 140, 'afloat: equal', 's')
+    + bottle(400, 380, .8) + barrow(400, 380, 400, 460, GR, 14) + barrow(400, 380, 400, 300, UP, 14) + T(400, 278, 'hangs: equal', 's')
+    + bottle(620, 470, .8) + barrow(620, 470, 620, 550, GR, 14) + barrow(620, 470, 620, 430, UP, 14) + barrow(680, 556, 680, 516, GREY, 10) + T(620, 400, 'sunk: gravity bigger', 's') + T(680, 500, 'floor', 's'))
+put(U2, 'expl.7', title('A sinking coin: the push builds up') + rect(100, 100, 300, 460, '#7cc4ee', 8)
+    + ''.join(coin(250, y) + barrow(250, y + 22, 250, y + 22 + 80, GR, 12) + barrow(250, y + 22, 250, y + 22 + ul, UP, 12) for y, ul in ((150, 25), (300, 55), (450, 80)))
+    + T(420, 190, 'short push up: speeds up', 's', 'start') + T(420, 340, 'longer: speeds up less', 's', 'start') + T(420, 490, 'equal: steady speed', 's', 'start')
+    + f'<path class="o n" d="M580,300 L580,110"/>'.replace('M580,300 L580,110', 'M470,560 L470,570') * 0)
+put(U2, 'expl.7', title('A sinking coin: the push builds up') + rect(60, 100, 260, 460, '#7cc4ee', 8)
+    + ''.join(coin(190, y) + barrow(190, y + 24, 190, y + 24 + 80, GR, 12) + barrow(160, y + 24, 160, y + 24 + ul, UP, 12) for y, ul in ((150, 25), (300, 55), (450, 80)))
+    + T(335, 195, 'push up is short', 's', 'start') + T(335, 345, 'longer', 's', 'start') + T(335, 495, 'equal: steady', 's', 'start')
+    + f'<path class="o n" d="M570,460 L570,160 M570,460 L760,460"/>' + wl([(570, 460), (610, 360), (650, 300), (690, 280), (730, 278), (755, 278)], RED, 6) + T(570, 135, 'speed', 's') + T(740, 495, 'time', 's') + T(670, 250, 'then level', 's'))
+put(U2, 'expl.8', title('Why a vent keeps a parachute steady') + para(210, 220, 110, RED, True) + barrow(210, 100, 210, 55, UP, 10).replace('M', 'M') + T(210, 470, 'with a vent: falls straight', 's') + T(210, 500, 'air rises through the hole', 's')
+    + para(590, 260, 110, '#f6c744', False, 14) + arrow(500, 300, 450, 370) + T(590, 470, 'no vent: air spills', 's') + T(590, 500, 'from one edge, it tilts', 's'))

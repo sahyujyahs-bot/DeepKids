@@ -1,6 +1,98 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.forces.four-forces.L4/expl.0.webp",
+  "drawn": true
+ },
+ "expl.10": {
+  "src": "media/img/sci.forces.four-forces.L4/expl.10.webp",
+  "drawn": true
+ },
+ "expl.17": {
+  "src": "media/img/sci.forces.four-forces.L4/expl.17.webp",
+  "drawn": true
+ },
+ "expl.19": {
+  "src": "media/img/sci.forces.four-forces.L4/expl.19.webp",
+  "drawn": true
+ },
+ "expl.9": {
+  "src": "media/img/sci.forces.four-forces.L4/expl.9.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.forces.four-forces.L4/summary.webp",
+  "drawn": true
+ },
+ "term.1": {
+  "src": "media/img/sci.forces.four-forces.L4/term.1.webp",
+  "drawn": true
+ },
+ "term.10": {
+  "src": "media/img/sci.forces.four-forces.L4/term.10.webp",
+  "drawn": true
+ },
+ "term.11": {
+  "src": "media/img/sci.forces.four-forces.L4/term.11.webp",
+  "drawn": true
+ },
+ "term.12": {
+  "src": "media/img/sci.forces.four-forces.L4/term.12.webp",
+  "drawn": true
+ },
+ "term.13": {
+  "src": "media/img/sci.forces.four-forces.L4/term.13.webp",
+  "drawn": true
+ },
+ "term.2": {
+  "src": "media/img/sci.forces.four-forces.L4/term.2.webp",
+  "drawn": true
+ },
+ "term.24": {
+  "src": "media/img/sci.forces.four-forces.L4/term.24.webp",
+  "drawn": true
+ },
+ "term.26": {
+  "src": "media/img/sci.forces.four-forces.L4/term.26.webp",
+  "drawn": true
+ },
+ "term.3": {
+  "src": "media/img/sci.forces.four-forces.L4/term.3.webp",
+  "drawn": true
+ },
+ "term.31": {
+  "src": "media/img/sci.forces.four-forces.L4/term.31.webp",
+  "drawn": true
+ },
+ "term.34": {
+  "src": "media/img/sci.forces.four-forces.L4/term.34.webp",
+  "drawn": true
+ },
+ "term.35": {
+  "src": "media/img/sci.forces.four-forces.L4/term.35.webp",
+  "drawn": true
+ },
+ "term.37": {
+  "src": "media/img/sci.forces.four-forces.L4/term.37.webp",
+  "drawn": true
+ },
+ "term.40": {
+  "src": "media/img/sci.forces.four-forces.L4/term.40.webp",
+  "drawn": true
+ },
+ "term.5": {
+  "src": "media/img/sci.forces.four-forces.L4/term.5.webp",
+  "drawn": true
+ },
+ "term.6": {
+  "src": "media/img/sci.forces.four-forces.L4/term.6.webp",
+  "drawn": true
+ },
+ "term.7": {
+  "src": "media/img/sci.forces.four-forces.L4/term.7.webp",
+  "drawn": true
+ },
+ "term.9": {
+  "src": "media/img/sci.forces.four-forces.L4/term.9.webp",
   "drawn": true
  }
 }
