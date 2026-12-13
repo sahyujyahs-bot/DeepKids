@@ -138,7 +138,7 @@
   {
    "concept": "Enzymes: living catalysts",
    "status": "defined",
-   "definition": "An enzyme is a protein made by a living cell that acts as a catalyst for one particular reaction. A protein is a long chain molecule folded into an exact shape.",
+   "definition": "Enzymes are the catalysts of living cells. Almost all are proteins, long chains folded into exact shapes, and each speeds one reaction.",
    "description": "An enzyme is a protein made by a living cell that acts as a catalyst for one particular reaction. A protein is a long chain molecule folded into an exact shape. A body cannot heat itself to hundreds of degrees to make reactions go, so cells make enzymes instead. A single human cell holds thousands of kinds, and each speeds up one reaction. They are usually much faster than the catalysts people make. The enzyme in your saliva, amylase, cuts starch into sugar: (C6H10O5)n + n/2 H2O → n/2 C12H22O11. That is why a chewed idli turns sweet. The enzyme catalase breaks down a harmful substance in cells: 2 H2O2 → 2 H2O + O2. Each enzyme handles millions of molecules every second. Without them, some reactions a cell needs would take millions of years.",
    "examples": [
     "Raw papaya holds an enzyme, papain, that cuts proteins into smaller pieces. Cooks rub raw papaya paste on meat to make it tender.",
@@ -337,7 +337,7 @@
   {
    "concept": "Tunnelling and enzymes: a debate",
    "status": "debated",
-   "definition": "Tunnelling is a measured effect. A very light particle, such as an electron or a hydrogen nucleus, passes through an energy hill without going over the top.",
+   "definition": "Femtochemistry films reactions with laser flashes only femtoseconds long.",
    "description": "Lowering the hill explains most of what an enzyme does. Some researchers think it is not all. Very light particles follow the rules of quantum mechanics, the physics of very small things. By those rules, a light particle sometimes appears on the far side of a thin energy hill without having had the energy to climb it. This is called tunnelling. It is measured, and it is not in doubt. The debate is about enzymes. In many enzymes a hydrogen moves from one place to another, and tests suggest that the hydrogen often tunnels. Some scientists say enzymes were shaped by evolution to help this. Others say tunnelling happens just as much without the enzyme and adds nothing to the speed-up.",
    "examples": [
     "Replace the hydrogen with a heavier form of hydrogen, and some enzyme reactions slow much more than the hill picture predicts. Heavier particles tunnel far less.",
@@ -696,8 +696,8 @@
   {
    "term": "Reaction",
    "meaning": "A change in which atoms are rearranged to make new substances.",
-   "example": "Milk turning to curd is a change that bacteria bring about.",
-   "art": "A simple drawing for the card 'Reaction': milk turning to curd is a change that bacteria bring about."
+   "example": "Hydrogen burning in oxygen is a reaction: 2 H2 + O2 → 2 H2O.",
+   "art": "A simple drawing for the card 'Reaction': Hydrogen burning in oxygen is a reaction: 2 H2 + O2 → 2 H2O."
   },
   {
    "term": "Particle",
@@ -762,8 +762,8 @@
   {
    "term": "Catalyst",
    "meaning": "A substance that speeds a reaction by giving it a lower path over the energy hill. It is not used up.",
-   "example": "A block coated with platinum in a car's exhaust pipe is a catalyst.",
-   "art": "A simple drawing for the card 'Catalyst': a block coated with platinum in a car's exhaust pipe is a catalyst."
+   "example": "Nickel speeds up the adding of hydrogen to oil when vanaspati is made.",
+   "art": "A simple drawing for the card 'Catalyst': Nickel speeds up the adding of hydrogen to oil when vanaspati is made."
   },
   {
    "term": "Catalytic converter",
@@ -774,8 +774,8 @@
   {
    "term": "Enzyme",
    "meaning": "A protein made by a living cell that acts as a catalyst for one particular reaction.",
-   "example": "Amylase in your saliva is an enzyme.",
-   "art": "A simple drawing for the card 'Enzyme': amylase in your saliva is an enzyme."
+   "example": "Catalase in your cells breaks down hydrogen peroxide: 2 H2O2 → 2 H2O + O2.",
+   "art": "A simple drawing for the card 'Enzyme': Catalase in your cells breaks down hydrogen peroxide: 2 H2O2 → 2 H2O + O2."
   },
   {
    "term": "Protein",
@@ -810,8 +810,8 @@
   {
    "term": "Substrate",
    "meaning": "The molecule that an enzyme works on.",
-   "example": "Starch is the substrate of amylase.",
-   "art": "A simple drawing for the card 'Substrate': starch is the substrate of amylase."
+   "example": "Lactose, the milk sugar, is the substrate of lactase.",
+   "art": "A simple drawing for the card 'Substrate': lactose, the milk sugar, is the substrate of lactase."
   },
   {
    "term": "Lactase",
@@ -852,8 +852,8 @@
   {
    "term": "Photon",
    "meaning": "A tiny packet of light energy.",
-   "example": "One photon gives all its energy to the one molecule that absorbs it.",
-   "art": "A simple drawing for the card 'Photon': one photon gives all its energy to the one molecule that absorbs it."
+   "example": "A photon of blue light carries more energy than a photon of red light.",
+   "art": "A simple drawing for the card 'Photon': a photon of blue light carries more energy than a photon of red light."
   },
   {
    "term": "Photochemical reaction",
@@ -870,8 +870,8 @@
   {
    "term": "Photosynthesis",
    "meaning": "The reactions in which plants, algae and some bacteria use light to make sugar from carbon dioxide and water.",
-   "example": "A tulsi leaf photosynthesises in the sun.",
-   "art": "A simple drawing for the card 'Photosynthesis': a tulsi leaf photosynthesises in the sun."
+   "example": "A tulsi leaf in the sun does 6 CO2 + 6 H2O → C6H12O6 + 6 O2.",
+   "art": "A simple drawing for the card 'Photosynthesis': a tulsi leaf in the sun does 6 CO2 + 6 H2O → C6H12O6 + 6 O2."
   },
   {
    "term": "Chlorophyll",
@@ -949,7 +949,7 @@
    "term": "Femtochemistry",
    "meaning": "The study of reactions on the scale of femtoseconds, using very short flashes of laser light as a camera.",
    "example": "Ahmed Zewail won a Nobel Prize for femtochemistry.",
-   "art": "A simple drawing for the card 'Femtochemistry': ahmed Zewail won a Nobel Prize for femtochemistry."
+   "art": "A simple drawing for the card 'Femtochemistry': Ahmed Zewail won a Nobel Prize for femtochemistry."
   },
   {
    "term": "Attosecond",
@@ -967,7 +967,7 @@
    "term": "Tunnelling",
    "meaning": "A measured effect in which a very light particle passes through an energy hill without going over the top.",
    "example": "Tunnelling is part of how the Sun shines.",
-   "art": "A simple drawing for the card 'Tunnelling': tunnelling is part of how the Sun shines."
+   "art": "A simple drawing for the card 'Tunnelling': Tunnelling is part of how the Sun shines."
   },
   {
    "term": "Quantum mechanics",

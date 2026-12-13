@@ -667,7 +667,7 @@
   {
    "term": "particle",
    "meaning": "A very small piece of matter, such as an atom, a molecule or an ion. Matter is whatever has mass and takes up room. Science has no final definition of it.",
-   "example": "Salt dissolved in water has separate particles of sodium and chloride in the water.",
+   "example": "A spoon of iron is made of iron atoms, and a glass of water is made of water molecules.",
    "art": "Tiny dots floating in a glass of water."
   },
   {
@@ -685,19 +685,19 @@
   {
    "term": "traditional name",
    "meaning": "A name given by habit. It usually tells a substance's look, source or use, and not what it is made of.",
-   "example": "Blue vitriol is a traditional name. It tells you the colour of the crystal and nothing about the parts.",
+   "example": "Washing soda is a traditional name. It tells you what the substance is used for and nothing about its parts.",
    "art": "A blue crystal beside a label reading blue vitriol."
   },
   {
    "term": "systematic name",
    "meaning": "A name built by rule from the parts of a substance, so that the name tells you the parts.",
-   "example": "Copper(II) sulfate is the systematic name of blue vitriol. A chemist can build the substance from the name.",
+   "example": "Copper(II) sulfate, CuSO₄, is the systematic name of blue vitriol. A chemist can build the substance from the name.",
    "art": "The same blue crystal beside two labels, a kitchen name and a rule name."
   },
   {
    "term": "compound",
    "meaning": "A substance made of two or more elements joined together.",
-   "example": "Table salt is a compound of the elements sodium and chlorine.",
+   "example": "Carbon dioxide, CO₂, is a compound of the elements carbon and oxygen.",
    "art": "Two element jars with an arrow to one salt jar."
   },
   {
@@ -715,7 +715,7 @@
   {
    "term": "electron",
    "meaning": "A very small piece of every atom that carries a negative charge.",
-   "example": "When a sodium atom turns into the sodium ion in salt, it gives away one electron.",
+   "example": "Every oxygen atom holds eight electrons.",
    "art": "An atom drawn as a dot with tiny dots around it."
   },
   {
@@ -727,7 +727,7 @@
   {
    "term": "ion",
    "meaning": "An atom, or a group of atoms, that carries an electric charge because it has gained or lost electrons.",
-   "example": "In salt there are sodium ions with a positive charge and chloride ions with a negative charge.",
+   "example": "A calcium ion, Ca²⁺, is a calcium atom that has lost two electrons.",
    "art": "A ball marked plus and a ball marked minus touching."
   },
   {
@@ -745,13 +745,13 @@
   {
    "term": "chloride",
    "meaning": "The name of the negative ion of chlorine, Cl⁻, and of compounds that hold it.",
-   "example": "Sodium chloride is table salt, and calcium chloride is a salt that dries damp air.",
+   "example": "Sodium chloride is table salt. Calcium chloride is a salt that dries damp air.",
    "art": "A salt packet labelled sodium chloride."
   },
   {
    "term": "oxide",
    "meaning": "The name of the negative ion of oxygen, O²⁻, and of compounds of oxygen with one other element.",
-   "example": "Zinc oxide is the white powder in many sun creams.",
+   "example": "Zinc oxide, ZnO, is the white powder in many sun creams.",
    "art": "A white cream tube labelled zinc oxide."
   },
   {
@@ -763,19 +763,19 @@
   {
    "term": "sulfate",
    "meaning": "The negative ion SO₄²⁻: one sulfur atom joined to four oxygen atoms, with two negative charges on the whole group.",
-   "example": "Blue vitriol is copper sulfate. The sulfate stays together when the crystal dissolves.",
+   "example": "Epsom salt is magnesium sulfate, MgSO₄. The sulfate group stays together when it dissolves.",
    "art": "A sulfate ion drawn as a centre dot with four dots around it."
   },
   {
    "term": "carbonate",
    "meaning": "The negative ion CO₃²⁻: one carbon atom joined to three oxygen atoms, with two negative charges.",
-   "example": "Chalk, marble and eggshell are all mostly calcium carbonate.",
+   "example": "Chalk, marble and eggshell are all mostly calcium carbonate, CaCO₃.",
    "art": "A piece of chalk, an eggshell and a marble tile."
   },
   {
    "term": "nitrate",
    "meaning": "The negative ion NO₃⁻: one nitrogen atom joined to three oxygen atoms, with one negative charge.",
-   "example": "Saltpetre is potassium nitrate.",
+   "example": "Saltpetre is potassium nitrate, KNO₃.",
    "art": "A heap of white crystals labelled potassium nitrate."
   },
   {
@@ -805,7 +805,7 @@
   {
    "term": "iron(II) and iron(III)",
    "meaning": "Two different ions of iron, with two and three positive charges, that make different compounds.",
-   "example": "Iron(II) chloride is FeCl₂ and iron(III) chloride is FeCl₃.",
+   "example": "Fe²⁺ + 2 Cl⁻ → FeCl₂ is iron(II) chloride. Fe³⁺ + 3 Cl⁻ → FeCl₃ is iron(III) chloride.",
    "art": "Two iron tiles, one with two plus signs and one with three."
   },
   {
@@ -847,7 +847,7 @@
   {
    "term": "brand name",
    "meaning": "The name that a company gives to its own product.",
-   "example": "The same tablet may be sold under many brand names but has only one generic name.",
+   "example": "Crocin and Dolo are brand names for paracetamol tablets sold in India.",
    "art": "Three medicine boxes with different large names."
   },
   {

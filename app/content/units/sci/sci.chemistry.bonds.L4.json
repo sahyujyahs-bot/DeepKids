@@ -8,7 +8,7 @@
  },
  "intro": {
   "hook": "Sodium is a soft metal that can catch fire in water. Chlorine is a poisonous green gas. Joined together, they are the salt in your sambar. How can joining change two things so much?",
-  "text": "A bond is the way atoms hold on to each other. The kind of bond decides how a material behaves. In this lesson you press a salt crystal and a ball of foil, and see one break and one bend. You heat salt, wax and foil over a candle with a grown-up. You build a tester from a battery and two pencils. With it you find out when salt carries electricity. By the end you can say what happened to the sodium and the chlorine.",
+  "text": "You press a salt crystal and a ball of foil, and see one crack and one flatten. With a grown-up, you heat salt, wax and foil over a candle. Then you build a tester from a battery and two pencils, and find out when salt carries electricity. At the end you can say what happened to the sodium and the chlorine.",
   "art": "A small heap of white table salt on a banana leaf beside a bowl of sambar, with a faint drawing above it of a grey lump of metal and a pale green cloud joined by an arrow to the salt."
  },
  "outcomes": [
@@ -836,7 +836,7 @@
    ],
    "safety": "A grown-up lights the candle and holds the spoon over the flame. Tie back long hair. Heat only about ten grains of salt, and keep faces away, because a hot salt grain can crack and jump. The spoon stays hot for some minutes, so put it on the steel plate to cool. Do not taste anything after it has been heated.",
    "record": "Draw a table with three rows: salt, wax and foil. Make three columns: pressed, in water and heated. Write what you saw in each box.",
-   "context": "In this experiment you press, wet and heat three solids: salt, candle wax and aluminium foil. You will find out how each one behaves, and what that tells you about how its atoms hold on to each other.",
+   "context": "In this experiment you press, wet and heat three solids: salt, candle wax and aluminium foil. You will find out how each one behaves, and what that tells you about how its atoms hold on to each other. Salt dissolves as separate ions: NaCl → Na+ + Cl−. Wax only melts, so no bond breaks inside its molecules.",
    "setup": [
     {
      "art": "A steel plate with a salt crystal, a pea-sized piece of white wax and a small ball of aluminium foil in a row, and a steel spoon beside them.",
@@ -1034,7 +1034,7 @@
    ],
    "safety": "Use only a 9-volt battery. Never use a wall socket or a charger. Do not let the bare ends of the red and black wires touch each other, because the battery gets hot. Do the wet salt test only once, for a count of 20, in a room with a window open. Do not taste the powders after the test. Wash the saucers afterwards.",
    "record": "Draw a table with seven rows: steel spoon, candle, dry sugar, dry salt, plain water, wet sugar and wet salt. Beside each, write many, few or none.",
-   "context": "In this experiment you build a bubble tester from a 9-volt battery and two pencils. You use it to find out which things carry electricity, and whether salt carries it dry or wet. You will find out why salt needs water to carry electricity.",
+   "context": "In this experiment you build a bubble tester from a 9-volt battery and two pencils. You use it to find out which things carry electricity, and whether salt carries it dry or wet. You will find out why salt needs water to carry electricity. At the pencil tips, the current splits water into two gases: 2 H2O → 2 H2 + O2. Those are the bubbles you see.",
    "setup": [
     {
      "art": "Two pencils sharpened at both ends pushed through a cardboard strip that lies across a glass tumbler of water, with their lower tips under the water about two centimetres apart.",
@@ -2722,10 +2722,10 @@
   }
  ],
  "applications": [
-  "A tank-full alarm has two metal probes near the top of a water tank. When the water reaches them, the ions in the water carry a small current and a buzzer sounds.",
+  "A tank-full alarm has two metal probes near the top of a water tank. When the water reaches them, its ions carry a small current and a buzzer sounds.",
   "Electricity companies near the sea wash salt off the insulators on their power lines. Damp salt would let electricity leak across them.",
-  "A phone battery works by moving lithium ions through a liquid from one side to the other. The electrons go round through the phone.",
-  "ORS holds sodium and potassium salts. In water they split into ions, which the body needs for nerves and muscles to work.",
+  "A phone battery works by moving lithium ions through a liquid from one side to the other. The electrons go round through the phone. At one side, Li → Li+ + e−: the lithium atom gives up an electron, which goes round the phone while the ion goes through the liquid.",
+  "ORS holds sodium and potassium salts. In water they split into ions, which the body needs for nerves and muscles to work: NaCl → Na+ + Cl− and KCl → K+ + Cl−. The equations show each salt coming apart into its ions.",
   "Copper and aluminium are pulled into wires, because metals stretch without breaking. Their free electrons carry the current.",
   "Dorothy Hodgkin used X-rays to find where every atom sits in penicillin and in insulin. Knowing the shape of a medicine's molecule helps chemists make it."
  ],

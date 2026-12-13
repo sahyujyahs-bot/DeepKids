@@ -693,14 +693,14 @@
   {
    "term": "Neutron",
    "meaning": "A tiny particle with no charge, found in the middle of most atoms.",
-   "example": "Neutrons are given off in some nuclear reactions.",
-   "art": "A simple drawing for the card 'Neutron': neutrons are given off in some nuclear reactions."
+   "example": "A carbon atom has six protons and six neutrons in its nucleus.",
+   "art": "A simple drawing for the card 'Neutron': a carbon atom has six protons and six neutrons in its nucleus."
   },
   {
    "term": "Electron",
    "meaning": "A tiny particle with a negative charge on the outside of every atom.",
-   "example": "In a lemon cell, electrons leave the zinc and travel through the wire.",
-   "art": "A simple drawing for the card 'Electron': in a lemon cell, electrons leave the zinc and travel through the wire."
+   "example": "In a lemon cell, electrons leave the zinc nail and travel through the wire.",
+   "art": "A simple drawing for the card 'Electron': in a lemon cell, electrons leave the zinc nail and travel through the wire."
   },
   {
    "term": "Electric current",
@@ -717,8 +717,8 @@
   {
    "term": "Cell",
    "meaning": "A device in which a chemical reaction pushes electrons round an outside wire.",
-   "example": "A torch cell is a cell.",
-   "art": "A simple drawing for the card 'Cell': a torch cell is a cell."
+   "example": "The small coin-shaped cell in a wrist watch.",
+   "art": "A simple drawing for the card 'Cell': the small coin-shaped cell in a wrist watch."
   },
   {
    "term": "Battery",
@@ -729,8 +729,8 @@
   {
    "term": "Electrode",
    "meaning": "A piece of metal or carbon in a cell where electrons enter or leave.",
-   "example": "A zinc nail in a lemon is an electrode.",
-   "art": "A simple drawing for the card 'Electrode': a zinc nail in a lemon is an electrode."
+   "example": "The carbon rod in the middle of a torch cell is an electrode.",
+   "art": "A simple drawing for the card 'Electrode': the carbon rod in the middle of a torch cell is an electrode."
   },
   {
    "term": "Anode",
@@ -747,32 +747,32 @@
   {
    "term": "Electrolyte",
    "meaning": "The liquid or paste between the electrodes that carries ions.",
-   "example": "Lemon juice is the electrolyte in a lemon cell.",
-   "art": "A simple drawing for the card 'Electrolyte': lemon juice is the electrolyte in a lemon cell."
+   "example": "The damp paste inside a torch cell is its electrolyte.",
+   "art": "A simple drawing for the card 'Electrolyte': the damp paste inside a torch cell is its electrolyte."
   },
   {
    "term": "Ion",
    "meaning": "An atom or group of atoms with an electric charge.",
-   "example": "A zinc atom that has lost two electrons is a zinc ion.",
-   "art": "A simple drawing for the card 'Ion': a zinc atom that has lost two electrons is a zinc ion."
+   "example": "A zinc atom that has lost two electrons is a zinc ion, Zn2+.",
+   "art": "A simple drawing for the card 'Ion': a zinc atom that has lost two electrons is a zinc ion, Zn2+."
   },
   {
    "term": "Oxidation",
    "meaning": "A substance losing electrons. It can also mean joining with oxygen.",
-   "example": "Zinc is oxidised at the anode.",
-   "art": "A simple drawing for the card 'Oxidation': zinc is oxidised at the anode."
+   "example": "Iron is oxidised under the middle of a wet drop: Fe → Fe2+ + 2 e−.",
+   "art": "A simple drawing for the card 'Oxidation': iron is oxidised under the middle of a wet drop: Fe → Fe2+ + 2 e−."
   },
   {
    "term": "Reduction",
    "meaning": "A substance gaining electrons.",
-   "example": "Oxygen is reduced at the edge of a drop on iron.",
-   "art": "A simple drawing for the card 'Reduction': oxygen is reduced at the edge of a drop on iron."
+   "example": "Oxygen is reduced at the edge of a drop on iron: O2 + 2 H2O + 4 e− → 4 OH−.",
+   "art": "A simple drawing for the card 'Reduction': oxygen is reduced at the edge of a drop on iron: O2 + 2 H2O + 4 e− → 4 OH−."
   },
   {
    "term": "Voltage",
    "meaning": "A measure of how strongly a cell pushes electrons round a circuit.",
-   "example": "A torch cell has a voltage of 1.5.",
-   "art": "A simple drawing for the card 'Voltage': a torch cell has a voltage of 1.5."
+   "example": "A torch cell has a voltage of 1.5 volts.",
+   "art": "A simple drawing for the card 'Voltage': a torch cell has a voltage of 1.5 volts."
   },
   {
    "term": "Volt",
@@ -783,26 +783,26 @@
   {
    "term": "Volta's pile",
    "meaning": "The first battery, a stack of zinc and silver discs with salt-water card between them, made in 1800.",
-   "example": "Volta's pile made a steady current.",
-   "art": "A simple drawing for the card 'Volta's pile': volta's pile made a steady current."
+   "example": "Twenty pairs of discs in a pile give about twenty times the voltage of one pair.",
+   "art": "A simple drawing for the card 'Volta's pile': twenty pairs of discs in a pile give about twenty times the voltage of one pair."
   },
   {
    "term": "Primary cell",
    "meaning": "A cell that can be used only once.",
-   "example": "A zinc and carbon torch cell is a primary cell.",
-   "art": "A simple drawing for the card 'Primary cell': a zinc and carbon torch cell is a primary cell."
+   "example": "A single-use alkaline cell in a wall clock is a primary cell.",
+   "art": "A simple drawing for the card 'Primary cell': a single-use alkaline cell in a wall clock is a primary cell."
   },
   {
    "term": "Dry cell",
    "meaning": "A cell whose electrolyte is a damp paste and not a liquid.",
-   "example": "A common torch cell is a dry cell.",
-   "art": "A simple drawing for the card 'Dry cell': a common torch cell is a dry cell."
+   "example": "The cells in a TV remote are dry cells.",
+   "art": "A simple drawing for the card 'Dry cell': the cells in a TV remote are dry cells."
   },
   {
    "term": "Zinc",
    "meaning": "A bluish-white metal that gives up electrons more easily than iron does.",
-   "example": "Zinc coats galvanised buckets and roofing sheets.",
-   "art": "A simple drawing for the card 'Zinc': zinc coats galvanised buckets and roofing sheets."
+   "example": "The outer can of a cheap torch cell is made of zinc.",
+   "art": "A simple drawing for the card 'Zinc': the outer can of a cheap torch cell is made of zinc."
   },
   {
    "term": "Rechargeable cell",
@@ -825,14 +825,14 @@
   {
    "term": "Lithium",
    "meaning": "The lightest metal. It gives up an electron more easily than almost any other.",
-   "example": "Lithium is in phone and scooter batteries.",
-   "art": "A simple drawing for the card 'Lithium': lithium is in phone and scooter batteries."
+   "example": "In 2023 the Geological Survey of India reported lithium in Reasi, in Jammu and Kashmir.",
+   "art": "A simple drawing for the card 'Lithium': in 2023 the Geological Survey of India reported lithium in Reasi, in Jammu and Kashmir."
   },
   {
    "term": "Lithium-ion cell",
    "meaning": "A rechargeable cell in which lithium ions move back and forth between two layered materials.",
-   "example": "Phones and electric scooters use lithium-ion cells.",
-   "art": "A simple drawing for the card 'Lithium-ion cell': phones and electric scooters use lithium-ion cells."
+   "example": "A laptop battery pack is made of lithium-ion cells.",
+   "art": "A simple drawing for the card 'Lithium-ion cell': a laptop battery pack is made of lithium-ion cells."
   },
   {
    "term": "Graphite",
@@ -861,14 +861,14 @@
   {
    "term": "Electrolysis",
    "meaning": "Breaking a compound apart by passing an electric current through it when it is melted or dissolved.",
-   "example": "A battery can split water into hydrogen and oxygen.",
-   "art": "A simple drawing for the card 'Electrolysis': a battery can split water into hydrogen and oxygen."
+   "example": "A battery can split water: 2 H2O → 2 H2 + O2.",
+   "art": "A simple drawing for the card 'Electrolysis': a battery can split water: 2 H2O → 2 H2 + O2."
   },
   {
    "term": "Aluminium",
    "meaning": "A light metal that is made from its ore by electrolysis.",
-   "example": "Aluminium foil and many pots are made of aluminium.",
-   "art": "A simple drawing for the card 'Aluminium': aluminium foil and many pots are made of aluminium."
+   "example": "Kitchen foil is a thin sheet of aluminium.",
+   "art": "A simple drawing for the card 'Aluminium': kitchen foil is a thin sheet of aluminium."
   },
   {
    "term": "Faraday's laws",
@@ -897,8 +897,8 @@
   {
    "term": "Corrosion",
    "meaning": "The slow eating away of a metal by reaction with its surroundings.",
-   "example": "Rusting is the corrosion of iron.",
-   "art": "A simple drawing for the card 'Corrosion': rusting is the corrosion of iron."
+   "example": "A green crust on an old copper pot is corrosion.",
+   "art": "A simple drawing for the card 'Corrosion': a green crust on an old copper pot is corrosion."
   },
   {
    "term": "Rust",

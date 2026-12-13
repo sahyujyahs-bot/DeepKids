@@ -3,7 +3,7 @@
  "title": "Elements: the 118 kinds of atom, metals and non-metals, and the elements in your body",
  "level": 4,
  "summary": {
-  "text": "Your body is made of just a few kinds of atom, out of 118 known. Which ones? In this lesson you will fill a hundred square with the elements you are made of, test kitchen things for carbon, and test which metal tests pencil lead passes.",
+  "text": "Everything is made of about 118 kinds of atom, and each kind is an element with its own number and symbol. Most elements are metals, which shine, bend and ring. A few non-metals make up the air, the water and most of your body. Carbon joined with hydrogen and oxygen is the frame of everything alive. All of these elements were made in the early universe or inside stars.",
   "art": "An old tawa covered with foil, with a small black heap where sugar was and a small white heap of salt beside it, and a girl of nine looking closely from an arm's length away."
  },
  "intro": {
@@ -37,37 +37,37 @@
   },
   {
    "term": "Compound",
-   "meaning": "A substance made of two or more elements joined together.",
-   "example": "Water is hydrogen joined with oxygen. Sugar is carbon, hydrogen and oxygen joined together.",
+   "meaning": "A substance made of two or more elements joined together, such as water or salt.",
+   "example": "Water is hydrogen joined with oxygen: 2 H2 + O2 → 2 H2O. Two hydrogen molecules and one oxygen molecule make two water molecules.",
    "art": "A drop of water with a zoom circle showing one large ball joined to two small balls."
   },
   {
    "term": "Atomic number",
-   "meaning": "The number that each element has, from 1 to 118. It counts the protons, which are particles in the centre of the atom.",
+   "meaning": "The number that each element has, from 1 to 118. It counts the protons, the particles in the centre of the atom.",
    "example": "Hydrogen is number 1. Carbon is number 6. Gold is number 79.",
    "art": "A row of numbered boxes from 1 to 8, with box 6 marked C."
   },
   {
    "term": "Symbol",
    "meaning": "The one or two letters that scientists everywhere use for an element.",
-   "example": "O is oxygen, C is carbon, and Na is sodium.",
+   "example": "O is oxygen, N is nitrogen, and Na is sodium.",
    "art": "Three cards showing the letters O, C and Na."
   },
   {
    "term": "Metal",
-   "meaning": "An element that is usually shiny, bends without breaking, and carries heat and electricity well.",
-   "example": "Iron, copper, aluminium, gold and silver are metals.",
+   "meaning": "An element that is usually shiny, bends without breaking, and carries heat and electricity well, such as iron or copper.",
+   "example": "Sodium, a soft metal, reacts with water: 2 Na + 2 H2O → 2 NaOH + H2. It makes sodium hydroxide and hydrogen gas.",
    "art": "A steel tumbler, a copper wire and a gold ring side by side."
   },
   {
    "term": "Non-metal",
-   "meaning": "An element that lacks most of the properties of metals. Many non-metals are gases, and the solid ones are usually brittle.",
-   "example": "Oxygen, nitrogen, carbon and sulfur are non-metals.",
+   "meaning": "An element that lacks most of the properties of metals, such as oxygen or sulfur. Many are gases, and the solid ones are usually brittle.",
+   "example": "Oxygen, nitrogen and sulfur are non-metals. Charcoal burns in oxygen: C + O2 → CO2.",
    "art": "A balloon labelled oxygen beside a lump of charcoal and a yellow lump of sulfur."
   },
   {
    "term": "Metalloid",
-   "meaning": "An element with some properties of a metal and some of a non-metal.",
+   "meaning": "An element with some properties of a metal and some of a non-metal, such as silicon.",
    "example": "Silicon is shiny like a metal but breaks like glass. It is used in the chips inside phones.",
    "art": "A shiny grey lump of silicon beside a tiny computer chip."
   },
@@ -85,8 +85,8 @@
   },
   {
    "term": "Brittle",
-   "meaning": "Breaking or crumbling when it is hit or bent.",
-   "example": "Pencil lead and charcoal are brittle. They snap and do not bend.",
+   "meaning": "Breaking or crumbling when it is hit or bent, such as glass or chalk.",
+   "example": "A glass bangle shatters when it falls on a hard floor.",
    "art": "A pencil lead snapped into two pieces."
   },
   {
@@ -98,12 +98,12 @@
   {
    "term": "Carbon",
    "meaning": "A non-metal element, number 6. Every living thing is built around carbon atoms.",
-   "example": "Charcoal, pencil lead and diamond are carbon. The black on burnt toast is mostly carbon.",
+   "example": "Charcoal, pencil lead and diamond are all carbon. Burning charcoal makes carbon dioxide: C + O2 → CO2.",
    "art": "A piece of charcoal, a pencil and a diamond in a row."
   },
   {
    "term": "Trace element",
-   "meaning": "An element that the body needs in a very small amount.",
+   "meaning": "An element that the body needs in a very small amount, such as iron or iodine.",
    "example": "Your body holds only a few grams of iron, but your blood needs it to carry oxygen.",
    "art": "A small iron nail beside a drop of blood."
   }

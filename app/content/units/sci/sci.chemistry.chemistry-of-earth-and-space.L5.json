@@ -698,13 +698,13 @@
   {
    "term": "Abundance",
    "meaning": "How much there is of something compared with the others.",
-   "example": "Hydrogen has the highest abundance in the universe.",
+   "example": "Out of every 100 atoms in the Sun, about 92 are hydrogen.",
    "art": "A bar chart with one very tall bar and many short ones."
   },
   {
    "term": "Hydrogen",
    "meaning": "The lightest element, with one proton, and the most common in the universe.",
-   "example": "The Sun is mostly hydrogen.",
+   "example": "Hydrogen is the Sun's fuel and, joined to oxygen, it makes water.",
    "art": "A single proton with one electron."
   },
   {
@@ -746,7 +746,7 @@
   {
    "term": "Technetium",
    "meaning": "An element with no lasting form, because every atom of it breaks down.",
-   "example": "Its lines in old red giants showed that new elements were still being made.",
+   "example": "Technetium is made in reactors and used in hospital scans, because it soon disappears from the body.",
    "art": "A star with a lit line at one colour."
   },
   {
@@ -788,7 +788,7 @@
   {
    "term": "Meteorite",
    "meaning": "A piece of rock or metal from space that has fallen to the ground.",
-   "example": "The Murchison meteorite fell in Australia in 1969.",
+   "example": "The Mukundpura meteorite fell near Jaipur in 2017.",
    "art": "A dark stone on the ground."
   },
   {
@@ -800,7 +800,7 @@
   {
    "term": "Amino acid",
    "meaning": "A small molecule that living cells join into proteins.",
-   "example": "The Murchison stone held more than seventy kinds of amino acid.",
+   "example": "The Murchison meteorite held more than seventy kinds of amino acid.",
    "art": "A short chain of balls with a special end."
   },
   {
@@ -812,19 +812,19 @@
   {
    "term": "Differentiation",
    "meaning": "The sorting of a young hot planet into layers, with dense iron sinking to the centre.",
-   "example": "Most of the Earth's gold sank into the core.",
+   "example": "On the young Earth, dense iron sank to the centre and lighter rock stayed above.",
    "art": "A planet cut open to show layers."
   },
   {
    "term": "Core",
-   "meaning": "The centre of a planet, which for the Earth is mostly iron.",
-   "example": "Nearly all the Earth's gold is in the core.",
+   "meaning": "The centre of a planet. The Earth's core is mostly iron with some nickel.",
+   "example": "Earthquake waves show that the Earth's core is as dense as iron under pressure.",
    "art": "A glowing ball at the centre of a planet."
   },
   {
    "term": "Crust",
    "meaning": "The thin outer skin of rock on which we live.",
-   "example": "The crust is only a thin skin of lighter material.",
+   "example": "The rocks of a mountain or a field are part of the crust.",
    "art": "A thin line at the edge of a circle."
   },
   {
@@ -836,7 +836,7 @@
   {
    "term": "Chondrite",
    "meaning": "A common stony meteorite that was never melted and sorted.",
-   "example": "Its mix of elements is close to the mix the planets formed from.",
+   "example": "Most stones that fall from the sky are chondrites.",
    "art": "A rough stone with tiny round grains."
   },
   {
@@ -847,8 +847,8 @@
   },
   {
    "term": "Radioactive",
-   "meaning": "Breaking down into another kind of atom at a steady rate.",
-   "example": "Uranium is radioactive.",
+   "meaning": "Breaking down into another kind of atom at a steady rate, such as uranium, carbon-14 and potassium-40.",
+   "example": "Potassium-40 in rocks slowly turns into argon.",
    "art": "A nucleus changing into another kind."
   },
   {
@@ -877,7 +877,7 @@
   },
   {
    "term": "Hot spring on the sea floor",
-   "meaning": "A place where sea water sinks into hot rock and comes back out changed.",
+   "meaning": "A place where sea water sinks into hot rock, loses its magnesium and comes back out changed.",
    "example": "The whole ocean passes through such rock every few crore years.",
    "art": "Hot water rising from a crack on the sea floor."
   },
@@ -890,24 +890,24 @@
   {
    "term": "Ocean acidification",
    "meaning": "The fall in the pH of sea water as it takes up carbon dioxide.",
-   "example": "Shell-builders have to work harder in more acidic water.",
+   "example": "Since about 1750 the average pH of surface sea water has fallen from about 8.2 to about 8.1.",
    "art": "A shell dissolving in water."
   },
   {
    "term": "Argon",
    "meaning": "A gas that makes up about 1 part out of 100 of the air, mostly made by radioactive potassium in rocks.",
-   "example": "You breathe argon with every breath.",
+   "example": "Nearly all the argon in your breath came from potassium breaking down in rocks.",
    "art": "A rock with a gas leaking out."
   },
   {
    "term": "Hydroxyl radical",
-   "meaning": "A fragment of one oxygen and one hydrogen atom that lasts about a second and starts the removal of many gases.",
+   "meaning": "A fragment of one oxygen and one hydrogen atom, OH, that lasts about a second and starts the removal of many gases.",
    "example": "It removes methane from the air.",
    "art": "A tiny fragment attacking a larger molecule."
   },
   {
    "term": "Ozone",
-   "meaning": "A form of oxygen with three atoms that forms a thin layer high in the air.",
+   "meaning": "A form of oxygen with three atoms, O3, that forms a thin layer high in the air.",
    "example": "The ozone layer blocks much of the Sun's harmful ultraviolet light.",
    "art": "A blue layer above the Earth."
   },
@@ -919,7 +919,7 @@
   },
   {
    "term": "Phosphine",
-   "meaning": "A gas of one phosphorus and three hydrogen atoms, made on Earth by microbes and factories.",
+   "meaning": "A gas of one phosphorus and three hydrogen atoms, PH3, made on Earth by microbes and factories.",
    "example": "A 2020 report of phosphine on Venus is still argued about.",
    "art": "A cloud with a question mark."
   },
@@ -932,7 +932,7 @@
   {
    "term": "Mass",
    "meaning": "How much matter something holds. What matter finally is remains an open question in science.",
-   "example": "A star has a huge mass.",
+   "example": "The Sun holds almost all the mass of the solar system.",
    "art": "A pan balance with a planet."
   },
   {

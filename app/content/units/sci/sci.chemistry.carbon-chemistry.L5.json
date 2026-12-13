@@ -3,12 +3,12 @@
  "title": "Carbon the builder: families of carbon molecules, left- and right-handed molecules, and how chemists build new ones",
  "level": 5,
  "summary": {
-  "text": "Two molecules have the same atoms joined in the same order, yet one smells of spearmint and the other of caraway, a spice like jeera. How can your nose tell them apart? In this lesson you sort carbon molecules into families, such as alcohols and acids, by the small group of atoms each one carries. You build mirror-twin models. You find that some molecules come in a left hand and a right hand, and that living bodies use almost only one of them. Then you see how chemists build new molecules step by step, using reactions named after the people who found them.",
+  "text": "Carbon molecules fall into families, such as alcohols, acids and esters, by the small group of atoms each one carries. Some molecules come in a left hand and a right hand, and living bodies use almost only one of them. That is why the two forms of the molecule carvone smell of spearmint and of caraway, a spice like jeera. Chemists build new molecules one step at a time, using reactions named after the people who found them.",
   "art": "A sprig of mint and a small heap of caraway seeds, with two molecule drawings between them that are mirror images of each other."
  },
  "intro": {
   "hook": "Hold up both hands, palms facing you. They have the same fingers in the same order. Now try to lay one exactly on top of the other, both palms down. Why will the thumbs not agree?",
-  "text": "Your hands are the same in every count and every join, and still they are different. Some molecules are like that. The lesson on carbon showed that a carbon atom makes four bonds and builds chains and rings. This lesson asks what is hung on those chains, and how the pieces sit in space. A small group of atoms can turn a fuel into a drink, a poison or a sour taste. The arrangement of four groups around one carbon atom can turn a medicine into a harm. Chemists have learned to control both, one careful step at a time.",
+  "text": "You will build two dough models that are mirror images, and try every turn to make them match. You will meet the alcohol, acid, ester and amine families, and see how an acid and an alcohol join with water leaving: CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ + H₂O. You will also learn how chemists plan a molecule backwards, one step at a time.",
   "art": "Two open hands, palms towards the viewer, with a faint mirror line drawn between them."
  },
  "outcomes": [
@@ -656,7 +656,7 @@
   {
    "term": "hydrocarbon",
    "meaning": "A molecule made only of carbon and hydrogen atoms.",
-   "example": "Propane and butane in a cooking cylinder are hydrocarbons.",
+   "example": "Methane, CH₄, is the simplest hydrocarbon.",
    "art": "A cooking cylinder with a chain of carbon balls."
   },
   {
@@ -674,91 +674,91 @@
   {
    "term": "alcohol",
    "meaning": "A carbon compound with an -OH group on a carbon atom. Its name ends in -ol.",
-   "example": "Ethanol is an alcohol. It is in hand sanitiser, and we only read about it here.",
+   "example": "Menthol, the cool taste in mint, is an alcohol.",
    "art": "A skeleton with -OH on one end."
   },
   {
    "term": "-OH group",
    "meaning": "One oxygen atom joined to one hydrogen atom, attached to a carbon atom.",
-   "example": "Every alcohol, such as methanol and ethanol, carries an -OH group.",
+   "example": "Glycerol carries three -OH groups, one on each of its three carbons.",
    "art": "An oxygen ball with a hydrogen ball on a stick."
   },
   {
    "term": "ethanol",
-   "meaning": "An alcohol with two carbon atoms, formula C₂H₅OH. It is read about here and never tasted or sniffed.",
-   "example": "Ethanol is the main ingredient of hand sanitiser, and of drinks that children must never take.",
+   "meaning": "An alcohol with two carbon atoms, formula C₂H₅OH. It burns: C₂H₅OH + 3 O₂ → 2 CO₂ + 3 H₂O.",
+   "example": "Hand sanitiser is mostly ethanol. Children never taste or sniff it.",
    "art": "A bottle of hand sanitiser with the molecule beside it."
   },
   {
    "term": "methanol",
-   "meaning": "An alcohol with one carbon atom, formula CH₃OH. It is poisonous, and we only read about it.",
-   "example": "Methanol is used in factories and must never be tasted, sniffed or touched.",
+   "meaning": "An alcohol with one carbon atom, formula CH₃OH. It is a poison.",
+   "example": "Factories use methanol. It must never be tasted, sniffed or touched.",
    "art": "A warning sign beside a one-carbon molecule."
   },
   {
    "term": "carboxylic acid",
    "meaning": "A carbon compound with a -COOH group. Its name ends in -oic acid.",
-   "example": "Ethanoic acid is the sour acid in vinegar.",
+   "example": "Lactic acid, the sour acid in curd, is a carboxylic acid.",
    "art": "A skeleton with a -COOH patch on one end."
   },
   {
    "term": "-COOH group",
    "meaning": "One carbon atom joined to two oxygen atoms, one of which also holds a hydrogen atom.",
-   "example": "Every carboxylic acid carries a -COOH group.",
+   "example": "In citric acid, the acid of lemons, three -COOH groups hang from one small skeleton.",
    "art": "A carbon ball with two oxygen balls and a hydrogen ball."
   },
   {
    "term": "ethanoic acid (acetic acid)",
    "meaning": "A carboxylic acid with two carbon atoms, formula CH₃COOH. It gives vinegar its sour taste.",
-   "example": "Vinegar is about 4 to 5 parts in 100 ethanoic acid in water. We only read about it here.",
+   "example": "Vinegar is about 4 to 5 parts in 100 ethanoic acid in water. Children read about it and do not taste it.",
    "art": "A vinegar bottle with a two-carbon molecule."
   },
   {
    "term": "fatty acid",
    "meaning": "A carboxylic acid with a long carbon chain.",
-   "example": "The fat in ghee holds fatty acids joined to glycerol.",
+   "example": "Palmitic acid, with 16 carbon atoms, is found in palm oil.",
    "art": "A long chain with a -COOH end."
   },
   {
    "term": "ester",
-   "meaning": "The molecule made when a carboxylic acid and an alcohol join and let go of one water molecule.",
-   "example": "Many fruit smells and all fats and oils are esters.",
+   "meaning": "The molecule made when a carboxylic acid and an alcohol join and let go of one water molecule: acid + alcohol → ester + H₂O.",
+   "example": "Ethyl ethanoate, made from ethanoic acid and ethanol, smells sweet and fruity.",
    "art": "An acid and an alcohol joining, with a drop of water leaving."
   },
   {
    "term": "glycerol",
-   "meaning": "A small molecule with three -OH groups, which three fatty acids join to make a fat or oil.",
-   "example": "Coconut oil is mostly three fatty acids joined to glycerol.",
+   "meaning": "A small molecule with three -OH groups. Three fatty acids join it to make a fat or oil.",
+   "example": "Coconut oil is mostly glycerol joined to three fatty acids.",
    "art": "A three-armed molecule with three chains."
   },
   {
    "term": "amine",
    "meaning": "A carbon compound with a nitrogen group such as -NH₂.",
-   "example": "Many smells of fish and of drains come from amines.",
+   "example": "Trimethylamine, released by stale fish, gives it a fishy smell.",
    "art": "A skeleton with a nitrogen ball on the end."
   },
   {
    "term": "amino acid",
    "meaning": "A molecule with an amine group and a carboxylic acid group. Living things join amino acids into proteins.",
-   "example": "Your body builds proteins from about twenty kinds of amino acid.",
+   "example": "Glycine is the smallest amino acid, and two glycines join with water leaving.",
    "art": "A skeleton with an amine end and an acid end."
   },
   {
    "term": "protein",
    "meaning": "A long chain of amino acids, folded into a working shape.",
-   "example": "Dal and curd give your body the amino acids it uses to build proteins.",
+   "example": "Hair is made mostly of the protein keratin.",
    "art": "A folded chain of beads."
   },
   {
    "term": "enzyme",
    "meaning": "A protein that makes one reaction in a living body go fast. Enzymes are not used up.",
-   "example": "Enzymes in your mouth begin to break down starch in a chapati.",
+   "example": "Amylase in your mouth begins to break down the starch in a chapati.",
    "art": "A protein with a pocket holding a small molecule."
   },
   {
    "term": "isomer",
    "meaning": "One of two or more substances with the same atoms joined in a different order.",
-   "example": "Ethanol and dimethyl ether both have 2 carbon, 6 hydrogen and 1 oxygen atom, and they are different substances.",
+   "example": "Ethanol (CH₃CH₂OH) and dimethyl ether (CH₃OCH₃) both have the formula C₂H₆O.",
    "art": "Two molecules made from the same set of balls, joined differently."
   },
   {
@@ -769,26 +769,26 @@
   },
   {
    "term": "chiral (handed)",
-   "meaning": "Having a mirror image that cannot be laid exactly on the thing itself, as a left hand cannot be laid on a right hand.",
-   "example": "A glove is chiral. A steel bowl is not.",
+   "meaning": "Having a mirror image that cannot be laid exactly on the thing itself, such as a hand, a glove or a screw.",
+   "example": "Lactic acid is chiral: its carbon holds four different groups.",
    "art": "A left glove and a right glove side by side."
   },
   {
    "term": "polarised light",
    "meaning": "Light that has been made to wiggle in one direction only. Some liquids with handed molecules turn that direction.",
-   "example": "Some sunglasses make polarised light by letting through only light that wiggles one way.",
+   "example": "Biot found in 1815 that some natural liquids turn polarised light.",
    "art": "A wave wiggling up and down only."
   },
   {
    "term": "synthesis",
    "meaning": "The making of a wanted molecule from simpler ones by a planned series of reactions.",
-   "example": "Chemists make aspirin from simpler molecules in a few steps.",
+   "example": "Aspirin is made from simpler molecules in a few steps.",
    "art": "A chain of arrows from small molecules to a big one."
   },
   {
    "term": "step",
    "meaning": "One reaction in a series that leads to a wanted molecule.",
-   "example": "A recipe with five steps has five reactions in a row.",
+   "example": "Making ethyl ethanoate from ethanol takes two steps: ethanol to ethanoic acid, then acid plus ethanol to the ester.",
    "art": "Five arrows in a row."
   },
   {
@@ -800,37 +800,37 @@
   {
    "term": "named reaction",
    "meaning": "A reliable reaction that carries the name of the chemist or chemists who found it.",
-   "example": "The Grignard reaction is named for Victor Grignard.",
+   "example": "The Diels-Alder reaction builds a ring of six carbon atoms in one step.",
    "art": "A recipe card with a name at the top."
   },
   {
    "term": "catalyst",
-   "meaning": "A helper that makes a reaction go faster and is not used up.",
-   "example": "Enzymes are the catalysts of living bodies.",
+   "meaning": "A helper that makes a reaction go faster and is not used up, such as an enzyme.",
+   "example": "Noyori's handed catalysts make almost pure single-hand products.",
    "art": "An arrow with a helper shown beside it."
   },
   {
    "term": "retrosynthesis",
    "meaning": "A way of planning a synthesis by starting from the wanted molecule and working backwards, one step at a time.",
-   "example": "To plan a dish backwards, you ask what the very last step must be.",
+   "example": "To plan a wedding meal backwards, you ask first when it must be served.",
    "art": "Arrows that point back from a target."
   },
   {
    "term": "meteorite",
    "meaning": "A rock that has fallen from space onto the Earth.",
-   "example": "Some meteorites hold amino acids that were made in space.",
+   "example": "The Murchison meteorite, which fell in Australia in 1969, holds amino acids made in space.",
    "art": "A rock with a trail of light."
   },
   {
    "term": "weak force",
    "meaning": "One of the four basic forces of nature. It acts inside atoms and, unlike the other three, treats left and right differently.",
-   "example": "The weak force is one of the reasons that some physicists look for a cause of life's one hand.",
+   "example": "Chien-Shiung Wu's 1957 experiment showed that the weak force tells left from right.",
    "art": "A diagram of four arrows, one labelled weak."
   },
   {
    "term": "mirror life",
    "meaning": "Living cells built wholly from the opposite-handed forms of life's molecules. None exists.",
-   "example": "Scientists have asked each other not to build mirror life.",
+   "example": "In 2024, 38 scientists wrote that mirror bacteria should not be built.",
    "art": "A cell drawn beside its mirror image, with a question mark."
   },
   {
@@ -2686,6 +2686,62 @@
    "status": "find-id",
    "why": "To see how chemists build a molecule in steps and plan backwards.",
    "check": "To find: a short video on planning a synthesis. Not yet watched."
+  },
+  {
+   "title": "Functional groups | Carbon and its compounds | Chemistry | Khan Academy",
+   "channel": "Khan Academy India - English",
+   "mins": 10,
+   "youtube": "jXYKP5NvKjM",
+   "why": "To see how groups such as -OH and -COOH sort carbon compounds into families.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Functional groups | Alkanes, cycloalkanes, and functional groups | Organic chemistry | Khan Academy",
+   "channel": "Khan Academy Organic Chemistry",
+   "mins": 7,
+   "youtube": "FYTfo4y91TI",
+   "why": "To see drawings of the common functional groups and how to spot each one.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Esterification of alcohols | Alcohols, phenols and acids | Grade 12 | Chemistry | Khan Academy",
+   "channel": "Khan Academy India - English",
+   "mins": 10,
+   "youtube": "8BN9K-n1EpI",
+   "why": "To see an acid and an alcohol join, with water leaving, to make an ester.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Introduction to amino acids | Macromolecules | Biology | Khan Academy",
+   "channel": "Khan Academy",
+   "mins": 9,
+   "youtube": "Pk4d9lY48GI",
+   "why": "To see the amine and acid groups on an amino acid.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Peptide bond formation | Macromolecules | Biology | Khan Academy",
+   "channel": "Khan Academy",
+   "mins": 8,
+   "youtube": "nv2kfBFkv4s",
+   "why": "To see two amino acids join and let go of water, like an ester.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Introduction to chirality | Stereochemistry | Organic chemistry | Khan Academy",
+   "channel": "Khan Academy",
+   "mins": 6,
+   "youtube": "tk-SNvCPLCE",
+   "why": "To see why a carbon with four different groups has a mirror twin.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Chiral vs achiral | Stereochemistry | Organic chemistry | Khan Academy",
+   "channel": "Khan Academy Organic Chemistry",
+   "mins": 4,
+   "youtube": "yChPRfm4yvg",
+   "why": "To see which molecules are handed and which are the same as their mirror image.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
   }
  ],
  "buy": [

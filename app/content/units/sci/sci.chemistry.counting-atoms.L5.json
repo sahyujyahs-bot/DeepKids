@@ -39,7 +39,7 @@
    "concept": "Mass stays the same",
    "status": "defined",
    "definition": "The law of conservation of mass says that the total mass of the substances after a chemical reaction equals the total mass before it.",
-   "description": "If no atom is lost, the total mass cannot change, provided you weigh the gases too. A log weighs kilograms and its ash weighs grams, because most of the log left as gases that nobody weighed. In 1756 Mikhail Lomonosov in Russia reported that metals heated in sealed glass vessels did not gain weight when no outside air could get in. From 1772 Antoine Lavoisier in France did the same with great care. Marie-Anne Paulze Lavoisier kept the laboratory records. He showed that a burning thing gains exactly the weight of the oxygen it takes from the air. Cooking gas is propane and butane, and propane burns like this: C₃H₈ + 5O₂ → 3CO₂ + 4H₂O. The gas did not vanish. A full cylinder, burned with about 50 kilograms of oxygen, makes over 40 kilograms of carbon dioxide and over 20 kilograms of water vapour.",
+   "description": "If no atom is lost, the total mass cannot change, provided you weigh the gases too. A log weighs kilograms and its ash weighs grams. Most of the log left as gases that nobody weighed. In 1756 Mikhail Lomonosov in Russia heated metals in sealed glass vessels. They did not gain weight when no outside air could get in. From 1772 Antoine Lavoisier in France did the same, with Marie-Anne Paulze Lavoisier keeping the records. He showed that a burning thing gains exactly the weight of the oxygen it takes from the air. So the cooking gas did not vanish. Propane, a cooking gas, burns like this: C₃H₈ + 5O₂ → 3CO₂ + 4H₂O. A full cylinder, burned with about 50 kilograms of oxygen, makes over 40 kilograms of carbon dioxide and over 20 kilograms of water vapour.",
    "examples": [
     "A rusty nail weighs more than the clean nail did, because oxygen atoms have been added: 4Fe + 3O₂ → 2Fe₂O₃.",
     "A sealed bottle of curd setting on a scale would show no change in weight, though milk sugar is turning into acid inside."
@@ -214,7 +214,7 @@
    "concept": "How the number was found",
    "status": "defined",
    "definition": "The Avogadro number was first estimated in 1865 and measured well from 1908, by methods that agreed with each other.",
-   "description": "In 1865 the Austrian teacher Josef Loschmidt made the first rough estimate of how many molecules are in a given amount of gas, from how gases flow. Around 1900 the German chemist Wilhelm Ostwald gave the unit its name, 'Mol'. Yet Ostwald himself doubted that atoms were real. He thought they were a handy way of doing sums. From 1908 the French physicist Jean Perrin watched tiny grains jiggle in water under a microscope. Following a theory of Albert Einstein, he worked out how many molecules must be knocking the grains about. He measured the number in several different ways and got nearly the same answer each time. Ostwald changed his mind.",
+   "description": "In 1865 the Austrian teacher Josef Loschmidt made the first rough estimate of the number. He worked it out from how gases flow. Around 1900 the German chemist Wilhelm Ostwald gave the unit its name, 'Mol'. Yet Ostwald himself doubted that atoms were real. He thought they were a handy way of doing sums. From 1908 the French physicist Jean Perrin watched tiny grains jiggle in water under a microscope. Following a theory of Albert Einstein, he worked out how many molecules must be knocking the grains about. He measured the number in several different ways and got nearly the same answer each time. Ostwald changed his mind.",
    "examples": [
     "Today the number is checked by counting the atoms in a nearly perfect ball of silicon, using X-rays to measure the spacing between atoms.",
     "Perrin suggested naming the number after Amedeo Avogadro, who had the first idea in 1811 and was mostly ignored in his lifetime."
@@ -650,31 +650,31 @@
   {
    "term": "chemical reaction",
    "meaning": "A change in which atoms change partners, so that new substances are made.",
-   "example": "When cooking gas burns, it joins with oxygen and makes carbon dioxide and water.",
+   "example": "When iron rusts, iron and oxygen make iron oxide: 4Fe + 3O₂ → 2Fe₂O₃.",
    "art": "Two kinds of atom swapping partners."
   },
   {
    "term": "reactant",
    "meaning": "A substance that goes into a reaction. It is written on the left of an equation.",
-   "example": "In burning, the fuel and the oxygen are the reactants.",
+   "example": "When methane burns, CH₄ and O₂ are the reactants.",
    "art": "Two arrows going into a reaction."
   },
   {
    "term": "product",
    "meaning": "A substance that is made in a reaction. It is written on the right of an equation.",
-   "example": "Carbon dioxide and water are the products of burning a fuel.",
+   "example": "When methane burns, CO₂ and H₂O are the products: CH₄ + 2O₂ → CO₂ + 2H₂O.",
    "art": "An arrow leaving a reaction towards two pots."
   },
   {
    "term": "conservation of mass",
    "meaning": "The rule that the total mass after a reaction equals the total mass before it, when everything is weighed, including gases.",
-   "example": "A sealed jar with a burnt stick weighs the same before and after.",
+   "example": "A sealed jar with a burning stick inside weighs the same before and after.",
    "art": "A sealed jar on a balance, level before and after."
   },
   {
    "term": "chemical equation",
    "meaning": "A reaction written in formulas, with the reactants on the left of an arrow and the products on the right.",
-   "example": "2H₂ + O₂ → 2H₂O says that hydrogen and oxygen make water.",
+   "example": "C + O₂ → CO₂ says that carbon and oxygen make carbon dioxide.",
    "art": "A line of formulas with an arrow."
   },
   {
@@ -716,7 +716,7 @@
   {
    "term": "mole",
    "meaning": "A fixed number of particles, 602 thousand billion billion, that chemists use as a counting word, as we use dozen for 12.",
-   "example": "A mole of carbon atoms weighs 12 grams.",
+   "example": "One mole of carbon atoms weighs 12 grams, and one mole of oxygen atoms weighs 16 grams.",
    "art": "A small heap of black powder next to a number 6.02 × 10²³."
   },
   {
@@ -775,31 +775,31 @@
   },
   {
    "term": "fluoride",
-   "meaning": "A substance with the element fluorine in it, which in small amounts makes teeth stronger.",
-   "example": "Most toothpaste has a fluoride in it.",
+   "meaning": "A substance made with the element fluorine. In small amounts it makes teeth stronger.",
+   "example": "Toothpaste with fluoride in it helps to protect a child's teeth.",
    "art": "A toothpaste tube."
   },
   {
    "term": "arsenic",
    "meaning": "A poisonous element. Small amounts in drinking water, taken for many years, can harm health, so safe limits are set.",
-   "example": "In some places, well water has arsenic in it, and people test it.",
+   "example": "Water testers check well water for arsenic, and report it in parts per billion.",
    "art": "A hand pump with a test strip beside it."
   },
   {
    "term": "carbon dioxide",
-   "meaning": "A substance made of one carbon atom and two oxygen atoms. It is made when fuels burn and when living beings use food, and plants take it in.",
-   "example": "You breathe out carbon dioxide with every breath.",
+   "meaning": "A substance made of one carbon atom and two oxygen atoms, written CO₂. It is made when fuels burn and when living beings use food, and plants take it in.",
+   "example": "When a leaf builds sugar, it takes in carbon dioxide: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂.",
    "art": "A breath leaving a child's mouth."
   },
   {
    "term": "phlogiston",
-   "meaning": "An old idea, from before about 1780 CE, that burning lets out a substance called phlogiston. It was shown wrong when burnt metals were found to weigh more.",
+   "meaning": "An old idea, from before about 1780 CE, that burning lets out a substance called phlogiston. It was shown wrong when burnt metals were found to weigh more, because they take oxygen from the air.",
    "example": "People once said wood loses weight in fire because phlogiston escapes.",
    "art": "A cloud labelled phlogiston leaving a burning log, crossed out."
   },
   {
    "term": "mass spectrometer",
-   "meaning": "A machine that weighs single particles by how they bend in a magnetic field.",
+   "meaning": "A machine that weighs single atoms and molecules by how they bend in a magnetic field.",
    "example": "A mass spectrometer can tell a carbon atom from an oxygen atom by weight.",
    "art": "A long metal tube with a curved path inside."
   },

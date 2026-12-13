@@ -968,7 +968,7 @@
        "Lemon juice makes all metals dull"
       ],
       "a": 1,
-      "why": "Each zinc atom that gives away electrons becomes an ion and floats off into the juice. So the zinc is slowly used up. The copper only passes electrons on, so it stays as it was. If you chose 'all metals', look again at the copper."
+      "why": "Each zinc atom that gives away electrons becomes an ion and floats off into the juice. So the zinc is slowly used up: Zn → Zn2+ + 2 e−. The copper only passes electrons on, so it stays as it was. If you chose 'all metals', look again at the copper."
      },
      "parent": "The part of the nail that sat in the juice is dull, dark and rough, and the copper is bright. A foil strip is thin and pitted, and may have holes. Some zinc also dissolves straight into the acid without sending electrons round the wire.",
      "context": "This is the last step of the Lemon Battery test. After one night you compare the zinc nail and the copper wire from a joined lemon cell."
@@ -1132,7 +1132,7 @@
        "The nail standing alone"
       ],
       "a": 0,
-      "why": "The cells pull electrons out of the nail on the plus wire. Iron atoms that lose electrons leave the nail and become rust. The cells push electrons into the minus nail, so that nail loses none and stays clean. The nail alone would rust too, but over days."
+      "why": "The cells pull electrons out of the nail on the plus wire. Iron atoms that lose electrons leave the nail as ions, Fe → Fe2+ + 2 e−, and then become rust. The cells push electrons into the minus nail, so that nail loses none and stays clean. The nail alone would rust too, but over days."
      },
      "parent": "The plus nail is dark, rough and smeared with brown. The minus nail is as shiny as before, or shinier.",
      "context": "In this step of Rust in Ten Minutes you compare the three nails after five minutes in salt water."
@@ -1319,7 +1319,7 @@
        "The earphones' own battery"
       ],
       "a": 0,
-      "why": "After the current, one lead is coated with hydrogen and the other with oxygen. So the two electrodes are no longer the same. Hydrogen gives electrons, and they flow through the earphones to the oxygen side. If you chose 'left over in the water', remember that water does not store a current."
+      "why": "After the current, one lead is coated with hydrogen and the other with oxygen. So the two electrodes are no longer the same. Hydrogen gives electrons (H2 + 2 OH− → 2 H2O + 2 e− in the baking soda water), and they flow through the earphones to the oxygen side. If you chose 'left over in the water', remember that water does not store a current."
      },
      "parent": "Expect a clear crackle that fades within about half a minute. Test quickly, because the gas on the leads is soon used up.",
      "context": "In this step of Give It Back the cells are taken away. You test at once whether the two pencils make earphones crackle."

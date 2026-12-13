@@ -652,7 +652,7 @@
   {
    "term": "molecule",
    "meaning": "A group of atoms joined together as one unit.",
-   "example": "One ammonia molecule is 1 nitrogen atom and 3 hydrogen atoms.",
+   "example": "A water molecule, H₂O, is two hydrogen atoms joined to one oxygen atom.",
    "art": "A molecule drawn as a large dot with three small dots."
   },
   {
@@ -664,7 +664,7 @@
   {
    "term": "process",
    "meaning": "The whole chain of steps, from raw materials to product, that a factory runs.",
-   "example": "The process for ammonia starts with air and natural gas.",
+   "example": "A process for polythene: refine the oil, crack it into ethene, then join the ethene into long chains.",
    "art": "A row of boxes joined by arrows."
   },
   {
@@ -682,7 +682,7 @@
   {
    "term": "triple bond",
    "meaning": "A very strong join between two atoms, made by sharing three pairs of electrons.",
-   "example": "The two atoms in a nitrogen molecule are joined by a triple bond, which is why the gas hardly reacts.",
+   "example": "The two atoms in a nitrogen molecule, N≡N, are joined by a triple bond, which is why the gas hardly reacts.",
    "art": "Two dots joined by three lines."
   },
   {
@@ -693,8 +693,8 @@
   },
   {
    "term": "ammonia",
-   "meaning": "A gas made of one nitrogen atom and three hydrogen atoms, NH₃. Factories make it in large amounts, and it must be handled with care.",
-   "example": "Ammonia is the starting point for most fertilisers. We read about it and never handle it.",
+   "meaning": "A gas made of one nitrogen atom and three hydrogen atoms, NH₃. Factories make it in large amounts, and it must be handled with care. We read about it and never handle it.",
+   "example": "Ammonia is the starting point for most fertilisers: N₂ + 3 H₂ ⇌ 2 NH₃.",
    "art": "A molecule with a nitrogen and three hydrogens."
   },
   {
@@ -724,18 +724,18 @@
   {
    "term": "natural gas",
    "meaning": "A gas from under the ground that is mostly methane. It is a fuel and a raw material.",
-   "example": "Natural gas is the raw material of most ammonia.",
+   "example": "The gas in a kitchen pipeline is mostly methane, CH₄.",
    "art": "A pipe coming out of the ground."
   },
   {
    "term": "green ammonia",
    "meaning": "Ammonia made with hydrogen that comes from splitting water by electricity from the Sun or wind, so that no carbon dioxide is made.",
-   "example": "A plant that makes green ammonia from water and air uses sunlight or wind for electricity.",
+   "example": "Several green ammonia plants are being built on the coasts of Odisha, Gujarat and Tamil Nadu.",
    "art": "A solar panel beside a factory."
   },
   {
    "term": "urea",
-   "meaning": "A solid fertiliser made from ammonia and carbon dioxide. Nearly half of its weight is nitrogen.",
+   "meaning": "A solid fertiliser made from ammonia and carbon dioxide, 2 NH₃ + CO₂ → CO(NH₂)₂ + H₂O. Nearly half of its weight is nitrogen.",
    "example": "Urea is the most used fertiliser in India.",
    "art": "A white heap of small beads."
   },
@@ -760,18 +760,18 @@
   {
    "term": "explosive",
    "meaning": "A substance or mixture that reacts extremely fast and makes a large volume of hot gas from a small amount of solid. It holds both fuel and oxygen inside.",
-   "example": "Gunpowder is an explosive that holds its own oxygen.",
+   "example": "Dynamite, made by Alfred Nobel in 1867, is an explosive.",
    "art": "A small solid turning into a large cloud."
   },
   {
    "term": "saltpetre",
-   "meaning": "The old name for potassium nitrate, a white salt that holds oxygen and is used in gunpowder and in some fertilisers.",
+   "meaning": "The old name for potassium nitrate, KNO₃, a white salt that holds oxygen and is used in gunpowder and in some fertilisers.",
    "example": "Saltpetre was once dug from soil in parts of India.",
    "art": "A heap of white crystals."
   },
   {
    "term": "gunpowder",
-   "meaning": "An old explosive of saltpetre, charcoal and sulfur.",
+   "meaning": "An old explosive of saltpetre, charcoal and sulfur: 2 KNO₃ + S + 3 C → K₂S + N₂ + 3 CO₂ in a simple version.",
    "example": "Gunpowder was known in China by the 9th century CE.",
    "art": "A pile of dark powder."
   },
@@ -784,19 +784,19 @@
   {
    "term": "petrochemical",
    "meaning": "A substance made from crude oil or natural gas.",
-   "example": "Polythene and polyester are made from petrochemicals.",
+   "example": "Benzene, the starting point of the paracetamol tablet, is a petrochemical.",
    "art": "A bottle and a bag with an arrow to an oil drum."
   },
   {
    "term": "cracking",
    "meaning": "Breaking long chains of carbon into shorter ones, with heat and a catalyst.",
-   "example": "Cracking turns heavy oil into shorter molecules such as ethene.",
+   "example": "C₈H₁₈ → C₂H₄ + C₆H₁₄ is cracking: an eight-carbon chain breaks into ethene and a shorter chain.",
    "art": "A long chain cut into short pieces."
   },
   {
    "term": "feedstock",
    "meaning": "A raw material that an industry starts from.",
-   "example": "Ethene is the feedstock for polythene.",
+   "example": "Ethene is the feedstock for polythene: n C₂H₄ → (–CH₂–CH₂–)ₙ.",
    "art": "A hopper feeding a machine."
   },
   {
@@ -856,13 +856,13 @@
   {
    "term": "atom economy",
    "meaning": "The share of the weight of the starting materials that ends up in the wanted product.",
-   "example": "A reaction that puts every atom in the product has an atom economy of 100 per cent.",
+   "example": "N₂ + 3 H₂ → 2 NH₃ has an atom economy of 100 per cent, because every atom ends up in the ammonia.",
    "art": "Counters going into a wanted bowl."
   },
   {
    "term": "enzyme",
    "meaning": "A protein that makes one reaction in a living body go fast. Enzymes are not used up.",
-   "example": "Enzymes in some bacteria fix nitrogen at ordinary temperature.",
+   "example": "Nitrogenase, an enzyme in some bacteria, turns N₂ into NH₃ at soil temperature.",
    "art": "A protein with a pocket."
   },
   {
@@ -874,7 +874,7 @@
   {
    "term": "carbon dioxide",
    "meaning": "A gas of one carbon atom and two oxygen atoms. It is made when fuels burn and when hydrogen is made from natural gas.",
-   "example": "Making hydrogen from natural gas sends carbon dioxide into the air.",
+   "example": "Making hydrogen from natural gas, CH₄ + 2 H₂O → CO₂ + 4 H₂, sends carbon dioxide into the air.",
    "art": "A cloud labelled CO₂."
   },
   {

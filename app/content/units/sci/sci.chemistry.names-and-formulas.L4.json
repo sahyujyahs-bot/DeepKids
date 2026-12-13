@@ -1039,7 +1039,7 @@
        ]
       }
      ],
-     "parent": "Usually 2 teaspoons clear about twice as many drops as 1 teaspoon. 3 teaspoons clear about three times as many. A count may be 1 or 2 drops out, because the end is hard to judge. Write down what you really found. The reason: lemon juice holds vitamin C. Its formula is C₆H₈O₆. Iodine comes as molecules of two atoms, I₂. One vitamin C molecule changes exactly one iodine molecule into something with no colour. It can do this only once. So twice as many vitamin C molecules clear twice as many iodine molecules. Substances always react in fixed counts like this. That is why a formula can carry fixed numbers.",
+     "parent": "Usually 2 teaspoons clear about twice as many drops as 1 teaspoon. 3 teaspoons clear about three times as many. A count may be 1 or 2 drops out, because the end is hard to judge. Write down what you really found. The reason: lemon juice holds vitamin C. Its formula is C₆H₈O₆. Iodine comes as molecules of two atoms, I₂. One vitamin C molecule changes exactly one iodine molecule into something with no colour: C₆H₈O₆ + I₂ → C₆H₆O₆ + 2 HI. Each vitamin C molecule can do this only once. So twice as many vitamin C molecules clear twice as many iodine molecules. Substances always react in fixed counts like this. That is why a formula can carry fixed numbers.",
      "think": "A lemon from another tree may clear more drops, or fewer. Would 2 teaspoons of its juice still clear twice as many drops as 1 teaspoon?",
      "context": "This is the last step of Count the Drops. You say what your drop counts show about 1, 2 and 3 teaspoons of lemon juice."
     }
@@ -1214,7 +1214,7 @@
        ]
       }
      ],
-     "parent": "The reason: baking soda is NaHCO₃. Heat rearranges its atoms into three new substances. They are water, carbon dioxide gas and washing soda, Na₂CO₃. The water leaves as steam and turns back to drops on the cold plate. The carbon dioxide is what lifts the powder in puffs. Salt is NaCl. It has no hydrogen and no oxygen, so it has nothing to build water from. If you own a kitchen scale, weigh the baking soda before and after. About 10 grams becomes about 6 grams, which is too big a loss to be dampness.",
+     "parent": "The reason: baking soda is NaHCO₃. Heat rearranges its atoms into three new substances. They are water, carbon dioxide gas and washing soda, Na₂CO₃. In symbols: 2 NaHCO₃ → Na₂CO₃ + H₂O + CO₂. Two units of baking soda make one of washing soda, one water and one carbon dioxide. The water leaves as steam and turns back to drops on the cold plate. The carbon dioxide is what lifts the powder in puffs. Salt is NaCl. It has no hydrogen and no oxygen, so it has nothing to build water from. If you own a kitchen scale, weigh the baking soda before and after. About 10 grams becomes about 6 grams, which is too big a loss to be dampness.",
      "think": "Sugar is C₁₂H₂₂O₁₁. Does its formula hold the atoms that water needs?",
      "context": "This is the last step of Water from a Dry Powder. You say why heated baking soda wet the plate and heated salt did not."
     }
@@ -2598,13 +2598,37 @@
    "mins": 5,
    "why": "To see Dalton's own page of circle symbols and hear why letters replaced them.",
    "check": "Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it."
+  },
+  {
+   "title": "Compounds and chemical formulas | Middle school chemistry | Khan Academy",
+   "channel": "Khan Academy",
+   "youtube": "36nlbUdRvUM",
+   "mins": 6,
+   "why": "You will see how a formula shows which atoms, and how many, make a compound.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Molecules, crystals, and diatomic elements | Middle school chemistry | Khan Academy",
+   "channel": "Khan Academy",
+   "youtube": "thXilnp5UNQ",
+   "mins": 6,
+   "why": "You will see molecules built from atoms, and why oxygen is written O₂.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Elements | Middle school chemistry | Khan Academy",
+   "channel": "Khan Academy",
+   "youtube": "PeNjuIQFd9U",
+   "mins": 5,
+   "why": "You will see what an element is and how each one gets its symbol.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
   }
  ],
  "applications": [
   "A medicine label lists its contents by chemical name. A pharmacist in any country can read what is in the strip.",
   "A fertiliser bag is marked NPK. The letters are the symbols of nitrogen, phosphorus and potassium, and the numbers say how much of each.",
   "A fire extinguisher marked CO₂ holds carbon dioxide. Fire fighters choose it for electrical fires, because the gas leaves no water behind.",
-  "A vehicle's pollution check measures CO, carbon monoxide, in the exhaust. Too much shows that the fuel is not burning fully.",
+  "A vehicle's pollution check measures CO, carbon monoxide, in the exhaust. Too much shows that the fuel is not burning fully. Burning without enough air gives CO: 2 C + O₂ → 2 CO. Burning with plenty of air gives CO₂: C + O₂ → CO₂.",
   "Astronomers find H₂O and CO₂ on other worlds from the colours of light that each formula takes in.",
   "A food chemist checks that the salt in a packet is NaCl with a little iodine compound added."
  ],

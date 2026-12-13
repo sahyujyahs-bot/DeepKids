@@ -3,12 +3,12 @@
  "title": "Speeding up and slowing down a change: warmth, stirring, powder, crowds and helpers",
  "level": 4,
  "summary": {
-  "text": "Cut apple browns slowly, and warm fizz fizzes fast. What makes a change speed up or slow down? In this lesson you will time fizz in three cups of different warmth, test whether stirring hurries it, and race apple slices to slow their browning.",
+  "text": "This lesson is about what makes a change hurry up or slow down. Reactions go faster when particles are warmer, stirred, crowded together or cut into small pieces. A catalyst speeds one reaction up and is not used up. You will time fizz in three cups of different warmth, test stirring, and race apple slices to see what slows their browning.",
   "art": "Three glasses in a row on a kitchen counter, cold, room-temperature and warm, with a different amount of fizz in each and a clock beside each glass."
  },
  "intro": {
   "hook": "Open one sachet of fruit salt. Drop half a teaspoon into cold water from the fridge, and the same amount into warm water. The warm glass finishes fizzing long before the cold one. Why does warmth make the same powder hurry?",
-  "text": "The powder is the same in both glasses, and so is the water. Only the warmth is different, and the warm glass fizzes faster. Reactions are changes that make new substances, and you met fast and slow ones in Class 3. Now you find out how to change the speed. You will time the fizz, race browning apples, and test what stirring, crowding and powder do. Then you meet helpers called catalysts, which speed up a change and come out unchanged.",
+  "text": "You will time fruit salt fizzing in cold, room-temperature and warm water, and see which finishes first. Then you will stir one glass and leave another, change how crowded the lime juice is, and race pieces of apple to see which browns fastest. Last, you will meet catalysts, the helpers that speed up a change and come out unchanged.",
   "art": "A hand holding a sachet of fruit salt over two glasses, one with a few lazy bubbles and one with a busy stream of bubbles."
  },
  "outcomes": [
@@ -2600,6 +2600,22 @@
    "mins": 3,
    "why": "To see the pillar in the Qutb complex and hear how scientists found its thin protective skin.",
    "check": "Id confirmed with YouTube (title and channel match). A parent should preview it first."
+  },
+  {
+   "title": "Catalysts | Chemistry | Khan Academy",
+   "channel": "Khan Academy",
+   "youtube": "8TuPmpNfoX8",
+   "mins": 5,
+   "why": "You will see what a catalyst is and how it speeds up a reaction without being used up.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Rusting of iron | Middle school chemistry | Khan Academy",
+   "channel": "Khan Academy India - English",
+   "youtube": "5Dq9GEQUNhU",
+   "mins": 6,
+   "why": "You will see iron meet water and oxygen and slowly turn to rust, a reaction that is very slow.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
   }
  ],
  "applications": [

@@ -1144,7 +1144,7 @@
      "say": "How many times more drops did cup B need than cup A? What about C and B? Write what you thought, what you saw and why.",
      "kid": "Write the three counts. Divide B by A, and C by B. Write what you saw.",
      "adult": false,
-     "parent": "This test cannot show how much lemon juice acid there is in one drop, only how the cups compare. A drop count is a rough measure, since drops vary. The baking soda cup is itself a buffer of bicarbonate and carbonic acid, the same pair that holds blood steady: CO2 + H2O ⇌ H2CO3 ⇌ H+ + HCO3−. Carbon dioxide and water make carbonic acid, which gives a proton and bicarbonate.",
+     "parent": "This test cannot show how much lemon juice acid there is in one drop, only how the cups compare. A drop count is a rough measure, since drops vary. The baking soda cup is itself a buffer of bicarbonate and carbonic acid, the same pair that holds blood steady. The pair is CO2 + H2O ⇌ H2CO3 ⇌ H+ + HCO3−. Carbon dioxide and water make carbonic acid, which gives a proton and bicarbonate.",
      "think": "Cup A and cup B ended in the same pink. What is different about how they got there?"
     }
    ]

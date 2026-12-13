@@ -1650,7 +1650,7 @@
       "Cow's milk"
      ],
      "a": 2,
-     "why": "About four fifths of the air is nitrogen gas. A factory joins it with hydrogen to make ammonia, and then urea.",
+     "why": "About four fifths of the air is nitrogen gas. A factory joins it with hydrogen to make ammonia, and then urea. In symbols: N2 + 3 H2 → 2 NH3. Nitrogen from the air joins hydrogen to make ammonia.",
      "outcome": 0
     },
     {
@@ -1777,7 +1777,7 @@
      "t": "truefalse",
      "p": "Burning a hydrocarbon fuel makes carbon dioxide and water.",
      "a": true,
-     "why": "True. The carbon atoms join with oxygen to make carbon dioxide, and the hydrogen atoms join with oxygen to make water.",
+     "why": "True. The carbon atoms join with oxygen to make carbon dioxide, and the hydrogen atoms join with oxygen to make water. For methane, the gas in biogas: CH4 + 2 O2 → CO2 + 2 H2O.",
      "outcome": 2
     },
     {
@@ -1907,7 +1907,7 @@
       "Its water turns to stone"
      ],
      "a": 2,
-     "why": "Lime takes in carbon dioxide and becomes calcium carbonate, the substance of chalk and limestone. This is a chemical reaction.",
+     "why": "Lime takes in carbon dioxide and becomes calcium carbonate, the substance of chalk and limestone. This is a chemical reaction. In symbols: Ca(OH)2 + CO2 → CaCO3 + H2O.",
      "outcome": 5
     },
     {
@@ -1934,7 +1934,7 @@
      "t": "truefalse",
      "p": "Burning 1 kilogram of LPG makes less than 1 kilogram of carbon dioxide.",
      "a": false,
-     "why": "False. It makes about 3 kilograms. The extra mass is oxygen from the air, which joins with the carbon of the fuel.",
+     "why": "False. It makes about 3 kilograms. The extra mass is oxygen from the air, which joins with the carbon of the fuel. For propane: C3H8 + 5 O2 → 3 CO2 + 4 H2O. Each carbon atom of the fuel ends up in a carbon dioxide molecule.",
      "outcome": 2
     },
     {
@@ -2022,7 +2022,7 @@
      "p": "Why does a flame need plenty of air to burn cleanly? Say what it makes with too little air.",
      "lines": 3,
      "a": "Burning joins the fuel with oxygen from the air. With enough oxygen, a flame makes carbon dioxide and water. With too little, it also makes soot and a poisonous gas called carbon monoxide.",
-     "why": "A strong answer names oxygen, and names soot or carbon monoxide as what a starved flame makes.",
+     "why": "A strong answer names oxygen, and names soot or carbon monoxide as what a starved flame makes. With too little air: 2 C3H8 + 7 O2 → 6 CO + 8 H2O makes carbon monoxide instead of carbon dioxide.",
      "outcome": 2
     },
     {
@@ -2100,7 +2100,7 @@
       "Whether water is wet"
      ],
      "a": 0,
-     "why": "Hydrogen burns to give only water. But most hydrogen is made from natural gas, and that step gives off carbon dioxide.",
+     "why": "Hydrogen burns to give only water. But most hydrogen is made from natural gas, and that step gives off carbon dioxide. Hydrogen burns as 2 H2 + O2 → 2 H2O, and one way to make it is CH4 + 2 H2O → CO2 + 4 H2.",
      "outcome": 2
     },
     {
@@ -2500,7 +2500,7 @@
    "channel": "Khan Academy India - English",
    "youtube": "VUdZE5jlteA",
    "mins": 6,
-   "why": "You will see different kinds of burning, from slow to fast.",
+   "why": "You will see the different kinds of burning.",
    "check": "Khan Academy video found by search; YouTube's own page confirms the title and channel. The description was not read."
   },
   {
@@ -2508,15 +2508,15 @@
    "channel": "Khan Academy India - English",
    "youtube": "5Dq9GEQUNhU",
    "mins": 6,
-   "why": "You will see what iron needs to rust, and why a coat of paint stops it.",
+   "why": "You will see what iron needs to rust.",
    "check": "Khan Academy video found by search; YouTube's own page confirms the title and channel. The description was not read."
   }
  ],
  "applications": [
   "Farmers get a soil test before they buy fertiliser. The test shows which nutrient the field lacks, so that only that nutrient is added.",
-  "Urea sold in India is coated with neem oil. The coating slows the release of nitrogen, so more of it reaches the crop.",
+  "Urea sold in India is coated with neem oil. The coating slows the release of nitrogen, so more of it reaches the crop. In the soil urea breaks down: CO(NH2)2 + H2O → 2 NH3 + CO2, and the coating makes this happen more slowly.",
   "A medicine label gives the dose by age or by body mass. A syrup comes with a measuring cap so that the dose is exact.",
-  "Petrol in India has ethanol mixed into it. The ethanol is made from sugarcane and grain, so a little less crude oil is burned.",
+  "Petrol in India has ethanol mixed into it. The ethanol is made from sugarcane and grain, so a little less crude oil is burned. Ethanol burns as C2H5OH + 3 O2 → 2 CO2 + 3 H2O.",
   "House paint sold in India since 2017 may hold only a trace of lead. Older paint that is flaking is removed with care for this reason.",
   "Ships, bridges and bicycles are painted to keep air and water away from the steel. Then the steel does not rust."
  ],

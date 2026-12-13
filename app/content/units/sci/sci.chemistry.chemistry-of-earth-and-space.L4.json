@@ -981,7 +981,7 @@
        ]
       }
      ],
-     "parent": "Most families find jar B clearly pinker than jar A. Jar C is the same as jar A, or a little pinker. Write down what you really see. The reason: a match head holds sulfur. Burning sulfur makes the gas sulfur dioxide, which dissolves in water and makes an acid. Burning wood makes carbon dioxide, which makes only a weak acid. If jar B did not change, your water may be hard, because hard water uses up acid. Make fresh indicator water with bottled drinking water and use eight matches.",
+     "parent": "Most families find jar B clearly pinker than jar A. Jar C is the same as jar A, or a little pinker. Write down what you really see. The reason: a match head holds sulfur. Burning sulfur makes the gas sulfur dioxide: S + O2 → SO2. It dissolves in water and makes an acid: SO2 + H2O ⇌ H2SO3. Burning wood makes carbon dioxide: it dissolves to make carbonic acid, CO2 + H2O ⇌ H2CO3. The acid from carbon dioxide is much weaker. If jar B did not change, your water may be hard, because hard water uses up acid. Make fresh indicator water with bottled drinking water and use eight matches.",
      "think": "A match head is tiny. A power station burns thousands of tonnes of coal a day. Where does all its sulfur dioxide go?",
      "context": "This is the last step of Smoke in the Jar. You compare the colours of jars A, B and C and explain them."
     }
@@ -1164,7 +1164,7 @@
        ]
       }
      ],
-     "parent": "Marble, shell, eggshell and kadappa stone are all calcium carbonate. Acid reacts with calcium carbonate, makes bubbles of carbon dioxide and dissolves a little of the surface. The spot turns rough, so it loses its shine. Cement and brick mortar react too. Granite is made of minerals that acid hardly touches. A glazed tile has a skin of glass, and steel plates are made to resist acid. So acid rain harms buildings and statues of marble and limestone most.",
+     "parent": "Marble, shell, eggshell and kadappa stone are all calcium carbonate. Acid reacts with calcium carbonate: CaCO3 + 2 H+ → Ca2+ + H2O + CO2. This shows the stone dissolving a little and giving off bubbles of carbon dioxide gas. The spot turns rough, so it loses its shine. Cement and brick mortar react too. Granite is made of minerals that acid hardly touches. A glazed tile has a skin of glass, and steel plates are made to resist acid. So acid rain harms buildings and statues of marble and limestone most.",
      "think": "Acid rain is far weaker than lemon juice. But it falls for a hundred years. What would it do to a marble carving?",
      "context": "This is the last step of the Lemon Drop Test. You say which surfaces the lemon juice marked, and why."
     }
@@ -1370,7 +1370,7 @@
        ]
       }
      ],
-     "parent": "The crushed shell is calcium carbonate. It reacted with the acid and used it up, so the water went back to purple. This is called neutralising. The glass marbles did not react, so Lake Granite stayed pink. Real lakes on limestone were protected in the same way. Lakes on granite in Sweden and Norway lost their fish. Sweden has spread powdered limestone on thousands of lakes.",
+     "parent": "The crushed shell is calcium carbonate. Vinegar is acetic acid, and the shell reacted with it: CaCO3 + 2 CH3COOH → Ca(CH3COO)2 + H2O + CO2. This shows the acid being used up, so the water went back to purple. This is called neutralising. The glass marbles did not react, so Lake Granite stayed pink. Real lakes on limestone were protected in the same way. Lakes on granite in Sweden and Norway lost their fish. Sweden has spread powdered limestone on thousands of lakes.",
      "think": "Each shower of acid uses up a little of the shell. What happens to a limestone lake if acid rain falls for 200 years?",
      "context": "This is the last step of Two Lakes. You look at both lakes the next morning and explain the difference."
     }
@@ -2106,7 +2106,7 @@
       "The gas turns into acid in a cloud",
       "Acid rain falls on a lake"
      ],
-     "why": "The sulfur in coal becomes sulfur dioxide gas. Wind carries it, it turns into acid in the cloud, and the acid falls in rain.",
+     "why": "The sulfur in coal becomes sulfur dioxide gas (S + O2 → SO2). Wind carries it, it turns into acid in the cloud, and the acid falls in rain.",
      "outcome": 5
     },
     {
@@ -2119,7 +2119,7 @@
       "A glazed tile"
      ],
      "a": 0,
-     "why": "Marble is calcium carbonate, which reacts with acid and dissolves. Granite, glass and glazed tiles hardly react.",
+     "why": "Marble is calcium carbonate, which reacts with acid and dissolves: CaCO3 + 2 H+ → Ca2+ + H2O + CO2. Granite, glass and glazed tiles hardly react.",
      "outcome": 6
     },
     {
@@ -2152,7 +2152,7 @@
      "t": "write",
      "p": "In Smoke in the Jar, the match-head jar turned pinkest. What does that tell you about coal smoke and rain?",
      "lines": 3,
-     "a": "Match heads hold sulfur, and burning sulfur makes a gas that turns water acid. Coal holds sulfur too. So the smoke of burning coal can make rain acid.",
+     "a": "Match heads hold sulfur, and burning sulfur makes a gas that turns water acid: S + O2 → SO2. Coal holds sulfur too. So the smoke of burning coal can make rain acid.",
      "why": "A strong answer links sulfur in the match head to sulfur in coal, and the jar of water to rain.",
      "outcome": 5,
      "how": "e1"
@@ -2344,7 +2344,7 @@
       "It reacts with the acid, using it up"
      ],
      "a": 3,
-     "why": "Shell is calcium carbonate. It reacts with the acid, so less acid is left and the indicator goes back to purple.",
+     "why": "Shell is calcium carbonate. It reacts with the acid: CaCO3 + 2 H+ → Ca2+ + H2O + CO2. So less acid is left and the indicator goes back to purple.",
      "outcome": 6,
      "how": "e3"
     },
@@ -2472,7 +2472,7 @@
       "Rivers bring more salt"
      ],
      "a": 2,
-     "why": "Carbon dioxide dissolves in the sea, as it does in a raindrop, and makes carbonic acid. The pH of the sea surface has fallen from about 8.2 to 8.1.",
+     "why": "Carbon dioxide dissolves in the sea, as it does in a raindrop, and makes carbonic acid: CO2 + H2O ⇌ H2CO3. The pH of the sea surface has fallen from about 8.2 to 8.1.",
      "outcome": 4
     },
     {
@@ -2843,9 +2843,9 @@
  ],
  "applications": [
   "Salt makers along the coasts of Gujarat and Tamil Nadu let sea water into shallow pans. The sun evaporates the water, and they rake up the salt.",
-  "Scrubbers on power stations spray limestone into the smoke to catch sulfur dioxide. The gypsum that is left is made into wall boards.",
+  "Scrubbers on power stations spray limestone into the smoke to catch sulfur dioxide: CaCO3 + SO2 → CaSO3 + CO2. The gypsum that is left is made into wall boards.",
   "Oil companies take sulfur out of petrol and diesel, so that engines give out far less sulfur dioxide.",
-  "Farmers test the pH of their soil. If it is too acid, they spread lime, which is powdered limestone, to neutralise it.",
+  "Farmers test the pH of their soil. If it is too acid, they spread lime, which is powdered limestone, to neutralise it: CaCO3 + 2 H+ → Ca2+ + H2O + CO2.",
   "Factories cool air until it turns to liquid, and then separate it. Hospitals use the oxygen, food packers use the nitrogen and welders use the argon.",
   "Chennai makes drinking water from sea water at plants in Minjur and Nemmeli. They push the water through very fine filters that hold back the salts.",
   "Scientists around the world collect rain and measure its pH every week. The records show where acid rain is growing and where it is shrinking."

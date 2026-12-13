@@ -98,10 +98,10 @@
    "concept": "Heat from chemical reactions",
    "status": "defined",
    "definition": "A chemical reaction is a change in which substances turn into different substances. A reaction that gives out heat is exothermic. A reaction that takes in heat is endothermic.",
-   "description": "Milk turning to curd and iron turning to rust are chemical reactions: the particles let go of their old partners and join new ones, and a new substance forms. In every reaction that has been measured, energy either comes out or goes in. If heat comes out, the things around get hotter. This is exothermic ('exo' means out). If heat is taken in, the things around get colder. This is endothermic ('endo' means in). Chemists write a reaction as an equation, with the starting substances on the left and the new ones on the right. Burning charcoal, which is carbon, is exothermic: C + O2 → CO2. It shows carbon and oxygen joining to make carbon dioxide, and heat coming out.",
+   "description": "Milk turning to curd and iron turning to rust are chemical reactions. The particles let go of their old partners and join new ones, and a new substance forms. In every reaction that has been measured, energy either comes out or goes in. If heat comes out, the things around get hotter. This is exothermic ('exo' means out). If heat is taken in, the things around get colder. This is endothermic ('endo' means in). Chemists write a reaction as an equation, with the starting substances on the left and the new ones on the right. Burning charcoal, which is carbon, is exothermic: C + O2 → CO2. It shows carbon and oxygen joining to make carbon dioxide, and heat coming out.",
    "examples": [
     "A plaster cast put on a broken arm feels hot for some minutes while the wet plaster sets hard. The setting is exothermic: 2 CaSO4·½H2O + 3 H2O → 2 CaSO4·2H2O. Dry plaster of Paris takes in water and turns into hard gypsum.",
-    "Baking soda stirred into vinegar fizzes, and the tumbler should turn a little colder, so this is endothermic: NaHCO3 + CH3COOH → CH3COONa + H2O + CO2. It shows baking soda and the acid of vinegar making a salt, water and carbon dioxide gas."
+    "Baking soda stirred into vinegar fizzes, and the tumbler should turn a little colder. This is endothermic. NaHCO3 + CH3COOH → CH3COONa + H2O + CO2 shows baking soda and vinegar making a new salt, water and carbon dioxide gas."
    ],
    "perspectives": [],
    "one_view": "That reactions give out or take in measurable heat has been found in every reaction tested since the 1780s.",
@@ -140,7 +140,7 @@
    "concept": "Controlling the speed of the heat",
    "status": "defined",
    "definition": "The speed of a reaction can be controlled by controlling how fast one of the reacting substances arrives.",
-   "description": "If all the iron powder met plenty of air at once, the pouch would get dangerously hot and be spent in minutes. The cloth prevents this. It has very fine holes that let oxygen through only slowly. The iron can rust only as fast as oxygen arrives: 4 Fe + 3 O2 → 2 Fe2O3, with the oxygen on the left being the slow part. So the heat comes out at a steady rate for hours. In a pocket, less air reaches the pouch, so it runs cooler and lasts longer. Sealed in an airtight bag, it stops. Even at 50 degrees, a pouch held against bare skin for hours can burn, so it is always used over cloth.",
+   "description": "If all the iron powder met plenty of air at once, the pouch would get dangerously hot and be spent in minutes. The cloth prevents this. It has very fine holes that let oxygen through only slowly. The iron can rust only as fast as oxygen arrives: 4 Fe + 3 O2 → 2 Fe2O3. So the heat comes out at a steady rate for hours. In a pocket, less air reaches the pouch, so it runs cooler and lasts longer. Sealed in an airtight bag, it stops. Even at 50 degrees, a pouch held against bare skin for hours can burn, so it is always used over cloth.",
    "examples": [
     "A campfire is controlled in the same way: opening it up to the air makes it blaze, and covering it makes it die down.",
     "Some pouches made for boots, where there is little air, have cloth with more holes than pouches made for open hands."
@@ -246,7 +246,7 @@
    "concept": "Counting heat: calories and joules",
    "status": "defined",
    "definition": "A calorimeter is a vessel in which a reaction heats a known amount of water. From the rise in the water's temperature, the heat given out is worked out. Heat is counted in joules or calories.",
-   "description": "Because heat depends on amounts, it can be counted. Let a reaction heat a known weight of water inside a well-wrapped vessel, and read the rise in temperature. One calorie is the heat that raises 1 gram of water by 1 degree. It equals about 4.2 joules, the unit scientists prefer. A biscuit packet gives energy in kilocalories, each a thousand calories. To find that number, food was once burnt in pure oxygen inside a steel vessel sitting in water: C6H12O6 + 6 O2 → 6 CO2 + 6 H2O + heat. This is the same reaction your body runs, slowly and in many small steps, and the water's rise in temperature gives the count.",
+   "description": "Because heat depends on amounts, it can be counted. Let a reaction heat a known weight of water inside a well-wrapped vessel, and read the rise in temperature. One calorie is the heat that raises 1 gram of water by 1 degree. It equals about 4.2 joules, the unit scientists prefer. A biscuit packet gives energy in kilocalories, each a thousand calories. To find that number, food was once burnt in pure oxygen inside a steel vessel sitting in water. For sugar, this is C6H12O6 + 6 O2 → 6 CO2 + 6 H2O + heat. This is the same reaction your body runs, slowly and in many small steps, and the water's rise in temperature gives the count.",
    "examples": [
     "A gram of fat gives about 9 kilocalories and a gram of sugar about 4, as Wilbur Atwater measured in the United States in the 1890s.",
     "A resting person gives out heat about as fast as an old 100-watt light bulb."
@@ -274,7 +274,7 @@
    "concept": "Energy as light or electricity",
    "status": "defined",
    "definition": "The energy released by a reaction does not have to leave as heat. Some reactions release part of it as light, and some as an electric current.",
-   "description": "Heat is the commonest way out for a reaction's energy, and it is not the only one. Bend a glow stick, and two liquids mix and react. The stick shines for hours and stays at room temperature, because most of the energy leaves as light. A firefly does this inside their own body and gives off almost no heat with the light. In a torch cell, the reaction is arranged so that the energy drives an electric current through a wire. In a zinc cell, zinc gives up electrons: Zn → Zn2+ + 2 e−. Those electrons run through the wire as the current. So a reaction is a store being emptied, and the form in which the energy leaves depends on how the reaction is set up.",
+   "description": "Heat is the commonest way out for a reaction's energy, and it is not the only one. Bend a glow stick, and two liquids mix and react. The stick shines for hours and stays at room temperature, because most of the energy leaves as light. A firefly does this inside their own body and gives off almost no heat with the light. In a torch cell, the reaction is arranged so that the energy drives an electric current through a wire. In a zinc cell, zinc atoms give up electrons, which are tiny charged particles: Zn → Zn2+ + 2 e−. Those electrons run through the wire as the current. So a reaction is a store being emptied, and the form in which the energy leaves depends on how the reaction is set up.",
    "examples": [
     "A candle flame gives out both heat and light from one reaction, and far more heat than light.",
     "When a phone battery is being charged, electricity is pushing a reaction backwards and storing energy again."
@@ -648,8 +648,8 @@
   {
    "term": "chemical reaction",
    "meaning": "A chemical reaction is a change in which substances turn into different substances.",
-   "example": "Milk turning to curd and iron turning to rust are chemical reactions.",
-   "art": "A clear drawing that shows this: milk turning to curd and iron turning to rust are chemical reactions."
+   "example": "Charcoal burning is a chemical reaction: C + O2 → CO2. Carbon and oxygen join to make carbon dioxide.",
+   "art": "A clear drawing that shows this: charcoal burning is a chemical reaction: C + O2 → CO2. Carbon and oxygen join to make carbon dioxide."
   },
   {
    "term": "substance",
@@ -660,8 +660,8 @@
   {
    "term": "exothermic",
    "meaning": "An exothermic reaction gives out heat. 'Exo' means out.",
-   "example": "Wet plaster setting on a broken arm is exothermic. The cast feels hot.",
-   "art": "A clear drawing that shows this: wet plaster setting on a broken arm is exothermic. The cast feels hot."
+   "example": "Wet plaster setting on a broken arm is exothermic, and the cast feels hot.",
+   "art": "A clear drawing that shows this: wet plaster setting on a broken arm is exothermic, and the cast feels hot."
   },
   {
    "term": "endothermic",
@@ -671,7 +671,7 @@
   },
   {
    "term": "rust",
-   "meaning": "Rust is the brown, flaky substance that forms when iron joins with oxygen and water.",
+   "meaning": "Rust is the brown, flaky substance that forms when iron joins with oxygen and water. Its main part is iron oxide, Fe2O3.",
    "example": "An iron gate left in the rain turns brown with rust.",
    "art": "A clear drawing that shows this: an iron gate left in the rain turns brown with rust."
   },
@@ -714,20 +714,20 @@
   {
    "term": "dissolve",
    "meaning": "To dissolve is to break up and spread through a liquid until you cannot see the pieces.",
-   "example": "Sugar dissolves in tea.",
-   "art": "A clear drawing that shows this: sugar dissolves in tea."
+   "example": "Ammonium nitrate dissolves in water: NH4NO3 → NH4+ + NO3−.",
+   "art": "A clear drawing that shows this: ammonium nitrate dissolves in water: NH4NO3 → NH4+ + NO3−."
   },
   {
    "term": "urea",
-   "meaning": "Urea is a white grain that farmers use as a fertiliser. Some instant ice packs hold it.",
-   "example": "The grains in an ice pack are sealed in a bag and never opened or tasted.",
-   "art": "A clear drawing that shows this: the grains in an ice pack are sealed in a bag and never opened or tasted."
+   "meaning": "Urea is a white grain that farmers spread on fields as a fertiliser. Some instant ice packs hold it.",
+   "example": "Urea dissolving in the water of an ice pack makes the pack cold.",
+   "art": "A clear drawing that shows this: urea dissolving in the water of an ice pack makes the pack cold."
   },
   {
    "term": "grain",
    "meaning": "A grain is one small hard piece of a powder or a crystal.",
-   "example": "A grain of salt is a tiny crystal.",
-   "art": "A clear drawing that shows this: a grain of salt is a tiny crystal."
+   "example": "A grain of urea in an ice pack is a tiny solid piece.",
+   "art": "A clear drawing that shows this: a grain of urea in an ice pack is a tiny solid piece."
   },
   {
    "term": "physical change",
@@ -738,14 +738,14 @@
   {
    "term": "chemical change",
    "meaning": "A chemical change makes new substances.",
-   "example": "Iron turning to rust is a chemical change.",
-   "art": "A clear drawing that shows this: iron turning to rust is a chemical change."
+   "example": "Baking soda meeting vinegar makes carbon dioxide gas, which is a new substance.",
+   "art": "A clear drawing that shows this: baking soda meeting vinegar makes carbon dioxide gas, which is a new substance."
   },
   {
    "term": "baking soda",
-   "meaning": "Baking soda is a white powder used in cooking. It cools water a little as it dissolves.",
-   "example": "Cooks add baking soda to dhokla batter.",
-   "art": "A clear drawing that shows this: cooks add baking soda to dhokla batter."
+   "meaning": "Baking soda is a white powder used in cooking, such as in dhokla batter. It cools water a little as it dissolves.",
+   "example": "Baking soda stirred into vinegar fizzes: NaHCO3 + CH3COOH → CH3COONa + H2O + CO2.",
+   "art": "A clear drawing that shows this: baking soda stirred into vinegar fizzes: NaHCO3 + CH3COOH → CH3COONa + H2O + CO2."
   },
   {
    "term": "glucose",
@@ -769,7 +769,7 @@
    "term": "joule",
    "meaning": "A joule is the unit of energy that scientists prefer. One calorie is about 4.2 joules.",
    "example": "A resting person gives out a hundred joules each second.",
-   "art": "A clear drawing that shows this: a resting person gives out about 100 joules every second."
+   "art": "A clear drawing that shows this: a resting person gives out a hundred joules each second."
   },
   {
    "term": "kilocalorie",
@@ -780,20 +780,20 @@
   {
    "term": "melt",
    "meaning": "To melt is to change from a solid to a liquid. Melting takes in heat.",
-   "example": "An ice cube melts in a glass of juice.",
-   "art": "A clear drawing that shows this: an ice cube melts in a glass of juice."
+   "example": "An ice cube melts in a glass of juice: H2O (ice) + heat → H2O (water).",
+   "art": "A clear drawing that shows this: an ice cube melts in a glass of juice: H2O (ice) + heat → H2O (water)."
   },
   {
    "term": "freeze",
    "meaning": "To freeze is to change from a liquid to a solid. Freezing gives out heat.",
-   "example": "Water freezes in a freezer tray.",
-   "art": "A clear drawing that shows this: water freezes in a freezer tray."
+   "example": "Water freezes in a freezer tray: H2O (water) → H2O (ice) + heat.",
+   "art": "A clear drawing that shows this: water freezes in a freezer tray: H2O (water) → H2O (ice) + heat."
   },
   {
    "term": "crystal",
-   "meaning": "A crystal is a solid whose particles sit in neat rows.",
-   "example": "A grain of salt is a tiny crystal.",
-   "art": "A clear drawing that shows this: a grain of salt is a tiny crystal."
+   "meaning": "A crystal is a solid whose particles sit in neat rows, such as salt or sugar.",
+   "example": "The white crystals that spread through a click-disc hand-warmer after the click.",
+   "art": "A clear drawing that shows this: the white crystals that spread through a click-disc hand-warmer after the click."
   },
   {
    "term": "microbe",
@@ -809,9 +809,9 @@
   },
   {
    "term": "quicklime",
-   "meaning": "Quicklime is a white solid that gets very hot when water is added. It can burn skin and is never handled by a child.",
-   "example": "Some self-heating meal packs use quicklime and water.",
-   "art": "A clear drawing that shows this: some self-heating meal packs use quicklime and water."
+   "meaning": "Quicklime is a white solid, CaO, that gets very hot when water is added. It can burn skin and is never handled by a child.",
+   "example": "Some self-heating meal packs use quicklime and water: CaO + H2O → Ca(OH)2 + heat.",
+   "art": "A clear drawing that shows this: some self-heating meal packs use quicklime and water: CaO + H2O → Ca(OH)2 + heat."
   },
   {
    "term": "swelling",
