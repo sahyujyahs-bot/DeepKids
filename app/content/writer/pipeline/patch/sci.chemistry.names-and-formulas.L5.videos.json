@@ -1,0 +1,38 @@
+{
+ "unit": "sci.chemistry.names-and-formulas.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Naming Ionic Compounds",
+    "channel": "Professor Dave Explains",
+    "mins": 6,
+    "youtube": "mKo72RnN37E",
+    "why": "To hear the rule that the metal is named first and the non-metal ends in -ide, in a short video."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "What is an Ion? Why Atoms Lose Their Electrons?",
+    "channel": "Free Animated Education",
+    "mins": 4,
+    "youtube": "e3avPgopL-o",
+    "why": "To see how an atom that loses or gains electrons becomes an ion with a charge."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Generic vs. Brand-Name Drugs: What's the Difference?",
+    "channel": "Cleveland Clinic",
+    "mins": 3,
+    "youtube": "KnzV2eyr92o",
+    "why": "To see why one medicine can have a generic name and a brand name, and that they hold the same medicine."
+   }
+  }
+ ]
+}

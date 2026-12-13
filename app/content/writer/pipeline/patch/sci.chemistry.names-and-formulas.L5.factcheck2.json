@@ -1,0 +1,28 @@
+{
+ "unit": "sci.chemistry.names-and-formulas.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "games.0.printables.1.items.24",
+   "value": "Al³⁺ and CO₃²⁻: Al₂(CO₃)₃, aluminium carbonate (on paper only: chemists do not know it as a substance that lasts in ordinary conditions)"
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.9",
+   "value": "The Check Sheet lists Al₂(CO₃)₃, which the rule can write but chemists do not know as a substance that lasts in ordinary conditions. Read the note beside it: a name can describe a thing that cannot be kept in a jar."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The paraphrases of the Milindapanha chariot passage, Bhartrihari's Vakyapadiya, Zhuangzi chapter 2 and the Mimamsa view of word and meaning need a reader of those texts.",
+    "The paper-circle test and the Zero Sum game (42 cards) have not been played at home."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (13 Dec 2026): 2 confirmed (CAS Registry above 290 million, as CAS states; Al₂(CO₃)₃ unstable in water, with only a 2023 high-pressure synthesis), 1 softened (Check Sheet note now says it does not last in ordinary conditions), 0 corrected, 2 left (old-text paraphrases and the home tests)."
+  }
+ ]
+}

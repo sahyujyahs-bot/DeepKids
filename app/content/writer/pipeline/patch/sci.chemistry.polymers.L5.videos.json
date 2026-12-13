@@ -1,0 +1,38 @@
+{
+ "unit": "sci.chemistry.polymers.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "From DNA to Silly Putty: The diverse world of polymers",
+    "channel": "TED-Ed",
+    "mins": 5,
+    "youtube": "UwRVj9rz2QQ",
+    "why": "To see how small units join into long chains, in living things like DNA and in everyday materials."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Self-assembly: The power of organizing the unorganized",
+    "channel": "TED-Ed",
+    "mins": 4,
+    "youtube": "2Lfm1uRPqo8",
+    "why": "To see how parts can build themselves into a structure, with nobody placing each piece."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "How Recycling Works!",
+    "channel": "SciShow Kids",
+    "mins": 4,
+    "youtube": "VlRVPum9cp4",
+    "why": "To see why sorting rubbish matters before it can be made into new things."
+   }
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "unit": "sci.chemistry.chemistry-in-industry.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.17.examples.0",
+   "value": "India stopped selling leaded petrol across the whole country from April 2000. The last country to stop did so in 2021."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.text",
+   "value": "In country after country where leaded petrol was stopped, the lead in children's blood fell."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "Blood surveys in the United States from 1976 onwards show lead levels dropping in step with the removal of lead from petrol. Later surveys in India and many other countries show the same, though in India the levels in some children are still high from other sources."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "The refrigerator gases called CFCs were made from about 1930 and praised for decades. They did not burn, did not poison and did not react with anything. People believed that a gas so lazy could do no harm, and every test at ground level agreed. In 1971 and 1972 the English scientist James Lovelock took a very sensitive detector, which he had invented years before, on a ship from England to Antarctica and found these gases in clean air over the open ocean. They were everywhere, and none had broken down. In 1974 Mario Molina, a young chemist from Mexico, and Sherwood Rowland in California asked where the gases finally go. Their answer was alarming. The gases drift up above the ozone layer, where harsh sunlight splits them. Each freed chlorine atom then destroys thousands of ozone molecules. Makers of the gases attacked the work for years. In 1985 Joe Farman, Brian Gardiner and Jonathan Shanklin reported that ozone over Antarctica had fallen by about a third each spring. They checked and rechecked their figures before they published. Expeditions and flights to Antarctica in 1986 and 1987, including one led by Susan Solomon, showed how the destruction happens on ice clouds. In 1987 the countries of the world signed the Montreal Protocol to stop making the gases."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The paraphrases of the Bhagavad Gita chapter 3, the Tirukkural couplet on manuring, the Anguttara Nikaya discourse on trades and Weber's lecture need a reader of those texts.",
+    "The coloured sand-pot test has not been tried (food colour is only a stand-in for dissolved plant food, and whether soil holds more colour than sand needs trying). The Dual-Use Table cases, including chlorine as a First World War weapon, are stated briefly and plainly."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (13 Dec 2026): 6 confirmed (India nationwide unleaded from 1 April 2000, Algeria the last country in July 2021, blood lead falling after leaded petrol ended, Ostwald 1902, Le Rossignol as Haber assistant in the summer 1909 apparatus, the Kletz line in his own wording), 0 corrected, 3 softened (Lovelock date and voyage, blood-lead claim now says country after country, with the Indian note), 2 left (old-text paraphrases and the sand-pot test)."
+  }
+ ]
+}

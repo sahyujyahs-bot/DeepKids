@@ -1,0 +1,27 @@
+{
+ "unit": "sci.chemistry.carbon-chemistry.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "The Functional Group Concept Explained",
+    "channel": "FuseSchool",
+    "mins": 5,
+    "youtube": "nMTQKBn2Iss",
+    "why": "To see how a small group of atoms gives a carbon molecule its family behaviour."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "What is chirality and how did it get in my molecules?",
+    "channel": "TED-Ed",
+    "mins": 5,
+    "youtube": "71GjsRnsoL8",
+    "why": "To see two mirror-image molecules that cannot be laid on each other, and why it matters for life."
+   }
+  }
+ ]
+}

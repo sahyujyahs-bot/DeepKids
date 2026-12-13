@@ -1,0 +1,28 @@
+{
+ "unit": "sci.chemistry.polymers.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.16.perspectives.0.who",
+   "value": "Enzyme researchers and the companies planning enzyme recycling plants"
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "The cards so far point in different directions, and so do people who have studied the question. Plastic keeps food fresh, carries clean water, makes vehicles lighter and makes syringes safe. It also fills dumps and seas. In 2022 the countries of the United Nations agreed to write a treaty on plastic pollution. By the end of 2026 the talks had still not reached agreement. Some countries want a limit on how much new plastic is made. Others, including several that produce oil, want the treaty to deal only with waste. Chemists add a third view: change the design, so that every plastic made can be taken apart again."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The paraphrases of the Mahaparinibbana Sutta, the Isha Upanishad's opening verse, Kimmerer's Honourable Harvest and Monod's view need a reader of those texts.",
+    "Whether small straw rings on still water draw together into rafts (the pull is from the bent water surface), and whether wet paste holds rings to the plate. Nothing has been tried at home."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (13 Dec 2026): 3 confirmed (waste-picker range 15 lakh to 50 lakh covers published estimates of 1.5 to 4 million, with 2.2 million and about 4 million also quoted; UN plastics treaty talks adjourned in Geneva on 15 August 2025, a new chair was elected on 7 February 2026 and the next session is planned for March 2027; Carbios pilot plant exists), 2 softened (treaty line now says still no agreement at end of 2026; the Longlaville full-scale plant is not yet financed, so the text now says companies planning plants), 0 corrected, 2 left (old-text paraphrases and the straw-ring test)."
+  }
+ ]
+}

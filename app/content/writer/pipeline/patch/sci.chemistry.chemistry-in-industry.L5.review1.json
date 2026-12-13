@@ -1,0 +1,399 @@
+{
+ "unit": "sci.chemistry.chemistry-in-industry.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.7.perspectives.1.explanation",
+   "value": "Science is meant to bring insight into life. Turning that knowledge into a weapon betrays it. Some scientists protested when the prize was given to him."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.1",
+   "value": "Many people question the use of animals in testing. Laws in India and elsewhere now ask researchers to replace animal tests wherever another method works."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.concept",
+   "value": "The waste counts too: making a kilogram of medicine can leave as much waste as making a tonne of petrol"
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "On the night of 2 December 1984, according to official investigations, water entered a tank at a pesticide factory in Bhopal. The tank held about 40 tonnes of a very poisonous liquid that the factory used as a half-way substance. The liquid heated up. It boiled out as gas over the sleeping city. Thousands of people died within days, and several lakh were injured. The safety devices had been switched off or were too small. Later, engineers asked a deeper question: why was so much of the poison stored at all? Other factories made the same pesticide by routes that never stored it. The British engineer Trevor Kletz put the lesson in one line: what you do not have cannot leak."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.6.q",
+   "value": "Bacteria in a groundnut root fix nitrogen silently at soil temperature. A factory needs 450 degrees and enormous pressure. What does their enzyme do that we cannot yet copy?"
+  },
+  {
+   "op": "set",
+   "path": "big_questions.6.hint",
+   "value": "Think about catalysts, and about how long each way of making ammonia has had to improve."
+  },
+  {
+   "op": "set",
+   "path": "story.text.1",
+   "value": "Two people working in different places changed that. Neither of them was supposed to be a scientist at all."
+  },
+  {
+   "op": "set",
+   "path": "story.text.5",
+   "value": "The illness returned after some months. But a door had opened. Subbarow did not see what lay beyond it. He died suddenly in 1948, aged 53."
+  },
+  {
+   "op": "set",
+   "path": "story.text.11",
+   "value": "Farber is remembered as the father of this kind of treatment, and a famous hospital carries his name. Subbarow's name is on a rare fungus and on an Indian postage stamp, and few people outside India know it. It is said that some of his discoveries had to be made a second time by others, because they had never been properly published under his name."
+  },
+  {
+   "op": "set",
+   "path": "story.text.12",
+   "value": "Elion received a Nobel Prize in 1988. She had never finished her doctorate, because she could not afford to stop working. She kept the letters that former patients sent her. She is reported to have said that her true reward had already come, in the people who got well."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_life",
+   "value": "Science has no final definition of life. We can see that living beings have run their chemistry for billions of years, and that one being's leftovers are often another's food. Their reactions happen in water at gentle temperatures. Seen this way, living chemistry is the oldest chemical industry, and people have only just begun to learn from it."
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.say",
+   "value": "Pick up one made thing near you, such as a pencil, a plastic spoon or a steel tumbler. Hold it and take three slow breaths. Now trace it backwards aloud, as far as you can: the shop, the factory, the raw material, the ground or the air. Then trace it forwards: where will it be in a year, and in a hundred years? Do not judge it as good or bad. Only follow it. When you can go no further in either direction, sit quietly for a moment with the thing in your hand."
+  },
+  {
+   "op": "set",
+   "path": "spotted.2.text",
+   "value": "Read the strip of a common medicine with a grown-up holding it. Notice the name of the company that made it and the place where it was made. A copy of a medicine made by another company is called a generic, and India makes about one in five of the world's generic tablets."
+  },
+  {
+   "op": "set",
+   "path": "applications.2",
+   "value": "A process engineer at the refinery in Jamnagar watches the temperature of the cracking unit. A few degrees too high or too low changes which short molecules come out."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.1.do",
+   "value": "A grown-up cuts the long chain into short chains of 2, 3 and 4 links, for example five chains of 2, two of 3 and one of 4. Each cut opens one link. This is cracking. Count the links in each short chain. Sort them into heaps by length. Write how many of each you have."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.2.do",
+   "value": "Now build something new. Join any four of your short chains, end to end, into a new chain with a different colour of tape. How long is it? Count how many different chains you could build from your heaps. Write what you could make that you could not make from a single long chain."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.2.kid",
+   "value": "Join any four short chains into a new chain. Count its links."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.1.do",
+   "value": "Cut six keys of card, each about 2 centimetres wide. Make them different: a square one, a sloping one, a rounded one, a long one, a short one, and one of your own design. Try each key in lock A and in lock B. A key goes in if it is not too big for the notch, and it fits well only if it fills the notch with no gap. Write down which keys go into A, which go into B, which go into both, and which fit one lock well."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.1.say",
+   "value": "Try every key in both locks. A key fits well when there is no gap. Which fit A well? Which go into both locks?"
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.1.kid",
+   "value": "Cut six keys. Try each in both locks. Write which go into A, B or both, and which fit well."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.1.ask.0.q",
+   "value": "Which key fitted lock A well and left a gap in lock B?"
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.1.ask.1.good.0",
+   "value": "Small, simple shapes go into any notch, but they leave gaps. A medicine that fits many targets loosely can cause side effects"
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.1.parent",
+   "value": "A key with the sloping corner should fill A with no gap and leave a gap in B. A square key fills B and leaves a gap in A. Small or rounded keys go into both and fit neither well. This is a model of design, and a real medicine is a molecule, and real targets do not have corners. The words fit and gap are a picture of how a molecule sits in a pocket on a protein."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.safety",
+   "value": "Check that nobody at home is allergic to the food you choose. Groundnuts are a common allergy, and whole groundnuts can choke children under five. Nothing is tasted for this test. If a child chokes, call 112 first."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.safety",
+   "value": "Small counters and seeds are a choking danger for children under five. Nothing is mixed, heated or made. If a child swallows a counter and coughs or struggles, call 112 first."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.0.do",
+   "value": "A grown-up cuts three plastic bottles across the middle. Turn the top half upside down inside the bottom half, so that it works as a funnel and the bottom half catches the drain. Put a coffee filter at the neck so that the sand stays in. Make plain water coloured: 1 teaspoon of food colour in 200 millilitres of water."
+  },
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "One reaction, found in 1909, now grows food for about half the people on Earth, and the same reaction made the explosives of two world wars. How can one piece of chemistry do both? In this lesson you follow ammonia from the air to the field and beyond. You see how crude oil is cut into the building blocks of almost everything, and how medicines are designed to fit a target. You also count what a factory makes besides its product. And you meet the chemists who are redesigning reactions so that less is wasted and less can go wrong."
+  },
+  {
+   "op": "set",
+   "path": "intro.text",
+   "value": "The nitrogen in air is locked. Its atoms hold each other in pairs so tightly that your body cannot pull them apart. The lesson on fertilisers, medicines, fuels and paints told how factories learned to unlock nitrogen, and why the amount of any substance matters. This lesson goes inside the factory. It asks what changes when a reaction is made a million times bigger. Where do the raw materials come from? What else comes out? And who decides what the product is used for? It includes hard stories, told plainly, because industry has done great good and real harm, and chemists are learning from both."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "The first great problem that industry solved was nitrogen. Every protein and every DNA molecule needs nitrogen atoms. Air is about 78 parts in 100 nitrogen. But in the air each nitrogen atom is joined to a partner by three bonds at once. This triple bond is one of the strongest in chemistry. Plants cannot break it. Animals cannot break it. For most of the Earth's history only two things could. Lightning does it with heat. Certain bacteria do it with an enzyme, at the temperature of ordinary soil. Some of these bacteria live in the root lumps of dal, groundnut and other bean-family plants. Everything else alive depended on what they supplied."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "The equation needs hydrogen, and hydrogen gas is not found in the air or the ground in useful amounts. Nearly all factories take it from natural gas, which is mostly methane, CH₄. Methane reacts with steam: CH₄ + 2H₂O → CO₂ + 4H₂. The hydrogen goes on to make ammonia. The carbon dioxide mostly goes up the chimney. So today's bread and rice have a hidden cost. Making ammonia uses between 1 and 2 parts in every 100 of all the energy people use. It causes a similar share of the carbon dioxide they release. Hydrogen can also be made by splitting water with electricity from the Sun or wind. Ammonia made that way is called green ammonia."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "Ammonia is a gas, so most of it is turned into something easier to carry. The most used form is urea, in white grains. In the 1960s India faced hunger after failed monsoons. Scientists led by M. S. Swaminathan brought in new kinds of wheat and rice that gave far more grain. They needed one thing: plenty of water and nitrogen. Harvests rose sharply, and India stopped depending on shiploads of foreign grain. The country became one of the world's largest users of urea. Since 2015 all urea sold to Indian farmers has been coated with neem oil, which makes the grains release nitrogen more slowly."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "A molecule that fits its target is still far from being a medicine. It must reach the right place in the body, stay long enough, and do no worse harm elsewhere. So a candidate is tested in cells, then in laboratory animals, then in three stages of trials in people. The first uses a few healthy volunteers, the next a few hundred patients, and the last thousands. Of the candidates that enter trials in people, only about one in ten is ever approved. The whole journey usually takes ten to fifteen years. Then chemical engineers must find a way to make the molecule by the tonne, pure every time, in as few steps as possible."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "Satellite and balloon measurements were reviewed for the United Nations in 2023. They show the layer on course to return to its 1980 state by about 2040 over most of the world. Over Antarctica it is about 2066."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "Blood surveys in the United States from 1976 onwards show lead levels dropping in step with the removal of lead from petrol. Later surveys in India and many other countries show the same."
+  },
+  {
+   "op": "set",
+   "path": "agreed.3.evidence",
+   "value": "Before approval, a generic maker must show by blood tests in volunteers that the medicine reaches the blood in the same amounts. It must also reach the blood at the same speed as the original."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "A factory looks like a place where raw materials go in and a product comes out. Count the atoms, and it looks different. Everything that went in comes out, to the field, the river, the air and the body. The names 'product', 'by-product' and 'waste' are drawn on that flow by people, for their own purposes. The name 'good' or 'harmful' also depends on where the substance goes and how much of it. Once this is seen, care for what is made cannot stop at the factory gate, because nothing does stop there. Consciousness is the ground in which the maker, the made and the one affected arise together. What is done to any part is done within the whole. Science has no final definition of consciousness, so this is a view to question. Many scientists would accept the flow of atoms and not the ground, and their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.3.p",
+   "value": "If 9 grams of every 24 grams of starting materials end up in the wanted product, the atom economy is about ____ per cent."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.3.a",
+   "value": [
+    "37.5",
+    "38",
+    "37"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.3.why",
+   "value": "9 ÷ 24 = 0.375, which is 37.5 per cent. The other 15 grams are waste."
+  },
+  {
+   "op": "set",
+   "path": "warmup.2",
+   "value": {
+    "q": "What is 3 out of 12 as a per cent?",
+    "a": "25 per cent."
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.0",
+   "value": {
+    "t": "mcq",
+    "p": "A farmer grows groundnut in turns with rice, and the rice grows better after it. What is a likely reason?",
+    "opts": [
+     "Groundnut leaves are used as fertiliser",
+     "Groundnut makes the soil colder",
+     "Bacteria in groundnut roots fixed nitrogen that stayed in the soil",
+     "Rice always grows better after any crop"
+    ],
+    "a": 2,
+    "why": "Bacteria in the root lumps of bean-family plants fix nitrogen from the air with an enzyme. Part of it stays in the soil for the next crop.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.1",
+   "value": {
+    "t": "mcq",
+    "p": "A farmer gives urea in two doses instead of one. Why does this keep more nitrogen in the field?",
+    "opts": [
+     "A crop takes up small amounts as it grows, so less is left to wash away",
+     "Urea turns to gas when split",
+     "Soil makes more nitrogen in two doses",
+     "Water disappears from the field"
+    ],
+    "a": 0,
+    "why": "A growing crop takes up nitrogen a little at a time. A big single dose leaves much of it in the soil, ready to wash into water or escape as gas.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.2",
+   "value": {
+    "t": "mcq",
+    "p": "Nitrous oxide from fertilised soil heats the Earth about 270 times as much as the same weight of carbon dioxide. What does this show?",
+    "opts": [
+     "Nitrous oxide is a heavier gas",
+     "Nitrous oxide has no effect on climate",
+     "Plants make nitrous oxide from sunlight",
+     "A small amount of nitrous oxide can matter as much as a large amount of carbon dioxide"
+    ],
+    "a": 3,
+    "why": "Weight for weight, nitrous oxide traps far more heat. So even small leaks of it from fields count in the climate sums.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.3",
+   "value": {
+    "t": "mcq",
+    "p": "A car's airbag fills in about one-thirtieth of a second. What does this suggest about the reaction inside?",
+    "opts": [
+     "It is slow and gentle",
+     "It is extremely fast and makes a lot of gas",
+     "It needs air from outside",
+     "It only makes heat"
+    ],
+    "a": 1,
+    "why": "Only a very fast reaction that makes a lot of gas can fill a bag so quickly. An explosive reaction is of this kind, controlled and small.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.4",
+   "value": {
+    "t": "mcq",
+    "p": "Why should nobody ever open a cracker or mix its contents?",
+    "opts": [
+     "The powder holds fuel and an oxygen supplier together, and can ignite or explode",
+     "The powder is a poison gas",
+     "Crackers are made of plastic",
+     "The powder is too cold to touch"
+    ],
+    "a": 0,
+    "why": "A firework mixture holds its own fuel and oxygen supplier, so it can burn or explode at once. Only trained workers handle the powders.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.5",
+   "value": {
+    "t": "mcq",
+    "p": "Ethene and propene have a double bond. Why does this help factories?",
+    "opts": [
+     "It makes them heavy",
+     "It makes them float",
+     "It makes them ready to react and join into other materials",
+     "It makes them safe to store in large amounts"
+    ],
+    "a": 2,
+    "why": "A double bond can open, so these short molecules are ready to react. That is why they are the starting points of plastics, fibres and many other materials.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.7",
+   "value": {
+    "t": "mcq",
+    "p": "Elion and Hitchings built molecules that a cell took up but could not build with. What does this show about designing medicines?",
+    "opts": [
+     "Medicines work best when found by luck",
+     "Knowing what a sick cell needs lets chemists design a molecule to jam it",
+     "Cells never take up copies of what they need",
+     "All cells need the same things"
+    ],
+    "a": 1,
+    "why": "They asked what a germ or cancer cell needs more than a healthy cell, and built near-copies that jam the work. This is design aimed at a target.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.8",
+   "value": {
+    "t": "mcq",
+    "p": "Why are medicine trials done in stages, from a few healthy volunteers to thousands of patients?",
+    "opts": [
+     "Safety is checked on a few people before thousands take it",
+     "To make the medicine cost more",
+     "Because tablets are made in stages",
+     "To find out the colour of the tablet"
+    ],
+    "a": 0,
+    "why": "Each stage checks something new. A few volunteers show whether it is safe, a few hundred patients show whether it works, and thousands show how often problems appear.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.10",
+   "value": {
+    "t": "mcq",
+    "p": "Ibuprofen was first made in six steps, and a newer route takes three. What is the gain?",
+    "opts": [
+     "The medicine is stronger",
+     "More of the atoms that go in end up in the medicine, so less is wasted",
+     "The medicine has a new colour",
+     "The route uses more solvent"
+    ],
+    "a": 1,
+    "why": "The six-step route put about 40 in 100 of the atoms into the medicine, and the three-step route about 77. Fewer steps and a higher atom economy mean less waste.",
+    "outcome": 6
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.11",
+   "value": {
+    "t": "mcq",
+    "p": "Leaded petrol was stopped in India in 2000. What happened to lead in children's blood where it was stopped?",
+    "opts": [
+     "It rose",
+     "It stayed the same",
+     "It could not be measured",
+     "It fell"
+    ],
+    "a": 3,
+    "why": "Blood surveys in many countries show lead levels falling in step with the removal of lead from petrol.",
+    "outcome": 7
+   }
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Ypres, April 1915. Clara Immerwahr's doctorate, her reported words and her death in May 1915. Haber's departure in 1933 and death in 1934. That some scientists protested the 1918 Nobel Prize. India finished destroying its chemical weapons in 2009.",
+    "Saltpetre from Bihar and the Nuniya community. Gunpowder in China by the 9th century CE. Dynamite 1867.",
+    "Sivakasi's share of India's fireworks, the 2018 Supreme Court order and green crackers with about 30 per cent less dust.",
+    "Elion and Hitchings: dates, medicines, no doctorate, Nobel Prize 1988. About one in ten candidates in human trials is approved. One in five generic tablets is made in India.",
+    "Bengal Chemical 1901, Patents Act 1970, Cipla's 2001 offer, the 2005 change and the 2013 Supreme Court ruling.",
+    "Larsson's 2007 Patancheru study, and Sheldon's E-factors of 1992 (medicines 25 to over 100, oil refining under 0.1).",
+    "Bhopal: the cause given by official investigations, about 40 tonnes, deaths and injuries, the 2004 prize, the 1986 Act and Kletz's line.",
+    "Story: the dates and details for Subbarow and Elion, Farber's ten of sixteen children, the single-group difference between folic acid and the first medicine, the oxygen-to-sulfur swap, Subbarow's death in 1948 and Elion's remark about her reward.",
+    "The paraphrases of the Bhagavad Gita chapter 3, the Tirukkural couplet on manuring, the Anguttara Nikaya discourse on trades and Weber's lecture need a reader of those texts.",
+    "The ozone story dates and the 2023 recovery dates.",
+    "The coloured sand-pot test has not been tried (food colour is only a stand-in for dissolved plant food, and whether soil holds more colour than sand needs trying). The Dual-Use Table cases, including chlorine as a First World War weapon, are stated briefly and plainly."
+   ]
+  }
+ ]
+}
