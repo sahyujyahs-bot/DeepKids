@@ -38,3 +38,5 @@ story.0 | A school notice board with a paper reading 'Indian instruments only, p
 story.2 | A narrow repair shop crowded with harmoniums, a woman fitting a small brass reed while two girls watch. | warm flat illustration, notebook look, cream paper, no text
 story.3 | A girl seated cross-legged playing a violin with its scroll resting on her ankle, her teacher beside her. | warm flat illustration, notebook look, cream paper, no text
 story.4 | Two girls on a school stage, one pressing a single harmonium key and the other turning a violin peg, listening hard. | warm flat illustration, notebook look, cream paper, no text
+spot.3 | A festival crowd with food stalls and many kinds of dress. | warm flat illustration, notebook look, cream paper, no text
+spot.4 | A school board with a name and a portrait of a reformer. | warm flat illustration, notebook look, cream paper, no text

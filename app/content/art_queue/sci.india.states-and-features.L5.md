@@ -15,3 +15,6 @@ expl.16 | A map of India with curved arrows from the south-west over the Arabian
 story.0 | A girl at a tea-stall bench in the rain, frowning at a homework sheet with an outline map of India. | warm flat illustration, notebook look, cream paper, no text
 story.2 | An old woman pouring tea from a kettle while three children listen, a bus stop sign behind them. | warm flat illustration, notebook look, cream paper, no text
 story.5 | A girl writing in the margin of a notebook on her knee as a bus pulls in. | warm flat illustration, notebook look, cream paper, no text
+setup.a1.0 | A child pointing at the heart-shaped outline of Karnataka on an atlas page, with the Arabian Sea to its west. (state outline map of India) | warm flat illustration, notebook look, cream paper, no text
+setup.p1.1 | Three outline maps of India coloured differently to show the map in 1947, 1956 and 2020. (map of India with borders) | warm flat illustration, notebook look, cream paper, no text
+spot.3 | A child pointing at a town on an outline map of India. (map of India with borders) | warm flat illustration, notebook look, cream paper, no text
