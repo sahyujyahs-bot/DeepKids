@@ -15,10 +15,10 @@
 6. You will find out two things about acids and bases that scientists still argue about.
 
 ## Terms
-- **Acid**: An acid is a material that gives a proton to something else. Many acids taste sour. *e.g.* Lemon juice, tamarind and curd all hold acids.
+- **Acid**: An acid is a material that gives a proton to something else, such as lemon juice, vinegar or tamarind. *e.g.* Lemon juice, tamarind and curd all hold acids.
 - **Base**: A base is a material that takes a proton from something else, such as soap or baking soda. *e.g.* Baking soda in water is a base, and so is soapy water.
 - **Alkali**: An alkali is a base that dissolves in water, and the word comes from the Arabic for the ashes of a plant. *e.g.* Ash from burnt plants, mixed with water, makes an alkali that cleans cloth.
-- **Indicator**: An indicator is a dye that shows one colour in an acid and another colour in a base. *e.g.* Red cabbage water is red-pink in sour liquids and blue-green in baking soda water.
+- **Indicator**: An indicator is a dye that shows one colour in an acid and another colour in a base, such as red cabbage water. *e.g.* Red cabbage water is red-pink in sour liquids and blue-green in baking soda water.
 - **Kshara**: Kshara is a plant-ash alkali described in the Sushruta Samhita, an old Indian medical text. *e.g.* Papad khar is a kitchen salt made from plant ash.
 - **Atom**: An atom is a tiny piece of matter, and hydrogen is the smallest kind. *e.g.* A hydrogen atom is one proton with one electron around it.
 - **Proton**: A proton is a very small positive piece in the middle of every atom. *e.g.* A hydrogen atom without its electron is one proton.
