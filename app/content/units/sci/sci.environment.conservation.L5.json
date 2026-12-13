@@ -1453,22 +1453,118 @@
      "kind": "cards",
      "title": "16 land tiles: 4 Forest, 3 Grassland, 3 Village, 2 Mine, 2 Solar farm, 1 Dam, 1 Road",
      "items": [
-      "Forest",
-      "Forest",
-      "Forest",
-      "Forest",
-      "Grassland",
-      "Grassland",
-      "Grassland",
-      "Village",
-      "Village",
-      "Village",
-      "Mine",
-      "Mine",
-      "Solar farm",
-      "Solar farm",
-      "Dam",
-      "Road"
+      {
+       "f": "Forest",
+       "img": {
+        "src": "media/cards/L5-conservation-g1-0-forest.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Forest",
+       "img": {
+        "src": "media/cards/L5-conservation-g1-0-forest.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Forest",
+       "img": {
+        "src": "media/cards/L5-conservation-g1-0-forest.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Forest",
+       "img": {
+        "src": "media/cards/L5-conservation-g1-0-forest.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Grassland",
+       "img": {
+        "src": "media/cards/L5-conservation-g1-0-grassland.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Grassland",
+       "img": {
+        "src": "media/cards/L5-conservation-g1-0-grassland.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Grassland",
+       "img": {
+        "src": "media/cards/L5-conservation-g1-0-grassland.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Village",
+       "img": {
+        "src": "media/cards/L5-conservation-g1-0-village.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Village",
+       "img": {
+        "src": "media/cards/L5-conservation-g1-0-village.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Village",
+       "img": {
+        "src": "media/cards/L5-conservation-g1-0-village.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Mine",
+       "img": {
+        "src": "media/cards/L5-conservation-g1-0-mine.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Mine",
+       "img": {
+        "src": "media/cards/L5-conservation-g1-0-mine.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Solar farm",
+       "img": {
+        "src": "media/cards/L5-conservation-g1-0-solar-farm.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Solar farm",
+       "img": {
+        "src": "media/cards/L5-conservation-g1-0-solar-farm.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Dam",
+       "img": {
+        "src": "media/cards/L5-conservation-g1-0-dam.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Road",
+       "img": {
+        "src": "media/cards/L5-conservation-g1-0-road.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     },
     {
@@ -1477,15 +1573,27 @@
      "items": [
       {
        "f": "Wildlife Keeper",
-       "b": "+1 for each pair of Forest and Forest, Forest and Grassland, or Grassland and Grassland. Minus 1 for each pair of Mine and Forest, Mine and Grassland, or Solar farm and Grassland."
+       "b": "+1 for each pair of Forest and Forest, Forest and Grassland, or Grassland and Grassland. Minus 1 for each pair of Mine and Forest, Mine and Grassland, or Solar farm and Grassland.",
+       "img": {
+        "src": "media/cards/L5-conservation-g1-1-wildlife-keeper.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Villager",
-       "b": "+1 for each pair of Village and Village, Village and Forest, or Village and Road. Minus 1 for each pair of Village and Mine, or Village and Dam."
+       "b": "+1 for each pair of Village and Village, Village and Forest, or Village and Road. Minus 1 for each pair of Village and Mine, or Village and Dam.",
+       "img": {
+        "src": "media/cards/L5-conservation-g1-1-villager.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Power-maker",
-       "b": "+1 for each pair of Mine and Road, Solar farm and Village, Solar farm and Road, or Dam and Village. Minus 1 for each pair of Forest and Solar farm."
+       "b": "+1 for each pair of Mine and Road, Solar farm and Village, Solar farm and Road, or Dam and Village. Minus 1 for each pair of Forest and Solar farm.",
+       "img": {
+        "src": "media/cards/L5-conservation-g1-1-power-maker.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

@@ -1028,35 +1028,67 @@
      "items": [
       {
        "f": "Eye light cell",
-       "b": "Switched on: the energy genes, the light-catching gene, the nerve-signal gene. Switched off: all the other genes on the list."
+       "b": "Switched on: the energy genes, the light-catching gene, the nerve-signal gene. Switched off: all the other genes on the list.",
+       "img": {
+        "src": "media/cards/L5-genes-switch-g1-0-eye.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Stomach acid cell",
-       "b": "Switched on: the energy genes, the stomach-juice gene. Switched off: all the other genes on the list."
+       "b": "Switched on: the energy genes, the stomach-juice gene. Switched off: all the other genes on the list.",
+       "img": {
+        "src": "media/cards/L5-genes-switch-g1-0-stomach.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Young red blood cell",
-       "b": "Switched on: the energy genes, the haemoglobin gene. Switched off: all the other genes on the list."
+       "b": "Switched on: the energy genes, the haemoglobin gene. Switched off: all the other genes on the list.",
+       "img": {
+        "src": "media/cards/L5-genes-switch-g1-0-redblood.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Pancreas cell",
-       "b": "Switched on: the energy genes, the insulin gene. Switched off: all the other genes on the list."
+       "b": "Switched on: the energy genes, the insulin gene. Switched off: all the other genes on the list.",
+       "img": {
+        "src": "media/cards/L5-genes-switch-g1-0-pancreas.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Skin cell",
-       "b": "Switched on: the energy genes, the hard-protein (keratin) gene. Switched off: all the other genes on the list."
+       "b": "Switched on: the energy genes, the hard-protein (keratin) gene. Switched off: all the other genes on the list.",
+       "img": {
+        "src": "media/cards/L5-genes-switch-g1-0-skin.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Nerve cell",
-       "b": "Switched on: the energy genes, the nerve-signal gene. Switched off: all the other genes on the list."
+       "b": "Switched on: the energy genes, the nerve-signal gene. Switched off: all the other genes on the list.",
+       "img": {
+        "src": "media/cards/L5-genes-switch-g1-0-nerve.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Muscle cell",
-       "b": "Switched on: the energy genes, the muscle-shortening gene. Switched off: all the other genes on the list."
+       "b": "Switched on: the energy genes, the muscle-shortening gene. Switched off: all the other genes on the list.",
+       "img": {
+        "src": "media/cards/L5-genes-switch-g1-0-muscle.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Liver cell",
-       "b": "Switched on: the energy genes only. Switched off: all the other genes on the list."
+       "b": "Switched on: the energy genes only. Switched off: all the other genes on the list.",
+       "img": {
+        "src": "media/cards/L5-genes-switch-g1-0-liver.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1064,13 +1096,55 @@
      "kind": "cards",
      "title": "The list of 7 genes",
      "items": [
-      "Light-catching gene",
-      "Stomach-juice gene",
-      "Haemoglobin gene",
-      "Insulin gene",
-      "Hard-protein (keratin) gene",
-      "Nerve-signal gene",
-      "Muscle-shortening gene"
+      {
+       "f": "Light-catching gene",
+       "img": {
+        "src": "media/cards/L5-genes-switch-g1-1-light.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Stomach-juice gene",
+       "img": {
+        "src": "media/cards/L5-genes-switch-g1-1-stomach.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Haemoglobin gene",
+       "img": {
+        "src": "media/cards/L5-genes-switch-g1-1-haem.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Insulin gene",
+       "img": {
+        "src": "media/cards/L5-genes-switch-g1-1-insulin.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Hard-protein (keratin) gene",
+       "img": {
+        "src": "media/cards/L5-genes-switch-g1-1-keratin.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Nerve-signal gene",
+       "img": {
+        "src": "media/cards/L5-genes-switch-g1-1-nerve.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Muscle-shortening gene",
+       "img": {
+        "src": "media/cards/L5-genes-switch-g1-1-muscle.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     },
     {

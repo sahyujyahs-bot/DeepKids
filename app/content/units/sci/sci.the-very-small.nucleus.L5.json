@@ -1683,73 +1683,403 @@
      "kind": "board",
      "title": "11 power squares",
      "items": [
-      "Square 0: SHUTDOWN. The reactor stops and the team loses.",
-      "Square 1: drifting.",
-      "Square 2: drifting.",
-      "Square 3: steady zone.",
-      "Square 4: steady zone.",
-      "Square 5: steady zone.",
-      "Square 6: steady zone.",
-      "Square 7: steady zone.",
-      "Square 8: drifting.",
-      "Square 9: drifting.",
-      "Square 10: SHUTDOWN. The reactor stops and the team loses."
+      {
+       "f": "Square 0: SHUTDOWN. The reactor stops and the team loses.",
+       "img": {
+        "src": "media/cards/L5-nucleus-g1-0-sq0.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Square 1: drifting.",
+       "img": {
+        "src": "media/cards/L5-nucleus-g1-0-sq1.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Square 2: drifting.",
+       "img": {
+        "src": "media/cards/L5-nucleus-g1-0-sq2.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Square 3: steady zone.",
+       "img": {
+        "src": "media/cards/L5-nucleus-g1-0-sq3.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Square 4: steady zone.",
+       "img": {
+        "src": "media/cards/L5-nucleus-g1-0-sq4.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Square 5: steady zone.",
+       "img": {
+        "src": "media/cards/L5-nucleus-g1-0-sq5.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Square 6: steady zone.",
+       "img": {
+        "src": "media/cards/L5-nucleus-g1-0-sq6.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Square 7: steady zone.",
+       "img": {
+        "src": "media/cards/L5-nucleus-g1-0-sq7.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Square 8: drifting.",
+       "img": {
+        "src": "media/cards/L5-nucleus-g1-0-sq8.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Square 9: drifting.",
+       "img": {
+        "src": "media/cards/L5-nucleus-g1-0-sq9.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Square 10: SHUTDOWN. The reactor stops and the team loses.",
+       "img": {
+        "src": "media/cards/L5-nucleus-g1-0-sq10.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     },
     {
      "kind": "cards",
      "title": "20 event cards",
      "items": [
-      "Power jumps up by 2.",
-      "Power jumps up by 2.",
-      "Power rises by 1.",
-      "Power rises by 1.",
-      "Power rises by 1.",
-      "Power stays as it is.",
-      "Power stays as it is.",
-      "Power falls by 1.",
-      "Power falls by 1.",
-      "Power falls by 1.",
-      "Power drops by 2.",
-      "Power drops by 2.",
-      "LATE: power will rise by 2 at the start of the next turn.",
-      "LATE: power will rise by 2 at the start of the next turn.",
-      "LATE: power will rise by 1 at the start of the next turn.",
-      "LATE: power will rise by 1 at the start of the next turn.",
-      "LATE: power will fall by 1 at the start of the next turn.",
-      "LATE: power will fall by 1 at the start of the next turn.",
-      "LATE: power will fall by 2 at the start of the next turn.",
-      "LATE: power will fall by 2 at the start of the next turn."
+      {
+       "f": "Power jumps up by 2.",
+       "img": {
+        "src": "media/cards/L5-nucleus-g1-1-ev_up2.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Power jumps up by 2.",
+       "img": {
+        "src": "media/cards/L5-nucleus-g1-1-ev_up2.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Power rises by 1.",
+       "img": {
+        "src": "media/cards/L5-nucleus-g1-1-ev_up1.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Power rises by 1.",
+       "img": {
+        "src": "media/cards/L5-nucleus-g1-1-ev_up1.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Power rises by 1.",
+       "img": {
+        "src": "media/cards/L5-nucleus-g1-1-ev_up1.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Power stays as it is.",
+       "img": {
+        "src": "media/cards/L5-nucleus-g1-1-ev_same.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Power stays as it is.",
+       "img": {
+        "src": "media/cards/L5-nucleus-g1-1-ev_same.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Power falls by 1.",
+       "img": {
+        "src": "media/cards/L5-nucleus-g1-1-ev_dn1.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Power falls by 1.",
+       "img": {
+        "src": "media/cards/L5-nucleus-g1-1-ev_dn1.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Power falls by 1.",
+       "img": {
+        "src": "media/cards/L5-nucleus-g1-1-ev_dn1.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Power drops by 2.",
+       "img": {
+        "src": "media/cards/L5-nucleus-g1-1-ev_dn2.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Power drops by 2.",
+       "img": {
+        "src": "media/cards/L5-nucleus-g1-1-ev_dn2.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "LATE: power will rise by 2 at the start of the next turn.",
+       "img": {
+        "src": "media/cards/L5-nucleus-g1-1-lt_up2.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "LATE: power will rise by 2 at the start of the next turn.",
+       "img": {
+        "src": "media/cards/L5-nucleus-g1-1-lt_up2.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "LATE: power will rise by 1 at the start of the next turn.",
+       "img": {
+        "src": "media/cards/L5-nucleus-g1-1-lt_up1.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "LATE: power will rise by 1 at the start of the next turn.",
+       "img": {
+        "src": "media/cards/L5-nucleus-g1-1-lt_up1.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "LATE: power will fall by 1 at the start of the next turn.",
+       "img": {
+        "src": "media/cards/L5-nucleus-g1-1-lt_dn1.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "LATE: power will fall by 1 at the start of the next turn.",
+       "img": {
+        "src": "media/cards/L5-nucleus-g1-1-lt_dn1.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "LATE: power will fall by 2 at the start of the next turn.",
+       "img": {
+        "src": "media/cards/L5-nucleus-g1-1-lt_dn2.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "LATE: power will fall by 2 at the start of the next turn.",
+       "img": {
+        "src": "media/cards/L5-nucleus-g1-1-lt_dn2.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     },
     {
      "kind": "cards",
      "title": "24 rod cards",
      "items": [
-      "Push the rods in a lot: take 2 off the power.",
-      "Push the rods in a lot: take 2 off the power.",
-      "Push the rods in a lot: take 2 off the power.",
-      "Push the rods in a little: take 1 off the power.",
-      "Push the rods in a little: take 1 off the power.",
-      "Push the rods in a little: take 1 off the power.",
-      "Push the rods in a little: take 1 off the power.",
-      "Push the rods in a little: take 1 off the power.",
-      "Push the rods in a little: take 1 off the power.",
-      "Hold the rods: no change.",
-      "Hold the rods: no change.",
-      "Hold the rods: no change.",
-      "Hold the rods: no change.",
-      "Hold the rods: no change.",
-      "Hold the rods: no change.",
-      "Pull the rods out a little: add 1 to the power.",
-      "Pull the rods out a little: add 1 to the power.",
-      "Pull the rods out a little: add 1 to the power.",
-      "Pull the rods out a little: add 1 to the power.",
-      "Pull the rods out a little: add 1 to the power.",
-      "Pull the rods out a little: add 1 to the power.",
-      "Pull the rods out a lot: add 2 to the power.",
-      "Pull the rods out a lot: add 2 to the power.",
-      "Pull the rods out a lot: add 2 to the power."
+      {
+       "f": "Push the rods in a lot: take 2 off the power.",
+       "img": {
+        "src": "media/cards/L5-nucleus-g1-2-rod_in2.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Push the rods in a lot: take 2 off the power.",
+       "img": {
+        "src": "media/cards/L5-nucleus-g1-2-rod_in2.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Push the rods in a lot: take 2 off the power.",
+       "img": {
+        "src": "media/cards/L5-nucleus-g1-2-rod_in2.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Push the rods in a little: take 1 off the power.",
+       "img": {
+        "src": "media/cards/L5-nucleus-g1-2-rod_in1.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Push the rods in a little: take 1 off the power.",
+       "img": {
+        "src": "media/cards/L5-nucleus-g1-2-rod_in1.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Push the rods in a little: take 1 off the power.",
+       "img": {
+        "src": "media/cards/L5-nucleus-g1-2-rod_in1.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Push the rods in a little: take 1 off the power.",
+       "img": {
+        "src": "media/cards/L5-nucleus-g1-2-rod_in1.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Push the rods in a little: take 1 off the power.",
+       "img": {
+        "src": "media/cards/L5-nucleus-g1-2-rod_in1.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Push the rods in a little: take 1 off the power.",
+       "img": {
+        "src": "media/cards/L5-nucleus-g1-2-rod_in1.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Hold the rods: no change.",
+       "img": {
+        "src": "media/cards/L5-nucleus-g1-2-rod_hold.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Hold the rods: no change.",
+       "img": {
+        "src": "media/cards/L5-nucleus-g1-2-rod_hold.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Hold the rods: no change.",
+       "img": {
+        "src": "media/cards/L5-nucleus-g1-2-rod_hold.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Hold the rods: no change.",
+       "img": {
+        "src": "media/cards/L5-nucleus-g1-2-rod_hold.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Hold the rods: no change.",
+       "img": {
+        "src": "media/cards/L5-nucleus-g1-2-rod_hold.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Hold the rods: no change.",
+       "img": {
+        "src": "media/cards/L5-nucleus-g1-2-rod_hold.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Pull the rods out a little: add 1 to the power.",
+       "img": {
+        "src": "media/cards/L5-nucleus-g1-2-rod_out1.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Pull the rods out a little: add 1 to the power.",
+       "img": {
+        "src": "media/cards/L5-nucleus-g1-2-rod_out1.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Pull the rods out a little: add 1 to the power.",
+       "img": {
+        "src": "media/cards/L5-nucleus-g1-2-rod_out1.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Pull the rods out a little: add 1 to the power.",
+       "img": {
+        "src": "media/cards/L5-nucleus-g1-2-rod_out1.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Pull the rods out a little: add 1 to the power.",
+       "img": {
+        "src": "media/cards/L5-nucleus-g1-2-rod_out1.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Pull the rods out a little: add 1 to the power.",
+       "img": {
+        "src": "media/cards/L5-nucleus-g1-2-rod_out1.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Pull the rods out a lot: add 2 to the power.",
+       "img": {
+        "src": "media/cards/L5-nucleus-g1-2-rod_out2.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Pull the rods out a lot: add 2 to the power.",
+       "img": {
+        "src": "media/cards/L5-nucleus-g1-2-rod_out2.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Pull the rods out a lot: add 2 to the power.",
+       "img": {
+        "src": "media/cards/L5-nucleus-g1-2-rod_out2.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     }
    ],

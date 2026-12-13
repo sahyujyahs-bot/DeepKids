@@ -47,3 +47,11 @@ setup.a2.0 | A map of India with twelve dots spread from Kerala to Assam to Punj
 setup.a2.1 | A child holding a pencil above a map of India and drawing a line to the dots in the south | warm flat illustration, notebook look, cream paper, no text
 spot.0 | A stamp showing a face and a flag | warm flat illustration, notebook look, cream paper, no text
 spot.5 | A statue in a park with a plaque | warm flat illustration, notebook look, cream paper, no text
+card.g1.0.5 | Rani Velu Nachiyar wins back her kingdom of Sivaganga | warm flat illustration, notebook look, cream paper, no text
+card.g1.0.6 | Tipu Sultan dies defending his capital Srirangapatna | warm flat illustration, notebook look, cream paper, no text
+card.g1.0.8 | Rani Chennamma of Kittur fights the Company | warm flat illustration, notebook look, cream paper, no text
+card.g1.0.15 | Soldiers fire on a crowd at Jallianwala Bagh in Amritsar | warm flat illustration, notebook look, cream paper, no text
+card.g1.0.17 | At Chauri Chaura a crowd burns a police station, and Gandhi stops the movement | warm flat illustration, notebook look, cream paper, no text
+card.g1.0.19 | Bhagat Singh, Rajguru and Sukhdev are hanged | warm flat illustration, notebook look, cream paper, no text
+card.g1.0.20 | The Quit India movement | warm flat illustration, notebook look, cream paper, no text
+card.g1.0.22 | Independence and Partition, 15 August | warm flat illustration, notebook look, cream paper, no text

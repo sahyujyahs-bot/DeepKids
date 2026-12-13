@@ -1549,36 +1549,180 @@
      "kind": "cards",
      "title": "12 case cards",
      "items": [
-      "Ammonia. Good: makes the fertiliser that feeds crops. Harm: it can be turned into explosives.",
-      "Ammonium nitrate. Good: a fertiliser that gives crops nitrogen. Harm: it can be part of an explosive, and a large store can be dangerous.",
-      "Chlorine. Good: makes drinking water safe from germs. Harm: it was used as a weapon in the First World War.",
-      "Antibiotics. Good: they cure infections that once killed. Harm: overuse lets germs that resist them spread.",
-      "Pesticides. Good: they protect crops from insects and weeds. Harm: they can poison bees, birds and people if misused.",
-      "Plastic packaging. Good: it keeps food clean and safe for longer. Harm: it lasts for ages and fills rivers and seas.",
-      "Methanol. Good: a fuel and a solvent in factories. Harm: it is poisonous if drunk, even in small amounts.",
-      "Leaded petrol. Good: it made engines run more smoothly. Harm: the lead in the air harmed children's growing brains.",
-      "Old refrigerator gases. Good: they kept food and medicines cold. Harm: they thinned the ozone layer.",
-      "Fireworks. Good: they bring joy, and work for many families. Harm: smoke, noise and injuries.",
-      "A strong painkiller from the poppy. Good: it eases pain after an operation. Harm: it can harm people who take it without need.",
-      "Nitrogen fertiliser on fields. Good: more food from each field. Harm: what is not taken up washes into rivers and feeds thick weeds."
+      {
+       "f": "Ammonia. Good: makes the fertiliser that feeds crops. Harm: it can be turned into explosives.",
+       "img": {
+        "src": "media/cards/L5-chemistry-in-industry-g1-0-ammonia.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Ammonium nitrate. Good: a fertiliser that gives crops nitrogen. Harm: it can be part of an explosive, and a large store can be dangerous.",
+       "img": {
+        "src": "media/cards/L5-chemistry-in-industry-g1-0-ammnit.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Chlorine. Good: makes drinking water safe from germs. Harm: it was used as a weapon in the First World War.",
+       "img": {
+        "src": "media/cards/L5-chemistry-in-industry-g1-0-chlorine.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Antibiotics. Good: they cure infections that once killed. Harm: overuse lets germs that resist them spread.",
+       "img": {
+        "src": "media/cards/L5-chemistry-in-industry-g1-0-antibiotics.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Pesticides. Good: they protect crops from insects and weeds. Harm: they can poison bees, birds and people if misused.",
+       "img": {
+        "src": "media/cards/L5-chemistry-in-industry-g1-0-pesticide.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Plastic packaging. Good: it keeps food clean and safe for longer. Harm: it lasts for ages and fills rivers and seas.",
+       "img": {
+        "src": "media/cards/L5-chemistry-in-industry-g1-0-plastic.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Methanol. Good: a fuel and a solvent in factories. Harm: it is poisonous if drunk, even in small amounts.",
+       "img": {
+        "src": "media/cards/L5-chemistry-in-industry-g1-0-methanol.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Leaded petrol. Good: it made engines run more smoothly. Harm: the lead in the air harmed children's growing brains.",
+       "img": {
+        "src": "media/cards/L5-chemistry-in-industry-g1-0-leaded.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Old refrigerator gases. Good: they kept food and medicines cold. Harm: they thinned the ozone layer.",
+       "img": {
+        "src": "media/cards/L5-chemistry-in-industry-g1-0-fridge.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Fireworks. Good: they bring joy, and work for many families. Harm: smoke, noise and injuries.",
+       "img": {
+        "src": "media/cards/L5-chemistry-in-industry-g1-0-fireworks.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A strong painkiller from the poppy. Good: it eases pain after an operation. Harm: it can harm people who take it without need.",
+       "img": {
+        "src": "media/cards/L5-chemistry-in-industry-g1-0-poppy.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Nitrogen fertiliser on fields. Good: more food from each field. Harm: what is not taken up washes into rivers and feeds thick weeds.",
+       "img": {
+        "src": "media/cards/L5-chemistry-in-industry-g1-0-nitrofert.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     },
     {
      "kind": "tokens",
      "title": "12 rule tokens",
      "items": [
-      "Open to all",
-      "Open to all",
-      "Open to all",
-      "Open to all",
-      "Needs a licence",
-      "Needs a licence",
-      "Needs a licence",
-      "Needs a licence",
-      "Not allowed",
-      "Not allowed",
-      "Not allowed",
-      "Not allowed"
+      {
+       "f": "Open to all",
+       "img": {
+        "src": "media/cards/L5-chemistry-in-industry-g1-1-open.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Open to all",
+       "img": {
+        "src": "media/cards/L5-chemistry-in-industry-g1-1-open.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Open to all",
+       "img": {
+        "src": "media/cards/L5-chemistry-in-industry-g1-1-open.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Open to all",
+       "img": {
+        "src": "media/cards/L5-chemistry-in-industry-g1-1-open.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Needs a licence",
+       "img": {
+        "src": "media/cards/L5-chemistry-in-industry-g1-1-licence.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Needs a licence",
+       "img": {
+        "src": "media/cards/L5-chemistry-in-industry-g1-1-licence.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Needs a licence",
+       "img": {
+        "src": "media/cards/L5-chemistry-in-industry-g1-1-licence.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Needs a licence",
+       "img": {
+        "src": "media/cards/L5-chemistry-in-industry-g1-1-licence.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Not allowed",
+       "img": {
+        "src": "media/cards/L5-chemistry-in-industry-g1-1-banned.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Not allowed",
+       "img": {
+        "src": "media/cards/L5-chemistry-in-industry-g1-1-banned.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Not allowed",
+       "img": {
+        "src": "media/cards/L5-chemistry-in-industry-g1-1-banned.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Not allowed",
+       "img": {
+        "src": "media/cards/L5-chemistry-in-industry-g1-1-banned.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     }
    ],

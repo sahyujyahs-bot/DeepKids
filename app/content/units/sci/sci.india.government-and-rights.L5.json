@@ -1672,15 +1672,69 @@
      "kind": "cards",
      "title": "9 body cards",
      "items": [
-      "Gram sabha",
-      "Gram panchayat",
-      "Panchayat samiti",
-      "Zila parishad",
-      "Municipal body",
-      "State legislature",
-      "Lok Sabha",
-      "Rajya Sabha",
-      "Courts"
+      {
+       "f": "Gram sabha",
+       "img": {
+        "src": "media/cards/L5-government-and-rights-g1-0-b0.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Gram panchayat",
+       "img": {
+        "src": "media/cards/L5-government-and-rights-g1-0-b1.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Panchayat samiti",
+       "img": {
+        "src": "media/cards/L5-government-and-rights-g1-0-b2.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Zila parishad",
+       "img": {
+        "src": "media/cards/L5-government-and-rights-g1-0-b3.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Municipal body",
+       "img": {
+        "src": "media/cards/L5-government-and-rights-g1-0-b4.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "State legislature",
+       "img": {
+        "src": "media/cards/L5-government-and-rights-g1-0-b5.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Lok Sabha",
+       "img": {
+        "src": "media/cards/L5-government-and-rights-g1-0-b6.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Rajya Sabha",
+       "img": {
+        "src": "media/cards/L5-government-and-rights-g1-0-b7.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Courts",
+       "img": {
+        "src": "media/cards/L5-government-and-rights-g1-0-b8.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     },
     {
@@ -1689,99 +1743,195 @@
      "items": [
       {
        "f": "Approve the plan of works for the village for the coming year",
-       "b": "Answer: Gram sabha."
+       "b": "Answer: Gram sabha.",
+       "img": {
+        "src": "media/cards/L5-government-and-rights-g1-1-t0.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Check the list of families chosen for housing or job schemes",
-       "b": "Answer: Gram sabha."
+       "b": "Answer: Gram sabha.",
+       "img": {
+        "src": "media/cards/L5-government-and-rights-g1-1-t1.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Hear how the village panchayat spent its money",
-       "b": "Answer: Gram sabha."
+       "b": "Answer: Gram sabha.",
+       "img": {
+        "src": "media/cards/L5-government-and-rights-g1-1-t2.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mend the drains and streetlights of one village",
-       "b": "Answer: Gram panchayat."
+       "b": "Answer: Gram panchayat.",
+       "img": {
+        "src": "media/cards/L5-government-and-rights-g1-1-t3.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Keep the village's local records and see to its drinking water",
-       "b": "Answer: Gram panchayat."
+       "b": "Answer: Gram panchayat.",
+       "img": {
+        "src": "media/cards/L5-government-and-rights-g1-1-t4.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Link a block of many villages for schools, health centres and farm support",
-       "b": "Answer: Panchayat samiti."
+       "b": "Answer: Panchayat samiti.",
+       "img": {
+        "src": "media/cards/L5-government-and-rights-g1-1-t5.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Run a plan for the farm support of the villages of one block",
-       "b": "Answer: Panchayat samiti."
+       "b": "Answer: Panchayat samiti.",
+       "img": {
+        "src": "media/cards/L5-government-and-rights-g1-1-t6.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Make a plan for a whole district's rural works",
-       "b": "Answer: Zila parishad."
+       "b": "Answer: Zila parishad.",
+       "img": {
+        "src": "media/cards/L5-government-and-rights-g1-1-t7.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Plan for the villages of a district together",
-       "b": "Answer: Zila parishad."
+       "b": "Answer: Zila parishad.",
+       "img": {
+        "src": "media/cards/L5-government-and-rights-g1-1-t8.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Clear waste and supply water in a big city",
-       "b": "Answer: Municipal body."
+       "b": "Answer: Municipal body.",
+       "img": {
+        "src": "media/cards/L5-government-and-rights-g1-1-t9.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Light the streets of a middle-sized town",
-       "b": "Answer: Municipal body."
+       "b": "Answer: Municipal body.",
+       "img": {
+        "src": "media/cards/L5-government-and-rights-g1-1-t10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Record births and deaths of a town",
-       "b": "Answer: Municipal body."
+       "b": "Answer: Municipal body.",
+       "img": {
+        "src": "media/cards/L5-government-and-rights-g1-1-t11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Make laws about schools, hospitals, police and farming for one state",
-       "b": "Answer: State legislature."
+       "b": "Answer: State legislature.",
+       "img": {
+        "src": "media/cards/L5-government-and-rights-g1-1-t12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Choose the head of the state government by the support of its members",
-       "b": "Answer: State legislature."
+       "b": "Answer: State legislature.",
+       "img": {
+        "src": "media/cards/L5-government-and-rights-g1-1-t13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Choose the Prime Minister by the support of more than half the members",
-       "b": "Answer: Lok Sabha."
+       "b": "Answer: Lok Sabha.",
+       "img": {
+        "src": "media/cards/L5-government-and-rights-g1-1-t14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Start a law about taxes and spending",
-       "b": "Answer: Lok Sabha."
+       "b": "Answer: Lok Sabha.",
+       "img": {
+        "src": "media/cards/L5-government-and-rights-g1-1-t15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Be elected directly by the voters of one constituency",
-       "b": "Answer: Lok Sabha."
+       "b": "Answer: Lok Sabha.",
+       "img": {
+        "src": "media/cards/L5-government-and-rights-g1-1-t16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Speak for the states in Parliament",
-       "b": "Answer: Rajya Sabha."
+       "b": "Answer: Rajya Sabha.",
+       "img": {
+        "src": "media/cards/L5-government-and-rights-g1-1-t17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Never be dissolved, with a third of its members retiring every two years",
-       "b": "Answer: Rajya Sabha."
+       "b": "Answer: Rajya Sabha.",
+       "img": {
+        "src": "media/cards/L5-government-and-rights-g1-1-t18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Delay a law about money, but not stop it",
-       "b": "Answer: Rajya Sabha."
+       "b": "Answer: Rajya Sabha.",
+       "img": {
+        "src": "media/cards/L5-government-and-rights-g1-1-t19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Strike down a law that breaks the Constitution",
-       "b": "Answer: Courts."
+       "b": "Answer: Courts.",
+       "img": {
+        "src": "media/cards/L5-government-and-rights-g1-1-t20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Hear a person whose Fundamental Right has been broken",
-       "b": "Answer: Courts."
+       "b": "Answer: Courts.",
+       "img": {
+        "src": "media/cards/L5-government-and-rights-g1-1-t21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Decide a case between a citizen and the government",
-       "b": "Answer: Courts."
+       "b": "Answer: Courts.",
+       "img": {
+        "src": "media/cards/L5-government-and-rights-g1-1-t22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Decide whether a person has been jailed without a reason",
-       "b": "Answer: Courts."
+       "b": "Answer: Courts.",
+       "img": {
+        "src": "media/cards/L5-government-and-rights-g1-1-t23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }

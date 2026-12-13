@@ -1909,123 +1909,243 @@
      "items": [
       {
        "f": "Mystery 1, clue 1: I am a light in the night sky.",
-       "b": "Answer: Venus, as the evening star. Read the clues in order."
+       "b": "Answer: Venus, as the evening star. Read the clues in order.",
+       "img": {
+        "src": "media/cards/L5-stargazing-g1-0-m1c1.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mystery 1, clue 2: I shine steadily, with no blinking lights.",
-       "b": "Answer: Venus, as the evening star. Read the clues in order."
+       "b": "Answer: Venus, as the evening star. Read the clues in order.",
+       "img": {
+        "src": "media/cards/L5-stargazing-g1-0-m1c2.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mystery 1, clue 3: I stay in view for hours, not minutes.",
-       "b": "Answer: Venus, as the evening star. Read the clues in order."
+       "b": "Answer: Venus, as the evening star. Read the clues in order.",
+       "img": {
+        "src": "media/cards/L5-stargazing-g1-0-m1c3.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mystery 1, clue 4: I am never seen high in the sky at midnight.",
-       "b": "Answer: Venus, as the evening star. Read the clues in order."
+       "b": "Answer: Venus, as the evening star. Read the clues in order.",
+       "img": {
+        "src": "media/cards/L5-stargazing-g1-0-m1c4.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mystery 1, clue 5: I am brighter than every star, and on some evenings I am low in the west soon after sunset.",
-       "b": "Answer: Venus, as the evening star. Read the clues in order."
+       "b": "Answer: Venus, as the evening star. Read the clues in order.",
+       "img": {
+        "src": "media/cards/L5-stargazing-g1-0-m1c5.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mystery 2, clue 1: I am a light in the night sky.",
-       "b": "Answer: Mars, when it is opposite the Sun. Read the clues in order."
+       "b": "Answer: Mars, when it is opposite the Sun. Read the clues in order.",
+       "img": {
+        "src": "media/cards/L5-stargazing-g1-0-m2c1.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mystery 2, clue 2: I shine steadily, with no blinking lights.",
-       "b": "Answer: Mars, when it is opposite the Sun. Read the clues in order."
+       "b": "Answer: Mars, when it is opposite the Sun. Read the clues in order.",
+       "img": {
+        "src": "media/cards/L5-stargazing-g1-0-m2c2.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mystery 2, clue 3: I stay in view for hours, not minutes.",
-       "b": "Answer: Mars, when it is opposite the Sun. Read the clues in order."
+       "b": "Answer: Mars, when it is opposite the Sun. Read the clues in order.",
+       "img": {
+        "src": "media/cards/L5-stargazing-g1-0-m2c3.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mystery 2, clue 4: I am orange, and I am up all night.",
-       "b": "Answer: Mars, when it is opposite the Sun. Read the clues in order."
+       "b": "Answer: Mars, when it is opposite the Sun. Read the clues in order.",
+       "img": {
+        "src": "media/cards/L5-stargazing-g1-0-m2c4.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mystery 2, clue 5: I am at my brightest about every 26 months, when the Sun, the Earth and I are in a row.",
-       "b": "Answer: Mars, when it is opposite the Sun. Read the clues in order."
+       "b": "Answer: Mars, when it is opposite the Sun. Read the clues in order.",
+       "img": {
+        "src": "media/cards/L5-stargazing-g1-0-m2c5.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mystery 3, clue 1: I am a light in the night sky.",
-       "b": "Answer: Sirius, the brightest star of the night. Read the clues in order."
+       "b": "Answer: Sirius, the brightest star of the night. Read the clues in order.",
+       "img": {
+        "src": "media/cards/L5-stargazing-g1-0-m3c1.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mystery 3, clue 2: I shine steadily, with no blinking lights.",
-       "b": "Answer: Sirius, the brightest star of the night. Read the clues in order."
+       "b": "Answer: Sirius, the brightest star of the night. Read the clues in order.",
+       "img": {
+        "src": "media/cards/L5-stargazing-g1-0-m3c2.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mystery 3, clue 3: I stay in view for hours, not minutes.",
-       "b": "Answer: Sirius, the brightest star of the night. Read the clues in order."
+       "b": "Answer: Sirius, the brightest star of the night. Read the clues in order.",
+       "img": {
+        "src": "media/cards/L5-stargazing-g1-0-m3c3.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mystery 3, clue 4: I twinkle, and I stay in the same place among the other stars.",
-       "b": "Answer: Sirius, the brightest star of the night. Read the clues in order."
+       "b": "Answer: Sirius, the brightest star of the night. Read the clues in order.",
+       "img": {
+        "src": "media/cards/L5-stargazing-g1-0-m3c4.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mystery 3, clue 5: I am the brightest star of the night sky.",
-       "b": "Answer: Sirius, the brightest star of the night. Read the clues in order."
+       "b": "Answer: Sirius, the brightest star of the night. Read the clues in order.",
+       "img": {
+        "src": "media/cards/L5-stargazing-g1-0-m3c5.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mystery 4, clue 1: I am a light in the night sky.",
-       "b": "Answer: A meteor, or shooting star. Read the clues in order."
+       "b": "Answer: A meteor, or shooting star. Read the clues in order.",
+       "img": {
+        "src": "media/cards/L5-stargazing-g1-0-m4c1.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mystery 4, clue 2: I shine without blinking lights.",
-       "b": "Answer: A meteor, or shooting star. Read the clues in order."
+       "b": "Answer: A meteor, or shooting star. Read the clues in order.",
+       "img": {
+        "src": "media/cards/L5-stargazing-g1-0-m4c2.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mystery 4, clue 3: I last about a second or two, not minutes or hours.",
-       "b": "Answer: A meteor, or shooting star. Read the clues in order."
+       "b": "Answer: A meteor, or shooting star. Read the clues in order.",
+       "img": {
+        "src": "media/cards/L5-stargazing-g1-0-m4c3.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mystery 4, clue 4: I begin about 100 kilometres up, and I am a grain of dust or rock.",
-       "b": "Answer: A meteor, or shooting star. Read the clues in order."
+       "b": "Answer: A meteor, or shooting star. Read the clues in order.",
+       "img": {
+        "src": "media/cards/L5-stargazing-g1-0-m4c4.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mystery 4, clue 5: You see more of me after midnight than before.",
-       "b": "Answer: A meteor, or shooting star. Read the clues in order."
+       "b": "Answer: A meteor, or shooting star. Read the clues in order.",
+       "img": {
+        "src": "media/cards/L5-stargazing-g1-0-m4c5.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mystery 5, clue 1: I am a light in the night sky.",
-       "b": "Answer: A satellite, such as the space station. Read the clues in order."
+       "b": "Answer: A satellite, such as the space station. Read the clues in order.",
+       "img": {
+        "src": "media/cards/L5-stargazing-g1-0-m5c1.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mystery 5, clue 2: I shine without blinking lights.",
-       "b": "Answer: A satellite, such as the space station. Read the clues in order."
+       "b": "Answer: A satellite, such as the space station. Read the clues in order.",
+       "img": {
+        "src": "media/cards/L5-stargazing-g1-0-m5c2.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mystery 5, clue 3: I cross the whole sky in a few minutes.",
-       "b": "Answer: A satellite, such as the space station. Read the clues in order."
+       "b": "Answer: A satellite, such as the space station. Read the clues in order.",
+       "img": {
+        "src": "media/cards/L5-stargazing-g1-0-m5c3.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mystery 5, clue 4: I can be as bright as Venus.",
-       "b": "Answer: A satellite, such as the space station. Read the clues in order."
+       "b": "Answer: A satellite, such as the space station. Read the clues in order.",
+       "img": {
+        "src": "media/cards/L5-stargazing-g1-0-m5c4.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mystery 5, clue 5: I fade out in the middle of the sky when I enter the Earth's shadow.",
-       "b": "Answer: A satellite, such as the space station. Read the clues in order."
+       "b": "Answer: A satellite, such as the space station. Read the clues in order.",
+       "img": {
+        "src": "media/cards/L5-stargazing-g1-0-m5c5.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mystery 6, clue 1: I am a light in the night sky.",
-       "b": "Answer: An aircraft. Read the clues in order."
+       "b": "Answer: An aircraft. Read the clues in order.",
+       "img": {
+        "src": "media/cards/L5-stargazing-g1-0-m6c1.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mystery 6, clue 2: I move across the sky in a steady line.",
-       "b": "Answer: An aircraft. Read the clues in order."
+       "b": "Answer: An aircraft. Read the clues in order.",
+       "img": {
+        "src": "media/cards/L5-stargazing-g1-0-m6c2.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mystery 6, clue 3: I take a few minutes to cross the sky.",
-       "b": "Answer: An aircraft. Read the clues in order."
+       "b": "Answer: An aircraft. Read the clues in order.",
+       "img": {
+        "src": "media/cards/L5-stargazing-g1-0-m6c3.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mystery 6, clue 4: I have red and white lights that blink on and off.",
-       "b": "Answer: An aircraft. Read the clues in order."
+       "b": "Answer: An aircraft. Read the clues in order.",
+       "img": {
+        "src": "media/cards/L5-stargazing-g1-0-m6c4.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mystery 6, clue 5: You may hear my engines.",
-       "b": "Answer: An aircraft. Read the clues in order."
+       "b": "Answer: An aircraft. Read the clues in order.",
+       "img": {
+        "src": "media/cards/L5-stargazing-g1-0-m6c5.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -2033,13 +2153,55 @@
      "kind": "score sheet",
      "title": "A score sheet with 6 rounds",
      "items": [
-      "Round 1: reader, guesser, clue number, points",
-      "Round 2: reader, guesser, clue number, points",
-      "Round 3: reader, guesser, clue number, points",
-      "Round 4: reader, guesser, clue number, points",
-      "Round 5: reader, guesser, clue number, points",
-      "Round 6: reader, guesser, clue number, points",
-      "Total points for each player"
+      {
+       "f": "Round 1: reader, guesser, clue number, points",
+       "img": {
+        "src": "media/cards/L5-stargazing-g1-1-round1.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Round 2: reader, guesser, clue number, points",
+       "img": {
+        "src": "media/cards/L5-stargazing-g1-1-round2.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Round 3: reader, guesser, clue number, points",
+       "img": {
+        "src": "media/cards/L5-stargazing-g1-1-round3.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Round 4: reader, guesser, clue number, points",
+       "img": {
+        "src": "media/cards/L5-stargazing-g1-1-round4.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Round 5: reader, guesser, clue number, points",
+       "img": {
+        "src": "media/cards/L5-stargazing-g1-1-round5.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Round 6: reader, guesser, clue number, points",
+       "img": {
+        "src": "media/cards/L5-stargazing-g1-1-round6.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Total points for each player",
+       "img": {
+        "src": "media/cards/L5-stargazing-g1-1-total.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     }
    ],

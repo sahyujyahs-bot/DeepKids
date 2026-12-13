@@ -1352,53 +1352,263 @@
      "kind": "cards",
      "title": "32 event cards",
      "items": [
-      "A cold stream runs in along a filament. Gain 2 gas.",
-      "A cold stream runs in along a filament. Gain 2 gas.",
-      "A cold stream runs in along a filament. Gain 2 gas.",
-      "A cold stream runs in along a filament. Gain 2 gas.",
-      "A cold stream runs in along a filament. Gain 2 gas.",
-      "A cold stream runs in along a filament. Gain 2 gas.",
-      "A small galaxy falls in. Gain 1 gas. Burst: make up to 4 stars this round.",
-      "A small galaxy falls in. Gain 1 gas. Burst: make up to 4 stars this round.",
-      "A small galaxy falls in. Gain 1 gas. Burst: make up to 4 stars this round.",
-      "A small galaxy falls in. Gain 1 gas. Burst: make up to 4 stars this round.",
-      "A big merger. Gain 2 gas. Burst: make up to 4 stars this round.",
-      "A big merger. Gain 2 gas. Burst: make up to 4 stars this round.",
-      "A big merger. Gain 2 gas. Burst: make up to 4 stars this round.",
-      "A quiet year. Gain 1 gas.",
-      "A quiet year. Gain 1 gas.",
-      "A quiet year. Gain 1 gas.",
-      "A quiet year. Gain 1 gas.",
-      "A quiet year. Gain 1 gas.",
-      "A quiet year. Gain 1 gas.",
-      "A quiet year. Gain 1 gas.",
-      "A dark cloud cools. Gain 2 gas.",
-      "A dark cloud cools. Gain 2 gas.",
-      "A dark cloud cools. Gain 2 gas.",
-      "A jet from the black hole heats your gas. You cannot make stars this round.",
-      "A jet from the black hole heats your gas. You cannot make stars this round.",
-      "A jet from the black hole heats your gas. You cannot make stars this round.",
-      "A jet from the black hole heats your gas. You cannot make stars this round.",
-      "A jet from the black hole heats your gas. You cannot make stars this round.",
-      "Hot cluster gas sweeps past. Lose 2 gas, or all you have.",
-      "Hot cluster gas sweeps past. Lose 2 gas, or all you have.",
-      "Hot cluster gas sweeps past. Lose 2 gas, or all you have.",
-      "Hot cluster gas sweeps past. Lose 2 gas, or all you have."
+      {
+       "f": "A cold stream runs in along a filament. Gain 2 gas.",
+       "img": {
+        "src": "media/cards/L5-galaxies-g1-0-stream.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A cold stream runs in along a filament. Gain 2 gas.",
+       "img": {
+        "src": "media/cards/L5-galaxies-g1-0-stream.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A cold stream runs in along a filament. Gain 2 gas.",
+       "img": {
+        "src": "media/cards/L5-galaxies-g1-0-stream.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A cold stream runs in along a filament. Gain 2 gas.",
+       "img": {
+        "src": "media/cards/L5-galaxies-g1-0-stream.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A cold stream runs in along a filament. Gain 2 gas.",
+       "img": {
+        "src": "media/cards/L5-galaxies-g1-0-stream.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A cold stream runs in along a filament. Gain 2 gas.",
+       "img": {
+        "src": "media/cards/L5-galaxies-g1-0-stream.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A small galaxy falls in. Gain 1 gas. Burst: make up to 4 stars this round.",
+       "img": {
+        "src": "media/cards/L5-galaxies-g1-0-small.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A small galaxy falls in. Gain 1 gas. Burst: make up to 4 stars this round.",
+       "img": {
+        "src": "media/cards/L5-galaxies-g1-0-small.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A small galaxy falls in. Gain 1 gas. Burst: make up to 4 stars this round.",
+       "img": {
+        "src": "media/cards/L5-galaxies-g1-0-small.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A small galaxy falls in. Gain 1 gas. Burst: make up to 4 stars this round.",
+       "img": {
+        "src": "media/cards/L5-galaxies-g1-0-small.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A big merger. Gain 2 gas. Burst: make up to 4 stars this round.",
+       "img": {
+        "src": "media/cards/L5-galaxies-g1-0-merger.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A big merger. Gain 2 gas. Burst: make up to 4 stars this round.",
+       "img": {
+        "src": "media/cards/L5-galaxies-g1-0-merger.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A big merger. Gain 2 gas. Burst: make up to 4 stars this round.",
+       "img": {
+        "src": "media/cards/L5-galaxies-g1-0-merger.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A quiet year. Gain 1 gas.",
+       "img": {
+        "src": "media/cards/L5-galaxies-g1-0-quiet.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A quiet year. Gain 1 gas.",
+       "img": {
+        "src": "media/cards/L5-galaxies-g1-0-quiet.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A quiet year. Gain 1 gas.",
+       "img": {
+        "src": "media/cards/L5-galaxies-g1-0-quiet.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A quiet year. Gain 1 gas.",
+       "img": {
+        "src": "media/cards/L5-galaxies-g1-0-quiet.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A quiet year. Gain 1 gas.",
+       "img": {
+        "src": "media/cards/L5-galaxies-g1-0-quiet.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A quiet year. Gain 1 gas.",
+       "img": {
+        "src": "media/cards/L5-galaxies-g1-0-quiet.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A quiet year. Gain 1 gas.",
+       "img": {
+        "src": "media/cards/L5-galaxies-g1-0-quiet.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A dark cloud cools. Gain 2 gas.",
+       "img": {
+        "src": "media/cards/L5-galaxies-g1-0-dark.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A dark cloud cools. Gain 2 gas.",
+       "img": {
+        "src": "media/cards/L5-galaxies-g1-0-dark.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A dark cloud cools. Gain 2 gas.",
+       "img": {
+        "src": "media/cards/L5-galaxies-g1-0-dark.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A jet from the black hole heats your gas. You cannot make stars this round.",
+       "img": {
+        "src": "media/cards/L5-galaxies-g1-0-jet.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A jet from the black hole heats your gas. You cannot make stars this round.",
+       "img": {
+        "src": "media/cards/L5-galaxies-g1-0-jet.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A jet from the black hole heats your gas. You cannot make stars this round.",
+       "img": {
+        "src": "media/cards/L5-galaxies-g1-0-jet.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A jet from the black hole heats your gas. You cannot make stars this round.",
+       "img": {
+        "src": "media/cards/L5-galaxies-g1-0-jet.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A jet from the black hole heats your gas. You cannot make stars this round.",
+       "img": {
+        "src": "media/cards/L5-galaxies-g1-0-jet.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Hot cluster gas sweeps past. Lose 2 gas, or all you have.",
+       "img": {
+        "src": "media/cards/L5-galaxies-g1-0-hot.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Hot cluster gas sweeps past. Lose 2 gas, or all you have.",
+       "img": {
+        "src": "media/cards/L5-galaxies-g1-0-hot.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Hot cluster gas sweeps past. Lose 2 gas, or all you have.",
+       "img": {
+        "src": "media/cards/L5-galaxies-g1-0-hot.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Hot cluster gas sweeps past. Lose 2 gas, or all you have.",
+       "img": {
+        "src": "media/cards/L5-galaxies-g1-0-hot.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     },
     {
      "kind": "mat",
      "title": "Galaxy mat, to draw by hand for each player: a circle on paper, with Gas on the left half and Stars on the right half",
      "items": [
-      "Left half: Gas. Put gas beans here.",
-      "Right half: Stars. Gas that becomes a star goes here and stays for good."
+      {
+       "f": "Left half: Gas. Put gas beans here.",
+       "img": {
+        "src": "media/cards/L5-galaxies-g1-1-gasbeans.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Right half: Stars. Gas that becomes a star goes here and stays for good.",
+       "img": {
+        "src": "media/cards/L5-galaxies-g1-1-starhalf.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     },
     {
      "kind": "score sheet",
      "title": "Score sheet, to copy by hand: one row for each player",
      "items": [
-      "Player name. Stars made. Plus 2 if you made a star in round 7 or round 8. Total."
+      {
+       "f": "Player name. Stars made. Plus 2 if you made a star in round 7 or round 8. Total.",
+       "img": {
+        "src": "media/cards/L5-galaxies-g1-2-score.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     }
    ],

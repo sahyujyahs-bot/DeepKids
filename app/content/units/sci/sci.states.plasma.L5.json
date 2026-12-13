@@ -1553,41 +1553,215 @@
      "kind": "cards",
      "title": "25 event cards",
      "items": [
-      "Kink: the plasma bends. Add 1 to the Leak.",
-      "Kink: the plasma bends. Add 1 to the Leak.",
-      "Kink: the plasma bends. Add 1 to the Leak.",
-      "Kink: the plasma bends. Add 1 to the Leak.",
-      "Kink: the plasma bends. Add 1 to the Leak.",
-      "Kink: the plasma bends. Add 1 to the Leak.",
-      "Kink: the plasma bends. Add 1 to the Leak.",
-      "Bulge: the plasma swells between the magnets. Add 1 to the Leak if the Density dial is 3 or more. If it is lower, nothing happens.",
-      "Bulge: the plasma swells between the magnets. Add 1 to the Leak if the Density dial is 3 or more. If it is lower, nothing happens.",
-      "Bulge: the plasma swells between the magnets. Add 1 to the Leak if the Density dial is 3 or more. If it is lower, nothing happens.",
-      "Bulge: the plasma swells between the magnets. Add 1 to the Leak if the Density dial is 3 or more. If it is lower, nothing happens.",
-      "Bulge: the plasma swells between the magnets. Add 1 to the Leak if the Density dial is 3 or more. If it is lower, nothing happens.",
-      "Drift: the plasma slides sideways. Lower the highest of Heat, Density and Time by 1.",
-      "Drift: the plasma slides sideways. Lower the highest of Heat, Density and Time by 1.",
-      "Drift: the plasma slides sideways. Lower the highest of Heat, Density and Time by 1.",
-      "Drift: the plasma slides sideways. Lower the highest of Heat, Density and Time by 1.",
-      "Drift: the plasma slides sideways. Lower the highest of Heat, Density and Time by 1.",
-      "Wall touch: some plasma meets the wall. Lower the Heat dial by 2.",
-      "Wall touch: some plasma meets the wall. Lower the Heat dial by 2.",
-      "Wall touch: some plasma meets the wall. Lower the Heat dial by 2.",
-      "Calm spell: nothing goes wrong. Raise the lowest of Heat, Density and Time by 1.",
-      "Calm spell: nothing goes wrong. Raise the lowest of Heat, Density and Time by 1.",
-      "Magnet boost: stronger magnets. Lower the Leak by 1.",
-      "Magnet boost: stronger magnets. Lower the Leak by 1.",
-      "Magnet boost: stronger magnets. Lower the Leak by 1."
+      {
+       "f": "Kink: the plasma bends. Add 1 to the Leak.",
+       "img": {
+        "src": "media/cards/L5-plasma-g1-0-kink.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Kink: the plasma bends. Add 1 to the Leak.",
+       "img": {
+        "src": "media/cards/L5-plasma-g1-0-kink.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Kink: the plasma bends. Add 1 to the Leak.",
+       "img": {
+        "src": "media/cards/L5-plasma-g1-0-kink.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Kink: the plasma bends. Add 1 to the Leak.",
+       "img": {
+        "src": "media/cards/L5-plasma-g1-0-kink.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Kink: the plasma bends. Add 1 to the Leak.",
+       "img": {
+        "src": "media/cards/L5-plasma-g1-0-kink.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Kink: the plasma bends. Add 1 to the Leak.",
+       "img": {
+        "src": "media/cards/L5-plasma-g1-0-kink.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Kink: the plasma bends. Add 1 to the Leak.",
+       "img": {
+        "src": "media/cards/L5-plasma-g1-0-kink.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Bulge: the plasma swells between the magnets. Add 1 to the Leak if the Density dial is 3 or more. If it is lower, nothing happens.",
+       "img": {
+        "src": "media/cards/L5-plasma-g1-0-bulge.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Bulge: the plasma swells between the magnets. Add 1 to the Leak if the Density dial is 3 or more. If it is lower, nothing happens.",
+       "img": {
+        "src": "media/cards/L5-plasma-g1-0-bulge.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Bulge: the plasma swells between the magnets. Add 1 to the Leak if the Density dial is 3 or more. If it is lower, nothing happens.",
+       "img": {
+        "src": "media/cards/L5-plasma-g1-0-bulge.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Bulge: the plasma swells between the magnets. Add 1 to the Leak if the Density dial is 3 or more. If it is lower, nothing happens.",
+       "img": {
+        "src": "media/cards/L5-plasma-g1-0-bulge.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Bulge: the plasma swells between the magnets. Add 1 to the Leak if the Density dial is 3 or more. If it is lower, nothing happens.",
+       "img": {
+        "src": "media/cards/L5-plasma-g1-0-bulge.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Drift: the plasma slides sideways. Lower the highest of Heat, Density and Time by 1.",
+       "img": {
+        "src": "media/cards/L5-plasma-g1-0-drift.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Drift: the plasma slides sideways. Lower the highest of Heat, Density and Time by 1.",
+       "img": {
+        "src": "media/cards/L5-plasma-g1-0-drift.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Drift: the plasma slides sideways. Lower the highest of Heat, Density and Time by 1.",
+       "img": {
+        "src": "media/cards/L5-plasma-g1-0-drift.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Drift: the plasma slides sideways. Lower the highest of Heat, Density and Time by 1.",
+       "img": {
+        "src": "media/cards/L5-plasma-g1-0-drift.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Drift: the plasma slides sideways. Lower the highest of Heat, Density and Time by 1.",
+       "img": {
+        "src": "media/cards/L5-plasma-g1-0-drift.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Wall touch: some plasma meets the wall. Lower the Heat dial by 2.",
+       "img": {
+        "src": "media/cards/L5-plasma-g1-0-wall.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Wall touch: some plasma meets the wall. Lower the Heat dial by 2.",
+       "img": {
+        "src": "media/cards/L5-plasma-g1-0-wall.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Wall touch: some plasma meets the wall. Lower the Heat dial by 2.",
+       "img": {
+        "src": "media/cards/L5-plasma-g1-0-wall.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Calm spell: nothing goes wrong. Raise the lowest of Heat, Density and Time by 1.",
+       "img": {
+        "src": "media/cards/L5-plasma-g1-0-calm.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Calm spell: nothing goes wrong. Raise the lowest of Heat, Density and Time by 1.",
+       "img": {
+        "src": "media/cards/L5-plasma-g1-0-calm.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Magnet boost: stronger magnets. Lower the Leak by 1.",
+       "img": {
+        "src": "media/cards/L5-plasma-g1-0-boost.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Magnet boost: stronger magnets. Lower the Leak by 1.",
+       "img": {
+        "src": "media/cards/L5-plasma-g1-0-boost.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Magnet boost: stronger magnets. Lower the Leak by 1.",
+       "img": {
+        "src": "media/cards/L5-plasma-g1-0-boost.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     },
     {
      "kind": "board",
      "title": "The dial sheet, to copy by hand: four rows with the numbers 0 to 6",
      "items": [
-      "Heat: 0 1 2 3 4 5 6. Win when the marker is at 5 or more.",
-      "Density: 0 1 2 3 4 5 6. Win when the marker is at 5 or more.",
-      "Time: 0 1 2 3 4 5 6. Win when the marker is at 5 or more.",
-      "Leak: 0 1 2 3 4 5 6. You lose if the marker reaches 6."
+      {
+       "f": "Heat: 0 1 2 3 4 5 6. Win when the marker is at 5 or more.",
+       "img": {
+        "src": "media/cards/L5-plasma-g1-1-dial-heat.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Density: 0 1 2 3 4 5 6. Win when the marker is at 5 or more.",
+       "img": {
+        "src": "media/cards/L5-plasma-g1-1-dial-den.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Time: 0 1 2 3 4 5 6. Win when the marker is at 5 or more.",
+       "img": {
+        "src": "media/cards/L5-plasma-g1-1-dial-time.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Leak: 0 1 2 3 4 5 6. You lose if the marker reaches 6.",
+       "img": {
+        "src": "media/cards/L5-plasma-g1-1-dial-leak.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     }
    ],

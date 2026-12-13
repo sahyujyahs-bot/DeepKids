@@ -1019,51 +1019,99 @@
      "items": [
       {
        "f": "Mercury's path swings round a little more than Newton's law says. The extra is 43 arcseconds in a century. For fifty years nobody could explain it.",
-       "b": "Fits well: Kuhn, because a problem piled up and was solved by a new picture. Fits partly: Popper, because Newton's law failed a test. People still argue about how the change really happened. People who study science still disagree about which view fits best."
+       "b": "Fits well: Kuhn, because a problem piled up and was solved by a new picture. Fits partly: Popper, because Newton's law failed a test. People still argue about how the change really happened. People who study science still disagree about which view fits best.",
+       "img": {
+        "src": "media/cards/L5-stories-of-discovery-g1-0-c0.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Uranus strays from its path. A mathematician says an unseen planet is pulling it and names the place. A telescope finds Neptune close to that place.",
-       "b": "Fits well: Kuhn, because a puzzle was solved inside the shared picture. Fits partly: Popper, because a risky prediction passed its test. People who study science still disagree about which view fits best."
+       "b": "Fits well: Kuhn, because a puzzle was solved inside the shared picture. Fits partly: Popper, because a risky prediction passed its test. People who study science still disagree about which view fits best.",
+       "img": {
+        "src": "media/cards/L5-stories-of-discovery-g1-0-c1.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Astronomers suppose an unseen planet near the Sun, called Vulcan, to explain Mercury. Several observers report it. Nobody else can ever find it again.",
-       "b": "Fits well: Popper, because a guess failed its test. Fits partly: Kuhn, because the old picture was being patched. People who study science still disagree about which view fits best."
+       "b": "Fits well: Popper, because a guess failed its test. Fits partly: Kuhn, because the old picture was being patched. People who study science still disagree about which view fits best.",
+       "img": {
+        "src": "media/cards/L5-stories-of-discovery-g1-0-c2.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A scientist adjusts Newton's law a very little so that Mercury fits. The adjusted law then fails for the Moon.",
-       "b": "Fits well: Popper, because the patch failed a new test. Fits partly: Kuhn, because patching is what scientists do inside a shared picture. People who study science still disagree about which view fits best."
+       "b": "Fits well: Popper, because the patch failed a new test. Fits partly: Kuhn, because patching is what scientists do inside a shared picture. People who study science still disagree about which view fits best.",
+       "img": {
+        "src": "media/cards/L5-stories-of-discovery-g1-0-c3.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Aristotle's rules about falling and pushing fit everyday life in air, and scholars keep them for about 1,800 years.",
-       "b": "Fits well: Kuhn, because a shared picture was held and patched for a long time. Fits partly: Planck, because the old picture only gave way to new ones slowly. People who study science still disagree about which view fits best."
+       "b": "Fits well: Kuhn, because a shared picture was held and patched for a long time. Fits partly: Planck, because the old picture only gave way to new ones slowly. People who study science still disagree about which view fits best.",
+       "img": {
+        "src": "media/cards/L5-stories-of-discovery-g1-0-c4.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A thinker in Alexandria and thinkers in India object early to Aristotle's rule about motion. The old rule holds for centuries more.",
-       "b": "Fits well: Kuhn, because early objections did not yet pile up enough to swap the picture. Fits partly: Planck, because opponents are seldom convinced. People who study science still disagree about which view fits best."
+       "b": "Fits well: Kuhn, because early objections did not yet pile up enough to swap the picture. Fits partly: Planck, because opponents are seldom convinced. People who study science still disagree about which view fits best.",
+       "img": {
+        "src": "media/cards/L5-stories-of-discovery-g1-0-c5.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A British team photographs stars near the Sun in an eclipse to test a prediction by Einstein. The photographs are few and messy, and later tests confirm the result.",
-       "b": "Fits well: Popper, because it was a risky prediction that could have failed. Fits partly: Kuhn, because a new picture was being tested for its fit. People who study science still disagree about which view fits best."
+       "b": "Fits well: Popper, because it was a risky prediction that could have failed. Fits partly: Kuhn, because a new picture was being tested for its fit. People who study science still disagree about which view fits best.",
+       "img": {
+        "src": "media/cards/L5-stories-of-discovery-g1-0-c6.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A young astronomer shows that a star heavier than a limit cannot end as a white dwarf. A famous astronomer ridicules the result. It is accepted decades later.",
-       "b": "Fits well: Planck, because an old authority resisted and later work won the day. Fits partly: Popper, because later observations tested the limit. People who study science still disagree about which view fits best."
+       "b": "Fits well: Planck, because an old authority resisted and later work won the day. Fits partly: Popper, because later observations tested the limit. People who study science still disagree about which view fits best.",
+       "img": {
+        "src": "media/cards/L5-stories-of-discovery-g1-0-c7.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bright yellow line in the Sun's light is thought to be a new element, helium. Many chemists doubt it for 27 years, until helium is found on Earth.",
-       "b": "Fits well: Popper, because finding helium on Earth was a test that could have failed. Fits partly: Planck, because the doubters were not persuaded until the later find. People who study science still disagree about which view fits best."
+       "b": "Fits well: Popper, because finding helium on Earth was a test that could have failed. Fits partly: Planck, because the doubters were not persuaded until the later find. People who study science still disagree about which view fits best.",
+       "img": {
+        "src": "media/cards/L5-stories-of-discovery-g1-0-c8.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Einstein adds a term to hold the universe still. Telescopes later show that galaxies are moving apart, and he drops the term.",
-       "b": "Fits well: Popper, because evidence went against the idea. Fits partly: Kuhn, because the term was a patch that was dropped. People who study science still disagree about which view fits best."
+       "b": "Fits well: Popper, because evidence went against the idea. Fits partly: Kuhn, because the term was a patch that was dropped. People who study science still disagree about which view fits best.",
+       "img": {
+        "src": "media/cards/L5-stories-of-discovery-g1-0-c9.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Aryabhata says the Earth turns once a day. Indian critics answer him with careful reasons, and most astronomers who follow him reject the idea.",
-       "b": "Fits well: the debate tradition, because the critics stated and answered his case. Fits partly: Kuhn, because the shared picture held. People who study science still disagree about which view fits best."
+       "b": "Fits well: the debate tradition, because the critics stated and answered his case. Fits partly: Kuhn, because the shared picture held. People who study science still disagree about which view fits best.",
+       "img": {
+        "src": "media/cards/L5-stories-of-discovery-g1-0-c10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Galileo imagines two stones of different weights tied together and shows that the old rule gives two opposite answers.",
-       "b": "Fits well: the debate tradition, because it draws out what a claim leads to until it contradicts itself. Fits partly: Popper, because the claim fails a test of reasoning. People who study science still disagree about which view fits best."
+       "b": "Fits well: the debate tradition, because it draws out what a claim leads to until it contradicts itself. Fits partly: Popper, because the claim fails a test of reasoning. People who study science still disagree about which view fits best.",
+       "img": {
+        "src": "media/cards/L5-stories-of-discovery-g1-0-c11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1071,10 +1119,34 @@
      "kind": "cards",
      "title": "4 view cards (print one set for each player)",
      "items": [
-      "Popper: put a bold idea forward and attack it with tests. It lasts only until it fails one.",
-      "Kuhn: scientists work inside a shared picture and patch its problems. When too many pile up, the picture is swapped.",
-      "Planck: opponents are seldom won over. The old generation fades away, and the young grow up with the new idea.",
-      "India's debate tradition: state the rival view at its strongest first. Only then answer it."
+      {
+       "f": "Popper: put a bold idea forward and attack it with tests. It lasts only until it fails one.",
+       "img": {
+        "src": "media/cards/L5-stories-of-discovery-g1-1-v0.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Kuhn: scientists work inside a shared picture and patch its problems. When too many pile up, the picture is swapped.",
+       "img": {
+        "src": "media/cards/L5-stories-of-discovery-g1-1-v1.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Planck: opponents are seldom won over. The old generation fades away, and the young grow up with the new idea.",
+       "img": {
+        "src": "media/cards/L5-stories-of-discovery-g1-1-v2.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "India's debate tradition: state the rival view at its strongest first. Only then answer it.",
+       "img": {
+        "src": "media/cards/L5-stories-of-discovery-g1-1-v3.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     },
     {

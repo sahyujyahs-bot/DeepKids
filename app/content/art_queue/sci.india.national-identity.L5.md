@@ -65,3 +65,11 @@ spot.0 | A shopkeeper holding a note up to a tube light with a faint portrait sh
 spot.3 | A coin with the lion emblem drawn showing three lions. | warm flat illustration, notebook look, cream paper, no text
 spot.4 | A school assembly with children standing in rows facing a flag. | warm flat illustration, notebook look, cream paper, no text
 spot.5 | A market scene with people in several ways of dressing. | warm flat illustration, notebook look, cream paper, no text
+card.g1.0.0 | SYMBOL: The first two-colour flag design shown to Gandhi in 1921, as reported. | warm flat illustration, notebook look, cream paper, no text
+card.g1.0.1 | MAKER: Pingali Venkayya of coastal Andhra, who had studied flags for years. | warm flat illustration, notebook look, cream paper, no text
+card.g1.0.2 | SYMBOL: A flag unfurled at a meeting in Germany in 1907. | warm flat illustration, notebook look, cream paper, no text
+card.g1.0.3 | MAKER: Bhikaji Cama, a Parsi woman living in exile. | warm flat illustration, notebook look, cream paper, no text
+card.g1.0.4 | SYMBOL: The Lion Capital, the pillar top the national emblem is drawn from. | warm flat illustration, notebook look, cream paper, no text
+card.g1.0.7 | MAKER: Chaired by B. R. Ambedkar, born into a Dalit family. | warm flat illustration, notebook look, cream paper, no text
+card.g1.0.10 | SYMBOL: The only Dalit woman in the Constituent Assembly. | warm flat illustration, notebook look, cream paper, no text
+card.g1.0.11 | MAKER: Dakshayani Velayudhan of Kochi. | warm flat illustration, notebook look, cream paper, no text

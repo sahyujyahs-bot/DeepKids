@@ -1498,56 +1498,320 @@
      "kind": "cards",
      "title": "40 ingredient cards",
      "items": [
-      "H₂: 3 molecules",
-      "H₂: 4 molecules",
-      "H₂: 5 molecules",
-      "H₂: 6 molecules",
-      "H₂: 7 molecules",
-      "H₂: 8 molecules",
-      "H₂: 9 molecules",
-      "H₂: 10 molecules",
-      "H₂: 4 molecules",
-      "H₂: 6 molecules",
-      "O₂: 2 molecules",
-      "O₂: 3 molecules",
-      "O₂: 4 molecules",
-      "O₂: 5 molecules",
-      "O₂: 6 molecules",
-      "O₂: 7 molecules",
-      "O₂: 8 molecules",
-      "O₂: 9 molecules",
-      "O₂: 3 molecules",
-      "O₂: 4 molecules",
-      "O₂: 6 molecules",
-      "O₂: 10 molecules",
-      "CH₄: 2 molecules",
-      "CH₄: 3 molecules",
-      "CH₄: 4 molecules",
-      "CH₄: 5 molecules",
-      "CH₄: 3 molecules",
-      "CH₄: 4 molecules",
-      "N₂: 2 molecules",
-      "N₂: 3 molecules",
-      "N₂: 4 molecules",
-      "N₂: 5 molecules",
-      "N₂: 3 molecules",
-      "N₂: 2 molecules",
-      "Fe: 4 atoms",
-      "Fe: 6 atoms",
-      "Fe: 8 atoms",
-      "Fe: 9 atoms",
-      "Fe: 12 atoms",
-      "Fe: 6 atoms"
+      {
+       "f": "H₂: 3 molecules",
+       "img": {
+        "src": "media/cards/L5-counting-atoms-g1-0-h2-3.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "H₂: 4 molecules",
+       "img": {
+        "src": "media/cards/L5-counting-atoms-g1-0-h2-4.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "H₂: 5 molecules",
+       "img": {
+        "src": "media/cards/L5-counting-atoms-g1-0-h2-5.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "H₂: 6 molecules",
+       "img": {
+        "src": "media/cards/L5-counting-atoms-g1-0-h2-6.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "H₂: 7 molecules",
+       "img": {
+        "src": "media/cards/L5-counting-atoms-g1-0-h2-7.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "H₂: 8 molecules",
+       "img": {
+        "src": "media/cards/L5-counting-atoms-g1-0-h2-8.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "H₂: 9 molecules",
+       "img": {
+        "src": "media/cards/L5-counting-atoms-g1-0-h2-9.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "H₂: 10 molecules",
+       "img": {
+        "src": "media/cards/L5-counting-atoms-g1-0-h2-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "H₂: 4 molecules",
+       "img": {
+        "src": "media/cards/L5-counting-atoms-g1-0-h2-4.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "H₂: 6 molecules",
+       "img": {
+        "src": "media/cards/L5-counting-atoms-g1-0-h2-6.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "O₂: 2 molecules",
+       "img": {
+        "src": "media/cards/L5-counting-atoms-g1-0-o2-2.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "O₂: 3 molecules",
+       "img": {
+        "src": "media/cards/L5-counting-atoms-g1-0-o2-3.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "O₂: 4 molecules",
+       "img": {
+        "src": "media/cards/L5-counting-atoms-g1-0-o2-4.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "O₂: 5 molecules",
+       "img": {
+        "src": "media/cards/L5-counting-atoms-g1-0-o2-5.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "O₂: 6 molecules",
+       "img": {
+        "src": "media/cards/L5-counting-atoms-g1-0-o2-6.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "O₂: 7 molecules",
+       "img": {
+        "src": "media/cards/L5-counting-atoms-g1-0-o2-7.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "O₂: 8 molecules",
+       "img": {
+        "src": "media/cards/L5-counting-atoms-g1-0-o2-8.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "O₂: 9 molecules",
+       "img": {
+        "src": "media/cards/L5-counting-atoms-g1-0-o2-9.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "O₂: 3 molecules",
+       "img": {
+        "src": "media/cards/L5-counting-atoms-g1-0-o2-3.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "O₂: 4 molecules",
+       "img": {
+        "src": "media/cards/L5-counting-atoms-g1-0-o2-4.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "O₂: 6 molecules",
+       "img": {
+        "src": "media/cards/L5-counting-atoms-g1-0-o2-6.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "O₂: 10 molecules",
+       "img": {
+        "src": "media/cards/L5-counting-atoms-g1-0-o2-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "CH₄: 2 molecules",
+       "img": {
+        "src": "media/cards/L5-counting-atoms-g1-0-ch4-2.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "CH₄: 3 molecules",
+       "img": {
+        "src": "media/cards/L5-counting-atoms-g1-0-ch4-3.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "CH₄: 4 molecules",
+       "img": {
+        "src": "media/cards/L5-counting-atoms-g1-0-ch4-4.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "CH₄: 5 molecules",
+       "img": {
+        "src": "media/cards/L5-counting-atoms-g1-0-ch4-5.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "CH₄: 3 molecules",
+       "img": {
+        "src": "media/cards/L5-counting-atoms-g1-0-ch4-3.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "CH₄: 4 molecules",
+       "img": {
+        "src": "media/cards/L5-counting-atoms-g1-0-ch4-4.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "N₂: 2 molecules",
+       "img": {
+        "src": "media/cards/L5-counting-atoms-g1-0-n2-2.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "N₂: 3 molecules",
+       "img": {
+        "src": "media/cards/L5-counting-atoms-g1-0-n2-3.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "N₂: 4 molecules",
+       "img": {
+        "src": "media/cards/L5-counting-atoms-g1-0-n2-4.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "N₂: 5 molecules",
+       "img": {
+        "src": "media/cards/L5-counting-atoms-g1-0-n2-5.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "N₂: 3 molecules",
+       "img": {
+        "src": "media/cards/L5-counting-atoms-g1-0-n2-3.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "N₂: 2 molecules",
+       "img": {
+        "src": "media/cards/L5-counting-atoms-g1-0-n2-2.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Fe: 4 atoms",
+       "img": {
+        "src": "media/cards/L5-counting-atoms-g1-0-fe-4.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Fe: 6 atoms",
+       "img": {
+        "src": "media/cards/L5-counting-atoms-g1-0-fe-6.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Fe: 8 atoms",
+       "img": {
+        "src": "media/cards/L5-counting-atoms-g1-0-fe-8.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Fe: 9 atoms",
+       "img": {
+        "src": "media/cards/L5-counting-atoms-g1-0-fe-9.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Fe: 12 atoms",
+       "img": {
+        "src": "media/cards/L5-counting-atoms-g1-0-fe-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Fe: 6 atoms",
+       "img": {
+        "src": "media/cards/L5-counting-atoms-g1-0-fe-6.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     },
     {
      "kind": "cards",
      "title": "4 recipe cards",
      "items": [
-      "Recipe 1: 2H₂ + 1O₂ → 2H₂O. One batch uses 2 H₂ and 1 O₂, and makes 2 water molecules.",
-      "Recipe 2: 1CH₄ + 2O₂ → 1CO₂ + 2H₂O. One batch uses 1 CH₄ and 2 O₂, and makes 3 molecules.",
-      "Recipe 3: 1N₂ + 3H₂ → 2NH₃. One batch uses 1 N₂ and 3 H₂, and makes 2 ammonia molecules.",
-      "Recipe 4: 4Fe + 3O₂ → 2Fe₂O₃. One batch uses 4 Fe atoms and 3 O₂, and makes 2 units of iron oxide."
+      {
+       "f": "Recipe 1: 2H₂ + 1O₂ → 2H₂O. One batch uses 2 H₂ and 1 O₂, and makes 2 water molecules.",
+       "img": {
+        "src": "media/cards/L5-counting-atoms-g1-1-recipe1.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Recipe 2: 1CH₄ + 2O₂ → 1CO₂ + 2H₂O. One batch uses 1 CH₄ and 2 O₂, and makes 3 molecules.",
+       "img": {
+        "src": "media/cards/L5-counting-atoms-g1-1-recipe2.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Recipe 3: 1N₂ + 3H₂ → 2NH₃. One batch uses 1 N₂ and 3 H₂, and makes 2 ammonia molecules.",
+       "img": {
+        "src": "media/cards/L5-counting-atoms-g1-1-recipe3.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Recipe 4: 4Fe + 3O₂ → 2Fe₂O₃. One batch uses 4 Fe atoms and 3 O₂, and makes 2 units of iron oxide.",
+       "img": {
+        "src": "media/cards/L5-counting-atoms-g1-1-recipe4.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     }
    ],

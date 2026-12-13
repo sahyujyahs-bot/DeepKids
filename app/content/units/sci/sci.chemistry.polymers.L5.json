@@ -1538,68 +1538,404 @@
      "kind": "cards",
      "title": "48 monomer cards",
      "items": [
-      "Monomer R (red)",
-      "Monomer R (red)",
-      "Monomer R (red)",
-      "Monomer R (red)",
-      "Monomer R (red)",
-      "Monomer R (red)",
-      "Monomer R (red)",
-      "Monomer R (red)",
-      "Monomer R (red)",
-      "Monomer R (red)",
-      "Monomer R (red)",
-      "Monomer R (red)",
-      "Monomer G (green)",
-      "Monomer G (green)",
-      "Monomer G (green)",
-      "Monomer G (green)",
-      "Monomer G (green)",
-      "Monomer G (green)",
-      "Monomer G (green)",
-      "Monomer G (green)",
-      "Monomer G (green)",
-      "Monomer G (green)",
-      "Monomer G (green)",
-      "Monomer G (green)",
-      "Monomer B (blue)",
-      "Monomer B (blue)",
-      "Monomer B (blue)",
-      "Monomer B (blue)",
-      "Monomer B (blue)",
-      "Monomer B (blue)",
-      "Monomer B (blue)",
-      "Monomer B (blue)",
-      "Monomer B (blue)",
-      "Monomer B (blue)",
-      "Monomer B (blue)",
-      "Monomer B (blue)",
-      "Monomer Y (yellow)",
-      "Monomer Y (yellow)",
-      "Monomer Y (yellow)",
-      "Monomer Y (yellow)",
-      "Monomer Y (yellow)",
-      "Monomer Y (yellow)",
-      "Monomer Y (yellow)",
-      "Monomer Y (yellow)",
-      "Monomer Y (yellow)",
-      "Monomer Y (yellow)",
-      "Monomer Y (yellow)",
-      "Monomer Y (yellow)"
+      {
+       "f": "Monomer R (red)",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-0-mR.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Monomer R (red)",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-0-mR.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Monomer R (red)",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-0-mR.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Monomer R (red)",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-0-mR.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Monomer R (red)",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-0-mR.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Monomer R (red)",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-0-mR.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Monomer R (red)",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-0-mR.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Monomer R (red)",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-0-mR.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Monomer R (red)",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-0-mR.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Monomer R (red)",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-0-mR.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Monomer R (red)",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-0-mR.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Monomer R (red)",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-0-mR.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Monomer G (green)",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-0-mG.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Monomer G (green)",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-0-mG.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Monomer G (green)",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-0-mG.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Monomer G (green)",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-0-mG.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Monomer G (green)",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-0-mG.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Monomer G (green)",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-0-mG.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Monomer G (green)",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-0-mG.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Monomer G (green)",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-0-mG.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Monomer G (green)",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-0-mG.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Monomer G (green)",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-0-mG.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Monomer G (green)",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-0-mG.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Monomer G (green)",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-0-mG.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Monomer B (blue)",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-0-mB.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Monomer B (blue)",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-0-mB.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Monomer B (blue)",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-0-mB.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Monomer B (blue)",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-0-mB.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Monomer B (blue)",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-0-mB.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Monomer B (blue)",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-0-mB.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Monomer B (blue)",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-0-mB.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Monomer B (blue)",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-0-mB.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Monomer B (blue)",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-0-mB.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Monomer B (blue)",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-0-mB.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Monomer B (blue)",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-0-mB.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Monomer B (blue)",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-0-mB.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Monomer Y (yellow)",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-0-mY.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Monomer Y (yellow)",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-0-mY.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Monomer Y (yellow)",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-0-mY.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Monomer Y (yellow)",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-0-mY.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Monomer Y (yellow)",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-0-mY.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Monomer Y (yellow)",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-0-mY.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Monomer Y (yellow)",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-0-mY.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Monomer Y (yellow)",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-0-mY.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Monomer Y (yellow)",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-0-mY.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Monomer Y (yellow)",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-0-mY.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Monomer Y (yellow)",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-0-mY.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Monomer Y (yellow)",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-0-mY.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     },
     {
      "kind": "cards",
      "title": "8 target cards",
      "items": [
-      "Target 1: R G G B Y",
-      "Target 2: B Y Y R G",
-      "Target 3: G B R R Y",
-      "Target 4: Y G B Y R",
-      "Target 5: R Y B B G",
-      "Target 6: G R Y G B",
-      "Target 7: B R G Y Y",
-      "Target 8: Y R B G G"
+      {
+       "f": "Target 1: R G G B Y",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-1-t1.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Target 2: B Y Y R G",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-1-t2.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Target 3: G B R R Y",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-1-t3.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Target 4: Y G B Y R",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-1-t4.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Target 5: R Y B B G",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-1-t5.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Target 6: G R Y G B",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-1-t6.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Target 7: B R G Y Y",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-1-t7.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Target 8: Y R B G G",
+       "img": {
+        "src": "media/cards/L5-polymers-g1-1-t8.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     }
    ],

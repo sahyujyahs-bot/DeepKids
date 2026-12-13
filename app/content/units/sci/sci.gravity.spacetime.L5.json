@@ -1730,22 +1730,118 @@
      "kind": "cards",
      "title": "16 claim and test cards",
      "items": [
-      "Light bends near a heavy mass.",
-      "Starlight is photographed beside the Sun during a total eclipse.",
-      "Clocks tick faster higher up.",
-      "Two very exact atomic clocks, one raised a small step, are compared.",
-      "A spinning mass drags spacetime round with it.",
-      "Satellites and spinning balls are tracked in orbit round the Earth.",
-      "Moving heavy things send out ripples in spacetime.",
-      "Laser light in two long arms is timed as a ripple passes.",
-      "All materials fall at the same rate in a vacuum.",
-      "A satellite compares two different metals falling round the Earth.",
-      "Newton's law misses a small turn in an orbit.",
-      "The oval of Mercury is measured and found to turn a little more than expected.",
-      "A heavy mass can act as a lens for far light.",
-      "Arcs and rings of light are found round galaxies and clusters.",
-      "Radio signals passing near a heavy mass take longer.",
-      "A radar pulse is sent to Venus when Venus is behind the Sun."
+      {
+       "f": "Light bends near a heavy mass.",
+       "img": {
+        "src": "media/cards/L5-spacetime-g1-0-bend.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Starlight is photographed beside the Sun during a total eclipse.",
+       "img": {
+        "src": "media/cards/L5-spacetime-g1-0-eclipse.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Clocks tick faster higher up.",
+       "img": {
+        "src": "media/cards/L5-spacetime-g1-0-higher.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Two very exact atomic clocks, one raised a small step, are compared.",
+       "img": {
+        "src": "media/cards/L5-spacetime-g1-0-atomic.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A spinning mass drags spacetime round with it.",
+       "img": {
+        "src": "media/cards/L5-spacetime-g1-0-drag.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Satellites and spinning balls are tracked in orbit round the Earth.",
+       "img": {
+        "src": "media/cards/L5-spacetime-g1-0-track.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Moving heavy things send out ripples in spacetime.",
+       "img": {
+        "src": "media/cards/L5-spacetime-g1-0-ripples.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Laser light in two long arms is timed as a ripple passes.",
+       "img": {
+        "src": "media/cards/L5-spacetime-g1-0-arms.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "All materials fall at the same rate in a vacuum.",
+       "img": {
+        "src": "media/cards/L5-spacetime-g1-0-fall.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A satellite compares two different metals falling round the Earth.",
+       "img": {
+        "src": "media/cards/L5-spacetime-g1-0-twometals.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Newton's law misses a small turn in an orbit.",
+       "img": {
+        "src": "media/cards/L5-spacetime-g1-0-newton.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "The oval of Mercury is measured and found to turn a little more than expected.",
+       "img": {
+        "src": "media/cards/L5-spacetime-g1-0-mercury.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A heavy mass can act as a lens for far light.",
+       "img": {
+        "src": "media/cards/L5-spacetime-g1-0-lens.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Arcs and rings of light are found round galaxies and clusters.",
+       "img": {
+        "src": "media/cards/L5-spacetime-g1-0-arcs.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Radio signals passing near a heavy mass take longer.",
+       "img": {
+        "src": "media/cards/L5-spacetime-g1-0-slow.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A radar pulse is sent to Venus when Venus is behind the Sun.",
+       "img": {
+        "src": "media/cards/L5-spacetime-g1-0-radar.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     }
    ],

@@ -1472,61 +1472,319 @@
      "kind": "cards",
      "title": "28 thing cards",
      "items": [
-      "A block of ice. Each molecule keeps its place in a repeating pattern.",
-      "A cup of water. It flows and takes the shape of the cup.",
-      "Steam from a kettle. It spreads out to fill the room.",
-      "The black digit on a calculator screen. Rod-shaped molecules that flow but stay parallel.",
-      "Water at minus 6 degrees Celsius in a very clean bottle. It is still liquid and waits for a seed of ice.",
-      "A droplet in a cloud at minus 30 degrees Celsius. Still liquid, high in the sky.",
-      "Liquid helium below 2 kelvins. It flows with no friction and creeps up walls.",
-      "A condensate of rubidium atoms. Thousands of atoms in one wave.",
-      "A shoal of sardines turning together. Every fish faces the same way and none keeps a place.",
-      "The inside of a white dwarf star. Electrons squeezed so hard that they push back.",
-      "A cell membrane. A sheet of oily molecules that keep their layer and swap places.",
-      "A glass window pane. It is rigid, and its molecules lie in no pattern.",
-      "A marching band. Each player keeps a place and faces the same way.",
-      "People in a playground. Each moves where they like.",
-      "A queue at a bus stop. Everyone faces the same way, close together, and shuffles forward.",
-      "A soap bubble's wall. A thin sheet of water between two oily layers.",
-      "The Sun's plasma. Charges that have come free of their atoms and act together.",
-      "Dry rice poured into a heap. It holds a slope until it is pushed.",
-      "A forehead thermometer strip. A spiral liquid crystal that changes colour with heat.",
-      "A grain of salt. Ions in a cube pattern.",
-      "An unopened fizzy drink. Dissolved gas waiting for a place to start.",
-      "A flock of birds turning in the sky. All face roughly one way.",
-      "The inside of a neutron star. Squeezed beyond anything a laboratory can make.",
-      "A tray of 400 shaken sticks. They slide and point the same way.",
-      "Blood of an Antarctic fish. Proteins stop any ice from growing.",
-      "A beetle's green and gold shell. A spiral order set hard.",
-      "A wood frog in winter. Ice forms between the cells and not inside them.",
-      "Space between the galaxies. Very thin, hot, ionised gas."
+      {
+       "f": "A block of ice. Each molecule keeps its place in a repeating pattern.",
+       "img": {
+        "src": "media/cards/L5-strange-states-g1-0-ice.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A cup of water. It flows and takes the shape of the cup.",
+       "img": {
+        "src": "media/cards/L5-strange-states-g1-0-water.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Steam from a kettle. It spreads out to fill the room.",
+       "img": {
+        "src": "media/cards/L5-strange-states-g1-0-steam.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "The black digit on a calculator screen. Rod-shaped molecules that flow but stay parallel.",
+       "img": {
+        "src": "media/cards/L5-strange-states-g1-0-digit.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Water at minus 6 degrees Celsius in a very clean bottle. It is still liquid and waits for a seed of ice.",
+       "img": {
+        "src": "media/cards/L5-strange-states-g1-0-supercool.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A droplet in a cloud at minus 30 degrees Celsius. Still liquid, high in the sky.",
+       "img": {
+        "src": "media/cards/L5-strange-states-g1-0-cloud.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Liquid helium below 2 kelvins. It flows with no friction and creeps up walls.",
+       "img": {
+        "src": "media/cards/L5-strange-states-g1-0-helium.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A condensate of rubidium atoms. Thousands of atoms in one wave.",
+       "img": {
+        "src": "media/cards/L5-strange-states-g1-0-bec.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A shoal of sardines turning together. Every fish faces the same way and none keeps a place.",
+       "img": {
+        "src": "media/cards/L5-strange-states-g1-0-sardines.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "The inside of a white dwarf star. Electrons squeezed so hard that they push back.",
+       "img": {
+        "src": "media/cards/L5-strange-states-g1-0-dwarf.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A cell membrane. A sheet of oily molecules that keep their layer and swap places.",
+       "img": {
+        "src": "media/cards/L5-strange-states-g1-0-membrane.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A glass window pane. It is rigid, and its molecules lie in no pattern.",
+       "img": {
+        "src": "media/cards/L5-strange-states-g1-0-glass.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A marching band. Each player keeps a place and faces the same way.",
+       "img": {
+        "src": "media/cards/L5-strange-states-g1-0-band.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "People in a playground. Each moves where they like.",
+       "img": {
+        "src": "media/cards/L5-strange-states-g1-0-playground.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A queue at a bus stop. Everyone faces the same way, close together, and shuffles forward.",
+       "img": {
+        "src": "media/cards/L5-strange-states-g1-0-queue.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A soap bubble's wall. A thin sheet of water between two oily layers.",
+       "img": {
+        "src": "media/cards/L5-strange-states-g1-0-bubble.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "The Sun's plasma. Charges that have come free of their atoms and act together.",
+       "img": {
+        "src": "media/cards/L5-strange-states-g1-0-plasma.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Dry rice poured into a heap. It holds a slope until it is pushed.",
+       "img": {
+        "src": "media/cards/L5-strange-states-g1-0-rice.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A forehead thermometer strip. A spiral liquid crystal that changes colour with heat.",
+       "img": {
+        "src": "media/cards/L5-strange-states-g1-0-strip.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A grain of salt. Ions in a cube pattern.",
+       "img": {
+        "src": "media/cards/L5-strange-states-g1-0-salt.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "An unopened fizzy drink. Dissolved gas waiting for a place to start.",
+       "img": {
+        "src": "media/cards/L5-strange-states-g1-0-fizz.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A flock of birds turning in the sky. All face roughly one way.",
+       "img": {
+        "src": "media/cards/L5-strange-states-g1-0-flock.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "The inside of a neutron star. Squeezed beyond anything a laboratory can make.",
+       "img": {
+        "src": "media/cards/L5-strange-states-g1-0-neutron.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A tray of 400 shaken sticks. They slide and point the same way.",
+       "img": {
+        "src": "media/cards/L5-strange-states-g1-0-sticks.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Blood of an Antarctic fish. Proteins stop any ice from growing.",
+       "img": {
+        "src": "media/cards/L5-strange-states-g1-0-antfish.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A beetle's green and gold shell. A spiral order set hard.",
+       "img": {
+        "src": "media/cards/L5-strange-states-g1-0-beetle.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A wood frog in winter. Ice forms between the cells and not inside them.",
+       "img": {
+        "src": "media/cards/L5-strange-states-g1-0-frog.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Space between the galaxies. Very thin, hot, ionised gas.",
+       "img": {
+        "src": "media/cards/L5-strange-states-g1-0-space.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     },
     {
      "kind": "cards",
      "title": "12 question cards",
      "items": [
-      "Which thing shares a direction but does not keep its places?",
-      "Which thing shares its places?",
-      "Which thing shares almost nothing?",
-      "Which thing is waiting for something to start a change?",
-      "Which thing would you call 'in between' two of the old three states?",
-      "Which thing needs a very large crowd of particles to exist at all?",
-      "Which thing could be found in or on a living being?",
-      "Which thing could you meet in a kitchen today?",
-      "Which thing would a physicist find hardest to place in one state?",
-      "Which thing shares one wave, or comes closest to it?",
-      "Which thing needs great cold?",
-      "Which thing is not really a state of matter at all?"
+      {
+       "f": "Which thing shares a direction but does not keep its places?",
+       "img": {
+        "src": "media/cards/L5-strange-states-g1-1-q0.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Which thing shares its places?",
+       "img": {
+        "src": "media/cards/L5-strange-states-g1-1-q1.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Which thing shares almost nothing?",
+       "img": {
+        "src": "media/cards/L5-strange-states-g1-1-q2.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Which thing is waiting for something to start a change?",
+       "img": {
+        "src": "media/cards/L5-strange-states-g1-1-q3.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Which thing would you call 'in between' two of the old three states?",
+       "img": {
+        "src": "media/cards/L5-strange-states-g1-1-q4.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Which thing needs a very large crowd of particles to exist at all?",
+       "img": {
+        "src": "media/cards/L5-strange-states-g1-1-q5.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Which thing could be found in or on a living being?",
+       "img": {
+        "src": "media/cards/L5-strange-states-g1-1-q6.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Which thing could you meet in a kitchen today?",
+       "img": {
+        "src": "media/cards/L5-strange-states-g1-1-q7.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Which thing would a physicist find hardest to place in one state?",
+       "img": {
+        "src": "media/cards/L5-strange-states-g1-1-q8.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Which thing shares one wave, or comes closest to it?",
+       "img": {
+        "src": "media/cards/L5-strange-states-g1-1-q9.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Which thing needs great cold?",
+       "img": {
+        "src": "media/cards/L5-strange-states-g1-1-q10.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Which thing is not really a state of matter at all?",
+       "img": {
+        "src": "media/cards/L5-strange-states-g1-1-q11.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     },
     {
      "kind": "score sheet",
      "title": "Score sheet, to copy by hand: one row for each player and a box for each question card won",
      "items": [
-      "Player name, then one box for each question card won.",
-      "Write a tick for each card you win.",
-      "Count the ticks at the end."
+      {
+       "f": "Player name, then one box for each question card won.",
+       "img": {
+        "src": "media/cards/L5-strange-states-g1-2-s0.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Write a tick for each card you win.",
+       "img": {
+        "src": "media/cards/L5-strange-states-g1-2-s1.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Count the ticks at the end.",
+       "img": {
+        "src": "media/cards/L5-strange-states-g1-2-s2.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     }
    ],

@@ -1454,51 +1454,99 @@
      "items": [
       {
        "f": "In 499 CE an Indian astronomer wrote that the Earth turns once a day. Later astronomers, some of them famous, rejected the idea.",
-       "b": "1. A true idea set aside. The objections were fair for the evidence of the time, and a careful test came much later."
+       "b": "1. A true idea set aside. The objections were fair for the evidence of the time, and a careful test came much later.",
+       "img": {
+        "src": "media/cards/L5-history-of-astronomy-g1-0-a0.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "In 1609 Kepler showed that the planets go round the Sun in ellipses, and he sent his book to Galileo. Galileo's great book of 1632 kept the planets on perfect circles.",
-       "b": "1. A true idea set aside, by someone who should have welcomed it."
+       "b": "1. A true idea set aside, by someone who should have welcomed it.",
+       "img": {
+        "src": "media/cards/L5-history-of-astronomy-g1-0-a1.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "In 1632 Galileo said that the tides prove the Earth moves, because the Earth's movements set the sea rocking.",
-       "b": "2. A mistaken idea. It predicts a single high tide each day, yet most coasts have two."
+       "b": "2. A mistaken idea. It predicts a single high tide each day, yet most coasts have two.",
+       "img": {
+        "src": "media/cards/L5-history-of-astronomy-g1-0-a2.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Kepler believed that five perfect solid shapes, nested one inside another, set how far apart the planets are.",
-       "b": "2. A mistaken idea. It was set aside, and rightly."
+       "b": "2. A mistaken idea. It was set aside, and rightly.",
+       "img": {
+        "src": "media/cards/L5-history-of-astronomy-g1-0-a3.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "In 1651 an astronomer weighed 126 arguments and judged that a still Earth fitted the evidence best.",
-       "b": "2. A mistaken idea, but a fair reading of the evidence then at hand."
+       "b": "2. A mistaken idea, but a fair reading of the evidence then at hand.",
+       "img": {
+        "src": "media/cards/L5-history-of-astronomy-g1-0-a4.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "About 1400 CE a Kerala mathematician wrote the distance round a circle as an endless sum. Europe found the same sum about 250 years later.",
-       "b": "1. A true idea set aside. It was written on palm leaves, partly in Malayalam, and was not known beyond Kerala for centuries."
+       "b": "1. A true idea set aside. It was written on palm leaves, partly in Malayalam, and was not known beyond Kerala for centuries.",
+       "img": {
+        "src": "media/cards/L5-history-of-astronomy-g1-0-a5.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "In 1702 a woman astronomer in Berlin found a comet. The report went out in her husband's name.",
-       "b": "3. Real work left out of the credit. The comet was real, and the credit was not hers."
+       "b": "3. Real work left out of the credit. The comet was real, and the credit was not hers.",
+       "img": {
+        "src": "media/cards/L5-history-of-astronomy-g1-0-a6.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "In 1543 an unsigned note at the front of a famous book said that the moving Earth was only a handy device for calculating. Readers took it as the author's own words.",
-       "b": "2. A mistaken idea about what the author believed. The note was added by someone else."
+       "b": "2. A mistaken idea about what the author believed. The note was added by someone else.",
+       "img": {
+        "src": "media/cards/L5-history-of-astronomy-g1-0-a7.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "In 1281 CE a Chinese astronomer fixed the year at 365.2425 days, as exact as the calendar that Europe adopted three centuries later.",
-       "b": "1. A true result that Europe took almost no notice of."
+       "b": "1. A true result that Europe took almost no notice of.",
+       "img": {
+        "src": "media/cards/L5-history-of-astronomy-g1-0-a8.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "In 1935 the best-known astronomer of the day said that nature must have a law to stop a heavy dead star from collapsing for ever.",
-       "b": "2. A mistaken idea. It was an honest feeling, but no such law was found."
+       "b": "2. A mistaken idea. It was an honest feeling, but no such law was found.",
+       "img": {
+        "src": "media/cards/L5-history-of-astronomy-g1-0-a9.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "From at least 28 BCE, Chinese court astronomers wrote down dark spots on the Sun. Europe did not read these records for centuries.",
-       "b": "3. Real work left out of the story. Scientists use the records today."
+       "b": "3. Real work left out of the story. Scientists use the records today.",
+       "img": {
+        "src": "media/cards/L5-history-of-astronomy-g1-0-a10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "In 1650 a woman in Silesia published a book that made Kepler's planet tables far easier to use. Some readers assumed that her husband had written it.",
-       "b": "3. Real work left out of the credit."
+       "b": "3. Real work left out of the credit.",
+       "img": {
+        "src": "media/cards/L5-history-of-astronomy-g1-0-a11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1506,9 +1554,27 @@
      "kind": "key card",
      "title": "Key card, to copy by hand and keep face up",
      "items": [
-      "1 = A true idea that was set aside.",
-      "2 = A mistaken idea.",
-      "3 = Real work that was left out of the credit."
+      {
+       "f": "1 = A true idea that was set aside.",
+       "img": {
+        "src": "media/cards/L5-history-of-astronomy-g1-1-k1.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "2 = A mistaken idea.",
+       "img": {
+        "src": "media/cards/L5-history-of-astronomy-g1-1-k2.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "3 = Real work that was left out of the credit.",
+       "img": {
+        "src": "media/cards/L5-history-of-astronomy-g1-1-k3.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     },
     {

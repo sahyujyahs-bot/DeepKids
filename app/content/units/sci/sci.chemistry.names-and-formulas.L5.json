@@ -1561,79 +1561,481 @@
      "kind": "cards",
      "title": "42 ion cards",
      "items": [
-      "Na⁺, sodium ion, charge 1+",
-      "Na⁺, sodium ion, charge 1+",
-      "Na⁺, sodium ion, charge 1+",
-      "Na⁺, sodium ion, charge 1+",
-      "Na⁺, sodium ion, charge 1+",
-      "Na⁺, sodium ion, charge 1+",
-      "K⁺, potassium ion, charge 1+",
-      "K⁺, potassium ion, charge 1+",
-      "K⁺, potassium ion, charge 1+",
-      "Mg²⁺, magnesium ion, charge 2+",
-      "Mg²⁺, magnesium ion, charge 2+",
-      "Mg²⁺, magnesium ion, charge 2+",
-      "Mg²⁺, magnesium ion, charge 2+",
-      "Ca²⁺, calcium ion, charge 2+",
-      "Ca²⁺, calcium ion, charge 2+",
-      "Ca²⁺, calcium ion, charge 2+",
-      "Ca²⁺, calcium ion, charge 2+",
-      "Al³⁺, aluminium ion, charge 3+",
-      "Al³⁺, aluminium ion, charge 3+",
-      "Al³⁺, aluminium ion, charge 3+",
-      "Cl⁻, chloride ion, charge 1−",
-      "Cl⁻, chloride ion, charge 1−",
-      "Cl⁻, chloride ion, charge 1−",
-      "Cl⁻, chloride ion, charge 1−",
-      "Cl⁻, chloride ion, charge 1−",
-      "Cl⁻, chloride ion, charge 1−",
-      "Cl⁻, chloride ion, charge 1−",
-      "Cl⁻, chloride ion, charge 1−",
-      "O²⁻, oxide ion, charge 2−",
-      "O²⁻, oxide ion, charge 2−",
-      "O²⁻, oxide ion, charge 2−",
-      "O²⁻, oxide ion, charge 2−",
-      "SO₄²⁻, sulfate ion, charge 2−",
-      "SO₄²⁻, sulfate ion, charge 2−",
-      "SO₄²⁻, sulfate ion, charge 2−",
-      "NO₃⁻, nitrate ion, charge 1−",
-      "NO₃⁻, nitrate ion, charge 1−",
-      "NO₃⁻, nitrate ion, charge 1−",
-      "NO₃⁻, nitrate ion, charge 1−",
-      "CO₃²⁻, carbonate ion, charge 2−",
-      "CO₃²⁻, carbonate ion, charge 2−",
-      "CO₃²⁻, carbonate ion, charge 2−"
+      {
+       "f": "Na⁺, sodium ion, charge 1+",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-0-ion-na.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Na⁺, sodium ion, charge 1+",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-0-ion-na.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Na⁺, sodium ion, charge 1+",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-0-ion-na.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Na⁺, sodium ion, charge 1+",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-0-ion-na.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Na⁺, sodium ion, charge 1+",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-0-ion-na.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Na⁺, sodium ion, charge 1+",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-0-ion-na.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "K⁺, potassium ion, charge 1+",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-0-ion-k.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "K⁺, potassium ion, charge 1+",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-0-ion-k.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "K⁺, potassium ion, charge 1+",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-0-ion-k.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Mg²⁺, magnesium ion, charge 2+",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-0-ion-mg.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Mg²⁺, magnesium ion, charge 2+",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-0-ion-mg.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Mg²⁺, magnesium ion, charge 2+",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-0-ion-mg.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Mg²⁺, magnesium ion, charge 2+",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-0-ion-mg.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Ca²⁺, calcium ion, charge 2+",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-0-ion-ca.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Ca²⁺, calcium ion, charge 2+",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-0-ion-ca.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Ca²⁺, calcium ion, charge 2+",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-0-ion-ca.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Ca²⁺, calcium ion, charge 2+",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-0-ion-ca.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Al³⁺, aluminium ion, charge 3+",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-0-ion-al.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Al³⁺, aluminium ion, charge 3+",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-0-ion-al.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Al³⁺, aluminium ion, charge 3+",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-0-ion-al.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cl⁻, chloride ion, charge 1−",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-0-ion-cl.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cl⁻, chloride ion, charge 1−",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-0-ion-cl.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cl⁻, chloride ion, charge 1−",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-0-ion-cl.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cl⁻, chloride ion, charge 1−",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-0-ion-cl.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cl⁻, chloride ion, charge 1−",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-0-ion-cl.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cl⁻, chloride ion, charge 1−",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-0-ion-cl.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cl⁻, chloride ion, charge 1−",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-0-ion-cl.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cl⁻, chloride ion, charge 1−",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-0-ion-cl.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "O²⁻, oxide ion, charge 2−",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-0-ion-o.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "O²⁻, oxide ion, charge 2−",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-0-ion-o.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "O²⁻, oxide ion, charge 2−",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-0-ion-o.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "O²⁻, oxide ion, charge 2−",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-0-ion-o.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "SO₄²⁻, sulfate ion, charge 2−",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-0-ion-so4.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "SO₄²⁻, sulfate ion, charge 2−",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-0-ion-so4.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "SO₄²⁻, sulfate ion, charge 2−",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-0-ion-so4.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "NO₃⁻, nitrate ion, charge 1−",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-0-ion-no3.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "NO₃⁻, nitrate ion, charge 1−",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-0-ion-no3.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "NO₃⁻, nitrate ion, charge 1−",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-0-ion-no3.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "NO₃⁻, nitrate ion, charge 1−",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-0-ion-no3.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "CO₃²⁻, carbonate ion, charge 2−",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-0-ion-co3.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "CO₃²⁻, carbonate ion, charge 2−",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-0-ion-co3.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "CO₃²⁻, carbonate ion, charge 2−",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-0-ion-co3.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     },
     {
      "kind": "sheet",
      "title": "25 names on the Check Sheet",
      "items": [
-      "Na⁺ and Cl⁻: NaCl, sodium chloride",
-      "Na⁺ and O²⁻: Na₂O, sodium oxide",
-      "Na⁺ and SO₄²⁻: Na₂SO₄, sodium sulfate",
-      "Na⁺ and NO₃⁻: NaNO₃, sodium nitrate",
-      "Na⁺ and CO₃²⁻: Na₂CO₃, sodium carbonate",
-      "K⁺ and Cl⁻: KCl, potassium chloride",
-      "K⁺ and O²⁻: K₂O, potassium oxide",
-      "K⁺ and SO₄²⁻: K₂SO₄, potassium sulfate",
-      "K⁺ and NO₃⁻: KNO₃, potassium nitrate",
-      "K⁺ and CO₃²⁻: K₂CO₃, potassium carbonate",
-      "Mg²⁺ and Cl⁻: MgCl₂, magnesium chloride",
-      "Mg²⁺ and O²⁻: MgO, magnesium oxide",
-      "Mg²⁺ and SO₄²⁻: MgSO₄, magnesium sulfate",
-      "Mg²⁺ and NO₃⁻: Mg(NO₃)₂, magnesium nitrate",
-      "Mg²⁺ and CO₃²⁻: MgCO₃, magnesium carbonate",
-      "Ca²⁺ and Cl⁻: CaCl₂, calcium chloride",
-      "Ca²⁺ and O²⁻: CaO, calcium oxide",
-      "Ca²⁺ and SO₄²⁻: CaSO₄, calcium sulfate",
-      "Ca²⁺ and NO₃⁻: Ca(NO₃)₂, calcium nitrate",
-      "Ca²⁺ and CO₃²⁻: CaCO₃, calcium carbonate",
-      "Al³⁺ and Cl⁻: AlCl₃, aluminium chloride",
-      "Al³⁺ and O²⁻: Al₂O₃, aluminium oxide",
-      "Al³⁺ and SO₄²⁻: Al₂(SO₄)₃, aluminium sulfate",
-      "Al³⁺ and NO₃⁻: Al(NO₃)₃, aluminium nitrate",
-      "Al³⁺ and CO₃²⁻: Al₂(CO₃)₃, aluminium carbonate (on paper only: chemists do not know it as a substance that lasts in ordinary conditions)"
+      {
+       "f": "Na⁺ and Cl⁻: NaCl, sodium chloride",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-1-c-na-cl.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Na⁺ and O²⁻: Na₂O, sodium oxide",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-1-c-na-o.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Na⁺ and SO₄²⁻: Na₂SO₄, sodium sulfate",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-1-c-na-so4.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Na⁺ and NO₃⁻: NaNO₃, sodium nitrate",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-1-c-na-no3.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Na⁺ and CO₃²⁻: Na₂CO₃, sodium carbonate",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-1-c-na-co3.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "K⁺ and Cl⁻: KCl, potassium chloride",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-1-c-k-cl.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "K⁺ and O²⁻: K₂O, potassium oxide",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-1-c-k-o.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "K⁺ and SO₄²⁻: K₂SO₄, potassium sulfate",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-1-c-k-so4.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "K⁺ and NO₃⁻: KNO₃, potassium nitrate",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-1-c-k-no3.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "K⁺ and CO₃²⁻: K₂CO₃, potassium carbonate",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-1-c-k-co3.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Mg²⁺ and Cl⁻: MgCl₂, magnesium chloride",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-1-c-mg-cl.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Mg²⁺ and O²⁻: MgO, magnesium oxide",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-1-c-mg-o.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Mg²⁺ and SO₄²⁻: MgSO₄, magnesium sulfate",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-1-c-mg-so4.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Mg²⁺ and NO₃⁻: Mg(NO₃)₂, magnesium nitrate",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-1-c-mg-no3.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Mg²⁺ and CO₃²⁻: MgCO₃, magnesium carbonate",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-1-c-mg-co3.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Ca²⁺ and Cl⁻: CaCl₂, calcium chloride",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-1-c-ca-cl.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Ca²⁺ and O²⁻: CaO, calcium oxide",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-1-c-ca-o.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Ca²⁺ and SO₄²⁻: CaSO₄, calcium sulfate",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-1-c-ca-so4.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Ca²⁺ and NO₃⁻: Ca(NO₃)₂, calcium nitrate",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-1-c-ca-no3.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Ca²⁺ and CO₃²⁻: CaCO₃, calcium carbonate",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-1-c-ca-co3.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Al³⁺ and Cl⁻: AlCl₃, aluminium chloride",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-1-c-al-cl.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Al³⁺ and O²⁻: Al₂O₃, aluminium oxide",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-1-c-al-o.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Al³⁺ and SO₄²⁻: Al₂(SO₄)₃, aluminium sulfate",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-1-c-al-so4.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Al³⁺ and NO₃⁻: Al(NO₃)₃, aluminium nitrate",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-1-c-al-no3.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Al³⁺ and CO₃²⁻: Al₂(CO₃)₃, aluminium carbonate (on paper only: chemists do not know it as a substance that lasts in ordinary conditions)",
+       "img": {
+        "src": "media/cards/L5-names-and-formulas-g1-1-c-al-co3.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     }
    ],

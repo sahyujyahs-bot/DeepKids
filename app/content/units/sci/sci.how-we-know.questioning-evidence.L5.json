@@ -1103,67 +1103,131 @@
      "items": [
       {
        "f": "A wrist band 'tunes your frequency' to improve balance. The seller shows a chart and says that quantum physics proves it. In a test where nobody knew which band was which, people balanced the same either way.",
-       "b": "Signs 1 and 4. The effect vanishes when the tester does not know, and the words 'frequency' and 'quantum' have no measurement behind them."
+       "b": "Signs 1 and 4. The effect vanishes when the tester does not know, and the words 'frequency' and 'quantum' have no measurement behind them.",
+       "img": {
+        "src": "media/cards/L5-questioning-evidence-g1-0-q0.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A fortune slip says: 'You will face a challenge this month, and you have the strength to meet it.'",
-       "b": "Sign 3. It would be counted right whatever happens."
+       "b": "Sign 3. It would be counted right whatever happens.",
+       "img": {
+        "src": "media/cards/L5-questioning-evidence-g1-0-q1.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Two chemists say a jar on a table top gives out more heat than goes in. Many laboratories try it. Most find nothing, and where something appears it is small and comes and goes.",
-       "b": "Signs 2 and 5. The effect stays at the edge of detection, and the claim is huge. It was told to newspapers before others had seen the details."
+       "b": "Signs 2 and 5. The effect stays at the edge of detection, and the claim is huge. It was told to newspapers before others had seen the details.",
+       "img": {
+        "src": "media/cards/L5-questioning-evidence-g1-0-q2.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A team announces a signal in the oldest light of the universe. Other teams check and find that dust in our own galaxy made the pattern. The team accepts this.",
-       "b": "No signs. This is an honest error, found by others and admitted."
+       "b": "No signs. This is an honest error, found by others and admitted.",
+       "img": {
+        "src": "media/cards/L5-questioning-evidence-g1-0-q3.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A maker shows a machine that runs for ever with no fuel, and will not let anyone else examine it.",
-       "b": "Sign 5. A huge claim with no evidence that others can check."
+       "b": "Sign 5. A huge claim with no evidence that others can check.",
+       "img": {
+        "src": "media/cards/L5-questioning-evidence-g1-0-q4.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A seller says a crystal 'raises your energy'. Asked how much, in which units and measured with what, she says that energy cannot be measured.",
-       "b": "Signs 3 and 4. 'Energy' is used for its sound, and the claim cannot be tested."
+       "b": "Signs 3 and 4. 'Energy' is used for its sound, and the claim cannot be tested.",
+       "img": {
+        "src": "media/cards/L5-questioning-evidence-g1-0-q5.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An advert says that a foot pad draws 'toxins' out of the body, and that the pad is 'chemical-free'. There is no study. The pad turns brown even in plain water.",
-       "b": "Signs 4 and 5. The words are used for their sound, and the claim is large with no evidence."
+       "b": "Signs 4 and 5. The words are used for their sound, and the claim is large with no evidence.",
+       "img": {
+        "src": "media/cards/L5-questioning-evidence-g1-0-q6.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Two doctors in 1982 say that a germ causes most stomach ulcers. Many doctors laugh. The two say exactly what should be found, publish their method, and others who try it get the same result.",
-       "b": "No signs. Being laughed at proves nothing, and these doctors gave testable predictions that others repeated."
+       "b": "No signs. Being laughed at proves nothing, and these doctors gave testable predictions that others repeated.",
+       "img": {
+        "src": "media/cards/L5-questioning-evidence-g1-0-q7.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A table turns under the hands of sitters who swear that they are not pushing. Cards under their hands show that the top card slid first. When the sitters watch a pointer that shows their own push, the table stays still.",
-       "b": "Sign 1 is the closest fit. The effect vanishes when the sitters can see their own small movements, so the tester's own hands were moving the table."
+       "b": "Sign 1 is the closest fit. The effect vanishes when the sitters can see their own small movements, so the tester's own hands were moving the table.",
+       "img": {
+        "src": "media/cards/L5-questioning-evidence-g1-0-q8.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A gadget swings a pendulum to find lost keys. In tests where nobody knew the keys' place, it found keys no more often than guessing.",
-       "b": "Sign 1. The effect vanishes when nobody in the room knows."
+       "b": "Sign 1. The effect vanishes when nobody in the room knows.",
+       "img": {
+        "src": "media/cards/L5-questioning-evidence-g1-0-q9.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A news story says that 'a quantum cure' helped a common illness. The report comes from one study of 12 people, with no comparison group.",
-       "b": "Signs 4 and 5. The word is used for sound, and the evidence is small."
+       "b": "Signs 4 and 5. The word is used for sound, and the evidence is small.",
+       "img": {
+        "src": "media/cards/L5-questioning-evidence-g1-0-q10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Scientists measure particles that seem to beat light. They do not announce a revolution. They ask others to find their error, and a loose cable is found.",
-       "b": "No signs. This is a huge claim treated with great care, and the error was found and told openly."
+       "b": "No signs. This is a huge claim treated with great care, and the error was found and told openly.",
+       "img": {
+        "src": "media/cards/L5-questioning-evidence-g1-0-q11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A paper says that standing in a 'power pose' changes the body's chemistry. Larger studies do not find the effect. One of its own authors says that she no longer believes it.",
-       "b": "Sign 2. The effect shrinks as the studies get larger and better."
+       "b": "Sign 2. The effect shrinks as the studies get larger and better.",
+       "img": {
+        "src": "media/cards/L5-questioning-evidence-g1-0-q12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A mattress advert says that magnets in it 'cure all pain', and quotes a famous person's praise.",
-       "b": "Sign 5. A huge claim rests on small evidence, since praise is not evidence."
+       "b": "Sign 5. A huge claim rests on small evidence, since praise is not evidence.",
+       "img": {
+        "src": "media/cards/L5-questioning-evidence-g1-0-q13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Makers of a new telescope see a faint ring around a star. As they improve the instrument, the ring grows clearer and others see it too.",
-       "b": "No signs. A real effect usually grows clearer as the measuring improves."
+       "b": "No signs. A real effect usually grows clearer as the measuring improves.",
+       "img": {
+        "src": "media/cards/L5-questioning-evidence-g1-0-q14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A short video says that scientists 'are still debating' something that studies have long made clear. The video was paid for by a company that gains if people stay unsure.",
-       "b": "None of the five signs, but a made-up debate. Ask who pays, and whether they gain from doubt."
+       "b": "None of the five signs, but a made-up debate. Ask who pays, and whether they gain from doubt.",
+       "img": {
+        "src": "media/cards/L5-questioning-evidence-g1-0-q15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1171,11 +1235,41 @@
      "kind": "cards",
      "title": "5 sign cards (print one set for each player)",
      "items": [
-      "Sign 1: the effect vanishes when the tester does not know the answer.",
-      "Sign 2: the effect stays at the edge of what can be detected, and does not grow clearer when measuring improves.",
-      "Sign 3: the claim is counted right whatever happens.",
-      "Sign 4: scientific words are used for their sound, with no way of measuring.",
-      "Sign 5: a huge claim rests on small evidence."
+      {
+       "f": "Sign 1: the effect vanishes when the tester does not know the answer.",
+       "img": {
+        "src": "media/cards/L5-questioning-evidence-g1-1-s1.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Sign 2: the effect stays at the edge of what can be detected, and does not grow clearer when measuring improves.",
+       "img": {
+        "src": "media/cards/L5-questioning-evidence-g1-1-s2.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Sign 3: the claim is counted right whatever happens.",
+       "img": {
+        "src": "media/cards/L5-questioning-evidence-g1-1-s3.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Sign 4: scientific words are used for their sound, with no way of measuring.",
+       "img": {
+        "src": "media/cards/L5-questioning-evidence-g1-1-s4.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Sign 5: a huge claim rests on small evidence.",
+       "img": {
+        "src": "media/cards/L5-questioning-evidence-g1-1-s5.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     },
     {

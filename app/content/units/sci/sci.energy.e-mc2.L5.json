@@ -1477,63 +1477,123 @@
      "items": [
       {
        "f": "A tumbler of water is heated from 25 to 85 degrees Celsius. Weigh the tumbler and its water.",
-       "b": "Heavier. The heat added to the water carries mass, by an amount far too small to weigh."
+       "b": "Heavier. The heat added to the water carries mass, by an amount far too small to weigh.",
+       "img": {
+        "src": "media/cards/e-mc2-L5-g1-0-hot-water.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cup of hot tea cools on a table and the heat goes into the room. Weigh the cup.",
-       "b": "Lighter. The heat that left carried its mass with it, and the room gained it."
+       "b": "Lighter. The heat that left carried its mass with it, and the room gained it.",
+       "img": {
+        "src": "media/cards/e-mc2-L5-g1-0-tea-cools.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A torch shines inside a sealed box lined with perfect mirrors, so no light escapes. Weigh the box.",
-       "b": "The same. The light stays inside, so the energy and its mass stay in the box."
+       "b": "The same. The light stays inside, so the energy and its mass stay in the box.",
+       "img": {
+        "src": "media/cards/e-mc2-L5-g1-0-mirror-box.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The same torch shines inside a clear jar and the light leaves through the plastic. Weigh the jar.",
-       "b": "Lighter. The light carried energy out, and its mass with it."
+       "b": "Lighter. The light carried energy out, and its mass with it.",
+       "img": {
+        "src": "media/cards/e-mc2-L5-g1-0-clear-jar.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A phone battery is charged from empty to full. Weigh the phone.",
-       "b": "Heavier. The stored energy adds mass, by far too little to weigh."
+       "b": "Heavier. The stored energy adds mass, by far too little to weigh.",
+       "img": {
+        "src": "media/cards/e-mc2-L5-g1-0-phone-battery.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A rubber band is stretched and held. Weigh the band.",
-       "b": "Heavier. The energy of the stretch adds a very little mass."
+       "b": "Heavier. The energy of the stretch adds a very little mass.",
+       "img": {
+        "src": "media/cards/e-mc2-L5-g1-0-rubber-band.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A spring is wound tight and held. Weigh the spring.",
-       "b": "Heavier. The energy stored in the wound spring adds mass."
+       "b": "Heavier. The energy stored in the wound spring adds mass.",
+       "img": {
+        "src": "media/cards/e-mc2-L5-g1-0-wound-spring.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Coal burns inside a perfectly sealed, insulated box. Weigh the box before and after.",
-       "b": "The same. The heat stays inside the box, so the total mass is unchanged."
+       "b": "The same. The heat stays inside the box, so the total mass is unchanged.",
+       "img": {
+        "src": "media/cards/e-mc2-L5-g1-0-coal-sealed.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Coal burns in the open, and the heat spreads away. Weigh all the coal and oxygen before, and all the ash and gas after, once everything has cooled.",
-       "b": "Lighter after, by about one part in ten billion. The heat that left took its mass."
+       "b": "Lighter after, by about one part in ten billion. The heat that left took its mass.",
+       "img": {
+        "src": "media/cards/e-mc2-L5-g1-0-coal-open.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Four hydrogen nuclei join to make one helium nucleus. Compare the helium with the four hydrogens.",
-       "b": "Lighter, by about 7 parts in a thousand. The missing mass left as energy."
+       "b": "Lighter, by about 7 parts in a thousand. The missing mass left as energy.",
+       "img": {
+        "src": "media/cards/e-mc2-L5-g1-0-fusion.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A uranium nucleus splits into two lighter pieces. Compare the pieces with the original nucleus.",
-       "b": "Lighter, by about 1 part in a thousand. The missing mass left as energy."
+       "b": "Lighter, by about 1 part in a thousand. The missing mass left as energy.",
+       "img": {
+        "src": "media/cards/e-mc2-L5-g1-0-fission.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cold bottle from the fridge warms up to room temperature on the table. Weigh the bottle.",
-       "b": "Heavier. It took in heat from the room, and the heat has mass."
+       "b": "Heavier. It took in heat from the room, and the heat has mass.",
+       "img": {
+        "src": "media/cards/e-mc2-L5-g1-0-cold-bottle.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A top is spinning fast. Compare it with the same top standing still.",
-       "b": "Heavier. The energy of its spin adds a very little mass."
+       "b": "Heavier. The energy of its spin adds a very little mass.",
+       "img": {
+        "src": "media/cards/e-mc2-L5-g1-0-spinning-top.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An electron meets its antimatter twin inside a sealed mirrored box, and they turn into light. Weigh the box.",
-       "b": "The same. The light stays in the box, and carries all the mass."
+       "b": "The same. The light stays in the box, and carries all the mass.",
+       "img": {
+        "src": "media/cards/e-mc2-L5-g1-0-particle-pair.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A gold bangle is heated until it glows red-hot inside a closed furnace. Weigh the bangle.",
-       "b": "Heavier. The heat added carries mass, about ten trillionths of a gram for ten grams of gold."
+       "b": "Heavier. The heat added carries mass, about ten trillionths of a gram for ten grams of gold.",
+       "img": {
+        "src": "media/cards/e-mc2-L5-g1-0-hot-gold-bangle.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1541,45 +1601,207 @@
      "kind": "cards",
      "title": "Answer cards: 4 sets of 3 (Heavier, Lighter, Same)",
      "items": [
-      "Heavier",
-      "Lighter",
-      "Same",
-      "Heavier",
-      "Lighter",
-      "Same",
-      "Heavier",
-      "Lighter",
-      "Same",
-      "Heavier",
-      "Lighter",
-      "Same"
+      {
+       "f": "Heavier",
+       "img": {
+        "src": "media/cards/e-mc2-L5-g1-1-heavier.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Lighter",
+       "img": {
+        "src": "media/cards/e-mc2-L5-g1-1-lighter.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Same",
+       "img": {
+        "src": "media/cards/e-mc2-L5-g1-1-same.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Heavier",
+       "img": {
+        "src": "media/cards/e-mc2-L5-g1-1-heavier.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Lighter",
+       "img": {
+        "src": "media/cards/e-mc2-L5-g1-1-lighter.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Same",
+       "img": {
+        "src": "media/cards/e-mc2-L5-g1-1-same.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Heavier",
+       "img": {
+        "src": "media/cards/e-mc2-L5-g1-1-heavier.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Lighter",
+       "img": {
+        "src": "media/cards/e-mc2-L5-g1-1-lighter.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Same",
+       "img": {
+        "src": "media/cards/e-mc2-L5-g1-1-same.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Heavier",
+       "img": {
+        "src": "media/cards/e-mc2-L5-g1-1-heavier.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Lighter",
+       "img": {
+        "src": "media/cards/e-mc2-L5-g1-1-lighter.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Same",
+       "img": {
+        "src": "media/cards/e-mc2-L5-g1-1-same.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     },
     {
      "kind": "cards",
      "title": "Bet cards: 4 sets of 3 (1, 2 and 3)",
      "items": [
-      "Bet 1",
-      "Bet 2",
-      "Bet 3",
-      "Bet 1",
-      "Bet 2",
-      "Bet 3",
-      "Bet 1",
-      "Bet 2",
-      "Bet 3",
-      "Bet 1",
-      "Bet 2",
-      "Bet 3"
+      {
+       "f": "Bet 1",
+       "img": {
+        "src": "media/cards/e-mc2-L5-g1-2-bet-1.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Bet 2",
+       "img": {
+        "src": "media/cards/e-mc2-L5-g1-2-bet-2.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Bet 3",
+       "img": {
+        "src": "media/cards/e-mc2-L5-g1-2-bet-3.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Bet 1",
+       "img": {
+        "src": "media/cards/e-mc2-L5-g1-2-bet-1.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Bet 2",
+       "img": {
+        "src": "media/cards/e-mc2-L5-g1-2-bet-2.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Bet 3",
+       "img": {
+        "src": "media/cards/e-mc2-L5-g1-2-bet-3.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Bet 1",
+       "img": {
+        "src": "media/cards/e-mc2-L5-g1-2-bet-1.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Bet 2",
+       "img": {
+        "src": "media/cards/e-mc2-L5-g1-2-bet-2.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Bet 3",
+       "img": {
+        "src": "media/cards/e-mc2-L5-g1-2-bet-3.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Bet 1",
+       "img": {
+        "src": "media/cards/e-mc2-L5-g1-2-bet-1.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Bet 2",
+       "img": {
+        "src": "media/cards/e-mc2-L5-g1-2-bet-2.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Bet 3",
+       "img": {
+        "src": "media/cards/e-mc2-L5-g1-2-bet-3.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     },
     {
      "kind": "score sheet",
      "title": "Score sheet, to copy by hand: one row for each player and 15 boxes for the rounds, with a total",
      "items": [
-      "Player name and 15 boxes.",
-      "Write the points won or lost in each box.",
-      "Total at the end."
+      {
+       "f": "Player name and 15 boxes.",
+       "img": {
+        "src": "media/cards/e-mc2-L5-g1-3-score-grid.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Write the points won or lost in each box.",
+       "img": {
+        "src": "media/cards/e-mc2-L5-g1-3-score-points.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Total at the end.",
+       "img": {
+        "src": "media/cards/e-mc2-L5-g1-3-score-total.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     }
    ],
