@@ -1,4 +1,8 @@
 {
+ "expl.11": {
+  "src": "media/img/sci.habitats.where-life-lives.L4/expl.11.webp",
+  "drawn": true
+ },
  "expl.3": {
   "src": "media/img/sci.habitats.where-life-lives.L4/expl.3.webp",
   "drawn": true
@@ -9,6 +13,74 @@
  },
  "expl.9": {
   "src": "media/img/sci.habitats.where-life-lives.L4/expl.9.webp",
+  "drawn": true
+ },
+ "term.1": {
+  "src": "media/img/sci.habitats.where-life-lives.L4/term.1.webp",
+  "drawn": true
+ },
+ "term.11": {
+  "src": "media/img/sci.habitats.where-life-lives.L4/term.11.webp",
+  "drawn": true
+ },
+ "term.12": {
+  "src": "media/img/sci.habitats.where-life-lives.L4/term.12.webp",
+  "drawn": true
+ },
+ "term.13": {
+  "src": "media/img/sci.habitats.where-life-lives.L4/term.13.webp",
+  "drawn": true
+ },
+ "term.16": {
+  "src": "media/img/sci.habitats.where-life-lives.L4/term.16.webp",
+  "drawn": true
+ },
+ "term.17": {
+  "src": "media/img/sci.habitats.where-life-lives.L4/term.17.webp",
+  "drawn": true
+ },
+ "term.18": {
+  "src": "media/img/sci.habitats.where-life-lives.L4/term.18.webp",
+  "drawn": true
+ },
+ "term.20": {
+  "src": "media/img/sci.habitats.where-life-lives.L4/term.20.webp",
+  "drawn": true
+ },
+ "term.21": {
+  "src": "media/img/sci.habitats.where-life-lives.L4/term.21.webp",
+  "drawn": true
+ },
+ "term.22": {
+  "src": "media/img/sci.habitats.where-life-lives.L4/term.22.webp",
+  "drawn": true
+ },
+ "term.23": {
+  "src": "media/img/sci.habitats.where-life-lives.L4/term.23.webp",
+  "drawn": true
+ },
+ "term.24": {
+  "src": "media/img/sci.habitats.where-life-lives.L4/term.24.webp",
+  "drawn": true
+ },
+ "term.27": {
+  "src": "media/img/sci.habitats.where-life-lives.L4/term.27.webp",
+  "drawn": true
+ },
+ "term.28": {
+  "src": "media/img/sci.habitats.where-life-lives.L4/term.28.webp",
+  "drawn": true
+ },
+ "term.29": {
+  "src": "media/img/sci.habitats.where-life-lives.L4/term.29.webp",
+  "drawn": true
+ },
+ "term.31": {
+  "src": "media/img/sci.habitats.where-life-lives.L4/term.31.webp",
+  "drawn": true
+ },
+ "term.34": {
+  "src": "media/img/sci.habitats.where-life-lives.L4/term.34.webp",
   "drawn": true
  }
 }
