@@ -3,7 +3,7 @@
  "title": "The pH scale, stomach acid and antacids: why does the burning go away?",
  "level": 4,
  "summary": {
-  "text": "This lesson is about pH, the number that says how acidic a watery liquid is. Each step on the scale is ten times bigger than the last. The stomach makes strong hydrochloric acid on purpose, and a coat of mucus with bicarbonate protects its wall. An antacid is a base that uses up some of that acid, as in NaHCO3 + HCl → NaCl + H2O + CO2. You also meet the bacterium that Barry Marshall and Robin Warren showed lives in the stomach.",
+  "text": "In this lesson you will test which powder cancels the same acid with the fewest scoops, find out if fruit salt is an acid or a base, and place liquids on the pH ladder.",
   "art": "A glass of pink cabbage-water acid with a hand adding a scoop of white powder, and the colour turning purple in a row of four glasses beside it."
  },
  "intro": {
@@ -31,7 +31,7 @@
   {
    "term": "Hydrogen ion",
    "meaning": "A tiny hydrogen particle that carries an electric charge and floats free in a watery liquid. The more hydrogen ions a liquid has, the more acidic it is.",
-   "example": "Hydrochloric acid in water gives hydrogen ions and chloride ions: HCl + H2O → H3O+ + Cl−.",
+   "example": "Lemon juice holds about 100,000 times more hydrogen ions than pure water. Hydrochloric acid in water gives hydrogen ions and chloride ions: HCl + H2O → H3O+ + Cl−.",
    "art": "A glass of lemon juice zoomed in to show many small particles marked H plus, and a glass of water zoomed in to show very few."
   },
   {
@@ -85,18 +85,18 @@
   {
    "term": "Antacid",
    "meaning": "A medicine or powder that is a base. It reacts with stomach acid and uses some of it up.",
-   "example": "Milk of magnesia reacts with stomach acid: Mg(OH)2 + 2 HCl → MgCl2 + 2 H2O.",
+   "example": "Milk of magnesia and many chewable tablets work as antacids: Mg(OH)2 + 2 HCl → MgCl2 + 2 H2O.",
    "art": "A white tablet dropping into a pool of acid, with the acid level getting lower."
   },
   {
    "term": "Neutralise",
    "meaning": "To use up acid by adding a base, or use up a base by adding acid, until the mixture moves towards neutral.",
-   "example": "Cooking soda neutralises vinegar and makes fizzing carbon dioxide: CH3COOH + NaHCO3 → CH3COONa + H2O + CO2.",
+   "example": "Cooking soda neutralises vinegar and makes fizzing carbon dioxide gas: CH3COOH + NaHCO3 → CH3COONa + H2O + CO2.",
    "art": "A glass of pink liquid turning purple as a scoop of white powder is added."
   },
   {
    "term": "Bicarbonate",
-   "meaning": "A gentle base, with the formula HCO3−. Your own body makes it to protect the stomach wall and to neutralise acid after the stomach. Cooking soda is sodium bicarbonate.",
+   "meaning": "A gentle base, with the formula HCO3−. Cooking soda is sodium bicarbonate. Your own body also makes bicarbonate to protect the stomach wall and to neutralise acid after the stomach.",
    "example": "Fruit salt such as Eno holds bicarbonate and a dry acid. It fizzes in water, because the two meet and react.",
    "art": "A packet of cooking soda and a tiny drawing of the stomach wall releasing bubbles of bicarbonate."
   },

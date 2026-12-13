@@ -3,7 +3,7 @@
  "title": "Chemistry on computers: molecules made of numbers, what learning programs can and cannot predict, and the atoms every computer is made of",
  "level": 5,
  "summary": {
-  "text": "A chain of ten beads can be folded on squared paper in 2,034 different ways, and a real protein chain has hundreds of beads. This lesson asks how a protein finds her one shape in under a second, and whether a computer can find it too. You learn how a molecule is stored as numbers, why such sums are slow, and how AlphaFold learned from fifty years of other people's measurements. You weigh the claims for programs that design medicines and materials, and you meet molecules that copy themselves. Last, you follow a computer's own atoms from the mine to the recycler.",
+  "text": "A chain of ten beads can be folded on squared paper in 2,034 different ways, and a real protein chain has hundreds of beads. This lesson asks how a protein finds her one shape, and whether a computer can find it too. You learn how a molecule is stored as numbers, why such sums are slow, and how AlphaFold learned from fifty years of other people's measurements. You weigh the claims for programs that design medicines and materials, and you meet molecules that copy themselves. Last, you follow a computer's own atoms from the mine to the recycler.",
   "art": "A chain of ten beads, five dark and five light, folded into a compact shape on squared paper, beside a laptop showing a twisted ribbon model of a protein."
  },
  "intro": {
@@ -49,7 +49,7 @@
    "concept": "A molecule as a list of numbers",
    "status": "defined",
    "definition": "A molecular model in a computer is a list that gives each atom's kind and its position. A bit is the smallest piece of stored information: a 0 or a 1.",
-   "description": "A computer holds numbers, stored as bits, and not atoms. To put a water molecule into a computer, you write down what each of its three atoms is and where it sits. A position needs three numbers: how far along, how far across and how far up. So water, H2O, is three labels and nine numbers. A protein of 5,000 atoms is 15,000 numbers. The program applies rules to the numbers and produces new numbers. Everything depends on whether the rules copy what real atoms do. The list is a model, as a map is a model of a town. It can be very useful and still leave things out.",
+   "description": "A bit is the smallest piece of stored information: a 0 or a 1. A computer holds numbers, stored as bits, and not atoms. To put a water molecule into a computer, you write down what each of its three atoms is and where it sits. A position needs three numbers: how far along, how far across and how far up. So water, H2O, is three labels and nine numbers. A protein of 5,000 atoms is 15,000 numbers. The program applies rules to the numbers and produces new numbers. Everything depends on whether the rules copy what real atoms do. The list is a model, as a map is a model of a town. It can be very useful and still leave things out.",
    "examples": [
     "The picture of a molecule on a screen, with coloured balls and sticks, is drawn from the list. Real atoms have no colour and no sticks.",
     "The Protein Data Bank, begun in 1971, shares the measured positions of the atoms in more than two lakh proteins and other large molecules, free for everyone.",
@@ -79,7 +79,7 @@
    "concept": "Why simulation is slow",
    "status": "defined",
    "definition": "A time step is the small jump in time between one calculation of the atoms' positions and the next. In molecular simulations it is about one femtosecond, a millionth of a billionth of a second.",
-   "description": "Atoms jiggle extremely fast. A bond stretches and shrinks about ten million million times a second. Each step of the computer must be much shorter than one jiggle, or the sums go wrong. So a step is about one femtosecond, a millionth of a billionth of a second. Simulating one millionth of a second therefore takes 1 millionth of a second ÷ 1 femtosecond = a thousand million steps, each with sums for every atom. In 1977 Andrew McCammon, Bruce Gelin and Martin Karplus ran the first protein simulation. It covered about nine millionths of a millionth of a second. Many proteins take a thousandth of a second or longer to fold. That gap is why folding could not simply be watched on a computer.",
+   "description": "A time step is the small jump in time between one calculation of the atoms' positions and the next. Atoms jiggle extremely fast. A bond stretches and shrinks about ten million million times a second. Each step of the computer must be much shorter than one jiggle, or the sums go wrong. So a step is about one femtosecond, a millionth of a billionth of a second. Simulating one millionth of a second therefore takes 1 millionth of a second ÷ 1 femtosecond = a thousand million steps, each with sums for every atom. In 1977 Andrew McCammon, Bruce Gelin and Martin Karplus ran the first protein simulation. It covered about nine millionths of a millionth of a second. Many proteins take a thousandth of a second or longer to fold. That gap is why folding could not simply be watched on a computer.",
    "examples": [
     "In 2000 Vijay Pande's group at Stanford University began Folding@home. Volunteers let their home computers run pieces of a simulation while idle, and lakhs of people joined.",
     "A specially built machine called Anton first reached a thousandth of a second for a small protein in about 2010.",
@@ -289,7 +289,7 @@
    "concept": "Directed evolution",
    "status": "defined",
    "definition": "Directed evolution is a laboratory method that improves a protein by making many slightly changed copies, testing them all, keeping the best, and repeating.",
-   "description": "Directed evolution improves a protein by making many slightly changed copies, testing them all, keeping the best, and repeating. It needs no prediction. In the 1990s the engineer Frances Arnold wanted enzymes, the proteins that speed up reactions, to work in conditions that living cells never meet. An enzyme turns a substance into a product while staying unchanged: substrate → product, with the enzyme helping and left over at the end. Arnold did not try to calculate what to change. She copied the gene for the enzyme with random small mistakes, made thousands of versions and tested which worked best. She took the winner and repeated the cycle. After a few rounds the enzyme was hundreds of times better, in ways nobody had predicted. She shared the Nobel Prize in Chemistry in 2018. Today the two roads are joined. Programs propose new proteins, and laboratory evolution polishes them.",
+   "description": "Directed evolution improves a protein by making many slightly changed copies, testing them all, keeping the best, and repeating. It needs no prediction. In the 1990s the engineer Frances Arnold wanted enzymes, the proteins that speed up reactions, to work in conditions that living cells never meet. An enzyme turns a substance into a product while staying unchanged: substrate + enzyme → product + enzyme. The enzyme stands on both sides because she is not used up. Arnold did not try to calculate what to change. She copied the gene for the enzyme with random small mistakes, made thousands of versions and tested which worked best. She took the winner and repeated the cycle. After a few rounds the enzyme was hundreds of times better, in ways nobody had predicted. She shared the Nobel Prize in Chemistry in 2018. Today the two roads are joined. Programs propose new proteins, and laboratory evolution polishes them.",
    "examples": [
     "Enzymes improved in this way are used to make medicines and washing powders with less waste.",
     "In 2003 David Baker's group designed by computer a small protein with a fold not known in any living being. They made the protein and measured that the chain folded as designed.",
@@ -865,7 +865,7 @@
   {
    "term": "Enzyme",
    "meaning": "A protein that speeds up a chemical reaction in living cells, such as the one that digests starch.",
-   "example": "Frances Arnold improved enzymes by directed evolution.",
+   "example": "The enzyme in saliva begins to turn starch in a chapati into sugar as you chew.",
    "art": "A scissor-shaped protein cutting a chain."
   },
   {
