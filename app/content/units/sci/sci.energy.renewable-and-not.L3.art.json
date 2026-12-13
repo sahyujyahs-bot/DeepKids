@@ -11,6 +11,10 @@
   "src": "media/img/sci.energy.renewable-and-not.L3/expl.4.webp",
   "drawn": true
  },
+ "summary": {
+  "src": "media/img/sci.energy.renewable-and-not.L3/summary.webp",
+  "credit": "Amcyrus2012 · CC BY 4.0 · Wikimedia Commons"
+ },
  "term.1": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.1.webp",
   "drawn": true
@@ -25,6 +29,10 @@
  },
  "term.13": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.13.webp",
+  "drawn": true
+ },
+ "term.16": {
+  "src": "media/img/sci.energy.renewable-and-not.L3/term.16.webp",
   "drawn": true
  },
  "term.2": {
@@ -53,6 +61,10 @@
  },
  "term.26": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.26.webp",
+  "drawn": true
+ },
+ "term.27": {
+  "src": "media/img/sci.energy.renewable-and-not.L3/term.27.webp",
   "drawn": true
  },
  "term.28": {
@@ -122,9 +134,5 @@
  "term.9": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.9.webp",
   "drawn": true
- },
- "summary": {
-  "src": "media/img/sci.energy.renewable-and-not.L3/summary.webp",
-  "credit": "Amcyrus2012 · CC BY 4.0 · Wikimedia Commons"
  }
 }
