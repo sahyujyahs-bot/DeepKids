@@ -21,3 +21,9 @@ expl.14 | A child speaking with lively gestures on one side and frowning at a pa
 expl.15 | A row of children at desks with birthday months above their heads, the youngest at one end wriggling on the chair. | warm flat illustration, notebook look, cream paper, no text
 expl.20 | An old dog with a grey muzzle standing at the wrong side of a door, with a family member kneeling beside them. | warm flat illustration, notebook look, cream paper, no text
 expl.21 | Two children on a step, one with a hand on the other's shoulder, and a grown-up in the doorway turning towards them to listen. | warm flat illustration, notebook look, cream paper, no text
+setup.a1.2 | A parent and child moving cards between four piles on a table and talking. | warm flat illustration, notebook look, cream paper, no text
+setup.a3.1 | Two people each with a coloured pencil, one writing in each column of a folded sheet. | warm flat illustration, notebook look, cream paper, no text
+setup.p1.1 | A child on a sofa with a notebook while a cartoon plays on a screen. | warm flat illustration, notebook look, cream paper, no text
+setup.ch1.1 | Three different people each holding a different pencil grip and drawing a spiral. | warm flat illustration, notebook look, cream paper, no text
+setup.g1.1 | A parent and child sitting either side of a table of cards with a score sheet and a pencil. | warm flat illustration, notebook look, cream paper, no text
+spot.4 | A child with headphones watching a cartoon on a small screen. | warm flat illustration, notebook look, cream paper, no text
