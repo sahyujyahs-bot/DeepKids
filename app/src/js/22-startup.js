@@ -712,8 +712,6 @@ document.addEventListener(
     b.classList.toggle("soft", !!undo);
     b.setAttribute("aria-pressed", String(!undo));
     b.closest(".fxpart")?.classList.toggle("done", !undo);
-    // folded rows: draw the page again so the tick and the "n of m done" counts follow (it keeps its place)
-    if (FXSI < 0 && b.closest(".fxpart")) fxDraw(-1, "");
     const clk = document.querySelector("#fxDlg .fxclock");
     if (clk) clk.textContent = fxClock(FXU);
     toast(undo ? "Marked as not done" : "Marked as done");

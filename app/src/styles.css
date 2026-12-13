@@ -7329,9 +7329,6 @@ header.top #backTop {
 .fxpbar .fxpt {
   margin-right: 52px; /* the heart sits here; the title never runs under it */
 }
-.fxpart > .fxrow {
-  padding: 0 14px 12px 66px; /* under the title, past the icon */
-}
 .fxc > .fxrow {
   padding: 0 18px 20px; /* a row of buttons at the foot of a card lines up with its text */
 }
