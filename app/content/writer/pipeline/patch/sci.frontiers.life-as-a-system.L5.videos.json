@@ -1,0 +1,38 @@
+{
+ "unit": "sci.frontiers.life-as-a-system.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Homeostasis and Negative/Positive Feedback",
+    "channel": "Amoeba Sisters",
+    "mins": 6,
+    "youtube": "Iz0Q9nTZCw4",
+    "why": "To see balancing and reinforcing loops in blood sugar and temperature."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Protein Folding",
+    "channel": "AskaBiologist",
+    "mins": 2,
+    "youtube": "yZ2aY5lxEGE",
+    "why": "To see a protein chain fold into a shape."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Sacred groves of India",
+    "channel": "Audiopedia",
+    "mins": 12,
+    "youtube": "2G-KuCeO8Lo",
+    "why": "To see how people and rules keep old sacred forests standing."
+   }
+  }
+ ]
+}

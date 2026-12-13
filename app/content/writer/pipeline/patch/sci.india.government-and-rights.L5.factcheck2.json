@@ -1,0 +1,29 @@
+{
+ "unit": "sci.india.government-and-rights.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "In 2011, 92 of every 100 women in Kerala could read, the highest of any large state. Why? Scholars give many reasons, and argue about their weight. A queen of Travancore ordered in 1817 that the state should pay for schooling. Missionaries opened schools for girls and for the lowest castes. Reformers such as Narayana Guru and Ayyankali fought for the right of every caste to enter school. Later governments spent heavily on schools and health. In Tamil Nadu, Periyar's Self-Respect Movement, from 1925, attacked caste and the idea that a wife is a husband's property. It promoted marriages with no priest and no dowry, which the state made legal in 1967. In 1989 Tamil Nadu gave Hindu daughters an equal share in joint family property."
+  },
+  {
+   "op": "set",
+   "path": "sources.science.7",
+   "value": "M. N. Srinivas, 'Some Reflections on Dowry', 1984. Veena Talwar Oldenburg, 'Dowry Murder', 2002. S. Anukriti, Sungoh Kwon and Nishith Prakash, World Bank work on dowry in rural India, 1960 to 2008 CE."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Old-text paraphrases (the Vajji conditions, the Tirukkural on birth, the Basavanna poets), kept without verse numbers: need a reader of the texts.",
+    "Tamil Nadu's 1967 and 1989 laws: the 1989 Hindu Succession (Tamil Nadu Amendment) Act was found to exist but its operative wording was not read; needs a legal reader.",
+    "The Bihar bicycle study: a large rise in girls' secondary enrolment was found, but the 'especially homes far from school' detail was not seen in the paper."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (13 Dec 2026): 14 confirmed (ages 25 and 30, the 14 days for money bills, 2011 census literacy 82 and 65 and child sex ratio 919, 2015 to 2016 farm census, 2019 time-use survey, Chattopadhyay and Duflo, Beaman, the dowry study of 40,000 marriages with 95 per cent, Kerala's 1817 order, Mary Roy 1986, the joint sitting of May 1961, Fatima Sheikh as a thinly recorded teacher), 0 corrected, 2 softened, 3 left."
+  }
+ ]
+}

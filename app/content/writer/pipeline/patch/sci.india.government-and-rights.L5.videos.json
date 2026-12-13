@@ -1,0 +1,38 @@
+{
+ "unit": "sci.india.government-and-rights.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "How A Bill Becomes A Law | Class 8 - Civics",
+    "channel": "BYJU'S",
+    "mins": 3,
+    "youtube": "mkFa63ePqVM",
+    "why": "To see the steps a bill takes in Parliament before it becomes a law."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Panchayati Raj - How India's Villages Work",
+    "channel": "Epified",
+    "mins": 4,
+    "youtube": "AC-p5q60asc",
+    "why": "To see how village government in India works, including the gram sabha."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "The Story of Savitribai Phule | The Mother of Indian Feminism",
+    "channel": "MINDIA",
+    "mins": 5,
+    "youtube": "FKQIpDDi7xQ",
+    "why": "To hear the story of Savitribai Phule, who helped open a school for girls in 1848."
+   }
+  }
+ ]
+}

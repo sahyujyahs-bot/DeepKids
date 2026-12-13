@@ -1,0 +1,27 @@
+{
+ "unit": "sci.india.unity-in-diversity.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "How James Prinsep decoded Brahmi and introduced us to Ashoka",
+    "channel": "Storytrails",
+    "mins": 6,
+    "youtube": "xCqcY-l6ic4",
+    "why": "To see how the script on Ashoka's stones and pillars was read again in 1837."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Akbar's Religious Policies: Ibadat Khana | Din-i-ilahi | Mughal Empire | Indian Medieval History",
+    "channel": "Examrace",
+    "mins": 4,
+    "youtube": "sLdOFtDDlDc",
+    "why": "To see the hall where Akbar invited teachers of many faiths to speak."
+   }
+  }
+ ]
+}
