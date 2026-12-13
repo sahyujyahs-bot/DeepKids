@@ -1,0 +1,38 @@
+{
+ "unit": "sci.energy.e-mc2.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "The physics behind Einstein’s most famous equation",
+    "channel": "TED-Ed",
+    "mins": 5,
+    "youtube": "gkTVlYDB21g",
+    "why": "To see what E = mc² says about the energy held in a body at rest."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Where Does the Sun's Energy Come From?",
+    "channel": "NASA Space Place",
+    "mins": 2,
+    "youtube": "GAGFC8-wn1g",
+    "why": "To see how the Sun gets its energy from hydrogen joining to make helium."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Lise Meitner and Nuclear Fission",
+    "channel": "AMS OpenMind",
+    "mins": 2,
+    "youtube": "6UvbdidT-qM",
+    "why": "To hear how Lise Meitner helped explain a split nucleus, and her part in the story."
+   }
+  }
+ ]
+}

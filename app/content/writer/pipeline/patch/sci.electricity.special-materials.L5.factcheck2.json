@@ -1,0 +1,44 @@
+{
+ "unit": "sci.electricity.special-materials.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.6.examples.0",
+   "value": "This kind of transistor was first made at Bell Laboratories in 1959, and shown in 1960, by Mohamed Atalla, born in Egypt, and Dawon Kahng, born in Korea. Nearly every transistor in the world today is of their kind."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.1",
+   "value": "Schrieffer was a student, and by his own account the idea for describing the paired electrons came to him on an underground train in New York."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.against",
+   "value": "The physicist Brian Skinner pointed out that two sets of their data showed the same pattern of random noise, which should not happen. No other laboratory has confirmed the effect. The authors revised their paper in 2019 and kept their claim, and as far as we found it has been neither retracted nor confirmed."
+  },
+  {
+   "op": "set",
+   "path": "story.text.14",
+   "value": "'There was a scientist who asked that,' said Vasuki aunty. 'C. V. Raman. A plain round skin makes many sounds at once, and they do not fit together, so the ear hears a thud. Raman found that the weight of the patch in the middle shifts those sounds until they fit, like the notes of a string. He wrote that the drum's acoustic perfection was a remarkable testimony to the inventiveness and musical taste of the people who first made it.'"
+  },
+  {
+   "op": "set",
+   "path": "story.note",
+   "value": "A made-up story set in Thanjavur in Tamil Nadu, a real centre of mridangam making. The people and the workshop are imagined. What is real: the black patch on the right-hand face of a mridangam is made from a paste of cooked rice and a dark mineral powder, built up in thin layers. C. V. Raman studied Indian drums and reported in 1920, and more fully in 1934, that the patch gives the drum overtones that fit together musically, which a plain skin does not have. The musician T. M. Krishna argues in his 2020 book Sebastian and Sons that mridangam makers, many of them from Dalit Christian families, have long been left on the edge of the music world. Pure silicon conducts poorly and doped silicon conducts well."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "One-Way Test: a red LED with a 100 ohm resistor on two fresh AA cells (about 10 milliamps) should be checked once by someone who knows electronics; the LED with the bulb in one loop may leave the bulb too dim to see",
+    "Tape Peel Test: that each peel gives a paler tape is expected and untried; a single layer cannot be seen by the eye",
+    "Tao Te Ching chapter 11 and Nagarjuna chapter 24 (paraphrases; need a reader of the texts); the story note on T. M. Krishna's book (sensitive: a person should confirm the wording is fair to the makers)"
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (13 Dec 2026): 18 confirmed, 3 corrected, 2 softened, 4 left."
+  }
+ ]
+}

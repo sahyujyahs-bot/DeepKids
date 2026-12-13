@@ -1,0 +1,38 @@
+{
+ "unit": "sci.states.strange-states.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Liquid crystals: a new type of LCD display screen",
+    "channel": "Institute of Physics",
+    "mins": 4,
+    "youtube": "DdhYPL87LZQ",
+    "why": "To see rod-shaped molecules that flow like a liquid but keep an order, and how a screen uses them."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Ben Miller experiments with superfluid helium - Horizon: What is One Degree?",
+    "channel": "BBC",
+    "mins": 4,
+    "youtube": "9FudzqfpLLs",
+    "why": "To see superfluid helium behave in strange ways in a BBC lab, shown by a scientist."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Bose Einstein Condensate Explained in Simple Words",
+    "channel": "Science ABC",
+    "mins": 4,
+    "youtube": "KJU4vZMHegg",
+    "why": "To see what a Bose-Einstein condensate is, in plain words, as a fifth state of matter."
+   }
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{
+"unit": "sci.electricity.special-materials.L5",
+"ops": [
+{
+"op": "set",
+"path": "quiz.3.why",
+"value": "The atoms of the melt line up with those of the seed crystal while the crystal is drawn up, and one cylinder of crystal grows."
+}
+]
+}
