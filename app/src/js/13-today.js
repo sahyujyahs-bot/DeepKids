@@ -1107,11 +1107,10 @@ Object.assign(ACT, {
       ui.qs = b.dataset.qs;
       ui.tq = "les";
     }
+    // go to the tab: a page open over it (More for today) or a popup is put away first
     const dl = document.getElementById("sheet");
-    if (dl?.open) {
-      ui.sheet = null;
-      dl.close();
-    }
+    ui.sheet = null;
+    if (dl?.open) dl.close();
     tab = b.dataset.tab;
     if (b.dataset.shopr) ui.shopr = b.dataset.shopr;
     if (b.dataset.seg) ui.seg = { ...(ui.seg || {}), [tab]: b.dataset.seg };

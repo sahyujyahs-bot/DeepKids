@@ -375,6 +375,8 @@ const NAV = [
 // The whole screen: the daily profile check, the main view (keeping its scroll place), then the
 // edit layer, the AI button and the way-finding bar
 function render() {
+  // Plan settings are a draft: leaving that page without Update plan puts the plan back as it was
+  if (ui.pkeep && !(isPage() && ui.sheet.mode === "profile" && ui.prof === "plan")) planRevert();
   _planMemo = {};
   try {
     drawAll();

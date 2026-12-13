@@ -232,6 +232,30 @@ function trackCard() {
 }
 // the class (or level) each chosen subject starts at: tap one to change it; the plan follows at once
 // what changed in the plan settings since the family last pressed Update plan: the snapshot is taken when they first look
+// what Plan settings can change; they are put back if the family leaves the page without pressing Update plan
+const PLANKEYS = [
+  "child",
+  "age",
+  "board",
+  "boards",
+  "unschool",
+  "interests",
+  "plus",
+  "subjects",
+  "levels",
+  "picked",
+  "hpd",
+  "mode",
+  "days",
+  "rfs",
+];
+function planRevert() {
+  const keep = ui.pkeep;
+  ui.pkeep = ui.psnap = null;
+  if (!keep) return;
+  PLANKEYS.forEach((k) => (k in keep ? (S[k] = keep[k]) : delete S[k]));
+  save();
+}
 const planSnap = () => ({
   track: trackName(),
   subjects: [...S.subjects],
@@ -239,6 +263,8 @@ const planSnap = () => ({
   interests: intSt().map((x) => x.t),
 });
 function planChanges() {
+  if (!ui.pkeep)
+    ui.pkeep = JSON.parse(JSON.stringify(Object.fromEntries(PLANKEYS.filter((k) => k in S).map((k) => [k, S[k]]))));
   const a = (ui.psnap = ui.psnap || planSnap()),
     b = planSnap(),
     out = [],
@@ -261,7 +287,7 @@ function planUpdateCard() {
   const C = planChanges();
   return `<section class="sec"><div class="card planupdate"><b class="h5">Update plan</b>${
     C.length
-      ? `<p class="sm">Your changes are saved. Today and Plan already follow them:</p><ul class="sm">${C.map((c) => `<li>${esc(c)}</li>`).join("")}</ul>`
+      ? `<p class="sm">Press Update plan to keep these changes. Leave without it and nothing changes:</p><ul class="sm">${C.map((c) => `<li>${esc(c)}</li>`).join("")}</ul>`
       : `<p class="sm muted">No changes yet. Change the track, a ${obLvlWord({ board: S.board }).toLowerCase()}, a subject or an interest above, and they show here.</p>`
   }<button class="btn sm self-start" data-act="planupdate" ${C.length ? "" : "disabled"}>Update plan</button></div></section>`;
 }
@@ -2142,7 +2168,7 @@ Object.assign(ACT, {
   },
   planupdate() {
     ui.planNew = planChanges();
-    ui.psnap = null;
+    ui.psnap = ui.pkeep = null;
     sfx("win");
     ui.sheet = null;
     if (sheet.open) sheet.close();
