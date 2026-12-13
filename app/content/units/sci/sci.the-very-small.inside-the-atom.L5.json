@@ -1557,46 +1557,286 @@
      "kind": "cards",
      "title": "40 element cards",
      "items": [
-      "Lithium (Li). Outer electrons: 1. Charge as an ion: plus 1.",
-      "Lithium (Li). Outer electrons: 1. Charge as an ion: plus 1.",
-      "Lithium (Li). Outer electrons: 1. Charge as an ion: plus 1.",
-      "Sodium (Na). Outer electrons: 1. Charge as an ion: plus 1.",
-      "Sodium (Na). Outer electrons: 1. Charge as an ion: plus 1.",
-      "Sodium (Na). Outer electrons: 1. Charge as an ion: plus 1.",
-      "Sodium (Na). Outer electrons: 1. Charge as an ion: plus 1.",
-      "Sodium (Na). Outer electrons: 1. Charge as an ion: plus 1.",
-      "Magnesium (Mg). Outer electrons: 2. Charge as an ion: plus 2.",
-      "Magnesium (Mg). Outer electrons: 2. Charge as an ion: plus 2.",
-      "Magnesium (Mg). Outer electrons: 2. Charge as an ion: plus 2.",
-      "Magnesium (Mg). Outer electrons: 2. Charge as an ion: plus 2.",
-      "Aluminium (Al). Outer electrons: 3. Charge as an ion: plus 3.",
-      "Aluminium (Al). Outer electrons: 3. Charge as an ion: plus 3.",
-      "Aluminium (Al). Outer electrons: 3. Charge as an ion: plus 3.",
-      "Nitrogen (N). Outer electrons: 5. Charge as an ion: minus 3.",
-      "Nitrogen (N). Outer electrons: 5. Charge as an ion: minus 3.",
-      "Oxygen (O). Outer electrons: 6. Charge as an ion: minus 2.",
-      "Oxygen (O). Outer electrons: 6. Charge as an ion: minus 2.",
-      "Oxygen (O). Outer electrons: 6. Charge as an ion: minus 2.",
-      "Oxygen (O). Outer electrons: 6. Charge as an ion: minus 2.",
-      "Fluorine (F). Outer electrons: 7. Charge as an ion: minus 1.",
-      "Fluorine (F). Outer electrons: 7. Charge as an ion: minus 1.",
-      "Fluorine (F). Outer electrons: 7. Charge as an ion: minus 1.",
-      "Fluorine (F). Outer electrons: 7. Charge as an ion: minus 1.",
-      "Sulphur (S). Outer electrons: 6. Charge as an ion: minus 2.",
-      "Sulphur (S). Outer electrons: 6. Charge as an ion: minus 2.",
-      "Sulphur (S). Outer electrons: 6. Charge as an ion: minus 2.",
-      "Chlorine (Cl). Outer electrons: 7. Charge as an ion: minus 1.",
-      "Chlorine (Cl). Outer electrons: 7. Charge as an ion: minus 1.",
-      "Chlorine (Cl). Outer electrons: 7. Charge as an ion: minus 1.",
-      "Chlorine (Cl). Outer electrons: 7. Charge as an ion: minus 1.",
-      "Chlorine (Cl). Outer electrons: 7. Charge as an ion: minus 1.",
-      "Phosphorus (P). Outer electrons: 5. Charge as an ion: minus 3.",
-      "Phosphorus (P). Outer electrons: 5. Charge as an ion: minus 3.",
-      "Helium (He). Full ring. Forms no ions. Dead card: it joins nothing.",
-      "Neon (Ne). Full ring. Forms no ions. Dead card: it joins nothing.",
-      "Argon (Ar). Full ring. Forms no ions. Dead card: it joins nothing.",
-      "Carbon (C). Outer electrons: 4. Shares, forms no ions here. Dead card: it joins nothing.",
-      "Silicon (Si). Outer electrons: 4. Shares, forms no ions here. Dead card: it joins nothing."
+      {
+       "f": "Lithium (Li). Outer electrons: 1. Charge as an ion: plus 1.",
+       "img": {
+        "src": "media/cards/L5-inside-the-atom-g1-0-a-li.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Lithium (Li). Outer electrons: 1. Charge as an ion: plus 1.",
+       "img": {
+        "src": "media/cards/L5-inside-the-atom-g1-0-a-li.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Lithium (Li). Outer electrons: 1. Charge as an ion: plus 1.",
+       "img": {
+        "src": "media/cards/L5-inside-the-atom-g1-0-a-li.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Sodium (Na). Outer electrons: 1. Charge as an ion: plus 1.",
+       "img": {
+        "src": "media/cards/L5-inside-the-atom-g1-0-a-na.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Sodium (Na). Outer electrons: 1. Charge as an ion: plus 1.",
+       "img": {
+        "src": "media/cards/L5-inside-the-atom-g1-0-a-na.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Sodium (Na). Outer electrons: 1. Charge as an ion: plus 1.",
+       "img": {
+        "src": "media/cards/L5-inside-the-atom-g1-0-a-na.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Sodium (Na). Outer electrons: 1. Charge as an ion: plus 1.",
+       "img": {
+        "src": "media/cards/L5-inside-the-atom-g1-0-a-na.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Sodium (Na). Outer electrons: 1. Charge as an ion: plus 1.",
+       "img": {
+        "src": "media/cards/L5-inside-the-atom-g1-0-a-na.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Magnesium (Mg). Outer electrons: 2. Charge as an ion: plus 2.",
+       "img": {
+        "src": "media/cards/L5-inside-the-atom-g1-0-a-mg.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Magnesium (Mg). Outer electrons: 2. Charge as an ion: plus 2.",
+       "img": {
+        "src": "media/cards/L5-inside-the-atom-g1-0-a-mg.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Magnesium (Mg). Outer electrons: 2. Charge as an ion: plus 2.",
+       "img": {
+        "src": "media/cards/L5-inside-the-atom-g1-0-a-mg.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Magnesium (Mg). Outer electrons: 2. Charge as an ion: plus 2.",
+       "img": {
+        "src": "media/cards/L5-inside-the-atom-g1-0-a-mg.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Aluminium (Al). Outer electrons: 3. Charge as an ion: plus 3.",
+       "img": {
+        "src": "media/cards/L5-inside-the-atom-g1-0-a-al.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Aluminium (Al). Outer electrons: 3. Charge as an ion: plus 3.",
+       "img": {
+        "src": "media/cards/L5-inside-the-atom-g1-0-a-al.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Aluminium (Al). Outer electrons: 3. Charge as an ion: plus 3.",
+       "img": {
+        "src": "media/cards/L5-inside-the-atom-g1-0-a-al.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Nitrogen (N). Outer electrons: 5. Charge as an ion: minus 3.",
+       "img": {
+        "src": "media/cards/L5-inside-the-atom-g1-0-a-n.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Nitrogen (N). Outer electrons: 5. Charge as an ion: minus 3.",
+       "img": {
+        "src": "media/cards/L5-inside-the-atom-g1-0-a-n.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Oxygen (O). Outer electrons: 6. Charge as an ion: minus 2.",
+       "img": {
+        "src": "media/cards/L5-inside-the-atom-g1-0-a-o.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Oxygen (O). Outer electrons: 6. Charge as an ion: minus 2.",
+       "img": {
+        "src": "media/cards/L5-inside-the-atom-g1-0-a-o.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Oxygen (O). Outer electrons: 6. Charge as an ion: minus 2.",
+       "img": {
+        "src": "media/cards/L5-inside-the-atom-g1-0-a-o.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Oxygen (O). Outer electrons: 6. Charge as an ion: minus 2.",
+       "img": {
+        "src": "media/cards/L5-inside-the-atom-g1-0-a-o.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Fluorine (F). Outer electrons: 7. Charge as an ion: minus 1.",
+       "img": {
+        "src": "media/cards/L5-inside-the-atom-g1-0-a-f.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Fluorine (F). Outer electrons: 7. Charge as an ion: minus 1.",
+       "img": {
+        "src": "media/cards/L5-inside-the-atom-g1-0-a-f.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Fluorine (F). Outer electrons: 7. Charge as an ion: minus 1.",
+       "img": {
+        "src": "media/cards/L5-inside-the-atom-g1-0-a-f.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Fluorine (F). Outer electrons: 7. Charge as an ion: minus 1.",
+       "img": {
+        "src": "media/cards/L5-inside-the-atom-g1-0-a-f.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Sulphur (S). Outer electrons: 6. Charge as an ion: minus 2.",
+       "img": {
+        "src": "media/cards/L5-inside-the-atom-g1-0-a-s.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Sulphur (S). Outer electrons: 6. Charge as an ion: minus 2.",
+       "img": {
+        "src": "media/cards/L5-inside-the-atom-g1-0-a-s.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Sulphur (S). Outer electrons: 6. Charge as an ion: minus 2.",
+       "img": {
+        "src": "media/cards/L5-inside-the-atom-g1-0-a-s.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Chlorine (Cl). Outer electrons: 7. Charge as an ion: minus 1.",
+       "img": {
+        "src": "media/cards/L5-inside-the-atom-g1-0-a-cl.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Chlorine (Cl). Outer electrons: 7. Charge as an ion: minus 1.",
+       "img": {
+        "src": "media/cards/L5-inside-the-atom-g1-0-a-cl.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Chlorine (Cl). Outer electrons: 7. Charge as an ion: minus 1.",
+       "img": {
+        "src": "media/cards/L5-inside-the-atom-g1-0-a-cl.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Chlorine (Cl). Outer electrons: 7. Charge as an ion: minus 1.",
+       "img": {
+        "src": "media/cards/L5-inside-the-atom-g1-0-a-cl.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Chlorine (Cl). Outer electrons: 7. Charge as an ion: minus 1.",
+       "img": {
+        "src": "media/cards/L5-inside-the-atom-g1-0-a-cl.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Phosphorus (P). Outer electrons: 5. Charge as an ion: minus 3.",
+       "img": {
+        "src": "media/cards/L5-inside-the-atom-g1-0-a-p.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Phosphorus (P). Outer electrons: 5. Charge as an ion: minus 3.",
+       "img": {
+        "src": "media/cards/L5-inside-the-atom-g1-0-a-p.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Helium (He). Full ring. Forms no ions. Dead card: it joins nothing.",
+       "img": {
+        "src": "media/cards/L5-inside-the-atom-g1-0-a-he.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Neon (Ne). Full ring. Forms no ions. Dead card: it joins nothing.",
+       "img": {
+        "src": "media/cards/L5-inside-the-atom-g1-0-a-ne.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Argon (Ar). Full ring. Forms no ions. Dead card: it joins nothing.",
+       "img": {
+        "src": "media/cards/L5-inside-the-atom-g1-0-a-ar.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Carbon (C). Outer electrons: 4. Shares, forms no ions here. Dead card: it joins nothing.",
+       "img": {
+        "src": "media/cards/L5-inside-the-atom-g1-0-a-c.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Silicon (Si). Outer electrons: 4. Shares, forms no ions here. Dead card: it joins nothing.",
+       "img": {
+        "src": "media/cards/L5-inside-the-atom-g1-0-a-si.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     },
     {
