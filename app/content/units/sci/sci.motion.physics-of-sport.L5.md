@@ -684,13 +684,10 @@ Jaya laid the three paper balls side by side along the marks in the sand, from t
 ## Jokes
 - What angle does a javelin thrower like best? *One that is acute.*
 - Why did the sprinter wear spikes at the starting line? *To get a grip on the race.*
-- Why do 30 degrees and 60 degrees go to the same place? *They add up to 90, so they are a perfect match.*
-- Why did the paper ball land only five metres away? *It was too light for the air.*
-- Why do kites make good teachers? *They always show you which way the wind blows.*
+- Why is a swinging cricket ball a good storyteller? *It never goes in a straight line.*
+- Why did the feather lose the throwing contest? *The air kept holding its hand.*
+- Why did the cricket ball sign up for dance class? *It wanted to learn to spin and turn.*
 - What do you call a ball thrown straight up? *A very short trip, with a long way down.*
-- Why does a spinner like a rough pitch? *It gives her something to grip.*
-- What did the physicist say to the thrower? *'Not bad, but your sum left out the air.'*
-- Why is a gilli like a clever dancer? *It tumbles all over the place, yet its balance point keeps one smooth path.*
 
 ## Connected maths
 - A ball is thrown at 12 metres per second with no air. Find its range at 15, 30 and 45 degrees, using range = speed × speed × angle number ÷ 9.8. The angle numbers are 0.5 for 15 degrees, 0.87 for 30 and 1 for 45. Which angle goes farthest? **About 7.3 metres at 15 degrees, 12.8 at 30 and 14.7 at 45. So 45 degrees goes farthest.**. Speed × speed = 144, and 144 ÷ 9.8 = 14.7. Multiply by each angle number: 14.7 × 0.5 = 7.3, 14.7 × 0.87 = 12.8, 14.7 × 1 = 14.7. (queues `math.lines-angles.angles.L5`)

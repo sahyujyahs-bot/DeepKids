@@ -2456,10 +2456,10 @@
     }
    },
    {
-    "t": "Roll the legs. Lay a pencil along one 40 cm edge. Roll the sheet tightly round the pencil towards the far edge. Tape the loose end down with 3 pieces of tape. Slide the pencil out. You have a tube 55 cm long. Make 3 of these. They are the legs."
+    "t": "Roll the legs. Lay a pencil along one 55 cm edge. Roll the sheet tightly round the pencil towards the far edge. Tape the loose end down with 3 pieces of tape. Slide the pencil out. You have a tube 55 cm long. Make 3 of these. They are the legs."
    },
    {
-    "t": "Roll the base tubes. Do the same, but start from a 55 cm edge. The tube is now 40 cm long. Make 4 of these. A tube is much stiffer than a flat sheet, as the pillar activity showed."
+    "t": "Roll the base tubes. Do the same, but start from a 40 cm edge. The tube is now 40 cm long. Make 4 of these. A tube is much stiffer than a flat sheet, as the pillar activity showed."
    },
    {
     "t": "Test squares and triangles. Tape the ends of 4 base tubes into a square, like a picture frame. Use one strip of tape at each corner, so the corner can swing. Stand it on the table and push the top edge sideways. Then tape 3 base tubes into a triangle and push it the same way. Which one keeps its shape?",
@@ -2547,7 +2547,57 @@
     }
    },
    {
-    "t": "Build it. Tape the foot of each leg to a corner of the triangle floor, 3 turns of tape round both tubes. Lean the legs together. Ask a friend to hold the tops. Tape the three leg tops to the outside of the cup, near its rim, spaced evenly. Stand the tower on the table."
+    "t": "Build it. Tape the foot of each leg to a corner of the triangle floor, 3 turns of tape round both tubes. Lean the legs together. Ask a friend to hold the tops. Tape the three leg tops to the outside of the cup, near its rim, spaced evenly. Stand the tower on the table.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 114,
+     "items": [
+      [
+       "paper",
+       "M65 60a30 30 0 1 0 60 0a30 30 0 1 0 -60 0"
+      ],
+      [
+       "fill",
+       "M91 30a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ],
+      [
+       "fill",
+       "M117 75a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ],
+      [
+       "fill",
+       "M65 75a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ]
+     ],
+     "text": [
+      [
+       95,
+       18,
+       "leg top"
+      ],
+      [
+       152,
+       86,
+       "leg top"
+      ],
+      [
+       38,
+       86,
+       "leg top"
+      ],
+      [
+       95,
+       64,
+       "cup"
+      ],
+      [
+       95,
+       110,
+       "cup seen from above"
+      ]
+     ]
+    }
    },
    {
     "t": "Test it. Does it stand by itself? Put the lemon in the cup. Count slowly to ten. Measure the height from the table to the cup's rim. Write the result in the table. Does it lean or wobble?",
@@ -2716,7 +2766,84 @@
     "t": "Now make the real card on the second A4 sheet. Use your corrected plan. Press the creases hard and push the lips and the step through carefully. Open and close it 10 times before you decorate it."
    },
    {
-    "t": "Decorate. With the card open, colour the inside of the mouth red and draw teeth. Draw the crocodile's eyes on the fold just above the mouth. Draw the river around him. Colour the front of the step green. Glue a bird to it. Keep the glue away from the creases."
+    "t": "Decorate. With the card open, colour the inside of the mouth red and draw teeth. Draw the crocodile's eyes on the fold just above the mouth. Draw the river around him. Colour the front of the step green. Glue a bird to it. Keep the glue away from the creases.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 118,
+     "items": [
+      [
+       "paper",
+       "M10 3h100v105h-100Z"
+      ],
+      [
+       "fold",
+       "M60 3V108"
+      ],
+      [
+       "fill",
+       "M52 20a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "fill",
+       "M62 20a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "red",
+       "M60 36L36 50L60 64L84 50Z"
+      ],
+      [
+       "fill",
+       "M60 80h24v14h-24Z"
+      ],
+      [
+       "paper",
+       "M68 74a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ],
+      [
+       "thin",
+       "M14 106q5 -4 10 0t10 0t10 0"
+      ],
+      [
+       "thin",
+       "M70 20H116"
+      ],
+      [
+       "thin",
+       "M84 50H116"
+      ],
+      [
+       "thin",
+       "M84 87H116"
+      ],
+      [
+       "thin",
+       "M46 106H116"
+      ]
+     ],
+     "text": [
+      [
+       160,
+       24,
+       "eyes on the fold"
+      ],
+      [
+       160,
+       54,
+       "red mouth, teeth"
+      ],
+      [
+       160,
+       91,
+       "green step, bird"
+      ],
+      [
+       160,
+       110,
+       "river all round"
+      ]
+     ]
+    }
    },
    {
     "t": "Make the cover. Fold a sheet in half. Glue the back of each half of the card to the inside of the cover, keeping glue 2 cm away from the mouth and 1 cm away from the step. Close it and check it opens and shuts well."

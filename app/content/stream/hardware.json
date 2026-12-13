@@ -455,7 +455,61 @@
     }
    },
    {
-    "t": "Turn the card over. With a pencil, write a plus sign beside the long leg and a minus sign beside the short leg. Bend the long leg to the left and the short leg to the right, flat against the card. The two legs must not touch each other."
+    "t": "Turn the card over. With a pencil, write a plus sign beside the long leg and a minus sign beside the short leg. Bend the long leg to the left and the short leg to the right, flat against the card. The two legs must not touch each other.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 120,
+     "items": [
+      [
+       "paper",
+       "M10 6h170v92h-170Z"
+      ],
+      [
+       "cut",
+       "M58 30L36 30"
+      ],
+      [
+       "cut",
+       "M66 30L84 30"
+      ],
+      [
+       "dark",
+       "M56 30a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "dark",
+       "M64 30a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ]
+     ],
+     "text": [
+      [
+       30,
+       20,
+       "+"
+      ],
+      [
+       78,
+       20,
+       "−"
+      ],
+      [
+       36,
+       48,
+       "long leg"
+      ],
+      [
+       84,
+       48,
+       "short leg"
+      ],
+      [
+       95,
+       114,
+       "back of the card, legs bent flat"
+      ]
+     ]
+    }
    },
    {
     "t": "Draw the paths for the foil in pencil. The first path goes from the long leg, down the card and along the bottom to a circle the size of the cell. Draw that circle near the bottom edge. The second path goes from the short leg, along the top and down the right side. It stops a finger-width before the circle.",
@@ -3442,7 +3496,43 @@
     }
    },
    {
-    "t": "Cut a small card disc and push it onto the motor shaft, or tape it on. Draw one thick dark mark on its edge. Now you can see how fast the motor turns. Use the words fast, slow or stopped."
+    "t": "Cut a small card disc and push it onto the motor shaft, or tape it on. Draw one thick dark mark on its edge. Now you can see how fast the motor turns. Use the words fast, slow or stopped.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 112,
+     "items": [
+      [
+       "paper",
+       "M57 56a38 38 0 1 0 76 0a38 38 0 1 0 -76 0"
+      ],
+      [
+       "dark",
+       "M92 56a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "fill",
+       "M87 18L103 18L101 32L89 32Z"
+      ]
+     ],
+     "text": [
+      [
+       95,
+       12,
+       "one thick dark mark"
+      ],
+      [
+       95,
+       76,
+       "shaft"
+      ],
+      [
+       95,
+       108,
+       "card disc on the motor shaft"
+      ]
+     ]
+    }
    },
    {
     "t": "Test the shade. Cover half of the panel with your hand. Then cover all of it. Then let the shadow of one finger fall across it. Write what the disc does each time.",

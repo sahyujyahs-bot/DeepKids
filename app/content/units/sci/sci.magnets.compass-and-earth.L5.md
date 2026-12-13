@@ -764,7 +764,7 @@ Ritu took the compass and held it level. She moved it towards the watch, and awa
 - Why did the physics teacher refuse to lend her compass to the ship's captain? *She said she did not want to lose her bearings.*
 - A girl asked the compass adjuster, 'Which way is north?' What did the adjuster say? *'Do you want the real one, or the one with the table of errors?'*
 - Why did the researcher take off her steel watch before reading the compass? *Because she wanted to read the Earth, not her wristwatch.*
-- What is a ship adjuster's favourite kind of table? *A table of errors, because it helps put things right.*
+- Why does a compass always win arguments? *It always has a point.*
 - How many physicists does it take to find north? *Only one, but she has to take off her bangles, her keys and her phone first.*
 - Why did the researchers wrap coils round the hatchling tank? *So they could turn north without turning the tank.*
 - What did the scientist say after listening to earthquake waves cross the Earth's core? *'I cannot see it, but it sounds liquid!'*

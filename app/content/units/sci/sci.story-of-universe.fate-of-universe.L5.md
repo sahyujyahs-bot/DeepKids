@@ -753,13 +753,13 @@ He said his cousin had not mentioned that.
 - Henrietta Leavitt's rule made far distances measurable, and she never won a Nobel Prize. Who else deserves credit when a big discovery is made?
 
 ## Jokes
-- Why did the dots on the paper strip never move along the paper? *The paper between them did all the stretching.*
+- Why did the galaxy move out? *It needed some space.*
 - What did the astronomer say about the universe ending in ice? *Give me another thousand million years and I will tell you.*
 - Why is dark energy such a bad name? *Because nobody knows the dark part or the energy part.*
-- What is a physicist's favourite number? *Five. Anything less and the paper waits.*
+- What did the universe say when somebody asked for a little space? *'I have plenty, and more every day.'*
 - How long is a thousand million years? *About twelve million long lives, one after another, with no tea break.*
 - Why should you drink your tea before reading about the heat death? *By the time you finish the page, it will be at room temperature.*
-- Why did the physicist bring a ruler to the lecture on the big rip? *To measure how fast the gaps were growing.*
+- Why did the astronomer book her holiday for next year anyway? *The universe is not planning to end any time soon.*
 - How do you know a headline about space is honest? *It has the word maybe in it before the exciting part.*
 - Where is the centre of the expansion of the universe? *Everywhere you stand, and nowhere in particular.*
 

@@ -675,7 +675,7 @@ Deepa pinned the torn red balloon to the wall beside the calendar. She ruled fou
 ## Jokes
 - Why did the forecaster carry both a sunhat and an umbrella? *She said 50 out of 100, and she believes in both.*
 - What is a forecaster's favourite number? *Seventy. It is a sure maybe.*
-- Why does a radiosonde come down under a parachute? *Because what goes up must come down, and a soft landing keeps the instruments safe.*
+- Why did the weather balloon get promoted? *It is always going up in the world.*
 - What do you call a forecast of 100 out of 100 rain in Cherrapunji? *A good guess.*
 - Why did the forecaster take a ladder to work? *She wanted to check the high pressure.*
 - How does a forecaster pay for her coffee? *With a chance of change.*

@@ -751,15 +751,15 @@ The old woman thought for a moment. 'I think both,' she said. 'The edge keeps gr
 - What would happen to the forest if all trees lived only five years? Who would be missing?
 
 ## Jokes
-- Why is reading tree rings like reading a diary? *Each year gets one page, and the wet years get the widest pages.*
+- How does a tree keep count of birthdays? *One ring a year.*
 - How long is the calendar of an adult mayfly? *One page, and sometimes you tear it off the same day.*
 - A neighbour who is eighty was handed a new phone game. What happened next? *She won three rounds before the child had finished explaining the rules.*
 - Why do visitors call one banyan tree a forest? *With so many trunks, one tree looks like a whole wood.*
 - Why does a teak tree never need a birthday cake? *Her rings already count the years.*
-- Why does a dry seed in a tin not need a watch? *She starts when the rain comes, not when the clock says so.*
+- What alarm clock wakes a sleeping seed? *The monsoon rain.*
 - A tortoise and a hare both cross a finish line. Which of them is older? *Usually the tortoise, by about a hundred and forty years.*
 - Why do elders make the best librarians? *They are full of stories, and nobody has to whisper to ask for one.*
-- Why did the island opossums in no hurry take their time growing old? *No hunters were chasing them, so there was no need to rush.*
+- What did the grandfather say when the child asked how old he was? *Old enough to know better, young enough to race you!*
 
 ## Connected maths
 - About 60 billion of your 30 trillion cells, which is 6,000 crore, die and are replaced in one day. How many days would it take to replace all 30 trillion cells at that rate? Why is the real answer different? **500 days. In real bodies some cells are replaced in days and some are kept for life, so the answer is different for each part of the body.**. 30 trillion is 30,000 billion, and 30,000 ÷ 60 = 500. The gut lining is renewed in a few days. Most nerve cells in the brain are never replaced. So one number cannot describe the whole body. (queues `math.number-sense.place-value.L5`)

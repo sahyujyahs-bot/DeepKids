@@ -450,5 +450,40 @@
         "Take your last measurement. Then read your record: which way did the marks move along the skyline, and by how many fists? Write the sentence at the bottom of your page."
       ]
     ]
+  },
+  "wonderwall": {
+    "days": 7,
+    "checks": [
+      [
+        2,
+        3,
+        "Write today's question on a slip and stick it on the wall. If you have none, look at one thing for a minute, then write what you wonder."
+      ],
+      [
+        7,
+        10,
+        "Last day. Stop at ten slips, read every slip aloud and sort them into Look up, Try it and Open. Then do the last three steps."
+      ]
+    ]
+  },
+  "invent": {
+    "days": 14,
+    "checks": [
+      [
+        2,
+        3,
+        "Use one of your new words today without explaining it. When someone else uses it, make a mark on your tally sheet."
+      ],
+      [
+        8,
+        5,
+        "Week 2 starts. Start a new column on your tally sheet. Which word is spreading, and which has stopped?"
+      ],
+      [
+        14,
+        10,
+        "Last day. Add up the marks for each word, find the winner, and write why you think it spread."
+      ]
+    ]
   }
 }

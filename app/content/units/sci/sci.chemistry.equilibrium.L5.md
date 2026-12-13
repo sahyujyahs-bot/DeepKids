@@ -692,16 +692,14 @@ The question was: if the sun stopped, and the rain stopped, and nothing came in 
 - Is it fair to blame anybody for the sea turning more acid? Who, and why?
 
 ## Jokes
-- Why did the chemistry class bring a see-saw to the lesson? *To show that when you push one end down, the whole plank has to move.*
-- How is a salt pan like a busy railway platform? *The same number of people get on as get off, so it looks the same all day.*
-- Why did the cook stand beside the sauce all afternoon? *Somebody had to keep taking the water away.*
+- What did the reaction say when it could go both ways? *I'm in two minds!*
+- How does a reaction that goes both ways end up? *In a tie.*
+- What did the reaction say when you added more of its ingredient? *Fine, I'll use it up.*
 - What do a catalyst and a lift have in common? *Both get you there sooner, and neither changes which floor you wanted.*
-- Why do salt makers dislike a cloudy monsoon sky? *No sun, no drying, no salt that day.*
 - How many parts in every 100 does an ammonia plant make on one pass? *About fifteen, so the gas goes round again, like an auto-rickshaw on a loop.*
-- Why did the two tumblers never go quiet? *The straws kept carrying water both ways, even when the levels held still.*
 - What is the worst weather for a salt pan? *Rain, because it waters the pan down.*
-- Why does a fizzy drink come with a lid? *The lid keeps the gas in the drink and the drink off the table.*
-- How can you tell a settled reaction from a stopped one? *Measure twice, and look for marked atoms crossing over.*
+- Why did the open bottle of fizzy drink go flat? *All its bubbly friends had left.*
+- Why did the reaction in balance look asleep? *It was running on the spot.*
 
 ## Connected maths
 - Water takes 36 grams of salt for every 100 grams of water. How much salt will 250 grams of water take? **90 grams**. 250 is two and a half times 100, so multiply 36 by two and a half to get 90. (queues `math.fractions.ratio-and-proportion.L5`)

@@ -743,12 +743,12 @@ Padma did not answer. The water went on falling.
 
 ## Jokes
 - Why did the electrician bring a ladder to the power station? *She had heard that the voltage was high.*
-- Why was Rani so good at debating? *Every time someone pushed, she pushed back, just like Lenz's law.*
+- Why did the magnet get a job at the power station? *It had a very attractive personality.*
 - What did the cyclist say about her dynamo lamp? *'I pay for every ray of it with my own legs!'*
 - Why does a coil with more turns give a bigger push? *Because every turn counts.*
 - What did the grid operator say when the frequency started to fall? *'Time to step up!'*
-- Why did the teacher put the toy motor in the cupboard with its wires joined? *She said it was getting too stiff to move on its own.*
-- What did the physics teacher say about the magnet resting inside the coil? *'Nothing changes, so nothing happens.'*
+- What do you call a spinning coil that lights a bulb? *A bright idea.*
+- Why was the coil bored? *The magnet just sat there and did nothing.*
 - How did the child say a hand-crank torch was different from a battery torch? *'With the battery torch you press a button. With this one the button presses you back!'*
 
 ## Connected maths

@@ -728,9 +728,8 @@ At the door Ilakkiya looked back once more at the ridge. Somewhere out there her
 - What did the astronaut say about the space band? *'Great show, but not a note crossed the gap.'*
 - Why did Ilakkiya stop counting at nineteen and run indoors? *The thunder had just arrived, and the flash was already old news.*
 - What is the quietest way to travel from star to star? *By light, and by radio. Sound would not even get out of the house.*
-- Why did the drummer at the back of the hall play a little early? *The sound takes time to cross the hall, and she wanted her beat to arrive on time.*
+- Who always gets the last word in a canyon? *The echo, and it only repeats yours.*
 - Why did the teacher ask the class to clap in the playground? *She said they would get a better response from the far wall.*
-- Why was the swiftlet never lost in the dark cave? *She only had to listen for the echoes of her own clicks.*
 - What is the best way to meet your own voice? *Shout at a far hill and wait a few seconds.*
 
 ## Connected maths

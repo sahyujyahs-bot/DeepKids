@@ -727,11 +727,11 @@ Sowmya looked at the two books side by side on the counter. One total was kept b
 ## Jokes
 - What do you get when two lumps of clay collide? *A sticky situation.*
 - Why do physicists never lose any money? *Because it only ever moves to another pocket.*
-- How is a kolam like a conservation law? *Turn it round and it looks the same.*
-- How many pockets does a carrom board have? *Four. A physicist's energy ledger has more: movement, height, springs, heat, sound, light and food.*
+- What did the boat say when the child jumped off the front? *'Thanks for the push!'*
+- Where does a ball's energy go when it stops bouncing? *Into a little warmth, a little sound, and a very tired ball.*
 - What is a tired parent's version of the conservation of energy? *Energy is never lost. After a long day it has simply moved to the pocket marked 'tea'.*
 - What kind of account does a rubber band keep? *A stretch account.*
-- How fast does the Moon move away from the Earth? *About as fast as your fingernails grow.*
+- Why is the Moon like a polite guest on a crowded bench? *It keeps moving over, a few centimetres each year.*
 - Why did the dancer's chakkar speed up when she drew her arms in? *Her spin had nowhere to go but faster.*
 
 ## Connected maths

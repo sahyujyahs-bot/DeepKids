@@ -64,6 +64,6 @@ Mark any video to remove. Each id was found by a title and channel search and ch
 | sci.forces.four-forces.L5 | Episode 10: Bibha Chowdhuri: The Forgotten Pioneer of Cosmic Rays | The Science Odyssey | 5 | 2K4gInvV2Bw | To hear about Bibha Chowdhuri, an Indian physicist who studied particles that arrive on Earth from space, called cosmic rays. | Not watched; judged by title and channel. Small channel (about 180 views); preview before keeping. |
 
 ## Blank slots (nothing good found)
-- sci.weather.ice-ages.L5, slot 3: India's ice core lab in Goa: the only match was a news feature on NCPOR's general work, not on the ice core. Left blank.
-- sci.genetics.mutations.L5, slot 1: DNA repair (Lindahl, Sancar, Modrich): the short clips were news items, and the longer explainers were pitched at adults. Left blank.
+- sci.weather.ice-ages.L5, slot 3: filled on 13 Dec with ThePrint's report on NCPOR Goa (ice cores, laboratory). About 9 minutes, a news report: please watch.
+- sci.genetics.mutations.L5, slot 1: filled on 13 Dec with HHMI BioInteractive's 1:18 Mismatch Repair animation (Modrich's work). Pitched at older students: please watch.
 

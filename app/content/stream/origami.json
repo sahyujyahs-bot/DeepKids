@@ -1382,7 +1382,7 @@
  },
  {
   "id": "box",
-  "name": "Fold a masu box",
+  "name": "Fold an open paper box with four walls",
   "level": 4,
   "col": "soil",
   "paper": "diamond",

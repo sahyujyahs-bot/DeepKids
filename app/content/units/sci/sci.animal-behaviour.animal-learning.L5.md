@@ -718,12 +718,12 @@ The neem tree dropped a few leaves on the quiet courtyard, one by one. Meera loo
 ## Jokes
 - What do you call a dog who drools whenever a bell rings? *Well trained, and a little damp.*
 - What did the trainer say to the dog who spun in a circle? *That went well, but let's not go round and round about it.*
-- Why is the thirsty crow story so uplifting? *Because every pebble makes the water rise.*
+- What did the crow say when the pebbles raised the water to the top? *That was a pebble-ous idea!*
 - Why was the teacher so quiet in the Clap Game? *She was all clap and no talk.*
-- What do you call a rat who always presses the lever? *A press agent.*
-- Why is it hard to stop checking a phone? *Because the next ping might be the one.*
+- What did the rat say after learning that the lever gives food? *I'm pressed for time, lunch is calling!*
+- How do you teach a parrot a new word? *Say it again, and again, and again, and again.*
 - What does a scientist say to a tired learner in a maze? *Take a turn for the better.*
-- Why did the horse stop tapping when the people looked away? *Because the show was over and the cue was gone.*
+- What did the horse say when the crowd stopped nodding? *Neigh, I need a hint!*
 
 ## Connected maths
 - A tumbler is 5 centimetres wide, so its base covers about 20 square centimetres. A pebble takes up 10 cubic centimetres. By how many centimetres does one pebble raise the water? How many such pebbles raise it by 4 centimetres? **0.5 centimetres, and 8 pebbles**. A pebble of 10 cubic centimetres in a base of 20 square centimetres raises the water by 10 ÷ 20 = 0.5 centimetres. To raise it by 4 centimetres: 4 ÷ 0.5 = 8 pebbles. (queues `math.measurement.volume.L5`)

@@ -652,10 +652,9 @@ Janani put the letter into the notebook, between the page of dry June and the pa
 - Why are weather scientists good at see-saws? *They know all about pressure at both ends.*
 - What did the farmer in Thanjavur say about the late monsoon? *It is a bit of a drip.*
 - Why do anchoveta swim in big groups? *It is a school of thought.*
-- Why did the Trade Wind Tray need a towel? *Because every good experiment has a bit of a spill-over.*
-- What is the quietest traveller across the Pacific? *The Kelvin wave. It takes two months, lifts the sea by a few centimetres, and no sailor notices it.*
+- What did the farmer say to the first monsoon cloud? *'You took your time!'*
 - What does a farmer say when the monsoon is late? *Let us rain-check the plan.*
-- Why did the weather scientist visit both Tahiti and Darwin? *To see both ends of the see-saw.*
+- Why is La Niña always the cool one? *She brings cooler water to the Pacific.*
 
 ## Connected maths
 - A bulge of warm water moves at 2.5 metres each second. How many days does it take to cross 15,000 kilometres of the Pacific? **About 69 days, a little over two months.**. 15,000 kilometres is 15,000,000 metres. 15,000,000 divided by 2.5 is 6,000,000 seconds. 6,000,000 divided by 86,400 seconds in a day is about 69 days. (queues `math.multiplication.scaling.L4`)
