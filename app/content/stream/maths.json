@@ -3221,7 +3221,7 @@
     "t": "Colour the six triangles on top with colour one. Turn the hexagon over. Colour all six triangles on this side with colour two. Two faces are done. The third face is hidden inside."
    },
    {
-    "t": "Now flex. Fold the hexagon in half along a line from one corner to the opposite corner. Hold it like a half-hexagon. Push the two ends of the folded edge gently towards each other. The middle opens like a flower. A blank face appears. If it will not open, pinch a different pair of corners and try again. Colour the blank face with colour three. Write the three colours in the order you found them.",
+    "t": "Now flex. Pinch two neighbouring triangles together, so that the fold between them points towards you. Push the corner opposite them in towards the middle. The middle opens like a flower, and a blank face appears. If it will not open, pinch the next pair of neighbours and try again. Colour the blank face with colour three. Write the three colours in the order you found them.",
     "pic": {
      "k": "cards",
      "c": [

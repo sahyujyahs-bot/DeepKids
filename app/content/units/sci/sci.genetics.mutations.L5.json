@@ -2938,13 +2938,12 @@
  "links": [],
  "videos": [
   {
-   "title": "How cells repair DNA: the work of Lindahl, Sancar and Modrich",
-   "channel": "To find: the Nobel Prize site, TED-Ed or a university animation",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see repair enzymes cutting out damage and filling the gap by reading the other strand.",
-   "check": "Not yet chosen. Choose a short, clear animation that shows the cut-and-fill repair, and read the description first."
+   "title": "Mismatch Repair",
+   "channel": "HHMI BioInteractive",
+   "mins": 2,
+   "youtube": "V6NzxmALhRM",
+   "why": "To see a repair enzyme find a wrong letter in a copied strand, cut it out and fill the gap by reading the other strand.",
+   "check": "Short animation made to show the repair work of Paul Modrich (Nobel Prize 2015); pitched at older students, so a grown-up may need to talk it through. Not watched."
   },
   {
    "title": "Scientist Storytime: The Woman Who Discovered \"Jumping Genes\"",

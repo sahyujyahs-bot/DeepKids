@@ -765,15 +765,62 @@ const SEARCHSKIP = new Set(
   ),
 );
 // "EscapeGravity" is two words; "dreams", "dreaming" and "dream" are one (the plural and -ing are dropped, and a word start finds the rest)
+const stemWord = (w) => w.replace(/(ies|ing|es|s)$/, (m) => (w.length - m.length >= 4 ? "" : m));
 const searchWords = (q) =>
   String(q)
     .replace(/([a-z])([A-Z])/g, "$1 $2")
     .toLowerCase()
     .split(/[^a-z0-9]+/)
     .filter((w) => w.length > 2 && !SEARCHSKIP.has(w))
-    .map((w) => w.replace(/(ies|ing|es|s)$/, (m) => (w.length - m.length >= 4 ? "" : m)));
+    .map((w) => spellFix(stemWord(w)));
+// the words our own content uses (stemmed), found once, so a slip of the keys still finds things
+let _vocab = null;
+function vocab() {
+  const U = allUnits();
+  if (_vocab?.U !== U) {
+    const set = new Set();
+    U.forEach((u) =>
+      unitHay(u)
+        .split(/[^a-z0-9]+/)
+        .forEach((w) => w.length > 3 && set.add(stemWord(w))),
+    );
+    _vocab = { U, set };
+  }
+  return _vocab.set;
+}
+// one letter wrong, missing, extra or two swapped ("audrino" for "arduino"), same first letter, 5 or more letters
+function oneOff(a, b) {
+  if (a[0] !== b[0] || Math.abs(a.length - b.length) > 1) return false;
+  let i = 0;
+  while (i < a.length && a[i] === b[i]) i++;
+  const A = a.slice(i + 1),
+    B = b.slice(i + 1);
+  return (
+    A === B ||
+    a.slice(i) === b.slice(i + 1) ||
+    a.slice(i + 1) === b.slice(i) ||
+    (a[i] === b[i + 1] && a[i + 1] === b[i] && a.slice(i + 2) === b.slice(i + 2))
+  );
+}
+function spellFix(w) {
+  if (w.length < 5 || vocab().has(w)) return w;
+  for (const v of vocab()) if (oneOff(w, v)) return v;
+  return w;
+}
 // the word starts a word in the text (so "fraction" finds "fractions", and "use" does not find "because")
 const startsWord = (hay, w) => new RegExp("\\b" + w).test(hay);
+function unitHay(u) {
+  const X = u.board === "unit" ? DATA.units?.[u.c?.unit] : null;
+  return (
+    u.title +
+    " " +
+    (u.c?.covers || "") +
+    " " +
+    (u.gen?.summary || "") +
+    " " +
+    [X?.topic, X?.subtopic, X?.summary?.text].join(" ")
+  ).toLowerCase();
+}
 function topicHits(q, min = 1, max = 12) {
   q = q.trim().toLowerCase();
   if (!q) return [];
@@ -782,16 +829,7 @@ function topicHits(q, min = 1, max = 12) {
   return allUnits()
     .filter((u) => !chapterBoards.includes(u.board) || (onBoardTrack() && boardsOn().includes(u.board)))
     .map((u) => {
-      const X = u.board === "unit" ? DATA.units?.[u.c?.unit] : null,
-        hay = (
-          u.title +
-          " " +
-          (u.c?.covers || "") +
-          " " +
-          (u.gen?.summary || "") +
-          " " +
-          [X?.topic, X?.subtopic, X?.summary?.text].join(" ")
-        ).toLowerCase();
+      const hay = unitHay(u);
       let sc = hay.includes(q) ? 5 : 0;
       words.forEach((w) => {
         if (startsWord(hay, w)) sc++;
