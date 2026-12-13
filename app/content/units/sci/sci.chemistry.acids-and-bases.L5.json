@@ -3,12 +3,12 @@
  "title": "Acids and bases: strong and weak acids, buffers that keep blood steady, and what acids really are",
  "level": 5,
  "summary": {
-  "text": "Vinegar and the liquid in a car battery are both acids, yet one goes on a salad and the other must never be touched. What makes one acid gentle and another fierce? In this lesson you find out what every acid hands over, and why 'strong' does not mean 'a lot'. You test this with cabbage water, lemon juice and baking soda, counting drops until a steady colour suddenly breaks. Then you see how your own blood stays steady all day, with help from your breath and your kidneys.",
+  "text": "Vinegar and the liquid in a car battery are both acids, yet one goes on a salad and the other must never be touched. What makes one acid gentle and another fierce? In this lesson you find out what is transferred in the chemical reaction between an acid and a base. You also learn why a strong acid is not the same as a concentrated one. Strength is how readily an acid gives up its proton. Concentration is how much acid there is. You test this with cabbage water, lemon juice and baking soda, counting drops until a steady colour suddenly breaks. Then you see how your own blood stays steady all day, with help from your breath and your kidneys.",
   "art": "A glass of cabbage water in three colours side by side, a lemon, a spoon of baking soda, and a drawn pair of lungs and kidneys linked to a drop of blood."
  },
  "intro": {
   "hook": "Lemon juice, vinegar and the liquid in a car battery are all acids. You can squeeze the first on rice and put the second on a salad. You must never touch the third. What makes an acid gentle or fierce? And your muscles pour acid into your blood all day. How does your blood stay almost exactly the same?",
-  "text": "Lemon, vinegar and tamarind hold acids. Baking soda and soap are bases. In this lesson you find out what is handed over when an acid meets a base: a tiny charged piece called a proton. You see why some acids hand it over readily and others hardly at all. You learn how a pair of partner molecules can hold a liquid steady. With cold cabbage water, lemon juice and baking soda, you count drops and watch a steady colour break. Then you see how your own body does the same job, all day and all night.",
+  "text": "Lemon, vinegar and tamarind hold acids. Baking soda and soap are bases. In this lesson you find out what is transferred in the chemical reaction when an acid meets a base. It is a tiny charged piece called a proton, and it moves from the acid to the base. You see why some acids give up their proton readily and others hardly at all. You learn how a pair of partner molecules can hold a liquid steady. With cold cabbage water, lemon juice and baking soda, you count drops and watch a steady colour break. Then you see how your own body does the same job, all day and all night.",
   "art": "A child with a spoon of baking soda over a glass of purple cabbage water, a lemon cut in half, and a dropper made from a straw."
  },
  "outcomes": [
@@ -82,22 +82,22 @@
    "concept": "Every acid can give away a hydrogen ion, which is a bare proton, and in water the proton sits on a water molecule",
    "status": "defined",
    "definition": "A hydrogen atom is one proton and one electron. Take the electron away, and a lone proton is left. That is a hydrogen ion, written H+. Every acid can give one away. In water, each one attaches to a water molecule.",
-   "description": "What do lemon juice, vinegar and tamarind water share? To answer, look at the smallest atom. Everything is made of atoms. Hydrogen is the smallest. A hydrogen atom has one proton in the centre, with positive charge, and one electron around it, with negative charge. Take the electron away, and only the proton is left. That bare proton is called a hydrogen ion, written H+. Every acid holds hydrogen that it can hand over as a hydrogen ion. That is what makes it an acid. A bare proton is tiny and pulls hard on anything negative. So in water a proton never floats alone. The proton attaches at once to a water molecule. Chemists write the pair as H3O+, and often just H+ for short.",
+   "description": "What do lemon juice, vinegar and tamarind water share? To answer, look at the smallest atom. Everything is made of atoms. Hydrogen is the smallest. A hydrogen atom has one proton in the centre, with positive charge, and one electron around it, with negative charge. Take the electron away, and only the proton is left. That bare proton is called a hydrogen ion, written H+. Every acid holds hydrogen that it can transfer to another substance as a hydrogen ion. That is what makes it an acid. A bare proton is tiny and pulls hard on anything negative. So in water a proton never floats alone. The proton attaches at once to a water molecule. Chemists write the pair as H3O+, and often just H+ for short.",
    "examples": [
-    "Citric acid in a lemon, acetic acid in vinegar and lactic acid in curd are different molecules. Each one has hydrogen that it can hand over as a proton.",
+    "Citric acid in a lemon, acetic acid in vinegar and lactic acid in curd are different molecules. Each one has hydrogen that it can transfer to another substance as a proton.",
     "A water molecule is one oxygen atom joined to two hydrogen atoms, written H2O. With an extra proton it becomes H3O+.",
     "A bare proton is about 1 lakh times narrower than a hydrogen atom."
    ],
    "perspectives": [],
    "one_view": "That acids in water give hydrogen ions has been agreed since the work of Svante Arrhenius in the 1880s. Wider meanings of the word acid are compared in a later card.",
    "art": "A hydrogen atom drawn as a proton with an electron cloud, an arrow to a bare proton, and the proton sitting on a bent water molecule marked H3O+.",
-   "context": "This card says what acids have in common: each can hand over a proton."
+   "context": "This card says what acids have in common: each can transfer a proton to another substance."
   },
   {
    "concept": "A proton moves through water by being passed along, like a baton in a relay",
    "status": "defined",
-   "definition": "A proton in water does not swim. It is handed from one water molecule to the next, so it moves much faster than other ions.",
-   "description": "A proton sitting on a water molecule does not stay there. The water molecule hands one of its protons to a neighbour. That neighbour hands one on to the next. So a positive charge travels through the water, though no single proton goes far. Think of a relay race. The baton moves faster than any runner, because it is passed along the line. In water each hand-over takes about a trillionth of a second. This is why hydrogen ions travel through water about seven times faster than sodium ions do. A sodium ion must push its whole self through the crowd of water molecules. The proton is only passed along. In a glass of vinegar, then, no hydrogen ion is ever alone, and none stays in one place.",
+   "definition": "A proton in water does not swim. It is passed from one water molecule to the next, so it moves much faster than other ions.",
+   "description": "A proton sitting on a water molecule does not stay there. The water molecule passes one of its protons to a neighbour. That neighbour passes one on to the next. So a positive charge travels through the water, though no single proton goes far. Think of a relay race. The baton moves faster than any runner, because it is passed along the line. In water each pass takes about a trillionth of a second. This is why hydrogen ions travel through water about seven times faster than sodium ions do. A sodium ion must push its whole self through the crowd of water molecules. The proton is only passed along. In a glass of vinegar, then, no hydrogen ion is ever alone, and none stays in one place.",
    "examples": [
     "A message whispered along a row of children crosses a hall faster than any child could push through the crowd.",
     "Friedrich Kohlrausch in Germany, from the 1870s, measured how fast each kind of ion moves in water. Hydrogen ions came out far ahead of every other ion.",
@@ -120,7 +120,7 @@
    "concept": "An acid gives a proton and a base takes one, so the same molecule can be an acid in one meeting and a base in another",
    "status": "defined",
    "definition": "In the view of Johannes Brønsted and Thomas Lowry, from 1923, an acid is a proton giver and a base is a proton taker.",
-   "description": "If an acid gives a proton, something must take it. The taker is the base. Put acetic acid, the acid of vinegar, in water. Acetic acid hands a proton to a water molecule. Here acetic acid is the acid, and water is the base. Now look at baking soda in water. Its working part is called bicarbonate. Bicarbonate takes a proton from a water molecule. Here water is the acid, and bicarbonate is the base. Water has played both parts, giver in one meeting and taker in the other. When a water molecule gives away a proton, what remains is called a hydroxide ion, written OH−. Bases fill water with hydroxide ions. Johannes Brønsted in Denmark and Thomas Lowry in England each published this giver-and-taker idea in 1923.",
+   "description": "If an acid gives a proton, something must take it. The taker is the base. Put acetic acid, the acid of vinegar, in water. In the chemical reaction, acetic acid transfers a proton to a water molecule. Here acetic acid is the acid, and water is the base. Now look at baking soda in water. Its working part is called bicarbonate. Bicarbonate takes a proton from a water molecule. Here water is the acid, and bicarbonate is the base. Water has played both parts, giver in one meeting and taker in the other. When a water molecule gives away a proton, what remains is called a hydroxide ion, written OH−. Bases fill water with hydroxide ions. Johannes Brønsted in Denmark and Thomas Lowry in England each published this giver-and-taker idea in 1923.",
    "examples": [
     "In a fizzing cup of lemon juice and baking soda, citric acid gives protons to bicarbonate. The carbonic acid that forms falls apart into water and carbon dioxide gas, and that is the fizz.",
     "Bicarbonate can play both parts as well. Meeting lemon juice, bicarbonate takes a proton. Meeting a strong base, bicarbonate gives one away.",
@@ -128,7 +128,7 @@
    ],
    "perspectives": [],
    "one_view": "The Brønsted–Lowry idea is the one chemists use most for reactions in water. Other definitions are compared in a later card.",
-   "art": "Three small scenes, acetic acid handing a proton to water, water handing a proton to ammonia, and bicarbonate taking one from lemon juice, each with an arrow for the proton.",
+   "art": "Three small scenes, acetic acid transferring a proton to water, water transferring a proton to ammonia, and bicarbonate taking one from lemon juice, each with an arrow for the proton.",
    "context": "This card gives the most used meaning of acid and base: proton giver and proton taker."
   },
   {
@@ -147,13 +147,13 @@
    "context": "This card turns 'how acid' into a number, now that the hydrogen ion has been explained."
   },
   {
-   "concept": "Strong acids let go of every proton, and weak acids let go of only a few",
+   "concept": "Strong acids transfer every proton to water, and weak acids transfer only a few",
    "status": "defined",
-   "definition": "A strong acid hands its proton to water in almost every molecule. A weak acid does so in only a small share of its molecules, and the rest hold on.",
-   "description": "Not all acids hand over their protons equally. Hydrochloric acid, the acid inside a stomach, is called a strong acid. In water, every one of its molecules hands over its proton. Acetic acid, the acid of vinegar, is called a weak acid. Most of its molecules keep their proton, and only a few let go. Put the same number of acid molecules into two glasses of water. In the hydrochloric acid glass, all have let go, and the pH is 1. In the acetic acid glass, only about 1 molecule in 75 has let go, and the pH is about 2.9. So the second glass holds about 75 times fewer free hydrogen ions. 'Strong' and 'weak' describe the kind of acid. They do not say how much acid is in the glass.",
+   "definition": "A strong acid transfers its proton to water in almost every molecule. A weak acid does so in only a small share of its molecules, and the rest hold on.",
+   "description": "Not all acids transfer their protons to water equally. Hydrochloric acid, the acid inside a stomach, is called a strong acid. In water, every one of its molecules transfers its proton to water. Acetic acid, the acid of vinegar, is called a weak acid. Most of its molecules keep their proton, and only a few give it up. Put the same number of acid molecules into two glasses of water. In the hydrochloric acid glass, all have given up their proton, and the pH is 1. In the acetic acid glass, only about 1 molecule in 75 has given up its proton, and the pH is about 2.9. So the second glass holds about 75 times fewer free hydrogen ions. 'Strong' and 'weak' tell how readily an acid gives up its proton. They do not say how much acid is in the glass.",
    "examples": [
     "Citric acid in lemons, tartaric acid in tamarind and lactic acid in curd are all weak acids. Hydrochloric, nitric and sulphuric acids are strong, and are never handled at home.",
-    "In ordinary kitchen vinegar, only about 1 acetic acid molecule in every two hundred has let go of its proton. The other 199 hold on.",
+    "In ordinary kitchen vinegar, only about 1 acetic acid molecule in every two hundred has transferred its proton to water. The other 199 hold on.",
     "Think of a crowd at a gate. With a strong acid, everyone walks out. With a weak acid, a few leave and the rest stay inside."
    ],
    "perspectives": [
@@ -167,12 +167,12 @@
     }
    ],
    "art": "Two glasses of the same size, one with 200 acid molecules all drawn split into two pieces, and one with 200 molecules of which only one is drawn split.",
-   "context": "This card explains the words strong and weak: the share of an acid's molecules that hand over a proton."
+   "context": "This card explains the words strong and weak: the share of an acid's molecules that transfer a proton to water."
   },
   {
-   "concept": "Strong is not the same as concentrated: how readily an acid lets go, and how much acid there is, are two different questions",
+   "concept": "Strong is not the same as concentrated: how readily an acid gives up its proton, and how much acid there is, are two different questions",
    "status": "defined",
-   "definition": "Strength is the share of acid molecules that hand over a proton. Concentration is how many acid molecules there are in a litre. A weak acid can be concentrated, and a strong acid can be dilute.",
+   "definition": "Strength is the share of acid molecules that transfer a proton to water. Concentration is how many acid molecules there are in a litre. A weak acid can be concentrated, and a strong acid can be dilute.",
    "description": "Now a second question: how much acid is in the glass? A liquid with a lot of acid in each litre is called concentrated. A liquid with only a little is called dilute. A few drops of strong hydrochloric acid in a bucket of water make a dilute strong acid. Vinegar is a fairly concentrated weak acid. Which holds more free hydrogen ions? Kitchen vinegar has a pH of about 2.4. A very dilute hydrochloric acid may have a pH of 3. So here the weak acid holds about 4 times more free hydrogen ions. Now ask how much baking soda each can use up. A litre of vinegar uses up about 70 grams. A litre of that dilute hydrochloric acid uses up less than 0.1 gram.",
    "examples": [
     "Kitchen vinegar is a weak acid. Vinegar still dissolves the chalky scale inside a kettle, because there is a lot of acid in it.",
@@ -217,8 +217,8 @@
   {
    "concept": "A weak acid comes with a partner base, and the two keep turning into each other",
    "status": "defined",
-   "definition": "When a weak acid hands over a proton, what is left is its partner base. Acetic acid's partner is acetate. Carbonic acid's partner is bicarbonate.",
-   "description": "Go back to the weak acid, where most molecules hold their proton and a few let go. What is an acetic acid molecule called after its proton has gone? Chemists call it acetate. Acetate can take a proton back, and so acetate is a base. Acetic acid and acetate are a partner pair. In a glass of vinegar the two turn into each other all the time. One molecule hands a proton to water, and elsewhere an acetate takes one back. Now add a little baking soda, less than the vinegar can use up. The baking soda takes protons from some of the acetic acid, and the glass fizzes. Some acetic acid is left, and a good amount of acetate has formed. The glass now holds plenty of both partners.",
+   "definition": "When a weak acid transfers a proton, what is left is its partner base. Acetic acid's partner is acetate. Carbonic acid's partner is bicarbonate.",
+   "description": "Go back to the weak acid, where most molecules hold their proton and a few give up their proton. What is an acetic acid molecule called after its proton has gone? Chemists call it acetate. Acetate can take a proton back, and so acetate is a base. Acetic acid and acetate are a partner pair. In a glass of vinegar the two turn into each other all the time. One molecule transfers a proton to water, and elsewhere an acetate takes one back. Now add a little baking soda, less than the vinegar can use up. The baking soda takes protons from some of the acetic acid, and the glass fizzes. Some acetic acid is left, and a good amount of acetate has formed. The glass now holds plenty of both partners.",
    "examples": [
     "Carbonic acid and bicarbonate are a partner pair in fizzy water and in your blood.",
     "Sodium acetate, the partner of vinegar's acid joined with sodium, is the material inside click-to-heat hand warmers.",
@@ -247,7 +247,7 @@
   {
    "concept": "Each weak acid has its own balance point, and a buffer works best close to it",
    "status": "defined",
-   "definition": "For each weak acid there is a pH at which exactly half of its molecules have handed over a proton. This lesson calls it the balance point, and chemists write it as pKa. A buffer made from that acid works best within about 1 pH number of it.",
+   "definition": "For each weak acid there is a pH at which exactly half of its molecules have transferred a proton to water. This lesson calls it the balance point, and chemists write it as pKa. A buffer made from that acid works best within about 1 pH number of it.",
    "description": "Every weak acid has its own balance point. At that pH, half the molecules are in the acid form and half are in the partner form. With plenty of both, the buffer can soak up acid or base equally well. Lower the pH, and the acid form takes over. Raise the pH, and the partner form takes over. Either way one partner runs short, and the buffer works poorly. The balance point of acetic acid is pH 4.76. The balance point of carbonic acid in blood is about 6.1. So each buffer suits one stretch of the pH scale. A cook who wants a pickle to stay near pH 4 uses vinegar or lime. A body that must hold pH 7.4 uses several buffers together, with balance points near 6 and 7.",
    "examples": [
     "The numbers for some weak acids: citric acid 3.1, acetic acid 4.8, carbonic acid 6.4 in plain water and 6.1 in blood, phosphate 7.2, ammonium 9.3.",
@@ -375,7 +375,7 @@
    "description": "So what is an acid, really? Chemists keep three answers. Svante Arrhenius, in the 1880s, said that an acid gives hydrogen ions in water. That works for every kitchen acid, and it needs water. Brønsted and Lowry, in 1923, said that an acid gives a proton to anything at all. That covers reactions in other liquids and in gases. Gilbert Lewis, also in 1923, looked at electrons and not at protons. For Lewis, a base offers a pair of electrons, and an acid accepts the pair. That covers reactions in which no proton moves at all. Each answer is wider than the one before. A wider answer covers more reactions and says less about each one. Chemists use whichever answer fits the job in front of them.",
    "examples": [
     "Lemon juice in water is an acid by all three answers.",
-    "Trained teachers sometimes show two gases, ammonia and hydrogen chloride, meeting as a white smoke. A proton is handed over with no water present. Never try this, because both gases hurt eyes and lungs.",
+    "Trained teachers sometimes show two gases, ammonia and hydrogen chloride, meeting as a white smoke. A proton is transferred with no water present. Never try this, because both gases hurt eyes and lungs.",
     "A gas called boron trifluoride has no hydrogen at all. It joins with ammonia by accepting a pair of electrons, so it is an acid only by Lewis's answer."
    ],
    "perspectives": [
@@ -449,7 +449,7 @@
  ],
  "big_questions": [
   {
-   "q": "Water hands over a proton in one meeting and takes one in another. Is 'acid' a kind of thing, or a part played in a meeting?",
+   "q": "Water gives a proton away in one reaction and takes one in another. Is 'acid' a kind of thing, or a part played in a reaction?",
    "kind": "deep",
    "hint": "Think of a person who is a teacher in one room and a student in another."
   },
@@ -535,7 +535,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "What do all acids have in common? The first famous answer was wrong. In the late 1770s Antoine Lavoisier in France decided that every acid must contain a gas he had just studied. He named the gas oxygen, from Greek words meaning acid-maker. The idea fitted what he saw. Sulphur, phosphorus and carbon each made an acid after burning in that gas. In 1810 Humphry Davy in London tested the acid now called hydrochloric acid. Every attempt to find oxygen in it failed. He concluded that it holds only hydrogen and chlorine. By 1815 he proposed that hydrogen, and not oxygen, is the key. In 1838 Justus von Liebig added that acids hold hydrogen that a metal can replace. In 1884 Svante Arrhenius in Sweden proposed that acids split in water into charged pieces. His examiners gave his thesis the lowest passing mark. In 1903 he received the Nobel Prize. In 1923 Brønsted and Lowry changed the idea once more: an acid hands over a proton.",
+  "story": "What do all acids have in common? The first famous answer was wrong. In the late 1770s Antoine Lavoisier in France decided that every acid must contain a gas he had just studied. He named the gas oxygen, from Greek words meaning acid-maker. The idea fitted what he saw. Sulphur, phosphorus and carbon each made an acid after burning in that gas. In 1810 Humphry Davy in London tested the acid now called hydrochloric acid. Every attempt to find oxygen in it failed. He concluded that it holds only hydrogen and chlorine. By 1815 he proposed that hydrogen, and not oxygen, is the key. In 1838 Justus von Liebig added that acids hold hydrogen that a metal can replace. In 1884 Svante Arrhenius in Sweden proposed that acids split in water into charged pieces. His examiners gave his thesis the lowest passing mark. In 1903 he received the Nobel Prize. In 1923 Brønsted and Lowry changed the idea once more: an acid transfers a proton to another substance.",
   "who": "Antoine Lavoisier, Humphry Davy, Justus von Liebig, Svante Arrhenius, Johannes Brønsted and Thomas Lowry",
   "when": "The late 1770s to 1923",
   "wrong_idea": "That every acid must contain oxygen. It was believable because the acids Lavoisier knew best were all made by burning something in oxygen."
@@ -784,15 +784,15 @@
   },
   {
    "term": "Strong acid",
-   "meaning": "A strong acid is an acid whose molecules hand over their protons almost every time.",
+   "meaning": "A strong acid is an acid whose molecules transfer their protons to water almost every time.",
    "example": "Hydrochloric acid in your stomach is a strong acid.",
    "art": "A simple labelled picture for the word 'Strong acid': Hydrochloric acid in your stomach is a strong acid."
   },
   {
    "term": "Weak acid",
    "meaning": "A weak acid is an acid whose molecules keep most of their protons and let only a few go.",
-   "example": "In a glass of acetic acid at pH 2.9, only about 1 molecule in 75 lets go.",
-   "art": "A simple labelled picture for the word 'Weak acid': In a glass of acetic acid at pH 2.9, only about 1 molecule in 75 lets go."
+   "example": "In a glass of acetic acid at pH 2.9, only about 1 molecule in 75 transfers its proton to water.",
+   "art": "A simple labelled picture for the word 'Weak acid': In a glass of acetic acid at pH 2.9, only about 1 molecule in 75 transfers its proton to water."
   },
   {
    "term": "Concentrated",
@@ -808,7 +808,7 @@
   },
   {
    "term": "Partner base",
-   "meaning": "A partner base is what is left when an acid has handed over its proton, and it can take a proton back.",
+   "meaning": "A partner base is what is left when an acid has transferred its proton, and it can take a proton back.",
    "example": "Acetate is the partner base of vinegar's acid.",
    "art": "A simple labelled picture for the word 'Partner base': Acetate is the partner base of vinegar's acid."
   },
@@ -1755,7 +1755,7 @@
      "title": "Key to the guesses",
      "items": [
       "Lower pH means more free hydrogen ions.",
-      "A strong acid hands over every proton. A weak acid hands over only a few.",
+      "A strong acid transfers every proton. A weak acid transfers only a few.",
       "Baking soda used depends only on how much acid there is in the litre.",
       "Same pH or same baking soda use: write 'same'."
      ]
@@ -1828,11 +1828,11 @@
       {
        "q": "A strong liquid with 0.001 mole and a weak one with 0.83 mole. Which has the lower pH?",
        "good": [
-        "The weak one with 0.83 mole. There is so much of it that it gives more free hydrogen ions even though only a few molecules let go."
+        "The weak one with 0.83 mole. There is so much of it that it gives more free hydrogen ions even though only a few molecules transfer a proton."
        ]
       }
      ],
-     "parent": "The pH is lower when a liquid has more free hydrogen ions. A strong acid lets go of every proton. A weak acid lets go of only a few. So two liquids can be very different on the two questions. Baking soda use depends only on how much acid there is, strong or weak."
+     "parent": "The pH is lower when a liquid has more free hydrogen ions. A strong acid transfers every proton. A weak acid transfers only a few. So two liquids can be very different on the two questions. Baking soda use depends only on how much acid there is, strong or weak."
     },
     {
      "id": "g1s3",
@@ -1845,7 +1845,7 @@
       {
        "q": "Can a weak liquid use up more baking soda than a strong one?",
        "good": [
-        "Yes, if there is more of it. Strength tells how readily it lets go. Amount tells how much there is."
+        "Yes, if there is more of it. Strength tells how readily it gives up its proton. Amount tells how much there is."
        ]
       }
      ]
@@ -1868,7 +1868,7 @@
    "title": "Protons, strong and weak, and buffers (core)",
    "tier": "core",
    "mins": 25,
-   "context": "This sheet checks that you know what is handed over in an acid, the difference between strong and concentrated, and how a buffer holds steady.",
+   "context": "This sheet checks that you know what is transferred in an acid's chemical reaction. It also checks the difference between strong and concentrated, and how a buffer holds steady.",
    "items": [
     {
      "t": "mcq",
@@ -1880,7 +1880,7 @@
       "A whole hydrogen atom"
      ],
      "a": 1,
-     "why": "A hydrogen atom is one proton and one electron. An acid hands over the proton and keeps the electron.",
+     "why": "A hydrogen atom is one proton and one electron. In the reaction, an acid transfers the proton and keeps the electron.",
      "outcome": 1
     },
     {
@@ -1908,7 +1908,7 @@
      ],
      "items": [
       [
-       "1 in 75 acetic acid molecules hands over its proton",
+       "1 in 75 acetic acid molecules transfers its proton",
        "Strength"
       ],
       [
@@ -1916,7 +1916,7 @@
        "Concentration"
       ],
       [
-       "every hydrochloric acid molecule hands over its proton",
+       "every hydrochloric acid molecule transfers its proton",
        "Strength"
       ],
       [
@@ -1924,7 +1924,7 @@
        "Concentration"
       ],
       [
-       "lactic acid in curd lets go of only a few protons",
+       "lactic acid in curd transfers only a few protons",
        "Strength"
       ],
       [
@@ -1933,7 +1933,7 @@
       ]
      ],
      "a": "as given",
-     "why": "Strength is the share of molecules that let go. Concentration is how many molecules there are in the litre.",
+     "why": "Strength is the share of molecules that transfer a proton. Concentration is how many molecules there are in the litre.",
      "outcome": 2
     },
     {
@@ -1942,11 +1942,11 @@
      "pairs": [
       [
        "strong acid",
-       "hands over nearly every proton"
+       "transfers nearly every proton"
       ],
       [
        "weak acid",
-       "hands over only a few protons"
+       "transfers only a few protons"
       ],
       [
        "dilute",
@@ -1958,7 +1958,7 @@
       ]
      ],
      "a": "as given",
-     "why": "Strong and weak are about how readily an acid lets go. Dilute and concentrated are about how much there is.",
+     "why": "Strong and weak are about how readily an acid transfers its proton. Dilute and concentrated are about how much there is.",
      "outcome": 2
     },
     {
@@ -1976,7 +1976,7 @@
      "t": "write",
      "p": "Why can a glass of weak acid use up more baking soda than a glass of strong acid?",
      "lines": 2,
-     "a": "If there is much more of the weak acid, it has a bigger reserve of acid to be used up. Strength tells how readily it lets go, but the amount tells how much there is to let go.",
+     "a": "If there is much more of the weak acid, it has a bigger reserve of acid to be used up. Strength tells how readily it transfers its proton, but the amount tells how much acid there is to use up.",
      "why": "A strong answer separates strength from amount and says baking soda use depends on the amount.",
      "outcome": 2
     },
@@ -1989,7 +1989,7 @@
     },
     {
      "t": "perspective",
-     "p": "Is 'acid' a kind of material, or a part played in a meeting?",
+     "p": "Is 'acid' a kind of material, or a part played in a reaction?",
      "views": [
       {
        "who": "Svante Arrhenius, as his idea was taught (an imagined view)",
@@ -2007,7 +2007,7 @@
     },
     {
      "t": "count",
-     "p": "In acetic acid, 1 molecule in 75 hands over its proton. How many free hydrogen ions come from 300 molecules?",
+     "p": "In acetic acid, 1 molecule in 75 transfers its proton to water. How many free hydrogen ions come from 300 molecules?",
      "a": "4",
      "why": "300 ÷ 75 = 4.",
      "outcome": 2
@@ -2080,12 +2080,12 @@
       "Neither soaks up any"
      ],
      "a": 0,
-     "why": "The weak acid has many molecules that have not yet let go. As baking soda removes free hydrogen ions, more molecules let go, so it keeps working.",
+     "why": "The weak acid has many molecules that have not yet transferred their proton. As baking soda removes free hydrogen ions, more molecules transfer theirs, so it keeps working.",
      "outcome": 2
     },
     {
      "t": "fill",
-     "p": "Strength tells how readily an acid lets go. ____ tells how much there is to let go.",
+     "p": "Strength tells how readily an acid transfers its proton. ____ tells how much acid there is.",
      "a": [
       "concentration"
      ],
@@ -2239,7 +2239,7 @@
      "t": "odd",
      "p": "Which is the odd one out, and why? Citric acid, acetic acid, lactic acid, hydrochloric acid.",
      "a": "Hydrochloric acid, because it is a strong acid. The other three are weak acids.",
-     "why": "The first three hand over only a few protons. Hydrochloric acid hands over almost all.",
+     "why": "The first three transfer only a few protons. Hydrochloric acid transfers almost all.",
      "outcome": 2
     }
    ]
@@ -2358,7 +2358,7 @@
      "t": "truefalse",
      "p": "Pure acetic acid, with no water in it, is a weak acid and still burns skin badly.",
      "a": true,
-     "why": "True. Weak means its molecules let go of protons less readily. The harm also depends on how much acid there is, and pure acid is very concentrated.",
+     "why": "True. Weak means its molecules transfer protons less readily. The harm also depends on how much acid there is, and pure acid is very concentrated.",
      "outcome": 2
     },
     {
@@ -2469,7 +2469,7 @@
     "It cannot be told"
    ],
    "a": 2,
-   "why": "A strong acid hands over almost every proton, so it has far more free hydrogen ions. A weak acid keeps most of its protons.",
+   "why": "A strong acid transfers almost every proton, so it has far more free hydrogen ions. A weak acid keeps most of its protons.",
    "outcome": 2
   },
   {
@@ -2739,7 +2739,7 @@
    [
     "Vinegar is a strong acid.",
     false,
-    "In a glass of acetic acid, only about 1 molecule in 75 lets go of its proton."
+    "In a glass of acetic acid, only about 1 molecule in 75 transfers its proton to water."
    ],
    [
     "Baking soda can take a proton from lemon juice.",
