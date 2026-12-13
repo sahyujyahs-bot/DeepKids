@@ -1,7 +1,7 @@
 {
  "expl.0": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/expl.0.webp",
-  "drawn": true
+  "credit": "NASA, public domain"
  },
  "expl.1": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/expl.1.webp",
@@ -89,7 +89,7 @@
  },
  "summary": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/summary.webp",
-  "drawn": true
+  "credit": "NASA, public domain"
  },
  "term.0": {
   "src": "media/img/sci.planet-earth.earth-shared-home.L5/term.0.webp",
