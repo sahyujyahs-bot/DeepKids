@@ -1212,51 +1212,99 @@
      "items": [
       {
        "f": "A made-up drip for tired muscles. Questions: Does it help more than waiting? (2 points). Is there a harm that touches 1 person in 50? (1 point). Is there a harm that shows up only after ten years? (1 point).",
-       "b": "Best score: 3. One way: 100 people, comparison group, follow-up of 1 month, consent talk (cost 6)."
+       "b": "Best score: 3. One way: 100 people, comparison group, follow-up of 1 month, consent talk (cost 6).",
+       "img": {
+        "src": "media/cards/L5-medicine-of-tomorrow-g1-0-drip.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A made-up patch for a skin rash. Questions: Does it help more than waiting? (2 points). Is there a harm that touches 1 person in every 500? (1 point). Is there a harm that shows up within a year? (1 point).",
-       "b": "Best score: 2. One way: 100 people, comparison group, follow-up of 1 month, consent talk (cost 6)."
+       "b": "Best score: 2. One way: 100 people, comparison group, follow-up of 1 month, consent talk (cost 6).",
+       "img": {
+        "src": "media/cards/L5-medicine-of-tomorrow-g1-0-patch.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A made-up nose spray. Questions: Is the good feeling only hope? (2 points). Is there a harm that touches 1 person in 50? (1 point). Is there a harm that shows up within a year? (1 point).",
-       "b": "Best score: 3. One way: 100 people, comparison group, blind, follow-up of 1 month, consent talk (cost 7)."
+       "b": "Best score: 3. One way: 100 people, comparison group, blind, follow-up of 1 month, consent talk (cost 7).",
+       "img": {
+        "src": "media/cards/L5-medicine-of-tomorrow-g1-0-spray.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A made-up cell treatment for a rare eye illness. Questions: Is there a harm that touches 1 person in 5? (1 point). Is there a harm that shows up within a year? (2 points). Is there a harm that shows up only after ten years? (1 point).",
-       "b": "Best score: 4. One way: 10 people, follow-up of 10 years, consent talk (cost 6)."
+       "b": "Best score: 4. One way: 10 people, follow-up of 10 years, consent talk (cost 6).",
+       "img": {
+        "src": "media/cards/L5-medicine-of-tomorrow-g1-0-eye.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A made-up cough syrup for children. Questions: Does it help more than waiting? (1 point). Is there a harm that touches 1 person in every 500? (2 points). Is there a harm that shows up only after ten years? (1 point).",
-       "b": "Best score: 2. One way: 1,000 people, follow-up of 1 month, consent talk (cost 7)."
+       "b": "Best score: 2. One way: 1,000 people, follow-up of 1 month, consent talk (cost 7).",
+       "img": {
+        "src": "media/cards/L5-medicine-of-tomorrow-g1-0-syrup.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A made-up gene treatment for a blood illness. Questions: Is there a harm that touches 1 person in 50? (1 point). Is there a harm that shows up only after ten years? (2 points). Does it help more than waiting? (1 point).",
-       "b": "Best score: 2. One way: 10 people, follow-up of 10 years, consent talk (cost 6). Another way: 100 people, comparison group, follow-up of 1 month, consent talk (cost 6)."
+       "b": "Best score: 2. One way: 10 people, follow-up of 10 years, consent talk (cost 6). Another way: 100 people, comparison group, follow-up of 1 month, consent talk (cost 6).",
+       "img": {
+        "src": "media/cards/L5-medicine-of-tomorrow-g1-0-gene.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A made-up sleep sticker. Questions: Is the good feeling only hope? (2 points). Is there a harm that touches 1 person in every 500? (1 point). Is there a harm that shows up only after ten years? (1 point).",
-       "b": "Best score: 2. One way: 100 people, comparison group, blind, follow-up of 1 month, consent talk (cost 7)."
+       "b": "Best score: 2. One way: 100 people, comparison group, blind, follow-up of 1 month, consent talk (cost 7).",
+       "img": {
+        "src": "media/cards/L5-medicine-of-tomorrow-g1-0-sleep.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A made-up eye-drop gel. Questions: Does it help more than waiting? (1 point). Is there a harm that touches 1 person in 50? (2 points). Is there a harm that shows up within a year? (1 point).",
-       "b": "Best score: 3. One way: 100 people, comparison group, follow-up of 1 month, consent talk (cost 6). Another way: 100 people, follow-up of 1 year, consent talk (cost 6)."
+       "b": "Best score: 3. One way: 100 people, comparison group, follow-up of 1 month, consent talk (cost 6). Another way: 100 people, follow-up of 1 year, consent talk (cost 6).",
+       "img": {
+        "src": "media/cards/L5-medicine-of-tomorrow-g1-0-gel.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A made-up cream for dry hands. Questions: Is there a harm that touches 1 person in 5? (1 point). Is there a harm that touches 1 person in 50? (1 point). Is the good feeling only hope? (2 points).",
-       "b": "Best score: 4. One way: 100 people, comparison group, blind, follow-up of 1 month, consent talk (cost 7)."
+       "b": "Best score: 4. One way: 100 people, comparison group, blind, follow-up of 1 month, consent talk (cost 7).",
+       "img": {
+        "src": "media/cards/L5-medicine-of-tomorrow-g1-0-cream.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A made-up stem cell sheet for burns. Questions: Is there a harm that shows up within a year? (1 point). Is there a harm that shows up only after ten years? (1 point). Is there a harm that touches 1 person in 50? (2 points).",
-       "b": "Best score: 3. One way: 100 people, follow-up of 1 year, consent talk (cost 6)."
+       "b": "Best score: 3. One way: 100 people, follow-up of 1 year, consent talk (cost 6).",
+       "img": {
+        "src": "media/cards/L5-medicine-of-tomorrow-g1-0-burn.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A made-up tablet for travel sickness. Questions: Does it help more than waiting? (2 points). Is there a harm that touches 1 person in every 500? (2 points). Is there a harm that shows up within a year? (1 point).",
-       "b": "Best score: 2. One way: 100 people, comparison group, follow-up of 1 month, consent talk (cost 6). Another way: 1,000 people, follow-up of 1 month, consent talk (cost 7)."
+       "b": "Best score: 2. One way: 100 people, comparison group, follow-up of 1 month, consent talk (cost 6). Another way: 1,000 people, follow-up of 1 month, consent talk (cost 7).",
+       "img": {
+        "src": "media/cards/L5-medicine-of-tomorrow-g1-0-tablet.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A made-up cell treatment for a bone illness. Questions: Is there a harm that shows up only after ten years? (2 points). Is there a harm that touches 1 person in 50? (1 point). Is the good feeling only hope? (1 point).",
-       "b": "Best score: 2. One way: 10 people, follow-up of 10 years, consent talk (cost 6). Another way: 100 people, comparison group, blind, follow-up of 1 month, consent talk (cost 7)."
+       "b": "Best score: 2. One way: 10 people, follow-up of 10 years, consent talk (cost 6). Another way: 100 people, comparison group, blind, follow-up of 1 month, consent talk (cost 7).",
+       "img": {
+        "src": "media/cards/L5-medicine-of-tomorrow-g1-0-bone.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1264,26 +1312,110 @@
      "kind": "cards",
      "title": "8 design cards (print one set for each player)",
      "items": [
-      "10 people (cost 1)",
-      "100 people (cost 3)",
-      "1,000 people (cost 6)",
-      "Comparison group (cost 2)",
-      "Follow-up of 1 year (cost 2)",
-      "Follow-up of 10 years (cost 4)",
-      "Blind: nobody knows who got what (cost 1, only useful with a comparison group)",
-      "Consent talk (cost 1, every trial must have one)"
+      {
+       "f": "10 people (cost 1)",
+       "img": {
+        "src": "media/cards/L5-medicine-of-tomorrow-g1-1-p10.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "100 people (cost 3)",
+       "img": {
+        "src": "media/cards/L5-medicine-of-tomorrow-g1-1-p100.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "1,000 people (cost 6)",
+       "img": {
+        "src": "media/cards/L5-medicine-of-tomorrow-g1-1-p1000.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Comparison group (cost 2)",
+       "img": {
+        "src": "media/cards/L5-medicine-of-tomorrow-g1-1-cmp.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Follow-up of 1 year (cost 2)",
+       "img": {
+        "src": "media/cards/L5-medicine-of-tomorrow-g1-1-y1.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Follow-up of 10 years (cost 4)",
+       "img": {
+        "src": "media/cards/L5-medicine-of-tomorrow-g1-1-y10.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Blind: nobody knows who got what (cost 1, only useful with a comparison group)",
+       "img": {
+        "src": "media/cards/L5-medicine-of-tomorrow-g1-1-blind.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Consent talk (cost 1, every trial must have one)",
+       "img": {
+        "src": "media/cards/L5-medicine-of-tomorrow-g1-1-consent.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     },
     {
      "kind": "score sheet",
      "title": "Score sheet, to copy by hand: six rows for rounds 1 to 6, with a column for each player's points",
      "items": [
-      "Round 1",
-      "Round 2",
-      "Round 3",
-      "Round 4",
-      "Round 5",
-      "Round 6"
+      {
+       "f": "Round 1",
+       "img": {
+        "src": "media/cards/L5-medicine-of-tomorrow-g1-2-r1.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Round 2",
+       "img": {
+        "src": "media/cards/L5-medicine-of-tomorrow-g1-2-r2.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Round 3",
+       "img": {
+        "src": "media/cards/L5-medicine-of-tomorrow-g1-2-r3.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Round 4",
+       "img": {
+        "src": "media/cards/L5-medicine-of-tomorrow-g1-2-r4.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Round 5",
+       "img": {
+        "src": "media/cards/L5-medicine-of-tomorrow-g1-2-r5.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Round 6",
+       "img": {
+        "src": "media/cards/L5-medicine-of-tomorrow-g1-2-r6.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     }
    ],

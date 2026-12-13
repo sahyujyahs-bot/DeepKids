@@ -1454,40 +1454,208 @@
      "kind": "cards",
      "title": "24 core cards",
      "items": [
-      "A dead star's core weighs 0.5 Suns.",
-      "A dead star's core weighs 0.6 Suns.",
-      "A dead star's core weighs 0.8 Suns.",
-      "A dead star's core weighs 1.0 Suns.",
-      "A dead star's core weighs 1.2 Suns.",
-      "A dead star's core weighs 1.3 Suns.",
-      "A dead star's core weighs 1.5 Suns.",
-      "A dead star's core weighs 1.6 Suns.",
-      "A dead star's core weighs 1.7 Suns.",
-      "A dead star's core weighs 1.8 Suns.",
-      "A dead star's core weighs 1.9 Suns.",
-      "A dead star's core weighs 2.1 Suns.",
-      "A dead star's core weighs 2.3 Suns.",
-      "A dead star's core weighs 2.4 Suns.",
-      "A dead star's core weighs 2.8 Suns.",
-      "A dead star's core weighs 3 Suns.",
-      "A dead star's core weighs 4 Suns.",
-      "A dead star's core weighs 5 Suns.",
-      "A dead star's core weighs 7 Suns.",
-      "A dead star's core weighs 10 Suns.",
-      "A dead star's core weighs 15 Suns.",
-      "A dead star's core weighs 20 Suns.",
-      "A dead star's core weighs 30 Suns.",
-      "A dead star's core weighs 50 Suns."
+      {
+       "f": "A dead star's core weighs 0.5 Suns.",
+       "img": {
+        "src": "media/cards/L5-black-holes-g1-0-s0_5.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A dead star's core weighs 0.6 Suns.",
+       "img": {
+        "src": "media/cards/L5-black-holes-g1-0-s0_6.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A dead star's core weighs 0.8 Suns.",
+       "img": {
+        "src": "media/cards/L5-black-holes-g1-0-s0_8.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A dead star's core weighs 1.0 Suns.",
+       "img": {
+        "src": "media/cards/L5-black-holes-g1-0-s1_0.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A dead star's core weighs 1.2 Suns.",
+       "img": {
+        "src": "media/cards/L5-black-holes-g1-0-s1_2.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A dead star's core weighs 1.3 Suns.",
+       "img": {
+        "src": "media/cards/L5-black-holes-g1-0-s1_3.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A dead star's core weighs 1.5 Suns.",
+       "img": {
+        "src": "media/cards/L5-black-holes-g1-0-s1_5.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A dead star's core weighs 1.6 Suns.",
+       "img": {
+        "src": "media/cards/L5-black-holes-g1-0-s1_6.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A dead star's core weighs 1.7 Suns.",
+       "img": {
+        "src": "media/cards/L5-black-holes-g1-0-s1_7.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A dead star's core weighs 1.8 Suns.",
+       "img": {
+        "src": "media/cards/L5-black-holes-g1-0-s1_8.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A dead star's core weighs 1.9 Suns.",
+       "img": {
+        "src": "media/cards/L5-black-holes-g1-0-s1_9.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A dead star's core weighs 2.1 Suns.",
+       "img": {
+        "src": "media/cards/L5-black-holes-g1-0-s2_1.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A dead star's core weighs 2.3 Suns.",
+       "img": {
+        "src": "media/cards/L5-black-holes-g1-0-s2_3.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A dead star's core weighs 2.4 Suns.",
+       "img": {
+        "src": "media/cards/L5-black-holes-g1-0-s2_4.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A dead star's core weighs 2.8 Suns.",
+       "img": {
+        "src": "media/cards/L5-black-holes-g1-0-s2_8.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A dead star's core weighs 3 Suns.",
+       "img": {
+        "src": "media/cards/L5-black-holes-g1-0-s3.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A dead star's core weighs 4 Suns.",
+       "img": {
+        "src": "media/cards/L5-black-holes-g1-0-s4.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A dead star's core weighs 5 Suns.",
+       "img": {
+        "src": "media/cards/L5-black-holes-g1-0-s5.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A dead star's core weighs 7 Suns.",
+       "img": {
+        "src": "media/cards/L5-black-holes-g1-0-s7.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A dead star's core weighs 10 Suns.",
+       "img": {
+        "src": "media/cards/L5-black-holes-g1-0-s10.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A dead star's core weighs 15 Suns.",
+       "img": {
+        "src": "media/cards/L5-black-holes-g1-0-s15.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A dead star's core weighs 20 Suns.",
+       "img": {
+        "src": "media/cards/L5-black-holes-g1-0-s20.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A dead star's core weighs 30 Suns.",
+       "img": {
+        "src": "media/cards/L5-black-holes-g1-0-s30.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A dead star's core weighs 50 Suns.",
+       "img": {
+        "src": "media/cards/L5-black-holes-g1-0-s50.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     },
     {
      "kind": "rule card",
      "title": "Rule card, to copy by hand: study it for a minute, then keep it face down until someone says Check",
      "items": [
-      "White dwarf: a core of less than about 1.4 Suns.",
-      "Neutron star: a core from about 1.4 Suns up to 2 Suns.",
-      "Nobody knows: a core from 2 Suns to 2.5 Suns. The second limit is somewhere here, and astronomers do not know where.",
-      "Black hole: a core of more than 2.5 Suns."
+      {
+       "f": "White dwarf: a core of less than about 1.4 Suns.",
+       "img": {
+        "src": "media/cards/L5-black-holes-g1-1-wd.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Neutron star: a core from about 1.4 Suns up to 2 Suns.",
+       "img": {
+        "src": "media/cards/L5-black-holes-g1-1-ns.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Nobody knows: a core from 2 Suns to 2.5 Suns. The second limit is somewhere here, and astronomers do not know where.",
+       "img": {
+        "src": "media/cards/L5-black-holes-g1-1-unk.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Black hole: a core of more than 2.5 Suns.",
+       "img": {
+        "src": "media/cards/L5-black-holes-g1-1-bh.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     },
     {

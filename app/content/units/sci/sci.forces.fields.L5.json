@@ -1702,67 +1702,131 @@
      "items": [
       {
        "f": "Source: any mass, such as the Earth.",
-       "b": "Gravity field"
+       "b": "Gravity field",
+       "img": {
+        "src": "media/cards/L5-fields-g1-0-g-src.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Arrows: from every side they point straight in towards the mass.",
-       "b": "Gravity field"
+       "b": "Gravity field",
+       "img": {
+        "src": "media/cards/L5-fields-g1-0-g-arr.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Unit: newtons on each kilogram of the test object.",
-       "b": "Gravity field"
+       "b": "Gravity field",
+       "img": {
+        "src": "media/cards/L5-fields-g1-0-g-unit.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Example: about 9.8 on each kilogram at the Earth's surface, and about 1.6 on the Moon.",
-       "b": "Gravity field"
+       "b": "Gravity field",
+       "img": {
+        "src": "media/cards/L5-fields-g1-0-g-ex.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Source: electric charge, positive or negative.",
-       "b": "Electric field"
+       "b": "Electric field",
+       "img": {
+        "src": "media/cards/L5-fields-g1-0-e-src.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Arrows: straight out from a positive charge, and straight in to a negative one.",
-       "b": "Electric field"
+       "b": "Electric field",
+       "img": {
+        "src": "media/cards/L5-fields-g1-0-e-arr.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Unit: newtons on each coulomb of the test charge.",
-       "b": "Electric field"
+       "b": "Electric field",
+       "img": {
+        "src": "media/cards/L5-fields-g1-0-e-unit.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Example: about 100 newtons on each coulomb in clear air near the ground.",
-       "b": "Electric field"
+       "b": "Electric field",
+       "img": {
+        "src": "media/cards/L5-fields-g1-0-e-ex.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Source: a magnet, or electric charge that is moving.",
-       "b": "Magnetic field"
+       "b": "Magnetic field",
+       "img": {
+        "src": "media/cards/L5-fields-g1-0-m-src.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Arrows: closed loops that leave one end, curve round and come back, with no loose ends.",
-       "b": "Magnetic field"
+       "b": "Magnetic field",
+       "img": {
+        "src": "media/cards/L5-fields-g1-0-m-arr.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Unit: tesla, or millionths of a tesla for weak fields.",
-       "b": "Magnetic field"
+       "b": "Magnetic field",
+       "img": {
+        "src": "media/cards/L5-fields-g1-0-m-unit.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Example: the Earth's field, between about 25 and 65 millionths of a tesla.",
-       "b": "Magnetic field"
+       "b": "Magnetic field",
+       "img": {
+        "src": "media/cards/L5-fields-g1-0-m-ex.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Source: a charge shaken to and fro.",
-       "b": "Light and radio waves"
+       "b": "Light and radio waves",
+       "img": {
+        "src": "media/cards/L5-fields-g1-0-w-src.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Arrows: electric and magnetic arrows trembling together in a wave that moves away from the source.",
-       "b": "Light and radio waves"
+       "b": "Light and radio waves",
+       "img": {
+        "src": "media/cards/L5-fields-g1-0-w-arr.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Unit: the electric part in newtons on each coulomb, the magnetic part in tesla.",
-       "b": "Light and radio waves"
+       "b": "Light and radio waves",
+       "img": {
+        "src": "media/cards/L5-fields-g1-0-w-unit.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Example: sunlight, which also pushes very slightly on what it falls on.",
-       "b": "Light and radio waves"
+       "b": "Light and radio waves",
+       "img": {
+        "src": "media/cards/L5-fields-g1-0-w-ex.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }

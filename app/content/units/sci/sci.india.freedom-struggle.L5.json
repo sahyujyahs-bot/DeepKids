@@ -1720,23 +1720,43 @@
      "items": [
       {
        "f": "Vasco da Gama reaches Kozhikode by sailing round Africa",
-       "b": "Year: 1498"
+       "b": "Year: 1498",
+       "img": {
+        "src": "media/cards/L5-freedom-struggle-g1-0-ship.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The English East India Company is licensed",
-       "b": "Year: 1600"
+       "b": "Year: 1600",
+       "img": {
+        "src": "media/cards/L5-freedom-struggle-g1-0-charter.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Battle of Plassey in Bengal",
-       "b": "Year: 1757"
+       "b": "Year: 1757",
+       "img": {
+        "src": "media/cards/L5-freedom-struggle-g1-0-cannon-tree.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Battle of Buxar",
-       "b": "Year: 1764"
+       "b": "Year: 1764",
+       "img": {
+        "src": "media/cards/L5-freedom-struggle-g1-0-swords.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Company takes the diwani of Bengal, Bihar and Orissa",
-       "b": "Year: 1765"
+       "b": "Year: 1765",
+       "img": {
+        "src": "media/cards/L5-freedom-struggle-g1-0-diwani.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rani Velu Nachiyar wins back her kingdom of Sivaganga",
@@ -1748,7 +1768,11 @@
       },
       {
        "f": "Sepoys at Vellore rise",
-       "b": "Year: 1806"
+       "b": "Year: 1806",
+       "img": {
+        "src": "media/cards/L5-freedom-struggle-g1-0-vellore.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rani Chennamma of Kittur fights the Company",
@@ -1756,27 +1780,51 @@
       },
       {
        "f": "Savitribai Phule opens a school for girls in Pune",
-       "b": "Year: 1848"
+       "b": "Year: 1848",
+       "img": {
+        "src": "media/cards/L5-freedom-struggle-g1-0-slate.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sepoys rise at Meerut and march to Delhi",
-       "b": "Year: 1857"
+       "b": "Year: 1857",
+       "img": {
+        "src": "media/cards/L5-freedom-struggle-g1-0-meerut.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Crown takes over from the Company",
-       "b": "Year: 1858"
+       "b": "Year: 1858",
+       "img": {
+        "src": "media/cards/L5-freedom-struggle-g1-0-crown.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Indian National Congress is founded in Bombay",
-       "b": "Year: 1885"
+       "b": "Year: 1885",
+       "img": {
+        "src": "media/cards/L5-freedom-struggle-g1-0-hall.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Viceroy divides Bengal, and the Swadeshi movement grows",
-       "b": "Year: 1905"
+       "b": "Year: 1905",
+       "img": {
+        "src": "media/cards/L5-freedom-struggle-g1-0-bengal-split.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Gandhi helps the farmers of Champaran",
-       "b": "Year: 1917"
+       "b": "Year: 1917",
+       "img": {
+        "src": "media/cards/L5-freedom-struggle-g1-0-indigo.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Soldiers fire on a crowd at Jallianwala Bagh in Amritsar",
@@ -1784,7 +1832,11 @@
       },
       {
        "f": "The Non-Cooperation movement begins",
-       "b": "Year: 1920"
+       "b": "Year: 1920",
+       "img": {
+        "src": "media/cards/L5-freedom-struggle-g1-0-charkha.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "At Chauri Chaura a crowd burns a police station, and Gandhi stops the movement",
@@ -1792,7 +1844,11 @@
       },
       {
        "f": "The Salt March from Dandi, and the march to Vedaranyam",
-       "b": "Year: 1930"
+       "b": "Year: 1930",
+       "img": {
+        "src": "media/cards/L5-freedom-struggle-g1-0-salt.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Bhagat Singh, Rajguru and Sukhdev are hanged",
@@ -1804,7 +1860,11 @@
       },
       {
        "f": "The great famine of Bengal",
-       "b": "Year: 1943"
+       "b": "Year: 1943",
+       "img": {
+        "src": "media/cards/L5-freedom-struggle-g1-0-famine.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Independence and Partition, 15 August",
@@ -1812,7 +1872,11 @@
       },
       {
        "f": "The Constitution of India comes into force",
-       "b": "Year: 1950"
+       "b": "Year: 1950",
+       "img": {
+        "src": "media/cards/L5-freedom-struggle-g1-0-book.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }

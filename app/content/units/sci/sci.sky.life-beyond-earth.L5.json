@@ -1552,51 +1552,99 @@
      "items": [
       {
        "f": "A telescope on a far planet finds a gas that on Earth only living things make. Only one team has seen it, and the team has not yet checked whether the gas came from Earth.",
-       "b": "Step 1. A signal is detected, and the check for contamination from the Earth has not been made."
+       "b": "Step 1. A signal is detected, and the check for contamination from the Earth has not been made.",
+       "img": {
+        "src": "media/cards/L5-life-beyond-earth-g1-0-l0.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A spacecraft's instrument records a gas that living things make. The craft was built on Earth, and Earth microbes could have been on the craft. Nobody has tested for that.",
-       "b": "Step 1. Contamination is not yet ruled out."
+       "b": "Step 1. Contamination is not yet ruled out.",
+       "img": {
+        "src": "media/cards/L5-life-beyond-earth-g1-0-l1.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A signal is found. Blank samples carried to the place in the same way show none, so the Earth is ruled out. Nobody has asked yet if rocks there could make it.",
-       "b": "Step 2. Contamination is ruled out. The next step, whether life could make it there, is not shown."
+       "b": "Step 2. Contamination is ruled out. The next step, whether life could make it there, is not shown.",
+       "img": {
+        "src": "media/cards/L5-life-beyond-earth-g1-0-l2.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A signal is found, and the Earth is ruled out. It is shown that living things could make the signal in that place. A chemist then shows that a mineral there could make the same signal.",
-       "b": "Step 3. Life could make it there, but a non-living source is not ruled out, so step 4 fails."
+       "b": "Step 3. Life could make it there, but a non-living source is not ruled out, so step 4 fails.",
+       "img": {
+        "src": "media/cards/L5-life-beyond-earth-g1-0-l3.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A signal is found and the Earth is ruled out. Life could make it there. Teams test rocks, heat and light, and every non-living source is ruled out. No second kind of signal has been found.",
-       "b": "Step 4. Every non-living source is ruled out, and step 5 needs a second, separate kind of signal."
+       "b": "Step 4. Every non-living source is ruled out, and step 5 needs a second, separate kind of signal.",
+       "img": {
+        "src": "media/cards/L5-life-beyond-earth-g1-0-l4.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The same signal stands. A second instrument finds a second kind of sign that life would make. No other team has yet checked the result.",
-       "b": "Step 5. A second, separate signal is found, and step 6 needs other teams to fail to explain it away."
+       "b": "Step 5. A second, separate signal is found, and step 6 needs other teams to fail to explain it away.",
+       "img": {
+        "src": "media/cards/L5-life-beyond-earth-g1-0-l5.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Everything stands. Other teams work for a year and cannot explain the signals without life. No follow-up has yet been made.",
-       "b": "Step 6. Other teams fail to explain it away. Step 7 needs follow-up that confirms the predicted behaviour of living things."
+       "b": "Step 6. Other teams fail to explain it away. Step 7 needs follow-up that confirms the predicted behaviour of living things.",
+       "img": {
+        "src": "media/cards/L5-life-beyond-earth-g1-0-l6.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Everything stands. Follow-up observations over several seasons show the signal change as a living world would, and as a dead one would not.",
-       "b": "Step 7. Follow-up confirms the predicted behaviour of living things. The whole ladder is climbed."
+       "b": "Step 7. Follow-up confirms the predicted behaviour of living things. The whole ladder is climbed.",
+       "img": {
+        "src": "media/cards/L5-life-beyond-earth-g1-0-l7.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A telescope looks at a far planet's air and finds no oxygen. A headline says 'dead world'.",
-       "b": "Step 0. No signal has been found. And since oxygen builds up late, no oxygen does not show the planet is lifeless."
+       "b": "Step 0. No signal has been found. And since oxygen builds up late, no oxygen does not show the planet is lifeless.",
+       "img": {
+        "src": "media/cards/L5-life-beyond-earth-g1-0-l8.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "One team reports a gas on a far planet that life could make. Other teams look at the same data and say the gas is not there at all.",
-       "b": "Step 0. The first step is not cleared, because other teams do not agree the gas is detected."
+       "b": "Step 0. The first step is not cleared, because other teams do not agree the gas is detected.",
+       "img": {
+        "src": "media/cards/L5-life-beyond-earth-g1-0-l9.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A telescope records one short, strong blip from a far star's direction. Nobody can find any ordinary cause, and the blip never comes again in a hundred tries.",
-       "b": "Step 0. A blip that nobody can find again cannot be checked, so it is not shown to be a sign that life makes. Not even step 1 is cleared."
+       "b": "Step 0. A blip that nobody can find again cannot be checked, so it is not shown to be a sign that life makes. Not even step 1 is cleared.",
+       "img": {
+        "src": "media/cards/L5-life-beyond-earth-g1-0-l10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A gas is found in the clouds of a far planet, and the Earth is ruled out. The clouds are far too dry for any known life to grow.",
-       "b": "Step 2. Contamination is ruled out, but it is not shown that life could make the signal there, so step 3 fails."
+       "b": "Step 2. Contamination is ruled out, but it is not shown that life could make the signal there, so step 3 fails.",
+       "img": {
+        "src": "media/cards/L5-life-beyond-earth-g1-0-l11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

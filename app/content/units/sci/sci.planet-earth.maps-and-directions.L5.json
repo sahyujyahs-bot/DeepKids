@@ -1530,83 +1530,163 @@
      "items": [
       {
        "f": "Job 1. A fishing boat steers one steady compass line from Kochi to a harbour far along the coast.",
-       "b": "Points: Mercator map 3, Equal-area map 1, Compromise map 0, Globe 2. Mercator draws steady compass lines straight. The globe is true but hard to use at a chart table."
+       "b": "Points: Mercator map 3, Equal-area map 1, Compromise map 0, Globe 2. Mercator draws steady compass lines straight. The globe is true but hard to use at a chart table.",
+       "img": {
+        "src": "media/cards/L5-maps-and-directions-g1-0-job1.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Job 2. A teacher wants to show which continent has the most land.",
-       "b": "Points: Mercator map 0, Equal-area map 3, Compromise map 2, Globe 3. An equal-area map and a globe keep sizes true. Mercator swells the lands near the poles."
+       "b": "Points: Mercator map 0, Equal-area map 3, Compromise map 2, Globe 3. An equal-area map and a globe keep sizes true. Mercator swells the lands near the poles.",
+       "img": {
+        "src": "media/cards/L5-maps-and-directions-g1-0-job2.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Job 3. A museum poster compares the sizes of Brazil, India and Australia.",
-       "b": "Points: Mercator map 0, Equal-area map 3, Compromise map 2, Globe 3. Sizes must be fair, so an equal-area map or a globe works best."
+       "b": "Points: Mercator map 0, Equal-area map 3, Compromise map 2, Globe 3. Sizes must be fair, so an equal-area map or a globe works best.",
+       "img": {
+        "src": "media/cards/L5-maps-and-directions-g1-0-job3.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Job 4. A ship's officer plots a steady bearing across the Arabian Sea.",
-       "b": "Points: Mercator map 3, Equal-area map 1, Compromise map 0, Globe 2. Straight compass lines are Mercator's strength."
+       "b": "Points: Mercator map 3, Equal-area map 1, Compromise map 0, Globe 2. Straight compass lines are Mercator's strength.",
+       "img": {
+        "src": "media/cards/L5-maps-and-directions-g1-0-job4.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Job 5. A school atlas page must show the whole world, fair to every continent at a glance.",
-       "b": "Points: Mercator map 1, Equal-area map 2, Compromise map 3, Globe 1. A compromise map is a little wrong in every way and badly wrong in none."
+       "b": "Points: Mercator map 1, Equal-area map 2, Compromise map 3, Globe 1. A compromise map is a little wrong in every way and badly wrong in none.",
+       "img": {
+        "src": "media/cards/L5-maps-and-directions-g1-0-job5.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Job 6. A phone map zoomed in on one street.",
-       "b": "Points: Mercator map 3, Equal-area map 1, Compromise map 2, Globe 0. Mercator keeps street corners square at every zoom level, and a globe is useless for a single street."
+       "b": "Points: Mercator map 3, Equal-area map 1, Compromise map 2, Globe 0. Mercator keeps street corners square at every zoom level, and a globe is useless for a single street.",
+       "img": {
+        "src": "media/cards/L5-maps-and-directions-g1-0-job6.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Job 7. A family carries a folded world map on a trip to see where countries lie.",
-       "b": "Points: Mercator map 2, Equal-area map 2, Compromise map 3, Globe 0. A globe cannot be folded into a bag. A compromise map is the most pleasing to look at."
+       "b": "Points: Mercator map 2, Equal-area map 2, Compromise map 3, Globe 0. A globe cannot be folded into a bag. A compromise map is the most pleasing to look at.",
+       "img": {
+        "src": "media/cards/L5-maps-and-directions-g1-0-job7.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Job 8. Children want to find the shortest flight between Chennai and Nairobi using a thread.",
-       "b": "Points: Mercator map 0, Equal-area map 1, Compromise map 1, Globe 3. A tight thread on a globe follows the shortest path. On a flat map the straight line is usually not the shortest."
+       "b": "Points: Mercator map 0, Equal-area map 1, Compromise map 1, Globe 3. A tight thread on a globe follows the shortest path. On a flat map the straight line is usually not the shortest.",
+       "img": {
+        "src": "media/cards/L5-maps-and-directions-g1-0-job8.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Job 9. A lesson asks which regions lie inside the tropics, as a share of the Earth.",
-       "b": "Points: Mercator map 0, Equal-area map 3, Compromise map 2, Globe 3. Shares need true areas, so an equal-area map or a globe works best."
+       "b": "Points: Mercator map 0, Equal-area map 3, Compromise map 2, Globe 3. Shares need true areas, so an equal-area map or a globe works best.",
+       "img": {
+        "src": "media/cards/L5-maps-and-directions-g1-0-job9.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Job 10. A news screen shows the world with country names that are easy to read.",
-       "b": "Points: Mercator map 2, Equal-area map 2, Compromise map 3, Globe 1. A compromise map keeps shapes and sizes close enough and has room for names."
+       "b": "Points: Mercator map 2, Equal-area map 2, Compromise map 3, Globe 1. A compromise map keeps shapes and sizes close enough and has room for names.",
+       "img": {
+        "src": "media/cards/L5-maps-and-directions-g1-0-job10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Job 11. A child wants to feel where the equator and the poles lie by turning a model in her hands.",
-       "b": "Points: Mercator map 1, Equal-area map 1, Compromise map 1, Globe 3. Only the globe can be turned and shows the poles and equator as they are."
+       "b": "Points: Mercator map 1, Equal-area map 1, Compromise map 1, Globe 3. Only the globe can be turned and shows the poles and equator as they are.",
+       "img": {
+        "src": "media/cards/L5-maps-and-directions-g1-0-job11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Job 12. A teacher compares the shapes of Sri Lanka and Madagascar.",
-       "b": "Points: Mercator map 2, Equal-area map 1, Compromise map 2, Globe 3. Mercator keeps local shapes. Equal-area maps pull shapes, so the globe and the other maps are fairer to shape."
+       "b": "Points: Mercator map 2, Equal-area map 1, Compromise map 2, Globe 3. Mercator keeps local shapes. Equal-area maps pull shapes, so the globe and the other maps are fairer to shape.",
+       "img": {
+        "src": "media/cards/L5-maps-and-directions-g1-0-job12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Job 13. A class studies the Arctic Ocean around the North Pole.",
-       "b": "Points: Mercator map 0, Equal-area map 1, Compromise map 2, Globe 3. Mercator cannot show the poles at all. The globe shows them best."
+       "b": "Points: Mercator map 0, Equal-area map 1, Compromise map 2, Globe 3. Mercator cannot show the poles at all. The globe shows them best.",
+       "img": {
+        "src": "media/cards/L5-maps-and-directions-g1-0-job13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Job 14. An office wall map for pins, with names that can be read and shapes that look familiar.",
-       "b": "Points: Mercator map 2, Equal-area map 1, Compromise map 3, Globe 1. A compromise map looks familiar and is nowhere badly wrong."
+       "b": "Points: Mercator map 2, Equal-area map 1, Compromise map 3, Globe 1. A compromise map looks familiar and is nowhere badly wrong.",
+       "img": {
+        "src": "media/cards/L5-maps-and-directions-g1-0-job14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Job 15. A child compares how large Africa is beside Europe.",
-       "b": "Points: Mercator map 0, Equal-area map 3, Compromise map 2, Globe 3. Sizes are the question, so an equal-area map or a globe works best."
+       "b": "Points: Mercator map 0, Equal-area map 3, Compromise map 2, Globe 3. Sizes are the question, so an equal-area map or a globe works best.",
+       "img": {
+        "src": "media/cards/L5-maps-and-directions-g1-0-job15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Job 16. A ship tracking screen that must be zoomed in anywhere.",
-       "b": "Points: Mercator map 3, Equal-area map 1, Compromise map 1, Globe 1. Mercator keeps directions and shapes at every zoom, so it suits a zooming screen."
+       "b": "Points: Mercator map 3, Equal-area map 1, Compromise map 1, Globe 1. Mercator keeps directions and shapes at every zoom, so it suits a zooming screen.",
+       "img": {
+        "src": "media/cards/L5-maps-and-directions-g1-0-job16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Job 17. A treasure trail between nearby islands, drawn to show true compass directions.",
-       "b": "Points: Mercator map 3, Equal-area map 1, Compromise map 2, Globe 2. Over short distances Mercator's compass lines are true and its stretching is small."
+       "b": "Points: Mercator map 3, Equal-area map 1, Compromise map 2, Globe 2. Over short distances Mercator's compass lines are true and its stretching is small.",
+       "img": {
+        "src": "media/cards/L5-maps-and-directions-g1-0-job17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Job 18. A railway lobby map that visitors recognise at a glance.",
-       "b": "Points: Mercator map 3, Equal-area map 1, Compromise map 3, Globe 1. Both the Mercator map and a compromise map are familiar to most people."
+       "b": "Points: Mercator map 3, Equal-area map 1, Compromise map 3, Globe 1. Both the Mercator map and a compromise map are familiar to most people.",
+       "img": {
+        "src": "media/cards/L5-maps-and-directions-g1-0-job18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Job 19. A poster that shows how big the Indian Ocean is beside the Atlantic Ocean.",
-       "b": "Points: Mercator map 0, Equal-area map 3, Compromise map 1, Globe 3. Sizes must be fair, so an equal-area map or a globe works best."
+       "b": "Points: Mercator map 0, Equal-area map 3, Compromise map 1, Globe 3. Sizes must be fair, so an equal-area map or a globe works best.",
+       "img": {
+        "src": "media/cards/L5-maps-and-directions-g1-0-job19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Job 20. A guide for a trader who steers a steady line across the Bay of Bengal.",
-       "b": "Points: Mercator map 3, Equal-area map 1, Compromise map 0, Globe 2. Straight compass lines are what a steering sailor needs, and Mercator provides them."
+       "b": "Points: Mercator map 3, Equal-area map 1, Compromise map 0, Globe 2. Straight compass lines are what a steering sailor needs, and Mercator provides them.",
+       "img": {
+        "src": "media/cards/L5-maps-and-directions-g1-0-job20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1616,19 +1696,35 @@
      "items": [
       {
        "f": "Mercator map",
-       "b": "Keeps steady compass directions as straight lines and keeps small shapes. Stretches sizes more towards the poles, and cannot show the poles."
+       "b": "Keeps steady compass directions as straight lines and keeps small shapes. Stretches sizes more towards the poles, and cannot show the poles.",
+       "img": {
+        "src": "media/cards/L5-maps-and-directions-g1-1-mer.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Equal-area map",
-       "b": "Keeps every country's size true. Changes shapes, and pulls some of them long."
+       "b": "Keeps every country's size true. Changes shapes, and pulls some of them long.",
+       "img": {
+        "src": "media/cards/L5-maps-and-directions-g1-1-eqa.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Compromise map",
-       "b": "A little wrong in sizes, shapes and distances, and badly wrong in none. Pleasing to look at."
+       "b": "A little wrong in sizes, shapes and distances, and badly wrong in none. Pleasing to look at.",
+       "img": {
+        "src": "media/cards/L5-maps-and-directions-g1-1-cmp.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Globe",
-       "b": "Keeps sizes, shapes, distances and directions all true. Cannot be folded, can be seen only half at a time, and is large if it must show detail."
+       "b": "Keeps sizes, shapes, distances and directions all true. Cannot be folded, can be seen only half at a time, and is large if it must show detail.",
+       "img": {
+        "src": "media/cards/L5-maps-and-directions-g1-1-glo.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1636,10 +1732,34 @@
      "kind": "score sheet",
      "title": "Score sheet, to copy by hand: two hands of four jobs, and a column for each player",
      "items": [
-      "Hand 1. Job number, map chosen and points, four rows.",
-      "Hand 1 total for each player.",
-      "Hand 2. Job number, map chosen and points, four rows.",
-      "Hand 2 total and the grand total for each player."
+      {
+       "f": "Hand 1. Job number, map chosen and points, four rows.",
+       "img": {
+        "src": "media/cards/L5-maps-and-directions-g1-2-sc1.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Hand 1 total for each player.",
+       "img": {
+        "src": "media/cards/L5-maps-and-directions-g1-2-tot1.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Hand 2. Job number, map chosen and points, four rows.",
+       "img": {
+        "src": "media/cards/L5-maps-and-directions-g1-2-sc2.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Hand 2 total and the grand total for each player.",
+       "img": {
+        "src": "media/cards/L5-maps-and-directions-g1-2-tot2.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     }
    ],
