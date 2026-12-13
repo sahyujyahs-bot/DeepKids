@@ -4,12 +4,12 @@
  "level": 5,
  "cards_mins": 20,
  "summary": {
-  "text": "A metal atom gets its colour from the neighbours packed around it. Chromium is red in a ruby and green in an emerald, and iron is orange as rust, black in ink and red in blood. Copper is blue with water, white without it, and a blue-green crust in damp air: 2 Cu + O2 + H2O + CO2 → Cu2(OH)2CO3. Metals also give out light in fireworks, fix dyes on cloth and, in a few molecules, act as tiny magnets. Indian metalworkers learned to use these changes by hand.",
+  "text": "Many strong colours come from single metal atoms and from whatever is packed around each one. In this lesson you make black ink from rusty nails and cold tea and grow a blue-green crust on copper, with no heating at all. You also meet the metals in your blood and in every leaf, and the metalworkers of Bidar, Aranmula and Swamimalai. Last comes a magnet the size of one molecule.",
   "art": "A red stone and a green stone side by side on a dark cloth. Between them, a small sketch of one atom ringed by six neighbours."
  },
  "intro": {
   "hook": "A ruby and an emerald are coloured by the same metal. One is red and the other is green. If the metal is the same, what is different?",
-  "text": "You will make black ink from rusty nails and cold tea. You will grow a blue-green crust on a piece of copper in three days, with no heating at all. In each test you will watch a colour change and ask what the metal's neighbours did. Then you will follow the same idea into stones, blood, leaves, dyed cloth and old Indian metalwork.",
+  "text": "Copper wire is pink-brown, and the crust on an old copper vessel is blue-green. An iron nail is grey, rust is orange, and iron mixed with tea is black. So a metal does not have one colour that it carries everywhere. Today you will find out what a metal atom is and how a thing gets a colour. Then you will follow one idea through stones, blood, leaves, dyed cloth and old Indian metalwork. The colour depends on the metal and on what is holding the metal.",
   "art": "A girl holding a red glass bead up to a window, with a green bead beside it on a saucer."
  },
  "outcomes": [
@@ -503,7 +503,7 @@
    "concept": "Iron and tea make black ink",
    "status": "defined",
    "definition": "Tea contains substances called tannins. When tannins meet iron in water, they pack around each iron atom and form a blue-black compound. People have made ink this way for more than a thousand years.",
-   "description": "You can watch neighbours change in a cup. Soak rusty nails in vinegar for a few days. The vinegar dissolves the rust: Fe2O3 + 6 H+ → 2 Fe3+ + 3 H2O. That shows rust and acid making iron ions and water. Iron goes into the liquid, which turns pale orange. Now brew strong tea in cold water. Tea holds substances called tannins. They give tea its dry, mouth-puckering taste. Add drops of the iron water to the cold tea. The mix should turn dark grey or black within seconds. The tannins have pushed water aside and packed around each iron atom: Fe3+ + tannin → iron-tannin compound (black). With these new neighbours, iron absorbs nearly all colours of light. Add lemon juice first, and the black should be weaker. The acid in lemon makes it harder for tannins to hold the iron. This is iron-tannin ink. People have made ink this way for more than a thousand years.",
+   "description": "You can watch neighbours change in a cup. Soak rusty nails in vinegar for a few days. The vinegar dissolves the rust: Fe2O3 + 6 H+ → 2 Fe3+ + 3 H2O. That shows rust and acid making iron ions and water. Iron goes into the liquid, which turns pale orange. Now brew strong tea in cold water. Tea holds substances called tannins. They give tea its dry, mouth-puckering taste. Add drops of the iron water to the cold tea. The mix should turn dark grey or black within seconds. The tannins have pushed water aside and packed around each iron atom: Fe3+ + tannin → iron-tannin compound (black). With these new neighbours, iron absorbs nearly all colours of light. Add lemon juice first, and the black should be weaker. The acid in lemon makes it harder for tannins to hold the iron. This is iron-tannin ink.",
    "examples": [
     "Kalamkari artists of Srikalahasti and Machilipatnam make their black outline ink, kasimi, by leaving scrap iron and jaggery in water for weeks.",
     "Many old manuscripts in Europe and West Asia were written in ink made from iron and oak galls, which are rich in tannin.",
