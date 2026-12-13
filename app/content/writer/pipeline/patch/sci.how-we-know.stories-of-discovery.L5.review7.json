@@ -1,0 +1,22 @@
+{
+ "unit": "sci.how-we-know.stories-of-discovery.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "quiz.1",
+   "value": {
+    "t": "mcq",
+    "p": "In 628 CE Brahmagupta wrote that things fall towards the Earth because it is the Earth's nature to draw them. What did Newton's law add?",
+    "opts": [
+     "A rule by which the pull can be calculated",
+     "Any mention of falling",
+     "A telescope",
+     "A reason to think the Earth is round"
+    ],
+    "a": 0,
+    "why": "Brahmagupta named the Earth's drawing but gave no rule to calculate with. Newton gave one law, with numbers, that fits apples and the Moon.",
+    "outcome": 1
+   }
+  }
+ ]
+}

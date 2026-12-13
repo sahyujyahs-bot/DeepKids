@@ -1,0 +1,38 @@
+{
+ "unit": "sci.frontiers.medicine-of-tomorrow.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "CAR T-cell Therapy explained (Manufacturing process & how it works)",
+    "channel": "Henrik's Lab",
+    "mins": 3,
+    "youtube": "eOStU5kaCpk",
+    "why": "To see how a person's own immune cells are changed in a lab and given back as a living medicine."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "How mRNA Vaccines Work - Simply Explained",
+    "channel": "Simply Explained",
+    "mins": 4,
+    "youtube": "WOvvyqJ-vwo",
+    "why": "To see how a message copy of a gene, called mRNA, tells the body's cells what to make."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Explaining Clinical Trials",
+    "channel": "European Medicines Agency",
+    "mins": 5,
+    "youtube": "QQNoyQqt3tc",
+    "why": "To see how a new medicine is tested in phases before anyone can know whether it is safe."
+   }
+  }
+ ]
+}

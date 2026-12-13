@@ -1,0 +1,322 @@
+{
+ "unit": "sci.genetics.reading-genomes.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "The lesson on where humans came from tells what old bones revealed about earlier kinds of humans. Here is how anyone can trust such a reading. After death, DNA breaks into ever shorter pieces. In an old bone, most pieces are only thirty to seventy letters long. Water also slowly changes the letter C at the ends of the pieces, so that machines read a T there. Fresh DNA from a living person has long pieces and no such pattern. So the wear is a signature of age. A bone usually holds far more DNA from soil bacteria, and from the people who handled the bone, than from the dead being. Laboratories work in sealed rooms with suits and masks, and read the staff's own genomes so that their DNA can be recognised."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.description",
+   "value": "A reading machine makes mistakes. Depending on the machine, about one letter in a hundred or one in a thousand is read wrongly. In a genome of 310 crore letters, that would be tens of lakhs, or even crores, of errors. So laboratories read much more DNA than the genome's length. Each place ends up covered by about thirty different reads. If twenty-nine reads say G and one says T, the T is taken to be a slip. If about half say G and half say T, the person truly carries both letters, one in each of their two sets of DNA. So a genome on a computer is a careful vote, place by place. No single read ever held it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "DNA lasts longest where it is cold, dry and still. In 2021 scientists read DNA from mammoth teeth more than ten lakh years old, kept in frozen Siberian ground. In 2022 another team read scraps of DNA from soil in northern Greenland about twenty lakh years old. The scraps came from plants and animals who had left no bones there. That is near the limit. Dinosaurs died out about 6.6 crore years ago, and no DNA survives so long. Heat is the enemy. In most of India the ground is hot and wet for much of the year, and old bones rarely hold any readable DNA. That is why India's deep past is so hard to read in this way."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.who_am_i",
+   "value": "Your genome can be described only by setting it beside someone else's. When that is done, all but about 1 letter in every 1,000 are the same. What marks you out is real and small, and it has meaning only next to another person."
+  },
+  {
+   "op": "set",
+   "path": "roots.science.0.text",
+   "value": "Any two people's genomes are the same at all but about 1 letter in every 1,000, and every population studied so far is a mixture of earlier ones."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.link",
+   "value": "Lay any two human genomes side by side, and what is in one is in the other at all but about 1 place in every 1,000. The Upanishad speaks of the self in all beings. The genome shows a likeness in the body's instructions, which is a different and smaller thing."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "To read one genome, a laboratory needs another to lay it against. A difference is a fact about two, and so is a likeness. Follow the comparing outwards, and it joins every person to every other, and people to rice and yeast. This is what the reading machines show. It also points further. Consciousness is the ground from which all beings arise, and the kinship written in their DNA is one visible trace of that single source. Science has no final definition of consciousness, so this is a view to question. Many scientists accept the kinship and stop there, and a thoughtful objection to resting belonging on DNA is given below."
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.1.mins",
+   "value": 10
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.2.mins",
+   "value": 9
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.0.say",
+   "value": "The list is the reference. It was built from volunteer 1's DNA, so volunteer 1's reads always have a place on it. A read that is not on the list has nowhere to go."
+  },
+  {
+   "op": "set",
+   "path": "activities.3.flow.0.do",
+   "value": "Draw a small circle in the middle of a page and write Meena on it. Draw four rings around it. Write on the rings: about half, about one quarter, about one eighth, and none. The last ring is for people who care for Meena and share none of her DNA. Meena is made up. She is thinking of putting her genome in a public collection."
+  },
+  {
+   "op": "set",
+   "path": "activities.3.setup.0.caption",
+   "value": "1. Draw a small circle in the middle of a page for a made-up woman called Meena, and four rings around it. The outer ring is for people who share none of her DNA."
+  },
+  {
+   "op": "set",
+   "path": "activities.3.flow.2.parent",
+   "value": "Shares are averages and vary. Accept any answer with a reason. A common answer is that each relative who could be affected should be asked, and that this is hard when people are far away or unknown. People who care for Meena without sharing her DNA are family too, and the outer ring is for them."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.7.q",
+   "value": "If a grown person's whole genome could be read for the price of a pair of shoes, what might they want to know? What might they not want to know?"
+  },
+  {
+   "op": "set",
+   "path": "ask_kids.7",
+   "value": "What would a village near an old burial site want to be asked before a bone from there is studied for DNA?"
+  },
+  {
+   "op": "set",
+   "path": "warm.odd.0.0.3",
+   "value": "Umbrella"
+  },
+  {
+   "op": "set",
+   "path": "warm.odd.0.1",
+   "value": "Umbrella"
+  },
+  {
+   "op": "set",
+   "path": "warm.odd.0.2",
+   "value": "The first three are terms in reading a genome. An umbrella is for the rain."
+  },
+  {
+   "op": "set",
+   "path": "warm.odd.3.0",
+   "value": [
+    "Sanger",
+    "Dayhoff",
+    "Miga",
+    "Rakhigarhi"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "warm.odd.3.1",
+   "value": "Rakhigarhi"
+  },
+  {
+   "op": "set",
+   "path": "warm.odd.3.2",
+   "value": "The first three are scientists in this story of sequencing and comparing. Rakhigarhi is a town in Haryana where a skeleton was found."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.materials",
+   "value": [
+    {
+     "item": "a sheet of dark paper cut into a 10 centimetre square",
+     "qty": 1,
+     "buy": "b-dark"
+    },
+    {
+     "item": "a small bowl with 2 tablespoons of flour",
+     "qty": 1
+    },
+    {
+     "item": "two small plastic bags to use as gloves, and a cloth",
+     "qty": 1
+    },
+    {
+     "item": "chopsticks or clothes pegs as tongs",
+     "qty": 1,
+     "buy": "b-pegs"
+    },
+    {
+     "item": "a tray",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil for a tally",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.0.parent",
+   "value": "Do not let anyone blow the flour or breathe it in. Tell the helper to keep the floury hand away from faces. Do the test by an open window, and use fine dry sand instead of flour if anyone at home has asthma or a flour allergy. Plastic bags are not toys: keep them from children under five, because they can cover a face. Wipe the tray after each try. Use dark paper so that flour shows."
+  },
+  {
+   "op": "set",
+   "path": "quiz.0",
+   "value": {
+    "t": "mcq",
+    "p": "A laboratory must read a chromosome of 6 crore letters with a machine that reads 300 letters at a time. What must it do?",
+    "opts": [
+     "Break copies of the DNA into pieces, read each piece, and join them by their overlaps",
+     "Read the chromosome from one end in a single go",
+     "Copy the chromosome out by hand",
+     "Wait for a machine that reads 6 crore letters at once"
+    ],
+    "a": 0,
+    "why": "No machine reads a whole chromosome in one go. Many copies are broken at random places, each piece is read, and a computer joins the pieces where their ends overlap.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.1",
+   "value": {
+    "t": "mcq",
+    "p": "Place X was read 30 times and place Y only 3 times. Which result do you trust less?",
+    "opts": [
+     "Place X, because more reads bring more slips",
+     "Both the same",
+     "Place Y, because a slip among only 3 reads cannot be outvoted",
+     "Neither, because reads are never trusted"
+    ],
+    "a": 2,
+    "why": "A slip is outvoted when many reads cover the place. With 3 reads, one wrong letter could look like half the vote. That is why labs aim for about thirty reads.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.4",
+   "value": {
+    "t": "mcq",
+    "p": "The GenomeIndia project read the DNA of about 10,000 people from more than 80 communities. Why does this help medicine in India?",
+    "opts": [
+     "It shows that all Indians are the same",
+     "It makes the reference genome shorter",
+     "Tests and doses built from other populations can miss versions common here",
+     "It proves that Indian DNA uses other letters"
+    ],
+    "a": 2,
+    "why": "A reference built mostly from one man in Buffalo lacks stretches that many people in India carry. Reading India's own genomes finds them, so tests and doses can be checked for people here.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.5",
+   "value": {
+    "t": "mcq",
+    "p": "A pangenome was built from 47 people on several continents. What is gained over a single reference?",
+    "opts": [
+     "Stretches that some people carry are no longer missing",
+     "The genome becomes shorter",
+     "Everybody's DNA becomes the same",
+     "Reads no longer need to be placed"
+    ],
+    "a": 0,
+    "why": "A pangenome keeps many versions side by side, so a read from a stretch that only some people carry can still find a place.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.6",
+   "value": {
+    "t": "mcq",
+    "p": "A program slides a 12-letter strip along a text of 5,000 letters and finds one place where all 12 letters match. Why is that convincing?",
+    "opts": [
+     "Chance often gives 12 of 12 at many places",
+     "By luck alone, 12 of 12 would almost never turn up at any of the 5,000 places",
+     "The strip is longer than the text",
+     "A perfect match always means the text is old"
+    ],
+    "a": 1,
+    "why": "The chance of 12 matches by luck is 1 in about 17 million at one place. Over 5,000 places that is still about 3 in 10,000. So a perfect match points to a shared stretch.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.7",
+   "value": {
+    "t": "mcq",
+    "p": "Two ways to line up 16-letter strips: 9 matches with no gap, or 11 matches with 3 gaps that cost 1 each. Which is better?",
+    "opts": [
+     "The one with gaps, because 11 is more than 9",
+     "They tie",
+     "Neither can be judged",
+     "The one with no gap, because 11 minus 3 is 8, which is less than 9"
+    ],
+    "a": 3,
+    "why": "Each gap costs a point. With the gaps the score is 11 − 3 = 8. With no gap it is 9. A program that did not charge for gaps could line up almost any two strips.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.8",
+   "value": {
+    "t": "mcq",
+    "p": "In 1970 Needleman and Wunsch wrote a method for aligning two texts. What did it let a computer do?",
+    "opts": [
+     "Find the best alignment without trying every possibility",
+     "Read DNA faster",
+     "Make DNA shorter",
+     "Count the genes"
+    ],
+    "a": 0,
+    "why": "Trying every possible slide and gap is far too slow for long texts. Their method finds the best alignment by a short cut, and later genome comparison rests on that step.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.10",
+   "value": {
+    "t": "mcq",
+    "p": "In reads from a bone, many short pieces show a C turned into a T at their ends. What does this suggest?",
+    "opts": [
+     "A fresh sample from a living person",
+     "The pieces are old, and water has worn their ends",
+     "The staff's own DNA",
+     "The reading machine is broken"
+    ],
+    "a": 1,
+    "why": "Over time water changes the letter C at the ends of broken pieces, and machines read it as T. This wear is a signature of old DNA.",
+    "outcome": 5
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.11",
+   "value": {
+    "t": "mcq",
+    "p": "Scientists read scraps of DNA from soil in Greenland that was about twenty lakh years old. Where did the scraps come from?",
+    "opts": [
+     "Dinosaurs",
+     "A frozen mammoth tooth",
+     "Bacteria that got into the machine",
+     "Plants and animals who left no bones there"
+    ],
+    "a": 3,
+    "why": "Cold, dry, still ground kept scraps of DNA from the plants and animals who once lived there. This is near the limit of how old DNA can be read.",
+    "outcome": 5
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.13",
+   "value": {
+    "t": "mcq",
+    "p": "In 2018 police traced a man through a distant cousin's entry on a family-history website. What does this show?",
+    "opts": [
+     "Cousins always share all their DNA",
+     "DNA tests are always wrong",
+     "The DNA of relatives can point to a person who never joined",
+     "Only the person who joins is ever involved"
+    ],
+    "a": 2,
+    "why": "A genome is shared with biological relatives. When one person puts theirs in a collection, it reveals part of the genomes of relatives who were never asked.",
+    "outcome": 7
+   }
+  }
+ ]
+}

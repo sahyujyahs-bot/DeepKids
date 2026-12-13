@@ -1,0 +1,10 @@
+{
+ "unit": "sci.how-we-know.stories-of-discovery.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "In 1930 a nineteen-year-old student from Madras, Subrahmanyan Chandrasekhar, sailed to England. At that time astronomers held that every star ends as a white dwarf: a dense, cooling ball about the size of the Earth. It was believable, because the stars that had been seen dying did end this way, and a new theory explained what holds a white dwarf up. On the ship, Chandrasekhar combined that theory with Einstein's work on very fast particles. His sums gave a startling answer. A dying star heavier than about 1.4 Suns cannot hold itself up as a white dwarf, and must go on collapsing. On 11 January 1935 he presented this in London. Arthur Eddington, the most famous astronomer in Britain, rose and ridiculed the result. He said that some law of nature must prevent a star from behaving so absurdly. Several leading physicists told Chandrasekhar privately that he was right, and would not say so in public. He moved to the United States and turned to other problems. In 1967 Jocelyn Bell found the first pulsar. It was soon shown to be a star that had collapsed even further than a white dwarf. Chandrasekhar received the Nobel Prize in 1983."
+  }
+ ]
+}

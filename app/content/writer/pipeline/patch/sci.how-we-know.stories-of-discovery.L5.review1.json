@@ -1,0 +1,315 @@
+{
+ "unit": "sci.how-we-know.stories-of-discovery.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "After 1919, was Newton simply wrong? Engineers do not act as if he was. The path of Chandrayaan-3 to the Moon in 2023 was worked out almost entirely with Newton's laws, and the lander arrived where it was aimed. Where speeds are low and gravity is weak, Einstein's equations give Newton's answers, to more decimal places than anyone can measure. The difference shows in special cases. Clocks on the American GPS satellites run about 38 millionths of a second a day ahead of clocks on the ground. Uncorrected, the positions they give would drift by kilometres each day. Satellites such as India's NavIC fly at other heights and gain a different amount, so their designers must correct for it too. So the old idea is still right for the range it was tested in, and the new idea reaches further."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "After 1919, was Newton simply wrong? Engineers do not act as if he was. The path of Chandrayaan-3 to the Moon in 2023 was worked out largely with Newton's laws, and the lander arrived where it was aimed. Where speeds are low and gravity is weak, Einstein's equations give Newton's answers, to more decimal places than anyone can measure. The difference shows in special cases. Clocks on navigation satellites, such as India's NavIC, run about 38 millionths of a second a day ahead of clocks on the ground. Uncorrected, the positions they give would drift by kilometres each day. So the old idea is still right for the range it was tested in, and the new idea reaches further."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "Navigation satellites carry very exact clocks. The clocks on GPS satellites gain about 38 millionths of a second each day against ground clocks, as Einstein's theories predict. Every such system corrects for this in its design."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.1",
+   "value": "The writer Isaac Asimov put it this way in a late-1980s essay. Thinking the Earth is flat is wrong, and thinking it a perfect ball is wrong. But the second is far less wrong than the first."
+  },
+  {
+   "op": "set",
+   "path": "sources.science.15",
+   "value": "Asimov I., 'The relativity of wrong', essay, late 1980s"
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.definition",
+   "value": "The habits of science stay the same while its ideas change. Say what you did, say what would prove you wrong, state the other side fairly, and name the helpers."
+  },
+  {
+   "op": "set",
+   "path": "roots.other_view.view",
+   "value": "The corrections are getting smaller, and the laws are getting simpler and tied together more closely. Physics is closing in on a final set of laws. On this view the endless-correction picture is too modest: there is a bottom, and science may reach it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.context",
+   "value": "This card looks at who is remembered for a discovery, with Indian examples and several views."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "In 2019 Pierre Azoulay and colleagues studied the publications some 452 leading life scientists who had died while still working. In the years after each death, papers by newcomers to that field rose, and these papers were cited more than usual."
+  },
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "For two hundred years Newton's law of gravity passed every test, and then a tiny wobble in the path of Mercury would not fit. Was Newton wrong? In this lesson you follow how big ideas about motion and gravity were built, defended, patched and replaced. The story runs from ancient India and Greece to Galileo, Newton and Einstein. You meet the people who were left out of the usual story, and thinkers who disagree about how science changes at all. You also play a rule-guessing game that shows why a hundred results that agree with your idea still do not prove it."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.record",
+   "value": "For each of four games, write how many sets you offered and how many you expected to be no. Also write how many times you announced a wrong rule. Then write what you think, what you saw and why."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.context",
+   "value": "This is a design problem. A small change that happens slowly, or while you are away, can be hard to notice. You design a way to tell whether something has moved by as little as two millimetres."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.0.parent",
+   "value": "The helper must write 0 or 2 millimetres on a slip and put it in an envelope. Then, when the child is out of the room, the helper moves the book (or not)."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.12.why",
+   "value": "False. Newton's law gives almost the same answers as Einstein's for slow speeds and weak gravity. Engineers still use it to plan a path to the Moon."
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.say",
+   "value": "Sit with your child. Say: 'Think of one thing you are completely sure of. Do not tell me yet.' Wait. Then say: 'Take three slow breaths. With each breath, ask quietly where you have not looked.' After the three breaths, ask: 'Is there any case where it might not hold?' Listen without correcting. Then do the same yourself, aloud, with something you are sure of. Sit for a moment in silence together."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.parent",
+   "value": "Every rule has 2, 4, 6 fitting it. Use only these five rules, and use each at most once. If you have two people, the grown-up is always the keeper, and the child plays four games. The numbers can be any whole numbers from 0 to 20."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.5",
+   "value": "After everyone has spoken, any player who has heard a good reason may say 'I would change my choice'. The player gives the new view and the reason. If the others agree that it is a good reason, that player scores 1 bonus point for the open mind."
+  },
+  {
+   "op": "set",
+   "path": "warm.words.4",
+   "value": "FALLS"
+  },
+  {
+   "op": "set",
+   "path": "activities.0.context",
+   "value": "In this activity you read five short stories in which an idea and a measurement did not agree. You sort the responses into four kinds and say which worked."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.materials.0.item",
+   "value": "five paper slips"
+  },
+  {
+   "op": "set",
+   "path": "activities.0.materials.0.qty",
+   "value": 5
+  },
+  {
+   "op": "set",
+   "path": "activities.0.setup.0.caption",
+   "value": "1. Write five stories on five slips."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.setup.0.art",
+   "value": "Five paper slips with a short story on each."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.0.do",
+   "value": "Write these five stories on five slips. Story 1: a planet strays, and a mathematician says an unseen planet is pulling on it. It was found. Story 2: Mercury strays, and astronomers say an unseen planet must be near the Sun. It was not found. Story 3: Mercury strays, and some say the old measurements must be faulty. Careful new measurements gave the same extra swing. Story 4: Mercury strays, and a scientist adjusts the law a little. The adjusted law failed for the Moon. Story 5: Mercury strays, and Einstein changes what gravity is. The extra swing came out right."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.0.kid",
+   "value": "Write five stories on five slips."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.0.parent",
+   "value": "The five stories are Uranus, Vulcan, the doubted measurements, Hall's adjustment and Einstein. Each of the four labels fits at least one story, and two stories use an unseen helper."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.1.do",
+   "value": "Place each story under the response that it used: blame the measurement, an unseen helper, adjust the rule, or a new idea. Two stories use an unseen helper. One of them worked and one did not. Mark how each ended."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.parent",
+   "value": "Wipe up spills at once. Do not taste anything. Never leave a small child alone near the basin of water. Expected pattern, not a promise: the coin, spoon and small stone usually sink. The wooden spoon, the plastic lid and the unpeeled orange usually float. A steel katori held upright usually floats, though steel is heavier than water. A peeled orange usually sinks. The results can vary with the size and shape of each thing."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.3.do",
+   "value": "Test the patch on one more case. First put an egg in a tumbler of plain water. Then put it in a tumbler of strong salt water, made by stirring in about four spoons of salt until no grains show. Add more salt if the egg still sinks. Write what happens. Say whether the patched rule fits the egg."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.materials",
+   "value": [
+    {
+     "item": "a hardback book and a table",
+     "qty": 1
+    },
+    {
+     "item": "a sheet of white paper or card",
+     "qty": 1
+    },
+    {
+     "item": "a sharp pencil and a ruler with millimetres",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "masking tape",
+     "qty": 1,
+     "buy": "b-tape"
+    },
+    {
+     "item": "a small magnifier, if you have one",
+     "qty": 1,
+     "buy": "b-magnifier"
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.0",
+   "value": {
+    "t": "mcq",
+    "p": "A traveller sees a bullock cart stop as soon as the bullock stops. Which old belief would this seem to support?",
+    "opts": [
+     "Moving things never stop",
+     "Rest is natural, and motion needs a push that keeps acting",
+     "Heavy things never fall",
+     "Air has no effect on anything"
+    ],
+    "a": 1,
+    "why": "A cart really does stop when the pull stops. Aristotle's rule fitted what people saw in a world with friction, which is why it lasted so long.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.2",
+   "value": {
+    "t": "mcq",
+    "p": "Falling was too fast for Galileo to time. What did he do?",
+    "opts": [
+     "He slowed the motion down with a gently sloping board",
+     "He dropped balls from a taller tower",
+     "He stopped measuring and argued about the cause",
+     "He waited for a new instrument to be invented"
+    ],
+    "a": 0,
+    "why": "A ball rolling down a gentle slope moves slowly enough to time. He measured how far it went in equal times and found a pattern, which he argued held for falling too.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.5",
+   "value": {
+    "t": "mcq",
+    "p": "Hall's adjusted law fitted Mercury but failed for the Moon. What would a careful scientist do next?",
+    "opts": [
+     "Trust it, because it fits Mercury",
+     "Hide the Moon result",
+     "Make a bigger patch for Mercury only",
+     "Test any patch on new cases before trusting it"
+    ],
+    "a": 3,
+    "why": "A patch changes a rule everywhere, so a patch made for one case has to be tried on others. This one failed that test.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.6",
+   "value": {
+    "t": "mcq",
+    "p": "Your guess for the hidden rule is 'each number is bigger than the one before'. Which set would test your guess best?",
+    "opts": [
+     "5, 3, 8, a set that should fail if you are right",
+     "1, 5, 9",
+     "2, 3, 4",
+     "10, 20, 30"
+    ],
+    "a": 0,
+    "why": "Sets that fit your guess will get a yes whatever the true rule is, if it is wider. A set that your guess says should fail can show that your rule is too narrow or wrong.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.7",
+   "value": {
+    "t": "mcq",
+    "p": "Newton's law passed every test for two hundred years, and then Mercury did not fit. What did the earlier success show?",
+    "opts": [
+     "The law was proved for ever",
+     "The tests were all faked",
+     "The law had not failed in the places where it was tested",
+     "Mercury is not a planet"
+    ],
+    "a": 2,
+    "why": "Many yeses show only that an idea has not failed where people looked. Mercury was a new place to look.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.8",
+   "value": {
+    "t": "mcq",
+    "p": "Einstein's equations give Newton's answers when speeds are low and gravity is weak. What does that make Newton's law?",
+    "opts": [
+     "A mistake that was thrown away",
+     "A special case that still holds in its range",
+     "A law about light",
+     "Proof that Einstein was wrong"
+    ],
+    "a": 1,
+    "why": "The new theory gave back the old answers in the range where the old law had been tested, and went further. That is why engineers still use Newton's law there.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.10",
+   "value": {
+    "t": "mcq",
+    "p": "In 1935 Eddington ridiculed Chandrasekhar's result about heavy dying stars. What happened in the end?",
+    "opts": [
+     "Later observations of collapsed stars showed that the limit was real",
+     "Chandrasekhar's result was disproved",
+     "Nothing was ever found",
+     "Eddington's view was accepted for ever"
+    ],
+    "a": 0,
+    "why": "Stars that had collapsed beyond a white dwarf were found from 1967, and Chandrasekhar received the Nobel Prize in 1983. A famous voice can slow an idea, and evidence can still win in time.",
+    "outcome": 5
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.12",
+   "value": {
+    "t": "mcq",
+    "p": "For some years Emmy Noether's lectures were announced under a professor's name. Why?",
+    "opts": [
+     "She had not done the work",
+     "She was a woman, and the university would not give her a paid post",
+     "She asked for it",
+     "She was too young"
+    ],
+    "a": 1,
+    "why": "Noether proved a result that Einstein's theory rests on, yet she was kept from a paid post because she was a woman. Credit is not always shared by merit.",
+    "outcome": 6
+   }
+  }
+ ]
+}

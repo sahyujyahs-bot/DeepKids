@@ -1,0 +1,38 @@
+{
+ "unit": "sci.genetics.reading-genomes.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "How to sequence the human genome - Mark J. Kiel",
+    "channel": "TED-Ed",
+    "mins": 5,
+    "youtube": "MvuYATh7Y74",
+    "why": "To see how a genome is read in short pieces by machines and put back in order."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "What is ancient DNA?",
+    "channel": "International Society for Biomolecular Archaeology",
+    "mins": 4,
+    "youtube": "Hyv8TY38WU8",
+    "why": "To see what ancient DNA is and why old bones can still hold readable pieces of it."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Why the study of genetics has a diversity problem...",
+    "channel": "RAZOR Science Show",
+    "mins": 8,
+    "youtube": "1lhEN61TtvM",
+    "why": "To see why a reference genome built from few people misses much of the variety found in many."
+   }
+  }
+ ]
+}

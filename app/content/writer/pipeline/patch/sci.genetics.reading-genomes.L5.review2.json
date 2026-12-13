@@ -1,0 +1,35 @@
+{
+ "unit": "sci.genetics.reading-genomes.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "No machine can read a chromosome from one end to the other in a single go. So how was a text of 310 crore letters ever read? In this lesson you find out how a genome is read in millions of short pieces. You see how computers put the pieces in order and compare one genome with another. You follow the argument over whose genome became the world's reference, and learn how broken DNA is read from bones thousands of years old. You also slide paper strips past each other to find out what a computer really does when it 'compares DNA'."
+  },
+  {
+   "op": "set",
+   "path": "roots.science.0.text",
+   "value": "Any two people's genomes are the same at all but about 1 letter in every 1,000. Every population studied so far is a mixture of earlier ones."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.record",
+   "value": "Make a table with five rows for volunteers 1 to 5. Give it two columns: reads lost against the first list, and reads lost against the list of all versions."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.context",
+   "value": "In this activity you sort twelve reads from a made-up old bone into three piles. They are probably old DNA, probably stray modern DNA, and cannot tell."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.0.parent",
+   "value": "A read that is short with clean ends might be old DNA that a laboratory has treated to remove the wear. So it is honest to say 'cannot tell'."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.1.p",
+   "value": "Placement X scores 6 with no gap. Placement Y has 8 matches and one gap that costs 1. By how many points does Y win?"
+  }
+ ]
+}

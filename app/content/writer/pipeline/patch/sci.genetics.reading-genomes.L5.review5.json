@@ -1,0 +1,185 @@
+{
+ "unit": "sci.genetics.reading-genomes.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "quiz.0.opts",
+   "value": [
+    "Read the chromosome from one end in a single go",
+    "Break copies of the DNA into pieces, read each piece, and join them by their overlaps",
+    "Copy the chromosome out by hand",
+    "Wait for a machine that reads 6 crore letters at once"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.0.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.1.opts",
+   "value": [
+    "Place X, because more reads bring more slips",
+    "Both the same",
+    "Neither, because reads are never trusted",
+    "Place Y, because a slip among only 3 reads cannot be outvoted"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.1.a",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "quiz.2.opts",
+   "value": [
+    "The DNA was lost",
+    "Nobody cared",
+    "Reads were too short to cross the long repeats",
+    "The repeats were too short"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.2.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.opts",
+   "value": [
+    "A read can stretch across a whole repeat and its neighbours",
+    "Repeats become shorter",
+    "The letters change",
+    "The machine skips repeats"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.opts",
+   "value": [
+    "It shows that all Indians are the same",
+    "It makes the reference genome shorter",
+    "It proves that Indian DNA uses other letters",
+    "Tests and doses built from other populations can miss versions common here"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.a",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.opts",
+   "value": [
+    "The genome becomes shorter",
+    "Stretches that some people carry are no longer missing",
+    "Everybody's DNA becomes the same",
+    "Reads no longer need to be placed"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.opts",
+   "value": [
+    "By luck alone, 12 of 12 would almost never turn up at any of the 5,000 places",
+    "Chance often gives 12 of 12 at many places",
+    "The strip is longer than the text",
+    "A perfect match always means the text is old"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.opts",
+   "value": [
+    "The one with gaps, because 11 is more than 9",
+    "They tie",
+    "The one with no gap, because 11 minus 3 is 8, which is less than 9",
+    "Neither can be judged"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.opts",
+   "value": [
+    "Lining up makes them equal",
+    "Genomes are always the same",
+    "Computers only read aligned text",
+    "Letters can be compared only where matching places sit together"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.a",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.opts",
+   "value": [
+    "Dinosaurs",
+    "A frozen mammoth tooth",
+    "Plants and animals who left no bones there",
+    "Bacteria that got into the machine"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.opts",
+   "value": [
+    "That DNA can be compared",
+    "That people moved",
+    "That people mixed",
+    "That one living group is older or purer than another"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.a",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "quiz.13.opts",
+   "value": [
+    "The DNA of relatives can point to a person who never joined",
+    "DNA tests are always wrong",
+    "Cousins always share all their DNA",
+    "Only the person who joins is ever involved"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.13.a",
+   "value": 0
+  }
+ ]
+}

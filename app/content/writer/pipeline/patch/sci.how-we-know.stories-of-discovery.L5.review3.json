@@ -1,0 +1,15 @@
+{
+ "unit": "sci.how-we-know.stories-of-discovery.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "For two hundred years Newton's law of gravity passed every test, and then a tiny wobble in the path of Mercury would not fit. Was Newton wrong? In this lesson you follow how big ideas about motion and gravity were built, defended, patched and replaced, from ancient India to Einstein. You meet the people left out of the usual story, and thinkers who disagree about how science changes at all. You also play a rule-guessing game that shows why a hundred results that agree with your idea still do not prove it."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.1.p",
+   "value": "How many going-up sets of three numbers from 1 to 9 are there? Use 9 × 8 × 7 ÷ 6."
+  }
+ ]
+}

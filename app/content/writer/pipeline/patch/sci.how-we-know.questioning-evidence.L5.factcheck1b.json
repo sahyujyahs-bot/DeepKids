@@ -1,0 +1,10 @@
+{
+ "unit": "sci.how-we-know.questioning-evidence.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "Centuries of use make a remedy a good place to begin looking, and are not yet evidence that the remedy works. In 1971 the Chinese scientist Tu Youyou was searching old medical books for a malaria cure. A handbook by Ge Hong, from the 4th century CE, described soaking sweet wormwood in cold water. Earlier tests with boiled extracts had given poor results. She guessed that heat spoils the medicine, tried a gentler method, and it worked. Her medicine, made in laboratories, has saved millions of lives, and she received the Nobel Prize in 2015. This is history: nobody should try such a mixture at home. In India, the root sarpagandha had long been used to calm patients. In 1949 Dr Rustom Jal Vakil in Mumbai showed, in a trial of fifty patients, that it lowers blood pressure. Other old remedies have been tested and have not passed so far."
+  }
+ ]
+}

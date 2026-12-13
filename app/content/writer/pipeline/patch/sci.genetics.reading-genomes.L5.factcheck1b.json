@@ -1,0 +1,15 @@
+{
+ "unit": "sci.genetics.reading-genomes.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.6.examples.0",
+   "value": "In 2018 Nipah virus caused an outbreak in Kozhikode, Kerala. Two laboratories read the virus's genome: the Manipal Centre for Virus Research and the National Institute of Virology. The virus was later found in fruit bats of the area."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "About half of the human genome is made of repeats. If a read comes from inside a long repeat, it fits in hundreds of places equally well. The assembly program cannot tell where it belongs. In 2003 the Human Genome Project was declared complete. In truth about eight letters in every hundred were missing, mostly in the repeat-filled middles and ends of chromosomes. The gaps stayed for nineteen years. In the 2010s new machines appeared that read tens of thousands of letters in one read, long enough to stretch across a repeat. In 2022 a group of about a hundred scientists, led by Karen Miga and Adam Phillippy, published the first human genome with no gaps. Only the Y chromosome was left out. It added about 20 crore letters."
+  }
+ ]
+}

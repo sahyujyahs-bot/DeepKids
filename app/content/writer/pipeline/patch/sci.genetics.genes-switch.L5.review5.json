@@ -1,0 +1,125 @@
+{
+ "unit": "sci.genetics.genes-switch.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "quiz.0.opts",
+   "value": [
+    "The rule is completely false",
+    "All other cells must lack DNA too",
+    "Red blood cells are not real cells",
+    "The rule is nearly true, with a few exceptions"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.0.a",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "quiz.1.opts",
+   "value": [
+    "The number of letters in the gene",
+    "RNA copied from the insulin gene",
+    "Whether the cell has a nucleus",
+    "The colour of the cell"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.1.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.opts",
+   "value": [
+    "The shaded nests give more males, and the open ones more females",
+    "The shaded nests give more females",
+    "Only the open nests hatch",
+    "The shaded eggs have different DNA"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.opts",
+   "value": [
+    "Swap to the other X at each division",
+    "Keep the same X shut",
+    "Shut both X chromosomes",
+    "Open both X chromosomes"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.opts",
+   "value": [
+    "Grandchildren are never affected",
+    "Famines change the DNA letters of the whole family",
+    "The grandchild grew from an egg that was inside the daughter during the famine",
+    "Famines are rare"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.opts",
+   "value": [
+    "Studies show links, and what a mother can eat depends on many things",
+    "Food has no effect at all",
+    "Mothers are always at fault",
+    "Only fathers matter"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.opts",
+   "value": [
+    "Cold has no effect on flowering",
+    "The gene is cut out by cold",
+    "Any cold, even for an hour, counts the same",
+    "The plant adds up cold over weeks"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.a",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "quiz.13.opts",
+   "value": [
+    "One report in one animal",
+    "The same effect found by many laboratories in great-grandchildren",
+    "A result in a mother only",
+    "A news story"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.13.a",
+   "value": 1
+  }
+ ]
+}

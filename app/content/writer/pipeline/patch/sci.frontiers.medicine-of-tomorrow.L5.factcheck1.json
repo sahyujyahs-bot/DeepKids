@@ -1,0 +1,55 @@
+{
+ "unit": "sci.frontiers.medicine-of-tomorrow.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.examples.0",
+   "value": "Children with one kind of blood cancer are given a medicine called 6-mercaptopurine. People with certain versions of a gene named NUDT15 can be badly harmed by the usual dose. These versions are more common in people of East Asian and South Asian ancestry, and some doctors in India test for them before treatment. Testing is not yet routine in every hospital."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "In 1973 Janet Rowley in Chicago compared photographs of chromosomes. Chromosomes are the long packed threads of DNA inside a cell. In people with one blood cancer, she saw that chromosome 9 and chromosome 22 had swapped their ends. The swap joins two genes into one new gene. That joined gene builds a protein that tells the cell to divide without stopping. Healthy cells do not have this protein. In the 1990s the chemist Nicholas Lydon and the doctor Brian Druker found a small molecule, imatinib, that blocks the protein. Imatinib was approved in 2001. Many people who take the tablet every day now live almost as long as people without this cancer."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "In 1999 Jesse Gelsinger, aged 18, died four days after receiving a vector in a trial in Philadelphia. His immune system had reacted with great force. Inquiries found that warning signs had been missed and that the risks had not been explained well enough. Some trials in the United States were paused. A few years later, a trial in Paris gave children with a severe immune illness a working gene, and it worked for most of them. But in some of them the new gene had landed beside a growth gene, and those children developed leukaemia. Chemotherapy cleared it in most of them, but one child died. Scientists spent the next ten years building safer vectors and stricter rules. The first gene therapies were approved in Europe and the United States between 2012 and 2017."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.0",
+   "value": "A different gene therapy, for another kind of haemophilia, was approved abroad in 2022. The price was about 3.5 million US dollars a dose, which is about 30 crore rupees."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.1",
+   "value": "Sickle cell disease is common in parts of India. It is found among many Adivasi communities in central India and in the Nilgiri and Wayanad hills, and in other communities too. The approved edited-cell treatment costs about 2 million US dollars abroad, which is roughly 18 to 20 crore rupees. Laboratories in India are working on a cheaper one."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.perspectives.1.who",
+   "value": "The United States patent board, in rulings of 2022 and 2026"
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.perspectives.1.explanation",
+   "value": "Feng Zhang's institute, the Broad Institute, made the tool work in cells with a nucleus, such as human cells, and the board found that it did so first. So the board gave the American priority for that use to his institute. A court asked the board to look again in 2025, and it decided the same way. The dispute is not over, and patent offices in other countries have ruled differently."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "The Class 4 lesson asks who will get tomorrow's medicine. Here are the sums behind the question. A one-dose gene therapy can cost 15 to 30 crore rupees. Makers give three reasons. Most medicines that enter human trials are never approved, and the failures must be paid for. Few people have each rare illness, so the cost is shared among few. One dose may replace a lifetime of other treatment. Yet much early research is paid for by governments and charities. In 2001 Yusuf Hamied of the Indian company Cipla offered a year of three AIDS medicines for 350 US dollars. The price abroad was above 10,000 dollars. Within some years, crores of people across the world were on treatment."
+  },
+  {
+   "op": "set",
+   "path": "roots.other_view.who",
+   "value": "Many pharmacologists, who follow the lock-and-key picture that the German chemist Emil Fischer drew for enzymes in 1894, and that Paul Ehrlich's receptor idea carried into medicine from about 1900"
+  },
+  {
+   "op": "set",
+   "path": "activities.3.flow.0.do",
+   "value": "Write four voices on four slips. The company's slip says: Most medicines that begin trials fail. The price of the winner must pay for the failures. The district doctor's slip says: One dose could pay for forty thousand babies to be tested, at ₹5,000 each. The family's slip says: Our child has an illness that few have, and without this there is nothing. The charity's slip says: Taxes and gifts paid for early research, so the price should be low. All four are made up, to practise."
+  }
+ ]
+}

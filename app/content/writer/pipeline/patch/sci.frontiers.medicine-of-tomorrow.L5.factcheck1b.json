@@ -1,0 +1,15 @@
+{
+ "unit": "sci.frontiers.medicine-of-tomorrow.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "roots.other_view.who",
+   "value": "Many pharmacologists, who follow Emil Fischer's lock-and-key picture of 1894 and Paul Ehrlich's receptor idea"
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.perspectives.1.explanation",
+   "value": "Feng Zhang's institute made the tool work in cells with a nucleus, such as human cells. The board found that it did so first. So it gave the American priority for that use to his institute. A court asked the board to look again in 2025, and it decided the same way. The dispute is not over, and patent offices in other countries have ruled differently."
+  }
+ ]
+}

@@ -1,0 +1,283 @@
+{
+ "unit": "sci.how-we-know.questioning-evidence.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.2.description",
+   "value": "About 74,000 years ago a volcano called Toba, in Sumatra, erupted with enormous force. Ash fell across India. Some scientists proposed that the eruption darkened the skies for years and nearly wiped out the people then living. At Jwalapuram, in Andhra Pradesh, a team led by Michael Petraglia and Ravi Korisettar dug through the ash layer. In 2007 they reported stone tools of much the same kind below the ash and above it. That suggests that people lived through the eruption. Other scientists replied that newcomers may have made the tools above it. The Class 4 lesson on where humans came from tells this dig in full. Here it shows how a real argument is carried on: both sides publish where they dug, both say what new find would change their view, and each can examine the other's stones."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "The more a claim would overturn, the stronger its evidence must be. This is fair, because a well-tested law has crores of results behind it. In 1996 a man in Tamil Nadu announced that he could turn water into petrol with a herbal mixture. His supporters pointed to his public demonstrations and to the hope of a cheap fuel for ordinary people. If he had been right, the chemistry of fuels would have needed rewriting, because water holds no energy to burn. Scientists at a leading institute watched him work under their own conditions and reported that petrol was being slipped in. Later investigations found no sign that water had become fuel, and the claim was widely judged a fraud. A video, a demonstration on a stage or a famous person's praise is small evidence. A result repeated by strangers, with their own equipment, is large evidence."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "Centuries of use make a remedy a good place to begin looking, and are not yet evidence that the remedy works. In 1971 the Chinese scientist Tu Youyou was searching old medical books for a malaria cure. A handbook written by Ge Hong about 340 CE described soaking sweet wormwood in cold water. Earlier tests with hot water had failed. She tried a cold method, and it worked. Her medicine, made in laboratories, has saved lakhs of lives, and she received the Nobel Prize in 2015. This is history: nobody should try such a mixture at home. In India, the root sarpagandha had long been used to calm patients. In 1949 Dr Rustom Jal Vakil in Mumbai showed by a careful trial that it lowers blood pressure. Other old remedies have been tested and have not passed so far."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "Nobody can test everything alone. So when should a person trust what most experts say? A consensus is not a show of hands. Its strength comes from independent lines of evidence. In 1840 the English scholar William Whewell gave this a name, consilience. Take the age of the Earth. Radioactive atoms in meteorites give roughly 455 crore years, and the oldest rocks of the Earth and the Moon give ages that agree with it. A radioactive atom is one that changes into another kind at a steady, known rate. Each method could be wrong, but they would not all be wrong in the same way. An expert consensus has been wrong before, as with stomach ulcers. It is still the best guide for anyone who cannot check the evidence."
+  },
+  {
+   "op": "set",
+   "path": "terms.27.example",
+   "value": "Meteorites, rocks of the Earth and rocks of the Moon all give ages that agree with about 455 crore years for the Earth."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.3.why",
+   "value": "Meteorites, Earth rocks and Moon rocks give ages that agree. Three methods are unlikely to be wrong in the same way."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.parent",
+   "value": "Stand on a mat on a clear, non-slippery floor, in bare feet or non-slip socks. Stand next to a wall or a sturdy table so that a hand can touch it. Stop at 30 seconds, and always stop if the child wobbles badly. Do not use stairs, a chair or any raised place. The claim is made up. Do not tell the child which band is which until day 8. If the child falls into the habit of a long practice, the later times will rise, which is the practice effect."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.11.p",
+   "value": "Why is the fortune 'You will face a challenge, and you have the strength to meet it' hard to test?"
+  },
+  {
+   "op": "set",
+   "path": "quiz.0",
+   "value": {
+    "t": "mcq",
+    "p": "A study of 12 people says a new drink improves memory. No other team has repeated it. Which box fits the claim for now?",
+    "opts": [
+     "Settled",
+     "At the frontier: promising, and still to be tested",
+     "Fringe",
+     "A made-up debate"
+    ],
+    "a": 1,
+    "why": "One small study is a first step. The claim may be settled, or turn out a mistake, once others repeat it. Until then it sits at the frontier.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.1",
+   "value": {
+    "t": "mcq",
+    "p": "A poster says 'Quantum water raises your vibrations by 40 per cent', with no unit and no instrument. Which warning sign fits best?",
+    "opts": [
+     "The effect vanishes when the tester does not know",
+     "The claim is right whatever happens",
+     "The effect is at the edge of detection",
+     "Science words are used for their sound"
+    ],
+    "a": 3,
+    "why": "'Quantum' and 'vibrations' have exact meanings in physics, and the poster gives no way to measure either. The words are decoration.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.2",
+   "value": {
+    "t": "mcq",
+    "p": "A researcher knows which patients took the new pill and which took the dummy pill. Why might her notes be less trustworthy?",
+    "opts": [
+     "Her hopes can change what she notices and writes down",
+     "Dummy pills are weaker",
+     "She will write too slowly",
+     "Patients can never be trusted"
+    ],
+    "a": 0,
+    "why": "People notice what they hope to see. Hiding the groups from the person who records the results keeps the notes honest.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.3",
+   "value": {
+    "t": "mcq",
+    "p": "Which is the best sign that a mistake was an honest error and not fraud?",
+    "opts": [
+     "The mistake is hidden until a journalist finds it",
+     "The data cannot be seen by other scientists",
+     "The team helps others to find the mistake and says so in public",
+     "The same wiggle appears in two papers"
+    ],
+    "a": 2,
+    "why": "An honest error is found and admitted in the open. Fraud is made up on purpose and hidden.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.4",
+   "value": {
+    "t": "mcq",
+    "p": "Three people each say 'everyone laughed at me, so I must be right'. Whom should you listen to first?",
+    "opts": [
+     "The loudest",
+     "The one with the longest beard",
+     "The oldest",
+     "The one whose predictions others have tested and repeated"
+    ],
+    "a": 3,
+    "why": "Being laughed at is not evidence. The outsiders who turned out right said exactly what should be found, and others repeated it.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.5",
+   "value": {
+    "t": "mcq",
+    "p": "Tu Youyou read in an old book that a plant was soaked in cold water. Why did this help her?",
+    "opts": [
+     "Old books are always right",
+     "Hot water had destroyed the active part in her earlier tests, so the old text pointed to a better way, which she then tested",
+     "Cold water is magic",
+     "The trial was not needed after that"
+    ],
+    "a": 1,
+    "why": "An old remedy is a place to start looking. She still tested the result in the laboratory and in trials, and her medicine now saves lives.",
+    "outcome": 5
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.6",
+   "value": {
+    "t": "mcq",
+    "p": "A few researchers still study 'cold fusion' and ask for patient work and not ridicule. What would make their case stronger?",
+    "opts": [
+     "A method that gives the effect every time, in other laboratories too",
+     "A longer speech",
+     "More newspaper stories",
+     "A famous person's praise"
+    ],
+    "a": 0,
+    "why": "A real effect usually grows clearer as the measuring gets better, and other laboratories can repeat it. So far no method works every time.",
+    "outcome": 6
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.7",
+   "value": {
+    "t": "mcq",
+    "p": "Richard Feynman said you are the easiest person to fool. Why?",
+    "opts": [
+     "Other people are always lying",
+     "Scientists never make mistakes",
+     "People check strictly the claims they dislike and wave through the claims they like",
+     "You cannot trust anyone else"
+    ],
+    "a": 2,
+    "why": "We are hard on ideas we dislike and easy on ideas we like. The methods of science are mostly guards against our own wishes.",
+    "outcome": 7
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.8",
+   "value": {
+    "t": "mcq",
+    "p": "A device shows a faint effect. When a better instrument is used, the effect gets fainter, not clearer. What does that suggest?",
+    "opts": [
+     "The effect is surely real",
+     "The effect may not be real",
+     "The better instrument is broken",
+     "Faint effects are always true"
+    ],
+    "a": 1,
+    "why": "A real effect usually grows clearer as measuring improves. An effect that shrinks as the instrument gets better, as the cold fusion heat did, is a warning sign.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.9",
+   "value": {
+    "t": "mcq",
+    "p": "Clair Patterson showed that lead in the air had risen enormously. The lead industry's experts said the levels were natural. What does this show?",
+    "opts": [
+     "Scientists never disagree about lead",
+     "The industry experts were right",
+     "Funding never affects science",
+     "People who gain from a result may pay for doubt, so ask who pays"
+    ],
+    "a": 3,
+    "why": "Company papers and later studies showed that doubt was sometimes made on purpose. A real argument offers a test. A made-up one only says the proof is not enough.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.10",
+   "value": {
+    "t": "mcq",
+    "p": "Of 100 psychology studies that were repeated, about 36 gave the same clear result. What is a sensible reaction?",
+    "opts": [
+     "Throw away all of psychology",
+     "Believe every new study at once",
+     "Treat single studies with care, and wait for repeats",
+     "Stop doing studies"
+    ],
+    "a": 2,
+    "why": "Scientists themselves found and measured this problem. A single small study is a first step. A result that is repeated by others deserves more trust.",
+    "outcome": 6
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.11",
+   "value": {
+    "t": "mcq",
+    "p": "A commentator says a lucky bat brings centuries. What would you need to know to test it?",
+    "opts": [
+     "How many centuries came without the bat as well",
+     "The colour of the bat",
+     "The price of the bat",
+     "Who made the bat"
+    ],
+    "a": 0,
+    "why": "To test a claim you compare. Count the matches with the bat and without it, and see whether the bat makes any difference. We remember the hits and forget the misses.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.12",
+   "value": {
+    "t": "mcq",
+    "p": "In a district, about half of all borewells give water wherever they are drilled. A diviner has found water in 200 wells. What does that show?",
+    "opts": [
+     "The diviner is surely right",
+     "Not much, because half would have worked anyway",
+     "The diviner cheats",
+     "Borewells never fail"
+    ],
+    "a": 1,
+    "why": "To judge a method you must know how often water is found by chance, and how many of the method's wells were dry. Two hundred hits mean little without those numbers.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.13",
+   "value": {
+    "t": "mcq",
+    "p": "India's science council won the cancelling of an American patent on turmeric for healing wounds. How?",
+    "opts": [
+     "By paying a fee",
+     "By buying the patent",
+     "By showing that old Indian texts already described the use",
+     "By using a secret"
+    ],
+    "a": 2,
+    "why": "Old Indian writings showed that the use was well known long before, so nobody could claim it as a new invention. Old knowledge is real knowledge, and it deserves credit.",
+    "outcome": 5
+   }
+  }
+ ]
+}

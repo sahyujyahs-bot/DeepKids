@@ -1,0 +1,18 @@
+{
+ "unit": "sci.frontiers.medicine-of-tomorrow.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "warmup.5",
+   "value": {
+    "q": "Who may start, stop or change a medicine that a doctor has given?",
+    "a": "Only a doctor. A child or a family member should not stop it alone, even if a video or a friend says so."
+   }
+  },
+  {
+   "op": "set",
+   "path": "projects.0.record",
+   "value": "Make a table with five rows and four columns. The columns are: the loud word in the headline, tried in a dish, mice or people, how many people and for how long, and a careful word that fits. Write a plain answer or 'not said' in each box. On day 5, count the 'not said' boxes."
+  }
+ ]
+}
