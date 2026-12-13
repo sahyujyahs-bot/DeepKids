@@ -1712,15 +1712,27 @@ function jPart(p) {
   }
   return h;
 }
-// what to read and gather for the lessons planned today and tomorrow, whatever the track (a chapter's guide, a unit's materials)
+// the units planned for a day, whatever the track: a family's lessons, or for Unschooling the day's picks and what is going
+function prepLessons(d) {
+  if (!S.unschool)
+    return lessonsOn(d)
+      .filter((l) => !l.done)
+      .map((l) => ({ u: l.u, s: l.s, n: l.n || 1, tot: l.tot }));
+  const o = Math.round((parse(d) - parse(today)) / 864e5),
+    ids = [...new Set([...(o === 0 ? uwGoingIds().slice(0, 2) : []), ...uwDay(dayNo + o).map((p) => p.id)])];
+  return ids.flatMap((id) => {
+    const u = unitBy("unit|" + id);
+    return u ? [{ u, s: id.split(".")[0], n: 1, tot: 1 }] : [];
+  });
+}
+// what to read, gather and buy for the lessons planned today and tomorrow
 function learnItems() {
   const out = [],
     seen = new Set(),
     seenT = new Set();
   [today, tomorrow()].forEach((d) =>
-    lessonsOn(d).forEach((l) => {
-      if (l.done) return;
-      prepFor(l.u, l.n || 1, l.tot)
+    prepLessons(d).forEach((l) =>
+      prepFor(l.u, l.n, l.tot)
         .filter((p) => p.kind !== "guide")
         .forEach((p) => {
           const tk = l.u.k + "|" + p.task;
@@ -1729,37 +1741,50 @@ function learnItems() {
             seenT.add(tk);
             out.push({ ...p, u: l.u, s: l.s, date: d });
           }
-        });
-    }),
+        }),
+    ),
   );
   return out;
 }
-// the Parent prep page: for today and for tomorrow, each planned lesson with what to know and what to have ready
+// the Parent prep page, the same on every track: for today and tomorrow, each planned lesson with a short brief,
+// what to read, what to gather and what to buy
 function learnView() {
   setSheetTitle("Parent prep");
-  if (S.unschool) return uwPrepView();
   const help = (S.parent?.help || []).filter((s) => S.subjects.includes(s)),
+    group = (title, L) =>
+      L.length
+        ? `<p class="xs"><b>${title}</b></p>${L.map(
+            (p) =>
+              `<div class="taskrow ${S.prep[p.id] ? "done" : ""}"><button class="ckb" data-act="prep" data-id="${p.id}" aria-label="Ready: ${esc(p.task)}">${icon("check")}</button><div><b style="font-weight:800">${esc(p.task.replace(/^(Gather|Get): /, ""))}</b><p class="xs muted">${esc(p.where || "")}</p></div></div>`,
+          ).join("")}`
+        : "",
     day = (d, name) => {
-      const L = lessonsOn(d).filter((l) => !l.done),
-        items = learnItems().filter((p) => p.date === d);
+      const items = learnItems().filter((p) => p.date === d),
+        L = prepLessons(d);
       return `<section class="sec"><div class="sech"><h3 class="fs5">${name}</h3><span class="xs muted">${shortDate(d)}</span></div>${
         L.map((l) => {
           const guide =
               l.u.c?.x?.guide ||
-              (l.u.board !== "gen" && l.u.board !== "unit" ? DATA.prepgen.guide[l.u.subj] : summaryOf(l.u)),
+              (l.u.board === "unit"
+                ? DATA.units?.[l.u.k.slice(5)]?.summary?.text
+                : l.u.board !== "gen"
+                  ? DATA.prepgen.guide[l.u.subj]
+                  : summaryOf(l.u)),
             mine = items.filter((p) => p.u.k === l.u.k);
-          return `<section class="card ${subjClass(l.s)}"><div class="row" style="gap:8px">${sblob(l.s, "happy", "", 'width="32" height="32"')}<b class="h5">${esc(l.u.title)}</b></div>${guide ? `<p class="sm">${esc(guide)}</p>` : ""}${mine
-            .map(
-              (p) =>
-                `<div class="taskrow ${S.prep[p.id] ? "done" : ""}"><button class="ckb" data-act="prep" data-id="${p.id}" aria-label="Done: ${esc(p.task)}">${icon("check")}</button><div><b style="font-weight:800">${esc(p.task)}</b><p class="xs muted">${esc(p.where)}</p></div></div>`,
-            )
-            .join(
-              "",
-            )}<button class="btn soft sm self-start" data-act="chapter" data-k="${l.u.k}">Open the topic</button></section>`;
+          return `<section class="card ${subjClass(l.s)}"><div class="row" style="gap:8px">${sblob(l.s, "happy", "", 'width="32" height="32"')}<b class="h5">${esc(l.u.title)}</b></div>${guide ? `<p class="sm">${esc(guide)}</p>` : ""}${group(
+            "Read",
+            mine.filter((p) => LEARNK.has(p.kind)),
+          )}${group(
+            "Gather",
+            mine.filter((p) => !LEARNK.has(p.kind) && p.kind !== "buy"),
+          )}${group(
+            "To buy",
+            mine.filter((p) => p.kind === "buy"),
+          )}<button class="btn soft sm self-start" data-act="chapter" data-k="${l.u.k}">Open the topic</button></section>`;
         }).join("") || `<p class="note">No lessons planned.</p>`
       }</section>`;
     };
-  return `<section class="card r-you tint"><h2 class="fs6">Parent prep</h2><p class="sm muted">What to read and have ready for the lessons in your plan, today and tomorrow. Nothing here is required.</p></section>
+  return `<section class="card r-you tint"><h2 class="fs6">Parent prep</h2><p class="sm muted">What to know, read, gather and buy for the lessons in your plan, today and tomorrow. Nothing here is required.</p></section>
    ${day(today, "Today")}${day(tomorrow(), "Tomorrow")}
    ${help.length ? `<section class="card"><span class="eyebrow">Subjects you asked for help with</span>${help.map((s) => `<p class="sm"><b>${SUBJ[s]}:</b> ${esc(DATA.prepgen.guide[s])}</p>`).join("")}</section>` : ""}`;
 }

@@ -409,32 +409,6 @@ function uwPrepCard(off = 0) {
     m = uwPrepLeft(b);
   return `<button class="uw uw-prep k-prep" data-act="uwprep" data-d="${off}"><span class="eyebrow">Parent prep</span><b>${n ? n + " thing" + (n > 1 ? "s" : "") + " to get ready for " + uwDayName(off) : "Ready for " + uwDayName(off)}</b><span class="xs muted">${m ? m + " for " + uwDayName(off + 1) : "Nothing for " + uwDayName(off + 1) + " yet"} · See the list</span></button>`;
 }
-// one list of what to get, with a tick for each; gathering and buying are each said once
-function uwPrepGroup(title, L) {
-  return L.length
-    ? `<p class="xs"><b>${title}</b></p><div class="col" style="gap:0">${L.map((p) => `<div class="taskrow ${S.prep[p.id] ? "done" : ""}"><button class="ckb" data-act="prep" data-id="${p.id}" aria-label="Ready: ${esc(p.task)}">${icon("check")}</button><div><b>${esc(p.task.replace(/^(Gather|Get): /, ""))}</b><p class="xs muted">${esc(p.unit)}</p></div></div>`).join("")}</div>`
-    : "";
-}
-function uwPrepView() {
-  setSheetTitle("Parent prep");
-  const off = ui.sheet?.d || 0,
-    part = (o) => {
-      const L = uwPrep(dayNo + o);
-      return `<details class="sec fxfold"><summary><b>${o === 0 ? "Today" : o === 1 ? "Tomorrow" : shortDate(addDays(today, o))}</b> <span class="xs muted">${L.length ? L.length - uwPrepLeft(L) + " of " + L.length + " ready" : "nothing to get"}</span></summary>${
-        L.length
-          ? uwPrepGroup(
-              "Gather these items",
-              L.filter((p) => p.kind === "act"),
-            ) +
-            uwPrepGroup(
-              "Get these",
-              L.filter((p) => p.kind === "buy"),
-            )
-          : `<p class="note">Nothing to get ready.</p>`
-      }</details>`;
-    };
-  return part(off) + part(off + 1);
-}
 // the interests live in a bar above the menu; it opens the list to change
 const uwIntView = () => {
   setSheetTitle("Interests");

@@ -320,7 +320,7 @@ const sheetViews = () => ({
   games: gamesView,
   billing: billingView,
   night: nightView,
-  uwprep: uwPrepView,
+  uwprep: learnView,
   uwint: uwIntView,
   lens: lensView,
   profile: profileView,
