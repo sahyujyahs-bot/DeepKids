@@ -1,0 +1,6 @@
+summary | A dark mountain skyline with a small observatory dome, a dull red glow low in the northern sky, and a child wrapped in a shawl looking at it. | warm flat illustration, notebook look, cream paper, no text
+roots.0 | A child standing with eyes closed under a faint arch of field lines, with thin streams from a small distant Sun flowing over the arch. | warm flat illustration, notebook look, cream paper, no text
+expl.12 | A night sky over a prairie with a green aurora low in the north and, apart from it, a thin purple ribbon arching overhead, with two people and a camera on a tripod. | warm flat illustration, notebook look, cream paper, no text
+expl.17 | A cutaway of a very large ring-shaped machine with tiny human figures beside it for scale, and a pink glowing ring of plasma inside. | warm flat illustration, notebook look, cream paper, no text
+story.0 | A girl at the gate of a stone sheep pen at night, turning to look at a dull red glow above black mountains. | warm flat illustration, notebook look, cream paper, no text
+story.2 | Two figures in thick coats beside a small observatory dome, one holding a flask, both looking north at the red sky under sharp stars. | warm flat illustration, notebook look, cream paper, no text

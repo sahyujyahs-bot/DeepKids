@@ -1,0 +1,4 @@
+expl.2 | Three desks in three countries, each with a figure writing: one labelled Tartu 1929, one Leeds 1930, one a ship's cabin 1930. | warm flat illustration, notebook look, cream paper, no text
+expl.3 | A wood-panelled meeting room with a young man standing at a blackboard and an older man in the front row rising to speak. | warm flat illustration, notebook look, cream paper, no text
+expl.12 | Four separate rooms, each with people at computers and each screen showing a slightly different fuzzy ring, with a closed door between the rooms. | warm flat illustration, notebook look, cream paper, no text
+story.0 | A sea-front at evening with a low wall, a girl holding a paper cone of sundal, and a long red college building across the road. | warm flat illustration, notebook look, cream paper, no text
