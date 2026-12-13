@@ -1,0 +1,38 @@
+{
+ "unit": "sci.india.freedom-struggle.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "12th March 1930: Gandhi begins the Salt March of 240-miles to the coastal village of Dandi",
+    "channel": "HistoryPod",
+    "mins": 2,
+    "youtube": "CV3ixOudYpc",
+    "why": "To hear how the march to Dandi began in March 1930."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "She Lost Her Kingdom, But Never Lost Hope | Rani Velu Nachiyar",
+    "channel": "The Narrative Art",
+    "mins": 4,
+    "youtube": "en-h839T1vE",
+    "why": "To hear how Velu Nachiyar lost her kingdom and fought to win it back."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "The Indian Rebellion of 1857 | Then & Now",
+    "channel": "Then & Now",
+    "mins": 5,
+    "youtube": "rGoPN3WOBxU",
+    "why": "To hear how the revolt of 1857 is told, and why people give it different names."
+   }
+  }
+ ]
+}
