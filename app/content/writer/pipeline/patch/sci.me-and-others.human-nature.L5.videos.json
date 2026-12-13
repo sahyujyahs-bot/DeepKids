@@ -1,0 +1,38 @@
+{
+ "unit": "sci.me-and-others.human-nature.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Introduction to Cognitive Bias: Crash Course Scientific Thinking #1",
+    "channel": "CrashCourse",
+    "mins": 12,
+    "youtube": "d2r7Bk1NlgU",
+    "why": "To see how the mind takes quick shortcuts that can mislead it, which is the idea behind the thinking traps in this lesson."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Brené Brown on Empathy",
+    "channel": "Royal Society of Arts",
+    "mins": 3,
+    "youtube": "1Evwgu369Jw",
+    "why": "To hear what empathy is and how it differs from sympathy, in a calm and clear talk."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Things You Probably Didn't Know About Cute Bonobos",
+    "channel": "National Geographic",
+    "mins": 5,
+    "youtube": "sN-Hj73ES2U",
+    "why": "To see how bonobos live, one of our two closest animal relatives, in a way that differs from chimpanzees."
+   }
+  }
+ ]
+}

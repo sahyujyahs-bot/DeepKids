@@ -1,0 +1,39 @@
+{
+ "unit": "sci.me-and-others.human-nature.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "quiz.4",
+   "value": {
+    "t": "mcq",
+    "p": "A capuchin monkey in a trading game dislikes losing a grape more than she likes gaining an equal one. What might this tell us about the same lean in people?",
+    "why": "People also weigh a loss more than an equal gain. Finding it in monkeys suggests this shortcut is older than humans. It does not show that monkeys think about money as people do.",
+    "outcome": 5,
+    "opts": [
+     "It was invented by shops",
+     "It is only found in adults who study money",
+     "It proves monkeys can count money",
+     "It may be much older than people"
+    ],
+    "a": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.8",
+   "value": {
+    "t": "mcq",
+    "p": "A report says, 'Most psychology studies tested students in rich Western countries.' What should a careful reader do with a result from such a study?",
+    "why": "The people tested are a narrow slice of humankind, and some results change elsewhere. A careful reader holds the result loosely until it has been tried in many places.",
+    "outcome": 5,
+    "opts": [
+     "Treat it as true of all people",
+     "Ignore all psychology",
+     "Repeat it only on students again",
+     "Ask whether it also holds for other peoples and places"
+    ],
+    "a": 3
+   }
+  }
+ ]
+}

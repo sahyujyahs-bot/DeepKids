@@ -1,0 +1,56 @@
+{
+ "unit": "sci.mind.brains-that-struggle.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "quiz.6",
+   "value": {
+    "t": "mcq",
+    "p": "Some nuns' brains, studied after they died, were full of plaques, yet the sisters had stayed sharp to the end. What does this suggest?",
+    "why": "Plaques are found in many sharp minds too, so plaques alone do not decide who loses memory. Tau, defence cells, blood flow and a person's reserve may matter as well. Nobody knows the full answer yet.",
+    "outcome": 1,
+    "opts": [
+     "Plaques are harmless in every brain",
+     "Only nuns get plaques",
+     "Plaques alone do not decide who loses memory",
+     "A brain slice can never show plaques"
+    ],
+    "a": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.9",
+   "value": {
+    "t": "mcq",
+    "p": "A study finds that people with more schooling got dementia later. A doubter asks what else might explain it. Which is the doubter's best point?",
+    "why": "People with more schooling also differ in health, money and food, so schooling may not be the whole reason. A fair test tries to separate these. The doubter is not saying schooling is useless.",
+    "outcome": 0,
+    "opts": [
+     "Schooling harms the brain",
+     "People with more schooling also differ in health, money and food",
+     "Nobody with schooling gets dementia",
+     "Dementia is caused only by age"
+    ],
+    "a": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.11",
+   "value": {
+    "t": "mcq",
+    "p": "A smoke alarm that rings at burnt toast is annoying, and one that stays silent in a fire is deadly. Why might bodies have fear alarms that ring too easily?",
+    "why": "Missing a real danger costs far more than a false alarm, so a fear alarm that rings easily has often been the safer one. Anxiety as an illness is this alarm ringing when no danger is near.",
+    "outcome": 5,
+    "opts": [
+     "Fear is always a sign of illness",
+     "Animals other than people never feel fear alarms",
+     "A missed danger costs more than a false alarm",
+     "The alarm is switched on only by schools"
+    ],
+    "a": 2
+   }
+  }
+ ]
+}

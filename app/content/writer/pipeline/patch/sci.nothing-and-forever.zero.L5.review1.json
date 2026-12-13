@@ -1,0 +1,158 @@
+{
+ "unit": "sci.nothing-and-forever.zero.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "quiz.0",
+   "value": {
+    "t": "mcq",
+    "p": "Babylon, Central America and India each had a sign for an empty place. What does the evidence say about how they got it?",
+    "why": "Scribes in Babylon, the Maya and Indian reckoners each met the same problem of showing 'nothing in this place'. As far as anyone can show, none learned the sign from the others.",
+    "outcome": 0,
+    "opts": [
+     "Only India ever had one",
+     "Each seems to have made its own, and none can be shown to have learnt it from the others",
+     "They all copied Greece",
+     "They all copied Rome"
+    ],
+    "a": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.2",
+   "value": {
+    "t": "mcq",
+    "p": "A rule of the money-changers of Florence in 1299 CE kept the new numerals out of account books. Which reason is often given?",
+    "why": "A written 0 can be turned into a 6 or a 9 with one stroke, which worried people who kept accounts. This is the reason often given, and historians add that old habits and distrust of newcomers also played a part.",
+    "outcome": 0,
+    "opts": [
+     "Nobody could read the numerals",
+     "The numerals were too long to write",
+     "A zero is easy to change into a 6 or a 9, so figures could be forged",
+     "The numerals were too costly"
+    ],
+    "a": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.3",
+   "value": {
+    "t": "mcq",
+    "p": "In Brahmagupta's rules, a debt take away zero is what?",
+    "why": "Taking nothing away leaves things as they were: a fortune stays a fortune and a debt stays a debt. This was one of the first rules for zero as a number.",
+    "outcome": 1,
+    "opts": [
+     "Zero",
+     "A debt",
+     "A fortune",
+     "Infinity"
+    ],
+    "a": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.5",
+   "value": {
+    "t": "mcq",
+    "p": "Some physicists say the Casimir push between two plates does not prove that empty space has energy. What do they say instead?",
+    "why": "One view says the plates shut out some of the vacuum's jitters. Another says the force follows from the charges in the plates alone. The measurement is real, and what it means is argued.",
+    "outcome": 6,
+    "opts": [
+     "The plates are magnets",
+     "The push is too small to exist",
+     "Nothing pushes the plates at all",
+     "The same push can be worked out from ordinary forces between the charges in the plates"
+    ],
+    "a": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.6",
+   "value": {
+    "t": "mcq",
+    "p": "Democritus said that emptiness must be real. What was his reason?",
+    "why": "His argument: motion is real, and things can move only where there is room. So emptiness is as real as the atoms. Aristotle replied that a true empty place cannot exist.",
+    "outcome": 6,
+    "opts": [
+     "Atoms are too heavy",
+     "Atoms can move only if there is empty room to move into",
+     "Nature loves gaps",
+     "Space is a number"
+    ],
+    "a": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.7",
+   "value": {
+    "t": "mcq",
+    "p": "Which Indian mathematician wrote about 850 CE that a number divided by zero stays unchanged?",
+    "why": "Brahmagupta said 0 ÷ 0 is 0, Mahavira said a number divided by zero is unchanged, and Bhaskara called it a boundless quantity. Today division by zero is left undefined.",
+    "outcome": 2,
+    "opts": [
+     "Aryabhata",
+     "Brahmagupta",
+     "Mahavira",
+     "Pingala"
+    ],
+    "a": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.10",
+   "value": {
+    "t": "mcq",
+    "p": "How was the oldest light of the universe first found, in 1965?",
+    "why": "Two engineers were trying to remove a steady hiss from a radio antenna, and the hiss turned out to be faint light left from the hot early universe. Some of the snow on an old untuned television came from the same light.",
+    "outcome": 4,
+    "opts": [
+     "By a telescope aimed at the Sun",
+     "As a hiss in a radio antenna, by accident",
+     "By a camera in the deep sea",
+     "By weighing a jar of air"
+    ],
+    "a": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.11",
+   "value": {
+    "t": "mcq",
+    "p": "What did the Gwalior inscription of 876 CE record, which shows that zero was already ordinary by then?",
+    "why": "The stone records a plain gift to a temple. Both 270 and 50 carry a small round zero, so zero was already ordinary enough for accounts.",
+    "outcome": 0,
+    "opts": [
+     "A battle",
+     "A star map",
+     "A tax on salt",
+     "A gift of land for a flower garden and 50 garlands a day"
+    ],
+    "a": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.1.parent",
+   "value": "A computer check of this game found a best plan: bake in round 1, then pump in every round. It ends near 3 on average, while pumping every round without baking ends near 5. Say this before play, so nobody loses only for not knowing it. After that the wall cards decide, and every player faces the same odds."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.parent",
+   "value": "If the patch looks steady every time, tap the table once with a finger from a metre away as a backup. This shows building vibration and air currents, and has nothing to do with quantum jitter."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.7.a",
+   "value": [
+    "373.15"
+   ]
+  }
+ ]
+}

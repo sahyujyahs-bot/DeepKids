@@ -1,0 +1,141 @@
+{
+ "unit": "sci.how-we-know.science-and-right-wrong.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "quiz.0",
+   "value": {
+    "t": "mcq",
+    "p": "A Jain teacher says: 'Every being pulls away from pain, so we should not cause pain.' A Mimamsa thinker replies that the eyes and ears show only what is. What is the Mimamsa thinker pointing at?",
+    "why": "Both agree that beings pull away from pain. They differ on whether that fact alone gives a 'should'. The Mimamsa reply is an old form of Hume's gap.",
+    "outcome": 0,
+    "opts": [
+     "Beings do not pull away from pain",
+     "That the step from what is seen to what ought to be done needs more than seeing",
+     "That pain cannot be seen at all",
+     "That Jain teachers did not observe anything"
+    ],
+    "a": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.1",
+   "value": {
+    "t": "mcq",
+    "p": "Bhopal's factory cut safety costs to save money, and the risk fell on neighbours who had no say. Which question from this lesson does that raise?",
+    "why": "The facts of the leak are one thing. The question of who bears a risk, and who gets a voice before it is taken, is a question of values and fairness.",
+    "outcome": 3,
+    "opts": [
+     "Whether gas is heavier than air",
+     "Who is paid more at a factory",
+     "Who carries the risk when something is built, and were they asked",
+     "How tall the factory chimney was"
+    ],
+    "a": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.3",
+   "value": {
+    "t": "mcq",
+    "p": "In 1984 a British committee led by Mary Warnock proposed that no human embryo be grown in a laboratory beyond 14 days. What kind of decision is that limit?",
+    "why": "Science can describe what happens by day 14. Where to draw the line is a value judgement, which many countries then adopted. People who hold other views about embryos still disagree.",
+    "outcome": 4,
+    "opts": [
+     "A measurement of when embryos stop growing",
+     "A fact that science can prove",
+     "A rule that only lawyers may question",
+     "A judgement about where to set a limit, made after hearing many views"
+    ],
+    "a": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.4",
+   "value": {
+    "t": "mcq",
+    "p": "A court once ruled that a patient does not own cells once they have been removed. A family says this is unfair. What does this show?",
+    "why": "A ruling tells us what the law allows, which is a fact about law. Whether it is right is a question of values, and people of good will can disagree. Hume's gap shows up here too.",
+    "outcome": 3,
+    "opts": [
+     "Courts are never fair",
+     "What a court allows and what is right are different questions",
+     "Cells cannot be owned by anyone",
+     "The family must be wrong"
+    ],
+    "a": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.5",
+   "value": {
+    "t": "mcq",
+    "p": "In the Hidden Slip Test, why does each person write their shares before drawing their role slip?",
+    "why": "The test compares shares given before and after knowing your role. Writing first keeps one thing different between the rounds. This is a fair test.",
+    "outcome": 6,
+    "opts": [
+     "So they can change the shares later",
+     "So the Fish role always gets the most",
+     "So the shares cannot be shaped by knowing which role is theirs",
+     "So the slips are not wasted"
+    ],
+    "a": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.7",
+   "value": {
+    "t": "mcq",
+    "p": "A scientist says her new weedkiller is 'safe enough'. What should an open scientist add, as philosophers such as Heather Douglas urge?",
+    "why": "Deciding how sure is sure enough depends on what a mistake would cost, and that is a judgement about harm. Saying so openly lets others question it.",
+    "outcome": 2,
+    "opts": [
+     "Nothing, because science has no values",
+     "What level of risk was judged acceptable, and for whom",
+     "That the weedkiller is perfect",
+     "Only the price"
+    ],
+    "a": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.8",
+   "value": {
+    "t": "mcq",
+    "p": "Why did scientists around the world condemn the 2018 birth of gene-edited twin girls?",
+    "why": "A change in an embryo enters every cell, including those that make the next generation. Safety was unproved and the consent was weak. Many scientists still support careful editing of a patient's own cells.",
+    "outcome": 4,
+    "opts": [
+     "Gene editing is not real",
+     "The twins were too young to be seen",
+     "Embryos can never be studied",
+     "The method was not proved safe, the parents were not told enough, and the changes can be passed on"
+    ],
+    "a": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.9",
+   "value": {
+    "t": "mcq",
+    "p": "The Buddha told the people of a town not to accept a teaching only because it is old, or often repeated, or spoken by a teacher. What does this ask a listener to do?",
+    "why": "The Kalama Sutta asks people to look at results in their own lives. It grounds right action in observed harm and benefit, which is where Hume's gap reappears: who decides what counts as harm?",
+    "outcome": 0,
+    "opts": [
+     "Reject everything old",
+     "Check for themselves whether it leads to harm or to well-being",
+     "Believe the loudest speaker",
+     "Never ask anyone"
+    ],
+    "a": 1
+   }
+  }
+ ]
+}

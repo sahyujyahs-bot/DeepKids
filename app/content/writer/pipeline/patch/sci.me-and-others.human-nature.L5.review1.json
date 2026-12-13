@@ -1,0 +1,124 @@
+{
+ "unit": "sci.me-and-others.human-nature.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "quiz.0",
+   "value": {
+    "t": "mcq",
+    "p": "Lab monkeys that had never seen a snake quickly learnt to fear snakes after watching a film of another monkey panicking at one. They did not learn to fear flowers the same way. What does this suggest?",
+    "why": "The fear was learnt from the film, yet snakes were learnt about far faster than flowers. So the readiness is the inherited part. A leaning is a starting tendency, and it still needs surroundings.",
+    "outcome": 1,
+    "opts": [
+     "Monkeys cannot learn from films",
+     "The readiness to learn some fears is inherited, though the fear itself is learnt",
+     "Monkeys fear flowers from birth",
+     "Fear is never learnt"
+    ],
+    "a": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.2",
+   "value": {
+    "t": "mcq",
+    "p": "In 1871 British rulers in India declared whole communities 'criminal by birth'. Which lesson from this lesson fits best?",
+    "why": "Claims that some groups are born worse have been used again and again to rank communities, and the law was later repealed. A claim about a whole group needs the hardest checking, and 'it evolved' never means 'it is good' or 'it is fixed'.",
+    "outcome": 1,
+    "opts": [
+     "Evolution shows that some groups are born criminals",
+     "Laws made by rulers are always checked first",
+     "Claims about inborn nature of a whole group deserve the hardest questions",
+     "Such claims are easy to test in a laboratory"
+    ],
+    "a": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.3",
+   "value": {
+    "t": "mcq",
+    "p": "In a training study, helpers who practised warm concern for others stayed steadier. Helpers who practised feeling others' pain became distressed. What follows?",
+    "why": "Empathy has parts that come apart. Practising warm concern widened helpers' care without wearing them out, while sharing pain tired them. This is one study, so it is a clue and not a final answer.",
+    "outcome": 2,
+    "opts": [
+     "Feeling others' pain is the best training",
+     "Concern and sharing pain are different parts of empathy, and concern may be the steadier guide",
+     "Empathy cannot be trained",
+     "Helpers should never think about others"
+    ],
+    "a": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.4",
+   "value": {
+    "t": "mcq",
+    "p": "A capuchin monkey in a trading game dislikes losing a grape more than she likes gaining an equal one. What might this tell us about the same lean in people?",
+    "why": "People also weigh a loss more than an equal gain. Finding it in monkeys suggests this shortcut is older than humans. It does not show that monkeys think about money as people do.",
+    "outcome": 5,
+    "opts": [
+     "It was invented by shops",
+     "It is only found in adults who study money",
+     "It may be much older than people",
+     "It proves monkeys can count money"
+    ],
+    "a": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.8",
+   "value": {
+    "t": "mcq",
+    "p": "A report says, 'Most psychology studies tested students in rich Western countries.' What should a careful reader do with a result from such a study?",
+    "why": "The people tested are a narrow slice of humankind, and some results change elsewhere. A careful reader holds the result loosely until it has been tried in many places.",
+    "outcome": 5,
+    "opts": [
+     "Treat it as true of all people",
+     "Ignore all psychology",
+     "Ask whether it also holds for other peoples and places",
+     "Repeat it only on students again"
+    ],
+    "a": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.9",
+   "value": {
+    "t": "mcq",
+    "p": "Six schoolboys wrecked on an island in 1965 shared a garden and settled quarrels. A writer uses the case to say people are decent underneath. What is the fair caution?",
+    "why": "One true case shows what can happen, and not what usually happens. Evidence from many events, such as disasters and street cameras, counts for more.",
+    "outcome": 6,
+    "opts": [
+     "One true case shows little, and critics say he picks the cases that suit him",
+     "The case proves people are always kind",
+     "The boys were not real",
+     "Islands change nothing about people"
+    ],
+    "a": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.10",
+   "value": {
+    "t": "mcq",
+    "p": "A fielder does not work out where a high ball will land. She runs so that the ball stays at the same angle in her view. What does this show about shortcuts?",
+    "why": "Some researchers argue that simple rules are fast, cheap and often right where they grew up. Other researchers show where they fail. Both views have evidence.",
+    "outcome": 5,
+    "opts": [
+     "Shortcuts are always mistakes",
+     "Fielders never calculate anything",
+     "Catching needs a long sum",
+     "A simple rule can work as well as a long calculation in a real setting"
+    ],
+    "a": 3
+   }
+  }
+ ]
+}
