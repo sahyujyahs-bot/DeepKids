@@ -1,0 +1,10 @@
+summary | A child on a terrace at night with a grown-up, looking slightly to one side of a faint star cluster, with one bright steady planet low in the sky. | warm flat illustration, notebook look, cream paper, no text
+intro | A child's face in the dark looking a little to the left, with a faint star to the right and an arrow showing the star's light entering the side of the eye. | warm flat illustration, notebook look, cream paper, no text
+roots.0 | A child lying on a terrace looking up, with a faint line of light drawn from a far galaxy down into the child's eye. | warm flat illustration, notebook look, cream paper, no text
+expl.11 | A child lying on a mat on a terrace with a notebook, a dim red torch and a grown-up beside them, and a meteor trail overhead. | warm flat illustration, notebook look, cream paper, no text
+expl.12 | A child with their back to the Sun holding a card with a small hole, and a small crescent-shaped spot of light on white paper on the ground. | warm flat illustration, notebook look, cream paper, no text
+expl.16 | A sailor on a wooden boat at night holding a small board at arm's length on a knotted string, lining it up between the horizon and a star. | warm flat illustration, notebook look, cream paper, no text
+expl.17 | A dung beetle rolling a ball in a straight line under the band of the Milky Way, and a small bird in a round planetarium dome with stars projected above. | warm flat illustration, notebook look, cream paper, no text
+expl.18 | A man standing outside a telescope dome at night looking up at a faint fuzzy patch of sky with one bright new point in it. | warm flat illustration, notebook look, cream paper, no text
+story.0 | Two children and a woman on a mat on a flat roof at night, wrapped in shawls, with a dim red torch and a notebook, and one long yellow streak low in the west. | warm flat illustration, notebook look, cream paper, no text
+story.2 | A boy looking at a water tank while a small star cluster beside it shows six stars at the edge of his sight. | warm flat illustration, notebook look, cream paper, no text
