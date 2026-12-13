@@ -990,7 +990,7 @@ function pathHome(u) {
    <div class="fxtiles"><span><b>${P.days.length}</b>parts</span><span><b>${n("ask")}</b>questions</span><span><b>${n("do")}</b>activities</span></div></div></header>
    ${fxLearnList(goals)}
    ${bigIdeas(u)}
-   <div class="row"><button class="btn ${done ? "green" : "line"}" data-act="cpdone" data-k="${u.k}">${done ? "✓ Marked as done" : "Mark the chapter as done"}</button>${chapterInPlan(u) ? "" : qPick("les", u.subj, "les:" + u.k, icon("plus") + "Add to the plan")}</div>
+   <div class="row">${doneBtn(done, `data-act="cpdone" data-k="${u.k}"`)}${chapterInPlan(u) ? "" : qPick("les", u.subj, "les:" + u.k, icon("plus") + "Add to the plan")}</div>
    <details class="cptagkey"><summary>🏷️ What do the tags mean?</summary><p>Everything below is extra. It is made by DeepKids and is not in the book. It is based on what the book teaches. Do it before, during or after the chapter, in any order.</p><p><span class="cptag stick">Make it stick</span> helps your child remember and use what the chapter teaches.</p><p><span class="cptag deep">Go deeper</span> takes your child further than the book goes.</p></details>
    <div class="cpfilter">${[
      ...Object.entries(CPFILTER)
@@ -1161,7 +1161,7 @@ Object.assign(ACT, {
     p.updated = today;
     S.progress[k] = p;
     sfx(was ? "flip" : "win");
-    toast(was ? "Unmarked as done" : "Marked as done");
+    toast(was ? "Marked as not done" : "Marked as done");
     commit();
   },
   cpsum(b) {

@@ -1280,7 +1280,7 @@
     "t": "Sort these into two columns, growing or settling: a rumour, thirst and drinking, a snowball rolling downhill, sweating when you are hot, money earning interest. For each, draw the loop in boxes and arrows. If none of the arrows has a minus sign it grows. If one has, it settles."
    },
    {
-    "t": "Check yours.",
+    "t": "Check yours against the answers on these cards.",
     "pic": {
      "k": "cards",
      "c": [

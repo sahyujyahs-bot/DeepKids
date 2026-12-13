@@ -252,7 +252,7 @@ const isPage = () => PAGE_MODES.has(ui.sheet?.mode);
 function pageView() {
   const v = sheetViews()[ui.sheet.mode](),
     t = document.getElementById("sheetTitle").textContent;
-  return `<section class="sec pagetop pagehead"><div class="sech"><h1>${esc(t)}</h1>${sheetLikeKey() ? likeBtn(sheetLikeKey(), t, "inkheart") : ""}</div></section>${v}`;
+  return `<section class="sec pagetop pagehead"><div class="sech">${t ? `<h1>${esc(t)}</h1>` : ""}<button class="readbtn" data-act="readnow" aria-label="Read this page aloud">🔊</button>${sheetLikeKey() ? likeBtn(sheetLikeKey(), t, "inkheart") : ""}</div></section>${v}`;
 }
 function openSheet(o) {
   navPush();

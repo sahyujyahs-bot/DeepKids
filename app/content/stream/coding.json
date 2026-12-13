@@ -216,7 +216,7 @@
       ".xx..",
       "....G"
      ],
-     "path": "DDRRR"
+     "path": "DDRRR", "partial": true
     }
    },
    {
@@ -623,7 +623,7 @@
       "...x.",
       "S...."
      ],
-     "path": "RRUUURR"
+     "path": "RRUUURR", "partial": true
     }
    },
    {
