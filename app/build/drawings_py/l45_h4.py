@@ -127,7 +127,7 @@ put(U1, 'term.20', title('Bimetallic strip: two metals, one bends') + rect(70, 2
               for r, col, w in ((235, ORG, 34), (199, STEEL, 34)) for (x0, y0), (x1, y1) in [(( 580 + r * math.cos(math.radians(125)), 170 + r * math.sin(math.radians(125))), (580 + r * math.cos(math.radians(55)), 170 + r * math.sin(math.radians(55))))])
     + f'<path class="o" d="M580,560 q-36,-46 0,-90 q10,30 30,14 q26,36 -30,76Z" fill="{ORG}"/>' + T(580, 300, 'heated: bends', 's') + T(700, 540, 'flame', 's'))
 put(U1, 'term.21', title('Float valve: the water level decides') + sc(float_valve(), 290, 140, 1.35) + T(160, 200, 'inlet tap', 's') + T(600, 330, 'float', 's') + T(400, 570, 'as the float rises, the tap closes', 's'))
-put(U1, 'term.22', title('Governor: spinning balls') + sc(governor(), 310, 110, 1.2) + T(150, 400, 'balls fly out', 's') + T(150, 428, 'when it spins fast', 's') + T(620, 505, 'steam engine below', 's') + arc(430, 270, 150, -60, 60, False).replace('class="o n"', 'class="o n" style="stroke-dasharray:8 6;stroke-width:3"'))
+put(U1, 'term.22', title('Governor: spinning balls') + sc(governor(), 310, 110, 1.2) + T(150, 400, 'balls fly out', 's') + T(150, 428, 'when it spins fast', 's') + T(640, 565, 'steam engine below', 's') + arc(430, 270, 150, -60, 60, False).replace('class="o n"', 'class="o n" style="stroke-dasharray:8 6;stroke-width:3"'))
 
 # expl
 put(U1, 'expl.3', title('Big things answer slowly') + ground(480, '#e6c98a')
@@ -135,8 +135,8 @@ put(U1, 'expl.3', title('Big things answer slowly') + ground(480, '#e6c98a')
     + f'<path d="M520,480 L660,130" stroke="{INK}" stroke-width="24" stroke-linecap="round"/><path d="M520,480 L660,130" stroke="{BROWN}" stroke-width="14" stroke-linecap="round"/>' + dashed([(520, 480), (520, 90)]) + T(540, 520, 'long stick', 's', 'start') + T(540, 550, 'tips slowly', 's', 'start')
     + clock(180, 190, 55, .12) + T(180, 280, 'short time', 's') + clock(400, 190, 55, .6) + T(400, 280, 'long time', 's'))
 put(U1, 'expl.5', title('Three small loops in the body') + sc(brain('#ffb347', hypo=True), 250, 280, .95) + T(250, 520, 'brainstem and hypothalamus', 's')
-    + f'<path class="o" d="M520,380 C560,330 620,350 700,340 C730,338 740,375 700,385 C640,395 600,420 560,430 C520,440 490,410 520,380Z" fill="#f6c744"/>' + T(615, 480, 'pancreas', 's')
-    + ''.join(arc(cx, cy, rr, 20, 320).replace('class="o n"', 'class="o n" style="stroke-width:3;stroke:#e8593b"') for cx, cy, rr in ((245, 316, 36), (282, 405, 60), (610, 385, 95))))
+    + f'<path class="o" d="M520,380 C560,330 620,350 700,340 C730,338 740,375 700,385 C640,395 600,420 560,430 C520,440 490,410 520,380Z" fill="#f6c744"/>' + T(615, 520, 'pancreas', 's')
+    + ''.join(arc(cx, cy, rr, 20, 320).replace('class="o n"', 'class="o n" style="stroke-width:3;stroke:#e8593b"') for cx, cy, rr in ((245, 316, 36), (282, 405, 60), (612, 385, 78))))
 put(U1, 'expl.6', title('Three loops, one idea') + sc(float_valve(), 80, 190, .55) + sc(bimetal(), 340, 190, .7) + sc(governor(), 590, 150, .5)
     + T(160, 430, 'float valve', 's') + T(430, 450, 'heat switch', 's') + T(680, 430, 'steam governor', 's') + T(400, 520, 'each answer feeds back to the cause', 's'))
 put(U1, 'expl.8', title('A bacterium makes a choice') + sc(bacterium(1.25), 270, 300) + ''.join(dot(560 + (k * 47) % 170, 180 + (k * 71) % 280, 8, '#f6c744') for k in range(14)) + T(640, 520, 'sugar', 's') + arrow(450, 300, 540, 300) + T(260, 170, 'loop inside the cell', 's') + thin(260, 180, 280, 280, INK, 2) + T(150, 470, 'thin tails push', 's'))
@@ -243,7 +243,7 @@ def streamrow(y, shape, wake, label, wlabel):
     for k in range(wake): b += f'<path d="M{350+k*60},{y+((k%2)*2-1)*22} a{22},{22} 0 1 1 {-8},{22} a{12},{12} 0 1 0 {8},{-14}" fill="none" stroke="{INK}" stroke-width="3.5" stroke-linecap="round" opacity="{max(.35, 1-k*.12)}"/>'
     return b
 put(U2, 'expl.3', title('Shape decides the wake') + streamrow(155, rect(280, 95, 24, 120, GREY, 4), 5, 'flat plate', 'big wake') + streamrow(310, circ(290, 310, 42, '#e8593b'), 3, 'ball', 'medium wake')
-    + streamrow(465, f'<path class="o" d="M230,465 C250,420 330,420 380,465 C330,510 250,510 230,465Z" fill="#7ab648"/>' + poly([(380, 465), (410, 450), (410, 480)], '#7ab648').replace('class="o"', 'class="o"'), 0, 'fish shape', 'almost none')
+    + streamrow(465, f'<path class="o" d="M230,465 C250,420 330,420 380,465 C330,510 250,510 230,465Z" fill="#7ab648"/>' + poly([(380, 465), (410, 450), (410, 480)], '#7ab648').replace('class="o"', 'class="o"'), 0, 'fish shape', 'almost none'))
 bk = f'<path class="o" d="M-18,-90 L18,-90 L16,-60 Q40,-50 40,-20 L40,80 Q40,100 20,100 L-20,100 Q-40,100 -40,80 L-40,-20 Q-40,-50 -16,-60Z" fill="#7ab648"/>'
 def pushes(cx, cy, hw=40, top=-90, bot=100):
     b = ''
@@ -261,13 +261,264 @@ put(U2, 'expl.6', title('Gravity and upthrust, three bottles') + rect(60, 110, 6
     + bottle(180, 240, .8) + barrow(180, 240, 180, 320, GR, 14) + barrow(180, 240, 180, 160, UP, 14) + T(180, 140, 'afloat: equal', 's')
     + bottle(400, 380, .8) + barrow(400, 380, 400, 460, GR, 14) + barrow(400, 380, 400, 300, UP, 14) + T(400, 278, 'hangs: equal', 's')
     + bottle(620, 470, .8) + barrow(620, 470, 620, 550, GR, 14) + barrow(620, 470, 620, 430, UP, 14) + barrow(680, 556, 680, 516, GREY, 10) + T(620, 400, 'sunk: gravity bigger', 's') + T(680, 500, 'floor', 's'))
-put(U2, 'expl.7', title('A sinking coin: the push builds up') + rect(100, 100, 300, 460, '#7cc4ee', 8)
-    + ''.join(coin(250, y) + barrow(250, y + 22, 250, y + 22 + 80, GR, 12) + barrow(250, y + 22, 250, y + 22 + ul, UP, 12) for y, ul in ((150, 25), (300, 55), (450, 80)))
-    + T(420, 190, 'short push up: speeds up', 's', 'start') + T(420, 340, 'longer: speeds up less', 's', 'start') + T(420, 490, 'equal: steady speed', 's', 'start')
-    + f'<path class="o n" d="M580,300 L580,110"/>'.replace('M580,300 L580,110', 'M470,560 L470,570') * 0)
 put(U2, 'expl.7', title('A sinking coin: the push builds up') + rect(60, 100, 260, 460, '#7cc4ee', 8)
-    + ''.join(coin(190, y) + barrow(190, y + 24, 190, y + 24 + 80, GR, 12) + barrow(160, y + 24, 160, y + 24 + ul, UP, 12) for y, ul in ((150, 25), (300, 55), (450, 80)))
+    + ''.join(coin(190, y) + barrow(190, y + 24, 190, y + 24 + 80, GR, 12) + barrow(150, y, 150, y - ul, UP, 12) for y, ul in ((150, 25), (300, 55), (450, 80)))
     + T(335, 195, 'push up is short', 's', 'start') + T(335, 345, 'longer', 's', 'start') + T(335, 495, 'equal: steady', 's', 'start')
     + f'<path class="o n" d="M570,460 L570,160 M570,460 L760,460"/>' + wl([(570, 460), (610, 360), (650, 300), (690, 280), (730, 278), (755, 278)], RED, 6) + T(570, 135, 'speed', 's') + T(740, 495, 'time', 's') + T(670, 250, 'then level', 's'))
-put(U2, 'expl.8', title('Why a vent keeps a parachute steady') + para(210, 220, 110, RED, True) + barrow(210, 100, 210, 55, UP, 10).replace('M', 'M') + T(210, 470, 'with a vent: falls straight', 's') + T(210, 500, 'air rises through the hole', 's')
-    + para(590, 260, 110, '#f6c744', False, 14) + arrow(500, 300, 450, 370) + T(590, 470, 'no vent: air spills', 's') + T(590, 500, 'from one edge, it tilts', 's'))
+put(U2, 'expl.8', title('Why a vent keeps a parachute steady') + para(210, 250, 110, RED, True) + barrow(210, 165, 210, 105, UP, 12) + T(210, 500, 'with a vent: falls straight', 's') + T(210, 530, 'air rises through the hole', 's')
+    + para(590, 250, 110, '#f6c744', False, 14) + arrow(500, 300, 450, 370) + T(590, 500, 'no vent: air spills', 's') + T(590, 530, 'from one edge, it tilts', 's'))
+put(U2, 'expl.9', title('Squashed air in front of the capsule') + stars(50)
+    + ''.join(el(300, 385, 130 - k * 20, 50 - k * 8, c) for k, c in ((0, '#ff9a3d'), (1, '#ffc24d'), (2, '#fff1a0'))).replace('class="o"', '')
+    + f'<path class="o" d="M265,160 L335,160 L385,330 L215,330Z" fill="#c9ced8"/>' + circ(300, 230, 22, '#cfe9f7') + f'<path class="o" d="M215,330 Q300,385 385,330Z" fill="#5b3a2a"/>' + T(520, 420, 'glowing squashed air', 's', 'start') + thin(515, 415, 380, 405, '#fff6e0', 2)
+    + barrow(300, 90, 300, 140, '#fff6e0', 10) + T(400, 110, 'falling fast', 's', 'start') + T(520, 340, 'heat shield', 's', 'start') + thin(515, 335, 360, 350, '#fff6e0', 2)
+    + circ(640, 140, 110, '#fff6e0') + rect(570, 110, 140, 90, '#cfe9f7', 6) + f'<path d="M640,160 L700,90" stroke="{INK}" stroke-width="8" stroke-linecap="round"/>' + circ(700, 90, 12, GREY) + swirls(590, 140, 3, .7) + T(640, 275, 'stirring: swirls fade', 's'), '#1f2440')
+put(U2, 'expl.10', title('Friction or drag?') + thin(400, 90, 400, 590, INK, 3) + T(200, 130, 'Friction', 't') + T(600, 130, 'Drag', 't')
+    + f'<polygon class="o" points="60,500 340,500 340,300" fill="#c9a06a"/>' + g(rect(-45, -50, 90, 50, '#4aa3df', 6), 220, 405, 1, -27) + barrow(215, 395, 130, 345, FR, 12) + T(200, 550, 'box held still on a slope', 's') + T(200, 575, 'friction pulls it back', 's')
+    + water(420, 300, 360, 240, 1) + waveline(420, 780, 306) + boat(520, 300, .7) + T(600, 230, 'still boat: no arrow', 's') + boat(680, 440, .7) + barrow(600, 440, 440, 440, DR, 12) + T(600, 575, 'fast boat: long drag arrow', 's'))
+sm = ''
+put(U2, 'expl.11', title('Smooth smoke, then swirls') + rect(300, 520, 200, 24, '#c9a06a', 6) + rect(396, 380, 8, 140, '#8c5a2b', 2) + circ(400, 380, 7, RED)
+    + f'<path d="M400,372 L400,270" stroke="#aeb4c0" stroke-width="12" stroke-linecap="round" fill="none"/>' + f'<path d="M400,270 C400,240 370,240 372,215 C374,185 430,195 425,165 C420,135 360,140 366,105 C372,80 410,85 420,70" stroke="#aeb4c0" stroke-width="12" stroke-linecap="round" fill="none"/>'
+    + swirls(430, 180, 2, 1) + T(470, 330, 'a hand\'s width of', 's', 'start') + T(470, 358, 'smooth rising smoke', 's', 'start') + T(470, 120, 'then it breaks into swirls', 's', 'start') + thin(465, 325, 410, 320, INK, 2))
+
+# ================= magnetic materials (L4) =================
+U3 = 'sci.materials.magnetic-materials.L4'
+ALU, STL, COP, BRS = '#dfe3ea', '#a9b6c8', '#c9733a', '#e0b13c'
+def magnet(cx, cy, w=150, h=52, rot=0, ln='N', rn='S'):
+    b = f'<path class="o" d="M{-w/2},{-h/2} L0,{-h/2} L0,{h/2} L{-w/2},{h/2}Z" fill="{RED}"/><path class="o" d="M0,{-h/2} L{w/2},{-h/2} L{w/2},{h/2} L0,{h/2}Z" fill="{BLUE}"/>'
+    if ln: b += T(-w / 4, 8, ln, 't') + T(w / 4, 8, rn, 't')
+    return f'<g transform="translate({cx} {cy}) rotate({rot})">{b}</g>'
+def can(x, y, s=1, f=ALU, band=BLUE):
+    b = rect(-30, -45, 60, 90, f, 8) + rect(-30, -22, 60, 26, band, 0) + el(0, -45, 30, 9, '#f4f6fa') + ''.join(thin(-30, k, 30, k, INK, 2) for k in (-30, 12))
+    return sc(b, x, y, s)
+def steelcan(x, y, s=1): return can(x, y, s, STL, '#7a8aa3')
+def bottle2(x, y, s=1): return sc(rect(-18, -36, 36, 72, '#cfe9f7', 10) + rect(-8, -50, 16, 18, '#4aa3df', 3), x, y, s)
+def beltline(x0, x1, y):
+    return rect(x0, y, x1 - x0, 26, '#4a4f66', 13) + circ(x0 + 14, y + 13, 18, GREY) + circ(x1 - 14, y + 13, 18, GREY)
+def drum(x, y, r=60, rot=0):
+    b = circ(0, 0, r, '#6b6b78') + ''.join(f'<path d="M0,0 L{r*math.sin(a):.0f},{-r*math.cos(a):.0f} A{r},{r} 0 0 1 {r*math.sin(a+math.pi/3):.0f},{-r*math.cos(a+math.pi/3):.0f}Z" fill="{c}" stroke="{INK}" stroke-width="3"/>' for a, c in ((0, RED), (math.pi * 2 / 3, RED), (math.pi * 4 / 3, RED)))
+    b += ''.join(f'<path d="M0,0 L{r*math.sin(a):.0f},{-r*math.cos(a):.0f} A{r},{r} 0 0 1 {r*math.sin(a+math.pi/3):.0f},{-r*math.cos(a+math.pi/3):.0f}Z" fill="{BLUE}" stroke="{INK}" stroke-width="3"/>' for a in (math.pi / 3, math.pi, math.pi * 5 / 3))
+    return f'<g transform="translate({x} {y}) rotate({rot})">{b}{circ(0, 0, 10, INK)}</g>'
+def binb(x, y, w, h, lab): return f'<path class="o" d="M{x},{y} L{x+w},{y} L{x+w-18},{y+h} L{x+18},{y+h}Z" fill="#8f8f98"/>' + T(x + w / 2, y + h + 30, lab, 's')
+def sep_line(magnet_on=False, plastics=False):
+    b = beltline(40, 400, 380) + ''.join(thin(70 + k * 36, 400, 80 + k * 36, 400, '#2a2f45', 3) for k in range(0))
+    b += ''.join(can(80 + k * 66, 332, .55, ALU if k % 2 else STL, BLUE if k % 2 else '#7a8aa3') for k in range(5))
+    b += drum(440, 384, 58, 15) + curve('M395,300 A60,60 0 0 1 480,310').replace('<path', '<path style="stroke-width:4"')
+    b += binb(600, 440, 150, 100, 'aluminium bin')
+    for k, (cx, cy) in enumerate(((520, 280), (580, 262), (640, 300))): b += can(cx, cy, .5, ALU, BLUE).replace('<g', '<g', 1)
+    b += f'<path d="M500,340 Q570,200 650,420" fill="none" stroke="{INK}" stroke-width="3" stroke-dasharray="8 7"/>'
+    if plastics: b += bottle2(430, 470, .8) + bottle2(470, 500, .7) + f'<path class="o" d="M370,525 L510,525 L490,580 L390,580Z" fill="#c9a06a"/>'
+    return b
+put(U3, 'intro', title('A swishing magnet moves a can') + rect(60, 430, 680, 40, '#c9a06a', 6) + rect(100, 470, 20, 100, '#8c5a2b', 2) + rect(680, 470, 20, 100, '#8c5a2b', 2) + can(520, 372, 1.3) + magnet(330, 340, 150, 52, -5) + barrow(250, 270, 440, 270, '#fff6e0', 18) + ''.join(thin(130 + k * 8, 320 + k * 34, 210 + k * 8, 320 + k * 34, GREY, 4) for k in range(2)) + barrow(590, 360, 690, 360, GREEN, 14) + T(640, 330, 'can follows', 's') + T(345, 240, 'swish!', 't'))
+def plate(x, y, w=300, h=34, f='#b9c0cc'): return f'<path class="o" d="M{x},{y} L{x+w},{y} L{x+w+40},{y+h} L{x+40},{y+h}Z" fill="{f}"/>' + rect(x + 40, y + h, w, 16, '#95a0b2', 0)
+def eddy(cx, cy, rx=70, ry=12, n=2):
+    b = ''
+    for k in (1, .55)[:n]:
+        b += f'<ellipse cx="{cx}" cy="{cy}" rx="{rx*k:.0f}" ry="{ry*k:.0f}" fill="none" stroke="#e8593b" stroke-width="5"/>'
+        b += f'<polygon points="{cx-9},{cy+ry*k-9:.0f} {cx-9},{cy+ry*k+9:.0f} {cx+9},{cy+ry*k:.0f}" fill="#e8593b" stroke="{INK}" stroke-width="2"/>'
+    return b
+put(U3, 'roots.0', title('Still magnet, moving magnet, one plate') + plate(20, 420, 270) + magnet(170, 330, 130, 44) + T(170, 270, 'still', 't') + circ(310, 280, 40, '#fff') + T(310, 293, '...', 't') + circ(285, 335, 8, '#fff') + T(170, 540, 'nothing happens', 's')
+    + plate(440, 420, 270) + magnet(580, 330, 130, 44) + barrow(640, 285, 740, 285, '#fff6e0', 12) + T(580, 270, 'moving', 't') + eddy(595, 440, 100, 14) + T(595, 540, 'swirls appear', 's'))
+put(U3, 'term.0', title('Ferromagnetic: strong pull') + magnet(400, 230, 260, 70) + f'<path class="o" d="M388,265 L412,265 L408,430 L400,452 L392,430Z" fill="{STL}"/>' + el(400, 270, 24, 8, '#c9d2e0') + T(400, 520, 'steel nail clings to the magnet', 's') + T(560, 400, 'nail', 's') + thin(540, 395, 415, 380, INK, 2))
+put(U3, 'term.1', title('Paramagnetic: a tiny pull') + magnet(400, 170, 260, 70) + rect(325, 400, 150, 80, ALU, 6) + T(400, 450, 'aluminium', 's') + barrow(400, 390, 400, 300, UP, 8) + T(540, 340, 'very weak pull', 's', 'start'))
+put(U3, 'term.2', title('Diamagnetic: a tiny push') + drop(400, 250, 1.6) + magnet(400, 450, 260, 70) + barrow(400, 380, 400, 335, FR, 8) + T(520, 350, 'very weak push', 's', 'start') + T(400, 560, 'a drop of water floats above a strong magnet', 's'))
+put(U3, 'term.3', title('Eddy currents swirl in metal') + plate(190, 380, 340) + magnet(400, 300, 150, 50) + barrow(480, 235, 590, 235, '#fff6e0', 12) + eddy(410, 400, 110, 16) + T(400, 530, 'swirls in the plate under a moving magnet', 's'))
+def coilw(cx, cy, n=6, r=70, col=COP):
+    b = ''
+    for k in range(n): b += f'<ellipse cx="{cx-100+k*40}" cy="{cy}" rx="22" ry="{r}" fill="none" stroke="{INK}" stroke-width="14"/><ellipse cx="{cx-100+k*40}" cy="{cy}" rx="22" ry="{r}" fill="none" stroke="{col}" stroke-width="7"/>'
+    return b
+put(U3, 'term.4', title('Induction: a moving magnet lights a bulb') + coilw(400, 250, 6, 55) + magnet(160, 250, 130, 44) + barrow(100, 170, 220, 170, '#fff6e0', 12) + barrow(220, 200, 100, 200, '#fff6e0', 12) + T(160, 140, 'in and out', 's')
+    + tube('M310,303 L310,480 L640,480 L640,372', 8, COP) + tube('M510,250 L640,250 L640,292', 8, COP) + circ(640, 332, 40, '#fff3a0') + ''.join(thin(*pol(640, 332, 52, a), *pol(640, 332, 72, a), '#f2a516', 5) for a in range(45, 316, 45)) + T(730, 340, 'bulb', 's'))
+put(U3, 'term.5', title('Conductor: lets electricity through') + coilw(240, 300, 5, 55) + T(240, 420, 'copper coil', 's')
+    + tube('M470,300 L700,300', 40, '#e8593b') + f'<rect x="684" y="276" width="30" height="48" fill="{COP}" stroke="{INK}" stroke-width="3"/>' + T(590, 400, 'plastic-coated cable', 's') + T(690, 250, 'copper inside', 's'))
+put(U3, 'term.6', title('Insulator: stops electricity') + rect(120, 240, 560, 120, '#e8593b', 30) + rect(110, 275, 580, 50, COP, 4) + T(400, 440, 'plastic coat', 's') + thin(400, 420, 400, 360, INK, 2)
+    + wl([(140, 300), (190, 270), (230, 330), (280, 270), (330, 330), (380, 270), (430, 300)], '#f2c200', 6) + barrow(430, 300, 500, 300, '#f2c200', 14) + barrow(560, 300, 560, 255, '#f2c200', 12) + T(560, 215, 'X', 't').replace('class="t"', 'class="t" style="font-size:60px;fill:#c0392b"') + T(400, 520, 'electricity stays in the copper', 's'))
+def spoon(x, y, s=1, rot=0): return g(el(0, 60, 30, 44, STL) + rect(-6, -90, 12, 140, STL, 6), x, y, s, rot)
+def tawa(x, y, s=1): return sc(el(0, 0, 130, 36, '#4a4f66') + el(0, -6, 118, 26, '#6b6f86') + rect(120, -10, 110, 20, '#4a4f66', 8), x, y, s)
+put(U3, 'term.7', title('Ferrous: made with iron') + spoon(190, 300, 1.4, 20) + tawa(470, 340, 1.1) + T(190, 530, 'steel spoon', 's') + T(470, 460, 'iron tawa', 's'))
+def pot(x, y, s=1, f=COP): return sc(rect(-60, -45, 120, 90, f, 14) + rect(-70, -52, 140, 14, f, 7) + rect(-92, -20, 28, 12, f, 6) + rect(64, -20, 28, 12, f, 6), x, y, s)
+def diya(x, y, s=1): return sc(f'<path class="o" d="M-70,-10 Q0,60 70,-10 Q40,-24 0,-24 Q-40,-24 -70,-10Z" fill="{BRS}"/>' + f'<path class="o" d="M-6,-24 Q-30,-60 0,-92 Q30,-60 6,-24Z" fill="{ORG}"/>', x, y, s)
+put(U3, 'term.8', title('Non-ferrous: no iron') + can(150, 320, 1.8) + pot(400, 340, 1.3) + diya(650, 350, 1.4) + T(150, 480, 'aluminium can', 's') + T(400, 480, 'copper pot', 's') + T(650, 480, 'brass diya', 's'))
+def tumbler2(x, y, s=1): return sc(f'<path class="o" d="M-45,-70 L45,-70 L36,70 L-36,70Z" fill="{STL}"/>' + thin(-30, -30, -26, 50, '#fff', 4), x, y, s)
+put(U3, 'term.9', title('Stainless steel: some pull, some not') + tumbler2(190, 340, 1.3) + magnet(190, 230, 90, 36, 0, '', '') + T(190, 490, 'tumbler: sticks at rim', 's') + T(190, 518, 'and base only', 's')
+    + sc(el(0, 0, 150, 30, STL) + rect(-150, -10, 300, 20, STL, 0) + el(0, 0, 100, 18, '#d6dde8'), 570, 370, 1) + magnet(570, 322, 90, 36, 0, '', '') + T(570, 490, 'pan base: sticks well', 's'))
+def heap(x, y, f): return f'<path class="o" d="M{x-80},{y} Q{x-50},{y-70} {x},{y-80} Q{x+50},{y-70} {x+80},{y}Z" fill="{f}"/>' + ''.join(dot(x + dx, y - dy, 6, INK) for dx, dy in ((-30, 14), (0, 40), (28, 20), (-8, 12), (44, 8)))
+put(U3, 'term.10', title('Alloy: two metals melted together') + heap(140, 300, COP) + T(140, 335, 'copper', 's') + heap(140, 470, '#b8c1cf') + T(140, 505, 'zinc', 's') + barrow(240, 270, 450, 360, '#fff6e0', 14) + barrow(240, 440, 450, 390, '#fff6e0', 14)
+    + sc(f'<path class="o" d="M-70,50 Q-80,-30 0,-60 Q80,-30 70,50Z" fill="{BRS}"/>' + circ(0, 62, 14, BRS) + thin(0, -60, 0, -90, INK, 5), 580, 360, 1.3) + T(580, 490, 'brass bell', 's') + T(580, 530, 'copper + zinc = brass', 't').replace('580', '540'))
+put(U3, 'term.11', title('Cold work: bend it without heat') + rect(250, 380, 300, 120, '#6b6b78', 8) + rect(200, 340, 200, 60, '#4a4f66', 6) + rect(400, 340, 150, 60, '#4a4f66', 6) + rect(550, 400, 130, 22, GREY, 8) + circ(690, 411, 18, GREY) + thin(690, 380, 690, 440, INK, 5)
+    + f'<path d="M300,342 L300,250 Q300,170 380,170 L470,170 Q540,170 540,230" fill="none" stroke="{INK}" stroke-width="26" stroke-linecap="round"/><path d="M300,342 L300,250 Q300,170 380,170 L470,170 Q540,170 540,230" fill="none" stroke="{STL}" stroke-width="16" stroke-linecap="round"/>' + el(540, 255, 20, 30, STL) + T(400, 130, 'steel spoon bent in a vice', 's') + T(400, 560, 'no flame: only force', 's'))
+put(U3, 'term.12', title('Induction stove: glass top') + rect(100, 400, 600, 150, '#c9a06a', 10) + rect(120, 380, 560, 30, '#2a2f45', 6) + sc(el(0, 0, 130, 22, STL) + rect(-130, -80, 260, 80, STL, 8) + rect(130, -60, 90, 16, STL, 6), 400, 320, 1) + T(400, 480, 'cooker under the glass', 's') + T(400, 580, 'steel pan sits on the glass', 's'))
+put(U3, 'term.13', title('Magnetic separator lifts steel') + beltline(40, 760, 420) + ''.join(steelcan(90 + k * 45 + (k % 2) * 10, 390 - (k % 3) * 20, .55) for k in range(7)) + rect(300, 110, 200, 90, '#6b6b78', 8) + magnet(400, 155, 180, 60, 0, '', '') + ''.join(steelcan(330 + k * 70, 270 + (k % 2) * 26, .5) for k in range(3)) + ''.join(barrow(330 + k * 70, 350, 330 + k * 70, 310, GREEN, 8) for k in range(3)) + T(640, 300, 'steel cans fly up', 's') + T(150, 495, 'mixed heap', 's'))
+put(U3, 'term.14', title('Eddy current separator') + sep_line() + T(400, 190, 'spinning magnet drum', 's') + T(160, 250, 'belt', 's'))
+put(U3, 'term.16', title('Rust: iron and air and water') + g(f'<path class="o" d="M-12,-130 L12,-130 L10,100 L0,130 L-10,100Z" fill="{STL}"/>' + el(0, -134, 34, 9, '#c9d2e0'), 220, 330, 1.3, 20) + g(f'<path class="o" d="M-12,-130 L12,-130 L10,100 L0,130 L-10,100Z" fill="#a0522d"/>' + el(0, -134, 34, 9, '#b8683a') + ''.join(dot(dx, dy, 6, '#8b3a1a') for dx, dy in ((-6, -60), (4, -20), (-5, 30), (5, 70))), 560, 330, 1.3, 20) + T(220, 540, 'clean new nail', 's') + T(560, 540, 'rusty nail', 's'))
+def crushed(x, y, s=1, f=ALU): return sc(poly([(-40, 10), (-25, -35), (10, -20), (35, -40), (45, 5), (20, 30), (-15, 25)], f) + thin(-20, -10, 15, 5, INK, 3), x, y, s)
+put(U3, 'term.17', title('Recycling: old cans become new cans') + ''.join(crushed(110 + (k % 3) * 70 + (k // 3) * 30, 440 - (k // 3) * 50, 1.0, ALU if k % 2 else '#c4cbd6') for k in range(7)) + T(190, 520, 'crushed cans', 's') + barrow(330, 380, 450, 380, '#fff6e0', 14) + ''.join(can(520 + (k % 3) * 70, 440 - (k // 3) * 90, .9, '#f4f6fa', BLUE) for k in range(6)) + T(590, 540, 'new shiny cans', 's'))
+def col3(x, head, obj, arrows, lab):
+    return T(x, 120, head, 't') + magnet(x, 220, 130, 44, 0, '', '') + obj + arrows + T(x, 520, lab, 's')
+put(U3, 'expl.0', title('Three kinds of answer to a magnet') + col3(150, 'strong pull', f'<path class="o" d="M138,400 L162,400 L158,470 L150,490 L142,470Z" fill="{STL}"/>', barrow(150, 380, 150, 262, GREEN, 20), 'iron nail')
+    + col3(400, 'very weak pull', rect(350, 400, 100, 70, ALU, 6), barrow(400, 385, 400, 330, UP, 6), 'aluminium block') + col3(650, 'very weak push', drop(650, 430, 1.4), barrow(650, 330, 650, 395, FR, 6), 'drop of water')
+    + thin(275, 100, 275, 540, INK, 2) + thin(525, 100, 525, 540, INK, 2))
+def tbl_can_scene(mag_x, moving, bubble):
+    b = rect(60, 430, 680, 40, '#c9a06a', 6) + rect(100, 470, 20, 100, '#8c5a2b', 2) + rect(680, 470, 20, 100, '#8c5a2b', 2) + can(480, 372, 1.3) + magnet(mag_x, 345, 150, 52, 0)
+    if moving: b += barrow(mag_x - 80, 270, mag_x + 40, 270, '#fff6e0', 14) + barrow(540, 360, 640, 360, GREEN, 14)
+    if bubble: b += circ(600, 280, 44, '#fff') + T(600, 295, '...', 't') + circ(550, 330, 9, '#fff')
+    return b
+put(U3, 'expl.1', title('The can follows a moving magnet') + tbl_can_scene(220, True, False) + T(640, 330, 'follows', 's'))
+put(U3, 'expl.2', title('Swirls inside the metal') + plate(160, 380, 400) + magnet(330, 290, 160, 52) + barrow(260, 220, 400, 220, '#fff6e0', 14) + eddy(380, 408, 140, 17) + T(400, 540, 'curved arrows swirl round in the plate', 's'))
+put(U3, 'expl.3', title('A magnet falls slowly in a copper pipe') + rect(300, 90, 200, 440, '#d68a52', 30) + rect(325, 90, 150, 440, '#f2d9bd', 0) + magnet(400, 300, 60, 150, 0, '', '').replace('<g transform="translate(400 300) rotate(0)">', '<g transform="translate(400 300) rotate(90)">')
+    + ''.join(f'<ellipse cx="400" cy="{y}" rx="68" ry="12" fill="none" stroke="#e8593b" stroke-width="5"/><polygon points="460,{y+3} 478,{y+3} 469,{y+17}" fill="#e8593b" stroke="{INK}" stroke-width="2"/>' for y in (170, 440)) + barrow(400, 330, 400, 410, GR, 12) + barrow(560, 340, 560, 250, GREEN, 18) + T(640, 300, 'push up', 's') + T(560, 400, 'copper pipe', 's').replace('560', '640') + T(220, 440, 'swirls in', 's') + T(220, 468, 'the pipe', 's'))
+def slit_plate(x, slits, rings):
+    b = rect(x, 200, 280, 200, '#b9c0cc', 6)
+    for k in range(slits): b += rect(x + 40 + k * 28, 215, 10, 170, CREAM, 3)
+    return b
+put(U3, 'expl.4', title('Slits break up the swirls') + rect(60, 200, 280, 200, '#b9c0cc', 6) + ''.join(f'<ellipse cx="200" cy="300" rx="{r}" ry="{int(r*.7)}" fill="none" stroke="#e8593b" stroke-width="5"/>' for r in (110, 70, 30)) + T(200, 460, 'solid plate: big swirls', 's')
+    + rect(460, 200, 280, 200, '#b9c0cc', 6) + ''.join(rect(485 + k * 26, 212, 10, 176, CREAM, 3) for k in range(9)) + ''.join(f'<ellipse cx="{498+k*26+13}" cy="{y}" rx="9" ry="12" fill="none" stroke="#e8593b" stroke-width="3"/>' for k in range(8) for y in (250, 300, 350)) + T(600, 460, 'plate with slits: tiny swirls', 's') + thin(400, 120, 400, 520, INK, 2))
+put(U3, 'expl.5', title('Sorting scrap: magnet, then spinning drum') + beltline(30, 430, 440) + ''.join(steelcan(60 + k * 45, 400, .5) for k in range(3)) + ''.join(can(300 + k * 45, 400, .5, ALU, BLUE) for k in range(3)) + rect(70, 170, 170, 80, '#6b6b78', 8) + magnet(155, 205, 140, 50, 0, '', '') + ''.join(steelcan(100 + k * 55, 310 + (k % 2) * 25, .5) for k in range(3)) + ''.join(barrow(100 + k * 55, 380, 100 + k * 55, 345, GREEN, 8) for k in range(3))
+    + drum(470, 450, 48, 15) + ''.join(can(540 + k * 60, 340 - (k % 2) * 30, .45, ALU, BLUE) for k in range(3)) + f'<path d="M520,400 Q600,250 690,470" fill="none" stroke="{INK}" stroke-width="3" stroke-dasharray="8 7"/>' + binb(610, 480, 150, 80, '') + T(685, 585, 'aluminium bin', 's') + T(155, 130, 'steel lifted away', 's') + T(470, 540, 'spinning magnet drum', 's'))
+put(U3, 'expl.6', title('An induction cooker heats the pan itself') + rect(100, 430, 600, 110, '#c9a06a', 10) + rect(120, 410, 560, 24, '#2a2f45', 6) + coilw(400, 480, 6, 30).replace('stroke-width="14"', 'stroke-width="10"') + T(400, 565, 'coil under the glass', 's')
+    + sc(el(0, 0, 130, 20, STL) + rect(-130, -70, 260, 70, STL, 8) + rect(130, -50, 90, 16, STL, 6), 400, 400, 1) + ''.join(f'<path d="M{400+d*sgn},470 C{400+d*sgn*2.2},{430} {400+d*sgn*1.8},{360} {400+d*sgn*.8},{336}" fill="none" stroke="#e8593b" stroke-width="4" stroke-dasharray="9 6"/>' for d in (50, 100) for sgn in (-1, 1)) + T(400, 250, 'field lines pass into the steel pan', 's'))
+put(U3, 'expl.7', title('Where a magnet sticks on a tumbler') + tumbler2(400, 320, 2.2) + ''.join(dot(400 + dx, 168, 8, RED) for dx in (-80, 80)) + ''.join(dot(400 + dx, 474, 8, RED) for dx in (-60, 0, 60)) + T(580, 170, 'rim: sticks', 's', 'start') + thin(570, 165, 495, 168, INK, 2) + T(580, 480, 'base: sticks', 's', 'start') + thin(570, 475, 470, 474, INK, 2) + T(580, 330, 'smooth wall: none', 's', 'start') + thin(570, 325, 480, 320, INK, 2))
+put(U3, 'expl.9', title('Rust flakes off; iron lies underneath') + g(f'<path class="o" d="M-30,-190 L30,-190 L24,170 L0,230 L-24,170Z" fill="#a0522d"/>' + f'<path class="o" d="M-12,-190 L12,-190 L10,150 L0,190 L-10,150Z" fill="{STL}"/>' + ''.join(el(dx, dy, 9, 6, '#6b3a1a', 30) for dx, dy in ((-24, -120), (22, -60), (-22, 20), (24, 90), (-18, 140))) + el(0, -194, 44, 11, '#b8683a'), 330, 310, 1.1, 18)
+    + T(590, 190, 'brown flaky rust', 's', 'start') + thin(585, 190, 450, 240, INK, 2) + T(590, 400, 'grey iron core', 's', 'start') + thin(585, 395, 400, 330, INK, 2))
+def rover(x, y, s=1):
+    b = rect(-90, -50, 180, 60, '#e8e0d0', 10) + rect(-30, -90, 70, 40, '#c9ced8', 6) + ''.join(circ(dx, 25, 24, '#2a2f45') + circ(dx, 25, 8, GREY) for dx in (-70, 0, 70))
+    b += tube('M90,-20 L150,-60 L190,-20', 8, GREY) + rect(180, -22, 46, 30, '#6b6b78', 6) + dot(196, -8, 5, '#2a2f45')
+    return sc(b, x, y, s)
+put(U3, 'expl.10', rect(-10, 0, 820, 360, '#f2b79a', 0) + rect(-10, 360, 820, 250, '#c0583b', 0) + title('A rover with a magnet on its arm') + rover(340, 330, 1.6)
+    + ''.join(dot(x, y, 3, '#2a2f45') for x, y in ((640, 380), (360, 470), (190, 540), (600, 520), (90, 430))) + T(640, 200, 'dark dust clings', 's') + thin(640, 215, 640, 260, INK, 2) + T(400, 575, 'iron-rich dust on a red plain', 's') + ''.join(dot(x, y, 4, '#2a2f45') for x, y in ((650, 300), (668, 296), (684, 312), (660, 322), (676, 330), (690, 300), (655, 336), (700, 322))))
+put(U3, 'expl.11', title('A can answers only a moving magnet') + rect(30, 420, 340, 30, '#c9a06a', 6) + can(260, 372, 1.0) + magnet(120, 330, 110, 44, 0) + circ(290, 230, 46, '#fff') + T(290, 245, '...', 't') + circ(250, 290, 9, '#fff') + T(200, 490, 'still magnet: nothing', 's')
+    + rect(430, 420, 340, 30, '#c9a06a', 6) + can(660, 372, 1.0) + magnet(500, 330, 110, 44, 0) + barrow(450, 280, 560, 280, '#fff6e0', 12) + barrow(690, 400, 760, 400, GREEN, 12) + T(600, 490, 'moving magnet: can rolls', 's') + thin(400, 100, 400, 560, INK, 2))
+put(U3, 'story.4', title('Cans leap, bottles drop') + sep_line(False, True).replace('', '') + T(300, 570, 'plastic bottles drop into the basket', 's').replace('300', '250'))
+
+# ================= adding waves (L5) =================
+U4 = 'sci.sound.adding-waves.L5'
+def wv(x0, x1, y, amp, wlen, ph=0, col=BLUE, w=7): return wl(sine(x0, y, x1 - x0, amp, wlen, ph, 4), col, w)
+def pk(x0, wlen, ph, y, amp, kind, xmax, col=RED, r=10):
+    # kind 'crest' -> sin=-1, 'trough' -> sin=+1
+    b = ''; base = (-math.pi / 2 if kind == 'crest' else math.pi / 2) - ph
+    k = math.ceil(-base / (2 * math.pi) - 1e-9)
+    while True:
+        i = wlen * (base / (2 * math.pi) + k); k += 1
+        if x0 + i > xmax: break
+        if i >= 0: b += dot(x0 + i, y + (-amp if kind == 'crest' else amp), r, col)
+    return b
+def ear(x, y, s=1, f='#e9b48e'):
+    return sc(f'<path class="o" d="M0,-90 C70,-100 100,-40 80,20 C70,60 30,70 30,110 C30,150 -30,150 -40,100 L-40,60 C-80,40 -90,-70 0,-90Z" fill="{f}"/><path d="M0,-55 C40,-60 55,-20 40,10 C30,30 10,40 10,60" fill="none" stroke="{INK}" stroke-width="5" stroke-linecap="round"/>', x, y, s)
+def headphone(x, y, s=1):
+    return sc(f'<path d="M-130,40 C-130,-130 130,-130 130,40" fill="none" stroke="{INK}" stroke-width="30" stroke-linecap="round"/><path d="M-130,40 C-130,-130 130,-130 130,40" fill="none" stroke="#6b6b78" stroke-width="18" stroke-linecap="round"/>' + rect(-165, 10, 70, 110, '#e8593b', 26) + rect(95, 10, 70, 110, '#e8593b', 26), x, y, s)
+def mic(x, y, s=1): return sc(rect(-22, -60, 44, 90, '#6b6b78', 22) + ''.join(thin(-22, k, 22, k, '#c9ced8', 3) for k in (-40, -20, 0)) + f'<path d="M-40,0 A40,40 0 0 0 40,0" fill="none" stroke="{INK}" stroke-width="6"/>' + thin(0, 40, 0, 80, INK, 6) + rect(-30, 76, 60, 10, '#4a4f66', 4), x, y, s)
+def fork(x, y, s=1, rot=0): return g(f'<path d="M-24,-120 L-24,10 Q-24,34 0,34 Q24,34 24,10 L24,-120" fill="none" stroke="{INK}" stroke-width="22" stroke-linecap="round"/><path d="M-24,-120 L-24,10 Q-24,34 0,34 Q24,34 24,10 L24,-120" fill="none" stroke="{STEEL}" stroke-width="10" stroke-linecap="round"/>' + rect(-9, 32, 18, 90, STEEL, 5), x, y, s, rot)
+def cap_wave(x0, y, L, amp, wlen, ph=0, col=BLUE): return wv(x0, x0 + L, y, amp, wlen, ph, col)
+
+# intro
+def fan(x):
+    return f'<line x1="{x}" y1="0" x2="{x}" y2="95" stroke="{INK}" stroke-width="8"/>' + rect(x - 24, 90, 48, 26, '#6b6b78', 8) + ''.join(el(x + dx, 140 + dy, 60, 14, '#c9a06a', r) for dx, dy, r in ((-70, 0, -8), (70, 0, 8)))
+env = [(x, 480 + 62 * math.sin(x / 11) * math.cos(x / 105)) for x in range(80, 721, 4)]
+put(U4, 'intro', title('Two fans, one swelling hum') + rect(0, 0, 800, 18, '#8c8c98', 0) + sc(fan(170) + fan(630), 0, 40) + ''.join(arc(170, 200, 60 + k * 45, 40, 140, False).replace('class="o n"', 'class="o n" style="stroke:#4aa3df;stroke-width:5"') for k in range(3)) + ''.join(arc(630, 200, 60 + k * 45, -140, -40, False).replace('class="o n"', 'class="o n" style="stroke:#4aa3df;stroke-width:5"') for k in range(3))
+    + wl(env, BLUE, 6) + T(400, 390, 'the two add: loud, soft, loud, soft', 's') + thin(80, 480, 720, 480, GREY, 2))
+put(U4, 'term.0', title('A plate that buzzes') + rect(250, 480, 300, 40, '#6b6b78', 6) + ''.join(f'<path d="M390,480 L390,170 L410,170 L410,480Z" fill="{STEEL}" stroke="{INK}" stroke-width="4" transform="rotate({a} 400 480)" opacity="{o}"/>' for a, o in ((-6, .35), (6, .35), (0, 1))) + ''.join(thin(300 - k * 12, 200 + k * 30, 340 - k * 6, 200 + k * 30, INK, 4) + thin(460 + k * 12, 200 + k * 30, 500 + k * 6, 200 + k * 30, INK, 4) for k in range(3)) + T(400, 565, 'it shakes: buzz', 's').replace('it shakes', 'the plate shakes'))
+put(U4, 'term.1', title('A pebble makes a ring') + water(0, 150, 800, 450, .9).replace('opacity="0.9"', 'opacity=".55"') + ''.join(f'<ellipse cx="400" cy="380" rx="{r}" ry="{int(r*.35)}" fill="none" stroke="{BLUE}" stroke-width="{7-k}"/>' for k, r in enumerate((40, 110, 190, 270, 350))) + circ(400, 190, 18, GREY) + barrow(400, 210, 400, 335, '#fff6e0', 10) + T(400, 570, 'rings spread outwards', 's'), CREAM)
+b = ''
+for row in range(5):
+    for k in range(13):
+        x = 70 + k * 56 + 18 * math.sin(k * math.pi / 3.2 * 1) * (1 if True else 0)
+        b += dot(x, 190 + row * 50, 8, '#4aa3df')
+put(U4, 'term.2', title('Sound squeezes and spreads air') + b + ''.join(rect(70 + k * 56 + 10, 150, 6, 270, 'none', 0).replace('fill="none"', 'fill="none" stroke="none"') for k in range(0)) + T(200, 470, 'squeezed', 's') + T(305, 470, 'spread out', 's').replace('305', '330') + barrow(80, 530, 720, 530, GREEN, 14) + T(400, 565, 'sound travels this way', 's'))
+w0 = 190
+put(U4, 'term.3', title('Crests: the tops') + wv(40, 760, 300, 90, 240, 0) + pk(40, 240, 0, 300, 90, 'crest', 760) + T(400, 520, 'each dot is a crest', 's'))
+put(U4, 'term.4', title('Troughs: the bottoms') + wv(40, 760, 300, 90, 240, 0) + pk(40, 240, 0, 300, 90, 'trough', 760, BLUE) + T(400, 520, 'each dot is a trough', 's'))
+put(U4, 'term.5', title('Wavelength: crest to crest') + wv(40, 760, 340, 90, 330, 0) + pk(40, 330, 0, 340, 90, 'crest', 760) + dashed([(205 - 0, 250), (205, 170)], INK, 3) + dashed([(535, 250), (535, 170)], INK, 3) + barrow(215, 180, 525, 180, GREEN, 8) + barrow(525, 180, 215, 180, GREEN, 8) + T(370, 150, 'wavelength', 't'))
+put(U4, 'term.6', title('Amplitude: how tall') + wv(40, 760, 200, 90, 250, 0) + thin(40, 200, 760, 200, GREY, 2) + T(120, 120, 'tall: loud', 's') + wv(40, 760, 450, 35, 250, 0, GREEN) + thin(40, 450, 760, 450, GREY, 2) + T(120, 530, 'small: quiet', 's') )
+put(U4, 'term.7', title('Frequency: crests per second') + wv(40, 520, 350, 40, 120, 0) + rect(560, 260, 14, 250, '#8c5a2b', 2) + circ(567, 255, 12, RED) + clock(660, 180, 70, .08) + T(660, 285, 'one second', 's') + ''.join(arrow(480 - k * 0, 300, 545, 300) for k in range(1)) + T(300, 470, 'count the crests passing the post', 's'))
+put(U4, 'term.8', title('Hertz: waves per second') + fork(220, 300, 1.5) + wv(330, 330, 300, 0, 10) + T(560, 330, '440', 't').replace('class="t"', 'class="t" style="font-size:120px"') + T(560, 400, 'hertz', 't') + T(220, 520, 'tuning fork', 's'))
+st = ''.join(rect(100 + k * 75, 470 - k * 50, 75, 50 + k * 50, '#c9a06a', 0) for k in range(8))
+def note(x, y, f=RED): return circ(x, y, 17, f) + thin(x + 16, y, x + 16, y - 70, INK, 5)
+put(U4, 'term.9', title('High note, low note') + st + note(180, 440 - 0) + T(190, 370, 'low', 't') + note(640, 100 + 50 + 0, BLUE) + T(560, 130, 'high', 't'))
+def rings(cx, cy, n=5, step=40, col=BLUE): return ''.join(circ(cx, cy, step * (k + 1), 'none').replace('fill="none"', f'fill="none" stroke="{col}" stroke-width="5"').replace('class="o"', '') for k in range(n))
+put(U4, 'term.10', title('Two sets of rings cross') + rings(300, 310, 5, 40, BLUE) + rings(500, 310, 5, 40, RED) + dot(300, 310, 8) + dot(500, 310, 8) + T(400, 570, 'where they cross, they add or cancel', 's'))
+put(U4, 'term.11', title('In step: crests side by side') + wv(40, 760, 180, 60, 240, 0) + wv(40, 760, 430, 60, 240, 0, RED) + pk(40, 240, 0, 180, 60, 'crest', 760, INK, 8) + pk(40, 240, 0, 430, 60, 'crest', 760, INK, 8) + ''.join(dashed([(40 + 60 + 240 * k, 120), (40 + 60 + 240 * k, 370)], GREY, 2) for k in range(3)) + T(400, 560, 'crest meets crest', 's'))
+put(U4, 'term.12', title('Out of step: crest meets trough') + wv(40, 760, 180, 60, 240, 0) + wv(40, 760, 430, 60, 240, math.pi, RED) + pk(40, 240, 0, 180, 60, 'crest', 760, INK, 8) + pk(40, 240, math.pi, 430, 60, 'trough', 760, INK, 8) + ''.join(dashed([(40 + 60 + 240 * k, 120), (40 + 60 + 240 * k, 370)], GREY, 2) for k in range(3)) + T(400, 560, 'crest meets trough', 's'))
+put(U4, 'term.13', title('A wave carries energy') + water(0, 360, 800, 240, .4) + wv(40, 760, 350, 30, 200, 0) + ''.join(circ(x, y, r, '#fff3a0').replace('class="o"', 'class="o"') for x, y, r in ((660, 300, 34),)) + ''.join(thin(*pol(660, 300, 48, a), *pol(660, 300, 66, a), '#f2a516', 5) for a in range(0, 360, 45)) + barrow(120, 250, 540, 250, '#fff6e0', 16) + T(330, 215, 'the wave moves on, carrying the glow', 's'))
+put(U4, 'term.14', title('Noise cancelling: a flipped wave') + headphone(400, 230, 1.5) + wv(165, 245, 330, 26, 40, 0, '#fff6e0', 6) + wv(555, 635, 330, 26, 40, math.pi, '#fff6e0', 6) + T(240, 475, 'noise in', 's') + T(560, 475, 'flipped copy', 's'))
+put(U4, 'term.15', title('A microphone catches sound') + mic(240, 300, 2) + wv(330, 700, 300, 40, 90, 0) + T(240, 520, 'microphone', 's') + T(520, 380, 'sound wave', 's'))
+put(U4, 'term.16', title('A chip on a board') + rect(120, 130, 560, 340, '#3b8f5a', 18) + ''.join(thin(130, 160 + k * 38, 280, 160 + k * 38, '#f6c744', 4) + thin(520, 160 + k * 38, 670, 160 + k * 38, '#f6c744', 4) for k in range(8)) + rect(300, 200, 200, 200, '#2a2f45', 10) + ''.join(thin(300, 226 + k * 40, 276, 226 + k * 40, STEEL, 8) + thin(500, 226 + k * 40, 524, 226 + k * 40, STEEL, 8) for k in range(4)) + circ(320, 220, 7, '#9aa0ab') + T(400, 510, 'a small chip', 's'))
+put(U4, 'term.17', title('A rogue wave stands tall') + water(0, 330, 800, 270, .5) + wl([(x, 400 + 22 * math.sin(x / 38) - 190 * math.exp(-((x - 400) / 55) ** 2)) for x in range(20, 781, 4)], BLUE, 7) + T(400, 570, 'one wave much taller than the rest', 's'))
+put(U4, 'term.18', title('Standing wave: a rope with one loop') + rect(60, 220, 30, 220, '#6b6b78', 6) + rect(710, 220, 30, 220, '#6b6b78', 6) + wl([(90 + i, 330 - 90 * math.sin(math.pi * i / 620)) for i in range(0, 621, 4)], BLUE, 8) + wl([(90 + i, 330 + 90 * math.sin(math.pi * i / 620)) for i in range(0, 621, 4)], BLUE, 4).replace('stroke="#4aa3df"', 'stroke="#4aa3df" opacity=".5"') + dot(90, 330, 10) + dot(710, 330, 10) + T(400, 520, 'one loop between two fixed ends', 's'))
+def loops(x0, x1, y, n, amp):
+    L = x1 - x0
+    return wl([(x0 + i, y - amp * math.sin(n * math.pi * i / L)) for i in range(0, int(L) + 1, 3)], BLUE, 7) + wl([(x0 + i, y + amp * math.sin(n * math.pi * i / L)) for i in range(0, int(L) + 1, 3)], BLUE, 4).replace('stroke="#4aa3df"', 'stroke="#4aa3df" opacity=".5"')
+put(U4, 'term.19', title('Nodes: the still points') + rect(60, 200, 24, 200, '#6b6b78', 6) + rect(716, 200, 24, 200, '#6b6b78', 6) + loops(84, 716, 300, 2, 90) + ''.join(dot(84 + k * 316, 300, 12, RED) for k in range(3)) + T(400, 480, 'red dots stay still', 's'))
+put(U4, 'term.20', title('One, two, three loops') + ''.join(loops(100, 700, y, n, 45) + dot(100, y, 8) + dot(700, y, 8) + T(60, y + 8, str(n), 't') for y, n in ((150, 1), (320, 2), (490, 3))))
+put(U4, 'term.21', title('Many loops: a high overtone') + rect(60, 210, 24, 180, '#6b6b78', 6) + rect(716, 210, 24, 180, '#6b6b78', 6) + loops(84, 716, 300, 6, 70) + T(400, 480, 'more loops, higher note', 's'))
+put(U4, 'term.22', title('Microwaves bounce inside the oven') + rect(120, 150, 560, 340, '#c9ced8', 16) + rect(150, 180, 380, 280, '#2a2f45', 8) + wv(165, 515, 320, 40, 70, 0, '#ffd84a', 5) + rect(560, 180, 90, 200, '#9aa0ab', 6) + circ(605, 430, 18, RED) + el(340, 440, 80, 10, '#fff6e0') + T(400, 555, 'waves fill the box and warm the food', 's'))
+put(U4, 'term.23', title('Beats: swell and fade') + thin(40, 300, 760, 300, GREY, 2) + wl([(x, 300 + 110 * math.sin(x / 9) * math.cos(x / 70)) for x in range(40, 761, 3)], BLUE, 5) + wl([(x, 300 - 110 * abs(math.cos(x / 70))) for x in range(40, 761, 6)], RED, 3).replace('stroke="#e8593b"', 'stroke="#e8593b" stroke-dasharray="8 6"') + wl([(x, 300 + 110 * abs(math.cos(x / 70))) for x in range(40, 761, 6)], RED, 3).replace('stroke="#e8593b"', 'stroke="#e8593b" stroke-dasharray="8 6"') + T(400, 520, 'loud, soft, loud, soft: beats', 's'))
+put(U4, 'term.24', title('A pure tone: one smooth wave') + fork(180, 300, 1.4) + wv(320, 760, 300, 90, 140, 0) + T(540, 460, 'smooth wave', 's') + T(180, 520, 'tuning fork', 's'))
+put(U4, 'term.25', title('Spectrum: how much of each pitch') + thin(80, 480, 740, 480, INK, 4) + thin(80, 480, 80, 120, INK, 4) + ''.join(rect(120 + k * 80, 480 - h, 50, h, c, 4) for k, (h, c) in enumerate(((330, RED), (240, ORG), (150, YEL), (90, GREEN), (160, BLUE), (60, '#9b59b6'), (30, GREY)))) + T(400, 540, 'low pitch  ->  high pitch', 's') + T(60, 110, 'strength', 's', 'start'))
+put(U4, 'term.26', title('Spectrogram: time across, pitch up') + rect(100, 120, 600, 360, '#1f2440', 4) + ''.join(wl([(100 + i, 440 - (k * 70) - 12 * math.sin(i / 60 + k)) for i in range(10, 591, 6)], c, 6) for k, c in ((0, '#ffd84a'), (1, '#ffe98a'), (2, '#ffd84a'), (3, '#fff3b8'), (4, '#ffd84a'))) + thin(100, 480, 700, 480, INK, 4) + thin(100, 480, 100, 120, INK, 4) + T(400, 530, 'time', 's') + T(60, 300, 'pitch', 's').replace('x="60"', 'x="60"') + arrow(60, 260, 60, 150))
+put(U4, 'term.27', title('Cochlea: a coiled tube') + ''.join(f'<path d="M400,300 ' + ' '.join(f'L{400+ (14*(t/10)**1) * math.cos(t/10 * 1) * 1:.0f},{300 + 14 * (t/10) * math.sin(t/10):.0f}' for t in range(0, 1)) + '"/>' for _ in range(0)) + f'<path d="' + 'M' + ' L'.join(f'{400 + (18 + 11 * th) * math.cos(th):.0f},{320 + (18 + 11 * th) * math.sin(th):.0f}' for th in [i / 10 for i in range(0, 130)]) + f'" fill="none" stroke="{INK}" stroke-width="44" stroke-linecap="round"/><path d="' + 'M' + ' L'.join(f'{400 + (18 + 11 * th) * math.cos(th):.0f},{320 + (18 + 11 * th) * math.sin(th):.0f}' for th in [i / 10 for i in range(0, 130)]) + f'" fill="none" stroke="#f4b6c6" stroke-width="32" stroke-linecap="round"/>' + T(400, 570, 'a tube coiled like a snail shell', 's'))
+put(U4, 'term.28', title('Basilar membrane: narrow to wide') + f'<path class="o" d="M80,290 L720,230 L720,370 L80,310Z" fill="#f4b6c6"/>' + T(120, 360, 'narrow, stiff', 's', 'start') + T(720, 420, 'wide, floppy', 's', 'end') + T(120, 220, 'high notes here', 's', 'start') + T(720, 190, 'low notes here', 's', 'end') + barrow(300, 470, 600, 470, '#fff6e0', 14) + T(450, 520, 'strip widens along the cochlea', 's'))
+put(U4, 'term.29', title('Residue pitch: the missing low note') + thin(80, 480, 740, 480, INK, 4) + rect(130, 380, 80, 100, 'none', 4).replace('fill="none"', 'fill="none" stroke-dasharray="9 7"') + ''.join(rect(290 + k * 130, 480 - h, 80, h, c, 4) for k, (h, c) in enumerate(((220, BLUE), (300, GREEN), (260, ORG)))) + ''.join(T(170 + k * 160 + (0 if k == 0 else -30 * (3 - k) * 0), 520, f, 's') for k, f in enumerate(('200',))) + T(330, 520, '600', 's') + T(460, 520, '800', 's') + T(590, 520, '1000', 's') + T(170, 350, 'missing', 's') + T(400, 565, 'hertz', 's'))
+put(U4, 'term.30', title('A thin beam of light') + rect(60, 270, 150, 60, '#4a4f66', 14) + circ(210, 300, 8, RED) + f'<polygon points="215,297 640,298 640,302 215,303" fill="#e8593b" stroke="#e8593b" stroke-width="3"/>' + rect(640, 150, 40, 300, '#c9a06a', 4) + circ(640, 300, 26, '#ffd1c4') + circ(640, 300, 12, RED) + T(135, 370, 'laser', 's') + T(520, 360, 'thin beam', 's') + T(660, 490, 'wall', 's'))
+def lshape(det):
+    b = rect(120, 380, 640, 60, '#c9ced8', 16) + rect(250, 60, 60, 380, '#c9ced8', 16) + rect(130, 392, 620, 36, '#f4f6fa', 10) + rect(262, 70, 36, 360, '#f4f6fa', 10)
+    b += f'<line x1="70" y1="410" x2="720" y2="410" stroke="#e8593b" stroke-width="5"/><line x1="280" y1="410" x2="280" y2="80" stroke="#e8593b" stroke-width="5"/>'
+    b += rect(30, 385, 60, 50, '#4a4f66', 10) + T(60, 460, 'laser', 's') + f'<polygon class="o" points="262,432 300,392 298,428 264,392" fill="#9bd0ee" opacity="0"/>' + thin(262, 430, 300, 390, INK, 7)
+    b += rect(738, 380, 14, 60, STEEL, 3) + rect(250, 52, 60, 14, STEEL, 3) + T(700, 480, 'end mirror', 's') + T(400, 100, 'end mirror', 's', 'start')
+    if det: b += rect(250, 480, 60, 56, '#6b6b78', 8) + circ(280, 508, 16, '#fff3a0') + T(380, 515, 'detector: faint glow', 's', 'start') + thin(280, 440, 280, 480, '#e8593b', 4)
+    return b
+put(U4, 'term.31', title('A beam splits down two tunnels') + sc(lshape(False), 0, 40))
+put(U4, 'expl.21', title('Two beams meet again at the detector') + sc(lshape(True), 0, 20, .95))
+put(U4, 'term.32', title('Ripples from two crashing stars') + stars(70) + ''.join(el(400, 300, 70 + k * 60, 40 + k * 36, 'none').replace('class="o"', '').replace('fill="none"', 'fill="none" stroke="#9bd0ee" stroke-width="3" opacity="%.2f"' % (1 - k * .18)) for k in range(5)) + circ(375, 292, 22, '#fff3a0') + circ(425, 308, 22, '#ffb347') + f'<path d="M375,292 Q400,250 430,285 M425,308 Q400,350 370,318" fill="none" stroke="#fff6e0" stroke-width="3" stroke-dasharray="6 5"/>' + T(400, 565, 'ripples in space itself', 's'), '#1f2440')
+put(U4, 'term.33', title('A dark shape bends the light') + stars(70) + circ(400, 310, 80, '#000') + f'<path d="M270,310 A130,130 0 0 1 530,310" fill="none" stroke="#fff6e0" stroke-width="6" stroke-linecap="round"/><path d="M270,310 A130,130 0 0 0 530,310" fill="none" stroke="#fff6e0" stroke-width="6" stroke-linecap="round" opacity=".6"/>' + T(400, 520, 'black hole: stars behind it are smeared into arcs', 's'), '#1f2440')
+put(U4, 'term.34', title('An atom: a simple picture') + el(400, 310, 220, 90, 'none').replace('class="o"', '').replace('fill="none"', f'fill="none" stroke="{INK}" stroke-width="4" stroke-dasharray="9 7"') + circ(400, 310, 34, RED) + circ(620, 310, 14, BLUE) + T(400, 520, 'a tiny ball with a dot circling it', 's') + T(400, 555, 'not to scale', 's'))
+# expl
+put(U4, 'expl.0', title('Sound and ripples both carry a wiggle') + rect(80, 420, 120, 24, '#6b6b78', 4) + rect(130, 200, 22, 230, STEEL, 4) + g(el(0, 40, 22, 34, STEEL) + rect(-5, -90, 10, 100, STEEL, 4), 40, 240, 1, -60) + ''.join(arc(152, 300, 40 + k * 40, 50, 130, False).replace('class="o n"', 'class="o n" style="stroke:#4aa3df;stroke-width:5"') for k in range(1, 5)) + ear(330, 300, .9) + T(240, 520, 'sound travels', 's')
+    + thin(440, 100, 440, 560, INK, 2) + bucket(470, 280, 260, 220, 330) + wl(sine(484, 330, 230, 6, 60, 0, 4), '#fff', 4) + f'<path class="o" d="M590,322 Q610,302 640,320 Q620,340 590,322Z" fill="#5fae4a"/>' + barrow(615, 295, 615, 250, GREEN, 8) + barrow(615, 345, 615, 360, GREEN, 8) + ''.join(f'<ellipse cx="615" cy="332" rx="{r}" ry="{r//4}" fill="none" stroke="{BLUE}" stroke-width="3"/>' for r in (50, 90)) + T(600, 540, 'the leaf only bobs', 's'))
+put(U4, 'expl.1', title('Crests and troughs on a rope') + rect(40, 250, 24, 200, '#8c5a2b', 4) + wv(64, 760, 350, 70, 280, 0) + pk(64, 280, 0, 350, 70, 'crest', 760, RED) + pk(64, 280, 0, 350, 70, 'trough', 760, GREEN) + T(140, 262, 'crest', 's') + T(344, 470, 'trough', 's') + thin(64, 350, 760, 350, GREY, 2) + thin(204, 200, 204, 270, INK, 2) + thin(484, 200, 484, 270, INK, 2)
+    + rect(204, 175, 280, 24, '#f6c744', 3) + ''.join(thin(204 + k * 28, 175, 204 + k * 28, 190 + (k % 2) * 4, INK, 2) for k in range(11)) + T(344, 155, 'wavelength', 't'))
+put(U4, 'expl.2', title('Wave height and wave count') + wv(40, 500, 170, 28, 120, 0, GREEN) + T(270, 105, 'small amplitude', 's') + wv(40, 500, 400, 80, 120, 0) + T(270, 300, 'big amplitude', 's') + rect(540, 100, 14, 360, '#8c5a2b', 2) + circ(547, 90, 10, RED) + clock(670, 230, 70, .25) + T(670, 330, 'count the waves', 's') + T(670, 358, 'passing in a second', 's'))
+put(U4, 'expl.3', title('Adding two waves in a tank') + rect(160, 90, 480, 230, '#7cc4ee', 20) + ''.join(f'<circle cx="{x}" cy="205" r="{r}" fill="none" stroke="#fff" stroke-width="3"/>' for x in (290,) for r in (20, 45, 70, 95)) + ''.join(f'<circle cx="{x}" cy="205" r="{r}" fill="none" stroke="#fff6e0" stroke-width="3" stroke-dasharray="6 5"/>' for x in (510,) for r in (20, 45, 70, 95)) + T(400, 345, 'two sets of rings cross', 's')
+    + rect(80, 410, 70, 90, GREEN, 3) + rect(80, 355, 70, 55, 'none', 3).replace('fill="none"', 'fill="#f6c744"') + T(115, 460, '3 cm', 's') + T(260, 395, '+ 2 cm', 's') + T(260, 430, '= 5 cm', 't') + T(115, 540, 'crest + crest', 's')
+    + rect(480, 410, 70, 60, GREEN, 3) + rect(480, 470, 70, 60, '#e8593b', 3) + T(515, 450, 'crest', 's') + T(515, 505, 'trough', 's') + T(660, 440, '= flat line', 't') + thin(560, 470, 760, 470, INK, 4) + T(600, 575, 'crest + trough', 's'))
+put(U4, 'expl.5', title('Beats: loud patches and flat patches')
+    + ''.join(rect(50 + k * 180, 178, 80, 72, BLUE, 3) + T(90 + k * 180, 225, '4', 't') + T(180 + k * 180, 240, '0', 't') for k in range(4)) + thin(40, 250, 760, 250, INK, 4) + dashed([(40, 214), (760, 214)], RED, 3) + T(400, 150, 'dotted line: average = 2', 's')
+    + ''.join(wv(50 + k * 180, 130 + k * 180, 420, 70, 40, 0) + thin(130 + k * 180, 420, 230 + k * 180, 420, BLUE, 6) for k in range(4)) + T(400, 540, 'tall wave: bar of 4. flat: bar of 0.', 's') + T(400, 570, 'the ear hears the average: loud, soft, loud', 's'))
+put(U4, 'expl.7', title('Inside a noise-cancelling headphone') + '<path class="o" d="M60,150 Q60,80 160,80 L300,80 Q400,80 400,150 L400,420 Q400,490 300,490 L160,490 Q60,490 60,420Z" fill="#e8593b"/>' + rect(90, 120, 280, 330, '#f6e3d0', 24) + circ(60, 250, 16, '#2a2f45') + T(60, 215, 'mic', 's') + rect(120, 150, 90, 70, '#2a2f45', 8) + T(165, 250, 'chip', 's') + f'<path class="o" d="M230,300 L300,340 L300,420 L230,460Z" fill="{STEEL}"/>' + rect(300, 320, 40, 120, '#6b6b78', 6) + T(270, 520, 'speaker', 's')
+    + T(600, 120, 'noise', 's') + wv(460, 740, 160, 28, 56, 0, RED, 5) + T(600, 250, 'copy', 's') + wv(460, 740, 290, 28, 56, math.pi, BLUE, 5) + T(600, 380, 'sum: nearly flat', 's') + thin(460, 430, 740, 430, GREEN, 6))
+put(U4, 'expl.8', title('Long waves need a bigger quiet zone') + circ(210, 290, 170, 'none').replace('class="o"', '').replace('fill="none"', 'fill="#4aa3df" fill-opacity=".25" stroke="#4aa3df" stroke-width="4" stroke-dasharray="9 7"') + ear(210, 290, 1.0) + T(210, 505, '100 hertz', 't') + T(210, 540, 'quiet zone 34 cm', 's')
+    + ear(600, 290, 1.0) + circ(600, 290, 9, '#4aa3df') + T(600, 505, '3,400 hertz', 't') + T(600, 540, 'quiet zone 1 cm', 's') + thin(405, 110, 405, 560, INK, 2))
+put(U4, 'expl.9', title('A rogue wave builds') + water(0, 380, 800, 220, .5) + wl([(x, 400 + 16 * math.sin(x / 30) - 140 * math.exp(-((x - 500) / 50) ** 2)) for x in range(20, 781, 4)], BLUE, 7) + boat(190, 385, .9) + T(500, 205, 'twice as tall', 's') + barrow(500, 215, 500, 250, GREEN, 8)
+    + circ(660, 165, 90, '#fff') + ''.join(wv(590, 730, 165, a, 46, 0, c, 4) for a, c in ((24, '#9b59b6'), (18, GREEN), (14, ORG))) + T(660, 285, 'small waves line up', 's'))
+def tube_open(x, y, w, n):
+    b = rect(x, y - 36, w, 72, '#fff', 14)
+    for sgn in (-1, 1): b += wl([(x + i, y + sgn * 30 * abs(math.cos(n * math.pi * i / w))) for i in range(0, int(w) + 1, 3)], BLUE, 4)
+    return b
+def tube_closed(x, y, w, m):
+    b = rect(x, y - 36, w, 72, '#fff', 14) + rect(x - 6, y - 36, 12, 72, '#6b6b78', 3)
+    for sgn in (-1, 1): b += wl([(x + i, y + sgn * 30 * abs(math.sin(m * math.pi / 2 * i / w))) for i in range(0, int(w) + 1, 3)], BLUE, 4)
+    return b
+put(U4, 'expl.12', title('Standing waves in two kinds of tube') + T(210, 120, 'open tube', 't') + T(590, 120, 'closed at one end', 't')
+    + ''.join(tube_open(60, 200 + 130 * (n - 1), 300, n) + T(40, 208 + 130 * (n - 1), str(n), 't', 'end') for n in (1, 2, 3))
+    + ''.join(tube_closed(440, 200 + 130 * k, 300, m) + T(420, 208 + 130 * k, str(m), 't', 'end') for k, m in enumerate((1, 3, 5))) + thin(400, 95, 400, 560, INK, 2))
+def speaker(x, y): return rect(x, y, 100, 130, '#4a4f66', 12) + circ(x + 50, y + 80, 34, '#9aa0ab') + circ(x + 50, y + 80, 12, '#2a2f45') + circ(x + 50, y + 30, 12, '#9aa0ab')
+def bars(x0, y0, items, w=36, gap=16, mx=130):
+    b = thin(x0 - 10, y0, x0 + len(items) * (w + gap), y0, INK, 3)
+    for k, (h, c, lab) in enumerate(items):
+        b += rect(x0 + k * (w + gap), y0 - h, w, h, c, 3)
+        if lab: b += T(x0 + k * (w + gap) + w / 2, y0 + 26, lab, 's')
+    return b
+put(U4, 'expl.15', title('The ear fills in a missing low note') + speaker(40, 110) + T(90, 100, '1,000', 's') + speaker(40, 300) + T(90, 290, '1,200', 's') + wv(160, 290, 175, 16, 36, 0, BLUE, 4) + wv(160, 290, 365, 16, 36, 0, RED, 4) + mic(340, 270, 1.1)
+    + rect(470, 90, 250, 190, '#2a2f45', 12) + bars(500, 250, ((110, BLUE, ''), (110, RED, ''))) + T(595, 310, 'microphone: two bars', 's').replace('595', '595')
+    + circ(500, 470, 82, '#fff') + circ(570, 400, 12, '#fff') + circ(600, 380, 8, '#fff') + rect(485, 440, 30, 70, 'none', 3).replace('fill="none"', 'fill="none" stroke-dasharray="7 6"') + T(500, 535, '200?', 's') + ear(690, 440, .6) + T(660, 565, 'listener hears 200', 's'))
+put(U4, 'expl.16', title('Waves 1, 3, 5 add up to a square wave') + ''.join(wl([(40 + i, y - a * math.sin(2 * math.pi * i / wlen)) for i in range(0, 721, 3)], c, 5) + T(24, y + 8, str(n), 't', 'end') for n, y, a, wlen, c in ((1, 110, 40, 180, BLUE), (3, 215, 14, 60, GREEN), (5, 305, 8, 36, ORG)))
+    + T(400, 160, '+', 't') + T(400, 260, '+', 't') + thin(40, 365, 760, 365, GREY, 2) + wl([(40 + i, 480 - 62 * (math.sin(2 * math.pi * i / 180) + math.sin(6 * math.pi * i / 180) / 3 + math.sin(10 * math.pi * i / 180) / 5)) for i in range(0, 721, 2)], RED, 7) + T(400, 575, 'sum: nearly square', 's'))
+put(U4, 'expl.17', title('Three voices, three spectra') + T(180, 100, 'flute', 't') + bars(100, 330, ((220, BLUE, ''),), 40) + T(130, 360, 'one tall bar', 's') + T(540, 100, 'veena', 't') + bars(420, 330, ((200, RED, ''), (160, ORG, ''), (120, YEL, ''), (95, GREEN, ''), (70, BLUE, ''), (50, '#9b59b6', '')), 26, 12) + T(540, 360, 'a row of bars', 's')
+    + rect(80, 410, 640, 150, '#1f2440', 8) + ''.join(thin(110 + k * 20, 540 - k * 14, 640 + k * 5, 440 - k * 6 + 30 * 0, '#ffd84a', 4) for k in range(0)) + ''.join(wl([(110 + i, y0 - i * s0) for i in range(0, 420, 10)], c, 4) for y0, s0, c in ((548, .32, '#ffd84a'), (528, .24, '#fff3b8'), (508, .17, '#ffd84a'), (488, .1, '#fff3b8'))) + T(400, 400, 'koel: bright lines that climb', 's'))
+put(U4, 'expl.18', title('The cochlea uncoiled') + '<path class="o" d="M80,290 L720,230 L720,370 L80,310Z" fill="#f4b6c6"/>' + '<path class="o" d="M130,293 Q150,255 170,290Z" fill="#e8593b"/>' + T(150, 340, 'high note', 's') + '<path class="o" d="M590,276 Q640,200 690,270Z" fill="#e8593b"/>' + T(640, 410, 'low note', 's') + T(110, 230, 'narrow end', 's') + T(690, 190, 'wide end', 's') + T(400, 520, 'each pitch makes a bump at its own place', 's'))
+put(U4, 'expl.20', title('A long wave gives a sharp pitch') + wv(40, 460, 170, 55, 55, 0) + thin(40, 170, 460, 170, GREY, 2) + thin(540, 250, 740, 250, INK, 3) + rect(634, 90, 12, 160, BLUE, 2) + T(640, 290, 'sharp pitch', 's')
+    + wv(190, 300, 440, 45, 55, 0, GREEN) + thin(40, 440, 460, 440, GREY, 2) + thin(540, 530, 740, 530, INK, 3) + wl([(550 + i, 530 - 100 * math.exp(-((i - 100) / 55) ** 2)) for i in range(0, 201, 4)], GREEN, 6) + T(640, 570, 'blurred pitch', 's') + T(250, 520, 'tiny burst', 's') + T(250, 270, 'long steady wave', 's'))
+put(U4, 'story.2', title('How headphones cancel noise') + headphone(230, 280, 1.0) + sc(mic(0, 0, 1), 85, 430, .5) + T(85, 500, 'tiny mic', 's') + T(560, 110, 'noise', 's') + wv(420, 740, 150, 28, 60, 0, RED, 5) + T(560, 250, 'copy', 's') + wv(420, 740, 290, 28, 60, math.pi, BLUE, 5) + T(560, 400, 'sum: nearly flat', 's') + thin(420, 440, 740, 440, GREEN, 6))
+put(U4, 'story.3', title('A hum on the phone screen') + rect(240, 80, 320, 480, '#2a2f45', 40) + rect(262, 130, 276, 380, '#1f2440', 10) + ''.join(wl([(272 + i, 480 - k * 55 - 3 * math.sin(i / 20 + k)) for i in range(0, 256, 8)], '#ffd84a' if k % 2 == 0 else '#fff3b8', 4) for k in range(7)) + T(150, 260, 'many thin', 's') + T(150, 288, 'bright lines', 's') + T(650, 330, 'time ->', 's') + T(650, 160, 'pitch up', 's'))
+
+if __name__ == '__main__':
+    os.makedirs(sys.argv[1], exist_ok=True)
+    for k, v in out.items(): open(os.path.join(sys.argv[1], k + '.svg'), 'w').write(v)
