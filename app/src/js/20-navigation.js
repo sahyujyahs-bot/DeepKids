@@ -448,7 +448,7 @@ function renderMain() {
     `<div style="min-width:0"><b>${ob ? "Hello!" : pname() ? "Hi, " + esc(pname()) : "Hi there!"}</b><span>${ob ? "Let's set up your year" : (S.child ? esc(S.child) + "'s learning · " : "") + (S.board === "none" ? "DeepKids Plus" : S.board === "combined" ? "Combined boards" : BOARDS[S.board])}</span></div>`;
   nav.innerHTML = NAV.map(
     ([k, n]) =>
-      `<button data-tab="${k}" ${tab === k ? 'aria-current="page"' : ""}>${icon(k)}<span>${n}</span></button>`,
+      `<button data-tab="${k}" ${tab === k && !isPage() ? 'aria-current="page"' : ""}>${icon(k)}<span>${n}</span></button>`,
   ).join("");
   const sx = [...m.querySelectorAll(".hs")].map((x) => x.scrollLeft);
   const banner =

@@ -949,6 +949,16 @@ function strmOngoing(date) {
       }))
   );
 }
+// a few things to make that take days, not started yet, nearest the child's level, a different few each day
+function strmIdeas(n) {
+  const lv = Math.min(5, Math.max(1, S.levels?.sci || 1)),
+    L = strmItems()
+      .filter((B) => B.days && !trackSt()["make:" + B.id] && !triedOut("make:" + B.id))
+      .sort((a, b) => Math.abs(a.level - lv) - Math.abs(b.level - lv));
+  const pool = L.slice(0, 12),
+    at = uwSeed(dayNo) % Math.max(1, pool.length);
+  return [...pool.slice(at), ...pool.slice(0, at)].slice(0, n);
+}
 const strmTrackCard = (B) =>
   B.days
     ? `<div class="card"><span class="eyebrow">Takes ${B.days} days</span><p class="sm">Get a short check-in on Today each day, saying what to look at or write down.</p><button class="btn sm ${trackSt()["make:" + B.id] ? "soft" : "accent"}" data-act="strmtrack" data-id="${esc(B.id)}">${trackSt()["make:" + B.id] ? "Stop the check-ins" : "Get a check-in each day"}</button></div>`

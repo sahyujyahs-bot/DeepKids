@@ -13525,6 +13525,16 @@ function strmOngoing(date) {
       }))
   );
 }
+// a few things to make that take days, not started yet, nearest the child's level, a different few each day
+function strmIdeas(n) {
+  const lv = Math.min(5, Math.max(1, S.levels?.sci || 1)),
+    L = strmItems()
+      .filter((B) => B.days && !trackSt()["make:" + B.id] && !triedOut("make:" + B.id))
+      .sort((a, b) => Math.abs(a.level - lv) - Math.abs(b.level - lv));
+  const pool = L.slice(0, 12),
+    at = uwSeed(dayNo) % Math.max(1, pool.length);
+  return [...pool.slice(at), ...pool.slice(0, at)].slice(0, n);
+}
 const strmTrackCard = (B) =>
   B.days
     ? `<div class="card"><span class="eyebrow">Takes ${B.days} days</span><p class="sm">Get a short check-in on Today each day, saying what to look at or write down.</p><button class="btn sm ${trackSt()["make:" + B.id] ? "soft" : "accent"}" data-act="strmtrack" data-id="${esc(B.id)}">${trackSt()["make:" + B.id] ? "Stop the check-ins" : "Get a check-in each day"}</button></div>`
@@ -14600,18 +14610,23 @@ function moreView() {
   const oc = openCount(),
     row = (act, ic, label, sub, extra = "") =>
       `<button class="menurow" data-act="${act}" ${extra}><span class="mqi">${icon(ic)}</span><span><b>${label}</b><br><span class="xs muted">${sub}</span></span>${icon("next")}</button>`;
-  let h = `${row("quizgo", "spark", "Quick quiz", "A few questions on what was learned")}${row("uploads", "plus", "Add photos", "Work samples and things made")}${row("lifeadd", "plus", "Something they did", "A class, cooking, a question")}${row("gotab", "prep", "Unfinished", oc ? oc + " open" : "All caught up", 'data-tab="week" data-seg="finish"')}${row("gotab", "play", "Up next", "Next chapters", 'data-tab="week" data-seg="next"')}<button class="menurow" data-act="learn">${youBlob("", "calm", 'width="40" height="40"')}<span><b>For you</b><br><span class="xs muted">${li ? li + " guides and readings for today and tomorrow" : "Guides for teaching each topic"}</span></span>${icon("next")}</button>`;
+  let h = `${row("quizgo", "spark", "Quick quiz", "A few questions on what was learned")}${row("uploads", "plus", "Add photos", "Work samples and things made")}${row("lifeadd", "plus", "Something they did", "A class, cooking, a question")}${row("gotab", "prep", "Unfinished", oc ? oc + " open" : "All caught up", 'data-tab="week" data-seg="finish"')}${row("gotab", "play", "Up next", "Next chapters", 'data-tab="week" data-seg="next"')}<button class="menurow" data-act="learn">${youBlob("", "calm", 'width="40" height="40"')}<span><b>Parent prep</b><br><span class="xs muted">${li ? li + " things to read or have ready, today and tomorrow" : "What to read and have ready for today and tomorrow"}</span></span>${icon("next")}</button>`;
   h += `<button class="menurow" data-act="games">${blob("var(--gum)", 21, "wow", "", 'width="40" height="40"')}<span><b>Jokes and games</b><br><span class="xs muted">Word of the Day, True or False, Odd One Out</span></span>${icon("next")}</button>`;
   h += jokeCards(dayJokes());
   h += moreJG();
+  const strm = strmOngoing(today);
   h += `<section class="card"><b class="h5">🌱 Daily check-ins</b><p class="xs muted">For experiments that take days, like seeds sprouting or crystals growing. Tick once a day and DeepKids counts the days.</p>${
-    open
-      .map((e) => {
+    [
+      ...strm.map(
+        (e) =>
+          `<div class="expi ${e.checks.includes(today) ? "done" : ""}" style="box-shadow:none;padding:6px 0"><span class="daybadge"><span><small>DAY</small>${e.day}</span></span><span style="min-width:0"><b class="h4">${esc(e.name)}</b><br><span class="xs muted">${esc(e.look)}</span></span><button class="ck" data-act="check" data-key="${esc(e.key)}" aria-label="Checked today: ${esc(e.name)}">${icon("check")}</button></div>`,
+      ),
+      ...open.map((e) => {
         const day = Math.round((parse(today) - parse(e.start)) / 864e5) + 1,
           c = e.checks.includes(today);
         return `<div class="expi ${c ? "done" : ""}" style="box-shadow:none;padding:6px 0"><span class="daybadge"><span><small>DAY</small>${day}</span></span><span style="min-width:0"><b class="h4">${esc(e.title)}</b><br><span class="xs muted"><button class="link xs" data-act="close" data-e="${e.id}">finish</button></span></span><button class="ck" data-act="check" data-e="${e.id}" aria-label="Checked today: ${esc(e.title)}">${icon("check")}</button></div>`;
-      })
-      .join("") || `<p class="sm"><b>Nothing running yet. Try one of these:</b></p>${ideasHtml()}`
+      }),
+    ].join("") || `<p class="sm"><b>Nothing running yet. Try one of these:</b></p>${ideasHtml()}`
   }<div class="row nowrap"><input class="inp" id="newExp" placeholder="Add your own" maxlength="80"><button class="btn sm" data-act="addexp">Add</button></div></section>`;
   h += `<button class="btn soft sm self-start" data-act="free">We explored something else</button>`;
   return h;
@@ -16645,6 +16660,13 @@ function trackIdeas(n) {
   return out;
 }
 function ideasHtml() {
+  if (!onBoardTrack())
+    return strmIdeas(3)
+      .map(
+        (B) =>
+          `<div class="trow"><span class="tic">🌱</span><div style="min-width:0;flex:1"><b>${esc(B.name)}</b><br><span class="xs muted">Streams › ${esc(strmOf(B).name)} · ${B.days} days</span></div><button class="btn sm line" data-act="strmtrack" data-id="${esc(B.id)}">Start</button></div>`,
+      )
+      .join("");
   return trackIdeas(3)
     .map(
       ({ u, e }) =>
@@ -20228,15 +20250,16 @@ function jPart(p) {
   }
   return h;
 }
+// what to read and gather for the lessons planned today and tomorrow, whatever the track (a chapter's guide, a unit's materials)
 function learnItems() {
   const out = [],
     seen = new Set(),
     seenT = new Set();
   [today, tomorrow()].forEach((d) =>
     lessonsOn(d).forEach((l) => {
-      if (l.done || !l.n) return;
-      prepFor(l.u, l.n, l.tot)
-        .filter((p) => LEARNK.has(p.kind))
+      if (l.done) return;
+      prepFor(l.u, l.n || 1, l.tot)
+        .filter((p) => p.kind !== "guide")
         .forEach((p) => {
           const tk = l.u.k + "|" + p.task;
           if (!seen.has(p.id) && !seenT.has(tk)) {
@@ -20249,33 +20272,33 @@ function learnItems() {
   );
   return out;
 }
+// the Parent prep page: for today and for tomorrow, each planned lesson with what to know and what to have ready
 function learnView() {
-  setSheetTitle("For you");
-  const its = learnItems(),
-    groups = [];
-  its.forEach((p) => {
-    let g = groups.find((g) => g.u.k === p.u.k);
-    if (!g) groups.push((g = { u: p.u, s: p.s, items: [] }));
-    g.items.push(p);
-  });
-  const help = (S.parent?.help || []).filter((s) => S.subjects.includes(s));
-  return `<section class="card r-you tint"><h2 class="fs6">Your learning</h2><p class="sm muted">Guides and reading to help you teach today and tomorrow. Nothing here is required.</p></section>
-   ${
-     groups
-       .map((g) => {
-         const guide = g.u.c?.x?.guide || (g.u.board !== "gen" ? DATA.prepgen.guide[g.u.subj] : summaryOf(g.u));
-         return `<section class="card ${subjClass(g.s)}"><div class="row" style="gap:8px">${sblob(g.s, "happy", "", 'width="32" height="32"')}<b class="h5">${esc(g.u.title)}</b></div>${guide ? `<p class="sm">${esc(guide)}</p>` : ""}${g.items
-           .filter((p) => p.kind !== "guide")
-           .map(
-             (p) =>
-               `<div class="taskrow ${S.prep[p.id] ? "done" : ""}"><button class="ckb" data-act="prep" data-id="${p.id}" aria-label="Done: ${esc(p.task)}">${icon("check")}</button><div><b style="font-weight:800">${esc(p.task)}</b><p class="xs muted">From: ${esc(p.where)}</p></div></div>`,
-           )
-           .join(
-             "",
-           )}<button class="btn soft sm self-start" data-act="chapter" data-k="${g.u.k}">Open the topic</button></section>`;
-       })
-       .join("") || `<p class="note">Nothing to read for today or tomorrow.</p>`
-   }
+  setSheetTitle("Parent prep");
+  if (S.unschool) return uwPrepView();
+  const help = (S.parent?.help || []).filter((s) => S.subjects.includes(s)),
+    day = (d, name) => {
+      const L = lessonsOn(d).filter((l) => !l.done),
+        items = learnItems().filter((p) => p.date === d);
+      return `<section class="sec"><div class="sech"><h3 class="fs5">${name}</h3><span class="xs muted">${shortDate(d)}</span></div>${
+        L.map((l) => {
+          const guide =
+              l.u.c?.x?.guide ||
+              (l.u.board !== "gen" && l.u.board !== "unit" ? DATA.prepgen.guide[l.u.subj] : summaryOf(l.u)),
+            mine = items.filter((p) => p.u.k === l.u.k);
+          return `<section class="card ${subjClass(l.s)}"><div class="row" style="gap:8px">${sblob(l.s, "happy", "", 'width="32" height="32"')}<b class="h5">${esc(l.u.title)}</b></div>${guide ? `<p class="sm">${esc(guide)}</p>` : ""}${mine
+            .map(
+              (p) =>
+                `<div class="taskrow ${S.prep[p.id] ? "done" : ""}"><button class="ckb" data-act="prep" data-id="${p.id}" aria-label="Done: ${esc(p.task)}">${icon("check")}</button><div><b style="font-weight:800">${esc(p.task)}</b><p class="xs muted">${esc(p.where)}</p></div></div>`,
+            )
+            .join(
+              "",
+            )}<button class="btn soft sm self-start" data-act="chapter" data-k="${l.u.k}">Open the topic</button></section>`;
+        }).join("") || `<p class="note">No lessons planned.</p>`
+      }</section>`;
+    };
+  return `<section class="card r-you tint"><h2 class="fs6">Parent prep</h2><p class="sm muted">What to read and have ready for the lessons in your plan, today and tomorrow. Nothing here is required.</p></section>
+   ${day(today, "Today")}${day(tomorrow(), "Tomorrow")}
    ${help.length ? `<section class="card"><span class="eyebrow">Subjects you asked for help with</span>${help.map((s) => `<p class="sm"><b>${SUBJ[s]}:</b> ${esc(DATA.prepgen.guide[s])}</p>`).join("")}</section>` : ""}`;
 }
 function photoBtn(k, label) {
@@ -23591,7 +23614,7 @@ function renderMain() {
     `<div style="min-width:0"><b>${ob ? "Hello!" : pname() ? "Hi, " + esc(pname()) : "Hi there!"}</b><span>${ob ? "Let's set up your year" : (S.child ? esc(S.child) + "'s learning · " : "") + (S.board === "none" ? "DeepKids Plus" : S.board === "combined" ? "Combined boards" : BOARDS[S.board])}</span></div>`;
   nav.innerHTML = NAV.map(
     ([k, n]) =>
-      `<button data-tab="${k}" ${tab === k ? 'aria-current="page"' : ""}>${icon(k)}<span>${n}</span></button>`,
+      `<button data-tab="${k}" ${tab === k && !isPage() ? 'aria-current="page"' : ""}>${icon(k)}<span>${n}</span></button>`,
   ).join("");
   const sx = [...m.querySelectorAll(".hs")].map((x) => x.scrollLeft);
   const banner =
@@ -23963,10 +23986,12 @@ const pick = document.getElementById("pick");
 function openPicker() {
   document.getElementById("pickList").replaceChildren(
     htmlToEl(
+      // what could have been explored: the chapters of the family's boards, or on the DeepKids and Unschooling tracks the DeepKids topics
       everyUnit()
+        .filter((u) => (onBoardTrack() ? u.board !== "combined" : u.board === "combined"))
         .map(
           (u) =>
-            `<button class="unit ${subjClass(u.subj)}" style="grid-template-columns:44px 1fr" data-k="${u.k}"><span class="no">${/^\d+$/.test(u.n) ? u.n : esc(u.n)}</span><span><b>${esc(u.title)}</b><br><span class="xs muted">${SUBJ[u.subj]} · Level ${u.level}</span></span></button>`,
+            `<button class="unit ${subjClass(u.subj)}" style="grid-template-columns:44px 1fr" data-k="${u.k}"><span class="no">${/^\d+$/.test(u.n) ? u.n : esc(SUBJ[u.subj][0])}</span><span><b>${esc(u.title)}</b><br><span class="xs muted">${SUBJ[u.subj]} · Level ${u.level}</span></span></button>`,
         )
         .join(""),
     ),

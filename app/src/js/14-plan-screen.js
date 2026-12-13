@@ -1010,6 +1010,13 @@ function trackIdeas(n) {
   return out;
 }
 function ideasHtml() {
+  if (!onBoardTrack())
+    return strmIdeas(3)
+      .map(
+        (B) =>
+          `<div class="trow"><span class="tic">🌱</span><div style="min-width:0;flex:1"><b>${esc(B.name)}</b><br><span class="xs muted">Streams › ${esc(strmOf(B).name)} · ${B.days} days</span></div><button class="btn sm line" data-act="strmtrack" data-id="${esc(B.id)}">Start</button></div>`,
+      )
+      .join("");
   return trackIdeas(3)
     .map(
       ({ u, e }) =>

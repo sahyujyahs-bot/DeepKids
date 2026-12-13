@@ -162,10 +162,12 @@ const pick = document.getElementById("pick");
 function openPicker() {
   document.getElementById("pickList").replaceChildren(
     htmlToEl(
+      // what could have been explored: the chapters of the family's boards, or on the DeepKids and Unschooling tracks the DeepKids topics
       everyUnit()
+        .filter((u) => (onBoardTrack() ? u.board !== "combined" : u.board === "combined"))
         .map(
           (u) =>
-            `<button class="unit ${subjClass(u.subj)}" style="grid-template-columns:44px 1fr" data-k="${u.k}"><span class="no">${/^\d+$/.test(u.n) ? u.n : esc(u.n)}</span><span><b>${esc(u.title)}</b><br><span class="xs muted">${SUBJ[u.subj]} · Level ${u.level}</span></span></button>`,
+            `<button class="unit ${subjClass(u.subj)}" style="grid-template-columns:44px 1fr" data-k="${u.k}"><span class="no">${/^\d+$/.test(u.n) ? u.n : esc(SUBJ[u.subj][0])}</span><span><b>${esc(u.title)}</b><br><span class="xs muted">${SUBJ[u.subj]} · Level ${u.level}</span></span></button>`,
         )
         .join(""),
     ),

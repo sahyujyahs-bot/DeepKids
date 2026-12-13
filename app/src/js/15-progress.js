@@ -1712,15 +1712,16 @@ function jPart(p) {
   }
   return h;
 }
+// what to read and gather for the lessons planned today and tomorrow, whatever the track (a chapter's guide, a unit's materials)
 function learnItems() {
   const out = [],
     seen = new Set(),
     seenT = new Set();
   [today, tomorrow()].forEach((d) =>
     lessonsOn(d).forEach((l) => {
-      if (l.done || !l.n) return;
-      prepFor(l.u, l.n, l.tot)
-        .filter((p) => LEARNK.has(p.kind))
+      if (l.done) return;
+      prepFor(l.u, l.n || 1, l.tot)
+        .filter((p) => p.kind !== "guide")
         .forEach((p) => {
           const tk = l.u.k + "|" + p.task;
           if (!seen.has(p.id) && !seenT.has(tk)) {
@@ -1733,33 +1734,33 @@ function learnItems() {
   );
   return out;
 }
+// the Parent prep page: for today and for tomorrow, each planned lesson with what to know and what to have ready
 function learnView() {
-  setSheetTitle("For you");
-  const its = learnItems(),
-    groups = [];
-  its.forEach((p) => {
-    let g = groups.find((g) => g.u.k === p.u.k);
-    if (!g) groups.push((g = { u: p.u, s: p.s, items: [] }));
-    g.items.push(p);
-  });
-  const help = (S.parent?.help || []).filter((s) => S.subjects.includes(s));
-  return `<section class="card r-you tint"><h2 class="fs6">Your learning</h2><p class="sm muted">Guides and reading to help you teach today and tomorrow. Nothing here is required.</p></section>
-   ${
-     groups
-       .map((g) => {
-         const guide = g.u.c?.x?.guide || (g.u.board !== "gen" ? DATA.prepgen.guide[g.u.subj] : summaryOf(g.u));
-         return `<section class="card ${subjClass(g.s)}"><div class="row" style="gap:8px">${sblob(g.s, "happy", "", 'width="32" height="32"')}<b class="h5">${esc(g.u.title)}</b></div>${guide ? `<p class="sm">${esc(guide)}</p>` : ""}${g.items
-           .filter((p) => p.kind !== "guide")
-           .map(
-             (p) =>
-               `<div class="taskrow ${S.prep[p.id] ? "done" : ""}"><button class="ckb" data-act="prep" data-id="${p.id}" aria-label="Done: ${esc(p.task)}">${icon("check")}</button><div><b style="font-weight:800">${esc(p.task)}</b><p class="xs muted">From: ${esc(p.where)}</p></div></div>`,
-           )
-           .join(
-             "",
-           )}<button class="btn soft sm self-start" data-act="chapter" data-k="${g.u.k}">Open the topic</button></section>`;
-       })
-       .join("") || `<p class="note">Nothing to read for today or tomorrow.</p>`
-   }
+  setSheetTitle("Parent prep");
+  if (S.unschool) return uwPrepView();
+  const help = (S.parent?.help || []).filter((s) => S.subjects.includes(s)),
+    day = (d, name) => {
+      const L = lessonsOn(d).filter((l) => !l.done),
+        items = learnItems().filter((p) => p.date === d);
+      return `<section class="sec"><div class="sech"><h3 class="fs5">${name}</h3><span class="xs muted">${shortDate(d)}</span></div>${
+        L.map((l) => {
+          const guide =
+              l.u.c?.x?.guide ||
+              (l.u.board !== "gen" && l.u.board !== "unit" ? DATA.prepgen.guide[l.u.subj] : summaryOf(l.u)),
+            mine = items.filter((p) => p.u.k === l.u.k);
+          return `<section class="card ${subjClass(l.s)}"><div class="row" style="gap:8px">${sblob(l.s, "happy", "", 'width="32" height="32"')}<b class="h5">${esc(l.u.title)}</b></div>${guide ? `<p class="sm">${esc(guide)}</p>` : ""}${mine
+            .map(
+              (p) =>
+                `<div class="taskrow ${S.prep[p.id] ? "done" : ""}"><button class="ckb" data-act="prep" data-id="${p.id}" aria-label="Done: ${esc(p.task)}">${icon("check")}</button><div><b style="font-weight:800">${esc(p.task)}</b><p class="xs muted">${esc(p.where)}</p></div></div>`,
+            )
+            .join(
+              "",
+            )}<button class="btn soft sm self-start" data-act="chapter" data-k="${l.u.k}">Open the topic</button></section>`;
+        }).join("") || `<p class="note">No lessons planned.</p>`
+      }</section>`;
+    };
+  return `<section class="card r-you tint"><h2 class="fs6">Parent prep</h2><p class="sm muted">What to read and have ready for the lessons in your plan, today and tomorrow. Nothing here is required.</p></section>
+   ${day(today, "Today")}${day(tomorrow(), "Tomorrow")}
    ${help.length ? `<section class="card"><span class="eyebrow">Subjects you asked for help with</span>${help.map((s) => `<p class="sm"><b>${SUBJ[s]}:</b> ${esc(DATA.prepgen.guide[s])}</p>`).join("")}</section>` : ""}`;
 }
 function photoBtn(k, label) {
