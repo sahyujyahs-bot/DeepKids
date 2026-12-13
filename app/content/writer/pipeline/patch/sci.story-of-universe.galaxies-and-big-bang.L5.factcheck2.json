@@ -1,0 +1,28 @@
+{
+ "unit": "sci.story-of-universe.galaxies-and-big-bang.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.9.examples.1",
+   "value": "A new observatory in Chile, named after Vera Rubin, showed its first pictures in 2025 and is beginning a ten-year survey of the whole southern sky."
+  },
+  {
+   "op": "set",
+   "path": "terms.0.example",
+   "value": "Our home galaxy, the Milky Way, holds somewhere between 10,000 crore and 40,000 crore stars."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Zhuangzi chapter 17 and the Nyaya Sutra paraphrases: a reader of those texts should confirm they are fair",
+    "The first step of the ladder numbers: the thumb ratio of about 30 depends on the child's arm and thumb, so a home trial is needed"
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (13 Dec 2026): 8 confirmed, 0 corrected, 2 softened, 2 left."
+  }
+ ]
+}

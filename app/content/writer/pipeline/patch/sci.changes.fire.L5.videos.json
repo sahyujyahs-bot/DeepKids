@@ -1,0 +1,5 @@
+{"unit": "sci.changes.fire.L5", "ops": [
+{"op":"set","path":"videos.0","value":{"title":"Is fire a solid, a liquid, or a gas?","channel":"TED-Ed","mins":5,"youtube":"YV8TT9LRBrY","why":"To see that a flame is not a solid, a liquid or a gas, but a pattern of hot, moving gas that keeps its shape."}},
+{"op":"set","path":"videos.1","value":{"title":"Antoine Lavoisier and the Origin of Modern Chemistry","channel":"AMS OpenMind","mins":3,"youtube":"55yJPs-_R1w","why":"To hear how Lavoisier weighed burning and showed that matter is kept, which ended the old idea of phlogiston."}},
+{"op":"set","path":"videos.2","value":{"title":"What Is Cultural Burning? - Behind the News","channel":"Behind the News","mins":5,"youtube":"qHJCxa4ipjw","why":"To see how Aboriginal Australians plan small, cool burns to care for the land and stop larger fires."}}
+]}

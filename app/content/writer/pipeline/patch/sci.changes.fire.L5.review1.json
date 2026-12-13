@@ -1,0 +1,301 @@
+{
+ "unit": "sci.changes.fire.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "activities.2.flow.0.do",
+   "value": "Write the two theories at the top. Phlogiston: anything that burns is rich in a substance called phlogiston, and burning is phlogiston leaving. Oxygen: burning is a fuel joining with a part of the air, called oxygen. Write the eight facts down the side: charcoal burns away to almost nothing, a flame goes out in a closed jar, tin heated in air turns to a powder that weighs more than the tin, the air in a shut, crowded room turns stuffy, wood leaves ash that weighs less than the wood, heating a metal ore with charcoal gives the metal, a very light gas burns, and a closed jar of air is used up when something burns in it."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.0.hint",
+   "value": "Try to name a feature of each one that would be the same tomorrow, and something that would not."
+  },
+  {
+   "op": "set",
+   "path": "challenging.3.for",
+   "value": "Phlogiston explained some things, such as why metals share so many features, that the oxygen theory could not explain at first. Keeping both ideas alive might have led to some discoveries sooner."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "Lavoisier did not read English, and the main defences of phlogiston were in English. His wife, Marie-Anne Paulze Lavoisier, learned the language and translated them. To her translation of Richard Kirwan's 'Essay on Phlogiston' she added notes pointing out where the argument failed. She kept the laboratory's records, and she drew and engraved the plates of apparatus in Lavoisier's great textbook of 1789. After he was executed in 1794, during the French Revolution, she gathered his last papers and published them. In Dijon, Claudine Picardet translated Scheele's work into French. In 1794 Elizabeth Fulhame published 'An Essay on Combustion' in London. From her own experiments she argued that water takes part in many reactions and comes out unchanged."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.definition",
+   "value": "Fire on Earth needs fuel and free oxygen. Plants make nearly all the fuel, and photosynthesising beings made the oxygen. The oldest known charcoal is about 43 crore years old."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "For most of the Earth's history there was no fire. The early air had almost no free oxygen. Tiny living beings called cyanobacteria began to release oxygen as they made food from sunlight, and it built up slowly from about 240 crore years ago. Even then there was nothing on land to burn. Fire needed land plants. The oldest charcoal found in rocks is about 43 crore years old, from the time when the first small plants had spread over the land. Since then charcoal turns up in rocks of almost every age. So for about nine-tenths of the Earth's history, lightning struck bare rock and nothing caught. The wood in a fire and the oxygen it burns in were both made by living beings."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.1",
+   "value": "About 30 crore years ago the air is thought to have held more oxygen than today, perhaps about 30 parts in 100. Rocks of that age are rich in charcoal."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "The first hymn of the Rig Veda is addressed to Agni, fire, and about one hymn in five of that collection is. There Agni is one presence with three homes: the Sun in the sky, lightning in the air and the hearth on the ground. Indian thought counts fire among five great elements, with earth, water, air and space. The old Tamil grammar, the Tolkappiyam, speaks of the world as a mixture of these five. Greek thinkers listed four elements, with fire among them, and Chinese thinkers five phases. Parsi communities tend sacred fires that are never allowed to go out. The Iranshah fire, now kept at Udvada in Gujarat, has by tradition burned since 721 CE, for more than 1,200 years, though it was carried from town to town before it reached Udvada in 1742."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.perspectives.1.who",
+   "value": "Chemists today, following Lavoisier"
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "In grasslands and dry forests, fire has come every few years for crores of years. The plants there carry the marks. Many grasses grow from buds at ground level, so a fire that burns off the leaves leaves the growing point unharmed. The chir pine of the Himalayan foothills has thick bark that protects the living layer beneath. Some Australian trees keep their seeds sealed in woody cones that open only after a fire's heat. Some seeds wait in the soil for years and sprout when chemicals from smoke reach them. Animals have their ways too. A group of beetles called fire chasers can sense the heat of a forest fire from far off. They fly to it and lay their eggs in the freshly burnt wood."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "Aboriginal peoples of Australia have managed their country with fire for tens of thousands of years. They light small, cool fires early in the dry season, patch by patch. These burn the dry litter and leave the trees. When settlers banned the practice, litter built up. After the vast fires of 2019 and 2020, which burned an area estimated at 1.8 crore hectares or more, interest in the old methods grew quickly. In northern Australia, programmes led by Aboriginal rangers have cut the area burnt by fierce late-season fires. In India, peoples such as the Soliga of the Biligiri Rangan Hills in Karnataka burned forest litter in a similar way until it was banned in the 1970s. The lesson on chemical reactions tells their story."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.examples.2",
+   "value": "In February 2019 a fire in Bandipur in Karnataka burned a large area of dry forest in a few days."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.examples.2",
+   "value": "A coal seam in Australia known as Burning Mountain is estimated to have smouldered for thousands of years."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.0",
+   "value": "Air breathed over and over in a shut room turns stuffy, the theory said, because breathing also gives off phlogiston and the air becomes full."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.perspectives.1.explanation",
+   "value": "Phlogiston was not foolish, and it did useful work. Dropping it quickly may have cost chemistry some ideas that it could have explored."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.perspectives.1.who",
+   "value": "The philosopher of science Hasok Chang, in his book 'Is Water H2O?'"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify.1",
+   "value": "Oldest charcoal about 43 crore years old, and the lower oxygen limit of about 16 parts in 100"
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.0.parent",
+   "value": "Nobody lights anything in this game, and nobody uses a flame."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.parent",
+   "value": "Fire seasons differ across India, so the places and number of reports change through the year. Look only at reports and maps. Never go near a fire."
+  },
+  {
+   "op": "set",
+   "path": "quiz.2",
+   "value": {
+    "t": "mcq",
+    "p": "Count Rumford watched cannon barrels being bored and found that heat poured out for as long as the drill turned. What did this show?",
+    "a": 1,
+    "why": "A stored fluid of heat would have run dry. Heat that keeps coming while the drill turns must be a kind of motion, so Lavoisier's caloric was wrong.",
+    "outcome": 3,
+    "opts": [
+     "heat is made of something that wears out",
+     "heat is not a stored fluid, because a fluid would run out",
+     "cannons are made of fire",
+     "drills make cold"
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.3",
+   "value": {
+    "t": "mcq",
+    "p": "The upper stage of India's LVM3 rocket burns liquid hydrogen with liquid oxygen. What comes out of its exhaust?",
+    "a": 2,
+    "why": "Hydrogen joins with oxygen to make water. The fuel has no carbon, so there is no soot and no carbon dioxide. The rocket carries its own oxygen, because space has no air.",
+    "outcome": 1,
+    "opts": [
+     "black smoke",
+     "carbon dioxide",
+     "water vapour",
+     "ash"
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.4",
+   "value": {
+    "t": "mcq",
+    "p": "A grass fire reaches a wide river and a bare road, and stops. Which side of the fire triangle did these take away?",
+    "a": 3,
+    "why": "Water and bare ground have nothing that burns, so the fire has no fuel to move on to. Embers in the wind can still jump across, which is why wide gaps are better than narrow ones.",
+    "outcome": 1,
+    "opts": [
+     "oxygen",
+     "heat",
+     "a spark",
+     "fuel"
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.5",
+   "value": {
+    "t": "mcq",
+    "p": "Why can the powder of a firework not be smothered by cutting off the air?",
+    "a": 0,
+    "why": "The powder carries its own oxidiser, so it does not need the air. Oxygen is only the commonest oxidiser, not the only one.",
+    "outcome": 1,
+    "opts": [
+     "the powder holds its own oxidiser mixed in",
+     "fireworks need no fuel",
+     "fireworks burn at room temperature",
+     "the air around fireworks is thicker"
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.6",
+   "value": {
+    "t": "mcq",
+    "p": "In 1766 Henry Cavendish collected a very light gas that burns, and wondered if it was phlogiston itself. Why was that a fair guess then?",
+    "a": 2,
+    "why": "Chemists then believed that burning was a substance leaving. A gas that burned so fiercely looked like that substance. It was hydrogen.",
+    "outcome": 3,
+    "opts": [
+     "it was already called hydrogen",
+     "he had weighed it against oxygen",
+     "burning was thought to be phlogiston leaving, and this gas burned fiercely",
+     "it was heavier than air"
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.7",
+   "value": {
+    "t": "mcq",
+    "p": "Why was Marie-Anne Paulze Lavoisier's skill with English so useful to Lavoisier?",
+    "a": 1,
+    "why": "Lavoisier did not read English. She learned it and translated the English papers, with notes of her own, so that he could answer them.",
+    "outcome": 3,
+    "opts": [
+     "Lavoisier wrote his textbook in English",
+     "the main defences of phlogiston were in English, and she translated them",
+     "oxygen has an English name",
+     "she paid for the laboratory"
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.8",
+   "value": {
+    "t": "mcq",
+    "p": "Rocks about 30 crore years old are rich in charcoal. What does that suggest about the air then?",
+    "a": 3,
+    "why": "Charcoal is the mark of fire, and fire needs oxygen and fuel. Lots of charcoal points to plenty of both, so the air is thought to have been richer in oxygen than today's.",
+    "outcome": 4,
+    "opts": [
+     "it held less oxygen than today",
+     "it held no oxygen",
+     "there were no plants",
+     "it held more oxygen than today, so fires were frequent"
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.9",
+   "value": {
+    "t": "mcq",
+    "p": "Astronomers find a planet with oceans of methane and an air of nitrogen. Will fire burn there?",
+    "a": 2,
+    "why": "Methane is a fuel, but burning needs an oxidiser too. Saturn's moon Titan is a real case: a world full of fuel and with nothing to burn it in.",
+    "outcome": 4,
+    "opts": [
+     "yes, because methane always burns",
+     "yes, because nitrogen burns",
+     "no, because burning needs an oxidiser such as free oxygen",
+     "no, because methane cannot burn"
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.10",
+   "value": {
+    "t": "mcq",
+    "p": "A seed can lie dry for years doing nothing you can see. What does this show about checklists for life?",
+    "a": 1,
+    "why": "A resting seed fails most signs on a school checklist, yet it is alive. So a checklist can shut out a living being, as well as let fire in.",
+    "outcome": 5,
+    "opts": [
+     "seeds are not alive",
+     "a checklist can shut out a being that is alive",
+     "seeds pass every sign all the time",
+     "checklists are always right"
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.11",
+   "value": {
+    "t": "mcq",
+    "p": "Most of the water in your body is replaced within a few weeks. How is that like a flame?",
+    "a": 3,
+    "why": "A flame keeps its shape while its gas is replaced, and a body keeps its pattern while its water and food are replaced. The difference is that a living body also carries instructions for rebuilding itself.",
+    "outcome": 5,
+    "opts": [
+     "both are made of the same stuff the whole time",
+     "both are alive",
+     "both have cells",
+     "both keep a pattern while material flows through them"
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.13",
+   "value": {
+    "t": "truefalse",
+    "p": "Cultural burning means any fire, lit by anyone, at any time of year.",
+    "a": false,
+    "why": "False. It means small, cool, well-timed fires lit by people who know the land, patch by patch, early in the dry season, to clear dry litter and prevent larger fires.",
+    "outcome": 5
+   }
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.3.parent",
+   "value": "Biologists add that a living being has cells, builds its own boundary and passes on instructions for making a copy. Fire lacks these. Viruses sit at the edge, and scientists disagree whether to call them alive. The lesson on the edge of life tests viruses against NASA's definition, and here the test case is fire."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Rig Veda's first hymn being addressed to Agni, and about one hymn in five being to Agni (a reader of the Rig Veda should confirm)",
+    "Jain teaching on fire-bodied beings in the Acaranga Sutra (a reader of Jain texts should confirm)",
+    "Burning speed of cooking gas in air of about 40 centimetres each second, and the 68 degree sprinkler bulb",
+    "Wrangham's 20 lakh year date and the Wonderwerk cave 10 lakh year date, as given in the challenging view"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep fields only, written on paper and not tried. No flame, match, lighter, candle or burning by a child appears in any investigation, and the routine helper must keep it so. The main investigation uses a plastic bottle with one small smooth hole near the base, or a tap turned to a thin steady stream, over a bucket so the water can be used for plants. A drop of food colour or ink is touched to the top of the stream. Expected pattern: the colour passes through in under a second and the shape of the stream stays the same. It is a comparison for a flame, and the lesson must say so. A lamp that a grown-up lights for prayer or cooking may be looked at from a distance only if the family already uses one, and never as a test. Any hot water is handled by a grown-up and is never boiling. For a burn or a spreading fire: 112 first. Review 1 and fact check 1, 13 Dec 2026: 10 verify items checked. Fine: Jean Rey 1630, Priestley 1 August 1774, Scheele's book 1777, Fulhame 1794, Davy 1810, Rumford 1798, Paulze's translation of Kirwan with her notes, Jharia fires since 1916, the Udvada fire (consecrated 721 CE, moved several times), the Royapuram fire temple consecrated 1910, household air pollution deaths in India (about 6 lakh in 2019, so 'several lakh' is fair). Corrected or softened: oldest charcoal now about 43 crore years (2022 finding), oxygen limit 'about 16' kept (15 to 16 in tests), Burning Mountain and Bandipur numbers softened, 'thirteen plates' and 'Swedish' removed, Chang's view limited to what his book argues, the mouse removed from the phlogiston examples."
+  }
+ ]
+}

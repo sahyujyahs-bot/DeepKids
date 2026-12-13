@@ -1,0 +1,28 @@
+{
+ "unit": "sci.the-very-small.nucleus.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.14.examples.0",
+   "value": "A small research reactor at Kalpakkam called KAMINI has run on uranium-233 since 1996. Very few reactors in the world have used this fuel."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.1",
+   "value": "In 1965, detectors deep in the Kolar Gold Fields in Karnataka, run by the Tata Institute with Osaka City and Durham universities, were among the first in the world to catch neutrinos made in the air by cosmic rays. A team in South Africa caught them the same year."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Dhammapada chapter 20 and Kanada's Vaisheshika paraphrases: a reader of those texts should confirm they are fair",
+    "Binding energy per particle for carbon-12 (7.7) and uranium-238 (7.6): not seen in a fetched table this pass (deuterium 1.11, iron-56 8.79 and the half-lives of polonium-214, uranium-238 and thorium-232 were confirmed); check against a nuclear data table"
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (13 Dec 2026): 8 confirmed, 2 corrected, 0 softened, 2 left."
+  }
+ ]
+}

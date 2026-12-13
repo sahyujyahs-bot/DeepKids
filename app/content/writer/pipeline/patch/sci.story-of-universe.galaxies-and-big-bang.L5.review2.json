@@ -1,0 +1,125 @@
+{
+ "unit": "sci.story-of-universe.galaxies-and-big-bang.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "quiz.4.opts",
+   "value": [
+    "every measurement was made with the same instrument",
+    "six is a lucky number",
+    "one astronomer chose the numbers",
+    "separate clues agreeing on a few numbers is hard to get by chance"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.a",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.opts",
+   "value": [
+    "it is a misfit not yet explained: the lithium may have been destroyed in the stars, or it may point to something new",
+    "lithium cannot exist",
+    "the stars are younger than the universe",
+    "the whole account is overturned"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.opts",
+   "value": [
+    "all of them were mistakes",
+    "none could be measured",
+    "some were nearer or smaller than first thought, and others were confirmed",
+    "they were lit by Leavitt's stars"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.opts",
+   "value": [
+    "the universe is shrinking",
+    "the expansion is speeding up",
+    "the expansion is slowing down",
+    "all the stars were at the same distance"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.opts",
+   "value": [
+    "every direction shows the same galaxy",
+    "all galaxies are the same size",
+    "the Milky Way is at the centre",
+    "the oldest light is even in every direction, to about one part in a lakh"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.a",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.opts",
+   "value": [
+    "if one road hides an error, or there is new physics, a number in between is right for neither",
+    "the teams would be unhappy",
+    "73 is the older number",
+    "averages are always wrong"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.opts",
+   "value": [
+    "it is now certain",
+    "it has been disproved",
+    "it is a hint, not yet strong enough to count as a finding",
+    "it proves the universe will fall back"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.opts",
+   "value": [
+    "the Earth does not move",
+    "the stars are much farther than anyone had supposed",
+    "the stars are painted on a sphere",
+    "the telescopes were dirty"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.a",
+   "value": 1
+  }
+ ]
+}

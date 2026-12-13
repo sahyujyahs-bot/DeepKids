@@ -1,0 +1,4 @@
+{"unit": "sci.gravity.spacetime.L5", "ops": [
+{"op":"set","path":"videos.0","value":{"title":"Elevator Thought Experiment","channel":"National Geographic","mins":2,"youtube":"jx3wcdCtL58","why":"To see Einstein's falling lift thought experiment, where a person in a falling box cannot tell gravity from acceleration."}},
+{"op":"set","path":"videos.1","value":{"title":"LIGO: The First Observation of Gravitational Waves","channel":"Caltech","mins":4,"youtube":"wrqbfT8qcBc","why":"To see the two long arms of the LIGO detector and how the first ripple in spacetime was caught."}}
+]}

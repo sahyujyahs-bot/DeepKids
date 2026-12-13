@@ -1,0 +1,588 @@
+{
+ "unit": "sci.story-of-universe.galaxies-and-big-bang.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "ask_kids.7",
+   "value": "What do you think nobody can ever find out about the universe, and why?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.perspectives.1.who",
+   "value": "Researchers such as Subir Sarkar at Oxford"
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "To do any sums about the whole universe, cosmologists assume that it is much the same everywhere, once you look at a large enough piece. It cannot be proved from one place, since we see only from where we are. It can be tested. One test is to look for structures too big to be chance. The Saraswati supercluster, found by astronomers in Pune in 2017, is about 65 crore light-years across. In 2021 Alexia Lopez reported an arc of galaxies about 330 crore light-years long. Another test uses our own motion, which should make the far sky look slightly richer in one direction. A study of 2021 found that lopsidedness to be about twice as large as expected."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.1",
+   "value": "A Japanese satellite planned for the 2030s is designed to search for the pattern across the whole sky."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.1",
+   "value": "A new observatory in Chile, named after Vera Rubin, started work in 2025 on a ten-year survey of the whole southern sky."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.1",
+   "value": "On your turn, play one card from your hand. A rung card goes on the ladder only if it is the next rung up: rung 1 first, then rung 2, then rung 3, up to rung 6. A Better telescope card counts as the next rung you need. A Check card puts a marker on a rung that is built and has no marker."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.3",
+   "value": "When every player has had a turn, one round ends. At the end of each round, roll the die for a Doubt. If the rung with that number is built and has no marker, that rung and every rung above it are taken off the ladder and go to the discard pile. If it has a marker, take off only the marker. If that rung is not built, nothing happens."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "Until the 1830s nobody knew the distance to any star. Astronomers had looked for the yearly shift that a moving Earth should cause and had found none, and some had taken that as a sign that the Earth stands still. In 1838 Friedrich Bessel measured the shift for one star, and the stars turned out to be vastly farther than supposed. That method reached only nearby stars. In 1912 Henrietta Leavitt, an hourly-paid assistant at Harvard, found that certain pulsing stars reveal their true brightness by their rhythm. Ejnar Hertzsprung tied her rule to stars of known distance in 1913. With it, Edwin Hubble showed in the 1920s that the spiral patches in the sky are other galaxies, and that they recede faster the farther they are. His distances were too small by several times, partly because two kinds of pulsing star had been mixed up. Walter Baade corrected the first big part of this in 1952, and others the rest. Since then each rung has been remeasured many times. In the 2000s a separate method, using the oldest light, gave an expansion rate that does not quite match the ladder's."
+  },
+  {
+   "op": "set",
+   "path": "terms.0.example",
+   "value": "Our home galaxy, the Milky Way, holds thousands of crores of stars."
+  },
+  {
+   "op": "set",
+   "path": "terms.1.example",
+   "value": "The universe holds many thousands of crores of galaxies, as far as telescopes can see."
+  },
+  {
+   "op": "set",
+   "path": "terms.22.meaning",
+   "value": "A huge group of galaxy clusters, tens of crores of light-years across."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1",
+   "value": {
+    "id": "e2",
+    "title": "Step Aside: does a wider step make a bigger jump?",
+    "mins": 30,
+    "days": 1,
+    "context": "In this test you step sideways by three different amounts while looking at your thumb with one eye, and measure how far the thumb jumps against a wall. The Class 4 lesson on stargazing shows the jump between your two eyes. Here the new question is how the jump grows when the two viewpoints are farther apart, which is why astronomers use the Earth's whole orbit.",
+    "question": "When you step sideways and look at your thumb with one eye, the thumb jumps against the wall. Does a wider step make a bigger jump?",
+    "predict": "Before you measure, guess. If you step twice as far sideways, will the jump be the same, twice as big or four times as big? Say why you think so.",
+    "fair_test": "You stand 3 metres from the same wall every time, with the same thumb held at the same arm's length, looking with the same one eye. Only the step sideways changes: 5, 10 and 20 centimetres. Each is done three times, because one try can be a fluke.",
+    "results_table": [
+     "Step sideways (cm)",
+     "Jump, try 1 (cm on the wall)",
+     "Try 2",
+     "Try 3",
+     "Middle value"
+    ],
+    "materials": [
+     {
+      "item": "a plain wall with 3 metres of clear floor in front of it",
+      "qty": 1
+     },
+     {
+      "item": "a strip of paper tape at least 1 metre long, marked every 10 centimetres, stuck at eye height on the wall",
+      "qty": 1,
+      "buy": "b-tape"
+     },
+     {
+      "item": "paper tape for marks on the floor 5, 10 and 20 centimetres to the left of your standing spot",
+      "qty": 1,
+      "buy": "b-tape"
+     },
+     {
+      "item": "a helper to read the numbers",
+      "qty": 1
+     },
+     {
+      "item": "a ruler, paper and a pencil",
+      "qty": 1,
+      "buy": "b-ruler"
+     }
+    ],
+    "safety": "Clear the floor so that nobody trips when stepping sideways. Stand behind the marks and keep the stick, if you use one, pointing at the wall.",
+    "record": "Fill in the table for the three steps. Then write what you saw: when the step was wider, was the jump bigger or smaller, and by how much? Write one sentence each for what you think, what you saw and why.",
+    "setup": [
+     {
+      "art": "A child 3 metres from a wall with a numbered strip of tape, holding a thumb up at arm's length, with floor marks to the left.",
+      "caption": "1. Stand 3 metres from the wall. Close one eye and line your thumb up with a number on the tape."
+     },
+     {
+      "art": "The same child one small step to the left, the thumb now covering a different number on the tape.",
+      "caption": "2. Step sideways to a floor mark and read the number the thumb now covers."
+     },
+     {
+      "art": "A table of three steps and three jumps, with arrows showing the jump growing.",
+      "caption": "3. Do the same for each mark and compare the jumps."
+     }
+    ],
+    "flow": [
+     {
+      "id": "e2s1",
+      "mins": 6,
+      "do": "Stick the strip of tape on the wall at eye height, with a number every 10 centimetres. Stand 3 metres from the wall. Mark your standing spot on the floor, and marks 5, 10 and 20 centimetres to your left. Close your left eye, hold your thumb up at arm's length and line it up with a number near the left end of the tape. Write the number.",
+      "say": "Your thumb will seem to move when you step. Does it really move?",
+      "kid": "Mark the floor. Close one eye. Line your thumb up with a number.",
+      "adult": false,
+      "ask": [
+       {
+        "q": "Why must you keep the same eye and the same arm's length?",
+        "good": "Then only the step changes, so any change in the jump comes from the step."
+       }
+      ],
+      "parent": "Read the number where the thumb covers the tape, not where your finger ends. Keep your head level."
+     },
+     {
+      "id": "e2s2",
+      "mins": 7,
+      "do": "Keep the same eye closed. Step to the 5 centimetre mark without moving your arm. Read the number the thumb now covers. The jump is the difference from your first number. Go back to the standing spot and do it three times.",
+      "say": "What happens to your thumb against the wall when you step 5 centimetres?",
+      "kid": "Step to the 5 mark. Read the new number. Write the jump.",
+      "adult": false,
+      "parent": "Expected, not exact: with an arm 60 centimetres long and a wall 3 metres away, the jump is about 4 times the step, so about 20 centimetres."
+     },
+     {
+      "id": "e2s3",
+      "mins": 7,
+      "do": "Do the same for the 10 centimetre mark and then the 20 centimetre mark, three times each. Write each jump in the table.",
+      "say": "Does a wider step make a bigger jump? Guess before you read it.",
+      "kid": "Step to the 10 mark, then the 20 mark. Read each jump.",
+      "adult": false,
+      "ask": [
+       {
+        "q": "What happens to the jump when the step is twice as wide?",
+        "good": "It about doubles. A step of 20 centimetres gives about twice the jump of a step of 10."
+       }
+      ],
+      "parent": "Expected, not exact: about 40 centimetres for the 10 mark and 80 centimetres for the 20 mark. If your tape is too short, start nearer its left end."
+     },
+     {
+      "id": "e2s4",
+      "mins": 5,
+      "do": "Work out the jump divided by the step for each row. Check whether the three answers are nearly the same.",
+      "say": "If the jump is always about 4 times the step, what does that tell you?",
+      "kid": "Divide each jump by its step. Compare the three.",
+      "adult": false,
+      "ask": [
+       {
+        "q": "What do you notice about the jump divided by the step?",
+        "good": "It is nearly the same each time, so the jump grows in step with the width of the step."
+       }
+      ]
+     },
+     {
+      "id": "e2s5",
+      "mins": 5,
+      "do": "Write the three sentences. Then say why astronomers want the widest step they can take, and what they use for it.",
+      "say": "What is the widest step an astronomer can take, without a spacecraft?",
+      "kid": "Write what you saw. What is the widest step?",
+      "adult": false,
+      "parent": "Astronomers use the Earth's place in January and in July, which are 30 crore kilometres apart. Even so, the shift of a near star is a tiny fraction of an arcsecond.",
+      "think": "Your step was 20 centimetres at most. Why would a step across the Earth's whole orbit help so much?"
+     }
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "activities.0",
+   "value": {
+    "id": "a1",
+    "title": "Light Spreads Thin: draw the squares and find the distance",
+    "mins": 25,
+    "days": 1,
+    "context": "In this activity you draw on squared paper how a patch of light grows with distance, and then use your drawing to work backwards from how dim a lamp looks to how far away it is. The Class 4 lesson on stars measures the torch patch. Here the new step is going from dimness to distance, which is how a star's distance is found.",
+    "materials": [
+     {
+      "item": "squared paper with 1 centimetre squares, 2 sheets",
+      "qty": 2,
+      "buy": "b-squared"
+     },
+     {
+      "item": "a ruler and a sharp pencil",
+      "qty": 1,
+      "buy": "b-ruler"
+     },
+     {
+      "item": "two coloured pencils",
+      "qty": 2
+     },
+     {
+      "item": "paper for sums",
+      "qty": 1
+     }
+    ],
+    "record": "Keep your drawing and your table. Write the rule in one sentence, and write the three distances you worked out.",
+    "setup": [
+     {
+      "art": "A dot for a lamp on squared paper, with three squares of widths 2, 4 and 6 centimetres to its right and lines from the dot through their corners.",
+      "caption": "1. Draw the lamp, three squares and the lines from the lamp through their corners."
+     },
+     {
+      "art": "The three squares with their small grid squares counted: 4, 16 and 36.",
+      "caption": "2. Count the small squares inside each big square."
+     },
+     {
+      "art": "A table with distance, width, number of squares and times dimmer.",
+      "caption": "3. Fill in the table and work backwards from dimness to distance."
+     }
+    ],
+    "flow": [
+     {
+      "id": "a1s1",
+      "mins": 7,
+      "do": "Draw a dot for a lamp near the left edge of the squared paper. On a line to the right of the dot, mark points 2 centimetres, 4 centimetres and 6 centimetres from it. At each point draw a square with the line through its middle: 2 centimetres wide at the first point, 4 centimetres at the second and 6 centimetres at the third. Join the dot to the corners of the squares.",
+      "say": "The lines are rays of light from the lamp. Do they pass through the corners of all three squares?",
+      "kid": "Draw the dot and the three squares. Join the corners.",
+      "adult": false,
+      "parent": "The squares are 2, 4 and 6 centimetres wide because the width of a light patch grows in step with the distance. Use the lines to check that your corners are right."
+     },
+     {
+      "id": "a1s2",
+      "mins": 8,
+      "do": "Count the small grid squares inside each big square. Write the distance, the width and the count in a table, with a column for how many times fewer rays fall on each small square than at the first distance.",
+      "say": "The same light covers more paper as it goes farther. How many times more?",
+      "kid": "Count the small squares. Fill in the table.",
+      "adult": false,
+      "ask": [
+       {
+        "q": "How many small squares are inside the three big squares, and what is the pattern?",
+        "good": "4, 16 and 36. Doubling the distance gives four times the squares, and tripling gives nine times."
+       }
+      ],
+      "parent": "Expected: 4, 16 and 36. The first square is 1 time, the second 4 times and the third 9 times the area of the first, so each small square gets 1, one quarter and one ninth of the light."
+     },
+     {
+      "id": "a1s3",
+      "mins": 6,
+      "do": "Work backwards. A lamp looks 4 times dimmer than the same lamp at your first point. How many times farther is it? Do the same for a lamp that looks 9 times dimmer, 25 times dimmer and 100 times dimmer. If your first point stands for 5 metres, write each lamp's distance in metres.",
+      "say": "If a lamp looks 25 times dimmer, how many times farther is it?",
+      "kid": "Write the distance for 4, 9, 25 and 100 times dimmer.",
+      "adult": false,
+      "ask": [
+       {
+        "q": "How far is a lamp that looks 25 times dimmer, if your first point stands for 5 metres?",
+        "good": "5 times farther, so 25 metres."
+       }
+      ],
+      "parent": "The answers are 2, 3, 5 and 10 times farther, which is 10, 15, 25 and 50 metres. This only works for lamps of the same true brightness."
+     },
+     {
+      "id": "a1s4",
+      "mins": 4,
+      "do": "Write the rule in one sentence. Then say why an astronomer must know a star's true brightness before its dimness can give a distance.",
+      "say": "Two stars look equally dim. Must they be equally far?",
+      "kid": "Write the rule. Why must we know the true brightness?",
+      "adult": false,
+      "think": "If a lamp is truly 4 times brighter than another and looks equally dim, how much farther is it?"
+     }
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.parent",
+   "value": "Face away from the Sun, always. Stay behind the railing of a balcony."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.1.parent",
+   "value": "Face away from the Sun, always, and stay behind the railing of a balcony."
+  },
+  {
+   "op": "set",
+   "path": "quiz.1",
+   "value": {
+    "t": "mcq",
+    "p": "Stars at the edge of a spiral galaxy circle as fast as the stars near its centre. What did Vera Rubin's result suggest?",
+    "a": 3,
+    "why": "If only the matter we see pulled on them, the outer stars would move slower. Their speed points to extra mass we cannot see, called dark matter, or else to a different law of gravity, which is still debated.",
+    "outcome": 5,
+    "opts": [
+     "the galaxy is spinning backwards",
+     "the edge stars are heavier",
+     "the galaxy is very young",
+     "there is more mass than the stars and gas we can see"
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.2",
+   "value": {
+    "t": "mcq",
+    "p": "What does the red shift of a far galaxy tell astronomers?",
+    "a": 1,
+    "why": "A red shift shows the speed of recession. The distance needs the ladder. Putting the two together, one galaxy at a time, gave the expansion law.",
+    "outcome": 3,
+    "opts": [
+     "how far away it is, with no other measurement",
+     "how fast it is moving away",
+     "how heavy it is",
+     "how many stars it holds"
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.3",
+   "value": {
+    "t": "mcq",
+    "p": "Why did Gaia's parallax measurements of crores of stars help the whole ladder?",
+    "a": 2,
+    "why": "Parallax is the lowest rung that reaches stars. Better parallaxes for near pulsing stars tighten Leavitt's rule, and every rung above leans on that.",
+    "outcome": 1,
+    "opts": [
+     "Gaia found new galaxies",
+     "Gaia measured the size of the Earth",
+     "it gave sure distances to near pulsing stars, which sets the scale of every rung above",
+     "it counted the stars in Andromeda"
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.4",
+   "value": {
+    "t": "mcq",
+    "p": "Why does it count in favour of the standard account that six numbers fit many separate measurements?",
+    "a": 0,
+    "why": "The oldest light, the light elements, the clumping of galaxies and the expansion were each measured in a different way. One account matching them all with six numbers is hard to dismiss. Its weakness is that two of its main ingredients have never been detected directly.",
+    "outcome": 4,
+    "opts": [
+     "separate clues agreeing on a few numbers is hard to get by chance",
+     "six is a lucky number",
+     "one astronomer chose the numbers",
+     "every measurement was made with the same instrument"
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.5",
+   "value": {
+    "t": "mcq",
+    "p": "The oldest stars hold only about a third of the lithium that the standard account predicts. What is the fair reading?",
+    "a": 3,
+    "why": "One misfit does not overturn an account that fits many other measurements. It is a place to look, and discoveries often begin there.",
+    "outcome": 4,
+    "opts": [
+     "the whole account is overturned",
+     "lithium cannot exist",
+     "the stars are younger than the universe",
+     "it is a misfit not yet explained: the lithium may have been destroyed in the stars, or it may point to something new"
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.6",
+   "value": {
+    "t": "mcq",
+    "p": "Telescopes found some galaxies from the first crores of years that looked very bright and large. What did later checks show?",
+    "a": 1,
+    "why": "Some early results were corrected, and some bright early galaxies stand. Checking each case is how astronomers find out which misfits are real.",
+    "outcome": 4,
+    "opts": [
+     "all of them were mistakes",
+     "some were nearer or smaller than first thought, and others were confirmed",
+     "none could be measured",
+     "they were lit by Leavitt's stars"
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.7",
+   "value": {
+    "t": "mcq",
+    "p": "In 1998 two teams measured a few dozen far exploding stars. What did they find?",
+    "a": 2,
+    "why": "Far exploding stars looked dimmer than expected, which means they are farther than a slowing universe would put them. The expansion is speeding up, and the cause is called dark energy.",
+    "outcome": 4,
+    "opts": [
+     "the universe is shrinking",
+     "the expansion is slowing down",
+     "the expansion is speeding up",
+     "all the stars were at the same distance"
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.8",
+   "value": {
+    "t": "mcq",
+    "p": "Which observation supports the idea that the universe looks the same in every direction?",
+    "a": 0,
+    "why": "The oldest light is extremely even across the whole sky. A few huge structures and a lopsided count of distant objects are still being tested.",
+    "outcome": 5,
+    "opts": [
+     "the oldest light is even in every direction, to about one part in a lakh",
+     "all galaxies are the same size",
+     "the Milky Way is at the centre",
+     "every direction shows the same galaxy"
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.9",
+   "value": {
+    "t": "mcq",
+    "p": "Why is averaging 73 and 67 a poor way to settle the Hubble tension?",
+    "a": 3,
+    "why": "An average hides the question. If a ladder rung is wrong, or the standard account is missing something, a middle number is not the answer. A third road may help.",
+    "outcome": 3,
+    "opts": [
+     "averages are always wrong",
+     "the teams would be unhappy",
+     "73 is the older number",
+     "if one road hides an error, or there is new physics, a number in between is right for neither"
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.10",
+   "value": {
+    "t": "mcq",
+    "p": "Galaxy surveys of 2024 and 2025 hint that dark energy may be weakening. Which statement is fair?",
+    "a": 1,
+    "why": "The signal comes from combining several data sets, each with its own possible errors. It is worth following up but is not a finding yet.",
+    "outcome": 5,
+    "opts": [
+     "it is now certain",
+     "it is a hint, not yet strong enough to count as a finding",
+     "it has been disproved",
+     "it proves the universe will fall back"
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.11",
+   "value": {
+    "t": "mcq",
+    "p": "Before 1838 nobody saw any star shift as the Earth moved. What explained this in the end?",
+    "a": 2,
+    "why": "Bessel measured the shift of one star in 1838. It was tiny, because the stars are very far away.",
+    "outcome": 1,
+    "opts": [
+     "the Earth does not move",
+     "the stars are painted on a sphere",
+     "the stars are much farther than anyone had supposed",
+     "the telescopes were dirty"
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.12",
+   "value": {
+    "t": "mcq",
+    "p": "Hubble's early distances to the spiral patches were too small by several times. What was one cause?",
+    "a": 0,
+    "why": "Walter Baade found in 1952 that there are two kinds of pulsing star, which fixed the first big part of the error. Others fixed the rest.",
+    "outcome": 3,
+    "opts": [
+     "two kinds of pulsing star had been mixed up",
+     "he used a ruler that was too long",
+     "the galaxies had moved",
+     "he could not count"
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.13",
+   "value": {
+    "t": "truefalse",
+    "p": "The Charvaka school held that a long chain of inferences gives certain knowledge.",
+    "a": false,
+    "why": "False. The Charvaka said only direct perception is certain, because an inference rests on a rule that nobody has checked in every case. The Nyaya school trusted inference when its rules are followed.",
+    "outcome": 6
+   }
+  },
+  {
+   "op": "set",
+   "path": "buy",
+   "value": [
+    {
+     "id": "b-ruler",
+     "item": "A 30 centimetre ruler, and a 1 metre ruler or tape measure if possible",
+     "kind": "tool",
+     "why": "For the first rung and for measuring the thumb's width. About ₹10 to ₹100.",
+     "url": "https://www.amazon.in/s?k=ruler+30+cm+school",
+     "used_in": [
+      "e1",
+      "a1",
+      "p1",
+      "ch1"
+     ],
+     "plan": "Mark a strip of paper in centimetres by holding it against a school ruler."
+    },
+    {
+     "id": "b-tape",
+     "item": "Paper masking tape",
+     "kind": "material",
+     "why": "For marking lines on the floor and wall. About ₹30 to ₹60.",
+     "url": "https://www.amazon.in/s?k=masking+tape+paper",
+     "used_in": [
+      "e1",
+      "e2"
+     ],
+     "plan": "Use chalk, or paper strips stuck with a little rice paste."
+    },
+    {
+     "id": "b-squared",
+     "item": "Squared paper with 1 centimetre squares",
+     "kind": "material",
+     "why": "For Leavitt's rule graph and for the light-spreading drawing. About ₹30 to ₹60 for a pad.",
+     "url": "https://www.amazon.in/s?k=graph+paper+1+cm",
+     "used_in": [
+      "a1",
+      "a2"
+     ],
+     "plan": "Rule a grid on plain paper."
+    },
+    {
+     "id": "b-card",
+     "item": "Stiff card and string",
+     "kind": "material",
+     "why": "For the paper rangefinder. About ₹20 to ₹50.",
+     "url": "any stationery shop",
+     "used_in": [
+      "ch1"
+     ],
+     "plan": "Use a cereal box and a piece of thread."
+    },
+    {
+     "id": "b-print",
+     "item": "Printing and cutting the game cards and ladder",
+     "kind": "printing",
+     "why": "Two sheets of A4 give the 40 cards and the ladder for Build the Ladder Together. About ₹4 to ₹10 a page.",
+     "url": "any stationery shop",
+     "used_in": [
+      "g1"
+     ],
+     "plan": "Write the cards by hand on small pieces of paper."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The Giant Arc length of about 330 crore light-years and the 2014 South Pole telescope claim with its withdrawal (dates not re-checked this pass)",
+    "Zhuangzi chapter 17 and the Nyaya Sutra paraphrases: a reader of those texts should confirm they are fair",
+    "The first step of the ladder numbers: the thumb ratio of about 30 depends on the child's arm and thumb, so a home trial is needed"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep fields only, written on paper and not tried. This is a short bridge lesson, and each long story is told in the lessons on the Big Bang, galaxies, dark matter and the fate of the universe. The main investigation has three rungs. Rung one: measure a 3 metre line on the floor with a ruler. Rung two: count paces along it to find the length of one pace, then pace a longer known stretch. Rung three: from a paced distance, find how many centimetres of wall the thumb covers at arm's length, which gives the thumb's ratio of about 1 to 30. Then, from a window or balcony, count how many thumbs cover a far thing of known size, such as a parked car about 4 metres long or one storey of a building about 3 metres high, and work out the distance. Expected pattern: an answer within about a fifth of the distance shown on a phone map. Then repeat the sum with the ruler rung made wrong by one-tenth. A flat without a long view can use the longest corridor or a view to the next building. Never look towards the Sun. Review 1 and fact check 1, 13 Dec 2026: 10 verify items checked. Fine: Le Gentil (1761, 1769, home in 1771, declared dead), Leavitt (1912 circular on 25 stars, 30 cents an hour, Mittag-Leffler letter), Bessel 1838 (about 10 to 11 light-years), Gaia (launched 2013, science observations ended 15 January 2025), 73.04 and 67.4 and about 70 for the three roads, the 2017 siren value 70 (+12, -8), Saraswati (about 200 megaparsecs, so about 65 crore light-years). Corrected: Milky Way star count, galaxy count and supercluster size units, Hubble's distance error (several times, Baade corrected the first part), Sarkar wording. The thumb-jump experiment and the torch activity repeated two Class 4 units (stargazing and stars and galaxies), so e2 is now a wider-step test and a1 is a draw-and-sum activity."
+  }
+ ]
+}

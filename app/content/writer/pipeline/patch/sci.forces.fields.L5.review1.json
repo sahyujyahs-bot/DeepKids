@@ -1,0 +1,309 @@
+{
+ "unit": "sci.forces.fields.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "activities.0.flow.0.do",
+   "value": "Tape the 9 streamers in a grid of 3 by 3, about 30 centimetres apart. Use the backs of chairs or a table edge, 1 to 2 metres from an open window. If the air is still, a grown-up can wave a paper fan slowly from one side."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.3.do",
+   "value": "Colour the arrow at the equator. Ask your child what a level field means for a rocket that studies the air above the equator. Then ask why Thumba, near the southern tip of India, was chosen."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.general.1",
+   "value": "Rest a wooden plank across two plastic buckets on the floor beside the table, with the phone on the plank, 30 centimetres or more above the floor and away from the steel top."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.record",
+   "value": "Fill in the table for each cover. Mark each call loud, weak or never. Then write what you guessed, what you found and the reason, in three short lines."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "Maxwell died in 1879, before anyone had made the waves he predicted. Oliver Heaviside, who left school at 16 and taught himself while working as a telegraph operator, boiled the twenty equations down to four around 1884. Those four are what students learn today. In 1887 and 1888, in Germany, Heinrich Hertz made a spark jump in one loop of wire and saw a tiny spark answer in another loop across the room. The waves were real. In 1895, in Kolkata, Jagadish Chandra Bose made waves as short as about 5 millimetres, far shorter than Hertz's. In a public demonstration his waves are reported to have passed through walls and rung a bell in another room."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.1",
+   "value": "The Voyager 1 spacecraft's radio signal takes about 24 hours, a full day, to reach the Earth. India listens to its own far spacecraft with large dish aerials at Byalalu near Bengaluru."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.art",
+   "value": "A map of India with a wavy line passing close to its southern tip, a thin glowing band drawn high above the line, and small thunderclouds dotted round a globe in the corner."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "Fields are spread over the Earth in patterns that can be mapped. The Earth's magnetic field points into the ground in the north and out of it in the south. Along one wavy line round the planet it lies level. That line is the magnetic equator, and it passes close to the southern tip of India. It drifts slowly south over the years. About 100 kilometres above it, a narrow band of electric current flows through the thin air each day. It is called the equatorial electrojet. The air has an electric pattern too. At any moment about 2,000 thunderstorms are active around the world. They keep the ground negatively charged and the upper air positive, at about 2.5 lakh volts. The quiet 100 newtons per coulomb of a clear day is the other half of that circuit."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.examples.1",
+   "value": "In 1982 a detector built by Blas Cabrera at Stanford recorded one signal that looked like a single pole passing through. Nothing like it has been seen again."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.concept",
+   "value": "Fields add as arrows, and opposite electric charges let a metal shell cancel an outside field"
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "Every source adds its own arrow at every point, and what a test object responds to is the total. Electric charge comes in two kinds, positive and negative, so electric arrows can point opposite ways and cancel. In 1836 Michael Faraday built a room covered in metal foil and sat inside it with his instruments. Big sparks struck the outside. Inside, his instruments showed nothing. The charges in the metal had moved until their own field cancelled the outside field. Such a shell is called a Faraday cage. Mass comes in one kind only, so no shell of matter can shield a place from gravity in this way. (Two masses can cancel each other's pull at one point between them, but nothing screens a whole region.) Science has no final definition of matter, and this one-kind rule is something we observe, not something we can explain."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "Michael Faraday was born in London in 1791, the son of a blacksmith. He left school early and was apprenticed to a bookbinder. He read the books he bound. One was 'Conversations on Chemistry' by Jane Marcet, written for readers with no training, and he said later that it set him on his way. Faraday never learned higher mathematics. He thought in pictures. Where others saw two objects pulling on each other across nothing, he pictured lines of force filling the space between. By 1845 he was speaking of the magnetic field. In the same year he found that a strong magnet can twist a beam of light passing through glass. It was the first sign that light and magnetism are linked."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.1.who",
+   "value": "Many physicists of the time who were trained in Newton's mathematics"
+  },
+  {
+   "op": "set",
+   "path": "outcomes.0",
+   "value": "I can say what field strength means: the force on each kilogram or each coulomb of the thing that tests the field."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.record",
+   "value": "A table with the day, the place and the total, and a bar graph of the totals. Then write three short lines: what you expected, what the graph showed, and the reason."
+  },
+  {
+   "op": "set",
+   "path": "story.ask.1",
+   "value": "Reetha says the river is something other than the cloud. How could anyone know that a river of current is up there?"
+  },
+  {
+   "op": "set",
+   "path": "story.epiphany",
+   "value": "Reetha never sees the field. She sees a needle that lies flat and a cloud that is pulled into a smear by the wind of the high air. The current itself is known only from what it does to needles and instruments. Everything anyone knows of a field comes in that way, from what it does to something else."
+  },
+  {
+   "op": "set",
+   "path": "story.text.20",
+   "value": "'There is your river,' said Philomina quietly."
+  },
+  {
+   "op": "set",
+   "path": "story.text.21",
+   "value": "'That is only a cloud,' said Reetha. 'Sarala says it shows the wind of the high air. The river is something else.' Then she was not sure. How could anyone ever know a river was up there, if all they could see was what the high air did to a cloud?"
+  },
+  {
+   "op": "set",
+   "path": "terms.27.example",
+   "value": "The line passes close to the southern tip of India, near Thumba in Kerala."
+  },
+  {
+   "op": "set",
+   "path": "quiz.2",
+   "value": {
+    "t": "mcq",
+    "p": "A small bar magnet gives a field of 80 microtesla at one spot. About what field does it give at twice the distance?",
+    "opts": [
+     "40 microtesla",
+     "20 microtesla",
+     "10 microtesla",
+     "5 microtesla"
+    ],
+    "a": 2,
+    "why": "The field of a small magnet falls to about one eighth when the distance doubles, because its two poles nearly cancel from far away. 80 divided by 8 is 10. One quarter (20) is the rule for a single charge, not for a magnet.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.3",
+   "value": {
+    "t": "truefalse",
+    "p": "Inside a metal lift a phone signal can fade, yet the Earth pulls on the people inside just as hard as before.",
+    "a": true,
+    "why": "True. The metal walls cancel radio waves, because charges in the metal move to oppose them. Mass has only one kind, so nothing can shield a place from gravity in that way.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.4",
+   "value": {
+    "t": "mcq",
+    "p": "Sunlight takes about eight minutes to reach a solar panel in Madurai. Where is its energy during the journey?",
+    "opts": [
+     "inside the Sun, waiting to be let go",
+     "in the electric and magnetic field of the light, crossing empty space",
+     "in the air above Madurai",
+     "nowhere, because energy cannot exist apart from objects"
+    ],
+    "a": 1,
+    "why": "A travelling electromagnetic field carries energy by itself, across space that holds no object. The energy does not wait in the Sun or in the air.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.5",
+   "value": {
+    "t": "mcq",
+    "p": "A spacecraft sends a radio signal and is then switched off. What happens to the signal already on its way?",
+    "opts": [
+     "it keeps travelling, because a field shaken loose from its source no longer depends on it",
+     "it stops at once, because the field needs its source",
+     "it turns into a gravity field",
+     "it returns to the spacecraft"
+    ],
+    "a": 0,
+    "why": "A field cut loose from its source travels on by itself. Starlight from a star that has died works the same way.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.8",
+   "value": {
+    "t": "mcq",
+    "p": "Full sunlight pushes a mirror of 1 square metre with about 9 millionths of a newton. About how hard does it push a sail of the same kind that has 50 square metres?",
+    "opts": [
+     "9 millionths of a newton",
+     "50 millionths of a newton",
+     "450 millionths of a newton",
+     "4,500 millionths of a newton"
+    ],
+    "a": 2,
+    "why": "The push grows with the area of the sail. 50 times the area gives 50 times the push: 50 times 9 is 450 millionths of a newton.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.10",
+   "value": {
+    "t": "mcq",
+    "p": "A bar magnet is cut in half. What do you find?",
+    "opts": [
+     "a north-only piece and a south-only piece",
+     "two pieces with no field",
+     "one piece that keeps all the field and one that loses it",
+     "two smaller magnets, each with its own north pole and south pole"
+    ],
+    "a": 3,
+    "why": "Nobody has found a north pole without a south pole. Each half becomes a new magnet with both poles. The laws of physics allow a single pole, but none has been confirmed.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.11",
+   "value": {
+    "t": "mcq",
+    "p": "Why is the magnetic field of a brain read in a shielded room with very cold detectors?",
+    "opts": [
+     "it is about a hundred to a thousand times weaker than the heart's, which is already a million times weaker than the Earth's",
+     "it is stronger than the Earth's field, so the detectors need protecting",
+     "the cold makes the brain's field stronger",
+     "the shield keeps the Earth's gravity out"
+    ],
+    "a": 0,
+    "why": "The brain's field is extremely faint, so outside fields would drown it. The shielded room and the sensitive detectors let engineers read it from outside the head.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.12",
+   "value": {
+    "t": "mcq",
+    "p": "What made physicists take Maxwell's claim that light is an electromagnetic wave seriously?",
+    "opts": [
+     "he announced it in a famous speech",
+     "a spark was seen jumping between two wires",
+     "the speed worked out from electrical measurements matched the measured speed of light",
+     "Faraday had already measured the speed of light"
+    ],
+    "a": 2,
+    "why": "A number from jars and wires, about 310,000 kilometres each second, matched Fizeau's measurement of light, about 315,000. Two different kinds of measurement agreeing is hard to put down to chance.",
+    "outcome": 5
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.13",
+   "value": {
+    "t": "truefalse",
+    "p": "Two arrows of 3 units and 4 units can add up to 7 units, 5 units or 1 unit, depending on how they point.",
+    "a": true,
+    "why": "True. Pointing the same way they make 7. At right angles they make 5, since 3 times 3 plus 4 times 4 is 25. Pointing opposite ways they make 1. Fields add as arrows, not as plain numbers.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.1",
+   "value": {
+    "j": "Kavya held her compass next to the steel almirah and said, 'North has moved into the bedroom!' How did her brother fix it?",
+    "a": "He told her to take two steps back, and north went home."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.5",
+   "value": {
+    "j": "Why did the phone in the steel dabba miss every call?",
+    "a": "The dabba kept the radio waves out, just as it keeps the curd in."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.6",
+   "value": {
+    "j": "Meena said her school bag was light. The spring balance read 59 newtons. How many kilograms of 'light' was that?",
+    "a": "Six, because 6 times 9.8 is about 59."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.7",
+   "value": {
+    "j": "Two girls pulled a rope with exactly equal strength in opposite directions. What was the total pull?",
+    "a": "Zero, and the rope stayed put while both of them got tired."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.4",
+   "value": {
+    "j": "How long does a message from Voyager 1 take to reach India?",
+    "a": "About a day, so nobody ever gets a quick reply."
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.2",
+   "value": {
+    "t": "truefalse",
+    "p": "A metal shell can cancel an outside electric field inside it, because the metal holds charges of both kinds that can move.",
+    "a": true,
+    "why": "True. Charges of both kinds in the metal move until their own field cancels the outside field inside. There is no opposite kind of mass, so no shell can do this for gravity.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Chandogya Upanishad banyan-seed teaching and Tao Te Ching chapter 11 paraphrases: a reader of those texts should confirm the wording is fair"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep fields only, written on paper and not tried. The main investigation needs a phone with a magnetic sensor and a free sensor app that shows three field numbers and a total. Not every phone has the sensor, so the routine helper should give a backup with a pocket compass on a turning tray. Keep the phone at least an arm's length from steel furniture, speakers and magnets. Expected pattern, not exact numbers: the two flat readings change with each quarter turn, the through-the-screen reading and the total stay nearly the same. No small magnets or coin cells are needed. If any magnet is used in an extra activity, add the swallowing warning and '112 first'. No mains electricity anywhere. Review 1 and fact check 1, 13 Dec 2026: 18 verify items checked. Fine: Weber and Kohlrausch, Fizeau, Faraday's cage, Marcet, Bose 1895, IKAROS, radiation pressure, Thumba, Voyager, heart and brain fields, Jaffe, Morley and Robert, Cabrera. Corrected or softened: Voyager now 24 hours, magnetic equator 'passes close to' the southern tip, Bose waves 'as short as' 5 millimetres, Faraday 'by 1845', Airy removed, exact date for Cabrera removed. Open: the two ancient-text paraphrases."
+  }
+ ]
+}
