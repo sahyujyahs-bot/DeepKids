@@ -31,6 +31,10 @@
   "src": "media/img/sci.energy.using-the-sun.L3/story.webp",
   "credit": "Illustration made with Canva AI"
  },
+ "summary": {
+  "src": "media/img/sci.energy.using-the-sun.L3/summary.webp",
+  "credit": "NASA/Terry Virts · Public domain · Wikimedia Commons"
+ },
  "term.19": {
   "src": "media/img/sci.energy.using-the-sun.L3/term.19.webp",
   "credit": "R. Henrik Nilsson, CC BY 4.0, via Wikimedia Commons"
@@ -43,6 +47,10 @@
   "src": "media/img/sci.energy.using-the-sun.L3/term.27.webp",
   "credit": "OpenStax, Biology (2013), CC BY 4.0, Figure 2.9"
  },
+ "term.31": {
+  "src": "media/img/sci.energy.using-the-sun.L3/term.31.webp",
+  "credit": "NASA/Carla Thomas, public domain"
+ },
  "term.7": {
   "src": "media/img/sci.energy.using-the-sun.L3/term.7.webp",
   "credit": "OpenStax, College Physics for AP Courses (2015), CC BY 4.0, Figure 25.6"
@@ -50,9 +58,5 @@
  "term.9": {
   "src": "media/img/sci.energy.using-the-sun.L3/term.9.webp",
   "credit": "OpenStax, University Physics Volume 2 (2016), CC BY 4.0, Figure 9.17"
- },
- "summary": {
-  "src": "media/img/sci.energy.using-the-sun.L3/summary.webp",
-  "credit": "NASA/Terry Virts · Public domain · Wikimedia Commons"
  }
 }
