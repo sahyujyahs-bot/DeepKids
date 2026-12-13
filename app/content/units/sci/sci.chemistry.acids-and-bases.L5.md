@@ -214,6 +214,15 @@ Why are so many molecules of life called acids: amino acids, fatty acids, nuclei
 - e.g. Glutamic acid, an amino acid, gives food a savoury taste. Kikunae Ikeda found it in a seaweed in 1908. Ripe tomato holds a lot of it, and it is part of the savour of rasam.
 - e.g. DNA is negative, so in a lab it can be pulled by electricity towards the positive end. Scientists put pieces of DNA in a jelly and switch on the electricity. Short pieces slip through the jelly faster than long ones, so the pieces end up in a line sorted by length.
 - e.g. A fatty acid or an amino acid gives its proton like this: RCOOH + H2O ⇌ RCOO− + H3O+. R is the rest of the molecule. The acid end gives a proton to water and keeps a negative charge.
+### Lactic acid: milk, curd and muscle · *defined*
+**Definition:** Lactic acid is a weak acid, CH3CH(OH)COOH. Living things make it from sugar, in curd and in working muscle.
+
+Lactic acid gets its name from the Latin lac, milk. Scheele first found it in sour milk in 1780. Fresh milk has almost none. Milk holds a sugar called lactose. Bacteria in the curd, the Lactobacillus, eat lactose and make lactic acid: C12H22O11 + H2O → 4 C3H6O3. That is why curd is sour and milk is not. Your muscles make lactic acid too, from glucose, when they work hard and run short of air: C6H12O6 → 2 C3H6O3. It is a weak acid, so most of it gives up its proton and becomes lactate. Muscles and the heart then burn lactate as fuel.
+- e.g. Warm milk left overnight with a spoon of old curd turns into curd, because the bacteria in the spoon change lactose into lactic acid.
+- e.g. After a sprint, muscles hold more lactic acid and lactate. Both fall back within an hour of rest.
+- e.g. Idli and dosa batter turns slightly sour because the bacteria in the batter make lactic acid.
+- **Hill and Meyerhof, 1920s:** Hard-working muscle makes lactic acid, so they linked it to tiredness and sore muscles.
+- **George Brooks, 1980s onward:** Lactate is a fuel that moves from muscle to muscle and to the heart. Sore muscles a day later come from tiny tears in the muscle, not from lactic acid.
 ### Three meanings of acid · *debated*
 **Definition:** Arrhenius (1887): an acid gives hydrogen ions in water. Brønsted and Lowry (1923): an acid gives a proton to anything. Lewis (1923): an acid takes a pair of electrons.
 
