@@ -72,52 +72,51 @@
  ],
  "explanations": [
   {
-   "concept": "Everything is made of atoms",
+   "concept": "Everything is atoms",
    "status": "defined",
    "definition": "An atom is the smallest piece of an element. Everything around us is made of atoms.",
-   "description": "If you cut a thin sheet of gold in half, and kept cutting each piece in half, the pieces would get smaller and smaller. The smallest piece that is still gold is one gold atom. Atoms are far too small to see, but your table, the air and you are all made of them.",
+   "description": "Everything is made of atoms: your table, the air and you. Atoms are far too small to see. Cut a thin sheet of gold in half, then in half again, and keep going. The smallest piece that is still gold is one gold atom.",
    "examples": [
     "A drop of water is made of a huge number of atoms.",
-    "The air you breathe is atoms flying about, far apart from each other.",
-    "Your own hand is made of atoms."
+    "The air you breathe is atoms flying about, far apart from each other."
    ],
    "perspectives": [],
    "context": "This card says what everything is made of.",
    "art": "A gold sheet being cut in half again and again, each piece smaller, ending in one tiny ball labelled atom."
   },
   {
-   "concept": "An element has only one kind of atom",
+   "concept": "One kind of atom",
    "status": "defined",
    "definition": "An element is a substance made of just one kind of atom.",
-   "description": "There are many kinds of atoms, and each kind has a name, like gold, iron, oxygen or carbon. A lump of pure gold has only gold atoms, and the oxygen in the air has only oxygen atoms. An iron nail is mostly iron atoms. Scientists know of 118 elements, and about 90 of them are found in nature.",
+   "description": "An element is a substance made of just one kind of atom. Each kind has a name, like gold, iron, oxygen or carbon. A lump of pure gold has only gold atoms. The oxygen in the air has only oxygen atoms. Scientists know 118 elements, and about 90 of them are found in nature.",
    "examples": [
     "A pure gold coin has only gold atoms in it.",
-    "Oxygen is a gas in the air, and it is made only of oxygen atoms.",
-    "Kitchen foil is aluminium. It is almost all aluminium atoms."
+    "Oxygen is a gas in the air, made only of oxygen atoms.",
+    "Kitchen foil is almost all aluminium atoms."
    ],
    "perspectives": [],
    "context": "This card says what an element is.",
    "art": "Three boxes side by side: gold balls only, grey iron balls only, and small blue oxygen balls only, each labelled with its element name."
   },
   {
-   "concept": "Most things are elements joined together",
+   "concept": "Elements joined together",
    "status": "defined",
    "definition": "Most substances are made of two or more kinds of atoms, joined together.",
-   "description": "Water is not an element. Each tiny bit of water is two hydrogen atoms joined to one oxygen atom. Salt is sodium and chlorine joined, and sugar is carbon, hydrogen and oxygen joined. When elements join, they make something new: oxygen is a gas, but water is a liquid.",
+   "description": "Most things are not elements. They are two or more kinds of atoms joined together. Each tiny bit of water is two hydrogen atoms joined to one oxygen atom: 2 H2 + O2 → 2 H2O. This says two hydrogen molecules and one oxygen molecule join to make two molecules of water. Salt is sodium and chlorine joined: 2 Na + Cl2 → 2 NaCl. This says two sodium atoms and one chlorine molecule make two bits of salt. Sugar is carbon, hydrogen and oxygen joined. When elements join, they make something new. Oxygen is a gas, but water is a liquid.",
    "examples": [
-    "Water is made of hydrogen and oxygen joined together.",
-    "Salt is made of sodium and chlorine joined together.",
-    "Sugar is made of carbon, hydrogen and oxygen joined together."
+    "Water is hydrogen and oxygen joined: 2 H2 + O2 → 2 H2O.",
+    "Salt is sodium and chlorine joined: 2 Na + Cl2 → 2 NaCl.",
+    "Sugar is carbon, hydrogen and oxygen joined."
    ],
    "perspectives": [],
    "context": "This card says why most things are not elements.",
    "art": "A glass of water, a heap of salt and a heap of sugar, each with a zoomed-in circle showing two or three kinds of balls joined in small groups."
   },
   {
-   "concept": "Why silver goes dark and gold does not",
+   "concept": "Silver dark, gold bright",
    "status": "defined",
    "definition": "Some elements join easily with other elements, and some hardly join at all.",
-   "description": "Silver joins with sulfur from the air, eggs and onions, and the black layer that forms is tarnish. Iron joins with oxygen and water and makes orange rust. Gold hardly joins with anything, so pure gold stays shiny for hundreds of years. Aluminium holds on to sulfur more strongly than silver does. So on foil in hot soda water, the sulfur leaves the silver and joins the aluminium. Then the silver shines again.",
+   "description": "Some elements join easily with others, and some hardly join at all. Silver joins with sulfur from the air, eggs and onions. The black layer is tarnish: 4 Ag + 2 H2S + O2 → 2 Ag2S + 2 H2O. This says silver, a sulfur gas (H2S) and oxygen make black silver sulfide and water. Iron joins with oxygen and water and makes orange rust, which is mostly iron oxide: 4 Fe + 3 O2 → 2 Fe2O3. This says iron and oxygen make iron oxide. Gold hardly joins with anything, so pure gold stays shiny for hundreds of years. Aluminium holds on to sulfur more strongly than silver does. So on foil in hot soda water, the sulfur leaves the silver and joins the aluminium: 3 Ag2S + 2 Al → 6 Ag + Al2S3. This says black silver sulfide and aluminium make bright silver and aluminium sulfide. In water the aluminium sulfide then breaks down further, which is why the bowl can smell of eggs.",
    "examples": [
     "Silver anklets and toe rings go grey, then black, over months.",
     "An iron gate goes rusty in the rain.",
@@ -128,10 +127,10 @@
    "art": "Three ornaments in a row: a black silver anklet, a rusty iron key and a shiny gold bangle."
   },
   {
-   "concept": "Many metals are mixes of elements",
+   "concept": "Alloys: mixed metals",
    "status": "defined",
    "definition": "An alloy is a metal made by melting two or more elements together.",
-   "description": "Many metals at home are alloys, not elements. Steel is mostly iron with a little carbon, brass is copper and zinc, and bronze is copper and tin. Stainless steel also has chromium, which stops rust. Gold jewellery in India is often 22 carat: 22 parts gold and 2 parts other metals, like copper or silver, to make it harder.",
+   "description": "Many metals at home are alloys, not elements. An alloy is made by melting two or more elements together. Steel is mostly iron with a little carbon. Brass is copper and zinc, and bronze is copper and tin. Stainless steel also has chromium, which stops rust. Gold jewellery in India is often 22 carat: 22 parts gold and 2 parts other metals, like copper or silver, to make it harder.",
    "examples": [
     "A steel tumbler is mostly iron, with carbon, chromium and nickel.",
     "A brass lamp is copper and zinc.",
@@ -145,7 +144,7 @@
    "concept": "Where elements came from",
    "status": "debated",
    "definition": "",
-   "description": "Scientists agree that almost every kind of atom except hydrogen and helium was made inside stars. Big stars squeeze small atoms together to make bigger ones, like carbon, oxygen and iron. Gold is harder to make. Scientists still argue about where most gold came from.",
+   "description": "Scientists agree that almost every kind of atom except hydrogen and helium was made inside stars. Big stars squeeze small atoms together to make bigger ones, like carbon, oxygen and iron. Gold is harder to make, and scientists still argue about where most of it came from.",
    "examples": [
     "The oxygen you breathe was made inside a star, long before the Sun was born.",
     "In 2017, telescopes watched two dead stars crash together, and saw signs of heavy atoms, probably including gold, being made."
