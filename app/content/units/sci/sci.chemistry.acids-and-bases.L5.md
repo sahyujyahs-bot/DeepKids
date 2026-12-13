@@ -212,7 +212,7 @@ Why are so many molecules of life called acids: amino acids, fatty acids, nuclei
 - e.g. Amla pickle, called nellikai in Tamil and usirikaya in Telugu, is sour partly because of ascorbic acid.
 - e.g. Butyric acid is a fatty acid that gives ghee and old butter their smell.
 - e.g. Glutamic acid, an amino acid, gives food a savoury taste. Kikunae Ikeda found it in a seaweed in 1908. Ripe tomato holds a lot of it, and it is part of the savour of rasam.
-- e.g. Scientists use the negative charge of DNA to pull pieces of DNA through a jelly with electricity, and so sort the pieces by length.
+- e.g. DNA is negative, so in a lab it can be pulled by electricity towards the positive end. Scientists put pieces of DNA in a jelly and switch on the electricity. Short pieces slip through the jelly faster than long ones, so the pieces end up in a line sorted by length.
 ### Three meanings of acid · *debated*
 **Definition:** Arrhenius (1887): an acid gives hydrogen ions in water. Brønsted and Lowry (1923): an acid gives a proton to anything. Lewis (1923): an acid takes a pair of electrons.
 
