@@ -65,7 +65,7 @@
 ### Acids and bases · *defined*
 **Definition:** Acids are often sour, like lemon, tamarind and curd. Bases are often slippery, like soap and baking soda.
 
-Acids are often sour, like lemon, tamarind and curd. Bases are often slippery, like soap and baking soda. Mix a pinch of baking soda into lemon juice and the cup fizzes. The acid and the base are working against each other, and the bubbles are carbon dioxide gas. Never taste a liquid to find out what it is. Some acids and bases burn skin and eyes, so this lesson uses only cold kitchen materials.
+Acids are often sour, like lemon, tamarind and curd. Bases are often slippery, like soap and baking soda. Mix a pinch of baking soda into lemon juice and the cup fizzes. The acid and the base are working against each other, and the bubbles are carbon dioxide gas. With vinegar, the fizz is NaHCO3 + CH3COOH → CH3COONa + H2O + CO2. Baking soda and vinegar make sodium acetate, water and carbon dioxide gas. Never taste a liquid to find out what it is. Some acids and bases burn skin and eyes, so this lesson uses only cold kitchen materials.
 - e.g. Tamarind, lemon and curd are acids that you eat. Each is sour in its own way.
 - e.g. Soap feels slippery on wet fingers. Soap and baking soda are bases.
 ### Indicators · *defined*
@@ -78,19 +78,19 @@ An indicator is a dye that has one colour in an acid and another in a base. Soak
 **Definition:** A hydrogen atom is one proton and one electron. An acid gives away the proton and keeps the electron. The lone proton is a hydrogen ion, written H+.
 
 A hydrogen atom is one proton and one electron. An acid gives away the proton and keeps the electron. The lone proton is a hydrogen ion, written H+. A bare proton pulls hard on anything negative, so in water it never floats alone. It attaches at once to a water molecule, and the pair is written H3O+. Chemists often write just H+ for short. Here is the whole reaction for hydrochloric acid: HCl + H2O → Cl− + H3O+. The acid gives its proton to the water and keeps the electron, so it becomes Cl−.
-- e.g. For vinegar: CH3COOH + H2O → CH3COO− + H3O+.
+- e.g. For vinegar: CH3COOH + H2O ⇌ CH3COO− + H3O+. The two-way arrow shows that vinegar's acid gives up its proton only part of the time.
 - e.g. A water molecule is H2O. With an extra proton it becomes H3O+.
 - e.g. A bare proton is about 1 lakh times narrower than a hydrogen atom.
 ### What a base does · *defined*
 **Definition:** A base takes a proton. So an acid is a proton giver and a base is a proton taker.
 
-A base takes a proton. So an acid is a proton giver, and a base is a proton taker. If an acid gives a proton, something must take it. Put vinegar in water. Acetic acid transfers a proton to a water molecule, so acetic acid is the acid and water is the base. Baking soda works the other way. Its working part, bicarbonate, takes a proton from water, so here water is the acid. When water gives a proton away, what is left is a hydroxide ion, written OH−. One molecule can play either part, depending on what it meets. Johannes Brønsted in Denmark and Thomas Lowry in England each published this idea in 1923.
-- e.g. In a fizzing cup of lemon juice and baking soda, citric acid gives protons to bicarbonate. The carbonic acid that forms falls apart into water and carbon dioxide gas, and that is the fizz.
+A base takes a proton. So an acid is a proton giver, and a base is a proton taker. If an acid gives a proton, something must take it. Put vinegar in water. Acetic acid transfers a proton to a water molecule, so acetic acid is the acid and water is the base. Baking soda works the other way. Its working part, bicarbonate, takes a proton from water, so here water is the acid. When water gives a proton away, what is left is a hydroxide ion, written OH−. Baking soda's bicarbonate does this: HCO3− + H2O ⇌ H2CO3 + OH−. Bicarbonate takes a proton from water and leaves a hydroxide ion. Ammonia does it too: NH3 + H2O ⇌ NH4+ + OH−. One molecule can play either part, depending on what it meets. Johannes Brønsted in Denmark and Thomas Lowry in England each published this idea in 1923.
+- e.g. In a fizzing cup of lemon juice and baking soda, citric acid gives protons to bicarbonate. The carbonic acid that forms falls apart into water and carbon dioxide gas, and that is the fizz: H2CO3 → H2O + CO2.
 - e.g. A person can be a teacher in one room and a student in another. Being an acid is a part that a molecule plays in a meeting.
 ### Old names for acids and alkalis · *defined*
 **Definition:** 'Acid' comes from the Latin word acidus, sour. 'Alkali' comes from the Arabic al-qali, the ashes of a plant. An alkali is a base that dissolves in water. Both words describe what the materials do, and not what they are made of.
 
-'Acid' comes from the Latin word acidus, sour. 'Alkali' comes from the Arabic al-qali, the ashes of a plant. An alkali is a base that dissolves in water. Both words name what the materials do, not what they are made of. Cooks across India sour food with tamarind, kokum, lime and curd. Each holds a different acid, though the cooks did not know it. Ash from burnt plants, stirred into water, gives a slippery liquid that cleans cloth and helps make soap. The Sushruta Samhita, a medical text of ancient India, tells how to make an alkali called kshara from the ash of plants. It also tells how to test the alkali and use it in treatment. People knew very well what acids and alkalis do. Nobody yet knew why.
+'Acid' comes from the Latin word acidus, sour. 'Alkali' comes from the Arabic al-qali, the ashes of a plant. An alkali is a base that dissolves in water. Both words name what the materials do, not what they are made of. Cooks across India sour food with tamarind, kokum, lime and curd. Each holds a different acid, though the cooks did not know it. Ash from burnt plants, stirred into water, gives a slippery liquid that cleans cloth and helps make soap. The Sushruta Samhita, a medical text of ancient India, tells how to make an alkali called kshara from the ash of plants. Plant ash holds carbonate, which takes a proton from water: CO3 2− + H2O ⇌ HCO3− + OH−. That leaves hydroxide ions, which is why ash water is slippery. It also tells how to test the alkali and use it in treatment. People knew very well what acids and alkalis do. Nobody yet knew why.
 - e.g. Papad khar, called appalakaram in Tamil, is an alkaline salt from plant ash that some Indian kitchens add to papad dough.
 - e.g. Tamarind holds tartaric acid, lemon holds citric acid, and curd and buttermilk hold lactic acid.
 - e.g. In the 1660s Robert Boyle listed tests for acids. They taste sour, dissolve some metals, turn some plant dyes red, and lose these powers when mixed with an alkali.
@@ -100,7 +100,7 @@ A base takes a proton. So an acid is a proton giver, and a base is a proton take
 ### How a proton moves through water · *defined*
 **Definition:** A proton in water does not swim. It is passed from one water molecule to the next, so it moves much faster than other ions.
 
-A proton on a water molecule does not stay there. The water molecule passes one of its protons to a neighbour, and that neighbour passes one on to the next. So a positive charge travels through the water, though no single proton goes far. It is like a baton in a relay: the baton moves faster than any runner, because it is passed along. Each pass takes about a trillionth of a second. This is why hydrogen ions travel through water about seven times faster than sodium ions, which must push their way through the crowd of water molecules.
+A proton on a water molecule does not stay there. The water molecule passes one of its protons to a neighbour, and that neighbour passes one on to the next. So a positive charge travels through the water, though no single proton goes far. In symbols: H3O+ + H2O → H2O + H3O+. The proton hops to a neighbouring water molecule, and the charge moves on. It is like a baton in a relay: the baton moves faster than any runner, because it is passed along. Each pass takes about a trillionth of a second. This is why hydrogen ions travel through water about seven times faster than sodium ions, which must push their way through the crowd of water molecules.
 - e.g. A message whispered along a row of children crosses a hall faster than any child could push through the crowd.
 - e.g. Friedrich Kohlrausch in Germany, from the 1870s, measured how fast each kind of ion moves in water. Hydrogen ions came out far ahead of every other ion.
 - e.g. Living cells use streams of protons to drive their power machines.
@@ -116,7 +116,7 @@ Colours say 'acid' or 'base'. A number can say how much. pH is that number: it t
 ### Strong and weak acids · *defined*
 **Definition:** A strong acid transfers its proton to water in almost every molecule. A weak acid does so in only a small share of its molecules, and the rest hold on.
 
-Hydrochloric acid, the acid in a stomach, is strong: every one of its molecules transfers its proton to water. Acetic acid, the acid of vinegar, is weak: most of its molecules keep their proton. Put the same number of molecules in two glasses of water. In the hydrochloric acid glass the pH is 1. In the acetic acid glass only about 1 molecule in 75 has given up its proton, and the pH is about 2.9. So the second glass holds about 75 times fewer free hydrogen ions. 'Strong' and 'weak' tell how readily an acid gives up its proton. They do not say how much acid is in the glass.
+Hydrochloric acid, the acid in a stomach, is strong: every one of its molecules transfers its proton to water. Acetic acid, the acid of vinegar, is weak: most of its molecules keep their proton: CH3COOH + H2O ⇌ CH3COO− + H3O+. The two-way arrow shows that the reaction runs both ways, and most molecules stay as CH3COOH. Put the same number of molecules in two glasses of water. In the hydrochloric acid glass the pH is 1. In the acetic acid glass only about 1 molecule in 75 has given up its proton, and the pH is about 2.9. So the second glass holds about 75 times fewer free hydrogen ions. 'Strong' and 'weak' tell how readily an acid gives up its proton. They do not say how much acid is in the glass.
 - e.g. Citric acid in lemons, tartaric acid in tamarind and lactic acid in curd are all weak acids. Hydrochloric, nitric and sulphuric acids are strong, and are never handled at home.
 - e.g. In ordinary kitchen vinegar, only about 1 acetic acid molecule in every two hundred has transferred its proton to water. The other 199 hold on.
 - e.g. Think of a crowd at a gate. With a strong acid, everyone walks out. With a weak acid, a few leave and the rest stay inside.
@@ -133,27 +133,27 @@ Strength is the share of acid molecules that transfer a proton to water. Concent
 **Definition:** How much harm an acid can do depends on how strong it is, how concentrated it is, and what else it does besides giving protons.
 
 How much harm an acid can do depends on how strong it is, how concentrated it is, and what else it does besides giving protons. Do not read 'weak' as 'safe' or 'strong' as 'dangerous'. A very dilute strong acid at pH 3 is gentler on skin than lemon juice at pH 2. Pure acetic acid, with no water in it, is a weak acid, and it burns skin badly. Kitchen vinegar is the same acid, about 20 times more dilute. So never judge an acid by one word. Kitchen acids and baking soda, in food amounts, are safe with ordinary care. Keep them away from eyes, rinse skin with plenty of water, and never mix cleaning liquids.
-- e.g. Hydrofluoric acid is a weak acid, and it is among the most dangerous of all. The fluoride it carries goes deep into the body and attacks calcium. Only trained people handle it.
+- e.g. Hydrofluoric acid is a weak acid, and it is among the most dangerous of all. The fluoride it carries goes deep into the body and attacks calcium. HF + H2O ⇌ F− + H3O+ shows it giving up only some protons. Ca2+ + 2 F− → CaF2 shows fluoride locking calcium into a solid. Only trained people handle it.
 - e.g. The acid in your stomach is strong. The stomach is safe from it because of a thick lining of mucus.
 - e.g. A dilute strong acid and a concentrated weak acid can have the same pH. Only one of them will use up a lot of baking soda.
 ### pH beyond 0 and 14 · *defined*
 **Definition:** The pH number counts free hydrogen ions. Each whole number lower means 10 times more of them. Very strong, concentrated acids have a pH below 0, and very strong bases have a pH above 14. The neutral pH changes with temperature.
 
-School charts show pH from 0 to 14, but that is only the useful middle. Concentrated hydrochloric acid, as sold to factories, has a pH of about −1, with about 10 times more hydrogen ions than a liquid at pH 0. A strong solution of caustic soda, a base used to make soap, goes above 14, and is never touched. The middle moves too. Neutral means hydrogen ions and hydroxide ions are equal in number. At 25 °C that is pH 7. At body temperature, 37 °C, it is about 6.8, and in very hot water about 6.1. The water is still neutral.
+School charts show pH from 0 to 14, but that is only the useful middle. Concentrated hydrochloric acid, as sold to factories, has a pH of about −1, with about 10 times more hydrogen ions than a liquid at pH 0. A strong solution of caustic soda, a base used to make soap, goes above 14, and is never touched. The middle moves too. Neutral means hydrogen ions and hydroxide ions are equal in number. At 25 °C that is pH 7. At body temperature, 37 °C, it is about 6.8, and in very hot water about 6.1. The water is still neutral. Water splits a tiny bit on its own: H2O + H2O ⇌ H3O+ + OH−. Two water molecules swap a proton, so hydrogen ions and hydroxide ions always appear in equal numbers. When a strong acid meets a strong base, they join back into water: H3O+ + OH− → 2 H2O.
 - e.g. Blood at pH 7.4 is slightly basic. Neutral water at body temperature is about pH 6.8.
 - e.g. The liquid in a car battery is about 30 percent sulphuric acid, and its pH is below 0. Never open or touch a battery.
 - e.g. A thermometer shows numbers on a printed scale, and so does a pH chart. The ends of the printed scale are not the ends of nature.
 ### Partner bases · *defined*
 **Definition:** When a weak acid transfers a proton, what is left is its partner base. Acetic acid's partner is acetate. Carbonic acid's partner is bicarbonate.
 
-When a weak acid transfers a proton, what is left is its partner base. What is an acetic acid molecule called after its proton has gone? Chemists call it acetate. Acetate can take a proton back, so it is a base. Acetic acid and acetate are a partner pair, and in vinegar the two turn into each other all the time. Now add a little baking soda, less than the vinegar can use up. It takes protons from some of the acetic acid, and the glass fizzes. The glass now holds plenty of both partners.
+When a weak acid transfers a proton, what is left is its partner base. What is an acetic acid molecule called after its proton has gone? Chemists call it acetate. Acetate can take a proton back, so it is a base. Acetic acid and acetate are a partner pair, and in vinegar the two turn into each other all the time: CH3COOH ⇌ CH3COO− + H+. Acetic acid gives a proton and becomes acetate, and acetate can take it back. Now add a little baking soda, less than the vinegar can use up. It takes protons from some of the acetic acid, and the glass fizzes. The steps are CH3COOH + HCO3− → CH3COO− + H2CO3. Then H2CO3 → H2O + CO2. Bicarbonate takes the proton, and the carbonic acid that forms falls apart into water and carbon dioxide. The glass now holds plenty of both partners.
 - e.g. Carbonic acid and bicarbonate are a partner pair in fizzy water and in your blood.
 - e.g. Sodium acetate, the partner of vinegar's acid joined with sodium, is the material inside click-to-heat hand warmers.
 - e.g. The lesson on reactions that go both ways explains how the two partners reach a steady balance.
 ### Buffers · *defined*
 **Definition:** A buffer is a liquid that holds a pair of partners in good amounts. Added acid is soaked up by the partner base. Added base is soaked up by the weak acid.
 
-A buffer is a liquid that holds a pair of partners in good amounts. Added acid is soaked up by the partner base, and added base by the weak acid. Take a glass of pure water at pH 7 and add a squeeze of acid. The pH falls to 3, which means 10,000 times more free hydrogen ions. Now take a glass with acetic acid and acetate together, at pH 4.76, and add the same squeeze. The pH falls only to about 4.74. The protons you added met acetate, which took them and became acetic acid. Acetic acid is weak, so it keeps most of them. Add a base instead, and acetic acid gives protons to it.
+A buffer is a liquid that holds a pair of partners in good amounts. Added acid is soaked up by the partner base, and added base by the weak acid. Take a glass of pure water at pH 7 and add a squeeze of acid. The pH falls to 3, which means 10,000 times more free hydrogen ions. Now take a glass with acetic acid and acetate together, at pH 4.76, and add the same squeeze. The pH falls only to about 4.74. The protons you added met acetate, which took them and became acetic acid. Acetic acid is weak, so it keeps most of them. Add a base instead, and acetic acid gives protons to it. Added acid: CH3COO− + H+ → CH3COOH. Added base: CH3COOH + OH− → CH3COO− + H2O. In the first, acetate takes the proton. In the second, acetic acid gives one to hydroxide and makes water.
 - e.g. Eye drops are buffered to match the pH of tears, about 7.4.
 - e.g. Swimming pools use baking soda to keep the water's pH steady.
 - e.g. Milk and curd are buffered by proteins and by lactic acid and its partner, which is why milk does not turn sour all at once.
@@ -167,7 +167,7 @@ For each weak acid there is a pH at which exactly half of its molecules have tra
 ### A buffer has a limit · *defined*
 **Definition:** A buffer can soak up only as much acid as it has partner base. This amount is its capacity. When it is used up, the next small push moves the pH a lot.
 
-A buffer can soak up only as much acid as it has partner base. This amount is its capacity. A buffer cannot soak up acid for ever. Think of a sponge beside a sink. It takes up a lot of spilled water, but once it is full the next spill runs on to the floor. Add lemon juice drop by drop to water with a pinch of baking soda. Bicarbonate soaks up each drop with a small fizz, the pH hardly moves, and cabbage water in the cup keeps its colour. After many drops the bicarbonate is almost used up. A few more drops make the pH fall fast, and the colour jumps to pink. More baking soda in the cup means more capacity. This is what you count in the Drop Count investigation.
+A buffer can soak up only as much acid as it has partner base. This amount is its capacity. A buffer cannot soak up acid for ever. Think of a sponge beside a sink. It takes up a lot of spilled water, but once it is full the next spill runs on to the floor. Add lemon juice drop by drop to water with a pinch of baking soda. Bicarbonate soaks up each drop with a small fizz, the pH hardly moves, and cabbage water in the cup keeps its colour. Each drop does HCO3− + H+ → H2CO3, and then H2CO3 → H2O + CO2. Bicarbonate gets a proton, and the carbonic acid falls apart into water and gas. So each drop uses up some bicarbonate, and after many drops it is almost used up. A few more drops make the pH fall fast, and the colour jumps to pink. More baking soda in the cup means more capacity. This is what you count in the Drop Count investigation.
 - e.g. A pinch of baking soda in a glass of water can soak up dozens of drops of lemon juice. A glass of plain water changes with just a few.
 - e.g. Tap water in many Indian cities carries some natural bicarbonate, so it buffers a little. Hard-water cities have more bicarbonate, so their tap water buffers better.
 - e.g. A bucket with a small leak can hold its level for a long time, and then it runs dry quickly when the supply stops.
@@ -181,7 +181,7 @@ Counting drops until a colour changes is a real method of measuring, called titr
 ### Why indicators change colour · *defined*
 **Definition:** An indicator is a dye that is itself a weak acid. It has one colour when it holds a proton and another when it has given the proton up. So it changes colour around its own balance point.
 
-An indicator dye is itself a weak acid. The dye molecule has one colour while it holds its proton and another after it gives the proton up. So each dye switches near its own balance point. Red cabbage dye has several forms, so it shows many colours. It is pink at pH 2, purple near 6 to 7, blue near 8, and green at 10 or more. Turmeric has one switch. Its yellow dye, curcumin, stays yellow in acids and turns red-brown above about pH 8 to 9. Traditional kumkum is made this way, by mixing turmeric with a base. So the right indicator depends on which part of the pH scale you want to watch.
+An indicator dye is itself a weak acid. The dye molecule has one colour while it holds its proton and another after it gives the proton up. Writing the dye as HIn: HIn ⇌ H+ + In−. HIn is the dye with its proton and In− is the dye without it, so the two forms show the two colours. So each dye switches near its own balance point. Red cabbage dye has several forms, so it shows many colours. It is pink at pH 2, purple near 6 to 7, blue near 8, and green at 10 or more. Turmeric has one switch. Its yellow dye, curcumin, stays yellow in acids and turns red-brown above about pH 8 to 9. Traditional kumkum is made this way, by mixing turmeric with a base. So the right indicator depends on which part of the pH scale you want to watch.
 - e.g. Butterfly pea flowers, called sangu pushpam in Tamil, give a blue water that turns purple and then pink when lemon juice is added.
 - e.g. A cup of black tea, left to cool, turns paler when lemon juice is squeezed in, and darker with a pinch of baking soda.
 - e.g. The base used for traditional kumkum is lime, called chuna. Chuna burns skin and eyes, and children never handle it.
@@ -189,7 +189,7 @@ An indicator dye is itself a weak acid. The dye molecule has one colour while it
 ### Blood as a buffer · *defined*
 **Definition:** Blood stays between pH 7.35 and 7.45. The main buffer is carbonic acid and its partner, bicarbonate, in a ratio of about 1 to 20.
 
-Your muscles make acid all day and all night. They make carbon dioxide, which joins with water to form carbonic acid, and in hard work they make lactic acid too. Yet blood stays between pH 7.35 and 7.45. The main buffer is carbonic acid with its partner, bicarbonate, at about 20 parts to 1, so blood can soak up a lot of acid. Proteins and phosphate help, and so does haemoglobin, the oxygen carrier in red blood cells. The limits are narrow. A person cannot live long if blood falls below about pH 6.8 or rises above about 7.8.
+Your muscles make acid all day and all night. They make carbon dioxide, which joins with water to form carbonic acid, and in hard work they make lactic acid too. Yet blood stays between pH 7.35 and 7.45. The main buffer is carbonic acid with its partner, bicarbonate, at about 20 parts to 1, so blood can soak up a lot of acid. The balance is CO2 + H2O ⇌ H2CO3 ⇌ H+ + HCO3−. Carbon dioxide and water make carbonic acid. Carbonic acid gives a proton and bicarbonate. Added acid is soaked up by HCO3− + H+ → H2CO3. Proteins and phosphate help, and so does haemoglobin, the oxygen carrier in red blood cells. The limits are narrow. A person cannot live long if blood falls below about pH 6.8 or rises above about 7.8.
 - e.g. During a hard run, muscles make lactic acid. Bicarbonate in the blood takes the protons, and the carbonic acid that forms leaves as carbon dioxide in the breath.
 - e.g. A change of 0.1 in blood pH is about a 26 percent change in hydrogen ions.
 - e.g. People who live at 3,500 metres in Leh breathe more than people on the coast, and carry less bicarbonate in their blood.
@@ -199,7 +199,7 @@ Your muscles make acid all day and all night. They make carbon dioxide, which jo
 ### Breath and kidneys · *defined*
 **Definition:** Carbon dioxide in the blood makes carbonic acid. So breathing out more carbon dioxide lowers the acid, and breathing less raises it. The kidneys, over hours and days, adjust bicarbonate.
 
-A buffer in a cup runs out. The buffer in blood does not, because the body keeps refilling it in two ways. The first is breath. Each breath out carries carbon dioxide away, and so removes acid. Sensors in the brain notice when blood turns a little more acid and make a person breathe faster at once, with no thought. Do not test this by breathing fast on purpose, because it can make you dizzy or faint. The second way is slower. The kidneys send hydrogen ions out in urine and keep or rebuild bicarbonate, over hours and days. So the buffer in blood is a store that is spent and refilled all day.
+A buffer in a cup runs out. The buffer in blood does not, because the body keeps refilling it in two ways. The first is breath. Each breath out carries carbon dioxide away, and so removes acid: H2CO3 ⇌ H2O + CO2. Breathing out carbon dioxide pulls this to the right, so carbonic acid is used up and the blood turns less acid. Sensors in the brain notice when blood turns a little more acid and make a person breathe faster at once, with no thought. Do not test this by breathing fast on purpose, because it can make you dizzy or faint. The second way is slower. The kidneys send hydrogen ions out in urine and keep or rebuild bicarbonate, over hours and days. So the buffer in blood is a store that is spent and refilled all day.
 - e.g. When you hold your breath for a moment, the urge to breathe comes from rising carbon dioxide, long before oxygen runs low. Never hold your breath in water.
 - e.g. Some people who breathe very fast from fright feel tingling in the fingers. They have breathed out so much carbon dioxide that their blood pH has risen a little.
 - e.g. A person who flies from the coast to Leh breathes faster in the thin air. The kidneys take two or three days to adjust.
@@ -213,13 +213,15 @@ Why are so many molecules of life called acids: amino acids, fatty acids, nuclei
 - e.g. Butyric acid is a fatty acid that gives ghee and old butter their smell.
 - e.g. Glutamic acid, an amino acid, gives food a savoury taste. Kikunae Ikeda found it in a seaweed in 1908. Ripe tomato holds a lot of it, and it is part of the savour of rasam.
 - e.g. DNA is negative, so in a lab it can be pulled by electricity towards the positive end. Scientists put pieces of DNA in a jelly and switch on the electricity. Short pieces slip through the jelly faster than long ones, so the pieces end up in a line sorted by length.
+- e.g. A fatty acid or an amino acid gives its proton like this: RCOOH + H2O ⇌ RCOO− + H3O+. R is the rest of the molecule. The acid end gives a proton to water and keeps a negative charge.
 ### Three meanings of acid · *debated*
 **Definition:** Arrhenius (1887): an acid gives hydrogen ions in water. Brønsted and Lowry (1923): an acid gives a proton to anything. Lewis (1923): an acid takes a pair of electrons.
 
 Chemists keep three answers. Svante Arrhenius, in the 1880s, said that an acid gives hydrogen ions in water. That works for every kitchen acid, and it needs water. Brønsted and Lowry, in 1923, said that an acid gives a proton to anything at all, which covers reactions in other liquids and in gases. Gilbert Lewis, also in 1923, looked at electrons instead. For Lewis, a base offers a pair of electrons and an acid accepts the pair, which covers reactions in which no proton moves at all. Each answer fits more cases than the one before. Arrhenius fits only acids in water. Brønsted and Lowry also fit other liquids and gases. Lewis also fits reactions where no proton moves. Chemists use whichever answer fits the job.
 - e.g. Lemon juice in water is an acid by all three answers.
-- e.g. Trained teachers sometimes show two gases, ammonia and hydrogen chloride, meeting as a white smoke. A proton is transferred with no water present. Never try this, because both gases hurt eyes and lungs.
-- e.g. A gas called boron trifluoride has no hydrogen at all. It joins with ammonia by accepting a pair of electrons, so it is an acid only by Lewis's answer.
+- e.g. Trained teachers sometimes show two gases, ammonia and hydrogen chloride, meeting as a white smoke. A proton is transferred with no water present: NH3 + HCl → NH4Cl. Ammonia takes the proton from hydrogen chloride and a white solid forms. Never try this, because both gases hurt eyes and lungs.
+- e.g. A gas called boron trifluoride has no hydrogen at all. It joins with ammonia by accepting a pair of electrons, so it is an acid only by Lewis's answer: BF3 + NH3 → F3B–NH3. Ammonia offers its pair of electrons and boron trifluoride accepts it.
+- e.g. In water, Arrhenius's answer for hydrochloric acid is HCl → H+ + Cl−. The acid gives hydrogen ions in water.
 - **Svante Arrhenius, Sweden, 1884 to 1887:** His examiners at Uppsala gave his thesis the lowest passing mark. Wilhelm Ostwald in Riga supported him, and he won the 1903 Nobel Prize in Chemistry. In his view, an acid is whatever gives hydrogen ions in water.
 - **Johannes Brønsted in Denmark and Thomas Lowry in England, 1923:** An acid is a proton giver and a base a proton taker, in any liquid or gas. This made the idea of partner pairs possible.
 - **Gilbert Lewis, USA, 1923:** The key is the electron pair and not the proton. A base offers a pair and an acid takes it. This covers many reactions in metals and in organic chemistry.
@@ -407,7 +409,7 @@ Outside, the snow on the high peaks turned gold, and then pink, and then grey.
   *Parent says:* Cup B has some baking soda. Count drops in fives. The cup fizzes as it soaks up the sour liquid. Stop at pink, or at 150 drops.  
   *Child mode:* Drop lemon juice into cup B, counting in fives. Stop at pink or at 150.
   - Ask: What happened to the colour in the first 20 drops, and what happened near the end? (good: It hardly changed at first. Near the end it jumped to pink as the baking soda ran out.)
-  - Note: Expect dozens of drops. Our rough sums say about 30 to 150, but these sums were worked out on paper and not tested in a kitchen. Your own count may fall outside this range, depending on the size of the drop and on the lemon. Trust only the ratio between the cups. The colour changes slowly from blue-green to purple, and then jumps to pink near the end. If the cup is not pink at 150 drops, write 150 and a plus sign.
+  - Note: Each drop does HCO3− + H+ → H2CO3, and then H2CO3 → H2O + CO2. Bicarbonate takes the proton, and the carbonic acid falls apart into water and the gas you see as fizz. Expect dozens of drops. Our rough sums say about 30 to 150, but these sums were worked out on paper and not tested in a kitchen. Your own count may fall outside this range, depending on the size of the drop and on the lemon. Trust only the ratio between the cups. The colour changes slowly from blue-green to purple, and then jumps to pink near the end. If the cup is not pink at 150 drops, write 150 and a plus sign.
 - **s7 (10 min)**  
   *Parent does:* Do cup C the same way. Count in fives. Stop when it turns pink, or at 150 drops. If you reach 150 and it is not pink, write 150 and a plus sign.  
   *Parent says:* Cup C has twice the baking soda. Before you start, guess: will it need about the same drops as cup B, or about double? Then test.  
@@ -418,7 +420,7 @@ Outside, the snow on the high peaks turned gold, and then pink, and then grey.
   *Parent does:* Write the three counts. Work out cup B divided by cup A, and cup C divided by cup B. Write three lines: what I think, what I saw, and why. Then pour the liquids down the sink and wash the cups.  
   *Parent says:* How many times more drops did cup B need than cup A? What about C and B? Write what you thought, what you saw and why.  
   *Child mode:* Write the three counts. Divide B by A, and C by B. Write what you saw.
-  - Note: This test cannot show how much lemon juice acid there is in one drop, only how the cups compare. A drop count is a rough measure, since drops vary. The baking soda cup is itself a buffer of bicarbonate and carbonic acid, the same pair that holds blood steady.
+  - Note: This test cannot show how much lemon juice acid there is in one drop, only how the cups compare. A drop count is a rough measure, since drops vary. The baking soda cup is itself a buffer of bicarbonate and carbonic acid, the same pair that holds blood steady. The pair is CO2 + H2O ⇌ H2CO3 ⇌ H+ + HCO3−. Carbon dioxide and water make carbonic acid, which gives a proton and bicarbonate.
   - Think: Cup A and cup B ended in the same pink. What is different about how they got there?
 
 ## Activities
@@ -542,11 +544,11 @@ Outside, the snow on the high peaks turned gold, and then pink, and then grey.
 ### Protons, strong and weak, and buffers (core) (core, 15 questions)
 1. (mcq) What does an acid hand to water?  
    Options: An electron / A proton, which is a bare hydrogen ion / A water molecule / A whole hydrogen atom  
-   **Answer:** A proton, which is a bare hydrogen ion. *Why:* A hydrogen atom is one proton and one electron. In the reaction, an acid transfers the proton and keeps the electron.
+   **Answer:** A proton, which is a bare hydrogen ion. *Why:* A hydrogen atom is one proton and one electron. In the reaction, an acid transfers the proton and keeps the electron: HCl + H2O → Cl− + H3O+. The acid gives its proton to water and becomes Cl−.
 2. (fill) Red cabbage water is purple. A few drops of lemon juice turn it ____.  
    **Answer:** ['pink']. *Why:* Cabbage dye turns pink in an acid and blue or green in a base. It is an indicator.
 3. (truefalse) Water can be an acid in one meeting and a base in another.  
-   **Answer:** True. *Why:* True. Water gives a proton to ammonia and takes one from vinegar's acid, so it plays both parts.
+   **Answer:** True. *Why:* True. Water gives a proton to ammonia and takes one from vinegar's acid, so it plays both parts. NH3 + H2O ⇌ NH4+ + OH− shows water giving a proton. CH3COOH + H2O ⇌ CH3COO− + H3O+ shows water taking one.
 4. (sort) Sort each fact by what it tells you.  
    **Answer:** 1 in 75 acetic acid molecules transfers its proton → Strength; a litre holds only a few grams of the acid → Concentration; every hydrochloric acid molecule transfers its proton → Strength; 70 grams of baking soda can be used up by a litre of vinegar → Concentration; lactic acid in curd transfers only a few protons → Strength; a bucket has only a few drops of a strong acid → Concentration. *Why:* Strength is the share of molecules that transfer a proton. Concentration is how many molecules there are in the litre.
 5. (match) Match each word to its meaning.  
@@ -563,12 +565,12 @@ Outside, the snow on the high peaks turned gold, and then pink, and then grey.
    **Answer:** 4. *Why:* 300 ÷ 75 = 4.
 11. (mcq) A buffer holds a weak acid and its partner. What happens when a base is added?  
    Options: The pH jumps at once / The partner base gives protons to the base / Both partners disappear / The weak acid gives protons to the base  
-   **Answer:** The weak acid gives protons to the base. *Why:* A base wants protons. The weak acid in the buffer supplies them, so the base is used up and the pH hardly moves.
+   **Answer:** The weak acid gives protons to the base. *Why:* A base wants protons. The weak acid in the buffer supplies them, so the base is used up and the pH hardly moves. In symbols, CH3COOH + OH− → CH3COO− + H2O: the acid gives its proton to the base and water forms.
 12. (truefalse) A buffer can soak up acid for ever.  
    **Answer:** False. *Why:* False. A buffer holds only as much partner base as it has. When this is used up, the pH changes fast.
 13. (mcq) What does breathing do for blood pH?  
    Options: It removes carbon dioxide, which makes carbonic acid / It stores protons in the lungs / It has no effect on blood pH / It adds oxygen, which makes the blood basic  
-   **Answer:** It removes carbon dioxide, which makes carbonic acid. *Why:* Carbon dioxide in the blood forms carbonic acid. Breathing out more carbon dioxide lowers the acid and raises the pH a little.
+   **Answer:** It removes carbon dioxide, which makes carbonic acid. *Why:* Carbon dioxide in the blood forms carbonic acid. Breathing out more carbon dioxide lowers the acid and raises the pH a little. The carbonic acid balance is CO2 + H2O ⇌ H2CO3: blowing out CO2 pulls it to the left, so there is less acid.
 14. (fill) In a drop count, the more baking soda in the cup, the ____ drops it soaks up before changing colour.  
    **Answer:** ['more']. *Why:* A bigger store of partner base soaks up more.
 15. (odd) Which is not a definition chemists use today? Proton giver. Electron-pair taker. Oxygen holder. Giver of hydrogen ions in water.  
@@ -585,7 +587,7 @@ Outside, the snow on the high peaks turned gold, and then pink, and then grey.
    Options: Carbonic acid and bicarbonate / Ammonium and ammonia / Acetic acid and acetate / Pure water  
    **Answer:** Acetic acid and acetate. *Why:* A buffer works best close to the acid's own balance point. 4.8 is the nearest to 5.
 5. (write) Blood gets acid from muscles all day. Describe two ways the body keeps its pH steady, and say which acts faster.  
-   **Answer:** Breathing blows out carbon dioxide and acts in seconds. The kidneys adjust bicarbonate and act over hours and days. Breathing is faster.. *Why:* A strong answer names both helpers and gives the difference in speed.
+   **Answer:** Breathing blows out carbon dioxide and acts in seconds. The kidneys adjust bicarbonate and act over hours and days. Breathing is faster.. *Why:* A strong answer names both helpers and gives the difference in speed. Breath moves this balance: H2CO3 ⇌ H2O + CO2.
 6. (draw) Draw a graph: drops added across, colour or pH up. Show plain water and a baking soda cup, and where each jumps.  
    **Answer:** Two lines. Plain water: a quick fall after a few drops. Baking soda cup: a long flat part and then a sudden fall after many drops.. *Why:* The flat part is the store being spent. The jump is where it runs out.
 7. (perspective) What makes muscles feel sore and tired?  
@@ -610,7 +612,7 @@ Outside, the snow on the high peaks turned gold, and then pink, and then grey.
    **Answer:** Hydrochloric acid, because it is a strong acid. The other three are weak acids.. *Why:* The first three transfer only a few protons. Hydrochloric acid transfers almost all.
 ### Sums, wording and open questions (challenge) (challenge, 15 questions)
 1. (fill) pH = 6.1 plus a power of ten. For a ratio of 10 to 1 the power is 1. pH = ____.  
-   **Answer:** ['7.1']. *Why:* In blood, the ratio is bicarbonate to carbonic acid. 6.1 + 1 = 7.1. A ratio of 20 to 1, with a power of 1.3, gives 7.4.
+   **Answer:** ['7.1']. *Why:* In blood, the ratio is bicarbonate to carbonic acid, partners in CO2 + H2O ⇌ H2CO3 ⇌ H+ + HCO3−. 6.1 + 1 = 7.1. A ratio of 20 to 1, with a power of 1.3, gives 7.4.
 2. (mcq) A big pool uses more baking soda than a small one to hold its pH. Why?  
    Options: Baking soda gets weaker in a big pool / Big pools make more acid / A bigger store soaks up more acid before it runs out / The pH meter reads higher  
    **Answer:** A bigger store soaks up more acid before it runs out. *Why:* More water means more acid arrives, so the store must be larger to last as long.
@@ -620,7 +622,7 @@ Outside, the snow on the high peaks turned gold, and then pink, and then grey.
    **Answer:** Both views agree that the sea's pH is falling and that this can harm some shell and coral builders. They differ only in the words. A good answer picks words and says what those words may make people think.. *Why:* The science is settled. Only the wording is discussed, and both sides accept the measurements.
 5. (mcq) Boron trifluoride has no hydrogen, yet it acts as a strong acid in one definition. Which one?  
    Options: Arrhenius, in which an acid gives hydrogen ions / Lewis, in which an acid takes a pair of electrons / Brønsted and Lowry, in which an acid gives protons / Lavoisier, in which an acid has oxygen  
-   **Answer:** Lewis, in which an acid takes a pair of electrons. *Why:* Boron trifluoride takes an electron pair, so it is an acid in Lewis's sense. It has no proton to give.
+   **Answer:** Lewis, in which an acid takes a pair of electrons. *Why:* Boron trifluoride takes an electron pair, so it is an acid in Lewis's sense. It has no proton to give: BF3 + NH3 → F3B–NH3. Ammonia offers its pair of electrons and BF3 accepts it.
 6. (truefalse) Chemists have settled on one true definition of an acid.  
    **Answer:** False. *Why:* False. Chemists keep three, because each works best in its own place.
 7. (draw) Draw two arrows, breath and kidneys, showing how each acts on blood pH. Label the speed of each.  
@@ -656,7 +658,7 @@ Outside, the snow on the high peaks turned gold, and then pink, and then grey.
    **Answer:** It is a base. *Why:* Turmeric stays yellow in acids and turns red-brown in bases such as soapy water. A colour can tell which kind of material is in the wash.
 2. (mcq) A hydrogen ion in water is really a bare proton attached to what?  
    Options: An electron / A second proton / An oxygen atom on its own / A water molecule  
-   **Answer:** A water molecule. *Why:* A bare proton pulls hard, so it hooks onto a water molecule at once and makes H3O+. It never swims alone.
+   **Answer:** A water molecule. *Why:* A bare proton pulls hard, so it hooks onto a water molecule at once and makes H3O+: H+ + H2O → H3O+. The proton joins a water molecule. It never swims alone.
 3. (mcq) A particle gives a proton away in one meeting and takes one in another. What does this show about 'acid'?  
    Options: Being an acid is a part played in a meeting / Acids are a fixed kind of material / Some particles are broken / Water is a stronger acid than vinegar  
    **Answer:** Being an acid is a part played in a meeting. *Why:* Water gives a proton to ammonia and takes one from vinegar's acid. So the same particle can be an acid or a base, depending on whom it meets.
@@ -689,18 +691,18 @@ Outside, the snow on the high peaks turned gold, and then pink, and then grey.
    **Answer:** Which of three definitions of an acid is the true one. *Why:* Chemists use three definitions, each for its own job, and no one has a final answer. The other three are settled.
 
 ## Applications
-- Dairies in India use the drop-count idea to decide whether milk is fresh enough to accept. Sour milk takes more drops of base.
+- Dairies in India use the drop-count idea to decide whether milk is fresh enough to accept. Sour milk takes more drops of base. Lactic acid and sodium hydroxide react as CH3CH(OH)COOH + NaOH → CH3CH(OH)COONa + H2O. Lactic acid and the base make a salt and water, so each drop of base uses up some lactic acid.
 - Look at an eye-drop bottle at home and find the word buffer. It is there so that the drops do not sting.
 - Ask at a swimming pool what they add to keep the water steady, and why.
-- Hospitals in India measure the pH and bicarbonate in blood from very ill people. The numbers show whether breathing or kidneys need help.
-- Fruit salt and antacid tablets use baking soda or similar bases to take protons from stomach acid. They work by the same sums as your drop count.
+- Hospitals in India measure the pH and bicarbonate in blood from very ill people. The numbers show whether breathing or kidneys need help. The blood buffer is CO2 + H2O ⇌ H2CO3 ⇌ H+ + HCO3−, so more carbon dioxide means more acid.
+- Fruit salt and antacid tablets use baking soda or similar bases to take protons from stomach acid. They work by the same sums as your drop count. For baking soda: NaHCO3 + HCl → NaCl + H2O + CO2. For magnesia: Mg(OH)2 + 2 HCl → MgCl2 + 2 H2O. Each base takes protons from stomach acid and makes salt and water.
 - Papad khar, called appalakaram in Tamil, is an alkaline salt made from plant ash. Some Indian kitchens add it to papad dough. Ask a grown-up if your family uses it.
 
 ## Spotted around us
 - Squeeze a lemon over rice or add tamarind to rasam. Notice the smell. Think that each holds a different acid, and that the cook did not know it.
 - A grown-up warms milk until it feels just warm to a finger. Stir a little curd into the cup, and watch the milk set into curd the next morning. Notice the sour smell of the curd. The microbes in the curd make lactic acid.
-- Watch a baking soda and lemon fizz in a cup. Notice the bubbles, which are carbon dioxide. The baking soda is taking protons from the lemon's acid.
-- Look for an eno or fruit salt packet at home, and notice that it fizzes in water. It holds a mix of an acid and baking soda, so the fizz happens when it is wet.
+- Watch a baking soda and lemon fizz in a cup. Notice the bubbles, which are carbon dioxide. The baking soda is taking protons from the lemon's acid. With vinegar: NaHCO3 + CH3COOH → CH3COONa + H2O + CO2. It makes sodium acetate, water and carbon dioxide gas.
+- Look for an eno or fruit salt packet at home, and notice that it fizzes in water. It holds a mix of an acid and baking soda, so the fizz happens when it is wet. In water the bicarbonate takes protons from the acid: HCO3− + H+ → H2CO3, then H2CO3 → H2O + CO2. The bubbles are carbon dioxide.
 - Sit down and hold your breath for a few seconds, only as long as is comfortable. Notice the urge to breathe. It comes from carbon dioxide piling up, not from running out of oxygen. Never do this in water.
 - Look at the turmeric stain on a white cloth after a curry. Notice that it turns red-brown in soapy wash water and yellow again in lemon juice.
 

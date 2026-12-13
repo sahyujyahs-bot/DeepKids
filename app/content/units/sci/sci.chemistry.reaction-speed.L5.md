@@ -1,9 +1,9 @@
 # Why reactions are fast or slow: collisions, activation energy, enzymes, light, and filming a reaction
 `sci.chemistry.reaction-speed.L5`
 
-**Summary.** A newspaper can lie in a cupboard for fifty years, surrounded by oxygen, and never catch fire, yet milk turns to curd overnight. Why does one change wait and the other hurry? In this lesson you set curd in four places and find out where the change goes fastest. You learn that molecules must collide hard enough to get over a hill of energy, and that living cells make enzymes to lower it. Light can lift molecules over it too, and laser flashes can film a bond breaking in a millionth of a billionth of a second.
+**Summary.** Molecules react only when they collide hard enough and the right way round, enough to climb an energy hill called the activation energy. Heat, a catalyst or light can each help molecules over it. Living cells make enzymes, catalysts that fit one molecule in a pocket and work best at one temperature. Laser flashes only femtoseconds long have filmed a bond breaking. Scientists still argue about how much tunnelling adds to the speed of enzymes.
 
-**Intro.** *Put a small piece of plain idli, roti or boiled rice in your mouth. Do not swallow. Chew slowly for two whole minutes. What happens to the taste?* Most people find that the plain food begins to taste a little sweet. Starch is turning into sugar in your mouth. In a tumbler of plain water, that change would take far longer than anyone could wait. Something in your saliva makes it happen in two minutes. The Class 4 lesson on reaction speed showed that heat, stirring, powdering and crowding change how fast a reaction goes. Today you find out why they work, and meet the fastest helpers known.
+**Intro.** *Put a small piece of plain idli, roti or boiled rice in your mouth. Do not swallow. Chew slowly for two whole minutes. What happens to the taste?* Most people find that the plain food starts to taste a little sweet. That is starch turning into sugar, helped by an enzyme in your saliva. Today you will also watch milk turn to curd at 3, 6 and 9 hours in four different places. Then you roll a marble over a high and a low ridge to see an energy hill for yourself. Along the way you meet equations that show what changes in each reaction.
 
 ## Learning outcomes
 0. I can explain that a reaction happens only when particles collide, hard enough and the right way round.
@@ -16,7 +16,7 @@
 7. I can plan a fair test of where curd sets fastest, and explain the result.
 
 ## Terms
-- **Reaction**: A change in which atoms are rearranged to make new substances. *e.g.* Milk turning to curd is a change that bacteria bring about.
+- **Reaction**: A change in which atoms are rearranged to make new substances. *e.g.* Hydrogen burning in oxygen is a reaction: 2 H2 + O2 → 2 H2O.
 - **Particle**: A very small piece of matter, such as an atom or a molecule. *e.g.* A particle of sugar in tea is far too small to see.
 - **Molecule**: A group of atoms joined by bonds that moves about as one piece. *e.g.* A water molecule is two hydrogen atoms and one oxygen atom.
 - **Collision**: When two particles meet and hit each other. *e.g.* In a room, one air molecule collides with others several billion times a second.
@@ -27,25 +27,25 @@
 - **Activation energy**: The smallest amount of energy that colliding particles need for a reaction to happen. *e.g.* A newspaper in air could burn, but it needs a first push of heat.
 - **Temperature**: A measure of how fast, on average, the particles of a substance are moving. *e.g.* Milk at 40 degrees Celsius has faster particles than milk at 5 degrees.
 - **Transition state**: The arrangement of atoms at the top of the energy hill, when old bonds are partly broken and new bonds are partly made. *e.g.* A high jumper at the top of the jump is in neither the run-up nor the landing.
-- **Catalyst**: A substance that speeds a reaction by giving it a lower path over the energy hill. It is not used up. *e.g.* A block coated with platinum in a car's exhaust pipe is a catalyst.
+- **Catalyst**: A substance that speeds a reaction by giving it a lower path over the energy hill. It is not used up. *e.g.* Nickel speeds up the adding of hydrogen to oil when vanaspati is made.
 - **Catalytic converter**: A block in a vehicle's exhaust pipe, coated with catalyst metals, that turns poisonous gases into less harmful ones. *e.g.* Every new autorickshaw and car has a catalytic converter.
-- **Enzyme**: A protein made by a living cell that acts as a catalyst for one particular reaction. *e.g.* Amylase in your saliva is an enzyme.
+- **Enzyme**: A protein made by a living cell that acts as a catalyst for one particular reaction. *e.g.* Catalase in your cells breaks down hydrogen peroxide: 2 H2O2 → 2 H2O + O2.
 - **Protein**: A long chain molecule, made of amino acids, folded into an exact shape. *e.g.* Egg white and hair are mostly protein.
 - **Starch**: A long chain of sugar units that plants store. It is in rice, wheat and potato. *e.g.* Plain idli, roti and boiled rice are full of starch.
 - **Amylase**: The enzyme in saliva that cuts starch into sugar. *e.g.* A chewed piece of plain rice tastes sweet because of amylase.
 - **Saliva**: The watery liquid in your mouth, made by glands under the tongue and in the cheeks. *e.g.* Saliva makes dry food wet and starts digesting starch.
 - **Active site**: The pocket on an enzyme where the reaction happens. *e.g.* The active site of amylase fits starch and nothing else.
-- **Substrate**: The molecule that an enzyme works on. *e.g.* Starch is the substrate of amylase.
+- **Substrate**: The molecule that an enzyme works on. *e.g.* Lactose, the milk sugar, is the substrate of lactase.
 - **Lactase**: The enzyme that cuts milk sugar. *e.g.* Many adults make little lactase, so plain milk can upset their stomachs.
 - **Optimum temperature**: The temperature at which an enzyme works fastest. *e.g.* For the enzymes in your body it is close to 37 degrees Celsius.
 - **Denature**: To lose the folded shape that a protein needs, so that it stops working. *e.g.* Too much heat denatures the enzymes in curd bacteria.
 - **Bacteria**: Tiny living beings, each made of one cell. Many are helpful, such as the ones that turn milk to curd. *e.g.* The bacteria in curd feed on milk sugar and turn the milk sour.
 - **Inhibitor**: A substance that slows a reaction, often by sitting in an enzyme's pocket. *e.g.* Aspirin is an inhibitor of an enzyme that makes pain signals.
 - **Preserve**: To keep food from spoiling by slowing the changes that spoil it. *e.g.* Salt, oil and sourness preserve a mango pickle.
-- **Photon**: A tiny packet of light energy. *e.g.* One photon gives all its energy to the one molecule that absorbs it.
+- **Photon**: A tiny packet of light energy. *e.g.* A photon of blue light carries more energy than a photon of red light.
 - **Photochemical reaction**: A reaction started by light. *e.g.* Fading of a turmeric stain in sunlight is a photochemical reaction.
 - **Ultraviolet**: Light with more energy than blue light, which we cannot see. *e.g.* Ultraviolet light from the Sun makes your skin produce vitamin D.
-- **Photosynthesis**: The reactions in which plants, algae and some bacteria use light to make sugar from carbon dioxide and water. *e.g.* A tulsi leaf photosynthesises in the sun.
+- **Photosynthesis**: The reactions in which plants, algae and some bacteria use light to make sugar from carbon dioxide and water. *e.g.* A tulsi leaf in the sun does 6 CO2 + 6 H2O → C6H12O6 + 6 O2.
 - **Chlorophyll**: The green substance in leaves that absorbs light for photosynthesis. *e.g.* A leaf looks green because chlorophyll reflects green light.
 - **Retinal**: A small bent molecule in the light-sensing cells of the eye. It straightens when it absorbs a photon. *e.g.* Retinal is made from vitamin A.
 - **Vitamin A**: A substance in carrots, papaya, drumstick leaves and milk that the body uses to make retinal. *e.g.* A person who gets too little vitamin A sees poorly in dim light.
@@ -71,158 +71,158 @@
 - **Gene**: A stretch of DNA that carries one set of instructions for a cell. *e.g.* A change in the gene beside the lactase gene decides whether an adult keeps making lactase.
 
 ## Explanations
-### A reaction can happen only when particles collide · *defined*
+### Collisions come first · *defined*
 **Definition:** Collision theory says that particles, which here means atoms or molecules, must meet before they can react. The more often they collide, the more chances there are for a reaction.
 
-For two substances to react, their particles must touch. Bonds cannot be swapped across a gap. In a gas or a liquid the particles are always moving, so they collide all the time. In the air of your room, one molecule bumps into others several billion times each second. This explains what the Class 4 lesson found. Stirring, powdering a solid and crowding more particles into the same space all make collisions happen more often. More collisions mean more chances to react. But this cannot be the whole story. If every collision led to a reaction, every reaction would be over in an instant. Most are not.
+Two substances can react only if their particles meet. Bonds cannot be swapped across a gap. In a gas or a liquid the particles are always moving, so they bump into each other all the time. One molecule in your room's air collides with others several billion times each second. Stirring, powdering a solid and crowding more particles into the same space all make collisions more frequent. More collisions mean more chances to react. But collisions cannot be the whole story. If every collision led to a reaction, every reaction would be over in an instant. Most are not.
 - e.g. Powdered jaggery dissolves and reacts faster than a lump, because more of its surface can be hit.
+- e.g. Hydrogen and oxygen can sit in a jar for years without forming water: 2 H2 + O2 → 2 H2O. The molecules collide billions of times a second, yet almost none react. The equation shows what would happen if they did.
 - e.g. A crowded bus stop in Bengaluru at 6 in the evening has more bumps between people than the same stop at 6 in the morning.
-- e.g. Hydrogen gas and oxygen gas can sit in a jar at room temperature for years without forming water. The molecules collide billions of times a second.
-### Most collisions do nothing: the particles must hit hard enough and the right way round · *defined*
+### Hard enough, right way round · *defined*
 **Definition:** A successful collision is one that leads to a reaction. The particles must collide with enough energy, and with the right parts facing each other.
 
-Think of two cars on a dodgem track at a fair. Most bumps are gentle and the cars bounce apart unchanged. Molecules are the same. To react, old bonds must first be stretched and loosened, and that takes energy. A slow, gentle collision does not have enough. The molecules bounce off. Direction matters too. A molecule has a shape, and often only one part of it can react. If two molecules meet with the wrong ends together, nothing happens, however hard they hit. So a collision must pass two tests at once. In many reactions at room temperature, fewer than one collision in a billion passes both.
+Most collisions do nothing. To react, old bonds must first be stretched and loosened, and that takes energy. A slow, gentle bump does not have enough, so the molecules bounce apart. Direction matters too. A molecule has a shape, and often only one part of it can react. If two molecules meet with the wrong ends together, nothing happens, however hard they hit. So a collision must pass two tests at once: enough energy, and the right ends facing. Think of two dodgem cars at a fair. Most bumps are gentle and the cars bounce off unchanged. In many reactions at room temperature, fewer than one collision in a billion passes both tests.
 - e.g. A key pushed at a lock sideways does not open it, however hard you push.
 - e.g. A cricket ball must hit the stumps, and hard enough to knock off a bail. A soft roll against the stumps does nothing.
-- e.g. This is why the hydrogen and oxygen in the jar stay as they are: almost no collision is hard enough.
+- e.g. In H2 + I2 → 2 HI, hydrogen and iodine form hydrogen iodide. Only a hard hit with the molecules lined up lets it happen.
 - **Max Trautz in Germany in 1916 and William Lewis in England in 1918:** Each worked out collision theory separately.
-### Activation energy is the hill a reaction must climb before it can go · *defined*
-**Definition:** Activation energy is the smallest amount of energy that colliding particles need for a reaction to happen.
+### Activation energy: the hill · *defined*
+**Definition:** Activation energy is the least energy a collision must carry for the particles to react.
 
-Picture a ball resting in a hollow high on a hillside. Lower down the slope is a deeper hollow. The ball would end up lower if it rolled there. But a small ridge stands in the way. The ball stays where it is until something pushes it over the ridge. Many reactions are like this. The products hold less energy than the starting substances, so the reaction can give out energy overall. But first the old bonds must be loosened, and that costs energy. This cost is called the activation energy. It is the ridge. A newspaper in air is the ball in the upper hollow. It could burn, and it does not, for want of a first push.
+Activation energy is the smallest energy that colliding particles need for a reaction to happen. Picture a ball resting in a hollow high on a hillside, with a deeper hollow lower down. A small ridge stands between them. The ball stays put until something pushes it over the ridge. Many reactions are like this. The products hold less energy than the starting substances, so the reaction gives out energy overall. But first the old bonds must be loosened, and that costs energy. That cost is the ridge. Newspaper is cellulose, and it could burn: (C6H10O5)n + 6n O2 → 6n CO2 + 5n H2O. It does not, for want of a first push, so it can lie in a cupboard for fifty years. The equation shows cellulose and oxygen turning into carbon dioxide and water.
 - e.g. Striking a match gives the first push by rubbing. After that the reaction's own heat keeps it going.
 - e.g. A low ridge means many collisions get over it, and the reaction is fast. A high ridge means few do, and the reaction is slow.
-- e.g. Diamond is slowly able to turn into graphite, the form of carbon in pencils. The ridge is so high that at room temperature it does not happen in billions of years.
+- e.g. Diamond can slowly turn into graphite, the carbon of pencils: C(diamond) → C(graphite). The ridge is so high that at room temperature it does not happen in billions of years.
 - **Svante Arrhenius in Sweden, in 1889:** He proposed that molecules must first gain a certain energy before they can react. His formula links this energy to how the speed of a reaction changes with temperature. The formula is still used every day.
-### A little more heat gets many more molecules over the hill · *defined*
+### Why heat speeds reactions · *defined*
 **Definition:** Temperature measures how fast, on average, the particles of a substance are moving. At any temperature some particles move much faster than the average.
 
-In a tumbler of water, the molecules do not all move at one speed. Most are near the average. A few are much slower and a few are much faster. Only the fastest few have enough energy to get over the hill. Now heat the water a little. The average speed rises only slightly. But the number of very fast molecules rises a great deal. That is why a small change in temperature makes a large change in speed. For many reactions near room temperature, a rise of 10 degrees Celsius roughly doubles the speed. A fridge at 5 degrees is about 25 degrees cooler than an Indian kitchen. So the reactions that spoil food run several times slower inside.
+A little more heat gets many more molecules over the hill. In a tumbler of water the molecules do not all move at one speed. Most are near the average, a few are much slower and a few are much faster. Only the fastest few have enough energy to climb the hill. Heat the water a little and the average speed rises only slightly. But the number of very fast molecules rises a great deal. That is why a small change in temperature makes a large change in speed. For many reactions near room temperature, a rise of 10 degrees Celsius roughly doubles the speed. A fridge at 5 degrees is about 25 degrees cooler than an Indian kitchen, so the reactions that spoil food run several times slower inside.
 - e.g. From 30 to 40 degrees Celsius the average energy of the molecules rises by only 3 per cent, yet many reactions double in speed.
 - e.g. Idli batter rises overnight in a Chennai summer and may need a whole day in a Shimla winter.
-- e.g. A cricket, an insect, chirps faster on a hot night, because the reactions in their muscles and nerves run faster.
-### At the top of the hill is an in-between state that lasts almost no time · *defined*
-**Definition:** The transition state is the arrangement of atoms at the top of the energy hill. Old bonds are partly broken and new bonds are partly made.
+- e.g. A cricket chirps faster on a hot night, because the reactions in its muscles and nerves run faster.
+### The transition state · *defined*
+**Definition:** The transition state is the arrangement of atoms at the very top of the energy hill, between the old molecules and the new ones.
 
-What is happening at the top of the ridge? For an instant the atoms are in neither the old molecules nor the new ones. The old bonds are half broken. The new bonds are half formed. Chemists call this the transition state. It is not a substance. Nobody can collect it in a jar. It holds more energy than what comes before or after, and it falls one way or the other at once. Chemists worked out in 1935 that it must exist. From the speeds at which atoms move, they reckoned it lasts about a tenth of a millionth of a millionth of a second. For fifty years it seemed that nobody would ever watch it.
+At the top of the hill is an in-between arrangement of atoms that lasts almost no time. Old bonds are half broken and new bonds are half made. Chemists call this the transition state. It is not a substance, and nobody can collect it in a jar. It holds more energy than what comes before or after, and it falls one way or the other at once. For hydrogen and iodine it looks like this: H2 + I2 → [H···I···I···H] → 2 HI. The middle part, in brackets, is the transition state, with the atoms loosely joined in one cluster. In 1935 chemists worked out that it must exist. They reckoned it lasts about a tenth of a millionth of a millionth of a second. For fifty years it seemed that nobody would ever watch it.
 - e.g. A high jumper at the top of the jump is neither on the run-up nor on the mat, and cannot stay there.
 - e.g. A coin spinning on its edge will fall to heads or tails. The edge is not a third side you can keep it on.
-- e.g. In the reaction of hydrogen with iodine, for an instant the atoms are loosely joined in one cluster before two new molecules separate.
+- e.g. In the bracket above, the dotted lines mark bonds that are half broken or half formed.
 - **Henry Eyring in the United States, and Michael Polanyi with Meredith Evans in England, in 1935:** They built the theory of the transition state and used it to calculate reaction speeds from the properties of molecules.
-### A catalyst opens a lower path over the hill, and is not used up · *defined*
-**Definition:** A catalyst is a substance that makes a reaction go faster by giving it a path with a lower activation energy. The catalyst is unchanged at the end and can be used again.
+### Catalysts lower the hill · *defined*
+**Definition:** A catalyst is a substance that speeds a reaction by offering an easier route, and is unchanged at the end, so it can work again.
 
-There are two ways to get more molecules over a ridge. One is heat, which gives them more energy. The other is to find a lower pass through the hills. A catalyst does the second. The reacting molecules attach to the catalyst for a moment. Held there, their bonds are loosened, and they react by a different route that needs less energy. The products leave, and the catalyst is free to help the next molecules. One bit of catalyst can do this millions of times. A catalyst does not change where the reaction ends. The same products form, and the same energy is given out overall. Only the time taken changes.
+A catalyst makes a reaction go faster by giving it a path with a lower activation energy. There are two ways to get more molecules over a ridge. Heat gives them more energy. A catalyst finds a lower pass through the hills. The reacting molecules attach to the catalyst for a moment. Held there, their bonds loosen, and they react by a different route that needs less energy. The products leave and the catalyst is free to help the next molecules. One bit of catalyst can do this millions of times. A catalyst does not change where the reaction ends. The same products form and the same energy is given out. Only the time taken changes.
 - e.g. A road through a tunnel reaches the same town as the road over the pass, with less climbing.
-- e.g. In the exhaust pipe of most new cars and many autorickshaws, a block coated with platinum, palladium and rhodium turns poisonous gases into less harmful ones.
-- e.g. Vanaspati and many margarines are made by reacting oil with hydrogen over a nickel catalyst.
+- e.g. Many new cars and autorickshaws have a block coated with platinum, palladium and rhodium in the exhaust. It does 2 CO + 2 NO → 2 CO2 + N2. Poisonous gases become carbon dioxide and nitrogen.
+- e.g. Vanaspati and many margarines are made by adding hydrogen to oil over nickel: C=C + H2 → C–C. The catalyst is not in the equation, because it is not used up.
 - **Elizabeth Fulhame in Britain, in her book 'An Essay on Combustion' of 1794:** She showed by many tests that some reactions need a small amount of water to go, and that the water is formed again at the end. This is seen as one of the first clear descriptions of what was later named catalysis. She worked at home and published the book herself.
 - **Jöns Jacob Berzelius in Sweden, in 1835:** He gathered several such findings and gave the effect its name, catalysis.
-### Enzymes are the catalysts that living cells make · *defined*
-**Definition:** An enzyme is a protein made by a living cell that acts as a catalyst for one particular reaction. A protein is a long chain molecule folded into an exact shape.
+### Enzymes: living catalysts · *defined*
+**Definition:** Enzymes are the catalysts of living cells. Almost all are proteins, long chains folded into exact shapes, and each speeds one reaction.
 
-A living body cannot heat itself to hundreds of degrees to make reactions go. Cells make their own catalysts, called enzymes. Almost all enzymes are proteins. A single human cell holds thousands of kinds, and each kind speeds up one reaction. They are usually much faster than the catalysts people make, and each one is exact about its job. The enzyme in your saliva, called amylase, cuts starch into sugar, which is why a chewed idli turns sweet. Another enzyme, catalase, breaks down a harmful substance in cells, and each one handles millions of molecules every second. Without their enzymes, some reactions that a cell needs would take millions of years. With them, the same reactions take a fraction of a second.
-- e.g. Raw papaya holds an enzyme, papain, that cuts proteins. Cooks rub raw papaya paste on meat to make it tender.
+An enzyme is a protein made by a living cell that acts as a catalyst for one particular reaction. A protein is a long chain molecule folded into an exact shape. A body cannot heat itself to hundreds of degrees to make reactions go, so cells make enzymes instead. A single human cell holds thousands of kinds, and each speeds up one reaction. They are usually much faster than the catalysts people make. The enzyme in your saliva, amylase, cuts starch into sugar: (C6H10O5)n + n/2 H2O → n/2 C12H22O11. That is why a chewed idli turns sweet. The enzyme catalase breaks down a harmful substance in cells: 2 H2O2 → 2 H2O + O2. Each enzyme handles millions of molecules every second. Without them, some reactions a cell needs would take millions of years.
+- e.g. Raw papaya holds an enzyme, papain, that cuts proteins into smaller pieces. Cooks rub raw papaya paste on meat to make it tender.
 - e.g. Fresh pineapple holds a similar enzyme, which is why a lot of it makes the tongue feel sore.
 - e.g. Fireflies make light with an enzyme called luciferase, with almost no heat.
 - **Biochemists who measure reactions without their enzymes, such as Richard Wolfenden's group in the United States:** They heated reactions in sealed tubes to speed them up, then worked back to body temperature. For one reaction needed to build DNA, they estimated a wait of tens of millions of years without the enzyme.
 - **Cooks and brewers across India, long before the word enzyme:** People who made curd, toddy, idli batter, fermented bamboo shoot in the Northeast and ragi malt knew exactly how much time and heat each change needed. They used living catalysts with great skill and explained them in other ways.
-### An enzyme works by shape: the molecule fits into a pocket · *defined*
+### How an enzyme fits its molecule · *defined*
 **Definition:** The active site is the pocket on an enzyme where the reaction happens. The substrate is the molecule that the enzyme works on.
 
-Each enzyme has a pocket on their surface called the active site. The molecule to be changed, called the substrate, fits into the pocket. Other molecules do not fit, which is why one enzyme speeds only one reaction. Inside the pocket, weak attractions hold the substrate in just the position that strains its bonds. The enzyme holds the substrate in the shape of the transition state, the top of the hill. So less extra energy is needed to get there. The bonds change, the new molecules no longer fit, and they drift away. The pocket is empty and ready again. Amylase fits starch and nothing else, and cannot cut the proteins or fats in your food.
-- e.g. Lactase is the enzyme that cuts milk sugar. About two-thirds of the world's adults, and many adults in India, make little lactase after childhood, and milk can upset their stomachs. This is an ordinary way for a human body to be.
+Each enzyme has a pocket on their surface called the active site. The molecule to be changed, the substrate, fits into the pocket. Other molecules do not fit, which is why one enzyme speeds only one reaction. Inside the pocket, weak attractions hold the substrate in just the position that strains its bonds. It is held in the shape of the transition state, the top of the hill, so less extra energy is needed to get there. The bonds change, the new molecules no longer fit, and they drift away. The pocket is empty and ready again. Lactase fits milk sugar: C12H22O11 + H2O → C6H12O6 + C6H12O6. Lactose and water become glucose and galactose, two simpler sugars. Lactase cannot cut anything else.
+- e.g. About two-thirds of the world's adults, and many adults in India, make little lactase after childhood, and milk can upset their stomachs. This is an ordinary way for a human body to be.
 - e.g. Curd and buttermilk are easier for them, because bacteria have already cut much of the milk sugar.
 - e.g. A shoe mould in a cobbler's shop holds leather in the shape it is to take.
 - **Emil Fischer in Germany, in 1894:** He said an enzyme and the substrate fit like a lock and a key: two rigid shapes that match exactly.
 - **Daniel Koshland in the United States, in 1958:** He proposed that the enzyme is flexible and changes shape as the substrate arrives, closing round it as a glove closes round a hand. Measurements of many enzymes support this.
 - **Linus Pauling, in the 1940s:** He argued that the pocket fits the transition state better than it fits the substrate, and that this is where the speed comes from.
-### Every enzyme has a temperature at which they work fastest · *defined*
+### Enzymes and temperature · *defined*
 **Definition:** The optimum temperature of an enzyme is the temperature at which they work fastest. Above it, the enzyme's folded shape comes apart, which is called denaturing.
 
-Heat speeds up every reaction, including one helped by an enzyme. So an enzyme works faster as the temperature rises. But an enzyme is a folded chain, held in shape by weak attractions. Too much heat shakes these apart. The chain unfolds, the pocket is lost, and the enzyme stops working. So there is a best temperature, with slower work on both sides of it. For the enzymes in your body it is close to 37 degrees Celsius. The bacteria who turn milk to curd work fastest at about 40 degrees. In a fridge they are slowed almost to a stop, though they are still alive. Poured into milk that is too hot, they are killed.
+Every enzyme has a temperature at which they work fastest. Heat speeds up every reaction, so an enzyme works faster as the temperature rises. But an enzyme is a folded chain held in shape by weak attractions. Too much heat shakes these apart. The chain unfolds, the pocket is lost and the enzyme stops working. This is called denaturing. So there is a best temperature, with slower work on both sides of it. For the enzymes in your body it is close to 37 degrees Celsius. The bacteria that turn milk to curd work fastest at about 40 degrees. They make lactic acid from the milk sugar: C12H22O11 + H2O → 4 C3H6O3. In a fridge they slow almost to a stop, though they stay alive. Poured into milk that is too hot, they are killed.
 - e.g. Curd sets in about 5 to 8 hours in a warm kitchen, and hardly at all in a fridge.
 - e.g. A bacterium called Thermus aquaticus lives in hot springs. Their enzymes work best at about 70 degrees Celsius.
 - e.g. One of those enzymes is used in laboratories around the world to copy DNA, including in tests for infections such as Covid-19.
 - **Thomas Brock and Hudson Freeze, who found Thermus aquaticus in a hot spring in Yellowstone in the United States, reported in 1969:** Before this, many biologists thought life had an upper temperature limit well below 100 degrees Celsius. Brock showed that 'too hot for life' had been a guess based on the beings people already knew.
-### People slow reactions on purpose, often by blocking an enzyme · *defined*
+### Slowing reactions on purpose · *defined*
 **Definition:** An inhibitor is a substance that slows a reaction. Many inhibitors work by sitting in an enzyme's pocket so that the substrate cannot enter.
 
-Sometimes a slow reaction is what is wanted. Food spoils because bacteria and fungi grow on the food, and their enzymes break the food down. Every way of keeping food slows those enzymes or the beings who make them. A fridge lowers the temperature. Salt and sugar draw water out, and enzymes need water to work. The acid in tamarind, lemon and vinegar pushes enzymes away from the acidity at which they work well. Oil on top of a pickle keeps oxygen out. Many medicines also work by blocking one enzyme. Aspirin blocks an enzyme that makes the body's pain signals. Penicillin blocks an enzyme that bacteria need to build their cell walls.
+Sometimes a slow reaction is what is wanted. Food spoils because bacteria and fungi grow on the food, and their enzymes break it down. Every way of keeping food slows those enzymes or the beings who make them. A fridge lowers the temperature. Salt and sugar draw water out, and enzymes need water to work. The acid in tamarind, lemon and vinegar pushes enzymes away from the acidity at which they work well. Oil on top of a pickle keeps oxygen out. Many medicines also work by blocking one enzyme, an inhibitor sitting in the pocket so the substrate cannot enter. Aspirin blocks an enzyme that makes the body's pain signals. Penicillin blocks an enzyme that bacteria need to build their cell walls.
 - e.g. A mango pickle with enough salt and oil keeps for a year at room temperature. Cut mango alone spoils in a day or two.
 - e.g. A wet spoon dipped in the pickle jar adds water and a few microbes, and that patch may spoil.
 - e.g. Fish is dried in the sun and salted along the coasts of Kerala, Tamil Nadu and Odisha for the same reason.
-### Light can start a reaction by giving one molecule the energy in a single packet · *defined*
+### Light starts reactions · *defined*
 **Definition:** A photochemical reaction is a reaction started by light. Light arrives in packets of energy called photons. One photon gives all its energy to the one molecule that absorbs it.
 
-Heat shares energy out among all the molecules, and only a few get enough. Light works differently. Light arrives in separate packets called photons. When a molecule absorbs one photon, that single molecule gains the whole packet at once. For visible light, one packet is often more than the activation energy. So that molecule goes straight over the hill, even in a cold room. Only light that is absorbed can do this. Light that passes through or bounces off changes nothing. Blue and ultraviolet photons carry more energy than red ones. That is why sunlight fades a curtain, and why the fading is worst where the Sun falls directly.
+Heat shares energy among all the molecules, and only a few get enough. Light works differently. It arrives in separate packets called photons. When a molecule absorbs one photon, that single molecule gains the whole packet at once. For visible light, one packet is often more than the activation energy, so that molecule goes straight over the hill, even in a cold room. Cl2 + light → 2 Cl shows a chlorine molecule splitting into two atoms when it absorbs a photon. Only light that is absorbed can do this. Light that passes through or bounces off changes nothing. Blue and ultraviolet photons carry more energy than red ones. That is why sunlight fades a curtain, and why the fading is worst where the Sun falls directly.
 - e.g. A turmeric stain on a white cloth fades in a day or two on a sunny window sill, and stays for weeks in a cupboard.
 - e.g. Newspaper turns yellow faster in light than in a closed drawer.
 - e.g. Many medicines are sold in brown bottles, which block the high-energy light that would break the medicine down.
 - **Theodor von Grotthuss in 1817 and John William Draper in 1842:** Each found, separately, that only light which a substance absorbs can cause a chemical change in it.
 - **Elizabeth Fulhame, in 1794:** She used sunlight to turn gold and silver salts on cloth into metal, hoping to make cloth of gold. These were among the first recorded light-driven reactions, decades before photography.
-### Photosynthesis is the largest light-driven reaction on Earth · *defined*
+### Photosynthesis · *defined*
 **Definition:** Photosynthesis is the set of reactions in which plants, algae and some bacteria use light to make sugar from carbon dioxide and water. Chlorophyll is the green substance that absorbs the light.
 
-Carbon dioxide and water do not turn into sugar by themselves. That reaction goes uphill. It needs energy put in. A leaf gets the energy from light. Chlorophyll molecules in the leaf absorb photons, mostly red and blue ones. Green light is absorbed least and is reflected, which is why leaves look green. Within a few millionths of a millionth of a second, the energy of a photon is used to pull an electron away from its place. That first step is among the fastest events in biology. After it come dozens of slower steps, each with an enzyme. In the end the plant has made sugar and released oxygen.
+Photosynthesis is the largest light-driven reaction on Earth: 6 CO2 + 6 H2O + light → C6H12O6 + 6 O2. Plants, algae and some bacteria turn carbon dioxide and water into sugar and oxygen. That reaction goes uphill and needs energy put in. A leaf gets the energy from light. Chlorophyll, the green substance, absorbs photons, mostly red and blue ones. Green light is absorbed least and is reflected, which is why leaves look green. Within a few millionths of a millionth of a second, the energy of a photon pulls an electron away from its place. That first step is among the fastest events in biology. Dozens of slower steps follow, each with an enzyme. In the end the plant has made sugar and released oxygen.
 - e.g. A potted plant kept in a dark cupboard for a week turns pale and thin, because no photons arrive.
 - e.g. The enzyme that fixes carbon dioxide into sugar, called rubisco, is slow as enzymes go, handling only a few molecules each second. Plants make a huge amount of rubisco to make up for it.
 - e.g. Seaweed growing deeper in the sea is often red or brown, with other light-absorbing substances that catch the blue-green light that reaches there.
-### Seeing begins with a light-driven reaction in your eye · *defined*
+### Seeing is a light reaction · *defined*
 **Definition:** Retinal is a small molecule in the light-sensing cells of the eye. When retinal absorbs a photon, the molecule changes shape, and this starts the signal to the brain.
 
-You are using a light-driven reaction to read this. At the back of your eye are millions of light-sensing cells. Each holds a protein with a small bent molecule, called retinal, sitting in its pocket. When a photon is absorbed, the retinal straightens. This change of shape takes roughly 200 millionths of a billionth of a second. It is one of the fastest reactions known in any living being. The straightened retinal no longer fits the pocket. The protein is pushed into a new shape, and that starts a chain of signals to the brain. Then enzymes bend the retinal back, which takes much longer. Retinal is made from vitamin A, found in carrots, papaya, drumstick leaves and milk.
+You are using a light-driven reaction to read this. At the back of your eye are millions of light-sensing cells. Each holds a protein with a small bent molecule, retinal, sitting in its pocket. When retinal absorbs a photon, it straightens: bent retinal + light → straight retinal. This change of shape takes roughly 200 millionths of a billionth of a second, one of the fastest reactions known in any living being. The straightened retinal no longer fits the pocket. The protein is pushed into a new shape, and that starts a chain of signals to the brain. Then enzymes bend the retinal back, which takes much longer. Retinal is made from vitamin A, found in carrots, papaya, drumstick leaves and milk.
 - e.g. Walk from bright sunlight into a dark room and you see little for some minutes. Much of your retinal has been straightened and has to be bent back.
 - e.g. A person who gets too little vitamin A sees poorly in dim light.
 - e.g. Ultraviolet light on skin drives another reaction, which makes vitamin D.
 - **George Wald, with Ruth Hubbard, in the United States in the 1950s:** They showed that the only thing light does in seeing is to change the shape of retinal. Everything after that happens in the dark. Wald shared a Nobel Prize in 1967. Hubbard's part in the work was large.
 - **Honeybees, octopuses, crows and other animals with eyes:** Almost every animal with eyes, from a honeybee to an octopus to a crow, uses a retinal molecule in the same way. What differs is which colours of light their proteins are tuned to. A bee's retinal responds to ultraviolet light that human eyes do not sense.
-### A femtosecond is a millionth of a billionth of a second, and atoms move on that scale · *defined*
+### The femtosecond scale · *defined*
 **Definition:** A femtosecond is one millionth of one billionth of a second. Written as a decimal, it has 14 zeros after the point before the 1.
 
-Reactions run over a huge range of times. An iron gate rusts over years. Curd sets in hours. A soda tablet fizzes away in a minute. An explosion is over in thousandths of a second. Underneath all of these, the single event of one bond breaking takes about 10 to 100 femtoseconds. A femtosecond is a millionth of a billionth of a second. It is hard to picture, so compare. One femtosecond is to one second as one second is to about 32 million years. In one femtosecond, light itself travels only about three ten-thousandths of a millimetre, less than the width of most bacteria. A slow reaction is slow because successful collisions are rare. Each one, when it comes, is this quick.
+A femtosecond is one millionth of one billionth of a second. Reactions run over a huge range of times. An iron gate rusts over years: 4 Fe + 3 O2 → 2 Fe2O3, iron and oxygen making rust (real rust also holds water). Curd sets in hours. A soda tablet fizzes away in a minute. One bond breaking takes about 10 to 100 femtoseconds. To picture a femtosecond, one femtosecond is to one second as one second is to about 32 million years. In one femtosecond, light travels only about three ten-thousandths of a millimetre, less than the width of most bacteria. A slow reaction is slow because successful collisions are rare. Each one, when it comes, is this quick.
 - e.g. Rusting: years. Curd: hours. Fizz: a minute. One bond breaking: femtoseconds.
 - e.g. Light takes about 1.3 seconds to reach the Earth from the Moon, and in a femtosecond it does not cross a bacterium.
 - e.g. A year of waiting at a bus stop, and then the bus passes in one second. The slow part is the waiting.
-### Flashes of laser light film a reaction as it happens · *defined*
-**Definition:** Femtochemistry is the study of reactions on the scale of femtoseconds, using very short flashes of laser light as a camera.
+### Filming a reaction with lasers · *defined*
+**Definition:** Femtochemistry films reactions with laser flashes only femtoseconds long.
 
-To photograph a galloping horse without a blur, the camera's shutter must open for less time than the horse takes to move. To photograph atoms in a reaction, the flash must last only femtoseconds. In the 1980s lasers were built that could do it. Ahmed Zewail, who was born in Egypt and worked in California, used two flashes. The first flash starts the reaction in all the molecules at the same instant. The second flash, a few femtoseconds later, takes a reading of where the atoms are. He repeated this with a slightly longer gap each time, and put the readings together like the frames of a film. In 1987 his group watched a bond stretch and break. The transition state had been seen.
+Femtochemistry is the study of reactions on the scale of femtoseconds, using very short laser flashes as a camera. To photograph a galloping horse without a blur, the shutter must open for less time than the horse takes to move. To photograph atoms in a reaction, the flash must last only femtoseconds. In the 1980s lasers were built that could do it. Ahmed Zewail, born in Egypt and working in California, used two flashes. The first starts the reaction in all the molecules at the same instant. The second, a few femtoseconds later, reads where the atoms are. He repeated this with a slightly longer gap each time and put the readings together like the frames of a film. In 1987 his group watched a bond stretch and break. The transition state had been seen.
 - e.g. A dancer under a flashing strobe light at a mela seems frozen in each flash.
 - e.g. To change the gap between the two flashes by one femtosecond, the second flash's path is made longer by about three ten-thousandths of a millimetre.
 - e.g. The same method showed how retinal changes shape in the eye in roughly 200 femtoseconds.
 - **Ahmed Zewail, who received the Nobel Prize in Chemistry in 1999:** He said that before this work, chemists knew the start and the end of a reaction and had to imagine the middle. Now the middle could be measured.
 - **Eadweard Muybridge, who photographed a galloping horse in 1878 with a row of fast cameras:** His pictures settled an old argument by showing that all four hooves leave the ground at once. The method of freezing motion with short exposures is the same. Zewail's shutter was about a million million times faster.
-### Still shorter flashes now follow the electrons themselves · *defined*
+### Attosecond flashes and electrons · *defined*
 **Definition:** An attosecond is one thousandth of a femtosecond. Electrons inside atoms and molecules move on this time scale.
 
-Atoms are heavy compared with electrons. A bond breaks when electrons shift, and electrons move about a thousand times faster than atoms do. To follow them, the flash must be a thousand times shorter again. That unit is the attosecond. There are about as many attoseconds in one second as there have been seconds since the universe began. From 2001 onwards, physicists learnt to make flashes of light a few hundred attoseconds long. In 2023 the Nobel Prize in Physics went to Anne L'Huillier, Pierre Agostini and Ferenc Krausz for this work. With such flashes, scientists have begun to time how long an electron takes to leave an atom. Chemistry may one day be steered at the level of electrons.
+An attosecond is one thousandth of a femtosecond. Atoms are heavy compared with electrons. A bond breaks when electrons shift, and electrons move about a thousand times faster than atoms do. To follow them, the flash must be a thousand times shorter again. There are about as many attoseconds in one second as there have been seconds since the universe began. From 2001 onwards, physicists learnt to make flashes a few hundred attoseconds long. In 2023 the Nobel Prize in Physics went to Anne L'Huillier, Pierre Agostini and Ferenc Krausz for this work. With such flashes, scientists have begun to time how long an electron takes to leave an atom: A → A+ + e−. Chemistry may one day be steered at the level of electrons.
 - e.g. Bond breaking: tens of femtoseconds. Electrons shifting: tens to hundreds of attoseconds.
 - e.g. Anne L'Huillier found in 1987 that laser light passing through a gas comes out with many higher tones of light added. A plucked string also gives higher notes above the main one. Those tones are what make attosecond flashes possible.
 - e.g. An attosecond flash is so short that it is only a few hundred atoms long as it travels.
-### How do enzymes get so fast? Scientists disagree about tunnelling and motion · *debated*
+### Tunnelling and enzymes: a debate · *debated*
 **Definition:** Tunnelling is a measured effect. A very light particle, such as an electron or a hydrogen nucleus, passes through an energy hill without going over the top.
 
-Lowering the hill explains most of what an enzyme does. Some researchers think it is not all. Very light particles follow the rules of quantum mechanics, the physics of very small things. By those rules, a light particle sometimes appears on the far side of a thin energy hill without having had the energy to climb it. This is called tunnelling. It is measured, and it is not in doubt. The debate is about enzymes. In many enzymes a hydrogen is moved from one place to another, and tests suggest that the hydrogen often tunnels. Some scientists say enzymes have been shaped by evolution to help this. Others say tunnelling happens just as much without the enzyme, and adds nothing to the speed-up.
+Lowering the hill explains most of what an enzyme does. Some researchers think it is not all. Very light particles follow the rules of quantum mechanics, the physics of very small things. By those rules, a light particle sometimes appears on the far side of a thin energy hill without having had the energy to climb it. This is called tunnelling. It is measured, and it is not in doubt. The debate is about enzymes. In many enzymes a hydrogen moves from one place to another, and tests suggest that the hydrogen often tunnels. Some scientists say enzymes were shaped by evolution to help this. Others say tunnelling happens just as much without the enzyme and adds nothing to the speed-up.
 - e.g. Replace the hydrogen with a heavier form of hydrogen, and some enzyme reactions slow much more than the hill picture predicts. Heavier particles tunnel far less.
 - e.g. Tunnelling is also how the Sun shines. Hydrogen nuclei in the Sun join though they lack the energy to climb the hill between them.
 - e.g. A ball does not pass through a wall. Tunnelling matters only for the lightest particles and the thinnest hills.
 - **Researchers such as Judith Klinman in the United States and Nigel Scrutton in Britain:** Measurements on many enzymes fit tunnelling best. Small, fast movements of the enzyme may squeeze the two sites together and make tunnelling more likely.
 - **Researchers such as Arieh Warshel, who shared the Nobel Prize in Chemistry in 2013:** Computer models show the same amount of tunnelling in water without the enzyme. The enzyme's power comes from electric charges already arranged in the pocket. They steady the transition state.
 - **A caution that applies to both sides:** Tunnelling is a fact about very light particles. It says nothing about minds or awareness, and claims that quantum physics proves a fact about consciousness go beyond the evidence.
-### The first catalysts of life may have been RNA, and nobody knows · *idea*
+### RNA as the first catalyst? · *idea*
 **Definition:** RNA is a chain molecule, related to DNA, that cells use to carry instructions and to build proteins. A ribozyme is an RNA molecule that acts as a catalyst.
 
-There is a puzzle about how life began. Cells need enzymes to copy their DNA. But enzymes are built from instructions held in DNA. Which came first? In the early 1980s two groups found a possible way out. They found RNA molecules that act as catalysts, with no protein needed. RNA can also carry instructions. So one kind of molecule can do both jobs. This led to the idea of an 'RNA world'. In it, RNA both stored information and speeded reactions, before DNA and proteins took over those tasks. One piece of evidence is inside every cell today. The part of the cell that joins amino acids into proteins has RNA, and not protein, at its working centre.
+There is a puzzle about how life began. Cells need enzymes to copy their DNA, but enzymes are built from instructions held in DNA. Which came first? In the early 1980s two groups found RNA molecules that act as catalysts, with no protein needed. RNA can also carry instructions, so one kind of molecule can do both jobs. This led to the idea of an 'RNA world', in which RNA both stored information and speeded reactions, before DNA and proteins took over. One piece of evidence is inside every cell today. The part of the cell that joins amino acids into proteins has RNA, and not protein, at its working centre. Nobody knows for certain.
 - e.g. Ribozymes are much slower than most protein enzymes, which may be why proteins took over.
 - e.g. In laboratories, researchers have bred RNA molecules that can copy short pieces of other RNA. None can yet copy the whole of themselves.
 - e.g. Clay surfaces and hot vents on the sea floor have also been proposed as early catalysts.
 - **Thomas Cech and Sidney Altman, who found ribozymes (Nobel Prize, 1989), and Walter Gilbert, who named the 'RNA world' in 1986:** RNA came first, acting as both the instructions and the catalyst.
 - **Supporters of 'metabolism first', such as Günter Wächtershäuser from 1988:** RNA is too fragile and too hard to make to have come first. Simple cycles of reactions on mineral surfaces, such as iron and sulphur compounds at hot vents, came first, and RNA arose later inside them.
-### Ayurveda describes digestion as many fires, each transforming one thing · *idea*
+### Agni and enzymes · *idea*
 **Definition:** Agni, a Sanskrit word for fire, is the name Ayurveda gives to whatever transforms food and tissues in the body.
 
-Long before the word enzyme, Indian physicians asked how a body turns food into flesh with no flame. The Charaka Samhita, an early text of Ayurveda, answers with agni. It describes a main digestive fire in the gut and many smaller ones, thirteen in all in the usual count. Each of the smaller fires transforms one element of food or one kind of body tissue. The text says that when agni is weak, food stays undigested, and when it is balanced, the body is healthy. This is a careful description of what is seen. It shares two points with the modern account. The transformers are many and specific, and they work well only under the right conditions. The text does not describe molecules, and agni was never isolated or measured.
+Long before the word enzyme, Indian physicians asked how a body turns food into flesh with no flame. The Charaka Samhita, an early text of Ayurveda, answers with agni, the Sanskrit word for fire. It describes a main digestive fire in the gut and many smaller ones, thirteen in all in the usual count. Each smaller fire transforms one element of food or one kind of body tissue. The text says that when agni is weak, food stays undigested, and when it is balanced, the body is healthy. This is a careful description of what is seen. It shares two points with the modern account: the transformers are many and specific, and they work well only under the right conditions. The text does not describe molecules, and agni was never isolated or measured.
 - e.g. Ayurveda: a main digestive fire, five fires for the elements of food, and seven for the tissues.
 - e.g. Biochemistry: amylase for starch, lactase for milk sugar, pepsin for proteins, and thousands more.
 - e.g. Both accounts would agree that a fever, or very cold food, changes how well digestion works.
@@ -426,7 +426,7 @@ Khadija aunty turned the jar a quarter turn towards the wall, as she always did,
   *Parent does:* Pour the no-starter katori down the sink without tasting it. Pour away the fridge katori if it is still liquid. Eat the set curd if it smells pleasantly sour and looks clean. Wash the katoris.  
   *Parent says:* The no-starter milk sat out for hours. Why do we pour it away?  
   *Child mode:* Pour away the no-starter milk. Wash up.
-  - Note: Plain milk left out for hours can grow harmful microbes. Never taste it. Curd made from treated milk with a good starter is safe to eat once it has set.
+  - Note: Plain milk left out for hours can grow harmful microbes. Never taste it. Curd made from treated milk with a good starter is safe to eat once it has set. What the bacteria did: C12H22O11 + H2O → 4 C3H6O3. One milk sugar molecule and water become four lactic acid molecules, and the acid is what makes curd sour.
   - Think: The curd that set was mostly milk. What do you think the bacteria made from the milk sugar?
 ### e2 · The hill model: how high must the push be? (25 min)
 - **question:** A marble must roll over a ridge. How high must it start on a ramp to get over a high ridge, and over a low one?
@@ -575,7 +575,7 @@ Khadija aunty turned the jar a quarter turn towards the wall, as she always did,
 4. (sort) Sort each change by whether its hill is low or high at room temperature.  
    **Answer:** a soda tablet fizzing in water → Low hill, fast; starch turning to sugar in plain water → High hill, slow; starch turning to sugar with amylase → Low hill, fast; newspaper in a cupboard catching fire → High hill, slow; diamond turning into graphite → High hill, slow. *Why:* A low hill means many collisions get over it. An enzyme lowers the hill, so the same change becomes fast.
 5. (match) Match each catalyst to what it does.  
-   **Answer:** A block in an autorickshaw's exhaust → turns poisonous gases into less harmful ones; Amylase in saliva → cuts starch into sugar; Papain in raw papaya → cuts proteins, so meat turns tender; Luciferase in a firefly → makes light with almost no heat. *Why:* Each is a catalyst that makes one reaction go faster and is not used up.
+   **Answer:** A block in an autorickshaw's exhaust → turns poisonous gases into less harmful ones; Amylase in saliva → cuts starch into sugar; Papain in raw papaya → cuts proteins, so meat turns tender; Luciferase in a firefly → makes light with almost no heat. *Why:* Each is a catalyst that makes one reaction go faster and is not used up. Exhaust: 2 CO + 2 NO → 2 CO2 + N2. Saliva: starch + water → sugar.
 6. (order) Put these in order from slowest to fastest.  
    **Answer:** ['Iron rusting', 'Curd setting', 'A soda tablet fizzing away', 'One bond breaking']. *Why:* Rusting takes years, curd takes hours, a fizz takes a minute and a bond breaks in femtoseconds.
 7. (write) Explain in two sentences why a catalyst can be used again and again.  
@@ -593,7 +593,7 @@ Khadija aunty turned the jar a quarter turn towards the wall, as she always did,
    **Answer:** Answers vary. A strong answer says that both describe the same jar. The cook describes what is seen, and the chemist describes what is happening below sight.. *Why:* Both are true at different scales. A still jar can be busy with collisions that rarely succeed.
 13. (mcq) A potted plant is kept in a dark cupboard for a week. Why does the plant grow pale and thin?  
    Options: No photons arrive to drive photosynthesis / The cupboard is too cold for sugar / The plant gets too much water / Chlorophyll is poisonous in the dark  
-   **Answer:** No photons arrive to drive photosynthesis. *Why:* Making sugar from carbon dioxide and water goes uphill and needs the energy of light.
+   **Answer:** No photons arrive to drive photosynthesis. *Why:* Making sugar from carbon dioxide and water goes uphill and needs the energy of light. The equation is 6 CO2 + 6 H2O + light → C6H12O6 + 6 O2: sugar and oxygen come out.
 14. (odd) Which is the odd one out? Amylase, lactase, papain, aspirin.  
    **Answer:** Aspirin, because it is a medicine that blocks an enzyme. The other three are enzymes.. *Why:* Enzymes speed up reactions. Aspirin slows one down by blocking the pocket.
 15. (fill) A millisecond is one ____ of a second.  
@@ -608,11 +608,11 @@ Khadija aunty turned the jar a quarter turn towards the wall, as she always did,
    **Answer:** ['denaturing', 'denature']. *Why:* Weak holds keep an enzyme's shape, and too much heat shakes them apart.
 4. (mcq) Many adults make little lactase. Why can curd be easier for them than milk?  
    Options: Curd has no sugar at all / Curd is colder than milk / Bacteria in curd have already used some of the milk sugar / Curd has extra lactase made by the body  
-   **Answer:** Bacteria in curd have already used some of the milk sugar. *Why:* The bacteria that made the curd fed on part of the milk sugar, so less is left for the body to cut.
+   **Answer:** Bacteria in curd have already used some of the milk sugar. *Why:* The bacteria that made the curd fed on part of the milk sugar, so less is left for the body to cut. Lactase does C12H22O11 + H2O → C6H12O6 + C6H12O6, and the bacteria have already used part of that milk sugar.
 5. (sort) Sort each by what starts the change.  
    **Answer:** photosynthesis in a leaf → Light; curd setting on a warm counter → Heat; a turmeric stain fading on a sunny sill → Light; idli batter rising in a warm kitchen → Heat; your eye seeing a lamp → Light. *Why:* Light gives a packet of energy to one molecule. Heat raises how fast all the particles move.
 6. (match) Match each light-driven reaction to its result.  
-   **Answer:** Photosynthesis → sugar and oxygen from carbon dioxide and water; Seeing → retinal changes shape and starts a signal; Sunlight on skin → vitamin D is made; Light on old film → dark silver grains form. *Why:* In each case, a photon is absorbed by one molecule and starts a change.
+   **Answer:** Photosynthesis → sugar and oxygen from carbon dioxide and water; Seeing → retinal changes shape and starts a signal; Sunlight on skin → vitamin D is made; Light on old film → dark silver grains form. *Why:* In each case, a photon is absorbed by one molecule and starts a change. For photosynthesis: 6 CO2 + 6 H2O + light → C6H12O6 + 6 O2.
 7. (order) Put the steps of an enzyme at work in order.  
    **Answer:** ['The substrate enters the pocket', "Weak holds strain the substrate's bonds", 'The bonds change into new molecules', 'The new molecules no longer fit and drift away', 'The pocket is empty and ready again']. *Why:* The enzyme holds the substrate in the shape of the hilltop, so less extra energy is needed.
 8. (write) After you walk from bright sunlight into a dark room you see little for some minutes. Why?  
@@ -673,6 +673,8 @@ Khadija aunty turned the jar a quarter turn towards the wall, as she always did,
 - **Enzymes (Updated)** (Amoeba Sisters, 6 min) id `qgVFkRn8f10`: To see how enzymes speed up reactions in living things, and why heat can stop them. *Check:* 
 - **Iodine Clock (slow motion)** (Periodic Videos, 6 min) id `KWJpKNQfXWo`: To see a chemical clock change colour in slow motion, a reaction you can time. *Check:* Lab demonstration with chemicals; no child should copy it at home. Not watched.
 - **How does milk turn into curd?** (Kitchen Chemistry | Pratham Open School English, 7 min) id `1mJjajDylxA`: To see how bacteria turn milk into curd overnight, a change that is quick because it is warm. *Check:* Long for the slot; a parent may skip ahead. Not watched.
+- **Catalysts** (Khan Academy, 5 min) id `8TuPmpNfoX8`: To see how a catalyst speeds up a reaction without being used up. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
+- **Enzymes** (Khan Academy, 8 min) id `A90HKrgUOg0`: To see how an enzyme's pocket fits one molecule and lowers the energy hill. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
 
 ## Quiz
 1. (mcq) Two molecules collide gently with the wrong ends together. What happens?  
@@ -725,10 +727,10 @@ Khadija aunty turned the jar a quarter turn towards the wall, as she always did,
    **Answer:** Warm is much faster than cold, but the best temperature is not yet known. *Why:* The test compares two places. It cannot find a best temperature without more temperatures.
 
 ## Applications
-- Curd, idli batter and dosa batter depend on bacteria and yeast whose enzymes work fastest in warm kitchens. Cooks in cold places, such as Shimla in winter, wrap the vessel in a shawl or leave it near a warm place.
+- Curd, idli batter and dosa batter depend on bacteria and yeast whose enzymes work fastest in warm kitchens. Cooks in cold places, such as Shimla in winter, wrap the vessel in a shawl or leave it near a warm place. The bacteria turn milk sugar into lactic acid: C12H22O11 + H2O → 4 C3H6O3.
 - Fridges slow the enzymes of the microbes that spoil food. A mango pickle uses salt, sourness and oil instead.
-- A mechanic at a service centre can point to the catalytic converter in a new vehicle's exhaust. Inside, a coated honeycomb cleans the gases as they pass.
-- Raw papaya paste is rubbed on meat to make it tender, because papain cuts proteins. Fresh pineapple holds a similar enzyme.
+- A mechanic at a service centre can point to the catalytic converter in a new vehicle's exhaust. Inside, a coated honeycomb cleans the gases as they pass. It turns carbon monoxide and nitric oxide into harmless gases: 2 CO + 2 NO → 2 CO2 + N2.
+- Raw papaya paste is rubbed on meat to make it tender, because papain cuts proteins. Fresh pineapple holds a similar enzyme. The cut is protein + water → shorter pieces of protein.
 - Medicines are kept in brown bottles because dark glass blocks the high-energy light that would break the medicine down.
 - Medicines such as aspirin and penicillin work by blocking one enzyme, so that pain signals are made less or bacteria cannot build their walls.
 - Laboratories copy small pieces of DNA with an enzyme from hot-spring bacteria that works at about 70 degrees Celsius, as used in some tests for infections.
