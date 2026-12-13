@@ -1,0 +1,15 @@
+{
+ "unit": "sci.sky.history-of-astronomy.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "story.text.12",
+   "value": "'They say he bought his first little telescope after he watched Halley's Comet,' said Athai. 'Later the society lent him a bigger one, because his estimates were so steady.'"
+  },
+  {
+   "op": "set",
+   "path": "spotted.0.text",
+   "value": "On a smooth, steady bus or train ride, ask a grown-up first. Then let a small ball of paper fall from your hand at chest height, while the vehicle is moving steadily. Notice that it lands at your feet and not behind you. Keep small things like coins and beads out of this test. A loose thing keeps the motion of what carries it. It is best done on a steady stretch and not when braking."
+  }
+ ]
+}

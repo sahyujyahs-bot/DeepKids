@@ -1,0 +1,22 @@
+{
+ "unit": "sci.story-of-universe.big-bang.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.2.explanation",
+   "value": "When gravity is treated by quantum rules, the sums give a bounce and no first moment. Some of their models would change the glow only on its very largest scales, which can be compared with the data."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Needs a reader of the texts: the paraphrases of Zhuangzi's second chapter, the Taittiriya Upanishad passage on non-being, the Samkhya Karika on the effect in its cause, and the positions of al-Ghazali, Ibn Rushd and Kant. The Weinberg line on 'pointless' is confirmed from the book; the closing lines are paraphrased."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (13 Dec 2026): 1 confirmed (Ibn Rushd's reply to al-Ghazali dated about 1180 CE: Britannica 1179 to 1180, Stanford Encyclopedia 1180 or 1181), 0 corrected, 1 softened (the loop quantum cosmology line now says only that some models change the glow on the largest scales, as in Ashtekar and colleagues' papers on the Planck data), 1 left."
+  }
+ ]
+}

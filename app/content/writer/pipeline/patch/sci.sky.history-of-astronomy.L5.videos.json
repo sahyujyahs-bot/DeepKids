@@ -1,0 +1,38 @@
+{
+ "unit": "sci.sky.history-of-astronomy.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "How We Figured Out That Earth Goes Around the Sun",
+    "channel": "SciShow Space",
+    "mins": 5,
+    "youtube": "khIzr6610cQ",
+    "why": "To see how the idea that the Earth moves was first proposed, then tested, over many centuries."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Madhava: The Kerala Genius who laid foundation of Calculus 250 years before Newton",
+    "channel": "Unlearn with Shilpa",
+    "mins": 7,
+    "youtube": "XkGiVcc1Qk0",
+    "why": "To meet Madhava, a mathematician from Kerala who worked out infinite series long before they reached Europe."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Women in Astronomy - Maria Margaretha Kirch",
+    "channel": "Introduction to Astronomy",
+    "mins": 4,
+    "youtube": "3-_vTuVwkas",
+    "why": "To hear how Maria Kirch found comets with her own telescope, and how her work was not always credited to her."
+   }
+  }
+ ]
+}

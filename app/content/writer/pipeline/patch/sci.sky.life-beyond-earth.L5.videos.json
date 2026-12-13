@@ -1,0 +1,38 @@
+{
+ "unit": "sci.sky.life-beyond-earth.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "How to Find a Living Planet",
+    "channel": "NASA Goddard",
+    "mins": 6,
+    "youtube": "mbjQB6Yqc-E",
+    "why": "To see which signs of life scientists hope to find on distant planets, and how they will look for them."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Extremophiles 101",
+    "channel": "National Geographic",
+    "mins": 3,
+    "youtube": "MY1d5Saqrc4",
+    "why": "To see microbes that live in very hot, salty or cold places on Earth, where most living things cannot."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "What You Need to Know About Enceladus",
+    "channel": "NASA",
+    "mins": 2,
+    "youtube": "PQSagzssvUQ",
+    "why": "To see the icy moon Enceladus, which may have an ocean under its ice, and why scientists want to look there."
+   }
+  }
+ ]
+}

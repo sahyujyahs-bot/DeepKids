@@ -1,0 +1,236 @@
+{
+ "unit": "sci.story-of-universe.black-holes.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.examples.0",
+   "value": "No white dwarf heavier than about 1.4 Suns has ever been found, among the many thousands now measured."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.0",
+   "value": "The sharpness needed was like seeing an orange on the Moon."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.1.title",
+   "value": "Rule card, to copy by hand: study it for a minute, then keep it face down until someone says Check"
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.0",
+   "value": "Cut out the 24 cards and shuffle them. Put them face down in a pile. Draw four mats on paper, one for each place, and put the rule card where everyone can see it. Study it together for one minute, then turn it face down."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.2",
+   "value": "After you place a card, any other player may say Check. Turn the rule card over for everyone to see. If the card is on the wrong mat, the player who checked takes 1 point and puts the card on the right mat. If it is right, the player who placed it takes 1 point. Then turn the rule card face down again. If nobody says Check, the card stays. At the end, turn the rule card over and look at each card nobody checked. Each one on the right mat gives its player 1 point."
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.0.do",
+   "value": "Cut out the 24 core cards. Draw four mats on paper and name them. Copy the rule card on a sheet of paper. Study it together for one minute, then turn it face down. Shuffle the cards and put them face down."
+  },
+  {
+   "op": "set",
+   "path": "links.0.url",
+   "value": "https://spaceplace.nasa.gov/black-holes/en/"
+  },
+  {
+   "op": "set",
+   "path": "links.3.url",
+   "value": "https://pcc.ac.in/"
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.who",
+   "value": "Makoto Miyoshi and his co-authors, in 2022"
+  },
+  {
+   "op": "set",
+   "path": "quiz.0",
+   "value": {
+    "t": "mcq",
+    "p": "In 1926 Ralph Fowler's sum seemed to show that every star ends as a white dwarf. Why did astronomers find this easy to believe?",
+    "why": "White dwarfs were known, and nothing stranger had been seen. A sum that fits what you have seen is easy to trust.",
+    "outcome": 0,
+    "opts": [
+     "Black holes had already been photographed",
+     "Neutron stars had been found in 1920",
+     "Eddington had measured every star",
+     "White dwarfs were known, and nothing stranger had been seen"
+    ],
+    "a": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.2",
+   "value": {
+    "t": "mcq",
+    "p": "Besides Chandrasekhar, who reached a limit for white dwarfs around 1929 to 1932?",
+    "why": "Anderson in Tartu and Stoner in Leeds each found a limit, and Landau reached one in 1932. Their names were left off the limit for years.",
+    "outcome": 1,
+    "opts": [
+     "Walter Baade and Fritz Zwicky",
+     "Ralph Fowler and Arthur Eddington",
+     "Andrea Ghez and Reinhard Genzel",
+     "Wilhelm Anderson and Edmund Stoner"
+    ],
+    "a": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.3",
+   "value": {
+    "t": "mcq",
+    "p": "A giant star in a galaxy 2.2 crore light-years away brightened in 2009 and was gone from visible light by 2015, with no supernova. What did one team propose?",
+    "why": "The team proposed that the star failed to explode and collapsed quietly into a black hole. Later infrared light fits a merger of two stars about as well, so the case is open.",
+    "outcome": 1,
+    "opts": [
+     "It may have collapsed quietly into a black hole",
+     "It was hidden behind a cloud in our own galaxy",
+     "It had turned into a white dwarf",
+     "It was never a real star"
+    ],
+    "a": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.4",
+   "value": {
+    "t": "mcq",
+    "p": "Oppenheimer and Volkoff in 1939 made the first estimate of the second limit and got about 0.7 Suns. Why was it too low?",
+    "why": "They left out the push between neutrons that are very close together, which adds support, so the true limit is higher.",
+    "outcome": 2,
+    "opts": [
+     "They used the wrong star",
+     "The Sun's mass was not yet known",
+     "They left out the push between neutrons that are very close together",
+     "They had counted electrons instead of neutrons"
+    ],
+    "a": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.5",
+   "value": {
+    "t": "mcq",
+    "p": "Why is the collapse of a heavy star now called the Oppenheimer–Snyder–Datt collapse?",
+    "why": "Bishveshwar Datt in Calcutta had solved the same problem in 1938, the year before Oppenheimer and Snyder. Using his name gives him his place.",
+    "outcome": 2,
+    "opts": [
+     "Datt paid for the work",
+     "Datt had solved the same problem in 1938, a year earlier",
+     "Datt checked the sums of Oppenheimer and Snyder",
+     "Datt was their teacher in Calcutta"
+    ],
+    "a": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.6",
+   "value": {
+    "t": "mcq",
+    "p": "A black hole's horizon has a radius of 45 kilometres. About how many Suns of mass does it have?",
+    "why": "The radius is about 3 kilometres for each Sun, so 45 ÷ 3 = 15 Suns.",
+    "outcome": 3,
+    "opts": [
+     "About 15 Suns",
+     "About 135 Suns",
+     "About 4.5 Suns",
+     "About 1.5 Suns"
+    ],
+    "a": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.7",
+   "value": {
+    "t": "mcq",
+    "p": "By Hawking's sum, a black hole of 1 Sun and one of 10 Suns each glow very faintly. Which is colder?",
+    "why": "A bigger black hole is colder. One of 10 Suns is colder than one of 1 Sun, and both are colder than space, so they take in more than they give out.",
+    "outcome": 3,
+    "opts": [
+     "The 1 Sun black hole is colder",
+     "They have the same temperature",
+     "The 10 Sun black hole is colder, because bigger black holes are colder",
+     "Neither has any temperature at all"
+    ],
+    "a": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.8",
+   "value": {
+    "t": "mcq",
+    "p": "Webster, Murdin and Bolton decided that the partner of the star in Cygnus X-1 was a black hole and not a neutron star. What was their reason?",
+    "why": "From the size of the swing, they worked out a mass far above the limit for a neutron star, and nothing known could hold up so much mass.",
+    "outcome": 4,
+    "opts": [
+     "It gave out the most X-rays of any object",
+     "Its mass, worked out from the swing, was far above the limit for a neutron star",
+     "It was dark in every kind of light",
+     "It was found by a rocket"
+    ],
+    "a": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.10",
+   "value": {
+    "t": "mcq",
+    "p": "Telescopes at the South Pole recorded part of the first picture. Why were their recordings the last to join the others?",
+    "why": "The hard drives could be flown out only when the long polar winter ended, so they arrived months after the rest.",
+    "outcome": 5,
+    "opts": [
+     "The South Pole telescopes were switched on late",
+     "Their signal was too weak to use",
+     "The hard drives could not be flown out until the polar winter ended",
+     "They had to be checked by four teams first"
+    ],
+    "a": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.12",
+   "value": {
+    "t": "mcq",
+    "p": "Which student in 1972 argued that the area of a black hole's horizon measures how much disorder it has swallowed?",
+    "why": "Jacob Bekenstein's idea meant a black hole must have a temperature. Hawking first thought it was nonsense, then his own sums agreed.",
+    "outcome": 6,
+    "opts": [
+     "Stephen Hawking",
+     "Roy Kerr",
+     "Karl Schwarzschild",
+     "Jacob Bekenstein"
+    ],
+    "a": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.13",
+   "value": {
+    "t": "truefalse",
+    "p": "By Hawking's 1974 sum, a black hole as heavy as the Sun is hotter than the space around it.",
+    "a": false,
+    "why": "False. It would be about 60 billionths of a degree above the coldest possible, which is colder than space, so it takes in more than it gives out.",
+    "outcome": 6
+   }
+  },
+  {
+   "op": "set",
+   "path": "activities.0.safety",
+   "value": "A marble is a choking danger for children under 5, so keep it out of their reach. If a marble is swallowed and the child chokes, call 112 first. Use a blunt pencil on the string."
+  }
+ ]
+}

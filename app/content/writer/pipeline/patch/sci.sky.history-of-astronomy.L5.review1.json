@@ -1,0 +1,224 @@
+{
+ "unit": "sci.sky.history-of-astronomy.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "Tycho Brahe, the best observer of the 1500s, had a new objection to Copernicus. Stars looked like tiny discs. If they were as far away as a moving Earth required, such discs would be bigger than the Earth's whole orbit. That seemed absurd. In 1651 Riccioli collected every argument he could find: 49 for a moving Earth and 77 against. He threw out most on both sides as worthless. A few against still stood, the star sizes among them, and he judged that Tycho's system fitted the evidence best. In Tycho's system the planets go round the Sun, and the Sun goes round a still Earth. The discs were explained only in 1835. George Airy showed that the discs are made by the way light spreads on passing through any round opening, such as a telescope or the eye."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "In 1650 Maria Cunitz, in Silesia, published a book that made Kepler's difficult planet tables far simpler to use. Some readers assumed her husband had written it, and he had to add a note saying he had not. In 1702 Maria Winkelmann Kirch, in Berlin, discovered a comet. The report went out under the name of her husband Gottfried, the royal astronomer. He said some years later that the find was hers. When he died in 1710, she asked for the post of assistant astronomer, whose work she had long been doing. The great mathematician Leibniz supported her. The Academy refused, saying it would be laughed at for employing a woman. She later worked at the observatory under her own son, and, by one account, was told to keep out of sight when visitors came."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.0",
+   "value": "Samanta Chandrasekhar is often called Pathani Samanta. His measurements of the Moon's motion are reported to be closer to modern values than the traditional tables he started from."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.2.parent",
+   "value": "If you have no helper, use tissue squares chosen by drawing numbers from a bag. If C looks dimmer than B, call it 0. Fold one square lightly over C each time, and look away while it is placed."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.perspectives.0.who",
+   "value": "Scientific journals and societies, by their custom of priority"
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.2.who",
+   "value": "Native Hawaiian leaders and astronomers who propose a middle way"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.10.views.0.who",
+   "value": "Scientific journals and societies, by their custom of priority"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Varahamihira's and Brahmagupta's objections as paraphrased, Prithudaka's defence about 860 CE, and the statement that some later commentators reread the verse.",
+    "Al-Biruni's report of the dispute and of al-Sijzi's astrolabe.",
+    "Riccioli's counts of 49 arguments for and 77 against; Airy's explanation of star discs in 1835.",
+    "Gassendi's ship experiment of 1640.",
+    "Madhava's dates of about 1340 to 1425 CE, Jyeshthadeva's Yuktibhasha of about 1530, and Whish's dates (paper read 1832, printed 1834, death 1833 aged 38).",
+    "Harriot's Moon drawing of July 1609; Marius's publication of 1614; Chinese sunspot record of 28 BCE.",
+    "Guo Shoujing: year of 365.2425 days, 27 stations, a shadow-stick of about 12 metres.",
+    "Maria Kirch's comet of 1702 and the Berlin Academy's refusal; Maria Cunitz's book of 1650.",
+    "Raghunathachari: the variable star found in 1867 (R Reticuli), about 35 years of service, the booklets of 1871 and 1874.",
+    "Radha Gobinda Chandra: born 1878, three failed examinations, Nova Aquilae in June 1918, telescope lent in 1926, more than 37,000 observations.",
+    "Meghnad Saha's expulsion from school and his requests for equipment; Bappu's comet of 1949 and the 2.3-metre telescope finished in 1986.",
+    "Jocelyn Bell Burnell's 2018 prize gift, given here as about 20 crore rupees (it was about 23 lakh British pounds).",
+    "Needs a reader of the texts: the paraphrases of Varahamihira on the Greeks, al-Kindi's On First Philosophy, the Thirukkural couplet on seeing the truth in a thing (believed to be couplet 355), the Nyaya Sutra on testimony, and Planck's remark.",
+    "Numbers used in maths problems: the running totals of Madhava's sum (4, 2.67, 3.47, 2.90, 3.34, 2.98, 3.28, 3.02, 3.25, 3.04, then 3.13 after 100 terms), checked by program.",
+    "Aryabhata's yuga numbers (1,577,917,500 civil days and 1,582,237,500 turns of the Earth) give a turn of 86,164.1 seconds, checked by program. The numbers themselves should be checked in a translation of the Aryabhatiya."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.6",
+   "value": {
+    "t": "fill",
+    "p": "Madhava's terms run 1, minus 1/3, plus 1/5, minus 1/7. The next term is ____ .",
+    "a": [
+     "plus 1/9",
+     "+1/9",
+     "+ 1/9",
+     "1/9"
+    ],
+    "why": "The bottom numbers go up by 2 and the signs swap each time, so after minus 1/7 comes plus 1/9.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.0",
+   "value": {
+    "t": "count",
+    "p": "The bottom numbers of Madhava's terms are 1, 3, 5, 7 and so on. How many terms have been added when the last one is 1/21?",
+    "a": "11",
+    "why": "The bottom numbers 1, 3, 5, ... 21 are the odd numbers up to 21. There are (21 + 1) ÷ 2 = 11 of them.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.1",
+   "value": {
+    "t": "mcq",
+    "p": "The Gassendi ship test of 1640 let a weight go from the mast of a fast-moving ship. Why did it count for more than argument?",
+    "why": "It tested the old claim directly, on a really moving base, and the weight landed at the foot of the mast.",
+    "outcome": 0,
+    "opts": [
+     "It proved that the Earth turns",
+     "It used a telescope",
+     "Ships and planets are the same",
+     "It tested the old claim directly, on a really moving base"
+    ],
+    "a": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.2",
+   "value": {
+    "t": "mcq",
+    "p": "About 860 CE Prithudaka defended the turning Earth. What point did he make?",
+    "why": "One small movement of the Earth explains the daily motion of the whole sky, in place of a vast movement of everything else.",
+    "outcome": 1,
+    "opts": [
+     "One small turn of the Earth can replace the vast daily motion of the whole sky",
+     "Brahmagupta had been right",
+     "The stars were very near",
+     "The Sun goes round the Earth"
+    ],
+    "a": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.4",
+   "value": {
+    "t": "mcq",
+    "p": "Charles Whish told of the Kerala series in 1834. Why were many readers not convinced?",
+    "why": "Many readers could not believe that such mathematics could be Indian, so the paper was forgotten until Indian scholars took it up in the 1940s.",
+    "outcome": 2,
+    "opts": [
+     "The sums in it were wrong",
+     "Many could not believe such mathematics could be Indian",
+     "It was written in a code",
+     "It had already been printed in Europe"
+    ],
+    "a": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.5",
+   "value": {
+    "t": "mcq",
+    "p": "Samanta Chandrasekhar of Odisha measured the sky for decades. What did he use?",
+    "why": "He never saw a telescope. He made his own instruments of wood and bamboo, and wrote his book on palm leaves.",
+    "outcome": 2,
+    "opts": [
+     "Instruments he made of wood and bamboo",
+     "A telescope from Madras",
+     "A telescope from Europe",
+     "Brass instruments from Jaipur"
+    ],
+    "a": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.6",
+   "value": {
+    "t": "mcq",
+    "p": "Owen Gingerich traced about 600 surviving copies of Copernicus's book, many with handwritten notes. What does that show?",
+    "why": "Notes in the margins show readers studying the book closely. It was not ignored, though its main idea was widely doubted.",
+    "outcome": 3,
+    "opts": [
+     "Nobody read it",
+     "Only one printing was made",
+     "The book was read and studied closely",
+     "Copernicus wrote the notes himself"
+    ],
+    "a": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.7",
+   "value": {
+    "t": "mcq",
+    "p": "Meghnad Saha's equation of 1920 could be tested only abroad. Why?",
+    "why": "India then had no large telescope and fine instrument for spreading starlight, so the tests were done in America.",
+    "outcome": 3,
+    "opts": [
+     "The equation was secret",
+     "India had no large telescope and fine instrument for spreading starlight",
+     "The equation was wrong",
+     "Saha refused to test it"
+    ],
+    "a": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.11",
+   "value": {
+    "t": "mcq",
+    "p": "Vainu Bappu came back from study abroad and chose Kavalur for a large telescope. What was his aim?",
+    "why": "He wanted Indian astronomers to test their own ideas, with a telescope designed and built in India.",
+    "outcome": 5,
+    "opts": [
+     "To sell the telescope",
+     "To copy Jai Singh's stone instruments",
+     "To watch only the Sun",
+     "So that Indian astronomers could test their own ideas"
+    ],
+    "a": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.13",
+   "value": {
+    "t": "mcq",
+    "p": "Karl Popper said which kind of idea deserves trust?",
+    "why": "An idea that risks being proved wrong and survives tells you something. An idea that fits whatever happens tells you nothing.",
+    "outcome": 6,
+    "opts": [
+     "One that is very old",
+     "One that experts agree with",
+     "One that its author defends loudly",
+     "One that risks being proved wrong and survives"
+    ],
+    "a": 3
+   }
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "unit": "sci.story-of-universe.galaxies.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "roots.three.who_am_i",
+   "value": "Your body is drifting with the Local Group at about 600 kilometres each second compared with the oldest light. Part of that drift is towards the Great Attractor, and so is everything you have ever seen. You belong to Laniakea in the way a drop belongs to a river basin, by where you are going. So part of the answer to 'who am I' is a direction you share with a lakh of galaxies."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.2.why_open",
+   "value": "The flow maps are least certain behind the dusty plane of the Milky Way, which hides the very region the flow points to. A 2024 study of about 56,000 galaxies gave about a 60 per cent chance that Laniakea is part of a larger basin. That basin would be centred on the Shapley concentration."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.perspectives.2.explanation",
+   "value": "In 2024 the Cosmicflows team measured the motions of about 56,000 galaxies. They reported that our region may be part of a still larger basin centred on the Shapley concentration. They put the chance at about 60 per cent, so the result is not certain yet."
+  }
+ ]
+}

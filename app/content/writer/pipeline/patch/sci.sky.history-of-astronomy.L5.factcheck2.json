@@ -1,0 +1,87 @@
+{
+ "unit": "sci.sky.history-of-astronomy.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "In 1651, more than a hundred years after Copernicus, a careful astronomer listed 126 arguments about the moving Earth and found that most went against it. Was he foolish? In this lesson you meet the strongest case for a still Earth, and test one part of it yourself with a dropped ball. You follow Aryabhata, the mathematicians of Kerala, Copernicus, Kepler and Galileo, and meet women, a coin tester and colonial-era astronomers whose work was set aside. Then you ask the hard question: if good ideas are sometimes ignored, how can anyone tell a neglected truth from a plain mistake?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.concept",
+   "value": "Radha Gobinda Chandra, a coin tester, sent thousands of star measurements to the world"
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "Radha Gobinda Chandra was born in 1878 in a village in Jessore, in Bengal. He failed his school-leaving examination three times and took a job testing coins in the government treasury, and later became its treasurer. He watched Halley's Comet in 1910 and bought a small telescope. In June 1918 he noticed a bright new star in the constellation Aquila and reported it. Others around the world had seen it that same night. He began estimating the brightness of variable stars and posting his results to the American Association of Variable Star Observers. Its members saw the quality of his work, and the Association later lent him a larger telescope. Over about 35 years he sent more than 37,000 observations."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.4.q",
+   "value": "A coin tester who failed his school examination produced measurements that scientists trusted. What does an examination measure, and what does it miss?"
+  },
+  {
+   "op": "set",
+   "path": "story.text.10",
+   "value": "'I have not looked yet,' said Athai. 'And when I do, mine goes in as S, one more line. Do you know who taught me that? A coin tester from Jessore, who died before I was born.'"
+  },
+  {
+   "op": "set",
+   "path": "story.text.14",
+   "value": "'Why did they believe a coin tester?' said Kabir."
+  },
+  {
+   "op": "set",
+   "path": "story.text.22",
+   "value": "'Yes. There is more than one way to be left out. Aryabhata was written down and not believed. Kirch was believed and not written down. The coin tester was lucky. He found a place where the only question on the form was: what did you see, and who are you?'"
+  },
+  {
+   "op": "set",
+   "path": "story.epiphany",
+   "value": "Ilakkiya saw that the observer's column does two jobs. It lets every estimate be checked against the others, and it lets anyone at all be counted. The coin tester from Jessore was heard because such a column existed for him. Maria Kirch was not, because no column existed for her. Whether an idea is heard depends partly on whether there is a place made ready to receive it."
+  },
+  {
+   "op": "set",
+   "path": "story.ask.2",
+   "value": "The coin tester's numbers were trusted without anyone knowing him. What made that possible?"
+  },
+  {
+   "op": "set",
+   "path": "terms.23.example",
+   "value": "Radha Gobinda Chandra worked as a coin tester and watched variable stars at night."
+  },
+  {
+   "op": "set",
+   "path": "jokes.5.j",
+   "value": "What did the coin tester count by night?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.7.pairs.1.1",
+   "value": "A coin tester's estimates of variable stars"
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "The Madras Observatory was founded in 1786, and for most of a century its Indian staff were listed as assistants. One of them, Chintamani Raghunathachari, worked there for more than 30 years. In 1867 he found that a star in the southern sky changes in brightness. It is reported to be the first discovery of its kind credited to an Indian in modern astronomy. His account of the eclipse of 1871 was put into Indian languages. In 1874 he wrote a book about Venus crossing the Sun, as a talk between two people, in English and in Indian languages including Tamil and Telugu. So more people could read about these events. Far away in Odisha, Samanta Chandrasekhar never saw a telescope. With instruments he made of wood and bamboo, he measured the sky for decades and wrote a great book on palm leaves. Scholars outside learned of it only in 1899."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "In 1650 Maria Cunitz, in Silesia, published a book that made Kepler's difficult planet tables far simpler to use. Some readers assumed her husband had written it, and he had to add a note saying he had not. In 1702 Maria Winkelmann Kirch, in Berlin, discovered a comet. The report went out under the name of her husband Gottfried, the royal astronomer. He said some years later that the find was hers. When he died in 1710, she asked the Academy for a minor post, to go on with the calendar work she had long done. Its president, the great mathematician Leibniz, admired her skill. The Academy still refused. She later worked at the observatory under her own son. In 1717 the Academy complained that she was too visible there and made her leave."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Needs a reader of the texts: the paraphrases of Varahamihira on the Greeks, al-Kindi's On First Philosophy, the Thirukkural chapter on seeing the truth in a thing, and the Nyaya Sutra on testimony. Planck's remark is confirmed as being from his Scientific Autobiography."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (13 Dec 2026): 2 confirmed (Prithudaka's support for the turning Earth about 860 CE, from his commentary on Brahmagupta as quoted in Resonance 2006 and Yano 1980; Merton's 1961 paper on multiple discoveries, in the Proceedings of the American Philosophical Society), 2 corrected (Radha Gobinda Chandra was a coin tester in the Jessore treasury, later treasurer, not a clerk, per Biswas and others 2011 and Banglapedia; Raghunathachari served over 30 years, joining in 1847 and first assistant from 1864, not 35), 1 softened (Maria Kirch: the Academy complained of her visibility and made her leave in 1717, per the MacTutor Biographical Encyclopedia of Astronomers, instead of 'told to keep out of sight'), 1 left."
+  }
+ ]
+}

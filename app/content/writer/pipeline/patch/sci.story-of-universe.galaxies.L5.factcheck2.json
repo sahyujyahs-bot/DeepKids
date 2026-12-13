@@ -1,0 +1,22 @@
+{
+ "unit": "sci.story-of-universe.galaxies.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "Three galaxies beyond our own can be seen without a telescope: Andromeda and the two Magellanic Clouds. In about 964 CE the Persian astronomer Abd al-Rahman al-Sufi drew Andromeda in his Book of Fixed Stars as a small cloud. Peoples of the southern lands, from southern Africa to Australia and Polynesia, had their own names and stories for the Magellanic Clouds. In India the pale band is called Akasha Ganga, the Ganga of the sky. In the early 1000s CE al-Biruni described the band, in a book of lessons on astronomy, as made of countless faint stars. In 1750 Thomas Wright, and in 1755 Immanuel Kant, guessed that some fuzzy patches are whole systems of stars like our own, very far away."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Needs a reader of the texts: the paraphrases of the Chandogya Upanishad's rivers and sea, Indra's net in Huayan teaching, and the Tao Te Ching passage on the sea and the valleys. No verse numbers are given."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (13 Dec 2026): 2 confirmed (the Saraswati team of six; the ǀXam girl and the wood ashes, checked against the Digital Bleek and Lloyd archive, told by ǁkabbo from his mother in 1873), 1 corrected (al-Biruni's remark is from his Tafhim, a book of lessons on astronomy, as in R. R. Wright's 1934 translation, not from his book on India), 0 softened, 1 left."
+  }
+ ]
+}

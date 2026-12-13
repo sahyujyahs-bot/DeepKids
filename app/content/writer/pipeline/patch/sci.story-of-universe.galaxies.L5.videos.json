@@ -1,0 +1,38 @@
+{
+ "unit": "sci.story-of-universe.galaxies.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "The Cosmic Web Explained",
+    "channel": "Perimeter Institute for Theoretical Physics",
+    "mins": 6,
+    "youtube": "7V0WglxhhrQ",
+    "why": "To see computer-model pictures of the cosmic web, with its threads of galaxies and the empty voids between them."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Creating Black Hole Jets With a NASA Supercomputer",
+    "channel": "NASA Goddard",
+    "mins": 9,
+    "youtube": "2Zk0lxhVl-Y",
+    "why": "To see gas swirling into a disc round a black hole and a jet shooting out, made by a computer model."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Laniakea: Our home supercluster",
+    "channel": "nature video",
+    "mins": 4,
+    "youtube": "rENyyRwxpHo",
+    "why": "To see the flow of galaxies that scientists used to draw the edge of our own supercluster, Laniakea."
+   }
+  }
+ ]
+}

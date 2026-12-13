@@ -1,0 +1,20 @@
+{
+ "unit": "sci.sky.life-beyond-earth.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "The Earth formed about 454 crore years ago and was at first too hot for seas. Among the oldest traces that many scientists accept are layered mats thought to be built by microbes, about 348 crore years old, in Australia. Even these are debated. Possible traces in Greenland are about 370 crore years old, and are disputed. So life seems to have begun within about 100 crore years of the Earth becoming fit for it. Many scientists take heart from this. If life starts quickly, perhaps it starts easily, and living worlds are common. Others say the argument does not work. We could only ever find ourselves on a planet where life did start, however rare that is. And we have just the one planet to go by."
+  },
+  {
+   "op": "set",
+   "path": "terms.41.example",
+   "value": "Some of the oldest traces of life that many accept are layered mats of microbes kept in rock."
+  },
+  {
+   "op": "set",
+   "path": "maths.3.problem",
+   "value": "The Earth formed about 454 crore years ago. Some of the oldest traces of life that many accept are about 348 crore years old, and oxygen began to build up about 240 crore years ago. How many crore years after the Earth's birth do the first traces of life appear? How many crore years of life came before the oxygen?"
+  }
+ ]
+}

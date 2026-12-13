@@ -1,0 +1,723 @@
+{
+ "unit": "sci.sky.life-beyond-earth.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "The Class 3 lesson met microbes of hot springs, ice and salt. The name 'extremophile' needs a second look. It measures other beings against our own comfort. A microbe named Picrophilus grows in acid about as strong as the acid in a car battery, and their cells fall apart in plain water. For them, our kitchen is the deadly place. The microbes of Lonar lake in Maharashtra live in water as alkaline as soap solution. In the hot springs of Puga in Ladakh, microbes grow in water too hot to touch. They are not clinging on at the edge of what life can bear. They are at home. So the range of places that count as a home is far wider than our own bodies suggest."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "In 2007 a European experiment carried tardigrades into orbit and opened their container to space. Tardigrades are eight-legged animals about the size of a grain of rava, or smaller, who live in damp moss. They had first been allowed to dry out into a dormant state. After ten days of vacuum, many revived when given water, and some went on to lay eggs. From 2015 Japanese scientists kept clumps of the bacterium Deinococcus on the outside of the space station for three years. Cells inside the clumps survived. None of them lived in space. They did not feed, grow or multiply there. They waited. A place where a being can wait is very different from a place where a being can make a home."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "In the 1970s Fred Hoyle and Chandra Wickramasinghe argued that microbes drift between the stars and fall on to planets. Most scientists doubted it. In 2001 and 2005 a team that included Jayant Narlikar, working with the Indian Space Research Organisation and Indian laboratories, tested one part of it. They flew sterilised steel flasks on balloons from Hyderabad, and opened them between 20 and 41 kilometres up. The flasks came back with living bacteria. Three were species new to science. One was named after Hoyle, one after ISRO and one after Aryabhata. So bacteria do live high in the stratosphere. Did they fall from space, or rise from the ground? The experiment could not say. One of the three species was later found in soil in many countries."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "The Earth formed about 454 crore years ago and was at first too hot for seas. The oldest widely accepted traces of life are layered mats built by microbes, about 348 crore years old, in Australia. Possible traces in Greenland are about 370 crore years old, and are disputed. So life seems to have begun within about 100 crore years of the Earth becoming fit for it. Many scientists take heart from this. If life starts quickly, perhaps it starts easily, and living worlds are common. Others say the argument does not work. We could only ever find ourselves on a planet where life did start, however rare that is. And we have just the one planet to go by."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "Europa's ocean holds about twice the water of all the Earth's seas, and has probably existed for most of the age of the solar system. On 14 October 2024 the spacecraft Europa Clipper left the Earth. It should reach Jupiter in 2030 and fly past Europa about 49 times. Its radar will look through the ice. Other instruments will read the surface salts and sample any gas or dust. It carries no test for life itself. Its task is to find out how thick the ice is, what the ocean is made of, and whether the two exchange material. People have also taken care not to harm what may be there. In 2003 the old Galileo spacecraft was steered into Jupiter and destroyed, so that it could never crash on Europa carrying microbes from the Earth."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.concept",
+   "value": "How much has been searched? About one hot tub out of all the oceans"
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "The Class 4 lesson told how radio telescopes listen for signals. How complete is that search? A searcher must choose a direction, a distance, a radio channel, a time and a kind of signal. The space of all those choices together is enormous. In 2010 Jill Tarter compared everything searched till then to one glass of water from the Earth's oceans. In 2018 Jason Wright, Shubham Kanodia and Emily Lubar redid the sum with newer searches. Their answer was about one large hot tub, some 7,700 litres. All the world's oceans hold about 1.3 × 10 to the power 21 litres. So the part searched is about 1 in 1.7 × 10 to the power 17. So the silence that puzzled Fermi comes from a search that has barely started. That is a reason for patience, and for building better tools."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.1",
+   "value": "A hot tub of seawater would probably hold no fish. Nobody would take that as news about the sea."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.art",
+   "value": "A small hot tub standing on a beach beside an ocean that fills the whole picture to the horizon."
+  },
+  {
+   "op": "set",
+   "path": "agreed.3.evidence",
+   "value": "In 1953 Stanley Miller and Harold Urey passed sparks through simple gases and water. They found small molecules that build proteins. The same molecules turn up in meteorites, such as the one that fell at Murchison in Australia in 1969."
+  },
+  {
+   "op": "set",
+   "path": "challenging.3.against",
+   "value": "The search so far covers a hot tub out of an ocean. The same uncertainty also allows a crowded galaxy."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_life",
+   "value": "This lesson could not define life, and said so. It showed life at home in acid, in rock and in ice, and waiting for years in a dry seed. Life looks less like a list of features. It looks like a way that matter carries on, wherever it finds energy and water. (Science has no final definition of matter, either.)"
+  },
+  {
+   "op": "set",
+   "path": "activities.0.context",
+   "value": "In this activity you spread one spoonful of colour through a line of cups, each 50 times thinner than the last. You see colour vanish from sight while it is still there, and you work out how many cups would match one hot tub in all the oceans."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.schedule.0.what",
+   "value": "Make three cups, each 50 times thinner than the last, and work out how many it would take to match a hot tub in the oceans."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.record",
+   "value": "Write a table: cup number, how thin it is (1 in 50, then 1 in 2,500, then thinner), and what you can see. Write the number of cups you worked out for one hot tub in all the oceans."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.2.say",
+   "value": "How many cups of thinning would match one hot tub out of all the oceans? How far past what you could ever see is that?"
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.2.think",
+   "value": "What does it mean to say that a search has covered only one hot tub?"
+  },
+  {
+   "op": "set",
+   "path": "projects.0.materials.0.item",
+   "value": "whole green moong, split moong dal, whole lobia (black-eyed beans), puffed rice (murmura), mustard seeds and polished white rice, a spoonful of each"
+  },
+  {
+   "op": "set",
+   "path": "projects.0.safety",
+   "value": "Do not taste the seeds. Wet seeds are a choking danger for children under 5 and a snack for pets, so keep them apart. If a seed is swallowed and the child coughs, chokes or cannot breathe, call 112 first. Sprouts are for eating only if a grown-up decides they are fresh. Throw away any plate that smells sour or looks furry."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.do",
+   "value": "Day 1. Lay out six small plates or six sections of a tray. Label them: whole moong, split moong dal, whole lobia (black-eyed beans), puffed rice (murmura), mustard seeds and white rice. Put 10 of each kind on a damp cloth on its plate. Write your guess for each: will it sprout, or not?"
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.ask.0.good.0",
+   "value": "The puffed rice, because heat puffed it and killed the seed."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.parent",
+   "value": "Use a small spoonful of each. In warm weather whole moong, lobia and mustard usually show roots in 1 to 3 days. In a cold room they may take longer. Keep the plates together."
+  },
+  {
+   "op": "set",
+   "path": "terms.7.example",
+   "value": "Picrophilus grows in acid about as strong as the acid in a car battery."
+  },
+  {
+   "op": "set",
+   "path": "terms.13.meaning",
+   "value": "A tiny eight-legged animal, about the size of a grain of rava, or smaller, who lives in damp moss and can dry out and wait."
+  },
+  {
+   "op": "set",
+   "path": "spotted.0.text",
+   "value": "Look at the whole moong, chana and mustard in the kitchen jars. Notice that they sit still and look the same as pebbles. A seed like this is alive and waiting, and one drop of water begins its change. A raw seed and a roasted one can look nearly alike, and only what they do when wet shows which is alive."
+  },
+  {
+   "op": "set",
+   "path": "ask_kids.6",
+   "value": "If the hot tub is the amount searched, what is the ocean? What would you want to do next?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.1.a",
+   "value": "About a hot tub. So far everyone is only getting their feet wet."
+  },
+  {
+   "op": "set",
+   "path": "jokes.4.a",
+   "value": "They have not seen the Sun for a very long time."
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.why",
+   "value": "The search so far has been compared to one hot tub out of all the oceans. So the silence may only mean the search is young."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.10.p",
+   "value": "The search so far has been compared to a hot tub of ocean water. Why is a hot tub still a tiny search?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.10.why",
+   "value": "Even a large hot tub is a very small fraction of the Earth's oceans."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.10.opts.0",
+   "value": "A hot tub is very small"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.11.p",
+   "value": "A hot tub holds 200 litres. How many hot tubs fill 1 crore litres?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.11.why",
+   "value": "1 crore is 10,000,000. 10,000,000 ÷ 200 = 50,000 hot tubs."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.4.views.1.says",
+   "value": "The same uncertainty allows a crowded galaxy. The search has covered about one hot tub out of the oceans, so nothing is proved."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.14.why",
+   "value": "If the search has covered only a hot tub of the ocean, there is still a great deal to look through."
+  },
+  {
+   "op": "set",
+   "path": "maths.0.context",
+   "value": "This problem sizes the part of all the oceans that one hot tub makes."
+  },
+  {
+   "op": "set",
+   "path": "maths.0.why_maths",
+   "value": "Dividing a huge number by a small one with powers of ten shows how tiny a fraction one hot tub is."
+  },
+  {
+   "op": "set",
+   "path": "maths.1.context",
+   "value": "This problem follows the colour through the cups and finds how many cups match the hot tub-in-the-ocean fraction."
+  },
+  {
+   "op": "set",
+   "path": "warm.quiz.9.0",
+   "value": "All the oceans of the Earth are smaller than a few hot tubs."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0",
+   "value": {
+    "id": "e1",
+    "title": "The Quiet Seeds: can you tell living from not living while nothing is happening?",
+    "mins": 45,
+    "days": 7,
+    "question": "A raw dry seed and a roasted dry seed both sit still. Can you tell which one is alive without adding water? What happens to each when water arrives, and what does 'nothing happened' tell us?",
+    "predict": "Before you add any water, look at, hold and shake a raw chana and a roasted one. Which of them can sprout? Can you tell from the looks alone? Then guess what each of the three plates will do over the days, and say why you think so.",
+    "fair_test": "Plates A and B hold raw chana from one packet. Each plate holds the same number of seeds (15, because a few seeds may fail by chance), the same size of plate and the same cloth. The soaking cups are the same size and hold the same amount of water. The plates stand in the same room. Only the treatment differs: raw and dry, raw and wet, or roasted and wet. One thing is not equal: the roasted chana come from a different packet, so they may differ in more than the roasting. That is why this test can only suggest, and a fairer one would roast a spoonful of the same raw packet (a grown-up's job at a stove, and not needed here).",
+    "results_table": [
+     "Plate",
+     "My guess",
+     "Morning of day 2",
+     "Morning of day 3",
+     "Morning of day 4",
+     "Morning of day 5",
+     "Plate A after water (day 7)"
+    ],
+    "materials": [
+     {
+      "item": "whole raw kala chana (brown desi chana), about 2 spoonfuls",
+      "qty": 1,
+      "buy": "b-chana"
+     },
+     {
+      "item": "plain roasted whole chana with the skin on (bhuna chana), about 1 spoonful, with no salt or spice",
+      "qty": 1,
+      "buy": "b-roasted-chana"
+     },
+     {
+      "item": "whole green moong from a fresh packet, as a spare in case the chana are too old to sprout",
+      "qty": 1,
+      "buy": "b-moong"
+     },
+     {
+      "item": "3 plates of the same size",
+      "qty": 3
+     },
+     {
+      "item": "2 clean cotton cloths or kitchen tissue, cut to fit the plates",
+      "qty": 2
+     },
+     {
+      "item": "2 small cups or katoris of the same size, for the look-and-shake test and then the soak",
+      "qty": 2
+     },
+     {
+      "item": "a marker pen and 3 slips of paper to label the plates",
+      "qty": 1
+     },
+     {
+      "item": "a jug of water and paper to record",
+      "qty": 1
+     }
+    ],
+    "record": "Fill in the table each morning with a few words: nothing, a swollen seed, a root tip, or a root as long as the seed. Write the number of seeds out of 15 that show a root. Then write what I think, what I saw and why.",
+    "context": "In this experiment you compare dry raw seeds, wet raw seeds and wet roasted seeds, to see what 'nothing is happening' can mean. Scientists searching other worlds for life meet the same problem: no sign of life does not show that there is none.",
+    "safety": "No stove, flame or hot water is used: the roasted chana are bought ready-roasted. Do not taste or sniff the seeds in the test, and do not eat the sprouts unless a grown-up decides that they are fresh and safe. Whole chana, dry or wet, are a choking danger for children under 5 and for pets, so keep them out of reach. If a seed is swallowed and the child coughs, chokes or cannot breathe, call 112 first.",
+    "setup": [
+     {
+      "art": "A child holding two small cups of chana, one raw and one roasted, shaking one beside her ear and looking in with a magnifying glass.",
+      "caption": "1. A helper puts raw chana in one cup and bought roasted chana in the other. You look, hold and shake, and say which can sprout."
+     },
+     {
+      "art": "Three places on a table: a dry plate of raw chana, a cup of raw chana under water, and a cup of roasted chana under water.",
+      "caption": "2. Plate A stays dry. Raw seeds for plate B and roasted seeds for plate C soak overnight in equal cups of water."
+     },
+     {
+      "art": "Three plates in a row: one with dry raw seeds, one with swollen raw seeds on a damp cloth, one with swollen roasted seeds on a damp cloth.",
+      "caption": "3. Next morning, drain B and C onto damp cloths on their own plates."
+     },
+     {
+      "art": "Three plates on a window shelf in daylight, with a thin white root on the seeds on the second plate.",
+      "caption": "4. Look each morning. Keep the cloths damp, not soaking. On day 5 give plate A its water too."
+     }
+    ],
+    "flow": [
+     {
+      "id": "s1",
+      "mins": 7,
+      "do": "Day 1. A helper puts 3 raw chana in one cup and 3 roasted chana in the other, without telling you which is which. Look closely, hold the seeds in your hand, and shake each cup beside your ear. Do not taste or sniff. Say which cup you think holds the raw seeds, which seeds you think can sprout, and why. Then the helper tells you which is which.",
+      "say": "Can you tell which seeds can sprout just by looking, holding and shaking? What would you need to know?",
+      "kid": "Look at the seeds. Hold them. Shake each cup. Say which cup holds the seeds that can sprout.",
+      "adult": false,
+      "ask": [
+       {
+        "q": "What would you look for to tell raw from roasted? And would that tell you which can sprout?",
+        "good": [
+         "A different colour or rattle. But that only says they are different.",
+         "I may not be able to tell what can sprout at all."
+        ]
+       }
+      ],
+      "parent": "Roasted chana are usually a little paler or more cracked, and may rattle differently, so you may well tell raw from roasted. That is a different question from which can sprout. Two cups of seeds that looked the same, one of them old and dead, could not be told apart by looking. Only water can answer. Roasting is only one way for a seed to stop being alive. If you cannot find roasted chana, a grown-up may dry-roast a spoonful of the raw chana in a pan and cool it fully, but this is not needed."
+     },
+     {
+      "id": "s2",
+      "mins": 8,
+      "do": "Day 1. Put 15 raw chana on plate A, a dry plate with no cloth. Put 15 raw chana in a cup and 15 roasted chana in a second cup of the same size. Pour the same amount of tap water over each, enough to cover the seeds by two finger-widths. Label them A, B (raw, soaking) and C (roasted, soaking). Put the plate and both cups side by side on a shelf with daylight. Write your guesses in the table.",
+      "say": "Which plate do you think will change? Which will stay as it is? Why do you think so?",
+      "kid": "Set plate A dry. Soak B and C in equal cups. Write your guesses.",
+      "adult": false,
+      "ask": [
+       {
+        "q": "What will plate A do, with no water?",
+        "good": [
+         "Nothing, because it has no water.",
+         "Nothing yet. The seeds may be waiting."
+        ]
+       }
+      ],
+      "parent": "Keep the three together in the same place. Soak for about 8 to 12 hours, which is overnight. In a hot room, soaked chana can turn sour after about 12 hours, so drain them in the morning."
+     },
+     {
+      "id": "s3",
+      "mins": 5,
+      "do": "Day 2, in the morning. Pour the water off cups B and C. Spread the raw chana on plate B and the roasted chana on plate C, each on its own cloth that was wetted and squeezed until damp. Plate A stays dry. Look at all three plates and write a few words for each.",
+      "say": "What has changed since yesterday? Which plate? Do the swollen seeds mean anything is alive?",
+      "kid": "Drain B and C onto damp cloths. Look at each plate. Write what you see.",
+      "adult": false,
+      "parent": "Soaked chana look swollen and bigger, whether or not they are alive. Swelling is the seed soaking up water. In a warm room raw wet chana usually show a root tip about a day after this. In a cold room they may take 3 or 4 days or more. If you miss a morning, dampen the cloths when you remember. The seeds will not mind a gap of a day."
+     },
+     {
+      "id": "s4",
+      "mins": 4,
+      "do": "Day 3, in the morning. Look again. Write a few words for each plate. For plate B, count the seeds that show a root and write the number out of 15. Dampen the cloths if they have dried. If a cloth smells sour or shows mould, rinse the plate and the seeds and put on a fresh damp cloth.",
+      "say": "How many seeds on plate B have a root? What is plate C doing?",
+      "kid": "Look at each plate. Count the seeds with roots on plate B.",
+      "adult": false,
+      "check": {
+       "t": "mcq",
+       "q": "On the third morning plate B has roots, plate C has swollen seeds and no roots, and plate A has not changed. What can you say about plate C?",
+       "options": [
+        "Its seeds took in water but made no root, so they are most likely no longer alive",
+        "Its seeds are still alive and waiting",
+        "It needs more days of water",
+        "Roasting made the water go bad"
+       ],
+       "a": 0,
+       "why": "Plate C had water, time and light, like plate B, and showed no root. Swelling is only a seed soaking up water, and happens to dead seeds too. The roasted seeds are most likely no longer alive. Choosing 'still waiting' repeats the mistake of treating stillness as life, so wait to day 5 before you judge."
+      },
+      "parent": "Do not smell a plate closely. If plate B shows no roots by day 4 in a warm room, the seeds may be old. Start again with the spare green moong (they need no soaking: lay them on the damp cloth) or a fresh packet of chana, and run the same three plates."
+     },
+     {
+      "id": "s5",
+      "mins": 4,
+      "do": "Day 4, in the morning. Look again and write a few words for each plate. Count the roots on plate B. If a cloth has gone dry, dampen it. If any plate smells sour or looks furry, rinse the seeds and put on a fresh cloth.",
+      "say": "Is plate C still showing no root? Is plate A showing no change? Do they mean the same?",
+      "kid": "Look at each plate. Count the roots on plate B.",
+      "adult": false,
+      "ask": [
+       {
+        "q": "Plates A and C both show no roots. Do they mean the same?",
+        "good": [
+         "No, plate A has had no water and may be waiting. Plate C had water and did nothing.",
+         "Plate A could still be alive, and plate C probably is not."
+        ]
+       }
+      ],
+      "parent": "Do not tell the answer. After day 4 plate B should have clear roots. If a cold room slows things, carry on to day 5 or later."
+     },
+     {
+      "id": "s6",
+      "mins": 6,
+      "do": "Day 5, in the morning. Last check of plates B and C: write a few words and count the roots on B. Then take the seeds from plate A and put them in a cup of water, the same amount as before, to soak.",
+      "say": "Plate A has done nothing for five days. Does that mean its seeds are dead? How could you find out?",
+      "kid": "Last look. Put the seeds of plate A in water to soak.",
+      "adult": false,
+      "think": "How would you decide if the dry seeds on plate A are alive?",
+      "parent": "This is the key moment. Plate A looked as still as plate C. Only water and waiting can tell them apart."
+     },
+     {
+      "id": "s7",
+      "mins": 3,
+      "do": "Day 6, in the morning. Pour the water off plate A's seeds and spread them on a damp cloth on the plate. Keep the cloth damp.",
+      "say": "What do you expect plate A to do now? Why?",
+      "kid": "Drain plate A's seeds onto a damp cloth.",
+      "adult": false,
+      "parent": "Raw seeds that have waited dry for a week are usually still alive, so roots may show by day 7 in a warm room, or by day 8 or 9 in a cold one."
+     },
+     {
+      "id": "s8",
+      "mins": 8,
+      "do": "Day 7, in the morning. Look at plate A and count the roots. Then finish with the three sentences: what I think, what I saw, why. Say what 'nothing happened' meant on plate A and on plate C. Then say what a search for life on another world can learn from this. Throw away the wet seeds and cloths, or ask a grown-up if the sprouts are fresh enough to eat. Wash the plates.",
+      "say": "Plate A and plate C looked alike for days. What was different? What would a telescope that found no sign of life tell us about a planet?",
+      "kid": "Write what I think, what I saw and why. Say what 'nothing' meant.",
+      "adult": false,
+      "ask": [
+       {
+        "q": "What does 'no sign of life' really tell you?",
+        "good": [
+         "That the search saw nothing, not that nothing is there.",
+         "It describes the test, and the planet stays unknown."
+        ]
+       }
+      ],
+      "parent": "If the plate A seeds sprout, then 'nothing is happening' meant 'waiting'. The test cannot tell us whether any planet has life. It shows only that a quiet seed can be alive or not alive and look the same, so a quiet world may be hiding life. Seeds left in damp cloth can grow mould, so do not eat them unless a grown-up decides they are fresh and safe."
+     }
+    ],
+    "schedule": [
+     {
+      "day": 1,
+      "mins": 15,
+      "what": "Look, hold and shake the raw and roasted chana. Then set plate A dry and start the soak for B and C."
+     },
+     {
+      "day": 2,
+      "mins": 5,
+      "what": "Morning: drain B and C onto damp cloths. Look at all three plates."
+     },
+     {
+      "day": 3,
+      "mins": 4,
+      "what": "Morning check. Count roots on plate B."
+     },
+     {
+      "day": 4,
+      "mins": 4,
+      "what": "Morning check. Count roots on plate B."
+     },
+     {
+      "day": 5,
+      "mins": 6,
+      "what": "Last check of B and C. Start the soak for plate A's seeds."
+     },
+     {
+      "day": 6,
+      "mins": 3,
+      "what": "Drain plate A's seeds onto a damp cloth."
+     },
+     {
+      "day": 7,
+      "mins": 8,
+      "what": "Look at plate A, then write the three sentences."
+     }
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Quiet Seeds test, the dry raw chana and the soaked roasted chana both did nothing for days. One lot was alive and waiting, and the other was no longer alive. Looking, holding and shaking might show that the two lots differed, yet no look could say which one would sprout. Only water and time did. So when a search of a world finds no sign of life, the result describes the search, and the world remains unknown."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "Dry raw seeds kept dry and roasted seeds given water should both show no roots. Raw seeds given water should sprout in about two to four days. Microbes lived on the Earth for more than 100 crore years before oxygen, the sign a far telescope would look for, built up in the air."
+  },
+  {
+   "op": "set",
+   "path": "playtest.main_investigation",
+   "value": "The Quiet Seeds: can you tell living from not living while nothing is happening? The child sets out three plates of whole chana: raw seeds kept dry, raw seeds soaked and laid on a wet cloth, and bought roasted chana soaked and laid on a wet cloth. No stove is used: the heat was applied in the factory. The child first tries to tell raw from roasted by looking, weighing in the hand and shaking, and predicts what each plate will do. The child checks every morning and records any change. The raw wet seeds should sprout, and the other two plates should show no roots. On day 5 the dry seeds are given water as well. The child then says what 'nothing happened' meant on each of those two plates, and what a search for life on another world can learn from that."
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep fields only. Numbers checked by hand: 4.54 billion years is 454 crore, 3.48 billion is 348 crore, 3.7 billion is 370 crore, 2.4 billion is 240 crore, 100 million is 10 crore. From 370 or 348 crore to 240 crore is 108 to 130 crore years, so 'more than 100 crore years'. The Sun-to-Earth brightness ratio of about ten to the power 10 is 1,000 crore. 6 billion kilometres is 600 crore. The oceans hold about 1.3 followed by 21 zeros litres, which is more than 100 crore times 100 crore (ten to the power 18). From 1977 to 2024 is 47 years. The seeds test is written from reasoning and has not been tried. It needs three small lots of whole chana: raw and kept dry, raw and soaked, and bought plain roasted chana, soaked. No stove is used in the core path (a grown-up dry-roasting a spoonful of the raw chana is only an optional alternative). The roasted chana come from a different packet, which the fair-test line admits. Raw chana soaked overnight usually show a root tip about a day after being laid on a damp cloth in warm weather, and may take three or four days in a cold room. Old seeds may fail, so the backup is a fresh packet or whole green moong. Nothing is eaten afterwards unless a grown-up decides the sprouts are fresh."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Growth limits: 122 degrees Celsius (Takai, 2008), about 15 degrees below zero, a water activity of about 0.585, and the value below 0.004 for Venus's cloud droplets (Hallsworth, 2021).",
+    "Tardigrades on the FOTON-M3 flight in 2007, and Deinococcus on the space station for three years in the Tanpopo experiment.",
+    "Desulforudis audaxviator: 2.8 kilometres down in the Mponeng mine, published 2008.",
+    "Microbes reported in rock about 3 kilometres beneath the Deccan lava near Koyna.",
+    "The balloon experiments from Hyderabad in 2001 and 2005, the heights of 20 to 41 kilometres, the three species named in 2009, and that one was later found widely in soil.",
+    "Lonar lake and Puga hot spring microbes, and the use of Puga and Tso Kar as stand-ins for Mars.",
+    "Ages: oldest accepted microbial mats at about 348 crore years; the disputed Greenland structures at about 370 crore years (Nutman 2016, Allwood 2018).",
+    "The seven steps of the Confidence of Life Detection scale as paraphrased here.",
+    "Enceladus: hydrogen reported 2017, phosphates 2023, and the suggestion of a young age for Saturn's inner moons (Ćuk, 2016).",
+    "Europa Clipper: launch on 14 October 2024, arrival in 2030, about 49 flybys. More than 6,000 exoplanets confirmed. More than 300 meteorites from Mars.",
+    "The use of the Giant Metrewave Radio Telescope in a search for technosignatures.",
+    "Needs a reader of the texts: the Tiruvasagam image of universes like specks in a sunbeam, the Yoga Vasistha's worlds within worlds, al-Razi's many worlds, the Mimamsa and Vedanta Paribhasha teaching on non-perception, Zhuangzi's fish, and the paraphrases of Sagan and Monod.",
+    "The story's account of the Big Ear telescope: that it was a fixed dish, and that the rise and fall of the signal over 72 seconds matched the sky drifting through its view.",
+    "Roasted whole chana sold in shops (bhuna chana) do not sprout when soaked. This is expected from the heat of roasting, and has not been tried.",
+    "The Wow! signal details, the Boyajian star result, the 2019 signal traced to interference, and the 2024 hydrogen-cloud proposal.",
+    "Wright, Kanodia and Lubar (2018): search to date equal to about 7,700 litres of the oceans' 1.335 × 10 to the power 21 litres (checked in the paper and press reports)."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "buy.0",
+   "value": {
+    "id": "b-moong",
+    "item": "A fresh packet of whole green moong",
+    "kind": "material",
+    "why": "For the Pantry Survey, and as a spare for the Quiet Seeds. A packet costs about Rs 20 to 40 at any grocer's, and you need only a few spoonfuls.",
+    "url": "https://www.amazon.in/s?k=whole+green+moong+dal+small+pack",
+    "used_in": [
+     "e1",
+     "p1"
+    ],
+    "plan": "Use whole urad, whole masoor or mustard seeds if moong is not to hand."
+   }
+  },
+  {
+   "op": "set",
+   "path": "buy.1",
+   "value": {
+    "id": "b-chana",
+    "item": "A small packet of whole raw kala chana (brown desi chana)",
+    "kind": "material",
+    "why": "For plates A and B of the Quiet Seeds. A packet costs about Rs 20 to 40 at any grocer's. The seeds must be raw and whole, not split.",
+    "url": "https://www.amazon.in/s?k=whole+kala+chana+small+pack",
+    "used_in": [
+     "e1"
+    ],
+    "plan": "Use whole green moong from a fresh packet (no soaking needed), or whole brown chana from any shop."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.3",
+   "value": {
+    "j": "Why did the radio astronomer carry a chair to the telescope?",
+    "a": "Listening for a signal means a lot of sitting around."
+   }
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.perspectives.0.who",
+   "value": "Hoyle, Wickramasinghe and Narlikar, who proposed it"
+  },
+  {
+   "op": "set",
+   "path": "maths.0.problem",
+   "value": "All the oceans hold about 1.3 × 10 to the power 21 litres. A large hot tub holds about 7,700 litres. How many hot tubs fill the oceans? Write the answer in powers of ten."
+  },
+  {
+   "op": "set",
+   "path": "maths.0.answer",
+   "value": "About 1.7 × 10 to the power 17 hot tubs."
+  },
+  {
+   "op": "set",
+   "path": "maths.0.explain",
+   "value": "Divide 1.3 × 10 to the power 21 by 7.7 × 10 to the power 3. 1.3 ÷ 7.7 is about 0.17, so the answer is 0.17 × 10 to the power 18, which is 1.7 × 10 to the power 17. So one hot tub is about 1 part in 1.7 × 10 to the power 17 of all the oceans."
+  },
+  {
+   "op": "set",
+   "path": "maths.1.problem",
+   "value": "In the Five Cups, a teaspoon of colour in a mug of water is about 1 part in 50. Each new cup is 50 times thinner than the one before. How thin is cup 3? How many cups would make the colour 1 part in 1.7 × 10 to the power 17, as thin as a hot tub in all the oceans?"
+  },
+  {
+   "op": "set",
+   "path": "maths.1.answer",
+   "value": "Cup 3 is 1 part in 125,000 (1 in 50 × 50 × 50). It takes 11 cups."
+  },
+  {
+   "op": "set",
+   "path": "maths.1.explain",
+   "value": "50 × 50 × 50 = 125,000. Keep multiplying by 50. 50 to the power 10 is about 9.8 × 10 to the power 16, a little short. 50 to the power 11 is about 4.9 × 10 to the power 18, which passes it. So 11 cups."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.2.do",
+   "value": "Each transfer makes the colour 50 times thinner. Cup 2 is 1 in 50 times 50, which is 1 in 2,500. Cup 3 is 1 in 125,000. Use a calculator and keep multiplying by 50. The search of all radio signals so far has covered about one hot tub (about 7,700 litres) out of all the oceans. That is about 1 part in 1.7 × 10 to the power 17. How many cups would you need? Stop when your answer passes 1.7 × 10 to the power 17."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.2.parent",
+   "value": "The count is 11 cups. 50 to the power 10 is about 9.8 × 10 to the power 16, just short of 1.7 × 10 to the power 17. 50 to the power 11 is about 4.9 × 10 to the power 18, which passes it. The test cannot say how complete the search for signals is. It shows how tiny a fraction feels."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.10",
+   "value": {
+    "t": "mcq",
+    "p": "The search for signals so far has been compared to a hot tub of about 7,700 litres taken from all the oceans, which hold about 1.3 × 10 to the power 21 litres. Which is closest to the part searched?",
+    "why": "1.3 × 10 to the power 21 ÷ 7,700 is about 1.7 × 10 to the power 17, so the part searched is about 1 in 1.7 × 10 to the power 17. That is far smaller than 1 in 1,000 or 1 in a crore.",
+    "outcome": 6,
+    "opts": [
+     "About 1 in 1,000",
+     "About 1 in 1.7 × 10 to the power 17",
+     "About 1 in a crore",
+     "About half"
+    ],
+    "a": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.11",
+   "value": {
+    "t": "count",
+    "p": "A hot tub holds 7,700 litres. A swimming pool holds 770,000 litres. How many hot tubs fill the pool?",
+    "why": "770,000 ÷ 7,700 = 100 hot tubs. And all the oceans need about 1.7 × 10 to the power 17 of them.",
+    "outcome": 6,
+    "a": "100"
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.14",
+   "value": {
+    "t": "mcq",
+    "p": "Peter Ward and Donald Brownlee suggested that microbes may be common while animals and minds are rare. Which finding would count most against them?",
+    "why": "If complex, animal-like life turned up on many worlds, their rare-minds idea would be weakened. A single microbe-only world would fit it, and so would a silent galaxy.",
+    "outcome": 6,
+    "opts": [
+     "Complex, animal-like life on many worlds",
+     "Microbes found on one icy moon",
+     "A galaxy with no radio signals",
+     "Oxygen on one far planet"
+    ],
+    "a": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.9",
+   "value": {
+    "t": "mcq",
+    "p": "Scientists find traces of life on Mars, and its cells use the same DNA code as ours. What is the simplest reading?",
+    "why": "Rocks travel between planets, so the two worlds may have swapped living cells long ago, and the life is a cousin of ours. Different molecules would suggest a second, separate beginning.",
+    "outcome": 4,
+    "opts": [
+     "Mars life must be a second, separate beginning",
+     "Mars has more life than the Earth",
+     "The code cannot be read from cells",
+     "The Earth and Mars share one family of life, so it is probably not a second beginning"
+    ],
+    "a": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.7",
+   "value": "A card can be argued. If you think a card's answer is wrong, say why. If the group agrees that the card is unclear, set it aside, score no points for it and play on with the other cards."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.10",
+   "value": {
+    "f": "A telescope records one short, strong blip from a far star's direction. Nobody can find any ordinary cause, and the blip never comes again in a hundred tries.",
+    "b": "Step 0. A blip that nobody can find again cannot be checked, so it is not shown to be a sign that life makes. Not even step 1 is cleared."
+   }
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.2.items.0",
+   "value": "Player name. Points for each card. Total out of 2 for each card played (24 if all 12 are played)."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.1.parent",
+   "value": "Expect no toss to be all one hand. The biggest gap in 10 tosses is usually 6 to 10 coins (13 heads and 7 tails is a gap of 6)."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.materials.2.item",
+   "value": "masks of different sizes: a postcard, a coin, and a pencil or a strip of black card about 1 centimetre wide"
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.setup.1.caption",
+   "value": "2. Stand 4 metres away. Hold a thin mask at arm's length so it hides the torch."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.general.0",
+   "value": "Hold a thin strip, such as a pencil, at arm's length so it hides the torch and not the dot."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.general.1",
+   "value": "Put a strip of black card 1 centimetre wide on a stand halfway across the room, so that it does not shake. It hides a patch about twice its own width."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.general.2",
+   "value": "Remember the sum: a mask at arm's length (about 60 centimetres) hides a patch about 7 times its own width at 4 metres. A thin mask hides a small patch."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.1.do",
+   "value": "Hold a mask at arm's length so that it hides the torch from your eye but not the dot. Try a postcard, a coin and a pencil (or a strip of card about 1 centimetre wide). Write for each whether the dot appears."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.1.parent",
+   "value": "At 4 metres, a mask held at arm's length hides a patch about 7 times its own width: a postcard (10 cm) hides about 65 cm, a coin (2.4 cm) about 16 cm, and a pencil (0.7 cm) about 5 cm. So the postcard hides the dot as well. The coin hides the torch, but the dot 10 cm away sits at the edge of its patch and may be partly lost. The pencil should work."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.2.parent",
+   "value": "Do not stare at the torch. Take breaks. With a pencil-width mask expect the dot to be lost below a gap of about 4 to 5 centimetres, because the mask hides about that much itself. A thinner mask, or a strip on a stand halfway across the room, may let the dot come closer."
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": 44,
+   "item": {
+    "term": "Matter",
+    "meaning": "Whatever things are made of, which takes up room and has mass. Science has no final definition of matter.",
+    "example": "A moong seed, the water in a cup and the rock under a mine are all matter.",
+    "art": "A seed, a cup of water and a pebble side by side."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "buy",
+   "after": 1,
+   "item": {
+    "id": "b-roasted-chana",
+    "item": "A small packet of plain roasted whole chana (bhuna chana, with the brown skin on)",
+    "kind": "material",
+    "why": "For plate C of the Quiet Seeds. The factory heat has already made these unable to sprout, so nobody needs a stove at home. Choose plain ones with no salt, spice or oil. A packet costs about Rs 20 to 40.",
+    "url": "https://www.amazon.in/s?k=roasted+whole+black+chana+bhuna+plain",
+    "used_in": [
+     "e1"
+    ],
+    "plan": "Use any plain roasted whole chana from a snack shop. Only if a grown-up chooses, dry-roast a spoonful of the raw chana in a pan and cool it fully."
+   }
+  }
+ ]
+}
