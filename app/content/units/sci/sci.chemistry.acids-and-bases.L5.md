@@ -63,11 +63,11 @@
 
 ## Explanations
 ### Acids and bases · *defined*
-**Definition:** Acids are often sour, like lemon, tamarind and curd. Bases are often slippery, like soap and baking soda.
+**Definition:** Acids are often sour, like lemon, tamarind and curd. Bases are often slippery once they are in water, like soapy water or baking soda stirred into water.
 
-Acids are often sour, like lemon, tamarind and curd. Bases are often slippery, like soap and baking soda. Mix a pinch of baking soda into lemon juice and the cup fizzes. The acid and the base are working against each other, and the bubbles are carbon dioxide gas. With vinegar, the fizz is NaHCO3 + CH3COOH → CH3COONa + H2O + CO2. Baking soda and vinegar make sodium acetate, water and carbon dioxide gas. Never taste a liquid to find out what it is. Some acids and bases burn skin and eyes, so this lesson uses only cold kitchen materials.
+Acids are often sour, like lemon, tamarind and curd. Bases are often slippery once they are in water, like soapy water or baking soda stirred into water. Mix a pinch of baking soda into lemon juice and the cup fizzes. The acid and the base are working against each other, and the bubbles are carbon dioxide gas. With vinegar, the fizz is NaHCO3 + CH3COOH → CH3COONa + H2O + CO2. Baking soda and vinegar make sodium acetate, water and carbon dioxide gas. Never taste a liquid to find out what it is. Some acids and bases burn skin and eyes, so this lesson uses only cold kitchen materials.
 - e.g. Tamarind, lemon and curd are acids that you eat. Each is sour in its own way.
-- e.g. Soap feels slippery on wet fingers. Soap and baking soda are bases.
+- e.g. Soap feels slippery on wet fingers. Baking soda is dry and powdery, and it feels slippery only when stirred into water. Soap and baking soda are bases.
 ### Indicators · *defined*
 **Definition:** An indicator is a dye that has one colour in an acid and another colour in a base.
 
