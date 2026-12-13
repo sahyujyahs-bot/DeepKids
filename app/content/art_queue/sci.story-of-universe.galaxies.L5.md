@@ -1,0 +1,4 @@
+expl.16 | A dot map of galaxies with one long crowded band outlined, and an inset of five people at computers in a college room. | warm flat illustration, notebook look, cream paper, no text
+expl.19 | An old manuscript page with a constellation figure and a small dotted cloud beside it, and beneath it a night scene of people pointing at two pale patches in a southern sky. | warm flat illustration, notebook look, cream paper, no text
+story.2 | A girl throwing a coconut husk into patchy green and blue water while a woman sorting red seaweed watches. | warm flat illustration, notebook look, cream paper, no text
+story.4 | Two coconut husks far apart on the water, one on calm green and one on rough blue, with a girl standing still on the wet sand. | warm flat illustration, notebook look, cream paper, no text
