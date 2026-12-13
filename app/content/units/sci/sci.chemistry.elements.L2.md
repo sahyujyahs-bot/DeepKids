@@ -1,9 +1,9 @@
 # Elements: things made of just one kind of atom
 `sci.chemistry.elements.L2`
 
-**Summary.** Elements are substances made of just one kind of atom, such as gold, iron, oxygen and carbon. Most things we meet are different elements joined together, and alloys like steel and brass are mixed metals. Some elements join easily with others: silver with sulfur makes tarnish, and iron with oxygen makes rust. Gold hardly joins with anything, so it stays bright. Aluminium can take the sulfur away from tarnished silver.
+**Summary.** A black silver anklet can shine again without any rubbing. How? In this lesson you will lay dark silver on foil in hot water with cooking soda and watch the shine come back, hunt at home for things made of just one element, and play a card sorting game.
 
-**Intro.** *Find an old silver anklet, toe ring or coin that has gone dark. Next to it, put a gold earring that has been worn for years. Why did the silver go dark, but not the gold?* You will hunt through your home for things made of one element. Then you will lay dark silver on foil in hot soda water and watch the shine come back, and sort element cards in a game. You will see which metals change and which stay bright.
+**Intro.** *Find an old silver anklet, toe ring or coin that has gone dark. Next to it, put a gold earring that has been worn for years. Why did the silver go dark, but not the gold?* Gold, silver, iron and copper are metals that people have used for thousands of years. Each is an element, a substance made of just one kind of atom. Atoms are the tiny pieces that everything is made of, far too small to see.
 
 ## Learning outcomes
 0. By the end I can say that everything is made of tiny atoms, far too small to see.
@@ -15,51 +15,52 @@
 
 ## Terms
 - **Atom**: An atom is one of the tiny pieces that everything is made of. Atoms are far too small to see, even with a magnifying glass. *e.g.* A single grain of salt has more atoms than there are people on Earth.
-- **Element**: An element is a substance made of just one kind of atom. *e.g.* Iron is an element. An iron nail is mostly iron atoms.
-- **Metal**: A metal is a shiny, hard material that lets heat pass through it easily, such as gold, silver, iron, copper and aluminium. *e.g.* A copper vessel, an aluminium pan and a silver coin are all made of metals.
-- **Oxygen**: Oxygen is an element. It is a gas that has no colour or smell. About one fifth of the air is oxygen. *e.g.* Iron joins with oxygen to make rust: 4 Fe + 3 O2 → 2 Fe2O3.
+- **Element**: An element is a substance made of just one kind of atom. *e.g.* Gold is an element. A lump of pure gold has only gold atoms in it.
+- **Metal**: A metal is a shiny, hard material that lets heat pass through it easily. Many metals are elements, like gold, silver, iron, copper and aluminium. *e.g.* A copper vessel, an aluminium pan and a silver coin are all made of metals.
+- **Oxygen**: Oxygen is an element. It is a gas that has no colour or smell. About one fifth of the air is oxygen. *e.g.* Every breath you take brings oxygen into your body.
 - **Carbon**: Carbon is an element. Pure carbon can be black and soft, like the inside of a pencil, or clear and very hard, like a diamond. *e.g.* The black line a pencil draws is mostly carbon, mixed with clay.
 - **Sulfur**: Sulfur is a yellow element. Tiny amounts of it are in eggs, onions, garlic and the air. *e.g.* The smell of a boiled egg comes from a gas that has sulfur in it.
-- **Tarnish**: Tarnish is a dark layer that grows on some metals. On silver it is silver sulfide, made when silver joins with sulfur: 4 Ag + 2 H2S + O2 → 2 Ag2S + 2 H2O. *e.g.* An old silver anklet kept in a drawer slowly turns grey, then black. That is tarnish.
-- **Alloy**: An alloy is a metal made by melting two or more elements together, such as brass or steel. An alloy is not an element. *e.g.* Brass is copper and zinc mixed. Steel is mostly iron, with a little carbon.
+- **Tarnish**: Tarnish is a dark layer that grows on some metals. On silver, it is silver joined with sulfur, called silver sulfide: 4 Ag + 2 H2S + O2 → 2 Ag2S + 2 H2O. This shows silver, a sulfur gas (H2S) and oxygen making black silver sulfide and water. *e.g.* An old silver anklet kept in a drawer slowly turns grey, then black. That is tarnish.
+- **Alloy**: An alloy is a metal made by melting two or more elements together. An alloy is not an element. *e.g.* Brass is copper and zinc mixed. Steel is mostly iron, with a little carbon.
 
 ## Explanations
-### Everything is atoms · *defined*
+### Everything is made of atoms · *defined*
 **Definition:** An atom is the smallest piece of an element. Everything around us is made of atoms.
 
-Everything is made of atoms: your table, the air and you. Atoms are far too small to see. Cut a thin sheet of gold in half, then in half again, and keep going. The smallest piece that is still gold is one gold atom.
+An atom is the smallest piece of an element. If you cut a thin sheet of gold in half, and kept cutting each piece in half, the pieces would get smaller and smaller. The smallest piece that is still gold is one gold atom. Atoms are far too small to see, but your table, the air and you are all made of them.
 - e.g. A drop of water is made of a huge number of atoms.
 - e.g. The air you breathe is atoms flying about, far apart from each other.
+- e.g. Your own hand is made of atoms.
 ### One kind of atom · *defined*
 **Definition:** An element is a substance made of just one kind of atom.
 
-An element is a substance made of just one kind of atom. Each kind has a name, like gold, iron, oxygen or carbon. A lump of pure gold has only gold atoms. The oxygen in the air has only oxygen atoms. Scientists know 118 elements, and about 90 of them are found in nature.
+An element is a substance made of just one kind of atom. There are many kinds of atoms, and each kind has a name, like gold, iron, oxygen or carbon. A lump of pure gold has only gold atoms, and the oxygen in the air has only oxygen atoms. An iron nail is mostly iron atoms. Scientists know of 118 elements, and about 90 of them are found in nature.
 - e.g. A pure gold coin has only gold atoms in it.
-- e.g. Oxygen is a gas in the air, made only of oxygen atoms.
-- e.g. Kitchen foil is almost all aluminium atoms.
+- e.g. Oxygen is a gas in the air, and it is made only of oxygen atoms.
+- e.g. Kitchen foil is aluminium. It is almost all aluminium atoms.
 ### Elements joined together · *defined*
 **Definition:** Most substances are made of two or more kinds of atoms, joined together.
 
-Most things are not elements. They are two or more kinds of atoms joined together. Each tiny bit of water is two hydrogen atoms joined to one oxygen atom: 2 H2 + O2 → 2 H2O. This says two hydrogen molecules and one oxygen molecule join to make two molecules of water. Salt is sodium and chlorine joined: 2 Na + Cl2 → 2 NaCl. This says two sodium atoms and one chlorine molecule make two bits of salt. Sugar is carbon, hydrogen and oxygen joined. When elements join, they make something new. Oxygen is a gas, but water is a liquid.
-- e.g. Water is hydrogen and oxygen joined: 2 H2 + O2 → 2 H2O.
-- e.g. Salt is sodium and chlorine joined: 2 Na + Cl2 → 2 NaCl.
-- e.g. Sugar is carbon, hydrogen and oxygen joined.
+Most substances are made of two or more kinds of atoms, joined together. Water is not an element. Each tiny bit of water is two hydrogen atoms joined to one oxygen atom: 2 H2 + O2 → 2 H2O. This shows two hydrogen molecules and one oxygen molecule joining to make two molecules of water. Salt is sodium and chlorine joined: 2 Na + Cl2 → 2 NaCl. This shows two sodium atoms and one chlorine molecule making two bits of salt. Sugar is carbon, hydrogen and oxygen joined. When elements join, they make something new: oxygen is a gas, but water is a liquid.
+- e.g. Water is made of hydrogen and oxygen joined together: 2 H2 + O2 → 2 H2O.
+- e.g. Salt is made of sodium and chlorine joined together: 2 Na + Cl2 → 2 NaCl.
+- e.g. Sugar is made of carbon, hydrogen and oxygen joined together.
 ### Silver dark, gold bright · *defined*
 **Definition:** Some elements join easily with other elements, and some hardly join at all.
 
-Some elements join easily with others, and some hardly join at all. Silver joins with sulfur from the air, eggs and onions. The black layer is tarnish: 4 Ag + 2 H2S + O2 → 2 Ag2S + 2 H2O. This says silver, a sulfur gas (H2S) and oxygen make black silver sulfide and water. Iron joins with oxygen and water and makes orange rust, which is mostly iron oxide: 4 Fe + 3 O2 → 2 Fe2O3. This says iron and oxygen make iron oxide. Gold hardly joins with anything, so pure gold stays shiny for hundreds of years. Aluminium holds on to sulfur more strongly than silver does. So on foil in hot soda water, the sulfur leaves the silver and joins the aluminium: 3 Ag2S + 2 Al → 6 Ag + Al2S3. This says black silver sulfide and aluminium make bright silver and aluminium sulfide. In water the aluminium sulfide then breaks down further, which is why the bowl can smell of eggs.
+Some elements join easily with other elements, and some hardly join at all. Silver joins with sulfur from the air, eggs and onions, and the black layer that forms is tarnish: 4 Ag + 2 H2S + O2 → 2 Ag2S + 2 H2O. This shows silver, a sulfur gas (H2S) and oxygen making black silver sulfide and water. Iron joins with oxygen and water and makes orange rust, which is mostly iron oxide: 4 Fe + 3 O2 → 2 Fe2O3. This shows iron and oxygen making iron oxide. Gold hardly joins with anything, so pure gold stays shiny for hundreds of years. Aluminium holds on to sulfur more strongly than silver does. So on foil in hot soda water, the sulfur leaves the silver and joins the aluminium: 3 Ag2S + 2 Al → 6 Ag + Al2S3. This shows black silver sulfide and aluminium making bright silver and aluminium sulfide. Then the silver shines again. In water the aluminium sulfide breaks down further, which is why the bowl can smell of eggs.
 - e.g. Silver anklets and toe rings go grey, then black, over months.
 - e.g. An iron gate goes rusty in the rain.
 - e.g. Gold jewellery found in very old graves still shines.
 ### Alloys: mixed metals · *defined*
 **Definition:** An alloy is a metal made by melting two or more elements together.
 
-Many metals at home are alloys, not elements. An alloy is made by melting two or more elements together. Steel is mostly iron with a little carbon. Brass is copper and zinc, and bronze is copper and tin. Stainless steel also has chromium, which stops rust. Gold jewellery in India is often 22 carat: 22 parts gold and 2 parts other metals, like copper or silver, to make it harder.
+An alloy is a metal made by melting two or more elements together. Many metals at home are alloys, not elements. Steel is mostly iron with a little carbon, brass is copper and zinc, and bronze is copper and tin. Stainless steel also has chromium, which stops rust. Gold jewellery in India is often 22 carat: 22 parts gold and 2 parts other metals, like copper or silver, to make it harder.
 - e.g. A steel tumbler is mostly iron, with carbon, chromium and nickel.
 - e.g. A brass lamp is copper and zinc.
 - e.g. A 22-carat gold chain is 22 parts gold in every 24.
 ### Where elements came from · *debated*
-Scientists agree that almost every kind of atom except hydrogen and helium was made inside stars. Big stars squeeze small atoms together to make bigger ones, like carbon, oxygen and iron. Gold is harder to make, and scientists still argue about where most of it came from.
+Scientists agree that almost every kind of atom except hydrogen and helium was made inside stars. Big stars squeeze small atoms together to make bigger ones, like carbon, oxygen and iron. Gold is harder to make. Scientists still argue about where most gold came from.
 - e.g. The oxygen you breathe was made inside a star, long before the Sun was born.
 - e.g. In 2017, telescopes watched two dead stars crash together, and saw signs of heavy atoms, probably including gold, being made.
 - **Many scientists who study the crash seen in 2017:** When two very heavy dead stars, called neutron stars, crash together, they make lots of gold. These scientists think most gold was made this way.
@@ -424,7 +425,7 @@ On Pongal morning, Lakshmi walked round the kolam in the courtyard, and her kolu
 ### Why some metals change (stretch, 10 questions)
 1. (mcq) Many iron gates are painted. Why does paint help?  
    Options: It makes the gate heavier / It keeps air and water away from the iron / It turns the iron into gold  
-   **Answer:** It keeps air and water away from the iron. *Why:* Iron joins with oxygen and water to make rust: 4 Fe + 3 O2 → 2 Fe2O3. This says iron and oxygen make iron oxide, which is mostly what rust is. Paint keeps them away from the iron, so less rust grows.
+   **Answer:** It keeps air and water away from the iron. *Why:* Iron joins with oxygen and water to make rust: 4 Fe + 3 O2 → 2 Fe2O3. This shows iron and oxygen making iron oxide, which is mostly what rust is. Paint keeps them away from the iron, so less rust grows.
 2. (write) In the Foil Bowl experiment, the water smelled a little like boiled eggs. Where do you think the smell came from?  
    **Answer:** From the sulfur that left the silver.. *Why:* A strong answer links the smell to sulfur. A boiled egg smells because of a gas with sulfur in it, and the same kind of gas is made in the foil bowl.
 3. (truefalse) 22-carat gold ornaments are pure gold, with nothing else mixed in.  

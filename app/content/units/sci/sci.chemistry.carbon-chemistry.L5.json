@@ -8,7 +8,7 @@
  },
  "intro": {
   "hook": "Hold up both hands, palms facing you. They have the same fingers in the same order. Now try to lay one exactly on top of the other, both palms down. Why will the thumbs not agree?",
-  "text": "You will build two dough models that are mirror images, and try every turn to make them match. You will meet the alcohol, acid, ester and amine families, and see how an acid and an alcohol join with water leaving: CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ + H₂O. You will also learn how chemists plan a molecule backwards, one step at a time.",
+  "text": "The lesson on carbon showed that a carbon atom makes four bonds and builds chains and rings. This lesson asks what is hung on those chains, and how the pieces sit in space. A small group of atoms can turn a fuel into a drink, a poison or a sour taste. The arrangement of four groups around one carbon atom can turn a medicine into a harm.",
   "art": "Two open hands, palms towards the viewer, with a faint mirror line drawn between them."
  },
  "outcomes": [
@@ -25,11 +25,11 @@
    "concept": "Skeleton and functional group",
    "status": "defined",
    "definition": "A functional group is a small group of atoms attached to a carbon skeleton. It decides most of how the molecule behaves.",
-   "description": "Think of a carbon chain as a plain handle. What the tool does depends on the head fixed to it: a brush, a blade or a spoon. In a carbon molecule the handle is the chain of carbon and hydrogen atoms. The head is a small group of other atoms, and chemists call it the functional group. Molecules with the same group behave alike, even when their chains differ in length. So chemists sort millions of carbon compounds by their groups. Learn a handful of groups and you can guess how a new molecule will behave. A chain with no group at all is a hydrocarbon, and it burns: CH₄ + 2 O₂ → CO₂ + 2 H₂O. This is methane, in cooking gas, joining with oxygen to make carbon dioxide and water.",
+   "description": "Think of a carbon chain as a plain handle. What the tool does depends on the head fixed to it: a brush, a blade or a spoon. In a carbon molecule the handle is the chain of carbon and hydrogen atoms, and the head is a small group of other atoms. Chemists call it the functional group. Molecules with the same group behave alike, even when their chains differ in length. So chemists sort the millions of carbon compounds by their groups. Learn a handful of groups, and you can make a good guess about a molecule you have never met. A chain with no group at all is a hydrocarbon, and it burns: CH₄ + 2 O₂ → CO₂ + 2 H₂O. This is methane, in cooking gas, joining with oxygen to make carbon dioxide and water.",
    "examples": [
     "An -OH group makes a molecule an alcohol.",
     "A -COOH group makes a molecule a carboxylic acid.",
-    "Propane and butane in a cooking cylinder have no group at all. They are plain hydrocarbons."
+    "A chain with no added group at all is a plain hydrocarbon, such as the propane and butane in cooking gas."
    ],
    "perspectives": [],
    "one_view": "Sorting carbon compounds by functional group is the agreed method of organic chemistry.",
@@ -40,7 +40,7 @@
    "concept": "Families that grow by one carbon",
    "status": "defined",
    "definition": "A homologous series is a family of compounds that share one functional group. Each member has one more carbon atom and two more hydrogen atoms than the one before.",
-   "description": "Chemists call a set of molecules with the same group, each one carbon longer than the last, a homologous series. Inside one family the members differ only in chain length, and their properties change in steady steps. The plain hydrocarbons show it. Methane, with one carbon atom, boils at about minus 162 degrees Celsius. Ethane, with two, boils at about minus 89. Propane boils at about minus 42 and butane at about minus 1. Each added carbon makes the molecules cling to each other a little more, so each needs more heat to boil. Because the steps are steady, a chemist can predict the next member before making it. Each member also burns the same way: C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O for propane. Every member gives carbon dioxide and water, and only the amounts change.",
+   "description": "Going from one member to the next adds one carbon atom and two hydrogen atoms. Inside one family, the members differ only in the length of the chain. Line them up by length and their properties change in steady steps. The plain hydrocarbons show it well. Methane, with one carbon atom, boils at about minus 162 degrees Celsius. Ethane, with two, boils at about minus 89. Propane boils at about minus 42 and butane at about minus 1. Each added carbon makes the molecules cling to each other a little more, so each needs more heat to boil. Because the steps are steady, a chemist can predict the next member before making it. Chemists call such a family a homologous series. Each member also burns the same way: C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O for propane. Every member gives carbon dioxide and water, and only the amounts change.",
    "examples": [
     "Propane and butane turn liquid under a little pressure, which is why they can be carried in a cylinder.",
     "Chains of about 5 to 12 carbon atoms are liquids and are found in petrol. Chains of more than about 20 are waxy solids."
@@ -54,9 +54,9 @@
    "concept": "Alcohols and the -OH group",
    "status": "defined",
    "definition": "An alcohol is a carbon compound with an -OH group, one oxygen atom bonded to one hydrogen atom, attached to a carbon atom. Its name ends in -ol.",
-   "description": "An alcohol is a carbon molecule with an -OH group. Its name ends in -ol. Take the two-carbon chain of ethane and swap one hydrogen atom for an -OH group, and the gas ethane becomes the liquid ethanol. Ethanol is the alcohol in hand sanitiser, in the spirit used to clean skin before an injection, and in alcoholic drinks. It burns too: C₂H₅OH + 3 O₂ → 2 CO₂ + 3 H₂O, which is why it can be blended into petrol. The one-carbon alcohol is methanol. It looks and smells like ethanol, but it is a poison that can blind a person. The body turns it into an acid that damages the nerve of the eye. Menthol in mint, glycerol in soap and cholesterol in your blood are all alcohols.",
+   "description": "An alcohol is a carbon molecule with an -OH group, and its name ends in -ol. Take the two-carbon chain of ethane and swap one hydrogen atom for an -OH group. The gas ethane becomes the liquid ethanol. Ethanol is the alcohol in hand sanitiser, in the spirit used to clean skin before an injection, and in alcoholic drinks. It burns too: C₂H₅OH + 3 O₂ → 2 CO₂ + 3 H₂O, which is why it can be blended into petrol. The one-carbon alcohol is methanol. The two look and smell alike, and methanol is a poison that can blind a person. The body turns methanol into an acid that damages the nerve of the eye. Menthol in mint, glycerol in soap and cholesterol in your blood are all alcohols.",
    "examples": [
-    "Yeast are tiny fungi. They make ethanol from sugar: C₆H₁₂O₆ → 2 C₂H₅OH + 2 CO₂. One sugar molecule gives two ethanol and two carbon dioxide. This is how toddy, wine and the ethanol blended into India's petrol are made.",
+    "Yeast are tiny fungi. They make ethanol from sugar, and that is how toddy, wine and the ethanol blended into India's petrol are made. In symbols, C₆H₁₂O₆ → 2 C₂H₅OH + 2 CO₂: one sugar molecule gives two ethanol and two carbon dioxide.",
     "Glycerol has three carbon atoms and three -OH groups. It is the sweet, sticky liquid in many skin creams.",
     "Retinol is vitamin A, and it is an alcohol: it ends in -ol and carries an -OH group."
    ],
@@ -69,7 +69,7 @@
    "concept": "Why -OH loves water",
    "status": "defined",
    "definition": "The -OH group of an alcohol is attracted to water molecules and to other -OH groups. Water molecules are attracted to each other in the same way.",
-   "description": "An -OH group acts like a small piece of water. Water is H-O-H. An alcohol's group is -O-H, which is a water molecule with one end fixed to a carbon chain. Water molecules cling to each other, and they cling to the -OH group too. So ethanol mixes fully with water, while ethane does not mix at all. The -OH groups also cling to each other. That is why ethanol boils at 78 degrees Celsius, about 167 degrees higher than ethane. As the chain grows, the oily handle wins over the watery head. An alcohol with ten carbon atoms hardly mixes with water.",
+   "description": "One small group makes a large difference, and the reason is water. Water is H-O-H. An alcohol's group is -O-H, which is like a water molecule with one end fixed to a carbon chain. Water molecules cling to each other, and they cling to the -OH group too. So ethanol mixes fully with water, while ethane does not mix at all. The -OH groups also cling to each other. That is why ethanol boils at 78 degrees Celsius, about 167 degrees higher than ethane. As the chain grows, the oily handle wins over the watery head. An alcohol with ten carbon atoms hardly mixes with water.",
    "examples": [
     "Sugar dissolves easily in water because each sugar molecule carries several -OH groups.",
     "Glycerol, with three -OH groups, draws water from the air and keeps skin cream moist."
@@ -83,7 +83,7 @@
    "concept": "Carboxylic acids and -COOH",
    "status": "defined",
    "definition": "A carboxylic acid is a carbon compound with a -COOH group. The group is a carbon atom bonded to two oxygen atoms, one of which also holds a hydrogen atom.",
-   "description": "The second family carries a -COOH group, and its members taste sour. In water the group lets go of its hydrogen as an ion, and that makes the molecule an acid: CH₃COOH + H₂O ⇌ CH₃COO⁻ + H₃O⁺. Ethanoic acid hands a hydrogen ion to water, and the arrows both ways show that most molecules keep it. These are all weak acids, far milder than the acids in a laboratory bottle. Ethanoic acid, also called acetic acid, is the acid of vinegar. Lactic acid is in curd. Citric acid is in lemons, and tartaric acid is in tamarind and grapes. The simplest member, methanoic acid, has one carbon atom. Its old name, formic acid, comes from the Latin word for ant.",
+   "description": "The carboxylic acids are carbon compounds that carry a -COOH group. The second family tastes sour, and you eat its members every day. In water this group can give up its hydrogen as an ion (a proton), and that makes the molecule an acid: CH₃COOH + H₂O ⇌ CH₃COO⁻ + H₃O⁺. Here ethanoic acid gives a hydrogen ion to water, and the arrows both ways show that most molecules keep it. Ethanoic acid, also called acetic acid, is the acid of vinegar. Lactic acid is in curd. Citric acid is in lemons, and tartaric acid is in tamarind and grapes. The simplest member, methanoic acid, has one carbon atom. Its old name is formic acid, from the Latin word for ant, because ants make this acid. These are all weak acids. They are far milder than the acids in a laboratory bottle.",
    "examples": [
     "Red weaver ants spray methanoic acid when disturbed. In Bastar and in Odisha's Mayurbhanj, people make a sour chutney with these ants.",
     "Fatty acids are carboxylic acids with long chains. Palmitic acid has 16 carbon atoms and is found in palm oil and in your own body fat.",
@@ -98,7 +98,7 @@
    "concept": "From alcohol to acid",
    "status": "defined",
    "definition": "When ethanol gains oxygen, it becomes ethanoic acid. Certain bacteria carry out this change using oxygen from the air.",
-   "description": "The alcohol and acid families are linked by one change. Leave toddy or wine open to the air for some weeks, and the drink turns sour. Bacteria of a group called Acetobacter live on the surface. They take ethanol and oxygen and make ethanoic acid and water: C₂H₅OH + O₂ → CH₃COOH + H₂O. They gain energy from the change. Count the atoms: 2 carbon, 6 hydrogen and 3 oxygen on each side, so the equation is balanced. People have used these bacteria for thousands of years to make vinegar. In Goa and Kerala, cooks still make vinegar from coconut toddy this way.",
+   "description": "The two families are linked. Leave toddy or wine open to the air for some weeks, and the drink turns sour. Bacteria of a group called Acetobacter live on the surface. They take ethanol and oxygen and make ethanoic acid and water. They gain energy from the change. In formulas: C₂H₅OH + O₂ → CH₃COOH + H₂O. Count the atoms: 2 carbon, 6 hydrogen and 3 oxygen on each side, so the equation is balanced. People have used these bacteria for thousands of years to make vinegar. In Goa and Kerala, cooks still make vinegar from coconut toddy this way.",
    "examples": [
     "The cloudy, slippery layer in a jar of traditional vinegar is a living mat of these bacteria, called the mother of vinegar.",
     "Your liver makes the same change in two steps when it clears ethanol from the blood."
@@ -112,11 +112,11 @@
    "concept": "Esters: acid plus alcohol",
    "status": "defined",
    "definition": "An ester is the compound formed when a carboxylic acid and an alcohol join, releasing one molecule of water.",
-   "description": "When an acid meets an alcohol under the right conditions, the -COOH group and the -OH group link, and one molecule of water is released. The new molecule is an ester. For example, CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ + H₂O. Ethanoic acid and ethanol give the ester ethyl ethanoate and water. Many esters smell sweet. One gives ripe bananas their smell, and another gives pineapple. Fats and oils are esters too. In a fat, glycerol, the alcohol with three -OH groups, is joined to three long fatty acids. Three water molecules are let go: C₃H₅(OH)₃ + 3 RCOOH → C₃H₅(OOCR)₃ + 3 H₂O. Here R stands for each fatty acid's long chain. So groundnut oil, a banana's smell and the polyester of a school uniform all hold the same link.",
+   "description": "The two families can also join together. When an acid meets an alcohol under the right conditions, the -COOH group and the -OH group link, and one molecule of water is released. The new molecule is an ester. For example, CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ + H₂O: ethanoic acid and ethanol give the ester ethyl ethanoate and water. Many esters smell sweet. One gives ripe bananas their smell, and another gives pineapple its smell. The banana smell comes from CH₃COOH + C₅H₁₁OH → CH₃COOC₅H₁₁ + H₂O, an acid and a five-carbon alcohol making the ester and water. Fats and oils are esters too. In a fat molecule, glycerol, the alcohol with three -OH groups, is joined to three long fatty acids, and three water molecules are let go: C₃H₅(OH)₃ + 3 RCOOH → C₃H₅(OOCR)₃ + 3 H₂O. Here R stands for each fatty acid's long chain. So the groundnut oil in a kitchen, the smell of a banana and the polyester of a school uniform all hold the same link.",
    "examples": [
-    "Banana smell comes from an ester: CH₃COOH + C₅H₁₁OH → CH₃COOC₅H₁₁ + H₂O. Ethanoic acid and a five-carbon alcohol give the ester and water.",
+    "Emil Fischer and Arthur Speier described a reliable way to make esters in 1895, and chemists still call it Fischer esterification.",
     "Pain balms that smell of wintergreen hold an ester called methyl salicylate.",
-    "Emil Fischer and Arthur Speier described a reliable way to make esters in 1895, and chemists still call it Fischer esterification."
+    "Polyester means 'many esters': a chain held together by thousands of ester links."
    ],
    "perspectives": [],
    "one_view": "Ester formation is one of the best-studied reactions in chemistry.",
@@ -127,9 +127,9 @@
    "concept": "Amines and amino acids",
    "status": "defined",
    "definition": "An amine is a carbon compound with a nitrogen group such as -NH₂. An amino acid has an amine group and a carboxylic acid group on the same molecule.",
-   "description": "The fourth family brings in nitrogen. An amine carries a group such as -NH₂. Small amines smell of fish. Stale fish smells stronger because bacteria on the fish release an amine. An amino acid has an amine group at one end and an acid group at the other. The acid end of one amino acid joins the amine end of the next. Water is released, much as in an ester: H₂N-CH₂-COOH + H₂N-CH₂-COOH → H₂N-CH₂-CO-NH-CH₂-COOH + H₂O. Two glycine molecules make a two-link chain and one water. Hundreds join in a row to make a protein. Your muscles, hair and enzymes are built from twenty kinds of amino acid.",
+   "description": "A fourth family brings in nitrogen. An amine carries a group such as -NH₂. Small amines smell of fish. Stale fish smells stronger because bacteria on the fish release an amine. A molecule can also carry more than one group. An amino acid has an amine group at one end and an acid group at the other. The acid end of one amino acid can join the amine end of the next, with water released, much as in an ester: H₂N-CH₂-COOH + H₂N-CH₂-COOH → H₂N-CH₂-CO-NH-CH₂-COOH + H₂O. Two glycine molecules make a two-link chain and one water. Hundreds join in a row to make a protein. Your muscles, hair and enzymes are built from twenty kinds of amino acid.",
    "examples": [
-    "A squeeze of lemon on fried fish dulls the fishy smell. The acid gives its hydrogen ion to the amine: (CH₃)₃N + H⁺ → (CH₃)₃NH⁺. The new ion is a salt that does not rise into the air.",
+    "A squeeze of lemon on fried fish dulls the fishy smell. The acid turns the amine into a salt that does not rise into the air. The acid gives its hydrogen ion to the amine: (CH₃)₃N + H⁺ → (CH₃)₃NH⁺.",
     "Glycine is the smallest amino acid, with only two carbon atoms."
    ],
    "perspectives": [],
@@ -141,7 +141,7 @@
    "concept": "Same atoms, different order",
    "status": "defined",
    "definition": "Structural isomers are compounds with the same formula whose atoms are joined in a different order.",
-   "description": "The formula can hide a difference. Ethanol is C₂H₆O, and there is a second way to join those nine atoms. Put the oxygen atom in the middle, between the two carbon atoms, and no -OH group is left. This molecule is dimethyl ether. Both are C₂H₆O: CH₃CH₂OH and CH₃OCH₃. Ethanol is a liquid. Dimethyl ether is a gas that boils at about minus 24 degrees Celsius, and it does not behave like an alcohol at all. Same atoms, same formula, different substances. Chemists call such pairs isomers. The earlier lesson on carbon showed this with chains of five carbon atoms.",
+   "description": "So far the group has decided the family. Now look at what the formula hides. Ethanol is C₂H₆O. There is a second way to join those nine atoms. Put the oxygen atom in the middle, between the two carbon atoms, and no -OH group is left. This molecule is called dimethyl ether. It is a gas that boils at about minus 24 degrees Celsius, and it does not behave like an alcohol at all. Both are C₂H₆O: CH₃CH₂OH and CH₃OCH₃. The two molecules have the same atoms and the same formula, and they are different substances. Chemists call such pairs isomers. The earlier lesson on carbon showed this with chains of five carbon atoms.",
    "examples": [
     "Glucose and fructose are both C₆H₁₂O₆, joined differently.",
     "The larger the molecule, the more isomers are possible. A chain of 20 carbon atoms with its hydrogen atoms can be joined in more than three lakh ways."
@@ -155,7 +155,7 @@
    "concept": "Mirror-image molecules",
    "status": "defined",
    "definition": "A chiral molecule is one that cannot be laid exactly over its mirror image, as a left hand cannot be laid over a right hand. The simplest cause is a carbon atom bonded to four different groups.",
-   "description": "Chemists call a molecule chiral, from the Greek word for hand, if it cannot be laid over its mirror image. Here is the simplest case. A carbon atom's four bonds point to the four corners of a pyramid. Fix four different groups on them, then build the mirror image. Every join is the same, yet no turning makes the two models match. The pair is like your two hands. If any two of the four groups are alike, the difference vanishes and the mirror image is the same molecule. Not every case is this simple. Several such carbon atoms can cancel out, and some handed molecules have none. Plain formulas cannot show handedness, because both twins have one formula.",
+   "description": "There is a kind of difference that even the order of joining does not show. A carbon atom's four bonds point to the four corners of a pyramid. Fix four different groups on them. Now build the mirror image of that model. Every join is the same, and yet no amount of turning will make the two models match. Two groups can be lined up, and the other two will always be swapped. The pair is like your two hands. Chemists call such molecules chiral, from the Greek word for hand. If any two of the four groups are alike, the difference vanishes and the mirror image is the same molecule. This is the simplest case. A molecule with several such carbon atoms can sometimes cancel out, and some handed molecules have no such carbon atom at all.",
    "examples": [
     "Lactic acid, the acid of curd, has one carbon atom holding four different groups (H, OH, CH₃ and COOH), so it comes in two hands.",
     "A screw, a snail shell and a pair of scissors are handed objects. A plain tumbler and a ball are not."
@@ -169,7 +169,7 @@
    "concept": "How mirror twins differ",
    "status": "defined",
    "definition": "The two mirror forms of a molecule have the same melting point, boiling point and reactions with ordinary substances. They differ only in how they act on other handed things, including a special kind of light.",
-   "description": "Mirror twins behave alike until they meet something that is also handed. They melt and boil at the same temperatures. They react alike with acid, water and air. Think of a glove. A ball fits a left glove and a right glove equally well, but a left hand does not. The proteins that sense smell in your nose are handed, because they are built from handed amino acids. So one form of the molecule carvone fits its sensing proteins in a way that smells of spearmint. Its mirror twin smells of caraway.",
+   "description": "If the twins differ, how do they differ? In most tests they do not. They melt and boil at the same temperatures. They react alike with acid, water and air. A difference appears only when a twin meets something handed. Think of a glove. A ball fits a left glove and a right glove equally well. A left hand does not. The proteins that sense smell in your nose are handed, because they are built from handed amino acids. So one form of the molecule carvone fits its sensing proteins in a way that smells of spearmint. Its mirror twin smells of caraway.",
    "examples": [
     "In 1815 Jean-Baptiste Biot found that some natural liquids twist a beam of a special kind of light, called polarised light. Mirror twins twist it by the same amount in opposite directions.",
     "For some mirror pairs, people smell no difference at all. Nobody can yet predict which pairs will smell different."
@@ -183,7 +183,7 @@
    "concept": "Life uses one hand",
    "status": "defined",
    "definition": "In all known living things, proteins are built from one mirror form of the amino acids. DNA and RNA use one mirror form of their sugars.",
-   "description": "From bacteria to banyan trees to you, proteins are built from the form of amino acids that chemists call left-handed. The sugars in DNA and in starch are the form called right-handed. When chemists make amino acids in a flask from simple ingredients, they get both hands in equal amounts. Living cells do not work that way. A chain needs one hand throughout. A protein chain folds into a neat shape only if all the links have the same hand. A spiral staircase is the same: every step must turn the same way. Every living being found so far uses the same hands, which is one more sign that all life on Earth shares one origin.",
+   "description": "When chemists make amino acids in a flask from simple ingredients, they get both hands in equal amounts. Living cells do not work that way. From bacteria to banyan trees to you, proteins are built from the form of amino acids that chemists call left-handed. The sugars in DNA and in starch are the form called right-handed. A chain needs this. A protein chain folds into a neat shape only if all the links have the same hand. A spiral staircase is the same: every step must turn the same way. Since every living being found so far uses the same hands, this is one more sign that all life on Earth shares one origin.",
    "examples": [
     "Your body can use the right-handed form of glucose for energy. The mirror form tastes sweet, and your enzymes cannot burn it.",
     "A few exceptions exist. Many bacteria build some right-handed amino acids into their cell walls, which helps protect the walls from enzymes."
@@ -197,7 +197,7 @@
    "concept": "Why one hand? Nobody knows",
    "status": "idea",
    "definition": "The origin of life's single handedness is unexplained. Several hypotheses exist, and none has been confirmed.",
-   "description": "Nothing in ordinary chemistry prefers one hand, so how did life come to use only one? Some scientists think it began by chance. A small excess of one hand arose somewhere, and reactions that copy themselves made the excess grow. Others look to space. The Murchison meteorite, which fell in Australia in 1969, carries a little more of the left-handed form of some amino acids. Light of a twisted kind near young stars might cause that. A third idea starts from physics. In 1957 Chien-Shiung Wu showed that one of nature's basic forces does tell left from right. The effect on molecules would be extremely small, and nobody has measured it.",
+   "description": "Nothing in ordinary chemistry prefers one hand. So how did life come to use only one? Some scientists think it began by chance. A small excess of one hand arose somewhere, and reactions that copy themselves made the excess grow. Others look to space. The Murchison meteorite, which fell in Australia in 1969, carries a little more of the left-handed form of some amino acids. Light of a twisted kind near young stars might cause that. A third idea starts from physics. In 1957 Chien-Shiung Wu showed that one of nature's basic forces does tell left from right. The effect on molecules would be extremely small, and nobody has measured it.",
    "examples": [
     "In 1995 Kenso Soai in Japan found a reaction in which a tiny excess of one hand grows into almost pure one hand. The product helps make more of itself.",
     "Chien-Shiung Wu did the experiment. The 1957 Nobel Prize went to the two men who had proposed it, Tsung-Dao Lee and Chen-Ning Yang."
@@ -246,7 +246,7 @@
    "concept": "Synthesis and yield",
    "status": "defined",
    "definition": "Synthesis is the making of a wanted molecule from simpler ones by a planned series of reactions. The yield of a step is the fraction of the starting material that becomes the wanted product.",
-   "description": "Chemists rarely make a complicated molecule in one go. They start from simple molecules and change one group at a time. An alcohol becomes an acid, and an acid joins another alcohol: C₂H₅OH + O₂ → CH₃COOH + H₂O, then CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ + H₂O. Each change is one step, like one line of a recipe. No step is perfect. If a step turns 90 parts in 100 of the material into the right product, its yield is 90 per cent. The losses multiply. Ten steps at 90 per cent leave 0.9 × 0.9 × ... ten times, which is about 35 parts in 100. If each step gave only 50 per cent, ten steps would leave about one part in a thousand.",
+   "description": "Knowing the families lets chemists build. They rarely make a complicated molecule in one go. They start from simple molecules and change one group at a time. An alcohol becomes an acid: C₂H₅OH + O₂ → CH₃COOH + H₂O. An acid joins another alcohol: CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ + H₂O. A new carbon atom is added to the chain. Each change is one step, like one line of a recipe. No step is perfect. If a step turns 90 parts in 100 of the material into the right product, its yield is 90 per cent. The losses multiply. Ten steps at 90 per cent leave 0.9 × 0.9 × ... ten times. After ten such steps, only about 35 parts in 100 are left. If each step gave only 50 per cent, ten steps would leave about one part in a thousand.",
    "examples": [
     "Vitamin B12 was first built from simple molecules in 1972. It took about a hundred chemists, led by Robert Woodward and Albert Eschenmoser, more than ten years.",
     "A chemist planning a medicine factory will work for months to remove a single step, because every step costs material, energy and waste."
@@ -260,7 +260,7 @@
    "concept": "Named reactions",
    "status": "defined",
    "definition": "A named reaction is a reliable chemical reaction known by the name of the chemist or chemists who discovered or developed it.",
-   "description": "Over two centuries chemists have collected several hundred reactions that work reliably on a whole family of molecules. Each is a tool, and most are known by a person's name. The Grignard reaction, found by Victor Grignard in France in 1900, joins one carbon skeleton to another. The Diels-Alder reaction of 1928 builds a ring of six carbon atoms in a single step: C₄H₆ + C₂H₄ → C₆H₁₀. Butadiene and ethene join to make cyclohexene. The Baker-Venkataraman reaction of the 1930s helps build the yellow colour molecules of flowers. It is named for Wilson Baker in England and Krishnasami Venkataraman, who was born in Madras and later led the National Chemical Laboratory in Pune.",
+   "description": "Where do the steps come from? Over two centuries chemists have collected several hundred reactions that work reliably on a whole family of molecules. Each is a tool, and most are known by a person's name. The Grignard reaction, found by Victor Grignard in France in 1900, joins one carbon skeleton to another. The Diels-Alder reaction of 1928 builds a ring of six carbon atoms in a single step: C₄H₆ + C₂H₄ → C₆H₁₀. Butadiene and ethene join to make cyclohexene. The Baker-Venkataraman reaction of the 1930s helps build the yellow colour molecules of flowers. It is named for Wilson Baker in England and Krishnasami Venkataraman, who was born in Madras and later led the National Chemical Laboratory in Pune.",
    "examples": [
     "The Suzuki reaction, reported by Akira Suzuki and Norio Miyaura in Japan in 1979, joins two rings. It is used to make many medicines and the materials in some phone screens.",
     "Of several hundred named reactions, only a handful carry a woman's name. One is the Goldberg reaction, found by Irma Goldberg in 1906."
@@ -282,7 +282,7 @@
    "concept": "Making only one hand",
    "status": "defined",
    "definition": "An asymmetric synthesis is a reaction that makes mostly one mirror form of a product. It needs a catalyst or helper that is itself handed.",
-   "description": "An ordinary reaction in a flask makes both twins in equal amounts, and separating them is costly. A cell does not have this problem. Enzymes, the proteins that speed up reactions in living things, are handed. They hold a molecule in one position only, so they make one twin. Chemists learned to copy this. From the 1960s, William Knowles in the United States and Ryoji Noyori in Japan designed handed catalysts that make almost pure single-hand products. One of the first uses was a medicine for Parkinson's disease. Today factories also use enzymes themselves as catalysts.",
+   "description": "The builder now faces the problem of the two hands. An ordinary reaction in a flask makes both twins in equal amounts, and separating them is costly. A cell does not have this problem. Enzymes, the proteins that speed up reactions in living things, are handed. They hold a molecule in one position only, so they make one twin. Chemists learned to copy this. From the 1960s, William Knowles in the United States and Ryoji Noyori in Japan designed handed catalysts that make almost pure single-hand products. One of the first uses was a medicine for Parkinson's disease. Today factories also use enzymes themselves as catalysts.",
    "examples": [
     "A Japanese company makes single-hand menthol on a large scale with a catalyst of Noyori's kind.",
     "In 2021 Benjamin List and David MacMillan received a Nobel Prize. They showed that small handed carbon molecules, with no metal in them, can also do this work."
@@ -296,7 +296,7 @@
    "concept": "Planning backwards",
    "status": "defined",
    "definition": "Retrosynthesis is a way of planning a synthesis by working backwards from the wanted molecule to simpler ones, one step at a time.",
-   "description": "With hundreds of reactions to choose from, how does a chemist plan a route? The American chemist Elias James Corey taught a method that is like solving a maze from the exit. Look at the molecule you want. Ask which bond could have been made last, and by which known reaction. That gives two simpler pieces. Ask the same question of each piece, and go on until you reach molecules that can be bought. For ethyl ethanoate, the last step is CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ + H₂O, so the two pieces are ethanoic acid and ethanol, both easy to buy. Then read the plan forwards and try it. Computers now help with this search and can suggest thousands of routes. The chemist still has to choose one and find out if it works in a real flask.",
+   "description": "With hundreds of reactions to choose from, how does a chemist plan a route? The American chemist Elias James Corey taught a method that sounds like solving a maze from the exit. Look at the molecule you want. Ask which bond could have been made last, and by which known reaction. That gives two simpler pieces. For ethyl ethanoate, the last step is CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ + H₂O, so the two pieces are ethanoic acid and ethanol, both easy to buy. Ask the same question of each piece. Go on until you reach molecules that can be bought. Then read the plan forwards and try it. Computers now help with this search and can suggest thousands of routes. The chemist still has to choose one and find out if it works in a real flask.",
    "examples": [
     "A cook plans a wedding meal backwards in the same way. She starts from the time of serving, goes back to when each dish must go on the fire, and ends with the morning's shopping.",
     "In 2022 Carolyn Bertozzi, Morten Meldal and Barry Sharpless shared a Nobel Prize for 'click' reactions. These snap two pieces together so cleanly that they work even inside living cells."
@@ -310,7 +310,7 @@
    "concept": "Indigo and India's fields",
    "status": "defined",
    "definition": "A molecule made in a factory is the same substance as that molecule from a plant. Its arrival can still change the lives of people who grew the plant.",
-   "description": "Building molecules is never only a matter for the laboratory. For centuries the world's blue dye came from the indigo plant, much of the crop grown in India. In Bengal and Bihar, planters forced farmers to grow indigo on their best land for very little pay. The farmers rose against this in 1859, and again at Champaran in 1917. Meanwhile, in 1880, the German chemist Adolf von Baeyer built the indigo molecule from coal-tar chemicals, and a factory began selling it in 1897. Within about fifteen years India's indigo trade had almost gone. The factory molecule and the plant molecule are identical, since both are C₁₆H₁₀N₂O₂. The effects on people were mixed.",
+   "description": "Building molecules is never only a matter for the laboratory. For centuries the world's blue dye came from the indigo plant, much of the crop grown in India. In Bengal and Bihar, planters forced farmers to grow indigo on their best land for very little pay. The farmers rose against this in 1859, and again at Champaran in 1917. Meanwhile, in 1880, the German chemist Adolf von Baeyer built the indigo molecule from coal-tar chemicals. A factory began selling it in 1897. Within about fifteen years India's indigo trade had almost gone. The factory molecule and the plant molecule are identical, since both are C₁₆H₁₀N₂O₂. The effects on people were mixed.",
    "examples": [
     "Asima Chatterjee spent her life working out the structures of molecules from Indian medicinal plants. In 1944 she became the first woman to earn a Doctor of Science degree from an Indian university.",
     "A few workshops in Tamil Nadu and elsewhere still ferment indigo leaves in vats, where bacteria change the dye into a form that soaks into cloth."
@@ -332,7 +332,7 @@
    "concept": "Could there be mirror life?",
    "status": "debated",
    "definition": "Mirror life means living cells built entirely from the opposite-handed forms of life's molecules. None exists, and scientists disagree about how far research towards it should go.",
-   "description": "Science has no final definition of life, and this question tests the working ones. If every molecule of a bacterium were swapped for the mirror twin of that molecule, would the cell live? The chemistry says it should. Chemists have already built mirror forms of some proteins and of short pieces of DNA, and these work on other mirror molecules. A whole mirror cell is far beyond present skill. But in December 2024, 38 scientists from several countries wrote in the journal Science that it should not be attempted. Their worry was that the defences of plants and animals, which recognise germs by their handed molecules, might not notice mirror bacteria. Many researchers have since said that the field should stop and talk before going further.",
+   "description": "Science has no final definition of life, and this question tests the working ones. If every molecule of a bacterium were swapped for the mirror twin of that molecule, would the cell live? The chemistry says the cell should. Chemists have already built mirror forms of some proteins and of short pieces of DNA, and these work on other mirror molecules. A whole mirror cell is far beyond present skill. But in December 2024, 38 scientists from several countries wrote in the journal Science that it should not be attempted. Their worry was that the defences of plants and animals, which recognise germs by their handed molecules, might not notice mirror bacteria. Many researchers have since said that the field should stop and talk before going further.",
    "examples": [
     "Mirror forms of some small medicines last longer in the body, because the body's enzymes cannot easily break them down. This work continues and is not part of the warning.",
     "Some of the scientists who signed the warning had themselves worked on mirror-image molecules."
@@ -656,7 +656,7 @@
   {
    "term": "hydrocarbon",
    "meaning": "A molecule made only of carbon and hydrogen atoms.",
-   "example": "Methane, CH₄, is the simplest hydrocarbon.",
+   "example": "Propane and butane in a cooking cylinder are hydrocarbons.",
    "art": "A cooking cylinder with a chain of carbon balls."
   },
   {
@@ -680,19 +680,19 @@
   {
    "term": "-OH group",
    "meaning": "One oxygen atom joined to one hydrogen atom, attached to a carbon atom.",
-   "example": "Glycerol carries three -OH groups, one on each of its three carbons.",
+   "example": "Every alcohol, such as methanol and ethanol, carries an -OH group.",
    "art": "An oxygen ball with a hydrogen ball on a stick."
   },
   {
    "term": "ethanol",
    "meaning": "An alcohol with two carbon atoms, formula C₂H₅OH. It burns: C₂H₅OH + 3 O₂ → 2 CO₂ + 3 H₂O.",
-   "example": "Hand sanitiser is mostly ethanol. Children never taste or sniff it.",
+   "example": "Ethanol is the main ingredient of hand sanitiser, and of drinks that children must never take.",
    "art": "A bottle of hand sanitiser with the molecule beside it."
   },
   {
    "term": "methanol",
-   "meaning": "An alcohol with one carbon atom, formula CH₃OH. It is a poison.",
-   "example": "Factories use methanol. It must never be tasted, sniffed or touched.",
+   "meaning": "An alcohol with one carbon atom, formula CH₃OH. It is poisonous.",
+   "example": "Methanol is used in factories and must never be tasted, sniffed or touched.",
    "art": "A warning sign beside a one-carbon molecule."
   },
   {
@@ -704,61 +704,61 @@
   {
    "term": "-COOH group",
    "meaning": "One carbon atom joined to two oxygen atoms, one of which also holds a hydrogen atom.",
-   "example": "In citric acid, the acid of lemons, three -COOH groups hang from one small skeleton.",
+   "example": "Every carboxylic acid carries a -COOH group.",
    "art": "A carbon ball with two oxygen balls and a hydrogen ball."
   },
   {
    "term": "ethanoic acid (acetic acid)",
    "meaning": "A carboxylic acid with two carbon atoms, formula CH₃COOH. It gives vinegar its sour taste.",
-   "example": "Vinegar is about 4 to 5 parts in 100 ethanoic acid in water. Children read about it and do not taste it.",
+   "example": "Vinegar is about 4 to 5 parts in 100 ethanoic acid in water.",
    "art": "A vinegar bottle with a two-carbon molecule."
   },
   {
    "term": "fatty acid",
    "meaning": "A carboxylic acid with a long carbon chain.",
-   "example": "Palmitic acid, with 16 carbon atoms, is found in palm oil.",
+   "example": "The fat in ghee holds fatty acids joined to glycerol.",
    "art": "A long chain with a -COOH end."
   },
   {
    "term": "ester",
    "meaning": "The molecule made when a carboxylic acid and an alcohol join and let go of one water molecule: acid + alcohol → ester + H₂O.",
-   "example": "Ethyl ethanoate, made from ethanoic acid and ethanol, smells sweet and fruity.",
+   "example": "Many fruit smells and all fats and oils are esters. Ethyl ethanoate is made from ethanoic acid and ethanol and smells sweet and fruity.",
    "art": "An acid and an alcohol joining, with a drop of water leaving."
   },
   {
    "term": "glycerol",
-   "meaning": "A small molecule with three -OH groups. Three fatty acids join it to make a fat or oil.",
-   "example": "Coconut oil is mostly glycerol joined to three fatty acids.",
+   "meaning": "A small molecule with three -OH groups, which three fatty acids join to make a fat or oil.",
+   "example": "Coconut oil is mostly three fatty acids joined to glycerol.",
    "art": "A three-armed molecule with three chains."
   },
   {
    "term": "amine",
    "meaning": "A carbon compound with a nitrogen group such as -NH₂.",
-   "example": "Trimethylamine, released by stale fish, gives it a fishy smell.",
+   "example": "Many smells of fish and of drains come from amines.",
    "art": "A skeleton with a nitrogen ball on the end."
   },
   {
    "term": "amino acid",
    "meaning": "A molecule with an amine group and a carboxylic acid group. Living things join amino acids into proteins.",
-   "example": "Glycine is the smallest amino acid, and two glycines join with water leaving.",
+   "example": "Your body builds proteins from about twenty kinds of amino acid.",
    "art": "A skeleton with an amine end and an acid end."
   },
   {
    "term": "protein",
    "meaning": "A long chain of amino acids, folded into a working shape.",
-   "example": "Hair is made mostly of the protein keratin.",
+   "example": "Dal and curd give your body the amino acids it uses to build proteins.",
    "art": "A folded chain of beads."
   },
   {
    "term": "enzyme",
    "meaning": "A protein that makes one reaction in a living body go fast. Enzymes are not used up.",
-   "example": "Amylase in your mouth begins to break down the starch in a chapati.",
+   "example": "Enzymes in your mouth begin to break down starch in a chapati.",
    "art": "A protein with a pocket holding a small molecule."
   },
   {
    "term": "isomer",
    "meaning": "One of two or more substances with the same atoms joined in a different order.",
-   "example": "Ethanol (CH₃CH₂OH) and dimethyl ether (CH₃OCH₃) both have the formula C₂H₆O.",
+   "example": "Ethanol (CH₃CH₂OH) and dimethyl ether (CH₃OCH₃) both have the formula C₂H₆O, and they are different substances.",
    "art": "Two molecules made from the same set of balls, joined differently."
   },
   {
@@ -769,26 +769,26 @@
   },
   {
    "term": "chiral (handed)",
-   "meaning": "Having a mirror image that cannot be laid exactly on the thing itself, such as a hand, a glove or a screw.",
-   "example": "Lactic acid is chiral: its carbon holds four different groups.",
+   "meaning": "Having a mirror image that cannot be laid exactly on the thing itself, as a left hand cannot be laid on a right hand.",
+   "example": "A glove is chiral. A steel bowl is not.",
    "art": "A left glove and a right glove side by side."
   },
   {
    "term": "polarised light",
    "meaning": "Light that has been made to wiggle in one direction only. Some liquids with handed molecules turn that direction.",
-   "example": "Biot found in 1815 that some natural liquids turn polarised light.",
+   "example": "Some sunglasses make polarised light by letting through only light that wiggles one way.",
    "art": "A wave wiggling up and down only."
   },
   {
    "term": "synthesis",
    "meaning": "The making of a wanted molecule from simpler ones by a planned series of reactions.",
-   "example": "Aspirin is made from simpler molecules in a few steps.",
+   "example": "Chemists make aspirin from simpler molecules in a few steps.",
    "art": "A chain of arrows from small molecules to a big one."
   },
   {
    "term": "step",
    "meaning": "One reaction in a series that leads to a wanted molecule.",
-   "example": "Making ethyl ethanoate from ethanol takes two steps: ethanol to ethanoic acid, then acid plus ethanol to the ester.",
+   "example": "A recipe with five steps has five reactions in a row.",
    "art": "Five arrows in a row."
   },
   {
@@ -800,37 +800,37 @@
   {
    "term": "named reaction",
    "meaning": "A reliable reaction that carries the name of the chemist or chemists who found it.",
-   "example": "The Diels-Alder reaction builds a ring of six carbon atoms in one step.",
+   "example": "The Grignard reaction is named for Victor Grignard.",
    "art": "A recipe card with a name at the top."
   },
   {
    "term": "catalyst",
-   "meaning": "A helper that makes a reaction go faster and is not used up, such as an enzyme.",
-   "example": "Noyori's handed catalysts make almost pure single-hand products.",
+   "meaning": "A helper that makes a reaction go faster and is not used up.",
+   "example": "Enzymes are the catalysts of living bodies.",
    "art": "An arrow with a helper shown beside it."
   },
   {
    "term": "retrosynthesis",
    "meaning": "A way of planning a synthesis by starting from the wanted molecule and working backwards, one step at a time.",
-   "example": "To plan a wedding meal backwards, you ask first when it must be served.",
+   "example": "To plan a dish backwards, you ask what the very last step must be.",
    "art": "Arrows that point back from a target."
   },
   {
    "term": "meteorite",
    "meaning": "A rock that has fallen from space onto the Earth.",
-   "example": "The Murchison meteorite, which fell in Australia in 1969, holds amino acids made in space.",
+   "example": "Some meteorites hold amino acids that were made in space.",
    "art": "A rock with a trail of light."
   },
   {
    "term": "weak force",
    "meaning": "One of the four basic forces of nature. It acts inside atoms and, unlike the other three, treats left and right differently.",
-   "example": "Chien-Shiung Wu's 1957 experiment showed that the weak force tells left from right.",
+   "example": "The weak force is one of the reasons that some physicists look for a cause of life's one hand.",
    "art": "A diagram of four arrows, one labelled weak."
   },
   {
    "term": "mirror life",
    "meaning": "Living cells built wholly from the opposite-handed forms of life's molecules. None exists.",
-   "example": "In 2024, 38 scientists wrote that mirror bacteria should not be built.",
+   "example": "Scientists have asked each other not to build mirror life.",
    "art": "A cell drawn beside its mirror image, with a question mark."
   },
   {
@@ -1868,7 +1868,7 @@
       "New atoms are made"
      ],
      "a": 1,
-     "why": "The atoms change partners. Two of them, with one more, leave as a water molecule, and every atom can still be counted. In CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ + H₂O, each side has 4 carbon, 8 hydrogen and 3 oxygen atoms.",
+     "why": "The atoms change partners. Two of them, with one more, leave as a water molecule, and every atom can still be counted. In CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ + H₂O, each side has 4 carbon, 10 hydrogen and 3 oxygen atoms.",
      "outcome": 2
     },
     {
@@ -2471,7 +2471,7 @@
   "A flavour chemist in a food company uses esters, which give many fruit smells. Each ester is made by joining an acid and an alcohol. For example, CH₃COOH + C₅H₁₁OH → CH₃COOC₅H₁₁ + H₂O gives the smell of banana.",
   "A chemist in Pune plans a medicine backwards from the wanted molecule, step by step. She chooses the route with the fewest steps.",
   "A village soap-maker starts from fats and oils, which are esters. Breaking them apart gives glycerol and the fatty acids that soap is made of. In the reaction, fat + 3 NaOH → glycerol + 3 soap, each soap molecule is a fatty acid with sodium on its end.",
-  "A food-label reader sees \"acetic acid\" on a pickle jar and knows it is the sour -COOH family, the same as in vinegar. In water it lets go of a hydrogen ion: CH₃COOH + H₂O ⇌ CH₃COO⁻ + H₃O⁺.",
+  "A food-label reader sees \"acetic acid\" on a pickle jar and knows it is the sour -COOH family, the same as in vinegar. In water it gives up a hydrogen ion (a proton) to water: CH₃COOH + H₂O ⇌ CH₃COO⁻ + H₃O⁺.",
   "A student in Bengaluru builds a model kit for her class from dough and toothpicks, to show that a carbon atom is shaped like a stool."
  ],
  "jokes": [
