@@ -685,13 +685,13 @@
  "terms": [
   {
    "term": "Acid",
-   "meaning": "An acid is a material that gives a proton to something else. Many acids taste sour.",
+   "meaning": "An acid is a material that gives a proton to something else, such as lemon juice, vinegar or tamarind.",
    "example": "Lemon juice, tamarind and curd all hold acids.",
    "art": "A simple labelled picture for the word 'Acid': Lemon juice, tamarind and curd all hold acids."
   },
   {
    "term": "Base",
-   "meaning": "A base is a material that takes a proton from something else.",
+   "meaning": "A base is a material that takes a proton from something else, such as soap or baking soda.",
    "example": "Baking soda in water is a base, and so is soapy water.",
    "art": "A simple labelled picture for the word 'Base': Baking soda in water is a base, and so is soapy water."
   },
@@ -703,7 +703,7 @@
   },
   {
    "term": "Indicator",
-   "meaning": "An indicator is a dye that shows one colour in an acid and another colour in a base.",
+   "meaning": "An indicator is a dye that shows one colour in an acid and another colour in a base, such as red cabbage water.",
    "example": "Red cabbage water is red-pink in sour liquids and blue-green in baking soda water.",
    "art": "A simple labelled picture for the word 'Indicator': Red cabbage water is red-pink in sour liquids and blue-green in baking soda water."
   },
@@ -2835,23 +2835,39 @@
  },
  "links": [],
  "videos": [
-  {
-   "title": "Acid and Base | Acids, Bases & pH | Video for Kids",
-   "channel": "learning junction",
-   "youtube": "V5Mq_cL9Bck",
-   "mins": 3,
-   "why": "To see what acids and bases are, and how pH tells them apart.",
-   "check": "Found by search: \"Acid and Base | Acids, Bases & pH | Video for Kids\" by learning junction, 3 minutes, 13 seconds. Judged by title, channel and length; the description was not read."
-  },
-  {
-   "title": "Acid Base Balance, Animation.",
-   "channel": "Alila Medical Media",
-   "youtube": "VzEEs00v-JU",
-   "mins": 6,
-   "why": "To see how the body keeps its blood's pH steady, shown as an animation.",
-   "check": "Found by search: \"Acid Base Balance, Animation.\" by Alila Medical Media, 5 minutes, 45 seconds. Judged by title, channel and length; the description was not read."
-  }
- ],
+ {
+  "title": "Acid and Base | Acids, Bases & pH | Video for Kids",
+  "channel": "learning junction",
+  "youtube": "V5Mq_cL9Bck",
+  "mins": 3,
+  "why": "To see what acids and bases are, and how pH tells them apart.",
+  "check": "Found by search: \"Acid and Base | Acids, Bases & pH | Video for Kids\" by learning junction, 3 minutes, 13 seconds. Judged by title, channel and length; the description was not read."
+ },
+ {
+  "title": "Acid Base Balance, Animation.",
+  "channel": "Alila Medical Media",
+  "youtube": "VzEEs00v-JU",
+  "mins": 6,
+  "why": "To see how the body keeps its blood's pH steady, shown as an animation.",
+  "check": "Found by search: \"Acid Base Balance, Animation.\" by Alila Medical Media, 5 minutes, 45 seconds. Judged by title, channel and length; the description was not read."
+ },
+ {
+  "title": "Intro to acids and bases | Chemistry | Khan Academy",
+  "channel": "Khan Academy",
+  "youtube": "ja7p_tzTTEA",
+  "mins": 12,
+  "why": "To see the basic idea of acids and bases explained in a lesson, as a way in or a second look.",
+  "check": "Added by the founder. YouTube's own page confirms the title and channel. The length is from the Khan Academy match already made for the lesson's earlier levels. The description was not read."
+ },
+ {
+  "title": "Properties of acids and bases | Middle school chemistry | Khan Academy",
+  "channel": "Khan Academy",
+  "youtube": "028VyNbK2bY",
+  "mins": 7,
+  "why": "To see how acids and bases differ and how to tell them apart.",
+  "check": "Added by the founder. YouTube's own page confirms the title and channel. The length is from the Khan Academy match already made for the lesson's earlier levels. The description was not read."
+ }
+],
  "buy": [
   {
    "id": "b-cabbage",

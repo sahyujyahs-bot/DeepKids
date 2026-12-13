@@ -15,10 +15,10 @@
 6. You will find out two things about acids and bases that scientists still argue about.
 
 ## Terms
-- **Acid**: An acid is a material that gives a proton to something else. Many acids taste sour. *e.g.* Lemon juice, tamarind and curd all hold acids.
-- **Base**: A base is a material that takes a proton from something else. *e.g.* Baking soda in water is a base, and so is soapy water.
+- **Acid**: An acid is a material that gives a proton to something else, such as lemon juice, vinegar or tamarind. *e.g.* Lemon juice, tamarind and curd all hold acids.
+- **Base**: A base is a material that takes a proton from something else, such as soap or baking soda. *e.g.* Baking soda in water is a base, and so is soapy water.
 - **Alkali**: An alkali is a base that dissolves in water, and the word comes from the Arabic for the ashes of a plant. *e.g.* Ash from burnt plants, mixed with water, makes an alkali that cleans cloth.
-- **Indicator**: An indicator is a dye that shows one colour in an acid and another colour in a base. *e.g.* Red cabbage water is red-pink in sour liquids and blue-green in baking soda water.
+- **Indicator**: An indicator is a dye that shows one colour in an acid and another colour in a base, such as red cabbage water. *e.g.* Red cabbage water is red-pink in sour liquids and blue-green in baking soda water.
 - **Kshara**: Kshara is a plant-ash alkali described in the Sushruta Samhita, an old Indian medical text. *e.g.* Papad khar is a kitchen salt made from plant ash.
 - **Atom**: An atom is a tiny piece of matter, and hydrogen is the smallest kind. *e.g.* A hydrogen atom is one proton with one electron around it.
 - **Proton**: A proton is a very small positive piece in the middle of every atom. *e.g.* A hydrogen atom without its electron is one proton.
@@ -647,6 +647,8 @@ Outside, the snow on the high peaks turned gold, and then pink, and then grey.
 ## Videos
 - **Acid and Base | Acids, Bases & pH | Video for Kids** (learning junction, 3 min) id `V5Mq_cL9Bck`: To see what acids and bases are, and how pH tells them apart. *Check:* Found by search: "Acid and Base | Acids, Bases & pH | Video for Kids" by learning junction, 3 minutes, 13 seconds. Judged by title, channel and length; the description was not read.
 - **Acid Base Balance, Animation.** (Alila Medical Media, 6 min) id `VzEEs00v-JU`: To see how the body keeps its blood's pH steady, shown as an animation. *Check:* Found by search: "Acid Base Balance, Animation." by Alila Medical Media, 5 minutes, 45 seconds. Judged by title, channel and length; the description was not read.
+- **Intro to acids and bases | Chemistry | Khan Academy** (Khan Academy, 12 min) id `ja7p_tzTTEA`: To see the basic idea of acids and bases explained in a lesson, as a way in or a second look. *Check:* Added by the founder. YouTube's own page confirms the title and channel. The length is from the Khan Academy match already made for the lesson's earlier levels. The description was not read.
+- **Properties of acids and bases | Middle school chemistry | Khan Academy** (Khan Academy, 7 min) id `028VyNbK2bY`: To see how acids and bases differ and how to tell them apart. *Check:* Added by the founder. YouTube's own page confirms the title and channel. The length is from the Khan Academy match already made for the lesson's earlier levels. The description was not read.
 
 ## Quiz
 1. (mcq) Soap turns a turmeric stain on a cloth red-brown. What does that tell you about the soap?  
