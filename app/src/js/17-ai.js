@@ -95,7 +95,7 @@ function billingBody() {
       sub && ["active", "authenticated", "pending", "created"].includes(sub.status) && !sub.cancel_at_period_end,
     busy = ui.bill?.busy,
     planRow = (p, act, label) =>
-      `<div class="row" style="justify-content:space-between">${planLine(p)}<button class="btn sm" data-act="${act}" data-m="${p.months}" ${busy ? "disabled" : ""}>${label}</button></div>`,
+      `<div class="row" style="justify-content:space-between">${planLine(p)}<button class="btn sm" data-act="${act}" data-m="${p.months}" ${busy ? "disabled" : ""}>${busy && ui.bill.m === p.months ? "Opening…" : label}</button></div>`,
     plans = P.prices.map((p) => planRow(p, "subscribe", ending ? renewLabel(p) : "Subscribe")).join(""),
     longer = live && !ending ? P.prices.filter((p) => p.months > sub.months) : [],
     switches = longer.map((p) => planRow(p, "switchplan", renewLabel(p))).join(""),
@@ -126,8 +126,8 @@ function billingBody() {
   <section class="card"><span class="eyebrow">AI credits</span><b class="h4">${P.credits > 0 ? `${P.credits} left` : "None yet"}</b><p class="xs muted">The lessons, plans and worksheets never need credits. Only the AI helpers do, one credit each time.</p><button class="btn soft sm self-start" data-act="plus" data-r="chat">Top up AI credits</button></section>
   ${hist ? `<section class="card"><span class="eyebrow">Payments</span><div class="col" style="gap:6px">${hist}</div></section>` : ""}`;
 }
-async function billingDo(fn) {
-  ui.bill = { busy: true };
+async function billingDo(fn, m) {
+  ui.bill = { busy: true, m };
   renderSheet();
   let ok = false;
   try {
@@ -718,10 +718,10 @@ Object.assign(ACT, {
     openSheet({ mode: "billing" });
   },
   subscribe(b, e, a, k) {
-    billingDo(() => window.DK_PLATFORM.subscribe(+b.dataset.m));
+    billingDo(() => window.DK_PLATFORM.subscribe(+b.dataset.m), +b.dataset.m);
   },
   switchplan(b, e, a, k) {
-    billingDo(() => window.DK_PLATFORM.switchPlan(+b.dataset.m));
+    billingDo(() => window.DK_PLATFORM.switchPlan(+b.dataset.m), +b.dataset.m);
   },
   cancelsub(b, e, a, k) {
     const st = window.DK_PLATFORM.plus?.()?.subscription?.status;
