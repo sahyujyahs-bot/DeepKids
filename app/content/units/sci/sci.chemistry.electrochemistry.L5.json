@@ -3,12 +3,12 @@
  "title": "Cells and batteries, electroplating and stopping rust: Volta, Faraday and the lithium-ion cell",
  "level": 5,
  "summary": {
-  "text": "A cell, a plated spoon and a rusting gate are all the same kind of event: electrons leave one metal and arrive somewhere else. A cell sends them the long way round a wire, so they do work. Electrolysis pushes them through a liquid to force a reaction, which is how silver is plated on a spoon and aluminium is made. Rust is a tiny cell on wet iron, and it can be stopped with a barrier, a sacrificial metal or stainless steel. Living cells, and an electric eel, are batteries too.",
+  "text": "Two iron nails sit in salt water, one bare and one wrapped with a strip of aluminium foil. After a week, will one nail be rusty and the other clean? How could a strip of foil protect a nail it only touches? In this lesson you run that test with five nails. You learn that a battery, a plated spoon and a rusting gate are the same event: electrons leaving one metal and arriving somewhere else.",
   "art": "Five clear plastic tumblers in a row, each with one iron nail, labelled dry, tap water, salt water, oiled, and foil-wrapped, with rust clouds in two of them."
  },
  "intro": {
   "hook": "Find a torch, a remote or a clock that takes cells. Open the cover and look at one cell. One end has a small bump and a plus sign. The other end is flat with a minus sign. The cell has sat there for months, doing nothing you can see. What is waiting inside?",
-  "text": "You will test five iron nails for a week: dry, in tap water, in salt water, oiled, and wrapped in foil. Each day you score the rust and draw what you see. You will also learn what happens at each metal in a lemon cell. By the end you can say where the electrons start, where they go, and why a strip of foil can protect a nail it only touches.",
+  "text": "Inside the cell, two substances are ready to react. One is ready to give electrons and the other is ready to take them. The cell is built so that the electrons cannot cross inside. Their only way is out through the minus end, round the wire and back in at the plus end. The Class 4 lesson on batteries and rust showed that a metal which reacts gives away electrons. Today you find out how people control where those electrons go.",
   "art": "A hand holding an AA cell beside an open torch, with the plus and minus ends circled."
  },
  "outcomes": [

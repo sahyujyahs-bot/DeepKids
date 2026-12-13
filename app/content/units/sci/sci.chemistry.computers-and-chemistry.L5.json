@@ -3,12 +3,12 @@
  "title": "Chemistry on computers: molecules made of numbers, what learning programs can and cannot predict, and the atoms every computer is made of",
  "level": 5,
  "summary": {
-  "text": "A chain of ten beads can be folded on squared paper in 2,034 different ways, and a real protein chain has hundreds of beads. This lesson asks how a protein finds her one shape, and whether a computer can find it too. You learn how a molecule is stored as numbers, why such sums are slow, and how AlphaFold learned from fifty years of other people's measurements. You weigh the claims for programs that design medicines and materials, and you meet molecules that copy themselves. Last, you follow a computer's own atoms from the mine to the recycler.",
+  "text": "A chain of ten beads can be folded on squared paper in 2,034 different ways, and a real protein chain has hundreds of beads. So how does a protein find their one shape in under a second, and can a computer find that shape too? In this lesson you fold a paper chain and hunt for its best shape without trying every one. You learn how a molecule is stored as numbers and why such sums are slow. You learn how a program called AlphaFold learned from fifty years of other people's measurements. Then you weigh the claims for programs that design medicines and materials. You meet molecules that copy themselves and follow a computer's own atoms from the mine to the recycler.",
   "art": "A chain of ten beads, five dark and five light, folded into a compact shape on squared paper, beside a laptop showing a twisted ribbon model of a protein."
  },
  "intro": {
   "hook": "Take a shoelace and drop it on the table ten times. Does it ever land in the same shape twice?",
-  "text": "A protein is a long chain, far thinner than any lace. Unlike the lace, each kind of protein folds into the same shape every time, in less than a second. You will fold a chain of ten counters on squared paper and score each fold, to feel why the problem is hard. Then you will read how computers are used in chemistry, what they have really achieved, and what they are made of.",
+  "text": "A shoelace lands differently every time. A protein is also a long chain, far thinner than any lace. Yet each kind of protein folds into the same exact shape, every time, in less than a second. That shape decides what job the protein does in a living cell. For fifty years, working out that shape from the chain was one of the great unsolved problems of science.",
   "art": "A shoelace lying in a loose tangle on a table, and beside it a small neat folded chain of beads."
  },
  "outcomes": [
@@ -708,8 +708,8 @@
  "terms": [
   {
    "term": "Time",
-   "meaning": "What clocks measure, in seconds. Science has no agreed definition of what time is.",
-   "example": "A simulation of atoms moves forward in steps of one femtosecond each.",
+   "meaning": "What clocks measure. Science has no agreed definition of what time is.",
+   "example": "A simulation moves forward in steps of time.",
    "art": "A clock beside a ticking line."
   },
   {
@@ -756,7 +756,7 @@
   },
   {
    "term": "Electron",
-   "meaning": "A tiny particle with a negative charge that moves around the nucleus of an atom, such as the two in a hydrogen molecule.",
+   "meaning": "A tiny particle with a negative charge that moves around the nucleus of an atom.",
    "example": "In H2 → 2 H, the two electrons that held the atoms together are shared out again.",
    "art": "A nucleus with a small cloud."
   },
@@ -774,14 +774,14 @@
   },
   {
    "term": "Amino acid",
-   "meaning": "A small molecule that living cells join into proteins, of twenty kinds, such as glycine and alanine.",
+   "meaning": "A small molecule that living cells join into proteins. There are twenty kinds.",
    "example": "Two amino acids join and give off water: amino acid + amino acid → two-unit chain + H2O.",
    "art": "Twenty small beads of different colours."
   },
   {
    "term": "Fold",
-   "meaning": "To bend a chain into a compact shape, such as a protein chain or a string of beads.",
-   "example": "A chain of ten counters laid on squared paper can be folded in 2,034 ways.",
+   "meaning": "To bend a chain into a compact shape.",
+   "example": "A protein chain folds into one exact shape.",
    "art": "A chain of beads folded on squared paper."
   },
   {
@@ -829,7 +829,7 @@
   {
    "term": "Prediction",
    "meaning": "A best estimate of something that has not yet been measured.",
-   "example": "A predicted protein shape is a best guess until an experiment measures it.",
+   "example": "A predicted protein shape is a best guess, not a measurement.",
    "art": "A question mark over a folded chain."
   },
   {
@@ -864,7 +864,7 @@
   },
   {
    "term": "Enzyme",
-   "meaning": "A protein that speeds up a chemical reaction in living cells, such as the one that digests starch.",
+   "meaning": "A protein that speeds up a chemical reaction in living cells.",
    "example": "The enzyme in saliva begins to turn starch in a chapati into sugar as you chew.",
    "art": "A scissor-shaped protein cutting a chain."
   },
@@ -882,7 +882,7 @@
   },
   {
    "term": "Silicon",
-   "meaning": "A hard grey element found in sand and used in chips, such as the silicon in quartz.",
+   "meaning": "A hard grey element that is found in sand and used in chips.",
    "example": "Heating sand with carbon frees it: SiO2 + 2 C → Si + 2 CO.",
    "art": "A grain of sand and a silicon slice."
   },
@@ -900,14 +900,14 @@
   },
   {
    "term": "Self-replicating molecule",
-   "meaning": "A molecule that helps to assemble a new copy of herself from smaller pieces, such as a short strand of DNA or RNA.",
+   "meaning": "A molecule that helps to assemble a new copy of herself from smaller pieces.",
    "example": "In 1986 a strand of six DNA letters copied herself: T + A + B → T + T.",
    "art": "A strand with two half pieces lining up along it."
   },
   {
    "term": "RNA",
-   "meaning": "A chain molecule, like DNA, that carries instructions and can speed up some reactions, as in the 2009 pair of copying RNA.",
-   "example": "Spiegelman's virus RNA was copied in a test tube round after round.",
+   "meaning": "A chain molecule, like DNA, that carries instructions and can speed up some reactions.",
+   "example": "A pair of RNA molecules was made that copy each other.",
    "art": "A single twisted chain."
   },
   {
@@ -955,7 +955,7 @@
   {
    "term": "Energy",
    "meaning": "The thing that physicists calculate and find stays the same when things change. Science has no final definition of what energy is.",
-   "example": "A battery stores energy and gives it out as electricity to run a phone.",
+   "example": "Every sum on a computer uses energy.",
    "art": "A battery and a lamp."
   }
  ],
@@ -2017,7 +2017,7 @@
       "Put it in the bin"
      ],
      "a": 1,
-     "why": "Batteries and parts can burn, burst or give off harmful fumes. Gold dissolves only in strong acids, as in Au + HNO3 + 4 HCl → HAuCl4 + NO + 2 H2O, and that releases poisonous gas. Trained collectors recover the metals safely.",
+     "why": "Batteries and parts can burn, burst or give off harmful fumes. Gold dissolves in a mixture of two strong acids, as in Au + HNO3 + 4 HCl → HAuCl4 + NO + 2 H2O, and that releases poisonous gas. Trained collectors recover the metals safely.",
      "outcome": 7
     }
    ]

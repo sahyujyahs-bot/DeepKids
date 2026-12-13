@@ -24,11 +24,11 @@
    "concept": "Two ways chains grow",
    "status": "defined",
    "definition": "In addition polymerisation, monomers add to the end of a chain and nothing is left over. In condensation polymerisation, each join releases a small molecule, usually water.",
-   "description": "A chain is built one join at a time, and there are two main ways to do it. In the first way, each monomer has a double bond that opens up. The opened monomer grabs the end of the chain, and the chain grows by one. Nothing is left over. Polythene is made like this from the gas ethene: n C2H4 → (C2H4)n. Here n is a very large number, and many ethene molecules join into one long chain. In the second way, two monomers each give up a few atoms as they join, and those atoms leave as a small molecule, usually water. Nylon and polyester are made like this. So are the starch in rice and the proteins in dal. Two glucose units joining is the smallest example: 2 C6H12O6 → C12H22O11 + H2O. Two sugar molecules become one double sugar, and one water molecule is let go.",
+   "description": "A chain has to be built one join at a time, and there are two main ways. In the first, each monomer has a double bond that can open like a pair of linked arms letting go. The opened monomer grabs the end of the chain, and the chain grows by one. Nothing is left over. Polythene is made this way from the gas ethene: n C2H4 → (C2H4)n. Here n is a very large number, and many ethene molecules join into one long chain. In the second way, two monomers each give up a few atoms as they join, and those atoms leave as a small molecule, usually water. Nylon and polyester are made like this. So are the starch in rice and the proteins in dal. Two glucose units joining is the smallest example: 2 C6H12O6 → C12H22O11 + H2O. Two glucose molecules become one double sugar, maltose, and one water molecule is given off.",
    "examples": [
     "Polythene was first made in a factory after an accident. In 1933 Eric Fawcett and Reginald Gibson in England found a white wax in a vessel of squeezed ethene.",
-    "Two amino acids join into a small protein piece and let go of water: 2 C2H5NO2 → C4H8N2O3 + H2O. Glycine, the simplest amino acid, is used here. A chain of 10 units lets go of 9 water molecules.",
-    "The second way can be undone. Adding water back can break the chain again: C12H22O11 + H2O → 2 C6H12O6. Your gut does this to starch and protein."
+    "Two amino acids join into a small protein piece and give off water: 2 C2H5NO2 → C4H8N2O3 + H2O. Glycine, the simplest amino acid, is used here. A chain of 10 units gives off 9 water molecules.",
+    "Because the second way gives off water, adding water back can sometimes break the chain again: C12H22O11 + H2O → 2 C6H12O6. Your gut does this to starch and protein."
    ],
    "perspectives": [],
    "one_view": "Both ways of growing a chain are well studied and agreed.",
@@ -67,7 +67,7 @@
    "concept": "Proteins fold by themselves",
    "status": "defined",
    "definition": "The order of amino acids in a protein chain decides the three-dimensional shape that the chain folds into. In most cases the chain reaches that shape with no outside help.",
-   "description": "Proteins work only when folded into one particular shape. Who folds them? In the 1950s Christian Anfinsen in the United States unfolded a small protein with chemicals and then washed the chemicals away. The chain folded back into the working shape. The instructions were in the sequence. Weak attractions between parts of the chain pull them together until everything fits. Folding makes no new bonds between atoms in the backbone, so it is not a reaction: unfolded chain ⇌ folded protein. The two-way arrow shows that the chain can go either way. At the University of Madras, G. N. Ramachandran worked out which bends a protein chain can and cannot make. His chart of 1963, drawn with C. Ramakrishnan and V. Sasisekharan, is still used in every laboratory that studies proteins.",
+   "description": "An exact sequence has a remarkable result. Proteins do not work as loose strings. They work only when folded into one particular shape. Who folds them? In the 1950s Christian Anfinsen in the United States unfolded a small protein with chemicals and then washed the chemicals away. The chain folded back into the working shape. The instructions were in the sequence. Weak attractions between parts of the chain pull them together until everything fits. Folding makes no new bonds between atoms in the backbone, so it is not a reaction: unfolded chain ⇌ folded protein. The two-way arrow shows that the chain can go either way. At the University of Madras, G. N. Ramachandran worked out which bends a protein chain can and cannot make. His chart of 1963, drawn with C. Ramakrishnan and V. Sasisekharan, is still used in every laboratory that studies proteins.",
    "examples": [
     "In 1954 Ramachandran and Gopinath Kartha proposed that collagen, the protein of skin and tendon, is three chains wound round each other like a rope.",
     "When an egg is boiled, the proteins unfold and tangle, and the clear liquid turns white and firm: folded protein → unfolded, tangled protein. That change cannot be washed back."
@@ -89,7 +89,7 @@
    "concept": "Weak holds build structures",
    "status": "defined",
    "definition": "Supramolecular chemistry studies structures in which whole molecules are held together by weak attractions, not by strong chemical bonds. Self-assembly is how such structures form by themselves.",
-   "description": "Supramolecular chemistry studies how whole molecules hold together by weak attractions, not strong bonds. Folding is one case of this wider idea. Inside a molecule, atoms are held by strong bonds, and breaking one takes a lot of energy. Between molecules there are weaker attractions. The jiggling of heat easily breaks each one. That weakness is useful. Molecules that bump together and fit badly soon come apart and try again. Molecules that fit well, with many weak holds at once, stay together. We write this as a two-way change: separate molecules ⇌ ordered structure. Given time, a crowd of molecules sorts itself into an ordered structure. This is self-assembly, and nobody places the pieces. The French chemist Jean-Marie Lehn called this field 'chemistry beyond the molecule'.",
+   "description": "Supramolecular chemistry studies how whole molecules hold together by weak attractions, not strong bonds. Folding is one case of a wider idea. Inside a molecule, atoms are held by strong bonds, and breaking one takes a lot of energy. Between molecules there are weaker attractions. Each one is easily broken by the jiggling of heat. That weakness is useful. Molecules that bump together and fit badly soon come apart and try again. Molecules that fit well, with many weak holds at once, stay together. Given time, a crowd of molecules sorts itself into an ordered structure. Nobody places the pieces. This is called self-assembly. We write it as a two-way change: separate molecules ⇌ ordered structure. The French chemist Jean-Marie Lehn called this field 'chemistry beyond the molecule'.",
    "examples": [
     "Snowflakes build their six-sided patterns this way: n H2O (vapour) → n H2O (ice crystal). Water molecules hold each other weakly, and the molecules themselves do not change.",
     "A strip of hook-and-loop fastener works on the same principle. Each tiny hook is weak, and thousands together hold firmly and can still be peeled apart."
@@ -117,7 +117,7 @@
    "concept": "Host and guest",
    "status": "defined",
    "definition": "A host molecule has a hollow or a ring of the right size and shape to hold a particular guest molecule or ion by weak attractions.",
-   "description": "A host molecule is a ring or hollow of the right size to hold one particular guest. Chemists began to design hosts after an accident. In the 1960s Charles Pedersen, an industrial chemist in the United States, found a few white crystals that he had not meant to make. The molecule was a ring of carbon and oxygen atoms shaped like a crown. A potassium ion fitted exactly into the hole in its middle. The ring held the ion firmly: crown ring + K+ ⇌ [crown ring · K+]. A slightly smaller ring held sodium ions instead. So a molecule could be built to pick one partner out of a crowd, as a lock accepts one key. Living cells had used the idea for billions of years, in enzymes and in the proteins that sense smell.",
+   "description": "A host molecule is a ring or hollow of the right size and shape to hold one particular guest by weak attractions. Chemists began to design self-assembly after an accident. In the 1960s Charles Pedersen, an industrial chemist in the United States, found a few white crystals that he had not meant to make. The molecule was a ring of carbon and oxygen atoms shaped like a crown. A potassium ion fitted exactly into the hole in its middle, and the ring held the ion firmly: crown ring + K+ ⇌ [crown ring · K+]. A slightly smaller ring held sodium ions. So a molecule could be built to pick one partner out of a crowd, as a lock accepts one key. Living cells had used the idea for billions of years, in enzymes and in the proteins that sense smell.",
    "examples": [
     "Cyclodextrins are rings of six to eight glucose units that bacteria make from starch. Some fabric fresheners use them to trap smelly molecules inside the ring.",
     "An enzyme holds the molecule that the enzyme works on in a pocket of matching shape."
@@ -131,7 +131,7 @@
    "concept": "Molecular machines",
    "status": "defined",
    "definition": "A molecular machine is a molecule, or a group of molecules held together, with parts that can move in a controlled way when given energy.",
-   "description": "Once chemists could make molecules that hold each other, they tried making parts that move. In 1983 Jean-Pierre Sauvage in France linked two ring molecules through each other like links of a chain. No bond joins the rings, and still they cannot come apart. In 1991 Fraser Stoddart threaded a ring onto a rod-shaped molecule with a stopper at each end, so that the ring could slide along. In 1999 Ben Feringa in the Netherlands built a molecule that spins in one direction when light shines on it. Cells already had such machines. One protein in your cells turns like a wheel while making the cell's energy carrier: ADP + phosphate → ATP + H2O. The wheel needs energy to do this.",
+   "description": "A molecular machine is a molecule, or a group of molecules held together, with parts that move in a controlled way when given energy. Once chemists could make molecules that hold each other, they tried making parts that move. In 1983 Jean-Pierre Sauvage in France linked two ring molecules through each other like links of a chain. No bond joins the rings, and still they cannot come apart. In 1991 Fraser Stoddart threaded a ring onto a rod-shaped molecule with a stopper at each end, so that the ring could slide along. In 1999 Ben Feringa in the Netherlands built a molecule that spins in one direction when light shines on it. Cells already had such machines. One protein in your cells turns like a wheel while making the cell's energy carrier, ATP: ADP + phosphate → ATP + H2O. The energy to turn the wheel comes from a flow of hydrogen ions through it.",
    "examples": [
     "In 2011 Feringa's group built a 'car' of a single molecule with four spinning wheels that moved across a metal surface.",
     "Sauvage, Stoddart and Feringa shared a Nobel Prize in 2016. The prize committee compared molecular motors to the first electric motors of the 1830s. Nobody could foresee what those would be used for."
@@ -145,7 +145,7 @@
    "concept": "Polymers that heal themselves",
    "status": "defined",
    "definition": "A supramolecular polymer is a chain or network whose units are joined by weak, reversible attractions and not by strong bonds. If broken, the units can join again.",
-   "description": "Could a whole material be built from holds that can let go and catch again? In 1997 Bert Meijer's group in the Netherlands made small molecules with sticky ends. Each end holds the next with four weak holds side by side. In a liquid these molecules line up into long chains and behave like a plastic. Heat them, and the chains fall apart into a runny liquid. Cool them, and the chains re-form: long chains ⇌ separate molecules. The heat arrow goes one way, the cooling arrow the other. In 2008 Ludwik Leibler's group in France made a rubber of this kind. Cut a piece in two, press the cut faces together, and they join again, because the weak holds find new partners across the cut.",
+   "description": "A supramolecular polymer is a chain or network whose units are joined by weak holds that can break and form again. Could a whole material be built from holds that can let go and catch again? In 1997 Bert Meijer's group in the Netherlands made small molecules with sticky ends. Each end holds the next with four weak holds side by side. In a liquid these molecules line up into long chains and behave like a plastic. Heat them, and the chains fall apart into a runny liquid. Cool them, and the chains re-form: long chains ⇌ separate molecules. Heating pushes the change one way and cooling pushes it back. In 2008 Ludwik Leibler's group in France made a rubber of this kind. Cut a piece in two, press the cut faces together, and they join again, because the weak holds find new partners across the cut.",
    "examples": [
     "Your skin heals a small cut by a different route, with living cells doing the repair. Self-healing materials try to do a little of this with no cells.",
     "Some phone screen coatings and car paints now use polymers that close fine scratches when warmed."
@@ -181,7 +181,7 @@
    "concept": "Polymers designed for a job",
    "status": "defined",
    "definition": "A designed polymer is one whose monomers and chain shape were chosen in advance to give a wanted property.",
-   "description": "After the first plastics, chemists learned to plan. They choose monomers and chain shapes to get the property that is needed. Some results surprised even them. In 1967 a visitor in Hideki Shirakawa's laboratory in Japan added a thousand times too much catalyst by mistake. A silvery film formed. It was made of the polymer of ethyne: n C2H2 → (C2H2)n. With Alan MacDiarmid and Alan Heeger, Shirakawa showed in 1977 that a treated film of this polymer carries electricity, which plastics were thought never to do. Other polymers are built with groups that cling to water. The powder inside a nappy can hold hundreds of times its own weight of pure water. Surgeons use threads of a polyester that the body slowly breaks down.",
+   "description": "After the first plastics, chemists learned to plan. They choose monomers and chain shapes to get a property that is needed. Some results surprised even them. In 1967 a visitor in Hideki Shirakawa's laboratory in Japan added a thousand times too much catalyst by mistake. A silvery film formed. It was made of the polymer of ethyne: n C2H2 → (C2H2)n. With Alan MacDiarmid and Alan Heeger, Shirakawa showed in 1977 that a treated film of this polymer carries electricity, which plastics were thought never to do. Other polymers are built with groups that cling to water. The powder inside a nappy can hold hundreds of times its own weight of pure water. Surgeons use threads of a polyester that the body slowly breaks down.",
    "examples": [
     "The bright screens of many phones use thin layers of light-giving carbon molecules and polymers that grew out of this work.",
     "Thin polymer sheets with holes too small for salt ions are the heart of the filters in many home water purifiers.",
@@ -196,7 +196,7 @@
    "concept": "How much plastic there is",
    "status": "defined",
    "definition": "Plastic production is the total mass of synthetic polymers made. It has grown from almost nothing in 1950 to more than 400 million tonnes a year.",
-   "description": "Designed polymers have been so useful that the amounts are now hard to imagine. In 2017 Roland Geyer, Jenna Jambeck and Kara Lavender Law added up all the plastic ever made. By 2015 it came to about 8,300 million tonnes. Of every hundred pieces, about 9 had been recycled and about 12 burned. The other 79 were in dumps, landfills or the open environment. Burning turns the chain into gases: (C2H4)n + 3n O2 → 2n CO2 + 2n H2O. Burning plastic in the open also puts harmful smoke into the air. Half of all that plastic had been made in the previous 13 years. The world now makes more than 400 million tonnes a year. A large share is packaging, which is used once, often for a few minutes.",
+   "description": "Designed polymers have been so useful that the amounts are now hard to imagine. In 2017 Roland Geyer, Jenna Jambeck and Kara Lavender Law added up all the plastic ever made. By 2015 it came to about 8,300 million tonnes. About 9 parts in 100 had been recycled. About 12 had been burned. The rest, about 79 in 100, was in dumps, landfills or the open environment. Burning turns the chain into gases: (C2H4)n + 3n O2 → 2n CO2 + 2n H2O. Burning plastic in the open also puts harmful smoke into the air. Half of all that plastic had been made in the previous 13 years. The world now makes more than 400 million tonnes a year. A large share is packaging, which is used once, often for a few minutes.",
    "examples": [
     "India's pollution control board counts about 4 million tonnes of plastic waste a year. Some researchers think the true figure is higher, because waste that is burned or dumped in the open is hard to count.",
     "A plastic chair may serve for twenty years. A chips packet serves for about as long as it takes to eat the chips."
@@ -210,7 +210,7 @@
    "concept": "Why plastics last",
    "status": "defined",
    "definition": "A material is biodegradable if living beings, mostly microbes, can break it down into small molecules they can use. Most common plastics are not.",
-   "description": "Most plastics last because their chain has no weak place where living beings can cut. A banana peel is made of polymers that microbes have met for hundreds of millions of years. Bacteria and fungi make enzymes that cut those chains at particular links. Then they feed on the pieces: cellulose + n H2O → n C6H12O6, and then C6H12O6 + 6 O2 → 6 CO2 + 6 H2O. Polythene offers no such link. Its backbone is one carbon atom after another, with no oxygen or nitrogen in the chain where an enzyme could take hold. Microbes have had only about 70 years to meet it. So a polythene bag is not eaten. Sunlight and rubbing slowly make it brittle, and it breaks into smaller and smaller bits. The bits are still polythene.",
+   "description": "A material is biodegradable if living beings, mostly microbes, can break it down into small molecules they can use. Most common plastics are not. Why does so much plastic remain? A banana peel is made of polymers that microbes have met for hundreds of millions of years. Bacteria and fungi make enzymes that cut those chains at particular links, and they feed on the pieces: cellulose + n H2O → n C6H12O6, and then C6H12O6 + 6 O2 → 6 CO2 + 6 H2O. Polythene offers no such link. Its backbone is one carbon atom after another, with no oxygen or nitrogen in the chain where an enzyme could take hold. Microbes have had only about 70 years to meet it. So a polythene bag is not eaten. Sunlight and rubbing slowly make it brittle, and it breaks into smaller and smaller bits. The bits are still polythene.",
    "examples": [
     "Polyester and nylon do have links in the chain that water or enzymes can attack, which is why they are the first targets for plastic-eating enzymes.",
     "Wood contains lignin, a natural polymer that was once very hard to break down. Fungi that can rot it evolved only after trees had been on land for a very long time."
@@ -224,7 +224,7 @@
    "concept": "Microplastics",
    "status": "debated",
    "definition": "Microplastics are pieces of plastic smaller than 5 millimetres. Many are far too small to see.",
-   "description": "Microplastics are pieces of plastic smaller than 5 millimetres, and many are far too small to see. In 2004 the marine scientist Richard Thompson gave them the name. Since then people have found them in snow near the top of Mount Everest and in mud from the deepest sea trench. They have also been found in salt, in tap water and in human blood. A great many come from car tyres wearing down on roads and from synthetic clothes in the wash. Breaking into bits changes only the size: large polythene piece → many small polythene pieces. Each bit is the same polymer, so the chain does not break down. What microplastics do inside a body is still being studied. There is clear evidence of harm to some small sea animals at high doses, and early signs in people that need checking. Scientists agree that less is better. They do not yet know how much harm there is.",
+   "description": "Microplastics are pieces of plastic smaller than 5 millimetres, and many are far too small to see. In 2004 the marine scientist Richard Thompson gave them this name. Since then they have been found in snow near the top of Mount Everest and in mud from the deepest sea trench. They have also been found in salt, in tap water and in human blood. A great many come from car tyres wearing down on roads and from synthetic clothes in the wash. Breaking into bits changes only the size: large polythene piece → many small polythene pieces. Each bit is the same polymer, so the chain does not break down. What they do inside a body is still being studied. So far there is clear evidence of harm to some small sea animals at high doses, and early signs in people that need checking. Scientists agree that less is better. They do not yet know how much harm there is.",
    "examples": [
     "A 2024 study in Italy found that patients with plastic particles in the fatty deposits of their neck arteries later had more heart attacks and strokes. The study could not show that the plastic was the cause.",
     "Measuring such tiny particles is hard, and some early counts were too high because plastic from the laboratory's own equipment got into the samples."
@@ -246,7 +246,7 @@
    "concept": "Waste-pickers do the recycling",
    "status": "defined",
    "definition": "A waste-picker is a person who earns a living by collecting, sorting and selling materials that others have thrown away. They are the first link in India's recycling chain.",
-   "description": "In India, people collect most of the plastic that gets recycled, by hand. Estimates vary, from about 15 lakh to 50 lakh waste-pickers. Many are women, and many are from Dalit communities. They pull bottles, milk packets and buckets out of mixed rubbish, sort them by kind, and sell them to dealers who sell to recycling factories. Much of the plastic recycled in India has passed through their hands. The work is hard and often unsafe. Unions and cooperatives of waste-pickers ask for identity cards, gloves, fair prices and a place in the city's official waste system.",
+   "description": "A waste-picker is a person who earns a living by collecting, sorting and selling what others have thrown away. Plastic that is collected can be used again, and in India people do most of the collecting by hand. Estimates vary, from about 15 lakh to 50 lakh people who work as waste-pickers. Many are women, and many are from Dalit communities. They pull bottles, milk packets and buckets out of mixed rubbish, sort them by kind, and sell them to dealers who sell to recycling factories. Because of their work, much of the plastic that is recycled in India has been collected and sorted by hand. The work is hard and often unsafe. Unions and cooperatives of waste-pickers ask for identity cards, gloves, fair prices and a place in the city's official waste system.",
    "examples": [
     "In Pune, the cooperative SWaCH, owned by its waste-picker members, collects waste from homes door to door.",
     "In Bengaluru, the city has given identity cards to waste-pickers. The organisation Hasiru Dala, whose name means 'green force', helps waste-pickers run dry waste centres.",
@@ -269,7 +269,7 @@
    "concept": "Why recycling is hard",
    "status": "defined",
    "definition": "Mechanical recycling means sorting, washing, melting and reshaping plastic. Each cycle damages the chains, and different plastics cannot be melted together.",
-   "description": "Plastic is harder to recycle than glass or metal, even with skilled sorters. There are three reasons. First, there are many kinds of plastic, and they do not mix when melted, any more than oil mixes with water. Each kind must be kept apart. Second, every melting breaks some chains into shorter ones: long chain → shorter chains. Shorter chains make a weaker material. A clear bottle usually comes back as fibre for a carpet or a T-shirt and rarely as a bottle. Third, many packets are several materials stuck together. A chips packet has layers of different plastics and a film of aluminium. Nobody can peel them apart cheaply, so nobody buys them.",
+   "description": "Mechanical recycling means sorting, washing, melting and reshaping plastic. Even with skilled sorters, plastic is harder to recycle than glass or metal. There are three reasons. First, there are many kinds of plastic, and they do not mix when melted, any more than oil mixes with water. Each kind must be kept apart. Second, every melting breaks some chains into shorter ones: long chain → shorter chains, and shorter chains make a weaker material. A clear bottle usually comes back as fibre for a carpet or a T-shirt and rarely as a bottle. Third, many packets are several materials stuck together. A chips packet has layers of different plastics and a film of aluminium. Nobody can peel them apart cheaply, so nobody buys them.",
    "examples": [
     "Plastics that are tied all through, such as the handle of a pressure cooker, cannot be melted again at all.",
     "A milk packet is one single plastic, so clean milk packets sell readily to recyclers.",
@@ -284,7 +284,7 @@
    "concept": "Cutting plastic back to monomers",
    "status": "defined",
    "definition": "Chemical recycling breaks a polymer back into its monomers, which can then be purified and joined again into chains as good as new.",
-   "description": "If melting spoils the chains, why not take them apart completely and start again? That is chemical recycling. It works best on polymers with a link that can be cut, such as the polyester of bottles. In 2016 a team in Japan found bacteria living on plastic at a bottle recycling site. These bacteria make two enzymes that cut bottle polyester into its two monomers, terephthalic acid and ethylene glycol, and they feed on the monomers. The cut is the reverse of condensation. Water goes back in: (C10H8O4)n + 2n H2O → n C8H6O4 + n C2H6O2. Chemists have since reshaped such enzymes to work much faster. A pilot plant in France has used one to turn old bottles and clothes back into monomers.",
+   "description": "If melting spoils the chains, why not take them apart completely and start again? That is chemical recycling: the polymer is cut back into its monomers, which can be cleaned and joined again into chains as good as new. It works best on polymers with a link that can be cut, such as the polyester of bottles. In 2016 a team in Japan found bacteria living on plastic at a bottle recycling site. These bacteria make two enzymes that cut bottle polyester into its two monomers, terephthalic acid and ethylene glycol, and they feed on the monomers. The cut is the reverse of condensation. Water goes back in: (C10H8O4)n + 2n H2O → n C8H6O4 + n C2H6O2. Chemists have since reshaped such enzymes to work much faster. A pilot plant in France has used one to turn old bottles and clothes back into monomers.",
    "examples": [
     "In 2017 Federica Bertocchini, a scientist and beekeeper in Spain, and her colleagues reported that wax moth caterpillars make holes in polythene. She first saw this in a bag. Other scientists doubted that the caterpillars digest the plastic and thought they only chew it. Work on their saliva is continuing.",
     "Polythene and polypropylene have no weak link, so no enzyme yet breaks them down at a useful speed."
@@ -306,7 +306,7 @@
    "concept": "Indian answers, old and new",
    "status": "defined",
    "definition": "Reducing plastic harm takes several kinds of action together: using less, using again, finding uses for waste, and making producers responsible.",
-   "description": "India has tried answers of its own. Rajagopalan Vasudevan, a chemistry professor in Madurai, found that shredded waste plastic can be melted onto hot stone chips before they are mixed with tar. The plastic helps the tar grip the stone. Since the first test stretch in 2002, thousands of kilometres of road in India have been laid this way. Older answers are also still in use. A meal on a banana leaf or a plate of stitched sal leaves leaves nothing behind that a cow or the soil cannot take. Since 2022 a national rule bans some throwaway plastic items, and companies must pay for collecting the packaging they sell.",
+   "description": "Reducing plastic harm takes several kinds of action together: using less, using again, finding uses for waste, and making producers responsible. India has tried answers of its own. Rajagopalan Vasudevan, a chemistry professor in Madurai, found that shredded waste plastic can be melted onto hot stone chips before they are mixed with tar. The plastic helps the tar grip the stone. Since the first test stretch in 2002, thousands of kilometres of road in India have been laid this way. Older answers are also still in use. A meal on a banana leaf or a plate of stitched sal leaves leaves no waste behind that a cow or the soil cannot take. Since 2022 a national rule bans some throwaway plastic items, and companies must pay for collecting the packaging they sell.",
    "examples": [
     "Sikkim banned plastic carry bags in 1998, earlier than any other Indian state.",
     "A steel tiffin box and a cloth bag replace hundreds of packets and bags over their lifetime.",
@@ -638,14 +638,14 @@
   },
   {
    "term": "polymer",
-   "meaning": "A very long molecule made of many small units joined in a chain, such as polythene, silk, cotton or DNA.",
-   "example": "Polythene is made of ethene units: n C2H4 → (C2H4)n.",
+   "meaning": "A very long molecule made of many small units joined in a chain.",
+   "example": "Polythene, silk, cotton and DNA are all polymers.",
    "art": "A long chain of beads."
   },
   {
    "term": "monomer",
-   "meaning": "One small unit that joins with others to make a polymer, such as ethene or an amino acid.",
-   "example": "Glucose is the monomer of starch and cellulose.",
+   "meaning": "One small unit that joins with others to make a polymer.",
+   "example": "Ethene is the monomer of polythene, and an amino acid is the monomer of a protein. Glucose is also a monomer: it is the unit of starch and cellulose.",
    "art": "One bead beside a long chain of beads."
   },
   {
@@ -657,13 +657,13 @@
   {
    "term": "addition polymerisation",
    "meaning": "A way a chain grows in which monomers add on to the end, one after another, and nothing is left over.",
-   "example": "Polythene bags are made by addition: n C2H4 → (C2H4)n.",
+   "example": "Polythene bags are made by addition, from ethene monomers: n C2H4 → (C2H4)n.",
    "art": "Beads clipping onto the end of a chain."
   },
   {
    "term": "condensation polymerisation",
    "meaning": "A way a chain grows in which each join lets go of a small molecule, usually water.",
-   "example": "Two glucose units join and let go of one water: 2 C6H12O6 → C12H22O11 + H2O.",
+   "example": "A chain of 10 units made by condensation lets go of 9 water molecules. Two glucose units joining give off one water: 2 C6H12O6 → C12H22O11 + H2O.",
    "art": "Two beads joining and a drop falling away."
   },
   {
@@ -686,26 +686,26 @@
   },
   {
    "term": "protein",
-   "meaning": "A long chain of amino acids that folds into a working shape, such as insulin, an enzyme or the keratin of hair.",
-   "example": "Insulin is a protein of 51 amino acids.",
+   "meaning": "A long chain of amino acids that folds into a working shape.",
+   "example": "Curd and dal give your body the amino acids to build proteins.",
    "art": "A folded chain of beads."
   },
   {
    "term": "amino acid",
-   "meaning": "One of about twenty kinds of small molecule that living beings join into proteins.",
-   "example": "Glycine is the simplest amino acid, C2H5NO2.",
+   "meaning": "One of about twenty kinds of small molecule that living things join into proteins.",
+   "example": "A protein chain of 100 units uses amino acids in a set order. Glycine, the simplest, is C2H5NO2.",
    "art": "Twenty kinds of bead in a tray."
   },
   {
    "term": "DNA",
    "meaning": "A very long chain of four kinds of unit that carries the instructions for building proteins in living cells.",
-   "example": "Your longest DNA molecule has about 249 million pairs of units.",
+   "example": "DNA is the long chain in every cell, in the order a cell reads.",
    "art": "A twisted ladder."
   },
   {
    "term": "protein folding",
    "meaning": "The way a protein chain bends and tucks into its working shape by itself.",
-   "example": "Anfinsen's protein folded back into its working shape after the chemicals were washed away.",
+   "example": "A chain of amino acids in water folds into a shape within a fraction of a second to minutes.",
    "art": "A straight chain next to a folded one."
   },
   {
@@ -729,13 +729,13 @@
   {
    "term": "membrane",
    "meaning": "A thin skin around a cell or inside it, made of fatty molecules arranged in two layers.",
-   "example": "The skin around each of your cells is a membrane.",
+   "example": "Every living cell has a membrane that holds the inside together.",
    "art": "A cell with a thin skin drawn around it."
   },
   {
    "term": "virus",
    "meaning": "A tiny package of genes inside a protein coat, which can copy only inside a living cell. Science has no agreed answer on whether viruses are alive, because they sit at the edge of every definition.",
-   "example": "The tobacco virus put itself back together from its protein and RNA in the 1955 experiment.",
+   "example": "A virus coat is made of many copies of one protein, and the copies fit together on their own.",
    "art": "A small ball made of many identical pieces."
   },
   {
@@ -747,7 +747,7 @@
   {
    "term": "enzyme",
    "meaning": "A protein that makes one reaction in a living body go fast. Enzymes are not used up.",
-   "example": "An enzyme in your mouth starts breaking starch into sugar when you chew a chapati.",
+   "example": "Enzymes in your mouth start to break down starch in a chapati.",
    "art": "A protein with a pocket holding a small molecule."
   },
   {
@@ -759,13 +759,13 @@
   {
    "term": "self-healing material",
    "meaning": "A material that mends a scratch or crack by itself, because its pieces are held by weak attractions that can join again.",
-   "example": "Leibler's rubber joins again when two cut faces are pressed together.",
+   "example": "A coat on a phone screen that fills in fine scratches.",
    "art": "A scratch on a surface closing up."
   },
   {
    "term": "semi-synthetic polymer",
-   "meaning": "A polymer made by changing a natural polymer, rather than starting from small monomers, such as celluloid or rayon.",
-   "example": "Celluloid is cellulose treated with acid and camphor.",
+   "meaning": "A polymer made by changing a natural polymer, rather than starting from small monomers.",
+   "example": "Rayon is made from the cellulose of plants.",
    "art": "A plant stem beside a shiny fabric."
   },
   {
@@ -783,7 +783,7 @@
   {
    "term": "conducting polymer",
    "meaning": "A plastic that can carry an electric current, though most plastics cannot.",
-   "example": "Shirakawa's treated film of the ethyne polymer carries electricity.",
+   "example": "Some thin flexible screens use conducting polymers.",
    "art": "A bendy plastic strip joined to a small bulb."
   },
   {
@@ -795,7 +795,7 @@
   {
    "term": "microplastics",
    "meaning": "Pieces of plastic smaller than 5 millimetres. Many are far too small to see.",
-   "example": "Washing synthetic clothes sheds tiny fibres.",
+   "example": "Washing synthetic clothes sheds tiny fibres that are microplastics.",
    "art": "A tiny speck beside a ruler."
   },
   {
@@ -813,13 +813,13 @@
   {
    "term": "chemical recycling",
    "meaning": "Recycling that cuts a polymer back into its monomers, which can be cleaned and joined again.",
-   "example": "Enzymes cut bottle polyester into terephthalic acid and ethylene glycol.",
+   "example": "Chemical recycling breaks a bottle plastic back into small molecules.",
    "art": "A chain cut into beads that join again."
   },
   {
    "term": "multilayer packet",
    "meaning": "A packet made of several thin layers of different materials stuck together.",
-   "example": "A chips packet has plastic layers and a film of aluminium.",
+   "example": "The silver inside a snack packet is one layer.",
    "art": "A packet drawn with a cut edge showing layers."
   },
   {
@@ -843,7 +843,7 @@
   {
    "term": "evolution",
    "meaning": "The slow change in living beings over many generations, as the kinds that suit a place leave more young.",
-   "example": "Bacteria that can feed on a new material spread over many generations.",
+   "example": "Over a very long time, the bacteria that can eat a new food spread.",
    "art": "A line of changing bacteria."
   },
   {
@@ -861,7 +861,7 @@
   {
    "term": "energy",
    "meaning": "What makes things change or move. Physicists calculate a number called energy that stays the same when things change, but science has no final definition of what energy is.",
-   "example": "A molecular motor needs energy from light to spin.",
+   "example": "A small motor in a molecule needs energy to turn.",
    "art": "A tiny motor with arrows."
   }
  ],

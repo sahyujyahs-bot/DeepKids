@@ -9,7 +9,7 @@
  },
  "intro": {
   "hook": "A glass of water will take no more sugar. Has the dissolving stopped, or only gone quiet?",
-  "text": "You will move water between two tumblers with a wide straw and a thin straw until the levels stop changing. You will leave a salt crystal in a jar for three days and watch its shape change while its weight stays the same. Then you will tip balances with more of a substance, heat and squeezing. You will look for them in a factory, a cave, your blood and the sea.",
+  "text": "Many reactions you have met go one way and finish. Burning paper is like that. But a great many reactions never finish. They reach a point where nothing seems to change, and they stay there, with both directions still running underneath. You find out that the settling point belongs to the reaction, and that it can be moved. Factories, caves, your blood and the sea all depend on how it moves.",
   "art": "A spoon standing in a glass of water with a layer of sugar sitting on the bottom."
  },
  "outcomes": [
@@ -24,57 +24,57 @@
  "terms": [
   {
    "term": "Reaction",
-   "meaning": "A change in which substances rearrange their pieces and come out as different substances.",
-   "example": "Baking soda and vinegar fizz, and the gas is new: NaHCO3 + CH3COOH → CH3COONa + H2O + CO2.",
-   "art": "A simple labelled picture for the word 'Reaction': Baking soda and vinegar fizz, and the gas is new: NaHCO3 + CH3COOH → CH3COONa + H2O + CO2."
+   "meaning": "A reaction is a change in which substances swap their pieces around and come out as different substances.",
+   "example": "Vinegar poured on cooking soda reacts, and the fizz is a new gas: NaHCO3 + CH3COOH → CH3COONa + H2O + CO2.",
+   "art": "A simple labelled picture for the word 'Reaction': Vinegar poured on cooking soda reacts, and the fizz is a new gas: NaHCO3 + CH3COOH → CH3COONa + H2O + CO2."
   },
   {
    "term": "Product",
-   "meaning": "A new substance made in a reaction.",
+   "meaning": "A product is a new substance made in a reaction.",
    "example": "When methane burns, CH4 + 2 O2 → CO2 + 2 H2O, the carbon dioxide and the water are the products.",
    "art": "A simple labelled picture for the word 'Product': When methane burns, CH4 + 2 O2 → CO2 + 2 H2O, the carbon dioxide and the water are the products."
   },
   {
    "term": "Reversible reaction",
-   "meaning": "A reaction whose products can turn back into the substances they were made from.",
-   "example": "CuSO4·5H2O ⇌ CuSO4 + 5 H2O: heat turns the blue crystals white, and water turns them blue again.",
-   "art": "A simple labelled picture for the word 'Reversible reaction': CuSO4·5H2O ⇌ CuSO4 + 5 H2O: heat turns the blue crystals white, and water turns them blue again."
+   "meaning": "A reversible reaction is one whose products can turn back into the substances they were made from.",
+   "example": "Hydrated copper sulphate turns white when heated and blue again when water is added. We write it CuSO4·5H2O ⇌ CuSO4 + 5 H2O.",
+   "art": "A simple labelled picture for the word 'Reversible reaction': Hydrated copper sulphate turns white when heated and blue again when water is added. We write it CuSO4·5H2O ⇌ CuSO4 + 5 H2O."
   },
   {
    "term": "Closed container",
-   "meaning": "A container that nothing can get into or out of. A balance settles properly only in one.",
+   "meaning": "A closed container is one that nothing can get into or out of, and a balance only settles properly in one.",
    "example": "A stoppered flask is closed, and an open pan on a stove is not.",
    "art": "A simple labelled picture for the word 'Closed container': A stoppered flask is closed, and an open pan on a stove is not."
   },
   {
    "term": "Rate",
-   "meaning": "How fast a reaction goes, measured as an amount changed in a stretch of time.",
-   "example": "A car going 40 kilometres in an hour has a rate of 40 kilometres an hour. A reaction rate is the same idea, such as 2 grams of marble dissolving each minute.",
-   "art": "A simple labelled picture for the word 'Rate': A car going 40 kilometres in an hour has a rate of 40 kilometres an hour. A reaction rate is the same idea, such as 2 grams of marble dissolving each minute."
+   "meaning": "The rate of a reaction is how fast it goes, measured as an amount changed in a stretch of time.",
+   "example": "A rate of two grams a minute means two grams change every minute.",
+   "art": "A simple labelled picture for the word 'Rate': A rate of two grams a minute means two grams change every minute."
   },
   {
    "term": "Equilibrium",
-   "meaning": "The settled state in which the forward and backward rates are equal, so the amounts hold steady.",
+   "meaning": "Equilibrium is the settled state where the forward and backward rates are equal, so the amounts hold steady.",
    "example": "In a sealed bottle of fizzy drink, CO2(aq) ⇌ CO2(g) runs both ways at the same speed, so the bubbles seem still.",
    "art": "A simple labelled picture for the word 'Equilibrium': In a sealed bottle of fizzy drink, CO2(aq) ⇌ CO2(g) runs both ways at the same speed, so the bubbles seem still."
   },
   {
    "term": "Settling point",
-   "meaning": "How far a reaction has gone when it reaches its balance.",
-   "example": "A burning candle settles with almost everything turned into product. Chalk in water settles with hardly any dissolved.",
-   "art": "A simple labelled picture for the word 'Settling point': A burning candle settles with almost everything turned into product. Chalk in water settles with hardly any dissolved."
+   "meaning": "The settling point is how far a reaction has gone when it reaches its balance.",
+   "example": "Some reactions settle with nearly everything turned into product, and others settle with hardly any.",
+   "art": "A simple labelled picture for the word 'Settling point': Some reactions settle with nearly everything turned into product, and others settle with hardly any."
   },
   {
    "term": "Equilibrium constant",
-   "meaning": "The one number chemists write for a reaction's settling point at a given temperature, worked out from the amounts at balance.",
-   "example": "For CH3COOH + C2H5OH ⇌ CH3COOC2H5 + H2O, K = [ester] × [water] ÷ ([acid] × [alcohol]), about 4 at room temperature.",
-   "art": "A simple labelled picture for the word 'Equilibrium constant': For CH3COOH + C2H5OH ⇌ CH3COOC2H5 + H2O, K = [ester] × [water] ÷ ([acid] × [alcohol]), about 4 at room temperature."
+   "meaning": "The equilibrium constant is the one number chemists write for a reaction's settling point at a given temperature.",
+   "example": "Two reactions at the same temperature can have very different equilibrium constants. For CH3COOH + C2H5OH ⇌ CH3COOC2H5 + H2O, K = [ester] × [water] ÷ ([acid] × [alcohol]), about 4 at room temperature.",
+   "art": "A simple labelled picture for the word 'Equilibrium constant': Two reactions at the same temperature can have very different equilibrium constants. For CH3COOH + C2H5OH ⇌ CH3COOC2H5 + H2O, K = [ester] × [water] ÷ ([acid] × [alcohol]), about 4 at room temperature."
   },
   {
    "term": "Marked atom",
-   "meaning": "An atom that instruments can follow, because it is slightly heavier than usual or gives out faint rays.",
-   "example": "Marked sodium added to settled salt water soon turns up in the crystals and in the water alike.",
-   "art": "A simple labelled picture for the word 'Marked atom': Marked sodium added to settled salt water soon turns up in the crystals and in the water alike."
+   "meaning": "A marked atom is an atom that instruments can follow, because it is slightly heavier than usual or gives out faint rays.",
+   "example": "Marked atoms added to a settled mixture turn up on both sides.",
+   "art": "A simple labelled picture for the word 'Marked atom': Marked atoms added to a settled mixture turn up on both sides."
   },
   {
    "term": "Atom",
@@ -90,63 +90,63 @@
   },
   {
    "term": "Dissolve",
-   "meaning": "To break up into pieces so small that they spread through a liquid and cannot be seen.",
+   "meaning": "To dissolve is to break up into pieces so small that they spread through a liquid and cannot be seen.",
    "example": "Salt dissolves in water, NaCl(s) → Na+(aq) + Cl−(aq), and sand does not.",
    "art": "A simple labelled picture for the word 'Dissolve': Salt dissolves in water, NaCl(s) → Na+(aq) + Cl−(aq), and sand does not."
   },
   {
    "term": "Saturated solution",
-   "meaning": "A solution in which solid dissolves and lands back at the same speed, so no more will dissolve.",
+   "meaning": "A saturated solution is one where solid dissolves and lands back at the same speed.",
    "example": "Water at 25 degrees Celsius goes no further than 36 grams of salt for every 100 grams of water.",
    "art": "A simple labelled picture for the word 'Saturated solution': Water at 25 degrees Celsius goes no further than 36 grams of salt for every 100 grams of water."
   },
   {
    "term": "Crystal",
-   "meaning": "A solid whose pieces sit in a regular pattern, such as a grain of salt.",
+   "meaning": "A crystal is a solid whose pieces sit in a regular pattern, such as a grain of salt.",
    "example": "A crystal of rock salt has sharp corners and flat faces.",
    "art": "A simple labelled picture for the word 'Crystal': A crystal of rock salt has sharp corners and flat faces."
   },
   {
    "term": "Le Chatelier's rule",
-   "meaning": "The rule that a settled reaction which is pushed will move in whichever direction undoes part of the push.",
-   "example": "Add more N2 to N2 + 3 H2 ⇌ 2 NH3, and some of it is used up making more NH3.",
-   "art": "A simple labelled picture for the word 'Le Chatelier's rule': Add more N2 to N2 + 3 H2 ⇌ 2 NH3, and some of it is used up making more NH3."
+   "meaning": "Le Chatelier's rule says that a settled reaction which is pushed will move in whichever direction undoes part of the push.",
+   "example": "Pour in extra of a starting substance and the reaction uses some of the extra up. Add more N2 to N2 + 3 H2 ⇌ 2 NH3, and some of it is used up making more NH3.",
+   "art": "A simple labelled picture for the word 'Le Chatelier's rule': Pour in extra of a starting substance and the reaction uses some of the extra up. Add more N2 to N2 + 3 H2 ⇌ 2 NH3, and some of it is used up making more NH3."
   },
   {
    "term": "Pressure",
-   "meaning": "How hard a gas presses on the walls of its container. Squeezing a gas into less room raises it.",
+   "meaning": "Pressure is how hard a gas presses on the walls of its container, and squeezing a gas into less room raises it.",
    "example": "A cycle pump raises the pressure inside a tyre until the tyre goes hard.",
    "art": "A simple labelled picture for the word 'Pressure': A cycle pump raises the pressure inside a tyre until the tyre goes hard."
   },
   {
    "term": "Catalyst",
-   "meaning": "Something that makes a reaction go faster without being used up. It leaves the settling point alone.",
+   "meaning": "A catalyst is something that makes a reaction go faster without being used up, and it leaves the settling point alone.",
    "example": "Iron is the catalyst used for making ammonia in a factory.",
    "art": "A simple labelled picture for the word 'Catalyst': Iron is the catalyst used for making ammonia in a factory."
   },
   {
    "term": "Enzyme",
-   "meaning": "A catalyst made by a living being, which makes one reaction in a body go faster.",
+   "meaning": "An enzyme is a catalyst made by a living being, which makes one reaction in a body go faster.",
    "example": "An enzyme in saliva speeds up the breaking down of starch.",
    "art": "A simple labelled picture for the word 'Enzyme': An enzyme in saliva speeds up the breaking down of starch."
   },
   {
    "term": "Ammonia",
-   "meaning": "A gas made of nitrogen and hydrogen, with the formula NH3. Fertiliser for crops is made from it.",
-   "example": "Bacteria in the root bumps of pulses make ammonia from the nitrogen of the air.",
-   "art": "A simple labelled picture for the word 'Ammonia': Bacteria in the root bumps of pulses make ammonia from the nitrogen of the air."
+   "meaning": "Ammonia is a gas made of nitrogen and hydrogen, written NH3.",
+   "example": "Factories make ammonia from nitrogen in the air and hydrogen: N2 + 3 H2 ⇌ 2 NH3.",
+   "art": "A simple labelled picture for the word 'Ammonia': Factories make ammonia from nitrogen in the air and hydrogen: N2 + 3 H2 ⇌ 2 NH3."
   },
   {
    "term": "Fertiliser",
-   "meaning": "A substance added to soil to give plants the nitrogen and other food they need.",
+   "meaning": "A fertiliser is a substance added to soil to give plants the nitrogen and other food they need.",
    "example": "Urea, made from ammonia, is spread on fields of rice and wheat.",
    "art": "A simple labelled picture for the word 'Fertiliser': Urea, made from ammonia, is spread on fields of rice and wheat."
   },
   {
    "term": "Limestone",
-   "meaning": "A rock made of calcium carbonate, the same chalky substance as shells.",
-   "example": "Rainwater with carbon dioxide in it slowly dissolves limestone, CaCO3 + H2O + CO2 ⇌ Ca2+ + 2 HCO3−, and hollows out caves.",
-   "art": "A simple labelled picture for the word 'Limestone': Rainwater with carbon dioxide in it slowly dissolves limestone, CaCO3 + H2O + CO2 ⇌ Ca2+ + 2 HCO3−, and hollows out caves."
+   "meaning": "Limestone is a rock made of calcium carbonate, the same chalky substance as shells.",
+   "example": "Rainwater with carbon dioxide in it slowly dissolves limestone and hollows out caves: CaCO3 + H2O + CO2 ⇌ Ca2+ + 2 HCO3−.",
+   "art": "A simple labelled picture for the word 'Limestone': Rainwater with carbon dioxide in it slowly dissolves limestone and hollows out caves: CaCO3 + H2O + CO2 ⇌ Ca2+ + 2 HCO3−."
   },
   {
    "term": "Stalactite",
@@ -156,27 +156,27 @@
   },
   {
    "term": "Carbon dioxide",
-   "meaning": "The gas you breathe out, made of one carbon atom and two oxygen atoms, written CO2.",
+   "meaning": "Carbon dioxide is the gas you breathe out, made of one carbon atom and two oxygen atoms, written CO2.",
    "example": "Burning charcoal makes it: C + O2 → CO2.",
    "art": "A simple labelled picture for the word 'Carbon dioxide': Burning charcoal makes it: C + O2 → CO2."
   },
   {
    "term": "Haemoglobin",
-   "meaning": "The red substance in blood that picks up oxygen in the lungs and lets it go in the rest of the body.",
-   "example": "In the lungs, Hb + 4 O2 ⇌ Hb(O2)4 runs towards the right, and in a working muscle it runs back.",
-   "art": "A simple labelled picture for the word 'Haemoglobin': In the lungs, Hb + 4 O2 ⇌ Hb(O2)4 runs towards the right, and in a working muscle it runs back."
+   "meaning": "Haemoglobin is the red substance in blood that picks up oxygen in the lungs and lets the oxygen go in the rest of the body.",
+   "example": "The red of your blood comes from haemoglobin. In the lungs, Hb + 4 O2 ⇌ Hb(O2)4 runs towards the right, and in a working muscle it runs back.",
+   "art": "A simple labelled picture for the word 'Haemoglobin': The red of your blood comes from haemoglobin. In the lungs, Hb + 4 O2 ⇌ Hb(O2)4 runs towards the right, and in a working muscle it runs back."
   },
   {
    "term": "Acid",
-   "meaning": "A sour substance that gives a proton to water. It turns certain dyes a particular colour and reacts with chalk and with metals, such as lemon juice and vinegar.",
-   "example": "Hydrochloric acid, the acid in a stomach, gives a proton to water: HCl + H2O → Cl− + H3O+.",
-   "art": "A simple labelled picture for the word 'Acid': Hydrochloric acid, the acid in a stomach, gives a proton to water: HCl + H2O → Cl− + H3O+."
+   "meaning": "An acid is a sour substance that turns certain dyes a particular colour and reacts with chalk and with metals.",
+   "example": "Lemon juice and vinegar are both acids that we use in food. Hydrochloric acid, the acid in a stomach, gives its H+ to water: HCl + H2O → Cl− + H3O+.",
+   "art": "A simple labelled picture for the word 'Acid': Lemon juice and vinegar are both acids that we use in food. Hydrochloric acid, the acid in a stomach, gives its H+ to water: HCl + H2O → Cl− + H3O+."
   },
   {
    "term": "pH",
-   "meaning": "A number that tells how acid a liquid is. A lower number means more acid.",
-   "example": "The sea's surface has fallen by about 0.1 on the pH scale since factories began.",
-   "art": "A simple labelled picture for the word 'pH': The sea's surface has fallen by about 0.1 on the pH scale since factories began."
+   "meaning": "The pH is a number that tells how acid a liquid is, and a lower number means more acid.",
+   "example": "The sea's surface has fallen by about 0.1 on the pH scale.",
+   "art": "A simple labelled picture for the word 'pH': The sea's surface has fallen by about 0.1 on the pH scale."
   },
   {
    "term": "Steady state",
@@ -407,7 +407,7 @@
    "examples": [
     "The Borra Caves, in the hills near Visakhapatnam in Andhra Pradesh, were hollowed out of limestone and are full of such stone shapes.",
     "The white crust inside a kettle in a hard-water town forms the same way. Heating drives carbon dioxide out of the water, and the chalky substance comes out as solid: Ca2+ + 2 HCO3− → CaCO3 + H2O + CO2.",
-    "A splash of vinegar or lemon juice in the kettle pushes the balance the other way, and the crust dissolves: CaCO3 + 2 CH3COOH → Ca(CH3COO)2 + H2O + CO2."
+    "A splash of vinegar or lemon juice in the kettle pushes the balance the other way, and the crust dissolves. The sum is CaCO3 + 2 CH3COOH → Ca(CH3COO)2 + H2O + CO2."
    ],
    "perspectives": [],
    "one_view": "The chemistry of limestone, water and carbon dioxide is measured and agreed. How fast a given cave formed is worked out case by case.",

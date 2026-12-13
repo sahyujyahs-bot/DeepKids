@@ -696,8 +696,8 @@
   {
    "term": "Reaction",
    "meaning": "A change in which atoms are rearranged to make new substances.",
-   "example": "Hydrogen burning in oxygen is a reaction: 2 H2 + O2 → 2 H2O.",
-   "art": "A simple drawing for the card 'Reaction': Hydrogen burning in oxygen is a reaction: 2 H2 + O2 → 2 H2O."
+   "example": "Milk turning to curd is a change that bacteria bring about. Hydrogen burning in oxygen is another: 2 H2 + O2 → 2 H2O.",
+   "art": "A simple drawing for the card 'Reaction': Milk turning to curd is a change that bacteria bring about. Hydrogen burning in oxygen is another: 2 H2 + O2 → 2 H2O."
   },
   {
    "term": "Particle",
@@ -768,8 +768,8 @@
   {
    "term": "Catalytic converter",
    "meaning": "A block in a vehicle's exhaust pipe, coated with catalyst metals, that turns poisonous gases into less harmful ones.",
-   "example": "Every new autorickshaw and car has a catalytic converter.",
-   "art": "A simple drawing for the card 'Catalytic converter': every new autorickshaw and car has a catalytic converter."
+   "example": "Most new petrol cars and many autorickshaws have a catalytic converter.",
+   "art": "A simple drawing for the card 'Catalytic converter': Most new petrol cars and many autorickshaws have a catalytic converter."
   },
   {
    "term": "Enzyme",
@@ -852,8 +852,8 @@
   {
    "term": "Photon",
    "meaning": "A tiny packet of light energy.",
-   "example": "A photon of blue light carries more energy than a photon of red light.",
-   "art": "A simple drawing for the card 'Photon': a photon of blue light carries more energy than a photon of red light."
+   "example": "One photon gives all its energy to the one molecule that absorbs it.",
+   "art": "A simple drawing for the card 'Photon': one photon gives all its energy to the one molecule that absorbs it."
   },
   {
    "term": "Photochemical reaction",
@@ -863,15 +863,15 @@
   },
   {
    "term": "Ultraviolet",
-   "meaning": "Light with more energy than blue light, which we cannot see.",
+   "meaning": "Light that carries more energy than blue light, and that we cannot see.",
    "example": "Ultraviolet light from the Sun makes your skin produce vitamin D.",
-   "art": "A simple drawing for the card 'Ultraviolet': ultraviolet light from the Sun makes your skin produce vitamin D."
+   "art": "A simple drawing for the card 'Ultraviolet': Ultraviolet light from the Sun makes your skin produce vitamin D."
   },
   {
    "term": "Photosynthesis",
    "meaning": "The reactions in which plants, algae and some bacteria use light to make sugar from carbon dioxide and water.",
-   "example": "A tulsi leaf in the sun does 6 CO2 + 6 H2O → C6H12O6 + 6 O2.",
-   "art": "A simple drawing for the card 'Photosynthesis': a tulsi leaf in the sun does 6 CO2 + 6 H2O → C6H12O6 + 6 O2."
+   "example": "A tulsi leaf photosynthesises in the sun: 6 CO2 + 6 H2O → C6H12O6 + 6 O2.",
+   "art": "A simple drawing for the card 'Photosynthesis': A tulsi leaf photosynthesises in the sun: 6 CO2 + 6 H2O → C6H12O6 + 6 O2."
   },
   {
    "term": "Chlorophyll",
