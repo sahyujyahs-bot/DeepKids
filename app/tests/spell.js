@@ -46,6 +46,8 @@ const { chromium } = require("playwright");
     if (typo[0] === right[0] && (r.typo.length === 0 || r.typo[0] !== r.right[0]))
       bad.push(`"${typo}" gave "${r.typo[0]}", "${right}" gives "${r.right[0]}"`);
   }
+  const aud = await p.evaluate(() => contentMatches("Audrino", 5).streams.length);
+  if (!aud) bad.push('"Audrino" does not find the Arduino projects');
   const same = await p.evaluate(
     () => JSON.stringify(searchWords("electricity magnets")) === JSON.stringify(["electricity", "magnet"]),
   );

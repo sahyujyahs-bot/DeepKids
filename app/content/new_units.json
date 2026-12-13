@@ -1,5 +1,5 @@
 {
-  "added": "3 Dec 2026",
+  "added": "13 Dec 2026",
   "ids": [
     "sci.air.air-around-us.L5",
     "sci.air.fresh-air-in-the-house.L5",
@@ -285,7 +285,8 @@
     "sci.weather.wind-and-air.L5",
     "sci.what-is-real.consciousness.L4",
     "sci.what-is-real.other-minds.L4",
-    "sci.what-is-real.perception-and-reality.L4"
+    "sci.what-is-real.perception-and-reality.L4",
+    "sci.electricity.microcontrollers.L5"
   ],
   "not_fable": [
     "sci.animal-behaviour.animal-communication.L5",
