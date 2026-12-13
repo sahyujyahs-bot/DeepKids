@@ -1273,7 +1273,7 @@ function fxDraw(open, cards) {
       head = `<span class="fxpe">${icon(st === "done" ? "check" : ki)}</span><span class="fxpt"><b>${esc(s.title)}</b><span class="fxmeta"><i class="fxtier" data-t="${TR[s.id]}">${FXTIER[TR[s.id]]}</i> ${meta(s)}</span></span>${icon("next")}`;
     return i === open
       ? `<li class="fxpart open ${st}" data-s="${i}" style="--kc:${kc}"><div class="fxpbar"><button class="fxph" data-fx="map" aria-expanded="true">${head}</button>${likeBtn("unit|" + u.id, u.title, "fxpheart", 'data-fx="like"')}<div class="fxbar"><i style="width:0"></i></div></div><div class="fxstack">${cards}</div></li>`
-      : `<li class="fxpart ${st}" data-s="${i}" style="--kc:${kc}"><button class="fxph" data-fx="sec" data-s="${i}" aria-expanded="false">${head}</button></li>`;
+      : `<li class="fxpart ${st}" data-s="${i}" style="--kc:${kc}"><button class="fxph" data-fx="sec" data-s="${i}" aria-expanded="false">${head}</button>${fxDoneRow(u, s)}</li>`;
   };
   const d =
     fxShow(`<div class="fxpage"><div class="fxclock" role="status">${fxClock(u)}</div><header class="fxhd">${likeBtn("unit|" + u.id, u.title, "fxlike", 'data-fx="like"')}<button class="fxround" data-fx="close" aria-label="Close this unit">${icon("close")}</button><div class="fxcover">${fxImg(u, "summary", u.summary.art, "fxhero")}</div>
