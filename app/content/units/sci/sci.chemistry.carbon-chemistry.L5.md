@@ -87,7 +87,7 @@ One small group makes a large difference, and the reason is water. Water is H-O-
 ### Carboxylic acids and -COOH · *defined*
 **Definition:** A carboxylic acid is a carbon compound with a -COOH group. The group is a carbon atom bonded to two oxygen atoms, one of which also holds a hydrogen atom.
 
-The carboxylic acids are carbon compounds that carry a -COOH group. The second family tastes sour, and you eat its members every day. In water this group can let go of its hydrogen as an ion, and that makes the molecule an acid: CH₃COOH + H₂O ⇌ CH₃COO⁻ + H₃O⁺. Here ethanoic acid gives a hydrogen ion to water, and the arrows both ways show that most molecules keep it. Ethanoic acid, also called acetic acid, is the acid of vinegar. Lactic acid is in curd. Citric acid is in lemons, and tartaric acid is in tamarind and grapes. The simplest member, methanoic acid, has one carbon atom. Its old name is formic acid, from the Latin word for ant, because ants make this acid. These are all weak acids. They are far milder than the acids in a laboratory bottle.
+The carboxylic acids are carbon compounds that carry a -COOH group. The second family tastes sour, and you eat its members every day. In water this group can give up its hydrogen as an ion (a proton), and that makes the molecule an acid: CH₃COOH + H₂O ⇌ CH₃COO⁻ + H₃O⁺. Here ethanoic acid gives a hydrogen ion to water, and the arrows both ways show that most molecules keep it. Ethanoic acid, also called acetic acid, is the acid of vinegar. Lactic acid is in curd. Citric acid is in lemons, and tartaric acid is in tamarind and grapes. The simplest member, methanoic acid, has one carbon atom. Its old name is formic acid, from the Latin word for ant, because ants make this acid. These are all weak acids. They are far milder than the acids in a laboratory bottle.
 - e.g. Red weaver ants spray methanoic acid when disturbed. In Bastar and in Odisha's Mayurbhanj, people make a sour chutney with these ants.
 - e.g. Fatty acids are carboxylic acids with long chains. Palmitic acid has 16 carbon atoms and is found in palm oil and in your own body fat.
 - e.g. Butanoic acid, with four carbon atoms, gives butter that has gone bad its smell.
@@ -651,7 +651,7 @@ Akka swung the sack onto her shoulder. 'Thirty years I have known which way a ch
 - A flavour chemist in a food company uses esters, which give many fruit smells. Each ester is made by joining an acid and an alcohol. For example, CH₃COOH + C₅H₁₁OH → CH₃COOC₅H₁₁ + H₂O gives the smell of banana.
 - A chemist in Pune plans a medicine backwards from the wanted molecule, step by step. She chooses the route with the fewest steps.
 - A village soap-maker starts from fats and oils, which are esters. Breaking them apart gives glycerol and the fatty acids that soap is made of. In the reaction, fat + 3 NaOH → glycerol + 3 soap, each soap molecule is a fatty acid with sodium on its end.
-- A food-label reader sees "acetic acid" on a pickle jar and knows it is the sour -COOH family, the same as in vinegar. In water it lets go of a hydrogen ion: CH₃COOH + H₂O ⇌ CH₃COO⁻ + H₃O⁺.
+- A food-label reader sees "acetic acid" on a pickle jar and knows it is the sour -COOH family, the same as in vinegar. In water it gives up a hydrogen ion (a proton) to water: CH₃COOH + H₂O ⇌ CH₃COO⁻ + H₃O⁺.
 - A student in Bengaluru builds a model kit for her class from dough and toothpicks, to show that a carbon atom is shaped like a stool.
 
 ## Spotted around us
