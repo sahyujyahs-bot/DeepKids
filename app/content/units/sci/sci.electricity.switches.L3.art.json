@@ -43,6 +43,14 @@
   "src": "media/img/sci.electricity.switches.L3/expl.9.webp",
   "drawn": true
  },
+ "flow.e1": {
+  "src": "media/img/sci.electricity.switches.L3/flow.e1.webp",
+  "drawn": true
+ },
+ "flow.e2": {
+  "src": "media/img/sci.electricity.switches.L3/flow.e2.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.electricity.switches.L3/summary.webp",
   "credit": "Oleg Alexandrov · Public domain · Wikimedia Commons"
