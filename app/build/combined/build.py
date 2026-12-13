@@ -343,7 +343,7 @@ data['stream'] = {k: json.load(open(os.path.join(APP, 'content', 'stream', k + '
 CHK = json.load(open(os.path.join(APP, 'content', 'stream', 'checkins.json')))
 for L in data['stream'].values():
     for B in L:
-        if B['id'] in CHK: B['days'], B['checks'] = CHK[B['id']]['days'], CHK[B['id']]['checks']
+        if B['id'] in CHK: B['days'], B['checks'], B['every'] = CHK[B['id']]['days'], CHK[B['id']]['checks'], CHK[B['id']].get('every', 1)
 assert all(any(B['id'] == k for L in data['stream'].values() for B in L) for k in CHK), 'checkins.json names a thing that does not exist'
 # Trivia packs (app/content/trivia.json): each pack's topics, and for each level up to 40 questions, taken in turn from
 # the pack's units so that no one unit fills a round

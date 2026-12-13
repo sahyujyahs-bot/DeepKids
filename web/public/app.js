@@ -13509,7 +13509,8 @@ function strmOngoing(date) {
         key = "make:" + B.id + "|" + date;
       return { B, day, t, key };
     })
-    .filter((x) => x.day <= x.B.days)
+    // some are weekly (a tree visited once a week): a check-in only on the days it is due
+    .filter((x) => x.day <= x.B.days && (x.day - 1) % x.B.every === 0)
     .map(({ B, day, t, key }) => ({
       title: `${B.name} · day ${day} of ${B.days}` + (t ? ": " + t[2] : ""),
       name: B.name,

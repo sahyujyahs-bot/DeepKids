@@ -418,5 +418,37 @@
         "Come at the same time. Draw the Moon and the same stars on the same page in a different colour. Has the Moon moved against the stars? Measure how many fists."
       ]
     ]
+  },
+  "adopttree": {
+    "days": 29,
+    "every": 7,
+    "checks": [
+      [
+        8,
+        15,
+        "Visit your tree at the same time of day. Start a new page: write the date and the weather, tick none, few or many for each line, and draw one thing that is different from last week."
+      ],
+      [
+        29,
+        20,
+        "Make your last visit of the month. Lay your pages side by side: what changed? Keep visiting once a month if you can, because trees change slowly."
+      ]
+    ]
+  },
+  "sunrise": {
+    "days": 29,
+    "every": 7,
+    "checks": [
+      [
+        8,
+        10,
+        "Come to the same spot at the same time, about 15 minutes before sunrise. Make a new mark where the glow is brightest, write the date, and measure with your fist from your landmark."
+      ],
+      [
+        29,
+        15,
+        "Take your last measurement. Then read your record: which way did the marks move along the skyline, and by how many fists? Write the sentence at the bottom of your page."
+      ]
+    ]
   }
 }
