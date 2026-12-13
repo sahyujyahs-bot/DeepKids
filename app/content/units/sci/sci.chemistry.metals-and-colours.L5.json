@@ -4,12 +4,12 @@
  "level": 5,
  "cards_mins": 20,
  "summary": {
-  "text": "A ruby is red and an emerald is green, yet the same metal, chromium, colours both, so how can one metal give two colours? Many strong colours come from single metal atoms and from whatever is packed around each one. In this lesson you make black ink from rusty nails and cold tea and grow a blue-green crust on copper, with no heating at all. You also meet the metals in your blood and in every leaf, and the metalworkers of Bidar, Aranmula and Swamimalai. Last comes a magnet the size of one molecule.",
+  "text": "A metal atom gets its colour from the neighbours packed around it. Chromium is red in a ruby and green in an emerald, and iron is orange as rust, black in ink and red in blood. Copper is blue with water, white without it, and a blue-green crust in damp air: 2 Cu + O2 + H2O + CO2 → Cu2(OH)2CO3. Metals also give out light in fireworks, fix dyes on cloth and, in a few molecules, act as tiny magnets. Indian metalworkers learned to use these changes by hand.",
   "art": "A red stone and a green stone side by side on a dark cloth. Between them, a small sketch of one atom ringed by six neighbours."
  },
  "intro": {
   "hook": "A ruby and an emerald are coloured by the same metal. One is red and the other is green. If the metal is the same, what is different?",
-  "text": "Copper wire is pink-brown, and the crust on an old copper vessel is blue-green. An iron nail is grey, rust is orange, and iron mixed with tea is black. So a metal does not have one colour that it carries everywhere. Today you will find out what a metal atom is and how a thing gets a colour. Then you will follow one idea through stones, blood, leaves, dyed cloth and old Indian metalwork. The colour depends on the metal and on what is holding the metal.",
+  "text": "You will make black ink from rusty nails and cold tea. You will grow a blue-green crust on a piece of copper in three days, with no heating at all. In each test you will watch a colour change and ask what the metal's neighbours did. Then you will follow the same idea into stones, blood, leaves, dyed cloth and old Indian metalwork.",
   "art": "A girl holding a red glass bead up to a window, with a green bead beside it on a saucer."
  },
  "outcomes": [
@@ -37,14 +37,14 @@
   },
   {
    "term": "Metal",
-   "meaning": "An element that is shiny when clean, can be beaten into sheets or drawn into wires, and carries heat and electricity well.",
-   "example": "Copper and iron are metals, and most elements are metals.",
+   "meaning": "An element that is shiny when clean, can be beaten into sheets or drawn into wires, and carries heat and electricity well. Most elements are metals.",
+   "example": "Copper, iron, gold and zinc are metals.",
    "art": "A shiny sheet and a wire."
   },
   {
    "term": "Compound",
-   "meaning": "A new substance made when atoms of different elements join.",
-   "example": "Rust is a compound of iron, oxygen and water.",
+   "meaning": "A new substance made when atoms of different elements join, such as rust or table salt.",
+   "example": "Rust, made of iron, oxygen and water, is a compound.",
    "art": "Two kinds of dot joined in pairs."
   },
   {
@@ -86,37 +86,37 @@
   {
    "term": "Mordant",
    "meaning": "A metal compound that fixes a dye in cloth and changes its colour.",
-   "example": "Alum and iron water are two mordants.",
+   "example": "Cloth dyed with madder turns red with an alum mordant and purple-brown with an iron one.",
    "art": "A cloth soaked in a pale liquid before the dye bath."
   },
   {
    "term": "Alum",
    "meaning": "A compound of aluminium, sold in grocery shops as phitkari or padikaram.",
-   "example": "A dyer soaks cloth in alum water before the dye bath.",
+   "example": "Phitkari from a grocery shop, dissolved in water, is used to soak cloth before dyeing.",
    "art": "A clear lump of alum."
   },
   {
    "term": "Crystal",
    "meaning": "A solid whose atoms sit in a repeating pattern.",
-   "example": "A ruby is a crystal with a few chromium atoms in it.",
+   "example": "A grain of table salt is a crystal, and so is a ruby.",
    "art": "A gem with a pattern of dots inside."
   },
   {
    "term": "Corundum",
    "meaning": "A crystal of aluminium and oxygen that is colourless when pure.",
-   "example": "A ruby and a blue sapphire are both corundum.",
+   "example": "Ruby and blue sapphire are both corundum.",
    "art": "A clear crystal with dots."
   },
   {
    "term": "Beryl",
-   "meaning": "A crystal that is colourless when pure.",
+   "meaning": "A crystal of beryllium, aluminium, silicon and oxygen that is colourless when pure.",
    "example": "An emerald is beryl with chromium in it.",
    "art": "A clear six-sided crystal."
   },
   {
    "term": "Chromium",
    "meaning": "A hard metal whose atoms colour both ruby and emerald.",
-   "example": "In a ruby roughly one place in a hundred, or fewer, holds a chromium atom.",
+   "example": "A ruby holds one chromium atom in roughly a hundred places or fewer.",
    "art": "A few red dots among many clear dots."
   },
   {
@@ -146,7 +146,7 @@
   {
    "term": "Chlorophyll",
    "meaning": "The green substance in a leaf that catches sunlight, with magnesium at its middle.",
-   "example": "Chlorophyll helps a plant make sugar from sunlight.",
+   "example": "Chlorophyll helps a plant make sugar from sunlight: 6 CO2 + 6 H2O → C6H12O6 + 6 O2.",
    "art": "A flat ring with a magnesium dot at the centre."
   },
   {
@@ -176,13 +176,13 @@
   {
    "term": "Patina",
    "meaning": "A thin coloured crust that forms on a metal where it meets air, water or salt.",
-   "example": "A blue-green crust grows on a copper vessel left in a damp place.",
+   "example": "Copper turns blue-green when left damp: 2 Cu + O2 + H2O + CO2 → Cu2(OH)2CO3.",
    "art": "A copper pot with a green crust."
   },
   {
    "term": "Rust",
    "meaning": "The orange-brown, flaky compound of iron, oxygen and water.",
-   "example": "An iron gate left unpainted slowly turns to rust.",
+   "example": "An iron gate left unpainted slowly turns to rust: 4 Fe + 3 O2 + 6 H2O → 4 Fe(OH)3.",
    "art": "A gate with orange flakes."
   },
   {
@@ -206,7 +206,7 @@
   {
    "term": "Ore",
    "meaning": "A rock that holds a compound of a metal.",
-   "example": "Zinc is freed from its ore by distillation.",
+   "example": "Zinc is freed from its ore by heating with charcoal.",
    "art": "A rock with a bright vein."
   },
   {
@@ -242,14 +242,14 @@
  ],
  "explanations": [
   {
-   "concept": "Everything is made of atoms, and metals are one big family of them",
+   "concept": "Atoms, elements and metals",
    "status": "defined",
-   "definition": "An atom is the smallest piece of a substance such as iron or copper. Elements are the simplest substances. Metals are the elements that are shiny, can be beaten into sheets and carry electricity.",
-   "description": "Break a copper wire in half, and in half again. If you could go on, you would reach a piece that cannot be cut and still be copper. That piece is called an atom. Atoms are far too small to see. A dot of ink holds more atoms than there are people on Earth. A substance made of only one kind of atom is called an element. Copper is an element. So are iron, gold, oxygen and carbon. About 90 elements are found in nature, and most of them are metals. Metals are shiny when clean. They can be beaten into sheets and drawn into wires. They carry heat and electricity well. This lesson is about what metal atoms do to colour.",
+   "definition": "An atom is the smallest piece of an element such as iron or copper. Elements are the simplest substances. Metals are the elements that are shiny when clean, can be beaten into sheets and carry heat and electricity.",
+   "description": "Break a copper wire in half, and in half again. If you could keep going, you would reach a piece that cannot be cut and still be copper. That piece is an atom. Atoms are far too small to see. A dot of ink holds more atoms than there are people on Earth. A substance made of only one kind of atom is an element. Copper, iron, gold, oxygen and carbon are elements. About 90 elements are found in nature, and most of them are metals. A metal is shiny when clean. It can be beaten into sheets and drawn into wires, and it carries heat and electricity well. This lesson is about what metal atoms do to colour.",
    "examples": [
-    "A steel tumbler is mostly iron atoms. A copper water pot is copper atoms. A gold bangle is mostly gold atoms.",
-    "The oxygen you breathe and the carbon in charcoal are elements that are not metals.",
-    "Magnesium, calcium and sodium are metals too, though you rarely see them as shiny lumps."
+    "A steel tumbler is mostly iron atoms, a copper water pot is copper atoms, and a gold bangle is mostly gold atoms.",
+    "Magnesium, calcium and sodium are metals too, though you rarely see them as shiny lumps.",
+    "The oxygen you breathe and the carbon in charcoal are elements that are not metals."
    ],
    "perspectives": [],
    "one_view": "That matter is made of atoms and that metals are a family of elements is measured and agreed. What matter finally is, deep down, science cannot yet say.",
@@ -257,14 +257,14 @@
    "context": "This card gives the first words the lesson needs: atom, element and metal."
   },
   {
-   "concept": "When atoms of different kinds join, they make a compound that can look nothing like the metal",
+   "concept": "Compounds look different",
    "status": "defined",
-   "definition": "A compound is a substance in which atoms of two or more elements are joined together. A compound has its own colour and its own behaviour, different from those of the elements in it.",
-   "description": "Atoms of different elements can join. The new substance is called a compound. A compound is not a mixture you can pick apart with your fingers. It is a new substance, with a new look. An iron nail is grey and hard. Leave it out in the rain, and iron atoms join with oxygen from the air. The compound they make is rust, which is orange-brown and crumbly. Copper is pink-brown. Joined with other atoms it can be blue, green or black. Table salt is a compound of sodium, a soft silvery metal, and chlorine, a green gas. Salt is neither soft, silvery nor green. So a metal atom inside a compound does not show the colour of the metal.",
+   "definition": "A compound is a substance in which atoms of two or more elements are joined together. It has its own colour and behaviour, different from those of the elements in it.",
+   "description": "When atoms of different elements join, they make a compound. A compound is a new substance. An iron nail is grey and hard. Left in the rain, its iron atoms join with oxygen and water, and the compound they make is rust. Rust is orange-brown and crumbly. Written simply: 4 Fe + 3 O2 + 6 H2O → 4 Fe(OH)3. Table salt is another case: 2 Na + Cl2 → 2 NaCl. Sodium is a soft silvery metal and chlorine is a green gas, yet the salt they make is neither soft, silvery nor green. So a metal atom inside a compound does not show the colour of the metal. Copper is pink-brown, but its compounds can be blue, green or black.",
    "examples": [
     "The red soil of the Deccan and of Kerala's laterite hills gets its colour from compounds of iron and oxygen.",
-    "Limestone and chalk are compounds of the metal calcium, and they are white.",
-    "The green stone malachite is a compound of copper. For thousands of years people have heated it to get copper metal."
+    "The green stone malachite is a compound of copper. People have heated it for thousands of years to get copper. Heat splits it: Cu2(OH)2CO3 → 2 CuO + H2O + CO2. Charcoal then takes the oxygen from the black copper oxide: 2 CuO + C → 2 Cu + CO2.",
+    "Limestone and chalk are compounds of the metal calcium, and they are white."
    ],
    "perspectives": [],
    "one_view": "That compounds differ from their elements is measured and agreed. It was one of the first findings of chemistry.",
@@ -272,14 +272,14 @@
    "context": "This card says what a compound is, because every colour in this lesson comes from metal atoms inside compounds."
   },
   {
-   "concept": "A thing looks coloured because it takes some colours out of white light",
+   "concept": "Colour is light taken away",
    "status": "defined",
    "definition": "White light is a mix of all the colours of the rainbow. A coloured substance absorbs, which means takes in, some of those colours. The colours that are left reach your eye.",
-   "description": "Before asking about metals, ask what colour is. Sunlight looks white, and a rainbow shows that it holds every colour, from red to violet. When white light falls on a thing, the thing takes in some of those colours. Scientists say it absorbs them. The rest bounces off or passes through, and that is what your eye receives. A red hibiscus absorbs most of the green and blue light and sends back the red. A leaf absorbs red and blue and sends back green. A black umbrella absorbs nearly everything. White cloth absorbs almost nothing. So a coloured thing does not add colour to the light. It removes some colours, and you see what remains.",
+   "description": "A thing looks coloured because it takes some colours out of white light. Sunlight looks white, but a rainbow shows that it holds every colour, from red to violet. When light falls on a thing, the thing takes in some of those colours. Scientists say it absorbs them. The rest bounces off or passes through, and that is what your eye receives. A red hibiscus absorbs most of the green and blue light and sends back the red. A leaf absorbs red and blue and sends back green. A black umbrella absorbs nearly everything. So a coloured thing does not add colour to light. It removes some colours, and you see what remains. In symbols: white light + coloured thing → the colours that are left + absorbed light. The absorbed light turns into a little heat.",
    "examples": [
     "A red ruby in white light lets the red through. Under pure green light the same ruby looks nearly black.",
-    "A black shirt gets hotter in the sun than a white one, because the light it absorbs turns into heat.",
-    "Blue copper sulphate in water absorbs red and orange light. What passes through looks blue."
+    "Blue copper sulphate in water absorbs red and orange light. What passes through looks blue.",
+    "A black shirt gets hotter in the sun than a white one, because the light it absorbs turns into heat."
    ],
    "perspectives": [
     {
@@ -295,12 +295,12 @@
    "context": "This card explains what colour is, so that the lesson can ask what metals do to it."
   },
   {
-   "concept": "Many strong colours come from single metal atoms spread thinly inside something bigger",
+   "concept": "Single metal atoms give colour",
    "status": "defined",
    "definition": "In a ruby, in red blood and in a green leaf, the colour depends on single metal atoms. Each one sits apart from the others, held inside a much larger structure. Some colours have no metal in them at all.",
-   "description": "Now bring metals and colour together. A ruby is not a lump of metal. Neither is a drop of blood or a leaf. Yet each owes its colour to metal atoms. They are not clumped together. They sit one by one, spread thinly through a larger structure that holds each atom in its place. In a ruby, roughly one place in a hundred, or fewer, holds an atom of the metal chromium. Take the chromium away, and the stone is as clear as glass. Not every colour works like this. The yellow of turmeric, the red of beetroot and the blue of indigo have no metal in them. Their colour comes from large molecules built mostly of carbon.",
+   "description": "A ruby is not a lump of metal, and neither is a drop of blood or a leaf. Yet each owes its colour to metal atoms. The atoms are not clumped together. They sit one by one, spread thinly through a larger structure that holds each in place. In a ruby, roughly one place in a hundred, or fewer, holds an atom of the metal chromium. Take the chromium away, and the stone is as clear as glass. That is how we know the chromium gives the colour. Not every colour works like this. The yellow of turmeric, the red of beetroot and the blue of indigo have no metal in them. Their colour comes from large molecules built mostly of carbon.",
    "examples": [
-    "Clear, colourless corundum, the same crystal as ruby with no chromium, is used for the scratch-proof glass of some watches.",
+    "Clear corundum, the same crystal as ruby but with no chromium, is used for the scratch-proof glass of some watches.",
     "When the red cells are taken out of blood, the liquid left behind is pale yellow.",
     "Kumkum is traditionally made from turmeric and slaked lime. Its red comes from the turmeric molecule changing, with no metal atom at the centre."
    ],
@@ -310,12 +310,12 @@
    "context": "This card states where the metal atoms are in a coloured thing, and that some colours need no metal."
   },
   {
-   "concept": "The same metal gives different colours when its neighbours change",
+   "concept": "Neighbours change the colour",
    "status": "defined",
    "definition": "The atoms and molecules packed closely around a metal atom are its neighbours. Changing the neighbours changes which colours of light the metal atom absorbs.",
-   "description": "Here is the main idea of the lesson. A metal atom inside a compound always has other atoms packed around it. Call them its neighbours. The colour depends on the metal and on its neighbours together. Take copper. With water molecules around each copper atom, the compound is sky blue. With a mix of water and air around the copper, a blue-green crust forms. With chlorine atoms around it in strong salt water, it is green. The copper has not changed. Only the neighbours have. Iron does the same. Iron in vinegar water is pale orange. Add cold tea, and it turns black at once, because substances from the tea have taken the place of water around each iron atom.",
+   "description": "This is the main idea of the lesson. A metal atom inside a compound always has other atoms packed around it. Call them its neighbours. The colour depends on the metal and its neighbours together. Take copper. With water molecules around each copper atom, it is sky blue: [Cu(H2O)6]2+. With a mix of water and air around it, a blue-green crust forms. With chlorine atoms around it in strong salt water, it is green. The copper has not changed. Only the neighbours have. Iron does the same. Iron in vinegar water is pale orange. Add cold tea, and it turns black at once, because substances from the tea take the place of water around each iron atom.",
    "examples": [
-    "In your ink test, pale orange iron water and brown tea should make a black liquid darker than either.",
+    "In your ink test, pale orange iron water and brown tea make a black liquid darker than either.",
     "A copper vessel is pink-brown where it is polished and blue-green where a crust has grown.",
     "Chromium in a ruby looks red. Chromium in an emerald looks green."
    ],
@@ -333,10 +333,10 @@
    "context": "This card gives the central idea: colour belongs to the metal and its neighbours together."
   },
   {
-   "concept": "Copper sulphate is blue only while water is packed around the copper",
+   "concept": "Copper sulphate needs water",
    "status": "defined",
    "definition": "Blue copper sulphate crystals hold five water molecules for every copper atom. With the water driven off, the same compound is a white powder. Adding water brings the blue back.",
-   "description": "Copper sulphate is a compound of copper, sulphur and oxygen. Schools and farms use it, and its crystals are bright blue. The blue needs water. Inside each crystal, water molecules are locked in place around every copper atom. A molecule is a small group of atoms joined together, and a water molecule is two hydrogen atoms and one oxygen atom. In a laboratory, a chemist can heat the crystals gently. The water leaves as steam, and a white powder is left. One drop of water on the powder turns it blue again. So the blue was never in the copper alone. This is for reading only. Copper sulphate is poisonous and is not for home, and nothing in this lesson is heated.",
+   "description": "Copper sulphate is a compound of copper, sulphur and oxygen. Its crystals are bright blue, and the blue needs water. Inside each crystal, five water molecules are locked in place for every copper atom. A water molecule is two hydrogen atoms and one oxygen atom joined together. A chemist can heat the crystals gently: CuSO4·5H2O → CuSO4 + 5 H2O. The blue crystal gives off its water as steam and leaves a white powder. One drop of water on the powder turns it blue again: CuSO4 + 5 H2O → CuSO4·5H2O. So the blue was never in the copper alone. This is for reading only. Copper sulphate is poisonous and is not for home, and nothing in this lesson is heated.",
    "examples": [
     "Chemists use white copper sulphate as a test for water. If a liquid turns the powder blue, the liquid contains water.",
     "The five water molecules make up about 36 parts in every 100 of the blue crystal's weight.",
@@ -348,10 +348,10 @@
    "context": "This card shows the neighbour idea in its simplest case: with water it is blue, and without water it is white."
   },
   {
-   "concept": "Ruby and emerald hold the same chromium, held a little tighter in one than in the other",
+   "concept": "Why ruby is red and emerald green",
    "status": "defined",
    "definition": "A ruby is the crystal corundum with a little chromium in it. An emerald is the crystal beryl with a little chromium in it. The chromium has six oxygen neighbours in both stones. The two crystals hold the chromium with different strength.",
-   "description": "Now the gems. A ruby is a crystal called corundum, made of aluminium and oxygen. An emerald is a different crystal, called beryl. Both crystals are colourless when pure. In both, a few aluminium atoms are replaced by chromium atoms. Each chromium atom sits among six oxygen atoms. In ruby the crystal around the chromium acts on the chromium more strongly. That tighter hold makes the chromium absorb violet light and yellow-green light. Mostly red passes through, with a little blue. In emerald the crystal acts on the chromium more weakly. The looser hold shifts what is absorbed. Now violet and red light are taken in, and green passes through. One metal, two crystals, two colours.",
+   "description": "The same metal, chromium, colours both stones. A ruby is a crystal called corundum, made of aluminium and oxygen. An emerald is a different crystal, called beryl. Both are colourless when pure. In both, a few aluminium atoms are replaced by chromium atoms, and each chromium sits among six oxygen atoms. In ruby the crystal acts on the chromium more strongly. That tighter hold makes the chromium absorb violet and yellow-green light, so mostly red passes through, with a little blue. In emerald the crystal acts on the chromium more weakly. The looser hold shifts what is absorbed. Violet and red light are taken in, and green passes through. One metal, two crystals, two colours.",
    "examples": [
     "Corundum with iron and titanium in place of chromium is a blue sapphire.",
     "Some emeralds get part of their green from another metal, vanadium.",
@@ -371,14 +371,13 @@
    "context": "This card answers the opening question about the ruby and the emerald."
   },
   {
-   "concept": "A metal atom holds a fixed number of neighbours in a fixed shape, most often six",
+   "concept": "Six neighbours in a fixed shape",
    "status": "defined",
    "definition": "A metal atom in a compound holds a set number of neighbours, arranged around it in a definite shape. The most common number is six: four in a square around the metal, one above and one below.",
-   "description": "Six oxygens around a chromium atom is no accident. In the 1800s chemists had a puzzle. Two compounds of the metal cobalt had exactly the same atoms in the same numbers. One was green and the other purple. How could that be? In 1893 CE Alfred Werner, a young chemist in Zurich, proposed an answer. A metal atom holds a fixed number of neighbours in a fixed shape. Most often it holds six. Four sit in a square around the metal, one sits above and one below. In the cobalt compounds two of the six neighbours are chlorine atoms. They can sit side by side, or on opposite sides. That gives two arrangements, and two colours.",
+   "description": "Six oxygens around a chromium atom is no accident. In the 1800s chemists had a puzzle. Two compounds of the metal cobalt had exactly the same atoms in the same numbers, yet one was green and the other purple. In 1893 CE Alfred Werner, a young chemist in Zurich, proposed an answer. A metal atom holds a fixed number of neighbours in a fixed shape, most often six. Four sit in a square around the metal, one sits above and one below. In the cobalt compounds two of the six neighbours are chlorine atoms. They can sit side by side or on opposite sides. That gives two arrangements, and two colours. Werner received the Nobel Prize in Chemistry in 1913 for this work.",
    "examples": [
     "In the purple cobalt compound the two chlorine atoms sit side by side. In the green one they sit opposite each other.",
-    "The chromium in ruby and emerald, and the copper in blue copper sulphate, each have six neighbours in this shape.",
-    "Werner received the Nobel Prize in Chemistry in 1913 for this work."
+    "The chromium in ruby and emerald, and the copper in blue copper sulphate, each have six neighbours in this shape."
    ],
    "perspectives": [
     {
@@ -394,13 +393,13 @@
    "context": "This card gives the shape in which neighbours sit, which explains how one formula can have two colours."
   },
   {
-   "concept": "Why neighbours change the colour: they change how much energy the metal's electrons need to jump",
+   "concept": "Electron jumps and colour",
    "status": "idea",
    "definition": "Atoms hold electrons. In a metal atom some electrons can jump from a lower energy level to a higher one by absorbing light. The neighbours set the size of that jump, and so the colour of light absorbed.",
-   "description": "Why should neighbours matter? Chemists have a working picture. Every atom has tiny pieces called electrons on its outside. In metals such as chromium, iron and copper, some outer electrons can sit at a lower level or a higher level of energy. Energy here means the ability to make something move or change. Science has no final definition of what energy is. Think of a lower shelf and an upper shelf. To lift an electron to the upper shelf, the atom must absorb light of exactly the right energy. Blue and violet light carry more energy than red light. Strong neighbours push the two shelves further apart. Then higher-energy light is absorbed. Weak neighbours leave the shelves closer, and lower-energy light is absorbed. This picture is a model. It predicts most colours well, and it leaves things out.",
+   "description": "Why should neighbours matter? Chemists have a working picture. Every atom has tiny pieces called electrons on its outside. In metals such as chromium, iron and copper, some outer electrons can sit at a lower or a higher level of energy. Think of a lower shelf and an upper shelf. To lift an electron to the upper shelf, the atom must absorb light of exactly the right energy. For chromium: Cr3+ + light → Cr3+ with one electron lifted. Blue and violet light carry more energy than red light. Strong neighbours push the two shelves further apart, so higher-energy light is absorbed. Weak neighbours leave the shelves closer, so lower-energy light is absorbed. Energy is the ability to make something move or change. This picture is a model. It predicts most colours well, and it leaves things out.",
    "examples": [
     "The model correctly predicts that the tighter hold in ruby and the looser hold in emerald give different colours.",
-    "Swap the water around copper for ammonia, and the model predicts a deeper blue. That is what is seen in a laboratory.",
+    "Swap the water around copper for ammonia: [Cu(H2O)6]2+ + 4 NH3 → [Cu(NH3)4(H2O)2]2+ + 4 H2O. The model predicts a deeper blue, and that is what is seen in a laboratory.",
     "A zinc atom has no room on its upper shelf for a jump. Zinc compounds are mostly white, as the model predicts."
    ],
    "perspectives": [
@@ -417,10 +416,10 @@
    "context": "This card gives the reason behind the neighbour rule, and says plainly that it is a model."
   },
   {
-   "concept": "Some deep blues come from an electron hopping between two metal atoms",
+   "concept": "Electrons hopping between atoms",
    "status": "defined",
    "definition": "In some compounds two metal atoms sit close together, and light can move an electron from one to the other. This absorbs light very strongly and gives deep colours.",
-   "description": "The shelf picture does not cover every colour. In some compounds two metal atoms sit near each other with a single atom between them. Light can knock an electron across from one metal atom to the other. This hop absorbs light far more strongly than a jump inside one atom. The colours it gives are deep. Blue sapphire works this way. It is corundum with a little iron and a little titanium, and the electron hops from iron to titanium. The paint colour Prussian blue works this way too. It holds iron atoms of two kinds, and electrons hop between them. Neither kind of iron alone is blue.",
+   "description": "The shelf picture does not cover every colour. In some compounds two metal atoms sit near each other with a single atom between them. Light can knock an electron across from one metal atom to the other. This hop absorbs light far more strongly than a jump inside one atom, so the colours are deep. Blue sapphire works this way. It is corundum with a little iron and a little titanium. The electron hops from iron to titanium: Fe2+ + Ti4+ + light → Fe3+ + Ti3+. Prussian blue works this way too. It is made from two kinds of iron: 4 Fe3+ + 3 [Fe(CN)6]4− → Fe4[Fe(CN)6]3. Electrons hop between the two kinds. Neither kind of iron alone is blue.",
    "examples": [
     "Prussian blue was first made by accident in Berlin in about 1706 by the colour maker Johann Diesbach.",
     "In 1843 the botanist Anna Atkins used a Prussian-blue printing method to make the first book illustrated with photographs, of seaweeds.",
@@ -432,10 +431,10 @@
    "context": "This card adds a second way metals make colour, so that the first way is not taken for the whole account."
   },
   {
-   "concept": "Heated metal atoms give out light of their own colours, which is how fireworks are coloured",
+   "concept": "Metals that give out light",
    "status": "defined",
    "definition": "When atoms of a metal are heated strongly in a flame, their electrons jump up and fall back, giving out light. Each metal gives out its own colours. This is light given out, and not light absorbed.",
-   "description": "So far, metal atoms have taken colours out of light. They can also give light out. Watch from a safe distance on Deepavali night. The red, green and blue stars of the fireworks are coloured by metals. In the heat, electrons in the metal atoms jump to a higher level and fall back. As they fall, they give out light. Each metal gives its own colours. Strontium gives red. Barium gives green. Copper gives blue-green. Sodium, the metal in table salt, gives yellow. Chemists use this to find out which metal is in a powder. They call it a flame test, and it belongs in a laboratory. Nothing here is to be tried with a flame at home.",
+   "description": "So far, metal atoms have taken colours out of light. They can also give light out. On Deepavali night, watch from a safe distance. The red, green and blue stars of the fireworks are coloured by metals. In the heat, electrons in the metal atoms jump to a higher level and fall back. Sodium shows it: Na + heat → Na* → Na + yellow light, where Na* is an atom with a lifted electron. Each metal gives its own colours. Strontium gives red, barium gives green, copper gives blue-green, and sodium, the metal in table salt, gives yellow. Chemists use this to find out which metal is in a powder. They call it a flame test, and it belongs in a laboratory. Nothing here is to be tried with a flame at home.",
    "examples": [
     "If salty water boils over on a gas stove, the flame flashes yellow. That is sodium from the salt. A grown-up minds the stove, and children only watch.",
     "The firework makers of Sivakasi in Tamil Nadu mix compounds of strontium, barium and copper to get red, green and blue.",
@@ -455,12 +454,12 @@
    "context": "This card shows the opposite process to absorbing: metal atoms giving out coloured light when heated."
   },
   {
-   "concept": "The green of a leaf and the red of blood are built on the same ring, with a different metal in the middle",
+   "concept": "Leaf green and blood red",
    "status": "defined",
    "definition": "Chlorophyll, the green substance in leaves, and haem, the red part of haemoglobin in blood, are both built on a flat ring of atoms. Chlorophyll holds a magnesium atom at the centre. Haem holds an iron atom.",
-   "description": "Living bodies use the neighbour idea too. A leaf is green because of a substance called chlorophyll. Blood is red because of a substance called haemoglobin. Look at the coloured part of each, and you find the same plan. There is a flat ring, built mostly of carbon and nitrogen atoms. At the centre of the ring sits one metal atom, held by four nitrogen neighbours. In chlorophyll the metal is magnesium. In haem, the coloured part of haemoglobin, the metal is iron. The jobs are different. Chlorophyll catches sunlight, and the plant uses that energy to make sugar. Haemoglobin carries oxygen from your lungs to every part of you. The metal and the ring together do the work.",
+   "description": "Living bodies use the neighbour idea too. A leaf is green because of chlorophyll. Blood is red because of haemoglobin. Look at the coloured part of each, and you find the same plan. There is a flat ring, built mostly of carbon and nitrogen atoms. At the centre of the ring sits one metal atom, held by four nitrogen neighbours. In chlorophyll the metal is magnesium. In haem, the coloured part of haemoglobin, the metal is iron. The jobs are different. Chlorophyll catches sunlight, and the plant uses that energy to make sugar: 6 CO2 + 6 H2O + light → C6H12O6 + 6 O2. Haemoglobin carries oxygen from your lungs to every part of you. The metal and the ring together do the work.",
    "examples": [
-    "Leave cut spinach or curry leaves in lemon juice for some hours. Acid pulls the magnesium out of chlorophyll, and the green turns olive-brown.",
+    "Leave cut spinach or curry leaves in lemon juice for some hours. Acid pulls the magnesium out of the ring: chlorophyll(Mg) + 2 H+ → chlorophyll(2 H) + Mg2+. The green turns olive-brown.",
     "Vitamin B12 is built on a close cousin of the same ring, with the metal cobalt at the centre.",
     "A person with too little iron in their food makes too little haemoglobin and tires easily. Doctors call this anaemia."
    ],
@@ -478,10 +477,10 @@
    "context": "This card finds the same metal-in-a-ring plan in plants and in animals, including people."
   },
   {
-   "concept": "Some animals carry oxygen with copper, and their blood is blue",
+   "concept": "Blue blood and copper",
    "status": "defined",
    "definition": "Haemocyanin is a substance in the blood of octopuses, snails, crabs and spiders. It carries oxygen on pairs of copper atoms. It is blue when carrying oxygen and almost colourless without it.",
-   "description": "Iron is one choice. Some animals use copper. An octopus, a garden snail, a crab and a spider all carry oxygen with a substance called haemocyanin. It holds copper atoms in pairs. One oxygen molecule is held between the two copper atoms of a pair. With oxygen held, the blood is blue. When the oxygen is given up, the blood is almost colourless. Human blood changes too, in its own way. With oxygen, haemoglobin is bright red. Without oxygen it is dark red. It is never blue. Veins look blue only because of the way skin scatters light. So the colour of an animal's blood tells you which metal carries their oxygen.",
+   "description": "Iron is one choice. Some animals use copper. An octopus, a garden snail, a crab and a spider all carry oxygen with haemocyanin, which holds copper atoms in pairs. One oxygen molecule is held between the two copper atoms of a pair: haemocyanin + O2 ⇌ haemocyanin·O2. With oxygen held, the blood is blue. When the oxygen is given up, it is almost colourless. Human blood changes colour too: haemoglobin + O2 ⇌ haemoglobin·O2. With oxygen it is bright red, and without oxygen it is dark red. It is never blue. Veins look blue only because of the way skin scatters light. So the colour of an animal's blood tells you which metal carries her oxygen.",
    "examples": [
     "Horseshoe crabs on the coast of Odisha have blue blood. They are older as a group than the dinosaurs.",
     "Some sea worms carry oxygen with iron held in a different way, and their blood looks green.",
@@ -501,10 +500,10 @@
    "context": "This card compares iron blood with copper blood, and clears up the idea that human blood is ever blue."
   },
   {
-   "concept": "Iron and tea make black ink, because substances in tea become iron's new neighbours",
+   "concept": "Iron and tea make black ink",
    "status": "defined",
    "definition": "Tea contains substances called tannins. When tannins meet iron in water, they pack around each iron atom and form a blue-black compound. People have made ink this way for more than a thousand years.",
-   "description": "You can watch neighbours change in a cup. Soak rusty nails in vinegar for a few days. Iron goes into the liquid, which turns pale orange. Now brew strong tea in cold water. Tea holds substances called tannins. They give tea its dry, mouth-puckering taste. Add drops of the iron water to the cold tea. The mix should turn dark grey or black within seconds. The tannins have pushed water aside and packed around each iron atom. With these new neighbours, iron absorbs nearly all colours of light. Add lemon juice first, and the black should be weaker. The acid in lemon makes it harder for tannins to hold the iron. This is iron-tannin ink.",
+   "description": "You can watch neighbours change in a cup. Soak rusty nails in vinegar for a few days. The vinegar dissolves the rust: Fe2O3 + 6 H+ → 2 Fe3+ + 3 H2O. Iron goes into the liquid, which turns pale orange. Now brew strong tea in cold water. Tea holds tannins, which give it a dry, mouth-puckering taste. Add drops of the iron water to the cold tea. Within seconds the mix turns dark grey or black: Fe3+ + tannin → iron-tannin compound (black). The tannins push water aside and pack around each iron atom. With these new neighbours, iron absorbs nearly all colours of light. Add lemon juice first, and the black is weaker, because the acid makes it harder for tannins to hold the iron. This is iron-tannin ink.",
    "examples": [
     "Kalamkari artists of Srikalahasti and Machilipatnam make their black outline ink, kasimi, by leaving scrap iron and jaggery in water for weeks.",
     "Many old manuscripts in Europe and West Asia were written in ink made from iron and oak galls, which are rich in tannin.",
@@ -516,10 +515,10 @@
    "context": "This card explains the main home test of the lesson, which uses only cold tea, vinegar and rusty nails."
   },
   {
-   "concept": "A mordant is a metal that fixes a dye to cloth and changes its colour",
+   "concept": "Mordants fix dyes",
    "status": "defined",
    "definition": "A mordant is a metal compound that joins a dye to cloth. The metal atom holds the cloth on one side and the dye on the other. Because the dye becomes a neighbour of the metal, the colour changes too.",
-   "description": "Dyers use the same chemistry on cloth. Most plant dyes wash out of cotton. To fix them, dyers first soak the cloth in a metal compound, called a mordant. Two are common. Alum is a compound of aluminium, sold in grocery shops as phitkari or padikaram. Iron water is made from scrap iron. The metal atoms cling to the cloth. When the cloth goes into the dye bath, each metal atom also grips a dye molecule. Now the dye cannot wash away. And because the dye is a neighbour of a metal atom, its colour depends on the metal. The dye from kadukai nuts gives yellow with alum and grey to black with iron. One bath, two colours.",
+   "description": "Most plant dyes wash out of cotton. So dyers first soak the cloth in a metal compound, a mordant. Two are common. Alum is a compound of aluminium, sold in grocery shops as phitkari or padikaram. Iron water is made from scrap iron. The metal atoms cling to the cloth. In the dye bath each metal atom also grips a dye molecule: cloth + Al3+ + dye → cloth–Al–dye. The metal is a bridge between cloth and dye, so the dye cannot wash away. And because the dye is a neighbour of a metal atom, its colour depends on the metal. The dye from kadukai nuts gives yellow with alum and grey to black with iron. One bath, two colours.",
    "examples": [
     "The root of the madder plant, called manjistha, gives red on cloth treated with alum and purple-brown on cloth treated with iron.",
     "Block printers of Bagru in Rajasthan and Ajrakhpur in Kutch print the mordant on the cloth in patterns. Colour then appears only where the mordant is.",
@@ -539,14 +538,14 @@
    "context": "This card shows the neighbour idea at work in dyeing, which the story and the dye project use."
   },
   {
-   "concept": "Copper left in air and damp grows a blue-green crust",
+   "concept": "Copper's blue-green crust",
    "status": "defined",
    "definition": "A patina is a thin coloured layer that forms on a metal as its surface atoms join with oxygen, water and other substances from the air. On copper and bronze the patina is blue-green.",
-   "description": "A metal surface also finds new neighbours without anyone's help. Polish a copper vessel with tamarind, and it shines pink-brown. Leave it in a damp place for months, and a blue-green crust grows. At the surface, copper atoms have joined with oxygen, water and a gas from the air called carbon dioxide. Near the sea, salt joins in. The crust is a new compound, and it has its own colour. Such a layer is called a patina. Under the crust the copper is unchanged. Wipe a spot, and the pink-brown metal shows again. Vinegar and salt speed the change, so you can grow a crust in three days. Do not taste the crust, and wash your hands after touching it.",
+   "description": "A metal surface finds new neighbours without anyone's help. Polish a copper vessel with tamarind, and it shines pink-brown. Leave it in a damp place for months, and a blue-green crust grows: 2 Cu + O2 + H2O + CO2 → Cu2(OH)2CO3. Copper joins with oxygen, water and carbon dioxide from the air to make a new compound with its own colour. Near the sea, salt joins in. Such a layer is called a patina. Under the crust the copper is unchanged. Wipe a spot, and the pink-brown metal shows again. Vinegar and salt speed the change, so you can grow a crust in three days. Do not taste the crust, and wash your hands after touching it.",
    "examples": [
+    "Cooks have long cleaned copper and brass with tamarind or lemon. Acid dissolves the crust: Cu2(OH)2CO3 + 4 H+ → 2 Cu2+ + 3 H2O + CO2.",
     "The copper-covered roofs of some temples in Kerala and Karnataka turn from bright brown to dull green over the years.",
-    "Old bronze images take a green-brown patina. Bronze is mostly copper, so the same chemistry is at work.",
-    "Cooks have long cleaned copper and brass with tamarind or lemon and salt, because acid dissolves the crust."
+    "Old bronze images take a green-brown patina. Bronze is mostly copper, so the same chemistry is at work."
    ],
    "perspectives": [],
    "one_view": "Chemists agree that the crust is a compound of copper with substances from air and water. Should an old bronze be cleaned, or its patina left? Museum workers and temple caretakers decide differently.",
@@ -554,14 +553,13 @@
    "context": "This card explains the second home test, the crust grown on copper over three days."
   },
   {
-   "concept": "Iron rusts, yet the iron pillar in Delhi has stood in the open for about 1,600 years",
+   "concept": "Rust and the Delhi pillar",
    "status": "defined",
    "definition": "Rust is an orange-brown compound that forms when iron joins with oxygen and water. The Delhi iron pillar has rusted very little, because a thin, tight layer formed on its surface and protects the iron beneath.",
-   "description": "Iron also finds neighbours in air and water. The result is rust, an orange-brown compound of iron, oxygen and water. Rust is flaky. It falls away, and fresh iron beneath rusts in turn. So an iron gate left unpainted is slowly eaten. In Delhi stands an iron pillar about 7 metres tall. It was made around 400 CE, in the time of the Gupta kings. After about 1,600 years of sun and monsoon it has only a thin skin of rust. The ironworkers who forged it used iron that held a little of the element phosphorus. With phosphorus, a thin and tightly packed layer formed on the surface. That layer keeps air and water away from the iron below.",
+   "description": "Iron finds neighbours in air and water too. The result is rust, an orange-brown compound of iron, oxygen and water: 4 Fe + 3 O2 + 6 H2O → 4 Fe(OH)3. Rust is flaky. It falls away, and the fresh iron beneath rusts in turn. In Delhi stands an iron pillar about 7 metres tall and about 6 tonnes in weight, hammered together from many hot lumps of iron. It was made around 400 CE, in the time of the Gupta kings. After about 1,600 years of sun and monsoon it has only a thin skin of rust. The ironworkers used iron that held a little phosphorus. With phosphorus, a thin and tightly packed layer formed on the surface. That layer keeps air and water away from the iron below.",
    "examples": [
-    "The pillar weighs about 6 tonnes. It was built up by hammering together many hot lumps of iron.",
-    "The names of the ironworkers were not recorded. The pillar's own inscription praises a king.",
-    "Paint, oil and a coat of zinc all protect iron in the same way, by keeping air and water off the surface."
+    "Paint, oil and a coat of zinc all protect iron in the same way, by keeping air and water off the surface.",
+    "The names of the ironworkers were not recorded. The pillar's own inscription praises a king."
    ],
    "perspectives": [
     {
@@ -577,10 +575,10 @@
    "context": "This card shows a surface compound that protects, and credits the makers of the pillar."
   },
   {
-   "concept": "Mixing metals makes an alloy with a colour and shine of its own",
+   "concept": "Alloys: metals mixed",
    "status": "defined",
    "definition": "An alloy is a metal made by melting two or more elements together, most of them metals. An alloy can differ from its ingredients in colour, hardness and shine.",
-   "description": "Metals can be given new neighbours on purpose, by melting two together. The result is called an alloy. Copper is pink-brown and zinc is bluish-grey. Melt them together, and the alloy is brass, which is yellow like gold. Copper with a little tin is bronze, which is harder than either. Copper with a great deal of tin is silver-white and takes a polish like glass. In Aranmula in Kerala, a few families of the Vishwakarma community cast this last alloy and polish it by hand with great care. The result is the Aranmula kannadi, a mirror made of metal. At Swamimalai in Tamil Nadu, sthapati families cast bronze images by a method using wax and clay.",
+   "description": "Metals can be given new neighbours on purpose, by melting two together. The result is an alloy. Copper is pink-brown and zinc is bluish-grey. Melt them together, and the alloy is brass, which is yellow like gold. This is a mixing of atoms and not a reaction, so there is no new compound to write. Copper with a little tin is bronze, which is harder than either metal. Copper with a great deal of tin is silver-white and takes a polish like glass. A few families of the Vishwakarma community in Aranmula in Kerala cast this last alloy and polish it by hand. The result is the Aranmula kannadi, a metal mirror. At Swamimalai in Tamil Nadu, sthapati families cast bronze images using wax and clay.",
    "examples": [
     "An ordinary mirror reflects from a coating behind the glass. The Aranmula kannadi reflects from its front surface, so a fingertip touches its own image with no gap.",
     "The Swamimalai sthapatis shape each image in wax, coat it in clay, melt the wax out and pour bronze in. The clay is broken, so every image is made once only.",
@@ -600,10 +598,10 @@
    "context": "This card says what an alloy is and credits two South Indian communities who make them."
   },
   {
-   "concept": "Zinc boils away when its ore is heated, and the smelters of Zawar learned to catch it",
+   "concept": "Catching zinc at Zawar",
    "status": "defined",
    "definition": "Zinc turns to vapour at about 907 degrees Celsius, which is below the heat needed to free it from its ore. At Zawar in Rajasthan, smelters collected the vapour and cooled it to liquid zinc on a large scale by about the 1100s CE.",
-   "description": "Brass needs zinc, and zinc is hard to make. Most metals are freed from their ores by strong heating with charcoal, and the metal collects as a liquid. An ore is a rock that holds a compound of a metal. Zinc behaves differently. At the heat needed to free it, zinc has already boiled. It leaves as a vapour and burns away in the air. At Zawar, near Udaipur in Rajasthan, smelters found an answer. They packed the ore into small clay pots, each with a clay tube. They set the pots upside down in a furnace. The zinc vapour passed down the tube into a cool chamber below and turned to liquid metal. Collecting a vapour this way is called distillation.",
+   "description": "Brass needs zinc, which is hard to make. An ore is a rock that holds a compound of a metal. Most metals are freed from their ore by heating with charcoal. Zinc ore is first heated in air to make zinc oxide: 2 ZnS + 3 O2 → 2 ZnO + 2 SO2. Then charcoal takes the oxygen: ZnO + C → Zn + CO. But at that heat zinc is already a vapour. It escapes and burns away in air: 2 Zn + O2 → 2 ZnO. At Zawar, near Udaipur in Rajasthan, smelters found an answer. They packed ore into small clay pots with clay tubes and set them upside down in a furnace. The zinc vapour passed down the tube into a cool chamber below and turned to liquid metal. Collecting a vapour this way is distillation.",
    "examples": [
     "Heaps of used clay pots at Zawar show that zinc was made there in very large amounts, over several hundred years.",
     "In Europe, zinc was first made on a large scale in the 1740s CE at Bristol in England, by a method close to that of Zawar.",
@@ -623,10 +621,10 @@
    "context": "This card credits the zinc smelters of Zawar and explains why their method was needed."
   },
   {
-   "concept": "Bidri workers grow a deep black on their metal so that silver shines against it",
+   "concept": "Bidri ware's black",
    "status": "defined",
    "definition": "Bidri ware is made of an alloy of zinc with a little copper, inlaid with silver. A paste containing soil from the old fort of Bidar turns the alloy matt black and leaves the silver bright.",
-   "description": "Some makers grow a patina on purpose. In Bidar in Karnataka, artisans cast vases, boxes and plates from an alloy that is mostly zinc, with a little copper. They cut fine patterns into the grey surface and hammer silver wire into the cuts. Then comes the step that makes Bidri ware. They rub the piece with a paste of salts and soil taken from the old walls of Bidar fort. In a short while the alloy turns a deep, soft black. The silver does not change. Only the alloy has taken new neighbours from the paste. The black layer is thin, and it lasts for centuries. The craft has been practised in Bidar for about 600 years.",
+   "description": "Some makers grow a patina on purpose. In Bidar in Karnataka, artisans cast vases, boxes and plates from an alloy that is mostly zinc, with a little copper. They cut fine patterns into the grey surface and hammer silver wire into the cuts. Then comes the step that makes Bidri ware. They rub the piece with a paste of salts and soil taken from the old walls of Bidar fort. In a short while the alloy turns a deep, soft black. The silver does not change. Only the alloy takes new neighbours from the paste: alloy surface + paste → thin black layer rich in copper compounds. The black layer is thin and lasts for centuries. The craft has been practised in Bidar for about 600 years.",
    "examples": [
     "A finished Bidri vase shows silver flowers and vines on a black as dark as a moonless night.",
     "Makers say that soil from old, sheltered parts of the fort works, and that other soil does not give the same black.",
@@ -646,14 +644,13 @@
    "context": "This card shows a patina made deliberately, and credits the artisans of Bidar."
   },
   {
-   "concept": "The electrons that give a metal atom its colour can also make it a tiny magnet",
+   "concept": "Electrons as tiny magnets",
    "status": "defined",
    "definition": "Magnetism is the pull that a magnet has. Each electron behaves as a very small magnet. In most substances electrons are paired, and their pulls cancel. In many compounds of iron, manganese, chromium and cobalt, some electrons are unpaired. Then each metal atom is a tiny magnet.",
-   "description": "Metal atoms in compounds have one more surprise. Each electron behaves as a very small magnet. In most atoms the electrons sit in pairs, pointing opposite ways. Their pulls cancel. In metals such as iron, manganese and chromium, some of the outer electrons are single. These are the same electrons that jump between levels and give colour. Their pulls do not cancel. So each such metal atom, sitting in a compound, is a tiny magnet. In an ordinary lump of a compound these tiny magnets point in all directions, and you notice nothing. In a bar magnet, vast numbers of iron atoms point the same way. A magnet you can hold needs that agreement.",
+   "description": "Metal atoms in compounds have one more surprise. Each electron behaves as a very small magnet. In most atoms the electrons sit in pairs, pointing opposite ways, and their pulls cancel. In iron, manganese and chromium, some of the outer electrons are single. These are the same electrons that jump between levels and give colour. Their pulls do not cancel, so each such metal atom in a compound is a tiny magnet. In an ordinary lump of a compound these tiny magnets point in all directions, and you notice nothing. In a bar magnet, vast numbers of iron atoms point the same way. A magnet you can hold needs that agreement. Neighbours matter here too. Iron with one set of neighbours has four single electrons, and with another set it has none.",
    "examples": [
     "A fridge magnet holds more atoms than anyone could count, and their tiny magnets point one way.",
-    "A strong magnet pulls very slightly on some coloured compounds of iron and manganese.",
-    "Neighbours matter here too. Iron with one set of neighbours has four single electrons, and with another set it has none."
+    "A strong magnet pulls very slightly on some coloured compounds of iron and manganese."
    ],
    "perspectives": [],
    "one_view": "That the magnetic pull of these compounds comes from unpaired electrons is measured and agreed. Why an electron is a magnet at all is described by physics and not explained in simpler terms.",
@@ -661,12 +658,11 @@
    "context": "This card links colour to magnetism, and prepares for the molecule-sized magnet."
   },
   {
-   "concept": "One molecule can behave as a magnet, so far only when it is extremely cold",
+   "concept": "A magnet the size of a molecule",
    "status": "defined",
    "definition": "A single-molecule magnet is one molecule that keeps its own magnetic direction. The first was shown in 1993. A molecule reported in 2018 keeps it up to about 80 kelvin, which is about 193 degrees below zero Celsius.",
-   "description": "Could one molecule be a whole magnet? In 1993 a team in Florence in Italy showed that it can. Roberta Sessoli, Dante Gatteschi and their colleagues studied a molecule with twelve atoms of the metal manganese at its heart. The Polish chemist Tadeusz Lis had first made it in 1980. Cooled enough, each single molecule kept its magnetic direction, north one way and south the other. A computer disk stores each bit of data in a patch of metal holding very many atoms. One molecule is far smaller. The difficulty is the cold. That first molecule works only below about 269 degrees below zero Celsius. In 2018 a molecule built around one atom of the metal dysprosium worked up to nearly 193 degrees below zero.",
+   "description": "Could one molecule be a whole magnet? In 1993 a team in Florence in Italy showed that it can. Roberta Sessoli, Dante Gatteschi and their colleagues studied a molecule with twelve atoms of the metal manganese at its heart. The Polish chemist Tadeusz Lis had first made it in 1980. Cooled enough, each molecule kept its magnetic direction, north one way and south the other. A computer disk stores each bit in a patch of metal holding very many atoms. One molecule is far smaller. The difficulty is the cold. That first molecule works only below about 4 kelvin, which is about 269 degrees below zero Celsius. In 2018 a molecule built around one atom of the metal dysprosium worked up to about 80 kelvin, nearly 193 degrees below zero. Kelvin counts temperature from the coldest possible point.",
    "examples": [
-    "Scientists count very low temperatures in kelvin, starting from the coldest possible. 4 kelvin is about 269 degrees below zero Celsius.",
     "Liquid nitrogen, used in hospitals and laboratories, boils at 77 kelvin. The 2018 molecule works just above that.",
     "A home freezer is close to 255 kelvin, far too hot for any molecule magnet known so far."
    ],
@@ -684,12 +680,12 @@
    "context": "This card presents the molecule-sized magnet and the real argument about its use."
   },
   {
-   "concept": "Nobody can yet design a new colour on paper and be sure of it",
+   "concept": "Colours nobody can yet design",
    "status": "debated",
    "definition": "Chemists can usually explain a colour once they have seen it. They cannot yet reliably predict the exact colour of a new compound before making it. New pigments are still found by making and testing.",
-   "description": "With all this knowledge, can a chemist design any colour and then make it? Not yet. A pigment is a coloured powder used in paint. Chemists can usually explain a pigment's colour after seeing it. Predicting the exact colour of a compound that has never been made is much harder. Small changes in the neighbours shift the colour, and the sums are heavy even for large computers. So new pigments are still found at the bench. In 2009 Andrew Smith, a student in Mas Subramanian's laboratory at Oregon State University, took a sample from the furnace. The team was looking for materials for electronics. The sample was a brilliant blue. It is now sold as a pigment called YInMn blue.",
+   "description": "Can a chemist design any colour and then make it? Not yet. A pigment is a coloured powder used in paint. Chemists can usually explain a pigment's colour after seeing it. Predicting the exact colour of a compound that has never been made is much harder. Small changes in the neighbours shift the colour, and the sums are heavy even for large computers. So new pigments are still found at the bench. In 2009 Andrew Smith, a student in Mas Subramanian's laboratory at Oregon State University, took a sample from the furnace. The team was looking for materials for electronics. The sample was a brilliant blue, now sold as YInMn blue. It was made by heating oxides: Y2O3 + (1−x) In2O3 + x Mn2O3 → 2 YIn(1−x)Mn(x)O3. The colour comes from the manganese and its neighbours.",
    "examples": [
-    "YInMn blue is named after its three metals: yttrium, indium and manganese. Its colour comes from the manganese and its neighbours.",
+    "YInMn blue is named after its three metals: yttrium, indium and manganese.",
     "Mas Subramanian grew up in Chennai and studied at the University of Madras and IIT Madras.",
     "Several older bright pigments were given up because they contained poisonous lead, arsenic or mercury."
    ],
@@ -948,7 +944,7 @@
      "say": "Iron needs a few days to go into the vinegar. We start it now and use it on day 3.",
      "kid": "Put the nails in a jar of vinegar. Put the tea dust in cold water.",
      "adult": false,
-     "parent": "The vinegar turns pale orange as iron goes into it. Rusty nails work fastest, and two days is usually enough. If the liquid is still clear, wait one more day. Nothing is heated."
+     "parent": "The vinegar turns pale orange as iron goes into it. Rusty nails work fastest, and two days is usually enough. If the liquid is still clear, wait one more day. Nothing is heated. The vinegar dissolves the rust: Fe2O3 + 6 H+ → 2 Fe3+ + 3 H2O. In words, rust and acid make iron ions and water."
     },
     {
      "id": "s1",
@@ -987,7 +983,7 @@
      "mins": 7,
      "context": "This is the moment the colour appears. Watch the surface as the drops go in.",
      "do": "1. Add five drops of iron water to cup two and stir twice. 2. Add five drops to cup three and stir twice. 3. Add five drops to cup four and stir twice. 4. Add nothing to cup one.",
-     "say": "The darkness usually arrives in a second or two. The iron is being joined by the tannins around it.",
+     "say": "The darkness usually arrives in a second or two. Fe3+ + tannin → iron-tannin compound (black). In words, the tannins join the iron and take the place of water around it.",
      "kid": "Add the iron water and watch cup two go dark.",
      "check": {
       "t": "mcq",
@@ -1171,7 +1167,7 @@
      "mins": 20,
      "context": "Day 3 is the comparison. Your two drawings side by side are the result.",
      "do": "1. Draw each piece again beside your first drawing, in colour. 2. With an adult, wipe one small spot of crust on the piece in dish one with a damp tissue. 3. Look at what shows. 4. Order the three pieces by how much they changed. 5. Write your answer to the question in one sentence.",
-     "say": "The crust is a blue green powder. Where you wiped it, the pink brown metal shows underneath. Throw the tissue away and wash your hands.",
+     "say": "The crust is a blue green powder: 2 Cu + O2 + H2O + CO2 → Cu2(OH)2CO3. In words, copper joins oxygen, water and carbon dioxide to make the crust. Where you wiped it, the pink brown metal shows underneath. Throw the tissue away and wash your hands.",
      "kid": "Show on paper that the vinegar and salt dish changed most, and say why.",
      "ask": [
       {
@@ -2586,9 +2582,9 @@
  "applications": [
   "Dyers in Andhra Pradesh and Gujarat choose alum or iron to get three colours from one dye pot. That is the oldest working use of this chemistry.",
   "Gem laboratories measure which colours a stone absorbs, to tell a natural stone from one grown in a factory.",
-  "Doctors measure the colour of blood through a fingertip clip, because haemoglobin with oxygen and without it absorb light differently.",
+  "Doctors measure the colour of blood through a fingertip clip, because haemoglobin with oxygen and without it absorb light differently. Written simply, haemoglobin + O2 ⇌ haemoglobin·O2: the two forms have different colours.",
   "Paint makers test new pigments in trays of real samples, because a strong colour that fades in sunlight is no use on a wall.",
-  "Families of metalworkers keep old crafts alive at Aranmula, Bidar, Swamimalai and Zawar. Their alloys and patinas give colour and shine without paint."
+  "Families of metalworkers keep old crafts alive at Aranmula, Bidar, Swamimalai and Zawar. Their alloys and patinas give colour and shine without paint. At Zawar the zinc was caught as a vapour: ZnO + C → Zn + CO."
  ],
  "spotted": [
   {
@@ -2733,6 +2729,38 @@
    "mins": 4,
    "youtube": "_ZSLrXtg1-o",
    "why": "Copper meeting air and water makes a green crust, the same change as the three dish study."
+  },
+  {
+   "title": "Colour of transition metal ions | the d-block elements",
+   "channel": "Khan Academy India - English",
+   "youtube": "DsN6rSmpGOY",
+   "mins": 6,
+   "why": "Explains why compounds of metals such as copper and iron are coloured, through the electron jump you meet in this lesson.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Werner's theory of coordination compounds",
+   "channel": "Khan Academy India - English",
+   "youtube": "igyKR_NwD78",
+   "mins": 9,
+   "why": "Shows how Alfred Werner explained that a metal holds a fixed number of neighbours in a fixed shape.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Rusting of iron",
+   "channel": "Khan Academy India - English",
+   "youtube": "5Dq9GEQUNhU",
+   "mins": 6,
+   "why": "Shows iron meeting air and water and turning to orange-brown rust.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Alloying",
+   "channel": "Khan Academy India - English",
+   "youtube": "dQiSXC40Xnk",
+   "mins": 4,
+   "why": "Shows how melting metals together makes an alloy such as brass or bronze.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
   }
  ],
  "links": [

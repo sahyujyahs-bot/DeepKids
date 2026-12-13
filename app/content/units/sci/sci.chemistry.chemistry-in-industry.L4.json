@@ -3,12 +3,12 @@
  "title": "Fertilisers, medicines, fuels and paints: how chemistry makes them, and why the amount matters",
  "level": 4,
  "summary": {
-  "text": "A tablet that cures a grown-up can harm a small child. Why does the amount matter so much? In this lesson you will find a fuel, a medicine, a paint and a plant food at home, test three paints, and compare one dose in two bodies.",
+  "text": "Fertilisers, medicines, fuels and paints are all made by chemical reactions from a few raw materials. A factory takes air, rock, crude oil or plants and changes them into things people use. In each one the amount matters, whether it is a dose of medicine, a spoon of fertiliser or the air a flame gets. Every product also comes with by-products, which the maker must handle with care.",
   "art": "A white sack of urea fertiliser standing in a paddy field, with a dotted arrow drawn from the open sky down into the sack."
  },
  "intro": {
   "hook": "A farmer's urea, a paracetamol tablet, the gas in a cylinder and the paint on a wall look nothing alike. Where does each of them come from?",
-  "text": "None of the four is dug up or picked ready to use. People make each one by chemical reactions, starting from air, rock, crude oil or a plant. In this lesson you find a fuel, a medicine, a paint and a plant food in your own home. You mix three paints and test which one stays on. You line up things made from crude oil, from cooking gas to candle wax. You also test why the same dose is weak in a big body and strong in a small one.",
+  "text": "You will look around your home for a fuel, a medicine, a paint and a plant food. You will mix three paints from the same colour powder and rub them to see which keeps its colour. You will line up things made from crude oil, from cooking gas to candle wax. Then you will give the same drops of colour to a small glass and a big pot, to see why a child's dose is smaller.",
   "art": "Four things side by side on a kitchen counter: a small sack of white urea grains, a strip of tablets, an LPG cylinder and an open tin of blue paint with a brush."
  },
  "outcomes": [
@@ -25,20 +25,20 @@
  "terms": [
   {
    "term": "Raw material",
-   "meaning": "A substance taken from nature that a factory starts with.",
-   "example": "Air, water, rock, crude oil and plants are raw materials.",
+   "meaning": "A substance taken from nature that a factory starts with, such as air, water, rock, crude oil or a plant.",
+   "example": "Nitrogen gas from the air is the raw material for urea.",
    "art": "Five small pictures in a row: a cloud, a water drop, a lump of rock, a barrel of dark oil and a green plant."
   },
   {
    "term": "Product",
    "meaning": "The useful substance that a factory sets out to make.",
-   "example": "Urea is the product of a urea factory.",
+   "example": "A urea factory sets out to make urea.",
    "art": "A factory building with an arrow leading out to a neat stack of filled sacks."
   },
   {
    "term": "By-product",
    "meaning": "Another substance that is made at the same time as the product. Some by-products are useful, and some are waste.",
-   "example": "Making hydrogen from natural gas also makes carbon dioxide, as a by-product.",
+   "example": "Making hydrogen from natural gas also makes carbon dioxide: CH4 + 2 H2O → CO2 + 4 H2.",
    "art": "A factory with one large arrow leading to sacks and a smaller side arrow leading to a cloud of gas."
   },
   {
@@ -61,7 +61,7 @@
   },
   {
    "term": "Urea",
-   "meaning": "A white solid that is rich in nitrogen. It is the most used nitrogen fertiliser in India. Your own body also makes urea, and it leaves in your urine.",
+   "meaning": "A white solid that is rich in nitrogen, with the formula CO(NH2)2. It is the most used nitrogen fertiliser in India. Your own body also makes urea, and it leaves in your urine.",
    "example": "A 45 kilogram bag of urea holds about 21 kilograms of nitrogen.",
    "art": "A handful of small white round grains on an open palm."
   },
@@ -80,7 +80,7 @@
   {
    "term": "Hydrocarbon",
    "meaning": "A substance whose molecules are made only of hydrogen atoms and carbon atoms.",
-   "example": "Each molecule of propane, in LPG, has 3 carbon atoms and 8 hydrogen atoms.",
+   "example": "Propane, in LPG, is C3H8: 3 carbon atoms and 8 hydrogen atoms.",
    "art": "A short chain of three large black balls with eight small white balls attached around them."
   },
   {
@@ -122,10 +122,10 @@
  ],
  "explanations": [
   {
-   "concept": "Where fertilisers, medicines, fuels and paints come from",
+   "concept": "Where the four products come from",
    "status": "defined",
-   "definition": "The chemical industry takes a few raw materials from nature. It changes them, by chemical reactions, into substances that people use.",
-   "description": "A chemical reaction changes substances into new substances. The atoms stay the same, and they join up in a new way. A chemical factory does this in very large amounts. It starts with raw materials. There are only a few kinds: air, water, rocks and salts, crude oil and natural gas, and living beings such as plants and moulds. The substance the factory sets out to make is its product. Most reactions also make other substances, called by-products. A factory needs energy too, and most of that energy still comes from burning fuel. Four families of products are in this lesson. Fertilisers feed crops. Medicines treat illness. Fuels give energy. Paints colour and protect surfaces. Each one reaches your home after many steps. The paracetamol in a tablet is made in a few reactions from a substance called phenol. Phenol itself is made from crude oil.",
+   "definition": "The chemical industry takes a few raw materials from nature and changes them, by chemical reactions, into substances that people use.",
+   "description": "A chemical factory changes a few raw materials into things people use. The raw materials are air, water, rocks and salts, crude oil and natural gas, and living beings such as plants and moulds. The thing the factory sets out to make is its product. Most reactions also make by-products. In a reaction the atoms stay the same and join up in a new way. Factories do this in very large amounts, and most of their energy still comes from burning fuel. This lesson follows four families of products. Fertilisers feed crops, medicines treat illness, fuels give energy, and paints colour and protect surfaces. Here is one reaction behind a fertiliser: N2 + 3 H2 → 2 NH3. Nitrogen from the air joins hydrogen to make ammonia, and ammonia becomes urea. Paracetamol is also made in steps, from phenol, and phenol comes from crude oil.",
    "examples": [
     "The nitrogen in urea comes from the air.",
     "The white pigment in wall paint is made from a black beach sand.",
@@ -135,25 +135,25 @@
    "art": "A chart with five raw materials on the left, a factory in the middle, and a fertiliser sack, a tablet strip, a gas cylinder and a paint tin on the right."
   },
   {
-   "concept": "Fertilisers: putting back what the harvest takes away",
+   "concept": "Fertilisers put nutrients back",
    "status": "defined",
    "definition": "A fertiliser is a substance added to soil to supply nutrients that plants need. The three main nutrients are nitrogen, phosphorus and potassium.",
-   "description": "A plant makes sugar from air, water and sunlight. To build leaves, roots and seeds, she also needs nutrients from the soil. She needs nitrogen most of all, and then phosphorus and potassium. Their chemical symbols are N, P and K. When a crop is harvested, the nutrients inside the crop leave the field. A field that is harvested year after year grows poorer, unless something puts the nutrients back. Dung, compost and bean crops put some back. Fertilisers from factories put back more, and quickly. Urea supplies nitrogen. In every 100 kilograms of urea there are 46 kilograms of nitrogen. Phosphorus fertiliser is made from phosphate rock, which is mined at Jhamarkotra in Rajasthan. Potassium fertiliser is called potash. It is mined from the salts of ancient seas that dried up. India buys nearly all its potash from other countries. A fertiliser bag often carries three numbers, such as 19:19:19. They show how rich the fertiliser is in N, P and K, in that order.",
+   "description": "A fertiliser is a substance added to soil to give plants the nutrients they need. A plant makes sugar from air, water and sunlight. To build leaves, roots and seeds she also needs nutrients from the soil, most of all nitrogen, then phosphorus and potassium. Their symbols are N, P and K. When a crop is harvested, its nutrients leave the field, so a field harvested year after year grows poorer. Dung, compost and bean crops put some back. Factory fertilisers put back more, and quickly. Urea gives nitrogen: 100 kilograms of urea hold 46 kilograms of nitrogen. In the soil, water and a soil enzyme break urea down: CO(NH2)2 + H2O → 2 NH3 + CO2. The ammonia then changes into forms that roots can take up. Phosphorus fertiliser is made from phosphate rock, mined at Jhamarkotra in Rajasthan. Potassium fertiliser is potash, mined from the salts of ancient seas that dried up. India buys nearly all its potash from other countries. Three numbers on a bag, such as 19:19:19, show the N, P and K it holds, in that order.",
    "examples": [
     "A 45 kilogram bag of urea holds about 21 kilograms of nitrogen.",
     "A bag marked 0:0:60 holds potash, with no nitrogen and no phosphorus.",
-    "Since 2015, urea sold to farmers in India is coated with neem oil. The coating slows the release of nitrogen in the soil."
+    "Since 2015, urea sold to farmers in India is coated with neem oil, which slows the release of nitrogen in the soil."
    ],
    "perspectives": [],
    "art": "A paddy field with a cart carrying sacks of harvested grain away, and a farmer adding white grains back to the soil."
   },
   {
-   "concept": "Nitrogen: from the air to the field",
+   "concept": "Nitrogen from the air to the field",
    "status": "defined",
    "definition": "Air is about four fifths nitrogen gas, but plants cannot use nitrogen in that form. Factories join it with hydrogen to make ammonia, and ammonia is made into urea.",
-   "description": "Nitrogen is all around every plant. In every 100 litres of air, about 78 litres are nitrogen gas. But the two atoms in a nitrogen molecule hold each other very tightly. A plant has no way to pull them apart. Some bacteria can pull them apart, such as those who live in the root swellings of beans. Lightning can pull them apart too. In 1909 the German chemist Fritz Haber found a way to do it in a laboratory. He squeezed nitrogen and hydrogen together at a very high temperature, over a metal catalyst. A catalyst is a helper that speeds up a reaction and is not used up. The two gases joined to make ammonia. By 1913 the engineer Carl Bosch had built a factory that did this in huge amounts. Today the hydrogen comes mostly from natural gas and steam. The ammonia is then joined with carbon dioxide to make urea. Scientists estimate that food grown with this nitrogen feeds about half the people on Earth. Making it uses a great deal of fuel.",
+   "description": "Air is about four fifths nitrogen gas, yet a plant cannot use it. The two atoms in a nitrogen molecule hold each other very tightly. Some bacteria can pull them apart, such as those in the root swellings of beans. Lightning can too: N2 + O2 → 2 NO. That is nitrogen and oxygen joining to make nitrogen monoxide, which rain carries to the soil in other forms. In 1909 the German chemist Fritz Haber found a way to do it in a laboratory. He squeezed nitrogen and hydrogen together at high pressure and high temperature, over a metal catalyst. A catalyst is a helper that speeds up a reaction and is not used up. The gases joined to make ammonia: N2 + 3 H2 ⇌ 2 NH3. The double arrow means the reaction runs both ways, so the factory keeps taking the ammonia out. By 1913 the engineer Carl Bosch had built a factory that did this in huge amounts. Today the hydrogen comes mostly from natural gas and steam: CH4 + 2 H2O → CO2 + 4 H2. Then ammonia and carbon dioxide are joined to make urea: 2 NH3 + CO2 → CO(NH2)2 + H2O. Food grown with this nitrogen feeds about half the people on Earth. Making it uses a great deal of fuel.",
    "examples": [
-    "The protein in a grain of wheat holds nitrogen that may have been in the air one year earlier.",
+    "The protein in a grain of wheat holds nitrogen that may have been in the air a year earlier.",
     "Beans, peas and groundnuts get nitrogen from bacteria in their root swellings.",
     "A flash of lightning joins a little nitrogen with oxygen, and rain carries it to the soil."
    ],
@@ -161,10 +161,10 @@
    "art": "An arrow path from a blue sky, through a factory with a tall steel vessel, to a sack of white grains, to a field of wheat."
   },
   {
-   "concept": "Fuels: energy stored in substances",
+   "concept": "Fuels from crude oil",
    "status": "defined",
    "definition": "A fuel is a substance that gives out heat when it burns. Most fuels used today come from crude oil, natural gas and coal.",
-   "description": "Crude oil formed from tiny living beings of the sea who died many millions of years ago. Mud buried them. Heat and pressure slowly changed their remains into oil and gas. Crude oil is a mixture of hydrocarbons. A hydrocarbon molecule is a chain of carbon atoms with hydrogen atoms attached. Some chains are short and some are long. A refinery separates them by boiling. It heats the crude oil, and the vapours rise up a tall tower. Short chains boil at low temperatures, and they are collected near the top. Long chains are collected lower down. The shortest chains have 3 or 4 carbon atoms. They make LPG, the cooking gas. Petrol has chains of about 5 to 12 carbon atoms. Diesel has chains of about 12 to 20 carbon atoms, and candle wax has about 20 to 40. The thickest part is bitumen, the black tar that binds a road. The longer the chain, the thicker the substance is and the harder it is to boil. Refineries also supply the starting substances for plastics, paints and many medicines.",
+   "description": "A fuel is a substance that gives out heat when it burns. Crude oil formed from tiny living beings of the sea who died many millions of years ago. Mud buried them, and heat and pressure slowly changed their remains into oil and gas. Crude oil is a mixture of hydrocarbons. A hydrocarbon molecule is a chain of carbon atoms with hydrogen atoms attached. Propane, in LPG, is C3H8: 3 carbon atoms and 8 hydrogen atoms. A refinery separates the chains by boiling. It heats the crude oil, and the vapours rise up a tall tower. Short chains boil at low temperatures and are collected near the top. Long chains are collected lower down. The shortest chains, with 3 or 4 carbon atoms, make LPG, the cooking gas. Petrol has about 5 to 12 carbon atoms, diesel about 12 to 20, and candle wax about 20 to 40. The thickest part is bitumen, the black tar that binds a road. The longer the chain, the thicker the substance and the harder it is to boil. Refineries also supply the starting substances for plastics, paints and many medicines.",
    "examples": [
     "The refinery at Jamnagar in Gujarat is the largest in the world.",
     "LPG has no smell of its own. A strong-smelling substance is added so that people notice a leak.",
@@ -177,7 +177,7 @@
    "concept": "What burning a fuel makes",
    "status": "defined",
    "definition": "When a hydrocarbon fuel burns, it joins with oxygen from the air. The reaction makes carbon dioxide and water, and it gives out heat.",
-   "description": "Burning is a chemical reaction between a fuel and oxygen. The carbon atoms of the fuel join with oxygen and become carbon dioxide. The hydrogen atoms join with oxygen and become water vapour. No atom is lost. Burning 1 kilogram of LPG makes about 3 kilograms of carbon dioxide, because oxygen from the air has been added. A flame that gets too little air also makes soot and a poisonous gas called carbon monoxide. Carbon dioxide is not poisonous in small amounts. You breathe it out, and plants take it in. But carbon dioxide holds heat in the air. In 1856 the American scientist Eunice Foote filled glass tubes with different gases and stood them in the sun. The tube of carbon dioxide grew the hottest. She wrote that more of this gas in the air would make the Earth warmer. People now burn so much fuel that the Earth really is getting warmer. So chemists work on fuels that add less carbon dioxide. Biogas is made by microbes from dung and food waste. Ethanol is made from sugarcane, and in India it is mixed into petrol. Hydrogen burns to give only water.",
+   "description": "Burning is a reaction between a fuel and oxygen from the air, and it gives out heat. The carbon atoms of the fuel become carbon dioxide, and the hydrogen atoms become water vapour. For propane: C3H8 + 5 O2 → 3 CO2 + 4 H2O. One propane molecule and five oxygen molecules make three carbon dioxide molecules and four water molecules. No atom is lost. Burning 1 kilogram of LPG makes about 3 kilograms of carbon dioxide, because oxygen from the air has been added. A flame with too little air makes soot and a poisonous gas, carbon monoxide: 2 C3H8 + 7 O2 → 6 CO + 8 H2O. With more air the carbon monoxide burns on to carbon dioxide: 2 CO + O2 → 2 CO2. Carbon dioxide is not poisonous in small amounts. You breathe it out, and plants take it in. But it holds heat in the air. In 1856 the American scientist Eunice Foote stood glass tubes of different gases in the sun. The tube of carbon dioxide grew hottest. She wrote that more of this gas would make the Earth warmer. People now burn so much fuel that the Earth really is warming. So chemists work on fuels that add less carbon dioxide. Biogas, made by microbes from dung and food waste, is mostly methane: CH4 + 2 O2 → CO2 + 2 H2O. Ethanol from sugarcane is mixed into petrol in India: C2H5OH + 3 O2 → 2 CO2 + 3 H2O. Hydrogen burns to give only water: 2 H2 + O2 → 2 H2O.",
    "examples": [
     "A cold steel plate held above a candle flame mists over with water and turns black with soot.",
     "A yellow, smoky stove flame is getting too little air. A blue flame is burning cleanly.",
@@ -187,14 +187,14 @@
    "art": "A gas flame with a chain of carbon and hydrogen balls entering from below, oxygen pairs entering from the sides, and carbon dioxide and water molecules leaving at the top."
   },
   {
-   "concept": "Medicines: substances that change how a body works",
+   "concept": "Medicines and where they come from",
    "status": "defined",
    "definition": "A medicine is a substance that prevents an illness, treats it or eases its signs. It works by joining to particular molecules in the body or in a germ.",
-   "description": "Many medicines were first found in other living beings. Willow bark eases pain, and chemists made aspirin from the substance in the bark. The bark of the cinchona tree holds quinine, which treats malaria. In 1928 Alexander Fleming saw that bacteria died near a mould called Penicillium. That mould gave us penicillin. Later, a mouldy cantaloupe from a market in Peoria, in the United States, gave a mould that made far more penicillin. A woman known as Moldy Mary is credited with finding it, but who she was is debated. In 1972 Tu Youyou and her team in China drew a malaria medicine, artemisinin, out of the sweet wormwood plant. She had read in an old Chinese book that the plant should be soaked in cold water. So she stopped boiling the plant, and the medicine was no longer destroyed. In India, Asima Chatterjee studied the chemistry of medicinal plants for most of her working life. Once chemists know which molecule does the work, a factory can make that molecule. A factory can also change the molecule a little, to make it stronger or safer. Yellapragada Subbarow, born in Andhra Pradesh, led teams that made medicines for cancer and for filaria. A new medicine is tested for years, first in a laboratory and then on thousands of volunteers. Most new medicines fail these tests. India's factories make a large share of the world's low-cost medicines and vaccines.",
+   "description": "A medicine is a substance that prevents an illness, treats it or eases its signs. It works by joining to particular molecules in the body or in a germ. Many medicines were first found in other living beings. Willow bark eases pain, and chemists made aspirin from the substance in the bark. The bark of the cinchona tree holds quinine, which treats malaria. In 1928 Alexander Fleming saw bacteria die near a mould called Penicillium, and that mould gave us penicillin. Later, a mouldy cantaloupe from a market in Peoria, in the United States, gave a mould that made far more penicillin. A woman known as Moldy Mary is credited with finding it, but who she was is debated. In 1972 Tu Youyou and her team in China drew the malaria medicine artemisinin out of the sweet wormwood plant. An old Chinese book told her to soak the plant in cold water, so she stopped boiling the plant, and the medicine was no longer destroyed. In India, Asima Chatterjee studied the chemistry of medicinal plants for most of her working life. Once chemists know which molecule does the work, a factory can make it, or change it a little to be stronger or safer. Aspirin is made from salicylic acid: C7H6O3 + C4H6O3 → C9H8O4 + C2H4O2. Salicylic acid and acetic anhydride give aspirin and acetic acid. The last step of paracetamol is similar: C6H7NO + C4H6O3 → C8H9NO2 + C2H4O2. Yellapragada Subbarow, born in Andhra Pradesh, led teams that made medicines for cancer and for filaria. A new medicine is tested for years, first in a laboratory and then on thousands of volunteers. Most new medicines fail these tests. India's factories make a large share of the world's low-cost medicines and vaccines.",
    "examples": [
     "Quinine was once grown for India in cinchona plantations in the Nilgiri hills.",
     "A medicine for childhood blood cancer comes from the periwinkle plant, called nithyakalyani in Tamil.",
-    "Chalky antacid tablets are made from limestone, a rock."
+    "Chalky antacid tablets are made from limestone, a rock. In the stomach: CaCO3 + 2 HCl → CaCl2 + H2O + CO2. The tablet uses up stomach acid."
    ],
    "perspectives": [],
    "art": "A piece of tree bark, a dish of blue-green mould and a leafy wormwood plant on the left, with arrows to a strip of tablets on the right."
@@ -203,7 +203,7 @@
    "concept": "The dose: why the amount decides",
    "status": "defined",
    "definition": "The dose is the amount of a medicine taken at one time. Too small a dose does nothing, the right dose helps, and too large a dose harms.",
-   "description": "A medicine spreads through the blood and the water of the body. A bigger body has more blood and water, so the same amount is spread thinner. That is why a dose is often worked out from body mass. A label may give so many milligrams for each kilogram. A child's body is smaller than a grown-up's, so a child's dose is smaller. A child's liver and kidneys also handle some medicines differently. So only the label or a doctor decides a child's dose. The same rule of amount holds outside medicine. Your body needs salt, yet a few large spoonfuls eaten at once can make a person very ill. About 500 years ago a Swiss doctor called Paracelsus put the rule in one line. Everything is a poison, he wrote, and only the dose makes a thing not a poison. Fertiliser follows the rule too. A little feeds a plant. Too much draws water out of the roots, and the rest washes into ponds and rivers.",
+   "description": "The dose is the amount of a medicine taken at one time. Too small a dose does nothing, the right dose helps, and too large a dose harms. A medicine spreads through the blood and the water of the body. A bigger body has more blood and water, so the same amount is spread thinner. That is why a dose is often worked out from body mass, as so many milligrams for each kilogram. A child's body is smaller, so a child's dose is smaller. A child's liver and kidneys also handle some medicines differently, so only the label or a doctor decides a child's dose. The same rule holds outside medicine. Your body needs salt, yet a few large spoonfuls eaten at once can make a person very ill. About 500 years ago a Swiss doctor called Paracelsus wrote that everything is a poison. Only the dose, he said, makes a thing not a poison. Fertiliser follows the rule too. A little feeds a plant. Too much draws water out of the roots, and the rest washes into ponds and rivers.",
    "examples": [
     "A syrup for children and a tablet for grown-ups may hold the same medicine in different amounts.",
     "One spoon of plant food in a bucket of water feeds pot plants. One spoon in a cup of water can burn their roots.",
@@ -213,10 +213,10 @@
    "art": "Three glasses of water in a row with one drop, three drops and many drops of colour, labelled too little, right and too much."
   },
   {
-   "concept": "Paint: pigment, binder and solvent",
+   "concept": "Paint: pigment, binder, solvent",
    "status": "defined",
    "definition": "A paint is a mixture of three main parts. The pigment gives the colour. The binder holds the pigment and sticks it to the surface. The solvent makes the paint thin enough to spread.",
-   "description": "A pigment is a fine coloured powder that does not dissolve. The oldest pigments are coloured earths. Thousands of years ago, people painted the rock shelters of Bhimbetka in Madhya Pradesh with red ochre. Red ochre is a soft rock coloured by iron oxide, the same substance as rust. Today the most used pigment is a white one, titanium dioxide. It is made from a black sand that is mined on the beaches of Kerala and Tamil Nadu. A pigment alone is only dust, and it falls off when it dries. The binder is what makes a paint stay. In the caves of Ajanta, the painters mixed their pigments with glue. Lac is a resin made by tiny lac insects. It binds the colours on the wooden toys of Channapatna. In most wall paint today the binder is a kind of plastic made from crude oil. The solvent is the liquid that carries the pigment and the binder. In water-based paint the solvent is water. Some paints use other liquids, such as turpentine, which have a strong smell. A paint also protects. A coat of paint keeps air and water away from steel, so the steel does not rust.",
+   "description": "A paint is a mixture of three main parts. The pigment gives the colour. The binder holds the pigment and sticks it to the surface. The solvent makes the paint thin enough to spread, then evaporates. A pigment is a fine coloured powder that does not dissolve. The oldest pigments are coloured earths. Thousands of years ago, people painted the rock shelters of Bhimbetka in Madhya Pradesh with red ochre. Red ochre is a soft rock coloured by iron oxide, the same substance as rust. Today the most used pigment is white titanium dioxide, made from a black sand mined on the beaches of Kerala and Tamil Nadu. A pigment alone is only dust, and it falls off when dry. The binder makes a paint stay. In the caves of Ajanta, the painters mixed their pigments with glue. Lac, a resin made by tiny lac insects, binds the colours on the wooden toys of Channapatna. In most wall paint today the binder is a plastic made from crude oil. The solvent carries the pigment and the binder. In water-based paint it is water. Some paints use turpentine, which smells strongly. A paint also protects. A coat keeps air and water away from steel, and that stops the rusting reaction: 4 Fe + 3 O2 → 2 Fe2O3 in its simplest form. Iron and oxygen make iron oxide, and rust also holds some water.",
    "examples": [
     "A chalk line on a slate rubs off, because chalk has pigment and no binder.",
     "A wax crayon line stays, because the wax binds the pigment.",
@@ -229,7 +229,7 @@
    "concept": "How a paint hardens",
    "status": "defined",
    "definition": "A wet paint becomes a hard coat in one of three ways. Its solvent evaporates, or its binder reacts with a gas in the air, or it cools.",
-   "description": "Water-based wall paint holds its binder as tiny particles of plastic floating in water. As the water evaporates, the particles are pressed together and join into one thin sheet. The sheet traps the pigment. Once the sheet has formed, water no longer dissolves it. Oil paint hardens in another way. Its binder is an oil, such as linseed oil, that reacts with oxygen from the air. The oil molecules link to each other and form a tough solid. This is a chemical reaction, so oil paint goes on hardening after it feels dry. Lime wash is the white chuna on many older walls. It hardens by a reaction too. Lime takes in carbon dioxide from the air and turns into calcium carbonate, the substance of chalk and limestone. Lac hardens in the third way. It melts when it is warmed, and it sets hard again as it cools.",
+   "description": "A wet paint becomes a hard coat in one of three ways. Its solvent evaporates, or its binder reacts with a gas in the air, or it cools. Water-based wall paint holds its binder as tiny plastic particles floating in water. As the water evaporates, the particles are pressed together and join into one thin sheet that traps the pigment. Water no longer dissolves it. Oil paint hardens in another way. Its binder is an oil, such as linseed oil, that reacts with oxygen from the air. The oil molecules link to each other and form a tough solid. This is a chemical reaction, so oil paint goes on hardening after it feels dry. Lime wash, the white chuna on many older walls, hardens by a reaction too: Ca(OH)2 + CO2 → CaCO3 + H2O. Lime takes in carbon dioxide from the air and turns into calcium carbonate, the substance of chalk and limestone, and water leaves. Lac hardens in the third way. It melts when warmed and sets hard again as it cools.",
    "examples": [
     "A freshly painted room smells for days, as the last of the solvent leaves.",
     "Nail polish dries in minutes, because its solvent evaporates fast.",
@@ -242,7 +242,7 @@
    "concept": "By-products, waste and pollution",
    "status": "defined",
    "definition": "A by-product is a substance made along with the product. Pollution is a substance in the air, water or soil in an amount that harms living beings.",
-   "description": "No factory makes only what it wants. Atoms cannot vanish, so every atom that goes in must come out somewhere. A good factory finds a use for its by-products. A urea factory makes carbon dioxide when it makes hydrogen. It then uses that carbon dioxide to make the urea. Other by-products are harder to use. Smoke, waste water and unwanted solids can harm people, other animals and plants. Products can harm too, after they leave the factory. Nitrogen fertiliser that the crop does not take up washes into ponds. There it feeds algae. When the algae die, the microbes who rot them use up the oxygen in the water, and fish die. Lead compounds were once common in paint. Lead damages the growing brain of a child, and no safe amount is known. Since 2017, house paint sold in India may hold only a trace of lead. A factory can also fail. In December 1984 a poisonous gas leaked from a pesticide factory in Bhopal, and thousands of people died. Chemists today try to design reactions that use less energy, make less waste and need no dangerous substances. This work is called green chemistry. When people change a material, they weigh the good it does against the harm it may do to the air, water or soil. Factory nitrogen has raised harvests a great deal, but the extra that washes into a pond can harm the fish and plants in it.",
+   "description": "A by-product is a substance made along with the product. Pollution is a substance in the air, water or soil in an amount that harms living beings. No factory makes only what it wants. Atoms cannot vanish, so every atom that goes in comes out somewhere. A good factory finds a use for its by-products. Making hydrogen from natural gas gives carbon dioxide: CH4 + 2 H2O → CO2 + 4 H2. A urea factory then uses that carbon dioxide: 2 NH3 + CO2 → CO(NH2)2 + H2O. Other by-products are harder to use. Smoke, waste water and unwanted solids can harm people, other animals and plants. Products can harm too, after they leave the factory. Nitrogen fertiliser that the crop does not take up washes into ponds, where it feeds algae. When the algae die, the microbes who rot them use up the oxygen in the water, and fish die. Lead compounds were once common in paint. Lead damages the growing brain of a child, and no safe amount is known. Since 2017, house paint sold in India may hold only a trace of lead. A factory can also fail. In December 1984 a poisonous gas leaked from a pesticide factory in Bhopal, and thousands of people died. Chemists now try to design reactions that use less energy, make less waste and need no dangerous substances. This is called green chemistry. When people change a material, they weigh the good it does against the harm it may do to air, water or soil. Factory nitrogen has raised harvests a great deal, but the extra that washes into a pond can harm the fish and plants in it.",
    "examples": [
     "A sugar mill burns its crushed cane as fuel and sells its molasses to make ethanol.",
     "A pond below a heavily fertilised field turns green with algae.",
@@ -252,10 +252,10 @@
    "art": "A factory with three outlets drawn in different colours: a truck of sacks, a pipe of by-product going back into the factory, and a chimney with a filter on it."
   },
   {
-   "concept": "Could the world be fed without factory fertiliser?",
+   "concept": "Feeding the world without factory fertiliser",
    "status": "debated",
    "definition": "Scientists agree that factory nitrogen has greatly raised harvests. They disagree about how far farming could do without it.",
-   "description": "Before 1913, all the nitrogen in crops came from dung, compost, bean crops, lightning and a little mined salt. The world then held fewer than 2 billion people. Today it holds more than 8 billion. Factory fertiliser is one reason that so many can be fed. It also pollutes water, and making it burns a great deal of natural gas.",
+   "description": "Scientists agree that factory nitrogen has greatly raised harvests. They disagree about how far farming could do without it. Before 1913, all the nitrogen in crops came from dung, compost, bean crops, lightning and a little mined salt. The world then held fewer than 2 billion people. Today it holds more than 8 billion. Factory fertiliser is one reason so many can be fed. It also pollutes water, and making it burns a great deal of natural gas. The nitrogen that feeds the crop is the same nitrogen the Haber reaction takes from the air: N2 + 3 H2 ⇌ 2 NH3.",
    "examples": [
     "A paddy field that gets nitrogen fertiliser usually gives much more grain than a field that gets none.",
     "In 2016 Sikkim was declared India's first fully organic state, farming without factory fertiliser."
@@ -1650,7 +1650,7 @@
       "Cow's milk"
      ],
      "a": 2,
-     "why": "About four fifths of the air is nitrogen gas. A factory joins it with hydrogen to make ammonia, and then urea.",
+     "why": "About four fifths of the air is nitrogen gas. A factory joins it with hydrogen to make ammonia, and then urea. In symbols: N2 + 3 H2 → 2 NH3. Nitrogen from the air joins hydrogen to make ammonia.",
      "outcome": 0
     },
     {
@@ -1777,7 +1777,7 @@
      "t": "truefalse",
      "p": "Burning a hydrocarbon fuel makes carbon dioxide and water.",
      "a": true,
-     "why": "True. The carbon atoms join with oxygen to make carbon dioxide, and the hydrogen atoms join with oxygen to make water.",
+     "why": "True. The carbon atoms join with oxygen to make carbon dioxide, and the hydrogen atoms join with oxygen to make water. For methane, the gas in biogas: CH4 + 2 O2 → CO2 + 2 H2O.",
      "outcome": 2
     },
     {
@@ -1907,7 +1907,7 @@
       "Its water turns to stone"
      ],
      "a": 2,
-     "why": "Lime takes in carbon dioxide and becomes calcium carbonate, the substance of chalk and limestone. This is a chemical reaction.",
+     "why": "Lime takes in carbon dioxide and becomes calcium carbonate, the substance of chalk and limestone. This is a chemical reaction. In symbols: Ca(OH)2 + CO2 → CaCO3 + H2O.",
      "outcome": 5
     },
     {
@@ -1934,7 +1934,7 @@
      "t": "truefalse",
      "p": "Burning 1 kilogram of LPG makes less than 1 kilogram of carbon dioxide.",
      "a": false,
-     "why": "False. It makes about 3 kilograms. The extra mass is oxygen from the air, which joins with the carbon of the fuel.",
+     "why": "False. It makes about 3 kilograms. The extra mass is oxygen from the air, which joins with the carbon of the fuel. For propane: C3H8 + 5 O2 → 3 CO2 + 4 H2O. Each carbon atom of the fuel ends up in a carbon dioxide molecule.",
      "outcome": 2
     },
     {
@@ -2022,7 +2022,7 @@
      "p": "Why does a flame need plenty of air to burn cleanly? Say what it makes with too little air.",
      "lines": 3,
      "a": "Burning joins the fuel with oxygen from the air. With enough oxygen, a flame makes carbon dioxide and water. With too little, it also makes soot and a poisonous gas called carbon monoxide.",
-     "why": "A strong answer names oxygen, and names soot or carbon monoxide as what a starved flame makes.",
+     "why": "A strong answer names oxygen, and names soot or carbon monoxide as what a starved flame makes. With too little air: 2 C3H8 + 7 O2 → 6 CO + 8 H2O makes carbon monoxide instead of carbon dioxide.",
      "outcome": 2
     },
     {
@@ -2100,7 +2100,7 @@
       "Whether water is wet"
      ],
      "a": 0,
-     "why": "Hydrogen burns to give only water. But most hydrogen is made from natural gas, and that step gives off carbon dioxide.",
+     "why": "Hydrogen burns to give only water. But most hydrogen is made from natural gas, and that step gives off carbon dioxide. Hydrogen burns as 2 H2 + O2 → 2 H2O, and one way to make it is CH4 + 2 H2O → CO2 + 4 H2.",
      "outcome": 2
     },
     {
@@ -2454,13 +2454,69 @@
    "mins": 6,
    "why": "To see how nitrogen and hydrogen are joined into ammonia, and why this feeds about half the world.",
    "check": "Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it."
+  },
+  {
+   "title": "Fertilizers & manures in Crop Production & management | Middle School Science | Khan Academy",
+   "channel": "Khan Academy India - English",
+   "youtube": "ork_iH7qtnk",
+   "mins": 8,
+   "why": "You will see what fertilisers and manures give to crops, and how they differ.",
+   "check": "Khan Academy video found by search; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Nitrogen Cycle | Middle School Science | Khan Academy",
+   "channel": "Khan Academy India - English",
+   "youtube": "rDFVzVOkcPs",
+   "mins": 4,
+   "why": "You will see how nitrogen moves between the air, the soil, plants and animals.",
+   "check": "Khan Academy video found by search; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Petroleum | Middle School Science | Khan Academy",
+   "channel": "Khan Academy India - English",
+   "youtube": "HVXlQwtntcs",
+   "mins": 6,
+   "why": "You will see how crude oil forms and how it is separated into fuels.",
+   "check": "Khan Academy video found by search; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Distillation | Middle school chemistry | Khan Academy",
+   "channel": "Khan Academy India - English",
+   "youtube": "eeg6ykexyi8",
+   "mins": 3,
+   "why": "You will see how boiling and cooling separate a mixture, the idea behind the refinery tower.",
+   "check": "Khan Academy video found by search; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Introduction to Combustion | Middle School Science | Khan Academy",
+   "channel": "Khan Academy India - English",
+   "youtube": "8czI_1mTgeI",
+   "mins": 6,
+   "why": "You will see what burning needs and what it gives out.",
+   "check": "Khan Academy video found by search; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Types of Combustion Part 1 | Middle School Science | Khan Academy",
+   "channel": "Khan Academy India - English",
+   "youtube": "VUdZE5jlteA",
+   "mins": 6,
+   "why": "You will see the different kinds of burning.",
+   "check": "Khan Academy video found by search; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Rusting of iron | Middle school chemistry | Khan Academy",
+   "channel": "Khan Academy India - English",
+   "youtube": "5Dq9GEQUNhU",
+   "mins": 6,
+   "why": "You will see what iron needs to rust.",
+   "check": "Khan Academy video found by search; YouTube's own page confirms the title and channel. The description was not read."
   }
  ],
  "applications": [
   "Farmers get a soil test before they buy fertiliser. The test shows which nutrient the field lacks, so that only that nutrient is added.",
-  "Urea sold in India is coated with neem oil. The coating slows the release of nitrogen, so more of it reaches the crop.",
+  "Urea sold in India is coated with neem oil. The coating slows the release of nitrogen, so more of it reaches the crop. In the soil urea breaks down: CO(NH2)2 + H2O → 2 NH3 + CO2, and the coating makes this happen more slowly.",
   "A medicine label gives the dose by age or by body mass. A syrup comes with a measuring cap so that the dose is exact.",
-  "Petrol in India has ethanol mixed into it. The ethanol is made from sugarcane and grain, so a little less crude oil is burned.",
+  "Petrol in India has ethanol mixed into it. The ethanol is made from sugarcane and grain, so a little less crude oil is burned. Ethanol burns as C2H5OH + 3 O2 → 2 CO2 + 3 H2O.",
   "House paint sold in India since 2017 may hold only a trace of lead. Older paint that is flaking is removed with care for this reason.",
   "Ships, bridges and bicycles are painted to keep air and water away from the steel. Then the steel does not rust."
  ],

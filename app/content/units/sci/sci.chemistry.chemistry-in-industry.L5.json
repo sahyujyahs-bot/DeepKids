@@ -3,12 +3,12 @@
  "title": "Chemistry that feeds and builds the world: ammonia from air, oil into materials, designed medicines, explosives, and chemistry that wastes less",
  "level": 5,
  "summary": {
-  "text": "One reaction, found in 1909, now grows food for about half the people on Earth, and the same reaction made the explosives of two world wars. How can one piece of chemistry do both? In this lesson you follow ammonia from the air to the field and beyond. You see how crude oil is cut into the building blocks of almost everything, and how medicines are designed to fit a target. You also count what a factory makes besides its product. And you meet the chemists who are redesigning reactions so that less is wasted and less can go wrong.",
+  "text": "One reaction, N₂ + 3 H₂ ⇌ 2 NH₃, found in 1909, now helps grow food for about half the people on Earth. The same ammonia also made the explosives of two world wars. Crude oil is cut into the building blocks of plastics, fibres and medicines. Every factory also makes waste and risk besides its product, and Bhopal showed what that can cost. Green chemists now design reactions so that less is wasted and less can go wrong.",
   "art": "A sack of urea and a stalk of ripe paddy on one side, an old artillery shell on the other, and one small ammonia molecule drawn between them."
  },
  "intro": {
   "hook": "Take one deep breath. Almost four-fifths of what you breathed in was nitrogen. Your body needs nitrogen for every muscle and every strand of DNA. So why can you not use any of the nitrogen in that breath?",
-  "text": "The nitrogen in air is locked. Its atoms hold each other in pairs so tightly that your body cannot pull them apart. The lesson on fertilisers, medicines, fuels and paints told how factories learned to unlock nitrogen, and why the amount of any substance matters. This lesson goes inside the factory. It asks what changes when a reaction is made a million times bigger. Where do the raw materials come from? What else comes out? And who decides what the product is used for? It includes hard stories, told plainly, because industry has done great good and real harm, and chemists are learning from both.",
+  "text": "You start inside an ammonia plant and see why a reaction changes when it is a million times bigger. Then you follow nitrogen from the air to a field of paddy, and to an explosive. You watch crude oil crack into small molecules, and you see how a medicine is designed to fit a target. In the experiment you use counters to compare two ways of making hydrogen, and you count what each leaves behind. The lesson ends with stories of harm, and with the questions chemists ask now.",
   "art": "A child breathing in, with pairs of blue nitrogen atoms going in and coming straight out again, unchanged."
  },
  "outcomes": [
@@ -23,10 +23,10 @@
  ],
  "explanations": [
   {
-   "concept": "A factory is a reaction made a million times bigger, and size changes the problem",
+   "concept": "Why a factory is different",
    "status": "defined",
    "definition": "Industrial chemistry is the making of substances in very large amounts. A process is the whole chain of steps, from raw materials to product, that a factory runs.",
-   "description": "A chemist in a laboratory makes a few grams in a glass flask. A factory makes the same substance by the thousand tonnes. The reaction is the same, and almost everything around it changes. A small flask loses its heat quickly through its walls. A tank the size of a house holds its heat inside, and a reaction that gives out heat can run away. A spill of a few drops becomes a spill of a lorry-load. A little waste in each batch becomes a hill of waste each year. So industrial chemists ask extra questions. Where will tonnes of each raw material come from? Where will the heat go? What else comes out, and where will that go?",
+   "description": "A chemist in a laboratory makes a few grams in a glass flask. A factory makes the same substance by the thousand tonnes. The reaction is the same, but almost everything around it changes. Take ammonia: N₂ + 3 H₂ ⇌ 2 NH₃ + heat. One nitrogen molecule and three hydrogen molecules make two ammonia molecules, and heat comes out too. A small flask loses that heat quickly through its walls. A tank the size of a house keeps it, and a reaction that gives out heat can run away. A spill of a few drops becomes a lorry-load. A little waste in each batch becomes a hill of waste each year. So industrial chemists ask extra questions. Where will tonnes of raw material come from? Where will the heat go? What else comes out, and where will that go?",
    "examples": [
     "One modern ammonia plant makes between 1,000 and 3,000 tonnes of ammonia every day.",
     "Sambar for four people cooks evenly in a small pot. Sambar for a wedding of two thousand needs different vessels, more stirring and a cook who watches the bottom of the pot."
@@ -37,10 +37,10 @@
    "context": "This card explains why making a substance in a factory is a different problem from making it in a laboratory."
   },
   {
-   "concept": "Nitrogen is all around us and locked: two atoms held by one of the strongest bonds known",
+   "concept": "Nitrogen is locked",
    "status": "defined",
    "definition": "Nitrogen gas is made of molecules of two nitrogen atoms joined by a triple bond. To fix nitrogen is to break that bond and join the atoms to other elements, so that living things can use them.",
-   "description": "The first great problem that industry solved was nitrogen. Every protein and every DNA molecule needs nitrogen atoms. Air is about 78 parts in 100 nitrogen. But in the air each nitrogen atom is joined to a partner by three bonds at once. This triple bond is one of the strongest in chemistry. Plants cannot break it. Animals cannot break it. For most of the Earth's history only two things could. Lightning does it with heat. Certain bacteria do it with an enzyme, at the temperature of ordinary soil. Some of these bacteria live in the root lumps of dal, groundnut and other bean-family plants. Everything else alive depended on what they supplied.",
+   "description": "Nitrogen is the most plentiful gas in the air, about 78 parts in 100. Every protein and every DNA molecule needs it. But in the air, two nitrogen atoms hold each other with three bonds at once, written N≡N. This triple bond is one of the strongest in chemistry. Plants cannot break it, and neither can animals. For most of the Earth's history only two things could. Lightning does it with heat: N₂ + O₂ → 2 NO. Certain bacteria can too, with an enzyme, at the temperature of ordinary soil: N₂ + 8 H⁺ + 8 e⁻ → 2 NH₃ + H₂. Some live in the root lumps of dal, groundnut and other bean-family plants. Everything else alive depended on what they supplied.",
    "examples": [
     "Farmers in India have long grown pulses in turn with rice or millets, or ploughed in green plants such as dhaincha, to bring nitrogen back to the soil.",
     "The bacteria's enzyme has iron and molybdenum atoms at the centre. Chemists still do not fully understand how the enzyme does at soil temperature what a factory does at 450 degrees Celsius."
@@ -51,10 +51,10 @@
    "context": "This card explains why the most plentiful gas in the air was out of reach for crops."
   },
   {
-   "concept": "Before 1913 the world's farms ran on bird droppings and desert salt, and both were running out",
+   "concept": "Before 1913: guano and desert salt",
    "status": "defined",
    "definition": "Before factory nitrogen, extra nitrogen for crops came from natural stores. One was guano, the built-up droppings of sea birds. Another was Chile saltpetre, a nitrate salt mined in the Atacama desert.",
-   "description": "As cities grew in the 1800s, farms needed more nitrogen than bacteria and manure could give. Ships carried guano from islands off Peru, where sea birds had left it for thousands of years. Within about forty years the best of it was gone. Then came nitrate salt, mined in the desert of northern Chile. In 1898 the English chemist William Crookes gave a famous warning. The nitrate would run out within decades, he said, and wheat-eating countries would go hungry. The only way out was for chemists to learn to fix nitrogen from the air. He called it one of the great discoveries waiting to be made.",
+   "description": "As cities grew in the 1800s, farms needed more nitrogen than bacteria and manure could give. Ships carried guano from islands off Peru, the droppings that sea birds had left for thousands of years. Within about forty years the best of it was gone. Then came Chile saltpetre, sodium nitrate (NaNO₃), mined in the desert of northern Chile. Plants take up nitrogen as the nitrate ion, NO₃⁻, so this salt worked as a fertiliser. In 1898 the English chemist William Crookes gave a famous warning. The nitrate would run out within decades, he said, and wheat-eating countries would go hungry. The only way out was for chemists to fix nitrogen from the air. He called it one of the great discoveries waiting to be made.",
    "examples": [
     "Peru, Bolivia and Chile fought a war from 1879 to 1884 that was partly over the nitrate desert.",
     "India exported another nitrogen salt, saltpetre from the soil of Bihar, which a later card describes."
@@ -65,10 +65,10 @@
    "context": "This card describes the nitrogen shortage that chemists were asked to solve."
   },
   {
-   "concept": "The Haber-Bosch process joins nitrogen and hydrogen into ammonia, and building the plant was as hard as finding the reaction",
+   "concept": "The Haber-Bosch process",
    "status": "defined",
    "definition": "The Haber-Bosch process makes ammonia from nitrogen and hydrogen. It works at about 400 to 500 degrees Celsius and 150 to 250 times the pressure of the air, over an iron catalyst.",
-   "description": "In 1909 Fritz Haber and his assistant Robert Le Rossignol, in Germany, made ammonia drip from a table-top machine. The equation is N₂ + 3H₂ → 2NH₃. The lesson on reactions that go both ways explains why it needs high pressure and a careful temperature. Then came the engineering. At the company BASF, Alwin Mittasch's team ran thousands of tests to find a cheap catalyst, and settled on iron with small additions. Carl Bosch had to build steel vessels for hot hydrogen at huge pressure. His first vessels burst, because hydrogen soaks into steel and makes it brittle. He lined them with soft iron and drilled small holes in the outer shell to let the hydrogen escape. The first factory opened in 1913.",
+   "description": "In 1909 Fritz Haber and his assistant Robert Le Rossignol, in Germany, made ammonia drip from a table-top machine. The reaction is N₂ + 3 H₂ ⇌ 2 NH₃. Nitrogen and hydrogen join to make ammonia, and ammonia can break back into them. That is why the plant needs high pressure and a careful temperature. Real plants run at about 400 to 500 degrees Celsius and 150 to 250 times the pressure of the air, over an iron catalyst. At the company BASF, Alwin Mittasch's team ran thousands of tests and settled on iron as a cheap catalyst. Carl Bosch had to build steel vessels for hot hydrogen at huge pressure. His first vessels burst, because hydrogen soaks into steel and makes it brittle. He lined them with soft iron and drilled small holes to let the hydrogen escape. The first factory opened in 1913.",
    "examples": [
     "FACT at Udyogamandal near Kochi, founded in the 1940s, was one of India's first large fertiliser factories.",
     "Haber received a Nobel Prize for 1918 and Bosch for 1931. Le Rossignol, who built much of the first apparatus, and Mittasch received none."
@@ -79,10 +79,10 @@
    "context": "This card describes how nitrogen from the air was first turned into ammonia in a factory."
   },
   {
-   "concept": "The hydrogen comes from natural gas, so every tonne of ammonia sends carbon dioxide into the air",
+   "concept": "Where the hydrogen comes from",
    "status": "defined",
    "definition": "Most hydrogen for ammonia is made by reacting natural gas with steam. The carbon in the gas leaves as carbon dioxide.",
-   "description": "The equation needs hydrogen, and hydrogen gas is not found in the air or the ground in useful amounts. Nearly all factories take it from natural gas, which is mostly methane, CH₄. Methane reacts with steam: CH₄ + 2H₂O → CO₂ + 4H₂. The hydrogen goes on to make ammonia. The carbon dioxide mostly goes up the chimney. So today's bread and rice have a hidden cost. Making ammonia uses between 1 and 2 parts in every 100 of all the energy people use. It causes a similar share of the carbon dioxide they release. Hydrogen can also be made by splitting water with electricity from the Sun or wind. Ammonia made that way is called green ammonia.",
+   "description": "The ammonia reaction needs hydrogen, and hydrogen gas is not found in the air or ground in useful amounts. Nearly all factories take it from natural gas, which is mostly methane, CH₄. Methane reacts with steam: CH₄ + 2 H₂O → CO₂ + 4 H₂. The hydrogen goes on to make ammonia. The carbon dioxide mostly goes up the chimney. So every tonne of ammonia sends carbon dioxide into the air. Making ammonia uses 1 to 2 parts in every 100 of all the energy people use. Hydrogen can also be made by splitting water with electricity from the Sun or wind: 2 H₂O → 2 H₂ + O₂. The only other product is oxygen. Ammonia made this way is called green ammonia.",
    "examples": [
     "India began a National Green Hydrogen Mission in 2023, and several green ammonia plants are being built on the coasts of Odisha, Gujarat and Tamil Nadu.",
     "Urea factories catch some of their carbon dioxide and join it with ammonia to make the urea itself."
@@ -93,10 +93,10 @@
    "context": "This card shows where the hydrogen for ammonia comes from, and the cost that comes with it."
   },
   {
-   "concept": "What factory nitrogen did: India's harvests grew, and so did the country's need for urea",
+   "concept": "Urea and India's harvests",
    "status": "defined",
    "definition": "Urea is a solid nitrogen fertiliser made from ammonia and carbon dioxide. Nearly half of its weight is nitrogen.",
-   "description": "Ammonia is a gas, so most of it is turned into something easier to carry. The most used form is urea, in white grains. In the 1960s India faced hunger after failed monsoons. Scientists led by M. S. Swaminathan brought in new kinds of wheat and rice that gave far more grain. They needed one thing: plenty of water and nitrogen. Harvests rose sharply, and India stopped depending on shiploads of foreign grain. The country became one of the world's largest users of urea. Since 2015 all urea sold to Indian farmers has been coated with neem oil, which makes the grains release nitrogen more slowly.",
+   "description": "Ammonia is a gas, so most of it is turned into something easier to carry. The most used form is urea, in white grains. Factories make it from ammonia and carbon dioxide: 2 NH₃ + CO₂ → CO(NH₂)₂ + H₂O. Nearly half the weight of urea is nitrogen. In the 1960s India faced hunger after failed monsoons. Scientists led by M. S. Swaminathan brought in new kinds of wheat and rice that gave far more grain. These needed plenty of water and fertiliser. Harvests rose sharply, and India stopped depending on shiploads of foreign grain. The country became one of the world's largest users of urea. Since 2015 all urea sold to Indian farmers has been coated with neem oil, which makes the grains release nitrogen more slowly.",
    "examples": [
     "A 45 kilogram bag of urea holds about 20 kilograms of nitrogen, all of which was in the air a few weeks before.",
     "The neem coating also makes the urea useless to factories that used to buy the farmers' cheap urea for other products."
@@ -115,10 +115,10 @@
    "context": "This card shows what factory nitrogen has meant for India, with two views of the result."
   },
   {
-   "concept": "Less than half the nitrogen reaches the crop, and the rest goes into water and air",
+   "concept": "Where the extra nitrogen goes",
    "status": "defined",
    "definition": "Nitrogen that crops do not take up escapes as nitrate into water, or as gases such as ammonia and nitrous oxide into the air.",
-   "description": "A field cannot hold all the nitrogen it is given. Across the world, crops take up less than half of what farmers apply. The rest moves on. Some washes down into wells as nitrate. Some runs into ponds, rivers and the sea, where it feeds a sudden growth of algae. When the algae die, bacteria who break them down use up the oxygen in the water, and fish cannot breathe. Some nitrogen rises from the soil as nitrous oxide, N₂O. Tonne for tonne, this gas heats the Earth about 270 times as much as carbon dioxide. So one factory product spreads into three places it was never meant to go.",
+   "description": "A field cannot hold all the nitrogen it is given. Across the world, crops take up less than half of what farmers apply. The rest moves on. Some washes down into wells as nitrate, NO₃⁻. Some runs into ponds, rivers and the sea, where it feeds a sudden growth of algae. When the algae die, the bacteria who break them down use up the oxygen in the water, and fish cannot breathe. Some nitrogen rises from the soil as nitrous oxide, N₂O. Tonne for tonne, this gas heats the Earth about 270 times as much as carbon dioxide. So one factory product spreads into three places it was never meant to go: wells, rivers and the air.",
    "examples": [
     "Each summer a patch of the Gulf of Mexico as large as a small Indian state runs so low in oxygen that fish leave it. Nitrogen from farms along the Mississippi river is the main cause.",
     "Paddy farmers in Tamil Nadu and Punjab use a leaf colour chart, a strip of green shades, to give urea only when the leaves show the plant needs it."
@@ -129,10 +129,10 @@
    "context": "This card follows the nitrogen that the crop does not use."
   },
   {
-   "concept": "The same ammonia makes explosives, and the chemist who fed the world also led the first gas attack",
+   "concept": "One source, two uses",
    "status": "defined",
-   "definition": "A dual-use substance or method is one that can be used both to help and to harm. Ammonia is turned into nitric acid, and nitric acid into both fertilisers and explosives.",
-   "description": "Ammonia has a second road out of the factory. In 1902 Wilhelm Ostwald found how to turn ammonia into nitric acid. Nitric acid makes nitrate fertiliser. It also makes nearly every military explosive. When the First World War began in 1914, the British navy cut Germany off from Chile's nitrate. The new ammonia factories kept the German guns supplied. Haber went further. He led the team that released chlorine gas on soldiers at Ypres in Belgium in April 1915. His wife Clara Immerwahr, a chemist with a doctorate of her own, is reported to have called this a perversion of science. Historians do not know for certain why she died in May 1915, about ten days after the attack.",
+   "definition": "A dual-use substance or method can be used both to help and to harm. Ammonia is turned into nitric acid, and nitric acid into both fertilisers and explosives.",
+   "description": "Ammonia has a second road out of the factory. In 1902 Wilhelm Ostwald found how to turn it into nitric acid. First ammonia burns over a catalyst: 4 NH₃ + 5 O₂ → 4 NO + 6 H₂O. Then the NO is turned into nitric acid, HNO₃. Taken together, the steps are NH₃ + 2 O₂ → HNO₃ + H₂O. Nitric acid and ammonia join to make the fertiliser ammonium nitrate: NH₃ + HNO₃ → NH₄NO₃. Nitric acid also makes nearly every military explosive. When the First World War began in 1914, the British navy cut Germany off from Chile's nitrate. The new ammonia factories kept the German guns supplied. Haber went further. He led the team that released chlorine gas on soldiers at Ypres in Belgium in April 1915. His wife Clara Immerwahr, a chemist with a doctorate of her own, is reported to have called this a perversion of science. Historians do not know for certain why she died in May 1915, about ten days after the attack.",
    "examples": [
     "Since 1997 the Chemical Weapons Convention has banned such weapons. Almost every country has joined, including India, which finished destroying its own stock in 2009.",
     "Haber was born into a Jewish family. In 1933 Germany's new rulers forced Jewish scientists out, and he left the country he had served. He died the next year."
@@ -151,14 +151,14 @@
    "context": "This card tells how the reaction that feeds people also armed a war, and gives two views of the chemist at its centre."
   },
   {
-   "concept": "An explosion is a very fast reaction that turns a small solid into a large volume of hot gas",
+   "concept": "What an explosion is",
    "status": "defined",
    "definition": "An explosive is a substance or mixture that reacts extremely fast, releasing heat and a large volume of gas. Fuel and oxygen are both packed inside it, so it does not need air.",
-   "description": "What makes a nitrogen compound explode? A wood fire is slow because oxygen must drift in from the air. In an explosive, the fuel and the oxygen are already side by side in the same solid. Once started, the whole lump reacts in a fraction of a second. The products are hot gases, including the very stable nitrogen gas, N₂. Gas takes up hundreds of times more room than the solid did, and that sudden push is the blast. The oldest explosive is gunpowder, invented in China by the 9th century CE. It is charcoal and sulfur as fuel, mixed with saltpetre to supply the oxygen.",
+   "description": "A wood fire is slow because oxygen must drift in from the air. In an explosive, the fuel and the oxygen are already side by side in the same solid. Once started, the whole lump reacts in a fraction of a second. The products are hot gases, including the very stable nitrogen gas. Gas takes up hundreds of times more room than the solid did, and that sudden push is the blast. The oldest explosive is gunpowder, invented in China by the 9th century CE. Charcoal and sulfur are the fuel, and saltpetre, potassium nitrate, supplies the oxygen. A simple version of the reaction is 2 KNO₃ + S + 3 C → K₂S + N₂ + 3 CO₂. It shows two solids and a powder turning into one solid and two gases. Ammonium nitrate, the fertiliser, can also explode when it is hot and shut in: 2 NH₄NO₃ → 2 N₂ + O₂ + 4 H₂O. Here a solid with its own fuel and oxygen makes only gas and steam.",
    "examples": [
     "In the 1600s and 1700s much of the saltpetre that Europe bought came from Bihar. People of the Nuniya community scraped salty soil from old walls and cattle sheds, washed it and boiled the water down. European trading companies grew rich on their work.",
     "In 1867 Alfred Nobel soaked a dangerous liquid explosive into a kind of clay and made dynamite, which could be carried safely. It built railway tunnels and mines, and it was used in war.",
-    "A car's airbag is filled by a tiny, controlled explosion that makes nitrogen gas in about one-thirtieth of a second."
+    "A car's airbag is filled by a tiny, controlled explosion of sodium azide, 2 NaN₃ → 2 Na + 3 N₂. It makes nitrogen gas in about one-thirtieth of a second."
    ],
    "perspectives": [],
    "one_view": "What an explosion is, chemically, is agreed.",
@@ -166,13 +166,13 @@
    "context": "This card explains what an explosive is and why nitrogen compounds are so often used in them."
   },
   {
-   "concept": "Fireworks are slow, coloured explosives, and Sivakasi's workers make most of India's",
+   "concept": "Fireworks: slow, coloured explosives",
    "status": "defined",
    "definition": "A firework is a mixture of a fuel, a substance that supplies oxygen, and metal compounds that give colour to the flame.",
-   "description": "A firework uses the same chemistry, tamed and coloured. A fuel and an oxygen supplier burn fast, and metal compounds in the mix colour the light. Strontium gives red, barium gives green, copper gives blue and sodium gives yellow. Most of India's fireworks are made in and around Sivakasi in Tamil Nadu, where the dry weather suits the work. Lakhs of people earn their living there. The work is dangerous, and accidents have killed many workers. The smoke also carries fine dust and metal compounds into the air. In 2018 India's Supreme Court allowed only reduced-emission 'green crackers'. Scientists at a national laboratory designed these to release at least 30 per cent less dust, with no barium.",
+   "description": "A firework uses the same chemistry, tamed and coloured. A fuel and an oxygen supplier burn fast, as in gunpowder. Metal powders add light: magnesium burns with a white flash, 2 Mg + O₂ → 2 MgO, which shows two magnesium atoms joining one oxygen molecule. Metal compounds colour the flame. Strontium gives red, barium gives green, copper gives blue and sodium gives yellow. The lesson on metals and colours explains why each metal gives its own colour of light. The work is dangerous, and accidents have killed many workers. The smoke also carries fine dust and metal compounds into the air. Fireworks powders are for trained workers only. Nobody should ever open a cracker or mix its contents.",
    "examples": [
-    "The lesson on metals and colours explains why each metal gives its own colour of light.",
-    "Fireworks powders are for trained workers only. Nobody should ever open a cracker or mix its contents."
+    "Most of India's fireworks are made in and around Sivakasi in Tamil Nadu, where the dry weather suits the work. Lakhs of people earn their living there.",
+    "In 2018 India's Supreme Court allowed only reduced-emission 'green crackers'. Scientists at a national laboratory designed these to release at least 30 per cent less dust, with no barium."
    ],
    "perspectives": [
     {
@@ -188,10 +188,10 @@
    "context": "This card applies the chemistry of explosives to fireworks, and gives the views of the people who make them and the people who breathe the smoke."
   },
   {
-   "concept": "Petrochemicals: crude oil is cracked into small molecules that become almost everything else",
+   "concept": "Cracking crude oil",
    "status": "defined",
    "definition": "A petrochemical is a substance made from crude oil or natural gas. Cracking is the breaking of long hydrocarbon chains into shorter ones with heat and catalysts.",
-   "description": "The second great raw material of industry is crude oil. Most of it is burned as fuel. More than a tenth goes a different way. A refinery separates the oil into parts by boiling point. One light part, called naphtha, is then heated to about 800 degrees Celsius for a fraction of a second. The long chains snap into short ones, such as ethene with two carbon atoms and propene with three. This is cracking. The short molecules have a double bond, which makes them ready to react. From them, factories build plastics, fibres, detergents, paints, glues and many medicines.",
+   "description": "The second great raw material of industry is crude oil. Most of it is burned as fuel. More than a tenth goes a different way. A refinery separates the oil into parts by boiling point. One light part, called naphtha, is then heated to about 800 degrees Celsius for a fraction of a second. The long chains snap into short ones. This is cracking. For example, C₈H₁₈ → C₂H₄ + C₆H₁₄. A chain of eight carbons breaks into ethene, with two carbons, and a shorter chain of six. Ethene and propene have a double bond, which makes them ready to react. Ethene molecules join in long chains to make polythene: n C₂H₄ → (–CH₂–CH₂–)ₙ. From these short molecules, factories build plastics, fibres, detergents, paints, glues and many medicines.",
    "examples": [
     "The refinery complex at Jamnagar in Gujarat is the largest in the world.",
     "Ethene is made in larger amounts than any other carbon compound: well over 150 million tonnes a year.",
@@ -203,12 +203,12 @@
    "context": "This card explains how oil becomes the starting point for materials."
   },
   {
-   "concept": "About seven building blocks from oil and gas are the start of nearly every factory-made carbon compound",
+   "concept": "Seven building blocks",
    "status": "defined",
    "definition": "A feedstock is a raw material that a chemical industry starts from. The main petrochemical feedstocks are ethene, propene, butadiene, benzene, toluene, the xylenes and methanol.",
-   "description": "Cracking and a few other steps give about seven small molecules. Almost every carbon-based product of industry is built from these. Follow a polyester school shirt backwards. The fibre was made from two chemicals. One came from xylene and the other from ethene. Both came from naphtha, and the naphtha from crude oil. Follow a strip of paracetamol backwards and you reach benzene. So the paint on a wall, the sole of a chappal, the cover of a phone and the tablet for a fever are cousins. This raises a question for the coming decades. If less oil is pumped, what will the seven be made from?",
+   "description": "Cracking and a few other steps give about seven small molecules: ethene, propene, butadiene, benzene, toluene, the xylenes and methanol. Chemists call them feedstocks. Almost every carbon-based product of industry is built from these. Follow a polyester school shirt backwards. The fibre is made from two chemicals, one from xylene and one from ethene: n HOOC–C₆H₄–COOH + n HO–CH₂CH₂–OH → [–OC–C₆H₄–CO–O–CH₂CH₂–O–]ₙ + 2n H₂O. Many acid and alcohol molecules join in a long chain, and a water molecule is let go at each join. Both chemicals came from naphtha, and the naphtha from crude oil. Follow a strip of paracetamol backwards and you reach benzene. So the paint on a wall, the sole of a chappal, the cover of a phone and the tablet for a fever are cousins. This raises a question for the coming decades. If less oil is pumped, what will the seven be made from?",
    "examples": [
-    "Chemists are learning to make the same building blocks from sugarcane waste, from used cooking oil and from carbon dioxide itself.",
+    "Chemists are learning to make the same building blocks from sugarcane waste, from used cooking oil and from carbon dioxide itself. One route makes methanol: CO₂ + 3 H₂ → CH₃OH + H₂O.",
     "Before oil, the building blocks came from coal tar, and before that from plants and animal fats."
    ],
    "perspectives": [],
@@ -217,10 +217,10 @@
    "context": "This card shows how few starting molecules lie behind the many products of the chemical industry."
   },
   {
-   "concept": "Medicines by design: know the target first, then build a molecule to fit",
+   "concept": "Medicines by design",
    "status": "defined",
    "definition": "Rational drug design means choosing a target in the body or in a germ, such as one enzyme, and then building a molecule shaped to act on that target.",
-   "description": "Medicines are industry's most precise products. For most of history people found medicines by trying plants and watching what happened. From the 1940s Gertrude Elion and George Hitchings, in the United States, turned the search round. They first asked what a cancer cell or a germ needs that a healthy cell needs less. Then they built molecules that look almost like the needed substance and jam the works. Their method gave medicines for leukaemia, gout, malaria and viral infections, and the first medicine that let a transplanted kidney survive in a stranger's body. Elion never completed a doctorate. She shared a Nobel Prize in 1988.",
+   "description": "Medicines are industry's most precise products. For most of history people found medicines by trying plants and watching what happened. From the 1940s Gertrude Elion and George Hitchings, in the United States, turned the search round. They first asked what a cancer cell or a germ needs that a healthy cell needs less. That need is the target, often one enzyme. Then they built molecules that look almost like the needed substance and jam the works. In symbols: enzyme + medicine ⇌ enzyme–medicine complex. The medicine sits in the enzyme's pocket, so the enzyme cannot do its job. Their method gave medicines for leukaemia, gout, malaria and viral infections, and the first medicine that let a transplanted kidney survive in a stranger's body. Elion never completed a doctorate. She shared a Nobel Prize in 1988.",
    "examples": [
     "Dorothy Hodgkin used X-rays to find the exact shapes of penicillin in 1945 and insulin in 1969. Shapes like these let designers see the target they must fit.",
     "Today computers test millions of drawn molecules against the shape of a target protein before a chemist makes even one."
@@ -239,9 +239,9 @@
    "context": "This card explains what it means to design a medicine, and who first did it."
   },
   {
-   "concept": "From an idea to a strip of tablets takes ten years or more, and most candidates fail",
+   "concept": "From idea to tablet",
    "status": "defined",
-   "definition": "A clinical trial is a careful test of a possible medicine in people. A new medicine must pass several stages of trials before it can be sold.",
+   "definition": "A clinical trial tests a possible medicine in people, in careful stages. A new medicine must pass all of them before it is sold.",
    "description": "A molecule that fits its target is still far from being a medicine. It must reach the right place in the body, stay long enough, and do no worse harm elsewhere. So a candidate is tested in cells, then in laboratory animals, then in three stages of trials in people. The first uses a few healthy volunteers, the next a few hundred patients, and the last thousands. Of the candidates that enter trials in people, only about one in ten is ever approved. The whole journey usually takes ten to fifteen years. Then chemical engineers must find a way to make the molecule by the tonne, pure every time, in as few steps as possible.",
    "examples": [
     "In a fair trial, neither the patient nor the doctor knows who gets the new medicine and who gets the comparison, so that hope cannot bend the result.",
@@ -253,13 +253,13 @@
    "context": "This card describes the long path from a designed molecule to a medicine that can be sold."
   },
   {
-   "concept": "India became the pharmacy of the world by finding new routes to known medicines, and the argument over patents continues",
+   "concept": "India, medicines and patents",
    "status": "debated",
-   "definition": "A patent gives an inventor the sole right to make and sell an invention for a number of years. A generic medicine is a copy of a medicine made by another company, with the same active substance.",
-   "description": "India's place in this story is large. In 1901 Prafulla Chandra Ray founded Bengal Chemical, the country's first medicine company. In 1970 India passed a law that let a patent cover the way of making a medicine, and not the medicine itself. Indian chemists became expert at inventing new routes to known molecules. Prices fell. In 2001 the Indian company Cipla, led by the chemist Yusuf Hamied, offered a full treatment for HIV at less than one dollar a day. The big companies were then charging more than ten thousand dollars a year. In 2005 India changed its law to protect the medicine itself, as world trade rules required.",
+   "definition": "A patent gives its owner the sole right to make and sell an invention for a number of years. A generic medicine is a copy made by another company, with the same active substance.",
+   "description": "A patent lets an inventor alone make and sell an invention for some years. Once it ends, other companies can sell generic copies with the same active substance. India's place in this story is large. In 1901 Prafulla Chandra Ray founded Bengal Chemical, the country's first medicine company. In 1970 India passed a law that let a patent cover the way of making a medicine, and not the medicine itself. Indian chemists became expert at inventing new routes to known molecules. Prices fell. In 2001 the Indian company Cipla, led by the chemist Yusuf Hamied, offered a full treatment for HIV at less than one dollar a day. The big companies were then charging more than ten thousand dollars a year. In 2005 India changed its law to protect the medicine itself, as world trade rules required.",
    "examples": [
     "About one in five generic tablets taken anywhere in the world is made in India.",
-    "In 2013 India's Supreme Court refused a patent on a new form of a cancer medicine, ruling that a new form of a known molecule is not a new invention unless it works much better."
+    "In 2013 India's Supreme Court refused a patent on a new form of a cancer medicine. It said a new form of a known molecule is not a new invention unless it works much better."
    ],
    "perspectives": [
     {
@@ -279,13 +279,13 @@
    "context": "This card tells how India came to make medicines for much of the world, and sets out a debate that is still open."
   },
   {
-   "concept": "The waste counts too: making a kilogram of medicine can leave as much waste as making a tonne of petrol",
+   "concept": "Counting the waste",
    "status": "defined",
-   "definition": "The E-factor of a process is the mass of waste produced for each kilogram of product.",
-   "description": "A tablet looks clean. The route to it may not be. In 1992 the Dutch chemist Roger Sheldon compared industries by a simple number: kilograms of waste for each kilogram of product. Oil refining came out best, at less than a tenth of a kilogram. Medicine making came out worst, at 25 to more than 100 kilograms, mostly used solvents. The reason is the many steps a medicine needs. Where the waste goes matters as much. In 2007 a Swedish team led by Joakim Larsson tested treated waste water from medicine factories at Patancheru, near Hyderabad. It held more of one antibiotic than the blood of a patient taking that medicine. Such water can breed bacteria that antibiotics no longer stop.",
+   "definition": "The E-factor of a process is the mass of waste produced for each kilogram of product. A solvent is a liquid that dissolves other substances.",
+   "description": "A tablet looks clean. The route to it may not be. In 1992 the Dutch chemist Roger Sheldon compared industries by a simple number, the E-factor: E-factor = kilograms of waste ÷ kilograms of product. Oil refining came out best, at less than a tenth of a kilogram. Medicine making came out worst, at 25 to more than 100 kilograms, mostly used solvents. A solvent is a liquid that dissolves the ingredients so they can react. A medicine needs many steps, and so many solvents. Where the waste goes matters as much. In 2007 a Swedish team led by Joakim Larsson tested treated waste water from medicine factories at Patancheru, near Hyderabad. It held more of one antibiotic than the blood of a patient taking that medicine. Such water can breed bacteria that antibiotics no longer stop.",
    "examples": [
-    "After the Patancheru study, residents' groups, courts and some buyers of medicines pressed for stricter limits on factory waste water.",
-    "A solvent is a liquid that dissolves the ingredients so they can react. Most of a medicine factory's waste is solvent that was never part of the product."
+    "At an E-factor of 100, a factory that makes 1 tonne of medicine leaves 100 tonnes of waste.",
+    "After the Patancheru study, residents' groups, courts and some buyers of medicines pressed for stricter limits on factory waste water."
    ],
    "perspectives": [],
    "one_view": "The E-factor figures and the Patancheru measurements are published and agreed.",
@@ -293,10 +293,10 @@
    "context": "This card shows that the cleanest-looking products can have the dirtiest routes, with an example from South India."
   },
   {
-   "concept": "Bhopal, 1984: why safety has to be designed into a process from the start",
+   "concept": "Bhopal, 1984",
    "status": "defined",
    "definition": "Inherently safer design means choosing a process in which a serious accident cannot happen, for example by never storing a large amount of a dangerous substance.",
-   "description": "On the night of 2 December 1984, according to official investigations, water entered a tank at a pesticide factory in Bhopal. The tank held tens of tonnes of a very poisonous liquid that the factory used as a half-way substance. The liquid heated up. It boiled out as gas over the sleeping city. Thousands of people died within days, and several lakh were injured. The safety devices had been switched off or were too small. Later, engineers asked a deeper question: why was so much of the poison stored at all? Other factories made the same pesticide by routes that never stored it. The British engineer Trevor Kletz is remembered for the line: what you do not have cannot leak.",
+   "description": "On the night of 2 December 1984, according to official investigations, water entered a tank at a pesticide factory in Bhopal. The tank held tens of tonnes of a very poisonous liquid, methyl isocyanate, which the factory used as a half-way substance. It reacts with water and gives out heat: CH₃NCO + H₂O → CH₃NH₂ + CO₂ + heat. The liquid heated up and boiled out as gas over the sleeping city. Thousands of people died within days, and several lakh were injured. The safety devices had been switched off or were too small. Later, engineers asked a deeper question: why was so much of the poison stored at all? Other factories made the same pesticide by routes that never stored it. This is inherently safer design: choose a process in which a serious accident cannot happen. The British engineer Trevor Kletz is remembered for the line: what you do not have cannot leak.",
    "examples": [
     "Survivors, many of them women, have campaigned for forty years for medical care, clean water and the removal of the factory's waste. Rashida Bee and Champa Devi Shukla won an international prize for this work in 2004.",
     "After Bhopal, India passed the Environment Protection Act of 1986, and chemical factories around the world were made to tell their neighbours what they store."
@@ -307,13 +307,13 @@
    "context": "This card tells plainly what happened at Bhopal and what chemists and engineers learned from it."
   },
   {
-   "concept": "A solution can become the next problem: one chemist gave the world leaded petrol and the gases that thinned the ozone layer",
+   "concept": "When a solution becomes a problem",
    "status": "defined",
-   "definition": "An unintended consequence is an effect of an invention that its makers did not plan or foresee.",
-   "description": "Bhopal was an accident. Some harms come from products that work exactly as planned. In 1921 the American chemist Thomas Midgley found that a lead compound made petrol engines run smoothly. For about seventy years, cars sprayed lead into city air. Lead harms the growing brains of children. Around 1930 Midgley also led the team that made a new family of gases for refrigerators. These gases were safe to breathe and did not burn. Decades later, scientists found that they were destroying the ozone layer, which shields the Earth from harsh sunlight. Each invention solved the problem that Midgley was given. Nobody asked where the product would go afterwards.",
+   "definition": "An unintended consequence is an effect of an invention that its makers did not plan or foresee. Ozone is a thin layer high in the air that blocks much of the Sun's harmful light.",
+   "description": "Bhopal was an accident. Some harms come from products that work exactly as planned. In 1921 the American chemist Thomas Midgley found that a lead compound made petrol engines run smoothly. For about seventy years, cars sprayed lead into city air. Lead harms the growing brains of children. Around 1930 Midgley also led the team that made a new family of gases for refrigerators. These gases were safe to breathe and did not burn. Decades later, scientists found that they were destroying the ozone layer, which shields the Earth from harsh sunlight. High in the air, sunlight frees a chlorine atom from the gas. Then Cl + O₃ → ClO + O₂ and ClO + O → Cl + O₂. Each step gives the chlorine atom back, so one atom can destroy thousands of ozone molecules. Each invention solved the problem that Midgley was given. Nobody asked where the product would go afterwards.",
    "examples": [
     "India stopped selling leaded petrol across the whole country from April 2000. The last country to stop did so in 2021.",
-    "The refrigerator gases were replaced under a treaty signed in 1987, and the story of how the harm was found is told in 'How we found out'."
+    "A treaty signed in 1987, the Montreal Protocol, phased out these gases. The story of how the harm was found is told in 'How we found out'."
    ],
    "perspectives": [],
    "one_view": "The harms of lead in petrol and of these gases are measured and agreed.",
@@ -321,10 +321,10 @@
    "context": "This card shows that a product can do harm even when it works exactly as planned."
   },
   {
-   "concept": "Green chemistry: design the reaction so that the harm never arises, and count the atoms that are wasted",
+   "concept": "Green chemistry",
    "status": "defined",
-   "definition": "Green chemistry is the design of chemical products and processes that reduce or avoid the use and making of harmful substances. Atom economy is the share of the atoms of the starting materials that end up in the wanted product.",
-   "description": "From these lessons came a new way of working. In 1998 Paul Anastas and John Warner set out twelve principles of green chemistry. The first is that preventing waste is better than cleaning it up. Others say: use safer solvents or none, use catalysts, start from renewable materials, design products that break down after use, and choose routes in which accidents cannot happen. A simple measure is atom economy, proposed by Barry Trost in 1991. Count the atoms that go in, and ask what share ends up in the product. The pain medicine ibuprofen was first made in six steps, with only about 40 parts in 100 of the atoms ending up in the medicine. A newer route of 1992 takes three steps and reaches about 77.",
+   "definition": "Green chemistry is the design of chemical products and processes that avoid or reduce harmful substances. Atom economy is the share of the weight of the starting materials that ends up in the wanted product.",
+   "description": "From these lessons came a new way of working. In 1998 Paul Anastas and John Warner set out twelve principles of green chemistry. The first is that preventing waste is better than cleaning it up. Others say: use safer solvents or none, use catalysts, start from renewable materials, design products that break down after use, and choose routes in which accidents cannot happen. A simple measure is atom economy, proposed by Barry Trost in 1991. Atom economy = mass of wanted product ÷ mass of all starting materials × 100. The ammonia reaction N₂ + 3 H₂ → 2 NH₃ scores 100 per cent. 28 g of nitrogen and 6 g of hydrogen give 34 g of ammonia, so every atom ends up in the product. The pain medicine ibuprofen was first made in six steps, with only about 40 parts in 100 of the atoms ending up in the medicine. A newer route of 1992 takes three steps and reaches about 77.",
    "examples": [
     "In 2018 Frances Arnold received a Nobel Prize for breeding enzymes in the laboratory, generation after generation, until they carry out industrial reactions in water at room temperature.",
     "Coffee is decaffeinated today with carbon dioxide under pressure, in place of the harmful solvents once used."
@@ -343,10 +343,10 @@
    "context": "This card introduces green chemistry and a way of counting waste before any is made."
   },
   {
-   "concept": "Who is responsible for what a chemical is used for? People have given different answers",
+   "concept": "Who is responsible?",
    "status": "debated",
    "definition": "The responsibility question asks whether those who discover or make a substance answer for its later uses, or only those who decide to use it.",
-   "description": "Ammonia feeds and destroys. A refrigerator gas keeps vaccines cold and thins the ozone layer. So who answers for the outcome? Some say a discovery is only knowledge, and that only the user chooses good or harm. Others say the maker usually knows what the likely uses are, and often profits from them. A third group points out that today's harms mostly come from ordinary products made in huge amounts. No single person decided on them. They ask for rules made in advance: test before selling, publish what is stored, and make the producer pay for what the product does later. This question has no agreed answer, and you will meet it for the rest of your life.",
+   "description": "Ammonia feeds and destroys. A refrigerator gas keeps vaccines cold and thins the ozone layer. So who answers for the outcome? Some say a discovery is only knowledge, and only the person who uses it chooses good or harm. Others say the maker usually knows the likely uses, and often profits from them. A third group points out that today's harms mostly come from ordinary products made in huge amounts. No single person decided on them. They ask for rules made in advance: test before selling, publish what is stored, and make the producer pay for what the product does later. This question has no agreed answer, and you will meet it for the rest of your life.",
    "examples": [
     "In 1944 the physicist Joseph Rotblat left the project to build the first atomic bomb when he learned that Germany was not building one. He spent the rest of his life working against such weapons.",
     "India's rules now make companies pay for collecting the plastic packaging and the old batteries they sell."
@@ -652,7 +652,7 @@
   {
    "term": "molecule",
    "meaning": "A group of atoms joined together as one unit.",
-   "example": "One ammonia molecule is 1 nitrogen atom and 3 hydrogen atoms.",
+   "example": "A water molecule, H₂O, is two hydrogen atoms joined to one oxygen atom.",
    "art": "A molecule drawn as a large dot with three small dots."
   },
   {
@@ -664,7 +664,7 @@
   {
    "term": "process",
    "meaning": "The whole chain of steps, from raw materials to product, that a factory runs.",
-   "example": "The process for ammonia starts with air and natural gas.",
+   "example": "A process for polythene: refine the oil, crack it into ethene, then join the ethene into long chains.",
    "art": "A row of boxes joined by arrows."
   },
   {
@@ -682,7 +682,7 @@
   {
    "term": "triple bond",
    "meaning": "A very strong join between two atoms, made by sharing three pairs of electrons.",
-   "example": "The two atoms in a nitrogen molecule are joined by a triple bond, which is why the gas hardly reacts.",
+   "example": "The two atoms in a nitrogen molecule, N≡N, are joined by a triple bond, which is why the gas hardly reacts.",
    "art": "Two dots joined by three lines."
   },
   {
@@ -693,8 +693,8 @@
   },
   {
    "term": "ammonia",
-   "meaning": "A gas made of one nitrogen atom and three hydrogen atoms, NH₃. Factories make it in large amounts, and it must be handled with care.",
-   "example": "Ammonia is the starting point for most fertilisers. We read about it and never handle it.",
+   "meaning": "A gas made of one nitrogen atom and three hydrogen atoms, NH₃. Factories make it in large amounts, and it must be handled with care. We read about it and never handle it.",
+   "example": "Ammonia is the starting point for most fertilisers: N₂ + 3 H₂ ⇌ 2 NH₃.",
    "art": "A molecule with a nitrogen and three hydrogens."
   },
   {
@@ -724,18 +724,18 @@
   {
    "term": "natural gas",
    "meaning": "A gas from under the ground that is mostly methane. It is a fuel and a raw material.",
-   "example": "Natural gas is the raw material of most ammonia.",
+   "example": "The gas in a kitchen pipeline is mostly methane, CH₄.",
    "art": "A pipe coming out of the ground."
   },
   {
    "term": "green ammonia",
    "meaning": "Ammonia made with hydrogen that comes from splitting water by electricity from the Sun or wind, so that no carbon dioxide is made.",
-   "example": "A plant that makes green ammonia from water and air uses sunlight or wind for electricity.",
+   "example": "Several green ammonia plants are being built on the coasts of Odisha, Gujarat and Tamil Nadu.",
    "art": "A solar panel beside a factory."
   },
   {
    "term": "urea",
-   "meaning": "A solid fertiliser made from ammonia and carbon dioxide. Nearly half of its weight is nitrogen.",
+   "meaning": "A solid fertiliser made from ammonia and carbon dioxide, 2 NH₃ + CO₂ → CO(NH₂)₂ + H₂O. Nearly half of its weight is nitrogen.",
    "example": "Urea is the most used fertiliser in India.",
    "art": "A white heap of small beads."
   },
@@ -760,18 +760,18 @@
   {
    "term": "explosive",
    "meaning": "A substance or mixture that reacts extremely fast and makes a large volume of hot gas from a small amount of solid. It holds both fuel and oxygen inside.",
-   "example": "Gunpowder is an explosive that holds its own oxygen.",
+   "example": "Dynamite, made by Alfred Nobel in 1867, is an explosive.",
    "art": "A small solid turning into a large cloud."
   },
   {
    "term": "saltpetre",
-   "meaning": "The old name for potassium nitrate, a white salt that holds oxygen and is used in gunpowder and in some fertilisers.",
+   "meaning": "The old name for potassium nitrate, KNO₃, a white salt that holds oxygen and is used in gunpowder and in some fertilisers.",
    "example": "Saltpetre was once dug from soil in parts of India.",
    "art": "A heap of white crystals."
   },
   {
    "term": "gunpowder",
-   "meaning": "An old explosive of saltpetre, charcoal and sulfur.",
+   "meaning": "An old explosive of saltpetre, charcoal and sulfur: 2 KNO₃ + S + 3 C → K₂S + N₂ + 3 CO₂ in a simple version.",
    "example": "Gunpowder was known in China by the 9th century CE.",
    "art": "A pile of dark powder."
   },
@@ -784,19 +784,19 @@
   {
    "term": "petrochemical",
    "meaning": "A substance made from crude oil or natural gas.",
-   "example": "Polythene and polyester are made from petrochemicals.",
+   "example": "Benzene, the starting point of the paracetamol tablet, is a petrochemical.",
    "art": "A bottle and a bag with an arrow to an oil drum."
   },
   {
    "term": "cracking",
    "meaning": "Breaking long chains of carbon into shorter ones, with heat and a catalyst.",
-   "example": "Cracking turns heavy oil into shorter molecules such as ethene.",
+   "example": "C₈H₁₈ → C₂H₄ + C₆H₁₄ is cracking: an eight-carbon chain breaks into ethene and a shorter chain.",
    "art": "A long chain cut into short pieces."
   },
   {
    "term": "feedstock",
    "meaning": "A raw material that an industry starts from.",
-   "example": "Ethene is the feedstock for polythene.",
+   "example": "Ethene is the feedstock for polythene: n C₂H₄ → (–CH₂–CH₂–)ₙ.",
    "art": "A hopper feeding a machine."
   },
   {
@@ -856,13 +856,13 @@
   {
    "term": "atom economy",
    "meaning": "The share of the weight of the starting materials that ends up in the wanted product.",
-   "example": "A reaction that puts every atom in the product has an atom economy of 100 per cent.",
+   "example": "N₂ + 3 H₂ → 2 NH₃ has an atom economy of 100 per cent, because every atom ends up in the ammonia.",
    "art": "Counters going into a wanted bowl."
   },
   {
    "term": "enzyme",
    "meaning": "A protein that makes one reaction in a living body go fast. Enzymes are not used up.",
-   "example": "Enzymes in some bacteria fix nitrogen at ordinary temperature.",
+   "example": "Nitrogenase, an enzyme in some bacteria, turns N₂ into NH₃ at soil temperature.",
    "art": "A protein with a pocket."
   },
   {
@@ -874,7 +874,7 @@
   {
    "term": "carbon dioxide",
    "meaning": "A gas of one carbon atom and two oxygen atoms. It is made when fuels burn and when hydrogen is made from natural gas.",
-   "example": "Making hydrogen from natural gas sends carbon dioxide into the air.",
+   "example": "Making hydrogen from natural gas, CH₄ + 2 H₂O → CO₂ + 4 H₂, sends carbon dioxide into the air.",
    "art": "A cloud labelled CO₂."
   },
   {
@@ -1657,7 +1657,7 @@
       "Carbon dioxide only"
      ],
      "a": 2,
-     "why": "Nitrogen and hydrogen join to make ammonia, NH₃. Urea and other fertilisers are made later from ammonia.",
+     "why": "N₂ + 3 H₂ ⇌ 2 NH₃. Nitrogen and hydrogen join to make ammonia. Urea and other fertilisers are made later from ammonia.",
      "outcome": 0
     },
     {
@@ -1866,7 +1866,7 @@
      "t": "count",
      "p": "In N₂ + 3H₂ → 2NH₃, 28 grams of nitrogen join 6 grams of hydrogen. How many grams of ammonia?",
      "a": "34",
-     "why": "Nothing is lost, so 28 + 6 = 34 grams. Every atom goes into the ammonia.",
+     "why": "Nothing is lost: 28 g + 6 g = 34 g. Every atom goes into the ammonia, so the atom economy is 100 per cent.",
      "outcome": 0
     },
     {
@@ -1984,7 +1984,7 @@
      "t": "odd",
      "p": "Which is the odd one out: ethene, propene, benzene, urea?",
      "a": "urea, because it is a fertiliser made from ammonia, and the others are building blocks made from oil or gas",
-     "why": "Ethene, propene and benzene are petrochemical feedstocks. Urea is made from ammonia and carbon dioxide.",
+     "why": "Ethene, propene and benzene are petrochemical feedstocks. Urea is made from ammonia and carbon dioxide: 2 NH₃ + CO₂ → CO(NH₂)₂ + H₂O.",
      "outcome": 3
     },
     {
@@ -2397,12 +2397,12 @@
   }
  ],
  "applications": [
-  "A farmer in Punjab, Tamil Nadu or Uttar Pradesh buys urea and spreads it in two doses over the crop. Splitting the dose keeps more nitrogen in the field and less in the water.",
+  "A farmer in Punjab, Tamil Nadu or Uttar Pradesh buys urea and spreads it in two doses over the crop. Splitting the dose keeps more nitrogen in the field and less in the water. In wet soil urea turns back into ammonia, CO(NH₂)₂ + H₂O → 2 NH₃ + CO₂, and the dose that is not taken up can be lost.",
   "A chemist in Hyderabad designs a possible medicine for a target in a germ, and tests it first in a dish, then in stages with people. Most possible medicines fail on the way.",
-  "A process engineer at the refinery in Jamnagar watches the temperature of the cracking unit. A few degrees too high or too low changes which short molecules come out.",
-  "A worker in Sivakasi makes a firework mixture of fuel, oxygen-rich salt and metal compounds, which is why fireworks need careful rules and safe places.",
+  "A process engineer at the refinery in Jamnagar watches the temperature of the cracking unit. A few degrees too high or too low changes which short molecules come out. One cracking reaction is C₈H₁₈ → C₂H₄ + C₆H₁₄: a long chain splits into ethene and a shorter chain.",
+  "A worker in Sivakasi makes a firework mixture of fuel, oxygen-rich salt and metal compounds, which is why fireworks need careful rules and safe places. Magnesium in a firework burns with a white flash: 2 Mg + O₂ → 2 MgO.",
   "A factory engineer in Gujarat chooses a route to make a product. She compares the waste of each route by weight and by what the waste is.",
-  "A water engineer in a city tests river water for nitrate, because extra nitrogen from fields can make rivers thick with weeds."
+  "A water engineer in a city tests river water for nitrate, because extra nitrogen from fields can make rivers thick with weeds. The test looks for the nitrate ion, NO₃⁻, which comes from fertiliser that crops did not take up."
  ],
  "jokes": [
   {
@@ -2599,21 +2599,96 @@
    "channel": "TED-Ed",
    "mins": 5,
    "youtube": "o1_D4FscMnU",
-   "why": "To see how nitrogen from the air is turned into ammonia to make fertiliser for crops."
+   "why": "To see how nitrogen from the air is turned into ammonia to make fertiliser for crops.",
+   "check": "Found through YouTube search; YouTube's own page confirms the title and channel. The description was not read."
   },
   {
    "title": "How is plastic made?",
    "channel": "Mystery Science",
    "mins": 5,
    "youtube": "6PgjA3HISmw",
-   "why": "To see how plastic is made from crude oil in a factory."
+   "why": "To see how plastic is made from crude oil in a factory.",
+   "check": "Found through YouTube search; YouTube's own page confirms the title and channel. The description was not read."
   },
   {
    "title": "Green Chemistry - Principle 1",
    "channel": "FuseSchool",
    "mins": 2,
    "youtube": "X9GHBdyYcyo",
-   "why": "To see the first rule of green chemistry: prevent waste before it is made."
+   "why": "To see the first rule of green chemistry: prevent waste before it is made.",
+   "check": "Found through YouTube search; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Nitrogen Fixing | Middle School Science",
+   "channel": "Khan Academy India - English",
+   "mins": 7,
+   "youtube": "iQmLJ6zZxcI",
+   "why": "To see how bacteria and lightning turn nitrogen from the air into forms plants can use.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Nitrogen Cycle | Middle School Science",
+   "channel": "Khan Academy India - English",
+   "mins": 4,
+   "youtube": "rDFVzVOkcPs",
+   "why": "To see how nitrogen moves between air, soil, plants and animals.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Rhizobium | Useful and Harmful Microbes",
+   "channel": "Khan Academy India - English",
+   "mins": 4,
+   "youtube": "MBAg7ROaiOU",
+   "why": "To see the bacteria in the root lumps of dal and groundnut that fix nitrogen.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Fertilizers & manures in Crop Production & management",
+   "channel": "Khan Academy India - English",
+   "mins": 8,
+   "youtube": "ork_iH7qtnk",
+   "why": "To see what fertilisers and manures give crops, and how they are used.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Eutrophication and dead zones",
+   "channel": "Khan Academy",
+   "mins": 7,
+   "youtube": "AxaWXWd2pw4",
+   "why": "To see how fertiliser running into water feeds algae and leaves fish without oxygen.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Petroleum | Middle School Science",
+   "channel": "Khan Academy India - English",
+   "mins": 6,
+   "youtube": "HVXlQwtntcs",
+   "why": "To see what crude oil is and the fuels and other products made from it.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Introduction to Polymers and Synthetic Fibers",
+   "channel": "Khan Academy India - English",
+   "mins": 5,
+   "youtube": "e1PDpTKJtGY",
+   "why": "To see how small molecules join in long chains to make plastics and fibres.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Plastics & Types of Plastics",
+   "channel": "Khan Academy India - English",
+   "mins": 6,
+   "youtube": "oI1bhCaEWR8",
+   "why": "To see the kinds of plastic and what each is used for.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Ozone layer and how it gets depleted",
+   "channel": "Khan Academy India - English",
+   "mins": 3,
+   "youtube": "ZdmO6ORgTPg",
+   "why": "To see how gases from refrigerators and sprays thinned the ozone layer.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
   }
  ],
  "buy": [

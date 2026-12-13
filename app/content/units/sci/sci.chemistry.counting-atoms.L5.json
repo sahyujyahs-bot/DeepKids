@@ -3,12 +3,12 @@
  "title": "Counting atoms: balanced equations, the mole, and parts per million",
  "level": 5,
  "summary": {
-  "text": "A full cooking gas cylinder holds about 14 kilograms of gas and is empty a month later, so where did the 14 kilograms go? In this lesson you learn that atoms are never lost in a reaction. You use that fact to balance a chemical equation, the way a cook balances a recipe. You meet the mole, the chemist's counting word for a number of atoms far too large to count one by one. Then you measure how strong a solution is, down to one part in a million, and ask what it means to say that none is left.",
+  "text": "This lesson is about counting atoms. In a reaction, atoms only change partners, so none are lost and the total mass stays the same. A balanced equation such as CH₄ + 2O₂ → CO₂ + 2H₂O is the count written down. Because atoms are too small to count one by one, chemists weigh them and use the mole, a counting word for about 602 thousand billion billion. The same counting tells how strong a solution is, down to one part in a million.",
   "art": "A red LPG cylinder on a weighing scale, with faint arrows rising from a stove flame and a question mark over them."
  },
  "intro": {
   "hook": "A new cylinder of cooking gas is heavy. An empty one is light. Nobody carried the gas out of the kitchen. So where is it now?",
-  "text": "The gas burned at the stove, and burning is a chemical reaction. Earlier lessons on reactions showed that bonds break and new bonds form. This lesson adds a strict rule: every atom that goes into a reaction comes out of it. The carbon and hydrogen atoms of the gas joined with oxygen from the air and left the kitchen as carbon dioxide and water vapour. Nothing was lost. To use this rule, you have to count atoms. So you will learn three ways of counting: with a balanced equation, with the mole, and with parts per million.",
+  "text": "You will follow the gas of a cooking cylinder through the burning. You will build equations from paper counters and balance them by counting every atom. You will weigh out a mole in your head, using the numbers in the periodic table. Then you will dilute food colour step by step and see where the colour disappears, and ask whether the dye has gone too.",
   "art": "A kitchen window with two faint streams drifting out, labelled CO₂ and H₂O, and a cylinder growing lighter on a scale."
  },
  "outcomes": [
@@ -21,12 +21,12 @@
  ],
  "explanations": [
   {
-   "concept": "In a chemical reaction atoms change partners, and no atom is made or destroyed",
+   "concept": "Atoms change partners",
    "status": "defined",
    "definition": "In a chemical reaction the atoms of the starting substances are rearranged into new substances. The number of atoms of each element stays the same.",
-   "description": "Think of a reaction as a dance in which the dancers change partners. When cooking gas burns, carbon atoms let go of hydrogen atoms and join oxygen atoms. Hydrogen atoms join oxygen atoms too. The new pairs are carbon dioxide and water. Count the dancers before and after, and you find the same number of carbon atoms, of hydrogen atoms and of oxygen atoms. Not one has left the floor, and not one has appeared from nowhere. This holds for every chemical reaction ever measured: rusting, cooking, digesting, and the reactions in a leaf.",
+   "description": "In a chemical reaction, no atom is made and no atom is destroyed. The atoms only change partners. When cooking gas burns, its carbon atoms and hydrogen atoms join oxygen atoms from the air. The new substances are carbon dioxide and water. Take methane, the main part of natural gas: CH₄ + 2O₂ → CO₂ + 2H₂O. This says one methane molecule and two oxygen molecules turn into one carbon dioxide molecule and two water molecules. Count the atoms on each side and you find 1 carbon, 4 hydrogen and 4 oxygen on both. This holds for every chemical reaction ever measured: rusting, cooking, digesting, and the reactions in a leaf.",
    "examples": [
-    "When an iron gate rusts, the iron atoms are all still there, now joined to oxygen atoms from the air.",
+    "When an iron gate rusts, the iron atoms are all still there, now joined to oxygen atoms from the air: 4Fe + 3O₂ → 2Fe₂O₃.",
     "When you digest rice, the carbon atoms of the starch end up in your body or in the carbon dioxide you breathe out.",
     "Only in nuclear changes, such as those inside the Sun, does one kind of atom turn into another. Those are not chemical reactions."
    ],
@@ -36,12 +36,12 @@
    "context": "This card states the rule that the whole lesson rests on: atoms are kept in every chemical reaction."
   },
   {
-   "concept": "So the total mass stays the same, as long as you also weigh the gases",
+   "concept": "Mass stays the same",
    "status": "defined",
    "definition": "The law of conservation of mass says that the total mass of the substances after a chemical reaction equals the total mass before it.",
-   "description": "If no atom is lost, the total mass cannot change. Yet a log weighs kilograms and its ash weighs grams. The answer is that most of the log left as gases that nobody weighed. In 1756 Mikhail Lomonosov in Russia reported that metals heated in sealed glass vessels did not gain weight when no outside air could get in. From 1772 Antoine Lavoisier in France did the same with great care. With Marie-Anne Paulze Lavoisier keeping the laboratory records, he showed that a burning thing gains exactly the weight of the oxygen it takes from the air. So the cooking gas did not vanish. A full cylinder, burned with about 50 kilograms of oxygen, makes over 40 kilograms of carbon dioxide and over 20 kilograms of water vapour.",
+   "description": "If no atom is lost, the total mass cannot change, provided you weigh the gases too. A log weighs kilograms and its ash weighs grams. Most of the log left as gases that nobody weighed. In 1756 Mikhail Lomonosov in Russia heated metals in sealed glass vessels. They did not gain weight when no outside air could get in. From 1772 Antoine Lavoisier in France did the same, with Marie-Anne Paulze Lavoisier keeping the records. He showed that a burning thing gains exactly the weight of the oxygen it takes from the air. So the cooking gas did not vanish. Propane, a cooking gas, burns like this: C₃H₈ + 5O₂ → 3CO₂ + 4H₂O. A full cylinder, burned with about 50 kilograms of oxygen, makes over 40 kilograms of carbon dioxide and over 20 kilograms of water vapour.",
    "examples": [
-    "A rusty nail weighs more than the clean nail did, because oxygen atoms have been added.",
+    "A rusty nail weighs more than the clean nail did, because oxygen atoms have been added: 4Fe + 3O₂ → 2Fe₂O₃.",
     "A sealed bottle of curd setting on a scale would show no change in weight, though milk sugar is turning into acid inside."
    ],
    "perspectives": [
@@ -62,10 +62,10 @@
    "context": "This card explains why burnt things seem to lose mass, and how sealed vessels showed that they do not."
   },
   {
-   "concept": "A chemical equation is a sentence: what goes in, an arrow, and what comes out",
+   "concept": "An equation is a sentence",
    "status": "defined",
    "definition": "A chemical equation shows a reaction in formulas. The reactants, which are the starting substances, are written on the left of an arrow. The products, which are the new substances, are written on the right.",
-   "description": "To keep track of atoms, chemists write a reaction as a short sentence. Hydrogen gas reacts with oxygen gas to make water. In formulas: H₂ + O₂ → H₂O. The plus sign means 'reacts with'. The arrow means 'gives'. Now count. On the left there are two oxygen atoms, inside O₂. On the right there is one, inside H₂O. One oxygen atom seems to have vanished, and the rule says that cannot happen. So this sentence is not yet true to nature. It names the right substances and gets the amounts wrong. An equation like this is called unbalanced.",
+   "description": "Chemists write a reaction as a short sentence called an equation. Hydrogen gas reacts with oxygen gas to make water: H₂ + O₂ → H₂O. The plus sign means 'reacts with'. The arrow means 'gives'. The starting substances on the left are the reactants. The new substances on the right are the products. Now count the atoms. The left has two oxygen atoms, inside O₂. The right has one, inside H₂O. One oxygen atom seems to have vanished, and nature does not allow that. So this equation names the right substances but gets the amounts wrong. It is called unbalanced.",
    "examples": [
     "Carbon burning: C + O₂ → CO₂. Count one carbon atom and two oxygen atoms on each side. This one is already balanced.",
     "Reactants are like the things you put into a pressure cooker, and products are what you take out."
@@ -76,13 +76,13 @@
    "context": "This card shows how a reaction is written down and what it means for the sentence to be unbalanced."
   },
   {
-   "concept": "To balance an equation, change the big numbers in front and never the small numbers inside",
+   "concept": "How to balance an equation",
    "status": "defined",
    "definition": "Balancing means choosing how many of each molecule take part, so that each element has the same number of atoms on both sides. Those numbers are written in front of the formulas.",
-   "description": "How do we fix H₂ + O₂ → H₂O? It is tempting to write H₂O₂ on the right. That balances the atoms, but H₂O₂ is hydrogen peroxide, a different substance. The small numbers inside a formula say what the substance is, so they must stay. What we may change is how many molecules there are. Put a 2 in front of the water: two water molecules hold two oxygen atoms. Now they also hold four hydrogen atoms, so put a 2 in front of the hydrogen. The result is 2H₂ + O₂ → 2H₂O. Count again: four hydrogen atoms and two oxygen atoms on each side.",
+   "description": "To balance an equation, change the big numbers in front of the formulas and never the small numbers inside them. Take H₂ + O₂ → H₂O. You might write H₂O₂ on the right. That evens out the atoms, but H₂O₂ is hydrogen peroxide, a different substance. The small numbers say what a substance is, so they stay. Instead, change how many molecules there are. Put a 2 in front of the water, so the right side has two oxygen atoms. That makes four hydrogen atoms, so put a 2 in front of the hydrogen. The result is 2H₂ + O₂ → 2H₂O. Count again: four hydrogen atoms and two oxygen atoms on each side.",
    "examples": [
     "Make a table with one row for each element and two columns, 'left' and 'right'. The equation is balanced when every row matches.",
-    "Nitrogen and hydrogen make ammonia: N₂ + 3H₂ → 2NH₃. Two nitrogen atoms and six hydrogen atoms on each side."
+    "Nitrogen and hydrogen make ammonia: N₂ + 3H₂ → 2NH₃. That is two nitrogen atoms and six hydrogen atoms on each side."
    ],
    "perspectives": [],
    "one_view": "Balancing is counting, and a count has one right answer for the smallest whole numbers.",
@@ -90,10 +90,10 @@
    "context": "This card teaches the one rule of balancing: change how many molecules, never what the molecule is."
   },
   {
-   "concept": "A balanced equation is a recipe with fixed proportions",
+   "concept": "An equation is a recipe",
    "status": "defined",
    "definition": "The numbers in front of the formulas give the proportions in which substances react and form. The proportions stay the same at any scale.",
-   "description": "Read 2H₂ + O₂ → 2H₂O as a recipe. Two molecules of hydrogen and one of oxygen make two of water. A cook knows this kind of sentence. For one masala dosa she needs one dosa and one scoop of potato filling. For forty dosas she needs forty scoops. The recipe stays the same, and only the size of the batch changes. A reaction is stricter than a cook, though. A cook can add a little extra potato. Hydrogen and oxygen join only two to one, however much of each is offered. The study of these fixed proportions is called stoichiometry, a word that Jeremias Richter coined in 1792.",
+   "description": "Read 2H₂ + O₂ → 2H₂O as a recipe. Two molecules of hydrogen and one of oxygen make two of water. A cook knows this kind of sentence. For one masala dosa she needs one dosa and one scoop of potato filling. For forty dosas she needs forty scoops. Only the size of the batch changes. A reaction is stricter than a cook, though. A cook can add extra potato. Hydrogen and oxygen join only two to one, however much of each is offered. The study of these fixed proportions is called stoichiometry, a word that Jeremias Richter made up in 1792.",
    "examples": [
     "Two thousand hydrogen molecules need exactly one thousand oxygen molecules, and make two thousand water molecules.",
     "A rocket engine that burns hydrogen is loaded with hydrogen and oxygen in the proportion the equation gives, with a small planned extra of hydrogen."
@@ -104,10 +104,10 @@
    "context": "This card shows that a balanced equation can be read as a recipe."
   },
   {
-   "concept": "The ingredient that runs out first decides how much is made",
+   "concept": "The limiting reactant",
    "status": "defined",
    "definition": "The limiting reactant is the starting substance that is used up first. The reaction stops when it is gone, and the rest of the other reactants is left over.",
-   "description": "A recipe raises a new question: what if the kitchen has the wrong amounts? Suppose the cook has fifty dosas and only forty scoops of filling. She can make forty masala dosas, and ten plain dosas are left over. The filling set the limit. Reactions work the same way. If ten hydrogen molecules meet ten oxygen molecules, the hydrogen runs out first, because the recipe uses two hydrogen for each oxygen. Ten water molecules form, and five oxygen molecules are left with nothing to react with. Chemists in factories plan for this. They decide on purpose which ingredient should run out.",
+   "description": "The limiting reactant is the ingredient that runs out first, and it decides how much is made. Suppose a cook has fifty dosas and only forty scoops of filling. She makes forty masala dosas, and ten plain dosas are left over. Reactions work the same way. Take 2H₂ + O₂ → 2H₂O and mix ten hydrogen molecules with ten oxygen molecules. The recipe uses two hydrogen for each oxygen, so the hydrogen runs out first. Ten water molecules form, and five oxygen molecules are left with nothing to react with. Chemists in factories plan for this. They decide on purpose which ingredient should run out.",
    "examples": [
     "A gas stove with too little air has oxygen as its limiting reactant. The flame turns yellow and leaves soot, which is unburnt carbon.",
     "In the tablets that fizz in water, the fizzing stops when one of the two powders in the tablet is used up."
@@ -118,13 +118,13 @@
    "context": "This card explains what happens when the ingredients of a reaction are not in the recipe's proportions."
   },
   {
-   "concept": "Three balanced equations from an ordinary day: a flame, a rusting gate and a leaf",
+   "concept": "Equations from daily life",
    "status": "defined",
    "definition": "Any chemical reaction, however complicated it looks, can be written as a balanced equation in which every atom is accounted for.",
-   "description": "The same counting works on reactions all around you. Natural gas is mostly methane, and it burns like this: CH₄ + 2O₂ → CO₂ + 2H₂O. Check: one carbon, four hydrogen and four oxygen atoms on each side. Iron rusts like this: 4Fe + 3O₂ → 2Fe₂O₃. Four iron and six oxygen atoms on each side. A green leaf, using light, builds sugar like this: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂. Six carbon, twelve hydrogen and eighteen oxygen atoms on each side. The leaf's equation tells you something that surprises many people. Most of the mass of a tree was once carbon dioxide in the air.",
+   "description": "The same counting works on reactions all around you. Natural gas, mostly methane, burns like this: CH₄ + 2O₂ → CO₂ + 2H₂O. Check: one carbon, four hydrogen and four oxygen atoms on each side. Iron rusts like this: 4Fe + 3O₂ → 2Fe₂O₃. That is four iron and six oxygen atoms on each side. A green leaf uses light to build sugar like this: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂. That is six carbon, twelve hydrogen and eighteen oxygen atoms on each side. The leaf's equation holds a surprise. Most of the mass of a tree was once carbon dioxide in the air.",
    "examples": [
     "In the 1640s Jan van Helmont grew a willow in a weighed pot for five years. The tree gained about 74 kilograms and the soil lost only about 57 grams.",
-    "Your cells run the leaf's equation backwards to get energy from sugar. That is where the carbon dioxide in your breath comes from."
+    "Your cells run the leaf's equation backwards to get energy from sugar: C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O. That is where the carbon dioxide in your breath comes from."
    ],
    "perspectives": [],
    "one_view": "These equations are measured and agreed. Real rust and real leaves take many small steps, which the next card explains.",
@@ -132,12 +132,12 @@
    "context": "This card applies balancing to three reactions a child sees every day."
   },
   {
-   "concept": "What a balanced equation does not tell you",
+   "concept": "What equations leave out",
    "status": "defined",
    "definition": "A balanced equation gives the substances and their proportions. It does not give the speed of the reaction, the steps in between, or the energy.",
-   "description": "A balanced equation is a careful count, and a count leaves things out. The equation for rust looks the same whether the gate rusts in a week by the sea at Kanyakumari or in ten years in dry Jaisalmer. The equation for the leaf hides more than a hundred smaller steps and all the helper molecules that carry them out. An equation also does not say that a reaction will happen at all. Hydrogen and oxygen can sit mixed in a jar for years and do nothing until a spark arrives. Other lessons take up speed, energy and the balance between forward and backward reactions.",
+   "description": "A balanced equation is a careful count, and a count leaves things out. The equation for rust looks the same whether the gate rusts in a week by the sea at Kanyakumari or in ten years in dry Jaisalmer. The equation for the leaf hides more than a hundred smaller steps and all the helper molecules that carry them out. An equation also does not say that a reaction will happen at all. Hydrogen and oxygen, 2H₂ + O₂ → 2H₂O, can sit mixed in a jar for years and do nothing until a spark arrives. Other lessons take up speed, energy and the balance between forward and backward reactions.",
    "examples": [
-    "The equation for burning sugar is the same in a flame and in your muscles. In the body it happens in many small steps at 37 degrees Celsius.",
+    "The equation for burning sugar, C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O, is the same in a flame and in your muscles. In the body it happens in many small steps at 37 degrees Celsius.",
     "Two cooks can follow one recipe and take very different times."
    ],
    "perspectives": [],
@@ -146,10 +146,10 @@
    "context": "This card sets the limits of what a balanced equation can say."
   },
   {
-   "concept": "Atoms are far too small to count one by one, so chemists count by weighing",
+   "concept": "Counting by weighing",
    "status": "defined",
    "definition": "When things are identical and too many to count, you can find their number by weighing the whole lot and dividing by the weight of one.",
-   "description": "The recipe says two hydrogen molecules for each oxygen molecule. But nobody can pick up molecules and count them out. A single drop of water holds more molecules than there are grains of sand on a long beach. People already solve this kind of problem. A bank does not count a sack of one-rupee coins. It weighs the sack, because every coin weighs the same. A ration shop sells rice by the kilogram and never by the grain. If you know the weight of one, a weighing is a count. So a chemist needs one more fact: how much one atom of each element weighs compared with the others.",
+   "description": "Chemists count atoms by weighing them. The recipe says two hydrogen molecules for each oxygen molecule, but nobody can pick up molecules and count them out. One drop of water holds more molecules than there are grains of sand on a long beach. People already solve this kind of problem. A bank does not count a sack of one-rupee coins. It weighs the sack, because every coin weighs the same. A ration shop sells rice by the kilogram and never by the grain. If you know the weight of one, a weighing is a count. So a chemist needs one more fact: how much one atom of each element weighs compared with the others.",
    "examples": [
     "A hardware shop sells small nails by weight. The shopkeeper knows about how many are in 100 grams.",
     "If 100 grains of rice weigh about 2 grams, then 1 kilogram holds about 50,000 grains, and nobody had to count them."
@@ -160,10 +160,10 @@
    "context": "This card explains why chemists weigh substances in order to count atoms."
   },
   {
-   "concept": "Atoms of different elements have different masses: hydrogen 1, carbon 12, oxygen 16",
+   "concept": "Relative atomic mass",
    "status": "defined",
    "definition": "The relative atomic mass of an element tells how heavy one of its atoms is compared with atoms of other elements. Hydrogen is about 1, carbon 12 and oxygen 16.",
-   "description": "Atoms of one element are alike in mass, to a very good approximation, but the elements differ from each other. A carbon atom weighs as much as 12 hydrogen atoms. An oxygen atom weighs as much as 16. These numbers are printed in every box of the periodic table. They lead to a useful result. Take 12 grams of carbon and 16 grams of oxygen. Because each oxygen atom is heavier in the same proportion, the two heaps hold the same number of atoms. It is like a dozen lemons and a dozen coconuts. The two dozens have very different weights and the same count.",
+   "description": "Atoms of different elements have different masses. On the usual scale hydrogen is about 1, carbon 12 and oxygen 16. So a carbon atom weighs as much as 12 hydrogen atoms, and an oxygen atom as 16. Atoms of one element are alike in mass, to a very good approximation. These numbers are printed in every box of the periodic table. They give a useful result. Take 12 grams of carbon and 16 grams of oxygen. Each oxygen atom is heavier than a carbon atom in the same proportion, so the two heaps hold the same number of atoms. It is like a dozen lemons and a dozen coconuts: very different weights and the same count.",
    "examples": [
     "A water molecule, H₂O, has a mass of 1 + 1 + 16 = 18 on this scale.",
     "A carbon dioxide molecule, CO₂, has a mass of 12 + 16 + 16 = 44.",
@@ -175,10 +175,10 @@
    "context": "This card gives the atomic masses that turn a weighing into a count."
   },
   {
-   "concept": "The mole is a counting word, like a dozen, for about 602 thousand billion billion things",
+   "concept": "The mole",
    "status": "defined",
    "definition": "A mole is a fixed number of particles: 6.02214076 × 10²³, which is about 602 followed by 21 zeros. The mass of one mole of an element, in grams, is its relative atomic mass.",
-   "description": "A dozen means 12 and a gross means 144. Chemists needed a counting word big enough for atoms. The word is the mole. One mole is about 602,000,000,000,000,000,000,000 things. The number was chosen so that the arithmetic is easy. One mole of carbon atoms weighs 12 grams. One mole of oxygen atoms weighs 16 grams. One mole of water molecules weighs 18 grams, which is less than four teaspoons of water. So a chemist who wants equal numbers of carbon and oxygen atoms weighs out 12 grams of one and 16 grams of the other. Since 2019 the mole has been defined by this exact number.",
+   "description": "The mole is a counting word, like a dozen, for about 602 thousand billion billion things. A dozen means 12 and a gross means 144. Chemists needed a word big enough for atoms. One mole is about 602,000,000,000,000,000,000,000 things. The number was chosen to make the arithmetic easy. One mole of carbon atoms weighs 12 grams. One mole of oxygen atoms weighs 16 grams. One mole of water molecules weighs 18 grams, which is less than four teaspoons of water. So a chemist who wants equal numbers of carbon and oxygen atoms weighs out 12 grams of one and 16 grams of the other. Since 2019 the mole has been defined by this exact number.",
    "examples": [
     "One mole of table sugar weighs 342 grams, a little more than a third of a kilogram packet.",
     "One mole of table salt weighs about 58.5 grams, about ten level teaspoons."
@@ -197,10 +197,10 @@
    "context": "This card introduces the mole as the chemist's counting word."
   },
   {
-   "concept": "How big is a mole? Nobody could count that far, even with every person on Earth helping",
+   "concept": "How big is a mole?",
    "status": "defined",
    "definition": "The number of particles in one mole is called the Avogadro number. It is so large because atoms are so small.",
-   "description": "A number with 23 zeros is hard to picture, so try some sums. Suppose all 8 billion people on Earth counted atoms together, one each second, without sleeping. To count one mole they would need more than two million years. Or think of seconds. A mole of seconds is about a million times longer than the age of the universe. And yet a mole of water sits in the bottom of a tumbler. The two facts fit together only if a water molecule is almost unimaginably small. So the Avogadro number is a measure of the gap between the size of atoms and the size of the things you can hold.",
+   "description": "A mole is so big that nobody could count it, even with every person on Earth helping. Try some sums. Suppose all 8 billion people on Earth counted atoms together, one each second, without sleeping. To count one mole they would need more than two million years. Or think of seconds. A mole of seconds is about a million times longer than the age of the universe. And yet a mole of water sits in the bottom of a tumbler. Both facts are true only because a water molecule is almost unimaginably small. The Avogadro number measures the gap between the size of atoms and the size of things you can hold.",
    "examples": [
     "Indian texts had names for numbers of this size. The Lalitavistara, a Buddhist text, names the tallakshana, which is 1 followed by 53 zeros.",
     "One gram of gold holds about 3,000 billion billion atoms."
@@ -211,10 +211,10 @@
    "context": "This card gives a feel for how large the mole is and what that says about atoms."
   },
   {
-   "concept": "How the number was found, and the chemist who named the mole while doubting that atoms exist",
+   "concept": "How the number was found",
    "status": "defined",
    "definition": "The Avogadro number was first estimated in 1865 and measured well from 1908, by methods that agreed with each other.",
-   "description": "You may wonder how anyone found a number that large. In 1865 the Austrian teacher Josef Loschmidt made the first rough estimate, from how gases flow. Around 1900 the German chemist Wilhelm Ostwald gave the unit its name, 'Mol'. Yet Ostwald himself doubted that atoms were real. He thought they were a handy way of doing sums. Then, from 1908, the French physicist Jean Perrin watched tiny grains jiggle in water under a microscope. Following a theory of Albert Einstein, he worked out how many molecules must be knocking the grains about. He measured the number in several different ways and got nearly the same answer each time. Ostwald changed his mind.",
+   "description": "In 1865 the Austrian teacher Josef Loschmidt made the first rough estimate of the number. He worked it out from how gases flow. Around 1900 the German chemist Wilhelm Ostwald gave the unit its name, 'Mol'. Yet Ostwald himself doubted that atoms were real. He thought they were a handy way of doing sums. From 1908 the French physicist Jean Perrin watched tiny grains jiggle in water under a microscope. Following a theory of Albert Einstein, he worked out how many molecules must be knocking the grains about. He measured the number in several different ways and got nearly the same answer each time. Ostwald changed his mind.",
    "examples": [
     "Today the number is checked by counting the atoms in a nearly perfect ball of silicon, using X-rays to measure the spacing between atoms.",
     "Perrin suggested naming the number after Amedeo Avogadro, who had the first idea in 1811 and was mostly ignored in his lifetime."
@@ -233,10 +233,10 @@
    "context": "This card tells how the size of the mole was measured and how that settled an argument about atoms."
   },
   {
-   "concept": "A balanced equation can be read in moles, and then in grams",
+   "concept": "Equations in moles and grams",
    "status": "defined",
    "definition": "The numbers in front of the formulas in a balanced equation also give the number of moles of each substance. Multiplying by the mass of one mole gives grams.",
-   "description": "Now the recipe can go to the kitchen scale. Read 2H₂ + O₂ → 2H₂O as two moles of hydrogen, one mole of oxygen and two moles of water. A mole of H₂ weighs 2 grams, so two moles weigh 4 grams. A mole of O₂ weighs 32 grams. Two moles of water weigh 36 grams. So 4 grams of hydrogen and 32 grams of oxygen make 36 grams of water. The masses add up, as the law of conservation of mass says they must. This is how an engineer knows how much of each raw material to order for a factory.",
+   "description": "A balanced equation can be read in moles, and then in grams. Read 2H₂ + O₂ → 2H₂O as two moles of hydrogen, one mole of oxygen and two moles of water. A mole of H₂ weighs 2 grams, so two moles weigh 4 grams. A mole of O₂ weighs 32 grams. Two moles of water weigh 36 grams. So 4 grams of hydrogen and 32 grams of oxygen make 36 grams of water. The masses add up, as the law of conservation of mass says they must. This is how an engineer knows how much of each raw material to order for a factory.",
    "examples": [
     "C + O₂ → CO₂ reads as 12 grams of carbon and 32 grams of oxygen giving 44 grams of carbon dioxide.",
     "So burning 1 kilogram of carbon makes about 3.7 kilograms of carbon dioxide. Most of that weight is oxygen from the air.",
@@ -248,10 +248,10 @@
    "context": "This card joins the balanced equation and the mole, so that a recipe in atoms becomes a recipe in grams."
   },
   {
-   "concept": "Concentration tells how much is dissolved in how much",
+   "concept": "Concentration",
    "status": "defined",
    "definition": "The concentration of a solution is the amount of dissolved substance in a stated amount of solution, such as grams in each litre.",
-   "description": "Many reactions happen in water, so chemists must count dissolved particles too. A pinch of salt in a tumbler and the same pinch in a bucket are the same amount of salt. What differs is how crowded the salt ions are. That crowding is the concentration. We state it as an amount in a volume. Sea water holds about 35 grams of salt in each kilogram, which is 3.5 parts in 100, or 3.5 per cent. Your blood holds about 0.9 per cent. The number matters. An oral rehydration packet is made to be stirred into exactly one litre of clean water. With less water the drink is too salty for a sick child's body.",
+   "description": "Concentration tells how much is dissolved in how much. Many reactions happen in water, so chemists must count dissolved particles too. Salt dissolves in water: NaCl → Na+ + Cl−. This says each salt unit splits into a sodium ion and a chloride ion. A pinch of salt in a tumbler and the same pinch in a bucket are the same amount of salt. What differs is how crowded the ions are. That crowding is the concentration. Sea water holds about 35 grams of salt in each kilogram, which is 3.5 per cent. Your blood holds about 0.9 per cent. The number matters. An oral rehydration packet is made to be stirred into exactly one litre of clean water. With less water the drink is too salty for a sick child's body.",
    "examples": [
     "A packet of oral rehydration salts in India usually weighs about 20.5 grams and is meant for one litre of water.",
     "Vinegar from a shop is about 4 to 5 per cent acid in water.",
@@ -263,10 +263,10 @@
    "context": "This card explains what it means for a solution to be strong or weak."
   },
   {
-   "concept": "Parts per million: a way to state very small concentrations",
+   "concept": "Parts per million",
    "status": "defined",
    "definition": "One part per million, written 1 ppm, means one part of a substance in a million parts of the whole. In water it is one milligram in each litre.",
-   "description": "Some substances matter at concentrations far below one per cent. Writing 0.0001 per cent invites mistakes, so chemists count in millions. One part per million is one milligram of a substance in a kilogram of the whole. A litre of water weighs a kilogram, so in water 1 ppm is one milligram in a litre. To feel how small that is, think of time. One second is one part per million of about eleven and a half days. For still smaller amounts there are parts per billion. One second is one part per billion of nearly 32 years.",
+   "description": "Parts per million is a way to state very small concentrations. Some substances matter at amounts far below one per cent. Writing 0.0001 per cent invites mistakes, so chemists count in millions. One part per million is one milligram of a substance in a kilogram of the whole. A litre of water weighs a kilogram, so in water 1 ppm is one milligram in a litre. To feel how small that is, think of time. One second is one part per million of about eleven and a half days. For still smaller amounts there are parts per billion. One second is one part per billion of nearly 32 years.",
    "examples": [
     "Drinking water labels and water test reports give fluoride, nitrate and iron in milligrams per litre, which is the same as ppm.",
     "The '916' stamped on gold jewellery is the same kind of number on a smaller scale: 916 parts of gold in every 1,000 parts by weight."
@@ -277,10 +277,10 @@
    "context": "This card introduces parts per million and gives a way to picture it."
   },
   {
-   "concept": "A few parts per million can decide health and climate: fluoride, arsenic and carbon dioxide",
+   "concept": "Tiny amounts, big effects",
    "status": "defined",
    "definition": "Some substances help or harm at concentrations of a few parts per million or less, so safe limits are set in these units.",
-   "description": "Why would anyone care about one part in a million? Because bodies and the atmosphere respond to very small proportions. A little fluoride in drinking water hardens teeth. In India the standard asks for no more than 1 milligram per litre, with 1.5 as the outer limit. In parts of Telangana, Andhra Pradesh and Rajasthan, well water holds several times that, and over years the extra fluoride damages teeth and bones. Arsenic in well water in West Bengal is counted in parts per billion. The World Health Organization's guide value is 10. Carbon dioxide in the air was about 280 ppm before factories. It is now above 420 ppm, and that change is heating the Earth.",
+   "description": "Bodies and the atmosphere respond to very small proportions, so a few parts per million can decide health and climate. A little fluoride in drinking water hardens teeth. In India the standard asks for no more than 1 milligram per litre, with 1.5 as the outer limit. In parts of Telangana, Andhra Pradesh and Rajasthan, well water holds several times that, and over years the extra fluoride damages teeth and bones. Arsenic in well water in West Bengal is counted in parts per billion. The World Health Organization's guide value is 10. Carbon dioxide in the air was about 280 ppm before factories. It is now above 420 ppm, and that change is heating the Earth.",
    "examples": [
     "Charles David Keeling began measuring carbon dioxide at Mauna Loa in Hawaii in 1958, and the record has continued ever since.",
     "Village women trained as water testers in several Indian states use small kits to check wells for fluoride."
@@ -299,13 +299,13 @@
    "context": "This card shows why such small concentrations are worth measuring, with examples from India."
   },
   {
-   "concept": "Dilution has a floor: keep diluting, and you run out of molecules",
+   "concept": "Dilution has a floor",
    "status": "defined",
    "definition": "Because matter is made of separate molecules, a solution cannot be diluted without end. Past a certain point a sample holds, on average, less than one molecule of the dissolved substance.",
-   "description": "If ppm and ppb exist, can a solution go on getting weaker for ever? Try it on paper. Dissolve one mole of sugar, 342 grams, in water. Take a tenth of the solution and top it up with fresh water. The new lot holds a tenth of the sugar molecules. Do this again and again. Each step removes one zero from that number with 23 zeros. After 23 steps only about six sugar molecules remain in your lot. After the next step there is, on average, less than one. From then on, most lots are only water. So the Avogadro number sets a floor under dilution.",
+   "description": "If you keep diluting, you run out of molecules. Try it on paper. Dissolve one mole of sugar, 342 grams, in water. Take a tenth of the solution and top it up with fresh water. The new lot holds a tenth of the sugar molecules. Do this again and again. Each step removes one zero from the number with 23 zeros. After 23 steps only about six sugar molecules remain in your lot. After the next step there is, on average, less than one. From then on, most lots are only water. So the Avogadro number sets a floor under dilution.",
    "examples": [
     "After six tenfold steps a solution is at one part per million and still holds an enormous number of molecules.",
-    "A substance that is one molecule in a litre of water is there, and no instrument yet built for ordinary use would find it."
+    "A substance that is one molecule in a litre of water is there, and no ordinary test could find it."
    ],
    "perspectives": [],
    "one_view": "This is arithmetic that follows from the measured Avogadro number. What it means for remedies made by extreme dilution is argued, and that argument is given under 'Challenging views'.",
@@ -313,10 +313,10 @@
    "context": "This card shows that dilution cannot go on for ever, because molecules come in whole numbers."
   },
   {
-   "concept": "'None' is never measured: every test has a smallest amount it can find",
+   "concept": "Detection limits",
    "status": "defined",
    "definition": "The detection limit of a test is the smallest amount of a substance that the test can reliably find. A result of 'not detected' means 'less than this limit'.",
-   "description": "The floor under dilution raises a question about measuring. When a water report says 'arsenic: nil', does the water hold none at all? No test can show that. Every test has a smallest amount it can find. A simple strip may find arsenic only above 10 parts per billion. A large laboratory machine may find a thousand times less. Below that, the machine reads nothing, and the water may still hold many millions of arsenic atoms in each glass. Careful laboratories do not write 'nil'. They write 'below the detection limit' and state the limit. So 'none' in a report is a statement about the test as much as about the water.",
+   "description": "A result of 'none' is never measured, because every test has a smallest amount it can find. When a water report says 'arsenic: nil', does the water hold none at all? No test can show that. A simple strip may find arsenic only above 10 parts per billion. A large laboratory machine may find a thousand times less. Below its limit, the machine reads nothing, and the water may still hold many millions of arsenic atoms in each glass. Careful laboratories do not write 'nil'. They write 'below the detection limit' and state the limit. So 'none' in a report is a statement about the test as much as about the water.",
    "examples": [
     "People can smell geosmin, the substance behind the smell of first rain on dry soil, at a few parts per trillion. For that substance the human nose is a very sensitive detector.",
     "Sports laboratories can now find traces of a banned substance that were invisible to the tests of twenty years ago."
@@ -327,10 +327,10 @@
    "context": "This card explains what a laboratory really means when it reports that nothing was found."
   },
   {
-   "concept": "Today single atoms can be seen, moved and counted one by one",
+   "concept": "Seeing single atoms",
    "status": "defined",
    "definition": "Instruments built since 1981 can detect individual atoms on a surface and count individual ions in a beam.",
-   "description": "For most of history, atoms could only be counted by the mole. That changed in 1981, when Gerd Binnig and Heinrich Rohrer in Switzerland built the scanning tunnelling microscope. It feels a surface with a needle whose tip is a single atom wide. In 1989 Don Eigler in the United States used such a needle to slide 35 xenon atoms into place and spell the letters IBM. Other machines, called mass spectrometers, turn atoms into ions and count them as they arrive. So the two ends now meet. The atoms that Ostwald doubted can be pushed around one by one, and the counts agree with the mole.",
+   "description": "Today single atoms can be seen, moved and counted one by one. For most of history, atoms could only be counted by the mole. That changed in 1981, when Gerd Binnig and Heinrich Rohrer in Switzerland built the scanning tunnelling microscope. It feels a surface with a needle whose tip is a single atom wide. In 1989 Don Eigler in the United States used such a needle to slide 35 xenon atoms into place and spell the letters IBM. Other machines, called mass spectrometers, turn atoms into ions and count them as they arrive. So the two ends now meet. The atoms that Ostwald doubted can be pushed around one by one, and the counts agree with the mole.",
    "examples": [
     "Carbon dating of an old seed or bone works by counting rare carbon atoms in a mass spectrometer.",
     "The 'breath test' used in some hospitals counts particular molecules in the air a patient breathes out."
@@ -650,31 +650,31 @@
   {
    "term": "chemical reaction",
    "meaning": "A change in which atoms change partners, so that new substances are made.",
-   "example": "When cooking gas burns, it joins with oxygen and makes carbon dioxide and water.",
+   "example": "When iron rusts, iron and oxygen make iron oxide: 4Fe + 3O₂ → 2Fe₂O₃.",
    "art": "Two kinds of atom swapping partners."
   },
   {
    "term": "reactant",
    "meaning": "A substance that goes into a reaction. It is written on the left of an equation.",
-   "example": "In burning, the fuel and the oxygen are the reactants.",
+   "example": "When methane burns, CH₄ and O₂ are the reactants.",
    "art": "Two arrows going into a reaction."
   },
   {
    "term": "product",
    "meaning": "A substance that is made in a reaction. It is written on the right of an equation.",
-   "example": "Carbon dioxide and water are the products of burning a fuel.",
+   "example": "When methane burns, CO₂ and H₂O are the products: CH₄ + 2O₂ → CO₂ + 2H₂O.",
    "art": "An arrow leaving a reaction towards two pots."
   },
   {
    "term": "conservation of mass",
    "meaning": "The rule that the total mass after a reaction equals the total mass before it, when everything is weighed, including gases.",
-   "example": "A sealed jar with a burnt stick weighs the same before and after.",
+   "example": "A sealed jar with a burning stick inside weighs the same before and after.",
    "art": "A sealed jar on a balance, level before and after."
   },
   {
    "term": "chemical equation",
    "meaning": "A reaction written in formulas, with the reactants on the left of an arrow and the products on the right.",
-   "example": "2H₂ + O₂ → 2H₂O says that hydrogen and oxygen make water.",
+   "example": "C + O₂ → CO₂ says that carbon and oxygen make carbon dioxide.",
    "art": "A line of formulas with an arrow."
   },
   {
@@ -716,7 +716,7 @@
   {
    "term": "mole",
    "meaning": "A fixed number of particles, 602 thousand billion billion, that chemists use as a counting word, as we use dozen for 12.",
-   "example": "A mole of carbon atoms weighs 12 grams.",
+   "example": "One mole of carbon atoms weighs 12 grams, and one mole of oxygen atoms weighs 16 grams.",
    "art": "A small heap of black powder next to a number 6.02 × 10²³."
   },
   {
@@ -775,31 +775,31 @@
   },
   {
    "term": "fluoride",
-   "meaning": "A substance with the element fluorine in it, which in small amounts makes teeth stronger.",
-   "example": "Most toothpaste has a fluoride in it.",
+   "meaning": "A substance made with the element fluorine. In small amounts it makes teeth stronger.",
+   "example": "Toothpaste with fluoride in it helps to protect a child's teeth.",
    "art": "A toothpaste tube."
   },
   {
    "term": "arsenic",
    "meaning": "A poisonous element. Small amounts in drinking water, taken for many years, can harm health, so safe limits are set.",
-   "example": "In some places, well water has arsenic in it, and people test it.",
+   "example": "Water testers check well water for arsenic, and report it in parts per billion.",
    "art": "A hand pump with a test strip beside it."
   },
   {
    "term": "carbon dioxide",
-   "meaning": "A substance made of one carbon atom and two oxygen atoms. It is made when fuels burn and when living beings use food, and plants take it in.",
-   "example": "You breathe out carbon dioxide with every breath.",
+   "meaning": "A substance made of one carbon atom and two oxygen atoms, written CO₂. It is made when fuels burn and when living beings use food, and plants take it in.",
+   "example": "When a leaf builds sugar, it takes in carbon dioxide: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂.",
    "art": "A breath leaving a child's mouth."
   },
   {
    "term": "phlogiston",
-   "meaning": "An old idea, from before about 1780 CE, that burning lets out a substance called phlogiston. It was shown wrong when burnt metals were found to weigh more.",
+   "meaning": "An old idea, from before about 1780 CE, that burning lets out a substance called phlogiston. It was shown wrong when burnt metals were found to weigh more, because they take oxygen from the air.",
    "example": "People once said wood loses weight in fire because phlogiston escapes.",
    "art": "A cloud labelled phlogiston leaving a burning log, crossed out."
   },
   {
    "term": "mass spectrometer",
-   "meaning": "A machine that weighs single particles by how they bend in a magnetic field.",
+   "meaning": "A machine that weighs single atoms and molecules by how they bend in a magnetic field.",
    "example": "A mass spectrometer can tell a carbon atom from an oxygen atom by weight.",
    "art": "A long metal tube with a curved path inside."
   },
@@ -1626,7 +1626,7 @@
       "Water turned into iron"
      ],
      "a": 2,
-     "why": "Rust is iron joined with oxygen, so it weighs more than the iron alone. The atoms of oxygen were taken from the air.",
+     "why": "Rust is iron joined with oxygen, so it weighs more than the iron alone: 4Fe + 3O₂ → 2Fe₂O₃. The oxygen atoms were taken from the air.",
      "outcome": 0
     },
     {
@@ -1737,7 +1737,7 @@
      "p": "A log burns and leaves a small heap of ash. Explain why the ash weighs less, though no atoms are lost.",
      "lines": 3,
      "a": "Most of the log's atoms joined with oxygen and left as gases, such as carbon dioxide and water vapour, into the air. If you weighed those gases too, the total mass would be the same.",
-     "why": "A strong answer names the gases and says they were not weighed.",
+     "why": "A strong answer names the gases and says they were not weighed. For the carbon in the log, C + O₂ → CO₂ shows the carbon leaving as a gas.",
      "outcome": 0
     },
     {
@@ -1845,7 +1845,7 @@
       "3",
       "three"
      ],
-     "why": "The right side has 4 + 3 = 7 oxygen atoms, and the alcohol already has 1, so 6 more are needed, which is 3 O₂. This is balancing on paper only.",
+     "why": "The right side has 4 + 3 = 7 oxygen atoms, and the alcohol already has 1, so 6 more are needed, which is 3 O₂. This is balancing on paper only. The balanced equation is C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O.",
      "outcome": 1
     },
     {
@@ -2015,7 +2015,7 @@
       "It has too many atoms"
      ],
      "a": 1,
-     "why": "H₂O₂ is hydrogen peroxide, a different substance from water. Balancing changes the number of molecules, never what the molecule is.",
+     "why": "H₂O₂ is hydrogen peroxide, a different substance from water. Balancing changes the number of molecules, never what the molecule is. The right way is 2H₂ + O₂ → 2H₂O.",
      "outcome": 1
     },
     {
@@ -2392,11 +2392,11 @@
  ],
  "applications": [
   "A pharmacist in Madurai measures how many milligrams of a medicine are in a spoon of syrup, and that is a concentration. A child gets less than an adult because the amount is matched to the body.",
-  "A farmer in Punjab buys a bag of plant food labelled with percentages of nitrogen, phosphorus and potassium. She works out how many kilograms of each go on her field from the percentages.",
+  "A farmer in Punjab buys a bag of plant food labelled with percentages of nitrogen, phosphorus and potassium. She works out how many kilograms of each go on her field from the percentages. The nitrogen in the bag can come from ammonia, made as N₂ + 3H₂ → 2NH₃.",
   "A water-quality worker in Bengal tests well water for arsenic. She reports in parts per billion, so a safe limit can be compared with what the test finds.",
   "A cook in a sweet shop in Mysuru scales a recipe from one kilogram to fifty. She multiplies every amount by the same number, as a chemist scales an equation.",
   "A dentist chooses a toothpaste with a stated strength of fluoride in ppm, so a child gets enough to help the teeth and not too much.",
-  "A factory worker counts atoms in a reaction by weighing the starting powders, because nobody can count atoms one by one."
+  "A factory worker counts atoms in a reaction by weighing the starting powders, because nobody can count atoms one by one. For N₂ + 3H₂ → 2NH₃, she weighs out 28 grams of nitrogen for every 6 grams of hydrogen."
  ],
  "jokes": [
   {
@@ -2608,6 +2608,62 @@
    "mins": 2,
    "youtube": "aa-m8a-jZ0k",
    "why": "To see how small one part per million is, using a picture anyone can follow."
+  },
+  {
+   "title": "Law of conservation of mass",
+   "channel": "Khan Academy India - English",
+   "mins": 3,
+   "youtube": "rnpy_SHsMNg",
+   "why": "To hear why the total mass stays the same when atoms only change partners.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Chemical equations (Middle school chemistry)",
+   "channel": "Khan Academy",
+   "mins": 8,
+   "youtube": "_c6wm4jl8BU",
+   "why": "To see how a reaction is written as reactants, an arrow and products.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Balancing chemical equations",
+   "channel": "Khan Academy",
+   "mins": 5,
+   "youtube": "TUuABq95BBM",
+   "why": "To watch the numbers in front of formulas chosen until each atom count matches.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Visually understanding balancing chemical equations",
+   "channel": "Khan Academy",
+   "mins": 5,
+   "youtube": "HbIdp5DURJA",
+   "why": "To see balancing drawn as pictures of atoms on both sides of the arrow.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Worked examples: Balancing chemical equations (Middle school chemistry)",
+   "channel": "Khan Academy",
+   "mins": 8,
+   "youtube": "Z2IOoAhQbX4",
+   "why": "To follow several equations being balanced one after another.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "The mole and Avogadro's number",
+   "channel": "Khan Academy",
+   "mins": 4,
+   "youtube": "_Su9Fij7TMQ",
+   "why": "To hear the mole and the Avogadro number explained as a counting word.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Worked example: Calculating the amount of product formed from a limiting reactant",
+   "channel": "Khan Academy",
+   "mins": 6,
+   "youtube": "cVqEfuJBVd8",
+   "why": "To see which starting substance runs out first and how much product that allows.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
   }
  ],
  "buy": [

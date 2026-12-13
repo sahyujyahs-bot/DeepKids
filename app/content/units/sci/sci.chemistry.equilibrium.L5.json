@@ -4,12 +4,12 @@
  "level": 5,
  "cards_mins": 20,
  "summary": {
-  "text": "Stir salt into water and it disappears, until a point where no more will go in. From then on the water looks still, yet salt is leaving the heap and landing on it at the same speed. Many reactions do the same, running forwards and backwards at once and settling where the two speeds match. In this lesson you build such a balance from two tumblers and two straws, and watch a salt crystal change shape without changing weight. Then you learn the rule for tipping a balance, and see it at work in a factory, a cave, your blood and the sea.",
+  "text": "A reversible reaction runs forwards and backwards at once. It settles where the two speeds match, a state called equilibrium. Nothing has stopped there: every bit made is matched by a bit unmade, so the amounts hold steady. A settled reaction can be pushed by changing the amounts, the temperature or the pressure, and a catalyst only makes it settle sooner. Ammonia, N2 + 3 H2 ⇌ 2 NH3, shows all of this in one factory.",
   "art": "A girl moving water between two tumblers with a wide straw and a thin straw, with the water levels marked."
  },
  "intro": {
   "hook": "A glass of water will take no more sugar. Has the dissolving stopped, or only gone quiet?",
-  "text": "Many reactions you have met go one way and finish. Burning paper is like that. But a great many reactions never finish. They reach a point where nothing seems to change, and they stay there, with both directions still running underneath. In this lesson you build that settled state with water, so that you can see why it happens. You find out that the settling point belongs to the reaction, and that it can be moved. Factories, caves, your blood and the sea all depend on how it moves.",
+  "text": "You will move water between two tumblers with a wide straw and a thin straw until the levels stop changing. You will leave a salt crystal in a jar for three days and watch its shape change while its weight stays the same. Then you will tip balances with more of a substance, heat and squeezing, and look for them in a factory, a cave, your blood and the sea.",
   "art": "A spoon standing in a glass of water with a layer of sugar sitting on the bottom."
  },
  "outcomes": [
@@ -24,57 +24,57 @@
  "terms": [
   {
    "term": "Reaction",
-   "meaning": "A reaction is a change in which substances swap their pieces around and come out as different substances.",
-   "example": "Vinegar poured on cooking soda reacts, and the fizz is a new gas.",
-   "art": "A simple labelled picture for the word 'Reaction': Vinegar poured on cooking soda reacts, and the fizz is a new gas."
+   "meaning": "A change in which substances rearrange their pieces and come out as different substances.",
+   "example": "Baking soda and vinegar fizz, and the gas is new: NaHCO3 + CH3COOH → CH3COONa + H2O + CO2.",
+   "art": "A simple labelled picture for the word 'Reaction': Baking soda and vinegar fizz, and the gas is new: NaHCO3 + CH3COOH → CH3COONa + H2O + CO2."
   },
   {
    "term": "Product",
-   "meaning": "A product is a new substance made in a reaction.",
-   "example": "The fizz of vinegar on cooking soda is a new gas, and the gas is a product.",
-   "art": "A simple labelled picture for the word 'Product': The fizz of vinegar on cooking soda is a new gas, and the gas is a product."
+   "meaning": "A new substance made in a reaction.",
+   "example": "When methane burns, CH4 + 2 O2 → CO2 + 2 H2O, the carbon dioxide and the water are the products.",
+   "art": "A simple labelled picture for the word 'Product': When methane burns, CH4 + 2 O2 → CO2 + 2 H2O, the carbon dioxide and the water are the products."
   },
   {
    "term": "Reversible reaction",
-   "meaning": "A reversible reaction is one whose products can turn back into the substances they were made from.",
-   "example": "Hydrated copper sulphate turns white when heated and blue again when water is added.",
-   "art": "A simple labelled picture for the word 'Reversible reaction': Hydrated copper sulphate turns white when heated and blue again when water is added."
+   "meaning": "A reaction whose products can turn back into the substances they were made from.",
+   "example": "CuSO4·5H2O ⇌ CuSO4 + 5 H2O: heat turns the blue crystals white, and water turns them blue again.",
+   "art": "A simple labelled picture for the word 'Reversible reaction': CuSO4·5H2O ⇌ CuSO4 + 5 H2O: heat turns the blue crystals white, and water turns them blue again."
   },
   {
    "term": "Closed container",
-   "meaning": "A closed container is one that nothing can get into or out of, and a balance only settles properly in one.",
+   "meaning": "A container that nothing can get into or out of. A balance settles properly only in one.",
    "example": "A stoppered flask is closed, and an open pan on a stove is not.",
    "art": "A simple labelled picture for the word 'Closed container': A stoppered flask is closed, and an open pan on a stove is not."
   },
   {
    "term": "Rate",
-   "meaning": "The rate of a reaction is how fast it goes, measured as an amount changed in a stretch of time.",
-   "example": "A rate of two grams a minute means two grams change every minute.",
-   "art": "A simple labelled picture for the word 'Rate': A rate of two grams a minute means two grams change every minute."
+   "meaning": "How fast a reaction goes, measured as an amount changed in a stretch of time.",
+   "example": "A car going 40 kilometres in an hour has a rate of 40 kilometres an hour. A reaction rate is the same idea, such as 2 grams of marble dissolving each minute.",
+   "art": "A simple labelled picture for the word 'Rate': A car going 40 kilometres in an hour has a rate of 40 kilometres an hour. A reaction rate is the same idea, such as 2 grams of marble dissolving each minute."
   },
   {
    "term": "Equilibrium",
-   "meaning": "Equilibrium is the settled state where the forward and backward rates are equal, so the amounts hold steady.",
-   "example": "In a sealed bottle of fizzy drink, gas keeps leaving the liquid and returning to it at the same speed, so the bubbles seem still.",
-   "art": "A simple labelled picture for the word 'Equilibrium': In a sealed bottle of fizzy drink, gas keeps leaving the liquid and returning to it at the same speed, so the bubbles seem still."
+   "meaning": "The settled state in which the forward and backward rates are equal, so the amounts hold steady.",
+   "example": "In a sealed bottle of fizzy drink, CO2(aq) ⇌ CO2(g) runs both ways at the same speed, so the bubbles seem still.",
+   "art": "A simple labelled picture for the word 'Equilibrium': In a sealed bottle of fizzy drink, CO2(aq) ⇌ CO2(g) runs both ways at the same speed, so the bubbles seem still."
   },
   {
    "term": "Settling point",
-   "meaning": "The settling point is how far a reaction has gone when it reaches its balance.",
-   "example": "Some reactions settle with nearly everything turned into product, and others settle with hardly any.",
-   "art": "A simple labelled picture for the word 'Settling point': Some reactions settle with nearly everything turned into product, and others settle with hardly any."
+   "meaning": "How far a reaction has gone when it reaches its balance.",
+   "example": "A burning candle settles with almost everything turned into product. Chalk in water settles with hardly any dissolved.",
+   "art": "A simple labelled picture for the word 'Settling point': A burning candle settles with almost everything turned into product. Chalk in water settles with hardly any dissolved."
   },
   {
    "term": "Equilibrium constant",
-   "meaning": "The equilibrium constant is the one number chemists write for a reaction's settling point at a given temperature.",
-   "example": "Two reactions at the same temperature can have very different equilibrium constants.",
-   "art": "A simple labelled picture for the word 'Equilibrium constant': Two reactions at the same temperature can have very different equilibrium constants."
+   "meaning": "The one number chemists write for a reaction's settling point at a given temperature, worked out from the amounts at balance.",
+   "example": "For CH3COOH + C2H5OH ⇌ CH3COOC2H5 + H2O, K = [ester] × [water] ÷ ([acid] × [alcohol]), about 4 at room temperature.",
+   "art": "A simple labelled picture for the word 'Equilibrium constant': For CH3COOH + C2H5OH ⇌ CH3COOC2H5 + H2O, K = [ester] × [water] ÷ ([acid] × [alcohol]), about 4 at room temperature."
   },
   {
    "term": "Marked atom",
-   "meaning": "A marked atom is an atom that instruments can follow, because it is slightly heavier than usual or gives out faint rays.",
-   "example": "Marked atoms added to a settled mixture turn up on both sides.",
-   "art": "A simple labelled picture for the word 'Marked atom': Marked atoms added to a settled mixture turn up on both sides."
+   "meaning": "An atom that instruments can follow, because it is slightly heavier than usual or gives out faint rays.",
+   "example": "Marked sodium added to settled salt water soon turns up in the crystals and in the water alike.",
+   "art": "A simple labelled picture for the word 'Marked atom': Marked sodium added to settled salt water soon turns up in the crystals and in the water alike."
   },
   {
    "term": "Atom",
@@ -90,63 +90,63 @@
   },
   {
    "term": "Dissolve",
-   "meaning": "To dissolve is to break up into pieces so small that they spread through a liquid and cannot be seen.",
-   "example": "Salt dissolves in water, and sand does not.",
-   "art": "A simple labelled picture for the word 'Dissolve': Salt dissolves in water, and sand does not."
+   "meaning": "To break up into pieces so small that they spread through a liquid and cannot be seen.",
+   "example": "Salt dissolves in water, NaCl(s) → Na+(aq) + Cl−(aq), and sand does not.",
+   "art": "A simple labelled picture for the word 'Dissolve': Salt dissolves in water, NaCl(s) → Na+(aq) + Cl−(aq), and sand does not."
   },
   {
    "term": "Saturated solution",
-   "meaning": "A saturated solution is one where solid dissolves and lands back at the same speed.",
+   "meaning": "A solution in which solid dissolves and lands back at the same speed, so no more will dissolve.",
    "example": "Water at 25 degrees Celsius goes no further than 36 grams of salt for every 100 grams of water.",
    "art": "A simple labelled picture for the word 'Saturated solution': Water at 25 degrees Celsius goes no further than 36 grams of salt for every 100 grams of water."
   },
   {
    "term": "Crystal",
-   "meaning": "A crystal is a solid whose pieces sit in a regular pattern, such as a grain of salt.",
+   "meaning": "A solid whose pieces sit in a regular pattern, such as a grain of salt.",
    "example": "A crystal of rock salt has sharp corners and flat faces.",
    "art": "A simple labelled picture for the word 'Crystal': A crystal of rock salt has sharp corners and flat faces."
   },
   {
    "term": "Le Chatelier's rule",
-   "meaning": "Le Chatelier's rule says that a settled reaction which is pushed will move in whichever direction undoes part of the push.",
-   "example": "Pour in extra of a starting substance and the reaction uses some of the extra up.",
-   "art": "A simple labelled picture for the word 'Le Chatelier's rule': Pour in extra of a starting substance and the reaction uses some of the extra up."
+   "meaning": "The rule that a settled reaction which is pushed will move in whichever direction undoes part of the push.",
+   "example": "Add more N2 to N2 + 3 H2 ⇌ 2 NH3, and some of it is used up making more NH3.",
+   "art": "A simple labelled picture for the word 'Le Chatelier's rule': Add more N2 to N2 + 3 H2 ⇌ 2 NH3, and some of it is used up making more NH3."
   },
   {
    "term": "Pressure",
-   "meaning": "Pressure is how hard a gas presses on the walls of its container, and squeezing a gas into less room raises it.",
+   "meaning": "How hard a gas presses on the walls of its container. Squeezing a gas into less room raises it.",
    "example": "A cycle pump raises the pressure inside a tyre until the tyre goes hard.",
    "art": "A simple labelled picture for the word 'Pressure': A cycle pump raises the pressure inside a tyre until the tyre goes hard."
   },
   {
    "term": "Catalyst",
-   "meaning": "A catalyst is something that makes a reaction go faster without being used up, and it leaves the settling point alone.",
+   "meaning": "Something that makes a reaction go faster without being used up. It leaves the settling point alone.",
    "example": "Iron is the catalyst used for making ammonia in a factory.",
    "art": "A simple labelled picture for the word 'Catalyst': Iron is the catalyst used for making ammonia in a factory."
   },
   {
    "term": "Enzyme",
-   "meaning": "An enzyme is a catalyst made by a living being, which makes one reaction in a body go faster.",
+   "meaning": "A catalyst made by a living being, which makes one reaction in a body go faster.",
    "example": "An enzyme in saliva speeds up the breaking down of starch.",
    "art": "A simple labelled picture for the word 'Enzyme': An enzyme in saliva speeds up the breaking down of starch."
   },
   {
    "term": "Ammonia",
-   "meaning": "Ammonia is a gas made of nitrogen and hydrogen, and fertiliser for crops is made from it.",
-   "example": "Factories make ammonia from nitrogen in the air and hydrogen.",
-   "art": "A simple labelled picture for the word 'Ammonia': Factories make ammonia from nitrogen in the air and hydrogen."
+   "meaning": "A gas made of nitrogen and hydrogen, with the formula NH3. Fertiliser for crops is made from it.",
+   "example": "Bacteria in the root bumps of pulses make ammonia from the nitrogen of the air.",
+   "art": "A simple labelled picture for the word 'Ammonia': Bacteria in the root bumps of pulses make ammonia from the nitrogen of the air."
   },
   {
    "term": "Fertiliser",
-   "meaning": "A fertiliser is a substance added to soil to give plants the nitrogen and other food they need.",
-   "example": "Much fertiliser is made from ammonia.",
-   "art": "A simple labelled picture for the word 'Fertiliser': Much fertiliser is made from ammonia."
+   "meaning": "A substance added to soil to give plants the nitrogen and other food they need.",
+   "example": "Urea, made from ammonia, is spread on fields of rice and wheat.",
+   "art": "A simple labelled picture for the word 'Fertiliser': Urea, made from ammonia, is spread on fields of rice and wheat."
   },
   {
    "term": "Limestone",
-   "meaning": "Limestone is a rock made of the same chalky substance as shells.",
-   "example": "Rainwater with carbon dioxide in it slowly dissolves limestone and hollows out caves.",
-   "art": "A simple labelled picture for the word 'Limestone': Rainwater with carbon dioxide in it slowly dissolves limestone and hollows out caves."
+   "meaning": "A rock made of calcium carbonate, the same chalky substance as shells.",
+   "example": "Rainwater with carbon dioxide in it slowly dissolves limestone, CaCO3 + H2O + CO2 ⇌ Ca2+ + 2 HCO3−, and hollows out caves.",
+   "art": "A simple labelled picture for the word 'Limestone': Rainwater with carbon dioxide in it slowly dissolves limestone, CaCO3 + H2O + CO2 ⇌ Ca2+ + 2 HCO3−, and hollows out caves."
   },
   {
    "term": "Stalactite",
@@ -156,27 +156,27 @@
   },
   {
    "term": "Carbon dioxide",
-   "meaning": "Carbon dioxide is the gas you breathe out, made of one carbon atom and two oxygen atoms.",
-   "example": "Rainwater picks up carbon dioxide as it soaks through soil.",
-   "art": "A simple labelled picture for the word 'Carbon dioxide': Rainwater picks up carbon dioxide as it soaks through soil."
+   "meaning": "The gas you breathe out, made of one carbon atom and two oxygen atoms, written CO2.",
+   "example": "Burning charcoal makes it: C + O2 → CO2.",
+   "art": "A simple labelled picture for the word 'Carbon dioxide': Burning charcoal makes it: C + O2 → CO2."
   },
   {
    "term": "Haemoglobin",
-   "meaning": "Haemoglobin is the red substance in blood that picks up oxygen in the lungs and lets it go in the rest of the body.",
-   "example": "The red of your blood comes from haemoglobin.",
-   "art": "A simple labelled picture for the word 'Haemoglobin': The red of your blood comes from haemoglobin."
+   "meaning": "The red substance in blood that picks up oxygen in the lungs and lets it go in the rest of the body.",
+   "example": "In the lungs, Hb + 4 O2 ⇌ Hb(O2)4 runs towards the right, and in a working muscle it runs back.",
+   "art": "A simple labelled picture for the word 'Haemoglobin': In the lungs, Hb + 4 O2 ⇌ Hb(O2)4 runs towards the right, and in a working muscle it runs back."
   },
   {
    "term": "Acid",
-   "meaning": "An acid is a sour substance that turns certain dyes a particular colour and reacts with chalk and with metals.",
-   "example": "Lemon juice and vinegar are both acids that we use in food.",
-   "art": "A simple labelled picture for the word 'Acid': Lemon juice and vinegar are both acids that we use in food."
+   "meaning": "A sour substance that gives a proton to water, turns certain dyes a particular colour, and reacts with chalk and with metals, such as lemon juice and vinegar.",
+   "example": "Hydrochloric acid, the acid in a stomach, gives a proton to water: HCl + H2O → Cl− + H3O+.",
+   "art": "A simple labelled picture for the word 'Acid': Hydrochloric acid, the acid in a stomach, gives a proton to water: HCl + H2O → Cl− + H3O+."
   },
   {
    "term": "pH",
-   "meaning": "The pH is a number that tells how acid a liquid is, and a lower number means more acid.",
-   "example": "The sea's surface has fallen by about 0.1 on the pH scale.",
-   "art": "A simple labelled picture for the word 'pH': The sea's surface has fallen by about 0.1 on the pH scale."
+   "meaning": "A number that tells how acid a liquid is. A lower number means more acid.",
+   "example": "The sea's surface has fallen by about 0.1 on the pH scale since factories began.",
+   "art": "A simple labelled picture for the word 'pH': The sea's surface has fallen by about 0.1 on the pH scale since factories began."
   },
   {
    "term": "Steady state",
@@ -187,14 +187,14 @@
  ],
  "explanations": [
   {
-   "concept": "Some reactions run forwards and backwards at once",
+   "concept": "Reactions that go both ways",
    "status": "defined",
    "definition": "In a chemical reaction, substances turn into new substances, called products. In a reversible reaction the products also turn back, in the same container.",
-   "description": "In a chemical reaction, substances change into new ones. We call the new ones products. Some reactions go one way only. A burnt chapati will never turn back into dough. But a great many reactions can go both ways. Put the starting substances in a closed container, and they turn into products. Put only the products in, and they turn back into the starting substances. Put everything in together, and both changes go on at once, side by side. Products are being made and unmade in the same container at the same moment. Chemists call such a reaction reversible. This is not rare or strange. It only seems strange because the reactions taught first are usually the ones that finish.",
+   "description": "Many reactions go one way only. A burnt chapati never turns back into dough. But a great many reactions can go both ways. Put the starting substances in a closed container and they turn into products. Put only the products in and they turn back into the starting substances. Put both in together and both changes run at once, side by side. Chemists call this a reversible reaction, and write it with a double arrow, as in A + B ⇌ C. The arrow to the right is the forward direction, and the arrow to the left is the backward one. This is not rare. It only seems strange because the reactions taught first are usually the ones that finish.",
    "examples": [
-    "In a sealed bottle of fizzy drink, gas leaves the liquid and gas returns to the liquid, both at once. The Class 5 lesson on changes that can be undone looks at this bottle.",
-    "Steam passed over hot iron makes iron oxide and hydrogen. Hydrogen passed over hot iron oxide makes iron and steam again. This is done in factories and laboratories, never at home.",
-    "Water in a closed bottle keeps turning into vapour, and vapour keeps turning back into water, so the bottle never dries out."
+    "In a sealed bottle of fizzy drink, CO2(aq) ⇌ CO2(g): gas leaves the liquid and gas returns to it, both at once. The Class 5 lesson on changes that can be undone looks at this bottle.",
+    "Hot iron and steam make iron oxide and hydrogen. Hydrogen over hot iron oxide makes iron and steam again. Together: 3 Fe + 4 H2O ⇌ Fe3O4 + 4 H2. This is done in factories and laboratories, never at home.",
+    "Water in a closed bottle keeps turning into vapour and back: H2O(l) ⇌ H2O(g). So the bottle never dries out."
    ],
    "perspectives": [],
    "one_view": "Both directions have been measured separately for hundreds of reactions, so no chemist disputes that reactions can run both ways.",
@@ -202,14 +202,14 @@
    "context": "This card says what a reversible reaction is. Every later card is about what such reactions do."
   },
   {
-   "concept": "A settled reaction has not stopped: the two directions have reached the same speed",
+   "concept": "Settled is not stopped",
    "status": "defined",
    "definition": "The rate of a reaction is how much changes in each second. A reaction is at equilibrium when its forward rate and its backward rate are equal, so the amounts hold steady.",
-   "description": "Watch a reversible reaction in a closed container. After a while everything goes quiet. The colour stops changing, and the amounts stop changing. It is tempting to say the reaction is over. It is not over. Think about the speed of each direction. Chemists call the speed a rate: how much changes in each second. At the start there is plenty of starting substance, so the forward rate is high. There is almost no product, so the backward rate is low. As product builds up, the forward rate falls and the backward rate rises. A moment comes when the two rates are equal. From then on, every bit of product made is matched by a bit unmade. The amounts hold steady while both directions keep running. Chemists call this state equilibrium.",
+   "description": "Watch a reversible reaction in a closed container. After a while everything goes quiet. The colour stops changing and the amounts stop changing. It is tempting to say the reaction is over, but it is not. Each direction has a speed, which chemists call a rate: how much changes in each second. At the start there is plenty of starting substance, so the forward rate is high. There is almost no product, so the backward rate is low. As product builds up, the forward rate falls and the backward rate rises. Then the two rates become equal. Every bit of product made is matched by a bit unmade, so the amounts hold steady while both directions keep running. This state is called equilibrium.",
    "examples": [
     "A shop has as many people walking in as walking out. The number inside stays the same, and nobody is standing still.",
-    "On a graph, the forward rate is a line that falls, and the backward rate is a line that rises. Where the lines meet, both run on level together.",
-    "A coloured gas mixture in a sealed flask keeps the same shade for years, though its molecules never stop reacting both ways."
+    "On a graph, the forward rate is a line that falls and the backward rate is a line that rises. Where the lines meet, both run on level together.",
+    "In a sealed flask, brown nitrogen dioxide and colourless dinitrogen tetroxide change into each other: N2O4 ⇌ 2 NO2. The brown shade stops changing, yet molecules keep switching both ways. Flasks like this are made only in laboratories, because the gas is poisonous."
    ],
    "perspectives": [],
    "one_view": "That a balance means equal rates, and not zero rates, has been tested directly. The card on marked atoms tells how.",
@@ -217,13 +217,12 @@
    "context": "This card gives the main idea of the lesson: steady amounts come from equal speeds, and not from stopping."
   },
   {
-   "concept": "Two tumblers and two straws show why the speeds must become equal",
+   "concept": "Two tumblers and two straws",
    "status": "defined",
    "definition": "When the amount moved each round depends on how much is there, two opposite movements always end up equal. In the Two Straw Transfer, the levels then hold steady.",
-   "description": "You can build a balance from water. Stand two tumblers side by side, A full and B empty. Each round, dip a wide straw to the bottom of A, close the top with a finger, and carry that water to B. In the same round, carry water from B back to A with a thin straw. A straw lifts a column as tall as the water it stands in. So at first the wide straw carries a lot, and the thin straw carries nothing. As A falls and B rises, the wide straw carries less each round, and the thin straw carries more. After about 60 rounds, the two straws carry the same amount. From then on the levels do not move, though you keep moving water. The two tumblers have reached a balance.",
+   "description": "You can build a balance from water. Stand two tumblers side by side, A full and B empty. Each round, dip a wide straw to the bottom of A, close the top with a finger, and carry that water to B. In the same round, carry water from B back to A with a thin straw. A straw lifts a column as tall as the water it stands in. So at first the wide straw carries a lot and the thin straw carries nothing. As A falls and B rises, the wide straw carries less each round and the thin straw carries more. After about 60 rounds, the two straws carry the same amount. From then on the levels do not move, though you keep moving water. Think of it as A ⇌ B: the water in A stands for the starting substance and the water in B for the product.",
    "examples": [
     "With tumblers about 5 centimetres across and 150 millilitres of water, the wide straw lifts about 8 millilitres out of A in the first round.",
-    "The amount moved follows the level. A reaction behaves the same way: the more of a substance there is, the faster it reacts.",
     "A spoon would not work as a model. A spoon lifts the same amount whatever the level, so the two movements would never become equal."
    ],
    "perspectives": [],
@@ -232,13 +231,13 @@
    "context": "This card explains, with the lesson's own investigation, why a reversible reaction settles."
   },
   {
-   "concept": "Marked atoms prove that both directions keep running after the amounts have settled",
+   "concept": "Marked atoms",
    "status": "defined",
    "definition": "A marked atom is an atom of the same element that instruments can tell apart, because it is slightly heavier or gives out rays. Marked atoms added to one side of a settled reaction later turn up on both sides.",
-   "description": "In the tumblers you can see your own hands moving the water. In a real reaction nobody can see the molecules. So how do we know a settled reaction is still running? Chemists use marked atoms. Some atoms of an element are slightly heavier than the usual kind, or give out faint rays. Instruments can pick them out, and they react in the same way as ordinary atoms. Let a reaction settle. Then add a tiny amount of one substance made with marked atoms. The total amounts do not change. But after a while the marked atoms are found in the substances on both sides. They can only have got there by being carried forwards and backwards. So both directions are still running.",
+   "description": "In the tumblers you can see your own hands moving the water. In a real reaction nobody can see the molecules. So how do we know a settled reaction is still running? Chemists use marked atoms. Some atoms of an element are slightly heavier than the usual kind, or give out faint rays. Instruments can pick them out, and they react in the same way as ordinary atoms. Let a reaction settle. Then add a tiny amount of one substance made with marked atoms. The total amounts do not change. But after a while the marked atoms are found in the substances on both sides. They can only have got there by being carried forwards and backwards, so both directions are still running.",
    "examples": [
     "Put a drop of ink in tumbler A after the levels have settled. Keep doing rounds. The levels stay put, and the colour spreads into B.",
-    "Drop a salt crystal made with marked sodium atoms into salt water that can dissolve no more. Marked atoms soon appear in the water, though the amount of solid stays the same.",
+    "Drop a salt crystal made with marked sodium atoms into salt water that can dissolve no more. NaCl(s) ⇌ Na+(aq) + Cl−(aq) keeps running both ways, so marked sodium soon appears in the water, though the amount of solid stays the same.",
     "George de Hevesy, a Hungarian chemist, developed the use of marked atoms from about 1913 CE. He received the Nobel Prize in Chemistry in 1943 CE."
    ],
    "perspectives": [],
@@ -247,14 +246,14 @@
    "context": "This card gives the evidence that a balance is busy, which the eye alone cannot give."
   },
   {
-   "concept": "Where a reaction settles is its own fact, and it is rarely halfway",
+   "concept": "Where a reaction settles",
    "status": "defined",
    "definition": "Each reversible reaction, at a given temperature, settles at its own point. Chemists write that point as a number, called the equilibrium constant. It does not depend on which side you start from.",
-   "description": "Does a balance always land halfway? Look at the tumblers. The opening of the wide straw is about 4 times as big as the opening of the thin straw (it is about twice as wide across). For the two straws to carry equal amounts, the thin straw needs a column 4 times as tall. So B settles about 4 times as high as A. Start with all the water in B instead, and the levels end in the same place. The straws set the settling point. The starting point does not. Real reactions are like this. Some settle with nearly everything turned into product, so they look finished. Others settle after hardly moving, so they look as if nothing happened. Each reaction has its own settling point at a given temperature. Chemists measure it and write it as one number.",
+   "description": "Does a balance always land halfway? Look at the tumblers. The wide straw is about twice as wide across as the thin one, so its opening is about 4 times as big. For the two straws to carry equal amounts, the thin straw needs a column 4 times as tall. So B settles about 4 times as high as A. Start with all the water in B instead, and the levels end in the same place. The straws set the settling point. Real reactions are like this. Some settle with nearly everything turned into product, so they look finished. Others settle after hardly moving, so they look as if nothing happened. Chemists measure each reaction's settling point at a given temperature and write it as one number, called the equilibrium constant. For N2 + 3 H2 ⇌ 2 NH3 it is K = [NH3]² ÷ ([N2] × [H2]³). The brackets mean the amount in each litre at balance.",
    "examples": [
-    "Making ammonia from nitrogen and hydrogen settles well short of finished, which is why factories struggle with it.",
-    "Chalk in water settles almost at the start, because very little chalk dissolves.",
-    "A reaction that makes a fruity-smelling substance called an ester, from an acid and an alcohol, settles with roughly two-thirds turned into product."
+    "Making ammonia, N2 + 3 H2 ⇌ 2 NH3, settles well short of finished, which is why factories struggle with it.",
+    "Chalk in water, CaCO3 ⇌ Ca2+ + CO3 2−, settles almost at the start, because very little chalk dissolves.",
+    "An acid and an alcohol make a fruity-smelling ester: CH3COOH + C2H5OH ⇌ CH3COOC2H5 + H2O. This reaction settles with roughly two-thirds turned into product."
    ],
    "perspectives": [
     {
@@ -270,14 +269,13 @@
    "context": "This card shows that 'reversible' tells you how a reaction behaves, and not how much product you will get."
   },
   {
-   "concept": "Saturated means a balance, and not a full container",
+   "concept": "Saturated means balanced",
    "status": "defined",
    "definition": "A solution is saturated when solid is dissolving into the water and coming back out of the water at the same rate.",
-   "description": "Stir salt into a glass of water, spoon after spoon. At some point no more will go in, and grains lie on the bottom. People say the water is full. That is not quite right. Two things are happening at the same speed. Salt is leaving the grains and going into the water. Dissolved salt is landing back on the grains. Early on, the leaving is faster, so the heap shrinks. As the water holds more salt, the landing speeds up. When landing keeps pace with leaving, the heap stops shrinking. Chemists call the water saturated. At 25 degrees Celsius this happens at 36 grams of salt for every 100 grams of water. Warm the water and the figure changes, because heat changes the two speeds by different amounts.",
+   "description": "Stir salt into a glass of water, spoon after spoon. At some point no more will go in, and grains lie on the bottom. People say the water is full. That is not quite right. Two things are happening at the same speed: NaCl(s) ⇌ Na+(aq) + Cl−(aq). Salt leaves the grains and goes into the water, and dissolved salt lands back on the grains. Early on, the leaving is faster, so the heap shrinks. As the water holds more salt, the landing speeds up. When the two match, the heap stops shrinking, and chemists call the water saturated. At 25 degrees Celsius this happens at 36 grams of salt for every 100 grams of water. Warm the water and the figure changes, because heat changes the two speeds by different amounts. For salt the change is small, and for sugar it is large.",
    "examples": [
     "A heap of salt left for a week in a covered glass of saturated salt water still weighs about what it did.",
-    "Tea takes more sugar when it is hot than after it has gone cold.",
-    "For salt, warming changes the figure only a little. For sugar, warming changes it a great deal."
+    "Tea takes more sugar when it is hot than after it has gone cold."
    ],
    "perspectives": [],
    "one_view": "No chemist disputes this account. Disagreements are only about how to measure the figure for each substance accurately.",
@@ -285,10 +283,10 @@
    "context": "This card shows that dissolving until no more will dissolve is a balance of two speeds."
   },
   {
-   "concept": "A crystal in a saturated solution changes its shape and keeps its weight",
+   "concept": "A crystal that changes shape",
    "status": "defined",
    "definition": "In a saturated solution, pieces leave a crystal and pieces land on it at the same rate. They do not leave and land in the same places, so the shape changes while the amount stays the same.",
-   "description": "Here is a test you can run for the busy balance. Make salt water that can dissolve no more. Put in one large crystal of rock salt, cover the jar, and leave it for three days. If dissolving had stopped, nothing could happen to the crystal. Look closely afterwards. Sharp corners have become rounder, and some flat faces have grown. In a jar of mixed sizes, small crystals shrink and large ones grow. Yet the total weight of solid has hardly changed. Tiny pieces of salt keep leaving the crystal, and other pieces keep landing on it. Leaving is easier from corners, and landing is easier on some faces. So the crystal is slowly rebuilt in a new shape.",
+   "description": "Here is a test you can run for the busy balance. Make salt water that can dissolve no more. Put in one large crystal of rock salt, cover the jar, and leave it for three days. If dissolving had stopped, nothing could happen to the crystal. Look closely afterwards. Sharp corners have become rounder, and some flat faces have grown. In a jar of mixed sizes, small crystals shrink and large ones grow. Yet the total weight of solid has hardly changed. NaCl(s) ⇌ Na+(aq) + Cl−(aq) runs both ways: tiny pieces of salt keep leaving the crystal, and other pieces keep landing on it. Leaving is easier from corners, and landing is easier on some faces. So the crystal is slowly rebuilt in a new shape.",
    "examples": [
     "Kalkandu, the rock sugar sold in Indian shops, is made by letting sugar crystals grow slowly on threads in a strong syrup.",
     "On the salt pans near Thoothukudi in Tamil Nadu, salt lands on the floor of a pan as the sun takes water away. The same is done in Kutch in Gujarat.",
@@ -300,13 +298,13 @@
    "context": "This card gives a slow kitchen test that shows a saturated solution is still busy."
   },
   {
-   "concept": "Le Chatelier's rule: push a balance, and it moves to undo part of the push",
+   "concept": "Le Chatelier's rule",
    "status": "defined",
    "definition": "Le Chatelier's rule says that when a reaction at balance is changed from outside, it shifts in the direction that undoes part of the change.",
-   "description": "A balance can be moved. Go back to the settled tumblers and pour extra water into A. Now A is higher than before, so the wide straw carries more each round. Water moves from A to B until the two straws match again. The new levels are both higher, and B is again about 4 times as high as A. Part of the water you added has been moved away. Only part: A still ends higher than before. In 1884 Henry Le Chatelier, a French chemist, stated this as a rule for reactions. Change one condition of a reaction at balance, and the reaction shifts in the direction that undoes part of your change. The rule tells which way things will move. The rule does not say why.",
+   "description": "A balance can be moved. Go back to the settled tumblers and pour extra water into A. Now A is higher than before, so the wide straw carries more each round. Water moves from A to B until the two straws match again. The new levels are both higher, and B is again about 4 times as high as A. Part of the water you added has been moved away. Only part: A still ends higher than before. In 1884 Henry Le Chatelier, a French chemist, stated this as a rule for reactions. Change one condition of a reaction at balance, and the reaction shifts in the direction that undoes part of your change. The rule tells which way things will move. It does not say why.",
    "examples": [
-    "Add more of a starting substance to a settled reaction, and some of it is used up to make more product.",
-    "Take some product away, and the reaction makes more product.",
+    "Add more A and B to a settled A + B ⇌ C. Some of the extra is used up, so more C forms.",
+    "Take some C away from the same reaction, and the reaction makes more C.",
     "Ferdinand Braun, a German physicist, reached the same idea in 1887. Some books call it the rule of Le Chatelier and Braun."
    ],
    "perspectives": [],
@@ -315,12 +313,12 @@
    "context": "This card gives the rule for tipping a balance. The next three cards use it on the three kinds of push."
   },
   {
-   "concept": "Push one: add or take away one of the substances",
+   "concept": "Push one: change the amounts",
    "status": "defined",
    "definition": "Adding a starting substance speeds the forward direction, so more product forms. Removing a product slows the backward direction, with the same result.",
-   "description": "The easiest push is to change an amount. Suppose a reaction has settled, and you add more of one starting substance. The forward direction now has more to work with, so it speeds up. The backward direction has not changed yet. So product builds up. More product speeds the backward direction, until the two rates are equal again. The reaction has settled at a new point, with more product than before. Taking a product away works too. The backward direction slows, because there is less to turn back. The forward direction carries on, and makes more. If the product keeps being taken away, the reaction can never settle. The reaction keeps running forwards until the starting substances are nearly gone.",
+   "description": "The easiest push is to change an amount. Take N2 + 3 H2 ⇌ 2 NH3 at balance, and add more N2. The forward direction now has more to work with, so it speeds up. The backward direction has not changed yet, so NH3 builds up. More NH3 speeds the backward direction, until the two rates are equal again. The reaction has settled at a new point, with more NH3 than before. Taking a product away works too. The backward direction slows, because there is less NH3 to turn back, and the forward direction carries on making more. If the product keeps being taken away, the reaction never settles. It keeps running forwards until the starting substances are nearly gone.",
    "examples": [
-    "Wet clothes dry on a line because wind carries the water vapour away. The vapour cannot return to the cloth, so water keeps leaving.",
+    "Wet clothes dry on a line because wind carries the water vapour away: H2O(l) ⇌ H2O(g). The vapour cannot return to the cloth, so water keeps leaving.",
     "In a covered pot, water vapour does return, and the food stays moist.",
     "Factories often remove the product as it forms, so that the reaction keeps working and does not settle."
    ],
@@ -330,14 +328,13 @@
    "context": "This card explains the first kind of push with the two rates, and shows how to stop a reaction from settling."
   },
   {
-   "concept": "Push two: heat it or cool it",
+   "concept": "Push two: heat or cool",
    "status": "defined",
-   "definition": "Every reversible reaction gives out heat in one direction and takes heat in the other. Heating shifts the balance in the direction that takes heat in. Cooling shifts it the other way.",
-   "description": "The second push is temperature. Every reversible reaction gives out heat in one direction. In the other direction the same reaction takes heat in. Suppose the forward direction gives out heat. Now heat the container. The balance shifts in the direction that takes heat in, which here is backwards. So there is less product. Cool the container, and the balance shifts forwards, giving more product. But there is a catch. In the cold, molecules move slowly, and both directions slow down. So the reaction takes a very long time to settle. For many useful reactions, a good settling point and a good speed pull opposite ways. The chemist must choose a middle temperature and accept a compromise.",
+   "definition": "Heating a reversible reaction shifts the balance towards the direction that takes heat in, and cooling shifts it the other way. Temperature is the one push that changes the settling number itself.",
+   "description": "The second push is temperature. Every reversible reaction gives out heat in one direction and takes heat in the other. Making ammonia gives out heat going forwards: N2 + 3 H2 ⇌ 2 NH3 + heat. Now heat the container. The balance shifts in the direction that takes heat in, which here is backwards, so there is less NH3. Cool the container, and the balance shifts forwards, giving more NH3. But there is a catch. In the cold, molecules move slowly, and both directions slow down, so the reaction takes a very long time to settle. For many useful reactions, a good settling point and a good speed pull opposite ways. The chemist must choose a middle temperature and accept a compromise. Unlike the other pushes, a change of temperature changes the settling number itself, the equilibrium constant.",
    "examples": [
-    "Making ammonia gives out heat. So a hotter reactor ends with less ammonia, and a colder one is far too slow.",
-    "Sugar dissolving in water takes heat in. So hot water dissolves more sugar than cold water does.",
-    "Unlike the other pushes, a change of temperature changes the settling number itself, the equilibrium constant."
+    "Making ammonia gives out heat, so a hotter reactor ends with less ammonia, and a colder one is far too slow.",
+    "Sugar dissolving takes heat in: sugar(s) + heat ⇌ sugar(aq). So hot water dissolves more sugar than cold water does."
    ],
    "perspectives": [],
    "one_view": "The behaviour is measured and agreed. The usual wording of the rule for this push is what some teachers criticise.",
@@ -348,11 +345,11 @@
    "concept": "Push three: squeeze the gases",
    "status": "defined",
    "definition": "When a reaction among gases has fewer gas molecules on one side, squeezing the container shifts the balance towards that side.",
-   "description": "The third push works only for gases. A gas fills its container, and its molecules press on the walls. That push on the walls is called pressure. More molecules in the same space means more pressure. Count the gas molecules on each side of a reaction. Making ammonia joins 1 molecule of nitrogen with 3 molecules of hydrogen. Together they make 2 molecules of ammonia. So 4 gas molecules become 2. Now squeeze the container. The balance shifts towards the side with fewer molecules, which is the ammonia side. Fewer molecules press less on the walls, so part of the squeeze is undone. Release the squeeze, and the balance shifts back. If both sides have the same number of gas molecules, squeezing changes nothing.",
+   "description": "The third push works only for gases. A gas fills its container, and its molecules press on the walls. That push on the walls is called pressure. More molecules in the same space means more pressure. Count the gas molecules on each side of a reaction. In N2 + 3 H2 ⇌ 2 NH3, 1 molecule of nitrogen and 3 of hydrogen make 2 of ammonia, so 4 gas molecules become 2. Now squeeze the container. The balance shifts towards the side with fewer molecules, the ammonia side. Fewer molecules press less on the walls, so part of the squeeze is undone. Release the squeeze, and the balance shifts back. If both sides have the same number of gas molecules, squeezing changes nothing.",
    "examples": [
-    "An ammonia factory works at about two hundred times the pressure of the air around you, to get more ammonia.",
-    "Higher pressure gives more ammonia. It also needs thicker and costlier steel, so the factory settles on a compromise.",
-    "Open a bottle of fizzy drink and the squeeze is released. The balance shifts towards gas, and bubbles pour out of the liquid."
+    "An ammonia factory works at about two hundred times the pressure of the air around you, to get more ammonia. Higher pressure needs thicker and costlier steel, so the factory settles on a compromise.",
+    "Open a bottle of fizzy drink and the squeeze is released. In CO2(aq) ⇌ CO2(g) the balance shifts towards gas, and bubbles pour out of the liquid.",
+    "H2 + I2 ⇌ 2 HI has 2 gas molecules on each side, so squeezing it does not change how much HI forms."
    ],
    "perspectives": [],
    "one_view": "The direction of this shift is measured and agreed for reactions among gases.",
@@ -360,14 +357,14 @@
    "context": "This card explains the third kind of push, by counting gas molecules on each side."
   },
   {
-   "concept": "A catalyst changes the speed and never the settling point",
+   "concept": "Catalysts change speed, not the end point",
    "status": "defined",
    "definition": "A catalyst is a substance that makes a reaction faster without being used up. A catalyst speeds both directions equally, so the balance is reached sooner, at the same place.",
-   "description": "A catalyst is a substance that makes a reaction go faster, and is not used up. Many people expect a catalyst to give more product. A catalyst does not do that. A catalyst opens an easier path between the starting substances and the products. An easier path is easier in both directions. So the forward rate and the backward rate are raised together. The two rates become equal sooner, and at exactly the same place as before. In the tumblers, this is like doing your rounds twice as fast. The levels settle in half the time, at the same heights. So a catalyst saves time and never gives more product. Factories still depend on catalysts. A reaction that settles in seconds and not in years can be put to work.",
+   "description": "A catalyst is a substance that makes a reaction go faster and is not used up. Many people expect a catalyst to give more product. It does not. A catalyst opens an easier path between the starting substances and the products. An easier path is easier in both directions. So the forward rate and the backward rate are raised together. The two rates become equal sooner, and at exactly the same place as before. N2 + 3 H2 ⇌ 2 NH3 with an iron catalyst settles at the same mixture as without one, only faster. In the tumblers, this is like doing your rounds twice as fast: the same heights, in half the time. Factories still depend on catalysts, because a reaction that settles in seconds and not in years can be put to work.",
    "examples": [
     "Finely divided iron speeds the making of ammonia, and does not change how much ammonia forms.",
-    "The same reaction run with a catalyst and without one settles at the same place.",
-    "Enzymes are the catalysts of living cells. The enzyme in saliva that breaks down starch speeds the reaction, and does not move its settling point."
+    "Enzymes are the catalysts of living cells. The enzyme in saliva that breaks down starch speeds the reaction, and does not move its settling point.",
+    "The enzyme catalase, found in living cells, speeds 2 H2O2 → 2 H2O + O2 so that the harmful hydrogen peroxide is broken down quickly."
    ],
    "perspectives": [],
    "one_view": "This follows from measured rates in both directions, and no working chemist disputes it.",
@@ -375,13 +372,13 @@
    "context": "This card clears up the commonest mistake about balances: faster does not mean more."
   },
   {
-   "concept": "The ammonia factory: living with a poor settling point",
+   "concept": "Making ammonia in a factory",
    "status": "defined",
    "definition": "Nitrogen and hydrogen join to make ammonia in a reversible reaction with a poor settling point. Factories use all three pushes and a catalyst, and send the unreacted gas round again and again.",
-   "description": "Now use every idea at once. Plants need nitrogen to grow. The air is full of nitrogen, but most plants cannot take it from the air. Ammonia, made from nitrogen and hydrogen, can be turned into fertiliser. The trouble is the settling point. Under easy conditions, almost no ammonia forms. So a factory pushes. The gases are squeezed hard, which favours ammonia. They are kept at 400 to 450 degrees Celsius, hot enough to be quick, though heat costs some ammonia. An iron catalyst brings the balance sooner. Even so, only about 15 parts in every 100 of the gas become ammonia on one pass. The gas is then cooled until the ammonia turns liquid and is drained away. The leftover gas goes round again, until nearly all has been used.",
+   "description": "Now use every idea at once. Plants need nitrogen to grow. The air is full of nitrogen, but most plants cannot take it from the air. Ammonia, made from nitrogen and hydrogen, can be turned into fertiliser: N2 + 3 H2 ⇌ 2 NH3. The trouble is the settling point. Under easy conditions, almost no ammonia forms. So a factory pushes. The gases are squeezed hard, which favours ammonia. They are kept at 400 to 450 degrees Celsius, hot enough to be quick, though heat costs some ammonia. An iron catalyst brings the balance sooner. Even so, only about 15 parts in every 100 of the gas become ammonia on one pass. The gas is then cooled until the ammonia turns liquid and is drained away. The leftover gas goes round again, until nearly all has been used.",
    "examples": [
     "Fritz Haber and his co-worker Robert Le Rossignol, in Karlsruhe in Germany, showed in 1908 and 1909 that the reaction could be made to work. Carl Bosch then built the first factories.",
-    "India makes ammonia at fertiliser plants such as FACT near Kochi in Kerala. Much of it becomes urea for fields of rice and wheat.",
+    "India makes ammonia at fertiliser plants such as FACT near Kochi in Kerala. Much of it becomes urea for fields of rice and wheat: CO2 + 2 NH3 ⇌ CO(NH2)2 + H2O.",
     "Certain soil bacteria make ammonia from the air at ordinary temperature and pressure, with an enzyme. They live in the root bumps of groundnut, peas and other pulses."
    ],
    "perspectives": [
@@ -398,14 +395,14 @@
    "context": "This card shows the three pushes and the catalyst working together in one real factory."
   },
   {
-   "concept": "The same balance hollows out caves and builds the stone icicles inside them",
+   "concept": "Caves and stalactites",
    "status": "defined",
    "definition": "Limestone, water and carbon dioxide react to make a dissolved substance, and the reaction also runs backwards. Where carbon dioxide is plentiful, the rock dissolves. Where carbon dioxide escapes, the rock forms again.",
-   "description": "A balance can be tipped by nature too. Limestone is a rock made of the same chalky substance as shells. Rainwater soaking through soil picks up carbon dioxide, the gas you breathe out. Water with carbon dioxide in it slowly dissolves limestone. That is push one: more carbon dioxide, so more rock dissolves. Over a very long time, the water hollows out caves. Inside a cave, the water drips from the roof into open air. Carbon dioxide escapes from each drop. Now the push is the other way, and a tiny bit of rock forms again. Drop after drop, a stone icicle grows down from the roof. Geologists call it a stalactite. A stalactite often grows less than a millimetre in a year.",
+   "description": "A balance can be tipped by nature too. Limestone is a rock made of calcium carbonate, the same chalky substance as shells. Rainwater soaking through soil picks up carbon dioxide, the gas you breathe out. Then CaCO3 + H2O + CO2 ⇌ Ca2+ + 2 HCO3− runs to the right, and the rock dissolves. That is push one: more carbon dioxide, so more rock dissolves. Over a very long time, the water hollows out caves. Inside a cave, the water drips from the roof into open air. Carbon dioxide escapes from each drop, and the equation runs to the left. A tiny bit of rock forms again. Drop after drop, a stone icicle grows down from the roof. Geologists call it a stalactite, and it often grows less than a millimetre in a year.",
    "examples": [
     "The Borra Caves, in the hills near Visakhapatnam in Andhra Pradesh, were hollowed out of limestone and are full of such stone shapes.",
-    "The white crust inside a kettle in a hard-water town forms the same way. Heating drives carbon dioxide out of the water, and the chalky substance comes out as solid.",
-    "A splash of vinegar or lemon juice in the kettle pushes the balance the other way, and the crust dissolves."
+    "The white crust inside a kettle in a hard-water town forms the same way. Heating drives carbon dioxide out of the water: Ca2+ + 2 HCO3− → CaCO3 + H2O + CO2.",
+    "A splash of vinegar or lemon juice in the kettle makes the crust dissolve: CaCO3 + 2 CH3COOH → Ca(CH3COO)2 + H2O + CO2."
    ],
    "perspectives": [],
    "one_view": "The chemistry of limestone, water and carbon dioxide is measured and agreed. How fast a given cave formed is worked out case by case.",
@@ -413,10 +410,10 @@
    "context": "This card shows one reversible reaction dissolving rock in one place and building rock in another."
   },
   {
-   "concept": "Your blood tips its own balance, so that oxygen is let go where it is needed",
+   "concept": "Blood and oxygen",
    "status": "defined",
    "definition": "Haemoglobin, the red substance in blood, holds oxygen in a reversible way. Carbon dioxide from working muscles makes the blood nearby slightly more acid, and that loosens the hold.",
-   "description": "Your body uses a tipped balance with every breath. Haemoglobin is the substance that makes blood red. Haemoglobin picks up oxygen in the lungs. The join is reversible: oxygen goes on, and oxygen comes off. In the lungs there is plenty of oxygen, so the balance lies towards holding on. A working muscle is different. The muscle uses oxygen, so there is little about. The muscle also makes carbon dioxide, which makes the blood around it slightly more acid. The extra acid loosens the hold of haemoglobin on oxygen. So oxygen comes off exactly where it is being used. Back in the lungs, the carbon dioxide leaves with the breath, and the hold tightens again.",
+   "description": "Your body uses a tipped balance with every breath. Haemoglobin is the substance that makes blood red. In the lungs, haemoglobin picks up oxygen: Hb + 4 O2 ⇌ Hb(O2)4. The join is reversible, so oxygen goes on and oxygen comes off. In the lungs there is plenty of oxygen, so the balance lies towards holding on. A working muscle is different. The muscle uses oxygen, so there is little about. The muscle also makes carbon dioxide, which makes the blood around it slightly more acid. The extra acid loosens the hold of haemoglobin on oxygen, so oxygen comes off exactly where it is being used. Back in the lungs, the carbon dioxide leaves with the breath, and the hold tightens again.",
    "examples": [
     "A hard-working muscle gets more oxygen than a resting one, from the same blood.",
     "Christian Bohr, Karl Hasselbalch and August Krogh measured this in Copenhagen in 1904. It is called the Bohr effect.",
@@ -428,13 +425,13 @@
    "context": "This card shows a balance inside the child's own body being pushed in two places, in opposite ways."
   },
   {
-   "concept": "The sea holds a balance that people have pushed",
+   "concept": "The sea and carbon dioxide",
    "status": "defined",
    "definition": "Carbon dioxide from the air dissolves in sea water and takes part in a chain of reversible reactions. Adding more carbon dioxide to the air shifts the chain, and the sea turns slightly more acid.",
-   "description": "The largest balance pushed by people is in the sea. Carbon dioxide from the air dissolves in sea water. Once dissolved, it takes part in a chain of reversible reactions, and one of the products is acid. For a very long time the sea stayed close to one settling point. Burning coal, oil and gas has added a great deal of carbon dioxide to the air. That is push one, on a huge scale. The sea takes in part of the extra, and the chain shifts. The sea becomes slightly more acid. Since factories began, the surface of the sea has fallen by about 0.1 on the pH scale, the scale of acidity. That means roughly 26 to 30 parts in every 100 more acid. The sea is still on the basic side of neutral.",
+   "description": "The largest balance pushed by people is in the sea. Carbon dioxide from the air dissolves in sea water. Once dissolved, it takes part in a chain of reversible reactions: CO2 + H2O ⇌ H2CO3, and then H2CO3 ⇌ H+ + HCO3−. The H+ is what makes the water more acid. For a very long time the sea stayed close to one settling point. Burning coal, oil and gas has added a great deal of carbon dioxide to the air. That is push one, on a huge scale. The sea takes in part of the extra, and the chain shifts to the right. Since factories began, the surface of the sea has fallen by about 0.1 on the pH scale, the scale of acidity. That means roughly 26 to 30 parts in every 100 more acid. The sea is still on the basic side of neutral.",
    "examples": [
     "Ships and buoys have measured this fall for decades.",
-    "Shells and corals are built of the chalky substance found in limestone, which dissolves more easily in more acid water. The coral reefs of the Gulf of Mannar, off the Thoothukudi coast, are built of it.",
+    "Shells and corals are built of calcium carbonate, which dissolves more easily in more acid water: CaCO3 + H+ ⇌ Ca2+ + HCO3−. The coral reefs of the Gulf of Mannar, off the Thoothukudi coast, are built of it.",
     "Researchers such as Joan Kleypas warned in 1999 that this shift would make reef building harder for corals."
    ],
    "perspectives": [],
@@ -443,13 +440,13 @@
    "context": "This card shows Le Chatelier's rule at the scale of the whole ocean."
   },
   {
-   "concept": "Steady is not always balanced: a living body holds steady by staying away from balance",
+   "concept": "Steady state is not balance",
    "status": "defined",
    "definition": "At equilibrium nothing flows through, and two opposite rates match inside a closed container. A steady state is different: the amounts hold steady because something keeps flowing in and out.",
-   "description": "Not every steady thing is at balance. Fill a bucket with a small hole from a running tap. The level can hold steady for hours. Yet this is not the balance of the two tumblers. Water is passing through the bucket, and the level holds only while the tap runs. Turn off the tap, and the bucket empties. Scientists call this a steady state. A candle flame is a steady state, fed by wax and air. So is a river. So is a living body. Food, water and air flow in, and heat and wastes flow out. If every reaction in a body reached its balance, nothing more could happen there. The body would be dead. So a living being stays steady by keeping away from balance.",
+   "description": "Not every steady thing is at balance. Fill a bucket with a small hole from a running tap. The level can hold steady for hours. Yet this is not the balance of the two tumblers. Water is passing through the bucket, and the level holds only while the tap runs. Turn off the tap, and the bucket empties. Scientists call this a steady state. A candle flame is a steady state, fed by wax and air. So is a river. So is a living body. Food and air flow in, and wastes flow out: C6H12O6 + 6 O2 → 6 CO2 + 6 H2O, with a one-way arrow, because the products leave. If every reaction in a body reached its balance, nothing more could happen there. The body would be dead. So a living being stays steady by keeping away from balance.",
    "examples": [
     "The tumblers, once settled, stay settled if you stop. The bucket does not. That is the test for telling a balance from a steady state.",
-    "Some reactions inside a body do sit close to their own balance, such as oxygen joining haemoglobin in the lungs. The body as a whole does not.",
+    "Some reactions inside a body do sit close to their own balance, such as Hb + 4 O2 ⇌ Hb(O2)4 in the lungs. The body as a whole does not.",
     "A fridge keeps its inside cold only while electricity flows. Switched off, it drifts to the temperature of the room."
    ],
    "perspectives": [
@@ -466,10 +463,10 @@
    "context": "This card stops a wrong conclusion: that because a balance looks calm, living beings must be at balance."
   },
   {
-   "concept": "Le Chatelier's rule has limits, and teachers argue about whether to teach it",
+   "concept": "The limits of Le Chatelier's rule",
    "status": "debated",
    "definition": "Le Chatelier's rule is a short guide in words. It gives the right direction for most pushes. In some cases its usual wording is unclear or points the wrong way, and only the sums with rates and amounts give the answer.",
-   "description": "A rule in words is quick to use, and words can mislead. Le Chatelier's rule gives the right answer for adding and removing substances. For heating and squeezing, the usual wording is harder to apply. What counts as 'undoing' a squeeze? Students often predict the shift backwards. Chemists have also found cases where the plain wording points the wrong way. One happens when a gas is added to a mixture that is free to swell. The full answer always comes from the sums with rates and amounts, which never fail. So some teachers say the rule should be dropped from school. Others say that a quick guide which is nearly always right is worth keeping, with a warning. Both sides agree about the chemistry. They disagree about teaching.",
+   "description": "A rule in words is quick to use, and words can mislead. Le Chatelier's rule gives the right answer for adding and removing substances. For heating and squeezing, the usual wording is harder to apply. What counts as 'undoing' a squeeze? Students often predict the shift backwards. Chemists have also found cases where the plain wording points the wrong way, such as when a gas is added to a mixture that is free to swell. The full answer always comes from the sums with rates and amounts, which never fail. So some teachers say the rule should be dropped from school. Others say that a quick guide which is nearly always right is worth keeping, with a warning. Both sides agree about the chemistry. They disagree about teaching.",
    "examples": [
     "By the usual account, Le Chatelier himself reworded his rule after 1884 CE.",
     "In the tumblers you never need the rule. You can always ask which straw is carrying more, and the answer follows.",
@@ -732,7 +729,7 @@
      "mins": 12,
      "context": "Now you run the first rounds. One round is one dip with the wide straw from A to B and one dip with the thin straw from B to A.",
      "do": "1. Dip the wide straw to the bottom of A and tip it into B. 2. Dip the thin straw to the bottom of B and tip it into A. 3. That is one round. Read both levels after each of the first five rounds, then keep going to round ten.",
-     "say": "A drops fast at the start, because B has almost nothing to send back.",
+     "say": "A drops fast at the start, because B has almost nothing to send back. In chemistry words, A ⇌ B has a fast forward direction and a slow backward one.",
      "kid": "Do ten rounds and write both levels as you go.",
      "ask": [
       {
@@ -916,7 +913,7 @@
      "mins": 15,
      "context": "On day three you take it out and compare.",
      "do": "1. Lift the crystal out with the tweezers and dab it dry on the cloth. 2. Weigh it, measure the longest edge, and draw round it beside your first drawing. 3. Hold the two drawings up to the light together.",
-     "say": "The weight should stay within about a gram of what it was, and the outline should have changed. Corners are often rounded and some faces flatter. If you cannot see a change, look with a magnifying glass or leave it four more days. A weight that stays the same is itself a result.",
+     "say": "The weight should stay within about a gram of what it was, and the outline should have changed. Salt keeps moving both ways: NaCl(s) ⇌ Na+(aq) + Cl−(aq). Corners are often rounded and some faces flatter. If you cannot see a change, look with a magnifying glass or leave it four more days. A weight that stays the same is itself a result.",
      "kid": "Record the day three weight, measurement and drawing.",
      "check": {
       "t": "mcq",
@@ -927,7 +924,7 @@
        "Nothing happened at all"
       ],
       "a": 1,
-      "why": "Only a two way traffic of salt can change the shape while keeping the weight."
+      "why": "Only a two way traffic of salt, NaCl(s) ⇌ Na+ + Cl−, can change the shape while keeping the weight."
      }
     },
     {
@@ -935,7 +932,7 @@
      "mins": 5,
      "context": "Last, say what you would change to make it grow.",
      "do": "Write down one change that would make the crystal get heavier, and say which direction you would be helping.",
-     "say": "Taking water away, by leaving the lid off, helps the joining direction win.",
+     "say": "Taking water away, by leaving the lid off, helps the joining direction win: Na+(aq) + Cl−(aq) → NaCl(s).",
      "kid": "Write your change and the reason."
     }
    ]
@@ -1615,7 +1612,7 @@
       "Dissolved"
      ],
      "a": 1,
-     "why": "Saturated means the dissolving and the coming back out run at the same rate.",
+     "why": "Saturated means the dissolving and the coming back out run at the same rate: NaCl(s) ⇌ Na+ + Cl−.",
      "outcome": 2
     },
     {
@@ -1635,7 +1632,7 @@
       "More product forms"
      ],
      "a": 3,
-     "why": "The forward direction speeds up until the rates match again at a new point.",
+     "why": "The forward direction speeds up until the rates match again at a new point. In N2 + 3 H2 ⇌ 2 NH3, extra N2 means more NH3.",
      "outcome": 3
     },
     {
@@ -1648,7 +1645,7 @@
       "It falls at first and then rises"
      ],
      "a": 0,
-     "why": "A catalyst speeds both directions equally, so the settling point does not move.",
+     "why": "A catalyst speeds both directions equally, so the settling point of N2 + 3 H2 ⇌ 2 NH3 does not move.",
      "outcome": 4
     },
     {
@@ -2235,7 +2232,7 @@
     "Salt leaves the heap and joins it at the same rate"
    ],
    "a": 3,
-   "why": "Saturated means a balance, which is why a crystal in it can change shape.",
+   "why": "Saturated means a balance, NaCl(s) ⇌ Na+ + Cl−, running both ways, which is why a crystal in it can change shape.",
    "outcome": 2
   },
   {
@@ -2261,7 +2258,7 @@
     "The reaction stops"
    ],
    "a": 2,
-   "why": "Squeezing favours the side that takes up less room.",
+   "why": "Squeezing favours the side that takes up less room. In N2 + 3 H2 ⇌ 2 NH3 that is the right-hand side, with 2 gas molecules against 4.",
    "outcome": 3
   },
   {
@@ -2274,7 +2271,7 @@
     "Fewer rounds of recycling"
    ],
    "a": 0,
-   "why": "Squeezing favours ammonia, and a hotter reactor gives less of it.",
+   "why": "Squeezing favours ammonia in N2 + 3 H2 ⇌ 2 NH3, and a hotter reactor gives less of it.",
    "outcome": 3
   },
   {
@@ -2331,8 +2328,8 @@
   }
  ],
  "applications": [
-  "A cook boiling a sauce down keeps taking water away as vapour, so more water keeps leaving. An ammonia plant uses a similar trick by taking the product away.",
-  "Soft drink factories hold carbon dioxide in the liquid by squeezing it in and then sealing the bottle before the balance can move.",
+  "A cook boiling a sauce down keeps taking water away as vapour, so more water keeps leaving. An ammonia plant uses a similar trick, N2 + 3 H2 ⇌ 2 NH3, by taking the ammonia away.",
+  "Soft drink factories hold carbon dioxide in the liquid by squeezing it in and then sealing the bottle, so CO2(aq) ⇌ CO2(g) stays on the liquid side.",
   "Doctors watch the acidity of a patient's blood, because the same shift that frees oxygen in a muscle can go too far.",
   "Water softeners swap the salts of hard water for harmless ones in a reaction that can be run both ways. Strong salt water run through them the other way sets them up to work again."
  ],
@@ -2475,6 +2472,70 @@
    "mins": 7,
    "youtube": "dvvNJaO2tgo",
    "why": "To see the salt pans of Thoothukudi, where the story is set, and the work done there."
+  },
+  {
+   "title": "Reversible reactions and equilibrium",
+   "channel": "Khan Academy",
+   "mins": 3,
+   "youtube": "i_LCF8gmcWQ",
+   "why": "To see a reaction run both ways and settle where the two directions match.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Dynamic equilibrium",
+   "channel": "Khan Academy",
+   "mins": 8,
+   "youtube": "zaHM74k9Z1w",
+   "why": "To see why a settled reaction is still busy, with both directions running at equal rates.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Le Châtelier's principle",
+   "channel": "Khan Academy",
+   "mins": 6,
+   "youtube": "B2pP02GEZL4",
+   "why": "To see how a balance moves to undo part of a push.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Saturated solutions",
+   "channel": "Khan Academy India - English",
+   "mins": 6,
+   "youtube": "vLT46L48orE",
+   "why": "To see what a saturated solution is, the balance of dissolving and coming back out.",
+   "check": "Khan Academy India video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Le Chȃtelier's principle: Changing concentration",
+   "channel": "Khan Academy",
+   "mins": 9,
+   "youtube": "jjmAGbcKEZY",
+   "why": "To see a balance move when a substance is added or taken away.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Le Chȃtelier's principle: Changing temperature",
+   "channel": "Khan Academy",
+   "mins": 11,
+   "youtube": "j7FOzKIDrg8",
+   "why": "To see a balance move when the mixture is heated or cooled.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Le Chȃtelier's principle: Changing volume",
+   "channel": "Khan Academy",
+   "mins": 11,
+   "youtube": "FmqyKCQo7Tk",
+   "why": "To see a balance of gases move when the container is squeezed.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Le-Chatelier's Principle: Adding a catalyst",
+   "channel": "Khan Academy India - English",
+   "mins": 5,
+   "youtube": "aLqb_wSQoKs",
+   "why": "To see that a catalyst speeds both directions and leaves the settling point alone.",
+   "check": "Khan Academy India video; YouTube's own page confirms the title and channel. The description was not read."
   }
  ],
  "links": [
