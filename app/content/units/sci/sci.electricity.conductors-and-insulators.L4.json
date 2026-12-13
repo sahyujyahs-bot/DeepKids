@@ -666,6 +666,11 @@
      "buy": "b-led"
     },
     {
+     "item": "a 100 ohm resistor (colour bands brown, black, brown) to join in line with the LED",
+     "qty": 1,
+     "buy": "b-resistor"
+    },
+    {
      "item": "a 2.5 volt torch bulb in a holder, or the bulb from an old torch",
      "qty": 1,
      "buy": "b-bulbs"
@@ -687,13 +692,13 @@
      "qty": 1
     }
    ],
-   "safety": "Use only AA cells. Never test water with anything that is joined to a wall socket. Do not drink any water that the wires have been in, because a little metal dissolves into it. Pour it down the sink and wash the cups.",
+   "safety": "Use only AA cells. Never test water with anything that is joined to a wall socket. Do not drink any water that the wires have been in, because a little metal dissolves into it. Pour it down the sink and wash the cups. Always keep the 100 ohm resistor joined in line with the LED. An LED joined straight across two cells passes far too much current and burns out.",
    "record": "Write the three glow scores for each cup. Then draw a bar for each cup, as tall as its usual score. Under the bars, write one line: what I thought, what I saw, and why I think it happened.",
    "context": "In this experiment, you dip a home-made tester into five kinds of water. You find out whether water conducts, and what in the water does the carrying.",
    "setup": [
     {
-     "art": "A cell holder with two AA cells, a red LED with one long leg and one short leg, and three wires. One wire runs from the plus end of the holder to the long leg, one from the short leg to a free end, one from the minus end to a free end.",
-     "caption": "1. Build the tester. The long leg of the LED goes towards the plus end."
+     "art": "A cell holder with two AA cells, a red LED with one long leg and one short leg, a small 100 ohm resistor, and three wires. One wire runs from the plus end of the holder to the long leg. The short leg is twisted onto one end of the resistor, and a second wire runs from the other end of the resistor to a free end. The third wire runs from the minus end to a free end.",
+     "caption": "1. Build the tester. The long leg of the LED goes towards the plus end, and the resistor sits in line after the short leg."
     },
     {
      "art": "A strip of card with the two free wire ends taped to it one finger-width apart, about two finger-widths of bare metal hanging below the edge of the card.",
@@ -731,10 +736,10 @@
     {
      "id": "s2",
      "mins": 8,
-     "do": "Join one wire from the plus end of the cell holder to the long leg of the LED. Join a second wire to the short leg. Join a third wire to the minus end. Tape the two free ends to the card, one finger-width apart. Leave two finger-widths of bare metal below the card.",
-     "say": "Now we build the tester. The long leg of the LED goes towards the plus end. To check it, touch the two free ends together for one second only. Does the LED light?",
+     "do": "Join one wire from the plus end of the cell holder to the long leg of the LED. Twist the short leg onto one end of the 100 ohm resistor. Join a second wire to the other end of the resistor. Join a third wire to the minus end. Tape the two free ends to the card, one finger-width apart. Leave two finger-widths of bare metal below the card.",
+     "say": "Now we build the tester. The long leg of the LED goes towards the plus end. To check it, touch the two free ends together for one second. Does the LED light?",
      "kid": "Build the tester. Long leg to plus. Touch the two ends together for one second. Does the LED light?",
-     "parent": "If the LED stays dark, turn the LED round, because an LED works one way only. Press every joint firmly. Do not hold the two ends together for longer than a second: with nothing in the gap, too much current flows and the LED can burn out. That is why there is a spare. If the wire ends have less than two finger-widths of bare metal, clip or twist each one onto a straightened steel paper clip. The metal is bare, not pointed, but mind eyes with younger children.",
+     "parent": "If the LED stays dark, turn the LED round, because an LED works one way only. Press every joint firmly. The 100 ohm resistor keeps the current small, so touching the two ends together for a second is safe for the LED. Do not hold them together for longer, because that only runs the cells down. Never leave the resistor out: an LED joined straight across two cells passes far too much current and burns out. If you have no resistor, use a ready-made LED torch or an LED sold with its resistor fitted, or do only the bulb tests. If the wire ends have less than two finger-widths of bare metal, clip or twist each one onto a straightened steel paper clip. The metal is bare, not pointed, but mind eyes with younger children.",
      "context": "In this step, you build the LED tester and check that it works."
     },
     {
@@ -833,7 +838,7 @@
    "days": 1,
    "question": "Do a bulb tester and an LED tester sort the same ten things into the same boxes?",
    "predict": "Put the ten things into three piles before you test. Pile one: it will light the bulb. Pile two: it will light only the LED. Pile three: it will light neither. Give a reason for where you put the pencil, the tomato and your fingertip.",
-   "fair_test": "Use the same two cells and the same wires for every thing. Press the two wire ends on firmly, one finger-width apart, each time. Test in the same dim room. Test each thing twice. Always use the bulb first. Use the LED only on things that left the bulb dark, because a good conductor lets through enough current to burn out an LED.",
+   "fair_test": "Use the same two cells and the same wires for every thing. Press the two wire ends on firmly, one finger-width apart, each time. Test in the same dim room. Test each thing twice. Always use the bulb first. Use the LED only on things that left the bulb dark, because a good conductor has already lit the bulb, so the LED has nothing new to say about it. Keep the 100 ohm resistor in line with the LED every time.",
    "results_table": [
     "Thing",
     "My pile (1, 2 or 3)",
@@ -856,6 +861,11 @@
      "item": "a red LED",
      "qty": 1,
      "buy": "b-led"
+    },
+    {
+     "item": "the 100 ohm resistor from the Water Test, which stays joined in line with the LED",
+     "qty": 1,
+     "buy": "b-resistor"
     },
     {
      "item": "a steel spoon, a coin, a strip of kitchen foil, a plastic ruler and an eraser",
@@ -927,8 +937,8 @@
     {
      "id": "s3",
      "mins": 8,
-     "do": "Put the LED in place of the bulb, long leg towards plus. Test only the things that left the bulb dark. Never test the spoon, coin or foil with the LED. Write bright, faint or dark.",
-     "say": "Now ask again with the LED, but only where the bulb was dark. The spoon, coin and foil would burn the LED out. Dim the room and look closely.",
+     "do": "Put the LED in place of the bulb, long leg towards plus. Test only the things that left the bulb dark. There is no need to test the spoon, coin or foil with the LED, because they already lit the bulb. Keep the resistor in line. Write bright, faint or dark.",
+     "say": "Now ask again with the LED, but only where the bulb was dark. The spoon, coin and foil already lit the bulb, so there is nothing new to ask. Dim the room and look closely.",
      "kid": "Swap in the LED. Test only the things that left the bulb dark.",
      "parent": "Typical results: the pencil is bright. The tomato or potato is faint to clear. Ruler, eraser, dry stick and dry paper are dark. A dry fingertip is usually dark, though a laboratory meter would find a tiny current through it. A dark LED does not prove that nothing at all gets through.",
      "check": {
@@ -1349,7 +1359,7 @@
    ],
    "creative": [
     "Two squares of foil as big as a matchbox, facing each other with a thin piece of dry sponge between. A large area and a small gap let far more current through tap water.",
-    "A floating bottle cap carrying a foil bridge. As the water rises, the bridge lifts and touches two foil pads above. The water never has to conduct. Use the torch bulb for this one, because foil touching foil would burn out an LED.",
+    "A floating bottle cap carrying a foil bridge. As the water rises, the bridge lifts and touches two foil pads above. The water never has to conduct. Use the torch bulb for this one, because foil touching foil is a plain metal contact, which the bulb answers well.",
     "A third cell in the row, for a harder push."
    ],
    "your_turn": "Design a signal for a real place in your home: the overhead tank, a plant saucer, the tray under the fridge. Draw it. Say what the conductors and insulators are. There is more than one good answer. What would rainwater, which holds very few ions, do to your design?",
@@ -2478,7 +2488,7 @@
    "id": "b-led",
    "item": "Red LEDs, 5 millimetres, a small packet",
    "kind": "material",
-   "why": "For the LED tester. Red LEDs light with the smallest push, so choose red. They cost very little at any electronics shop. Buy several, because one may burn out.",
+   "why": "For the LED tester. Red LEDs light with the smallest push, so choose red. They cost very little at any electronics shop. Buy several. Buy a 100 ohm resistor for each one as well, because the LED must never be joined straight across the cells.",
    "url": "https://www.amazon.in/s?k=5mm+red+led",
    "used_in": [
     "e1",
@@ -2522,6 +2532,18 @@
     "ws-challenge"
    ],
    "plan": "Print the game and the core worksheet before the first session."
+  },
+  {
+   "id": "b-resistor",
+   "item": "100 ohm resistors, a small packet",
+   "kind": "material",
+   "why": "Joined in line with the LED, a 100 ohm resistor keeps the current small enough that the LED is not damaged. Colour bands: brown, black, brown. They cost very little at any electronics shop. Buy a few.",
+   "url": "https://www.amazon.in/s?k=100+ohm+resistor+quarter+watt",
+   "used_in": [
+    "e1",
+    "e2",
+    "c1"
+   ]
   }
  ],
  "warmup": [
