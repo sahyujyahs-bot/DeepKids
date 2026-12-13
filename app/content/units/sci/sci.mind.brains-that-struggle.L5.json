@@ -1339,67 +1339,131 @@
      "items": [
       {
        "f": "Breakfast an hour ago is lost, while a song learnt in childhood is still sung word for word.",
-       "b": "Alzheimer's disease"
+       "b": "Alzheimer's disease",
+       "img": {
+        "src": "media/cards/L5-brains-that-struggle-g1-0-b0.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Alois Alzheimer saw plaques and tangles in a slice of brain under a microscope.",
-       "b": "Alzheimer's disease"
+       "b": "Alzheimer's disease",
+       "img": {
+        "src": "media/cards/L5-brains-that-struggle-g1-0-b1.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The changes begin in the brain ten to twenty years before the first forgetting.",
-       "b": "Alzheimer's disease"
+       "b": "Alzheimer's disease",
+       "img": {
+        "src": "media/cards/L5-brains-that-struggle-g1-0-b2.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A medicine called lecanemab slowed the decline a little in a large trial.",
-       "b": "Alzheimer's disease"
+       "b": "Alzheimer's disease",
+       "img": {
+        "src": "media/cards/L5-brains-that-struggle-g1-0-b3.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A London doctor called it the shaking palsy in a paper of 1817.",
-       "b": "Parkinson's disease"
+       "b": "Parkinson's disease",
+       "img": {
+        "src": "media/cards/L5-brains-that-struggle-g1-0-b4.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Dopamine-making neurons in a small dark patch deep in the brain die.",
-       "b": "Parkinson's disease"
+       "b": "Parkinson's disease",
+       "img": {
+        "src": "media/cards/L5-brains-that-struggle-g1-0-b5.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Levodopa, a chemical the brain turns into dopamine, eases the slowness for a time.",
-       "b": "Parkinson's disease"
+       "b": "Parkinson's disease",
+       "img": {
+        "src": "media/cards/L5-brains-that-struggle-g1-0-b6.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A hand shakes at rest, handwriting shrinks and steps grow small.",
-       "b": "Parkinson's disease"
+       "b": "Parkinson's disease",
+       "img": {
+        "src": "media/cards/L5-brains-that-struggle-g1-0-b7.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Low mood and loss of joy last most of the day for two weeks or more.",
-       "b": "Depression"
+       "b": "Depression",
+       "img": {
+        "src": "media/cards/L5-brains-that-struggle-g1-0-b8.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Trained neighbourhood counsellors in Goa helped people recover in fair trials.",
-       "b": "Depression"
+       "b": "Depression",
+       "img": {
+        "src": "media/cards/L5-brains-that-struggle-g1-0-b9.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The idea that too little serotonin is the cause was found too simple.",
-       "b": "Depression"
+       "b": "Depression",
+       "img": {
+        "src": "media/cards/L5-brains-that-struggle-g1-0-b10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sleep, hunger and energy change, and favourite things give no joy.",
-       "b": "Depression"
+       "b": "Depression",
+       "img": {
+        "src": "media/cards/L5-brains-that-struggle-g1-0-b11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Written letters are slow to tie to speech sounds, though eyes and ears work well.",
-       "b": "Built differently"
+       "b": "Built differently",
+       "img": {
+        "src": "media/cards/L5-brains-that-struggle-g1-0-b12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Attention is hard to steer on dull tasks, and the youngest in a class are labelled most often.",
-       "b": "Built differently"
+       "b": "Built differently",
+       "img": {
+        "src": "media/cards/L5-brains-that-struggle-g1-0-b13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Strong interests, a need for sameness, and senses that may be very sharp or dull.",
-       "b": "Built differently"
+       "b": "Built differently",
+       "img": {
+        "src": "media/cards/L5-brains-that-struggle-g1-0-b14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Some say it is a natural difference between brains, some say it is a condition that needs support, and many say both.",
-       "b": "Built differently"
+       "b": "Built differently",
+       "img": {
+        "src": "media/cards/L5-brains-that-struggle-g1-0-b15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
