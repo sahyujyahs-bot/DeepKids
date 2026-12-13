@@ -696,6 +696,7 @@ The edge of the Sun came over the coconut palms. The leaves on the water began t
 - **Exothermic and endothermic: Common processes and solved examples | Chemistry | Khan Academy** (Khan Academy India - English, 6 min) id `x5xLkfg5hz8`: To sort common changes, such as melting and burning, into heat out and heat in. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
 - **Catalysts | Chemistry | Khan Academy** (Khan Academy, 5 min) id `8TuPmpNfoX8`: To see how a catalyst gives a reaction an easier path with a lower hump. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
 - **Cellular respiration | Food and energy in organisms | Middle school biology | Khan Academy** (Khan Academy, 4 min) id `1RXk1NJpRDI`: To see how cells use food and oxygen to release energy, the same reaction as burning taken in small steps. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
+- **Representing endothermic and exothermic processes using energy diagrams | Khan Academy** (Khan Academy, 10 min) id `LYrpdeXbvdk`: A second, clear explanation of this idea, from Khan Academy. It may go further than the lesson. *Check:* Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it.
 
 ## Quiz
 1. (mcq) A student stirs two powders into water. The thermometer falls from 26 to 22 degrees Celsius. What kind of change is it?  

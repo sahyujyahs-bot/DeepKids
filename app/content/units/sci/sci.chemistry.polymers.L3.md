@@ -588,6 +588,7 @@ That night, Meenakshi lay awake listening to the trees moving in the wind. Insid
 - **Introduction to Polymers and Synthetic Fibers | Middle School Science | Khan Academy** (Khan Academy India - English, 5 min) id `e1PDpTKJtGY`: You will see what polymers are: long chains of repeating pieces, and how they make fibres. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
 - **Plastics & Types of Plastics | Middle School Science | Khan Academy** (Khan Academy India - English, 6 min) id `oI1bhCaEWR8`: You will see how plastics are polymers and how the different kinds compare. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
 - **Production of Rubber | Substances in daily use | Middle School | Science | Khan Academy** (Khan Academy India - English, 8 min) id `9-0mdd-TdSA`: You will see how latex becomes rubber and why rubber is heated with sulfur. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
+- **Crystalline and amorphous polymers | AP Chemistry | Khan Academy** (Khan Academy, 5 min) id `p5mXv39n9GM`: How lined-up (crystalline) versus tangled (amorphous) chains change a material's properties. *Check:* Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it.
 
 ## Quiz
 1. (mcq) Which of these is a polymer?  

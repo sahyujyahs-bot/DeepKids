@@ -652,6 +652,9 @@ Nithya looked at the empty box she had drawn in her notebook. 'Miss, how do you 
 - **Atomic radius trends on periodic table | Periodic table | Chemistry | Khan Academy** (Khan Academy, 10 min) id `q--2WP8wXtk`: To see why atoms get smaller along a row and bigger down a column. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
 - **Isotopes | Chemistry | Khan Academy** (Khan Academy, 4 min) id `HDniYwGEl0o`: To see how atoms of one element can have different numbers of neutrons. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
 - **Calculating atomic weight | Chemistry | Khan Academy** (Khan Academy, 4 min) id `EPvd-3712U8`: To see how an average of isotopes gives a number such as 35.5 for chlorine. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
+- **Elements | Middle school chemistry | Khan Academy** (Khan Academy, 5 min) id `PeNjuIQFd9U`: Elements are substances made of one kind of atom. *Check:* Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it.
+- **Intro to physical properties of metals | Metals and non metals | Chemistry | Khan Academy** (Khan Academy India - English, 5 min) id `AdXN2OTBxG0`: Properties of metals versus non-metals. *Check:* Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it.
+- **Introduction to Atoms and Molecules | Middle School Science | Khan Academy** (Khan Academy India - English, 6 min) id `EXCa58rcIKc`: Atoms and what substances are made of. *Check:* Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it.
 
 ## Quiz
 1. (mcq) Sodium is in period 3 and group 1. Which statement is true?  

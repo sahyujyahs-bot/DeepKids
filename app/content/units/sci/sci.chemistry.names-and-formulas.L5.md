@@ -632,6 +632,8 @@ Ameena picked up a strip from the counter and turned it over. Under the big brig
 - **Naming ionic compound with polyvalent ion** (Khan Academy, 4 min) id `vVTwzjvWySs`: You see why a metal such as iron needs a Roman numeral in its name. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
 - **Common polyatomic ions** (Khan Academy, 6 min) id `DpnUrVXSLaQ`: You meet groups of atoms such as sulfate, nitrate and ammonium that carry one charge together. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
 - **Formation of ionic compounds** (Khan Academy India, 8 min) id `nAW4qf5Krvs`: You see atoms give and take electrons to become ions that make a compound. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
+- **Compounds and chemical formulas | Middle school chemistry | Khan Academy** (Khan Academy, 6 min) id `36nlbUdRvUM`: Chemical formulas show which atoms and how many make a compound. *Check:* Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it.
+- **Molecules, crystals, and diatomic elements | Middle school chemistry | Khan Academy** (Khan Academy, 6 min) id `thXilnp5UNQ`: Molecules built from atoms, such as O2 and compounds. *Check:* Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it.
 
 ## Quiz
 1. (mcq) A zinc ion is Zn²⁺, and the nitrate ion is NO₃⁻. What is the formula of zinc nitrate?  

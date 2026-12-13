@@ -623,6 +623,7 @@ Vimala tore him a strip. That evening, she dipped one into the glass of buttermi
 - **Properties of acids and bases | Middle school chemistry | Khan Academy** (Khan Academy, 7 min) id `028VyNbK2bY`: You will see how acids and bases differ and how they behave. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
 - **Litmus paper as an Indicator | Middle school chemistry | Khan Academy** (Khan Academy India - English, 5 min) id `vpnRKp6Yn0k`: You will see a paper indicator change colour in acids and bases. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
 - **Turmeric and Red Rose as Indicators | Exploring substances| Grade 7 | Science | Khan Academy** (Khan Academy India - English, 4 min) id `PmjT6Z_Cz5c`: You will see turmeric and red rose petals change colour with acids and bases. *Check:* Khan Academy video; YouTube's own page confirms the title and channel. The description was not read.
+- **Intro to acids and bases | Chemistry | Khan Academy** (Khan Academy, 12 min) id `ja7p_tzTTEA`: Introduction to acids and bases. *Check:* Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it.
 
 ## Quiz
 1. (mcq) What does pH measure?  
