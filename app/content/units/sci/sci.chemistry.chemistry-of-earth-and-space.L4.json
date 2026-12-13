@@ -3,12 +3,12 @@
  "title": "Air, sea water and soil: what each is made of, and how smoke turns rain into acid rain",
  "level": 4,
  "summary": {
-  "text": "The rivers that fill the sea are fresh, so why is the sea salty? In this lesson you will mix a bottle of sea water by its recipe, count out one hundred grains of air, and test which stones a drop of acid marks.",
+  "text": "Air, sea water and soil are all mixtures, and each has its own recipe. Rain is a weak acid, because carbon dioxide dissolves in it, and this slowly turns rock into soil. Smoke from burning coal and fuel adds sulfur dioxide and nitrogen oxides, which make rain much more acid. Some places are protected by the limestone under them, and where gases were stopped at the chimney the rain became less acid.",
   "art": "A wide steel plate on a sunny windowsill with a thin white film of salt on it, and through the window a river running down to the sea under a rain cloud."
  },
  "intro": {
   "hook": "River water is fresh. Every river runs into the sea, all day and all night. So why is the sea salty?",
-  "text": "People asked this question for a very long time. The answer starts in the air, passes through a raindrop and ends in the sea. In this lesson you mix a bottle of sea water by its recipe. You count out the recipe of air in rice and dal. You dry fresh-tasting water on a plate for five days, and then taste the plate. You also find out what smoke does to rain, and what that rain does to marble.",
+  "text": "You will mix a bottle of sea water by its recipe and count out the recipe of air in rice and dal. You will dry fresh-tasting water on a plate for five days and taste what is left. Then you burn match heads to see what smoke does to water, and drip a sour drop on marble and granite to see which one it marks.",
   "art": "A girl standing where a river meets the sea, holding a steel tumbler of river water in one hand and tasting a wet finger of sea water from the other."
  },
  "outcomes": [
@@ -49,14 +49,14 @@
   },
   {
    "term": "Carbon dioxide",
-   "meaning": "A gas made when things burn and when living beings use food. Only about 4 parts in every 10,000 parts of air are carbon dioxide.",
+   "meaning": "A gas made when things burn and when living beings use food: C6H12O6 + 6 O2 → 6 CO2 + 6 H2O. Only about 4 parts in every 10,000 parts of air are carbon dioxide.",
    "example": "The bubbles in soda water are carbon dioxide.",
    "art": "A glass of soda water with bubbles rising from the bottom."
   },
   {
    "term": "Dissolve",
    "meaning": "To spread through a liquid as particles too small to see. A gas can dissolve in water, just as salt can.",
-   "example": "Carbon dioxide from the air dissolves in a falling raindrop.",
+   "example": "Carbon dioxide from the air dissolves in a falling raindrop: CO2 + H2O ⇌ H2CO3.",
    "art": "A large raindrop falling, with small dots of gas passing into it from the air around."
   },
   {
@@ -103,7 +103,7 @@
   },
   {
    "term": "Sulfur dioxide",
-   "meaning": "A sharp-smelling gas made when anything that holds sulfur burns. Coal, oil and match heads all hold sulfur.",
+   "meaning": "A sharp-smelling gas made when anything that holds sulfur burns: S + O2 → SO2. Coal, oil and match heads all hold sulfur.",
    "example": "The sharp smell just after a match is struck is mostly sulfur dioxide.",
    "art": "A match just struck, with a small puff of smoke rising from its head."
   },
@@ -116,7 +116,7 @@
   {
    "term": "Neutralise",
    "meaning": "To use up an acid by reacting it with a base or with limestone. The liquid is then no longer acid.",
-   "example": "Powdered limestone spread on a sour lake neutralises the acid in the water.",
+   "example": "Powdered limestone spread on a sour lake neutralises the acid in the water: CaCO3 + 2 H+ → Ca2+ + H2O + CO2.",
    "art": "A small boat on a lake with a person scattering white powder on the water."
   }
  ],
@@ -125,7 +125,7 @@
    "concept": "Air: a mixture with a fixed recipe",
    "status": "defined",
    "definition": "Dry air is 78 parts nitrogen, 21 parts oxygen and nearly 1 part argon in every 100. All the other gases together make up far less than 1 part.",
-   "description": "Air is a mixture of gases, and its recipe is almost the same everywhere, because winds keep stirring it. Of every 100 parts, 78 are nitrogen, 21 are oxygen and nearly 1 is argon. Humans and other animals use the oxygen, and so does a flame. Argon reacts with nothing. Nitrogen reacts with very few things, so once it is in the air it stays for millions of years. That is why it is the largest part. Your body breathes nitrogen in and breathes it out unchanged. The air you breathe out has about 16 parts oxygen and about 4 parts carbon dioxide, which is 100 times as much as in the air you breathed in. Your body makes that carbon dioxide when it uses food with oxygen: C6H12O6 + 6 O2 → 6 CO2 + 6 H2O. This equation shows sugar and oxygen turning into carbon dioxide and water, and giving you energy.",
+   "description": "Air is a mixture of gases, and its recipe is almost the same everywhere, because winds keep stirring it. Of every 100 parts, 78 are nitrogen, 21 are oxygen and nearly 1 is argon. Humans and other animals use the oxygen, and so does a flame. Argon reacts with nothing. Nitrogen reacts with very few things, so once it is in the air it stays for millions of years. That is why it is the largest part. Your body breathes nitrogen in and breathes it out unchanged. The air you breathe out has about 16 parts oxygen. It has about 4 parts carbon dioxide, which is 100 times as much as in the air you breathed in. Your body makes that carbon dioxide when it uses food with oxygen: C6H12O6 + 6 O2 → 6 CO2 + 6 H2O. This equation shows sugar and oxygen turning into carbon dioxide and water, and giving you energy.",
    "examples": [
     "In One Hundred Grains of Air, 78 grains of rice stand for nitrogen. The 21 grains of dal stand for oxygen.",
     "On a high mountain the air is thinner, but its recipe is the same.",
@@ -255,7 +255,7 @@
    "concept": "Air, seas and soils on other worlds",
    "status": "defined",
    "definition": "Other planets and moons have air, seas and soils too, but each has a different recipe from the Earth's.",
-   "description": "Other planets and moons have air, seas and soils too, but each has a different recipe from the Earth's. The air of Venus is about 96 parts carbon dioxide in every 100, and it is very thick. High in it are clouds of sulfuric acid drops. The drops fall as rain, but the air below is so hot that they evaporate before they reach the ground. The air of Mars is 95 parts carbon dioxide, but more than 100 times thinner than ours. Titan, a moon of Saturn, has air that is mostly nitrogen, like ours. Enceladus is a small icy moon of Saturn with a sea under its ice. In 2009 the Cassini spacecraft found grains of ice from that sea, and they held sodium salts. So that sea is salty too. In 2023 India's Chandrayaan-3 rover, Pragyan, tested the Moon's soil near its south pole and found sulfur in it. The Earth's own recipe is unusual in one way. So much oxygen is in our air only because plants, algae and bacteria keep making it.",
+   "description": "Other planets and moons have air, seas and soils too, but each has a different recipe from the Earth's. The air of Venus is about 96 parts carbon dioxide in every 100, and it is very thick. High in it are clouds of sulfuric acid drops. The drops fall as rain, but the air below is so hot that they evaporate before they reach the ground. The air of Mars is 95 parts carbon dioxide, but more than 100 times thinner than ours. Titan, a moon of Saturn, has air that is mostly nitrogen, like ours. Enceladus is a small icy moon of Saturn with a sea under its ice. In 2009 the Cassini spacecraft found grains of ice from that sea, and they held sodium salts. So that sea is salty too. In 2023 India's Chandrayaan-3 rover, Pragyan, tested the Moon's soil near its south pole and found sulfur in it. The Earth's own recipe is unusual in one way. So much oxygen is in our air only because plants, algae and bacteria keep making this gas.",
    "examples": [
     "On Venus, acid rain falls from the clouds, but it evaporates before it reaches the ground.",
     "The sea inside Enceladus holds salts, as the Earth's sea does.",
@@ -2773,8 +2773,72 @@
    "title": "The Other Carbon Dioxide Problem",
    "channel": "NOAAVisualizations",
    "mins": 4,
-   "why": "To see that the sea takes in some of the carbon dioxide from the air, and that this makes the water less alkaline, which is the sea-water side of the acid story the unit tells.",
+   "why": "You will see that the sea takes in some of the carbon dioxide from the air, and that this makes its water less basic.",
    "check": "Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it."
+  },
+  {
+   "title": "Acid rain | Science | Khan Academy (IN accent)",
+   "channel": "Khan Academy India - English",
+   "youtube": "7HWPyHlHNBg",
+   "mins": 7,
+   "why": "You will see what acid rain is and where it comes from.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Acid Rain| Atmospheric Pollution| AP Environmental science| Khan Academy",
+   "channel": "Khan Academy",
+   "youtube": "P4I-abHPa-I",
+   "mins": 8,
+   "why": "You will see how gases from burning fuel turn into the acids of acid rain.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Air | Introduction to Natural Resources | Middle School | Science | Khan Academy",
+   "channel": "Khan Academy India - English",
+   "youtube": "rJIfJN6jdBo",
+   "mins": 6,
+   "why": "You will see what air is and why it matters.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Ocean acidification | Biodiversity and human impacts | High school biology | Khan Academy",
+   "channel": "Khan Academy",
+   "youtube": "8JUEga3MYsM",
+   "mins": 5,
+   "why": "You will see how carbon dioxide makes sea water less basic and what that does to shell builders.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Layer of soil and its formation | Middle school science | Khan Academy",
+   "channel": "Khan Academy India - English",
+   "youtube": "kyhBLIMzqW0",
+   "mins": 5,
+   "why": "You will see the layers of soil and how rock breaks down to make it.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Soil | Nature's Treasures | Grade 6 | Science | Khan Academy",
+   "channel": "Khan Academy India - English",
+   "youtube": "JdDOv0HXDpw",
+   "mins": 5,
+   "why": "You will see what soil is made of.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Weathering and Erosion | Physical and Chemical Changes | Grade 7 | Science | Khan Academy",
+   "channel": "Khan Academy India - English",
+   "youtube": "9QCdK7Wtonk",
+   "mins": 5,
+   "why": "You will see how rain, air and cold break rock slowly, and how water changes it chemically.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Weathering and erosion | The geosphere | Middle school Earth and space science | Khan Academy",
+   "channel": "Khan Academy",
+   "youtube": "xWWOHttrkWI",
+   "mins": 5,
+   "why": "You will see how weathering breaks rock and how erosion carries it away.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
   }
  ],
  "applications": [

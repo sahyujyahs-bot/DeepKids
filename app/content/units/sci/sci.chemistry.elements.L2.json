@@ -3,12 +3,12 @@
  "title": "Elements: things made of just one kind of atom",
  "level": 2,
  "summary": {
-  "text": "A black silver anklet can shine again without any rubbing. How? In this lesson you will lay dark silver on foil in hot water with cooking soda and watch the shine come back, hunt at home for things made of just one element, and play a card sorting game.",
+  "text": "Elements are substances made of just one kind of atom, such as gold, iron, oxygen and carbon. Most things we meet are different elements joined together, and alloys like steel and brass are mixed metals. Some elements join easily with others: silver with sulfur makes tarnish, and iron with oxygen makes rust. Gold hardly joins with anything, so it stays bright. Aluminium can take the sulfur away from tarnished silver.",
   "art": "A steel bowl lined with shiny foil, with a silver anklet lying in steaming water. One half of the anklet is black and the other half is bright silver."
  },
  "intro": {
   "hook": "Find an old silver anklet, toe ring or coin that has gone dark. Next to it, put a gold earring that has been worn for years. Why did the silver go dark, but not the gold?",
-  "text": "Gold, silver, iron and copper are metals that people have used for thousands of years. Each is an element, a substance made of just one kind of atom. Atoms are the tiny pieces that everything is made of, far too small to see. In this lesson you hunt for elements at home, make dark silver shine again, and find out why gold stays shiny.",
+  "text": "You will hunt through your home for things made of one element. Then you will lay dark silver on foil in hot soda water and watch the shine come back, and sort element cards in a game. You will see which metals change and which stay bright.",
   "art": "A girl of seven holding a dark silver anklet in one hand and looking at her grandmother's shiny gold earring."
  },
  "outcomes": [
@@ -30,19 +30,19 @@
   {
    "term": "Element",
    "meaning": "An element is a substance made of just one kind of atom.",
-   "example": "Gold is an element. A lump of pure gold has only gold atoms in it.",
+   "example": "Iron is an element. An iron nail is mostly iron atoms.",
    "art": "A gold coin with a zoomed-in circle showing balls that are all the same yellow colour."
   },
   {
    "term": "Metal",
-   "meaning": "A metal is a shiny, hard material that lets heat pass through it easily. Many metals are elements, like gold, silver, iron, copper and aluminium.",
+   "meaning": "A metal is a shiny, hard material that lets heat pass through it easily, such as gold, silver, iron, copper and aluminium.",
    "example": "A copper vessel, an aluminium pan and a silver coin are all made of metals.",
    "art": "A row of metal things: a copper pot, an aluminium pan, a silver coin and an iron tawa."
   },
   {
    "term": "Oxygen",
    "meaning": "Oxygen is an element. It is a gas that has no colour or smell. About one fifth of the air is oxygen.",
-   "example": "Every breath you take brings oxygen into your body.",
+   "example": "Iron joins with oxygen to make rust: 4 Fe + 3 O2 → 2 Fe2O3.",
    "art": "A child breathing in on a balcony, with a few small dots in the air labelled oxygen."
   },
   {
@@ -59,13 +59,13 @@
   },
   {
    "term": "Tarnish",
-   "meaning": "Tarnish is a dark layer that grows on some metals. On silver, it is silver joined with sulfur.",
+   "meaning": "Tarnish is a dark layer that grows on some metals. On silver it is silver sulfide, made when silver joins with sulfur: 4 Ag + 2 H2S + O2 → 2 Ag2S + 2 H2O.",
    "example": "An old silver anklet kept in a drawer slowly turns grey, then black. That is tarnish.",
    "art": "Two silver anklets: one bright and new, one grey-black with tarnish."
   },
   {
    "term": "Alloy",
-   "meaning": "An alloy is a metal made by melting two or more elements together. An alloy is not an element.",
+   "meaning": "An alloy is a metal made by melting two or more elements together, such as brass or steel. An alloy is not an element.",
    "example": "Brass is copper and zinc mixed. Steel is mostly iron, with a little carbon.",
    "art": "A brass lamp and a steel tumbler, each with a zoomed-in circle showing two kinds of balls mixed together."
   }
@@ -474,7 +474,7 @@
        "Both bowls the same"
       ],
       "a": 0,
-      "why": "The dark layer is silver joined with sulfur. Aluminium holds on to sulfur more strongly than silver does. So on the foil, the sulfur moves from the silver to the aluminium. The silver is left shiny. Without foil, the sulfur has nowhere to go."
+      "why": "The dark layer is silver joined with sulfur. Aluminium holds on to sulfur more strongly than silver does. So on the foil, the sulfur moves from the silver to the aluminium: 3 Ag2S + 2 Al → 6 Ag + Al2S3. This says black silver sulfide and aluminium make bright silver and aluminium sulfide. Without foil, the sulfur has nowhere to go."
      },
      "parent": "This is the main idea of the unit. Tell your child now: the dark layer was silver joined with sulfur. The foil, which is aluminium, took the sulfur. The same silver atoms stayed on the anklet. Scrubbing rubs a little silver off with the black. The foil bowl keeps all the silver."
     }
@@ -1478,7 +1478,7 @@
       "It turns the iron into gold"
      ],
      "a": 1,
-     "why": "Iron joins with oxygen and water to make rust. Paint keeps them away from the iron, so less rust grows."
+     "why": "Iron joins with oxygen and water to make rust: 4 Fe + 3 O2 → 2 Fe2O3. This says iron and oxygen make iron oxide, which is mostly what rust is. Paint keeps them away from the iron, so less rust grows."
     },
     {
      "t": "write",
@@ -1850,6 +1850,38 @@
    "mins": 4,
    "why": "Shows very old gold objects that still shine, next to old silver or iron objects that have darkened or rusted.",
    "check": "Found by YouTube search: \"Why Doesnt Gold Rust? The Science Behind Its Shine by History of Simple Things\". Title checked automatically; a parent may still preview it."
+  },
+  {
+   "title": "Elements | Middle school chemistry",
+   "channel": "Khan Academy",
+   "youtube": "PeNjuIQFd9U",
+   "mins": 5,
+   "why": "Shows what an element is, with pictures of atoms of one kind.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Atoms | Middle school chemistry",
+   "channel": "Khan Academy",
+   "youtube": "KyBgxe-rU48",
+   "mins": 4,
+   "why": "Shows what atoms are and how small they are.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Introduction to Atoms and Molecules",
+   "channel": "Khan Academy India - English",
+   "youtube": "EXCa58rcIKc",
+   "mins": 6,
+   "why": "Shows atoms joining into molecules, so you see why most things are not elements.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Rusting of iron | Middle school chemistry",
+   "channel": "Khan Academy India - English",
+   "youtube": "5Dq9GEQUNhU",
+   "mins": 6,
+   "why": "Shows iron joining with oxygen and water to make rust.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
   }
  ],
  "applications": [

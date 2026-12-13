@@ -3,12 +3,12 @@
  "title": "Chemical bonds: how atoms hold on to each other",
  "level": 3,
  "summary": {
-  "text": "Boiling water turns it into steam, but it is still water. What can break water into two different gases? In this lesson you will split water with a pencil and a battery, build models of molecules from chana and toothpicks, and play an atom card game.",
+  "text": "Water can boil into steam and come back as water, so heat does not change what water is made of. A battery can split it into two gases, hydrogen and oxygen. This lesson is about the bonds that hold atoms together in molecules, and how breaking and making bonds gives new substances. You will see this with a pencil and a battery, with melting wax and browning sugar, and with models of molecules.",
   "art": "A glass of water with two pencils standing in it, wires going to a small battery, and streams of tiny bubbles rising from both pencil tips."
  },
  "intro": {
   "hook": "Next time someone cooks rice or boils milk, look under the lid. It is covered in drops. Touch one. It is plain water. The water went up as steam and came back as water.",
-  "text": "So heating moves water around, but it does not change water into something else. Is water a single, simple stuff that can never be broken? People thought so for over two thousand years. In this lesson you will split water yourself, with a pencil and a battery, and find out what it is made of.",
+  "text": "You will boil water and catch the steam on a plate. Then you will join two pencils to a 9-volt battery and watch bubbles of hydrogen and oxygen rise in a glass. You will also heat wax and sugar, and build molecule models from chana and toothpicks.",
   "art": "A steel lid held up over a pot of rice, with drops of water hanging on its underside and a child's finger touching one."
  },
  "outcomes": [
@@ -47,8 +47,8 @@
   },
   {
    "term": "Molecule",
-   "meaning": "A group of atoms held together by bonds. It is the smallest piece of a substance like water or sugar.",
-   "example": "A water molecule is one oxygen atom with two hydrogen atoms held on to it.",
+   "meaning": "A group of atoms held together by bonds, such as water or sugar. It is the smallest piece of such a substance.",
+   "example": "One carbon atom and two oxygen atoms make one carbon dioxide molecule, CO2.",
    "art": "A big red ball with two small white balls stuck on, like a head with two ears."
   },
   {
@@ -60,31 +60,31 @@
   {
    "term": "Hydrogen",
    "meaning": "The lightest element. A hydrogen atom usually makes one bond. Hydrogen gas burns easily.",
-   "example": "In the experiment Split Water with a Pencil and a Battery, the bubbles at the pencil joined to the minus side of the battery are hydrogen.",
+   "example": "Hydrogen gas is made when water is split: 2 H2O → 2 H2 + O2.",
    "art": "A tiny white ball with one short stick, like a hand, held out."
   },
   {
    "term": "Oxygen",
    "meaning": "An element. The oxygen gas in air is what we breathe in. An oxygen atom usually makes two bonds.",
-   "example": "Air has oxygen molecules, each made of two oxygen atoms held together.",
+   "example": "Air has oxygen molecules, O2, each made of two oxygen atoms held together.",
    "art": "Two red balls held together by two short sticks."
   },
   {
    "term": "Carbon",
    "meaning": "An element. A carbon atom usually makes four bonds. Diamond and pencil lead are both pure carbon.",
-   "example": "Carbon is in sugar, in wood, in rice and in every living thing.",
+   "example": "Methane, CH4, is one carbon atom holding four hydrogen atoms.",
    "art": "A black ball with four short sticks pointing out, like a jack."
   },
   {
    "term": "Electrolysis",
    "meaning": "Splitting a substance using electricity. Electro means electricity, and lysis means splitting.",
-   "example": "A 9-volt battery and two pencils split water into hydrogen and oxygen.",
+   "example": "A 9-volt battery and two pencils split water: 2 H2O → 2 H2 + O2.",
    "art": "A battery joined by wires to two pencils standing in a glass, with bubbles at the tips."
   },
   {
    "term": "Chemical change",
    "meaning": "A change where atoms let go of their partners and make new bonds, so a new substance is made. It is often hard to undo.",
-   "example": "Sugar heated on a spoon turns into brown caramel, which does not turn back into white sugar.",
+   "example": "Methane burning makes new substances: CH4 + 2 O2 → CO2 + 2 H2O.",
    "art": "A steel spoon with white sugar on one side and brown caramel on the other, with an arrow between."
   },
   {
@@ -815,7 +815,7 @@
      "do": "1. Watch both tips for a minute. 2. Decide which tip makes more bubbles. 3. Write it in the table, with the colour of its wire.",
      "say": "Do both tips make the same amount of bubbles? Look carefully.",
      "kid": "Watch both tips. Which one makes more bubbles? Which wire is on it? Write it down.",
-     "parent": "The pencil on the black wire, the minus side, usually makes about twice as many bubbles. That gas is hydrogen. The pencil on the red wire makes oxygen. The bubbles are tiny, so the difference can be hard to see. Use the torch and count for 10 seconds on each side. If both look the same, write that down honestly. The oxygen side may also turn the water a little grey, as bits of lead come off. That is normal."
+     "parent": "The pencil on the black wire, the minus side, usually makes about twice as many bubbles. That gas is hydrogen. The pencil on the red wire makes oxygen. Together: 2 H2O → 2 H2 + O2, so two hydrogen molecules form for each oxygen molecule. The bubbles are tiny, so the difference can be hard to see. Use the torch and count for 10 seconds on each side. If both look the same, write that down honestly. The oxygen side may also turn the water a little grey, as bits of lead come off. That is normal."
     },
     {
      "id": "s6",
@@ -841,7 +841,7 @@
      "do": "Ask your child to say or write three things: what I think, what I saw, and why.",
      "say": "Tell me what you think now, what you saw that shows it, and why it happened.",
      "kid": "Say or write three things: what you think, what you saw, and why it happened.",
-     "parent": "Scientists call these three things claim, evidence and reasoning. A good answer goes like this. What I think: water can be split, but not by heat. What I saw: steam turned back into water, but the battery made bubbles in cool water, with more bubbles on the black wire side. Why: water is made of hydrogen and oxygen held tightly together. The battery pulls them apart, and there are two hydrogens in each molecule."
+     "parent": "Scientists call these three things claim, evidence and reasoning. A good answer goes like this. What I think: water can be split, but not by heat. What I saw: steam turned back into water, but the battery made bubbles in cool water, with more bubbles on the black wire side. Why: water is made of hydrogen and oxygen held tightly together. The battery pulls them apart: 2 H2O → 2 H2 + O2. There are two hydrogens in each molecule."
     }
    ],
    "example_chart": {
@@ -1065,7 +1065,7 @@
      "say": "Watch the tips. Count roughly: none, few, some or many?",
      "kid": "Put the pencils in the first glass. Join the battery. Watch for one minute. Then do the same with the next glass.",
      "adult": true,
-     "parent": "Plain tap water makes very few bubbles, maybe none. Sugar water makes about the same. Soda water makes many. Tap water has a few dissolved minerals, which is why it may make a few bubbles at all."
+     "parent": "Plain tap water makes very few bubbles, maybe none. Sugar water makes about the same. Soda water makes many. Tap water has a few dissolved minerals, which is why it may make a few bubbles at all. Soda breaks into charged particles in water: NaHCO3 → Na+ + HCO3−. These carry the electricity."
     },
     {
      "id": "s3",
@@ -1688,6 +1688,46 @@
    "mins": 10,
    "why": "For the parent: a fast, detailed tour of the kinds of bond. Too fast for most children.",
    "check": "Id, title and channel confirmed through YouTube's public oEmbed lookup. Length is approximate."
+  },
+  {
+   "title": "Covalent bonds | AP Chemistry | Khan Academy",
+   "channel": "Khan Academy",
+   "youtube": "kS5iU4v0QZk",
+   "mins": 6,
+   "why": "You see two atoms share electrons to make a bond, as in water. Faster than our lesson, so it suits the parent.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Ionic bonds | AP Chemistry | Khan Academy",
+   "channel": "Khan Academy",
+   "youtube": "FaeAurHnQJs",
+   "mins": 4,
+   "why": "You see one atom give an electron to another, so both become charged and stick together, as in salt.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Molecules, crystals, and diatomic elements | Middle school chemistry | Khan Academy",
+   "channel": "Khan Academy",
+   "youtube": "thXilnp5UNQ",
+   "mins": 6,
+   "why": "You see how atoms join into molecules and crystals, and why oxygen gas is two atoms joined.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Dissolving substances in water | Middle school chemistry | Khan Academy",
+   "channel": "Khan Academy",
+   "youtube": "DITV5Nhmxas",
+   "mins": 7,
+   "why": "You see why salt and sugar dissolve in water, like the soda and sugar glasses in our test.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Introduction to Atoms and Molecules | Middle School Science | Khan Academy",
+   "channel": "Khan Academy India - English",
+   "youtube": "EXCa58rcIKc",
+   "mins": 6,
+   "why": "A simple start on atoms and molecules, with everyday examples.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
   }
  ],
  "quiz": [
@@ -2492,12 +2532,12 @@
  "applications": [
   "Chemists who make medicines design new molecules atom by atom.",
   "When you cook, heat breaks some bonds and makes new ones. That is how food gets new tastes and colours.",
-  "Splitting water with electricity makes hydrogen, which can be used as a fuel. It also makes oxygen, which astronauts on space stations breathe.",
+  "Splitting water with electricity, 2 H2O → 2 H2 + O2, makes hydrogen, which can be used as a fuel. It also makes oxygen, which astronauts on space stations breathe.",
   "Cutting tools for stone and glass use diamond, the hardest natural material.",
   "Pencils use soft graphite, whose sheets slide off onto paper.",
-  "Factories make fertilisers from the nitrogen in the air. To do this, they have to break the strong triple bond that holds two nitrogen atoms together.",
-  "Biogas plants turn cow dung and food waste into methane for cooking.",
-  "Rust-proof paint keeps oxygen from bonding with the iron in gates and grills."
+  "Factories make fertiliser from the nitrogen in the air: N2 + 3 H2 → 2 NH3. To do this, they have to break the strong triple bond that holds two nitrogen atoms together.",
+  "Biogas plants turn cow dung and food waste into methane for cooking. Methane burns as CH4 + 2 O2 → CO2 + 2 H2O.",
+  "Rust-proof paint keeps oxygen and water from reaching the iron in gates and grills, so 4 Fe + 3 O2 + 6 H2O → 4 Fe(OH)3 cannot happen."
  ],
  "spotted": [
   {

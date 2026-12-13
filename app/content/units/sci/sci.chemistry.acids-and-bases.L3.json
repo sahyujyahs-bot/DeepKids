@@ -3,12 +3,12 @@
  "title": "Acids and bases: how red cabbage water tells sour things from soapy things",
  "level": 3,
  "summary": {
-  "text": "Lemon juice tastes sour and soap feels slippery. How can you tell which is which without tasting? In this lesson you will make a colour-changing liquid from red cabbage, test kitchen liquids with it, and watch lemon juice fizz on cooking soda.",
+  "text": "An acid tastes sour and a base feels slippery, and red cabbage water shows which is which by its colour. Acids give hydrogen ions to water, as in HCl + H2O → Cl− + H3O+. Bases give hydroxide ions or take hydrogen ions. When the two meet they use each other up and make water, as in H3O+ + OH− → 2 H2O. The pH scale puts every watery liquid on one line from 0 to 14.",
   "art": "A row of clear glasses on a white sheet of paper, coloured pink, pink-purple, purple, blue and green, with a lemon at the pink end and a bar of soap at the green end."
  },
  "intro": {
   "hook": "Blend two red cabbage leaves with water and strain it. The water is deep purple. Now squeeze in a few drops of lemon juice. It turns pink at once. Why does a sour lemon change the colour of cabbage water?",
-  "text": "Red cabbage leaves hold a purple colour that changes when it meets something sour or something soapy. In this lesson you make cabbage water and test liquids from your own kitchen. You line them up from pinkest to greenest. You find out what acids and bases are, which living beings make acids, and why strong acids and bases are never used in experiments.",
+  "text": "You make cabbage water and test eight liquids from your own kitchen. You line them up from pinkest to greenest. You drip lemon juice on cooking soda and watch it fizz, then add soda water to pink cabbage water and see it turn purple again. You also meet living beings who make acids, such as curd bacteria and weaver ants, and learn why strong acids and bases are never tested by touch or taste.",
   "art": "A child's hand squeezing half a lemon over a clear glass of purple cabbage water, with a pink swirl spreading where the drops land."
  },
  "outcomes": [
@@ -24,32 +24,32 @@
  "terms": [
   {
    "term": "Acid",
-   "meaning": "A substance that tastes sour and turns red cabbage water pink or red. Weak acids are in many foods. Strong acids burn.",
-   "example": "Lemon juice has citric acid in it. That is why it tastes sour.",
+   "meaning": "A substance that gives hydrogen ions to water. It tastes sour and turns red cabbage water pink or red, such as lemon juice, vinegar and curd.",
+   "example": "Hydrochloric acid in water: HCl + H2O → Cl− + H3O+. The H3O+ makes the liquid acidic.",
    "art": "Half a lemon, a bottle of vinegar and a lump of tamarind on a steel plate."
   },
   {
    "term": "Base",
-   "meaning": "A substance that is the opposite of an acid. Bases in water feel slippery, and they turn red cabbage water blue, green or yellow. Strong bases burn too.",
+   "meaning": "A substance that is the opposite of an acid. It feels slippery in water and turns red cabbage water blue, green or yellow, such as soap, detergent and cooking soda.",
    "example": "Soapy water is a base. It feels slippery between your fingers.",
    "art": "A bar of soap, a packet of detergent powder and a small box of cooking soda."
   },
   {
    "term": "Alkali",
-   "meaning": "A base that dissolves in water. The word comes from Arabic and means 'the ashes', because people once made alkalis from burnt plants.",
-   "example": "Cooking soda dissolved in water makes an alkali.",
+   "meaning": "A base that dissolves in water. The word comes from the Arabic al-qaly, 'the ashes', because people once made alkalis from burnt plants, such as chuna and washing soda.",
+   "example": "Chuna in water: Ca(OH)2 → Ca2+ + 2 OH−. The OH− makes the water an alkali.",
    "art": "A spoon stirring white cooking soda into a glass of water."
   },
   {
    "term": "Neutral",
-   "meaning": "Neither an acid nor a base. A neutral liquid leaves red cabbage water purple.",
-   "example": "Pure water, sugar water and salt water are neutral.",
+   "meaning": "Neither an acid nor a base. A neutral liquid leaves red cabbage water purple, such as pure water.",
+   "example": "Sugar water and salt water are neutral.",
    "art": "A clear glass of purple cabbage water next to a bowl of sugar and a bowl of salt."
   },
   {
    "term": "Indicator",
-   "meaning": "Something that changes colour to show whether a liquid is an acid, a base or neutral.",
-   "example": "Red cabbage water is an indicator. So is turmeric, which turns red in soapy water.",
+   "meaning": "Something that changes colour to show whether a liquid is an acid, a base or neutral, such as red cabbage water or turmeric.",
+   "example": "Turmeric turns red in soapy water, so a turmeric stain shows that the water is a base.",
    "art": "Three glasses of cabbage water, pink, purple and green, with a label under each: acid, neutral, base."
   },
   {
@@ -60,20 +60,20 @@
   },
   {
    "term": "pH scale",
-   "meaning": "A line of numbers from 0 to 14 that says how acidic or basic a liquid is. 7 is neutral. Below 7 is acid. Above 7 is base.",
-   "example": "Lemon juice is about 2 on the pH scale. Pure water is 7. Soapy water is about 10.",
+   "meaning": "A line of numbers from 0 to 14 that says how acidic or basic a liquid is. 7 is neutral, below 7 is acid, and above 7 is base.",
+   "example": "Lemon juice is about 2 on the pH scale, pure water is 7, and soapy water is about 10.",
    "art": "A long strip coloured red, pink, purple, blue, green and yellow, with the numbers 0 to 14 along it and a lemon, a glass of water and a bar of soap placed on it."
   },
   {
    "term": "Neutralise",
-   "meaning": "To mix an acid and a base so that they use each other up, and the mixture comes closer to neutral.",
+   "meaning": "To mix an acid and a base so that they use each other up and the mixture comes closer to neutral, as H3O+ + OH− → 2 H2O.",
    "example": "Add soda water to pink, lemony cabbage water, and it turns purple again.",
    "art": "A spoon pouring soda water into a glass of pink cabbage water, with the colour turning purple and tiny bubbles rising."
   },
   {
    "term": "Carbon dioxide",
-   "meaning": "A gas with no colour. It makes the bubbles when an acid meets cooking soda.",
-   "example": "Lemon juice on cooking soda fizzes. The bubbles are carbon dioxide.",
+   "meaning": "A gas with no colour, written CO2. It makes the bubbles when an acid meets cooking soda, such as vinegar on soda.",
+   "example": "Vinegar on cooking soda fizzes: CH3COOH + NaHCO3 → CH3COONa + H2O + CO2.",
    "art": "A small heap of cooking soda on a steel plate fizzing with bubbles where lemon juice drips on it."
   }
  ],
@@ -1025,7 +1025,7 @@
        "Buttermilk has no acid in it at all"
       ],
       "a": 0,
-      "why": "Each spoon of soda water uses up some acid. The lemon glass needed more spoons, so it had more acid. Buttermilk does have some acid, which is why it turned pink at all, but less than lemon juice."
+      "why": "Each spoon of soda water uses up some acid: H3O+ + HCO3− → 2 H2O + CO2. The water and carbon dioxide are what is made. The lemon glass needed more spoons, so it had more acid. Buttermilk does have some acid, which is why it turned pink at all, but less than lemon juice."
      }
     },
     {
@@ -1163,7 +1163,7 @@
        "The curd bacteria made the acid while they ate the milk sugar"
       ],
       "a": 2,
-      "why": "Curd bacteria eat the sugar in milk and give out lactic acid. That turns milk into sour curd. The katori and the cabbage water were the same for all three, so they cannot explain the difference."
+      "why": "Curd bacteria eat the sugar in milk and give out lactic acid: C12H22O11 + H2O → 4 C3H6O3. That turns milk into sour curd. The katori and the cabbage water were the same for all three, so they cannot explain the difference."
      }
     },
     {
@@ -1784,6 +1784,54 @@
    "mins": 9,
    "why": "A plain explanation for children of what acids and bases are, with everyday examples and the pH scale.",
    "check": "Id, title and channel confirmed through YouTube's public oEmbed lookup. A search listing gave the length as about 9 minutes. Not watched from here: a parent should preview it."
+  },
+  {
+   "title": "Properties of acids and bases | Middle school chemistry",
+   "channel": "Khan Academy",
+   "youtube": "028VyNbK2bY",
+   "mins": 7,
+   "why": "You see how sour acids and slippery bases behave, and how to tell them apart.",
+   "check": "Khan Academy video; YouTube's own oEmbed page confirms the title and channel. The description was not read. Length from the search listing."
+  },
+  {
+   "title": "The pH scale | Middle school chemistry",
+   "channel": "Khan Academy",
+   "youtube": "qCDSfihEhno",
+   "mins": 8,
+   "why": "You see the pH line from 0 to 14 and where everyday liquids sit on it.",
+   "check": "Khan Academy video; YouTube's own oEmbed page confirms the title and channel. The description was not read. Length from the search listing."
+  },
+  {
+   "title": "Neutralization Reaction | Middle School Science",
+   "channel": "Khan Academy India - English",
+   "youtube": "sra__tR7QZE",
+   "mins": 6,
+   "why": "You see an acid and a base use each other up, as in neutralising with an antacid.",
+   "check": "Khan Academy video; YouTube's own oEmbed page confirms the title and channel. The description was not read. Length from the search listing."
+  },
+  {
+   "title": "Intro to acids and bases | Chemistry",
+   "channel": "Khan Academy",
+   "youtube": "ja7p_tzTTEA",
+   "mins": 12,
+   "why": "You see what acids and bases do in water, with the hydrogen ions and the equations written out.",
+   "check": "Khan Academy video; YouTube's own oEmbed page confirms the title and channel. The description was not read. Length from the search listing."
+  },
+  {
+   "title": "Litmus solution (Natural indicator) | Acids, bases, and salts | Chemistry",
+   "channel": "Khan Academy India - English",
+   "youtube": "uwfSiFlqt10",
+   "mins": 10,
+   "why": "You see how a natural indicator changes colour in an acid and in a base, like cabbage water.",
+   "check": "Khan Academy video; YouTube's own oEmbed page confirms the title and channel. The description was not read. Length from the search listing."
+  },
+  {
+   "title": "Baking soda | Acids, bases, and salts | Chemistry",
+   "channel": "Khan Academy India - English",
+   "youtube": "UHRIptTczTI",
+   "mins": 8,
+   "why": "You see what cooking soda is and how it fizzes when it meets an acid.",
+   "check": "Khan Academy video; YouTube's own oEmbed page confirms the title and channel. The description was not read. Length from the search listing."
   }
  ],
  "quiz": [
@@ -1895,7 +1943,7 @@
     "It turns purple, then blue"
    ],
    "a": 2,
-   "why": "The base uses up the acid, so the colour moves back to purple, then on to blue as more base is added.",
+   "why": "The base uses up the acid: H3O+ + OH− → 2 H2O. So the colour moves back to purple, then on to blue as more base is added.",
    "outcome": 4,
    "how": "e2"
   },
@@ -2514,13 +2562,14 @@
  ],
  "applications": [
   "Cooks add lemon, tamarind or curd to give food a sour taste and to help it keep.",
-  "Cooking soda reacts with the sour in batter and makes gas bubbles, so bajji, dhokla and some idlis come out light.",
+  "Cooking soda reacts with the acid in batter and makes carbon dioxide bubbles, as in H3O+ + HCO3− → 2 H2O + CO2. That is why bajji, dhokla and some idlis come out light.",
   "Soap and detergent are bases that help lift grease and dirt off skin and clothes.",
   "Farmers test the pH of their soil, because many crops grow best in soil that is close to neutral.",
   "Water works test drinking water's pH to keep it safe and to stop pipes from rusting.",
   "Swimming pools are checked with indicators every day so the water does not sting eyes.",
   "Doctors measure the pH of blood, because the body must keep it close to 7.4.",
-  "Pickles stay good for months because their acid and salt stop many microbes from growing."
+  "Pickles stay good for months because their acid and salt stop many microbes from growing.",
+  "An antacid tablet for a sour stomach is a weak base that neutralises extra stomach acid. For example, Mg(OH)2 + 2 HCl → MgCl2 + 2 H2O: the base and the acid make a salt and water."
  ],
  "spotted": [
   {

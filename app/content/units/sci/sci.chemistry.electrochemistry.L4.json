@@ -3,12 +3,12 @@
  "title": "Batteries, electrolysis and rust: what happens when a metal gives away electrons",
  "level": 4,
  "summary": {
-  "text": "A lemon with two bits of metal in it can make electricity. How? In this lesson you will build a lemon battery and try different pairs of metals, read the volts on batteries at home, and rust nails with a cell to see why iron rusts.",
+  "text": "A lemon with two different bits of metal in it can make electricity. This lesson is about why. A metal that gives away electrons can push them round a wire, and that one idea explains batteries, splitting water and rust.",
   "art": "Half a lemon on a plate with a grey nail and a copper wire pushed into it, and a pair of white earphones whose plug touches the nail."
  },
  "intro": {
   "hook": "A lemon has no battery inside it. So how can a lemon make a pair of earphones crackle?",
-  "text": "A lemon alone does nothing to a pair of earphones. A lemon with two copper wires does nothing either. But a lemon with one copper wire and one zinc-coated nail makes the earphones crackle. In this lesson you find out why the two metals must be different. You also make a steel nail rust in ten minutes, and split water with four AA cells. All three happen for the same reason. The cells you use are small ones, and you never use electricity from a wall socket.",
+  "text": "You will push two copper wires into a lemon and hear nothing in a pair of earphones. Then you will swap one for a zinc nail and hear a crackle. Next you will make a steel nail rust in ten minutes, and split water into bubbles with four AA cells. You only use small cells, and never electricity from a wall socket.",
   "art": "A child with earphones in her ears touching the earphone plug to a nail that sticks out of half a lemon, looking surprised."
  },
  "outcomes": [
@@ -25,19 +25,19 @@
  "terms": [
   {
    "term": "Electron",
-   "meaning": "A very tiny particle with a minus charge. Every atom has electrons. An electric current in a wire is a flow of electrons.",
-   "example": "When earphones crackle on a lemon cell, electrons are passing through their wires.",
+   "meaning": "A very tiny particle with a minus charge that every atom has. An electric current in a wire is a flow of electrons.",
+   "example": "A zinc atom gives away two electrons: Zn → Zn2+ + 2 e−.",
    "art": "A copper wire drawn large, with small dots marked with minus signs moving along inside it in one direction."
   },
   {
    "term": "Ion",
    "meaning": "An atom that has lost or gained electrons, so it carries a charge. Ions can move about in water and in juice.",
-   "example": "A zinc atom that gives away two electrons becomes a zinc ion and floats off into the lemon juice.",
+   "example": "A zinc ion, Zn2+, floats off a zinc nail into lemon juice.",
    "art": "A grey nail in yellow juice, with small grey balls marked with plus signs drifting away from the nail."
   },
   {
    "term": "Cell and battery",
-   "meaning": "A cell is two different substances and a liquid or paste between them, which together push electrons round a wire. A battery is two or more cells joined together.",
+   "meaning": "A cell is two different substances with a liquid or paste between them, which together push electrons round a wire. A battery is two or more cells joined together.",
    "example": "One AA cell is a cell. Four lemon cells joined in a row make a battery.",
    "art": "One AA cell on the left, and four lemon halves joined in a row by wires on the right."
   },
@@ -49,8 +49,8 @@
   },
   {
    "term": "Electrolyte",
-   "meaning": "A liquid or paste with ions in it. The ions carry charge through it.",
-   "example": "Lemon juice and salt water are electrolytes. Cooking oil is not.",
+   "meaning": "A liquid or paste with ions in it, which carry charge through it, such as lemon juice or salt water.",
+   "example": "Salt water is an electrolyte, because its Na+ and Cl− ions carry charge. Cooking oil is not.",
    "art": "Three small bowls labelled lemon juice, salt water and oil, with a tick on the first two and a cross on the third."
   },
   {
@@ -62,25 +62,25 @@
   {
    "term": "Terminal",
    "meaning": "One of the two ends of a cell where a wire is joined. Electrons leave from the minus terminal and return to the plus terminal.",
-   "example": "On an AA cell the flat end is the minus terminal. The end with the bump is the plus terminal.",
+   "example": "On an AA cell the flat end is the minus terminal and the bumped end is the plus terminal.",
    "art": "An AA cell with a minus sign at its flat end and a plus sign at its bumped end."
   },
   {
    "term": "Metal ladder",
-   "meaning": "A list of metals in order. At the top are the metals that give away electrons most easily. At the bottom are those that hold them most strongly. Scientists call it the activity series.",
+   "meaning": "A list of metals in order, from those that give away electrons most easily at the top to those that hold them most strongly at the bottom. Scientists call it the activity series.",
    "example": "Zinc is above copper on the ladder. So in a lemon cell the zinc gives the electrons.",
    "art": "A ladder with eight rungs labelled from top to bottom: magnesium, aluminium, zinc, iron, tin, copper, silver, gold."
   },
   {
    "term": "Electrolysis",
    "meaning": "Using an electric current to force a chemical change that would not happen alone.",
-   "example": "A current from four AA cells splits water into hydrogen gas and oxygen gas.",
+   "example": "A current from four AA cells splits water: 2 H2O → 2 H2 + O2.",
    "art": "A glass of water with two pencils in it joined to a pack of four cells, and streams of small bubbles rising from both pencil tips."
   },
   {
    "term": "Corrosion",
-   "meaning": "The slow change of a metal into another substance as it gives away electrons, usually to oxygen.",
-   "example": "A green crust on an old copper pot and rust on a gate are both corrosion.",
+   "meaning": "The slow change of a metal into another substance as it gives away electrons, usually to oxygen, such as rust on iron.",
+   "example": "The green crust on an old copper pot.",
    "art": "An old copper pot with a green crust on one side and a rusty iron hinge beside it."
   },
   {
@@ -91,49 +91,49 @@
   },
   {
    "term": "Galvanised",
-   "meaning": "Coated with a thin layer of zinc. The zinc corrodes in place of the iron under it.",
+   "meaning": "Coated with a thin layer of zinc, which corrodes in place of the iron under it.",
    "example": "A galvanised bucket stays grey for years where a plain iron bucket would rust.",
    "art": "A dull grey galvanised bucket standing next to a plain iron bucket covered in rust."
   },
   {
    "term": "Fuel cell",
    "meaning": "A cell that joins hydrogen and oxygen into water and gives an electric current as it does so. It is electrolysis of water run backwards.",
-   "example": "Some buses run on fuel cells. Only water comes out of their exhaust pipes.",
+   "example": "Some buses run on fuel cells: 2 H2 + O2 → 2 H2O, so only water comes out of their exhaust pipes.",
    "art": "A bus with a tank marked H2 on its roof and drops of water falling from its exhaust pipe."
   }
  ],
  "explanations": [
   {
-   "concept": "Metals hold some of their electrons loosely",
+   "concept": "Loose electrons in metals",
    "status": "defined",
    "definition": "An electron is a tiny particle with a minus charge, and every atom has electrons. An ion is an atom that has lost or gained electrons.",
-   "description": "Everything is made of atoms, and every atom has electrons. In a metal, each atom holds its outermost electrons loosely. These loose electrons can move from atom to atom through the whole piece. That is why metals carry electricity. A metal atom can also give its loose electrons away completely. Then it is no longer an atom of metal. It has become an ion, and an ion behaves very differently. A zinc atom sits firmly in a solid nail. A zinc ion can leave the nail and float away in juice or water. So when a metal gives away electrons, the metal is slowly used up. Some metals give electrons away easily, and others hold on to them strongly. Batteries, electrolysis and rust all follow from that difference.",
+   "description": "A metal holds its outer electrons loosely. Those electrons move from atom to atom through the whole piece, and that is why metals carry electricity. A metal atom can also give its loose electrons away for good. Then it is an ion, and it behaves very differently. A zinc atom sits firmly in a solid nail. A zinc ion can leave the nail and float away in juice or water. We write it like this: Zn → Zn2+ + 2 e−. One zinc atom becomes a zinc ion and leaves two electrons behind. So a metal that gives away electrons is slowly used up. Some metals give them away easily and others hold on strongly. Batteries, electrolysis and rust all follow from that difference.",
    "examples": [
     "A copper wire carries a current because its loose electrons can move along it.",
-    "A zinc nail in lemon juice slowly loses zinc, because zinc atoms become ions and float away.",
+    "A zinc nail in lemon juice slowly loses zinc: Zn → Zn2+ + 2 e−, and the ions float off into the juice.",
     "A gold ring stays bright for centuries, because gold atoms hold their electrons strongly."
    ],
    "perspectives": [],
    "art": "A zoomed-in piece of metal drawn as rows of balls with small dots moving freely between them, and one ball at the edge drifting away into a liquid."
   },
   {
-   "concept": "A lemon cell: two different metals and a liquid with ions",
+   "concept": "The lemon cell",
    "status": "defined",
    "definition": "A cell is two different metals, or other substances, with an electrolyte between them. A chemical change in the cell pushes electrons round a wire.",
-   "description": "Zinc gives away electrons more easily than copper does. In a lemon cell, zinc atoms leave their electrons behind in the nail. The atoms go into the juice as zinc ions. The electrons left behind crowd the nail, so the nail is the minus terminal. A wire gives them a path to the copper, and they flow along it. At the copper, the electrons are taken by hydrogen ions from the acid in the juice. These become tiny bubbles of hydrogen gas. The copper itself does not change. Inside the lemon, ions drift through the juice and complete the loop. The energy of the current comes from the zinc as it changes. The lemon only supplies the juice, which carries the ions and holds the acid. When the zinc is used up, the cell is dead.",
+   "description": "A lemon cell is two different metals with a liquid full of ions between them. Zinc gives away electrons more easily than copper. At the zinc nail: Zn → Zn2+ + 2 e−. The zinc ions go into the juice. The electrons stay in the nail, so the nail is the minus terminal. A wire gives them a path to the copper, and they flow along it. At the copper, hydrogen ions from the acid in the juice take the electrons: 2 H+ + 2 e− → H2. The hydrogen leaves as tiny bubbles, and the copper itself does not change. Add the two steps and you get the whole change: Zn + 2 H+ → Zn2+ + H2. Zinc is used up and hydrogen gas is made. Inside the lemon, ions drift through the juice and complete the loop. The energy comes from the zinc as it changes. The lemon only supplies the juice. When the zinc is gone, the cell is dead.",
    "examples": [
     "A zinc nail and a copper wire in a lemon give about 0.9 volts.",
-    "Two copper wires in a lemon give nothing, because neither one gives electrons more easily than the other.",
+    "Two copper wires in a lemon give nothing, because neither gives electrons more easily than the other.",
     "The same two metals work in a potato, in vinegar or in salt water."
    ],
    "perspectives": [],
    "art": "A cut-away lemon with a zinc nail on the left and a copper wire on the right, arrows showing electrons going from the nail through an outside wire to the copper, and small grey ions drifting from the nail into the juice."
   },
   {
-   "concept": "The metal ladder: why the two metals must be different",
+   "concept": "The metal ladder",
    "status": "defined",
    "definition": "The metal ladder, or activity series, is a list of metals in order. It runs from those that give away electrons most easily to those that hold them most strongly.",
-   "description": "Chemists have tested metals against each other and put them in order. From the top, eight common ones are magnesium, aluminium, zinc, iron, tin, copper, silver and gold. When two metals share an electrolyte, the one higher on the ladder gives electrons to the lower one. The further apart they are on the ladder, the harder the push, and the more volts the cell gives. Two pieces of the same metal sit on the same rung, so there is no push at all. The ladder also explains where metals are found. Gold is at the bottom and holds its electrons strongly, so it lies in the ground as shiny metal. Iron is higher, so in the ground it is always joined to oxygen as ore. Aluminium is near the top, but a thin, hard skin of aluminium oxide covers it. That skin is why foil often acts as if aluminium were lower on the ladder.",
+   "description": "Chemists tested metals against each other and put them in order. From the top, eight common ones are magnesium, aluminium, zinc, iron, tin, copper, silver and gold. This list is called the activity series, or the metal ladder. When two metals share an electrolyte, the higher one gives electrons to the lower one. The further apart they are, the harder the push and the more volts the cell gives. Two pieces of the same metal sit on one rung, so there is no push. The ladder also tells where metals are found. Gold is at the bottom and holds its electrons strongly, so it lies in the ground as shiny metal. Iron is higher, so in the ground it is always joined to oxygen as ore. Aluminium is near the top, but a thin hard skin of aluminium oxide covers it: 4 Al + 3 O2 → 2 Al2O3. The skin shields the metal underneath, so aluminium often acts as if it were lower on the ladder.",
    "examples": [
     "Zinc and copper are three rungs apart, and they make a good cell.",
     "Copper and copper are on the same rung, and they make no cell.",
@@ -143,12 +143,12 @@
    "art": "A ladder with eight metals written on its rungs, an arrow pointing down beside it labelled 'electrons go this way', and a zinc nail and a copper wire drawn at their rungs."
   },
   {
-   "concept": "Volts say how hard a cell pushes, not how much it can give",
+   "concept": "Volts and current",
    "status": "defined",
    "definition": "A volt is the unit for how hard a cell pushes electrons. The number of electrons that pass each second is called the current.",
-   "description": "A lemon cell pushes with about 0.9 volts, and an AA cell with 1.5 volts. Cells joined in a row, plus to minus, add their pushes. Four lemon cells give about 3.6 volts, which is more than two AA cells. Yet four lemons light only a small red LED, and only faintly. They can never light a torch bulb. The reason is that a lemon cell lets very few electrons through each second. Its ions drift slowly through the juice, and the metals touch only a little juice. A torch bulb needs hundreds of times more electrons each second than a lemon can pass. An AA cell is built to pass that many. So a battery has two different numbers: how hard it pushes, and how much it can deliver. A wall socket pushes with 230 volts and can deliver enough to kill. That is why this lesson uses only small cells.",
+   "description": "A volt tells how hard a cell pushes electrons. The current is how many electrons pass each second. A lemon cell pushes with about 0.9 volts and an AA cell with 1.5 volts. Cells joined in a row, plus to minus, add their pushes. Four lemon cells give about 3.6 volts, which is more than two AA cells. Yet four lemons light only a small red LED, and only faintly. A lemon cell lets very few electrons through each second, because its ions drift slowly and the metals touch only a little juice. A torch bulb needs hundreds of times more. An AA cell is built to pass that many. So a battery has two different numbers: how hard it pushes, and how much it can deliver. A wall socket pushes with 230 volts and can deliver enough to kill. That is why this lesson uses only small cells.",
    "examples": [
-    "One lemon cell gives about 0.9 volts. Four lemon cells joined in a row give about 3.6 volts.",
+    "Four lemon cells joined in a row give about 3.6 volts.",
     "A red LED needs about 1.8 volts and very few electrons each second, so lemons can light it.",
     "A torch bulb needs many electrons each second, so lemons cannot light it."
    ],
@@ -159,7 +159,7 @@
    "concept": "Inside the cells you buy",
    "status": "defined",
    "definition": "A shop cell works like a lemon cell. One substance gives electrons, another takes them, and a paste with ions lies between them.",
-   "description": "In a common AA cell, the giver of electrons is zinc, just as in the lemon. In the cheapest kind, called zinc-carbon, the outer can is the zinc. Inside is a black paste that holds manganese dioxide, which takes the electrons. A carbon rod down the middle collects them. As the cell works, the zinc can is eaten away. That is why very old cells leak, and why cells should be taken out of toys that are put away. An alkaline cell uses zinc powder and lasts longer. A phone battery is a different kind, called lithium-ion. In it, lithium ions move from one layered material to another, and charging pushes them back. Button cells need special care. If a small child swallows one, the current makes a strong base in the wet food pipe within two hours. This burns badly. Keep button cells out of reach, and go to hospital at once if one is swallowed.",
+   "description": "A shop cell works like a lemon cell. One substance gives electrons, another takes them, and a paste with ions lies between them. In a common zinc-carbon AA cell, the outer zinc can gives the electrons: Zn → Zn2+ + 2 e−. Inside is a black paste with manganese dioxide, which takes the electrons. A carbon rod down the middle collects them. As the cell works, the zinc can is eaten away. That is why very old cells leak, and why cells should be taken out of toys that are put away. An alkaline cell uses zinc powder and lasts longer. A phone battery is a lithium-ion cell. Lithium ions move from one layered material to another, and charging pushes them back. Button cells need special care. If a small child swallows one, the current makes a strong base in the wet food pipe within two hours, and this burns badly. Keep button cells out of reach, and go to hospital at once if one is swallowed.",
    "examples": [
     "A zinc-carbon AA cell: the zinc can gives electrons, and manganese dioxide takes them.",
     "An old cell left in a toy leaks, because its zinc can has been eaten through.",
@@ -169,12 +169,12 @@
    "art": "An AA cell cut in half lengthwise, showing a thin zinc can on the outside, black paste inside and a dark carbon rod down the middle."
   },
   {
-   "concept": "Electrolysis: a current forces a change, and splits water",
+   "concept": "Electrolysis splits water",
    "status": "defined",
    "definition": "Electrolysis is using an electric current to force a chemical change. In the electrolysis of water, the current splits water into hydrogen gas and oxygen gas.",
-   "description": "A water molecule is two hydrogen atoms joined to one oxygen atom. The atoms hold on to each other strongly, and boiling does not separate them. A current can. Two electrodes joined to a pack of cells dip into water with a little baking soda in it. The soda gives the water ions, so that it can carry a current. The cells push electrons into the minus electrode. Water molecules there take the electrons and break up, and hydrogen gas bubbles off. What is left behind there turns the water into a base, which is the opposite of an acid. The cells pull electrons out of the plus electrode. Water molecules there give up electrons, and oxygen gas bubbles off. Twice as much hydrogen comes off as oxygen, because water has two hydrogen atoms for each oxygen atom. A battery gives energy as its change runs. Electrolysis uses energy to push a change the other way. Charging a phone is electrolysis inside its battery.",
+   "description": "Electrolysis is using an electric current to force a change that would not happen alone. A water molecule is two hydrogen atoms joined to one oxygen atom. They hold on strongly, and boiling does not separate them. A current can. Two electrodes joined to a pack of cells dip into water with a little baking soda, which gives the water ions so that it can carry a current. At the minus electrode the cells push electrons in, and water takes them: 2 H2O + 2 e− → H2 + 2 OH−. Hydrogen gas bubbles off, and the OH− ions turn the water into a base, the opposite of an acid. At the plus electrode the cells pull electrons out: 2 H2O → O2 + 4 H+ + 4 e−. Oxygen gas bubbles off. Together the change is 2 H2O → 2 H2 + O2. Two molecules of water make two of hydrogen and one of oxygen, so twice as much hydrogen comes off as oxygen. A battery gives energy as its change runs. Electrolysis uses energy to push a change the other way. Charging a phone is electrolysis inside its battery.",
    "examples": [
-    "Two pencil leads joined to four AA cells bubble in baking soda water.",
+    "Two pencil leads joined to four AA cells bubble in baking soda water: 2 H2O → 2 H2 + O2.",
     "A space station splits water by electrolysis to make oxygen for the crew to breathe.",
     "A phone charger pushes the change inside the phone's battery backwards."
    ],
@@ -185,7 +185,7 @@
    "concept": "Why iron rusts",
    "status": "defined",
    "definition": "Rust is the flaky orange-brown substance that forms when iron gives electrons to oxygen while water is present.",
-   "description": "A drop of water on a steel plate sets up a tiny cell. Steel is iron with a little carbon in it. Under the middle of the drop, iron atoms give away electrons and go into the water as iron ions. The electrons travel through the steel to the edge of the drop. More oxygen reaches the water there from the air. There the oxygen and water take the electrons. The iron ions meet what the oxygen has made, and together they form rust. So rusting needs three things at once: iron, water and oxygen. Dry iron hardly rusts, and iron deep under still water with no air hardly rusts. Salt speeds rusting, because salty water carries ions well. That is why cycles, grills and cars rust fastest near the sea. Rust is flaky and lets water through, so the iron below keeps rusting. Aluminium corrodes too, but its oxide forms a tight skin that seals the metal.",
+   "description": "Rusting needs three things at once: iron, water and oxygen. A drop of water on a steel plate sets up a tiny cell. Steel is iron with a little carbon in it. Under the middle of the drop, iron atoms give away electrons and go into the water as iron ions: Fe → Fe2+ + 2 e−. The electrons travel through the steel to the edge of the drop, where more oxygen reaches the water from the air. There oxygen and water take the electrons: O2 + 2 H2O + 4 e− → 4 OH−. The iron ions meet the OH− ions and form rust, and the whole change is 4 Fe + 3 O2 + 6 H2O → 4 Fe(OH)3. Iron, oxygen and water join into rust. Dry iron hardly rusts, and neither does iron deep under still water with no air. Salt speeds rusting, because salty water carries ions well. That is why cycles, grills and cars rust fastest near the sea. Rust is flaky and lets water through, so the iron below keeps rusting. Aluminium corrodes too, but its oxide forms a tight skin that seals the metal.",
    "examples": [
     "A steel kadai left wet overnight has orange spots by morning.",
     "A window grill in Chennai or Kochi rusts faster than one in Jaipur, because sea air is damp and salty.",
@@ -198,7 +198,7 @@
    "concept": "Four ways to stop rust",
    "status": "defined",
    "definition": "Rust is stopped by keeping water and oxygen off the iron. It is also stopped by giving the iron electrons from elsewhere, or by changing the iron.",
-   "description": "The first way is a coat. Paint, oil, grease and plastic keep water and air off the iron. A scratch in the coat lets rust start. The second way is a bodyguard metal from higher on the metal ladder. A galvanised bucket has a coat of zinc. Zinc gives away electrons more easily than iron, so the zinc corrodes and the iron is spared. This works even at a scratch, as long as the zinc touches the iron. Steel ships and fishing boats carry blocks of zinc bolted to the hull for the same reason. The third way is to push electrons into the iron from a power supply. Long buried pipelines for gas and oil are protected like this. The fourth way is to change the metal. Stainless steel is iron with chromium added. The chromium forms a thin, tight skin of oxide that you cannot see, and it mends itself when scratched.",
+   "description": "The first way is a coat. Paint, oil, grease and plastic keep water and air off the iron. A scratch in the coat lets rust start. The second way is a bodyguard metal from higher on the ladder. A galvanised bucket has a coat of zinc. Zinc gives away electrons more easily than iron: Zn → Zn2+ + 2 e−. So the zinc corrodes and the iron is spared. This works even at a scratch, as long as the zinc touches the iron. Steel ships and fishing boats carry blocks of zinc on the hull for the same reason. The third way is to push electrons into the iron from a power supply. Long buried pipelines for gas and oil are protected like this. The fourth way is to change the metal. Stainless steel is iron with chromium added. The chromium forms a thin tight skin of oxide that you cannot see, and it mends itself when scratched.",
    "examples": [
     "Railings are painted again every few years to keep water off the iron.",
     "Tin roofing sheets are galvanised steel, and last for decades in the rain.",
@@ -208,10 +208,10 @@
    "art": "Four small pictures: a painted gate, a galvanised bucket, a buried pipe joined by a wire to a box, and a shiny steel tumbler."
   },
   {
-   "concept": "Living bodies move ions and pass electrons too",
+   "concept": "Bodies move ions and electrons",
    "status": "defined",
    "definition": "Living cells work by moving ions across their walls and by passing electrons from food to oxygen.",
-   "description": "Every nerve and muscle cell in humans and other animals pumps ions across the cell wall. This makes a difference of less than a tenth of a volt between the inside and the outside. A nerve signal is that difference changing, step by step, along the nerve. An electric eel has thousands of flat cells stacked in rows, like lemon cells joined in a row. Their small pushes add up. In 2019 scientists measured 860 volts from one kind of electric eel, and named that kind after Alessandro Volta. Electrons matter to every living being in another way. Your cells take electrons from the food you eat and pass them, in small steps, to the oxygen you breathe. The energy you live on comes from that passing. Some bacteria who live in mud with no air pass their electrons to rust in place of oxygen. They live by using rust the way we use air.",
+   "description": "Living cells work by moving ions across their walls and by passing electrons from food to oxygen. Every nerve and muscle cell in humans and other animals pumps ions across the cell wall. This makes a difference of less than a tenth of a volt between inside and outside. A nerve signal is that difference changing, step by step, along the nerve. An electric eel has thousands of flat cells stacked in rows, like lemon cells joined in a row, and their small pushes add up. In 2019 scientists measured 860 volts from one kind of electric eel, and named that kind after Alessandro Volta. Electrons matter to every living being in another way. Their cells take electrons from food and pass them, in small steps, to the oxygen they breathe. The energy they live on comes from that passing. Some bacteria who live in mud with no air pass their electrons to rust in place of oxygen. They live by using rust the way we use air.",
    "examples": [
     "A nerve cell holds a difference of about 0.07 volts across its wall.",
     "An electric eel stacks thousands of cells in a row to stun a fish.",
@@ -221,10 +221,10 @@
    "art": "An electric eel in brown river water, with a small inset showing rows of flat cells stacked like coins along the eel's body."
   },
   {
-   "concept": "Rust, water and electrons on the Earth and in space",
+   "concept": "Rust and water in the world and in space",
    "status": "defined",
    "definition": "The same passing of electrons shapes rocks, planets and spacecraft.",
-   "description": "Iron ore is mostly iron joined to oxygen, which is the same kind of substance as rust. A steel plant uses great heat and carbon to pull the oxygen away and leave iron. Rusting puts the oxygen back. So a rusting gate is slowly going back to what it was in the ground. Mars looks red because its dust is full of iron oxides. On the International Space Station, a machine splits water by electrolysis to give the crew oxygen. The Apollo spacecraft that flew to the Moon carried fuel cells. These joined hydrogen and oxygen, gave electric current, and made water that the crew drank. On Earth, engineers now build large electrolysers that run on sunlight and wind. The hydrogen they make can be stored and used later as a fuel.",
+   "description": "Iron ore is mostly iron joined to oxygen, the same kind of substance as rust. A steel plant uses great heat and carbon monoxide to pull the oxygen away: Fe2O3 + 3 CO → 2 Fe + 3 CO2. The ore gives up its oxygen and iron is left. Rusting puts the oxygen back. So a rusting gate is slowly going back to what it was in the ground. Mars looks red because its dust is full of iron oxides. On the International Space Station, a machine splits water by electrolysis, 2 H2O → 2 H2 + O2, to give the crew oxygen. The Apollo spacecraft that flew to the Moon carried fuel cells. These joined hydrogen and oxygen, 2 H2 + O2 → 2 H2O, gave electric current, and made water that the crew drank. On Earth, engineers now build large electrolysers that run on sunlight and wind. The hydrogen they make can be stored and used later as a fuel.",
    "examples": [
     "The red hills of iron ore at Ballari in Karnataka and in Odisha are iron joined to oxygen.",
     "Mars is called the red planet because of iron oxide dust.",
@@ -234,7 +234,7 @@
    "art": "A red hill of iron ore on the left, a rusty gate in the middle and the red planet Mars on the right, joined by a thin orange line."
   },
   {
-   "concept": "What will store the world's electricity?",
+   "concept": "Storing the world's electricity",
    "status": "debated",
    "definition": "Sunlight and wind do not give power at every hour, so the electricity must be stored. Engineers disagree about the best way.",
    "description": "Solar panels make most of their electricity at midday, and people need most of it in the evening. Something must hold the energy in between. Each way of storing it has gains and costs, and working engineers back different ones.",
@@ -262,7 +262,7 @@
    "concept": "Did life begin at a natural battery?",
    "status": "idea",
    "definition": "One idea is that life began at vents on the deep sea floor. There, rocks and sea water made a natural electrical difference.",
-   "description": "On the deep sea floor there are vents where warm water full of minerals seeps out of the rock. The vent water is a base, and the early sea was slightly acid. Thin walls of minerals with iron and sulfur in them stood between the two. Some scientists think this made a natural difference, like the two sides of a cell. On this idea, the first living things used that difference for energy. Every cell still uses a difference across its wall today. Nobody has shown that life began this way. It is one idea among several.",
+   "description": "On the deep sea floor there are vents where warm water full of minerals seeps out of the rock. The vent water is a base, and the early sea was slightly acid. Thin walls of minerals with iron and sulfur stood between the two. Some scientists think this made a natural difference, like the two sides of a cell. On this idea, the first living things used that difference for energy. Every cell still uses a difference across its wall today. Nobody has shown that life began this way. It is one idea among several.",
    "examples": [
     "Warm, mineral-rich vents of this kind were found on the Atlantic sea floor in the year 2000."
    ],
@@ -2771,6 +2771,62 @@
  ],
  "videos": [
   {
+   "title": "Introduction to galvanic/voltaic cells",
+   "channel": "Khan Academy",
+   "youtube": "9Xncz_mMc5g",
+   "mins": 6,
+   "why": "You will see how a chemical cell makes electricity, as in a lemon battery.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Introduction to electrolysis",
+   "channel": "Khan Academy Organic Chemistry",
+   "youtube": "1tvvSUySfls",
+   "mins": 7,
+   "why": "You will see electricity splitting a compound apart.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Electrolytic cell",
+   "channel": "Khan Academy India - English",
+   "youtube": "PwYIq_ZazXY",
+   "mins": 5,
+   "why": "You will see an electrolytic cell used in a Class 8 science lesson.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Rusting of iron",
+   "channel": "Khan Academy India - English",
+   "youtube": "5Dq9GEQUNhU",
+   "mins": 6,
+   "why": "You will see why iron rusts.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Corrosion",
+   "channel": "Khan Academy India - English",
+   "youtube": "AymDlBseqkg",
+   "mins": 5,
+   "why": "You will see what corrosion is and how metals corrode.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Galvanization, Annodization & Electroplating",
+   "channel": "Khan Academy India - English",
+   "youtube": "s05nXU-yWJw",
+   "mins": 11,
+   "why": "You will see how a zinc coat protects iron.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Reactivity series",
+   "channel": "Khan Academy India - English",
+   "youtube": "UH4b57cMKCM",
+   "mins": 7,
+   "why": "You will see metals set in order by how easily they give away electrons.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
    "title": "How to Make a Lemon Battery",
    "channel": "SciShow",
    "youtube": "GhbuhT1GDpI",
@@ -2796,13 +2852,13 @@
   }
  ],
  "applications": [
-  "Steel boats and ships carry blocks of zinc on the hull. The zinc corrodes, and the steel is spared.",
+  "Steel boats and ships carry blocks of zinc on the hull. The zinc corrodes, Zn → Zn2+ + 2 e−, and the steel is spared.",
   "Roofing sheets, buckets, lamp posts and fence wire are galvanised. Their coat of zinc keeps them free of rust for decades.",
   "Buried pipelines for gas, oil and water are joined to the minus end of a power supply. The current keeps them from losing electrons.",
-  "Aluminium is made from its ore by electrolysis, using huge currents. Recycling a can saves most of that electricity.",
+  "Aluminium is made from its ore by electrolysis, using huge currents: 2 Al2O3 → 4 Al + 3 O2. Recycling a can saves most of that electricity.",
   "Gold-plated jewellery and shiny chrome taps get their thin coat of metal by electrolysis.",
   "Phones, electric scooters, e-rickshaws and electric buses all run on cells that are charged by pushing their change backwards.",
-  "Spacecraft have used fuel cells, which join hydrogen and oxygen to give current and drinking water."
+  "Spacecraft have used fuel cells, 2 H2 + O2 → 2 H2O, which give current and drinking water."
  ],
  "spotted": [
   {
