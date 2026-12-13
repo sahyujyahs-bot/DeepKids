@@ -3,12 +3,12 @@
  "title": "The periodic table as a map: rows, columns, families, and the gaps Mendeleev left",
  "level": 5,
  "summary": {
-  "text": "In 1869 Dmitri Mendeleev left empty boxes in his table of the elements, and wrote down what the missing elements would be like. Years later, three new elements were found that matched his notes almost exactly. How could a table describe things nobody had seen? In this lesson you read the periodic table as a map, with rows, columns and families that behave alike. You also find out why the rows have the lengths they do, and where scientists still disagree about how to draw the map.",
+  "text": "The periodic table is a map of the kinds of atom, drawn so that alike elements sit in the same column. Atoms in a column have the same number of outer electrons, so they react in the same way, and a gap in the map can tell you what is missing. Mendeleev trusted this enough to leave gaps and describe elements nobody had found. Three were found that matched his notes. The table is still being redrawn, and scientists still disagree about where hydrogen, helium and group 3 belong.",
   "art": "A big periodic table drawn on a classroom board, with three empty boxes outlined in red chalk and three small samples of metal placed beside the gaps."
  },
  "intro": {
   "hook": "Write the first twenty elements in a row. Lithium, sodium and potassium are eight places apart, and they behave in almost the same way. So do fluorine and chlorine. What is repeating, and could it tell us about elements that nobody has found yet?",
-  "text": "The periodic table is a map of every kind of atom. Each kind is called an element. The rows and columns of the map are not decoration. Atoms in one column behave alike, and a gap in the map can tell you what is missing. In this lesson you play Mendeleev with paper cards. You lay out the elements, leave a gap, and predict what the missing element must be like. Then you meet the real element, and see how close you came.",
+  "text": "You will play Mendeleev with paper cards. First you lay out the elements by weight and look for what repeats. Then you fold the row into a table, leave one box empty, and work out what the hidden element must be like from its four neighbours. At the end you turn the card over and see how close you came.",
   "art": "A child laying out small paper cards of elements in rows on a table, with one gap left in the middle."
  },
  "outcomes": [
@@ -711,19 +711,19 @@
  "terms": [
   {
    "term": "Atom",
-   "meaning": "An atom is a tiny piece of matter, and each kind of atom is an element.",
+   "meaning": "An atom is a tiny piece of matter. Each kind of atom is an element.",
    "example": "A gold ring is made of gold atoms.",
    "art": "A simple labelled picture for the word 'Atom': A gold ring is made of gold atoms."
   },
   {
    "term": "Proton",
-   "meaning": "A proton is a piece of an atom with positive charge, and the number of protons names the element.",
+   "meaning": "A proton is a piece of an atom with positive charge. The number of protons names the element.",
    "example": "Every carbon atom has 6 protons.",
    "art": "A simple labelled picture for the word 'Proton': Every carbon atom has 6 protons."
   },
   {
    "term": "Electron",
-   "meaning": "An electron is a very light piece of an atom with negative charge, and electrons decide how atoms react.",
+   "meaning": "An electron is a very light piece of an atom with negative charge. Electrons decide how atoms react.",
    "example": "A sodium atom lets go of one electron very easily.",
    "art": "A simple labelled picture for the word 'Electron': A sodium atom lets go of one electron very easily."
   },
@@ -742,20 +742,20 @@
   {
    "term": "Compound",
    "meaning": "A compound is a substance in which atoms of two or more elements are joined.",
-   "example": "Salt is a compound of sodium and chlorine.",
-   "art": "A simple labelled picture for the word 'Compound': Salt is a compound of sodium and chlorine."
+   "example": "Water is a compound of hydrogen and oxygen.",
+   "art": "A simple labelled picture for the word 'Compound': Water is a compound of hydrogen and oxygen."
   },
   {
    "term": "Periodic table",
    "meaning": "The periodic table is a map of all the kinds of atom, in rows and columns, so that atoms that behave alike sit together.",
-   "example": "Sodium and potassium sit in the same column and both react hard with water.",
-   "art": "A simple labelled picture for the word 'Periodic table': Sodium and potassium sit in the same column and both react hard with water."
+   "example": "Hydrogen sits at the top left of the table, and oganesson at the bottom right.",
+   "art": "A simple labelled picture for the word 'Periodic table': Hydrogen sits at the top left of the table, and oganesson at the bottom right."
   },
   {
    "term": "Periodicity",
    "meaning": "Periodicity is the way the properties of the elements come back again and again when they are listed in order.",
-   "example": "Every eighth element in the first twenty is a gas that does almost nothing, or a soft metal, or a pale gas.",
-   "art": "A simple labelled picture for the word 'Periodicity': Every eighth element in the first twenty is a gas that does almost nothing, or a soft metal, or a pale gas."
+   "example": "Lithium, sodium and potassium are all soft metals that react hard with water, and they turn up about eight places apart in the list.",
+   "art": "A simple labelled picture for the word 'Periodicity': Lithium, sodium and potassium are all soft metals that react hard with water, and they turn up about eight places apart in the list."
   },
   {
    "term": "Period",
@@ -766,8 +766,8 @@
   {
    "term": "Group",
    "meaning": "A group is one column of the periodic table, and its elements behave alike.",
-   "example": "Fluorine and chlorine are in group 17.",
-   "art": "A simple labelled picture for the word 'Group': Fluorine and chlorine are in group 17."
+   "example": "Helium, neon and argon are all in group 18.",
+   "art": "A simple labelled picture for the word 'Group': Helium, neon and argon are all in group 18."
   },
   {
    "term": "Family",
@@ -784,8 +784,8 @@
   {
    "term": "Outer electron",
    "meaning": "An outer electron is an electron in the outermost shell of an atom, and it decides how the atom reacts.",
-   "example": "Atoms in one column have the same number of outer electrons.",
-   "art": "A simple labelled picture for the word 'Outer electron': Atoms in one column have the same number of outer electrons."
+   "example": "Chlorine has 7 outer electrons, and sodium has 1.",
+   "art": "A simple labelled picture for the word 'Outer electron': Chlorine has 7 outer electrons, and sodium has 1."
   },
   {
    "term": "Metal",
@@ -814,8 +814,8 @@
   {
    "term": "Alkali",
    "meaning": "An alkali is a slippery, soapy-feeling liquid that is the opposite of an acid.",
-   "example": "An alkali metal makes an alkali when it reacts with water.",
-   "art": "A simple labelled picture for the word 'Alkali': An alkali metal makes an alkali when it reacts with water."
+   "example": "Sodium hydroxide, which sodium makes with water, is a strong alkali used to make soap.",
+   "art": "A simple labelled picture for the word 'Alkali': Sodium hydroxide, which sodium makes with water, is a strong alkali used to make soap."
   },
   {
    "term": "Reactive",
@@ -826,8 +826,8 @@
   {
    "term": "Halogen",
    "meaning": "A halogen is one of the elements of group 17, and the name means salt-maker.",
-   "example": "Chlorine kills germs in drinking water.",
-   "art": "A simple labelled picture for the word 'Halogen': Chlorine kills germs in drinking water."
+   "example": "Fluorine, chlorine, bromine and iodine are halogens, and each makes a salt with sodium.",
+   "art": "A simple labelled picture for the word 'Halogen': Fluorine, chlorine, bromine and iodine are halogens, and each makes a salt with sodium."
   },
   {
    "term": "Salt",
@@ -856,20 +856,20 @@
   {
    "term": "Ion",
    "meaning": "An ion is an atom that has gained or lost electrons, so it has a charge.",
-   "example": "Nerves signal with sodium and potassium ions.",
-   "art": "A simple labelled picture for the word 'Ion': Nerves signal with sodium and potassium ions."
+   "example": "Salt holds sodium ions, Na+, and chloride ions, Cl−.",
+   "art": "A simple labelled picture for the word 'Ion': Salt holds sodium ions, Na+, and chloride ions, Cl−."
   },
   {
    "term": "Atomic number",
    "meaning": "The atomic number is the number of protons in an atom, and the table is ordered by it.",
-   "example": "Oxygen has atomic number 8.",
-   "art": "A simple labelled picture for the word 'Atomic number': Oxygen has atomic number 8."
+   "example": "Sodium has atomic number 11.",
+   "art": "A simple labelled picture for the word 'Atomic number': Sodium has atomic number 11."
   },
   {
    "term": "Atomic weight",
    "meaning": "The atomic weight is the average weight of the atoms of an element, found by weighing atoms of all their kinds.",
-   "example": "Chlorine's atomic weight is 35.45.",
-   "art": "A simple labelled picture for the word 'Atomic weight': Chlorine's atomic weight is 35.45."
+   "example": "Copper's atomic weight is about 63.55.",
+   "art": "A simple labelled picture for the word 'Atomic weight': Copper's atomic weight is about 63.55."
   },
   {
    "term": "Isotope",
@@ -880,8 +880,8 @@
   {
    "term": "Mass spectrometer",
    "meaning": "A mass spectrometer is an instrument that weighs atoms one kind at a time and shows which isotopes an element has.",
-   "example": "It shows that chlorine has two main kinds of atom.",
-   "art": "A simple labelled picture for the word 'Mass spectrometer': It shows that chlorine has two main kinds of atom."
+   "example": "It shows that neon has atoms of three different weights.",
+   "art": "A simple labelled picture for the word 'Mass spectrometer': It shows that neon has atoms of three different weights."
   },
   {
    "term": "Prediction",
@@ -892,8 +892,8 @@
   {
    "term": "Triad",
    "meaning": "A triad is a set of three similar elements in which the middle weight is near the average of the other two.",
-   "example": "Lithium, sodium and potassium make a triad.",
-   "art": "A simple labelled picture for the word 'Triad': Lithium, sodium and potassium make a triad."
+   "example": "Chlorine, bromine and iodine make a triad: (35.5 + 127) ÷ 2 is about 81, near bromine's 79.9.",
+   "art": "A simple labelled picture for the word 'Triad': Chlorine, bromine and iodine make a triad: (35.5 + 127) ÷ 2 is about 81, near bromine's 79.9."
   },
   {
    "term": "Density",
@@ -2073,7 +2073,7 @@
       "Its outer electron is closer in"
      ],
      "a": 2,
-     "why": "Each place down a column adds a shell. The outer electron is farther from the nucleus and is let go more easily.",
+     "why": "Each place down a column adds a shell. The outer electron is farther from the nucleus and is let go more easily. The same gap shows in the equations. 2 Li + 2 H2O → 2 LiOH + H2 is gentler than 2 K + 2 H2O → 2 KOH + H2, which goes faster and bursts into flame.",
      "outcome": 2
     },
     {
@@ -2129,7 +2129,7 @@
       "20"
      ],
      "a": 2,
-     "why": "Elements in group 2 have 2 outer electrons, which they give away easily. 20 is its number of protons.",
+     "why": "Elements in group 2 have 2 outer electrons, which they give away easily. 20 is its number of protons. In symbols, Ca → Ca2+ + 2 e−.",
      "outcome": 2
     },
     {
@@ -2364,7 +2364,7 @@
      "p": "A new element 120 might be made. What would you predict it to be like, and from what?",
      "lines": 2,
      "a": "It would sit in group 2, below radium, so it would probably be a soft reactive metal like calcium and barium, with two outer electrons. The prediction would use the elements above it in the column.",
-     "why": "A strong answer uses the column to predict the family and says the prediction would need testing.",
+     "why": "A strong answer uses the column to predict the family and says the prediction would need testing. Calcium reacts with water as Ca + 2 H2O → Ca(OH)2 + H2, so element 120 would be expected to do the same, harder.",
      "outcome": 3
     },
     {
@@ -2665,7 +2665,7 @@
   "India's iodised salt programme began in the 1960s and helped to cut goitre. Check the packet of salt in your kitchen for iodine.",
   "Phone batteries use lithium. Lithium sits near the top of group 1, one of the alkali metals. Find the word Li-ion on a phone battery.",
   "Toothpaste holds fluoride. This comes from fluorine, a halogen, and helps tooth enamel to harden.",
-  "Aluminium is made in Odisha and other places from bauxite, using a lot of electricity. Look for the foil and the cooker in your kitchen, which are made of it.",
+  "Aluminium is made in Odisha and other places from bauxite, using a lot of electricity: 2 Al2O3 → 4 Al + 3 O2. In words, electricity pulls the oxygen away from aluminium oxide and leaves the metal. Look for the foil and the cooker in your kitchen, which are made of it.",
   "Computer chips are made from silicon, which sits in the same column as carbon. Look for the word silicon on a laptop or a phone.",
   "Metalworkers of Kerala and Karnataka choose each metal for what it does. Copper and tin go into the Aranmula mirror, and zinc with silver into Bidriware. Look for such a piece in a craft shop or museum."
  ],
@@ -2879,6 +2879,54 @@
    "mins": 6,
    "why": "To hear how a woman scientist found francium, one of the last elements to be discovered.",
    "check": "Found by search: \"Marguerite Perey and the Element That Vanished in 22 Minutes\" by Stories of Time, 6 minutes, 2 seconds. Judged by title, channel and length; the description was not read."
+  },
+  {
+   "title": "Groups of the periodic table | Periodic table | Chemistry | Khan Academy",
+   "channel": "Khan Academy",
+   "youtube": "jQGUkJc7_04",
+   "mins": 8,
+   "why": "To see the families down the columns, such as the alkali metals, halogens and noble gases.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "The periodic table | Chemistry | Khan Academy",
+   "channel": "Khan Academy",
+   "youtube": "CtTmUlp3bBo",
+   "mins": 12,
+   "why": "To see how the table is laid out in rows and columns and how it came to be drawn.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "The periodic table | Atoms, elements, and the periodic table | High school chemistry | Khan Academy",
+   "channel": "Khan Academy Organic Chemistry",
+   "youtube": "t_f8bB1kf6M",
+   "mins": 9,
+   "why": "To see how the rows and columns of the table are read.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Atomic radius trends on periodic table | Periodic table | Chemistry | Khan Academy",
+   "channel": "Khan Academy",
+   "youtube": "q--2WP8wXtk",
+   "mins": 10,
+   "why": "To see why atoms get smaller along a row and bigger down a column.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Isotopes | Chemistry | Khan Academy",
+   "channel": "Khan Academy",
+   "youtube": "HDniYwGEl0o",
+   "mins": 4,
+   "why": "To see how atoms of one element can have different numbers of neutrons.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Calculating atomic weight | Chemistry | Khan Academy",
+   "channel": "Khan Academy",
+   "youtube": "EPvd-3712U8",
+   "mins": 4,
+   "why": "To see how an average of isotopes gives a number such as 35.5 for chlorine.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
   }
  ],
  "buy": [

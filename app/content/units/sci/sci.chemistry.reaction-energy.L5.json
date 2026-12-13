@@ -3,12 +3,12 @@
  "title": "Reactions that give heat and take heat: why a fire heats your hands and a fizzing tumbler turns cold",
  "level": 5,
  "summary": {
-  "text": "Stir baking soda into vinegar and the steel tumbler turns cold in your hand, with no ice anywhere. Where did the heat go? In this lesson you find that nearly every chemical reaction either gives out heat or takes heat in. Breaking a bond always costs energy and making a bond pays energy back, and the difference decides which way the heat flows. You ask why some reactions start alone, why others wait for a push, and why one that takes in heat can still go by itself.",
+  "text": "Nearly every chemical reaction either gives out heat or takes heat in. Breaking a bond costs energy, and making a bond pays energy back. The difference decides which way the heat goes: 2 H2 + O2 → 2 H2O gives out about 480 kilojoules. Some reactions wait for a push before they start, and some that take in heat still go by themselves. You find out why, and what that means for fires, cells and cold packs.",
   "art": "Two steel tumblers side by side, one fizzing with a blue 'colder' arrow pointing in from a child's fingers, one plain, and a small drawn flame in the corner with red arrows pointing out."
  },
  "intro": {
   "hook": "Breathe out slowly on the back of your hand. Your breath is hot. You have not been near a fire today. So where is that heat being made?",
-  "text": "The heat in your breath comes from a chemical reaction. Inside every cell of your body, food joins with oxygen, and heat comes out. A gas flame gives out heat too, much faster. Some reactions do the opposite and take heat in, so the things around them get colder. Today you will feel one of each kind with your own fingers. Then you will find out what decides which way the heat goes.",
+  "text": "You will stir baking soda into vinegar and feel a steel tumbler turn cold with no ice anywhere. You will watch a gas flame and a hand warmer give out heat. You will measure each one with a thermometer and write down what you see. Then you will work out what decides whether heat goes out or comes in.",
   "art": "A child breathing on the back of a hand, with a small zoom circle showing a body cell where food and oxygen meet and red heat arrows come out."
  },
  "outcomes": [
@@ -683,7 +683,7 @@
   {
    "term": "Chemical reaction",
    "meaning": "A change in which atoms let go of some partners and join new ones, so that new substances are made.",
-   "example": "Baking soda and vinegar are two substances. Stir them together and you get a gas, water and a salt, which are three new ones.",
+   "example": "Hydrogen burning in oxygen makes water: 2 H2 + O2 → 2 H2O. The atoms are the same before and after, but they have new partners.",
    "art": "Two small piles of different coloured balls rearranged into new pairs."
   },
   {
@@ -695,7 +695,7 @@
   {
    "term": "Molecule",
    "meaning": "A small group of atoms joined together and moving as one piece.",
-   "example": "Water is a molecule of one oxygen atom joined to two hydrogen atoms.",
+   "example": "Water, H2O, is a molecule of one oxygen atom joined to two hydrogen atoms.",
    "art": "A water molecule drawn as one large ball with two small balls attached."
   },
   {
@@ -706,7 +706,7 @@
   },
   {
    "term": "Energy",
-   "meaning": "A number scientists work out for anything that can change things, such as a moving ball, a hot pan or a lump of sugar. Science can count energy and has no final answer to what energy is.",
+   "meaning": "A number scientists work out for anything that can change things, such as a moving ball, a hot pan or a lump of sugar. Science can count energy, and has no final answer to what energy is.",
    "example": "A rolling ball has energy. It can push a second ball and make that ball roll too.",
    "art": "A ball hitting another ball, with a small question mark above."
   },
@@ -725,13 +725,13 @@
   {
    "term": "Exothermic",
    "meaning": "Giving out heat to the things around. 'Exo' means out and 'thermic' means heat.",
-   "example": "Burning gas on a stove is exothermic. The pan and the air around it get hot.",
+   "example": "Burning gas on a stove is exothermic: CH4 + 2 O2 → CO2 + 2 H2O + heat. The pan and the air around it get hot.",
    "art": "A flame with red arrows pointing outwards into the air."
   },
   {
    "term": "Endothermic",
    "meaning": "Taking in heat from the things around. 'Endo' means in.",
-   "example": "Ice melting in your palm is endothermic. It takes heat from your skin, so your palm feels cold.",
+   "example": "Heating limestone in a kiln is endothermic: CaCO3 + heat → CaO + CO2. The kiln must keep supplying heat.",
    "art": "An ice cube on a palm with blue arrows going into the ice."
   },
   {
@@ -749,7 +749,7 @@
   {
    "term": "Physical change",
    "meaning": "A change in how the particles are arranged, with no new substance made.",
-   "example": "Ice melting to water is a physical change. It is still water.",
+   "example": "Ice melting to water is a physical change: H2O(solid) → H2O(liquid). It is still water.",
    "art": "An ice cube turning into a puddle of water, labelled water in both."
   },
   {
@@ -791,13 +791,13 @@
   {
    "term": "Bond",
    "meaning": "The hold between two atoms that are joined.",
-   "example": "In water, each hydrogen atom is joined to the oxygen atom by one bond.",
+   "example": "In water, each hydrogen atom is joined to the oxygen atom by one bond: H–O–H.",
    "art": "Two balls joined by a short stick."
   },
   {
    "term": "Bond energy",
    "meaning": "The energy needed to pull two joined atoms apart. The same amount comes out when the atoms join.",
-   "example": "If pulling a bond apart takes 463 kilojoules for a certain amount, joining it back gives out 463.",
+   "example": "Pulling the two atoms of a hydrogen molecule apart, H2 → 2 H, takes about 436 kilojoules for 2 grams. Joining them back gives out 436.",
    "art": "Two balls joined by a spring being pulled apart by two hands."
   },
   {
@@ -815,19 +815,19 @@
   {
    "term": "Reactant",
    "meaning": "A starting substance in a reaction, before it changes.",
-   "example": "In baking soda and vinegar, both are reactants.",
+   "example": "In 2 H2 + O2 → 2 H2O, hydrogen and oxygen are the reactants.",
    "art": "Two spoons of powder and liquid on the left side of an arrow."
   },
   {
    "term": "Product",
    "meaning": "A new substance made by a reaction.",
-   "example": "The gas bubbles from baking soda and vinegar are a product.",
+   "example": "In CH4 + 2 O2 → CO2 + 2 H2O, carbon dioxide and water are the products.",
    "art": "Bubbles rising on the right side of an arrow."
   },
   {
    "term": "Energy diagram",
    "meaning": "A drawing with energy going up the page. It shows the energy of the reactants, the products and the hump between them.",
-   "example": "A diagram of burning gas shows the products lower than the reactants.",
+   "example": "A diagram of burning gas shows the products lower than the reactants. The drop is the heat given out.",
    "art": "Two ledges at different heights joined by a curved path with a hump."
   },
   {
@@ -839,7 +839,7 @@
   {
    "term": "Catalyst",
    "meaning": "A substance that gives a reaction an easier path with a lower hump, and is not used up.",
-   "example": "A catalyst in a car's exhaust helps harmful gases change into gentler ones.",
+   "example": "A catalyst in a car's exhaust helps 2 CO + 2 NO → 2 CO2 + N2 go, so harmful gases become gentler ones.",
    "art": "The same energy hill drawn twice, once high and once low."
   },
   {
@@ -857,7 +857,7 @@
   {
    "term": "Respiration",
    "meaning": "The reactions in which cells join food and oxygen to get energy, giving out carbon dioxide, water and heat.",
-   "example": "Your cells are doing this right now, which keeps you near 37 degrees Celsius.",
+   "example": "In your cells, C6H12O6 + 6 O2 → 6 CO2 + 6 H2O. This keeps you near 37 degrees Celsius.",
    "art": "A body cell with food and oxygen going in and heat and carbon dioxide coming out."
   },
   {
@@ -881,7 +881,7 @@
   {
    "term": "Photosynthesis",
    "meaning": "The reactions in which plants, algae and some bacteria use the energy of light to make sugar from carbon dioxide and water.",
-   "example": "A banana leaf in the sun is making sugar from air and water.",
+   "example": "A banana leaf in the sun does 6 CO2 + 6 H2O + light → C6H12O6 + 6 O2, making sugar from air and water.",
    "art": "A leaf with sunlight arrows going in and sugar and oxygen coming out."
   },
   {
@@ -911,13 +911,13 @@
   {
    "term": "Coupled reaction",
    "meaning": "Two reactions run together, so that the energy given out by one pays for the energy taken in by the other.",
-   "example": "A cell builds a protein, which takes energy, by running it beside a reaction of ATP that gives energy out.",
+   "example": "A cell builds a protein, which takes energy, by running it beside ATP + H2O → ADP + phosphate, which gives energy out.",
    "art": "A big downhill step and a small uphill step joined by a rope."
   },
   {
    "term": "Quicklime",
-   "meaning": "A white solid made by heating limestone in a kiln. It reacts hard with water and can burn skin, so it is only for trained workers.",
-   "example": "Quicklime is made in kilns and used in building and in making cement.",
+   "meaning": "A white solid, calcium oxide, made by heating limestone in a kiln. It reacts hard with water and can burn skin, so it is only for trained workers.",
+   "example": "Quicklime is made in kilns and used in building and in making cement. With water it gives CaO + H2O → Ca(OH)2 and a lot of heat.",
    "art": "A kiln with white lumps coming out."
   },
   {
@@ -1256,7 +1256,7 @@
        ]
       }
      ],
-     "parent": "Adding a little at a time stops the fizz from running over the top. If it does run over, the tray catches it. The bubbles are carbon dioxide. If the child is under 8, the grown-up can add the baking soda while the child stirs."
+     "parent": "Adding a little at a time stops the fizz from running over the top. If it does run over, the tray catches it. The bubbles are carbon dioxide: NaHCO3 + CH3COOH → CH3COONa + H2O + CO2. Baking soda and vinegar make a salt, water and the gas. If the child is under 8, the grown-up can add the baking soda while the child stirs."
     },
     {
      "id": "s4",
@@ -1434,7 +1434,7 @@
        ]
       }
      ],
-     "parent": "Expect the cooling to grow with more baking soda at first. It may stop growing once the acid has been used up, and the extra baking soda then only sinks as a powder. Both results are worth writing down. Do not push the child toward one."
+     "parent": "Expect the cooling to grow with more baking soda at first. It may stop growing once the acid has been used up, and the extra baking soda then only sinks as a powder. Both results are worth writing down. Do not push the child toward one. The reaction is 3 NaHCO3 + C6H8O7 → Na3C6H5O7 + 3 H2O + 3 CO2. Baking soda and citric acid use each other up, and the cooling stops when one of them runs out."
     },
     {
      "id": "e2s4",
@@ -2171,7 +2171,7 @@
       "Neither, because a flame is not a reaction"
      ],
      "a": 1,
-     "why": "The gas gives out heat to the pan and the air, so it is exothermic. Choosing the first mixes up what the pan did with what the reaction did. Burning is a chemical reaction.",
+     "why": "The gas gives out heat to the pan and the air, so it is exothermic. Choosing the first mixes up what the pan did with what the reaction did. Burning is a chemical reaction. The reaction is CH4 + 2 O2 → CO2 + 2 H2O + heat: methane and oxygen make carbon dioxide and water.",
      "outcome": 0
     },
     {
@@ -2245,7 +2245,7 @@
       "New bonds give out more than breaking the old ones cost"
      ],
      "a": 2,
-     "why": "The heat is the difference between the energy given out by making new bonds and the energy taken in by breaking the old ones. The first has the rule backwards. The second forgets that oxygen matters as much as the fuel.",
+     "why": "The heat is the difference between the energy given out by making new bonds and the energy taken in by breaking the old ones. The first has the rule backwards. The second forgets that oxygen matters as much as the fuel. For example, 2 H2 + O2 → 2 H2O gives out about 480 kilojoules.",
      "outcome": 3
     },
     {
@@ -2289,7 +2289,7 @@
      "t": "truefalse",
      "p": "A rusting nail needs a spark to start, just as a matchstick does.",
      "a": false,
-     "why": "False. Rusting has a low hump, so ordinary collisions at room temperature get a few particles over every second. A match has a high hump and needs a strike.",
+     "why": "False. Rusting has a low hump, so ordinary collisions at room temperature get a few particles over every second. A match has a high hump and needs a strike. Rusting is 4 Fe + 3 O2 → 2 Fe2O3: iron and oxygen make iron oxide.",
      "outcome": 4
     },
     {
@@ -2301,7 +2301,7 @@
       "A change that makes new heat from nothing"
      ],
      "a": 0,
-     "why": "Heat is going out of the pouch into your hand, so the change gives out heat. The third idea breaks the rule that energy is never made or lost.",
+     "why": "Heat is going out of the pouch into your hand, so the change gives out heat. The third idea breaks the rule that energy is never made or lost. A hand warmer pouch works by 4 Fe + 3 O2 → 2 Fe2O3, as the iron rusts.",
      "outcome": 0
     },
     {
@@ -2392,7 +2392,7 @@
      "t": "truefalse",
      "p": "True or false: when ATP is split in a cell, the energy comes from the last bond of ATP breaking.",
      "a": false,
-     "why": "False. Breaking any bond costs energy. The energy comes from the whole reaction of ATP with water, because the products are more settled than the starting substances.",
+     "why": "False. Breaking any bond costs energy. The energy comes from the whole reaction of ATP with water, because the products are more settled than the starting substances. In words and symbols: ATP + H2O → ADP + phosphate.",
      "outcome": 2
     },
     {
@@ -2899,13 +2899,13 @@
  ],
  "cards_mins": 20,
  "applications": [
-  "Hand warmers sold in pharmacies and trekking shops hold iron powder, salt, water and charcoal. When the wrapper is opened, air gets in and the iron rusts fast, giving out heat for hours. Look at the ingredients on a packet.",
+  "Hand warmers sold in pharmacies and trekking shops hold iron powder, salt, water and charcoal. When the wrapper is opened, air gets in and the iron rusts fast, giving out heat for hours: 4 Fe + 3 O2 → 2 Fe2O3. Iron and oxygen make iron oxide. Look at the ingredients on a packet.",
   "A cold pack in a school first-aid box gets cold when it is squeezed, because something dissolves in the water inside and takes in heat. Read the label to see what it says is inside.",
-  "Railway workers join steel rails by lighting a mix of aluminium powder and iron oxide in a mould. The reaction gives out so much heat that iron melts and fills the gap. Look for the thick welded bumps on rails, and stay well behind the yellow line on a platform.",
+  "Railway workers join steel rails by lighting a mix of aluminium powder and iron oxide in a mould. The reaction is 2 Al + Fe2O3 → Al2O3 + 2 Fe. Aluminium takes the oxygen from iron oxide. It gives out so much heat that iron melts and fills the gap. Look for the thick welded bumps on rails, and stay well behind the yellow line on a platform.",
   "A clay matka keeps water cool in summer. A little water seeps to the outside and dries, and the drying takes heat from the water inside. Put your hand on the outside of a matka and notice that it feels damp and cool.",
-  "In some cakes, baking soda breaks down in the hot oven and makes carbon dioxide that puffs up the cake. This reaction takes in heat and stops when the heat stops, so the oven must stay hot until the cake is done.",
-  "A gas stove igniter clicks to make a small spark. The spark gives a few gas molecules the activation energy they need, and the heat from those molecules pushes the rest over the hump. Without the spark, the gas and air sit side by side and nothing happens.",
-  "Your body keeps itself near 37 degrees Celsius because the cells in it are always joining food with oxygen. Shivering on a cold morning makes more of these reactions happen in the muscles, which gives out more heat."
+  "In some cakes, baking soda breaks down in the hot oven and makes carbon dioxide that puffs up the cake: 2 NaHCO3 → Na2CO3 + H2O + CO2. This reaction takes in heat and stops when the heat stops, so the oven must stay hot until the cake is done.",
+  "A gas stove igniter clicks to make a small spark. The spark gives a few gas molecules the activation energy they need, and the heat from those molecules pushes the rest over the hump. The gas then burns: CH4 + 2 O2 → CO2 + 2 H2O. Without the spark, the gas and air sit side by side and nothing happens.",
+  "Your body keeps itself near 37 degrees Celsius because the cells in it are always joining food with oxygen: C6H12O6 + 6 O2 → 6 CO2 + 6 H2O. Shivering on a cold morning makes more of these reactions happen in the muscles, which gives out more heat."
  ],
  "spotted": [
   {
@@ -3058,6 +3058,54 @@
    "mins": 9,
    "youtube": "eJ9Zjc-jdys",
    "why": "To see how a cell joins glucose with oxygen in small steps to make ATP, the energy the body uses."
+  },
+  {
+   "title": "Endothermic and exothermic reactions | Chemistry | Khan Academy",
+   "channel": "Khan Academy",
+   "mins": 6,
+   "youtube": "GSfwMq68Wt4",
+   "why": "To see examples of reactions that give out heat and take heat in, and how the temperature changes.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Exothermic and endothermic reactions | Chemical reactions | Chemistry | Khan Academy",
+   "channel": "Khan Academy India - English",
+   "mins": 11,
+   "youtube": "NOmoGxniQoM",
+   "why": "To see a slower walk through heat given out and heat taken in, with everyday examples.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Energy changes in chemical reactions (part 1) | Middle school chemistry | Khan Academy",
+   "channel": "Khan Academy",
+   "mins": 7,
+   "youtube": "Xu8S3aC8YWk",
+   "why": "To see how breaking and making bonds moves energy in a reaction.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Exothermic and endothermic: Common processes and solved examples | Chemistry | Khan Academy",
+   "channel": "Khan Academy India - English",
+   "mins": 6,
+   "youtube": "x5xLkfg5hz8",
+   "why": "To sort common changes, such as melting and burning, into heat out and heat in.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Catalysts | Chemistry | Khan Academy",
+   "channel": "Khan Academy",
+   "mins": 5,
+   "youtube": "8TuPmpNfoX8",
+   "why": "To see how a catalyst gives a reaction an easier path with a lower hump.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Cellular respiration | Food and energy in organisms | Middle school biology | Khan Academy",
+   "channel": "Khan Academy",
+   "mins": 4,
+   "youtube": "1RXk1NJpRDI",
+   "why": "To see how cells use food and oxygen to release energy, the same reaction as burning taken in small steps.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
   }
  ],
  "buy": [

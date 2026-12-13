@@ -708,8 +708,8 @@
  "terms": [
   {
    "term": "Time",
-   "meaning": "What clocks measure. Science has no agreed definition of what time is.",
-   "example": "A simulation moves forward in steps of time.",
+   "meaning": "What clocks measure, in seconds. Science has no agreed definition of what time is.",
+   "example": "A simulation of atoms moves forward in steps of one femtosecond each.",
    "art": "A clock beside a ticking line."
   },
   {
@@ -751,19 +751,19 @@
   {
    "term": "Femtosecond",
    "meaning": "A millionth of a billionth of a second.",
-   "example": "A bond stretches and shrinks in about ten femtoseconds.",
+   "example": "A bond stretches and shrinks once in about a hundred femtoseconds.",
    "art": "A clock face with a tiny hand."
   },
   {
    "term": "Electron",
-   "meaning": "A tiny particle with a negative charge that moves around the nucleus of an atom.",
-   "example": "Bonds are made of electrons.",
+   "meaning": "A tiny particle with a negative charge that moves around the nucleus of an atom, such as the two in a hydrogen molecule.",
+   "example": "In H2 → 2 H, the two electrons that held the atoms together are shared out again.",
    "art": "A nucleus with a small cloud."
   },
   {
    "term": "Quantum chemistry",
    "meaning": "The calculation of where the electrons of a molecule are likely to be, using the rules of quantum physics.",
-   "example": "It can match experiment for a small molecule.",
+   "example": "It can predict the energy of a small molecule such as H2 to match experiment.",
    "art": "A molecule drawn with a cloud around each atom."
   },
   {
@@ -774,14 +774,14 @@
   },
   {
    "term": "Amino acid",
-   "meaning": "A small molecule that living cells join into proteins. There are twenty kinds.",
-   "example": "A protein is a chain of amino acids.",
+   "meaning": "A small molecule that living cells join into proteins, of twenty kinds, such as glycine and alanine.",
+   "example": "Two amino acids join and give off water: amino acid + amino acid → two-unit chain + H2O.",
    "art": "Twenty small beads of different colours."
   },
   {
    "term": "Fold",
-   "meaning": "To bend a chain into a compact shape.",
-   "example": "A protein chain folds into one exact shape.",
+   "meaning": "To bend a chain into a compact shape, such as a protein chain or a string of beads.",
+   "example": "A chain of ten counters laid on squared paper can be folded in 2,034 ways.",
    "art": "A chain of beads folded on squared paper."
   },
   {
@@ -829,7 +829,7 @@
   {
    "term": "Prediction",
    "meaning": "A best estimate of something that has not yet been measured.",
-   "example": "A predicted protein shape is a best guess, not a measurement.",
+   "example": "A predicted protein shape is a best guess until an experiment measures it.",
    "art": "A question mark over a folded chain."
   },
   {
@@ -841,7 +841,7 @@
   {
    "term": "Candidate medicine",
    "meaning": "A molecule that may work as a medicine and has not yet been tested in people.",
-   "example": "Many candidates fail in trials.",
+   "example": "Halicin was a candidate that killed resistant bacteria in dishes and in mice.",
    "art": "A row of small bottles, most crossed out."
   },
   {
@@ -864,14 +864,14 @@
   },
   {
    "term": "Enzyme",
-   "meaning": "A protein that speeds up a chemical reaction in living cells.",
+   "meaning": "A protein that speeds up a chemical reaction in living cells, such as the one that digests starch.",
    "example": "Frances Arnold improved enzymes by directed evolution.",
    "art": "A scissor-shaped protein cutting a chain."
   },
   {
    "term": "Directed evolution",
    "meaning": "A method that improves a protein by making many changed copies, testing them, keeping the best, and repeating.",
-   "example": "Farmers used a slow form of it by saving seed from their best plants.",
+   "example": "Frances Arnold used it to make enzymes hundreds of times better.",
    "art": "Rounds of copies with the best chosen."
   },
   {
@@ -882,8 +882,8 @@
   },
   {
    "term": "Silicon",
-   "meaning": "A hard grey element that is found in sand and used in chips.",
-   "example": "A chip starts as sand.",
+   "meaning": "A hard grey element found in sand and used in chips, such as the silicon in quartz.",
+   "example": "Heating sand with carbon frees it: SiO2 + 2 C → Si + 2 CO.",
    "art": "A grain of sand and a silicon slice."
   },
   {
@@ -900,14 +900,14 @@
   },
   {
    "term": "Self-replicating molecule",
-   "meaning": "A molecule that helps to assemble a new copy of itself from smaller pieces.",
-   "example": "In 1986 a short DNA strand copied itself with two pieces.",
+   "meaning": "A molecule that helps to assemble a new copy of herself from smaller pieces, such as a short strand of DNA or RNA.",
+   "example": "In 1986 a strand of six DNA letters copied herself: T + A + B → T + T.",
    "art": "A strand with two half pieces lining up along it."
   },
   {
    "term": "RNA",
-   "meaning": "A chain molecule, like DNA, that carries instructions and can speed up some reactions.",
-   "example": "A pair of RNA molecules was made that copy each other.",
+   "meaning": "A chain molecule, like DNA, that carries instructions and can speed up some reactions, as in the 2009 pair of copying RNA.",
+   "example": "Spiegelman's virus RNA was copied in a test tube round after round.",
    "art": "A single twisted chain."
   },
   {
@@ -943,7 +943,7 @@
   {
    "term": "Mass",
    "meaning": "How much matter something holds. What matter finally is remains an open question in science.",
-   "example": "A chip has very little mass.",
+   "example": "A phone has a mass of about two hundred grams.",
    "art": "A balance with a phone."
   },
   {
@@ -955,7 +955,7 @@
   {
    "term": "Energy",
    "meaning": "The thing that physicists calculate and find stays the same when things change. Science has no final definition of what energy is.",
-   "example": "Every sum on a computer uses energy.",
+   "example": "A battery stores energy and gives it out as electricity to run a phone.",
    "art": "A battery and a lamp."
   }
  ],
@@ -1660,7 +1660,7 @@
       "As a sound"
      ],
      "a": 2,
-     "why": "A computer holds numbers. The molecule is a list that gives each atom's kind and where it sits.",
+     "why": "A computer holds numbers. Water, H2O, is a list that gives each of its three atoms' kind and where it sits.",
      "outcome": 0
     },
     {
@@ -1845,7 +1845,7 @@
       "The first, though it is less exact"
      ],
      "a": 3,
-     "why": "The cheaper method can reach bigger molecules but gives up some exactness. The most exact methods are out of reach for thousands of atoms.",
+     "why": "The cheaper method, with work growing 2 × 2 × 2 = 8 times, can reach bigger molecules but gives up some exactness. The exact one, growing 2 × 2 × 2 × 2 × 2 × 2 × 2 = 128 times, is out of reach for thousands of atoms.",
      "outcome": 1
     },
     {
@@ -2004,7 +2004,7 @@
      "a": [
       "sand"
      ],
-     "why": "The silicon is separated and purified until almost nothing else is left.",
+     "why": "Heating sand with carbon frees the silicon: SiO2 + 2 C → Si + 2 CO. It is then purified until almost nothing else is left.",
      "outcome": 6
     },
     {
@@ -2017,7 +2017,7 @@
       "Put it in the bin"
      ],
      "a": 1,
-     "why": "Batteries and parts can burn, burst or give off harmful fumes. Trained collectors recover the metals safely.",
+     "why": "Batteries and parts can burn, burst or give off harmful fumes. Gold dissolves only in strong acids, as in Au + HNO3 + 4 HCl → HAuCl4 + NO + 2 H2O, and that releases poisonous gas. Trained collectors recover the metals safely.",
      "outcome": 7
     }
    ]
@@ -2510,6 +2510,54 @@
    "mins": 7,
    "youtube": "MQLadfsvfLo",
    "why": "To see why old phones and gadgets are a problem for the environment and need careful recycling."
+  },
+  {
+   "title": "Overview of protein structure",
+   "channel": "Khan Academy",
+   "mins": 10,
+   "youtube": "MODnIkQvyz0",
+   "why": "You will see how a chain of amino acids folds into a shape in four levels.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Peptide bond formation",
+   "channel": "Khan Academy",
+   "mins": 8,
+   "youtube": "nv2kfBFkv4s",
+   "why": "You will see two amino acids join and give off water, the reaction behind every protein chain.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Conformational stability: Protein folding and denaturation",
+   "channel": "khanacademymedicine",
+   "mins": 8,
+   "youtube": "dNHtdiVjQbM",
+   "why": "You will see why a protein holds her folded shape and what undoes it.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Enzymes",
+   "channel": "Khan Academy",
+   "mins": 8,
+   "youtube": "A90HKrgUOg0",
+   "why": "You will see how enzymes speed up reactions, the topic of directed evolution.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "DNA replication and RNA transcription and translation",
+   "channel": "Khan Academy",
+   "mins": 15,
+   "youtube": "6gUY5NoX1Lk",
+   "why": "You will see how DNA is copied inside a cell, to compare with molecules that copy themselves.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Semiconductor introduction",
+   "channel": "Khan Academy",
+   "mins": 12,
+   "youtube": "60Qz051rD_w",
+   "why": "You will see why silicon, the material of chips, can act as a switch.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
   }
  ],
  "buy": [

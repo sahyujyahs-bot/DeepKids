@@ -4,12 +4,12 @@
  "level": 5,
  "cards_mins": 20,
  "summary": {
-  "text": "A ruby is red and an emerald is green, yet the same metal, chromium, colours both, so how can one metal give two colours? Many strong colours come from single metal atoms and from whatever is packed around each one. In this lesson you make black ink from rusty nails and cold tea and grow a blue-green crust on copper, with no heating at all. You also meet the metals in your blood and in every leaf, and the metalworkers of Bidar, Aranmula and Swamimalai. Last comes a magnet the size of one molecule.",
+  "text": "A metal atom gets its colour from the neighbours packed around it. Chromium is red in a ruby and green in an emerald, and iron is orange as rust, black in ink and red in blood. Copper is blue with water, white without it, and a blue-green crust in damp air: 2 Cu + O2 + H2O + CO2 → Cu2(OH)2CO3. Metals also give out light in fireworks, fix dyes on cloth and, in a few molecules, act as tiny magnets. Indian metalworkers learned to use these changes by hand.",
   "art": "A red stone and a green stone side by side on a dark cloth. Between them, a small sketch of one atom ringed by six neighbours."
  },
  "intro": {
   "hook": "A ruby and an emerald are coloured by the same metal. One is red and the other is green. If the metal is the same, what is different?",
-  "text": "Copper wire is pink-brown, and the crust on an old copper vessel is blue-green. An iron nail is grey, rust is orange, and iron mixed with tea is black. So a metal does not have one colour that it carries everywhere. Today you will find out what a metal atom is and how a thing gets a colour. Then you will follow one idea through stones, blood, leaves, dyed cloth and old Indian metalwork. The colour depends on the metal and on what is holding the metal.",
+  "text": "You will make black ink from rusty nails and cold tea. You will grow a blue-green crust on a piece of copper in three days, with no heating at all. In each test you will watch a colour change and ask what the metal's neighbours did. Then you will follow the same idea into stones, blood, leaves, dyed cloth and old Indian metalwork.",
   "art": "A girl holding a red glass bead up to a window, with a green bead beside it on a saucer."
  },
  "outcomes": [
@@ -37,14 +37,14 @@
   },
   {
    "term": "Metal",
-   "meaning": "An element that is shiny when clean, can be beaten into sheets or drawn into wires, and carries heat and electricity well.",
-   "example": "Copper and iron are metals, and most elements are metals.",
+   "meaning": "An element that is shiny when clean, can be beaten into sheets or drawn into wires, and carries heat and electricity well. Most elements are metals.",
+   "example": "Copper, iron, gold and zinc are metals.",
    "art": "A shiny sheet and a wire."
   },
   {
    "term": "Compound",
-   "meaning": "A new substance made when atoms of different elements join.",
-   "example": "Rust is a compound of iron, oxygen and water.",
+   "meaning": "A new substance made when atoms of different elements join, such as rust or table salt.",
+   "example": "Rust, made of iron, oxygen and water, is a compound.",
    "art": "Two kinds of dot joined in pairs."
   },
   {
@@ -86,37 +86,37 @@
   {
    "term": "Mordant",
    "meaning": "A metal compound that fixes a dye in cloth and changes its colour.",
-   "example": "Alum and iron water are two mordants.",
+   "example": "Cloth dyed with madder turns red with an alum mordant and purple-brown with an iron one.",
    "art": "A cloth soaked in a pale liquid before the dye bath."
   },
   {
    "term": "Alum",
    "meaning": "A compound of aluminium, sold in grocery shops as phitkari or padikaram.",
-   "example": "A dyer soaks cloth in alum water before the dye bath.",
+   "example": "Phitkari from a grocery shop, dissolved in water, is used to soak cloth before dyeing.",
    "art": "A clear lump of alum."
   },
   {
    "term": "Crystal",
    "meaning": "A solid whose atoms sit in a repeating pattern.",
-   "example": "A ruby is a crystal with a few chromium atoms in it.",
+   "example": "A grain of table salt is a crystal, and so is a ruby.",
    "art": "A gem with a pattern of dots inside."
   },
   {
    "term": "Corundum",
    "meaning": "A crystal of aluminium and oxygen that is colourless when pure.",
-   "example": "A ruby and a blue sapphire are both corundum.",
+   "example": "Ruby and blue sapphire are both corundum.",
    "art": "A clear crystal with dots."
   },
   {
    "term": "Beryl",
-   "meaning": "A crystal that is colourless when pure.",
+   "meaning": "A crystal of beryllium, aluminium, silicon and oxygen that is colourless when pure.",
    "example": "An emerald is beryl with chromium in it.",
    "art": "A clear six-sided crystal."
   },
   {
    "term": "Chromium",
    "meaning": "A hard metal whose atoms colour both ruby and emerald.",
-   "example": "In a ruby roughly one place in a hundred, or fewer, holds a chromium atom.",
+   "example": "A ruby holds one chromium atom in roughly a hundred places or fewer.",
    "art": "A few red dots among many clear dots."
   },
   {
@@ -146,7 +146,7 @@
   {
    "term": "Chlorophyll",
    "meaning": "The green substance in a leaf that catches sunlight, with magnesium at its middle.",
-   "example": "Chlorophyll helps a plant make sugar from sunlight.",
+   "example": "Chlorophyll helps a plant make sugar from sunlight: 6 CO2 + 6 H2O → C6H12O6 + 6 O2.",
    "art": "A flat ring with a magnesium dot at the centre."
   },
   {
@@ -176,13 +176,13 @@
   {
    "term": "Patina",
    "meaning": "A thin coloured crust that forms on a metal where it meets air, water or salt.",
-   "example": "A blue-green crust grows on a copper vessel left in a damp place.",
+   "example": "Copper turns blue-green when left damp: 2 Cu + O2 + H2O + CO2 → Cu2(OH)2CO3.",
    "art": "A copper pot with a green crust."
   },
   {
    "term": "Rust",
    "meaning": "The orange-brown, flaky compound of iron, oxygen and water.",
-   "example": "An iron gate left unpainted slowly turns to rust.",
+   "example": "An iron gate left unpainted slowly turns to rust: 4 Fe + 3 O2 + 6 H2O → 4 Fe(OH)3.",
    "art": "A gate with orange flakes."
   },
   {
@@ -206,7 +206,7 @@
   {
    "term": "Ore",
    "meaning": "A rock that holds a compound of a metal.",
-   "example": "Zinc is freed from its ore by distillation.",
+   "example": "Zinc is freed from its ore by heating with charcoal.",
    "art": "A rock with a bright vein."
   },
   {
@@ -944,7 +944,7 @@
      "say": "Iron needs a few days to go into the vinegar. We start it now and use it on day 3.",
      "kid": "Put the nails in a jar of vinegar. Put the tea dust in cold water.",
      "adult": false,
-     "parent": "The vinegar turns pale orange as iron goes into it. Rusty nails work fastest, and two days is usually enough. If the liquid is still clear, wait one more day. Nothing is heated."
+     "parent": "The vinegar turns pale orange as iron goes into it. Rusty nails work fastest, and two days is usually enough. If the liquid is still clear, wait one more day. Nothing is heated. The vinegar dissolves the rust: Fe2O3 + 6 H+ → 2 Fe3+ + 3 H2O. In words, rust and acid make iron ions and water."
     },
     {
      "id": "s1",
@@ -983,7 +983,7 @@
      "mins": 7,
      "context": "This is the moment the colour appears. Watch the surface as the drops go in.",
      "do": "1. Add five drops of iron water to cup two and stir twice. 2. Add five drops to cup three and stir twice. 3. Add five drops to cup four and stir twice. 4. Add nothing to cup one.",
-     "say": "The darkness usually arrives in a second or two. The iron is being joined by the tannins around it.",
+     "say": "The darkness usually arrives in a second or two. Fe3+ + tannin → iron-tannin compound (black). In words, the tannins join the iron and take the place of water around it.",
      "kid": "Add the iron water and watch cup two go dark.",
      "check": {
       "t": "mcq",
@@ -1167,7 +1167,7 @@
      "mins": 20,
      "context": "Day 3 is the comparison. Your two drawings side by side are the result.",
      "do": "1. Draw each piece again beside your first drawing, in colour. 2. With an adult, wipe one small spot of crust on the piece in dish one with a damp tissue. 3. Look at what shows. 4. Order the three pieces by how much they changed. 5. Write your answer to the question in one sentence.",
-     "say": "The crust is a blue green powder. Where you wiped it, the pink brown metal shows underneath. Throw the tissue away and wash your hands.",
+     "say": "The crust is a blue green powder: 2 Cu + O2 + H2O + CO2 → Cu2(OH)2CO3. In words, copper joins oxygen, water and carbon dioxide to make the crust. Where you wiped it, the pink brown metal shows underneath. Throw the tissue away and wash your hands.",
      "kid": "Show on paper that the vinegar and salt dish changed most, and say why.",
      "ask": [
       {
@@ -2582,9 +2582,9 @@
  "applications": [
   "Dyers in Andhra Pradesh and Gujarat choose alum or iron to get three colours from one dye pot. That is the oldest working use of this chemistry.",
   "Gem laboratories measure which colours a stone absorbs, to tell a natural stone from one grown in a factory.",
-  "Doctors measure the colour of blood through a fingertip clip, because haemoglobin with oxygen and without it absorb light differently.",
+  "Doctors measure the colour of blood through a fingertip clip, because haemoglobin with oxygen and without it absorb light differently. Written simply, haemoglobin + O2 ⇌ haemoglobin·O2: the two forms have different colours.",
   "Paint makers test new pigments in trays of real samples, because a strong colour that fades in sunlight is no use on a wall.",
-  "Families of metalworkers keep old crafts alive at Aranmula, Bidar, Swamimalai and Zawar. Their alloys and patinas give colour and shine without paint."
+  "Families of metalworkers keep old crafts alive at Aranmula, Bidar, Swamimalai and Zawar. Their alloys and patinas give colour and shine without paint. At Zawar the zinc was caught as a vapour: ZnO + C → Zn + CO."
  ],
  "spotted": [
   {
@@ -2729,6 +2729,38 @@
    "mins": 4,
    "youtube": "_ZSLrXtg1-o",
    "why": "Copper meeting air and water makes a green crust, the same change as the three dish study."
+  },
+  {
+   "title": "Colour of transition metal ions | the d-block elements",
+   "channel": "Khan Academy India - English",
+   "youtube": "DsN6rSmpGOY",
+   "mins": 6,
+   "why": "Explains why compounds of metals such as copper and iron are coloured, through the electron jump you meet in this lesson.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Werner's theory of coordination compounds",
+   "channel": "Khan Academy India - English",
+   "youtube": "igyKR_NwD78",
+   "mins": 9,
+   "why": "Shows how Alfred Werner explained that a metal holds a fixed number of neighbours in a fixed shape.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Rusting of iron",
+   "channel": "Khan Academy India - English",
+   "youtube": "5Dq9GEQUNhU",
+   "mins": 6,
+   "why": "Shows iron meeting air and water and turning to orange-brown rust.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Alloying",
+   "channel": "Khan Academy India - English",
+   "youtube": "dQiSXC40Xnk",
+   "mins": 4,
+   "why": "Shows how melting metals together makes an alloy such as brass or bronze.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
   }
  ],
  "links": [

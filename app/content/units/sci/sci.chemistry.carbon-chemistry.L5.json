@@ -1782,7 +1782,7 @@
      "t": "count",
      "p": "An acid and an alcohol join to make an ester and another molecule. How many of those are made?",
      "a": "1",
-     "why": "One water molecule is made when one acid and one alcohol join.",
+     "why": "One water molecule is made when one acid and one alcohol join. For example, CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ + H₂O shows one ester and one water.",
      "outcome": 2
     },
     {
@@ -1868,7 +1868,7 @@
       "New atoms are made"
      ],
      "a": 1,
-     "why": "The atoms change partners. Two of them, with one more, leave as a water molecule, and every atom can still be counted.",
+     "why": "The atoms change partners. Two of them, with one more, leave as a water molecule, and every atom can still be counted. In CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ + H₂O, each side has 4 carbon, 8 hydrogen and 3 oxygen atoms.",
      "outcome": 2
     },
     {
@@ -1900,7 +1900,7 @@
       "C₂H₅O"
      ],
      "a": 0,
-     "why": "Together the two make C₃H₈O₃. Taking away one water, H₂O, leaves C₃H₆O₂. C₃H₈O₃ forgets the water that leaves.",
+     "why": "Together the two make C₃H₈O₃. Taking away one water, H₂O, leaves C₃H₆O₂. C₃H₈O₃ forgets the water that leaves. As an equation: CH₃OH + CH₃COOH → CH₃COOCH₃ + H₂O.",
      "outcome": 2
     },
     {
@@ -1913,7 +1913,7 @@
       "H₂O"
      ],
      "a": 3,
-     "why": "Add the two: C₂H₆O₃. Take away C₂H₄O₂ and H₂O is left.",
+     "why": "Add the two: C₂H₆O₃. Take away C₂H₄O₂ and H₂O is left. As an equation: HCOOH + CH₃OH → HCOOCH₃ + H₂O.",
      "outcome": 2
     },
     {
@@ -2109,7 +2109,7 @@
       "4"
      ],
      "a": 3,
-     "why": "Two carbons from the acid and two from the alcohol. The water holds no carbon, so all four carbons are in the ester.",
+     "why": "Two carbons from the acid and two from the alcohol. The water holds no carbon, so all four carbons are in the ester. As an equation: CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ + H₂O.",
      "outcome": 2
     },
     {
@@ -2303,7 +2303,7 @@
     "None"
    ],
    "a": 1,
-   "why": "Each acid and the glycerol join as in an ester, and each join lets one water go. Three joins let go three water molecules.",
+   "why": "Each acid and the glycerol join as in an ester, and each join lets one water go. Three joins let go three water molecules. As an equation: C₃H₅(OH)₃ + 3 RCOOH → C₃H₅(OOCR)₃ + 3 H₂O.",
    "outcome": 2
   },
   {
@@ -2316,7 +2316,7 @@
     "Two hydrocarbons"
    ],
    "a": 0,
-   "why": "An ester forms when a carboxylic acid and an alcohol join and let go of one water molecule. Fats and many fruit smells are esters.",
+   "why": "An ester forms when a carboxylic acid and an alcohol join and let go of one water molecule. Fats and many fruit smells are esters. For example, C₃H₇COOH + C₂H₅OH → C₃H₇COOC₂H₅ + H₂O makes the pineapple ester.",
    "outcome": 2
   },
   {
@@ -2468,10 +2468,10 @@
  ],
  "applications": [
   "A pharmacist in Chennai knows that two mirror twins of one medicine can act differently in the body. Many medicines are now made in one hand only.",
-  "A flavour chemist in a food company uses esters, which give many fruit smells. Each ester is made by joining an acid and an alcohol.",
+  "A flavour chemist in a food company uses esters, which give many fruit smells. Each ester is made by joining an acid and an alcohol. For example, CH₃COOH + C₅H₁₁OH → CH₃COOC₅H₁₁ + H₂O gives the smell of banana.",
   "A chemist in Pune plans a medicine backwards from the wanted molecule, step by step. She chooses the route with the fewest steps.",
-  "A village soap-maker starts from fats and oils, which are esters. Breaking them apart gives glycerol and the fatty acids that soap is made of.",
-  "A food-label reader sees \"acetic acid\" on a pickle jar and knows it is the sour -COOH family, the same as in vinegar.",
+  "A village soap-maker starts from fats and oils, which are esters. Breaking them apart gives glycerol and the fatty acids that soap is made of. In the reaction, fat + 3 NaOH → glycerol + 3 soap, each soap molecule is a fatty acid with sodium on its end.",
+  "A food-label reader sees \"acetic acid\" on a pickle jar and knows it is the sour -COOH family, the same as in vinegar. In water it lets go of a hydrogen ion: CH₃COOH + H₂O ⇌ CH₃COO⁻ + H₃O⁺.",
   "A student in Bengaluru builds a model kit for her class from dough and toothpicks, to show that a carbon atom is shaped like a stool."
  ],
  "jokes": [

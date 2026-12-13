@@ -3,12 +3,12 @@
  "title": "Naming compounds and ions: how chemists in every country came to share one language",
  "level": 5,
  "summary": {
-  "text": "The same white tablet is called paracetamol in India and acetaminophen in the United States. How can one substance have two names, and does it matter? In this lesson you learn the rules for turning a formula into a name: metal first, -ide and -ate endings, Roman numerals and counting words. You meet ions, the charged atoms whose charges decide every formula of a salt. You also find out who writes the rules, where people still disagree, and what a name can never tell you.",
+  "text": "This lesson is about how a formula becomes a name. The rules put the metal first and use -ide and -ate endings, Roman numerals and counting words. Ions are atoms that carry a charge, and their charges decide the formula of every salt. Names are agreed by people, so the rules can change, and a name cannot tell you everything about a substance.",
   "art": "Two medicine strips side by side, one printed 'paracetamol' and one 'acetaminophen', with a child looking from one to the other."
  },
  "intro": {
   "hook": "Think of a friend who has a pet name at home and a full name at school. If you wrote only the pet name on a letter, would the postal worker find your friend?",
-  "text": "A pet name works among people who already know the person. A full name with an address works for a stranger. Substances are the same. Kitchen names such as 'washing soda' work at home. A chemist in Chennai, Nairobi or Tokyo needs a name that tells her what the substance is made of, even if she has never seen it. The lesson on chemical formulas showed how H₂O and NaCl list atoms. This lesson starts where that one stops. It asks how a formula becomes a name that anyone can say, write and build from, and why the charges on ions decide the numbers.",
+  "text": "You will start with old names such as blue vitriol and sajji khar and see what they leave out. Then you will meet ions and use their charges to work out formulas, such as Na⁺ + Cl⁻ → NaCl. You will practise naming compounds with -ide, -ate, Roman numerals and counting words. You will also look at who keeps the rules and where people still disagree.",
   "art": "A letter addressed only to 'Chinnu' beside a letter with a full name and address, and a puzzled postal worker holding the first."
  },
  "outcomes": [
@@ -1732,7 +1732,7 @@
       "0",
       "zero"
      ],
-     "why": "One plus charge and one minus charge cancel. A compound made of ions has no overall charge.",
+     "why": "One plus charge and one minus charge cancel. A compound made of ions has no overall charge. Na⁺ + Cl⁻ → NaCl.",
      "outcome": 2
     },
     {
@@ -1808,7 +1808,7 @@
      "t": "count",
      "p": "How many Cl⁻ ions are needed to cancel one Al³⁺ ion?",
      "a": "3",
-     "why": "Al³⁺ has three positive charges, and each Cl⁻ has one negative charge. Three Cl⁻ cancel it, so the formula is AlCl₃.",
+     "why": "Al³⁺ has three positive charges, and each Cl⁻ has one negative charge. Three Cl⁻ cancel it, so the formula is AlCl₃. Written as an equation: Al³⁺ + 3 Cl⁻ → AlCl₃.",
      "outcome": 2
     },
     {
@@ -1849,14 +1849,14 @@
      "p": "Sodium metal reacts fiercely with water, yet table salt is safe to eat. Explain in two sentences, using the word ion.",
      "lines": 3,
      "a": "In salt the sodium is an ion, Na⁺, which has already given away its electron. An ion behaves very differently from the atom it came from.",
-     "why": "A strong answer says the atom and the ion have the same nucleus and a different number of electrons, so they behave differently.",
+     "why": "A strong answer says the atom and the ion have the same nucleus and a different number of electrons, so they behave differently. The metal reacts as 2 Na + 2 H₂O → 2 NaOH + H₂. The Na⁺ in salt has already lost its electron: NaCl → Na⁺ + Cl⁻ in water.",
      "outcome": 1
     },
     {
      "t": "draw",
      "p": "Draw paper tiles to show why magnesium chloride is MgCl₂. Show the charges.",
      "a": "One tile for Mg²⁺ with two plus signs and two tiles for Cl⁻, each with one minus sign, so that two plus and two minus cancel.",
-     "why": "The picture must show two chloride tiles for one magnesium tile.",
+     "why": "The picture must show two chloride tiles for one magnesium tile. Mg²⁺ + 2 Cl⁻ → MgCl₂.",
      "outcome": 2
     },
     {
@@ -1903,7 +1903,7 @@
      "a": [
       "CaO"
      ],
-     "why": "Two positive and two negative charges cancel one to one, so no small numbers are needed.",
+     "why": "Two positive and two negative charges cancel one to one, so no small numbers are needed. Ca²⁺ + O²⁻ → CaO.",
      "outcome": 2
     }
    ]
@@ -2159,7 +2159,7 @@
       "3",
       "three"
      ],
-     "why": "Two Fe³⁺ give 6 positive charges, and each sulfate has 2 negative charges, so three sulfates cancel them.",
+     "why": "Two Fe³⁺ give 6 positive charges, and each sulfate has 2 negative charges, so three sulfates cancel them. 2 Fe³⁺ + 3 SO₄²⁻ → Fe₂(SO₄)₃.",
      "outcome": 2
     },
     {
@@ -2253,7 +2253,7 @@
      "t": "draw",
      "p": "Draw tiles to show why Al₂O₃ balances. Show every charge.",
      "a": "Two Al³⁺ tiles with 3 plus signs each, 6 plus in all, and three O²⁻ tiles with 2 minus signs each, 6 minus in all.",
-     "why": "The picture must show 6 plus and 6 minus.",
+     "why": "The picture must show 6 plus and 6 minus. 2 Al³⁺ + 3 O²⁻ → Al₂O₃.",
      "outcome": 2
     },
     {
@@ -2501,9 +2501,9 @@
  ],
  "applications": [
   "A pharmacist in Madurai checks the official name of a medicine against a doctor's note from another country. The shared name means no one has to guess what is meant.",
-  "A farmer in Punjab reads the bag of plant food and sees ammonium sulfate. She can look up how much nitrogen the name implies and so how much to spread.",
+  "A farmer in Punjab reads the bag of plant food and sees ammonium sulfate. She can look up how much nitrogen the name implies and so how much to spread. The name also gives the formula, (NH₄)₂SO₄, from 2 NH₄⁺ + SO₄²⁻ → (NH₄)₂SO₄.",
   "A customs officer at the port of Kochi reads a number on a form, and finds the right substance whatever the language of the sender. The registry number does the work that a name cannot.",
-  "A food-safety inspector reads a list of ingredients with names that end in -ate and -ite, and can tell which ones hold oxygen.",
+  "A food-safety inspector reads a list of ingredients with names that end in -ate and -ite, and can tell which ones hold oxygen, such as the nitrate NO₃⁻ and the nitrite NO₂⁻.",
   "A science teacher in Chennai writes a name on the board. A student in another school can draw the molecule from it, without ever seeing the substance.",
   "A chemist designs a new molecule on paper and names it by the rules. Another laboratory then makes it from the name."
  ],
@@ -2702,21 +2702,64 @@
    "channel": "Professor Dave Explains",
    "mins": 6,
    "youtube": "mKo72RnN37E",
-   "why": "To hear the rule that the metal is named first and the non-metal ends in -ide, in a short video."
+   "why": "To hear the rule that the metal is named first and the non-metal ends in -ide, in a short video.",
+   "check": "Kept from the earlier list; YouTube's own page confirms the title and channel."
   },
   {
    "title": "What is an Ion? Why Atoms Lose Their Electrons?",
    "channel": "Free Animated Education",
    "mins": 4,
    "youtube": "e3avPgopL-o",
-   "why": "To see how an atom that loses or gains electrons becomes an ion with a charge."
+   "why": "To see how an atom that loses or gains electrons becomes an ion with a charge.",
+   "check": "Kept from the earlier list; YouTube's own page confirms the title and channel."
   },
   {
    "title": "Generic vs. Brand-Name Drugs: What's the Difference?",
    "channel": "Cleveland Clinic",
    "mins": 3,
    "youtube": "KnzV2eyr92o",
-   "why": "To see why one medicine can have a generic name and a brand name, and that they hold the same medicine."
+   "why": "To see why one medicine can have a generic name and a brand name, and that they hold the same medicine.",
+   "check": "Kept from the earlier list; YouTube's own page confirms the title and channel."
+  },
+  {
+   "title": "Naming ions and ionic compounds",
+   "channel": "Khan Academy",
+   "mins": 4,
+   "youtube": "ptAw20kem90",
+   "why": "You see how the metal is named first and the non-metal ends in -ide, with the ion charges shown.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Example naming ionic compound",
+   "channel": "Khan Academy",
+   "mins": 4,
+   "youtube": "YLRypVr164g",
+   "why": "You watch one ionic compound being named step by step from its formula.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Naming ionic compound with polyvalent ion",
+   "channel": "Khan Academy",
+   "mins": 4,
+   "youtube": "vVTwzjvWySs",
+   "why": "You see why a metal such as iron needs a Roman numeral in its name.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Common polyatomic ions",
+   "channel": "Khan Academy",
+   "mins": 6,
+   "youtube": "DpnUrVXSLaQ",
+   "why": "You meet groups of atoms such as sulfate, nitrate and ammonium that carry one charge together.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Formation of ionic compounds",
+   "channel": "Khan Academy India",
+   "mins": 8,
+   "youtube": "nAW4qf5Krvs",
+   "why": "You see atoms give and take electrons to become ions that make a compound.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
   }
  ],
  "buy": [

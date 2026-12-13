@@ -1847,7 +1847,7 @@
       "Steam from the water"
      ],
      "a": 0,
-     "why": "Baking soda and citric acid react and make carbon dioxide. Trapped air would not keep coming for half a minute, and the water is not hot enough to make steam.",
+     "why": "Baking soda and citric acid react: 3 NaHCO3 + C6H8O7 → Na3C6H5O7 + 3 H2O + 3 CO2. The carbon dioxide is the bubbles. Trapped air would not keep coming for half a minute, and the water is not hot enough to make steam.",
      "outcome": 0
     },
     {
@@ -2330,7 +2330,7 @@
       "Brown plastic is cheaper"
      ],
      "a": 0,
-     "why": "Light gives energy that speeds the breakdown of peroxide. A dark bottle keeps light out, so the change goes slowly and the peroxide lasts longer.",
+     "why": "Light gives energy that speeds the breakdown 2 H2O2 → 2 H2O + O2. A dark bottle keeps light out, so the change goes slowly and the peroxide lasts longer.",
      "outcome": 4
     },
     {
@@ -2489,7 +2489,7 @@
     "Lime juice on a cut apple"
    ],
    "a": 0,
-   "why": "Catalase speeds up the breakdown of peroxide and is not used up. Baking soda is used up in the fizz. Lime juice slows a reaction down.",
+   "why": "Catalase speeds up the breakdown 2 H2O2 → 2 H2O + O2 and is not used up. Baking soda is used up in the fizz. Lime juice slows a reaction down.",
    "outcome": 3
   },
   {
@@ -2621,14 +2621,15 @@
  "applications": [
   "Pressure cookers cook dal and rice faster by raising the temperature of the water.",
   "Fridges and freezers slow down the changes that spoil food.",
-  "Catalytic converters in petrol cars change harmful exhaust gases into safer ones.",
+  "Catalytic converters in petrol cars change harmful exhaust gas: 2 CO + O2 → 2 CO2, poisonous carbon monoxide into carbon dioxide.",
   "Washing powders with enzymes break down food stains in cool water.",
-  "Paint, oil and galvanising (a coat of zinc) slow the rusting of iron.",
+  "Paint, oil and galvanising (a coat of zinc) slow the rusting of iron, 4 Fe + 3 O2 → 2 Fe2O3, by keeping water and oxygen away from the iron.",
   "Slow-release medicines are coated so that they dissolve over hours.",
-  "Factories use an iron catalyst to make ammonia for fertiliser from nitrogen and hydrogen.",
+  "Factories use an iron catalyst to make ammonia for fertiliser: N2 + 3 H2 → 2 NH3, nitrogen from the air plus hydrogen.",
   "Mills and grain stores control dust, because fine dust burns almost all at once.",
   "Pickles use salt, oil and chilli to slow spoiling.",
-  "Chemists stir, heat or powder their materials to make a lab reaction finish in time."
+  "Chemists stir, heat or powder their materials to make a lab reaction finish in time.",
+  "A potato slice in hydrogen peroxide foams, because catalase speeds 2 H2O2 → 2 H2O + O2 and the oxygen makes bubbles."
  ],
  "spotted": [
   {

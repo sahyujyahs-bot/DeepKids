@@ -2181,7 +2181,7 @@
      "t": "write",
      "p": "In Water from a Dry Powder, only the heated baking soda wet the plate. Explain why, using NaHCO₃ and NaCl.",
      "lines": 3,
-     "a": "Water is H₂O, so it needs hydrogen and oxygen atoms. Baking soda has both, and heat rearranged them into water. Salt has neither, so it cannot make water.",
+     "a": "Water is H₂O, so it needs hydrogen and oxygen atoms. Baking soda has both, and heat rearranged them into water. Salt has neither, so it cannot make water. The change is 2 NaHCO₃ → Na₂CO₃ + H₂O + CO₂.",
      "why": "A strong answer says that heating only rearranges atoms. A substance can give off only what its own atoms can build.",
      "outcome": 6,
      "how": "e2"

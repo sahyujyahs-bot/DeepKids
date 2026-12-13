@@ -8,7 +8,7 @@
  },
  "intro": {
   "hook": "Sugar is white. Salt is white. A grown-up heats a pinch of each on a tawa, and one of them turns black. Which one, and where did the black come from?",
-  "text": "The black is an element called carbon. It was inside the sugar before the heating, joined with two other elements. There is carbon in rice, in cotton, in paper and in you. In this lesson you find out which kitchen things hold carbon. You colour the elements of your own body on a hundred square. You number all 118 elements on a grid and see how many are metals. You also put pencil lead through three tests for a metal.",
+  "text": "You will heat eight kitchen things on a tawa with a grown-up and see which ones leave black carbon behind. You will colour the elements of your own body on a hundred square. You will number all 118 elements on a grid and count the metals. You will also test pencil lead for shine, bending and ring, to see if it acts like a metal.",
   "art": "Two small white heaps side by side on a steel plate, one labelled sugar and one labelled salt, with a question mark drawn above them."
  },
  "outcomes": [
@@ -854,7 +854,7 @@
      "say": "Stay where you are and tell me what you see. Which heap changed first? What is the salt doing?",
      "kid": "Stand back and watch. Say what changes.",
      "adult": true,
-     "parent": "Sugar melts in a minute or two, bubbles, turns brown and then black. Bread, paper and thread darken next. Press the thread and paper flat with a spoon if they curl. Rice and dal are slowest and may only reach dark brown. If so, heat them for 5 minutes more. Salt may crackle.",
+     "parent": "Sugar melts in a minute or two, bubbles, turns brown and then black. It is losing water, as in C12H22O11 → 12 C + 11 H2O. Bread, paper and thread darken next. Press the thread and paper flat with a spoon if they curl. Rice and dal are slowest and may only reach dark brown. If so, heat them for 5 minutes more. Salt may crackle.",
      "context": "In this step of the Black Test a grown-up heats the eight heaps for 10 minutes while you watch."
     },
     {
@@ -901,7 +901,7 @@
        ]
       }
      ],
-     "parent": "The reason: everything that came from a living thing is made of compounds built around carbon. Heat breaks the compounds. Hydrogen and oxygen leave as water vapour and other gases, and black carbon stays. Salt and steel hold no carbon. Be honest about one limit. Chalk and cooking soda hold carbon joined tightly to oxygen, and they stay white. So black shows carbon, but white does not prove there is none.",
+     "parent": "The reason: everything that came from a living thing is made of compounds built around carbon. Heat breaks the compounds. In sugar the change looks like this: C12H22O11 → 12 C + 11 H2O. The sugar gives out water vapour and leaves black carbon. Real heating also makes smoke and other gases, but the black is carbon. Salt and steel hold no carbon. Be honest about one limit. Chalk and cooking soda hold carbon joined tightly to oxygen, and they stay white. Chalk, CaCO3, breaks only far above tawa heat: CaCO3 → CaO + CO2. The white powder CaO is left. So black shows carbon, but white does not prove there is none.",
      "think": "Your body grew from food like this rice and dal. What would the Black Test show about you?",
      "context": "This is the last step of the Black Test. You say what the black heaps have in common."
     }
@@ -1773,7 +1773,7 @@
      "t": "write",
      "p": "Sugar turns black on a hot tawa. Salt stays white. Explain why in two sentences.",
      "lines": 3,
-     "a": "Sugar is a compound that holds carbon. Heat drives off the hydrogen and oxygen as water vapour, and black carbon is left. Salt holds no carbon, so nothing black is left.",
+     "a": "Sugar is a compound that holds carbon. Heat drives off the hydrogen and oxygen as water vapour, and black carbon is left: C12H22O11 → 12 C + 11 H2O. Salt, NaCl, holds no carbon, so nothing black is left.",
      "why": "A strong answer says the carbon was inside the sugar before the heating. It also says that salt has no carbon.",
      "outcome": 7,
      "how": "e1"
@@ -1892,7 +1892,7 @@
      "t": "write",
      "p": "Chalk stays white on a hot tawa. Does that prove chalk holds no carbon? Explain.",
      "lines": 3,
-     "a": "No. The Black Test shows carbon only when heat leaves it behind as a black solid. Chalk holds carbon joined tightly to oxygen, and a tawa is not hot enough to break that.",
+     "a": "No. The Black Test shows carbon only when heat leaves it behind as a black solid. Chalk, CaCO3, holds carbon joined tightly to oxygen, and a tawa is not hot enough to break that. Only far greater heat does it: CaCO3 → CaO + CO2.",
      "why": "A strong answer sees the limit of the test. Black shows that carbon is there. White does not show that carbon is absent.",
      "outcome": 7,
      "how": "e1"
@@ -1971,7 +1971,7 @@
      "t": "count",
      "p": "One particle of water has 2 hydrogen atoms. How many hydrogen atoms are in 5 particles of water?",
      "a": 10,
-     "why": "2 hydrogen atoms in each particle, times 5 particles, is 10 hydrogen atoms. There are also 5 oxygen atoms.",
+     "why": "2 hydrogen atoms in each particle, times 5 particles, is 10 hydrogen atoms. There are also 5 oxygen atoms. The equation for making water is 2 H2 + O2 → 2 H2O.",
      "outcome": 6
     },
     {
@@ -2036,7 +2036,7 @@
       "Salt grains are too small"
      ],
      "a": 0,
-     "why": "In a compound the atoms are joined, and the compound has its own properties. The sodium is still there, and it can be taken out again.",
+     "why": "In a compound the atoms are joined, and the compound has its own properties. The sodium is still there, and it can be taken out again. Salt is made like this: 2 Na + Cl2 → 2 NaCl.",
      "outcome": 0
     },
     {
@@ -2079,7 +2079,7 @@
       "Inside stars"
      ],
      "a": 3,
-     "why": "Stars build carbon from helium. Leaves take carbon from the air and join it into sugar, but they do not make the atoms.",
+     "why": "Stars build carbon from helium: 3 ⁴He → ¹²C. Leaves take carbon from the air and join it into sugar, but they do not make the atoms.",
      "outcome": 0
     },
     {
@@ -2128,7 +2128,7 @@
       },
       {
        "who": "A chemist",
-       "says": "No. Water splits into two gases, and air is a mixture. An element is something that cannot be split."
+       "says": "No. Water splits into two gases: 2 H2O → 2 H2 + O2. Air is a mixture. An element is something that cannot be split."
       },
       {
        "who": "A historian of science",
@@ -2472,7 +2472,7 @@
     "Iron from the bread"
    ],
    "a": 2,
-   "why": "Bread is made of carbon compounds. Heat drives off the other elements and leaves carbon. Salt on the same tawa stays white, so the flame adds no black.",
+   "why": "Bread is made of carbon compounds. Heat drives off the other elements and leaves carbon, as sugar does: C12H22O11 → 12 C + 11 H2O. Salt on the same tawa stays white, so the flame adds no black.",
    "outcome": 7
   },
   {
@@ -2484,6 +2484,38 @@
   }
  ],
  "videos": [
+  {
+   "title": "Elements | Middle school chemistry | Khan Academy",
+   "channel": "Khan Academy",
+   "youtube": "PeNjuIQFd9U",
+   "mins": 5,
+   "why": "You hear what an element is and see how elements differ from one another.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Elements and atomic number | Chemistry | Khan Academy",
+   "channel": "Khan Academy",
+   "youtube": "OQi8FwPSu5o",
+   "mins": 5,
+   "why": "You see how the number of protons decides which element an atom is.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Intro to physical properties of metals | Metals and non metals | Chemistry | Khan Academy",
+   "channel": "Khan Academy India - English",
+   "youtube": "AdXN2OTBxG0",
+   "mins": 5,
+   "why": "You see the shine, bending and ringing of metals compared with non-metals.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "The periodic table | Atoms, elements, and the periodic table | High school chemistry | Khan Academy",
+   "channel": "Khan Academy Organic Chemistry",
+   "youtube": "t_f8bB1kf6M",
+   "mins": 9,
+   "why": "You see how the elements are laid out in a table by their atomic numbers and their behaviour.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read. It is pitched a little above this unit, so a parent may watch first."
+  },
   {
    "title": "Sodium metal is soft and squishy",
    "channel": "NileRed",
@@ -2505,7 +2537,7 @@
    "title": "Mendeleev's Periodic Table",
    "channel": "SciShow",
    "mins": 4,
-   "why": "The child sees how Mendeleev lined up the elements by weight and by how they behave, and left gaps for ones not yet found, which shows how the table is organised.",
+   "why": "You see how Mendeleev lined up the elements by weight and behaviour. He left gaps for ones not yet found.",
    "check": "Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it."
   }
  ],
@@ -2514,8 +2546,9 @@
   "A little iodine is added to salt, because the body needs iodine and many foods hold too little.",
   "Doctors measure the sodium, potassium, calcium and iron in a drop of blood to see how a body is working.",
   "Recycling centres lift iron and steel out of mixed waste with magnets, and push aluminium out with a spinning magnet.",
-  "Computer chips are made of the metalloid silicon, because it carries electricity only a little and can be controlled.",
-  "Astronomers find which elements a star holds by studying the colours missing from its light."
+  "Computer chips are made of the metalloid silicon, because it carries electricity only a little and can be controlled. Silicon is made from sand: SiO2 + 2 C → Si + 2 CO. Carbon takes the oxygen from the sand, and silicon is left.",
+  "Astronomers find which elements a star holds by studying the colours missing from its light.",
+  "Charcoal gives heat for an ironing box by burning with oxygen: C + O2 → CO2. The gas that leaves is carbon dioxide."
  ],
  "spotted": [
   {

@@ -3,12 +3,12 @@
  "title": "Counting atoms: balanced equations, the mole, and parts per million",
  "level": 5,
  "summary": {
-  "text": "A full cooking gas cylinder holds about 14 kilograms of gas and is empty a month later, so where did the 14 kilograms go? In this lesson you learn that atoms are never lost in a reaction. You use that fact to balance a chemical equation, the way a cook balances a recipe. You meet the mole, the chemist's counting word for a number of atoms far too large to count one by one. Then you measure how strong a solution is, down to one part in a million, and ask what it means to say that none is left.",
+  "text": "This lesson is about counting atoms. In a reaction, atoms only change partners, so none are lost and the total mass stays the same. A balanced equation such as CH₄ + 2O₂ → CO₂ + 2H₂O is the count written down. Because atoms are too small to count one by one, chemists weigh them and use the mole, a counting word for about 602 thousand billion billion. The same counting tells how strong a solution is, down to one part in a million.",
   "art": "A red LPG cylinder on a weighing scale, with faint arrows rising from a stove flame and a question mark over them."
  },
  "intro": {
   "hook": "A new cylinder of cooking gas is heavy. An empty one is light. Nobody carried the gas out of the kitchen. So where is it now?",
-  "text": "The gas burned at the stove, and burning is a chemical reaction. Earlier lessons on reactions showed that bonds break and new bonds form. This lesson adds a strict rule: every atom that goes into a reaction comes out of it. The carbon and hydrogen atoms of the gas joined with oxygen from the air and left the kitchen as carbon dioxide and water vapour. Nothing was lost. To use this rule, you have to count atoms. So you will learn three ways of counting: with a balanced equation, with the mole, and with parts per million.",
+  "text": "You will follow the gas of a cooking cylinder through the burning. You will build equations from paper counters and balance them by counting every atom. You will weigh out a mole in your head, using the numbers in the periodic table. Then you will dilute food colour step by step and see where the colour disappears, and ask whether the dye has gone too.",
   "art": "A kitchen window with two faint streams drifting out, labelled CO₂ and H₂O, and a cylinder growing lighter on a scale."
  },
  "outcomes": [
@@ -1626,7 +1626,7 @@
       "Water turned into iron"
      ],
      "a": 2,
-     "why": "Rust is iron joined with oxygen, so it weighs more than the iron alone. The atoms of oxygen were taken from the air.",
+     "why": "Rust is iron joined with oxygen, so it weighs more than the iron alone: 4Fe + 3O₂ → 2Fe₂O₃. The oxygen atoms were taken from the air.",
      "outcome": 0
     },
     {
@@ -1737,7 +1737,7 @@
      "p": "A log burns and leaves a small heap of ash. Explain why the ash weighs less, though no atoms are lost.",
      "lines": 3,
      "a": "Most of the log's atoms joined with oxygen and left as gases, such as carbon dioxide and water vapour, into the air. If you weighed those gases too, the total mass would be the same.",
-     "why": "A strong answer names the gases and says they were not weighed.",
+     "why": "A strong answer names the gases and says they were not weighed. For the carbon in the log, C + O₂ → CO₂ shows the carbon leaving as a gas.",
      "outcome": 0
     },
     {
@@ -1845,7 +1845,7 @@
       "3",
       "three"
      ],
-     "why": "The right side has 4 + 3 = 7 oxygen atoms, and the alcohol already has 1, so 6 more are needed, which is 3 O₂. This is balancing on paper only.",
+     "why": "The right side has 4 + 3 = 7 oxygen atoms, and the alcohol already has 1, so 6 more are needed, which is 3 O₂. This is balancing on paper only. The balanced equation is C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O.",
      "outcome": 1
     },
     {
@@ -2015,7 +2015,7 @@
       "It has too many atoms"
      ],
      "a": 1,
-     "why": "H₂O₂ is hydrogen peroxide, a different substance from water. Balancing changes the number of molecules, never what the molecule is.",
+     "why": "H₂O₂ is hydrogen peroxide, a different substance from water. Balancing changes the number of molecules, never what the molecule is. The right way is 2H₂ + O₂ → 2H₂O.",
      "outcome": 1
     },
     {
@@ -2392,11 +2392,11 @@
  ],
  "applications": [
   "A pharmacist in Madurai measures how many milligrams of a medicine are in a spoon of syrup, and that is a concentration. A child gets less than an adult because the amount is matched to the body.",
-  "A farmer in Punjab buys a bag of plant food labelled with percentages of nitrogen, phosphorus and potassium. She works out how many kilograms of each go on her field from the percentages.",
+  "A farmer in Punjab buys a bag of plant food labelled with percentages of nitrogen, phosphorus and potassium. She works out how many kilograms of each go on her field from the percentages. The nitrogen in the bag can come from ammonia, made as N₂ + 3H₂ → 2NH₃.",
   "A water-quality worker in Bengal tests well water for arsenic. She reports in parts per billion, so a safe limit can be compared with what the test finds.",
   "A cook in a sweet shop in Mysuru scales a recipe from one kilogram to fifty. She multiplies every amount by the same number, as a chemist scales an equation.",
   "A dentist chooses a toothpaste with a stated strength of fluoride in ppm, so a child gets enough to help the teeth and not too much.",
-  "A factory worker counts atoms in a reaction by weighing the starting powders, because nobody can count atoms one by one."
+  "A factory worker counts atoms in a reaction by weighing the starting powders, because nobody can count atoms one by one. For N₂ + 3H₂ → 2NH₃, she weighs out 28 grams of nitrogen for every 6 grams of hydrogen."
  ],
  "jokes": [
   {

@@ -1863,7 +1863,7 @@
       "No bond forms"
      ],
      "a": 0,
-     "why": "Giving an electron makes a plus ion and a minus ion. Their attraction is an ionic bond.",
+     "why": "Giving an electron makes a plus ion and a minus ion. Their attraction is an ionic bond. For example, 2 Na + Cl2 → 2 NaCl.",
      "outcome": 1
     },
     {
@@ -1958,7 +1958,7 @@
      "t": "truefalse",
      "p": "Dry salt carries electricity.",
      "a": false,
-     "why": "False. The ions in dry salt are held in place. Charges must be free to move before they can carry electricity.",
+     "why": "False. The ions in dry salt are held in place. Charges must be free to move before they can carry electricity. Water frees them: NaCl → Na+ + Cl−.",
      "outcome": 4
     },
     {

@@ -3,12 +3,12 @@
  "title": "Chemistry that feeds and builds the world: ammonia from air, oil into materials, designed medicines, explosives, and chemistry that wastes less",
  "level": 5,
  "summary": {
-  "text": "One reaction, found in 1909, now grows food for about half the people on Earth, and the same reaction made the explosives of two world wars. How can one piece of chemistry do both? In this lesson you follow ammonia from the air to the field and beyond. You see how crude oil is cut into the building blocks of almost everything, and how medicines are designed to fit a target. You also count what a factory makes besides its product. And you meet the chemists who are redesigning reactions so that less is wasted and less can go wrong.",
+  "text": "One reaction, N₂ + 3 H₂ ⇌ 2 NH₃, found in 1909, now helps grow food for about half the people on Earth. The same ammonia also made the explosives of two world wars. Crude oil is cut into the building blocks of plastics, fibres and medicines. Every factory also makes waste and risk besides its product, and Bhopal showed what that can cost. Green chemists now design reactions so that less is wasted and less can go wrong.",
   "art": "A sack of urea and a stalk of ripe paddy on one side, an old artillery shell on the other, and one small ammonia molecule drawn between them."
  },
  "intro": {
   "hook": "Take one deep breath. Almost four-fifths of what you breathed in was nitrogen. Your body needs nitrogen for every muscle and every strand of DNA. So why can you not use any of the nitrogen in that breath?",
-  "text": "The nitrogen in air is locked. Its atoms hold each other in pairs so tightly that your body cannot pull them apart. The lesson on fertilisers, medicines, fuels and paints told how factories learned to unlock nitrogen, and why the amount of any substance matters. This lesson goes inside the factory. It asks what changes when a reaction is made a million times bigger. Where do the raw materials come from? What else comes out? And who decides what the product is used for? It includes hard stories, told plainly, because industry has done great good and real harm, and chemists are learning from both.",
+  "text": "You start inside an ammonia plant and see why a reaction changes when it is a million times bigger. Then you follow nitrogen from the air to a field of paddy, and to an explosive. You watch crude oil crack into small molecules, and you see how a medicine is designed to fit a target. In the experiment you use counters to compare two ways of making hydrogen, and you count what each leaves behind. The lesson ends with stories of harm, and with the questions chemists ask now.",
   "art": "A child breathing in, with pairs of blue nitrogen atoms going in and coming straight out again, unchanged."
  },
  "outcomes": [
@@ -324,7 +324,7 @@
    "concept": "Green chemistry",
    "status": "defined",
    "definition": "Green chemistry is the design of chemical products and processes that avoid or reduce harmful substances. Atom economy is the share of the weight of the starting materials that ends up in the wanted product.",
-   "description": "From these lessons came a new way of working. In 1998 Paul Anastas and John Warner set out twelve principles of green chemistry. The first is that preventing waste is better than cleaning it up. Others say: use safer solvents or none, use catalysts, start from renewable materials, design products that break down after use, and choose routes in which accidents cannot happen. A simple measure is atom economy, proposed by Barry Trost in 1991. Atom economy = mass of wanted product ÷ mass of all starting materials × 100. The ammonia reaction N₂ + 3 H₂ → 2 NH₃ scores 100 per cent, because 28 g + 6 g gives 34 g and every atom ends up in ammonia. The pain medicine ibuprofen was first made in six steps, with only about 40 parts in 100 of the atoms ending up in the medicine. A newer route of 1992 takes three steps and reaches about 77.",
+   "description": "From these lessons came a new way of working. In 1998 Paul Anastas and John Warner set out twelve principles of green chemistry. The first is that preventing waste is better than cleaning it up. Others say: use safer solvents or none, use catalysts, start from renewable materials, design products that break down after use, and choose routes in which accidents cannot happen. A simple measure is atom economy, proposed by Barry Trost in 1991. Atom economy = mass of wanted product ÷ mass of all starting materials × 100. The ammonia reaction N₂ + 3 H₂ → 2 NH₃ scores 100 per cent. 28 g of nitrogen and 6 g of hydrogen give 34 g of ammonia, so every atom ends up in the product. The pain medicine ibuprofen was first made in six steps, with only about 40 parts in 100 of the atoms ending up in the medicine. A newer route of 1992 takes three steps and reaches about 77.",
    "examples": [
     "In 2018 Frances Arnold received a Nobel Prize for breeding enzymes in the laboratory, generation after generation, until they carry out industrial reactions in water at room temperature.",
     "Coffee is decaffeinated today with carbon dioxide under pressure, in place of the harmful solvents once used."
@@ -1657,7 +1657,7 @@
       "Carbon dioxide only"
      ],
      "a": 2,
-     "why": "Nitrogen and hydrogen join to make ammonia, NH₃. Urea and other fertilisers are made later from ammonia.",
+     "why": "N₂ + 3 H₂ ⇌ 2 NH₃. Nitrogen and hydrogen join to make ammonia. Urea and other fertilisers are made later from ammonia.",
      "outcome": 0
     },
     {
@@ -1866,7 +1866,7 @@
      "t": "count",
      "p": "In N₂ + 3H₂ → 2NH₃, 28 grams of nitrogen join 6 grams of hydrogen. How many grams of ammonia?",
      "a": "34",
-     "why": "Nothing is lost, so 28 + 6 = 34 grams. Every atom goes into the ammonia.",
+     "why": "Nothing is lost: 28 g + 6 g = 34 g. Every atom goes into the ammonia, so the atom economy is 100 per cent.",
      "outcome": 0
     },
     {
@@ -1984,7 +1984,7 @@
      "t": "odd",
      "p": "Which is the odd one out: ethene, propene, benzene, urea?",
      "a": "urea, because it is a fertiliser made from ammonia, and the others are building blocks made from oil or gas",
-     "why": "Ethene, propene and benzene are petrochemical feedstocks. Urea is made from ammonia and carbon dioxide.",
+     "why": "Ethene, propene and benzene are petrochemical feedstocks. Urea is made from ammonia and carbon dioxide: 2 NH₃ + CO₂ → CO(NH₂)₂ + H₂O.",
      "outcome": 3
     },
     {
@@ -2397,12 +2397,12 @@
   }
  ],
  "applications": [
-  "A farmer in Punjab, Tamil Nadu or Uttar Pradesh buys urea and spreads it in two doses over the crop. Splitting the dose keeps more nitrogen in the field and less in the water.",
+  "A farmer in Punjab, Tamil Nadu or Uttar Pradesh buys urea and spreads it in two doses over the crop. Splitting the dose keeps more nitrogen in the field and less in the water. In wet soil urea turns back into ammonia, CO(NH₂)₂ + H₂O → 2 NH₃ + CO₂, and the dose that is not taken up can be lost.",
   "A chemist in Hyderabad designs a possible medicine for a target in a germ, and tests it first in a dish, then in stages with people. Most possible medicines fail on the way.",
-  "A process engineer at the refinery in Jamnagar watches the temperature of the cracking unit. A few degrees too high or too low changes which short molecules come out.",
-  "A worker in Sivakasi makes a firework mixture of fuel, oxygen-rich salt and metal compounds, which is why fireworks need careful rules and safe places.",
+  "A process engineer at the refinery in Jamnagar watches the temperature of the cracking unit. A few degrees too high or too low changes which short molecules come out. One cracking reaction is C₈H₁₈ → C₂H₄ + C₆H₁₄: a long chain splits into ethene and a shorter chain.",
+  "A worker in Sivakasi makes a firework mixture of fuel, oxygen-rich salt and metal compounds, which is why fireworks need careful rules and safe places. Magnesium in a firework burns with a white flash: 2 Mg + O₂ → 2 MgO.",
   "A factory engineer in Gujarat chooses a route to make a product. She compares the waste of each route by weight and by what the waste is.",
-  "A water engineer in a city tests river water for nitrate, because extra nitrogen from fields can make rivers thick with weeds."
+  "A water engineer in a city tests river water for nitrate, because extra nitrogen from fields can make rivers thick with weeds. The test looks for the nitrate ion, NO₃⁻, which comes from fertiliser that crops did not take up."
  ],
  "jokes": [
   {
@@ -2599,21 +2599,96 @@
    "channel": "TED-Ed",
    "mins": 5,
    "youtube": "o1_D4FscMnU",
-   "why": "To see how nitrogen from the air is turned into ammonia to make fertiliser for crops."
+   "why": "To see how nitrogen from the air is turned into ammonia to make fertiliser for crops.",
+   "check": "Found through YouTube search; YouTube's own page confirms the title and channel. The description was not read."
   },
   {
    "title": "How is plastic made?",
    "channel": "Mystery Science",
    "mins": 5,
    "youtube": "6PgjA3HISmw",
-   "why": "To see how plastic is made from crude oil in a factory."
+   "why": "To see how plastic is made from crude oil in a factory.",
+   "check": "Found through YouTube search; YouTube's own page confirms the title and channel. The description was not read."
   },
   {
    "title": "Green Chemistry - Principle 1",
    "channel": "FuseSchool",
    "mins": 2,
    "youtube": "X9GHBdyYcyo",
-   "why": "To see the first rule of green chemistry: prevent waste before it is made."
+   "why": "To see the first rule of green chemistry: prevent waste before it is made.",
+   "check": "Found through YouTube search; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Nitrogen Fixing | Middle School Science",
+   "channel": "Khan Academy India - English",
+   "mins": 7,
+   "youtube": "iQmLJ6zZxcI",
+   "why": "To see how bacteria and lightning turn nitrogen from the air into forms plants can use.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Nitrogen Cycle | Middle School Science",
+   "channel": "Khan Academy India - English",
+   "mins": 4,
+   "youtube": "rDFVzVOkcPs",
+   "why": "To see how nitrogen moves between air, soil, plants and animals.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Rhizobium | Useful and Harmful Microbes",
+   "channel": "Khan Academy India - English",
+   "mins": 4,
+   "youtube": "MBAg7ROaiOU",
+   "why": "To see the bacteria in the root lumps of dal and groundnut that fix nitrogen.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Fertilizers & manures in Crop Production & management",
+   "channel": "Khan Academy India - English",
+   "mins": 8,
+   "youtube": "ork_iH7qtnk",
+   "why": "To see what fertilisers and manures give crops, and how they are used.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Eutrophication and dead zones",
+   "channel": "Khan Academy",
+   "mins": 7,
+   "youtube": "AxaWXWd2pw4",
+   "why": "To see how fertiliser running into water feeds algae and leaves fish without oxygen.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Petroleum | Middle School Science",
+   "channel": "Khan Academy India - English",
+   "mins": 6,
+   "youtube": "HVXlQwtntcs",
+   "why": "To see what crude oil is and the fuels and other products made from it.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Introduction to Polymers and Synthetic Fibers",
+   "channel": "Khan Academy India - English",
+   "mins": 5,
+   "youtube": "e1PDpTKJtGY",
+   "why": "To see how small molecules join in long chains to make plastics and fibres.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Plastics & Types of Plastics",
+   "channel": "Khan Academy India - English",
+   "mins": 6,
+   "youtube": "oI1bhCaEWR8",
+   "why": "To see the kinds of plastic and what each is used for.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Ozone layer and how it gets depleted",
+   "channel": "Khan Academy India - English",
+   "mins": 3,
+   "youtube": "ZdmO6ORgTPg",
+   "why": "To see how gases from refrigerators and sprays thinned the ozone layer.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
   }
  ],
  "buy": [

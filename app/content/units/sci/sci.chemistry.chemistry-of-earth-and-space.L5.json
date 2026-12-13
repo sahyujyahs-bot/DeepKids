@@ -3,12 +3,12 @@
  "title": "The chemistry of Earth and space: where the elements were made, molecules between the stars, and how atoms tell the Earth's age",
  "level": 5,
  "summary": {
-  "text": "The universe is almost all hydrogen and helium, yet the ground under your feet is mostly oxygen, silicon and iron. So where did the Earth's elements come from, and how can anyone know the age of a planet nobody saw being born? In this lesson you run two paper clocks side by side and read a hidden length of time from each. You learn how stars build elements and what molecules float in the cold gas between stars. You learn why the Earth's age was read from a stone that fell from the sky. Then you look at the chemistry that keeps the sea and the air steady, and at what scientists still argue about.",
+  "text": "The universe is almost all hydrogen and helium, yet the ground under your feet is mostly oxygen, silicon and iron. This lesson follows the elements from the first minutes of the universe, through stars, to the Earth. Stars build elements up to iron, and colliding neutron stars make gold. Cold clouds between the stars hold molecules, and meteorites carry carbon chemistry. Radioactive atoms work as clocks, and lead in a meteorite gives the Earth's age. The sea and the air stay steady because of balances, and scientists still argue about several claims.",
   "art": "A night sky with a glowing cloud of gas and stars above, and below it a cut-away of the Earth showing crust, mantle and a glowing iron core."
  },
  "intro": {
   "hook": "Hold up a steel spoon. The iron in it is older than the Earth. How could anyone know that?",
-  "text": "The spoon was made in a factory a few years ago. Its iron was dug from rock that formed more than two hundred crore years ago. The iron atoms themselves were built inside stars that died before the Sun was born. Nobody was there to watch any of it. Yet scientists can say all three things with confidence, and say how sure they are. Today you find out how. It takes starlight, radio waves, stones from the sky, and atoms that change at a steady rate.",
+  "text": "You run two paper clocks side by side and read a hidden number of rounds from each. You colour a grid for what the universe is made of and set it beside the Earth. You follow starlight, radio waves and stones from the sky. The spoon's iron was dug from rock more than two hundred crore years old, and its atoms were built in stars that died before the Sun was born. By the end you can say how scientists know that, and how sure they are.",
   "art": "A steel spoon held up against a window, with a faint star drawn inside its bowl."
  },
  "outcomes": [
@@ -1023,7 +1023,7 @@
      "say": "We will make two clocks. A red square changes if it lands dot up, so about half of them change each round. A blue square changes only if it lands dot up and on the shaded half, so about a quarter of them change. The fast clock uses up its squares faster.",
      "kid": "Cut the red and blue squares. Put a dot on one side of each. Shade half of the box floor. Copy the table.",
      "adult": false,
-     "parent": "The table of the fraction of squares left after 1, 2, 3, 4 and 5 rounds is as follows. Red: 1/2, 1/4, 1/8, 1/16, 1/32. Blue: about 0.75, 0.56, 0.42, 0.32, 0.24. This model works like radioactive atoms that change at a steady rate. If squares do not flip freely, use a bigger box or tray. Or toss them from a cupped hand onto a table with a shaded half drawn on paper. Backup with coins: use heads and tails for the fast clock. For the slow clock use pairs of coins, which change only if both are tails. The model shows chance and a steady rate. It does not show real atoms."
+     "parent": "The table of the fraction of squares left after 1, 2, 3, 4 and 5 rounds is as follows. Red: 1/2, 1/4, 1/8, 1/16, 1/32. Blue: about 0.75, 0.56, 0.42, 0.32, 0.24. This model works like radioactive atoms that change at a steady rate. For the red clock, the fraction left after n rounds is (1/2)^n, the same rule as `fraction left = (1/2)^(number of half-lives)`. If squares do not flip freely, use a bigger box or tray. Or toss them from a cupped hand onto a table with a shaded half drawn on paper. Backup with coins: use heads and tails for the fast clock. For the slow clock use pairs of coins, which change only if both are tails. The model shows chance and a steady rate. It does not show real atoms."
     },
     {
      "id": "e1s2",
@@ -1838,7 +1838,7 @@
      "t": "count",
      "p": "A clock loses half of its atoms every 10 years. Starting with 80 atoms, how many are left after 30 years?",
      "a": "10",
-     "why": "After 10 years 40 are left, after 20 years 20 and after 30 years 10.",
+     "why": "After 10 years 40 are left, after 20 years 20 and after 30 years 10. As an equation, atoms left = 80 × (1/2)^3 = 10.",
      "outcome": 4
     },
     {
@@ -1904,7 +1904,7 @@
       "It becomes pure water"
      ],
      "a": 2,
-     "why": "Carbon dioxide reacts with water to form a weak acid. This lowers the pH a little, which is called ocean acidification.",
+     "why": "Carbon dioxide reacts with water to form a weak acid. This lowers the pH a little, which is called ocean acidification. The reaction is `CO2 + H2O → H2CO3`, then `H2CO3 → H+ + HCO3−`: carbon dioxide and water make carbonic acid, which lets go of hydrogen ions.",
      "outcome": 6
     }
    ]
@@ -2462,8 +2462,8 @@
  "applications": [
   "Look at a steel spoon or a stainless steel vessel in your kitchen. Notice that its iron atoms were made in stars that died before the Sun formed, and its shape was made a few years ago.",
   "A packet of star anise in the spice box has the name of a star. It makes a good reminder that the atoms in food were also made in stars.",
-  "Hold a banana or a coconut and remember that every living body holds a tiny amount of a radioactive form of potassium. Nobody is harmed, because it has been part of living bodies since there have been bodies.",
-  "A balloon at a party holds helium. Notice that this helium formed underground from slow breakdown of uranium and thorium in rock, and was found with natural gas.",
+  "Hold a banana or a coconut and remember that every living body holds a tiny amount of a radioactive form of potassium. Nobody is harmed, because it has been part of living bodies since there have been bodies. It breaks down slowly: `K-40 → Ca-40 + e− + antineutrino`, which says one potassium-40 atom turns into calcium-40 and sends out a fast electron.",
+  "A balloon at a party holds helium. Notice that this helium formed underground from slow breakdown of uranium and thorium in rock, and was found with natural gas. The breakdown is `U-238 → Th-234 + He-4`, where the He-4 is a helium nucleus that picks up electrons and becomes helium gas.",
   "On a news page about the Moon or Mars, look for the words 'sample', 'signal' and 'sure'. Notice how scientists say how sure they are about a claim.",
   "Look at the salt in your kitchen or at a salt pan on the coast of Tamil Nadu. Notice that this salt is the sea's salt, left behind when water dried.",
   "An old rock or boulder on a hill near you may be hundreds of crores of years old. Look at its crystals and notice that some may be zircons too small to see."
@@ -2579,20 +2579,67 @@
    "why": "To see how stars and their deaths build the elements that the Earth is made of."
   },
   {
-   "title": "How do we know the age of the Earth?",
-   "channel": "to be found",
-   "mins": 8,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how radioactive clocks and meteorites give the age.",
-   "check": "Find a video that credits Clair Patterson and explains half-life simply."
-  },
-  {
    "title": "Molecules in Space: An Introduction to Astrochemistry",
    "channel": "National Radio Astronomy Observatory (NRAO)",
    "mins": 5,
    "youtube": "dU11DO08H5k",
    "why": "To see how radio telescopes find molecules in the clouds between the stars."
+  },
+  {
+   "title": "Big bang introduction",
+   "channel": "Khan Academy",
+   "mins": 11,
+   "youtube": "eUF59jCFcyQ",
+   "why": "You will see how the universe began hot and dense, and why it started with hydrogen and helium.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Lifecycle of massive stars",
+   "channel": "Khan Academy",
+   "mins": 7,
+   "youtube": "UhIwMAhZpCo",
+   "why": "You will see how big stars build heavier elements and end in an explosion.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Supernova (supernovae)",
+   "channel": "Khan Academy",
+   "mins": 12,
+   "youtube": "qOwCpnQsDLM",
+   "why": "You will see how an exploding star throws new elements into space.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Half-life",
+   "channel": "Khan Academy",
+   "mins": 11,
+   "youtube": "gDpyBifg6-s",
+   "why": "You will see how a radioactive sample loses half its atoms again and again, like a steady clock.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Potassium-argon (K-Ar) dating",
+   "channel": "Khan Academy",
+   "mins": 11,
+   "youtube": "NMZ5kJEviD0",
+   "why": "You will see how argon trapped in rock tells how old the rock is.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Carbon 14 dating 1",
+   "channel": "Khan Academy",
+   "mins": 10,
+   "youtube": "8wYvKeSK1IY",
+   "why": "You will see how carbon-14 dates wood and bone, a faster clock than uranium.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Ocean acidification",
+   "channel": "Khan Academy",
+   "mins": 5,
+   "youtube": "8JUEga3MYsM",
+   "why": "You will see how carbon dioxide changes sea water and affects shell-builders.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
   }
  ],
  "buy": [

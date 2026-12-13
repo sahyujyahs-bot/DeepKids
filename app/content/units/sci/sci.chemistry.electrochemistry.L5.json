@@ -3,12 +3,12 @@
  "title": "Cells and batteries, electroplating and stopping rust: Volta, Faraday and the lithium-ion cell",
  "level": 5,
  "summary": {
-  "text": "Two iron nails sit in salt water, one bare and one wrapped with a strip of aluminium foil. After a week, will one nail be rusty and the other clean? How could a strip of foil protect a nail it only touches? In this lesson you run that test with five nails. You learn that a battery, a plated spoon and a rusting gate are the same event: electrons leaving one metal and arriving somewhere else.",
+  "text": "A cell, a plated spoon and a rusting gate are all the same kind of event: electrons leave one metal and arrive somewhere else. A cell sends them the long way round a wire, so they do work. Electrolysis pushes them through a liquid to force a reaction, which is how silver is plated on a spoon and aluminium is made. Rust is a tiny cell on wet iron, and it can be stopped with a barrier, a sacrificial metal or stainless steel. Living cells, and an electric eel, are batteries too.",
   "art": "Five clear plastic tumblers in a row, each with one iron nail, labelled dry, tap water, salt water, oiled, and foil-wrapped, with rust clouds in two of them."
  },
  "intro": {
   "hook": "Find a torch, a remote or a clock that takes cells. Open the cover and look at one cell. One end has a small bump and a plus sign. The other end is flat with a minus sign. The cell has sat there for months, doing nothing you can see. What is waiting inside?",
-  "text": "Inside the cell, two substances are ready to react. One is ready to give electrons and the other is ready to take them. The cell is built so that the electrons cannot cross inside. Their only way is out through the minus end, round the wire and back in at the plus end. The Class 4 lesson on batteries and rust showed that a metal which reacts gives away electrons. Today you find out how people control where those electrons go.",
+  "text": "You will test five iron nails for a week: dry, in tap water, in salt water, oiled, and wrapped in foil. Each day you score the rust and draw what you see. You will also learn what happens at each metal in a lemon cell. By the end you can say where the electrons start, where they go, and why a strip of foil can protect a nail it only touches.",
   "art": "A hand holding an AA cell beside an open torch, with the plus and minus ends circled."
  },
  "outcomes": [
@@ -1172,7 +1172,7 @@
      "say": "What has happened to the foil?",
      "kid": "Look, score and draw. Look at the foil.",
      "adult": false,
-     "parent": "The foil may turn dull or grow white flecks. That would mean it is the one being eaten.",
+     "parent": "The foil may turn dull or grow white flecks. That would mean it is the one being eaten. If so, the foil is the anode: Al → Al3+ + 3 e−. The electrons pass into the nail, which then cannot rust, as with zinc on iron.",
      "wait": "Leave the nails until tomorrow"
     },
     {
@@ -1201,7 +1201,7 @@
      "say": "What I thought, what I saw, and why: say all three in your own words.",
      "kid": "Look, score and draw. Say what you thought, saw and why.",
      "adult": false,
-     "parent": "If the foil nail rusted, check that the foil touched the nail firmly. That is a real result too. This test cannot tell which part of the foil's effect comes from the nail touching it and which from its coating. Wash hands after touching the nails. Pour the salt water down the sink.",
+     "parent": "If the foil nail rusted, check that the foil touched the nail firmly. That is a real result too. This test cannot tell which part of the foil's effect comes from the nail touching it and which from its coating. For a rusted nail the reaction is 2 Fe + O2 + 2 H2O → 2 Fe(OH)2, and then more air turns this into rust. Wash hands after touching the nails. Pour the salt water down the sink.",
      "ask": [
       {
        "q": "Why did the salt water nail rust faster than the tap water nail?",
@@ -1839,7 +1839,7 @@
      "a": [
       "anode"
      ],
-     "why": "At the anode atoms give up electrons, which is oxidation. In a lemon cell the zinc is the anode.",
+     "why": "At the anode atoms give up electrons, which is oxidation. In a lemon cell the zinc is the anode. In a lemon cell, Zn → Zn2+ + 2 e−.",
      "outcome": 0
     },
     {
@@ -1918,7 +1918,7 @@
       "Oxygen and water at the edge take up the electrons",
       "Iron ions settle as rust"
      ],
-     "why": "The iron is both the electrode and the wire, and the water is the electrolyte.",
+     "why": "The iron is both the electrode and the wire, and the water is the electrolyte. The steps are Fe → Fe2+ + 2 e− in the middle, then O2 + 2 H2O + 4 e− → 4 OH− at the edge.",
      "outcome": 5
     },
     {
@@ -1946,7 +1946,7 @@
      "t": "truefalse",
      "p": "Paint stops rust by keeping water and oxygen away from the iron.",
      "a": true,
-     "why": "A barrier coating works by keeping the parts of the rust cell apart, until a scratch lets water in.",
+     "why": "A barrier coating works by keeping the parts of the rust cell apart, until a scratch lets water in. Without the barrier, the rust cell runs: Fe → Fe2+ + 2 e−.",
      "outcome": 6
     },
     {
@@ -1960,7 +1960,7 @@
      "t": "count",
      "p": "Each copper ion needs 2 units of charge to become an atom. How many units free 6 copper atoms?",
      "a": "12",
-     "why": "6 × 2 = 12 units of charge.",
+     "why": "6 × 2 = 12 units of charge. The equation Cu2+ + 2 e− → Cu shows two units for each atom.",
      "outcome": 5
     },
     {
@@ -2007,7 +2007,7 @@
      "a": [
       "water"
      ],
-     "why": "Water acts as the electrolyte for the tiny rust cells. Dry iron in dry air hardly rusts.",
+     "why": "Water acts as the electrolyte for the tiny rust cells. Dry iron in dry air hardly rusts. Overall, 2 Fe + O2 + 2 H2O → 2 Fe(OH)2, and more air turns this into rust.",
      "outcome": 5
     }
    ]
@@ -2045,7 +2045,7 @@
      "a": [
       "12"
      ],
-     "why": "6 × 2 = 12. Car and inverter batteries are built like this.",
+     "why": "6 × 2 = 12. Car and inverter batteries are built like this. Each cell runs on Pb + PbO2 + 2 H2SO4 → 2 PbSO4 + 2 H2O.",
      "outcome": 2
     },
     {
@@ -2058,7 +2058,7 @@
       "The smelters need no electricity"
      ],
      "a": 2,
-     "why": "About 14 units of electricity go into each kilogram, about what a ceiling fan uses running day and night for a week.",
+     "why": "About 14 units of electricity go into each kilogram, about what a ceiling fan uses running day and night for a week. The reaction is 2 Al2O3 → 4 Al + 3 O2.",
      "outcome": 4
     },
     {
@@ -2137,7 +2137,7 @@
      "p": "A food tin is scratched through to the iron. Explain why it may rust faster than a bare iron nail.",
      "lines": 3,
      "a": "Iron gives up electrons more easily than tin. At the scratch the iron becomes the anode and is eaten, and the large tin layer around it is the cathode.",
-     "why": "A strong answer says that tin is below iron, which is the reverse of zinc.",
+     "why": "A strong answer says that tin is below iron, which is the reverse of zinc. At the scratch, Fe → Fe2+ + 2 e−.",
      "outcome": 6
     },
     {
@@ -2677,13 +2677,13 @@
   }
  ],
  "applications": [
-  "Inverter batteries keep lights and fans on in a power cut. They are lead and acid cells, charged when the mains power is on, and they last for several years.",
+  "Inverter batteries keep lights and fans on in a power cut. They are lead and acid cells, charged when the mains power is on, and they last for several years. In use, Pb + PbO2 + 2 H2SO4 → 2 PbSO4 + 2 H2O. Charging runs it backwards.",
   "Phones, laptops, power banks and electric scooters use lithium-ion cells. They store a lot of energy for their weight, wear out slowly and must be handled with care.",
-  "Taps, bangles and cutlery are given a thin plated layer by electrolysis. A food tin is steel plated with a thin layer of tin.",
-  "Ships and boats have zinc blocks on their hulls. Pipelines have magnesium blocks buried beside them. Each block is eaten in place of the steel.",
-  "Aluminium is made by electrolysis, which uses a great deal of electricity. Recycling an aluminium can takes about one-twentieth as much.",
+  "Taps, bangles and cutlery are given a thin plated layer by electrolysis. A food tin is steel plated with a thin layer of tin. At the object being plated, a metal ion takes electrons, for example Ag+ + e− → Ag.",
+  "Ships and boats have zinc blocks on their hulls. Pipelines have magnesium blocks buried beside them. Each block is eaten in place of the steel. At a zinc block, Zn → Zn2+ + 2 e−.",
+  "Aluminium is made by electrolysis, which uses a great deal of electricity. Recycling an aluminium can takes about one-twentieth as much. The reaction is 2 Al2O3 → 4 Al + 3 O2.",
   "Hospitals use an ECG machine to read the voltage changes of a beating heart from the skin.",
-  "Hydrogen fuel cells give electricity and only water as waste. Hydrogen buses run in Leh, and a hydrogen train was flagged off between Jind and Sonipat in Haryana in 2026. Other countries are trying them too."
+  "Hydrogen fuel cells give electricity and only water as waste. Hydrogen buses run in Leh, and a hydrogen train was flagged off between Jind and Sonipat in Haryana in 2026. Other countries are trying them too. The reaction inside is 2 H2 + O2 → 2 H2O."
  ],
  "ask_kids": [
   "When you see a rusty gate, where does the rust usually start? What does that tell you?",
@@ -2755,6 +2755,62 @@
    "youtube": "Bhs6v7_Buvw",
    "why": "To see why used batteries must be recycled and not thrown away.",
    "check": "Small channel; check the facts and that nothing is shown being burnt. Not watched."
+  },
+  {
+   "title": "Electric Cell Intro | Current Electricity | Middle School | Science | Khan Academy",
+   "channel": "Khan Academy India - English",
+   "mins": 7,
+   "youtube": "ZuL_OIdOcGo",
+   "why": "To see what an electric cell is and how it makes a bulb light.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Electric Cell and Battery | Electricity: Circuits and Components | Grade 7 | Science | Khan Academy",
+   "channel": "Khan Academy India - English",
+   "mins": 6,
+   "youtube": "oy98Pzsn284",
+   "why": "To see how cells joined together make a battery.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Introduction to galvanic/voltaic cells | Chemistry | Khan Academy",
+   "channel": "Khan Academy",
+   "mins": 6,
+   "youtube": "9Xncz_mMc5g",
+   "why": "To see a zinc and copper cell send electrons round a wire.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Introduction to electrolysis | Redox reactions and electrochemistry | Chemistry | Khan Academy",
+   "channel": "Khan Academy Organic Chemistry",
+   "mins": 7,
+   "youtube": "1tvvSUySfls",
+   "why": "To see electricity split a compound apart.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Electroplating| Middle School Science| Khan Academy",
+   "channel": "Khan Academy India - English",
+   "mins": 6,
+   "youtube": "xxhSuIIJFTM",
+   "why": "To see a thin layer of metal put onto an object by electricity.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Rusting of iron | Middle school chemistry | Khan Academy",
+   "channel": "Khan Academy India - English",
+   "mins": 6,
+   "youtube": "5Dq9GEQUNhU",
+   "why": "To see why iron rusts and what it needs.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Corrosion | Metallurgy | MH Grade 10 | Science | Khan Academy",
+   "channel": "Khan Academy India - English",
+   "mins": 5,
+   "youtube": "AymDlBseqkg",
+   "why": "To see how corrosion eats metals and how it is slowed.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
   }
  ],
  "buy": [

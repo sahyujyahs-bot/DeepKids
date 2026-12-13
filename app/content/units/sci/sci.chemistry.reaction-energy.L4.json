@@ -3,12 +3,12 @@
  "title": "Reactions that give heat and take heat: how a hand-warmer gets hot and an instant ice pack gets cold",
  "level": 4,
  "summary": {
-  "text": "A hand-warmer pouch and an instant ice pack can lie in the same bag all day, both at the temperature of the bag. Open one and it is hot for hours, and squeeze the other and it is cold in seconds. Where was the heat hiding, and where does it go? In this lesson you stir kitchen powders into water to find which ones heat the water and which ones cool it. Then you find out what is inside the two pouches, and why a thermometer cannot show all the energy a thing holds.",
+  "text": "Some chemical reactions give out heat and some take heat in. A hand-warmer gets hot because iron rusts fast: 4 Fe + 3 O2 → 2 Fe2O3 + heat. An instant ice pack gets cold because its grains dissolve and take heat from the water: NH4NO3 → NH4+ + NO3−. The heat of a hand-warmer was stored in the iron and oxygen before the wrapper was torn, and a thermometer cannot show that store.",
   "art": "A sports bag with a hand-warmer pouch and an instant ice pack lying side by side inside, and a thermometer beside them showing the same ordinary temperature for both."
  },
  "intro": {
   "hook": "Rub your palms together hard, ten times, and hold them to your cheeks. Now wet one fingertip and blow on it. You made one thing hotter and one thing colder, with no stove and no ice. What did you really do each time?",
-  "text": "Your palms grew hot because rubbing made their tiny particles move faster. Your wet finger grew cold because the water that left took heat away with it. In both cases energy moved from one place to another. Some pouches sold in shops do this in a cleverer way. A hand-warmer gets hot, and an instant ice pack gets cold, with nothing but what is sealed inside. Today you will find the same thing happening in steel tumblers on your kitchen floor.",
+  "text": "First you stir kitchen powders into steel tumblers of water and feel which ones get hotter and which get colder. Then you set iron nails in dry, damp, salty and oiled places and watch which rust. You learn what a hand-warmer and an instant ice pack hold inside, and you read the equations that show what happens in each.",
   "art": "A child with palms pressed to both cheeks, and beside it the same child blowing on one wet fingertip."
  },
  "outcomes": [
@@ -972,7 +972,7 @@
      "say": "The powders and the water were at room temperature before we mixed them. Where do you think the heat came from, or went to?",
      "kid": "Write what you found and what you cannot tell.",
      "adult": false,
-     "parent": "This test cannot show how many degrees the water changed unless you used a thermometer. Washing powder is a mix of many things, so the test cannot tell which one gives out the heat. If no tumbler felt hotter, that is a true result for your brand. Do not add anything stronger to get a rise. Try another washing powder, or write down that your brand gave no rise. Different brands hold different amounts of the part that heats the water.",
+     "parent": "This test cannot show how many degrees the water changed unless you used a thermometer. Washing powder is a mix of many things, so the test cannot tell which one gives out the heat. Washing soda is a likely one: Na2CO3 + 10 H2O → Na2CO3·10H2O + heat, where dry soda takes in water and gives out heat. If no tumbler felt hotter, that is a true result for your brand. Do not add anything stronger to get a rise. Try another washing powder, or write down that your brand gave no rise. Different brands hold different amounts of the part that heats the water.",
      "think": "A thermometer showed the water at room temperature before mixing. Was there any heat in the powder that the thermometer could not show?"
     },
     {
@@ -1124,7 +1124,7 @@
      "say": "Which nail rusted first? What does that tell us about what rust needs? What does salt do?",
      "kid": "Rank the nails. Say what rusting needs.",
      "adult": false,
-     "parent": "Expect the salty damp nail to rust most and the damp nail less. The dry and oiled nails should rust least or not at all. This test cannot show the heat of rusting, which is far too small and slow to feel. A hand-warmer hurries it with iron powder, salt and air. Throw the nails away in the bin.",
+     "parent": "Expect the salty damp nail to rust most and the damp nail less. The dry and oiled nails should rust least or not at all. This test cannot show the heat of rusting, which is far too small and slow to feel. The nail's reaction is 4 Fe + 3 O2 → 2 Fe2O3 + heat: iron and oxygen make iron oxide. A hand-warmer hurries it with iron powder, salt and air. Throw the nails away in the bin.",
      "think": "Rusting gives out heat, though you cannot feel a nail get hot. Why can you not feel it?"
     }
    ]
@@ -1812,7 +1812,7 @@
       ]
      ],
      "a": "as given",
-     "why": "Setting, rusting and an opened hand-warmer give out heat. Dissolving the ice pack's grains and melting ice take heat in.",
+     "why": "Setting, rusting (4 Fe + 3 O2 → 2 Fe2O3 + heat) and an opened hand-warmer give out heat. Dissolving the ice pack's grains (NH4NO3 → NH4+ + NO3−) and melting ice take heat in.",
      "outcome": 5
     },
     {
@@ -2406,7 +2406,7 @@
   {
    "t": "mcq",
    "p": "Why does an instant ice pack get cold when its grains dissolve?",
-   "why": "The water's particles lose speed as they pull the grains apart. Nothing cold was put into the pack.",
+   "why": "The water's particles lose speed as they pull the grains apart: NH4NO3 → NH4+ + NO3− takes in heat. Nothing cold was put into the pack.",
    "outcome": 4,
    "opts": [
     "Pulling the grains apart takes energy from the water's heat.",
@@ -2418,7 +2418,7 @@
   {
    "t": "mcq",
    "p": "Which change is endothermic?",
-   "why": "The tumbler turns colder, so heat is taken in. Setting and burning give out heat.",
+   "why": "The tumbler turns colder, so heat is taken in: NaHCO3 + CH3COOH → CH3COONa + H2O + CO2. Setting and burning give out heat.",
    "outcome": 5,
    "opts": [
     "Plaster setting on an arm.",
@@ -2430,7 +2430,7 @@
   {
    "t": "mcq",
    "p": "A hand-warmer in its wrapper is at room temperature, but gets hot when opened. Where was the heat before?",
-   "why": "Iron and oxygen kept apart hold more stored energy than the rust they make. When they join, the difference comes out as heat.",
+   "why": "Iron and oxygen kept apart hold more stored energy than the rust they make: 4 Fe + 3 O2 → 2 Fe2O3 + heat. When they join, the difference comes out as heat.",
    "outcome": 6,
    "opts": [
     "It was hiding as heat in the wrapper.",
@@ -2591,10 +2591,10 @@
   }
  ],
  "applications": [
-  "Trekkers, soldiers and pilgrims in the cold mountains of Ladakh and Himachal use disposable hand-warmers inside gloves and boots. Each pouch is rusting iron, made fast.",
-  "First-aid kits at kabaddi and football matches carry instant ice packs, because the grains and water inside make cold without a freezer.",
+  "Trekkers, soldiers and pilgrims in the cold mountains of Ladakh and Himachal use disposable hand-warmers inside gloves and boots. Each pouch is rusting iron, made fast: 4 Fe + 3 O2 → 2 Fe2O3 + heat. Iron and oxygen make iron oxide and give out heat.",
+  "First-aid kits at kabaddi and football matches carry instant ice packs, because the grains and water inside make cold without a freezer. The grains dissolve and take in heat: NH4NO3 → NH4+ + NO3−.",
   "People in Kashmir carry a kangri, a clay pot of glowing charcoal in a wicker basket, under a long woollen cloak in winter.",
-  "Dam builders cool wet concrete with ice and cold-water pipes, because setting cement gives out heat that could crack it.",
+  "Dam builders cool wet concrete with ice and cold-water pipes, because setting cement gives out heat that could crack it. Quicklime does the same when slaked: CaO + H2O → Ca(OH)2 + heat.",
   "Food companies find the energy in a biscuit with a calorimeter, then print it on the packet in kilocalories.",
   "Farmers and compost makers use the heat of a rotting heap. Farmers also leave gaps when stacking damp hay, so that the heat can escape."
  ],
@@ -2620,21 +2620,104 @@
    "channel": "Periodic Videos",
    "mins": 5,
    "youtube": "QfC9kifJyWI",
-   "why": "To see the reaction inside a hand-warmer that gives off heat slowly, as iron takes in oxygen."
+   "why": "To see the reaction inside a hand-warmer that gives off heat slowly, as iron takes in oxygen.",
+   "check": "Found earlier. YouTube's own page confirms the title and channel. The description was not read."
   },
   {
    "title": "The chemistry of cold packs - John Pollard",
    "channel": "TED-Ed",
    "mins": 5,
    "youtube": "hVh-bpAv4_E",
-   "why": "To see how a salt dissolving in water takes heat in, so the pack turns cold."
+   "why": "To see how a salt dissolving in water takes heat in, so the pack turns cold.",
+   "check": "Found earlier. YouTube's own page confirms the title and channel. The description was not read."
   },
   {
    "title": "Rusting Steel Wool",
    "channel": "Cardiff University School of Chemistry",
    "mins": 2,
    "youtube": "DT69oPtMRfs",
-   "why": "To see steel wool rust slowly in air, a reaction between iron and oxygen."
+   "why": "To see steel wool rust slowly in air, a reaction between iron and oxygen.",
+   "check": "Found earlier. YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Energy changes in chemical reactions (part 1) | Middle school chemistry",
+   "channel": "Khan Academy",
+   "mins": 7,
+   "youtube": "Xu8S3aC8YWk",
+   "why": "To see how a reaction can give out energy as heat or take it in.",
+   "check": "Khan Academy video. YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Energy changes in chemical reactions (part 2) | Middle school chemistry",
+   "channel": "Khan Academy",
+   "mins": 8,
+   "youtube": "ZCVcPikgki0",
+   "why": "To go further with reactions that give out and take in energy, and what that does to the temperature around them.",
+   "check": "Khan Academy video. YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Thermal energy and heat transfer | Middle school chemistry",
+   "channel": "Khan Academy",
+   "mins": 7,
+   "youtube": "n3boAYB7T3k",
+   "why": "To see that heat is energy passing from a hotter thing to a cooler one.",
+   "check": "Khan Academy video. YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Temperature and Celsius | Middle school chemistry",
+   "channel": "Khan Academy",
+   "mins": 8,
+   "youtube": "K0nXYm9DiEo",
+   "why": "To see what temperature measures and how the Celsius scale works.",
+   "check": "Khan Academy video. YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Heat capacity | Middle school chemistry",
+   "channel": "Khan Academy",
+   "mins": 7,
+   "youtube": "7L1EaURmvDs",
+   "why": "To see why the same heat warms different amounts and materials by different numbers of degrees.",
+   "check": "Khan Academy video. YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Rusting of iron | Middle school chemistry",
+   "channel": "Khan Academy",
+   "mins": 6,
+   "youtube": "5Dq9GEQUNhU",
+   "why": "To see iron joining with oxygen and water to make rust.",
+   "check": "Khan Academy video. YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Heating iron vs rusting iron | Middle school chemistry",
+   "channel": "Khan Academy",
+   "mins": 2,
+   "youtube": "myVAl8ThR80",
+   "why": "To compare iron heated in a flame with iron that rusts slowly.",
+   "check": "Khan Academy video. YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Dissolving substances in water | Middle school chemistry",
+   "channel": "Khan Academy",
+   "mins": 7,
+   "youtube": "DITV5Nhmxas",
+   "why": "To see what happens to the particles of a solid when it dissolves in water.",
+   "check": "Khan Academy video. YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Phase changes | Middle school chemistry",
+   "channel": "Khan Academy",
+   "mins": 8,
+   "youtube": "Aeddl02frBE",
+   "why": "To see melting and freezing as heat going into or out of the particles.",
+   "check": "Khan Academy video. YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Chemical changes | Middle school chemistry",
+   "channel": "Khan Academy",
+   "mins": 7,
+   "youtube": "CT5CVpOVAoY",
+   "why": "To see how a chemical change makes new substances.",
+   "check": "Khan Academy video. YouTube's own page confirms the title and channel. The description was not read."
   }
  ],
  "buy": [

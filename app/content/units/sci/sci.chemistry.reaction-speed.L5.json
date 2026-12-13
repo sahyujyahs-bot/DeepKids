@@ -3,12 +3,12 @@
  "title": "Why reactions are fast or slow: collisions, activation energy, enzymes, light, and filming a reaction",
  "level": 5,
  "summary": {
-  "text": "A newspaper can lie in a cupboard for fifty years, surrounded by oxygen, and never catch fire, yet milk turns to curd overnight. Why does one change wait and the other hurry? In this lesson you set curd in four places and find out where the change goes fastest. You learn that molecules must collide hard enough to get over a hill of energy, and that living cells make enzymes to lower it. Light can lift molecules over it too, and laser flashes can film a bond breaking in a millionth of a billionth of a second.",
+  "text": "Molecules react only when they collide hard enough and the right way round, enough to climb an energy hill called the activation energy. Heat, a catalyst or light can each help molecules over it. Living cells make enzymes, catalysts that fit one molecule in a pocket and work best at one temperature. Laser flashes only femtoseconds long have filmed a bond breaking. Scientists still argue about how much tunnelling adds to the speed of enzymes.",
   "art": "Four small steel katoris of milk in four places: a fridge shelf, a kitchen counter, a cloth-wrapped casserole and one more on the counter with a label 'no starter'."
  },
  "intro": {
   "hook": "Put a small piece of plain idli, roti or boiled rice in your mouth. Do not swallow. Chew slowly for two whole minutes. What happens to the taste?",
-  "text": "Most people find that the plain food begins to taste a little sweet. Starch is turning into sugar in your mouth. In a tumbler of plain water, that change would take far longer than anyone could wait. Something in your saliva makes it happen in two minutes. The Class 4 lesson on reaction speed showed that heat, stirring, powdering and crowding change how fast a reaction goes. Today you find out why they work, and meet the fastest helpers known.",
+  "text": "Most people find that the plain food starts to taste a little sweet. That is starch turning into sugar, helped by an enzyme in your saliva. Today you will also watch milk turn to curd at 3, 6 and 9 hours in four different places. Then you roll a marble over a high and a low ridge to see an energy hill for yourself. Along the way you meet equations that show what changes in each reaction.",
   "art": "A child chewing with a thoughtful face, and a two-minute sand timer beside a plate with one idli."
  },
  "outcomes": [
@@ -299,7 +299,7 @@
   {
    "concept": "Filming a reaction with lasers",
    "status": "defined",
-   "definition": "Femtochemistry is the study of reactions on the scale of femtoseconds, using very short flashes of laser light as a camera.",
+   "definition": "Femtochemistry films reactions with laser flashes only femtoseconds long.",
    "description": "Femtochemistry is the study of reactions on the scale of femtoseconds, using very short laser flashes as a camera. To photograph a galloping horse without a blur, the shutter must open for less time than the horse takes to move. To photograph atoms in a reaction, the flash must last only femtoseconds. In the 1980s lasers were built that could do it. Ahmed Zewail, born in Egypt and working in California, used two flashes. The first starts the reaction in all the molecules at the same instant. The second, a few femtoseconds later, reads where the atoms are. He repeated this with a slightly longer gap each time and put the readings together like the frames of a film. In 1987 his group watched a bond stretch and break. The transition state had been seen.",
    "examples": [
     "A dancer under a flashing strobe light at a mela seems frozen in each flash.",
@@ -337,7 +337,7 @@
   {
    "concept": "Tunnelling and enzymes: a debate",
    "status": "debated",
-   "definition": "Femtochemistry films reactions with laser flashes only femtoseconds long.",
+   "definition": "Tunnelling is a measured effect. A very light particle, such as an electron or a hydrogen nucleus, passes through an energy hill without going over the top.",
    "description": "Lowering the hill explains most of what an enzyme does. Some researchers think it is not all. Very light particles follow the rules of quantum mechanics, the physics of very small things. By those rules, a light particle sometimes appears on the far side of a thin energy hill without having had the energy to climb it. This is called tunnelling. It is measured, and it is not in doubt. The debate is about enzymes. In many enzymes a hydrogen moves from one place to another, and tests suggest that the hydrogen often tunnels. Some scientists say enzymes were shaped by evolution to help this. Others say tunnelling happens just as much without the enzyme and adds nothing to the speed-up.",
    "examples": [
     "Replace the hydrogen with a heavier form of hydrogen, and some enzyme reactions slow much more than the hill picture predicts. Heavier particles tunnel far less.",
@@ -1191,7 +1191,7 @@
      "say": "The no-starter milk sat out for hours. Why do we pour it away?",
      "kid": "Pour away the no-starter milk. Wash up.",
      "adult": false,
-     "parent": "Plain milk left out for hours can grow harmful microbes. Never taste it. Curd made from treated milk with a good starter is safe to eat once it has set.",
+     "parent": "Plain milk left out for hours can grow harmful microbes. Never taste it. Curd made from treated milk with a good starter is safe to eat once it has set. What the bacteria did: C12H22O11 + H2O → 4 C3H6O3. One milk sugar molecule and water become four lactic acid molecules, and the acid is what makes curd sour.",
      "think": "The curd that set was mostly milk. What do you think the bacteria made from the milk sugar?"
     }
    ]
@@ -1950,7 +1950,7 @@
       ]
      ],
      "a": "as given",
-     "why": "Each is a catalyst that makes one reaction go faster and is not used up.",
+     "why": "Each is a catalyst that makes one reaction go faster and is not used up. Exhaust: 2 CO + 2 NO → 2 CO2 + N2. Saliva: starch + water → sugar.",
      "outcome": 2
     },
     {
@@ -2035,7 +2035,7 @@
       "Chlorophyll is poisonous in the dark"
      ],
      "a": 0,
-     "why": "Making sugar from carbon dioxide and water goes uphill and needs the energy of light.",
+     "why": "Making sugar from carbon dioxide and water goes uphill and needs the energy of light. The equation is 6 CO2 + 6 H2O + light → C6H12O6 + 6 O2: sugar and oxygen come out.",
      "outcome": 4
     },
     {
@@ -2103,7 +2103,7 @@
       "Curd has extra lactase made by the body"
      ],
      "a": 2,
-     "why": "The bacteria that made the curd fed on part of the milk sugar, so less is left for the body to cut.",
+     "why": "The bacteria that made the curd fed on part of the milk sugar, so less is left for the body to cut. Lactase does C12H22O11 + H2O → C6H12O6 + C6H12O6, and the bacteria have already used part of that milk sugar.",
      "outcome": 3
     },
     {
@@ -2161,7 +2161,7 @@
       ]
      ],
      "a": "as given",
-     "why": "In each case, a photon is absorbed by one molecule and starts a change.",
+     "why": "In each case, a photon is absorbed by one molecule and starts a change. For photosynthesis: 6 CO2 + 6 H2O + light → C6H12O6 + 6 O2.",
      "outcome": 4
     },
     {
@@ -2730,10 +2730,10 @@
   }
  ],
  "applications": [
-  "Curd, idli batter and dosa batter depend on bacteria and yeast whose enzymes work fastest in warm kitchens. Cooks in cold places, such as Shimla in winter, wrap the vessel in a shawl or leave it near a warm place.",
+  "Curd, idli batter and dosa batter depend on bacteria and yeast whose enzymes work fastest in warm kitchens. Cooks in cold places, such as Shimla in winter, wrap the vessel in a shawl or leave it near a warm place. The bacteria turn milk sugar into lactic acid: C12H22O11 + H2O → 4 C3H6O3.",
   "Fridges slow the enzymes of the microbes that spoil food. A mango pickle uses salt, sourness and oil instead.",
-  "A mechanic at a service centre can point to the catalytic converter in a new vehicle's exhaust. Inside, a coated honeycomb cleans the gases as they pass.",
-  "Raw papaya paste is rubbed on meat to make it tender, because papain cuts proteins. Fresh pineapple holds a similar enzyme.",
+  "A mechanic at a service centre can point to the catalytic converter in a new vehicle's exhaust. Inside, a coated honeycomb cleans the gases as they pass. It turns carbon monoxide and nitric oxide into harmless gases: 2 CO + 2 NO → 2 CO2 + N2.",
+  "Raw papaya paste is rubbed on meat to make it tender, because papain cuts proteins. Fresh pineapple holds a similar enzyme. The cut is protein + water → shorter pieces of protein.",
   "Medicines are kept in brown bottles because dark glass blocks the high-energy light that would break the medicine down.",
   "Medicines such as aspirin and penicillin work by blocking one enzyme, so that pain signals are made less or bacteria cannot build their walls.",
   "Laboratories copy small pieces of DNA with an enzyme from hot-spring bacteria that works at about 70 degrees Celsius, as used in some tests for infections."
@@ -2807,6 +2807,22 @@
    "youtube": "1mJjajDylxA",
    "why": "To see how bacteria turn milk into curd overnight, a change that is quick because it is warm.",
    "check": "Long for the slot; a parent may skip ahead. Not watched."
+  },
+  {
+   "title": "Catalysts",
+   "channel": "Khan Academy",
+   "mins": 5,
+   "youtube": "8TuPmpNfoX8",
+   "why": "To see how a catalyst speeds up a reaction without being used up.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Enzymes",
+   "channel": "Khan Academy",
+   "mins": 8,
+   "youtube": "A90HKrgUOg0",
+   "why": "To see how an enzyme's pocket fits one molecule and lowers the energy hill.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
   }
  ],
  "buy": [
