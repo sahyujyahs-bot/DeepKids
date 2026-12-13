@@ -79,6 +79,10 @@
   "src": "media/img/sci.plants.plants-near-me.L1/flow.e1.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.plants.plants-near-me.L1/intro.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.plants.plants-near-me.L1/summary.webp",
   "drawn": true

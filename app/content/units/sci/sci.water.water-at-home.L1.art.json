@@ -23,6 +23,10 @@
   "src": "media/img/sci.water.water-at-home.L1/expl.9.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.water.water-at-home.L1/intro.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.water.water-at-home.L1/summary.webp",
   "drawn": true

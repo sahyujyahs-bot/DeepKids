@@ -19,6 +19,10 @@
   "src": "media/img/sci.weather.clouds-and-rain.L3/expl.2.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.weather.clouds-and-rain.L3/intro.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.weather.clouds-and-rain.L3/summary.webp",
   "credit": "NASA/Expedition 40 crew member · Public domain · Wikimedia Commons"
