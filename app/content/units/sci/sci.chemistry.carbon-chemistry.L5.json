@@ -1520,99 +1520,195 @@
      "items": [
       {
        "f": "A left glove",
-       "b": "Handed. Its mirror image is a right glove, and no turning makes one fit the other."
+       "b": "Handed. Its mirror image is a right glove, and no turning makes one fit the other.",
+       "img": {
+        "src": "media/cards/carbon-chemistry-L5-g1-0-left-glove.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A chappal shaped for the left foot",
-       "b": "Handed. A left chappal and a right chappal are mirror twins. Some flat chappals fit either foot, so this card means the shaped kind."
+       "b": "Handed. A left chappal and a right chappal are mirror twins. Some flat chappals fit either foot, so this card means the shaped kind.",
+       "img": {
+        "src": "media/cards/carbon-chemistry-L5-g1-0-chappal.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An ordinary screw",
-       "b": "Handed. Its thread twists one way, and a mirror screw would twist the other way."
+       "b": "Handed. Its thread twists one way, and a mirror screw would twist the other way.",
+       "img": {
+        "src": "media/cards/carbon-chemistry-L5-g1-0-screw.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A spiral staircase",
-       "b": "Handed. It turns one way as you climb, and the mirror staircase turns the other way."
+       "b": "Handed. It turns one way as you climb, and the mirror staircase turns the other way.",
+       "img": {
+        "src": "media/cards/carbon-chemistry-L5-g1-0-spiral-stairs.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A pair of scissors",
-       "b": "Handed. The blades cross in one order, so left-hand and right-hand scissors are mirror twins."
+       "b": "Handed. The blades cross in one order, so left-hand and right-hand scissors are mirror twins.",
+       "img": {
+        "src": "media/cards/carbon-chemistry-L5-g1-0-scissors.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A snail shell",
-       "b": "Handed. A shell coils one way, and a shell that coils the other way is its mirror twin."
+       "b": "Handed. A shell coils one way, and a shell that coils the other way is its mirror twin.",
+       "img": {
+        "src": "media/cards/carbon-chemistry-L5-g1-0-snail-shell.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A coiled spring",
-       "b": "Handed. It twists one way along its length, and the mirror spring twists the other way."
+       "b": "Handed. It twists one way along its length, and the mirror spring twists the other way.",
+       "img": {
+        "src": "media/cards/carbon-chemistry-L5-g1-0-coiled-spring.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A ceiling fan with curved blades",
-       "b": "Handed. The blades are curved in one direction, and the mirror fan has them curved the other way."
+       "b": "Handed. The blades are curved in one direction, and the mirror fan has them curved the other way.",
+       "img": {
+        "src": "media/cards/carbon-chemistry-L5-g1-0-ceiling-fan.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A twisted rope",
-       "b": "Handed. The strands twist one way, and a rope twisted the other way is its mirror twin."
+       "b": "Handed. The strands twist one way, and a rope twisted the other way is its mirror twin.",
+       "img": {
+        "src": "media/cards/carbon-chemistry-L5-g1-0-twisted-rope.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An amino acid such as alanine",
-       "b": "Handed. Living bodies use one hand of it, and the other hand is its mirror twin."
+       "b": "Handed. Living bodies use one hand of it, and the other hand is its mirror twin.",
+       "img": {
+        "src": "media/cards/carbon-chemistry-L5-g1-0-alanine.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A glucose molecule",
-       "b": "Handed. Living things use one hand of it, and the mirror twin is not used as food."
+       "b": "Handed. Living things use one hand of it, and the mirror twin is not used as food.",
+       "img": {
+        "src": "media/cards/carbon-chemistry-L5-g1-0-glucose.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The double helix of DNA",
-       "b": "Handed. The usual form of DNA twists to the right, and its mirror twin would twist to the left."
+       "b": "Handed. The usual form of DNA twists to the right, and its mirror twin would twist to the left.",
+       "img": {
+        "src": "media/cards/carbon-chemistry-L5-g1-0-dna-helix.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A plain steel bowl",
-       "b": "Not handed. Its mirror image is the same bowl."
+       "b": "Not handed. Its mirror image is the same bowl.",
+       "img": {
+        "src": "media/cards/carbon-chemistry-L5-g1-0-steel-bowl.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A ball",
-       "b": "Not handed. A ball looks the same in a mirror, from every side."
+       "b": "Not handed. A ball looks the same in a mirror, from every side.",
+       "img": {
+        "src": "media/cards/carbon-chemistry-L5-g1-0-ball.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A plain wooden cube",
-       "b": "Not handed. Its mirror image is the same cube, turned."
+       "b": "Not handed. Its mirror image is the same cube, turned.",
+       "img": {
+        "src": "media/cards/carbon-chemistry-L5-g1-0-wood-cube.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A steel tumbler",
-       "b": "Not handed. A mirror makes it look just the same."
+       "b": "Not handed. A mirror makes it look just the same.",
+       "img": {
+        "src": "media/cards/carbon-chemistry-L5-g1-0-tumbler.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cup with a handle and no painting",
-       "b": "Not handed. A mirror cuts it into two matching halves, through the handle."
+       "b": "Not handed. A mirror cuts it into two matching halves, through the handle.",
+       "img": {
+        "src": "media/cards/carbon-chemistry-L5-g1-0-cup-handle.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A plain spoon",
-       "b": "Not handed. Its mirror image is the same spoon."
+       "b": "Not handed. Its mirror image is the same spoon.",
+       "img": {
+        "src": "media/cards/carbon-chemistry-L5-g1-0-spoon.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A plain round plate",
-       "b": "Not handed. Its mirror image is the same plate."
+       "b": "Not handed. Its mirror image is the same plate.",
+       "img": {
+        "src": "media/cards/carbon-chemistry-L5-g1-0-round-plate.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A plain chair",
-       "b": "Not handed. A mirror cuts it into two matching halves."
+       "b": "Not handed. A mirror cuts it into two matching halves.",
+       "img": {
+        "src": "media/cards/carbon-chemistry-L5-g1-0-chair.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A plain bangle",
-       "b": "Not handed. Its mirror image is the same bangle."
+       "b": "Not handed. Its mirror image is the same bangle.",
+       "img": {
+        "src": "media/cards/carbon-chemistry-L5-g1-0-bangle.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A water molecule",
-       "b": "Not handed. Its mirror image is the same molecule."
+       "b": "Not handed. Its mirror image is the same molecule.",
+       "img": {
+        "src": "media/cards/carbon-chemistry-L5-g1-0-water-mol.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A methane molecule, CH₄",
-       "b": "Not handed. It has four identical hydrogens, so any turn fits its mirror image."
+       "b": "Not handed. It has four identical hydrogens, so any turn fits its mirror image.",
+       "img": {
+        "src": "media/cards/carbon-chemistry-L5-g1-0-methane.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An ethanol molecule",
-       "b": "Not handed. Its middle carbon holds two identical hydrogens, so its mirror image is the same."
+       "b": "Not handed. Its middle carbon holds two identical hydrogens, so its mirror image is the same.",
+       "img": {
+        "src": "media/cards/carbon-chemistry-L5-g1-0-ethanol.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1620,14 +1716,62 @@
      "kind": "tokens",
      "title": "8 answer tokens",
      "items": [
-      "Handed",
-      "Not handed",
-      "Handed",
-      "Not handed",
-      "Handed",
-      "Not handed",
-      "Handed",
-      "Not handed"
+      {
+       "f": "Handed",
+       "img": {
+        "src": "media/cards/carbon-chemistry-L5-g1-1-handed.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Not handed",
+       "img": {
+        "src": "media/cards/carbon-chemistry-L5-g1-1-not-handed.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Handed",
+       "img": {
+        "src": "media/cards/carbon-chemistry-L5-g1-1-handed.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Not handed",
+       "img": {
+        "src": "media/cards/carbon-chemistry-L5-g1-1-not-handed.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Handed",
+       "img": {
+        "src": "media/cards/carbon-chemistry-L5-g1-1-handed.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Not handed",
+       "img": {
+        "src": "media/cards/carbon-chemistry-L5-g1-1-not-handed.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Handed",
+       "img": {
+        "src": "media/cards/carbon-chemistry-L5-g1-1-handed.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Not handed",
+       "img": {
+        "src": "media/cards/carbon-chemistry-L5-g1-1-not-handed.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     }
    ],

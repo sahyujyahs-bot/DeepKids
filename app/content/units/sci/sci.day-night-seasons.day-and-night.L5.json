@@ -1865,51 +1865,249 @@
      "kind": "cards",
      "title": "16 city cards (usual time differences, which change with daylight saving)",
      "items": [
-      "New York in winter, from November to March: 10 hours 30 minutes behind India",
-      "New York in summer, from March to November: 9 hours 30 minutes behind India",
-      "London in winter: 5 hours 30 minutes behind India",
-      "London in summer: 4 hours 30 minutes behind India",
-      "Dubai: 1 hour 30 minutes behind India",
-      "Nairobi: 2 hours 30 minutes behind India",
-      "Johannesburg: 3 hours 30 minutes behind India",
-      "Colombo: the same time as India",
-      "Kathmandu: 15 minutes ahead of India",
-      "Singapore: 2 hours 30 minutes ahead of India",
-      "Tokyo: 3 hours 30 minutes ahead of India",
-      "Sydney in winter, from April to October: 4 hours 30 minutes ahead of India",
-      "Sydney in summer, from October to April: 5 hours 30 minutes ahead of India",
-      "Los Angeles in winter: 13 hours 30 minutes behind India",
-      "Los Angeles in summer: 12 hours 30 minutes behind India",
-      "Honolulu: 15 hours 30 minutes behind India"
+      {
+       "f": "New York in winter, from November to March: 10 hours 30 minutes behind India",
+       "img": {
+        "src": "media/cards/day-and-night-L5-g1-0-city-ny-winter.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "New York in summer, from March to November: 9 hours 30 minutes behind India",
+       "img": {
+        "src": "media/cards/day-and-night-L5-g1-0-city-ny-summer.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "London in winter: 5 hours 30 minutes behind India",
+       "img": {
+        "src": "media/cards/day-and-night-L5-g1-0-city-london-winter.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "London in summer: 4 hours 30 minutes behind India",
+       "img": {
+        "src": "media/cards/day-and-night-L5-g1-0-city-london-summer.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Dubai: 1 hour 30 minutes behind India",
+       "img": {
+        "src": "media/cards/day-and-night-L5-g1-0-city-dubai.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Nairobi: 2 hours 30 minutes behind India",
+       "img": {
+        "src": "media/cards/day-and-night-L5-g1-0-city-nairobi.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Johannesburg: 3 hours 30 minutes behind India",
+       "img": {
+        "src": "media/cards/day-and-night-L5-g1-0-city-johannesburg.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Colombo: the same time as India",
+       "img": {
+        "src": "media/cards/day-and-night-L5-g1-0-city-colombo.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Kathmandu: 15 minutes ahead of India",
+       "img": {
+        "src": "media/cards/day-and-night-L5-g1-0-city-kathmandu.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Singapore: 2 hours 30 minutes ahead of India",
+       "img": {
+        "src": "media/cards/day-and-night-L5-g1-0-city-singapore.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Tokyo: 3 hours 30 minutes ahead of India",
+       "img": {
+        "src": "media/cards/day-and-night-L5-g1-0-city-tokyo.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Sydney in winter, from April to October: 4 hours 30 minutes ahead of India",
+       "img": {
+        "src": "media/cards/day-and-night-L5-g1-0-city-sydney-winter.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Sydney in summer, from October to April: 5 hours 30 minutes ahead of India",
+       "img": {
+        "src": "media/cards/day-and-night-L5-g1-0-city-sydney-summer.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Los Angeles in winter: 13 hours 30 minutes behind India",
+       "img": {
+        "src": "media/cards/day-and-night-L5-g1-0-city-la-winter.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Los Angeles in summer: 12 hours 30 minutes behind India",
+       "img": {
+        "src": "media/cards/day-and-night-L5-g1-0-city-la-summer.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Honolulu: 15 hours 30 minutes behind India",
+       "img": {
+        "src": "media/cards/day-and-night-L5-g1-0-city-honolulu.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     },
     {
      "kind": "cards",
      "title": "12 clock cards of India time",
      "items": [
-      "In India it is 6:00 in the morning.",
-      "In India it is 8:30 in the morning.",
-      "In India it is 9:30 in the morning.",
-      "In India it is 11:00 in the morning.",
-      "In India it is 1:30 in the afternoon.",
-      "In India it is 3:00 in the afternoon.",
-      "In India it is 4:00 in the afternoon.",
-      "In India it is 6:30 in the evening.",
-      "In India it is 9:00 at night.",
-      "In India it is 11:30 at night.",
-      "In India it is 1:00 after midnight.",
-      "In India it is 3:30 in the early morning."
+      {
+       "f": "In India it is 6:00 in the morning.",
+       "img": {
+        "src": "media/cards/day-and-night-L5-g1-1-time-0600.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "In India it is 8:30 in the morning.",
+       "img": {
+        "src": "media/cards/day-and-night-L5-g1-1-time-0830.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "In India it is 9:30 in the morning.",
+       "img": {
+        "src": "media/cards/day-and-night-L5-g1-1-time-0930.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "In India it is 11:00 in the morning.",
+       "img": {
+        "src": "media/cards/day-and-night-L5-g1-1-time-1100.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "In India it is 1:30 in the afternoon.",
+       "img": {
+        "src": "media/cards/day-and-night-L5-g1-1-time-1330.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "In India it is 3:00 in the afternoon.",
+       "img": {
+        "src": "media/cards/day-and-night-L5-g1-1-time-1500.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "In India it is 4:00 in the afternoon.",
+       "img": {
+        "src": "media/cards/day-and-night-L5-g1-1-time-1600.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "In India it is 6:30 in the evening.",
+       "img": {
+        "src": "media/cards/day-and-night-L5-g1-1-time-1830.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "In India it is 9:00 at night.",
+       "img": {
+        "src": "media/cards/day-and-night-L5-g1-1-time-2100.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "In India it is 11:30 at night.",
+       "img": {
+        "src": "media/cards/day-and-night-L5-g1-1-time-2330.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "In India it is 1:00 after midnight.",
+       "img": {
+        "src": "media/cards/day-and-night-L5-g1-1-time-0100.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "In India it is 3:30 in the early morning.",
+       "img": {
+        "src": "media/cards/day-and-night-L5-g1-1-time-0330.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     },
     {
      "kind": "score sheet",
      "title": "A score sheet with 4 rounds",
      "items": [
-      "Round 1: India time, city played, local time, points",
-      "Round 2: India time, city played, local time, points",
-      "Round 3: India time, city played, local time, points",
-      "Round 4: India time, city played, local time, points",
-      "Total points and number of 3-point calls"
+      {
+       "f": "Round 1: India time, city played, local time, points",
+       "img": {
+        "src": "media/cards/day-and-night-L5-g1-2-score-round1.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Round 2: India time, city played, local time, points",
+       "img": {
+        "src": "media/cards/day-and-night-L5-g1-2-score-round2.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Round 3: India time, city played, local time, points",
+       "img": {
+        "src": "media/cards/day-and-night-L5-g1-2-score-round3.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Round 4: India time, city played, local time, points",
+       "img": {
+        "src": "media/cards/day-and-night-L5-g1-2-score-round4.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Total points and number of 3-point calls",
+       "img": {
+        "src": "media/cards/day-and-night-L5-g1-2-score-total.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     }
    ],

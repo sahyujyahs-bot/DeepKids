@@ -1677,31 +1677,127 @@
       "SYMBOL: A flag unfurled at a meeting in Germany in 1907.",
       "MAKER: Bhikaji Cama, a Parsi woman living in exile.",
       "SYMBOL: The Lion Capital, the pillar top the national emblem is drawn from.",
-      "MAKER: Carved about 2,250 years ago for the emperor Ashoka, at Sarnath.",
-      "SYMBOL: The committee that drafted the Constitution.",
+      {
+       "f": "MAKER: Carved about 2,250 years ago for the emperor Ashoka, at Sarnath.",
+       "img": {
+        "src": "media/cards/national-identity-L5-g1-0-pillar.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "SYMBOL: The committee that drafted the Constitution.",
+       "img": {
+        "src": "media/cards/national-identity-L5-g1-0-committee.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
       "MAKER: Chaired by B. R. Ambedkar, born into a Dalit family.",
-      "SYMBOL: The first working draft of the Constitution.",
-      "MAKER: B. N. Rau, a civil servant whose part is seldom told.",
+      {
+       "f": "SYMBOL: The first working draft of the Constitution.",
+       "img": {
+        "src": "media/cards/national-identity-L5-g1-0-first-draft.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "MAKER: B. N. Rau, a civil servant whose part is seldom told.",
+       "img": {
+        "src": "media/cards/national-identity-L5-g1-0-rau-draft.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
       "SYMBOL: The only Dalit woman in the Constituent Assembly.",
       "MAKER: Dakshayani Velayudhan of Kochi.",
-      "SYMBOL: An adivasi voice in the Assembly and a hockey captain who won gold in 1928.",
-      "MAKER: Jaipal Singh Munda.",
-      "SYMBOL: The national anthem 'Jana Gana Mana', first sung in 1911.",
-      "MAKER: Words by Rabindranath Tagore.",
-      "SYMBOL: The national song 'Vande Mataram', printed in a novel in 1882.",
-      "MAKER: Bankim Chandra Chattopadhyay.",
-      "SYMBOL: The national calendar, in use on official papers since 1957.",
-      "MAKER: A committee led by the astrophysicist Meghnad Saha."
+      {
+       "f": "SYMBOL: An adivasi voice in the Assembly and a hockey captain who won gold in 1928.",
+       "img": {
+        "src": "media/cards/national-identity-L5-g1-0-hockey.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "MAKER: Jaipal Singh Munda.",
+       "img": {
+        "src": "media/cards/national-identity-L5-g1-0-hockey.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "SYMBOL: The national anthem 'Jana Gana Mana', first sung in 1911.",
+       "img": {
+        "src": "media/cards/national-identity-L5-g1-0-song-notes.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "MAKER: Words by Rabindranath Tagore.",
+       "img": {
+        "src": "media/cards/national-identity-L5-g1-0-writer-pen.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "SYMBOL: The national song 'Vande Mataram', printed in a novel in 1882.",
+       "img": {
+        "src": "media/cards/national-identity-L5-g1-0-song-book.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "MAKER: Bankim Chandra Chattopadhyay.",
+       "img": {
+        "src": "media/cards/national-identity-L5-g1-0-writer-book.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "SYMBOL: The national calendar, in use on official papers since 1957.",
+       "img": {
+        "src": "media/cards/national-identity-L5-g1-0-calendar.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "MAKER: A committee led by the astrophysicist Meghnad Saha.",
+       "img": {
+        "src": "media/cards/national-identity-L5-g1-0-calendar.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     },
     {
      "kind": "cards",
      "title": "4 question chits",
      "items": [
-      "QUESTION: Who made this, and who was left out of the story?",
-      "QUESTION: What does this show?",
-      "QUESTION: What does this leave out?",
-      "QUESTION: What might people disagree about?"
+      {
+       "f": "QUESTION: Who made this, and who was left out of the story?",
+       "img": {
+        "src": "media/cards/national-identity-L5-g1-1-q-who.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "QUESTION: What does this show?",
+       "img": {
+        "src": "media/cards/national-identity-L5-g1-1-q-show.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "QUESTION: What does this leave out?",
+       "img": {
+        "src": "media/cards/national-identity-L5-g1-1-q-leaves-out.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "QUESTION: What might people disagree about?",
+       "img": {
+        "src": "media/cards/national-identity-L5-g1-1-q-disagree.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     }
    ],

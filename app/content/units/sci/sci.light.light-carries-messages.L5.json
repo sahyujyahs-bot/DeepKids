@@ -1909,90 +1909,522 @@
      "kind": "cards",
      "title": "48 cable cards",
      "items": [
-      "Cable 15 km. The signal falls to a half.",
-      "Cable 15 km. The signal falls to a half.",
-      "Cable 15 km. The signal falls to a half.",
-      "Cable 15 km. The signal falls to a half.",
-      "Cable 15 km. The signal falls to a half.",
-      "Cable 15 km. The signal falls to a half.",
-      "Cable 15 km. The signal falls to a half.",
-      "Cable 15 km. The signal falls to a half.",
-      "Cable 15 km. The signal falls to a half.",
-      "Cable 15 km. The signal falls to a half.",
-      "Cable 15 km. The signal falls to a half.",
-      "Cable 15 km. The signal falls to a half.",
-      "Cable 30 km. The signal falls to a quarter.",
-      "Cable 30 km. The signal falls to a quarter.",
-      "Cable 30 km. The signal falls to a quarter.",
-      "Cable 30 km. The signal falls to a quarter.",
-      "Cable 30 km. The signal falls to a quarter.",
-      "Cable 30 km. The signal falls to a quarter.",
-      "Cable 30 km. The signal falls to a quarter.",
-      "Cable 30 km. The signal falls to a quarter.",
-      "Cable 30 km. The signal falls to a quarter.",
-      "Cable 30 km. The signal falls to a quarter.",
-      "Cable 30 km. The signal falls to a quarter.",
-      "Cable 30 km. The signal falls to a quarter.",
-      "Cable 45 km. The signal falls to an eighth.",
-      "Cable 45 km. The signal falls to an eighth.",
-      "Cable 45 km. The signal falls to an eighth.",
-      "Cable 45 km. The signal falls to an eighth.",
-      "Cable 45 km. The signal falls to an eighth.",
-      "Cable 45 km. The signal falls to an eighth.",
-      "Cable 45 km. The signal falls to an eighth.",
-      "Cable 45 km. The signal falls to an eighth.",
-      "Cable 45 km. The signal falls to an eighth.",
-      "Cable 45 km. The signal falls to an eighth.",
-      "Cable 45 km. The signal falls to an eighth.",
-      "Cable 45 km. The signal falls to an eighth.",
-      "Cable 60 km. The signal falls to a sixteenth.",
-      "Cable 60 km. The signal falls to a sixteenth.",
-      "Cable 60 km. The signal falls to a sixteenth.",
-      "Cable 60 km. The signal falls to a sixteenth.",
-      "Cable 60 km. The signal falls to a sixteenth.",
-      "Cable 60 km. The signal falls to a sixteenth.",
-      "Cable 60 km. The signal falls to a sixteenth.",
-      "Cable 60 km. The signal falls to a sixteenth.",
-      "Cable 60 km. The signal falls to a sixteenth.",
-      "Cable 60 km. The signal falls to a sixteenth.",
-      "Cable 60 km. The signal falls to a sixteenth.",
-      "Cable 60 km. The signal falls to a sixteenth."
+      {
+       "f": "Cable 15 km. The signal falls to a half.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-0-k15.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cable 15 km. The signal falls to a half.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-0-k15.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cable 15 km. The signal falls to a half.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-0-k15.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cable 15 km. The signal falls to a half.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-0-k15.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cable 15 km. The signal falls to a half.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-0-k15.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cable 15 km. The signal falls to a half.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-0-k15.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cable 15 km. The signal falls to a half.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-0-k15.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cable 15 km. The signal falls to a half.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-0-k15.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cable 15 km. The signal falls to a half.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-0-k15.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cable 15 km. The signal falls to a half.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-0-k15.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cable 15 km. The signal falls to a half.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-0-k15.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cable 15 km. The signal falls to a half.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-0-k15.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cable 30 km. The signal falls to a quarter.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-0-k30.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cable 30 km. The signal falls to a quarter.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-0-k30.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cable 30 km. The signal falls to a quarter.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-0-k30.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cable 30 km. The signal falls to a quarter.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-0-k30.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cable 30 km. The signal falls to a quarter.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-0-k30.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cable 30 km. The signal falls to a quarter.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-0-k30.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cable 30 km. The signal falls to a quarter.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-0-k30.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cable 30 km. The signal falls to a quarter.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-0-k30.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cable 30 km. The signal falls to a quarter.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-0-k30.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cable 30 km. The signal falls to a quarter.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-0-k30.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cable 30 km. The signal falls to a quarter.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-0-k30.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cable 30 km. The signal falls to a quarter.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-0-k30.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cable 45 km. The signal falls to an eighth.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-0-k45.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cable 45 km. The signal falls to an eighth.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-0-k45.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cable 45 km. The signal falls to an eighth.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-0-k45.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cable 45 km. The signal falls to an eighth.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-0-k45.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cable 45 km. The signal falls to an eighth.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-0-k45.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cable 45 km. The signal falls to an eighth.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-0-k45.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cable 45 km. The signal falls to an eighth.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-0-k45.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cable 45 km. The signal falls to an eighth.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-0-k45.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cable 45 km. The signal falls to an eighth.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-0-k45.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cable 45 km. The signal falls to an eighth.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-0-k45.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cable 45 km. The signal falls to an eighth.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-0-k45.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cable 45 km. The signal falls to an eighth.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-0-k45.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cable 60 km. The signal falls to a sixteenth.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-0-k60.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cable 60 km. The signal falls to a sixteenth.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-0-k60.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cable 60 km. The signal falls to a sixteenth.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-0-k60.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cable 60 km. The signal falls to a sixteenth.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-0-k60.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cable 60 km. The signal falls to a sixteenth.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-0-k60.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cable 60 km. The signal falls to a sixteenth.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-0-k60.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cable 60 km. The signal falls to a sixteenth.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-0-k60.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cable 60 km. The signal falls to a sixteenth.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-0-k60.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cable 60 km. The signal falls to a sixteenth.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-0-k60.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cable 60 km. The signal falls to a sixteenth.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-0-k60.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cable 60 km. The signal falls to a sixteenth.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-0-k60.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Cable 60 km. The signal falls to a sixteenth.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-0-k60.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     },
     {
      "kind": "cards",
      "title": "18 amplifier cards",
      "items": [
-      "Amplifier. The signal is made strong again.",
-      "Amplifier. The signal is made strong again.",
-      "Amplifier. The signal is made strong again.",
-      "Amplifier. The signal is made strong again.",
-      "Amplifier. The signal is made strong again.",
-      "Amplifier. The signal is made strong again.",
-      "Amplifier. The signal is made strong again.",
-      "Amplifier. The signal is made strong again.",
-      "Amplifier. The signal is made strong again.",
-      "Amplifier. The signal is made strong again.",
-      "Amplifier. The signal is made strong again.",
-      "Amplifier. The signal is made strong again.",
-      "Amplifier. The signal is made strong again.",
-      "Amplifier. The signal is made strong again.",
-      "Amplifier. The signal is made strong again.",
-      "Amplifier. The signal is made strong again.",
-      "Amplifier. The signal is made strong again.",
-      "Amplifier. The signal is made strong again."
+      {
+       "f": "Amplifier. The signal is made strong again.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-1-amp.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Amplifier. The signal is made strong again.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-1-amp.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Amplifier. The signal is made strong again.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-1-amp.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Amplifier. The signal is made strong again.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-1-amp.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Amplifier. The signal is made strong again.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-1-amp.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Amplifier. The signal is made strong again.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-1-amp.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Amplifier. The signal is made strong again.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-1-amp.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Amplifier. The signal is made strong again.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-1-amp.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Amplifier. The signal is made strong again.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-1-amp.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Amplifier. The signal is made strong again.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-1-amp.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Amplifier. The signal is made strong again.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-1-amp.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Amplifier. The signal is made strong again.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-1-amp.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Amplifier. The signal is made strong again.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-1-amp.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Amplifier. The signal is made strong again.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-1-amp.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Amplifier. The signal is made strong again.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-1-amp.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Amplifier. The signal is made strong again.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-1-amp.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Amplifier. The signal is made strong again.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-1-amp.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Amplifier. The signal is made strong again.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-1-amp.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     },
     {
      "kind": "cards",
      "title": "6 anchor cards",
      "items": [
-      "Anchor. A ship drags its anchor. A rival takes off their last cable card.",
-      "Anchor. A ship drags its anchor. A rival takes off their last cable card.",
-      "Anchor. A ship drags its anchor. A rival takes off their last cable card.",
-      "Anchor. A ship drags its anchor. A rival takes off their last cable card.",
-      "Anchor. A ship drags its anchor. A rival takes off their last cable card.",
-      "Anchor. A ship drags its anchor. A rival takes off their last cable card."
+      {
+       "f": "Anchor. A ship drags its anchor. A rival takes off their last cable card.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-2-anchor.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Anchor. A ship drags its anchor. A rival takes off their last cable card.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-2-anchor.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Anchor. A ship drags its anchor. A rival takes off their last cable card.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-2-anchor.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Anchor. A ship drags its anchor. A rival takes off their last cable card.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-2-anchor.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Anchor. A ship drags its anchor. A rival takes off their last cable card.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-2-anchor.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Anchor. A ship drags its anchor. A rival takes off their last cable card.",
+       "img": {
+        "src": "media/cards/L5-light-carries-messages-g1-2-anchor.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     }
    ],

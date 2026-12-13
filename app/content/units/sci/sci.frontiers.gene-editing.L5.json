@@ -1626,38 +1626,158 @@
      "kind": "cards",
      "title": "6 variety cards",
      "items": [
-      "Variety 1: Poovan. If the die shows 1, wilt reaches Poovan.",
-      "Variety 2: Nendran. If the die shows 2, wilt reaches Nendran.",
-      "Variety 3: Rasthali. If the die shows 3, wilt reaches Rasthali.",
-      "Variety 4: Karpooravalli. If the die shows 4, wilt reaches Karpooravalli.",
-      "Variety 5: Grand Naine. If the die shows 5, wilt reaches Grand Naine.",
-      "Variety 6: Monthan. If the die shows 6, wilt reaches Monthan."
+      {
+       "f": "Variety 1: Poovan. If the die shows 1, wilt reaches Poovan.",
+       "img": {
+        "src": "media/cards/L5-gene-editing-g1-0-v1.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Variety 2: Nendran. If the die shows 2, wilt reaches Nendran.",
+       "img": {
+        "src": "media/cards/L5-gene-editing-g1-0-v2.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Variety 3: Rasthali. If the die shows 3, wilt reaches Rasthali.",
+       "img": {
+        "src": "media/cards/L5-gene-editing-g1-0-v3.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Variety 4: Karpooravalli. If the die shows 4, wilt reaches Karpooravalli.",
+       "img": {
+        "src": "media/cards/L5-gene-editing-g1-0-v4.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Variety 5: Grand Naine. If the die shows 5, wilt reaches Grand Naine.",
+       "img": {
+        "src": "media/cards/L5-gene-editing-g1-0-v5.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Variety 6: Monthan. If the die shows 6, wilt reaches Monthan.",
+       "img": {
+        "src": "media/cards/L5-gene-editing-g1-0-v6.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     },
     {
      "kind": "cards",
      "title": "8 field cards, 2 for each of 4 players",
      "items": [
-      "Player 1, field card ONE KIND: all 12 squares are your own variety. Harvest 12 baskets. If the die shows the number of your variety, wilt takes the whole field and you harvest 0.",
-      "Player 1, field card SIX KINDS: 2 squares each of six varieties. Wilt always takes one variety, which is 2 squares, so you harvest 10 baskets.",
-      "Player 2, field card ONE KIND: all 12 squares are your own variety. Harvest 12 baskets. If the die shows the number of your variety, wilt takes the whole field and you harvest 0.",
-      "Player 2, field card SIX KINDS: 2 squares each of six varieties. Wilt always takes one variety, which is 2 squares, so you harvest 10 baskets.",
-      "Player 3, field card ONE KIND: all 12 squares are your own variety. Harvest 12 baskets. If the die shows the number of your variety, wilt takes the whole field and you harvest 0.",
-      "Player 3, field card SIX KINDS: 2 squares each of six varieties. Wilt always takes one variety, which is 2 squares, so you harvest 10 baskets.",
-      "Player 4, field card ONE KIND: all 12 squares are your own variety. Harvest 12 baskets. If the die shows the number of your variety, wilt takes the whole field and you harvest 0.",
-      "Player 4, field card SIX KINDS: 2 squares each of six varieties. Wilt always takes one variety, which is 2 squares, so you harvest 10 baskets."
+      {
+       "f": "Player 1, field card ONE KIND: all 12 squares are your own variety. Harvest 12 baskets. If the die shows the number of your variety, wilt takes the whole field and you harvest 0.",
+       "img": {
+        "src": "media/cards/L5-gene-editing-g1-1-f1one.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Player 1, field card SIX KINDS: 2 squares each of six varieties. Wilt always takes one variety, which is 2 squares, so you harvest 10 baskets.",
+       "img": {
+        "src": "media/cards/L5-gene-editing-g1-1-f1six.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Player 2, field card ONE KIND: all 12 squares are your own variety. Harvest 12 baskets. If the die shows the number of your variety, wilt takes the whole field and you harvest 0.",
+       "img": {
+        "src": "media/cards/L5-gene-editing-g1-1-f2one.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Player 2, field card SIX KINDS: 2 squares each of six varieties. Wilt always takes one variety, which is 2 squares, so you harvest 10 baskets.",
+       "img": {
+        "src": "media/cards/L5-gene-editing-g1-1-f2six.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Player 3, field card ONE KIND: all 12 squares are your own variety. Harvest 12 baskets. If the die shows the number of your variety, wilt takes the whole field and you harvest 0.",
+       "img": {
+        "src": "media/cards/L5-gene-editing-g1-1-f3one.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Player 3, field card SIX KINDS: 2 squares each of six varieties. Wilt always takes one variety, which is 2 squares, so you harvest 10 baskets.",
+       "img": {
+        "src": "media/cards/L5-gene-editing-g1-1-f3six.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Player 4, field card ONE KIND: all 12 squares are your own variety. Harvest 12 baskets. If the die shows the number of your variety, wilt takes the whole field and you harvest 0.",
+       "img": {
+        "src": "media/cards/L5-gene-editing-g1-1-f4one.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Player 4, field card SIX KINDS: 2 squares each of six varieties. Wilt always takes one variety, which is 2 squares, so you harvest 10 baskets.",
+       "img": {
+        "src": "media/cards/L5-gene-editing-g1-1-f4six.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     },
     {
      "kind": "sheet",
      "title": "6 season rows for the score sheet",
      "items": [
-      "Season score sheet, row for season 1: choice, die, baskets",
-      "Season score sheet, row for season 2: choice, die, baskets",
-      "Season score sheet, row for season 3: choice, die, baskets",
-      "Season score sheet, row for season 4: choice, die, baskets",
-      "Season score sheet, row for season 5: choice, die, baskets",
-      "Season score sheet, row for season 6: choice, die, baskets"
+      {
+       "f": "Season score sheet, row for season 1: choice, die, baskets",
+       "img": {
+        "src": "media/cards/L5-gene-editing-g1-2-row1.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Season score sheet, row for season 2: choice, die, baskets",
+       "img": {
+        "src": "media/cards/L5-gene-editing-g1-2-row2.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Season score sheet, row for season 3: choice, die, baskets",
+       "img": {
+        "src": "media/cards/L5-gene-editing-g1-2-row3.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Season score sheet, row for season 4: choice, die, baskets",
+       "img": {
+        "src": "media/cards/L5-gene-editing-g1-2-row4.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Season score sheet, row for season 5: choice, die, baskets",
+       "img": {
+        "src": "media/cards/L5-gene-editing-g1-2-row5.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Season score sheet, row for season 6: choice, die, baskets",
+       "img": {
+        "src": "media/cards/L5-gene-editing-g1-2-row6.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     }
    ],

@@ -1309,51 +1309,99 @@
      "items": [
       {
        "f": "This lake has the most fish in the district, so we should build the fish market beside the lake.",
-       "b": "The hidden step could be: fish should be sold near where they are caught. Or: markets should be easy to reach."
+       "b": "The hidden step could be: fish should be sold near where they are caught. Or: markets should be easy to reach.",
+       "img": {
+        "src": "media/cards/L5-science-and-right-wrong-g1-0-lake.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cloning is possible, so we should clone a champion buffalo.",
-       "b": "The hidden step could be: whatever can be done is worth doing. Or: the best animal's genes are worth copying."
+       "b": "The hidden step could be: whatever can be done is worth doing. Or: the best animal's genes are worth copying.",
+       "img": {
+        "src": "media/cards/L5-science-and-right-wrong-g1-0-clone.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The new medicine cured nine of ten children in the trial, so every child should get it.",
-       "b": "The hidden step could be: curing is good. Or: a one in ten chance of no cure is acceptable."
+       "b": "The hidden step could be: curing is good. Or: a one in ten chance of no cure is acceptable.",
+       "img": {
+        "src": "media/cards/L5-science-and-right-wrong-g1-0-medicine.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The factory will give 500 jobs, so it should be built beside the river.",
-       "b": "The hidden step could be: jobs matter more than a clean river. Or: the river can be protected some other way."
+       "b": "The hidden step could be: jobs matter more than a clean river. Or: the river can be protected some other way.",
+       "img": {
+        "src": "media/cards/L5-science-and-right-wrong-g1-0-factory.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Elephants raid crops in our village, so they should be moved to a forest far away.",
-       "b": "The hidden step could be: crops count for more than the elephant's home. Or: moving is kinder than harm."
+       "b": "The hidden step could be: crops count for more than the elephant's home. Or: moving is kinder than harm.",
+       "img": {
+        "src": "media/cards/L5-science-and-right-wrong-g1-0-elephant.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rats feel pain, so we should stop all tests on rats.",
-       "b": "The hidden step could be: causing pain is wrong whatever the gain. Or: avoiding pain is more important than medical need."
+       "b": "The hidden step could be: causing pain is wrong whatever the gain. Or: avoiding pain is more important than medical need.",
+       "img": {
+        "src": "media/cards/L5-science-and-right-wrong-g1-0-rat.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A gene drive could remove a mosquito species, so we should release it at once.",
-       "b": "The hidden step could be: ending malaria outweighs the loss of a species. Or: the risk to nature is worth taking."
+       "b": "The hidden step could be: ending malaria outweighs the loss of a species. Or: the risk to nature is worth taking.",
+       "img": {
+        "src": "media/cards/L5-science-and-right-wrong-g1-0-mosquito.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Most people in the district voted for the dam, so building it is right.",
-       "b": "The hidden step could be: the majority should decide. Or: those who lose their homes matter less."
+       "b": "The hidden step could be: the majority should decide. Or: those who lose their homes matter less.",
+       "img": {
+        "src": "media/cards/L5-science-and-right-wrong-g1-0-vote.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "These cells grow well in a dish, so we may keep using them without asking the donor.",
-       "b": "The hidden step could be: usefulness outweighs the donor's say. Or: a donor has no claim on cells once they are taken."
+       "b": "The hidden step could be: usefulness outweighs the donor's say. Or: a donor has no claim on cells once they are taken.",
+       "img": {
+        "src": "media/cards/L5-science-and-right-wrong-g1-0-cells.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The test works only if volunteers do not know its true aim, so we need not tell them afterwards.",
-       "b": "The hidden step could be: the result matters more than the volunteers' right to know. Or: telling later is unnecessary."
+       "b": "The hidden step could be: the result matters more than the volunteers' right to know. Or: telling later is unnecessary.",
+       "img": {
+        "src": "media/cards/L5-science-and-right-wrong-g1-0-deceit.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Golden rice has vitamin A, so everyone should eat it.",
-       "b": "The hidden step could be: the need for vitamin A outweighs other worries. Or: genetically modified food is safe enough for all."
+       "b": "The hidden step could be: the need for vitamin A outweighs other worries. Or: genetically modified food is safe enough for all.",
+       "img": {
+        "src": "media/cards/L5-science-and-right-wrong-g1-0-rice.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A new road is shorter than the old road, so we should build it through the forest.",
-       "b": "The hidden step could be: saving travel time matters more than the forest. Or: the forest can spare a strip."
+       "b": "The hidden step could be: saving travel time matters more than the forest. Or: the forest can spare a strip.",
+       "img": {
+        "src": "media/cards/L5-science-and-right-wrong-g1-0-road.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1361,8 +1409,20 @@
      "kind": "score sheet",
      "title": "Score sheet, to copy by hand: a line for each player and 12 boxes for the rounds",
      "items": [
-      "Player name and a mark for each point.",
-      "A last line for the total."
+      {
+       "f": "Player name and a mark for each point.",
+       "img": {
+        "src": "media/cards/L5-science-and-right-wrong-g1-1-player.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A last line for the total.",
+       "img": {
+        "src": "media/cards/L5-science-and-right-wrong-g1-1-total.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     }
    ],

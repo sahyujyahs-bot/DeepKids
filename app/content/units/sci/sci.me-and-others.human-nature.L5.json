@@ -1260,67 +1260,131 @@
      "items": [
       {
        "f": "A shopkeeper puts a tag of ₹2,000 on a bag, then says '₹800 today!' The buyer thinks it is a bargain.",
-       "b": "Anchoring. The crossed-out first number pulls the buyer's sense of the price."
+       "b": "Anchoring. The crossed-out first number pulls the buyer's sense of the price.",
+       "img": {
+        "src": "media/cards/L5-human-nature-g1-0-anchor-tag.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A teacher asks half a class if Marina Beach is longer than 1 kilometre. She asks the other half if it is longer than 40. The second half guesses far longer.",
-       "b": "Anchoring. The number in the question pulled the guesses, though it was no clue."
+       "b": "Anchoring. The number in the question pulled the guesses, though it was no clue.",
+       "img": {
+        "src": "media/cards/L5-human-nature-g1-0-marina.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "At a school fair auction, the first bid for a painting is ₹5,000. Later bids all stay close to that number.",
-       "b": "Anchoring. The first bid set the starting point for all the others."
+       "b": "Anchoring. The first bid set the starting point for all the others.",
+       "img": {
+        "src": "media/cards/L5-human-nature-g1-0-auction.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A guide asks visitors, 'Many say this fort is a thousand years old. What do you think?' Nearly everyone guesses near a thousand.",
-       "b": "Anchoring. The guide's number became the starting point."
+       "b": "Anchoring. The guide's number became the starting point.",
+       "img": {
+        "src": "media/cards/L5-human-nature-g1-0-fort.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "After three news stories about break-ins this week, a man says break-ins are rising. He has not looked at any count.",
-       "b": "Easy to recall. Recent stories came to mind quickly, so the thing felt common."
+       "b": "Easy to recall. Recent stories came to mind quickly, so the thing felt common.",
+       "img": {
+        "src": "media/cards/L5-human-nature-g1-0-breakins.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The lift in a building broke on one night everyone remembers. Now people say it is always broken. It ran well on most of 300 days.",
-       "b": "Easy to recall. One memorable night outweighed many ordinary days."
+       "b": "Easy to recall. One memorable night outweighed many ordinary days.",
+       "img": {
+        "src": "media/cards/L5-human-nature-g1-0-lift.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "After a film about huge storms, a girl says cyclones come to her town every month. She has not counted any.",
-       "b": "Easy to recall. A vivid film made storms feel common."
+       "b": "Easy to recall. A vivid film made storms feel common.",
+       "img": {
+        "src": "media/cards/L5-human-nature-g1-0-cyclone.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A boy remembers three scooters that jumped a red light on his road. He says nobody obeys the signal.",
-       "b": "Easy to recall. Three striking cases felt like all cases."
+       "b": "Easy to recall. Three striking cases felt like all cases.",
+       "img": {
+        "src": "media/cards/L5-human-nature-g1-0-scooter.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Ravi says advertisements pull other people into buying things, but not him.",
-       "b": "Blind spot. He sees the pull in others more easily than in himself."
+       "b": "Blind spot. He sees the pull in others more easily than in himself.",
+       "img": {
+        "src": "media/cards/L5-human-nature-g1-0-ravi-ad.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A teacher says all her pupils get fooled by price tags. 'Not me,' she says. 'I always judge fairly.'",
-       "b": "Blind spot. The teacher finds the trap in others and not in herself."
+       "b": "Blind spot. The teacher finds the trap in others and not in herself.",
+       "img": {
+        "src": "media/cards/L5-human-nature-g1-0-teacher-price.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Everyone in a quiz club says that others are swayed by their friends' votes, but their own votes are fair.",
-       "b": "Blind spot. Each member exempts herself or himself."
+       "b": "Blind spot. Each member exempts herself or himself.",
+       "img": {
+        "src": "media/cards/L5-human-nature-g1-0-quiz.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A shopper says, 'Adverts fool most people, but I only buy what I need.' Her cupboard holds three things she has never used.",
-       "b": "Blind spot. Her claim about herself and the evidence do not match."
+       "b": "Blind spot. Her claim about herself and the evidence do not match.",
+       "img": {
+        "src": "media/cards/L5-human-nature-g1-0-shopper.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Before choosing a phone, Meena writes down what she needs, looks at three prices and asks two friends how theirs works.",
-       "b": "Sound thinking. She compares and asks before deciding."
+       "b": "Sound thinking. She compares and asks before deciding.",
+       "img": {
+        "src": "media/cards/L5-human-nature-g1-0-meena.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Faisal guesses the length of a rope, measures it with a tape, and writes how far off his guess was.",
-       "b": "Sound thinking. He checks a guess against a measure."
+       "b": "Sound thinking. He checks a guess against a measure.",
+       "img": {
+        "src": "media/cards/L5-human-nature-g1-0-faisal.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A doctor checks a test result twice, with two different laboratories, before telling a family.",
-       "b": "Sound thinking. A second check guards against a slip."
+       "b": "Sound thinking. A second check guards against a slip.",
+       "img": {
+        "src": "media/cards/L5-human-nature-g1-0-doctor.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Kavya asks six people to guess a river's length, writes each guess without discussion, and uses the middle one.",
-       "b": "Sound thinking. Independent guesses and the middle value reduce one person's pull."
+       "b": "Sound thinking. Independent guesses and the middle value reduce one person's pull.",
+       "img": {
+        "src": "media/cards/L5-human-nature-g1-0-kavya.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1328,30 +1392,138 @@
      "kind": "cards",
      "title": "16 answer cards: 4 sets of 4, one set for each player",
      "items": [
-      "Anchoring",
-      "Easy to recall",
-      "Blind spot",
-      "Sound thinking",
-      "Anchoring",
-      "Easy to recall",
-      "Blind spot",
-      "Sound thinking",
-      "Anchoring",
-      "Easy to recall",
-      "Blind spot",
-      "Sound thinking",
-      "Anchoring",
-      "Easy to recall",
-      "Blind spot",
-      "Sound thinking"
+      {
+       "f": "Anchoring",
+       "img": {
+        "src": "media/cards/L5-human-nature-g1-1-ans-anchor.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Easy to recall",
+       "img": {
+        "src": "media/cards/L5-human-nature-g1-1-ans-recall.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Blind spot",
+       "img": {
+        "src": "media/cards/L5-human-nature-g1-1-ans-blind.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Sound thinking",
+       "img": {
+        "src": "media/cards/L5-human-nature-g1-1-ans-sound.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Anchoring",
+       "img": {
+        "src": "media/cards/L5-human-nature-g1-1-ans-anchor.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Easy to recall",
+       "img": {
+        "src": "media/cards/L5-human-nature-g1-1-ans-recall.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Blind spot",
+       "img": {
+        "src": "media/cards/L5-human-nature-g1-1-ans-blind.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Sound thinking",
+       "img": {
+        "src": "media/cards/L5-human-nature-g1-1-ans-sound.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Anchoring",
+       "img": {
+        "src": "media/cards/L5-human-nature-g1-1-ans-anchor.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Easy to recall",
+       "img": {
+        "src": "media/cards/L5-human-nature-g1-1-ans-recall.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Blind spot",
+       "img": {
+        "src": "media/cards/L5-human-nature-g1-1-ans-blind.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Sound thinking",
+       "img": {
+        "src": "media/cards/L5-human-nature-g1-1-ans-sound.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Anchoring",
+       "img": {
+        "src": "media/cards/L5-human-nature-g1-1-ans-anchor.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Easy to recall",
+       "img": {
+        "src": "media/cards/L5-human-nature-g1-1-ans-recall.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Blind spot",
+       "img": {
+        "src": "media/cards/L5-human-nature-g1-1-ans-blind.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Sound thinking",
+       "img": {
+        "src": "media/cards/L5-human-nature-g1-1-ans-sound.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     },
     {
      "kind": "score sheet",
      "title": "Score sheet, to copy by hand: a line for each player and 12 boxes for the rounds",
      "items": [
-      "Player name and a mark for each point.",
-      "A last line for the total."
+      {
+       "f": "Player name and a mark for each point.",
+       "img": {
+        "src": "media/cards/L5-human-nature-g1-2-score.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A last line for the total.",
+       "img": {
+        "src": "media/cards/L5-human-nature-g1-2-score-total.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     }
    ],

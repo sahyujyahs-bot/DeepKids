@@ -1738,67 +1738,131 @@
      "items": [
       {
        "f": "When you get too hot, you sweat, and the sweat cools you back down.",
-       "b": "Balancing. A rise in temperature sets off a push back down."
+       "b": "Balancing. A rise in temperature sets off a push back down.",
+       "img": {
+        "src": "media/cards/L5-life-as-a-system-g1-0-s0.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "One ripe banana gives off a gas that makes nearby bananas ripen and give off more gas.",
-       "b": "Reinforcing. Each ripe banana makes more ripening, until all the bananas are ripe."
+       "b": "Reinforcing. Each ripe banana makes more ripening, until all the bananas are ripe.",
+       "img": {
+        "src": "media/cards/L5-life-as-a-system-g1-0-s1.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sugar in the blood rises after rice. The pancreas releases insulin. The sugar falls.",
-       "b": "Balancing. The rise is pushed back towards a level."
+       "b": "Balancing. The rise is pushed back towards a level.",
+       "img": {
+        "src": "media/cards/L5-life-as-a-system-g1-0-s2.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A water tank has a float that shuts the tap as the water rises.",
-       "b": "Balancing. A rising level closes the tap that fills it."
+       "b": "Balancing. A rising level closes the tap that fills it.",
+       "img": {
+        "src": "media/cards/L5-life-as-a-system-g1-0-s3.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cut starts to clot. The first clotting proteins switch on many more.",
-       "b": "Reinforcing. The change drives on to a full clot."
+       "b": "Reinforcing. The change drives on to a full clot.",
+       "img": {
+        "src": "media/cards/L5-life-as-a-system-g1-0-s4.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You drop a cup. It falls and breaks.",
-       "b": "Neither. A chain of events with no loop, because nothing comes back to change the first step."
+       "b": "Neither. A chain of events with no loop, because nothing comes back to change the first step.",
+       "img": {
+        "src": "media/cards/L5-life-as-a-system-g1-0-s5.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A button is steered by news that is one round old, and it swings.",
-       "b": "Balancing, with a delay. The delay turns steadiness into a swing."
+       "b": "Balancing, with a delay. The delay turns steadiness into a swing.",
+       "img": {
+        "src": "media/cards/L5-life-as-a-system-g1-0-s6.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A grove rule says no tree is cut. The trees stand, and soil and springs keep water. Villagers who use the springs go on keeping the rule.",
-       "b": "Reinforcing. The rule keeps the grove, the grove keeps the water and the water keeps the rule."
+       "b": "Reinforcing. The rule keeps the grove, the grove keeps the water and the water keeps the rule.",
+       "img": {
+        "src": "media/cards/L5-life-as-a-system-g1-0-s7.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A body clock protein builds up over hours, shuts off its own gene, then breaks down and the gene switches on again.",
-       "b": "Balancing, with a delay. It swings with a period of about a day."
+       "b": "Balancing, with a delay. It swings with a period of about a day.",
+       "img": {
+        "src": "media/cards/L5-life-as-a-system-g1-0-s8.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A rumour: the more people hear it, the more people tell it.",
-       "b": "Reinforcing. It grows until people stop caring or the news is old."
+       "b": "Reinforcing. It grows until people stop caring or the news is old.",
+       "img": {
+        "src": "media/cards/L5-life-as-a-system-g1-0-s9.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You lean on one leg. Sensors report the lean. Muscles pull you back. Sensors report again.",
-       "b": "Balancing. Each lean is pushed back towards upright."
+       "b": "Balancing. Each lean is pushed back towards upright.",
+       "img": {
+        "src": "media/cards/L5-life-as-a-system-g1-0-s10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A seed falls from a tree. A bird eats the seed and flies away.",
-       "b": "Neither. A chain of events, with nothing coming back."
+       "b": "Neither. A chain of events, with nothing coming back.",
+       "img": {
+        "src": "media/cards/L5-life-as-a-system-g1-0-s11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A student studies and gets good marks, which makes her feel pleased, so she studies more.",
-       "b": "Argue. It reinforces while the pleasure lasts, but tiredness and a full timetable balance it. Both answers can be defended."
+       "b": "Argue. It reinforces while the pleasure lasts, but tiredness and a full timetable balance it. Both answers can be defended.",
+       "img": {
+        "src": "media/cards/L5-life-as-a-system-g1-0-s12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "In a fever the body's set level is raised, and the body holds itself at about 39 degrees.",
-       "b": "Argue. It balances around a new level, so it is balancing, and the level itself was changed ahead of need, which is allostasis. Both answers can be defended."
+       "b": "Argue. It balances around a new level, so it is balancing, and the level itself was changed ahead of need, which is allostasis. Both answers can be defended.",
+       "img": {
+        "src": "media/cards/L5-life-as-a-system-g1-0-s13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "One person starts to clap. People nearby join in, and the louder clapping makes more people join.",
-       "b": "Argue. It reinforces at first, and boredom or tiredness balances it later. Both answers can be defended."
+       "b": "Argue. It reinforces at first, and boredom or tiredness balances it later. Both answers can be defended.",
+       "img": {
+        "src": "media/cards/L5-life-as-a-system-g1-0-s14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A heart cell's gates change the voltage and the voltage changes the gates, and the cell beats.",
-       "b": "Argue. The beat comes from a loop that both pushes and pulls back. It can be sorted as balancing with a delay, or called its own kind of loop."
+       "b": "Argue. The beat comes from a loop that both pushes and pulls back. It can be sorted as balancing with a delay, or called its own kind of loop.",
+       "img": {
+        "src": "media/cards/L5-life-as-a-system-g1-0-s15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }
