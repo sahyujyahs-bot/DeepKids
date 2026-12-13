@@ -1,4 +1,40 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.food.food-safety.L4/expl.0.webp",
+  "drawn": true
+ },
+ "expl.11": {
+  "src": "media/img/sci.food.food-safety.L4/expl.11.webp",
+  "drawn": true
+ },
+ "expl.2": {
+  "src": "media/img/sci.food.food-safety.L4/expl.2.webp",
+  "drawn": true
+ },
+ "expl.3": {
+  "src": "media/img/sci.food.food-safety.L4/expl.3.webp",
+  "drawn": true
+ },
+ "expl.5": {
+  "src": "media/img/sci.food.food-safety.L4/expl.5.webp",
+  "drawn": true
+ },
+ "expl.6": {
+  "src": "media/img/sci.food.food-safety.L4/expl.6.webp",
+  "drawn": true
+ },
+ "expl.7": {
+  "src": "media/img/sci.food.food-safety.L4/expl.7.webp",
+  "drawn": true
+ },
+ "expl.9": {
+  "src": "media/img/sci.food.food-safety.L4/expl.9.webp",
+  "drawn": true
+ },
+ "intro": {
+  "src": "media/img/sci.food.food-safety.L4/intro.webp",
+  "drawn": true
+ },
  "setup.a1.0": {
   "src": "media/img/sci.food.food-safety.L4/setup.a1.0.webp",
   "drawn": true
@@ -178,5 +214,57 @@
  "summary": {
   "src": "media/img/sci.food.food-safety.L4/summary.webp",
   "credit": "Lars Klintwall Malmqvist (Larsklintwallmalmqvist) · Public domain · Wikimedia Commons"
+ },
+ "term.0": {
+  "src": "media/img/sci.food.food-safety.L4/term.0.webp",
+  "drawn": true
+ },
+ "term.1": {
+  "src": "media/img/sci.food.food-safety.L4/term.1.webp",
+  "drawn": true
+ },
+ "term.10": {
+  "src": "media/img/sci.food.food-safety.L4/term.10.webp",
+  "drawn": true
+ },
+ "term.11": {
+  "src": "media/img/sci.food.food-safety.L4/term.11.webp",
+  "drawn": true
+ },
+ "term.12": {
+  "src": "media/img/sci.food.food-safety.L4/term.12.webp",
+  "drawn": true
+ },
+ "term.13": {
+  "src": "media/img/sci.food.food-safety.L4/term.13.webp",
+  "drawn": true
+ },
+ "term.14": {
+  "src": "media/img/sci.food.food-safety.L4/term.14.webp",
+  "drawn": true
+ },
+ "term.15": {
+  "src": "media/img/sci.food.food-safety.L4/term.15.webp",
+  "drawn": true
+ },
+ "term.17": {
+  "src": "media/img/sci.food.food-safety.L4/term.17.webp",
+  "drawn": true
+ },
+ "term.2": {
+  "src": "media/img/sci.food.food-safety.L4/term.2.webp",
+  "drawn": true
+ },
+ "term.7": {
+  "src": "media/img/sci.food.food-safety.L4/term.7.webp",
+  "drawn": true
+ },
+ "term.8": {
+  "src": "media/img/sci.food.food-safety.L4/term.8.webp",
+  "drawn": true
+ },
+ "term.9": {
+  "src": "media/img/sci.food.food-safety.L4/term.9.webp",
+  "drawn": true
  }
 }
