@@ -1,4 +1,28 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.forces.everyday-forces.L4/expl.0.webp",
+  "drawn": true
+ },
+ "expl.1": {
+  "src": "media/img/sci.forces.everyday-forces.L4/expl.1.webp",
+  "drawn": true
+ },
+ "expl.10": {
+  "src": "media/img/sci.forces.everyday-forces.L4/expl.10.webp",
+  "drawn": true
+ },
+ "expl.11": {
+  "src": "media/img/sci.forces.everyday-forces.L4/expl.11.webp",
+  "drawn": true
+ },
+ "expl.13": {
+  "src": "media/img/sci.forces.everyday-forces.L4/expl.13.webp",
+  "drawn": true
+ },
+ "expl.14": {
+  "src": "media/img/sci.forces.everyday-forces.L4/expl.14.webp",
+  "drawn": true
+ },
  "expl.17": {
   "src": "media/img/sci.forces.everyday-forces.L4/expl.17.webp",
   "drawn": true
@@ -15,8 +39,16 @@
   "src": "media/img/sci.forces.everyday-forces.L4/expl.3.webp",
   "drawn": true
  },
+ "expl.6": {
+  "src": "media/img/sci.forces.everyday-forces.L4/expl.6.webp",
+  "drawn": true
+ },
  "expl.9": {
   "src": "media/img/sci.forces.everyday-forces.L4/expl.9.webp",
+  "drawn": true
+ },
+ "summary": {
+  "src": "media/img/sci.forces.everyday-forces.L4/summary.webp",
   "drawn": true
  },
  "term.10": {
@@ -25,6 +57,18 @@
  },
  "term.12": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.12.webp",
+  "drawn": true
+ },
+ "term.13": {
+  "src": "media/img/sci.forces.everyday-forces.L4/term.13.webp",
+  "drawn": true
+ },
+ "term.17": {
+  "src": "media/img/sci.forces.everyday-forces.L4/term.17.webp",
+  "drawn": true
+ },
+ "term.18": {
+  "src": "media/img/sci.forces.everyday-forces.L4/term.18.webp",
   "drawn": true
  },
  "term.19": {
@@ -83,6 +127,10 @@
   "src": "media/img/sci.forces.everyday-forces.L4/term.31.webp",
   "drawn": true
  },
+ "term.32": {
+  "src": "media/img/sci.forces.everyday-forces.L4/term.32.webp",
+  "drawn": true
+ },
  "term.33": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.33.webp",
   "drawn": true
@@ -95,8 +143,24 @@
   "src": "media/img/sci.forces.everyday-forces.L4/term.35.webp",
   "drawn": true
  },
+ "term.36": {
+  "src": "media/img/sci.forces.everyday-forces.L4/term.36.webp",
+  "drawn": true
+ },
+ "term.38": {
+  "src": "media/img/sci.forces.everyday-forces.L4/term.38.webp",
+  "drawn": true
+ },
+ "term.39": {
+  "src": "media/img/sci.forces.everyday-forces.L4/term.39.webp",
+  "drawn": true
+ },
  "term.4": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.4.webp",
+  "drawn": true
+ },
+ "term.41": {
+  "src": "media/img/sci.forces.everyday-forces.L4/term.41.webp",
   "drawn": true
  },
  "term.42": {
@@ -118,6 +182,14 @@
  "term.47": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.47.webp",
   "credit": "OpenStax, University Physics Volume 2 (2016), CC BY 4.0, Figure 12.27"
+ },
+ "term.48": {
+  "src": "media/img/sci.forces.everyday-forces.L4/term.48.webp",
+  "drawn": true
+ },
+ "term.49": {
+  "src": "media/img/sci.forces.everyday-forces.L4/term.49.webp",
+  "drawn": true
  },
  "term.5": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.5.webp",
@@ -141,10 +213,6 @@
  },
  "term.9": {
   "src": "media/img/sci.forces.everyday-forces.L4/term.9.webp",
-  "drawn": true
- },
- "summary": {
-  "src": "media/img/sci.forces.everyday-forces.L4/summary.webp",
   "drawn": true
  }
 }
