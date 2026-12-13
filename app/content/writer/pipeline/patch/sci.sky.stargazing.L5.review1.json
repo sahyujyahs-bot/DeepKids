@@ -1,0 +1,295 @@
+{
+ "unit": "sci.sky.stargazing.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "quiz.0",
+   "value": {
+    "t": "mcq",
+    "p": "Why does a dim red torch spoil your dark-adapted sight less than a white torch?",
+    "opts": [
+     "Red light is the faintest colour",
+     "Red light closes the pupil",
+     "Rods hardly respond to deep red light"
+    ],
+    "a": 2,
+    "why": "Rods are the cells that work in the dark, and they hardly respond to deep red, so they stay ready.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.1",
+   "value": {
+    "t": "mcq",
+    "p": "You want to see as many stars of Krittika as you can from a terrace. Which plan is best?",
+    "opts": [
+     "Wait in the dark for 20 minutes, then look just to one side of the group",
+     "Stare straight at it under a bright street lamp",
+     "Check it every minute with your phone torch"
+    ],
+    "a": 0,
+    "why": "Rods need time in the dark, and they lie round the centre of sight. A lamp or a torch undoes the dark sight in seconds.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.2",
+   "value": {
+    "t": "mcq",
+    "p": "A very bright light sits high above the Moon's path. What is the best guess?",
+    "opts": [
+     "Venus, because Venus is bright",
+     "A star, because planets keep to the band",
+     "A planet that has left the band"
+    ],
+    "a": 1,
+    "why": "Planets stay close to the Moon's path, so a bright light far from it is a star.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.3",
+   "value": {
+    "t": "mcq",
+    "p": "The Moon is low in the south and a bright steady light shines a little beyond it. Where is a second planet most likely to be?",
+    "opts": [
+     "Along the same curved line, farther on, on either side",
+     "Anywhere in the sky, because planets wander",
+     "Next to the Pole Star"
+    ],
+    "a": 0,
+    "why": "All the planets keep to the band close to the Moon's path, so a second planet lies along the same line.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.4",
+   "value": {
+    "t": "mcq",
+    "p": "Mars was at its brightest this month. When will it next be at its brightest?",
+    "opts": [
+     "Next month, when the Moon is full",
+     "In the same month next year",
+     "In about two years, when the Earth catches up with it again"
+    ],
+    "a": 2,
+    "why": "The Earth gains on Mars slowly, and comes level with it about every 26 months.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.5",
+   "value": {
+    "t": "mcq",
+    "p": "Why is Mercury much harder to see than Venus?",
+    "opts": [
+     "It is as far from the Sun as Venus is",
+     "It never gets far from the Sun in our sky, so it is only seen low in dusk or dawn light",
+     "It is not one of the planets"
+    ],
+    "a": 1,
+    "why": "Mercury's path is small, so it stays within about 28 degrees of the Sun and is lost in the glow of dusk or dawn.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.6",
+   "value": {
+    "t": "mcq",
+    "p": "The Leonid shower is named after Leo. Why?",
+    "opts": [
+     "Its grains come from the stars of Leo",
+     "It falls only in the month of Leo",
+     "Its trails seem to spread from a point in the constellation Leo"
+    ],
+    "a": 2,
+    "why": "The name comes from the radiant, the point where the trails seem to start. The grains are from a comet's dust and not from any star.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.7",
+   "value": {
+    "t": "mcq",
+    "p": "A grain no bigger than sand hits the air at 40 kilometres each second. What makes the streak of light?",
+    "opts": [
+     "The squeezed, hot air and the grain boiling away",
+     "Sunlight shining from the grain",
+     "A star breaking up"
+    ],
+    "a": 0,
+    "why": "At that speed the grain squeezes and heats the air in front of it, and both glow for about a second.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.8",
+   "value": {
+    "t": "mcq",
+    "p": "A pinhole card is held 2 metres above the ground and the Sun's picture is 18 millimetres wide. About how wide will it be at 3 metres?",
+    "opts": [
+     "12 millimetres",
+     "27 millimetres",
+     "36 millimetres"
+    ],
+    "a": 1,
+    "why": "The picture is about the height divided by 108. At 3 metres that is about 28 millimetres, one and a half times the first width.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.9",
+   "value": {
+    "t": "mcq",
+    "p": "A lunar eclipse can be watched with bare eyes, but a solar eclipse cannot. Why?",
+    "opts": [
+     "A lunar eclipse is farther away",
+     "A lunar eclipse comes only in winter",
+     "In a lunar eclipse the Moon shines only with dim reflected light, and an uncovered part of the Sun is as harmful as ever"
+    ],
+    "a": 2,
+    "why": "Looking at the Moon is like looking at a dim lamp. The Sun's uncovered part still harms the retina, however thin it is.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.10",
+   "value": {
+    "t": "mcq",
+    "p": "In 1848 Edgar Allan Poe guessed that the light of the farthest stars might not have reached us yet. What does this show?",
+    "opts": [
+     "Poe was a trained astronomer",
+     "A good guess can come first, and measurements of the universe's age came much later",
+     "Guesses can never help science"
+    ],
+    "a": 1,
+    "why": "Poe had no evidence. The sums and the age of the universe came in the 1900s, and they supported the guess.",
+    "outcome": 5
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.11",
+   "value": {
+    "t": "mcq",
+    "p": "Sunlight takes about 8 minutes to reach us. If the Sun vanished now, when would we see it go dark?",
+    "opts": [
+     "About 8 minutes later",
+     "At once",
+     "Tomorrow"
+    ],
+    "a": 0,
+    "why": "Light takes time to travel, so we see the Sun as it was 8 minutes ago.",
+    "outcome": 5
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.12",
+   "value": {
+    "t": "mcq",
+    "p": "A dung beetle rolls her ball in a straight line under the Milky Way but wanders under cloud. What does this show?",
+    "opts": [
+     "She dislikes rain",
+     "She uses the pattern of light in the starry sky to keep her direction",
+     "She reads the Milky Way as a picture"
+    ],
+    "a": 1,
+    "why": "With the sky hidden she lost her course. Her eyes cannot pick out single stars, and she uses the broad band of light.",
+    "outcome": 6
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.13",
+   "value": {
+    "t": "mcq",
+    "p": "A sailor knows a star that always rises at the same point on the horizon. What can she do with it?",
+    "opts": [
+     "Predict the weather",
+     "Measure the speed of the boat",
+     "Use it like a compass to hold a course"
+    ],
+    "a": 2,
+    "why": "A star that rises in one place every night shows a fixed direction.",
+    "outcome": 6
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.7",
+   "value": {
+    "t": "odd",
+    "p": "Which is the odd one out, and why? Perseids, Geminids, Leonids, Krittika.",
+    "a": "Krittika, because it is a star cluster, and the other three are meteor showers.",
+    "why": "The showers are named for the group of stars where their trails seem to start. Krittika is a cluster of stars that we look at.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.4.p",
+   "value": "Apart from starlight and the glow of the air, a faint glow fills the whole sky that our eyes cannot see. What is it made of?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.9.p",
+   "value": "A carving at Burzahom in Kashmir has been read by some scholars as a record of an exploding star seen thousands of years ago."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.do",
+   "value": "Look straight at the place of the dot, with your eyes still. For each try the helper says 'ready' and then moves the dark card in the same way, to one of two places. For an 'off' try the card goes in front of the dot. For an 'on' try the card goes a hand-width to the side of the dot. You say 'on' or 'off'. Do 10 tries. The helper marks each answer right or wrong on paper and does not tell you."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.parent",
+   "value": "The helper moves the same way each time and says nothing, so that no sound or movement gives the answer away. Expected: about half right with the straight look, which is no better than a guess."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.do",
+   "value": "Now look at the pale mark beside the dot, and keep your eyes on the mark. For each try the helper says 'ready' and moves the card in the same way as before. You say 'on' or 'off'. Do 10 tries in the second order. The helper marks each answer right or wrong and does not tell you."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.parent",
+   "value": "If you can see the dot easily with a straight look, add more paper or sit farther back. A grown-up pricks the hole and sets the dot. Do not shine the torch at anyone's face. Helper lists: straight look: off, on, on, off, on, off, off, on, off, on. Sideways look: on, off, off, on, on, off, on, off, off, on."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.0.parent",
+   "value": "The grown-up pricks the hole. Everyone keeps their back to the Sun or looks down at the paper. Sunglasses, thin cloud and a phone do not make it safe. The test works best in the two hours round noon, when the Sun is high, and with sunlight coming through an open window or on a terrace and not through glass. If it is cloudy, use the lamp version in step 5."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.0.parent",
+   "value": "The scale is 1 metre for 100 million kilometres, so the Earth is 1.5 metres from the lamp. Venus is 0.72 as far from the Sun as the Earth, and Mercury is 0.39 as far. Do not shine the torch at faces."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.1",
+   "value": "A round: one player is the reader. The reader picks a pile that has not been used yet and holds it so that only she can see the answers on the backs. She shows the front of clue 1 to the others, then clue 2, then clue 3."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.6",
+   "value": "The reader changes with each round, and each pile is used once. Two or three players play 6 rounds. Four players play 4 rounds, with any four piles."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.parent",
+   "value": "Stay with a grown-up and well back from the edge of a terrace. Never look at the Sun, even at sunset through cloud or glass. Mark the Sun's place only from the glow. If it is cloudy, write 'cloud', and do the paper part."
+  }
+ ]
+}

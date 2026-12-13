@@ -1,0 +1,38 @@
+{
+ "unit": "sci.light.light-carries-messages.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Total Internal Reflection Demo: Bucket of Light",
+    "channel": "Harvard Natural Sciences Lecture Demonstrations",
+    "mins": 2,
+    "youtube": "XrWB0KLXpn8",
+    "why": "To see light stay inside water and bend back at a steep slant, with no mirror."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Thin underwater cables hold the internet. See a map of them all.",
+    "channel": "Vox",
+    "mins": 3,
+    "youtube": "Ve810FHZ1CQ",
+    "why": "To see how thin cables under the sea carry the signals that join the world's phone calls and data."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Fiber optic cables: How they work",
+    "channel": "engineerguy",
+    "mins": 5,
+    "youtube": "0MwMkBET_5I",
+    "why": "To see the core and cladding of a fibre and how light bounces along it."
+   }
+  }
+ ]
+}

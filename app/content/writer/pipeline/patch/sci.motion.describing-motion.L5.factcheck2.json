@@ -1,0 +1,18 @@
+{
+ "unit": "sci.motion.describing-motion.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Home trial: whether the difference between the two strings can be heard by ear, and how well the phone recording works as a backup.",
+    "The five kinds of motion in the Vaisheshika Sutra, the sayings in the Zhuangzi about Hui Shi, and Dharmakirti's date and teaching on momentariness: check the paraphrases against translations."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Written from reading and working out on paper, not yet tried at home. The main investigation needs two strings each about 1.8 metres long, eight steel nuts or thick washers of the same size, a ruler or tape, and a steel plate turned upside down on a hard floor. A grown-up holds the top of the string, standing on the floor with an arm raised. Nobody climbs on anything. Keep nuts and washers away from children under five, who may swallow them. Tie each nut with a tight double knot so that it cannot slide. Hold the string still and straight, with the lowest nut at its marked height above the plate, and simply open the fingers. Times worked out by program: for nuts at 10, 40, 90 and 160 centimetres above the plate, the clicks come at about 0.14, 0.29, 0.43 and 0.57 seconds, an even beat of about seven clicks a second. For nuts at 40, 80, 120 and 160 centimetres, the clicks come at about 0.29, 0.40, 0.49 and 0.57 seconds, with gaps that shrink. The clicks are quick. If the ear cannot judge them, record the sound on a phone and play it at half speed, or film in slow motion. Do each drop at least five times.\n\nFact check 8 Dec 2026 (pass 1): 12 items checked. 9 fine (Marey's chart came from the engineer Charles Ibry, now credited; Heytesbury 1335, Oresme about 1350 and de Soto in editions from 1551; Galileo's letter to Sarpi of 16 October 1604; Riccioli's tower drops printed in 1651; Chandrayaan-3's descent from about 1.68 kilometres a second in about 19 minutes; the Rome starling study of six to seven neighbours; the dragonfly study of 2015 and the fielder study of 1995), 3 softened (Descartes and Fermat in the 1630s, eclipse prediction wording, Lorenz in the early 1960s). 5 left open for a reader of the old texts or pass 2. Second fact check (13 Dec 2026): 4 confirmed (Indian Railways control charts, Ibry in the 1840s, Settle 1961 against Koyre with Drake's reading, and the dates of Muybridge, Lettvin, Laplace, Poincare and Lorenz as standard), 0 corrected, 0 softened, 2 left."
+  }
+ ]
+}

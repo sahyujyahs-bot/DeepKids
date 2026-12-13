@@ -1,0 +1,86 @@
+{
+ "unit": "sci.motion.describing-motion.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.0.description",
+   "value": "Take a sheet of squared paper. Along the bottom, let each square be one minute. Up the side, let each square be one kilometre from home. Now follow a bus. After 2 minutes it is 1 kilometre away, so put a dot 2 squares across and 1 up. After 4 minutes it is 2 kilometres away. Join the dots, and the line is the journey. Nothing moves on the paper. The whole trip is there at once, the start, the middle and the end. In 1885 the French scientist Étienne-Jules Marey printed a famous chart of this kind for the trains between Paris and Lyon. The method came from the railway engineer Charles Ibry, who had used such charts for train planning in the 1840s. Railway controllers, including those on Indian Railways, still plan trains with charts of this kind. Time is a word science uses every day without a final definition, and on a graph we draw it as a line."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "A train on a track needs one number: how far along. A carrom coin on the board needs two: how far across and how far up the board. A kite needs three: how far east, how far north and how high. Each number can change by itself, so the kite's velocity has three components. In the 1630s René Descartes and Pierre de Fermat, in France, each showed how such numbers turn shapes and paths into sums. A solid body needs more. A drone has a place, which is three numbers. It can also tip forward, lean sideways and swing round to face a new way. That is three more. So six numbers describe where a drone is and how it is turned. Space is a word with no final definition in science, and nobody knows why it has three directions."
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.p",
+   "value": "In the 1630s Descartes and Fermat showed how numbers can describe shapes and paths. What was the effect?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "Everything in this lesson is description. It says how a thing moves and not why. Description alone can be very strong. Indian astronomers from Aryabhata onward predicted eclipses well, using sums that described the motions of the Sun and Moon, with no theory of the force behind them. In 1609 Johannes Kepler described the path of Mars as an oval called an ellipse. Isaac Newton explained that oval by gravity in 1687, seventy-eight years later. There is a warning here too. For 1,400 years astronomers described the planets with circles riding on circles. With enough circles this can match any path at all. So a description that fits well may still say nothing true about the cause."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.perspectives.0.who",
+   "value": "Zeno of Elea, about 450 BCE, as reported by Aristotle in his Physics"
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "With a position, a velocity and the rule for the acceleration, you can predict a falling stone exactly. In 1814 the French mathematician Pierre-Simon Laplace took this to its end. A mind that knew the position and velocity of every particle at one moment, he wrote, could work out the whole future and the whole past. In about 1890 Henri Poincaré studied three bodies pulling on each other and found motions too tangled to predict for long. In the early 1960s Edward Lorenz, studying weather on an early computer, rounded off one number slightly. The forecast came out completely different. In such motions the smallest error in the starting numbers doubles again and again. Since no measurement is perfect, prediction fails after a while."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.1",
+   "value": "Weather can be forecast for about a week or two. The paths of the planets can be forecast for millions of years, and beyond that they too become uncertain."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.against",
+   "value": "In 1961 Thomas Settle rebuilt the ramp and water clock from Galileo's description and got the results. In the 1970s Stillman Drake studied Galileo's own working notes, which carry numbers that look like measurements."
+  },
+  {
+   "op": "set",
+   "path": "applications.0",
+   "value": "Railway controllers, including those on Indian Railways, draw every train as a slanting line on a chart, with stations up the side and hours along the bottom. A halt is a flat step, and a crossing of two lines on a single track must fall at a station with a second track."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.source",
+   "value": "Zeno's arrow, as reported by Aristotle in his Physics"
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.source",
+   "value": "The sayings of Hui Shi and the debaters, recorded in the Zhuangzi"
+  },
+  {
+   "op": "set",
+   "path": "sources.science.12",
+   "value": "Aristotle, Physics. Zhuangzi. Kanada, Vaisheshika Sutra"
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.perspectives.0.who",
+   "value": "The Vaisheshika Sutra of Kanada"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Home trial: whether the difference between the two strings can be heard by ear, and how well the phone recording works as a backup.",
+    "Use of time-distance charts by Indian Railways section controllers: not searched for India specifically.",
+    "Galileo's ramp: Settle's 1961 rebuilding, and Koyre's doubt and Drake's reading of the working notes: not searched in pass 1.",
+    "Muybridge 1878, Lettvin 1959, Laplace 1814, Poincare about 1890 and Lorenz in the early 1960s: standard dates, not searched in pass 1.",
+    "The five kinds of motion in the Vaisheshika Sutra, the sayings in the Zhuangzi about Hui Shi, and Dharmakirti's date and teaching on momentariness: check the paraphrases against translations."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Written from reading and working out on paper, not yet tried at home. The main investigation needs two strings each about 1.8 metres long, eight steel nuts or thick washers of the same size, a ruler or tape, and a steel plate turned upside down on a hard floor. A grown-up holds the top of the string, standing on the floor with an arm raised. Nobody climbs on anything. Keep nuts and washers away from children under five, who may swallow them. Tie each nut with a tight double knot so that it cannot slide. Hold the string still and straight, with the lowest nut at its marked height above the plate, and simply open the fingers. Times worked out by program: for nuts at 10, 40, 90 and 160 centimetres above the plate, the clicks come at about 0.14, 0.29, 0.43 and 0.57 seconds, an even beat of about seven clicks a second. For nuts at 40, 80, 120 and 160 centimetres, the clicks come at about 0.29, 0.40, 0.49 and 0.57 seconds, with gaps that shrink. The clicks are quick. If the ear cannot judge them, record the sound on a phone and play it at half speed, or film in slow motion. Do each drop at least five times.\n\nFact check 8 Dec 2026 (pass 1): 12 items checked. 9 fine (Marey's chart came from the engineer Charles Ibry, now credited; Heytesbury 1335, Oresme about 1350 and de Soto in editions from 1551; Galileo's letter to Sarpi of 16 October 1604; Riccioli's tower drops printed in 1651; Chandrayaan-3's descent from about 1.68 kilometres a second in about 19 minutes; the Rome starling study of six to seven neighbours; the dragonfly study of 2015 and the fielder study of 1995), 3 softened (Descartes and Fermat in the 1630s, eclipse prediction wording, Lorenz in the early 1960s). 5 left open for a reader of the old texts or pass 2."
+  }
+ ]
+}

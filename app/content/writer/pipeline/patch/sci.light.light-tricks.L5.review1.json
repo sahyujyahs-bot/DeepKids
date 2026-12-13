@@ -1,0 +1,247 @@
+{
+ "unit": "sci.light.light-tricks.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "quiz.0",
+   "value": {
+    "t": "mcq",
+    "p": "Sea waves pass a harbour entrance 20 metres wide and fan out into the harbour. The same waves pass a gap 2 kilometres wide. What do they do after the wide gap?",
+    "opts": [
+     "Fan out even more",
+     "Go mostly straight on",
+     "Stop completely"
+    ],
+    "a": 1,
+    "why": "A wave spreads widely only after a gap close to its own size. A gap far wider than the wave leaves the wave almost straight.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.2",
+   "value": {
+    "t": "mcq",
+    "p": "A thin cloth is stretched sideways until its threads are twice as far apart. What happens to the cross of spots round a far lamp?",
+    "opts": [
+     "It gets twice as wide",
+     "It stays the same",
+     "It gets about half as wide"
+    ],
+    "a": 2,
+    "why": "Gaps twice as wide spread light about half as much. If you chose twice as wide, you thought a bigger gap gives a bigger pattern.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.3",
+   "value": {
+    "t": "mcq",
+    "p": "A torch shines through a hole in card onto a wall. You keep making the hole smaller. At first the spot shrinks. What happens when the hole is almost as small as a wave of light?",
+    "opts": [
+     "The spot grows again, because the light spreads",
+     "The spot keeps shrinking until it is a point",
+     "The spot does not change"
+    ],
+    "a": 0,
+    "why": "Very small gaps spread light. So the spot is smallest at one size of hole and grows again for smaller holes. This is why a pinhole camera has a best hole size.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.6",
+   "value": {
+    "t": "mcq",
+    "p": "A thin film of oil on a wet road is a little thicker in one place than in another. Why do the two places show different colours?",
+    "opts": [
+     "The oil holds two dyes",
+     "The road is wetter in one place",
+     "Different thicknesses make different colours add up and cancel"
+    ],
+    "a": 2,
+    "why": "The two reflections from the film meet in step for one colour at one thickness, and for another colour at another thickness.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.8",
+   "value": {
+    "t": "mcq",
+    "p": "A hologram film looks like a grey smear before it is lit. Why does it give a picture with depth when laser light shines through it?",
+    "opts": [
+     "It stores very fine fringes that rebuild the light waves",
+     "It has a tiny photograph printed on it",
+     "The grey smear is made of paint of many colours"
+    ],
+    "a": 0,
+    "why": "The film keeps the fringes made when the scene's light met a clean beam. Light passing through them is bent into the same waves the scene sent.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.9",
+   "value": {
+    "t": "mcq",
+    "p": "Gabor had the idea of the hologram in 1947, but clear holograms came only in the 1960s. What was missing?",
+    "opts": [
+     "Cameras were too small",
+     "Film had not been invented",
+     "A lamp whose waves were all in step, which the laser gave"
+    ],
+    "a": 2,
+    "why": "Fringes can be recorded only if the light stays in step. Ordinary lamps do not, so the first holograms were blurred.",
+    "outcome": 5
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.12",
+   "value": {
+    "t": "mcq",
+    "p": "A student says, 'The X-ray picture of DNA is a photograph of its shape, like a camera photo.' What is the best reply?",
+    "opts": [
+     "Yes, it is a photograph taken with X-rays",
+     "No, it is a drawing made by hand",
+     "No, it is a pattern of spots, and the shape is worked out from where the spots lie"
+    ],
+    "a": 2,
+    "why": "A diffraction pattern is not a picture of the thing. Its spots carry the spacings, and a person works back from them to the shape.",
+    "outcome": 6
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.13",
+   "value": {
+    "t": "mcq",
+    "p": "Two speakers play one steady note. As you walk across the room you hear loud places and quiet places. What does this show?",
+    "opts": [
+     "Sound is made of tiny balls",
+     "The waves from the two speakers add in some places and cancel in others",
+     "One speaker is broken"
+    ],
+    "a": 1,
+    "why": "Waves from two sources add where they arrive in step and cancel where they arrive out of step, for sound as for light.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.3.items.3",
+   "value": [
+    "the yellow of turmeric powder",
+    "Pigment"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.13",
+   "value": {
+    "t": "count",
+    "p": "A hologram sticker has pressed rows 2 micrometres apart. How many rows fit in one millimetre? (1 millimetre = 1,000 micrometres)",
+    "a": "500",
+    "why": "1,000 ÷ 2 = 500 rows in each millimetre. A disc has about the same kind of rows, but closer.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.11.why",
+   "value": "The film is far thinner than a light wave, so the two reflections are half a wave apart (one of them flips) and cancel."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.5.why",
+   "value": "Grimaldi was about 1660, Young about 1801 to 1807, Arago about 1818 to 1819 and Gabor in 1947."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.1.why",
+   "value": "Band spacing depends on the length of the waves, and Young's values were about right."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.3.why",
+   "value": "The diffraction limit is about half a wavelength. A coronavirus is about 100 nanometres, which is smaller, so it shows only as a blur."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.5.pairs.3.1",
+   "value": "made the first clear laser holograms with depth"
+  },
+  {
+   "op": "set",
+   "path": "maths.0.answer",
+   "value": "About 0.0044 radians, so about 1.8 centimetres on the wall. A cloth with twice as many threads gives about 3.5 centimetres."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.2.do",
+   "value": "Circle, in the voice column, the gaps that are about one voice wave wide or less. In the light column circle the gaps that are less than about 1,000 light waves wide. Those are the gaps that spread the wave by an amount you can notice. Look at your table and decide which gaps spread the voice, and which spread light."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.2.kid",
+   "value": "In each wave column, circle the gaps that are not very many waves wide."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.record",
+   "value": "Make a table with the gap, its width in millimetres, how many voice waves wide it is and how many light waves wide it is. Circle the gaps that spread each wave a lot."
+  },
+  {
+   "op": "insert",
+   "list": "experiments.0.materials",
+   "after": 5,
+   "item": {
+    "item": "scissors and a pin or a sharp pencil point (a grown-up uses them)",
+    "qty": 1
+   }
+  },
+  {
+   "op": "insert",
+   "list": "projects.0.materials",
+   "after": 3,
+   "item": {
+    "item": "a feather, if you can find one on the ground or at home (wash hands after)",
+    "qty": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.0.do",
+   "value": "Dim the room. Lay the phone flat, screen up, with a bright picture on a black background. Cut two card triangles with two equal short sides of 14 centimetres and stand them on the table, one on each side of the phone, with the upright side toward you. Rest the clear sheet on the sloping edges of the triangles, so that its lower edge is on the table beyond the phone and its top edge leans toward you over the phone at about 45 degrees. Tape it in place. Put black cloth behind the sheet. Sit low and look through the sheet from the front. If it is hard to build, a grown-up can hold the sheet at that slant."
+  },
+  {
+   "op": "insert",
+   "list": "challenges.0.materials",
+   "after": 5,
+   "item": {
+    "item": "thin card, such as a cereal box, for two small triangle props",
+    "qty": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.0.parent",
+   "value": "Plastic edges can be sharp. A grown-up cuts and handles the sheet and the card. The picture appears upright behind the sheet, as far behind it as the phone is below it. If you see the picture only on the face of the sheet, steepen or flatten the slant a little."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.general.0",
+   "value": "Slope one clear sheet at about 45 degrees over a flat phone, with its top edge toward you, and put black cloth behind it."
+  },
+  {
+   "op": "set",
+   "path": "jokes.5",
+   "value": {
+    "j": "Why did the silk handkerchief do so well in the exam on waves?",
+    "a": "It had plenty of gaps, and every one of them was in step."
+   }
+  }
+ ]
+}

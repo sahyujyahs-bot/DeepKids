@@ -1,0 +1,384 @@
+{
+ "unit": "sci.light.light-carries-messages.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "quiz.0",
+   "value": {
+    "t": "mcq",
+    "p": "A fisher on a boat sees a fish in clear water, at a slant. Where should she aim a spear?",
+    "opts": [
+     "At the spot where the fish seems to be",
+     "Below the spot where the fish seems to be",
+     "Above the spot where the fish seems to be"
+    ],
+    "a": 1,
+    "why": "Light from the fish bends at the surface, so the fish seems higher than it is. The real fish is deeper, along a steeper line.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.1",
+   "value": {
+    "t": "mcq",
+    "p": "Lens makers could work out a lens shape on paper once they had the law of bending. What did the law tell them?",
+    "opts": [
+     "How bright a lamp is",
+     "How heavy the glass is",
+     "How much a beam turns at a surface"
+    ],
+    "a": 2,
+    "why": "The law gives the angle a beam turns through at a surface, so the curve of a lens can be worked out.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.2",
+   "value": {
+    "t": "mcq",
+    "p": "A cut diamond sparkles more than a glass bead of the same shape. What is the main reason?",
+    "opts": [
+     "Light inside it turns back at more angles",
+     "Diamond is harder to see through",
+     "Diamond makes its own light"
+    ],
+    "a": 0,
+    "why": "A diamond has a smaller critical angle, so more of the light inside it is reflected back before it gets out.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.3",
+   "value": {
+    "t": "mcq",
+    "p": "A fingerprint reader works because light leaks out of the glass only where:",
+    "opts": [
+     "the skin is warm",
+     "the skin is dry",
+     "the ridges of the skin touch it"
+    ],
+    "a": 2,
+    "why": "Where skin touches, the mirror is broken and light leaks into it. Where air is between, the light is reflected.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.4",
+   "value": {
+    "t": "mcq",
+    "p": "In a fibre, light travels faster in the cladding than in the core. Why does this help?",
+    "opts": [
+     "It lets light escape to the sides",
+     "It makes the boundary between them reflect light back in",
+     "It makes the light brighter"
+    ],
+    "a": 1,
+    "why": "Light trying to leave the slower core at a big slant is turned back. That is total internal reflection.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.5",
+   "value": {
+    "t": "mcq",
+    "p": "A very short flash of light is sent along 100 kilometres of glass and arrives longer. Why?",
+    "opts": [
+     "Different colours in the flash travel at slightly different speeds",
+     "The cable slowly stretches",
+     "Light slows down as it gets weaker"
+    ],
+    "a": 0,
+    "why": "No flash is one pure colour. Each colour has a slightly different speed in glass, so the flash spreads out.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.6",
+   "value": {
+    "t": "mcq",
+    "p": "A fibre leaves one eighth of the light after 45 kilometres. How much is left after 90 kilometres?",
+    "opts": [
+     "one sixteenth",
+     "one sixty-fourth",
+     "one quarter"
+    ],
+    "a": 1,
+    "why": "90 kilometres is two stretches of 45 kilometres. One eighth of one eighth is 1/64. One sixteenth would come from halving the one eighth only once.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.7",
+   "value": {
+    "t": "mcq",
+    "p": "Why do engineers use infrared light of about 1,550 nanometres in fibres?",
+    "opts": [
+     "Our eyes see it best",
+     "It is the brightest colour",
+     "Glass is clearest there, losing the least light"
+    ],
+    "a": 2,
+    "why": "Scattering falls for longer waves, and absorption rises beyond about 1,600 nanometres, so the valley between is best.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.8",
+   "value": {
+    "t": "mcq",
+    "p": "Radio waves in air are faster than light in glass. Why are sea cables still used between continents?",
+    "opts": [
+     "Radio cannot carry a voice",
+     "Radio towers cannot stand in the middle of an ocean, and a fibre carries far more at once",
+     "Glass is faster than radio"
+    ],
+    "a": 1,
+    "why": "Radio does carry voices, but it needs towers or satellites, and one fibre pair carries the calls of very many people at once.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.9",
+   "value": {
+    "t": "mcq",
+    "p": "A phone measures your voice thousands of times each second. Why so often?",
+    "opts": [
+     "To catch the quick ups and downs of the sound wave",
+     "To save the battery",
+     "So that the voice comes out louder"
+    ],
+    "a": 0,
+    "why": "A sound wave changes very fast. Measuring only a few times would miss most of its shape.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.10",
+   "value": {
+    "t": "mcq",
+    "p": "Before 1966 every glass lost most of its light in a few metres, so many engineers said glass could never carry messages far. What does this show?",
+    "opts": [
+     "Glass makers were careless",
+     "Everyone who doubted Kao was foolish",
+     "A belief can fit all the evidence of its time and still be wrong"
+    ],
+    "a": 2,
+    "why": "The doubters had measured real glass. Kao's new idea was that the loss came from impurities and not from glass itself, and it took a test to show it.",
+    "outcome": 5
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.11",
+   "value": {
+    "t": "mcq",
+    "p": "Two papers on covering fibres came out side by side in 1954 from different places. What does this suggest?",
+    "opts": [
+     "Different people can reach an idea at about the same time",
+     "Only the first one was right",
+     "One of them copied the other"
+    ],
+    "a": 0,
+    "why": "Ideas often arrive when the tools and the questions are ready, and nobody needs to copy.",
+    "outcome": 5
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.12",
+   "value": {
+    "t": "mcq",
+    "p": "Researchers found that the glass threads of a deep-sea sponge guide light like a fibre. What can nobody yet say?",
+    "opts": [
+     "Whether the threads can guide light at all",
+     "What the guided light does for the sponge, if anything",
+     "Whether the sponge lives in the sea"
+    ],
+    "a": 1,
+    "why": "The guiding was measured in 2003. Whether it is of any use to the sponge has not been tested in the deep sea.",
+    "outcome": 6
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.13",
+   "value": {
+    "t": "mcq",
+    "p": "Why can a spy not copy single photons without being noticed?",
+    "opts": [
+     "Spies cannot find the cable",
+     "Photons are too fast to catch",
+     "Measuring an unknown photon can change it, and mismatches show later"
+    ],
+    "a": 2,
+    "why": "A measurement made with the wrong setting changes the photon, so the sender and receiver see mismatches when they compare.",
+    "outcome": 6
+   }
+  },
+  {
+   "op": "set",
+   "path": "warm.quiz.0",
+   "value": [
+    "Sound can be heard round a corner more easily than light can be seen round it.",
+    "True",
+    "Sound waves are about a metre long, and light waves are far shorter."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "warm.quiz.1",
+   "value": [
+    "Light stays inside a glass fibre because the core is coated with silver paint.",
+    "False",
+    "It stays in because of the meeting of two kinds of glass, with no paint."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "warm.quiz.2",
+   "value": [
+    "Radio waves in air travel faster than light in glass.",
+    "True",
+    "Glass slows light by about a third."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "warm.quiz.3",
+   "value": [
+    "Light in a working fibre is safe to look at, because we cannot see it.",
+    "False",
+    "It is invisible and can still harm an eye. Never look into the end of a working fibre."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "warm.quiz.4",
+   "value": [
+    "A bit is a choice between ten things.",
+    "False",
+    "A bit is a choice between two things, such as on or off."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "warm.quiz.5",
+   "value": [
+    "Most cable faults come from fishing gear and ships' anchors.",
+    "True",
+    "By the cable owners' own counts, about 70 to 80 in 100."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "warm.quiz.6",
+   "value": [
+    "Most data between continents goes by satellite.",
+    "False",
+    "More than 95 parts in 100 go by cables on the sea floor."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "warm.quiz.7",
+   "value": [
+    "A refractive index above 1 means light is slower than in empty space.",
+    "True",
+    "The index says how many times slower."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.do",
+   "value": "Hold the tumbler in dry fingertips near its base. Bring your eye above the near rim and look down through the water at the inside of the far wall, at the part just under the water. Look down more steeply than about 30 degrees below level. Slowly lift your head until the wall looks silver, like a mirror. Look at the wall with nothing touching it, and write what you see."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.parent",
+   "value": "If the wall does not look silver, lift your head a little so that you look down more steeply, or try the opposite wall. Worked out on paper, the silver should begin when you look down more than about 30 degrees below level. The silver comes from light inside the water being turned fully back at the outside of the wall. If it does not work, go straight to the coin test in step 6."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.setup.1.caption",
+   "value": "2. Look steeply down through the water at the inside of the wall. Lift your head until you look steeply down and the wall turns silver."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.ask.0.good.1",
+   "value": "A dry finger shows only faintly, where its ridges press hard, and dry paper shows least. A thin film of air is still under most of it."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.parent",
+   "value": "Expected: a wet finger or wet paper shows most clearly as a bright patch, because water takes the place of the air. A dry fingertip should show too, but fainter and patchier, only where its ridges press hard on the plastic. Dry paper usually shows least. This is a design on paper, not yet tried. Dry the wall between tries."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.6.parent",
+   "value": "A good answer says that wet things showed most clearly and dry things less, so something touching the wall changes what it does to the light. The test cannot say how far into the air the light reaches. It does not show the cladding of a fibre. That comes in the next steps of the lesson."
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Written from reading and working out on paper, not yet tried at home. The main investigation needs a clear, smooth-sided tumbler full of water. A hard clear plastic tumbler is safest. A ridged or cloudy disposable cup will not work. The child must look steeply down through the water surface at the inside of the side wall, with the eye close to the rim. From that slant the wall should look silvery, and fingers holding the tumbler outside should show only faintly where they press, and wet places should show clearly. If the wall does not look silver, tilt the head lower towards the rim. Backup that needs less skill: put a coin on the table, stand the tumbler of water on it, and look at the coin through the side wall. The coin should be hidden. Wet the bottom of the tumbler and the coin, and the coin should show. Dry hands well before the dry-finger part. Pour the water on a plant afterwards. No light source is needed, and nothing in this lesson uses a laser."
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Written from reading and working out on paper, not yet tried at home. The main investigation needs a clear, smooth-sided tumbler full of water. A hard clear plastic tumbler is safest. A ridged or cloudy disposable cup will not work. The child must look steeply down through the water surface at the inside of the side wall, with the eye close to the rim. From that slant the wall should look silvery, and dry fingers holding the tumbler outside should be hard to see. If the wall does not look silver, lift the head so that you look down more steeply (more than about 30 degrees below level). Backup that needs less skill: put a coin on the table, stand the tumbler of water on it, and look at the coin through the side wall. The coin should be hidden. Wet the bottom of the tumbler and the coin, and the coin should show. Dry hands well before the dry-finger part. Pour the water on a plant afterwards. No light source is needed, and nothing in this lesson uses a laser."
+  },
+  {
+   "op": "set",
+   "path": "playtest.main_investigation",
+   "value": "The Silver Wall Test: what makes the wall of a tumbler a mirror, and what ends it? The child fills a clear tumbler with water, holds it in dry fingers, and looks steeply down through the water at the side wall. The child guesses which of four things on the outside will show through and says why: a dry finger pressed hard, a wet finger, a dry strip of paper, and a wet strip of paper. Each is tried three times at the same place on the wall. The child then looks at the same wall straight through from the front. Expected: from the slant the wall is silver, a dry finger shows only faintly where its ridges press, wet things show most clearly as bright patches or prints, and from the front the wall is clear."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Silver Wall Test, the silver was never in the tumbler. It lasted only while a thin layer of air lay against the outside of the wall. A dry fingertip showed only faintly, where its ridges pressed. A wet finger put water there, and the mirror ended at that spot, clearly. So the wall was a mirror because of what lay next to it, and not because of what it was made of."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "The side wall looked silver from above and clear from the front. A dry fingertip showed faintly, and a wet finger showed clearly. Nothing about the tumbler or the water changed between these."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "Hold a tumbler of water and look down at its wall. You see silver where nothing touches, and you see your skin where a finger presses, most clearly where it is wet. The mirror is not a wall that light bounces off cleanly. The wave reaches a little way out past the glass, and then turns back. If something dense sits inside that reach, the light goes into it and is lost. In 1897 Jagadish Chandra Bose, in Kolkata, showed this with invisible radio waves a few millimetres long. He set two prisms face to face with a thin gap of air. With a wide gap, the first prism reflected everything. As he narrowed the gap, more and more of the wave crossed to the second prism."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.description",
+   "value": "Light leaving water bends away from the straight-on direction. Make the slant bigger, and the beam outside lies closer and closer to the surface. At one slant it would run exactly along the surface. Beyond that, there is no direction left for it to take. All of the light turns back into the water. The surface has become a mirror, and a better one than any silvered glass, because nothing is soaked up. For water this begins at about 49 degrees from straight-on. For glass it is about 42 degrees. This happens only on the way out of the slower material. Light coming from air into water can never be turned back this way."
+  },
+  {
+   "op": "insert",
+   "list": "experiments.1.materials",
+   "after": 3,
+   "item": {
+    "item": "a dark cloth or a dark table to lay the ruler on",
+    "qty": 1
+   }
+  },
+  {
+   "op": "insert",
+   "list": "challenges.0.materials",
+   "after": 4,
+   "item": {
+    "item": "scissors or a craft knife, used only by the grown-up",
+    "qty": 1
+   }
+  }
+ ]
+}
