@@ -66,4 +66,4 @@ Mark any video to remove. Each id was found by a title and channel search and ch
 ## Blank slots (nothing good found)
 - sci.weather.ice-ages.L5, slot 3: filled on 13 Dec with ThePrint's report on NCPOR Goa (ice cores, laboratory). About 9 minutes, a news report: please watch.
 - sci.genetics.mutations.L5, slot 1: filled on 13 Dec with HHMI BioInteractive's 1:18 Mismatch Repair animation (Modrich's work). Pitched at older students: please watch.
-
+- sci.electricity.microcontrollers.L5 (written 13 Dec): slot 3 is 'PROGRAMMING for kids: Basic concepts, Part 1' (Smile and Learn, about 4 minutes, id _j4Lj-BT00g), not watched. Slots 1 and 2 are still blank: the microcontroller explainers found were pitched at engineers.

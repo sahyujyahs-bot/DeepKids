@@ -3136,7 +3136,8 @@
     "sci.electricity.static-and-charge.L5",
     "sci.electricity.current-and-resistance.L5",
     "sci.electricity.storing-charge.L5",
-    "sci.electricity.special-materials.L5"
+    "sci.electricity.special-materials.L5",
+    "sci.electricity.microcontrollers.L5"
    ],
    "chapters": []
   },
@@ -35065,6 +35066,27 @@
     4
    ],
    "covers": "The evidence that light spreads like a wave (shadow edges, colours, two sets of ripples crossing) and the evidence that it comes in packets (a phone camera or solar cell counting light, the glow star needing blue not red); how scientists argued for centuries; why the answer is 'both, and neither exactly'; gentle step to the quantum units.",
+   "chapters": [],
+   "verify": [],
+   "prerequisites": [],
+   "go_deep": [],
+   "go_wide": [],
+   "maths": []
+  },
+  {
+   "id": "sci.electricity.microcontrollers.L5",
+   "subject": "sci",
+   "topic": "electricity",
+   "topic_name": "Electricity",
+   "strand": "Physics",
+   "topic_level": "sci.electricity.L5",
+   "subtopic": "microcontrollers",
+   "name": "The tiny computer inside things: microcontrollers",
+   "level": 5,
+   "classes": [
+    5
+   ],
+   "covers": "What a microcontroller is and how it differs from a phone or laptop computer; sensors, a list of instructions and outputs; where tiny computers hide in homes and streets; who decides what a machine may do; repair and e-waste.",
    "chapters": [],
    "verify": [],
    "prerequisites": [],
