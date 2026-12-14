@@ -255,6 +255,7 @@ function pageView() {
   return `<section class="sec pagetop pagehead"><div class="sech">${t ? `<h1>${esc(t)}</h1>` : ""}<button class="readbtn" data-act="readnow" aria-label="Read this page aloud">🔊</button>${sheetLikeKey() ? likeBtn(sheetLikeKey(), t, "inkheart") : ""}</div></section>${v}`;
 }
 function openSheet(o) {
+  track("Sheet: " + o.mode);
   navPush();
   ui.sheet = o;
   if (PAGE_MODES.has(o.mode)) {
@@ -628,6 +629,7 @@ Object.assign(ACT, {
   trackset(b) {
     const d = obFromPlan(),
       way = b.dataset.t;
+    track("Track: " + way);
     if (way === "board") {
       d.unschool = false;
       d.boards = d.boards?.length ? d.boards : ["ncert"];
@@ -647,6 +649,7 @@ Object.assign(ACT, {
       );
   },
   trackboard(b) {
+    track("Board: " + b.dataset.b);
     const d = obFromPlan();
     d.boards = [b.dataset.b];
     d.board = b.dataset.b;
