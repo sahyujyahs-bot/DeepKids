@@ -23,6 +23,18 @@
   "src": "media/img/sci.health.diseases-of-modern-living.L5/expl.8.webp",
   "drawn": true
  },
+ "setup.e1.0": {
+  "src": "media/img/sci.health.diseases-of-modern-living.L5/setup.e1.0.webp",
+  "drawn": true
+ },
+ "setup.e1.1": {
+  "src": "media/img/sci.health.diseases-of-modern-living.L5/setup.e1.1.webp",
+  "drawn": true
+ },
+ "setup.e2.2": {
+  "src": "media/img/sci.health.diseases-of-modern-living.L5/setup.e2.2.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.health.diseases-of-modern-living.L5/summary.webp",
   "drawn": true
@@ -69,6 +81,14 @@
  },
  "term.38": {
   "src": "media/img/sci.health.diseases-of-modern-living.L5/term.38.webp",
+  "drawn": true
+ },
+ "term.45": {
+  "src": "media/img/sci.health.diseases-of-modern-living.L5/term.45.webp",
+  "drawn": true
+ },
+ "term.46": {
+  "src": "media/img/sci.health.diseases-of-modern-living.L5/term.46.webp",
   "drawn": true
  },
  "term.5": {

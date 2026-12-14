@@ -7,6 +7,10 @@
   "src": "media/img/sci.magnets.magnets-and-materials.L5/expl.1.webp",
   "drawn": true
  },
+ "expl.10": {
+  "src": "media/img/sci.magnets.magnets-and-materials.L5/expl.10.webp",
+  "drawn": true
+ },
  "expl.12": {
   "src": "media/img/sci.magnets.magnets-and-materials.L5/expl.12.webp",
   "drawn": true
@@ -193,6 +197,10 @@
  },
  "term.1": {
   "src": "media/img/sci.magnets.magnets-and-materials.L5/term.1.webp",
+  "drawn": true
+ },
+ "term.10": {
+  "src": "media/img/sci.magnets.magnets-and-materials.L5/term.10.webp",
   "drawn": true
  },
  "term.11": {

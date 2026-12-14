@@ -1,4 +1,8 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.motion.spinning.L5/expl.0.webp",
+  "drawn": true
+ },
  "expl.1": {
   "src": "media/img/sci.motion.spinning.L5/expl.1.webp",
   "drawn": true
@@ -9,6 +13,78 @@
  },
  "expl.7": {
   "src": "media/img/sci.motion.spinning.L5/expl.7.webp",
+  "drawn": true
+ },
+ "setup.e1.0": {
+  "src": "media/img/sci.motion.spinning.L5/setup.e1.0.webp",
+  "drawn": true
+ },
+ "setup.e1.1": {
+  "src": "media/img/sci.motion.spinning.L5/setup.e1.1.webp",
+  "drawn": true
+ },
+ "setup.e1.2": {
+  "src": "media/img/sci.motion.spinning.L5/setup.e1.2.webp",
+  "drawn": true
+ },
+ "setup.e1.3": {
+  "src": "media/img/sci.motion.spinning.L5/setup.e1.3.webp",
+  "drawn": true
+ },
+ "term.1": {
+  "src": "media/img/sci.motion.spinning.L5/term.1.webp",
+  "drawn": true
+ },
+ "term.10": {
+  "src": "media/img/sci.motion.spinning.L5/term.10.webp",
+  "drawn": true
+ },
+ "term.11": {
+  "src": "media/img/sci.motion.spinning.L5/term.11.webp",
+  "drawn": true
+ },
+ "term.12": {
+  "src": "media/img/sci.motion.spinning.L5/term.12.webp",
+  "drawn": true
+ },
+ "term.16": {
+  "src": "media/img/sci.motion.spinning.L5/term.16.webp",
+  "drawn": true
+ },
+ "term.2": {
+  "src": "media/img/sci.motion.spinning.L5/term.2.webp",
+  "drawn": true
+ },
+ "term.20": {
+  "src": "media/img/sci.motion.spinning.L5/term.20.webp",
+  "drawn": true
+ },
+ "term.21": {
+  "src": "media/img/sci.motion.spinning.L5/term.21.webp",
+  "drawn": true
+ },
+ "term.3": {
+  "src": "media/img/sci.motion.spinning.L5/term.3.webp",
+  "drawn": true
+ },
+ "term.33": {
+  "src": "media/img/sci.motion.spinning.L5/term.33.webp",
+  "drawn": true
+ },
+ "term.34": {
+  "src": "media/img/sci.motion.spinning.L5/term.34.webp",
+  "drawn": true
+ },
+ "term.51": {
+  "src": "media/img/sci.motion.spinning.L5/term.51.webp",
+  "drawn": true
+ },
+ "term.54": {
+  "src": "media/img/sci.motion.spinning.L5/term.54.webp",
+  "drawn": true
+ },
+ "term.9": {
+  "src": "media/img/sci.motion.spinning.L5/term.9.webp",
   "drawn": true
  }
 }
