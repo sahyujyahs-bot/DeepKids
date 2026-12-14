@@ -1,4 +1,20 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.light.how-we-see.L4/expl.0.webp",
+  "drawn": true
+ },
+ "expl.1": {
+  "src": "media/img/sci.light.how-we-see.L4/expl.1.webp",
+  "drawn": true
+ },
+ "expl.3": {
+  "src": "media/img/sci.light.how-we-see.L4/expl.3.webp",
+  "drawn": true
+ },
+ "expl.9": {
+  "src": "media/img/sci.light.how-we-see.L4/expl.9.webp",
+  "drawn": true
+ },
  "setup.a1.0": {
   "src": "media/img/sci.light.how-we-see.L4/setup.a1.0.webp",
   "drawn": true
@@ -130,5 +146,29 @@
  "summary": {
   "src": "media/img/sci.light.how-we-see.L4/summary.webp",
   "credit": "User:Kelvinsong · CC0 · Wikimedia Commons"
+ },
+ "term.1": {
+  "src": "media/img/sci.light.how-we-see.L4/term.1.webp",
+  "drawn": true
+ },
+ "term.11": {
+  "src": "media/img/sci.light.how-we-see.L4/term.11.webp",
+  "drawn": true
+ },
+ "term.12": {
+  "src": "media/img/sci.light.how-we-see.L4/term.12.webp",
+  "drawn": true
+ },
+ "term.15": {
+  "src": "media/img/sci.light.how-we-see.L4/term.15.webp",
+  "drawn": true
+ },
+ "term.4": {
+  "src": "media/img/sci.light.how-we-see.L4/term.4.webp",
+  "drawn": true
+ },
+ "term.5": {
+  "src": "media/img/sci.light.how-we-see.L4/term.5.webp",
+  "drawn": true
  }
 }

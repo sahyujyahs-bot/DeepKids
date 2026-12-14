@@ -11,8 +11,16 @@
   "src": "media/img/sci.how-we-know.fair-tests.L4/expl.10.webp",
   "drawn": true
  },
+ "expl.11": {
+  "src": "media/img/sci.how-we-know.fair-tests.L4/expl.11.webp",
+  "drawn": true
+ },
  "expl.12": {
   "src": "media/img/sci.how-we-know.fair-tests.L4/expl.12.webp",
+  "drawn": true
+ },
+ "expl.13": {
+  "src": "media/img/sci.how-we-know.fair-tests.L4/expl.13.webp",
   "drawn": true
  },
  "expl.14": {
@@ -29,6 +37,10 @@
  },
  "expl.5": {
   "src": "media/img/sci.how-we-know.fair-tests.L4/expl.5.webp",
+  "drawn": true
+ },
+ "expl.6": {
+  "src": "media/img/sci.how-we-know.fair-tests.L4/expl.6.webp",
   "drawn": true
  },
  "expl.8": {
@@ -203,6 +215,10 @@
   "src": "media/img/sci.how-we-know.fair-tests.L4/term.16.webp",
   "drawn": true
  },
+ "term.17": {
+  "src": "media/img/sci.how-we-know.fair-tests.L4/term.17.webp",
+  "drawn": true
+ },
  "term.18": {
   "src": "media/img/sci.how-we-know.fair-tests.L4/term.18.webp",
   "drawn": true
@@ -225,6 +241,10 @@
  },
  "term.5": {
   "src": "media/img/sci.how-we-know.fair-tests.L4/term.5.webp",
+  "drawn": true
+ },
+ "term.7": {
+  "src": "media/img/sci.how-we-know.fair-tests.L4/term.7.webp",
   "drawn": true
  },
  "term.8": {

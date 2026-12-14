@@ -5,8 +5,8 @@ then add with app/build/add_drawing.py."""
 import math, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from insects_l3 import leaf, wrap, el, circ, dot, line, poly, text, g, arrow, curve, INK
-from l45_h4 import (tube, wl, CREAM, RED, BLUE, GREEN, YEL, GREY, ORG, PINK, SKY, STEEL, BROWN, rect, path, thin, dashed, T,
-                    title, ground, sc, pol, arc, drop, sun)
+from l45_h4 import (tube, wl, CREAM, RED, BLUE, GREEN, YEL, GREY, ORG, SKY, STEEL, BROWN, rect, path, thin, dashed, T,
+                    title, ground, pol, arc, drop, sun)
 
 out = {}
 def put(uid, key, body): out[f'{uid}__{key}'] = wrap(f'<rect width="800" height="600" fill="{CREAM}"/>' + body)
@@ -256,6 +256,56 @@ put(U, 'expl.4', title('Three inks, many colours') + rect(70, 140, 280, 260, '#e
     + rect(450, 110, 260, 340, '#fffdf5', 6) + rect(480, 150, 120, 120, '#22c8e8', 0) + rect(540, 150, 120, 120, '#f03cb4', 0) + rect(510, 210, 120, 120, '#ffe433', 0)
     + rect(540, 150, 60, 120, '#3a3fa8', 0) + rect(510, 210, 90, 60, '#2e9a4a', 0) + rect(540, 210, 90, 60, '#e0302e', 0) + rect(540, 210, 60, 60, '#3a2a30', 0)
     + T(210, 450, 'four tanks of ink', 's') + T(580, 490, 'overlap makes new colours', 's'))
+
+
+
+U = 'sci.light.how-we-see.L4'
+def eye_side(x, y, s=1): return g(path('M-70,0 Q0,-60 70,0 Q0,60 -70,0Z', '#fff') + circ(0, 0, 24, '#6b8e4e') + circ(0, 0, 11, INK), x, y, s)
+def lamp_mango_eye(extra=''):
+    return (sun(110, 300, 36) + arrow(180, 300, 330, 300) + el(400, 300, 60, 45, '#f6b73c', -20) + leaf(375, 255, 22, 10, -40) + arrow(470, 300, 600, 300) + eye_side(690, 300, .8)
+            + T(110, 390, 'lamp', 's') + T(400, 380, 'mango', 's') + T(690, 360, 'eye', 's') + extra)
+put(U, 'term.1', title('Light reaches the eye in straight lines') + lamp_mango_eye())
+put(U, 'expl.1', title('Straight lines, lamp to mango to eye') + lamp_mango_eye(thin(190, 345, 600, 345, GREY, 2) + T(400, 460, 'drawn with a ruler', 's')))
+def cards_scene(y, shift):
+    b = rect(618, y - 100, 16, 200, '#bfc4cf', 3) + torch(80, y, '#ffe866')
+    for k, x in enumerate((220, 340, 460)):
+        hy = y - (shift if k == 1 else 0)
+        b += rect(x - 9, y - 90, 18, hy - 16 - (y - 90), '#c9a46a', 3) + rect(x - 9, hy + 16, 18, y + 90 - hy - 16, '#c9a46a', 3)
+    stop = 331 if shift else 618
+    b += f'<rect x="140" y="{y - 6}" width="{stop - 140}" height="12" fill="#ffe866"/>'
+    return b + (circ(626, y, 14, '#ffe866') if not shift else T(560, y + 6, 'no light', 's'))
+put(U, 'expl.0', title('Cut the straight line, lose the light') + cards_scene(170, 0) + T(400, 295, 'holes in a line: light reaches the wall', 's') + cards_scene(440, 50) + T(400, 570, 'one card moved: light stops', 's'))
+def eye_panel(y0, glasses, hyper):
+    f = 700 if hyper else 590
+    b = (f'<ellipse class="o" cx="520" cy="{y0}" rx="110" ry="80" fill="#fff"/>' + el(440, y0, 12, 40, '#cfe6f7')
+         + path(f'M{520 + 110 * math.cos(math.radians(-55)):.0f},{y0 + 80 * math.sin(math.radians(-55)):.0f} A110,80 0 0 1 {520 + 110 * math.cos(math.radians(55)):.0f},{y0 + 80 * math.sin(math.radians(55)):.0f}', 'none', 8, RED))
+    for d in (-30, 0, 30):
+        if glasses: pts = [(80, y0 + d), (250, y0 + d), (412, y0 + d * (17.2 if hyper else 42) / 30), (630, y0)]
+        else: pts = [(80, y0 + d), (412, y0 + d), (630, y0 + d * (f - 630) / (f - 412))]
+        b += wl(pts, '#e8a317', 4)
+    if glasses: b += rect(230, y0 - 55, 40, 110, '#bfe3f5', 20) if hyper else path(f'M236,{y0 - 55} Q256,{y0} 236,{y0 + 55} L270,{y0 + 55} Q250,{y0} 270,{y0 - 55}Z', '#bfe3f5')
+    return b
+put(U, 'term.11', title('A long-shaped eye, and its glasses') + eye_panel(165, False, False) + T(300, 255, 'rays meet in front of the retina', 's') + eye_panel(430, True, False) + T(300, 520, 'glasses push the meeting point back', 's'))
+put(U, 'term.12', title('A short-shaped eye, and its reading lens') + eye_panel(165, False, True) + T(300, 255, 'rays would meet behind the retina', 's') + eye_panel(430, True, True) + T(300, 520, 'a reading lens pulls the point forward', 's'))
+def window(x, y, w, h): return rect(x, y, w, h, '#bfe3f5', 3) + thin(x + w / 2, y, x + w / 2, y + h, INK, 3) + thin(x, y + h / 2, x + w, y + h / 2, INK, 3)
+put(U, 'term.4', title('The picture on the retina is upside down') + circ(380, 300, 150, '#fff') + el(300, 300, 14, 50, '#cfe6f7')
+    + path('M500,180 A150,150 0 0 1 500,420', 'none', 9, RED) + wl([(120, 215), (300, 300), (508, 392)], '#e8a317', 3) + wl([(120, 385), (300, 300), (508, 208)], '#e8a317', 3)
+    + window(100, 215, 40, 170) + rect(95, 385, 50, 10, BROWN, 2) + g(window(-12, -50, 24, 100) + rect(-16, -62, 32, 10, BROWN, 2), 520, 300, 1) + T(120, 440, 'window', 's') + T(560, 470, 'upside down', 's'))
+put(U, 'term.5', title('The sharpest spot of the retina') + circ(400, 300, 200, '#fff') + path('M510,152 A200,200 0 0 1 510,448', 'none', 14, RED) + el(595, 300, 14, 36, YEL) + el(220, 300, 16, 70, '#cfe6f7')
+    + wl([(30, 260), (230, 290), (590, 300)], '#e8a317', 3) + wl([(30, 340), (230, 310), (590, 300)], '#e8a317', 3) + arrow(690, 220, 612, 285) + T(700, 195, 'fovea', 't') + T(400, 560, 'light from the middle lands here', 's'))
+put(U, 'term.15', title('Same length, or not?') + thin(200, 210, 600, 210, INK, 6) + ''.join(thin(x, 210, x + d * 40, 170, INK, 6) + thin(x, 210, x + d * 40, 250, INK, 6) for x, d in ((200, 1), (600, -1)))
+    + thin(200, 420, 600, 420, INK, 6) + ''.join(thin(x, 420, x + d * 40, 380, INK, 6) + thin(x, 420, x + d * 40, 460, INK, 6) for x, d in ((200, -1), (600, 1)))
+    + dashed([(200, 120), (200, 500)], RED, 3) + dashed([(600, 120), (600, 500)], RED, 3) + T(400, 560, 'the red lines show: the same length', 's'))
+def candle(x, y): return rect(x - 10, y - 40, 20, 40, '#fffdf5', 3) + el(x, y - 58, 9, 18, '#ffb347')
+put(U, 'expl.3', title('A lens makes an upside-down picture') + thin(40, 320, 760, 320, GREY, 2) + candle(170, 320) + el(400, 320, 18, 95, '#bfe3f5') + rect(651, 210, 10, 220, '#d9dde6', 3)
+    + g(candle(0, 0), 656, 320, 1, 180) + wl([(170, 240), (400, 240), (651, 407)], '#e8a317', 4) + wl([(170, 240), (400, 320), (651, 407)], '#e8a317', 4)
+    + dot(520, 320, 5) + T(520, 350, 'focus', 's') + T(170, 390, 'candle', 's') + T(400, 450, 'lens', 's') + T(656, 480, 'screen', 's'))
+def view(cx, cy, d0, d1, col, r=170):
+    x0, y0 = pol(cx, cy, r, d0); x1, y1 = pol(cx, cy, r, d1)
+    return f'<path d="M{cx},{cy} L{x0:.0f},{y0:.0f} A{r},{r} 0 {1 if d1 - d0 > 180 else 0} 1 {x1:.0f},{y1:.0f}Z" fill="{col}" opacity=".45"/>'
+put(U, 'expl.9', title('Who sees what')
+    + view(200, 330, -70, 40, BLUE) + view(200, 330, -40, 70, ORG) + el(200, 330, 30, 36, '#9a7b52') + poly([(192, 300), (208, 300), (200, 282)], YEL) + circ(186, 322, 7, '#fff') + circ(214, 322, 7, '#fff') + dot(186, 320, 3) + dot(214, 320, 3) + T(200, 540, 'owl: both eyes see the front', 's')
+    + view(600, 330, -170, 10, BLUE) + view(600, 330, -10, 170, ORG) + el(600, 330, 24, 40, '#a9794a') + dot(578, 330, 5) + dot(622, 330, 5) + T(600, 540, 'deer: nearly all around', 's'))
 
 if __name__ == '__main__':
     os.makedirs(sys.argv[1], exist_ok=True)

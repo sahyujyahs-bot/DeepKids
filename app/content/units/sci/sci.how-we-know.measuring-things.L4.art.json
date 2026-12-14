@@ -3,6 +3,10 @@
   "src": "media/img/sci.how-we-know.measuring-things.L4/expl.1.webp",
   "drawn": true
  },
+ "expl.10": {
+  "src": "media/img/sci.how-we-know.measuring-things.L4/expl.10.webp",
+  "drawn": true
+ },
  "expl.11": {
   "src": "media/img/sci.how-we-know.measuring-things.L4/expl.11.webp",
   "drawn": true
@@ -11,8 +15,20 @@
   "src": "media/img/sci.how-we-know.measuring-things.L4/expl.12.webp",
   "drawn": true
  },
+ "expl.14": {
+  "src": "media/img/sci.how-we-know.measuring-things.L4/expl.14.webp",
+  "drawn": true
+ },
  "expl.16": {
   "src": "media/img/sci.how-we-know.measuring-things.L4/expl.16.webp",
+  "drawn": true
+ },
+ "expl.17": {
+  "src": "media/img/sci.how-we-know.measuring-things.L4/expl.17.webp",
+  "drawn": true
+ },
+ "expl.18": {
+  "src": "media/img/sci.how-we-know.measuring-things.L4/expl.18.webp",
   "drawn": true
  },
  "expl.3": {
@@ -131,6 +147,10 @@
   "src": "media/img/sci.how-we-know.measuring-things.L4/term.37.webp",
   "credit": "OpenStax, University Physics Volume 2 (2016), CC BY 4.0, Figure 9.17"
  },
+ "term.38": {
+  "src": "media/img/sci.how-we-know.measuring-things.L4/term.38.webp",
+  "drawn": true
+ },
  "term.39": {
   "src": "media/img/sci.how-we-know.measuring-things.L4/term.39.webp",
   "drawn": true
@@ -145,6 +165,10 @@
  },
  "term.41": {
   "src": "media/img/sci.how-we-know.measuring-things.L4/term.41.webp",
+  "drawn": true
+ },
+ "term.42": {
+  "src": "media/img/sci.how-we-know.measuring-things.L4/term.42.webp",
   "drawn": true
  },
  "term.43": {
