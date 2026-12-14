@@ -1,6 +1,22 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.sky.solar-system.L5/expl.0.webp",
+  "drawn": true
+ },
  "expl.1": {
   "src": "media/img/sci.sky.solar-system.L5/expl.1.webp",
+  "drawn": true
+ },
+ "expl.10": {
+  "src": "media/img/sci.sky.solar-system.L5/expl.10.webp",
+  "drawn": true
+ },
+ "expl.12": {
+  "src": "media/img/sci.sky.solar-system.L5/expl.12.webp",
+  "drawn": true
+ },
+ "expl.2": {
+  "src": "media/img/sci.sky.solar-system.L5/expl.2.webp",
   "drawn": true
  },
  "expl.3": {
@@ -13,6 +29,10 @@
  },
  "expl.7": {
   "src": "media/img/sci.sky.solar-system.L5/expl.7.webp",
+  "drawn": true
+ },
+ "expl.8": {
+  "src": "media/img/sci.sky.solar-system.L5/expl.8.webp",
   "drawn": true
  },
  "expl.9": {
@@ -183,8 +203,16 @@
   "src": "media/img/sci.sky.solar-system.L5/term.10.webp",
   "drawn": true
  },
+ "term.11": {
+  "src": "media/img/sci.sky.solar-system.L5/term.11.webp",
+  "drawn": true
+ },
  "term.12": {
   "src": "media/img/sci.sky.solar-system.L5/term.12.webp",
+  "drawn": true
+ },
+ "term.13": {
+  "src": "media/img/sci.sky.solar-system.L5/term.13.webp",
   "drawn": true
  },
  "term.14": {
@@ -195,8 +223,16 @@
   "src": "media/img/sci.sky.solar-system.L5/term.15.webp",
   "drawn": true
  },
+ "term.16": {
+  "src": "media/img/sci.sky.solar-system.L5/term.16.webp",
+  "drawn": true
+ },
  "term.17": {
   "src": "media/img/sci.sky.solar-system.L5/term.17.webp",
+  "drawn": true
+ },
+ "term.18": {
+  "src": "media/img/sci.sky.solar-system.L5/term.18.webp",
   "drawn": true
  },
  "term.2": {

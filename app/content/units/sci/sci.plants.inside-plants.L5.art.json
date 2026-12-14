@@ -1,6 +1,94 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.plants.inside-plants.L5/expl.0.webp",
+  "drawn": true
+ },
+ "expl.1": {
+  "src": "media/img/sci.plants.inside-plants.L5/expl.1.webp",
+  "drawn": true
+ },
+ "expl.7": {
+  "src": "media/img/sci.plants.inside-plants.L5/expl.7.webp",
+  "drawn": true
+ },
+ "expl.9": {
+  "src": "media/img/sci.plants.inside-plants.L5/expl.9.webp",
+  "drawn": true
+ },
+ "setup.e1.0": {
+  "src": "media/img/sci.plants.inside-plants.L5/setup.e1.0.webp",
+  "drawn": true
+ },
+ "setup.e2.0": {
+  "src": "media/img/sci.plants.inside-plants.L5/setup.e2.0.webp",
+  "drawn": true
+ },
+ "setup.e2.2": {
+  "src": "media/img/sci.plants.inside-plants.L5/setup.e2.2.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.plants.inside-plants.L5/summary.webp",
+  "drawn": true
+ },
+ "term.0": {
+  "src": "media/img/sci.plants.inside-plants.L5/term.0.webp",
+  "drawn": true
+ },
+ "term.1": {
+  "src": "media/img/sci.plants.inside-plants.L5/term.1.webp",
+  "drawn": true
+ },
+ "term.10": {
+  "src": "media/img/sci.plants.inside-plants.L5/term.10.webp",
+  "drawn": true
+ },
+ "term.11": {
+  "src": "media/img/sci.plants.inside-plants.L5/term.11.webp",
+  "drawn": true
+ },
+ "term.12": {
+  "src": "media/img/sci.plants.inside-plants.L5/term.12.webp",
+  "drawn": true
+ },
+ "term.13": {
+  "src": "media/img/sci.plants.inside-plants.L5/term.13.webp",
+  "drawn": true
+ },
+ "term.14": {
+  "src": "media/img/sci.plants.inside-plants.L5/term.14.webp",
+  "drawn": true
+ },
+ "term.18": {
+  "src": "media/img/sci.plants.inside-plants.L5/term.18.webp",
+  "drawn": true
+ },
+ "term.2": {
+  "src": "media/img/sci.plants.inside-plants.L5/term.2.webp",
+  "drawn": true
+ },
+ "term.20": {
+  "src": "media/img/sci.plants.inside-plants.L5/term.20.webp",
+  "drawn": true
+ },
+ "term.21": {
+  "src": "media/img/sci.plants.inside-plants.L5/term.21.webp",
+  "drawn": true
+ },
+ "term.22": {
+  "src": "media/img/sci.plants.inside-plants.L5/term.22.webp",
+  "drawn": true
+ },
+ "term.3": {
+  "src": "media/img/sci.plants.inside-plants.L5/term.3.webp",
+  "drawn": true
+ },
+ "term.7": {
+  "src": "media/img/sci.plants.inside-plants.L5/term.7.webp",
+  "drawn": true
+ },
+ "term.9": {
+  "src": "media/img/sci.plants.inside-plants.L5/term.9.webp",
   "drawn": true
  }
 }

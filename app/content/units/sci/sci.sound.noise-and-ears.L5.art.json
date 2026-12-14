@@ -1,4 +1,8 @@
 {
+ "expl.1": {
+  "src": "media/img/sci.sound.noise-and-ears.L5/expl.1.webp",
+  "drawn": true
+ },
  "expl.16": {
   "src": "media/img/sci.sound.noise-and-ears.L5/expl.16.webp",
   "drawn": true
@@ -21,6 +25,10 @@
  },
  "expl.8": {
   "src": "media/img/sci.sound.noise-and-ears.L5/expl.8.webp",
+  "drawn": true
+ },
+ "setup.e2.0": {
+  "src": "media/img/sci.sound.noise-and-ears.L5/setup.e2.0.webp",
   "drawn": true
  },
  "summary": {
@@ -75,6 +83,10 @@
   "src": "media/img/sci.sound.noise-and-ears.L5/term.30.webp",
   "drawn": true
  },
+ "term.35": {
+  "src": "media/img/sci.sound.noise-and-ears.L5/term.35.webp",
+  "drawn": true
+ },
  "term.36": {
   "src": "media/img/sci.sound.noise-and-ears.L5/term.36.webp",
   "drawn": true
@@ -85,6 +97,10 @@
  },
  "term.38": {
   "src": "media/img/sci.sound.noise-and-ears.L5/term.38.webp",
+  "drawn": true
+ },
+ "term.39": {
+  "src": "media/img/sci.sound.noise-and-ears.L5/term.39.webp",
   "drawn": true
  },
  "term.43": {

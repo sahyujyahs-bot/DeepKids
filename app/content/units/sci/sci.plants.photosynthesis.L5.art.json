@@ -1,6 +1,38 @@
 {
+ "expl.3": {
+  "src": "media/img/sci.plants.photosynthesis.L5/expl.3.webp",
+  "drawn": true
+ },
+ "expl.7": {
+  "src": "media/img/sci.plants.photosynthesis.L5/expl.7.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.plants.photosynthesis.L5/summary.webp",
+  "drawn": true
+ },
+ "term.0": {
+  "src": "media/img/sci.plants.photosynthesis.L5/term.0.webp",
+  "drawn": true
+ },
+ "term.11": {
+  "src": "media/img/sci.plants.photosynthesis.L5/term.11.webp",
+  "drawn": true
+ },
+ "term.3": {
+  "src": "media/img/sci.plants.photosynthesis.L5/term.3.webp",
+  "drawn": true
+ },
+ "term.4": {
+  "src": "media/img/sci.plants.photosynthesis.L5/term.4.webp",
+  "drawn": true
+ },
+ "term.5": {
+  "src": "media/img/sci.plants.photosynthesis.L5/term.5.webp",
+  "drawn": true
+ },
+ "term.9": {
+  "src": "media/img/sci.plants.photosynthesis.L5/term.9.webp",
   "drawn": true
  }
 }

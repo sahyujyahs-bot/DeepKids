@@ -1,6 +1,22 @@
 {
+ "expl.1": {
+  "src": "media/img/sci.sound.music.L5/expl.1.webp",
+  "drawn": true
+ },
  "expl.10": {
   "src": "media/img/sci.sound.music.L5/expl.10.webp",
+  "drawn": true
+ },
+ "expl.11": {
+  "src": "media/img/sci.sound.music.L5/expl.11.webp",
+  "drawn": true
+ },
+ "expl.14": {
+  "src": "media/img/sci.sound.music.L5/expl.14.webp",
+  "drawn": true
+ },
+ "expl.15": {
+  "src": "media/img/sci.sound.music.L5/expl.15.webp",
   "drawn": true
  },
  "expl.16": {
@@ -21,6 +37,26 @@
  },
  "setup.e1.2": {
   "src": "media/img/sci.sound.music.L5/setup.e1.2.webp",
+  "drawn": true
+ },
+ "term.2": {
+  "src": "media/img/sci.sound.music.L5/term.2.webp",
+  "drawn": true
+ },
+ "term.24": {
+  "src": "media/img/sci.sound.music.L5/term.24.webp",
+  "drawn": true
+ },
+ "term.25": {
+  "src": "media/img/sci.sound.music.L5/term.25.webp",
+  "drawn": true
+ },
+ "term.5": {
+  "src": "media/img/sci.sound.music.L5/term.5.webp",
+  "drawn": true
+ },
+ "term.9": {
+  "src": "media/img/sci.sound.music.L5/term.9.webp",
   "drawn": true
  }
 }

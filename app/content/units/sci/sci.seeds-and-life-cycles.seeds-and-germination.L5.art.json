@@ -7,8 +7,16 @@
   "src": "media/img/sci.seeds-and-life-cycles.seeds-and-germination.L5/expl.1.webp",
   "drawn": true
  },
+ "expl.3": {
+  "src": "media/img/sci.seeds-and-life-cycles.seeds-and-germination.L5/expl.3.webp",
+  "drawn": true
+ },
  "expl.5": {
   "src": "media/img/sci.seeds-and-life-cycles.seeds-and-germination.L5/expl.5.webp",
+  "drawn": true
+ },
+ "expl.7": {
+  "src": "media/img/sci.seeds-and-life-cycles.seeds-and-germination.L5/expl.7.webp",
   "drawn": true
  },
  "intro": {
@@ -197,6 +205,10 @@
  },
  "term.6": {
   "src": "media/img/sci.seeds-and-life-cycles.seeds-and-germination.L5/term.6.webp",
+  "drawn": true
+ },
+ "term.7": {
+  "src": "media/img/sci.seeds-and-life-cycles.seeds-and-germination.L5/term.7.webp",
   "drawn": true
  },
  "term.8": {

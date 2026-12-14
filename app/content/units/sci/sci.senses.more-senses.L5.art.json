@@ -1,4 +1,8 @@
 {
+ "expl.19": {
+  "src": "media/img/sci.senses.more-senses.L5/expl.19.webp",
+  "drawn": true
+ },
  "expl.2": {
   "src": "media/img/sci.senses.more-senses.L5/expl.2.webp",
   "drawn": true
@@ -13,6 +17,14 @@
  },
  "setup.e2.0": {
   "src": "media/img/sci.senses.more-senses.L5/setup.e2.0.webp",
+  "drawn": true
+ },
+ "term.15": {
+  "src": "media/img/sci.senses.more-senses.L5/term.15.webp",
+  "drawn": true
+ },
+ "term.7": {
+  "src": "media/img/sci.senses.more-senses.L5/term.7.webp",
   "drawn": true
  }
 }

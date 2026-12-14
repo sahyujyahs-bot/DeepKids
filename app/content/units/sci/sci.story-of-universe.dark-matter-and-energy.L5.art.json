@@ -1,6 +1,146 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.story-of-universe.dark-matter-and-energy.L5/expl.0.webp",
+  "drawn": true
+ },
+ "expl.1": {
+  "src": "media/img/sci.story-of-universe.dark-matter-and-energy.L5/expl.1.webp",
+  "drawn": true
+ },
+ "expl.12": {
+  "src": "media/img/sci.story-of-universe.dark-matter-and-energy.L5/expl.12.webp",
+  "drawn": true
+ },
+ "expl.17": {
+  "src": "media/img/sci.story-of-universe.dark-matter-and-energy.L5/expl.17.webp",
+  "drawn": true
+ },
+ "expl.2": {
+  "src": "media/img/sci.story-of-universe.dark-matter-and-energy.L5/expl.2.webp",
+  "drawn": true
+ },
+ "expl.3": {
+  "src": "media/img/sci.story-of-universe.dark-matter-and-energy.L5/expl.3.webp",
+  "drawn": true
+ },
+ "expl.6": {
+  "src": "media/img/sci.story-of-universe.dark-matter-and-energy.L5/expl.6.webp",
+  "drawn": true
+ },
+ "expl.7": {
+  "src": "media/img/sci.story-of-universe.dark-matter-and-energy.L5/expl.7.webp",
+  "drawn": true
+ },
+ "intro": {
+  "src": "media/img/sci.story-of-universe.dark-matter-and-energy.L5/intro.webp",
+  "drawn": true
+ },
+ "setup.e1.0": {
+  "src": "media/img/sci.story-of-universe.dark-matter-and-energy.L5/setup.e1.0.webp",
+  "drawn": true
+ },
+ "setup.e1.1": {
+  "src": "media/img/sci.story-of-universe.dark-matter-and-energy.L5/setup.e1.1.webp",
+  "drawn": true
+ },
+ "setup.e2.0": {
+  "src": "media/img/sci.story-of-universe.dark-matter-and-energy.L5/setup.e2.0.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.story-of-universe.dark-matter-and-energy.L5/summary.webp",
   "credit": "NASA / WMAP Science Team · Public domain · Wikimedia Commons"
+ },
+ "term.0": {
+  "src": "media/img/sci.story-of-universe.dark-matter-and-energy.L5/term.0.webp",
+  "drawn": true
+ },
+ "term.1": {
+  "src": "media/img/sci.story-of-universe.dark-matter-and-energy.L5/term.1.webp",
+  "drawn": true
+ },
+ "term.10": {
+  "src": "media/img/sci.story-of-universe.dark-matter-and-energy.L5/term.10.webp",
+  "drawn": true
+ },
+ "term.11": {
+  "src": "media/img/sci.story-of-universe.dark-matter-and-energy.L5/term.11.webp",
+  "drawn": true
+ },
+ "term.13": {
+  "src": "media/img/sci.story-of-universe.dark-matter-and-energy.L5/term.13.webp",
+  "drawn": true
+ },
+ "term.15": {
+  "src": "media/img/sci.story-of-universe.dark-matter-and-energy.L5/term.15.webp",
+  "drawn": true
+ },
+ "term.17": {
+  "src": "media/img/sci.story-of-universe.dark-matter-and-energy.L5/term.17.webp",
+  "drawn": true
+ },
+ "term.19": {
+  "src": "media/img/sci.story-of-universe.dark-matter-and-energy.L5/term.19.webp",
+  "drawn": true
+ },
+ "term.22": {
+  "src": "media/img/sci.story-of-universe.dark-matter-and-energy.L5/term.22.webp",
+  "drawn": true
+ },
+ "term.25": {
+  "src": "media/img/sci.story-of-universe.dark-matter-and-energy.L5/term.25.webp",
+  "drawn": true
+ },
+ "term.26": {
+  "src": "media/img/sci.story-of-universe.dark-matter-and-energy.L5/term.26.webp",
+  "drawn": true
+ },
+ "term.27": {
+  "src": "media/img/sci.story-of-universe.dark-matter-and-energy.L5/term.27.webp",
+  "drawn": true
+ },
+ "term.28": {
+  "src": "media/img/sci.story-of-universe.dark-matter-and-energy.L5/term.28.webp",
+  "drawn": true
+ },
+ "term.29": {
+  "src": "media/img/sci.story-of-universe.dark-matter-and-energy.L5/term.29.webp",
+  "drawn": true
+ },
+ "term.30": {
+  "src": "media/img/sci.story-of-universe.dark-matter-and-energy.L5/term.30.webp",
+  "drawn": true
+ },
+ "term.32": {
+  "src": "media/img/sci.story-of-universe.dark-matter-and-energy.L5/term.32.webp",
+  "drawn": true
+ },
+ "term.34": {
+  "src": "media/img/sci.story-of-universe.dark-matter-and-energy.L5/term.34.webp",
+  "drawn": true
+ },
+ "term.37": {
+  "src": "media/img/sci.story-of-universe.dark-matter-and-energy.L5/term.37.webp",
+  "drawn": true
+ },
+ "term.41": {
+  "src": "media/img/sci.story-of-universe.dark-matter-and-energy.L5/term.41.webp",
+  "drawn": true
+ },
+ "term.6": {
+  "src": "media/img/sci.story-of-universe.dark-matter-and-energy.L5/term.6.webp",
+  "drawn": true
+ },
+ "term.7": {
+  "src": "media/img/sci.story-of-universe.dark-matter-and-energy.L5/term.7.webp",
+  "drawn": true
+ },
+ "term.8": {
+  "src": "media/img/sci.story-of-universe.dark-matter-and-energy.L5/term.8.webp",
+  "drawn": true
+ },
+ "term.9": {
+  "src": "media/img/sci.story-of-universe.dark-matter-and-energy.L5/term.9.webp",
+  "drawn": true
  }
 }
