@@ -279,3 +279,25 @@ create table if not exists public.item_lookups (
   created_at timestamptz not null default now()
 );
 alter table public.item_lookups enable row level security;
+
+-- What each signed-in family opens and for how long, so the founder can see how a new sign-up used the app.
+-- One row per screen opened (kind 'screen', name = the screen, unit, lesson, board or track) and one per time the app
+-- goes to the background (kind 'time', seconds on screen). Nothing the family typed is stored. A family can add rows
+-- for itself and cannot read them back; only the founder reads them (with the service key or the SQL editor).
+create table if not exists public.visits (
+  id      bigint generated always as identity primary key,
+  user_id uuid not null default auth.uid() references auth.users(id) on delete cascade,
+  visit   text not null,                                   -- one per opening of the app, so a stay can be followed
+  at      timestamptz not null default now(),
+  kind    text not null check (kind in ('screen', 'time')),
+  name    text,
+  seconds integer
+);
+create index if not exists visits_user_at on public.visits (user_id, at);
+alter table public.visits enable row level security;
+drop policy if exists "own visits can be added" on public.visits;
+create policy "own visits can be added" on public.visits for insert to authenticated with check (user_id = auth.uid());
+revoke all on public.visits from anon;
+grant insert on public.visits to authenticated;
+-- One family's stay: select at, kind, name, seconds from public.visits
+--   where user_id = (select id from auth.users where email = '<their email>') order by at;

@@ -59,8 +59,10 @@ function sfx(k) {
     SFX[k]();
   } catch (e) {}
 }
-// which screen or lesson is open, for the website's visit counts (nothing the family typed is sent; absent elsewhere)
+// which screen or lesson is open, for the website's visit counts and the founder's table of a family's stay
+// (nothing the family typed is sent; absent elsewhere)
 function track(screen, extra) {
+  window.DK_PLATFORM?.visit?.("screen", screen);
   if (window.gtag) window.gtag("event", "screen_view", { screen_name: screen, ...extra });
 }
 // how long the app was on screen, sent each time it goes to the background or is closed (seconds only)
@@ -71,6 +73,7 @@ function trackVisibleTime() {
     return;
   }
   const seconds = Math.round((Date.now() - visibleSince) / 1000);
+  if (seconds >= 3) window.DK_PLATFORM?.visit?.("time", "", seconds);
   if (window.gtag && seconds >= 3) window.gtag("event", "time_on_app", { seconds, transport_type: "beacon" });
 }
 // finishing something: the winning tune and confetti

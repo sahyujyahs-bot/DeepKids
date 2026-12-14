@@ -76,6 +76,7 @@ function onAct(e) {
     if (t.dataset.age) d.age = +t.dataset.age;
     if (t.dataset.cls) d.cls = +t.dataset.cls;
     if (t.dataset.b) {
+      track("Board: " + t.dataset.b + (t.dataset.way ? " (" + t.dataset.way + ")" : ""));
       const was = d.board;
       d.board = t.dataset.b;
       d.unschool = t.dataset.way === "unschool";

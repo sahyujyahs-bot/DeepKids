@@ -205,9 +205,13 @@
 
   /* ---------- the window.claude the app expects ---------- */
   const caps={};
+  /* ---------- visits: which screens a signed-in family opens and for how long (table "visits", insert only) ---------- */
+  const visitId=Math.random().toString(36).slice(2,10)+Date.now().toString(36);
+  function visit(kind,name,seconds){if(!uid||GUEST)return;try{Promise.resolve(sb.from("visits").insert({user_id:uid,visit:visitId,kind,name:name||null,seconds:seconds??null})).catch(()=>{})}catch(e){}}
+
   function install(){Object.assign(caps,{db:makeDb(),user:makeUser(),sample:(AI===true||(AI&&plusOn()))?makeSample():null,assets:makeAssets(),showcase:makeShowcase(),request:makeRequest(),chats:makeChats(),downloads});
     window.claude=Object.freeze({use:async name=>caps[name]||null});
-    window.DK_PLATFORM={name:"web",edits:makeEdits(),lookup:q=>fn("lookup",{q}),websearch:q=>fn("websearch",{q}),signOut:async()=>{await sb.auth.signOut();location.reload()},user:()=>session?.user||null,plus:()=>({...plus,on:plusOn(),member:memberOn()})};
+    window.DK_PLATFORM={name:"web",visit,edits:makeEdits(),lookup:q=>fn("lookup",{q}),websearch:q=>fn("websearch",{q}),signOut:async()=>{await sb.auth.signOut();location.reload()},user:()=>session?.user||null,plus:()=>({...plus,on:plusOn(),member:memberOn()})};
     if(plus.payments)Object.assign(window.DK_PLATFORM,{upgrade,subscribe,switchPlan,cancelSubscription,refreshPlus:plusStatus})}
 
   /* ---------- without signing in: the family's plan stays on this phone; no database, photos or AI ---------- */
