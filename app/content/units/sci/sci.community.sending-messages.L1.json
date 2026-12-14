@@ -854,16 +854,76 @@
      "kind": "cards",
      "title": "10 carrier cards, to cut out and lay face up on the table",
      "items": [
-      "Voice",
-      "Sign or gesture",
-      "Drum",
-      "Flag or light",
-      "Writing: a note, a card or a book",
-      "Letter by post",
-      "Newspaper",
-      "Radio",
-      "Television",
-      "Phone"
+      {
+       "f": "Voice",
+       "img": {
+        "src": "media/cards/sending-messages-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Sign or gesture",
+       "img": {
+        "src": "media/cards/sending-messages-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Drum",
+       "img": {
+        "src": "media/cards/sending-messages-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Flag or light",
+       "img": {
+        "src": "media/cards/sending-messages-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Writing: a note, a card or a book",
+       "img": {
+        "src": "media/cards/sending-messages-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Letter by post",
+       "img": {
+        "src": "media/cards/sending-messages-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Newspaper",
+       "img": {
+        "src": "media/cards/sending-messages-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Radio",
+       "img": {
+        "src": "media/cards/sending-messages-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Television",
+       "img": {
+        "src": "media/cards/sending-messages-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Phone",
+       "img": {
+        "src": "media/cards/sending-messages-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     },
     {
@@ -872,51 +932,99 @@
      "items": [
       {
        "f": "Tell the whole village that the water supply will stop tomorrow. Many people must hear it soon.",
-       "b": "Works well: a parai drum announcement, a loudspeaker, a radio or a notice board. Not so good: a letter to each house, because it is too slow."
+       "b": "Works well: a parai drum announcement, a loudspeaker, a radio or a notice board. Not so good: a letter to each house, because it is too slow.",
+       "img": {
+        "src": "media/cards/sending-messages-g1-1-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tell a cousin in another city, right now, that you are well. Both people want to talk.",
-       "b": "Works well: a phone call or a video call. Could work: a text message. Not so good: a letter, because it takes days."
+       "b": "Works well: a phone call or a video call. Could work: a text message. Not so good: a letter, because it takes days.",
+       "img": {
+        "src": "media/cards/sending-messages-g1-1-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tell a person who cannot hear that dinner is ready. They are across the table.",
-       "b": "Works well: signing, a gesture or a written note. A drum can be felt through the floor, but it is not a good way to say 'dinner'. Not so good: a radio or a call from another room."
+       "b": "Works well: signing, a gesture or a written note. A drum can be felt through the floor, but it is not a good way to say 'dinner'. Not so good: a radio or a call from another room.",
+       "img": {
+        "src": "media/cards/sending-messages-g1-1-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Keep a family recipe so that it is still there after fifty years.",
-       "b": "Works well: writing it in a notebook or a book. Not so good: a spoken message, which is gone once it is said."
+       "b": "Works well: writing it in a notebook or a book. Not so good: a spoken message, which is gone once it is said.",
+       "img": {
+        "src": "media/cards/sending-messages-g1-1-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Warn fishers far out at sea that a storm is coming. There are many of them.",
-       "b": "Works well: a radio broadcast. Could work: a flag or light signal near the shore. Not so good: a letter."
+       "b": "Works well: a radio broadcast. Could work: a flag or light signal near the shore. Not so good: a letter.",
+       "img": {
+        "src": "media/cards/sending-messages-g1-1-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Send a birthday greeting that a friend can keep in a drawer.",
-       "b": "Works well: a card or a letter. Could work: a text message. Not so good: a drum beat."
+       "b": "Works well: a card or a letter. Could work: a text message. Not so good: a drum beat.",
+       "img": {
+        "src": "media/cards/sending-messages-g1-1-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tell everyone in a city what happened today, with pictures.",
-       "b": "Works well: a newspaper or a television news programme. Could work: a radio programme, which has no pictures."
+       "b": "Works well: a newspaper or a television news programme. Could work: a radio programme, which has no pictures.",
+       "img": {
+        "src": "media/cards/sending-messages-g1-1-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Ask the neighbour a question in a quiet voice and hear the answer.",
-       "b": "Works well: speaking. Could work: a note passed over the wall. Not so good: a loudspeaker."
+       "b": "Works well: speaking. Could work: a note passed over the wall. Not so good: a loudspeaker.",
+       "img": {
+        "src": "media/cards/sending-messages-g1-1-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A railway guard tells the driver to go. The train is long and the platform is noisy.",
-       "b": "Works well: a flag or a whistle. Could work: a light. Not so good: a letter."
+       "b": "Works well: a flag or a whistle. Could work: a light. Not so good: a letter.",
+       "img": {
+        "src": "media/cards/sending-messages-g1-1-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tell one friend the plan for a surprise party, so that nobody else hears.",
-       "b": "Works well: a whisper or a sealed letter. Not so good: a radio or a loudspeaker, because everyone would hear."
+       "b": "Works well: a whisper or a sealed letter. Not so good: a radio or a loudspeaker, because everyone would hear.",
+       "img": {
+        "src": "media/cards/sending-messages-g1-1-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A singer wants her song to reach many homes at the same moment.",
-       "b": "Works well: radio or television. Could work: a live show for a big crowd. Not so good: a letter to each home."
+       "b": "Works well: radio or television. Could work: a live show for a big crowd. Not so good: a letter to each home.",
+       "img": {
+        "src": "media/cards/sending-messages-g1-1-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Send news to a hill village that has no phone signal.",
-       "b": "Works well: a letter by post. Could work: a message carried by someone who is travelling there. Not so good: a phone call."
+       "b": "Works well: a letter by post. Could work: a message carried by someone who is travelling there. Not so good: a phone call.",
+       "img": {
+        "src": "media/cards/sending-messages-g1-1-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

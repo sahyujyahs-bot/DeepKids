@@ -2373,7 +2373,13 @@
       "Cycle family: the cycle rolling down the road",
       "Cycle family: your leg muscles turning the pedals",
       "Cycle family: your breakfast of idli and sambar, stored in your body",
-      "Cycle family: sunlight falling on the rice and lentil plants that made the food",
+      {
+       "f": "Cycle family: sunlight falling on the rice and lentil plants that made the food",
+       "img": {
+        "src": "media/cards/vehicles-and-fuels-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
       "Bullock cart family: the bullock cart rolling along a village road",
       "Bullock cart family: the bullock's muscles pulling the cart",
       "Bullock cart family: the grass and grain that the bullock eats",

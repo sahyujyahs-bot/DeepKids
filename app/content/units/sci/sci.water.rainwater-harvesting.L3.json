@@ -1150,8 +1150,20 @@
       "Johad. A curved earth wall across a slope. It holds monsoon run-off so that it soaks into the ground.",
       "Eri. A tank made by a long earth wall across a gentle slope, with a sluice to the fields below. Eris are built in chains.",
       "Eri. A tank made by a long earth wall across a gentle slope, with a sluice to the fields below. Eris are built in chains.",
-      "Stepwell. A well with stone steps that lead down to the water, whatever the water level.",
-      "Stepwell. A well with stone steps that lead down to the water, whatever the water level.",
+      {
+       "f": "Stepwell. A well with stone steps that lead down to the water, whatever the water level.",
+       "img": {
+        "src": "media/cards/rainwater-harvesting-g1-1-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Stepwell. A well with stone steps that lead down to the water, whatever the water level.",
+       "img": {
+        "src": "media/cards/rainwater-harvesting-g1-1-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
       "Mulch and trees. Leaves, straw and roots cover the soil, slow the rain and let it soak in.",
       "Mulch and trees. Leaves, straw and roots cover the soil, slow the rain and let it soak in.",
       "Bamboo drip pipes. Split bamboo channels lead spring water along a hillside and drip it to the plants.",

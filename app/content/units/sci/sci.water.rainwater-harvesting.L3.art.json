@@ -15,8 +15,20 @@
   "src": "media/img/sci.water.rainwater-harvesting.L3/expl.7.webp",
   "drawn": true
  },
+ "expl.8": {
+  "src": "media/img/sci.water.rainwater-harvesting.L3/expl.8.webp",
+  "drawn": true
+ },
  "intro": {
   "src": "media/img/sci.water.rainwater-harvesting.L3/intro.webp",
+  "drawn": true
+ },
+ "setup.a3.2": {
+  "src": "media/img/sci.water.rainwater-harvesting.L3/setup.a3.2.webp",
+  "drawn": true
+ },
+ "setup.e1.0": {
+  "src": "media/img/sci.water.rainwater-harvesting.L3/setup.e1.0.webp",
   "drawn": true
  },
  "summary": {

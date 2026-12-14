@@ -1362,11 +1362,41 @@
      "kind": "labels",
      "title": "5 sorting labels",
      "items": [
-      "Light",
-      "Colour and pattern",
-      "Food",
-      "Music",
-      "Giving"
+      {
+       "f": "Light",
+       "img": {
+        "src": "media/cards/festivals-around-me-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Colour and pattern",
+       "img": {
+        "src": "media/cards/festivals-around-me-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Food",
+       "img": {
+        "src": "media/cards/festivals-around-me-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Music",
+       "img": {
+        "src": "media/cards/festivals-around-me-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Giving",
+       "img": {
+        "src": "media/cards/festivals-around-me-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     },
     {
@@ -1375,31 +1405,59 @@
      "items": [
       {
        "f": "A row of clay lamps lit by a grown-up on a step at Deepavali",
-       "b": "Light"
+       "b": "Light",
+       "img": {
+        "src": "media/cards/festivals-around-me-g1-1-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A paper star lit by a torch at Christmas",
-       "b": "Light"
+       "b": "Light",
+       "img": {
+        "src": "media/cards/festivals-around-me-g1-1-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Lamps lit on Buddha Purnima",
-       "b": "Light"
+       "b": "Light",
+       "img": {
+        "src": "media/cards/festivals-around-me-g1-1-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A kolam of rice flour at a door at Pongal",
-       "b": "Colour and pattern"
+       "b": "Colour and pattern",
+       "img": {
+        "src": "media/cards/festivals-around-me-g1-1-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A pookalam of petals laid out for Onam",
-       "b": "Colour and pattern"
+       "b": "Colour and pattern",
+       "img": {
+        "src": "media/cards/festivals-around-me-g1-1-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sheer khurma, a sweet dish of vermicelli and milk, at Eid",
-       "b": "Food"
+       "b": "Food",
+       "img": {
+        "src": "media/cards/festivals-around-me-g1-1-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Pitha, cakes of rice flour, at Bihu",
-       "b": "Food"
+       "b": "Food",
+       "img": {
+        "src": "media/cards/festivals-around-me-g1-1-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Bhog, a hot khichuri meal cooked at Durga Puja for everyone who comes",

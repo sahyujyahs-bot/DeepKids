@@ -67,6 +67,10 @@
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L1/setup.a3.1.webp",
   "drawn": true
  },
+ "setup.a3.2": {
+  "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L1/setup.a3.2.webp",
+  "drawn": true
+ },
  "setup.c1.0": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L1/setup.c1.0.webp",
   "drawn": true
@@ -105,6 +109,18 @@
  },
  "setup.g2.1": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L1/setup.g2.1.webp",
+  "drawn": true
+ },
+ "setup.old1.0": {
+  "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L1/setup.old1.0.webp",
+  "drawn": true
+ },
+ "setup.old1.1": {
+  "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L1/setup.old1.1.webp",
+  "drawn": true
+ },
+ "setup.old1.2": {
+  "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L1/setup.old1.2.webp",
   "drawn": true
  },
  "setup.p1.0": {

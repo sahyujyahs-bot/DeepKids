@@ -75,12 +75,160 @@
   "src": "media/img/sci.plants.plants-near-me.L1/8.webp",
   "drawn": true
  },
+ "expl.0": {
+  "src": "media/img/sci.plants.plants-near-me.L1/expl.0.webp",
+  "drawn": true
+ },
+ "expl.1": {
+  "src": "media/img/sci.plants.plants-near-me.L1/expl.1.webp",
+  "drawn": true
+ },
+ "expl.10": {
+  "src": "media/img/sci.plants.plants-near-me.L1/expl.10.webp",
+  "drawn": true
+ },
+ "expl.11": {
+  "src": "media/img/sci.plants.plants-near-me.L1/expl.11.webp",
+  "drawn": true
+ },
+ "expl.12": {
+  "src": "media/img/sci.plants.plants-near-me.L1/expl.12.webp",
+  "drawn": true
+ },
+ "expl.2": {
+  "src": "media/img/sci.plants.plants-near-me.L1/expl.2.webp",
+  "drawn": true
+ },
+ "expl.3": {
+  "src": "media/img/sci.plants.plants-near-me.L1/expl.3.webp",
+  "drawn": true
+ },
+ "expl.4": {
+  "src": "media/img/sci.plants.plants-near-me.L1/expl.4.webp",
+  "drawn": true
+ },
+ "expl.5": {
+  "src": "media/img/sci.plants.plants-near-me.L1/expl.5.webp",
+  "drawn": true
+ },
+ "expl.6": {
+  "src": "media/img/sci.plants.plants-near-me.L1/expl.6.webp",
+  "drawn": true
+ },
+ "expl.7": {
+  "src": "media/img/sci.plants.plants-near-me.L1/expl.7.webp",
+  "drawn": true
+ },
+ "expl.8": {
+  "src": "media/img/sci.plants.plants-near-me.L1/expl.8.webp",
+  "drawn": true
+ },
+ "expl.9": {
+  "src": "media/img/sci.plants.plants-near-me.L1/expl.9.webp",
+  "drawn": true
+ },
  "flow.e1": {
   "src": "media/img/sci.plants.plants-near-me.L1/flow.e1.webp",
   "drawn": true
  },
  "intro": {
   "src": "media/img/sci.plants.plants-near-me.L1/intro.webp",
+  "drawn": true
+ },
+ "setup.a1.0": {
+  "src": "media/img/sci.plants.plants-near-me.L1/setup.a1.0.webp",
+  "drawn": true
+ },
+ "setup.a1.1": {
+  "src": "media/img/sci.plants.plants-near-me.L1/setup.a1.1.webp",
+  "drawn": true
+ },
+ "setup.a1.2": {
+  "src": "media/img/sci.plants.plants-near-me.L1/setup.a1.2.webp",
+  "drawn": true
+ },
+ "setup.a2.0": {
+  "src": "media/img/sci.plants.plants-near-me.L1/setup.a2.0.webp",
+  "drawn": true
+ },
+ "setup.a2.1": {
+  "src": "media/img/sci.plants.plants-near-me.L1/setup.a2.1.webp",
+  "drawn": true
+ },
+ "setup.a2.2": {
+  "src": "media/img/sci.plants.plants-near-me.L1/setup.a2.2.webp",
+  "drawn": true
+ },
+ "setup.a3.0": {
+  "src": "media/img/sci.plants.plants-near-me.L1/setup.a3.0.webp",
+  "drawn": true
+ },
+ "setup.a3.1": {
+  "src": "media/img/sci.plants.plants-near-me.L1/setup.a3.1.webp",
+  "drawn": true
+ },
+ "setup.a3.2": {
+  "src": "media/img/sci.plants.plants-near-me.L1/setup.a3.2.webp",
+  "drawn": true
+ },
+ "setup.a4.0": {
+  "src": "media/img/sci.plants.plants-near-me.L1/setup.a4.0.webp",
+  "drawn": true
+ },
+ "setup.a4.1": {
+  "src": "media/img/sci.plants.plants-near-me.L1/setup.a4.1.webp",
+  "drawn": true
+ },
+ "setup.a4.2": {
+  "src": "media/img/sci.plants.plants-near-me.L1/setup.a4.2.webp",
+  "drawn": true
+ },
+ "setup.ch1.0": {
+  "src": "media/img/sci.plants.plants-near-me.L1/setup.ch1.0.webp",
+  "drawn": true
+ },
+ "setup.ch1.1": {
+  "src": "media/img/sci.plants.plants-near-me.L1/setup.ch1.1.webp",
+  "drawn": true
+ },
+ "setup.ch1.2": {
+  "src": "media/img/sci.plants.plants-near-me.L1/setup.ch1.2.webp",
+  "drawn": true
+ },
+ "setup.e1.0": {
+  "src": "media/img/sci.plants.plants-near-me.L1/setup.e1.0.webp",
+  "drawn": true
+ },
+ "setup.e1.1": {
+  "src": "media/img/sci.plants.plants-near-me.L1/setup.e1.1.webp",
+  "drawn": true
+ },
+ "setup.e1.2": {
+  "src": "media/img/sci.plants.plants-near-me.L1/setup.e1.2.webp",
+  "drawn": true
+ },
+ "setup.g1.0": {
+  "src": "media/img/sci.plants.plants-near-me.L1/setup.g1.0.webp",
+  "drawn": true
+ },
+ "setup.g1.1": {
+  "src": "media/img/sci.plants.plants-near-me.L1/setup.g1.1.webp",
+  "drawn": true
+ },
+ "setup.g1.2": {
+  "src": "media/img/sci.plants.plants-near-me.L1/setup.g1.2.webp",
+  "drawn": true
+ },
+ "setup.p1.0": {
+  "src": "media/img/sci.plants.plants-near-me.L1/setup.p1.0.webp",
+  "drawn": true
+ },
+ "setup.p1.1": {
+  "src": "media/img/sci.plants.plants-near-me.L1/setup.p1.1.webp",
+  "drawn": true
+ },
+ "setup.p1.2": {
+  "src": "media/img/sci.plants.plants-near-me.L1/setup.p1.2.webp",
   "drawn": true
  },
  "summary": {
@@ -91,6 +239,10 @@
   "src": "media/img/sci.plants.plants-near-me.L1/term.0.webp",
   "drawn": true
  },
+ "term.1": {
+  "src": "media/img/sci.plants.plants-near-me.L1/term.1.webp",
+  "drawn": true
+ },
  "term.10": {
   "src": "media/img/sci.plants.plants-near-me.L1/term.10.webp",
   "drawn": true
@@ -98,6 +250,10 @@
  "term.11": {
   "src": "media/img/sci.plants.plants-near-me.L1/term.11.webp",
   "credit": "Vivaan jalan, CC BY, via iNaturalist"
+ },
+ "term.12": {
+  "src": "media/img/sci.plants.plants-near-me.L1/term.12.webp",
+  "drawn": true
  },
  "term.13": {
   "src": "media/img/sci.plants.plants-near-me.L1/term.13.webp",
@@ -127,6 +283,14 @@
   "src": "media/img/sci.plants.plants-near-me.L1/term.19.webp",
   "drawn": true
  },
+ "term.2": {
+  "src": "media/img/sci.plants.plants-near-me.L1/term.2.webp",
+  "drawn": true
+ },
+ "term.20": {
+  "src": "media/img/sci.plants.plants-near-me.L1/term.20.webp",
+  "drawn": true
+ },
  "term.21": {
   "src": "media/img/sci.plants.plants-near-me.L1/term.21.webp",
   "drawn": true
@@ -138,6 +302,10 @@
  "term.23": {
   "src": "media/img/sci.plants.plants-near-me.L1/term.23.webp",
   "credit": "Pranav Chandra Bose, CC BY, via iNaturalist"
+ },
+ "term.24": {
+  "src": "media/img/sci.plants.plants-near-me.L1/term.24.webp",
+  "drawn": true
  },
  "term.25": {
   "src": "media/img/sci.plants.plants-near-me.L1/term.25.webp",
@@ -163,6 +331,18 @@
   "src": "media/img/sci.plants.plants-near-me.L1/term.3.webp",
   "drawn": true
  },
+ "term.30": {
+  "src": "media/img/sci.plants.plants-near-me.L1/term.30.webp",
+  "drawn": true
+ },
+ "term.31": {
+  "src": "media/img/sci.plants.plants-near-me.L1/term.31.webp",
+  "drawn": true
+ },
+ "term.32": {
+  "src": "media/img/sci.plants.plants-near-me.L1/term.32.webp",
+  "drawn": true
+ },
  "term.33": {
   "src": "media/img/sci.plants.plants-near-me.L1/term.33.webp",
   "drawn": true
@@ -175,8 +355,16 @@
   "src": "media/img/sci.plants.plants-near-me.L1/term.35.webp",
   "drawn": true
  },
+ "term.36": {
+  "src": "media/img/sci.plants.plants-near-me.L1/term.36.webp",
+  "drawn": true
+ },
  "term.37": {
   "src": "media/img/sci.plants.plants-near-me.L1/term.37.webp",
+  "drawn": true
+ },
+ "term.38": {
+  "src": "media/img/sci.plants.plants-near-me.L1/term.38.webp",
   "drawn": true
  },
  "term.39": {
@@ -185,6 +373,18 @@
  },
  "term.4": {
   "src": "media/img/sci.plants.plants-near-me.L1/term.4.webp",
+  "drawn": true
+ },
+ "term.40": {
+  "src": "media/img/sci.plants.plants-near-me.L1/term.40.webp",
+  "drawn": true
+ },
+ "term.41": {
+  "src": "media/img/sci.plants.plants-near-me.L1/term.41.webp",
+  "drawn": true
+ },
+ "term.42": {
+  "src": "media/img/sci.plants.plants-near-me.L1/term.42.webp",
   "drawn": true
  },
  "term.43": {
@@ -203,8 +403,20 @@
   "src": "media/img/sci.plants.plants-near-me.L1/term.46.webp",
   "drawn": true
  },
+ "term.47": {
+  "src": "media/img/sci.plants.plants-near-me.L1/term.47.webp",
+  "drawn": true
+ },
+ "term.48": {
+  "src": "media/img/sci.plants.plants-near-me.L1/term.48.webp",
+  "drawn": true
+ },
  "term.5": {
   "src": "media/img/sci.plants.plants-near-me.L1/term.5.webp",
+  "drawn": true
+ },
+ "term.6": {
+  "src": "media/img/sci.plants.plants-near-me.L1/term.6.webp",
   "drawn": true
  },
  "term.7": {

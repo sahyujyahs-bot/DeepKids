@@ -15,6 +15,10 @@
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/flow.e1.webp",
   "drawn": true
  },
+ "setup.e1.1": {
+  "src": "media/img/sci.energy.vehicles-and-fuels.L2/setup.e1.1.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/summary.webp",
   "credit": "Burger · Public domain · Wikimedia Commons"
@@ -158,6 +162,10 @@
  "term.56": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.56.webp",
   "credit": "OpenStax, College Physics for AP Courses (2015), CC BY 4.0, Figure 10.10"
+ },
+ "term.57": {
+  "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.57.webp",
+  "drawn": true
  },
  "term.9": {
   "src": "media/img/sci.energy.vehicles-and-fuels.L2/term.9.webp",
