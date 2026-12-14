@@ -1135,7 +1135,8 @@
     "How many times higher than the one before?"
    ],
    "record": "Fill in the table for 4 and 2 centimetres, and for 8 if the tuner can read it. Then write what you think, what you saw and why.",
-   "safety": "Keep your face away from the ruler when it is flicked. Do not bend a plastic ruler far, because it can snap."
+   "safety": "Keep your face away from the ruler when it is flicked. Do not bend a plastic ruler far, because it can snap.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Halve the Ruler: does half the length double the note?\": stiff plastic ruler of about 30 centimetres, heavy book or block, second ruler or a measuring tape, phone with a free tuner app, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1261,7 +1262,8 @@
     "Average",
     "Steady or jagged? Smooth or rough?"
    ],
-   "record": "Fill in the table of ratings and the averages. Then write what you think, what you saw and why."
+   "record": "Fill in the table of ratings and the averages. Then write what you think, what you saw and why.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The sound sort: do we agree what is pleasant?\": eight cards or slips of paper, steel glass, phone, pencil, rating sheet drawn on paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1342,7 +1344,8 @@
      "what": "Clap an eight-beat cycle, fit a tihai to 8 and then to 10 beats, and write each sum."
     }
    ],
-   "record": "Write each cycle length, the phrase, the rest and the sum. Tick the ones that landed on sam."
+   "record": "Write each cycle length, the phrase, the rest and the sum. Tick the ones that landed on sam.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Land on sam: find a phrase that fits the cycle\": paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1436,7 +1439,8 @@
      "what": "Make the paper string and mark all twelve steps."
     }
    ],
-   "record": "Keep the strip. Write the position of steps 1, 6 and 12, and one sentence about why step 12 is the middle."
+   "record": "Keep the strip. Write the position of steps 1, 6 and 12, and one sentence about why step 12 is the middle.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The fret ladder: twelve steps on a strip of paper\": paper strips or two sheets of A4 paper, ruler with millimetres, masking tape, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1528,7 +1532,8 @@
      "what": "Play the black keys, sing the five note names, and draw the step pattern."
     }
    ],
-   "record": "Write the five note names and the gaps between them. Write one sentence about whether any pair sounded wrong."
+   "record": "Write the five note names and the gaps between them. Write one sentence about whether any pair sounded wrong.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Five notes that never clash: play on the black keys\": phone with a free piano app, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1605,7 +1610,8 @@
      "what": "Tap a beat, leave one out, and see who notices."
     }
    ],
-   "record": "Write how many times you noticed the missing beat out of four, and one sentence about how it felt."
+   "record": "Write how many times you noticed the missing beat out of four, and one sentence about how it felt.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The missing beat: who notices it?\": phone with a free metronome app, helper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1735,7 +1741,8 @@
      "what": "Look for three patterns across all fifteen sounds."
     }
    ],
-   "record": "Keep the table. On day 5, write three patterns and draw one picture."
+   "record": "Keep the table. On day 5, write three patterns and draw one picture.",
+   "art": "A tidy flat-lay on a plain table of everything for \"My sound diary: a week of pleasant and unpleasant sounds\": notebook and a pencil, window or a place. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1855,7 +1862,8 @@
     "Use a single long straw with a sliding plug, like a slide whistle, and mark where the notes are.",
     "Make the pipes from bamboo or steel tubes, and check that the same lengths work."
    ],
-   "your_turn": "Design your own pipe set for a scale of your choice. What did you change to make it more in tune? Is any scale more natural than another?"
+   "your_turn": "Design your own pipe set for a scale of your choice. What did you change to make it more in tune? Is any scale more natural than another?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Build a five-note straw pipe\": six plain drinking straws about 0.6 centimetres wide, scissors, masking tape, ruler with millimetres, phone with a free tuner app. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

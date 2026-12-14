@@ -851,7 +851,8 @@
      "parent": "Your test cannot tell us how galaxies feel the pull of gravity, which acts across empty space, or how sure anyone is of the real border. The astronomers' drifts are measured from tiny shifts in light, and the Milky Way's own dust hides some of the region.",
      "think": "The galaxy map uses pulls of gravity and no ground. Where would your test and the real map differ?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Foil Watershed: where does a border lie when nothing marks it?\": sheet of kitchen foil about 40 centimetres by 30 centimetres, tray with a rim, steel teaspoon, 2 small steel katoris of water, marble or a small ball, small squares of masking tape, little cooking oil on a tissue. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -969,7 +970,8 @@
      "parent": "This test cannot say the pattern is real or false. It only says how surprising it would be if chance alone made it. Nobody agrees yet on how to test a pattern that was noticed first and tested afterwards.",
      "think": "If a pattern turns up in 1 pretend sky out of 100, is it real?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Mustard Seed Sky: can chance draw rows and clumps?\": about 40 mustard seeds, shallow box lid or tray, 2 sheets of white paper that fit the tray, ruler and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1095,7 +1097,8 @@
      "parent": "The test cannot tell us whether black holes really do this. Scientists still argue about it. It only shows why hot gas is hard to gather.",
      "think": "Can heating alone stop star-making, or must the gas also be pushed out?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Shake the Bowl: why must gas be cold to make stars?\": deep steel bowl or a pressure cooker lid turned upside down, shallow plate, 30 whole dry chana or moong, large tray, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1211,7 +1214,8 @@
      "parent": "Astronomers think the angle explains a lot, and probably not everything. Power also matters, and the supply of gas.",
      "think": "If two galaxies look different, how could you tell if it is the angle or the galaxy?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One Engine, Four Names: how a torch inside a tube looks from different sides\": phone with a torch, empty tissue roll or kitchen-roll tube about 10 centimetres long, sheet of white paper, dark room, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1323,7 +1327,8 @@
       "why": "In a room, real causes such as walls and shelves line things up. In the cosmic web, gravity does the lining up. Choosing chance forgets the causes you can see."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Slice Map of Your Home: what a flat picture hides\": measuring tape of 3 metres, squared paper, chair, pencil and 3 colours. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -2036,7 +2041,8 @@
     "Tilt the tray a very little each way. The border moves only a little if it is well found.",
     "Use two colours of water at once, so you can test two points in the same go."
    ],
-   "your_turn": "Make up your own way to find a border with fewer than 6 drops. What did your way need to know first? Could a way that needs no drops at all work?"
+   "your_turn": "Make up your own way to find a border with fewer than 6 drops. What did your way need to know first? Could a way that needs no drops at all work?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Fewest Drops: find a border with as few drops as you can\": 2 fresh sheets of kitchen foil about 40 centimetres by 30 centimetres, tray with a rim, tissue paper, marble, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "spotted": [

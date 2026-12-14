@@ -698,7 +698,8 @@
       "why": "Water has a separate limit for each thing it dissolves. Filling it with salt does not use up its limit for sugar. The salt was fine: it was the same salt that dissolved before. And sugar grains are usually bigger than salt grains, not smaller."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Full Glass Test: how much salt and sugar can water take?\": two clear glasses or clear plastic cups that are exactly the same. Steel tumblers work, third clean glass or cup, tablespoon and a teaspoon from the kitchen, water at room temperature, plain table salt, white sugar, butter knife or a flat stick. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -846,7 +847,8 @@
       "why": "Each warmer glass needed fewer stirs, so warmth made the sugar dissolve faster. The sugar also dissolves in cold water, but it takes much longer. Stirring was the same every time, so it cannot explain the difference."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Cold, Room or Warm: which water dissolves sugar fastest?\": three clear glasses or cups that are exactly the same, one cup of water from the fridge, one cup of water at room temperature, one cup of warm water, white sugar and a teaspoon, stirring spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -941,7 +943,8 @@
       "why": "Warm water can hold only a little more salt than cool water. Boiling water holds only about one tenth more. Sugar is the one that changes a lot with heat."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Does Warm Water Take More Salt?\": two clear glasses or clear plastic cups that are exactly the same. Steel tumblers work, three tablespoons of cool water and three tablespoons of bath-warm water, plain table salt, stirring spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1037,7 +1040,8 @@
       "why": "Cloudy water means tiny bits are floating in it, and they settle when the water is still. A dissolved thing leaves the water clear, even if coloured. Coffee changed the colour and stayed clear, so it dissolved."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Will It Disappear? A kitchen test\": four clear glasses or clear plastic cups, water, half a teaspoon each of: salt, stirring spoon and a torch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1132,7 +1136,8 @@
       "why": "Dissolved salt is in pieces far too small to see, much smaller than the gaps between the threads. The same cloth caught the atta, so it had no big hole. Salt is a solid that has dissolved, not a liquid."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Strain It: can a cloth catch dissolved salt?\": clean, tea strainer and two bowls, glass of water with one spoon of atta stirred in, glass of water with one spoon of salt dissolved in it, two clean teaspoons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1227,7 +1232,8 @@
       "why": "Warm water dissolved all the sugar quickly. Dissolved sugar stays dissolved when you add cold water, because the drink is far below its limit for sugar. Cold water dissolves sugar more slowly, not faster. The lemon's acid does not eat the sugar: the drink is still sweet."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Lemonade That Is Sweet to the Last Sip\": two lemons, sugar, quarter cup of warm water, three cups of cold water, jug, pinch of salt. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1301,7 +1307,8 @@
      "kid": "Add one drop of soap. Shake. Does the oil float up as fast?",
      "parent": "The water turns milky and the oil stays spread out much longer as tiny drops. Soap does not dissolve the oil. It lets very small oil drops stay spread through the water, which is how soap washes oil off a kadai."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Oil and Water: will they ever mix?\": two small clear plastic bottles with tight caps, two tablespoons of cooking or coconut oil, two tablespoons of lemon juice or vinegar, one drop of dish-washing liquid. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1360,7 +1367,8 @@
      "kid": "Look at the used powder on the saucer. Is it still here? Why use hot water?",
      "parent": "Most of the powder is still there, paler because its colour has dissolved away. Hot water dissolves the colour and flavour much faster than cold water."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Coffee or Tea Detective\": cup of filter coffee or tea being made by a grown-up, filter, white saucer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [],
@@ -1786,7 +1794,8 @@
      "art": "Two glasses of filtered water held in front of a white paper, and a saucer of water drying by a sunny window.",
      "caption": "3. Compare against white paper. Leave a spoon of water on a saucer."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Clean the Muddy Water\": glass of water with a spoon of potting soil or mud, cotton cloth, two clear glasses. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1849,7 +1858,8 @@
      "art": "A child shaking a closed jar of sugar and water while another watches the timer.",
      "caption": "2. Time each idea until every grain has gone."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Fastest Sweet Drink\": sugar, spoons, phone timer or a clock with a seconds hand. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

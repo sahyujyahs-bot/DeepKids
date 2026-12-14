@@ -1159,7 +1159,8 @@
      ],
      "parent": "Expected pattern, not a promise. The salt water leaves a dry white crust of tiny grains. The sugar water leaves a clear film that stays sticky or glassy for days. In humid weather ordinary table salt can also stay damp. If both plates are still wet or both sticky after 3 days, that is also a result. It shows that a second clue can fail too. A backup clue is to compare how long each patch stays shiny. Put the plates in the sun by a window if the air is damp. Wash the plates afterwards."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Floating Straw Test: can one number tell clear liquids apart?\": clear plastic tumblers about 6 centimetres wide and 12 centimetres tall, drinking straw with a stiff, pea-sized ball of clay, permanent marker or a ballpoint pen, ruler with millimetres, table salt, sugar. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1255,7 +1256,8 @@
      "parent": "Both mystery chains give 1, 2, 2, 3, which matches library strip 1. But neither is strip 1, and they are not the same as each other: the pieces are the same and the order is different. This is why a library match is checked by a second test.",
      "think": "A pattern match is a strong clue, not a proof. What other clue would you ask for?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Tear at the weak link: fingerprints of paper molecules\": squared paper, pencil, blunt scissors, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1356,7 +1358,8 @@
      "parent": "The wavelength idea: a wave cannot show detail much smaller than its own length. Thick paper is like a long wave, tissue like a short one. Electron waves are far shorter than light waves.",
      "think": "If a thinner paper shows finer detail, what would you need to show the finest detail of all?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Rubbing detective: how fine a detail can a probe show?\": plastic comb, fresh leaf with clear veins, kitchen tissue paper, sheet of ordinary paper, folded sheet of newspaper, soft pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1454,7 +1457,8 @@
      "parent": "Pairs that work: colour with melting point, colour with density, and density with melting point. The magnet picks out only iron, so colour with magnet fails (tungsten and lead) and density with magnet fails (gold and tungsten). Melting point alone gives six different numbers, but it needs a furnace and a very exact thermometer, so a second test is a safety net.",
      "think": "Two tests that fail in different places are worth more than two that fail in the same place. Why?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Pick the tests: six grey and gold-coloured bars\": printed or hand-copied table of six metals, paper and a pencil, six small paper slips marked with the six metal names. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1584,7 +1588,8 @@
      "parent": "Drawing the chit means the amount cannot be guessed from your habits.",
      "think": "A graph made from known liquids lets you read an unknown one. Where else could you use that trick?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A ruler for salt: a graph that decodes a mystery liquid\": your finished straw and clay, clear plastic tumblers, table salt, set of kitchen measuring spoons, small cup of about 100 millilitres, graph paper or squared paper, paper chits and a cup. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1720,7 +1725,8 @@
     "Make a pointer from a paperclip that tips as the gauge rises, so the movement is magnified like the needle of a dial.",
     "Use two gauges, one thick and one thin, and read the difference between them as a second check."
    ],
-   "your_turn": "Invent a gauge of your own that makes one spoonful of salt move further than the plain straw does. Draw it, build it, and test it on plain water and 1 spoonful of salt. Say what you found and what you would try next."
+   "your_turn": "Invent a gauge of your own that makes one spoonful of salt move further than the plain straw does. Draw it, build it, and test it on plain water and 1 spoonful of salt. Say what you found and what you would try next.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A finer gauge: make the straw show smaller differences\": clear plastic tumbler at least 12 centimetres tall, plain straw gauge you built before, thin stirrer, plastic pen cap or a small plastic bottle cap, clay and kitchen tissue, ruler, table salt and a tablespoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

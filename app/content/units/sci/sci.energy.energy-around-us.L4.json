@@ -753,7 +753,8 @@
      "think": "You made more watts than a bulb for a few seconds. Why can you not light a bulb all night this way?",
      "context": "In this step, you draw the results and say what they show. You compare your power with a bulb and a fan."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Stair Power: how many watts are you?\": staircase with a rail and at least 10 steps, phone or watch with a stopwatch, ruler or tape measure, bathroom scale, phone calculator, results table and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -905,7 +906,8 @@
      "think": "If the meter blinks the same number of times on two different days, was the same energy used on both days?",
      "context": "In this step, you compare your measured watts with the rating plate and say what the blinks showed."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Meter Blink: how many watts is each appliance?\": your home's energy meter with a blinking light, phone stopwatch, phone calculator, ceiling fan, results table and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1020,7 +1022,8 @@
      },
      "context": "In this step, you work out how many lifts a chapati holds. You guess first."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Ladder of Lifts: how many joules is that?\": 1 litre bottle of water, apple or a small fruit of about 100 grams, table or shelf about 80 centimetres high, phone stopwatch and a calculator, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1119,7 +1122,8 @@
      },
      "context": "In this step, you work out the energy each appliance uses in a day."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Rating Plate Hunt: the watts in our home\": eight appliances in the home, torch, phone calculator, paper with a table and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1226,7 +1230,8 @@
      },
      "context": "In this step, you turn your times into litres a minute and link the idea to joules and watts."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Litres and Litres a Minute: amount and rate\": 1 litre bottle, tap that you can open a little or a lot, phone stopwatch, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1321,7 +1326,8 @@
      },
      "context": "In this step, you say where the warmth comes from and where it goes."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Where Does the Rest Go? Feel the warmth\": LED bulb in a lamp, your hand, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1441,7 +1447,8 @@
      "context": "In this step, you turn units into chapatis and pick one change for the family."
     }
    ],
-   "safety": "Only look at the meter. Never open the meter box or touch wires. Keep the bill private and do not share its numbers online."
+   "safety": "Only look at the meter. Never open the meter box or touch wires. Keep the bill private and do not share its numbers online.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Bill Detective: where does our electricity go?\": your latest electricity bill, phone calculator, paper and a pencil, your results from the Rating Plate Hunt. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1538,7 +1545,8 @@
      "parent": "A good change comes from checking a number, not from guessing. Accept any change with a reason.",
      "context": "In this step, you improve one rung of your ladder."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Energy Ladder: ten rungs, each ten times bigger\": long strip of paper, pencils and colours, calculator, your results from the stairs. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

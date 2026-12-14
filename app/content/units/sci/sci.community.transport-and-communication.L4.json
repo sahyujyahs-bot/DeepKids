@@ -1123,7 +1123,8 @@
      "parent": "The lines should cross at about 7 or 8 letters. This test cannot tell us about other loops, other codes or other senders, because each change moves the crossing point. 'Fast' has two meanings here: how soon the first part arrives, and how much arrives each second.",
      "think": "A text message by phone starts to arrive almost at once and sends many letters each second. Why would that beat both?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Runner and the Knock Test: which way of sending a message is quicker?\": 2 people of any age, phone stopwatch or a clock with a second hand, paper and pencils, table or a wall, loop that can be walked round inside the home. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1245,7 +1246,8 @@
      "parent": "This test cannot show how much easier a real cart is on a real road, because a real wheel rolls on an axle that has its own rubbing. A wheel adds no power. It saves the energy that dragging wastes on rubbing. Put the bag and pencils away.",
      "think": "A wheel cannot add power. So what does a wheel save?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Drag or roll: how much easier is it to move a load on rollers?\": 1 kilogram bag of rice or dal, rubber band tied, ruler of 30 centimetres, 5 round pencils of the same size, cotton cloth that fits under the bag, smooth table at least 1 metre long, partner of any age. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1329,7 +1331,8 @@
      "parent": "There are 9 × 10 × 10 × 10 × 10 × 10 = 9,00,000 possible numbers. This is more than enough. Computers use longer addresses on the internet.",
      "think": "What would happen to the post if two places had the same number?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sort the post by PIN code\": 12 paper slips, 3 or more sheets of paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1415,7 +1418,8 @@
      "parent": "A signal needs a clear path and a way to be noticed. Fog, night and walls stopped light signals. Radio waves can pass through walls, which is why radio replaced them.",
      "think": "How did the old hill towers and the Chappe towers deal with fog and night?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A torch code across the room\": small torch, 2 people of any age, printed or hand-drawn code table of a few letters, dim room with a clear path from end. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1485,7 +1489,8 @@
      ],
      "think": "If a nerve signal runs up to about 100 metres each second, why does the answer still take a fifth of a second?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Catch the ruler: how fast is your own message system?\": 30 centimetre ruler, partner of any age, table and chair. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1579,7 +1584,8 @@
      "parent": "The messages may have travelled by wire, radio or satellite, far faster than the packet. This is the lesson's main idea: things move at the speed of transport, and patterns move at the speed of signals.",
      "think": "Could the packet have reached you with no messages at all?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One thing, one journey: how did a packet from your home travel here?\": one packed thing from the home, map of India or the world, notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1669,7 +1675,8 @@
     "Use pitch and a tune, as a talking drum or whistled names do.",
     "Send each letter by sound and by light together so the receiver can check."
    ],
-   "your_turn": "Invent your own code. Time it three times against the knock code and say what it cost you."
+   "your_turn": "Invent your own code. Time it three times against the knock code and say what it cost you.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A faster code: send 12 letters across a room more quickly than the knock code\": paper and pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

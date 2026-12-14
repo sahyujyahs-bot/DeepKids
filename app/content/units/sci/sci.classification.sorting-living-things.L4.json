@@ -985,7 +985,8 @@
       "value": 0
      }
     ]
-   }
+   },
+   "art": "A tidy flat-lay on a plain table of everything for \"The Rule Test: which sorting rules break?\": 16 vertebrate animal cards, two sheets of paper, pencil and the results table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1090,7 +1091,8 @@
      "parent": "A good answer: What I think: air-breathing animals who live in water must come to the surface. What I saw: my time was short, and shorter after exercise. Why: lungs hold air, not water, so any animal with lungs must come up to refill. Some animals hold their breath much longer than people, but they all come up. A fish takes oxygen from the water with gills, so she can stay under for ever.",
      "context": "In this step you compare your result with animals who breathe air in water."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Hold Your Breath: why must a dolphin come up for air?\": phone or clock with a seconds hand, chair, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1211,7 +1213,8 @@
      "parent": "A good answer: What I think: the more places water can touch, the faster it works. What I saw: the powder dissolved before the pieces and the pieces before the whole cube. Why: the powder has far more surface touching the water.",
      "context": "In this step you say what you found out."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Lump or Powder: why do gills have so many folds?\": 3 clear glasses, warm tap water, 3 sugar cubes of the same kind, clean cloth, phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1292,7 +1295,8 @@
      "parent": "With 2 to 4 children, each child fills in the table alone first, and then they argue it out. With one child, let the child answer first, and then give your own answer.",
      "context": "In this step you pick the sort that shows family."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Bat, Crow, Cat: which two belong together?\": phone or a book with pictures of a bat, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1371,7 +1375,8 @@
      },
      "context": "In this step you draw and colour matching bones."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Same Bones, Different Jobs: feel your own arm\": phone, paper and three coloured pencils: red. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1450,7 +1455,8 @@
      "parent": "The 8 animals belong to five big groups of animals with no backbone, so there should be 5 piles. Sponges are a sixth group that is not on the cards. These groups are as different from each other as a fish is from a snail.",
      "context": "In this step you check the piles."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"No Backbone: one question for each group\": 8 cards, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1530,7 +1536,8 @@
      },
      "context": "In this step you test what happens if you sort an animal at one stage."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One Animal, Two Shapes: tadpole and caterpillar\": 8 small pieces of paper, pencil or coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1613,7 +1620,8 @@
      "parent": "A good answer draws crocodile and crow on one short branch, and gecko on another. With 2 to 4 children, each child draws a tree of their own, and then they compare where they put the crocodile. Five boxes cannot show this, but a tree can.",
      "context": "In this step you add a surprise to the tree."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Draw the Backbone Family Tree\": big sheet of paper, coloured pencils, 8 small pieces of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1689,7 +1697,8 @@
      "parent": "Old magazines are not needed: hand drawings work as well. Hang the chart where the family can see it. Ask the child to explain one animal to a visitor.",
      "context": "In this step you build the tree."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Wall Chart of the Backbone Family Tree\": big sheet of chart paper or four sheets of paper taped together, coloured pencils or crayons, scissors and tape, pictures of 12 animals from old magazines or drawn by hand. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1755,7 +1764,8 @@
      "kid": "Which clue did you use? Could another animal break it?",
      "context": "In this step you think about how good your rule is."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Write a Rule That Never Breaks\": 24 animal cards from Group Detective, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1819,7 +1829,8 @@
      "kid": "Swap lists. Find an alien who breaks a rule.",
      "context": "In this step you trade lists and find hard cases."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Alien Zoo: sort animals from another planet\": paper and a pencil, coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

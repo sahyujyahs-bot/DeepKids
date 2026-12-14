@@ -1597,7 +1597,8 @@
      "think": "Where did all the extra water go?",
      "parent": "The extra water ran away clean without a job to do. The test does not tell us how much water other jobs, such as a bath, need. Ask the child what else they would measure. Use the caught water to water plants or mop the floor, so that nothing is wasted."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Running Tap Test: how much water does a hand wash really need?\": bucket or a wide basin that fits under the tap, steel tumbler, one-litre bottle or a measuring jug, steel mug, bar of soap or liquid soap, clock or a phone timer, towel and a cloth. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1713,7 +1714,8 @@
      "think": "If a wet cloth cools a tumbler, why might a matka work better on a dry day than a wet one?",
      "parent": "The test does not measure exactly how much cooler the water became, unless you used a thermometer. A matka also seeps through its clay, which is a different way of getting the outside wet."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The wet-cloth cooler: does drying water take warmth away?\": 2 steel tumblers of the same kind, water from the tap, thin cotton cloth, table fan or a breezy window, clock or a phone timer, kitchen thermometer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1793,7 +1795,8 @@
      "think": "If one box in the journey stopped working, what would happen at the tumbler?",
      "parent": "Rain, a river, pumps, pipes, drivers and people all play a part."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Follow the water: from a cloud to my tumbler\": sheet of paper, crayons or pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1884,7 +1887,8 @@
      "think": "Why would a lid be important even for water that has been boiled?",
      "parent": "A lid, a ladle with a long handle, or a tap on the pot, and clean hands. Boiled water can be spoiled again if it is left uncovered."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Dirty hand, clean ladle: keep the pot clean\": 2 steel bowls of clear water, pinch of turmeric powder, long-handled ladle or spoon, plate, cloth. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1949,7 +1953,8 @@
      "think": "If every home in your street did these four things, what would change?",
      "parent": "Let the child choose. Keep the promises small and real, so that they can be kept. Handwashing with soap is never skipped: saving water never means skipping a wash."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The water-saving hunt\": paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2031,7 +2036,8 @@
      "think": "Who should carry the water, and how could a family decide?",
      "parent": "Say plainly that in many such homes the carriers are women and girls. Nothing about water makes it a woman's job."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Feel the weight of water\": one-litre bottle, bucket with a handle, school bag. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2168,7 +2174,8 @@
      "think": "If every home in your street did this, how many buckets would be saved in a week?",
      "parent": "Do not worry about small numbers. The point is that clean water has a second job. Water used for plants or mopping does not need to be fresh from the tap."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Water that still has a job: a five-day rinse bucket\": bucket with a lid or a plate, steel tumbler, pot plant, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2276,7 +2283,8 @@
     "A bottle with a cap pierced by three holes that sprinkles like a shower, held over a bucket.",
     "A big bottle hung from a tree or a hook, with a thin string tied round the neck to tip it."
    ],
-   "your_turn": "Now invent your own hand-wash station. How little water can you use and still get clean hands?"
+   "your_turn": "Now invent your own hand-wash station. How little water can you use and still get clean hands?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A hand-wash station that uses less than a litre\": one-litre plastic bottle with a cap, push pin or a thick needle, string and sticky tape, bucket, mug, soap, turmeric powder. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

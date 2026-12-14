@@ -1122,7 +1122,8 @@
      "think": "If you made the big ball twice as big, what do you think the gap would do?"
     }
    ],
-   "backup": "If puffed rice does not stick, wet the dough a little more. Or use dry rava and compare the size of the coated patch on each ball instead of counting pieces."
+   "backup": "If puffed rice does not stick, wet the dough a little more. Or use dry rava and compare the size of the coated patch on each ball instead of counting pieces.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Greedy Clump: does a big sticky ball gather puffed rice faster than a small one?\": roughly 100 grams of atta, steel plate or thali about 25, puffed rice, ruler or a 30 centimetre strip of paper, bowl of water, paper and a pencil, dustbin or a covered bin. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1249,7 +1250,8 @@
      "parent": "Nothing to clear up."
     }
    ],
-   "backup": "If the pump hardly warms, use a pump for a football or a larger tyre and pump faster. If you have no pump at all, do only the rubbing-hands try and say plainly that it is a different way of making heat."
+   "backup": "If the pump hardly warms, use a pump for a football or a larger tyre and pump faster. If you have no pump at all, do only the rubbing-hands try and say plainly that it is a different way of making heat.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Squeezed air gets warm: why the middle of the cloud heated up\": bicycle hand pump, bicycle tyre or a football that can take more air, watch or a phone with a clock, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1574,7 +1576,8 @@
      "parent": "The string starts at the gathering of the cloud into the Sun and planets. The cloud's dust is older, and science has no firm answer to what came before.",
      "think": "If you added all the stories of people on the string, how much of it would still be empty?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A string for 4.6 billion years: where do the Moon, a Bengaluru rock and the dinosaurs fall?\": 4.6 metres of string, measuring tape or a ruler, small paper flags or sticky notes, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1691,7 +1694,8 @@
      "parent": "Counting halvings backwards is how a real clock gives an age. A real atom clock cannot be sped up or slowed down by heat, cold or squeezing. Shaking changes nothing about real atoms.",
      "think": "What would you need to know about a real grain before its clock could tell you its age?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A clock made of paper squares: how counting what is left tells the time\": 64 small squares of paper, pencil, steel bowl or a box with a lid, tray or plate, sheet of squared paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1806,7 +1810,8 @@
      "parent": "The tray shows only that a harder hit makes a larger hole. Scientists use crater counts to estimate the ages of surfaces, and they still argue about whether the Moon had a sudden burst of crashes.",
      "think": "If a crater is very large, what do you think hit it?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Crater tray: how does the way something falls change the hole it makes?\": steel tray or a large plate with a rim, about 1 kilogram of flour or rava, tablespoon of cocoa powder or turmeric, 3 marbles, ruler, newspaper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1893,7 +1898,8 @@
      "parent": "There is no right answer to the last question. Some families will say yes, some will say the stories are for faith, and some will say they are not sure. Let your child think and do not hurry the end.",
      "think": "Which question do you most want answered, and who could answer it?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Stories of how the world began: collect two and compare what each one asks\": paper and a pencil, two people. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2058,7 +2064,8 @@
      "parent": "The Moon's craters are a record of the leftover lumps that were still crashing about in the young solar system. Some scientists think there was a burst of crashes at one time, and others think the crashes tailed off slowly. Both views are given on the explanation card.",
      "think": "Where did the Moon's material come from? What would your drawings look like if the Moon had no craters at all?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A week of Moon watching: the Moon's face, evening by evening\": notebook and a pencil, safe place with a clear view of the evening sky, calendar or a phone, binoculars. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2182,7 +2189,8 @@
     "Tie the capsule under a cloth or plastic bag parachute to slow the fall.",
     "Make the capsule out of a crumple-able material, such as a paper cone, that squashes and takes the shock instead of the biscuit."
    ],
-   "your_turn": "Design your own capsule using only things at home, and test it three times. Which part of your design protects the biscuit most? Do you think any design could protect it from any fall?"
+   "your_turn": "Design your own capsule using only things at home, and test it three times. Which part of your design protects the biscuit most? Do you think any design could protect it from any fall?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A sample capsule: bring a rock home from an asteroid without breaking it\": 3 plain biscuits, small plastic tub with a lid, cotton wool, rubber bands, plastic bag or a cloth, measuring tape or a metre ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

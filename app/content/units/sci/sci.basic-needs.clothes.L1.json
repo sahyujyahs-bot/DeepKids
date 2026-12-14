@@ -1906,7 +1906,8 @@
      "think": "If wool slowed heat getting in to the ice, what is the wool doing for you on a cold day?",
      "parent": "The wool slows the room's heat from reaching the ice, and it slows your body's heat from leaving you. The test used ice, not a body. It does not tell us which cloth holds the most heat. Ask the child to design a test to compare two cloths."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sweater and Ice Test: which ice cube melts first?\": 2 ice cubes of the same size, 2 steel plates of the same size, woollen sock or a woollen cap, clock or a phone timer, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -2017,7 +2018,8 @@
      "think": "What cloth would be best for a day that is hot and rainy?",
      "parent": "Cotton soaks up sweat so that it can dry and cool us. A raincoat keeps water out, but it also keeps sweat in. The test shows a drop of water, and not a whole rainy day."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Which cloth lets water through? Cotton, a raincoat piece and wool\": piece of an old cotton cloth, piece of raincoat cloth, piece of a woollen sock or sweater, teaspoon, 3 steel plates, small cup of water, clock or phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -2097,7 +2099,8 @@
      "think": "A cloth is just a cloth. Who decides who wears it?",
      "parent": "Who wears what is a custom. Customs differ from place to place and change over time."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Whose clothes? Home clothes that anyone can wear\": paper and a pencil, crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2198,7 +2201,8 @@
      "parent": "Clothes put away damp can grow mould, which is a fungus. Check that the cloth is dry all through, including the hems.",
      "wait": "Leave the cotton cloth to dry for a few hours, then fold it"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Care labels: how to wash and keep cotton and silk\": small cotton cloth, bucket of water and a bar of soap, washing line or a hanger, scrap of silk cloth, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2289,7 +2293,8 @@
      "think": "A shirt is a lot of threads, and each thread is a lot of fibres. What is a shirt made of, really?",
      "parent": "A magnifying glass helps if you have one. Fibres are the thin strands. Twisting them is spinning. Crossing threads is weaving."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Weave a paper cloth, and pull a thread from a real one\": 2 sheets of coloured paper of different colours, scissors, ruler and a pencil, sticky tape, old cotton cloth with a frayed edge. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2366,7 +2371,8 @@
      "think": "Clothes with a label from a factory still began as oil that came from the ground. What does that tell you?",
      "parent": "Synthetic fibres are made from oil, which is pumped out of the ground. Nothing in a factory begins from nothing."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Label detectives: where did my clothes begin?\": 5 pieces of clothing that have labels, 3 sheets of paper marked Plant. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2494,7 +2500,8 @@
      "think": "Do you choose your clothes, or does the weather choose them for you?",
      "parent": "If all five days had the same weather, compare with a different place, as above. The diary shows that people choose clothes for the weather. It does not show everything, because custom and comfort also matter."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My weather and clothes diary\": notebook or sheets of paper stapled together, pencil and crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2596,7 +2603,8 @@
     "A shield of newspaper rubbed with cooking oil, with the edges folded to make a drip line.",
     "A cap with a long peak and a hanging back flap, so that the water runs behind the child."
    ],
-   "your_turn": "Now invent your own rain shield. Test it with the sprinkle. How did you keep the water out, and keep the arms free?"
+   "your_turn": "Now invent your own rain shield. Test it with the sprinkle. How did you keep the water out, and keep the arms free?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A rain shield for a paper child\": paper child about 8 centimetres tall, clear plastic carry bag, newspaper, big leaf, sticky tape and string, tray or a big plate, cup of water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

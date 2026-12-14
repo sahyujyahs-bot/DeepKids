@@ -800,7 +800,8 @@
      "think": "If the first bulb in a row does not use up the electricity, what makes the bulbs dim?",
      "context": "This is the last step of Bulb Teams. You explain your results."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Bulb Teams: bulbs in a row or side by side?\": 2 fresh AA cells in a holder, 3 torch bulbs, about 8 insulated wires with bare ends or crocodile clips, 2 or 3 spare torch bulbs from the same packet, room that can be made dim, results table and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -942,7 +943,8 @@
      "think": "If a bulb works both ways, but an LED works one way, what must be different inside an LED?",
      "context": "This is the last step of Which Way Round. You explain your results."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Which Way Round? A bulb and an LED\": 2 AA cells in a holder, 1 coin cell of 3 volts, 2 red LEDs, sticky tape, results table and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1026,7 +1028,8 @@
      "parent": "Mistakes are useful. A drawing with a gap, or a cell drawn with no wire to it, will not light. Let them find the fault themselves.",
      "context": "In this step, you build a circuit from someone else's diagram, as an engineer would."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Draw It Like an Engineer: circuit diagrams\": paper, circuit parts from Bulb Teams. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1110,7 +1113,8 @@
      "parent": "A strong answer says that more lead in the loop holds back the flow more, so less current reaches the bulb. A fan regulator and a light dimmer do the same job, in cleverer ways.",
      "context": "In this step, you explain why the lead made the bulb dim."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Pencil Dimmer: slide the clip, change the glow\": soft pencil, 2 AA cells in a holder, craft knife or a blade, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1192,7 +1196,8 @@
      "parent": "A fuse or MCB protects the wires, but it does not protect a person who touches a live wire. Only an adult resets an MCB, and only after finding out why it tripped.",
      "context": "In this step, you find the fuse or MCB box in your home."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Fuse Test: why a fuse is a thin wire\": fine steel wool, 9 volt battery, metal tray or a steel plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1285,7 +1290,8 @@
      },
      "context": "In this step, you act out a parallel circuit and break one branch."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Be the Festival Lights: a human circuit\": 4 or 5 people, bag of 20 dry beans. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1399,7 +1405,8 @@
      "think": "What do you have to give up to have a string where every bulb has its own path?",
      "context": "In this step, you compare the string with a series string, and decide which is better for a festival."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Build a Three-Bulb Festival String\": 2 AA cells in a holder, 3 torch bulbs of 2.5 volts in holders, piece of cardboard about 30 centimetres by 20 centimetres, kitchen foil strips, switch, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1513,7 +1520,8 @@
      "parent": "Claude Shannon showed in 1937 that switch circuits like these can do logic. Computer chips join millions of tiny switches in rows and side by side.",
      "context": "In this step, you design your own switch circuit."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two Doors, One Bell: switches in a row and side by side\": 2 AA cells in a holder, torch bulb, wires, 2 switches, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

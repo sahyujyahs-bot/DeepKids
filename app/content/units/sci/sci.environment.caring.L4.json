@@ -1257,7 +1257,8 @@
       "why": "The sprig that could drink replaced the water its leaves lost. The sprig in dry air had nothing to replace it, and no sprig in this test lay on a wet cloth in the sun."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Three Sprigs Test: which sprig droops first, and what does that teach about a new sapling?\": fresh bunch of coriander, tumbler, steel plates, steel or plastic bowl big enough, clean thin cloth or handkerchief, scraps of paper and a pen, clock or phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1512,7 +1513,8 @@
      "adult": false,
      "think": "Whose care do you depend on that you have never thanked?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Who looks after this place? A walk through a shared place\": paper and a pencil, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1615,7 +1617,8 @@
      "parent": "If your child lives somewhere with no land, the plan is still real: choose a pot, a lobby plant or a school sapling. The three carers and the count are what matter.",
      "think": "If a tree needs three years of care, who is really planting it?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Plan your own Van Mahotsav: which tree, which place and who will look after them for three years?\": large sheet of paper and a pencil, local tree guide or a list of native trees. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1709,7 +1712,8 @@
      ],
      "think": "If a clean-up cleans what has already arrived, what would stop new litter from arriving?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Where did this packet come from? Tracing the source of litter\": six clean, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1793,7 +1797,8 @@
      "adult": false,
      "think": "What would you want to know about this patch before anyone plants trees here?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Open land, looked at closely: ten minutes at one patch\": paper and a pencil, clock or phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2018,7 +2023,8 @@
      ],
      "think": "Who will water the seedlings if you are away for a week?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Fourteen days of care: a rota for a cup of methi seedlings\": plastic or steel container about 10 centimetres across with a few holes in the base, potting soil or compost, 12 methi, dry leaves, paper and a pencil, bright shelf or windowsill out of strong midday sun. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2144,7 +2150,8 @@
     "Ask a neighbour or a friend to look in on the plant on the second day, and offer to do the same for them. Shared care is also a solution.",
     "Combine two fixes, such as a mulch and a shady spot, and test them against one fix alone."
    ],
-   "your_turn": "Invent your own fix from things at home and test it against a cup with no fix. What did you change, what stayed the same and what did you find?"
+   "your_turn": "Invent your own fix from things at home and test it against a cup with no fix. What did you change, what stayed the same and what did you find?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A thirst-proof plant: keep soil damp for three days while no one is home\": two identical cups, two cups of soil, tumbler of water, strip of cotton cloth about 30 centimetres long, dry leaves or shredded newspaper, clear plastic bag with two pencils or sticks, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

@@ -952,7 +952,8 @@
      ],
      "think": "If a cold passes along a chain of people, whose fault is it?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Powder Chain Test: how does flour pass from hand to hand?\": 2 tablespoons of flour, 2 clean steel tumblers, dark cloth or a sheet of black or dark paper, damp cloth and a dry clean cloth, tray or a newspaper, soap and a tap. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1091,7 +1092,8 @@
       "why": "Soap lifts the sticky mix off the skin, and the water rinses it away. If you chose another answer, look at the paper marks again."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Water or soap: which cleans a floury, oily hand better?\": 1 teaspoon of flour on a saucer, about 4 drops of cooking oil, sink with a tap, 2 sheets of black or dark paper, clean towel and a phone or clock that shows seconds, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1183,7 +1185,8 @@
      ],
      "think": "Why is the palm of your hand a worse cover than the elbow?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The sneeze map: where do the droplets land?\": small spray bottle or plant mister, 3 sheets of white paper, long-sleeved shirt or a dupatta, ruler or a tape measure. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1259,7 +1262,8 @@
      "adult": false,
      "think": "Which step do you think people forget most?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The 20-second wash: draw the steps and practise\": sheet of paper and crayons, soap, phone or a clock with seconds. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1349,7 +1353,8 @@
      ],
      "think": "Is anyone to blame for the cold passing along the chain?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The paper chain: who gave it to whom?\": strips of old newspaper or coloured paper, glue or paper tape, pen, pair of scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1447,7 +1452,8 @@
      ],
      "think": "Who works to keep a whole town's water clean?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Dip or pour: keeping the drinking water clean\": 2 clear tumblers or steel katoris of clean tap water, pinch of flour, long-handled spoon or a ladle, saucer or plate as a cover. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1528,7 +1534,8 @@
      ],
      "parent": "Real calls to 112 are only for real emergencies. Practise with the cardboard phone."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Who helps when I am ill? A helper map and a pretend call\": sheet of paper and crayons, cardboard rectangle as a pretend phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1596,7 +1603,8 @@
      "adult": false,
      "think": "Why is nobody to blame for catching a cold?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A kind note for a friend who is ill\": sheet of paper or a card and crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1734,7 +1742,8 @@
      ],
      "think": "Why does one person's washing help other people too?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My handwashing chart: five days of soap\": sheet of paper, pencil and crayons, soap near the tap. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1848,7 +1857,8 @@
     "Use a bottle with a squeezable cap so that each squeeze gives one small pour.",
     "Place the bucket under the bottle so that nothing spills. Use a hook or a string, hung by a grown-up at the right height for children. Nobody climbs on a stool."
    ],
-   "your_turn": "Design your own handwashing place with only one litre of water. How many people can it serve? What would you change for a village school with a hundred children?"
+   "your_turn": "Design your own handwashing place with only one litre of water. How many people can it serve? What would you change for a village school with a hundred children?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A handwashing place that uses only one litre of water\": one-litre measuring jug or a bottle, mug, bar of soap on a string, string, nail or a skewer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

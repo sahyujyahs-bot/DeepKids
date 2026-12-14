@@ -1044,7 +1044,8 @@
      ],
      "parent": "The test cannot tell us which choice is right. It shows how facts and values work together. Ask what other fact would change each person's mind. A made-up case does not prove how real marshes behave."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Same Facts Test: do the same facts give everyone the same choice?\": paper, pencils, second sheet, two or more people. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1301,7 +1302,8 @@
      "parent": "The part left behind is the value. A question about what to do usually needs both: facts first, and then a judgement.",
      "think": "When you turn a should question into an is question, what do you leave behind?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Is or Should? Sorting twelve questions into two heaps\": 12 strips of paper, pencil, big sheet of paper with two columns drawn. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1380,7 +1382,8 @@
      "adult": false,
      "think": "Who spoke for the chair that nobody picked?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The empty chair: speaking for those who are not at the table\": 2 or more people, 3 or more chairs or cushions, paper labels and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1459,7 +1462,8 @@
      "adult": false,
      "think": "Did saying the other side first change how you feel about your own choice?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Say it back: stating the other side's best reason\": 2 people, timer or a phone clock, paper and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1577,7 +1581,8 @@
      "adult": false,
      "think": "What did you learn about the choice that no single fact could tell you?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The choice diary: five days of watching one real choice\": notebook or stapled sheets, pencil, two grown-ups or friends. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1665,7 +1670,8 @@
     "A trial period: build the road in a small test stretch first and look at what happens to the birds and the fish catch before building more.",
     "An empty seat at every meeting, with a named person whose job is to speak from the facts for the marsh."
    ],
-   "your_turn": "Invent your own way of deciding and test it on the Beach Lights case. What does your plan do better than the usual ways? What does it do worse? Is there any plan that is completely fair to everyone?"
+   "your_turn": "Invent your own way of deciding and test it on the Beach Lights case. What does your plan do better than the usual ways? What does it do worse? Is there any plan that is completely fair to everyone?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A fair way to decide: design a table with room for those who cannot speak\": paper, sheet. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "spotted": [

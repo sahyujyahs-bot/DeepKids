@@ -642,7 +642,8 @@
       "why": "Chocolate solidifies a little below the warmth of your body, so the fridge is cold enough. Water freezes only at 0 degrees Celsius, so it needs the freezer."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Melting Race: which solid melts first?\": steel plate, one ice cube from the freezer, one small square of plain chocolate, half a teaspoon of butter, half a teaspoon of coconut oil, short candle, wide steel bowl or a vessel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -787,7 +788,8 @@
      }
     }
    ],
-   "safety": "Cold steel can stick to a wet finger. Dry your hands, and touch only the outside of the tumblers, through a cloth."
+   "safety": "Cold steel can stick to a wet finger. Dry your hands, and touch only the outside of the tumblers, through a cloth.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Freezer Watch: where does the ice start, and which tumbler freezes first?\": small steel tumbler, plastic tumbler or cup of about the same size, water from the same jug, space in the freezer, steel spoon, clock or a phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -865,7 +867,8 @@
      ],
      "parent": "Both melt. The ice makes your tongue feel cold, because warmth is leaving your tongue to melt it. Don't explain melting points yet. The melting race comes next."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Melt It on Your Tongue: chocolate or ice?\": one small piece of chocolate, one small chip of ice, glass of water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -963,7 +966,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Wax Drops: watch hot wax turn solid\": candle, steel plate, steel katori of cold water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1034,7 +1038,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Home Hunt: what melts, and where?\": sheet of paper with four columns: in the room, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1130,7 +1135,8 @@
      ],
      "parent": "After they answer, tell your child: salt lets ice melt even when the ice is cold. A little ice melted round the thread, then froze again over it and held it. Melting ice takes warmth from everything around it. With salt, more ice melts, so the mix of ice and salt gets colder than plain ice. That is how kulfi makers get their ice cold enough to freeze kulfi."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Lift an Ice Cube with a Thread\": ice cube in a small katori of water, piece of cotton thread, pinch of salt. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1530,7 +1536,8 @@
      ],
      "parent": "The juice lolly is usually a little softer. The sugar in the juice means it must get colder than plain water to freeze hard. The outside melts first, because it touches the warm air and your warm mouth."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Make Your Own Ice Lollies\": three small steel cups or paper cups, fruit juice, plain water, three ice cream sticks or steel teaspoons, space in the freezer, bowl of warm water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1612,7 +1619,8 @@
      ],
      "parent": "A thick wrap slows down the warmth from the room as it moves into the ice. A woollen sock keeps ice cold for the same reason it keeps feet warm: warmth moves through it slowly."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Slow-Melt Challenge: keep an ice cube solid for longest\": ice cubes of the same size, newspaper, steel plate, clock or a phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1701,7 +1709,8 @@
      ],
      "parent": "The chocolate may look a little dull or streaky. That is its fat setting in a new pattern, and it is still good chocolate."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Chocolate Shapes: melt it, shape it, set it\": bar of chocolate, small steel bowl, moulds: an ice tray, spoon, space in the fridge. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

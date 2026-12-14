@@ -1211,7 +1211,8 @@
       "why": "11 degrees times 4 minutes is 44 minutes, and a place to the west has its noon later. Your own numbers will be close to the rule and not exact, because the longitudes are rounded and sunrise times are rounded to the minute. If you chose 11 minutes, remember that each degree is 4 minutes."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Midday Hunt: when is the middle of the day in five cities?\": phone, paper and a pencil, calculator, clock or the phone's clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1364,7 +1365,8 @@
       "why": "A ball turns at a steady rate, so equal gaps round the ball mean equal gaps in time. If you chose longer or random, remember that each sixth of a turn takes the same time."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Lamp and Ball: how the Earth's spin makes noon travel\": plain ball or a rubber ball, torch that runs on batteries, marker pen, 6 small paper dots or round stickers, strip of paper about 2 centimetres wide and long enough, scissors, dark room. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1466,7 +1468,8 @@
      ],
      "think": "If everyone agreed to start from a different line, what would change on your orange? What would stay the same?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A globe on an orange: poles, equator, Tropic and meridians\": large orange, marker pen, piece of string about 60 centimetres long, ruler, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1561,7 +1564,8 @@
      "parent": "Kolkata and Dwarka are close to the line, and with rounded numbers it is a good question. Both lie just south of it, at about 22.6 and 22.2 degrees North. The Tropic crosses the middle of India.",
      "think": "Dwarka and Kolkata are both near the line. Which side of it does each fall on?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Where in India? Plot eight cities from two numbers\": sheet of paper, ruler and a pencil, coloured pencils, atlas or a phone map. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1653,7 +1657,8 @@
      ],
      "think": "Why would a family far away be glad to know the time difference before they make a call?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The time-zone ruler: what time is it there?\": long strip of paper, ruler and a pencil, coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1740,7 +1745,8 @@
      ],
      "think": "Is a line that people chose less real than the equator? What does 'real' mean?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Choose the zero line: a vote on where longitude starts\": globe, paper slips, pencil, two or more people. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1901,7 +1907,8 @@
      "parent": "What this cannot tell us: how the Sun's time changes over a whole year, which needs more than a week. A project can take more than seven days. If a day is missed, just look up the missing date later.",
      "think": "If you moved 4 degrees east, how would the middle of your day change?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A week of Sun time: the sunrise and sunset diary\": notebook, pencil, phone or a daily newspaper with sunrise and sunset times, calculator or paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2009,7 +2016,8 @@
     "Use one clock for trains and flights, and let each state choose its own working hours.",
     "Move the clock by an hour for a few months each year in the east, as some other countries do."
    ],
-   "your_turn": "Make your own plan for a wide country. What would you change first? Who would you ask before you decided?"
+   "your_turn": "Make your own plan for a wide country. What would you change first? Who would you ask before you decided?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Design a clock for a wide country: one zone, two, or something else?\": paper and a pencil, calculator or paper, map of India. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "ch2",
@@ -2113,7 +2121,8 @@
     "A wheel with the faces of six real people who live in the six places and an hour of the day they usually wake up.",
     "A wheel for an imagined planet that turns at a different speed, with the zones rescaled."
    ],
-   "your_turn": "Build your own time-zone wheel. What did you change to make it easier to read? Which of your places surprised you?"
+   "your_turn": "Build your own time-zone wheel. What did you change to make it easier to read? Which of your places surprised you?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Build a time-zone wheel from two paper plates\": two paper plates, brass paper fastener, pencil and a ruler, coloured pencils, scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

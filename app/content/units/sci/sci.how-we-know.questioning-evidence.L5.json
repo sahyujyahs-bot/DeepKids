@@ -1062,7 +1062,8 @@
      "parent": "Expected pattern, not a promise. In knowing rounds the key may often pick the right tumbler, sometimes 9 or more of 12. In blind rounds it should be right about 4 times in 12, and anything from 1 to 7 would not be surprising. By calculation, 7 or more right in 12 by chance happens about 7 times out of 100. The test says nothing against the honesty of anyone who uses such a method. Small movements that follow what a person expects are well recorded, but are stronger in some people than in others.",
      "think": "If knowing moved your hand, what other tests need the tester not to know?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Key and Thread Blind Test: does a hanging key find a hidden cap when nobody in the room knows?\": thread about 30 centimetres long with a house key tied, three steel tumblers turned upside down, bottle cap or a disc of card cut out, die, paper and a pencil, two or more people. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1418,7 +1419,8 @@
      "parent": "Slip 4 is the one most argued over: some plant scientists say plants learn, and others call the results automatic responses. A frontier claim can become settled, and a fringe claim can turn out right now and then.",
      "think": "What would it take to move a frontier claim into the settled box?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Three Boxes: settled, at the frontier, or fringe?\": ten paper slips, three paper labels: settled, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1517,7 +1519,8 @@
      "parent": "Some adverts can be marked in more than one way, and that is fair. The aim is to ask better questions, not to score a perfect mark.",
      "think": "Which sign would you look for first in a headline?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Spot the Signs: five adverts, five warning signs\": sheet of paper, pencil, list of the five signs. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1605,7 +1608,8 @@
      "parent": "Some people hold that it is not always easy to tell the kinds apart. Accept any answer with a reason.",
      "think": "Have you ever slid from vada into jalpa in an argument?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Vada, Jalpa or Vitanda? Which kind of debate is it?\": sheet of paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1698,7 +1702,8 @@
       "why": "A pattern found by trying many cuts may be luck. A fresh test, and a plan written before looking, are the guards against it."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Many Ways to Cut the Numbers: finding a pattern that is only luck\": paper and a pencil, calculator, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1838,7 +1843,8 @@
      "parent": "Expected pattern, not a promise: times often rise over the days from practice, and the tuned and plain averages should be close. A gap of a few seconds either way would not be surprising with only four days of each. This is a small test and proves nothing about real bands or any person's remedies.",
      "think": "What would make you believe that a band works, and what would make you doubt it?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Tuned Band Test: does a made-up band change how long you stand on one leg?\": two paper strips, 8 small paper slips marked tuned or plain, clock or phone with seconds, mat, notebook and pencil, helper who does not tell you which band is which. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1940,7 +1946,8 @@
     "The cups are numbered, and the placement is written on a slip sealed in an envelope that stays closed until all 12 rounds are done.",
     "The holder is given a pencil and paper so that the pick is written down, with no word said aloud that might cue a helper."
    ],
-   "your_turn": "Design a test for a claim you have heard in an advert or at school. What must be hidden, and from whom?"
+   "your_turn": "Design a test for a claim you have heard in an advert or at school. What must be hidden, and from whom?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A Test Nobody Can Cheat, Even by Accident: design a hidden-object test\": four cups, small flat object, die or numbered slips in a cup, paper, second room or a sheet. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

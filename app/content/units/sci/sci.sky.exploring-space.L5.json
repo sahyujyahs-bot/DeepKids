@@ -1328,7 +1328,8 @@
      ],
      "think": "Titan's tides gave one clue, and its radar map gave another. Why might two clues be better than one?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sealed Jar Survey: find out what is inside a jar you may not open\": three opaque containers with tight lids, masking tape, water, big steel spoon, kitchen scale, steel or plastic cup, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1465,7 +1466,8 @@
      "adult": false,
      "think": "If you saw a moon go round very fast at a small distance, what would you guess about its planet?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The whirled moon: does a stronger pull make a moon go round faster?\": empty ballpoint pen barrel, strong thin string about 1.5 metres long, soft cloth bag or a sock with about 50 grams of rice, packets of rice, masking tape, phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1567,7 +1569,8 @@
      "adult": false,
      "parent": "The spot is 8 across and 6 up. A small error in a distance moves the spot, so real satellites need very exact clocks. An error of one billionth of a second is a mistake of 30 centimetres."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Three circles find you: how a phone fixes its place\": sheet of squared paper, string about 20 centimetres long, second pencil, friend. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1662,7 +1665,8 @@
      ],
      "think": "What rules would you give a rover so it never gets stuck?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The pause: what a call across space feels like\": friend or family member, phone or watch, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1791,7 +1795,8 @@
      "think": "At this scale the Earth is 12.7 centimetres wide and the Moon is 3.8 metres away. What does that tell you about the space between them?",
      "wait": "Do this on day 3"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The orbit ladder to scale: 1 centimetre for 1,000 kilometres\": big sheet of chart paper about 50 centimetres square, string about 50 centimetres long and a pencil, ruler or a measuring tape of 4 metres, coloured pencils, small paper disc. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1908,7 +1913,8 @@
     "Send two plans in one message, and let the rover pick the one that is clear.",
     "Make the rover repeat a pair of commands, such as forward 2 and turn left, until it reaches an edge."
    ],
-   "your_turn": "Draw a map of your own with rocks, and write a message that a friend's rover can follow in at most 10 commands. Say what rule you added to keep the rover safe."
+   "your_turn": "Draw a map of your own with rocks, and write a message that a friend's rover can follow in at most 10 commands. Say what rule you added to keep the rover safe.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The drive that cannot be steered: write one message for a rover\": squared paper, paper counter or a bean, pencil and paper, friend. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

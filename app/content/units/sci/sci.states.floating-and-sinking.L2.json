@@ -606,7 +606,8 @@
      "think": "A steel spoon sinks. What do you think a steel bowl will do? Try it with a small steel katori, set gently on the water with the open side up.",
      "context": "This is the last step of the bucket test. You count your right guesses and say what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Bucket Test: guess, then find out what floats\": bucket or a big steel vessel, wooden rolling pin, one-rupee coin, lemon, raw potato, steel spoon, plastic bottle cap. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -752,7 +753,8 @@
      "think": "An apple floats with or without its skin. Where do you think an apple keeps its air?",
      "parent": "An apple has many tiny air spaces between its cells. That is why it floats even without its skin."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Orange Test: does the peel help an orange float?\": orange, bucket or a big clear bowl of water, plate, towel, second orange. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -821,7 +823,8 @@
      ],
      "parent": "Do not correct the guess. The bucket test will show that weight alone does not decide."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Heavy in the Hand: line up the kitchen\": wooden rolling pin. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -914,7 +917,8 @@
       "why": "A full grain is heavier than the water that would fill the same space, so it sinks. A thin husk or an empty grain holds air and floats."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"What Floats in the Rice Water?\": handful of rice, steel bowl of water, spoon and a white plate, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1004,7 +1008,8 @@
       "why": "Water pushes up on anything put into it. This push is called upthrust. The push on the ball is much bigger than the ball's weight, so the ball shoots up."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Push It Down: feel the water push back\": bucket about three-quarters full of water, small plastic ball, lemon, towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1366,7 +1371,8 @@
      "think": "A big ship is made of steel, and steel sinks. What do you think holds a ship up?",
      "parent": "A ship is hollow and full of air, like the katori. The whole ship with its air weighs less than the water that would fill all the space the ship takes up. That is why a steel ship floats."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Rescue the Coin: make a sinker float\": one-rupee coin, bucket of water, sticky tape and a rubber band, things that float: a lemon, small steel katori. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

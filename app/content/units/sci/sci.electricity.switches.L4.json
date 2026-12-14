@@ -1202,7 +1202,8 @@
      "parent": "Every flip changes the light, whatever the other card is doing. Real staircase switches have three screws for wires and always sit inside a wall, so never open one.",
      "think": "If the bottom switch is up and the light is off, what must have happened at the top?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Staircase Switch Test: can two switches share one light?\": 2 AA cells in a holder with leads, torch bulb of 2.5, 5 leads with crocodile clips, drawing pins, 4 pieces of stiff card about 10 by 8 centimetres, bare metal paper clips, kitchen foil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1295,7 +1296,8 @@
      "parent": "Card is an insulator and it keeps the foil apart. Pulling it out lets the spring close the contacts. The peg with card is now a normally open switch that closes when a person pulls the card.",
      "think": "Which would you use for an alarm on a bag, a normally open or a normally closed switch, and why?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A clothes-peg switch that works both ways\": wooden clothes peg, kitchen foil, small piece of card about 3 centimetres wide, masking tape, your cells. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1386,7 +1388,8 @@
      "parent": "Real tilt switches are inside some heaters and lamps, so that they switch off if they fall over. Any answer that links a tip to a change is fine.",
      "think": "If a lamp falls over, should its tilt switch be normally open or normally closed?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A tilt switch from a foil ball\": small flat box or lid about 8 by 5 centimetres, kitchen foil, masking tape, 2 leads with crocodile clips, cells and bulb from the staircase test. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1464,7 +1467,8 @@
      "parent": "Five cups can hold 32 patterns, which is enough for the letters of the English alphabet. The pattern means nothing without the code, so someone who knows the code must read it.",
      "think": "Is the letter in the cups, or does it need someone who can read the pattern?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Switch patterns: how many messages can a row of cups make?\": 5 paper cups or small steel bowls, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1555,7 +1559,8 @@
      "parent": "Ask: what should happen if nobody presses it? That is the question designers use. A fridge-light button is normally closed. A doorbell is normally open.",
      "think": "Which of the switches in your home would you most like to improve, and how?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The switch hunt: what moves each switch in your home?\": paper and a pencil, coloured pencils, torch, toy or a remote that uses cells. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1669,7 +1674,8 @@
     "A switch that lights when the water is low, using a normally closed contact that the float's weight opens.",
     "Two floats, one for low and one for high, wired so that a bulb lights between the lines."
    ],
-   "your_turn": "Build your own float switch from things at home. What did you change to make it work every time? What would a water tank on a roof need that your tub does not?"
+   "your_turn": "Build your own float switch from things at home. What did you change to make it work every time? What would a water tank on a roof need that your tub does not?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A tank-full alarm: light a bulb when water reaches the line\": plastic tub or a tall plastic container, plastic bottle cap or a piece of cork, kitchen foil, stiff card, masking tape, drinking straw, jug of water and a tray or towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

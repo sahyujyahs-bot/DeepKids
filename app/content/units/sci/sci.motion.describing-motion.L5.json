@@ -993,7 +993,8 @@
      "parent": "One click is one moment and tells only that the nut landed. Two clicks give a time gap, so one average speed. Three clicks let you compare two gaps, and so show whether the speed changed. The test cannot say why the nuts fall, or how air changes the result for light things.",
      "think": "Why do nuts at 1, 4, 9 and 16 parts land at equal times?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Falling String Test: which spacing of nuts gives an even beat?\": steel nuts or thick washers of the same size, two pieces of strong thread or thin cord, tape measure or a metre ruler and a marker pen, steel plate or a thali, phone, grown-up, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1132,7 +1133,8 @@
      "parent": "Both are correct. The motion is the same, described in two frames of reference. At the lowest point the dot moves forward more slowly than the centre does (for a dot exactly on the rim, for an instant, it is at rest on the road). The test cannot show the speed along the path, and it uses a flat disc, not a wheel on a road.",
      "think": "At the lowest point of the arch, is the dot moving forward faster or slower than the centre of the disc?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Wheel and the Arches: what path does a dot on a rolling wheel take?\": disc cut from card, sharp pencil, paper fastener or a pin, straight ruler or the straight edge of a book, sheet of paper taped, scissors, tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1235,7 +1237,8 @@
      "parent": "The chart shows the meeting at a glance, before it happens.",
      "think": "What would a train that goes faster and faster look like on the chart?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Timetable Lines: where will two trains meet?\": squared paper, ruler and a sharp pencil, two coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1336,7 +1339,8 @@
      "parent": "One side of the paper stands for time and the other for distance, so the whole trip is there at once.",
      "think": "What would a graph of your day at school look like?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Stories and Graphs: draw it, then tell it\": squared paper, pencil and ruler, helper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1467,7 +1471,8 @@
      "parent": "The place needs 3 numbers, and the turning needs 3 more.",
      "think": "Why do you think space has three directions?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Find My Sticker: how many numbers say where something is?\": two small stickers or pieces of tape, tape measure or a ruler, wall with a corner where two walls and the floor meet, piece of thread and a bit of tape, paper and a pencil, helper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1581,7 +1586,8 @@
      "parent": "The pieces of time shrink as fast as the pieces of distance, so the total is finite. This answers the first part of Zeno's puzzle, and the arrow still divides thinkers.",
      "think": "Does this solve Zeno's puzzle completely?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Endless Strip: can endless steps add up to a finish?\": strip of paper about 30 centimetres long, ruler and a pencil, scissors, corridor or room about 4 metres long and masking tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1735,7 +1741,8 @@
      "parent": "If you missed a day, do that day when you can. The graph can be drawn from the table on any day.",
      "think": "Would a heavy ball fall in the same pattern as a light one?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Frame by Frame: a falling ball seen in a phone video\": phone that can film, ball or a small soft ball, metre ruler or a tape measure stuck, squared paper and a pencil, calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1882,7 +1889,8 @@
     "Paint the strip in coloured bands, one for each tenth of a second, so the catch can be read by a glance.",
     "Make a pair of strips and compare two people's catches in a game."
    ],
-   "your_turn": "Make your own timer. How would you test that it is right? What would you do if the marks did not seem to match a stopwatch?"
+   "your_turn": "Make your own timer. How would you test that it is right? What would you do if the marks did not seem to match a stopwatch?",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Falling Strip Timer: measure your quickness with a strip of card\": strip of stiff card about 40 centimetres long and 4 centimetres wide, ruler and a pencil, calculator, helper, masking tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

@@ -1298,7 +1298,8 @@
      "parent": "You should count 16 balls and 32 sticks, as the rule said. There are 12 sticks in the small cube, 12 in the big cube and 8 joining them. This is a three-dimensional shadow of a four-dimensional shape, so it cannot show the real tesseract, which has a direction we cannot point in.",
      "think": "If you could build a shape one step bigger than the tesseract, how many corners would it have?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Grow a Shape: what does the next shape have?\": thin sticks, stiff atta dough, ruler, scissors, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1391,7 +1392,8 @@
      "think": "How do you think people who see with one eye manage to judge distances?"
     }
    ],
-   "safety": "Use pencils with blunt ends, sit down and keep the pencils at arm's length, away from the face."
+   "safety": "Use pencils with blunt ends, sit down and keep the pencils at arm's length, away from the face.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The One-Eye Pencil Test: is depth built from two flat pictures?\": 2 pencils with blunt ends, chair, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1470,7 +1472,8 @@
      "mins": 20,
      "what": "Do the whole activity in one sitting."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How many numbers? Count the dimensions of ten places\": paper and a pencil, 10 paper slips. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1557,7 +1560,8 @@
      "mins": 25,
      "what": "Do the whole activity in one sitting."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Shadows tell less: which solids could cast this shadow?\": battery torch or a phone torch, steel tumbler, plain wall, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1648,7 +1652,8 @@
      "mins": 20,
      "what": "Do the whole activity in one sitting."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A ball passes through a flat world: the rings in the water\": big steel bowl or a bucket, plastic ball, ruler, towel or a tray under the bowl, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1756,7 +1761,8 @@
      "parent": "This unfolding is a standard picture in mathematics. It is a picture of a shape we cannot fold. It shows only that the idea fits together, and it does not show that a fourth direction exists. Dice or sugar-cube-sized blocks work, or draw the cross on squared paper.",
      "think": "If a flat being could see only the cross of six squares, would they guess it folds into a cube?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Unfolding a cube: how many flat sheets fold into one?\": squared paper, scissors, sticky tape, 8 small cubes such as dice, coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1852,7 +1858,8 @@
     "Tape a card triangle into each corner, so that the joints grip.",
     "Use a thinner stick for the diagonals and a thicker one for the edges, to save material."
    ],
-   "your_turn": "Design your own stiff cube with the fewest extra things you can. How did you test it?"
+   "your_turn": "Design your own stiff cube with the fewest extra things you can. How did you test it?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A frame that does not wobble: stiffen a cube of sticks and dough\": 12 sticks of 6 centimetres, stiff dough balls, string, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

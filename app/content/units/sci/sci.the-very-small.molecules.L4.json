@@ -1060,7 +1060,8 @@
      "kid": "Tidy up. Pour the water down the sink.",
      "adult": false
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Drops on a Coin: how many drops can a coin hold?\": clean, dropper, two small cups, tap water, dish soap, tray, clean cloth or paper towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1183,7 +1184,8 @@
      "parent": "Real atoms have no colour. Bonds are not sticks. Real molecules never stop moving. The model is true about which atoms are joined, and about the bond counts.",
      "think": "The two models have the same list of atoms. If the list is the same, what makes them different?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Same Atoms, Two Molecules: build ethanol and dimethyl ether from clay\": clay or dough balls in three colours: 2 black, toothpicks cut in half by a grown-up, plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1276,7 +1278,8 @@
      "adult": false,
      "think": "The soap's tail does not like water. Where do you think the soap molecules gathered?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Pepper Runs Away: touch a plate of water with soap\": steel plate or a wide shallow bowl, tap water, ground black pepper, dish soap, toothpick or a fingertip. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1352,7 +1355,8 @@
      ],
      "think": "The clip is far denser than water. What is holding it up?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Floating Clip: a steel clip on water\": small steel paper clip, bowl of water, fork, small square of tissue, dish soap. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1440,7 +1444,8 @@
      "parent": "The bulge should be about one tenth. It may be uneven. Pond ice in cold places such as Ladakh floats for the same reason, and fish live under the ice.",
      "think": "Almost every other substance shrinks when it freezes. What is different about water?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ice Takes More Room: mark the water, freeze it, look again\": plastic cup with straight sides, water, ruler, marker pen, freezer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1506,7 +1511,8 @@
      "parent": "This is a look and a drawing. Nothing is tasted. A grain that is not a perfect cube is normal.",
      "think": "Salt does not break into separate salt molecules when it dissolves. What do you think happens to the stack?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Salt Cubes: look closely at a grain of salt\": magnifying glass or a phone camera with zoom, pinch of coarse salt on a dark plate, pinch of sugar on a dark plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1619,7 +1625,8 @@
      "parent": "Ask the child to say how each stick rule shows in the model. Praise a careful check, not a quick build.",
      "think": "You built ten molecules from four kinds of ball. What can a few kinds of atom make?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Molecule Museum: build ten molecules and make a card for each\": clay or dough balls in black, toothpicks cut in half by a grown-up, cards or paper and a pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1718,7 +1725,8 @@
     "Ask a grown-up to pierce a piece of plastic with a pin to make holes of a chosen size. See how many pinholes you can make before it leaks.",
     "Make a cup that pours only when tilted, using a cloth cover with holes."
    ],
-   "your_turn": "Find the best holes for your cloth and show why they work. There is more than one good answer."
+   "your_turn": "Find the best holes for your cloth and show why they work. There is more than one good answer.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Water Sieve: find holes small enough to hold water\": plastic cup, 3 or 4 kinds of cloth or mesh, rubber bands, sink or a big bowl, dish soap. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

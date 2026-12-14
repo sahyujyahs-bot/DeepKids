@@ -1271,7 +1271,8 @@
      "think": "If you could make the clock wrong by 4 ticks, how big do you think the gap would be?"
     }
    ],
-   "safety": "A grown-up pokes the holes in the card with a pencil point. Keep the pencil points away from eyes."
+   "safety": "A grown-up pokes the holes in the card with a pencil point. Keep the pencil points away from eyes.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Find the Phone: three circles and a wrong clock\": 1 sheet of A4 paper, ruler, 2 pencils, strip of thin card about 20 centimetres long and 2 centimetres wide, 2 or 3 coloured pencils or pens. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1364,7 +1365,8 @@
      "think": "If you shone a torch forwards in the ride, would the light go faster than the torch at home?"
     }
    ],
-   "safety": "Go with a grown-up, hold the rail in the lift, bus or train, keep your feet apart and do not jump."
+   "safety": "Go with a grown-up, hold the rail in the lift, bus or train, keep your feet apart and do not jump.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Smooth Ride Test: can you feel steady motion?\": soft ball, grown-up, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1458,7 +1460,8 @@
      "mins": 25,
      "what": "Do the whole activity in one sitting."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The twins' paths on squared paper: which watch shows fewer years?\": squared paper, ruler, 2 coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1541,7 +1544,8 @@
      "mins": 20,
      "what": "Do the whole activity in one sitting."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Count the flashes: how many signals does each twin receive?\": paper and a pencil, ruler, 2 coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1624,7 +1628,8 @@
      "mins": 20,
      "what": "Do the whole activity in one sitting."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"From a billionth of a second to a distance: how far off is a clock error?\": paper and a pencil, ruler, calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1731,7 +1736,8 @@
      "adult": false,
      "think": "If the clock were wrong by 5 steps, how big do you think the gap would be?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Find the Hidden Chappal: a room-sized navigation game\": 3 chappals or small cushions, long string or a measuring tape, paper, squared paper, card strip or a loop of string. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1831,7 +1837,8 @@
     "Use a fourth satellite at another place and see which shrink makes all four circles meet.",
     "Draw three transparent circles on sheets of tracing paper, and slide all of them together."
    ],
-   "your_turn": "Invent your own way to find the clock error, and test it on a friend's three numbers. What did it find, and how sure are you?"
+   "your_turn": "Invent your own way to find the clock error, and test it on a friend's three numbers. What did it find, and how sure are you?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Find the clock error: a method for a phone that cannot trust its clock\": paper map and the card compass from the Find the Phone test, ruler, coloured pencils, strip of thin card with holes at 12. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

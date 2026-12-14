@@ -1578,7 +1578,8 @@
      "think": "Your blood sugar is like this level. What do you think does the job of the hole?",
      "context": "This is the last step of the Level Bottle test. You say what you found and why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Level Bottle: a bottle that keeps its own water level\": clear plastic bottle, compass point or a sharp pin, ruler and some tape, cup or tumbler marked in millilitres. If yours has no marks, clock with seconds, kitchen sink with a tap, results table and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1762,7 +1763,8 @@
      "think": "The urge to breathe came sooner after the stepping. What do you think was different in your blood?",
      "context": "This is the last step of the Recovery Race. You say what you found and why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Recovery Race: how fast do my pulse and breathing come back?\": low stool or the bottom stair, clock with seconds, chair, helper, glass of water, results table and a pencil, pen and a sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1919,7 +1921,8 @@
      "think": "If a loop can run in under a second without you deciding, what else in your body might be running without you?",
      "context": "This is the last step of the Pupil Gauge test. You say what you found and why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Pupil Gauge: how fast do my pupils change with the light?\": strip of white card, ordinary room lamp that can be switched on and off, clock with seconds, phone, helper, results table and a pencil, small mirror. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -2037,7 +2040,8 @@
      "think": "Which other things in your body might look still but be working all the time?",
      "context": "This is the last step of One-Leg Wobble. You say what you found and why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One-Leg Wobble: how still is 'still'?\": wall or a chair, clock with seconds, helper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2152,7 +2156,8 @@
      "think": "What would happen to the blood if the sugar kept going in and nothing took it out?",
      "context": "This is the last step of One Teaspoon. You think about how the body keeps the amount steady."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One Teaspoon: the sugar in all your blood\": about 100 grams of sugar, saucer and a plate, three food or drink packs with nutrition labels, kitchen weighing scale, paper and a pencil, tray or plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2265,7 +2270,8 @@
      "think": "Why might a pair be better than a single control?",
      "context": "This is the last step of Push-Pull Pairs. You find the pattern in many parts of the body."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Push-Pull Pairs: why the body uses two\": sturdy table or desk with a flat underside, full water bottle, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2378,7 +2384,8 @@
      "think": "What would a body need, to avoid swinging when its messages are slow?",
      "context": "This is the last step of Late Warmer-Colder. You say what you found and why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Late Warmer-Colder: what delay does to a correction\": coin or a small stone, room with a clear floor, helper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2473,7 +2480,8 @@
      "think": "Why might the body's set points change through the day?",
      "context": "This is the last step of My Daily Rhythm. You look for a pattern in your numbers."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Daily Rhythm: a 3-day pulse diary\": clock with seconds, notebook and a pencil, helper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2600,7 +2608,8 @@
      "think": "What in a body works like the second hole?",
      "context": "This is the last step of the challenge. You say what worked and why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Steady-Level Tank: keep the level between two marks\": clear plastic bottle, compass point or a fine nail, ruler and tape, sink with a tap, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

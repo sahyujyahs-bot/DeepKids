@@ -1014,7 +1014,8 @@
      "mins": 52,
      "what": "Do the whole test in one sitting. With three people, each does one run."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Shuffle Fingerprint Test: how many riffles before the starting order is lost?\": paper slips cut from one sheet, coin, pencil and a sheet. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1085,7 +1086,8 @@
      "mins": 19,
      "what": "Do all the steps in one sitting."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Build the Meru Prastara: ten rows of a triangle\": paper, pencil and a ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1158,7 +1160,8 @@
      "mins": 20,
      "what": "Do all the steps in one sitting."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How many codes? Locks and passwords\": paper, pencil, calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1231,7 +1234,8 @@
      "mins": 19,
      "what": "Do all the steps in one sitting."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sixty-three mixtures of six tastes\": six paper cards, pencil, sheet. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1536,7 +1540,8 @@
      "what": "Make the cover and the last page, and read the book aloud."
     }
    ],
-   "record": "Keep the book. Write the five counts on the inside of the back cover."
+   "record": "Keep the book. Write the five counts on the inside of the back cover.",
+   "art": "A tidy flat-lay on a plain table of everything for \"My Counting Book of Ways: five days, five questions\": paper, pencils and coloured pens, stapler or thread. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1630,7 +1635,8 @@
     "Make the wheels of different sizes, with 12 symbols on one and 18 on another.",
     "Use a code that is a short word, with letters on the wheels."
    ],
-   "your_turn": "Design your own lock and test it with three people. How many codes does it give? Would you choose it for your own bag, or would you rather have a shorter code you can remember?"
+   "your_turn": "Design your own lock and test it with three people. How many codes does it give? Would you choose it for your own bag, or would you rather have a shorter code you can remember?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A lock with at least a lakh of codes\": plain paper or card, scissors with blunt tips, pencil and a ruler, calculator, sticky tape or a paper clip. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

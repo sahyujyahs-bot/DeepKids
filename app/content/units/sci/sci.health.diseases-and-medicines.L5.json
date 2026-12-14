@@ -1215,7 +1215,8 @@
      "think": "A medicine label says 'every 8 hours'. What might happen to the level if the doses were taken every 4 hours instead?",
      "context": "This is the last step of the Half-Glass Test. You say what your numbers show about how a medicine builds up in a body."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Half-Glass Test: does a medicine keep building up when dose follows dose?\": clear glasses of the same size and shape. Clear plastic cups, strong black tea without milk, drinking water, teaspoon, marker pen, sheet of white paper, four paper slips. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1438,7 +1439,8 @@
      "think": "A coin sent each stem to a glass. In a medicine trial, what does chance decide, and why?",
      "context": "This is the last step of the Wilted Stems Trial. You say what your counts show about the sugar, and about why a trial needs a comparison group."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Wilted Stems Trial: does sugar in the water revive limp coriander?\": fresh coriander stems with their leaves, glasses or steel tumblers of the same size, drinking water, sugar, coin, two paper slips marked A and B. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1635,7 +1637,8 @@
      "think": "Your tasters were honest, and yet the label may have changed their scores. Can a person always trust what they feel?",
      "context": "This is the last step of the Label Test. You compare the labelled round with the blind round, and say what the label did."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Label Test: does a label change how sweet a drink tastes?\": drinking water, sugar, jug and a spoon, small cups or steel tumblers, two paper labels, tasters: at least 4 people from your family or your building. Six or more is better, small slips of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1756,7 +1759,8 @@
      },
      "context": "This is the last step of Same Symptom, Different Cause. You decide what one remedy for a symptom can and cannot do."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Same Symptom, Different Cause: five tired people\": paper slips, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1909,7 +1913,8 @@
      },
      "context": "This is the last step of Read the Label. You say why the dose is measured exactly and why it depends on weight."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Read the Label: what a made-up medicine label tells you\": made-up label in the table below, notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2005,7 +2010,8 @@
      },
      "context": "This is the last step of the Medicine's Journey. You compare your first idea with the real path, and link the path to side effects."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Medicine's Journey: draw the route of a swallowed tablet\": large sheet of paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2139,7 +2145,8 @@
      },
      "context": "This is the last step of the Worst Day. You judge an advertisement, using your graph."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Worst Day: read the chart of a cold\": squared paper, pencil and a ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2244,7 +2251,8 @@
      "think": "A boiled potato is no longer alive. What do you think happens to a cut in a boiled potato?",
      "context": "This is the last step of the Potato's New Skin. You say what the potato did to a wound with no medicine."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Potato's New Skin: can a living thing close a wound with no medicine?\": firm raw potato with no green patches, knife, plate, thin paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2355,7 +2363,8 @@
      },
      "context": "This is day 3 of the Claim Collector. You make a one-page guide to the four questions and explain it to your family."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Claim Collector: eight health claims and four questions\": packets from your kitchen and bathroom, old newspapers or magazines, notebook and a pencil, sheet of chart paper or plain paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2459,7 +2468,8 @@
      },
      "context": "This is the last step of the Lid a Toddler Cannot Open. You improve the design and decide what else keeps toddlers safe."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Lid a Toddler Cannot Open\": small plastic or steel box with a lid, rubber bands, card from an old carton, 10 rajma seeds, watch or a phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2565,7 +2575,8 @@
      },
      "context": "This is the last step of Plan a Fair Trial of a Kashaya. You say what a result would mean, and what the trial cannot tell."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Plan a Fair Trial of a Kashaya\": paper and a pencil, coin, five things a fair trial needs: two groups. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

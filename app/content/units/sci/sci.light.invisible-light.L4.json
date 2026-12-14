@@ -1088,7 +1088,8 @@
      ],
      "think": "Which part of your strip would you most like to see with your own eyes?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The spectrum strip: seven parts of one wave\": long strip of paper or the edge of a newspaper page, coloured pencils, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1186,7 +1187,8 @@
      ],
      "think": "What would a snake that senses infrared add to the flower's picture?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"What would a bee draw? A flower through other eyes\": flower or a picture of one, paper, coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1291,7 +1293,8 @@
      ],
      "think": "What could you not tell about the objects from their shadows alone?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Shadow pictures: guess what is inside the envelope\": thin paper envelope or a folded sheet of tracing paper, key, torch that runs on cells, dim room, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1388,7 +1391,8 @@
      ],
      "think": "Why do people in lifts often lose their signal?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The signal map: where do radio waves reach in your home?\": phone that shows signal bars, sheet of paper, pencil and coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1547,7 +1551,8 @@
      "think": "What could you do to test which part of sunlight does the fading?",
      "wait": "Do this on day 10"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The fading window: does sunlight change coloured paper?\": coloured paper in red, newspaper cut into 2 pieces, stiff card, paper clips or tape, sunny window sill that gets direct sun, closed book, notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1673,7 +1678,8 @@
     "Line a cardboard tube with foil and send the light through the tube round a bend."
    ],
    "your_turn": "Make a path for the remote's light round two books. Draw it, build it, test it and say which things bent the light and which did not.",
-   "safety": "A glass mirror can break. Use an unbreakable mirror, a steel plate or foil on card, and keep it away from faces."
+   "safety": "A glass mirror can break. Use an unbreakable mirror, a steel plate or foil on card, and keep it away from faces.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Light round the corner: show the remote's flash with a book in the way\": remote that works and a phone with a front camera, hand mirror, two or three books, tape and a ruler, torch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "buy": [
@@ -3038,7 +3044,8 @@
      "kid": "Finish the table. Write what you think, what you saw and why.",
      "adult": false
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"What Stops the Light You Cannot See?\": TV, phone with a front camera, sheet of paper, dark plastic carry bag, clear plastic tumbler with a little water, steel plate or a steel lid, cardboard box with a lid. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -3172,7 +3179,8 @@
      ],
      "think": "What would you need to shake faster to make X-rays?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Shake a Rope: why shorter waves need faster shakes\": skipping rope or a thick cotton rope, door handle or a table leg, measuring tape, phone with a timer, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

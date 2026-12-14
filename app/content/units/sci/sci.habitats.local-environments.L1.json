@@ -675,7 +675,8 @@
       "why": "The plate blocked the sunlight, and the water in the soil could not escape into the air so quickly. The soil in the open dried in the sun."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Plate on the Soil: what happens under a cover?\": plant pot with soil, flat clay or ceramic plate, cup of water, two pieces of tissue or newspaper, sunny window or balcony. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -744,7 +745,8 @@
      "think": "Our home has many small places. Could each one be home to someone different?"
     }
    ],
-   "safety": "Under the kitchen sink, touch only the floor. Keep away from the cleaning bottles."
+   "safety": "Under the kitchen sink, touch only the floor. Keep away from the cleaning bottles.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Feel the Places: damp or dry, dark or bright, cool or warm?\": paper and a pencil, torch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -807,7 +809,8 @@
      ],
      "think": "If this tree was cut down, where would all these living beings go?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One Tree, Many Homes (if a tree is near)\": tick card, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -867,7 +870,8 @@
      "parent": "If your child is stuck: birds eat the small figs of peepal and banyan trees, and the seeds come out in their droppings.",
      "think": "A crack has only a little soil. What does the plant need that the crack gives? A good answer is a little soil to hold their roots, and rainwater that runs into the crack."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Plants in the Cracks\": phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -927,7 +931,8 @@
      ],
      "think": "Without the pond, where would the fish and the tadpoles live?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Pond Watch (if you pass a pond, a lake or a temple tank)\": tick card. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1021,7 +1026,8 @@
      "parent": "Put the tile back the same way."
     }
    ],
-   "safety": "A grown-up lifts the tile and keeps fingers out from under it, in case of a centipede or a scorpion."
+   "safety": "A grown-up lifts the tile and keeps fingers out from under it, in case of a centipede or a scorpion.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A Stone Home on the Balcony\": plant pot, flat tile, cup of water, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1088,7 +1094,8 @@
      "kid": "Watch from inside. Note which birds come.",
      "think": "We made a small new habitat. What else could we add to it? A good answer is a plant pot for shade, or a flat stone to stand on."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Make a Water Place for Birds on a Hot Day\": shallow clay plate, stone or a tile, water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

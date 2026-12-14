@@ -1439,7 +1439,8 @@
      ],
      "parent": "By a paper estimate, the coil makes roughly 10 to 25 microtesla at the compass. This is for 20 turns round a 5 centimetre tube, about 0.1 to 0.2 amp, and a compass 2 centimetres from the end. The Earth adds about 35 to 40 along the ground. The needle should turn roughly 15 to 30 degrees. Your numbers will differ. If the bulb does not glow, check the joins. If the needle hardly moves, add turns or bring the tube closer. Stop at once if any wire starts to heat up. Backup: use a phone's field-sensor app. Compare the readings next to a steel almirah, a speaker and the middle of the room. Never bring a magnet near the phone."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Home Field Map: what is the compass really reading?\": plastic-cased compass, paper tape or chalk, weak fridge or toy magnet that does not lift more than a few pins, steel thing that sticks, ruler and a pencil, big sheet of paper, thin insulated wire. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1570,7 +1571,8 @@
      ],
      "parent": "The error should shrink a great deal but perhaps not vanish, since the nails are not exactly equal. A compass adjuster tidies what is left into a table."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Table of Errors: turn a toy ship in a circle\": plastic-cased compass, square of stiff card or a paper plate, paper tape, 2 or 3 iron nails taped together, big sheet of paper and a pencil, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1657,7 +1659,8 @@
      ],
      "think": "Could you ever get the Earth's field alone from the phone? How?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Phone field detective: the same sensor, six places\": phone with a field-sensor app, steel almirah, pencil and the results page. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1745,7 +1748,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The tilt globe: build the dip of the field on an orange\": orange or a ball of clay about the size of one, 6 toothpicks or thin sticks of the same length, paper and a pencil, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1857,7 +1861,8 @@
      ],
      "think": "The World Magnetic Model is updated every few years because the real gap changes. What would you need to notice a change?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"True north or magnetic north? Find the gap with a shadow\": straight stick or pencil about 20 centimetres long, big sheet of paper or card, plastic compass, ruler and a pencil, clock or a phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1977,7 +1982,8 @@
     "Take two readings with the compass turned half a circle, and use the average. Errors that belong to the compass itself turn round with it, so they cancel.",
     "Use a phone's field sensor and the compass together and trust the reading where they agree."
    ],
-   "your_turn": "Make your own way to get a true reading beside steel. What did you change? Do you think any compass shows the Earth's field alone?"
+   "your_turn": "Make your own way to get a true reading beside steel. What did you change? Do you think any compass shows the Earth's field alone?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A compass that tells the truth beside a steel almirah\": plastic-cased compass, weak fridge magnet, steel tin lid or a few iron nails, wooden or plastic ruler, paper tape and a pencil, thin insulated wire. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

@@ -934,7 +934,8 @@
      "mins": 8,
      "what": "Look at plate A, then write the three sentences."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Quiet Seeds: can you tell living from not living while nothing is happening?\": whole raw kala chana, plain roasted whole chana with the skin on, whole green moong from a fresh packet, 3 plates of the same size, 2 clean cotton cloths or kitchen tissue, 2 small cups or katoris of the same size, marker pen and 3 slips of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1035,7 +1036,8 @@
      "parent": "The count is 11 cups. 50 to the power 10 is about 9.8 × 10 to the power 16, just short of 1.7 × 10 to the power 17. 50 to the power 11 is about 4.9 × 10 to the power 18, which passes it. The test cannot say how complete the search for signals is. It shows how tiny a fraction feels.",
      "think": "What does it mean to say that a search has covered only one hot tub?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Five Cups: how far can a drop of colour be diluted?\": 5 clear plastic cups or steel tumblers, teaspoon, jug of water and a 250 millilitre mug, strong food colour, sheet of white paper, calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1138,7 +1140,8 @@
       "why": "The 10 squares left are 5 not lifted and 5 under the book. Each is as likely as the other, so half the remaining chance is under the book, out of reach."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Cups on a Grid: what does 'found nothing' mean?\": 25 small squares of thick paper, bead or small coin, hardback book or a tray, helper, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1237,7 +1240,8 @@
      "parent": "Two or three molecules of one hand prove nothing, while crores of crores of them would be extraordinary. Other chemists note that some rock surfaces can favour one hand, so even this sign needs checking. The test cannot say that one-handed molecules mean life, only that chance alone is a poor explanation.",
      "think": "Why might a test tuned on Earth molecules go wrong on another world?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Left or Right: what does chance make, and what would be a sign of life?\": 20 small coins of one kind, flat tray or a plate with a rim, paper and a pencil, calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1384,7 +1388,8 @@
      "parent": "The result may differ by packet and season. Old seeds may fail, and mustard may sprout very quickly. Do not eat the wet seeds. The survey cannot say why a seed died. It shows only that the seed did not sprout in 5 days.",
      "think": "If you could not tell by looking, how else could a scientist find out?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Pantry Survey: who is waiting?\": whole green moong, 6 small plates or a tray with 6 labelled sections, cotton cloth or kitchen tissue, marker pen and slips of paper, jug of water, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1521,7 +1526,8 @@
     "Put the torch inside a tall tube pointing away, so its glare cannot reach you at all.",
     "Look through a card with a tiny hole near your eye, to cut the stray light."
    ],
-   "your_turn": "Design your own way to see the faint dot closer to the torch. What did you try, and what limits how close you can get?"
+   "your_turn": "Design your own way to see the faint dot closer to the torch. What did you try, and what limits how close you can get?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Hide the Lighthouse: see a faint light beside a bright one\": phone with a torch, second phone, masks of different sizes: a postcard, tape and a small stand, dark room about 4 metres long, ruler and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

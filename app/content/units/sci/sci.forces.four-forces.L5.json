@@ -1211,7 +1211,8 @@
      "parent": "The test shows how the reach of a magnet's pull changes with the number of magnets. It cannot tell us the size of the force in newtons, or what happens inside atoms, or whether the four forces started as one.",
      "think": "Why might the weakest force be the one that ends up ruling the planets?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Reach Test: how far does a magnet's pull reach?\": steel paper clip, flat fridge magnets or ceramic ring magnets, sewing thread, tape, ruler with millimetres, clear table, helper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1310,7 +1311,8 @@
      "think": "Does the rule stop anywhere, or does the pull keep thinning for ever?"
     }
    ],
-   "safety": "Never look straight into the phone light, and do not shine it at anyone's face. Keep the phone away from water."
+   "safety": "Never look straight into the phone light, and do not shine it at anyone's face. Keep the phone away from water.",
+   "art": "A tidy flat-lay on a plain table of everything for \"How light thins out: a square patch on the wall\": phone with a torch light, card with a 2 centimetre square hole cut in the middle, plain wall in a room that can be made dim, ruler and a measuring tape, paper and a pencil, helper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1407,7 +1409,8 @@
      "adult": false,
      "think": "Is there a single number for the reach of a force?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Who sees farther: a clip or a compass?\": pocket compass, one fridge magnet or a ceramic magnet, steel paper clip, ruler, smooth plate or a clear table, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1503,7 +1506,8 @@
      "adult": false,
      "think": "If the weakest force adds and the strongest cancels, which wins for a whole planet?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Cancel or add: buttons and coins\": 10 buttons, 10 coins of the same size, 2 plates or paper sheets, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1638,7 +1642,8 @@
      "parent": "The size of the whole ladder is a factor of 10 followed by 36 zeros, which is the same number as the electric-to-gravity ratio for two protons. They are two different 36s that happen to match, and nobody knows why gravity is so weak.",
      "think": "Where on the ladder would you place a new force if one were found?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The ladder of sizes: which force rules at each rung\": paper strip about 2 metres long, coloured pens, ruler, tape, notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1741,7 +1746,8 @@
     "Make a ring of three magnets with the clip in the middle, and see whether the gap is larger.",
     "Use a steel spoon bent against the magnet to make a longer point."
    ],
-   "your_turn": "Design your own way to increase the gap. What would you try with more magnets, a different clip or a different thread? What would tell you your design is really better? Can any design reach as far as the Earth does?"
+   "your_turn": "Design your own way to increase the gap. What would you try with more magnets, a different clip or a different thread? What would tell you your design is really better? Can any design reach as far as the Earth does?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Reach farther: make a clip hang from the biggest gap\": clip and thread from the Reach Test, three fridge or ceramic magnets, steel nail or a steel screw. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "buy": [

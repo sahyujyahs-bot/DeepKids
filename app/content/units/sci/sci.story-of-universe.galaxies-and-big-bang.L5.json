@@ -932,7 +932,8 @@
      "parent": "Expected: within about a fifth of the map distance. Making the ruler rung one-tenth too long makes every later rung, and the final distance, one-tenth too long as well.",
      "think": "The far building was never measured. What was?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Three Rungs to a Rooftop: a distance ladder from a ruler to a far building\": 30 centimetre school ruler, paper tape, helper, window, phone with a map and a measure-distance tool, calculator and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1055,7 +1056,8 @@
      "parent": "Astronomers use the Earth's place in January and in July, which are 30 crore kilometres apart. Even so, the shift of a near star is a tiny fraction of an arcsecond.",
      "think": "Your step was 20 centimetres at most. Why would a step across the Earth's whole orbit help so much?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Step Aside: does a wider step make a bigger jump?\": plain wall with 3 metres of clear floor in front of it, strip of paper tape at least 1 metre long, paper tape, helper, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1149,7 +1151,8 @@
      "adult": false,
      "think": "If a lamp is truly 4 times brighter than another and looks equally dim, how much farther is it?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Light Spreads Thin: draw the squares and find the distance\": squared paper with 1 centimetre squares, ruler and a sharp pencil, two coloured pencils, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1232,7 +1235,8 @@
      "parent": "Others include Vesto Slipher, who measured most of the early red shifts, and Milton Humason, who pushed them much farther.",
      "think": "Why does a rule found by someone who was not allowed to use the telescope still measure the universe?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Leavitt's Rule on Squared Paper: longer pulse, brighter star\": squared paper, pencil and a ruler, calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1305,7 +1309,8 @@
      "adult": false,
      "think": "If two careful chains of inference disagree, what should you do?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Four Ways of Knowing: how do you know it, and can you know the far sky?\": paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1440,7 +1445,8 @@
      "adult": false,
      "think": "Two teams of astronomers also get 73 and 67. What could be the same in your small ladder and in theirs?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Five Days of Estimates: how much do repeated measurements disagree?\": window or balcony with a long view that faces away from the Sun, ruler and paper tape, phone with a map and a measure-distance tool, notebook and a pencil, calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1552,7 +1558,8 @@
     "Use a cardboard tube as a sight, so that you look through one hole and across a card with a slit.",
     "Make a card with a sliding strip that you move until the far thing exactly fits, and read the distance off a scale."
    ],
-   "your_turn": "Make your own distance tool. Test it three times against a phone map. Write how close it came, and what you would change to make it better."
+   "your_turn": "Make your own distance tool. Test it three times against a phone map. Write how close it came, and what you would change to make it better.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A Rangefinder from Paper: measure a far distance with a card and a string\": stiff card about 10 by 10 centimetres, piece of string, ruler and paper tape, scissors, phone with a map, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

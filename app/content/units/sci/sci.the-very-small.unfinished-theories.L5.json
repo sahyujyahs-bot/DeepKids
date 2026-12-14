@@ -1375,7 +1375,8 @@
      "parent": "This test shows that a picture can be correctly described in two ways, one for each distance, and the descriptions do not match. Physics has the same trouble with gravity and quantum theory. The comparison is not exact: dots can be seen when you look closer, and nobody can look closer at the Planck length. The test cannot tell us what space is made of.",
      "think": "The picture is right at arm's length and right close up. Which is the real picture, the smooth one or the dots?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Dots Test: how close must you be before a smooth picture shows its dots?\": page of a newspaper with a colour photograph, page from a magazine with a colour photograph, phone with a bright picture on its screen, measuring tape or a 30 centimetre ruler and a long piece of string, one drop of water on a spoon or a clean dropper, magnifying glass or the phone camera's zoom, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1464,7 +1465,8 @@
      "think": "Why does the sheet need the Earth's gravity to make a dip, when the dip is meant to explain gravity?"
     }
    ],
-   "safety": "Marbles are small and can choke a child under 5. Keep them away from young children, and keep the heavy pot or orange from falling on feet."
+   "safety": "Marbles are small and can choke a child under 5. Keep them away from young children, and keep the heavy pot or orange from falling on feet.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A dip in a sheet: how a heavy thing bends the space round it\": bedsheet or a large dupatta, orange or a small steel pot as the heavy object, marble or a small ball, second person. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1555,7 +1557,8 @@
      "think": "Le Verrier was right about Neptune and wrong about Vulcan. How could he have known the difference before looking?"
     }
    ],
-   "safety": "Marbles are small and can choke a child under 5. Keep them away from young children."
+   "safety": "Marbles are small and can choke a child under 5. Keep them away from young children.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The hidden bump: find a hidden thing from the paths of a marble\": bedsheet or a thin blanket, orange or a small ball, marble or a small ball, paper tape or chalk, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1680,7 +1683,8 @@
      "parent": "The gap is 16 steps of ten, which is a factor of 10¹⁶. No machine can reach it, and the theories predict nothing tested there.",
      "think": "The gap is 16 steps of ten and nobody has measured anything in it. What do you think is in it?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The long ladder of sizes: a wall strip from a universe to the Planck length, built over five days\": roll of paper or 6 sheets of A4 taped end, ruler and a pencil, coloured pencils, scissors and tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1766,7 +1770,8 @@
     "Slide the sheets against a table edge so that they fan out and measure the fan's width compared with a fixed number of sheets.",
     "Compare the thickness of one hair with one sheet by laying a hair across a pile of sheets and measuring the small bump."
    ],
-   "your_turn": "Find your own way to measure something thinner than your ruler can show. What does your method need to be careful about? Why does using many things together make a small thing measurable?"
+   "your_turn": "Find your own way to measure something thinner than your ruler can show. What does your method need to be careful about? Why does using many things together make a small thing measurable?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Smaller than your ruler: measure the thickness of one sheet of paper\": school ruler with millimetre marks, pile of 100 or more sheets of paper, pencil, thin thread or a hair, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "quiz": [

@@ -1857,7 +1857,8 @@
      "think": "A firefly's flash is faint. What do a watcher's eyes need before they can see it?",
      "context": "In this step, you say what the numbers show, and draw a line graph."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Eyes in the Dark: how much can you see after waiting?\": 1 glow stick of any colour, 12 half-sheets of plain white printer paper, room that can be made completely dark, table, phone or kitchen timer that rings, bright lit room. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -2047,7 +2048,8 @@
      "think": "A firefly's luciferase is also an enzyme. What do you think would happen to a firefly's glow in very hot water?",
      "context": "In this step, you say what the foam heights show, and draw a bar chart."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Helper That Heat Stops: raw potato, boiled potato and a bottle of peroxide\": 1 bottle of hydrogen peroxide solution from a chemist, 4 identical tall clear glasses or jars, 1 raw potato, small pan of water and a stove, bowl of cold water with ice, dish-wash liquid, old clothes or an apron. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -2194,7 +2196,8 @@
      "think": "Why does a banknote have parts that glow under UV, and who would want to check this?",
      "context": "In this step, you say what the test showed, and compare it with living light."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Glow Detective: what glows under a UV torch, and what keeps glowing?\": 1 UV torch, sheet of plain white printer paper and a sheet of newspaper, yellow highlighter and a blue ballpoint pen, white cotton cloth washed with detergent, green leaf, glow-in-the-dark star, dark room. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -2303,7 +2306,8 @@
      "think": "A firefly's flash is faint. What could an owl do with their pupils to see it better?",
      "context": "In this step, you say what you saw about pupils, and compare with a cat."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Little Black Windows: watch your pupils change\": bright room, partner, timer or a watch with a second hand, paper and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2411,7 +2415,8 @@
      "parent": "A good answer. What I think: a faint light is easier to see from the corner of the eye. What I saw: I saw the glow through more sheets when I looked beside it. Why: the middle of the eye has cone cells, which need bright light, and the sides have many rod cells.",
      "context": "In this step, you compare the two numbers and say what they show."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Look Beside It: a glow seen from the corner of the eye\": glow stick, small piece of tape, completely dark room, pad and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2535,7 +2540,8 @@
      "think": "A squid empties out most of their bacteria at dawn. What would happen to the signal inside their light organ then?",
      "context": "In this step, you compare the counts and say what they show about glowing bacteria."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Crowd and the Signal: why bacteria glow only in a crowd\": food colouring, half a cup of water, 1 small glass holding about 200 millilitres of clear water, 1 jug or pot holding about 2 litres of clear water, tablespoon, one more glass of plain water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2643,7 +2649,8 @@
      "parent": "A good answer. What I think: colours fade in very dim light. What I saw: I called the squares greys, and only the white and black were easy. Why: rod cells work in dim light but cannot see colour, and cone cells need more light. It is also why a moonlit garden looks grey.",
      "context": "In this step, you check the colours and say what the test showed."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Colours Go to Sleep: can you name colours in very dim light?\": 6 squares of coloured paper, tray or a plain cloth, phone with a torch, completely dark room. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2777,7 +2784,8 @@
      "think": "Where would you go in your state to see the most stars, and who could tell you?",
      "context": "In this step, you draw a bar chart of your counts and write a short report."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How Dark Is Our Sky? A star count in three conditions\": piece of card about 25 centimetres square with a 15 centimetre square window cut out by a grown-up, piece of string 60 centimetres long, notebook and pencil, balcony. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2884,7 +2892,8 @@
      "think": "Real fireflies cannot change their code each night. What might happen to a species whose code is copied by a trickster?",
      "context": "In this step, you improve the code and test it again."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Unforgeable Flash: invent a signal that a trickster cannot copy\": two torches, red, paper and a pencil, watch or phone with a second hand, dim room. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2986,7 +2995,8 @@
      "think": "A firefly that joins every flash flashes at the pace of the fastest one. Is that good or bad for the group?",
      "context": "In this step, you compare the rules and say which worked and why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Fireflies in Step: invent your own rule for flashing together\": cards, metronome set, paper and a pencil, 2. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

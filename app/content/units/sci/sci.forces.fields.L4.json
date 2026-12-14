@@ -1116,7 +1116,8 @@
      "parent": "The test cannot say whether the field is a real thing or a way of doing sums. Scientists still argue about this. Let the child say a view and a reason.",
      "think": "Does the pull exist at a spot when nothing is there to feel it? What else could you test?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Clip on a Leash: how far across a gap does a magnet pull?\": steel paper clip that a magnet picks up, fridge magnet or any other magnet, thread about 30 centimetres long, sticky tape, ruler, sheet of paper, steel lid or a steel spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1221,7 +1222,8 @@
      "parent": "Arc length divided by radius gives the angle in radians. 1,750 ÷ 6,371 is about 0.27, and 0.27 × 57.3 is about 16 degrees.",
      "think": "If the pull of the Earth tilts a little for each step you take, what does that say about the field's map?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Plumb Line Map: does gravity pull the same way everywhere?\": thread about 50 centimetres long, steel nut, hardback book or a set square, sticky tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1302,7 +1304,8 @@
      "adult": false,
      "think": "Is the field the same everywhere in a room, or does it change from point to point?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Compass Walk: where does your phone's needle lean?\": phone with a compass or a floating-needle compass, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1384,7 +1387,8 @@
      "adult": false,
      "think": "In the row, the news is passed by touching. What passes the news across empty space?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Late News: how long does a change take to cross a row?\": 20 empty matchboxes or dominoes, phone stopwatch or a phone video. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1467,7 +1471,8 @@
      "adult": false,
      "think": "A magnet's pull fades far faster than this. What might that tell you about how it spreads?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Thinning Out: how the pull spreads with distance\": torch or the phone torch, squared paper stuck on a wall, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1567,7 +1572,8 @@
      "parent": "Do not tell the child the answer is wrong or right. Any result is useful. Scientists who looked for a human sense of north disagree about what they found.",
      "think": "What else could you change to make the test fairer or more sensitive? What clues in the room could fool you?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Can we feel north? A three-day test\": phone with a compass, cushion or a stool, scarf or a cloth, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1669,7 +1675,8 @@
     "Use a magnet on a swinging card so opening the door pulls the card away and releases a ball that rolls into a cup.",
     "Make the alarm say which of three drawers was opened by using three clips of different weights."
    ],
-   "your_turn": "Design your own alarm. Say how large the gap is, what the pull must pass through, and how you test it. There is more than one good answer."
+   "your_turn": "Design your own alarm. Say how large the gap is, what the pull must pass through, and how you test it. There is more than one good answer.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Drawer Alarm: tell the family a drawer was opened, using only a pull across a gap\": magnet, steel clip or a steel washer, thread or tape, small cardboard box or a drawer, steel spoon or tin lid, scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

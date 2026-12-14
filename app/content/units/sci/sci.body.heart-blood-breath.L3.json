@@ -734,7 +734,8 @@
      "kid": "Say or write three things. First, what you think now. Next, what you saw. Last, why you think it happened.",
      "parent": "This is called claim, evidence and reasoning. Any honest answer with all three parts is good. A good answer sounds like this. What I think: jumping makes my heart beat faster. What I saw: sitting still it was 88 beats a minute, after jumping it was 148, and after resting it went down to 102. Why: my muscles needed more oxygen to jump, so my heart pumped blood faster to bring it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Jumping Heart: does exercise change your pulse?\": clock, pencil and the results table, soft space. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -879,7 +880,8 @@
      "parent": "This is called claim, evidence and reasoning. Any honest answer with all three parts is good. A good answer sounds like this. What I think: the air I breathe out is different from room air. What I saw: my breath turned limewater milky, but room air did not, and my breath fogged the cold plate. Why: my body uses oxygen and makes carbon dioxide and water, and I breathe them out."
     }
    ],
-   "problem": "Limewater is clear, but it turns milky when carbon dioxide gas goes through it. Your cells make carbon dioxide when they use food for energy, and you breathe it out. So limewater lets us see whether the air you breathe out has more carbon dioxide than the air in the room."
+   "problem": "Limewater is clear, but it turns milky when carbon dioxide gas goes through it. Your cells make carbon dioxide when they use food for energy, and you breathe it out. So limewater lets us see whether the air you breathe out has more carbon dioxide than the air in the room.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Milky Breath: is breathed-out air different?\": chuna, jug of about 1 litre of water, two drinking straws, empty 500 ml plastic bottle and a little atta dough, steel plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1045,7 +1047,8 @@
      "parent": "This is called claim, evidence and reasoning. Any honest answer with all three parts is good. A good answer sounds like this. What I think: one ordinary breath is quite small, but my lungs can hold much more. What I saw: my ordinary breath was 200 ml and my biggest was 1,500 ml. Why: my diaphragm and ribs can make my chest much bigger when I really try."
     }
    ],
-   "problem": "You cannot see air, so it is hard to tell how much of it you breathe out. But air pushes water out of its way. In this test, your breath pushes water out of a bottle, and the marks on the bottle show how much air you blew out."
+   "problem": "You cannot see air, so it is hard to tell how much of it you breathe out. But air pushes water out of its way. In this test, your breath pushes water out of a bottle, and the marks on the bottle show how much air you blew out.",
+   "art": "A tidy flat-lay on a plain table of everything for \"How Big Is One Breath? The upside-down bottle\": clear 2-litre plastic bottle with a cap, measuring jug, marker pen and tape, bucket or big tub of water, bendy plastic tube, old towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1148,7 +1151,8 @@
      "kid": "Point to the place on the chest where you heard the heartbeat loudest.",
      "parent": "It is usually loudest just left of the breastbone, a little below the middle of the chest. The heart sits almost in the middle, with its tip pointing left."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Laennec's Paper Tube: make a stethoscope\": sheet of thick paper or a notebook cover, tape, kitchen funnel and about 50 cm of plastic tube that fits it. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1243,7 +1247,8 @@
      "think": "In what ways is the model not like a real chest? Real lungs have ribs around them, and there are two of them."
     }
    ],
-   "problem": "Your lungs cannot move by themselves. They fill with air because the muscle under them, the diaphragm, moves down and makes more room in your chest. Then the air outside pushes in. In this model, the bottle is your chest, the balloon inside is a lung, and the stretched balloon at the bottom is the diaphragm."
+   "problem": "Your lungs cannot move by themselves. They fill with air because the muscle under them, the diaphragm, moves down and makes more room in your chest. Then the air outside pushes in. In this model, the bottle is your chest, the balloon inside is a lung, and the stretched balloon at the bottom is the diaphragm.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Bottle Lung: a model of breathing\": small plastic bottle, two balloons, rubber band and tape, scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1323,7 +1328,8 @@
      "think": "Your heart beats more than 100,000 times a day. How many times has it beaten since you woke up today?",
      "parent": "A rough answer is enough. About 100,000 beats a day is about 4,000 beats an hour. If your child woke up 5 hours ago, that is about 20,000 beats."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Squeeze Like a Heart\": soft rubber ball, clock that shows seconds. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1403,7 +1409,8 @@
      },
      "think": "Many people's heart speeds up a tiny bit on the breath in, and slows a tiny bit on the breath out. Did yours?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Pulse Watcher: see your heartbeat\": small ball of atta dough or modelling clay, toothpick. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1480,7 +1487,8 @@
      "think": "When you feel angry or scared, what could you do with your breath?",
      "parent": "Take slow breaths, in for 4 and out for 6. The long breath out gently slows the heart, and many people feel calmer."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Cooling Cloud: slow breath, slow heart\": clock that shows seconds, quiet place. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1570,7 +1578,8 @@
      "think": "Why do you think your blood doesn't settle like this inside you?",
      "parent": "Inside you, your heart keeps pushing the blood round all the time, so the cells never get a chance to settle. In a tube the blood stands still, so the heavy red cells sink."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Jar of Blood (made from the kitchen)\": clear glass jar or glass, water with a tiny pinch of turmeric, cup of red kidney beans, one white chickpea or white bean, pinch of sesame seeds. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1945,7 +1954,8 @@
      "think": "If every heart in your family beats about 100,000 times a day, how many beats is that for your whole family each day?",
      "parent": "Multiply 100,000 by the number of people in your family. For a family of 4, that is 400,000 heartbeats every day."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Our Family Heart Map\": clock or phone that shows seconds, big sheet of chart paper and colour pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2040,7 +2050,8 @@
      "think": "The first artificial hearts were built by engineers and doctors working together. What would you need to make a pump that works for 80 years?",
      "parent": "Good ideas are very strong, hard-wearing parts, a power supply that never runs out, valves that never leak, and materials that the body accepts. This is why artificial hearts are still very hard to make."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Build a One-Way Pump\": two bowls, empty squeezy bottle, straws, balloon, towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2124,7 +2135,8 @@
      "think": "A doctor who cannot hear well still needs to know about the heart. What could they use instead of their ears?",
      "parent": "Helen Taussig used her fingers. Doctors today also use ultrasound machines, which show the heart on a screen, and ECG machines, which draw the heart's electric sparks as a wavy line."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Best Home Stethoscope\": paper and card, kitchen funnels of different sizes, plastic tube or a hose piece, paper cups and plastic cups, tape and scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

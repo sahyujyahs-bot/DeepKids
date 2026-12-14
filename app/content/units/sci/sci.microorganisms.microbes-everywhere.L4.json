@@ -1222,7 +1222,8 @@
      "parent": "Do the multiplication on a calculator if needed. 16,777,216 is about 1 crore and 68 lakh, or 1.68 crore, which is more than 1.6 crore. It is a model number. A real dish would have stopped long before.",
      "think": "A mould patch on bread begins from one spore. How could it become big enough to see in a few days?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Doubling Test: from one cell to a crowd, on paper\": squared paper, pencil and 2 colours of pencil, calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1369,7 +1370,8 @@
      "parent": "Yeast is a fungus and a single-celled living being. Nothing is tasted. Dispose of the yeast water down the sink.",
      "think": "If the yeast in the sugar bottle ate the sugar, what would happen if you gave the yeast more sugar?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Yeast and sugar: do they make gas?\": 2 small clean plastic bottles, 2 balloons of the same size, 2 level teaspoons of dry yeast, 1 level teaspoon of sugar, warm water, string and a ruler, clock or phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1538,7 +1540,8 @@
      "parent": "Never open the bags. Spores can be breathed in. Wash your hands after touching the sealed bags.",
      "think": "If every home is full of spores, why does food not go mouldy at once?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Spore Map Test: does the same number of spores fall everywhere? An optional extra\": 3 pieces of the same plain bread, 3 clear plastic zip bags, strong tape, marker, clean spoon and a little water, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1614,7 +1617,8 @@
      "parent": "A child 1.3 metres tall becomes 1.3 kilometres tall at this scale.",
      "think": "At this scale a bacterium is 2 millimetres and you are over a kilometre tall. What does that tell you about how small bacteria are?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How small is small? A ladder drawn 1,000 times bigger\": ruler with millimetres, plain paper strips or a sheet of paper, pencil, one of your own hairs. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1701,7 +1705,8 @@
      "parent": "Light has a limit. The finest detail a light microscope shows is about 0.2 micrometres, which is why most viruses need an electron microscope.",
      "think": "A virus is much smaller than any light microscope can show. Why might a better lens not be the answer?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A water-drop lens: see like Leeuwenhoek\": piece of clear plastic wrap or a clear plastic folder, small cup of water and a spoon or a dropper, newspaper or a page of small print, ruler with millimetre marks, paper towels. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1776,7 +1781,8 @@
      "adult": false,
      "think": "Most microbes neither help nor harm us. Which of the beings in your kitchen did you not know were at work?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A kitchen hunt: where are the microbes at work?\": paper and a pencil, kitchen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1843,7 +1849,8 @@
      "parent": "Science still knows much about viruses: what they are made of, how they copy and what they do to cells. It lacks a final word for 'alive'.",
      "think": "If science cannot say what 'alive' means, what does it still know about viruses?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Alive or not? A tick-box debate about viruses\": paper and a pencil, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1967,7 +1974,8 @@
      "parent": "The result shows that more starter usually shortens the time. If both set at the same time, say so, and discuss why. Do not taste any of this curd.",
      "think": "If the bacteria double every so often, why might a bigger starting crowd reach 'enough to set the milk' sooner?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Curd in a cup: does more starter set milk faster?\": 2 small clean cups or steel bowls with lids or plates, 2 cups of milk from a sealed packet, fresh plain curd as the starter, teaspoon, towel and a steel box or a closed cupboard, bowl of warm tap water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2075,7 +2083,8 @@
     "Use two lenses, one over the other, and see if the picture gets bigger."
    ],
    "your_turn": "Design your own magnifier and test it. What changed that made it work better? What would you need to see a bacterium? Would a better lens be enough for a virus?",
-   "safety": "Marbles and bottle caps are choking hazards for children under 5, so keep them away. A grown-up does the cutting."
+   "safety": "Marbles and bottle caps are choking hazards for children under 5, so keep them away. A grown-up does the cutting.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A magnifier you build: make a millimetre look bigger\": piece of clear plastic wrap or a clear folder, small cup of water and a spoon or dropper, cardboard, clear plastic bottle cap, ruler with millimetre marks and a page of newspaper print, tape or a rubber band. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

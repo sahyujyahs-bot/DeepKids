@@ -825,7 +825,8 @@
      "parent": "Typically, children are right on 2, 3 and 4 dots, and begin to guess at 5, 6 or 7, but your child may differ, and that is a real result. The grouped six and eight are usually easier than the scattered ones. With only two tries per card, one slip can be luck, so look for the row where mistakes keep happening. Knowing a small number at a glance is called subitising. With grouped dots, your child uses it twice: for the dots in each group, and for the number of groups. Say the word after your child has said what they saw.",
      "think": "A chick only a few days old goes to the bigger of two groups of balls. What does that tell you about number words?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Dot Flash: how many can you know at a glance?\": 11 white cards cut from thick paper, black marker, plain sheet of paper, results table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -967,7 +968,8 @@
      ],
      "parent": "Typically, children do very well on 6 and 12, well on 12 and 18, and are guessing more on 24 and 30, but exact scores vary. This is called the ratio effect. A pair like 6 and 12 has a ratio of 1 to 2. A pair like 24 and 30 has a ratio of 4 to 5. A ratio close to 1 is harder. If every pair is easy for your child, flash for half a second, or use pairs such as 24 and 27. Tell your child about one caution: the bigger pile also looks more crowded, and that is a clue. Real scientists control for this by changing the size of the objects. You can try it by using bigger beans in the smaller pile."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Which Pile Is Bigger? The ratio test\": 90 dried chickpeas or rajma beans, 5 small katoris or cups, 5 flat plates or thalis of the same size, clean dishtowel or cloth, coin, results table and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1122,7 +1124,8 @@
      ],
      "parent": "Many children wait longest when the treat is hidden and they are busy. Some wait longest when they look at it. Both are fine. The last question links to a 2013 study by Celeste Kidd and her team: children waited much less when an adult had broken a promise to them first."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Waiting Test: what helps you wait for more?\": 9 raisins, 2 small plates, timer, drawing puzzle or a colouring page, 3 slips of paper, results table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1237,7 +1240,8 @@
      ],
      "parent": "Scientists disagree about this. Some see insight, a mind working out the answer. Others see trial and error, or an inborn habit. Heinrich saw some ravens solve the puzzle quickly and took this as insight. Other scientists say the ravens may have learned it step by step, so the question is still open."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"String Puzzle: look first or try first?\": 2 strings or ribbons in different colours, small toy or an empty matchbox, heavy book, table or a long tray, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1339,7 +1343,8 @@
      ],
      "parent": "The control shows how far off normal steps already are, so you can see that the misses with giant and tiny steps are bigger than chance. In 2006, Matthias Wittlinger, Rüdiger Wehner and Harald Wolf glued pig bristles to some desert ants' legs as stilts, and cut others shorter as stumps. Ants on stilts overshot the nest and ants on stumps stopped short. The ants counted their steps, but they could not tell that each step was now longer or shorter. A real ant also looks at the sun, so your result is a model of the idea, not the same test."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Stilt Steps: be a desert ant\": masking tape or chalk, long room, tape measure, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1423,7 +1428,8 @@
       "why": "If the person who knows the answer cannot be seen, the dog cannot read small signs from them. A helper who does not know the answer, and a screen, remove that clue. Then the dog's answer is more likely to come from number."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Fair or Fishy? Check an animal genius claim\": pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1531,7 +1537,8 @@
      ],
      "parent": "Five tries is very few. Scientists use many more. The bigger pile also looks bigger and smells stronger, so this cannot prove number sense. Treat it as a first look."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Crow's Choice: which pile does she pick? (if a bird visits)\": 2 small plates or lids of the same size, unsalted puffed rice, pencil and paper, coin. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [],
@@ -1642,7 +1649,8 @@
     "Ask a helper who does not know the answer to set up each try.",
     "Use the same test for a street dog or a pigeon."
    ],
-   "your_turn": "Invent a number test for an animal you often see, such as a crow, a squirrel, a street dog or a pet. Write how you would control size, smell and position, and how many tries you need."
+   "your_turn": "Invent a number test for an animal you often see, such as a crow, a squirrel, a street dog or a pet. Write how you would control size, smell and position, and how many tries you need.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Design a Number Test for a Crow\": paper and a pencil, few small pieces of puffed rice or bread. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

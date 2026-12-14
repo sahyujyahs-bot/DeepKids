@@ -973,7 +973,8 @@
      "parent": "The test cannot tell the size of the forces in newtons. It also cannot show that the wall bends, though it does by a tiny amount. Ask what else the child would test, such as a heavier child or a lighter carton.",
      "think": "If you pushed the wall while standing on rough floor with shoes, why would you not slide?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sliding Seat test: who pushes you when you push?\": smooth floor with tiles or a smooth surface, bath towel folded in four, firm wall or a heavy cupboard, bag of books weighing about 3, light empty cardboard carton, measuring tape or tiles, flattened carton or a smooth plastic sheet. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1098,7 +1099,8 @@
      },
      "think": "If a table bends too little to see, how could you prove that it bends at all?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Bending Card test: does a surface push back more when it is pressed more?\": two stacks of books, strip of corrugated cardboard, 4 small plastic bottles of water of 250 millilitres, 30 centimetre ruler standing upright on the table, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1189,7 +1191,8 @@
      "parent": "The handle pulls back because it is held in place, and it gives a little. This is the same as the wall and the floor.",
      "think": "If the handle can pull back, what does that say about a wall or a floor?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two bands, one pull: do both ends feel the same?\": two thin rubber bands of the same size, 30 centimetre ruler, door handle or a bar, partner. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1287,7 +1290,8 @@
      "parent": "Pushes come in pairs wherever two things press together.",
      "think": "If there is a push on you, is there always a push on something else?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Towel pairs: who slides farther?\": two bath towels, smooth floor with 3 metres of clear space on each side, two people of different sizes, measuring tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1381,7 +1385,8 @@
      "parent": "A full balloon pushes harder and longer. A real rocket carries a very large amount of fuel, which it throws out as gas.",
      "think": "How do real rockets carry enough gas to push for a long time?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The balloon rocket on a string\": two balloons, drinking straw, 3 metres of smooth thread or nylon string, masking tape, two chairs. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1469,7 +1474,8 @@
      "parent": "Spreading a push over a larger area lowers the push on each bit. This is why the surface holds.",
      "think": "Why do camels have wide feet?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Same push, small spot: a dent in dough\": ball of atta dough about the size of a lemon, steel tumbler, pencil with a blunt end, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1598,7 +1604,8 @@
      "parent": "The answer is that nobody has found one.",
      "think": "Is there any push you can think of that has no partner?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The pair diary: five days of finding pushes and push backs\": notebook, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1706,7 +1713,8 @@
     "An arch of paper pushes sideways on the stacks as well as up, so the stacks must be held firm.",
     "Layers of paper in a stack work like a thick plank, which bends less than one thin sheet."
    ],
-   "your_turn": "Design your own paper bridge, and say what job it should do. It could hold the most, use the least paper or be the fastest to build. What did your design give up? Is there one best bridge?"
+   "your_turn": "Design your own paper bridge, and say what job it should do. It could hold the most, use the least paper or be the fastest to build. What did your design give up? Is there one best bridge?",
+   "art": "A tidy flat-lay on a plain table of everything for \"The paper bridge: carry the most with one sheet\": few sheets of A4 paper, little masking tape, 4, two stacks of books, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

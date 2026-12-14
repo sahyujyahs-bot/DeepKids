@@ -1011,7 +1011,8 @@
      "parent": "Handle the compass gently and put it away after the test.",
      "think": "The needle points the way the place's field points. The tray points the way you turned it. Which is the watcher, and which is the place?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Turning Phone Test: which numbers belong to the place, and which to the phone?\": phone with a magnetic sensor and a free sensor app that shows the magnetic field as three numbers and a total, wooden table or a wooden bed, paper tape, pencil and paper, pocket compass and a plastic tray, calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1139,7 +1140,8 @@
      "adult": false,
      "parent": "The test cannot show how metal changes the field inside. It shows only that the call did not get through. Some phones still ring in foil because of leaks at the corners."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Foil Wrap Test: can a metal wrap stop a phone call?\": phone, second phone, kitchen foil, steel dabba or box with a close-fitting lid, paper tape, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1236,7 +1238,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Streamers at the Window: a field of arrows and a field of numbers\": 9 strips of tissue paper or thin newspaper, paper tape, sheet of paper and a pencil, window or open door where air moves. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1331,7 +1334,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Turn the Paper, Keep the Arrow: the three numbers of an arrow\": squared paper with 1 centimetre squares, tracing paper or thin plain paper, ruler and a sharp pencil, calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1429,7 +1433,8 @@
      "adult": false,
      "think": "You drew one slice. The real line wanders round the planet. What would you need to draw it all?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Dip Arrows Round the Earth: why the field lies level over southern India\": sheet of plain paper, compass, protractor from a geometry box, ruler and a pencil, coloured pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1559,7 +1564,8 @@
      "adult": false,
      "think": "If you wanted the real Earth's field, where would you measure it, and how would you know?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Five Mornings with the Field: does the total stay the same?\": phone with a magnetic sensor app, paper tape, notebook and a pencil, pocket compass, ruler or a tape measure. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1671,7 +1677,8 @@
     "Lay a long cardboard strip across the table to hold the phone over the edge, with the steel behind a metre of cardboard.",
     "Tie the phone to a plastic bottle that floats in a bucket, away from steel."
    ],
-   "your_turn": "Design your own holder and test it. Write how close its reading came to the wooden-table reading, and what you would change to make it better."
+   "your_turn": "Design your own holder and test it. Write how close its reading came to the wooden-table reading, and what you would change to make it better.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A Steady Seat for a Field Reader: hold a phone away from steel\": phone with a magnetic sensor app, steel table, cardboard boxes, paper tape or plastic string, plastic tray or a piece of wood, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

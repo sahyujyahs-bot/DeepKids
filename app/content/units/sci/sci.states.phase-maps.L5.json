@@ -1169,7 +1169,8 @@
      "adult": false,
      "think": "If you boiled the water first and let it cool, which bubbles would be left?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Cold Boil Test: can cold water boil when the push on it falls?\": 20-millilitre syringe with no needle, soft clay, sink or a large tray, clear glass or steel tumbler of tap water, steel tumbler of water cooled in the fridge, steel tumbler of fresh tap water, clock or phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1300,7 +1301,8 @@
      "mins": 7,
      "what": "Weigh both cloths, work out the differences and say what the test cannot tell us."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Drying Cloth: does ice vanish without melting?\": clean cotton cloth, zip-lock bag, small tray or plate, kitchen scale that shows grams, freezer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1387,7 +1389,8 @@
      "parent": "The map is a sketch, not a measurement. The curve is correct in shape. The ice region stays near 0 degrees however high you go, so a vertical line is a good first drawing.",
      "think": "Where on your map would the top of Mount Everest be?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Draw the Map: temperature across, pressure up, and put a place on it\": sheet of squared paper, ruler and a pencil, 3 coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1451,7 +1454,8 @@
      "parent": "The rule is rough. It fits well up to about 3,000 metres and drifts after that. The real boiling point also changes a little each day with the weather.",
      "think": "If the boiling water is cooler, what would you change in the way you cook?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Boiling Ladder: how hot is boiling water at your height?\": phone or atlas, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1515,7 +1519,8 @@
      "parent": "The vapour team's strength stands for temperature. A weaker air team means the vapour team wins at a lower temperature, which is a lower boiling point. Making the air team weaker is the second route to boiling.",
      "think": "How could you make the vapour team win without making it stronger?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Bubble Contest: act out boiling\": firm plastic tray or a thick book, two people. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1648,7 +1653,8 @@
      ],
      "think": "Why did the closed box keep the tablet bigger?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Vanishing Camphor: a solid that leaves without melting\": 2 camphor tablets from a puja shop, small saucer, small closed steel box or a jar with a lid, sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1761,7 +1767,8 @@
     "Sprout the dal first, so the grain is already soft, and cook it for a short time.",
     "Grind the dal and make a batter or a quick porridge, so that there are no whole grains to soften."
    ],
-   "your_turn": "Choose another food that is slow to cook, such as rice or rajma. Plan how to cook it at the top of a mountain. What would you change, and which change would help most?"
+   "your_turn": "Choose another food that is slow to cook, such as rice or rajma. Plan how to cook it at the top of a mountain. What would you change, and which change would help most?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A Pot of Dal in Thin Air: cook well where water boils at 88 degrees\": whole green moong, split moong, 4 small steel bowls, water, spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

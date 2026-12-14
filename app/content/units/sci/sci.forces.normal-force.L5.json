@@ -1099,7 +1099,8 @@
      "parent": "The three arrows balance. Gravity has a part pressing into the tray, and the normal force balances that part exactly. It also has a part along the tray, and friction balances that part. Nothing 'finds' the right amount of push. The scale top squeezes down by a tiny amount until the squeeze pushes back as much as is needed. The sponge backup shows the same squeeze as a dent you can see. If you have no kitchen scale, put a thick kitchen sponge on the tray under the packet. Mark the sponge's thickness under the packet with a ruler on the flat and at each tilt. The sponge is squashed less as the tilt grows. This shows only which way the change goes and not exact numbers. We could not check the numbers on a second kind of scale from here, so treat them as what should usually happen.",
      "think": "If you made the tray as smooth as ice, what would happen to the packet?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Tilting Scale test: does a slope push on a packet as hard as flat ground does?\": digital kitchen scale that shows grams, sealed 500 gram packet of sugar, tray or chopping board about 40 centimetres long, non-slip mat or a damp cloth, second small piece of mat or a loop of masking tape, 30 centimetre ruler, books or a box. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1212,7 +1213,8 @@
      "parent": "Nothing in the scale 'chooses' its push. It squeezes down a tiny amount, and the squeeze grows until the arrows balance.",
      "think": "Could a hand ever make the normal force zero? What would the packet do then?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Press and lift: what does a hand do to the push of the scale?\": kitchen scale and the 500 gram packet from the first investigation, thread about 30 centimetres long, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1307,7 +1309,8 @@
      "adult": false,
      "think": "Is there any thing near you that has no forces on it at all?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Name the giver: draw the forces on four things in your home\": four sheets or four boxes on one page of plain paper, pencil and a coloured pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1423,7 +1426,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Where does the floor push? Tip a box on a slope\": tall light box about 6 centimetres wide and 12 centimetres tall, five coins, masking tape, tray and the non-slip mat from the main investigation, strip of thin card about 1 centimetre wide, 30 centimetre ruler, books. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1526,7 +1530,8 @@
      "adult": false,
      "think": "What would you do to make your pressure under your foot smaller on soft sand?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How much of my foot touches the floor? Pressure under your own feet\": sheet of squared paper with 1 centimetre squares, pencil, your mass in kilograms from a school health card or a bathroom scale, calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1651,7 +1656,8 @@
      ],
      "think": "Why would a very steep slope be hard to climb even though it holds you up with a smaller push?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Slope hunt: how much does the ground push on you on the slopes near home?\": protractor from a geometry box, thread about 20 centimetres long and a key or a steel nut, masking tape and a flat stick or ruler about 30 centimetres long, notebook and pencil, measuring tape of 3 metres. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1769,7 +1775,8 @@
     "Put the packet in a shallow tray or lid, so that its edge leans on a low wall.",
     "Tilt the tray at a slant sideways and down, so that the packet rests in a corner."
    ],
-   "your_turn": "Make your own design with things from home. Test it three times. What did you change that held the packet at the steepest slope? Is there a limit?"
+   "your_turn": "Make your own design with things from home. Test it three times. What did you change that held the packet at the steepest slope? Is there a limit?",
+   "art": "A tidy flat-lay on a plain table of everything for \"The steepest stable ramp: stop a packet sliding without glue or tape\": tray and the sealed packet, cloth, cardboard strips and a ruler, few rubber bands, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

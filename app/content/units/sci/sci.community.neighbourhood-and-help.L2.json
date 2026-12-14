@@ -911,7 +911,8 @@
      ],
      "think": "How do you tell someone where your home is, if you cannot name any other place?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Find-the-Spoon Test: what must a direction say?\": spoon, room with a few pieces of furniture, paper and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1038,7 +1039,8 @@
      "think": "What does the body get ready to do when it is scared?"
     }
    ],
-   "safety": "Star jumps are gentle exercise. If your child has a heart or breathing condition, or feels unwell, use 20 slow steps on the spot, or skip the jumps and only count the heartbeat."
+   "safety": "Star jumps are gentle exercise. If your child has a heart or breathing condition, or feels unwell, use 20 slow steps on the spot, or skip the jumps and only count the heartbeat.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Heartbeat Test: does slow breathing calm the body?\": clock or a phone timer with seconds, paper and pencil, chair and a clear patch of floor. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1320,7 +1322,8 @@
      "kid": "Say what surprised you.",
      "adult": false
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Our neighbourhood map: eight places and the people who work there\": large sheet of paper, pencils and crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1393,7 +1396,8 @@
      "kid": "Put the card in a safe place at home.",
      "adult": false
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Say where I live: address, landmarks and a phone number\": card or a piece of paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1467,7 +1471,8 @@
      "kid": "Put the slips away.",
      "adult": false
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Match the place to the worker: eight cards to pair\": 16 small paper slips, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1528,7 +1533,8 @@
      "adult": false,
      "think": "Why does the helper need to know where you are first?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Call for help: practise what to say with a toy phone\": toy phone or a paper phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1601,7 +1607,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Lost in the market: stop, stay, choose, tell\": cushions, few paper slips. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1668,7 +1675,8 @@
      ],
      "think": "How does telling someone make a big fear smaller?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My trusted grown-ups: a hand with five fingers\": sheet of paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a7",
@@ -1721,7 +1729,8 @@
      "adult": false,
      "think": "When might you use slow breathing this week?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Calm the alarm: a slow-breathing game with a tissue\": tissue or a small piece of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a8",
@@ -1782,7 +1791,8 @@
      "adult": false,
      "think": "Who in your neighbourhood has never been thanked?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How neighbours help: a list and one small act\": paper and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a9",
@@ -1852,7 +1862,8 @@
      "adult": true,
      "think": "How many people touch a card on the way?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Write and post a card: address and PIN code in a real envelope\": postcard or a folded sheet and an envelope, stamp, pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1947,7 +1958,8 @@
      "adult": false,
      "think": "Who works for our lane that we never see?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Meet our helpers: five days of asking three questions\": map from Our neighbourhood map, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "p2",
@@ -2033,7 +2045,8 @@
      "adult": false,
      "think": "What would you add to the plan if you were somewhere new?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Our family's lost-child plan: a meeting point and a pocket card\": card or a stiff piece of paper, pen, scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2120,7 +2133,8 @@
     "Tell the route as a short rhyme so that it is easy to remember.",
     "Give two ways to reach the clinic, so that a blocked road does not stop the visitor."
    ],
-   "your_turn": "Design your own map and directions for a real route from your door to the nearest shop. Use only landmarks, and ask a grown-up to check them."
+   "your_turn": "Design your own map and directions for a real route from your door to the nearest shop. Use only landmarks, and ask a grown-up to check them.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A map a stranger can follow: directions with landmarks\": six, toy car or a small toy, paper and pens, second person. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "ch2",
@@ -2207,7 +2221,8 @@
     "Draw a tiny map of the meeting point.",
     "Make a bracelet of cloth with the number on it, and check that it stays on."
    ],
-   "your_turn": "Design your own card or bracelet for a real crowded place you will visit, and test it with a grown-up."
+   "your_turn": "Design your own card or bracelet for a real crowded place you will visit, and test it with a grown-up.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A pocket card for a lost child: what must it say?\": card or stiff paper, pen, clock or timer, friend or family member. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "buy": [

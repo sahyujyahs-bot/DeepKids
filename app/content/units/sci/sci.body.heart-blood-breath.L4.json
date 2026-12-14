@@ -625,7 +625,8 @@
      "think": "If both go up together, what might be telling them to go up?"
     }
    ],
-   "mins": 39
+   "mins": 39,
+   "art": "A tidy flat-lay on a plain table of everything for \"The Pulse Detective: what changes your pulse and your breathing?\": phone or kitchen clock with a stopwatch, mat or folded blanket, low, pencil and a notebook, picture book. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -772,7 +773,8 @@
      }
     }
    ],
-   "mins": 31
+   "mins": 31,
+   "art": "A tidy flat-lay on a plain table of everything for \"Cold Fingers: how fast does the pink come back?\": bowl of warm tap water, bowl of cold tap water with 5 or 6 ice cubes in it, clean towel, phone or kitchen clock with a stopwatch, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -926,7 +928,8 @@
      }
     }
    ],
-   "mins": 30
+   "mins": 30,
+   "art": "A tidy flat-lay on a plain table of everything for \"Big Surface, Fast Swap: why are lungs so wide?\": 3 clear glasses, 3 plain white sugar cubes, warm tap water, measuring cup or a small jug, clean cloth and a rolling pin or a heavy spoon, phone stopwatch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -997,7 +1000,8 @@
      }
     }
    ],
-   "mins": 15
+   "mins": 15,
+   "art": "A tidy flat-lay on a plain table of everything for \"Pulse Points: where else can you feel your heartbeat?\": clean. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1083,7 +1087,8 @@
      }
     }
    ],
-   "mins": 15
+   "mins": 15,
+   "art": "A tidy flat-lay on a plain table of everything for \"Who Breathes Fastest? A breath count of the family\": phone or kitchen clock with a stopwatch, notebook and a pencil, resting pet. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1213,7 +1218,8 @@
      }
     }
    ],
-   "mins": 30
+   "mins": 30,
+   "art": "A tidy flat-lay on a plain table of everything for \"Iron for the Blood: catch the iron in a bowl of cereal\": cup of breakfast cereal that lists iron on its nutrition label, strong magnet, two clear bowls and warm water, white plate or sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1276,7 +1282,8 @@
      }
     }
    ],
-   "mins": 15
+   "mins": 15,
+   "art": "A tidy flat-lay on a plain table of everything for \"Hand Up, Hand Down: where does the blood pool?\": your two hands. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1380,7 +1387,8 @@
      }
     }
    ],
-   "mins": 20
+   "mins": 20,
+   "art": "A tidy flat-lay on a plain table of everything for \"Breathe Through a Straw: what narrow airways feel like\": clean plastic or paper drinking straw, stopwatch on a phone or a clock, chair. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1449,7 +1457,8 @@
     }
    ],
    "mins": 20,
-   "safety": "Choose a story that is exciting but not frightening, with no horror, and stop at once if the child becomes upset or scared. Tell the child it is only a story and that it is fine to say stop."
+   "safety": "Choose a story that is exciting but not frightening, with no horror, and stop at once if the child becomes upset or scared. Tell the child it is only a story and that it is fine to say stop.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A Calm Story and a Scary Story: does feeling change the pulse?\": stopwatch on a phone or a clock, two short stories. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1768,7 +1777,8 @@
      "parent": "Five people are too few to be sure of a pattern. A good scientist says so. Fit people often have a lower pulse, whatever their age, so a fit grandparent may break the pattern.",
      "think": "Which person in your family might have the lowest resting pulse, and why?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Family Pulse Study: a pulse for every age\": phone or kitchen clock with a stopwatch, notebook, plain or squared paper, at least five family members or neighbours of different ages. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1871,7 +1881,8 @@
       "why": "A lever makes a small movement into a large one. The short side moves a little and the long side moves about three times as far, so it is easier to see. If you picked another answer, measure how far each end moves with a ruler."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Tummy Lever: count breaths without anyone noticing\": light paper cup, drinking straw, lump of clay or dough, 3 books, ruler, pencil, tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

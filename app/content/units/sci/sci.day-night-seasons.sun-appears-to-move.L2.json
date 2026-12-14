@@ -700,7 +700,8 @@
      },
      "parent": "Let your child give a reason before you explain. Then read the card \"Why the Sun seems to move: the Earth turns\". It says that the Earth, with your home on it, is turning."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Moving Sun Patch: does sunlight on the floor stay still?\": window or balcony door that lets sunlight fall on the floor or a wall right now, 5 coins, clock or a phone, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -824,7 +825,8 @@
       "why": "At noon the Sun is high, so the light comes from above and the shadow is short. A shadow of 12 or 25 footsteps would need a low Sun."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Shadow Footsteps: how long is your shadow in the morning, at noon and in the evening? (on a sunny terrace or in the building compound)\": flat, piece of chalk, clock or a phone, results table on paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -915,7 +917,8 @@
      "parent": "If your home gets no direct sunlight, look at the building opposite instead: which side of it is lit in the morning, and which in the afternoon?",
      "wait": "Come back in the afternoon"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sunny Rooms: where is the sunlight coming in now?\": your home, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -990,7 +993,8 @@
      },
      "parent": "Sunrise is roughly east, not exactly. Over the year, it slides a little north and south. Roughly east is all your child needs."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Find East and West from Your Home\": two sheets of paper and a pen, cellotape, your Sunny Rooms map. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1077,7 +1081,8 @@
      "wait": "Come back around noon, then in the afternoon",
      "parent": "Around noon in most of India, the Sun is very high, so put it near the top of the paper. Do not lean over the balcony railing to look up. The pattern to look for is: low in the morning, high at noon, low in the afternoon."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Draw the Sun's Path from Your Window\": paper and crayons, window or balcony with a wide view of the buildings and sky, clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1156,7 +1161,8 @@
       "why": "As the Sun seems to move from east to west, the shadows of walls and tanks swing round. A corner that was sunny in the morning can be in shade by the afternoon."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Who Follows the Sun at Home? Ask the family\": paper and a pencil, two or three grown-ups. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1243,7 +1249,8 @@
       "why": "The Sun sets in the west. Low near the West sign means it is evening, close to sunset."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sun on a Stick: show the path from sunrise to sunset\": paper plate or a round of yellow paper, pencil, cellotape and crayons, your East and West signs. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1335,7 +1342,8 @@
      },
      "parent": "Over a few weeks, the patch drifts a little, because the Sun's path changes with the seasons. Over two days, the floor clock is usually right to within a few minutes."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Floor Clock: make a sun patch tell the time\": window or door that lets sunlight onto the floor, small strips of paper or masking tape, clock or phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1414,7 +1422,8 @@
       "why": "A low light comes in sideways, under the edge of the roof. A flat roof blocks light only from above, like the noon Sun."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Shade for a Toy, All Day Long\": small toy, card from an old box, ice-cream sticks or pencils, torch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

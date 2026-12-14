@@ -682,7 +682,8 @@
      ],
      "parent": "Most yellow sprouts turn light green within a day in the light, and greener the day after. If they still look yellow, wait one more day. Methi needs water to sprout, and light to turn green."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Three Plates of Methi: dry, light and dark\": methi, 3 small steel plates or katoris, kitchen tissue or an old cotton hanky, upturned steel bowl or dabba that covers plate 3 completely, spoon and a cup of water, 3 small paper labels and a pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -741,7 +742,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Plant Spotting at Home\": paper and crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -827,7 +829,8 @@
      },
      "parent": "Cook the cabbage afterwards. Nothing goes to waste."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Cabbage Puzzle: green outside, pale inside\": cabbage, big plate or a clean floor mat, crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -887,7 +890,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Light Through or Light Blocked?\": torch, steel plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -988,7 +992,8 @@
      "say": "These leaves were made from water, air and sunlight. Now they will be part of our lunch.",
      "kid": "A grown-up snips the methi. Wash the leaves. Help cook them."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Grow Methi to Eat\": methi seeds from the kitchen, small tray, soil from a pot plant, water and a spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1063,7 +1068,8 @@
      ]
     }
    ],
-   "safety": "A grown-up makes the holes with the pin, with the cap on a table and fingers well away."
+   "safety": "A grown-up makes the holes with the pin, with the cap on a table and fingers well away.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A Gentle Rain for Tiny Sprouts\": empty plastic bottle with a cap, safety pin or a thumbtack, water, tray or plate of methi sprouts. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

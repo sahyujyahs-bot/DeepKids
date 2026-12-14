@@ -1222,7 +1222,8 @@
      "adult": true,
      "parent": "If the child is asleep, take the reading yourself and tell the story in the morning. Write what you could hear, such as a lorry, a dog or a distant loudspeaker. If the reading is above 45, remember that it is one reading from one phone, so it is a pointer and not proof."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A noise map of my home and street: which places are loudest, and are they within the limit?\": phone with a free sound-meter app that shows an average reading, second phone, mixer-grinder, ticking clock or a wristwatch, paper, chalk or strips of paper tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1364,7 +1365,8 @@
      "parent": "This test cannot show how a barrier works for low or sudden sounds, or outdoors. Engineers still test those in the field. If a result surprised you, tell your child that surprises are the point.",
      "think": "Which lever would you pull first to protect your own ears at a loud function, and which could you not pull at all?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Which cuts a steady sound the most: more distance, a quieter source or a barrier?\": phone with a free sound-meter app, second phone, sheet of paper stood up on its edge, wall of 6, thick folded blanket or quilt, tape measure, quiet room with the door shut and the fan off. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1464,7 +1466,8 @@
      "adult": false,
      "think": "A meter gives one number for a sound. What would you need to ask to find out whether it is noise?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Wanted or not: sort the sounds of your day\": paper cut into 12 small slips, pencil, sheet of paper folded into four boxes. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1563,7 +1566,8 @@
      "think": "Is feeling the drum with your hands a kind of hearing, or a different thing?",
      "parent": "Scientists still discuss whether feeling a drum is a kind of hearing. Many Deaf people would say they feel music fully."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Feel the beat: sound through the hands, the table and the floor\": phone or small speaker that can play a steady drum beat or a bass tune, 2 balloons, wooden or steel table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1662,7 +1666,8 @@
      "adult": false,
      "think": "Why might a siren sweep up and down rather than stay on one note?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two ears, one bell: can you point to where a sound is?\": steel spoon and a steel tumbler, helper, scarf. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1772,7 +1777,8 @@
      "adult": false,
      "think": "If a warning sounds all day long, what happens to it?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Warning duel: which sound do you notice and find first?\": radio or a phone playing quiet talking at the volume of a conversation, steel spoon and tumbler, rubber band stretched over a bowl, whistle or a small bell, helper in the next room, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1857,7 +1863,8 @@
      "adult": false,
      "think": "If a very quiet room still has your breath and your blood in it, is silence a place or a feeling?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Silence hunt: find the quietest place and listen to what is left\": phone with a sound-meter app, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1986,7 +1993,8 @@
      "parent": "The weekly allowance is a guide for safe listening. Because the real decibel level depends on the earphones, treat the hours as a rough guide and the arm's-length check as the daily rule."
     }
    ],
-   "safety": "Never turn the volume up for the arm's-length check. If someone at arm's length cannot be heard clearly, turn the volume down, and take the earphones out if the sound is ever painful."
+   "safety": "Never turn the volume up for the arm's-length check. If someone at arm's length cannot be heard clearly, turn the volume down, and take the earphones out if the sound is ever painful.",
+   "art": "A tidy flat-lay on a plain table of everything for \"My week of listening: how many hours, how loud?\": sheet of squared paper, pencil, phone or earphones, clock or the phone's own screen-time or listening record. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "p2",
@@ -2105,7 +2113,8 @@
      "think": "Whose job is it to fix a noise that belongs to everybody?",
      "parent": "If the child would like, help them to share the report with the building's residents' association or the local ward office. Only share names with permission."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A street noise report: measure it, ask the neighbours, suggest a fix\": phone with a sound-meter app, paper, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2208,7 +2217,8 @@
     "Move the quiet rooms to the far side of the building. Use the road side for stores and corridors.",
     "Slow the drivers down in front of the school with a speed bump and a painted 'No Horn' board. That cuts the source, not the path."
    ],
-   "your_turn": "Build your own design and test it. How many decibels did it take off? Which idea of yours would you want to try in a real classroom?"
+   "your_turn": "Build your own design and test it. How many decibels did it take off? Which idea of yours would you want to try in a real classroom?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A quiet classroom beside a busy road\": shoebox or a small cardboard box with a window cut in one side, phone playing a steady traffic or fan sound, phone with a sound-meter app placed inside the box, scraps of cloth, scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "ch2",
@@ -2307,7 +2317,8 @@
     "A phone set to vibrate on a wooden bedstead, which carries the shaking along the frame.",
     "A warning that does several things together, such as lights, shaking and a fan of air on the face."
    ],
-   "your_turn": "Design your own warning for a person who cannot hear it. Which sense does it use? What would make you trust it to work every time?"
+   "your_turn": "Design your own warning for a person who cannot hear it. Which sense does it use? What would make you trust it to work every time?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A warning for a person who cannot hear it\": phone with a stopwatch or a vibrate setting, torch or a small lamp that runs on batteries, long string or cord, toy that vibrates, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

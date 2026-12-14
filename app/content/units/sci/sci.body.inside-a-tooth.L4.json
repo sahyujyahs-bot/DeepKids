@@ -1176,7 +1176,8 @@
     "Feel at 1 hour",
     "Feel at 24 hours"
    ],
-   "safety": "Do not taste or drink anything in the cups. Wash your hands after touching eggshell, because eggs can carry germs."
+   "safety": "Do not taste or drink anything in the cups. Wash your hands after touching eggshell, because eggs can carry germs.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Eggshell Test: which liquid softens a shell?\": shell of a boiled egg, small clear plastic cups or small steel bowls, 2 teaspoons of sugar, half a lemon, half a cup of white vinegar, spoon, marker and 4 paper labels. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1289,7 +1290,8 @@
     "Try",
     "Chews with the front teeth (stop at 40)",
     "Chews with the back teeth"
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Front teeth or back teeth: which ones grind better?\": carrot, tissue, cup of water, paper and a pencil, clock or timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1391,7 +1393,8 @@
      "what": "Look, count, draw and bite."
     }
    ],
-   "record": "Keep the map. Write the total number of teeth, the number of milk teeth and the number of adult teeth."
+   "record": "Keep the map. Write the total number of teeth, the number of milk teeth and the number of adult teeth.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Teeth map: count, name and draw your own teeth\": small mirror, torch, paper, coloured pencils: yellow, slice of apple or cucumber. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1490,7 +1493,8 @@
      "what": "Score your teeth four times in one day: morning before brushing, after brushing, after a meal or snack, and at bedtime."
     }
    ],
-   "record": "Make a small chart with four times across and scores up the side. Mark a dot for each score and join the dots."
+   "record": "Make a small chart with four times across and scores up the side. Mark a dot for each score and join the dots.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Furry or smooth: a plaque check through one day\": clean fingernail, mirror, toothbrush, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1607,7 +1611,8 @@
      "what": "Make the model plaque, let it dry, clean the forks and rank them."
     }
    ],
-   "record": "Draw the four forks in the order of cleanest to dirtiest. Under each, write what was used and what was left in the gaps."
+   "record": "Draw the four forks in the order of cleanest to dirtiest. Under each, write what was used and what was left in the gaps.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Plaque on a fork: does rinsing, wiping or brushing clean best?\": tablespoon of besan or atta, 4 steel forks of the same kind, cup of water, old soft toothbrush, neem or babool twig with one end chewed into fibres, small wet cloth, fan. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1716,7 +1721,8 @@
      "what": "Build the tooth, cut it in half, and make and patch a hole."
     }
    ],
-   "record": "Draw the two halves. Label the enamel, the dentine, the pulp, the root, the crown and the gum."
+   "record": "Draw the two halves. Label the enamel, the dentine, the pulp, the root, the crown and the gum.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Build a tooth from dough and look inside\": yellow, length of strong thread, plate or tray. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1831,7 +1837,8 @@
      "what": "Draw three strips, colour them and compare."
     }
    ],
-   "record": "Keep the three strips. Under each, write the total minutes of attack time."
+   "record": "Keep the three strips. Under each, write the total minutes of attack time.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Draw an acid day: five sweets, two ways to eat them\": long strip of paper, ruler, coloured pencils, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1908,7 +1915,8 @@
      "what": "Ask, write down and sort the customs."
     }
    ],
-   "record": "Write a list of the customs you found, with the place or family each one is from."
+   "record": "Write a list of the customs you found, with the place or family each one is from.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A fallen tooth: what do people do with it?\": paper and a pencil, phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2034,7 +2042,8 @@
      "what": "Colour the strips, count the attack time and find the pattern."
     }
    ],
-   "record": "Write the minutes of attack time for each of the four days. Write one sentence about the pattern, and one change to try."
+   "record": "Write the minutes of attack time for each of the four days. Write one sentence about the pattern, and one change to try.",
+   "art": "A tidy flat-lay on a plain table of everything for \"My sweet-time diary: how often do my teeth face an attack?\": paper, ruler, coloured pencils, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2159,7 +2168,8 @@
     "Cover only the grooves and leave the smooth parts bare, as a dentist does, to see if that is enough.",
     "Dust a very thin layer of flour on wet glue for a rough coat that grips the shell."
    ],
-   "your_turn": "Design your own coat from things at home, test it against a bare piece, and say what you changed after the first test. Which gaps did you find, and how would a dentist keep them from showing up?"
+   "your_turn": "Design your own coat from things at home, test it against a bare piece, and say what you changed after the first test. Which gaps did you find, and how would a dentist keep them from showing up?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A coat for a tooth: protect a shell from vinegar\": 6 pieces of eggshell, half a cup of white vinegar and a small cup, wax crayon, little petroleum jelly or coconut oil, school glue or flour paste, paper towel, spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

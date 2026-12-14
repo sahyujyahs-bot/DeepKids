@@ -1147,7 +1147,8 @@
      "adult": false,
      "think": "The slices were in the same air. What was different about the pale ones?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The browning race: four slices of one apple\": crisp apple, lemon, kitchen foil or cling film, 4 flat plates or paper plates, 2 katoris, paper labels and a pen, clock or phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1277,7 +1278,8 @@
      "adult": false,
      "think": "Could you design a test that separates vitamin C from sourness?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"What else keeps a cut slice pale?\": crisp apple, 5 katoris with: plain water, 6 plates, labels and a pen, clock, knife and a chopping board. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1374,7 +1376,8 @@
      "parent": "The lemon protects the apple only while the vitamin C lasts. Clear up the beads. Keep beads away from children under 5.",
      "think": "A lemon slice browns later, but it does brown. What does the model say about why?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Act out the hand-over: electrons as beads\": 12 dry beads, 6 small plates or katoris, paper labels and a pen, friend or a grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1486,7 +1489,8 @@
      "adult": false,
      "think": "This reaction swaps partners and needs no oxygen. Is it a redox reaction?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Soap meets hard water: two compounds swap partners\": bar of ordinary soap, 2 clear plastic bottles with lids, tap water, Epsom salt, spoon, cup, grater or peeler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1629,7 +1633,8 @@
      "parent": "Expect a rise of about one-fifth of the air column's height, a little less in a cool room. The rest of the air is mostly nitrogen. The steel wool leaves orange stains, so wipe the tray.",
      "think": "The four-fifths of air that is left does not rust iron or help a flame. What do you think it is mostly made of?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Rust takes oxygen from the air: steel wool in a tumbler\": pad of plain steel wool, 2 clear plastic tumblers, wide shallow plastic tray or bowl, tap water, strip of kitchen tissue, strip of masking tape and a marker, ruler with millimetres. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1892,7 +1897,8 @@
     "Soak a slice in thin buttermilk or tamarind water, as cooks do with banana and brinjal, and see whether sourness alone is enough.",
     "Pack the slices in a closed steel box with a few slices of lemon and compare with a box with none."
    ],
-   "your_turn": "Invent a fifth way to keep slices pale and test it against the bare slice. What did you change? Do you think any method could keep a cut apple pale forever?"
+   "your_turn": "Invent a fifth way to keep slices pale and test it against the bare slice. What did you change? Do you think any method could keep a cut apple pale forever?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A lunchbox apple that stays pale for four hours\": crisp apple, lemon and a katori, steel tiffin box or two small steel katoris with plates, kitchen foil, thin buttermilk or tamarind water in a katori, labels and a pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

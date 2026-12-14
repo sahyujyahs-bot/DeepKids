@@ -1140,7 +1140,8 @@
      "think": "If the ruler were bent, would you get the same count? What would you do then?"
     }
    ],
-   "backup": "If the ruler will not settle on a round pencil, use a flat-sided pencil or tape the pencil down. Accept 'nearly level'. If you have no thin paper, use a small, light plastic bag as the cover."
+   "backup": "If the ruler will not settle on a round pencil, use a flat-sided pencil or tape the pencil down. Accept 'nearly level'. If you have no thin paper, use a small, light plastic bag as the cover.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Hidden Coins See-saw: how many coins are under the paper?\": 30 centimetre ruler, flat-sided pencil, 10 coins of one kind only, small square of thin paper, second person, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1268,7 +1269,8 @@
      "parent": "Nothing more to clear up."
     }
    ],
-   "backup": "If the words do not change, use a bigger bottle. Or look through a drop of water on a clear plastic sheet. If the bottle is too round, tilt it until you see the stretch."
+   "backup": "If the words do not change, use a bigger bottle. Or look through a drop of water on a clear plastic sheet. If the bottle is too round, tilt it until you see the stretch.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Bending what you see: a bottle of water as a lens\": clear plastic bottle of about half a litre, page of large print or a drawing of a row of dots, table, ruler, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1628,7 +1630,8 @@
      "parent": "Both ideas are real. Most astronomers favour unseen matter and a few favour changed gravity. Neither is proven.",
      "think": "What measurement would help you choose between the two ideas?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two curves: the planets slow down with distance, and a galaxy does not\": sheet of squared paper or graph paper, pencil, table of speeds in the steps below. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1729,7 +1732,8 @@
      "parent": "There is no right answer to the last question. A fair answer says that a measurement can be solid while the explanation is not. Mark the budget with a pencil note so that families can see it later.",
      "think": "Which of the three colours would you most like to understand?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A 100-rupee universe: colour the budget\": sheet of squared paper, three coloured pencils, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1836,7 +1840,8 @@
      "parent": "Both sides accept that the outer stars move too fast for the visible matter. They disagree about why.",
      "think": "If you were a scientist, which would you spend a year testing?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Tree or leopard? A family debate about the flat galaxy line\": explanation cards in this lesson on dark matter, paper and a pencil, timer or the clock on a phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1990,7 +1995,8 @@
      "parent": "This is the lesson's main idea in small. A measurement is solid, and an explanation is a story about why. Magnets are well understood, but what a magnetic field finally is, is hard to say. Missed-day rule: the days can be done in any order, and day 4 comes last. If you miss a day, do it with the next day.",
      "think": "Is there anything in your own day that you know only from its effects?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Hidden pulls: a four-day detective diary\": fridge magnet or a small strong magnet, 2 paper clips, about 40 sheets of paper, ticking watch, 30 centimetres of thread, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2114,7 +2120,8 @@
     "Scatter a few small paper clips on the sheet and watch where they gather.",
     "Use two clips of different sizes and see which reaches the magnet from farther away."
    ],
-   "your_turn": "Design your own way to map the magnet. What does your map show, and how sure are you? How is this like weighing a galaxy by the way stars move, when you cannot lift the sheet?"
+   "your_turn": "Design your own way to map the magnet. What does your map show, and how sure are you? How is this like weighing a galaxy by the way stars move, when you cannot lift the sheet?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Where is the hidden magnet? Map it without lifting the board\": stiff cardboard sheet about 30 by 40 centimetres, strong fridge magnet and tape, 2 or 3 paper clips and 30 centimetres of thread, small compass, paper, helper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

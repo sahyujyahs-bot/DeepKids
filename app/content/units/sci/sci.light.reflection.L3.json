@@ -1418,7 +1418,8 @@
      "think": "Carrom players bounce the striker off the edge of the board. Is that nearly the same rule?",
      "context": "This is the last step of the torch-and-mirror experiment. You say what you found out, what showed it, and why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Catch the Beam: where does light go after it hits a mirror?\": torch, small flat mirror, ball of plasticine or two books, piece of card with a thin slit cut in it, large sheet of paper at least 40 cm wide, tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1531,7 +1532,8 @@
      "parent": "A good answer sounds like this. What I think: it is hard to draw in a mirror, but you get better. What I saw: I slipped 8 times at first and 3 times on my last try. Why: the mirror turns front and back round, and my brain learned to turn it back.",
      "context": "This is the last step of the mirror drawing race. You say what you think, what showed it, and why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Mirror Drawing Race: can your hand learn the mirror's way?\": mirror that stands up, 3 copies of a star shape drawn with a double outline, big book or a piece of card, pencil and a clock or phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1667,7 +1669,8 @@
      "think": "A kaleidoscope has two or three mirrors in a narrow gap, and it turns a few beads into a flower. Using what you found, why does it show so many images?",
      "context": "This is the last step of the two-mirrors experiment. You say what you found, what showed it, and why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How Many of Me? Two mirrors and a toy\": 2 square acrylic mirror tiles, strong tape, small toy, sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1755,7 +1758,8 @@
      "context": "In Spoon Faces and the Mirror Hunt, you sorted things that show your face from things that only shine. Here is a question about the foil."
     }
    ],
-   "problem": "Your face looks different on the two sides of a spoon. In this activity you look at both sides, and then hunt for other things at home that show your face. Then you find out what those things have in common."
+   "problem": "Your face looks different on the two sides of a spoon. In this activity you look at both sides, and then hunt for other things at home that show your face. Then you find out what those things have in common.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Spoon Faces and the Mirror Hunt\": shiny steel spoon, 5 things from around the home: a steel tumbler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1819,7 +1823,8 @@
      "context": "In Mirror Twins, one person copies the other like a mirror. Here you find out which hand the twin raises."
     }
    ],
-   "problem": "A mirror seems to swap left and right. In this copying game one person acts as a mirror for the other, and you find out which hand the mirror really raises."
+   "problem": "A mirror seems to swap left and right. In this copying game one person acts as a mirror for the other, and you find out which hand the mirror really raises.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Mirror Twins\": partner: a grown-up or a friend. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1913,7 +1918,8 @@
      "context": "This is the last step of Secret Mirror Messages. You write one message in mirror writing for the family."
     }
    ],
-   "problem": "A mirror turns writing backwards. In this activity you write words backwards on purpose, so that a mirror turns them the right way round. Ambulances do the same."
+   "problem": "A mirror turns writing backwards. In this activity you write words backwards on purpose, so that a mirror turns them the right way round. Ambulances do the same.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Secret Mirror Messages\": paper and a dark felt pen, hand mirror. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1994,7 +2000,8 @@
      "context": "In the half-picture activity, you use a mirror to finish pictures. Here you test capital letters to see which ones look the same in a mirror."
     }
    ],
-   "problem": "When one half of a shape is the mirror image of the other half, the shape has symmetry. In this activity you use a mirror to finish half-pictures, and you find which capital letters have symmetry."
+   "problem": "When one half of a shape is the mirror image of the other half, the shape has symmetry. In this activity you use a mirror to finish half-pictures, and you find which capital letters have symmetry.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Half a Picture: finish it with a mirror\": paper. A grown-up draws half a butterfly, hand mirror, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2076,7 +2083,8 @@
      "context": "In the Sunlight Postman, you tilt a mirror to move a bright spot. Here you work out why the spot jumps."
     }
    ],
-   "problem": "A mirror can send sunlight to a new place. In this activity you tilt a mirror to deliver a bright spot of light onto targets on a wall."
+   "problem": "A mirror can send sunlight to a new place. In this activity you tilt a mirror to deliver a bright spot of light onto targets on a wall.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sunlight Postman\": small mirror, paper targets stuck on a shady wall, sunny window or balcony door. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -2153,7 +2161,8 @@
      "context": "This is the last step of the mirror-size activity. You work out how tall a mirror you need to see your whole body."
     }
    ],
-   "problem": "You might think you need a mirror as tall as you to see all of yourself. In this activity you find out how much mirror you really need."
+   "problem": "You might think you need a mirror as tall as you to see all of yourself. In this activity you find out how much mirror you really need.",
+   "art": "A tidy flat-lay on a plain table of everything for \"How Big a Mirror Do You Need?\": bathroom or wall mirror, 2 small sticky notes or bindis. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a7",
@@ -2221,7 +2230,8 @@
      "context": "In the Endless Corridor, you hold two mirrors face to face. Here you look closely at the far images."
     }
    ],
-   "problem": "Two mirrors facing each other make a long line of images. In this activity you count how many you can see, and look closely at the far ones."
+   "problem": "Two mirrors facing each other make a long line of images. In this activity you count how many you can see, and look closely at the far ones.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Endless Corridor\": 2 hand mirrors, small toy or a lit torch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a8",
@@ -2277,7 +2287,8 @@
      "context": "In this art activity, you looked at your face in a mirror. Here you draw yourself as you feel inside."
     }
    ],
-   "problem": "A mirror shows what you look like, but not how you feel. In this art activity you look at your face in a mirror, and then draw what the mirror cannot show."
+   "problem": "A mirror shows what you look like, but not how you feel. In this art activity you look at your face in a mirror, and then draw what the mirror cannot show.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Mirror Mirror on the Wall: draw how you feel\": hand mirror, large sheet of paper and crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a9",
@@ -2343,7 +2354,8 @@
      "context": "In Be the Light, you roll a ball at a wall to see how things bounce. Here you act as a beam of light bouncing off a mirror wall."
     }
    ],
-   "problem": "A ball bounces off a wall at the same angle it came in, and light reflects off a mirror in the same way. In this activity you act out a bounce, first as a ball and then as a beam of light."
+   "problem": "A ball bounces off a wall at the same angle it came in, and light reflects off a mirror in the same way. In this activity you act out a bounce, first as a ball and then as a beam of light.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Be the Light: act out a bounce\": soft ball, wall. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2459,7 +2471,8 @@
      "context": "This is the last step of the kaleidoscope project. You look through the tube, turn it, and draw the patterns."
     }
    ],
-   "problem": "Two or three mirrors in a narrow gap make many images. In this project you build a kaleidoscope, a tube with three mirrors inside, and you see a few beads turn into a pattern like a flower."
+   "problem": "Two or three mirrors in a narrow gap make many images. In this project you build a kaleidoscope, a tube with three mirrors inside, and you see a few beads turn into a pattern like a flower.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Make a Kaleidoscope\": sheet of mirror card or thin plastic mirror sheet, cardboard tube, tape, small handful of beads, cling film and a clear plastic lid, paint or stickers. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2546,7 +2559,8 @@
      "kid": "Explain your best design. Use the words reflect and angle.",
      "context": "This is the last step of the Light the Hidden Toy challenge. You explain your best design."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Light the Hidden Toy\": torch on a pile of books, cardboard box, small toy, 2 or 3 small mirrors and some plasticine. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2621,7 +2635,8 @@
      "kid": "Point out the light's path with your finger: back of head, big mirror, hand mirror, eyes. Or draw it with an arrow on each line.",
      "context": "This is the last step of the challenge to see the back of your own head. You draw the path the light took."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"See the Back of Your Own Head\": wall or bathroom mirror, hand mirror. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

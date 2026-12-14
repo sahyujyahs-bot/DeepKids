@@ -1100,7 +1100,8 @@
      ],
      "parent": "In the best fold the pairs that touch are 2 and 5, 5 and 8, 8 and 1, and 1 and 10. Two other chains are worth a second round. Write D for dark and L for light. DLLDLLDLLD has a best score of 4 with one best fold. DLDLLDDLDD has a best of 4 with three best folds. LDDLDLLDLD has a best of 3 with nine best folds. An eight-counter chain has 272 folds."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Folding Chain Test: can you find the best fold of a ten-counter chain without trying all 2,034?\": squared paper with squares about 2 centimetres wide, counters: 5 dark and 5 light, sketch pen, pencil, timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1204,7 +1205,8 @@
      ],
      "parent": "This is why simulations apply rules to the numbers to produce new numbers. The result is only as good as the rules the program uses."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Water as a list of numbers: draw a molecule from a list\": squared paper, ruler, protractor, pencil, second person. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1298,7 +1300,8 @@
      ],
      "parent": "This is the question Cyrus Levinthal raised, and it is still open. A learning program predicts the final shape and says nothing about the path."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How many folds? Counting small chains and watching the count grow\": squared paper, pencil, calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1398,7 +1401,8 @@
      ],
      "parent": "In India, most of the recovery is done by workers outside the formal factories, with great skill and often without protection. The lesson does not blame any family. Choosing an authorised collector helps to protect those workers. If you cannot find one, ask a school, a market association or a local council."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A device passport: where do the atoms of our old devices go? A look-and-list from the outside\": paper and a pencil, grown-up with a phone or computer, old device that no longer works. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1663,7 +1667,8 @@
     "Write the scores on a small map and look for neighbouring folds with higher scores.",
     "Ask a friend to fold the half you are not folding and combine the best halves."
    ],
-   "your_turn": "Invent a way of finding the best fold that uses fewer looks than any method here. How would you know it works on a different chain? Is a good method the same as a method that always finds the best?"
+   "your_turn": "Invent a way of finding the best fold that uses fewer looks than any method here. How would you know it works on a different chain? Is a good method the same as a method that always finds the best?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A smarter search: find the best fold with fewer looks\": squared paper, ten counters, pencil, timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

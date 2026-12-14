@@ -1028,7 +1028,8 @@
      "parent": "Many families will see that cloth C dried first, cloth A was still damp or only just dry, and cloth B stayed wet. If the vessel is cool, you may see a mist or small drops on its inside. If you see none, the result still counts. The test cannot tell us how much water vapour was in each pocket of air, only that the closed pocket stopped taking water. It also cannot tell us how hot a day would feel to a body. Ask: what else could you change, for example the room, the cloth or the time of day?",
      "think": "The cloth did not decide by itself. What else has a say in how quickly a wet thing dries?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Drying Race: does the air decide how fast a wet cloth dries?\": old thin cotton cloth, teaspoon, cup of tap water, 3 flat plates or trays of the same kind, large steel pot or patila with a mouth wider than the cloth, clock or a phone timer, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1153,7 +1154,8 @@
      "parent": "The tissue stays white, so the drops are not the tea, and the water did not come through the steel. The test cannot tell us the exact dew point of the room, because we have no thermometer in the water. It does show that colder surfaces get drops sooner. Ask: what could you measure to find the temperature at which the mist starts?",
      "think": "Is there water in the air of your room right now? How could you show it without a tumbler?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Cold Tumbler Test: where does the water on the outside come from?\": steel tumblers of the same size, water from the tap, cold water that has been in the fridge, ice cubes, dry tissue or paper napkins, white tissue and a spoonful of strong cold tea, clock or a phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1247,7 +1249,8 @@
      "parent": "A model is a picture that explains and also leaves things out. Real air molecules are much smaller, there are billions of billions of them, and they keep moving by themselves.",
      "think": "If a faster crowd pushes harder, what does that say about why a hot tyre feels harder than a cool one?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Shake the Box: a loud model of temperature and pressure\": steel dabba or a plastic box with a tight lid, dry chana or whole moong, spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1348,7 +1351,8 @@
      "parent": "The key idea is that air pushes in every direction. We are not crushed, and a card or a finger can hold water, because pushes on opposite sides cancel or one beats the other.",
      "think": "If air pushes on you all the time, why do you not feel it?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Card and the Straw: which way does air push?\": plastic tumbler, postcard or a piece of a stiff file cover, drinking straw, sink or a large basin, water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1442,7 +1446,8 @@
      "parent": "Hill towns are cooler because rising air spreads out as the pressure falls, not because they are farther from the Sun. Most weather apps show pressure adjusted to the sea, so the two towns may show nearly the same number. That is how the app reports it, and not a mistake. Only a station reading would show Ooty about a quarter lower. A gap that does not match the rule is a result, not a mistake. Ask what could explain it.",
      "think": "What would you expect the gap to be on a clear cold night, and why?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Hill Town Detectives: two towns on the same day\": phone with a weather app, paper and a pencil, phone calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1585,7 +1590,8 @@
       "why": "Humid air has less room for more water, so evaporation is slower. If you chose that temperature does not matter, remember we did not hold the temperature steady, so the graph cannot say that. Try picking only days of the same temperature."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Drying Diary: seven days of one wet cloth\": 1 square of thin cotton cloth, teaspoon, string and a clothes clip, clock or a phone timer, phone weather app or a newspaper weather page, saucer and a teaspoon of ordinary salt, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1687,7 +1693,8 @@
     "Put two layers of damp cloth around the tumbler, with a gap of air between the layers.",
     "Use a damp cloth over a covered pot and test whether the pot's neck also stays cool."
    ],
-   "your_turn": "Design your own cooler from things at home and test it with a helper. What did you change that made the difference bigger? On what kind of day would it stop working?"
+   "your_turn": "Design your own cooler from things at home and test it with a helper. What did you change that made the difference bigger? On what kind of day would it stop working?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Cool the water without a fridge: use evaporation\": 2 steel tumblers of the same size, thin cotton cloth or a hand towel, shallow dish or a plate with a rim, tap water, folded newspaper, thermometer, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

@@ -1243,7 +1243,8 @@
      "think": "Your body stopped sending the news of the band. Where do you think the feeling went?"
     }
    ],
-   "backup": "If a band stays at 3 the whole time, use a softer cloth. If a band is never felt, use a slightly rougher cloth, still loose. If one volunteer says they feel nothing different, write that down. It is a real result. Never tie a band tight."
+   "backup": "If a band stays at 3 the whole time, use a softer cloth. If a band is never felt, use a slightly rougher cloth, still loose. If one volunteer says they feel nothing different, write that down. It is a real result. Never tie a band tight.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Wristband Test: do you stop feeling a band that stays the same?\": soft cotton strip about 2 centimetres wide, clock or phone timer, paper and a pencil, small bead or a piece of thread. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1378,7 +1379,8 @@
      "think": "A baby cannot answer in words. How could you use this idea to ask her a question?"
     }
    ],
-   "backup": "If the sounds are too alike, tap a very different object, such as a wooden spoon on a table. If the listener's numbers jump about, tap a little longer between ratings. If a listener is bored, count to 6 between taps instead of 2. If the rating does not fall over 12 taps, tap 25 times before the change in both rounds. A flat line is a real result too."
+   "backup": "If the sounds are too alike, tap a very different object, such as a wooden spoon on a table. If the listener's numbers jump about, tap a little longer between ratings. If a listener is bored, count to 6 between taps instead of 2. If the rating does not fall over 12 taps, tap 25 times before the change in both rounds. A flat line is a real result too.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Repeat-and-Change Test: can a listener tell two sounds apart?\": steel plate or thali, steel bowl or a steel glass with a different tone, steel spoon, clock or phone timer, paper and a pencil, two volunteers. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1443,7 +1445,8 @@
     }
    ],
    "safety": "Watch from at least 5 metres. Put out no food, and never touch, chase or follow a wild or stray animal.",
-   "backup": "If no bird is near, watch a squirrel or a lizard on a wall from a distance. If nothing shows up, use your own yawn or hiccup. A yawn also has a trigger, a growth, a use and a history."
+   "backup": "If no bird is near, watch a squirrel or a lizard on a wall from a distance. If nothing shows up, use your own yawn or hiccup. A yawn also has a trigger, a growth, a use and a history.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Four questions about one behaviour: watch a pigeon or a crow\": notebook and a pencil, timer or phone clock, small binoculars. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1506,7 +1509,8 @@
      "think": "Is there anything else in your life that needs two things at once, like a field needs length and width?"
     }
    ],
-   "backup": "If the squared paper is not at hand, mark a grid on plain paper with a ruler, every centimetre. Use a thick pen, so the squares are easy to count."
+   "backup": "If the squared paper is not at hand, mark a grid on plain paper with a ruler, every centimetre. Use a thick pen, so the squares are easy to count.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Field Table: why length and width cannot share out an area\": squared paper with 1 centimetre squares, pencil and a ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1633,7 +1637,8 @@
      "think": "What else in your day has stopped being news to you?"
     }
    ],
-   "backup": "If you cannot hear the tick, move closer or use a louder timer. If the tick is annoying, make it quieter and shorter, 6 minutes instead of 10. If you miss a day, start again from day 1, because the days must follow each other. A kitchen timer cannot change its tick. To change it on day 5, tap a spoon on the table at a different speed, or use a second clock."
+   "backup": "If you cannot hear the tick, move closer or use a louder timer. If the tick is annoying, make it quieter and shorter, 6 minutes instead of 10. If you miss a day, start again from day 1, because the days must follow each other. A kitchen timer cannot change its tick. To change it on day 5, tap a spoon on the table at a different speed, or use a second clock.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Tick Diary: five days of getting used to a sound\": kitchen timer or clock that ticks, notebook and a pencil, table and a chair in a quiet room. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1742,7 +1747,8 @@
      ],
      "think": "What would your watching post look like in a park near you?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Watching Post: a model for watching birds without changing them\": A4 sheet of paper as the ground, ruler, thin card or paper, tape or glue, notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

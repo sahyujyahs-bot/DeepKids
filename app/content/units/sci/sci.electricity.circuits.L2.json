@@ -493,7 +493,8 @@
       "why": "The metal inside the wire is still one piece, so the circuit is still complete. A knot in a water pipe can block water, but a knot in a covered wire does not break the path for electricity."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Shape Test: does it matter how the wires lie?\": one AA cell, small torch bulb marked 1.5 V or 2.5 V, two plastic-covered wires, rubber band, pencil, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -619,7 +620,8 @@
       "why": "Each end of the cell is still joined to the bulb, so the path is still complete. A plain bulb lights whichever way the electricity flows. Some things, like a remote, need the cells the right way round."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Which Way Round? Turning the cell and the bulb\": one AA cell, small torch bulb marked 1.5 V or 2.5 V, two plastic-covered wires, rubber band, TV remote with its cells. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -739,7 +741,8 @@
       "why": "Electricity must flow out of one end of the cell, through the bulb, and back into the other end. One wire leaves no way back. Two wires on the bump give no path to the flat end."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Your First Circuit: make the bulb shine\": one AA cell, small torch bulb marked 1.5 V or 2.5 V, two plastic-covered wires, rubber band, paper and coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -831,7 +834,8 @@
       "why": "Electricity makes the very thin filament so hot that it glows. The glass only keeps the air away, so the filament does not burn up."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Look Inside a Bulb: the thin wire that glows\": spare torch bulb, magnifying glass, your circuit from Your First Circuit, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -925,7 +929,8 @@
       "why": "Every circuit needs a way out and a way back. The charger's two pins are like the two wires in your bulb circuit."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Count the Twos: why cells, bulbs and plugs need two\": AA cell, two or three appliances that are switched off and unplugged by a grown-up, paper with a tally table: Thing. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1260,7 +1265,8 @@
       "why": "The bulb needs a complete path, metal touching metal. Bending or hiding a covered wire does not break the metal inside."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Lighthouse with a Light on Top\": empty toilet roll tube, paper cup or a small plastic cap, one AA cell, small torch bulb marked 1.5 V or 2.5 V, two long plastic-covered wires, rubber band, cello tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1327,7 +1333,8 @@
      "say": "Look at the other ideas. Which one would make your circuit stronger?",
      "kid": "Which idea would you try next?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Foil Wire Challenge\": one AA cell, torch bulb in a holder, sheet of kitchen aluminium foil, cello tape, strip of cardboard, rubber band. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

@@ -551,7 +551,8 @@
      "think": "If the ice cube melts, will its water fit in the bottle?",
      "context": "This is the last step of the pouring test. You compare the water with an ice cube and a spoon."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One Tumbler, Three Shapes: does the amount of water change?\": glass tumbler, bindi sticker or a small strip of sticky tape, tall, wide clear bowl or a wide plastic food box, small kitchen funnel, water, two or three ice cubes from the freezer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -713,7 +714,8 @@
       "why": "A liquid has no shape of its own. Here the plate holds the water, so the water takes the plate's flat shape."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Ice Glove: what shape will frozen water be?\": clean, rubber band or a piece of string, water, space in the freezer, big steel plate with a rim, one ordinary ice cube, clock or a phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -822,7 +824,8 @@
       "why": "Air is a gas. A gas spreads out to fill all the space in its container, so it filled the whole bag every way up."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Three Bags: a solid, a liquid and a gas\": three clear polythene bags with no holes, small stone, about one tumbler of water, three rubber bands, tray or a bucket. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -920,7 +923,8 @@
       "why": "Real steam is a gas, and it is invisible. The white cloud above it is tiny drops of liquid water."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Where Is the Steam? Look closely at a boiling kettle\": steel kettle, water, dark cloth. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -992,7 +996,8 @@
      ],
      "parent": "Most gases are invisible, so we find them by what they do: air puffs up a ball, and soda bubbles rise."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Home Hunt: solids, liquids and gases\": sheet of paper with three columns: solid, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1340,7 +1345,7 @@
      "parent": "Freezing changes the water into a solid, which keeps its own shape and can be held in a hand. If your child did not think of it, ask: what if the water were not a liquid?"
     }
    ],
-   "art": null
+   "art": "A tidy flat-lay on a plain table of everything for \"Move the Water Without a Cup\": two katoris and a spoon, sponge, towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

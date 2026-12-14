@@ -1147,7 +1147,8 @@
      "adult": true,
      "parent": "The test cannot tell how much starch there is. It says nothing about sugar, fat or protein. A brown result can still be rich in other molecules, such as oil in a groundnut. No-iodine fallback: a medical shop sells a small bottle for a few rupees. Until you have one, stir a pinch of each food, as a powder or finely grated, into its own glass of cold water. Starch foods make the water cloudy and a white powder settles after 10 minutes. Sugar and salt dissolve, and oil floats. This shows starch as a powder that does not dissolve, but it does not prove starch the way iodine does."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Starch Hunt: which foods hold starch?\": small bottle of povidone-iodine solution or tincture of iodine, clean plastic dropper or a drinking straw, steel plate and old newspaper under it, tablespoon of water in a small cup, few grains of cooked rice, pinch of atta, spoonful of dal. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1292,7 +1293,8 @@
      "parent": "The test cannot tell how pure the powder is or how much starch the potato held. Throw the powder away after the iodine test.",
      "think": "The potato made this powder for its own young shoots. What happens to a food that we call ours?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Starch you can hold: take it out of a potato\": 2 small potatoes, grater, clean thin cloth or muslin, 2 bowls or steel vessels, 1 litre of water, steel plate, spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1614,7 +1616,8 @@
      "parent": "Rice flour kolam feeds small beings, and stone powder is cheaper and lasts longer. Both are real reasons. Ask your child to weigh them.",
      "think": "Which would you use for a kolam, and who else should help decide?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Which powder do ants take? A kolam test\": 2 tablespoons of rice flour, 2 tablespoons of white kolam stone powder or white chalk powder, steel plate or a clean patch of floor outside the door or on a balcony, 2 spoons, magnifying glass if you have one, notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1703,7 +1706,8 @@
      "parent": "This is a model for denaturing. A real egg white protein tangles when heated and does not fold back when cooled.",
      "think": "What does a loose, tangled protein do in an egg that is cooked in a pan?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Beads on a string: a starch chain and a protein necklace\": about 40 beads of 2 colours, about 20 more beads of at least 6 colours, 2 pieces of thread or thin string, zip bag or a small steel cup. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1785,7 +1789,8 @@
      "parent": "Cooks and farmers found these pairs by long experience, long before anyone had named an amino acid. Modern science later explained why they work.",
      "think": "Who first found out these pairs, and how could they have known?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Rice with dal: plan five meals that cover each other's gaps\": paper and a pencil, coloured pencils, list of grains and pulses written on a page: rice. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1877,7 +1882,8 @@
      "adult": true,
      "think": "Does a seed with so much protein belong to the plant, the bacteria or both?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Look for the lumps on a bean root (if you can get a pulse plant)\": whole bean, bowl of water, magnifying glass, old newspaper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1997,7 +2003,8 @@
     "Press a damp finger on each powder and see which sticks and which does not.",
     "Leave each glass overnight and see which one has a layer at the bottom."
    ],
-   "your_turn": "Add a fourth powder, such as salt or turmeric, and design a new test to tell it apart from the other three without tasting. Which of your tests were the most useful? Was it easy to find a test that worked for all of them?"
+   "your_turn": "Add a fourth powder, such as salt or turmeric, and design a new test to tell it apart from the other three without tasting. Which of your tests were the most useful? Was it easy to find a test that worked for all of them?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Mystery powders: tell three white powders apart without tasting\": 3 small plates labelled A, 3 clear plastic glasses with cold water, 3 spoons, magnifying glass, weak iodine and a dropper, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

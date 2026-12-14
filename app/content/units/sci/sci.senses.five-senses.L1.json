@@ -758,7 +758,8 @@
      },
      "think": "When you smell an orange, is a little bit of the orange inside your nose?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Smell Steps: how close must you come to smell an orange?\": orange, 2 steel plates, steel spoon, dupatta or soft cloth, piece of chalk, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -850,7 +851,8 @@
      },
      "parent": "For touch, many children point to their hands. Tell them that the skin all over the body feels touch, even the skin on their back and feet."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Senses Tray: which body part told you?\": tray or a big steel plate, steel tumbler and a spoon, few curry leaves, small piece of jaggery or a pinch of sugar, cotton ball or a soft cloth, bright picture book or a coloured cloth. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -948,7 +950,8 @@
      },
      "parent": "Your eyes are not switched off in the dark. They need light coming from things to see them. With no light, there is nothing for them to catch."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Lights Out: which senses still work in the dark?\": room you can make dark, torch or a phone light, something with a smell, steel tumbler and a spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1028,7 +1031,8 @@
       "why": "A cotton ball squashes when you press it, so it feels soft. A spoon and a stone are hard."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Touch Words: rough, smooth, soft, hard, warm, cold\": 6, steel tumbler of lukewarm water, dupatta or cloth, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1108,7 +1112,8 @@
      }
     }
    ],
-   "safety": "Close the boxes tightly, with tape if needed, so nothing spills or goes into little mouths."
+   "safety": "Close the boxes tightly, with tape if needed, so nothing spills or goes into little mouths.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Shaker Pairs: match them with your ears\": 6 small closed boxes or bottles that look the same, 2 spoons of rice. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1218,7 +1223,8 @@
       "why": "Jasmine has a strong sweet smell, so the nose page is a good fit. The eyes page could have them too, because jasmine is white and pretty."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Senses Book: one sense each day\": 3 sheets of paper, pencil or crayons, glue or tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1310,7 +1316,8 @@
       "why": "A flashing light reaches the eyes, so it uses seeing. It works for someone who cannot hear."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Doorbell for a Neighbour Who Cannot Hear\": paper and crayons, string, torch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

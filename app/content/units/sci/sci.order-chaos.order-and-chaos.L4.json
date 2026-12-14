@@ -1105,7 +1105,8 @@
      "adult": false,
      "think": "Is the marble's path on the dome decided before it rolls, or does nobody know it until it goes?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Dome and Bowl test: does the same rule give a result you can predict?\": marble or a small steel ball, upturned round-bottomed kadai, ordinary steel bowl with a rounded inside, large square of newspaper, towels rolled into a ring, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1244,7 +1245,8 @@
      "parent": "Each time the jar is lifted and dropped, tiny gaps open under the beans. A rice grain can slip into a gap that a bean cannot fill, and so the beans are lifted bit by bit. Nobody sorts the beans. The shaking and the sizes do it.",
      "think": "Where else do big things end up at the top when a mix is shaken?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Shaken Jar: does order grow when nobody sorts?\": clear plastic jar with a tight lid, rice, 3 or 4 whole rajma beans or whole chana, folded towel, clock or phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1345,7 +1347,8 @@
      ],
      "think": "Nobody planned the triangles. Where did the order come from?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One rule, many rows: a pattern grown from two neighbours\": squared paper with at least 33 columns and 16 rows, pencil or crayon, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1443,7 +1446,8 @@
      ],
      "think": "Where else do we use stirring or kneading to mix something quickly?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Stir or wait: how fast do two drops of colour spread?\": 2 clear plastic cups of the same size, food colour or ink, spoon, clock or phone timer, white paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1544,7 +1548,8 @@
      "adult": false,
      "think": "Which of the things in your day are like the hanging pencil and which are like the standing pencil?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A pencil on its end: which way does it fall?\": pencil with a flat end, sheet of paper marked with a compass of 8 directions, piece of thread about 30 centimetres long, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1683,7 +1688,8 @@
      ],
      "think": "If the sea at Thoothukudi can make salt cubes in a shallow pan, what else can order grow from?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Salt cubes: order that grows in a drying plate\": plain rock salt or plain table salt, warm tap water, dark plate, magnifying glass, bright, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1787,7 +1793,8 @@
     "A string-and-cloth hammock: a cloth held at four corners and sagging in the middle, so a marble anywhere rolls to the lowest spot.",
     "A long, narrow channel made of two rulers in a V, that is closer at the bottom, so the marble is squeezed into one line."
    ],
-   "your_turn": "Design your own catcher for a start zone 20 centimetres wide. Predict how many of 20 marbles will reach the cup, then test it."
+   "your_turn": "Design your own catcher for a start zone 20 centimetres wide. Predict how many of 20 marbles will reach the cup, then test it.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A catcher: send a marble into one cup from any start\": marble or a small ball, stiff cardboard or the lid of a carton, small plastic cup, paper tape, books, plastic funnel or a bottle top with a hole, tally sheet and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

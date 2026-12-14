@@ -995,7 +995,8 @@
      },
      "think": "Tiny living beings in your mouth eat leftover crumbs. Where in your mouth would they find the most food?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Biscuit Test: what does a rinse clean, and what does a brush clean?\": biscuit, mirror, torch, steel tumbler of drinking water, your child's own toothbrush, sheet of paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1106,7 +1107,8 @@
       "why": "Before a bath, dust sticks to the sweat and oil on your skin. A bath with soap washes them off, so the second row is cleaner. If your rows looked the same, your skin may have been clean already. Try again after a day of playing."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The White Cloth Test: what does a bath wash off?\": old white cotton cloth, small katori of clean water, sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1214,7 +1216,8 @@
       "why": "The fuzz is plaque. The bacteria in your mouth build this sticky layer. It grows back every night, so we brush every day. If you picked toothpaste, remember that the fuzz came back even though you brushed the night before."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Morning Tongue Test: does the fuzz come back?\": your child's own toothbrush and toothpaste, sheet of paper with two rows of two boxes drawn on it, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1305,7 +1308,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Six-Part Hand Wash, with a song\": soap, tap, clean towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1396,7 +1400,8 @@
      "kid": "A grown-up trims your nails short. Then there is less space for dirt.",
      "parent": "Trim straight across, not too close to the skin."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"What Hides Under Your Nails?\": sheet of white paper, toothpick, soap and an old, nail cutter. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1455,7 +1460,8 @@
      "kid": "Look out of the window. Is a bird combing her feathers with her beak? Tell a grown-up what you see.",
      "parent": "Crows and pigeons often preen on ledges. If no bird comes, that is fine: act out an animal again. If you leave a shallow dish of water on the balcony, a crow or pigeon may come to bathe over the next few days."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Who Else Keeps Clean?\": window or balcony where crows. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1522,7 +1528,8 @@
      ],
      "parent": "A toothbrush should never be shared, because it carries the bacteria and any blood from one mouth to another. Towels, combs and nail cutters are best kept one each. A bucket, mug and soap bar are usually shared, and are rinsed after use."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Mine, Not Shared: my own clean-up kit\": things from the bathroom: a toothbrush. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1625,7 +1632,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Clean Week chart\": sheet of paper with a grid: 7 columns, crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1701,7 +1709,8 @@
      "kid": "Try your idea. Did it take two minutes? Did every part of your mouth get a turn?"
     }
    ],
-   "safety": "A grown-up makes the hole in the bottle."
+   "safety": "A grown-up makes the hole in the bottle.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Two-Minute Brush\": your toothbrush, clock or phone timer, things from home. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [],

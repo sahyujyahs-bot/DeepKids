@@ -1190,7 +1190,8 @@
      "think": "If you used a bigger stack, would the small circle get bigger or smaller? Why?"
     }
    ],
-   "safety": "Coins are small parts. Keep them away from children under five."
+   "safety": "Coins are small parts. Keep them away from children under five.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Balance Point Test: where does a heavy thing balance a light thing?\": 30 centimetre ruler, pencil with flat sides, 7 coins of the same kind and design, small strips of sticky tape or masking tape, piece of thread about 30 centimetres long, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1285,7 +1286,8 @@
      "parent": "The last column should be about 0.8 for all three, which is 3.14 divided by 4, the number for circles. So the area grows with the width times the width, and twice the width gives four times the squares. A star's dip in light works the same way: a planet twice as wide makes a dip four times as deep, and the dip's size gives the planet's width. This test uses paper areas and not real light, so it does not show the star's brightness varying across its face.",
      "think": "If a dip is 9 times deeper than another, how many times as wide is that planet?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Dip Count: does a planet twice as wide block twice as much starlight?\": squared paper with 1 centimetre squares, 3 round things of different widths, ruler, pencil, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1382,7 +1384,8 @@
      "mins": 20,
      "what": "Do the whole activity in one sitting."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Walk to the nearest star: a scale strip of light-years\": long strip of paper, ruler, pencil or a pen, tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1464,7 +1467,8 @@
      "mins": 20,
      "what": "Do the whole activity in one sitting."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Goldilocks bands: where is the zone for a dim star and a bright star?\": paper and a pencil, ruler, 3 coloured pencils or crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1548,7 +1552,8 @@
      "mins": 20,
      "what": "Do the whole activity in one sitting."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Whose 'just right'? Match five beings to five invented worlds\": paper and a pencil, 10 paper slips. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1661,7 +1666,8 @@
      "adult": false,
      "think": "If a being lived on your planet, what would they say 'just right' means?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A discovery notice for an invented planet\": paper, squared paper, coloured pencils, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1758,7 +1764,8 @@
     "Build a slow-moving town on wheels that follows the best part of the ring.",
     "Use mirrors on the day side to bounce light to the farms on the ring."
    ],
-   "your_turn": "Design your own town for a world that you invent. What did you decide first, and what would you check before moving there?"
+   "your_turn": "Design your own town for a world that you invent. What did you decide first, and what would you check before moving there?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A town on the twilight ring: design a home on a planet with one face to its star\": paper and card, pencil and coloured pencils, ruler, tape and scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

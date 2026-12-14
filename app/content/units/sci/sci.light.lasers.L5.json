@@ -2077,7 +2077,8 @@
      ],
      "think": "A laser's mirrors choose which light fits between them, like the rope's ends. What would happen to the colour of a laser if the mirrors were moved closer together?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Rope That Fits Test: which shakes make a steady shape?\": rope about 3 metres long, firm door handle or window grille at about waist height, partner, phone with a timer, tape measure, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -2181,7 +2182,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Same torch, smaller spot: is a focused spot brighter?\": phone torch or a small torch run on a battery, magnifying glass, sheet of white card or paper, ruler, dark room with curtains drawn, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -2271,7 +2273,8 @@
      "adult": false,
      "think": "Where else could a side step solve a problem that cannot be solved head-on?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Beans on steps: why two steps can never win\": dried beans of one kind, three plates or trays, coin, die, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2358,7 +2361,8 @@
      "adult": false,
      "think": "Why is the front of the eye clear and the back not?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Which light does a thing soak up? Torch and coloured wrappers\": phone torch or a small torch, clear red, red paper or red chilli, dark room, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2430,7 +2434,8 @@
      "adult": false,
      "think": "Which other things have people agreed not to make, and what made that possible?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Four voices on laser weapons: a table talk\": four sheets of paper and a pencil, family member or friend. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2539,7 +2544,8 @@
      "adult": false,
      "think": "A laser's mirrors choose the light that fits between them. What do the pencils choose here?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A one-string instrument: does the length that fits change the note?\": shoebox or a tin box without a lid, two strong rubber bands, two pencils, ruler, phone, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2637,7 +2643,8 @@
     "Tie a small, soft weight, such as a knotted sock, at the middle of the rope and see how the rate changes.",
     "Film your hand and count the shakes slowly, so a counting slip cannot spoil the tuning."
    ],
-   "your_turn": "Design a rope that gives exactly 24 shakes in 10 seconds with two loops. What did you change, and why do you think that change worked? Is there a way to check your answer without counting?"
+   "your_turn": "Design a rope that gives exactly 24 shakes in 10 seconds with two loops. What did you change, and why do you think that change worked? Is there a way to check your answer without counting?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Tune the rope: make a chosen rate with two loops\": rope 3 metres long, second rope that is lighter or heavier, tape measure, phone with a timer, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "maths": [

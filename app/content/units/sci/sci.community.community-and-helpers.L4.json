@@ -1228,7 +1228,8 @@
      ],
      "parent": "Expected result: usually five trades and one trader stuck. What the test cannot tell us: it is a game with six made-up traders, so it cannot show how money really began. Historians still argue about that. Ask what else the child would test."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Swap Market Test: can six traders all get what they want by swapping, and what changes when tokens come in?\": 6 pieces of card or paper about 10 by 6 centimetres, 6 small pieces of paper, 6 bottle caps or paper discs as tokens, pen, paper, 2 or more players: with two. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1387,7 +1388,8 @@
      ],
      "parent": "What the test cannot tell us: six cones are too few to prove it. A real workshop has many more cones, and still only shows what happens in that place. Ask what else the child would test."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The paper cone line: is a team with one job each faster than one person doing all the jobs?\": 18 squares of newspaper about 20 centimetres wide, sticky tape, phone stopwatch, pencil, 2 or 3 people, table big enough. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1482,7 +1484,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One plate, hundreds of hands: draw the web behind your breakfast\": large sheet of paper or chart paper, coloured pens, your last meal or a picture of it. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1574,7 +1577,8 @@
      "adult": false,
      "parent": "Include people whose work is often not noticed, such as a sanitation worker, a gatekeeper or a delivery worker."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Our lane's institutions: draw a map and find who works and who pays\": large sheet of paper, pens, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1673,7 +1677,8 @@
      ],
      "think": "Why do you think banks have rules, and a body that watches over them?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The paper bank: deposit, loan and interest with pretend rupees\": 30 small paper slips as pretend rupees, pencil and paper, 3 players: a family. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1776,7 +1781,8 @@
      ],
      "think": "If an emergency happens near you, which number do you remember first?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"ATM and phone payment role-play: the notes stay and the records change\": 2 sheets of paper, pencil, paper slips as pretend rupees, 3 or 4 players. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1933,7 +1939,8 @@
      "parent": "Rules and numbers can change, so a grown-up should check with the bank. 112 is the emergency number in India.",
      "think": "Who else would you share the card with?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Five helpers in five days: find out who serves your lane\": notebook, pens, grown-up who walks with you, sheet of card. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2039,7 +2046,8 @@
     "Tear each token in half with one half kept by the officer, so a token is real only if the halves match.",
     "Give each trader a record book and let them write down every sale, so tokens are not needed."
    ],
-   "your_turn": "Design your own token money or record system for a fair. Draw it, try to cheat it with a friend, and say what you changed to make it harder to cheat."
+   "your_turn": "Design your own token money or record system for a fair. Draw it, try to cheat it with a friend, and say what you changed to make it harder to cheat.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A token money for the village fair: design one that all traders trust and nobody can copy\": card or coloured paper, pens and a pencil, potato, paper and a ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "buy": [

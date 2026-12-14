@@ -699,7 +699,8 @@
      "parent": "A strong answer uses the dabba card as proof that the specks came from the air. Now is the time to read this lesson's explanation cards."
     }
    ],
-   "problem": "Air that looks clear still carries tiny specks. You will catch them on sticky cards and count them. One card goes in a closed dabba, so you can tell that the specks came from the air."
+   "problem": "Air that looks clear still carries tiny specks. You will catch them on sticky cards and count them. One card goes in a closed dabba, so you can tell that the specks came from the air.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sticky Card Test: what is in the air at your window?\": 3 pieces of white card, petroleum jelly, pencil, steel dabba with a tight lid, magnifying glass, window that opens. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -810,7 +811,8 @@
      "parent": "Rain washes most dust off leaves. A plant on a covered balcony gets no rain, so a gentle wipe or a spray of water now and then helps the plant. You can offer that as a kindness, not a chore."
     }
    ],
-   "problem": "Dust lands on plants too. You will wipe leaves with damp cotton to find where the dust sits. Then you will think about what the dust does to the plant."
+   "problem": "Dust lands on plants too. You will wipe leaves with damp cotton to find where the dust sits. Then you will think about what the dust does to the plant.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Leaf Wipe: where does dust sit on a plant?\": potted plant that has stood near a window or on a balcony, 6 small balls of white cotton wool, small bowl of clean water, white sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -940,7 +942,8 @@
      "wait": "Leave the plate for a few hours, until both spoonfuls are dry"
     }
    ],
-   "problem": "Rain soaks through rubbish and dirty ground into the soil below. You will make a bottle of soil, like a small piece of ground. You will pour in muddy salty water. Then you will see what the soil stops and what goes through."
+   "problem": "Rain soaks through rubbish and dirty ground into the soil below. You will make a bottle of soil, like a small piece of ground. You will pour in muddy salty water. Then you will see what the soil stops and what goes through.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Through the Soil: what does soil stop, and what goes through?\": 1 litre plastic bottle, piece of old cotton cloth or a ball of cotton wool, 2 cups of soil from a potted plant or a bag of potting soil, 2 glasses of water, steel plate, small cup. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1020,7 +1023,8 @@
      "think": "If the air leaves this much on a grill, where else might it leave dust?",
      "parent": "Leave the question open. Good guesses are window sills, leaves, clothes and our own noses. The Sticky Card Test comes next and starts to answer it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The White Cloth Wipe: is the window grill dirty?\": two small pieces of old white cotton cloth, small bowl of water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1091,7 +1095,8 @@
      ],
      "parent": "This is a good moment to notice that how often and how much are two different things."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Smoke and Dust Hunt: where does our air pollution come from?\": notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1171,7 +1176,8 @@
      },
      "parent": "Not every child's tissue will look grey. In cleaner air, or after a short trip, it may stay white. That is good news, not a failed test."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Your Nose, the Dust Catcher\": mirror and a torch, white tissues. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1266,7 +1272,8 @@
      ],
      "wait": "Wait until day 5"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Haze Watch: can you see the far tower today?\": window with a view of something far away, notebook, phone with an air quality app such as SAMEER. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1363,7 +1370,8 @@
      ],
      "parent": "Real life is not a perfect lab. A family that cooked more fried food in the second week will get a greyer card. Talking about that is good science."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Clean-Air Week at Home\": 2 sticky cards made as in the Sticky Card Test, notebook, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1439,7 +1447,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Window Dust Filter\": old cotton cloth, cardboard and cello tape, spray bottle of water, two sticky cards, strip of tissue paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1501,7 +1510,8 @@
      "kid": "Make a poster for your building, or tell a neighbour. Show your smokeless Bhogi.",
      "parent": "If your family does not celebrate Bhogi, the same plan works for clearing out before Diwali, Ugadi, Vishu, Onam or New Year."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Bhogi Without Smoke\": paper and coloured pencils, list of old things in your home that you no longer use. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

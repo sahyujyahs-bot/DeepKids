@@ -1370,7 +1370,8 @@
      "adult": false,
      "think": "If the colour of a glow does not tell you which kind it is, what does?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Three Kinds of Glow: which glows need a lamp?\": yellow highlighter, yellow crayon or poster-paint line, glow-in-the-dark sticker or star, white sheet of paper, phone, dim room with the curtains drawn, watch with seconds. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1482,7 +1483,8 @@
      "adult": false,
      "think": "Blue and violet are used to charge glow paints. Why might they work better than red?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Which colour charges a glow star best?\": three identical glow stickers or stars, phone with plain blue, dim room, watch or a second phone, dark drawer or an envelope that keeps out light. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1559,7 +1561,8 @@
      ],
      "think": "Does this rule hold for the glow of a firefly?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The energy staircase: why red cannot make blue\": about 15 books or notebooks of the same thickness, small ball or a marble, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1635,7 +1638,8 @@
      "adult": false,
      "think": "Who else lives in the place where you watched, and what might your visit change for them?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Quiet night watch: watch living light without disturbing it\": grown-up, red cloth or red cellophane, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1744,7 +1748,8 @@
      "adult": false,
      "think": "What would you need to do to answer their question?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Research poster: one glowing being, what we know and what we do not\": book or a library visit, large sheet of paper and coloured pencils, pencil and a ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1861,7 +1866,8 @@
     "Put the box on a shelf inside a cupboard and shut the door on the box only, never on yourself, for a double dark.",
     "Use the box lid as a screen, and put the highlighter on a black card, so there is less reflected light."
    ],
-   "your_turn": "Design your own way to make a dark place for a faint glow. What did you change to make it darker? How would you check?"
+   "your_turn": "Design your own way to make a dark place for a faint glow. What did you change to make it darker? How would you check?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A dark box for daytime glow tests\": shoebox or a carton with a lid, black paper or a dark cloth, paper tape, yellow highlighter and white paper, phone with a blue picture, scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

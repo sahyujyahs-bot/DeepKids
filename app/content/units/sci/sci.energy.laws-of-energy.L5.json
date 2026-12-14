@@ -1316,7 +1316,8 @@
      "parent": "No rule stops the coins landing all heads. There are simply far more mixed arrangements than neat ones. Heat spreading out follows the same counting, with far more particles. The coins are a model, and the test cannot prove the law for tea.",
      "think": "If a cup of tea had only 20 particles, would you see its heat gather back?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Coin Shake Test: how often do all the coins land heads?\": 20 coins of the same kind, plastic box with a lid, paper and pencil, flat table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1454,7 +1455,8 @@
      "parent": "The warm water lost the same amount of heat as the cold water gained, apart from the small loss to the bowl and the air. That is the first law. The way the heat went from warm to cold is the second law. Both mixes ended at one temperature in between.",
      "think": "Could you make the cold water colder by adding warm water to it?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Meeting Temperature: what happens when warm and cold water meet?\": digital kitchen thermometer that reads from 0, 2 steel tumblers and one larger steel bowl, small cup, cold tap water, spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1553,7 +1555,8 @@
      ],
      "think": "What does the ink have in common with the heat of a cup of tea?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A drop of ink in cold and warm water: watch it spread\": 2 clear plastic tumblers or glasses, food colouring or ink, cold and warm water from the tap, dropper or a spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1642,7 +1645,8 @@
      "parent": "In very damp air, such as in the monsoon, the difference can be very small or nothing, because the air cannot take much more vapour. If you see no difference, that is a real result. If you cannot feel a difference, start both bottles with fridge-cold water, and the wet one will warm up more slowly.",
      "think": "Why might this work better in the dry season than in the monsoon?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Wet cloth and dry cloth: which bottle gets colder?\": 2 identical plastic bottles of cold tap water, 2 pieces of thin cotton cloth, bowl of water, fan, digital thermometer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1739,7 +1743,8 @@
      ],
      "think": "Where did the heat of the cup go?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The cooling cup: draw a graph of warm water in a room\": digital kitchen thermometer, steel tumbler, enough warm tap water, graph paper or plain paper, clock or phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1813,7 +1818,8 @@
      ],
      "think": "What would happen to the kitchen if you left the fridge door open all day?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Where does the fridge put its heat?\": fridge that has been running, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1877,7 +1883,8 @@
      ],
      "think": "If you cooled something to a tiny fraction above 0 kelvin, would you ever reach it?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The kelvin ladder: put temperatures in order from absolute zero up\": long strip of paper or the back of a calendar page, pencil and a ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2028,7 +2035,8 @@
      "parent": "The test cannot show how much energy was taken away. It also cannot say if the damp or dry weather changed the result, unless you keep a record of the weather. A pot-in-pot cooler uses the same idea with clay.",
      "think": "Why would this cooler work better in a desert than in the monsoon?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A wet-cloth cooler for vegetables: five days of watching\": 6 small tomatoes or a bunch of coriander leaves, 2 steel bowls of the same size, large tray or plate with a rim, piece of thin cotton cloth, digital thermometer, paper and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2133,7 +2141,8 @@
     "Build a haybox. Pack a cooking pot of warm water in a box of straw or cloth. It keeps its heat for longer, as in some traditional kitchens.",
     "Use two nested containers with a gap between them, like a thermos flask, so that trapped air separates the warm water from the room."
    ],
-   "your_turn": "Design your own container that slows heat the most. Draw it, build it and test it twice. Say what you would change to make it better, and what no design can ever do."
+   "your_turn": "Design your own container that slows heat the most. Draw it, build it and test it twice. Say what you would change to make it better, and what no design can ever do.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Keep it warm, keep it cold: slow the heat down\": steel tumbler or cup, digital thermometer, cloth, clock or phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "buy": [

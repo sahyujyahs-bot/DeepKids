@@ -1296,7 +1296,8 @@
      },
      "context": "In this step, you work out what the bigger patch means for the brightness of each part of it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Torch Spread: how fast does a beam thin out?\": phone torch, piece of thin card about 15 centimetres square, squared paper with 1 centimetre squares, ruler or tape measure that reads in centimetres, pencil and some modelling clay or sticky tape, room that can be made very dark. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1452,7 +1453,8 @@
      },
      "context": "In this step, you explain the race: what black and white paper do with sunlight."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ice Race: where does the light go?\": 5 ice cubes of the same size from one ice tray, 5 squares of paper, piece of thick cardboard, sunny windowsill, phone timer or a clock, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1607,7 +1609,8 @@
      },
      "context": "In this step, you decide what the remote's signal is like, using what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Invisible Flicker: what does a TV remote send out?\": TV remote that works with infrared, phone with a camera, sheet of thin paper, small mirror, TV or other device that obeys the remote, dim room. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1718,7 +1721,8 @@
      "kid": "Sort your jobs into groups. How many groups do you need?",
      "context": "In this step, you sort the jobs of light into groups."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Light's Jobs: what does sunlight do around our home?\": sunny window, piece of black cloth and a piece of white cloth of the same kind, paper and a pencil, solar calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1832,7 +1836,8 @@
      "parent": "Good answers can include the heat inside the Earth and the energy of atoms in a nuclear power station. Almost everything else leads back to the Sun, including coal, oil, wind, rain and food.",
      "context": "In this step, you look for something that does not start from sunlight."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"From the Sun to an Idli: follow the energy\": few sheets of plain paper and crayons or pencils, handful of raw rice and a handful of urad dal, scissors and glue. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1937,7 +1942,8 @@
      "parent": "The model shows the direction well. It is not exact. Real comet tails are blown mainly by the stream of particles from the Sun, called the solar wind, and by the push of sunlight on dust. The push of light is tiny, but a comet's dust is so light that it adds up.",
      "context": "In this step, you decide what the model gets right and what it gets wrong."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Comet Tail Model: a tail that always points away\": table fan with a safety guard, small ball of clay, thin pinch of cotton wool, long piece of thread, pencil or a stick. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2040,7 +2046,8 @@
      },
      "context": "In this step, you block the warmth with a card to show that something travels from the tumbler to your cheek."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Feel the Invisible Warmth: infrared from a warm tumbler\": steel tumbler filled, second, piece of thick card, scarf or cloth, helper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2176,7 +2183,8 @@
      "wait": "Day 2",
      "context": "In this step, you test your meter. Two torches taped together should give about twice the light of one."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Grease-Spot Light Meter: which torch is brighter, and by how much?\": sheet of plain white paper, few drops of cooking oil and a piece of cotton wool or tissue, phone with a torch, 2 identical small LED key-ring torches, long table or a long board, modelling clay or a stack of books. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2273,7 +2281,8 @@
      "context": "In this step, you compare your two designs and say why they worked."
     }
    ],
-   "safety": "Never look straight at the Sun. Shiny foil can throw a bright reflection into eyes, so keep it low and point it away from people. Fold the foil edges over, because cut foil can be sharp."
+   "safety": "Never look straight at the Sun. Shiny foil can throw a bright reflection into eyes, so keep it low and point it away from people. Fold the foil edges over, because cut foil can be sharp.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Ice Challenge: melt one cube first, and keep another one longest\": 2 ice cubes of the same size, black paper or cloth, clear glass jar or a clear plastic box, phone timer, sunny spot. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2368,7 +2377,8 @@
      "context": "In this step, you compare your plans and explain which worked best."
     }
    ],
-   "safety": "Never shine a torch into anyone's eyes. Do the test with a grown-up nearby, in a room with no candles or flames."
+   "safety": "Never shine a torch into anyone's eyes. Do the test with a grown-up nearby, in a room with no candles or flames.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Power Cut Reading: light a page with one small torch\": one small torch or a phone torch, book with a page of small print, aluminium foil, steel tumbler or a glass jar, dark room. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

@@ -982,7 +982,8 @@
      "parent": "A good answer says a near torch lights less than half. The lit part gets nearer to half as the torch moves away. One ring has a sunrise on one side and a sunset on the other. The test cannot show twilight or the Earth's tilt, and it does not use the real Sun. Backup: if no ball is to hand, use an orange and a phone torch. If the gap cannot be measured, compare the edge with the band by eye at each distance.",
      "think": "If the light were much wider than the ball, would more than half be lit?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Lit Half Test: is exactly half of a ball lit, and where on the ring are two far places?\": ball about 7 centimetres across with a matt surface, rubber band that fits round the middle of the ball, small torch or a phone torch with a wide beam, ruler marked in millimetres, two small stickers of different colours, steel tumbler or a katori, piece of thread about 30 centimetres long. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1116,7 +1117,8 @@
      "parent": "The Sun is so far away that the gap is tiny, so slightly more than half of the Earth is lit by direct sunlight. Air bends light, and twilight adds more, so about two thirds of the Earth has some daylight in its sky. The test cannot show air or twilight.",
      "think": "Which has a sharper edge, a small light or a wide one?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Wide Screen Test: can a wide light light more than half of a ball?\": ball, small torch, phone with a white screen at full brightness, ruler marked in millimetres, dark room, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1219,7 +1221,8 @@
      "parent": "Most of the land on Earth has sea at its antipode, because oceans cover more of the Earth than land does, and the land is in clumps.",
      "think": "If you dug a hole straight through the Earth from Chennai, where would you come out?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Antipode Hunt: what lies exactly opposite your city?\": globe or an atlas with lines of latitude and longitude, pencil and paper, calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1327,7 +1330,8 @@
      "parent": "The Sun is still lighting the upper air above you, and air scatters some light down. This is twilight.",
      "think": "Why does twilight last longer in northern Europe in summer than near the Equator?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Dusk Steps: how long does the sky take to go dark?\": window or a terrace with a view of the western sky, watch or phone, book or paper with large print, paper and a pencil, sunset time from a newspaper or a phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1418,7 +1422,8 @@
      "parent": "The turning of the Earth has no starting line, so people had to choose one. Time is a word science uses without a final definition.",
      "think": "Is a day a thing in nature, or a choice that people make?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Four Starts of a Day: when does a day begin?\": strip of paper about 60 centimetres long, ruler and a pencil, coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1527,7 +1532,8 @@
      "parent": "The crew follow one agreed clock, sleep at set hours behind covered windows and use lamps that change colour. Their day is an agreement.",
      "think": "What do we mean by 'day' when the turning of the Earth and the count of hours are different things?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sixteen Sunrises: a walk round a ball in a torch's light\": ball or a large pot on a stool, torch or a lamp, helper, watch or phone with a timer, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1679,7 +1685,8 @@
      "parent": "If you missed a day, do that day when you can. Day 5 needs only your log, and skipped days can be left blank.",
      "think": "What do you think the animals of the sea do at dusk while you write this?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Dusk and Dawn Log: what changes when the ring passes over you?\": notebook and a pencil, window or a terrace used, watch or phone, steel plate and a piece of cloth, battery medium-wave radio. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1836,7 +1843,8 @@
     "Use two foil sheets with pin-holes in line, one behind the other, to make a thin, sharp beam.",
     "Use a black box round the ball and torch with a hole for the light, so that the room cannot add stray light."
    ],
-   "your_turn": "Make your own sharp edge with things at home. What did you give up to get it? Is any edge ever perfectly sharp?"
+   "your_turn": "Make your own sharp edge with things at home. What did you give up to get it? Is any edge ever perfectly sharp?",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sharp Edge Stage: make the ring on a ball clear from 3 metres\": ball with a rubber band from the Lit Half Test, small torch or a phone torch, aluminium foil, cardboard tube from a foil or tissue roll, black paper or a black cloth, pin, ruler and tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

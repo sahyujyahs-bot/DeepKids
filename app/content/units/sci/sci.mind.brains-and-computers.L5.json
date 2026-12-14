@@ -821,7 +821,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Mango Machine: be a learning perceptron\": index cards or squares of card, dried beans or chickpeas, small steel saucers or bowls, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -925,7 +926,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One Look: learn a new shape from a single example\": plain paper, pencil and a black pen, phone stopwatch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1012,7 +1014,8 @@
       "why": "A person sees at once that a moon is not a banana. The rule only added up its clues."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Fool the Rule: trick a scoring rule with paper\": plain cards or paper squares, coloured pencils, pencil and paper, small round stickers. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1093,7 +1096,8 @@
       "why": "Each neuron does a little, but all at the same moment, so the whole job is quick."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Many Hands: one worker against four at once\": two sheets with 20 two-digit additions each, pencils, phone stopwatch, four helpers. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1325,7 +1329,8 @@
      "say": "Brain-computer interfaces use the same tricks, such as guessing likely words.",
      "kid": "Improve the board and time a second word."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Blink Board: help someone spell with one signal\": plain paper and a ruler, pencil and a pen, phone stopwatch, partner. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1471,7 +1476,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Training Set: five days of teaching a machine by hand\": plain index cards, old newspapers or magazines, small round stickers, ruled notebook and a ruler, glue and round-tipped scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

@@ -1430,7 +1430,8 @@
      "parent": "This test counts only what was eaten today. It cannot say how many of these kinds are in danger, how they were grown, or how much each one depends on wild species. Pollinators and soil living beings helped to grow many of them, and that is why biodiversity matters to a kitchen.",
      "think": "Which kind on your list do you know the least about? What would you like to find out?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Kitchen Count: how many kinds of living beings fed your home today?\": 2 sheets of paper, pencil, family's kitchen shelf, tins, phone calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1519,7 +1520,8 @@
      "parent": "Species richness is the number of kinds. Evenness is how equally they are spread. The pick shows evenness: when kinds are even, two picks are usually different.",
      "think": "If a place keeps all its kinds but one kind takes over, has it lost variety?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two balconies from the kitchen: how many kinds, and how evenly spread\": 40 dry pulses in 4 kinds, 2 steel bowls or plates, cloth bag or a bowl, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1610,7 +1612,8 @@
      "parent": "With one tree gone there are 4 empty months, and with three trees in the same 4 months there are 8. A keystone species gives something that others need when little else is available.",
      "think": "What else besides fruit might a forest need to have at all times of the year?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The fig calendar: a model of three trees that fruit at different times\": 3 paper strips, coloured pencils, ruler and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1684,7 +1687,8 @@
      "adult": false,
      "think": "If a forest lost one species, how would anyone remember what was there without a register?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A tiny People's Register: local names of the living beings around you\": notebook or 8 sheets of paper, pencil, coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1766,7 +1770,8 @@
      "parent": "This is a live debate. Some scientists found that most species did better when farms were high-yield and land was left wild. Others say gentle farms let animals move between forests, and that high yields can lead people to clear more land. This lesson does not blame poor farming families, who often have the least choice about how to farm.",
      "think": "Could there be a way between the two? What would it look like?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Spare or share? Ten fields and sixty sacks\": 10 paper squares of about 4 centimetres, sheet of paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1922,7 +1927,8 @@
      "parent": "Many city spots have one or two very common kinds, such as crows or pigeons, with a long tail of rarer ones. That is a real finding about the spot.",
      "think": "What would you have to do to count the kinds you did not see?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Five mornings at one spot, then two days to add up: count the kinds and how many of each\": notebook, pencil, clock or phone timer, bird or plant picture book. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2028,7 +2034,8 @@
     "Slow the vehicles with a speed bump and a painted sign at the crossing, and add a tunnel as well.",
     "Raise a stretch of the road on pillars so the forest floor continues underneath."
    ],
-   "your_turn": "Design your own crossing and test it with your own animals. Who does your crossing help most, and who does it leave out? Could a crossing ever be perfect?"
+   "your_turn": "Design your own crossing and test it with your own animals. Who does your crossing help most, and who does it leave out? Could a crossing ever be perfect?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A safe crossing: design a way for animals to cross a road in a forest\": 2 strips of card about 30 centimetres by 6 centimetres, card or an old cereal box, string or wool, tape and a pencil, toy car or a small box on wheels, small paper animals: a deer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "buy": [

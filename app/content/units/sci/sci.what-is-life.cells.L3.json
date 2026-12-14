@@ -922,7 +922,8 @@
      "parent": "This is claim, evidence and reasoning. A good answer: 'I think an onion is made of tiny cells. With the phone and a water drop, I saw long boxes side by side. The onion is made of many small living parts, like a wall made of bricks.'"
     }
    ],
-   "problem": "Long ago, Robert Hooke saw tiny rooms called cells in a slice of cork. Is an onion made of tiny rooms like that too? You look at onion skin through stronger and stronger magnifiers to find out."
+   "problem": "Long ago, Robert Hooke saw tiny rooms called cells in a slice of cork. Is an onion made of tiny rooms like that too? You look at onion skin through stronger and stronger magnifiers to find out.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Onion Skin: is an onion made of tiny rooms?\": one onion, toothpick, strip of clear plastic from a packet, water and a dropper, stain: a drop of brown iodine antiseptic, phone with a camera, bright window or a torch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1057,7 +1058,8 @@
      "parent": "A good answer: 'I think I am made of cells like the onion. I saw flat blue cells with dark dots. They were not boxes because my cells have no walls, but onion cells do, to help the plant stand up.'"
     }
    ],
-   "problem": "An onion is a plant, and you are an animal. Onion skin is made of cells. In this experiment you look at cells from the inside of your own cheek. Are you made of cells too, and do they look like onion cells?"
+   "problem": "An onion is a plant, and you are an animal. Onion skin is made of cells. In this experiment you look at cells from the inside of your own cheek. Are you made of cells too, and do they look like onion cells?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Cheek Cells: are you made of tiny rooms too?\": new, glass slide and a coverslip, drop of blue fountain-pen ink, Foldscope, thin piece of onion skin. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1190,7 +1192,8 @@
      "kid": "Say three things. What I think. What I saw. Why.",
      "parent": "A good answer: 'I think living bacteria in curd turn milk into curd. Bowl A set, but bowl B and bowl C stayed runny. Boiling killed the bacteria in C, so there were no living cells to make more cells.'"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Curd Bowls: does milk need living cells to become curd?\": milk, plain curd, 3 small steel katoris or bowls, small steel vessel and the stove, tape and a pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1270,7 +1273,8 @@
      "kid": "Sort the things into two piles: alive or once alive, and never alive.",
      "think": "Hooke saw tiny rooms in cork. If you zoomed in on the leaf or the tomato 100 times more, what do you think you would see?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Zoom Walk: what do things look like up close?\": magnifying glass or a phone camera zoomed in, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1372,7 +1376,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Make a Water-Drop Magnifier\": strip of clear plastic from a packet, water and a dropper or a straw, newspaper, phone with a camera. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1472,7 +1477,8 @@
      "think": "A bacterium is on the last step. About how many bacteria would fit across one onion cell?"
     }
    ],
-   "problem": "Cells are too small to picture. A size ladder helps. Each step down the ladder is 10 times smaller than the step above. You build a ladder from you down to a cell."
+   "problem": "Cells are too small to picture. A size ladder helps. Each step down the ladder is 10 times smaller than the step above. You build a ladder from you down to a cell.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Size Ladder: from you to a cell\": long strip of paper, ruler, mustard seed, pencils or crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1541,7 +1547,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Draw What's Inside You: before and after\": two sheets of paper and crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1640,7 +1647,8 @@
      "kid": "Put each one in a group: round, long or tiles.",
      "think": "A tomato cell holds juice, and a cotton cell is a long hair. Why might each cell have the shape that suits its job?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Cells You Can Almost See: tomato, cotton and leaf peel\": ripe tomato or a piece of watermelon, little cotton wool, leaf with a purple underside, hand lens, dark sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1771,7 +1779,8 @@
      "wait": "Day 5.",
      "parent": "After four days, water with rotting leaves is usually full of bacteria, and often of single cells that swim. With a Foldscope or microscope you may see them darting about. With a phone and water drop you may see only moving specks, or nothing, because they are so small. Pour the jar away and wash hands after. The answer to the last question is that every living thing in the atlas is made of cells, even the ones too small to see."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Cell Atlas: a week of looking\": notebook or 7 sheets of paper stapled together, Foldscope, glass slides or clear plastic strips, things. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1845,7 +1854,8 @@
      "kid": "Take a photo of your best magnifier and what you saw through it.",
      "think": "Leeuwenhoek wrote down what he saw, but never how he made his best lenses. Why is it a problem for other scientists if a method is kept secret?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Best Home Microscope\": clear plastic, glass marble, phone with a camera, torch, tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1927,7 +1937,8 @@
      "kid": "Explain your best design. Then set out six towns with bottle caps. Join them with string.",
      "think": "The slime mould is one cell with no eyes and no map. How could she still choose the best tubes?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Slime Mould Railway: join the cities\": 6 steel cups or bowls, ball of string or wool, measuring tape, pebbles or bottle caps. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

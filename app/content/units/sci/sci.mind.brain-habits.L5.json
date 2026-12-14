@@ -1266,7 +1266,8 @@
      "parent": "Wandering is normal and is no fault. Nobody should name a difficulty in themselves or a friend from a test like this. If attention troubles the child, tell a trusted grown-up.",
      "think": "Is a mind that wanders broken, or is it doing something?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Beep and Check: does a practised task leave more room for the mind to wander?\": lined paper, pencil, clock or timer that the grown-up can see, score sheet with 4 rows, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1366,7 +1367,8 @@
      "adult": false,
      "think": "If your mind is never empty, what does 'doing nothing' mean?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two quiet minutes: sort where the mind went\": small slips of paper or sticky notes, pencil, timer, sheet of paper with four boxes: Remembering. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1450,7 +1452,8 @@
      "parent": "Never press a child to share a feeling. If a worry weighs heavy or will not leave, tell a trusted grown-up, who can arrange help. The effects of naming are small and not found in every study.",
      "think": "What does it do to a feeling when you name it?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Feeling words: say what you notice, and give it a name\": sheet of paper or card, coloured pencils, grown-up or a friend. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1552,7 +1555,8 @@
      "parent": "A real study found that people walking gave more new ideas than people sitting. A small home test may not show it, and that is also a result.",
      "think": "Does your mind find ideas better when it is allowed to wander?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Legs for ideas: do you think of more uses while you walk or while you sit?\": paper cup or a brick-sized book, paper and a pencil, timer, corridor or a safe path, friend or a grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1657,7 +1661,8 @@
      "parent": "A kind helper tells the child gently and with a smile. Never use the diary to scold.",
      "think": "Is a habit a gift of freedom or a loss of attention?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A kind habit diary: notice one harmless habit for three days\": small notebook or folded paper, pencil, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1786,7 +1791,8 @@
     "Tie a knot in a string each time you notice, and keep the string as a record of the day.",
     "Use a small shell or stone in the pocket, and touch it each time you notice."
    ],
-   "your_turn": "Design your own gentle come-back tool from things at home. Test it on three people and say how it felt."
+   "your_turn": "Design your own gentle come-back tool from things at home. Test it on three people and say how it felt.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A come-back tool: a gentle way to notice that the mind has gone and return\": piece of string about 30 centimetres long, beads, paper and a pencil, timer, short page, 3 people. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "buy": [

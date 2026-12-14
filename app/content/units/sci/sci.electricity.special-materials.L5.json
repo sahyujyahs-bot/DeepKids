@@ -1131,7 +1131,8 @@
      "parent": "The LED should light and the bulb may be too dim to see, because the resistor keeps the current small. Turned round, both are dark, because the LED blocks the current. This test shows only that an LED is a one-way gate. It cannot show what is inside it.",
      "think": "Neither half of the LED could make a gate alone. Where is the gate, then?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The One-Way Test: a bulb lights both ways, and an LED only one way\": 2 fresh AA cells in a holder, 3 wires with crocodile clips, 2.5 volt torch bulb in a holder, 2 red LEDs, 2 resistors of 100 ohms, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1237,7 +1238,8 @@
      "parent": "This test shows that thinner layers look paler. It cannot show that you have made graphene.",
      "think": "If you cannot see something, what other test could tell you it was there?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Tape Peel Test: do thinner layers of pencil lead look paler?\": soft pencil, roll of clear sticky tape, sheet of white paper, pencil and a ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1322,7 +1324,8 @@
      "parent": "This model shows why warming helps a semiconductor and not a metal. It cannot show real electrons or the real size of a gap.",
      "think": "If you could add a trace of another element to lower the gap, which row of the table would change?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Gap Dice: how a gap decides what conducts when it is cold and when it is hot\": four dice, sheet of paper and a pencil, results table with three rows and three columns. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1400,7 +1403,8 @@
      "parent": "In an LED there are no moving parts: the gate is the border between two kinds of silicon.",
      "think": "What would a one-way gate with no moving parts be like for water?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One-Way Things at Home: find six things that work one way only\": cable tie or a zip tie, bicycle with a freewheel, plastic bottle with a pump or flip top, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1465,7 +1469,8 @@
      "parent": "A strip is a junction. Light makes pairs of electrons and holes, and the junction sorts them into a current. This test cannot show the junction inside.",
      "think": "If a strip that makes a current from light is a junction, what is an LED, which makes light from a current?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Cover the Strip: does a solar calculator care about light?\": solar-powered calculator with a dark strip, piece of card or paper, lamp or a bright window. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1559,7 +1564,8 @@
      "parent": "The exact number varies with the phone. The size is the point.",
      "think": "Nobody put these transistors in one at a time by hand. How do you think they were made?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Chip Census: how many things at home hold a chip?\": notebook or sheets of paper stapled together, pencil and a calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1664,7 +1670,8 @@
     "A tube with a small bend that chickpeas roll round one way but not the other.",
     "A paper cone with a slit that opens when pushed from one side."
    ],
-   "your_turn": "Design your own gate and test it three times each way. Write the number of chickpeas that passed in each direction and what you would change."
+   "your_turn": "Design your own gate and test it three times each way. Write the number of chickpeas that passed in each direction and what you would change.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A One-Way Gate for Chickpeas: let them through one way and stop them the other way\": cardboard tube or a small box with two open ends, thin card and sticky tape, 10 dried chickpeas, scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

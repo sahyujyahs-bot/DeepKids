@@ -1346,7 +1346,8 @@
      "context": "This is the last step of the coin-pull investigation. You say what you found, which numbers show it, and why."
     }
    ],
-   "problem": "Nobody can put a number on a push until we choose something to count. You will hang a cup from a notebook by a string, and drop coins in until the notebook starts to slide. One coin is your unit of pull. Then you will find out what happens when someone else counts with different coins."
+   "problem": "Nobody can put a number on a push until we choose something to count. You will hang a cup from a notebook by a string, and drop coins in until the notebook starts to slide. One coin is your unit of pull. Then you will find out what happens when someone else counts with different coins.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Invent a Unit: how many coins to pull a notebook?\": 3 notebooks of the same kind, about 30 coins of one kind, about 20 coins of a lighter kind, light paper or plastic cup, about 1 metre of thin string or thread, table with a straight edge, ruler and a round pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e1",
@@ -1596,7 +1597,8 @@
      }
     ]
    },
-   "problem": "A forcemeter shows a pull as a number of newtons. You will use one to measure how big a pull it takes to open a door, a drawer and other things at home. Then you will compare the numbers with your guesses."
+   "problem": "A forcemeter shows a pull as a number of newtons. You will use one to measure how big a pull it takes to open a door, a drawer and other things at home. Then you will compare the numbers with your guesses.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Pull Detective: which pull at home is biggest?\": forcemeter, 30 cm piece of string tied in a loop, six things, pencil and the results table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1730,7 +1732,8 @@
      "how": "e2"
     }
    ],
-   "problem": "A bathroom scale shows a number in kilograms, and most people think it shows how much of you there is. You will change how hard you press on the scale without changing yourself, and see what the number does."
+   "problem": "A bathroom scale shows a number in kilograms, and most people think it shows how much of you there is. You will change how hard you press on the scale without changing yourself, and see what the number does.",
+   "art": "A tidy flat-lay on a plain table of everything for \"What Does a Bathroom Scale Really Measure?\": bathroom scale, strong table or kitchen counter, pencil and the results table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1906,7 +1909,8 @@
      }
     ]
    },
-   "problem": "Our hands judge how heavy something is, but a forcemeter measures how hard it pulls. You will make a big box and a small box pull the forcemeter by exactly the same amount. Then you will ask people which box feels heavier."
+   "problem": "Our hands judge how heavy something is, but a forcemeter measures how hard it pulls. You will make a big box and a small box pull the forcemeter by exactly the same amount. Then you will ask people which box feels heavier.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Can Your Hands Be Fooled? The Big Box and the Small Box\": forcemeter, small tin or steel container with a lid, big empty cardboard box, coins, string and sticky tape, 3 or more people. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1988,7 +1992,8 @@
      "parent": "A forcemeter can give a number. It has a spring that stretches more when the pull is bigger, and it shows the pull in newtons. You will use one in the next activities."
     }
    ],
-   "problem": "A push or a pull is a force, and we need a way to tell how big it is. A balloon is one simple way, because it squashes more when the push is bigger. You will push five things with a balloon and put the pushes in order."
+   "problem": "A push or a pull is a force, and we need a way to tell how big it is. A balloon is one simple way, because it squashes more when the push is bigger. You will push five things with a balloon and put the pushes in order.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Squash-o-meter: how big is that push?\": balloon, five things. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2075,7 +2080,8 @@
      "parent": "No. The Moon pulls about one sixth as hard as the Earth, so the apple would pull with about one sixth of a newton there. The apple itself has not changed."
     }
    ],
-   "problem": "The newton is the unit of force that people everywhere share, but it is hard to imagine. A small apple pulls on your hand with about 1 newton. You will hold things that pull with 1 newton and 10 newtons, so you can feel the size of each."
+   "problem": "The newton is the unit of force that people everywhere share, but it is hard to imagine. A small apple pulls on your hand with about 1 newton. You will hold things that pull with 1 newton and 10 newtons, so you can feel the size of each.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Feel One Newton\": sealed 100 gram packets, 1 litre bottle of water, 1 kilogram packet of rice, small apple. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2174,7 +2180,8 @@
      "parent": "Because the toothpick stands in front of the scale, it seems to sit on a different mark when you look from above or below. Only the level view is true. A real forcemeter's pointer also stands a little in front of its scale."
     }
    ],
-   "problem": "A forcemeter only gives a true number if you read it with care. You will make a paper forcemeter, and practise reading it at eye level, counting the small marks and saying the unit."
+   "problem": "A forcemeter only gives a true number if you read it with care. You will make a paper forcemeter, and practise reading it at eye level, counting the small marks and saying the unit.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Read It Right: the forcemeter drill\": strip of stiff card, second strip of card, ruler, toothpick. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2256,7 +2263,8 @@
      "think": "If you pull on the door with 5 newtons, how hard is the door pulling you?",
      "parent": "The door pulls back with exactly the same force. Every pull comes with an equal pull back. Isaac Newton wrote this as his third law of motion. Another unit, called Pushes and pulls, explores it more."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Tug of War on Two Forcemeters\": two forcemeters of the same range, second person. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2366,7 +2374,8 @@
      }
     }
    ],
-   "problem": "Weight is the pull of a planet on a thing, and the Moon pulls less than the Earth. Your hand can feel this difference. You will feel how a tiffin of rice would pull on Earth, on the Moon and on Jupiter."
+   "problem": "Weight is the pull of a planet on a thing, and the Moon pulls less than the Earth. Your hand can feel this difference. You will feel how a tiffin of rice would pull on Earth, on the Moon and on Jupiter.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Your Tiffin on the Moon\": light plastic tiffin box, 1.5 kilograms of uncooked rice, kitchen scale. No scale? Use sealed packets with their weight printed on them instead, bowl. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -2439,7 +2448,8 @@
      "parent": "Good answers: people keep coming back to a shop they trust, and cheating your neighbours is unfair."
     }
    ],
-   "problem": "A scale gives a number, but the number is only fair if someone has checked the scale against standard weights. In India, officers do this and put a seal on honest scales. You will visit a market and look for these seals."
+   "problem": "A scale gives a number, but the number is only fair if someone has checked the scale against standard weights. In India, officers do this and put a seal on honest scales. You will visit a market and look for these seals.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Who Checks the Scales? A market visit\": notebook and pencil, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a7",
@@ -2560,7 +2570,8 @@
      "context": "This is the last step of the water-pull activity. You think about why water makes a unit anyone can share."
     }
    ],
-   "problem": "A child in another city cannot use your coins, but she can use water. You will start the same notebook sliding with water instead of coins. Then you will turn the millilitres of water into newtons, so your answer means the same to everyone."
+   "problem": "A child in another city cannot use your coins, but she can use water. You will start the same notebook sliding with water instead of coins. Then you will turn the millilitres of water into newtons, so your answer means the same to everyone.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Swap Coins for Water: a unit anyone can share\": notebook, something with millilitre marks: the measuring cap from a cough syrup bottle, jug of water, tray or a towel under the cup. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2731,7 +2742,8 @@
      "parent": "Two bands side by side stretch less, so the forcemeter can show bigger pulls. A thin band stretches more, so it can show smaller pulls more clearly."
     }
    ],
-   "problem": "A forcemeter is a spring with a scale beside it. You will build one from a rubber band and a strip of card. You will mark its scale with 100 gram packets, which each pull with about 1 newton, and then test it against a kitchen scale."
+   "problem": "A forcemeter is a spring with a scale beside it. You will build one from a rubber band and a strip of card. You will mark its scale with 100 gram packets, which each pull with about 1 newton, and then test it against a kitchen scale.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Build Your Own Forcemeter\": strong rubber band, 30 cm strip of stiff card, paper clip, small polythene bag with handles, five sealed 100 gram packets of salt, drawing pin, kitchen scale. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2816,7 +2828,8 @@
      "think": "Could you make a tool that shows the pull of one hair? What would you change?",
      "parent": "Good answers: make the ruler longer and thinner, or add a longer pointer, so that even a tiny pull moves it a visible amount."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Catch the Pull of a Sheet of Paper\": thin rubber bands or hair elastics, long plastic ruler, drinking straws, thread, pencil and some paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2901,7 +2914,8 @@
      "think": "Who should be allowed to check the scales: the shopkeeper, the buyers, or someone else?",
      "parent": "A good answer says someone who has nothing to gain, because a shopkeeper could cheat and a buyer could complain unfairly. In India, Legal Metrology officers do this with standard weights."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Fair Check for Every Scale\": measuring jug with millilitre marks, empty plastic bottles of 500 millilitres and 1 litre, kitchen scale, marker pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

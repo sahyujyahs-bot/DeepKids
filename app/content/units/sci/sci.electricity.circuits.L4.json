@@ -1132,7 +1132,8 @@
     "Sheets, build 3",
     "Net cells for each bulb"
    ],
-   "safety": "Use cells only and never a wall socket. Never let a foil strip touch both ends of one cell, because it gets hot. Never put three cells on one bulb. Keep each loop joined for 30 seconds or less. Keep button cells away from children under 5."
+   "safety": "Use cells only and never a wall socket. Never let a foil strip touch both ends of one cell, because it gets hot. Never put three cells on one bulb. Keep each loop joined for 30 seconds or less. Keep button cells away from children under 5.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Cell Stack Test: what decides how bright a bulb is?\": fresh AA cells, torch bulbs marked 2.5 V, kitchen foil, tape, sheets of thin white paper, dim room, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1271,7 +1272,8 @@
     "Sheets for bulb B",
     "What I noticed"
    ],
-   "safety": "Work with cells only. Keep the loop joined for only a short time, and open it when you are not testing."
+   "safety": "Work with cells only. Keep the loop joined for only a short time, and open it when you are not testing.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Does the first bulb use up the current, and is a dark bulb a dead loop?\": fresh AA cells, torch bulbs marked 2.5 V, kitchen foil strips, tape, sheets of thin white paper, dim room, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1371,7 +1373,8 @@
     }
    ],
    "record": "Keep your drawing of the circuit with the names of the components.",
-   "safety": "Use cells only. Keep the loop joined for only a short time, and take a strip off the cell when you are not testing."
+   "safety": "Use cells only. Keep the loop joined for only a short time, and take a strip off the cell when you are not testing.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Build it, name it, draw it: a one-cell circuit with a switch\": fresh AA cell, torch bulb marked 2.5 V, kitchen foil strips, tape, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1493,7 +1496,8 @@
     }
    ],
    "record": "Write the lap times for each of the four tries. Write which way gave the fastest lap, and what happened with equal pulls.",
-   "safety": "A rope can burn the palms if it slides fast. Use a soft rope, pull steadily and do not jerk."
+   "safety": "A rope can burn the palms if it slides fast. Use a soft rope, pull steadily and do not jerk.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The rope loop: people as cells, and a grip as a bulb\": soft rope or a cloth strip of about 3 metres, bright cloth or ribbon, clock with a second hand or a phone timer, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1585,7 +1589,8 @@
     }
    ],
    "record": "Make a table of the machine, the number of cells, the push in volts and how often it gets new cells.",
-   "safety": "Keep button cells away from children under 5, and never open anything that is plugged into a wall socket."
+   "safety": "Keep button cells away from children under 5, and never open anything that is plugged into a wall socket.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Cells in a row at home: how many pushes does each machine use?\": 5 things at home that use cells, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1673,7 +1678,8 @@
      "what": "Count the sheets in a dim room and a bright room, and compare."
     }
    ],
-   "record": "Write the counts for both rooms. Write one sentence on how to compare brightness fairly."
+   "record": "Write the counts for both rooms. Write one sentence on how to compare brightness fairly.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Is your eye a fair meter of brightness?\": phone torch or a small torch, sheets of thin white paper, paper and a pencil, light meter app on a phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1762,7 +1768,8 @@
      "what": "Find the fault, mend it and write the checklist."
     }
    ],
-   "record": "Keep your checklist. Write which fault you tried first and what happened."
+   "record": "Keep your checklist. Write which fault you tried first and what happened.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The torch detective: why will it not light?\": torch that uses 2 cells and fresh cells, dry cloth, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1893,7 +1900,8 @@
     }
    ],
    "record": "Keep your plan and your final drawing. Write the number of sheets for the lamp, and one thing that you changed.",
-   "safety": "Use cells only. Take the cells out of the lamp when it will not be used for a long time."
+   "safety": "Use cells only. Take the cells out of the lamp when it will not be used for a long time.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A cell lamp with a switch and a shade\": fresh AA cells, torch bulb marked 2.5 V, kitchen foil strips, tape, small cardboard box, thin card or paper, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2010,7 +2018,8 @@
     "Put a short pencil lead into the loop and slide a foil clip along it. A short stretch of graphite gives a brighter light and a long stretch gives a dimmer one.",
     "Make a flap that can be pressed with a foot, so that a person with full hands can brighten the lamp."
    ],
-   "your_turn": "Design your own two-setting lamp for someone you know. Test it with the sheet count in a dim room. What did you change after your first try, and who would use it?"
+   "your_turn": "Design your own two-setting lamp for someone you know. Test it with the sheet count in a dim room. What did you change after your first try, and who would use it?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A lamp with a bright setting and a dim night setting\": 2 fresh AA cells, 2 torch bulbs marked 2.5 V, kitchen foil strips and tape, about 15 sheets of thin white paper, dim room, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

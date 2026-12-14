@@ -1038,7 +1038,8 @@
      "adult": true,
      "parent": "Never use more than three cells. If a bulb gets hot to touch, open the loop at once. This step is only for the case where the branch bulbs stay dark, so it is counted as extra time."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Fork Test: which bulb is brightest, and what happens when one is unscrewed?\": fresh AA cells in one-cell holders, three torch bulbs of the same marking, insulated wires with clips, dim corner of a room, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1156,7 +1157,8 @@
      "parent": "Ohm's law says the current is the push divided by the resistance. In set-up a that is one cell over one bulb, and in set-up d two cells over two bulbs, so the answer is the same. The test cannot give numbers for the current, since a bulb's glow is only a rough sign of it.",
      "think": "Why would a hotter filament make the match between a and d not perfect?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Push and path: one cell or two, one bulb or two\": same two fresh cells in their holders, two bulbs of the same marking in their holders, five wires with clips, dim corner of a room, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1248,7 +1250,8 @@
      "parent": "Each branch is one more way for the current to flow. A cup with more holes empties faster, and cells with more branches supply more current. The model fails where the cup's water level falls, because the cells' push stays steady.",
      "think": "What would be the same in a circuit as a bigger hole instead of a second hole?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two doors, one queue: draining cups for one, two and three holes\": paper or thin plastic cups, pencil with a sharpened tip, jug of water and a bowl or a sink, clock or a phone stopwatch, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1335,7 +1338,8 @@
      "parent": "Three cells in a row give 4.5 volts. Two cells give 3 volts. A flat battery in a toy leaves the push too low for its parts.",
      "think": "Why do some toys need cells in a row, and others cells side by side?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Label detective: volts, amperes and ohms on cells and bulbs\": AA cell, torch bulb with its marking, toy, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1434,7 +1438,8 @@
      "parent": "A lead twice as thick has half the resistance for the same length. This activity cannot tell how many ohms the lead has, only that more length means a dimmer bulb.",
      "think": "What would you change to make the bulb dim to half its brightness?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A pencil-lead dimmer: does a longer path resist more?\": thick pencil lead, two fresh AA cells, one torch bulb with its holder, three wires with clips, ruler, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1553,7 +1558,8 @@
      "parent": "In a row, each of three bulbs gets a third of the push, so they are dim or dark, and taking one away stops them all. This is how old festival lights behaved. The comparison answers why houses use branches, though a real house has other reasons too, such as the same voltage at every socket.",
      "think": "Where in your home do you see lights that go out together, and where do you see ones that work alone?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A model house with three rooms on one pair of cells\": shoebox or a piece of thick card, two fresh AA cells with holders, three matching torch bulbs with holders, eight wires with clips, paper clips and metal paper fasteners, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1652,7 +1658,8 @@
     "Put a paper-clip switch in each branch so that you can choose which bulbs glow, and compare this with a string that has no choice.",
     "Choose 3.8 volt bulbs, so that each glows well on 3 volts. See how many branches the cells can feed before the glow fades."
    ],
-   "your_turn": "Design a string of lights for a festival at home that is safe, bright and keeps going when a bulb fails. How would you decide how many bulbs your cells can light? What would you change if one bulb were much brighter than the others?"
+   "your_turn": "Design a string of lights for a festival at home that is safe, bright and keeps going when a bulb fails. How would you decide how many bulbs your cells can light? What would you change if one bulb were much brighter than the others?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A festival string of three bulbs that keeps shining when one goes out\": two or three AA cells with holders, three matching torch bulbs with holders, wires with clips, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

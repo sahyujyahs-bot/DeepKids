@@ -1054,7 +1054,8 @@
      "mins": 38,
      "what": "Do the whole test in one sitting, in a dim room."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Still Water Test: can you make a water surface with zero movement?\": steel plate, battery torch, books, tape or a rubber band, folded newspaper, folded towel, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1120,7 +1121,8 @@
      "mins": 12,
      "what": "Do all the steps in one sitting."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Is zero even? Test it with beans\": dry beans or paper pieces, two small plates, sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1184,7 +1186,8 @@
      "mins": 12,
      "what": "Do all the steps in one sitting."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Reading zero: a grain of rice, a sheet of paper\": kitchen scale that shows whole grams, about 30 grains of rice, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1248,7 +1251,8 @@
      "mins": 12,
      "what": "Do all the steps in one sitting."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A timeline of the zeros: from wedges to stones\": long strip of paper, ruler with centimetres, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1571,7 +1575,8 @@
      "what": "Make a poster and show it."
     }
    ],
-   "record": "Keep the notebook and the poster."
+   "record": "Keep the notebook and the poster.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Zero Hunt: where are the zeros in my home?\": notebook, pencil, old bus tickets. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1669,7 +1674,8 @@
     "Use a long strip of paper with a pencil dot, like a seismograph, and watch how the dot moves.",
     "Use two plates, one on the floor and one on a towel, and compare the patches."
    ],
-   "your_turn": "Design your own detector and test it with steps at three distances. What did you change to make it more sensitive? Could a detector ever show that something is perfectly still?"
+   "your_turn": "Design your own detector and test it with steps at three distances. What did you change to make it more sensitive? Could a detector ever show that something is perfectly still?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A footstep detector: show a step from across the room\": steel plate or tray, battery torch or a phone torch, books, kitchen foil, card about 10 centimetres square, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

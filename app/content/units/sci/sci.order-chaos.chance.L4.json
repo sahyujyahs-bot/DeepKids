@@ -1094,7 +1094,8 @@
      "adult": false,
      "think": "Would a friend's cap give the same number as yours?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Bottle Cap test: how often does a cap land open side up?\": one plastic bottle cap, folded towel or thick cloth, tray or a box lid with low sides, tally sheet: paper ruled into 10 rows, pencil, ruler or a hand-span. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1234,7 +1235,8 @@
      "adult": false,
      "think": "If you used three dice, would 3 and 18 each have the same chance as 10?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two dice: is every sum equally likely?\": two ordinary six-faced dice, steel cup or tumbler, folded towel as a landing mat, tally sheet with a row, pencil and a sheet of squared paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1326,7 +1328,8 @@
      "think": "If someone gave you a list and said it came from a coin, how would you check?"
     }
    ],
-   "safety": "Coins and bottle caps are small parts that a child under 5 can swallow. Keep both out of reach of younger children, and tidy them away after the activity."
+   "safety": "Coins and bottle caps are small parts that a child under 5 can swallow. Keep both out of reach of younger children, and tidy them away after the activity.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Real tosses or made-up tosses? Spot the list a person invented\": coin, two sheets of paper and two pencils, folded cloth. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1425,7 +1428,8 @@
      "adult": false,
      "think": "If something strange happens to one person in a crore each day, how many people in India does it happen to each day?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How soon do two draws match? A pretend-birthday game with paper slips\": 30 small paper slips, steel bowl or katori, pencil and a tally sheet with 20 rows. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1532,7 +1536,8 @@
      "think": "Is a number found by throwing rice a real measurement? What would you say?"
     }
    ],
-   "safety": "Rice grains are small, and a child under 5 can swallow or breathe them in. Keep the rice away from younger children. Put the rice into a jar marked 'for play', or scatter it outside for birds."
+   "safety": "Rice grains are small, and a child under 5 can swallow or breathe them in. Keep the rice away from younger children. Put the rice into a jar marked 'for play', or scatter it outside for birds.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Rice on a square: estimate the share of a circle by scattering\": uncooked rice, sheet of paper about 20 centimetres square, large steel tray or a shallow box lid with low sides, pencil and a calculator, plate 20 centimetres wide. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1700,7 +1705,8 @@
      ],
      "think": "How many days would you need before you trusted the numbers? How would you change the project?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The forecast check: is a 'seventy per cent' honest?\": phone, sheet of paper ruled into 15 rows, pencil and a calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1802,7 +1808,8 @@
     "A long paper strip with three equal marked zones, where a bead is dropped from high above and the zone it lands in decides.",
     "A three-sided paper prism rolled down a ramp, with each face marked. Test it, because a prism is not always fair."
    ],
-   "your_turn": "Design your own chooser for five people. Predict each person's count out of 60 before you test."
+   "your_turn": "Design your own chooser for five people. Predict each person's count out of 60 before you test.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A fair chooser for three people, with no coin and no dice\": paper, pencil and a paper clip, steel bowl and paper slips, clean plastic cup, tally sheet, plastic bottle cap. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

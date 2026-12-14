@@ -1771,7 +1771,8 @@
      "context": "This is the last step of the Breath Count experiment. You explain what you found, using claim, evidence and reasoning.",
      "parent": "A good answer is that working muscles need more oxygen. The lungs bring in more oxygen, and the heart pumps faster to carry that oxygen to the muscles in the blood. So both speed up together."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Breath Count: before and after jumping\": phone, pencil and the results table, chair, grown-up or friend. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1913,7 +1914,8 @@
      "parent": "Let your child guess first. Then explain: the milky colour is tiny bits of calcium carbonate, the same material as chalk and eggshell. It forms when carbon dioxide meets limewater. Your cells use oxygen to get energy from food. The carbon in the food comes out as carbon dioxide, and the blood carries it to the lungs. So part of every meal leaves the body in the breath."
     }
    ],
-   "problem": "Limewater is clear water with a little lime in it. It turns milky when carbon dioxide gas bubbles through it. Our bodies make carbon dioxide and breathe it out. So limewater can show whether a gas has carbon dioxide in it. In this experiment you bubble your breath through one glass of limewater, and room air through another."
+   "problem": "Limewater is clear water with a little lime in it. It turns milky when carbon dioxide gas bubbles through it. Our bodies make carbon dioxide and breathe it out. So limewater can show whether a gas has carbon dioxide in it. In this experiment you bubble your breath through one glass of limewater, and room air through another.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Limewater Test: what is in your breath?\": edible chuna, two clear glasses, two drinking straws, empty plastic bottle, jug with about 1 litre of tap water, phone or clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -2067,7 +2069,8 @@
      "think": "If you wipe your finger across the ant trail, what will the ants do? Try it gently and see.",
      "context": "This is the last step of Ant Detectives. You explain how the ants found the food."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ant Detectives: which food do ants find first?\": three small squares of white paper or card, pinch of sugar, magnifying glass, phone or clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -2162,7 +2165,8 @@
      "kid": "Close your eyes. Put one hand on your chest and one on your belly. Breathe normally and feel which hand moves. Then take a big, slow breath.",
      "context": "This is the step where you feel your chest and belly move as you breathe."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Breath on a Steel Tumbler\": steel tumbler or steel plate, small mirror, strip of tissue paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2291,7 +2295,8 @@
      "kid": "Draw the bottle lung. Label the bottle, the lung and the rubber sheet. Write one word for what each does."
     }
    ],
-   "problem": "Your lungs cannot move by themselves. A sheet of muscle under them, called the diaphragm, pulls down and makes space, and air rushes in. In this activity you build a model lung from a bottle and two balloons, and watch this happen."
+   "problem": "Your lungs cannot move by themselves. A sheet of muscle under them, called the diaphragm, pulls down and makes space, and air rushes in. In this activity you build a model lung from a bottle and two balloons, and watch this happen.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Make a Bottle Lung\": clear plastic bottle, two balloons, rubber band, scissors or a cutter, sticky tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2390,7 +2395,8 @@
      },
      "context": "This is the last step of Gill Watch. You compare a fish's breathing with your own."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Gill Watch: count a fish's breaths\": fish, phone or clock, notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2490,7 +2496,8 @@
      "context": "This is the last step of the gill shape test. You work out why gills and lungs are frilly."
     }
    ],
-   "problem": "Gills are folded into thin threads, and lungs are made of millions of tiny bubbles. In this activity you test why. You wet two paper towels, and crumple one into a ball and cut the other into frilly strips. Then you see which dries first. Water leaves a towel through the surface that touches the air. In the same way, oxygen enters a gill through its surface."
+   "problem": "Gills are folded into thin threads, and lungs are made of millions of tiny bubbles. In this activity you test why. You wet two paper towels, and crumple one into a ball and cut the other into frilly strips. Then you see which dries first. Water leaves a towel through the surface that touches the air. In the same way, oxygen enters a gill through its surface.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Flat or Frilly? The gill shape test\": two sheets of kitchen paper towel, scissors, two clothes pegs and a string, bowl of water, phone or clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2571,7 +2578,8 @@
      },
      "context": "This is the step where you compare your nose with animals' senses for finding food."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Follow Your Nose: find the hidden smell\": five small steel bowls or cups, three smelly snacks, cloth. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -2668,7 +2676,8 @@
      },
      "context": "This is the step where you compare your breath-hold with animals that hold their breath to hunt underwater."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How Long Can a Breath Last?\": phone or clock with a seconds hand, notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a7",
@@ -2757,7 +2766,8 @@
      "context": "This is the step where you match each tool to an animal whose mouth works the same way."
     }
    ],
-   "problem": "An animal's mouth fits the way they get food. In this activity, kitchen tools stand in for animal mouths: a straw, a tea strainer, tweezers and a clothes peg. You find which tool is best at which food."
+   "problem": "An animal's mouth fits the way they get food. In this activity, kitchen tools stand in for animal mouths: a straw, a tea strainer, tweezers and a clothes peg. You find which tool is best at which food.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Mouth Tools Buffet\": tools: a straw, foods: a bowl of water or juice, phone or clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2879,7 +2889,8 @@
      },
      "context": "This is the last day of My Breath Diary. You draw a line chart and explain it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Breath Diary\": notebook, phone or clock, coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2968,7 +2979,8 @@
      "think": "Real Ganges river dolphins are in danger. The river water is getting dirtier, and dams block the places where they swim and hunt. Thinking about what they need, how could people help them?",
      "context": "This is the last step of Design a River-Bottom Hunter. You explain your design to someone."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Design a River-Bottom Hunter\": paper and coloured pencils, clay or play dough, pictures of real river animals. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -3057,7 +3069,8 @@
      "context": "This is the last step of Build a Filter-Feeder's Sieve. You compare designs and connect them to real gills."
     }
    ],
-   "safety": "Only a grown-up cuts the bottle. Cover the cut edge with tape so it isn't sharp."
+   "safety": "Only a grown-up cuts the bottle. Cover the cut edge with tape so it isn't sharp.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Build a Filter-Feeder's Sieve\": jug of water and a spoon of used tea leaves, filter materials: a cotton handkerchief, funnel made from a cut plastic bottle, bowl. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

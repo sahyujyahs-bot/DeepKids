@@ -2254,7 +2254,8 @@
      "parent": "The test shows how this small cell behaves. It does not tell us how a home is wired, where one more thing matters, which is safety. Ask what else your child would test, such as three switches.",
      "think": "If the bulb lit only when you closed the last switch, was that last switch the cause of the light?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two Switches, One Bulb: does the place of a switch matter, and what do two switches do?\": AA cells of 1.5 volts, 1.5 volt torch bulb in a holder, kitchen foil, split pins, paper clips, thick card, sticky tape or masking tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -2377,7 +2378,8 @@
      "parent": "Metals and the pencil lead are conductors, and plastic, rubber, dry wood and dry paper are insulators. The test only used the gentle push of one cell. With a much stronger push, such as the mains, things that stop a small cell, like wet skin, can carry a harmful current. That is why hands stay off sockets.",
      "think": "Which of the things you tested would make a good body for a switch, and which would make a good wire?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Gap Test: which things carry the current of a small cell?\": working loop of a fresh AA cell, steel spoon, coin, paper clip and a strip of foil, plastic ruler or comb, rubber eraser, dry wooden stick or lollipop stick. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -2462,7 +2464,8 @@
      "parent": "One switch alone tells you nothing, because the light depends on the pair. This is what the story shows with Rafi and Leena.",
      "think": "What else in your life is decided by two people agreeing?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Match or not: be the two stair switches\": two sheets of paper, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2537,7 +2540,8 @@
      "parent": "Inside every switch there are two contacts, a mover and an insulating body. A stay-put switch holds one yes-or-no answer, which is a tiny memory.",
      "think": "Which switch at home do you use most, and what would your day be like without it?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Switch hunt: find every switch at home, and open none\": paper and a pencil, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2621,7 +2625,8 @@
      "parent": "Check that the cells are the right way round, and that the torch lights. A torch with a spring needs the cells pushed firmly together.",
      "think": "Why do you think a torch has a switch and not a plug to pull out?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Open a torch: find the loop inside\": torch that uses AA or D cells, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2708,7 +2713,8 @@
      "parent": "Each cup doubles the patterns, so 5 cups make 32. This is the idea behind the memory of a computer.",
      "think": "How many switches would it take to show every number up to 100?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Count with cups: a row of switches stands for a number\": paper cups, small pieces of paper marked 8, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2836,7 +2842,8 @@
      "parent": "Side by side, each peg gives its own path across the same gap. If the bulb stays lit with both flaps shut, a foil strip is touching across the gap. If it is hard to work out, draw the loop first.",
      "think": "What would you change so that the alarm also works if the cell runs flat?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A door alarm with a clothes-peg switch\": clothes pegs, kitchen foil strips, fresh AA cell and a 1.5 volt bulb in a holder, cardboard box or a shoebox with a flap lid, stiff card, thread. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2946,7 +2953,8 @@
     "A switch made as a see-saw that tips when a hand rests on one side.",
     "A foot pad made of a flat tray with foil on its underside that touches foil on the table."
    ],
-   "your_turn": "Invent your own switch that anyone could use, using things at home. Draw it, build it and test it with a palm, an elbow and a foot. There is more than one good answer, so tell us who your switch suits best and what it costs."
+   "your_turn": "Invent your own switch that anyone could use, using things at home. Draw it, build it and test it with a palm, an elbow and a foot. There is more than one good answer, so tell us who your switch suits best and what it costs.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A switch for any hand: design a big, gentle pad switch\": fresh AA cell and a 1.5 volt bulb in a holder, kitchen foil, two pieces of stiff card each about 15 by 15 centimetres, piece of card or thin foam about 15 by 15 centimetres with holes cut in it, sticky tape, pencil and a ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

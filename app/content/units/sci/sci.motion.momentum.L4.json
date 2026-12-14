@@ -1255,7 +1255,8 @@
      "parent": "The test shows that the movement is passed along, not that it is momentum. Physicists call the thing that is passed along momentum, and the total stays the same. This test did not measure it, so it cannot prove it.",
      "think": "If the middle coins hardly moved, what was it that travelled to the end?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Coin Train Test: how many coins leave the row?\": 15 coins of the same kind, ruler, smooth, sticky tape, paper and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1392,7 +1393,8 @@
      "parent": "The air leaves with backward momentum, so the balloon gains forward momentum. The same momentum on a heavier balloon gives less speed. Friction with the thread also takes some of the momentum, which is why the test shows a pattern and not an exact sum.",
      "think": "If the air pushes the balloon one way, which thing is pushing the air the other way?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Balloon Rocket: does a heavier rocket go as far?\": 6 round balloons of the same kind, drinking straw, smooth thread or fishing line about 4 metres long, two chairs or door handles, sticky tape and a clothes peg or your fingers, 4 coins of the same kind, tape measure or a ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1480,7 +1482,8 @@
      ],
      "think": "If a thing could be both heavy and fast, how hard would it be to stop?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Empty tin and full tin: which one is harder to stop?\": two identical small tins with lids, rice or dal, thick book and a smooth floor or table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1554,7 +1557,8 @@
      "adult": false,
      "think": "What would a landing feel like on a very hard floor with stiff knees?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Soft hands and hard hands: catching a ball\": soft ball, partner. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1647,7 +1651,8 @@
      "parent": "Friction between the marble and the floor passes the momentum to the floor, and from the floor to the building and the Earth. It is shared out in pieces too small to see.",
      "think": "The rug took the roll away sooner. What does that say about what the rug does to the marble?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Where does the roll go? A marble on tile, rug and towel\": marble or a small steel ball, thick book and a thin book, smooth tile or table, ruler or tape measure. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1729,7 +1734,8 @@
      "adult": false,
      "think": "Would you want to ride in a car that bounced off a wall, or one that crumpled?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Bounce or stick: a rubber ball and a ball of dough\": small rubber ball or bouncy ball, ball of atta dough or modelling clay of about the same size and mass, plate or a tile, ruler or a measuring tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1837,7 +1843,8 @@
      "adult": false,
      "think": "If the belt did not stretch at all, would it help as much?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Crash test for a clay passenger: with and without a belt\": small toy car with flat top, thick book, ramp made of a book on a pile of books, small ball of clay or atta dough, rubber band that fits round the car and the passenger, ruler or a tape measure. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1947,7 +1954,8 @@
      "parent": "A crumple zone that folds flat may not work a second time. Rebuild it for each test, as a real one would be replaced after a crash. The test cannot say how a real crash feels, only that longer stops are gentler.",
      "think": "What would you change about your best design to make it even better?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Crumple zone: build, test and improve a safer front for a toy car\": toy car, sheets of paper, sticky tape and scissors, ruler or a tape measure. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2054,7 +2062,8 @@
     "Fix a card propeller on the car and spin it with a wound rubber band, so that it throws air backward as it turns."
    ],
    "your_turn": "Design your own way to move the car with nothing but recoil. Draw it, build it and test it three times. Say what you would change to make it go twice as far.",
-   "safety": "Balloon pieces are a choking hazard, so keep balloons away from children under eight and pick up every piece. Coins and small stones are small parts for children under five. Wipe up any water at once."
+   "safety": "Balloon pieces are a choking hazard, so keep balloons away from children under eight and pick up every piece. Coins and small stones are small parts for children under five. Wipe up any water at once.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A car that moves without a push: use recoil\": toy car or a small cardboard box with round pencils or bottle caps as wheels, balloons, coins, rubber bands and a ruler, paper and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "buy": [

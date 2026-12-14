@@ -485,7 +485,8 @@
      "parent": "Counts between 7 and 13 are normal for 20 tosses. If one count is far from 10, such as 5 or 15, toss 20 more and add them in. A strong answer uses both sheets as evidence: neither total was far from 10, but nobody could guess each toss.",
      "context": "This is the last step of the coin test. You count and say what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Coin Test: can you guess the toss?\": one coin, steel tumbler or a cup, bed, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -624,7 +625,8 @@
      "parent": "Usually 2 to 8 sixes come up in 30 rolls, and many more not-sixes. A strong answer counts the faces: one six against five other faces.",
      "context": "This is the last step of the six test. You count and explain."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Six Test: is a six half and half?\": one die, tray, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -706,7 +708,8 @@
      ],
      "parent": "Good answers for 'sure': the fan turns when switched on, water runs from the tap. For 'not sure': rain, how many crows come to the window, a game's winner."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sure or Not Sure? A spoon and a coin\": coin, steel spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -811,7 +814,8 @@
      },
      "parent": "With five of each, stars and blanks come out about the same number of times. That is a fair game."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Slips Game: what is likely to come out?\": sheet of paper cut into ten slips the same size, steel tumbler or a small bowl, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -892,7 +896,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Toss Ten Coins at Once\": ten coins of any value, steel tumbler or a dabba with a lid, bed or a folded towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1263,7 +1268,8 @@
      ],
      "parent": "Totals between 40 and 60 heads are normal for 100 tosses. The point to notice is that each day's count wobbles, but the total out of 100 is close to half."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One Hundred Tosses: a three-day count\": coin and a steel tumbler, notebook page, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1349,7 +1355,8 @@
       "why": "Each face has the same chance. Two faces each gives each child the same chance. In the other rules, one child gets more faces than the others."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Fair Chooser Challenge: choose fairly among three\": paper slips, steel tumbler, die or a six-sided pencil, coin, three paper strips, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

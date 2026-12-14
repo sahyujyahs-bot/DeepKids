@@ -848,7 +848,8 @@
      "think": "If the face on the floor does not matter, what does the grip depend on?",
      "context": "In this step, you draw the graph and say what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Press Harder: how does the load change the pull?\": sturdy box with a flat bottom and a lid, 3 identical packets of about 500 grams each, sturdy rubber band, marker pen, smooth, results table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1013,7 +1014,8 @@
      "think": "If one turn makes the hold about six times easier, how many times easier is three turns?",
      "context": "In this step, you look for the pattern in the numbers and say what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Wrap the Thread: how many turns hold the bottle?\": round pencil or marker pen with a smooth side, long piece of plain cotton thread or thin string, small plastic bottle of about 200 millilitres, very small plastic bag or paper cup, masking tape, table with an edge. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1114,7 +1116,8 @@
      },
      "context": "In this step, you add a weight and see where the fingers meet."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Walking Ruler: two fingers that take turns\": ruler about 30 centimetres long, small lump of clay. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1212,7 +1215,8 @@
      "context": "In this step, you measure the pull needed to roll the box on pencils."
     }
    ],
-   "safety": "Marbles are small parts and a choking risk for children under five, so keep them away from younger brothers and sisters, and count them back into a bowl. Roll things on the floor only, and keep fingers clear of the pencils when the box moves."
+   "safety": "Marbles are small parts and a choking risk for children under five, so keep them away from younger brothers and sisters, and count them back into a bowl. Roll things on the floor only, and keep fingers clear of the pencils when the box moves.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Rollers and Marbles: sliding against rolling\": taped-shut box with two packets inside, 4 round pencils or markers, shallow tray with a rim, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1320,7 +1324,8 @@
      },
      "context": "In this step, you warm the honey and see how heat changes the fall."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Slow Drop: friction inside liquids\": 3 tall, water, 1 steel nut or marble, phone stopwatch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1415,7 +1420,8 @@
      },
      "context": "In this step, you test the wrinkled hand and the smooth hand on wet marbles."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Wrinkled Fingers: do they grip wet things better?\": bowl of warm tap water, about 10 small, second bowl of water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [],
@@ -1526,7 +1532,8 @@
      "think": "Why would a friend with a very smooth steel rod need more turns?",
      "context": "In this step, you explain your best design."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Lower the Load: hold a heavy bottle with one finger\": bottle of 500 millilitres full of water, about 1 metre of cotton string or thicker twine, pencils, masking tape and a heavy book, cushion, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

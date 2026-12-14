@@ -480,7 +480,8 @@
       "why": "The letter F has no line of symmetry. Its two halves don't match, so the mirror makes a new shape."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Mirror Test: can half a thing and a mirror make the whole?\": small flat mirror, picture of a butterfly with her wings spread flat, big flat leaf, steel spoon and a flat steel plate, one chappal and a door key, sheet of paper with a big letter A and a big letter F written on it, printed photo of a face looking straight ahead. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -560,7 +561,8 @@
      },
      "parent": "Each half grows in its own place, so each half has its own small differences. Accept any sensible idea."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Leaf Look: run a finger down the middle\": 2 or 3 fresh leaves. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -647,7 +649,8 @@
     }
    ],
    "safety": "A grown-up watches, so that no grain goes into a mouth, nose or ear. Keep the grains away from any small child.",
-   "problem": "In a symmetric pattern, every grain on one side has a matching grain on the other side. It is the same kind of grain, and it is the same distance from the middle line. In this activity you build the second half of a butterfly this way."
+   "problem": "In a symmetric pattern, every grain on one side has a matching grain on the other side. It is the same kind of grain, and it is the same distance from the middle line. In this activity you build the second half of a butterfly this way.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Dal Butterfly: build the other half\": sheet of paper with a big butterfly outline drawn by a grown-up, handful each of 3 or 4 kinds of grain or dal, small hand mirror. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -737,7 +740,8 @@
      }
     }
    ],
-   "problem": "When you fold a paper and rub a drawing on one half, the drawing is copied onto the other half. The copy comes out flipped, like a mirror image. The fold is the middle line of the whole picture."
+   "problem": "When you fold a paper and rub a drawing on one half, the drawing is copied onto the other half. The copy comes out flipped, like a mirror image. The fold is the middle line of the whole picture.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Rub-and-Copy Art: fold, rub, and the other half appears\": sheet of plain paper, soft, steel spoon or a coin. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1178,7 +1182,8 @@
       "why": "The middle vein is the line where the leaf folds into two halves that nearly match. That line is its line of symmetry."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Leaf Rubbing Book: one leaf a day\": 3 sheets of paper, wax crayons, fresh leaf each day. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1269,7 +1274,8 @@
       "why": "A clip on each wing in the same place makes the two sides match again. Then the butterfly balances along her middle line."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Balancing Butterfly\": piece of thin card, scissors, pencil that does not roll, 2 paper clips, bit of tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

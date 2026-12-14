@@ -758,7 +758,8 @@
      },
      "context": "This is the last step of How Much of the Moon Is Lit. You graph the percent lit at seven places, compare it with your guesses and explain the shape of the line."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How Much of the Moon Is Lit? Measure a sock Moon at seven places\": pale ball 6, dark sock, rubber bands, string 1 metre long, ruler marked in centimetres and millimetres, steel tumbler, phone with a camera. If you have none. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -992,7 +993,8 @@
      "parent": "Expect about 45 to 55 cm for a peppercorn, which gives a number near 100. The true value is 108. That number is the Sun's distance divided by the Sun's width. If no direct sunlight reaches your home, skip this step and use the number 108.",
      "context": "This is the last step of The Shadow That Runs Out, for a sunny day. You measure where a peppercorn's dark shadow ends in sunlight."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Shadow That Runs Out: where does the dark shadow of a seed end?\": room with one bare round bulb, mustard seeds, small shirt button without a rim, thin sticks from a coconut broom, small lump of dough or a little sticky tape, white paper and a hardback book, ruler marked in millimetres. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1186,7 +1188,8 @@
      },
      "context": "This is the last step of A Black Card in the Dark. You show the viewers that the card was black all along, and explain what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Black Card in the Dark: can a black card look white?\": piece of matt black chart paper or black card, strip of white paper, piece of newspaper with small print and no pictures, torch or a phone torch, sheet of paper rolled into a tube about 3 cm wide and 20 cm long, thread and tape, dark room at night. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1299,7 +1302,8 @@
      },
      "context": "This is the last step of The Coin Eclipse. A coin near your eye hid a plate, and a coin a little further away left a ring. Now you use that for the Sun and the Moon."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Coin Eclipse: can a coin hide a steel plate?\": round steel plate or lid about 25 cm wide. A round wall clock also works, coin, ruler and a measuring tape, helper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1403,7 +1407,8 @@
      },
      "context": "This is the last step of Fit the Earth's Shadow. You compare your result, found from the curve of the Earth's shadow, with the real widths of the Earth and the Moon."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Fit the Earth's Shadow: how wide is the Earth, in Moons?\": photograph of a partial lunar eclipse, round things of different sizes: a bangle, ruler, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1569,7 +1574,8 @@
      },
      "context": "This is the last step of Eclipse Detective. You use the gap of 177 days between pairs of eclipses to predict the first eclipse of 2027."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Eclipse Detective: find the pattern in 12 real eclipses\": wall calendar or a phone calendar that shows 2024, paper and a pencil, two colour pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1685,7 +1691,8 @@
      },
      "context": "This is the last step of Aristarchus's Angle. You found that a change from 87 to 89 degrees triples the Sun's distance, and now you judge Aristarchus's result."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Aristarchus's Angle: how a small mistake moved the Sun\": protractor, string about 4 metres long, ruler and a measuring tape, chalk, sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1774,7 +1781,8 @@
      },
      "context": "This is the last step of Swap Places. You saw that the Earth's phases from the Moon are the opposite of the Moon's. Now you work out how our eclipses look from there."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Swap Places: the Earth seen from the Moon\": ball half covered by a dark sock, floor marks E, paper and colour pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -2309,7 +2317,8 @@
      "parent": "The points should rise slowly at first and then faster, like the line from the sock Moon. Around Purnima the Moon is too far from the sunset point to measure well with fists. That is why the diary stops about 11 days after Amavasya.",
      "context": "This is the last day of The Angle Diary. You plot five evenings of the real Moon on your graph from How Much of the Moon Is Lit. Then you judge how well they match."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Angle Diary: does the real Moon follow your graph?\": place with a view of the western sky: a terrace, notebook and a pencil, your graph from How Much of the Moon Is Lit, wall calendar that marks Amavasya. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2399,7 +2408,8 @@
      },
      "context": "This is the last step of An Eclipse Machine. You compare your sum with the disc that really worked, and learn how spacecraft make their own eclipses."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"An Eclipse Machine: the smallest disc that hides the lamp\": thin card, thin sticks from a coconut broom and sticky tape, white paper with a circle 1 cm wide drawn on it, your numbers from The Shadow That Runs Out. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2506,7 +2516,8 @@
      },
      "context": "This is the lunar eclipse step of A True-Scale Eclipse on a Stick. Earlier the peppercorn Moon's shadow made only a tiny smudge on the Earth ball. Now the Earth ball shadows the Moon."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A True-Scale Eclipse on a Stick (needs a sunny window, balcony or terrace)\": straight stick or a strip of stiff card at least 70 cm long, stiff dough or clay, two toothpicks or pins, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

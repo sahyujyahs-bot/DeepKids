@@ -1557,7 +1557,8 @@
      "think": "What do you think would happen on a sticky, humid monsoon day, when the wet cloth dries slowly?",
      "context": "This is the last step of the sweaty tumbler test. You explain what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sweaty Tumbler Test\": two steel tumblers that are the same, two cotton hankies or cloths that are the same, warm water, thermometer, table fan or ceiling fan, two rubber bands or pieces of string, two plates. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1708,7 +1709,8 @@
      "how": "e2",
      "context": "This is the last step of the My Steady Inside experiment. You explain what your numbers show."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Steady Inside: does running change my temperature?\": digital fever thermometer, clock or timer, pencil and the results table, glass of water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1831,7 +1833,8 @@
      "how": "e3",
      "context": "This is the last step of the matka test. You explain why the matka keeps water cool."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Matka Test: can a pot sweat?\": clay matka, steel pot or a big steel bottle, tap water, thermometer, two plates. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1936,7 +1939,8 @@
      "parent": "Expect answers such as my body, or my brain. A small part of the brain called the hypothalamus noticed the heat, and it told the skin to sweat and the blood vessels to open.",
      "context": "This is the last step of Jump and Notice. You see your body going back to normal."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Jump and Notice: what does my body do?\": clear space, mirror, glass of water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2032,7 +2036,8 @@
      "parent": "Expect this answer. When you run, the blood vessels near your skin open wide, so warm blood comes close to the surface and heat escapes. In the cold they squeeze narrow to keep heat in, so your fingers get less blood and turn pale and cold.",
      "context": "This is the last step of Cold Hands, Warm Hands. You watch the blood come back."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Cold Hands, Warm Hands\": steel bowl of cold tap water with 4 or 5 ice cubes, bowl of comfortably warm water, towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2104,7 +2109,8 @@
      },
      "context": "This is the last step of the Thermostat Hunt. You draw a feedback loop for a machine and for your body."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Thermostat Hunt\": sticky notes, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2181,7 +2187,8 @@
      },
      "context": "This is the main part of the Body Council play. The Brain Mayor decides which team to send."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Body Council\": paper and pens, soft toys, glass of water and a towel as props. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2268,7 +2275,8 @@
      "parent": "Expect this answer. Our body hair is thin, so standing hairs cannot trap a warm layer of air the way a cat's thick fur does.",
      "context": "This is the last step of Goosebump Watch. You find out what goosebumps are for."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Goosebump Watch\": magnifying glass, damp cloth, fan. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2368,7 +2376,8 @@
      "how": "p1",
      "context": "This is the last day of My Water Diary. You add up your cups and explain the pattern."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Water Diary\": paper, steel tumbler, pee colour chart, coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2459,7 +2468,8 @@
      },
      "context": "This is the last step of the shoebox room challenge. You measure which box stayed coolest."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Cool the Shoebox Room, No Electricity\": two shoeboxes with their lids on, thermometer. If you have only one, cotton cloth. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2541,7 +2551,8 @@
      },
      "context": "This is the last step of the suit design challenge. You explain how your suit keeps the explorer just right."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Design a Suit for Another World\": paper and coloured pencils, doll or action figure, scraps of cloth. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

@@ -1103,7 +1103,8 @@
      ],
      "parent": "This test shows how two different clocks that agree give a result you can trust, and how a disagreement reveals that a record was spoiled. It cannot show the age of any real rock. The card clocks are an idea, and a real radioactive clock needs real measurements of uranium and lead."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Two Clocks Test: can a fast clock and a slow clock tell the same hidden time?\": thin card, shoebox with a lid, cups, sketch pen, paper and a pencil, second person as helper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1182,7 +1183,8 @@
      ],
      "parent": "The universe's grid shows what is common everywhere. The Earth's grid shows what stuck together in one small place. The lesson's ladder of cards says where each came from."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two portraits: what the universe is made of and what the Earth is made of\": two sheets of squared paper with a 10 by 10 grid, colour pencils in about six colours, pencil and a ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1292,7 +1294,8 @@
      ],
      "parent": "Salt also leaves the sea, which is why the sea's level of salt stays steady. Salt also goes out."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A leaky cup: steady while the water changes\": clear plastic cup, pin or needle, teaspoon, jug of water, marker pen, sink or a tray, timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1408,7 +1411,8 @@
      ],
      "parent": "The question has no single answer. A thing can have a new shape and old atoms. Many families keep the strip on a wall."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The spoon's biography: a 1.4-metre strip of time\": sheets of plain paper, ruler or measuring tape, pencil and colours, steel spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1818,7 +1822,8 @@
     "Fold a long strip of paper into a spiral to show the radius from the centre to the surface.",
     "Draw the model on a plate and make the crust from a thin line of tape."
    ],
-   "your_turn": "Choose another scale for your model, such as a 1 metre Earth. What would the crust be then? How would you show the layers so that a younger child sees what is thin and what is thick?"
+   "your_turn": "Choose another scale for your model, such as a 1 metre Earth. What would the crust be then? How would you show the layers so that a younger child sees what is thin and what is thick?",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Earth to scale: a cut-away whose crust is as thin as a pencil line\": large sheet of plain paper, pencil, colour pencils, calculator or paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

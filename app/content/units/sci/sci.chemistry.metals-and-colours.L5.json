@@ -1046,7 +1046,8 @@
      "mins": 45,
      "what": "Strain the tea and run the four cups, then write with your ink."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Ink That Makes Itself: iron in four cups\": four spoons of strong black tea dust or four tea bags, four iron nails, jar with a loose lid, four small clear glass cups, dropper or a clean spoon, lemon juice, spoon of alum. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1197,7 +1198,8 @@
       "why": "This is the same result as the ink study, with a different metal."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Green That Grows on Copper: three dishes, three days\": three pieces of copper of a similar size, three shallow dishes or jar lids, white vinegar, table salt, kitchen paper or tissue, lemon or tamarind, squared paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1269,7 +1271,8 @@
      "say": "A good test is to ask whether the colour survives being washed or dried. Many plant colours do not.",
      "kid": "Write down the rule you were using, in your own words."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Which Metal Is in the Middle? A sorting round\": twelve of the sixteen cards from the card game, four sheets of paper labelled iron, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1343,7 +1346,8 @@
      "say": "Six neighbours around one metal atom. That is the arrangement around the chromium in a ruby and the copper in blue copper sulphate solution.",
      "kid": "Make Werner's six neighbour shape and count the neighbours."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two Rings, Two Metals: build the ring on paper\": card or thick paper, glue stick, two small counters, black pen and a ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1401,7 +1405,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Colour Hunt: five colours and what is behind them\": notebook and pencil, torch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1646,7 +1651,8 @@
      "say": "A lump of metal holds billions of atoms that agree. That agreement is what survives the heat.",
      "kid": "Explain in one line why ordinary magnets still win."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Magnet the Size of One Molecule\": paper and coloured pencils, notebook, cardboard box, sticky labels. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1813,7 +1819,8 @@
      ]
     }
    ],
-   "safety": "Iron water and alum are not for eating or for skin. Nothing is heated. Handle the cloth with pegs, work near a sink, and wash hands afterwards."
+   "safety": "Iron water and alum are not for eating or for skin. Nothing is heated. Handle the cloth with pegs, work near a sink, and wash hands afterwards.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Five Day Dye Book\": four iron nails, lump of alum, strong tea dust, six squares of old white cotton, three bowls and a jug, coloured card and a stapler, clothes pegs and a line or a hanger. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

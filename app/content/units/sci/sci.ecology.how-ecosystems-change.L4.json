@@ -1162,7 +1162,8 @@
      "parent": "Board C, with the starfish eating 1 mussel, often ends with mussels over the whole board. About three plays in four end with only mussels left, and the rest keep 2 to 5 kinds. This varies with the dice, so say 'often' to your child. The real starfish ate other animals too, and real rocks differ.",
      "think": "A starfish who ate only 1 mussel a round let the mussels win much more often. What does that say about how much work a keystone has to do?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Rock Pool Test: does one hunter make a rock pool poorer?\": 2 sheets of paper, ruler, dice, coin. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1306,7 +1307,8 @@
      "parent": "If nothing sprouted by day 14, that is a real result. That soil may hold few seeds or not enough light. Try again with soil from under a tree or beside a path where weeds grow. Wash your hands. Put the soil outside or in a pot, and wash the trays.",
      "think": "If a field were ploughed and then left alone, what would its seed bank do for the field?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Soil that was never sown: how many seeds are waiting in the ground?\": 2 shallow trays, 2 cups of soil from an old flowerpot, 2 cups of washed sand, spray bottle or a spoon, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1378,7 +1380,8 @@
      "adult": false,
      "think": "Is the crack finished now, or is it still changing? How could you tell?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Read a crack: who arrived first?\": paper and a pencil, magnifying glass or a phone camera, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1488,7 +1491,8 @@
      "think": "Why do you think so many large forest trees put their seeds inside sweet fruit?"
     }
    ],
-   "safety": "If anyone in the family has a peanut allergy, use a dry leaf instead of the groundnut shell."
+   "safety": "If anyone in the family has a peanut allergy, use a dry leaf instead of the groundnut shell.",
+   "art": "A tidy flat-lay on a plain table of everything for \"How do seeds travel? Wind, water and fur\": cotton wool, paper spinner cut from a strip of paper 10 centimetres by 3 centimetres, rajma seed and a groundnut shell, few sesame seeds and a damp cloth, wool sock or soft toy, bowl of water and a measuring tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1554,7 +1558,8 @@
      "parent": "The fig wasp has only one line here but the fig tree cannot make seeds without her. A count of lines cannot show that. Say so.",
      "think": "Is a being with only one line, like the fig wasp, less important to the fig tree?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A web of who needs whom: pull one away\": large sheet of paper and a pencil, 8 small coins. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1621,7 +1626,8 @@
      "parent": "There is no right vote. Both planting and letting a forest grow back are tried in India, and ecologists disagree about which is better in different places.",
      "think": "What would you want to measure after ten years to know if the choice worked?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The hillside meeting: plant, or wait?\": 4 role cards written on slips of paper, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1739,7 +1745,8 @@
      "parent": "Succession is slow. Three weeks show only the first small steps. Say so, and say what a long watch would add.",
      "think": "Is your patch 'finished' now? What would 'finished' mean?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Our changing patch: the same spot, once a week\": bare patch of ground, notebook, phone camera, 4 small stones or sticks. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1845,7 +1852,8 @@
     "Zigzag the ridges so that water has to take a long route down.",
     "Dig tiny pits to catch the water so that it soaks in instead of running off."
    ],
-   "your_turn": "Design your own way to keep the soil on the hill. What changed that made the water clearer? Which would last longer on a real hill, and why?"
+   "your_turn": "Design your own way to keep the soil on the hill. What changed that made the water clearer? Which would last longer on a real hill, and why?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Heal a bare slope: keep the soil on the hill\": baking tray or a plastic tub as the slope, about 3 cups of garden or pot soil, 2 or 3 books, measuring cup or a jug, clear plastic cups or tumblers, dry leaves, ruler and a sheet of white paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

@@ -1245,7 +1245,8 @@
      "think": "A medicine must hurt the germ and not you. Why can't we drink strong salt water or vinegar to cure an infection?",
      "context": "In this step you clean up and think about what a safe germ-killer must do."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Yeast Test: which kitchen things really slow down a living microbe?\": 5 clear glasses of the same size, 1 sachet of dry baking yeast, 5 level teaspoons of sugar, small steel katori or cup, jug of warm water, 2 level teaspoons of salt, teaspoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1462,7 +1463,8 @@
      "think": "In the game, who made the tough germs: the medicine, or chance? Where were the dal grains before the medicine began?",
      "context": "In this step you connect the game to real bacteria."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Rice and Dal: what is left after the medicine?\": about 300 grains of white rice, 30 whole green moong grains, 2 large plates, small bowl, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1561,7 +1563,8 @@
      ],
      "context": "In this step you count the piles and compare them with your guess."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Medicine Box Detective\": medicine box or shelf at home. If there is no box, table, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1711,7 +1714,8 @@
      ],
      "context": "In this step you draw the bars and say what the times show."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Memory Cards: how a vaccine saves time\": 33 small squares of paper, pen, phone or clock with a stopwatch, helper, table or a clear patch of floor. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1799,7 +1803,8 @@
      ],
      "context": "In this step you count the illnesses and ask why they are rarely seen."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Vaccine Card Detective\": your child's vaccination card or health record, grown-up, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1910,7 +1915,8 @@
      "context": "In this step you find out why ORS has both salt and sugar.",
      "parent": "The home ORS should taste only a little salty, less than tears. If it tastes as salty as the sea, the salt was too much: throw it away and make it again with a level half teaspoon. With a packet, follow the amount of water printed on the packet and not this recipe. One child with a parent: the parent hides the labels. Two to four children: one makes the mixture, one pours, one hides the labels, and all taste and guess."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"ORS: make it, taste it, and see why it works\": 1 litre of clean drinking water that has been boiled and cooled, 6 level teaspoons of sugar, half a level teaspoon of salt, clean jug, packet of ORS from a chemist, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2033,7 +2039,8 @@
      "think": "Scientists are still studying how much a fever helps. What would you test to find out?",
      "context": "In this step you draw the line and think about what a fever is for."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Day of Temperatures: what is a fever?\": digital thermometer. Borrow one from a neighbour or a health worker, notebook and a pencil, two family members who are well and agree, clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -2107,7 +2114,8 @@
      "think": "Was it one thing that changed, or many things together?",
      "context": "In this step you compare illnesses then and now."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ask an Elder: illnesses that went away\": grandparent, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2189,7 +2197,8 @@
      "wait": "Day 2: meet the health worker or doctor.",
      "context": "This is the second day of the project. You ask a real health worker and finish the sheet."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ask the Health Worker: a one-page health sheet for our home\": sheet of chart paper or plain A4 paper, sketch pens or crayons, notebook, family's vaccination cards. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2303,7 +2312,8 @@
      ],
      "context": "In this step you talk about your design."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Vaccine Carrier: keep an ice cube cold for two hours\": ice tray with cubes of the same size, small steel katori or plastic cup, three or more boxes or containers, newspaper, measuring spoon or a small cup, clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2394,7 +2404,8 @@
      "say": "What did the elder find hard to read? What would you change? What other things at home could use a chart like this?",
      "kid": "What was hard to read? What would you change?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Medicine Reminder Chart\": sheet of chart paper, bold pens in three or four colours, tape, real medicine label or a made-up one, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

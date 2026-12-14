@@ -1118,7 +1118,8 @@
      "parent": "Any honest question will do. A bigger ball sends back more light, and a brighter torch lights each thing more strongly.",
      "think": "Is there any light in the room right now that you cannot see?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Ball in the Beam Test: when can you see light?\": torch or a phone torch, pile of books, white ball, black sock, kitchen foil, grey stone or a grey lump of clay, sheet of white paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1206,7 +1207,8 @@
      "parent": "The Moon and Venus go in 'sends light back'. A streetlamp makes light. The mirror and the spoon send light back well. A fairly new idea for the child is that a thing that looks bright is not always a thing that makes light.",
      "think": "Is there anything that does both, makes its own light and sends light back?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Maker or borrower? Sort the things around you by how they shine\": torch, small mirror, phone or a lamp that is already on, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1292,7 +1294,8 @@
      "parent": "Mars about 12 minutes, Jupiter about 40 minutes, Neptune about 4 hours. A message needs about 4 hours to arrive, and the reply needs 4 more to return. So the round trip to Neptune is about 8 hours. The real numbers change as the planets move.",
      "think": "If the sunlight is weak at Neptune, how could a spacecraft there get its power?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A planet string: how strong is the sunlight, and when does it arrive?\": ball of string or a strip of paper about 4 metres long, ruler, small bits of paper or sticky notes, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1370,7 +1373,8 @@
      "parent": "A hood over the top and a lamp that points down are enough. Warmer, dimmer lamps are kinder to insects. A real lamp must still light the road well for people.",
      "think": "Who does the night belong to?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Which lamps does the night need? A look from your window\": paper and a pencil, window or terrace that looks out at night. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1480,7 +1484,8 @@
      "parent": "Light travels in straight lines, so the stick blocks a path and the shadow points away from the Sun. A low Sun makes a long shadow, and a high Sun makes a short one. The Earth's spin carries the stick through the day side.",
      "think": "If you did this on the Moon, what would the shadow do over two weeks?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A shadow stick for four days: how the Sun's light moves\": pencil or a straight stick about 15 centimetres long, lump of clay or dough, sheet of paper taped, ruler, torch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1598,7 +1603,8 @@
     "A tube with card rings inside it, so that light going sideways is blocked.",
     "A shade with the top covered and a small gap at the bottom, so that all the light points at the table."
    ],
-   "your_turn": "Design your own lamp shade from things at home. What did you change to make less light go upwards? How would you test a shade for a lamp that hangs in a street?"
+   "your_turn": "Design your own lamp shade from things at home. What did you change to make less light go upwards? How would you test a shade for a lamp that hangs in a street?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A lamp that lights the table and not the sky\": torch, cardboard tube or a rolled sheet of card, kitchen foil, paper cup, masking tape, white paper, scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

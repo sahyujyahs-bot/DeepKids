@@ -1021,7 +1021,8 @@
      "parent": "A phone video, stepped frame by frame, can check more closely. Air is the reason a feather would behave differently.",
      "think": "If sideways speed does not change the time of the fall, what does it change? What would you use to check more exactly?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two Coins, One Thud: does a coin thrown sideways fall faster or slower?\": two coins of the same kind, ruler about 30 centimetres long, table with a straight edge, hard floor such as tiles, tape measure or a second ruler, small paper slips. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1134,7 +1135,8 @@
      "parent": "The pull of gravity on the bag did not change. What changed is that nothing now holds it up, so the band did not stretch. A real scale in free fall reads zero for the same reason.",
      "think": "The bag's weight is the same all the time. So what changed in the fall?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Falling Scale: does a hanging weight still stretch a rubber band while everything falls?\": rubber band or a loop of thin elastic, small cloth bag or a sock with 8 coins, ruler, pillow or a folded blanket, phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1222,7 +1224,8 @@
      "adult": false,
      "think": "If 'down' changes from place to place, what stays the same for everyone?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Down Is the Centre: pins in an orange\": orange or a round potato, 8 toothpicks or short matchsticks, marker pen, small paper flags. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1306,7 +1309,8 @@
      "adult": false,
      "think": "Newton's numbers were rough at first, because the size of the Earth was not well known. What would you do if your first test only roughly fitted?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Newton's Moon Sum: how thick is the Moon's fall?\": calculator or paper and pencil, 10 one-rupee coins, ruler marked in millimetres. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1401,7 +1405,8 @@
      ],
      "think": "Where on your ellipse would a thing in orbit move fastest, near a pin or far from it?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Draw an Ellipse: two pins and a loop of thread\": piece of thick cardboard, 2 drawing pins, loop of thread about 20 centimetres around, pencil and a sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1552,7 +1557,8 @@
      "parent": "In orbit, roots follow moisture and light. Plants sense gravity with small heavy grains of starch in the root tip cells. How the cell turns this into growth is still being studied.",
      "think": "If a seed grew in the space station where nothing settles, what would the roots follow? What would you test?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Which way is down? Sprouting roots decide\": 2 tablespoons of moong or chana, 2 clear plastic cups, paper towel or tissue, plate or lid, marker pen, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1650,7 +1656,8 @@
     "Tape a strip of paper along the floor and mark it in 10 centimetre steps, so you can see each landing at once.",
     "Make two launchers at different heights and compare how the landing distance changes."
    ],
-   "your_turn": "Invent a way to make the flick more steady, or a way to hit a target that is farther away. There is more than one good answer."
+   "your_turn": "Invent a way to make the flick more steady, or a way to hit a target that is farther away. There is more than one good answer.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Hit the Bowl: land a coin in a target with the ruler launcher\": ruler, coin, table with a straight edge, ring of tape or a steel bowl, tape measure. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

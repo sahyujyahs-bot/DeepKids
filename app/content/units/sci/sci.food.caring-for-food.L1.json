@@ -965,7 +965,8 @@
       "why": "A small helping first is a test and a big heap first is a guess. Your slow tummy gets time to answer before you take more."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Two Helpings Test: does a small first helping leave less on the plate?\": four meals of the same kind of food, your usual plate and spoon, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1052,7 +1053,8 @@
       "why": "Rice needs a farmer, rain, sun, a mill, a driver, a shopkeeper and a cook. If any one is missing, there is no meal."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Follow a Spoon of Food Back to the Field\": sheet of paper, crayons or a pencil, one food from today's meal. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1145,7 +1147,8 @@
      ],
      "parent": "Any tune is fine. Use a tune your family knows, or just clap the beat. Praise the try, not the perfect rhyme."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Riddles, Rhymes and a Clapping Song about Food\": paper and a pencil, your own hands. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1216,7 +1219,8 @@
      "kid": "Hang up your card. Say your thank-you aloud once.",
      "think": "If you cannot meet a helper, how else can you thank them?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Thank-You Card for a Helper You Will Never Meet\": sheet of paper, crayons or a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1353,7 +1357,8 @@
       "why": "Peels are food for worms and tiny living beings. They turn the peel into food for the soil, which feeds new plants."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Peel Watch: what happens to a peel in seven days?\": two small pieces of clean peel, small plate or lid, small tub or katori with a handful of soil from a plant pot, spoon of water, paper and a pencil, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1431,7 +1436,8 @@
      "kid": "Which plan left less? Which plan was kinder?",
      "think": "Is there a plan that works for every home, big or small?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Second-Helping Plan: feed ten children and waste almost nothing\": paper circles or torn paper as pretend rice, ten small paper plates or drawn circles, katori, paper cards and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "quiz": [

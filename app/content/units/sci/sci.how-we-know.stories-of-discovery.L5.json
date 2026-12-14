@@ -977,7 +977,8 @@
      "parent": "Expected pattern, not a promise. Guessers who offer only sets such as 10, 12, 14 usually hear yes every time. They announce a rule that is too narrow, such as 'going up by two'. Guessers who try sets they expect to fail, such as 6, 4, 2 or 1, 2, 50, usually reach the rule with fewer wrong announcements. Results vary from person to person. Real science has no keeper who answers plainly, and real tests can take months.",
      "think": "What would be your 'set expected to fail' for an idea you believe?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Hidden Rule Game: do we find a rule faster with cases we expect to fit, or to fail?\": paper, pencil, two or more people, card or slip of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1295,7 +1296,8 @@
      "parent": "There is no single best answer. Some mismatches were noise, some were a missing helper, and one needed a new idea. Accept answers with a reason.",
      "think": "How long should you keep patching an idea before you look for another?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Patch or Replace? Four stories of a mismatch\": five paper slips, four labels: blame the measurement, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1375,7 +1377,8 @@
      "adult": false,
      "think": "Is there one true account of how science changes?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Four Lenses: one story, four views of how ideas change\": sheet of paper, pencil, four coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1467,7 +1470,8 @@
      "parent": "Real eclipse photographs were few and messy, and later tests settled the matter. This is the reason a result is trusted when different people with different instruments keep getting it.",
      "think": "What makes a result trusted, one team or many?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Three Photos, One Prediction: report a messy result honestly\": sheet of paper, ruler, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1547,7 +1551,8 @@
      "adult": false,
      "think": "What might change in a class or at home if everyone did this?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"State Their Case First: the purvapaksha of a rival view\": sheet of paper, pencil, second person. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1700,7 +1705,8 @@
      "parent": "This is a small version of how a rule is patched. Notice that each patch was made for a case that broke the rule, and each patch was tested on a new case.",
      "think": "Is a patched rule a better rule or only a longer one?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Break the Rule: five days testing 'heavy things sink'\": large basin or bucket of water on a tray, steel spoon, orange, egg in a plastic tumbler, aluminium foil and modelling clay, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1803,7 +1809,8 @@
     "Lay two pencils on the table and measure the gap between them and the book's edge each time.",
     "Use a shadow of a torch on the table edge to show a small shift."
    ],
-   "your_turn": "Design a way to notice a change of one millimetre over three days. What would you need to keep the same?"
+   "your_turn": "Design a way to notice a change of one millimetre over three days. What would you need to keep the same?",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Silent Shift: spot a tiny change that you did not see happen\": hardback book and a table, sheet of white paper or card, sharp pencil and a ruler with millimetres, masking tape, small magnifier. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

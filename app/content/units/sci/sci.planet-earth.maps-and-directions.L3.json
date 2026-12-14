@@ -875,7 +875,8 @@
      "art": "A grandmother placing a paper chit on a tile while holding a map, and a coin two tiles away.",
      "caption": "3. The finder uses the map. Count the tiles off."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Memory Map or Tile Map: which one finds the hidden coin?\": room with square floor tiles, two sheets of squared paper, pencil and an eraser, one-rupee coin, small paper chit, family member. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1011,7 +1012,8 @@
      "art": "A boy standing on the cushion facing the N wall, holding chit A, with a dotted arrow leading away from the coin.",
      "caption": "2. Face a new wall. Follow each chit."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Left-Right or East-West: which directions still work when you face another way?\": four wall labels N, room with floor tiles, cushion or a mat, one-rupee coin, two paper chits and a pencil, four small chits marked 'face N'. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1126,7 +1128,8 @@
      "art": "A small paper rectangle placed on a bigger one at the same corner, with a ruler lying from that corner across both far corners.",
      "caption": "2. Put the maps one on the other. Lay a ruler corner to corner."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Child Steps, Grown-up Steps: do two maps of one room come out the same shape?\": room with a clear path along two walls, two sheets of squared paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1205,7 +1208,8 @@
      "art": "The same girl standing and looking straight down at the table, drawing circles and rectangles.",
      "caption": "2. Look straight down and draw them again."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The View From Above: what do things look like to a bird?\": steel tumbler, low table or a stool, notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1284,7 +1288,8 @@
      "art": "A child with the right arm pointing at the sunny window, facing a wall with an N label.",
      "caption": "2. Right arm to the east. You face north. Label the walls."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Find the Four Directions in Your Flat\": four paper labels: N, cello tape, phone with a compass app. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1362,7 +1367,8 @@
      "art": "A hand-drawn map of a flat with rooms as boxes, small symbols, a key box and an N arrow.",
      "caption": "2. Draw the rooms, the symbols, a key and a north arrow."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Map of Our Home, with a Key\": large sheet of paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1425,7 +1431,8 @@
      "art": "A map of India with a dot for Chennai and arrows to Delhi in the north and Kanyakumari in the south.",
      "caption": "2. Find places in each direction from your city."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Directions in Our Languages\": notebook and pencil, phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1495,7 +1502,8 @@
      "art": "A child's map of a street: two lines for the road, boxes for buildings, circles for trees, an N arrow and a key.",
      "caption": "2. Draw what stays. Add a north arrow and a key."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Street from the Balcony\": notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1558,7 +1566,8 @@
      "art": "The boy turning the map so its N arrow points at the N wall label, both pointing the same way.",
      "caption": "2. Turn the map until its arrow points north."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Turn the Map: make the map match the room\": map of your home from the Map of Our Home activity, wall labels from the Find the Four Directions activity. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1657,7 +1666,8 @@
      "art": "An aunt following the map past a tree towards a lift, the girl walking behind her.",
      "caption": "3. Test it on someone who has not walked the route."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Map for a Visitor: from the gate to our front door\": large sheet of paper or squared paper, notebook and pencil, colour pencils, your wall labels or a compass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1728,7 +1738,8 @@
      "art": "A grandfather holding the wordless map and pointing towards the balcony while a girl watches.",
      "caption": "2. Test it on someone."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Map with No Words\": paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1801,7 +1812,8 @@
      "art": "A squared-paper grid with a dotted route around two blocks and the instructions written beside it.",
      "caption": "2. Plan the route along the tiles."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Steer the Toy Car: directions on a tile grid\": small toy car, two cushions or chairs as obstacles, coin, N, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

@@ -899,7 +899,8 @@
      ],
      "think": "A dog cannot tell us that panting works. How could you find out whether dogs cool down better when they pant?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Wet Cloth Test: what does a wet tongue do for a dog?\": two steel tumblers of the same size, two squares of old cotton cloth or two cotton handkerchiefs, two rubber bands or two pieces of string, jug of warm tap water that feels comfortable, table fan or a ceiling fan, clock or timer, kitchen thermometer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1029,7 +1030,8 @@
      ],
      "think": "Where did the water go?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Vanishing Water: how quickly does a bird's dish dry out?\": two clear plastic tubs of the same size with straight sides, ruler marked in millimetres, marker pen or a strip of tape, water from the tap. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1311,7 +1313,8 @@
      "adult": false,
      "think": "Which need is easy to forget when we are busy?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My animal and the five needs: draw it, label it\": sheet of paper, crayons or pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1385,7 +1388,8 @@
      "adult": false,
      "think": "Why is a wagging tail not always a happy dog?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Read the body: act out a friendly dog and a 'keep away' dog\": cushion or a soft toy, paper and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1449,7 +1453,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Right food, wrong food: sort 12 food cards for five animals\": 12 small paper slips and a pencil, 5 sheets or bowls. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1519,7 +1524,8 @@
      "adult": false,
      "think": "Why should you tell a grown-up even if the bite is small?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How long is 15 minutes? Practise what to do after a bite\": clock or timer, paper and pencil, piece of soap. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1589,7 +1595,8 @@
      "adult": false,
      "think": "What would you want to know about the street before you decide?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Feed street dogs and pigeons or not? Argue both sides\": paper and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1672,7 +1679,8 @@
      "adult": false,
      "parent": "If no bird comes today, that is normal. Birds find a new dish in a few days. Keep the dish full and try again at a quiet time of day, early morning or late afternoon."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A water dish for visiting birds: set it up and keep it clean\": shallow clay dish, flat stone or a clean brick piece, water, paper and pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a7",
@@ -1748,7 +1756,8 @@
      "adult": false,
      "think": "How is an animal telling us they are ill without speaking?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A fridge card: four signs that an animal needs a vet\": card or half a sheet of paper, pen or crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1886,7 +1895,8 @@
      ],
      "think": "What would you change about the dish to help more birds?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The dish and its visitors: a week of watching\": water dish from the water-dish activity, flat stone, notebook and a pencil, ruler, marker pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "p2",
@@ -2019,7 +2029,8 @@
      "parent": "A 'not yet' or 'no' is as good an answer as a 'yes'. Wanting an animal and being able to look after one every day for years are different things.",
      "think": "Is there another way to be kind to animals if keeping one is too much?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A care chart for an animal I could look after\": two sheets of paper, ruler and a pencil, clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2108,7 +2119,8 @@
     "Tie a bowl with a handle to a fence post, so that animals cannot knock it over.",
     "Fill a heavy clay matka with water and cut a drinking dip in the rim, as some villages do for birds."
    ],
-   "your_turn": "Design your own tip-proof bowl from things at home. Test it with three pushes and tell the family why it works."
+   "your_turn": "Design your own tip-proof bowl from things at home. Test it with three pushes and tell the family why it works.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A tip-proof water bowl for a street animal\": wide, flower-pot saucer or a plate, brick or a few flat stones, old cloth or rubber band, jug of water, tray. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "ch2",
@@ -2200,7 +2212,8 @@
     "Make a two-room bed, with an outer entrance room and an inner sleeping room.",
     "Raise the box on bricks so that rain on the ground cannot soak in."
    ],
-   "your_turn": "Design your own cat bed from the things at home. Test it with the fan and the spray bottle, and say what you would change next."
+   "your_turn": "Design your own cat bed from the things at home. Test it with the fan and the spray bottle, and say what you would change next.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A weatherproof bed for a street cat\": cardboard box, old cloth, strip of tape, plastic sheet or a cloth, spray bottle with water, fan, strip of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "buy": [

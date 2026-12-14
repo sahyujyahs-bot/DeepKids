@@ -1169,7 +1169,8 @@
      ],
      "parent": "What the test cannot tell us: the lamps are equally bright. But we cannot see what the lamp takes from the loop, because the current is the same before and after it. Scientists explain this with different models, such as water in pipes or a rope loop. They still argue about which teaches best. Ask what else the child would test."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Order Test: does the place of a lamp or a switch in a loop change what happens?\": 2 AA cells, 2 small torch lamps of the same kind, 2 lamp holders, kitchen foil cut into 6 strips about 15 centimetres long and folded, 2-cell holder, 2 metal paper clips and a piece of card about 20 by 30 centimetres, sticky tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1314,7 +1315,8 @@
      ],
      "parent": "What the test cannot tell us: it cannot say how many volts are across each lamp, or what the current is, because we have no meter. We used brightness as a clue. Ask the child how a meter might help."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Adding lamps: do the other lamps change when one more joins the loop?\": 2 AA cells and a 2-cell holder, 3 small torch lamps of the same kind, 3 lamp holders, kitchen foil strips about 15 centimetres long and folded, paper-clip switch from the first investigation, sticky tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1406,7 +1408,8 @@
      ],
      "parent": "If you have no metro map, look at a bus route board or draw your own route to school as boxes and lines."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Draw the way from your door to your bed: a map keeps only the joins\": paper and a pencil, ruler, few coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1475,7 +1478,8 @@
      ],
      "think": "If you could add one part to loop 3 to fix it, what would you add?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Finger-trace six loops on paper and find which ones will light\": paper and a pencil, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1581,7 +1585,8 @@
      "think": "If every model gets something wrong, why do scientists keep using them?"
     }
    ],
-   "safety": "Grip the rope lightly. A rope sliding fast through a tight hand can burn the skin. Let go at once if the rope feels hot or stings."
+   "safety": "Grip the rope lightly. A rope sliding fast through a tight hand can burn the skin. Let go at once if the rope feels hot or stings.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The rope loop: act out a circuit with your hands\": loop of soft rope or thick cotton string, 3 or 4 people. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1707,7 +1712,8 @@
      ],
      "think": "Which thing in your book would be hardest to draw as a diagram, and why?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A circuit diagram book of three battery things at home\": three things at home that use AA cells, paper folded into a small book and a pencil, ruler, coin or flat screwdriver. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1823,7 +1829,8 @@
     "Make a lid switch with foil on the lid and on the box, and a drawer switch in the same loop. The lamp lights only when the lid and the drawer are both closed.",
     "Use two clothes pegs, each holding two foil strips apart until pressed. Two people must press at the same time."
    ],
-   "your_turn": "Design your own two-key lamp from things at home. Draw its diagram first, then build it. What did you change from the usual way, and why does your way still need both keys?"
+   "your_turn": "Design your own two-key lamp from things at home. Draw its diagram first, then build it. What did you change from the usual way, and why does your way still need both keys?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A two-key lamp: a lamp that lights only when two switches are closed together\": 2 AA cells in a holder, 1 small torch lamp in a holder, foil strips about 15 centimetres long, paper clips and clothes pegs, card. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "buy": [

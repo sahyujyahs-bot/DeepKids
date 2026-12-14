@@ -1135,7 +1135,8 @@
      "parent": "This test does not show why the push doubles. That comes from the particles hitting the walls twice as often when the room is halved. It also cannot tell us what happens for gases other than air, or at other temperatures, unless we try them.",
      "think": "What would you change to see if the same rule works in a hot room or a cold one?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Squeeze and Scale: how hard does a sealed syringe push back?\": plain 10-millilitre syringe with no needle, soft clay, kitchen scale that shows grams, ruler in centimetres, tray or a large plate, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1283,7 +1284,8 @@
      "adult": false,
      "think": "If you carried the bottle to a cool room, would the drop move, and which way?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Slide in the Straw: how far does a drop move as air warms?\": small clear plastic bottle of about 200 millilitres, clear drinking straw, soft clay or plasticine, cup of water with a few drops of food colouring or ink, ruler in centimetres, clock or phone with a timer, towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1370,7 +1372,8 @@
      "adult": false,
      "think": "How many air particles do you think are hitting your hand right now?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Rain on a Scale: how tiny hits add up to one steady push\": kitchen scale that shows grams, cup of dry rice, spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1470,7 +1473,8 @@
      "adult": false,
      "think": "What else in your life depends on how many, and not just what share?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Dalton's Hundred: whose share of the push is whose?\": cup of rice, small handful of moong dal, few chana dal, 4 small steel bowls or katoris, paper and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1561,7 +1565,8 @@
      "adult": false,
      "think": "If the air outside stopped pushing, what would a drinking straw do?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Nothing Pulls: the syringe and the straw\": 10-millilitre syringe with no needle, tall clear plastic cup of water, drinking straw, tray. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1651,7 +1656,8 @@
      "parent": "Cold water holds more dissolved air than warm water. As the water warms, the extra air comes out as bubbles on the wall. This is Henry's rule at work. The test cannot tell which gas the bubbles are. Most of it is the air's own gases.",
      "think": "Why might fish in a warm pond come up to the surface for air?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Bubbles on the Glass: where did the gas in water come from?\": 2 clear plastic cups, cold water from the fridge, tap water that has stood in the room all day, marker pen and a clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1769,7 +1775,8 @@
      ],
      "parent": "Weather changes the pressure by a few per cent, about 1 to 3 in 100. Height changes it far more. If the number never changed, check that the page did refresh. The test cannot show why the pressure changes, which comes from moving air and heat from the Sun."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Pressure Diary: seven days of the air's push over your home\": phone or computer with a weather page that shows air pressure, notebook and a pencil, squared paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1886,7 +1893,8 @@
     "Blow into the bag through the barrel of a needle-free syringe so each push is measured in millilitres.",
     "Fill the bag with a bicycle pump through a long tube, and watch the lift for each stroke."
    ],
-   "your_turn": "Choose one thing to lift with air, such as a bag of rice or a tray with a cup on it. Design your way of lifting it. What did you change, and which change helped most?"
+   "your_turn": "Choose one thing to lift with air, such as a bag of rice or a tray with a cup on it. Design your way of lifting it. What did you change, and which change helped most?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Lift the Books With Your Breath\": strong zip-lock bag or thick plastic bag, drinking straw or a short tube, books, flat board, tape, kitchen scale. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

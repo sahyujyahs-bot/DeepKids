@@ -1338,7 +1338,8 @@
      "parent": "The grid shows that no plan agreed beforehand can win more than 3 coin pairs in 4. This is what 'fixed answers' can do at best. In laboratories, pairs of entangled photons have been measured doing better than this, about 85 times in 100 by the theory's own value. That cannot be done at home. This test does not say what links the two photons. Physicists still disagree about that, and your child can think of what else they would test.",
      "think": "If two players beat 3 in 4 in a real lab, what would it tell us about how their answers were made?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Three-in-Four Game: can any plan win more than 3 rounds in 4?\": 2 coins of the same kind, paper, 2 pencils, book or a cardboard sheet, clock or a phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1426,7 +1427,8 @@
      "parent": "The comparison breaks down because a step on a staircase is a place you can see, and an energy level is only a number. The smallest amounts are also far smaller than any we could feel. A swing, pushed once, gets trillions of trillions of them.",
      "think": "A real electron cannot be handed half a quantum. Why do we not feel single quanta when we push a swing?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ramp or staircase: which heights can something rest at?\": hardback book or stiff cardboard, 4 books of the same thickness, small eraser or a small toy, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1499,7 +1501,8 @@
      "parent": "The graph says very little about the next single toss and a good deal about many. Quantum theory is the same, with the difference that for a coin we think a cause exists, and for a photon, physicists argue whether one does.",
      "think": "Quantum theory gives the chance of each result as exactly as this. What would it mean if even one single result had no cause at all?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Many tosses, one chance: exact chances and an open single toss\": coin, sheet of paper and a pencil, steel plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1585,7 +1588,8 @@
      "parent": "This is a model of how the arrivals build up. It has a flaw: the slips in the bowl are fixed before any dot is drawn. Whether a photon's place is fixed beforehand is exactly what physicists argue about.",
      "think": "In the real test with light, nobody put a rule in a bowl. Where do you think the rule comes from?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Build a striped pattern one dot at a time\": sheet of paper and a pencil, 14 small paper slips cut from a page, steel bowl or a bag, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1662,7 +1666,8 @@
      "adult": false,
      "think": "Is it all right to use a theory without choosing which view of it is true?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One table of results, four stories: act out four views\": 4 sheets of paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1783,7 +1788,8 @@
      "parent": "Be kind about the makers. Many sellers believe what they say. The question to ask is always what experiment shows it.",
      "think": "Why might a person who sells quantum bracelets believe the claim and still be wrong?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The claim file: five 'quantum' claims met in a week, sorted by evidence\": notebook or 5 sheets of paper, pencil, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1868,7 +1874,8 @@
     "Drop a pinch of rice onto a page split in two halves. Write 1 if more grains land on the left half and 0 if more land on the right.",
     "Combine two different methods, such as a coin and a die. Write 1 when the two bits agree and 0 when they differ, so that a flaw in one is covered by the other."
    ],
-   "your_turn": "Invent your own method and test it. What makes you trust a list of bits? Do you think there is a way to make bits that nobody could ever predict?"
+   "your_turn": "Invent your own method and test it. What makes you trust a list of bits? Do you think there is a way to make bits that nobody could ever predict?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Make a secret key: a way to get 64 unpredictable bits at home\": coin or two, die from a ludo set, paper and a pencil, clock with a second hand or a phone stopwatch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "quiz": [

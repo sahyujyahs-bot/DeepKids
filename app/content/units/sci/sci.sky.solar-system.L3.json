@@ -877,7 +877,8 @@
      "kid": "Say or write three things: what you think, what you saw, and why you think it happened.",
      "parent": "This is called claim, evidence and reasoning. A good answer sounds like this. What I think: light gets weaker the further it travels. What I saw: at 20 cm the light covered 16 squares and was bright. At 40 cm it covered 64 squares and was dim. Why: the same light spreads over a bigger area, so each square gets less. That is why far planets are cold and dark."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Light Through a Window: how does light spread out with distance?\": phone with a torch, piece of stiff card about 15 cm by 15 cm, scissors, page from a squared maths notebook with 1 cm squares, ruler or school scale, stack of books, room you can make dark. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1030,7 +1031,8 @@
      "kid": "Say or write three things: what you think, what you saw, and why you think it happened.",
      "parent": "A good answer sounds like this. What I think: a moving thing goes straight unless something turns it. What I saw: all 5 times, the marble rolled straight on at the gap. Why: the rim had been pushing it inwards. The Sun's gravity does that for the planets."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Marble and the Missing Rim: what keeps a planet going round?\": paper plate about 20, scissors and tape, glass marble, large sheet of newspaper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1140,7 +1142,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Planet Line-up: how big is the Earth next to the others?\": fist-sized lump of atta dough, old newspaper and tape, ruler or school scale, 8 small paper labels and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1252,7 +1255,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Galileo's Venus Test: a lamp, a ball and two ideas\": lamp with the shade taken off, light-coloured ball about the size of an orange, dark room. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1325,7 +1329,8 @@
      ],
      "think": "Someone standing on that planet could look back and see the Earth as a bright dot too. Would they call the Earth a star or a planet? Why?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Spot a Planet from Your Balcony\": phone or computer with Stellarium Web, window. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1405,7 +1410,8 @@
       "why": "Light spreads in two directions at once, so 10 times as far means 10 times 10, which is 100 times weaker. Picking '10 times weaker' forgets that the patch grows both wider and taller, as the squares in the torch test showed."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The 3-Metre Solar System\": string, measuring tape, 9 paper labels and tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1464,7 +1470,8 @@
       "why": "Mars takes longer than the Earth to go round the Sun, so its year is longer. Fewer long years fit into 8 Earth years: 2,920 days divided by 687 is about 4. Picking 'older' means thinking a longer orbit gives more birthdays, but it gives fewer."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How Old Would You Be on Mars?\": paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1560,7 +1567,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Planet Guidebook\": 8 sheets of paper, colour pencils or crayons, your results from the torch test and the 3-metre string, planet book from the library. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1634,7 +1642,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sunlight for a Spacecraft Going to Jupiter\": squared paper, scissors and tape, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1708,7 +1717,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Keep an Ice Cube Cool in the Sunshine (if you have a sunny windowsill or balcony)\": 2 ice cubes of the same size, 2 small steel plates or saucers, card, tape, sunny windowsill or balcony. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

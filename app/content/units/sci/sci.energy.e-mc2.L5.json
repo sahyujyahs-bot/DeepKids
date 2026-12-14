@@ -1008,7 +1008,8 @@
      "parent": "This test cannot show the mass change. It shows why nobody noticed it before 1905. Some of the heat from the torch stays in the jar for a while, so the jar's total loss over 10 minutes is a little less than the full 7 trillionths. The size is right, and the order of magnitude is the point.",
      "think": "If a change cannot be measured, is it still there? What would it take to make it big enough to measure?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Closed Jar Test: does a torch shining in a sealed jar make it lighter?\": small battery torch with ordinary AA cells that fits inside a clear plastic jar with a screw lid, clear plastic jar with a screw lid, kitchen scale reading, clean cloth, phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1090,7 +1091,8 @@
      "parent": "The best laboratory balances show far smaller weights than a kitchen scale, and still not this small. A change of this size is found only in changes that are much bigger, such as nuclear ones.",
      "think": "If your scale cannot see 7 trillionths of a gram, what kind of change could be big enough for it?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How Small Can Your Scale See? Halving a sheet of paper until the scale gives up\": kitchen scale reading, 100 grains of rice and a small bowl, one sheet of A4 paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1163,7 +1165,8 @@
      "parent": "This activity uses rounded numbers. Real packets give a range, so your numbers will differ.",
      "think": "If the energy in a whole day's food has a mass of about 93 billionths of a gram, what is all that mass for?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Weight of a Snack's Energy: from a food label to a trillionth of a gram\": snack packet or biscuit packet with an energy label, calculator, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1238,7 +1241,8 @@
      "parent": "The actual ratio depends on the fuels: for real coal, which gives about 3 parts in 10 billion, it is nearer 2 crore, as the card on the ladder says. The gap is so big that coal in a power station is a poor match for nuclear fuel in weight.",
      "think": "If the gap is so big, why do we still burn coal? What does that tell you about choosing a fuel?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Four-Step Ladder: how much of a fuel's mass leaves as energy\": strip of paper 15 centimetres long, ruler and a pencil, calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1337,7 +1341,8 @@
      "parent": "Some people are missing from every timeline. A good timeline says so.",
      "think": "What decides whose name is on a law of nature?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Credit Timeline: who found each part of the idea\": strip of chart paper 1 metre long, coloured pens and a ruler, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1446,7 +1451,8 @@
     "A thin strip of paper used as the arm, hung from one thread, with a bead of clay on one side to tune it.",
     "A hanging straw with a mirror-like foil flag so a torch beam moves across a wall."
    ],
-   "your_turn": "Design your own sensitive balance and test it three times with one grain of rice. Write what you changed, how far the pointer moved, and what you would try next."
+   "your_turn": "Design your own sensitive balance and test it three times with one grain of rice. Write what you changed, how far the pointer moved, and what you would try next.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A Balance That Sees Small: build a balance that shows one grain of rice\": long drinking straw or two straws joined end, thin thread or dental floss, two small paper cups the same size, tape and a little modelling clay, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

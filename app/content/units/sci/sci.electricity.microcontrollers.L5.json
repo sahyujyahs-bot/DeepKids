@@ -862,7 +862,8 @@
      "parent": "This step gives the idea behind the whole lesson. The care of a machine is put in when its list is written.",
      "think": "Could any list cover every case that could ever happen?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Literal Machine Test: can a list of instructions run a crossing light for someone who only follows it?\": 5 or more index cards or squares of paper about the size of a postcard, 3 squares of paper, 1 card with the word PRESSED on one side and nothing on the other, pencil, watch, second person. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -970,7 +971,8 @@
      "parent": "There is no single right answer. Real machines stop the spin, show an error or try to spread the load. Ask: who might not have thought of this case? That leads to the lesson's big question.",
      "think": "Which of your three cases would a program writer find hardest to think of in advance?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Flowchart of a washing machine: draw what it senses, decides and does\": 2 sheets of plain paper, pencil and an eraser, coloured pencils, washing machine. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1088,7 +1090,8 @@
      "parent": "Expected pattern: the bigger tin makes fewer turns over the same line. A 15 centimetre tin is about 47 centimetres round, so expect about 4 turns. The speed from one turn is rough, since one timing can be off by a fraction of a second. Time three single turns and use the middle one. Taking the middle of several readings is a common way to ignore one wild reading.",
      "think": "If the cycle's tyre got worn and its wheel got a little smaller, what would the speed on the speedometer do?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Be the cycle computer: speed from wheel size and counts, on paper\": round tin, bigger round tin, scissors, string about 1 metre long and a ruler or tape measure, pencil, clock or phone that shows seconds, masking tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1180,7 +1183,8 @@
      "parent": "Some questions have no single right answer. That is one of the lesson's open questions.",
      "think": "Whose voice is missing from all four chairs?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Four chairs: who decides what a machine may do?\": 4 chairs or 4 cushions, 4 pieces of paper and a pencil, second person. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1294,7 +1298,8 @@
      "parent": "If the family has a story of a mended machine, tell it. It may bring up the open question of repair. Ask if a repair stall such as one on Ritchie Street in Chennai, or a scrap collector, comes into it.",
      "think": "Who gets to decide when a machine is too old to mend?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The tiny computer hunt: find, sort and follow machines with a chip\": notebook and a pencil, coloured pencils, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1419,7 +1424,8 @@
     "A lift that holds its door longer if its beam sees a wheelchair or a person carrying many bags, and says the floor aloud.",
     "A fire mode that goes to the ground floor, opens and stays there, ignoring all calls."
    ],
-   "your_turn": "Write your own list of rules for the lift. What did you add to make it fair and safe? What would a tall building with twenty floors and many lifts need that your list does not have?"
+   "your_turn": "Write your own list of rules for the lift. What did you add to make it fair and safe? What would a tall building with twenty floors and many lifts need that your list does not have?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Write the list for a lift in a four-floor building\": strip of paper marked with floors 0, coin, pencil and paper, second person. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

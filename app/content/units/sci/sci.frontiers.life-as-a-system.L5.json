@@ -1131,7 +1131,8 @@
      "parent": "For start 2 and target 9 the places are 2, 9, 16, 16, 9, 2, 2, and then the cycle repeats. Keep 2T minus s between 0 and 24 or the button runs off the track. The test shows a delay in a balancing loop making a swing. It is a paper model and shows nothing about any real body.",
      "think": "The mover used a sensible rule and still swung. Who is to blame for the swing, the mover or the delay?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Late News Test: what does a delay do to a feedback loop?\": strip of squared paper with 25 boxes numbered 0, marker, 12 small slips of paper, pencil and an eraser, results table on paper with 12 rows. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1229,7 +1230,8 @@
      "parent": "This is a toy model with only two kinds of bead and a flat grid. Real proteins fold in three dimensions with twenty kinds of unit, and some do not fold at all, as the lesson says. A real chain settles in less than a second to a few seconds.",
      "think": "In your fold you chose where each bead went. In a real protein nobody chooses. What takes your place?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Fold the chain: how a protein can find its shape by pulls and pushes\": squared paper, soft pencil, coloured pencils or a pen, eraser. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1331,7 +1333,8 @@
      "parent": "Removing the hub leaves 6 separate groups, the biggest with 3 dots. Removing dots 8, 9 and 12 leaves all 9 other dots joined in one group.",
      "think": "What in your own life, such as a bus junction or a person who knows everyone, works like a hub?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Take away a dot: what happens to a network when you lose a hub?\": sheet of plain paper, pencil, 12 paper chits numbered 1, eraser. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1421,7 +1424,8 @@
      "parent": "A rumour loop, an applause loop and a compound interest loop all reinforce. A balancing loop, such as people getting bored or tired, stops each in time.",
      "think": "What stops a reinforcing loop from growing for ever in real life?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Loop detectives: draw the loops in a water tank and a body\": sheet of paper, pencil, two coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1575,7 +1579,8 @@
      "parent": "Expected pattern, not a promise: researchers report that plants rubbed or shaken a little each day grow shorter and thicker. In nine days in a flat the difference may be a few millimetres, and some tests show none. If the trays look the same, say so, and that the effect may be too small for this test.",
      "think": "A seedling cannot see or hear, yet can sense being pushed. What might it do with that news?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Rubbed or untouched: do forces change how a seedling grows?\": whole moong seeds, two shallow plastic or steel trays or lids, kitchen tissue or a clean cloth, water spray bottle or a small cup, ruler with millimetres, soft paper strip or a finger, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1707,7 +1712,8 @@
     "Use a clay pot, which lets water pass through its walls, standing in a bowl of water.",
     "Add two wicks of different widths, so a wider one waters faster in hot weather."
    ],
-   "your_turn": "Design a pot of your own that keeps soil damp for 5 days. Draw it, build it and check it each day. Say where its sensor is, where its responder is, and what you would change next."
+   "your_turn": "Design a pot of your own that keeps soil damp for 5 days. Draw it, build it and check it each day. Say where its sensor is, where its responder is, and what you would change next.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A pot that waters itself: build a balancing loop\": plastic bottle of 1 litre or 500 millilitres with the top cut off by a grown-up, strip of cotton cloth about 2 centimetres wide and 25 centimetres long, soil, few moong seeds or a small potted plant cutting, pencil and a table of 5 rows, measuring cup. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

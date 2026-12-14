@@ -1281,7 +1281,8 @@
      ],
      "parent": "The rule is smallest angle = 1.22 × wavelength ÷ width of the opening. Light is about 0.00055 millimetres long. At 3 metres, an angle of one arcminute is about 0.87 millimetres. The eye cannot do better than that with any hole wider than about 3 millimetres."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Wide Window Test: how small a gap can you see through a hole?\": big sheet of paper, stiff card or kitchen foil, tape measure or a string of 3 metres, paper tape, bright room lamp or a window with daylight on the chart, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1384,7 +1385,8 @@
      ],
      "think": "Is the limit a property of the dots, or of the eye? What would a bigger telescope change?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Distance Test: how far away can two dots still be told apart?\": big sheet of paper, tape measure or a 10-metre string, paper tape, long corridor. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1461,7 +1463,8 @@
      ],
      "think": "What else might be sending light that nobody can see?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"See the invisible: a remote control in a phone camera\": TV or air-conditioner remote with cells inside, phone with a camera, dim room. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1540,7 +1543,8 @@
      ],
      "think": "If you could make a mesh with holes the size of light waves, what would it need to be made of?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The mesh dish model: which holes stop which 'waves'?\": kitchen sieve or tea strainer, dry rice or lentils, few large beads, tray. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1648,7 +1652,8 @@
      ],
      "think": "What would you need to build to see a thing 100 times finer than the GMRT does?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How big is a small angle? Measure the sky with a lentil and a coin\": coin or a button of known width, lentil or a small bead about 5 millimetres wide, ruler or tape measure, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1765,7 +1770,8 @@
     "Use several small dishes together and point them all at the same spot on the card, as a set of dishes working together would.",
     "Make a dish from card with strips of foil stuck on, and compare its spot with the bowl's."
    ],
-   "your_turn": "Design your own way to gather more of the lamp's light on one spot. What did you change? What would you change to gather light from something much farther away?"
+   "your_turn": "Design your own way to gather more of the lamp's light on one spot. What did you change? What would you change to gather light from something much farther away?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Gather more light: a foil bowl dish\": two round bowls of different widths, kitchen foil, white card, room lamp across the room, ruler and paper tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

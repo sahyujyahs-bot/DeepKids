@@ -1040,7 +1040,8 @@
      "mins": 38,
      "what": "Do the test in one sitting, or over a day if you ask people by phone."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Anchor Test: does a number in a question pull the guess that follows?\": plain paper, pen or pencil, bowl or steel katori, phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1102,7 +1103,8 @@
      "mins": 14,
      "what": "Do all the steps in one sitting."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Four whys for one action: three made-up cases\": paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1166,7 +1168,8 @@
      "mins": 13,
      "what": "Do all the steps in one sitting."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Price tag detective: find the anchor\": 2 or 3 shop flyers, pencil, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1226,7 +1229,8 @@
      "mins": 12,
      "what": "Do all the steps in one sitting."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Hot or planned: sort six made-up scenes\": six slips of paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1683,7 +1687,8 @@
      "what": "Add up and write what you found."
     }
    ],
-   "record": "Keep the tally. Write the totals for help and no help, and one sentence on why the result may be wrong."
+   "record": "Keep the tally. Write the totals for help and no help, and one sentence on why the result may be wrong.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Help Tally: five days of watching how people help\": notebook, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1776,7 +1781,8 @@
     "Give each class a letter, and show the prices in a table only after everyone has chosen.",
     "Add a final line asking 'What would change my mind?' so people say a reason before they choose."
    ],
-   "your_turn": "Design your own sheet and test it with three volunteers. What did you change? Could the same sheet help someone choosing a bicycle or a school bag?"
+   "your_turn": "Design your own sheet and test it with three volunteers. What did you change? Could the same sheet help someone choosing a bicycle or a school bag?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A choosing sheet that beats the first number\": plain paper, pen or pencil, sticky tape or paper clips, blunt scissors, three made-up price cards. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

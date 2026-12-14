@@ -1734,7 +1734,8 @@
     }
    ],
    "mins": 38,
-   "safety": "Use plastic bowls, never glass. Wipe up spills, as a wet floor is slippery. Keep ice cubes away from children under 5, who could choke on them."
+   "safety": "Use plastic bowls, never glass. Wipe up spills, as a wet floor is slippery. Keep ice cubes away from children under 5, who could choke on them.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Ice Cube Race: room air, still water or stirred water?\": three ice cubes of the same size from one tray, two plastic bowls, jug of tap water that has stood in the room, spoon, phone with a stopwatch, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1833,7 +1834,8 @@
     }
    ],
    "mins": 24,
-   "safety": "Use plastic boxes, never glass. Keep ice cubes away from children under 5, who could choke on them. Foil edges can be sharp, so a grown-up tears it."
+   "safety": "Use plastic boxes, never glass. Keep ice cubes away from children under 5, who could choke on them. Foil edges can be sharp, so a grown-up tears it.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Ice Wrap Test: which wrap keeps the cold in best?\": three identical small plastic boxes with lids, three ice cubes of the same size, thick folded cloth or a small towel, aluminium foil, plastic tray and a phone clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1916,7 +1918,8 @@
      "parent": "Rays travel in straight lines, so only the side that faces the window gets them."
     }
    ],
-   "mins": 10
+   "mins": 10,
+   "art": "A tidy flat-lay on a plain table of everything for \"Palm and cheek: feel heat that crosses the air\": your own two hands and a cheek, card or a book, sheet of foil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1978,7 +1981,8 @@
      "parent": "Cold water is heavier than the room water, so the melted water sinks in a ribbon. Warmer water rises at the sides to take its place. That is natural convection. If your cubes make no ribbon, add more colour next time."
     }
    ],
-   "mins": 9
+   "mins": 9,
+   "art": "A tidy flat-lay on a plain table of everything for \"The colour river: watch heat move in water\": small tray of ice made the night before with a few drops of food colour in each cube, clear plastic tumbler of room water, white paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2071,7 +2075,8 @@
      "parent": "A fix should name the way of heat travel it slows. A curtain slows rays. A draught strip slows moving air. A mat slows conduction through the floor."
     }
    ],
-   "mins": 50
+   "mins": 50,
+   "art": "A tidy flat-lay on a plain table of everything for \"Heat leaks at home: a three-day survey\": eight things from one room, paper hand fan made from a folded sheet, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2156,7 +2161,8 @@
     "Stand the whole design in a shady spot on a folded cloth, so that nothing under it conducts heat in."
    ],
    "your_turn": "Design a way nobody in your family has tried. Which way of heat travel does it slow? How much less meltwater did it give than the bare cube?",
-   "mins": 33
+   "mins": 33,
+   "art": "A tidy flat-lay on a plain table of everything for \"Save the ice: keep a cube from melting for an hour\": three ice cubes of the same size, plastic boxes, newspaper, plastic tray, teaspoon and a phone clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

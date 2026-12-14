@@ -1022,7 +1022,8 @@
      "adult": true,
      "parent": "Skip this if your home does not eat eggs, because the bottle race already shows the idea. Spin on the floor so that nothing can roll off a table. Wash hands after touching a raw egg. Do not use the egg for food afterwards."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Bottle Race: what is inside?\": 3 identical round plastic bottles with caps, about 1 kilogram of dry sand, water, smooth, books, ruler, phone with a stopwatch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1144,7 +1145,8 @@
      "adult": false,
      "parent": "Where there is a lump, the centre of gravity moves towards it. A shape with a hole, like a bangle, has a centre of gravity in the empty middle, where there is no card at all. Clean up the dough afterwards and put it in the bin."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Balance Point Hunt: where does a shape balance?\": piece of thin card or a cereal box, pencil, wooden or plastic skewer, small lump of atta dough, 30 centimetre ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1224,7 +1226,8 @@
      "parent": "More twists should give a faster, longer whirr, up to the point where the string kinks. Twisted string stores more energy as it is twisted more. The little heat is friction in the string.",
      "think": "The string gets a little warmer. Where did that heat come from?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The button spinner: twist, pull and let it whirr\": large flat button with two holes, about 1 metre of strong thread or thin string. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1306,7 +1309,8 @@
      "parent": "The slanted flaps turn the falling air into a spin, and the spin slows the fall. This is the same slanted-flap idea as a pinwheel. Seeds of the maple, mahogany and sal trees spin down in a similar way.",
      "think": "A maple seed spins as it falls. What might that do for the tree?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A paper frog and a paper helicopter\": 2 sheets of old paper or thin card, safe scissors and a ruler, phone with a stopwatch, paperclip. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1383,7 +1387,8 @@
      "parent": "A pen-cap diver fits the sixth rule. A magnet toy or a light-up toy will not fit these six rules, and that is a good place to stop and ask a new question.",
      "think": "Do you think more rules will turn out to be needed, or fewer?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sort your toys by rule\": 8 or more toys or objects from home, 6 sheets of paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1483,7 +1488,8 @@
      "parent": "Put the dough and coins away when you have finished. The dough can go in the bin, since it is not for eating.",
      "think": "A real Thanjavur doll is hollow and light on top, with a heavy, rounded base. Why do you think the makers chose that shape?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A doll that stands back up\": about 3 tablespoons of atta dough, coin or two, sheet of card, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1574,7 +1580,8 @@
     "Fold the flaps into a shallow curve like a cup, to catch even more air.",
     "Make two spinners joined at the top and see if they fall more slowly."
    ],
-   "your_turn": "Invent your own spinner shape that you have not seen anywhere. Test it three times and tell someone why it should fall slowly."
+   "your_turn": "Invent your own spinner shape that you have not seen anywhere. Test it three times and tell someone why it should fall slowly.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The slowest spinner: a paper helicopter that falls as slowly as possible\": paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

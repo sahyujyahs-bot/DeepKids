@@ -1256,7 +1256,8 @@
      },
      "context": "In this step, you decide which differences are real and which are not, and you write it as a scientist would."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Bounce Test: ten drops, four balls\": rubber ball or a cricket-tennis ball that bounces well, table-tennis ball or any small hollow ball that bounces, marble, ball of modelling clay or crumpled kitchen foil, tailor's tape measure or a long paper strip marked in centimetres, 4 folded paper chits, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1426,7 +1427,8 @@
      "parent": "Be honest about what you see. With five people, the dots may be messy. If the open round sits mostly above zero and the blind round is spread around zero, the label pushed the scores. If both rows look alike, you have found no push. Both results are fine. Do not delete anyone's score.",
      "context": "In this step, you turn the scores into differences and draw them, so you can see whether labels made a push."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Secret Code Test: does a label change what we feel?\": one soft piece of old cotton cloth, scissors, 2 small paper labels: one that says 'Premium' with a star drawn in gold or yellow, tape or a rubber band, coin, scarf, at least 5 people. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1625,7 +1627,8 @@
      "parent": "With only two runs per cloth, many pairs will overlap, and that is a good result to talk about. Ask: how many more runs would you want before you told a friend which cloth to buy?",
      "context": "In this step, you draw the results and write what you can honestly say."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Rub Test: which cloth wears through first?\": 4 kinds of old cloth, 3 sheets of the coarsest sandpaper you can find, flat-bottomed steel katori, about 30 one-rupee coins, strong rubber band or a hair band, masking tape and a pencil, 4 paper chits and a bowl. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1752,7 +1755,8 @@
      ],
      "context": "In this step, you calibrate the faulty ruler against a good one and find its zero error."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two Rulers, One Strip: how rough is our measuring?\": strip of paper about 25 centimetres long and 2 centimetres wide, school ruler, tailor's cloth tape measure, second strip of stiff paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1870,7 +1874,8 @@
      "parent": "A good claim may be: the long rice is longer than the short rice, because the ranges do not touch. The control tells us how big a gap can be by chance alone.",
      "context": "In this step, you write what you can honestly say about the two kinds of rice."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Rice Lengths: are two kinds of rice really different?\": spoonful of basmati rice, spoonful of ponni rice, second spoonful from the same packet of the short-grain rice, school ruler marked in millimetres, plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2002,7 +2007,8 @@
      },
      "context": "In this step, you compare your hands with luck. A result near the luck row means you are no better than guessing."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Eight Matchboxes: is your hand better than luck?\": 8 matchboxes or small identical boxes, 40 one-rupee coins, bowl, paper and pencil, helper who fills the boxes and does not tell, screen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2085,7 +2091,8 @@
      },
      "context": "In this step, you plan a test for one claim, ready for the Family Test Report project."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Claim Detective: how was that number made?\": 3 or 4 labels, paper and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2185,7 +2192,8 @@
      "kid": "Read your rule aloud.",
      "context": "In this step, you share your rule and talk about what a scientist loses by deleting odd results."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Keep or Chuck? Six odd results\": paper and pencil, dot plots from the Bounce Test. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -2319,7 +2327,8 @@
      "context": "In this step, you write your result honestly, with its limits."
     }
    ],
-   "safety": "Water on the floor is slippery, so work over a tray and wipe up spills. Scissors only with a grown-up."
+   "safety": "Water on the floor is slippery, so work over a tray and wipe up spills. Scissors only with a grown-up.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Wet or Dry? Does the strongest paper stay the strongest?\": strips 1 centimetre wide and 20 centimetres long, 2 clothes pegs, small paper cup or plastic katori, jug of water, scissors and a ruler, paper and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2456,7 +2465,8 @@
      "context": "In this step, you write and share the report. This is how real scientists end a test."
     }
    ],
-   "safety": "Use only safe things to test: no flame, hot water, chemicals, blades or foods that someone is allergic to. A grown-up checks the plan and cuts anything sharp."
+   "safety": "Use only safe things to test: no flame, hot water, chemicals, blades or foods that someone is allergic to. A grown-up checks the plan and cuts anything sharp.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Our Family Test Report: a claim, tested properly\": claim you chose in Claim Detective, at least 10 pieces of each of two things, secret code labels: small paper tags marked with letters, measuring tool such as a medicine cup, paper and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2563,7 +2573,8 @@
      },
      "context": "In this step, you compare and improve."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Steady Hands: shrink the wobble of a drop\": ball that bounces well, cardboard tube, masking tape, scissors, paper and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2664,7 +2675,8 @@
      },
      "context": "In this step, you compare and fix the recipe."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Pass the Recipe: can another family get your answer?\": simple test, paper and pencil, friend or a cousin. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

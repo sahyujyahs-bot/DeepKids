@@ -1121,7 +1121,8 @@
      "parent": "Good next tests: a taller pencil, a second torch, or a window and the real Sun on a clear day. The numbers for the torch and the Sun differ, but the main rule is the same: a lower light makes a longer shadow.",
      "think": "If you could stand a pencil on the road at 7 in the morning, how long would its shadow be?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Low Torch, High Torch: the Pencil Shadow Test\": pencil, lump of atta dough, white paper, phone torch or a small single-bulb torch, ruler or measuring tape, books, steel tumbler or plastic bottle. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1250,7 +1251,8 @@
      "parent": "The model shows the idea. The real measurement needs two towns, the real Sun and a known distance between them. It also cannot tell us how large the real Earth is until we know that distance.",
      "think": "What would you measure to find the size of the Earth with sticks?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two sticks, one lamp: why shadows differ on a round ball\": orange, flat slab of atta dough on a plate, toothpicks, phone torch or a small torch, steel plate, long clear space in the room. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1340,7 +1342,8 @@
      "parent": "Round things give the same outline from every side. A tumbler turned on its side gives a rectangle."
     }
    ],
-   "think": "Could two different objects make the same shadow? What would you do to tell them apart?"
+   "think": "Could two different objects make the same shadow? What would you do to tell them apart?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Mystery shadows: guess the object from its shadow\": torch or phone torch, bedsheet or a large sheet of paper, five household objects. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1437,7 +1440,8 @@
      "parent": "A puppet near the screen gives a sharp shadow. A puppet far from the screen gives a softer edge."
     }
    ],
-   "think": "If you wanted your puppet's shadow to look the same size as the puppet, where would you put the lamp?"
+   "think": "If you wanted your puppet's shadow to look the same size as the puppet, where would you put the lamp?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Shadow puppets: a giant on the wall\": thin card from a cereal box, scissors, ice-cream stick or a straw, sticky tape, torch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1532,7 +1536,8 @@
      "parent": "Make sure your child can say the two safe ways: a proper solar filter, or a pinhole picture with your back to the Sun."
     }
    ],
-   "think": "Why do total solar eclipses happen only along a narrow path, and a lunar eclipse can be seen from half the Earth?"
+   "think": "Why do total solar eclipses happen only along a narrow path, and a lunar eclipse can be seen from half the Earth?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Eclipses on a table: a torch, an orange and a marble\": torch or phone torch, orange, marble or small ball, white sheet of paper, card with a pinhole. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1651,7 +1656,8 @@
      "parent": "If day 2 is cloudy, use day 1's curve and do the reading on the next sunny day. The backup is to repeat the torch test in the main investigation, which works in any weather."
     }
    ],
-   "think": "Would your shadow clock work in another month? What would you need to change?"
+   "think": "Would your shadow clock work in another month? What would you need to change?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Window shadow clock: mark a pencil's shadow through a sunny day\": sheet of white paper, pencil, atta dough, sticky tape, ruler, watch or a phone clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1762,7 +1768,8 @@
     "A cloth awning that is rolled out in June and rolled up in December.",
     "A tree planted in front of the window, whose leaves shade it in the hot months and fall in the cold months."
    ],
-   "your_turn": "Design your own way to shade the model window in June and let sun in during December. Draw it, build it, test it with the torch at both heights, and say what you would change."
+   "your_turn": "Design your own way to shade the model window in June and let sun in during December. Draw it, build it, test it with the torch at both heights, and say what you would change.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A ledge for a window: shade in June, sun in December\": piece of card standing upright, thin card, sticky tape, ruler, phone torch, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

@@ -938,7 +938,8 @@
      "think": "Tea makers heat fresh leaves in a hot pan to make green tea. What does the heat stop?",
      "context": "This is the last step of Hot Dip, Cold Dip. You say what the brown scores of the three apple slices show."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Hot Dip, Cold Dip: can heat stop a cut apple turning brown?\": apple, knife, small pan of boiling water, bowl of cold tap water, steel plate, fork, clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1125,7 +1126,8 @@
      "think": "Bakers brush milk on buns before baking. What does the milk do?",
      "context": "This is the last step of the Tawa Toast Test. You say what the brown scores of the four bread squares show."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Tawa Toast Test: which bread square browns most?\": slice of white bread, small cups or katoris, sugar, milk, teaspoon, tawa, clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1297,7 +1299,8 @@
      "think": "Idli batter is made of rice and urad dal, with no wheat. What might hold the gas in idli batter?",
      "context": "This is the last step of Wash the Dough. You say what was left of the wheat dough and the rice dough."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Wash the Dough: what is left of wheat dough and rice dough?\": wheat flour, rice flour, water, large bowls or vessels, tea strainer or a sieve, clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1393,7 +1396,8 @@
      "parent": "A whole onion holds no tear gas. Each cell stores a chemical in one part and an enzyme in another. A knife breaks the cells and the two mix. Within about half a minute they make a gas, and the gas floats up to the eyes. More cuts break more cells, so chopping makes far more gas than one cut.",
      "context": "This is the last step of the Onion Sting. You say why a chopped onion stung your eyes and a whole onion did not."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Onion Sting: whole, halved and chopped\": onion, knife and a chopping board, clock that shows seconds. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1520,7 +1524,8 @@
      "parent": "The dhokla with fruit salt usually rises to nearly twice its height and is full of small holes. The plain one stays low and dense. The baking soda met the sour curd and made carbon dioxide gas. The gas made bubbles, and the steam's heat set the batter around them. Both dhoklas are good to eat with chutney.",
      "context": "This is the last step of Two Katori Dhoklas. You measure the two dhoklas and look at the holes inside."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two Katori Dhoklas: with soda and without\": rava, sour curd, water, salt, fruit salt, small steel katoris, idli cooker. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1618,7 +1623,8 @@
      "parent": "The raw paste usually turns sharp enough to tingle the nose. The roasted paste stays mild and nutty. A mustard seed stores a chemical and an enzyme in separate cells. Crushing and wetting bring them together, and the enzyme makes the sharp substance. Roasting destroys the enzyme. That is why mustard popped in hot oil for a tadka tastes nutty and not sharp. Cooks in Bengal grind raw mustard with cold water to make a sharp paste for fish.",
      "context": "This is the last step of Wake the Mustard. You compare the smell of the raw mustard paste and the roasted mustard paste."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Wake the Mustard: raw seeds and roasted seeds\": mustard seeds, mortar and pestle, small katoris, cold water, small pan with a lid. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1721,7 +1727,8 @@
      "think": "A cut fruit is wounded. Why might a plant turn a wound brown?",
      "context": "This is day 3 of Who Turns Brown. You sort all the foods you tested and look for a pattern."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Who Turns Brown? A three-day kitchen survey\": small pieces of the fruits and vegetables your family cuts each day, plate, clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1828,7 +1835,8 @@
      "parent": "Praise a clear account of what was tested and what the times showed. A method that did not help is still a result worth writing down.",
      "context": "This is the last step of Tear-Free Chopping. You compare the times and improve your best method."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Tear-Free Chopping: make the cook's eyes last longer\": 2 or 3 onions of the same kind, sharp knife and a board, fridge or freezer, table fan or an open window, clock that shows seconds, anything else your design needs. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

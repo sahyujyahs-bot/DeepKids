@@ -1096,7 +1096,8 @@
      "think": "A tree is ten times as tall as your drop. If the wind blew all the way down, about how much farther would a spinner from the treetop go?",
      "context": "This is the last step of the Fan Lane Test. You say what you found, and what a wing really does."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Fan Lane Test: same paper, same weight, three shapes. Which travels farthest in the same wind?\": sheet of A4 paper, paper clips of the same size, scissors, table fan or pedestal fan. If you have neither, measuring tape, phone with a stopwatch, small pieces of tape or chalk. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1258,7 +1259,8 @@
      "think": "The farthest drop is rare. Why might that one seed matter more to the tree than the twenty that landed together?",
      "context": "This is the last step of the Seed Shadow Test. You say what the pattern of landings shows."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Seed Shadow Test: where do 30 drops of the same spinner land?\": long-wing paper spinner from the Fan Lane Test, table fan or pedestal fan, measuring tape, pieces of tape, notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1416,7 +1418,8 @@
      "think": "Darwin's friends were sure that sea water kills seeds. Nobody had tried it. What else do people say that nobody has tested?",
      "context": "This is the last step of Darwin's Jar. You compare the two lots and say whether a day in sea water killed the seeds."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Darwin's Jar: do seeds still sprout after a day and a night in sea water?\": whole green moong seeds from the kitchen, steel tumblers or glasses, drinking water, salt, small pieces of clean cotton cloth, for the float check: a groundnut in the shell, two labels or slips of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1596,7 +1599,8 @@
      "parent": "The shape is good evidence, but it is not proof. Scientists check by watching what really happens to the seeds. The groundnut shows that not every plant sends the seeds far.",
      "context": "This is the last step of Read the Shape. You compare your guesses with what the tests showed."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Read the Shape: how would these kitchen seeds travel with no person to carry them?\": drumstick, coconut with some husk still on, ripe tomato or a ripe red chilli, tamarind pod, groundnuts in the shell, ball of cotton wool or a cotton wick, tumbler of water and a steel plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1716,7 +1720,8 @@
      "parent": "Many pod halves twist into a loose spiral, and some only curl a little. Write down what yours did. The wall of a bean pod has two layers of stiff fibres that lie at a slant to each other. As they dry, each layer shrinks in a different direction, so the wall twists. Shop beans may twist less than wild ones. For thousands of years farmers have chosen plants whose pods stay shut, so that the seeds do not spill before the harvest.",
      "context": "This is the last step of the Curl Test. You see what shape the pod halves took as they dried."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Curl Test: how can a dry pod throw seeds with no muscles?\": strips of notebook paper, saucer of water, fresh pods of peas, sunny windowsill and a plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1815,7 +1820,8 @@
      "parent": "You may find spear grass with sharp points, burrs with hooks, and seeds with backward-pointing hairs. In 1941 a Swiss engineer, George de Mestral, looked at burrs from his dog's coat under a microscope. He copied their tiny hooks and invented Velcro. To go on, lay the sock in a tray of damp soil and see what comes up in two weeks.",
      "context": "This is the last step of the Sock Walk. You sort the seeds from the sock and look at how each kind holds on."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sock Walk: who rides on your feet? (if you have a park or a field nearby)\": old woollen or fluffy sock, hand lens, sheet of white paper and sticky tape, tweezers. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1967,7 +1973,8 @@
      "parent": "There is no wrong answer to the last question. A plant can come from far away and still become part of a place.",
      "context": "This is the last step of Where Did My Dinner Come From? You think about who carried each plant, and why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Where Did My Dinner Come From? Trace the journeys of ten foods\": notebook and pencil, foods in today's meals, world map or globe. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2063,7 +2070,8 @@
      "parent": "Bananas are a useful example to mention. Most bananas sold across the world are one variety, called Cavendish, and a fungus disease is now spreading through those farms. India grows many banana varieties, which makes Indian banana farming safer.",
      "context": "This is the last step of the Variety Count. You compare the two lists and make a card for one variety."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Variety Count: how many kinds of rice, banana and mango does your family know?\": notebook and pencil, older person, rice. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2231,7 +2239,8 @@
      "think": "A seed in your jar may wait a year. A seed in a seed bank may wait fifty. Who should decide when a stored seed gets to grow?",
      "context": "This is the last step of Seed Keeper. You work out what share of each kind of seed is alive, and decide which to keep."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Seed Keeper: save seeds from your kitchen, and test how many are alive\": fully ripe tomato, whole dry red chilli, methi, tea strainer, clean cotton cloth and a large plate, small paper envelopes, dry glass jar with a tight lid. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2329,7 +2338,8 @@
      "parent": "Engineers copy these shapes. Around 1905, Igo Etrich in Austria built gliders shaped like the gliding seed of the Javan cucumber vine. In 2021 and 2022, two teams in the United States built tiny sensors shaped like spinning seeds and dandelion fruits. The sensors are dropped from the air and drift down slowly over a wide area.",
      "context": "This is the last step of the Slow Fall Challenge. You time your design and compare it with real seeds."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Slow Fall Challenge: design a paper seed that takes the longest to fall 2 metres\": pieces of paper, paper clips, sticky tape and thread, scissors, phone with a stopwatch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2430,7 +2440,8 @@
      "parent": "In 1941 the Swiss engineer George de Mestral found burrs in his dog's coat after a walk. Under a microscope he saw hundreds of tiny hooks. He spent years copying them in nylon, and the result was Velcro, which closes many shoes and bags today.",
      "context": "This is the last step of the Hitch-hiker Challenge. You test your model and explain how a real hitch-hiker would finally reach the soil."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Hitch-hiker Challenge: design a seed that rides on a sock, and gets off again\": rajma beans, old woollen or fluffy sock, paper and sticky tape, five bristles from a coconut-leaf broom, thread and a small piece of wool, scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

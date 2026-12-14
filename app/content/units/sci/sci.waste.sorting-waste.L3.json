@@ -1485,7 +1485,8 @@
      "wait": "Do this the next day.",
      "parent": "In a warm room the MIXED jar smells sour after a day, and the newspaper may show spots of mould. The DRY ONLY jar smells of nothing. This is why a bag of mixed waste smells and draws flies, while a box of dry waste does not."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Two-Jar Test: what does wet waste do to dry waste?\": 2 clean glass jars or steel dabbas of the same size, 2 strips of newspaper, 2 pieces cut from an empty biscuit or cereal box, 2 strips cut from an empty, 2 big spoons of leftover sambar, old plate or newspaper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1619,7 +1620,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sorting Race: sort as you throw, or sort later?\": 10 small dry paper things: bits of newspaper, 10 small plastic or metal things: bottle caps, 10 small wet things: onion peels, 3 bowls or boxes labelled WET, phone or clock that shows seconds. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1721,7 +1723,8 @@
      },
      "parent": "If ants do get into the closed box, the lid was not tight. That is a result too: press it down harder and try again."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Lid or No Lid: who finds the open bin?\": 2 small dabbas or boxes of the same size, 2 pieces of banana peel, spot on the kitchen counter or balcony floor where you have seen ants. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1813,7 +1816,8 @@
       "why": "The cup is plastic, so it is dry waste. A quick rinse stops the leftover curd from spoiling the paper in the dry box. Picking 'wet bin' is a common mistake: the curd was wet, but the cup will not rot."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Set Up a Sorting Station at Home\": bucket or bin with a lid, cardboard box or a cloth bag, small tin, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1917,7 +1921,8 @@
       "why": "Most sorting mistakes happen because the right bin is not close at hand. Making the right choice the easy choice fixes it. Tea bags are wet waste, though some have a little plastic in them, so check yours."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sorting Week: a tally of mistakes\": tally sheet stuck on the wall by the bins, spoon or gloves. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1996,7 +2001,8 @@
       "why": "Toilet water goes to drains and, often, to rivers. Many medicines are not removed by water treatment, so they reach fish and other water animals. Keep them in the danger box instead."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Danger Box: find and wrap hazardous waste\": box or tin with a lid, old newspapers. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2059,7 +2065,8 @@
       "why": "Mosquitoes lay their eggs in still water, and the young grow there for about a week. Some kinds spread dengue. Emptying the shell and turning it upside down stops this. 'It looks untidy' is true, but it is not the main danger."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Clean and Safe Walk around the building\": notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2151,7 +2158,8 @@
       "why": "Wet waste soaks into paper and cardboard and spoils them for good, as the Two-Jar Test showed. Keeping them apart saves the dry waste. Taking waste out only once a week would make wet waste smell and draw flies."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Picture Sorting Guide for Our Building\": large sheet of chart paper, crayons or sketch pens. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2236,7 +2244,8 @@
       "why": "Wet waste smells as it rots, and the smell draws ants and flies. The Lid or No Lid test showed that a lid keeps them away."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Bin That Fits a Small Kitchen\": cardboard boxes, old plastic or steel containers with lids, tape and string, ruler and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2309,7 +2318,8 @@
       "why": "Banana leaves are part of a plant, so tiny living things in soil feed on them and they rot. That makes them wet waste, and good for compost. Burning them makes smoke that harms the lungs."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"An Onam Sadya with No Mixed Waste\": paper and crayons, bins and boxes you have at home. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

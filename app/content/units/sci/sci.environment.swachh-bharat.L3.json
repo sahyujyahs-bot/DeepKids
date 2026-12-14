@@ -1481,7 +1481,8 @@
      "parent": "What the test cannot tell us: one day can be an odd day, such as a festival or a guest. It also does not show what happens once the truck takes the waste away. Ask the child how they would find out.",
      "think": "If we change one thing, which heap will shrink?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The dustbin count\": bucket or large box with a lid or a plate, old newspapers, rubber gloves or kitchen tongs, small bag or carton marked Harmful, three flat plates, kitchen scale, soap. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1632,7 +1633,8 @@
      "adult": false,
      "parent": "Remind the child of the moments when washing counts most: after the toilet, before eating, and after touching waste."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Water or soap? The turmeric hand test\": turmeric powder, few drops of any cooking oil, bar of soap or liquid handwash, white tissues or white paper napkins, mug and a bowl of clean water, phone or clock that shows seconds, plate of water and a pinch of black pepper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1751,7 +1753,8 @@
      "adult": false,
      "think": "If everyone sweeps their dust to the road, where does it all end up?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Swept clean? Follow the dust\": broom and a dustpan, sheet of newspaper, teaspoon of atta, hand fan or a folded card, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1838,7 +1841,8 @@
      "parent": "Choose one thing the family can keep. A small change that lasts is better than a big one that stops.",
      "think": "Who cleans for you, and have you ever said thank you?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ask the person who cleans: three questions and a thank-you\": paper and a pencil, small thank-you card made by the child. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1967,7 +1971,8 @@
      "parent": "Put the soil back in a pot or on a plant.",
      "think": "If the bowl were a river and the paper were plastic, who would meet it downstream?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A mug of rain: what does a drain carry?\": steel or plastic tray, 3 or 4 books, bowl or steel pot, 10 small pieces of torn tissue or paper, spoon of soil, dozen grains of rice, mug of clean water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2069,7 +2074,8 @@
      "parent": "Cleaning one corner is useful. Keeping it clean needs a bin, regular collection or neighbours who look after it. The lesson explains why.",
      "think": "One person cleaned this corner today. What would it take to keep it clean tomorrow?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A ten-minute clean-up of one corner, and a count by kind\": rubber gloves or garden gloves, kitchen tongs or a litter picker, strong cloth bag or a bucket, pencil and a sheet of paper, soap and water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2189,7 +2195,8 @@
      "adult": false,
      "think": "A cloth bag only helps if it goes to the market every time. What would make you remember?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"An old T-shirt becomes a carry bag, with no sewing\": old cotton T-shirt that will not be worn again, sharp scissors, ruler, chalk or a pencil, 1 kilogram of rice. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2358,7 +2365,8 @@
      ],
      "parent": "What the test cannot tell us: a jar is not a real dump or a real compost heap. Real heaps are hotter, bigger and have worms. Ask the child how they would change the test to be closer to the real thing."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two peels, two futures: a jar with air and a jar without\": 2 clear plastic jars or containers with wide mouths, 12 small pieces of vegetable or fruit peel, 2 handfuls of garden or pot soil, handful of torn dry paper or dry leaves, piece of old cloth and a rubber band, marker and masking tape, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "p2",
@@ -2503,7 +2511,8 @@
       "why": "30 − 24 = 6 fewer. 6 out of 30 is one fifth. If you chose 30 fewer, you took the whole first count away and forgot the new count."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A week of less: refuse and reuse\": sheet of paper stuck near the dustbin, cloth bag, ruled paper, coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2610,7 +2619,8 @@
     "A small steel bin with a pedal made from a chappal and a string. A hand with food on it never has to touch the lid.",
     "A hook on the back of the door with a cloth bag for dry waste, so no floor space is needed."
    ],
-   "your_turn": "Design and build your own sorting corner, and test it in front of the family. What did you change that made it quicker? What does your design still ask people to remember?"
+   "your_turn": "Design and build your own sorting corner, and test it in front of the family. What did you change that made it quicker? What does your design still ask people to remember?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A sorting corner for a small kitchen: ten seconds, no smell\": three buckets, old newspaper, coloured paper, timer on a phone, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "ch2",
@@ -2713,7 +2723,8 @@
     "A piece of old dupatta cloth hung over the bowl like a net, which catches the bits and can be washed and used again.",
     "A bin right at the start of the tray, so that the paper is caught before it joins the water at all. This asks whether the trap is needed if nobody drops the wrapper."
    ],
-   "your_turn": "Design and test your own trap. What did it catch, and what did it let through? Who in a real city would need to clean it?"
+   "your_turn": "Design and test your own trap. What did it catch, and what did it let through? Who in a real city would need to clean it?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Catch the wrapper, let the water pass: a trap for a street drain\": tray or large plate tilted on 3 or 4 books, 10 small pieces of torn paper, tea strainer, mug of water, timer on a phone, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "ch3",
@@ -2815,7 +2826,8 @@
     "A hanging coconut shell or steel pot with a tiny hole. It drips for as long as you need and stops when you tilt it back.",
     "A bottle with a sprinkle cap and a clip that holds it open, which waters the plants with the used soap water afterwards."
    ],
-   "your_turn": "Design and make your own station. How much water did your hand wash use? What would you change if forty children had to use it every morning?"
+   "your_turn": "Design and make your own station. How much water did your hand wash use? What would you change if forty children had to use it every morning?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A hand-wash station that uses one mug of water and no tap\": plastic bottle of 1 or 2 litres with a cap, nail or a clean sewing needle and a bit of rope, bowl or bucket, soap bar and a piece of string, measuring cup or a mug marked in millilitres, timer on a phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "quiz": [

@@ -914,7 +914,8 @@
      "parent": "This is called claim, evidence and reasoning. A good answer sounds like this. What I think: the push of water is bigger when the water is deeper. What I saw: the lowest hole squirted the farthest, and the jets got shorter when the water was lower. Why: the push comes from the weight of the water above, and deeper holes have more water above them. For the last question: the jets would be the same. Only the depth of the water above each hole matters. The width of the bottle does not change the push.",
      "think": "If the bottle were twice as wide but held the same depth of water, do you think the jets would be longer, shorter or the same? Why?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Three Jets: how far does water squirt from holes at three heights?\": clear plastic bottle, compass point, masking tape: one strip long enough, stool, tape measure or long ruler, jug of water, bathroom. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1109,7 +1110,8 @@
      "parent": "This is claim, evidence and reasoning. A good answer sounds like this. What I think: water in joined containers settles at the same level, whatever their width. What I saw: the two marks were within a few millimetres, the funnel made no difference, and the bubble spoiled it. Why: water at the same depth has the same push, so if one side were higher it would be pushed down until the push was equal. For the last question: a mason holds one end of the hose at the top of each wall and waits until the water is still. If the water stands at the same height in both ends, the two walls are level. If not, the wall with the lower water level is the higher one.",
      "think": "How could a mason use this hose to check that the tops of two walls in a house are at the same height?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Same Level: mark a level line on a wall with a hose\": clear plastic hose about 4 metres long, bucket or large bowl of water, kitchen funnel, masking tape, tape measure, helper, long wall with a flat floor. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1216,7 +1218,8 @@
      "think": "Name two things, besides the height of the tap, that could change how fast it fills a bottle.",
      "parent": "The answer is no, it was not a fully fair test. Taps have pipes of different widths and different designs. Other taps may also be open at the same time. To make it fairer, close all the other taps. Then time the same tap at a busy time and at a quiet time. Two things besides height that change the speed are the width of the pipe and how many other taps are open."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Tap Survey: which tap fills a litre the fastest?\": 1 litre bottle or measuring jug, stopwatch or a phone timer, bucket, notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1340,7 +1343,8 @@
      },
      "think": "Where else have you seen a push travel through a liquid? Think of a brake, or a syringe."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Four Holes, One Squeeze: does a push spread through water?\": plastic bottle of 500 millilitres with a tight cap, compass point or thick needle, 4 small pieces of masking tape, jug of water, sink or a bathroom floor where water can run away, sheet of newspaper or a tray. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1443,7 +1447,8 @@
      "think": "Builders a thousand years ago did not know the rule of pressure. Why do you think they made dams thicker at the bottom anyway?",
      "parent": "They learned by experience. When a wall was too thin at the bottom, it cracked and failed there. Builders saw this, and they built the next wall thicker at the bottom. The rule came from many tries long before anyone wrote it down."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Draw the Push: arrows on a dam wall\": 2 sheets of plain paper and a ruler, pencil, phone or a book with pictures of a dam, your results from the three jets test. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1553,7 +1558,8 @@
      "think": "If you had a very long straw, do you think you could drink from a glass on the floor while standing on a roof? Why or why not?",
      "parent": "The air outside pushes the drink up the straw, and this push can lift water only about 10 metres. If the roof is higher than that, you could not drink from the glass on the floor, however hard you suck. On a lower roof it would still work."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Straw Trouble: is drinking sucking or pushing?\": 3 straws, glass of water or juice, pin or a needle, small, cloth. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1686,7 +1692,8 @@
      "parent": "Fixing the syringe close to the hinge makes the arm swing wider but with less force. Fixing it far from the hinge gives more force but a smaller swing. This is a trade-off: you gain one and give up some of the other. For the big syringe question: the same pressure pushes on a bigger area, so you would push less hard on the small syringe than the big one pushes on the arm. You would have to push the small plunger farther, though.",
      "think": "If you used a big syringe on the arm and a small one for the control, would you need to push harder or less hard?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Syringe Arm: a robot arm worked by water\": 4 plastic syringes of 10 millilitres, 2 pieces of thin, bowl of coloured water, piece of strong cardboard, masking tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1794,7 +1801,8 @@
      "think": "If you wanted to squirt water as far as you could from a tall building, would you rather have a hole near the bottom of the tank, or near the top? Why?",
      "parent": "Near the bottom. The hole near the bottom has the most water above it. So the push is biggest there, and the jet is strongest."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Farthest Squirt\": 2 litre bottle with the cap off, compass point or thick needle, stool or upturned bucket, tape measure and strips of newspaper, jug of water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

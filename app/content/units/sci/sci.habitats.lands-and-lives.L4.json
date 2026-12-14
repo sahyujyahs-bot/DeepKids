@@ -1386,7 +1386,8 @@
      "parent": "What this test cannot tell: it cannot show how wind, snow, cost, the material of the roof or the skill of builders change the choice. Scientists and builders still weigh these things up. The test also cannot show how long a roof lasts.",
      "think": "If rain were the only thing that mattered, would every roof be the same? What else matters?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Roof and Rain Test: how does the tilt of a roof change what the rain does?\": stiff board about 30 by 20 centimetres, old thick cotton cloth, 2 clips or rubber bands, baking tray or a deep steel plate, books, tablespoon, small steel cup or glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1462,7 +1463,8 @@
      ],
      "think": "Which food on your plate has travelled the farthest?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Where did my plate grow? Trace a meal to its land\": paper and coloured pencils, plate or a picture of today's meal. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1526,7 +1528,8 @@
      ],
      "think": "Which meal near you follows from the land in the same way?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Punjab plate: from soil to table in five steps\": paper cut into 5 cards, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1591,7 +1594,8 @@
      ],
      "think": "What would your own place's strip look like?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Rain strips: a year of rain shown as paper\": chart paper or old newspaper cut into strips 3 centimetres wide, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1665,7 +1669,8 @@
      "adult": false,
      "think": "Which box in your own row would change most if you moved to another land?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The four lands side by side: fill the same seven boxes\": big sheet of paper, ruler and coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1743,7 +1748,8 @@
      "adult": false,
      "think": "If you added a new feature to your land, what else would change?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Design a land of your own: features, benefits and difficulties\": big sheet of paper, coloured pencils, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1812,7 +1818,8 @@
      ],
      "parent": "Many festivals also carry meanings from history and faith that the land does not explain. Speak of what your family keeps, and ask no one to worship."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A festival wheel: when each land celebrates\": sheet of paper, plate or a bowl, coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a7",
@@ -1876,7 +1883,8 @@
      ],
      "think": "If ways of life keep changing, what does 'traditional' mean?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ask someone: what has changed in what we eat, wear and build?\": paper and a pencil, older neighbour. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a8",
@@ -1958,7 +1966,8 @@
      ],
      "parent": "Expect the smooth slope to give muddier water. If the steps wash away too, make the ridges higher and firmer. Landslides still happen on terraced slopes in heavy rain, so steps help and do not make a hill safe."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Terraces: do steps stop a slope washing away?\": baking tray or a deep tray, 2 cups of damp soil or damp sand, 2 books, small cup and a spoon, clear glass or two small clear cups, jug of water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2105,7 +2114,8 @@
      ],
      "think": "What would your table look like if you could eat only food grown within 50 kilometres?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Where in India did my week's food grow? A five-day food map\": notebook, pencil and coloured pencils, sheet of paper with a large hand-drawn outline of India, packets. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2209,7 +2219,8 @@
     "Make a wide sloping apron around the cup, like a kund, so that the cup catches rain that falls beside the roof.",
     "Add a lip to the gutter that curls back, so splashes drop into the cup instead of out."
    ],
-   "your_turn": "Design your own rain catcher and test it. What did you change that caught more? What would a real family need to add so the water stays clean and safe to use?"
+   "your_turn": "Design your own rain catcher and test it. What did you change that caught more? What would a real family need to add so the water stays clean and safe to use?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Catch the rain: a roof that fills a tank\": board 30 by 20 centimetres, paper, small cup, books. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "buy": [

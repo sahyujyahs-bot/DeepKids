@@ -912,7 +912,8 @@
      ],
      "think": "Where does your eating begin: in your mouth, or earlier?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Chew Count Test: how many chews does a carrot need?\": one carrot, carrot cooked soft earlier, plate and two katoris, tissues, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1005,7 +1006,8 @@
      ],
      "think": "What else could do the chewing for you, besides your teeth?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Mash it for a toy baby\": ripe banana, plate and a spoon, doll or a soft toy as the pretend baby, tissue and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1091,7 +1093,8 @@
      "adult": false,
      "think": "Is a mouth with a gap any less good at enjoying food?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My mouth map: count and draw your teeth\": small mirror, paper, torch or a bright window. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1163,7 +1166,8 @@
      "adult": false,
      "think": "Where does your eating really begin?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Who cooked my lunch before I did? A food chain drawing\": large sheet of paper, crayons or pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1259,7 +1263,8 @@
      "parent": "In a real choking emergency, a grown-up acts and calls 112. A child fetches a grown-up first.",
      "think": "Who do you call if a person cannot cough, speak or breathe?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The straw and the dough ball: why some foods are risky\": drinking straw, small piece of atta dough or clay, blunt table knife. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1345,7 +1350,8 @@
      "adult": false,
      "think": "How does it feel to be helped well? How does it feel to be rushed?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Feeding with respect: practise with a soft toy\": soft toy or a doll, spoon and a small katori, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1455,7 +1461,8 @@
      ],
      "think": "Which grain have you never tried, and what would you like to taste?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Where does my plate come from? A three-day staple trace\": sheet of paper, packet or label from the kitchen, crayons and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1568,7 +1575,8 @@
     "Roll a paper rim around a plate, so that food stays on it and can be scooped easily.",
     "Ask the person what flavours they enjoy, and make the soft food as tasty as the hard food they used to eat."
    ],
-   "your_turn": "Design your own meal and spoon for a person you think of. What did you change that helped most? Who decides what is the best meal?"
+   "your_turn": "Design your own meal and spoon for a person you think of. What did you change that helped most? Who decides what is the best meal?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A meal and a spoon for a person with few teeth and a weak grip\": spoon, cooled curd rice, cloth strip, damp kitchen cloth, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

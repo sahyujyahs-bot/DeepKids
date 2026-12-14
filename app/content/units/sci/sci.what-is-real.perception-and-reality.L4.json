@@ -1133,7 +1133,8 @@
      "adult": false,
      "think": "Was any shadow false? What was it true of?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Shadow Screen test: name ten objects from their shadows\": battery torch or a phone torch, white or light cotton bedsheet or thin cloth, ten household objects, cloth or bag, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1255,7 +1256,8 @@
      "adult": false,
      "think": "Was your eye wrong about the coin, or about the light?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Coin That Comes Back: how light bends at water\": steel katori or bowl at least 5 centimetres deep, one-rupee coin, small piece of clay or a dab of tape, plastic tumbler of water and a steel spoon, small plastic jug or tumbler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1362,7 +1364,8 @@
      "kid": "Draw both views. Write what each shows and hides.",
      "adult": false
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Shadow puppets: see a deer from the front and from behind the cloth\": stiff paper or thin card from a cereal box, pencil, ice-cream stick and tape, white bedsheet or cloth hung on a rope, torch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1430,7 +1433,8 @@
      "adult": false,
      "think": "Is the glow real if only the phone can see it?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Light you cannot see: a phone camera and a TV remote\": TV remote that works with batteries, phone with a camera. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1510,7 +1514,8 @@
      "adult": false,
      "think": "Is any one of them lying?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One part only: guess the hidden object by touch\": cloth bag or a pillowcase with a small hole cut at the side, six household objects, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1630,7 +1635,8 @@
      ],
      "think": "Your eye has a lens that makes the picture both bright and sharp. Why might that help a living being?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The pinhole box: see the world upside down\": shoebox or a cardboard box about 25 centimetres long, tracing paper or kitchen butter paper, black paper or a black bin bag, pin or needle, dark cloth, torch and a paper letter F stuck. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1732,7 +1738,8 @@
     "Use one torch and a small flat mirror to bounce a second view onto the same cloth.",
     "Add a size clue: hold a ruler beside the object so that the guesser can compare sizes in the shadow."
    ],
-   "your_turn": "Choose ten new objects that are very hard to tell apart with two shadows. Say which third view you would add."
+   "your_turn": "Choose ten new objects that are very hard to tell apart with two shadows. Say which third view you would add.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The fewest views: a shadow screen that tells ten objects apart\": torch or two, two white or light cotton sheets, large sheet of white paper or card, ten household objects from the Shadow Screen test, tally sheet and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

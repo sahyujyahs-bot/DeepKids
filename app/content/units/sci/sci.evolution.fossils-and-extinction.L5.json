@@ -1019,7 +1019,8 @@
      "think": "If you ran this world a hundred times, in how many would the mammals end with the most squares?",
      "context": "This is the last step of the Empty Board Test. You say what your two runs show about how a world refills after a mass extinction."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Empty Board Test: after a mass extinction, who fills the world again?\": sheets of plain paper, pencil, coin, die. If you have none. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1210,7 +1211,8 @@
      "think": "Is the first fossil of a species the first animal of that species? What would the die say?",
      "context": "This is the last step of the Last Fossil Test. You say what your cliffs show about reading the end of a species from fossils."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Last Fossil Test: if five species died on the same day, would the rocks show it?\": sheet of plain or ruled paper, pencil, die. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1303,7 +1305,8 @@
      "parent": "Good questions to hear: Did they all die at once? Who was the first? Will we end too? The unit takes up each of these.",
      "context": "This is the last step of the Hundred Squares. You ask why the world is still full of life if nearly every species ends."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Hundred Squares: how many of all the species that ever lived are alive today?\": page from a squared maths notebook, pencil and one colour pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1402,7 +1405,8 @@
      "parent": "Things to notice: the gaps are uneven, so extinctions do not come on a timetable. Trilobites crossed two red lines. Ammonites crossed three. Mammals and big dinosaurs began at almost the same time.",
      "context": "This is the last step of Five Marks on a Paper Road. You read the finished strip and say what you notice."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Five Marks on a Paper Road: a time line of the mass extinctions\": sheet of A4 paper, sticky tape or glue, ruler of 30 centimetres, scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1496,7 +1500,8 @@
      },
      "context": "This is the last step of Three Rules for Survival. You compare each rule's guesses with what really happened and count how often each rule was right."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Three Rules for Survival: test them against thirteen real cases\": sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1568,7 +1573,8 @@
      "parent": "A species found again is nearly always very rare. Finding one is the start of the work to protect them.",
      "context": "This is the last step of Gone, Gone From Here, or Found Again? You ask how anyone can be sure that a species is extinct."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Gone, Gone From Here, or Found Again? Seven case files\": sheet of paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1650,7 +1656,8 @@
      "parent": "477 divided by 9 is 53. At 8 in each 100 years, 477 losses would take about 60 lots of 100 years, which is 6,000 years. 477 out of 40,000 is about 1 in 84. So the rate is far above normal, and most species are still alive. Both facts matter. A mass extinction means about 3 in 4 gone. That is why some scientists say one has begun, and others say it can still be prevented.",
      "context": "This is the last step of Fifty Times Faster. You compare the real losses with the normal number, and work out what the difference means."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Fifty Times Faster: work out today's extinction rate on squared paper\": page from a squared maths notebook, pencil and two colour pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1836,7 +1843,8 @@
      "parent": "Most of the dry seeds should have sprouted, as if nothing had happened. The pale seedlings should be turning green. This is why the first plants after the strike grew from spores and seeds, and why animals who could eat seeds had food.",
      "context": "This is day 8, the last day of the Dark Week. You see which group came through the dark time, and what that says about the months after the asteroid strike."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Dark Week: who gets through a time without sunlight?\": whole green moong seeds, small steel plates or bowls, pieces of clean cotton cloth, cardboard box with a lid, paper envelope or a twist of newspaper, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1938,7 +1946,8 @@
      "parent": "One good plan can lose to luck in a single try. If there is time, run each plan twice. A real scientist searches the same layer in many cliffs and digs more rock from the layers just below the boundary.",
      "context": "This is the last step of the Thirty-Roll Search. You compare your own search plan with the equal plan and explain the difference."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Thirty-Roll Search: plan a fossil hunt that gets closest to the truth\": die, paper, your results from the Last Fossil Test. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

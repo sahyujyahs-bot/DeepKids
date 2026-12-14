@@ -1162,7 +1162,8 @@
      "parent": "This test cannot tell us the best code for every word or for every pair of people. It used one beat, eight letters and four words. A more practised pair might get different results.",
      "think": "If you had a code for the whole alphabet, which letters would you give the shortest patterns?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Blink Code Test: which code is quicker, and which makes fewer mistakes?\": torch or a phone torch, 2 sheets of paper cut in half, pencil, phone with a stopwatch, partner: a grown-up, room that can be made dim. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1305,7 +1306,8 @@
      "parent": "This test shows that light can follow water. It cannot tell us why the light stays inside, or how far it could go. A real fibre does this with glass over thousands of kilometres.",
      "think": "If water can guide light round a bend, what else might do it?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Light in a water jet: does light follow a bend?\": clear plastic bottle of 1 litre or more, plain torch with a flat front, sink or a large tray, cold tap water, nail, sticky tape, cloth and a towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1397,7 +1399,8 @@
      "adult": false,
      "think": "With only on and off, could you name every word in a dictionary? What would you need?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How many patterns? Rows of light switches made of paper\": 8 small squares of paper or card, pencil, sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1504,7 +1507,8 @@
      "adult": false,
      "think": "How could a message get round a hill if light goes straight?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Straight-line cards: why the sender and the receiver must see each other\": 3 stiff cards, torch or a phone torch, pencil, folded cloth or a thick magazine, plain wall. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1595,7 +1599,8 @@
      "adult": false,
      "think": "Would a good code for your language be a good code for English?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Which letters does your language use most? Make your own short code\": newspaper, paper and a pencil, torch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1691,7 +1696,8 @@
      "adult": false,
      "think": "Who decides what the flashes mean? Where is the code?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Draw a message's journey: from your phone to the far side of the sea\": large sheet of paper, two coloured pencils, pencil, map of India. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1833,7 +1839,8 @@
      "parent": "Words a minute is 60 divided by the seconds. A word that takes 30 seconds is 2 words a minute. The result is not known beforehand.",
      "think": "What would you change about the code to send even faster?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Faster with practice: five days of sending words with light\": torch or a phone torch, long and short code sheet from the Blink Code Test, paper and a pencil, phone with a stopwatch, partner: a grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1936,7 +1943,8 @@
     "Use two torch colours with cellophane. One colour is for letters and one is for check flashes, so a check is never mistaken for a letter.",
     "Agree a slow single flash that means 'I did not get that. Say it again', so that the receiver can ask for a repeat at any moment."
    ],
-   "your_turn": "Make a check of your own, using a torch and a partner. Is there a check that is cheap, quick and also very hard to fool? What did you give up to get it?"
+   "your_turn": "Make a check of your own, using a torch and a partner. Is there a check that is cheap, quick and also very hard to fool? What did you give up to get it?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A code that can tell when a flash was lost\": torch or a phone torch, long and short code sheet, paper and a pencil, partner, piece of coloured cellophane or sweet wrapper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

@@ -1174,7 +1174,8 @@
      "adult": false,
      "think": "What length would give a period of 4 seconds? Check it against the rule."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Four-Times test: how much longer must a thread be to double the swing time?\": sewing thread, soft, masking tape or sticky tape, ruler of 30 centimetres, phone with a stopwatch, table edge, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1288,7 +1289,8 @@
      ],
      "think": "Why do you think a swing in a playground takes the same time whether a small child or a big child sits in it?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Weight, width and length: what changes the swing time, and what does not?\": thread, lump of clay or a few coins, phone with a stopwatch, ruler, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1380,7 +1382,8 @@
      "adult": false,
      "think": "What would make a better water clock: a larger hole or a smaller one?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The ghatika bowl: a water clock from a steel katori\": small steel katori or a thin plastic cup, bucket or large bowl of water, pin or a needle, phone with a stopwatch, towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1473,7 +1476,8 @@
      "adult": false,
      "think": "Why would a clock on a mountain, with this same pendulum, be a little slow?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A seconds pendulum: a thread that ticks once each second\": sewing thread and a soft light bob, measuring tape, masking tape, phone with a stopwatch, door frame. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1560,7 +1564,8 @@
      "adult": false,
      "think": "Why do a child and a grown-up have trouble walking side by side?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Legs as pendulums: your easy walking pace\": clear floor of about 5 metres, phone with a stopwatch, measuring tape, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1686,7 +1691,8 @@
      ],
      "think": "Could you use the line to find the length for a period of 3 seconds? What would it be?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Graph the rule: five lengths, one straight line and a prediction\": sewing thread, measuring tape, phone with a stopwatch, squared paper or a notebook with a ruler, calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1807,7 +1813,8 @@
     "Use a tied loop of thread that unwinds and drops a coin into a cup after the right number of swings.",
     "Make two pendulums of different lengths and use the time when they swing in step again as the signal."
    ],
-   "your_turn": "Design your own timer. Test it three times against a stopwatch. What did you change that made it more exact? What would it take to make it exact to 0.1 seconds?"
+   "your_turn": "Design your own timer. Test it three times against a stopwatch. What did you change that made it more exact? What would it take to make it exact to 0.1 seconds?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A pendulum timer that tells thirty seconds\": sewing thread and a soft light bob, masking tape, measuring tape or ruler, phone with a stopwatch, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

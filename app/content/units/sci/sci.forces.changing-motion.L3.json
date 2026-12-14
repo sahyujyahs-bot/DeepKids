@@ -1808,7 +1808,8 @@
      }
     ],
     "note": "These numbers are made up, to show what results can look like. Your numbers will be different."
-   }
+   },
+   "art": "A tidy flat-lay on a plain table of everything for \"The Clay Drop Test\": modelling clay or firm chapati dough, steel plate or a tile, 30 cm ruler and a measuring tape, pencil and the results table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1965,7 +1966,8 @@
      "how": "e2"
     }
    ],
-   "context": "This is a drop test. You drop the same heavy ball onto six different things, like a biscuit, dough and a sponge. Then you sort them by what they did."
+   "context": "This is a drop test. You drop the same heavy ball onto six different things, like a biscuit, dough and a sponge. Then you sort them by what they did.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Squash, Spring Back or Break?\": biscuit, sheet of newspaper rolled into a tube about 40 cm tall, cricket ball, steel plates or tiles. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -2131,7 +2133,8 @@
      }
     ],
     "note": "These numbers are made up. Your numbers will be different."
-   }
+   },
+   "art": "A tidy flat-lay on a plain table of everything for \"Wet Ball Prints: catching a bounce\": tennis ball, shallow bowl of water, sheets of newspaper or brown paper, ruler and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -2224,7 +2227,8 @@
      "think": "Why is it useful that chapati dough stays flat after you roll it?"
     }
    ],
-   "context": "In this activity you change the shape of a ball of dough in every way you can: squash, stretch, twist and bend. Then you compare it with a springy sponge. You will find out why dough is good for making a diya and a sponge is not."
+   "context": "In this activity you change the shape of a ball of dough in every way you can: squash, stretch, twist and bend. Then you compare it with a springy sponge. You will find out why dough is good for making a diya and a sponge is not.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Shape the Dough\": ball of chapati dough or play dough, rolling pin, kitchen sponge or a rubber ball. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2332,7 +2336,8 @@
      "how": "a2"
     }
    ],
-   "context": "In this activity you draw lines on a sponge and bend it to see what happens inside a bend. You will find out why a ruler on its edge hardly bends."
+   "context": "In this activity you draw lines on a sponge and bend it to see what happens inside a bend. You will find out why a ruler on its edge hardly bends.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Bendy Sponge and the Standing Ruler\": long kitchen sponge or a piece of foam, marker pen, 30 cm plastic ruler, two tins or two stacks of books the same height. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2439,7 +2444,8 @@
      "how": "a3"
     }
    ],
-   "context": "In this activity you wring a wet towel, twist a lined paper strip, and twist cotton wool into a wick that can hold a bag of coins. You will find out why thread and rope are made by twisting."
+   "context": "In this activity you wring a wet towel, twist a lined paper strip, and twist cotton wool into a wick that can hold a bag of coins. You will find out why thread and rope are made by twisting.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Wring It, Twist It, Make a Rope\": small towel and a bucket of water, cotton wool, strip of paper with lines drawn across it, small plastic bag with handles. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2521,7 +2527,8 @@
      "how": "a4"
     }
    ],
-   "context": "This is a kitchen puzzle. You bend dry spaghetti until it snaps, and count the pieces. Scientists only explained the result in 2005."
+   "context": "This is a kitchen puzzle. You bend dry spaghetti until it snaps, and count the pieces. Scientists only explained the result in 2005.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Spaghetti Puzzle\": handful of dry spaghetti or long dry noodles, large paper bag or a towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2611,7 +2618,8 @@
      "how": "a5"
     }
    ],
-   "context": "In this activity a grown-up bounces a laser beam off a mirror on a table. When you press the table, the dot on the wall moves. It shows that even hard things change shape."
+   "context": "In this activity a grown-up bounces a laser beam off a mirror on a table. When you press the table, the dot on the wall moves. It shows that even hard things change shape.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Is the Table Bending? (a laser and a mirror)\": small flat mirror, low-power laser pointer, table near a wall. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -2728,7 +2736,8 @@
      "think": "Which part of your paper Earth bulged out when it spun, and which parts flattened? The real Earth does the same."
     }
    ],
-   "context": "In this activity you push a towel into folds to see how the Himalayas were made. Then you spin paper rings on a pencil to see how the spinning Earth bulges."
+   "context": "In this activity you push a towel into folds to see how the Himalayas were made. Then you spin paper rings on a pencil to see how the spinning Earth bulges.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Make Mountains, Squash a Planet\": towel or a dupatta, two strips of paper, pencil and sticky tape, toy shell or a button. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2876,7 +2885,8 @@
      "how": "p1"
     }
    ],
-   "context": "In this 3-day project you measure your height at bedtime and again as soon as you wake up. You find out that your own body changes shape every day."
+   "context": "In this 3-day project you measure your height at bedtime and again as soon as you wake up. You find out that your own body changes shape every day.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Am I Taller in the Morning?\": measuring tape and a strip of paper taped upright, hardback book, pencil and the results table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2993,7 +3003,8 @@
      "how": "c1"
     }
    ],
-   "context": "This is an engineering challenge. You make one sheet of paper hold as many coins as possible over a gap, by changing its shape."
+   "context": "This is an engineering challenge. You make one sheet of paper hold as many coins as possible over a gap, by changing its shape.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Paper Bridge\": one sheet of A4 paper, two books of the same thickness, pile of one-rupee coins, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -3084,7 +3095,8 @@
     }
    ],
    "context": "This is an engineering challenge. You protect a raw egg dropped from 1 metre, using things that squash so the egg doesn't have to.",
-   "safety": "Raw egg can carry germs. Wash your hands after handling it, and clean the floor."
+   "safety": "Raw egg can carry germs. Wash your hands after handling it, and clean the floor.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Save the Egg\": raw eggs, newspaper, measuring tape, old sheet or newspaper on the floor. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

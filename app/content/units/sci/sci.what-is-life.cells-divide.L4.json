@@ -940,7 +940,8 @@
      "wait": "Wait one more day.",
      "context": "In this step, you measure for the last time, find the average growth for each plate, and explain what it shows."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Cut the Tip: where does a root grow?\": small handful, 2 flat plates or steel katoris with flat bottoms, kitchen tissue or a clean cotton cloth, small pair of scissors, ruler marked in millimetres, pen and sticky labels or paper marked A and B, water spray bottle or a spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1084,7 +1085,8 @@
      },
      "context": "In this step, you measure the gaps and find where the growing happened."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Dots on a Root: how far does the growing zone reach?\": 4 sprouted moong seeds with straight roots at least 20 millimetres long, fine-tip waterproof marker, toothpick and a little kajal or ink, ruler marked in millimetres, plate, magnifying glass, card or paper with a ruler line drawn on it. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1175,7 +1177,8 @@
      },
      "context": "In this step, you extend the pattern to see how many doublings it takes to make a body."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Fold and Count: how fast does doubling grow?\": 2 large sheets of newspaper or one sheet of A4 paper, pencil and a marker, calculator or a pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1265,7 +1268,8 @@
      "think": "DNA is like a ladder, and each side of the ladder can rebuild the other. Why does the cell unzip the ladder before copying?",
      "context": "In this step, you write the partner strand and use it to rebuild the code, which is how DNA is copied."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Copy Machine: can you copy a long code without a mistake?\": 2 sheets of paper, clock or a timer on a phone, parent or a friend. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1357,7 +1361,8 @@
      },
      "context": "In this step, you lift flakes of skin with tape and look at them."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Skin Flakes: catch some of your own cells\": clear sticky tape, sheet of black paper or dark cloth, magnifying glass, mirror or window light. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1469,7 +1474,8 @@
      "context": "In this step, you pull the copies apart into two bowls, and see what happens if the sharing goes wrong."
     }
    ],
-   "safety": "Use blunt child scissors, or let a grown-up cut the strips. Keep tape and rubber bands away from the mouth."
+   "safety": "Use blunt child scissors, or let a grown-up cut the strips. Keep tape and rubber bands away from the mouth.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Paper Chromosomes: act out how one cell becomes two\": 12 strips of coloured paper or card, tape or rubber bands, 2 plates or bowls, long piece of string, pen, pair of scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1586,7 +1592,8 @@
      "wait": "Wait until day 14.",
      "context": "In this step, you finish the project and explain what pinching did."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Pinch the Tulsi: what happens when you pinch a growing tip?\": tulsi, 2 pieces of coloured thread, ruler marked in centimetres, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1679,7 +1686,8 @@
      "wait": "Wait two days.",
      "context": "In this step, you measure again and explain which home was best."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Longest Root: design the best home for a growing root\": moong sprouts with tiny roots, plates, kitchen tissue, steel lunch box or a cardboard box, spray bottle or a spoon, ruler and thread. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

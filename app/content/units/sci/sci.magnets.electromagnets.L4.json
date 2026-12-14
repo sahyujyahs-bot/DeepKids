@@ -1233,7 +1233,8 @@
       "why": "The nail lifted pins only while the current flowed. When you took the wire off the cell, the current stopped, and most of the nail's magnetism went."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Nail Magnet Test: how many pins does a nail lift with 20, 40 and 60 turns of wire?\": iron nail about 8, thin insulated wire, fresh 1.5-volt AA or D cell, steel pins, sticky tape, pencil, small piece of sandpaper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1360,7 +1361,8 @@
      "parent": "A motor swaps the poles of its coil at just the right moment each turn, so that it is always pushed round. Your test shows the swap.",
      "think": "If you could swap the poles very fast, what would happen to a magnet standing near the nail?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Turn the cell round: do the poles of the electromagnet swap?\": nail with a coil of 40 turns from the Nail Magnet Test, fresh 1.5-volt AA or D cell, small compass, sticky tape, steel pins. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1719,7 +1721,8 @@
      "parent": "The needle should slowly turn to lie north and south. If it does not, stir the water gently and move the bowl away from steel. Dry the needle and put it away in a safe place.",
      "think": "How did you make a compass with a needle, a magnet and a leaf?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Stroke a needle into a magnet and float it as a compass\": steel sewing needle, bar magnet or another strong magnet, bowl of water, small piece of dry leaf, stapler pins or small steel pins, small compass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1808,7 +1811,8 @@
      "parent": "A ceiling fan, a mixer and a pump have a motor with coils of wire, which are electromagnets when current flows. Do not take them apart.",
      "think": "Where in the home is a magnet that has to switch on and off?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Magnet hunt at home: which things hold a paper clip?\": steel paper clip or a stapler pin, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1928,7 +1932,8 @@
      "parent": "Joining the cell was the only change, so the current must have caused the swing. With no current, the wire did nothing.",
      "think": "If a wire with a current can turn a needle, what do you think happens if many turns are wound together?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ørsted's test: a compass beside a wire with a current\": small compass, thin insulated wire about 1.5 metres long, fresh 1.5-volt AA or D cell, sticky tape, sandpaper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2017,7 +2022,8 @@
      "parent": "Scientists measure the field at every point and cannot finally say what a field is made of. This is a good question to leave open. Never lift the paper and let the filings touch the magnet, since they are very hard to clean off.",
      "think": "What do you think is in the gap between the magnet and the filings?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"See a magnetic field: iron filings on paper above a magnet\": bar magnet or a strong magnet, iron filings, sheet of thin paper, tray or a large plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2156,7 +2162,8 @@
      "parent": "The result will differ for each needle. A gentle shake may change very little. If the needle lost its pull, stroking it again restores it. If it lost nothing, that is also a result worth writing down.",
      "think": "Why can a stroked needle be a permanent magnet while a nail in a coil is a temporary one?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Three days of magnets: which magnet keeps its pull?\": two steel sewing needles, bar magnet or a strong magnet, iron nail with a coil of 40 turns of wire, fresh 1.5-volt AA or D cell, stapler pins or small steel pins, small compass, small lidded plastic box. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2283,7 +2290,8 @@
     "Use a permanent magnet to attract the steel and an electromagnet to drop it, and compare the two for lifting and for dropping.",
     "Add a pin counter: a card with squares, one for each pin lifted, and race against a friend's crane."
    ],
-   "your_turn": "Invent your own crane from things at home and test it against the plain nail crane. What did you change, what stayed the same and what did you find?"
+   "your_turn": "Invent your own crane from things at home and test it against the plain nail crane. What did you change, what stayed the same and what did you find?",
+   "art": "A tidy flat-lay on a plain table of everything for \"The scrap-yard crane: lift the iron, move it and drop it, and leave the rest\": iron nail or bolt, thin insulated wire about 2 metres long, one or two fresh 1.5-volt cells, ruler or stick, sticky tape, heap items: pins or clips, two plates. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

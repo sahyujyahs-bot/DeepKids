@@ -1123,7 +1123,8 @@
      ],
      "think": "Why do you think the cell does not use longer words?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Why three bases? Count all the possible words\": four coloured pencils, paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1227,7 +1228,8 @@
      "parent": "The first three DNA bases are T A C. The strand is T A C C C G T T T G G G C T T A C C A T T.",
      "think": "Why does the cell make an RNA copy and not read the DNA directly?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Build a protein from a messenger RNA strip\": strip of paper with a messenger RNA written on it, coloured paper clips, string or a long strip of card, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1325,7 +1327,8 @@
      ],
      "think": "Is anything about you only DNA?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"DNA, surroundings or both? Sort twelve things\": twelve small slips of paper, three sheets of paper labelled Mostly DNA, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1436,7 +1439,8 @@
      ],
      "think": "What did Franklin have to know before she could read the pattern?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A helix and its shadow: guess the shape from the pattern\": torch that runs on cells, coil made by winding a pipe cleaner or thin wire round a pencil and sliding it off, straight pencil, bangle or a ring of card, plain wall in a dim room, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1610,7 +1614,8 @@
      "think": "What other thing could you change to test your idea about the cuttings?",
      "wait": "Do this on day 14"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Same plant, different light: two cuttings grown in sun and in shade\": money plant, two clear jars or cut plastic bottles, bright window sill, ruler, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1728,7 +1733,8 @@
     "Copy twice, then compare the two copies. Where they differ, one of them is a mistake.",
     "Read the colours aloud in groups of three, as a ribosome reads codons."
    ],
-   "your_turn": "Design your own copying and checking system. Draw it, test it on a new strip and say what mistakes it catches and what it misses."
+   "your_turn": "Design your own copying and checking system. Draw it, test it on a new strip and say what mistakes it catches and what it misses.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Copy it with no mistakes: design a checking system\": paper strips with 40 empty boxes, coloured pencils in four colours, timer on a phone, second person, card with a window cut out. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "buy": [
@@ -3064,7 +3070,8 @@
      ],
      "parent": "If the hurried builder makes no mistake, a grown-up colours one box wrong on purpose in one strand, then copy that strand again. The wrong box will be copied. Real cells check their copying, so mistakes are very rare."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Half a Ladder Is Enough: copying a paper DNA ladder\": plain paper of A4 size or bigger, coloured pencils or crayons in 4 colours: red, ruler, scissors, sticky tape, timer on a phone, second person. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -3192,7 +3199,8 @@
      ],
      "think": "What other food would you test, and what do you think would happen?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Rice and Spit: an enzyme at work\": plain cooked rice that is fresh and cool, small spoon, glass of plain water, timer on a phone, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

@@ -1005,7 +1005,8 @@
      "adult": false,
      "parent": "Count the lids and clay lumps so that none is left on the floor."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Slow-Side Turn: do two joined lids turn towards the slower ground?\": two bottle or jar lids of the same size, new pencil, two lumps of modelling clay or atta dough, paper tape or strong sticky tape, steel tray or a hardback book, thin cotton towel, smooth tiled floor with 2.5 metres of clear space. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1130,7 +1131,8 @@
      "adult": false,
      "parent": "Count the marbles so that none rolls under the furniture."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two Tracks in the Kadhai: do neighbours falling together drift together?\": big steel kadhai or deep steel bowl about 25, flat steel tray or thali, two marbles of the same size, 2 spoons of flour or atta, ruler, book, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1253,7 +1255,8 @@
      "parent": "Check the floor and the tub for the marble before you pack up.",
      "think": "Is a model with three faults still worth using? When?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sheet and Orange: the stretched-blanket model and its three faults\": stretchy cloth such as an old T-shirt, plastic tub or bucket with a rim about 25, 2 strong rubber bands or tape, orange, marble, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1343,7 +1346,8 @@
      "parent": "The answer is about 30,000 centuries, which is about 3 million years.",
      "think": "Why is such a small turn worth measuring at all?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Mercury's Rosette: draw an orbit that turns a little each lap\": piece of thin card, scissors, sheet of plain paper, pencil, calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1439,7 +1443,8 @@
      "adult": false,
      "think": "If you wanted a spot free of shaking, how would you make one?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ripple Spots: find the quietest corner of your home\": steel bowl with about 2 centimetres of water, torch with batteries, steel spoon, folded blanket or thick towel, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1589,7 +1594,8 @@
      "adult": false,
      "parent": "There is no single right answer. Look for a reason."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Wall Timeline: a week of gravity's helpers and tests\": two sheets of A4 paper taped end, ruler and a pencil, three coloured pencils, paper tape, squared paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1701,7 +1707,8 @@
     "Lay a rough doormat for a strong turn and a thin cloth for a gentle one, so that the slowing grows along the path.",
     "Lay a few paper strips at a slant, one after another, so that the pair is turned in small steps."
    ],
-   "your_turn": "Design your own floor plan, test it five times, and draw the plan. Say what you learned about how a path leans towards a slow side."
+   "your_turn": "Design your own floor plan, test it five times, and draw the plan. Say what you learned about how a path leans towards a slow side.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Steer Without Steering: make a pair of lids curve to a target\": pair of lids from the Slow-Side Turn, slope: a tray on two books, thin towel, paper cup as the target, paper tape, measuring tape or ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

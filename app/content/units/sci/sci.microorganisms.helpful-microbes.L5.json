@@ -1085,7 +1085,8 @@
      },
      "context": "This is the last step of the Salt Ladder. Here you draw a bar chart of when each glass of dal water spoiled, and explain what the chart shows."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Salt Ladder: how much salt stops dal water from spoiling?\": toor dal or moong dal, water, fine table salt, clear glasses or clean glass jars, saucers or small plates, measuring cup, teaspoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1324,7 +1325,8 @@
      "wait": "Check the thinned glass once a day for three more days",
      "context": "This is the last step of Thick or Thin. The thick jaggery syrup did not ferment. So here you add water to one spoon of that syrup and see whether it ferments now."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Thick or Thin: can jaggery water be too sweet to spoil?\": jaggery, drinking water at room warmth, hot water, atta, clear glasses or small clean jars, pieces of thin cotton cloth and rubber bands, tablespoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1527,7 +1529,8 @@
      },
      "context": "This is the last step of Sun-Dried Tomato. Here you work out how much water left the dried tomato slices, and explain why the sealed slices spoiled."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sun-Dried Tomato: how much of a tomato is water?\": firm, knife and a cutting board, steel plate, thin cotton cloth or a net food cover, small clear jar with a lid, kitchen scale. If you have none, sunny window sill or balcony. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1629,7 +1632,8 @@
      },
      "context": "This is the last step of the Longest-Lasting Shelf. Here you compare foods that spoil fast with foods that keep, and look for the difference."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Longest-Lasting Shelf: which foods keep, and what are they like?\": your own kitchen shelves and fridge, notebook page and a pencil, food packets with a 'best before' line on the label. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1716,7 +1720,8 @@
      },
      "context": "This is the last step of Count the Hurdles. Here you compare how many hurdles each preserved food uses."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Count the Hurdles: read a pickle jar, a jam jar and a sauce bottle\": preserved foods with labels, notebook page and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1816,7 +1821,8 @@
      },
      "context": "This is the last step of the Snap Test. Here you snap three biscuits that spent the night in a dabba, on a plate and beside a damp cloth."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Snap Test: does dry food stay dry?\": crisp, small airtight dabba, two plates and a large bowl, small damp cloth. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1916,7 +1922,8 @@
      },
      "context": "This is the last step of the Preserving Map of India. Here you ask an older person about your own family's preserved foods and add them to the map."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Preserving Map of India\": large sheet of paper and pencils or crayons, atlas or a map of India, list of twelve foods in the first step, older person. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2014,7 +2021,8 @@
      },
      "context": "This is the last step of Thirty Plants. Here you count the different plants you ate in three days and compare the total with your guess."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Thirty Plants: what do my gut microbes get to eat?\": notebook page and a pencil, your own meals. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2161,7 +2169,8 @@
      },
      "context": "This is the last step of My Own Keeping Trial. Here you rank four jars of grated carrot and write a one-page report on which method kept the carrot best."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Own Keeping Trial: design a test and write a report\": carrot, small clear jars or glasses with covers, kitchen things, tablespoon, sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2259,7 +2268,8 @@
      "wait": "Leave the packed item for 12 hours",
      "context": "This is the last step of the Train Tiffin. Here you make one item from your journey plan and check how it keeps for 12 hours without a fridge."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Train Tiffin: food for 33 hours with no fridge\": paper and a pencil, your notes on which hurdles keep which foods, older person who has packed food, for the test: the ingredients. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2361,7 +2371,8 @@
      "wait": "Leave both cloths for one hour",
      "context": "This is the last step of the Fly-Proof Dryer. Here you test your dryer against an open plate, using two equal pieces of wet cloth."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Fly-Proof Dryer: dry faster than an open plate\": cardboard box or a shoe box, thin cotton cloth, black paper or a black cloth, sticks, tape, two pieces cut from one old cotton cloth, teaspoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

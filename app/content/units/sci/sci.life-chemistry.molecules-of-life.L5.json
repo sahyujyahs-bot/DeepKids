@@ -1343,7 +1343,8 @@
       "why": "The water dried away, so any lasting spot on the other squares must come from something else in the food. If you chose the second, look at the squares with fat and see that the paper does show spots."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Paper Window Test: which foods leave a see-through spot?\": plain white paper, groundnuts, grated coconut, ghee, cooked rice, boiled dal, piece of banana. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1507,7 +1508,8 @@
       "why": "Acid undoes the working shape of a protein and the chains clump. Nothing is used up and nothing turns into sugar. If you chose the first, ask where the protein went."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Acid and a protein: why hot milk splits\": milk, steel pan, steel katoris or cups of 100 millilitres, fresh lemon juice, vinegar, spoons, clean cloth or a tea strainer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1616,7 +1618,8 @@
      ],
      "think": "When you eat starch and make a protein, what stays the same, and what changes?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Garland chains: build starch and a protein, take them apart, build again\": beads or small paper circles in 4 colours, thread or string, pencil, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1710,7 +1713,8 @@
      ],
      "think": "If an enzyme can cut starch in your mouth, what else might your body use enzymes for?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Chew plain rice for a minute: does an enzyme in your spit make it sweet?\": plain cooked rice, clock or a timer, cup of water, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1816,7 +1820,8 @@
      ],
      "think": "If a cell's membrane were made of a molecule with no water-loving end, what would go wrong?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Oil, water and soap: why lipids need a two-ended molecule\": clear plastic bottle with a lid, water, cooking oil, dishwashing liquid, spoon and a clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1905,7 +1910,8 @@
      ],
      "think": "A food label groups molecules into three lists. What does it leave out about how the food is made or what the food does for a body?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Read a food label: the families on a packet\": three food packets or bottles with labels, paper and a pencil, coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2042,7 +2048,8 @@
      "think": "Hot milk and lemon juice made lumps in minutes. Curd took a whole night. What is the same, and what is different?",
      "wait": "Leave the cloth for one hour."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"From milk to curd: bacteria turn milk into acid and proteins clump, three days\": milk, spoon of fresh curd from a shop or a home kitchen, clean steel or glass bowls with lids or plates, pan, clean muslin cloth or a tea strainer, measuring cup with millilitres, teaspoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2155,7 +2162,8 @@
     "Roast makhana, which is light, and mix it with roasted chana.",
     "Pack a small packet of roasted gram flour mix that can be shaped into balls with a little water on the trail."
    ],
-   "your_turn": "Make your own trek bag from foods at home. Weigh it or add up the grams from the labels. What did you change to make it lighter or to give more lasting energy? Could a very different bag be as good?"
+   "your_turn": "Make your own trek bag from foods at home. Weigh it or add up the grams from the labels. What did you change to make it lighter or to give more lasting energy? Could a very different bag be as good?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A light trek snack bag with energy that lasts\": food labels or packets from the kitchen, paper and a pencil, calculator or a phone, kitchen scale. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

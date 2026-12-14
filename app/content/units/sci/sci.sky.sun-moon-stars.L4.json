@@ -1281,7 +1281,8 @@
      "parent": "The gap grows by 11 each year because a year of the seasons is about 365 days and 12 Moon months are about 354. After 3 years the gap of 33 squares is more than one whole Moon month of 29 or 30. That is why calendars add a thirteenth month. This test cannot tell us how best to fix the gap. People chose different ways, and the next cards give them. It also uses 30 and 29 in turn, but real months vary a little around 29 and a half days.",
      "think": "If you ran the same count for 10 years, how big do you think the gap would grow, and what would you do about it?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Moon Count on a Year of Squares: do 12 Moon months fill a year?\": squared paper, pencil and a ruler, 3 coloured pencils, second person. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1389,7 +1390,8 @@
      "think": "If the Moon were a flat disc and not a ball, would you still see a crescent? How could you test that?"
     }
    ],
-   "safety": "Use a battery torch or phone torch, never the Sun. Do not shine the torch into anyone's eyes."
+   "safety": "Use a battery torch or phone torch, never the Sun. Do not shine the torch into anyone's eyes.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Torch and the Ball: is the Moon's shape made by the Earth's shadow?\": small battery torch or the torch on a phone, light-coloured ball, room that can be made dark, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1487,7 +1489,8 @@
      "mins": 20,
      "what": "Do the whole activity in one sitting."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Which clock? Read the dates and sort the festivals\": six date lists below, three paper labels: Sun, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1576,7 +1579,8 @@
      "mins": 20,
      "what": "Do the whole activity in one sitting."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Moon on the clock: when does the full Moon rise, week after week?\": sheet of paper and a pencil, ruler, clock face or a watch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1661,7 +1665,8 @@
      "mins": 20,
      "what": "Do the whole activity in one sitting."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The tide clock: when are the next high tides?\": paper and a pencil, clock face or a watch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1778,7 +1783,8 @@
      "adult": false,
      "think": "If you could put the dots of 20 years on the strip, which colours would fill the whole strip?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Five years of festival dates: which sky clock does each one follow?\": old wall calendars, strip of paper about 40 centimetres long and 5 centimetres wide, 3 coloured pencils, ruler, Indian festival calendar or panchang. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1883,7 +1889,8 @@
     "Mix two rules, using the 5-year rule most of the time and skipping one extra month every 30 years or so.",
     "Drop the Moon months altogether, as the Tamil and Malayalam calendars do, and keep only the Moon's tithis as a count within each Sun month."
    ],
-   "your_turn": "Write your own rule for extra months and test it over 19 years. How close did you get? What did you give up to make it easy to use?"
+   "your_turn": "Write your own rule for extra months and test it over 19 years. How close did you get? What did you give up to make it easy to use?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Mend the Moon calendar: choose when to add an extra month\": paper and a pencil, calculator or the sheets from the Moon count, squared paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

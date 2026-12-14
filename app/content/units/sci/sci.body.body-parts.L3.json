@@ -1742,7 +1742,8 @@
      "context": "This is the end of the bread test. Your child says what they found, using claim, evidence and reasoning."
     }
    ],
-   "problem": "Germs are far too small to see. But when germs land on damp bread, they grow, and after a few days they make spots you can see. So the spots on a slice of bread show us where germs were. In this test, hands that have been washed in different ways touch slices of bread, and you count the spots."
+   "problem": "Germs are far too small to see. But when germs land on damp bread, they grow, and after a few days they make spots you can see. So the spots on a slice of bread show us where germs were. In this test, hands that have been washed in different ways touch slices of bread, and you count the spots.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Bread Test: what do unwashed hands leave behind?\": slices of plain bread from one loaf or packet, small clear zip bags or plastic bags with tight knots, clean spoon, marker pen, soap and water, hand lens if you have one. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1842,7 +1843,8 @@
      "context": "This is the end of the sticky tape test. Your child says what they found, with claim, evidence and reasoning."
     }
    ],
-   "problem": "Your skin looks smooth and whole, but tiny bits of it flake off all the time. The flakes are too small to notice. Sticky tape can lift them off your skin, and dark paper makes them easy to see. In this test you collect flakes from three places on your body."
+   "problem": "Your skin looks smooth and whole, but tiny bits of it flake off all the time. The flakes are too small to notice. Sticky tape can lift them off your skin, and dark paper makes them easy to see. In this test you collect flakes from three places on your body.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Sticky Tape Skin: is your skin flaking off?\": clear sticky tape, sheet of black or dark blue paper, hand lens if you have one. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1968,7 +1970,8 @@
      "context": "This is the end of the egg test. Your child says what they found, with claim, evidence and reasoning."
     }
    ],
-   "problem": "Your teeth are covered in enamel, which is a hard mineral. An eggshell is a hard mineral too, though it is not the same as enamel. Vinegar is an acid, and so is the acid that germs in your mouth make from sugar. So an egg in vinegar is a rough model of what acid does to a tooth. In this test you cover one egg in toothpaste and see whether it protects the shell."
+   "problem": "Your teeth are covered in enamel, which is a hard mineral. An eggshell is a hard mineral too, though it is not the same as enamel. Vinegar is an acid, and so is the acid that germs in your mouth make from sugar. So an egg in vinegar is a rough model of what acid does to a tooth. In this test you cover one egg in toothpaste and see whether it protects the shell.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Egg That Brushed Its Teeth\": raw eggs, toothpaste, white vinegar, two clear glasses, spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -2073,7 +2076,8 @@
      "think": "Which part do you think has the most jobs?",
      "parent": "Skin has the most jobs. It keeps water in, keeps germs out, lets you feel touch, heat, cold and pain, and cools you down with sweat. The nose and the hands also do more than one job, so any answer with a reason is a good one."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Outside-Me Map\": big sheet of paper, crayons or sketch pens, small paper labels and tape, mirror. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2191,7 +2195,8 @@
      "think": "What other animals do you think have fingerprints?",
      "parent": "Koalas, chimpanzees and gorillas have fingerprints too."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Fingerprint Detective\": soft pencil, clear sticky tape, white paper, hand lens if you have one. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2299,7 +2304,8 @@
      ],
      "think": "Why do you think people most often miss their thumbs and fingertips when washing?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Oily Hands: water or soap?\": few drops of coconut, pinch of turmeric powder, soap, bowl of water, clock or a song. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2394,7 +2400,8 @@
      "kid": "Stand tall. Hold up your hand. Say No, loudly. Then walk away and find a grown-up.",
      "parent": "Children often find this funny. That is fine. Laughing helps it stick."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Trusted Hand\": paper and a pencil, crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2481,7 +2488,8 @@
      "say": "Name all the guards of your eyes. Which one did you see working today?",
      "kid": "Can you name four guards of your eyes? Point to each one on your face."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Blink Counter and the Eyebrow Test\": clock or phone timer, mirror, cup of water and a spoon, towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -2554,7 +2562,8 @@
      "parent": "Sometimes wax gets stuck and blocks hearing. Then a doctor removes it safely. Don't use oil, sticks or ear candles at home unless a doctor tells you to."
     }
    ],
-   "problem": "Earwax traps dust and tiny germs. Then it slowly moves out of the ear by itself, helped by your jaw moving when you chew and talk. In this play, you act out that slow journey. Then you see what a cotton bud does to the wax."
+   "problem": "Earwax traps dust and tiny germs. Then it slowly moves out of the ear by itself, helped by your jaw moving when you chew and talk. In this play, you act out that slow journey. Then you see what a cotton bud does to the wax.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Wax Escalator (act it out)\": long scarf or an old sari, few small balls of paper as dust. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2662,7 +2671,8 @@
      "say": "If nails grow about 3 millimetres a month, how often should we cut them?",
      "kid": "How far did your nail grow in two weeks? Work out how far it would grow in a year. Keep the same speed."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How Fast Do I Grow? The Nail Tracker\": nail cutter, 15 cm ruler with millimetres, dab of nail paint, notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2754,7 +2764,8 @@
      }
     }
    ],
-   "safety": "A grown-up makes the hole. A nail or skewer is sharp."
+   "safety": "A grown-up makes the hole. A nail or skewer is sharp.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Build a Tippy Tap\": 1 or 2 litre plastic bottle with its cap, string, two sticks, bar of soap with a hole in it, thick nail or skewer, bucket or large bowl under the bottle. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2842,7 +2853,8 @@
      "say": "Engineers always test, improve and test again.",
      "kid": "Change one thing. Test again. Was it better?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Eyebrows for a Robot\": cardboard box or a plastic bottle, two bottle caps, paper, spoon and a cup of water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

@@ -1013,7 +1013,8 @@
      "parent": "The test cannot tell which magnet is strongest in every way, only which one is strongest by each method. If the orders differ, ask what each method really measures: holding, reaching, or holding through a gap. If they agree, ask what test could make them disagree. A flat fridge magnet often holds well and reaches badly.",
      "think": "A magnet for a fridge door and a magnet for lifting scrap steel: which method would you use to choose each?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Fair Strength Test: three magnets, three ways to measure strength\": three different magnets, steel paper clips of one size, 30 centimetre ruler, sheet of smooth paper, about 70 loose sheets of old paper cut, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1135,7 +1136,8 @@
      "parent": "The real field is smooth and fills all the space, above and below the paper too. The filings are small magnets themselves, so they change the field a little. The picture is flat, and a field is not.",
      "think": "If you drew the field of a magnet with no lines at all, how would you do it?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Iron filings: draw a picture of a magnet's field and see what it leaves out\": iron filings, clear zip bag, two different magnets, small compass, sheet of white paper and a pencil, about 50 staples. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1217,7 +1219,8 @@
      "parent": "Steel that a magnet sticks to draws the field into itself, and leaves less for the clip. Some stainless steel plates do not hold a magnet, and these let the pull through, so test the plate first. The clip may fall, or hold only weakly. This is different from paper, which does nothing to the field.",
      "think": "If paper does nothing to the magnet's pull, how would you tell the difference between paper and no gap at all?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Through the gap: what stops a magnet's pull?\": bar magnet or a ferrite magnet, steel paper clips, sheet of paper, thin steel plate or a steel tava that a magnet sticks to. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1297,7 +1300,8 @@
      "parent": "The compass shows direction at one spot at a time and not clumping. The filings show strength by how thick they are. Neither picture shows the field itself, only what a compass or a filing does in it.",
      "think": "How could you show the strength of the field on the compass map?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A compass map: draw the direction of a magnet's field\": bar magnet, small compass, large sheet of white paper, pencil and a ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1376,7 +1380,8 @@
      "parent": "Heat, hard knocks such as dropping many times, and poor storage can weaken a magnet. A fair strength test notes the age of the magnet.",
      "think": "If you found an old magnet that was weak, could you make it strong again? What would you try?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A safe home for magnets: a box, a keeper and a warning sign\": small box with a lid, two bar magnets, strip of steel or soft iron about as long as the magnets are wide, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1485,7 +1490,8 @@
      "parent": "Display the guide where the magnets are kept. Ask your child to explain it to a grown-up.",
      "think": "What job could you invent for a magnet that has not been done yet?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A magnet survey: which magnet is best for which job?\": every magnet you can find at home or at school, steel paper clips of one size, ruler and a notebook, pencil and sticky labels. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1585,7 +1591,8 @@
     "Use a magnet on a string and a second, stronger magnet fixed over the tin, so that the staples are pulled off by the second magnet.",
     "Stand the staples on a steel plate and slide the magnet along underneath, so that they move without being picked up at all."
    ],
-   "your_turn": "Design your own pick-up tool for something you have dropped, such as a steel pin under a cupboard. How would you make the tool let go? What would you do if the thing was far too small for the magnet?"
+   "your_turn": "Design your own pick-up tool for something you have dropped, such as a steel pin under a cupboard. How would you make the tool let go? What would you do if the thing was far too small for the magnet?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A pick-up tool that can let go: lift steel staples from a gap, then drop them in a tin\": bar magnet or a ferrite magnet, plastic drinking straw, about 20 steel staples and a tin or a bowl, shoe box lid with a gap made by two books standing apart, tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

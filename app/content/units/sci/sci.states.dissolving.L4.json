@@ -1110,7 +1110,8 @@
      },
      "context": "In this step you say what you think, what you saw, and why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Water or Oil? Which liquid takes the colour\": six small clear glasses, water at room temperature, cooking oil, turmeric powder, red chilli powder, liquid food colour, six clean spoons or ice-cream sticks. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1283,7 +1284,8 @@
      },
      "context": "In this step you say what you think, what you saw, and why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Fizz and Warmth: does a warm soda hold less gas?\": two plastic bottles of soda water or a fizzy drink, two balloons of the same kind, piece of string about 50 centimetres long and a ruler, two big bowls: one of ice water, kitchen sink or a tray, watch or phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1447,7 +1449,8 @@
      },
      "context": "In this step you say what you think, what you saw, and why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Kulfi in a Bag: does salt make ice colder?\": two large zip-lock bags and two, one cup of milk, ice, coarse salt, two clean tea towels or a pair of gloves, two clean spoons and a watch or phone timer, kitchen or fridge thermometer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1546,7 +1549,8 @@
      },
      "context": "In this step you stir one glass and compare it with the still glass. You see how a glass of soda goes flat."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Fizz Watch: where does the fizz come from?\": one chilled bottle of soda water or a fizzy drink, two clear glasses, six raisins, spoon and a pinch of salt. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1666,7 +1670,8 @@
      "context": "In this step you name the three kinds and sort your glasses."
     }
    ],
-   "safety": "Do not shine a torch into anyone's eyes. Soil water is not for drinking, so wash hands after touching it."
+   "safety": "Do not shine a torch into anyone's eyes. Soil water is not for drinking, so wash hands after touching it.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Look, Torch and Wait: three kinds of mixtures\": four clear glasses, water in each glass, one teaspoon of salt, phone torch or small torch and a dark corner or shaded room, white sheet of paper and a watch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1753,7 +1758,8 @@
      },
      "context": "In this step you explain what happened with the thread and the salt."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Thread on Ice: can salt make ice grab a thread?\": clear glass of very cold water, two big ice cubes straight from the freezer, piece of cotton thread or thin string, quarter teaspoon of salt and a watch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1854,7 +1860,8 @@
      },
      "context": "In this step the grown-up does the same for the other two slips. The child compares the scores."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Curd, Water or Nothing: what soothes a chilli?\": grown-up who is happy, small glass of plain water at room temperature, small bowl of plain full-fat curd, three paper slips marked NOTHING. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1947,7 +1954,8 @@
      },
      "context": "In this step you compare the readings and explain the sugar result."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"TDS Detective: how much is dissolved in your water?\": TDS meter, four clean glasses, fifth glass of tap water with one teaspoon of sugar stirred in, clean cloth. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2093,7 +2101,8 @@
      },
      "context": "In this step you compare the washed and dry halves and say what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Kitchen Dyes: which colours stay in cloth?\": four squares of white cotton cloth, handful of dry onion skins, two teaspoons of turmeric powder, one small beetroot, two tablespoons of tea leaves, four small steel pans or old vessels you do not mind staining, water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2219,7 +2228,8 @@
      "parent": "A strong answer says that each step used a different difference between the things: magnetism, size, dissolving in water, and evaporation. The water step must come after the dry steps, because it dissolves the salt and makes everything else wet.",
      "context": "In this step you compare the four piles and think about the order of steps."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Rescue the Salt: separate a four-part mix\": bowl with one tablespoon each of rice, fridge magnet or a small magnet, steel tea strainer or a kitchen sieve, glass of water, two clean bowls and a flat steel plate, sunny window. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

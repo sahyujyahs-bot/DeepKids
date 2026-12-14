@@ -500,7 +500,8 @@
      "adult": true,
      "context": "This is the last step of the bottle strip test. You compare the strips and say what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Bottle Strip Test: how big does a bottle look from far away?\": water bottle, stool, long pencil, long strip of paper, scissors, 3 chappals or slips of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -624,7 +625,8 @@
      "parent": "Each copy looks smaller because it looks farther away, just as the bottle looked smaller from farther away in the Bottle Strip Test. A strong answer says the row faded out, and that you could not tell whether it really ended.",
      "context": "This is the last step of the mirror tunnel. You talk about what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Mirror Tunnel: does the row go on for ever?\": big mirror on a wall or a cupboard door, small hand mirror, bindi or a small sticker. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -719,7 +721,8 @@
      ],
      "parent": "The capped bottle pushes back because it is full of air. Space in a room is full of air, even where it looks empty."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Space Hunt: find what is between things\": two steel tumblers, empty plastic bottle with its cap, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -795,7 +798,8 @@
       "why": "Fewer steps means less space between, so the door is nearer. 4 is less than 9."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Step It Out: near, nearer, nearest\": paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -864,7 +868,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Draw Near and Far from the Window\": paper, pencil and crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1154,7 +1159,8 @@
      "context": "This is day 2 of the room map.",
      "wait": "Do this on the next day."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Room Map: where things are and the space between\": sheet of paper with squares drawn on it, pencil and crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1236,7 +1242,8 @@
       "why": "Neither the coin nor the cupboard changed size. When the cupboard is far away, or the coin is very near your eye, the coin takes up more of what you see than the cupboard does."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Hide the Cupboard with a Coin\": coin, cupboard, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

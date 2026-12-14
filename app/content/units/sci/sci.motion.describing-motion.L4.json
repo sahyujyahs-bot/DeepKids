@@ -1049,7 +1049,8 @@
      },
      "think": "Could you tell steady motion from rest with your eyes shut?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Tilting Water test: which motions tilt the water?\": clear plastic tumbler of about 250 millilitres, water, bath towel about 1.2 metres long, smooth dining table 1.5 metres long, piece of string about 2 metres long tied, cloth, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1165,7 +1166,8 @@
      },
      "think": "A trail of dots is like a record of a motion. What else could you record in the same way?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Dot Trail test: reading speed from a row of dots\": clear floor 8 metres long, small scraps of paper, measuring tape or a long piece of string and a ruler, phone with a stopwatch or a clock with a seconds hand, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1263,7 +1265,8 @@
      "parent": "Leaving out the direction leaves a whole circle of places. Leaving out the reference point leaves nothing to measure from.",
      "think": "Could a stranger in another country find your coin with your words?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Where is the coin? Position from two reference points\": coin or a small stone, measuring tape or a long string with marks, paper and a pencil, room with a door and a window. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1348,7 +1351,8 @@
      "parent": "The distance travelled is never smaller than the size of the change of position. It is equal only on a straight path.",
      "think": "Can the distance travelled ever be smaller than the change of position?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The round walk: distance travelled and change of position\": table or a large chair, masking tape or chalk, measuring tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1435,7 +1439,8 @@
      "parent": "A phone has a tiny speck on springs that works like the key. It lets the phone count steps and turn the screen.",
      "think": "If you were in a train with no windows, how could you tell it was stopping?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The leaning key: an acceleration sensor in your hand\": key or a small steel nut, thread of about 20 centimetres, pencil, clear floor of about 6 metres. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1523,7 +1528,8 @@
      "parent": "Your inner ear senses acceleration. Steady turning is not felt after a few seconds, and stopping is.",
      "think": "Why can you drink tea in a smoothly flying plane and feel nothing?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The dizzy test: why you feel turning after you stop\": clear, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1667,7 +1673,8 @@
      "parent": "Dead reckoning errors grow with every leg, so navigators correct them whenever they can see something outside. Desert ants do the same with landmarks.",
      "think": "How can we know where we are when our counts are slowly drifting?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Dead reckoning at home: find where you end up from steps and turns\": masking tape or chalk, measuring tape of 3 metres, hardback book with a square corner, squared paper or plain paper and a ruler, clear floor of about 5 metres by 5 metres. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1777,7 +1784,8 @@
     "A row of rubber bands stretched across the track can act as a stretchy stopper, like a safety net.",
     "A car with a cup on a swinging cradle keeps the water level while the car slows."
    ],
-   "your_turn": "Design your own way to stop the car without a spill. What did you change, and why does it work? Is there one best stopper?"
+   "your_turn": "Design your own way to stop the car without a spill. What did you change, and why does it work? Is there one best stopper?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Stop the cargo without a spill: a gentle stop for a moving car\": toy car or small truck that rolls freely, small plastic or paper cup of about 60 millilitres, hardback book, sponge, masking tape, teaspoon and a tray, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

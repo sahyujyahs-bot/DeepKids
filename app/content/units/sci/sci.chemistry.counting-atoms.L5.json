@@ -982,7 +982,8 @@
      "parent": "This test cannot tell us that the dye is gone. It shows only what an eye can see, and a tenth of something is never nothing. Here is a rough estimate. Take a typical dye strength of about 2 grams in 100 millilitres of colour. Then a teaspoon of cup 6 still holds about a hundred million million dye molecules, or 10¹⁴. Even if the bottle were 100 times weaker, it would hold more than a million million. This is an estimate and not a measurement. A machine that shines light through the liquid can find dye long after the eye cannot.",
      "think": "Each cup took one tenth of the dye from the cup before. Can a tenth of something be nothing?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Dilution Ladder\": 7 clear plastic cups or glasses, liquid food colour, teaspoon that holds about 5 millilitres, jug with 500 millilitres of cool tap water, white paper, marker or sticky labels, old clothes or an apron. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1073,7 +1074,8 @@
      "parent": "The answer is C₂H₄ + 3O₂ → 2CO₂ + 2H₂O. Each side needs 2 black, 4 white and 6 red counters. In 2H₂ + O₂ → 2H₂O there are 3 molecules on the left and 2 on the right, but 6 atoms on each side. The molecule count can change, and the atom count cannot.",
      "think": "Atoms never change in number. Do molecules?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Paper counters: balance an equation by building, then counting\": counters in four colours: 12 white, sheet of paper with an arrow drawn across it, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1172,7 +1174,8 @@
      "parent": "One rajma bean is expected to weigh as much as roughly 15 to 25 grains of rice, depending on the kinds. Atoms do the same. One oxygen atom weighs as much as about 16 hydrogen atoms. So equal weights of oxygen and hydrogen hold very different numbers of atoms, and equal numbers weigh differently. That is why chemists count by weighing.",
      "think": "A chemist's dozen of oxygen atoms weighs as much as 16 dozen of hydrogen atoms. How is that like the rice and the beans?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Count by weighing: rajma, rice and a chemist's dozen\": kitchen scale that reads in grams, dry rajma beans, dry rice, two bowls and a plate, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1257,7 +1260,8 @@
      "parent": "A grain of rice weighs about 0.02 grams, and a kitchen scale reads to 1 gram, so it cannot show the extra grain. A scale that reads to 0.001 grams could. The same is true of every test. Each has a smallest amount it can find, which is its detection limit, and a better tool lowers it.",
      "think": "Does \"I cannot find any\" mean the same as \"there is none\"?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Find the one: a speck that your eyes can find, and one that they cannot\": dry rice, one masoor dal lentil, large tray or two large plates, timer or clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1345,7 +1349,8 @@
      "parent": "Ranking needs one unit, and ppm is useful because it reaches from tiny strengths to large ones. Large values can be written as per cent. A per cent and a milligram per litre cannot be compared until both are in ppm.",
      "think": "A strength can look big in one unit and small in another. Why do we need one unit to compare?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Strength on the label: reading percent and parts per million at home\": notebook or three sheets of paper, pencil, labels that show a strength in %. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1468,7 +1473,8 @@
     "Use two ladders made from the same dye at different depths, and see which gives a closer match.",
     "Ask three people to match the cup without talking, and use the middle of their three answers."
    ],
-   "your_turn": "Design your own ladder for something else, such as how sweet a cup of tea is, by counting spoons. What changed your range, and what could you do to narrow it?"
+   "your_turn": "Design your own ladder for something else, such as how sweet a cup of tea is, by counting spoons. What changed your range, and what could you do to narrow it?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A colour ruler: find how strong a mystery cup is\": cup 1 of the dilution test, 6 clear plastic cups, liquid food colour, teaspoon, jug of water, white paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

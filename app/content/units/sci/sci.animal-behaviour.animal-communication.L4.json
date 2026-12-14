@@ -892,7 +892,8 @@
      "think": "Where would an animal put a scent mark so that it lasts as long as possible?",
      "context": "This is the last step of the Smell Mark Test. You say what your results show about the vinegar mark and the clove mark."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Smell Mark Test: how long does a smell message last?\": squares of plain notebook paper, vinegar, whole clove, steel spoon, steel plates or trays, cloth or dupatta, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1082,7 +1083,8 @@
      "think": "A bat can find a moth several metres away. What does she have that you do not?",
      "context": "This is the last step of the Echo Plate Test. You say what your four scores show."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Echo Plate Test: can you find a thing by sound alone?\": large flat steel plate, cloth or dupatta, ruler or measuring tape, pencil and a notebook page. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1161,7 +1163,8 @@
      "parent": "The count shows what a human watcher can notice. A dog at the same window would fill the smell row first.",
      "context": "This is the last step of Signal Spotting. You count the strokes and ask which signals you could not notice."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Signal Spotting: ten minutes at the window\": notebook page and a pencil, window. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1259,7 +1262,8 @@
      },
      "context": "This is the last step of Three Strings. You talk about how a vibration carried the message along the string."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Three Strings: feel a message the way a spider does\": pieces of thin string, chairs, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1349,7 +1353,8 @@
      },
      "context": "This is the last step of the Waving Test. You compare the three sizes of signal and ask what a big signal costs."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Waving Test: how big must a signal be?\": bright cloth, longest room or corridor in your home, notebook page and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1443,7 +1448,8 @@
      ],
      "context": "This is day 3 of Our Family Signal Code. You count which signals worked and improve the ones that failed."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Our Family Signal Code: six signals in three days\": notebook page, bright cloth, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1548,7 +1554,8 @@
      "parent": "Praise a clear account of what failed as much as a high score.",
      "context": "This is the last step of Message Through the Noise. You improve your signal and test it again."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Message Through the Noise: reach a listener who cannot hear you\": torch, long piece of string or wool, bright cloth, steel plate and a spoon, few sheets of old newspaper, phone or radio, chair. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

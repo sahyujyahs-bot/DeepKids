@@ -924,7 +924,8 @@
      "art": "Two glasses after 30 minutes: A still cloudy brown, B clear on top with mud at the bottom, a paper with a big word behind them.",
      "caption": "3. After 30 minutes, read the word through each glass."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Phitkari Test: can a crystal clear muddy water?\": jug or a steel vessel, two tall clear glasses or clear plastic bottles cut in half, 2 spoons of red soil or soil from a plant pot, small lump of phitkari, spoon, sheet of paper with a big word written in thick black marker. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1062,7 +1063,8 @@
      "art": "A child scooping water out of the basin with a mug, with tally marks on a paper beside the sink.",
      "caption": "3. Measure the caught water in mugs."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Plate Test: which way of washing wastes least water?\": 3 steel plates of the same size, 3 spoons of the same leftover food, big basin or bucket that fits in the sink, mug. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1171,7 +1173,8 @@
      "art": "Two heaps of soil on newspaper: one pale and dry, one dark and damp, with dry leaves beside it.",
      "caption": "3. On day 3, tip them out and compare."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Leaf Blanket: does covering the soil save water?\": 2 small pots, soil, mug of water, handful of dry leaves, sunny windowsill or balcony. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1255,7 +1258,8 @@
      "art": "The bottle standing on a table with layers at the bottom (stones, sand, fine mud) and cloudy brown water above.",
      "caption": "2. Watch which bits sink first and what stays floating."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Shake the Mud: which bits sink first?\": clear plastic bottle with a cap, 3 spoons of soil from a plant pot, water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1345,7 +1349,8 @@
      "art": "A girl pouring a mug of milky water into a tulsi pot on a balcony, with a tally sheet on the fridge behind her.",
      "caption": "2. Pour it on the plants and tally each mug."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Rice Water for the Tulsi: a week of using water twice\": bowl or vessel kept by the kitchen sink, mug, tally sheet stuck on the fridge, potted plants at home or on the balcony. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1424,7 +1429,8 @@
      "caption": "2. Measure the reject water with a 1-litre bottle."
     }
    ],
-   "problem": "A home RO purifier makes drinking water by pushing tap water through a very fine sheet. The sheet holds back salts and germs. The salts left behind are washed away with some of the water. That wasted water is called reject water. In this activity you catch it and measure how much there is."
+   "problem": "A home RO purifier makes drinking water by pushing tap water through a very fine sheet. The sheet holds back salts and germs. The salts left behind are washed away with some of the water. That wasted water is called reject water. In this activity you catch it and measure how much there is.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The RO Bucket (if your home has an RO purifier)\": RO water purifier at home, bucket, 1-litre bottle. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1505,7 +1511,8 @@
      "caption": "2. Stir the paste into one glass, and stir the other the same."
     }
    ],
-   "problem": "Before water plants, people cleared muddy water with crushed seeds. In this activity you crush a dried seed, stir it into one glass of muddy water, and see whether the mud clumps and settles as it does with phitkari."
+   "problem": "Before water plants, people cleared muddy water with crushed seeds. In this activity you crush a dried seed, stir it into one glass of muddy water, and see whether the mud clumps and settles as it does with phitkari.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Seed That Clears Water\": 2 or 3 dried kataka seeds, clean stone or a mortar, two glasses of the same muddy water, spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1577,7 +1584,8 @@
      "art": "A child writing in a notebook next to a dripping common tap in a building's car park.",
      "caption": "2. Note every place where water is wasted."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Water Walk Round the Building\": notebook and a pencil, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1643,7 +1651,8 @@
      "art": "A child's drawn map with arrows from a sink to a sewer, a treatment plant with tanks, and a river.",
      "caption": "2. Draw where the water goes next."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Where Does Our Used Water Go?\": large sheet of paper and coloured pencils, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1729,7 +1738,8 @@
      "art": "A child ticking the chart on a fridge door, with a bucket of caught shower water beside the bathroom door.",
      "caption": "2. Tick the chart and count the mugs each evening."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Our Family's Water-Saving Week\": chart paper and markers, bucket and a mug, results from the Plate Test and the Water Walk. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1814,7 +1824,8 @@
      "art": "A child pouring settled, clear-topped water from a jug into the bottle filter, with a glass of very clear water below.",
      "caption": "2. Settle with phitkari first, then filter."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Two-Step Water Cleaner\": jug of muddy water made with red soil or multani mitti, little phitkari, plastic bottle cut in half by a grown-up, clean cotton cloth, two clear glasses and a paper with a big word written on it. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1891,7 +1902,8 @@
      "art": "The straw pushing up a red paper flag above the bottle as the water nears the top.",
      "caption": "2. Fill it slowly and watch the flag rise before it spills."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Tank-Full Alarm\": large plastic bottle with the top cut off by a grown-up, jug of water, tray, bottle cap, straw or a thin stick. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

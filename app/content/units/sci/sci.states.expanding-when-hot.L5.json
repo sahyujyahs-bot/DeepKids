@@ -1730,7 +1730,8 @@
      }
     }
    ],
-   "mins": 58
+   "mins": 58,
+   "art": "A tidy flat-lay on a plain table of everything for \"The Halfway Test: make a water thermometer and find the halfway mark\": plain single-wall steel water bottle of 300, clear plastic straw, modelling clay, dropper and a drop of food colour, fridge-cold water with plenty of ice, bath-warm water in a second deep, third deep. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1823,7 +1824,8 @@
      }
     }
    ],
-   "mins": 16
+   "mins": 16,
+   "art": "A tidy flat-lay on a plain table of everything for \"The Three Bowls: can your hand be a thermometer?\": three plastic bowls, ice-cold water, towel, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1898,7 +1900,8 @@
      "parent": "Cells are mostly water inside a thin skin. When the water freezes, growing ice crystals push and pierce the skins. The thawed piece goes limp and wet because many cells have broken."
     }
    ],
-   "mins": 20
+   "mins": 20,
+   "art": "A tidy flat-lay on a plain table of everything for \"The cucumber in the freezer: what ice does to cells\": one cucumber slice about 5 millimetres thick, small plate, freezer and a fridge. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1955,7 +1958,8 @@
      "parent": "A glass thermometer watches a liquid grow. A digital one watches how easily electricity passes through a bead. A forehead one reads infrared rays. A thermocouple reads a tiny voltage."
     }
    ],
-   "mins": 15
+   "mins": 15,
+   "art": "A tidy flat-lay on a plain table of everything for \"Thermometer hunt: five thermometers and what each one watches\": paper and a pencil, chemist's shop. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2048,7 +2052,8 @@
      "parent": "Usually the readings are lowest in the early morning and highest in the late afternoon, by about half a degree. They need not be 37. That does not mean anything is wrong. Normal is a range with an average."
     }
    ],
-   "mins": 50
+   "mins": 50,
+   "art": "A tidy flat-lay on a plain table of everything for \"A body temperature diary: is yours always 37?\": digital clinical thermometer, soap and water, paper and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2132,7 +2137,8 @@
     "Colour the water darkly and put a white card behind the tube so that very small movements are easy to read."
    ],
    "your_turn": "Design the most sensitive thermometer you can. What did you change, how much further did it climb, and what did you lose by making it so sensitive?",
-   "mins": 32
+   "mins": 32,
+   "art": "A tidy flat-lay on a plain table of everything for \"A more sensitive thermometer: make the level climb further\": steel-bottle thermometer from the Halfway Test, thinner clear straws, modelling clay, same two baths as in the Halfway Test, ruler with millimetres. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

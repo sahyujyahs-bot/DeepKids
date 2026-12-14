@@ -1174,7 +1174,8 @@
      ],
      "think": "The same guide found places on the rice and the fish strip. What does that say about the letters in rice and in fish?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Guide Length Test: how long must a guide be to find one place?\": two sheets of squared paper, die, pencil and a ruler, strip of plain paper 1 centimetre wide and 8 centimetres long, second person. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1293,7 +1294,8 @@
      ],
      "think": "If slips pile up in every copy, how did the variety of life ever come to be?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Copying Chain: how do changes pile up?\": strip of 100 random letters written in 5 rows of 20, 4 sheets of paper, pencil and a ruler, phone or clock, second person. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1381,7 +1383,8 @@
      "adult": false,
      "think": "Nature changed genes long before people did. What is new about people changing them?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Who changed it? Sort ten changes into four groups\": ten small slips of paper, pencil, five sheets of paper labelled Nature did it. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1467,7 +1470,8 @@
      "adult": false,
      "think": "Who should decide whether a new crop is grown, and who should have a say?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The brinjal hearing: a family role-play\": six small cards, pencil, clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1570,7 +1574,8 @@
      "adult": false,
      "think": "Who decides which genes may be edited, and in which beings?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Cut and repair a paper gene\": strip of paper 40 centimetres long, small strip of paper, scissors, paper tape, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1656,7 +1661,8 @@
      "adult": false,
      "think": "If farmers changed these genes over a thousand years, what is different when scientists change one letter in a week?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One wild plant, many vegetables: look at four cousins\": piece of cabbage, paper and coloured pencils, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1779,7 +1785,8 @@
      ],
      "think": "If a gene is found in an old farmers' rice, and a company uses it, what does the company owe the farmers?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The variety count: how many kinds does your plate hold?\": notebook and a pencil, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1876,7 +1883,8 @@
     "Pick the target at a place where the letters are unusual, so that a short guide is enough.",
     "Make a rule of thumb: how many letters are needed for each extra 100 letters of text?"
    ],
-   "your_turn": "Design your own method for finding a unique guide. Predict how many letters it will need for a paragraph of 400 letters, test it on a paragraph of your choice, and write what you found."
+   "your_turn": "Design your own method for finding a unique guide. Predict how many letters it will need for a paragraph of 400 letters, test it on a paragraph of your choice, and write what you found.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The shortest unique guide: find one place in a page of text\": paragraph of about 400 letters from a book or a newspaper, pencil and a ruler, paper, second person. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

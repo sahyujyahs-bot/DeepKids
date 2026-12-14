@@ -1062,7 +1062,8 @@
      "context": "In this step, you compare your results and write what you thought would happen, what you saw, and why."
     }
    ],
-   "mins": 51
+   "mins": 51,
+   "art": "A tidy flat-lay on a plain table of everything for \"Colour Cubes: how far does colour creep into jelly?\": 2 level teaspoons of agar-agar, 500 millilitres of water and a pan, clean steel box, sharp knife, liquid food colour, deep bowl, kitchen paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1217,7 +1218,8 @@
      "context": "In this step, you write your result and think about gills."
     }
    ],
-   "mins": 35
+   "mins": 35,
+   "art": "A tidy flat-lay on a plain table of everything for \"Sugar Lumps: does more outside dissolve faster?\": 6 sugar cubes, 6 matching clear glasses, jug of cool tap water, clean cloth, timer and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1364,7 +1366,8 @@
      "context": "In this step, you write your result and think about how crabs and prawns breathe."
     }
    ],
-   "mins": 30
+   "mins": 30,
+   "art": "A tidy flat-lay on a plain table of everything for \"Drop and Stir: why do crabs move water over their gills?\": 3 matching clear glasses, cold tap water, liquid food colour, teaspoon, white sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1479,7 +1482,8 @@
      "context": "In this step, you think about how the middle cells could be reached."
     }
    ],
-   "mins": 20
+   "mins": 20,
+   "art": "A tidy flat-lay on a plain table of everything for \"Ring or Core: how much of a body is near the edge?\": squared paper, 2 coloured pencils, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1577,7 +1581,8 @@
      "context": "In this step, you link the blocks to gills and book lungs."
     }
    ],
-   "mins": 17
+   "mins": 17,
+   "art": "A tidy flat-lay on a plain table of everything for \"Eight Blocks: which shape has the most outside?\": 8 identical cubes, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1684,7 +1689,8 @@
      "context": "In this step, you compare a dry finger with a wet one and think about diving beetles."
     }
    ],
-   "mins": 12
+   "mins": 12,
+   "art": "A tidy flat-lay on a plain table of everything for \"Dry Finger: carrying a bubble of air under water\": wide bowl of water, half a teaspoon of ground cinnamon, dry towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1780,7 +1786,8 @@
      "context": "In this step, you draw the gills and compare a crab with an ant."
     }
    ],
-   "mins": 23
+   "mins": 23,
+   "art": "A tidy flat-lay on a plain table of everything for \"Gills in the Market, or a Picture Hunt\": visit, hand magnifying glass, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1896,7 +1903,8 @@
     }
    ],
    "mins": 21,
-   "safety": "Use the syringe without a needle and never squirt it at faces or eyes. A grown-up cuts the sponge. Food colour stains, so work over the tray."
+   "safety": "Use the syringe without a needle and never squirt it at faces or eyes. A grown-up cuts the sponge. Food colour stains, so work over the tray.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Pipes or a Wet Sponge: two kinds of blood\": straight drinking straw, medicine syringe without a needle, little clay, kitchen sponge cut into a strip about 15 centimetres long and 3 centimetres wide, cup of water with a few drops of food colour, timer and a ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2039,7 +2047,8 @@
      "parent": "A film of oil can block an insect's spiracles, which is one way some gardeners control pests. The same thing happens to the model when a straw is pinched. What does a blocked tube mean for the cells beyond it?",
      "context": "In this step, you block a tube and see what happens."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Air Tubes in a Roll: a model of an insect's breathing\": 1 cardboard roll from kitchen foil or cling film, 4 drinking straws, 4 small strips of tissue paper or thin kitchen paper, modelling clay or play dough, sticky tape and scissors, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2144,7 +2153,8 @@
      "think": "What does a crab do when the tide goes out, and the water stands still?",
      "context": "In this step, you compare your design with a crab."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Fresh Tank: mix a drop of colour across the bowl, fast\": wide bowl of water, liquid food colour, spoon, timer, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2238,7 +2248,8 @@
      "think": "Some scientists think air tubes limit how big an insect can grow. Do you think that is a good reason?",
      "context": "In this step, you check the design and test it with a bigger size."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Giant Insect: how will she breathe?\": big sheet of paper, coloured pencils, ruler, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

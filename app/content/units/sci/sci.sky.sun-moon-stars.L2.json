@@ -866,7 +866,8 @@
      "parent": "This test is a model. It shows that a bright room can hide faint dots of light. It cannot show the real sky, where sunlight glowing in the air plays the part of the room light. At dusk the real sky does what the thin paper did, one step at a time. The air slowly stops glowing, the brightest dots show first and the faint ones show later.",
      "think": "Are the real stars still there at noon, hidden by the bright sky?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Pinhole Stars Test: what makes the stars vanish?\": sheet of dark paper, pin or a push-pin, pencil, torch or a phone torch, 3 sheets of thin white paper, room where you can switch the light off. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1013,7 +1014,8 @@
      "parent": "This test uses a torch that is close, but the Sun is very far away. The pattern is the same. It cannot tell us what the shadow does on a cloudy day, or what the Sun does at night.",
      "think": "If you could watch your shadow all day, what would you see it do?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A torch Sun and a pencil: when is a shadow longest?\": pencil, small ball of clay or a lump of dough, sheet of white paper, small torch or a phone torch, ruler, string about 20 centimetres long, few books or a box. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1105,7 +1107,8 @@
      "adult": false,
      "think": "Does the Moon itself change shape, or only the part we can see?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Moon cards: put the Moon's shapes in order\": 8 small paper squares or cards, pencil and a dark crayon or pen, plate or a lid. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1208,7 +1211,8 @@
      "adult": false,
      "think": "Is the picture in the Moon, or in the person who looks?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"What do you see on the Moon? Make your own smudge Moon\": sheet of paper, pencil, lid, soft crayon or pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1294,7 +1298,8 @@
      "adult": false,
      "think": "Who else might need to watch the sky?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sky helpers: how a farmer, a sailor and a festival-maker use the sky\": 3 sheets of paper or one big sheet folded in three, coloured pencils or crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1433,7 +1438,8 @@
      "parent": "This project cannot say what the Moon does over the whole month. It shows only a few days. A full month needs about 30 days of looking.",
      "think": "What would you see if you kept looking for a whole month?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My sky notebook: five days of looking up\": notebook or folded paper, pencil and a crayon, window, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1557,7 +1563,8 @@
     "Draw a kolam of 30 dots in a ring and rub out one dot each night. The shape then shows how much of the month is left.",
     "Fill a bottle with 30 grains of dal and take out one each night, so that the level shows the night."
    ],
-   "your_turn": "Make a counter of your own. How easily can another person read it? How do you know when to start again?"
+   "your_turn": "Make a counter of your own. How easily can another person read it? How do you know when to start again?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Count the nights of a Moon month without writing numbers\": piece of string about 1 metre long, 30 beads, clip or a pin, paper and a pencil, two small bowls and 30 pebbles or dal grains. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

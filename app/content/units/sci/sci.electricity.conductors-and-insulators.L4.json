@@ -829,7 +829,8 @@
      "think": "If a better tester found a tiny current even in the purest water, would any water be an insulator?",
      "context": "This is the last step of the Water Test. You explain your results and clear up."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Water Test: which water lights the LED?\": 2 fresh AA cells in a holder, 3 wires with bare metal ends, red LEDs, 100 ohm resistor, 2.5 volt torch bulb in a holder, 5 small plastic cups or bowls of the same size, drinking water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -973,7 +974,8 @@
      "think": "If you had a tester a million times more sensitive than the LED, which pile would shrink?",
      "context": "This is the last step of Two Testers. You explain your results."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two Testers: when the bulb says no, does the LED agree?\": tester from the Water Test: 2 AA cells in a holder and 3 wires, 2.5 volt torch bulb in a holder, red LED, 100 ohm resistor from the Water Test, steel spoon, pencil with the lead showing at both ends, dry ice-cream stick or wooden spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1048,7 +1050,8 @@
      "think": "How would you change the coin train to show salt water, where two kinds of ions move opposite ways?",
      "context": "This is the last step of Coin Train. You say what the model shows and where it fails."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Coin Train: charges that are free and charges that are held\": 11 coins of the same size, 2 rulers or 2 books, sticky tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1138,7 +1141,8 @@
      "think": "A switch is a small insulating gap that you can close. What is the insulator inside the gap of most switches?",
      "context": "This is the last step of Plug Detectives. You read a torch as a loop of conductors with insulators around it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Plug Detectives: find the conductors and the insulators\": three-pin plug on an appliance that a grown-up has switched off and unplugged, torch that opens, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1214,7 +1218,8 @@
      "think": "Which of your rules is about a conductor, and which is about an insulator that might fail?",
      "context": "This is the last step of the Safety Walk. You turn what you found into rules with reasons."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Safety Walk with a Why: the insulators that guard our home\": paper on a hard board, large sheet of paper and crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1326,7 +1331,8 @@
      "think": "The air between the clips is an insulator you did not have to add. What would change if the board were dipped in salt water?",
      "context": "This is the last step of the Quiz Board. You name each part by the job it does."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Secret-Wire Quiz Board\": piece of stiff card about the size of a notebook page, kitchen foil, 10 steel paper clips, bulb tester: 2 AA cells in a holder, spare 2.5 volt torch bulb, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1437,7 +1443,8 @@
      "think": "Your signal uses water as a switch. What else in your home is a switch that you never thought of as one?",
      "context": "This is the last step of the Full Bucket Signal. You design one of your own."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Full Bucket Signal\": LED tester from the Water Test, torch bulb in a holder, kitchen foil, 2 clothes pegs, plastic mug or small bucket, piece of dry sponge or a plastic bottle cap. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

@@ -1089,7 +1089,8 @@
      "adult": false,
      "parent": "This test cannot show how a laser works. It only shows what ordinary light costs. The cards that follow explain what a laser does differently."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Spreading Spot Test: how does torchlight spread, and what does it cost to make it narrow?\": small LED hand torch, plain, measuring tape or a 30 centimetre ruler and a long string, paper tape, 2 sheets of A4 paper rolled into tubes, red or green transparent sweet wrapper or thin coloured plastic, partner of any age. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1191,7 +1192,8 @@
      "adult": false,
      "parent": "The rainbow colours of an oil film on a wet road come from the same idea. If a soap film will not last, look at a thin film of oil on a wet road. Or ask for photographs."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The soap film colours: why do the bands move and turn dark?\": steel or plastic bangle, shallow plate or dish, water, dark cloth or dark paper, window with daylight. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1262,7 +1264,8 @@
      ],
      "think": "If light is a wave, what could light plus light make?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ripples that meet: waves adding and cancelling in a tray\": wide, torch or a window, dark cloth or tray under the water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1324,7 +1327,8 @@
      "parent": "With a red wrapper only red should remain, in a band of its own. Red is the colour spread the farthest from the middle.",
      "think": "A laser disc has one colour of light. How might that help it read the pits?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A rainbow from an old disc\": old CD or DVD that nobody needs, small torch or a phone torch, plain wall in a dim room. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1385,7 +1389,8 @@
      ],
      "think": "A torch is a jumble. What would light in step be like?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A crowd and a marching band: waves in step\": 2 or more people. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1450,7 +1455,8 @@
      ],
      "think": "Where else do numbers carry a check, such as a phone number or a bank account?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Barcode detective: find a check digit\": 3 or more packets with barcodes, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1536,7 +1542,8 @@
      "parent": "There may be no single right answer. A camera can also read some barcodes, so a place may not need a laser at all.",
      "think": "Was there a place where an ordinary lamp or camera would do the job as well?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Where is the laser? A three-day survey of light that reads and measures\": notebook and a pencil, trusted grown-up, paper tape or sticky notes. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1627,7 +1634,8 @@
     "Use a tube and a lens together, with the torch at the lens's focus.",
     "Use two cards with two small holes in a line, far apart."
    ],
-   "your_turn": "Invent your own way to make a small spot far away. Measure it three times, and tell someone what it cost in light."
+   "your_turn": "Invent your own way to make a small spot far away. Measure it three times, and tell someone what it cost in light.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The smallest far spot: a torch spot at 3 metres that is as small as you can make it\": small torch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

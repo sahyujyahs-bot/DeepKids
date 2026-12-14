@@ -1039,7 +1039,8 @@
      "parent": "The new total is more than minus 1.5 plus 5, which is more than 3.5, a gain. The seeds model counts places. It cannot show the pull between the two ions. It also cannot say why the rings hold 2, 8 and 8.",
      "think": "If the swap alone is a loss, where does the real reason for the swap sit?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Full Shell Test: seeds on three rings, and who gives, who takes\": large sheet of paper, pencil and a ruler, piece of thread about 30 centimetres long, 18 small seeds of one kind, sheet of notebook paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1133,7 +1134,8 @@
      "parent": "This strip uses only the lines that end on level 2. Other drops end on other levels and give lines outside the visible colours. The strip cannot tell us why the numbers are whole.",
      "think": "Balmer found the rule in 1885 and nobody knew why it worked for 28 years. Does a rule that works count as understood?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Crowding Strip: where do hydrogen's colour lines fall?\": strip of paper 32 centimetres long and about 4 centimetres wide, pencil and coloured pencils, phone calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1208,7 +1210,8 @@
      "parent": "Lithium and sodium each follow an atom with a full ring, and each has one electron alone in a new shell, far out. Their bars are low because that electron is easy to pull off. The graph shows the pattern but cannot explain the dips by itself.",
      "think": "If the rule of shells explains most of the graph and not the small dips, is the rule right or wrong?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Energy Mountain Range: the cost of pulling one electron off the first 18 atoms\": squared paper or a graph page, pencil and a ruler, coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1282,7 +1285,8 @@
      "parent": "This activity counts boxes. It cannot show the energies of the boxes, and those energies decide the real filling order.",
      "think": "The counting gives a number that nature never uses. What else might nature be using to decide?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Boxes for Electrons: why the shells hold 2, 8, 18 and 32\": squared paper or a plain page, pencil, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1412,7 +1416,8 @@
      "parent": "This project cannot show the electrons moving. It shows only the result, which fits the idea that iron gives and oxygen takes.",
      "think": "Your body, too, hands electrons to oxygen all day, but slowly and in steps. Why do you think your body does not turn orange?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Rust Race: which cup lets oxygen take electrons from iron fastest?\": 4 clear plastic cups of the same size, 4 plain iron nails, table salt, cooking oil, tap water, marker and small paper labels. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1528,7 +1533,8 @@
     "A 'fill the rings' board with three pockets that you drop seeds into, and a colour that appears when the outer pocket is full.",
     "A rhyme for each group of the table that gives the outer count and what the group does."
    ],
-   "your_turn": "Design your own tool and test it on a friend with three atoms. Write down which atoms your tool got wrong, if any, and what change fixed it."
+   "your_turn": "Design your own tool and test it on a friend with three atoms. Write down which atoms your tool got wrong, if any, and what change fixed it.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Atom Wheel: a paper tool that tells you what an atom will do\": two sheets of thin card or an old cereal box, paper fastener, scissors, pencil, printed or hand-drawn list of the first 18 elements. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

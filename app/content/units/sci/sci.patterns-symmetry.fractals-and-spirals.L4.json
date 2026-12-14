@@ -850,7 +850,8 @@
      },
      "context": "In this step, you say what you found and why the coast grew in between a line and a page."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How Rough Is Your Coast? Count the boxes it touches\": 2 sheets of 1 centimetre squared paper, sharp pencil and an eraser, 30 centimetre ruler, 2 coloured pencils or pens, pencil and scrap paper, lookup table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1027,7 +1028,8 @@
      },
      "context": "In this step, you say what you found and why the turn matters to the plant."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Leaf Staircase: how far does each leaf turn round the stem?\": potted plant, second plant or stem, 12 small paper tags or sticky notes, length of thread, pencil and a notebook, calculator or scrap paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1185,7 +1187,8 @@
      "parent": "The curve never leaves the page, because the tents stay small. Yet the length grows by one third each round, without end. This is why the curve is a fractal.",
      "context": "In this step, you think about the curve going on for ever."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Grow a Koch Curve: a 27 centimetre line that keeps getting longer\": sheet of plain A4 paper, ruler and a sharp pencil, compass from the geometry box, eraser, coloured pencil or pen, calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1335,7 +1338,8 @@
      ],
      "context": "In this step, you say how the shell and the rope differ."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Equal Gaps or Growing Gaps? A rope coil against a shell\": coil of thick rope or jute string that you lay flat in a spiral on the floor, empty shell of a garden snail, school ruler with millimetres, pencil and a notebook, calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1486,7 +1490,8 @@
      "parent": "The curve after many folds is called the dragon curve. It was first worked out by three physicists, John Heighway, Bruce Banks and William Harter, in 1966, and it was made famous by the writer Martin Gardner in 1967. Each part looks like a smaller dragon, so it is a fractal. If you folded for ever, the dragon curve would cover a patch of the page without crossing itself.",
      "context": "In this step, you compare the shapes after different numbers of folds."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Fold a Dragon: a fractal from a paper strip\": 4 thin strips of paper, clear tape, ruler, pencil, coloured pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1624,7 +1629,8 @@
      ],
      "context": "In this step, you say what surprised you and think of another example."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Chaos Game: a pattern from dots chosen by a die\": sheet of plain A4 paper, ruler with millimetres, sharp pencil, die, coloured pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1743,7 +1749,8 @@
      "wait": "Next day",
      "context": "This is day 3 of the Sierpinski wall hanging. You build the big triangle."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Sierpinski Wall Hanging: 27 triangles in three days\": coloured paper or thin card, ruler and a pencil, scissors, glue stick, backing sheet of card about 40 centimetres across, card triangle template with sides of 4 centimetres. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1856,7 +1863,8 @@
      "parent": "The H-tree uses 36 squares of pipe, which is 36 times 15 centimetres, which is 540 centimetres. Every pot is 6 squares away. A star has pots at different distances and, along the grid lines, uses 64 squares of pipe, almost twice as much. If a child finds a network with less pipe and equal distances, check it carefully and celebrate.",
      "context": "In this step, you add up the pipe and compare the designs."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Water for Every Pot: one pipe to sixteen plants\": squared paper, pencil and a ruler, coloured pencil, eraser, calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

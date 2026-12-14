@@ -450,7 +450,8 @@
      },
      "parent": "Wait for your child's own claim first. Then say it plainly: a push the same way makes it faster, a push against makes it slower."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Tap Test: can one tap make a ball faster, slower or stop?\": ball that rolls well, sheet of newspaper, clear stretch of smooth floor, 3 paper slips: FASTER. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -592,7 +593,8 @@
       "why": "A bigger push makes a bigger change. The hard flick gave the cap more speed, so it went further before the floor slowed it down."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Flick Test: does a bigger flick send a bottle cap further?\": plastic bottle cap, tiled floor, small piece of tape or a chalk line. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -696,7 +698,8 @@
       "why": "A moving thing keeps moving until something pushes against it. The air and the rubbing inside the fan are small pushes, so the fan slows down slowly."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Ceiling Fan Watch: start, faster, slower, stop\": ceiling fan with a switch and a speed knob. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -781,7 +784,8 @@
      }
     }
    ],
-   "safety": "At a balcony, stay behind the grill or railing and never lean over it."
+   "safety": "At a balcony, stay behind the grill or railing and never lean over it.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Window Watch: who starts and who stops?\": window or a balcony with a view of a road, sheet of paper with 4 boxes drawn on it, pencil or crayon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -878,7 +882,8 @@
       "why": "To stop a moving ball, something must push against it hard enough. The paper pushed back a little, so the ball only slowed down."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Soft Stop, Hard Stop: catch the rolling ball\": ball, pillow or a folded blanket, big book, sheet of paper folded into a tent. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1181,7 +1186,8 @@
       "why": "Every change in how a thing moves needs a force: starting, stopping, speeding up and slowing down."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Start and Stop Book\": 2 sheets of paper, crayons, old newspaper or magazine. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1267,7 +1273,8 @@
       "why": "The rubbing between the towel and the ball pushes against the ball's movement. The bigger rubbing on a towel slows it down sooner. This rubbing is called friction."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Stop the Ball on the Line\": ball, tray or a big book leaning on two books, towel, pillow, strip of tape or chalk. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

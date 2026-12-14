@@ -1507,7 +1507,8 @@
      "think": "The paper model has no damping loop. What would a damping loop do to the marker?",
      "parent": "Only the strength of the loop changed. The push, the strip and the rules stayed the same. Small changes in a loop's strength can make large changes in the result."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Ice Strip Model: how a loop makes a small push grow\": strip of paper about 35 centimetres long, 6 white counters: paper circles, second strip of paper, marker: a coloured paper clip, pencil and a sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1635,7 +1636,8 @@
      "think": "If the Earth gets hotter, what would you expect it to do with its heat? What would that do to a loop that is making it heat up more?",
      "parent": "The hotter tumbler usually drops more degrees in each 2 minutes, and the drops usually shrink as the water nears the room's temperature. The Earth loses heat to space only as infrared light. It too sends out more heat the hotter it is."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Cooling curve: does a hotter tumbler lose heat faster?\": 2 identical steel tumblers, hot tap water, warm water, digital kitchen thermometer with a plastic probe, clock or phone timer, measuring cup, cloth. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1731,7 +1733,8 @@
      "think": "If more ice melts and shows dark sea, what happens to the next ice cube?",
      "parent": "Pour the water on a plant."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Dark and light: which ice cube melts first in the sun?\": 2 steel plates or trays of the same kind, 1 sheet of black paper and 1 sheet of white paper, 2 ice cubes of the same size, sunny window sill or balcony, clock or phone timer, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1824,7 +1827,8 @@
      "think": "An ice core, a tree ring and a cave stone each keep some things and lose others. What did your glass keep, and what did it lose?",
      "parent": "The glass cannot tell a season of steady rain from one terrible night. Every record keeps some things and loses others. That is why scientists check several records against one another."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A diary in a glass: reading layers of rice\": tall clear plastic glass or jar, about 2 cups of rice, about half a cup of dal, spoon, paper, second person. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1895,7 +1899,8 @@
      "think": "Nobody can say how one toss will land. How can anyone say anything about the climate of 2050?",
      "parent": "One round is like the weather of one day. The total is like the climate, which is the pattern over many days. A climate model cannot say what the weather of one day will be, but it can describe the average."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A thousand tosses: why climate can be steadier than weather\": coin, paper and a pencil, bowl or a plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1989,7 +1994,8 @@
      "think": "Can a choice that affects the whole sky be made by one country? Who else should be at the table?",
      "parent": "Scientists, farmers, islanders and scholars really do disagree on this. The council shows why a good decision needs more than one kind of knowledge."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The council of the shared sky: should a small haze test go ahead?\": four players, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2149,7 +2155,8 @@
      "think": "Fifteen days is too short to say anything about climate. How many days or years would you need?",
      "parent": "Real climate records need about thirty years of days, so fifteen days is only a small taste. If you have internet, you can look up the usual temperature for the month in your city and compare."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Weather and climate in your own place: a fifteen-day temperature diary\": digital kitchen thermometer with a plastic probe, shaded spot outside, notebook and a pencil, ruler and graph paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2263,7 +2270,8 @@
     "Make a roof of dry grass or a thick layer of cloth, as many village houses have, and test how it holds back the heat.",
     "Cut two small holes high and low in the walls, so that warm air leaves at the top and cooler air comes in at the bottom."
    ],
-   "your_turn": "Design your own way to keep a shoebox house cool. What did you change that helped most? Would it also help a real house? What would a family need that the shoebox does not show?"
+   "your_turn": "Design your own way to keep a shoebox house cool. What did you change that helped most? Would it also help a real house? What would a family need that the shoebox does not show?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Cool house challenge: keep a shoebox house from heating up\": 2 shoeboxes or cartons of the same size, white paper, small piece of cloth and a little water, digital kitchen thermometer with a plastic probe, scissors and a pencil, tape, sunny sill or balcony. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

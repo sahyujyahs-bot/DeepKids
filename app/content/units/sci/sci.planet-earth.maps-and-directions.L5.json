@@ -1068,7 +1068,8 @@
      ],
      "parent": "A good answer says that the test shows a triangle on a round surface can have three right angles. It does not show how big the error is on any particular map, and it does not say which map is best. Backup: a hemisphere-shaped steel bowl turned upside down also works. Its rim is the equator and the middle of its base is Top. Check that the thread from Top to the rim is the same as one quarter of the rim thread. If it is, use the same steps. If you have no ball or bowl, skip the ball part and read the cards."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Three Right Angles Test: can a triangle on a ball have three square corners?\": ball that is as big as you can find: a football, thread or thin string about 3 metres long, transparent tape or masking tape, washable sketch pen, sheets of plain paper with sharp corners, ruler, coin. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1178,7 +1179,8 @@
      ],
      "parent": "A map is not good because it has no error. There is no such map. A good map is one whose errors do not harm its job. If a question about the map cannot be answered, write it down. It may be a thing that the map leaves out."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Four questions to ask any map: turn it upside down\": world map in an atlas or on a wall, phone map or a printed city bus map, plain paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1292,7 +1294,8 @@
      ],
      "parent": "If your answer is off by a lot, check the protractor reading first. Measure the angle again from the taped lines. The surveyors of India measured each angle many times and corrected for the Earth's curve, which a room does not need."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Measure across a river you cannot cross: triangulation indoors\": measuring tape or a 3-metre string with marks, masking tape, protractor from a geometry box, thread or thin string, plain paper, pencil, sheet of newspaper or a cloth spread on the floor. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1382,7 +1385,8 @@
      ],
      "parent": "At 1:10,00,000 the island is 6 millimetres. At 1:4,00,00,000 it is 0.15 millimetres, thinner than a pencil line. A map at that scale must leave it out or draw a dot bigger than the truth."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Three scales: how small can a map's smallest thing be?\": ruler, paper, pencil, calculator or plain paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1499,7 +1503,8 @@
      ],
      "parent": "A grown-up walks along. There is no right answer. A map can be read by anyone who finds it. A song must be taught by a person, so its keeper can choose who learns it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A walking song for a route: what a song keeps that a map does not\": paper, pencils, friend or grown-up, route you know well. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1940,7 +1945,8 @@
     "Draw a map of a journey that is a song or a list of sounds, and test it on a friend with their eyes closed.",
     "Draw two maps of the same place for two different jobs and swap with a friend, asking which job each map does."
    ],
-   "your_turn": "Make a map for a job of your own that nobody has tried. What does it keep true? What does it give up? Does any map exist that gives up nothing?"
+   "your_turn": "Make a map for a job of your own that nobody has tried. What does it keep true? What does it give up? Does any map exist that gives up nothing?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Draw the world for one job: a map that keeps one thing true\": plain paper, pencils and a ruler, atlas or a phone map, tracing paper or thin paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

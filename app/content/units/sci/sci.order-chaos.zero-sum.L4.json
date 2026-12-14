@@ -1042,7 +1042,8 @@
      "parent": "The test cannot tell us what real people do in real life, where the totals are not counted so clearly. It shows that some games have a fixed total and some do not, and that the total depends on how both players choose.",
      "think": "What would you change in the rules of Share or Keep to get both players to share?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Add-Up Test: two chana games, and what the total does\": about 80 chana, 2 small steel katoris or bowls, paper, pencil, banker who is not playing: a grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1266,7 +1267,8 @@
      "adult": false,
      "think": "Is any game zero-sum however widely you look?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Add it up: sorting ten situations\": 10 paper strips, pencil, big sheet with three columns headed Zero-sum. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1340,7 +1342,8 @@
      "adult": false,
      "think": "When you teach a song, what do you lose?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Teach a song: what do you have left?\": short song or rhyme you know, person who does not know it. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1415,7 +1418,8 @@
      "adult": false,
      "think": "Who gains from the new rule, and does anyone lose?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Change a rule so more players win\": paper and a pencil, game or a situation from your day. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1540,7 +1544,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The swap week: looking for win-wins around you\": notebook or five sheets, pencil, something you do not need. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1621,7 +1626,8 @@
     "The class uses the computer to find answers for the whole class's questions, one at a time, with a child as the guide.",
     "The class makes a paper keyboard and screen, so everyone can practise before their turn."
    ],
-   "your_turn": "Invent your own plan and test it for a day. What did you count to decide if it was better? Who gained, and did anyone lose?"
+   "your_turn": "Invent your own plan and test it for a day. What did you count to decide if it was better? Who gained, and did anyone lose?",
+   "art": "A tidy flat-lay on a plain table of everything for \"One computer, thirty children: design a way so that more of them gain\": paper and a pencil, ruler, phone or classroom clock as a timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "spotted": [

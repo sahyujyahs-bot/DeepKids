@@ -1221,7 +1221,8 @@
      ],
      "think": "If nature gives back a different amount every year, how would a village know how much it is safe to take?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The two bowls test: which store lasts?\": 2 steel bowls of the same size, 100 dried beans such as rajma, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1346,7 +1347,8 @@
      "think": "If clouds covered the Sun for a week, which of your energy sources would you still have?"
     }
    ],
-   "safety": "Never look at the Sun. Tumblers left in strong sun can get hot, so touch one with a fingertip first and lift them with a cloth."
+   "safety": "Never look at the Sun. Tumblers left in strong sun can get hot, so touch one with a fingertip first and lift them with a cloth.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The sun-catcher test: does black catch more of the Sun?\": 2 steel tumblers of the same size, black paper or black cloth, kitchen foil, thermometer, clean spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1434,7 +1436,8 @@
      ],
      "think": "If you could only keep the sources from the first column, what in your home would change?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Home energy source hunt: where does each thing get its energy?\": paper and a pencil, clipboard or a hard book. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1548,7 +1551,8 @@
      ],
      "think": "If we call coal old sunlight, who first saved it?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A rope of time: how old is the sunlight in each source?\": 3 metre string, tape measure or a ruler, sticky notes or small paper flags, fine-pointed pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1644,7 +1648,8 @@
      "adult": false,
      "think": "Is there anything in your home that you could do without, and anything you could not?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The watt hunt: which things in the house use the most energy?\": paper and a pencil, phone with a torch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1743,7 +1748,8 @@
      "adult": false,
      "think": "Should a river or a forest have a say about what happens to them?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The dam meeting: who gets to decide?\": 6 small slips of paper and a pen, cup, timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1830,7 +1836,8 @@
      ],
      "parent": "Remember to tell the child this test cannot say how much gas the lid saved in your home. It only shows that the lid makes the heating faster. A lid is one small way of using less."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Lid on, lid off: does a lid save gas?\": 2 steel pans of the same size, two-burner gas stove, measuring jug, timer or phone stopwatch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1988,7 +1995,8 @@
      ],
      "think": "If everyone in your street did the same for a year, how much coal would stay in the ground?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A week of less: how much energy can our home save?\": notebook, pencil, electricity bill or meter, sticky notes. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2110,7 +2118,8 @@
     "Line the box with foil, shiny side in, so that heat is sent back to the container.",
     "Put in a brick that has sat in the Sun for an hour, wrapped in cloth. It is a second small store of heat that keeps the box warm."
    ],
-   "your_turn": "Design your own box and test it against the counter. What did you change that kept the water warmest? How could your family use it to save gas in a month?"
+   "your_turn": "Design your own box and test it against the counter. What did you change that kept the water warmest? How could your family use it to save gas in a month?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A box that keeps food hot with no fuel\": 2 lidded steel containers or two steel bowls with plates, cardboard box with a lid, old newspaper, thermometer, hot water from a kettle, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "ch2",
@@ -2223,7 +2232,8 @@
     "Cook for the whole day at noon in a box cooker or a hay box and eat the food warm in the evening.",
     "Share the extra noon electricity with neighbours who need it, and borrow some from the grid at night."
    ],
-   "your_turn": "Plan your own family's day for a house with solar panels. Which jobs would you move to noon? Which would you give up on a cloudy day? What would you want to know about the real sunlight in your city?"
+   "your_turn": "Plan your own family's day for a house with solar panels. Which jobs would you move to noon? Which would you give up on a cloudy day? What would you want to know about the real sunlight in your city?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Make the Sun's hours do the work: plan a day for a house with solar panels\": paper and a pencil, fridge: 150 watts, 4 LED bulbs: 9 watts each, 2 fans: 60 watts each, water pump: 750 watts, mixie: 500 watts, iron: 1. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

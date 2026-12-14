@@ -1217,7 +1217,8 @@
      "adult": false,
      "think": "If the ice were colder still, would a longer wait help more?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Ice-Water Engine: does a longer cooling give more lift?\": 500-millilitre plastic bottle with the cap off, balloon blown up once and let down, small square of light card, deep steel bowl of ice and water, steel plate or a heavy water can, ruler in centimetres, clock or phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1352,7 +1353,8 @@
      "adult": false,
      "think": "Where else does a gap, and not a store of heat, make things happen?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Gap Test: does a smaller gap lift less?\": same bottle, deep steel bowl of room-temperature tap water, deep steel bowl of water cooled in the fridge overnight, deep steel bowl of ice water, steel plate or a heavy water can, ruler and a timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1430,7 +1432,8 @@
      ],
      "think": "What would make the loop taller, and what would it do to the work?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Draw the Loop: the work of one turn on squared paper\": sheet of squared paper, ruler and a pencil, coloured pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1494,7 +1497,8 @@
      "parent": "The best share is 1 minus the cold kelvin over the hot kelvin. For 565 degrees and 20 degrees, that is 1 minus 293 over 838, about 65 per cent. A hotter boiler or colder cooling water raises it.",
      "think": "If a new engine used 70 per cent, what would you check first?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Share Ladder: how much of the heat does each engine use?\": sheet of squared paper, ruler and coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1549,7 +1553,8 @@
      ],
      "parent": "The answers are about 12.2, 6.3, 9.3 and 6.6 per cent. A real engine would reach only a part of these. A small gap can still run a small engine, such as a Stirling engine on a cup of ice."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Gap Sums: how much can a small gap give?\": paper and a pencil, phone calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1660,7 +1665,8 @@
      "parent": "A time constant of 1 minute predicts the lift for each minute as 0.21, 0.22, 0.19, 0.16, 0.14 and 0.12 of the full lift for rounds of 1 to 6 minutes. Your numbers will be noisier. The shape, falling after a short round, should still show.",
      "think": "Is the best round the one that uses the gap fully, or the one that is quick?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Find the Best Round Time: how long should the bottle stay in the ice?\": engine kit from the experiment: bottle, deep steel bowl of ice and water, squared paper, clock or timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1781,7 +1787,8 @@
     "Join two bottles with a tube, one in ice and one in the room, so that the gap runs the engine all the time. Put the balloon on one of the bottles, so the pair is never sealed.",
     "Wrap the bottle in a damp cloth in the room to let the water cool it, then dip it in ice water."
    ],
-   "your_turn": "Choose a different thing to lift, such as a small cork or a stack of coins. Redesign the engine for it. What did you change, and which change helped most?"
+   "your_turn": "Choose a different thing to lift, such as a small cork or a stack of coins. Redesign the engine for it. What did you change, and which change helped most?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Lift the Most With One Dip: improve the ice-water engine\": same bottle, bigger bottle of 1 litre, spare balloon, more coins, plain 10-millilitre syringe with no needle, deep steel bowl of ice and water, ruler and a timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

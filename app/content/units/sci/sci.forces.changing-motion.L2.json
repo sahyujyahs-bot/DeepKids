@@ -474,7 +474,8 @@
       "why": "Nothing pushes it sideways after the wall ends, so it goes straight on. If you picked 'keeps curving', try the Bend Wall again and watch the very end of the wall."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Bend Wall: where does the marble go when the wall ends?\": marble, large steel plate with a rim, strip of thin card cut from a cereal box or shoe box, big sheet of newspaper or chart paper, 3 or 4 steel tumblers or small heavy books, cellotape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -609,7 +610,8 @@
       "why": "Gravity pulls everything down. On a slope, it pulls the ball down the slope and speeds it up. The cloth did the opposite: it slowed the ball down."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Ramp Race: does a steeper ramp make a faster ball?\": ramp about 40 centimetres long: a wooden chopping board, 3 books of the same thickness, small ball that rolls well, bedsheet, small paper slips. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -696,7 +698,8 @@
      "parent": "Foil keeps its new shape. The rubber band springs back. Both changed shape because of a push or a pull."
     }
    ],
-   "safety": "Let go of the stretched band with your hand pointing away from faces."
+   "safety": "Let go of the stretched band with your hand pointing away from faces.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Foil Shapes: squash, bend, twist and stretch\": sheet of kitchen foil about the size of a notebook page, hair rubber band, sheet of paper with two columns: STAYS and SPRINGS BACK. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -762,7 +765,8 @@
      "kid": "Which sprang back to its shape: cap on or cap off?",
      "parent": "With the cap on, the squeezed air pushes outwards on the plastic, so the bottle springs back at once. Air is invisible, but it can push."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Bottle Squeeze: cap on or cap off?\": empty thin plastic water bottle. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -851,7 +855,8 @@
      "kid": "Tell your grown-up what you think pushed the ball.",
      "parent": "The wall pushed the ball. A wall pushes back on anything that pushes it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Bounce Off the Wall: which way does the ball go?\": rubber ball or a tennis ball, smooth floor next, paper slips and cellotape, steel tumbler lying on its side. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -914,7 +919,8 @@
      "say": "Which column has the most marks? What pushed or pulled each thing?",
      "kid": "Count the marks in each column."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Change Spotter: a tally from the window and the kitchen\": sheet of paper with three columns: SHAPE, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1259,7 +1265,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Force Book: shape, speed and direction\": 2 sheets of paper folded in half and stapled or stitched into a small book, crayons or sketch pens, ball. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "p1x",
@@ -1386,7 +1393,8 @@
       "why": "A bigger bend stores more spring energy. The spoon pushes the ball harder, so the ball starts faster and goes further."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Design a Catapult: does a bigger bend throw further?\": plastic spoon, ice-cream sticks, rubber bands, ball of paper the size of a marble, measuring tape or a ruler, table, chart paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1467,7 +1475,8 @@
       "why": "After the last wall, nothing pushes the ball sideways, so it goes straight. Move the last wall so that its straight path points into the tumbler."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Round the Bend: get the ball into the tumbler\": ball or a marble, steel tumbler lying on its side, big book standing up, strips of card from an old box, small books and tumblers, cellotape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

@@ -480,7 +480,8 @@
      "parent": "This is the main idea of the unit. Tell your child now: the dark layer was silver joined with sulfur. The foil, which is aluminium, took the sulfur. The same silver atoms stayed on the anklet. Scrubbing rubs a little silver off with the black. The foil bowl keeps all the silver."
     }
    ],
-   "problem": "The black on old silver is silver joined with sulfur from the air. Aluminium foil holds on to sulfur more strongly than silver does. So when dark silver touches foil in hot soda water, the sulfur may leave the silver and join the foil. We will test if the foil makes a difference."
+   "problem": "The black on old silver is silver joined with sulfur from the air. Aluminium foil holds on to sulfur more strongly than silver does. So when dark silver touches foil in hot soda water, the sulfur may leave the silver and join the foil. We will test if the foil makes a difference.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Foil Bowl: can dark silver shine again without rubbing?\": one real silver thing that has gone grey or black, 2 steel bowls, aluminium foil, cooking soda, salt, hot water boiled in a pan with a lid, steel spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -604,7 +605,8 @@
      "parent": "Here the dull layer is washed away into the tamarind water, so a very thin bit of metal goes with it. In the foil bowl, the silver stayed on the anklet. These are two different ways to get a shine back."
     }
    ],
-   "problem": "Brass and copper go dull because a thin layer forms on them when the metal joins with oxygen and other things in the air. Tamarind is sour, which means it has an acid in it. An acid can dissolve this dull layer. We will test if tamarind brings back the shine."
+   "problem": "Brass and copper go dull because a thin layer forms on them when the metal joins with oxygen and other things in the air. Tamarind is sour, which means it has an acid in it. An acid can dissolve this dull layer. We will test if tamarind brings back the shine.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Tamarind or Water: which brings back the shine on brass?\": one dull brass or copper thing, tamarind, katori of plain water, two small pieces of old cloth, strip of paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -698,7 +700,8 @@
      },
      "parent": "Most homes find many more things in the Two or more column. Elements are usually joined with others. Pure elements like gold, copper and aluminium are mostly things people have made pure on purpose."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Element Hunt: what at home is made of just one element?\": steel plate or tray, sheet of paper split into two columns: One element, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -774,7 +777,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Dot Pictures: draw an element and a mix\": paper, crayons or sketch pens in at least five colours. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -849,7 +853,8 @@
      ]
     }
    ],
-   "problem": "People call the black part of a pencil 'lead', as if it were the metal lead. But it is not lead. It is graphite, which is a form of the element carbon. Look at what a pencil leaves on paper, and you will see why people long ago thought it was a metal."
+   "problem": "People call the black part of a pencil 'lead', as if it were the metal lead. But it is not lead. It is graphite, which is a form of the element carbon. Look at what a pencil leaves on paper, and you will see why people long ago thought it was a metal.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Pencil Mystery: is there lead in a pencil?\": soft pencil, sheet of paper, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -921,7 +926,8 @@
       "why": "Gold hardly joins with sulfur, oxygen or water, so it stays shiny for a very long time. Very low-carat gold has more other metals in it, so it can go a little dull."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Ornament Survey: which ones go dark?\": sheet of paper with three columns, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1236,7 +1242,8 @@
      },
      "parent": "The gas is oxygen. The metals are gold, silver and iron. Carbon is neither. It is a black solid that is not a metal."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Element Book: one element a day\": 6 sheets of paper, pencils and crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1312,7 +1319,8 @@
       "why": "Silver goes dark when it joins with sulfur from the air. A closed box lets in less fresh air, so less sulfur reaches the silver."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Keep the Silver Bright: design a better silver box\": two silver things that have just been made bright in the Foil Bowl experiment, small boxes, plastic zip bags, to speed up the test. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

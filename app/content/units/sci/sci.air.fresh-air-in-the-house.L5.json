@@ -1546,7 +1546,8 @@
      },
      "parent": "This was a rough test with a strip of paper. It cannot say how much air moved. If your strips did not follow the pattern, that is a real result. Ask what could have stirred the air, and try a warmer room."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Top of the Door, Bottom of the Door: which way does the air go?\": room warmer than the space outside its door, 3 strips of thin tissue or toilet paper, book or a wedge, room thermometer, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1670,7 +1671,8 @@
      },
      "parent": "This test was in one room on one day. It cannot say how a fan behaves at 40 degrees in dry heat, where scientists still disagree. It also cannot show how much electricity each way costs."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The fan test: does a fan cool the air, or cool you?\": table fan or a ceiling fan that works, room thermometer in degrees Celsius, small cloth or a piece of tissue, steel bowl of water, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1750,7 +1752,8 @@
      "parent": "A kitchen and a bathroom add the most to the air, so they matter most. Never block an opening that a gas heater or a stove depends on.",
      "think": "Which room in your home would you change first, and what would you change?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Air through our home: find the ways in and the ways out\": tissue strip, paper and a pencil, table fan. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1832,7 +1835,8 @@
      "parent": "If the room you rated is one where someone sleeps, sleeping with a window or a ventilator open, if it is safe, changes the numbers.",
      "think": "People who stay in a room for a long time stop noticing the smell. Why might that matter?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Is my room stuffy? A feel, smell and mist check before and after airing\": room that has been shut, steel tumbler of fridge-cold water, thermometer, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1916,7 +1920,8 @@
      "parent": "This links to why smoke from cooking, coils and fires stays in the air. The finest particles float for hours and travel deep into the lungs.",
      "think": "Smoke particles are thousands of times smaller than the specks you could see. What would that mean for how long they float?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Dust in the torch beam: where do the particles go?\": torch or the torch of a phone, dim room with a window and a door, clean dry cloth, tissue strip. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2042,7 +2047,8 @@
      },
      "think": "Whose air does your home use, and whose air does it send out?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Fresh Air Week: a diary of three rooms\": notebook, steel tumbler, tissue strip, thermometer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2141,7 +2147,8 @@
     "Make a tower that can turn to face the wind, on a pin through the lid.",
     "Add a wet cloth inside the shaft, so that the air is cooled as the water dries."
    ],
-   "your_turn": "Design your own tower and test it three times. Draw it and write its scores."
+   "your_turn": "Design your own tower and test it three times. Draw it and write its scores.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A wind catcher for a shoebox house\": shoebox with a lid, stiff card, tissue strips, table fan on low speed, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "ch2",
@@ -2238,7 +2245,8 @@
     "Make a screen thick at the top and thin at the bottom, so it shades from high sun and gives a view at eye level.",
     "Add a second screen behind the first, with its holes in different places."
    ],
-   "your_turn": "Design your own screen and test it three times for air and for light. Draw it and write its total."
+   "your_turn": "Design your own screen and test it three times for air and for light. Draw it and write its total.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A jaali for a window: let the air in and keep the sun out\": shoebox with a window cut in one end, stiff card and plastic straws, scissors or a craft knife, small torch and a table fan, tissue strips and a sheet of white card. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

@@ -1096,7 +1096,8 @@
      "parent": "The test cannot tell us how real molecules move. It shows only that counting is enough. A real cup of tea has so many molecules that going back to a neat arrangement would take longer than the age of the universe. Ask: what else could you try, such as three coins or eight coins?",
      "think": "If no rule pushes the coins to a mix, what makes the row end up mixed?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Die and Coins Test: does a row of coins drift to a mix with nothing pushing it?\": 6 coins of the same kind, 6 paper squares numbered 1, die, 12 coins or paper discs, 12 paper chits numbered 1, squared paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1262,7 +1263,8 @@
      "parent": "The ink drop is the coin test with a huge number of coins. Nearly all the arrangements of the colour bits are spread out, so the colour is nearly certain to end up spread. Going back is not forbidden, but with so many particles it is too unlikely ever to be seen. The test cannot show any single molecule. Ask: how could you make the colour gather back? Would that take work from outside?",
      "think": "What would it take to get the colour back into one drop?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Ink Drop: does colour spread with nobody stirring, and does it ever gather back?\": 2 clear plastic tumblers of the same size, tap water that has stood in the room, warm tap water, food colouring or a little blue ink, dropper or a drinking straw, steady table away from a fan and from the sun, clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1343,7 +1345,8 @@
      "parent": "The comparison is a picture, not the whole story. It shows why a stretched band, which is more straight, has fewer arrangements than a relaxed band. The test cannot tell us how large the effect is. Ask: what else could you stretch and feel?",
      "think": "If the heat came from somewhere, where in the room did it end up?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Stretch and Feel: a rubber band that gets warm\": wide, clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1445,7 +1448,8 @@
      "parent": "With 32 tosses, expect about 2, 8, 12, 8 and 2 for 0 to 4 heads. Your tallies will differ by a few, which is chance. A run of 32 tosses is a small sample. If you want, toss another 32 and add them. The test cannot tell us how any one toss will fall.",
      "think": "With ten coins, would you ever see all heads? What would you need to toss?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Write the Rows: count the ways four coins can fall\": four coins of one kind, paper and a pencil, table of 5 rows. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1538,7 +1542,8 @@
       "why": "Each of the 120 orders is just as likely as any other. We say 12345 is neat only because we see a pattern in it. If you chose 12345, ask what makes it special except our own eye."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Shuffle Five Slips: how often does the neat order come up?\": 5 paper slips numbered 1, bowl or steel tumbler, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -2999,7 +3004,8 @@
      "parent": "The test shows crystals forming and water leaving. It does not show the entropy leaving, which we know from the theory. If the salt plate is still wet, wait up to 10 days. Ask: could the crystals form in a closed box?",
      "think": "Is a neat crystal a break in the rule that things get messier, or part of it?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Salt Garden: neat crystals grow while the water leaves\": coarse sea salt or ordinary table salt, warm tap water, 2 flat steel plates or shallow trays of the same size, spoon, magnifier, paper and a pencil, warm. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -3108,7 +3114,8 @@
     "Pour the mix down a long folded paper chute and catch each kind at a different distance.",
     "Put the mix in water and see which grains sink or float, then dry the grains well."
    ],
-   "your_turn": "Design your own way to unmix the three foods. What did you spend, in minutes and effort? Do you think a mix can be unmixed for free?"
+   "your_turn": "Design your own way to unmix the three foods. What did you spend, in minutes and effort? Do you think a mix can be unmixed for free?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Unmix the Mix: separate rice, dal and chana with the least work\": 2 tablespoons of rice, kitchen sieve or strainer with holes of different sizes if you have more than one, steel tray or plate, sheet of paper, clock or phone timer, 3 small bowls, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ]
 }

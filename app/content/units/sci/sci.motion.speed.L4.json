@@ -1167,7 +1167,8 @@
      "parent": "A key on 25 centimetres of thread takes about 1 second for each swing in any home, so the count is close to the stopwatch time. The short thread swings about twice as often. The test cannot tell us the car's speed at any single point, only averages over each piece. It also cannot tell us how much of the slowing comes from the floor and how much from the air.",
      "think": "Whose clock gave the true speed: the phone, the long thread or the short thread?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Two-Metre Track: does a toy car keep one speed?\": toy car that rolls freely, ramp about 30 centimetres long: a hardback book, books, smooth floor with 2.5 metres of clear space, measuring tape or a 30 centimetre ruler, paper tape or chalk, phone with a stopwatch that has a Lap button. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1268,7 +1269,8 @@
      "parent": "The test shows that the pace is steady. It cannot show why. Studies of walking suggest that bodies settle on the speed that uses the least energy for each metre, but a home test cannot measure energy.",
      "think": "Would your ordinary pace be the same on sand, uphill, or when you are sleepy?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Own Pace: is your ordinary walk the same speed every time?\": clear strip of floor at least 4.5 metres long, measuring tape or a 30 centimetre ruler, paper tape or chalk, phone stopwatch, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "plan": {
@@ -2524,7 +2526,8 @@
      "adult": false,
      "think": "If you could move for 20 claps, what would happen to the arrows?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Walk, tiptoe and hop: how far in ten claps?\": chappals or soft toys, clear path of about 5 metres. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2622,7 +2625,8 @@
      "adult": false,
      "think": "Is it easier to keep the same speed as someone else, or to keep your own speed the same each time?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The fair head start: a race both people can win\": two people who walk at their ordinary pace, straight path of 8, two chappals. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2704,7 +2708,8 @@
      ],
      "think": "If you took a different road or a different way of travelling, which of the two speeds would change most?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Trip notes: the speed of your own errand\": phone with a map and a clock, paper and a pencil, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2872,7 +2877,8 @@
      "parent": "The sprouts can be eaten in a salad or cooked. Pour the tumbler water onto a plant.",
      "think": "Both are real movements. Which one is easier to notice and which one matters for the seed?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The slowest racers: a sprout and climbing water\": steel bowl with a cover or a plate, 2 tablespoons of whole moong or chana, clean cloth or kitchen tissue, tall glass or steel tumbler, strip of kitchen tissue or newspaper about 2 centimetres wide and 20 centimetres long, pencil, few drops of ink or a pinch of turmeric. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2985,7 +2991,8 @@
     "Race the toy car against a ball that you roll at a steady pace, and use the ball's known time as a clock.",
     "Put one person at each line. Each presses a stopwatch to start when the car passes the first line and the second person presses a stopwatch to stop when it passes the second line. Both fingers are late by about the same amount, so the lateness cancels."
    ],
-   "your_turn": "Build your own timer from things at home and test it on the toy car. What did you change that made the times closer together? Do you think any timer is ever exactly right?"
+   "your_turn": "Build your own timer from things at home and test it on the toy car. What did you change that made the times closer together? Do you think any timer is ever exactly right?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A timer you can trust: time a toy car without finger errors\": toy car, measuring tape or a ruler and paper tape, phone with a stopwatch and a camera, key and 25 centimetres of thread, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

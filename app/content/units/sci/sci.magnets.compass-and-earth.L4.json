@@ -1153,7 +1153,8 @@
      "parent": "The Earth turns the needle but does not drag it, because its field is the same strength at both ends. A fridge magnet's field is stronger at the near end, so the needle turns and slides. This test cannot show what the field is made of or why the Earth has one.",
      "think": "If the Earth does not pull the needle north, what does the Earth do to it?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Floating Needle Test: what does the Earth do to a compass needle?\": steel sewing needle, magnet, plastic or glass bowl, small piece of leaf, steel spoon, phone, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1241,7 +1242,8 @@
      "parent": "Never look at the Sun. Look at the light on the floor or on the wall to know which side the Sun is on. Put the needle into a cork.",
      "think": "What other things in your home could you place using your plan?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A direction map of your home\": floating-needle compass from the Floating Needle Test, sheet of paper or the back of a calendar, pencil and a ruler, phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1327,7 +1329,8 @@
      "parent": "The stripes show that the field flipped and that the sea floor spreads. They do not show why the field flips, or when the next flip will come. Scientists date the rocks to find the age of each stripe.",
      "think": "Could a rock be magnetised backwards without the field flipping? How would you find out?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Stripes in the rock: a paper model of the sea floor\": 2 long strips of paper, pencil, ruler, sheet of card about 50 by 30 centimetres as the sea floor. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1401,7 +1404,8 @@
      "parent": "Bigger pieces of steel turn the needle from farther away. This is why a compass is not trusted near a gate, a fridge or a scooter.",
      "think": "Where in your home would you put a compass so that it points true?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Steel hunt: which things fool a compass?\": small fridge magnet, pencil and paper, floating-needle compass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1531,7 +1535,8 @@
      "parent": "Over a few days the line should stay almost the same. A change of more than a centimetre at the rim usually means something near the bowl has changed. The North Magnetic Pole drifts by tens of kilometres each year, which a bowl cannot show.",
      "think": "What would you need to measure to see the North Magnetic Pole drift?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Five mornings of the needle: does north stay put?\": floating-needle compass from the Floating Needle Test, ruler, masking tape, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1649,7 +1654,8 @@
     "A needle hung from a thread inside a jar, so that it turns in the air with almost no friction.",
     "A needle on a cork floating on oil poured over water, so that it settles quickly and seldom touches the sides."
    ],
-   "your_turn": "Make your own sealed compass from things at home. What did you change to make it settle sooner? How would you tell if your compass is pointing along the Earth's field, and not at something nearby?"
+   "your_turn": "Make your own sealed compass from things at home. What did you change to make it settle sooner? How would you tell if your compass is pointing along the Earth's field, and not at something nearby?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A pocket compass that survives a bumpy bus ride\": small clear plastic bottle or jar with a lid, slice of cork or a small piece of foam, magnetised steel needle, cooking oil, water, masking tape, marker pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

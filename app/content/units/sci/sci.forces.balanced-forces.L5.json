@@ -1093,7 +1093,8 @@
      "parent": "The two up arrows add up to the two down arrows. Nothing 'knows' the sharing. Each band stretches until its pull has grown enough to balance. A rubber band is not a perfect spring, so the sums are only rough. The backup, if there are no rubber bands, is two hair ties or two strips cut from one old balloon.",
      "think": "If you hung a second pouch at the other end, what would each band do?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sharing Bands test: how do two rubber bands share a load when the load moves?\": two rubber bands of the same kind, 30 centimetre ruler, second ruler or a measuring tape, clothes hanger or a broom handle, sewing thread and masking tape, small cloth pouch holding 60, folded towel on the floor under the ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1212,7 +1213,8 @@
      "parent": "If the shape does not balance, try a point a little to one side. A card is never perfectly even. Balance to within about 3 millimetres is a good result.",
      "think": "Where would the point be for a ring, or a bowl with a hole in the middle?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Where does a shape balance? Find the centre of gravity of a cardboard shape\": piece of thin cardboard about the size of a postcard, pencil with a sharp point, second pencil, thread about 25 centimetres long and a key or steel nut, ruler, masking tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1307,7 +1309,8 @@
      "adult": false,
      "think": "Can a still thing have a force on it that nobody can see or feel?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Count, add and check: the forces on still things at home\": paper and two coloured pencils, book. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1403,7 +1406,8 @@
      "parent": "The push of the air can be bigger than the weight. The card holds because water cannot bend it, and because no air gets into the tumbler to push down on the water from above.",
      "think": "Why does the card fall if there is a lot of air under the water?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The card on the cup: air holds up a tumbler of water\": plastic tumbler, stiff card or a postcard, large bowl or a kitchen sink, jug of water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1519,7 +1523,8 @@
      "adult": false,
      "think": "A real table has legs of nearly equal length. What decides how much each of its four legs carries?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Three legs or four? Make a table that rocks\": stiff board about 20 by 30 centimetres, four identical bottle caps, clay or masking tape, two sheets of thin paper, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1643,7 +1648,8 @@
      ],
      "parent": "Using the example, the lower stick's thread holds 53 grams. The top thread holds 66 grams, or about 0.66 newtons. To weigh the mobile, lay it carefully on a plate on the scale, with the scale set to zero when the plate is empty."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A hanging mobile: every thread carries what hangs below it\": two ice-cream sticks or two thin straws about 15 and 20 centimetres long, sewing thread, three small light things, kitchen scale that shows grams, masking tape, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1754,7 +1760,8 @@
     "Make the strips lie in two columns side by side so that the stack is wider.",
     "Compare strips of thin card with strips of thick card of the same size. Does the weight of a strip change the reach?"
    ],
-   "your_turn": "Make your own stack. Test it three times. What did you change that made it reach farther? Is there a limit to how far it can reach?"
+   "your_turn": "Make your own stack. Test it three times. What did you change that made it reach farther? Is there a limit to how far it can reach?",
+   "art": "A tidy flat-lay on a plain table of everything for \"The long reach: stack card strips to stick out past a table edge\": 10 identical strips of thin card, 30 centimetre ruler, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

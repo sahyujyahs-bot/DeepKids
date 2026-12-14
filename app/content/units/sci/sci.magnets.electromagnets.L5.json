@@ -1097,7 +1097,8 @@
      "parent": "The push is at right angles to both the current and the field. Changing one of them flips the push, and changing both flips it twice, which brings it back. The test cannot tell the size of the push, only its direction. A real force meter, or a stronger magnet, would be needed for numbers.",
      "think": "If the push were towards the magnet, what would happen to the foil when you turned the magnet over?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Jumping Foil Test: which way does a current-carrying strip move in a magnetic field?\": kitchen foil, ferrite ring or disc magnet from a shop or an old loudspeaker, fresh AA cells, two torch bulbs of the same marking, six insulated wires with clips, two pencils and two stacks of books, paper-clip switch: a paper clip held under two metal paper fasteners on a card. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1200,7 +1201,8 @@
      "parent": "Scientists say the push is the field times the current times the length of wire in the field. The test cannot give the field's strength. A ruler can only read the swing, which is a rough sign of the push.",
      "think": "What else could you change to make the push bigger? How would you test it?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How big is the push? One magnet, two magnets, and a magnet farther away\": strip, loop of cells, two ferrite magnets of the same kind, ruler with millimetres, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1301,7 +1303,8 @@
      "parent": "The needle should swing farther with five turns than with one, since the fields of the turns add together. The wire needs insulation if the turns touch. If the swing is hard to see, move the wire closer or press again.",
      "think": "Ørsted needed only a battery, a wire and a compass. Why might nobody have noticed this effect for so long?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ørsted's compass: a current turns a needle\": small compass, AA cells, torch bulb in a screw holder, insulated wire, paper-clip switch, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1379,7 +1382,8 @@
      "parent": "If the hand and the foil disagree, check that the current was taken from plus to minus. Check also which pole of the magnet faces up. The rule gives only the direction, not the size.",
      "think": "Who first drew a rule like this, and why would a rule with a hand help an engineer?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two hands, two rules: find the field and the push\": pencil and paper, pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1465,7 +1469,8 @@
      "parent": "The commutator is a split ring that swaps the current in the coil twice for every turn. Brushes press on it. Brushless motors do the swap with a sensor and electronics, and nothing rubs.",
      "think": "How many swaps would a real motor need in one full turn, and what could swap them with no moving parts?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A paper motor: turn a loop by hand and find where the current must swap\": rectangle of thin cardboard, pencil, two coloured pens, paper and tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1578,7 +1583,8 @@
      "parent": "All of them use the push of a magnetic field on a current. Ask your child to say it in their own words.",
      "think": "If every home swapped one old fan for a brushless one, what would happen to the energy a city uses?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A motor hunt: where are the motors in our home, and how much do they use?\": notebook and a pencil, torch, calculator or paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1675,7 +1681,8 @@
     "Lay two magnets side by side with the same pole up, so that a longer length of the strip lies in the field.",
     "Press the switch in short bursts in time with the strip's swing, as you push a child on a swing, with a pause between presses."
    ],
-   "your_turn": "Design a strip that swings as far as you can, and still keeps the bulb in the loop. What limits how far you can go? What would you need to measure the push in newtons?"
+   "your_turn": "Design a strip that swings as far as you can, and still keeps the bulb in the loop. What limits how far you can go? What would you need to measure the push in newtons?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Make the foil jump twice as far, safely\": foil strip, two ferrite magnets, kitchen foil, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

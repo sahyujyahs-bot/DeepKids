@@ -1136,7 +1136,8 @@
      "adult": false,
      "parent": "Do not pour much oil down the drain at one time. Wipe the cup with a tissue first and put the tissue in the bin."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How many drops fit on a coin? Water, soapy water and oil\": five-rupee coin, dropper or a clean drinking straw, 3 small cups or katoris, tap water, liquid dish soap, cooking oil, steel plate or tray. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1257,7 +1258,8 @@
      "parent": "Thin sticks from a coconut-leaf broom (eerkil) can take the place of toothpicks. Throw away used toothpicks.",
      "think": "Carbon dioxide and water both have three atoms. A formula counts atoms. What does it leave out?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Build molecules from marshmallows and toothpicks\": large marshmallows, small marshmallows, round toothpicks, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1369,7 +1371,8 @@
      "parent": "Clean up: pour the coloured water down the sink and throw away the strips. Turmeric stains cloth, so wipe spills at once.",
      "think": "A tall tree lifts water far higher than your tissue. What do you think the tree is doing that your tissue is not?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Water on the climb: tissue, cotton and polythene\": strip of kitchen tissue, strip of thin cotton cloth, strip cut from a polythene bag, tall tumbler, pencil, pinch of turmeric or a few drops of food colour, ruler with centimetres and millimetres. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1465,7 +1468,8 @@
      "adult": false,
      "think": "Water molecules hold each other more strongly than they hold oil. What does the soap molecule do about that?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Shake oil and water, then add one drop of soap\": small clear plastic bottle with a lid, tap water, cooking oil, liquid dish soap, clock or phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1565,7 +1569,8 @@
      "parent": "If you have no freezer, buy a few ice cubes and do this part only.",
      "think": "About nine-tenths of the cube is under water. What does that tell you about how much lighter ice is than water?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Does ice take more room than water?\": clear plastic cup or tumbler with straight sides, strip of masking tape, ruler with millimetres, water, freezer, ice cube and a tumbler of water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1834,7 +1839,8 @@
     "Fold the card into a shallow V-shaped gutter, wax it, and send the drops down the groove into a cup.",
     "Layer tissue under a waxed top with a few holes: a card that sheds some drops and soaks up the rest."
    ],
-   "your_turn": "Invent a third card that does something else with a drop, such as holding it still or sending it along a path. What did you change? Do you think there is a perfect surface for every job?"
+   "your_turn": "Invent a third card that does something else with a drop, such as holding it still or sending it along a path. What did you change? Do you think there is a perfect surface for every job?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Make a card that makes drops roll off, and a card that soaks them up\": 3 pieces of plain card or the inside of a cereal box, dropper or straw, wax crayon, few drops of cooking oil and a tissue, piece of kitchen tissue, book, clock or phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

@@ -1148,7 +1148,8 @@
      "think": "A veena has thick strings and thin strings of the same length. Which ones play the low notes, and why?",
      "context": "This is the last step of the Water-Bottle String. You say what your table shows about tension, length and thickness."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Water-Bottle String: does twice the pull give twice the frequency?\": thin, table with a leg you can tie the string to, 1-litre plastic bottle with its cap, small cloth bag or plastic carry bag with two handles, four tumblers, pencils with round sides, smooth round pen and sticky tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1305,7 +1306,8 @@
      "think": "A singer holds one note and lets it fade away. What is her voice box changing, and what is it keeping the same?",
      "context": "This is the last step of Gentle Pluck, Hard Pluck. You say what a bigger pull on the Water-Bottle String changed, and what it left the same."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Gentle Pluck, Hard Pluck: does a bigger vibration change the note?\": Water-Bottle String from the first experiment, ruler, phone with a free sound meter app and a free tuner app, stopwatch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1511,7 +1513,8 @@
      "think": "A friend calls your name from far away. What tells you who it is: the loudness of the call, or something else?",
      "context": "This is the last step of the Muffle Test. You say which cover made the ringing phone quietest, and what none of the covers changed."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Muffle Test: what makes a ringing phone quietest?\": phone that can play an alarm tune or a song, second phone with a free sound meter app, cotton bath towel, steel dabba with a lid, ruler or measuring tape, sticky tape or chalk. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1600,7 +1603,8 @@
      "parent": "Any reasoned answer is good. The experiments that follow measure the two things separately.",
      "context": "This is the last step of Four Hums. You say whether loudness and pitch are one thing or two."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Four Hums: can you change loudness and pitch separately?\": your own voice, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1755,7 +1759,8 @@
      "parent": "The dots spread over the grid because volume and pitch are separate measures. Knowing one tells you nothing about the other.",
      "context": "This is the last step of the Sound Grid. You look at where your eight sounds fell, and say what the grid shows."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sound Grid: eight home sounds, two numbers\": phone with a free sound meter app, measuring tape or a ruler, squared paper, pencil and a red pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1851,7 +1856,8 @@
      "think": "A short bansuri and a long bansuri are played with every hole covered. Which gives the lower note?",
      "context": "This is the last step of the Filling Bottle. You measure the air column above the water at three levels, and link its length to the note."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Filling Bottle: hear an air column get shorter\": tall, jug or a mug with a spout, bucket or a sink, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1961,7 +1967,8 @@
      "think": "When you sing a higher note, your vocal folds are stretched longer and tighter. Why does the note go up and not down?",
      "context": "This is the last step of the Rubber Band Puzzle. You find the three things that change when a rubber band is stretched."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Rubber Band Puzzle: three changes at once\": rubber band about 8 cm long when it lies flat, door handle or a window grille, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2119,7 +2126,8 @@
      "parent": "Sliding needs a pitch control that changes smoothly: the length or the tension of a string, or the tightness of the vocal folds. A bansuri player slides by uncovering a hole a little at a time.",
      "context": "This is the last step of Instrument Detective. You work out which instruments can slide smoothly between notes, and why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Instrument Detective: how does each instrument change its volume and its pitch?\": real instrument at home if you have one, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2237,7 +2245,8 @@
      "parent": "Two instruments at the same pitch have the same main frequency. They still sound different, because each adds its own mix of weaker, higher vibrations. That mix is called timbre, and it is a third measure of a sound.",
      "context": "This is the last step of Two Instruments, One Tune. You play one tune on the tuned bottles and on the Water-Bottle String, and compare them."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two Instruments, One Tune: match a string to three bottles\": bottles of the same size and shape, water and a jug, Water-Bottle String from the first experiment, strips of paper and sticky tape, ruler, phone with a free tuner app. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2339,7 +2348,8 @@
      "parent": "The upturned bucket is often the loudest, because its wide base is a large soundboard. Leaning the stick changes the tension, so the note slides.",
      "context": "This is the last step of One String, Five Notes. You try an unusual idea, play your five notes, and write what set the pitch and what set the volume."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One String, Five Notes: an instrument heard across the room\": about 2 metres of thin strong string, empty box, pencils, bottle of water, paper cup or a steel tumbler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

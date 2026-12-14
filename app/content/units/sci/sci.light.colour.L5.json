@@ -1216,7 +1216,8 @@
      "adult": false,
      "parent": "Do not keep the milky water, because it goes sour within a day or two."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Long Path Test: what colour is a torch beam in milky water?\": clear, phone with a torch on its back, 2 sheets of thin white paper, packet milk, clean dropper or a straw, clean spoon or straw, jug. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1308,7 +1309,8 @@
      "parent": "The red patch has green and blue taken away, so red is left. The green patch has red and blue taken away, so green is left.",
      "think": "If your eye only gets the light that is left, what colour is the white paper sending back?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ink dots: find cyan, magenta, yellow and black in a printed picture\": glossy leaflet, magnifying glass, clear plastic sheet or a plastic bag and a drop of water, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1397,7 +1399,8 @@
      "adult": false,
      "think": "If one kind of sensor works in dim light, what would a being with only that kind of sensor see by day?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The window at dusk: which colours fade first?\": 5 squares of coloured paper, window sill or table in a room with a window that does not face the setting Sun, pencil and paper, clock or phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1470,7 +1473,8 @@
      "parent": "Do not give an answer. Scientists still argue about this. Some think the shrimp's eye reads colours by a quick match against a stored list of signals, instead of comparing sensors as our eyes do. This is an idea and not settled.",
      "think": "If you were a mantis shrimp, would you want more sensors or a different use for them? What would you test?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"More sensors, more colours? Sort the animal cards and argue the question\": 7 small cards or paper slips, pencil and a sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1612,7 +1616,8 @@
      "parent": "The pattern may not show clearly in five days. If the numbers do not change, that is a result too. The sky is bluest when the air is clean and dry, because scattering from dust and large droplets turns the sky whiter.",
      "think": "You matched the sky against a chart that you made. Would someone else choose the same box? How could you check?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A cyanometer: measure the blue of the sky for a week\": blue crayon, strip of white card 40 centimetres by 5 centimetres, ruler and a pencil, notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1718,7 +1723,8 @@
     "Make the symbols differ in size, so that bigger means more urgent.",
     "Add a raised or textured version for touch, so that a person who cannot see the map can still read it."
    ],
-   "your_turn": "Design a sign or a map for a place you use every day, such as a school corridor or a bus stop. Which clues does it use besides colour? Is there a sign that works for every possible reader?"
+   "your_turn": "Design a sign or a map for a place you use every day, such as a school corridor or a bus stop. Which clues does it use besides colour? Is there a sign that works for every possible reader?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A sign that works for every pair of eyes\": white paper and a pencil, coloured markers: red, phone with a camera and a greyscale or black and white setting, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

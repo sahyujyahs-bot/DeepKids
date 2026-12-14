@@ -1195,7 +1195,8 @@
      "think": "A doctor sees one ill person at a time. Who would be able to see the whole map?",
      "context": "This is the last step of the Two Maps Test. Here you say what the two maps showed about telling a catching illness from one that is not catching."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Two Maps Test: can a map show whether an illness is catching?\": squared paper, die, pencil and a red pencil or pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1354,7 +1355,8 @@
      "think": "If you could not see the dice, how would you find out that tobacco was a risk at all?",
      "context": "This is the last step of the Risk Dice Test. Here you say what the dice showed about what a risk does to a group and to one person."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Risk Dice Test: does a risk decide who falls ill?\": paper and a pencil, red pencil or pen, die. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1544,7 +1546,8 @@
      "think": "Smoke itself harms the lungs. Which non-infectious diseases does smoky air make more likely?",
      "context": "This is the last step of One Opening or Two. Here you compare how fast smoke left a closed bottle, a bottle with one opening and a bottle with two openings."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One Opening or Two: which bottle clears smoke fastest?\": clear 1-litre plastic bottle with its cap, agarbatti in a stand, torch or a phone torch, dark cloth or a dark book cover, scissors or a knife, clock or phone that shows seconds, ceiling fan at its slowest speed. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1633,7 +1636,8 @@
      },
      "context": "This is the last step of Our Family's Illness List. Here you count the catching illnesses and find the road that came up most."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Our Family's Illness List: which illnesses were catching?\": notebook page and a pencil, two or more grown-ups. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1727,7 +1731,8 @@
      "parent": "Flu is over its incubation period in about 4 days, so day 5 is nearly safe. Chickenpox needs up to 21 days. This is why a child exposed to a disease may be kept at home for a set number of days.",
      "context": "This is the last step of the Incubation Detective. Here you use the incubation periods to say how long people must wait after meeting someone ill."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Incubation Detective: when did the germ get in?\": squared paper or a notebook page, pencil and a ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1819,7 +1824,8 @@
      },
      "context": "This is the last step of Our Emergency Card. Here you practise a call to 108, saying who you are, where you are, who is ill and what happened."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Our Emergency Card: who to call and what to say\": card or a sheet of paper cut, pen and a pencil, phone or a pretend phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1925,7 +1931,8 @@
      "parent": "Chart X fits flu. Chart Y fits a not-catching illness such as asthma. Chart Z fits dengue after the monsoon. The shape tells you that cases are joined, and not which road joins them.",
      "context": "This is the last step of the Clinic Register. Here you say what each chart's shape means and what a chart cannot tell you."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Clinic Register: which chart shows a catching illness?\": squared paper, pencil and a ruler, coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2012,7 +2019,8 @@
      },
      "context": "This is the last step of Fact or Fear. Here you read your reply aloud and choose the true and kind answer to a classmate's illness."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Fact or Fear? Answer back kindly\": notebook page and a pencil, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -2126,7 +2134,8 @@
      ],
      "parent": "Do not correct how an elder washes. Wash beside them, and let your child lead. A bar of soap by the tap, not up on a shelf, is the best reminder."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Twenty Seconds: wash hands the way germs hate\": bar or bottle of soap, spoon of atta or any flour, clock, clean cloth and a tap. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2266,7 +2275,8 @@
      "parent": "A strong report says what the chart shows and what it cannot show. Ten people from one place cannot tell you about all of India. It is a start.",
      "context": "This is the last step of Ten Grown-Ups, Three Questions. Here you draw a bar chart of your results and write a one-page report."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ten Grown-Ups, Three Questions: which illnesses do people remember?\": notebook, pencil, ten grown-ups who are happy. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2381,7 +2391,8 @@
      },
      "context": "This is the last step of the Waiting Room challenge. Here you show your plan to a grown-up and explain where the person with the cough sits."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Waiting Room: where should eight people sit?\": paper and a pencil, squared paper, strips of tissue paper, eight coins or buttons, room at home with a door and a window on different walls, ceiling fan or table fan. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2481,7 +2492,8 @@
      },
      "context": "This is the last step of the Camp Plan. Here you add what happens when a child falls ill, and show the plan to a grown-up."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Camp Plan: three days in a forest with thirty children\": paper and a pencil, your notes on the five roads and the shields, grown-up who has been. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

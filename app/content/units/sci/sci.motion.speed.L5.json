@@ -1183,7 +1183,8 @@
       "why": "The faster walker covers more floor in the same time, so the meeting place is nearer the slower walker's end."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Meeting Point test: can two speeds tell you where two walkers will meet?\": clear, measuring tape of 3 metres or more, paper tape or chalk, phone with a stopwatch, two walkers, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1286,7 +1287,8 @@
      "adult": false,
      "think": "If you walked the first half briskly and the second half slowly, would the average change?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The two-speed walk: is an average speed the average of two speeds?\": clear floor of 4 metres, measuring tape, tape or chalk, phone with a stopwatch and a Lap button, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1387,7 +1389,8 @@
      "adult": false,
      "think": "If a bus goes 30 kilometres per hour, how many times faster is it than you?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Predict your walk to the gate: use your own speed to say how long it will take\": measuring tape or a long string, phone with a stopwatch, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1473,7 +1476,8 @@
      "adult": false,
      "think": "To land straight across a river, which way would a boat have to point?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The paper river: two motions at once\": long paper strip about 8 centimetres wide and 60 centimetres long, pencil, ruler, flat table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1568,7 +1572,8 @@
      ],
      "think": "What would the gap do if the walkers went at the same speed?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Walk beside a friend: how the gap between two walkers grows\": clear floor or terrace of 5 metres, measuring tape, phone with a stopwatch, two walkers and a watcher. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1674,7 +1679,8 @@
      ],
      "think": "If the stops had been half as long, how would the average speed change?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A real trip, logged: the speed of each part and the average speed\": phone or a watch with a clock, map app or a printed map, notebook and a pencil, calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1792,7 +1798,8 @@
     "Use a longer or shorter lane for each walker by walking round a chair.",
     "Give the faster walker a small task, such as picking up a pencil, that costs a fixed time."
    ],
-   "your_turn": "Plan your own way to make two walkers meet in the middle. Test it three times. What worked, and what did you learn about speeds from it?"
+   "your_turn": "Plan your own way to make two walkers meet in the middle. Test it three times. What worked, and what did you learn about speeds from it?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Meet in the middle: make two walkers of different speeds meet at the exact middle\": measured floor, paper tape or chalk, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

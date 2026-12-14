@@ -1073,7 +1073,8 @@
      "parent": "On a cloth the seeds hardly move, so nearly all land in the inner ring and the seed-eater removes almost all of them. This models a fruit that falls with no carrier. Pick up every seed afterwards and count to thirty so that no seed is left on the floor.",
      "think": "If a plant had no way to send any seeds far, what might happen to her kind?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Seed Shadow Test: where do seeds land, and who is left?\": 30 dry rajma or chana seeds, chalk, thread about as long as 5 hand-spans, hard floor with a clear patch about 2 metres across, folded bedsheet or thick cloth, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1175,7 +1176,8 @@
       "why": "The wings slow the fall, so the wind has longer to push the seed sideways. The wings do not make the seed heavier."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A paper seed that flies: wings or a crumpled ball?\": 2 strips of paper, 2 paperclips of the same size, scissors, phone stopwatch, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1269,7 +1271,8 @@
      "parent": "A bur gives the animal no meal, unlike a sweet fruit. Do not pull burs off a living animal. Ask a grown-up to help.",
      "think": "Is it fair that a plant uses an animal who gains nothing and may be bothered?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Hooks and loops: how a bur holds on\": strip of hook-and-loop tape, hand lens or a phone camera zoomed in, woollen sock or cloth, smooth steel spoon or plate, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1355,7 +1358,8 @@
      "parent": "A pine cone closes in damp air and opens in dry air. The plant built the movement into the tissue earlier, while the cells were alive. Later the weather supplies the power.",
      "think": "If water in the air can bend a strip of paper, what else around you moves because of the dampness of the air?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A strip that bends when it is wet: moving without muscle\": 2 strips of thin paper or newspaper, small bowl of water and a cotton bud or a wet fingertip, plate, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1448,7 +1452,8 @@
      "adult": false,
      "think": "A seed who floats lands on a different shore. What might she find there?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Float or sink: which seeds could a river carry?\": large bowl of water, piece of coconut husk or a coir scrubber, dry rajma, dry coconut shell, paper and a pencil, clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1614,7 +1619,8 @@
      "parent": "Crowded seedlings often grow thin, pale and tall, and lean towards the light, but results vary with light and seeds. If the two look alike, it was early. Sow the spaced seeds in a pot or the garden, and the crowded seeds can be thinned and replanted. Seedlings are alive, so plant them out and do not throw them away.",
      "think": "Who is helped when a plant sends her seeds far from her own shade?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Crowded or spaced: do seedlings do better apart?\": 60 whole green moong seeds, small cup or katori about 5 centimetres wide, wide tray or plate about 25 centimetres wide, 2 handfuls of garden or pot soil, ruler with millimetres, bright windowsill, spoon and a little water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1718,7 +1724,8 @@
     "A seed with both a float and a hook, so that the clip can ride on water and then catch on fur on the shore.",
     "A seed that pops up from a folded paper pod when it is wet, to copy a bursting pod."
    ],
-   "your_turn": "Design a model seed of your own. Which carrier did you choose, and what real seed does your design copy?"
+   "your_turn": "Design a model seed of your own. Which carrier did you choose, and what real seed does your design copy?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Design a model seed for a carrier of your choice\": 2 paperclips, paper, woollen sock, bowl of water, phone stopwatch, scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

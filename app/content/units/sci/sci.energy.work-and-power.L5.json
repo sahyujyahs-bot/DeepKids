@@ -1349,7 +1349,8 @@
      ],
      "parent": "Backup: if the table is too high or too low, use a stool or shelf you can lift to safely, and measure its height. If no 1-litre bottle is available, two 500-millilitre bottles tied together work the same way. If day 2 is missed, do it on the next day you can. If more than a week passes, treat it as a fresh day 1."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Bottle Lift Power Test: slow lifts, fast lifts and a still hold\": one-litre plastic bottle full of water, table or shelf about one metre high, phone, helper, paper, tape measure or ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1478,7 +1479,8 @@
      "think": "If a bus doubles its speed, what happens to the distance it needs to stop?"
     }
    ],
-   "safety": "A steel ball or a supari is a choking risk for children under 5, so keep it away from them. Drop the ball over a table, and keep toes clear."
+   "safety": "A steel ball or a supari is a choking risk for children under 5, so keep it away from them. Drop the ball over a table, and keep toes clear.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Twice the speed: the dough dent test\": 200 grams of atta dough, hard round ball such as a whole supari, ruler with millimetres, spoon, helper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1589,7 +1591,8 @@
      ],
      "think": "Is there anything you did today that tired you out and did no work in the science sense?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Work or no work: six things to push, pull and hold\": chair that slides on the floor, full one-litre plastic bottle, hardback book, table or shelf, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1684,7 +1687,8 @@
      "parent": "Hedged result to expect: the power on the bag alone is small, probably a few watts. Adding the body's weight would give a number nearer a hundred watts for a brisk walk.",
      "think": "Your body does far more work than the bag alone. What else did you lift?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Stairs: the power of a bag lift on one flight (an optional extra)\": flight of stairs with a rail, 2 one-kilogram packets of dal or sugar in a strong bag, ruler or tape measure, phone timer, helper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1770,7 +1774,8 @@
      ],
      "think": "What does the watt number tell you, and what does it not tell you?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Label detective: the watts on things at home (look, never touch)\": paper and a pencil, grown-up, torch or a phone light. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1860,7 +1865,8 @@
      ],
      "think": "If two families have the same fan, why might their bills be different?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One unit on the bill: what you really pay for\": past electricity bill on paper or on a phone, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1986,7 +1992,8 @@
      "parent": "Do not turn this into a rule about spending. The point is to see how watts and hours multiply. A comparison with a real bill is a good check but is the family's private matter.",
      "think": "Which use of electricity in your home is something you would not want to give up, and why?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A day of watts: an appliance log for one home\": notebook and a pencil, grown-up who knows how the home's appliances are used, calculator or paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2115,7 +2122,8 @@
     "A counterweight: a bag of rice on the other end of a rope that balances most of the bottle's weight, as the yetram does.",
     "A spiral ramp wound around a tube, so the long path fits in a small space."
    ],
-   "your_turn": "Design your own way to raise a heavy thing with a small push from things at home. There is more than one good answer. What did you gain, and what did you pay?"
+   "your_turn": "Design your own way to raise a heavy thing with a small push from things at home. There is more than one good answer. What did you gain, and what did you pay?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Lift a bottle onto a table with the smallest push\": full one-litre plastic bottle with a string loop, stout rubber band, flat board or tray about 60, books, ruler and a table, stout plank or stick and a brick or thick book, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "spotted": [

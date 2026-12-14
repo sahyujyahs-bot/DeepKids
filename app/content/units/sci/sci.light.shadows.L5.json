@@ -1175,7 +1175,8 @@
      "parent": "Say what the test cannot tell us. A short test at one time of day cannot show how the Sun's height changes through the year. The lesson shows that with sums. The shadow table in activity a1 also turns any shadow number into an angle.",
      "think": "You found the Sun's height without looking at the Sun. What else could a shadow tell you?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Draw It First, then Two Sticks, One Number: can a drawing predict a shadow, and do two sticks share one number?\": small torch, 10 centimetre pencil, 30 centimetre ruler, lump of atta dough or clay, 2 sheets of plain A4 paper, stack of books, measuring tape or a metre ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1265,7 +1266,8 @@
      "parent": "The numbers should be near 0.27, 0.58, 1.0, 1.73 and 3.73. For a number of 2 the angle is about 27 degrees. Small errors in the low Sun rows are normal.",
      "think": "A shadow number of 2 sits between two rows. What would you say its angle is, about?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Build your own shadow table with a protractor\": protractor, 30 centimetre ruler, sheet of plain paper, sharp pencil and a rubber. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1339,7 +1341,8 @@
      "parent": "The shadows should be about 62, 74, 86, 128 and 157 centimetres. A shadow table with a protractor gives answers within about 10 centimetres of these.",
      "think": "At the same day in December, Srinagar and Thiruvananthapuram stand under the same Sun. Why are their shadows so different?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Five Indian towns: how high is the noon Sun?\": paper, your shadow table from activity a1. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1420,7 +1423,8 @@
      "kid": "Write one reason for and one reason against two time zones.",
      "adult": false
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One clock or two? Sums and a family debate about time zones\": paper, 3 slips of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1592,7 +1596,8 @@
      "parent": "The date also matters. In early November the dial is about 16 minutes ahead of a steady clock, and in mid February about 14 minutes behind, besides the longitude gap. If your town is within about 2 degrees of the 82.5 degree line, the longitude gap is small. That result is worth writing down too.",
      "think": "A watch shows what people agreed. A sundial shows where the Sun is. Which one would you trust to say 'now'?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A paper sundial against your watch: five days of checking\": stiff card or the side of a cereal box, new pencil, protractor and a 30 centimetre ruler, pair of scissors, small compass or a phone compass app, lumps of clay or dough, watch or phone showing the time. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1703,7 +1708,8 @@
     "A shade that slides out in summer and slides in during winter.",
     "A chajja that doubles as a shelf for solar panels."
    ],
-   "your_turn": "Design a shade for a window of your own, using your own latitude and the same sums. What would change if the window faced east, where the Sun is low in the morning? Is any single shade the best for every season?"
+   "your_turn": "Design a shade for a window of your own, using your own latitude and the same sums. What would change if the window faced east, where the Sun is low in the morning? Is any single shade the best for every season?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A chajja for a window: shade in June, sunshine in December\": stiff card, small torch, protractor, tray or a thick book, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

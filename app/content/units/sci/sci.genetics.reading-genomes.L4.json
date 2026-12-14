@@ -1016,7 +1016,8 @@
      "parent": "The model leaves out relatives, who share many numbers and make matches much more likely, and identical twins, who share every number. Real profiles use about 20 places, each with many more possible counts, so the real chance of a stranger matching is far smaller.",
      "think": "If every number is common, what makes the whole list special?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Shrinking Crowd Test: how a crowd of 36 made-up people shrinks to one\": six-sided die, sheet of paper with 36 small boxes numbered 1, pencil and an eraser, second colour of pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1099,7 +1100,8 @@
      "parent": "Real laboratories sort the pieces in a jelly and read them by laser. The idea is the same: shorter pieces travel farther.",
      "think": "Why would two people with the same pair of counts show the same bands?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Stutter strips: sorting DNA pieces by length\": sheet of paper, ruler and a pencil, scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1182,7 +1184,8 @@
      "parent": "Prints, like DNA, show who touched something, not when, why or how.",
      "think": "If a print shows who touched a glass, does it show who broke it?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Fingerprints with a pencil and tape: loops, whorls and arches\": soft pencil and a sheet of white paper, clear sticky tape, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1260,7 +1263,8 @@
      "parent": "Doubling also makes copies of stray DNA, which is why laboratories take great care against contamination.",
      "think": "If a stray cell of someone else gets in, what could doubling do to it?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Doubling thirty times: how PCR makes billions of copies\": phone calculator or paper and pencil, graph paper or plain paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1481,7 +1485,8 @@
      "parent": "In the story of the unit, an expert tracker doubted the prints and a laboratory later read DNA from bite marks. Each way of reading a trace has limits.",
      "think": "A trace shows who passed, but not what they did. How is this like a DNA match?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The tracker's week: finding traces of other beings near home\": notebook and a pencil, phone camera, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1573,7 +1578,8 @@
     "Use stripes of different widths, in a pattern of three stripes.",
     "Use a tag on the bag's strap and another inside the flap, so that two simple codes together make more than either code alone."
    ],
-   "your_turn": "Design your own code for a different job, such as 50 library books or 36 lockers. How many boxes do you need? Who should be able to read the code?"
+   "your_turn": "Design your own code for a different job, such as 50 library books or 36 lockers. How many boxes do you need? Who should be able to read the code?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A tag code for 100 school bags: tell them apart with the fewest stickers\": coloured stickers or coloured pencils, paper strips as tags, pencil and paper, calculator or paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

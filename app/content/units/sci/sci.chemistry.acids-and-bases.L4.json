@@ -901,7 +901,8 @@
      "parent": "A strong answer names the powder that needed the fewest scoops, says that salt did nothing, and says that extra scoops pushed the colour past purple. After they speak, explain: the powders that worked are bases. A base uses up acid until the mixture is neutral. Past that, more base makes the mixture basic. Scoop counts depend on how fine the powder is, so your numbers may differ from someone else's. That is also a result. The same change in words and symbols: a base takes the hydrogen ion from the acid, as in HCO3− + H+ → H2O + CO2.",
      "context": "This is the last step of the Antacid Showdown. You draw your results and explain what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Antacid Showdown: which powder beats the acid with the fewest scoops?\": 5 clear glasses or small white cups, about 150 millilitres of vinegar, red cabbage water: 3 big red cabbage leaves blended with 2 cups of hot water, tablespoon and a small scoop that you use, cooking soda, 4, eggshell powder: the shells of 3 eggs. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1043,7 +1044,8 @@
      "parent": "If the colour was last visible in cup 4, that is 4 steps, so 10 x 10 x 10 x 10 = 10,000 times weaker. After they speak, explain: pH works in the same way. Each step is ten times as much. Lemon juice to water is 5 steps, so 100,000 times. The dye is a stand-in for hydrogen ions. Typically a strong food colour can still be seen in cups 3 or 4 and is gone by cup 5 or 6. Your cups may fade sooner or later, depending on the dye. That is also a result. In symbols, pH 7 is 10 × 10 × 10 × 10 × 10 times weaker than pH 2 in hydrogen ions, 10^5 = 100,000.",
      "context": "This is the last step of the Ten-Times Ladder. You count the steps and link them to the pH scale."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Ten-Times Ladder: how far can a colour be made weaker?\": 7 small clear cups or glasses, small bottle of dark food colour, teaspoon, sheet of white paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1153,7 +1155,8 @@
      "parent": "A good answer says that water lets the acid and the base particles move and meet. Without water, they stay apart. In the stomach, the tablet's base meets the acid in the same way.",
      "context": "This is the last step of the Eno Mystery. You think about why water makes the powder fizz."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Eno Mystery: is fruit salt an acid or a base?\": 1 level teaspoon, half a cup of red cabbage water, 2 clear glasses. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1271,7 +1274,8 @@
      "parent": "Stomach acid is more acidic than lemon juice, and blood is just above plain water. They are about five steps apart, which is more than 100,000 times.",
      "context": "This is the last step of the pH Strip Survey. You place the stomach and the blood in your table."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The pH Strip Survey: what are the real numbers?\": booklet or roll of pH paper that reads from 1, 8 clear cups with 2 tablespoons of each liquid: lemon juice, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1367,7 +1371,8 @@
      "parent": "Bacteria on teeth make acid from sugar. A base in toothpaste helps neutralise it. Brushing also removes the bacteria and the leftovers they eat.",
      "context": "This is the last step of the Label Hunt. You link toothpaste to what you have learned."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Label Hunt: find the base\": packaging with ingredient lists: an antacid packet, sheet of paper split into three columns: Acid, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1508,7 +1513,8 @@
      "think": "Why might a tea garden need acidic soil, while a vegetable bed does not?",
      "context": "This is the last step of the Water Diary. You draw your results and explain them."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Water Diary: how does the pH of water change?\": pH paper that reads from 1, 6 clear cups with 3 tablespoons each of: tap water, labels. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1631,7 +1637,8 @@
      "context": "This is the last step of the Shield the Shell challenge. You rank the coats and explain what you found."
     }
    ],
-   "safety": "Vinegar is mild, but keep it away from eyes. For the wax coat, rub a candle stub on the shell. If you melt wax, a grown-up does it, because hot wax and a flame can burn. Do not taste anything, and check for allergies before you rub aloe or okra slime on skin. Wash your hands afterwards."
+   "safety": "Vinegar is mild, but keep it away from eyes. For the wax coat, rub a candle stub on the shell. If you melt wax, a grown-up does it, because hot wax and a flame can burn. Do not taste anything, and check for allergies before you rub aloe or okra slime on skin. Wash your hands afterwards.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Shield the Shell: design a coat that keeps acid out\": pieces of clean eggshell about the size of a one-rupee coin, vinegar and small cups, petroleum jelly, pinch of cooking soda, clock and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

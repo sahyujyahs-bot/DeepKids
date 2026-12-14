@@ -1315,7 +1315,8 @@
      "adult": false,
      "think": "Is the stopping force a force you can see? What would it be like in a real power station?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Push-Back Test: why does a motor with joined wires stop sooner?\": small toy motor with two wires, about 60 centimetres of thread, strip of paper 2 centimetres long, small LED of any colour, paper tape, phone with a stopwatch, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1448,7 +1449,8 @@
      "adult": false,
      "think": "If a motor and a generator are the same machine, where else might you find a generator hiding?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two motors, one turning the other: a motor is also a generator\": two identical small toy motors with wires, two short wires with bare ends, paper tape, two paper flags. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1523,7 +1525,8 @@
      "adult": false,
      "think": "If everyone in a town switches on a lamp at once, who feels the push-back?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Hand-crank torch: feel what the lamp costs\": hand-crank torch with an LED, pencil and the results page. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1614,7 +1617,8 @@
      ],
      "parent": "If you see a fallen wire or sparks, keep everyone well back and call 112. This step must be done with a grown-up."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Rating label detective: what do the numbers on your fan say?\": fan, pencil and paper, phone calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1737,7 +1741,8 @@
      ],
      "think": "Where did all this energy come from, and what turned a shaft to make it?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The meter diary: how much does your home use in a week?\": electricity meter, notebook and a pencil, phone calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1861,7 +1866,8 @@
     "Make a paper windmill or a water wheel from a bottle and tape. Join it to the shaft, and blow on it or pour water on it from a bowl.",
     "With a grown-up, use the wheel of a bicycle held upside down, with the motor's shaft pressed against the tyre."
    ],
-   "your_turn": "Design your own way to spin the motor fast. What did you change? What would a real hand-crank torch do differently?"
+   "your_turn": "Design your own way to spin the motor fast. What did you change? What would a real hand-crank torch do differently?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Light the LED by hand: a faster generator from a toy motor\": small toy motor with two wires, LED, CD or a large plastic lid, rubber band, pencil, cardboard box. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

@@ -1175,7 +1175,8 @@
      "parent": "This drawing is a thought experiment and shows only the idea. It cannot tell us how fast an everyday clock slows, because it uses slides that are a large part of light's speed. Real tests are given in the lesson cards.",
      "think": "Why does a longer path for light mean a slower clock, and not a faster one?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Light Clock on Squared Paper: does sliding sideways change the tick?\": squared paper, ruler, pencil, strip of paper about 15 centimetres long, phone calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1309,7 +1310,8 @@
      "think": "If your minute and the clock's minute are different, which one would you trust to catch a train?"
     }
    ],
-   "safety": "Do not eat the dal, and keep it away from very small children, who may put it in their mouths or noses."
+   "safety": "Do not eat the dal, and keep it away from very small children, who may put it in their mouths or noses.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Guess a minute: does a busy minute feel shorter than an idle one?\": phone with a stopwatch, 2 tablespoons of mixed dal, two small empty bowls, blank wall or a closed door, partner, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1411,7 +1413,8 @@
      "adult": false,
      "think": "Would you rather have a clock that follows your own Sun or a clock you share with everyone you meet?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Three towns, three clocks: why a country shares one time\": paper and a pencil, ruler, copy of the table of three towns. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1515,7 +1518,8 @@
      "adult": false,
      "think": "If the slide is almost as big as the light's path, how long is the path for the tick? What would the clock do?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"More slides on squared paper: 5 across and 12 up\": squared paper, ruler, paper strip about 20 centimetres long, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1610,7 +1614,8 @@
      "adult": false,
      "think": "How could you find out which of the clocks is the most steady?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Clock hunt: what is each clock in your home counting?\": paper and a pencil, partner who can help. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1759,7 +1764,8 @@
      "parent": "Drift = (last difference − first difference) ÷ number of days. For example, a clock that moves from −1 to −4 over 5 days drifts by 3 seconds in 5 days. That is 0.6 seconds each day. The phone itself is set from a network of atomic clocks, so it is a good standard. This test cannot say which clock is 'right', only how they differ.",
      "think": "If your clock drifts 0.6 seconds a day, how long before it is a whole minute out?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Do two clocks stay together? A six-day log\": phone showing the time with seconds, clock with a second hand, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1878,7 +1884,8 @@
     "Float a small cork in the upper cup and use it as a gauge, so that the level is read at one place.",
     "Make the lower cup narrower at the top than at the bottom. Put the time marks where the level really reaches after each half minute."
    ],
-   "your_turn": "Build a water clock of your own. How steady can you make it? Do you think any clock is ever perfectly steady?"
+   "your_turn": "Build a water clock of your own. How steady can you make it? Do you think any clock is ever perfectly steady?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A water clock that keeps steadier time\": two clear plastic cups or two cut plastic bottles with straight sides, needle, ruler with millimetres, phone with a stopwatch, tray or a sink, waterproof marker or tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

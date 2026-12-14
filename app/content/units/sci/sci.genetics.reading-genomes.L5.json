@@ -970,7 +970,8 @@
      "parent": "Expected pattern: B against A should show 2 differences. B against C should show 3. C against A should show 5, if you changed different squares. At most positions the count should be about 4 of 16, sometimes up to 7 or 8, and one place should give 14. If a wrong position gives 10 or more, which happens about once in every hundred strips, make a new strip A. The model cannot show that real genomes have repeats and crores of letters, or that real programs weigh many alignments at once.",
      "think": "If no strip says which one lost a letter and which gained one, who decides?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sliding Strip Test: where do two strips match best, and what is 'different'?\": squared paper, pencil and a ruler, scissors, coin. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1260,7 +1261,8 @@
      "parent": "By calculation, with both letters equally likely, five reads show only one letter about 6 times in every hundred. Fewer than two of one letter turn up about 38 times in every hundred. Five reads are cheap but miss some true differences. Thirty reads are the usual standard.",
      "think": "Is a genome ever 'read' in one go, or is it always a vote?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Vote at One Place: why every place is read many times\": 20 small paper slips, two small bowls or cups, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1359,7 +1361,8 @@
      "parent": "By count, volunteer 1 loses 0, volunteer 2 loses 1, volunteer 3 loses 2, volunteer 4 loses 3 and volunteer 5 loses 4 reads. Against the list of all versions, nobody loses any. The longer list takes more space and takes longer to search, which is the cost.",
      "think": "Can one list ever serve a whole species?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Reference That Misses: whose reads have nowhere to go?\": sheet of paper, pencil, ten small paper slips. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1440,7 +1443,8 @@
      "parent": "Expected: slips 1, 3, 6, 10 and 12 are probably old. Slips 2, 5, 9 and 11 are probably modern. Slips 4, 7 and 8 are cannot tell. A real team would test them further, or leave them out.",
      "think": "Is it better to discard a doubtful read or to keep it with a warning?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Crumbs or Whole Strips: which reads are old?\": twelve small paper slips, pencil, three labels: probably old. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1521,7 +1525,8 @@
      "parent": "Shares are averages and vary. Accept any answer with a reason. A common answer is that each relative who could be affected should be asked, and that this is hard when people are far away or unknown. People who care for Meena without sharing her DNA are family too, and the outer ring is for them.",
      "think": "Who speaks for a relative who died, or one who cannot be asked?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Who Else Is in a Genome? Rings of relatives and consent\": sheet of paper, coloured pencils, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1620,7 +1625,8 @@
      "parent": "With 155,000 pages at 3 minutes each, that is 465,000 minutes, or 7,750 hours. At 8 hours a day that is about 969 days, or nearly 3 years. This is only for reading the letters once.",
      "think": "Why does it matter that nobody can read the whole text at one glance?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How Many Pages Is a Genome? Counting a huge text\": newspaper page, ruler, pencil and a notebook, calculator or paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1725,7 +1731,8 @@
     "Mark the staff's own specks with a coloured flour, so that they can be told apart afterwards.",
     "Work inside a large clear plastic box that the helper cannot reach into."
    ],
-   "your_turn": "Design the way you would protect a very old sample in a room where many people work. How would you check that your design works?"
+   "your_turn": "Design the way you would protect a very old sample in a room where many people work. How would you check that your design works?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Keep the Stranger Out: protect a sample from stray traces\": sheet of dark paper cut into a 10 centimetre square, small bowl with 2 tablespoons of flour, two small plastic bags, chopsticks or clothes pegs as tongs, tray, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

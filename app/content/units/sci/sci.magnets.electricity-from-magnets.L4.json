@@ -1243,7 +1243,8 @@
      "parent": "The motor's magnet is the same strength when the shaft is still. A result of 'no light when still, light when turned fast' means the magnet alone gives nothing, and movement matters. The test cannot show why nature works this way, and scientists have no final answer to that.",
      "think": "The magnet is just as strong when still. So where does the light come from?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Spun Motor Test: when does an LED light?\": small toy motor from an old toy, red LED, two crocodile clip leads, strong thread or thin string about 1 metre long, sticky tape, table with an edge, dim room. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1366,7 +1367,8 @@
      "parent": "The shaft's energy of movement goes into the current when the wires are joined, and from there into a little heat in the wires. The wires apart let no current flow, so less energy leaves the shaft. This is what Lenz's law says.",
      "think": "Where did the shaft's energy go?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Stiff Shaft: is a motor harder to turn when its wires are joined?\": same small toy motor as in the first experiment, thread or thin string about 1 metre long, small paper flag, two short thin wires, phone or kitchen clock with a stopwatch, sticky tape, paper and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1499,7 +1501,8 @@
      "adult": false,
      "think": "If you used a magnet ten times stronger, what do you think the number would do?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Coil and magnet with a meter: slow, fast, and with extra turns\": cardboard tube from a toilet roll or kitchen roll, thin insulated or enamelled copper wire, strong disc or bar magnet that fits easily into the tube, digital multimeter that can be set, fine sandpaper, sticky tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1590,7 +1593,8 @@
      "parent": "This act-out is a picture of Lenz's law. A lit lamp takes more energy from the cyclist, so pedalling is harder. Do not pull hard enough to hurt anyone.",
      "think": "If the lamp took nothing, would the cyclist feel anything?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Act it out: handing the movement from the Sun to the lamp\": small cloth bag or a soft toy, scarf or a long strip of cloth, six slips of paper with the names: Sun. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1684,7 +1688,8 @@
      "parent": "The falling magnet changes the magnetism through every ring of the pipe, so a current is induced in the pipe. By Lenz's law, that current pushes back on the magnet. The magnet's energy of falling ends up as a little heat in the pipe.",
      "think": "Where did the falling magnet's energy go?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The slow fall: a magnet in a metal pipe (optional)\": pipe of copper or thick aluminium, strong round magnet that slides easily down the pipe, steel bolt or a plain steel washer stack of the same size, soft cushion or folded towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1750,7 +1755,8 @@
      "parent": "A bigger push is better for sending current over long distances. A smaller push is safer inside homes. The transformer changes one into the other.",
      "think": "Why would the electricity board put the box on a pole, high up, and not at street level?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The grey box on the pole: a street spotting walk\": paper and pencil, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1873,7 +1879,8 @@
      "parent": "If the rubber band slips, wipe the rim of the CD and the spindle with a dry cloth. Or twist the band once into a figure of eight. If the LED still does not light, check that its legs touch the wires. If it never lights, the motor may be too weak. Use the backup from the first experiment: join two small motors, or use a hand-crank torch.",
      "think": "If the wheel were twice as wide, how would that change how fast the shaft spins?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A hand-turned generator with a big wheel and a small spindle\": toy motor and red LED from the first experiment, old CD or a round lid about 12 centimetres across, pencil, two rubber bands that are wide and not too loose, sticky tape, two crocodile clip leads or thin wire, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "p2",
@@ -1999,7 +2006,8 @@
      "parent": "There are no single right answers here. The aim is to see that electricity has gains and costs.",
      "think": "If you used a little less electricity, who would gain?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Where does our electricity come from? A five-day trace\": recent electricity bill, map of your state or a map on a phone, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2106,7 +2114,8 @@
     "With a grown-up's help, turn a bicycle upside down on its seat and handlebars. Press the shaft against the tyre while the grown-up turns the pedals by hand."
    ],
    "your_turn": "Design your own way to turn the shaft, using things you find at home. Draw it, build it and test it three times. Be ready to tell the family what you would change next time.",
-   "safety": "A grown-up handles the bicycle and the pedals. Keep fingers, hair and clothes away from the spokes, the chain and every turning wheel. Use no cell and no wall socket."
+   "safety": "A grown-up handles the bicycle and the pedals. Keep fingers, hair and clothes away from the spokes, the chain and every turning wheel. Use no cell and no wall socket.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A brighter, steadier light from a motor you spin by hand\": toy motor and the red LED that you used before, thread, cardboard, kitchen whisk or hand egg beater, paper and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "ch2",
@@ -2192,7 +2201,8 @@
     "Agree to use less electricity in the evening. A bell tells everyone to switch off lights they do not need for an hour.",
     "Keep a part of the forest and river untouched, and decide the plan together in a village meeting where every family, and the children, may speak."
    ],
-   "your_turn": "Choose a real place you know, such as your own street or a village a relative lives in. Write what would suit it, and who gains and who may pay."
+   "your_turn": "Choose a real place you know, such as your own street or a village a relative lives in. Write what would suit it, and who gains and who may pay.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Power for a made-up hill village: choose, argue and compare\": paper, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "buy": [

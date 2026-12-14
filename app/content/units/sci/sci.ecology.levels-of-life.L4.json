@@ -1128,7 +1128,8 @@
      "mins": 19,
      "what": "After 24 hours look inside the bag, measure the water levels and talk about what you saw."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Leaking World Test: does a small world on a windowsill keep its water to itself?\": 2 identical clear plastic tumblers, water, 8 or more fresh leafy stems, 1 clear plastic bag, rubber band or string, cooking oil and a spoon, 2 strips of tape and a pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1410,7 +1411,8 @@
      "parent": "Water, air, food and living beings cross all the edges except, nearly, the last one. The edges are drawn by the person asking the question.",
      "think": "If the edges are drawn by us, who decides where a living being ends and the world begins?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Five rings of one living being near you\": big sheet of paper, pencil and coloured pens. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1505,7 +1507,8 @@
      "parent": "Weight is only one way to count. A single bacterium weighs almost nothing, but there are huge numbers of them. The question 'is that a problem, and for whom?' has no single answer.",
      "think": "If you had to draw a grid of how many living beings there are, and not their weight, would it look the same?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A hundred squares of life: who weighs how much?\": squared paper, coloured pens or pencils in four colours, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1588,7 +1591,8 @@
      "parent": "A scientist who draws a line round a mangrove can say the line is 'not wrong, but useful'. The same is true here.",
      "think": "If every edge is drawn by someone asking a question, what question are you asking when you draw yours?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Three edges for one potted plant: where does her world end?\": potted plant or a plant outside, 3 sheets of paper, coloured pens. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1697,7 +1701,8 @@
      "parent": "The visitors are a community. Add the pot, soil, water, air and sun, and it becomes an ecosystem. You may also see that some visitors are not good for the plant. Some eat leaves, and some carry pollen. A community does not have to be a friendly one.",
      "think": "If one of the visitors stopped coming, what do you think would change for the others?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Visitors to one plant: a diary of a community\": notebook and a pencil, potted plant on a balcony or windowsill, magnifier. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1807,7 +1812,8 @@
     "Use a funnel shape so that drops from all sides run to one point.",
     "Make the plastic cooler, for example by putting a damp cloth on top, so that more vapour turns into drops."
    ],
-   "your_turn": "Design your own water catcher using different household things. Predict how many teaspoons it will catch and why. Then test it for 24 hours."
+   "your_turn": "Design your own water catcher using different household things. Predict how many teaspoons it will catch and why. Then test it for 24 hours.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The water catcher: collect what a plant lets out into the air\": 8 or more leafy stems standing in a tumbler of water with a spoon of oil on top, clear plastic bag, small cup, bright windowsill, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

@@ -1044,7 +1044,8 @@
      "think": "A lemon from another tree may clear more drops, or fewer. Would 2 teaspoons of its juice still clear twice as many drops as 1 teaspoon?",
      "context": "This is the last step of Count the Drops. You say what your drop counts show about 1, 2 and 3 teaspoons of lemon juice."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Count the Drops: does twice the lemon juice use up twice the iodine?\": fresh lemons, iodine solution, clear glasses or white cups, maida, teaspoon, drinking water, old newspaper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1219,7 +1220,8 @@
      "think": "Sugar is C₁₂H₂₂O₁₁. Does its formula hold the atoms that water needs?",
      "context": "This is the last step of Water from a Dry Powder. You say why heated baking soda wet the plate and heated salt did not."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Water from a Dry Powder: which white powder can give off water?\": table salt, baking soda, small steel or aluminium pan, flat steel plate or lid that covers the pan fully, dry steel spoon, two slips of paper with NaCl and NaHCO₃ written on them. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1301,7 +1303,8 @@
      "think": "Is one of these names more real than the others?",
      "context": "This is the last step of the Name Collector. You compare the everyday names with the formulas in your table."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Name Collector: how many names does one substance have?\": tumbler of water, sheet of paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1428,7 +1431,8 @@
      "parent": "The block has 4 of each, so the ratio is one to one. In a real grain each sodium atom has six chlorine neighbours. Nothing in the block is a separate pair, which is why salt has no molecules.",
      "context": "This is the last step of Dough Atoms. You build a small block of salt from 8 dough balls and count the two kinds."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Dough Atoms: build H₂O, CO₂ and a grain of salt\": chapati dough, turmeric powder, coffee powder, plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1524,7 +1528,8 @@
      "parent": "Sodium usually wins. Sodium chloride is NaCl, potassium chloride is KCl and sodium fluoride is NaF.",
      "context": "This is the last step of Clues Inside a Name. You count the elements you found and write two names as formulas."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Clues Inside a Name: read a toothpaste tube and an ORS packet\": toothpaste tube or its box, ORS packet, symbol key from the game Read It Out, sheet of paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1613,7 +1618,8 @@
      "parent": "No element symbol contains J or Q, so Jaya and Qasim cannot be written. With this key there is also no way to write a D.",
      "context": "This is the last step of CHeNNaI. You find which letters no element symbol can supply."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"CHeNNaI: write names with element symbols\": symbol key from the game Read It Out, sheet of paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1711,7 +1717,8 @@
      "think": "Would a visitor who speaks only Japanese be able to follow your trail?",
      "context": "This is the last step of the Formula Trail. You look at which formula cards your reader found hard."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Formula Trail: hide eight formulas around your home\": small cards or slips of thick paper, pencil or sketch pen, 20 formula cards from the game Read It Out. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1814,7 +1821,8 @@
      "parent": "Praise an honest list of faults as much as a clever code. Letters won because anyone can write, print and say them. Pictures can show the arrangement of atoms, and chemists use drawings for that.",
      "context": "This is the last step of A Better Code. You compare your own code with the letters and numbers that chemists use."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Better Code? Invent your own way to write substances\": sheets of paper and a pencil, sketch pens or crayons, clock or a phone that shows seconds, second person. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

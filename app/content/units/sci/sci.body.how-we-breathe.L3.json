@@ -1162,7 +1162,8 @@
      ],
      "think": "If the air outside pushes air into your lungs, what is the work of your muscles?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Bottle Chest: what really fills the balloon?\": clear plastic bottle of 1 litre, small balloon, big balloon or a piece of a rubber glove, two rubber bands, sticky tape, scissors, pencil and a ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1277,7 +1278,8 @@
      "think": "What is your body sensing when it makes you breathe faster?"
     }
    ],
-   "safety": "Stop if your child feels dizzy or unwell. If your child has asthma or a heart condition, use a gentle march on the spot instead of jogging, and keep the inhaler close."
+   "safety": "Stop if your child feels dizzy or unwell. If your child has asthma or a heart condition, use a gentle march on the spot instead of jogging, and keep the inhaler close.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Count My Breaths: resting, running and getting back\": clock or a phone timer with seconds, paper and pencil, chair and a clear patch of floor. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1405,7 +1407,8 @@
      ],
      "think": "Why does the body keep some of its lung room in reserve?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Breath Bottle: how much air is in one breath?\": 2 litre plastic bottle with a cap, bucket or a large steel pot, clean bendy straw, measuring cup or a small cup of a known size, marker pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1688,7 +1691,8 @@
      "adult": false,
      "think": "Why would the body keep swapping which nostril does more of the work?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two nostrils: the cold plate test\": steel plate or a small mirror, paper and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1769,7 +1773,8 @@
      "adult": false,
      "think": "Why is the air path shaped like a tree, and not like one wide tube?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Follow one breath: the air path laid out in wool and paper\": big sheet of paper, wool or string, small paper slips, pencil and crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1856,7 +1861,8 @@
      "adult": false,
      "think": "Which muscles are you using right now without having to think about them?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Feel the diaphragm and the ribs, and measure a chest\": light book, piece of string 1 metre long, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1925,7 +1931,8 @@
      ],
      "think": "Why does a dry skin stop an earthworm from breathing?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How do they take in air? Sort ten living beings\": ten small paper slips, five sheets or bowls, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1986,7 +1993,8 @@
      ],
      "think": "If extra oxygen did not stop yawns in the test of 1987, what else could a yawn be for?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Yawn notes: five people, two questions\": paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2099,7 +2107,8 @@
      ],
      "think": "If a card catches dust, what catches it in your nose? What does your nose do about the specks?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Dust catchers: four cards for three days\": four white cards or pieces of stiff paper, petroleum jelly, ruler and a marker pen, sticky tape, magnifier, closed box or a plastic tub with a lid. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "p2",
@@ -2192,7 +2201,8 @@
      ],
      "think": "What would you expect on a day when you were ill or running a fever?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Breaths through the day: a three-day log\": clock or a phone timer, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2291,7 +2301,8 @@
     "Cut the cloth in a curved shape so that no air can leak round the edge.",
     "Make the filter in a cone, so that it has more surface to catch specks."
    ],
-   "your_turn": "Design your own filter from cloth and paper. Test it three times, and explain why it works."
+   "your_turn": "Design your own filter from cloth and paper. Test it three times, and explain why it works.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A cloth filter that stops the most fine dust\": clear plastic cup, teaspoon of fine flour, pieces of thin cotton, two rubber bands, sheet of black paper or a dark tray, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "ch2",
@@ -2376,7 +2387,8 @@
     "Make a rhythm of taps that goes 'in, in, in, in, out, out, out, out, out, out'.",
     "Use a toy boat that rises and falls on a hand-drawn wave."
    ],
-   "your_turn": "Design your own pacing tool and test it with a grown-up, counting the breaths for one minute."
+   "your_turn": "Design your own pacing tool and test it with a grown-up, counting the breaths for one minute.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A breathing guide you can see: slow breaths with a pacing tool\": paper and a pencil, string, ruler, clock or timer, friend or family member. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "buy": [

@@ -1217,7 +1217,8 @@
      "adult": false,
      "parent": "Keep the pin out of reach of small children."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Cloth and Torch Test: what does a point of light look like through a cloth?\": small battery torch or a phone torch, piece of kitchen foil about 10 centimetres square, sewing pin or a thick needle, tape, thin cotton handkerchief, fine dupatta, piece of umbrella cloth or net curtain. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1311,7 +1312,8 @@
      "parent": "Calm lines may be faint. Tilt your head and look at the reflections of a window or a lamp in the water to see them better. If no calm lines show, try a deeper layer or marbles closer together. Marbles are a choking risk for children under 5, so count them before and after, or use two smooth pebbles. Say what this model cannot tell us. Ripples are water waves, and the model only shows how waves add. It does not show what light is.",
      "think": "If light is a wave, what would calm lines be, for light?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two sets of ripples in a tray: where do they add and where do they cancel?\": large steel plate or tray with raised edges, water, 2 marbles or 2 clean pebbles, torch, towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1418,7 +1420,8 @@
      "parent": "A voice has waves between about 20 centimetres and 3 metres long, much longer than the door's gap. Light has waves about half a thousandth of a millimetre long, far smaller than the gap, so it bends by a tiny amount. Say that the test shows why waves of different lengths bend by different amounts. It does not show that light is a wave. Other tests do.",
      "think": "If light's waves were as long as sound's, what would shadows look like?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Round the corner: why a voice bends round a wall and a torch beam does not\": doorway with a door that can stand half open, ball or a rolled-up sock, torch, helper, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1502,7 +1505,8 @@
      "parent": "Do not give an answer. Light behaves as a wave in some tests and as packets in others. Physics predicts what light does, and it has no agreed answer to what light is while nobody is measuring.",
      "think": "If one picture explains some tests and another explains others, what could a better picture look like?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"What does each result point to? Sort the evidence cards\": 8 slips of paper or small cards, pencil, table or floor. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1638,7 +1642,8 @@
      "parent": "Dim photos are grainy partly because few photons reach each tiny square, so the dots in the picture are uneven. The phone's own electronics also add some grain, and the camera brightens dim pictures, which makes grain more visible. So the test cannot show photon counts on its own. It shows that less light gives more grain, as the idea of photons predicts.",
      "think": "A dim picture is made of fewer photons in each small square of the sensor. What would a picture look like with only a handful?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Photon grain: photos in less and less light\": phone with a camera, small battery torch or a second phone with its torch on, plain object with fine detail, stack of books, metre ruler or tape, notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1756,7 +1761,8 @@
     "Photograph the band with a phone camera and measure it on the screen.",
     "Use the CD to compare two different lamps and see if their colours differ."
    ],
-   "your_turn": "Find your own way to split a torch's light into colours, with something that has fine lines, such as a feather or a fine cloth. What did you change that made the colours clearer? Does the cloth pattern from the Cloth and Torch Test have anything in common with the CD's rainbow?"
+   "your_turn": "Find your own way to split a torch's light into colours, with something that has fine lines, such as a feather or a fine cloth. What did you change that made the colours clearer? Does the cloth pattern from the Cloth and Torch Test have anything in common with the CD's rainbow?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Make a rainbow with a CD and a torch: the best spreader\": old CD or DVD, small battery torch or a phone torch, piece of dark card about 10 centimetres square, ruler, tape, white wall in a room that you can make dark, blank CD or DVD. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

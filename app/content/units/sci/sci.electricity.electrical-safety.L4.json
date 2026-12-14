@@ -1071,7 +1071,8 @@
     }
    ],
    "record": "Fill in the table for all three tries, three times each. Then write one sentence each for what you think, what you saw and why. Draw the loop that the current takes on the plate: cells, strip B, LED, figure, plate, strip A and back to the cells.",
-   "think": "In a real home, what plays the part of the steel plate?"
+   "think": "In a real home, what plays the part of the steel plate?",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Way Out Test: when does a foil figure get a shock?\": 2 pencil, kitchen foil, white or blue LED with two legs, steel plate or thali, dry plastic lid or jar cap about 6, tape: clear or masking, salt. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1325,7 +1326,8 @@
      ],
      "think": "If every shock is a circle, what is the best way to make sure no circle closes through you?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Draw the loop: four dangers, each a circle\": few sheets of plain paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1429,7 +1431,8 @@
      "adult": false
     }
    ],
-   "think": "The Watcher was not counting how many balls went round, only whether the numbers matched. Why might that matter to a person?"
+   "think": "The Watcher was not counting how many balls went round, only whether the numbers matched. Why might that matter to a person?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Pass the ball: a ring you can walk round\": soft ball, four or more people, paper slips and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1509,7 +1512,8 @@
      "think": "Does a bigger fuse make a wire safer?"
     }
    ],
-   "think": "Does a bigger fuse make the wire safer?"
+   "think": "Does a bigger fuse make the wire safer?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Add the amperes: which socket can run what?\": paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1595,7 +1599,8 @@
      "adult": false
     }
    ],
-   "think": "A shout is not a cure. Why is it still the first step?"
+   "think": "A shout is not a cure. Why is it still the first step?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Shout, switch, 112: practise the three steps\": soft toy, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1707,7 +1712,8 @@
      "parent": "Check each reason against an idea from the lesson: path, push, resistance, current or guard. A rule with no reason is only a habit.",
      "think": "If someone new came to stay, which rule on your list would you tell them first?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A safety map of my home, my street and my storm plan\": large sheet of paper or two pages stuck together, notebook, grown-up who walks with you. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1811,7 +1817,8 @@
     "Fit a pull-cord or a long handle so that the main switch can be opened from a dry upper step.",
     "Paint the flood line on a wall and keep a card there that says what to do, so a visitor sees it as well."
    ],
-   "your_turn": "Draw your own house for a flooded lane. What was the first thing you changed, and which loop did it open?"
+   "your_turn": "Draw your own house for a flooded lane. What was the first thing you changed, and which loop did it open?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A dry home in a flooded lane: a safe plan for the monsoon\": cardboard box or shoebox, paper, small pieces of card, torch or a solar lantern. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

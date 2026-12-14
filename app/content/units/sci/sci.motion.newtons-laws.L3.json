@@ -891,7 +891,8 @@
      "kid": "Say or write three things: what you think, what you saw, and why you think it happened.",
      "parent": "This is called claim, evidence and reasoning. Any honest answer with all three parts is good. A good answer sounds like this. What I think: when you let go of something while you walk, it keeps moving forward as it falls. What I saw: standing still, the socks landed on the plate. Walking slowly, they landed about 35 cm past. Walking fast, about 70 cm past. Why: the socks were moving forward with me, and nothing pushed them back after I let go, so they kept going forward until they hit the floor."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Walking Drop: where will it land?\": pair of socks rolled into a tight ball, steel plate or a paper circle about 20 cm across, 3 coins or small paper squares, measuring tape, clear stretch of floor about 4 metres long, helper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -997,7 +998,8 @@
      "adult": true,
      "parent": "Use the raw egg for cooking afterwards, so it isn't wasted. Wash hands with soap after touching raw eggs."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Egg That Keeps Turning\": 4 eggs of about the same size: 2 hard-boiled and cooled, large flat steel plate or a tray, pencil, bowl. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1134,7 +1136,8 @@
      "kid": "Say or write three things: what you think, what you saw, and why you think it happened.",
      "parent": "This is called claim, evidence and reasoning. Any honest answer with all three parts is good. A good answer sounds like this. What I think: friction is what slows a rolling marble down, and with no friction it would never stop. What I saw: from the same ramp, the marble rolled about 20 cm on the towel, 60 cm on the mat and 250 cm on the tiles. Why: the rougher the surface, the more friction, and the faster it stopped. Less friction means a longer roll, so with none it would keep going."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How Far Will It Roll? Towel, doormat and bare floor\": glass marble, 30 cm ruler with a groove down the middle, book about 3 cm thick, bath towel spread flat, bare, measuring tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1215,7 +1218,8 @@
       "why": "The coin was still, and it stayed still, because the card rubbed on it for only a tiny moment. That was too short to get it moving. With the card gone, gravity pulled the coin straight down. With a slow pull, the card rubs on the coin for longer, so the coin moves with it. Things at rest stay at rest until a force has time to move them. This is inertia."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Coin That Stays Behind\": steel or plastic tumbler, square of stiff card about 8 cm across, five-rupee or ten-rupee coin, second coin of the same kind. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1294,7 +1298,8 @@
       "why": "The moving water keeps moving because nothing has stopped it yet. Friction with the bowl slowly takes its motion away. The bowl is not turning, and the tea leaves are only carried along. They just help you see the water move."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Water That Keeps Turning\": round steel bowl, spoon, pinch of tea leaves or jeera seeds, small leaf. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1363,7 +1368,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Carrom Tower\": carrom board with its coins and striker, little carrom powder. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1438,7 +1444,8 @@
       "why": "Your body was moving forward with the bus. When the bus slows, your body keeps moving forward until your feet, the floor and your hand on the bar slow you down. That is why people hold the bar. Picking 'backward' mixes it up with what happens when the bus starts suddenly."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Tumbler on a Tray: start, stop and turn\": steel tumbler about half full of water, tray or a big steel plate, kitchen towel spread on the floor or table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1510,7 +1517,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Toss It on a Moving Train, Metro or Lift\": small soft ball, train. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1605,7 +1613,8 @@
       "why": "Without the band, the passenger keeps moving at the old speed after the car stops. The band gives the force that stops the passenger along with the car, more gently. A real seatbelt does the same job, which is why Indian road rules ask everyone in a car to wear one, front and back."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Dough Passenger\": toy car or a small toy truck, lump of atta dough the size of a lemon, rubber band, tray or a board, heavy book. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a7",
@@ -1681,7 +1690,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Swing It and Let Go\": soft sock with a knot tied in it, string about 60 cm long, strip of newspaper or chalk marks on the floor. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1773,7 +1783,8 @@
      "kid": "Tap the puck with no balloon, the same way. Measure. Which went further, with air or without? Why?",
      "parent": "Without air, the puck rubs on the floor and stops within a few centimetres. With air, it rides on a thin layer of air, so friction is almost gone. This is how an air hockey table works."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Build a Balloon Hover Puck\": old CD or DVD, push-pull cap from a water bottle or a squash bottle, round balloon, strong glue such as Fevikwik, smooth table or a tiled floor, measuring tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1849,7 +1860,8 @@
      "kid": "Test it 3 times. Did the passenger stay safe? Change one thing and try again.",
      "parent": "A seatbelt keeps the passenger on. A soft bumper or crumple zone makes the car stop over a longer distance, so the passenger is stopped more gently. Real cars use both."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Save the Dough Passenger\": toy car, atta dough, rubber bands, cotton wool, cardboard and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1912,7 +1924,8 @@
      "say": "How much further did your glider go than the plain plate? Why?",
      "kid": "Measure 3 tries. How much further than the plain plate? Why?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Longest Glide\": steel plate, round pencils, cardboard, coin as the load. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

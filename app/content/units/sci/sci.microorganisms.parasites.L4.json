@@ -1249,7 +1249,8 @@
      "think": "A cloth holds back things bigger than its gaps. What else in our home works like a gate with gaps?",
      "context": "In this step you clean up and think about filters."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sari Filter Test: how many layers of cloth does it take to catch a pretend copepod?\": about 70 mustard seeds and about 70 khus khus, steel tea strainer, square of thin, square of tightly woven old cotton about 25 centimetres wide, 2 clear glasses, steel plate, 2 rubber bands. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1469,7 +1470,8 @@
      "think": "A wriggler needs about a week to become a mosquito. What would happen in a pot left out for two weeks?",
      "context": "In this step you empty and scrub the pots."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Four Pots on the Balcony: where do mosquitoes lay their eggs?\": 4 pots or tubs of the same size, tap water, tight lid or a plate that covers one pot completely, piece of fine net or thin cotton cloth, cooking oil, tape and a pen, white plate or tray. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1559,7 +1561,8 @@
      "context": "In this step you work out the number of days and compare the sizes.",
      "parent": "Real worms are about 60 to 100 centimetres long, and often take weeks to come out. Answers: 80 centimetres takes 40 days at 2 centimetres a day. At 2 or 3 centimetres a day, 60 centimetres takes 30 or 20 days, and 100 centimetres takes 50 or about 34 days. With two to four children, each child winds a worm of a different length and the group compares days. With one child, the parent picks the second length."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Wind a Worm: how long does a Guinea worm take to come out?\": 80 centimetres of thick thread, thin pencil or a flat ice-cream stick, ruler and a pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1681,7 +1684,8 @@
      "think": "Doctors use patterns as clues, but a blood test tells which parasite it is. Why is a test better than a pattern?",
      "context": "In this step you find the chart with waves and ask why the waves happen."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Fever Chart Detective: which chart looks like malaria?\": sheet of squared paper or plain paper, three made-up charts of numbers in the steps below. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1818,7 +1822,8 @@
      "think": "If you could remove just one gate for a parasite, which one would you pick, and who would it help?",
      "context": "In this step you compare the two runs."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Odds Gates: how many eggs does it take to make one adult?\": 40 beans, die from any board game. No die? Write 1, sheet of paper and a pencil, 4 small plates or cards. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1906,7 +1911,8 @@
      ],
      "context": "In this step you explain your wheel to someone."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Make a Life-Cycle Wheel\": 2 paper plates, scissors, pin or a split pin, coloured pencils and a ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1995,7 +2001,8 @@
      ],
      "context": "In this step you talk about the safety of your own water."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Look at Our Own Water Filter\": water filter, grown-up, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2071,7 +2078,8 @@
      "wait": "Day 2: draw the final comic and read it aloud.",
      "context": "This is the second day of the project. You finish the comic and read it aloud."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Comic of a Journey: tell a parasite's story in twelve panels\": 3 sheets of plain A4 paper, pencils, younger child. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2179,7 +2187,8 @@
      "say": "What would you change to get fewer seeds through or a faster flow? What did you give up to catch more seeds?",
      "kid": "What would you change? What did you give up?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Village Pot Filter\": old cotton cloth, thin loose cloth or net, steel tea strainer, string or rubber bands, bowl or pot, 10 mustard seeds and 10 khus khus seeds, steel plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2267,7 +2276,8 @@
      "kid": "Which design worked? Which link does it cut?"
     }
    ],
-   "safety": "Turmeric stains clothes, fingers and trays yellow, so use an old tray and wash your hands. Wipe up spilt water so nobody slips. Use a plastic or steel tray, not a good dish. Nothing in this model is drunk."
+   "safety": "Turmeric stains clothes, fingers and trays yellow, so use an old tray and wash your hands. Wipe up spilt water so nobody slips. Use a plastic or steel tray, not a good dish. Nothing in this model is drunk.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Foot-Soaking Station\": large tray or a baking dish, damp sand or garden soil, small katori sunk in the sand as the well, small bowl as the station, cup of water with half a teaspoon of turmeric stirred in, clay or foil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

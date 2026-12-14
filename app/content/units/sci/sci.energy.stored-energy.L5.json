@@ -1206,7 +1206,8 @@
      "adult": false,
      "think": "If you could take out the rubbing completely, how high would the bob climb?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Nail Pendulum: does the road change how high a bob climbs?\": 3 steel nuts or a small stack of steel washers, strong thread, 2 pencils, masking tape, ruler in centimetres, doorframe or the edge of a shelf, book. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1336,7 +1337,8 @@
      "adult": false,
      "think": "Does a heavier marble roll farther from the same height?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Same Height, Different Roads: does a ball roll as far after a long ramp as after a steep one?\": marble or small steel ball, 2 books and a long stiff strip of cardboard or a plank about 1 metre long, measuring tape or ruler, masking tape, smooth tiled floor. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1419,7 +1421,8 @@
      ],
      "think": "If you took the same bag and shelf to the Moon, would the bag store the same?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Count the Lifts: how much energy is stored in the things you carry?\": kitchen scale, bag of rice or dal of 1 or 2 kilograms, measuring tape, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1501,7 +1504,8 @@
      "parent": "A dip on a hillside is a place where a thing is stable against small pushes, although it is not at the lowest place. A big enough push moves it over the hump into the valley, giving out its stored energy.",
      "think": "Where else in your home does something stay put, though it could go lower?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Marble Landscape: valley, hilltop and flat\": marble or small ball, steel bowl, flat plate, small cup lid. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1560,7 +1564,8 @@
      "adult": false,
      "think": "Does waiting mean a store is lost?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Trigger Hunt: find stores that wait\": paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1689,7 +1694,8 @@
      ],
      "think": "Why do tall buildings use counterweights in their lifts?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Counterweight Lift: how small a pull can lift a big load?\": cotton reel or a thick bottle cap on a pencil, 2 bags of 1 kilogram of rice or dal, strong string, rubber band, kitchen scale, sturdy chair or table, tape and a ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1805,7 +1811,8 @@
     "Use a stiff strip like a ruler as a spring beam, bend it back and let it snap.",
     "Stack bands in a row, with a trigger of tape that you pull away to let them go."
    ],
-   "your_turn": "Choose a different thing to launch, such as a small cork or a dry bean. Design a launcher for it. What did you change, and which change stored the most energy?"
+   "your_turn": "Choose a different thing to launch, such as a small cork or a dry bean. Design a launcher for it. What did you change, and which change stored the most energy?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Fling the Furthest: a rubber-band launcher for a paper ball\": rubber bands, stiff cardboard strip or a ruler, 2 pencils, masking tape, paper, measuring tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

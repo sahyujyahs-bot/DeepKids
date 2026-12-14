@@ -984,7 +984,8 @@
      "adult": false,
      "parent": "Do not keep the liquids or use them for anything. If the washing powder touched anyone's skin, wash it off with water."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Three Powders, One Water: which kitchen powders heat water and which cool it?\": 5 steel tumblers of the same size, jug of tap water that has stood in the room, 2 heaped tablespoons each of washing powder, tablespoon, paper tag and pencil, digital thermometer, towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1127,7 +1128,8 @@
      "parent": "Expect the salty damp nail to rust most and the damp nail less. The dry and oiled nails should rust least or not at all. This test cannot show the heat of rusting, which is far too small and slow to feel. The nail's reaction is 4 Fe + 3 O2 → 2 Fe2O3 + heat: iron and oxygen make iron oxide. A hand-warmer hurries it with iron powder, salt and air. Throw the nails away in the bin.",
      "think": "Rusting gives out heat, though you cannot feel a nail get hot. Why can you not feel it?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The rusting test: what does iron need to rust?\": 4 plain iron nails of the same size from a hardware shop, 4 small dishes or lids, water, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1207,7 +1209,8 @@
      "parent": "Both are at the temperature of the room. Both are at room temperature, and a thermometer would show one number for both. Steel feels colder because it takes heat from the finger fast.",
      "think": "If your skin can be fooled, how would you check?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two hands, three bowls: why a thermometer is needed\": 3 bowls of water: cool from the fridge, steel tumbler and a cotton towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1275,7 +1278,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ink in cool water and warm water: how fast do particles jiggle?\": 2 clear plastic cups, ink or food colour, phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1361,7 +1365,8 @@
      "adult": false,
      "parent": "Do not taste the slush, because the salty bath may have splashed in. Pour the salty water down the sink."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The kulfi trick: does salt make ice colder?\": crushed ice or ice cubes, 3 tablespoons of table salt, large steel bowl and a small steel cup or tumbler, spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1457,7 +1462,8 @@
      "parent": "Traditional systems such as Ayurveda use 'heating' and 'cooling' for how a food acts on the body. That is a different idea from temperature. Present both views fairly, and leave the question open.",
      "think": "Can two different ideas share one word, and does that make either of them wrong?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Heating foods and cooling foods: what do families say, and what does a thermometer say?\": notebook and a pencil, four foods at room temperature, digital thermometer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1547,7 +1553,8 @@
     "Bury the cube in a bowl of dry rice or puffed rice.",
     "Put a cup inside a larger dabba, and fill the space with crumpled paper."
    ],
-   "your_turn": "Invent your own way to slow the melt. Check it every 15 minutes against the plain cup, and say how heat moves in your design."
+   "your_turn": "Invent your own way to slow the melt. Check it every 15 minutes against the plain cup, and say how heat moves in your design.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Slow the melt: keep an ice cube from melting for as long as you can\": tray of ice cubes. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

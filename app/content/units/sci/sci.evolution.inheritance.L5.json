@@ -1019,7 +1019,8 @@
      "think": "Count the red boxes in each child. Red came from the mother's mother. Did every child get the same amount from that grandmother?",
      "context": "This is the last step of the Sibling Share Test. You say what your counts show about how much two children of the same parents share."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sibling Share Test: how much do two children of the same parents share?\": plain or squared paper, colour pencils or crayons: red, coin, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1244,7 +1245,8 @@
      "think": "If you had grown all the cloves only in the fridge, what would you have concluded about the two bulbs?",
      "context": "This is the last step of the Two Bulbs, Two Homes Test. You say what the four bowls show about DNA and surroundings."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Two Bulbs, Two Homes Test: which matters more, the bulb or the place?\": garlic bulbs of two different kinds, small steel bowls or katoris, cotton wool, cardboard box or a large vessel, space in the fridge, paper labels. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1382,7 +1384,8 @@
      "think": "Why does a change from GAG to GAA make no difference to the protein?",
      "context": "This is the last step of One Changed Letter. You change one letter of the haemoglobin gene and find out what it does to the protein."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One Changed Letter: read a real gene, three letters at a time\": paper and a pencil, two colour pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1454,7 +1457,8 @@
      "parent": "The answer is about 3 million letters. It is a large number and a tiny share at the same time. Most of the differences are found among people of the same region, not between regions. Two neighbours can differ as much as two people from different continents.",
      "context": "This is the last step of One Letter in a Thousand. You work out how many DNA letters differ between two people."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One Letter in a Thousand: how different are two people?\": old newspaper or a printed page, pencil and a red pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1566,7 +1570,8 @@
      "parent": "If identical twins are treated more alike, some of their likeness comes from surroundings and gets counted as genes. Scientists argue about how much this matters. It is one reason to check twin results against adopted children.",
      "context": "This is the last step of The Twin Clue. You ask what could make a twin comparison unfair."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Twin Clue: how can anyone tell genes from surroundings?\": paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1638,7 +1643,8 @@
      "parent": "This is why scientists compare groups. They can ask how much of the differences between plants goes with differences in their genes. They cannot ask how much of one plant is 'due to' genes. The comparison with a rectangle was made by the Canadian psychologist Donald Hebb.",
      "context": "This is the last step of Length or Width. You use the rectangle to think about genes and surroundings."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Length or Width? The rectangle argument\": squared paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1719,7 +1725,8 @@
      "parent": "Four XX in a row has a chance of 1 in 16, and so has four XY. So about 1 family of four in 8 has children all of one sex, by chance alone.",
      "context": "This is the last step of X or Y. You look at families of four coin babies and ask which parent's cell made the difference."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"X or Y: twenty coin babies\": coin, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1816,7 +1823,8 @@
      "parent": "A strong explanation says how it could be tested. 'My height is both. My cousins are tall, and my grandmother says she was often hungry as a child and is shorter than her daughters.'",
      "context": "This is day 3 of Me in Two Columns. You make a poster and explain one of your features with evidence."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Me in Two Columns: a nature and nurture portrait\": notebook and a pencil, chart paper and colour pencils, older person. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1914,7 +1922,8 @@
      "parent": "Scientists now store photographs and books in DNA made in the laboratory, using codes of this kind. In 2012 a team led by George Church wrote a whole book in DNA.",
      "context": "This is the last step of Four Letters, Twenty-Six Sounds. You improve your code so that it copes with mistakes."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Four Letters, Twenty-Six Sounds: design a DNA code for your name\": paper and a pencil, friend or family member. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

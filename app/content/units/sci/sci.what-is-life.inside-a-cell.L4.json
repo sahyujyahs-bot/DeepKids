@@ -800,7 +800,8 @@
      "think": "Suppose you freeze a cube for an hour and then let it thaw in cold water. Do you think it will spill red? Why?",
      "context": "This is the last step of the Beetroot Test. You say what you found and why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Beetroot Test: what keeps the red inside the cells?\": 1 fresh raw beetroot, 4 clear glasses or small clear jars, sharp knife and a chopping board, kettle, 1 teaspoon of liquid dish soap, teaspoon, sheet of white paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -977,7 +978,8 @@
      },
      "context": "This is the last step of Banana DNA. You lift the DNA out and say what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Banana DNA: can you pull the recipe book out of a cell?\": half a ripe banana, half a cup of warm tap water, quarter teaspoon of salt, 1 teaspoon of clear liquid dish soap, fork and a bowl, coffee filter or a clean thin cotton cloth, 2 tall clear glasses or small narrow jars. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1137,7 +1139,8 @@
      },
      "context": "This is the last step of Warm Sprouts. You say what you found and why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Warm Sprouts: do living seeds make heat?\": 2 cups of whole green moong, 2 identical vacuum, 2 thermometers, 2 towels and a cardboard box, pan and a stove, sieve. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1248,7 +1251,8 @@
      },
      "context": "This step shows what a single changed letter can do."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Copy Walk: from recipe book to bead necklace\": strip of paper and 3 pens, sticky note or a small slip of paper, 4 kinds of dry grain or pulse in small bowls: chana, steel plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1325,7 +1329,8 @@
      "think": "If you trained for a race, would your muscle cells grow more mitochondria? Why?",
      "context": "This step asks why the numbers differ."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Power Cards: which cells need the most mitochondria?\": 5 small slips of paper and a pencil, table or the floor. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1396,7 +1401,8 @@
      "parent": "Scientists use mitochondrial DNA to trace lines of mothers. All living humans share one ancestor on the mother's side, often called mitochondrial Eve, who lived roughly 150,000 to 200,000 years ago in Africa. She was not the only woman alive then. The other women's lines did not reach the present through an unbroken chain of daughters.",
      "context": "This step ties the map to the story of the first cells."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Mother-Line Map: whose mitochondria do you carry?\": large sheet of paper and pencils or crayons, older relative. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1516,7 +1522,8 @@
      "parent": "The last question has a clear answer: no, there is no boss in the city. The nucleus keeps the recipes, but signals from the whole cell decide which recipes are used. Good answers to the first question: the real cell moves and jostles all the time, the rooms are crowded, there are millions of ribosomes, the cell has no single boss, the model is flat, and it is huge compared with the real thing. A real cell is usually only 10 to 30 micrometres wide.",
      "context": "This is the last step of Cell City. You say where the model fails."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Cell City on a Tray: build the rooms and walk a protein through\": large steel thali or tray, atta dough, dry lentils or sesame seeds, toothpicks and small paper flags, small bowl, string or a thick rope of dough, paper and pens. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1617,7 +1624,8 @@
      "think": "If the same twenty dots were used in every cell, would cells be different from each other?",
      "context": "This is the last step of A Cell for the Job. You design a cell and test it on someone."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Cell for the Job: share out twenty rooms\": 20 small round stickers or dots drawn with a pen, paper and pens, unit's cards or notes. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

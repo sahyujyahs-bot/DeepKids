@@ -1234,7 +1234,8 @@
      "adult": false,
      "think": "Which would you trust more, a face or an answer, when you do not know the person well?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sour Cup test: can you read a taste from a still face?\": two identical steel tumblers, clean drinking water, one lemon, coin, large book, tally sheet and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1343,7 +1344,8 @@
      "think": "What did the plant sense, what did the plant do, and what do we still not know?",
      "parent": "A plant whose newest leaves turn towards the light shows sensing and responding. Whether anything is experienced along with that is not known to anyone. If you have a touch-me-not (lajwanti), touch a leaflet gently. It folds in a second or two and reopens in a few minutes."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Leaning Plant: what does a plant sense?\": potted plant on a sunny window sill, paper and a pencil, marker pen or tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1421,7 +1423,8 @@
      "adult": false,
      "think": "If a being only jerks away, what can we say? If she guards the place for hours, what more can we say?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Reflex or choice? A tap on the knee and a spoken 'now'\": chair high enough, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1501,7 +1504,8 @@
      "adult": false,
      "think": "If every note in the second column were true, how would you check?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Signs, additions and what I do not know: watch one being for a minute\": paper folded into three columns, pencil, any living being you can watch: a crow at the window. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1585,7 +1589,8 @@
      "adult": false,
      "think": "What is the difference between giving the right answer and understanding the question?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The rule room: answer questions in a language you cannot read\": 6 cards of paper: a circle, large book, rule book written on one sheet, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1697,7 +1702,8 @@
      ],
      "think": "Is it possible to know another being better after five days? How would you check?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The signs diary: five days with one living being\": one living being, notebook or sheets of paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1797,7 +1803,8 @@
     "A set of cards with feelings drawn on them, such as thirsty, tired, hurt and happy, laid out in a fan.",
     "A map of the room with marked squares. The sender looks at a place, such as the window, to say where she wants to go."
    ],
-   "your_turn": "Design your own eye-only system for ten messages. Say how a helper learns it in 5 minutes."
+   "your_turn": "Design your own eye-only system for ten messages. Say how a helper learns it in 5 minutes.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A way to say it with only your eyes\": paper, large book as a screen so the sender's hands are out of view, chair, tally sheet. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

@@ -1059,7 +1059,8 @@
      "parent": "This test counts atoms and weights. It cannot tell us what each route costs, how much energy it takes, or which by-product does more harm. A count of waste is a start. What the waste is matters too. Route B gives out oxygen, which is harmless. A real plant for it needs a great deal of electricity, and it is green only if that electricity is.",
      "think": "Route B leaves more by weight, and its other bowl holds oxygen. Route A leaves less, and its other bowl holds carbon dioxide. Which is the better route?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two Routes, One Product\": counters in three colours: 8 white, two small bowls or katoris, sheet of paper and a pencil, small calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1140,7 +1141,8 @@
      "parent": "This stands for making a polymer from small building blocks such as ethene. A few kinds of short molecule can be joined into many different materials.",
      "think": "A few short chains can be joined in many ways. How is that like words made from a few letters?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Cracking a long chain: cut it into building blocks, then rebuild\": paper strips about 8 centimetres long and 2 centimetres wide, tape or glue stick, scissors, pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1233,7 +1235,8 @@
      "parent": "Chemists test each possible medicine against many targets, in dishes and then in people, in stages. Most possible medicines fail in these tests, because of side effects or because they do not work in a body.",
      "think": "Why do most possible medicines fail their tests, even when they fit the target?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The key and the lock: design a medicine shape for a target\": stiff card, scissors, pencil and a ruler, second piece of card. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1320,7 +1323,8 @@
      "think": "Making a medicine can leave tens of kilograms of waste for each kilogram of product. How is that different from your kitchen?"
     }
    ],
-   "safety": "Check that nobody at home is allergic to the food you choose. Groundnuts are a common allergy, and whole groundnuts can choke children under five. Nothing is tasted for this test. If a child chokes, call 112 first."
+   "safety": "Check that nobody at home is allergic to the food you choose. Groundnuts are a common allergy, and whole groundnuts can choke children under five. Nothing is tasted for this test. If a child chokes, call 112 first.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Waste per kilogram: weigh what you keep and what you throw away\": kitchen scale that reads in grams, food with a part you do not eat, two bowls, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1404,7 +1408,8 @@
      "parent": "There is no single right answer. Cleaner crackers, lamps, lights and shared displays are some of the ideas people suggest. The plan is a way to practise weighing people's needs.",
      "think": "Can one plan be completely fair to everyone? If not, who should decide, and how?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A fair look at fireworks: six voices and a fair plan\": notebook and a pencil, two grown-ups willing. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1519,7 +1524,8 @@
     "Use a coated stand-in for slow release: wrap the colour in a rolled strip of paper that dissolves slowly, and see if the drain is paler.",
     "Dig the soil into small hills, so that water runs round the food and not through it."
    ],
-   "your_turn": "Design your own pot, and compare it with the best of these. What did your design hold back, and what did it cost?"
+   "your_turn": "Design your own pot, and compare it with the best of these. What did your design hold back, and what did it cost?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Hold the colour in the pot: stop plant food washing away\": 3 plastic bottles of 500 millilitres, fine sand, coffee filter, liquid food colour, clear cups, jug and a teaspoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

@@ -1421,7 +1421,8 @@
      "parent": "If the old seeds sprouted as well as the fresh ones, that is a result. Try again with the oldest packet you can find. Do not say the old seeds 'failed'. Say what happened.",
      "think": "A seed that waits is not running or growing. Does time still change her?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Old Seed Test: do old seeds sprout like fresh ones?\": whole green gram, shallow plates or bowls, clean cloth or kitchen paper, second plate or cover, water, labels or tape and a pencil, ruler with millimetres. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1531,7 +1532,8 @@
      ],
      "think": "If repair slows only a little each year, what could you see after many years?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Damage and repair with beans: why small misses pile up\": die, dried beans or chana, two paper plates or bowls, pencil and the notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1627,7 +1629,8 @@
      ],
      "think": "A tree keeps every year. What do you keep from each year of your own life?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Reading rain from rings: a model log you draw\": plain paper circle about 20 centimetres across, ruler, coloured pencils, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1718,7 +1721,8 @@
      ],
      "think": "How can a home work for people of every age at once?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A home walk for everyone: spotting what helps and what trips\": grown-up, paper and a pencil, ruler or tape measure, torch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1841,7 +1845,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"An elder's knowledge: ask, listen and write it down\": grown-up, notebook and a pencil, older neighbour, few sheets of paper and coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1970,7 +1975,8 @@
     "Tape a short, wide handle of stiff cardboard across the lid. The hand turns the handle, which is a larger lever than the lid.",
     "Cut a shallow cardboard cup with a rough lining that fits on the lid and has a bigger edge to hold."
    ],
-   "your_turn": "Make your own helper from things at home and test it on the jar. Rate it from 1 to 5 and say who would find it useful."
+   "your_turn": "Make your own helper from things at home and test it on the jar. Rate it from 1 to 5 and say who would find it useful.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A lid helper for any hand: open a tight jar for someone with a weak grip\": jar with a screw lid, wide rubber band or two, damp cloth or a piece of rubber sheet or a rubber chappal sole, long wooden spoon, strip of cloth about 1 metre long, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "buy": [

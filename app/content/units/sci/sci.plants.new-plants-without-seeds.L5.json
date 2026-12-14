@@ -1603,7 +1603,8 @@
      },
      "parent": "This is one plant and one set of pieces. It cannot say what other plants do. If your bare pieces did root, say so, and ask whether the cut end can sometimes start roots too. Scientists treat a surprise as a new question."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"With a Bud, Without a Bud: which piece can become a plant?\": fresh green bunch of mint from a vegetable seller, 2 clear plastic cups, water, clean knife and a board, ruler in millimetres, hand lens or phone camera with zoom, paper and tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1773,7 +1774,8 @@
      },
      "parent": "Pieces that did not sprout may be treated, too young, or too cold. Write down the reason you think, and ask what you would change to test it. A carrot grown from a root usually shows only leaves."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Which kitchen pieces wake up? Potato, ginger, onion, garlic and a carrot top\": potato, finger of ginger with a small bud at the tip, onion, garlic clove, carrot with its green top, sweet potato, saucers or small plastic cups. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1879,7 +1881,8 @@
      "parent": "Each plantlet has the same genes as the leaf, so it is a clone of the parent plant. If nothing has grown by day 14, wait another week, because cool weather slows this down.",
      "think": "What would happen to all those plantlets if they were planted in separate pots?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A leaf that grows plants: Bryophyllum\": 2 thick Bryophyllum leaves, cocopeat or damp fine soil in a flat plastic box, clear lid or clear polythene bag, spray bottle or a spoon, ruler and a notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1976,7 +1979,8 @@
      "parent": "Potato, ginger and onion carry buds on their bodies. A carrot grows new leaves only from the top when it is kept in water.",
      "think": "Which would you plant if you wanted a new potato plant, and which part of the carrot is the only one that could grow?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Which part of the plant is it? Sort the kitchen pieces\": potato, finger of ginger, onion, garlic bulb, carrot with the top still on, clean knife, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2049,7 +2053,8 @@
      "parent": "This links to the card on why a field of identical plants is at risk from one disease. Many kinds is safer, but one kind is easier to grow and sell.",
      "think": "Is it safer to grow many kinds or one? What would you lose by growing many?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Count the kinds: how many varieties of one fruit?\": notebook and a pencil, fruit stall. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2176,7 +2181,8 @@
      },
      "think": "If these two cuttings grew up, would you say they are the same plant, or two plants?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Same genes, different lives: money plant cuttings in sun and in shade\": 4 pieces of money plant vine, 4 clear plastic cups, water, ruler and string, notebook and a pencil, bright windowsill and a dim corner of a room. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2276,7 +2282,8 @@
     "Make a cloth wick from a water bottle to the cocopeat so that the cocopeat stays damp with no daily watering.",
     "Put some of the pieces in a cup with a small amount of water and some in a deeper cup, and compare."
    ],
-   "your_turn": "Design your own station and test it with three pieces. Draw it and write how many pieces rooted."
+   "your_turn": "Design your own station and test it with three pieces. Draw it and write how many pieces rooted.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The rooting station: get the most cuttings to root in 10 days\": 12 money plant pieces, clear plastic cups, cocopeat, water, ruler and a notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "ch2",
@@ -2372,7 +2379,8 @@
     "Plant a fourth variety, a cheap plant that the disease cannot use, in a strip between blocks.",
     "Plant a different mix each year so that no disease can settle."
    ],
-   "your_turn": "Design your own plan and test it with three starting squares. Write your score and say what you gave up to be safe."
+   "your_turn": "Design your own plan and test it with three starting squares. Write your score and say what you gave up to be safe.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Plan a farm that one disease cannot empty\": squared paper or a grid drawn by hand, three coloured pencils, 25 small paper slips numbered 1, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

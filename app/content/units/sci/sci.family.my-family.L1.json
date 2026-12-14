@@ -1868,7 +1868,8 @@
      ],
      "parent": "Do not worry about spelling. Write the word the way it sounds."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Our Family Map: do more lines of care come in or go out?\": one big sheet of paper, pencil, two crayons or pens of different colours, second sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1954,7 +1955,8 @@
       "why": "Anyone can cook, comfort or carry. Care is not tied to one kind of person."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Care charades: act out a care without any words\": clear patch of floor, sheet of paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2024,7 +2026,8 @@
      "adult": false,
      "think": "You gave a care today. Who gave you one?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One care, given on purpose\": sheet of paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2118,7 +2121,8 @@
      ],
      "think": "People are animals too. What is the same, and what is different, in how people care for their young?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Three animal families: be the elephants, the hornbills and the dholes\": chappals or soft toys as the calves, large cloth or a bed sheet. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2191,7 +2195,8 @@
      "think": "Who is just outside your line? Could you ever move the line?",
      "parent": "Some children draw the line at home, some include far-off relatives, some include neighbours or pets. All of these are honest answers."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Rings of belonging: draw the groups that hold you\": big sheet of paper, pencil and two crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2323,7 +2328,8 @@
      "think": "The diary counts the cares you noticed. What cares did it not count?",
      "parent": "The diary cannot show cares that nobody noticed, and cannot tell how big each care was. If the totals differ, that is a finding and not a mistake."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The care diary: five days of care given and care received\": small notebook or 3 sheets of paper folded and tied, pencil, sticker stars. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2441,7 +2447,8 @@
     "Make a 'care box' of a drawing, a dried flower and a paper seed packet. Leave the box at the door with a note."
    ],
    "your_turn": "Invent your own way to send care without buying anything. Try it with a real person. What did you change when the first try did not work well? Is there one best way, or does it depend on the person?",
-   "safety": "A grown-up makes the holes in the cups with a sharp pencil. Keep the string off the floor where people walk, so nobody trips."
+   "safety": "A grown-up makes the holes in the cups with a sharp pencil. Keep the string off the floor where people walk, so nobody trips.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Care that travels: make someone far away feel cared for\": paper and a pencil or crayons, about 3 metres of string or thread, 2 paper cups or small plastic cups, pencil with a sharp tip. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "ch2",
@@ -2549,7 +2556,8 @@
     "Keep one roti aside for a neighbour or a person who is late.",
     "Let each person say how much they want, and share so that everyone is happy."
    ],
-   "your_turn": "Invent your own rule for sharing. Say who it is fair to, and whether anyone might think it is not fair. Is there one best rule, or does it depend on the group?"
+   "your_turn": "Invent your own rule for sharing. Say who it is fair to, and whether anyone might think it is not fair. Is there one best rule, or does it depend on the group?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Fair shares: share some paper rotis among a group\": sheet of paper, 3 more pieces of paper, pencil, few small things such as bottle caps or beans. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

@@ -1119,7 +1119,8 @@
      "think": "If the object had been a shape with a hole in it, how many more rolls would you have needed?"
     }
    ],
-   "backup": "If you have no marbles, use whole dry chana or small rubber balls. If the marbles stick under the board, raise it on thicker books. If the board bends and touches the object, use a stiffer board."
+   "backup": "If you have no marbles, use whole dry chana or small rubber balls. If the marbles stick under the board, raise it on thicker books. If the board bends and touches the object, use a stiffer board.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Hidden Shape: what is under the board?\": large stiff board or tray, 4 books or wooden blocks, one secret object with flat sides, 6 marbles, large sheet of paper, ruler and a pencil, tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1263,7 +1264,8 @@
      "think": "If rubbing can move charge, where must charge be before rubbing?"
     }
    ],
-   "backup": "On a damp day, rub a balloon on dry hair and hold it near the paper bits. Or do the tape test only. If nothing works, write 'no effect today' as a real result, and try again on a drier day."
+   "backup": "On a damp day, rub a balloon on dry hair and hold it near the paper bits. Or do the tape test only. If nothing works, write 'no effect today' as a real result, and try again on a drier day.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Rubbed things: can you move electric charge, and are there two kinds?\": plastic comb or a plastic ruler, about 20 tiny bits of tissue or paper, roll of clear sticky tape, smooth table, balloon, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1594,7 +1596,8 @@
      "parent": "Physicists argue about the word 'empty'. Most of the mass sits in the nucleus. The rest of the atom holds the electron cloud and its electric charge. This is why a hand rests on a table and does not sink into it.",
      "think": "If the nucleus is so small, what does your hand touch when it touches a table?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"An atom as wide as your room: how big is the nucleus?\": measuring tape or a ruler, paper and a pencil, phone or a calculator, one hair. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1689,7 +1692,8 @@
      "parent": "Most dots should be close to the cross. If yours are all over the place, tap again with a steadier aim. For an electron, scientists disagree about whether there is a hidden exact place. This activity cannot settle that, because here the spread comes from a wobbly hand.",
      "think": "If you could see only the cloud and not the dots one by one, what would you still know?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A dot cloud: a map of likely places, not a path\": sheet of paper, blunt pencil, ruler, compass or a round steel lid. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1787,7 +1791,8 @@
      "parent": "There is no single right answer. Let the child think. You may ask: what would you do if you were the one left out?",
      "think": "Is there someone in your own life who did a lot of work and did not get thanked?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Give the credit: a thank-you card for someone who was left out\": explanation cards in this lesson, sheet of paper or card and a pencil, coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1955,7 +1960,8 @@
      "parent": "This is the point of the project. The world's variety comes from number and arrangement of the same few particles. If you miss a day, do two steps in one sitting. Days 1 to 3 can be done in any order.",
      "think": "If everything is built from the same three particles, what makes a spoon different from a crow?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The kitchen table of elements: find ten elements at home\": large sheet of paper or the back of a calendar, pencil and coloured pencils, notebook, magnet. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2063,7 +2069,8 @@
     "Make a bent wall like a tunnel, so that light cannot slip past the sides.",
     "Use a thick dark cloth with a layer of cardboard, so that a soft wall holds a hard one."
    ],
-   "your_turn": "Design your own wall from what you have at home. Test it three times and write the thickness. What does your wall stop well, and what could still get past it? Do you think any wall could stop everything?"
+   "your_turn": "Design your own wall from what you have at home. Test it three times and write the thickness. What does your wall stop well, and what could still get past it? Do you think any wall could stop everything?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A shield for a beam: how thin can you make a wall that hides a torch?\": torch or a phone with a torch, sheets of newspaper, ruler, tape, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

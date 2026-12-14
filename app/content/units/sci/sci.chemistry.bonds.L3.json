@@ -881,7 +881,8 @@
      "art": "A 9-volt battery with a red wire twisted round one pencil top and a black wire round the other, bubbles rising from both tips, more from the black side.",
      "caption": "3. Join the battery. Which tip makes more bubbles? Then swap the wires."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Split Water with a Pencil and a Battery\": 9-volt battery, 2 ordinary wooden pencils, clear glass or plastic tumbler of tap water, cooking soda, strip of cardboard, steel plate or lid, torch or phone light. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1002,7 +1003,8 @@
      "art": "Two cooled spoons on a steel plate: one with hard white wax, one with a brown glassy lump.",
      "caption": "3. Cool them. Which is the same as before?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Wax or Sugar: which comes back the same after heating?\": 2 old steel tablespoons, sugar, candle wax, gas stove, kitchen cloth or tongs, steel plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1095,7 +1097,8 @@
      "art": "The pencil and battery setup in the soda glass with many bubbles, and the sugar glass beside it with almost none.",
      "caption": "2. Test each glass for one minute. Compare the bubbles."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Plain, Sugar or Soda Water: which splits best?\": battery, 3 clear glasses of tap water, sugar, cooking soda, labels or a marker. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1156,7 +1159,8 @@
      "art": "A child's hands tugging at a ball of dough, which stretches; a steel spoon beside it.",
      "caption": "2. Try to pull each one apart."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Pull It Apart: what holds things together?\": steel spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1235,7 +1239,8 @@
      "art": "A row of models on a plate: water, two chana joined by two toothpicks, and a black chana between two white ones.",
      "caption": "2. Build oxygen gas and carbon dioxide."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Build Molecules with Chana and Toothpicks\": kabuli chana, toothpicks, black marker. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1307,7 +1312,8 @@
      "art": "The two H people holding hands with each other, away from the O person.",
      "caption": "2. Act out the battery splitting water: the H's hold each other."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Be the Atoms: act out melting, boiling and splitting\": at least 3 people, paper labels: O. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1382,7 +1388,8 @@
      "art": "A piece of clear tape held up to a window, with a grey square on it.",
      "caption": "2. Lift it with tape. You picked up sheets of graphite."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Pencil Sheets: why graphite writes\": soft pencil, white paper, clear sticky tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1447,7 +1454,8 @@
      "art": "A notebook page with two lists, Same stuff and New stuff.",
      "caption": "2. Sort each change into a list."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"New Stuff Hunt in the Kitchen\": your kitchen while a meal is being cooked, notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1530,7 +1538,8 @@
      "art": "A small home-made book open at a page with a drawing of a water molecule and the letters H2O.",
      "caption": "2. Make one page for each molecule."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Molecule Book\": soaked chana and moong, marker in two colours, 6 sheets of paper, phone camera. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1598,7 +1607,8 @@
      "caption": "2. Change one thing at a time and compare."
     }
    ],
-   "safety": "Do not add salt to the water. It makes a little chlorine gas, which smells like a swimming pool and is not safe to breathe. Use only a 9-volt battery. Keep the wires apart and flames away."
+   "safety": "Do not add salt to the water. It makes a little chlorine gas, which smells like a swimming pool and is not safe to breathe. Use only a 9-volt battery. Keep the wires apart and flames away.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Faster Bubble Machine\": battery, glasses of water, cooking soda, cardboard strips with holes at different distances. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1661,7 +1671,8 @@
      "art": "The pieces fitted together as a water molecule and a methane cross.",
      "caption": "2. Test them: water and methane fit, wrong ones don't."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Atom Puzzle Pieces\": cardboard from a box, scissors, pencil and ruler, colours. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

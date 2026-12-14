@@ -1094,7 +1094,8 @@
      "adult": false,
      "parent": "This help step takes no time of its own. In the monsoon the tapes may hold their charge for under a minute, so work quickly after each peel. A plan for a day of cool, dry air is another backup: try the test in winter mornings."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Two Tapes Test: how many kinds of charge are there?\": clear sticky tape, wooden ruler or a pencil, plastic or steel tumblers of the same height, plastic comb, balloon, plastic ruler, something woollen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1202,7 +1203,8 @@
      "parent": "Scientists found that when the distance halves, the force between two small charges becomes 4 times as big. A balloon is large, so your numbers will not match that exactly. What the test cannot tell us is the force itself, only the lean it causes.",
      "think": "At 2 centimetres the balloon is close to touching the tape. What would you test next to find out if the force ever stops growing?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The tape-lean ladder: how does the push change with distance?\": two tumblers, balloon, something woollen, sheet of paper with vertical pencil lines 1 centimetre apart, ruler, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1292,7 +1294,8 @@
      "parent": "This links to the finger in the Two Tapes Test. A neutral thing was pulled by both tapes, and it is pulled by a charged comb too, because charge shifts inside it.",
      "think": "A neutral thing is pulled by a charged comb, whichever kind of charge the comb has. Why would that be?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Bend a stream of water with a comb\": plastic comb, something woollen or your own dry hair, kitchen tap that can run a very thin stream, puffed rice or small scraps of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1395,7 +1398,8 @@
      "parent": "The free electrons in the steel shift until their own field cancels the balloon's field inside. This happens in far less than a second. A mesh with small holes works nearly as well as solid steel.",
      "think": "A car is a metal box. Where would you want to be in a thunderstorm, and why?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Hide a charged tape inside a steel tumbler\": steel tumbler about 8 centimetres wide, pencil, sewing thread, clear sticky tape, balloon, something woollen, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1474,7 +1478,8 @@
      "parent": "Be gentle with beliefs your child's family holds dear. Asking the three questions is not saying a claim is false.",
      "think": "Does a claim become more likely to be true because many people repeat it?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Legend or finding? Three questions for eight claims\": pencil and paper, comb and a few paper scraps. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1605,7 +1610,8 @@
      "parent": "Scientists find that damp air lets charge leak away faster, so static is stronger on dry days. Your numbers may or may not show it. What this project cannot tell us is why, which needs a test of the air itself.",
      "think": "If damp air takes charge away, why might a Delhi winter give more shocks than Chennai?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Does the weather change the tapes? A five-day record\": two tumblers and a wooden ruler, clear sticky tape, ruler, sheet of lined paper behind the tapes, clock or phone stopwatch, notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1720,7 +1726,8 @@
     "Balance a straw on a pin stuck in an eraser. The long straw swings far when the comb pulls on one end.",
     "Hang a single puffed-rice grain on a thread. It is very light, and a comb can move it from far away."
    ],
-   "your_turn": "Design your own detector from things at home. How far away could it find a rubbed comb? Is a detector that moves more always better? What if it also moves when you breathe?"
+   "your_turn": "Design your own detector from things at home. How far away could it find a rubbed comb? Is a detector that moves more always better? What if it also moves when you breathe?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A charge detector that finds a rubbed comb from 10 centimetres away\": strip of sticky tape, kitchen foil, steel tumbler or a glass jar, plastic comb, something woollen, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

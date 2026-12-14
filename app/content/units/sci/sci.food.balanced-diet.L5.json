@@ -996,7 +996,8 @@
      "think": "Drivers at night are told not to look at the headlights of cars coming towards them. Why?",
      "context": "This is the last step of the Dark Room Test. You say what your times and the one-eye flash show about how eyes see in dim light."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Dark Room Test: how long do your eyes take to see in dim light?\": room that can be made nearly dark, white towel or white hanky, steel tumbler, book with a dark cover, low stool or a mat, clock or phone that shows seconds, notebook page and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1202,7 +1203,8 @@
      "think": "Rasam, sambar and kanji all keep the water that the food was cooked in. What does that save?",
      "context": "This is the last step of the Cooking Water Test. You say what your teaspoon counts show about where the vitamin C went."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Cooking Water Test: where does the vitamin C go when cabbage is boiled?\": fresh cabbage, drinking water, small steel vessel, rice water, povidone-iodine, small white bowls or steel bowls, teaspoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1364,7 +1366,8 @@
      "think": "India is a sunny country, yet many people here are short of vitamin D. What might keep the sunlight off their skin?",
      "context": "This is the last step of the Short Shadow Test. You work out at which hours the Sun was high enough for skin to make vitamin D."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Short Shadow Test: when is the Sun high enough for skin to make vitamin D?\": new, lump of atta dough or clay the size of a lemon, ruler or a measuring tape, flat place that gets direct sunlight, notebook page and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1458,7 +1461,8 @@
      },
      "context": "This is the last step of One Day's Needs. You compare the four heaps and ask what happens when the smallest is missing."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One Day's Needs: from two spoons of protein to a tiny amount of iodine\": dark plate or a sheet of dark paper, sugar, whole green moong seeds, piece of chalk, knife. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1628,7 +1632,8 @@
      "kid": "Who at home is like these people? What one change could we make?",
      "context": "This is the last step of Seven People, One Pot. You apply the table to the people in your own family."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Seven People, One Pot: who needs what?\": seven paper slips, notebook page and a pencil, menu of tonight's family meal. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1706,7 +1711,8 @@
      "parent": "Salt is eaten by rich and poor in nearly the same small amount each day. So nobody gets far too much or far too little. More salt is not better for iodine, and too much salt raises blood pressure.",
      "context": "This is the last step of Find What Was Added. You ask why salt was chosen to carry iodine."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Find What Was Added: a hunt for fortified foods\": kitchen's packets of salt, notebook page and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1854,7 +1860,8 @@
      "parent": "In most Indian kitchens dals, groundnuts, soya and rice come first. Eggs come in the middle. Paneer, milk and packet snacks come last. Prices change, so trust your own numbers.",
      "context": "This is the last step of Protein for Ten Rupees. You put the foods in order and compare the order with your guess."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Protein for Ten Rupees: which kitchen food builds the most for the money?\": price of six foods, notebook page. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1947,7 +1954,8 @@
      "parent": "The unit in shortest supply sets how much the body can build. Units left without a partner are burned for energy. Milk, egg, fish and soya have both units in good amounts.",
      "context": "This is the last step of Rice Bricks and Dal Bricks. You say why rice and dal together build more than either alone."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Rice Bricks and Dal Bricks: why a cereal and a pulse go together\": rajma beans, white chana or groundnuts, four paper slips: write RICE on two and DAL on two, notebook page and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2050,7 +2058,8 @@
      "parent": "A quick meal to cook: sprouted moong with chopped tomato, onion and lemon. Or ragi dosa with chutney. Praise a plan that was changed after the costing.",
      "context": "This is day 3 of the Good Plate for Less. You cook one meal from your plan and say what you would change."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Good Plate for Less: plan, cost and cook one day's food\": shop bills, notebook and a pencil, foods, kitchen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2153,7 +2162,8 @@
      "parent": "This test only shows what went into the water. It does not show what heat destroyed. Short cooking with little water, and using the water, saves both.",
      "context": "This is the last step of Keep the Vitamin. You compare your result with boiled cabbage water and improve your method."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Keep the Vitamin: cook cabbage and lose the least\": 1 cup of chopped cabbage, steel vessel with a lid, water and a tablespoon, pale blue test liquid from the Cooking Water Test, teaspoon and small bowls, tea strainer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2244,7 +2254,8 @@
      "parent": "Mixes like this are given to young children by anganwadis in many states. In Kerala, women's groups make a mix of wheat, soya, chana and groundnut for them. Your child eats this porridge. Do not feed a new food to a real baby without the parents' say.",
      "context": "This is the last step of A Health Mix for a One-Year-Old. You check your porridge against the rules and compare its cost with a packet."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Health Mix for a One-Year-Old\": 4 tablespoons of a cereal or millet: ragi, 2 tablespoons of a pulse: moong dal, 1 tablespoon of groundnuts or sesame seeds, thick pan, fine sieve, small tin with a lid, small pan. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

@@ -732,7 +732,8 @@
      },
      "parent": "This is the heart of the unit. The only difference between the soaked and the boiled grains was heat. So heat is what let the water go deep inside."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ten Grains in a Line: what does cooking do to rice?\": rice, 2 small steel katoris, small pan or steel vessel, tea strainer, steel plate, long strip of paper, pencil and a ruler. If you have no ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -892,7 +893,8 @@
       "why": "Steam left both pans. The rice pan lost extra water because the grains absorbed it. That water is now inside the cooked rice."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How Much Water Does Rice Drink?\": 2 small pans or steel vessels of the same size, tablespoon, rice, water, tea strainer and a small katori, stove. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1026,7 +1028,8 @@
      "parent": "The gently melted butter sets solid and pale yellow again. It may look a little different, with a thin watery layer underneath. The ghee may stay soft or set grainy. It is golden, has brown bits and smells nutty. Both are worth eating with rice afterwards."
     }
    ],
-   "problem": "Butter is mostly fat, with a little water and some milk mixed in. When butter is warmed gently, it melts, and when it cools, it sets again. If butter is heated for longer, the water in it boils away. We will see what happens when each spoon of butter cools."
+   "problem": "Butter is mostly fat, with a little water and some milk mixed in. When butter is warmed gently, it melts, and when it cools, it sets again. If butter is heated for longer, the water in it boils away. We will see what happens when each spoon of butter cools.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Melt It or Make Ghee? Two spoons of butter\": butter, 2 small steel katoris, bowl of hot water from the stove, small kadai or pan, freezer or fridge. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1108,7 +1111,8 @@
      "kid": "Stir a spoon of curd into warm milk. Leave it overnight.",
      "parent": "On a cold night, wrap the katori in a cloth. It may take until the next afternoon to set."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Milk and Curd: what changed overnight?\": boiled milk, little curd in a katori, 2 clean teaspoons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1171,7 +1175,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Kitchen Change Hunt\": paper and a pencil, family member cooking a meal. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1238,7 +1243,8 @@
      "adult": true,
      "parent": "One tumbler of dry rice usually makes about three tumblers of cooked rice. The water you cooked it in is now inside the grains."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One Cup In, How Many Cups Out?\": steel tumbler or cup, rice your family cooks, big spoon and a big bowl. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1319,7 +1325,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Kitchen Change Diary\": 5 notebook pages or sheets of paper, pencils and crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1397,7 +1404,8 @@
      ]
     }
    ],
-   "safety": "A grown-up melts the butter and carries the hot water. Keep the fourth katori in the hot water until you need it."
+   "safety": "A grown-up melts the butter and carries the hot water. Keep the fourth katori in the hot water until you need it.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Set the Butter Fast, Without the Fridge\": 4 spoons of butter, steel katoris, bowl of cold water, piece of cardboard, clock or phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

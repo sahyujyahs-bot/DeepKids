@@ -1337,7 +1337,8 @@
       "why": "The wrap has nothing cold in it. It slows how fast heat from the room gets in, so the ice keeps its cold for longer. If you chose the first one, remember that the wrapped ice did not get colder than the bare ice, it only warmed up more slowly."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Ice Keeper Test: which wrap keeps ice for longest?\": small steel katoris that are all the same size, ice cubes of the same size, old cotton cloth or dupatta, newspaper, thick towel, steel dabba with a tight lid that a katori fits inside, few rubber bands or pieces of string. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1468,7 +1469,8 @@
       "why": "A larger wheel catches more air, but it is also heavier and has more rubbing at the pin. Either one can win, and the test tells you which wins for your paper. If you chose the third, remember that the big wheel did catch air and turn."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Puff Test: which paper pinwheel catches more of the wind?\": sheets of the same plain paper, new pencils with an eraser on top, pins with a round head, hand fan made of folded card or a stiff book cover, ruler, red marker, scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1553,7 +1555,8 @@
      ],
      "think": "If almost every chain ends at the Sun, what would happen to your light, your food and your scooter if the Sun went out?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The thread back: follow a light or a bus to its source\": paper strips, pencil, tape or a glue stick. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1650,7 +1653,8 @@
      "adult": false,
      "parent": "There is no single right answer. Most homes use mostly stored sources, such as coal-made electricity, cooking gas and petrol."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sort the sources: stored or flowing, renewable or not\": small paper slips, pen, table or a floor space. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1751,7 +1755,8 @@
       "why": "100 watts times 10 hours is 1,000 watt-hours, which is 1 unit. If you chose 10, you forgot to divide by 1,000. If you chose 0.1, you divided twice."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Home energy detective: read the watts, work out the units\": pencil and paper, calculator or paper, five machines at home with a label. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1853,7 +1858,8 @@
      ],
      "think": "One common design has a floating dome that rises as the gas collects, and another has a fixed dome. How would you tell how full the tank is in each?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A biogas plant in a bowl: how a dome collects gas\": big steel bowl or a bucket, water, clear plastic cup, straw, paper and a pencil, towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1938,7 +1944,8 @@
      ],
      "think": "Why do some people choose to travel alone in a car, even though it uses more fuel for each person? What would have to change for them to choose a bus?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The street count: how many people does each vehicle carry?\": clipboard or a hard book, paper and a pencil, watch or phone timer, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2080,7 +2087,8 @@
      "parent": "What this test cannot tell us: which specks are soot and which are dust, and how many there are. It shows that the air in different places holds different amounts of specks. If you missed day 7, score on day 8 or 9 and write the day. If you missed day 5 as well, your day 3 and day 7 scores still tell the story. Wash the cards off or throw them away afterwards. Wash your hands if you touched the jelly.",
      "think": "Which of the places do you breathe in most? Who breathes the air near a coal power station or a chulha, and how would you test it for them?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The soot catchers: what is floating in the air of our home?\": white cards or white plastic lids, little petroleum jelly or any clear hair oil, zip bag, pencil and a soft eraser or cotton bud, paper, hand lens or a phone camera, sticky tape or blu-tack. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2195,7 +2203,8 @@
     "Four foil flaps round a box, one on each side, so it catches light at different times of day without being moved.",
     "A cooker built into a window ledge that faces the noon Sun and stays there all week. A thick towel keeps the heat in at night."
    ],
-   "your_turn": "Build and test your own design. What did you change to make it warmer? Would a solar cooker be useful in your home all year, and in the monsoon? What else would a family need beside it?"
+   "your_turn": "Build and test your own design. What did you change to make it warmer? Would a solar cooker be useful in your home all year, and in the monsoon? What else would a family need beside it?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Cook with sunlight: design a solar cooker\": cardboard box such as a shoe box or pizza box, aluminium foil, black paper, small steel katori, clear plastic bag or a sheet of clear plastic, newspaper, tape or glue. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "ch2",
@@ -2295,7 +2304,8 @@
     "Plant tall shade trees or build a jaali screen on the sunny side so that rooms stay cooler and need fewer fans.",
     "Run a class competition to find the room that saves the most. The prize is a lesson outdoors. Share the results on a poster."
    ],
-   "your_turn": "Make your own plan for your own school or home. What would you save first, and why? What would you never save, even if it saved energy?"
+   "your_turn": "Make your own plan for your own school or home. What would you save first, and why? What would you never save, even if it saved energy?",
+   "art": "A tidy flat-lay on a plain table of everything for \"The lights-off plan: cut a school's energy without losing anything\": paper and a pencil, calculator or paper, numbers from the problem. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

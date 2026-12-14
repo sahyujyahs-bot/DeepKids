@@ -699,7 +699,8 @@
      "say": "Litter goes in a bin, where the rain cannot carry it. Wet waste is food and peel that rots. Dry waste is things like paper and plastic. Which bin does the peel go in? Which bin for the wrapper?",
      "kid": "Put each thing in the right bin: wet waste or dry waste."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Bathroom Rain Test: where does water carry litter?\": bathroom floor with a drain, water in a mug, clean toffee wrapper or chips packet, piece of a thin plastic bag, two scraps of newspaper, piece of banana peel or any vegetable peel, pebble. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -884,7 +885,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sugar Test: do ants find food left out?\": pinch of sugar on a small square of paper, place where you have seen ants, cloth dipped in soapy water and squeezed out, clock or a phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -981,7 +983,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Clean Corner: make one place better\": phone or camera, wet waste and dry waste bins, broom and a dustpan. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1052,7 +1055,8 @@
      "think": "Why does the pot have a hole at the bottom?",
      "parent": "The hole lets extra water run out, so the soil does not stay full of water and the roots can breathe. If you watered a drooping plant, the leaves usually stand up again by the evening. If the soil was damp and you did not water, nothing changes, because the plant already had enough water."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Finger Test: does our plant need water? (if you have a potted plant)\": potted plant, small mug or a bottle of water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1138,7 +1142,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Kind Hands: moving a small visitor outside\": clear cup or a small glass, postcard or a piece of stiff paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1206,7 +1211,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Bag in Hand: a trip to the shop with a cloth bag\": cloth bag, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1300,7 +1306,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Pocket Bin: a week of keeping our litter with us\": old envelope or a small paper bag, pen, sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1380,7 +1387,8 @@
      ]
     }
    ],
-   "safety": "A grown-up does the cutting: plastic bottles and tins have sharp edges. A grown-up also switches the fan on and off, and fingers stay away from the blades."
+   "safety": "A grown-up does the cutting: plastic bottles and tins have sharp edges. A grown-up also switches the fan on and off, and fingers stay away from the blades.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Beat the Fan: a bin that keeps its litter in\": old box, lid, clothes pegs, wrapper and a piece of plastic bag, table fan or a folded newspaper fan. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [],

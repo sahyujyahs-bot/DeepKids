@@ -606,7 +606,8 @@
      ],
      "parent": "Wrap the plastic round the arm only. Two layers, wool inside and a wind-stopper outside, is how people dress on cold, windy hills."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Fan and the Sweater: which clothes stop the wind?\": table fan or a pedestal fan, 2 steel tumblers, strip of tissue or thin paper, thin cotton dupatta or a thin cotton T-shirt, woollen sweater or a woollen shawl, raincoat, sheet of newspaper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -666,7 +667,8 @@
      "kid": "Look outside and find out if your clues were right.",
      "parent": "Sometimes it is two at once, like sunny and windy. That is fine. Let your child say both."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Weather Detectives: find clues indoors\": phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -745,7 +747,8 @@
      "kid": "Find your own shadow outside on a cloudy day.",
      "wait": "Do this on the next cloudy day. If it is cloudy now, do it now."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Cloud for the Torch: why are shadows soft on a cloudy day?\": torch, small toy, thin white cloth, white wall or a sheet of white paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -822,7 +825,8 @@
      "say": "What is this called? Which weather is it for, and what job does it do?",
      "kid": "Draw and colour one of your own clothes. Say which weather it is for."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sort the Cupboard: clothes for each weather\": clothes from the cupboard: caps, 4 sheets of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -929,7 +933,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Dress the Window Doll: five mornings\": card or a cereal box, paper, little tape or a hair clip. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1006,7 +1011,8 @@
      ]
     }
    ],
-   "safety": "Pour the water far away from the fan and any socket, over the tray."
+   "safety": "Pour the water far away from the fan and any socket, over the tray.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A Rain Hat That Stays On in the Wind\": small plastic toy that can get wet, paper, tape, fan, spoon and a cup of water, tray or a big bowl. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

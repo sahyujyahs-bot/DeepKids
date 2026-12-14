@@ -1316,7 +1316,8 @@
       "why": "Cold is not a thing that is made. Your skin senses heat leaving. If you chose the first, say the sentence again with the word heat in it."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Tumbler That Turns Cold: does a reaction take heat from your hand?\": two steel tumblers of the same size, vinegar kept in the room, baking soda, two spoons, kitchen or room thermometer that reads from 0, tray or deep plate, spectacles or other eye cover. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1475,7 +1476,8 @@
       "why": "The reaction needs both. If the acid is used up, extra baking soda cannot react. If you chose the thermometer, run the test again to check before blaming the tool."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"More baking soda, more cold? Testing three amounts\": kitchen or room thermometer that reads from 0, clear plastic cups that hold at least 250 millilitres, citric acid crystals, baking soda, tap water that has stood in the room, measuring spoon set, tray. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1597,7 +1599,8 @@
      ],
      "think": "Could you cool a tumbler better with more cloth, or less? How would you test it? And why did the ice melt by itself, though melting took in heat?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ice in your palm and a wet-cloth cooler: cold is heat leaving\": ice cube, two steel tumblers, thin cotton cloth, piece of cardboard, thermometer, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1708,7 +1711,8 @@
      ],
      "think": "A matchstick is a high hump. A rusting nail is a low hump. Where would you draw the hump for a cell's reaction with an enzyme?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The hump that holds the marble: a model of activation energy\": hardback book, 2 or 3 books, marble or a small ball, 3 hump makers of different thickness: a strip of paper tape, paper and a pencil, 4 small pieces of sticky tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1801,7 +1805,8 @@
       "why": "The payback is bigger than the cost, so 4 coins are left over and leave as heat. If you chose coming in, you may have subtracted the wrong way round."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Pull apart, snap together: a bond ledger\": two flat fridge magnets, 12 paper slips as make-believe energy coins, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1878,7 +1883,8 @@
      ],
      "think": "If the heat in your hand began as sunlight, whose heat is it now?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Follow the heat in your body back to the Sun\": paper and a pencil, coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2044,7 +2050,8 @@
      "parent": "Expect the vinegar and salt water nails to rust most, and the dry one to stay clean or nearly clean. If the dry nail shows a spot, it caught damp from the air, which is a finding too. This test cannot say how much heat rusting gave out. It also cannot say exactly why salt and vinegar speed the rusting, only that they do here.",
      "think": "Rusting can go by itself but takes days. A match could burn in seconds but waits for a strike. Which has the higher hump?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The nail that rusts by itself: a reaction with a low hump, five days\": plain grey iron nails, clear plastic cups, kitchen tissue, salt, vinegar, water, teaspoon and a tablespoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2152,7 +2159,8 @@
     "Wrap the tumbler in wet cloth and put a second wet cloth over the top, with a hand fan, to cool from all sides.",
     "Pour the water back and forth between two tumblers in the open air, so that more of the water meets the air."
    ],
-   "your_turn": "Make your own cooler from things at home and test it against the control. What did you change that made the water cooler? Would your cooler still work on a very humid day?"
+   "your_turn": "Make your own cooler from things at home and test it against the control. What did you change that made the water cooler? Would your cooler still work on a very humid day?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Cool a tumbler of water with no ice and no fridge\": three steel tumblers, thin cotton cloth, large bowl or a plastic bucket, piece of cardboard, citric acid, baking soda, thermometer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

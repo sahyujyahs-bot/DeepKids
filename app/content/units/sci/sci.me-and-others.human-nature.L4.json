@@ -1180,7 +1180,8 @@
      "parent": "Scientists have found over-imitation in many children and adults. They still discuss why. One idea is that people assume a step is there for a reason.",
      "think": "Why might a person copy a step they can see is useless? Is it a mistake or a clever way to learn?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Extra Tap Test: do people copy steps that do nothing?\": small steel box or tiffin tin with a tight lid, strip of paper folded small, steel spoon, tally sheet made from paper and a pencil, at least 6 people. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1275,7 +1276,8 @@
      "parent": "Researchers have found that people in different societies make different offers and refuse different offers, so fairness is partly learned from the people around us.",
      "think": "Is the same share fair in every village and every lane? Who decides?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sharing Game: which offers do people refuse?\": 10 paper chits or dried beans, tally sheet and a pencil, at least 3 people. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1354,7 +1356,8 @@
      "parent": "Languages, games and recipes change in much the same way as they are passed on, and nobody planned the changes.",
      "think": "If a game or a song changes slowly like this over many years, how would you know which is the original?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The copy chain: how a clap pattern changes as it passes along\": at least 4 people, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1431,7 +1434,8 @@
      "parent": "Games are culture: they are learned, passed on and changed. The names and rules for seven stones differ from state to state, and each group is sure its own rule is the real one.",
      "think": "If every version is a copy of a copy, where did the first one start? Does it matter?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One game, three versions: asking about the rules\": 3 people you can ask, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1508,7 +1512,8 @@
      "parent": "Indian Sign Language and other sign languages are full languages. In Nicaragua, deaf children created a new sign language together when they were brought into one school. Scientists still discuss how language began.",
      "think": "Is a sign a word if only two people know it? What makes it a language?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Invent a hand sign: how a new language begins\": 2 or more people, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1745,7 +1750,8 @@
      "parent": "Most chains end in 'I do not know'. That is a real answer. Culture is passed on by many people over a long time.",
      "think": "If almost everything we do came from someone else, what is truly yours?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Trace a habit back: who did you learn it from?\": paper and a pencil, phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1837,7 +1843,8 @@
     "The household that went last yesterday goes first today.",
     "The households meet, agree on the rule and write it on a board by the tap."
    ],
-   "your_turn": "Design your own rule for something shared at home or school, such as the swing, the last seat or the cricket bat. Test it. Who made the rule? Does that change whether people follow it?"
+   "your_turn": "Design your own rule for something shared at home or school, such as the swing, the last seat or the cricket bat. Test it. Who made the rule? Does that change whether people follow it?",
+   "art": "A tidy flat-lay on a plain table of everything for \"One tap, five households: design a fair rule\": 5 cups or bowls as pots, phone timer, 5 slips of paper and a pencil, at least 5 people. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

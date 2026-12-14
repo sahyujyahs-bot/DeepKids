@@ -1297,7 +1297,8 @@
       "why": "Each new ring starts nearer to the last one, so the rings in front crowd. If you chose farther apart, check the rings behind the finger instead."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ripples from a Moving Finger: where do the waves crowd up?\": wide steel plate, water, battery torch, towel, 30 centimetre ruler, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1440,7 +1441,8 @@
      "parent": "The test cannot tell the exact speed of the ripples, since ratings are rough. In the challenge you will measure the ripple speed itself.",
      "think": "At what speed do you think the rings in front would pile up exactly on the finger, with no gap at all?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How does the finger's speed change the crowding?\": same tray, 30 centimetre ruler, two strips of paper tape or two pencils, phone stopwatch, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1552,7 +1554,8 @@
      ],
      "think": "If the source moved faster still, would the V be wider or narrower? Try drawing it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Draw the crowding: rings from a moving source, slow and supersonic\": two sheets of plain paper in landscape position, school compass, 30 centimetre ruler, protractor, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1666,7 +1669,8 @@
      "parent": "The rule 'speed is the fraction times the speed of light' is only good for small shifts. For big shifts astronomers use a more careful sum. Real shifts are much smaller than the 5 per cent drawn here, and real lines are many, not three.",
      "think": "Why would a very small shift need a very careful measurement of the lines?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A galaxy's barcode: measure a redshift on paper\": sheet of plain paper, coloured pencils in blue, 30 centimetre ruler with millimetres, sharp pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1775,7 +1779,8 @@
      "parent": "A balloon is a model, and a flat surface that stretches. Space has three dimensions, so the model has limits. It shows that when everything stretches, every galaxy sees the others move away, and the farther ones move faster.",
      "think": "If you could stand on one of the dots, how would you know whether the balloon was growing?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The balloon universe: dots that drift apart\": balloon, marker pen, piece of string 40 centimetres long, 30 centimetre ruler, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1862,7 +1867,8 @@
      ],
      "think": "If you were riding on one of the vehicles, what would you hear when another vehicle passed you?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Listen for the drop: a pavement watch, if a road is near\": grown-up, paper and a pencil on a clipboard or book. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2014,7 +2020,8 @@
      ],
      "think": "If a jet slows down from Mach 2 to Mach 1.2, what happens to its cone? Draw it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Mach chart: how fast are things compared with sound?\": book or a grown-up's phone, calculator or phone, plain paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2133,7 +2140,8 @@
     "Drip a steady drop from a bottle with a tiny hole and count the drops each second. The gap between rings times the drops each second gives the speed.",
     "Make the water deeper and shallower in turn and see whether the ripple speed changes, then try to explain what you find."
    ],
-   "your_turn": "Make your own way of finding the ripple speed. Compare it with another method. How close are the two answers, and why might they differ? Would the speed be the same in a bigger tray?"
+   "your_turn": "Make your own way of finding the ripple speed. Compare it with another method. How close are the two answers, and why might they differ? Would the speed be the same in a bigger tray?",
+   "art": "A tidy flat-lay on a plain table of everything for \"How fast do ripples travel? Find the speed with no special tools\": tray, phone with a stopwatch and a video camera, small plastic bottle with a tiny hole in the cap, paper tape, paper and a pencil, calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

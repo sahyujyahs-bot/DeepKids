@@ -1130,7 +1130,8 @@
      ],
      "parent": "A typical result is that longer wings give longer times, by a few tenths of a second or more. The times are usually about 1 to 2 seconds in all. Yours will differ, and the order can even come out wrong for one pair. If the three averages are close together, say 'we cannot tell' and repeat with more drops or a bigger change in wing length."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Paper Spinner: does a longer wing fall slower?\": 3 strips of plain paper, 3 paper clips of the same size, ruler, phone stopwatch or a watch with a second hand, sticky note, notebook and a pencil, helper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1308,7 +1309,8 @@
      ],
      "parent": "Typical results are that the flat strip holds almost nothing and the folded shapes hold many coins, with the tube and the pleats often best. Yours may differ. Honest results are the point. If the ranges overlap between two shapes, say 'we cannot tell which is better'."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Paper Bridge: which fold holds the most coins?\": 12 strips of the same paper, 2 stacks of books of the same height, small light cup, about 60 coins of the same kind, tape, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1418,7 +1420,8 @@
      "think": "If a measurement can wobble by a centimetre, how big must a difference be before you trust it?"
     }
    ],
-   "safety": "Do not stand on the table or a chair to reach the far end. Put the tape and ruler away when you finish."
+   "safety": "Do not stand on the table or a chair to reach the far end. Put the tape and ruler away when you finish.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Measure the Table Ten Times: how much do numbers wobble?\": table with a long straight edge, ruler, notebook and a pencil, 1 or more other people. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1527,7 +1530,8 @@
      ],
      "think": "A test with a hidden difference can look fair. How can you check your own tests for sneaky variables?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sneaky Variable: spot what was not kept the same\": 2 small cloths of the same kind, jug of water and a spoon, two places, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1631,7 +1635,8 @@
       "why": "Two plates treated the same way still differ, as two sets of coin tosses do. A difference of 2 between two single sets can be chance. We would need a bigger gap, or many more sets, to say a real cause is at work."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Coin Wobble: how far can chance move a count?\": 1 coin, notebook and a pencil, family member or friend. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1734,7 +1739,8 @@
      "think": "A guess between two tested points is usually fairly safe. A guess far beyond the tested points is a much bigger gamble. Why?"
     }
    ],
-   "safety": "Keep pencil points pointing down. Sharpen pencils with a grown-up near, and put pencils and rulers away when you finish."
+   "safety": "Keep pencil points pointing down. Sharpen pencils with a grown-up near, and put pencils and rulers away when you finish.",
+   "art": "A tidy flat-lay on a plain table of everything for \"From Table to Line: draw a line graph\": squared paper, ruler and a pencil, your Paper Spinner averages. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1874,7 +1880,8 @@
       "why": "Two katoris with the same water already differ by 2 seeds. The gap between the two amounts is smaller than that. The difference between none and some water is probably bigger than that wobble."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Thirsty Seeds: how much water do moong seeds need?\": 6 small steel katoris or saucers, kitchen tissue, 60 whole moong seeds, teaspoon and some water, marker or sticky labels. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1995,7 +2002,8 @@
      "context": "In this step, you share your results and write a careful conclusion.",
      "think": "Which is better, a design that falls slowly once, or one that falls slowly every time? Why?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Slowest Fall: engineer the slowest spinner and prove it\": paper, two paper clips of the same size, phone stopwatch or a watch with a second hand, helper, notebook and a pencil, baseline 6 centimetre-wing spinner. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

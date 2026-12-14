@@ -1184,7 +1184,8 @@
      "parent": "The optional iodine step may show B darker than A, but this is not reliable, because uncut starch often remains in A. Wash and dry the katoris and spoons with soap after each day, and do not use them for food again until washed.",
      "think": "What does it tell us that saliva can work in a katori on the table?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Katori Test: what does your own saliva do to porridge?\": 2 steel katoris of the same size, 2 steel teaspoons, 4 tablespoons of plain, half a teaspoon of the child's own saliva, clock or phone timer, lemon, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1308,7 +1309,8 @@
      "parent": "The test shows how acid, cold and covering change the browning. It cannot tell exactly which one worked best, because the apple pieces differ a little. Eat or throw away the pieces.",
      "think": "Is browning a change that needs oxygen as well as the enzyme? How could you test that?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The brown apple: can you slow an enzyme with acid or cold?\": 1 apple, juice of half a lemon in a small cup, plate, bowl of cold water, place in the fridge, clock or phone timer, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1598,7 +1600,8 @@
      "think": "Who was this amylase made for? Who is using it now?"
     }
    ],
-   "safety": "If the grain smells bad or grows fuzzy mould, throw the grain away and start again. Wash your hands after touching the damp grain and the cloth. Keep the crushed grain away from children under five."
+   "safety": "If the grain smells bad or grows fuzzy mould, throw the grain away and start again. Wash your hands after touching the damp grain and the cloth. Keep the crushed grain away from children under five.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Wake the grain: sprout ragi and thin porridge with it\": 3 tablespoons of whole ragi or whole wheat grain, clean thin cloth, steel bowl, plate, rolling pin or the base of a steel tumbler, 2 katoris of cooled thick porridge, 2 steel spoons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1698,7 +1701,8 @@
      ],
      "think": "Saliva held the cutter. What does this tell us about how much the body does without being asked?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The long chew: does plain rice turn sweet?\": spoonful of plain cooked rice, slice of cucumber or a piece of plain boiled egg or paneer, glass of water, clock or phone timer, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1784,7 +1788,8 @@
      "parent": "The microbes in the batter are bacteria and yeasts. Their enzymes cut some of the starch and sugars, and a gas is left over. The batter is not eaten if it smells unpleasant or looks pink or grey.",
      "think": "Cooks made idli for thousands of years. How could they know how to do this without knowing about microbes?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Watch a batter wake up: idli or dosa batter overnight\": steel vessel of fresh idli or dosa batter, rubber band or a piece of tape, ruler, lid or plate, notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1882,7 +1887,8 @@
     "Combine more saliva, more stirring and a lukewarm bath in one plan and see if the effects add up.",
     "Add a pinch of sprouted ragi flour as well as saliva, and see if two sources of amylase thin faster."
    ],
-   "your_turn": "Design a test that finds the best temperature for thinning, using only lukewarm water. How will you keep it fair? Is the best temperature the hottest one?"
+   "your_turn": "Design a test that finds the best temperature for thinning, using only lukewarm water. How will you keep it fair? Is the best temperature the hottest one?",
+   "art": "A tidy flat-lay on a plain table of everything for \"The fastest thinning: how can you thin a katori of porridge quickest?\": 3 steel katoris and 3 spoons, cooled thick porridge, bowl of lukewarm tap water, clock or phone timer, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

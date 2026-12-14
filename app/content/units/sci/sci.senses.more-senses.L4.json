@@ -1081,7 +1081,8 @@
      "art": "The same girl on the blanket with her eyes shut, a grown-up with a hand ready near her shoulder.",
      "caption": "5. Test D: eyes shut, standing on the blanket."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Balance Team: what happens when a helper is taken away?\": clear space on a carpet or a mat, thick blanket or quilt, phone with a stopwatch, grown-up who stands right beside the child as a spotter, sheet of paper and a pencil, clean scarf. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1246,7 +1247,8 @@
      "art": "A girl holding her head still while a grown-up shakes the page side to side, the print drawn smeared.",
      "caption": "4. Test 3: your head is still, the page shakes."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Shake the Head or Shake the Page?\": newspaper or a book with large print, six lines of print with eight words each, six small slips of paper numbered 1, chair, phone with a stopwatch, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1404,7 +1406,8 @@
      "art": "The child dropping the cube into a bowl and pointing to a number on the scale.",
      "caption": "4. Drop the cube at 20 seconds and give the ache from 0 to 10."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ice in the Palm: does thinking about something else change the ache?\": 4 ice cubes of the same size, 4 thin cotton cloths or handkerchiefs, small bowl, phone with a stopwatch, sheet of paper with a line drawn from 0, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1504,7 +1507,8 @@
      },
      "context": "In this step, you swap places and think about which sense gave the wrong message."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Under the Spinning Umbrella: does the world turn you?\": large umbrella with a pattern or stripes on the inside, steady chair without wheels, grown-up, sticky paper dots or a marker. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1621,7 +1625,8 @@
      },
      "context": "In this step, you explain how such a light touch can help."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Fingertip Lighter than a Tomato\": digital kitchen scale that reads in grams, steady table or counter about as high as your child's hip, small tomato, phone with a stopwatch, grown-up who stands beside the child as a spotter, mat or carpet. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1728,7 +1733,8 @@
      },
      "context": "In this step, you compare the scores and explain the result."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Warm Hand, Whole Hand: is the same water warmer on more skin?\": two bowls big enough, lukewarm water, kitchen thermometer, towel, phone with a stopwatch, sheet of paper with a line from 0. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1836,7 +1842,8 @@
      },
      "context": "In this step, you compare the counts and explain the result."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Count Your Own Heartbeat\": phone with a stopwatch, chair, paper and a pencil, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1958,7 +1965,8 @@
      },
      "context": "In this step, you measure again and explain what cooled the water."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Matka Magic: how does sweat cool you?\": two identical steel tumblers or two identical glass jars, clean cotton cloth, warm water, thermometer that reads between 30 and 45 degrees: a kitchen thermometer, table fan, phone with a timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -2074,7 +2082,8 @@
      },
      "context": "In this step, you compare your score with luck and think about what it means."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Be a Pit Viper: find the warm cup with your eyes shut\": three identical steel tumblers, warm water, room-temperature tap water, tea towel, scarf or a sleep mask, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2185,7 +2194,8 @@
      },
      "context": "This is the last day of the Family Balance Lab. You find averages and draw the pattern."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Family Balance Lab: three days, eight people\": blanket, sheet of paper ruled into a table with a row, pencil and a ruler, sturdy chair or a counter. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2273,7 +2283,8 @@
      "parent": "Hold your child's hand if they feel unsteady. The aim is to see which helpers the path supports.",
      "context": "In this step, you test the path with the lights off."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Night Path for Paati: help a grandparent walk safely in the dark\": paper and pencils, torch or a low night light, strips of rough cloth or cloth tape, cardboard and sticky tape, chair. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2359,7 +2370,8 @@
      "context": "In this step, you improve the cloak by changing one thing and testing again."
     }
    ],
-   "safety": "A grown-up fills the tumblers and tests the warm one with the inside of the wrist, as for a baby's bath. The warm water must never be hotter than 40 degrees Celsius. A grown-up cuts the foil and cloth with the scissors. The pit viper never touches the tumblers."
+   "safety": "A grown-up fills the tumblers and tests the warm one with the inside of the wrist, as for a baby's bath. The warm water must never be hotter than 40 degrees Celsius. A grown-up cuts the foil and cloth with the scissors. The pit viper never touches the tumblers.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Heat Cloak: hide a warm tumbler from a pit viper\": three identical steel tumblers, warm water, aluminium foil, sticky tape and scissors, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

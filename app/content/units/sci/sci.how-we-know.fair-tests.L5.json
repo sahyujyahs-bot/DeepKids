@@ -1272,7 +1272,8 @@
       "why": "A useful improvement names the weak point, says the change and explains how it helps. 'Be more careful' and 'do it again' give nobody anything to do. Try asking 'what exactly would I change, and why?'"
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Climbing Water Test: how high, and how fast?\": three tall tumblers or steel glasses of the same size, page of plain newspaper, piece of brown packing paper or a brown paper bag, page of notebook paper, pencils, ruler with millimetres, scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1401,7 +1402,8 @@
      "parent": "Use the same scale for all three lines, or the comparison is not honest. A dot that stands alone is an anomalous result. Look for a cause first. If you find none, the dot stays. When the dots of two surfaces overlap a lot, a small difference in the averages may be only chance. The test cannot tell why the surfaces stopped the marble, how a different marble would behave or what happens with a bigger ramp. Ask your child what they would change to find out.",
      "think": "Would the order of the three surfaces be the same if you used a heavier ball? How could you find out?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Three floors, five rolls each: dot plots and the order of tries\": marble or a small rubber ball that rolls straight, hardback book or a stiff tray, books, tiled or smooth floor with 1.5 metres of clear space, doormat or a small rug that lies flat, folded towel or thick cloth about 40 centimetres wide and 1.5 metres long, measuring tape or a ruler with centimetres. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1511,7 +1513,8 @@
      "parent": "Reading 35 centimetres from the graph is interpolating, because measured points lie on both sides. Reading 100 centimetres is extrapolating, which is a guess until someone measures it. Only try 100 centimetres if you can hang a thread from a high place without climbing. Do not climb on a chair.",
      "think": "If you had only tested 20 and 25 centimetres, what would you have wrongly believed about the pattern?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two points or five? How long a thread, how long a swing\": key or a steel nut as a weight, strong thread or thin string about 70 centimetres long, pencil, sticky tape, ruler or a measuring tape, phone or a clock with a stopwatch, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1600,7 +1603,8 @@
       "why": "A far-off dot is a clue. Rubbing it out hides what the world is doing. Checking for a mistake or a broken grain comes first. If you find nothing, the dot stays in the plot."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Twenty grains of rice: a dot plot that shows every one\": spoonful of uncooked rice, plate or a steel tray, ruler with millimetres, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1698,7 +1702,8 @@
      "parent": "Expect the throws of one paper to differ from each other, because hands are not exactly the same each time. If the two averages are close and the throws overlap a lot, the difference may be only chance. Do not say which paper is better until the numbers are in. If a plane hits a wall or turns, write the cause and throw again. One possible improvement is a launching ramp made from a book, because it gives every plane the same start.",
      "think": "Is there any way to make a paper plane test completely fair? What could never be controlled?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Make a test unfair, then mend it: two paper aeroplanes\": sheets of plain paper of the same size, measuring tape or a ruler, masking tape or chalk, clear corridor, two small paper chits marked N and B, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1875,7 +1880,8 @@
      "parent": "Do not tell your child the counts should have been higher. The test cannot say which crop is best, only how these seeds did in your home. If a crop has fewer than 3 sprouts, leave it 2 more days, write that you did and try again with a fresh packet. A low count from an old packet is a real result. A second try with new seeds tests 'old seeds' as a cause. Outdoors, testers cannot control weather, so they record it and grow trials side by side. The result is true for this soil, this weather and these seeds. Do not eat the sprouts from this test.",
      "think": "If you tried the same test in the next season, would you expect the same counts? What would you do to find out?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ten seeds of each: a seed count that shows weather, soil and chance\": whole green moong seeds, methi seeds, mustard seeds, flat steel plates or shallow dishes, bowls or plates, sheets of kitchen tissue or small pieces of clean cloth, small bowls or cups. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1991,7 +1997,8 @@
     "Draw millimetre lines on a clear plastic strip and lay it against the paper, so the lines sit right next to the edge.",
     "Let a helper mix the strips behind a screen, so neither reader knows which is which until all readings are written."
    ],
-   "your_turn": "Invent your own way to read the wet edge, using things at home. Test it with two readers on three strips. How much closer together are the readings? Do you think a reading can ever be exactly right?"
+   "your_turn": "Invent your own way to read the wet edge, using things at home. Test it with two readers on three strips. How much closer together are the readings? Do you think a reading can ever be exactly right?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A reading you can trust: measure a fuzzy wet edge so two people agree\": three tall tumblers of the same size, three strips of newspaper 2 centimetres wide, ruler with millimetres, pinch of haldi or a drop of ink, phone with a camera and a stopwatch, clear plastic sheet from a packet or a file cover, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

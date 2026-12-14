@@ -1023,7 +1023,8 @@
      "art": "A child pointing at a paper marked TURN and another marked STILL, and a notebook with ticks and crosses.",
      "caption": "3. Say turning or still. Write down whether you were right."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Spinning Chair: can you feel a steady turn?\": swivel chair or an office chair that turns smoothly and does not squeak, scarf or a soft cloth, 6 small slips of paper, 5 sheets of paper marked A, phone timer or a clock with a seconds hand, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1225,7 +1226,8 @@
      "art": "A child in the chair looking at a nearly full small ball far behind the lamp, and drawing it in a notebook.",
      "caption": "4. Look from the chair at each stop. Draw what you see."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Galileo's Venus: can Venus look full if it stays between us and the Sun?\": lamp with a bare LED bulb and no shade, white ball, chair, 2 pieces of string, masking tape, dark room in the evening, paper and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1419,7 +1421,8 @@
      "art": "The quadrant resting on the edge of a table with a long straw, pointing at the sticker.",
      "caption": "4. Rest it on a table and use a long straw. Take ten more readings."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Tycho's Quadrant: how precisely can you measure an angle?\": piece of stiff card about 25 centimetres square, half-circle protractor, 2 drinking straws, 30 centimetres of thread and a washer, cello tape, coloured sticker or a dot of coloured paper, pair of scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1536,7 +1539,8 @@
      "art": "Five shapes drawn one inside another, from a circle to a flat oval, with the pin spots marked.",
      "caption": "3. Move the pins apart for each shape. Measure the width and height."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Kepler's Ellipse: draw a planet's path with string and two pins\": piece of thick corrugated cardboard from a carton, sheet of plain paper, 2 drawing pins or thumb tacks, loop of strong thread that does not stretch, sharp pencil and a ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1674,7 +1678,8 @@
      "art": "The sundial in sunshine on a balcony with the stick's shadow falling on a line, and a phone clock beside it.",
      "caption": "3. Read the shadow and compare it with the phone's clock."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Sundial for Your City: build a small Samrat Yantra\": square of stiff card, half-circle protractor, new unsharpened pencil or a thick wooden stick, modelling clay and a few books, phone with a compass and a clock, sunny windowsill, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1791,7 +1796,8 @@
      "art": "A phone screen showing a planet's path as a loop among stars with a date scale.",
      "caption": "3. Speed up time in the app and watch the planet's backward loop."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Wanderer Watch: catch a planet moving among the stars\": phone or tablet with a free sky-map app, window, notebook and a pencil, your own hand. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1889,7 +1895,8 @@
      "art": "A table of years with ticks for leap years, 1896, 1900, 1904, 2000, 2024 and 2100.",
      "caption": "2. Test the rule on each year and tick the leap years."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Fix the Calendar: why 1900 was not a leap year but 2000 was\": sheet of paper and a pencil, calculator, wall calendar showing a leap year. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2025,7 +2032,8 @@
      "art": "Four drawings of the turntable from above at quarter turns, the table line rotating and the swing arrow staying the same.",
      "caption": "4. Turn four quarter turns. The table line turns, and the swing does not."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Pendulum on a Turntable: the idea behind Foucault's proof\": lazy Susan or a turntable from the kitchen, 2 stacks of books, long ruler or a wooden stick, fishing swivel, 50 centimetres of fine, masking tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2118,7 +2126,8 @@
      "kid": "Check against a compass. How close were you?",
      "parent": "A well-done stick shadow finds north to within a few degrees. Mistakes come from a wobbly stick, a blurred shadow tip, and paper that moved. The shadow's tip is blurred because the Sun is a disc and not a point."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Find North and Noon with Just a Stick and the Sun\": straight stick or pencil about 20 centimetres tall, large sheet of paper or card, masking tape, watch or phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2205,7 +2214,8 @@
       "why": "In 1600 no one had seen a star shift as the Earth moved, and nobody could feel the Earth move. Tycho's model also fitted everything seen in the sky. Choosing it was reasonable on the evidence of the time."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Make Your Case: Earth-centred or Sun-centred? Choose your year\": sheet of paper and a pencil, table with four columns, evidence list below. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

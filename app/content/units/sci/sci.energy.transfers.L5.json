@@ -1781,7 +1781,8 @@
     }
    ],
    "mins": 43,
-   "safety": "Marbles and dough balls can choke children under 5, so keep them away from small children. Pick up any marble that rolls off the table, because marbles on the floor are slippery underfoot. A grown-up cuts the card."
+   "safety": "Marbles and dough balls can choke children under 5, so keep them away from small children. Pick up any marble that rolls off the table, because marbles on the floor are slippery underfoot. A grown-up cuts the card.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Marble Relay: how much of the energy gets through a row?\": strip of thin, two piles of books about 10 centimetres high, six identical glass marbles, ball of atta dough the size of a marble, ruler and a marker pen, masking tape, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1893,7 +1894,8 @@
     }
    ],
    "mins": 25,
-   "safety": "Drop the ball away from windows and glass. Do not step backwards while watching the bounce. Wipe the floor if it is wet."
+   "safety": "Drop the ball away from windows and glass. Do not step backwards while watching the bounce. Wipe the floor if it is wet.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Bounce Share: how much of the energy comes back?\": rubber or tennis ball, strip of paper taped, tiled or hard floor and a thick folded towel, phone, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1952,7 +1954,8 @@
      "parent": "If a serving is 150 kilocalories, that is 150 × 4,200 = 630,000 joules. That is a lot of tomatoes. Your body spends the energy as movement, growth and heat."
     }
    ],
-   "mins": 14
+   "mins": 14,
+   "art": "A tidy flat-lay on a plain table of everything for \"How many joules in your snack? Read the label\": three food packets with an energy label, calculator or paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2018,7 +2021,8 @@
      "parent": "The widths should add up to the 10 centimetres. These numbers are imagined, and a real fan may differ. A Sankey diagram shows the biggest loss at once."
     }
    ],
-   "mins": 14
+   "mins": 14,
+   "art": "A tidy flat-lay on a plain table of everything for \"The paper Sankey: tear strips to show where energy goes\": sheets of newspaper or plain paper, ruler and a pencil, glue or tape, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2125,7 +2129,8 @@
      "parent": "This is the rebound effect. A saving is real, and extra use may take back part of it. That is not always a failure."
     }
    ],
-   "mins": 60
+   "mins": 60,
+   "art": "A tidy flat-lay on a plain table of everything for \"Home energy detective: how much energy does your home use in a day?\": list of six appliances at home, calculator or paper and a pencil, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2200,7 +2205,8 @@
     "Tilt the track very slightly so that the row stays together and does not drift apart."
    ],
    "your_turn": "Design the best track you can. What changes helped, and how close to the full 20 centimetres did you get? Why can you never reach it?",
-   "mins": 27
+   "mins": 27,
+   "art": "A tidy flat-lay on a plain table of everything for \"The best track: make the last marble climb as high as you can\": marble relay card channel and marbles, second card strip, masking tape, clean cloth, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

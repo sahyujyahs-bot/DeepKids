@@ -986,7 +986,8 @@
      "parent": "Expected pattern, not a promise. The two parent creatures should differ clearly. Each daughter's drawing should match its parent's open lines, though a new hand drew it. The uncovered page should again show all twelve lines. A real cell closes genes by degrees and by many means, and real marks are sometimes miscopied, so this model shows only the idea.",
      "think": "If a cell's closed lines are still there, what could open them again?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Clip Test: can one unchanged page of instructions give different creatures?\": plain paper, pencil and an eraser, scissors, sticky notes or paper flaps, paper clips, two or three people. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1304,7 +1305,8 @@
      "parent": "With six equal choices, about 3 coats out of every 100 are all one colour, by calculation. Real coats have many more patches. The model has six only.",
      "think": "Is each patch a copy of the early cell who started it?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Early Cell Patches: why a cat's coat can be patchy\": two paper slips, small bowl, sheet of squared paper, orange and a black pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1398,7 +1400,8 @@
      "parent": "Winding hides the flag, but the flag is still there and can be unwound again. This is only a model: real cells use thousands of genes and many tags, and wind them at the same time as they read them.",
      "think": "What would it take to open a gene that is wound tight?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Spool Thread: the same DNA, packed in different places\": woollen or cotton thread about 2 metres long, masking tape, six pencils or chopsticks, marker. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1478,7 +1481,8 @@
      "adult": false,
      "think": "Why must people be careful about what a link seems to say about families?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Signal Sorting Cards: what reaches in and works a switch\": eight paper slips, pencil, four paper labels. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1559,7 +1563,8 @@
      "parent": "Answers: case 1, F3 (great-grandchildren). Case 2, F2 (grandchildren). Case 3, F2 (grandchildren), as in case 2, because her egg cells were present but her pups' own young were not. Being pregnant adds one generation to the count. Accept any account that counts who was present.",
      "think": "Does counting generations make you trust one news story more or less?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Count the Generations: who was in the room when it happened?\": sheet of paper, pencil, three different coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1671,7 +1676,8 @@
      ],
      "think": "What else in a real beach would change the temperature of a nest?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Warm Sand, Cool Sand: nest temperatures in sun and shade\": two tall steel tins or tumblers, dry sand or fine garden soil, digital kitchen thermometer with a probe at least 12 centimetres long, ruler, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1774,7 +1780,8 @@
     "A shade that moves with the sun on a stick, turned each hour.",
     "A hill of lighter-coloured paper on the sunny side to reflect heat."
    ],
-   "your_turn": "Design a shade for a nest on a beach, using only what could be found there. How would you test it, and who would need to agree?"
+   "your_turn": "Design a shade for a nest on a beach, using only what could be found there. How would you test it, and who would need to agree?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A shade for the nest: keep a bowl of sand cooler\": two steel bowls of dry sand, card, sticks or books, digital thermometer with a probe, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

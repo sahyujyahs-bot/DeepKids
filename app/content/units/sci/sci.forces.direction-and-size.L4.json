@@ -980,7 +980,8 @@
      },
      "think": "Neither person pulled harder or softer. So what changed the total?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Turning Pull test: do two equal pulls always add up to double?\": three identical thin rubber bands, one paper clip or a key ring, door handle or a table leg, thread, 30 centimetre ruler, hardback book with a square corner, paper circle about 20 centimetres wide. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1110,7 +1111,8 @@
      },
      "think": "Could you ever pull a string perfectly flat with a bag hanging in the middle?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Hanging Bag test: does a flatter string pull harder?\": two chairs with heavy bags of books on their seats, two pieces of string, two identical rubber bands, light bag holding roughly 300 grams, 30 centimetre ruler and a measuring tape, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1205,7 +1207,8 @@
      ],
      "parent": "For 6 and 8 steps, expect about 10 steps back. This is the same idea as tip-to-tail."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Walk the arrows: adding two moves at a right angle\": masking tape or chalk, hardback book with a square corner, clear floor of about 5 metres by 5 metres. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1298,7 +1301,8 @@
      "parent": "The three facts are the size, the direction and the place where the force acts.",
      "think": "Why do you think a door handle is placed so far from the hinges, and what does this show about a push?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Where you push matters: a door and a tall box\": door that swings freely, tall cereal box, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1390,7 +1394,8 @@
      "parent": "The same way gives a fast, straight path. Opposite ways with equal pulls gives almost no move.",
      "think": "How could two people steer the tub to a spot on the far side of the basin?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two threads, one boat: steering with two pulls\": large basin or a bucket of water, small plastic tub or lid that floats, two pieces of thread about 60 centimetres long, helper, towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1477,7 +1482,8 @@
      "parent": "The shortest closing line is 1 centimetre, with the arrows pointing opposite ways. The longest line is 7, with the arrows pointing the same way.",
      "think": "What is the smallest closing line you can make with a 4 and a 3 arrow? What is the biggest?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Paper arrows: tip to tail with a ruler\": sheet of paper and scissors, ruler, hardback book with a square corner, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1628,7 +1634,8 @@
      "parent": "Cook sprouts well, because raw sprouts can carry germs. Scientists think the sensors are tiny heavy grains of starch in root-tip cells. How the plant turns that sensing into a bend is still being studied.",
      "think": "Roots turn with the pull and shoots turn against it. Why might that help a plant?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Which way is down? Sprouts that turn: a five-day project\": 2 tablespoons of whole moong seeds, kitchen tissue or a clean cloth, flat steel plate or a plastic tray, wall or a heavy book, pencil and a ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1727,7 +1734,8 @@
     "The two pullers pull slowly and equally, at an angle chosen so that the closing arrow is exactly the width of the basin.",
     "Use a rubber band in each thread as a gauge, so that both pullers know how hard they pull, and plan the arrows to a scale."
    ],
-   "your_turn": "Design your own way to bring the tub to the dock with two threads. How did you plan your arrows? What did you give up to get it? Is there one best plan?"
+   "your_turn": "Design your own way to bring the tub to the dock with two threads. How did you plan your arrows? What did you give up to get it? Is there one best plan?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Steer the tub to the dock: two threads, no touching\": large basin or bucket of water, small plastic tub or lid that floats, two threads of 60 centimetres, masking tape, towel, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
