@@ -1,6 +1,50 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.day-night-seasons.time-zones.L5/expl.0.webp",
+  "drawn": true
+ },
+ "setup.e2.0": {
+  "src": "media/img/sci.day-night-seasons.time-zones.L5/setup.e2.0.webp",
+  "drawn": true
+ },
+ "setup.e2.2": {
+  "src": "media/img/sci.day-night-seasons.time-zones.L5/setup.e2.2.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.day-night-seasons.time-zones.L5/summary.webp",
+  "drawn": true
+ },
+ "term.1": {
+  "src": "media/img/sci.day-night-seasons.time-zones.L5/term.1.webp",
+  "drawn": true
+ },
+ "term.14": {
+  "src": "media/img/sci.day-night-seasons.time-zones.L5/term.14.webp",
+  "drawn": true
+ },
+ "term.19": {
+  "src": "media/img/sci.day-night-seasons.time-zones.L5/term.19.webp",
+  "drawn": true
+ },
+ "term.38": {
+  "src": "media/img/sci.day-night-seasons.time-zones.L5/term.38.webp",
+  "drawn": true
+ },
+ "term.48": {
+  "src": "media/img/sci.day-night-seasons.time-zones.L5/term.48.webp",
+  "drawn": true
+ },
+ "term.49": {
+  "src": "media/img/sci.day-night-seasons.time-zones.L5/term.49.webp",
+  "drawn": true
+ },
+ "term.50": {
+  "src": "media/img/sci.day-night-seasons.time-zones.L5/term.50.webp",
+  "drawn": true
+ },
+ "term.8": {
+  "src": "media/img/sci.day-night-seasons.time-zones.L5/term.8.webp",
   "drawn": true
  }
 }

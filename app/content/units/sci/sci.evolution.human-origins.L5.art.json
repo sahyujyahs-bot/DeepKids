@@ -1,6 +1,42 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.evolution.human-origins.L5/expl.0.webp",
+  "drawn": true
+ },
+ "expl.5": {
+  "src": "media/img/sci.evolution.human-origins.L5/expl.5.webp",
+  "drawn": true
+ },
+ "setup.e1.0": {
+  "src": "media/img/sci.evolution.human-origins.L5/setup.e1.0.webp",
+  "drawn": true
+ },
+ "setup.e1.2": {
+  "src": "media/img/sci.evolution.human-origins.L5/setup.e1.2.webp",
+  "drawn": true
+ },
+ "setup.e2.0": {
+  "src": "media/img/sci.evolution.human-origins.L5/setup.e2.0.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.evolution.human-origins.L5/summary.webp",
   "credit": "120 · CC BY 2.5 · Wikimedia Commons"
+ },
+ "term.5": {
+  "src": "media/img/sci.evolution.human-origins.L5/term.5.webp",
+  "drawn": true
+ },
+ "term.6": {
+  "src": "media/img/sci.evolution.human-origins.L5/term.6.webp",
+  "drawn": true
+ },
+ "term.8": {
+  "src": "media/img/sci.evolution.human-origins.L5/term.8.webp",
+  "drawn": true
+ },
+ "term.9": {
+  "src": "media/img/sci.evolution.human-origins.L5/term.9.webp",
+  "drawn": true
  }
 }

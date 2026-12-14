@@ -1,6 +1,66 @@
 {
+ "expl.1": {
+  "src": "media/img/sci.food.junk-food.L5/expl.1.webp",
+  "drawn": true
+ },
+ "setup.e1.0": {
+  "src": "media/img/sci.food.junk-food.L5/setup.e1.0.webp",
+  "drawn": true
+ },
+ "setup.e1.2": {
+  "src": "media/img/sci.food.junk-food.L5/setup.e1.2.webp",
+  "drawn": true
+ },
+ "setup.e1.3": {
+  "src": "media/img/sci.food.junk-food.L5/setup.e1.3.webp",
+  "drawn": true
+ },
+ "setup.e2.0": {
+  "src": "media/img/sci.food.junk-food.L5/setup.e2.0.webp",
+  "drawn": true
+ },
+ "setup.e2.2": {
+  "src": "media/img/sci.food.junk-food.L5/setup.e2.2.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.food.junk-food.L5/summary.webp",
   "credit": "Tim Reckmann from Hamm, Deutschland · CC BY 2.0 · Wikimedia Commons"
+ },
+ "term.0": {
+  "src": "media/img/sci.food.junk-food.L5/term.0.webp",
+  "drawn": true
+ },
+ "term.10": {
+  "src": "media/img/sci.food.junk-food.L5/term.10.webp",
+  "drawn": true
+ },
+ "term.17": {
+  "src": "media/img/sci.food.junk-food.L5/term.17.webp",
+  "drawn": true
+ },
+ "term.29": {
+  "src": "media/img/sci.food.junk-food.L5/term.29.webp",
+  "drawn": true
+ },
+ "term.30": {
+  "src": "media/img/sci.food.junk-food.L5/term.30.webp",
+  "drawn": true
+ },
+ "term.31": {
+  "src": "media/img/sci.food.junk-food.L5/term.31.webp",
+  "drawn": true
+ },
+ "term.33": {
+  "src": "media/img/sci.food.junk-food.L5/term.33.webp",
+  "drawn": true
+ },
+ "term.6": {
+  "src": "media/img/sci.food.junk-food.L5/term.6.webp",
+  "drawn": true
+ },
+ "term.7": {
+  "src": "media/img/sci.food.junk-food.L5/term.7.webp",
+  "drawn": true
  }
 }

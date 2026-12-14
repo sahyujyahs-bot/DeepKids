@@ -1,4 +1,12 @@
 {
+ "expl.10": {
+  "src": "media/img/sci.animal-behaviour.animal-communication.L5/expl.10.webp",
+  "drawn": true
+ },
+ "expl.11": {
+  "src": "media/img/sci.animal-behaviour.animal-communication.L5/expl.11.webp",
+  "drawn": true
+ },
  "expl.12": {
   "src": "media/img/sci.animal-behaviour.animal-communication.L5/expl.12.webp",
   "drawn": true
@@ -11,12 +19,88 @@
   "src": "media/img/sci.animal-behaviour.animal-communication.L5/expl.5.webp",
   "drawn": true
  },
+ "expl.6": {
+  "src": "media/img/sci.animal-behaviour.animal-communication.L5/expl.6.webp",
+  "drawn": true
+ },
  "setup.e1.1": {
   "src": "media/img/sci.animal-behaviour.animal-communication.L5/setup.e1.1.webp",
   "drawn": true
  },
  "setup.e1.2": {
   "src": "media/img/sci.animal-behaviour.animal-communication.L5/setup.e1.2.webp",
+  "drawn": true
+ },
+ "setup.e2.0": {
+  "src": "media/img/sci.animal-behaviour.animal-communication.L5/setup.e2.0.webp",
+  "drawn": true
+ },
+ "story.3": {
+  "src": "media/img/sci.animal-behaviour.animal-communication.L5/story.3.webp",
+  "drawn": true
+ },
+ "summary": {
+  "src": "media/img/sci.animal-behaviour.animal-communication.L5/summary.webp",
+  "drawn": true
+ },
+ "term.0": {
+  "src": "media/img/sci.animal-behaviour.animal-communication.L5/term.0.webp",
+  "drawn": true
+ },
+ "term.1": {
+  "src": "media/img/sci.animal-behaviour.animal-communication.L5/term.1.webp",
+  "drawn": true
+ },
+ "term.11": {
+  "src": "media/img/sci.animal-behaviour.animal-communication.L5/term.11.webp",
+  "drawn": true
+ },
+ "term.12": {
+  "src": "media/img/sci.animal-behaviour.animal-communication.L5/term.12.webp",
+  "drawn": true
+ },
+ "term.14": {
+  "src": "media/img/sci.animal-behaviour.animal-communication.L5/term.14.webp",
+  "drawn": true
+ },
+ "term.15": {
+  "src": "media/img/sci.animal-behaviour.animal-communication.L5/term.15.webp",
+  "drawn": true
+ },
+ "term.16": {
+  "src": "media/img/sci.animal-behaviour.animal-communication.L5/term.16.webp",
+  "drawn": true
+ },
+ "term.19": {
+  "src": "media/img/sci.animal-behaviour.animal-communication.L5/term.19.webp",
+  "drawn": true
+ },
+ "term.2": {
+  "src": "media/img/sci.animal-behaviour.animal-communication.L5/term.2.webp",
+  "drawn": true
+ },
+ "term.20": {
+  "src": "media/img/sci.animal-behaviour.animal-communication.L5/term.20.webp",
+  "drawn": true
+ },
+ "term.21": {
+  "src": "media/img/sci.animal-behaviour.animal-communication.L5/term.21.webp",
+  "drawn": true
+ },
+ "term.24": {
+  "src": "media/img/sci.animal-behaviour.animal-communication.L5/term.24.webp",
+  "drawn": true
+ },
+ "term.26": {
+  "src": "media/img/sci.animal-behaviour.animal-communication.L5/term.26.webp",
+  "drawn": true
+ },
+ "term.5": {
+  "src": "media/img/sci.animal-behaviour.animal-communication.L5/term.5.webp",
+  "drawn": true
+ },
+ "term.9": {
+  "src": "media/img/sci.animal-behaviour.animal-communication.L5/term.9.webp",
   "drawn": true
  }
 }

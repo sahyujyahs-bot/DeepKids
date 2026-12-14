@@ -1,6 +1,46 @@
 {
+ "expl.1": {
+  "src": "media/img/sci.ecology.how-ecosystems-change.L5/expl.1.webp",
+  "drawn": true
+ },
+ "expl.4": {
+  "src": "media/img/sci.ecology.how-ecosystems-change.L5/expl.4.webp",
+  "drawn": true
+ },
+ "setup.e1.0": {
+  "src": "media/img/sci.ecology.how-ecosystems-change.L5/setup.e1.0.webp",
+  "drawn": true
+ },
+ "setup.e1.2": {
+  "src": "media/img/sci.ecology.how-ecosystems-change.L5/setup.e1.2.webp",
+  "drawn": true
+ },
+ "setup.e2.0": {
+  "src": "media/img/sci.ecology.how-ecosystems-change.L5/setup.e2.0.webp",
+  "drawn": true
+ },
+ "setup.e2.1": {
+  "src": "media/img/sci.ecology.how-ecosystems-change.L5/setup.e2.1.webp",
+  "drawn": true
+ },
+ "setup.e2.2": {
+  "src": "media/img/sci.ecology.how-ecosystems-change.L5/setup.e2.2.webp",
+  "drawn": true
+ },
+ "setup.e2.3": {
+  "src": "media/img/sci.ecology.how-ecosystems-change.L5/setup.e2.3.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.ecology.how-ecosystems-change.L5/summary.webp",
   "credit": "Hannu · Public domain · Wikimedia Commons"
+ },
+ "term.17": {
+  "src": "media/img/sci.ecology.how-ecosystems-change.L5/term.17.webp",
+  "drawn": true
+ },
+ "term.2": {
+  "src": "media/img/sci.ecology.how-ecosystems-change.L5/term.2.webp",
+  "drawn": true
  }
 }

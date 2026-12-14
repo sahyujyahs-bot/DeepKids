@@ -1,10 +1,22 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.chemistry.equilibrium.L5/expl.0.webp",
+  "drawn": true
+ },
  "expl.1": {
   "src": "media/img/sci.chemistry.equilibrium.L5/expl.1.webp",
   "drawn": true
  },
+ "expl.10": {
+  "src": "media/img/sci.chemistry.equilibrium.L5/expl.10.webp",
+  "drawn": true
+ },
  "expl.11": {
   "src": "media/img/sci.chemistry.equilibrium.L5/expl.11.webp",
+  "drawn": true
+ },
+ "expl.16": {
+  "src": "media/img/sci.chemistry.equilibrium.L5/expl.16.webp",
   "drawn": true
  },
  "expl.2": {
@@ -15,12 +27,52 @@
   "src": "media/img/sci.chemistry.equilibrium.L5/expl.4.webp",
   "drawn": true
  },
+ "expl.5": {
+  "src": "media/img/sci.chemistry.equilibrium.L5/expl.5.webp",
+  "drawn": true
+ },
+ "intro": {
+  "src": "media/img/sci.chemistry.equilibrium.L5/intro.webp",
+  "drawn": true
+ },
+ "roots.0": {
+  "src": "media/img/sci.chemistry.equilibrium.L5/roots.0.webp",
+  "drawn": true
+ },
  "setup.e1.0": {
   "src": "media/img/sci.chemistry.equilibrium.L5/setup.e1.0.webp",
   "drawn": true
  },
  "setup.e1.1": {
   "src": "media/img/sci.chemistry.equilibrium.L5/setup.e1.1.webp",
+  "drawn": true
+ },
+ "setup.e2.0": {
+  "src": "media/img/sci.chemistry.equilibrium.L5/setup.e2.0.webp",
+  "drawn": true
+ },
+ "setup.e2.1": {
+  "src": "media/img/sci.chemistry.equilibrium.L5/setup.e2.1.webp",
+  "drawn": true
+ },
+ "term.11": {
+  "src": "media/img/sci.chemistry.equilibrium.L5/term.11.webp",
+  "drawn": true
+ },
+ "term.12": {
+  "src": "media/img/sci.chemistry.equilibrium.L5/term.12.webp",
+  "drawn": true
+ },
+ "term.26": {
+  "src": "media/img/sci.chemistry.equilibrium.L5/term.26.webp",
+  "drawn": true
+ },
+ "term.3": {
+  "src": "media/img/sci.chemistry.equilibrium.L5/term.3.webp",
+  "drawn": true
+ },
+ "term.5": {
+  "src": "media/img/sci.chemistry.equilibrium.L5/term.5.webp",
   "drawn": true
  }
 }

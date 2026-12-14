@@ -191,8 +191,16 @@
   "src": "media/img/sci.body.digestion.L5/term.14.webp",
   "drawn": true
  },
+ "term.18": {
+  "src": "media/img/sci.body.digestion.L5/term.18.webp",
+  "drawn": true
+ },
  "term.2": {
   "src": "media/img/sci.body.digestion.L5/term.2.webp",
+  "drawn": true
+ },
+ "term.20": {
+  "src": "media/img/sci.body.digestion.L5/term.20.webp",
   "drawn": true
  },
  "term.3": {
@@ -213,6 +221,14 @@
  },
  "term.7": {
   "src": "media/img/sci.body.digestion.L5/term.7.webp",
+  "drawn": true
+ },
+ "term.8": {
+  "src": "media/img/sci.body.digestion.L5/term.8.webp",
+  "drawn": true
+ },
+ "term.9": {
+  "src": "media/img/sci.body.digestion.L5/term.9.webp",
   "drawn": true
  }
 }

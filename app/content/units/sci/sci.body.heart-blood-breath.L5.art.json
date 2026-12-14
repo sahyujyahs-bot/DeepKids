@@ -7,6 +7,10 @@
   "src": "media/img/sci.body.heart-blood-breath.L5/expl.10.webp",
   "drawn": true
  },
+ "expl.15": {
+  "src": "media/img/sci.body.heart-blood-breath.L5/expl.15.webp",
+  "drawn": true
+ },
  "expl.3": {
   "src": "media/img/sci.body.heart-blood-breath.L5/expl.3.webp",
   "drawn": true
@@ -15,8 +19,60 @@
   "src": "media/img/sci.body.heart-blood-breath.L5/expl.9.webp",
   "drawn": true
  },
+ "setup.e1.0": {
+  "src": "media/img/sci.body.heart-blood-breath.L5/setup.e1.0.webp",
+  "drawn": true
+ },
+ "setup.e1.1": {
+  "src": "media/img/sci.body.heart-blood-breath.L5/setup.e1.1.webp",
+  "drawn": true
+ },
+ "story.6": {
+  "src": "media/img/sci.body.heart-blood-breath.L5/story.6.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.body.heart-blood-breath.L5/summary.webp",
   "credit": "Jerm · CC BY 2.5 · Wikimedia Commons"
+ },
+ "term.15": {
+  "src": "media/img/sci.body.heart-blood-breath.L5/term.15.webp",
+  "drawn": true
+ },
+ "term.16": {
+  "src": "media/img/sci.body.heart-blood-breath.L5/term.16.webp",
+  "drawn": true
+ },
+ "term.17": {
+  "src": "media/img/sci.body.heart-blood-breath.L5/term.17.webp",
+  "drawn": true
+ },
+ "term.18": {
+  "src": "media/img/sci.body.heart-blood-breath.L5/term.18.webp",
+  "drawn": true
+ },
+ "term.19": {
+  "src": "media/img/sci.body.heart-blood-breath.L5/term.19.webp",
+  "drawn": true
+ },
+ "term.2": {
+  "src": "media/img/sci.body.heart-blood-breath.L5/term.2.webp",
+  "drawn": true
+ },
+ "term.20": {
+  "src": "media/img/sci.body.heart-blood-breath.L5/term.20.webp",
+  "drawn": true
+ },
+ "term.5": {
+  "src": "media/img/sci.body.heart-blood-breath.L5/term.5.webp",
+  "drawn": true
+ },
+ "term.6": {
+  "src": "media/img/sci.body.heart-blood-breath.L5/term.6.webp",
+  "drawn": true
+ },
+ "term.7": {
+  "src": "media/img/sci.body.heart-blood-breath.L5/term.7.webp",
+  "drawn": true
  }
 }

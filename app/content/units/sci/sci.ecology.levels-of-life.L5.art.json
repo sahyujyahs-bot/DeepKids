@@ -1,6 +1,62 @@
 {
+ "expl.1": {
+  "src": "media/img/sci.ecology.levels-of-life.L5/expl.1.webp",
+  "drawn": true
+ },
+ "expl.11": {
+  "src": "media/img/sci.ecology.levels-of-life.L5/expl.11.webp",
+  "drawn": true
+ },
+ "expl.3": {
+  "src": "media/img/sci.ecology.levels-of-life.L5/expl.3.webp",
+  "drawn": true
+ },
+ "expl.5": {
+  "src": "media/img/sci.ecology.levels-of-life.L5/expl.5.webp",
+  "drawn": true
+ },
+ "expl.9": {
+  "src": "media/img/sci.ecology.levels-of-life.L5/expl.9.webp",
+  "drawn": true
+ },
+ "setup.e1.0": {
+  "src": "media/img/sci.ecology.levels-of-life.L5/setup.e1.0.webp",
+  "drawn": true
+ },
+ "setup.e1.1": {
+  "src": "media/img/sci.ecology.levels-of-life.L5/setup.e1.1.webp",
+  "drawn": true
+ },
+ "setup.e2.0": {
+  "src": "media/img/sci.ecology.levels-of-life.L5/setup.e2.0.webp",
+  "drawn": true
+ },
+ "setup.e2.1": {
+  "src": "media/img/sci.ecology.levels-of-life.L5/setup.e2.1.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.ecology.levels-of-life.L5/summary.webp",
   "credit": "explorebiology · CC BY 4.0 · Wikimedia Commons"
+ },
+ "term.13": {
+  "src": "media/img/sci.ecology.levels-of-life.L5/term.13.webp",
+  "drawn": true
+ },
+ "term.15": {
+  "src": "media/img/sci.ecology.levels-of-life.L5/term.15.webp",
+  "drawn": true
+ },
+ "term.16": {
+  "src": "media/img/sci.ecology.levels-of-life.L5/term.16.webp",
+  "drawn": true
+ },
+ "term.5": {
+  "src": "media/img/sci.ecology.levels-of-life.L5/term.5.webp",
+  "drawn": true
+ },
+ "term.6": {
+  "src": "media/img/sci.ecology.levels-of-life.L5/term.6.webp",
+  "drawn": true
  }
 }

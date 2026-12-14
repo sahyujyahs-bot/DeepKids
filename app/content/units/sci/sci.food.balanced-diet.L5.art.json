@@ -1,4 +1,8 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.food.balanced-diet.L5/expl.0.webp",
+  "drawn": true
+ },
  "setup.a1.0": {
   "src": "media/img/sci.food.balanced-diet.L5/setup.a1.0.webp",
   "drawn": true
@@ -138,5 +142,45 @@
  "summary": {
   "src": "media/img/sci.food.balanced-diet.L5/summary.webp",
   "credit": "GracinhaMarco Abundo · CC BY 2.0 · Wikimedia Commons"
+ },
+ "term.0": {
+  "src": "media/img/sci.food.balanced-diet.L5/term.0.webp",
+  "drawn": true
+ },
+ "term.1": {
+  "src": "media/img/sci.food.balanced-diet.L5/term.1.webp",
+  "drawn": true
+ },
+ "term.16": {
+  "src": "media/img/sci.food.balanced-diet.L5/term.16.webp",
+  "drawn": true
+ },
+ "term.19": {
+  "src": "media/img/sci.food.balanced-diet.L5/term.19.webp",
+  "drawn": true
+ },
+ "term.20": {
+  "src": "media/img/sci.food.balanced-diet.L5/term.20.webp",
+  "drawn": true
+ },
+ "term.21": {
+  "src": "media/img/sci.food.balanced-diet.L5/term.21.webp",
+  "drawn": true
+ },
+ "term.23": {
+  "src": "media/img/sci.food.balanced-diet.L5/term.23.webp",
+  "drawn": true
+ },
+ "term.3": {
+  "src": "media/img/sci.food.balanced-diet.L5/term.3.webp",
+  "drawn": true
+ },
+ "term.5": {
+  "src": "media/img/sci.food.balanced-diet.L5/term.5.webp",
+  "drawn": true
+ },
+ "term.8": {
+  "src": "media/img/sci.food.balanced-diet.L5/term.8.webp",
+  "drawn": true
  }
 }

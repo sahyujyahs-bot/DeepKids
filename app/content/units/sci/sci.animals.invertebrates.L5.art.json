@@ -7,6 +7,10 @@
   "src": "media/img/sci.animals.invertebrates.L5/expl.11.webp",
   "drawn": true
  },
+ "expl.2": {
+  "src": "media/img/sci.animals.invertebrates.L5/expl.2.webp",
+  "drawn": true
+ },
  "expl.3": {
   "src": "media/img/sci.animals.invertebrates.L5/expl.3.webp",
   "drawn": true
@@ -15,8 +19,52 @@
   "src": "media/img/sci.animals.invertebrates.L5/expl.8.webp",
   "drawn": true
  },
+ "setup.e1.0": {
+  "src": "media/img/sci.animals.invertebrates.L5/setup.e1.0.webp",
+  "drawn": true
+ },
+ "setup.e2.0": {
+  "src": "media/img/sci.animals.invertebrates.L5/setup.e2.0.webp",
+  "drawn": true
+ },
+ "setup.e2.2": {
+  "src": "media/img/sci.animals.invertebrates.L5/setup.e2.2.webp",
+  "drawn": true
+ },
+ "setup.e3.0": {
+  "src": "media/img/sci.animals.invertebrates.L5/setup.e3.0.webp",
+  "drawn": true
+ },
+ "setup.e3.2": {
+  "src": "media/img/sci.animals.invertebrates.L5/setup.e3.2.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.animals.invertebrates.L5/summary.webp",
+  "drawn": true
+ },
+ "term.15": {
+  "src": "media/img/sci.animals.invertebrates.L5/term.15.webp",
+  "drawn": true
+ },
+ "term.18": {
+  "src": "media/img/sci.animals.invertebrates.L5/term.18.webp",
+  "drawn": true
+ },
+ "term.19": {
+  "src": "media/img/sci.animals.invertebrates.L5/term.19.webp",
+  "drawn": true
+ },
+ "term.5": {
+  "src": "media/img/sci.animals.invertebrates.L5/term.5.webp",
+  "drawn": true
+ },
+ "term.7": {
+  "src": "media/img/sci.animals.invertebrates.L5/term.7.webp",
+  "drawn": true
+ },
+ "term.8": {
+  "src": "media/img/sci.animals.invertebrates.L5/term.8.webp",
   "drawn": true
  }
 }
