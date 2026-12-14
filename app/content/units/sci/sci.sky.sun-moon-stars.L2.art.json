@@ -1,4 +1,40 @@
 {
+ "expl.2": {
+  "src": "media/img/sci.sky.sun-moon-stars.L2/expl.2.webp",
+  "drawn": true
+ },
+ "expl.3": {
+  "src": "media/img/sci.sky.sun-moon-stars.L2/expl.3.webp",
+  "drawn": true
+ },
+ "expl.5": {
+  "src": "media/img/sci.sky.sun-moon-stars.L2/expl.5.webp",
+  "drawn": true
+ },
+ "expl.7": {
+  "src": "media/img/sci.sky.sun-moon-stars.L2/expl.7.webp",
+  "drawn": true
+ },
+ "setup.e1.0": {
+  "src": "media/img/sci.sky.sun-moon-stars.L2/setup.e1.0.webp",
+  "drawn": true
+ },
+ "setup.e1.2": {
+  "src": "media/img/sci.sky.sun-moon-stars.L2/setup.e1.2.webp",
+  "drawn": true
+ },
+ "setup.e2.0": {
+  "src": "media/img/sci.sky.sun-moon-stars.L2/setup.e2.0.webp",
+  "drawn": true
+ },
+ "setup.e2.1": {
+  "src": "media/img/sci.sky.sun-moon-stars.L2/setup.e2.1.webp",
+  "drawn": true
+ },
+ "setup.e2.2": {
+  "src": "media/img/sci.sky.sun-moon-stars.L2/setup.e2.2.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.sky.sun-moon-stars.L2/summary.webp",
   "credit": "Alexey Elfimov · CC BY 3.0 · Wikimedia Commons"
@@ -17,6 +53,10 @@
  },
  "term.13": {
   "src": "media/img/sci.sky.sun-moon-stars.L2/term.13.webp",
+  "drawn": true
+ },
+ "term.14": {
+  "src": "media/img/sci.sky.sun-moon-stars.L2/term.14.webp",
   "drawn": true
  },
  "term.15": {
@@ -49,6 +89,14 @@
  },
  "term.22": {
   "src": "media/img/sci.sky.sun-moon-stars.L2/term.22.webp",
+  "drawn": true
+ },
+ "term.23": {
+  "src": "media/img/sci.sky.sun-moon-stars.L2/term.23.webp",
+  "drawn": true
+ },
+ "term.24": {
+  "src": "media/img/sci.sky.sun-moon-stars.L2/term.24.webp",
   "drawn": true
  },
  "term.26": {

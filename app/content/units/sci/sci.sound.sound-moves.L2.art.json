@@ -1,6 +1,34 @@
 {
+ "setup.e1.0": {
+  "src": "media/img/sci.sound.sound-moves.L2/setup.e1.0.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.sound.sound-moves.L2/summary.webp",
+  "drawn": true
+ },
+ "term.10": {
+  "src": "media/img/sci.sound.sound-moves.L2/term.10.webp",
+  "drawn": true
+ },
+ "term.11": {
+  "src": "media/img/sci.sound.sound-moves.L2/term.11.webp",
+  "drawn": true
+ },
+ "term.16": {
+  "src": "media/img/sci.sound.sound-moves.L2/term.16.webp",
+  "drawn": true
+ },
+ "term.19": {
+  "src": "media/img/sci.sound.sound-moves.L2/term.19.webp",
+  "drawn": true
+ },
+ "term.20": {
+  "src": "media/img/sci.sound.sound-moves.L2/term.20.webp",
+  "drawn": true
+ },
+ "term.6": {
+  "src": "media/img/sci.sound.sound-moves.L2/term.6.webp",
   "drawn": true
  }
 }

@@ -1,10 +1,26 @@
 {
+ "setup.e1.2": {
+  "src": "media/img/sci.community.neighbourhood-and-help.L2/setup.e1.2.webp",
+  "drawn": true
+ },
+ "setup.e2.1": {
+  "src": "media/img/sci.community.neighbourhood-and-help.L2/setup.e2.1.webp",
+  "drawn": true
+ },
+ "summary": {
+  "src": "media/img/sci.community.neighbourhood-and-help.L2/summary.webp",
+  "drawn": true
+ },
  "term.13": {
   "src": "media/img/sci.community.neighbourhood-and-help.L2/term.13.webp",
   "drawn": true
  },
  "term.16": {
   "src": "media/img/sci.community.neighbourhood-and-help.L2/term.16.webp",
+  "drawn": true
+ },
+ "term.17": {
+  "src": "media/img/sci.community.neighbourhood-and-help.L2/term.17.webp",
   "drawn": true
  },
  "term.19": {
@@ -31,6 +47,10 @@
   "src": "media/img/sci.community.neighbourhood-and-help.L2/term.25.webp",
   "drawn": true
  },
+ "term.26": {
+  "src": "media/img/sci.community.neighbourhood-and-help.L2/term.26.webp",
+  "drawn": true
+ },
  "term.29": {
   "src": "media/img/sci.community.neighbourhood-and-help.L2/term.29.webp",
   "drawn": true
@@ -43,8 +63,12 @@
   "src": "media/img/sci.community.neighbourhood-and-help.L2/term.4.webp",
   "drawn": true
  },
- "summary": {
-  "src": "media/img/sci.community.neighbourhood-and-help.L2/summary.webp",
+ "term.40": {
+  "src": "media/img/sci.community.neighbourhood-and-help.L2/term.40.webp",
+  "drawn": true
+ },
+ "term.5": {
+  "src": "media/img/sci.community.neighbourhood-and-help.L2/term.5.webp",
   "drawn": true
  }
 }

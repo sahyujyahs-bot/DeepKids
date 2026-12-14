@@ -19,6 +19,22 @@
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/intro.webp",
   "drawn": true
  },
+ "setup.e2.0": {
+  "src": "media/img/sci.how-we-know.models-and-diagrams.L3/setup.e2.0.webp",
+  "drawn": true
+ },
+ "setup.e3.0": {
+  "src": "media/img/sci.how-we-know.models-and-diagrams.L3/setup.e3.0.webp",
+  "drawn": true
+ },
+ "setup.e3.1": {
+  "src": "media/img/sci.how-we-know.models-and-diagrams.L3/setup.e3.1.webp",
+  "drawn": true
+ },
+ "summary": {
+  "src": "media/img/sci.how-we-know.models-and-diagrams.L3/summary.webp",
+  "drawn": true
+ },
  "term.0": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/term.0.webp",
   "drawn": true
@@ -45,6 +61,10 @@
  },
  "term.14": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/term.14.webp",
+  "drawn": true
+ },
+ "term.18": {
+  "src": "media/img/sci.how-we-know.models-and-diagrams.L3/term.18.webp",
   "drawn": true
  },
  "term.21": {
@@ -87,6 +107,10 @@
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/term.3.webp",
   "drawn": true
  },
+ "term.30": {
+  "src": "media/img/sci.how-we-know.models-and-diagrams.L3/term.30.webp",
+  "drawn": true
+ },
  "term.31": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/term.31.webp",
   "drawn": true
@@ -125,10 +149,6 @@
  },
  "term.9": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/term.9.webp",
-  "drawn": true
- },
- "summary": {
-  "src": "media/img/sci.how-we-know.models-and-diagrams.L3/summary.webp",
   "drawn": true
  }
 }

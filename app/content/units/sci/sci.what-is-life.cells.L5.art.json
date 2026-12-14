@@ -1,6 +1,26 @@
 {
+ "expl.2": {
+  "src": "media/img/sci.what-is-life.cells.L5/expl.2.webp",
+  "drawn": true
+ },
+ "expl.4": {
+  "src": "media/img/sci.what-is-life.cells.L5/expl.4.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.what-is-life.cells.L5/summary.webp",
+  "drawn": true
+ },
+ "term.5": {
+  "src": "media/img/sci.what-is-life.cells.L5/term.5.webp",
+  "drawn": true
+ },
+ "term.6": {
+  "src": "media/img/sci.what-is-life.cells.L5/term.6.webp",
+  "drawn": true
+ },
+ "term.7": {
+  "src": "media/img/sci.what-is-life.cells.L5/term.7.webp",
   "drawn": true
  }
 }

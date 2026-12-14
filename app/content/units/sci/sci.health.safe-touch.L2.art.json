@@ -1,6 +1,30 @@
 {
+ "expl.13": {
+  "src": "media/img/sci.health.safe-touch.L2/expl.13.webp",
+  "drawn": true
+ },
+ "setup.e1.0": {
+  "src": "media/img/sci.health.safe-touch.L2/setup.e1.0.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.health.safe-touch.L2/summary.webp",
+  "drawn": true
+ },
+ "term.15": {
+  "src": "media/img/sci.health.safe-touch.L2/term.15.webp",
+  "drawn": true
+ },
+ "term.24": {
+  "src": "media/img/sci.health.safe-touch.L2/term.24.webp",
+  "drawn": true
+ },
+ "term.25": {
+  "src": "media/img/sci.health.safe-touch.L2/term.25.webp",
+  "drawn": true
+ },
+ "term.26": {
+  "src": "media/img/sci.health.safe-touch.L2/term.26.webp",
   "drawn": true
  }
 }

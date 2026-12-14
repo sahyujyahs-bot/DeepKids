@@ -183,6 +183,14 @@
   "src": "media/img/sci.making-things.houses-and-shelter.L3/setup.g2.1.webp",
   "drawn": true
  },
+ "setup.old1.0": {
+  "src": "media/img/sci.making-things.houses-and-shelter.L3/setup.old1.0.webp",
+  "drawn": true
+ },
+ "setup.old1.2": {
+  "src": "media/img/sci.making-things.houses-and-shelter.L3/setup.old1.2.webp",
+  "drawn": true
+ },
  "setup.p1.0": {
   "src": "media/img/sci.making-things.houses-and-shelter.L3/setup.p1.0.webp",
   "drawn": true
@@ -213,6 +221,10 @@
  },
  "term.11": {
   "src": "media/img/sci.making-things.houses-and-shelter.L3/term.11.webp",
+  "drawn": true
+ },
+ "term.13": {
+  "src": "media/img/sci.making-things.houses-and-shelter.L3/term.13.webp",
   "drawn": true
  },
  "term.2": {
