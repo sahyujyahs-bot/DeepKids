@@ -23,6 +23,10 @@
   "src": "media/img/sci.animal-behaviour.foraging-and-survival.L5/setup.e1.2.webp",
   "drawn": true
  },
+ "term.11": {
+  "src": "media/img/sci.animal-behaviour.foraging-and-survival.L5/term.11.webp",
+  "credit": "Ramesh Shenai, CC BY, via iNaturalist"
+ },
  "term.12": {
   "src": "media/img/sci.animal-behaviour.foraging-and-survival.L5/term.12.webp",
   "drawn": true
@@ -34,6 +38,10 @@
  "term.15": {
   "src": "media/img/sci.animal-behaviour.foraging-and-survival.L5/term.15.webp",
   "drawn": true
+ },
+ "term.2": {
+  "src": "media/img/sci.animal-behaviour.foraging-and-survival.L5/term.2.webp",
+  "credit": "Dr. Alexey Yakovlev, CC BY, via iNaturalist"
  },
  "term.20": {
   "src": "media/img/sci.animal-behaviour.foraging-and-survival.L5/term.20.webp",
@@ -86,5 +94,9 @@
  "term.8": {
   "src": "media/img/sci.animal-behaviour.foraging-and-survival.L5/term.8.webp",
   "drawn": true
+ },
+ "term.9": {
+  "src": "media/img/sci.animal-behaviour.foraging-and-survival.L5/term.9.webp",
+  "credit": "Afsar Nayakkan, CC BY, via iNaturalist"
  }
 }
