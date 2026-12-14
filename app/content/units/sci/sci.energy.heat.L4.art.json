@@ -1,4 +1,8 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.energy.heat.L4/expl.0.webp",
+  "drawn": true
+ },
  "expl.2": {
   "src": "media/img/sci.energy.heat.L4/expl.2.webp",
   "drawn": true
@@ -9,6 +13,10 @@
  },
  "expl.6": {
   "src": "media/img/sci.energy.heat.L4/expl.6.webp",
+  "drawn": true
+ },
+ "expl.8": {
+  "src": "media/img/sci.energy.heat.L4/expl.8.webp",
   "drawn": true
  },
  "intro": {
@@ -153,6 +161,10 @@
  },
  "term.0": {
   "src": "media/img/sci.energy.heat.L4/term.0.webp",
+  "drawn": true
+ },
+ "term.12": {
+  "src": "media/img/sci.energy.heat.L4/term.12.webp",
   "drawn": true
  },
  "term.13": {

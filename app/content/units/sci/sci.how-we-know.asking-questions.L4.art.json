@@ -1,4 +1,16 @@
 {
+ "expl.13": {
+  "src": "media/img/sci.how-we-know.asking-questions.L4/expl.13.webp",
+  "drawn": true
+ },
+ "expl.6": {
+  "src": "media/img/sci.how-we-know.asking-questions.L4/expl.6.webp",
+  "drawn": true
+ },
+ "expl.8": {
+  "src": "media/img/sci.how-we-know.asking-questions.L4/expl.8.webp",
+  "drawn": true
+ },
  "setup.a1.0": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/setup.a1.0.webp",
   "drawn": true
@@ -145,6 +157,10 @@
  },
  "summary": {
   "src": "media/img/sci.how-we-know.asking-questions.L4/summary.webp",
+  "drawn": true
+ },
+ "term.7": {
+  "src": "media/img/sci.how-we-know.asking-questions.L4/term.7.webp",
   "drawn": true
  }
 }

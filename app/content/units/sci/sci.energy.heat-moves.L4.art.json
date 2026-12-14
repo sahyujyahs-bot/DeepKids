@@ -1,6 +1,18 @@
 {
+ "expl.2": {
+  "src": "media/img/sci.energy.heat-moves.L4/expl.2.webp",
+  "drawn": true
+ },
  "expl.3": {
   "src": "media/img/sci.energy.heat-moves.L4/expl.3.webp",
+  "drawn": true
+ },
+ "expl.5": {
+  "src": "media/img/sci.energy.heat-moves.L4/expl.5.webp",
+  "drawn": true
+ },
+ "expl.6": {
+  "src": "media/img/sci.energy.heat-moves.L4/expl.6.webp",
   "drawn": true
  },
  "expl.8": {
@@ -185,6 +197,42 @@
  },
  "summary": {
   "src": "media/img/sci.energy.heat-moves.L4/summary.webp",
+  "drawn": true
+ },
+ "term.0": {
+  "src": "media/img/sci.energy.heat-moves.L4/term.0.webp",
+  "drawn": true
+ },
+ "term.1": {
+  "src": "media/img/sci.energy.heat-moves.L4/term.1.webp",
+  "drawn": true
+ },
+ "term.10": {
+  "src": "media/img/sci.energy.heat-moves.L4/term.10.webp",
+  "drawn": true
+ },
+ "term.11": {
+  "src": "media/img/sci.energy.heat-moves.L4/term.11.webp",
+  "drawn": true
+ },
+ "term.13": {
+  "src": "media/img/sci.energy.heat-moves.L4/term.13.webp",
+  "drawn": true
+ },
+ "term.14": {
+  "src": "media/img/sci.energy.heat-moves.L4/term.14.webp",
+  "drawn": true
+ },
+ "term.5": {
+  "src": "media/img/sci.energy.heat-moves.L4/term.5.webp",
+  "drawn": true
+ },
+ "term.6": {
+  "src": "media/img/sci.energy.heat-moves.L4/term.6.webp",
+  "drawn": true
+ },
+ "term.8": {
+  "src": "media/img/sci.energy.heat-moves.L4/term.8.webp",
   "drawn": true
  }
 }

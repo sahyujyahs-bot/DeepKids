@@ -1,4 +1,8 @@
 {
+ "expl.3": {
+  "src": "media/img/sci.ecology.cycles-and-decomposers.L4/expl.3.webp",
+  "drawn": true
+ },
  "flow.a1": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/flow.a1.webp",
   "drawn": true
@@ -147,6 +151,10 @@
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/setup.p1.3.webp",
   "drawn": true
  },
+ "summary": {
+  "src": "media/img/sci.ecology.cycles-and-decomposers.L4/summary.webp",
+  "credit": "NIAID · Public domain · Wikimedia Commons"
+ },
  "term.0": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/term.0.webp",
   "drawn": true
@@ -155,12 +163,12 @@
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/term.1.webp",
   "drawn": true
  },
+ "term.10": {
+  "src": "media/img/sci.ecology.cycles-and-decomposers.L4/term.10.webp",
+  "drawn": true
+ },
  "term.2": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/term.2.webp",
   "drawn": true
- },
- "summary": {
-  "src": "media/img/sci.ecology.cycles-and-decomposers.L4/summary.webp",
-  "credit": "NIAID · Public domain · Wikimedia Commons"
  }
 }

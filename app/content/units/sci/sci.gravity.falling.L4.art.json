@@ -1,4 +1,8 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.gravity.falling.L4/expl.0.webp",
+  "drawn": true
+ },
  "expl.2": {
   "src": "media/img/sci.gravity.falling.L4/expl.2.webp",
   "drawn": true
@@ -159,16 +163,32 @@
   "src": "media/img/sci.gravity.falling.L4/setup.p1.3.webp",
   "drawn": true
  },
+ "summary": {
+  "src": "media/img/sci.gravity.falling.L4/summary.webp",
+  "drawn": true
+ },
  "term.1": {
   "src": "media/img/sci.gravity.falling.L4/term.1.webp",
+  "drawn": true
+ },
+ "term.10": {
+  "src": "media/img/sci.gravity.falling.L4/term.10.webp",
   "drawn": true
  },
  "term.3": {
   "src": "media/img/sci.gravity.falling.L4/term.3.webp",
   "drawn": true
  },
- "summary": {
-  "src": "media/img/sci.gravity.falling.L4/summary.webp",
+ "term.7": {
+  "src": "media/img/sci.gravity.falling.L4/term.7.webp",
+  "drawn": true
+ },
+ "term.8": {
+  "src": "media/img/sci.gravity.falling.L4/term.8.webp",
+  "drawn": true
+ },
+ "term.9": {
+  "src": "media/img/sci.gravity.falling.L4/term.9.webp",
   "drawn": true
  }
 }

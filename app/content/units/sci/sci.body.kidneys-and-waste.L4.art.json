@@ -1,4 +1,20 @@
 {
+ "expl.10": {
+  "src": "media/img/sci.body.kidneys-and-waste.L4/expl.10.webp",
+  "drawn": true
+ },
+ "expl.3": {
+  "src": "media/img/sci.body.kidneys-and-waste.L4/expl.3.webp",
+  "drawn": true
+ },
+ "expl.4": {
+  "src": "media/img/sci.body.kidneys-and-waste.L4/expl.4.webp",
+  "drawn": true
+ },
+ "expl.5": {
+  "src": "media/img/sci.body.kidneys-and-waste.L4/expl.5.webp",
+  "drawn": true
+ },
  "setup.a1.0": {
   "src": "media/img/sci.body.kidneys-and-waste.L4/setup.a1.0.webp",
   "drawn": true
@@ -126,5 +142,37 @@
  "summary": {
   "src": "media/img/sci.body.kidneys-and-waste.L4/summary.webp",
   "credit": "BruceBlaus. When using this image in external sources it … · CC BY 3.0 · Wikimedia Commons"
+ },
+ "term.0": {
+  "src": "media/img/sci.body.kidneys-and-waste.L4/term.0.webp",
+  "drawn": true
+ },
+ "term.10": {
+  "src": "media/img/sci.body.kidneys-and-waste.L4/term.10.webp",
+  "drawn": true
+ },
+ "term.4": {
+  "src": "media/img/sci.body.kidneys-and-waste.L4/term.4.webp",
+  "drawn": true
+ },
+ "term.5": {
+  "src": "media/img/sci.body.kidneys-and-waste.L4/term.5.webp",
+  "drawn": true
+ },
+ "term.6": {
+  "src": "media/img/sci.body.kidneys-and-waste.L4/term.6.webp",
+  "drawn": true
+ },
+ "term.7": {
+  "src": "media/img/sci.body.kidneys-and-waste.L4/term.7.webp",
+  "drawn": true
+ },
+ "term.8": {
+  "src": "media/img/sci.body.kidneys-and-waste.L4/term.8.webp",
+  "drawn": true
+ },
+ "term.9": {
+  "src": "media/img/sci.body.kidneys-and-waste.L4/term.9.webp",
+  "drawn": true
  }
 }

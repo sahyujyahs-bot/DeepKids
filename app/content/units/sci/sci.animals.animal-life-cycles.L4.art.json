@@ -3,6 +3,10 @@
   "src": "media/img/sci.animals.animal-life-cycles.L4/expl.10.webp",
   "drawn": true
  },
+ "expl.3": {
+  "src": "media/img/sci.animals.animal-life-cycles.L4/expl.3.webp",
+  "drawn": true
+ },
  "flow.a1": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/flow.a1.webp",
   "drawn": true
@@ -135,6 +139,14 @@
   "src": "media/img/sci.animals.animal-life-cycles.L4/setup.p1.2.webp",
   "drawn": true
  },
+ "summary": {
+  "src": "media/img/sci.animals.animal-life-cycles.L4/summary.webp",
+  "credit": "Clinton & Charles Robertson from Del Rio, Texas & College… · CC BY 2.0 · Wikimedia Commons"
+ },
+ "term.0": {
+  "src": "media/img/sci.animals.animal-life-cycles.L4/term.0.webp",
+  "drawn": true
+ },
  "term.12": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/term.12.webp",
   "drawn": true
@@ -146,9 +158,5 @@
  "term.3": {
   "src": "media/img/sci.animals.animal-life-cycles.L4/term.3.webp",
   "drawn": true
- },
- "summary": {
-  "src": "media/img/sci.animals.animal-life-cycles.L4/summary.webp",
-  "credit": "Clinton & Charles Robertson from Del Rio, Texas & College… · CC BY 2.0 · Wikimedia Commons"
  }
 }

@@ -1,4 +1,20 @@
 {
+ "expl.1": {
+  "src": "media/img/sci.body.heart-blood-breath.L4/expl.1.webp",
+  "drawn": true
+ },
+ "expl.3": {
+  "src": "media/img/sci.body.heart-blood-breath.L4/expl.3.webp",
+  "drawn": true
+ },
+ "expl.4": {
+  "src": "media/img/sci.body.heart-blood-breath.L4/expl.4.webp",
+  "drawn": true
+ },
+ "expl.5": {
+  "src": "media/img/sci.body.heart-blood-breath.L4/expl.5.webp",
+  "drawn": true
+ },
  "expl.7": {
   "src": "media/img/sci.body.heart-blood-breath.L4/expl.7.webp",
   "drawn": true
@@ -163,13 +179,25 @@
   "src": "media/img/sci.body.heart-blood-breath.L4/setup.p1.2.webp",
   "drawn": true
  },
+ "summary": {
+  "src": "media/img/sci.body.heart-blood-breath.L4/summary.webp",
+  "credit": "Jerm · CC BY 2.5 · Wikimedia Commons"
+ },
  "term.0": {
   "src": "media/img/sci.body.heart-blood-breath.L4/term.0.webp",
+  "drawn": true
+ },
+ "term.1": {
+  "src": "media/img/sci.body.heart-blood-breath.L4/term.1.webp",
   "drawn": true
  },
  "term.10": {
   "src": "media/img/sci.body.heart-blood-breath.L4/term.10.webp",
   "credit": "OpenStax, Anatomy and Physiology (2013), CC BY 4.0, Figure 20.7"
+ },
+ "term.11": {
+  "src": "media/img/sci.body.heart-blood-breath.L4/term.11.webp",
+  "drawn": true
  },
  "term.12": {
   "src": "media/img/sci.body.heart-blood-breath.L4/term.12.webp",
@@ -179,12 +207,20 @@
   "src": "media/img/sci.body.heart-blood-breath.L4/term.13.webp",
   "credit": "OpenStax, Anatomy and Physiology (2013), CC BY 4.0, Figure 22.10"
  },
+ "term.14": {
+  "src": "media/img/sci.body.heart-blood-breath.L4/term.14.webp",
+  "drawn": true
+ },
  "term.15": {
   "src": "media/img/sci.body.heart-blood-breath.L4/term.15.webp",
   "drawn": true
  },
  "term.5": {
   "src": "media/img/sci.body.heart-blood-breath.L4/term.5.webp",
+  "drawn": true
+ },
+ "term.6": {
+  "src": "media/img/sci.body.heart-blood-breath.L4/term.6.webp",
   "drawn": true
  },
  "term.7": {
@@ -194,9 +230,5 @@
  "term.8": {
   "src": "media/img/sci.body.heart-blood-breath.L4/term.8.webp",
   "credit": "OpenStax, Biology (2013), CC BY 4.0, Figure 40.8"
- },
- "summary": {
-  "src": "media/img/sci.body.heart-blood-breath.L4/summary.webp",
-  "credit": "Jerm · CC BY 2.5 · Wikimedia Commons"
  }
 }

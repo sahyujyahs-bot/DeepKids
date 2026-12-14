@@ -11,6 +11,14 @@
   "src": "media/img/sci.habitats.habitats.L4/expl.11.webp",
   "drawn": true
  },
+ "expl.12": {
+  "src": "media/img/sci.habitats.habitats.L4/expl.12.webp",
+  "drawn": true
+ },
+ "expl.16": {
+  "src": "media/img/sci.habitats.habitats.L4/expl.16.webp",
+  "drawn": true
+ },
  "expl.3": {
   "src": "media/img/sci.habitats.habitats.L4/expl.3.webp",
   "drawn": true
@@ -21,6 +29,10 @@
  },
  "expl.8": {
   "src": "media/img/sci.habitats.habitats.L4/expl.8.webp",
+  "drawn": true
+ },
+ "summary": {
+  "src": "media/img/sci.habitats.habitats.L4/summary.webp",
   "drawn": true
  },
  "term.0": {
@@ -111,6 +123,10 @@
   "src": "media/img/sci.habitats.habitats.L4/term.36.webp",
   "drawn": true
  },
+ "term.37": {
+  "src": "media/img/sci.habitats.habitats.L4/term.37.webp",
+  "drawn": true
+ },
  "term.38": {
   "src": "media/img/sci.habitats.habitats.L4/term.38.webp",
   "drawn": true
@@ -121,6 +137,10 @@
  },
  "term.6": {
   "src": "media/img/sci.habitats.habitats.L4/term.6.webp",
+  "drawn": true
+ },
+ "term.7": {
+  "src": "media/img/sci.habitats.habitats.L4/term.7.webp",
   "drawn": true
  },
  "term.9": {
