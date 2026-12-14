@@ -99,6 +99,10 @@
   "src": "media/img/sci.what-is-life.signs-of-life.L1/setup.a5.0.webp",
   "drawn": true
  },
+ "setup.a5.1": {
+  "src": "media/img/sci.what-is-life.signs-of-life.L1/setup.a5.1.webp",
+  "drawn": true
+ },
  "setup.c1.0": {
   "src": "media/img/sci.what-is-life.signs-of-life.L1/setup.c1.0.webp",
   "drawn": true
@@ -137,6 +141,10 @@
  },
  "setup.p1.0": {
   "src": "media/img/sci.what-is-life.signs-of-life.L1/setup.p1.0.webp",
+  "drawn": true
+ },
+ "setup.p1.1": {
+  "src": "media/img/sci.what-is-life.signs-of-life.L1/setup.p1.1.webp",
   "drawn": true
  },
  "summary": {
