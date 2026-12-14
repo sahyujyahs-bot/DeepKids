@@ -1,4 +1,24 @@
 {
+ "expl.10": {
+  "src": "media/img/sci.microorganisms.germs.L4/expl.10.webp",
+  "drawn": true
+ },
+ "expl.12": {
+  "src": "media/img/sci.microorganisms.germs.L4/expl.12.webp",
+  "drawn": true
+ },
+ "expl.14": {
+  "src": "media/img/sci.microorganisms.germs.L4/expl.14.webp",
+  "drawn": true
+ },
+ "expl.4": {
+  "src": "media/img/sci.microorganisms.germs.L4/expl.4.webp",
+  "drawn": true
+ },
+ "expl.9": {
+  "src": "media/img/sci.microorganisms.germs.L4/expl.9.webp",
+  "drawn": true
+ },
  "flow.a1": {
   "src": "media/img/sci.microorganisms.germs.L4/flow.a1.webp",
   "drawn": true
@@ -159,8 +179,28 @@
   "src": "media/img/sci.microorganisms.germs.L4/setup.p1.1.webp",
   "drawn": true
  },
+ "summary": {
+  "src": "media/img/sci.microorganisms.germs.L4/summary.webp",
+  "credit": "Photo by Eric Erbe, digital colorization by Christopher P… · Public domain · Wikimedia Commons"
+ },
+ "term.16": {
+  "src": "media/img/sci.microorganisms.germs.L4/term.16.webp",
+  "drawn": true
+ },
  "term.2": {
   "src": "media/img/sci.microorganisms.germs.L4/term.2.webp",
+  "drawn": true
+ },
+ "term.4": {
+  "src": "media/img/sci.microorganisms.germs.L4/term.4.webp",
+  "drawn": true
+ },
+ "term.5": {
+  "src": "media/img/sci.microorganisms.germs.L4/term.5.webp",
+  "drawn": true
+ },
+ "term.6": {
+  "src": "media/img/sci.microorganisms.germs.L4/term.6.webp",
   "drawn": true
  },
  "term.7": {
@@ -170,9 +210,5 @@
  "term.9": {
   "src": "media/img/sci.microorganisms.germs.L4/term.9.webp",
   "drawn": true
- },
- "summary": {
-  "src": "media/img/sci.microorganisms.germs.L4/summary.webp",
-  "credit": "Photo by Eric Erbe, digital colorization by Christopher P… · Public domain · Wikimedia Commons"
  }
 }

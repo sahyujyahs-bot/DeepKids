@@ -7,6 +7,10 @@
   "src": "media/img/sci.forces.normal-force.L4/expl.15.webp",
   "drawn": true
  },
+ "expl.16": {
+  "src": "media/img/sci.forces.normal-force.L4/expl.16.webp",
+  "drawn": true
+ },
  "expl.17": {
   "src": "media/img/sci.forces.normal-force.L4/expl.17.webp",
   "drawn": true
@@ -25,6 +29,14 @@
  },
  "expl.9": {
   "src": "media/img/sci.forces.normal-force.L4/expl.9.webp",
+  "drawn": true
+ },
+ "setup.e2.0": {
+  "src": "media/img/sci.forces.normal-force.L4/setup.e2.0.webp",
+  "drawn": true
+ },
+ "setup.e2.2": {
+  "src": "media/img/sci.forces.normal-force.L4/setup.e2.2.webp",
   "drawn": true
  },
  "term.1": {
@@ -77,6 +89,10 @@
  },
  "term.22": {
   "src": "media/img/sci.forces.normal-force.L4/term.22.webp",
+  "drawn": true
+ },
+ "term.23": {
+  "src": "media/img/sci.forces.normal-force.L4/term.23.webp",
   "drawn": true
  },
  "term.25": {

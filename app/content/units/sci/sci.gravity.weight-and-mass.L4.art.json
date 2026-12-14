@@ -7,6 +7,10 @@
   "src": "media/img/sci.gravity.weight-and-mass.L4/expl.1.webp",
   "drawn": true
  },
+ "expl.10": {
+  "src": "media/img/sci.gravity.weight-and-mass.L4/expl.10.webp",
+  "drawn": true
+ },
  "expl.2": {
   "src": "media/img/sci.gravity.weight-and-mass.L4/expl.2.webp",
   "drawn": true
@@ -19,6 +23,10 @@
   "src": "media/img/sci.gravity.weight-and-mass.L4/expl.5.webp",
   "drawn": true
  },
+ "expl.6": {
+  "src": "media/img/sci.gravity.weight-and-mass.L4/expl.6.webp",
+  "drawn": true
+ },
  "expl.7": {
   "src": "media/img/sci.gravity.weight-and-mass.L4/expl.7.webp",
   "drawn": true
@@ -27,8 +35,16 @@
   "src": "media/img/sci.gravity.weight-and-mass.L4/expl.8.webp",
   "drawn": true
  },
+ "expl.9": {
+  "src": "media/img/sci.gravity.weight-and-mass.L4/expl.9.webp",
+  "drawn": true
+ },
  "intro": {
   "src": "media/img/sci.gravity.weight-and-mass.L4/intro.webp",
+  "drawn": true
+ },
+ "roots.0": {
+  "src": "media/img/sci.gravity.weight-and-mass.L4/roots.0.webp",
   "drawn": true
  },
  "setup.a1.0": {
@@ -179,6 +195,10 @@
   "src": "media/img/sci.gravity.weight-and-mass.L4/term.14.webp",
   "drawn": true
  },
+ "term.15": {
+  "src": "media/img/sci.gravity.weight-and-mass.L4/term.15.webp",
+  "drawn": true
+ },
  "term.16": {
   "src": "media/img/sci.gravity.weight-and-mass.L4/term.16.webp",
   "drawn": true
@@ -205,6 +225,10 @@
  },
  "term.5": {
   "src": "media/img/sci.gravity.weight-and-mass.L4/term.5.webp",
+  "drawn": true
+ },
+ "term.6": {
+  "src": "media/img/sci.gravity.weight-and-mass.L4/term.6.webp",
   "drawn": true
  },
  "term.7": {

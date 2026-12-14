@@ -163,12 +163,24 @@
   "src": "media/img/sci.animals.vertebrate-groups.L4/summary.webp",
   "drawn": true
  },
+ "term.1": {
+  "src": "media/img/sci.animals.vertebrate-groups.L4/term.1.webp",
+  "drawn": true
+ },
  "term.10": {
   "src": "media/img/sci.animals.vertebrate-groups.L4/term.10.webp",
   "drawn": true
  },
  "term.12": {
   "src": "media/img/sci.animals.vertebrate-groups.L4/term.12.webp",
+  "drawn": true
+ },
+ "term.13": {
+  "src": "media/img/sci.animals.vertebrate-groups.L4/term.13.webp",
+  "drawn": true
+ },
+ "term.14": {
+  "src": "media/img/sci.animals.vertebrate-groups.L4/term.14.webp",
   "drawn": true
  },
  "term.3": {
@@ -185,6 +197,10 @@
  },
  "term.6": {
   "src": "media/img/sci.animals.vertebrate-groups.L4/term.6.webp",
+  "drawn": true
+ },
+ "term.9": {
+  "src": "media/img/sci.animals.vertebrate-groups.L4/term.9.webp",
   "drawn": true
  }
 }

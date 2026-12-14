@@ -7,6 +7,10 @@
   "src": "media/img/sci.ecology.biodiversity.L4/expl.10.webp",
   "drawn": true
  },
+ "expl.11": {
+  "src": "media/img/sci.ecology.biodiversity.L4/expl.11.webp",
+  "drawn": true
+ },
  "expl.19": {
   "src": "media/img/sci.ecology.biodiversity.L4/expl.19.webp",
   "drawn": true
@@ -25,6 +29,18 @@
  },
  "expl.9": {
   "src": "media/img/sci.ecology.biodiversity.L4/expl.9.webp",
+  "drawn": true
+ },
+ "setup.e1.1": {
+  "src": "media/img/sci.ecology.biodiversity.L4/setup.e1.1.webp",
+  "drawn": true
+ },
+ "setup.e1.2": {
+  "src": "media/img/sci.ecology.biodiversity.L4/setup.e1.2.webp",
+  "drawn": true
+ },
+ "setup.e1.3": {
+  "src": "media/img/sci.ecology.biodiversity.L4/setup.e1.3.webp",
   "drawn": true
  },
  "story.2": {

@@ -1,4 +1,8 @@
 {
+ "expl.1": {
+  "src": "media/img/sci.changes.fire.L4/expl.1.webp",
+  "drawn": true
+ },
  "expl.2": {
   "src": "media/img/sci.changes.fire.L4/expl.2.webp",
   "drawn": true
@@ -129,6 +133,10 @@
  },
  "term.12": {
   "src": "media/img/sci.changes.fire.L4/term.12.webp",
+  "drawn": true
+ },
+ "term.15": {
+  "src": "media/img/sci.changes.fire.L4/term.15.webp",
   "drawn": true
  },
  "term.2": {

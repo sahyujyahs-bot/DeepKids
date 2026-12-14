@@ -11,6 +11,10 @@
   "src": "media/img/sci.food.where-food-comes-from.L4/expl.12.webp",
   "drawn": true
  },
+ "expl.13": {
+  "src": "media/img/sci.food.where-food-comes-from.L4/expl.13.webp",
+  "drawn": true
+ },
  "expl.17": {
   "src": "media/img/sci.food.where-food-comes-from.L4/expl.17.webp",
   "drawn": true
@@ -29,6 +33,30 @@
  },
  "expl.5": {
   "src": "media/img/sci.food.where-food-comes-from.L4/expl.5.webp",
+  "drawn": true
+ },
+ "setup.e1.0": {
+  "src": "media/img/sci.food.where-food-comes-from.L4/setup.e1.0.webp",
+  "drawn": true
+ },
+ "setup.e1.3": {
+  "src": "media/img/sci.food.where-food-comes-from.L4/setup.e1.3.webp",
+  "drawn": true
+ },
+ "setup.e2.0": {
+  "src": "media/img/sci.food.where-food-comes-from.L4/setup.e2.0.webp",
+  "drawn": true
+ },
+ "setup.e2.1": {
+  "src": "media/img/sci.food.where-food-comes-from.L4/setup.e2.1.webp",
+  "drawn": true
+ },
+ "setup.e2.2": {
+  "src": "media/img/sci.food.where-food-comes-from.L4/setup.e2.2.webp",
+  "drawn": true
+ },
+ "setup.e2.3": {
+  "src": "media/img/sci.food.where-food-comes-from.L4/setup.e2.3.webp",
   "drawn": true
  },
  "summary": {

@@ -7,6 +7,10 @@
   "src": "media/img/sci.light.light-in-space.L4/expl.1.webp",
   "drawn": true
  },
+ "expl.10": {
+  "src": "media/img/sci.light.light-in-space.L4/expl.10.webp",
+  "drawn": true
+ },
  "expl.12": {
   "src": "media/img/sci.light.light-in-space.L4/expl.12.webp",
   "drawn": true
@@ -49,6 +53,14 @@
  },
  "expl.8": {
   "src": "media/img/sci.light.light-in-space.L4/expl.8.webp",
+  "drawn": true
+ },
+ "setup.e1.2": {
+  "src": "media/img/sci.light.light-in-space.L4/setup.e1.2.webp",
+  "drawn": true
+ },
+ "setup.e1.3": {
+  "src": "media/img/sci.light.light-in-space.L4/setup.e1.3.webp",
   "drawn": true
  },
  "story.3": {

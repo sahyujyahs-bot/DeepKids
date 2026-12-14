@@ -7,6 +7,10 @@
   "src": "media/img/sci.how-we-know.safe-practical-work.L4/expl.1.webp",
   "drawn": true
  },
+ "expl.10": {
+  "src": "media/img/sci.how-we-know.safe-practical-work.L4/expl.10.webp",
+  "drawn": true
+ },
  "expl.13": {
   "src": "media/img/sci.how-we-know.safe-practical-work.L4/expl.13.webp",
   "drawn": true
@@ -35,8 +39,28 @@
   "src": "media/img/sci.how-we-know.safe-practical-work.L4/expl.2.webp",
   "drawn": true
  },
+ "expl.7": {
+  "src": "media/img/sci.how-we-know.safe-practical-work.L4/expl.7.webp",
+  "drawn": true
+ },
  "intro": {
   "src": "media/img/sci.how-we-know.safe-practical-work.L4/intro.webp",
+  "drawn": true
+ },
+ "setup.e1.1": {
+  "src": "media/img/sci.how-we-know.safe-practical-work.L4/setup.e1.1.webp",
+  "drawn": true
+ },
+ "setup.e1.2": {
+  "src": "media/img/sci.how-we-know.safe-practical-work.L4/setup.e1.2.webp",
+  "drawn": true
+ },
+ "setup.e1.3": {
+  "src": "media/img/sci.how-we-know.safe-practical-work.L4/setup.e1.3.webp",
+  "drawn": true
+ },
+ "setup.e1.4": {
+  "src": "media/img/sci.how-we-know.safe-practical-work.L4/setup.e1.4.webp",
   "drawn": true
  },
  "story.3": {
@@ -107,6 +131,14 @@
   "src": "media/img/sci.how-we-know.safe-practical-work.L4/term.3.webp",
   "drawn": true
  },
+ "term.30": {
+  "src": "media/img/sci.how-we-know.safe-practical-work.L4/term.30.webp",
+  "drawn": true
+ },
+ "term.33": {
+  "src": "media/img/sci.how-we-know.safe-practical-work.L4/term.33.webp",
+  "drawn": true
+ },
  "term.34": {
   "src": "media/img/sci.how-we-know.safe-practical-work.L4/term.34.webp",
   "drawn": true
@@ -159,6 +191,10 @@
   "src": "media/img/sci.how-we-know.safe-practical-work.L4/term.47.webp",
   "drawn": true
  },
+ "term.49": {
+  "src": "media/img/sci.how-we-know.safe-practical-work.L4/term.49.webp",
+  "drawn": true
+ },
  "term.5": {
   "src": "media/img/sci.how-we-know.safe-practical-work.L4/term.5.webp",
   "drawn": true
@@ -181,6 +217,10 @@
  },
  "term.54": {
   "src": "media/img/sci.how-we-know.safe-practical-work.L4/term.54.webp",
+  "drawn": true
+ },
+ "term.55": {
+  "src": "media/img/sci.how-we-know.safe-practical-work.L4/term.55.webp",
   "drawn": true
  },
  "term.6": {

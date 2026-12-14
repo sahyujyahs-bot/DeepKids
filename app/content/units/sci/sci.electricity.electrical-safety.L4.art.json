@@ -15,6 +15,14 @@
   "src": "media/img/sci.electricity.electrical-safety.L4/expl.13.webp",
   "drawn": true
  },
+ "expl.14": {
+  "src": "media/img/sci.electricity.electrical-safety.L4/expl.14.webp",
+  "drawn": true
+ },
+ "expl.17": {
+  "src": "media/img/sci.electricity.electrical-safety.L4/expl.17.webp",
+  "drawn": true
+ },
  "expl.3": {
   "src": "media/img/sci.electricity.electrical-safety.L4/expl.3.webp",
   "drawn": true
@@ -37,6 +45,10 @@
  },
  "intro": {
   "src": "media/img/sci.electricity.electrical-safety.L4/intro.webp",
+  "drawn": true
+ },
+ "setup.e1.1": {
+  "src": "media/img/sci.electricity.electrical-safety.L4/setup.e1.1.webp",
   "drawn": true
  },
  "term.0": {

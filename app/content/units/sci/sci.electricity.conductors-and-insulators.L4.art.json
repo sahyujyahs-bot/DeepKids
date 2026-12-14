@@ -27,6 +27,10 @@
   "src": "media/img/sci.electricity.conductors-and-insulators.L4/term.1.webp",
   "drawn": true
  },
+ "term.10": {
+  "src": "media/img/sci.electricity.conductors-and-insulators.L4/term.10.webp",
+  "drawn": true
+ },
  "term.11": {
   "src": "media/img/sci.electricity.conductors-and-insulators.L4/term.11.webp",
   "drawn": true
@@ -47,12 +51,20 @@
   "src": "media/img/sci.electricity.conductors-and-insulators.L4/term.5.webp",
   "drawn": true
  },
+ "term.6": {
+  "src": "media/img/sci.electricity.conductors-and-insulators.L4/term.6.webp",
+  "drawn": true
+ },
  "term.7": {
   "src": "media/img/sci.electricity.conductors-and-insulators.L4/term.7.webp",
   "drawn": true
  },
  "term.8": {
   "src": "media/img/sci.electricity.conductors-and-insulators.L4/term.8.webp",
+  "drawn": true
+ },
+ "term.9": {
+  "src": "media/img/sci.electricity.conductors-and-insulators.L4/term.9.webp",
   "drawn": true
  }
 }

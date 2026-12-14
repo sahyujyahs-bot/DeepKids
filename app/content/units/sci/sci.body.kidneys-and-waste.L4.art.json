@@ -1,4 +1,8 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.body.kidneys-and-waste.L4/expl.0.webp",
+  "drawn": true
+ },
  "expl.10": {
   "src": "media/img/sci.body.kidneys-and-waste.L4/expl.10.webp",
   "drawn": true
@@ -13,6 +17,14 @@
  },
  "expl.5": {
   "src": "media/img/sci.body.kidneys-and-waste.L4/expl.5.webp",
+  "drawn": true
+ },
+ "expl.9": {
+  "src": "media/img/sci.body.kidneys-and-waste.L4/expl.9.webp",
+  "drawn": true
+ },
+ "intro": {
+  "src": "media/img/sci.body.kidneys-and-waste.L4/intro.webp",
   "drawn": true
  },
  "setup.a1.0": {
@@ -149,6 +161,10 @@
  },
  "term.10": {
   "src": "media/img/sci.body.kidneys-and-waste.L4/term.10.webp",
+  "drawn": true
+ },
+ "term.3": {
+  "src": "media/img/sci.body.kidneys-and-waste.L4/term.3.webp",
   "drawn": true
  },
  "term.4": {

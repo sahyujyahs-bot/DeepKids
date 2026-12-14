@@ -15,8 +15,24 @@
   "src": "media/img/sci.materials.separating-mixtures.L4/expl.12.webp",
   "drawn": true
  },
+ "expl.13": {
+  "src": "media/img/sci.materials.separating-mixtures.L4/expl.13.webp",
+  "drawn": true
+ },
+ "expl.14": {
+  "src": "media/img/sci.materials.separating-mixtures.L4/expl.14.webp",
+  "drawn": true
+ },
+ "expl.15": {
+  "src": "media/img/sci.materials.separating-mixtures.L4/expl.15.webp",
+  "drawn": true
+ },
  "expl.16": {
   "src": "media/img/sci.materials.separating-mixtures.L4/expl.16.webp",
+  "drawn": true
+ },
+ "expl.17": {
+  "src": "media/img/sci.materials.separating-mixtures.L4/expl.17.webp",
   "drawn": true
  },
  "expl.18": {
@@ -33,6 +49,10 @@
  },
  "expl.20": {
   "src": "media/img/sci.materials.separating-mixtures.L4/expl.20.webp",
+  "drawn": true
+ },
+ "expl.21": {
+  "src": "media/img/sci.materials.separating-mixtures.L4/expl.21.webp",
   "drawn": true
  },
  "expl.3": {
@@ -94,6 +114,10 @@
  "story.2": {
   "src": "media/img/sci.materials.separating-mixtures.L4/story.2.webp",
   "credit": "Nishant Purushottam Berde, CC BY, via iNaturalist"
+ },
+ "story.3": {
+  "src": "media/img/sci.materials.separating-mixtures.L4/story.3.webp",
+  "drawn": true
  },
  "summary": {
   "src": "media/img/sci.materials.separating-mixtures.L4/summary.webp",
@@ -183,6 +207,10 @@
   "src": "media/img/sci.materials.separating-mixtures.L4/term.29.webp",
   "drawn": true
  },
+ "term.30": {
+  "src": "media/img/sci.materials.separating-mixtures.L4/term.30.webp",
+  "drawn": true
+ },
  "term.31": {
   "src": "media/img/sci.materials.separating-mixtures.L4/term.31.webp",
   "drawn": true
@@ -207,6 +235,10 @@
   "src": "media/img/sci.materials.separating-mixtures.L4/term.36.webp",
   "drawn": true
  },
+ "term.37": {
+  "src": "media/img/sci.materials.separating-mixtures.L4/term.37.webp",
+  "drawn": true
+ },
  "term.39": {
   "src": "media/img/sci.materials.separating-mixtures.L4/term.39.webp",
   "drawn": true
@@ -229,6 +261,10 @@
  },
  "term.8": {
   "src": "media/img/sci.materials.separating-mixtures.L4/term.8.webp",
+  "drawn": true
+ },
+ "term.9": {
+  "src": "media/img/sci.materials.separating-mixtures.L4/term.9.webp",
   "drawn": true
  }
 }

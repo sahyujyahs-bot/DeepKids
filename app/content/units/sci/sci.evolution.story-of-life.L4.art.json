@@ -39,6 +39,10 @@
   "src": "media/img/sci.evolution.story-of-life.L4/expl.9.webp",
   "drawn": true
  },
+ "setup.e1.0": {
+  "src": "media/img/sci.evolution.story-of-life.L4/setup.e1.0.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.evolution.story-of-life.L4/summary.webp",
   "drawn": true
@@ -113,6 +117,14 @@
  },
  "term.25": {
   "src": "media/img/sci.evolution.story-of-life.L4/term.25.webp",
+  "drawn": true
+ },
+ "term.26": {
+  "src": "media/img/sci.evolution.story-of-life.L4/term.26.webp",
+  "drawn": true
+ },
+ "term.27": {
+  "src": "media/img/sci.evolution.story-of-life.L4/term.27.webp",
   "drawn": true
  },
  "term.28": {

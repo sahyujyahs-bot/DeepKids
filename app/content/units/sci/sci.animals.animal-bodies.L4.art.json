@@ -19,6 +19,22 @@
   "src": "media/img/sci.animals.animal-bodies.L4/expl.4.webp",
   "drawn": true
  },
+ "expl.5": {
+  "src": "media/img/sci.animals.animal-bodies.L4/expl.5.webp",
+  "drawn": true
+ },
+ "expl.6": {
+  "src": "media/img/sci.animals.animal-bodies.L4/expl.6.webp",
+  "drawn": true
+ },
+ "expl.7": {
+  "src": "media/img/sci.animals.animal-bodies.L4/expl.7.webp",
+  "drawn": true
+ },
+ "expl.8": {
+  "src": "media/img/sci.animals.animal-bodies.L4/expl.8.webp",
+  "drawn": true
+ },
  "expl.9": {
   "src": "media/img/sci.animals.animal-bodies.L4/expl.9.webp",
   "drawn": true
@@ -171,6 +187,10 @@
   "src": "media/img/sci.animals.animal-bodies.L4/setup.p1.2.webp",
   "drawn": true
  },
+ "story.0": {
+  "src": "media/img/sci.animals.animal-bodies.L4/story.0.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.animals.animal-bodies.L4/summary.webp",
   "drawn": true
@@ -225,6 +245,10 @@
  },
  "term.6": {
   "src": "media/img/sci.animals.animal-bodies.L4/term.6.webp",
+  "drawn": true
+ },
+ "term.7": {
+  "src": "media/img/sci.animals.animal-bodies.L4/term.7.webp",
   "drawn": true
  },
  "term.9": {

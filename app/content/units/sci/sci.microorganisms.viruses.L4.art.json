@@ -7,8 +7,16 @@
   "src": "media/img/sci.microorganisms.viruses.L4/expl.1.webp",
   "drawn": true
  },
+ "expl.10": {
+  "src": "media/img/sci.microorganisms.viruses.L4/expl.10.webp",
+  "drawn": true
+ },
  "expl.12": {
   "src": "media/img/sci.microorganisms.viruses.L4/expl.12.webp",
+  "drawn": true
+ },
+ "expl.13": {
+  "src": "media/img/sci.microorganisms.viruses.L4/expl.13.webp",
   "drawn": true
  },
  "expl.16": {
@@ -115,6 +123,10 @@
   "src": "media/img/sci.microorganisms.viruses.L4/term.26.webp",
   "drawn": true
  },
+ "term.28": {
+  "src": "media/img/sci.microorganisms.viruses.L4/term.28.webp",
+  "drawn": true
+ },
  "term.3": {
   "src": "media/img/sci.microorganisms.viruses.L4/term.3.webp",
   "drawn": true
@@ -191,8 +203,16 @@
   "src": "media/img/sci.microorganisms.viruses.L4/term.54.webp",
   "drawn": true
  },
+ "term.55": {
+  "src": "media/img/sci.microorganisms.viruses.L4/term.55.webp",
+  "drawn": true
+ },
  "term.7": {
   "src": "media/img/sci.microorganisms.viruses.L4/term.7.webp",
+  "drawn": true
+ },
+ "term.8": {
+  "src": "media/img/sci.microorganisms.viruses.L4/term.8.webp",
   "drawn": true
  },
  "term.9": {

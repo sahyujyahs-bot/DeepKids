@@ -1,4 +1,20 @@
 {
+ "expl.2": {
+  "src": "media/img/sci.microorganisms.parasites.L4/expl.2.webp",
+  "drawn": true
+ },
+ "expl.3": {
+  "src": "media/img/sci.microorganisms.parasites.L4/expl.3.webp",
+  "drawn": true
+ },
+ "expl.5": {
+  "src": "media/img/sci.microorganisms.parasites.L4/expl.5.webp",
+  "drawn": true
+ },
+ "expl.9": {
+  "src": "media/img/sci.microorganisms.parasites.L4/expl.9.webp",
+  "drawn": true
+ },
  "flow.a1": {
   "src": "media/img/sci.microorganisms.parasites.L4/flow.a1.webp",
   "drawn": true
@@ -143,16 +159,36 @@
   "src": "media/img/sci.microorganisms.parasites.L4/setup.p1.1.webp",
   "drawn": true
  },
+ "summary": {
+  "src": "media/img/sci.microorganisms.parasites.L4/summary.webp",
+  "credit": "unknown · Public domain · Wikimedia Commons"
+ },
+ "term.0": {
+  "src": "media/img/sci.microorganisms.parasites.L4/term.0.webp",
+  "drawn": true
+ },
+ "term.13": {
+  "src": "media/img/sci.microorganisms.parasites.L4/term.13.webp",
+  "drawn": true
+ },
+ "term.14": {
+  "src": "media/img/sci.microorganisms.parasites.L4/term.14.webp",
+  "drawn": true
+ },
+ "term.15": {
+  "src": "media/img/sci.microorganisms.parasites.L4/term.15.webp",
+  "drawn": true
+ },
  "term.2": {
   "src": "media/img/sci.microorganisms.parasites.L4/term.2.webp",
+  "drawn": true
+ },
+ "term.3": {
+  "src": "media/img/sci.microorganisms.parasites.L4/term.3.webp",
   "drawn": true
  },
  "term.7": {
   "src": "media/img/sci.microorganisms.parasites.L4/term.7.webp",
   "drawn": true
- },
- "summary": {
-  "src": "media/img/sci.microorganisms.parasites.L4/summary.webp",
-  "credit": "unknown · Public domain · Wikimedia Commons"
  }
 }

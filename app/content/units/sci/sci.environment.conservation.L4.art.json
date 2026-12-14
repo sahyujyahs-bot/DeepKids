@@ -23,6 +23,10 @@
   "src": "media/img/sci.environment.conservation.L4/expl.5.webp",
   "drawn": true
  },
+ "expl.7": {
+  "src": "media/img/sci.environment.conservation.L4/expl.7.webp",
+  "drawn": true
+ },
  "expl.8": {
   "src": "media/img/sci.environment.conservation.L4/expl.8.webp",
   "drawn": true
@@ -237,6 +241,18 @@
  },
  "term.1": {
   "src": "media/img/sci.environment.conservation.L4/term.1.webp",
+  "drawn": true
+ },
+ "term.11": {
+  "src": "media/img/sci.environment.conservation.L4/term.11.webp",
+  "drawn": true
+ },
+ "term.12": {
+  "src": "media/img/sci.environment.conservation.L4/term.12.webp",
+  "drawn": true
+ },
+ "term.13": {
+  "src": "media/img/sci.environment.conservation.L4/term.13.webp",
   "drawn": true
  },
  "term.16": {
