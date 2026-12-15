@@ -1,4 +1,28 @@
 {
+ "flow.a1": {
+  "src": "media/img/sci.what-is-real.consciousness.L4/flow.a1.webp",
+  "drawn": true
+ },
+ "flow.a2": {
+  "src": "media/img/sci.what-is-real.consciousness.L4/flow.a2.webp",
+  "drawn": true
+ },
+ "flow.ch1": {
+  "src": "media/img/sci.what-is-real.consciousness.L4/flow.ch1.webp",
+  "drawn": true
+ },
+ "flow.e1": {
+  "src": "media/img/sci.what-is-real.consciousness.L4/flow.e1.webp",
+  "drawn": true
+ },
+ "flow.p1": {
+  "src": "media/img/sci.what-is-real.consciousness.L4/flow.p1.webp",
+  "drawn": true
+ },
+ "setup.e1.0": {
+  "src": "media/img/sci.what-is-real.consciousness.L4/setup.e1.0.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.what-is-real.consciousness.L4/summary.webp",
   "credit": "Robert Fludd · Public domain · Wikimedia Commons"

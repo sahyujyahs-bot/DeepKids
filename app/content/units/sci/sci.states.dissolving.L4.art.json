@@ -19,6 +19,10 @@
   "src": "media/img/sci.states.dissolving.L4/flow.a5.webp",
   "drawn": true
  },
+ "flow.c1": {
+  "src": "media/img/sci.states.dissolving.L4/flow.c1.webp",
+  "drawn": true
+ },
  "flow.e1": {
   "src": "media/img/sci.states.dissolving.L4/flow.e1.webp",
   "drawn": true
@@ -183,12 +187,12 @@
   "src": "media/img/sci.states.dissolving.L4/setup.p1.3.webp",
   "drawn": true
  },
- "term.4": {
-  "src": "media/img/sci.states.dissolving.L4/term.4.webp",
-  "drawn": true
- },
  "summary": {
   "src": "media/img/sci.states.dissolving.L4/summary.webp",
   "credit": "Romain Behar · Public domain · Wikimedia Commons"
+ },
+ "term.4": {
+  "src": "media/img/sci.states.dissolving.L4/term.4.webp",
+  "drawn": true
  }
 }

@@ -31,6 +31,26 @@
   "src": "media/img/sci.health.sleep.L4/expl.4.webp",
   "drawn": true
  },
+ "flow.a4": {
+  "src": "media/img/sci.health.sleep.L4/flow.a4.webp",
+  "drawn": true
+ },
+ "flow.ch1": {
+  "src": "media/img/sci.health.sleep.L4/flow.ch1.webp",
+  "drawn": true
+ },
+ "flow.e1": {
+  "src": "media/img/sci.health.sleep.L4/flow.e1.webp",
+  "drawn": true
+ },
+ "flow.e2": {
+  "src": "media/img/sci.health.sleep.L4/flow.e2.webp",
+  "drawn": true
+ },
+ "flow.p1": {
+  "src": "media/img/sci.health.sleep.L4/flow.p1.webp",
+  "drawn": true
+ },
  "setup.e1.1": {
   "src": "media/img/sci.health.sleep.L4/setup.e1.1.webp",
   "drawn": true

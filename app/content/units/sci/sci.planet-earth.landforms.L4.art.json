@@ -1,4 +1,24 @@
 {
+ "flow.a1": {
+  "src": "media/img/sci.planet-earth.landforms.L4/flow.a1.webp",
+  "drawn": true
+ },
+ "flow.a3": {
+  "src": "media/img/sci.planet-earth.landforms.L4/flow.a3.webp",
+  "drawn": true
+ },
+ "flow.a4": {
+  "src": "media/img/sci.planet-earth.landforms.L4/flow.a4.webp",
+  "drawn": true
+ },
+ "flow.ch1": {
+  "src": "media/img/sci.planet-earth.landforms.L4/flow.ch1.webp",
+  "drawn": true
+ },
+ "flow.e1": {
+  "src": "media/img/sci.planet-earth.landforms.L4/flow.e1.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.planet-earth.landforms.L4/summary.webp",
   "credit": "NASA Landsat image · Public domain · Wikimedia Commons"

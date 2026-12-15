@@ -39,8 +39,44 @@
   "src": "media/img/sci.senses.perception.L5/expl.9.webp",
   "drawn": true
  },
+ "flow.a1": {
+  "src": "media/img/sci.senses.perception.L5/flow.a1.webp",
+  "drawn": true
+ },
+ "flow.a3": {
+  "src": "media/img/sci.senses.perception.L5/flow.a3.webp",
+  "drawn": true
+ },
+ "flow.a4": {
+  "src": "media/img/sci.senses.perception.L5/flow.a4.webp",
+  "drawn": true
+ },
+ "flow.p1": {
+  "src": "media/img/sci.senses.perception.L5/flow.p1.webp",
+  "drawn": true
+ },
  "intro": {
   "src": "media/img/sci.senses.perception.L5/intro.webp",
+  "drawn": true
+ },
+ "setup.e1.0": {
+  "src": "media/img/sci.senses.perception.L5/setup.e1.0.webp",
+  "drawn": true
+ },
+ "setup.e1.1": {
+  "src": "media/img/sci.senses.perception.L5/setup.e1.1.webp",
+  "drawn": true
+ },
+ "setup.e1.2": {
+  "src": "media/img/sci.senses.perception.L5/setup.e1.2.webp",
+  "drawn": true
+ },
+ "setup.e2.0": {
+  "src": "media/img/sci.senses.perception.L5/setup.e2.0.webp",
+  "drawn": true
+ },
+ "setup.e2.1": {
+  "src": "media/img/sci.senses.perception.L5/setup.e2.1.webp",
   "drawn": true
  },
  "term.0": {

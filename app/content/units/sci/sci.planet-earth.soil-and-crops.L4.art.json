@@ -39,6 +39,18 @@
   "src": "media/img/sci.planet-earth.soil-and-crops.L4/flow.a6.webp",
   "drawn": true
  },
+ "flow.a7": {
+  "src": "media/img/sci.planet-earth.soil-and-crops.L4/flow.a7.webp",
+  "drawn": true
+ },
+ "flow.c1": {
+  "src": "media/img/sci.planet-earth.soil-and-crops.L4/flow.c1.webp",
+  "drawn": true
+ },
+ "flow.c2": {
+  "src": "media/img/sci.planet-earth.soil-and-crops.L4/flow.c2.webp",
+  "drawn": true
+ },
  "flow.e1": {
   "src": "media/img/sci.planet-earth.soil-and-crops.L4/flow.e1.webp",
   "drawn": true
@@ -211,6 +223,10 @@
   "src": "media/img/sci.planet-earth.soil-and-crops.L4/setup.p1.2.webp",
   "drawn": true
  },
+ "summary": {
+  "src": "media/img/sci.planet-earth.soil-and-crops.L4/summary.webp",
+  "credit": "HolgerK at English Wikipedia · Public domain · Wikimedia Commons"
+ },
  "term.0": {
   "src": "media/img/sci.planet-earth.soil-and-crops.L4/term.0.webp",
   "drawn": true
@@ -242,9 +258,5 @@
  "term.9": {
   "src": "media/img/sci.planet-earth.soil-and-crops.L4/term.9.webp",
   "drawn": true
- },
- "summary": {
-  "src": "media/img/sci.planet-earth.soil-and-crops.L4/summary.webp",
-  "credit": "HolgerK at English Wikipedia · Public domain · Wikimedia Commons"
  }
 }

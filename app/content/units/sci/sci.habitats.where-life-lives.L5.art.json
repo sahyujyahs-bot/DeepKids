@@ -1,4 +1,20 @@
 {
+ "flow.a4": {
+  "src": "media/img/sci.habitats.where-life-lives.L5/flow.a4.webp",
+  "drawn": true
+ },
+ "flow.c1": {
+  "src": "media/img/sci.habitats.where-life-lives.L5/flow.c1.webp",
+  "drawn": true
+ },
+ "flow.e1": {
+  "src": "media/img/sci.habitats.where-life-lives.L5/flow.e1.webp",
+  "drawn": true
+ },
+ "flow.e2": {
+  "src": "media/img/sci.habitats.where-life-lives.L5/flow.e2.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.habitats.where-life-lives.L5/summary.webp",
   "drawn": true

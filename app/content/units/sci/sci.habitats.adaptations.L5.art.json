@@ -11,6 +11,34 @@
   "src": "media/img/sci.habitats.adaptations.L5/expl.5.webp",
   "credit": "Luciano Massa and Cheongweei Gan, CC BY, via iNaturalist"
  },
+ "flow.a2": {
+  "src": "media/img/sci.habitats.adaptations.L5/flow.a2.webp",
+  "drawn": true
+ },
+ "flow.a3": {
+  "src": "media/img/sci.habitats.adaptations.L5/flow.a3.webp",
+  "drawn": true
+ },
+ "flow.a5": {
+  "src": "media/img/sci.habitats.adaptations.L5/flow.a5.webp",
+  "drawn": true
+ },
+ "flow.c1": {
+  "src": "media/img/sci.habitats.adaptations.L5/flow.c1.webp",
+  "drawn": true
+ },
+ "flow.c2": {
+  "src": "media/img/sci.habitats.adaptations.L5/flow.c2.webp",
+  "drawn": true
+ },
+ "flow.e1": {
+  "src": "media/img/sci.habitats.adaptations.L5/flow.e1.webp",
+  "drawn": true
+ },
+ "flow.e2": {
+  "src": "media/img/sci.habitats.adaptations.L5/flow.e2.webp",
+  "drawn": true
+ },
  "intro": {
   "src": "media/img/sci.habitats.adaptations.L5/intro.webp",
   "credit": "CaracalShan, CC BY, via iNaturalist (right half recoloured)"

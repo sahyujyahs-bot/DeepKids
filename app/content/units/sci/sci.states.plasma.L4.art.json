@@ -10,5 +10,13 @@
  "expl.3": {
   "src": "media/img/sci.states.plasma.L4/expl.3.webp",
   "drawn": true
+ },
+ "setup.e2.0": {
+  "src": "media/img/sci.states.plasma.L4/setup.e2.0.webp",
+  "drawn": true
+ },
+ "setup.e2.2": {
+  "src": "media/img/sci.states.plasma.L4/setup.e2.2.webp",
+  "drawn": true
  }
 }

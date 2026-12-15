@@ -15,6 +15,10 @@
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L4/flow.a4.webp",
   "drawn": true
  },
+ "flow.c1": {
+  "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L4/flow.c1.webp",
+  "drawn": true
+ },
  "flow.e1": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L4/flow.e1.webp",
   "drawn": true
@@ -139,6 +143,10 @@
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L4/setup.p1.2.webp",
   "drawn": true
  },
+ "summary": {
+  "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L4/summary.webp",
+  "credit": "fesoj · CC BY 2.0 · Wikimedia Commons"
+ },
  "term.1": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L4/term.1.webp",
   "drawn": true
@@ -150,9 +158,5 @@
  "term.7": {
   "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L4/term.7.webp",
   "drawn": true
- },
- "summary": {
-  "src": "media/img/sci.patterns-symmetry.symmetry-in-nature.L4/summary.webp",
-  "credit": "fesoj · CC BY 2.0 · Wikimedia Commons"
  }
 }

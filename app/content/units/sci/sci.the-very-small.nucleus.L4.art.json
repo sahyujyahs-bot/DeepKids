@@ -1,4 +1,36 @@
 {
+ "flow.a1": {
+  "src": "media/img/sci.the-very-small.nucleus.L4/flow.a1.webp",
+  "drawn": true
+ },
+ "flow.a2": {
+  "src": "media/img/sci.the-very-small.nucleus.L4/flow.a2.webp",
+  "drawn": true
+ },
+ "flow.a3": {
+  "src": "media/img/sci.the-very-small.nucleus.L4/flow.a3.webp",
+  "drawn": true
+ },
+ "flow.c1": {
+  "src": "media/img/sci.the-very-small.nucleus.L4/flow.c1.webp",
+  "drawn": true
+ },
+ "flow.e2": {
+  "src": "media/img/sci.the-very-small.nucleus.L4/flow.e2.webp",
+  "drawn": true
+ },
+ "flow.p1": {
+  "src": "media/img/sci.the-very-small.nucleus.L4/flow.p1.webp",
+  "drawn": true
+ },
+ "setup.e1.0": {
+  "src": "media/img/sci.the-very-small.nucleus.L4/setup.e1.0.webp",
+  "drawn": true
+ },
+ "setup.e1.2": {
+  "src": "media/img/sci.the-very-small.nucleus.L4/setup.e1.2.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.the-very-small.nucleus.L4/summary.webp",
   "drawn": true

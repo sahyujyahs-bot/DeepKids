@@ -7,9 +7,33 @@
   "src": "media/img/sci.plants.plant-variety.L4/expl.11.webp",
   "credit": "Sindhu Haridas, CC BY, via iNaturalist"
  },
+ "flow.a2": {
+  "src": "media/img/sci.plants.plant-variety.L4/flow.a2.webp",
+  "drawn": true
+ },
+ "flow.a5": {
+  "src": "media/img/sci.plants.plant-variety.L4/flow.a5.webp",
+  "drawn": true
+ },
+ "flow.c1": {
+  "src": "media/img/sci.plants.plant-variety.L4/flow.c1.webp",
+  "drawn": true
+ },
+ "flow.c2": {
+  "src": "media/img/sci.plants.plant-variety.L4/flow.c2.webp",
+  "drawn": true
+ },
+ "flow.e1": {
+  "src": "media/img/sci.plants.plant-variety.L4/flow.e1.webp",
+  "drawn": true
+ },
  "flow.e2": {
   "src": "media/img/sci.plants.plant-variety.L4/flow.e2.webp",
   "credit": "Navin Sasikumar, CC BY, via iNaturalist"
+ },
+ "flow.e3": {
+  "src": "media/img/sci.plants.plant-variety.L4/flow.e3.webp",
+  "drawn": true
  },
  "flow.p1": {
   "src": "media/img/sci.plants.plant-variety.L4/flow.p1.webp",
@@ -187,6 +211,10 @@
   "src": "media/img/sci.plants.plant-variety.L4/setup.p1.2.webp",
   "drawn": true
  },
+ "summary": {
+  "src": "media/img/sci.plants.plant-variety.L4/summary.webp",
+  "drawn": true
+ },
  "term.10": {
   "src": "media/img/sci.plants.plant-variety.L4/term.10.webp",
   "credit": "Haneesh K M, CC0, via iNaturalist"
@@ -202,9 +230,5 @@
  "term.9": {
   "src": "media/img/sci.plants.plant-variety.L4/term.9.webp",
   "credit": "Subhadra Devi, CC BY, via iNaturalist"
- },
- "summary": {
-  "src": "media/img/sci.plants.plant-variety.L4/summary.webp",
-  "drawn": true
  }
 }

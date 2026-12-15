@@ -1,4 +1,28 @@
 {
+ "flow.a1": {
+  "src": "media/img/sci.how-we-know.fair-tests.L5/flow.a1.webp",
+  "drawn": true
+ },
+ "flow.a2": {
+  "src": "media/img/sci.how-we-know.fair-tests.L5/flow.a2.webp",
+  "drawn": true
+ },
+ "flow.a3": {
+  "src": "media/img/sci.how-we-know.fair-tests.L5/flow.a3.webp",
+  "drawn": true
+ },
+ "flow.e1": {
+  "src": "media/img/sci.how-we-know.fair-tests.L5/flow.e1.webp",
+  "drawn": true
+ },
+ "flow.e2": {
+  "src": "media/img/sci.how-we-know.fair-tests.L5/flow.e2.webp",
+  "drawn": true
+ },
+ "flow.p1": {
+  "src": "media/img/sci.how-we-know.fair-tests.L5/flow.p1.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.how-we-know.fair-tests.L5/summary.webp",
   "credit": "Forest & Kim Starr · CC BY 3.0 · Wikimedia Commons"

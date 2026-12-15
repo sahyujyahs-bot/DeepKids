@@ -31,6 +31,46 @@
   "src": "media/img/sci.light.what-is-light.L4/expl.7.webp",
   "drawn": true
  },
+ "flow.a1": {
+  "src": "media/img/sci.light.what-is-light.L4/flow.a1.webp",
+  "drawn": true
+ },
+ "flow.a2": {
+  "src": "media/img/sci.light.what-is-light.L4/flow.a2.webp",
+  "drawn": true
+ },
+ "flow.a3": {
+  "src": "media/img/sci.light.what-is-light.L4/flow.a3.webp",
+  "drawn": true
+ },
+ "flow.a4": {
+  "src": "media/img/sci.light.what-is-light.L4/flow.a4.webp",
+  "drawn": true
+ },
+ "flow.c1": {
+  "src": "media/img/sci.light.what-is-light.L4/flow.c1.webp",
+  "drawn": true
+ },
+ "flow.c2": {
+  "src": "media/img/sci.light.what-is-light.L4/flow.c2.webp",
+  "drawn": true
+ },
+ "flow.e1": {
+  "src": "media/img/sci.light.what-is-light.L4/flow.e1.webp",
+  "drawn": true
+ },
+ "flow.e2": {
+  "src": "media/img/sci.light.what-is-light.L4/flow.e2.webp",
+  "drawn": true
+ },
+ "flow.e3": {
+  "src": "media/img/sci.light.what-is-light.L4/flow.e3.webp",
+  "drawn": true
+ },
+ "flow.p1": {
+  "src": "media/img/sci.light.what-is-light.L4/flow.p1.webp",
+  "drawn": true
+ },
  "setup.a1.0": {
   "src": "media/img/sci.light.what-is-light.L4/setup.a1.0.webp",
   "drawn": true
@@ -179,6 +219,10 @@
   "src": "media/img/sci.light.what-is-light.L4/setup.p1.2.webp",
   "drawn": true
  },
+ "summary": {
+  "src": "media/img/sci.light.what-is-light.L4/summary.webp",
+  "credit": "User:Kelvinsong · CC0 · Wikimedia Commons"
+ },
  "term.1": {
   "src": "media/img/sci.light.what-is-light.L4/term.1.webp",
   "drawn": true
@@ -250,9 +294,5 @@
  "term.8": {
   "src": "media/img/sci.light.what-is-light.L4/term.8.webp",
   "drawn": true
- },
- "summary": {
-  "src": "media/img/sci.light.what-is-light.L4/summary.webp",
-  "credit": "User:Kelvinsong · CC0 · Wikimedia Commons"
  }
 }

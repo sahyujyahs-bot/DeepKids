@@ -35,6 +35,30 @@
   "src": "media/img/sci.body.bones-and-joints.L5/expl.9.webp",
   "drawn": true
  },
+ "flow.a3": {
+  "src": "media/img/sci.body.bones-and-joints.L5/flow.a3.webp",
+  "drawn": true
+ },
+ "flow.a4": {
+  "src": "media/img/sci.body.bones-and-joints.L5/flow.a4.webp",
+  "drawn": true
+ },
+ "flow.ch1": {
+  "src": "media/img/sci.body.bones-and-joints.L5/flow.ch1.webp",
+  "drawn": true
+ },
+ "flow.ch2": {
+  "src": "media/img/sci.body.bones-and-joints.L5/flow.ch2.webp",
+  "drawn": true
+ },
+ "flow.e1": {
+  "src": "media/img/sci.body.bones-and-joints.L5/flow.e1.webp",
+  "drawn": true
+ },
+ "flow.e2": {
+  "src": "media/img/sci.body.bones-and-joints.L5/flow.e2.webp",
+  "drawn": true
+ },
  "setup.e1.0": {
   "src": "media/img/sci.body.bones-and-joints.L5/setup.e1.0.webp",
   "drawn": true
