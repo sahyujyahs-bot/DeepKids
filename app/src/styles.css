@@ -6789,6 +6789,133 @@ header.top #backTop {
 .lensmo {
   margin-top: 12px;
 }
+/* Journeys: a session is a run of cards; sliders and moving pictures come from js/12-motion.js */
+.jnyb {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.jnyb h3 {
+  font: 400 var(--fs-5) var(--poster);
+}
+.jnyb p {
+  margin: 0;
+}
+.jnysteps {
+  display: grid;
+  gap: 10px;
+  font: 500 var(--fs-4) / 1.45 var(--body);
+  margin: 0;
+  padding-left: 22px;
+}
+.jnysafe {
+  padding: 8px 10px;
+  border-radius: var(--r-card);
+  background: color-mix(in srgb, var(--tang) 12%, var(--surface));
+}
+.jnyin {
+  width: 100%;
+  min-height: var(--tap);
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: var(--r-card);
+  font: 500 var(--fs-4) var(--body);
+  color: var(--ink);
+  background: var(--surface);
+}
+.jnyopts {
+  display: grid;
+  gap: 8px;
+}
+.jnyopt[aria-pressed="true"] {
+  border-color: var(--peri);
+  background: color-mix(in srgb, var(--peri) 14%, var(--surface));
+}
+.jnyans {
+  padding: 10px 12px;
+  border-radius: var(--r-card);
+}
+.jnyans.right {
+  background: color-mix(in srgb, var(--good) 14%, var(--surface));
+}
+.jnyans.wrong {
+  background: color-mix(in srgb, var(--sun) 18%, var(--surface));
+}
+.jnysee {
+  padding: 8px 10px;
+  border-radius: var(--r-card);
+  background: var(--sunk);
+}
+.jnysee summary {
+  font-weight: 700;
+}
+.jnyworked {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding-left: 20px;
+}
+.jnybar {
+  height: 10px;
+  margin: 10px 0 4px;
+  border-radius: 5px;
+  background: var(--line);
+  overflow: hidden;
+}
+.jnybar i {
+  display: block;
+  height: 100%;
+  background: var(--aqua);
+}
+.jnyrow:disabled {
+  opacity: 0.55;
+}
+.mosim {
+  display: grid;
+  gap: 6px;
+}
+.mosim .cdsvg {
+  width: 100%;
+  background: var(--sunk);
+  border-radius: var(--r-card);
+}
+.morow {
+  display: grid;
+  grid-template-columns: 1fr minmax(0, 1.4fr) auto;
+  align-items: center;
+  gap: 8px;
+  font: 600 var(--fs-3) var(--body);
+}
+.morow input[type="range"] {
+  width: 100%;
+}
+.morow b {
+  min-width: 3ch;
+}
+.mosay {
+  font: 600 var(--fs-3) / 1.4 var(--body);
+  color: var(--muted);
+}
+.mospin,
+.mopulse {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: mospin var(--dur, 4s) linear infinite;
+}
+.mopulse {
+  animation-name: mopulse;
+  animation-timing-function: ease-in-out;
+}
+@keyframes mospin {
+  to {
+    transform: rotate(var(--deg, 360deg));
+  }
+}
+@keyframes mopulse {
+  50% {
+    transform: scale(1.15);
+  }
+}
 .fxlearn {
   margin: 16px 0;
   padding: 14px 16px;

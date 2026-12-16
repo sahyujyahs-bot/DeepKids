@@ -85,6 +85,9 @@ document.addEventListener(
   },
   true,
 );
+document.addEventListener("input", motionInput);
+document.addEventListener("input", jnyType);
+document.addEventListener("change", jnyType);
 document.addEventListener("input", (e) => {
   if (e.target.id === "dumpText") {
     const t = e.target;

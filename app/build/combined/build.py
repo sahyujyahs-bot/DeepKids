@@ -337,7 +337,7 @@ if os.path.exists(os.path.join(LIFE, 'tags.json')):
     data['life'] = {'tags': tags, 'acts': [a for a in acts if a['links']]}
     print('life:', len(data['life']['acts']), 'activities,', len(tags), 'tags')
 # Stream (app/content/stream): things to make by hand, apart from the lessons. Origami: each build is its folds
-data['stream'] = {k: json.load(open(os.path.join(APP, 'content', 'stream', k + '.json'))) for k in ('origami', 'coding', 'codes', 'kolam', 'paper', 'systems', 'nature', 'kitchen', 'solarpunk', 'hardware', 'arduino', 'maths', 'shadow', 'sound', 'stars', 'research', 'words', 'books')}
+data['stream'] = {k: json.load(open(os.path.join(APP, 'content', 'stream', k + '.json'))) for k in ('origami', 'coding', 'codes', 'kolam', 'paper', 'systems', 'nature', 'kitchen', 'solarpunk', 'hardware', 'arduino', 'maths', 'shadow', 'sound', 'stars', 'research', 'words', 'books', 'clay')}
 
 # multi-day things to make: how many days they take, and what to check on each day (stream/checkins.json), so the app can send a check-in each day
 CHK = json.load(open(os.path.join(APP, 'content', 'stream', 'checkins.json')))
@@ -357,6 +357,12 @@ def trivia_pack(P):
 data['trivia'] = [trivia_pack(P) for P in json.load(open(os.path.join(APP, 'content', 'trivia.json')))]
 # Unschooling interests (app/content/interests.json): each interest's topics and words, to find units and papers for it
 data['interests'] = json.load(open(os.path.join(APP, 'content', 'interests.json')))
+# Journeys (app/content/journeys/*.json): the deep, many-session version of a lens, in the app only (format: content/JOURNEYS.md)
+data['journeys'] = [json.load(open(f)) for f in sorted(glob.glob(os.path.join(APP, 'content', 'journeys', '*.json')))]
+for J in data['journeys']:
+    for s in J['sessions']:
+        for b in s['blocks']:
+            assert not b.get('unit') or any(i.startswith(b['unit'] + '.L') for i in data['units']), f"journey {J['id']}: no unit {b['unit']}"
 # Interest lenses (app/content/lenses.json): things a child notices in badminton, cooking, music…, each with the unit that explains it
 data['lenses'] = json.load(open(os.path.join(APP, 'content', 'lenses.json')))
 # the "How and why" questions of the public pages (app/content/seo/howandwhy.json): each is answered by one explanation of one unit

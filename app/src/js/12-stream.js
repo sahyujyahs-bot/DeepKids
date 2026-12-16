@@ -688,14 +688,18 @@ const CODE_INK = {
   thin: "cdthread",
 };
 function codeDraw(p) {
+  const k = Math.min(2.6, 290 / p.w, 300 / p.h);
   return {
     w: p.w,
     h: p.h,
-    k: Math.min(2.6, 290 / p.w, 300 / p.h),
+    k,
     s:
       p.items.map(([ink, d]) => `<path class="${CODE_INK[ink]}" d="${d}"/>`).join("") +
       (p.text || [])
-        .map(([x, y, t]) => `<text class="cdlab" x="${x}" y="${y}" text-anchor="middle">${esc(t)}</text>`)
+        .map(
+          ([x, y, t]) =>
+            `<text class="cdlab" ${p.fit ? `style="font-size:${(13 / k).toFixed(2)}px" ` : ""}x="${x}" y="${y}" text-anchor="middle">${esc(t)}</text>`,
+        )
         .join(""),
   };
 }
@@ -754,6 +758,7 @@ const CODE_PIC = {
   count: codeCount,
   sikku: codeSikku,
   draw: codeDraw,
+  anim: codeAnim,
   web: codeWeb,
 };
 function codePic(p, says) {
@@ -886,6 +891,12 @@ const STREAMS = [
     about:
       "Tell stories in pictures: a book from one sheet, comic strips, characters, a flip book, and your own comic and picture book.",
   },
+  {
+    k: "clay",
+    name: "Clay",
+    about:
+      "Pots, lamps, tiles, toys and a whistle, shaped by hand from clay. What the clay is made of, how it dries, and the potters of India.",
+  },
 ];
 const strmAll = (k) => DATA.stream?.[k] || [];
 // the stream a thing to make belongs to
@@ -997,9 +1008,18 @@ function strmPage(B, o) {
    <section class="sec"><div class="card"><span class="eyebrow">What you need</span><p>${esc(B.need)}</p></div>${strmTrackCard(B)}
    <div class="card">${o.first}</div>${o.key}
    ${B.steps.map((s, i) => `<div class="card"><span class="eyebrow">Step ${i + 1} of ${n}</span>${o.steps[i]}<p>${esc(s.t)}</p></div>`).join("")}
+   ${strmBehind(B)}
    <div class="card r-you tint">${o.last}<p>${esc(B.after)}</p>${triedRow("make:" + B.id, B.name)}</div>
    ${strmIdea(B)}
    <div class="row">${o.more || ""}<button class="btn soft" data-act="strmback">Back to all ${name.toLowerCase()}</button></div></section>`;
+}
+/* What is behind a thing to make (format: content/JOURNEYS.md): its day-by-day plan when the craft takes days, then the
+   science, maths, history and people inside it. Drawn with the blocks of a journey. */
+const STRM_BEHIND = { science: JNYB.know, maths: JNYB.math, history: JNYB.history, people: JNYB.people };
+function strmBehind(B) {
+  const days = B.plan || [];
+  return `${days.length ? `<div class="card"><span class="eyebrow">Over ${days.length} days</span><ol class="jnysteps">${days.map((d) => `<li><b>${esc(d.t)}</b> ${esc(d.text)}${d.wait ? `<br><span class="sm muted">${esc(d.wait)}</span>` : ""}</li>`).join("")}</ol></div>` : ""}
+   ${(B.behind || []).map((x) => `<div class="card jnyb">${STRM_BEHIND[x.kind]({ ...x, title: x.t })}</div>`).join("")}`;
 }
 // the five levels to choose from, in a stream and in Trivia
 const strmLevelBar = (lv) =>

@@ -48,7 +48,7 @@ All drawn by code in a viewbox, never uploaded images. Use these (the app is bei
 
 **Still** (same as streams): `{ "k":"draw", "w":120, "h":80, "items":[["paper","M..."],["fill","M..."],["dark","M..."],["soft","M..."],["cut","M..."],["fold","M..."],["red","M..."],["thin","M..."]], "text":[[x,y,"word"]] }`. Use `draw` for diagrams, courts, labelled parts, arrows. Keep each picture simple and readable at phone width.
 
-**Moving, free-form**: `{ "k":"anim", "w":120, "h":80, "items":[...same as draw...], "moves":[{"item":2,"path":"M10 70 Q60 5 110 70","dur":3,"loop":true}], "spins":[{"item":1,"deg":360,"dur":4}], "pulses":[{"item":0,"dur":1.5}], "caption":"what you are watching" }`. `item` is the index in `items`. `path` is a motion path the item follows; the item is drawn at its starting point and moved by the path.
+**Moving, free-form**: `{ "k":"anim", "w":120, "h":80, "items":[...same as draw...], "moves":[{"item":2,"path":"M10 70 Q60 5 110 70","dur":3,"loop":true}], "spins":[{"item":1,"deg":360,"dur":4}] (turns about its own centre), "pulses":[{"item":0,"dur":1.5}], "caption":"what you are watching" }`. `item` is the index in `items`. `path` is a motion path the item follows; the item is drawn at its starting point and moved by the path.
 
 **Moving, with a control the child changes** (`play` blocks):
 - `{ "k":"throw", "angle":[10,80,45], "speed":[5,40,20], "drag":true }`: a thrown thing in the air; sliders for [min,max,start]; `drag:true` adds a slider for air drag; shows the path, how far, how high; the child can keep a dotted trail from each throw to compare.
@@ -56,7 +56,7 @@ All drawn by code in a viewbox, never uploaded images. Use these (the app is bei
 - `{ "k":"wave", "freq":[1,10,3], "amp":[1,10,5] }`: a wave on a string, with sliders.
 - `{ "k":"lever", "load":[1,10,5], "pivot":[0.1,0.9,0.5] }`: a lever and how hard to push.
 - `{ "k":"slider", "label":"what the slider changes", "min":0, "max":100, "start":50, "unit":"cm", "show":[{"at":[0,30],"say":"words shown while the slider is in this range"}] }`: for anything else; the child slides and the words and a bar change.
-- `{ "k":"count", "items":"🏸", "total":20, "pick":"how many do you think…" }`: a small counting or chance game.
+- `{ "k":"count", "items":"🏸", "total":20, "pick":"the thing to count" }`: `total` small pictures the child taps to cross off as they count, with a running total.
 
 Write each picture's `aria` text in `caption`/`text`; it is read aloud to children who cannot see it.
 
@@ -65,7 +65,7 @@ Write each picture's `aria` text in `caption`/`text`; it is read aloud to childr
 Each project keeps all its existing fields (`id, name, level, idea, need, about, cover, steps…`: read `app/content/stream/kolam.json` and `solarpunk.json` for the feel). Add:
 
 ```json
-"days": [ { "day":1, "t":"Shape the pot", "text":"...", "wait":"let it dry in the shade" }, ... ],
+"plan": [ { "day":1, "t":"Shape the pot", "text":"...", "wait":"let it dry in the shade" }, ... ],
 "behind": [
   { "kind":"science", "t":"Why clay hardens", "text":"...", "pic":PIC?, "unit":"sci.materials.properties" },
   { "kind":"maths",   "t":"...", "text":"...", "worked":[...], "ask":[...] },
@@ -74,7 +74,7 @@ Each project keeps all its existing fields (`id, name, level, idea, need, about,
 ],
 "try_next": "one way to take the project further, a changed variable or a new question"
 ```
-`days` only where the craft really takes more than one sitting (drying, setting, growing, practice, a game played over rounds). Otherwise omit. Every project has at least 2 `behind` items, covering at least two of science, maths, history/people, and at least one of them has a `pic`. Ten projects per stream, levels 1 to 3 spread like the other streams.
+`plan` only where the craft really takes more than one sitting (drying, setting, growing, practice, a game played over rounds). Otherwise omit. Every project has at least 2 `behind` items, covering at least two of science, maths, history/people, and at least one of them has a `pic`. Ten projects per stream, levels 1 to 3 spread like the other streams.
 
 ## Checks before you finish
 - The file parses as JSON (`python3 -c "import json;json.load(open(path))"`).
