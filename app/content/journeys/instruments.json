@@ -1,0 +1,3620 @@
+{
+ "id": "instruments",
+ "name": "Musical instruments",
+ "for": [
+  "Music"
+ ],
+ "match": [
+  "instrument",
+  "veena",
+  "violin",
+  "flute",
+  "tabla",
+  "mridangam",
+  "sitar",
+  "guitar",
+  "keyboard",
+  "drum",
+  "piano",
+  "harmonium"
+ ],
+ "about": "Twelve sittings that take a child who loves any instrument through every family of instruments in turn: strings, drones, bows, pipes and reeds, drums, clay and metal, keyboards, and electronic sound. Each sitting has the science and the maths of how the sound is made, the makers and players who are seldom named, and something real to build or measure with things found at home, ending with a one-string instrument the child tunes with a ruler and plays.",
+ "sessions": [
+  {
+   "id": "string",
+   "n": 1,
+   "title": "One string, three ways to change its note",
+   "question": "A veena has only a few strings. How do so many notes come out of them?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at any string instrument: a veena, a sitar, a violin, a guitar, or a picture of one. Count the strings. A veena has four strings for the tune. A violin has four. Yet a player gets dozens of different notes from them. Watch the left hand. It keeps moving along the strings. Today you find out what that hand is doing, with one rubber band.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M20 30H100V60H20Z"
+       ],
+       [
+        "red",
+        "M20 30L100 30"
+       ],
+       [
+        "thin",
+        "M14 66H106V73H14ZM16 66V69M20 66V69M24 66V69M28 66V69M32 66V69M36 66V69M40 66V69M44 66V69M48 66V69M52 66V69M56 66V69M60 66V69M64 66V69M68 66V69M72 66V69M76 66V69M80 66V69M84 66V69M88 66V69M92 66V69M96 66V69M100 66V69M104 66V69"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        24,
+        "rubber band"
+       ],
+       [
+        60,
+        48,
+        "open box"
+       ],
+       [
+        60,
+        78,
+        "ruler"
+       ]
+      ],
+      "caption": "An open box with a rubber band stretched across its mouth. A ruler lies below it for measuring."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The rubber-band string",
+     "need": "One rubber band, a ruler, and an open box or steel dabba without its lid.",
+     "steps": [
+      {
+       "t": "Stretch the rubber band around the box the long way, so one part of it crosses the open mouth. Pluck that part. Listen to the note and hum it."
+      },
+      {
+       "t": "Measure the part that is free to shake, from one edge of the box to the other. This is the whole string."
+      },
+      {
+       "t": "Now pinch the band firmly between finger and thumb somewhere along it, and pluck the part on one side of your pinch. Move the pinch about. Hunt for the place where the short part sings the same note as the whole string, only higher, like a child and a grown-up singing the same Sa. Measure that short part.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M20 30H100V60H20Z"
+         ],
+         [
+          "red",
+          "M20 30L100 30"
+         ],
+         [
+          "dark",
+          "M57.5 30a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0 -5 0Z"
+         ],
+         [
+          "cut",
+          "M40 16L40 27M38.6 24.4L40 27L41.4 24.4"
+         ],
+         [
+          "thin",
+          "M14 66H106V73H14ZM16 66V69M20 66V69M24 66V69M28 66V69M32 66V69M36 66V69M40 66V69M44 66V69M48 66V69M52 66V69M56 66V69M60 66V69M64 66V69M68 66V69M72 66V69M76 66V69M80 66V69M84 66V69M88 66V69M92 66V69M96 66V69M100 66V69M104 66V69"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          22,
+          "pinch here"
+         ],
+         [
+          40,
+          12,
+          "pluck here"
+         ],
+         [
+          40,
+          48,
+          "short part"
+         ],
+         [
+          60,
+          78,
+          "ruler"
+         ]
+        ],
+        "caption": "The same box. A finger pinches the band at the middle, and the left half is plucked."
+       }
+      },
+      {
+       "t": "Let go of the pinch. With your other hand, pull the band tighter from the side of the box, so the part over the mouth is stretched harder but is still the same length. Pluck. Tighter, then looser."
+      },
+      {
+       "t": "If you have a thicker band, put it on the same box beside the first and pluck both."
+      }
+     ],
+     "record": [
+      {
+       "k": "s1whole",
+       "label": "Whole string, edge to edge",
+       "unit": "cm"
+      },
+      {
+       "k": "s1half",
+       "label": "Short part that sang the same note, higher",
+       "unit": "cm"
+      },
+      {
+       "k": "s1tight",
+       "label": "Pulled tighter, the note went (higher or lower)",
+       "unit": ""
+      },
+      {
+       "k": "s1thick",
+       "label": "The thicker band sounded (higher or lower)",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "You pinched the band so that the short part sang the same note, one step of the ladder higher. About how long was the short part?",
+     "options": [
+      "About a quarter of the whole string",
+      "About half of the whole string",
+      "Almost the whole string"
+     ],
+     "answer": 1,
+     "why": "About half. Look at your own two numbers. Half the length gives the same note one octave higher: the upper Sa. A rubber band is a rough string and a pinch is a rough fret, so your number may be a centimetre off. If you guessed a quarter, you were thinking the right way: a quarter of the string gives the Sa above that one."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "wave",
+      "freq": [
+       1,
+       10,
+       2
+      ],
+      "amp": [
+       1,
+       10,
+       5
+      ]
+     },
+     "do": "Move the first slider up slowly: this is how fast the string shakes. Then move the second: this is how far it swings to each side.",
+     "see": "A fast shake is a high note. A slow shake is a low note. A wide swing is a loud note. A small swing is a soft one. When you plucked harder, the band swung wider but the note stayed the same. When you shortened or tightened it, the shake got faster. How fast a thing shakes is called its frequency, and it is counted in shakes each second, called hertz."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How much of the string is left to shake",
+      "min": 25,
+      "max": 100,
+      "start": 100,
+      "unit": "%",
+      "show": [
+       {
+        "at": [
+         91,
+         100
+        ],
+        "say": "The whole string. Call this note Sa."
+       },
+       {
+        "at": [
+         86,
+         90
+        ],
+        "say": "About 8 parts out of 9. The note is Ri, one step up."
+       },
+       {
+        "at": [
+         78,
+         85
+        ],
+        "say": "About 4 parts out of 5. The note is Ga."
+       },
+       {
+        "at": [
+         72,
+         77
+        ],
+        "say": "About 3 parts out of 4. The note is Ma."
+       },
+       {
+        "at": [
+         64,
+         71
+        ],
+        "say": "About 2 parts out of 3. The note is Pa. Sa and Pa together are the sound of a tanpura."
+       },
+       {
+        "at": [
+         57,
+         63
+        ],
+        "say": "About 3 parts out of 5. The note is Dha."
+       },
+       {
+        "at": [
+         52,
+         56
+        ],
+        "say": "About 8 parts out of 15. The note is Ni, just below the upper Sa."
+       },
+       {
+        "at": [
+         46,
+         51
+        ],
+        "say": "Half the string. The upper Sa: the same note, twice as many shakes each second."
+       },
+       {
+        "at": [
+         25,
+         45
+        ],
+        "say": "Less than half. One third of the string gives the Pa above the upper Sa. One quarter gives the Sa above that."
+       }
+      ]
+     },
+     "do": "Slide the string shorter, a little at a time, and stop wherever the words change.",
+     "see": "The notes of the scale sit at simple fractions of the string. This is what the player's left hand does on a veena or a sitar: each fret is a place that leaves a certain fraction of the string free to shake. A violin has no frets, so the player's fingers must find those places by ear."
+    },
+    {
+     "type": "know",
+     "title": "Length, pull and thickness",
+     "text": "A string that is pulled aside springs back, shoots past the middle, and springs back again, many times each second. The air around it is pushed and pulled in step, and that is the sound.\n\nThree things decide how fast a string shakes. Length: a shorter string shakes faster, so the note is higher. Pull, called tension: a tighter string springs back harder, so it shakes faster. Thickness: a heavier string is slower to turn round, so the note is lower.\n\nThe lute player Vincenzo Galilei tested these rules with weights hung on strings in Florence in the 1580s, and found that the pull must be four times as big, not twice, to raise a note by an octave. Marin Mersenne printed the full rules in Paris in 1636. Makers of veenas, lutes and harps had been choosing lengths, pulls and thicknesses by hand and ear for thousands of years before anyone wrote a rule.\n\nEvery string instrument uses all three. The pegs of a veena, sitar or violin change the pull, and that is how the player tunes before a concert. The low strings are thicker, and are often wound round with fine wire to make them heavier still. The fingers of the left hand change the length, and that is how the tune is played.\n\nA string alone is very quiet. Pluck your band in the air, off the box, and you can hardly hear it. The box, like the big hollow body of a veena, shakes with the string and pushes far more air. Session 2 is about that.\n\nHere is what we know so far, said honestly: 'half the length, twice the shakes' is exact only for a perfect string, one that is thin, bends easily and is held at two sharp points. Real strings are a little stiff, and a rubber band changes its own pull when you pinch it. That is why your numbers come close to a half and not exactly on it.",
+     "unit": "sci.sound.volume-and-pitch"
+    },
+    {
+     "type": "math",
+     "title": "Fractions on a string",
+     "text": "A fret divides a string into a part that shakes and a part that does not. The fraction that shakes decides the note. When the length is multiplied by a fraction, the number of shakes each second is multiplied by that fraction turned upside down.",
+     "worked": [
+      {
+       "t": "Kavya's veena string is 60 cm long and gives Sa. Half of it:",
+       "eq": "60 × 1/2 = 30 cm (upper Sa)"
+      },
+      {
+       "t": "Two thirds of it:",
+       "eq": "60 × 2/3 = 40 cm (Pa)"
+      },
+      {
+       "t": "Three quarters of it:",
+       "eq": "60 × 3/4 = 45 cm (Ma)"
+      },
+      {
+       "t": "If the whole string shakes 200 times each second, half the string shakes",
+       "eq": "200 × 2 = 400 times"
+      },
+      {
+       "t": "Two thirds of the string shakes",
+       "eq": "200 × 3/2 = 300 times"
+      },
+      {
+       "t": "Pull is different. To get the upper Sa by tightening alone, the pull must be 4 times as big, not 2 times, because",
+       "eq": "2 × 2 = 4"
+      }
+     ],
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "red",
+        "M10 30L110 30"
+       ],
+       [
+        "dark",
+        "M8 30a2 2 0 1 0 4 0a2 2 0 1 0 -4 0ZM108 30a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+       ],
+       [
+        "thin",
+        "M60 24L60 44M76.7 24L76.7 52M85 24L85 60"
+       ]
+      ],
+      "text": [
+       [
+        10,
+        22,
+        "whole"
+       ],
+       [
+        60,
+        49,
+        "1/2"
+       ],
+       [
+        76.7,
+        57,
+        "2/3"
+       ],
+       [
+        85,
+        65,
+        "3/4"
+       ],
+       [
+        110,
+        22,
+        "bridge"
+       ]
+      ],
+      "caption": "A string with three marks. One at half its length, one at two thirds, one at three quarters, measured from the bridge on the right."
+     },
+     "ask": [
+      {
+       "q": "Your whole string was {s1whole} cm. What is half of it? How close was your own measurement, {s1half} cm?",
+       "a": "Halve your first number. A gap of a centimetre or so is normal for a rubber band.",
+       "hint": "Divide by 2."
+      },
+      {
+       "q": "A sitar string is 90 cm long. Where is Pa, measured as the length left to shake?",
+       "a": "90 × 2/3 = 60 cm.",
+       "hint": "Find one third first, then double it."
+      },
+      {
+       "q": "A string shakes 240 times each second. The player presses the fret that leaves three quarters of it. How many shakes now?",
+       "a": "240 × 4/3 = 320 each second.",
+       "hint": "Turn 3/4 upside down and multiply."
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "title": "Strings in old Tamil poems and older books",
+     "text": "The Tamil poems of the Sangam age, roughly two thousand years old, speak again and again of the yazh, a harp with many open strings, and of the panar, the travelling musicians who carried the yazh from town to town. A harp has one string for each note. At some time, players began to stop one string at many places instead, on a long neck. The veena with 24 metal frets set in dark wax, the kind played in South India today, is usually traced to Thanjavur in the 1600s, in the time of King Raghunatha Nayaka and his minister Govinda Dikshita. Who exactly did what is not certain, and the craftspeople who built the first ones are not named in the records.\n\nIn the Natya Shastra, a Sanskrit book on drama and music put together roughly two thousand years ago, there is a test with two veenas tuned alike: the strings of one are loosened step by step while the other stays as it was, to show the small steps of pitch called shrutis.",
+     "when": "About 2,000 years ago to the 1600s"
+    },
+    {
+     "type": "open",
+     "q": "The old books speak of 22 small steps, called shrutis, inside one octave. Are they 22 exact fractions of a string?",
+     "views": [
+      {
+       "who": "Scholars who work from the old texts and from fractions (in Maharashtra, Vidyadhar Oke has built a harmonium with 22 notes to the octave)",
+       "view": "Yes. Each shruti can be given as an exact ratio, and instruments can be built to play them."
+      },
+      {
+       "who": "Researchers who measure recordings of concerts (for example Arvindh Krishnaswamy's measurements of Carnatic music, published in 2003)",
+       "view": "In real singing and playing, a note is seldom held still. It slides and shakes, and its pitch depends on the raga and the phrase. The measurements did not show 22 fixed places."
+      },
+      {
+       "who": "Many performing musicians",
+       "view": "A shruti is learnt by ear from a teacher, inside a raga. Whether a fraction can be written for it matters less than whether it sounds right in its place."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Page 1 of your instrument book. Draw your box and band. Write your two lengths. Then write three sentences that begin: 'A shorter string…', 'A tighter string…', 'A thicker string…'.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "drone",
+   "n": 2,
+   "title": "The strings nobody plucks",
+   "question": "A sitar has strings the player never touches, and they still ring. How?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Behind almost every Indian singer sits someone with a tanpura: a long neck, a round body, four strings, plucked one after another, over and over. The tanpura plays no tune. It gives the drone: Sa and Pa, held like a floor under the music. Now look closely at a picture of a sitar. Under the main strings, below the frets, runs a second row of thin strings. The player hardly ever plucks them. They are called taraf, and they ring by themselves.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M10 50a18 20 0 1 0 36 0a18 20 0 1 0 -36 0Z"
+       ],
+       [
+        "paper",
+        "M44 46H110V54H44Z"
+       ],
+       [
+        "red",
+        "M20 47L110 47M20 49.5L110 49.5M20 52L110 52M20 54.5L110 54.5"
+       ],
+       [
+        "dark",
+        "M26 43H31V57H26Z"
+       ]
+      ],
+      "text": [
+       [
+        28,
+        24,
+        "hollow body"
+       ],
+       [
+        80,
+        40,
+        "four strings"
+       ],
+       [
+        28,
+        76,
+        "bridge"
+       ]
+      ],
+      "caption": "A tanpura lying on its side: a round hollow body, a long neck, four strings and a wide bridge on the body."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Two spoons that pass their swing",
+     "need": "Thread or string, two spoons of the same size, two chairs. If there is a guitar, veena, sitar or piano in the house, that too.",
+     "steps": [
+      {
+       "t": "Put two chairs back to back, about a metre apart. Tie a string from one chair to the other and leave it a little slack.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "thin",
+          "M14 10L14 70M106 10L106 70"
+         ],
+         [
+          "fold",
+          "M14 14Q60 24 106 14"
+         ],
+         [
+          "thin",
+          "M44 19L44 54M76 19L76 54"
+         ],
+         [
+          "dark",
+          "M40.5 57a3.5 3.5 0 1 0 7 0a3.5 3.5 0 1 0 -7 0ZM72.5 57a3.5 3.5 0 1 0 7 0a3.5 3.5 0 1 0 -7 0Z"
+         ],
+         [
+          "cut",
+          "M34 62L24 62M26.6 60.6L24 62L26.6 63.4"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          8,
+          "slack string"
+         ],
+         [
+          44,
+          68,
+          "spoon 1"
+         ],
+         [
+          78,
+          68,
+          "spoon 2"
+         ],
+         [
+          24,
+          58,
+          "pull"
+         ]
+        ],
+        "caption": "A slack string tied between two chairs. Two spoons hang from it on threads of the same length. An arrow shows the first spoon being pulled back."
+       }
+      },
+      {
+       "t": "Hang each spoon from the slack string on a thread about 30 cm long. Measure, so that the two threads are just the same length. Let both hang still."
+      },
+      {
+       "t": "Pull spoon 1 back towards you and let go. Do not touch spoon 2. Watch both for a full minute."
+      },
+      {
+       "t": "Count how many swings spoon 1 makes before it has almost stopped and spoon 2 is swinging widely. Keep watching: the swing comes back."
+      },
+      {
+       "t": "Now shorten the thread of spoon 2 to about half. Start spoon 1 again and watch for a minute."
+      },
+      {
+       "t": "If there is a string instrument at home: put your mouth near the strings, sing one loud steady note, stop, and listen. With a piano, ask a grown-up to hold down the right-hand pedal first."
+      }
+     ],
+     "record": [
+      {
+       "k": "s2swings",
+       "label": "Swings before spoon 2 had taken over",
+       "unit": "swings"
+      },
+      {
+       "k": "s2short",
+       "label": "With one thread short, spoon 2 (swung widely or hardly moved)",
+       "unit": ""
+      },
+      {
+       "k": "s2sing",
+       "label": "The instrument answered my note (yes, no, or none at home)",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "You swung spoon 1, and spoon 2 began to swing by itself. Then you made spoon 2's thread short. What happened this time?",
+     "options": [
+      "Spoon 2 swung even more, because it was lighter to move",
+      "Spoon 2 hardly moved",
+      "Both spoons stopped at once"
+     ],
+     "answer": 1,
+     "why": "Spoon 2 only shivered. Each little tug along the slack string arrives in spoon 1's time. When the threads match, every tug reaches spoon 2 at just the right moment and the swing builds up. When they do not match, some tugs help and the next ones spoil it. If you chose the first answer, it was a fair thought: a lighter push does move an easier thing, but timing matters more than size here."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "swing",
+      "length": [
+       0.2,
+       2,
+       1
+      ]
+     },
+     "do": "Set the length to 1 metre and count the swings in ten seconds. Then set it to a quarter of a metre and count again. Try a few lengths in between.",
+     "see": "Every length has its own time and keeps to it, whether the swing is wide or small. A quarter of the length swings twice as fast. A string, a spoon on a thread, the air in a pot, the wooden belly of a veena: each has a rate of shaking of its own. Something that pushes at that rate, again and again, can set it going. That is called resonance."
+    },
+    {
+     "type": "know",
+     "title": "Resonance: a push at the right time",
+     "text": "A child on a swing knows resonance already. Push every time the swing comes back, and small pushes build a big swing. Push at any other time, and nothing much happens.\n\nA taraf string under a sitar's frets is tuned to one note of the raga. When the player sounds that note on the main string, the bridge and the air shake at that rate, many times a second. The taraf string tuned to it gets a push at the right time, every time, and starts to ring. Strings tuned to other notes stay nearly still. This is called sympathetic vibration. A sarangi has more than thirty such strings.\n\nA hollow body does something different. The belly of a veena or the gourd of a tanpura is wide and thin, and it will shake at many rates, not one. The string rocks the bridge, the bridge rocks the belly, and the belly pushes a great deal of air. The body does not add energy. It lets the string give its energy to the air faster, so the note is louder and also dies away sooner.\n\nThe tanpura has one more secret, in its bridge. The bridge is wide and gently curved, and the player slips a bit of cotton thread under each string at just the right spot. The string then grazes the bridge as it shakes. That grazing is what gives the tanpura its buzzing, shimmering sound, full of high notes above the one that was plucked. The adjustment is called jivari (javari in the North).",
+     "unit": "sci.sound.vibration"
+    },
+    {
+     "type": "math",
+     "title": "The notes hiding inside one note",
+     "text": "A string does not only shake as a whole. At the same time it shakes in halves, in thirds, in quarters. So one plucked string gives a family of notes at once: its own number of shakes, then 2 times that, 3 times, 4 times and so on. These are called overtones or harmonics. A sympathetic string answers if its own note is one of the family.",
+     "worked": [
+      {
+       "t": "A sitar string shakes 120 times each second. Its family:",
+       "eq": "120, 240, 360, 480, 600…"
+      },
+      {
+       "t": "A taraf string tuned to 240 answers, because",
+       "eq": "120 × 2 = 240"
+      },
+      {
+       "t": "A taraf string tuned to 360 answers, because",
+       "eq": "120 × 3 = 360"
+      },
+      {
+       "t": "A taraf string tuned to 300 stays quiet: no whole number times 120 makes 300.",
+       "eq": "120 × 2 = 240, 120 × 3 = 360"
+      },
+      {
+       "t": "Your spoons: a thread a quarter as long swings twice as fast, because",
+       "eq": "2 × 2 = 4"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A string shakes 100 times each second. Which of these strings will answer: 200, 250, 300?",
+       "a": "200 and 300. They are 2 times and 3 times 100. 250 is not a whole number of times.",
+       "hint": "Count up in hundreds."
+      },
+      {
+       "q": "The four strings of a tanpura are often tuned Pa, Sa, Sa, and a low Sa that shakes half as fast. If the middle Sa is 240, what is the low Sa, and what is Pa (one and a half times the low Sa)?",
+       "a": "Low Sa is 120. Pa is 120 × 3/2 = 180.",
+       "hint": "Half of 240 first."
+      },
+      {
+       "q": "Spoon 2 took over after {s2swings} swings of spoon 1. About how many swings would the whole trip there and back take?",
+       "a": "About double your number.",
+       "hint": "There and back is two trips."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "C. V. Raman",
+     "when": "1888 to 1970; the paper is from 1921",
+     "where": "Kolkata, at the Indian Association for the Cultivation of Science",
+     "text": "Before his famous work on light, Chandrasekhara Venkata Raman spent years on the physics of Indian instruments. In 1921 he wrote about the veena and the tanpura. A rule of physics at the time said that if you pluck a string at a certain point, the overtones that need that point to stay still cannot sound. Raman found that on a tanpura they sound all the same. He traced this to the curved bridge and the way the string touches it.",
+     "credit": "The association where Raman worked was founded in 1876 by the doctor Mahendralal Sircar, so that Indians could do science under colonial rule; few people remember his name. The jivari itself was worked out by instrument makers and players, by hand and ear, long before any physicist looked at it."
+    },
+    {
+     "type": "history",
+     "title": "Ringing strings around the world",
+     "text": "Strings that ring without being touched were thought of in many places. In India they are on the sitar, the sarod, the sarangi and the chitravina. In Norway the Hardanger fiddle has four or five of them under the bowed strings. In Europe an old instrument called the viola d'amore has them too. Nobody is sure whether the idea travelled between these places or was found more than once.",
+     "when": "From at least the 1600s"
+    },
+    {
+     "type": "open",
+     "q": "Exactly how does the curved bridge make the tanpura's shimmer?",
+     "views": [
+      {
+       "who": "C. V. Raman, in 1921",
+       "view": "The string does not leave the bridge at one fixed point. It wraps and unwraps on the curve, and this puts energy into overtones that a sharp bridge would leave silent."
+      },
+      {
+       "who": "Physicists who build computer models of a string meeting a curved surface",
+       "view": "The models now make a buzz very like the real one. But the result changes a great deal with tiny changes in the curve and in where the thread sits, and matching a model to one real instrument is still hard."
+      },
+      {
+       "who": "The makers who file the bridges",
+       "view": "The curve is shaped by hand and tested by ear, a little at a time. A bridge wears down with playing and has to be 'opened' again. No drawing or formula is used."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your two spoons and the slack string. Write how many swings the hand-over took. Then answer in your own words: why does a taraf string ring for one note and stay quiet for another?",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "bow",
+   "n": 3,
+   "title": "Pluck it or bow it",
+   "question": "A plucked note fades in a second or two. How does a violin hold one note for as long as the player likes?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Pluck a string and the note is loudest at the start, then fades. Nothing can be done about it once the finger has left. Now watch a violinist, in a Carnatic concert or any other. The bow moves slowly across the string and the note goes on and on, growing or shrinking as the player wishes, like a voice. The bow is a stick strung with a flat ribbon of hair. How can rubbing a string with hair make it sing?",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M10 50L110 50"
+       ],
+       [
+        "paper",
+        "M30 20L96 34L95 38L29 24Z"
+       ],
+       [
+        "cut",
+        "M52 14L74 19M71.1 19.8L74 19L71.8 17"
+       ],
+       [
+        "dark",
+        "M8 50a2 2 0 1 0 4 0a2 2 0 1 0 -4 0ZM108 50a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        10,
+        "bow moves"
+       ],
+       [
+        60,
+        62,
+        "string"
+       ],
+       [
+        100,
+        28,
+        "hair"
+       ]
+      ],
+      "caption": "A string held at both ends. A bow lies across it and an arrow shows the bow moving sideways."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The squawking cup",
+     "need": "A paper cup or a small curd tub, strong thread about 50 cm long, a matchstick or paper clip, a small piece of cloth, water, an eraser.",
+     "steps": [
+      {
+       "t": "Push an eraser slowly across a table, pressing down hard. Feel how it does not glide. It grips, jumps, grips, jumps. Remember that feeling."
+      },
+      {
+       "t": "Ask a grown-up to make a small hole in the middle of the cup's bottom with a pin or a pen. Thread the string through and tie the end inside the cup to the matchstick, so it cannot pull out.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M44 10H76L72 40H48Z"
+         ],
+         [
+          "red",
+          "M60 40L60 74"
+         ],
+         [
+          "dark",
+          "M54 52H66V59H54Z"
+         ],
+         [
+          "cut",
+          "M72 50L72 66M70.6 63.4L72 66L73.4 63.4"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          6,
+          "cup, upside down"
+         ],
+         [
+          84,
+          58,
+          "pull down"
+         ],
+         [
+          42,
+          56,
+          "wet cloth"
+         ]
+        ],
+        "caption": "A cup held upside down with a thread hanging from the middle of its base. A wet cloth pinches the thread, and an arrow shows the cloth being pulled downwards."
+       }
+      },
+      {
+       "t": "Hold the cup in one hand. With dry fingers, pinch the thread near the cup and pull down along it. Listen."
+      },
+      {
+       "t": "Wet the cloth and squeeze it out. Pinch the thread with the wet cloth and pull down in one firm stroke. Listen again."
+      },
+      {
+       "t": "Try a slow pull and a fast pull. Try pulling in short tugs. Then hold the thread halfway down, so only a short piece is in use, and pull."
+      }
+     ],
+     "record": [
+      {
+       "k": "s3loud",
+       "label": "Louder with (dry fingers or wet cloth)",
+       "unit": ""
+      },
+      {
+       "k": "s3short",
+       "label": "With the short piece of thread the squawk was (higher, lower or the same)",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "The wet cloth made the thread squawk. What was the cloth doing to the thread, many times each second?",
+     "options": [
+      "Sliding smoothly along it",
+      "Gripping it, slipping, gripping again",
+      "Squeezing water into it"
+     ],
+     "answer": 1,
+     "why": "Grip, slip, grip, slip, just like the eraser on the table, but far faster. Each slip gives the thread a tiny jerk. The thread carries the jerks to the bottom of the cup, and the cup pushes the air, as the body of a violin does. Smooth sliding would be nearly silent, which is what you heard with dry fingers on some threads."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How hard the bow presses on the string",
+      "min": 0,
+      "max": 100,
+      "start": 45,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         0,
+         20
+        ],
+        "say": "Too light. The hair skates over the string without gripping it properly. The sound is thin, airy and whistly."
+       },
+       {
+        "at": [
+         21,
+         70
+        ],
+        "say": "The hair grips the string, carries it aside, and lets it snap back once in every shake. A clear, steady note. Pressing harder inside this range makes the note brighter and a little louder."
+       },
+       {
+        "at": [
+         71,
+         100
+        ],
+        "say": "Too heavy. The string cannot snap back on time. The grip holds too long and lets go at the wrong moments. The sound is a crunch or a scratch."
+       }
+      ]
+     },
+     "do": "Slide from the lightest touch to the heaviest and read what the string does.",
+     "see": "There is a band in the middle where bowing works. Where the band lies changes with how fast the bow moves and how near the bridge it is: close to the bridge, the bow must press harder. A learner's scratchy sound is the bow outside the band. Finding the band, on every note, is a great part of learning the violin.",
+     "wish": "A bowed string seen from the side, slowed down: the string is two straight pieces meeting at a sharp corner. The corner races along the string to one end, turns, and races back, tracing a lens shape. While the corner is on the far side of the bow the string sticks to the moving bow hair; when the corner passes under the bow the string slips back. A slider sets bow pressure; too light or too heavy breaks the pattern."
+    },
+    {
+     "type": "know",
+     "title": "Stick and slip",
+     "text": "Bow hair by itself slides over a string and makes almost no sound. So players rub the hair with rosin, a hard, sticky stuff made from the resin of pine trees. Rosin grips well when two things are still against each other, and grips much less once they are sliding. That difference is the whole secret.\n\nThe moving bow grips the string and carries it sideways. The further the string is pulled, the harder it pulls back. At last the pull is more than the grip can hold. The string breaks free and flies back: it slips. Then it slows, the hair catches it, and it is carried aside again. Stick, slip, stick, slip.\n\nThe string keeps the time. It slips once in each of its own shakes, so the note is the string's note, set by its length, pull and thickness as in Session 1. For the A string of a violin that is 440 slips every second.\n\nA plucked string is given its energy once. A bowed string is fed a little more on every shake, for as long as the bow moves. That is why a bowed note can be held, swelled and bent, and why the violin took so well to the slides and shakes of Carnatic music.\n\nFriction, the grip between two surfaces, is still not fully understood. Scientists can measure it very well, but working it out from the atoms upward is an open problem.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M10 60L112 60M10 14L10 60"
+       ],
+       [
+        "red",
+        "M10 56L34 26L36 56L60 26L62 56L86 26L88 56L110 28"
+       ]
+      ],
+      "text": [
+       [
+        24,
+        20,
+        "stick"
+       ],
+       [
+        40,
+        70,
+        "slip"
+       ],
+       [
+        60,
+        76,
+        "time"
+       ],
+       [
+        86,
+        14,
+        "string pulled aside"
+       ]
+      ],
+      "caption": "A zigzag graph. The line climbs slowly while the string sticks to the bow, then drops suddenly when the string slips, again and again."
+     },
+     "unit": "sci.forces.friction"
+    },
+    {
+     "type": "math",
+     "title": "Counting the slips",
+     "text": "The number of shakes each second is the frequency, counted in hertz. A bowed string slips once in every shake. So shakes each second times seconds gives the number of slips in a note.",
+     "worked": [
+      {
+       "t": "The A string of a violin, bowed for 1 second:",
+       "eq": "440 × 1 = 440 slips"
+      },
+      {
+       "t": "Held for 3 seconds:",
+       "eq": "440 × 3 = 1,320 slips"
+      },
+      {
+       "t": "A violin bow has about 65 cm of hair. If one stroke lasts 5 seconds, the bow moves",
+       "eq": "65 ÷ 5 = 13 cm each second"
+      },
+      {
+       "t": "In that one stroke, the A string slips",
+       "eq": "440 × 5 = 2,200 times"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A low string shakes 200 times each second. How many slips in a note 4 seconds long?",
+       "a": "200 × 4 = 800.",
+       "hint": "Shakes each second × seconds."
+      },
+      {
+       "q": "The player uses the whole 65 cm of hair in 2 seconds. How fast is the bow moving? Is that faster or slower than the 5-second stroke?",
+       "a": "65 ÷ 2 = 32 and a half cm each second. Faster.",
+       "hint": "Distance ÷ time."
+      },
+      {
+       "q": "One stroke up and one stroke down, 5 seconds each, on the A string. How many slips altogether?",
+       "a": "2,200 + 2,200 = 4,400.",
+       "hint": "Add the two strokes."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "N. Rajam; A. Kanyakumari; Lalgudi G. Jayaraman; Kunnakudi Vaidyanathan",
+     "when": "Rajam born 1938; Jayaraman 1930 to 2013; Vaidyanathan 1935 to 2008",
+     "where": "Chennai, Varanasi, Vizianagaram, Lalgudi and Kunnakudi",
+     "text": "N. Rajam grew up in Chennai in a family of Carnatic violinists and took the violin into Hindustani music. She shaped a way of bowing that follows a singer's voice so closely that it is called gayaki ang, the singing style, and she taught for decades at Banaras Hindu University in Varanasi. A. Kanyakumari, from Vizianagaram in Andhra Pradesh, accompanied the singer M. L. Vasanthakumari for many years, and in 2016 received the Sangita Kalanidhi of the Music Academy in Chennai, an honour very few violinists who are women have been given. Lalgudi Jayaraman, from a family of musicians in Lalgudi near Tiruchirappalli, made the violin sound like a voice singing the words, and composed varnams and tillanas that dancers and singers still perform. Kunnakudi Vaidyanathan, from Kunnakudi in Tamil Nadu, was loved for his bold, playful bowing in concerts and in film music.",
+     "credit": "In a Carnatic concert the violinist sits to the side and follows the singer, phrase after phrase, with no rehearsal. For a long time accompanists were paid less and named in smaller letters, and women accompanists least of all."
+    },
+    {
+     "type": "history",
+     "title": "How the violin came to sit on an Indian ankle",
+     "text": "Bowed instruments are old in India: the ravanahatha of Rajasthan, the sarangi, and the pena of Manipur are all played with a bow. The violin itself came with Europeans. Around 1800, Baluswami Dikshitar, brother of the composer Muthuswami Dikshitar, is said to have learnt it from a European player near Madras and to have begun using it for Carnatic music. A little later Vadivelu, a musician and dance master from Thanjavur, played it at the court of Swathi Thirunal in Thiruvananthapuram.\n\nIndian players changed how the violin is held. The player sits on the floor, and the scroll of the violin rests against the ankle while the other end rests on the chest or collarbone. The instrument is held steady by the body, so the left hand is free to slide along the string. The strings are tuned to Sa and Pa, not to the European notes.",
+     "when": "Around 1800 onwards"
+    },
+    {
+     "type": "open",
+     "q": "Do the old violins of Antonio Stradivari (made in Italy about 300 years ago) really sound better than new ones?",
+     "views": [
+      {
+       "who": "Claudia Fritz, Joseph Curtin and their team, who ran blind tests with expert players in 2010 and 2012",
+       "view": "Players wearing dark goggles could not tell old violins from new ones better than by chance, and more of them preferred a new one. In a later test, listeners in a hall also tended to prefer the new violins."
+      },
+      {
+       "who": "Many soloists and dealers",
+       "view": "A short test in a hotel room or a hall is not the same as living with an instrument for years. A great old violin has a range of colours that takes a long time to learn."
+      },
+      {
+       "who": "Wood scientists",
+       "view": "Several ideas have been offered for a special sound: slow-grown, dense wood from a cold period in Europe, or chemicals used to treat the wood. None of them has been shown to make a difference that listeners can hear."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw the cup and thread. Then draw a zigzag like the one in today's picture and label one 'stick' and one 'slip'. Write: what does rosin do, and where does it come from?",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "pipes",
+   "n": 4,
+   "title": "Pipes: a column of air",
+   "question": "A flute has no string and no skin. What is shaking?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at a bansuri or a Carnatic flute. It is a hollow stick of bamboo with a row of holes. Look at a nadaswaram or a shehnai: a long tube that widens to a bell, with a tiny reed at the top. Look inside a harmonium if someone will open one for you: rows of small brass tongues. None of them has a string. In all of them the thing that shakes is air, or a thin tongue that chops the air. Today you measure a column of air with a ruler.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M16 18H52V30H16ZM68 18H104V30H68Z"
+       ],
+       [
+        "dark",
+        "M14 16H17V32H14Z"
+       ],
+       [
+        "red",
+        "M17 18Q52 24 52 24M17 30Q52 24 52 24"
+       ],
+       [
+        "red",
+        "M68 24Q86 12 104 24M68 24Q86 36 104 24"
+       ]
+      ],
+      "text": [
+       [
+        34,
+        12,
+        "one end closed"
+       ],
+       [
+        86,
+        12,
+        "both ends open"
+       ],
+       [
+        34,
+        40,
+        "still at the closed end"
+       ],
+       [
+        86,
+        50,
+        "still in the middle"
+       ],
+       [
+        60,
+        66,
+        "red: how far the air swings"
+       ]
+      ],
+      "caption": "Two pipes. The left one is closed at one end: the air swings most at the open end and not at all at the closed end. The right one is open at both ends: the air swings most at both ends and is still in the middle."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The straw in the glass, and the tube on your knee",
+     "need": "A straw, a tall glass of water, a ruler, and a stiff tube open at both ends (the cardboard tube from a roll of foil, or a short piece of plastic pipe), a book.",
+     "steps": [
+      {
+       "t": "Stand the straw in the water. Rest your lower lip on the top of the straw and blow gently across the hole, as if cooling a spoon of sambar, until you hear a whistle. It takes a few tries.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M38 28H82V70H38Z"
+         ],
+         [
+          "soft",
+          "M39 46H81V69H39Z"
+         ],
+         [
+          "thin",
+          "M57 8H63V64H57Z"
+         ],
+         [
+          "cut",
+          "M70 8L70 46M68 8L72 8M68 46L72 46"
+         ],
+         [
+          "cut",
+          "M40 6L56 8M53.2 9.1L56 8L53.6 6.2"
+         ]
+        ],
+        "text": [
+         [
+          44,
+          4,
+          "blow across"
+         ],
+         [
+          92,
+          28,
+          "air column"
+         ],
+         [
+          60,
+          76,
+          "water"
+         ]
+        ],
+        "caption": "A straw standing in a glass of water. An arrow shows breath blowing across the top. A bracket marks the air column, from the top of the straw down to the water."
+       }
+      },
+      {
+       "t": "Keep blowing and slowly lift the straw, then lower it. Listen to the note slide."
+      },
+      {
+       "t": "Hold the straw so that a long piece is above the water. Blow, hum the note, and measure the air column: from the top of the straw down to the water."
+      },
+      {
+       "t": "Now lower the straw until you hear the same note one octave higher (remember the upper Sa from Session 1). Measure the air column again."
+      },
+      {
+       "t": "Take the stiff tube. Tap its side on your knee with both ends open and listen for the short 'pock' note. Then press one end flat against a book and tap the tube again."
+      }
+     ],
+     "record": [
+      {
+       "k": "s4long",
+       "label": "Long air column",
+       "unit": "cm"
+      },
+      {
+       "k": "s4oct",
+       "label": "Air column for the same note, one octave up",
+       "unit": "cm"
+      },
+      {
+       "k": "s4closed",
+       "label": "With one end closed, the tube's note went (higher or lower)",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "You closed one end of the tube with a book. What happened to its note?",
+     "options": [
+      "It went higher, because the tube is now smaller inside",
+      "It went lower, by about an octave",
+      "It did not change, because the tube is the same length"
+     ],
+     "answer": 1,
+     "why": "Lower, by about an octave. The tube is the same length, but with one end shut the air can only swing in and out at the other end. The longest wave that fits is now twice as long, so the shake is half as fast. If you said 'no change', you were right that length matters most. The ends matter too."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Length of a flute's air column (open at both ends)",
+      "min": 15,
+      "max": 70,
+      "start": 33,
+      "unit": "cm",
+      "show": [
+       {
+        "at": [
+         15,
+         18
+        ],
+        "say": "About 1,000 shakes each second. A very small, high flute."
+       },
+       {
+        "at": [
+         19,
+         24
+        ],
+        "say": "About 700 to 900 shakes each second. A small flute with a bright, high voice, like many Carnatic flutes."
+       },
+       {
+        "at": [
+         25,
+         30
+        ],
+        "say": "About 570 to 680 shakes each second."
+       },
+       {
+        "at": [
+         31,
+         36
+        ],
+        "say": "About 470 to 550 shakes each second. Near 33 cm the note is the C that sits one octave above the middle of a keyboard."
+       },
+       {
+        "at": [
+         37,
+         48
+        ],
+        "say": "About 350 to 460 shakes each second. A middle-sized bansuri."
+       },
+       {
+        "at": [
+         49,
+         60
+        ],
+        "say": "About 280 to 350 shakes each second. A large bansuri with a deep, soft voice."
+       },
+       {
+        "at": [
+         61,
+         70
+        ],
+        "say": "About 240 to 280 shakes each second. Near 65 cm the note is middle C. A flute this long needs a wide stretch of the fingers."
+       }
+      ]
+     },
+     "do": "Slide the pipe longer and shorter. Find 33 cm, then find 65 cm.",
+     "see": "Twice the length gives half the shakes, the same rule as for a string. When a flute player lifts fingers off the holes, the air column works roughly as if it ended at the first open hole. So opening holes from the far end, one at a time, shortens the column and climbs the scale. It is only roughly so: the size of each hole and the wall of the bamboo change the note a little, and makers place and widen every hole by ear.",
+     "wish": "Two pipes side by side with the air drawn as dots. In the closed pipe the dots near the open end slide in and out a lot and the dots at the closed end stay still. In the open pipe the dots at both ends move and the middle stays still. A length slider stretches the pipes and the motion slows; a button closes or opens the end."
+    },
+    {
+     "type": "know",
+     "title": "Flutes, reeds and brass tongues",
+     "text": "In a flute the player blows a thin stream of air across the edge of a hole. The stream flips in and out of the hole, and that sets the air inside the pipe swinging back and forth along its length. The pipe decides the rate: a long column swings slowly, a short one fast. A bansuri is open at the far end and is held sideways. Pannalal Ghosh, in the 1900s, made the bansuri much longer and deeper so that it could play the slow, low music of a full raga.\n\nA nadaswaram and a shehnai have a reed: two thin blades of dried cane or grass, tied together. Blown, the blades clap shut and spring open hundreds of times a second and chop the breath into puffs. The pipe below is a cone, widening to a bell. A cone-shaped pipe with a reed behaves much like a pipe open at both ends. A pipe that is the same width all along, with a reed, such as a clarinet, behaves like a pipe closed at one end. That is one of the stranger facts of sound, and it comes out of the mathematics of waves in a cone.\n\nA harmonium has a free reed: a brass tongue fixed at one end over a slot just its own size. Air from the bellows pushes the tongue through the slot and it springs back, again and again. Here no pipe sets the note. The tongue does, by its own length and thickness. A tuner scrapes a little metal off near the tip to raise the note, and near the fixed end to lower it.\n\nBecause a harmonium's notes are fixed, it cannot slide between them as a voice or a sarangi can. That is why All India Radio stopped broadcasting it from 1940. The ban was relaxed in 1971 for accompanying singers. Many singers love the harmonium, and many others do not: a real disagreement among musicians.",
+     "unit": "sci.sound.waves"
+    },
+    {
+     "type": "math",
+     "title": "From a ruler to a number of shakes",
+     "text": "Sound travels through warm air at about 340 metres each second. One full wave in a pipe closed at one end is 4 times as long as the pipe. In a pipe open at both ends it is 2 times as long. Divide the speed by the length of the wave and you have the shakes each second.",
+     "worked": [
+      {
+       "t": "Yazhini's straw has 8 and a half cm of air above the water. It is closed at the bottom by the water. The wave is",
+       "eq": "4 × 8.5 = 34 cm = 0.34 m"
+      },
+      {
+       "t": "Shakes each second:",
+       "eq": "340 ÷ 0.34 = 1,000"
+      },
+      {
+       "t": "She lowers the straw until the column is 4 and a quarter cm. The wave is",
+       "eq": "4 × 4.25 = 17 cm = 0.17 m"
+      },
+      {
+       "t": "Shakes each second:",
+       "eq": "340 ÷ 0.17 = 2,000 (one octave up)"
+      },
+      {
+       "t": "A tube 34 cm long, open at both ends:",
+       "eq": "2 × 34 = 68 cm; 340 ÷ 0.68 = 500"
+      },
+      {
+       "t": "The same tube with one end closed:",
+       "eq": "4 × 34 = 136 cm; 340 ÷ 1.36 = 250"
+      },
+      {
+       "t": "These sums treat the wave as ending exactly at the mouth of the pipe. In truth it reaches a little way outside, so real notes are a bit lower than the sums say."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your long column was {s4long} cm and your octave column was {s4oct} cm. Divide the first by the second. What did you expect, and what did you get?",
+       "a": "You expect about 2. Anything from about 1.8 to 2.2 is a good result for a straw and an ear.",
+       "hint": "Bigger ÷ smaller."
+      },
+      {
+       "q": "A closed column is 10 cm long. How long is its wave, and how many shakes each second?",
+       "a": "4 × 10 = 40 cm = 0.4 m. 340 ÷ 0.4 = 850.",
+       "hint": "Multiply by 4, change to metres, then divide 340 by it."
+      },
+      {
+       "q": "A flute's air column is 50 cm, open at both ends. How many shakes each second?",
+       "a": "2 × 50 = 100 cm = 1 m. 340 ÷ 1 = 340.",
+       "hint": "The wave is twice the pipe."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Madurai M. S. Ponnuthai; the Sikkil Sisters; Bismillah Khan; Hariprasad Chaurasia",
+     "when": "Ponnuthai about 1929 to 2012; Bismillah Khan 1916 to 2006; Chaurasia born 1938",
+     "where": "Madurai and Sikkil in Tamil Nadu; Varanasi; Prayagraj and Mumbai",
+     "text": "The nadaswaram is played at temples and weddings across the South, and for generations almost only by men. Ponnuthai of Madurai learnt it as a girl, gave her first concert at about thirteen, and is remembered as the first woman to play it in public. Kunjumani and Neela, the Sikkil Sisters, played the Carnatic flute together for decades. Bismillah Khan was born in Dumraon in Bihar and lived in Varanasi. The shehnai had been an instrument for doorways and processions; he made it a concert instrument, played at the Red Fort in Delhi on 15 August 1947, the day of India's independence, and was given the Bharat Ratna in 2001. Hariprasad Chaurasia was the son of a wrestler in Prayagraj (Allahabad) and learnt music at first without telling his father. He later went for teaching to Annapurna Devi, whom you will meet in Session 11.",
+     "credit": "Nadaswaram and shehnai players mostly came from communities that were kept at the edges of the concert world, and played standing outside while others sat on the stage. Ponnuthai's name is missing from most lists of great nadaswaram players. The people who cut and season the reeds, without which neither instrument makes a sound, are almost never named."
+    },
+    {
+     "type": "open",
+     "q": "What exactly does the air do at the mouth hole of a flute?",
+     "views": [
+      {
+       "who": "Flute makers",
+       "view": "We know what works. The angle of the edge, the size of the hole and the thickness of the wall are shaped by trial, and small changes can be heard at once."
+      },
+      {
+       "who": "Physicists who study wind instruments (for example Joe Wolfe's music acoustics group at the University of New South Wales in Sydney)",
+       "view": "The stream of breath wobbles in and out of the hole and feeds the swinging air inside, and the swinging air steers the stream. Each controls the other. The main picture is clear, but the swirling of the air at the edge is hard to measure and hard to calculate."
+      },
+      {
+       "who": "Players",
+       "view": "The lips keep changing the stream's speed, width and angle from note to note. Much of the sound is made by the player's mouth, not only by the pipe."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your straw in the glass with both air columns marked and measured. Under it, work out the shakes each second for each, the way Yazhini did. Then draw one pipe closed at an end and one open at both ends.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "drums",
+   "n": 5,
+   "title": "Drums: the black patch",
+   "question": "Most drums go 'thud'. How do a mridangam and a tabla sing a real note?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at the right-hand face of a mridangam or the smaller drum of a tabla pair. In the middle is a smooth black circle. It is not paint. It is a hard paste, built up in many thin layers, and without it the drum would not be a mridangam or a tabla at all. Now tap a table, a bucket, a cardboard box. Each makes a thud or a boom, and you cannot sing the note. A tabla player tunes the drum to the singer's Sa. Today you find out what the black patch does.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M10 38a24 24 0 1 0 48 0a24 24 0 1 0 -48 0Z"
+       ],
+       [
+        "dark",
+        "M25 38a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z"
+       ],
+       [
+        "paper",
+        "M64 38a24 24 0 1 0 48 0a24 24 0 1 0 -48 0Z"
+       ],
+       [
+        "fold",
+        "M88 14L88 62"
+       ],
+       [
+        "fold",
+        "M77 38a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z"
+       ]
+      ],
+      "text": [
+       [
+        34,
+        72,
+        "with patch"
+       ],
+       [
+        88,
+        72,
+        "still lines"
+       ],
+       [
+        34,
+        8,
+        "black patch"
+       ]
+      ],
+      "caption": "Two round drum skins seen from above. The left has a black circle in the middle. The right shows two dotted lines, one straight across and one ring, where a shaking skin stays still."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The dough patch",
+     "need": "A balloon, scissors, a steel tumbler or strong cup, a rubber band, a pencil with an eraser on the end, a spoon of atta and a little water.",
+     "steps": [
+      {
+       "t": "Ask a grown-up to help you cut the neck off the balloon. Stretch the round part tightly over the mouth of the tumbler and hold it with the rubber band. This is your drum skin."
+      },
+      {
+       "t": "Tap the skin with the eraser end of the pencil: first in the middle, then near the edge. Listen for which tap is deeper and which rings longer.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M44 30H76L72 70H48Z"
+         ],
+         [
+          "fill",
+          "M44 30a16 4 0 1 0 32 0a16 4 0 1 0 -32 0Z"
+         ],
+         [
+          "dark",
+          "M56 30a4 1.5 0 1 0 8 0a4 1.5 0 1 0 -8 0Z"
+         ],
+         [
+          "thin",
+          "M84 12L66 27"
+         ]
+        ],
+        "text": [
+         [
+          88,
+          10,
+          "pencil"
+         ],
+         [
+          60,
+          76,
+          "tumbler"
+         ],
+         [
+          34,
+          28,
+          "dough"
+         ]
+        ],
+        "caption": "A tumbler with a balloon skin stretched over its mouth. A small dark lump of dough sits in the middle of the skin and a pencil taps beside it."
+       }
+      },
+      {
+       "t": "Mix the atta with a few drops of water into a stiff dough. Roll a ball the size of a pea, flatten it, and press it gently onto the middle of the skin."
+      },
+      {
+       "t": "Tap beside the dough, halfway to the edge. Hum the note. Is it higher or lower than before?"
+      },
+      {
+       "t": "Add more dough, to make a patch the size of a small coin. Tap again. Then add a great deal, the size of a big marble. Tap again. Write what you really hear, even if it is not what you expect."
+      }
+     ],
+     "record": [
+      {
+       "k": "s5edge",
+       "label": "Deeper sound when tapped (in the middle or near the edge)",
+       "unit": ""
+      },
+      {
+       "k": "s5dough",
+       "label": "With a little dough the note went (higher or lower)",
+       "unit": ""
+      },
+      {
+       "k": "s5lots",
+       "label": "With a great deal of dough the sound became",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "You pressed a small patch of dough onto the middle of the skin. What happened to the note?",
+     "options": [
+      "It went higher, because the skin is thicker now",
+      "It went lower, because the skin is heavier now",
+      "Nothing, because dough is soft"
+     ],
+     "answer": 1,
+     "why": "Lower. The dough adds weight just where the skin moves most, and a heavier thing shakes more slowly, like the thick rubber band in Session 1. If you said higher, you may have been thinking of tightening, which does raise a note. Weight and tightness pull in opposite directions."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Paste on the middle of the skin",
+      "min": 0,
+      "max": 10,
+      "start": 0,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         0,
+         1
+        ],
+        "say": "A bare skin. Its overtones are about 1.6, 2.1 and 2.3 times the lowest note. They do not fit together, so the ear hears a thud with no clear pitch."
+       },
+       {
+        "at": [
+         2,
+         4
+        ],
+        "say": "A little paste. The lowest note has dropped. The overtones have dropped by different amounts and are moving towards 2 and 3 times the lowest."
+       },
+       {
+        "at": [
+         5,
+         7
+        ],
+        "say": "The right amount, in the right shape. The overtones sit close to 2, 3, 4 and 5 times the lowest note, like the overtones of a string. Now the drum has a pitch you can sing."
+       },
+       {
+        "at": [
+         8,
+         10
+        ],
+        "say": "Too much. The skin is so loaded that it can hardly ring. A short, dead thump."
+       }
+      ]
+     },
+     "do": "Slide the paste from none to a great deal.",
+     "see": "A drum maker is steering the overtones. The patch is thickest in the middle and thinner towards its edge, and each thin layer is rubbed on, dried and tested by ear. On a mridangam's other face the player does it fresh for each concert, with a wet paste of rava, and scrapes it off afterwards.",
+     "wish": "A round drum skin seen at a slant, shaking in slow motion in four ways the child can choose: the whole skin up and down; two halves see-sawing across a still straight line; four quarters; and a middle that goes up while an outer ring goes down, with a still circle between. A 'paste' slider thickens a dark patch at the centre and the printed overtone numbers move from 1.59, 2.14, 2.30 towards 2, 3, 4."
+    },
+    {
+     "type": "know",
+     "title": "Why a skin is not a string",
+     "text": "A string shakes as a whole, in halves, in thirds, and so on. Its overtones are 2, 3, 4 times the lowest note. The ear joins such a family into one clear note.\n\nA round skin has more ways to shake. The whole skin can go up and down. Two halves can see-saw across a line that stays still. A middle part can rise while an outer ring falls. For a plain, even skin these ways of shaking have rates about 1.59, 2.14, 2.30 and 2.65 times the lowest. They do not belong to one family. So a plain drum gives a boom, and nobody can say which note it is.\n\nThe black patch changes this. It makes the middle of the skin heavier than the rest. That slows the different ways of shaking by different amounts, and with the right patch they land close to 1, 2, 3, 4 and 5. The drum now has a note.\n\nThe patch on a mridangam is made from cooked rice worked together with a fine black powder ground from a dark, heavy stone. The tabla's patch is made in a similar way, with a starch paste and a fine iron-rich powder. Every maker has a recipe and guards it. The left face of the mridangam gets a wet paste of rava and water before each concert. A dholak often has a sticky paste on the inside of its deep-voiced skin.\n\nThe drum is tuned by tapping the ring around the skin: down to tighten it and raise the note, up to loosen it. The player listens at each of the lacing points, all the way round, until the skin is evenly tight.",
+     "unit": "sci.sound.sources-of-sound"
+    },
+    {
+     "type": "math",
+     "title": "Is it a family?",
+     "text": "A set of overtones is a family, called harmonic, if each one is the lowest note times a whole number. Then the ear hears one note.",
+     "worked": [
+      {
+       "t": "A string with lowest note 150:",
+       "eq": "150 × 2 = 300, 150 × 3 = 450, 150 × 4 = 600"
+      },
+      {
+       "t": "A plain skin with lowest note 150. Its next way of shaking:",
+       "eq": "150 × 1.59 = 238.5"
+      },
+      {
+       "t": "And the next:",
+       "eq": "150 × 2.14 = 321"
+      },
+      {
+       "t": "238.5 and 321 are not 300 and 450. Not a family."
+      },
+      {
+       "t": "A mridangam's patched face tuned to 150 gives close to",
+       "eq": "150, 300, 450, 600, 750"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A tabla is tuned so its main note is 240. If the patch is doing its work, what are the next three overtones close to?",
+       "a": "480, 720 and 960.",
+       "hint": "240 × 2, × 3, × 4."
+      },
+      {
+       "q": "A plain skin has lowest note 100. What are its next two overtones?",
+       "a": "159 and 214.",
+       "hint": "100 × 1.59 and 100 × 2.14."
+      },
+      {
+       "q": "Which of these sets is a family: (a) 200, 400, 600 or (b) 200, 318, 428?",
+       "a": "(a). In (b) 318 is 200 × 1.59 and 428 is 200 × 2.14: a plain skin.",
+       "hint": "Divide each by the first number."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Thirukokarnam Ranganayaki Ammal; Palghat Mani Iyer; Zakir Hussain",
+     "when": "Ranganayaki Ammal 1910 to 1998; Mani Iyer 1912 to 1981; Zakir Hussain 1951 to 2024",
+     "where": "Pudukkottai in Tamil Nadu; Palakkad in Kerala; Mumbai",
+     "text": "Ranganayaki Ammal learnt the mridangam in Pudukkottai from the great teacher Dakshinamurthy Pillai. At a music conference in Madras in 1927 she was the only woman among more than twenty mridangam players, and she was still in her teens. Palghat Mani Iyer of Palakkad began playing in concerts as a boy and changed what the mridangam was for: no longer only a keeper of time behind the singer, but a second voice in the music. Zakir Hussain, son of the tabla player Alla Rakha, played his first concerts as a child, and through groups such as Shakti brought the tabla to listeners all over the world. Today Anuradha Pal on the tabla and Dandamudi Sumathi on the mridangam are among the women who have made the stage theirs.",
+     "credit": "Ranganayaki Ammal is missing from most histories of the mridangam. For most of the last century leading mridangam players, Mani Iyer among them for much of his career, did not accompany women singers, and women who played percussion were treated as a curiosity."
+    },
+    {
+     "type": "history",
+     "title": "A physicist listens to a drum",
+     "text": "In 1920, C. V. Raman and his co-worker Sivakali Kumar sent a short report to the journal Nature. They had found that the mridangam and tabla give overtones very close to 2, 3, 4 and 5 times the lowest note, which the drums of a European orchestra did not. In a longer study in 1934 Raman showed the ways of shaking one by one: fine sand sprinkled on the skin gathers along the lines that stay still.\n\nThe trick of showing still lines with sand was made famous by Ernst Chladni in Germany, who in 1787 drew a violin bow along the edge of metal plates covered with sand. And the drum makers had reached the result long before any of this, by ear.",
+     "when": "1787, 1920 and 1934"
+    },
+    {
+     "type": "open",
+     "q": "Do we fully understand why the patch works?",
+     "views": [
+      {
+       "who": "C. V. Raman (1920 and 1934)",
+       "view": "The heavy patch brings several ways of shaking to the same rate and lines the others up, giving the first five harmonics."
+      },
+      {
+       "who": "B. S. Ramakrishna and Man Mohan Sondhi (1954), and physicists since",
+       "view": "Treating the skin as two joined parts, a heavy middle and a light rim, gives numbers that match well. But a real drum also has several layers of skin, a patch that tapers, air trapped inside the shell and a second skin at the other end. A complete calculation of a real mridangam has not been done."
+      },
+      {
+       "who": "Drum makers",
+       "view": "Each skin is different in thickness and stretch. No recipe could replace testing by ear, layer by layer. The knowledge is in the hands."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your tumbler drum from above, with the dough. Write what happened to the note with a little dough and with a great deal. Then draw a mridangam and colour in the black patch on the right face and the rava paste on the left.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "metal",
+   "n": 6,
+   "title": "Clay pots, bells and bars",
+   "question": "Why does a steel plate ring when you hold it one way and go 'clunk' when you hold it another way?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A ghatam is a clay pot. A temple bell is a cup of metal. A pair of cymbals, a gong, the bowls of a jal tarang, the bars of a xylophone: none of them has a string, a skin or a pipe. The whole thing is the instrument. The whole body shakes. Hold a steel plate flat on your palm and tap it: clunk. Hang it from one finger by its rim and tap it: it rings. Where you touch it matters. Today you hunt for the places where a ringing thing stays still.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "fill",
+        "M12 30H108V38H12Z"
+       ],
+       [
+        "red",
+        "M33.5 22L33.5 46M86.5 22L86.5 46"
+       ],
+       [
+        "fold",
+        "M12 26Q60 46 108 26"
+       ],
+       [
+        "thin",
+        "M12 54L108 54M12 54V56M21.6 54V56M31.2 54V56M40.8 54V56M50.4 54V56M60 54V56M69.6 54V56M79.2 54V56M88.8 54V56M98.4 54V56M108 54V56"
+       ]
+      ],
+      "text": [
+       [
+        33.5,
+        18,
+        "still"
+       ],
+       [
+        86.5,
+        18,
+        "still"
+       ],
+       [
+        60,
+        48,
+        "moves most"
+       ],
+       [
+        60,
+        66,
+        "a bar, marked in tenths"
+       ]
+      ],
+      "caption": "A flat metal bar. A dotted curve shows it bending as it rings. Two red marks, a little less than a quarter of the way in from each end, show the places that stay still."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Find the quiet points",
+     "need": "A steel ruler, or a long spanner, a metal rod or a piece of metal pipe. A pencil. A steel pot, lota or clay pot with a narrow mouth.",
+     "steps": [
+      {
+       "t": "Measure the bar and write down its length."
+      },
+      {
+       "t": "Pinch the bar lightly between one finger and thumb right at one end. Let it hang. Tap it in the middle with the pencil. Count how long it rings."
+      },
+      {
+       "t": "Now pinch it in the exact middle and tap near one end. Count again."
+      },
+      {
+       "t": "Move your pinch a little at a time from the end towards the middle, tapping each time. Find the place where the bar rings longest and clearest. Measure how far that place is from the end."
+      },
+      {
+       "t": "The pot. Hold the pot against your tummy with its mouth facing you. Tap its side with your fingertips while you slowly cover and uncover the mouth with your other palm, or press the mouth against your tummy and ease it away.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M52 14H68L68 20Q92 30 92 50Q92 72 60 72Q28 72 28 50Q28 30 52 20Z"
+         ],
+         [
+          "cut",
+          "M60 2L60 12M58.6 9.4L60 12L61.4 9.4M60 12L60 2M61.4 4.6L60 2L58.6 4.6"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          44,
+          "air inside"
+         ],
+         [
+          84,
+          8,
+          "open and close"
+         ]
+        ],
+        "caption": "A round pot with a narrow mouth. Arrows at the mouth show it being opened and closed."
+       }
+      }
+     ],
+     "record": [
+      {
+       "k": "s6len",
+       "label": "Length of my bar",
+       "unit": "cm"
+      },
+      {
+       "k": "s6best",
+       "label": "Best place to hold it, measured from the end",
+       "unit": "cm"
+      },
+      {
+       "k": "s6pot",
+       "label": "When I covered the mouth, the pot's note went (higher or lower)",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Where along the bar did it ring longest when you held it there?",
+     "options": [
+      "Right at the end",
+      "A little less than a quarter of the way along",
+      "In the exact middle"
+     ],
+     "answer": 1,
+     "why": "A little less than a quarter of the way along. A ringing bar bends like a bow, the ends going one way while the middle goes the other. Between them are two places that hardly move at all. Fingers there take nothing away. Fingers at the end or the middle, where the bar moves most, soak up the shaking at once. If you heard a thin, high 'ting' when you held the middle, well spotted: that is a second way of bending, and its still place is the middle."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Where you hold the bar, as a part of its length from one end",
+      "min": 0,
+      "max": 50,
+      "start": 0,
+      "unit": "%",
+      "show": [
+       {
+        "at": [
+         0,
+         8
+        ],
+        "say": "At the end. The end moves the most, so your fingers stop it. A dull clunk."
+       },
+       {
+        "at": [
+         9,
+         17
+        ],
+        "say": "Getting closer. A short ring."
+       },
+       {
+        "at": [
+         18,
+         27
+        ],
+        "say": "About 22 parts in 100 from the end. The bar hardly moves here. It rings long and clear. The bars of a xylophone rest on their supports at just these two places."
+       },
+       {
+        "at": [
+         28,
+         42
+        ],
+        "say": "Past the quiet point. The ring gets shorter again."
+       },
+       {
+        "at": [
+         43,
+         50
+        ],
+        "say": "The middle. The lowest note is stopped. You may hear a thin, higher note, from a second way of bending that is still in the middle."
+       }
+      ]
+     },
+     "do": "Slide your fingers from the end of the bar to the middle.",
+     "see": "Every ringing thing has still places and moving places. A bell is hung from its top, a cymbal is held at its centre, a ghatam rests on the player's lap, and a gong hangs from two holes near its rim. Each is held where it moves least."
+    },
+    {
+     "type": "know",
+     "title": "When the whole body is the instrument",
+     "text": "A bar, a bell or a plate is stiff. When a string is pulled aside, its tightness brings it back. When a bar is bent, its own stiffness brings it back. That changes the rules. For a string, half the length means twice the shakes. For a bar, half the length means four times the shakes.\n\nThe overtones change too. A bar's overtones are not 2, 3 and 4 times its lowest note. They are about 2.76 and 5.4 times. That is why a tapped spoon sounds like a 'ting' and not like a sung note. Makers of xylophones carve a hollow under each bar to pull the overtones into line. Bell makers do it with the bell's shape, thick at the lip and thin at the waist, and by shaving metal from the inside while the bell turns on a lathe.\n\nA gong or a cymbal is a thin plate with a great many ways of shaking, all packed close together. Strike it softly and you hear a few of them. Strike it hard and they all sound at once, which is why a cymbal crash is a rush of sound with no note.\n\nBell metal is copper with tin melted into it, roughly four parts copper to one part tin. It is hard and rings for a long time. Mannar in Kerala, Nachiarkoil in Tamil Nadu and Sarthebari in Assam are towns known for this work.\n\nA ghatam is two instruments in one. The clay wall rings when fingers, thumbs and nails strike it. And the air inside the pot has a note of its own, deep and soft, which you changed with your palm. A big space with a small opening gives a low note. Covering part of the opening makes it lower still. Players use that for the 'gumki', the deep bending sound.",
+     "unit": "sci.materials.properties"
+    },
+    {
+     "type": "math",
+     "title": "Bars are not strings",
+     "text": "Two rules to compare. String: length × 1/2 gives shakes × 2. Bar: length × 1/2 gives shakes × 4, because 2 × 2 = 4. And the quiet points of an even bar are at about 0.224 of its length from each end.",
+     "worked": [
+      {
+       "t": "Ammu's steel ruler is 30 cm long. Its quiet points are",
+       "eq": "30 × 0.224 = 6.7 cm from each end"
+      },
+      {
+       "t": "A bar 40 cm long rings at 500 shakes each second. A bar of the same metal and thickness, 20 cm long:",
+       "eq": "500 × 4 = 2,000"
+      },
+      {
+       "t": "That is two octaves higher, not one, because",
+       "eq": "500 × 2 = 1,000 and 1,000 × 2 = 2,000"
+      },
+      {
+       "t": "For just one octave higher the bar must be about 0.71 times as long, because",
+       "eq": "0.71 × 0.71 is about 0.5"
+      },
+      {
+       "t": "So the bar an octave above the 40 cm bar is about",
+       "eq": "40 × 0.71 = 28.4 cm"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your bar was {s6len} cm long. Where should its quiet points be? You found {s6best} cm. How close was that?",
+       "a": "Multiply your length by 0.224. Within a centimetre is a fine result, and a spanner or a ruler with a hole is not an even bar, so its quiet points shift.",
+       "hint": "Length × 0.224."
+      },
+      {
+       "q": "A xylophone bar is 30 cm long. About how long is the bar one octave higher?",
+       "a": "30 × 0.71 = 21.3 cm.",
+       "hint": "Times 0.71, not times a half."
+      },
+      {
+       "q": "A bar rings at 300. A bar of the same kind, one third as long, rings at how many?",
+       "a": "3 × 3 = 9 times as fast: 2,700.",
+       "hint": "Multiply the number by itself."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Meenakshi Kesavan; Sukkanya Ramgopal; Vikku Vinayakram; Seetha Doraiswamy",
+     "when": "Meenakshi Kesavan died in 2017; Sukkanya Ramgopal born 1957; Vinayakram born 1942; Seetha Doraiswamy 1926 to 2013",
+     "where": "Manamadurai, Chennai and Bengaluru",
+     "text": "The ghatams that Carnatic players want most come from Manamadurai, a town on the Vaigai river in Tamil Nadu. For decades the finishing was done by Meenakshi Kesavan. After a pot is shaped and half dry, the maker beats it all over with a wooden paddle, thousands of strokes, turning it a little each time, until the wall is even and the pot rings true. She was honoured by the Sangeet Natak Akademi for this work, and her family carries it on. Sukkanya Ramgopal wanted to learn the ghatam as a girl and was told that it was not for women. She learnt in Chennai, in the family school of Vikku Vinayakram, became the first woman to play the ghatam in concerts, and later lined up several ghatams tuned to different notes so that she could play tunes on clay. Vikku Vinayakram took the ghatam to stages around the world with the group Shakti. Seetha Doraiswamy kept the jal tarang, the row of water-filled bowls, alive in Carnatic music when almost nobody else played it.",
+     "credit": "A ghatam's maker is rarely named on a concert programme. Much of what is known about Meenakshi Kesavan's working day was written down by the journalist Aparna Karthikeyan for the People's Archive of Rural India."
+    },
+    {
+     "type": "history",
+     "title": "Sand, a bow and a prize",
+     "text": "After Ernst Chladni showed his sand patterns on plates to the scientists of Paris in 1808, the French Academy of Sciences offered a prize to anyone who could explain them with mathematics. Sophie Germain, who had taught herself mathematics from the books in her father's library and had written to famous mathematicians under a man's name, was the only person to send an answer. Her first two tries were turned down. Her third won the prize in 1816. As a woman she was not, at that time, allowed to sit in the Academy's meetings. Her equations were not complete, and others built on them, but the study of how plates, bells and gongs shake begins with her.",
+     "when": "1808 to 1816"
+    },
+    {
+     "type": "open",
+     "q": "Can a bell be fully designed by calculation, without tuning by ear?",
+     "views": [
+      {
+       "who": "Traditional bell founders, in Kerala as in Europe",
+       "view": "No two castings come out alike. Tiny differences in the metal and in cooling shift the notes. Every bell is listened to, and good ones are tuned by hand."
+      },
+      {
+       "who": "Engineers who use computers (in the 1980s a group in the Netherlands, working with the bell expert André Lehr, designed a bell with a new set of overtones that way)",
+       "view": "A computer can find shapes that no one would reach by trial. But the finished bell still had to be cast, measured and corrected."
+      },
+      {
+       "who": "Listeners",
+       "view": "Whether a bell sounds 'right' depends on the bells a person grew up with. A temple bell in Kerala and a church bell in Europe are tuned to please different ears."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your bar and mark its two quiet points with their distances. Draw the pot with its mouth open and closed and write which note was lower. Finish the sentence: 'A bar is not a string because…'",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "keys",
+   "n": 7,
+   "title": "Twelve keys and a strange number",
+   "question": "Why are there exactly twelve keys from one Sa to the next on a keyboard?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at a keyboard, a harmonium or a piano, or at today's picture. Find the pattern: two black keys, then three black keys, again and again. Start on any key and count every key, white and black, until the pattern begins again. Twelve. The thirteenth is the same note, one octave up. Every keyboard in the world has twelve. Why not ten, like our fingers? Today's answer is made of multiplying, and you will need a calculator.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M12 16H26V64H12ZM26 16H40V64H26ZM40 16H54V64H40ZM54 16H68V64H54ZM68 16H82V64H68ZM82 16H96V64H82ZM96 16H110V64H96Z"
+       ],
+       [
+        "dark",
+        "M22 16H30V45H22ZM36 16H44V45H36ZM64 16H72V45H64ZM78 16H86V45H78ZM92 16H100V45H92Z"
+       ]
+      ],
+      "text": [
+       [
+        19,
+        72,
+        "1"
+       ],
+       [
+        33,
+        72,
+        "3"
+       ],
+       [
+        47,
+        72,
+        "5"
+       ],
+       [
+        61,
+        72,
+        "6"
+       ],
+       [
+        75,
+        72,
+        "8"
+       ],
+       [
+        89,
+        72,
+        "10"
+       ],
+       [
+        103,
+        72,
+        "12"
+       ],
+       [
+        60,
+        10,
+        "7 white + 5 black = 12"
+       ]
+      ],
+      "caption": "Seven white keys with five black keys between them: a group of two black keys and a group of three. The white keys are numbered 1, 3, 5, 6, 8, 10 and 12."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The calculator hunt",
+     "need": "A calculator (a phone's will do), paper, a pencil, a ruler, sticky tape.",
+     "steps": [
+      {
+       "t": "Octaves first. Type 1, then multiply by 2 seven times. Write the answer. This is seven octaves: seven times, the shakes are doubled."
+      },
+      {
+       "t": "Now Pa. From Session 1, Pa is the note with one and a half times the shakes of Sa. Type 1, then multiply by 1.5 twelve times. Write the answer. This is twelve steps of Sa to Pa, stacked on top of each other."
+      },
+      {
+       "t": "Compare your two answers. Are they the same? Close?"
+      },
+      {
+       "t": "Now the strange number. Type 1, then multiply by 1.0595 twelve times. Write the answer."
+      },
+      {
+       "t": "Make a fret strip. Tape paper together into a strip a little over 60 cm long and draw a line 60 cm long: this is a string. On the calculator type 60 and multiply by 0.9439. Mark that length, measured from the right-hand end. Multiply by 0.9439 again and mark again. Do it twelve times. If there is a guitar at home, lay your strip beside its neck."
+      }
+     ],
+     "record": [
+      {
+       "k": "s7oct",
+       "label": "1 × 2, seven times",
+       "unit": ""
+      },
+      {
+       "k": "s7pa",
+       "label": "1 × 1.5, twelve times",
+       "unit": ""
+      },
+      {
+       "k": "s7step",
+       "label": "1 × 1.0595, twelve times",
+       "unit": ""
+      },
+      {
+       "k": "s7last",
+       "label": "My twelfth fret mark, from the right-hand end",
+       "unit": "cm"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Twelve steps of Sa-to-Pa, and seven octaves. Do they land on exactly the same note?",
+     "options": [
+      "Yes, exactly",
+      "Nearly: the stack of Pa steps lands a little too high",
+      "No, they are far apart"
+     ],
+     "answer": 1,
+     "why": "Nearly. Seven octaves is 128. Twelve Pa steps is about 129.7. So close, and never equal. It cannot be equal: one is made only of 2s multiplied together and the other has 3s in it, and no pile of 2s ever equals a pile of 3s. This small gap has troubled instrument makers on every continent for more than two thousand years. Twelve is the first number of steps where the gap gets this small, and that is why there are twelve keys."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Step number on the keyboard, counting from Sa at 240 shakes each second",
+      "min": 0,
+      "max": 12,
+      "start": 0,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         0,
+         0
+        ],
+        "say": "Step 0: Sa. Equal steps give 240 shakes each second, and the simple fraction 1 gives 240. They agree."
+       },
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "Step 1: a black key between two notes of this scale. Equal steps give 254.3 shakes each second."
+       },
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "Step 2: Ri. Equal steps give 269.4 shakes each second. The simple fraction 9/8 gives 270. They differ by 0.6."
+       },
+       {
+        "at": [
+         3,
+         3
+        ],
+        "say": "Step 3: a black key between two notes of this scale. Equal steps give 285.4 shakes each second."
+       },
+       {
+        "at": [
+         4,
+         4
+        ],
+        "say": "Step 4: Ga. Equal steps give 302.4 shakes each second. The simple fraction 5/4 gives 300. They differ by 2.4."
+       },
+       {
+        "at": [
+         5,
+         5
+        ],
+        "say": "Step 5: Ma. Equal steps give 320.4 shakes each second. The simple fraction 4/3 gives 320. They differ by 0.4."
+       },
+       {
+        "at": [
+         6,
+         6
+        ],
+        "say": "Step 6: a black key between two notes of this scale. Equal steps give 339.4 shakes each second."
+       },
+       {
+        "at": [
+         7,
+         7
+        ],
+        "say": "Step 7: Pa. Equal steps give 359.6 shakes each second. The simple fraction 3/2 gives 360. They differ by 0.4."
+       },
+       {
+        "at": [
+         8,
+         8
+        ],
+        "say": "Step 8: a black key between two notes of this scale. Equal steps give 381 shakes each second."
+       },
+       {
+        "at": [
+         9,
+         9
+        ],
+        "say": "Step 9: Dha. Equal steps give 403.6 shakes each second. The simple fraction 5/3 gives 400. They differ by 3.6."
+       },
+       {
+        "at": [
+         10,
+         10
+        ],
+        "say": "Step 10: a black key between two notes of this scale. Equal steps give 427.6 shakes each second."
+       },
+       {
+        "at": [
+         11,
+         11
+        ],
+        "say": "Step 11: Ni. Equal steps give 453.1 shakes each second. The simple fraction 15/8 gives 450. They differ by 3.1."
+       },
+       {
+        "at": [
+         12,
+         12
+        ],
+        "say": "Step 12: upper Sa. Equal steps give 480 shakes each second, and the simple fraction 2 gives 480. They agree."
+       }
+      ]
+     },
+     "do": "Move one step at a time from Sa up to the upper Sa. At each note of the scale, compare the two numbers.",
+     "see": "Each step multiplies the shakes by the same number, about 1.0595. Pa and Ma come out almost exactly where the simple fractions put them. Ga, Dha and Ni are off by several shakes each second. On a keyboard every note except the octave is a tiny bit 'out', by the same plan for every key. That is the bargain: nothing is perfect, and nothing is bad."
+    },
+    {
+     "type": "know",
+     "title": "The piano and the bargain",
+     "text": "Inside a piano each key throws a small hammer covered in felt at a string, or at two or three strings tuned alike. The hammer bounces off at once and the strings ring. A grand piano has 88 keys and more than 200 strings, and their pull adds up to many tonnes, so they are stretched on a frame of cast iron. Bartolomeo Cristofori built the first pianos in Florence, Italy, around 1700. Earlier keyboards plucked their strings and could not play loud and soft. His could, and that is what the instrument's full name, pianoforte, means: soft-loud.\n\nA veena player or a singer can put every note exactly where the raga wants it. A keyboard cannot. Each key has its string or reed, tuned once. So the tuner must decide, ahead of time, where all twelve notes go.\n\nIf the tuner uses the simple fractions from Session 1, counting from one Sa, the music is sweet as long as it stays with that Sa. Start a tune from a different key and some steps come out too wide and some too narrow. The cure in use today is called equal temperament: make all twelve steps exactly the same size. The octave must still be exactly 2. So each step is the number which, multiplied by itself twelve times, gives 2. That number is called the twelfth root of 2, and it is about 1.0595.\n\nIt is a strange number. It cannot be written as a fraction at all, and its decimals never end and never repeat. A keyboard is built on a number that nobody can write down completely.\n\nHarmoniums and electronic keyboards are tuned this way. It is one reason some Indian musicians were unhappy with the harmonium: its Ga and Dha are not quite the Ga and Dha a singer sings.",
+     "unit": "math.patterns.number-patterns"
+    },
+    {
+     "type": "math",
+     "title": "Equal steps",
+     "text": "To go up one key, multiply by about 1.0595. To go up two keys, multiply twice. Frets work backwards: each fret leaves about 0.9439 of the string that was left before, because 1 ÷ 1.0595 is about 0.9439.",
+     "worked": [
+      {
+       "t": "Twelve equal steps make an octave:",
+       "eq": "1.0595 × 1.0595 × … (12 times) is about 2"
+      },
+      {
+       "t": "Pa is 7 steps up. Seven multiplications give about",
+       "eq": "1.4983, very close to 1.5"
+      },
+      {
+       "t": "Ga is 4 steps up. Four multiplications give about",
+       "eq": "1.2599, not so close to 1.25"
+      },
+      {
+       "t": "With Sa at 240, the keyboard's Ga is",
+       "eq": "240 × 1.2599 = 302.4"
+      },
+      {
+       "t": "The simple-fraction Ga is",
+       "eq": "240 × 5/4 = 300"
+      },
+      {
+       "t": "On a 60 cm string the twelve equal-step frets leave these lengths, in cm:",
+       "eq": "56.6, 53.5, 50.5, 47.6, 44.9, 42.4, 40.0, 37.8, 35.7, 33.7, 31.8, 30.0"
+      },
+      {
+       "t": "The twelfth fret is at 30 cm: exactly half the string. The gaps between frets shrink as you go up, each one 0.9439 times the one before."
+      }
+     ],
+     "ask": [
+      {
+       "q": "You multiplied 1 by 1.0595 twelve times and got {s7step}. How far is that from 2? Why is it not exactly 2?",
+       "a": "It should be about 2.001. The true step is 1.059463…, with decimals that never end. 1.0595 is rounded, so twelve steps overshoot a tiny bit.",
+       "hint": "Take 2 away from your answer."
+      },
+      {
+       "q": "Your Pa stack gave {s7pa} and your octaves gave {s7oct}. Divide the first by the second.",
+       "a": "About 1.0136. The stack of Pa steps is a little more than 1 part in 100 too high. This gap has a name: the Pythagorean comma.",
+       "hint": "Bigger ÷ smaller."
+      },
+      {
+       "q": "Your twelfth fret mark was at {s7last} cm. Where should it be?",
+       "a": "At 30 cm, half of 60. Within half a centimetre is good work: every rounding on the way adds up.",
+       "hint": "An octave is half the string."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Zhu Zaiyu, and Simon Stevin",
+     "when": "Zhu Zaiyu 1536 to 1611; Stevin 1548 to 1620",
+     "where": "Henan province in China; the Netherlands",
+     "text": "Zhu Zaiyu was a prince of the Ming family who gave his life to music, mathematics and the calendar. In 1584 he published the exact arithmetic of twelve equal steps. He worked out the twelfth root of 2 to many decimal places with an abacus, by taking square roots and cube roots one after another, and gave the lengths of twelve pipes and strings built on it. Around the same time Simon Stevin, an engineer in the Netherlands, worked out the same idea in a paper that was not printed in his lifetime.",
+     "credit": "For a long time European books gave the credit to Europeans who came later. Zhu Zaiyu's work was printed first. Whether news of it reached Europe, perhaps through travellers and missionaries, or whether the idea was found twice, historians still argue."
+    },
+    {
+     "type": "history",
+     "title": "Other answers to the same puzzle",
+     "text": "In China the scholar Jing Fang, about 2,050 years ago, kept stacking Sa-to-Pa steps far past twelve and noticed that after 53 of them the gap almost disappears. In India the old texts divide the octave into 22 shrutis, not 12. Arab and Persian scholars such as al-Farabi, who died in 950, measured many kinds of steps on the strings of the oud. In Europe, organ and harpsichord tuners used dozens of different plans, some sweet in a few keys and sour in others. The famous set of pieces that Johann Sebastian Bach wrote in 1722 for a 'well-tuned' keyboard was probably meant for one of those plans, not for exactly equal steps. Twelve equal steps became the usual tuning for pianos only during the 1800s.",
+     "when": "About 50 BCE to the 1800s"
+    },
+    {
+     "type": "open",
+     "q": "Is twelve equal steps a good bargain for Indian music?",
+     "views": [
+      {
+       "who": "Critics of the harmonium (All India Radio's ban of 1940 followed arguments by musicians and writers, among them Rabindranath Tagore)",
+       "view": "No. Fixed, equal steps cannot give the exact Ga or Dha of a raga and cannot slide between notes. A learner who practises with them trains the ear wrongly."
+      },
+      {
+       "who": "Harmonium players and the many singers who use one",
+       "view": "The harmonium is steady, loud enough for a hall, and easy to carry. A good player chooses notes and touches with care, and some have their reeds tuned to the simple fractions for their own Sa."
+      },
+      {
+       "who": "Musicians who play in many keys or in groups of different instruments",
+       "view": "Equal steps let any tune begin on any key and let a piano, a guitar and a saxophone play together. Singers and violinists in such groups still bend their notes towards the simple fractions by ear."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Stick your fret strip into your book, folded. Write your three calculator answers. Then explain to someone at home, and write down in two sentences, why a keyboard has twelve keys.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "making",
+   "n": 8,
+   "title": "What an instrument is made of",
+   "question": "A veena was a tree. A mridangam was a tree and three animals. Who made them, and what did it cost?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look closely at any instrument you can get near, or at good photographs. What is each part made of? A veena is carved from the wood of a jackfruit tree. A sitar's round body is the dried shell of a gourd. A bansuri is bamboo. The skins of a mridangam came from a goat, a cow and a buffalo. The hair of a violin bow came from the tail of a horse. Rosin came from a pine tree. Strings are steel, bronze, nylon, and once were made from the gut of sheep. Every instrument is made of things that were alive, or dug from the ground, and shaped by someone's hands.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M24 22Q60 12 96 22V58Q60 68 24 58Z"
+       ],
+       [
+        "dark",
+        "M19 40a5 18 0 1 0 10 0a5 18 0 1 0 -10 0Z"
+       ],
+       [
+        "paper",
+        "M91 40a5 18 0 1 0 10 0a5 18 0 1 0 -10 0Z"
+       ],
+       [
+        "thin",
+        "M24 24L96 30L24 36L96 42L24 48L96 54"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        8,
+        "jackfruit wood shell"
+       ],
+       [
+        14,
+        70,
+        "skin"
+       ],
+       [
+        106,
+        70,
+        "skin"
+       ],
+       [
+        60,
+        76,
+        "one long strap, laced across"
+       ]
+      ],
+      "caption": "A mridangam drawn from the side: a barrel of wood with a skin at each end, and a strap laced back and forth between the two skins."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The tap test",
+     "need": "Three spoons of about the same size if you can find them: one steel, one wooden, one plastic. Thread. A pencil. A clay cup or flowerpot and a steel tumbler.",
+     "steps": [
+      {
+       "t": "Tie a thread to each spoon and hang them one at a time from your finger. Tap each with the pencil. Count slowly how long each one rings."
+      },
+      {
+       "t": "Put the three in order, from the longest ring to the shortest."
+      },
+      {
+       "t": "Now tap a clay cup and a steel tumbler, each held lightly by the rim. Which rings longer? Which has the deeper note?"
+      },
+      {
+       "t": "Knock with one knuckle on a wooden door, a table, a steel cupboard, a plastic bucket. Makers of veenas and violins choose their wood this way: they tap a board, listen to how long and how clearly it answers, and set aside the ones that sound dull."
+      }
+     ],
+     "record": [
+      {
+       "k": "s8long",
+       "label": "Longest ring (steel, wood or plastic)",
+       "unit": ""
+      },
+      {
+       "k": "s8short",
+       "label": "Shortest ring",
+       "unit": ""
+      },
+      {
+       "k": "s8clay",
+       "label": "Clay cup or steel tumbler: which rang longer",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "A mridangam player tunes the drum at home on a dry afternoon and carries it to a hall by the sea on a damp evening. What has happened to the note?",
+     "options": [
+      "It has gone up",
+      "It has gone down",
+      "Nothing: skin does not change"
+     ],
+     "answer": 1,
+     "why": "Down. Skin takes in water from damp air, swells and slackens, and a slacker skin gives a lower note. On a very dry day the opposite happens and the skin can pull so tight that it splits. Wood does the same, more slowly: it swells when damp and shrinks when dry. If you chose 'nothing', remember that skin and wood were once parts of living bodies that were mostly water."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Dampness of the air",
+      "min": 0,
+      "max": 100,
+      "start": 50,
+      "unit": "%",
+      "show": [
+       {
+        "at": [
+         0,
+         25
+        ],
+        "say": "Very dry air. Skins tighten and the note rises. A skin stretched too hard can split, and wood can crack along the grain. Players keep instruments wrapped in cloth."
+       },
+       {
+        "at": [
+         26,
+         60
+        ],
+        "say": "Comfortable air. The instrument holds its tuning for an hour or two."
+       },
+       {
+        "at": [
+         61,
+         85
+        ],
+        "say": "Damp air, as on the coast or in the monsoon. Skins slacken and the note falls. Tabla and mridangam players re-tune between pieces. Some warm the skin gently."
+       },
+       {
+        "at": [
+         86,
+         100
+        ],
+        "say": "Very damp. Skins go flabby and dull, steel strings begin to rust, and glue joints may loosen. Instruments are kept in closed cases, sometimes with a small bag of drying crystals."
+       }
+      ]
+     },
+     "do": "Slide from desert-dry to monsoon-damp.",
+     "see": "An instrument made from once-living things goes on changing with the weather. This is one reason makers dry their wood slowly, often for years, before they carve it, and one reason some players have turned to skins and bodies made of plastic or fibreglass, which hardly change at all."
+    },
+    {
+     "type": "know",
+     "title": "Wood, gourd, skin and metal",
+     "text": "A Thanjavur veena begins as a log from a jackfruit tree. The maker dries the log for a long time, then hollows the round bowl, the long neck and the curved head, in some veenas all from one piece of wood. Twenty-four brass frets are set into a bed of dark wax and moved, a hair's width at a time, until every note is right. The work takes weeks. Thanjavur veenas are protected by a Geographical Indication, which means that only veenas made in that tradition and place may be sold under the name.\n\nSitars and tanpuras are built around a gourd. The fruit is grown large, dried for months until the shell is hard and light, and cut open. A wooden neck is joined on and a thin wooden plate closes the front. In Miraj, in Maharashtra, families have done this for about two hundred years.\n\nA mridangam's shell is also jackfruit wood, hollowed from a single block. Each end is covered with layers of skin: goat, cow and buffalo are all used, each for a different layer or for the straps. The makers must judge every skin by touch: how thick, how stretchy, which way the back ran. In Peruvemba, a village near Palakkad in Kerala, families have made mridangams, maddalams and chendas for about two hundred years.\n\nWhy these materials? Makers say jackfruit wood carves cleanly, does not crack easily and gives a warm, strong sound. A light, stiff board, such as the spruce on the front of a violin, shakes easily and passes the string's energy to the air. Skin is thin, strong and can be stretched very tight. Each choice was reached by generations of trying.\n\nEach skin was once part of someone: a goat, a cow or a buffalo, who lived and felt. Each log was a tree, who took decades to grow. That is part of the true story of music, and people hold different views about it, which you will read below.",
+     "unit": "sci.materials.using-materials"
+    },
+    {
+     "type": "math",
+     "title": "How long is the strap?",
+     "text": "A mridangam's two skins are pulled tight by one long strap of buffalo hide, laced back and forth through 16 holes around each skin. Each trip from one end of the drum to the other is about as long as the drum.",
+     "worked": [
+      {
+       "t": "The strap leaves each of the 16 holes on one side and returns to it, so it crosses the drum",
+       "eq": "16 × 2 = 32 times"
+      },
+      {
+       "t": "Sahana's mridangam is 60 cm long. The strap is at least",
+       "eq": "32 × 60 = 1,920 cm"
+      },
+      {
+       "t": "In metres:",
+       "eq": "1,920 ÷ 100 = 19.2 m"
+      },
+      {
+       "t": "The strap runs on a slant and is knotted, so the maker cuts more than this. More than 19 metres, in one unbroken strip, from one hide."
+      }
+     ],
+     "ask": [
+      {
+       "q": "A smaller mridangam is 55 cm long. What is the least length of strap it needs?",
+       "a": "32 × 55 = 1,760 cm, or 17.6 m.",
+       "hint": "32 crossings."
+      },
+      {
+       "q": "A tabla also has 16 holes, and its strap runs from the skin to a ring at the bottom and back, about 20 cm each way. About how long is the strap?",
+       "a": "32 × 20 = 640 cm, or 6.4 m.",
+       "hint": "Same sum, shorter trip."
+      },
+      {
+       "q": "A jackfruit tree was planted in 1986 and felled in 2026 to make veenas. How many years had the tree been growing?",
+       "a": "2026 − 1986 = 40 years.",
+       "hint": "Take the smaller year from the bigger."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Parlandu, and the mridangam makers of Thanjavur; the makers of Peruvemba; K. Varadarangan",
+     "when": "Parlandu worked in the middle of the 1900s",
+     "where": "Thanjavur in Tamil Nadu; Peruvemba in Kerala; Bengaluru",
+     "text": "Parlandu, whose name is a Tamil form of Fernandes, was a mridangam maker in Thanjavur, the son of a maker named Sebastian. The greatest players of his time, Palghat Mani Iyer and Palani Subramania Pillai, relied on his hands and his ear to make their instruments ready. The players became famous. He did not. In Bengaluru, K. Varadarangan, a scientist and musician, has built a mridangam with a fibreglass shell and skins of man-made film, so that no animal is used and the drum does not go out of tune with the weather.",
+     "credit": "Most makers of skin instruments in the South come from Dalit communities, many of them Dalit Christians, and for generations the musicians they served would not eat with them or name them. Their story was gathered by the singer T. M. Krishna in a book, Sebastian and Sons (2020), from long talks with the makers and their families. The hall first booked for the book's release cancelled a few days before, which tells you how little the subject had been spoken of."
+    },
+    {
+     "type": "history",
+     "title": "Forests, elephants and the law",
+     "text": "Old veenas, sitars and violins were often decorated with ivory, cut from the tusks of elephants, and sitar bridges were made of ivory too. The trade killed elephants in great numbers. India banned the ivory trade in stages, in 1986 and 1991, and makers now use bone, antler, hard woods and plastics. Rosewood, loved by makers of guitars and many Indian instruments, was cut so heavily across the world that in 2017 trade in all rosewoods was put under the control of CITES, the international agreement on trade in wild animals and plants. Finished musical instruments were let out of the strictest paperwork in 2019.",
+     "when": "1986 to 2019"
+    },
+    {
+     "type": "open",
+     "q": "Should instruments still be made with the skins of animals?",
+     "views": [
+      {
+       "who": "Many players of the mridangam, tabla and chenda",
+       "view": "No man-made skin has yet matched the sound and the feel under the fingers of a real one, built up in layers by a master."
+      },
+      {
+       "who": "Makers in Thanjavur and Peruvemba",
+       "view": "This is our skill and our living, handed down over generations. What is wrong is not the skin but that the makers were hidden, underpaid and looked down on. Some also say good skins have become hard to get."
+      },
+      {
+       "who": "People who hold that no animal should be killed or used for human purposes, among them K. Varadarangan",
+       "view": "Music should not need anyone's death. The man-made drum is already good enough for concerts, and it will improve if players use it and ask for more."
+      },
+      {
+       "who": "People who study where materials come from",
+       "view": "Ask of every material: who lived or grew, who did the work, what was paid, what was left behind. Plastic and fibreglass are made from oil and do not rot. No choice is free of cost."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Choose one instrument. Draw it and label every part with what it is made of and where that came from: which tree, which plant, which animal, which metal. Write one question you would ask the person who made it.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "electric",
+   "n": 9,
+   "title": "Microphones, speakers and made-up sounds",
+   "question": "How does a veena played in Chennai come out of a phone in Shillong?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "At a concert, look for the microphones: one near the singer's mouth, one in front of the violin, one low down by the mridangam. Wires run from them to a desk with many knobs, and from there to big black boxes facing the listeners. Somewhere between the microphone and the box, the music is not sound at all. Nothing is shaking the air. It is travelling as electricity in a wire, or as a long list of numbers. Today you catch a sound and look at it.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M4 40L4.7 37.8L5.3 35.9L6 34.3L6.6 33.3L7.2 33L7.9 33.3L8.6 34.3L9.2 35.9L9.9 37.8L10.5 40L11.2 42.2L11.8 44.1L12.5 45.7L13.1 46.7L13.8 47L14.4 46.7L15 45.7L15.7 44.1L16.4 42.2L17 40L17.6 37.8L18.3 35.9L18.9 34.3L19.6 33.3L20.2 33L20.9 33.3L21.6 34.3L22.2 35.9L22.8 37.8L23.5 40L24.2 42.2L24.8 44.1L25.4 45.7L26.1 46.7L26.8 47L27.4 46.7L28.1 45.7L28.7 44.1L29.3 42.2L30 40"
+       ],
+       [
+        "dark",
+        "M36 22H38.5V58H36Z"
+       ],
+       [
+        "paper",
+        "M40 34H54V46H40Z"
+       ],
+       [
+        "thin",
+        "M42 34L42 46M45 34L45 46M48 34L48 46M51 34L51 46"
+       ],
+       [
+        "fill",
+        "M58 28H74V52H58Z"
+       ],
+       [
+        "red",
+        "M54 40H58M74 40Q92 40 96 30M96 30L108 30M105.4 31.4L108 30L105.4 28.6"
+       ]
+      ],
+      "text": [
+       [
+        18,
+        14,
+        "sound"
+       ],
+       [
+        30,
+        66,
+        "thin sheet"
+       ],
+       [
+        47,
+        30,
+        "coil"
+       ],
+       [
+        66,
+        60,
+        "magnet"
+       ],
+       [
+        98,
+        22,
+        "electric signal"
+       ]
+      ],
+      "caption": "Inside a microphone. Sound waves from the left push a thin sheet. A coil of wire fixed to the sheet moves beside a magnet, and an electric signal leaves along a wire to the right."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Catch a sound and look at it",
+     "need": "A phone with a voice recorder that draws the sound as a wavy line while it records (most do). Your rubber-band box from Session 1. A steel tumbler and a pillow. An old pair of earphones and a steel pin or paper clip.",
+     "steps": [
+      {
+       "t": "Start recording. Clap once. Wait. Hum one long steady note. Wait. Pluck your rubber band once. Stop, and look at the picture of the recording."
+      },
+      {
+       "t": "Find the three sounds in the picture. Which is a thin spike? Which is a long even band? Which starts tall and shrinks away?"
+      },
+      {
+       "t": "Record your hum twice more: once soft and once loud. Compare how tall the two bands are."
+      },
+      {
+       "t": "Play a song quietly from the phone's own speaker. Stand the phone, speaker end down, inside the steel tumbler. Then lay it on the pillow. Where is it loudest?"
+      },
+      {
+       "t": "Hold the steel pin near one earphone, with nothing playing. Does the earphone pull the pin? There is a small magnet inside every earphone and every loudspeaker."
+      }
+     ],
+     "record": [
+      {
+       "k": "s9clap",
+       "label": "The clap looked like (a spike, a band, or a fading shape)",
+       "unit": ""
+      },
+      {
+       "k": "s9pluck",
+       "label": "The pluck looked like",
+       "unit": ""
+      },
+      {
+       "k": "s9loud",
+       "label": "The phone sounded loudest (in the open, in the tumbler, or on the pillow)",
+       "unit": ""
+      },
+      {
+       "k": "s9pin",
+       "label": "The earphone pulled the pin (yes or no)",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "A microphone has a thin sheet, a coil of wire and a magnet. So does a loudspeaker. What is the difference between them?",
+     "options": [
+      "A microphone has a much stronger magnet",
+      "They do the same job in opposite directions",
+      "A loudspeaker has a battery inside"
+     ],
+     "answer": 1,
+     "why": "Opposite directions. In a microphone, sound moves the sheet, the sheet moves the coil beside the magnet, and that makes a tiny, changing electric current. In a loudspeaker, a changing current in the coil makes the magnet push and pull it, the coil moves the sheet, and the sheet moves the air. Engineers have used a small loudspeaker as a microphone and it works, weakly. Not every microphone is built this way: the ones in phones use a different trick, with a thin sheet that stores electric charge."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "wave",
+      "freq": [
+       1,
+       10,
+       3
+      ],
+      "amp": [
+       1,
+       10,
+       5
+      ]
+     },
+     "do": "Pretend this is the one sound-maker inside a synthesiser. Set a low, soft note. Then a high, loud one. Then try to match the note you hummed.",
+     "see": "A synthesiser starts with a plain wave like this, made by an electric circuit that swings back and forth. One knob sets how fast: the pitch. Another sets how big: the loudness. That alone sounds thin, like a whistle. To make it sound like a flute or a veena, the machine adds more waves at 2, 3 and 4 times the rate, in different amounts (the overtone family from Session 2), and shapes how the note begins and fades, as your pluck faded."
+    },
+    {
+     "type": "know",
+     "title": "Sound as electricity, sound as numbers",
+     "text": "The wavy line on your phone is a graph. Left to right is time. Up and down is how hard the air was pushing on the microphone at each moment. A clap is one sharp push. A hum is a steady swing. A pluck is a big swing that dies away.\n\nIn a wire, the same shape travels as an electric current that grows and shrinks. A machine called an amplifier makes a much stronger copy of it, with energy from a battery or the mains, and the strong copy drives the loudspeaker. That is how one nadaswaram can fill a ground of ten thousand people.\n\nTo store a sound, a phone measures the height of the wave again and again, very quickly, and writes down each height as a number. For music the usual rate is 44,100 measurements every second. A song is a list of millions of numbers. To play it, the phone turns the numbers back into a changing current.\n\nOnce sound is numbers, a machine can make numbers that no instrument ever played. That is a synthesiser. The electronic tanpura and the shruti box app on many musicians' phones work this way: they hold the recorded or calculated wave of a tanpura and play it round and round.\n\nThe link between magnets, moving wires and electric current was found in the 1830s, and it is the same link that turns the generators in every power station.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M8 66L112 66"
+       ],
+       [
+        "fold",
+        "M8 40L10.6 36.6L13.2 33.2L15.8 30L18.4 27.1L21 24.4L23.6 22.2L26.2 20.4L28.8 19.1L31.4 18.3L34 18L36.6 18.3L39.2 19.1L41.8 20.4L44.4 22.2L47 24.4L49.6 27.1L52.2 30L54.8 33.2L57.4 36.6L60 40L62.6 43.4L65.2 46.8L67.8 50L70.4 52.9L73 55.6L75.6 57.8L78.2 59.6L80.8 60.9L83.4 61.7L86 62L88.6 61.7L91.2 60.9L93.8 59.6L96.4 57.8L99 55.6L101.6 52.9L104.2 50L106.8 46.8L109.4 43.4L112 40"
+       ],
+       [
+        "fill",
+        "M7 40H9V66H7ZM15 29.8H17V66H15ZM23 21.9H25V66H23ZM31 18.2H33V66H31ZM39 19.4H41V66H39ZM47 25.4H49V66H47ZM55 34.7H57V66H55ZM63 45.3H65V66H63ZM71 54.6H73V66H71ZM79 60.6H81V66H79ZM87 61.8H89V66H87ZM95 58.1H97V66H95ZM103 50.2H105V66H103ZM111 40H113V66H111Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        10,
+        "dotted: the sound wave"
+       ],
+       [
+        60,
+        76,
+        "bars: its height, again and again"
+       ]
+      ],
+      "caption": "A dotted wave with a row of thin bars under it. Each bar reaches up or down to the wave, showing its height measured at regular moments."
+     },
+     "unit": "sci.magnets.electricity-from-magnets"
+    },
+    {
+     "type": "math",
+     "title": "Millions of numbers",
+     "text": "A recording measures the wave 44,100 times each second. Why so many? To catch a wave, you must measure at least twice in each shake: once near the top and once near the bottom. Young human ears can hear up to about 20,000 shakes each second.",
+     "worked": [
+      {
+       "t": "Twice the highest shake we can hear:",
+       "eq": "2 × 20,000 = 40,000"
+      },
+      {
+       "t": "44,100 is a little more than that, so nothing we can hear is missed."
+      },
+      {
+       "t": "Measurements in one minute:",
+       "eq": "44,100 × 60 = 2,646,000"
+      },
+      {
+       "t": "A song of 4 minutes:",
+       "eq": "2,646,000 × 4 = 10,584,000"
+      },
+      {
+       "t": "Most recordings have two tracks, for the left ear and the right:",
+       "eq": "10,584,000 × 2 = 21,168,000 numbers"
+      }
+     ],
+     "ask": [
+      {
+       "q": "How many measurements in 10 seconds of sound?",
+       "a": "44,100 × 10 = 441,000.",
+       "hint": "Put a zero on the end."
+      },
+      {
+       "q": "A dog can hear up to about 45,000 shakes each second. How many measurements each second would a recording for dogs need, at least?",
+       "a": "2 × 45,000 = 90,000.",
+       "hint": "Twice the highest shake."
+      },
+      {
+       "q": "A tanpura's lowest string shakes about 120 times each second. How many measurements does the recorder take during one shake?",
+       "a": "44,100 ÷ 120 is about 367.",
+       "hint": "Measurements each second ÷ shakes each second."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Gauhar Jaan; Daphne Oram; Delia Derbyshire; G. Raj Narayan",
+     "when": "Gauhar Jaan 1873 to 1930; Oram 1925 to 2003; Derbyshire 1937 to 2001; the electronic tanpura dates from 1979",
+     "where": "Kolkata; London; Bengaluru",
+     "text": "In November 1902 a recording team from the Gramophone Company set up its machine in a hotel in Kolkata. The singer Gauhar Jaan, already the most famous in the city, sang into a large horn while a needle cut the wave of her voice into wax. She was among the very first Indian musicians to be recorded, went on to make hundreds of records, and ended each one by calling out her name in English, so that the factory far away in Germany would print the right label. In England, Daphne Oram helped to start a studio for electronic sound at the BBC in 1958 and built a machine that played shapes she drew on strips of film. At the same studio in 1963 Delia Derbyshire built one of the best-known tunes in television, note by note, from recordings of a plucked string and electric hums, cutting and joining tape by hand. In Bengaluru, the engineer and flute player G. Raj Narayan made an electronic shruti box and then, in 1979, the first electronic tanpura.",
+     "credit": "Delia Derbyshire's name was left off the credits of her most famous piece for decades; only the man who wrote down the tune was named. Gauhar Jaan, and the many women singers who made India's first records, came from communities of professional women performers who were later pushed out of respectable concert life, and several died poor."
+    },
+    {
+     "type": "history",
+     "title": "From a wax groove to a list of numbers",
+     "text": "In 1877 Thomas Edison's workshop in the United States built a machine that scratched the wave of a voice into tinfoil and played it back. Twenty years earlier, in France, Édouard-Léon Scott de Martinville had made a machine that drew sound waves on smoked paper. He could not play them back, and nobody could until 2008, when scientists turned one of his drawings from 1860 into sound with a computer. Until the 1920s, musicians had to crowd round a horn and play loudly; soft instruments such as the veena recorded badly. From 1925, microphones and amplifiers changed that. Recording as numbers came into homes with the compact disc in the 1980s.",
+     "when": "1857 to the 1980s"
+    },
+    {
+     "type": "open",
+     "q": "Is an electronic tanpura as good as a real one?",
+     "views": [
+      {
+       "who": "Many students and travelling musicians",
+       "view": "It is always in tune, it fits in a pocket, and it lets a child practise alone at any hour. Without it, far fewer people could learn."
+      },
+      {
+       "who": "Many teachers",
+       "view": "Tuning a real tanpura, listening for the moment the strings melt together, is how the ear is trained. A box that is always right teaches less. And a real tanpura's sound keeps changing slightly, while a recording repeats."
+      },
+      {
+       "who": "Tanpura makers in Miraj, as reported in newspapers",
+       "view": "Orders for real tanpuras have fallen since the electronic ones spread, and young people in makers' families are leaving the craft."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Copy the shapes of your three recorded sounds: the clap, the hum and the pluck. Label which way is time and which way is loudness. Then draw the path of a concert: instrument, microphone, wire, amplifier, loudspeaker, ear.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "ears",
+   "n": 10,
+   "title": "Loud and soft: your ears and the room",
+   "question": "Why does a bathroom make you sound like a singer, and why must a nadaswaram be played outdoors?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Sing in the bathroom, then in a room full of beds and curtains, then outside. It is the same voice, and it sounds like three different singers. Now think of where instruments are played. A nadaswaram is played in the open courtyard of a temple and can be heard streets away. A veena is played in a small room to a few people sitting close. This session is about the last part of every instrument: the room, and the two ears at the end of the path. It is also about your body, because your ears are the most delicate measuring tools you own.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M14 20Q4 40 14 60L30 46V34Z"
+       ],
+       [
+        "thin",
+        "M30 36L56 36M30 44L56 44"
+       ],
+       [
+        "dark",
+        "M56 32L56 48"
+       ],
+       [
+        "fill",
+        "M57 40L62 36L66 42L70 38"
+       ],
+       [
+        "red",
+        "M72 40a10 10 0 1 1 10 10a6 6 0 1 1 -6 -6a3 3 0 1 1 3 3"
+       ]
+      ],
+      "text": [
+       [
+        16,
+        14,
+        "outer ear"
+       ],
+       [
+        56,
+        26,
+        "eardrum"
+       ],
+       [
+        74,
+        60,
+        "three tiny bones"
+       ],
+       [
+        90,
+        16,
+        "cochlea"
+       ],
+       [
+        40,
+        54,
+        "ear canal"
+       ]
+      ],
+      "caption": "A drawing of the ear cut through. The outer ear leads into a canal that ends at the eardrum. Behind the eardrum are three tiny bones, and beyond them the coiled cochlea."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The clap test and the walking test",
+     "need": "Your hands, a phone that can play a steady sound, a balloon, and three places: a bathroom, a room with a bed and curtains, and an open space such as a terrace or a ground.",
+     "steps": [
+      {
+       "t": "In the bathroom, clap once, hard. Listen to the ring after the clap. Say 'ta-ka-di-mi' quickly and evenly until the ring is gone, and count the syllables."
+      },
+      {
+       "t": "Do the same in the room with the bed and curtains, and then outdoors."
+      },
+      {
+       "t": "Outdoors, set the phone on a chair playing a steady sound, not loud. Stand one big step away. Walk back to 2 steps, then 4, then 8, then 16, listening each time."
+      },
+      {
+       "t": "Keep walking until you can only just hear it. Count your steps back to the phone."
+      },
+      {
+       "t": "Blow up the balloon and hold it lightly between your fingertips, about a hand's length in front of a speaker playing music at an ordinary level. What do your fingers notice?"
+      }
+     ],
+     "record": [
+      {
+       "k": "s10bath",
+       "label": "Syllables before the ring died in the bathroom",
+       "unit": ""
+      },
+      {
+       "k": "s10bed",
+       "label": "Syllables in the room with bed and curtains",
+       "unit": ""
+      },
+      {
+       "k": "s10far",
+       "label": "Steps at which I could only just hear the phone",
+       "unit": "steps"
+      },
+      {
+       "k": "s10bal",
+       "label": "What my fingers felt on the balloon",
+       "unit": ""
+      }
+     ],
+     "safety": "Do not hold a speaker or earphone against your ear to test loudness, and keep the music at an ordinary level."
+    },
+    {
+     "type": "predict",
+     "q": "Outdoors, you walk from 2 steps away to 4 steps away. You have doubled the distance. How much of the sound's energy reaches your ear now?",
+     "options": [
+      "Half as much",
+      "A quarter as much",
+      "The same, because it is the same sound"
+     ],
+     "answer": 1,
+     "why": "A quarter. The sound spreads out in every direction, like the skin of a growing balloon. At twice the distance the same energy is spread over a patch twice as wide and twice as tall: four times the area. Strangely, it does not sound a quarter as loud to you, only a little softer. The ear squeezes an enormous range of energies into a small range of loudness. In a room the rule breaks down, because the walls send the sound back.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "dark",
+        "M7 40a3 3 0 1 0 6 0a3 3 0 1 0 -6 0Z"
+       ],
+       [
+        "thin",
+        "M10 40L112 14M10 40L112 66"
+       ],
+       [
+        "fill",
+        "M40 32.5H43V47.5H40Z"
+       ],
+       [
+        "paper",
+        "M74 23.5H77V56.5H74Z"
+       ],
+       [
+        "thin",
+        "M40 70L74 70"
+       ]
+      ],
+      "text": [
+       [
+        10,
+        50,
+        "sound"
+       ],
+       [
+        41,
+        26,
+        "near"
+       ],
+       [
+        76,
+        17,
+        "twice as far"
+       ],
+       [
+        57,
+        76,
+        "double the distance"
+       ]
+      ],
+      "caption": "Sound spreading from a point on the left in a widening cone. A small patch catches all of it nearby. At twice the distance the same sound covers a patch twice as tall and twice as wide."
+     }
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Distance from an instrument outdoors that measures 80 decibels at 1 metre",
+      "min": 1,
+      "max": 32,
+      "start": 1,
+      "unit": "m",
+      "show": [
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "80 decibels. About as loud as a busy road."
+       },
+       {
+        "at": [
+         2,
+         3
+        ],
+        "say": "At 2 metres: 74 decibels. A quarter of the energy reaches you, but it sounds only a little softer."
+       },
+       {
+        "at": [
+         4,
+         7
+        ],
+        "say": "At 4 metres: 68 decibels. One sixteenth of the energy."
+       },
+       {
+        "at": [
+         8,
+         15
+        ],
+        "say": "At 8 metres: 62 decibels. About as loud as people talking."
+       },
+       {
+        "at": [
+         16,
+         31
+        ],
+        "say": "At 16 metres: 56 decibels."
+       },
+       {
+        "at": [
+         32,
+         32
+        ],
+        "say": "At 32 metres: 50 decibels. A quiet room. The energy is about a thousandth of what it was at 1 metre, and you can still hear it clearly."
+       }
+      ]
+     },
+     "do": "Walk away from the instrument by doubling the distance each time: 1, 2, 4, 8, 16, 32 metres.",
+     "see": "Each doubling takes away 6 decibels. In open air a sound fades steadily, so outdoor instruments such as the nadaswaram, the chenda and the dhol are built to be very loud. In a hall the walls and ceiling send much of the sound back to the listeners, so a soft instrument can be heard at the back."
+    },
+    {
+     "type": "know",
+     "title": "The ear, the decibel and the room",
+     "text": "Sound enters the ear canal and shakes the eardrum, a skin smaller than a fingernail. Three tiny bones pass the shaking on; the last of them, the stirrup, is the smallest bone in the human body. They push on the cochlea, a coiled tube of fluid about the size of a pea. Along the inside of the cochlea stand roughly fifteen thousand hair cells. Each has a tuft that bends when the fluid moves, and when the tuft bends, the cell sends a signal along a nerve to the brain. Hair cells near the entrance answer to high notes, and those deep in the coil answer to low notes. So the ear sorts a sound into its notes before the brain hears anything.\n\nLoudness is measured in decibels. Ten decibels more means ten times the energy. A whisper is about 30, talking about 60, a busy road about 80, and a firecracker close by can pass 120.\n\nVery loud sound, or loud sound for a long time, bends the hair cells too far. They are damaged, and some die. In humans and other mammals, hair cells who die are not replaced. In birds, fishes and frogs they grow back, and scientists are trying to learn how. The World Health Organization's advice is that up to 80 decibels is safe for about 40 hours a week, and that at 90 decibels the safe time drops to about 4 hours a week. For children, the guidance for music players is lower, 75 decibels. Musicians lose hearing more often than most people, and many now wear earplugs made for music.\n\nA room adds its own sound. In a bathroom, hard tiles throw nearly all the sound back, and it bounces many times before it fades. This lingering is called reverberation. Beds, curtains, carpets and people's clothes soak sound up, so a furnished room is 'dry'. A good hall is between the two: enough reverberation to make music warm, not so much that fast notes blur together.\n\nYour inner ear also holds the organs that tell you which way is up and whether you are turning. Hearing and balance live side by side.",
+     "unit": "sci.sound.hearing"
+    },
+    {
+     "type": "math",
+     "title": "Decibel sums",
+     "text": "Two rules. Every 10 decibels more is 10 times the energy. Every doubling of distance, outdoors, takes 6 decibels away.",
+     "worked": [
+      {
+       "t": "From 60 decibels (talking) to 80 (a busy road) is two lots of ten, so the energy is",
+       "eq": "10 × 10 = 100 times"
+      },
+      {
+       "t": "From 30 (a whisper) to 90 is six lots of ten:",
+       "eq": "10 × 10 × 10 × 10 × 10 × 10 = 1,000,000 times"
+      },
+      {
+       "t": "A drum measures 90 decibels at 1 metre. At 2 metres:",
+       "eq": "90 − 6 = 84"
+      },
+      {
+       "t": "At 4 metres:",
+       "eq": "84 − 6 = 78"
+      },
+      {
+       "t": "At 8 metres:",
+       "eq": "78 − 6 = 72"
+      },
+      {
+       "t": "Safe time: 80 decibels for 40 hours a week. At 90, ten times the energy, so one tenth of the time:",
+       "eq": "40 ÷ 10 = 4 hours"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A nadaswaram measures 100 decibels at 1 metre. How many decibels at 16 metres, outdoors?",
+       "a": "16 metres is four doublings (2, 4, 8, 16). 100 − 24 = 76.",
+       "hint": "Take away 6 for each doubling."
+      },
+      {
+       "q": "How many times the energy is a sound of 100 decibels compared with one of 70?",
+       "a": "Three lots of ten: 10 × 10 × 10 = 1,000 times.",
+       "hint": "Count the tens between them."
+      },
+      {
+       "q": "Your clap rang for {s10bath} syllables in the bathroom and {s10bed} in the other room. What is the difference, and what in the second room soaked up the sound?",
+       "a": "Take the smaller from the bigger. The soft things did it: mattress, pillows, curtains, clothes.",
+       "hint": "Bigger − smaller."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Evelyn Glennie",
+     "when": "Born 1965",
+     "where": "Aberdeenshire in Scotland",
+     "text": "Evelyn Glennie grew up on a farm and began to lose her hearing as a child. By the age of twelve she was profoundly deaf. Her school percussion teacher asked her to put her hands on the wall while he played the big kettledrums, and to tell him where in her body she felt each note. Low notes she felt in her legs and feet, higher ones in her chest, face and fingers. She learnt to tune drums this way. She went on to become one of the first people anywhere to earn a living as a solo percussionist, playing with orchestras around the world. She usually performs barefoot, to feel the stage. She says that hearing is a special form of touch, and she would rather be known as a musician than as 'the deaf musician'.",
+     "credit": "Music colleges at first hesitated to admit her because she was deaf. Her case helped change the rule, so that applicants would be judged on how they play."
+    },
+    {
+     "type": "history",
+     "title": "The cushions, the dome and the stone pillars",
+     "text": "In 1895 Harvard University in the United States had a new lecture hall where nobody could understand the speaker: each word rang on for more than five seconds. A young physics teacher, Wallace Clement Sabine, was asked to fix it. Night after night he and his helpers carried hundreds of seat cushions in from a nearby theatre, sounded an organ pipe, and timed with a stopwatch how long the sound took to die away with more and fewer cushions. Out of this came the first rule for working out a room's reverberation before it is built. Symphony Hall in Boston, which opened in 1900, was the first hall designed with it.\n\nBuilders had shaped sound long before, without formulas. Under the great dome of the Gol Gumbaz at Vijayapura in Karnataka, finished in 1656, a whisper against the wall can be heard on the far side of the gallery, and a clap comes back again and again. In the Vitthala temple at Hampi, and in temples at Madurai and Tirunelveli, there are stone pillars that ring with clear notes when tapped. Scientists have measured the Hampi pillars, and it is still not fully agreed how the carvers chose and shaped the stone to get the notes.",
+     "when": "1656; 1895 to 1900"
+    },
+    {
+     "type": "open",
+     "q": "Is feeling a sound through the body a kind of hearing?",
+     "views": [
+      {
+       "who": "Evelyn Glennie",
+       "view": "Yes. The ear is one place where the body takes in vibration, and the skin, bones and chest are others. Hearing is a kind of touch."
+      },
+      {
+       "who": "Scientists who scan the brain (a team led by Dean Shibata in the United States reported this in 2001)",
+       "view": "In people who are deaf from birth, vibrations felt in the hands were seen to wake up the part of the brain that usually deals with sound. So the brain may treat the two more alike than was thought."
+      },
+      {
+       "who": "Many Deaf people, who use sign languages such as Indian Sign Language",
+       "view": "Being Deaf is a way of living, with its own languages and arts, not something missing. Music can be felt, watched and signed, and it does not need to be called 'hearing' to count."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw a map of your home and mark each room 'ringing' or 'dry' from your clap test. Write your walking-test number. Then write three promises to your own hair cells.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "people",
+   "n": 11,
+   "title": "The hands behind the sound",
+   "question": "Who made the instrument? Who played it first? And why do we know some names and not others?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at the poster or the cover of any concert or album. Whose name is biggest? Usually the singer's or the main player's. Then come the accompanists, in smaller letters. Now look for the name of the person who made the veena, laced the mridangam, cut the reed or tuned the harmonium. It is almost never there. Open a guitar, a harmonium or a violin and look inside: sometimes there is a small paper label with a maker's name and a town. Today is about people: players and makers, and the ones who were left off the poster.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "red",
+        "M10 14L10 62M15 14L15 62M20 14L20 62"
+       ],
+       [
+        "paper",
+        "M38 12H46V64H38Z"
+       ],
+       [
+        "dark",
+        "M40.5 22a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0ZM40.5 32a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0ZM40.5 42a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0Z"
+       ],
+       [
+        "paper",
+        "M60 22a12 5 0 1 0 24 0a12 5 0 1 0 -24 0ZM60 22V56Q72 64 84 56V22"
+       ],
+       [
+        "fill",
+        "M90 38a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z"
+       ],
+       [
+        "dark",
+        "M100 38a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+       ]
+      ],
+      "text": [
+       [
+        15,
+        72,
+        "string"
+       ],
+       [
+        42,
+        72,
+        "air"
+       ],
+       [
+        72,
+        72,
+        "skin"
+       ],
+       [
+        102,
+        72,
+        "solid"
+       ],
+       [
+        60,
+        6,
+        "four families"
+       ]
+      ],
+      "caption": "Four small drawings in a row: three strings, a pipe with holes, a drum with a skin, and a round gong. Under them the words string, air, skin and solid."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Listen, sort and ask",
+     "need": "Any way of hearing music (a radio, a phone, a neighbour practising), paper and pencil, and an older person to talk to.",
+     "steps": [
+      {
+       "t": "Listen to four pieces of music with instruments in them, eyes closed. For each instrument you can pick out, make a tally mark under one of four headings: string, air, skin, solid."
+      },
+      {
+       "t": "For each string instrument, decide: plucked or bowed? Does the note fade, or is it held? (Session 3.) For each drum: can you sing its note? (Session 5.)"
+      },
+      {
+       "t": "Ask an older person: when you were a child, what instruments did you hear at weddings, festivals and prayers? Who played them? Do you know who made them? Write down what they say, in their words."
+      },
+      {
+       "t": "Look for a maker's name on any instrument you can reach, at home, at a neighbour's or in a music class: inside the sound hole, on the back, under the lid. Copy it down, with the town."
+      }
+     ],
+     "record": [
+      {
+       "k": "s11most",
+       "label": "The family I heard most (string, air, skin or solid)",
+       "unit": ""
+      },
+      {
+       "k": "s11elder",
+       "label": "An instrument my elder remembers",
+       "unit": ""
+      },
+      {
+       "k": "s11maker",
+       "label": "A maker's name and town I found (or 'none found')",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "About two thousand years ago the Natya Shastra sorted all instruments into four families. What did it sort them by?",
+     "options": [
+      "By what they are made of: wood, metal, clay, skin",
+      "By what does the shaking: a string, air, a skin, or the solid body",
+      "By who was allowed to play them"
+     ],
+     "answer": 1,
+     "why": "By what shakes: tata (stretched strings), sushira (hollow, with air), avanaddha (covered with skin) and ghana (solid). These are the four families you have been working through since Session 1. Sorting by material is a real system too: in old China instruments were grouped into eight kinds by material, among them metal, stone, silk, bamboo, gourd, clay, skin and wood. Both systems work. They answer different questions."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Year",
+      "min": 1580,
+      "max": 2026,
+      "start": 1867,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         1580,
+         1699
+        ],
+        "say": "1584: Zhu Zaiyu in China publishes twelve equal steps. 1600s: the veena with 24 fixed frets takes shape in Thanjavur. 1636: Marin Mersenne prints the rules of strings."
+       },
+       {
+        "at": [
+         1700,
+         1799
+        ],
+        "say": "About 1700: Bartolomeo Cristofori builds the first pianos in Florence. 1787: Ernst Chladni shows sand patterns on plates."
+       },
+       {
+        "at": [
+         1800,
+         1866
+        ],
+        "say": "The violin enters Carnatic music. Instrument making begins in Miraj. 1816: Sophie Germain wins the Paris prize for the mathematics of plates."
+       },
+       {
+        "at": [
+         1867,
+         1919
+        ],
+        "say": "1867: Veena Dhanammal is born in Chennai. 1870s: the hand-pumped harmonium is made in Kolkata. 1902: Gauhar Jaan records in Kolkata. 1914: Hornbostel and Sachs print their four families of instruments."
+       },
+       {
+        "at": [
+         1920,
+         1946
+        ],
+        "say": "1920 and 1921: C. V. Raman's papers on drums, the veena and the tanpura. 1927: Ranganayaki Ammal, the only woman among the mridangam players at a Madras conference. 1940: All India Radio stops broadcasting the harmonium."
+       },
+       {
+        "at": [
+         1947,
+         1978
+        ],
+        "say": "1947: Bismillah Khan plays the shehnai at the Red Fort on Independence Day. 1950s: Annapurna Devi stops playing in public. 1971: the radio's harmonium ban is relaxed."
+       },
+       {
+        "at": [
+         1979,
+         2012
+        ],
+        "say": "1979: the first electronic tanpura, in Bengaluru. 1982: the compact disc brings sound stored as numbers into homes. 2001: Bismillah Khan receives the Bharat Ratna."
+       },
+       {
+        "at": [
+         2013,
+         2026
+        ],
+        "say": "2016: A. Kanyakumari receives the Sangita Kalanidhi. 2017: the ghatam maker Meenakshi Kesavan dies. 2020: Sebastian and Sons, a book on mridangam makers. 2024: Miraj's sitars and tanpuras receive Geographical Indication tags, and Zakir Hussain dies."
+       }
+      ]
+     },
+     "do": "Slide through four and a half centuries. Stop in each stretch and read what happened.",
+     "see": "Makers, players and scientists are on the same line. Notice how often the maker has no name, and how late the women's names begin to be written down, though women were playing all along."
+    },
+    {
+     "type": "know",
+     "title": "Sorting instruments, and sorting people",
+     "text": "The four families of the Natya Shastra travelled a long way. In the 1870s Sourindro Mohun Tagore, a music scholar in Kolkata, sent large collections of Indian instruments to museums in Europe. In Brussels the museum keeper Victor-Charles Mahillon used the Indian four-family idea to arrange his catalogue of 1880. In 1914 two scholars in Berlin, Erich von Hornbostel and Curt Sachs, built on Mahillon's work to make the system that museums all over the world use today. Its long names mean string-sounders, air-sounders, skin-sounders and self-sounders. It is usually taught as a European invention.\n\nPeople have been sorted too. For centuries in India much of the finest music and dance was carried by women from communities of professional performers, attached to temples and courts. Veena Dhanammal came from such a family, and Gauhar Jaan belonged to the world of court and salon singers of the North. In the early 1900s reformers, most of them upper-caste, set out to make music 'respectable'. New concert halls and music societies grew up, run largely by upper-caste men. Many of the women were pushed out of public performance, and a law in Madras in 1947 ended the temple system they had belonged to. Their music was kept and learnt by others. Their names were often dropped. Historians such as Davesh Soneji have gathered what the families themselves remember.\n\nMakers were sorted by caste as well. Work with skins was left to Dalit communities, and work with wood and metal to particular artisan castes. The instrument was welcome in the concert hall. Often the maker was not.\n\nNone of this is in the sound itself. A veena does not know who carved it. But knowing it changes how we listen, and whom we thank.",
+     "unit": "sci.sound.music"
+    },
+    {
+     "type": "math",
+     "title": "How long, and how many",
+     "text": "Dates let you work out ages and gaps. A small count shows who is named.",
+     "worked": [
+      {
+       "t": "Veena Dhanammal was born in 1867 and died in 1938. She lived",
+       "eq": "1938 − 1867 = 71 years"
+      },
+      {
+       "t": "Annapurna Devi was born in 1927 and died in 2018:",
+       "eq": "2018 − 1927 = 91 years"
+      },
+      {
+       "t": "From Zhu Zaiyu's book to the first electronic tanpura:",
+       "eq": "1979 − 1584 = 395 years"
+      },
+      {
+       "t": "Nilofer looked at 10 concert posters in Kozhikode. She counted 34 names of performers and 0 names of makers. Of the 34 performers, 9 were women. As a fraction:",
+       "eq": "9 out of 34, a little more than a quarter"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Bismillah Khan was born in 1916 and died in 2006. How long did he live?",
+       "a": "2006 − 1916 = 90 years.",
+       "hint": "Take the birth year from the last year."
+      },
+      {
+       "q": "Ranganayaki Ammal was born in 1910. How old was she at the 1927 conference?",
+       "a": "1927 − 1910 = 17.",
+       "hint": "Subtract."
+      },
+      {
+       "q": "Do Nilofer's count yourself with five posters, album covers or programme pages. How many performers? How many are women? How many makers are named?",
+       "a": "Your own numbers. Write them as 'so many out of so many'.",
+       "hint": "Make three tallies."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Veena Dhanammal; Annapurna Devi; Rajeswari Padmanabhan; Sharan Rani; Jayanthi Kumaresh; Ravi Shankar",
+     "when": "Dhanammal 1867 to 1938; Annapurna Devi 1927 to 2018; Rajeswari Padmanabhan 1939 to 2008; Sharan Rani 1929 to 2008; Ravi Shankar 1920 to 2012",
+     "where": "Chennai and Karaikudi; Maihar in Madhya Pradesh; Mumbai; Delhi; Varanasi",
+     "text": "Veena Dhanammal lived in George Town in Chennai, in a family of women singers and dancers. She played the veena with bare fingertips, softly, and sang as she played. Every Friday evening she played at home, and the listeners, among them the best-known musicians of the city, sat in complete silence. Her way of playing became a school of its own, carried on by her daughters and grandchildren, among them the singers T. Brinda and T. Mukta and the dancer T. Balasaraswati. Rajeswari Padmanabhan belonged to the Karaikudi family of veena players, learnt from her granduncle Karaikudi Sambasiva Iyer, and taught for many years at Kalakshetra in Chennai. Jayanthi Kumaresh, who began the veena as a small child, plays concerts across the world today, has gathered Indian instruments of many kinds into one orchestra, and makes short films that explain Carnatic music to anyone who is curious.\n\nAnnapurna Devi was the daughter of Allauddin Khan, the great teacher of Maihar. She played the surbahar, a large, deep-voiced cousin of the sitar. Many who heard her in the 1940s and 1950s counted her among the finest players of her generation. She married her father's student Ravi Shankar, and some years later she stopped playing in public altogether. For the rest of her long life she taught, in a flat in Mumbai. Hariprasad Chaurasia on the flute and Nikhil Banerjee on the sitar were among her students. Ravi Shankar, born in Varanasi, carried the sitar to concert halls on every continent and taught musicians from many countries; more than anyone, he made the world listen to Indian instruments. Sharan Rani of Delhi was one of the first women to play the sarod in concerts, and gave her collection of hundreds of old instruments to the National Museum in Delhi so that everyone could see them.",
+     "credit": "Why Annapurna Devi left the stage has been told in different ways, and she seldom spoke of it. Hardly any recordings of her exist. Ravi Shankar became one of the most famous musicians on Earth; she is known mostly to musicians. The world heard one of the two."
+    },
+    {
+     "type": "people",
+     "who": "The makers of Thanjavur, Miraj, Peruvemba and Manamadurai",
+     "when": "Over about the last four hundred years",
+     "where": "Tamil Nadu, Maharashtra and Kerala",
+     "text": "In Thanjavur, families of woodworkers carve veenas from jackfruit wood, a craft usually traced to the time of the Nayaka kings. In Miraj, the craft is traced to Faridsaheb, of a family of Shikalgars, metalworkers who made and sharpened weapons. More than two hundred years ago he was asked to repair a singer's tanpura, and learnt to make one. At the time of writing, several hundred artisans in Miraj make sitars and tanpuras, and in 2024 both were given Geographical Indication tags. In Peruvemba near Palakkad, families have made mridangams, maddalams, chendas and tablas for about two centuries. In Manamadurai, Meenakshi Kesavan's family shapes ghatams from the clay of the Vaigai (Session 6).",
+     "credit": "Few of these makers' names are written in any book. Where we give no name here, it is because we could not be sure of one, not because no one deserves to be named."
+    },
+    {
+     "type": "open",
+     "q": "When music moves us, who should be thanked and paid: the player, the maker, or both?",
+     "views": [
+      {
+       "who": "T. M. Krishna, in Sebastian and Sons (2020)",
+       "view": "The maker is an artist too. The sound of a great mridangam is the work of two people, and only one of them has been bowing to the applause."
+      },
+      {
+       "who": "Many performers",
+       "view": "A fine instrument in ordinary hands makes ordinary music. The years of practice are the player's. Players do honour their makers, privately, and return to the same maker for a lifetime."
+      },
+      {
+       "who": "Makers' groups, such as the cluster in Miraj that applied for the Geographical Indication",
+       "view": "Names and fair prices matter, and so does protection from cheap copies sold under the town's name. If the craft does not pay, the next generation will leave it."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Make a page for one person from this journey whose name is seldom heard: a maker, an accompanist, or one of the women you met. Write what they did and draw their instrument. Then add the maker's name you found today, or write 'maker unknown' beside an instrument you love.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "build",
+   "n": 12,
+   "title": "Build your own, tune it, play it",
+   "question": "Can you build an instrument that plays a true scale, using nothing but a string and a ruler?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "You have now met every way an instrument can sing: a string, a column of air, a skin, a solid body, and an electric current. You know why a hollow body makes a string loud, why a pluck fades and a bow holds, and why frets get closer together as they climb. Today you use all of it. You will build an instrument with one string, mark it by measuring fractions with a ruler, and find out whether arithmetic alone can give you a scale that sounds right. Instruments with one string are played all over India: the ektara of the Baul singers of Bengal is one.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M8 40H104V48H8Z"
+       ],
+       [
+        "red",
+        "M8 34L100 34M100 34Q104 34 104 40V52"
+       ],
+       [
+        "dark",
+        "M20 34H23V40H20ZM92 34H95V40H92Z"
+       ],
+       [
+        "soft",
+        "M99 52H109V70H99Z"
+       ],
+       [
+        "thin",
+        "M23.3 48V51M31.9 48V51M40.5 48V51M49.1 48V51M57.7 48V51M66.2 48V51M74.8 48V51M83.4 48V51M92 48V51"
+       ]
+      ],
+      "text": [
+       [
+        21,
+        30,
+        "bridge"
+       ],
+       [
+        93,
+        30,
+        "bridge"
+       ],
+       [
+        57,
+        60,
+        "paper strip with marks"
+       ],
+       [
+        108,
+        76,
+        "bottle"
+       ],
+       [
+        57,
+        26,
+        "60 cm"
+       ]
+      ],
+      "caption": "A plank with one string running along it over two pencil bridges. The string goes over the end of the plank and is pulled tight by a hanging bottle of water. A paper strip under the string carries marks."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The one-string scale",
+     "need": "A plank, a long stiff box or a table about 80 cm long. A metre of strong, smooth thread or nylon string. Two pencils. A half-litre bottle with a cap, part filled with water. Tape, a ruler, a paper strip, a cushion, an empty tin or box.",
+     "steps": [
+      {
+       "t": "Ask a grown-up to tie one end of the string firmly at the left end of the plank (round the plank itself, or to a table leg). Lead the string along the top and over the right-hand end. Tie the bottle to that end so that it hangs free, with the cushion on the floor below it. The bottle's weight keeps the pull steady."
+      },
+      {
+       "t": "Slide the two pencils under the string as bridges, exactly 60 cm apart, and tape them down. Tape the paper strip on the plank under the string."
+      },
+      {
+       "t": "Measure every length from the right-hand bridge. Make a mark on the strip at 30 cm (half), 40 cm (two thirds) and 45 cm (three quarters). Pluck the whole string: Sa. Press the string down onto the plank with the side of a third pencil at the 30 mark and pluck the part between that pencil and the right-hand bridge. Is it the upper Sa? Try 40 and 45."
+      },
+      {
+       "t": "Now the rest of the scale. Mark 53.3 cm for Ri, 48 cm for Ga, 36 cm for Dha and 32 cm for Ni. You now have eight notes: 60, 53.3, 48, 45, 40, 36, 32, 30."
+      },
+      {
+       "t": "Before you trust the Pa mark, test it: slide the pressing pencil slowly near 40 cm with your eyes shut, plucking, and stop where Pa sounds right with Sa. Open your eyes and measure where you stopped."
+      },
+      {
+       "t": "Play up the scale and down again. Then play a tune. One to start with: Sa Sa Pa Pa Dha Dha Pa, Ma Ma Ga Ga Ri Ri Sa. Then find a tune of your own."
+      },
+      {
+       "t": "Stand the right-hand bridge on the empty tin or box, or rest the plank's end on it. What happens to the loudness? Then pour more water into the bottle. What happens to every note?"
+      }
+     ],
+     "record": [
+      {
+       "k": "s12pa",
+       "label": "Where Pa sounded right to my ear, from the right-hand bridge",
+       "unit": "cm"
+      },
+      {
+       "k": "s12tin",
+       "label": "With the tin under the bridge the sound was (louder or the same)",
+       "unit": ""
+      },
+      {
+       "k": "s12water",
+       "label": "With more water in the bottle, every note went (higher or lower)",
+       "unit": ""
+      },
+      {
+       "k": "s12tune",
+       "label": "The tune I played",
+       "unit": ""
+      }
+     ],
+     "safety": "A grown-up ties the knots and hangs the bottle. Use thread or soft string, not wire or fishing line, which can cut. Keep feet out from under the bottle."
+    },
+    {
+     "type": "predict",
+     "q": "You pour more water into the bottle, so the string is pulled harder. Do your marks still give a scale?",
+     "options": [
+      "No. Every mark must be measured again",
+      "Yes. Every note is higher, and the marks still work",
+      "Yes, and the notes are the same as before"
+     ],
+     "answer": 1,
+     "why": "Every note is higher, and the marks still work. A mark does not fix a note. It fixes a fraction of the string, and so it fixes how each note stands to Sa. Change the pull and Sa moves, and all the other notes move with it. That is how a singer with a high Sa and a singer with a low Sa can use the same veena: the player re-tunes the strings, and the frets stay where they are."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Length of string left to shake, out of 60 cm",
+      "min": 30,
+      "max": 60,
+      "start": 60,
+      "unit": "cm",
+      "show": [
+       {
+        "at": [
+         58,
+         60
+        ],
+        "say": "60 cm: Sa. The whole string."
+       },
+       {
+        "at": [
+         51,
+         57
+        ],
+        "say": "53.3 cm is Ri: 8 ninths of the string."
+       },
+       {
+        "at": [
+         47,
+         50
+        ],
+        "say": "48 cm is Ga: 4 fifths of the string."
+       },
+       {
+        "at": [
+         43,
+         46
+        ],
+        "say": "45 cm is Ma: 3 quarters of the string."
+       },
+       {
+        "at": [
+         38,
+         42
+        ],
+        "say": "40 cm is Pa: 2 thirds of the string."
+       },
+       {
+        "at": [
+         34,
+         37
+        ],
+        "say": "36 cm is Dha: 3 fifths of the string."
+       },
+       {
+        "at": [
+         31,
+         33
+        ],
+        "say": "32 cm is Ni: 8 fifteenths of the string."
+       },
+       {
+        "at": [
+         30,
+         30
+        ],
+        "say": "30 cm: the upper Sa. Half the string."
+       }
+      ]
+     },
+     "do": "Slide down the string and check each of your marks against the words.",
+     "see": "The marks are not evenly spaced. The first steps are wide and the last ones narrow, the same crowding you saw on your fret strip in Session 7. But these are not quite the same places as on that strip. This scale is built from simple fractions, for one Sa. The keyboard's is built from twelve equal steps, for every key."
+    },
+    {
+     "type": "know",
+     "title": "Everything in one instrument",
+     "text": "Your instrument is a string held at two points: its note depends on length, pull and thickness (Session 1). You changed the length with a pencil, as a fret does, and the pull with water.\n\nIt was quiet until it stood on the tin. The tin's thin wall is a body that the string can shake, and the body moves the air (Session 2). You plucked it, so each note faded; a bow rubbed with rosin would hold it (Session 3).\n\nYour scale came from fractions. If you had built pipes, half the length would also have given the octave (Session 4). If you had built bars, it would not: a bar needs about 0.71 of the length (Session 6). The fractions belong to strings and air columns, not to every shaking thing.\n\nYour notes are a little different from a keyboard's (Session 7). Play your Ga against a keyboard's Ga, if you have one, and you may hear them rub against each other.\n\nThe thread and the plank were chosen by you, as jackfruit wood and goat skin were chosen by makers before you (Session 8). In a small soft room your instrument sounds dry, and in a bathroom it rings (Session 10).\n\nAnd you are now a maker. Put your name on it, and your town, the way the makers of Thanjavur and Miraj deserve to have theirs (Session 11).",
+     "unit": "sci.sound.music"
+    },
+    {
+     "type": "math",
+     "title": "The table and the graph of your scale",
+     "text": "Each length is 60 cm multiplied by a fraction. The number of shakes each second is multiplied by the same fraction turned upside down.",
+     "worked": [
+      {
+       "t": "Ri:",
+       "eq": "60 × 8/9 = 53.3 cm"
+      },
+      {
+       "t": "Ga:",
+       "eq": "60 × 4/5 = 48 cm"
+      },
+      {
+       "t": "Ma:",
+       "eq": "60 × 3/4 = 45 cm"
+      },
+      {
+       "t": "Pa:",
+       "eq": "60 × 2/3 = 40 cm"
+      },
+      {
+       "t": "Dha:",
+       "eq": "60 × 3/5 = 36 cm"
+      },
+      {
+       "t": "Ni:",
+       "eq": "60 × 8/15 = 32 cm"
+      },
+      {
+       "t": "Upper Sa:",
+       "eq": "60 × 1/2 = 30 cm"
+      },
+      {
+       "t": "The gaps between the marks, in order:",
+       "eq": "6.7, 5.3, 3, 5, 4, 4, 2 cm"
+      },
+      {
+       "t": "If Sa shakes 200 times each second, Pa shakes",
+       "eq": "200 × 3/2 = 300 times"
+      }
+     ],
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M10 8L10 68M10 68L116 68"
+       ],
+       [
+        "fill",
+        "M16 8H24V68H16ZM28.5 14.7H36.5V68H28.5ZM41 20H49V68H41ZM53.5 23H61.5V68H53.5ZM66 28H74V68H66ZM78.5 32H86.5V68H78.5ZM91 36H99V68H91ZM103.5 38H111.5V68H103.5Z"
+       ]
+      ],
+      "text": [
+       [
+        20,
+        76,
+        "Sa"
+       ],
+       [
+        32.5,
+        76,
+        "Ri"
+       ],
+       [
+        45,
+        76,
+        "Ga"
+       ],
+       [
+        57.5,
+        76,
+        "Ma"
+       ],
+       [
+        70,
+        76,
+        "Pa"
+       ],
+       [
+        82.5,
+        76,
+        "Dha"
+       ],
+       [
+        95,
+        76,
+        "Ni"
+       ],
+       [
+        107.5,
+        76,
+        "Sa"
+       ],
+       [
+        70,
+        6,
+        "string length for each note"
+       ]
+      ],
+      "caption": "A bar graph with eight bars, one for each note from Sa to the upper Sa. The bars get shorter from left to right, from 60 down to 30, falling in a gentle curve."
+     },
+     "ask": [
+      {
+       "q": "Draw a bar graph: one bar for each of the eight notes, as tall as its length (use 1 cm of bar for every 10 cm of string). Join the tops. Is it a straight slope or a curve?",
+       "a": "A curve that falls steeply at first and then more gently. Equal steps of sound are not equal steps of length.",
+       "hint": "Eight bars: 6, 5.3, 4.8, 4.5, 4, 3.6, 3.2 and 3 cm tall."
+      },
+      {
+       "q": "Your ear put Pa at {s12pa} cm. The fraction says 40 cm. What is the difference?",
+       "a": "Take the smaller from the bigger. Within 1 cm, your ear and the arithmetic agree very well. The pencil is wide, so the exact end of the shaking part is hard to place.",
+       "hint": "Bigger − smaller."
+      },
+      {
+       "q": "A friend's string is 45 cm between the bridges. Where do Pa and the upper Sa go?",
+       "a": "Pa: 45 × 2/3 = 30 cm. Upper Sa: 45 ÷ 2 = 22.5 cm.",
+       "hint": "Two thirds, then a half."
+      },
+      {
+       "q": "If your Sa shakes 180 times each second, how many shakes for Ma and for the upper Sa?",
+       "a": "Ma: 180 × 4/3 = 240. Upper Sa: 180 × 2 = 360.",
+       "hint": "Turn the fraction upside down."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Parvathy Baul, and one-string players around the world",
+     "when": "Born 1976",
+     "where": "Bengal and Kerala; Vietnam; the southern United States; Brazil",
+     "text": "The Bauls are wandering singers of Bengal. A Baul carries an ektara, one string on a gourd with a split bamboo neck, plucks it with one finger, and sings and dances at the same time. Parvathy Baul learnt from Baul teachers as a young woman, has lived and taught for many years in Kerala, and has sung on stages across the world with an ektara in one hand and a small drum at her waist. In Vietnam the dan bau has one string and a bendy rod that changes the pull, so the note can swoop. In the southern United States, Black children in farming families nailed a wire to the wall of the house, lifted it on a bottle, and slid a second bottle along it: the diddley bow, where many blues guitarists began. In Brazil the berimbau, a bow with a gourd, came with enslaved people from Africa and leads the music of capoeira.",
+     "credit": "One-string instruments are often called beginners' or beggars' instruments. Some of the deepest music in the world is played on them, mostly by people who had little money and no concert halls."
+    },
+    {
+     "type": "open",
+     "q": "Is there one 'right' scale?",
+     "views": [
+      {
+       "who": "Those who tune by simple fractions, as you did today",
+       "view": "The fractions make notes that melt together, and they come from the string itself. This is the most natural tuning."
+      },
+      {
+       "who": "Those who tune by twelve equal steps (Session 7)",
+       "view": "A scale should work from any starting note and on any instrument. A tiny roughness everywhere is a fair price."
+      },
+      {
+       "who": "Musicians of the gamelan orchestras of Java and Bali, in Indonesia",
+       "view": "Our scales have five or seven notes whose steps match neither system, and each village's set of gongs is tuned a little differently, on purpose. Each orchestra has a voice of its own."
+      },
+      {
+       "who": "Scientists who study hearing (Josh McDermott's team worked with the Tsimane' people of Bolivia and reported in 2016)",
+       "view": "People who had heard almost no music from outside their own villages did not find 'smooth' pairs of notes any more pleasant than 'rough' ones. So a great deal of what sounds right seems to be learnt from the music a person grows up with. How much is born in us is still being studied."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "The last pages of your book. Draw your instrument and give it a name. Copy in your table of eight lengths and stick in your bar graph. Write your tune in sargam letters. Sign it as its maker, with your town and the date. Then write three questions about instruments that you still cannot answer.",
+     "kind": "measure"
+    }
+   ]
+  }
+ ],
+ "book": {
+  "title": "My Book of Instruments",
+  "closing": "By the end your child has a book of about twenty-five pages in their own hand: the lengths of a rubber-band string and where its octave fell, two spoons passing a swing between them, a squawking cup and a stick-and-slip graph, air columns measured in a glass and turned into shakes each second, a dough-patched drum, the quiet points of a ringing bar, a fret strip worked out by multiplying and the reason a keyboard has twelve keys, a labelled drawing of what one instrument is made of, the shapes of recorded sounds, a clap map of the home, and a page for a maker or musician whose name is seldom heard. They also have one real thing they built at the end: a one-string instrument marked with a measured scale, a graph of its lengths, a tune written in sargam and their own name on it as maker. And they have a list of questions that nobody has fully answered yet."
+ }
+}

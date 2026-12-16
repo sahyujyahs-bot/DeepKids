@@ -1,0 +1,3831 @@
+{
+ "id": "yoga",
+ "name": "Yoga and martial arts",
+ "for": [
+  "Yoga & Martial Arts",
+  "Sports & Movement"
+ ],
+ "match": [
+  "yoga",
+  "asana",
+  "pranayama",
+  "martial arts",
+  "kalaripayattu",
+  "karate",
+  "kung fu",
+  "silambam",
+  "gatka"
+ ],
+ "about": "Twelve sittings that take a child who loves yoga or a martial art through the science, maths and history behind it: balance, the spine and muscles, breath, pulse, the nervous system, sleep, levers, the geometry of poses, the long and argued history of yoga, the fighting arts of India, and the physics of landing and throwing. Technique is left to a teacher; nothing here forces a stretch, holds the breath or involves contact, and where science is unsure or people disagree, the journey says so.",
+ "sessions": [
+  {
+   "id": "balance",
+   "n": 1,
+   "title": "Standing on one leg",
+   "question": "Why is standing on one leg so hard, and why does shutting my eyes make it harder?",
+   "minutes": 25,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Stand up with your feet together and your eyes on something far away. You are not still. Feel your ankles and toes: they make tiny pushes all the time, and your body sways a little like a tall coconut palm in a light breeze. Standing is not doing nothing. Standing is catching yourself, again and again, before you fall. Yoga, Kalaripayattu, karate and every other movement art begin here, so we begin here too.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M6 72H114"
+       ],
+       [
+        "dark",
+        "M30.5 14A4.5 4.5 0 1 0 39.5 14A4.5 4.5 0 1 0 30.5 14Z"
+       ],
+       [
+        "cut",
+        "M35 19L35 44L34 72"
+       ],
+       [
+        "cut",
+        "M35 44L44 54L37 61"
+       ],
+       [
+        "cut",
+        "M20 33L35 26L50 33"
+       ],
+       [
+        "dark",
+        "M29 71H39V73H29Z"
+       ],
+       [
+        "fold",
+        "M36.5 40L36.5 72"
+       ],
+       [
+        "red",
+        "M34.9 40A1.6 1.6 0 1 0 38.1 40A1.6 1.6 0 1 0 34.9 40Z"
+       ],
+       [
+        "dark",
+        "M92.5 16A4.5 4.5 0 1 0 101.5 16A4.5 4.5 0 1 0 92.5 16Z"
+       ],
+       [
+        "cut",
+        "M96 21L90 44L84 72"
+       ],
+       [
+        "cut",
+        "M90 44L101 51L96 60"
+       ],
+       [
+        "cut",
+        "M80 30L95 27L110 34"
+       ],
+       [
+        "dark",
+        "M79 71H89V73H79Z"
+       ],
+       [
+        "fold",
+        "M94 39L94 72"
+       ],
+       [
+        "red",
+        "M92.4 39A1.6 1.6 0 1 0 95.6 39A1.6 1.6 0 1 0 92.4 39Z"
+       ]
+      ],
+      "text": [
+       [
+        35,
+        5,
+        "steady"
+       ],
+       [
+        97,
+        6,
+        "tipping"
+       ],
+       [
+        36,
+        79,
+        "line inside foot"
+       ],
+       [
+        97,
+        79,
+        "line outside"
+       ]
+      ],
+      "caption": "Two people standing on one leg. A dot marks the middle of each body's weight, and a dashed line drops from the dot to the floor. For the steady person the line lands inside the foot. For the tipping person the line lands outside the foot."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The one-leg clock",
+     "need": "A clock or phone that shows seconds (or a helper who counts slowly), a wall to stand beside, and a floor that is not slippery.",
+     "steps": [
+      {
+       "t": "Stand beside the wall, close enough to touch it. Bare feet are best. Lift one foot a little way off the floor and let your arms hang by your sides. Your helper counts the seconds until your foot comes down or your hand touches the wall. Stop at 60 if you get that far."
+      },
+      {
+       "t": "Rest. Now the same leg again, but with both arms stretched straight out to the sides, like a tightrope walker. Count the seconds."
+      },
+      {
+       "t": "Rest. Arms by your sides again, and this time stare at one small spot on the wall in front of you and do not look away. Count the seconds."
+      },
+      {
+       "t": "Rest. Last one: arms by your sides and eyes closed. Your helper stands right next to you. Count the seconds. Put your foot down the moment you want to."
+      },
+      {
+       "t": "If you like, try the other leg. Most people have one leg that does better. Neither leg is the wrong one."
+      }
+     ],
+     "record": [
+      {
+       "k": "legOpen",
+       "label": "One leg, arms down, eyes open",
+       "unit": "s"
+      },
+      {
+       "k": "legArms",
+       "label": "One leg, arms out",
+       "unit": "s"
+      },
+      {
+       "k": "legSpot",
+       "label": "One leg, eyes on one spot",
+       "unit": "s"
+      },
+      {
+       "k": "legClosed",
+       "label": "One leg, eyes closed",
+       "unit": "s"
+      }
+     ],
+     "safety": "Stand next to a wall, on a floor that does not slip, with nothing sharp or hard nearby. A helper stands beside you for the eyes-closed turn. Putting your foot down is never losing: it is your body doing exactly the right thing."
+    },
+    {
+     "type": "predict",
+     "q": "Before you look at your numbers: which turn do most people find shortest?",
+     "options": [
+      "Arms by the sides, eyes open",
+      "Eyes on one spot",
+      "Eyes closed"
+     ],
+     "answer": 2,
+     "why": "Eyes closed, for nearly everyone, and often by a lot. Nothing changed in your legs. Your muscles were just as strong. What changed is how much your brain knew about where your body was. If you guessed the arms mattered most, that was a fair guess: arms do help, and you will see why below."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How far the middle of your weight has drifted sideways from the middle of your foot",
+      "min": 0,
+      "max": 12,
+      "start": 0,
+      "unit": "cm",
+      "show": [
+       {
+        "at": [
+         0,
+         1.4
+        ],
+        "say": "Right above the middle of your foot. Earth's pull runs straight down through the foot. You are steady."
+       },
+       {
+        "at": [
+         1.5,
+         3.4
+        ],
+        "say": "Drifting. The muscles round your ankle pull to bring you back. This is the wobble you can feel in your foot."
+       },
+       {
+        "at": [
+         3.5,
+         4.4
+        ],
+        "say": "About 4 centimetres out: at the very edge of a foot about 8 centimetres wide. This is the last moment your ankle can save you."
+       },
+       {
+        "at": [
+         4.5,
+         12
+        ],
+        "say": "Outside your foot. No ankle is strong enough now. You must throw an arm or the free leg the other way, bend at the hip, or put your foot down and make a new, wider base."
+       }
+      ]
+     },
+     "do": "Slide slowly from 0 to 12. At each stop, stand on one leg and lean that much on purpose, next to your wall.",
+     "see": "Balance has one rule: the middle of your weight must stay above the part of you that touches the ground. Inside the foot, small muscles can fix a wobble. Outside it, only moving a part of your body, or a new step, will do.",
+     "wish": "A stick person on one leg, seen from the front. As the slider moves, the dot at the middle of the body and its dashed line to the floor move sideways. The line is green while it lands inside the foot and turns red the moment it leaves the foot; then an arm swings out the other way and the dot comes back."
+    },
+    {
+     "type": "know",
+     "title": "The middle of your weight and the patch you stand on",
+     "text": "Every part of you has weight: head, arms, chest, legs. But for balance you can think of all that weight as gathered at one point. It is called the centre of gravity. When you stand straight, yours is inside your body, a little below your navel. Lift your arms and it moves up a little. Lean to one side and it moves to that side.\n\nThe patch of floor under and between your feet is called your base of support. With two feet apart the base is wide. On one leg the base is only one foot, about as wide as your hand.\n\nThe rule is short. If a straight line dropped from your centre of gravity lands inside your base, you stay up. If it lands outside, you tip, and you keep tipping until you make a new base by stepping.\n\nWhy do arms out help? For two reasons. Arms held wide make your body slower to turn over, in the way that a long broomstick balanced on your palm falls more slowly than a pencil. And an arm is something you can move quickly the other way to pull your centre of gravity back.",
+     "unit": "sci.body.keeping-balance"
+    },
+    {
+     "type": "know",
+     "title": "Three messengers",
+     "text": "To keep the centre above the base, your brain has to know where your body is. It listens to three messengers at once.\n\nYour eyes tell it which way is up and whether the room is moving past you.\n\nDeep inside each ear, behind the part that hears, are three tiny curved tubes filled with liquid, and two small pouches holding grains of chalk finer than sand. When your head turns or tilts, the liquid and the grains shift and bend tiny hairs. This is your sense of balance. It has its own name: the vestibular sense.\n\nYour muscles, your joints and the skin on the soles of your feet send the third set of messages: how far each joint is bent, how hard the floor is pressing on your heel and your toes. This sense of where your own body is has a name too: proprioception. It is how you can touch your nose in the dark.\n\nWhen you closed your eyes you sent one messenger home, and the other two had to do all the work. People often speak as if we had only a handful of senses. You have just measured two more.",
+     "unit": "sci.senses.more-senses"
+    },
+    {
+     "type": "math",
+     "title": "Longest, shortest, and how many times",
+     "text": "You have four numbers. Numbers like these can be put in order, taken away from each other, and divided to compare.",
+     "worked": [
+      {
+       "t": "Yazhini's times were 22 seconds (arms down), 31 (arms out), 27 (one spot) and 6 (eyes closed). In order, smallest first:",
+       "eq": "6, 22, 27, 31"
+      },
+      {
+       "t": "How much longer was arms out than arms down?",
+       "eq": "31 − 22 = 9 seconds"
+      },
+      {
+       "t": "How many times as long was eyes open (22) as eyes closed (6)? Six goes into 22 three times, with 4 left over.",
+       "eq": "22 ÷ 6 = 3 and a bit"
+      },
+      {
+       "t": "So her eyes were worth more than three times as much standing time. One try can be luck, though. Three tries each, and taking the middle one, would be a fairer test."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Put your own four times in order: {legOpen}, {legArms}, {legSpot} and {legClosed}. Which is the longest, and which is the shortest?",
+       "a": "Whatever you measured is the right answer. For most people eyes closed is the shortest.",
+       "hint": "Write them smallest first."
+      },
+      {
+       "q": "How many seconds longer was {legOpen} than {legClosed}?",
+       "a": "Take the smaller number away from the bigger one.",
+       "hint": "Bigger − smaller."
+      },
+      {
+       "q": "Yazhini's little brother Arun says, 'I did 40 seconds once, so I am better than you.' Yazhini says one try is not enough. Who is right, and what should they do?",
+       "a": "Yazhini. Times jump about from try to try. They should each take three tries and compare the middle ones.",
+       "hint": "Would your own time be the same if you did it again?"
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Anne Shumway-Cook and Marjorie Woollacott; before them Charles Sherrington and Róbert Bárány",
+     "when": "Sherrington named proprioception in 1906; Bárány won a Nobel Prize in 1914; Shumway-Cook and Woollacott published their studies of children's balance from 1985",
+     "where": "Liverpool in England; Vienna in Austria; Oregon and Washington in the United States",
+     "text": "Charles Sherrington studied how nerves and muscles talk to each other and gave the body's sense of itself the name proprioception. Róbert Bárány, a doctor in Vienna, noticed that patients grew dizzy when he rinsed their ears with water that was warmer or cooler than the body, and worked out from this how the tubes of the inner ear report movement. In the 1980s Anne Shumway-Cook, a physiotherapist, and Marjorie Woollacott, a scientist of the nervous system, tested children standing on platforms that could move while the walls moved too. They found that young children lean heavily on their eyes, and that with years of practice a child's brain learns to weigh all three messengers and trust the right one. Tests that grew out of this work are still used in clinics.",
+     "credit": "Much of what we know about balance came from people who had lost part of it, and from the physiotherapists, most of them women, who worked with those patients every day and are seldom named in textbooks."
+    },
+    {
+     "type": "open",
+     "q": "Flamingos stand on one leg for hours, even while they sleep. Why do they do this?",
+     "views": [
+      {
+       "who": "Young-Hui Chang and Lena Ting, scientists in Atlanta (2017)",
+       "view": "A flamingo's leg and hip can lock into place so that standing on one leg takes almost no muscle effort. They may simply rest more easily this way than on two legs."
+      },
+      {
+       "who": "Matthew Anderson and Sarah Williams, who watched Caribbean flamingos at a zoo in Philadelphia (2010)",
+       "view": "The birds stand on one leg more often when they are in cool water. Tucking one leg into the feathers may save body heat."
+      },
+      {
+       "who": "Other bird scientists",
+       "view": "Both could be true, and there may be more reasons. Nobody has asked enough wild flamingos, in enough weather, to be sure. If you live near Pulicat Lake, Sewri in Mumbai or the Rann of Kutch, you can watch the flamingos and count for yourself."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Page 1 of your book. Draw yourself standing on one leg, seen from the front. Put a dot where you think your centre of gravity is and draw a dashed line straight down to the floor. Write your four times beside the drawing. Then finish this sentence in your own words: 'I stay up as long as…'",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "spine",
+   "n": 2,
+   "title": "What bends, and who does the bending",
+   "question": "What is really happening inside me when I bend and stretch?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Ask someone in your family to sit and curl gently forward, as if looking at their own knees. Run a finger slowly down the middle of their back. Bump, bump, bump: each bump is the tip of one small bone. Your spine is not one long bone like a stick. It is a stack of small bones with soft cushions between them, and that is why you can bend, twist and curl. In session 1 you found out how you stay up. Today you find out what bends, what does the bending, and what stretching does and does not do.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "fill",
+        "M59.4 9.2H64.4V10.9H59.4Z"
+       ],
+       [
+        "fill",
+        "M60.5 11.4H65.7V13.1H60.5Z"
+       ],
+       [
+        "fill",
+        "M61.4 13.5H66.7V15.2H61.4Z"
+       ],
+       [
+        "fill",
+        "M62 15.7H67.4V17.4H62Z"
+       ],
+       [
+        "fill",
+        "M62.2 17.9H67.8V19.6H62.2Z"
+       ],
+       [
+        "fill",
+        "M62 20.1H67.8V21.8H62Z"
+       ],
+       [
+        "fill",
+        "M61.5 22.2H67.4V23.9H61.5Z"
+       ],
+       [
+        "paper",
+        "M60.6 24.4H66.7V26.1H60.6Z"
+       ],
+       [
+        "paper",
+        "M59.5 26.6H65.8V28.3H59.5Z"
+       ],
+       [
+        "paper",
+        "M58.2 28.8H64.6V30.5H58.2Z"
+       ],
+       [
+        "paper",
+        "M56.7 30.9H63.3V32.6H56.7Z"
+       ],
+       [
+        "paper",
+        "M55.3 33.1H62.1V34.8H55.3Z"
+       ],
+       [
+        "paper",
+        "M54 35.3H60.9V37H54Z"
+       ],
+       [
+        "paper",
+        "M52.8 37.5H59.9V39.2H52.8Z"
+       ],
+       [
+        "paper",
+        "M52 39.6H59.2V41.3H52Z"
+       ],
+       [
+        "paper",
+        "M51.4 41.8H58.8V43.5H51.4Z"
+       ],
+       [
+        "paper",
+        "M51.2 44H58.8V45.7H51.2Z"
+       ],
+       [
+        "paper",
+        "M51.4 46.2H59.1V47.9H51.4Z"
+       ],
+       [
+        "paper",
+        "M51.9 48.3H59.8V50H51.9Z"
+       ],
+       [
+        "dark",
+        "M52.8 50.5H60.8V52.2H52.8Z"
+       ],
+       [
+        "dark",
+        "M53.9 52.7H62.1V54.4H53.9Z"
+       ],
+       [
+        "dark",
+        "M55.1 54.9H63.5V56.6H55.1Z"
+       ],
+       [
+        "dark",
+        "M56.4 57H64.9V58.7H56.4Z"
+       ],
+       [
+        "dark",
+        "M57.6 59.2H66.3V60.9H57.6Z"
+       ],
+       [
+        "soft",
+        "M57.4 62L66.4 62L63.4 70L61.4 74L60.4 70Z"
+       ],
+       [
+        "dark",
+        "M58.9 4A4 4 0 1 0 66.9 4A4 4 0 1 0 58.9 4Z"
+       ]
+      ],
+      "text": [
+       [
+        30,
+        16,
+        "7 neck bones"
+       ],
+       [
+        92,
+        34,
+        "12 chest bones"
+       ],
+       [
+        28,
+        52,
+        "5 lower back"
+       ],
+       [
+        92,
+        70,
+        "joined bones"
+       ]
+      ],
+      "caption": "The spine seen from the side: a gentle S-shaped stack of small bones. Seven in the neck, twelve in the chest, five in the lower back, and joined bones at the bottom that end in the tailbone."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Bumps, pullers and a careful reach",
+     "need": "A helper, a wall, a clear floor, a measuring tape or ruler, a small thing to use as a marker (a coin or an eraser), and a clock.",
+     "steps": [
+      {
+       "t": "Count the bumps. With one finger, count the bumps down your helper's back from the bottom of the neck to the waist. They are easier to feel when the back is curled a little. Swap over. You will not find them all, and that is fine."
+      },
+      {
+       "t": "Find your pullers. Rest your arm on a table, palm up. Put your other hand on the front of your upper arm and bend your elbow slowly. Feel the muscle bunch up. Now press the back of your hand down on the table and feel the back of your upper arm instead.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "cut",
+          "M20 20L60 60L108 44"
+         ],
+         [
+          "fill",
+          "M26 20Q50 22 58 52Q40 44 26 20Z"
+         ],
+         [
+          "soft",
+          "M16 26Q26 50 54 62Q30 56 16 26Z"
+         ],
+         [
+          "dark",
+          "M57.8 60A2.2 2.2 0 1 0 62.2 60A2.2 2.2 0 1 0 57.8 60Z"
+         ]
+        ],
+        "text": [
+         [
+          74,
+          18,
+          "biceps pulls"
+         ],
+         [
+          22,
+          64,
+          "triceps lets go"
+         ],
+         [
+          70,
+          70,
+          "elbow"
+         ],
+         [
+          98,
+          38,
+          "forearm"
+         ]
+        ],
+        "caption": "An arm bent at the elbow. The biceps on the front of the upper arm is short and thick: it is pulling the forearm up. The triceps on the back is long and loose."
+       }
+      },
+      {
+       "t": "The reach, first time. Sit on the floor with your back and hips against the wall and your legs straight out. Slide both hands forward along the floor beside your legs, slowly, and stop at the first gentle pull at the back of your legs. Not pain: the first pull. Your helper puts the marker at your fingertips and measures from the wall to the marker."
+      },
+      {
+       "t": "Sit back, rest, and do exactly the same again. Measure again. Were the two numbers the same?"
+      },
+      {
+       "t": "Now warm up: march on the spot and swing your arms for three minutes, until you feel warm. Sit against the wall and reach once more, stopping at the first gentle pull as before. Measure."
+      }
+     ],
+     "record": [
+      {
+       "k": "bumps",
+       "label": "Bumps you counted on a back",
+       "unit": ""
+      },
+      {
+       "k": "reachOne",
+       "label": "First reach, from wall to fingertips",
+       "unit": "cm"
+      },
+      {
+       "k": "reachTwo",
+       "label": "Second reach",
+       "unit": "cm"
+      },
+      {
+       "k": "reachWarm",
+       "label": "Reach after warming up",
+       "unit": "cm"
+      }
+     ],
+     "safety": "Stop at the first gentle pull. No bouncing, no pushing further, and nobody ever pushes another person into a stretch. A stretch should never hurt. Curl and bend the back gently and never bend the neck backwards."
+    },
+    {
+     "type": "predict",
+     "q": "Your biceps bent your elbow. What straightens the arm again?",
+     "options": [
+      "The biceps pushes the forearm back down",
+      "A different muscle on the back of the arm pulls it straight",
+      "The elbow has a spring inside"
+     ],
+     "answer": 1,
+     "why": "A muscle can only pull. It can never push. So every joint that bends needs at least two muscles: one to pull it one way and one to pull it back. Your biceps bends the elbow and your triceps, on the back of your arm, straightens it. If you chose pushing, that is how it feels from outside, and scholars believed it for a long time too."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Angle of the bend at your elbow",
+      "min": 0,
+      "max": 150,
+      "start": 0,
+      "unit": "°",
+      "show": [
+       {
+        "at": [
+         0,
+         20
+        ],
+        "say": "Arm straight. The triceps at the back has pulled short. The biceps at the front is long and soft."
+       },
+       {
+        "at": [
+         21,
+         80
+        ],
+        "say": "Bending. The biceps is getting shorter and thicker and pulling the forearm up. The triceps is letting out length, bit by bit, like someone paying out a rope."
+       },
+       {
+        "at": [
+         81,
+         150
+        ],
+        "say": "Bent right up. The biceps is short and bunched: this is the bump you felt. To go back, the biceps cannot push. It lets go, and the triceps pulls."
+       }
+      ]
+     },
+     "do": "Slide from 0 to 150 and bend your own elbow along with the slider, one hand on your upper arm.",
+     "see": "Muscles work in pairs. While one pulls, the other lets go slowly, so the movement is smooth and not a jerk. Bending your knee, nodding your head and curling your back all work in the same way."
+    },
+    {
+     "type": "know",
+     "title": "A stack of bones, and the cushions between",
+     "text": "Most people begin life with 33 bones in the spine. Seven are in the neck, twelve are in the chest and each of those carries a pair of ribs, and five larger ones are in the lower back. Below them, five bones grow together into one strong plate that joins the spine to the hips, and about four tiny ones grow together into the tailbone. So a grown-up usually has 24 separate spine bones and two joined pieces. A few people have one more or one fewer.\n\nA giraffe has seven bones in her neck too, each as long as your forearm. So does a mouse. Nearly every mammal has seven, however long or short the neck.\n\nBetween one bone and the next sits a disc: a tough ring with a soft, watery middle. Discs let the spine bend and soak up bumps when you jump. Through the day your weight slowly presses some water out of them. At night, lying down, they take water in again. So you are a little taller in the morning than at bedtime: about a centimetre for a grown-up. You can check this at home with a book, a pencil mark on the door frame, and a tape.\n\nA tunnel runs down through the middle of the stack. Inside it lies the spinal cord, the thick bundle of nerves that carries messages between your brain and your body. The spine is a bending pole and a suit of armour in one. That is why the neck and back are treated with great care in every movement art.",
+     "unit": "sci.body.skeleton"
+    },
+    {
+     "type": "know",
+     "title": "What stretching does, and what nobody is sure of yet",
+     "text": "Here is what we know so far, and scientists have changed their minds about some of it.\n\nWhile you hold a stretch, the muscle and its wrappings do get a little longer, the way a rubber band or a ball of chapati dough does when it is pulled slowly. When you let go, they go back.\n\nPeople who stretch regularly for some weeks can reach further. That is well measured. The surprise is why. For many years everyone took it for granted that the muscles had grown longer. In 2010 Karen Weppler and Peter Magnusson gathered the studies and found that, for stretching kept up for three to eight weeks, most of the evidence points somewhere else: the muscle is much the same, but the nervous system allows the joint to go further before it sends the 'stop' feeling. The body has learned that the position is safe. What happens over many months and years is still being worked out.\n\nYour own test showed something else. After warming up, many people reach a little further straight away. Warm muscle gives more easily.\n\nAnd here is what stretching has not been shown to do. In 2011 Rob Herbert and two colleagues in Sydney put together the careful trials on stretching before and after exercise. Their finding: it makes little or no difference to how sore people's muscles are in the days after. Whether it prevents injuries is still unclear.\n\nSo nothing in this journey asks you to force a stretch. More bend is not better. Some people are born with looser joints than others and need more strength, not more stretch. In session 7 you will see why a joint needs strength as much as bend.",
+     "unit": "sci.health.breathe-and-stretch"
+    },
+    {
+     "type": "math",
+     "title": "Is the difference real?",
+     "text": "Before you say 'warming up made me reach further', check how much your reach changes when nothing has changed at all.",
+     "worked": [
+      {
+       "t": "Keerthana reached 52 cm, then 54 cm, with nothing changed between. Her measuring wobbles by:",
+       "eq": "54 − 52 = 2 cm"
+      },
+      {
+       "t": "After warming up she reached 55 cm. That is more than her first two, by:",
+       "eq": "55 − 54 = 1 cm"
+      },
+      {
+       "t": "A 1 cm gain is smaller than her 2 cm wobble. She cannot say that warming up did it. It might have. She needs more tries."
+      },
+      {
+       "t": "Her mother Bhavani reached 40 and 41, then 47 after warming up. Wobble 1 cm, gain:",
+       "eq": "47 − 41 = 6 cm"
+      },
+      {
+       "t": "Six is much bigger than one. Bhavani can say something changed."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your two cold reaches were {reachOne} and {reachTwo} cm. What is your wobble?",
+       "a": "The bigger take away the smaller.",
+       "hint": "Bigger − smaller."
+      },
+      {
+       "q": "Your warm reach was {reachWarm} cm. Is your gain bigger than your wobble?",
+       "a": "Take your best cold reach away from your warm reach and compare the answer with your wobble. If the gain is smaller than the wobble, the honest answer is 'I cannot tell yet'.",
+       "hint": "Gain = warm − best cold reach."
+      },
+      {
+       "q": "A giraffe has 7 neck bones and her neck is about 180 cm long. About how long is each bone?",
+       "a": "About 25 cm: 7 × 25 = 175, which is close to 180.",
+       "hint": "Try 7 × 20, then 7 × 25."
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "title": "Counting bones: 300, 360 or 206?",
+     "text": "Two great medical books in Sanskrit, put together in stages around two thousand years ago, both count the bones of the human body. The Sushruta Samhita says 300. The Charaka Samhita says 360. Doctors today say an adult has 206. Was somebody wrong? In 1907 the scholar Rudolf Hoernle compared the lists bone by bone. He found that the old physicians were counting carefully, but counting differently: their lists included teeth, the sockets of teeth, nails and pieces of cartilage that are not called bones today. A newborn baby also has far more separate pieces than an adult, roughly 270 to 300, because many bones begin as several pieces that grow together. How many you count depends on what you agree to call one bone, and when you count.",
+     "when": "The Sushruta and Charaka Samhitas took shape over several centuries around the start of the Common Era; Hoernle's study was printed in 1907"
+    },
+    {
+     "type": "open",
+     "q": "Should people stretch before they play a sport?",
+     "views": [
+      {
+       "who": "Rob Herbert, Marcos de Noronha and Steven Kamper (a Cochrane review, 2011)",
+       "view": "Trials with more than two thousand people show that stretching before or after exercise does almost nothing for sore muscles in the days that follow. Whether it prevents injury was not settled by these trials."
+      },
+      {
+       "who": "David Behm and colleagues in Canada (a review, 2016)",
+       "view": "Stretching may lower the risk of muscle tears in sports with sprinting, but the studies are few. A long hold just before a jump or a sprint can make the muscle slightly weaker for a short while."
+      },
+      {
+       "who": "Many dancers, gymnasts and teachers of yoga and Kalaripayattu",
+       "view": "We do not stretch to avoid injury. We stretch because our art needs the range, and we build it slowly over years, always warm, never forced."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Page 2. Draw a spine from the side as a stack of small blocks in a soft S shape, and label the neck, chest and lower back with their numbers: 7, 12, 5. Write your three reach measurements and one honest sentence about whether warming up changed your reach. Home job: tonight before bed and tomorrow straight after waking, have someone mark your height on a door frame with a book flat on your head. Write both in your book.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "breath",
+   "n": 3,
+   "title": "Counting breaths",
+   "question": "How many times do I breathe in a minute, in a day, and what is doing the work?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "You have been breathing the whole time you have been reading this, and you did not have to remember to. Now that you have noticed, your breathing has probably changed: slower, or deeper, or a bit awkward. That is the strange thing about breath. Your body runs it for you day and night, and yet you can take over whenever you like. Your heart will not let you do that. Today is a counting day: you will collect numbers about your own breathing and find out what they hide.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "cut",
+        "M60 6L60 24"
+       ],
+       [
+        "cut",
+        "M48 32L60 24L72 32"
+       ],
+       [
+        "paper",
+        "M46 22Q28 26 26 54Q40 60 54 52Q56 34 46 22Z"
+       ],
+       [
+        "paper",
+        "M74 22Q92 26 94 54Q80 60 66 52Q64 34 74 22Z"
+       ],
+       [
+        "red",
+        "M18 60Q60 40 102 60"
+       ],
+       [
+        "fold",
+        "M18 66Q60 60 102 66"
+       ],
+       [
+        "cut",
+        "M108 58L108 67M106.6 64.4L108 67L109.4 64.4"
+       ],
+       [
+        "cut",
+        "M66 4L66 14M64.6 11.4L66 14L67.4 11.4"
+       ]
+      ],
+      "text": [
+       [
+        84,
+        8,
+        "air comes in"
+       ],
+       [
+        40,
+        42,
+        "lung"
+       ],
+       [
+        80,
+        42,
+        "lung"
+       ],
+       [
+        60,
+        74,
+        "diaphragm moves down"
+       ]
+      ],
+      "caption": "Two lungs with the windpipe above them and the dome-shaped diaphragm beneath. An arrow shows the diaphragm moving down to a dashed, flatter line, and another arrow shows air coming in through the windpipe."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Four counts and a feather breath",
+     "need": "A helper, a clock that shows seconds, paper and pencil, a strip of tissue paper or thin newspaper about as long as your finger, and a book or drawing to keep you busy.",
+     "steps": [
+      {
+       "t": "Sit comfortably. Your helper times one minute. Count each breath out, and try not to change how you breathe. Write the number."
+      },
+      {
+       "t": "The secret count. Read or draw for a few minutes. Some time while you are busy, your helper quietly counts your breaths for one minute by watching your shoulders or tummy, and tells you only afterwards. Write this number beside the first one."
+      },
+      {
+       "t": "Lie on your back with one hand on your chest and one on your tummy. Breathe as you usually do. Which hand rises more when you breathe in?"
+      },
+      {
+       "t": "March on the spot with high knees for one minute. Sit down, and straight away your helper counts your breaths for one minute. Write the number."
+      },
+      {
+       "t": "Feather breath. Hold the tissue strip a hand's width from your lips. Breathe in through your nose as usual. Breathe out through your lips so softly and slowly that the strip leans over but does not flap. Do this three times, then breathe as usual."
+      }
+     ],
+     "record": [
+      {
+       "k": "breathRest",
+       "label": "Breaths in one minute, counting them myself",
+       "unit": "breaths"
+      },
+      {
+       "k": "breathSecret",
+       "label": "Breaths in one minute, counted secretly",
+       "unit": "breaths"
+      },
+      {
+       "k": "breathAfter",
+       "label": "Breaths in one minute after marching",
+       "unit": "breaths"
+      },
+      {
+       "k": "breathHand",
+       "label": "Hand that rose more (chest or tummy)",
+       "unit": ""
+      }
+     ],
+     "safety": "Never hold your breath as a game or a test, and never puff fast on purpose. If you feel dizzy or odd at any time, stop, sit, and breathe the way your body wants to."
+    },
+    {
+     "type": "predict",
+     "q": "When you breathe in, your tummy…",
+     "options": [
+      "Pulls in, because you are sucking air up",
+      "Moves out, because something inside is pressing down",
+      "Does not move at all"
+     ],
+     "answer": 1,
+     "why": "Moves out. Under your lungs is a wide sheet of muscle called the diaphragm. To bring air in, the diaphragm pulls down and flattens, and everything below it is pushed down and outwards. If you chose 'pulls in', you were probably thinking of a big gasp with your chest lifted high, which many of us do when someone says 'take a deep breath'. Quiet breathing is mostly the diaphragm."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "wave",
+      "freq": [
+       1,
+       10,
+       3
+      ],
+      "amp": [
+       1,
+       10,
+       4
+      ]
+     },
+     "do": "Think of this wave as a drawing of breathing: up is in, down is out. Set 'Waves across' to 2 and 'Height' to 8: slow, deep breaths. Then set it to 9 across and 2 high: fast, shallow breaths.",
+     "see": "Both pictures can move the same amount of air in a minute. Breathing has two numbers, how often and how deep, and your body changes both. After marching you breathed faster and deeper. Asleep, you breathe slowly and evenly. A doctor's chest band draws a wave just like this."
+    },
+    {
+     "type": "know",
+     "title": "A muscle you cannot see, and a huge surface folded small",
+     "text": "Lungs have no muscles of their own. They cannot pull air in. The work is done from outside them. The diaphragm, a dome of muscle under the lungs, pulls flat, and small muscles between the ribs lift the ribs outwards like the handle of a bucket. The space inside the chest gets bigger, and the air outside, which is always pressing on everything, pushes in through the nose to fill it. Then the muscles let go, the chest springs back, and the air goes out.\n\nInside, the windpipe splits in two, and each branch splits again and again, more than twenty times, like a tree turned upside down. At the tips are tiny air bags, hundreds of millions of them, each wrapped in a net of very thin blood vessels. Here oxygen passes from the air into the blood, and carbon dioxide, the waste gas your cells make, passes out of the blood into the air.\n\nYou do not use up all the oxygen in a breath. The air you breathe in is about 21 parts oxygen in every 100. The air you breathe out still has about 16.\n\nHere is something most people get wrong. The urge to take the next breath does not mainly come from running low on oxygen. It comes from carbon dioxide building up in your blood. A sensor in your brain notices and makes you breathe. This is one reason nobody should play breath-holding games or puff fast on purpose, above all near water: you can trick the sensor and run short of oxygen without feeling the warning.",
+     "unit": "sci.body.how-we-breathe"
+    },
+    {
+     "type": "math",
+     "title": "From one minute to one day",
+     "text": "A minute is small enough to count. Multiplying turns it into an hour and a day.",
+     "worked": [
+      {
+       "t": "Ammu counted 20 breaths in one minute. In one hour there are 60 minutes.",
+       "eq": "20 × 60 = 1,200 breaths"
+      },
+      {
+       "t": "In one day there are 24 hours.",
+       "eq": "1,200 × 24 = 28,800 breaths"
+      },
+      {
+       "t": "That is only an estimate. Ammu breathes more slowly asleep and much faster when she runs."
+      },
+      {
+       "t": "Her uncle Joseph counted 12 breaths in a minute. Ammu breathes how many more times a minute than he does?",
+       "eq": "20 − 12 = 8 more"
+      },
+      {
+       "t": "Ammu's counts were 16 when she counted herself and 21 when her aunt counted secretly. The watching changed the number by:",
+       "eq": "21 − 16 = 5 breaths"
+      }
+     ],
+     "ask": [
+      {
+       "q": "You counted {breathSecret} breaths in the secret minute. About how many is that in an hour?",
+       "a": "Multiply by 60. For 20 it would be 1,200; for 25 it would be 1,500.",
+       "hint": "Multiply by 6, then put a zero on the end."
+      },
+      {
+       "q": "Your own count was {breathRest} and the secret count was {breathSecret}. Which was bigger, and by how much? Why might they differ?",
+       "a": "Take the smaller from the bigger. Many people slow their breathing without meaning to when they pay attention to it, so the secret count is often the truer one.",
+       "hint": "Did your breathing feel different once you started counting?"
+      },
+      {
+       "q": "After marching you counted {breathAfter}. How many more breaths a minute is that than {breathSecret}?",
+       "a": "Take the resting number away from the marching number.",
+       "hint": "After − before."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "John Hutchinson, and the historian Lundy Braun who followed where his machine went",
+     "when": "Hutchinson published in 1846; Braun's book came out in 2014",
+     "where": "London in England; Providence in the United States",
+     "text": "John Hutchinson, a doctor, built a machine with an upturned jar floating in water. A person blew into a tube, the jar rose, and a scale showed how much air had come out in one full breath. He called it a spirometer, tested more than two thousand people, and found that taller people can breathe out more. Doctors everywhere still use spirometers. Lundy Braun traced what happened next. In the United States, slave owners and army doctors used the machine to claim that Black people had weaker lungs, and for more than a century spirometers were set to expect smaller breaths from Black and Asian people, including Indians. Lungs that were damaged could look normal on such a machine. In 2023 the American Thoracic Society advised doctors to stop adjusting the numbers by race.",
+     "credit": "A number from a machine looks fair, but people choose what the machine compares you with. It took a historian, not an engineer, to show how an unfair idea had been built in and forgotten."
+    },
+    {
+     "type": "open",
+     "q": "What sets the rhythm of breathing, breath after breath, for a whole life?",
+     "views": [
+      {
+       "who": "Jeffrey Smith, Jack Feldman and colleagues in Los Angeles (1991)",
+       "view": "They found a small cluster of nerve cells low in the brain, in rats, that goes on making a breathing rhythm even in a thin slice kept alive in a dish. They named it the preBötzinger complex. Humans and other mammals have one too."
+      },
+      {
+       "who": "Scientists who favour 'pacemaker' cells",
+       "view": "Some cells in the cluster fire in bursts by themselves, as the heart's pacemaker cells do, and lead the rest."
+      },
+      {
+       "who": "Scientists who favour a 'group' rhythm",
+       "view": "No single cell keeps the beat. The rhythm appears only when many cells excite one another, in the way clapping in a crowd falls into time. More than thirty years on, this is still argued."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Page 3. Make a table with three rows: counting myself, the secret count, after marching. Write your numbers. Work out your breaths in one hour and in one day. Draw the lungs and the diaphragm, and add one arrow to show which way the diaphragm moves when you breathe in.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "heart",
+   "n": 4,
+   "title": "Your pulse, on a graph",
+   "question": "How fast does my heart beat, and what happens to it when I move and when I stop?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Put your hand flat on the left side of your chest and keep still. That soft thump is a muscle about the size of your fist, squeezing. It began beating months before you were born and has not taken one whole minute off since. In session 3 you counted your breaths. Today you count your heartbeats, at rest and after moving, and you draw your first graph of your own body.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M60 22Q42 10 32 26Q24 46 60 78Q96 46 88 26Q78 10 60 22Z"
+       ],
+       [
+        "cut",
+        "M60 22L60 78"
+       ],
+       [
+        "cut",
+        "M31 42L89 42"
+       ],
+       [
+        "cut",
+        "M44 30L44 50M42.6 47.4L44 50L45.4 47.4"
+       ],
+       [
+        "cut",
+        "M76 30L76 50M74.6 47.4L76 50L77.4 47.4"
+       ],
+       [
+        "red",
+        "M42 20L34 8M36.7 9.4L34 8L34.3 11"
+       ],
+       [
+        "red",
+        "M78 20L86 8M85.7 11L86 8L83.3 9.4"
+       ]
+      ],
+      "text": [
+       [
+        18,
+        6,
+        "to lungs"
+       ],
+       [
+        102,
+        6,
+        "to body"
+       ],
+       [
+        52,
+        35,
+        "in"
+       ],
+       [
+        68,
+        35,
+        "in"
+       ],
+       [
+        50,
+        62,
+        "pump"
+       ],
+       [
+        70,
+        62,
+        "pump"
+       ]
+      ],
+      "caption": "A heart drawn as a simple shape cut into four rooms. Blood comes into the two upper rooms, drops into the two lower rooms, and is pumped out: from one side to the lungs, from the other side to the whole body."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Pulse at rest, after marching, and coming back down",
+     "need": "A helper with a clock that shows seconds, paper, pencil and a ruler. Squared paper is handy if you have some.",
+     "steps": [
+      {
+       "t": "Find your pulse. Turn one hand palm up. Lay two fingers of the other hand (not the thumb) on the wrist, just below the base of the thumb, and press lightly. Move them about until you feel a tap. If you cannot find it, lay your hand flat on your chest."
+      },
+      {
+       "t": "Sit quietly for two minutes. Then your helper says 'go', times 30 seconds and says 'stop', while you count the taps. Double your count. That is your beats in one minute at rest."
+      },
+      {
+       "t": "March on the spot with high knees, or dance, for one full minute. Sit down at once and count for 30 seconds straight away. Double it."
+      },
+      {
+       "t": "Stay sitting. Count for 30 seconds again when one minute has passed since you sat down, when two minutes have passed, and when three have passed. Double each count. Your helper keeps the time and writes the numbers."
+      },
+      {
+       "t": "Swap. Do the same for your helper, and compare."
+      }
+     ],
+     "record": [
+      {
+       "k": "pulseRest",
+       "label": "Beats in a minute at rest",
+       "unit": "beats"
+      },
+      {
+       "k": "pulseAfter",
+       "label": "Beats in a minute straight after marching",
+       "unit": "beats"
+      },
+      {
+       "k": "pulse1",
+       "label": "After 1 minute of sitting",
+       "unit": "beats"
+      },
+      {
+       "k": "pulse2",
+       "label": "After 2 minutes",
+       "unit": "beats"
+      },
+      {
+       "k": "pulse3",
+       "label": "After 3 minutes",
+       "unit": "beats"
+      }
+     ],
+     "safety": "Press lightly on the wrist. Do not press on the neck. If you feel unwell while marching, stop and sit."
+    },
+    {
+     "type": "predict",
+     "q": "After you sit down, your pulse comes back towards its resting number. How?",
+     "options": [
+      "It drops at once, like a switch",
+      "It falls fast at first and then more and more slowly",
+      "It falls by the same amount every minute"
+     ],
+     "answer": 1,
+     "why": "Fast at first, then slowly. The biggest drop comes in the first minute, and after that the pulse creeps down. Many things in nature come back to rest like this: a hot cup of tea cools quickly at first and slowly later. If you chose the even fall, look at your own numbers: was the first drop the biggest?"
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Taps you counted in 30 seconds",
+      "min": 20,
+      "max": 100,
+      "start": 42,
+      "unit": "taps",
+      "show": [
+       {
+        "at": [
+         20,
+         29
+        ],
+        "say": "Double it: between 40 and 58 beats in a minute. This is slow. Some grown-ups at rest, and many sleeping people, are here."
+       },
+       {
+        "at": [
+         30,
+         39
+        ],
+        "say": "Double it: between 60 and 78 beats in a minute. Many grown-ups at rest are here."
+       },
+       {
+        "at": [
+         40,
+         54
+        ],
+        "say": "Double it: between 80 and 108 beats in a minute. Many children at rest are here, and grown-ups who have just climbed the stairs."
+       },
+       {
+        "at": [
+         55,
+         74
+        ],
+        "say": "Double it: between 110 and 148 beats in a minute. This is a body that has just been moving."
+       },
+       {
+        "at": [
+         75,
+         100
+        ],
+        "say": "Double it: between 150 and 200 beats in a minute. This is hard running or a very long skipping turn. If you counted this while sitting still, count again: you may have counted double taps."
+       }
+      ]
+     },
+     "do": "Slide to each of your own 30-second counts and check your doubling.",
+     "see": "Thirty seconds is half a minute, so two of them make one minute. A smaller body usually has a faster pulse, so a child's resting number is usually higher than a grown-up's. One pulse number cannot tell anyone how healthy a person is. It only tells you what your heart is doing just now."
+    },
+    {
+     "type": "know",
+     "title": "Two pumps side by side",
+     "text": "Your heart is one muscle with four rooms inside. The two upper rooms collect blood coming in. The two lower rooms squeeze hard and send it out. Between the rooms are flaps called valves that let blood through one way only. The 'lub-dub' a doctor hears is the sound of those flaps snapping shut.\n\nThe right side of the heart pumps blood a short way, to the lungs, where it drops off carbon dioxide and picks up oxygen. The blood comes back to the left side, which pumps it the long way round: to your brain, your toes, and every muscle. So blood goes through the heart twice on every trip.\n\nThe tap you feel at your wrist is not the blood itself arriving. Each squeeze sends a wave of pressure down the stretchy walls of the tubes that carry blood from the heart, the arteries, much as a flick sends a wave along a skipping rope. The wave reaches your wrist far sooner than the blood from that same beat.\n\nWhen you march, your leg muscles use oxygen faster and make carbon dioxide faster. Your body answers in three ways at once: you breathe faster and deeper, your heart beats faster, and each beat pushes out more blood. When you stop, the muscles still have some catching up to do, so the pulse comes down slowly. You measured this.",
+     "unit": "sci.body.heart-blood-breath"
+    },
+    {
+     "type": "math",
+     "title": "Drawing the graph",
+     "text": "A graph turns a list of numbers into a shape you can see at a glance. Draw a line across the bottom of the page for time, and a line up the left side for beats in a minute.",
+     "worked": [
+      {
+       "t": "Ammu's numbers: 84 at rest, 132 straight after marching, then 108, 94 and 88."
+      },
+      {
+       "t": "Along the bottom she marks five places, evenly spaced: rest, 0, 1, 2, 3 minutes. Up the side she marks 60, 80, 100, 120, 140, one finger-width apart."
+      },
+      {
+       "t": "How much did marching raise her pulse?",
+       "eq": "132 − 84 = 48 beats"
+      },
+      {
+       "t": "How much did it fall in the first minute of rest?",
+       "eq": "132 − 108 = 24 beats"
+      },
+      {
+       "t": "And in the second minute?",
+       "eq": "108 − 94 = 14 beats"
+      },
+      {
+       "t": "And in the third?",
+       "eq": "94 − 88 = 6 beats"
+      },
+      {
+       "t": "24, then 14, then 6: each drop is smaller than the one before. On the graph the line is steep at first and then flattens out."
+      }
+     ],
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M16 6V66H114"
+       ],
+       [
+        "thin",
+        "M14 54H16M14 42H16M14 30H16M14 18H16"
+       ],
+       [
+        "red",
+        "M26 51.6L46 22.8L66 37.2L86 45.6L106 49.2"
+       ],
+       [
+        "dark",
+        "M24.6 51.6A1.4 1.4 0 1 0 27.4 51.6A1.4 1.4 0 1 0 24.6 51.6Z"
+       ],
+       [
+        "dark",
+        "M44.6 22.8A1.4 1.4 0 1 0 47.4 22.8A1.4 1.4 0 1 0 44.6 22.8Z"
+       ],
+       [
+        "dark",
+        "M64.6 37.2A1.4 1.4 0 1 0 67.4 37.2A1.4 1.4 0 1 0 64.6 37.2Z"
+       ],
+       [
+        "dark",
+        "M84.6 45.6A1.4 1.4 0 1 0 87.4 45.6A1.4 1.4 0 1 0 84.6 45.6Z"
+       ],
+       [
+        "dark",
+        "M104.6 49.2A1.4 1.4 0 1 0 107.4 49.2A1.4 1.4 0 1 0 104.6 49.2Z"
+       ]
+      ],
+      "text": [
+       [
+        26,
+        73,
+        "rest"
+       ],
+       [
+        46,
+        73,
+        "0"
+       ],
+       [
+        66,
+        73,
+        "1"
+       ],
+       [
+        86,
+        73,
+        "2"
+       ],
+       [
+        106,
+        73,
+        "3 min"
+       ],
+       [
+        8,
+        55,
+        "80"
+       ],
+       [
+        8,
+        31,
+        "120"
+       ],
+       [
+        70,
+        10,
+        "beats in a minute"
+       ]
+      ],
+      "caption": "A line graph of Ammu's pulse. It starts at 84 beats a minute at rest, jumps to 132 straight after marching, then falls to 108, 94 and 88 over the next three minutes. The fall is steep at first and then gentle."
+     },
+     "ask": [
+      {
+       "q": "Your pulse went from {pulseRest} at rest to {pulseAfter} after marching. How many beats did it rise?",
+       "a": "Take your resting number away from your marching number.",
+       "hint": "After − rest."
+      },
+      {
+       "q": "How many beats did yours fall in the first minute, from {pulseAfter} to {pulse1}? And in the second, from {pulse1} to {pulse2}?",
+       "a": "Two take-aways. For most people the first drop is the bigger one.",
+       "hint": "Take the later number from the earlier one."
+      },
+      {
+       "q": "If a heart beats 80 times a minute, how many beats is that in an hour?",
+       "a": "80 × 60 = 4,800 beats. In a day that is 4,800 × 24 = 115,200.",
+       "hint": "8 × 6 = 48, then put the two zeros back."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Sivaramakrishna Iyer Padmavati; and Helen Taussig with Vivien Thomas",
+     "when": "Padmavati lived 1917 to 2020; Taussig 1898 to 1986; Thomas 1910 to 1985",
+     "where": "Delhi in India; Baltimore in the United States",
+     "text": "Dr S. I. Padmavati was born in Burma, studied medicine in Rangoon, and after the Second World War trained in heart medicine abroad, part of the time with Helen Taussig. She came to Delhi in the 1950s and became India's first woman heart specialist. She set up a heart clinic at Lady Hardinge Medical College, taught the first generations of Indian heart doctors, and was still seeing patients in her nineties. Helen Taussig, who was partly deaf and learned to feel children's heartbeats with her fingertips, worked out why some babies were born blue and thought of a way to help them. The operation was worked out step by step in the laboratory by Vivien Thomas, and first done on a child in 1944.",
+     "credit": "Vivien Thomas was a Black laboratory worker with no medical degree, paid as a cleaner for years. He stood behind the surgeon, Alfred Blalock, and talked him through the first operations. For decades the operation carried only Blalock's and Taussig's names. Thomas received an honorary doctorate in 1976."
+    },
+    {
+     "type": "history",
+     "title": "Who first worked out where the blood goes?",
+     "text": "Schoolbooks often say William Harvey of England discovered in 1628 that the heart pumps blood round and round the body. Harvey did show this, with careful measuring. But one part of the journey had been written down about four hundred years earlier. Ibn al-Nafis, a doctor born in Damascus who worked in Cairo, wrote that blood cannot seep through the wall between the two sides of the heart, as the old books claimed. It must go from the right side to the lungs, mix with air there, and come back to the left side. His writing lay almost unknown outside the Arabic-speaking world until a manuscript was studied in Berlin in 1924. In India, physicians of Ayurveda and Siddha have read the pulse at the wrist for many centuries; a careful account is found in the Sharngadhara Samhita, a book usually dated to about the 1200s or 1300s. They were feeling the same wave you felt today, and reading it in their own way.",
+     "when": "Ibn al-Nafis lived about 1213 to 1288; Harvey's book was printed in 1628"
+    },
+    {
+     "type": "open",
+     "q": "A shrew's heart races and a whale's heart beats slowly. Does every animal get about the same number of heartbeats in a life?",
+     "views": [
+      {
+       "who": "People who study how bodies scale with size, such as the physicist Geoffrey West",
+       "view": "Across mammals, small bodies have fast hearts and short lives, and large bodies have slow hearts and long lives. Multiply them and many mammals come out near a billion beats or so. It looks like a rule."
+      },
+      {
+       "who": "Many biologists",
+       "view": "It is a rough pattern, not a rule. Humans get far more beats than the pattern says. So do bats and many birds. A life is not a battery that runs down by beating."
+      },
+      {
+       "who": "Jeremy Goldbogen's team, who put a sensor on a wild blue whale off California (2019)",
+       "view": "A blue whale's heart slowed to about two beats a minute while diving for food, and sped up to more than thirty at the surface. One animal can have a huge range, so 'the' heart rate of an animal is not one number."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Page 4. Draw your pulse graph: time along the bottom (rest, 0, 1, 2, 3 minutes), beats in a minute up the side. Mark your five points and join them. Under the graph write one sentence about the shape of the line. If your helper did the test too, draw their line in another colour.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "calm",
+   "n": 5,
+   "title": "The nerves that speed you up and the nerves that slow you down",
+   "question": "Can the way I breathe really change how I feel, and how would anyone know?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Think of the last time something startled you: a pressure cooker whistle, a dog barking close behind you, your name called in a sharp voice. Your heart thumped, your breath came quick, your hands might have gone cold. You did not decide any of that. Now think of how you feel after a warm bath or lying with your head in someone's lap. Your body made that slow, heavy feeling by itself as well. Today you meet the part of you that runs both, and you test an old claim in a fair way: that slow breathing brings calm.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M53 12A7 7 0 1 0 67 12A7 7 0 1 0 53 12Z"
+       ],
+       [
+        "red",
+        "M60 19L60 52"
+       ],
+       [
+        "thin",
+        "M60 24L38 22L22 30"
+       ],
+       [
+        "thin",
+        "M60 24L82 22L98 30"
+       ],
+       [
+        "thin",
+        "M60 52L50 64L48 76"
+       ],
+       [
+        "thin",
+        "M60 52L70 64L72 76"
+       ],
+       [
+        "thin",
+        "M60 30L52 36"
+       ],
+       [
+        "thin",
+        "M60 36L68 42"
+       ],
+       [
+        "thin",
+        "M60 42L53 47"
+       ],
+       [
+        "fill",
+        "M50 37A2 2 0 1 0 54 37A2 2 0 1 0 50 37Z"
+       ],
+       [
+        "fill",
+        "M66 43A2 2 0 1 0 70 43A2 2 0 1 0 66 43Z"
+       ],
+       [
+        "fill",
+        "M51 48A2 2 0 1 0 55 48A2 2 0 1 0 51 48Z"
+       ]
+      ],
+      "text": [
+       [
+        84,
+        10,
+        "brain"
+       ],
+       [
+        90,
+        36,
+        "spinal cord"
+       ],
+       [
+        38,
+        39,
+        "heart"
+       ],
+       [
+        84,
+        46,
+        "lungs"
+       ],
+       [
+        40,
+        51,
+        "gut"
+       ]
+      ],
+      "caption": "A simple body with the brain at the top, the spinal cord running down the middle, and nerves branching to the arms and legs. Short branches also run to the heart, the lungs and the gut."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A fair test of slow breathing",
+     "need": "A helper with a clock, paper and pencil, and a quiet place to sit. Do this at a time when you are neither sleepy nor hungry.",
+     "steps": [
+      {
+       "t": "Make a feelings scale. Draw five faces in a row, from 1 (very jumpy or cross) to 5 (very calm and easy). Point to where you are now and write the number."
+      },
+      {
+       "t": "Part A, just sitting. Sit and look out of the window for two minutes. Do nothing special with your breath. At the end, point to a face, and count your pulse for 30 seconds and double it, as in session 4."
+      },
+      {
+       "t": "Do something ordinary for five minutes: tidy a shelf, fetch water."
+      },
+      {
+       "t": "Part B, slow breathing. Sit the same way. For two minutes, breathe in through your nose while your helper slowly counts to 3, and out while they slowly count to 5. Keep the breaths quiet and easy, not big. Do not stop between in and out. At the end, point to a face and count your pulse."
+      },
+      {
+       "t": "Extra: with your fingers on your pulse, breathe in slowly and out slowly a few times. Can you feel the taps come a little closer together as you breathe in and spread out as you breathe out? Not everyone can feel this. It is there all the same."
+      }
+     ],
+     "record": [
+      {
+       "k": "calmStill",
+       "label": "Feeling after just sitting (1 to 5)",
+       "unit": ""
+      },
+      {
+       "k": "pulseStill",
+       "label": "Pulse after just sitting",
+       "unit": "beats"
+      },
+      {
+       "k": "calmSlow",
+       "label": "Feeling after slow breathing (1 to 5)",
+       "unit": ""
+      },
+      {
+       "k": "pulseSlow",
+       "label": "Pulse after slow breathing",
+       "unit": "beats"
+      }
+     ],
+     "safety": "The breaths are slow and easy, never big, never held. If you feel dizzy or tingly, you are breathing too much: stop and breathe as your body wants to."
+    },
+    {
+     "type": "predict",
+     "q": "As you breathe out slowly, your heart usually…",
+     "options": [
+      "Speeds up a little",
+      "Slows down a little",
+      "Stops for a moment"
+     ],
+     "answer": 1,
+     "why": "It slows a little, and as you breathe in it speeds up a little. This happens with every breath you take, and it is often strongest in children and in people who are resting. The scientist Carl Ludwig saw it in 1847 when he recorded a dog's pulse and breathing together on a turning drum. A steady heart is not one that ticks like a clock. A resting heart drifts faster and slower with the breath."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "soft",
+        "M30 40A30 30 0 1 0 90 40A30 30 0 1 0 30 40Z"
+       ],
+       [
+        "fill",
+        "M48 40A12 12 0 1 0 72 40A12 12 0 1 0 48 40Z"
+       ]
+      ],
+      "pulses": [
+       {
+        "item": 1,
+        "dur": 8
+       }
+      ],
+      "caption": "A circle that slowly grows and slowly shrinks, over and over, inside a larger ring. It is a pacer for easy, slow breathing: in as it grows, out as it shrinks."
+     },
+     "do": "Sit comfortably. Breathe in gently through your nose as the circle grows, and out as it shrinks. Follow it for ten breaths, then stop and breathe as usual.",
+     "see": "Ten breaths with the circle take about a minute and a half. That is about seven breaths a minute, a good deal slower than the number you counted in session 3. Notice whether following something outside you was easier than counting in your head.",
+     "wish": "A breathing pacer: a circle that grows for 3 seconds and shrinks for 5 seconds with no pause, with a small counter of breaths, and two sliders so the child can set the seconds in and the seconds out (2 to 6 each). It never shows a 'hold' step."
+    },
+    {
+     "type": "know",
+     "title": "The part of you that runs without being asked",
+     "text": "Your nervous system is your brain, the spinal cord inside your spine, and the nerves that branch from them to every part of you. A human brain has about 86 billion nerve cells. The person who counted them, the Brazilian scientist Suzana Herculano-Houzel, did it in 2009 by turning brains into a kind of soup and counting the cell centres, because the old figure of 100 billion had never been checked.\n\nOne part of the nervous system runs the things you do not have to think about: heartbeat, digestion, sweating, the width of your blood vessels. It has two sets of nerves. One set gets the body ready to act: faster heart, quicker breath, blood sent to the big muscles, digestion put on hold. The other set, whose largest nerve is called the vagus, does the opposite: slower heart, digestion running, the body mending and storing.\n\nThe usual picture is a pair of switches, 'fight or flight' and 'rest and digest'. That picture is too simple. Both sets are working all the time, like two hands on the handlebars of a cycle, and the body is steered by small changes in each.\n\nThe get-ready reaction is called stress. It is not a fault. It is what gets a deer, a crow or a child out of the way of danger. The trouble comes when it is switched on for things you cannot run from, such as a test or a quarrel, and stays on.",
+     "unit": "sci.mind.brain-and-nerves"
+    },
+    {
+     "type": "know",
+     "title": "What is known about slow breathing, and what is not",
+     "text": "Breathing is special. It runs by itself, like your heart, but you can also steer it, like your hand. So it is the one place where you can reach in and touch the part of you that runs without being asked. People in India noticed this very long ago, and breath practices called pranayama became a part of yoga. In the Buddha's teaching the practice is different: the breath is watched closely and left alone.\n\nHere is what careful studies have found so far. When people breathe slowly, the swing of the heartbeat with each breath gets bigger. In 2018 Andrea Zaccaro and colleagues in Italy looked for every good study of slow breathing, under ten breaths a minute. They found only fifteen that were careful enough to count. In those, people usually said they felt more relaxed and more alert, and their heart rhythms and brain waves changed. In 2017 Kevin Yackle, Mark Krasnow and their team found a small group of nerve cells in the breathing centre of mice that send messages to a part of the brain that controls alertness. Mice without those cells stayed unusually calm in new places.\n\nHere is what has not been shown. That slow breathing cures any illness. That one special pattern is the best. That a few minutes a day changes a child's life. The studies are mostly small and short, and it is hard to give anyone a pretend version of breathing slowly to compare with.\n\nYour own test was one person on one day. If you felt calmer after Part B than after Part A, that is a true fact about you today. It is a good reason to try again on other days. It is not yet proof.",
+     "unit": "sci.health.feelings-and-wellbeing"
+    },
+    {
+     "type": "people",
+     "who": "Shirley Telles; B. K. Anand, G. S. Chhina and Baldev Singh; Swami Kuvalayananda",
+     "when": "Kuvalayananda began in 1924; Anand, Chhina and Singh published in 1961; Telles has published since the 1990s",
+     "where": "Lonavla in Maharashtra; New Delhi; Bengaluru and Haridwar",
+     "text": "India has tested yoga in laboratories for a hundred years. In 1924 Swami Kuvalayananda set up a laboratory at Lonavla, with X-ray and pressure-measuring machines, and a journal called Yoga Mimamsa to print the results. In 1961 three doctors at the All India Institute of Medical Sciences in Delhi recorded the brain waves of practised meditators and showed that the pattern of calm, wakeful rest stayed steady even when a loud noise was made or a hand was dipped in cold water. Their paper was read around the world. The scientist Shirley Telles, working in Bengaluru and later Haridwar, has run many studies of breathing practices and attention, including studies with schoolchildren. Outside India, Sara Lazar in Boston and Amishi Jha in Miami have studied what long practice of quiet attention does to the brain and to the ability to stay on a task.",
+     "credit": "Kuvalayananda's laboratory was measuring yoga decades before such research became fashionable elsewhere, and accounts written abroad seldom mention it. Reviewers in India and outside have also said plainly that many yoga studies are too small, and that studies run by people who hope for a good result need to be repeated by others."
+    },
+    {
+     "type": "open",
+     "q": "If slow breathing calms people, why does it work?",
+     "views": [
+      {
+       "who": "Paul Lehrer and other scientists of the body's rhythms",
+       "view": "At about six breaths a minute, the swings of the breath and the swings of blood pressure fall into step and make each other bigger. This exercises the body's own braking system. It is a matter of timing, like pushing a swing."
+      },
+      {
+       "who": "Scientists who study expectation",
+       "view": "Sitting quietly, being told this will calm you, and having something simple to attend to would calm most people. Some of the effect may come from that and not from the breath. Your Part A was a first step towards checking."
+      },
+      {
+       "who": "Teachers in the yoga traditions",
+       "view": "Pranayama was never meant as a trick to use alone. It is one of eight parts of a path that includes how you treat others, and it is learned from a teacher over years."
+      },
+      {
+       "who": "Teachers in the Buddhist traditions",
+       "view": "We do not slow the breath at all. We only watch it. The calm comes from the watching."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Page 5. Draw your five faces and mark where you were after Part A and after Part B. Write both pulse numbers. Then write two sentences: what you found, and what a doubter could say about your test. (Was it fair? Did you already expect one answer?)",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "sleep",
+   "n": 6,
+   "title": "What your body does all night",
+   "question": "Why do I have to sleep, and what is going on while I am not there to watch?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Every movement art has a time for stillness. A yoga class usually ends with everyone lying flat on their backs. A Kalaripayattu student is rubbed with oil and told to rest. A badminton player or a wrestler sleeps long hours in the weeks of hard training. Rest is not the gap between the useful parts. A good deal of the learning and mending happens in it. You spend about a third of your life asleep, and you have never once seen yourself do it. Today you look at the night with numbers.",
+     "pic": {
+      "k": "draw",
+      "w": 140,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M12 64H132"
+       ],
+       [
+        "thin",
+        "M12 62V66M32 62V66M52 62V66M72 62V66M92 62V66M112 62V66M132 62V66"
+       ],
+       [
+        "cut",
+        "M12 10H15V30H20V46H30V30H34V18H38V30H42V46H50V30H56V18H64V30H68V40H74V30H78V18H90V30H96V18H110V30H114V18H128V10H132"
+       ],
+       [
+        "fold",
+        "M12 10H132"
+       ]
+      ],
+      "text": [
+       [
+        12,
+        73,
+        "9 pm"
+       ],
+       [
+        52,
+        73,
+        "1 am"
+       ],
+       [
+        92,
+        73,
+        "5 am"
+       ],
+       [
+        132,
+        73,
+        "7"
+       ],
+       [
+        26,
+        54,
+        "deep sleep"
+       ],
+       [
+        102,
+        42,
+        "dreaming sleep"
+       ],
+       [
+        66,
+        6,
+        "awake"
+       ]
+      ],
+      "caption": "A night of sleep drawn as steps. The line goes down into deep sleep and back up several times. The deep dips come early in the night. Later in the night the line stays near the top, in long stretches of dreaming sleep, until waking at about 7."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The family sleep line, and three minutes flat",
+     "need": "A long strip of paper (or two sheets taped end to end), a ruler, pencils in two or three colours, a helper with a clock, and a mat or folded bedsheet on the floor.",
+     "steps": [
+      {
+       "t": "Draw a line along the strip. Mark it from 6 in the evening to 9 in the morning, with a tick for every hour, each tick two finger-widths apart. Write 'midnight' at 12."
+      },
+      {
+       "t": "Ask each person at home what time they fell asleep last night and what time they woke. Draw a coloured bar for each person above the line, from sleep time to waking time. Write the name on the bar."
+      },
+      {
+       "t": "Count the hours under each bar. Count the hours to midnight first, then the hours after midnight, then add."
+      },
+      {
+       "t": "Now lie flat on your back on the mat, arms a little away from your sides, palms up, eyes closed or half closed. Stay for three minutes. You do not need to do anything. In the last minute your helper quietly counts your breaths."
+      },
+      {
+       "t": "Compare that number with your secret count from session 3."
+      }
+     ],
+     "record": [
+      {
+       "k": "sleepMe",
+       "label": "Hours I slept last night",
+       "unit": "hours"
+      },
+      {
+       "k": "sleepMost",
+       "label": "Who slept longest at home",
+       "unit": ""
+      },
+      {
+       "k": "sleepLeast",
+       "label": "Who slept least",
+       "unit": ""
+      },
+      {
+       "k": "breathLying",
+       "label": "Breaths in a minute, lying flat and resting",
+       "unit": "breaths"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Which living beings sleep?",
+     "options": [
+      "Only animals with large brains",
+      "Only animals with backbones",
+      "Nearly every animal who has been watched closely, including jellyfish"
+     ],
+     "answer": 2,
+     "why": "Nearly everyone who has been checked. Dogs, crows, bees, fishes and octopuses all sleep. In 2017 three students in California showed that upside-down jellyfish, whose nerves are spread through the body in a net with no single brain, go quiet at night, are slow to respond when disturbed, and are drowsy the next day if they are kept awake. Plants keep time as well: the leaves of a tamarind tree fold shut each evening and open in the morning. If you chose large brains, that is what most scientists thought for a long time."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Hours since falling asleep",
+      "min": 0,
+      "max": 10,
+      "start": 0,
+      "unit": "h",
+      "show": [
+       {
+        "at": [
+         0,
+         0.75
+        ],
+        "say": "Drifting off. Muscles loosen, the eyes roll slowly, breathing evens out. A sudden jerk of a leg is common here."
+       },
+       {
+        "at": [
+         1,
+         3
+        ],
+        "say": "Mostly deep sleep. Slow, large brain waves. This is when a sleeper is hardest to wake, and when most of the body's growth signal is sent out."
+       },
+       {
+        "at": [
+         3.25,
+         5.75
+        ],
+        "say": "Rising and dipping in cycles of about an hour and a half. Deep sleep gets shorter each time, and dreaming sleep gets longer."
+       },
+       {
+        "at": [
+         6,
+         8.5
+        ],
+        "say": "Long stretches of dreaming sleep. The eyes dart under the lids, the brain is nearly as busy as when awake, and the big muscles are switched off so that dreams are not acted out."
+       },
+       {
+        "at": [
+         8.75,
+         10
+        ],
+        "say": "Light sleep and short wakings. Body temperature is rising. Waking by yourself usually happens from here."
+       }
+      ]
+     },
+     "do": "Slide slowly through a whole night. Find the hour when you think you were deepest asleep last night, and the hour of your last dream.",
+     "see": "A night is not one long flat stretch. It is four to six cycles, and the first half is different from the second. A person who goes to bed late and a person who is woken early lose different kinds of sleep. This is a typical pattern only. Every sleeper, and every night, is a little different."
+    },
+    {
+     "type": "know",
+     "title": "What sleep is for: what we know so far",
+     "text": "Nobody can yet give the whole answer, but several things are well measured.\n\nMemory. Things you practised in the day are replayed and made firmer during sleep. People taught a finger-tapping pattern in the evening do it faster and with fewer mistakes the next morning, with no more practice, and less well if they are kept awake. Robert Stickgold and Matthew Walker showed this in 2002. A pose, a kolam pattern or a times table settles in overnight.\n\nGrowing and mending. Most of the body's growth signal is sent out in deep sleep, early in the night. The body's defences against infection work less well after short sleep.\n\nMood and attention. After a short night most people are slower, more forgetful and quicker to lose their temper. You may have noticed this in your own family.\n\nA clock inside. Your body keeps a rhythm of about a day even in a room with no windows. Morning light sets the clock. Bright light late in the evening, including the light of a screen held close, pushes it later.\n\nHow much? In 2016 the American Academy of Sleep Medicine, after reading several hundred studies, advised 9 to 12 hours in each day for children of 6 to 12 years, and 7 or more for grown-ups. People differ, and that is a range, not a rule for any one person.",
+     "unit": "sci.health.sleep"
+    },
+    {
+     "type": "math",
+     "title": "Counting hours across midnight",
+     "text": "The clock starts again at 12, so you cannot just take one time away from the other. Count in two hops: up to midnight, then on from midnight.",
+     "worked": [
+      {
+       "t": "Nasreen fell asleep at a quarter past 8 in the evening and woke at 7 in the morning."
+      },
+      {
+       "t": "First hop, 8:15 to midnight. From 8:15 to 9:00 is 45 minutes, and from 9 to 12 is 3 hours.",
+       "eq": "3 hours 45 minutes"
+      },
+      {
+       "t": "Second hop, midnight to 7:00.",
+       "eq": "7 hours"
+      },
+      {
+       "t": "Add the hops.",
+       "eq": "3 h 45 min + 7 h = 10 h 45 min"
+      },
+      {
+       "t": "Her grandmother slept from 10:30 to 5:00. First hop 1 hour 30 minutes, second hop 5 hours.",
+       "eq": "1 h 30 min + 5 h = 6 h 30 min"
+      },
+      {
+       "t": "Nasreen slept longer by:",
+       "eq": "10 h 45 min − 6 h 30 min = 4 h 15 min"
+      }
+     ],
+     "pic": {
+      "k": "draw",
+      "w": 140,
+      "h": 60,
+      "items": [
+       [
+        "thin",
+        "M10 30H130"
+       ],
+       [
+        "thin",
+        "M10 27V33M25 27V33M40 27V33M55 27V33M70 27V33M85 27V33M100 27V33M115 27V33M130 27V33"
+       ],
+       [
+        "red",
+        "M70 20V40"
+       ],
+       [
+        "fill",
+        "M13.8 24H70V28H13.8Z"
+       ],
+       [
+        "dark",
+        "M70 24H122.5V28H70Z"
+       ]
+      ],
+      "text": [
+       [
+        10,
+        44,
+        "8 pm"
+       ],
+       [
+        40,
+        44,
+        "10"
+       ],
+       [
+        70,
+        48,
+        "midnight"
+       ],
+       [
+        100,
+        44,
+        "4"
+       ],
+       [
+        130,
+        44,
+        "8 am"
+       ],
+       [
+        40,
+        16,
+        "3 h 45 min"
+       ],
+       [
+        98,
+        16,
+        "7 hours"
+       ]
+      ],
+      "caption": "A number line of one night from 8 in the evening to 8 in the morning, with midnight in the middle. A bar runs from a quarter past 8 to midnight, 3 hours 45 minutes, and a second bar from midnight to 7, which is 7 hours."
+     },
+     "ask": [
+      {
+       "q": "Someone sleeps from 9:30 at night to 6:15 in the morning. How long is that?",
+       "a": "8 hours 45 minutes: 2 h 30 min up to midnight, then 6 h 15 min after.",
+       "hint": "Two hops: to midnight, then from midnight."
+      },
+      {
+       "q": "You slept {sleepMe} hours last night. If you slept the same every night, how many hours is that in a week?",
+       "a": "Multiply by 7. For 10 hours that is 70 hours, nearly three whole days out of seven.",
+       "hint": "7 nights in a week."
+      },
+      {
+       "q": "Your resting breaths were {breathSecret} a minute sitting and {breathLying} lying flat. Which is lower, and by how many?",
+       "a": "Take the smaller from the bigger. Many people breathe more slowly lying down and resting, but not everyone does.",
+       "hint": "Bigger − smaller."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Marie de Manacéïne; and Eugene Aserinsky with his son Armond",
+     "when": "De Manacéïne published in 1894; Aserinsky and Nathaniel Kleitman published in 1953",
+     "where": "St Petersburg in Russia; Chicago in the United States",
+     "text": "Marie de Manacéïne, one of the first women doctors in Russia, asked a question nobody had tested: what happens with no sleep at all? She kept puppies awake and found that they died within days, sooner than puppies who were given no food. Sleep, she wrote, is more necessary than eating. The puppies paid for that knowledge, and such an experiment would not be allowed today. Sixty years later Eugene Aserinsky, a student with little money and a family to feed, taped wires beside the eyes of his eight-year-old son Armond and watched the pens through the night. Every so often the sleeping eyes darted about for many minutes. Sleepers woken at those times nearly always said they had been dreaming. Sleep was not the brain switched off. It had stages.",
+     "credit": "De Manacéïne's work was the first of its kind and is missing from most histories of sleep science. Armond Aserinsky, who lay wired up night after night as a child and helped tune the machine, is not named in the famous paper."
+    },
+    {
+     "type": "history",
+     "title": "Shavasana and yoga nidra: what is old and what is new",
+     "text": "Lying flat and still as a practice is old. The Hatha Yoga Pradipika, written in the 1400s, describes lying on the back on the ground 'like a corpse', and says that this removes tiredness and rests the mind. That is Shavasana: shava means a dead body. The words 'yoga nidra', yogic sleep, are older still: in the epics they describe the sleep of the god Vishnu between ages of the world. But the guided relaxation taught under that name today, in which a voice leads your attention round the body part by part, was put together in the middle of the 1900s by Swami Satyananda Saraswati of Munger in Bihar, who drew on older practices and on relaxation methods of his own time. The researchers Jason Birch and Jacqueline Hargreaves traced this history in 2015. An old word can carry a newer practice.",
+     "when": "Hatha Yoga Pradipika: about the 1400s; the modern yoga nidra method: from the 1960s and 1970s"
+    },
+    {
+     "type": "open",
+     "q": "Does sleep wash the brain clean?",
+     "views": [
+      {
+       "who": "Maiken Nedergaard and her team in Rochester, United States (2013)",
+       "view": "In sleeping mice, the fluid that bathes the brain flows through the spaces between cells far more freely than in mice who are awake, and waste is carried off faster. Clearing waste may be one of the main reasons animals sleep."
+      },
+      {
+       "who": "Nick Franks and his team in London (2024)",
+       "view": "We measured in a different way and found the opposite: dye cleared from the brains of mice more slowly during sleep than during waking. The washing idea may be wrong, or at least not so simple."
+      },
+      {
+       "who": "Other brain scientists",
+       "view": "The two teams used different methods, and both studied mice. It is not settled. What sleep does for the human brain's housekeeping is one of the open questions of this decade."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Page 6. Stick or copy your family sleep line into your book. Then begin a sleep diary and keep it for seven nights: the time you fell asleep, the time you woke, the hours, and one word for how you felt in the morning. You will use it in the last session.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "levers",
+   "n": 7,
+   "title": "Strong or bendy? The levers inside you",
+   "question": "Why is a small bottle so heavy when I hold it far from my body?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Pick up a full water bottle and hold it against your chest. Easy. Now hold it straight out in front of you at arm's length and wait. Within a minute your shoulder is complaining, and the bottle has not gained a single gram. A pose held with the arms out, a long staff held at one end, a racket, a cricket bat: all of them feel heavier than they are. In session 2 you learned that muscles can only pull. Today you find out how hard they must pull, and why a body needs strength as much as bend.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "cut",
+        "M24 10L24 52"
+       ],
+       [
+        "paper",
+        "M22 50H106V55H22Z"
+       ],
+       [
+        "dark",
+        "M21 52.5A3 3 0 1 0 27 52.5A3 3 0 1 0 21 52.5Z"
+       ],
+       [
+        "fill",
+        "M22 14Q16 30 30 48L34 48Q30 30 26 14Z"
+       ],
+       [
+        "red",
+        "M33 46L33 30M34.4 32.6L33 30L31.6 32.6"
+       ],
+       [
+        "cut",
+        "M100 57L100 72M98.6 69.4L100 72L101.4 69.4"
+       ],
+       [
+        "soft",
+        "M94 40H106V50H94Z"
+       ]
+      ],
+      "text": [
+       [
+        24,
+        6,
+        "upper arm"
+       ],
+       [
+        14,
+        60,
+        "elbow"
+       ],
+       [
+        64,
+        36,
+        "muscle pulls here"
+       ],
+       [
+        100,
+        36,
+        "bottle"
+       ],
+       [
+        66,
+        64,
+        "forearm: 30 cm"
+       ],
+       [
+        36,
+        74,
+        "3 cm from elbow"
+       ]
+      ],
+      "caption": "A forearm held level, seen from the side. The elbow is the turning point at the left. The biceps pulls upward on the forearm only 3 centimetres from the elbow. A bottle rests in the hand 30 centimetres from the elbow, pressing down."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The ruler lever and the far bottle",
+     "need": "A ruler (30 cm), a pencil with flat sides, six coins of the same kind, a small water bottle with the lid on tight, and a clock.",
+     "steps": [
+      {
+       "t": "Lay the pencil on a table and balance the ruler across it at the 15 cm mark, so that it sits level or rocks gently.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "thin",
+          "M6 70H114"
+         ],
+         [
+          "paper",
+          "M10 44H110V48H10Z"
+         ],
+         [
+          "dark",
+          "M60 48L54 70L66 70Z"
+         ],
+         [
+          "fill",
+          "M36 40H44V42H36Z"
+         ],
+         [
+          "fill",
+          "M36 38H44V40H36Z"
+         ],
+         [
+          "fill",
+          "M96 42H104V44H96Z"
+         ],
+         [
+          "thin",
+          "M20 44V46M30 44V46M40 44V46M50 44V46M60 44V46M70 44V46M80 44V46M90 44V46M100 44V46"
+         ]
+        ],
+        "text": [
+         [
+          40,
+          32,
+          "2 coins, 5 cm out"
+         ],
+         [
+          94,
+          34,
+          "1 coin, 10 cm"
+         ],
+         [
+          60,
+          78,
+          "pencil"
+         ]
+        ],
+        "caption": "A ruler balanced across a pencil. Two coins sit 5 centimetres from the pencil on one side. One coin sits 10 centimetres from the pencil on the other side. The ruler is level."
+       }
+      },
+      {
+       "t": "Put a stack of two coins on one side, with its middle 5 cm from the pencil. Now find where one single coin must sit on the other side to make the ruler level again. Measure how far the coin is from the pencil."
+      },
+      {
+       "t": "Move the two coins in to 3 cm from the pencil. Find the new place for the single coin, and measure."
+      },
+      {
+       "t": "Try three coins at 4 cm against one coin. Guess the place before you test."
+      },
+      {
+       "t": "Now your body. Hold the bottle against your chest for a slow count of twenty. Then hold it out at arm's length, elbow straight, for a slow count of twenty, or until your arm asks you to stop. Rest your other hand on the shoulder that is working and feel the muscle."
+      }
+     ],
+     "record": [
+      {
+       "k": "leverFive",
+       "label": "Where 1 coin balanced 2 coins at 5 cm",
+       "unit": "cm"
+      },
+      {
+       "k": "leverThree",
+       "label": "Where 1 coin balanced 2 coins at 3 cm",
+       "unit": "cm"
+      },
+      {
+       "k": "leverGuess",
+       "label": "Where 1 coin balanced 3 coins at 4 cm",
+       "unit": "cm"
+      },
+      {
+       "k": "bottleFar",
+       "label": "How the far bottle felt (one word)",
+       "unit": ""
+      }
+     ],
+     "safety": "Stop holding the bottle out as soon as your arm is tired. Keep your feet apart and do not lean back."
+    },
+    {
+     "type": "predict",
+     "q": "Your forearm is level and you are holding a half-kilogram bottle in your hand. How hard is your biceps pulling?",
+     "options": [
+      "Half a kilogram's worth, the same as the bottle",
+      "Less, because the arm is a clever machine",
+      "Several times more than the bottle weighs"
+     ],
+     "answer": 2,
+     "why": "Several times more, perhaps ten times. Your biceps is fastened to the forearm very close to the elbow, only a few centimetres out, and the bottle is far away at the hand. It is the ruler with the coins: the one that sits close to the turning point has to be much heavier to balance the one far out. If you chose 'less', that is what most machines do for us, so it was a sensible guess. The arm is a machine built the other way round."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "lever",
+      "load": [
+       1,
+       10,
+       1
+      ],
+      "pivot": [
+       0.1,
+       0.9,
+       0.5
+      ]
+     },
+     "do": "Keep the weight at 1 kg. Put the turning point in the middle and read the push. Now slide the turning point to 0.9, so that the weight has a long arm and you have a very short one. Then slide it to 0.1.",
+     "see": "In the middle, the push equals the weight. With the turning point at 0.9, you push with 9 kg to hold up 1 kg: that is your biceps, pulling close to the elbow. With it at 0.1 a tiny push holds the weight: that is a crowbar. A lever never gives something for nothing. It trades force for distance, one way or the other."
+    },
+    {
+     "type": "know",
+     "title": "Why your arm is built 'the wrong way'",
+     "text": "A lever is anything stiff that turns about a point. Your forearm is a lever and your elbow is the turning point. Your lower leg is a lever turning at the knee. Your whole arm is a lever turning at the shoulder, and your head is one, turning on the top of your spine.\n\nIn most of them the muscle pulls close to the turning point and the load is far away. So the muscle must pull much harder than the load weighs. That seems a bad bargain, but look at what it buys. When your biceps shortens by one centimetre, your hand moves about ten. A small, quick pull near the joint becomes a large, fast sweep at the hand or foot. That is how you can throw, kick, clap and catch. A limb built to save effort would be slow, and it would be thick with muscle all the way to the fingers.\n\nIt also explains the bottle. Held at your chest, the bottle is close to the shoulder joint. Held at arm's length, the same bottle is several times as far from the joint, and the shoulder muscles must pull several times as hard.\n\nPeople used levers for thousands of years before anyone wrote down why they work. Across South India farmers lifted well water with the etram, or picottah: a long pole balanced on a post, with a bucket at one end and a weight at the other. Around 250 BCE Archimedes of Syracuse wrote the proof of the rule you will use below. And in 1680 a book by the Italian scientist Giovanni Borelli, printed just after he died, went through the body joint by joint as a set of levers. He was the first to show that muscles pull with forces far greater than the weights we lift. People had always supposed the opposite.",
+     "unit": "sci.forces.simple-machines"
+    },
+    {
+     "type": "know",
+     "title": "Bend and strength are partners",
+     "text": "Flexibility is how far a joint can move. Strength is how hard the muscles round it can pull. A movement art needs both together: the strength to hold a joint steady anywhere it can go. A joint that bends far with weak muscles around it is like a door on loose hinges.\n\nHow does a muscle get stronger? In the first weeks of practising something new, the muscle hardly changes. What changes is the nervous system: it learns to switch on more of the muscle's fibres at the same moment. Later, with months of work, the fibres themselves grow thicker. Studies of children agree that practice makes them stronger mainly in the first way, by better signalling, and that climbing, hanging, crawling, carrying and jumping are strength training.\n\nBones answer to load as well. A bone that is pulled and pressed often lays down more mineral and grows denser. A bone that is never loaded grows thinner. Astronauts lose bone in space for this reason and must exercise every day.\n\nSo 'Am I flexible?' is only half a question. The other half is 'Am I strong all the way through the bend?' Slow, held positions in yoga and the low stances of Kalaripayattu and karate work on exactly that.",
+     "unit": "sci.body.bones-and-joints"
+    },
+    {
+     "type": "math",
+     "title": "The rule of the lever",
+     "text": "Multiply each weight by its distance from the turning point. When the two answers are equal, the lever balances.",
+     "worked": [
+      {
+       "t": "Two coins at 5 cm:",
+       "eq": "2 × 5 = 10"
+      },
+      {
+       "t": "One coin must also make 10, so it sits at:",
+       "eq": "1 × 10 = 10, so 10 cm"
+      },
+      {
+       "t": "Two coins at 3 cm make 6. One coin balances at:",
+       "eq": "1 × 6 = 6, so 6 cm"
+      },
+      {
+       "t": "Now the forearm. A half-kilogram bottle 30 cm from the elbow:",
+       "eq": "½ × 30 = 15"
+      },
+      {
+       "t": "The biceps pulls 3 cm from the elbow. What pull, times 3, makes 15?",
+       "eq": "5 × 3 = 15"
+      },
+      {
+       "t": "The muscle pulls as hard as a 5 kg weight to hold a half-kilogram bottle: ten times as much. (This leaves out the weight of the forearm, so the real pull is larger still. The 3 cm is a round figure for a grown-up.)"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Three coins sit 4 cm from the pencil. Where does one coin balance them? You measured {leverGuess} cm.",
+       "a": "At 12 cm, because 3 × 4 = 12. A real ruler and real coins may be a centimetre off.",
+       "hint": "Weight × distance must match on both sides."
+      },
+      {
+       "q": "Two coins sit at 6 cm on one side. Where must three coins sit on the other side?",
+       "a": "At 4 cm: 2 × 6 = 12 and 3 × 4 = 12.",
+       "hint": "What times 3 makes 12?"
+      },
+      {
+       "q": "A staff is held level at one end. Thangam hangs a small bag 20 cm from her hand, and then moves it out to 100 cm. How many times harder is it to hold?",
+       "a": "Five times, because 100 is 5 × 20.",
+       "hint": "How many 20s in 100?"
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Karnam Malleswari and Saikhom Mirabai Chanu",
+     "when": "Malleswari was born in 1975 and won her Olympic medal in 2000; Mirabai Chanu was born in 1994 and won hers in 2021",
+     "where": "Srikakulam district in Andhra Pradesh; Imphal East district in Manipur",
+     "text": "Weightlifters are the athletes who think hardest about levers, because the bar must travel close to the body. A bar that swings even a hand's width forward becomes far heavier to the back and hips, just as your bottle did. Karnam Malleswari began training as a girl in a small town in coastal Andhra Pradesh, followed her elder sister into the sport, and at Sydney in 2000 became the first Indian woman to win an Olympic medal, a bronze. Mirabai Chanu grew up in a village in Manipur where, as a child, she carried bundles of firewood home that her elder brother could not lift. She won a silver medal at the Tokyo Olympics. Each lifted far more than her own body weight above her head.",
+     "credit": "For years Indian weightlifting had little money and few halls, and women were not allowed to lift at the Olympics at all until 2000, the year Malleswari won."
+    },
+    {
+     "type": "open",
+     "q": "Does holding a long stretch just before a jump or a sprint make you weaker?",
+     "views": [
+      {
+       "who": "Anthony Kay and Anthony Blazevich (a review of more than a hundred studies, 2012)",
+       "view": "Holds of less than about half a minute make no real difference. Holds of a minute or more can make the muscle slightly weaker for a short time afterwards."
+      },
+      {
+       "who": "David Behm and colleagues (2016)",
+       "view": "The loss is small and fades within minutes, and it mostly disappears if you do some lively movement after stretching. For most people it does not matter. For a sprinter in a final it might."
+      },
+      {
+       "who": "Many coaches today",
+       "view": "Warm up by moving: skipping, swinging, easy runs. Keep long, slow holds for after practice or for another time of day. This is custom built on the studies, and studies of children are still few."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Page 7. Draw your ruler lever with the coins and write the three places you found. Draw your arm holding the bottle and mark the turning point, the place where the muscle pulls, and the load. Finish the sentence: 'The bottle felt heavier far away because…'",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "shapes",
+   "n": 8,
+   "title": "Triangles, lines and mirror halves",
+   "question": "What shapes is my body making, and how could I measure them?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Many yoga poses are named for the shape they draw. Trikonasana means the three-corner pose: tri is three, kona is corner or angle, asana is seat or pose. Dandasana is the staff pose: sitting up tall with legs straight, the body makes a capital L. Tadasana, the mountain pose, is one straight line from heel to head. A Kalaripayattu student learning a stance, a karate student learning a block and a Bharatanatyam dancer in the half-sitting araimandi are all being taught angles. Today you measure the angles your own body makes, without forcing any of them.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M6 72H114"
+       ],
+       [
+        "soft",
+        "M34 72L78 72L56 44Z"
+       ],
+       [
+        "cut",
+        "M34 72L56 44L78 72"
+       ],
+       [
+        "cut",
+        "M56 44L80 36"
+       ],
+       [
+        "cut",
+        "M76 37L72 70"
+       ],
+       [
+        "cut",
+        "M76 37L80 8"
+       ],
+       [
+        "dark",
+        "M83 33A4 4 0 1 0 91 33A4 4 0 1 0 83 33Z"
+       ],
+       [
+        "fold",
+        "M80 8L72 70"
+       ],
+       [
+        "dark",
+        "M14 12A4 4 0 1 0 22 12A4 4 0 1 0 14 12Z"
+       ],
+       [
+        "cut",
+        "M18 16L18 72"
+       ],
+       [
+        "fold",
+        "M24 4L24 70"
+       ]
+      ],
+      "text": [
+       [
+        38,
+        24,
+        "one line"
+       ],
+       [
+        18,
+        79,
+        "Tadasana"
+       ],
+       [
+        56,
+        66,
+        "triangle"
+       ],
+       [
+        98,
+        12,
+        "arms: one line"
+       ],
+       [
+        60,
+        79,
+        "Trikonasana"
+       ]
+      ],
+      "caption": "Two stick figures. One stands straight in Tadasana, the mountain pose: head, hips and feet lie on one upright line, shown by a dashed line beside the body. The other is in Trikonasana, the triangle pose: the legs and the floor make a triangle, the body leans to the side, and the two arms make one straight line up and down."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The bottle-cap skeleton",
+     "need": "A helper, a clear floor (a bedsheet spread flat is ideal), about 12 bottle caps or coins, a ball of string or wool, a sheet of paper, and scissors that a grown-up says you may use.",
+     "steps": [
+      {
+       "t": "Make an angle finder. Take a sheet of paper with square corners. A corner is a right angle: 90 degrees. Fold the corner in half, edge to edge, and you have 45. Fold again for half of 45. Write the numbers on the folds."
+      },
+      {
+       "t": "Lie on your back on the sheet in a wide, comfortable star: legs apart, arms out. Your helper places a cap on the floor beside each joint: both ankles, both knees, the middle of the hips, both shoulders, both elbows, both wrists.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "cut",
+          "M60 22L60 46"
+         ],
+         [
+          "cut",
+          "M60 46L44 60L36 74"
+         ],
+         [
+          "cut",
+          "M60 46L76 60L84 74"
+         ],
+         [
+          "cut",
+          "M60 26L42 22L26 12"
+         ],
+         [
+          "cut",
+          "M60 26L78 22L94 12"
+         ],
+         [
+          "paper",
+          "M54 14A6 6 0 1 0 66 14A6 6 0 1 0 54 14Z"
+         ],
+         [
+          "red",
+          "M58.4 46A1.6 1.6 0 1 0 61.6 46A1.6 1.6 0 1 0 58.4 46Z"
+         ],
+         [
+          "red",
+          "M42.4 60A1.6 1.6 0 1 0 45.6 60A1.6 1.6 0 1 0 42.4 60Z"
+         ],
+         [
+          "red",
+          "M74.4 60A1.6 1.6 0 1 0 77.6 60A1.6 1.6 0 1 0 74.4 60Z"
+         ],
+         [
+          "red",
+          "M34.4 74A1.6 1.6 0 1 0 37.6 74A1.6 1.6 0 1 0 34.4 74Z"
+         ],
+         [
+          "red",
+          "M82.4 74A1.6 1.6 0 1 0 85.6 74A1.6 1.6 0 1 0 82.4 74Z"
+         ],
+         [
+          "red",
+          "M58.4 26A1.6 1.6 0 1 0 61.6 26A1.6 1.6 0 1 0 58.4 26Z"
+         ],
+         [
+          "red",
+          "M40.4 22A1.6 1.6 0 1 0 43.6 22A1.6 1.6 0 1 0 40.4 22Z"
+         ],
+         [
+          "red",
+          "M76.4 22A1.6 1.6 0 1 0 79.6 22A1.6 1.6 0 1 0 76.4 22Z"
+         ],
+         [
+          "red",
+          "M24.4 12A1.6 1.6 0 1 0 27.6 12A1.6 1.6 0 1 0 24.4 12Z"
+         ],
+         [
+          "red",
+          "M92.4 12A1.6 1.6 0 1 0 95.6 12A1.6 1.6 0 1 0 92.4 12Z"
+         ],
+         [
+          "fold",
+          "M60 2L60 78"
+         ]
+        ],
+        "text": [
+         [
+          98,
+          46,
+          "a cap at"
+         ],
+         [
+          98,
+          53,
+          "every joint"
+         ],
+         [
+          22,
+          46,
+          "mirror line"
+         ]
+        ],
+        "caption": "A person lying on the floor in a star shape, seen from above, with a red dot at each joint: ankles, knees, hip, shoulders, elbows and wrists. A dashed mirror line runs down the middle from head to feet."
+       }
+      },
+      {
+       "t": "Get up carefully. Lay string from cap to cap: ankle to knee to hip, wrist to elbow to shoulder. There is your skeleton in lines."
+      },
+      {
+       "t": "Hold your angle finder at the hips, where the two leg lines meet. Is the angle between your legs smaller than a right angle, about a right angle, or bigger? Estimate it in degrees."
+      },
+      {
+       "t": "Lie down again and make a new shape that you find comfortable: one knee bent, or one arm up. Caps, string, measure. Then let your helper have a turn while you place the caps."
+      },
+      {
+       "t": "The corner test. Cut any triangle from paper. Colour its three corners, tear them off, and put the three points together.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 70,
+        "items": [
+         [
+          "paper",
+          "M10 54L50 54L22 14Z"
+         ],
+         [
+          "fill",
+          "M10 54L18 54A8 8 0 0 0 13.3 46.8Z"
+         ],
+         [
+          "dark",
+          "M50 54L42 54A8 8 0 0 1 45.4 47.4Z"
+         ],
+         [
+          "soft",
+          "M22 14L19.7 21.6A8 8 0 0 0 26.6 20.6Z"
+         ],
+         [
+          "thin",
+          "M66 54H114"
+         ],
+         [
+          "fill",
+          "M90 54L98 54A8 8 0 0 0 93.3 46.8Z"
+         ],
+         [
+          "dark",
+          "M90 54L82 54A8 8 0 0 1 85.4 47.4Z"
+         ],
+         [
+          "soft",
+          "M90 54L93.3 46.8A8 8 0 0 0 85.4 47.4Z"
+         ]
+        ],
+        "text": [
+         [
+          30,
+          64,
+          "three corners"
+         ],
+         [
+          90,
+          64,
+          "one straight line"
+         ],
+         [
+          90,
+          38,
+          "180°"
+         ]
+        ],
+        "caption": "On the left, a triangle with its three corners shaded. On the right, the three corners torn off and placed point to point: together they make a straight line, half a full turn, 180 degrees."
+       }
+      }
+     ],
+     "record": [
+      {
+       "k": "angleLegs",
+       "label": "Angle between my legs in the star",
+       "unit": "°"
+      },
+      {
+       "k": "angleNew",
+       "label": "An angle in my own shape (say which joint)",
+       "unit": "°"
+      },
+      {
+       "k": "cornerLine",
+       "label": "Did the three torn corners make a straight line? (yes or no)",
+       "unit": ""
+      }
+     ],
+     "safety": "Every shape is made lying down and only as far as is comfortable. No one presses anyone's arm or leg into place. A grown-up decides about the scissors."
+    },
+    {
+     "type": "predict",
+     "q": "Stand with your feet apart: your two legs and the floor make a triangle. Now step your feet wider. What happens to the three angles of the triangle, added together?",
+     "options": [
+      "They add up to more",
+      "They add up to less",
+      "They add up to exactly the same"
+     ],
+     "answer": 2,
+     "why": "Exactly the same: 180 degrees, every time. As your feet go wider, the angle at the top, between your legs, opens up, and the two angles at your feet close by just as much. No triangle on a flat surface can break this rule. Your three torn corners showed it. If you guessed 'more', you were noticing that the triangle got bigger, which is true. Its size changed. The sum of its angles did not."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Angle at a joint",
+      "min": 0,
+      "max": 180,
+      "start": 90,
+      "unit": "°",
+      "show": [
+       {
+        "at": [
+         0,
+         10
+        ],
+        "say": "Folded shut. Your knee when you sit back on your heels, as in Balasana, the child's pose."
+       },
+       {
+        "at": [
+         11,
+         89
+        ],
+        "say": "An acute angle, sharper than the corner of a book. Your elbow when your hand touches your shoulder is about 30 or 40 degrees."
+       },
+       {
+        "at": [
+         90,
+         90
+        ],
+        "say": "A right angle, like the corner of a page. In Dandasana, the staff pose, the body and the legs make this L."
+       },
+       {
+        "at": [
+         91,
+         170
+        ],
+        "say": "An obtuse angle, wider than a book corner. The knees in a dancer's half-sitting, the hips in a gentle forward bend."
+       },
+       {
+        "at": [
+         171,
+         180
+        ],
+        "say": "A straight line, or very nearly. In Tadasana, the mountain pose, ankle, knee, hip and shoulder are in one line."
+       }
+      ]
+     },
+     "do": "Slide to an angle and make it with your own elbow, then with your knee. Find 90 exactly.",
+     "see": "Every joint position is an angle, and four words cover them all: acute, right, obtuse and straight. A teacher who says 'knee over the ankle' or 'arms in one line' is giving you geometry.",
+     "wish": "A stick figure whose elbow (or knee, chosen with a button) opens and closes as the slider moves, with the angle drawn as a coloured wedge and its size in degrees, and the wedge flashing when it reaches 45, 90 and 180."
+    },
+    {
+     "type": "know",
+     "title": "Poses and the beings they are named for",
+     "text": "Here are some pose names, in Sanskrit and English. They are for knowing, not for trying alone: a teacher shows how each is done.\n\nShapes and things: Tadasana (mountain), Trikonasana (triangle), Dandasana (staff), Dhanurasana (bow), Naukasana (boat), Halasana (plough).\n\nPlants: Vrikshasana (tree), Padmasana (lotus).\n\nAnimals: Bhujangasana (cobra), Marjaryasana (cat), Adho Mukha Shvanasana (dog facing down), Ushtrasana (camel), Simhasana (lion), Makarasana (crocodile), Mandukasana (frog), Kurmasana (tortoise), Shalabhasana (locust), Garudasana (eagle), Mayurasana (peacock), Matsyasana (fish), Gomukhasana (cow's face). Kalaripayattu has eight animal stances of its own, among them the elephant, the lion, the horse, the wild boar, the snake, the cat, the rooster and the fish.\n\nThe animals are someones, with reasons of their own. A cobra who rises up is lifting the front third of her body off the ground and spreading her hood, usually because she is alarmed and would like you to go away. A cat or a dog who stretches long after a sleep is doing what your body does when you yawn and stretch on waking. The deep bow a dog makes with front legs down and tail up is something else again: it is an invitation to play. A tree stands on one 'leg' all her life, held by roots that spread wider than her branches. The pose borrows a shape. It does not borrow the animal's or the tree's reason.",
+     "unit": "sci.patterns-symmetry.symmetry-in-nature"
+    },
+    {
+     "type": "math",
+     "title": "Angles you can work out without measuring",
+     "text": "A full turn is 360 degrees. Half a turn, a straight line, is 180. A quarter turn, a square corner, is 90. The three angles of any flat triangle add up to 180.",
+     "worked": [
+      {
+       "t": "Lalrinpuii stands with her feet apart. The angle at each foot, between leg and floor, is 70 degrees. What is the angle between her legs?",
+       "eq": "180 − 70 − 70 = 40°"
+      },
+      {
+       "t": "She steps wider until each foot angle is 60 degrees.",
+       "eq": "180 − 60 − 60 = 60°"
+      },
+      {
+       "t": "Now all three angles are 60. A triangle with three equal angles has three equal sides, so her feet are exactly one leg-length apart."
+      },
+      {
+       "t": "Mirror halves. In the star, her left arm makes 50 degrees with her body. If her shape is the same on both sides, her right arm makes:",
+       "eq": "50°"
+      },
+      {
+       "t": "A shape that one line cuts into two matching halves has mirror symmetry. Tadasana has it. Vrikshasana and Trikonasana do not, and so they are done once to each side."
+      }
+     ],
+     "ask": [
+      {
+       "q": "A triangle has angles of 90 and 45 degrees. What is the third?",
+       "a": "45 degrees: 180 − 90 − 45 = 45. Your folded paper corner is this triangle.",
+       "hint": "All three add to 180."
+      },
+      {
+       "q": "You measured {angleLegs} degrees between your legs in the star. If your two foot angles are equal, about how big is each?",
+       "a": "Take your angle from 180 and halve what is left. For 60 it would be (180 − 60) ÷ 2 = 60. For 40 it would be 70.",
+       "hint": "180 − your angle, then split in two."
+      },
+      {
+       "q": "Which of these have a mirror line down the middle: a star shape, standing on one leg, a kolam of four matching petals, the letter R?",
+       "a": "The star and the kolam. Standing on one leg and the letter R do not.",
+       "hint": "Could you fold it in half so the halves match?"
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Alexandra Horowitz and Marc Bekoff",
+     "when": "Bekoff's studies of play began in the 1970s; Horowitz published her study of dogs' attention in play in 2009",
+     "where": "New York and Colorado in the United States",
+     "text": "What does a dog mean by the bow that a yoga pose is named after? Marc Bekoff filmed dogs, wolves and coyotes playing and went through the films frame by frame. He found that the play bow comes most often just before or just after a move that could be mistaken for a real attack, such as a hard bite and shake. The bow says 'this is still play'. Alexandra Horowitz filmed dogs in a park and showed that a dog bows only to a playmate who is looking. If the friend is facing away, the dog first gets their attention with a nudge or a bark, and bows after that. So the bow is a message, sent on purpose, to someone the dog knows is watching.",
+     "credit": "For most of the 1900s, scientists were told not to write about what animals mean or want. Bekoff, and Jane Goodall before him, were criticised for it. Careful watching, of the kind anyone with patience can do in a street or a park, changed the science."
+    },
+    {
+     "type": "history",
+     "title": "Which pose names are old?",
+     "text": "The oldest yoga texts name only ways of sitting. Poses that are not seated appear in writing about a thousand years ago: the Vimanarcanakalpa, a text of roughly the 900s or 1000s, describes Mayurasana, the peacock, in which the body is balanced on the hands. The Hatha Yoga Pradipika of the 1400s describes fifteen poses, among them the rooster, the tortoise, the bow and the peacock. The Gheranda Samhita, perhaps of the 1600s or 1700s, describes thirty-two, many named for animals, and says there are as many poses as there are kinds of living beings. But the triangle, Trikonasana, has not been found in any of these old books. It appears in books from the 1930s. In the next session you will see why that matters, and why people argue about it.",
+     "when": "About 1000 CE to the 1930s"
+    },
+    {
+     "type": "open",
+     "q": "Did the people who named the poses learn them by watching animals?",
+     "views": [
+      {
+       "who": "The Hatha yoga texts themselves",
+       "view": "Shiva taught 84 lakh poses, one for every kind of living being, and a small number of these are the ones humans need. The poses belong to all life."
+      },
+      {
+       "who": "Historians of yoga such as James Mallinson",
+       "view": "The names enter the written record slowly, over centuries. Some poses may have been named for an animal after the shape was already in use, because the name made it easy to remember."
+      },
+      {
+       "who": "People who study animals",
+       "view": "Stretching after rest is shared by a great many animals with backbones. Humans did not need to copy it. But people who lived close to forests and herds watched other animals with great care, and it would be odd if nothing was learned from them. There is no way to be sure."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Page 8. Draw two of your bottle-cap skeletons as stick figures with a dot at each joint. Write the angles you measured beside the joints. Draw the mirror line on any figure that has one. Then go and watch a real animal stretch: a cat, a dog, a crow, a calf. Draw what the animal actually did.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "n": 9,
+   "title": "How old is yoga, really?",
+   "question": "People say yoga is five thousand years old. Is it? How would anyone know?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "You will often hear that yoga is five thousand years old, and that the poses done in a class today are the ones sages did in forests long ago. Parts of that are true, parts are not known, and parts are argued about by people who have spent their lives reading the old books. A history is put together from evidence: writings, carvings, paintings, and the memories of teachers and students. Today you sort the evidence yourself, into three piles: what is old, what is modern, and what is argued.",
+     "pic": {
+      "k": "draw",
+      "w": 140,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M8 40H132"
+       ],
+       [
+        "dark",
+        "M6.2 40A1.8 1.8 0 1 0 9.8 40A1.8 1.8 0 1 0 6.2 40Z"
+       ],
+       [
+        "dark",
+        "M62.5 40A1.8 1.8 0 1 0 66.1 40A1.8 1.8 0 1 0 62.5 40Z"
+       ],
+       [
+        "dark",
+        "M86.6 40A1.8 1.8 0 1 0 90.2 40A1.8 1.8 0 1 0 86.6 40Z"
+       ],
+       [
+        "dark",
+        "M114.8 40A1.8 1.8 0 1 0 118.4 40A1.8 1.8 0 1 0 114.8 40Z"
+       ],
+       [
+        "dark",
+        "M127.6 40A1.8 1.8 0 1 0 131.2 40A1.8 1.8 0 1 0 127.6 40Z"
+       ],
+       [
+        "thin",
+        "M77.7 37L77.7 43"
+       ]
+      ],
+      "text": [
+       [
+        18.0,
+        23,
+        "Indus seal"
+       ],
+       [
+        16.0,
+        30,
+        "(argued)"
+       ],
+       [
+        64.2905317769131,
+        54,
+        "Upanishads,"
+       ],
+       [
+        64.2905317769131,
+        61,
+        "Buddha, Mahavira"
+       ],
+       [
+        90.41504539559014,
+        28,
+        "Yoga Sutras"
+       ],
+       [
+        108.56031128404669,
+        54,
+        "Hatha texts"
+       ],
+       [
+        121.42671854734112,
+        28,
+        "Mysore"
+       ],
+       [
+        77.69303934284478,
+        72,
+        "year 1"
+       ]
+      ],
+      "caption": "A timeline about 4,600 years long. From left to right: an Indus valley seal of about 2600 to 1900 BCE whose meaning is argued about; the Upanishads, the Buddha and Mahavira around 500 BCE; the Yoga Sutras around 400 CE; the Hatha yoga texts around 1450; and the Mysore yoga school of the 1930s."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A timeline you can unroll",
+     "need": "Paper to make a strip about 50 cm long (two sheets taped end to end), a ruler, a pencil and two colours.",
+     "steps": [
+      {
+       "t": "Draw a line 46 cm long down the middle of the strip. Each centimetre stands for 100 years. Mark the right-hand end 'now'."
+      },
+      {
+       "t": "Measure back 20 cm from 'now' and mark 'year 1'. Everything to the left of this is BCE, before the Common Era."
+      },
+      {
+       "t": "Mark these, measuring back from 'now': the 1930s, Mysore yoga school (1 cm back); Hatha Yoga Pradipika (about 6 cm); Patanjali's Yoga Sutras (about 16 cm); the Buddha and Mahavira (about 25 cm); the Indus valley seal (about 45 cm)."
+      },
+      {
+       "t": "Colour the line from the seal to the Buddha in one colour, for 'no writing that we can read about yoga', and the rest in another."
+      },
+      {
+       "t": "Now measure how much of your strip holds the poses that have names in books: from the Hatha texts to now."
+      }
+     ],
+     "record": [
+      {
+       "k": "stripOld",
+       "label": "Centimetres from the Indus seal to the Yoga Sutras",
+       "unit": "cm"
+      },
+      {
+       "k": "stripPoses",
+       "label": "Centimetres from the Hatha Yoga Pradipika to now",
+       "unit": "cm"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Patanjali's Yoga Sutras are the most famous old book of yoga. Of its 195 short lines, about how many are about posture?",
+     "options": [
+      "About 3",
+      "About 50",
+      "Nearly all of them"
+     ],
+     "answer": 0,
+     "why": "Three. The best known says only that one's seat should be steady and comfortable: 'sthira sukham asanam'. The book names no poses at all. It is about the mind: how to still its restless turning. If you chose 'nearly all', you had good reason, since most people meet yoga today as poses. That is exactly the puzzle of this session."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Year (a minus sign means BCE)",
+      "min": -2600,
+      "max": 2026,
+      "start": -2600,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         -2600,
+         -1500
+        ],
+        "say": "The cities of the Indus valley. A small stone seal from Mohenjo-daro shows a figure seated with knees out and heels together. Is this yoga? Nobody can read the writing on the seal. It is argued."
+       },
+       {
+        "at": [
+         -1499,
+         -600
+        ],
+        "say": "The Vedas are composed and learned by heart. The word 'yoga' appears, meaning to yoke or join, as oxen are yoked to a cart."
+       },
+       {
+        "at": [
+         -599,
+         -1
+        ],
+        "say": "The Upanishads, the Buddha and Mahavira. Stilling the senses, watching the breath and sitting in meditation are described. The Katha Upanishad calls the firm holding of the senses 'yoga'."
+       },
+       {
+        "at": [
+         0,
+         600
+        ],
+        "say": "The Bhagavad Gita describes several kinds of yoga: of action, of devotion, of knowledge. Patanjali's Yoga Sutras set out eight limbs. Buddhist and Jain teachers write their own books of practice."
+       },
+       {
+        "at": [
+         601,
+         1300
+        ],
+        "say": "Tantric and early Hatha teachings, written by Buddhist and Hindu teachers. Breath practices grow in number. The first pose that is not a way of sitting is written down."
+       },
+       {
+        "at": [
+         1301,
+         1800
+        ],
+        "say": "The Hatha Yoga Pradipika and the Gheranda Samhita. Sufi teachers translate yoga teachings into Persian, and a book with paintings of poses is made for a Mughal prince in about 1600."
+       },
+       {
+        "at": [
+         1801,
+         1917
+        ],
+        "say": "Under British rule yogis are often mocked or feared. In 1893 Swami Vivekananda speaks in Chicago, and his book Raja Yoga of 1896 teaches the mind and the breath. He leaves the poses out."
+       },
+       {
+        "at": [
+         1918,
+         1946
+        ],
+        "say": "Yoga schools open at Mumbai, Lonavla and Mysore. Standing poses and flowing sequences are taught to groups of students. The Raja of Aundh spreads the Surya Namaskar as daily exercise."
+       },
+       {
+        "at": [
+         1947,
+         2026
+        ],
+        "say": "Yoga travels round the world. B. K. S. Iyengar's Light on Yoga appears in 1966. In 2014 the United Nations names 21 June the International Day of Yoga, and in 2016 UNESCO adds yoga to its list of humanity's living heritage."
+       }
+      ]
+     },
+     "do": "Slide from the far left to the far right, slowly. Stop wherever the words change.",
+     "see": "For most of this long line, yoga meant a discipline of the mind, with sitting and the breath as its tools. The many poses arrive late, and the class with rows of mats arrives in the last hundred years. Old and new are both there."
+    },
+    {
+     "type": "know",
+     "title": "What the old evidence says, and does not say",
+     "text": "The seal. In 1928 and 1929, diggers at Mohenjo-daro, on the Indus river, found a seal smaller than a matchbox. It shows a figure with a horned headdress seated on a low platform, with an elephant, a tiger, a rhinoceros and a buffalo around. John Marshall, who led the dig, wrote in 1931 that this was an early form of the god Shiva sitting in a yoga pose, and many books repeat it. The scholar Doris Srinivasan studied the seal closely and argued that the figure is not Shiva and may have a buffalo's face. Others, such as Geoffrey Samuel, say that a seated figure does not by itself show a practice, and the writing of the Indus cities has never been read. The honest answer is: nobody knows.\n\nThe words. The oldest texts that clearly teach stilling the mind and the senses are the Upanishads and the teachings of the Buddha and Mahavira, from roughly 2,500 years ago. The Buddha is said to have learned meditation from two teachers, Alara Kalama and Uddaka Ramaputta, so the practices were older than he was. Jain teaching put ahimsa, not harming any living being, at the centre.\n\nPatanjali. The Yoga Sutras were put together perhaps around 400 CE; scholars have suggested dates several centuries either side. The book describes eight limbs. The first two are about how to live: do no harm, speak the truth, do not steal, be content. Then come posture, the breath, drawing the senses inward, concentration, meditation, and complete absorption. Posture is one limb of eight, and ahimsa is the first step of the first limb.\n\nHatha yoga. About a thousand years ago new teachings appeared that worked through the body. People long believed they began with the Nath yogis, followers of Gorakhnath. From 2015 a group of scholars led by James Mallinson in London read manuscripts across India and Nepal that had sat unread for centuries. They found that one of the earliest Hatha texts, the Amritasiddhi of about the 1000s, was written by Buddhists. Another early text says that anyone who practises can succeed, whether Brahmin, ascetic, Buddhist, Jain or doubter, and that nobody succeeds only by wearing the clothes or talking about it. The best known Hatha book, the Hatha Yoga Pradipika, was written by Svatmarama in the 1400s. It describes fifteen poses, most of them seated, and breath practices.\n\nMany homes. Yoga never belonged to one community. In the 1500s the Sufi teacher Muhammad Ghawth of Gwalior put a yoga text into Persian as the Bahr al-hayat, the Ocean of Life. A copy painted in about 1600 for Prince Salim, who became the emperor Jahangir, holds the oldest known set of paintings of yoga poses. Women practised and taught as well: in the Yoga Yajnavalkya the sage teaches yoga to the philosopher Gargi, and in the 1300s the Kashmiri poet Lalleshwari, called Lal Ded, sang of her own practice in verses people in Kashmir still know by heart."
+    },
+    {
+     "type": "people",
+     "who": "Tirumalai Krishnamacharya and his students",
+     "when": "Krishnamacharya lived 1888 to 1989; he taught at the Mysore palace from 1933",
+     "where": "Mysuru in Karnataka; later Chennai",
+     "text": "Much of the yoga practised in the world today passes through one teacher. Krishnamacharya was a scholar of Sanskrit who, by his own account, spent years learning from a teacher near Mount Kailash. In 1933 the Maharaja of Mysore, Krishnaraja Wadiyar IV, gave him a hall in the Jaganmohan Palace to teach the boys of the royal family and the town. There he taught strong sequences in which one pose flows into the next with the breath, and gave public shows to win interest in yoga at a time when few cared for it. In later life in Chennai he taught slowly and gently, one student at a time, fitting the practice to each person. His students carried different parts of this outwards: K. Pattabhi Jois, who stayed in Mysore; B. K. S. Iyengar, born in Bellur in Karnataka, who taught in Pune, used blocks, belts and chairs so that any body could find a pose, and wrote Light on Yoga in 1966; Indra Devi; and his son T. K. V. Desikachar in Chennai.",
+     "credit": "Krishnamacharya wrote that his teaching came from an old text, the Yoga Korunta, which he said had been eaten by ants. No copy has been found. His own teachers, and the palace gymnasts and wrestlers who practised in the same building, are mostly unnamed."
+    },
+    {
+     "type": "people",
+     "who": "Indra Devi, Sita Devi Yogendra, Geeta Iyengar and V. Nanammal",
+     "when": "Indra Devi 1899 to 2002; Sita Devi Yogendra 1912 to 2008; Geeta Iyengar 1944 to 2018; Nanammal 1920 to 2019",
+     "where": "Riga, Mysuru, Shanghai, Hollywood and Buenos Aires; Mumbai; Pune; Coimbatore",
+     "text": "When Eugenie Peterson, born in Riga and living in India under the stage name Indra Devi, asked Krishnamacharya to teach her, he refused: she was a woman and a foreigner. The Maharaja asked him to think again. She became one of his most devoted students, opened a school in Shanghai in 1939 and one in Hollywood in the late 1940s, and taught into her nineties. In Mumbai, Sita Devi Yogendra taught women at The Yoga Institute and wrote a book of yoga for women in 1934, often said to be the first by a woman. Geeta Iyengar, B. K. S. Iyengar's eldest daughter, taught beside him for decades and wrote Yoga: A Gem for Women, working out how practice should change through a woman's life. Nanammal of Coimbatore learned from her father and grandfather in a farming family, practised every day for more than ninety years, and taught great numbers of students, many of whom became teachers. She received the Padma Shri in 2018.",
+     "credit": "Histories of modern yoga usually list the male teachers and their male students. Krishnamacharya taught his wife Namagiriamma and their daughters too; they are rarely mentioned. The women who filled the classes, ran the schools and wrote the books for half the world's bodies were long treated as a footnote."
+    },
+    {
+     "type": "history",
+     "title": "Old, modern, argued",
+     "text": "Old, and well supported by texts: yoga as a discipline of the mind; the eight limbs; ahimsa; sitting steadily; attention to the breath; and, for about a thousand years, a growing set of poses and breath practices.\n\nModern, and well supported: the group class; the long lists of standing poses; teaching by photographs and books; props; and yoga offered mainly for health. The Surya Namaskar as a daily exercise for everyone was spread in the 1920s and 1930s by Bhawanrao Pant Pratinidhi, the Raja of Aundh in Maharashtra, who said it was an old Marathi custom.\n\nArgued: how much of the posture practice of the 1930s was old. In 1996 Norman Sjoman showed that some of what was taught at Mysore matched the exercises of the palace gymnasts and wrestlers. In 2010 Mark Singleton argued that modern posture yoga was shaped by a worldwide physical-culture movement of that time, in which Indian teachers mixed yoga with Indian and European gymnastics as a way to build strong bodies for a country seeking freedom. Many teachers in the traditions answer that the roots are far older than any book, because the teaching passed by word of mouth. And since then Jason Birch and others have found manuscripts from the 1600s to the 1800s with far more poses, some of them moving ones, than anyone expected. The picture is still changing.",
+     "when": "From about 500 BCE to today"
+    },
+    {
+     "type": "open",
+     "q": "Is yoga a spiritual path, a form of exercise, or both?",
+     "views": [
+      {
+       "who": "Many Hindu teachers and families",
+       "view": "Yoga is a spiritual discipline that grew within the traditions now called Hindu. The poses are a small part of it. Taking the exercise and leaving out the rest loses the point, and the source should be named."
+      },
+      {
+       "who": "Buddhist and Jain teachers",
+       "view": "Meditation, breath awareness and non-harming are at the heart of our traditions as well, and have been for 2,500 years. These practices have more than one home."
+      },
+      {
+       "who": "Many people of other faiths, and of none",
+       "view": "Some Muslim, Christian and other families practise the movements and breathing gladly as exercise. Some prefer to leave out the chants and prayers. Some choose not to practise at all. Each of these is a considered choice."
+      },
+      {
+       "who": "Doctors and scientists who study it",
+       "view": "We can measure what the movements, the breathing and the quiet sitting do to bodies and attention. Whether there is something beyond that is not a question our tools can answer."
+      },
+      {
+       "who": "The teacher B. K. S. Iyengar",
+       "view": "He taught that the body is where the practice begins, and that careful work on a pose can itself become meditation. For him the two were not separate."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Page 9. Stick in your timeline strip, folded. Make three lists with at least two things in each: OLD, MODERN, ARGUED. Then ask two grown-ups you know what yoga means to them, and write down their answers exactly as they say them, without deciding who is right.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "arts",
+   "n": 10,
+   "title": "The fighting arts of India, and why they bow",
+   "question": "Where do Kalaripayattu, Silambam, Gatka and Thang-ta come from, and why does every fighting art begin by bowing?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Watch a Kalaripayattu student in Kerala, a Silambam player with a bamboo staff in Tamil Nadu, a Gatka player in Punjab, a Thang-ta player in Manipur, or a karate class in any town. Before anything else they bow: to the ground, to the teacher, to each other. Then look at how they stand. Hardly anyone stands tall with feet together. They sink low with feet wide, like an elephant or a horse braced on four legs. In session 1 you learned the rule of balance. Today you test why a low, wide stance is so hard to tip, and you meet the arts of your own country and the people who kept them alive.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M6 70H114"
+       ],
+       [
+        "dark",
+        "M25.5 12A4.5 4.5 0 1 0 34.5 12A4.5 4.5 0 1 0 25.5 12Z"
+       ],
+       [
+        "cut",
+        "M30 17L30 44"
+       ],
+       [
+        "cut",
+        "M30 44L28 70"
+       ],
+       [
+        "cut",
+        "M30 44L32 70"
+       ],
+       [
+        "cut",
+        "M22 36L30 24L38 36"
+       ],
+       [
+        "red",
+        "M26 74L34 74"
+       ],
+       [
+        "fill",
+        "M28.2 38A1.8 1.8 0 1 0 31.8 38A1.8 1.8 0 1 0 28.2 38Z"
+       ],
+       [
+        "dark",
+        "M79.5 26A4.5 4.5 0 1 0 88.5 26A4.5 4.5 0 1 0 79.5 26Z"
+       ],
+       [
+        "cut",
+        "M84 31L84 52"
+       ],
+       [
+        "cut",
+        "M84 52L70 56L64 70"
+       ],
+       [
+        "cut",
+        "M84 52L98 56L104 70"
+       ],
+       [
+        "cut",
+        "M72 44L84 36L96 44"
+       ],
+       [
+        "red",
+        "M62 74L106 74"
+       ],
+       [
+        "fill",
+        "M82.2 48A1.8 1.8 0 1 0 85.8 48A1.8 1.8 0 1 0 82.2 48Z"
+       ]
+      ],
+      "text": [
+       [
+        30,
+        79,
+        "narrow base"
+       ],
+       [
+        84,
+        79,
+        "wide base"
+       ],
+       [
+        50,
+        30,
+        "centre"
+       ],
+       [
+        50,
+        36,
+        "high"
+       ],
+       [
+        108,
+        38,
+        "centre"
+       ],
+       [
+        108,
+        44,
+        "low"
+       ]
+      ],
+      "caption": "Two people seen from the front. One stands tall with feet together: the centre of gravity is high and the base is narrow. The other stands with feet wide apart and knees bent: the centre of gravity is low and the base is wide."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The bottle that will not fall, and your own stance",
+     "need": "A clear plastic bottle with straight sides and a lid (about 1 litre), water, a ruler, a table, and a helper.",
+     "steps": [
+      {
+       "t": "Empty bottle, lid on. Stand it on the table. With one finger at the top, tilt it slowly to the side. Find the point where it stops rocking back and falls over. Your helper holds the ruler level and measures how far the top has moved sideways at that point. Try three times and take the middle number."
+      },
+      {
+       "t": "Fill the bottle one third with water and close the lid. Tilt it in the same way, find the falling point, and measure.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "thin",
+          "M6 70H114"
+         ],
+         [
+          "paper",
+          "M22 70V30L27 22V14H33V22L38 30V70Z"
+         ],
+         [
+          "fill",
+          "M22 54H38V70H22Z"
+         ],
+         [
+          "red",
+          "M28.4 58A1.6 1.6 0 1 0 31.6 58A1.6 1.6 0 1 0 28.4 58Z"
+         ],
+         [
+          "paper",
+          "M83.2 64L98 70L113 32.9L111.3 23.6L114.3 16.2L108.8 14L105.8 21.4L98.1 26.9Z"
+         ],
+         [
+          "red",
+          "M93.5 55.9A1.6 1.6 0 1 0 96.7 55.9A1.6 1.6 0 1 0 93.5 55.9Z"
+         ],
+         [
+          "fold",
+          "M95.1 55.9L95.1 70"
+         ],
+         [
+          "cut",
+          "M46 24L62 24M59.4 25.4L62 24L59.4 22.6"
+         ]
+        ],
+        "text": [
+         [
+          30,
+          8,
+          "a third full"
+         ],
+         [
+          54,
+          18,
+          "tilt"
+         ],
+         [
+          58,
+          44,
+          "centre still"
+         ],
+         [
+          58,
+          50,
+          "inside"
+         ]
+        ],
+        "caption": "A bottle one third full of water standing upright, and the same bottle tilted onto one edge of its base. A dot marks the centre of gravity, low down in the water. In the tilted bottle a dashed line dropped from the dot still lands on the bottle's own side of that edge, so the bottle will rock back."
+       }
+      },
+      {
+       "t": "Fill it right to the top and close the lid. Before you tilt it, guess: will it lean further than the others, or less far? Measure."
+      },
+      {
+       "t": "Now you. Stand with your feet together, a helper close by. Keeping your body straight like a plank, lean slowly sideways from the ankles until you have to step. Notice how far you got."
+      },
+      {
+       "t": "Stand with your feet wide apart and your knees softly bent. Lean sideways again. Then, in the same wide stance, lean forwards. Which way are you steady, and which way are you not?"
+      }
+     ],
+     "record": [
+      {
+       "k": "tiltEmpty",
+       "label": "Empty bottle: how far the top moved before it fell",
+       "unit": "cm"
+      },
+      {
+       "k": "tiltThird",
+       "label": "A third full",
+       "unit": "cm"
+      },
+      {
+       "k": "tiltFull",
+       "label": "Full to the top",
+       "unit": "cm"
+      },
+      {
+       "k": "stanceWeak",
+       "label": "In the wide stance, the direction I tipped easily",
+       "unit": ""
+      }
+     ],
+     "safety": "Do the leaning on a clear floor with a helper beside you, and step out as soon as you need to. Nobody pushes anybody."
+    },
+    {
+     "type": "predict",
+     "q": "Which bottle can lean furthest before it falls?",
+     "options": [
+      "The empty one, because it is light",
+      "The one a third full",
+      "The full one, because it is heaviest"
+     ],
+     "answer": 1,
+     "why": "The one a third full. The water sits at the bottom, so the bottle's centre of gravity is very low, and it has to lean a long way before the centre passes over the edge of the base. The full bottle is the heaviest, but its weight is spread all the way up, so its centre is in the middle, just where the empty bottle's is. Those two fall at nearly the same lean. If you chose the heavy one, you were partly right in another way: a heavy bottle takes a harder push to move at all. How far it can lean depends only on where the centre is."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Distance between your feet",
+      "min": 0,
+      "max": 100,
+      "start": 20,
+      "unit": "cm",
+      "show": [
+       {
+        "at": [
+         0,
+         10
+        ],
+        "say": "Feet together. The base is as wide as your two feet. A small lean to the side puts your centre outside it."
+       },
+       {
+        "at": [
+         11,
+         40
+        ],
+        "say": "Everyday standing, about the width of your hips. Good enough for waiting in a queue."
+       },
+       {
+        "at": [
+         41,
+         75
+        ],
+        "say": "A wide stance with bent knees. Your centre is lower and the base is wide from side to side. It is very hard to tip you sideways, but from front to back the base is still only one foot long."
+       },
+       {
+        "at": [
+         76,
+         100
+        ],
+        "say": "Very wide and very low. Steadiest of all from side to side, but your legs tire quickly and you cannot step away fast. You have traded quickness for steadiness."
+       }
+      ]
+     },
+     "do": "Slide, and stand that way yourself at each stop. Try leaning sideways, then forwards.",
+     "see": "A stance is strong along the line of the feet and weak across it. That is why every art teaches several stances and keeps changing between them, and why a cat about to spring does not stand like an elephant. Steadiness and quickness pull in opposite directions, and each art finds its own balance between them."
+    },
+    {
+     "type": "know",
+     "title": "Low and wide",
+     "text": "There are two ways to make something hard to tip. Lower its centre of gravity, or widen its base. Your bottle showed the first. Your wide stance showed both at once.\n\nFour-legged animals have this built in: an elephant, a horse or a wild boar has a base as long and wide as the whole body. A human on two feet has a small base and a centre high above it, and must learn steadiness. Many of the low stances of Kalaripayattu carry the names of those animals. Students say that they are learning from the elephant and the boar.\n\nA wrestler in a mud pit, a kabaddi raider and a goalkeeper all crouch for the same reason. But nobody can stay in the steadiest stance for long, and nobody in it can move fast. So the real skill is in the changing: sinking low when a force arrives, rising and stepping when it is time to move. In the next session you will see what a force does to a body, and why falling is something that must be learned.",
+     "unit": "sci.motion.physics-of-sport"
+    },
+    {
+     "type": "people",
+     "who": "Meenakshi Amma, known as Meenakshi Gurukkal",
+     "when": "Born about 1941; awarded the Padma Shri in 2017",
+     "where": "Vadakara in Kozhikode district, Kerala",
+     "text": "Meenakshi Amma began learning Kalaripayattu when she was about seven years old, in Vadakara in northern Kerala. Girls of her time were usually made to stop when they reached their teens. She did not stop. She married her teacher, Raghavan Master, and taught beside him at their school, the Kadathanadan Kalari Sangham. After he died she led the school herself. In her seventies and eighties she was still on the kalari floor in the early mornings, with sword and shield and long staff, teaching both girls and boys. In 2017 she received the Padma Shri, one of India's national honours.",
+     "credit": "Kerala's old ballads, the Vadakkan Pattukal, sing of women who were masters of the kalari, such as Unniyarcha, and women trained in many kalaris for centuries. Later lists of masters are almost all men. Meenakshi Amma tells visitors that girls should learn the art, and learn it early."
+    },
+    {
+     "type": "history",
+     "title": "Four arts of India",
+     "text": "Kalaripayattu, Kerala. A kalari is the training ground, often a pit dug into the earth with a floor of beaten clay. Training goes in stages: first the body alone, with stances, leaps and kicks; then wooden staffs; then metal weapons; and last, empty hands. The art has its own system of oil massage and healing. It is often called one of the oldest fighting arts still practised. How old is argued. Tamil poems of about two thousand years ago describe warriors of the far south training with spear, sword and shield. The scholar Phillip Zarrilli, who trained in Kerala for many years, found firm evidence for the art from about the 1100s. A Portuguese visitor, Duarte Barbosa, described boys in Kerala beginning their training at the age of seven, in the early 1500s. After uprisings in Malabar in the early 1800s the British rulers forbade people to carry arms, and the kalaris dwindled. In the 1920s teachers in Thalassery, among them Kottakkal Kanaran Gurukkal and his student C. V. Narayanan Nair, brought the art back into public view.\n\nSilambam, Tamil Nadu. The art of the long bamboo staff, spun and struck with very fast footwork. Tamil tradition holds that it is about two thousand years old. Tamil workers carried it across the sea to Malaysia and other countries, where it is still practised.\n\nGatka, Punjab. A Sikh art practised with wooden sticks and small round shields. The sixth Guru, Hargobind, who lived from 1595 to 1644, wore two swords, one for the duties of the spirit and one for the duties of the world, and had his followers train in arms to defend the weak. In 1705 Mai Bhago led forty men who had deserted back into battle at Muktsar. Gatka is shown each spring at the Hola Mohalla festival in Anandpur Sahib.\n\nThang-ta, Manipur. Thang is the sword and ta is the spear. It is one half of the Manipuri art called Huyen Langlon. After the war of 1891 the British banned it, and families passed it on quietly until it could be practised openly again.\n\nThere are many more, among them Mallakhamb and Mardani Khel in Maharashtra, Paika Akhada in Odisha, and Kushti, the wrestling of the mud akharas. In 2021 Kalaripayattu, Gatka, Thang-ta and Mallakhamb were added to the Khelo India Youth Games.",
+     "when": "About 2,000 years ago to today"
+    },
+    {
+     "type": "history",
+     "title": "Arts that travelled, and the rule that came with them",
+     "text": "Judo was made in Tokyo in 1882 by Kano Jigoro, a schoolteacher. He took the older Japanese art of jujutsu and removed what could injure a partner, so that students could practise with full effort and get up unhurt. He gave it two rules: use your strength in the best way, and act for the good of yourself and your partner together. In 1905 Rabindranath Tagore invited a Japanese teacher, Sano Jinnosuke, to teach jujutsu at his school at Santiniketan in Bengal, and around 1929 the judo teacher Takagaki Shinzo came too. Karate grew on the islands of Okinawa from local and Chinese fighting arts; Funakoshi Gichin showed it in Tokyo in 1922. One of his sayings is that in karate there is no first attack. Taekwondo was named in Korea in 1955. Kung fu is a loose name for the hundreds of Chinese arts, also called wushu. From the 1960s and 1970s all of these spread through Indian towns, helped along by films.\n\nYou may hear that an Indian monk, Bodhidharma, carried the fighting arts from South India to the Shaolin monastery in China. Bodhidharma is honoured as a founder of Zen Buddhism. But the historian Meir Shahar found that the story tying him to Shaolin fighting first appears in a Chinese book of the 1600s, more than a thousand years after his time. It is a much-loved legend, and it has not been shown to be history.\n\nEvery one of these arts begins with a bow. In a kalari the student touches the floor and salutes a stepped altar in the corner and then the teacher. The bow says: I will use what I learn here with care. The Yoga Sutras put ahimsa, not harming, first of all. The fighting arts, at their best, teach the same thing from the other side: a person who knows what a blow can do, and who has practised staying calm, has less need to strike.",
+     "when": "1882 to today"
+    },
+    {
+     "type": "open",
+     "q": "Does learning a fighting art make children more peaceful or more ready to fight?",
+     "views": [
+      {
+       "who": "Anna Harwood, Michal Lavidor and Yuri Rassovsky in Israel (2017)",
+       "view": "We pooled twelve studies of children and teenagers. On average, those who trained in a martial art became less aggressive. But the studies were small and not all were well designed."
+      },
+      {
+       "who": "Inger Endresen and Dan Olweus in Norway (2005)",
+       "view": "We followed several hundred boys for two years. Those who took up 'power sports' such as boxing, wrestling, weightlifting and martial arts became more likely, not less, to be violent outside the sport."
+      },
+      {
+       "who": "Many teachers of the traditional arts",
+       "view": "It depends on what is taught beside the technique. A school with bowing, patience, a code and a teacher who lives by it is a different thing from a gym that teaches only winning."
+      },
+      {
+       "who": "Reviewers who count only the strictest kind of trial",
+       "view": "When only trials that shared children out between groups by chance are counted, there are very few of them, and no clear effect shows either way. The question is open."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Page 10. Draw your three bottles with a dot for each centre of gravity and write how far each leaned. Make a table of the four Indian arts: name, state, and what is held in the hands. Then choose one person from today, perhaps Meenakshi Amma or Mai Bhago, and write three sentences about her. If there is a class for any of these arts near you, ask whether you may watch one.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "throw",
+   "n": 11,
+   "title": "Pushes, landings and the science of a throw",
+   "question": "Why does landing on a mat hurt less than landing on the floor, and how can a small person throw a big one?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "In a judo hall, the first thing a new student learns is not how to throw. For weeks they learn how to fall: rolling, slapping the mat, keeping the chin tucked in. In a kalari, a karate hall or a wrestling pit, nobody tests a punch on a person. They use pads and bags and the air. This is not softness. It is physics. Today you find out, with a ball of dough and a rolling bottle, what a moving body carries with it and what happens when it has to stop. Everything today is done with things, never with people.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M6 66H54"
+       ],
+       [
+        "dark",
+        "M6 66H54V70H6Z"
+       ],
+       [
+        "fill",
+        "M18 66A12 5 0 0 1 42 66Z"
+       ],
+       [
+        "cut",
+        "M30 16L30 50M28.6 47.4L30 50L31.4 47.4"
+       ],
+       [
+        "red",
+        "M42 62L42 36M43.9 39.5L42 36L40.1 39.5"
+       ],
+       [
+        "soft",
+        "M66 58Q90 48 114 58V70H66Z"
+       ],
+       [
+        "fill",
+        "M83 54A7 7 0 1 0 97 54A7 7 0 1 0 83 54Z"
+       ],
+       [
+        "cut",
+        "M90 16L90 40M88.6 37.4L90 40L91.4 37.4"
+       ],
+       [
+        "red",
+        "M100 56L100 46M101.4 48.6L100 46L98.6 48.6"
+       ]
+      ],
+      "text": [
+       [
+        30,
+        8,
+        "hard floor"
+       ],
+       [
+        90,
+        8,
+        "pillow"
+       ],
+       [
+        30,
+        78,
+        "short stop, big push"
+       ],
+       [
+        90,
+        78,
+        "long stop, small push"
+       ]
+      ],
+      "caption": "Two balls of dough dropped from the same height. One has hit a hard floor, stopped at once and been squashed flat: a long arrow shows a big push from the floor. The other has landed on a pillow, sunk in and kept its shape: a short arrow shows a small push."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The dough drop, the rolling bottle and the quiet landing",
+     "need": "A ball of chapati dough or clay the size of a lemon, a ruler, a plate, a folded towel or a pillow, a thick book, two plastic bottles of the same size with lids (one empty, one full of water), and a small empty box such as a matchbox or a tea carton.",
+     "steps": [
+      {
+       "t": "Roll the dough into a smooth ball. Drop it from the height of your knee onto the plate on the floor. Pick it up and measure across the flat spot. Roll it smooth again."
+      },
+      {
+       "t": "Drop it from the height of your shoulder onto the plate. Measure the flat spot. Roll it smooth again."
+      },
+      {
+       "t": "Drop it from your shoulder onto the folded towel or pillow. Measure the flat spot."
+      },
+      {
+       "t": "Prop one edge of the book on a second book to make a ramp. Put the small box on the floor a hand's width from the bottom. Lay the empty bottle on its side at the top and let go. Measure how far the box was pushed. Put the box back, and do the same with the full bottle.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 70,
+        "items": [
+         [
+          "thin",
+          "M6 60H114"
+         ],
+         [
+          "paper",
+          "M10 60L54 60L10 34Z"
+         ],
+         [
+          "fill",
+          "M13 31A7 7 0 1 0 27 31A7 7 0 1 0 13 31Z"
+         ],
+         [
+          "cut",
+          "M30 34L46 44M43 43.8L46 44L44.5 41.4"
+         ],
+         [
+          "paper",
+          "M62 50H74V60H62Z"
+         ],
+         [
+          "fold",
+          "M92 50H104V60H92Z"
+         ],
+         [
+          "cut",
+          "M76 55L90 55M87.4 56.4L90 55L87.4 53.6"
+         ]
+        ],
+        "text": [
+         [
+          20,
+          18,
+          "bottle"
+         ],
+         [
+          34,
+          67,
+          "book ramp"
+         ],
+         [
+          68,
+          44,
+          "box"
+         ],
+         [
+          98,
+          44,
+          "pushed to here"
+         ]
+        ],
+        "caption": "A bottle on its side at the top of a ramp made from a propped-up book. At the bottom is a small box, and a dashed outline shows where the rolling bottle pushes the box to."
+       }
+      },
+      {
+       "t": "Last, you. Jump on the spot and land as quietly as you can. Do it three times. What did your ankles, knees and hips do to make the landing quiet?"
+      }
+     ],
+     "record": [
+      {
+       "k": "flatKnee",
+       "label": "Flat spot, dropped from the knee onto the plate",
+       "unit": "cm"
+      },
+      {
+       "k": "flatShoulder",
+       "label": "Flat spot, dropped from the shoulder onto the plate",
+       "unit": "cm"
+      },
+      {
+       "k": "flatPillow",
+       "label": "Flat spot, dropped from the shoulder onto the pillow",
+       "unit": "cm"
+      },
+      {
+       "k": "pushEmpty",
+       "label": "How far the empty bottle pushed the box",
+       "unit": "cm"
+      },
+      {
+       "k": "pushFull",
+       "label": "How far the full bottle pushed the box",
+       "unit": "cm"
+      }
+     ],
+     "safety": "Things only. Nobody throws, trips, pushes or strikes a person, and nobody practises falling at home: falls and throws are learned on mats from a teacher. Jump on a clear floor in bare feet or shoes, not socks."
+    },
+    {
+     "type": "predict",
+     "q": "The dough fell just as fast onto the pillow as onto the plate. Why was the flat spot smaller?",
+     "options": [
+      "The pillow made the dough lighter",
+      "The pillow took longer to stop the dough, so the push on it was smaller",
+      "Soft things do not push back at all"
+     ],
+     "answer": 1,
+     "why": "The pillow took longer. The dough arrived with the same speed both times, and both times it ended up still. The plate stopped it in a tiny fraction of a second, which takes a very large push. The pillow gave way and stopped it over a much longer time, with a much smaller push. Soft things do push back: the pillow held the dough up in the end. If you chose that answer, you were noticing that the push felt gentle, and it was."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "throw",
+      "angle": [
+       10,
+       80,
+       45
+      ],
+      "speed": [
+       2,
+       12,
+       5
+      ]
+     },
+     "do": "This could be a ball, a long jumper or a leaping Kalaripayattu student. Set the speed to 8 and try angles of 20, 45 and 70. Keep the trails. Then keep the angle and change only the speed.",
+     "see": "Once a body has left the ground, its centre of gravity follows one smooth arch, and nothing the jumper does in the air can change that arch. Arms and legs can turn the body around its centre, and that is all. The whole flight was decided at take-off, by the speed and the angle. A higher arch also means a faster arrival at the ground, and more to be stopped on landing."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "lever",
+      "load": [
+       1,
+       10,
+       6
+      ],
+      "pivot": [
+       0.1,
+       0.9,
+       0.5
+      ]
+     },
+     "do": "Set the weight to 6 and the turning point to the middle, and read the push. Now slide the turning point close to the weight, to 0.2, and read it again.",
+     "see": "With the turning point close under the weight, a small push tips a large load. This is the idea inside a judo hip throw: the thrower's hip becomes the turning point, placed low and close under the partner's centre of gravity, after the partner has first been drawn off balance, with their centre outside their base as in session 1. Leverage and timing do the work, and that is how a small person can throw a large one. It takes a teacher, a mat and a partner who has learned to fall."
+    },
+    {
+     "type": "know",
+     "title": "What a moving body carries, and how to stop it gently",
+     "text": "A moving thing has something a still thing does not. Scientists call it momentum, and it is worked out by multiplying how heavy the thing is by how fast it is going. Your full bottle and your empty bottle reached the bottom of the ramp at much the same speed, but the full one had far more momentum, and the box showed it.\n\nTo stop a moving thing, its momentum must be taken away, and only a push can do that. Here is the heart of it: a small push for a long time takes away as much momentum as a large push for a short time. The dough on the plate got the large, short push and was squashed. The dough on the pillow got the small, long one.\n\nYou used this without knowing it when you landed quietly. You touched down on the front of your feet and let your ankles, knees and hips fold, so that stopping took perhaps ten times as long. A cat dropping from a wall does the same with all four legs. A judo roll, a thick mat, a cricket fielder drawing the hands back with the ball, and the sand in a long-jump pit are all ways of stretching out the time.\n\nNow the other way round. A fist or a foot stopped dead by something hard gets a very large push in a very short time, and the hard thing pushes back on the hand just as strongly. In 1979 the physicists Michael Feld and Ronald McNair, who was a karate black belt and later an astronaut, and a student, Stephen Wilk, filmed karate strikes with fast cameras to measure this. It is why trained people use pads, and why a blow to the head is the most dangerous thing in any sport. The brain is soft and floats inside a hard skull, and when the head is stopped or spun suddenly, the brain is not.",
+     "unit": "sci.motion.momentum"
+    },
+    {
+     "type": "math",
+     "title": "Momentum, and stretching the stop",
+     "text": "Momentum = how heavy × how fast. Weigh in kilograms and measure speed in metres each second.",
+     "worked": [
+      {
+       "t": "A 2 kg bag sliding at 3 metres a second:",
+       "eq": "2 × 3 = 6"
+      },
+      {
+       "t": "A 1 kg bag sliding at 6 metres a second:",
+       "eq": "1 × 6 = 6"
+      },
+      {
+       "t": "The two have the same momentum. They are equally hard to stop."
+      },
+      {
+       "t": "To take away 6 of momentum in one tenth of a second takes a push of 60 newtons. (One newton is about the weight of a small apple in your hand.)",
+       "eq": "60 × 0.1 = 6"
+      },
+      {
+       "t": "To take it away in one hundredth of a second takes:",
+       "eq": "600 × 0.01 = 6"
+      },
+      {
+       "t": "Ten times less time, ten times more push. That is the difference between the pillow and the plate."
+      },
+      {
+       "t": "In 1722 Willem 's Gravesande in Holland dropped brass balls into soft clay, much as you dropped dough. A ball that hit twice as fast sank four times as deep, not twice. Émilie du Châtelet, a French mathematician, repeated the tests, explained them, and wrote in 1740 that a moving body also carries something that grows with the speed multiplied by itself. Today it is called energy of motion. A body has both momentum and energy, and each tells a different part of the story."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Which has more momentum: a 3 kg bag at 2 metres a second, or a 1 kg ball at 5 metres a second?",
+       "a": "The bag: 3 × 2 = 6, and the ball has 1 × 5 = 5.",
+       "hint": "Multiply heavy × fast for each."
+      },
+      {
+       "q": "Your flat spots were {flatKnee} cm from the knee and {flatShoulder} cm from the shoulder. Which was bigger, and by how much?",
+       "a": "Take the smaller from the bigger. From higher up the dough arrives faster, so the spot should be bigger.",
+       "hint": "Bigger − smaller."
+      },
+      {
+       "q": "The empty bottle pushed the box {pushEmpty} cm and the full bottle {pushFull} cm. About how many times as far did the full one push?",
+       "a": "Divide the bigger by the smaller. Say 'about 3 times' or 'more than 5 times'.",
+       "hint": "Bigger ÷ smaller."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Keiko Fukuda and Rena Kanokogi",
+     "when": "Fukuda lived 1913 to 2013; Kanokogi 1935 to 2009",
+     "where": "Tokyo and San Francisco; New York",
+     "text": "Keiko Fukuda was the granddaughter of the man who had taught jujutsu to Kano Jigoro, the founder of judo, and Kano himself invited her to train. She was under five feet tall. She gave up marriage, which would have ended her training in those days, and taught judo for more than seventy years, in Tokyo and later in San Francisco. Rena Kanokogi of New York entered a men's judo tournament in 1959 with her hair cut short, because there were no contests for women. She won her match and her team won. When the organisers found out she was a woman they took her medal away. She spent the next thirty years getting women's judo into the Olympic Games, and paid for the first women's world championship in 1980 by borrowing against her own house. Women's judo became a full Olympic sport in 1992.",
+     "credit": "The judo headquarters in Tokyo held every woman at the fifth rank, however good she was; Fukuda stayed there for about twenty years, until 1972, while men she had taught passed her. She was given the ninth rank in 2006, and the tenth and highest by the American judo body in 2011, when she was 98. Kanokogi was given a medal to replace the one taken from her in 2009, fifty years late."
+    },
+    {
+     "type": "open",
+     "q": "Does padding the head make boxing safe?",
+     "views": [
+      {
+       "who": "The world body for amateur boxing (in 2013)",
+       "view": "We are removing head guards for adult men. Our doctors' figures show that referees stopped fewer bouts for head blows without head guards. A guard makes the head a bigger target and may make boxers careless."
+      },
+      {
+       "who": "Many doctors who study brain injury",
+       "view": "Those figures are thin. Padding protects the skin and the skull. It does little to stop the brain moving inside the skull, which is what does the lasting harm. With or without a guard, repeated blows to the head injure brains."
+      },
+      {
+       "who": "The children's doctors of the United States and Canada (a joint statement, 2011)",
+       "view": "No child or teenager should box at all, because the aim of the sport is to strike the head. We recommend sports and arts that do not."
+      },
+      {
+       "who": "Teachers of yoga, judo, Kalaripayattu and many other arts",
+       "view": "Strength, courage and discipline can all be trained without anyone being struck on the head. That is the path this journey follows."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Page 11. Draw your three dough balls with their flat spots and write the measurements. Draw the ramp and write how far each bottle pushed the box. Then draw yourself landing from a jump and label everything that bent. Finish the sentence: 'To stop gently you need…'",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "routine",
+   "n": 12,
+   "title": "Ten minutes for my family",
+   "question": "Can I build a morning routine that my whole family will really do, and test it honestly?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "You now know things about your own body that most grown-ups have never measured: how long you can balance and why, how far you reach cold and warm, how fast you breathe and how fast your heart beats, what slow breathing did for you on one day, how long you sleep, where your levers are, what angles you make, and how to land. You also know where these arts came from, and what is still argued. Today you put it all to use. You will design ten minutes of movement and breath for your family, test it for a week, and report what happened, as honestly as a scientist.",
+     "pic": {
+      "k": "draw",
+      "w": 140,
+      "h": 70,
+      "items": [
+       [
+        "soft",
+        "M10 24H22V40H10Z"
+       ],
+       [
+        "fill",
+        "M22 24H46V40H22Z"
+       ],
+       [
+        "paper",
+        "M46 24H70V40H46Z"
+       ],
+       [
+        "dark",
+        "M70 24H94V40H70Z"
+       ],
+       [
+        "fill",
+        "M94 24H118V40H94Z"
+       ],
+       [
+        "soft",
+        "M118 24H130V40H118Z"
+       ],
+       [
+        "thin",
+        "M34 24V40M58 24V40M82 24V40M106 24V40"
+       ]
+      ],
+      "text": [
+       [
+        14,
+        12,
+        "wake"
+       ],
+       [
+        34,
+        18,
+        "balance"
+       ],
+       [
+        58,
+        18,
+        "shapes"
+       ],
+       [
+        82,
+        18,
+        "strong"
+       ],
+       [
+        106,
+        18,
+        "breath"
+       ],
+       [
+        126,
+        12,
+        "still"
+       ],
+       [
+        16,
+        50,
+        "1"
+       ],
+       [
+        34,
+        50,
+        "2"
+       ],
+       [
+        58,
+        50,
+        "2"
+       ],
+       [
+        82,
+        50,
+        "2"
+       ],
+       [
+        106,
+        50,
+        "2"
+       ],
+       [
+        124,
+        50,
+        "1"
+       ],
+       [
+        70,
+        62,
+        "minutes: 10 in all"
+       ]
+      ],
+      "caption": "A bar of ten one-minute boxes. One minute to wake up, two for balance, two for shapes, two for strength, two for breath and one minute of lying still."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Design it, try it, change it",
+     "need": "Six slips of paper or cards, a pencil, a clock, a clear bit of floor, a chair for anyone who wants one, and your family.",
+     "steps": [
+      {
+       "t": "Write one heading on each card, with its minutes: WAKE UP (1), BALANCE (2), SHAPES (2), STRONG (2), BREATH (2), STILL (1)."
+      },
+      {
+       "t": "Fill in each card with one or two things everyone at home can do. Ideas. Wake up: slow circles of the wrists, ankles and shoulders, then marching on the spot. Balance: one leg and then the other, next to a wall (session 1). Shapes: reach up tall, lean a little to each side, and arch and round the back slowly on hands and knees like a cat (sessions 2 and 8). Strong: walk across the room like a bear, a frog or a crab, or push away from a wall with your hands (session 7). Breath: easy breathing, in for a count of 3 and out for a count of 5, or just watching the breath (sessions 3 and 5). Still: lie flat (session 6)."
+      },
+      {
+       "t": "Ask each person what they can and cannot do, and write a second way on the card where it is needed. A grandmother may do every part sitting on a chair. A baby may crawl through it. Everyone does their own size of each movement."
+      },
+      {
+       "t": "Run it once with the clock, reading the cards aloud. Time the whole thing."
+      },
+      {
+       "t": "Ask everyone: which part was too long, which was too hard, which did you like? Change the cards. Then agree a time of day and try it for seven days."
+      }
+     ],
+     "record": [
+      {
+       "k": "routineTime",
+       "label": "How long the first run really took",
+       "unit": "min"
+      },
+      {
+       "k": "routineLiked",
+       "label": "The part my family liked most",
+       "unit": ""
+      },
+      {
+       "k": "routineChanged",
+       "label": "One thing I changed after the first run",
+       "unit": ""
+      }
+     ],
+     "safety": "Nothing is forced. No headstands, handstands or bending the neck back. No holding the breath. Anyone may skip any part. Someone with pain, an injury or an illness follows their own doctor's advice."
+    },
+    {
+     "type": "predict",
+     "q": "After a week, everyone at home says, 'We feel better in the mornings.' Does that prove the routine did it?",
+     "options": [
+      "Yes: we did the routine, and then we felt better",
+      "No. Other things could be the cause, but it is a good reason to keep going and keep testing",
+      "No, so the diary was a waste of time"
+     ],
+     "answer": 1,
+     "why": "Not proof, and not a waste. Perhaps the weather cooled, or school holidays began, or everyone slept more. Perhaps you felt better because you expected to, or simply because the family did something together. A fair scientist says: 'In our family, for one week, mornings felt better. Here is what else changed. Here is what I would test next.' That is an honest and useful finding. If you chose yes, you are in a great deal of company: it is the most common mistake in all of health science."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "count",
+      "items": "☀️",
+      "total": 7,
+      "pick": "Come back after your week. Tap one sun for every morning your family did the routine."
+     },
+     "do": "Tap a sun for each morning you did it. Count the mornings you missed too.",
+     "see": "Seven out of seven is rare, and it is not the aim. Four or five means the routine fits into your family's real life. Two or fewer tells you something useful as well: it may be too long, or at the wrong time of day. A routine that is done is better than a perfect one that is not."
+    },
+    {
+     "type": "know",
+     "title": "How to keep an honest diary",
+     "text": "Write at the same times each day. Before the routine, each person points to a face from 1 to 5, as you did in session 5. Straight afterwards, they point again. Write the numbers down at once, not from memory in the evening.\n\nWrite on the days you miss, too. A diary that records only the good days will always say that the routine works.\n\nWrite down what else happened: a late night, a festival, a cold, a quarrel, rain. Add each person's sleep hours from your sleep diary.\n\nChange one thing at a time. If you move the routine to the evening and add music in the same week, you will not know which one made the difference.\n\nAt the end, sort what you can say from what you cannot. You can say what your family did and how each person said they felt. You cannot say that the routine cures or prevents anything, or that it would do the same for another family. Seven days and one household make a beginning, not a proof.\n\nOne more fact to keep it in proportion. In 2020 the World Health Organization, after reviewing the research, advised that children and teenagers move actively for an average of at least 60 minutes a day. Your ten minutes is a good start to a morning. It does not replace running about.",
+     "unit": "sci.how-we-know.fair-tests"
+    },
+    {
+     "type": "math",
+     "title": "The time budget and the week's numbers",
+     "text": "First the minutes must add up. Then, at the end of the week, a list of feelings has to be turned into something you can compare.",
+     "worked": [
+      {
+       "t": "The six cards:",
+       "eq": "1 + 2 + 2 + 2 + 2 + 1 = 10 minutes"
+      },
+      {
+       "t": "Fathima's first run took 14 minutes. She is over by:",
+       "eq": "14 − 10 = 4 minutes"
+      },
+      {
+       "t": "She can cut one two-minute card and trim two others by a minute each, or she can agree with her family that 14 minutes is fine. It is her routine."
+      },
+      {
+       "t": "Her 'before' numbers for seven days: 2, 3, 3, 2, 4, 3, 4. Added up:",
+       "eq": "2 + 3 + 3 + 2 + 4 + 3 + 4 = 21"
+      },
+      {
+       "t": "Shared out evenly over 7 days:",
+       "eq": "21 ÷ 7 = 3"
+      },
+      {
+       "t": "Her 'after' numbers: 4, 4, 3, 4, 4, 5, 4. Added up and shared out:",
+       "eq": "28 ÷ 7 = 4"
+      },
+      {
+       "t": "On average she moved up one face. On one day, the third, there was no change at all. Both of these are part of the result."
+      }
+     ],
+     "pic": {
+      "k": "draw",
+      "w": 140,
+      "h": 70,
+      "items": [
+       [
+        "paper",
+        "M8 8H132V62H8Z"
+       ],
+       [
+        "thin",
+        "M8 20H132M8 34H132M8 48H132"
+       ],
+       [
+        "thin",
+        "M38 8V62M51.4 8V62M64.8 8V62M78.2 8V62M91.6 8V62M105 8V62M118.4 8V62"
+       ]
+      ],
+      "text": [
+       [
+        23,
+        16,
+        "day"
+       ],
+       [
+        45,
+        16,
+        "M"
+       ],
+       [
+        58,
+        16,
+        "T"
+       ],
+       [
+        71.5,
+        16,
+        "W"
+       ],
+       [
+        85,
+        16,
+        "T"
+       ],
+       [
+        98,
+        16,
+        "F"
+       ],
+       [
+        112,
+        16,
+        "S"
+       ],
+       [
+        125,
+        16,
+        "S"
+       ],
+       [
+        23,
+        29,
+        "before"
+       ],
+       [
+        23,
+        43,
+        "after"
+       ],
+       [
+        23,
+        57,
+        "sleep h"
+       ]
+      ],
+      "caption": "An empty diary table with a column for each day of the week and three rows: how I felt before the routine, how I felt after, and hours of sleep the night before."
+     },
+     "ask": [
+      {
+       "q": "Your first run took {routineTime} minutes. How many minutes over or under 10 was it?",
+       "a": "Take the smaller number from the bigger. Decide with your family whether to trim it or keep it.",
+       "hint": "Compare with 10."
+      },
+      {
+       "q": "A family does the routine on 5 mornings out of 7. On how many mornings did they miss it? What fraction of the week did they do it?",
+       "a": "They missed 2 mornings. They did it on 5 out of 7, which is written 5/7.",
+       "hint": "7 − 5."
+      },
+      {
+       "q": "Before: 3, 2, 3, 4, 3. After: 4, 3, 3, 5, 5. What is the average before and after?",
+       "a": "Before: 15 ÷ 5 = 3. After: 20 ÷ 5 = 4.",
+       "hint": "Add them up, then divide by how many there are."
+      }
+     ]
+    },
+    {
+     "type": "open",
+     "q": "Is yoga better for children than other kinds of movement?",
+     "views": [
+      {
+       "who": "Gurjeet Birdee and colleagues at Harvard, who reviewed the studies of yoga for children (2009)",
+       "view": "Most studies reported some benefit, but nearly all were small and many were not well designed. More and better trials are needed before strong claims are made."
+      },
+      {
+       "who": "The World Health Organization (2020)",
+       "view": "Our advice does not single out one kind of movement. What matters most is that children move a lot, in many ways, on most days, and that some of it makes them out of breath."
+      },
+      {
+       "who": "Many teachers of yoga and the martial arts",
+       "view": "These arts train attention, breath, patience and respect together with the body. A run round the park does not do that. But these are hard things to measure, and we should not claim more than has been shown."
+      },
+      {
+       "who": "You",
+       "view": "You have a week of your own family's numbers. What do they suggest, and what would you test next?"
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Page 12. Make a routine card your family can keep on the wall: six boxes, each with a small drawing, the minutes, and the second way of doing it for anyone who needs one. Sign it with your name and the date.",
+     "kind": "draw"
+    },
+    {
+     "type": "notebook",
+     "prompt": "The last pages, after seven days. Copy in your diary table. Draw a bar graph with two bars for each day: before and after. Then write your report under four headings: What we did. What we found. What else might explain it. What I would test next. Finish your book with a list of the questions from this journey that nobody has answered yet, and add one of your own.",
+     "kind": "write"
+    }
+   ]
+  }
+ ],
+ "book": {
+  "title": "My Yoga and Martial Arts Book",
+  "closing": "By the end your child has a book of about twenty-five pages in their own hand: one-leg balance times with a drawing of their centre of gravity, a labelled spine and an honest reach test, breath counts worked up to a whole day, a pulse graph, a fair test of slow breathing with its doubts written down, a family sleep line and a week's sleep diary, a ruler lever and the lever in their own arm, stick figures with measured angles and mirror lines, a timeline of yoga sorted into old, modern and argued, a page on the fighting arts of India and a woman who kept one alive, dough-drop and rolling-bottle results, and one real thing made at the end: a ten-minute morning routine designed for their own family, tested for seven days and reported honestly, with no claims beyond what the diary shows. They also have a list of questions that nobody has answered yet."
+ }
+}

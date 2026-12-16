@@ -1,0 +1,3342 @@
+{
+ "id": "swimming",
+ "name": "Swimming",
+ "for": [
+  "Sports & Movement"
+ ],
+ "match": [
+  "swimming",
+  "swim",
+  "pool",
+  "dive",
+  "water"
+ ],
+ "about": "Twelve sittings that take a child who loves swimming through everything inside it: why bodies float, how water pushes up and pushes back, how a stroke works, breath and heart and warmth, light and sound under water, the maths of speed, lengths and averages, the science of staying safe, and the history and people of swimming in India and beyond. Every test is done at a bowl, a bucket or a tub with a grown-up present; learning to swim itself happens in a pool with a trained teacher, and this journey says so throughout.",
+ "sessions": [
+  {
+   "id": "float",
+   "n": 1,
+   "title": "Float or sink?",
+   "question": "Why do some things float on water and others go straight to the bottom?",
+   "minutes": 25,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Fill a bowl with water and look at what happens to things in it. A big wooden spoon floats. A tiny steel pin sinks. So it cannot be only about being big or small, or heavy or light. A swimmer has to float before she can swim, so this is where the whole journey starts. Today you find the real rule.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "soft",
+        "M16 34H104V68H16Z"
+       ],
+       [
+        "cut",
+        "M16 24V68H104V24"
+       ],
+       [
+        "paper",
+        "M28 30H58V37H28Z"
+       ],
+       [
+        "dark",
+        "M76 63A4 4 0 1 0 84 63A4 4 0 1 0 76 63Z"
+       ],
+       [
+        "thin",
+        "M10 68H110"
+       ]
+      ],
+      "text": [
+       [
+        43,
+        24,
+        "wood floats"
+       ],
+       [
+        80,
+        52,
+        "a stone sinks"
+       ],
+       [
+        60,
+        76,
+        "a bowl of water"
+       ]
+      ],
+      "caption": "A bowl of water. A flat piece of wood floats at the top. A small stone lies on the bottom."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The sorting bowl, and the egg that rises",
+     "need": "A big bowl or a bucket of water, a clear glass, a spoon, salt (about 6 spoons), one raw egg, and six small things that can get wet: a steel spoon, a coin, a lemon, a bottle cap, a pencil, a small stone. If your family does not use eggs, a thumb-sized piece of raw potato does the same job.",
+     "steps": [
+      {
+       "t": "Before anything gets wet, guess. Put the six things into two heaps: 'will float' and 'will sink'."
+      },
+      {
+       "t": "Lower them into the bowl one at a time. Count how many guesses were right. Did any surprise you?"
+      },
+      {
+       "t": "Fill the glass three-quarters full of tap water. Lower the egg in gently with the spoon. A fresh egg sinks. (If yours floats in plain water, the egg is old: the pocket of air inside has grown. Use the potato instead.)"
+      },
+      {
+       "t": "Lift the egg out. Stir in one spoon of salt until you cannot see the grains. Put the egg back. Still on the bottom? Lift it out and add another spoon. Keep going, counting the spoons, until the egg rises and floats.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "soft",
+          "M14 30H50V68H14Z"
+         ],
+         [
+          "cut",
+          "M14 22V68H50V22"
+         ],
+         [
+          "paper",
+          "M25 62A7 5 0 1 0 39 62A7 5 0 1 0 25 62Z"
+         ],
+         [
+          "soft",
+          "M70 30H106V68H70Z"
+         ],
+         [
+          "cut",
+          "M70 22V68H106V22"
+         ],
+         [
+          "paper",
+          "M81 36A7 5 0 1 0 95 36A7 5 0 1 0 81 36Z"
+         ],
+         [
+          "cut",
+          "M56 45L66 45M63.4 43.6L66 45L63.4 46.4"
+         ]
+        ],
+        "text": [
+         [
+          32,
+          16,
+          "plain water"
+         ],
+         [
+          88,
+          16,
+          "salt water"
+         ],
+         [
+          32,
+          76,
+          "egg sinks"
+         ],
+         [
+          88,
+          76,
+          "egg floats"
+         ]
+        ],
+        "caption": "Two glasses. In plain water the egg lies on the bottom. In salty water the same egg floats near the top."
+       }
+      },
+      {
+       "t": "Now pour in plain water slowly, a little at a time. Can you make the egg hang in the middle, neither floating nor sinking?"
+      }
+     ],
+     "record": [
+      {
+       "k": "floatRight",
+       "label": "How many of my six guesses were right",
+       "unit": ""
+      },
+      {
+       "k": "saltSpoons",
+       "label": "Spoons of salt before the egg floated",
+       "unit": "spoons"
+      }
+     ],
+     "safety": "A grown-up stays with you at the bowl or bucket and empties it afterwards. Wash your hands after touching a raw egg. Do not drink the salt water."
+    },
+    {
+     "type": "predict",
+     "q": "The egg did not change at all. So why did the egg float the second time?",
+     "options": [
+      "The salt pushed the egg up from below",
+      "The water became heavier for its size, heavier than the egg",
+      "The egg soaked up salt and became lighter"
+     ],
+     "answer": 1,
+     "why": "The salt went into the water, not into the egg. Now a glass of that water weighs more than a glass of plain water, although it takes up the same space. The egg is heavier than plain water of the same size, and so sinks in it, but lighter than salty water of the same size, and so floats in it. If you chose the first answer, you were close: the water does push up. It pushes up harder when it is heavier."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Spoons of salt stirred into one glass of water",
+      "min": 0,
+      "max": 8,
+      "start": 0,
+      "unit": "spoons",
+      "show": [
+       {
+        "at": [
+         0,
+         1
+        ],
+        "say": "Almost plain water. The egg weighs more than the same amount of space filled with this water, so the egg lies on the bottom."
+       },
+       {
+        "at": [
+         2,
+         3
+        ],
+        "say": "The water is getting heavier for its size. The egg may stand up on one end, or bounce gently when you tap the glass."
+       },
+       {
+        "at": [
+         4,
+         5
+        ],
+        "say": "Somewhere about here, in most kitchens, the water becomes heavier, size for size, than the egg. The egg lifts off the bottom."
+       },
+       {
+        "at": [
+         6,
+         8
+        ],
+        "say": "Very salty water, saltier than the sea. The egg floats high, with a patch of shell in the air. People float like this in the Dead Sea, a lake between Jordan, Israel and Palestine that is far saltier than any ocean."
+       }
+      ]
+     },
+     "do": "Slide the salt up one spoon at a time. Stop at the number where your own egg floated.",
+     "see": "There is no magic moment for 'salt'. There is one exact point where the water and the egg weigh the same for their size. Below that point the egg sinks, and above that point the egg floats. Your number may be different from the one here, because spoons, glasses and eggs differ.",
+     "wish": "A glass the child can drop things into (egg, lemon, coin, wood, ice) with a salt slider. Each thing settles at its own height, and a small scale beside the glass compares 'this much water' with 'this much egg'."
+    },
+    {
+     "type": "know",
+     "title": "The rule is weight for size",
+     "text": "Take two boxes of the same size. Fill one with cotton and one with sand. The sand box is heavier because more stuff is packed into the same space. Scientists call this density: how much a thing weighs for its size.\n\nThe rule for floating is this. If a thing weighs less than the same amount of space filled with water, it floats. If it weighs more, it sinks. A wooden spoon is big but light for its size. A pin is small but heavy for its size.\n\nSalt water is denser than fresh water, so more things float in it, and they float higher. That is why floating feels easier in the sea than in a river or a pool.\n\nHere is what we know so far, said honestly: 'weight for size' explains nearly all floating. It does not explain a pin or an insect resting on top of still water. That is done by the stretchy skin of the water surface, called surface tension, and it is a different story.",
+     "unit": "sci.states.floating-and-sinking"
+    },
+    {
+     "type": "know",
+     "title": "Why every body floats in its own way",
+     "text": "A human body is a mix. Bone and muscle are a little denser than water. Fat is a little less dense than water. The lungs are two soft bags that hold air, and air weighs almost nothing for its size.\n\nSo with a big breath held in, most people float, low in the water, with only the face or the top of the head in the air. After breathing all the way out, many people slowly sink. Your own floating changes with every breath.\n\nEvery person is a different mix of bone, muscle, fat and lung, so every person floats differently. Some people lie flat on the water like a leaf. Some people's legs go down, because the air is up in the chest and the legs are mostly bone and muscle. Neither is better. There is no right body for floating and no wrong one. Champions have come in both kinds. People whose legs sink learn to kick a little and to press the chest down; people who float high learn other things.\n\nFishes solved this long before us. Most bony fishes carry a small bag of gas inside, called a swim bladder. By adding or taking away a little gas, a fish can hang in the water at any depth without swimming at all. Sharks have no swim bladder. A shark has a large, oily liver instead, because oil is lighter than water, and many sharks sink slowly if they stop swimming.",
+     "unit": "sci.states.floating-and-sinking"
+    },
+    {
+     "type": "math",
+     "title": "Comparing weight for size",
+     "text": "Water gives us an easy measure. One litre of fresh water weighs 1 kilogram, which is 1000 grams. So 100 millilitres of water weighs 100 grams. To know whether something floats, compare its weight with the weight of the same space full of water.",
+     "worked": [
+      {
+       "t": "A lump takes up the space of 100 ml of water and weighs 90 g. Water of that size weighs 100 g.",
+       "eq": "90 < 100, so it floats"
+      },
+      {
+       "t": "Another lump is the same size and weighs 120 g.",
+       "eq": "120 > 100, so it sinks"
+      },
+      {
+       "t": "One litre of sea water weighs about 1025 g. One litre of fresh water weighs 1000 g. How much heavier is the sea water?",
+       "eq": "1025 − 1000 = 25 g"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A mango takes up the space of 300 ml of water and weighs 320 g. Float or sink in fresh water?",
+       "a": "Sink. Water of that size weighs 300 g, and 320 is more than 300.",
+       "hint": "How much does 300 ml of water weigh?"
+      },
+      {
+       "q": "You used {saltSpoons} spoons of salt. If you made two glasses of the same salty water, how many spoons would you need?",
+       "a": "Twice your number. Double the water needs double the salt to be just as salty.",
+       "hint": "Two glasses is 2 times one glass."
+      },
+      {
+       "q": "A swimmer floats with her face out in a river. Will she float higher or lower in the sea?",
+       "a": "Higher. Sea water is heavier for its size, so it holds her up more.",
+       "hint": "Think of your egg."
+      }
+     ]
+    },
+    {
+     "type": "open",
+     "q": "Which came first in the story of life: lungs or the fish's swim bladder?",
+     "views": [
+      {
+       "who": "Charles Darwin, in 1859",
+       "view": "He thought the swim bladder came first, and that lungs were swim bladders that changed, over a very long time, in the animals who moved on to land."
+      },
+      {
+       "who": "Most biologists who study fishes today",
+       "view": "It was probably the other way round. Very early bony fishes seem to have had simple lungs for gulping air. In most of their descendants the lungs slowly became swim bladders. Lungfishes and bichirs, who still breathe air with lungs, are part of the evidence."
+      },
+      {
+       "who": "What nobody knows yet",
+       "view": "Exactly how the change happened, step by step, and how many separate times. Soft bags of gas almost never turn into fossils, so the evidence comes from living fishes and from their genes."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Page 1 of your swimming book. Draw your bowl with the six things where they ended up. Write how many spoons of salt your egg needed. Then finish this sentence in your own words: 'A thing floats when…'",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "buoyancy",
+   "n": 2,
+   "title": "The water that moves aside",
+   "question": "When I get into a full bucket bath or a tub, where does the water go, and why do I feel lighter?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Remember your egg in session 1? When you lowered the egg in, did you see the water creep up the glass? Anything that goes into water has to push some water out of its way. The water cannot vanish, so it rises. In a tub filled to the brim, it spills. Today you measure that moved water, and you find out what the water does in return.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "soft",
+        "M18 40H48V70H18Z"
+       ],
+       [
+        "cut",
+        "M18 14V70H48V14"
+       ],
+       [
+        "soft",
+        "M72 30H102V70H72Z"
+       ],
+       [
+        "cut",
+        "M72 14V70H102V14"
+       ],
+       [
+        "dark",
+        "M82 64A5 5 0 1 0 92 64A5 5 0 1 0 82 64Z"
+       ],
+       [
+        "thin",
+        "M14 40H18M68 40H72M68 30H72"
+       ],
+       [
+        "cut",
+        "M54 42L66 42M63.4 40.6L66 42L63.4 43.4"
+       ],
+       [
+        "fold",
+        "M48 40H72"
+       ]
+      ],
+      "text": [
+       [
+        33,
+        9,
+        "before"
+       ],
+       [
+        87,
+        9,
+        "after"
+       ],
+       [
+        60,
+        54,
+        "rises"
+       ],
+       [
+        87,
+        77,
+        "stone in"
+       ]
+      ],
+      "caption": "Two jugs of water. In the second a stone has been lowered in, and the water level stands higher than before."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Measure a stone with water, then sink a floating bowl",
+     "need": "A measuring jug with millilitre marks (or a clear bottle and a marker pen), water, a small stone, a potato, a small steel bowl (katori) or steel tumbler, and a bucket or large basin half full of water.",
+     "steps": [
+      {
+       "t": "Pour water into the jug up to a clear mark, such as 500 ml. Bend down so your eye is level with the water, and read the number. Write it down."
+      },
+      {
+       "t": "Lower the stone in gently so nothing splashes out. Read the new level. Write it down. The difference between the two numbers is exactly how much space the stone takes up."
+      },
+      {
+       "t": "Take the stone out and check the water is back at the first mark (top it up if a little came out with the stone). Now do the same with the potato."
+      },
+      {
+       "t": "Now the bucket. Float the empty steel bowl on the water. Push the bowl down gently with one finger, without letting water in. Feel the water push back up against your finger.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "soft",
+          "M14 36H106V70H14Z"
+         ],
+         [
+          "cut",
+          "M14 26V70H106V26"
+         ],
+         [
+          "paper",
+          "M44 32Q60 54 76 32Z"
+         ],
+         [
+          "cut",
+          "M44 32Q60 54 76 32"
+         ],
+         [
+          "red",
+          "M60 14L60 30M61.4 27.4L60 30L58.6 27.4"
+         ],
+         [
+          "cut",
+          "M60 66L60 50M58.6 52.6L60 50L61.4 52.6"
+         ]
+        ],
+        "text": [
+         [
+          84,
+          20,
+          "your finger"
+         ],
+         [
+          88,
+          58,
+          "water pushes up"
+         ],
+         [
+          60,
+          77,
+          "steel bowl, floating"
+         ]
+        ],
+        "caption": "A steel bowl floating in a bucket. A finger pushes the bowl down from above and an arrow shows the water pushing up from below."
+       }
+      },
+      {
+       "t": "Tip the bowl so that it fills with water. Watch what happens. It is the same steel as before."
+      }
+     ],
+     "record": [
+      {
+       "k": "jugBefore",
+       "label": "Water level before the stone",
+       "unit": "ml"
+      },
+      {
+       "k": "jugAfter",
+       "label": "Water level with the stone in",
+       "unit": "ml"
+      },
+      {
+       "k": "jugPotato",
+       "label": "Water level with the potato in",
+       "unit": "ml"
+      }
+     ],
+     "safety": "A grown-up stays beside you whenever there is water in a bucket, tub or bath, and empties it when you finish."
+    },
+    {
+     "type": "predict",
+     "q": "You have a ball of stone and a ball of dough of exactly the same size. Both sink. Which one makes the water rise more?",
+     "options": [
+      "The stone, because it is heavier",
+      "The dough, because it is softer",
+      "Both the same"
+     ],
+     "answer": 2,
+     "why": "Both the same. When a thing is fully under water, the water it moves aside depends only on its size, not on its weight. That is what makes this such a good way to measure the size of lumpy things. If you chose the stone, you were thinking of weight, and weight does matter for something else: whether the thing floats. You will see that next."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "soft",
+        "M40 40H80V70H40Z"
+       ],
+       [
+        "cut",
+        "M40 14V70H80V14"
+       ],
+       [
+        "thin",
+        "M36 40H40M36 30H40M36 20H40M36 50H40M36 60H40"
+       ],
+       [
+        "dark",
+        "M54 8A6 6 0 1 0 66 8A6 6 0 1 0 54 8Z"
+       ],
+       [
+        "soft",
+        "M40 34H80V40H40Z"
+       ]
+      ],
+      "moves": [
+       {
+        "item": 3,
+        "path": "M60 8L60 62",
+        "dur": 4,
+        "loop": true
+       }
+      ],
+      "pulses": [
+       {
+        "item": 4,
+        "dur": 4
+       }
+      ],
+      "caption": "A stone is lowered into a jug of water. As the stone goes under, the water level rises by the stone's own size."
+     },
+     "do": "Watch the stone go down and the level go up. Say 'now' at the moment the stone is completely under.",
+     "see": "The level rises only while the stone is going under. Once the whole stone is below the surface, lowering the stone further changes nothing. A thing can only push aside as much water as its own size.",
+     "wish": "A jug with millilitre marks. The child drags a stone, a potato, a toy boat or a steel bowl into it. The water level rises smoothly as each goes under and a readout shows the millilitres moved aside. The boat and the bowl float, and show how much water a floating thing moves aside."
+    },
+    {
+     "type": "know",
+     "title": "The upward push",
+     "text": "Water pushes on everything in it, from every side. It pushes harder the deeper you go, so the push on the bottom of a thing is stronger than the push on its top. The result is an upward push. It is called buoyancy, and you felt it on your finger.\n\nThe size of that upward push is known exactly: it equals the weight of the water that the thing has moved aside. This is called Archimedes' principle. Move aside one litre of water and the water pushes you up with the weight of one litre, which is 1 kilogram.\n\nThis explains your steel bowl. Steel is about eight times as dense as water, and a solid lump of steel sinks. But a bowl is steel wrapped around a space of air. Sitting in the water, it moves aside far more water than the steel alone would, and that water weighs as much as the bowl. So it floats. Let water in, the air space is lost, and down it goes. Great ships are steel bowls.\n\nIt explains you too. In water you move aside nearly your own weight of water, so the water carries almost all of you. That is why you feel so light in a pool, and why people with sore joints often exercise in water.",
+     "unit": "sci.states.floating-and-sinking"
+    },
+    {
+     "type": "math",
+     "title": "Millilitres, litres and a whole pool",
+     "text": "The space a thing takes up is called its volume. One millilitre is the same as one cubic centimetre: a cube 1 cm long, 1 cm wide and 1 cm high. A thousand millilitres make 1 litre. A thousand litres make 1 cubic metre, a cube of water 1 metre each way, which weighs 1000 kilograms: about as much as a small car.",
+     "worked": [
+      {
+       "t": "The jug read 500 ml. With a stone in, it read 560 ml. The stone's volume:",
+       "eq": "560 − 500 = 60 ml"
+      },
+      {
+       "t": "A box-shaped pool: multiply length, width and depth. A learners' pool is 25 m long, 10 m wide and 1 m deep.",
+       "eq": "25 × 10 × 1 = 250 cubic metres"
+      },
+      {
+       "t": "Each cubic metre is 1000 litres.",
+       "eq": "250 × 1000 = 2,50,000 litres (two and a half lakh)"
+      },
+      {
+       "t": "A racing pool of the Olympic size is 50 m long and 25 m wide. If it is 2 m deep all over:",
+       "eq": "50 × 25 × 2 = 2500 cubic metres = 25,00,000 litres (25 lakh)"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your jug went from {jugBefore} ml to {jugAfter} ml. What is the volume of your stone?",
+       "a": "Take the first number away from the second. The answer is in millilitres, and it is also the number of cubic centimetres.",
+       "hint": "After minus before."
+      },
+      {
+       "q": "A bucket holds 20 litres. How many buckets would fill the 2,50,000-litre learners' pool?",
+       "a": "2,50,000 ÷ 20 = 12,500 buckets.",
+       "hint": "Try 25 ÷ 2 first, then put the zeros back."
+      },
+      {
+       "q": "You weigh 25 kg and float with a big breath. About how many litres of water are you moving aside?",
+       "a": "About 25 litres. A floating thing moves aside its own weight of water, and each litre weighs 1 kg.",
+       "hint": "1 litre of water weighs 1 kg."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Archimedes; and the child Cao Chong",
+     "when": "Archimedes lived about 287 to 212 BCE. Cao Chong lived 196 to 208 CE.",
+     "where": "Syracuse, a Greek city on the island of Sicily; and northern China",
+     "text": "Archimedes worked out the law of the upward push and proved it with geometry in a book called On Floating Bodies. That book has survived, and it is the real reason his name is on the principle.\n\nThe famous story is different. King Hiero of Syracuse is said to have suspected that a goldsmith had mixed cheaper silver into a golden wreath. Archimedes, the story goes, stepped into a full bath, saw the water spill, understood that he could measure the wreath's volume with water, and ran home shouting 'Eureka', which means 'I have found it'.\n\nIn China there is a story of a child. Cao Chong, perhaps five or six years old, was asked how to weigh an elephant when no scale was big enough. He said: lead the elephant on to a boat and mark how deep the boat sits. Lead the elephant off, load stones until the boat sits at the same mark, then weigh the stones a few at a time.",
+     "credit": "The bath story does not appear in anything Archimedes wrote. It comes from the Roman builder Vitruvius, writing about two hundred years after Archimedes died. Cao Chong's story comes from a Chinese history written in the 200s CE. Both may have grown in the telling. The people who filled baths, made the wreath and handled the elephant are not named in either."
+    },
+    {
+     "type": "open",
+     "q": "Did the bath story really happen?",
+     "views": [
+      {
+       "who": "Vitruvius, Roman writer, about two hundred years after Archimedes",
+       "view": "Yes. He tells it as a true event, with the overflowing bath and the shout."
+      },
+      {
+       "who": "Galileo Galilei, in a short work called The Little Balance, written in 1586 when he was 22",
+       "view": "He doubted the method. Measuring overflow is rough, and the difference between a pure gold wreath and a mixed one would be a very small amount of water. He thought Archimedes would have used something finer: weighing the wreath under water on a balance, using the very law of the upward push."
+      },
+      {
+       "who": "Many historians of science today",
+       "view": "The story cannot be checked either way. Nothing written in Archimedes' own lifetime mentions it. What is certain is the mathematics in On Floating Bodies."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Page 2. Draw your jug before and after, with the two numbers, and write the volume of your stone and your potato. Then draw the steel bowl floating and the steel bowl sunk, and write one sentence that explains the difference.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "drag",
+   "n": 3,
+   "title": "Water pushes back",
+   "question": "Why is it so hard to move fast through water, and how do swimmers slip through?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Wave your hand through the air as fast as you can. Easy. Now think of walking through water up to your waist: every step is slow and heavy. Water is made of the same kind of tiny molecules as air is, but in water they are packed far closer. A swimmer must shove them aside all the time. Look at the two shapes in the picture and decide which one you would rather be.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "soft",
+        "M6 10H114V70H6Z"
+       ],
+       [
+        "paper",
+        "M24 18H32V40H24Z"
+       ],
+       [
+        "paper",
+        "M22 56Q40 48 62 56Q40 64 22 56Z"
+       ],
+       [
+        "red",
+        "M58 22L38 22M40.6 23.4L38 22L40.6 20.6"
+       ],
+       [
+        "red",
+        "M58 29L38 29M40.6 30.4L38 29L40.6 27.6"
+       ],
+       [
+        "red",
+        "M58 36L38 36M40.6 37.4L38 36L40.6 34.6"
+       ],
+       [
+        "red",
+        "M82 56L68 56M70.6 57.4L68 56L70.6 54.6"
+       ],
+       [
+        "cut",
+        "M92 12L110 12M107.4 10.6L110 12L107.4 13.4"
+       ]
+      ],
+      "text": [
+       [
+        88,
+        28,
+        "big push back"
+       ],
+       [
+        94,
+        50,
+        "small push back"
+       ],
+       [
+        98,
+        8,
+        "water moves"
+       ],
+       [
+        28,
+        46,
+        "flat"
+       ],
+       [
+        42,
+        70,
+        "pointed"
+       ]
+      ],
+      "caption": "Two shapes held in flowing water. The flat one faces three large arrows of water pushing back. The long pointed one faces one small arrow."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The hand in the bucket, and the sinking race",
+     "need": "A bucket nearly full of water, a towel, and a lump of dough (chapati atta or play dough) the size of a lemon.",
+     "steps": [
+      {
+       "t": "Hold your hand flat, like a plate, and push it sideways through the water as fast as you can, palm leading. Feel the push on your palm."
+      },
+      {
+       "t": "Now turn your hand so the thin edge leads, like a knife, and move it just as fast. Compare. Then try a fist.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "soft",
+          "M6 12H114V68H6Z"
+         ],
+         [
+          "paper",
+          "M26 22H32V52H26Z"
+         ],
+         [
+          "paper",
+          "M72 34H98V39H72Z"
+         ],
+         [
+          "cut",
+          "M36 37L54 37M51.4 35.6L54 37L51.4 38.4"
+         ],
+         [
+          "cut",
+          "M100 36.5L114 36.5M111.4 35.1L114 36.5L111.4 37.9"
+         ]
+        ],
+        "text": [
+         [
+          30,
+          62,
+          "palm first: hard"
+         ],
+         [
+          86,
+          50,
+          "edge first: easy"
+         ]
+        ],
+        "caption": "A hand pushed through water in two ways: palm first, which is hard, and thin edge first, which is easy."
+       }
+      },
+      {
+       "t": "Divide the dough into three pieces of the same size. Roll one into a ball. Press one into a flat round disc, like a small puri. Roll the third into a long shape with pointed ends, like a fish."
+      },
+      {
+       "t": "Race them two at a time. Hold two pieces just under the surface, the disc lying flat, and let go at the same moment. Which touches the bottom first? Race every pair three times."
+      },
+      {
+       "t": "Now drop the disc edge first, standing up like a wheel. What changes?"
+      }
+     ],
+     "record": [
+      {
+       "k": "sinkFirst",
+       "label": "The shape that reached the bottom first most often",
+       "unit": ""
+      },
+      {
+       "k": "sinkLast",
+       "label": "The shape that was slowest",
+       "unit": ""
+      }
+     ],
+     "safety": "A grown-up stays beside you whenever there is water in a bucket, tub or bath, and empties it when you finish."
+    },
+    {
+     "type": "predict",
+     "q": "All three pieces of dough weigh the same, and Earth pulls on them equally. Why was one slower?",
+     "options": [
+      "It soaked up water and swelled",
+      "Its wide face had to push more water out of the way",
+      "Water pulls flat things upward"
+     ],
+     "answer": 1,
+     "why": "The weight did not change, only the shape. A wide, flat face has to shove a wide column of water aside, and the water shoves back. The pointed piece parts the water gently and lets it close again behind. If you saw the flat disc wobble from side to side on the way down, that is the water swirling off its edges, first one side and then the other."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How fast you move through the water, compared with a slow glide",
+      "min": 1,
+      "max": 5,
+      "start": 1,
+      "unit": "times as fast",
+      "show": [
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "A slow glide. Call the push back from the water 1."
+       },
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "Twice as fast. The push back is about 2 × 2 = 4 times as big."
+       },
+       {
+        "at": [
+         3,
+         3
+        ],
+        "say": "Three times as fast. The push back is about 3 × 3 = 9 times as big."
+       },
+       {
+        "at": [
+         4,
+         4
+        ],
+        "say": "Four times as fast. About 4 × 4 = 16 times the push back."
+       },
+       {
+        "at": [
+         5,
+         5
+        ],
+        "say": "Five times as fast. About 5 × 5 = 25 times the push back. This is why nobody can swim very fast for very long."
+       }
+      ]
+     },
+     "do": "Before you slide, guess the push back at each speed. Then check.",
+     "see": "The push back grows much faster than the speed. Going a little faster costs a lot more effort. So the best swimmers do not only push harder. They work on slipping through more easily, because a smaller push back helps at every speed."
+    },
+    {
+     "type": "know",
+     "title": "Three ways water slows a swimmer",
+     "text": "The backward push of water on a moving thing is called drag. Water is about 800 times as dense as air, so drag in water is enormous compared with drag in air. A swimmer meets it in three ways.\n\nShape. A wide front has to push a lot of water aside. This is the drag you felt on your flat palm. Swimmers stretch out long: arms squeezed over the ears, one hand on the other, legs together, toes pointed. This is called a streamline, and the push off the wall in that shape is the glide.\n\nSkin. Water rubs along the whole surface of the body. This drag is smaller, and it is one reason racers wear tight suits and caps.\n\nWaves. A swimmer at the surface makes waves, and making waves uses up effort. A little way under the surface there are almost no waves to make. That is why swimmers go fastest just after a dive or a turn, kicking under water. It worked so well that in the 1990s the rules were changed: in freestyle, backstroke and butterfly, a racer's head must come up by 15 metres after each start and turn.\n\nHere is what we know so far: 'double the speed, four times the drag' is a rule found by measuring, and it fits a swimming person quite well. It is not exact, because a swimmer's shape changes with every stroke.",
+     "unit": "sci.forces.air-water-resistance"
+    },
+    {
+     "type": "math",
+     "title": "Square numbers in the water",
+     "text": "When you multiply a number by itself you get a square number: 1, 4, 9, 16, 25. Drag in water follows the square numbers, roughly. If the speed is 2 times as much, the drag is 2 × 2 times as much.",
+     "worked": [
+      {
+       "t": "At 2 times the speed:",
+       "eq": "2 × 2 = 4 times the drag"
+      },
+      {
+       "t": "At 3 times the speed:",
+       "eq": "3 × 3 = 9 times the drag"
+      },
+      {
+       "t": "Nandini swims gently, then at twice that speed. She must push about 4 times as hard, and she is also covering 2 times the distance each second.",
+       "eq": "4 × 2 = 8 times the effort each second"
+      },
+      {
+       "t": "That last line is why sprinting is so tiring: twice the speed needs roughly eight times the effort every second."
+      }
+     ],
+     "ask": [
+      {
+       "q": "A swimmer goes 10 times as fast as a drifting leaf. About how many times as much drag?",
+       "a": "About 10 × 10 = 100 times.",
+       "hint": "Multiply the number by itself."
+      },
+      {
+       "q": "What are the next two square numbers after 25?",
+       "a": "36 and 49 (6 × 6 and 7 × 7).",
+       "hint": "6 × 6, then 7 × 7."
+      },
+      {
+       "q": "A coach says: 'Fix your streamline before you build your muscles.' Use the square numbers to say why.",
+       "a": "Drag rises so steeply with speed that pushing harder gains little. Cutting the drag gains something at every speed.",
+       "hint": "Look at how fast the drag numbers grew on the slider."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Primo and Puka, two bottlenose dolphins; Terrie Williams; Frank Fish and Timothy Wei",
+     "when": "The puzzle was set in 1936. The measurements were published in 2014.",
+     "where": "Cambridge, England; and Santa Cruz, California, USA",
+     "text": "In 1936 the zoologist James Gray did a sum. He worked out the drag on a fast dolphin and the power he thought a dolphin's muscles could give, and the two did not match. By his sum, dolphins should not be able to swim as fast as people saw them swim. He guessed that dolphin skin must do something special to the water. For seventy years people hunted for the secret of the skin.\n\nThe answer came from asking the dolphins themselves. Primo and Puka lived at the University of California in Santa Cruz, in the care of the biologist Terrie Williams. The researchers filled the water with a curtain of tiny air bubbles and filmed the two dolphins swimming through it. From the way the bubbles moved, they could work out how hard each tail beat pushed on the water. The push was far greater than Gray had assumed. Nothing was strange about the skin. Dolphins are simply much stronger swimmers than a human had imagined.",
+     "credit": "The same bubble method had first been used by Timothy Wei to measure the push of human racing swimmers. Primo and Puka did the swimming that settled the question, and it is fair to name them."
+    },
+    {
+     "type": "open",
+     "q": "Did the 'shark skin' swimsuits really copy a shark?",
+     "views": [
+      {
+       "who": "The makers of full-body racing suits, around 2000 to 2009",
+       "view": "The suits were said to cut drag, with a surface inspired by the tiny tooth-like scales on a shark's skin. In 2008 and 2009 swimmers in the newest suits broke a great many world records."
+      },
+      {
+       "who": "World Aquatics, the body that makes the rules (then called FINA)",
+       "view": "The suits helped too much, whatever the reason. From 2010 suits had to be made of woven cloth and could not cover the whole body."
+      },
+      {
+       "who": "George Lauder and Johannes Oeffner, biologists at Harvard University, in 2012",
+       "view": "They tested real shark skin and the swimsuit cloth on a flapping robot. The real skin of a shark helped the robot swim faster. The swimsuit cloth did not. They concluded that the suits probably worked in other ways, such as squeezing the body into a smoother shape and trapping air that helps it float higher."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Page 3. Draw your three dough shapes in the order they reached the bottom, first to last. Next to each, draw the water it had to push aside. Then draw a swimmer in a streamline and label three things that make her slippery.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "stroke",
+   "n": 4,
+   "title": "How a stroke pushes water",
+   "question": "If a swimmer's hand pushes the water backwards, what is it that pushes the swimmer forwards?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Watch a swimmer's arm under the water. The hand goes in ahead of her, catches the water, and presses it back towards her feet. She goes forwards. A boat's oar does the same, and so does a duck's foot. In session 3 the water was the enemy, pushing back on everything. Today you see that the very same push back is also the only thing that moves a swimmer at all.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "soft",
+        "M4 26H116V72H4Z"
+       ],
+       [
+        "thin",
+        "M4 26H116"
+       ],
+       [
+        "paper",
+        "M30 28Q60 22 96 28Q60 36 30 28Z"
+       ],
+       [
+        "dark",
+        "M96 26A4 4 0 1 0 104 26A4 4 0 1 0 96 26Z"
+       ],
+       [
+        "cut",
+        "M88 30L80 46L74 52"
+       ],
+       [
+        "red",
+        "M72 54L50 54M52.6 55.4L50 54L52.6 52.6"
+       ],
+       [
+        "cut",
+        "M84 14L108 14M105.4 12.6L108 14L105.4 15.4"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        62,
+        "hand pushes water back"
+       ],
+       [
+        96,
+        9,
+        "swimmer goes forward"
+       ]
+      ],
+      "caption": "A swimmer seen from the side, at the surface. Her arm reaches down and her hand pushes water backwards. An arrow above shows her moving forwards."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Push the wall, then find the best paddle",
+     "need": "A smooth floor, a towel or a doormat that slides, a wall, a bucket nearly full of water, and a second person to watch.",
+     "steps": [
+      {
+       "t": "Sit on the towel on the smooth floor, facing the wall, knees bent, feet off the wall. Put both hands flat on the wall and push. Which way did you move? Which way did you push?"
+      },
+      {
+       "t": "Now the bucket. Push your hand backwards through the water three ways, at the same speed each time: as a fist, with fingers spread wide like a star, and as a flat paddle with fingers together."
+      },
+      {
+       "t": "Feel how much water each one 'catches'. Then try one more: a flat hand with the fingers very slightly apart, a gap about as wide as a matchstick.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M13 40A9 9 0 1 0 31 40A9 9 0 1 0 13 40Z"
+         ],
+         [
+          "paper",
+          "M52 52V34M52 34L44 20M52 34L49 16M52 34L55 16M52 34L60 20M52 34L64 30"
+         ],
+         [
+          "paper",
+          "M84 20H98V52H84Z"
+         ],
+         [
+          "thin",
+          "M88 20V36M91.5 20V36M95 20V36"
+         ]
+        ],
+        "text": [
+         [
+          22,
+          62,
+          "fist"
+         ],
+         [
+          54,
+          62,
+          "star"
+         ],
+         [
+          91,
+          62,
+          "paddle"
+         ],
+         [
+          60,
+          74,
+          "which catches most?"
+         ]
+        ],
+        "caption": "Three hand shapes: a fist, a hand with fingers spread wide like a star, and a flat paddle hand with fingers together."
+       }
+      },
+      {
+       "t": "Last, swing your arm slowly through the air in a big front-crawl circle and count 'one' for the left arm, 'two' for the right. Keep a steady beat for 20 counts while your helper claps along."
+      }
+     ],
+     "record": [
+      {
+       "k": "bestPaddle",
+       "label": "The hand shape that caught the most water",
+       "unit": ""
+      },
+      {
+       "k": "wallWay",
+       "label": "When I pushed the wall, I moved (towards it or away)",
+       "unit": ""
+      }
+     ],
+     "safety": "A grown-up stays beside you whenever there is water in a bucket, tub or bath, and empties it when you finish."
+    },
+    {
+     "type": "predict",
+     "q": "Which hand shape do researchers find pushes the most water?",
+     "options": [
+      "A tight fist",
+      "Fingers pressed hard together",
+      "A flat hand with the fingers very slightly apart"
+     ],
+     "answer": 2,
+     "why": "It surprises most people. Several research groups, among them Alberto Minetti and colleagues in Italy in 2009, found that a small gap between the fingers pushes a little more water than a tightly closed hand. Water does not slip easily through a narrow gap, so the hand acts as if it were slightly wider. The gain is small, a few parts in a hundred. A star with wide gaps lets the water pour through, and a fist is far too small. If your own hand told you 'paddle', your hand was nearly right."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "lever",
+      "load": [
+       1,
+       10,
+       3
+      ],
+      "pivot": [
+       0.1,
+       0.9,
+       0.2
+      ]
+     },
+     "do": "Put the pivot close to the end where you push, so the far arm of the lever is long. Push. Then move the pivot to the middle and push again.",
+     "see": "With the pivot near your end, you must push hard, but the far end sweeps a long way, fast. Your arm works like this. The shoulder is the pivot. The muscles pull close to the shoulder. The hand is far away at the end of a long arm, so it sweeps through the water fast and far. An arm gives away force to win distance and speed, and a bent elbow lets the swimmer choose how much."
+    },
+    {
+     "type": "know",
+     "title": "Every push has a push back",
+     "text": "When you pushed the wall, the wall pushed you. It had to: you slid away, and something must have pushed you. This is true of every push there is. If A pushes B, then B pushes A just as hard, the other way. Isaac Newton set it out in 1687, and it is called his third law of motion.\n\nA swimmer pushes water backwards with her hands, her forearms and her feet. The water pushes her forwards exactly as hard. The water is soft and slips away, which is why a hand must be a wide paddle and must hold on to as much still water as it can. Swimmers call this 'the catch'.\n\nA front-crawl arm stroke has four parts. The catch: the hand goes in and tips down, with the elbow kept high, so the whole forearm faces backwards. The pull: hand and forearm press back under the body. The push: the hand finishes past the hip. The recovery: the arm comes forward through the air, where the drag is about 800 times less than in water.\n\nIn front crawl most of the forward push comes from the arms. The kick adds some, and it also keeps the legs up so the body stays in a streamline. Remember session 3: a body that lies flat has less water to push aside.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "soft",
+        "M4 22H116V74H4Z"
+       ],
+       [
+        "thin",
+        "M4 22H116"
+       ],
+       [
+        "cut",
+        "M22 24L26 34L24 44"
+       ],
+       [
+        "cut",
+        "M50 24L52 38L44 48"
+       ],
+       [
+        "cut",
+        "M78 24L74 38L64 42"
+       ],
+       [
+        "fold",
+        "M96 22Q104 10 112 22"
+       ],
+       [
+        "red",
+        "M22 52L10 52M12.6 53.4L10 52L12.6 50.6"
+       ],
+       [
+        "red",
+        "M42 56L28 56M30.6 57.4L28 56L30.6 54.6"
+       ],
+       [
+        "red",
+        "M62 50L48 50M50.6 51.4L48 50L50.6 48.6"
+       ]
+      ],
+      "text": [
+       [
+        22,
+        66,
+        "catch"
+       ],
+       [
+        48,
+        66,
+        "pull"
+       ],
+       [
+        74,
+        66,
+        "push"
+       ],
+       [
+        102,
+        30,
+        "recovery"
+       ]
+      ],
+      "caption": "The four parts of a front-crawl arm stroke, from the side: the catch, the pull and the push under water, each pressing water backwards, and the recovery, where the arm swings forwards through the air."
+     },
+     "unit": "sci.motion.newtons-laws"
+    },
+    {
+     "type": "math",
+     "title": "Counting strokes, and the pattern of breathing",
+     "text": "A stroke has a length, like a step. Divide the distance by the number of strokes and you get how far each stroke took the swimmer. Strokes also make patterns. Front crawl and backstroke go left, right, left, right, like walking. Breaststroke and butterfly move both arms together, and the left half of the body is a mirror picture of the right half. That is called mirror symmetry.",
+     "worked": [
+      {
+       "t": "Kayal crosses a 25 m pool in 25 strokes.",
+       "eq": "25 ÷ 25 = 1 m for each stroke"
+      },
+      {
+       "t": "After a month of lessons she needs only 20 strokes.",
+       "eq": "25 ÷ 20 = 1.25 m for each stroke"
+      },
+      {
+       "t": "Number the strokes 1, 2, 3, 4… Stroke 1 is the left arm, so odd numbers are left and even numbers are right. If she breathes on every 2nd stroke, she breathes on 2, 4, 6, 8.",
+       "eq": "All even: always the right side"
+      },
+      {
+       "t": "If she breathes on every 3rd stroke, she breathes on 3, 6, 9, 12.",
+       "eq": "Odd, even, odd, even: left, right, left, right"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A swimmer takes 16 strokes to cross a 20 m pool. How long is each stroke?",
+       "a": "20 ÷ 16 = 1.25 m.",
+       "hint": "Distance ÷ strokes."
+      },
+      {
+       "q": "A swimmer breathes on every 4th stroke. Does she breathe on one side or on both?",
+       "a": "One side only. 4, 8, 12, 16 are all even numbers.",
+       "hint": "Are the numbers odd or even?"
+      },
+      {
+       "q": "Which letters have mirror symmetry, like a breaststroke swimmer seen from above: A, F, M, R, T?",
+       "a": "A, M and T. Fold each down the middle and the two halves match.",
+       "hint": "Imagine folding the letter in half from left to right."
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "title": "Whose stroke is the front crawl?",
+     "text": "People in many parts of the world swam with an overarm stroke and a kicking leg long before it had an English name: peoples of the Americas, of West Africa and of the Pacific islands among them.\n\nIn England in the early 1800s, racing swimmers used breaststroke with the head held up. In 1844 two Ojibwe swimmers from North America, whose names were recorded as Flying Gull and Tobacco, raced in a London pool with an overarm stroke. Flying Gull won easily. English newspapers called the style rough and splashy, and English swimmers went on with breaststroke for decades.\n\nIn 1873 John Trudgen began racing in England with an overarm stroke he said he had learned from people in South America. Around 1900 a boy from the Solomon Islands named Alick Wickham raced in Sydney, Australia, with the stroke of his home lagoon. It is often said that a watching coach described him as 'crawling' over the water, and that this is where the name came from. From there the stroke spread through competitive swimming, and it is now the fastest stroke raced.",
+     "when": "1844 to about 1900"
+    },
+    {
+     "type": "open",
+     "q": "Does a swimmer's hand work like a paddle or like a propeller?",
+     "views": [
+      {
+       "who": "James Counsilman, American coach and researcher, around 1970",
+       "view": "He filmed champions under water and saw that their hands did not pull straight back. They swept in curves. He proposed that the hand works like a wing or a propeller blade, slicing sideways through the water and getting a 'lift' push from it."
+      },
+      {
+       "who": "Later researchers who measured hands in water tanks and modelled them on computers, such as Barry Bixler and Scott Riewald in 2002",
+       "view": "For most of the stroke the hand works mainly as a paddle, pushing water straight back. The sideways lift is real but smaller."
+      },
+      {
+       "who": "What is still not settled",
+       "view": "Exactly how the swirling water that a hand leaves behind adds to the push, and what the best path is for each swimmer's own body. Coaches and researchers still disagree, and the advice has changed more than once in fifty years."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Page 4. Draw your hand shapes in order, from the one that caught the least water to the one that caught the most. Then draw one front-crawl arm stroke in four small pictures (catch, pull, push, recovery), with an arrow for the water and an arrow for the swimmer in each.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "body",
+   "n": 5,
+   "title": "Breath, heart and heat",
+   "question": "What does my body do when it is in water: with my breath, my heartbeat and my warmth?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Put a hand on your chest and breathe in slowly. Your ribs lift and your chest grows, because your two lungs are filling with air. In session 1 you learned that this air is what lets most people float. On land you never think about breathing. In water a swimmer has to plan every single breath: breathe out with the face in the water, turn, take a quick breath in, face down again. Today you measure your own breath and your own heartbeat.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M40 20Q28 24 28 46Q28 62 44 60Q54 58 54 40V24Q48 16 40 20Z"
+       ],
+       [
+        "paper",
+        "M80 20Q92 24 92 46Q92 62 76 60Q66 58 66 40V24Q72 16 80 20Z"
+       ],
+       [
+        "cut",
+        "M60 6V22M60 22L54 30M60 22L66 30"
+       ],
+       [
+        "red",
+        "M60 44Q52 40 54 50Q56 58 62 64Q70 56 68 48Q66 42 60 44Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        4,
+        "windpipe"
+       ],
+       [
+        22,
+        70,
+        "lung"
+       ],
+       [
+        98,
+        70,
+        "lung"
+       ],
+       [
+        60,
+        74,
+        "heart"
+       ]
+      ],
+      "caption": "The two lungs, joined to the windpipe, with the heart between them, a little to the body's left."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Catch a breath, count your heart, and follow the warmth",
+     "need": "A clear 2-litre plastic bottle, a bucket or basin half full of water, a bendy straw (or a short clean tube), a marker pen, a measuring jug, a cloth, a bowl of cool tap water, two steel tumblers of the same size, warm water from the tap (warm like a bath, never hot), and a clock or phone that shows seconds.",
+     "steps": [
+      {
+       "t": "Set this up first and leave it. Fill both tumblers with the same warm water. Stand one on the table, in the air. Stand the other in the bowl of cool water, so the cool water comes most of the way up its side. You will come back to them at the end.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "soft",
+          "M16 36H42V66H16Z"
+         ],
+         [
+          "cut",
+          "M16 26V66H42V26"
+         ],
+         [
+          "soft",
+          "M70 48H114V70H70Z"
+         ],
+         [
+          "cut",
+          "M70 40V70H114V40"
+         ],
+         [
+          "soft",
+          "M84 36H110V66H84Z"
+         ],
+         [
+          "cut",
+          "M84 26V66H110V26"
+         ]
+        ],
+        "text": [
+         [
+          29,
+          18,
+          "in air"
+         ],
+         [
+          97,
+          18,
+          "in cool water"
+         ],
+         [
+          60,
+          78,
+          "same warm water in both"
+         ]
+        ],
+        "caption": "Two steel tumblers of warm water. One stands in the air. The other stands in a bowl of cool water."
+       }
+      },
+      {
+       "t": "Sit quietly for two minutes. Find your pulse on the thumb side of your wrist, or at the side of your neck, with two fingers. Count the beats for 30 seconds while a grown-up watches the clock."
+      },
+      {
+       "t": "Count your breaths for 30 seconds too. One breath is one in and one out."
+      },
+      {
+       "t": "Now catch a breath. Fill the bottle to the top with water. Cover the mouth of the bottle with your palm, turn it upside down, and lower the mouth into the bucket before you take your hand away. The water stays up inside. Poke the short end of the bendy straw up into the neck of the bottle.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "soft",
+          "M14 46H106V72H14Z"
+         ],
+         [
+          "cut",
+          "M14 36V72H106V36"
+         ],
+         [
+          "soft",
+          "M50 16H70V52H50Z"
+         ],
+         [
+          "paper",
+          "M50 10H70V16H50Z"
+         ],
+         [
+          "cut",
+          "M50 54V10H70V54"
+         ],
+         [
+          "red",
+          "M100 30L86 62H62V52"
+         ]
+        ],
+        "text": [
+         [
+          86,
+          8,
+          "air you blew"
+         ],
+         [
+          30,
+          30,
+          "bottle, upside down"
+         ],
+         [
+          104,
+          24,
+          "straw"
+         ]
+        ],
+        "caption": "A bottle full of water held upside down with its mouth under the water in a bucket. A bendy straw leads up into the neck. Breath blown through the straw collects as air at the top of the bottle."
+       }
+      },
+      {
+       "t": "Take a big breath in, then blow all of it out through the straw. Your breath pushes water out of the bottle. A grown-up holds the bottle steady and marks the line where the air ends."
+      },
+      {
+       "t": "Empty the bottle. Pour water in from the measuring jug up to the pen mark, counting the millilitres. That is the size of your one big breath. You measured air with water, as you measured a stone in session 2."
+      },
+      {
+       "t": "Last test. Wet the cloth in cool water and wring it out. Lay it across your forehead, eyes and cheeks. Leave your nose and mouth free and keep breathing normally. After 20 seconds, count your pulse again for 30 seconds with the cloth still on."
+      },
+      {
+       "t": "Go back to the two tumblers. Dip a finger into each, or use a thermometer if you have one. Which has lost more warmth? Then wet one hand, keep the other dry, and wave both in the air. Which hand feels cooler?"
+      }
+     ],
+     "record": [
+      {
+       "k": "pulseRest",
+       "label": "Heartbeats in 30 seconds, sitting quietly",
+       "unit": "beats"
+      },
+      {
+       "k": "breathRest",
+       "label": "Breaths in 30 seconds",
+       "unit": "breaths"
+      },
+      {
+       "k": "breathSize",
+       "label": "The size of one big breath",
+       "unit": "ml"
+      },
+      {
+       "k": "pulseCool",
+       "label": "Heartbeats in 30 seconds with a cool cloth on my face",
+       "unit": "beats"
+      },
+      {
+       "k": "coolerCup",
+       "label": "The tumbler that cooled more (in air or in water)",
+       "unit": ""
+      }
+     ],
+     "safety": "A grown-up stays with you and holds the bottle. Nobody puts their face in the water and nobody holds their breath in this test. Use your own clean straw."
+    },
+    {
+     "type": "predict",
+     "q": "When you hold your breath, what is it that makes you feel you MUST breathe?",
+     "options": [
+      "Your body has run out of oxygen",
+      "A waste gas, carbon dioxide, is building up in your blood",
+      "Your lungs are getting tired"
+     ],
+     "answer": 1,
+     "why": "It is the carbon dioxide. Your body makes this gas all the time and your breath carries it out. When it builds up, your brain sends the strong 'breathe now' feeling, long before oxygen has run low. This matters for safety. If someone takes many fast, deep breaths before going under, they blow off carbon dioxide and switch off their own alarm. They can then run short of oxygen and faint under water with no warning at all. So the rule is firm: never breathe fast and deep before going under, and never play breath-holding games in water."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How deep under the water",
+      "min": 0,
+      "max": 30,
+      "start": 0,
+      "unit": "m",
+      "show": [
+       {
+        "at": [
+         0,
+         1
+        ],
+        "say": "At the surface. The air above presses on you with what is called one atmosphere. A breath of air in your lungs is its full size."
+       },
+       {
+        "at": [
+         2,
+         6
+        ],
+        "say": "The deep end of a pool. Every metre down adds more squeeze. You feel it first in your ears, where there is air behind the eardrum."
+       },
+       {
+        "at": [
+         7,
+         13
+        ],
+        "say": "About 10 m down, the squeeze is double what it was at the surface, and the air in a diver's lungs is pressed to about half its size."
+       },
+       {
+        "at": [
+         14,
+         24
+        ],
+        "say": "About 20 m down: three times the squeeze. The same air is about one third of its size, so the diver floats less and sinks more easily."
+       },
+       {
+        "at": [
+         25,
+         30
+        ],
+        "say": "About 30 m down: four times the squeeze, and the air is about a quarter of its size. The air is all still there. On the way up it grows again."
+       }
+      ]
+     },
+     "do": "Slide down slowly. At each stop, work out what fraction of its size the air has become.",
+     "see": "Water is heavy, and the deeper you go the more of it is stacked above you. Every 10 metres of water adds as much squeeze as the whole of the air above the Earth. Air can be squeezed smaller; water and the watery parts of your body hardly can. That is why you feel depth only where there is air: in your ears, and in a diver's lungs."
+    },
+    {
+     "type": "know",
+     "title": "Lungs, heart, and the body's diving switch",
+     "text": "Your lungs take oxygen from the air into your blood and pass carbon dioxide out. Your heart, a muscle about the size of your fist, pumps that blood to every part of you. When you work hard your muscles need more oxygen, so you breathe faster and your heart beats faster. Swimming uses the arms, the legs and the trunk all at once, so it trains the heart and lungs well.\n\nWhen the face of an air-breathing animal goes into cold water and the breath is held, the body changes by itself. The heart slows. The blood vessels in the arms and legs narrow, so more of the blood stays with the heart and the brain. This is called the diving response. It has been found in every mammal and bird in whom it has been looked for. In seals and whales it is very strong. A Weddell seal can stay under for more than an hour. In humans it is real but much weaker.\n\nYour cool cloth test touches one part of this: cold on the face alone can slow the heart a little. If your two pulse counts were the same, that is a true result too. The change is small in many people and a wrist count is rough.\n\nWhat this does not mean: the diving response does not make it safe for anyone to stay under water. A person needs air within a very short time, and a child even sooner.",
+     "unit": "sci.body.heart-blood-breath"
+    },
+    {
+     "type": "know",
+     "title": "Water takes your warmth",
+     "text": "Your body makes heat all the time and keeps its inside close to 37 degrees Celsius. Heat always moves from a warmer thing to a cooler thing. In still air it leaves slowly. In water it leaves fast: water carries heat away from skin roughly twenty-five times as quickly as still air at the same temperature does. Your tumbler in the bowl showed it.\n\nThis is why pool water that sounds warm, say 27 degrees, feels cool, and why air at 27 degrees feels warm. It is also why you feel cold when you climb out wet: the water on your skin is turning into vapour, and that uses up heat from you. Your wet hand felt cooler for the same reason.\n\nSmaller bodies cool faster than big ones, because they have more skin for their size. So children get cold in water before adults do. Shivering is your muscles making extra heat. Shivering, blue lips or chattering teeth all mean the same thing: get out now, dry off, and put on something warm.",
+     "unit": "sci.energy.heat-moves"
+    },
+    {
+     "type": "math",
+     "title": "Counting what your body does in a day",
+     "text": "You counted for 30 seconds. There are two lots of 30 seconds in a minute, so double your count to get beats in one minute. Then you can go on: 60 minutes in an hour, 24 hours in a day.",
+     "worked": [
+      {
+       "t": "Ammu counted 44 beats in 30 seconds.",
+       "eq": "44 × 2 = 88 beats in a minute"
+      },
+      {
+       "t": "In one hour:",
+       "eq": "88 × 60 = 5280 beats"
+      },
+      {
+       "t": "In one day:",
+       "eq": "5280 × 24 = 1,26,720 beats"
+      },
+      {
+       "t": "Her big breath filled the bottle to 1200 ml. A litre is 1000 ml.",
+       "eq": "1200 ml = 1 litre and 200 ml"
+      }
+     ],
+     "ask": [
+      {
+       "q": "You counted {pulseRest} beats in 30 seconds. How many is that in one minute?",
+       "a": "Double your number.",
+       "hint": "Two lots of 30 seconds make a minute."
+      },
+      {
+       "q": "You counted {breathRest} breaths in 30 seconds. About how many breaths in an hour?",
+       "a": "Double it for one minute, then multiply by 60.",
+       "hint": "First find one minute."
+      },
+      {
+       "q": "At 10 m under water, air is pressed to half its size. A breath of {breathSize} ml at the surface would be how big at 10 m?",
+       "a": "Half of your number.",
+       "hint": "Divide by 2."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "The haenyeo of Jeju and the ama of Japan; Suk Ki Hong and Hermann Rahn; Melissa Ilardo and the Bajau",
+     "when": "Diving for many hundreds of years; studied in the 1960s and in 2018",
+     "where": "Jeju island, South Korea; the coasts of Japan; the islands of Indonesia",
+     "text": "On Jeju island in Korea, the divers who gather shellfish and seaweed from the sea floor are women. They are called haenyeo, 'sea women'. They dive on one breath, without air tanks, many times a day, and many of them are grandmothers. In Japan the women divers are called ama. In the 1960s the scientists Suk Ki Hong and Hermann Rahn went to learn from them, and measured how their bodies handled cold water and breath-holding. Much of what is known about the human body under water began with these women.\n\nIn Indonesia the Bajau people have lived on and from the sea for a very long time, diving deep to fish. In 2018 the geneticist Melissa Ilardo and her colleagues measured the spleens of Bajau villagers. The spleen is an organ that stores extra red blood cells, and they are released during a dive. Bajau spleens were about half as big again as those of their farming neighbours, even in Bajau people who do not dive.\n\nIndia has sea divers too. On the coast of Ramanathapuram in Tamil Nadu, women dive to gather seaweed, and at Thoothukudi divers have brought up pearl oysters and chank shells for many centuries.",
+     "credit": "The divers are the experts in this story, and the scientists were their students. The women divers of Korea, Japan and Tamil Nadu have usually been paid little and named rarely. In 2016 UNESCO put the culture of the Jeju haenyeo on its list of the living heritage of humanity."
+    },
+    {
+     "type": "open",
+     "q": "Are great breath-hold divers born or trained?",
+     "views": [
+      {
+       "who": "Melissa Ilardo and colleagues, 2018",
+       "view": "Partly born. The Bajau have large spleens whether or not they dive, and many carry a version of a gene linked to spleen size. Over many generations of living by diving, such bodies seem to have become more common among them."
+      },
+      {
+       "who": "Erika Schagatay, who studies breath-hold divers at Mid Sweden University",
+       "view": "Training changes a great deal. In ordinary people who practise, the body's diving response and the spleen's squeeze become stronger."
+      },
+      {
+       "who": "Anna Gislén, who studied Moken children's eyes (you meet her in session 6)",
+       "view": "Some sea skills are plainly learned: she taught them to children who had never lived by the sea."
+      },
+      {
+       "who": "What is not known",
+       "view": "How much is inheritance and how much is practice in any one person, and whether the haenyeo, who are not related to the Bajau, have their own inherited differences. That is being studied now."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Page 5. Write your four numbers: heartbeats in a minute, breaths in a minute, the size of your big breath, and your heartbeats with the cool cloth. Draw the upside-down bottle. Then write the two safety rules from today in your own words.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "senses",
+   "n": 6,
+   "title": "Light and sound under water",
+   "question": "Why does the bottom of a pool look closer than it is, and why do voices sound so strange under water?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Stand at the edge of a pool, a temple tank or a clear stream and look down. The bottom seems near. Stand in the shallow end and your own legs look short and stubby. Put a spoon in a glass of water and it seems to snap at the surface. The water is not shrinking anything. It is doing something to the light on its way to your eyes. Under water, sound changes too. Today has two tests, one for your eyes and one for your ears.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "soft",
+        "M8 26H112V72H8Z"
+       ],
+       [
+        "thin",
+        "M8 26H112"
+       ],
+       [
+        "dark",
+        "M37 68A3 3 0 1 0 43 68A3 3 0 1 0 37 68Z"
+       ],
+       [
+        "cut",
+        "M40 68L68 26"
+       ],
+       [
+        "cut",
+        "M68 26L100 4M97 4.3L100 4L98.6 6.7"
+       ],
+       [
+        "fold",
+        "M68 26L52 50"
+       ],
+       [
+        "paper",
+        "M49 50A3 3 0 1 0 55 50A3 3 0 1 0 49 50Z"
+       ]
+      ],
+      "text": [
+       [
+        104,
+        12,
+        "eye"
+       ],
+       [
+        30,
+        60,
+        "real coin"
+       ],
+       [
+        40,
+        42,
+        "where it seems"
+       ],
+       [
+        88,
+        34,
+        "light bends here"
+       ]
+      ],
+      "caption": "A coin on the bottom of a pool. Light from the coin bends as it leaves the water, so the eye sees the coin higher up than it really is."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The coin that comes back",
+     "need": "A bowl or steel vessel that you cannot see through, a coin, a jug of water, a clear glass, a pencil, and a helper.",
+     "steps": [
+      {
+       "t": "Put the coin in the middle of the empty bowl. Step back slowly until the rim of the bowl just hides the coin. Stop there and do not move your head."
+      },
+      {
+       "t": "Ask your helper to pour water into the bowl gently, without moving the coin. Keep watching the place where the coin vanished.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "cut",
+          "M20 30V66H80V30"
+         ],
+         [
+          "soft",
+          "M20 40H80V66H20Z"
+         ],
+         [
+          "dark",
+          "M44 63H56V66H44Z"
+         ],
+         [
+          "cut",
+          "M50 63L72 40"
+         ],
+         [
+          "cut",
+          "M72 40L110 14M107 14.3L110 14L108.6 16.7"
+         ],
+         [
+          "fold",
+          "M80 30L110 14"
+         ]
+        ],
+        "text": [
+         [
+          108,
+          8,
+          "your eye"
+         ],
+         [
+          50,
+          76,
+          "coin"
+         ],
+         [
+          36,
+          24,
+          "water poured in"
+         ]
+        ],
+        "caption": "A bowl with a coin on the bottom, seen from the side. With water in the bowl, light from the coin bends at the surface and reaches an eye that could not see the coin over the rim before."
+       }
+      },
+      {
+       "t": "Now the pencil. Stand it in a glass half full of water and look from the side, then from above. Draw exactly what you see at the water line."
+      },
+      {
+       "t": "Look straight down into a full glass or bucket and guess how deep the water is. Then measure the depth with a ruler. Was your guess too deep or too shallow?"
+      }
+     ],
+     "record": [
+      {
+       "k": "coinBack",
+       "label": "Did the coin come back into view? (yes or no)",
+       "unit": ""
+      },
+      {
+       "k": "depthGuess",
+       "label": "My guess of the water's depth",
+       "unit": "cm"
+      },
+      {
+       "k": "depthReal",
+       "label": "The measured depth",
+       "unit": "cm"
+      }
+     ],
+     "safety": "A grown-up stays beside you whenever there is water in a bucket, tub or bath, and empties it when you finish."
+    },
+    {
+     "type": "try",
+     "title": "Listening through water",
+     "need": "The bucket of water, two steel spoons, and a helper.",
+     "steps": [
+      {
+       "t": "Ask your helper to tap the two spoons together in the air, an arm's length from you. Listen with your eyes shut."
+      },
+      {
+       "t": "Now press one ear flat against the outside of the bucket, below the water line. Your helper taps the spoons together under the water. Compare the two sounds: which is louder? Which is sharper?"
+      },
+      {
+       "t": "Knock gently on the table. Then press your ear to the table top and knock again just as gently."
+      }
+     ],
+     "record": [
+      {
+       "k": "louderIn",
+       "label": "The tapping was louder through (air or water)",
+       "unit": ""
+      }
+     ],
+     "safety": "Tap gently. Never make a loud noise close to anyone's ear."
+    },
+    {
+     "type": "predict",
+     "q": "A pool is really 2 metres deep. You look straight down from the edge. How deep does it look?",
+     "options": [
+      "About 1 and a half metres",
+      "Exactly 2 metres",
+      "About 3 metres"
+     ],
+     "answer": 0,
+     "why": "About one and a half metres: three quarters of the real depth. Looking at a slant, further out, it looks shallower still. This is one of the most important facts in this whole journey: water is always deeper than it looks. If you chose 2 metres, you trusted your eyes, which is usually sensible. This is one of the places where eyes are fooled, and nobody's eyes are an exception."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "wave",
+      "freq": [
+       1,
+       10,
+       3
+      ],
+      "amp": [
+       1,
+       10,
+       5
+      ]
+     },
+     "do": "Raise the first slider and watch the waves crowd together. Then raise the second slider and watch them grow taller.",
+     "see": "Sound is a wave of tiny pushes passing through air, water or a solid. More waves each second is a higher note. Taller waves are a louder sound. In water each push is handed on faster, because the molecules sit so close together, so the same note travels more than four times as fast as in air and its waves are stretched more than four times as long."
+    },
+    {
+     "type": "know",
+     "title": "Why light bends at the water",
+     "text": "Light travels in straight lines, very fast: about 3,00,000 kilometres every second in air. In water, light is slower: about 2,25,000 kilometres a second, three quarters as fast.\n\nWhen light crosses from water into air at a slant, the change of speed turns it, as a cart turns when one wheel runs off the road into sand. The bending is called refraction. Your brain does not know the light has bent. It supposes the light came straight, so it places the coin, the pool floor and your feet higher than they are. That is how the coin 'came back', and why your depth guess was too shallow.\n\nIt also explains blurry eyes under water. In air, the curved front of your eye, the cornea, does most of the work of bending light to make a sharp picture. Under water the cornea almost stops working, because water and the cornea slow light by nearly the same amount. Goggles put a layer of air back in front of the eye, and the picture is sharp again. A fish's eye solves it differently, with a lens shaped like a ball that bends light very strongly.",
+     "unit": "sci.light.refraction"
+    },
+    {
+     "type": "know",
+     "title": "Sound in water, and those who see with it",
+     "text": "Sound travels about 343 metres a second in air and about 1480 metres a second in fresh water. Your ear on the bucket heard the spoons clearly because sound passes well through water and through solids.\n\nUnder water, people hear sounds but cannot tell where they come from. In air your brain compares the tiny gap in time between a sound reaching one ear and then the other. In water sound is so fast that the gap is too small to use. Sound under water also reaches the inner ears straight through the bones of the skull, from all sides at once.\n\nDolphins are masters of this. The Ganga river dolphin, called susu in many places, lives in the muddy water of the Ganga and the Brahmaputra and their branches, and is India's national aquatic animal. Her eyes have no lens. She can tell light from dark and little more. She finds fish, friends and riverbanks by sending out fast clicks and listening to the echoes, and she often swims on her side, trailing a flipper along the river bed. She is endangered: dams, nets, pollution and noisy boats all harm her. A loud engine in the water is, for her, like a bright light shone in your eyes.",
+     "unit": "sci.sound.sound-moves"
+    },
+    {
+     "type": "math",
+     "title": "Three quarters, and a race between two sounds",
+     "text": "From straight above, water looks three quarters as deep as it is. To find three quarters of a number, divide it by 4 and multiply by 3. To find how long sound takes, divide the distance by the speed.",
+     "worked": [
+      {
+       "t": "A tank is 4 m deep. How deep does it look from straight above?",
+       "eq": "4 ÷ 4 × 3 = 3 m"
+      },
+      {
+       "t": "A bucket looks 24 cm deep. How deep is it really? Go backwards: divide by 3, multiply by 4.",
+       "eq": "24 ÷ 3 × 4 = 32 cm"
+      },
+      {
+       "t": "A sound travels 1480 m through water. Time taken:",
+       "eq": "1480 ÷ 1480 = 1 second"
+      },
+      {
+       "t": "The same 1480 m through air:",
+       "eq": "1480 ÷ 343 = a little more than 4 seconds"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A pool is 120 cm deep. How deep does it look from straight above?",
+       "a": "120 ÷ 4 × 3 = 90 cm.",
+       "hint": "Find one quarter first."
+      },
+      {
+       "q": "Your bucket really measured {depthReal} cm. What is three quarters of that? Was your guess of {depthGuess} cm close to it?",
+       "a": "Divide the real depth by 4 and multiply by 3. Many people's guesses land near that number.",
+       "hint": "Divide by 4, then multiply by 3."
+      },
+      {
+       "q": "A dolphin clicks and hears the echo from a rock 1 second later. Sound in water goes about 1480 m a second. How far away is the rock?",
+       "a": "About 740 m. The sound went there and back, so the rock is half of 1480 m away.",
+       "hint": "The sound made two trips."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Anna Gislén and the Moken children; Ibn Sahl",
+     "when": "Gislén's study was published in 2003. Ibn Sahl wrote in about 984.",
+     "where": "The Andaman Sea coasts of Thailand and Myanmar; Lund, Sweden; Baghdad",
+     "text": "The Moken are a people who live on boats and islands in the Andaman Sea. Moken children dive without goggles to gather shellfish and sea cucumbers from the sea floor. The biologist Anna Gislén of Lund University heard that they could see small things clearly down there, which should not be possible for a human eye. She went to test it. Moken children could make out details under water about twice as fine as European children of the same age could.\n\nShe found how. Under water, the Moken children make their pupils as small as a human pupil can go and squeeze the lenses of their eyes as far as they will go. Both sharpen the picture. Then she asked a further question: is this inherited, or learned? She trained a group of children in Sweden, with eleven practice sessions in a month. They learned it too.\n\nThe rule for how much light bends has an older story. It was written down in Baghdad about the year 984 by the mathematician Ibn Sahl, in a book about mirrors and lenses for focusing light.",
+     "credit": "The law of refraction is called Snell's law, after Willebrord Snell, who found it in the Netherlands in 1621, more than six hundred years after Ibn Sahl. Ibn Sahl's manuscript was studied and recognised only in the 1990s. The Moken children were the ones with the skill; science caught up with them in 2003."
+    },
+    {
+     "type": "notebook",
+     "prompt": "Page 6. Draw the pencil in the glass exactly as you saw it. Draw the coin, the bowl and the bent path of the light. Write your depth guess and the real depth. Then write, large and clear: 'Water is always deeper than it looks.'",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "speed",
+   "n": 7,
+   "title": "How fast is fast?",
+   "question": "How do you work out how fast a swimmer is going, and how fast can a human go in water?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "At the end of a race the board shows a time, such as 28.41. It does not show a speed. But the speed is hidden in it, because everyone swam the same distance. To find a speed you need only two measurements: how far, and how long. This is the first of two maths sessions that use your own tests. Today you become the timekeeper, with a boat in a tub.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "soft",
+        "M8 22H112V58H8Z"
+       ],
+       [
+        "thin",
+        "M8 34H112M8 46H112"
+       ],
+       [
+        "paper",
+        "M33 28A7 2.5 0 1 0 47 28A7 2.5 0 1 0 33 28Z"
+       ],
+       [
+        "paper",
+        "M59 40A7 2.5 0 1 0 73 40A7 2.5 0 1 0 59 40Z"
+       ],
+       [
+        "paper",
+        "M45 52A7 2.5 0 1 0 59 52A7 2.5 0 1 0 45 52Z"
+       ],
+       [
+        "cut",
+        "M20 66L100 66M97.4 64.6L100 66L97.4 67.4"
+       ],
+       [
+        "red",
+        "M108 22V58"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        74,
+        "50 metres"
+       ],
+       [
+        60,
+        14,
+        "three lanes, one distance"
+       ],
+       [
+        104,
+        16,
+        "finish"
+       ]
+      ],
+      "caption": "A pool seen from above with three lanes and one swimmer in each, at different places. An arrow under the pool marks its length of 50 metres. A line marks the finish."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The tub boat time trial",
+     "need": "The widest tub, basin or tray you have, with water about three fingers deep; a plastic bottle cap or a small folded foil boat; a straw; a ruler or measuring tape; a phone or clock that shows seconds; a helper.",
+     "steps": [
+      {
+       "t": "Measure the length of the tub on the inside, from one end to the other, in centimetres. Write it down. This is your pool."
+      },
+      {
+       "t": "Float the boat at one end. Your helper says 'go' and starts the clock. Blow steadily through the straw to drive the boat to the far end. Your helper stops the clock when the boat touches."
+      },
+      {
+       "t": "Do it three times. Write each time in seconds. Try to blow the same way each time."
+      },
+      {
+       "t": "Now a dry race. Mark a start line and a finish line 10 metres apart in a corridor or outdoors (about 15 big steps, or measure it). Walk it briskly while your helper times you."
+      }
+     ],
+     "record": [
+      {
+       "k": "tubLen",
+       "label": "Length of my tub",
+       "unit": "cm"
+      },
+      {
+       "k": "boat1",
+       "label": "Boat time, first go",
+       "unit": "s"
+      },
+      {
+       "k": "boat2",
+       "label": "Boat time, second go",
+       "unit": "s"
+      },
+      {
+       "k": "boat3",
+       "label": "Boat time, third go",
+       "unit": "s"
+      },
+      {
+       "k": "walk10",
+       "label": "My time to walk 10 metres",
+       "unit": "s"
+      }
+     ],
+     "safety": "A grown-up stays beside you whenever there is water in a bucket, tub or bath, and empties it when you finish."
+    },
+    {
+     "type": "predict",
+     "q": "The fastest women in the world swim 50 metres in a little under 24 seconds. On land, that speed is closest to…",
+     "options": [
+      "A slow walk",
+      "A gentle jog",
+      "A cyclist going downhill"
+     ],
+     "answer": 1,
+     "why": "A gentle jog: a little over 2 metres every second. Most children can run faster than the fastest swimmer on Earth can swim. That is not because swimmers are weak. They are among the fittest athletes there are. It is because of what you found in session 3: water is about 800 times as dense as air and pushes back enormously. If you guessed the cyclist, you were judging by the effort, and you were right about the effort."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Seconds taken to swim 50 metres",
+      "min": 20,
+      "max": 120,
+      "start": 60,
+      "unit": "s",
+      "show": [
+       {
+        "at": [
+         20,
+         24
+        ],
+        "say": "World-class sprinting. At 20 seconds the speed is 50 ÷ 20 = 2.5 metres a second, which is 9 kilometres an hour."
+       },
+       {
+        "at": [
+         25,
+         39
+        ],
+        "say": "A fast club racer. At 25 seconds the speed is 50 ÷ 25 = 2 metres a second, about 7 kilometres an hour."
+       },
+       {
+        "at": [
+         40,
+         59
+        ],
+        "say": "A strong, trained swimmer. At 50 seconds the speed is 50 ÷ 50 = 1 metre a second: a slow walk."
+       },
+       {
+        "at": [
+         60,
+         89
+        ],
+        "say": "A steady swimmer. At 60 seconds the speed is 50 ÷ 60, a little under 1 metre a second."
+       },
+       {
+        "at": [
+         90,
+         120
+        ],
+        "say": "A calm, easy length. At 100 seconds the speed is 50 ÷ 100 = half a metre a second. Swimming far and safely matters more than swimming fast."
+       }
+      ]
+     },
+     "do": "Pick a time, work out 50 ÷ that time in your head or on paper, and then read the words.",
+     "see": "A bigger time means a smaller speed. They pull in opposite directions: halve the time and the speed doubles. Notice how close together all human swimming speeds are. The fastest swimmer alive is only about five times as fast as a relaxed beginner."
+    },
+    {
+     "type": "know",
+     "title": "Speed is distance shared out over time",
+     "text": "Speed tells you how much distance is covered in each second, each minute or each hour. To find it, divide the distance by the time. A boat that crosses 60 centimetres in 4 seconds covers 15 centimetres in each second. Its speed is 15 centimetres per second.\n\nIn a race everyone covers the same distance, so the shortest time is the highest speed. That is why swimming needs only clocks.\n\nThe clocks are very good. Each lane ends in a touch pad that stops that lane's clock when the swimmer's hand presses it. Times are given to a hundredth of a second. The pads could measure finer, and once they did. So why stop at hundredths? The history block below tells you, and the answer is about how well a pool can be built.\n\nYour boat times were probably all different, although you tried to blow the same way. That is normal in every experiment ever done. In the next session you learn what to do about it.",
+     "unit": "sci.motion.speed"
+    },
+    {
+     "type": "math",
+     "title": "From a time to a speed",
+     "text": "Speed = distance ÷ time. Keep the units with the number: metres and seconds give metres per second. To turn metres per second into kilometres per hour, multiply by 3.6, because an hour has 3600 seconds and a kilometre has 1000 metres.",
+     "worked": [
+      {
+       "t": "A boat crosses a 60 cm tub in 4 s.",
+       "eq": "60 ÷ 4 = 15 cm per second"
+      },
+      {
+       "t": "Sravani swims 50 m in 50 s.",
+       "eq": "50 ÷ 50 = 1 m per second"
+      },
+      {
+       "t": "A sprinter swims 50 m in 25 s.",
+       "eq": "50 ÷ 25 = 2 m per second"
+      },
+      {
+       "t": "In kilometres per hour:",
+       "eq": "2 × 3.6 = 7.2 km per hour"
+      },
+      {
+       "t": "Joseph walks 10 m in 8 s.",
+       "eq": "10 ÷ 8 = 1.25 m per second"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your tub is {tubLen} cm long and your first boat took {boat1} s. What was the boat's speed?",
+       "a": "Divide the centimetres by the seconds. The answer is in centimetres per second.",
+       "hint": "Distance ÷ time."
+      },
+      {
+       "q": "You walked 10 m in {walk10} s. What is your walking speed in metres per second? Is it faster than a swimmer who does 1 m per second?",
+       "a": "10 ÷ your seconds. If you took less than 10 seconds, you walked faster than that swimmer swims.",
+       "hint": "10 ÷ your time."
+      },
+      {
+       "q": "A swimmer holds 1 m per second. How long will 400 m take, in minutes and seconds?",
+       "a": "400 seconds, which is 6 minutes and 40 seconds.",
+       "hint": "At 1 m each second, 400 m takes 400 s. How many 60s are in 400?"
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Sarah Sjöström",
+     "when": "Born 1993",
+     "where": "Salem, near Stockholm, Sweden",
+     "text": "Sarah Sjöström won her first European title at the age of 14, in 2008, in the 100 metres butterfly. In 2016 in Rio de Janeiro she won that event at the Olympics and became the first Swedish woman to win an Olympic gold medal in swimming.\n\nEarly in 2021 she slipped on ice and broke her elbow, a few months before the Tokyo Olympics. She had an operation, and still won a silver medal in Tokyo in the 50 metres freestyle. In Paris in 2024, aged 30, she won both the 50 metres and the 100 metres freestyle.\n\nShe has held world records in both butterfly and freestyle sprints. Records in the 50 metres freestyle have been broken several times since, so look up the newest one: by the time you read this, the number may have changed again.",
+     "credit": "Sprint records fall by a few hundredths of a second at a time, and each record stands on the work of earlier swimmers, coaches, and the people who time and measure."
+    },
+    {
+     "type": "history",
+     "title": "The race that was too close to call",
+     "text": "At the Munich Olympics in 1972, Gunnar Larsson of Sweden and Tim McKee of the USA finished the 400 metres individual medley in the same time to a hundredth of a second: 4 minutes 31.98 seconds. The clocks could read thousandths, so the officials looked at the third decimal place. Larsson had won by two thousandths of a second, and was given the gold medal.\n\nThen people did the sum. At racing speed a swimmer covers about 3 millimetres in two thousandths of a second. But no pool is built perfectly. The rules allow one lane to be a few centimetres longer than the next, because concrete and tiles cannot be laid more exactly than that. Larsson's lane might have been a few millimetres shorter than McKee's. Nobody could know who had really swum faster.\n\nSo the rule was changed. Swimming times are now given only to hundredths of a second, and swimmers with the same time share the place. A measurement should never claim to be finer than the thing being measured allows.",
+     "when": "1972"
+    },
+    {
+     "type": "notebook",
+     "prompt": "Page 7. Make a table with three rows for your boat: the distance, the time, and the speed you worked out for each go. Under it write your walking speed. Then answer: which of your three boat runs do you trust most, and why?",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "laps",
+   "n": 8,
+   "title": "Lengths, averages and a graph",
+   "question": "My results come out different every time. Which number is the true one?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "In session 7 your boat crossed the tub three times and gave you three different times. Racing swimmers have the same trouble. Nobody swims the same time twice. A coach wants to know: is she really getting faster, or was today just a lucky day? Today you learn the tools for answering that: counting carefully, finding an average, and drawing a graph. First, a counting puzzle. In the picture, one trip from end to end is called a length.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "soft",
+        "M10 24H110V54H10Z"
+       ],
+       [
+        "cut",
+        "M10 24H110V54H10Z"
+       ],
+       [
+        "cut",
+        "M16 34L104 34M101.4 32.6L104 34L101.4 35.4"
+       ],
+       [
+        "red",
+        "M104 44L16 44M18.6 45.4L16 44L18.6 42.6"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        30,
+        "length 1"
+       ],
+       [
+        60,
+        51,
+        "length 2"
+       ],
+       [
+        60,
+        16,
+        "a 50 m pool"
+       ],
+       [
+        60,
+        66,
+        "there and back = 100 m"
+       ]
+      ],
+      "caption": "A 50 metre pool from above. One arrow goes from the near end to the far end, marked length 1. A second arrow comes back, marked length 2. There and back is 100 metres."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Three boats, five runs each",
+     "need": "The tub and straw from session 7, the clock, a helper, a ruler, squared paper or plain paper, colour pencils, a bottle cap, and kitchen foil for two more boats.",
+     "steps": [
+      {
+       "t": "Make three boats: the bottle cap; a foil boat with a pointed front; and a foil boat with a flat, square front. Make the two foil boats about the same size."
+      },
+      {
+       "t": "Run each boat across the tub five times, timing every run. Write all fifteen times in a table: one row for each boat, five boxes in each row."
+      },
+      {
+       "t": "For each boat, add up its five times and divide the total by 5. This is the boat's average time. A calculator is fine for the dividing."
+      },
+      {
+       "t": "Draw a bar graph. Along the bottom write the three boats. Up the side mark seconds, with the same space for every second. Draw a bar for each boat as tall as its average time.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "cut",
+          "M24 8V66H112"
+         ],
+         [
+          "fill",
+          "M36 30H50V66H36Z"
+         ],
+         [
+          "fill",
+          "M62 44H76V66H62Z"
+         ],
+         [
+          "fill",
+          "M88 22H102V66H88Z"
+         ],
+         [
+          "thin",
+          "M21 54H24M21 42H24M21 30H24M21 18H24"
+         ]
+        ],
+        "text": [
+         [
+          43,
+          74,
+          "cap"
+         ],
+         [
+          69,
+          74,
+          "pointed"
+         ],
+         [
+          95,
+          74,
+          "square"
+         ],
+         [
+          10,
+          38,
+          "seconds"
+         ]
+        ],
+        "caption": "A bar graph with three bars: cap, pointed boat and square boat. The height of each bar shows the average number of seconds that boat took. The pointed boat's bar is the shortest."
+       }
+      },
+      {
+       "t": "For each boat, find its fastest and its slowest run. The gap between them is called the range. Mark it as a thin line on the top of each bar."
+      }
+     ],
+     "record": [
+      {
+       "k": "avgCap",
+       "label": "Average time, bottle cap",
+       "unit": "s"
+      },
+      {
+       "k": "avgPoint",
+       "label": "Average time, pointed boat",
+       "unit": "s"
+      },
+      {
+       "k": "avgSquare",
+       "label": "Average time, square boat",
+       "unit": "s"
+      }
+     ],
+     "safety": "A grown-up stays beside you whenever there is water in a bucket, tub or bath, and empties it when you finish."
+    },
+    {
+     "type": "predict",
+     "q": "Meenakshi's boat took 4, 5, 4, 9 and 3 seconds. On the 9-second run the boat got stuck against the side. Which number best says how long her boat usually takes?",
+     "options": [
+      "9, the biggest",
+      "5, the average of all five",
+      "4, the middle one when they are put in order"
+     ],
+     "answer": 2,
+     "why": "Put them in order: 3, 4, 4, 5, 9. The middle one is 4, and that is what her boat usually does. The average is 25 ÷ 5 = 5, which is pulled up by the one stuck run. Both are honest numbers and both have names: the average is called the mean and the middle one is called the median. When one result is far from the rest, the median is often the fairer picture. If you chose 5, you did the sum correctly. The harder question is which sum to do."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "count",
+      "items": "🏊",
+      "total": 30,
+      "pick": "The 1500 metres race in a 50 metre pool is 30 lengths. Tap one swimmer for each length and keep count."
+     },
+     "do": "Count all 30 lengths. Halfway through, ask someone to talk to you about something else for a moment, and then carry on.",
+     "see": "Losing count is easy, even for champions, who are also working at their limit. So in long races an official at the far end of each lane holds up a card that shows how many lengths are left, and a bell or whistle tells the swimmer when two lengths remain. Good counting is done with a tool and a second person. It is not left to memory."
+    },
+    {
+     "type": "know",
+     "title": "One measurement is never enough",
+     "text": "Every measurement wobbles. Your breath was a little stronger one time; the boat started a little crooked; your helper pressed the button a little late. None of that is a mistake. It is how the world is.\n\nSo people who measure do three things. They repeat the test several times. They work out a middle value: the mean (add them all, divide by how many) or the median (put them in order, take the middle one). And they look at the range, the gap between the smallest and the largest, to see how much the results wobble.\n\nThen they can compare fairly. If the pointed boat's average is 4 seconds and the square boat's is 6, and each boat wobbles by only 1 second, the pointed boat is truly faster. If both wobble by 5 seconds, you cannot tell yet, and you need more runs.\n\nA coach reads a swimmer's training log the same way. One fast day proves little. An average that creeps down over two months is real.\n\nA word about words: swimmers do not all agree on what a 'lap' is. For some it is one length of the pool, for others it is there and back. So careful people say 'lengths' and give the pool size.",
+     "unit": "math.data.sorting-and-tallies"
+    },
+    {
+     "type": "math",
+     "title": "Lengths, means and medians",
+     "text": "To find how many lengths make a distance, divide the distance by the length of the pool. To find a mean, add the numbers and divide by how many there are.",
+     "worked": [
+      {
+       "t": "1500 m in a 50 m pool:",
+       "eq": "1500 ÷ 50 = 30 lengths"
+      },
+      {
+       "t": "The same race in a 25 m pool:",
+       "eq": "1500 ÷ 25 = 60 lengths"
+      },
+      {
+       "t": "Five boat runs took 6, 4, 5, 7 and 3 seconds. Add them.",
+       "eq": "6 + 4 + 5 + 7 + 3 = 25"
+      },
+      {
+       "t": "Divide by the number of runs to get the mean.",
+       "eq": "25 ÷ 5 = 5 seconds"
+      },
+      {
+       "t": "Put them in order for the median and the range: 3, 4, 5, 6, 7.",
+       "eq": "median 5, range 7 − 3 = 4"
+      }
+     ],
+     "ask": [
+      {
+       "q": "How many lengths of a 25 m pool make 400 m?",
+       "a": "400 ÷ 25 = 16 lengths.",
+       "hint": "How many 25s make 100? Then times 4."
+      },
+      {
+       "q": "Lakshmi swims 8 lengths on Monday, 10 on Wednesday and 12 on Friday. What is her mean number of lengths?",
+       "a": "(8 + 10 + 12) ÷ 3 = 30 ÷ 3 = 10 lengths.",
+       "hint": "Add, then divide by 3."
+      },
+      {
+       "q": "Your three averages were {avgCap}, {avgPoint} and {avgSquare} seconds. Which boat was fastest? Does that fit what you learned about shape in session 3?",
+       "a": "The smallest average is the fastest boat. A pointed front usually pushes less water aside, but your own results are what count: if they disagree, write down what might have caused it.",
+       "hint": "Fastest means the least time."
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "title": "Who first drew numbers as pictures?",
+     "text": "Florence Nightingale led the nurses at a British army hospital during the Crimean War in the 1850s. She counted, month by month, what the soldiers were dying of, and found that far more died of infections caught in filthy hospitals than of wounds. Generals and ministers would not read her tables of numbers. So in 1858 she turned them into coloured diagrams in which the size of each coloured wedge showed the number of deaths. Nobody could look at them and miss the point, and they helped her win changes in how army hospitals were run.\n\nThe bar graph itself is older. William Playfair, a Scottish engineer, published the first known bar graph in 1786, to compare Scotland's trade with different countries. He also invented the line graph and, later, the pie chart.\n\nBefore them, numbers lived only in tables. Your bar graph today does what theirs did: it lets someone see in two seconds what would take two minutes to read.",
+     "when": "1786 and 1858"
+    },
+    {
+     "type": "notebook",
+     "prompt": "Page 8. Stick in or copy your table of fifteen times and your bar graph. Write the mean and the range for each boat. Then write one sentence beginning 'I am sure that…' and one beginning 'I am not yet sure that…'.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "safe",
+   "n": 9,
+   "title": "The science of staying safe",
+   "question": "Why is water dangerous even for people who can swim, and what should I do if someone is in trouble?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Everything you have learned so far has a second use: it tells you why water can hurt people. Water is deeper than it looks (session 6). It takes your warmth fast (session 5). It pushes back so hard that the best swimmer alive moves at jogging speed (session 7). And moving water carries a person along without making a sound. Look at the picture: the surface of the river looks the same all the way across. The arrows show what the water is really doing.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M4 6H116V18H4Z"
+       ],
+       [
+        "paper",
+        "M4 62H116V74H4Z"
+       ],
+       [
+        "soft",
+        "M4 18H116V62H4Z"
+       ],
+       [
+        "cut",
+        "M14 24L28 24M25.4 22.6L28 24L25.4 25.4"
+       ],
+       [
+        "cut",
+        "M14 40L62 40M59.4 38.6L62 40L59.4 41.4"
+       ],
+       [
+        "cut",
+        "M14 56L28 56M25.4 54.6L28 56L25.4 57.4"
+       ],
+       [
+        "cut",
+        "M74 30L100 30M97.4 28.6L100 30L97.4 31.4"
+       ],
+       [
+        "cut",
+        "M74 50L100 50M97.4 48.6L100 50L97.4 51.4"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        13,
+        "bank"
+       ],
+       [
+        60,
+        70,
+        "bank"
+       ],
+       [
+        40,
+        34,
+        "fastest in the middle"
+       ],
+       [
+        24,
+        50,
+        "slower at the edge"
+       ]
+      ],
+      "caption": "A river from above, flowing from left to right between two banks. Short arrows near the banks show slow water. A long arrow in the middle shows fast water."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Make a rescue line, and practise reach and throw on dry land",
+     "need": "An empty 1-litre or 2-litre plastic bottle with its cap, a rope or strong cord about 6 metres long, a towel, a cushion, and a clear stretch of floor or ground. Also a basin of water and a few scraps of paper.",
+     "steps": [
+      {
+       "t": "First the basin. Stir the water round and round with your hand, then take your hand out and wait until the top looks calm. Drop in the scraps of paper. Are they still? Moving water goes on moving long after the surface looks quiet."
+      },
+      {
+       "t": "Now the rescue line. Pour a cup of water into the bottle, so that it has some weight to carry it through the air but still floats. Screw the cap on tight. A grown-up ties one end of the rope firmly round the bottle's neck."
+      },
+      {
+       "t": "Put the cushion on the ground 4 metres away. The cushion is a person in the water. Stand on the free end of the rope so you cannot lose it. Throw the bottle underarm so that it lands just beyond the cushion, with the rope lying across it.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "soft",
+          "M50 30H116V74H50Z"
+         ],
+         [
+          "paper",
+          "M4 30H50V74H4Z"
+         ],
+         [
+          "dark",
+          "M18 26A4 4 0 1 0 26 26A4 4 0 1 0 18 26Z"
+         ],
+         [
+          "cut",
+          "M22 30V46M22 36L32 30M22 46L18 58M22 46L27 58"
+         ],
+         [
+          "fold",
+          "M32 30Q60 4 96 38"
+         ],
+         [
+          "paper",
+          "M94 36H104V41H94Z"
+         ],
+         [
+          "dark",
+          "M81 44A3 3 0 1 0 87 44A3 3 0 1 0 81 44Z"
+         ]
+        ],
+        "text": [
+         [
+          26,
+          70,
+          "you stay on land"
+         ],
+         [
+          88,
+          54,
+          "person"
+         ],
+         [
+          100,
+          30,
+          "bottle"
+         ],
+         [
+          62,
+          10,
+          "rope"
+         ]
+        ],
+        "caption": "A child standing on the bank throws a bottle tied to a rope out over the water. The bottle lands just beyond a person in the water, so the rope falls within their reach."
+       }
+      },
+      {
+       "t": "Throw ten times. Count how many throws put the rope across the cushion."
+      },
+      {
+       "t": "Now reach. Lie flat on your tummy, 1 metre from the cushion, and hold out the towel by one end so the other end touches the cushion. Feel how lying down keeps you from being pulled forward. Standing up, a pull on the towel would topple you."
+      }
+     ],
+     "record": [
+      {
+       "k": "throwsGood",
+       "label": "Throws out of 10 that put the rope across the cushion",
+       "unit": "throws"
+      }
+     ],
+     "safety": "This is dry-land practice only. Never practise rescues at real water. A real rescue is a grown-up's job: yours is to shout for help and to throw."
+    },
+    {
+     "type": "predict",
+     "q": "In real life, what does a person who is drowning usually look like?",
+     "options": [
+      "Waving both arms and shouting 'Help!'",
+      "Quiet and upright in the water, head low, mouth at the surface",
+      "Splashing loudly towards the bank"
+     ],
+     "answer": 1,
+     "why": "Quiet. In films, drowning is loud. In life it is almost always silent, and this is why people drown a few metres from others who never noticed. A person who cannot get enough air cannot shout, because breathing comes before speaking. Their arms are busy pressing down on the water to lift the mouth, so they cannot wave. If you chose the first answer, you chose what nearly everybody believes. Now you know better than most adults."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How far the person in trouble is from the bank",
+      "min": 0,
+      "max": 30,
+      "start": 2,
+      "unit": "m",
+      "show": [
+       {
+        "at": [
+         0,
+         3
+        ],
+        "say": "REACH. Shout for help first. Lie down flat, hold on to something firm, and hold out a pole, a branch, a towel, a dupatta or a cricket bat. You stay on land."
+       },
+       {
+        "at": [
+         4,
+         12
+        ],
+        "say": "THROW. Shout for help. Throw something that floats, with a rope if you have one: a closed empty bottle or jerry can, a ball, a life ring. Aim a little beyond the person. You stay on land."
+       },
+       {
+        "at": [
+         13,
+         30
+        ],
+        "say": "Too far to reach, and too far for most throws. Shout and phone for help: 112 works everywhere in India. Keep your eyes on the person and keep pointing at them so rescuers know where to go. Throw anything that floats towards them. You stay on land."
+       }
+      ]
+     },
+     "do": "Slide the person further from the bank and read what to do at each distance.",
+     "see": "The words 'you stay on land' appear every single time. Reach or throw, don't go. A frightened person in the water grabs anything near and climbs on it to reach air, and that includes a rescuer. Many drownings take two people, the second being the one who jumped in to help. Trained lifeguards enter the water only with a float held between themselves and the person."
+    },
+    {
+     "type": "know",
+     "title": "Why drowning is quiet, and why currents win",
+     "text": "In 1971 a lifeguard in New York named Frank Pia filmed real rescues at a crowded beach and studied what people in trouble actually do. He found the same pattern again and again. The person is upright, as if standing in the water. The head is tipped back and low. The mouth sinks under and comes up, and there is time only to gasp, not to call. The arms press down at the sides. The legs do not kick. This lasts only about 20 to 60 seconds before the person goes under. So a watching adult must be looking at the water the whole time, close enough to touch a young child, and not at a phone.\n\nCurrents are water on the move. A river runs fastest in the middle and on the outside of a bend, and far faster after rain, even rain that fell a long way upstream. At some sea beaches, the water that the waves pushed in flows back out through a narrow channel called a rip current. A rip can move faster than an Olympic swimmer. Nobody can win a race against it. Swimmers who know this turn and swim sideways, along the beach, until they are out of the channel, or they float and signal.\n\nCold water has its own danger. Falling suddenly into cold water makes a person gasp and breathe very fast for about a minute, without choosing to. The safest thing to do in that minute is to float on the back, ears in the water, arms and legs spread wide, and wait for the breathing to settle.\n\nAnd the rule under all the others: learning to swim happens in a pool, with a trained teacher, with a grown-up watching. Nothing in this journey replaces that. This journey makes you the person in the family who understands the water.",
+     "unit": "sci.basic-needs.staying-safe"
+    },
+    {
+     "type": "math",
+     "title": "Sixty seconds, and a race nobody wins",
+     "text": "Numbers make the safety rules easy to remember. Use the speeds you worked out in session 7.",
+     "worked": [
+      {
+       "t": "A river after rain flows at 2 m every second. In one minute a floating thing travels:",
+       "eq": "2 × 60 = 120 m"
+      },
+      {
+       "t": "A very strong swimmer manages 1.5 m per second for a short time. Swimming straight against that river, each second she is carried backwards by:",
+       "eq": "2 − 1.5 = 0.5 m"
+      },
+      {
+       "t": "Fathima landed the rope across the cushion 7 times out of 10. As a fraction:",
+       "eq": "7 out of 10 = 7/10"
+      },
+      {
+       "t": "After a week of practice she lands 9 out of 10. How many more in every 10?",
+       "eq": "9 − 7 = 2 more"
+      }
+     ],
+     "ask": [
+      {
+       "q": "You landed {throwsGood} throws out of 10. How many missed? What fraction landed?",
+       "a": "Take your number away from 10 to find the misses. The fraction that landed is your number over 10.",
+       "hint": "Hits and misses add up to 10."
+      },
+      {
+       "q": "A person can be in silent trouble for as little as 20 seconds. A grown-up looks at a phone for 1 minute. How many times as long is that?",
+       "a": "60 ÷ 20 = 3 times as long.",
+       "hint": "One minute is 60 seconds."
+      },
+      {
+       "q": "A rip current flows out at 2 m per second. How far out does it carry a swimmer in 30 seconds?",
+       "a": "2 × 30 = 60 m.",
+       "hint": "Speed × time."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "The Anchal mothers of Bangladesh, Aminur Rahman and the Centre for Injury Prevention and Research; and Saji Valasseril of Aluva",
+     "when": "From the early 2000s to today",
+     "where": "Villages of Bangladesh; the Periyar river at Aluva, Kerala",
+     "text": "In the villages of Bangladesh, where houses stand among ponds and ditches, drowning was found to be the biggest killer of small children. Most of these children drowned within a few steps of home, in the late morning, while the adults were busy with work.\n\nResearchers at the Centre for Injury Prevention and Research, Bangladesh, among them Aminur Rahman, tried something plain. A woman from the village looks after the small children of her neighbours in her own home during those busy hours, in a village crèche called an Anchal. And children old enough for school are taught to swim in a pond fenced with bamboo, by trained local teachers. They counted carefully and found that far fewer children drowned in the villages that had these. The idea has since been tried in other places, among them the Sundarbans of West Bengal.\n\nAt Aluva in Kerala, Saji Valasseril has for many years taught children and adults to swim in the Periyar river, without charging a fee.",
+     "credit": "The Anchal mothers are village women who are paid very little and almost never named in reports. The method works because of them."
+    },
+    {
+     "type": "open",
+     "q": "Should every child be taught to swim at school?",
+     "views": [
+      {
+       "who": "The World Health Organization",
+       "view": "Yes. Teaching school-age children basic swimming and water safety is one of the things it asks every country to do. It counts about three lakh deaths from drowning around the world each year, a great many of them children."
+      },
+      {
+       "who": "The American Academy of Pediatrics, a large group of children's doctors",
+       "view": "Until 2010 it advised against swimming lessons for children younger than four, partly from a worry that lessons would make parents less watchful. It changed its advice after a study led by Ruth Brenner found that young children who had taken lessons drowned less often, not more."
+      },
+      {
+       "who": "What everyone agrees on, and what is still asked",
+       "view": "No lesson makes a child 'drown-proof', and watching can never stop. What is still being worked out is how to reach children where there are no pools and few teachers. The village ponds of Bangladesh are one answer."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Page 9. Draw the three rescue pictures: reach, throw, and don't go. Under them draw what a person in trouble really looks like, so that you would know it. Write the emergency number your family would call.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "n": 10,
+   "title": "Steps down to the water",
+   "question": "Where did people in India swim and bathe long ago, and when did swimming become a sport?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Long before there were swimming pools with blue tiles, people built places to meet water. Look at the picture: wide stone steps go down on every side to a square of water. Whatever the season, and however low the water falls, the steps reach it. India has thousands of these: temple tanks, stepwells, village ponds, the ghats of the great rivers. Children learned to swim in them from parents, grandparents and older children. Today you make a timeline and you interview someone.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M10 10H110V70H10Z"
+       ],
+       [
+        "cut",
+        "M10 10H110V70H10Z"
+       ],
+       [
+        "cut",
+        "M20 18H100V62H20Z"
+       ],
+       [
+        "cut",
+        "M30 26H90V54H30Z"
+       ],
+       [
+        "soft",
+        "M40 34H80V46H40Z"
+       ],
+       [
+        "cut",
+        "M40 34H80V46H40Z"
+       ],
+       [
+        "thin",
+        "M10 10L40 34M110 10L80 34M10 70L40 46M110 70L80 46"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        42,
+        "water"
+       ],
+       [
+        60,
+        23,
+        "steps"
+       ],
+       [
+        60,
+        78,
+        "a tank seen from above"
+       ]
+      ],
+      "caption": "A square tank seen from above. Three rings of steps go down on all four sides to a rectangle of water in the middle."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A water timeline and a water interview",
+     "need": "A long strip of paper (tape two or three sheets end to end), a ruler, a pencil and colour pencils. An older person to talk to: a grandparent, a neighbour, an aunt or uncle, in person or on the phone.",
+     "steps": [
+      {
+       "t": "Draw a line along the strip. Mark the right-hand end 'now'. Measure 2 cm back for every 10 years and mark 1950, 1900 and 1850. You will need a 'long, long ago' arrow at the left-hand end, because some of today's dates will not fit on any strip of paper."
+      },
+      {
+       "t": "As you go through this session, add each date with a small drawing: 1912, 1926, 1927, 1952, 1959 and the others."
+      },
+      {
+       "t": "Now the interview. Ask the older person: Where did you first go into water as a child? Who taught you to swim, or why did nobody? Who was allowed to use that water, and who was not? What has changed there since?"
+      },
+      {
+       "t": "Write their answers in their own words. Add the year they learned to swim, or were your age, to your timeline."
+      }
+     ],
+     "record": [
+      {
+       "k": "elderWater",
+       "label": "Where my older person first met water (river, pond, tank, well, sea, pool…)",
+       "unit": ""
+      },
+      {
+       "k": "elderYear",
+       "label": "About which year that was",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Swimming has been in the modern Olympic Games since they began in 1896. When were women first allowed to swim in them?",
+     "options": [
+      "1896, from the beginning",
+      "1912",
+      "1948"
+     ],
+     "answer": 1,
+     "why": "1912, in Stockholm, sixteen years after the men. The first winner was Fanny Durack of Australia, in the 100 metres freestyle, with her friend and rival Mina Wylie second. The two of them nearly did not go at all. Their own swimming association had a rule against women racing where men could watch, and at first no money was offered to send them. The public protested, the rule was dropped, and families and supporters raised the fares."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Slide along the years (a minus sign means BCE)",
+      "min": -2600,
+      "max": 2030,
+      "start": 1900,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         -2600,
+         -1500
+        ],
+        "say": "About 2500 BCE: the Great Bath is built at Mohenjo-daro, a city of the Harappan people beside the river Indus. A brick tank about 12 m long, 7 m wide and 2.4 m deep, made watertight with a layer of natural tar."
+       },
+       {
+        "at": [
+         -1499,
+         999
+        ],
+        "say": "Through these centuries, tanks, wells and river steps are built all over the subcontinent, and old Tamil and Sanskrit poems describe people bathing and playing in rivers and tanks. About 250 BCE, far away, Archimedes writes On Floating Bodies."
+       },
+       {
+        "at": [
+         1000,
+         1799
+        ],
+        "say": "In the 1000s, Queen Udayamati has the great stepwell Rani ki Vav built at Patan in Gujarat. In the 1600s, under the Nayak rulers of Madurai, the huge Teppakulam tank is dug, filled from the river Vaigai."
+       },
+       {
+        "at": [
+         1800,
+         1899
+        ],
+        "say": "1844: Flying Gull and Tobacco swim an overarm stroke in London. 1875: Matthew Webb is the first person known to swim the English Channel. 1896: swimming is in the first modern Olympics, in the open sea, for men only."
+       },
+       {
+        "at": [
+         1900,
+         1949
+        ],
+        "say": "1912: women swim at the Olympics. 1926: Gertrude Ederle swims the Channel. 1927: at Mahad, Dr B. R. Ambedkar leads thousands of people to drink from a public tank that had been kept from them."
+       },
+       {
+        "at": [
+         1950,
+         1999
+        ],
+        "say": "1952: Dolly Nazir and Arati Saha swim for India at the Helsinki Olympics. 1959: Arati Saha swims the Channel. 1972: Murlikant Petkar wins India's first Paralympic gold medal, in swimming."
+       },
+       {
+        "at": [
+         2000,
+         2030
+        ],
+        "say": "2004: Bula Choudhury swims the Palk Strait. 2017: Kanchanmala Pande wins at the World Para Swimming Championships. 2024: Dhinidhi Desinghu of Bengaluru swims at the Paris Olympics aged 14."
+       }
+      ]
+     },
+     "do": "Slide slowly from the far left to today. Stop at each change of words and add anything new to your paper timeline.",
+     "see": "The slider is squashed: the first stop covers more than a thousand years and the last stop covers thirty. Most of the history of people and water left no dates at all, because it happened in villages, to people nobody wrote about."
+    },
+    {
+     "type": "know",
+     "title": "Tanks, stepwells and ghats",
+     "text": "The Great Bath of Mohenjo-daro, in what is now Pakistan, is about 4500 years old and is among the oldest public water tanks known anywhere. Steps lead down into it at both ends.\n\nA stepwell is a well with a staircase built down into the earth, so that people can walk to the water whether it stands high after the monsoon or low in summer. Rani ki Vav at Patan in Gujarat, built in the 1000s for Queen Udayamati in memory of her husband King Bhima, goes down seven levels and has hundreds of carved figures on its walls. It is on the 100-rupee note.\n\nIn the South, nearly every old temple has a tank beside it, called a kulam in Tamil and Malayalam, a kalyani or pushkarini in Kannada, a koneru in Telugu. The tanks store rain, refill the wells around them, and cool the air. Some hold a float festival once a year, when the deities are taken across the water on a decorated raft. In Kerala's villages, the family pond and the temple pond were where children learned to swim.\n\nHere is a hard truth that belongs in this history. For centuries many tanks, wells and ghats were closed to people of the oppressed castes, many of whom today call themselves Dalits. Water that was 'public' was not for everyone. On 20 March 1927, at Mahad in Maharashtra, Dr B. R. Ambedkar led thousands of people to the Chavdar tank, and they drank from it. The right to water, and to swim in it, had to be fought for.",
+     "unit": "sci.water.water-sources-and-uses"
+    },
+    {
+     "type": "math",
+     "title": "Sums on a timeline",
+     "text": "To find how long ago something happened, subtract its year from this year. To find the gap between two events, subtract the earlier year from the later one. For years BCE, add the BCE number to the CE year.",
+     "worked": [
+      {
+       "t": "Women first swam at the Olympics in 1912, men in 1896. The gap:",
+       "eq": "1912 − 1896 = 16 years"
+      },
+      {
+       "t": "From Gertrude Ederle's Channel swim (1926) to Arati Saha's (1959):",
+       "eq": "1959 − 1926 = 33 years"
+      },
+      {
+       "t": "The Great Bath was built about 2500 BCE. How long before the year 2000 CE?",
+       "eq": "2500 + 2000 = about 4500 years"
+      },
+      {
+       "t": "On your strip, 2 cm stands for 10 years. How long would the strip need to be to reach back 4500 years?",
+       "eq": "4500 ÷ 10 × 2 = 900 cm = 9 metres"
+      }
+     ],
+     "ask": [
+      {
+       "q": "How many years passed between the Mahad march of 1927 and Arati Saha's Channel swim in 1959?",
+       "a": "1959 − 1927 = 32 years.",
+       "hint": "Later year minus earlier year."
+      },
+      {
+       "q": "Rani ki Vav was built around 1060. About how old is it now?",
+       "a": "Take 1060 away from this year. It is a little under a thousand years old.",
+       "hint": "This year − 1060."
+      },
+      {
+       "q": "Your older person said about {elderYear}. How many years ago was that?",
+       "a": "This year minus their year.",
+       "hint": "Subtract."
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "title": "How swimming became a sport",
+     "text": "People have always swum, to fish, to cross rivers, to wash, to play. Racing with rules and clocks is recent. Swimming clubs and indoor baths spread through British cities in the 1800s, and the British carried the club habit to the port cities of India, where some of the first clubs admitted only Europeans.\n\nThe first modern Olympic Games, in Athens in 1896, held the swimming races in the cold open sea, with boats taking the swimmers out to the start. A pool was first used at the London Games of 1908. Lanes marked with ropes, starting blocks, goggles and touch pads all came later, one at a time.\n\nAmong the women in India's team at the Helsinki Olympics of 1952 were two swimmers: Dolly Nazir of Bombay and Arati Saha of Calcutta, who was eleven years old. You will meet her again in the next session.",
+     "when": "1800s to 1952"
+    },
+    {
+     "type": "open",
+     "q": "What was the Great Bath for?",
+     "views": [
+      {
+       "who": "John Marshall, who directed the excavations at Mohenjo-daro in the 1920s",
+       "view": "A place for ritual bathing, like the tanks beside later temples. He noticed how carefully it was built and that it stood on the high mound with the city's grandest buildings."
+      },
+      {
+       "who": "Jonathan Mark Kenoyer, an archaeologist who has worked on Harappan cities for decades",
+       "view": "Most scholars agree it was used for special religious occasions, but this is a judgment from the building, not from any record."
+      },
+      {
+       "who": "What nobody can know yet",
+       "view": "The Harappan people left writing on seals, and nobody has been able to read it. Until someone can, we cannot ask them. Did children ever splash in it? It was deep enough to swim in. We do not know."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Page 10. Fold your timeline and stick one end into your book so it opens out. On the facing page write up your interview: who you spoke to, where they met water, and one thing they said that surprised you.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "people",
+   "n": 11,
+   "title": "Across the sea",
+   "question": "Who were the first women to swim across a sea, and what did it take?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Between England and France lies a strip of sea called the English Channel. At its narrowest it is about 34 kilometres across. The water is cold, around 15 to 18 degrees even at the end of summer, and the tide runs along it like a river, one way for about six hours and then the other way for about six hours. A swimmer may not touch the boat that goes beside her, not once. For a hundred and fifty years this has been the swim by which long-distance swimmers measure themselves. Look at the picture: why is the swimmer's path not straight?",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M4 4H116V14Q60 20 4 12Z"
+       ],
+       [
+        "paper",
+        "M4 76H116V66Q60 60 4 68Z"
+       ],
+       [
+        "soft",
+        "M4 12Q60 20 116 14V66Q60 60 4 68Z"
+       ],
+       [
+        "fold",
+        "M60 63V17"
+       ],
+       [
+        "red",
+        "M60 63C92 54 92 44 60 40C28 36 28 26 60 17"
+       ],
+       [
+        "cut",
+        "M96 30L112 30M109.4 28.6L112 30L109.4 31.4"
+       ],
+       [
+        "cut",
+        "M24 50L8 50M10.6 51.4L8 50L10.6 48.6"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        9,
+        "England"
+       ],
+       [
+        60,
+        74,
+        "France"
+       ],
+       [
+        100,
+        24,
+        "tide"
+       ],
+       [
+        20,
+        44,
+        "tide"
+       ],
+       [
+        74,
+        30,
+        "34 km straight"
+       ]
+      ],
+      "caption": "The English Channel, with England at the top and France at the bottom. A dashed straight line joins the two coasts. The swimmer's real path is a long S-shaped curve, pushed one way and then the other by the tide."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Plot a Channel swim on squared paper",
+     "need": "A sheet of squared paper (or draw a grid of squares, 14 across and 14 up), a pencil, a red pencil, and a piece of string.",
+     "steps": [
+      {
+       "t": "Mark a dot in the middle of the bottom line. This is France. The top line is England, 12 squares away. Each square is about 3 kilometres."
+      },
+      {
+       "t": "Your swimmer swims 1 square towards England every hour. For the first 6 hours the tide also carries her half a square to the right every hour. Plot her place after each hour: up 1, right half. Join the dots."
+      },
+      {
+       "t": "The tide turns. For the next 6 hours it carries her half a square to the left every hour. Plot those six hours: up 1, left half. Join the dots in red."
+      },
+      {
+       "t": "She swam 'straight ahead' the whole time. Where did she land? Lay the string along her real path, then straighten it against the squares to measure how long the path was."
+      },
+      {
+       "t": "Try again with a slower swimmer: half a square towards England each hour, and the same tide. How many hours does she need, and what shape is her path now?"
+      }
+     ],
+     "record": [
+      {
+       "k": "pathSquares",
+       "label": "The length of my swimmer's real path",
+       "unit": "squares"
+      },
+      {
+       "k": "slowHours",
+       "label": "Hours the slower swimmer needed",
+       "unit": "hours"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Arati Saha swam about 42 miles to cross a sea that is 21 miles wide. Why so far?",
+     "options": [
+      "She lost her way in the dark",
+      "The tide carried her sideways, first one way and then the other",
+      "The rules make swimmers zigzag"
+     ],
+     "answer": 1,
+     "why": "The tide. You have just drawn it. A swimmer points herself at the far coast, and the moving water slides her sideways all the while. A fast swimmer is across before the tide has turned many times, and her path is a gentle S. A slower swimmer is carried up and down again and again and covers far more water. The pilot in the boat beside her plans the start time so that the last tide pushes her towards the land and not past it."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M4 4H116V14Q60 20 4 12Z"
+       ],
+       [
+        "paper",
+        "M4 76H116V66Q60 60 4 68Z"
+       ],
+       [
+        "soft",
+        "M4 12Q60 20 116 14V66Q60 60 4 68Z"
+       ],
+       [
+        "fold",
+        "M60 63V17"
+       ],
+       [
+        "dark",
+        "M57.5 63A2.5 2.5 0 1 0 62.5 63A2.5 2.5 0 1 0 57.5 63Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        9,
+        "England"
+       ],
+       [
+        60,
+        74,
+        "France"
+       ]
+      ],
+      "moves": [
+       {
+        "item": 4,
+        "path": "M60 63C92 54 92 44 60 40C28 36 28 26 60 17",
+        "dur": 8,
+        "loop": true
+       }
+      ],
+      "caption": "A swimmer, shown as a dot, crosses from France at the bottom to England at the top. The tide carries her to the right for the first half and back to the left for the second half, so her path is an S."
+     },
+     "do": "Watch the dot cross. Point to the place where the tide turns.",
+     "see": "The dot never swims sideways on purpose. Every bit of sideways movement is the sea's doing. The swimmer's own speed and the water's speed add together, and the path you see is the sum.",
+     "wish": "Two sliders: the swimmer's speed and the strength of the tide. The dot crosses and leaves a trail, and a readout shows the hours taken and the kilometres really swum. A slow swimmer in a strong tide traces a long zigzag; a fast one traces a gentle S."
+    },
+    {
+     "type": "people",
+     "who": "Arati Saha",
+     "when": "1940 to 1994",
+     "where": "Calcutta (now Kolkata), West Bengal",
+     "text": "Arati Saha learned to swim as a small child at a bathing ghat on the river Hooghly in Calcutta, and was soon winning races. In 1952, not yet twelve years old, she swam the 200 metres breaststroke for India at the Helsinki Olympics, the youngest member of the team.\n\nThe swimmer Brojen Das, from what is now Bangladesh, was the first Asian to swim the Channel, in 1958. He encouraged her to try. Her first attempt, on 27 August 1959, went wrong from the beginning: her pilot boat came late, she missed the best of the tide, and a current stopped her a few miles from the English coast after she had already swum about forty miles.\n\nShe tried again one month later. On 29 September 1959 she walked into the sea at Cape Gris-Nez in France and came ashore at Sandgate in England 16 hours and 20 minutes later, having swum about 42 miles. She was 19, and the first Asian woman to swim the English Channel. The next year she became the first Indian sportswoman to be given the Padma Shri.",
+     "credit": "Mihir Sen, the first Indian to swim the Channel (1958), and Brojen Das had shown that it could be done. Money for her journey had to be raised from supporters, and her manager, Dr Arun Gupta, organised the trip. The pilots, the boat crew and the people who fed her through the night are not named in most tellings."
+    },
+    {
+     "type": "people",
+     "who": "Gertrude Ederle",
+     "when": "1905 to 2003",
+     "where": "New York, USA",
+     "text": "Before 1926 five men had swum the Channel, and some newspapers said plainly that no woman ever would. Gertrude Ederle, the daughter of a butcher in New York, had already won a gold and two bronze medals at the Paris Olympics of 1924.\n\nOn 6 August 1926, in rough weather, she swam from France to England in about fourteen and a half hours. She was the first woman to cross, and she was also faster than every man before her, beating the best of their times by nearly two hours. She swam front crawl, the stroke you met in session 4.\n\nMeasles in childhood had damaged her hearing, and by the 1940s she had lost most of it. She spent many years teaching deaf children to swim.",
+     "credit": "Her record was a shock to people who had argued that women's bodies were too weak for sport. The argument did not end, but after 1926 it had to be made against the evidence."
+    },
+    {
+     "type": "people",
+     "who": "Bula Choudhury; and India's women Olympians in the pool",
+     "when": "Bula Choudhury was born in 1970",
+     "where": "Hooghly, West Bengal; Bengaluru; Ahmedabad",
+     "text": "Bula Choudhury comes from Hooghly district in West Bengal. She swam the English Channel in 1989 and again in 1999. In 2004 she swam the Palk Strait from Talaimannar in Sri Lanka to Dhanushkodi in Tamil Nadu, in nearly fourteen hours. In 2005 she became known as the first woman to have swum sea channels off five continents.\n\nIn the racing pool, Bengaluru has been the home of many of India's best. Nisha Millet swam at the Sydney Olympics in 2000 and Shikha Tandon at Athens in 2004. Maana Patel of Ahmedabad swam backstroke at the Tokyo Olympics, held in 2021. In 2024 Dhinidhi Desinghu of Bengaluru swam the 200 metres freestyle in Paris at the age of 14, the youngest athlete India sent to those Games.",
+     "credit": "India has not yet won an Olympic medal in swimming. Each of these swimmers trained with few long pools and little money, and each one made the road a little easier for the next."
+    },
+    {
+     "type": "people",
+     "who": "Murlikant Petkar, Kanchanmala Pande and Bhakti Sharma",
+     "when": "1972, 2017 and 2015",
+     "where": "Maharashtra; Rajasthan",
+     "text": "Murlikant Petkar, a soldier and boxer from Sangli district in Maharashtra, was hit by bullets in the war of 1965 and could no longer use his legs. He took up swimming. At the Heidelberg Paralympics in 1972 he won the 50 metres freestyle in 37.33 seconds, a world record then. It was India's first Paralympic gold medal in any sport.\n\nKanchanmala Pande of Amravati in Maharashtra is blind. In December 2017 in Mexico City she won the 200 metres medley in her class at the World Para Swimming Championships, and was reported as the first Indian to win a gold medal there. How does a swimmer who cannot see know that the wall is coming at racing speed? A helper called a tapper stands at the end of the lane with a long pole that has a soft ball on its tip, and taps the swimmer on the head or back at exactly the right moment. The swimmer and the tapper practise together for years.\n\nBhakti Sharma of Udaipur in Rajasthan was taught and coached by her mother, Leena Sharma. On 10 January 2015 she swam 2.25 kilometres in the sea off Antarctica, in water of 1 degree Celsius, in a little over 41 minutes. Remember session 5: water takes heat about twenty-five times as fast as air. She trained her body for years to bear it, with a rescue team beside her.",
+     "credit": "Para swimmers in India have sometimes had to pay for their own travel to the events at which they won medals for the country. Tappers and coaches are almost never named."
+    },
+    {
+     "type": "open",
+     "q": "In the very longest, coldest swims, are women as fast as men, or faster?",
+     "views": [
+      {
+       "who": "Beat Knechtle, a Swiss doctor and researcher, and his colleagues",
+       "view": "They compared the times of women and men in several famous long open-water swims. In some of them the women were, on average, as fast as the men or faster, although men are faster in every pool race."
+      },
+      {
+       "who": "A common explanation",
+       "view": "Women on average carry a little more fat under the skin, which helps a body float and keeps heat in. Long cold swims reward floating and warmth more than they reward raw power. This is a likely reason, not a proven one."
+      },
+      {
+       "who": "A caution from people who work with such numbers",
+       "view": "Far fewer women than men take part in these swims, and those who do may be an unusually strong group. Averages from small, different groups are hard to compare fairly. Remember session 8: one set of numbers is not yet the truth."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Page 11. Stick in your squared-paper Channel crossing. Then choose one swimmer from today and write her or his page: where they came from, what they did, the year, and what was hardest. Add them to your timeline.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "book",
+   "n": 12,
+   "title": "One length, everything at once",
+   "question": "What have I learned from the water, and how do I keep my family safe and my swimming growing?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Picture one swimmer swimming one length. The water holds her up, pushes back on her, and pushes her forward, all at once. Her heart, her lungs, her eyes and her ears are all doing what you have measured in the last eleven sessions. Today you finish your book with two things that will really be used: a water-safety card for your family, and a log of your own measurements.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "soft",
+        "M4 26H116V72H4Z"
+       ],
+       [
+        "thin",
+        "M4 26H116"
+       ],
+       [
+        "paper",
+        "M30 30Q60 24 96 30Q60 38 30 30Z"
+       ],
+       [
+        "dark",
+        "M96 28A4 4 0 1 0 104 28A4 4 0 1 0 96 28Z"
+       ],
+       [
+        "cut",
+        "M60 50L60 38M58.6 40.6L60 38L61.4 40.6"
+       ],
+       [
+        "red",
+        "M104 44L84 44M86.6 45.4L84 44L86.6 42.6"
+       ],
+       [
+        "cut",
+        "M44 14L20 14M22.6 15.4L20 14L22.6 12.6"
+       ],
+       [
+        "cut",
+        "M76 14L104 14M101.4 12.6L104 14L101.4 15.4"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        58,
+        "water pushes up"
+       ],
+       [
+        100,
+        52,
+        "drag"
+       ],
+       [
+        26,
+        8,
+        "hand pushes water"
+       ],
+       [
+        92,
+        8,
+        "she goes forward"
+       ]
+      ],
+      "caption": "A swimmer at the surface with four arrows: the water pushing her up from below, drag pushing back on her head, her hand pushing water backwards, and her body moving forwards."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Make your family's water-safety card",
+     "need": "A piece of card or thick paper about the size of a postcard (or bigger for a wall), a ruler, pens, and everyone who lives in your home for ten minutes.",
+     "steps": [
+      {
+       "t": "Walk through your home and the places you go, and list every place where there is water deep enough to cover a small child's face: buckets, a drum or tank, a bath, a well, a pond, a canal, the beach, a pool. A toddler can drown in a bucket, so buckets count."
+      },
+      {
+       "t": "On the top half of the card write 'Our water places' and your list. Beside each, write what your family does about it: 'bucket emptied after the bath', 'tank lid kept shut', 'nobody at the pond without a grown-up'."
+      },
+      {
+       "t": "On the bottom half write your rules. Use your own words, and keep the science in them. For example: 1. Never near water alone. 2. A grown-up watching, close enough to touch. 3. Water is deeper than it looks: go in feet first. 4. Shivering means get out. 5. No breath-holding games. 6. Reach or throw, don't go. 7. Life jackets on every boat."
+      },
+      {
+       "t": "At the bottom write the emergency number, 112, and the name and phone number of the nearest grown-up who can swim."
+      },
+      {
+       "t": "Read the card aloud to your family. Ask each person to add one thing or change one thing. Then put it where everyone will see it, and keep your bottle-and-rope rescue line from session 9 near your nearest water place."
+      }
+     ],
+     "record": [
+      {
+       "k": "waterPlaces",
+       "label": "How many water places we found",
+       "unit": "places"
+      }
+     ],
+     "safety": "The card is a reminder for the whole family. It does not make any water safe by itself."
+    },
+    {
+     "type": "try",
+     "title": "Start your swimming log",
+     "need": "Your swimming book, a ruler and a pencil.",
+     "steps": [
+      {
+       "t": "Rule a page with the title 'My measurements'. Copy in your own numbers from this journey: spoons of salt for the egg (session 1), the volume of your stone (session 2), your heartbeats and breaths in a minute and the size of your breath (session 5), your walking speed (session 7), your best boat's average time (session 8), your throws out of 10 (session 9)."
+      },
+      {
+       "t": "Choose two of them to measure again today. Write the new numbers beside the old ones. Have they changed? Should they have?"
+      },
+      {
+       "t": "Rule a second page with the title 'My lessons'. Make six columns: the date; who taught me; what I practised; how many lengths or widths; my heartbeats in a minute afterwards; how it felt."
+      },
+      {
+       "t": "If you already have lessons with a trained teacher, fill in the first line after your next lesson. If you do not yet, write on the first line the name of a pool or a teacher your family could ask about."
+      }
+     ],
+     "record": [
+      {
+       "k": "remeasured",
+       "label": "One number I measured again today",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Your friend slips into a pond and is 4 metres from the bank. You have just learned a great deal about water. What do you do first?",
+     "options": [
+      "Jump in: I understand buoyancy now",
+      "Shout for a grown-up and throw something that floats",
+      "Run home to fetch your swimming book"
+     ],
+     "answer": 1,
+     "why": "Shout, and throw. Knowing the science is exactly why you do not jump in. You know that a frightened person climbs on anything near, that water is deeper and colder than it looks, and that a child cannot tow another child. Shouting brings adults. A floating bottle, ball or can gives your friend something to hold while they come. Staying on land and keeping your eyes on your friend is the brave thing and the clever thing."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "soft",
+        "M4 30H116V70H4Z"
+       ],
+       [
+        "thin",
+        "M4 30H116"
+       ],
+       [
+        "cut",
+        "M6 22V70M114 22V70"
+       ],
+       [
+        "paper",
+        "M8 36Q20 33 32 36Q20 39 8 36Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        78,
+        "one length"
+       ],
+       [
+        60,
+        14,
+        "push, glide, stroke"
+       ]
+      ],
+      "moves": [
+       {
+        "item": 3,
+        "path": "M20 36L100 36",
+        "dur": 6,
+        "loop": true
+       }
+      ],
+      "caption": "A swimmer pushes off the wall on the left and glides across the pool to the wall on the right in a long, narrow streamline."
+     },
+     "do": "Watch one length. As the swimmer crosses, say aloud one thing from each session that is happening to her: floating (1), the upward push (2), drag (3), the stroke (4), breath and heart (5), light and sound (6), speed (7), counting (8), safety (9), history (10) and the people who came before (11).",
+     "see": "You could not have said those things twelve sessions ago. Nothing in the pool has changed. What you see in it has."
+    },
+    {
+     "type": "know",
+     "title": "What the water taught",
+     "text": "Go back over the big ideas, because you will meet every one of them again outside the pool.\n\nWeight for size decides what floats, in water and in air: it is why a hot-air balloon rises. The upward push of a fluid carries ships and submarines. Drag that grows with the square of the speed shapes fishes, boats, cars and aeroplanes. 'Every push has a push back' moves rockets as well as swimmers. Light bending between water and air is how spectacles and cameras work. Measuring several times and taking an average is how all of science decides what to believe.\n\nAnd there is a larger question about us. Human babies are not born able to swim. We must be taught, by someone patient, a little at a time. Many other mammals, dogs and elephants among them, swim without being taught. Yet people everywhere are drawn to water and have made it part of their work, their worship and their play. Why we are like this is not settled, as the next block shows.\n\nOne thing is settled. The skill itself, floating, breathing, moving, is learned in the water with a trained teacher, with a grown-up watching. Your book has taught your head. A teacher will teach your body.",
+     "unit": "sci.evolution.human-origins"
+    },
+    {
+     "type": "math",
+     "title": "Planning with your log",
+     "text": "A log turns into a plan when you do a little arithmetic on it.",
+     "worked": [
+      {
+       "t": "Anjali has two lessons a week for 12 weeks.",
+       "eq": "2 × 12 = 24 lessons"
+      },
+      {
+       "t": "Each lesson is 45 minutes. Time in the water altogether:",
+       "eq": "24 × 45 = 1080 minutes = 18 hours"
+      },
+      {
+       "t": "In her first lesson she swims 2 widths of 10 m. In her last, 12 widths.",
+       "eq": "12 × 10 − 2 × 10 = 100 m further"
+      },
+      {
+       "t": "Her heartbeats afterwards were 130, 126, 124 and 120 a minute over four weeks. The mean:",
+       "eq": "(130 + 126 + 124 + 120) ÷ 4 = 125"
+      }
+     ],
+     "ask": [
+      {
+       "q": "If you had one lesson a week for a whole year of 52 weeks, and missed 6, how many lessons is that?",
+       "a": "52 − 6 = 46 lessons.",
+       "hint": "Subtract the missed ones."
+      },
+      {
+       "q": "A pool is 25 m long. A swimmer's log shows 4, 6, 6 and 8 lengths in four lessons. How many metres altogether?",
+       "a": "4 + 6 + 6 + 8 = 24 lengths, and 24 × 25 = 600 m.",
+       "hint": "Add the lengths first."
+      },
+      {
+       "q": "You found {waterPlaces} water places. If your family checks each one once a day, how many checks is that in a week?",
+       "a": "Multiply your number by 7.",
+       "hint": "7 days in a week."
+      }
+     ]
+    },
+    {
+     "type": "open",
+     "q": "Why are humans so drawn to water? Did our ancestors once live partly in it?",
+     "views": [
+      {
+       "who": "Elaine Morgan, a Welsh writer, in her book The Descent of Woman (1972), building on the biologist Alister Hardy (1960)",
+       "view": "Perhaps our ancestors spent a long period wading, diving and gathering food at the water's edge. She pointed to our bare skin, the layer of fat under it, and our control of our breath. She also asked why the usual story of human origins talked only about men hunting, and never about what women and children were doing."
+      },
+      {
+       "who": "Most scientists who study human fossils, such as the anthropologist John Langdon, who examined the idea in detail in 1997",
+       "view": "Not convinced. Each of those features can be explained in other ways, the idea is too loose to test, and no fossils show a water-living stage."
+      },
+      {
+       "who": "Where it stands",
+       "view": "Nearly all researchers reject a water-living stage. Many do now agree that shores, lakes and rivers, and the shellfish and fish found there, mattered a great deal to early humans. Morgan's question about who gets left out of the story changed how the story is told."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Stick or copy your family's water-safety card into your book, and ask each person at home to sign under it.",
+     "kind": "write"
+    },
+    {
+     "type": "notebook",
+     "prompt": "The last page. Write three questions about water or swimming that you still cannot answer. Then turn back to page 1 and read what you wrote about why things float. Would you change it now? Write the new sentence beside the old one, and do not rub the old one out.",
+     "kind": "write"
+    }
+   ]
+  }
+ ],
+ "book": {
+  "title": "My Swimming Book",
+  "closing": "By the end your child has a book of about twenty pages in their own hand: a floating and sinking chart and the salt their egg needed, the volume of a stone measured with water, three shapes raced through a bucket, the four parts of a stroke, their own heartbeat, breathing and the size of one breath, a bent pencil and a coin brought back by light, speeds worked out from their own timings, a table of fifteen runs with averages and a bar graph, the three rescue pictures, a fold-out timeline with an interview of an older person, a Channel crossing plotted on squared paper, and a page for a swimmer who is seldom remembered. They finish with two real things: a water-safety card the whole family has signed, and a swimming log that begins with their own measurements and is ready for lessons with a trained teacher. They also have a list of questions that nobody has answered yet."
+ }
+}

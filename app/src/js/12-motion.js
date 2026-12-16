@@ -151,7 +151,7 @@ function motionLerp(a, b, t) {
 const MOKEPT = new WeakMap(),
   MOLAST = new WeakMap();
 const motionVals = (el) =>
-  Object.fromEntries([...el.querySelectorAll("input[type=range]")].map((r) => [r.name, +r.value]));
+  Object.fromEntries([...el.querySelectorAll("input[type=range]")].map((r) => [r.name, +(+r.value).toFixed(2)]));
 // the picture and the sentence under it, for the sliders as they stand now
 function motionPaint(el) {
   const p = JSON.parse(el.dataset.p),
@@ -168,7 +168,7 @@ function motionSim(p, says) {
     rows = sl
       .map(
         ([n, lab, [lo, hi, st], u]) =>
-          `<label class="morow"><span>${esc(lab)}</span><input type="range" name="${n}" min="${lo}" max="${hi}" step="${hi - lo > 20 ? 1 : (hi - lo) / 40}" value="${st}"><b>${st}${u}</b></label>`,
+          `<label class="morow"><span>${esc(lab)}</span><input type="range" name="${n}" min="${lo}" max="${hi}" step="${Number.isInteger(lo) && Number.isInteger(hi) ? 1 : (hi - lo) / 40}" value="${st}"><b>${st}${u}</b></label>`,
       )
       .join("");
   return `<div class="mosim" data-p="${esc(JSON.stringify(p))}"><svg class="cdsvg" viewBox="-2 -2 ${(p.w || 120) + 4} ${(p.h || 80) + 4}" role="img" aria-label="${esc(says || "")}"></svg>${rows}<p class="mosay" aria-live="polite"></p>${M.keep ? `<button class="btn soft sm" data-act="mokeep">Keep this path to compare</button>` : ""}</div>`;
@@ -209,7 +209,7 @@ function motionInput(e) {
   if (!el || e.target.type !== "range") return;
   const p = JSON.parse(el.dataset.p),
     u = MOSIM[p.k].sliders(p).find((s) => s[0] === e.target.name)[3];
-  e.target.nextElementSibling.textContent = e.target.value + u;
+  e.target.nextElementSibling.textContent = +(+e.target.value).toFixed(2) + u;
   motionPaint(el);
 }
 Object.assign(ACT, {

@@ -1,0 +1,3931 @@
+{
+ "id": "classicaldance",
+ "name": "Indian classical dances",
+ "for": [
+  "Dance"
+ ],
+ "match": [
+  "kathak",
+  "odissi",
+  "kuchipudi",
+  "kathakali",
+  "mohiniyattam",
+  "manipuri",
+  "sattriya",
+  "classical dance",
+  "folk dance",
+  "dance"
+ ],
+ "about": "Twelve sittings that set India's classical dances side by side (Kathak, Odissi, Kuchipudi, Kathakali, Mohiniyattam, Manipuri and Sattriya, with Koodiyattam and the community dances around them) and open up what lies behind them: balance and spinning, the heart and breath, the maths of rhythm cycles and circles, the sound of drums and bells, how a face carries a feeling, the chemistry of colour, and an honest history of the people who kept each dance alive. A dance teacher teaches the steps; here your child tests, measures, counts and asks, with things found at home, and ends by composing a short dance-story with a written score.",
+ "sessions": [
+  {
+   "id": "family",
+   "n": 1,
+   "title": "Eight dances, one big family",
+   "question": "Kathak spins, Kathakali glares and Manipuri glides. Are they really the same kind of thing?",
+   "minutes": 25,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at the map. Each dot is a dance that grew up in one part of India: Kathak in the north, Odissi in Odisha, Kuchipudi in Andhra Pradesh, Bharatanatyam in Tamil Nadu, Kathakali and Mohiniyattam in Kerala, Manipuri in Manipur and Sattriya in Assam. They look very different. One spins, one sways, one paints the face green. Over twelve sittings you will find out what they share, how they differ, and the science, maths and history hidden inside them. A dance teacher teaches the steps. This journey is about what lies behind the steps.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 108,
+      "items": [
+       [
+        "paper",
+        "M30.8 11.9L41.6 8.5L48.8 18.7L56 26.5L53.1 31.3L66.8 36.4L81.2 39.1L81.9 34.3L84.8 38.1L95.6 37.7L102.8 29.9L113.6 33.3L107.1 39.1L105 45.9L100.3 47.6L99.2 54.4L96.3 49L92.7 49L94.9 43.5L87.7 43.2L82.3 46.6L84.1 55.4L77.6 56.1L75.8 60.5L70.4 62.9L60.7 72.1L53.1 76.5L53.1 84.3L51.7 94.2L48.8 97.9L43.4 101.7L39.8 98.6L36.2 90.1L33.7 85L29 74.8L26.5 64.6L26.1 57.8L19.6 58.5L12.8 53.4L11 49.3L20 45.9L16.4 39.1L16.4 34L25.4 25.5L32.6 20.4Z"
+       ],
+       [
+        "dark",
+        "M54.4 38.1a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+       ],
+       [
+        "dark",
+        "M101.9 37.7a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+       ],
+       [
+        "dark",
+        "M100.8 44.9a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+       ],
+       [
+        "dark",
+        "M71.7 61.9a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+       ],
+       [
+        "dark",
+        "M54 74.1a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+       ],
+       [
+        "dark",
+        "M47.6 92.5a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+       ],
+       [
+        "dark",
+        "M37.5 93.2a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+       ],
+       [
+        "dark",
+        "M38.9 98.6a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+       ]
+      ],
+      "text": [
+       [
+        47,
+        32,
+        "Kathak"
+       ],
+       [
+        105,
+        29,
+        "Sattriya"
+       ],
+       [
+        108,
+        52,
+        "Manipuri"
+       ],
+       [
+        87,
+        66,
+        "Odissi"
+       ],
+       [
+        75,
+        79,
+        "Kuchipudi"
+       ],
+       [
+        72,
+        95,
+        "Bharatanatyam"
+       ],
+       [
+        20,
+        90,
+        "Kathakali"
+       ],
+       [
+        20,
+        103,
+        "Mohiniyattam"
+       ]
+      ],
+      "caption": "A rough map of India with eight dots. Kathak is in the north. Sattriya and Manipuri are in the Northeast. Odissi is on the east coast. Kuchipudi, Bharatanatyam, Kathakali and Mohiniyattam are in the south."
+     }
+    },
+    {
+     "type": "try",
+     "title": "One sentence, three ways",
+     "need": "Nothing but yourself and one person to watch. A pencil and paper to write the results.",
+     "steps": [
+      {
+       "t": "Here is the sentence: 'A bird lands on my hand. I am surprised. The bird flies away.' Do not say it aloud to your watcher."
+      },
+      {
+       "t": "First way: feet and claps only. Keep your face blank and your hands for clapping. Make a rhythm for the bird landing, a rhythm for the surprise, and a rhythm for the flying away. Ask your watcher what they think happened."
+      },
+      {
+       "t": "Second way: hands only. Sit down, keep your face blank, and show the same sentence with your hands and arms.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M16.5 26a3.5 3.5 0 1 0 7 0a3.5 3.5 0 1 0 -7 0Z"
+         ],
+         [
+          "thin",
+          "M20 29.5L20 46M20 32L11 42M20 32L29 42M20 46L14 55L15 64M20 46L27 53L29 60"
+         ],
+         [
+          "paper",
+          "M56.5 26a3.5 3.5 0 1 0 7 0a3.5 3.5 0 1 0 -7 0Z"
+         ],
+         [
+          "thin",
+          "M60 29.5L60 46M60 32L52 36L48 28M60 32L68 38L73 34M60 46L55 64M60 46L65 64"
+         ],
+         [
+          "paper",
+          "M96.5 26a3.5 3.5 0 1 0 7 0a3.5 3.5 0 1 0 -7 0Z"
+         ],
+         [
+          "thin",
+          "M100 29.5L100 46M100 32L91 42M100 32L109 42M100 46L95 64M100 46L105 64"
+         ],
+         [
+          "cut",
+          "M12 68L16 68M20 68L24 68M28 68L32 68"
+         ],
+         [
+          "red",
+          "M96.5 25L98.5 24.3M101.5 24.3L103.5 25M98 28Q100 29.5 102 28"
+         ]
+        ],
+        "text": [
+         [
+          20,
+          12,
+          "feet and beat"
+         ],
+         [
+          60,
+          12,
+          "hands"
+         ],
+         [
+          100,
+          12,
+          "face"
+         ],
+         [
+          20,
+          76,
+          "pure dance"
+         ],
+         [
+          60,
+          76,
+          "meaning"
+         ],
+         [
+          100,
+          76,
+          "feeling"
+         ]
+        ],
+        "caption": "Three dancers. The first stamps a rhythm with the feet. The second raises the hands to show something. The third stands still and tells the story with the face."
+       }
+      },
+      {
+       "t": "Third way: face only. Sit on your hands. Use your eyes, eyebrows, mouth and neck."
+      },
+      {
+       "t": "Ask your watcher which way told the story best, and which way was the most exciting to watch. They may not be the same."
+      }
+     ],
+     "record": [
+      {
+       "k": "bestWay",
+       "label": "The way that told the story best (feet, hands or face)",
+       "unit": ""
+      },
+      {
+       "k": "excitingWay",
+       "label": "The way that was most exciting to watch",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Which one of these do all eight dances on the map share?",
+     "options": [
+      "Bells tied round the ankles",
+      "A rhythm that goes round in a cycle and comes back to beat one",
+      "A painted face"
+     ],
+     "answer": 1,
+     "why": "All eight are danced to a rhythm cycle: a fixed number of beats that repeats, so that dancer and drummer always know where beat one is. Ankle bells are worn in most of them, but dancers of Manipuri do not wear them. A fully painted face belongs mainly to Kathakali. If you guessed bells, that was a sensible guess, because the sound of bells is the first thing many people remember."
+    },
+    {
+     "type": "know",
+     "title": "Three things inside every one of these dances",
+     "text": "Teachers of all eight dances use three old Sanskrit words, and you have just tried all three.\n\nNritta is pure dance: steps, lines and rhythm that do not stand for anything. They are there because they are beautiful and exact, like a pattern. That was your feet-and-claps way.\n\nNritya is dance that carries meaning and feeling. The hands show a bird, the eyes show surprise. That was your hands way and your face way together.\n\nNatya is drama: a whole story with characters. Kathakali, Kuchipudi and Sattriya began as plays that were danced, and still tell long stories. Kathak began with storytellers.\n\nThe dances share more: hand shapes with names, a rhythm cycle, live musicians beside the dancer, and learning for years from one teacher. And they differ in ways you can spot in a few seconds. Kathak dancers stand straight and spin. Odissi dancers bend the body in three places. Kathakali actors stand wide and low, with painted faces and huge costumes. Mohiniyattam sways like a slow wave. Manipuri is soft and rounded, with feet that touch the ground gently. Kuchipudi is quick and light, and its dancers sometimes speak. Sattriya grew up inside monasteries."
+    },
+    {
+     "type": "math",
+     "title": "Sorting eight dances",
+     "text": "Sorting is the first step in any study. Sort the eight dances by the part of the country they grew up in, then check that nothing was lost by adding the groups back together.",
+     "worked": [
+      {
+       "t": "South: Bharatanatyam, Kuchipudi, Kathakali, Mohiniyattam. That is 4."
+      },
+      {
+       "t": "East: Odissi. Northeast: Manipuri and Sattriya. North: Kathak."
+      },
+      {
+       "t": "Check by adding the groups.",
+       "eq": "4 + 1 + 2 + 1 = 8"
+      },
+      {
+       "t": "Four out of eight is one half. Half of the eight come from the south.",
+       "eq": "4 ÷ 8 = ½"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Two of the eight grew up in Kerala. What fraction of the eight is that?",
+       "a": "2 out of 8, which is one quarter.",
+       "hint": "How many twos make eight?"
+      },
+      {
+       "q": "Sort the eight another way: dances in which the face is fully painted, and dances in which it is not. How many are in each group?",
+       "a": "1 (Kathakali) and 7. 1 + 7 = 8.",
+       "hint": "Only one of the eight paints the whole face."
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "title": "A list that is younger than your grandparents",
+     "when": "1952 to 2000",
+     "text": "The dances are old, but the list of eight is not. In 1952 the Government of India set up a national academy for music, dance and drama, the Sangeet Natak Akademi, in New Delhi. The Akademi gives awards, and to do that it had to decide which dances to call 'classical'. The list was shorter at first and grew over the years. Sattriya was the latest to be added, on 15 November 2000. At the time of writing the Akademi recognises eight. Other lists count differently, and people still argue about who belongs on it. You will come back to that argument in session 11."
+    },
+    {
+     "type": "open",
+     "q": "Did all these dances grow from one root, or from many?",
+     "views": [
+      {
+       "who": "Many dance teachers, and the books written during the 20th-century revival",
+       "view": "One root. All the classical dances come down from one ancient Sanskrit book on theatre, the Natya Shastra, and each region kept a branch of it."
+      },
+      {
+       "who": "Kapila Vatsyayan (1928 to 2020), a historian of Indian dance",
+       "view": "Both. Local dances and the learned books shaped each other, back and forth, for many centuries. Neither simply came first."
+      },
+      {
+       "who": "Davesh Soneji, a historian (in his book Unfinished Gestures, 2012), and others who study the families who danced",
+       "view": "Many roots. Each dance came from the living practice of particular communities in particular places. The link to one ancient book was made much stronger, and sometimes newly made, when the dances were moved to the modern stage."
+      },
+      {
+       "who": "Meitei scholars and ritual experts in Manipur",
+       "view": "The Lai Haraoba, a festival dance of Manipur, tells the Meitei people's own story of how the world was made. Its roots are separate from the Sanskrit books."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Page 1 of your dance book. Draw the map and mark the eight dances. Under it write your results: which way told your bird story best, and which was most exciting. Then write one thing you want to find out about any one of the eight.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "spin",
+   "n": 2,
+   "title": "Why the room keeps turning after you stop",
+   "question": "A Kathak dancer spins many times and then stands perfectly still. Why don't dancers fall over?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Near the end of a Kathak piece the dancer often turns on the spot again and again, very fast. Each turn is called a chakkar. Then the dancer stops dead on beat one, with one arm out, as still as a statue. Most of us would stagger. Dancers of Kathak are not born different. Something inside every head tells the brain 'you are turning', and today you find out what it is and why it keeps talking after you stop.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M56.1 22.4a3.9 3.9 0 1 0 7.8 0a3.9 3.9 0 1 0 -7.8 0Z"
+       ],
+       [
+        "thin",
+        "M60 26.2L60 44.4M60 29L51.2 31.2L56.7 34.5M60 29L68.8 31.2L63.3 34.5M60 44.4L54.5 64.2M60 44.4L65.5 64.2"
+       ],
+       [
+        "cut",
+        "M38 70A22 6 0 0 0 82 70M79.6 67.9L82 70L78.9 71.3"
+       ],
+       [
+        "red",
+        "M101.8 22a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0Z"
+       ],
+       [
+        "fold",
+        "M66 23L101 22"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        78,
+        "turn on the spot"
+       ],
+       [
+        104,
+        14,
+        "a spot to watch"
+       ]
+      ],
+      "caption": "A dancer turning on the spot with the arms folded in. A dotted line runs from the dancer's eyes to a red spot on the wall."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The spin-and-stop test",
+     "need": "A clear, flat bit of floor with nothing to bump into. A grown-up standing close, with a watch or phone that shows seconds.",
+     "steps": [
+      {
+       "t": "Stand in the middle of the clear space. Turn on the spot, slowly and steadily, five full turns, with your eyes open. Take about two seconds for each turn."
+      },
+      {
+       "t": "Stop, stand with your feet apart and look straight ahead. Say 'now' the moment the room stops seeming to move. Your grown-up times from your stop to your 'now'."
+      },
+      {
+       "t": "Rest for two full minutes, sitting down."
+      },
+      {
+       "t": "Now try a dancer's trick called spotting. Choose a spot on the wall at the height of your eyes: a clock, a switch, a sticker. Turn five times again, but keep your eyes on the spot for as long as you can in each turn. When you cannot hold it any longer, whip your head round and find the spot again before your body gets there."
+      },
+      {
+       "t": "Stop, and time the swirl in the same way. Write both times."
+      }
+     ],
+     "record": [
+      {
+       "k": "spinPlain",
+       "label": "Seconds until the room was still, plain turning",
+       "unit": "s"
+      },
+      {
+       "k": "spinSpot",
+       "label": "Seconds until the room was still, with spotting",
+       "unit": "s"
+      }
+     ],
+     "safety": "Five slow turns and no more. Sit down at once if you feel sick or wobbly. Do not do this just after a meal, near stairs or furniture, or on a slippery floor. If you have ear trouble or get travel-sick easily, be the timekeeper and let a grown-up be the spinner."
+    },
+    {
+     "type": "predict",
+     "q": "You have stopped, but the room still seems to move. What inside you is still moving?",
+     "options": [
+      "The blood in your head",
+      "A liquid inside tiny curved tubes deep in your ears",
+      "Your eyeballs, which are loose"
+     ],
+     "answer": 1,
+     "why": "Deep inside each ear, behind the part that hears, there are three tiny curved tubes filled with liquid. When you stop turning, the liquid carries on for a while, like tea in a cup that you have stirred. If you chose the eyes, you noticed something real: after a spin the eyes do flick from side to side. But they are following orders from those tubes."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Seconds since you stopped turning",
+      "min": 0,
+      "max": 30,
+      "start": 0,
+      "unit": "s",
+      "show": [
+       {
+        "at": [
+         0,
+         1
+        ],
+        "say": "You have stopped, but the liquid in your ear tubes is still going round. The liquid bends the tiny hairs. The message to your brain says: turning the other way!"
+       },
+       {
+        "at": [
+         2,
+         8
+        ],
+        "say": "The liquid is rubbing against the walls of the tube and slowing down. The hairs are straightening. Your eyes still flick, and the room still swirls, but less."
+       },
+       {
+        "at": [
+         9,
+         20
+        ],
+        "say": "The liquid has almost stopped. Your brain goes on feeling a little turning for some seconds after the liquid is still. Scientists are still working out exactly how the brain stores that feeling."
+       },
+       {
+        "at": [
+         21,
+         30
+        ],
+        "say": "Liquid still, hairs upright, eyes steady. Ears, eyes and feet all tell the brain the same thing again: standing still."
+       }
+      ]
+     },
+     "do": "Slide slowly from 0 to 30 seconds. Find your own two times from the test on the slider.",
+     "see": "The dizzy feeling is a disagreement. Your eyes and feet say 'still' while the liquid in your ears says 'turning'. The feeling fades as the liquid stops. The seconds on this slider are for a made-up person. Yours were {spinPlain} and {spinSpot}.",
+     "wish": "A ring-shaped ear tube seen from the side, with liquid inside and a small flap across it. A 'turn' button turns the ring: the liquid lags and the flap bends one way. While the ring keeps turning the liquid catches up and the flap straightens. A 'stop' button stops the ring: the liquid runs on and the flap bends the other way, then slowly straightens."
+    },
+    {
+     "type": "know",
+     "title": "The balance organ in your ear",
+     "text": "Each of your ears has two jobs. The outer and middle parts hear. Deeper in, inside the bone of the skull, is a balance organ no bigger than a pea. It has three curved tubes called the semicircular canals. They are set almost at right angles to each other, like the three edges that meet at the corner of a box, so between them they can feel a turn in any direction: a nod, a head-shake, a tilt to the shoulder.\n\nEach tube is full of liquid. Across one end stands a flap of jelly, and living hair cells have their tiny hairs stuck into the jelly. When your head starts to turn, the tube turns with it but the liquid is left behind for a moment. The liquid pushes the jelly, the hairs bend, and the hair cells send a message along a nerve to the brain: turning!\n\nIf you keep turning steadily, the liquid catches up, the hairs straighten, and the message fades, even though you are still turning. When you stop, the tube stops but the liquid runs on. The hairs bend the other way. Now the hair cells report a turn that is not happening. Your eyes and the soles of your feet say 'still'. The brain gets two stories at once, and that disagreement is dizziness.\n\nBalance is a sense, just as seeing and hearing are. The brain builds it from three sources: the ear tubes, the eyes, and the feeling of stretch and weight that comes from muscles, joints and the soles of the feet. Spotting helps because the head stays still for most of each turn and then moves in one quick snap, and the eyes get a steady thing to hold on to.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M36 40a24 24 0 1 0 48 0a24 24 0 1 0 -48 0Z"
+       ],
+       [
+        "soft",
+        "M45 40a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z"
+       ],
+       [
+        "dark",
+        "M58 15.5H62V25H58Z"
+       ],
+       [
+        "cut",
+        "M40 30A22 22 0 0 1 52 20M48.8 20.2L52 20L50.3 22.6"
+       ],
+       [
+        "red",
+        "M82 34A23 23 0 0 1 80 52M82.2 49.7L80 52L79.4 48.9"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        9,
+        "jelly flap with hair cells"
+       ],
+       [
+        24,
+        22,
+        "tube turns"
+       ],
+       [
+        100,
+        44,
+        "liquid lags"
+       ],
+       [
+        60,
+        74,
+        "one ear tube, seen from the side"
+       ]
+      ],
+      "caption": "A ring-shaped tube filled with liquid. A small flap stands across the tube at the top. One arrow shows the tube turning with the head. Another shows the liquid being left behind and pushing on the flap."
+     },
+     "unit": "sci.body.keeping-balance"
+    },
+    {
+     "type": "math",
+     "title": "Comparing two times",
+     "text": "To see whether spotting changed anything, subtract. To be fair to both ways, do each test more than once (on different days) and compare the middle results, because one try can be a fluke.",
+     "worked": [
+      {
+       "t": "Yazhini's swirl lasted 14 seconds with plain turning and 9 seconds with spotting.",
+       "eq": "14 − 9 = 5"
+      },
+      {
+       "t": "Spotting shortened her swirl by 5 seconds."
+      },
+      {
+       "t": "One chakkar is 4 quarter-turns. Five chakkars:",
+       "eq": "5 × 4 = 20 quarter-turns"
+      },
+      {
+       "t": "She took 10 seconds for 5 turns. Time for one turn:",
+       "eq": "10 ÷ 5 = 2 seconds"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your times were {spinPlain} seconds and {spinSpot} seconds. What is the difference, and which way was shorter?",
+       "a": "Subtract the smaller from the bigger. If the two are the same or close, that is a real result too: five slow turns may be too gentle to show a difference, or spotting may take practice.",
+       "hint": "Bigger number minus smaller number."
+      },
+      {
+       "q": "A dancer does 9 chakkars in 6 seconds. How many chakkars is that in 2 seconds?",
+       "a": "3. Six seconds is three lots of 2 seconds, and 9 ÷ 3 = 3.",
+       "hint": "Split both numbers into three equal parts."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Yuliya Nigmatullina, Barry Seemungal and their team",
+     "when": "2013",
+     "where": "Imperial College London, England",
+     "text": "The team asked 29 women who were ballet dancers and 20 women who were rowers to sit in a chair that was spun in a dark room. When the chair stopped, each woman turned a handle for as long as she still felt she was spinning. The dancers' feeling of spinning ended sooner than the rowers' did, and so did the flicking of their eyes. Brain pictures showed a difference in a part of the cerebellum, at the back of the brain, that handles messages from the balance organs. The team's idea is that years of spinning practice teach the brain to turn the 'still turning' message down. The ears of a dancer are the same as anyone's. What changes is what the brain does with the news.",
+     "credit": "News reports mostly named only the senior doctor, Barry Seemungal. Yuliya Nigmatullina is the first name on the paper. The study was done with ballet dancers. We could not find one like it done with Kathak dancers, who spin just as much. It is a study waiting for someone to do."
+    },
+    {
+     "type": "open",
+     "q": "Is it spotting that keeps a spinning dancer steady, or years of practice changing the brain?",
+     "views": [
+      {
+       "who": "Many teachers of Kathak and ballet",
+       "view": "Spotting. The head stays still for most of each turn, so the liquid in the ears is jolted in short bursts and the eyes always have something to hold."
+      },
+      {
+       "who": "Seemungal's group at Imperial College London",
+       "view": "Practice changes the brain. Trained dancers feel less spinning even in the dark, where there is nothing to spot."
+      },
+      {
+       "who": "The whirling dancers of the Mevlevi tradition in Türkiye",
+       "view": "They turn for many minutes with the head tilted and do not spot at all. So spotting cannot be the whole answer. How their bodies manage it has been studied far less."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw the ear tube with its liquid and its flap, in three little pictures: starting to turn, turning steadily, and just stopped. Write your two times under them, and one sentence that begins: 'I feel dizzy when my eyes say … but my ears say …'",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "balance",
+   "n": 3,
+   "title": "Three bends and no fall",
+   "question": "An Odissi dancer bends at the neck, the chest and the hip all at once. Why doesn't the dancer topple over?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Odissi, the dance of Odisha, has a position that you can recognise from across a hall. The head tilts one way, the chest goes the other way, and the hip goes out the first way again. It is called tribhanga, which means three bends, and it draws a soft S through the body. Odissi has an opposite position too: chauka, the square, low and wide with the weight shared equally by both feet. Look at the dotted line in each picture. It is the secret of both.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M33.4 17a4.4 4.4 0 1 0 8.8 0a4.4 4.4 0 1 0 -8.8 0Z"
+       ],
+       [
+        "thin",
+        "M35.9 21.4L30.9 30.8L38.4 42M35.9 24.5L22.8 30.8L30.2 38.2M35.9 24.5L42.8 29.5L49 22M38.4 42L35.2 53.2L31.5 64.5M38.4 42L41.5 53.2L39 64.5"
+       ],
+       [
+        "fold",
+        "M35.5 10L35.5 68"
+       ],
+       [
+        "thin",
+        "M14 65L56 65"
+       ],
+       [
+        "paper",
+        "M85.6 27a4.4 4.4 0 1 0 8.8 0a4.4 4.4 0 1 0 -8.8 0Z"
+       ],
+       [
+        "thin",
+        "M90 31.4L90 49.5M90 34.5L78.8 35.8L78.8 27M90 34.5L101.2 35.8L101.2 27M90 49.5L78.8 55.8L78.8 65.1M90 49.5L101.2 55.8L101.2 65.1"
+       ],
+       [
+        "fold",
+        "M90 14L90 68"
+       ],
+       [
+        "thin",
+        "M70 65L110 65"
+       ]
+      ],
+      "text": [
+       [
+        34,
+        76,
+        "three bends"
+       ],
+       [
+        90,
+        76,
+        "the square"
+       ],
+       [
+        35,
+        6,
+        "head"
+       ],
+       [
+        16,
+        30,
+        "chest"
+       ],
+       [
+        53,
+        43,
+        "hip"
+       ]
+      ],
+      "caption": "Two Odissi positions, drawn as stick figures. On the left the head, chest and hip bend in three different directions, yet a dotted line dropped from the middle of the body lands between the feet. On the right the dancer sits low with knees wide, like a square."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Find the balance point of a cardboard dancer",
+     "need": "Thin card from a cereal or biscuit box, a pencil, scissors, a drawing pin or a thin nail, about 30 cm of thread, a small weight (a key, a nut or a washer), and a wall.",
+     "steps": [
+      {
+       "t": "Draw a curvy dancer shape, about as big as your hand, on the card. It does not need arms or legs: a bent blob with three bends is perfect. Cut it out with a grown-up."
+      },
+      {
+       "t": "Tie the weight to the thread. A grown-up pushes the pin through the card near its edge, and holds the pin against a door frame so the card can swing freely. Hang the thread from the same pin."
+      },
+      {
+       "t": "When card and thread are both still, your job is to mark where the thread crosses the far edge of the card. Take it down and rule a line from the pin hole to your mark.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M40 12C52 8 58 16 54 26C66 30 70 44 60 52C66 60 62 70 50 70C38 72 30 64 36 54C26 46 28 34 38 28C32 22 34 14 40 12Z"
+         ],
+         [
+          "dark",
+          "M42.8 15a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0 -2.4 0Z"
+         ],
+         [
+          "dark",
+          "M61.8 44a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0 -2.4 0Z"
+         ],
+         [
+          "thin",
+          "M44 15L49 62"
+         ],
+         [
+          "thin",
+          "M63 44L36 43"
+         ],
+         [
+          "red",
+          "M44.8 43.2a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+         ],
+         [
+          "thin",
+          "M49 62L49 66"
+         ],
+         [
+          "dark",
+          "M47 68a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+         ]
+        ],
+        "text": [
+         [
+          86,
+          16,
+          "pin hole 1"
+         ],
+         [
+          90,
+          44,
+          "pin hole 2"
+         ],
+         [
+          92,
+          66,
+          "thread and weight"
+         ],
+         [
+          18,
+          44,
+          "lines cross"
+         ]
+        ],
+        "caption": "A curvy cardboard shape with two pin holes near its edge. A line is drawn straight down from each hole. A red dot marks where the two lines cross."
+       }
+      },
+      {
+       "t": "Do it again from a second hole, somewhere else on the edge. Mark the point where your two lines cross. Try to balance the card flat on a fingertip or on the blunt end of the pencil at that point."
+      },
+      {
+       "t": "Now your own body. Stand sideways against a wall, with your right shoulder and the side of your right foot touching it. Try to lift your left foot off the floor and keep it up. Then step away from the wall and lift the left foot again.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "dark",
+          "M20 6H24V72H20Z"
+         ],
+         [
+          "paper",
+          "M29.5 19.2a4.5 4.5 0 1 0 9 0a4.5 4.5 0 1 0 -9 0Z"
+         ],
+         [
+          "thin",
+          "M34 23.8L34 45.2M34 27L24.2 42.6M34 27L45.7 40M34 45.2L26.2 68.6M34 45.2L34 68.6"
+         ],
+         [
+          "thin",
+          "M10 69L70 69"
+         ],
+         [
+          "red",
+          "M42 52L54 52M51.5 50.7L54 52L51.5 53.3"
+         ],
+         [
+          "paper",
+          "M96.6 19.2a4.5 4.5 0 1 0 9 0a4.5 4.5 0 1 0 -9 0Z"
+         ],
+         [
+          "thin",
+          "M99.8 23.8L97.2 45.2M99.8 27L85.5 37.4M99.8 27L112.8 37.4M97.2 45.2L98.5 68.6M97.2 45.2L107.6 53L107.6 62.1"
+         ],
+         [
+          "thin",
+          "M76 69L116 69"
+         ],
+         [
+          "fold",
+          "M98.5 20L98.5 69"
+         ]
+        ],
+        "text": [
+         [
+          13,
+          40,
+          "wall"
+         ],
+         [
+          50,
+          76,
+          "cannot shift"
+         ],
+         [
+          96,
+          76,
+          "free to shift"
+         ]
+        ],
+        "caption": "On the left a child stands with one shoulder and one foot against a wall and cannot lean over the standing foot. On the right, away from the wall, the child leans the whole body over one foot and lifts the other."
+       }
+      }
+     ],
+     "record": [
+      {
+       "k": "cardBalanced",
+       "label": "Did the card balance at the crossing point (yes or no)",
+       "unit": ""
+      },
+      {
+       "k": "wallFoot",
+       "label": "Seconds you could keep the left foot up at the wall",
+       "unit": "s"
+      }
+     ],
+     "safety": "A grown-up handles the pin or nail. Do the wall test with a grown-up next to you, and put your foot down the moment you tip."
+    },
+    {
+     "type": "predict",
+     "q": "At the wall you could not keep your outside foot up. Why?",
+     "options": [
+      "The leg muscles are too weak",
+      "The wall stops your body from moving across to sit over the standing foot",
+      "The floor near a wall is more slippery"
+     ],
+     "answer": 1,
+     "why": "To stand on your right foot, your whole body has to shift a little to the right, until its balance point is above that foot. Away from the wall you do this without noticing. At the wall there is no room to shift, so you tip. Strong legs cannot fix it. If you chose muscles, try it with the strongest grown-up in the house."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How far the dancer's hip pushes out to the side",
+      "min": 0,
+      "max": 30,
+      "start": 0,
+      "unit": "cm",
+      "show": [
+       {
+        "at": [
+         0,
+         6
+        ],
+        "say": "The balance point is still above the feet. Steady, with hardly any work."
+       },
+       {
+        "at": [
+         7,
+         12
+        ],
+        "say": "The balance point is over the edge of one foot. The ankle muscles are working hard. Wobbly."
+       },
+       {
+        "at": [
+         13,
+         30
+        ],
+        "say": "The balance point is outside the feet. The dancer must step, fall, or send another part of the body the other way. In tribhanga the chest goes back across, and the balance point comes home."
+       }
+      ]
+     },
+     "do": "Slide the hip out, a little at a time, for a dancer who keeps the rest of the body straight.",
+     "see": "A body stays up only while its balance point is above the feet. The numbers here are for a made-up dancer, and yours would differ. The idea is the same for every body, and for every pot, tower and bus."
+    },
+    {
+     "type": "know",
+     "title": "The centre of gravity",
+     "text": "Earth pulls on every bit of you: every finger, every hair. But a body balances as if all that pull acted at one point. That point is called the centre of gravity. It is the point you found on your card, where the two lines crossed.\n\nThe rule for standing is short. Drop a line straight down from the centre of gravity. If the line lands inside the patch of floor marked out by your feet, you stay up. If it lands outside, you tip. That patch of floor is called the base.\n\nIn a person standing straight, the centre of gravity is inside the body, a little below the navel. It is not fixed. When you change shape, it moves. Lift both arms and it rises. Push your hip to the left and it moves left. That is how tribhanga works: the hip takes weight out to one side, the chest brings weight back to the other, and the head tilts again. The bends cancel each other, so the line still lands between the feet. The body looks as if it should fall, and that is part of why it is lovely to watch.\n\nNow you can read other dances. Chauka in Odissi and the wide, low stance of Kathakali have a broad base and a low centre, so they are very steady: good for strong, slow, heavy movement. Kathak dancers stand tall with the feet close together: a small base, which is easy to turn on, like a top. A Mohiniyattam dancer sways the upper body round in slow circles, so the centre of gravity drifts gently about above the feet and never leaves the base. In one famous Kuchipudi piece, the tarangam, the dancer stands on the rim of a brass plate and moves the plate across the floor in rhythm, which makes the base very small indeed. Karagattam dancers of Tamil Nadu balance a tall decorated pot on the head while they dance, which means keeping the pot's centre of gravity above the head through every step.",
+     "unit": "sci.forces.balanced-forces"
+    },
+    {
+     "type": "math",
+     "title": "Measure your base, and look for the mirror line",
+     "text": "A wider base gives the dropped line more room to land. Measure two bases of your own. Then look at the two Odissi positions again for symmetry: a shape has mirror symmetry if you can fold it down a line and the two halves match.",
+     "worked": [
+      {
+       "t": "Kavya stands with feet together. From the outside of one foot to the outside of the other is 18 cm."
+      },
+      {
+       "t": "She stands with feet wide, as comfortable. Now it is 54 cm.",
+       "eq": "54 ÷ 18 = 3"
+      },
+      {
+       "t": "Her wide base is 3 times as wide as her narrow one."
+      },
+      {
+       "t": "Chauka has a mirror line down the middle: left half and right half match. Tribhanga has none. It is balanced without being symmetrical."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Measure your own two bases with a ruler or tape. How many times as wide is the wide one?",
+       "a": "Divide the wide measurement by the narrow one. Most people get between 2 and 4 times.",
+       "hint": "Bigger ÷ smaller."
+      },
+      {
+       "q": "Which capital letters are like chauka (a mirror line down the middle) and which are like tribhanga (no mirror line, but they do not look as if they will fall)? Try A, M, S, T, Z.",
+       "a": "A, M and T have a mirror line down the middle. S and Z have none, yet they look balanced, because the top half and the bottom half lean opposite ways.",
+       "hint": "Fold each letter down the middle in your mind."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Sanjukta Panigrahi and Kelucharan Mohapatra",
+     "when": "Sanjukta Panigrahi 1944 to 1997; Kelucharan Mohapatra 1926 to 2004",
+     "where": "Berhampur, Raghurajpur and Cuttack in Odisha",
+     "text": "Sanjukta Panigrahi began learning Odissi as a small girl in the 1940s and 1950s, when many families in Odisha thought that dancing in public was shameful for a daughter. Her mother stood by her. She became the dancer who carried Odissi to stages all over India and the world, usually with her husband, the singer Raghunath Panigrahi, singing beside her. Her teacher, Kelucharan Mohapatra, was born in Raghurajpur, a village of painters. As a boy he danced as a gotipua, one of the boys who performed dressed as girls, and he was also a fine drummer. He shaped much of the Odissi that is taught today, including how tribhanga is held and moved through.",
+     "credit": "Kelucharan Mohapatra is often called the maker of modern Odissi. He was one of several teachers who rebuilt it together in the 1950s, among them Pankaj Charan Das, Deba Prasad Das and Mayadhar Raut, and all of them learned from the temple women called maharis and from the gotipua boys, whose names were mostly not written down."
+    },
+    {
+     "type": "history",
+     "title": "Dancers in stone",
+     "when": "About 2,100 years ago to the 1200s",
+     "text": "Near Bhubaneswar in Odisha, in the caves of Udayagiri, there are carvings of dancers and musicians that are dated to about the 1st or 2nd century BCE, the time of the Jain king Kharavela. They are among the oldest pictures of dance in India. Thirteen hundred years later, in the 1200s, the Sun Temple at Konark was built with a whole hall for dance, its walls covered with carved dancers and drummers. Sculptors all over India loved the three-bend pose.\n\nBe careful with what stone can tell us. A carving shows that people danced, and how a sculptor thought a dancer should look. It cannot show the steps between one pose and the next, the rhythm, or the music. The teachers who rebuilt Odissi in the 1950s studied these carvings closely, and also learned from living dancers. So today's Odissi is both very old and partly new."
+    },
+    {
+     "type": "notebook",
+     "prompt": "Glue your cardboard dancer into your book, with the two lines and the crossing point showing. Beside it draw yourself at the wall. Write the rule for standing up in your own words, and your two base measurements.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "circles",
+   "n": 4,
+   "title": "Circles, turns and angles",
+   "question": "How do you measure a turn, and why do so many dances go round in a circle?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "In session 2 you turned on the spot, as a Kathak dancer does. Now look at dances where the dancers travel round a circle. In the Raas Lila of Manipur, dancers move gently round and round a middle point. In garba, in Gujarat, rings of people circle a lamp. In Kerala, women dance thiruvathirakali in a ring round a tall brass lamp, and in Tamil Nadu the clapping dance kummi goes round in a ring too. Both kinds of turning can be measured, and the measuring tool is the same: the angle.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M30 40a30 30 0 1 0 60 0a30 30 0 1 0 -60 0Z"
+       ],
+       [
+        "fill",
+        "M56.5 40a3.5 3.5 0 1 0 7 0a3.5 3.5 0 1 0 -7 0Z"
+       ],
+       [
+        "dark",
+        "M57.6 10a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0Z"
+       ],
+       [
+        "dark",
+        "M78.8 18.8a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0Z"
+       ],
+       [
+        "dark",
+        "M87.6 40a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0Z"
+       ],
+       [
+        "dark",
+        "M78.8 61.2a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0Z"
+       ],
+       [
+        "dark",
+        "M57.6 70a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0Z"
+       ],
+       [
+        "dark",
+        "M36.4 61.2a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0Z"
+       ],
+       [
+        "dark",
+        "M27.6 40a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0Z"
+       ],
+       [
+        "dark",
+        "M36.4 18.8a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0Z"
+       ],
+       [
+        "cut",
+        "M92 22A36 36 0 0 1 96 44M97.8 41L96 44L93.4 41.6"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        51,
+        "lamp"
+       ],
+       [
+        60,
+        4,
+        "dancers"
+       ],
+       [
+        108,
+        30,
+        "all go round"
+       ]
+      ],
+      "caption": "Seen from above: eight dancers stand evenly spaced on a circle around a lamp in the middle. An arrow shows them all moving round the circle the same way."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A chalk circle and a human protractor",
+     "need": "A piece of string about as long as your arm, chalk (or a pencil and a big sheet of newspaper on the floor), a helper, and a terrace, yard or clear floor.",
+     "steps": [
+      {
+       "t": "Your helper holds one end of the string down on the floor. Tie or hold the chalk at the other end, keep the string tight, and walk the chalk all the way round. You have drawn a circle. The spot your helper held is the centre."
+      },
+      {
+       "t": "Stand at the centre. Mark the circle straight in front of you, then straight behind, then exactly to your right and to your left. Four marks, evenly spaced.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "thin",
+          "M32 40a28 28 0 1 0 56 0a28 28 0 1 0 -56 0Z"
+         ],
+         [
+          "dark",
+          "M58.4 40a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+         ],
+         [
+          "thin",
+          "M60 40L88 40"
+         ],
+         [
+          "fold",
+          "M60 40L60 12"
+         ],
+         [
+          "red",
+          "M70 40A10 10 0 0 0 60 30"
+         ],
+         [
+          "dark",
+          "M58.4 12a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+         ],
+         [
+          "dark",
+          "M86.4 40a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+         ],
+         [
+          "dark",
+          "M58.4 68a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+         ],
+         [
+          "dark",
+          "M30.4 40a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          8,
+          "front"
+         ],
+         [
+          100,
+          41,
+          "right"
+         ],
+         [
+          60,
+          77,
+          "back"
+         ],
+         [
+          22,
+          41,
+          "left"
+         ],
+         [
+          74,
+          28,
+          "90°"
+         ],
+         [
+          74,
+          47,
+          "string"
+         ]
+        ],
+        "caption": "A chalk circle with a string from the centre to the edge. Four marks sit on the circle: front, right, back and left. The corner between front and right is marked 90 degrees."
+       }
+      },
+      {
+       "t": "Face the front mark. Turn slowly to face the right mark. That is a quarter turn. Go on to the back mark: a half turn. Then the left: three quarters. Then front again: one full turn."
+      },
+      {
+       "t": "Now walk along the chalk line, heel touching toe, all the way round, counting your footsteps. Then walk straight across the circle through the centre, heel to toe, and count again."
+      }
+     ],
+     "record": [
+      {
+       "k": "stepsAround",
+       "label": "Footsteps all the way round the circle",
+       "unit": "steps"
+      },
+      {
+       "k": "stepsAcross",
+       "label": "Footsteps straight across through the centre",
+       "unit": "steps"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Whatever the size of the circle, the way round is always the same number of times as long as the way across. About how many?",
+     "options": [
+      "Exactly 2 times",
+      "A little more than 3 times",
+      "About 5 times"
+     ],
+     "answer": 1,
+     "why": "A little more than 3 times, for every circle there is: a bangle, a tabla, a ring of dancers, the Moon's edge. Check it with your own footsteps. If you guessed 2, you may have been thinking of there-and-back, which is a fine idea, but the curve is longer than that."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M100 40A40 28 0 1 1 20 40A40 28 0 1 1 100 40"
+       ],
+       [
+        "dark",
+        "M97 40a3 3 0 1 0 6 0a3 3 0 1 0 -6 0Z"
+       ],
+       [
+        "paper",
+        "M47 40L73 40M55.5 40a4.5 4.5 0 1 0 9 0a4.5 4.5 0 1 0 -9 0Z"
+       ]
+      ],
+      "moves": [
+       {
+        "item": 1,
+        "path": "M100 40A40 28 0 1 1 20 40A40 28 0 1 1 100 40",
+        "dur": 8,
+        "loop": true
+       }
+      ],
+      "spins": [
+       {
+        "item": 2,
+        "deg": 360,
+        "dur": 2
+       }
+      ],
+      "text": [
+       [
+        60,
+        76,
+        "one goes round, one spins"
+       ]
+      ],
+      "caption": "Seen from above. A dancer in the middle, drawn as a head with two arms out, spins on the spot. A second dancer, drawn as a dot, travels round a big circle."
+     },
+     "do": "Watch the dancer in the middle and the dancer on the circle. Count how many times the middle dancer spins while the other goes once round.",
+     "see": "There are two kinds of turning here. The middle dancer turns about a line through their own body: that is spinning, or rotation. The outer dancer turns about a point outside their body: that is going round, or revolution. The Earth does both at once: one spin a day, one trip round the Sun a year.",
+     "wish": "The spinning dancer seen from above with a slider for how far the arms are held out. Arms pulled in: the spin gets faster. Arms stretched out: the spin slows, with no extra push. A counter shows turns in ten seconds."
+    },
+    {
+     "type": "know",
+     "title": "An angle is an amount of turning",
+     "text": "An angle measures how much something has turned. One full turn is cut into 360 small equal parts called degrees. So a quarter turn is 90 degrees, a half turn is 180, and a chakkar, which brings the dancer back to face the front, is 360. The custom of 360 goes back to the sky-watchers of ancient Mesopotamia, in today's Iraq, who counted in sixties. We still follow them when we count 60 minutes in an hour.\n\nA circle is every point that is the same distance from one centre. That distance is the radius: it was your string. Straight across through the centre is the diameter, which is two radii. The way round has a name of its own, the circumference.\n\nA ring is a fair shape for a dance. Nobody is at the front and nobody at the back. Everyone is the same distance from the lamp, and everyone can see everyone else. Dancers themselves explain the circle in many ways: as the turning year, as devotion with the sacred at the centre, or simply as the best shape for dancing together.\n\nWatch a Kathak dancer's wide skirt during a chakkar. The cloth lifts and opens into a flat circle. Nothing is pushing the cloth outward. Every bit of the cloth is trying to go on in a straight line, and the waistband keeps pulling it round. Watch the arms as well. When a spinning dancer pulls the arms in close, the spin speeds up without any extra push, and when the arms open out, the spin slows.",
+     "unit": "sci.motion.spinning"
+    },
+    {
+     "type": "math",
+     "title": "Turns into degrees, rings into angles",
+     "text": "Once a full turn is 360, you can work out any turn, and how far apart dancers stand on a ring.",
+     "worked": [
+      {
+       "t": "A dancer does 3 chakkars. How many degrees has she turned?",
+       "eq": "3 × 360 = 1080"
+      },
+      {
+       "t": "Twelve garba dancers stand evenly round a ring. The angle between neighbours, seen from the lamp:",
+       "eq": "360 ÷ 12 = 30"
+      },
+      {
+       "t": "Nila's circle was 22 footsteps round and 7 footsteps across.",
+       "eq": "22 ÷ 7 = 3 and a bit"
+      },
+      {
+       "t": "The exact number is called pi. It begins 3.14159 and its digits never end and never settle into a repeating pattern."
+      }
+     ],
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M30 40a30 30 0 1 0 60 0a30 30 0 1 0 -60 0Z"
+       ],
+       [
+        "dark",
+        "M58.5 40a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0Z"
+       ],
+       [
+        "thin",
+        "M60 40L60 10"
+       ],
+       [
+        "thin",
+        "M60 40L75 14"
+       ],
+       [
+        "thin",
+        "M60 40L86 25"
+       ],
+       [
+        "thin",
+        "M60 40L90 40"
+       ],
+       [
+        "thin",
+        "M60 40L86 55"
+       ],
+       [
+        "thin",
+        "M60 40L75 66"
+       ],
+       [
+        "thin",
+        "M60 40L60 70"
+       ],
+       [
+        "thin",
+        "M60 40L45 66"
+       ],
+       [
+        "thin",
+        "M60 40L34 55"
+       ],
+       [
+        "thin",
+        "M60 40L30 40"
+       ],
+       [
+        "thin",
+        "M60 40L34 25"
+       ],
+       [
+        "thin",
+        "M60 40L45 14"
+       ],
+       [
+        "red",
+        "M60 28A12 12 0 0 1 66 29.6"
+       ]
+      ],
+      "text": [
+       [
+        72,
+        20,
+        "30°"
+       ],
+       [
+        60,
+        77,
+        "12 dancers, 12 equal angles"
+       ]
+      ],
+      "caption": "A circle cut like a cake into twelve equal slices by lines from the centre. One slice is marked 30 degrees."
+     },
+     "ask": [
+      {
+       "q": "Eight dancers stand evenly round a ring. What is the angle between neighbours?",
+       "a": "360 ÷ 8 = 45 degrees.",
+       "hint": "Share 360 equally among 8."
+      },
+      {
+       "q": "Your circle was {stepsAround} steps round and {stepsAcross} steps across. Divide the first by the second. What do you get?",
+       "a": "Something between about 2.8 and 3.5. Footsteps are a rough measure, so it will not be exactly 3.14. A string laid along the chalk line and then measured with a ruler gets closer.",
+       "hint": "Round ÷ across."
+      },
+      {
+       "q": "A dancer turns 5 chakkars and then a half turn. Which way does she face at the end, front or back, and how many degrees is that?",
+       "a": "Back. 5 × 360 + 180 = 1980 degrees.",
+       "hint": "Each full chakkar brings her back to the front."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Aryabhata, and Madhava of Sangamagrama",
+     "when": "Aryabhata was born in 476 CE and wrote his book in 499; Madhava lived from about 1340 to about 1425",
+     "where": "Aryabhata worked at Kusumapura, near today's Patna; Madhava lived in Sangamagrama, in today's Kerala",
+     "text": "In his book the Aryabhatiya, Aryabhata wrote a rule: a circle 20,000 across is 62,832 round. Divide and you get 3.1416, right to four decimal places. He added a careful word, asanna, 'approaching', to say that this was close but not exact. About nine hundred years later, in Kerala, Madhava found something astonishing: a sum of fractions that goes on for ever (1 − 1/3 + 1/5 − 1/7 + …) and creeps closer and closer to a quarter of pi. With improvements of his own he worked out pi to about eleven decimal places.",
+     "credit": "Madhava's endless sum is usually named after the Europeans James Gregory and Gottfried Leibniz, who found it about 250 years later. Madhava's own writings on it are lost. We know his work because later scholars of the Kerala school, such as Nilakantha and Jyeshthadeva, wrote it down and named him."
+    },
+    {
+     "type": "history",
+     "title": "The circle dance of Manipur",
+     "when": "The late 1700s",
+     "text": "The Raas Lila of Manipur tells of Krishna dancing with Radha and the cowherd women. Tradition gives the credit for shaping it to a Meitei king, Bhagyachandra, who ruled from 1759 to 1798, and one record says it was first performed in 1779. The women's costume, the potloi, has a stiff, barrel-shaped skirt that hides the feet, so the dancers seem to float. They wear no ankle bells, and they set each foot down softly.\n\nManipur has an older dance festival too, the Lai Haraoba, in which priestesses called maibis lead the community in dancing the story of how the world and living things were made. It belongs to the Meitei people's own religion. The classical dance called Manipuri draws on both."
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your chalk circle from above. Mark the centre, the radius, the diameter, and the four marks with their degrees (0, 90, 180, 270). Write your two footstep counts and what you got when you divided. Then draw any ring dance you have seen or danced, from above, as dots on a circle.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "tala",
+   "n": 5,
+   "title": "Counting in circles: 8, 10 and 16",
+   "question": "How do a dancer and a drummer who never look at each other land on the same beat together?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "In session 4 you walked round a circle and came back to where you began. Rhythm in Indian dance works the same way. A fixed number of beats is counted, and then the count begins again at beat one. This loop is called a tala in the south and a taal in the north. Kathak's best-loved cycle, teental, has 16 beats. Look at the picture: a cycle drawn as a circle, with beat one at the top. Kathak dancers call beat one the sam. Everything is aimed at arriving there together.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M32 40a28 28 0 1 0 56 0a28 28 0 1 0 -56 0Z"
+       ],
+       [
+        "red",
+        "M57.4 12a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0Z"
+       ],
+       [
+        "paper",
+        "M69.1 14.1a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+       ],
+       [
+        "paper",
+        "M78.2 20.2a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+       ],
+       [
+        "paper",
+        "M84.3 29.3a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+       ],
+       [
+        "dark",
+        "M85.4 40a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0Z"
+       ],
+       [
+        "paper",
+        "M84.3 50.7a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+       ],
+       [
+        "paper",
+        "M78.2 59.8a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+       ],
+       [
+        "paper",
+        "M69.1 65.9a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+       ],
+       [
+        "dark",
+        "M57.4 68a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0Z"
+       ],
+       [
+        "paper",
+        "M47.7 65.9a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+       ],
+       [
+        "paper",
+        "M38.6 59.8a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+       ],
+       [
+        "paper",
+        "M32.5 50.7a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+       ],
+       [
+        "dark",
+        "M29.4 40a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0Z"
+       ],
+       [
+        "paper",
+        "M32.5 29.3a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+       ],
+       [
+        "paper",
+        "M38.6 20.2a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+       ],
+       [
+        "paper",
+        "M47.7 14.1a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        6,
+        "1"
+       ],
+       [
+        95,
+        41,
+        "5"
+       ],
+       [
+        60,
+        78,
+        "9"
+       ],
+       [
+        25,
+        41,
+        "13"
+       ],
+       [
+        60,
+        38,
+        "16 beats"
+       ],
+       [
+        60,
+        46,
+        "then 1 again"
+       ]
+      ],
+      "caption": "Sixteen beats set out round a circle like the hours on a clock. Beats 1, 5, 9 and 13 are bigger dots. Beat 1 is red. After beat 16 the circle comes back to beat 1."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Clap three cycles, then cross two rhythms",
+     "need": "Two people. A steel tumbler and a spoon if you like a brighter sound.",
+     "steps": [
+      {
+       "t": "Teental, 16 beats, in four groups of four. Count aloud from 1 to 16 at a steady walking pace. Clap on 1, clap on 5, wave your hand (no sound) on 9, clap on 13. Go round four times without stopping."
+      },
+      {
+       "t": "Jhaptal, 10 beats, grouped 2 + 3 + 2 + 3. Count 1 to 10. Clap on 1, clap on 3, wave on 6, clap on 8. Go round four times."
+      },
+      {
+       "t": "An 8-beat cycle, grouped 4 + 2 + 2, as in the Adi tala of the south. Clap on 1 and count 2, 3, 4 on your fingers. Clap on 5 and wave on 6. Clap on 7 and wave on 8. Four times round."
+      },
+      {
+       "t": "Now cross two rhythms. Both of you count aloud together, steadily: 1, 2, 3, 4… up to 24. One of you taps on 1 and then on every second count (1, 3, 5…). The other taps on 1 and then on every third count (1, 4, 7…). Listen for the counts where you tap together, and write them down."
+      },
+      {
+       "t": "Do it again with every third count against every fourth count. Write down the counts where you meet."
+      }
+     ],
+     "record": [
+      {
+       "k": "meet23",
+       "label": "Counts between meetings, twos against threes",
+       "unit": "counts"
+      },
+      {
+       "k": "meet34",
+       "label": "Counts between meetings, threes against fours",
+       "unit": "counts"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "A dancer repeats an 8-beat pattern. The drummer repeats a 10-beat pattern. They start together on beat one. After how many beats will both be starting again at the same moment?",
+     "options": [
+      "18",
+      "40",
+      "80"
+     ],
+     "answer": 1,
+     "why": "40. The dancer starts again after 8, 16, 24, 32, 40 beats. The drummer starts again after 10, 20, 30, 40. The first number in both lists is 40. They also meet at 80, but 40 comes first. If you said 18, you added, which is the natural thing to try. With cycles, look for the first number that both counts reach."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "count",
+      "items": "👏",
+      "total": 16,
+      "pick": "Tap one for each beat of teental, saying the count aloud. Which beats are claps, and which one is the wave?"
+     },
+     "do": "Tap through the sixteen beats while you count. Then do it again and say 'clap' or 'wave' on beats 1, 5, 9 and 13.",
+     "see": "Sixteen is four groups of four. The claps on 1, 5 and 13 and the silent wave on 9 are signposts. A dancer who loses the count listens for the wave, which Kathak musicians call khali, 'empty', and knows that beat one is eight beats away.",
+     "wish": "Two wheels side by side, one with 8 dots and one with 10, each with a pointer that steps one dot per beat with a tick sound. Both start at dot 1. A flash and a bell when both pointers are on dot 1 together, and a counter of beats so far. The child can change the two numbers (from 2 to 16) to try 3 against 4, 6 against 8 and so on."
+    },
+    {
+     "type": "know",
+     "title": "Every dance has its cycles",
+     "text": "All eight dances use cycles. The names and the favourites differ.\n\nKathak follows the music of the north. Teental has 16 beats (4 + 4 + 4 + 4), jhaptal has 10 (2 + 3 + 2 + 3), and there are many more. The set pattern of drum strokes for a cycle is called its theka.\n\nKuchipudi and Mohiniyattam follow the Carnatic music of the south, where the commonest cycle, Adi tala, has 8 beats (4 + 2 + 2). Kathakali has Kerala's own names: chempata has 8 beats, chempa has 10, panchari has 6, triputa has 7 and adanta has 14. Odissi, Manipuri and Sattriya have their own sets as well.\n\nNotice that a number can be grouped in more than one way. Ten beats can be 2 + 3 + 2 + 3, or 5 + 5, or 3 + 3 + 4, and each grouping feels different to dance.\n\nA cycle can also be filled at different speeds. At double speed, two strokes fit into each beat. At four times the speed, four strokes fit. The cycle itself stays the same length, which is why dancers can play with speed and still land on beat one.\n\nThe great trick of Kathak is the tihai: a short phrase danced three times, planned so that its very last stroke lands exactly on beat one. Planning a tihai is a sum.",
+     "unit": "math.patterns.repeating-patterns"
+    },
+    {
+     "type": "math",
+     "title": "The sum inside a tihai",
+     "text": "A tihai is a phrase three times, with two equal gaps between. Suppose it starts on beat 1 of a 16-beat cycle and must end on beat 1 of the next cycle. Count the boxes: beat 1 to beat 16 is sixteen counts, and the next beat 1 is the seventeenth. So three phrases and two gaps must add up to 17.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "fill",
+        "M9 30H14V42H9Z"
+       ],
+       [
+        "fill",
+        "M15 30H20V42H15Z"
+       ],
+       [
+        "fill",
+        "M21 30H26V42H21Z"
+       ],
+       [
+        "fill",
+        "M27 30H32V42H27Z"
+       ],
+       [
+        "fill",
+        "M33 30H38V42H33Z"
+       ],
+       [
+        "paper",
+        "M39 30H44V42H39Z"
+       ],
+       [
+        "fill",
+        "M45 30H50V42H45Z"
+       ],
+       [
+        "fill",
+        "M51 30H56V42H51Z"
+       ],
+       [
+        "fill",
+        "M57 30H62V42H57Z"
+       ],
+       [
+        "fill",
+        "M63 30H68V42H63Z"
+       ],
+       [
+        "fill",
+        "M69 30H74V42H69Z"
+       ],
+       [
+        "paper",
+        "M75 30H80V42H75Z"
+       ],
+       [
+        "fill",
+        "M81 30H86V42H81Z"
+       ],
+       [
+        "fill",
+        "M87 30H92V42H87Z"
+       ],
+       [
+        "fill",
+        "M93 30H98V42H93Z"
+       ],
+       [
+        "fill",
+        "M99 30H104V42H99Z"
+       ],
+       [
+        "dark",
+        "M105 30H110V42H105Z"
+       ]
+      ],
+      "text": [
+       [
+        23,
+        26,
+        "phrase"
+       ],
+       [
+        59,
+        26,
+        "phrase"
+       ],
+       [
+        92,
+        26,
+        "phrase"
+       ],
+       [
+        41.5,
+        50,
+        "gap"
+       ],
+       [
+        77.5,
+        50,
+        "gap"
+       ],
+       [
+        108,
+        50,
+        "beat 1"
+       ],
+       [
+        60,
+        66,
+        "5 + 1 + 5 + 1 + 5 = 17"
+       ]
+      ],
+      "caption": "Seventeen boxes in a row, one for each count. Five filled boxes, one empty, five filled, one empty, five filled. The last filled box is darker: it is beat one of the next cycle."
+     },
+     "worked": [
+      {
+       "t": "Try a phrase of 5 counts and a gap of 1.",
+       "eq": "5 + 1 + 5 + 1 + 5 = 17"
+      },
+      {
+       "t": "It fits. Try a phrase of 3 counts and a gap of 4.",
+       "eq": "3 + 4 + 3 + 4 + 3 = 17"
+      },
+      {
+       "t": "That fits as well. Try a phrase of 4: three phrases use 12, leaving 5 for two gaps.",
+       "eq": "17 − 12 = 5, and 5 ÷ 2 = 2½"
+      },
+      {
+       "t": "Each gap would be two and a half counts. Dancers do use half counts, but with whole counts a 4-count phrase does not fit."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Jhaptal has 10 beats. A tihai that starts on beat 1 and ends on the next beat 1 must fill 11 counts. Find a phrase and a gap, in whole counts, that fit.",
+       "a": "A phrase of 3 with gaps of 1 (3 + 1 + 3 + 1 + 3 = 11), or a phrase of 1 with gaps of 4.",
+       "hint": "Three phrases and two gaps make 11. Try a phrase of 3."
+      },
+      {
+       "q": "In how many ways can you fill exactly 4 beats using only short claps (1 beat) and long claps (2 beats)? Write them all out.",
+       "a": "Five ways: 1+1+1+1, 1+1+2, 1+2+1, 2+1+1, 2+2. For 1, 2, 3, 4 and 5 beats the answers are 1, 2, 3, 5 and 8 ways. Each is the sum of the two before.",
+       "hint": "Start with all short claps, then swap in one long clap in each possible place, then two."
+      },
+      {
+       "q": "In your crossing game, twos and threes met every {meet23} counts and threes and fours every {meet34} counts. What rule would give you these numbers without clapping?",
+       "a": "They should be 6 and 12: the first number that is in both times tables. For twos and threes it is 6. For threes and fours it is 12.",
+       "hint": "Write the 2 times table and the 3 times table side by side."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Sitara Devi and Birju Maharaj",
+     "when": "Sitara Devi 1920 to 2014; Birju Maharaj 1938 to 2022",
+     "where": "Kolkata, Varanasi and Mumbai; Lucknow and Delhi",
+     "text": "Sitara Devi's father, a Sanskrit scholar from Varanasi, taught his daughters Kathak at a time when his community threw the family out for it. She danced in public from childhood, and became famous for her power and her stamina: she could dance for hours. Birju Maharaj was born into a family that had danced Kathak in Lucknow for generations. He was also a drummer, singer and poet, and he taught for many years in Delhi. Both were masters of what Kathak dancers call the conversation: the drummer plays a tricky phrase on the tabla, the dancer answers by sounding the same phrase with the feet and ankle bells, and the two try to surprise each other and still land together on beat one.",
+     "credit": "Kathak was kept alive in the 1800s by family lines of men like Birju Maharaj's, and also by professional women performers called tawaifs, who were among the best musicians and dancers of their time. Under British rule these women were shamed and pushed aside, and most of their names were left out of the story."
+    },
+    {
+     "type": "history",
+     "title": "Famous numbers that came from counting rhythm",
+     "when": "From about 2,200 years ago to about 1150 CE",
+     "text": "You have just found the numbers 1, 2, 3, 5, 8 by counting ways to fill beats with short and long claps. Scholars of Sanskrit poetry did exactly this, because Sanskrit verse is built from short and long syllables. Pingala, more than two thousand years ago, wrote rules for counting such patterns. Later Virahanka (about 700 CE), Gopala (about 1135) and the Jain scholar Hemachandra (about 1150, in Gujarat) wrote out the rule that each number is the sum of the two before it.\n\nIn 1202 an Italian, Leonardo of Pisa, who was also called Fibonacci, put the same numbers in a book about arithmetic, and today most books call them Fibonacci numbers. Some mathematicians now say Virahanka-Fibonacci or Hemachandra-Fibonacci numbers, to give credit where it was earned first."
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw teental as a circle of 16 beats and mark the claps and the wave. Draw jhaptal as a circle of 10. Under them write one tihai sum that works for 16 beats and one that works for 10, and your five ways of filling 4 beats.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "drums",
+   "n": 6,
+   "title": "Drums, cymbals and ankle bells",
+   "question": "Why does a tabla sing a note, why do ankle bells jingle high, and what is sound anyway?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Every dance in this journey has a drum of its own. Kathak has the tabla, and before the tabla it had the long two-headed pakhawaj. Odissi has the mardala, Kuchipudi the mridangam, Manipuri the pung, Sattriya the khol. Kathakali has the loud chenda, played with sticks, and the deep maddalam. Small metal cymbals keep the count in nearly all of them. And in most of them the dancer wears rows of little brass bells round each ankle, called ghungroo in the north and gejje or salangai in the south, so the dancer's own feet become an instrument. Look at the tabla from above. What is the black circle for?",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M14 40a22 22 0 1 0 44 0a22 22 0 1 0 -44 0Z"
+       ],
+       [
+        "soft",
+        "M20 40a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z"
+       ],
+       [
+        "dark",
+        "M29 40a7 7 0 1 0 14 0a7 7 0 1 0 -14 0Z"
+       ],
+       [
+        "paper",
+        "M62 40a26 26 0 1 0 52 0a26 26 0 1 0 -52 0Z"
+       ],
+       [
+        "soft",
+        "M69 40a19 19 0 1 0 38 0a19 19 0 1 0 -38 0Z"
+       ],
+       [
+        "dark",
+        "M87 44a7 7 0 1 0 14 0a7 7 0 1 0 -14 0Z"
+       ]
+      ],
+      "text": [
+       [
+        36,
+        10,
+        "small drum: high"
+       ],
+       [
+        88,
+        8,
+        "big drum: low"
+       ],
+       [
+        36,
+        72,
+        "black patch"
+       ]
+      ],
+      "caption": "The two drums of the tabla seen from above. The smaller drum has a black patch in the centre of its skin. The bigger drum has a black patch a little off centre."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A kitchen drum that shows its own sound",
+     "need": "A steel bowl, a balloon (or cling film), a strong rubber band, a pinch of raw rice, a small ball of atta dough, a big steel vessel and a small one, and a spoon.",
+     "steps": [
+      {
+       "t": "A grown-up cuts the neck off the balloon. Stretch the balloon over the bowl like a drum skin and hold it with the rubber band. Pull it tight all round."
+      },
+      {
+       "t": "Sprinkle a few grains of rice on the skin. Tap the skin near its edge with one finger and watch the rice.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M30 34H90L82 66H38Z"
+         ],
+         [
+          "soft",
+          "M28 30H92V35H28Z"
+         ],
+         [
+          "dark",
+          "M45 27.5a1 1 0 1 0 2 0a1 1 0 1 0 -2 0Z"
+         ],
+         [
+          "dark",
+          "M55 26a1 1 0 1 0 2 0a1 1 0 1 0 -2 0Z"
+         ],
+         [
+          "dark",
+          "M63 27.5a1 1 0 1 0 2 0a1 1 0 1 0 -2 0Z"
+         ],
+         [
+          "dark",
+          "M73 26.5a1 1 0 1 0 2 0a1 1 0 1 0 -2 0Z"
+         ],
+         [
+          "dark",
+          "M59 21a1 1 0 1 0 2 0a1 1 0 1 0 -2 0Z"
+         ],
+         [
+          "dark",
+          "M68 19a1 1 0 1 0 2 0a1 1 0 1 0 -2 0Z"
+         ],
+         [
+          "cut",
+          "M60 8L60 16M61.3 13.5L60 16L58.7 13.5"
+         ],
+         [
+          "thin",
+          "M20 68L100 68"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          5,
+          "tap here"
+         ],
+         [
+          104,
+          26,
+          "rice jumps"
+         ],
+         [
+          60,
+          76,
+          "skin stretched over a bowl"
+         ]
+        ],
+        "caption": "A steel bowl with a balloon skin stretched tightly over its top. Grains of rice lie on the skin and some are jumping up. An arrow shows where to tap."
+       }
+      },
+      {
+       "t": "Now do not touch the drum at all. Hold the big steel vessel close above it and strike the vessel with the spoon. Watch the rice."
+      },
+      {
+       "t": "Tap the big vessel and then the small vessel with the spoon. Which one gives the lower note?"
+      },
+      {
+       "t": "Tap your drum skin and listen hard to its note. Press the small ball of dough onto the middle of the skin. Tap near the edge again. Has the note gone up or down?"
+      }
+     ],
+     "record": [
+      {
+       "k": "lowVessel",
+       "label": "The vessel with the lower note (big or small)",
+       "unit": ""
+      },
+      {
+       "k": "doughNote",
+       "label": "With dough on the skin the note went (up or down)",
+       "unit": ""
+      }
+     ],
+     "safety": "A grown-up does the cutting. Balloons are not for mouths: keep bits of balloon away from small children."
+    },
+    {
+     "type": "predict",
+     "q": "Players of the pakhawaj press a patch of fresh wheat dough onto the big end of the drum before they play. What does the dough do to the sound?",
+     "options": [
+      "It makes the note higher",
+      "It makes the note lower and deeper",
+      "It only keeps the skin clean"
+     ],
+     "answer": 1,
+     "why": "Lower and deeper. The dough adds weight to the skin. A heavier skin moves back and forth more slowly, and slower shaking means a lower note. You heard it on your kitchen drum. After the concert the player scrapes the dough off again. If you guessed higher, remember your vessels: the heavy one sang lower."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "wave",
+      "freq": [
+       1,
+       10,
+       3
+      ],
+      "amp": [
+       1,
+       10,
+       5
+      ]
+     },
+     "do": "First move only the top slider, which sets how many waves pass each second. Then move only the other slider, which sets how tall the waves are.",
+     "see": "More waves each second means faster shaking: a higher note, like a small ankle bell. Fewer means a lower note, like the maddalam. Taller waves mean bigger shaking: louder, like a hard stamp. Pitch and loudness are separate. A dancer can stamp softly or hard, and the bells stay at the same pitch."
+    },
+    {
+     "type": "know",
+     "title": "Sound is shaking",
+     "text": "The rice jumped because the skin was shaking, too fast and too little for your eyes to follow. That shaking is called vibration. The skin pushes the air next to it, that air pushes the air beyond, and the push travels outward as a wave until it shakes your eardrum. When you struck the vessel, the wave crossed the air and shook the drum skin without anything touching it.\n\nHow fast a thing shakes decides how high the note is. Small, light, stiff things shake fast: a tiny brass bell shakes thousands of times a second and gives a high jingle. Big, heavy, slack things shake slowly: the wide skin of the big tabla drum gives a low boom. Tightening a skin raises its note, which is why a tabla player taps the rim and the wooden blocks at the side with a small hammer to tune it.\n\nMetal rings for a long time because a hard metal loses the energy of its shaking only slowly. That is why cymbals and bells go on singing after one strike, while a drum skin fades at once.\n\nNow the black patch. A plain round drum skin gives a thud with no clear note you could sing, because it shakes in several patterns at once and their notes do not fit together. The patch on a tabla, mridangam, pakhawaj, mardala, khol or pung is a hard paste, built up in thin layers and thickest in the middle. It adds weight in just the right places, so that the skin's patterns fall into tune with each other. That is why these drums sing a clear note, and why a tabla can be tuned to the singer.",
+     "unit": "sci.sound.sources-of-sound"
+    },
+    {
+     "type": "math",
+     "title": "Counting shakes",
+     "text": "The number of shakes in one second is called the frequency. It is measured in hertz: 200 hertz means 200 shakes each second.",
+     "worked": [
+      {
+       "t": "A drum skin shakes 200 times a second. In 3 seconds:",
+       "eq": "200 × 3 = 600 shakes"
+      },
+      {
+       "t": "A well-made tabla sounds its main note and, more faintly, notes at 2, 3, 4 and 5 times that. If the main note is 250 hertz:",
+       "eq": "250, 500, 750, 1000, 1250"
+      },
+      {
+       "t": "These go up in equal steps of 250. Notes in this pattern blend into one clear musical note."
+      },
+      {
+       "t": "A dancer wears 50 bells on each ankle and stamps 16 times in one cycle.",
+       "eq": "50 × 2 = 100 bells, ringing 16 times"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A tabla's main note is 300 hertz. What are the next four notes in its pattern?",
+       "a": "600, 900, 1200 and 1500 hertz.",
+       "hint": "Multiply 300 by 2, 3, 4 and 5."
+      },
+      {
+       "q": "A small bell shakes 2,000 times a second and the big drum 100 times a second. How many times as fast is the bell?",
+       "a": "20 times as fast.",
+       "hint": "2000 ÷ 100."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "C. V. Raman and Sivakali Kumar, and the drum makers before them",
+     "when": "1920 and 1934",
+     "where": "Kolkata and Bengaluru",
+     "text": "In 1920 the physicist C. V. Raman and Sivakali Kumar sent a short report from Kolkata to the science journal Nature, called 'Musical drums with harmonic overtones'. Raman had tested the mridangam and the tabla and found that their loaded skins sound five notes in the neat pattern 1, 2, 3, 4, 5, which drums in the rest of the world do not. He scattered fine sand on the skin to see the patterns in which it shook, a little as you did with rice. In 1934 he wrote a fuller paper, 'The Indian musical drums'.",
+     "credit": "Raman explained why the patch works. He did not invent it. Drum makers had worked it out by ear, many centuries before, and passed it from parent to child. Because the work means handling animal skins, drum making was left to families from oppressed castes, many of them Dalit. Players became famous and makers did not. The musician T. M. Krishna wrote a book about the mridangam makers, Sebastian and Sons (2020), so that their names would be known. Sivakali Kumar, who shared the 1920 report, is hardly ever mentioned either."
+    },
+    {
+     "type": "open",
+     "q": "Why does a beat make bodies want to move, and do only humans feel it?",
+     "views": [
+      {
+       "who": "Aniruddh Patel, a scientist who studies music and the brain",
+       "view": "Moving in time to a beat may need a brain that can copy sounds, as humans and parrots do. In 2009 he and others studied Snowball, a sulphur-crested cockatoo who danced to pop songs and kept time when the music was made faster or slower."
+      },
+      {
+       "who": "Peter Cook and colleagues in California",
+       "view": "In 2013 they showed that Ronan, a sea lion, could learn to bob her head in time to music she had never heard. Sea lions are not known to copy sounds, so the ability may be far more widespread among animals."
+      },
+      {
+       "who": "Other researchers",
+       "view": "Rhythm may be very old and widely shared, since walking, breathing and heartbeats all keep time. Very few kinds of animals have been tested so far, so nobody yet knows."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your kitchen drum with the rice jumping. Write what the dough did to the note and why. Then make a list of every drum, cymbal and bell named today, with the dance each belongs to, and tick the ones you have heard.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "heart",
+   "n": 7,
+   "title": "Graph your dancing body",
+   "question": "What happens to my heart and my breath when I dance, and how long do they take to calm down?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A Kathakali actor wears a costume and headdress that can weigh as much as a small child, and may perform through much of a night. A Kathak dancer finishes a fast passage and stands smiling, with the chest going up and down like bellows. Dance looks graceful, and the body is working as hard as an athlete's. Today you measure your own body at work and draw a graph of it. Remember the pulse of the drum from session 6? You carry a drum inside you too.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M25.8 18.8a4.2 4.2 0 1 0 8.4 0a4.2 4.2 0 1 0 -8.4 0Z"
+       ],
+       [
+        "thin",
+        "M30 23L30 42.8M30 26L20.4 28.4L14.4 21.2M30 26L39.6 30.8L45.6 35.6M30 42.8L22.8 52.4L20.4 63.2M30 42.8L37.2 51.2L40.8 59.6"
+       ],
+       [
+        "red",
+        "M56 40H66L70 28L76 52L80 40H90L94 28L100 52L104 40H114"
+       ],
+       [
+        "thin",
+        "M12 68L50 68"
+       ]
+      ],
+      "text": [
+       [
+        30,
+        76,
+        "the dancer"
+       ],
+       [
+        85,
+        62,
+        "the heartbeat"
+       ],
+       [
+        85,
+        20,
+        "faster as the dance speeds up"
+       ]
+      ],
+      "caption": "A dancing stick figure, and beside it a zigzag line like the trace of a heartbeat."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Your pulse before, during and after",
+     "need": "A watch, clock or phone that shows seconds, a helper to keep time, pencil and paper. Space to move.",
+     "steps": [
+      {
+       "t": "Sit quietly for three minutes. Find your pulse: rest two fingers (not the thumb) lightly on the inside of your wrist, below the thumb. If you cannot find it, try the side of your neck beside the windpipe, pressing very gently.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M10 30H70C84 28 96 26 108 30C112 32 112 40 106 42C96 44 84 46 70 48H10Z"
+         ],
+         [
+          "thin",
+          "M70 30L70 48"
+         ],
+         [
+          "red",
+          "M55.6 34a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0Z"
+         ],
+         [
+          "paper",
+          "M52 8H58V30H52Z"
+         ],
+         [
+          "paper",
+          "M60 6H66V30H60Z"
+         ]
+        ],
+        "text": [
+         [
+          30,
+          60,
+          "thumb side of the wrist"
+         ],
+         [
+          59,
+          3,
+          "two fingers, pressed lightly"
+         ]
+        ],
+        "caption": "A forearm and hand, palm up. Two fingers of the other hand rest on the wrist, on the thumb side, where a red dot marks the pulse."
+       }
+      },
+      {
+       "t": "Your helper says 'go' and, after 30 seconds, 'stop'. Count the beats in between. Double the number. That is your resting pulse for one minute. Also count how many breaths you take in one whole minute."
+      },
+      {
+       "t": "Now dance for two minutes, hard enough to get warm: any dance you like, or march on the spot clapping teental from session 5, getting faster."
+      },
+      {
+       "t": "The moment you stop, find your pulse and count for 30 seconds. Double it. Then sit down and count again for 30 seconds, starting 1 minute, 2 minutes and 5 minutes after you stopped. Double each count."
+      }
+     ],
+     "record": [
+      {
+       "k": "pulseRest",
+       "label": "Resting pulse",
+       "unit": "beats a minute"
+      },
+      {
+       "k": "pulseDance",
+       "label": "Pulse just after dancing",
+       "unit": "beats a minute"
+      },
+      {
+       "k": "pulse2",
+       "label": "Pulse 2 minutes after stopping",
+       "unit": "beats a minute"
+      },
+      {
+       "k": "pulse5",
+       "label": "Pulse 5 minutes after stopping",
+       "unit": "beats a minute"
+      }
+     ],
+     "safety": "Stop at once if you feel pain in the chest, dizzy, or cannot get your breath. If you have asthma or a heart condition, follow what your doctor has told you about exercise."
+    },
+    {
+     "type": "predict",
+     "q": "You stop dancing and sit down. What does your heart do?",
+     "options": [
+      "It drops back to resting speed at once",
+      "It stays fast and comes down slowly over some minutes",
+      "It gets even faster for a few minutes"
+     ],
+     "answer": 1,
+     "why": "It stays fast and comes down over minutes. While you danced, your muscles used up oxygen and fuel and made waste faster than usual. After you stop there is tidying up to do, so the heart and lungs keep working hard for a while. If you guessed 'at once', that seems logical, since the work has stopped. Your own numbers will show you what really happens."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Heartbeats in one minute",
+      "min": 60,
+      "max": 200,
+      "start": 90,
+      "unit": "beats",
+      "show": [
+       {
+        "at": [
+         60,
+         110
+        ],
+        "say": "Resting. Most children at rest are somewhere in this range. Very fit grown-ups can be lower still."
+       },
+       {
+        "at": [
+         111,
+         140
+        ],
+        "say": "Gentle movement: walking, a slow and swaying dance. You can talk easily."
+       },
+       {
+        "at": [
+         141,
+         175
+        ],
+        "say": "Hard work: fast footwork, jumps, a long spin passage. You can say only a few words at a time."
+       },
+       {
+        "at": [
+         176,
+         200
+        ],
+        "say": "Close to the fastest a child's heart goes. Nobody can keep this up for long."
+       }
+      ]
+     },
+     "do": "Slide to each of your own four numbers: resting, just after dancing, 2 minutes after and 5 minutes after.",
+     "see": "Your heart has a wide range, and the body picks the speed that the muscles need. These bands are rough guides for children and are different for every person."
+    },
+    {
+     "type": "know",
+     "title": "Fuel, air and care",
+     "text": "Muscles pull. To pull they need fuel, which comes from food, and oxygen, which comes from air. The lungs move oxygen from the air into the blood. The heart, which is a muscle itself, pumps the blood to every working muscle. The blood brings back a waste gas, carbon dioxide, and the lungs breathe that out. When you dance, the muscles ask for more, so the heart beats faster and you breathe faster and deeper.\n\nStamina means how long you can keep going. With months of regular practice the heart grows stronger and pushes out more blood with each beat, the muscles get better at using oxygen, and the resting pulse usually falls.\n\nFlexibility is how far a joint can move. It depends on the shape of the bones in the joint and on how long and how relaxed the muscles around it are. People are born different in this, and it changes as a body grows.\n\nNow the honest part. Classical dance is hard on some parts of the body. Low, wide knee-bends load the knees. Stamping loads the ankles, shins and lower back, and far more on a concrete floor than on a wooden one. Dancers who have been asked about injuries most often report the knees, ankles and lower back. Good teachers know this and protect their students: warming up first, building up slowly over years, resting, never forcing a joint, never letting anyone push a body into a stretch. Pain is a message, and the right answer to it is to stop and tell a grown-up.\n\nIn the old Kathakali training, students woke before dawn through the rainy season for eye exercises, body exercises, and a deep oil massage that the teacher gave with his feet while holding a rope for balance. This is skilled work by people trained to do it. It is something to know about, and never something to copy at home.",
+     "unit": "sci.body.heart-blood-breath"
+    },
+    {
+     "type": "math",
+     "title": "Draw the graph",
+     "text": "A graph turns a list of numbers into a shape you can read at a glance. Draw a line along the bottom for time and a line up the side for beats in a minute. Put a dot for each measurement and join the dots.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M20 8L20 66L116 66"
+       ],
+       [
+        "fold",
+        "M20 52L116 52"
+       ],
+       [
+        "red",
+        "M20 52L36 21L52 34L68 44L116 51"
+       ],
+       [
+        "dark",
+        "M18.4 52a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+       ],
+       [
+        "dark",
+        "M34.4 21a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+       ],
+       [
+        "dark",
+        "M50.4 34a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+       ],
+       [
+        "dark",
+        "M66.4 44a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+       ],
+       [
+        "dark",
+        "M114.4 51a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+       ],
+       [
+        "thin",
+        "M20 66L20 68"
+       ],
+       [
+        "thin",
+        "M36 66L36 68"
+       ],
+       [
+        "thin",
+        "M52 66L52 68"
+       ],
+       [
+        "thin",
+        "M68 66L68 68"
+       ],
+       [
+        "thin",
+        "M84 66L84 68"
+       ],
+       [
+        "thin",
+        "M100 66L100 68"
+       ],
+       [
+        "thin",
+        "M116 66L116 68"
+       ]
+      ],
+      "text": [
+       [
+        20,
+        76,
+        "rest"
+       ],
+       [
+        36,
+        76,
+        "stop"
+       ],
+       [
+        52,
+        76,
+        "+1"
+       ],
+       [
+        68,
+        76,
+        "+2"
+       ],
+       [
+        108,
+        76,
+        "+5 min"
+       ],
+       [
+        10,
+        22,
+        "150"
+       ],
+       [
+        10,
+        53,
+        "88"
+       ],
+       [
+        80,
+        16,
+        "beats in a minute"
+       ]
+      ],
+      "caption": "A line graph of Ammu's pulse. It starts at 88 beats a minute at rest, jumps to 150 when she stops dancing, then falls to 124 after one minute, 104 after two minutes and 90 after five minutes. A dotted line marks her resting level."
+     },
+     "worked": [
+      {
+       "t": "Ammu counted 44 beats in 30 seconds at rest.",
+       "eq": "44 × 2 = 88 beats a minute"
+      },
+      {
+       "t": "Just after dancing she counted 75 in 30 seconds.",
+       "eq": "75 × 2 = 150"
+      },
+      {
+       "t": "How much did dancing raise her pulse?",
+       "eq": "150 − 88 = 62"
+      },
+      {
+       "t": "After 2 minutes she was at 104. How far had she come down?",
+       "eq": "150 − 104 = 46"
+      },
+      {
+       "t": "At rest, how many times does her heart beat in an hour?",
+       "eq": "88 × 60 = 5,280"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Draw your own graph with your numbers: {pulseRest} at rest, {pulseDance} just after dancing, {pulse2} after 2 minutes and {pulse5} after 5 minutes. Where is the line steepest?",
+       "a": "For most people the line falls steeply in the first minute or two and then flattens out as it nears the resting level.",
+       "hint": "Steep means a big change in a short time."
+      },
+      {
+       "q": "How many beats did dancing add to your resting pulse?",
+       "a": "Subtract your resting pulse from your pulse just after dancing.",
+       "hint": "{pulseDance} − {pulseRest}."
+      },
+      {
+       "q": "By 5 minutes, were you back at your resting pulse? If not, how many beats above it?",
+       "a": "Subtract your resting pulse from your 5-minute pulse. Many people are still a little above. How quickly the pulse comes down is one thing that improves with practice.",
+       "hint": "{pulse5} − {pulseRest}."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Chavara Parukutty Amma and Kalamandalam Gopi",
+     "when": "Chavara Parukutty Amma 1943 to 2019; Kalamandalam Gopi born 1937",
+     "where": "Chavara, near Kollam, and Cheruthuruthy, in Kerala",
+     "text": "Kathakali was for centuries performed only by men, who played the women's parts too. Chavara Parukutty Amma decided as a girl that she would do it anyway. She performed Kathakali for about fifty years, travelling with troupes of men, playing both women and men on stage, at a time when almost no other woman did. Kalamandalam Gopi joined the Kerala Kalamandalam school as a boy and became the best-loved Kathakali actor of his time, famous for noble green-faced heroes such as Nala and Karna. He was still performing in his eighties. Think of what both careers needed from a heart, a pair of lungs and two knees.",
+     "credit": "Women who performed Kathakali before the 1970s were often treated as oddities and were left out of the big festivals. Chavara Parukutty Amma received wide recognition only late in her life."
+    },
+    {
+     "type": "open",
+     "q": "Is long, hard training from a young age good for a growing body?",
+     "views": [
+      {
+       "who": "The traditional residential schools of Kathakali, Odissi and other dances",
+       "view": "Start young and train every day for years. Many teachers hold that a body learns the deep positions best while young, and that the art cannot be learned any other way."
+      },
+      {
+       "who": "The International Association for Dance Medicine and Science",
+       "view": "Growing bodies need particular care. During a growth spurt, bones lengthen before muscles catch up, and balance and flexibility can dip for a while. Training should ease off then, and build up step by step."
+      },
+      {
+       "who": "Many dancers and physiotherapists working in India today",
+       "view": "Keep the long training, and add what sports science has learned: proper warm-ups, strength work, rest days and sprung floors. How much difference each of these makes for Indian classical dancers has not yet been studied much."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Stick or draw your pulse graph in your book, with a title and a label on each line. Write your breaths in a minute at rest. Under the graph write three rules you would give a new dancer for looking after their body.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "face",
+   "n": 8,
+   "title": "Nine feelings and a story without words",
+   "question": "How can a dancer tell a whole story with only the eyes, the face and the hands?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "In session 1 you told a bird story three ways. Today you go deep into the second and third. In Kerala there is a very old kind of Sanskrit theatre called Koodiyattam, in which an actor may sit almost still for many minutes and tell a story with the eyes alone: a bee circling a flower, a mountain, a moth flying into a lamp. Kathakali grew up beside it and trains the eyes in the same way. Dancers of Kathak tell a story with a small lift of an eyebrow. Look at the three faces. How little was changed to change the feeling?",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M9 36a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z"
+       ],
+       [
+        "dark",
+        "M15.5 34a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0Z"
+       ],
+       [
+        "dark",
+        "M25.5 34a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0Z"
+       ],
+       [
+        "thin",
+        "M13 27L20 25M24 25L31 27"
+       ],
+       [
+        "thin",
+        "M19.4 43.5a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0Z"
+       ],
+       [
+        "paper",
+        "M47 36a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z"
+       ],
+       [
+        "dark",
+        "M53.5 34a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0Z"
+       ],
+       [
+        "dark",
+        "M63.5 34a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0Z"
+       ],
+       [
+        "thin",
+        "M51 26L58 30M62 30L69 26"
+       ],
+       [
+        "thin",
+        "M54 44L66 44"
+       ],
+       [
+        "paper",
+        "M85 36a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z"
+       ],
+       [
+        "dark",
+        "M91.5 34a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0Z"
+       ],
+       [
+        "dark",
+        "M101.5 34a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0Z"
+       ],
+       [
+        "thin",
+        "M89 30L96 27M100 27L107 30"
+       ],
+       [
+        "thin",
+        "M92 45Q98 40 104 45"
+       ]
+      ],
+      "text": [
+       [
+        22,
+        62,
+        "wonder"
+       ],
+       [
+        60,
+        62,
+        "anger"
+       ],
+       [
+        98,
+        62,
+        "sorrow"
+       ],
+       [
+        60,
+        12,
+        "eyebrows and mouth do most of the work"
+       ]
+      ],
+      "caption": "Three simple faces. The first has raised eyebrows and a small round mouth: wonder. The second has eyebrows slanting down to the middle and a straight mouth: anger. The third has eyebrows slanting up to the middle and a mouth turned down: sorrow."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The feeling game",
+     "need": "Nine slips of paper, a pencil, a thin scarf or dupatta, a mirror, and one or two people to play with.",
+     "steps": [
+      {
+       "t": "Write one feeling on each slip: love, laughter, sorrow, anger, courage, fear, disgust, wonder, peace. Practise each face in the mirror for a moment."
+      },
+      {
+       "t": "Round one, the whole face. Shuffle the slips. Pick one, show the feeling with your face only (no sound, no hands), and let your partner guess. Go through all nine. Make a tally mark for each right guess."
+      },
+      {
+       "t": "Round two, eyes only. Hold the scarf across your nose and mouth so that only your eyes and eyebrows show. Shuffle and go through all nine again. Tally the right guesses."
+      },
+      {
+       "t": "Round three, hands. Learn the four hand shapes in the picture. Now tell this without a word: 'The sun rises. A flower opens. A bee comes. I am amazed.' Choose a hand shape for each thing, and decide where to hold it and how to move it.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M12 62V28H28V62Z"
+         ],
+         [
+          "thin",
+          "M16 28L16 40M20 28L20 40M24 28L24 40"
+         ],
+         [
+          "paper",
+          "M10 50L6 44L9 42L12 46Z"
+         ],
+         [
+          "paper",
+          "M42 62V40C42 34 58 34 58 40V62Z"
+         ],
+         [
+          "thin",
+          "M46 37L46 46M50 36L50 46M54 37L54 46"
+         ],
+         [
+          "paper",
+          "M72 62V40C72 34 88 34 88 40V62Z"
+         ],
+         [
+          "paper",
+          "M77 36V22H83V36Z"
+         ],
+         [
+          "paper",
+          "M106 62V46L96 36M106 46L100 28M106 46L107 24M106 46L113 28M106 46L117 38"
+         ]
+        ],
+        "text": [
+         [
+          20,
+          72,
+          "pataka"
+         ],
+         [
+          50,
+          72,
+          "mushti"
+         ],
+         [
+          80,
+          72,
+          "shikhara"
+         ],
+         [
+          106,
+          72,
+          "alapadma"
+         ],
+         [
+          20,
+          20,
+          "flat hand"
+         ],
+         [
+          50,
+          28,
+          "fist"
+         ],
+         [
+          80,
+          16,
+          "thumb up"
+         ],
+         [
+          106,
+          16,
+          "open lotus"
+         ]
+        ],
+        "caption": "Four hand shapes. Pataka is a flat hand with the fingers together. Mushti is a fist. Shikhara is a fist with the thumb pointing up. Alapadma is a hand with all the fingers spread and curled open like a lotus."
+       }
+      },
+      {
+       "t": "Swap places, so that your partner acts and you guess."
+      }
+     ],
+     "record": [
+      {
+       "k": "faceRight",
+       "label": "Right guesses out of 9, whole face",
+       "unit": ""
+      },
+      {
+       "k": "eyesRight",
+       "label": "Right guesses out of 9, eyes only",
+       "unit": ""
+      },
+      {
+       "k": "hardest",
+       "label": "The feeling that was hardest to guess",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "When the mouth and nose are covered, what happens to the guessing?",
+     "options": [
+      "All nine feelings stay just as easy",
+      "Some feelings get much harder than others",
+      "Nobody can guess any of them"
+     ],
+     "answer": 1,
+     "why": "For most people some feelings survive and some nearly vanish. Disgust and laughter live mostly in the nose and mouth. Anger, fear and wonder show strongly in the eyes and eyebrows. Studies made when people wore masks found the same sort of thing. Look at your own tally: which ones did you lose? If your partner guessed all nine from your eyes, you may have the makings of a Koodiyattam actor."
+    },
+    {
+     "type": "know",
+     "title": "Rasa: the nine tastes of feeling",
+     "text": "The old Sanskrit book on theatre, the Natya Shastra, says that the aim of a performance is rasa. The word means juice or taste. It is the feeling that the watcher tastes, which is not quite the same as the feeling the actor shows. The book lists eight: shringara (love), hasya (laughter), karuna (sorrow), raudra (anger), vira (courage), bhayanaka (fear), bibhatsa (disgust) and adbhuta (wonder). Later thinkers added a ninth, shanta (peace). Abhinavagupta, a philosopher who lived in Kashmir about a thousand years ago, argued most strongly for it. So people now speak of the navarasa, the nine.\n\nThe same book names four ways an actor carries meaning to the watcher: with the body (face, eyes, hands, limbs), with the voice and song, with costume and make-up, and with the signs of true inner feeling, such as tears or a trembling voice.\n\nHand shapes are called hasta or mudra. Each has a name. Kathakali and Mohiniyattam follow a Kerala book that lists 24 basic ones. Other dances follow other books with somewhat different lists. A hand shape is like a word: its meaning depends on where it is held, how it moves and what the eyes do. A flat hand, pataka, can be a cloud, a forest, a river, a door or the word 'no'.\n\nEach dance uses the face in its own way. Kathakali faces are huge and exact, with every muscle trained. Kathak faces are close to everyday life. In Manipuri the face stays gentle and calm and the whole body carries the feeling.",
+     "unit": "sci.senses.perception"
+    },
+    {
+     "type": "math",
+     "title": "Fractions from your tally, and counting combinations",
+     "text": "A tally out of nine is a fraction. And hand shapes combine, which makes the numbers grow fast.",
+     "worked": [
+      {
+       "t": "Meenakshi's partner guessed 7 of 9 with the whole face and 4 of 9 with eyes only.",
+       "eq": "7/9 and 4/9"
+      },
+      {
+       "t": "How many guesses were lost when the mouth was covered?",
+       "eq": "7 − 4 = 3"
+      },
+      {
+       "t": "With 4 hand shapes, each hand can choose any of the 4. Ways to pair left and right:",
+       "eq": "4 × 4 = 16"
+      },
+      {
+       "t": "With the 24 basic shapes of Kathakali:",
+       "eq": "24 × 24 = 576"
+      },
+      {
+       "t": "And each pair can be held high or low, near or far, still or moving. That is how a small set of shapes becomes a language."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your scores were {faceRight} out of 9 and {eyesRight} out of 9. How many guesses did covering the mouth cost?",
+       "a": "Subtract the eyes-only score from the whole-face score. If the answer is 0, your eyes are doing most of the work.",
+       "hint": "{faceRight} − {eyesRight}."
+      },
+      {
+       "q": "You know 4 hand shapes and 9 feelings for the face. How many different pairs of 'one hand shape and one feeling' can you make?",
+       "a": "4 × 9 = 36.",
+       "hint": "Each hand shape can go with every one of the nine feelings."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "The Nangiar women of Koodiyattam, and Mani Madhava Chakyar",
+     "when": "Mani Madhava Chakyar 1899 to 1990; Margi Sathi 1965 to 2015",
+     "where": "Kerala",
+     "text": "Koodiyattam is the oldest living theatre in which Sanskrit plays are still acted. Written records of how it was played go back about a thousand years, and many people believe it is much older. For centuries it was performed only inside temple theatres, by a few families: men of the Chakyar families acted, men of the Nambiar families played a big copper pot-drum called the mizhavu, and Nangiar women acted the women's parts and kept the beat with cymbals. In most old theatre traditions of the world men played the women. Here women acted, and had a solo form of their own as well, called Nangiar Koothu. In recent times actors such as Margi Sathi, Usha Nangiar and Kapila Venu have brought it to new audiences.\n\nMani Madhava Chakyar was the most famous master of acting with the eyes. People who saw him said he could show a moth circling a lamp, being drawn in and burned, with his eyes and nothing else. In the 1950s he took Koodiyattam outside the temple walls for the first time, and many in his own community were angry with him for it. In 1962 he performed in Madras, now Chennai, the first time the art was seen outside Kerala. In 2001 UNESCO named Koodiyattam a Masterpiece of the Oral and Intangible Heritage of Humanity.",
+     "credit": "Accounts of Koodiyattam usually name the male masters. The Nangiar women carried half of the art for centuries, and their solo form had nearly died out before it was revived in the late 1900s."
+    },
+    {
+     "type": "open",
+     "q": "Do all people everywhere show and read feelings in the same way?",
+     "views": [
+      {
+       "who": "Paul Ekman, a psychologist, from studies begun in the 1960s",
+       "view": "A small set of feelings, such as anger, fear, disgust, joy, sadness and surprise, show on the face in the same way in every people. He tested this with the Fore people of Papua New Guinea, who had seen very few outsiders."
+      },
+      {
+       "who": "Ahalya Hejmadi, Richard Davidson and Paul Rozin, in 2000",
+       "view": "Hejmadi, a trained Indian classical dancer, filmed herself performing the feelings described in the Natya Shastra. Students in the United States and in India both named them correctly about six times out of ten, far more often than by luck. So at least part of this old acting language can be read across cultures."
+      },
+      {
+       "who": "Rachael Jack and colleagues at the University of Glasgow, in 2012",
+       "view": "People from East Asia and from Western Europe did not agree on which face goes with which feeling. Culture shapes the faces we make and the way we read them."
+      },
+      {
+       "who": "Lisa Feldman Barrett, a brain scientist",
+       "view": "There is no fixed face for each feeling. The brain builds each feeling from the situation, the body and what a person has learned, so the same face can mean different things."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw nine small faces, one for each rasa, and write the Sanskrit name and your own-language name under each. Write your two scores. Then draw the four hand shapes and write two different things that each one could mean.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "colour",
+   "n": 9,
+   "title": "Green heroes and the chemistry of colour",
+   "question": "Why is a Kathakali hero's face green, where did the colours come from, and how can yellow turn red?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "In session 8 you met the four ways of carrying meaning, and one was costume and make-up. Kathakali takes that further than any other dance. Before the actor moves, the face has already told you who this is. A green face (pacha) is a noble hero or a god: Rama, Krishna, Arjuna. Green with red knife-shaped marks and a white ball on the nose (kathi) is a proud, dangerous king such as Ravana. A red beard is fierce and violent. A white beard is Hanuman. A black face (kari) is a hunter of the forest or a demoness. A soft yellow-orange face (minukku) is a woman or a sage. Round the jaw of many characters runs a white ridge that frames the face like a picture: the chutti.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "fill",
+        "M60 14C76 14 82 28 80 42C78 56 70 66 60 68C50 66 42 56 40 42C38 28 44 14 60 14Z"
+       ],
+       [
+        "paper",
+        "M38 34C30 46 40 70 60 74C80 70 90 46 82 34C84 50 74 64 60 68C46 64 36 50 38 34Z"
+       ],
+       [
+        "dark",
+        "M47 36Q52 32 57 36Q52 39 47 36Z"
+       ],
+       [
+        "dark",
+        "M63 36Q68 32 73 36Q68 39 63 36Z"
+       ],
+       [
+        "dark",
+        "M45 30Q52 25 58 30L58 31.5Q52 27.5 45 31.5Z"
+       ],
+       [
+        "dark",
+        "M62 30Q68 25 75 30L75 31.5Q68 27.5 62 31.5Z"
+       ],
+       [
+        "red",
+        "M53 56Q60 60 67 56Q60 53 53 56Z"
+       ],
+       [
+        "soft",
+        "M56 18H64V26H56Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        8,
+        "mark on the forehead"
+       ],
+       [
+        18,
+        30,
+        "green face"
+       ],
+       [
+        102,
+        60,
+        "white ridge: chutti"
+       ],
+       [
+        22,
+        58,
+        "red lips"
+       ],
+       [
+        100,
+        30,
+        "black eyes"
+       ]
+      ],
+      "caption": "The face of a noble Kathakali hero. The skin is painted green. A raised white ridge, the chutti, runs along the jaw from ear to ear. The eyes and eyebrows are drawn long in black, and the lips are red."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Yellow that turns red, and back",
+     "need": "Half a teaspoon of turmeric powder, a small piece of raw beetroot, baking soda, a lemon, a bit of soap, white paper, three small cups, cotton buds or a clean brush, old newspaper to work on. A pinch of shop-bought kumkum if you have it.",
+     "steps": [
+      {
+       "t": "Mix the turmeric with a teaspoon of water into a thin paint. Paint a wide yellow stripe on the paper. A grown-up grates the beetroot, and you squeeze the gratings to get a few drops of juice: paint a second stripe with that. Let both dry."
+      },
+      {
+       "t": "Make three test liquids: a pinch of baking soda stirred into a spoon of water, a sliver of soap stirred into a spoon of water, and a squeeze of lemon juice."
+      },
+      {
+       "t": "Put one drop of soda water on the turmeric stripe. Watch closely. Put one drop of soap water on another part, and one drop of lemon juice on a third part.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M14 14H106V66H14Z"
+         ],
+         [
+          "soft",
+          "M20 22H100V34H20Z"
+         ],
+         [
+          "red",
+          "M30.5 28a3.5 3.5 0 1 0 7 0a3.5 3.5 0 1 0 -7 0Z"
+         ],
+         [
+          "dark",
+          "M56.5 28a3.5 3.5 0 1 0 7 0a3.5 3.5 0 1 0 -7 0Z"
+         ],
+         [
+          "fill",
+          "M82.5 28a3.5 3.5 0 1 0 7 0a3.5 3.5 0 1 0 -7 0Z"
+         ],
+         [
+          "soft",
+          "M20 44H100V56H20Z"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          10,
+          "turmeric stripe"
+         ],
+         [
+          34,
+          40,
+          "soda"
+         ],
+         [
+          60,
+          40,
+          "soap"
+         ],
+         [
+          86,
+          40,
+          "lemon"
+         ],
+         [
+          60,
+          62,
+          "beetroot stripe"
+         ],
+         [
+          60,
+          76,
+          "one drop of each on each stripe"
+         ]
+        ],
+        "caption": "A sheet of paper with a stripe of turmeric paint and a stripe of beetroot juice. Three drops sit on the turmeric stripe: baking soda water, soap water and lemon juice."
+       }
+      },
+      {
+       "t": "Now put a drop of lemon juice right on top of the spot that the soda changed. What happens?"
+      },
+      {
+       "t": "Do the same three drops on the beetroot stripe. Beetroot changes less, and you may see a slow shift towards purple or brown. Write exactly what you see."
+      },
+      {
+       "t": "If you have kumkum, rub a pinch onto the paper and add a drop of lemon juice. If the red turns yellow or orange, your kumkum was probably made from turmeric. If it stays red, it is probably coloured with some other dye."
+      }
+     ],
+     "record": [
+      {
+       "k": "sodaColour",
+       "label": "Colour of turmeric under the soda drop",
+       "unit": ""
+      },
+      {
+       "k": "lemonBack",
+       "label": "Did lemon turn the spot back to yellow (yes or no)",
+       "unit": ""
+      },
+      {
+       "k": "kumkumTest",
+       "label": "Kumkum with lemon: turned yellow, or stayed red",
+       "unit": ""
+      }
+     ],
+     "safety": "Turmeric and beetroot stain cloth and tables: cover the table and wear old clothes. A grown-up does the grating. Do not taste shop-bought kumkum or sindoor, keep them away from your eyes and mouth, and wash your hands afterwards. All of this is for paper only, not for your face."
+    },
+    {
+     "type": "predict",
+     "q": "Red kumkum has been made in Indian homes for a very long time. What is it traditionally made from?",
+     "options": [
+      "Dried red flowers",
+      "Yellow turmeric, treated with a little lime",
+      "A red stone, ground up"
+     ],
+     "answer": 1,
+     "why": "Yellow turmeric. When turmeric is dried and ground with a little slaked lime (chunnam, the white paste used with betel leaf), the yellow turns to deep red. You have just done a gentler version with baking soda. If you guessed a red stone, you were not far from another truth: some red powders are made from ground minerals, and that turns out to matter for safety."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "From sour (1) to soapy (14)",
+      "min": 1,
+      "max": 14,
+      "start": 7,
+      "unit": "on the pH scale",
+      "show": [
+       {
+        "at": [
+         1,
+         3
+        ],
+        "say": "Strongly sour. Lemon juice is here. Turmeric stays bright yellow."
+       },
+       {
+        "at": [
+         4,
+         6
+        ],
+        "say": "Mildly sour. Curd and tomato are here. Turmeric stays yellow."
+       },
+       {
+        "at": [
+         7,
+         7
+        ],
+        "say": "Neither sour nor soapy: pure water. Turmeric is yellow."
+       },
+       {
+        "at": [
+         8,
+         9
+        ],
+        "say": "Mildly soapy. Baking soda water is here. Turmeric turns orange, then red-brown."
+       },
+       {
+        "at": [
+         10,
+         14
+        ],
+        "say": "Strongly soapy. Washing soda and slaked lime are here. Turmeric turns deep red. Liquids this strong can burn skin and eyes: only grown-ups handle them."
+       }
+      ]
+     },
+     "do": "Slide from sour to soapy and find the place where turmeric changes colour. Then find where each of your three test liquids sits.",
+     "see": "Chemists measure sourness on a scale called pH. Low numbers are acids, 7 is neutral, and high numbers are bases, which feel soapy. Turmeric is yellow in acids and red in bases, so turmeric paper can be used to test an unknown liquid. A colour that reports on a liquid in this way is called an indicator."
+    },
+    {
+     "type": "know",
+     "title": "Where colour comes from, and what is on a Kathakali face",
+     "text": "White light is all the colours mixed together. A coloured substance, called a pigment, soaks up some of those colours and sends the rest back to your eye. Turmeric's pigment is a molecule called curcumin. Curcumin soaks up blue and violet light and sends back the rest, which looks yellow. In a base, each curcumin molecule lets go of a tiny piece of itself (a hydrogen ion), and its shape changes slightly. In the new shape it soaks up different light, and what comes back looks red. Lemon juice hands the piece back and the yellow returns. Nothing was destroyed. That is why you could go back and forth.\n\nThe colours of Kathakali were made from what Kerala had. The white chutti was traditionally built up on the actor's jaw, layer upon layer, from rice paste mixed with lime, by a specialist make-up artist, while the actor lay on the floor for hours. Today the ridge is usually shaped paper fixed on with the paste. Black is soot from an oil lamp mixed with oil. The yellow comes from a yellow mineral called manayola, and green is made by grinding that yellow with a blue, such as indigo from the indigo plant, in coconut oil. The red comes from a red mineral. Finally the actor puts a tiny seed from a plant of the brinjal family under each lower eyelid, which turns the whites of the eyes red, so that the eyes blaze against the green.\n\nHere is the careful part. Chemists identify manayola as orpiment, which contains arsenic, and the traditional red as cinnabar, which contains mercury. Both are poisons if they get into the body. Lime can burn skin if the mixture is wrong. Kathakali artists have long experience in using them safely, and some now use ready-made modern colours instead. Never try face paints made from minerals or powders at home. And some shop-bought red powders sold as sindoor have been found to contain lead, which is one reason your experiment today stayed on paper.",
+     "unit": "sci.chemistry.acids-and-bases"
+    },
+    {
+     "type": "math",
+     "title": "Mixing in parts, and counting back the hours",
+     "text": "Colour makers think in parts: so many spoons of one colour to so many of another. To make more of exactly the same shade, multiply every part by the same number. And a make-up artist has to count backwards from the time the play begins.",
+     "worked": [
+      {
+       "t": "A green is 3 spoons of yellow to 1 spoon of blue. That is 4 spoons of paint.",
+       "eq": "3 + 1 = 4"
+      },
+      {
+       "t": "For three actors you need 3 times as much, in the same shade.",
+       "eq": "9 yellow + 3 blue = 12 spoons"
+      },
+      {
+       "t": "The play begins at 9 at night. One actor's make-up and costume take 4 hours.",
+       "eq": "9 − 4 = 5: start at 5 in the evening"
+      },
+      {
+       "t": "If the play ends at 3 in the morning, how long has the actor been in make-up since 5 pm?",
+       "eq": "7 hours to midnight + 3 = 10 hours"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A lighter green is 5 spoons of yellow to 1 of blue. How many spoons of each do you need to make 18 spoons of it?",
+       "a": "15 yellow and 3 blue. One batch is 6 spoons, and 18 is three batches.",
+       "hint": "How many spoons in one batch? How many batches make 18?"
+      },
+      {
+       "q": "Make-up takes 3 and a half hours and the play begins at 8 pm. When must the make-up begin?",
+       "a": "At 4.30 in the afternoon.",
+       "hint": "Go back 3 hours from 8, then half an hour more."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "The Tripunithura Kathakali Kendram Ladies Troupe, and the chutti artists",
+     "when": "The troupe was formed in 1975",
+     "where": "Tripunithura, near Kochi, Kerala",
+     "text": "For about three hundred years Kathakali was performed by men only. In 1975 a group of women in Tripunithura formed a Kathakali troupe in which every role, hero, demon and queen alike, is played by a woman. They have kept it going for about fifty years, and in 2017 the President of India gave them the Nari Shakti Puraskar, a national award for women. A few women had performed before them, and one women's group in Thrissur had lasted some years in the 1960s. In 2021 Kerala Kalamandalam, the best-known Kathakali school, admitted girls to its Kathakali acting course for the first time since it opened in 1930.\n\nBehind every painted face is a make-up artist, the chuttikkaran, who trains for years to build the chutti and paint the fine lines, and who works for hours before each show. One of them, Thiruvalla Ramakrishna Panicker, is credited with introducing the paper chutti in the middle of the 1900s, which made the ridge lighter and quicker to make.",
+     "credit": "The audience remembers the actor. The chutti artists, the costume makers and the helpers who dress the actor are rarely named on the poster, though without them there is no green hero."
+    },
+    {
+     "type": "history",
+     "title": "How Kathakali began",
+     "when": "The 1600s to 1930",
+     "text": "Kathakali took shape in Kerala in the 1600s. Tradition says that a ruler of Kottarakkara composed a set of plays on the story of Rama, called Ramanattam, and that Kathakali grew out of them. It borrowed from what was already there: the eye-acting and hand language of Koodiyattam, the temple dance-drama Krishnanattam, ritual arts with painted faces, and the body training of Kerala's martial art, kalaripayattu. Performances ran through the night in temple yards and courtyards, lit by one big bronze oil lamp.\n\nBy the early 1900s the royal houses and great families who had paid for Kathakali troupes were losing their wealth, and the art was in danger. In 1930 the Malayalam poet Vallathol Narayana Menon, with Mukunda Raja, founded Kerala Kalamandalam to teach Kathakali and other Kerala arts. The school is at Cheruthuruthy, on the bank of the river Bharathapuzha, and still teaches today."
+    },
+    {
+     "type": "notebook",
+     "prompt": "Glue your test paper into your book and label every spot with what you dropped on it and what colour it turned. Then design a Kathakali-style face for a character of your own invention. Choose the colours and write what each colour tells the audience about who this is.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "roots",
+   "n": 10,
+   "title": "Two thousand years, and who carried the dance",
+   "question": "How old are these dances really, how do we know, and who kept them alive all that time?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "You have met an old book again and again in this journey: the Natya Shastra. You have met carvings in caves and temples. And you have met people who danced because their mothers, fathers and teachers did. These are the three kinds of evidence a historian of dance has: writing, stone and living memory. Each tells a part and hides a part. Today you lay them out on one long line and see how much time you are looking at.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M10 40L110 40"
+       ],
+       [
+        "fill",
+        "M21.9 36H37.7V44H21.9Z"
+       ],
+       [
+        "dark",
+        "M24.3 40a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0Z"
+       ],
+       [
+        "dark",
+        "M67.9 40a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0Z"
+       ],
+       [
+        "dark",
+        "M77.8 40a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0Z"
+       ],
+       [
+        "dark",
+        "M85.7 40a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0Z"
+       ],
+       [
+        "dark",
+        "M98.7 40a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0Z"
+       ],
+       [
+        "dark",
+        "M104.7 40a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0Z"
+       ],
+       [
+        "dark",
+        "M107.5 40a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0Z"
+       ],
+       [
+        "red",
+        "M110 33L110 47"
+       ]
+      ],
+      "text": [
+       [
+        29.79414093428345,
+        30,
+        "the old book?"
+       ],
+       [
+        19.835312747426762,
+        54,
+        "cave carvings"
+       ],
+       [
+        79.27949326999209,
+        30,
+        "Konark"
+       ],
+       [
+        89.1575613618369,
+        54,
+        "Sankardev"
+       ],
+       [
+        100.22169437846398,
+        30,
+        "Raas Lila"
+       ],
+       [
+        104,
+        60,
+        "today"
+       ],
+       [
+        12,
+        68,
+        "500 BCE"
+       ],
+       [
+        60,
+        76,
+        "each dot is something you will mark"
+       ]
+      ],
+      "caption": "A time line from 500 BCE on the left to today on the right. A shaded band marks the centuries in which the Natya Shastra was most probably put together. Dots mark the cave carvings of Udayagiri, the Konark temple, the birth of Sankardev and the first Raas Lila. A red line marks today."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A time line as long as a room",
+     "need": "Eight sheets of paper (used on one side is fine), tape, a ruler or measuring tape, a pencil and two colour pencils.",
+     "steps": [
+      {
+       "t": "Tape the eight sheets end to end by their short edges, to make one long strip about 2 metres 30 long. Rule a line along the middle.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M6 30H114V44H6Z"
+         ],
+         [
+          "thin",
+          "M19.5 30L19.5 44"
+         ],
+         [
+          "thin",
+          "M33 30L33 44"
+         ],
+         [
+          "thin",
+          "M46.5 30L46.5 44"
+         ],
+         [
+          "thin",
+          "M60 30L60 44"
+         ],
+         [
+          "thin",
+          "M73.5 30L73.5 44"
+         ],
+         [
+          "thin",
+          "M87 30L87 44"
+         ],
+         [
+          "thin",
+          "M100.5 30L100.5 44"
+         ],
+         [
+          "cut",
+          "M20 56L100 56M97.5 54.7L100 56L97.5 57.3"
+         ],
+         [
+          "cut",
+          "M100 56L20 56M22.5 57.3L20 56L22.5 54.7"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          24,
+          "eight sheets taped end to end"
+         ],
+         [
+          60,
+          66,
+          "1 cm for every 10 years"
+         ]
+        ],
+        "caption": "Eight sheets of paper taped end to end into one long strip. A double arrow under the strip says one centimetre stands for ten years."
+       }
+      },
+      {
+       "t": "Your scale is 1 centimetre for every 10 years. Make a mark near the right-hand end and label it with this year. Measure 202 and a half centimetres back to the left and label that mark '1 CE'. Everything left of it is BCE."
+      },
+      {
+       "t": "Colour a band from 20 cm left of '1 CE' to 20 cm right of it. Label it 'Natya Shastra: most likely put together somewhere in here'."
+      },
+      {
+       "t": "Mark these, measuring from '1 CE' (divide the year by 10 to get centimetres): cave carvings at Udayagiri, about 100 BCE (10 cm to the left). Abhinavagupta, about 1000. Konark temple, about 1250. Sankardev born, 1449. Kathakali and Kuchipudi take shape, the 1600s. First Raas Lila, 1779. The campaign against dancers begins, 1892. Kalamandalam founded, 1930. Sangeet Natak Akademi, 1952. Sattriya recognised, 2000."
+      },
+      {
+       "t": "Last, mark the year you were born. Measure the gap between your birth and today, in millimetres."
+      }
+     ],
+     "record": [
+      {
+       "k": "lifeMm",
+       "label": "Your whole life on the strip",
+       "unit": "mm"
+      },
+      {
+       "k": "sankarCm",
+       "label": "From Sankardev's birth to today on the strip",
+       "unit": "cm"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "On a strip where 1 cm is 10 years, about how long is the whole life of an eight-year-old?",
+     "options": [
+      "About as long as a hand",
+      "About as wide as a fingernail",
+      "Longer than one sheet of paper"
+     ],
+     "answer": 1,
+     "why": "Eight years is eight tenths of a centimetre: 8 millimetres, about the width of a fingernail, on a strip more than two metres long. A grandmother of 70 is 7 centimetres. A dance that has been handed on for a thousand years has passed through something like forty teachers in a row, each one teaching the next. If you guessed a hand, you are not alone: our own lives always feel longer than they look on a time line."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Year",
+      "min": -500,
+      "max": 2026,
+      "start": 1500,
+      "unit": "(years before 1 are BCE)",
+      "show": [
+       {
+        "at": [
+         -500,
+         -201
+        ],
+        "say": "People certainly danced: nobody doubts it. But no book of dance from these centuries has survived. A few scholars think the oldest parts of the Natya Shastra may go back this far."
+       },
+       {
+        "at": [
+         -200,
+         200
+        ],
+        "say": "Most scholars place the putting-together of the Natya Shastra somewhere in these four centuries. Dancers are carved in the caves at Udayagiri in Odisha."
+       },
+       {
+        "at": [
+         201,
+         900
+        ],
+        "say": "Temples rise across India with dancers carved on their walls. Temple records begin to mention women and men whose work was to dance and make music."
+       },
+       {
+        "at": [
+         901,
+         1300
+        ],
+        "say": "Abhinavagupta in Kashmir writes his great explanation of the Natya Shastra. Koodiyattam is performed in Kerala's temples. The Konark temple is built with its dance hall."
+       },
+       {
+        "at": [
+         1301,
+         1700
+        ],
+        "say": "Sankardev in Assam creates plays with dance for his monasteries. Dance-dramas grow in the village of Kuchipudi. Kathakali takes shape in Kerala. Kathak is danced in temples and in the Mughal and Rajput courts."
+       },
+       {
+        "at": [
+         1701,
+         1857
+        ],
+        "say": "The Raas Lila is created in Manipur. Kings in Thanjavur, Travancore, Awadh and elsewhere pay for dancers and musicians."
+       },
+       {
+        "at": [
+         1858,
+         1946
+        ],
+        "say": "British rule. The courts lose their power and money. Dancers are shamed and lose their living. From the 1920s and 1930s, people begin to rebuild: session 11."
+       },
+       {
+        "at": [
+         1947,
+         2026
+        ],
+        "say": "Schools, academies and stages. Eight dances are named classical. People of every community, and all over the world, learn them."
+       }
+      ]
+     },
+     "do": "Slide through the centuries, slowly, from the far left to today.",
+     "see": "The dances were never frozen. In every band something was being made, borrowed, lost or rebuilt. What is 'ancient' about them is the unbroken handing on, from teacher to student."
+    },
+    {
+     "type": "know",
+     "title": "The Natya Shastra: what is known and what is argued",
+     "text": "The Natya Shastra is a book in Sanskrit verse about theatre, which in ancient India meant acting, dance and music together. The version studied most has about 6,000 verses in 36 chapters. It covers an astonishing range: how to build a theatre, how to bless the stage, the rasas you met in session 8, movements for every part of the body down to the eyeballs and eyebrows, hand shapes, 108 units of dance movement called karanas, make-up, costume, musical scales, drums, how to run a troupe, and how to judge a good show.\n\nThe book says of itself that it was made as a fifth Veda that people of every group could hear and see, including those who were shut out from hearing the other four. It also notices that different regions had their own styles and names four of them: a southern, an eastern, a western and a northern. So even then there were many dances in the land.\n\nTradition names its author as the sage Bharata. Beyond that, little is certain. Nobody knows exactly when it was written. Estimates by scholars run from about 500 BCE to about 500 CE, and many settle between 200 BCE and 200 CE. It was passed on by memory and by hand-copying on palm leaves, which rot, so the copies that survive are far younger than the book. The copies also differ from each other.\n\nOther books followed, and each region had its own: the Abhinaya Darpana on gesture, the Sangita Ratnakara of the 1200s on music and dance, a Kerala handbook of hand shapes, and many more. The dances of today draw on these, and even more on what teachers showed their students, which no book holds."
+    },
+    {
+     "type": "math",
+     "title": "Sums on a time line",
+     "text": "A scale lets you turn years into centimetres and back. And crossing from BCE to CE needs one bit of care.",
+     "worked": [
+      {
+       "t": "Sankardev was born in 1449. On the strip, how far is that from the year 2026?",
+       "eq": "2026 − 1449 = 577 years, so 57.7 cm"
+      },
+      {
+       "t": "The book has about 6,000 verses in 36 chapters. On average:",
+       "eq": "6000 ÷ 36 = about 167 verses a chapter"
+      },
+      {
+       "t": "From 200 BCE to 200 CE looks like 200 + 200.",
+       "eq": "200 + 200 = 400"
+      },
+      {
+       "t": "But our calendar has no year zero: 1 BCE is followed by 1 CE. So the exact gap is one less.",
+       "eq": "400 − 1 = 399 years"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your life measured {lifeMm} mm on the strip. How many of your lifetimes fit between Sankardev's birth and today, about?",
+       "a": "Divide 577 years by your age. For an eight-year-old it is about 72 lifetimes.",
+       "hint": "577 ÷ your age in years."
+      },
+      {
+       "q": "The Konark temple was built about 1250. The cave carvings at Udayagiri are from about 100 BCE. About how many years apart are they?",
+       "a": "About 1,350 years (1250 + 100, less 1 for the missing year zero, which hardly matters when the dates are rough).",
+       "hint": "Add the BCE years to the CE years."
+      },
+      {
+       "q": "If each teacher teaches for about 25 years before their student takes over, about how many teachers in a row carry a dance across 1,000 years?",
+       "a": "About 40.",
+       "hint": "1000 ÷ 25."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "The communities who carried the dances",
+     "when": "Over many centuries, until the 1900s",
+     "where": "All over India",
+     "text": "For most of history these dances belonged to particular communities, and a child learned by being born into one or being given to one.\n\nIn Odisha, women called maharis danced and sang in the Jagannath temple at Puri, and gotipuas, boys dressed as girls, danced outside the temples. In the Tamil and Telugu country, women known as devadasis were dedicated to temples and danced there and at courts, taught by men of their own community. In the north, families of Kathak storytellers and professional women called tawaifs danced in temples, courts and salons. In the village of Kuchipudi, in Andhra Pradesh, families of Brahmin men performed dance-dramas and played every part, women included. In Assam, monks danced in the monasteries. In Manipur, maibi priestesses led the Lai Haraoba. In Kerala, a few temple families kept Koodiyattam, and Kathakali troupes were kept by kings and landlords.\n\nThe women of the hereditary communities were among the best-educated women of their time in music, dance, poetry and languages. Some owned land and passed it to their daughters, which few other women could do. It is also true that girls were dedicated without being asked, and that when the temples and courts lost their money, many were left poor and were exploited. Both things are part of the history.",
+     "credit": "When the dances moved to the modern stage, most of the credit went to the reformers and new teachers who moved them, many from privileged castes. The hereditary dancers and musicians, who had made the art and held it for centuries, were mostly pushed out and left unnamed. Sashimani Devi, often called the last mahari of the Jagannath temple, died in 2015."
+    },
+    {
+     "type": "history",
+     "title": "The years of shame",
+     "when": "1858 to 1947",
+     "text": "After 1858 the British crown ruled most of India directly. The kings and nobles who had paid for dance lost power and income. Many British officials and Christian missionaries looked at women who danced in temples and courts and saw only something immoral. They called every such performance a 'nautch', from the Hindi word naach, dance. In 1892 a campaign called the anti-nautch movement began in Madras, asking respectable people never to attend a dance. Many educated Indians joined it.\n\nPeople took different sides for different reasons. Dr Muthulakshmi Reddy, one of India's first women doctors and lawmakers, whose own mother came from a devadasi family, fought to end the dedication of girls to temples, because she had seen the harm it could do. Devadasi women such as the singer and scholar Bangalore Nagarathnamma answered that they were artists with a right to their work and their dignity. A law passed in Madras in 1947 ended dedication. By then most of the hereditary dancers had lost their place in the art.\n\nIn Manipur, which the British took over in 1891, the Raas Lila survived mainly in temples. In Kerala, Mohiniyattam nearly vanished. Almost every dance in this journey came close to being lost in these years."
+    },
+    {
+     "type": "open",
+     "q": "Who wrote the Natya Shastra, and when?",
+     "views": [
+      {
+       "who": "The tradition handed down by teachers",
+       "view": "The sage Bharata received the knowledge from the god Brahma and taught it to his hundred sons. The book is one work by one author, and very ancient."
+      },
+      {
+       "who": "Many scholars of Sanskrit",
+       "view": "The book grew over several centuries, roughly between 200 BCE and 200 CE, with verses added and changed by more than one hand. 'Bharata' may even be a name for a whole line of actors and teachers."
+      },
+      {
+       "who": "Kapila Vatsyayan (1928 to 2020), in her book on Bharata and the Natya Shastra",
+       "view": "Whoever held the pen, the book hangs together as one plan and one way of seeing, so it makes sense to speak of a single guiding mind."
+      },
+      {
+       "who": "Scholars at the two ends of the range",
+       "view": "Some place the oldest parts as early as 500 BCE, and some date the book as we have it as late as 500 CE. The surviving copies are too young to settle it."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Fold your time line strip and tuck it into your book, or draw a small copy across two pages. On the facing page write the three kinds of evidence (writing, stone, living memory) and one thing each can tell us and one thing each cannot.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "revival",
+   "n": 11,
+   "title": "From temple and court to the stage",
+   "question": "How did dances that were nearly lost a hundred years ago end up in schools and on stages everywhere? And who decides which dances are 'classical'?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Session 10 ended at a low point: by the 1920s, nearly every dance in this journey was in danger. Today a child in almost any Indian city, of any community, can walk into a class in Kathak or Odissi, and there are teachers in many other countries. That change happened within about one long lifetime. It was done by particular people, many of them women, who went looking for the old teachers, opened schools and put the dances on a stage with lights and tickets. Something was saved, something was changed, and something was lost. All three are true at once.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M8 60V36L22 22L36 36V60Z"
+       ],
+       [
+        "thin",
+        "M22 22L22 14"
+       ],
+       [
+        "dark",
+        "M18 48H26V60H18Z"
+       ],
+       [
+        "paper",
+        "M46 60V34H74V60Z"
+       ],
+       [
+        "paper",
+        "M46 34L50 26H70L74 34Z"
+       ],
+       [
+        "dark",
+        "M56 46H64V60H56Z"
+       ],
+       [
+        "paper",
+        "M84 60V44H114V60Z"
+       ],
+       [
+        "soft",
+        "M84 44C90 30 108 30 114 44Z"
+       ],
+       [
+        "fill",
+        "M86 30L90 44H86Z"
+       ],
+       [
+        "fill",
+        "M112 30L108 44H112Z"
+       ],
+       [
+        "cut",
+        "M37 46L45 46M42.5 44.7L45 46L42.5 47.3"
+       ],
+       [
+        "cut",
+        "M75 46L83 46M80.5 44.7L83 46L80.5 47.3"
+       ],
+       [
+        "thin",
+        "M4 60L118 60"
+       ]
+      ],
+      "text": [
+       [
+        22,
+        70,
+        "temple"
+       ],
+       [
+        60,
+        70,
+        "court"
+       ],
+       [
+        99,
+        70,
+        "stage"
+       ],
+       [
+        60,
+        10,
+        "where the dances have lived"
+       ]
+      ],
+      "caption": "Three buildings in a row: a temple with a pointed roof, a court with a flat roof, and a stage with curtains. Arrows lead from the temple to the court and from the court to the stage."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A dance survey of your own people",
+     "need": "Paper, a pencil, and five to ten people to ask: family, neighbours, and grandparents or great-aunts on the phone.",
+     "steps": [
+      {
+       "t": "Ask each person three questions. Which dances have you danced yourself, even once, at a festival, wedding or school? Which dances have you watched on a stage? Which dances did your mother or grandmother dance?"
+      },
+      {
+       "t": "Write every dance named, exactly as the person names it, and put a tally mark beside it each time it comes up. Ask where and when each was danced: at Navaratri, at harvest, at a wedding, in a temple, on a stage."
+      },
+      {
+       "t": "Sort your list into two columns: dances that people in your survey did themselves, with everyone joining in, and dances that people watched trained performers do."
+      },
+      {
+       "t": "Count how many different dances you collected, and which was named most often."
+      }
+     ],
+     "record": [
+      {
+       "k": "surveyPeople",
+       "label": "People you asked",
+       "unit": "people"
+      },
+      {
+       "k": "surveyDances",
+       "label": "Different dances named",
+       "unit": "dances"
+      },
+      {
+       "k": "surveyTop",
+       "label": "The dance named most often",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Sattriya has been danced in the monasteries of Assam since the 1500s. In which year did the Sangeet Natak Akademi add it to its list of classical dances?",
+     "options": [
+      "1952",
+      "1975",
+      "2000"
+     ],
+     "answer": 2,
+     "why": "2000: on 15 November of that year. The dance did not change that day. A committee changed its mind, after decades of work by Assamese scholars, monks and dancers who kept showing what Sattriya was. A list tells you what the people who made the list had seen and valued. If you guessed 1952, you guessed that an old dance would have been listed from the start, which would have been fair."
+    },
+    {
+     "type": "know",
+     "title": "Classical, folk, and why the line is blurry",
+     "text": "The dances on the Akademi's list share certain things: a detailed grammar of movement, written books that teachers refer to, years of training under a teacher, and performance by trained dancers for people who sit and watch.\n\nIndia also has hundreds of dances that whole communities do together, and your survey has probably found some. In garba, in Gujarat, rings of people circle a lamp or an image of the goddess for the nine nights of Navaratri. Bihu is danced in Assam at the spring new year in the middle of April, to the dhol drum and a pipe made of buffalo horn. Bhangra comes from Punjab and is linked with the harvest festival of Baisakhi and the big two-sided dhol. In Kerala, women dance thiruvathirakali in a ring round a lamp, clapping as they go. In Tamil Nadu, women dance kummi in a ring to their own clapping and singing, without any instrument, and karagattam dancers balance a decorated pot on the head, which you can now explain with session 3. In Maharashtra, lavani is sung and danced by women to the fast beat of the dholki drum.\n\nThese are usually called folk dances. The word should never be read as 'simpler' or 'lesser'. Lavani and karagattam artists train for years. The rhythm maths of a bihu drummer is as real as that of a Kathak dancer. And the line is blurry: the Raas Lila of Manipur and the plays of the Assam monasteries are community worship and classical dance at the same time. Many artists point out that the dances called classical are mostly those that upper-caste reformers took up in the last century, while many dances called folk belong to communities with less power, such as the Kolhati women who have carried lavani and have faced a great deal of scorn for it.",
+     "unit": "math.data.sorting-and-tallies"
+    },
+    {
+     "type": "math",
+     "title": "Read your survey",
+     "text": "A tally becomes a bar graph when you draw one bar for each dance, as tall as its number of tally marks. Then you can answer questions by looking.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M16 8L16 62L116 62"
+       ],
+       [
+        "fill",
+        "M24 20H38V62H24Z"
+       ],
+       [
+        "fill",
+        "M46 34H60V62H46Z"
+       ],
+       [
+        "fill",
+        "M68 41H82V62H68Z"
+       ],
+       [
+        "fill",
+        "M90 55H104V62H90Z"
+       ]
+      ],
+      "text": [
+       [
+        31,
+        72,
+        "garba"
+       ],
+       [
+        53,
+        72,
+        "kummi"
+       ],
+       [
+        75,
+        72,
+        "Kathak"
+       ],
+       [
+        97,
+        72,
+        "bihu"
+       ],
+       [
+        31,
+        16,
+        "6"
+       ],
+       [
+        53,
+        30,
+        "4"
+       ],
+       [
+        75,
+        37,
+        "3"
+       ],
+       [
+        97,
+        51,
+        "1"
+       ]
+      ],
+      "caption": "A bar graph of the dances eight people had danced or watched. Six named garba, four named kummi, three named Kathak and one named bihu."
+     },
+     "worked": [
+      {
+       "t": "Lakshmi asked 8 people. Garba was named 6 times, kummi 4, Kathak 3 and bihu once.",
+       "eq": "6 + 4 + 3 + 1 = 14 mentions"
+      },
+      {
+       "t": "There were more mentions than people, because one person can name several dances."
+      },
+      {
+       "t": "What fraction of the 8 people named garba?",
+       "eq": "6 out of 8 = ¾"
+      },
+      {
+       "t": "Sattriya waited from the founding of the Akademi in 1952 until 2000 to be listed.",
+       "eq": "2000 − 1952 = 48 years"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Draw the bar graph of your own survey. You asked {surveyPeople} people and collected {surveyDances} different dances. Which bar is tallest, and what fraction of the people named that dance?",
+       "a": "The tallest bar is {surveyTop}. Write its tally over the number of people you asked.",
+       "hint": "Tally marks for the top dance, out of people asked."
+      },
+      {
+       "q": "In your two columns, which is longer: dances people did themselves, or dances people watched? What might that tell you?",
+       "a": "In most families the 'did it myself' column is longer. Far more people in India dance community dances than ever learn a classical one.",
+       "hint": "Count each column."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Sonal Mansingh, Madhavi Mudgal, Aruna Mohanty and Mallika Sarabhai",
+     "when": "Born 1944, 1951, 1960 and 1954",
+     "where": "Delhi, Bhubaneswar and Ahmedabad",
+     "text": "These four belong to the generations after the rebuilding, who made the dances speak about their own time. Sonal Mansingh dances both Bharatanatyam and Odissi. After a car accident in 1974 doctors doubted she would dance again, and she returned to the stage and founded a dance centre in Delhi. Madhavi Mudgal, a student of Kelucharan Mohapatra, is known for group works in Odissi in which the dancers' paths weave patterns on the floor, and she has taught for decades in Delhi. Aruna Mohanty in Bhubaneswar has made many new Odissi dance-works for groups, on subjects old and new. Mallika Sarabhai, a dancer of Bharatanatyam and Kuchipudi in Ahmedabad, uses dance and theatre to speak about violence against women and other injustice, at the academy her mother, the dancer Mrinalini Sarabhai, founded.",
+     "credit": "Each of these dancers names the teachers before her. The line usually runs back, within three or four steps, to a mahari, a gotipua, a devadasi or a village actor whose name is hard to find in any book."
+    },
+    {
+     "type": "history",
+     "title": "How each dance was rebuilt",
+     "when": "The 1920s to 2000",
+     "text": "Kerala. In 1930 the poet Vallathol founded Kerala Kalamandalam, which saved Kathakali. Mohiniyattam had nearly disappeared, and was taught there from a few women who still remembered it. Kalamandalam Kalyanikutty Amma (1915 to 1999) spent her life collecting, teaching and writing down the dance. Kalamandalam Satyabhama (1937 to 2015) reshaped how it is taught, and became the school's first woman vice-principal and then its principal. Kalamandalam Kshemavathy (born 1948) has taught it for decades in Thrissur.\n\nOdisha. In the late 1950s a group of teachers and scholars who called themselves Jayantika met again and again to agree on what Odissi should be. They drew on the maharis, the gotipuas, temple carvings and old books. Pankaj Charan Das, Kelucharan Mohapatra, Deba Prasad Das and Mayadhar Raut were among them. Young women took the dance to the stage: Laxmipriya Mohapatra is remembered as the first to dance Odissi in a theatre, in the 1940s, and Priyambada Mohanty danced it at a national youth festival in Delhi in 1954, where critics from outside Odisha took notice.\n\nAndhra Pradesh. Kuchipudi is named after a village in the Krishna district, whose families of men performed dance-dramas from place to place. It is a cousin of two other dance-drama traditions of the south, Yakshagana of Karnataka and Bhagavata Mela of the Tamil country. Tradition credits a teacher called Siddhendra Yogi with its best-loved drama, the Bhama Kalapam, though his dates are not known for certain. Vedantam Lakshminarayana Sastri (1886 to 1956) broke with custom by teaching Kuchipudi to women and shaping solo dances from the group dramas. Vempati Chinna Satyam (1929 to 2012) built on this at his academy in Chennai. Within two generations a dance of village men had become a dance mostly of women, among them Yamini Krishnamurthy and Shobha Naidu. Vedantam Satyanarayana Sarma went on playing the heroine Satyabhama in the old way and was famous for it.\n\nManipur. In 1919 the poet Rabindranath Tagore saw Manipuri dance in Sylhet and invited teachers to his school at Santiniketan in Bengal. Later Guru Bipin Singh (1918 to 2000) worked out how to present the temple dance on a stage. Four sisters from a Gujarati family in Mumbai, Nayana, Ranjana, Suverna and Darshana Jhaveri, gave their lives to it, and with him and the dancer Kalavati Devi they founded a school, the Manipuri Nartanalaya, in 1972.\n\nAssam. Srimanta Sankardev (1449 to 1568), a saint, poet and playwright, wrote plays with song and dance to teach devotion to Krishna, and his followers founded monasteries called sattras, many of them on the river island of Majuli, where monks performed them. That is where the name Sattriya comes from. The dance stayed inside the monasteries longest. Rasheswar Saikia Barbayan, a monk-teacher, is usually credited with being the first to teach it to girls outside, and some accounts say he was made to leave his monastery for it. Today most Sattriya dancers on stage are women.\n\nThe north. Leila Sokhey, known as Madame Menaka (1899 to 1947), put Kathak on the modern stage in the 1930s with a troupe that toured Europe, when women of her class did not dance in public. In film after film, dancers such as Sitara Devi and the sisters Lalitha, Padmini and Ragini from Thiruvananthapuram brought classical dance to millions of people who had never entered a theatre."
+    },
+    {
+     "type": "open",
+     "q": "Should there be a list of 'classical' dances at all, and who belongs on it?",
+     "views": [
+      {
+       "who": "The Sangeet Natak Akademi",
+       "view": "At the time of writing it recognises eight: Bharatanatyam, Kathak, Kathakali, Kuchipudi, Manipuri, Mohiniyattam, Odissi and Sattriya."
+      },
+      {
+       "who": "India's Ministry of Culture, and supporters of Chhau",
+       "view": "The Ministry's own lists have included Chhau, a martial dance of Odisha, Jharkhand and West Bengal, masked in two of its three styles, as a ninth. Its supporters say it has as much grammar and history as the others."
+      },
+      {
+       "who": "Scholars such as Drid Williams, and supporters of Yakshagana and Bhagavata Mela",
+       "view": "Dance-dramas such as Yakshagana of Karnataka and Bhagavata Mela of Tamil Nadu also meet the tests. Different scholars count anything from six to twelve or more."
+      },
+      {
+       "who": "Critics of the list, among them the musician and writer T. M. Krishna",
+       "view": "The wall between 'classical' and 'folk' in Indian arts is mostly a wall of caste and power. It lifts up the arts of the privileged and pushes down the arts of everyone else, and it would be better to stop ranking."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your survey bar graph in your book. Then choose one person from today's session or from your own family who danced, and write a short page about them: where, when, what they danced, and who taught them. If it is someone in your family, ask them for the story and write it in their words.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "make",
+   "n": 12,
+   "title": "Make your own dance-story, with a score",
+   "question": "Can I make a short dance that tells a story, keep it in rhythm, and write it down so someone else could dance it?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "This is the last sitting, and everything meets here: balance from session 3, circles and angles from session 4, the rhythm cycle and the tihai from session 5, feelings and hand shapes from session 8, and the long line of makers from sessions 10 and 11. Dancers remember their dances by speaking them. Kathak dancers say syllables such as 'ta thei thei tat'. Dancers in the south say 'ta ka dhi mi'. The syllables are a score that lives in the mouth. Today you make a score that lives on paper as well. Look at the picture: one cycle, three rows.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M10 14H114V50H10Z"
+       ],
+       [
+        "thin",
+        "M23 14L23 26"
+       ],
+       [
+        "thin",
+        "M36 14L36 26"
+       ],
+       [
+        "thin",
+        "M49 14L49 26"
+       ],
+       [
+        "thin",
+        "M62 14L62 26"
+       ],
+       [
+        "thin",
+        "M75 14L75 26"
+       ],
+       [
+        "thin",
+        "M88 14L88 26"
+       ],
+       [
+        "thin",
+        "M101 14L101 26"
+       ],
+       [
+        "thin",
+        "M62 26L62 50"
+       ],
+       [
+        "thin",
+        "M10 26L114 26"
+       ],
+       [
+        "thin",
+        "M10 38L114 38"
+       ],
+       [
+        "dark",
+        "M14.3 20a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0Z"
+       ],
+       [
+        "dark",
+        "M66.3 20a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0Z"
+       ],
+       [
+        "dark",
+        "M92.3 20a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0Z"
+       ],
+       [
+        "paper",
+        "M40.9 20a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+       ],
+       [
+        "paper",
+        "M27.9 20a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+       ],
+       [
+        "paper",
+        "M53.9 20a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+       ]
+      ],
+      "text": [
+       [
+        16.5,
+        11,
+        "1"
+       ],
+       [
+        29.5,
+        11,
+        "2"
+       ],
+       [
+        42.5,
+        11,
+        "3"
+       ],
+       [
+        55.5,
+        11,
+        "4"
+       ],
+       [
+        68.5,
+        11,
+        "5"
+       ],
+       [
+        81.5,
+        11,
+        "6"
+       ],
+       [
+        94.5,
+        11,
+        "7"
+       ],
+       [
+        107.5,
+        11,
+        "8"
+       ],
+       [
+        36,
+        34,
+        "hands: bird lands"
+       ],
+       [
+        88,
+        34,
+        "bird flies"
+       ],
+       [
+        36,
+        46,
+        "face: wonder"
+       ],
+       [
+        88,
+        46,
+        "sorrow"
+       ],
+       [
+        60,
+        62,
+        "top row: feet (dot = stamp, ring = tap)"
+       ],
+       [
+        60,
+        72,
+        "one cycle of 8 beats"
+       ]
+      ],
+      "caption": "A score for one cycle of eight beats, drawn as a grid with eight columns. The top row shows the feet: a filled dot for a stamp on beats 1, 5 and 7, and a ring for a tap on beats 2, 3 and 4. The middle row says what the hands show and the bottom row names the feeling on the face."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Compose, write, rehearse, perform",
+     "need": "Paper, a ruler, a pencil, a clear floor that is not slippery, bare feet, and someone to watch at the end. A drum, a steel tumbler and spoon, or a helper's claps to keep the beat.",
+     "steps": [
+      {
+       "t": "Choose a story with four moments. The hero can be anyone: you, a crow, a river, a grandmother, a seed. For example: a seed sleeps, rain comes, the seed pushes up, the plant opens to the sun. Give each moment one feeling from the nine."
+      },
+      {
+       "t": "Choose your cycle: 8, 10 or 16 beats. Rule a grid like the one in the picture: one block for each moment, each block as many columns wide as your cycle, with three rows for feet, hands and face."
+      },
+      {
+       "t": "Fill in the feet row first. Use a dot for a stamp, a ring for a light tap and a dash for a rest. Make up a spoken syllable for each (ta for a stamp, ki for a tap, a silent breath for a rest) and say the row aloud until it runs smoothly."
+      },
+      {
+       "t": "Fill in the hands row (name a hand shape or draw it) and the face row (name the feeling). Use any style you have seen in this journey, or your own mix. Use the mirror trick in at least one place: do a movement to the right, then the same to the left.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M30.1 22.4a3.9 3.9 0 1 0 7.8 0a3.9 3.9 0 1 0 -7.8 0Z"
+         ],
+         [
+          "thin",
+          "M34 26.2L34 44.4M34 29L24.1 30.1L18.6 22.4M34 29L42.8 42.2M34 44.4L28.5 64.2M34 44.4L39.5 64.2"
+         ],
+         [
+          "paper",
+          "M82.1 22.4a3.9 3.9 0 1 0 7.8 0a3.9 3.9 0 1 0 -7.8 0Z"
+         ],
+         [
+          "thin",
+          "M86 26.2L86 44.4M86 29L77.2 42.2M86 29L95.9 30.1L101.4 22.4M86 44.4L80.5 64.2M86 44.4L91.5 64.2"
+         ],
+         [
+          "fold",
+          "M60 8L60 72"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          5,
+          "mirror line"
+         ],
+         [
+          34,
+          76,
+          "to the right side"
+         ],
+         [
+          86,
+          76,
+          "then to the left"
+         ]
+        ],
+        "caption": "Two stick figures facing you, one each side of a dotted mirror line. One raises the arm nearest the left edge of the picture and the other raises the arm nearest the right edge, so each is the mirror image of the other."
+       }
+      },
+      {
+       "t": "Write an ending: a tihai. Choose a short phrase, dance it three times with equal gaps, and plan it with the sum from session 5 so that the last stamp lands on beat one."
+      },
+      {
+       "t": "Rehearse it three times with your helper keeping the beat. Then perform it. Do not tell your watcher the story first. Afterwards ask them to tell you what happened in it, and count how many of your four moments they understood."
+      }
+     ],
+     "record": [
+      {
+       "k": "myCycle",
+       "label": "Beats in your cycle",
+       "unit": "beats"
+      },
+      {
+       "k": "myBeats",
+       "label": "Beats in the whole dance, counting the final beat one",
+       "unit": "beats"
+      },
+      {
+       "k": "understood",
+       "label": "Moments your watcher understood, out of 4",
+       "unit": ""
+      }
+     ],
+     "safety": "Tap and step: no hard stamping on a concrete or tiled floor. No deep knee-bends held for long, no jumps off furniture, and no more spinning than the five slow turns of session 2. Stop if anything hurts."
+    },
+    {
+     "type": "predict",
+     "q": "A dance has four cycles of 8 beats, then a tihai that fills one more cycle and lands on the next beat one. How many beats is that, counting the last one?",
+     "options": [
+      "32",
+      "40",
+      "41"
+     ],
+     "answer": 2,
+     "why": "41. Four cycles are 32 beats. The tihai fills a fifth cycle: 40. And its last stroke falls on beat one of the cycle after that: 41. That one extra beat is the same 'plus one' that made your tihai sum add up to 17 and not 16 in session 5. If you said 40, you counted the cycles perfectly and stopped one beat before the landing."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "count",
+      "items": "🦶",
+      "total": 32,
+      "pick": "Tap one for each beat while you say the feet row of your score aloud. Did you get to the end of your story on the last beat?"
+     },
+     "do": "Say your spoken syllables aloud, one beat for each tap, through all your cycles. If your dance is not 32 beats long, stop at your own number or go round twice.",
+     "see": "If you run out of story before you run out of beats, or the other way round, the score needs changing, and you now know exactly where. This is what a score is for: it lets you find and mend a problem without dancing the whole piece again."
+    },
+    {
+     "type": "know",
+     "title": "How dances are remembered, and how new ones are made",
+     "text": "For most of history a dance was kept in three places: in the body of the dancer, in the spoken syllables, and in the memory of the teacher. Books such as the Natya Shastra described movements in words, and sculptors froze poses in stone. In Europe, in 1928, Rudolf Laban published a way of writing any movement as symbols on a staff, a little like written music, and some dance scholars in India use it. Today most dancers use video too. Every method keeps some things and loses others. A grid like yours keeps rhythm and order very well and keeps the exact curve of an arm badly.\n\nMakers of dances, called choreographers, work with a few simple tools, and you have used them all. Repeat a thing, so that the watcher learns it. Change it a little, so that the watcher is surprised. Mirror it, right and then left. Change the level: high, middle, low. Change the speed while the cycle stays the same. And change the feeling, because a story in which the feeling never changes is not yet a story.\n\nPeople have always made new dances from old ones. Kumudini Lakhia (born in 1930) took Kathak, which had been a solo dance, and made works for groups in which the patterns in space mattered more than any story. Chandralekha (1928 to 2006) in Chennai joined classical dance with yoga and the martial art kalaripayattu. Astad Deboo (1947 to 2020) trained in Kathak and Kathakali and made a modern dance of his own from both. Each of them was criticised by some people for breaking the rules and admired by others for keeping the dance alive."
+    },
+    {
+     "type": "math",
+     "title": "The arithmetic and symmetry of your score",
+     "text": "A score is a table, and a table can be counted. It can also be checked for symmetry.",
+     "worked": [
+      {
+       "t": "Zoya chose a 10-beat cycle and four moments.",
+       "eq": "4 × 10 = 40 beats of story"
+      },
+      {
+       "t": "Her tihai fills one more cycle and lands on the next beat one.",
+       "eq": "40 + 10 + 1 = 51 beats"
+      },
+      {
+       "t": "The tihai must fill 11 counts: three phrases and two gaps. She chose a phrase of 3 and gaps of 1.",
+       "eq": "3 + 1 + 3 + 1 + 3 = 11"
+      },
+      {
+       "t": "Her watcher understood 3 of the 4 moments.",
+       "eq": "3 out of 4 = ¾"
+      },
+      {
+       "t": "In cycle 2 she steps right for 5 beats and mirrors it to the left for 5 beats. Folded down the middle, the two halves of that row match."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your cycle has {myCycle} beats. Work out the total for four moments plus a tihai that lands on beat one. Does it match the {myBeats} you counted?",
+       "a": "Multiply your cycle by 5 and add 1. For 8 it is 41, for 10 it is 51, for 16 it is 81.",
+       "hint": "Four story cycles, one tihai cycle, and one more beat."
+      },
+      {
+       "q": "Your watcher understood {understood} of 4 moments. Which moment was missed, and what could you change in the hands row or the face row to make it clearer?",
+       "a": "There is no single right answer. Often a missed moment needs a slower, bigger gesture, or a clearer change of face before the hands move.",
+       "hint": "Look at the block for the missed moment. Is anything changing there?"
+      },
+      {
+       "q": "Four dancers stand at the front, right, back and left marks of your chalk circle from session 4. If they all move one place round, the picture looks the same. How many degrees did each turn about the centre?",
+       "a": "90 degrees, a quarter turn. The pattern looks the same four times in one full turn.",
+       "hint": "360 ÷ 4."
+      }
+     ]
+    },
+    {
+     "type": "open",
+     "q": "If you change a classical dance, is it still that dance?",
+     "views": [
+      {
+       "who": "Many senior teachers in every one of the eight dances",
+       "view": "The grammar was handed down with great care and must be handed on unchanged. New stories are welcome, but the positions, the rhythm and the way of training are the dance. Change those and you have something else."
+      },
+      {
+       "who": "Choreographers such as Kumudini Lakhia and Chandralekha",
+       "view": "The dances were always changing. What is taught as 'the tradition' is often less than a hundred years old. A form that may not change is a museum piece."
+      },
+      {
+       "who": "Dancers from the hereditary communities, and historians such as Davesh Soneji",
+       "view": "The biggest change already happened, when the dances were taken from the communities who made them. Any talk about what is 'authentic' should begin by listening to those families."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "The last pages of your dance book. Copy your finished score neatly, with the story written above it, the spoken syllables under the feet row and the tihai sum beside it. Write what your watcher understood. Then write three questions about dance that you still want answered, and sign your name as the choreographer.",
+     "kind": "write"
+    }
+   ]
+  }
+ ],
+ "book": {
+  "title": "My Book of Indian Dances",
+  "closing": "By the end your child has a book of about twenty-five pages in their own hand: a map of the eight dances, spin-and-stop times and a drawing of the balance organ, a cardboard dancer with its centre of gravity found, a chalk circle with its angles and their own value for pi, rhythm cycles drawn as circles with tihai sums that work, a kitchen drum experiment, a graph of their own pulse, nine faces and four hand shapes, a turmeric test paper and a painted-face design, a time line more than two metres long, a survey and bar graph of the dances their own people dance, and a page about a dancer who is seldom remembered. Last comes the real thing they made: a dance-story of their own, with a counted rhythm, a tihai that lands on beat one, and a written score that someone else could dance from. They also have a list of questions that nobody has answered yet."
+ }
+}
