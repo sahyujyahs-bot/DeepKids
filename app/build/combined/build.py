@@ -337,7 +337,7 @@ if os.path.exists(os.path.join(LIFE, 'tags.json')):
     data['life'] = {'tags': tags, 'acts': [a for a in acts if a['links']]}
     print('life:', len(data['life']['acts']), 'activities,', len(tags), 'tags')
 # Stream (app/content/stream): things to make by hand, apart from the lessons. Origami: each build is its folds
-data['stream'] = {k: json.load(open(os.path.join(APP, 'content', 'stream', k + '.json'))) for k in ('origami', 'coding', 'codes', 'kolam', 'paper', 'systems', 'nature', 'kitchen', 'solarpunk', 'hardware', 'arduino', 'maths', 'shadow', 'sound', 'stars', 'research', 'words', 'books', 'clay')}
+data['stream'] = {k: json.load(open(os.path.join(APP, 'content', 'stream', k + '.json'))) for k in ('origami', 'coding', 'codes', 'kolam', 'paper', 'systems', 'nature', 'kitchen', 'solarpunk', 'hardware', 'arduino', 'maths', 'shadow', 'sound', 'stars', 'research', 'words', 'books', 'clay', 'maps')}
 
 # multi-day things to make: how many days they take, and what to check on each day (stream/checkins.json), so the app can send a check-in each day
 CHK = json.load(open(os.path.join(APP, 'content', 'stream', 'checkins.json')))

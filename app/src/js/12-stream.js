@@ -897,6 +897,12 @@ const STREAMS = [
     about:
       "Pots, lamps, tiles, toys and a whistle, shaped by hand from clay. What the clay is made of, how it dries, and the potters of India.",
   },
+  {
+    k: "maps",
+    name: "Maps and place",
+    about:
+      "Maps of your room, your street and a river, a compass you make, and whose map it is: finding your way, and where things come from.",
+  },
 ];
 const strmAll = (k) => DATA.stream?.[k] || [];
 // the stream a thing to make belongs to
