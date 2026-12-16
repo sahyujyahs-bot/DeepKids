@@ -4,6 +4,7 @@
   commons  Wikimedia Commons: objects, materials, places, diagrams (slow: Commons limits this machine)
   openverse  Openverse: free pictures from many sites at once (Flickr, museums, libraries), public domain, CC0 and CC BY
   cleveland  Cleveland Museum of Art open access: CC0 pictures of art and objects
+  pixabay    Pixabay: free photos, drawings and AI-made pictures (needs the key in $PIXABAY_KEY or the file /tmp/dk_pixabay_key; never keep it in the repo). Pixabay's rules: at most 100 requests a minute, cache for 24 hours, no mass downloads: use it for single, chosen pictures only
 Only public domain, CC0 and CC BY pictures are offered (never share-alike, non-commercial or no-derivatives).
 Every site is asked politely: one request at a time from this machine, a pause between them (longer for some sites),
 a little random extra wait, and a busy answer waits and tries again.
@@ -36,7 +37,7 @@ ILIC = {'cc0': 'CC0', 'cc-by': 'CC BY'}
 
 # seconds to wait between two requests to the same site; every helper on this machine shares the wait through a lock file
 GAPS = {'wikimedia.org': 2.5, 'api.inaturalist.org': 1.2, 'api.openverse.org': 4.0, 'openaccess-api.clevelandart.org': 2.0,
-        'images-api.nasa.gov': 1.0}
+        'images-api.nasa.gov': 1.0, 'pixabay.com': 1.6}
 
 
 def fetch_url(url):
@@ -146,6 +147,16 @@ def cleveland(q, n):
     return out
 
 
+def pixabay(q, n):
+    key = os.environ.get('PIXABAY_KEY') or (open('/tmp/dk_pixabay_key').read().strip() if os.path.exists('/tmp/dk_pixabay_key') else '')
+    if not key: raise SystemExit('Pixabay needs the key: put it in $PIXABAY_KEY or the file /tmp/dk_pixabay_key (never in the repo)')
+    d = json.loads(fetch_url('https://pixabay.com/api/?' + urllib.parse.urlencode(
+        {'key': key, 'q': q[:100], 'image_type': 'photo', 'safesearch': 'true', 'per_page': 20, 'min_width': 640, 'order': 'popular'})))
+    return [{'id': f"px:{x['id']}", 'licence': 'Pixabay Content License', 'credit': f"{x['user'][:60]}, via Pixabay",
+             'desc': x.get('tags', '')[:160], 'thumb': x['previewURL'], 'big': x.get('largeImageURL') or x['webformatURL']}
+            for x in d.get('hits', [])[:n]]
+
+
 def commons(q, n=6):
     r = get({'action': 'query', 'list': 'search', 'srsearch': q + ' filetype:bitmap', 'srnamespace': 6, 'srlimit': 30})
     titles = [x['title'] for x in r.get('query', {}).get('search', [])]
@@ -191,7 +202,7 @@ def unit_file(uid):
 
 def main(a):
     if a[0] == 'search':
-        c = {'inat': inat, 'nasa': nasa, 'commons': commons, 'openverse': openverse, 'cleveland': cleveland}[a[1]](a[2], int(a[3]) if len(a) > 3 else 6)
+        c = {'inat': inat, 'nasa': nasa, 'commons': commons, 'openverse': openverse, 'cleveland': cleveland, 'pixabay': pixabay}[a[1]](a[2], int(a[3]) if len(a) > 3 else 6)
         with open(CACHE + '.lock', 'a') as lk:
             fcntl.flock(lk, fcntl.LOCK_EX)
             seen = json.load(open(CACHE)) if os.path.exists(CACHE) else {}
