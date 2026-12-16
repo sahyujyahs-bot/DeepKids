@@ -138,8 +138,28 @@ rings = ((370, 240, '#cfe8f7', 'the whole Earth'), (300, 195, '#dff1d0', 'forest
 put(LI, 'expl.0', ''.join(f'<ellipse class="o" cx="400" cy="330" rx="{rx}" ry="{ry}" fill="{f}"/>' + T(400, 330 - ry + 32, lab, 's') for rx, ry, f, lab in rings)
     + '<ellipse class="o" cx="400" cy="330" rx="90" ry="60" fill="#fff6e0"/>' + face(400, 330, 30) + T(400, 590, 'from one monkey to the whole Earth', 's'))
 IN = 'sci.ecology.interdependence.L5'
-put(IN, 'expl.8', title('Where on the line does a partnership sit?') + fat(400, 230, 100, 230, INK, 5).replace(INK, INK) + fat(400, 230, 700, 230, INK, 5)
+put(IN, 'expl.8', title('Where on the line does a partnership sit?') + fat(400, 230, 100, 230, INK, 5) + fat(400, 230, 700, 230, INK, 5)
     + T(110, 190, 'mutualism', 't', 'start') + T(690, 190, 'parasitism', 't', 'end')
     + circ(300, 300, 34, '#6fbf4a') + ''.join(wl([(300 + 34 * math.cos(a), 300 + 34 * math.sin(a)), (300 + 58 * math.cos(a), 300 + 58 * math.sin(a) + 8)], '#c9a06a', 3) for a in (0.6, 1.5, 2.4, 3.3, 4.2)) + fat(350, 300, 520, 300, ORG, 8)
     + rect(560, 270, 90, 70, '#e8e0d0', 6) + T(605, 312, 'fertiliser', 's') + ground(450, '#8a6a42')
     + ''.join(circ(580 + k * 20, 380 + (k % 2) * 24, 5, '#f2a516') for k in range(4)) + T(400, 560, 'plenty of fertiliser: the partnership can slide towards parasitism', 's'))
+def rockpanel(x, stage):
+    b = rect(x, 140, 170, 320, '#d9ecf7', 10) + poly([(x + 10, 440), (x + 30, 340), (x + 85, 300), (x + 145, 340), (x + 160, 440)], '#8f8f98')
+    if stage >= 1: b += ''.join(el(x + 60 + k * 30, 330 + (k % 2) * 25, 16, 9, '#e0c34a', k * 20) for k in range(3))
+    if stage >= 2: b += path(f'M{x+20},440 Q{x+85},380 {x+150},440Z', '#6b4a2a') + ''.join(circ(x + 50 + k * 28, 400, 12, '#5aa84a') for k in range(4))
+    if stage >= 3: b += ''.join(tree(x + 55 + k * 60, 400, .35) for k in range(2)) + ''.join(leaf_tuft(x + 40 + k * 45, 440) for k in range(3))
+    return b
+def leaf_tuft(x, y): return thin(x, y, x - 8, y - 24, '#3f8f3a', 4) + thin(x, y, x + 8, y - 22, '#3f8f3a', 4)
+put(IN, 'expl.11', title('Slowly, bare rock becomes a home')
+    + ''.join(rockpanel(40 + k * 190, k) + T(125 + k * 190, 500, lab, 's') for k, lab in enumerate(('bare rock', 'lichen crusts', 'moss and soil', 'small plants')))
+    + ''.join(fat(212 + k * 190, 300, 232 + k * 190, 300, INK, 4) for k in range(3)))
+CU = 'sci.electricity.current-and-resistance.L5'
+def bird(x, y):
+    return (line([(x - 10, y + 22), (x - 10, y + 44)], 4) + line([(x + 14, y + 22), (x + 14, y + 44)], 4) + poly([(x - 40, y), (x - 90, y - 14), (x - 88, y + 18)], '#4a6fa5')
+            + el(x, y, 42, 26, '#6b8fc5') + circ(x + 44, y - 22, 17, '#6b8fc5') + poly([(x + 60, y - 24), (x + 78, y - 18), (x + 60, y - 14)], ORG) + dot(x + 48, y - 26, 3))
+put(CU, 'expl.1', title('Why a bird on one wire is safe')
+    + thin(40, 330, 380, 330, INK, 8) + bird(210, 285) + thin(196, 355, 196, 400, GREY, 2) + thin(224, 355, 224, 400, GREY, 2) + thin(196, 395, 224, 395, INK, 3)
+    + T(210, 430, 'both feet: same level', 's') + T(210, 460, 'no difference', 't')
+    + rect(430, 250, 300, 90, '#c9ced8', 14) + rect(730, 275, 22, 40, '#c9ced8', 4)
+    + ''.join(dot(445 + (k * 37) % 120 * 0.6 + (k % 4) * 8, 262 + (k * 23) % 60, 5, BLUE) for k in range(14)) + ''.join(dot(600 + k * 36, 270 + (k * 41) % 55, 5, BLUE) for k in range(4))
+    + T(490, 240, 'crowded (-)', 's') + T(690, 240, 'thinned (+)', 's') + thin(445, 380, 730, 380, INK, 3) + T(590, 420, '1.5 volts between the ends', 't'))
