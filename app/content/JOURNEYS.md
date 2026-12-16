@@ -1,0 +1,83 @@
+# Journeys and "Behind it": the format for deep, many-session learning
+
+Two things use this file.
+1. **A Journey** (`app/content/journeys/<id>.json`): everything a child can learn from one thing they love (badminton, cooking…), over about 12 sessions across weeks. App only. The public lens pages (`lenses.json`) stay as they are.
+2. **A stream project's "Behind it"** (added to each project in `app/content/stream/<id>.json`): the science, maths and history inside a hand-made project, and a day-by-day plan when the craft takes days.
+
+Voice and rules: `WRITER_BRIEF.md` and `writer/LIVE_BRIEF.md` apply to everything (no age-gating, true, many views, living beings are never "it", not patriarchal, India first ~60% South, underdogs credited, plain words). Facts must be checkable; name real people with dates. Never invent a study, quote or number.
+
+## A Journey file
+
+```json
+{
+  "id": "badminton",
+  "name": "Badminton",
+  "for": ["Sports & Movement"],
+  "match": ["badminton", "shuttle"],
+  "about": "two plain sentences a parent reads before starting",
+  "sessions": [ SESSION, ... 12 of them ],
+  "book": { "title": "My Badminton Book", "closing": "what the child has made by the end, one paragraph" }
+}
+```
+
+### A session (one sitting, 20 to 40 minutes, one clear question)
+```json
+{
+  "id": "flip", "n": 2, "title": "Why the shuttle always flips cork first",
+  "question": "the one question the session answers, in a child's words",
+  "minutes": 30,
+  "blocks": [ BLOCK, ... 6 to 9 blocks, in this order of kinds: notice, try, predict, play, know, (math), people, open, notebook ]
+}
+```
+Sessions build on each other: session 5 may use what session 2 found. Say so ("Remember your drop test?"). The last session ties it together and ends in the child making something real. At least 3 of the 12 sessions are mainly maths (measuring, angles, geometry, counting, chance, graphs). At least 2 are history or people. At least 1 is the body. The first is the easiest to start (no equipment but what is at home).
+
+### Blocks (every block has `"type"`)
+- `notice`: `{ "type":"notice", "text":"what to look at (2 to 4 sentences)", "pic": PIC }`
+- `try`: `{ "type":"try", "title", "need":"things from an ordinary home", "steps":[{"t":"one action","pic":PIC?}], "record":[{"k":"drop1","label":"Seconds before it flipped","unit":"s"}], "safety":"only if needed" }`. `record` lines are numbers or short words the child types; later blocks may refer to them as `{drop1}`.
+- `predict`: `{ "type":"predict", "q":"question", "options":["..","..",".."], "answer":1, "why":"shown after they choose, kind to a wrong guess", "pic":PIC? }`
+- `play`: `{ "type":"play", "pic": ANIMATION, "do":"what to change or press", "see":"what to notice, and what it means" }`
+- `know`: `{ "type":"know", "title", "text":"2 to 5 short paragraphs separated by \n\n", "pic":PIC?, "unit":"sci.forces.flight" }`. `unit` (optional) links to the existing DeepKids unit with that id prefix (the app picks the child's level). Only use ids that exist: check `ls app/content/units/sci app/content/units/math`.
+- `math`: `{ "type":"math", "title", "text", "worked":[{"t":"a step","eq":"12 × 3 = 36"}], "pic":PIC?, "ask":[{"q":"a question for the child","a":"the answer","hint":"..."}] }`
+- `people`: `{ "type":"people", "who":"real name(s)", "when":"dates", "where":"place", "text":"what they did and what it taught us", "credit":"who was overlooked or whose work was used, if so" }`
+- `history`: `{ "type":"history", "title", "text", "when":"..." }`
+- `open`: `{ "type":"open", "q":"something not settled", "views":[{"who":"real group or person","view":"..."}] }`
+- `notebook`: `{ "type":"notebook", "prompt":"what the child writes or draws for their book", "kind":"write"|"draw"|"measure" }`
+
+### Pictures (PIC) and animations (ANIMATION)
+All drawn by code in a viewbox, never uploaded images. Use these (the app is being built to draw exactly these; if you need one that is not here, write it in a `"wish"` field on the block, describing what should move, and use the closest kind meanwhile).
+
+**Still** (same as streams): `{ "k":"draw", "w":120, "h":80, "items":[["paper","M..."],["fill","M..."],["dark","M..."],["soft","M..."],["cut","M..."],["fold","M..."],["red","M..."],["thin","M..."]], "text":[[x,y,"word"]] }`. Use `draw` for diagrams, courts, labelled parts, arrows. Keep each picture simple and readable at phone width.
+
+**Moving, free-form**: `{ "k":"anim", "w":120, "h":80, "items":[...same as draw...], "moves":[{"item":2,"path":"M10 70 Q60 5 110 70","dur":3,"loop":true}], "spins":[{"item":1,"deg":360,"dur":4}], "pulses":[{"item":0,"dur":1.5}], "caption":"what you are watching" }`. `item` is the index in `items`. `path` is a motion path the item follows; the item is drawn at its starting point and moved by the path.
+
+**Moving, with a control the child changes** (`play` blocks):
+- `{ "k":"throw", "angle":[10,80,45], "speed":[5,40,20], "drag":true }`: a thrown thing in the air; sliders for [min,max,start]; `drag:true` adds a slider for air drag; shows the path, how far, how high; the child can keep a dotted trail from each throw to compare.
+- `{ "k":"swing", "length":[0.2,2,1] }`: a pendulum with a length slider and a swing counter.
+- `{ "k":"wave", "freq":[1,10,3], "amp":[1,10,5] }`: a wave on a string, with sliders.
+- `{ "k":"lever", "load":[1,10,5], "pivot":[0.1,0.9,0.5] }`: a lever and how hard to push.
+- `{ "k":"slider", "label":"what the slider changes", "min":0, "max":100, "start":50, "unit":"cm", "show":[{"at":[0,30],"say":"words shown while the slider is in this range"}] }`: for anything else; the child slides and the words and a bar change.
+- `{ "k":"count", "items":"🏸", "total":20, "pick":"how many do you think…" }`: a small counting or chance game.
+
+Write each picture's `aria` text in `caption`/`text`; it is read aloud to children who cannot see it.
+
+## A stream project's "Behind it"
+
+Each project keeps all its existing fields (`id, name, level, idea, need, about, cover, steps…`: read `app/content/stream/kolam.json` and `solarpunk.json` for the feel). Add:
+
+```json
+"days": [ { "day":1, "t":"Shape the pot", "text":"...", "wait":"let it dry in the shade" }, ... ],
+"behind": [
+  { "kind":"science", "t":"Why clay hardens", "text":"...", "pic":PIC?, "unit":"sci.materials.properties" },
+  { "kind":"maths",   "t":"...", "text":"...", "worked":[...], "ask":[...] },
+  { "kind":"history", "t":"...", "text":"...", "when":"..." },
+  { "kind":"people",  "who":"...", "text":"...", "credit":"..." }
+],
+"try_next": "one way to take the project further, a changed variable or a new question"
+```
+`days` only where the craft really takes more than one sitting (drying, setting, growing, practice, a game played over rounds). Otherwise omit. Every project has at least 2 `behind` items, covering at least two of science, maths, history/people, and at least one of them has a `pic`. Ten projects per stream, levels 1 to 3 spread like the other streams.
+
+## Checks before you finish
+- The file parses as JSON (`python3 -c "import json;json.load(open(path))"`).
+- Every `unit` id exists in `app/content/units/`.
+- No "too advanced", "when you are older", "five senses", "just a theory"; no living being or RNA/DNA/virus as "it".
+- Dates, places, names and numbers are ones you are sure of. If unsure, hedge or leave out. Add a short list of what you checked, and what is open, in `app/content/journeys/<id>.checks.md` (or `stream/<id>.checks.md`).
