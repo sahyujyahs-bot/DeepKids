@@ -1,6 +1,18 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.air.air-around-us.L5/expl.0.webp",
+  "drawn": true
+ },
  "expl.1": {
   "src": "media/img/sci.air.air-around-us.L5/expl.1.webp",
+  "drawn": true
+ },
+ "expl.13": {
+  "src": "media/img/sci.air.air-around-us.L5/expl.13.webp",
+  "drawn": true
+ },
+ "expl.14": {
+  "src": "media/img/sci.air.air-around-us.L5/expl.14.webp",
   "drawn": true
  },
  "expl.15": {
@@ -9,6 +21,14 @@
  },
  "expl.2": {
   "src": "media/img/sci.air.air-around-us.L5/expl.2.webp",
+  "drawn": true
+ },
+ "expl.20": {
+  "src": "media/img/sci.air.air-around-us.L5/expl.20.webp",
+  "drawn": true
+ },
+ "expl.8": {
+  "src": "media/img/sci.air.air-around-us.L5/expl.8.webp",
   "drawn": true
  },
  "flow.a1": {
