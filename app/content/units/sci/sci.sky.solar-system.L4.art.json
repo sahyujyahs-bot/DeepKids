@@ -163,8 +163,20 @@
   "src": "media/img/sci.sky.solar-system.L4/term.1.webp",
   "drawn": true
  },
+ "term.15": {
+  "src": "media/img/sci.sky.solar-system.L4/term.15.webp",
+  "credit": "NASA/JPL-Caltech/MSSS, public domain"
+ },
+ "term.2": {
+  "src": "media/img/sci.sky.solar-system.L4/term.2.webp",
+  "credit": "NASA/JPL-Caltech, public domain"
+ },
  "term.5": {
   "src": "media/img/sci.sky.solar-system.L4/term.5.webp",
   "drawn": true
+ },
+ "term.6": {
+  "src": "media/img/sci.sky.solar-system.L4/term.6.webp",
+  "credit": "NASA, public domain"
  }
 }

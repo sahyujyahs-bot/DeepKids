@@ -26,5 +26,21 @@
  "flow.p1": {
   "src": "media/img/sci.sky.sun-moon-stars.L4/flow.p1.webp",
   "drawn": true
+ },
+ "term.10": {
+  "src": "media/img/sci.sky.sun-moon-stars.L4/term.10.webp",
+  "credit": "NASA, public domain"
+ },
+ "term.11": {
+  "src": "media/img/sci.sky.sun-moon-stars.L4/term.11.webp",
+  "credit": "NASA, public domain"
+ },
+ "term.28": {
+  "src": "media/img/sci.sky.sun-moon-stars.L4/term.28.webp",
+  "credit": "NASA/Carla Thomas, public domain"
+ },
+ "term.33": {
+  "src": "media/img/sci.sky.sun-moon-stars.L4/term.33.webp",
+  "credit": "ESO/H.H. Heyer, CC BY 4.0, via Wikimedia Commons"
  }
 }

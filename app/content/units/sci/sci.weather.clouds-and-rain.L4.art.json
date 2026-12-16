@@ -50,5 +50,13 @@
  "setup.e2.0": {
   "src": "media/img/sci.weather.clouds-and-rain.L4/setup.e2.0.webp",
   "drawn": true
+ },
+ "term.16": {
+  "src": "media/img/sci.weather.clouds-and-rain.L4/term.16.webp",
+  "credit": "jimmy_tst, CC BY, via Openverse (flickr)"
+ },
+ "term.32": {
+  "src": "media/img/sci.weather.clouds-and-rain.L4/term.32.webp",
+  "credit": "jublke9, CC BY, via Openverse (flickr)"
  }
 }

@@ -22,5 +22,17 @@
  "setup.e2.2": {
   "src": "media/img/sci.states.plasma.L4/setup.e2.2.webp",
   "drawn": true
+ },
+ "term.25": {
+  "src": "media/img/sci.states.plasma.L4/term.25.webp",
+  "credit": "NASA, public domain"
+ },
+ "term.26": {
+  "src": "media/img/sci.states.plasma.L4/term.26.webp",
+  "credit": "NASA/Carla Thomas, public domain"
+ },
+ "term.28": {
+  "src": "media/img/sci.states.plasma.L4/term.28.webp",
+  "credit": "NASA, public domain"
  }
 }
