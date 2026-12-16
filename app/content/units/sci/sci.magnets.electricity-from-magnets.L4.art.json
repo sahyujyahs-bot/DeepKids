@@ -95,6 +95,10 @@
   "src": "media/img/sci.magnets.electricity-from-magnets.L4/flow.e2.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.magnets.electricity-from-magnets.L4/intro.webp",
+  "credit": "Christian Boss 1965, CC BY 4.0, via Wikimedia Commons"
+ },
  "setup.e1.0": {
   "src": "media/img/sci.magnets.electricity-from-magnets.L4/setup.e1.0.webp",
   "drawn": true

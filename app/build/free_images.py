@@ -2,7 +2,11 @@
   inat     iNaturalist: real photos of animals, plants, fungi and insects (photos taken in India first)
   nasa     NASA Images: the Sun, Moon, planets, Earth from space, rockets
   commons  Wikimedia Commons: objects, materials, places, diagrams (slow: Commons limits this machine)
+  openverse  Openverse: free pictures from many sites at once (Flickr, museums, libraries), public domain, CC0 and CC BY
+  cleveland  Cleveland Museum of Art open access: CC0 pictures of art and objects
 Only public domain, CC0 and CC BY pictures are offered (never share-alike, non-commercial or no-derivatives).
+Every site is asked politely: one request at a time from this machine, a pause between them (longer for some sites),
+a little random extra wait, and a busy answer waits and tries again.
 
   python3 app/build/free_images.py search <inat|nasa|commons> "bar magnet" [n] [sheet.jpg]
       prints up to n candidates (default 6): id, licence, credit; with sheet.jpg, also saves their
@@ -14,7 +18,7 @@ Only public domain, CC0 and CC BY pictures are offered (never share-alike, non-c
   python3 app/build/free_images.py card <unit id> <game id> <printable no> <item no> <id from a search>
       a picture on a printed card's front, saved to app/content/media/cards/ and set as the item's img
       (a text item becomes {"f": text, "img": …})"""
-import fcntl, json, os, re, subprocess, sys, time, urllib.parse, urllib.request
+import fcntl, json, os, random, re, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import picture
 
@@ -30,23 +34,29 @@ INAT = 'https://api.inaturalist.org/v1/'
 ILIC = {'cc0': 'CC0', 'cc-by': 'CC BY'}
 
 
+# seconds to wait between two requests to the same site; every helper on this machine shares the wait through a lock file
+GAPS = {'wikimedia.org': 2.5, 'api.inaturalist.org': 1.2, 'api.openverse.org': 4.0, 'openaccess-api.clevelandart.org': 2.0,
+        'images-api.nasa.gov': 1.0}
+
+
 def fetch_url(url):
-    """Requests to Commons go one at a time from this machine, at least 2.5 s apart, and to iNaturalist's API at least
-    1.2 s apart (both sites ask for this); a busy answer waits and retries."""
-    gap = 2.5 if 'wikimedia.org' in url else 1.2 if 'api.inaturalist.org' in url else 0
+    """One request at a time to each site, with a pause between them (GAPS) and a little random extra wait, like a person
+    clicking along; a busy answer (429, 503) waits as long as the site asks and tries again."""
+    host = urllib.parse.urlparse(url).hostname or ''
+    gap = next((g for h, g in GAPS.items() if host.endswith(h)), 0)
     if not gap:
         return urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': UA}), timeout=90).read()
     for i in range(8):
-        with open('/tmp/dk_commons.lock' if gap > 2 else '/tmp/dk_inat.lock', 'a+') as lk:
+        with open('/tmp/dk_' + re.sub(r'\W', '_', host) + '.lock', 'a+') as lk:
             fcntl.flock(lk, fcntl.LOCK_EX)
             lk.seek(0); last = float(lk.read() or 0)
-            time.sleep(max(0, last + gap - time.time()))
+            time.sleep(max(0, last + gap + random.uniform(0, gap / 2) - time.time()))
             lk.seek(0); lk.truncate(); lk.write(str(time.time())); lk.flush()
         try:
             return urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': UA}), timeout=90).read()
         except urllib.error.HTTPError as e:
             if e.code not in (429, 503): raise
-            time.sleep(10 * (i + 1))
+            time.sleep(min(300, int(e.headers.get('Retry-After') or 0) or 10 * (i + 1)))
     raise SystemExit('The picture site is busy, try again in a few minutes')
 
 
@@ -108,6 +118,34 @@ def nasa(q, n):
     return out
 
 
+def openverse(q, n):
+    d = json.loads(fetch_url('https://api.openverse.org/v1/images/?' + urllib.parse.urlencode(
+        {'q': q, 'license': 'cc0,pdm,by', 'page_size': 20, 'mature': 'false'})))
+    out = []
+    for x in d.get('results', []):
+        lic = {'cc0': 'CC0', 'pdm': 'Public domain', 'by': 'CC BY'}.get(x.get('license'))
+        if not lic or not x.get('url') or (x.get('width') or 0) < 500: continue
+        who = (x.get('creator') or 'Unknown')[:60]
+        out.append({'id': 'ov:' + x['id'], 'licence': lic, 'credit': f"{who}, {lic}, via Openverse ({x.get('source') or 'web'})",
+                    'desc': (x.get('title') or '')[:160], 'thumb': x.get('thumbnail') or x['url'], 'big': x['url']})
+        if len(out) >= n: break
+    return out
+
+
+def cleveland(q, n):
+    d = json.loads(fetch_url('https://openaccess-api.clevelandart.org/api/artworks/?' + urllib.parse.urlencode(
+        {'q': q, 'has_image': 1, 'cc0': 1, 'limit': 20})))
+    out = []
+    for x in d.get('data', []):
+        w = (x.get('images') or {}).get('web') or {}
+        if not w.get('url'): continue
+        who = ', '.join(c['description'].split('(')[0].strip() for c in x.get('creators') or []) or 'Unknown artist'
+        out.append({'id': f"cma:{x['id']}", 'licence': 'CC0', 'credit': f"{who[:70]}, Cleveland Museum of Art, CC0",
+                    'desc': (x.get('title') or '')[:160], 'thumb': w['url'], 'big': w['url']})
+        if len(out) >= n: break
+    return out
+
+
 def commons(q, n=6):
     r = get({'action': 'query', 'list': 'search', 'srsearch': q + ' filetype:bitmap', 'srnamespace': 6, 'srlimit': 30})
     titles = [x['title'] for x in r.get('query', {}).get('search', [])]
@@ -153,7 +191,7 @@ def unit_file(uid):
 
 def main(a):
     if a[0] == 'search':
-        c = {'inat': inat, 'nasa': nasa, 'commons': commons}[a[1]](a[2], int(a[3]) if len(a) > 3 else 6)
+        c = {'inat': inat, 'nasa': nasa, 'commons': commons, 'openverse': openverse, 'cleveland': cleveland}[a[1]](a[2], int(a[3]) if len(a) > 3 else 6)
         with open(CACHE + '.lock', 'a') as lk:
             fcntl.flock(lk, fcntl.LOCK_EX)
             seen = json.load(open(CACHE)) if os.path.exists(CACHE) else {}
