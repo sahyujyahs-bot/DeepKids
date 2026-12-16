@@ -7090,6 +7090,7 @@ header.top #backTop {
 }
 .fxtitle {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 10px;
   align-content: start;
   justify-items: start;
@@ -7115,6 +7116,7 @@ header.top #backTop {
 .fxtiles {
   display: flex;
   align-items: flex-end;
+  flex-wrap: wrap;
   gap: 10px;
   width: 100%;
   margin-top: 4px;
@@ -7167,6 +7169,7 @@ header.top #backTop {
 }
 .fxcol {
   display: grid;
+  grid-template-columns: minmax(0, 1fr); /* a long word wraps; it never makes the column wider than the screen */
   gap: 12px;
   min-width: 0;
   max-width: 760px;
@@ -7245,6 +7248,7 @@ header.top #backTop {
   margin: 0;
   padding: 0;
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 12px;
 }
 .fxpart {
