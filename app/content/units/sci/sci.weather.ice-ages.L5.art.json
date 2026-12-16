@@ -19,6 +19,10 @@
   "src": "media/img/sci.weather.ice-ages.L5/expl.7.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.weather.ice-ages.L5/intro.webp",
+  "credit": "NASA, public domain"
+ },
  "term.10": {
   "src": "media/img/sci.weather.ice-ages.L5/term.10.webp",
   "drawn": true

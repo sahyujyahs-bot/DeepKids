@@ -27,6 +27,10 @@
   "src": "media/img/sci.sky.stars-and-galaxies.L4/flow.p1.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.sky.stars-and-galaxies.L4/intro.webp",
+  "credit": "NASA, public domain"
+ },
  "summary": {
   "src": "media/img/sci.sky.stars-and-galaxies.L4/summary.webp",
   "credit": "The Hubble Heritage Team (AURA/STScI/NASA)NASA Headquarte… · Public domain · Wikimedia Commons"

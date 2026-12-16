@@ -67,6 +67,10 @@
   "src": "media/img/sci.classification.keys-and-kingdoms.L4/flow.p1.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.classification.keys-and-kingdoms.L4/intro.webp",
+  "credit": "Parth Kansara, CC BY, via iNaturalist"
+ },
  "roots.0": {
   "src": "media/img/sci.classification.keys-and-kingdoms.L4/roots.0.webp",
   "drawn": true

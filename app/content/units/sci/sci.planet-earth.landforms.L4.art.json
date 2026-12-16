@@ -27,8 +27,20 @@
   "src": "media/img/sci.planet-earth.landforms.L4/summary.webp",
   "credit": "NASA Landsat image · Public domain · Wikimedia Commons"
  },
+ "term.15": {
+  "src": "media/img/sci.planet-earth.landforms.L4/term.15.webp",
+  "credit": "Unknown, CC0, via Openverse (rawpixel)"
+ },
+ "term.30": {
+  "src": "media/img/sci.planet-earth.landforms.L4/term.30.webp",
+  "credit": "r-z, CC BY, via Openverse (flickr)"
+ },
  "term.47": {
   "src": "media/img/sci.planet-earth.landforms.L4/term.47.webp",
   "credit": "Morten Ross, CC BY, via iNaturalist"
+ },
+ "term.54": {
+  "src": "media/img/sci.planet-earth.landforms.L4/term.54.webp",
+  "credit": "pellaea, CC BY, via Openverse (flickr)"
  }
 }
