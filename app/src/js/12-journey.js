@@ -15,14 +15,16 @@ const jnyRec = (J, sid, k) => {
   for (let i = at; i >= 0; i--) if (rec[J.sessions[i].id + "." + k]) return rec[J.sessions[i].id + "." + k];
   return "";
 };
-// paragraphs; {key} becomes what the child measured (or "…" until they have)
-const jnyText = (t, J, sid) =>
+// text with {key} filled in by what the child measured (or "…" until they have), for the session being drawn
+let JNYCTX = {};
+const jnyEsc = (t) =>
+  esc(t).replace(/\{(\w+)\}/g, (_, k) => `<b>${esc((JNYCTX.J && jnyRec(JNYCTX.J, JNYCTX.sid, k)) || "…")}</b>`);
+const jnyText = (t) =>
   String(t || "")
     .split("\n\n")
-    .map((x) => `<p>${esc(x).replace(/\{(\w+)\}/g, (_, k) => `<b>${esc(jnyRec(J, sid, k) || "…")}</b>`)}</p>`)
+    .map((x) => `<p>${jnyEsc(x)}</p>`)
     .join("");
-const jnyPic = (p, says) =>
-  !p ? "" : MOSIM[p.k] || p.k === "count" ? motionSim(p, says) : codePic({ ...p, fit: true }, says);
+const jnyPic = (p, says) => (!p ? "" : motionKind(p.k) ? motionSim(p, says) : codePic({ ...p, fit: true }, says));
 const jnyUnit = (u) => {
   const id = u && lensUnit({ unit: u });
   return id
@@ -34,33 +36,32 @@ const jnyHead = (t, eyebrow) => `<span class="eyebrow">${esc(eyebrow)}</span>${t
 const JNYB = {
   notice: (b) => `${jnyHead("", "Look closely")}${jnyText(b.text)}${jnyPic(b.pic, b.text)}`,
   try: (b, J, s) =>
-    `${jnyHead(b.title, "Try it")}${b.need ? `<p class="sm"><b>You need:</b> ${esc(b.need)}</p>` : ""}<ol class="jnysteps">${(b.steps || []).map((x) => `<li>${esc(x.t)}${jnyPic(x.pic, x.t)}</li>`).join("")}</ol>${b.safety ? `<p class="sm jnysafe">${esc(b.safety)}</p>` : ""}${(b.record || []).map((r) => `<label class="morow"><span>${esc(r.label)}</span><input class="jnyin" data-jny="rec" data-s="${s.id}" data-k="${esc(r.k)}" inputmode="decimal" value="${esc(jnySt(J).rec[s.id + "." + r.k] || "")}"><b>${esc(r.unit || "")}</b></label>`).join("")}`,
+    `${jnyHead(b.title, "Try it")}${b.need ? `<p class="sm"><b>You need:</b> ${jnyEsc(b.need)}</p>` : ""}<ol class="jnysteps">${(b.steps || []).map((x) => `<li>${jnyEsc(x.t)}${jnyPic(x.pic, x.t)}</li>`).join("")}</ol>${b.safety ? `<p class="sm jnysafe">${jnyEsc(b.safety)}</p>` : ""}${(b.record || []).map((r) => `<label class="morow"><span>${jnyEsc(r.label)}</span><input class="jnyin" data-jny="rec" data-s="${s.id}" data-k="${esc(r.k)}" inputmode="decimal" value="${esc(jnySt(J).rec[s.id + "." + r.k] || "")}"><b>${esc(r.unit || "")}</b></label>`).join("")}`,
   predict: (b, J, s, i) => {
     const got = jnySt(J).pick[s.id + "." + i],
       shown = got !== undefined;
-    return `${jnyHead("", "Guess first")}<p><b>${esc(b.q)}</b></p>${jnyPic(b.pic, b.q)}<div class="jnyopts">${b.options.map((o, n) => `<button class="btn soft jnyopt" ${shown ? "disabled" : ""} aria-pressed="${got === n}" data-act="jnypick" data-k="${J.id}" data-s="${s.id}" data-i="${i}" data-o="${n}">${esc(o)}</button>`).join("")}</div>${shown ? `<p class="jnyans ${got === b.answer ? "right" : "wrong"}"><b>${got === b.answer ? "Yes!" : `Good try. It is “${esc(b.options[b.answer])}”.`}</b> ${esc(b.why)}</p>` : ""}`;
+    return `${jnyHead("", "Guess first")}<p><b>${jnyEsc(b.q)}</b></p>${jnyPic(b.pic, b.q)}<div class="jnyopts">${b.options.map((o, n) => `<button class="btn soft jnyopt" ${shown ? "disabled" : ""} aria-pressed="${got === n}" data-act="jnypick" data-k="${J.id}" data-s="${s.id}" data-i="${i}" data-o="${n}">${jnyEsc(o)}</button>`).join("")}</div>${shown ? `<p class="jnyans ${got === b.answer ? "right" : "wrong"}"><b>${got === b.answer ? "Yes!" : `Good try. It is “${jnyEsc(b.options[b.answer])}”.`}</b> ${jnyEsc(b.why)}</p>` : ""}`;
   },
   play: (b) =>
-    `${jnyHead("", "Play with it")}${jnyPic(b.pic, b.do)}<p><b>${esc(b.do)}</b></p><details class="jnysee"><summary>What to notice</summary>${jnyText(b.see)}</details>`,
-  know: (b, J, s) =>
-    `${jnyHead(b.title, "Now you know")}${jnyText(b.text, J, s?.id)}${jnyPic(b.pic, b.title)}${jnyUnit(b.unit)}`,
+    `${jnyHead("", "Play with it")}${jnyPic(b.pic, b.do)}<p><b>${jnyEsc(b.do)}</b></p><details class="jnysee"><summary>What to notice</summary>${jnyText(b.see)}</details>`,
+  know: (b, J, s) => `${jnyHead(b.title, "Now you know")}${jnyText(b.text)}${jnyPic(b.pic, b.title)}${jnyUnit(b.unit)}`,
   math: (b, J, s) =>
-    `${jnyHead(b.title, "Maths")}${jnyText(b.text, J, s?.id)}${(b.worked || []).length ? `<ul class="jnyworked">${b.worked.map((x) => `<li>${esc(x.t)}${x.eq ? `<br><b>${esc(x.eq)}</b>` : ""}</li>`).join("")}</ul>` : ""}${jnyPic(b.pic, b.title)}${(b.ask || []).map((a) => `<details class="jnysee"><summary>${esc(a.q)}</summary>${a.hint ? `<p class="sm">Hint: ${esc(a.hint)}</p>` : ""}<p><b>${esc(a.a)}</b></p></details>`).join("")}`,
+    `${jnyHead(b.title, "Maths")}${jnyText(b.text)}${(b.worked || []).length ? `<ul class="jnyworked">${b.worked.map((x) => `<li>${jnyEsc(x.t)}${x.eq ? `<br><b>${jnyEsc(x.eq)}</b>` : ""}</li>`).join("")}</ul>` : ""}${jnyPic(b.pic, b.title)}${(b.ask || []).map((a) => `<details class="jnysee"><summary>${jnyEsc(a.q)}</summary>${a.hint ? `<p class="sm">Hint: ${jnyEsc(a.hint)}</p>` : ""}<p><b>${jnyEsc(a.a)}</b></p></details>`).join("")}`,
   people: (b) =>
-    `${jnyHead(b.who, "A person")}<p class="xs muted">${esc([b.when, b.where].filter(Boolean).join(" · "))}</p>${jnyText(b.text)}${b.credit ? `<p class="sm"><b>Credit:</b> ${esc(b.credit)}</p>` : ""}`,
+    `${jnyHead(b.who, "A person")}<p class="xs muted">${esc([b.when, b.where].filter(Boolean).join(" · "))}</p>${jnyText(b.text)}${b.credit ? `<p class="sm"><b>Credit:</b> ${jnyEsc(b.credit)}</p>` : ""}`,
   history: (b) =>
     `${jnyHead(b.title, "History")}${b.when ? `<p class="xs muted">${esc(b.when)}</p>` : ""}${jnyText(b.text)}`,
   open: (b) =>
-    `${jnyHead("", "Still open")}<p><b>${esc(b.q)}</b></p>${(b.views || []).map((v) => `<p class="sm"><b>${esc(v.who)}:</b> ${esc(v.view)}</p>`).join("")}`,
+    `${jnyHead("", "Still open")}<p><b>${jnyEsc(b.q)}</b></p>${(b.views || []).map((v) => `<p class="sm"><b>${esc(v.who)}:</b> ${jnyEsc(v.view)}</p>`).join("")}`,
   notebook: (b, J, s, i) =>
-    `${jnyHead("", b.kind === "draw" ? "In your notebook: draw" : b.kind === "measure" ? "In your notebook: measure" : "In your notebook")}<p>${esc(b.prompt)}</p><textarea class="jnyin" rows="3" data-jny="note" data-s="${s.id}" data-i="${i}" placeholder="${b.kind === "draw" ? "Draw it on paper, then write a line about it" : "Write here"}">${esc(jnySt(J).note[s.id + "." + i] || "")}</textarea>`,
+    `${jnyHead("", b.kind === "draw" ? "In your notebook: draw" : b.kind === "measure" ? "In your notebook: measure" : "In your notebook")}<p>${jnyEsc(b.prompt)}</p><textarea class="jnyin" rows="3" data-jny="note" data-s="${s.id}" data-i="${i}" placeholder="${b.kind === "draw" ? "Draw it on paper, then write a line about it" : "Write here"}">${esc(jnySt(J).note[s.id + "." + i] || "")}</textarea>`,
 };
 function jnySession(J, s) {
   const n = J.sessions.indexOf(s) + 1,
     done = jnySt(J).done[s.id];
   setSheetTitle(J.name);
   return `<section class="sec pagetop"><button class="link" data-act="jnygo" data-k="${J.id}">‹ ${esc(J.name)}</button><span class="eyebrow">Session ${n} of ${J.sessions.length} · about ${s.minutes} minutes</span><h2>${esc(s.title)}</h2><p class="lead">${esc(s.question)}</p></section>
-   <section class="sec">${s.blocks.map((b, i) => (JNYB[b.type] ? `<div class="card jnyb jnyb-${b.type}">${JNYB[b.type](b, J, s, i)}</div>` : "")).join("")}
+   <section class="sec">${((JNYCTX = { J, sid: s.id }), s.blocks.map((b, i) => (JNYB[b.type] ? `<div class="card jnyb jnyb-${b.type}">${JNYB[b.type](b, J, s, i)}</div>` : "")).join(""))}${((JNYCTX = {}), "")}
    <div class="row"><button class="btn ${done ? "soft" : ""}" data-act="jnyfinish" data-k="${J.id}" data-s="${s.id}">${done ? "✓ Done. Back to the journey" : "I finished this session"}</button></div></section>`;
 }
 // the child's own book: what they wrote and measured in each session so far

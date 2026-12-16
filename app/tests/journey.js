@@ -60,6 +60,24 @@ const JOURNEY = {
       },
       { type: "play", pic: { k: "count", items: "🏸", total: 5, pick: "Count." }, do: "Tap.", see: "x" },
       {
+        type: "play",
+        pic: {
+          k: "morph",
+          w: 120,
+          h: 80,
+          label: "Light",
+          min: 0,
+          max: 10,
+          start: 0,
+          items: [["fill", "M60 20L60 60L60 20Z", "M50 20L70 60L50 20Z"]],
+          text: [[60, 75, "pupil"]],
+          show: [{ at: [0, 10], say: "narrower" }],
+        },
+        do: "Slide.",
+        see: "x",
+      },
+      { type: "play", pic: { k: "toss", sides: ["Heads", "Tails"], pick: "Toss." }, do: "Toss.", see: "x" },
+      {
         type: "know",
         title: "Know",
         text: "You measured {t1} seconds.\n\nSecond paragraph.",
@@ -70,7 +88,7 @@ const JOURNEY = {
         title: "Maths",
         text: "Add.",
         worked: [{ t: "Add", eq: "1 + 1 = 2" }],
-        ask: [{ q: "1 + 2?", a: "3", hint: "count" }],
+        ask: [{ q: "You measured {t1}. 1 + 2?", a: "3", hint: "count" }],
       },
       { type: "people", who: "A Person", when: "1900", where: "Pune", text: "Did things.", credit: "Someone" },
       { type: "history", title: "Long ago", when: "1870", text: "It began." },
@@ -94,7 +112,10 @@ const JOURNEY = {
     await p.waitForTimeout(400);
     await p.screenshot({ path: `${SHOTS}/${n}.png` });
   };
-  p.on("pageerror", (e) => errs.push(e.message));
+  p.on("pageerror", (e) => {
+    errs.push(e.message);
+    console.log("PAGEERROR " + e.message);
+  });
   await p.goto(URL);
   await p.waitForTimeout(300);
   await p.fill("#lgPhone", "81234 56789");
@@ -125,7 +146,7 @@ const JOURNEY = {
           const J = jnyOf(id),
             s = J.sessions[i];
           openSheet({ mode: "lens", k: id, s: s.id });
-          const known = (x) => !x || !x.k || MOSIM[x.k] || x.k === "count" || CODE_PIC[x.k];
+          const known = (x) => !x || !x.k || motionKind(x.k) || CODE_PIC[x.k];
           return {
             cards: document.querySelectorAll(".jnyb").length,
             want: s.blocks.length,
@@ -158,7 +179,7 @@ const JOURNEY = {
   await shot("1-home");
   await p.click('[data-act="jnygo"][data-s="one"]');
   await p.waitForTimeout(300);
-  check("session draws all block types", (await p.$$eval(".jnyb", (L) => L.length)) === 15);
+  check("session draws all block types", (await p.$$eval(".jnyb", (L) => L.length)) === 17);
   check("the moving drawing has a motion", (await p.$$("animateMotion")).length >= 2);
   check(
     "every slider picture is painted",
@@ -173,6 +194,17 @@ const JOURNEY = {
     "moving a slider changes the sentence",
     (await p.$eval(".mosim[data-p] .mosay", (e) => e.textContent)) !== say0,
   );
+  const d0 = await p.$eval('.mosim[data-p*="morph"] path', (e) => e.getAttribute("d"));
+  await p.$eval('.mosim[data-p*="morph"] input', (e) => {
+    e.value = 10;
+    e.dispatchEvent(new Event("input", { bubbles: true }));
+  });
+  check(
+    "a morph picture changes shape with its slider",
+    (await p.$eval('.mosim[data-p*="morph"] path', (e) => e.getAttribute("d"))) !== d0,
+  );
+  await p.click('[data-act="motoss"][data-n="100"]');
+  check("a hundred tosses are counted", /100 tosses/.test(await p.$eval(".mototss .mosay", (e) => e.textContent)));
   await p.click('[data-act="mokeep"]');
   check("a kept path is drawn beside the new one", (await p.$$eval(".mosim[data-p] .cdthread", (L) => L.length)) >= 1);
   await p.click('[data-act="mocross"]');
@@ -182,7 +214,10 @@ const JOURNEY = {
   await p.click('[data-act="jnypick"][data-o="0"]');
   await p.waitForTimeout(200);
   check("a wrong guess is told kindly with the answer", /Good try/.test(await txt()) && /Because b/.test(await txt()));
-  check("what was measured shows in the later text", /You measured 2\.5 seconds/.test(await txt()));
+  check(
+    "what was measured shows in the later text and in a question",
+    /You measured 2\.5 seconds/.test(await txt()) && /You measured 2\.5\. 1 \+ 2/.test(await txt()),
+  );
   check(
     "what was written is kept after the screen is drawn again",
     (await p.inputValue("textarea.jnyin")) === "It was slow.",
