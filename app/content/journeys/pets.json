@@ -2317,10 +2317,10 @@
     {
      "type": "math",
      "title": "A day as fractions",
-     "text": "You made {looks} looks and found your animal asleep in {asleep} of them and moving in {moving}. A time budget turns counts like these into shares of a day. Fathima, in Kozhikode, did this for her cat Minnal on a Sunday.",
+     "text": "You made {looks} looks and found your animal asleep in {asleep} of them and moving in {moving}. A time budget turns counts like these into shares of a day. Fathima, in Kozhikode, did this for her cat Chakki on a Sunday.",
      "worked": [
       {
-       "t": "In 14 looks, Minnal was asleep 8 times, resting awake 2, moving 2, eating 1 and with others 1. Check:",
+       "t": "In 14 looks, Chakki was asleep 8 times, resting awake 2, moving 2, eating 1 and with others 1. Check:",
        "eq": "8 + 2 + 2 + 1 + 1 = 14"
       },
       {
@@ -2328,7 +2328,7 @@
        "eq": "8 out of 14 = 4 out of 7, a little more than half"
       },
       {
-       "t": "Fathima looked only in the daytime. She cannot say what Minnal did at night. A fair report says: 'in the daytime, asleep for about four sevenths of my looks'."
+       "t": "Fathima looked only in the daytime. She cannot say what Chakki did at night. A fair report says: 'in the daytime, asleep for about four sevenths of my looks'."
       },
       {
        "t": "Suppose a cat sleeps 14 hours in every 24. As a fraction of the day:",

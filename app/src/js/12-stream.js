@@ -904,6 +904,12 @@ const STREAMS = [
       "Cords, braids, weaving, printing, dyes from the kitchen and thread you spin yourself: how cloth is made, and the people who make it.",
   },
   {
+    k: "boardgames",
+    name: "Make and play games",
+    about:
+      "Snakes and ladders, pallanguzhi, pachisi, dice and a chess you can fit on sixteen squares: make them, play them, and find out how chance and strategy work.",
+  },
+  {
     k: "maps",
     name: "Maps and place",
     about:

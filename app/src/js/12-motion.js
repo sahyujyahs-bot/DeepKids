@@ -109,6 +109,25 @@ const MOSIM = {
       };
     },
   },
+  // one drawing that changes shape as the slider moves: each item is [ink, path at the start, path at the end]
+  morph: {
+    sliders: (p) => [["x", p.label, [p.min, p.max, p.start], p.unit ? " " + p.unit : ""]],
+    draw(p, v) {
+      const t = (v.x - p.min) / (p.max - p.min),
+        says = (p.show || []).find((x) => v.x >= x.at[0] && v.x <= x.at[1]);
+      return {
+        svg:
+          p.items.map(([ink, from, to]) => `<path class="${CODE_INK[ink]}" d="${motionLerp(from, to, t)}"/>`).join("") +
+          (p.text || [])
+            .map(
+              ([x, y, w]) =>
+                `<text class="cdlab" style="font-size:${(13 / (300 / ((p.w || 120) + 4))).toFixed(2)}px" x="${x}" y="${y}" text-anchor="middle">${esc(w)}</text>`,
+            )
+            .join(""),
+        say: `${v.x}${p.unit ? " " + p.unit : ""}${says ? ": " + says.say : ""}`,
+      };
+    },
+  },
   slider: {
     sliders: (p) => [["x", p.label, [p.min, p.max, p.start], p.unit ? " " + p.unit : ""]],
     draw(p, v) {
@@ -121,6 +140,14 @@ const MOSIM = {
     },
   },
 };
+// two paths with the same shape of numbers, a fraction t of the way from a to b (or the nearer one when their shapes differ)
+const MONUM = /-?\d*\.?\d+/g;
+function motionLerp(a, b, t) {
+  const nb = b.match(MONUM) || [];
+  if (nb.length !== (a.match(MONUM) || []).length) return t < 0.5 ? a : b;
+  let i = 0;
+  return a.replace(MONUM, (x) => (+x + (+nb[i++] - +x) * t).toFixed(1));
+}
 const MOKEPT = new WeakMap(),
   MOLAST = new WeakMap();
 const motionVals = (el) =>
@@ -132,8 +159,10 @@ function motionPaint(el) {
   el.querySelector("svg").innerHTML = d.svg;
   el.querySelector(".mosay").textContent = d.say;
 }
+const motionKind = (k) => MOSIM[k] || k === "count" || k === "toss";
 function motionSim(p, says) {
   if (p.k === "count") return motionCount(p);
+  if (p.k === "toss") return motionToss(p);
   const M = MOSIM[p.k],
     sl = M.sliders(p),
     rows = sl
@@ -142,7 +171,30 @@ function motionSim(p, says) {
           `<label class="morow"><span>${esc(lab)}</span><input type="range" name="${n}" min="${lo}" max="${hi}" step="${hi - lo > 20 ? 1 : (hi - lo) / 40}" value="${st}"><b>${st}${u}</b></label>`,
       )
       .join("");
-  return `<div class="mosim" data-p="${esc(JSON.stringify(p))}"><svg class="cdsvg" viewBox="-2 -2 124 84" role="img" aria-label="${esc(says || "")}"></svg>${rows}<p class="mosay" aria-live="polite"></p>${M.keep ? `<button class="btn soft sm" data-act="mokeep">Keep this path to compare</button>` : ""}</div>`;
+  return `<div class="mosim" data-p="${esc(JSON.stringify(p))}"><svg class="cdsvg" viewBox="-2 -2 ${(p.w || 120) + 4} ${(p.h || 80) + 4}" role="img" aria-label="${esc(says || "")}"></svg>${rows}<p class="mosay" aria-live="polite"></p>${M.keep ? `<button class="btn soft sm" data-act="mokeep">Keep this path to compare</button>` : ""}</div>`;
+}
+// a chance machine: toss once or many times and watch the share settle. p.sides names the two outcomes, p.odds is their weights
+function motionToss(p) {
+  return `<div class="mosim mototss" data-p="${esc(JSON.stringify(p))}" data-r=""><p class="sm">${esc(p.pick || "")}</p><div class="row chips mores"></div><div class="row"><button class="btn soft sm" data-act="motoss" data-n="1">Toss once</button><button class="btn soft sm" data-act="motoss" data-n="100">Toss 100</button><button class="btn soft sm" data-act="motoss" data-n="0">Start again</button></div><p class="mosay" aria-live="polite">Nothing tossed yet.</p></div>`;
+}
+function motionTossShow(el) {
+  const p = JSON.parse(el.dataset.p),
+    r = [...el.dataset.r],
+    n = r.length,
+    a = r.filter((x) => x === "0").length;
+  let run = 0,
+    best = 0;
+  r.forEach((x, i) => {
+    run = i && x === r[i - 1] ? run + 1 : 1;
+    best = Math.max(best, run);
+  });
+  el.querySelector(".mores").innerHTML = r
+    .slice(-60)
+    .map((x) => `<span class="chip">${esc(p.sides[+x][0])}</span>`)
+    .join("");
+  el.querySelector(".mosay").textContent = n
+    ? `${n} tosses: ${p.sides[0]} ${a} (${Math.round((a / n) * 100)}%), ${p.sides[1]} ${n - a} (${Math.round(((n - a) / n) * 100)}%). Longest run in a row: ${best}.`
+    : "Nothing tossed yet.";
 }
 // things to count: tap one to cross it off
 function motionCount(p) {
@@ -150,7 +202,7 @@ function motionCount(p) {
 }
 // after a screen is drawn: paint every slider picture once
 function motionStart(root) {
-  root.querySelectorAll(".mosim[data-p]").forEach(motionPaint);
+  root.querySelectorAll(".mosim[data-p]:not(.mototss)").forEach(motionPaint);
 }
 function motionInput(e) {
   const el = e.target.closest?.(".mosim[data-p]");
@@ -161,6 +213,17 @@ function motionInput(e) {
   motionPaint(el);
 }
 Object.assign(ACT, {
+  motoss(b) {
+    const el = b.closest(".mototss"),
+      p = JSON.parse(el.dataset.p),
+      n = +b.dataset.n,
+      w = (p.odds || [1, 1])[0] / (p.odds || [1, 1]).reduce((x, y) => x + y, 0);
+    el.dataset.r = n
+      ? (el.dataset.r + Array.from({ length: n }, () => (Math.random() < w ? "0" : "1")).join("")).slice(-400)
+      : "";
+    sfx("tap");
+    motionTossShow(el);
+  },
   mokeep(b) {
     const el = b.closest(".mosim"),
       kept = MOKEPT.get(el) || [];
