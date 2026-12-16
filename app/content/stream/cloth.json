@@ -1,0 +1,6035 @@
+[
+ {
+  "id": "fingercord",
+  "name": "Finger-knit a cord",
+  "level": 1,
+  "idea": "Knitting is one long thread pulled through itself, loop after loop. You do not need needles to begin. Your fingers can pull each new loop through the last one, and a cord grows in your hands.",
+  "need": "thick yarn or wool, about 3 metres (or a long strip cut from an old T-shirt, as wide as your finger); a ruler or measuring tape; scissors; a notebook",
+  "about": "You will make a cord from one piece of yarn, using only your fingers. It takes about 20 minutes. Then you will undo the whole cord with one pull, make it again, and lock it so that it stays. The cord can be a bracelet, a bookmark, a hair tie or a string for a bag.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 70,
+   "items": [
+    [
+     "thin",
+     "M6 34L26 34"
+    ],
+    [
+     "paper",
+     "M25 34a13 8 0 1 0 26 0a13 8 0 1 0 -26 0"
+    ],
+    [
+     "paper",
+     "M47 34a13 8 0 1 0 26 0a13 8 0 1 0 -26 0"
+    ],
+    [
+     "paper",
+     "M69 34a13 8 0 1 0 26 0a13 8 0 1 0 -26 0"
+    ],
+    [
+     "paper",
+     "M91 34a13 8 0 1 0 26 0a13 8 0 1 0 -26 0"
+    ],
+    [
+     "paper",
+     "M113 34a13 8 0 1 0 26 0a13 8 0 1 0 -26 0"
+    ],
+    [
+     "paper",
+     "M135 34a13 8 0 1 0 26 0a13 8 0 1 0 -26 0"
+    ],
+    [
+     "thin",
+     "M161 34L194 34"
+    ]
+   ],
+   "text": [
+    [
+     100,
+     62,
+     "one thread, loop through loop"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Measure 2 metres of yarn and cut it. Write the number 200 cm in your notebook. Now make the first loop. Near one end, lay the yarn in a ring, with the long yarn lying on top of the short tail. Put your finger and thumb down through the ring, pinch the long yarn, and pull a little of it back up through the ring. Pull the short tail to tighten. You have a loop that can grow and shrink. Knitters call it a slip loop.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M24 36a16 16 0 1 0 32 0a16 16 0 1 0 -32 0"
+      ],
+      [
+       "thin",
+       "M6 60L30 49"
+      ],
+      [
+       "thin",
+       "M50 49L80 60"
+      ],
+      [
+       "cut",
+       "M40 4L40 30M41.7 26.9L40 30L38.3 26.9"
+      ],
+      [
+       "thin",
+       "M96 36L112 36"
+      ],
+      [
+       "paper",
+       "M126 34a14 18 0 1 0 28 0a14 18 0 1 0 -28 0"
+      ],
+      [
+       "dark",
+       "M137 54a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "thin",
+       "M140 57L120 72"
+      ],
+      [
+       "thin",
+       "M140 57L186 72"
+      ]
+     ],
+     "text": [
+      [
+       50,
+       76,
+       "pinch and pull up"
+      ],
+      [
+       152,
+       12,
+       "slip loop"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Hold the knot in one hand. Put the finger and thumb of your other hand through the loop, pinch the long yarn, and pull it through to make a new loop about as big as your thumb. Let the old loop close around the bottom of the new one. That is one stitch.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M38 40a22 13 0 1 0 44 0a22 13 0 1 0 -44 0"
+      ],
+      [
+       "dark",
+       "M33 40a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "thin",
+       "M6 40L33 40"
+      ],
+      [
+       "thin",
+       "M84 62L190 62"
+      ],
+      [
+       "cut",
+       "M120 60L78 42M80.2 44.8L78 42L81.5 41.7"
+      ]
+     ],
+     "text": [
+      [
+       60,
+       18,
+       "the loop"
+      ],
+      [
+       150,
+       74,
+       "the long yarn"
+      ],
+      [
+       136,
+       40,
+       "pull through"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Do it again, and again: reach through, pinch, pull a new loop. Try to make every loop the same size. Say one number for each loop. Stop at 10 loops and look at what you have: a small chain. Each loop holds the loop before it.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M4 36L14 36"
+      ],
+      [
+       "paper",
+       "M13 36a13 8 0 1 0 26 0a13 8 0 1 0 -26 0"
+      ],
+      [
+       "paper",
+       "M35 36a13 8 0 1 0 26 0a13 8 0 1 0 -26 0"
+      ],
+      [
+       "paper",
+       "M57 36a13 8 0 1 0 26 0a13 8 0 1 0 -26 0"
+      ],
+      [
+       "paper",
+       "M79 36a13 8 0 1 0 26 0a13 8 0 1 0 -26 0"
+      ],
+      [
+       "paper",
+       "M101 36a13 8 0 1 0 26 0a13 8 0 1 0 -26 0"
+      ],
+      [
+       "paper",
+       "M123 36a13 8 0 1 0 26 0a13 8 0 1 0 -26 0"
+      ],
+      [
+       "paper",
+       "M145 36a13 8 0 1 0 26 0a13 8 0 1 0 -26 0"
+      ],
+      [
+       "paper",
+       "M165 36a15 11 0 1 0 30 0a15 11 0 1 0 -30 0"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       64,
+       "each loop holds the one before"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Now a surprise. Keep going until the cord is as long as your hand. Then take your fingers out of the last loop, hold the knot end, and pull the long yarn gently. Watch the cord vanish, loop by loop, until only the yarn is left. Nothing was tied. The cord was one thread all along.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M4 36L14 36"
+      ],
+      [
+       "paper",
+       "M13 36a13 8 0 1 0 26 0a13 8 0 1 0 -26 0"
+      ],
+      [
+       "paper",
+       "M35 36a13 8 0 1 0 26 0a13 8 0 1 0 -26 0"
+      ],
+      [
+       "paper",
+       "M57 36a13 8 0 1 0 26 0a13 8 0 1 0 -26 0"
+      ],
+      [
+       "thin",
+       "M82 36q8 -12 16 0t16 0t16 0t16 0"
+      ],
+      [
+       "cut",
+       "M150 36L192 36M188.9 34.3L192 36L188.9 37.7"
+      ]
+     ],
+     "text": [
+      [
+       40,
+       62,
+       "still a cord"
+      ],
+      [
+       140,
+       62,
+       "pull: just yarn again"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Make the cord again from the start, and this time use up almost all the yarn. Leave a tail as long as your hand. To lock the cord, pull the end of the tail right through the last loop and tug. Now pull as you did before. The cord stays.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M4 36L14 36"
+      ],
+      [
+       "paper",
+       "M13 36a13 8 0 1 0 26 0a13 8 0 1 0 -26 0"
+      ],
+      [
+       "paper",
+       "M35 36a13 8 0 1 0 26 0a13 8 0 1 0 -26 0"
+      ],
+      [
+       "paper",
+       "M57 36a13 8 0 1 0 26 0a13 8 0 1 0 -26 0"
+      ],
+      [
+       "paper",
+       "M79 36a13 8 0 1 0 26 0a13 8 0 1 0 -26 0"
+      ],
+      [
+       "paper",
+       "M101 36a13 8 0 1 0 26 0a13 8 0 1 0 -26 0"
+      ],
+      [
+       "paper",
+       "M123 36a13 8 0 1 0 26 0a13 8 0 1 0 -26 0"
+      ],
+      [
+       "thin",
+       "M149 36L190 36"
+      ],
+      [
+       "dark",
+       "M148 36a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       64,
+       "tail through the last loop: locked"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Lay the cord along the ruler without stretching it. How long is it? Write the number under the 200 cm you wrote at the start. Then stretch the cord gently and measure again. Write that number too. Tie your cord round a wrist, a book or a plait.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M20 30L180 30"
+      ],
+      [
+       "thin",
+       "M20 24L20 36"
+      ],
+      [
+       "thin",
+       "M180 24L180 36"
+      ],
+      [
+       "paper",
+       "M21 52a13 8 0 1 0 26 0a13 8 0 1 0 -26 0"
+      ],
+      [
+       "paper",
+       "M43 52a13 8 0 1 0 26 0a13 8 0 1 0 -26 0"
+      ],
+      [
+       "paper",
+       "M65 52a13 8 0 1 0 26 0a13 8 0 1 0 -26 0"
+      ],
+      [
+       "paper",
+       "M87 52a13 8 0 1 0 26 0a13 8 0 1 0 -26 0"
+      ],
+      [
+       "paper",
+       "M109 52a13 8 0 1 0 26 0a13 8 0 1 0 -26 0"
+      ],
+      [
+       "paper",
+       "M131 52a13 8 0 1 0 26 0a13 8 0 1 0 -26 0"
+      ],
+      [
+       "paper",
+       "M153 52a13 8 0 1 0 26 0a13 8 0 1 0 -26 0"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       18,
+       "yarn: 200 cm     cord: __ cm"
+      ],
+      [
+       100,
+       76,
+       "stretched: __ cm"
+      ]
+     ]
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "One thread, many loops",
+    "text": "Look closely at a T-shirt or a sock. You will see tiny loops, each one pulled through the loop below. That is knitting. Your cord is the same thing in one row: a single thread that holds on to itself.\n\nThis explains two things you found. First, the cord came undone with one pull. No thread crosses another thread and nothing is knotted, so when the last loop slips out, the next one is free, and the next. This is why a pulled thread in a sweater can make a long ladder.\n\nSecond, the cord stretches. A loop can change shape. When you pull, each loop gets longer and thinner, and when you let go, the yarn springs back. Cloth that is woven, like a handkerchief, has straight threads crossing each other, and it hardly stretches at all along its threads. Pull a T-shirt and a handkerchief and feel the difference.",
+    "pic": {
+     "k": "anim",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M4 36L14 36"
+      ],
+      [
+       "paper",
+       "M13 36a13 8 0 1 0 26 0a13 8 0 1 0 -26 0"
+      ],
+      [
+       "paper",
+       "M35 36a13 8 0 1 0 26 0a13 8 0 1 0 -26 0"
+      ],
+      [
+       "paper",
+       "M57 36a13 8 0 1 0 26 0a13 8 0 1 0 -26 0"
+      ],
+      [
+       "paper",
+       "M79 36a13 8 0 1 0 26 0a13 8 0 1 0 -26 0"
+      ],
+      [
+       "paper",
+       "M101 36a13 8 0 1 0 26 0a13 8 0 1 0 -26 0"
+      ],
+      [
+       "paper",
+       "M123 36a13 8 0 1 0 26 0a13 8 0 1 0 -26 0"
+      ],
+      [
+       "paper",
+       "M145 36a13 8 0 1 0 26 0a13 8 0 1 0 -26 0"
+      ],
+      [
+       "thin",
+       "M171 36L196 36"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       64,
+       "undone from the last loop back"
+      ]
+     ],
+     "pulses": [
+      {
+       "item": 1,
+       "dur": 1.0
+      },
+      {
+       "item": 2,
+       "dur": 1.4
+      },
+      {
+       "item": 3,
+       "dur": 1.8
+      },
+      {
+       "item": 4,
+       "dur": 2.2
+      },
+      {
+       "item": 5,
+       "dur": 2.6
+      },
+      {
+       "item": 6,
+       "dur": 3.0
+      },
+      {
+       "item": 7,
+       "dur": 3.4000000000000004
+      }
+     ],
+     "caption": "A row of seven loops, each one passing through the next, with the yarn running out at both ends. The loops light up one after another from left to right, in the order they were made."
+    },
+    "unit": "sci.making-things.cloth"
+   },
+   {
+    "kind": "maths",
+    "t": "How much yarn does a cord eat?",
+    "text": "A cord is much shorter than the yarn that went into it, because the yarn travels up and down every loop. You measured both, so you can find out how many centimetres of yarn make one centimetre of your cord. Your number depends on your yarn and on how big you make your loops.",
+    "worked": [
+     {
+      "t": "Meenal's yarn",
+      "eq": "200 cm"
+     },
+     {
+      "t": "Her cord",
+      "eq": "50 cm"
+     },
+     {
+      "t": "Yarn in each centimetre of cord",
+      "eq": "200 ÷ 50 = 4 cm"
+     }
+    ],
+    "ask": [
+     {
+      "q": "Meenal wants a bracelet 15 cm long. How much yarn should she cut?",
+      "a": "15 × 4 = 60 cm, and a little more for the two tails.",
+      "hint": "Each centimetre of her cord uses 4 cm of yarn."
+     },
+     {
+      "q": "If you make bigger loops, will a 200 cm yarn give a longer cord or a shorter one? Guess, then try.",
+      "a": "There is no answer to learn here. Try and measure. Many people are surprised.",
+      "hint": "Change only the loop size. Keep the yarn the same."
+     }
+    ],
+    "unit": "math.length.comparing-length"
+   },
+   {
+    "kind": "history",
+    "t": "How old is knitting?",
+    "when": "at least a thousand years, and probably more",
+    "text": "Nobody knows who pulled the first loop through a loop. Yarn rots in the ground, so very little old knitting has lasted.\n\nThe oldest knitting found so far comes from Egypt and is about a thousand years old. Much of it is cotton socks, some with patterns in blue and white. There are older socks from Egypt, about 1,600 years old, that look knitted. When people studied them closely, they found a different method, called nalbinding, which uses one needle and short lengths of yarn and is closer to sewing.\n\nSo knitting may have begun earlier and somewhere else, and the proof may simply have rotted away. In India today, hand knitting is strongest in the cold hills, where families in Himachal Pradesh, Uttarakhand, Ladakh and Kashmir knit caps, socks and sweaters from sheep's wool."
+   }
+  ],
+  "try_next": "Make a thicker cord on two fingers. Wind the yarn in a figure of eight round your first two fingers, twice, so that each finger has two loops. On each finger, lift the lower loop over the upper loop and off the fingertip. Wind one more figure of eight and lift again. A cord grows down the back of your hand. Does this cord use more yarn for each centimetre, or less?",
+  "after": "You can now make a cord from one thread with your fingers, and you know why knitted cloth stretches and why one pulled thread can undo it. Here is something to find at home. Which of your clothes are knitted, and which are woven? Look closely at a T-shirt, a sock, a towel, a saree and a school shirt.",
+  "topics": [
+   "sci.making-things",
+   "math.length"
+  ],
+  "words": [
+   "cloth",
+   "long"
+  ]
+ },
+ {
+  "id": "braid3",
+  "name": "Plait a three-strand braid",
+  "level": 1,
+  "idea": "Three strands that cross over each other in turn hold one another in place. The same plait makes a hair braid, a rope, a mat edge and a bag handle. There is a number pattern hiding inside.",
+  "need": "three strips of old cloth, each as long as your arm and two fingers wide, in three different colours if you can (an old saree, dupatta or T-shirt is good); a clothes clip or some tape; a table edge or a chair back; a notebook",
+  "about": "You will plait three strips of cloth into a flat braid. It takes about 20 minutes. If your strips are three colours, you can watch each colour travel from side to side and count how long each one takes to come home. Then you will test your braid against three strips that are only twisted.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 70,
+   "items": [
+    [
+     "soft",
+     "M20 10h10v6h-10Z"
+    ],
+    [
+     "dark",
+     "M34 10h10v6h-10Z"
+    ],
+    [
+     "paper",
+     "M48 10h10v6h-10Z"
+    ],
+    [
+     "thin",
+     "M25 16L25 56"
+    ],
+    [
+     "thin",
+     "M39 16L39 56"
+    ],
+    [
+     "thin",
+     "M53 16L53 56"
+    ],
+    [
+     "cut",
+     "M70 34L92 34M88.9 32.3L92 34L88.9 35.7"
+    ],
+    [
+     "thin",
+     "M104 34q8 10 16 0q8 -10 16 0q8 10 16 0q8 -10 16 0q8 10 16 0"
+    ],
+    [
+     "thin",
+     "M104 34q8 -10 16 0q8 10 16 0q8 -10 16 0q8 10 16 0q8 -10 16 0"
+    ],
+    [
+     "thin",
+     "M104 34L184 34"
+    ]
+   ],
+   "text": [
+    [
+     39,
+     66,
+     "three strips"
+    ],
+    [
+     144,
+     62,
+     "one braid"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Lay the three strips side by side and tie them together at one end with a knot. Clip the knot to a chair back or tape it to the table edge, so that you can pull against it. Spread the strips out: one on the left, one in the middle, one on the right.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "dark",
+       "M95 12a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+      ],
+      [
+       "soft",
+       "M96 16L60 62L68 62L100 20Z"
+      ],
+      [
+       "paper",
+       "M97 17L96 64L104 64L103 17Z"
+      ],
+      [
+       "fill",
+       "M104 16L140 62L132 62L100 20Z"
+      ]
+     ],
+     "text": [
+      [
+       50,
+       74,
+       "left"
+      ],
+      [
+       100,
+       76,
+       "middle"
+      ],
+      [
+       150,
+       74,
+       "right"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Take the left strip and lay it over the middle strip. Now the strip you moved is in the middle, and the old middle strip is on the left. Pull gently so the crossing sits close to the knot.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "dark",
+       "M95 10a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+      ],
+      [
+       "paper",
+       "M97 14L62 62L70 62L103 18Z"
+      ],
+      [
+       "soft",
+       "M92 22L98 64L106 64L100 22Z"
+      ],
+      [
+       "fill",
+       "M104 14L140 62L132 62L100 18Z"
+      ],
+      [
+       "cut",
+       "M56 30L86 30M82.9 28.3L86 30L82.9 31.7"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       76,
+       "left goes over the middle"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Take the right strip and lay it over the middle strip. Now that one is in the middle. Pull gently again.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "dark",
+       "M95 10a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+      ],
+      [
+       "paper",
+       "M97 14L62 62L70 62L103 18Z"
+      ],
+      [
+       "soft",
+       "M98 22L134 62L142 62L106 22Z"
+      ],
+      [
+       "fill",
+       "M108 22L96 64L104 64L112 26Z"
+      ],
+      [
+       "cut",
+       "M146 30L116 30M119.1 31.7L116 30L119.1 28.3"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       76,
+       "right goes over the middle"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "That is the whole plait: left over, right over, left over, right over. Say it aloud as you go. After each crossing, give a small pull so the braid is snug, but not so hard that it curls. If a strip twists, flatten it with your fingers.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "left over the middle",
+      "right over the middle",
+      "left over the middle",
+      "right over the middle",
+      "pull snug each time"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Stop and look at the colours. Which colour is on the left now? Do one crossing at a time and write down the order of the three colours after each one. Keep going until the colours are back in the order you started with. How many crossings did that take? Write your number.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M42 24a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+      ],
+      [
+       "dark",
+       "M92 24a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+      ],
+      [
+       "paper",
+       "M142 24a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+      ],
+      [
+       "cut",
+       "M62 24L86 24M82.9 22.3L86 24L82.9 25.7"
+      ],
+      [
+       "thin",
+       "M30 46L170 46"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       62,
+       "after 1 crossing: __ __ __"
+      ],
+      [
+       100,
+       76,
+       "home again after: __ crossings"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Plait to the end and tie a knot. Now the test. Take three more strips, tie one end, and only twist them together, round and round. Let go of both. What does the twisted one do? What does the braid do? Then pull hard on the braid with a friend. Use your braid as a tie for a curtain, a handle for a bag or a belt for a doll.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M20 26q8 10 16 0q8 -10 16 0q8 10 16 0q8 -10 16 0q8 10 16 0"
+      ],
+      [
+       "thin",
+       "M20 26q8 -10 16 0q8 10 16 0q8 -10 16 0q8 10 16 0q8 -10 16 0"
+      ],
+      [
+       "thin",
+       "M20 26L100 26"
+      ],
+      [
+       "thin",
+       "M120 26q10 -10 20 0t20 0t20 0"
+      ],
+      [
+       "thin",
+       "M120 26q10 10 20 0t20 0t20 0"
+      ]
+     ],
+     "text": [
+      [
+       60,
+       54,
+       "braid: stays"
+      ],
+      [
+       146,
+       54,
+       "twist: comes undone"
+      ]
+     ]
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "Why a braid stays together",
+    "text": "When you let go of the twisted strips, they untwisted. When you let go of the braid, nothing happened. Why?\n\nIn a braid, every strip passes over one neighbour and under the other, again and again. At each crossing the strips press on each other. Where two things press together and try to slide, there is friction, the grip that works against sliding. A braid has dozens of crossings, so there are dozens of small grips.\n\nPulling makes the grip stronger. When you pull the ends of a braid, the strips squeeze inwards against each other, and the harder you pull, the tighter they squeeze. That is why a plaited rope holds a heavy load.\n\nHere is something people often get wrong. A braid of three strips is not three times stronger than three strips side by side. Its real gifts are these: the strips cannot slide apart, they share the pull, and a weak place in one strip is held by the other two.",
+    "pic": {
+     "k": "anim",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M20 20L46.7 40L73.3 60L100 60L126.7 40L153.3 20L180 20"
+      ],
+      [
+       "thin",
+       "M20 40L46.7 20L73.3 20L100 40L126.7 60L153.3 60L180 40"
+      ],
+      [
+       "thin",
+       "M20 60L46.7 60L73.3 40L100 20L126.7 20L153.3 40L180 60"
+      ],
+      [
+       "soft",
+       "M15 20a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+      ],
+      [
+       "dark",
+       "M15 40a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+      ],
+      [
+       "paper",
+       "M15 60a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       76,
+       "edge, middle, edge, and back"
+      ]
+     ],
+     "moves": [
+      {
+       "item": 3,
+       "path": "M15 20L41.7 40L68.3 60L95 60L121.7 40L148.3 20L175 20",
+       "dur": 6,
+       "loop": true
+      },
+      {
+       "item": 4,
+       "path": "M15 40L41.7 20L68.3 20L95 40L121.7 60L148.3 60L175 40",
+       "dur": 6,
+       "loop": true
+      },
+      {
+       "item": 5,
+       "path": "M15 60L41.7 60L68.3 40L95 20L121.7 20L148.3 40L175 60",
+       "dur": 6,
+       "loop": true
+      }
+     ],
+     "caption": "Three dots, one grey, one dark and one white, travel from left to right along three zigzag paths that cross over each other like a braid. Each dot goes from one edge to the middle, to the other edge, waits there, and comes back. After six crossings the three dots are back in the order they started in."
+    },
+    "unit": "sci.forces.friction"
+   },
+   {
+    "kind": "maths",
+    "t": "When do the colours come home?",
+    "text": "Call the strips by their colours. Say you start with red on the left, yellow in the middle and blue on the right. Each crossing swaps two neighbours. Write the order after every crossing and a pattern appears.\n\nAfter three crossings the order is exactly backwards. After six it is home again. Then the whole pattern repeats. A pattern that comes back to its start after a fixed number of moves is called a cycle, and the plait has a cycle of six.",
+    "worked": [
+     {
+      "t": "Start",
+      "eq": "red yellow blue"
+     },
+     {
+      "t": "1: left over",
+      "eq": "yellow red blue"
+     },
+     {
+      "t": "2: right over",
+      "eq": "yellow blue red"
+     },
+     {
+      "t": "3: left over",
+      "eq": "blue yellow red"
+     },
+     {
+      "t": "4: right over",
+      "eq": "blue red yellow"
+     },
+     {
+      "t": "5: left over",
+      "eq": "red blue yellow"
+     },
+     {
+      "t": "6: right over",
+      "eq": "red yellow blue"
+     }
+    ],
+    "ask": [
+     {
+      "q": "What is the order after 12 crossings? After 18?",
+      "a": "Home again both times: red, yellow, blue. Every 6 crossings bring the colours home.",
+      "hint": "12 is two lots of 6."
+     },
+     {
+      "q": "What is the order after 9 crossings?",
+      "a": "Backwards: blue, yellow, red. 9 is 6 and 3 more, and 3 crossings turn the order round.",
+      "hint": "Take away 6 first."
+     }
+    ],
+    "unit": "math.patterns.repeating-patterns"
+   },
+   {
+    "kind": "people",
+    "who": "The coir rope makers of the Kerala coast",
+    "t": "Rope from a coconut husk",
+    "text": "The thick brown husk round a coconut is full of stiff fibres called coir. Along the backwaters of Kerala, around Alappuzha and Kollam and further along the coast, people have made rope from coir for hundreds of years. The husks are soaked in the backwater for months until they soften. Then they are beaten to free the fibres, and the fibres are twisted by hand or on a wheel into yarn. Two yarns twisted together make a rope.\n\nMost of the people who beat the husks and spin the yarn are women. Coir rope from this coast tied the planks of sewn boats, which were built with no nails, and was sold to sailors across the Indian Ocean.\n\nA twisted rope and a braid both work by the same grip you found: strands that press on each other when pulled.",
+    "credit": "The women who ret, beat and spin coir in Kerala. Their rope is known across the world, and their names are almost never written down."
+   }
+  ],
+  "try_next": "Try a braid of four strips. One way: take the strip on the far left and weave it to the right, over one, under one, over one. Then do the same with the new far-left strip. Write the order of the colours after each pass. After how many passes do the colours come home?",
+  "after": "You can now plait three strands, and you know that the grip between the strands is what holds a braid and a rope together. Here is something to look for. Where can you find braids and twisted ropes near you? Look at a clothes line, a shoelace, a flower garland string, a well rope and the cable of a phone charger.",
+  "topics": [
+   "sci.forces",
+   "math.patterns"
+  ],
+  "words": [
+   "friction",
+   "repeating"
+  ]
+ },
+ {
+  "id": "cardloom",
+  "name": "Weave a small mat on a cardboard loom",
+  "level": 2,
+  "idea": "Woven cloth is two sets of threads. One set is held tight. The other goes over and under, across and back. A piece of cardboard with slits can hold the tight threads for you, and that makes it a loom.",
+  "need": "a piece of stiff cardboard from a box, about 12 cm wide and 18 cm tall; a ruler and a pencil; scissors (a grown-up helps with the stiff card); 3 metres of strong cotton string; yarn, wool or thin strips of old cloth in two or three colours; a fork; an ice-cream stick or a big blunt needle; tape; a notebook",
+  "about": "You will make a loom from cardboard, string it, and weave a mat about 10 cm wide and 14 cm tall. Making the loom takes 20 minutes. The weaving takes two or three sittings of 20 minutes, and your hands get quicker each time. The mat can go under a tumbler or a lamp, or become a pocket if you fold and stitch it.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 70,
+   "items": [
+    [
+     "paper",
+     "M60 6h80v50h-80Z"
+    ],
+    [
+     "thin",
+     "M68 6L68 56"
+    ],
+    [
+     "thin",
+     "M76 6L76 56"
+    ],
+    [
+     "thin",
+     "M84 6L84 56"
+    ],
+    [
+     "thin",
+     "M92 6L92 56"
+    ],
+    [
+     "thin",
+     "M100 6L100 56"
+    ],
+    [
+     "thin",
+     "M108 6L108 56"
+    ],
+    [
+     "thin",
+     "M116 6L116 56"
+    ],
+    [
+     "thin",
+     "M124 6L124 56"
+    ],
+    [
+     "thin",
+     "M132 6L132 56"
+    ],
+    [
+     "soft",
+     "M64 34h72v18h-72Z"
+    ],
+    [
+     "thin",
+     "M64 40L136 40"
+    ],
+    [
+     "thin",
+     "M64 46L136 46"
+    ]
+   ],
+   "text": [
+    [
+     100,
+     66,
+     "a loom from a box"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Make the loom. On both short edges of the cardboard, mark a dot every 1 cm, starting 1 cm from the corner. You should have 11 dots on each edge. Cut a slit 1 cm deep at every dot. Check that each slit at the top has a slit straight below.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M50 10h100v56h-100Z"
+      ],
+      [
+       "thin",
+       "M58 10L58 17"
+      ],
+      [
+       "thin",
+       "M66.4 10L66.4 17"
+      ],
+      [
+       "thin",
+       "M74.8 10L74.8 17"
+      ],
+      [
+       "thin",
+       "M83.2 10L83.2 17"
+      ],
+      [
+       "thin",
+       "M91.6 10L91.6 17"
+      ],
+      [
+       "thin",
+       "M100 10L100 17"
+      ],
+      [
+       "thin",
+       "M108.4 10L108.4 17"
+      ],
+      [
+       "thin",
+       "M116.8 10L116.8 17"
+      ],
+      [
+       "thin",
+       "M125.2 10L125.2 17"
+      ],
+      [
+       "thin",
+       "M133.6 10L133.6 17"
+      ],
+      [
+       "thin",
+       "M142 10L142 17"
+      ],
+      [
+       "thin",
+       "M58 66L58 59"
+      ],
+      [
+       "thin",
+       "M66.4 66L66.4 59"
+      ],
+      [
+       "thin",
+       "M74.8 66L74.8 59"
+      ],
+      [
+       "thin",
+       "M83.2 66L83.2 59"
+      ],
+      [
+       "thin",
+       "M91.6 66L91.6 59"
+      ],
+      [
+       "thin",
+       "M100 66L100 59"
+      ],
+      [
+       "thin",
+       "M108.4 66L108.4 59"
+      ],
+      [
+       "thin",
+       "M116.8 66L116.8 59"
+      ],
+      [
+       "thin",
+       "M125.2 66L125.2 59"
+      ],
+      [
+       "thin",
+       "M133.6 66L133.6 59"
+      ],
+      [
+       "thin",
+       "M142 66L142 59"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       42,
+       "11 slits, 1 cm apart"
+      ],
+      [
+       100,
+       77,
+       "the same at the bottom"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "String the loom. Tape the end of the string to the back. Bring it through the first top slit, down the front to the first bottom slit, round the back of the little tab to the second bottom slit, and up the front to the second top slit. Go on to the last slit and tape the end at the back. Pull each thread firm, like a guitar string, but do not bend the card. These tight threads are called the warp. Count them.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M50 8h100v60h-100Z"
+      ],
+      [
+       "thin",
+       "M58 8L58 68"
+      ],
+      [
+       "thin",
+       "M66.4 8L66.4 68"
+      ],
+      [
+       "thin",
+       "M74.8 8L74.8 68"
+      ],
+      [
+       "thin",
+       "M83.2 8L83.2 68"
+      ],
+      [
+       "thin",
+       "M91.6 8L91.6 68"
+      ],
+      [
+       "thin",
+       "M100 8L100 68"
+      ],
+      [
+       "thin",
+       "M108.4 8L108.4 68"
+      ],
+      [
+       "thin",
+       "M116.8 8L116.8 68"
+      ],
+      [
+       "thin",
+       "M125.2 8L125.2 68"
+      ],
+      [
+       "thin",
+       "M133.6 8L133.6 68"
+      ],
+      [
+       "thin",
+       "M142 8L142 68"
+      ],
+      [
+       "cut",
+       "M30 20L30 56M31.7 52.9L30 56L28.3 52.9"
+      ],
+      [
+       "cut",
+       "M170 56L170 20M168.3 23.1L170 20L171.7 23.1"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       77,
+       "warp: down, round the tab, up"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Tie your yarn to the ice-cream stick, or thread the blunt needle. Start at the bottom. Go over the first warp thread, under the second, over the third, and so on to the other side. Pull the yarn through, and leave a tail as long as your finger at the start. This crossing yarn is called the weft.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M40 10L40 66"
+      ],
+      [
+       "thin",
+       "M55 10L55 66"
+      ],
+      [
+       "thin",
+       "M70 10L70 66"
+      ],
+      [
+       "thin",
+       "M85 10L85 66"
+      ],
+      [
+       "thin",
+       "M100 10L100 66"
+      ],
+      [
+       "thin",
+       "M115 10L115 66"
+      ],
+      [
+       "thin",
+       "M130 10L130 66"
+      ],
+      [
+       "thin",
+       "M145 10L145 66"
+      ],
+      [
+       "thin",
+       "M160 10L160 66"
+      ],
+      [
+       "red",
+       "M32.5 44q7.5 -7 15 0q7.5 7 15 0q7.5 -7 15 0q7.5 7 15 0q7.5 -7 15 0q7.5 7 15 0q7.5 -7 15 0q7.5 7 15 0q7.5 -7 15 0"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       77,
+       "over one, under one"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Come back the other way, and do the opposite: where you went over, now go under. Before you push the row down, let the yarn lie in a small hill, not a straight tight line. Then push the row down with the fork. The hill gives the yarn room to bend round each warp thread. If you pull every row tight, the mat gets narrow in the middle.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M40 6L40 70"
+      ],
+      [
+       "thin",
+       "M55 6L55 70"
+      ],
+      [
+       "thin",
+       "M70 6L70 70"
+      ],
+      [
+       "thin",
+       "M85 6L85 70"
+      ],
+      [
+       "thin",
+       "M100 6L100 70"
+      ],
+      [
+       "thin",
+       "M115 6L115 70"
+      ],
+      [
+       "thin",
+       "M130 6L130 70"
+      ],
+      [
+       "thin",
+       "M145 6L145 70"
+      ],
+      [
+       "thin",
+       "M160 6L160 70"
+      ],
+      [
+       "red",
+       "M32.5 58q7.5 -7 15 0q7.5 7 15 0q7.5 -7 15 0q7.5 7 15 0q7.5 -7 15 0q7.5 7 15 0q7.5 -7 15 0q7.5 7 15 0q7.5 -7 15 0"
+      ],
+      [
+       "red",
+       "M32.5 48q7.5 7 15 0q7.5 -7 15 0q7.5 7 15 0q7.5 -7 15 0q7.5 7 15 0q7.5 -7 15 0q7.5 7 15 0q7.5 -7 15 0q7.5 7 15 0"
+      ],
+      [
+       "thin",
+       "M32 34Q100 14 168 34"
+      ],
+      [
+       "cut",
+       "M100 24L100 40M101.7 36.9L100 40L98.3 36.9"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       78,
+       "leave a hill, then push down"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Weave ten rows and measure across the mat. Write the number. Weave on, and measure again every ten rows. To change colour, leave a tail as long as your finger, and start the new colour in the same gap so that the two tails overlap for a few threads. Make stripes. Count the rows in each stripe.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M50 8h100v60h-100Z"
+      ],
+      [
+       "soft",
+       "M54 48h92v16h-92Z"
+      ],
+      [
+       "fill",
+       "M54 38h92v10h-92Z"
+      ],
+      [
+       "soft",
+       "M54 28h92v10h-92Z"
+      ],
+      [
+       "thin",
+       "M58 8L58 68"
+      ],
+      [
+       "thin",
+       "M66.4 8L66.4 68"
+      ],
+      [
+       "thin",
+       "M74.8 8L74.8 68"
+      ],
+      [
+       "thin",
+       "M83.2 8L83.2 68"
+      ],
+      [
+       "thin",
+       "M91.6 8L91.6 68"
+      ],
+      [
+       "thin",
+       "M100 8L100 68"
+      ],
+      [
+       "thin",
+       "M108.4 8L108.4 68"
+      ],
+      [
+       "thin",
+       "M116.8 8L116.8 68"
+      ],
+      [
+       "thin",
+       "M125.2 8L125.2 68"
+      ],
+      [
+       "thin",
+       "M133.6 8L133.6 68"
+      ],
+      [
+       "thin",
+       "M142 8L142 68"
+      ],
+      [
+       "thin",
+       "M54 22L146 22"
+      ],
+      [
+       "thin",
+       "M54 18L54 26"
+      ],
+      [
+       "thin",
+       "M146 18L146 26"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       78,
+       "measure across: __ cm"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "When you cannot fit another row, take the mat off. Turn the loom over and cut the warp strings across the middle of the back. Lift them out of the slits two at a time, and tie each pair in a knot right against the weaving, at the top and at the bottom. Trim the ends into a fringe. Tuck the yarn tails into the back with the needle.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M60 20h80v40h-80Z"
+      ],
+      [
+       "thin",
+       "M64 6L64 20"
+      ],
+      [
+       "thin",
+       "M72 6L72 20"
+      ],
+      [
+       "thin",
+       "M80 6L80 20"
+      ],
+      [
+       "thin",
+       "M88 6L88 20"
+      ],
+      [
+       "thin",
+       "M96 6L96 20"
+      ],
+      [
+       "thin",
+       "M104 6L104 20"
+      ],
+      [
+       "thin",
+       "M112 6L112 20"
+      ],
+      [
+       "thin",
+       "M120 6L120 20"
+      ],
+      [
+       "thin",
+       "M128 6L128 20"
+      ],
+      [
+       "thin",
+       "M136 6L136 20"
+      ],
+      [
+       "thin",
+       "M64 60L64 74"
+      ],
+      [
+       "thin",
+       "M72 60L72 74"
+      ],
+      [
+       "thin",
+       "M80 60L80 74"
+      ],
+      [
+       "thin",
+       "M88 60L88 74"
+      ],
+      [
+       "thin",
+       "M96 60L96 74"
+      ],
+      [
+       "thin",
+       "M104 60L104 74"
+      ],
+      [
+       "thin",
+       "M112 60L112 74"
+      ],
+      [
+       "thin",
+       "M120 60L120 74"
+      ],
+      [
+       "thin",
+       "M128 60L128 74"
+      ],
+      [
+       "thin",
+       "M136 60L136 74"
+      ],
+      [
+       "dark",
+       "M66 20a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "dark",
+       "M82 20a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "dark",
+       "M98 20a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "dark",
+       "M114 20a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "dark",
+       "M130 20a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "dark",
+       "M66 60a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "dark",
+       "M82 60a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "dark",
+       "M98 60a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "dark",
+       "M114 60a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "dark",
+       "M130 60a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       43,
+       "knot the warp in pairs"
+      ]
+     ]
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "Why woven cloth holds together",
+    "text": "Nothing in your mat is glued or knotted, except the fringe. What keeps it together?\n\nEvery weft row bends over one warp thread and under the next. Each bend is a place where two threads press on each other, and where threads press, friction grips. Your small mat has hundreds of these crossings. A saree has millions.\n\nNow hold a handkerchief and pull it along its threads. It hardly stretches, because you are pulling straight threads. Then pull it corner to corner. It stretches easily, because the little squares between the threads can lean over into diamonds. Tailors call this slanting direction the bias, and they use it when they want woven cloth to curve round a body.\n\nKnitted cloth is one looping thread and stretches every way. Woven cloth is two sets of straight threads, and holds its shape. That is why a school shirt and a T-shirt feel so different.",
+    "pic": {
+     "k": "anim",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M40 8L40 64"
+      ],
+      [
+       "thin",
+       "M55 8L55 64"
+      ],
+      [
+       "thin",
+       "M70 8L70 64"
+      ],
+      [
+       "thin",
+       "M85 8L85 64"
+      ],
+      [
+       "thin",
+       "M100 8L100 64"
+      ],
+      [
+       "thin",
+       "M115 8L115 64"
+      ],
+      [
+       "thin",
+       "M130 8L130 64"
+      ],
+      [
+       "thin",
+       "M145 8L145 64"
+      ],
+      [
+       "thin",
+       "M160 8L160 64"
+      ],
+      [
+       "thin",
+       "M32.5 36q7.5 -7 15 0q7.5 7 15 0q7.5 -7 15 0q7.5 7 15 0q7.5 -7 15 0q7.5 7 15 0q7.5 -7 15 0q7.5 7 15 0q7.5 -7 15 0"
+      ],
+      [
+       "red",
+       "M29 36a3.5 3.5 0 1 0 7 0a3.5 3.5 0 1 0 -7 0"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       77,
+       "the weft goes over, under, over"
+      ]
+     ],
+     "caption": "Nine upright warp threads stand in a row. A weft thread crosses them in a wave, over one and under the next. A red dot, the end of the yarn, travels along the wave from left to right and back.",
+     "moves": [
+      {
+       "item": 10,
+       "path": "M29 36q7.5 -7 15 0q7.5 7 15 0q7.5 -7 15 0q7.5 7 15 0q7.5 -7 15 0q7.5 7 15 0q7.5 -7 15 0q7.5 7 15 0q7.5 -7 15 0",
+       "dur": 5,
+       "loop": true
+      }
+     ]
+    },
+    "wish": "Let the child tap to lift every other warp thread (as a real loom does with its heddle), and watch the weft slide straight through the gap; tap again to lift the other set. Each pass adds a row and the cloth grows.",
+    "unit": "sci.making-things.cloth"
+   },
+   {
+    "kind": "maths",
+    "t": "How much yarn goes into a mat?",
+    "text": "A weaver has to know how much yarn to buy before she starts. You can work it out for your mat. Each weft row is as long as the mat is wide. Count how many rows fit in 1 cm of height, then multiply.\n\nYour loom has 1 warp thread in every centimetre. Look at a cotton handkerchief through the zoom of a phone camera and try to count the threads in 1 cm. Fine cloth has dozens of threads in every centimetre, each way.",
+    "worked": [
+     {
+      "t": "One row of Thenmozhi's mat",
+      "eq": "10 cm"
+     },
+     {
+      "t": "Rows in 1 cm of height",
+      "eq": "4 rows"
+     },
+     {
+      "t": "Rows in a mat 14 cm tall",
+      "eq": "14 × 4 = 56 rows"
+     },
+     {
+      "t": "Weft yarn needed",
+      "eq": "56 × 10 = 560 cm"
+     },
+     {
+      "t": "In metres",
+      "eq": "5 m and 60 cm"
+     }
+    ],
+    "ask": [
+     {
+      "q": "Her warp has 11 threads, each 16 cm long with the bit at the back. How much string is that?",
+      "a": "11 × 16 = 176 cm.",
+      "hint": "Eleven lots of sixteen. Try 10 × 16 and add one more 16."
+     },
+     {
+      "q": "A thinner yarn gives 6 rows in 1 cm. How much weft does the same mat need now?",
+      "a": "14 × 6 = 84 rows, and 84 × 10 = 840 cm. Thinner yarn means more rows, so more length.",
+      "hint": "First find the rows."
+     }
+    ],
+    "unit": "math.number-sense.counting"
+   },
+   {
+    "kind": "history",
+    "t": "Cotton thread, more than seven thousand years ago",
+    "when": "from about 5500 BCE to about 1900 BCE",
+    "text": "Cloth rots, so the oldest cloth is found by luck. At Mehrgarh, in today's Pakistan, a copper bead was buried in a grave more than 7,000 years ago. As the copper slowly rusted, the rust kept the shape of a thread that had passed through the bead. In 2002 Christophe Moulherat and his team studied that thread under a microscope and found cotton. It is the oldest cotton thread known so far. Nobody can tell whether the cotton plants were wild or grown in fields.\n\nMuch later, in the Harappan city of Mohenjo-daro, scraps of woven cotton were found stuck to a silver vessel. Their threads had been dyed, and tests pointed to a red dye from the madder plant. Harappan sites also hold many small clay discs with a hole, which were the weights of spinning spindles, and marks of woven cloth pressed into clay.\n\nNo Harappan loom has been found. Looms were made of wood, and wood rots. So we know these people wove fine cotton, and we do not know what their looms looked like."
+   }
+  ],
+  "try_next": "Weave a second mat with a new rule: over two, under two. On the way back, shift along by one thread. Slanting lines appear in the cloth. This weave is called twill, and jeans are woven this way. Is the twill mat softer or stiffer than your first mat?",
+  "after": "You can now make a loom and weave cloth on it, and you know the two sets of threads by name: the warp held tight, and the weft that travels across. Here is something to look for. Pull one thread out from the cut edge of an old cloth. Is it a warp thread or a weft thread? How could you tell?",
+  "topics": [
+   "sci.making-things",
+   "math.number-sense"
+  ],
+  "words": [
+   "cloth",
+   "counting"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Make and string the loom",
+    "text": "Mark, cut the slits and string the warp. Weave the first ten rows and measure across.",
+    "wait": "Leave the loom flat, with the stick tucked into the warp."
+   },
+   {
+    "day": 2,
+    "t": "Weave",
+    "text": "Weave for 20 minutes. Change colour at least once. Measure across every ten rows and write the numbers. Is the mat keeping its width?"
+   },
+   {
+    "day": 3,
+    "t": "Finish",
+    "text": "Weave to the top, cut the mat off, knot the warp in pairs and trim the fringe. Count all the rows you wove."
+   }
+  ]
+ },
+ {
+  "id": "vegprint",
+  "name": "Print cloth with okra and potato",
+  "level": 2,
+  "idea": "A cut vegetable is a ready-made stamp. Cut an okra across and you find a star with a ring of holes. Press the cut end in colour and then on cloth, and the star prints. Print again and again in rows, and plain cloth becomes patterned cloth.",
+  "need": "a piece of plain cotton cloth, washed and dried (an old pillow cover or handkerchief is good); the stalk ends of two or three okra (vendakkai, bhindi, bendakaya), the part that is usually thrown away; an old or sprouting potato; fabric paint or thick poster paint in one or two colours; a plate; a flat sponge or a folded rag; newspaper; a ruler and chalk; a grown-up with a knife",
+  "about": "You will print a pattern on cloth with the cut end of an okra and a shape cut from a potato. Printing takes about 40 minutes and the cloth dries by the next day. Fabric paint stays when the cloth is washed. Poster paint washes out, so use it only for a cloth that will hang on a wall. The vegetable ends are not eaten afterwards. They go to the compost.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 70,
+   "items": [
+    [
+     "soft",
+     "M30 14L45.2 25.1L39.4 42.9L20.6 42.9L14.8 25.1Z"
+    ],
+    [
+     "paper",
+     "M31.3 23.8a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0"
+    ],
+    [
+     "paper",
+     "M34.1 32.4a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0"
+    ],
+    [
+     "paper",
+     "M26.8 37.7a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0"
+    ],
+    [
+     "paper",
+     "M19.5 32.4a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0"
+    ],
+    [
+     "paper",
+     "M22.3 23.8a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0"
+    ],
+    [
+     "soft",
+     "M74 14L89.2 25.1L83.4 42.9L64.6 42.9L58.8 25.1Z"
+    ],
+    [
+     "paper",
+     "M75.3 23.8a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0"
+    ],
+    [
+     "paper",
+     "M78.1 32.4a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0"
+    ],
+    [
+     "paper",
+     "M70.8 37.7a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0"
+    ],
+    [
+     "paper",
+     "M63.5 32.4a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0"
+    ],
+    [
+     "paper",
+     "M66.3 23.8a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0"
+    ],
+    [
+     "fill",
+     "M118 16L131.9 40L104.1 40Z"
+    ],
+    [
+     "soft",
+     "M162 14L177.2 25.1L171.4 42.9L152.6 42.9L146.8 25.1Z"
+    ],
+    [
+     "paper",
+     "M163.3 23.8a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0"
+    ],
+    [
+     "paper",
+     "M166.1 32.4a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0"
+    ],
+    [
+     "paper",
+     "M158.8 37.7a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0"
+    ],
+    [
+     "paper",
+     "M151.5 32.4a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0"
+    ],
+    [
+     "paper",
+     "M154.3 23.8a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0"
+    ]
+   ],
+   "text": [
+    [
+     100,
+     62,
+     "okra stars and potato shapes"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Ask a grown-up to cut the okra straight across, about two fingers from the stalk, and to cut the potato in half. Stand the cut pieces face down on newspaper for ten minutes. A wet face makes a blurry print. While you wait, look at the cut okra. How many holes are in the ring? Count them and write the number. Are the two okra the same?",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M60 12L82.8 28.6L74.1 55.4L45.9 55.4L37.2 28.6Z"
+      ],
+      [
+       "paper",
+       "M62 26.7a4.8 4.8 0 1 0 9.6 0a4.8 4.8 0 1 0 -9.6 0"
+      ],
+      [
+       "paper",
+       "M66.2 39.6a4.8 4.8 0 1 0 9.6 0a4.8 4.8 0 1 0 -9.6 0"
+      ],
+      [
+       "paper",
+       "M55.2 47.5a4.8 4.8 0 1 0 9.6 0a4.8 4.8 0 1 0 -9.6 0"
+      ],
+      [
+       "paper",
+       "M44.2 39.6a4.8 4.8 0 1 0 9.6 0a4.8 4.8 0 1 0 -9.6 0"
+      ],
+      [
+       "paper",
+       "M48.4 26.7a4.8 4.8 0 1 0 9.6 0a4.8 4.8 0 1 0 -9.6 0"
+      ],
+      [
+       "thin",
+       "M100 36L118 36"
+      ],
+      [
+       "paper",
+       "M126 20h50v32h-50Z"
+      ]
+     ],
+     "text": [
+      [
+       60,
+       74,
+       "count the holes"
+      ],
+      [
+       151,
+       40,
+       "face down"
+      ],
+      [
+       151,
+       66,
+       "10 minutes to dry"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Make a stamp pad. Wet the sponge and squeeze it out well. Put it on the plate and spread a spoon of paint over it with the back of the spoon. The okra should pick up a thin, even coat. Too much paint fills the holes and prints a blob.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M40 50a60 14 0 1 0 120 0a60 14 0 1 0 -120 0"
+      ],
+      [
+       "soft",
+       "M66 36h68v12h-68Z"
+      ],
+      [
+       "fill",
+       "M66 33h68v4h-68Z"
+      ],
+      [
+       "soft",
+       "M100 4L109.5 10.9L105.9 22.1L94.1 22.1L90.5 10.9Z"
+      ],
+      [
+       "paper",
+       "M100.8 10.1a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "paper",
+       "M102.6 15.5a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "paper",
+       "M98 18.8a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "paper",
+       "M93.4 15.5a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "paper",
+       "M95.2 10.1a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       76,
+       "a thin coat of paint on a sponge"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Test on newspaper first. Press the okra on the pad, then straight down on the paper. Count to three. Lift straight up. Do not wiggle. Print five stars. Which is the clearest? What did you do differently that time?",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M40 30L53.3 39.7L48.2 55.3L31.8 55.3L26.7 39.7Z"
+      ],
+      [
+       "paper",
+       "M41.1 38.6a2.8 2.8 0 1 0 5.6 0a2.8 2.8 0 1 0 -5.6 0"
+      ],
+      [
+       "paper",
+       "M43.6 46.1a2.8 2.8 0 1 0 5.6 0a2.8 2.8 0 1 0 -5.6 0"
+      ],
+      [
+       "paper",
+       "M37.2 50.7a2.8 2.8 0 1 0 5.6 0a2.8 2.8 0 1 0 -5.6 0"
+      ],
+      [
+       "paper",
+       "M30.8 46.1a2.8 2.8 0 1 0 5.6 0a2.8 2.8 0 1 0 -5.6 0"
+      ],
+      [
+       "paper",
+       "M33.3 38.6a2.8 2.8 0 1 0 5.6 0a2.8 2.8 0 1 0 -5.6 0"
+      ],
+      [
+       "soft",
+       "M80 30L93.3 39.7L88.2 55.3L71.8 55.3L66.7 39.7Z"
+      ],
+      [
+       "paper",
+       "M81.1 38.6a2.8 2.8 0 1 0 5.6 0a2.8 2.8 0 1 0 -5.6 0"
+      ],
+      [
+       "paper",
+       "M83.6 46.1a2.8 2.8 0 1 0 5.6 0a2.8 2.8 0 1 0 -5.6 0"
+      ],
+      [
+       "paper",
+       "M77.2 50.7a2.8 2.8 0 1 0 5.6 0a2.8 2.8 0 1 0 -5.6 0"
+      ],
+      [
+       "paper",
+       "M70.8 46.1a2.8 2.8 0 1 0 5.6 0a2.8 2.8 0 1 0 -5.6 0"
+      ],
+      [
+       "paper",
+       "M73.3 38.6a2.8 2.8 0 1 0 5.6 0a2.8 2.8 0 1 0 -5.6 0"
+      ],
+      [
+       "soft",
+       "M120 30L133.3 39.7L128.2 55.3L111.8 55.3L106.7 39.7Z"
+      ],
+      [
+       "paper",
+       "M121.1 38.6a2.8 2.8 0 1 0 5.6 0a2.8 2.8 0 1 0 -5.6 0"
+      ],
+      [
+       "paper",
+       "M123.6 46.1a2.8 2.8 0 1 0 5.6 0a2.8 2.8 0 1 0 -5.6 0"
+      ],
+      [
+       "paper",
+       "M117.2 50.7a2.8 2.8 0 1 0 5.6 0a2.8 2.8 0 1 0 -5.6 0"
+      ],
+      [
+       "paper",
+       "M110.8 46.1a2.8 2.8 0 1 0 5.6 0a2.8 2.8 0 1 0 -5.6 0"
+      ],
+      [
+       "paper",
+       "M113.3 38.6a2.8 2.8 0 1 0 5.6 0a2.8 2.8 0 1 0 -5.6 0"
+      ],
+      [
+       "soft",
+       "M160 30L173.3 39.7L168.2 55.3L151.8 55.3L146.7 39.7Z"
+      ],
+      [
+       "paper",
+       "M161.1 38.6a2.8 2.8 0 1 0 5.6 0a2.8 2.8 0 1 0 -5.6 0"
+      ],
+      [
+       "paper",
+       "M163.6 46.1a2.8 2.8 0 1 0 5.6 0a2.8 2.8 0 1 0 -5.6 0"
+      ],
+      [
+       "paper",
+       "M157.2 50.7a2.8 2.8 0 1 0 5.6 0a2.8 2.8 0 1 0 -5.6 0"
+      ],
+      [
+       "paper",
+       "M150.8 46.1a2.8 2.8 0 1 0 5.6 0a2.8 2.8 0 1 0 -5.6 0"
+      ],
+      [
+       "paper",
+       "M153.3 38.6a2.8 2.8 0 1 0 5.6 0a2.8 2.8 0 1 0 -5.6 0"
+      ],
+      [
+       "cut",
+       "M40 4L40 24M41.7 20.9L40 24L38.3 20.9"
+      ],
+      [
+       "cut",
+       "M80 24L80 4M78.3 7.1L80 4L81.7 7.1"
+      ]
+     ],
+     "text": [
+      [
+       74,
+       74,
+       "straight down, straight up"
+      ],
+      [
+       170,
+       74,
+       "no wiggle"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Plan your rows. Spread the cloth flat on newspaper. With chalk and the ruler, draw faint lines 4 cm apart. On the first line, print a star every 4 cm. On the second line, start 2 cm in, so that each star sits below a gap. This is called a half-drop, and printers use it to fill cloth evenly.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M20 22L180 22"
+      ],
+      [
+       "thin",
+       "M20 54L180 54"
+      ],
+      [
+       "soft",
+       "M40 11L50.5 18.6L46.5 30.9L33.5 30.9L29.5 18.6Z"
+      ],
+      [
+       "paper",
+       "M40.9 17.7a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+      ],
+      [
+       "paper",
+       "M42.8 23.6a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+      ],
+      [
+       "paper",
+       "M37.8 27.3a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+      ],
+      [
+       "paper",
+       "M32.8 23.6a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+      ],
+      [
+       "paper",
+       "M34.7 17.7a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+      ],
+      [
+       "soft",
+       "M80 11L90.5 18.6L86.5 30.9L73.5 30.9L69.5 18.6Z"
+      ],
+      [
+       "paper",
+       "M80.9 17.7a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+      ],
+      [
+       "paper",
+       "M82.8 23.6a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+      ],
+      [
+       "paper",
+       "M77.8 27.3a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+      ],
+      [
+       "paper",
+       "M72.8 23.6a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+      ],
+      [
+       "paper",
+       "M74.7 17.7a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+      ],
+      [
+       "soft",
+       "M120 11L130.5 18.6L126.5 30.9L113.5 30.9L109.5 18.6Z"
+      ],
+      [
+       "paper",
+       "M120.9 17.7a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+      ],
+      [
+       "paper",
+       "M122.8 23.6a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+      ],
+      [
+       "paper",
+       "M117.8 27.3a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+      ],
+      [
+       "paper",
+       "M112.8 23.6a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+      ],
+      [
+       "paper",
+       "M114.7 17.7a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+      ],
+      [
+       "soft",
+       "M160 11L170.5 18.6L166.5 30.9L153.5 30.9L149.5 18.6Z"
+      ],
+      [
+       "paper",
+       "M160.9 17.7a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+      ],
+      [
+       "paper",
+       "M162.8 23.6a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+      ],
+      [
+       "paper",
+       "M157.8 27.3a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+      ],
+      [
+       "paper",
+       "M152.8 23.6a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+      ],
+      [
+       "paper",
+       "M154.7 17.7a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+      ],
+      [
+       "soft",
+       "M60 43L70.5 50.6L66.5 62.9L53.5 62.9L49.5 50.6Z"
+      ],
+      [
+       "paper",
+       "M60.9 49.7a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+      ],
+      [
+       "paper",
+       "M62.8 55.6a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+      ],
+      [
+       "paper",
+       "M57.8 59.3a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+      ],
+      [
+       "paper",
+       "M52.8 55.6a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+      ],
+      [
+       "paper",
+       "M54.7 49.7a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+      ],
+      [
+       "soft",
+       "M100 43L110.5 50.6L106.5 62.9L93.5 62.9L89.5 50.6Z"
+      ],
+      [
+       "paper",
+       "M100.9 49.7a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+      ],
+      [
+       "paper",
+       "M102.8 55.6a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+      ],
+      [
+       "paper",
+       "M97.8 59.3a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+      ],
+      [
+       "paper",
+       "M92.8 55.6a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+      ],
+      [
+       "paper",
+       "M94.7 49.7a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+      ],
+      [
+       "soft",
+       "M140 43L150.5 50.6L146.5 62.9L133.5 62.9L129.5 50.6Z"
+      ],
+      [
+       "paper",
+       "M140.9 49.7a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+      ],
+      [
+       "paper",
+       "M142.8 55.6a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+      ],
+      [
+       "paper",
+       "M137.8 59.3a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+      ],
+      [
+       "paper",
+       "M132.8 55.6a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+      ],
+      [
+       "paper",
+       "M134.7 49.7a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       76,
+       "second row starts half a step in"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Now the potato. Ask the grown-up to cut the flat face of the potato into a triangle with three equal sides, with the rest cut away so the triangle stands up like a step. Dry the triangle, press on the pad and print triangles between your stars. Turn the triangle to point up in one row and down in the next.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M40 17L52.4 26L47.6 40.5L32.4 40.5L27.6 26Z"
+      ],
+      [
+       "paper",
+       "M41.1 25a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0"
+      ],
+      [
+       "paper",
+       "M43.3 31.9a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0"
+      ],
+      [
+       "paper",
+       "M37.4 36.2a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0"
+      ],
+      [
+       "paper",
+       "M31.5 31.9a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0"
+      ],
+      [
+       "paper",
+       "M33.7 25a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0"
+      ],
+      [
+       "fill",
+       "M80 19L91.3 38.5L68.7 38.5Z"
+      ],
+      [
+       "soft",
+       "M120 17L132.4 26L127.6 40.5L112.4 40.5L107.6 26Z"
+      ],
+      [
+       "paper",
+       "M121.1 25a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0"
+      ],
+      [
+       "paper",
+       "M123.3 31.9a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0"
+      ],
+      [
+       "paper",
+       "M117.4 36.2a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0"
+      ],
+      [
+       "paper",
+       "M111.5 31.9a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0"
+      ],
+      [
+       "paper",
+       "M113.7 25a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0"
+      ],
+      [
+       "fill",
+       "M160 43L171.3 23.5L148.7 23.5Z"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       62,
+       "star, triangle, star, triangle"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Leave the cloth flat until the next day. If you used fabric paint, ask a grown-up to iron the back of the cloth, or follow what the paint's label says. This sets the colour. Wash your sponge and plate, and put the okra and potato pieces in the compost. Count the stars on your cloth. How many did you print?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "day 1: print, leave flat",
+      "day 2: a grown-up irons the back",
+      "count your stars: ___",
+      "vegetable ends: to the compost"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "Why an okra prints a star",
+    "text": "An okra pod is the fruit of the okra plant, and she grows her seeds inside. Cut across the pod and you see how she has arranged them: in rooms, set in a ring, with a wall between each room and the next. Most okra have five rooms. Some have six, seven or more. Your count is the true one for your okra.\n\nWhen you print, the walls touch the cloth and leave colour. The rooms are hollow, so they leave gaps. The star you printed is a map of the walls.\n\nThe number five shows up elsewhere on the same plant. The okra flower has five petals. And okra has a famous cousin. Okra, hibiscus and cotton all belong to one plant family, the mallows. Look at a hibiscus flower and an okra flower side by side and you can see they are related. The cloth you are printing on was once the soft hairs on the seeds of okra's cousin.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M60 8L88.5 28.7L77.6 62.3L42.4 62.3L31.5 28.7Z"
+      ],
+      [
+       "paper",
+       "M62.5 26.4a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ],
+      [
+       "paper",
+       "M67.7 42.4a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ],
+      [
+       "paper",
+       "M54 52.4a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ],
+      [
+       "paper",
+       "M40.3 42.4a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ],
+      [
+       "paper",
+       "M45.5 26.4a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ],
+      [
+       "thin",
+       "M96 20L122 14"
+      ],
+      [
+       "thin",
+       "M72 46L122 52"
+      ]
+     ],
+     "text": [
+      [
+       152,
+       16,
+       "wall: prints"
+      ],
+      [
+       156,
+       54,
+       "room: a gap"
+      ],
+      [
+       60,
+       77,
+       "five rooms in a ring"
+      ]
+     ]
+    },
+    "unit": "sci.plants.plant-parts"
+   },
+   {
+    "kind": "maths",
+    "t": "Turn it and it looks the same",
+    "text": "Print one okra star on paper. Put your finger on its centre and turn the paper slowly. Before you have gone all the way round, the star looks just as it did at the start. For a five-room okra, that happens five times in one full turn. Mathematicians call this turning symmetry, and they say the star has turning symmetry of order five.\n\nYour potato triangle has it too. With three equal sides, it looks the same three times in a full turn. A square looks the same four times. What about a circle?",
+    "worked": [
+     {
+      "t": "A full turn",
+      "eq": "1 whole turn"
+     },
+     {
+      "t": "An okra star looks the same",
+      "eq": "5 times in a turn"
+     },
+     {
+      "t": "So each step is",
+      "eq": "one fifth of a turn"
+     },
+     {
+      "t": "A triangle with equal sides",
+      "eq": "3 times, one third of a turn"
+     }
+    ],
+    "ask": [
+     {
+      "q": "An okra with six rooms: how much of a turn before the star looks the same again?",
+      "a": "One sixth of a turn.",
+      "hint": "Six equal steps make the full turn."
+     },
+     {
+      "q": "Your cloth is 40 cm wide and you print a star every 4 cm, starting 2 cm from the edge. How many stars fit in a row?",
+      "a": "10 stars, at 2, 6, 10 and so on up to 38 cm.",
+      "hint": "Count on in fours from 2 until you pass 40."
+     }
+    ],
+    "pic": {
+     "k": "anim",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M100 8L126.6 27.3L116.5 58.7L83.5 58.7L73.4 27.3Z"
+      ],
+      [
+       "paper",
+       "M102.3 25.1a5.6 5.6 0 1 0 11.2 0a5.6 5.6 0 1 0 -11.2 0"
+      ],
+      [
+       "paper",
+       "M107.2 40.2a5.6 5.6 0 1 0 11.2 0a5.6 5.6 0 1 0 -11.2 0"
+      ],
+      [
+       "paper",
+       "M94.4 49.4a5.6 5.6 0 1 0 11.2 0a5.6 5.6 0 1 0 -11.2 0"
+      ],
+      [
+       "paper",
+       "M81.6 40.2a5.6 5.6 0 1 0 11.2 0a5.6 5.6 0 1 0 -11.2 0"
+      ],
+      [
+       "paper",
+       "M86.5 25.1a5.6 5.6 0 1 0 11.2 0a5.6 5.6 0 1 0 -11.2 0"
+      ],
+      [
+       "dark",
+       "M97 12a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       77,
+       "same look, five times a turn"
+      ]
+     ],
+     "spins": [
+      {
+       "item": 0,
+       "deg": 360,
+       "dur": 10
+      },
+      {
+       "item": 1,
+       "deg": 360,
+       "dur": 10
+      },
+      {
+       "item": 2,
+       "deg": 360,
+       "dur": 10
+      },
+      {
+       "item": 3,
+       "deg": 360,
+       "dur": 10
+      },
+      {
+       "item": 4,
+       "deg": 360,
+       "dur": 10
+      },
+      {
+       "item": 5,
+       "deg": 360,
+       "dur": 10
+      }
+     ],
+     "caption": "An okra star with five rooms turns slowly about the centre. A dark dot marks one corner. Five times in each full turn, the star looks exactly as it did at the start, and only the dot shows that it has moved."
+    },
+    "unit": "sci.patterns-symmetry.symmetry-in-nature"
+   },
+   {
+    "kind": "people",
+    "who": "Block printers and block carvers",
+    "t": "The people who print India's cloth",
+    "text": "Printing cloth with a carved block is very old in India, and whole communities have kept the knowledge. In Bagru and Sanganer, near Jaipur in Rajasthan, the printers are the Chhipa community. In Kutch in Gujarat, the Khatri community print a cloth called Ajrakh. On the Andhra coast, in Machilipatnam and Pedana, printers stamp Kalamkari cloth with blocks, while in Srikalahasti artists draw Kalamkari by hand with a bamboo pen.\n\nA printer is only as good as the block. Blocks are carved from hard wood such as teak by block carvers, who are a separate group of makers with their own long training. A pattern with three colours needs three blocks that fit each other exactly.\n\nBehind every printed cloth there are also the people who wash it, dry it on the river bank and mix the colours. Many of them are women, and they are the least often named.",
+    "credit": "The Chhipa and Khatri printers, the Kalamkari makers of Andhra Pradesh, and the block carvers, washers and colour mixers whose names are not on the cloth."
+   }
+  ],
+  "try_next": "Hunt for other stamps in the kitchen waste: the base of a small cabbage or a bunch of greens, the stalk end of a capsicum, half a squeezed lemon left to dry, a cut onion, a leaf with thick veins. Predict what each will print before you try. Which one surprised you?",
+  "after": "You can now print a pattern in rows, and you know that a print shows only the parts of the stamp that touch the cloth. Here is something to look for at home. Find a printed cloth and look for the place where the pattern starts again. How big is the piece that repeats?",
+  "topics": [
+   "sci.plants",
+   "sci.patterns-symmetry"
+  ],
+  "words": [
+   "plant parts",
+   "parts of a plant",
+   "symmetry"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Cut, test and print",
+    "text": "Count the holes in the okra, make the stamp pad, test on newspaper, then print the cloth in rows.",
+    "wait": "Leave the cloth flat overnight to dry."
+   },
+   {
+    "day": 2,
+    "t": "Set and count",
+    "text": "A grown-up irons the back to set fabric paint. Count your prints and find the half-drop in your rows."
+   }
+  ]
+ },
+ {
+  "id": "kitchendye",
+  "name": "Dye with kitchen colours and test which ones last",
+  "level": 3,
+  "idea": "Onion skins, turmeric, beetroot and tea all colour cloth. But a colour that looks strong on the first day may be gone after a wash or a week of sun. A dyer has to know which colours stay. You can find out with a fair test.",
+  "need": "an old white cotton cloth, washed (an old veshti, dhoti, bedsheet or vest); scissors; a ballpoint pen; the dry outer skins of 6 onions; 2 teaspoons of turmeric powder; 1 beetroot, grated; 3 spoons of tea leaves (used tea leaves are fine); 4 small steel vessels, or one vessel used four times; a strainer; clothes clips; washing soap; a sheet of card; a notebook; a grown-up to do all the work at the stove",
+  "about": "You will dye 12 strips of cotton in four kitchen colours, then test each colour two ways: by washing and by sunlight. The dyeing takes two days, because the cloth cools in the dye overnight. The sun test takes a week. At the end you will know which of your colours last, and you will have a table and a graph to prove it. One of the four is famous for letting dyers down. A grown-up does everything that is hot. Your work is to measure, label, watch, rinse, test and record.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 72,
+   "items": [
+    [
+     "paper",
+     "M22 14h30v44h-30Z"
+    ],
+    [
+     "soft",
+     "M22 28h30v30h-30Z"
+    ],
+    [
+     "paper",
+     "M64 14h30v44h-30Z"
+    ],
+    [
+     "fill",
+     "M64 28h30v30h-30Z"
+    ],
+    [
+     "paper",
+     "M106 14h30v44h-30Z"
+    ],
+    [
+     "dark",
+     "M106 28h30v30h-30Z"
+    ],
+    [
+     "paper",
+     "M148 14h30v44h-30Z"
+    ],
+    [
+     "soft",
+     "M148 28h30v30h-30Z"
+    ]
+   ],
+   "text": [
+    [
+     37,
+     68,
+     "onion"
+    ],
+    [
+     79,
+     68,
+     "turmeric"
+    ],
+    [
+     121,
+     68,
+     "beetroot"
+    ],
+    [
+     163,
+     68,
+     "tea"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Get the cloth ready. Wash it with soap, even if it looks clean, and rinse well. New cloth carries starch and old cloth carries oil from skin, and both keep dye out. Cut 12 strips, each about 4 cm wide and 15 cm long. With the ballpoint pen, write a letter on one end of each: three with O for onion, three with T for turmeric, three with B for beetroot, three with C for chai.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M20 12h10v44h-10Z"
+      ],
+      [
+       "paper",
+       "M34 12h10v44h-10Z"
+      ],
+      [
+       "paper",
+       "M48 12h10v44h-10Z"
+      ],
+      [
+       "paper",
+       "M62 12h10v44h-10Z"
+      ],
+      [
+       "paper",
+       "M76 12h10v44h-10Z"
+      ],
+      [
+       "paper",
+       "M90 12h10v44h-10Z"
+      ],
+      [
+       "paper",
+       "M104 12h10v44h-10Z"
+      ],
+      [
+       "paper",
+       "M118 12h10v44h-10Z"
+      ],
+      [
+       "paper",
+       "M132 12h10v44h-10Z"
+      ],
+      [
+       "paper",
+       "M146 12h10v44h-10Z"
+      ],
+      [
+       "paper",
+       "M160 12h10v44h-10Z"
+      ],
+      [
+       "paper",
+       "M174 12h10v44h-10Z"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       70,
+       "12 strips: 3 each of O, T, B, C"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Help the grown-up measure. Each vessel gets 2 cups of water and one colour: the onion skins, the turmeric, the grated beetroot, or the tea. Then step back. The grown-up brings each to a gentle simmer, puts in the three wet strips with that letter, and simmers them for 20 minutes. Write the colour of each liquid in your notebook. Leave the strips in the dye, with the stove off, until the next morning.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M22 14h30v44h-30Z"
+      ],
+      [
+       "soft",
+       "M22 28h30v30h-30Z"
+      ],
+      [
+       "paper",
+       "M64 14h30v44h-30Z"
+      ],
+      [
+       "fill",
+       "M64 28h30v30h-30Z"
+      ],
+      [
+       "paper",
+       "M106 14h30v44h-30Z"
+      ],
+      [
+       "dark",
+       "M106 28h30v30h-30Z"
+      ],
+      [
+       "paper",
+       "M148 14h30v44h-30Z"
+      ],
+      [
+       "soft",
+       "M148 28h30v30h-30Z"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       10,
+       "a grown-up does the heating"
+      ],
+      [
+       100,
+       72,
+       "strips cool in the dye overnight"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Next morning, when everything is cold, lift the strips out and squeeze them. Rinse each colour separately in plain water, three times. Watch the rinse water. Which colour gives up the most? Hang the strips to dry in the shade. Write the colour of each when it is dry. Rinse the vessels well.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 20h12v44h-12Z"
+      ],
+      [
+       "paper",
+       "M70 20h12v44h-12Z"
+      ],
+      [
+       "paper",
+       "M110 20h12v44h-12Z"
+      ],
+      [
+       "paper",
+       "M150 20h12v44h-12Z"
+      ],
+      [
+       "thin",
+       "M10 20L190 20"
+      ],
+      [
+       "dark",
+       "M34 20a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "dark",
+       "M74 20a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "dark",
+       "M114 20a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "dark",
+       "M154 20a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       12,
+       "rinse 3 times, dry in the shade"
+      ],
+      [
+       100,
+       76,
+       "which rinse water was darkest?"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Set up the fair test. For each colour, one strip is the keeper: put the four keepers inside a closed book, in the dark, and do not touch them. One strip is for washing. One strip is for the sun. Everything else stays the same for all four colours: the same cloth, the same soap, the same window.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "keeper: in a closed book",
+      "wash strip: soap, 3 times",
+      "sun strip: a week in the window",
+      "same cloth, same soap, same window"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "The wash test: rub each wash strip with soap for one minute, rinse, and do it twice more. Watch the turmeric strip when the soap touches it. Dry the strips in the shade. The sun test: clip the four sun strips inside a sunny window. Cover the bottom half of each with card, so that half sits in the dark. Leave them for seven days.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 8h14v56h-14Z"
+      ],
+      [
+       "paper",
+       "M70 8h14v56h-14Z"
+      ],
+      [
+       "paper",
+       "M110 8h14v56h-14Z"
+      ],
+      [
+       "paper",
+       "M150 8h14v56h-14Z"
+      ],
+      [
+       "dark",
+       "M26 36h22v30h-22Z"
+      ],
+      [
+       "dark",
+       "M66 36h22v30h-22Z"
+      ],
+      [
+       "dark",
+       "M106 36h22v30h-22Z"
+      ],
+      [
+       "dark",
+       "M146 36h22v30h-22Z"
+      ],
+      [
+       "cut",
+       "M186 6L168 20M171.5 19.4L168 20L169.4 16.8"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       76,
+       "top in sun, bottom covered"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "After seven days, lay each test strip beside its keeper in good daylight. Give each a fading score: 0 if you see no change, 1 for a little paler, 2 for much paler, 3 for nearly gone. Ask someone else to score them too, without seeing your numbers. Fill in the table, then draw a bar for each score. Which colour would you trust for a cloth that is washed every week?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "colour | wash score | sun score",
+      "onion | ___ | ___",
+      "turmeric | ___ | ___",
+      "beetroot | ___ | ___",
+      "tea | ___ | ___",
+      "0 no change, 1 a little, 2 a lot, 3 nearly gone"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "Why some colours stay and some leave",
+    "text": "Cotton is made of cellulose, a very long molecule that the cotton plant builds by joining thousands of small sugar pieces in a chain. Bundles of these chains make a fibre. When cotton is wet, the fibre swells, and gaps open between the chains.\n\nA dye is a much smaller molecule that soaks up some colours of light. In the dye pot, dye molecules drift into the swollen fibre. Then comes the question that decides everything: will they hold on?\n\nTea is rich in tannins, and tannins cling to cellulose well. Onion skins hold yellow and orange colours that cling fairly well too. So these two usually last. The red of beetroot is happier in water than on cotton. Most of it leaves with the rinse, and heat and light break up what is left. The yellow of turmeric, called curcumin, clings to cotton at once and looks wonderful, but sunlight breaks the molecule, and in a week of sun it fades. Dyers call turmeric a fugitive colour, one that runs away.\n\nThis is what we know so far in outline. Exactly how each natural dye sits on a fibre is still being studied. Your cloth, your water and your onions are your own, and your results are real results even if they differ from this.",
+    "pic": {
+     "k": "anim",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M20 52h160v8h-160Z"
+      ],
+      [
+       "soft",
+       "M20 64h160v8h-160Z"
+      ],
+      [
+       "dark",
+       "M47 20a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "dark",
+       "M87 16a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "dark",
+       "M127 22a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "fill",
+       "M67 58a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "fill",
+       "M147 58a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "thin",
+       "M20 40L180 40"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       10,
+       "dye in the water"
+      ],
+      [
+       100,
+       48,
+       "cotton fibre"
+      ]
+     ],
+     "moves": [
+      {
+       "item": 2,
+       "path": "M47 20L47 60",
+       "dur": 4,
+       "loop": true
+      },
+      {
+       "item": 3,
+       "path": "M87 16L107 60",
+       "dur": 5,
+       "loop": true
+      },
+      {
+       "item": 4,
+       "path": "M127 22L193 10",
+       "dur": 6,
+       "loop": true
+      }
+     ],
+     "caption": "Two long grey bars at the bottom are cellulose chains in a cotton fibre. Above them, in the water, three dark dye dots drift. Two of them sink down and settle in the gap between the chains. The third drifts away to the side and leaves."
+    },
+    "unit": "sci.chemistry.polymers"
+   },
+   {
+    "kind": "science",
+    "t": "Turmeric tells sour from soapy",
+    "text": "Did the turmeric strip turn red-brown when the soap touched it, and go back to yellow when you rinsed? Many families have seen this happen to a turmeric stain on a white shirt.\n\nCurcumin changes its shape a little when it meets a base, and soap is a base. The changed shape soaks up different light, so we see red-brown where we saw yellow. Rinse the base away and the yellow shape returns. A substance that changes colour like this is called an indicator, because it shows you whether something is an acid or a base.\n\nPeople in India have used this for a very long time. Traditional kumkum is made by mixing turmeric with slaked lime, which is a base, and the yellow turns a deep red. You can make a turmeric tester: paint turmeric water on paper, let it dry, and touch it with soapy water, lemon juice and plain water.",
+    "unit": "sci.chemistry.acids-and-bases"
+   },
+   {
+    "kind": "science",
+    "t": "Alum, the go-between",
+    "text": "Dyers found long ago that some colours need a helper to stay on cloth. The helper is called a mordant, from a Latin word that means to bite. The most common one is alum, the clear crystal that many homes use to settle muddy water (padikaram in Tamil, phitkari in Hindi).\n\nAlum has aluminium in it. Aluminium holds on to the fibre and holds on to the dye, so it stands between them like a person holding two hands. With cotton, dyers first soak the cloth in something rich in tannin, such as the dried fruit called kadukkai or harda, because tannin helps the alum to stay on cotton.\n\nYou can test this. Ask a grown-up to dissolve a piece of alum as big as a marble in a cup of warm water. Soak a spare strip in it for an hour before the onion dye, and dye another spare strip without it. Do not taste alum, and wash your hands after. Is the colour different? Does it last longer in your tests?"
+   },
+   {
+    "kind": "maths",
+    "t": "Turning what you see into a number",
+    "text": "A test is only useful if someone else can check it. 'It faded a bit' is hard to check. A score is easier. That is why you gave each strip a number from 0 to 3, and why you asked a second person to score without seeing yours.\n\nWhen two scorers agree, you can trust the number more. When they disagree, that is useful too: look at the strip together and talk about why. Scientists who test dyes do the same thing with printed grey cards, so that everyone compares against the same steps.\n\nA bar graph lets you see all eight scores at once. Tall bars are colours that ran away.",
+    "worked": [
+     {
+      "t": "Kavya's wash scores: onion, turmeric, beetroot, tea",
+      "eq": "1, 1, 3, 0"
+     },
+     {
+      "t": "Her sun scores, in the same order",
+      "eq": "1, 3, 2, 0"
+     },
+     {
+      "t": "Total fading for turmeric",
+      "eq": "1 + 3 = 4"
+     },
+     {
+      "t": "Total fading for tea",
+      "eq": "0 + 0 = 0"
+     }
+    ],
+    "ask": [
+     {
+      "q": "Which of Kavya's colours faded most in all, and which least?",
+      "a": "Beetroot most (3 + 2 = 5). Tea least (0).",
+      "hint": "Add the wash score and the sun score for each colour."
+     },
+     {
+      "q": "Turmeric scored 1 for washing and 3 for sun. What kind of cloth could turmeric still be good for?",
+      "a": "Something kept out of the sun and seldom washed. There is more than one good answer.",
+      "hint": "Think about where each test matters."
+     }
+    ],
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M30 62L184 62"
+      ],
+      [
+       "thin",
+       "M30 62L30 8"
+      ],
+      [
+       "fill",
+       "M40 50h22v12h-22Z"
+      ],
+      [
+       "fill",
+       "M76 26h22v36h-22Z"
+      ],
+      [
+       "fill",
+       "M112 38h22v24h-22Z"
+      ],
+      [
+       "fill",
+       "M148 62h22v0.6h-22Z"
+      ]
+     ],
+     "text": [
+      [
+       51,
+       72,
+       "onion"
+      ],
+      [
+       87,
+       72,
+       "turmeric"
+      ],
+      [
+       123,
+       72,
+       "beetroot"
+      ],
+      [
+       159,
+       72,
+       "tea"
+      ],
+      [
+       118,
+       10,
+       "fading in the sun: 0 to 3"
+      ]
+     ]
+    },
+    "unit": "sci.how-we-know.fair-tests"
+   },
+   {
+    "kind": "history",
+    "t": "The dyers the world could not copy",
+    "when": "from about 4,000 years ago to the 1700s",
+    "text": "The scraps of cotton found at Mohenjo-daro were dyed, and tests pointed to red from the madder plant. Madder red will not stay on cotton without a mordant. So it seems the dyers of the Harappan cities already knew the secret of fixing colour, about 4,000 years ago.\n\nBy the 1600s, painted and printed cottons from India, above all from the Coromandel coast around Machilipatnam and Pulicat, were wanted across Asia, Africa and Europe. People were amazed that the reds and blues could be washed and stayed bright. European dyers did not know how to do it. The cloth sold so well that France banned it in 1686, and England passed laws against it in 1700 and 1721, to protect their own cloth makers.\n\nThe dyers who held this knowledge are mostly not named in any record. European traders sent people to watch them and write down the steps, and European factories later used what was learnt."
+   }
+  ],
+  "try_next": "Change one thing and run the test again. You could try a different colour (pomegranate skin, marigold petals, used coffee), a different cloth (a strip of old silk or wool, which are made of protein and take dye differently), or the alum soak. Change only one thing, and keep a keeper.",
+  "after": "You can now dye cloth with kitchen colours, and you can run a fair test with a keeper to compare against. You know why a colour that clings is not always a colour that lasts. Here is a question to ask at home. Which of your family's clothes have faded most, and where on the cloth? What does that tell you about what faded them?",
+  "topics": [
+   "sci.chemistry",
+   "sci.how-we-know"
+  ],
+  "words": [
+   "polymers",
+   "acids",
+   "fair tests"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Wash, cut, label and dye",
+    "text": "Wash the cloth, cut and label 12 strips, and measure the water and the four colours. The grown-up simmers the strips in each dye. Write the colour of each liquid.",
+    "wait": "The strips cool in the dye overnight."
+   },
+   {
+    "day": 2,
+    "t": "Rinse and dry",
+    "text": "Rinse each colour three times and watch the rinse water. Dry in the shade. Write each dry colour. Put the four keepers in a closed book.",
+    "wait": "Let the strips dry fully."
+   },
+   {
+    "day": 3,
+    "t": "Wash test, and start the sun test",
+    "text": "Soap and rinse the wash strips three times. Clip the sun strips in the window, half covered with card.",
+    "wait": "Seven days of sun."
+   },
+   {
+    "day": 6,
+    "t": "Halfway look",
+    "text": "Lift the card for a moment. Can you see a line yet between the sunny half and the covered half? On which colours? Write it down and put the card back."
+   },
+   {
+    "day": 10,
+    "t": "Score, table and graph",
+    "text": "Compare every test strip with its keeper. Score them, ask a second person to score them, and draw the bar graph. Write one sentence for each colour."
+   }
+  ],
+  "print": [
+   {
+    "t": "The fading table. Score each test strip against its keeper.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "colour | colour when dry | wash score | sun score | second scorer",
+      "onion | ___ | ___ | ___ | ___",
+      "turmeric | ___ | ___ | ___ | ___",
+      "beetroot | ___ | ___ | ___ | ___",
+      "tea | ___ | ___ | ___ | ___",
+      "0 no change, 1 a little paler, 2 much paler, 3 nearly gone"
+     ],
+     "wide": 1
+    }
+   }
+  ]
+ },
+ {
+  "id": "tiedye",
+  "name": "Tie and dye a cloth with dots and rings",
+  "level": 3,
+  "idea": "Dye can only colour the cloth it can reach. Tie a part of the cloth very tightly and the dye is kept out. When you untie it, that part is still white. Dyers in Gujarat, Rajasthan, Madurai, Japan and Nigeria have all built whole arts on this one idea.",
+  "need": "two squares of old white cotton cloth, washed, each about 30 cm across (two handkerchiefs are good); strong cotton thread; 12 small pebbles, buttons or dried beans; 4 ice-cream sticks; a few rubber bands; a strong dye made from onion skins or tea as in the kitchen-dye project (the skins of 8 onions, or 4 spoons of tea, in 3 cups of water); a steel vessel; an old towel; a ruler; a notebook; a grown-up to do the work at the stove",
+  "about": "You will tie one cloth with small dots and one big ring, in the way of bandhani, and fold and clamp a second cloth, in one of the ways of Japanese shibori. A grown-up dyes them. The next day you untie them and see what the thread kept white. Tying takes 30 minutes, the dye works overnight, and the cloth dries on the third day. You cannot see your pattern until the very end. That is the hard part and the best part.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 72,
+   "items": [
+    [
+     "soft",
+     "M20 6h60v50h-60Z"
+    ],
+    [
+     "soft",
+     "M120 6h60v50h-60Z"
+    ],
+    [
+     "paper",
+     "M29.8 16a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+    ],
+    [
+     "paper",
+     "M29.8 28a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+    ],
+    [
+     "paper",
+     "M29.8 40a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+    ],
+    [
+     "paper",
+     "M41.8 16a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+    ],
+    [
+     "paper",
+     "M41.8 28a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+    ],
+    [
+     "paper",
+     "M41.8 40a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+    ],
+    [
+     "paper",
+     "M53.8 16a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+    ],
+    [
+     "paper",
+     "M53.8 28a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+    ],
+    [
+     "paper",
+     "M53.8 40a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+    ],
+    [
+     "paper",
+     "M65.8 16a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+    ],
+    [
+     "paper",
+     "M65.8 28a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+    ],
+    [
+     "paper",
+     "M65.8 40a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+    ],
+    [
+     "paper",
+     "M132 31a18 18 0 1 0 36 0a18 18 0 1 0 -36 0"
+    ],
+    [
+     "soft",
+     "M139 31a11 11 0 1 0 22 0a11 11 0 1 0 -22 0"
+    ],
+    [
+     "paper",
+     "M145 31a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+    ]
+   ],
+   "text": [
+    [
+     50,
+     66,
+     "dots"
+    ],
+    [
+     150,
+     66,
+     "a ring"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Plan the first cloth. With a pencil, mark nine light dots in three rows of three in one corner, 3 cm apart. Mark one more dot in the middle of the cloth. In your notebook, draw what you think the finished cloth will look like.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M50 6h100v66h-100Z"
+      ],
+      [
+       "dark",
+       "M60.8 16a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0 -2.4 0"
+      ],
+      [
+       "dark",
+       "M60.8 28a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0 -2.4 0"
+      ],
+      [
+       "dark",
+       "M60.8 40a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0 -2.4 0"
+      ],
+      [
+       "dark",
+       "M72.8 16a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0 -2.4 0"
+      ],
+      [
+       "dark",
+       "M72.8 28a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0 -2.4 0"
+      ],
+      [
+       "dark",
+       "M72.8 40a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0 -2.4 0"
+      ],
+      [
+       "dark",
+       "M84.8 16a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0 -2.4 0"
+      ],
+      [
+       "dark",
+       "M84.8 28a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0 -2.4 0"
+      ],
+      [
+       "dark",
+       "M84.8 40a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0 -2.4 0"
+      ],
+      [
+       "dark",
+       "M110.4 44a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       78,
+       "nine marks, and one in the middle"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Tie the dots. Put a pebble under a pencil mark and gather the cloth over it like a tiny bundle. Wind thread round the neck of the bundle, eight times, as tightly as you can, and knot it. Pull hard: the thread should bite into the cloth. Do all nine. Tight tying is the whole skill, and it takes strong fingers.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M46 30a14 14 0 1 0 28 0a14 14 0 1 0 -28 0"
+      ],
+      [
+       "thin",
+       "M48 44L72 44"
+      ],
+      [
+       "thin",
+       "M49 47L71 47"
+      ],
+      [
+       "thin",
+       "M50 50L70 50"
+      ],
+      [
+       "soft",
+       "M50 50L30 72L90 72L70 50Z"
+      ],
+      [
+       "cut",
+       "M120 46L76 46M79.1 47.7L76 46L79.1 44.3"
+      ]
+     ],
+     "text": [
+      [
+       60,
+       10,
+       "pebble inside"
+      ],
+      [
+       150,
+       48,
+       "thread, 8 turns"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Tie the ring. Pinch the middle mark and lift it, so the cloth hangs down like a closed umbrella. Tie a band of thread, a finger wide, about 4 cm below the tip. Tie a second band 4 cm below that. Each band will become a white ring.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M100 4L86 70L114 70Z"
+      ],
+      [
+       "paper",
+       "M92 22h16v6h-16Z"
+      ],
+      [
+       "paper",
+       "M88 44h24v6h-24Z"
+      ],
+      [
+       "cut",
+       "M140 25L112 25M115.1 26.7L112 25L115.1 23.3"
+      ],
+      [
+       "cut",
+       "M140 47L116 47M119.1 48.7L116 47L119.1 45.3"
+      ]
+     ],
+     "text": [
+      [
+       165,
+       27,
+       "band 1"
+      ],
+      [
+       165,
+       49,
+       "band 2"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Fold the second cloth. Fold it back and forth like a paper fan, in strips 5 cm wide. Then fold the long strip back and forth into squares. Put two ice-cream sticks on top and two underneath, in a cross, and bind them tightly with rubber bands. The sticks keep dye away from the cloth they press on.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M20 20h46v40h-46Z"
+      ],
+      [
+       "fold",
+       "M31.5 20L31.5 60"
+      ],
+      [
+       "fold",
+       "M43 20L43 60"
+      ],
+      [
+       "fold",
+       "M54.5 20L54.5 60"
+      ],
+      [
+       "cut",
+       "M74 40L96 40M92.9 38.3L96 40L92.9 41.7"
+      ],
+      [
+       "soft",
+       "M110 22h36v36h-36Z"
+      ],
+      [
+       "paper",
+       "M104 36h48v8h-48Z"
+      ],
+      [
+       "paper",
+       "M124 16h8v48h-8Z"
+      ]
+     ],
+     "text": [
+      [
+       43,
+       74,
+       "fan folds"
+      ],
+      [
+       128,
+       76,
+       "sticks clamped on"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Wet both tied cloths in plain water and squeeze them. Give them to the grown-up, who simmers them in the dye for 30 minutes and leaves them in the vessel overnight with the stove off. Before you sleep, write down a guess: will the white parts have sharp edges or soft, fuzzy edges?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "wet the tied cloth first",
+      "a grown-up simmers it for 30 minutes",
+      "leave in the dye overnight",
+      "my guess: sharp edges or fuzzy?"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Next day, rinse the cold bundles in plain water until the water runs nearly clear. Squeeze them in the old towel. Now untie everything, slowly. Open the cloths and look. Count your dots. Are they round or square? Measure across the rings. Find one place where dye crept under the thread, and one place where it did not. Dry the cloths in the shade.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M14 6h76v66h-76Z"
+      ],
+      [
+       "soft",
+       "M110 6h76v66h-76Z"
+      ],
+      [
+       "paper",
+       "M23.8 16a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+      ],
+      [
+       "paper",
+       "M23.8 26a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+      ],
+      [
+       "paper",
+       "M23.8 36a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+      ],
+      [
+       "paper",
+       "M33.8 16a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+      ],
+      [
+       "paper",
+       "M33.8 26a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+      ],
+      [
+       "paper",
+       "M33.8 36a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+      ],
+      [
+       "paper",
+       "M43.8 16a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+      ],
+      [
+       "paper",
+       "M43.8 26a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+      ],
+      [
+       "paper",
+       "M43.8 36a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+      ],
+      [
+       "paper",
+       "M46 48a16 16 0 1 0 32 0a16 16 0 1 0 -32 0"
+      ],
+      [
+       "soft",
+       "M51 48a11 11 0 1 0 22 0a11 11 0 1 0 -22 0"
+      ],
+      [
+       "paper",
+       "M56 48a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ],
+      [
+       "soft",
+       "M60 48a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "paper",
+       "M121 14h9v9h-9Z"
+      ],
+      [
+       "paper",
+       "M121 33h9v9h-9Z"
+      ],
+      [
+       "paper",
+       "M121 52h9v9h-9Z"
+      ],
+      [
+       "paper",
+       "M138 14h9v9h-9Z"
+      ],
+      [
+       "paper",
+       "M138 33h9v9h-9Z"
+      ],
+      [
+       "paper",
+       "M138 52h9v9h-9Z"
+      ],
+      [
+       "paper",
+       "M155 14h9v9h-9Z"
+      ],
+      [
+       "paper",
+       "M155 33h9v9h-9Z"
+      ],
+      [
+       "paper",
+       "M155 52h9v9h-9Z"
+      ],
+      [
+       "paper",
+       "M172 14h9v9h-9Z"
+      ],
+      [
+       "paper",
+       "M172 33h9v9h-9Z"
+      ],
+      [
+       "paper",
+       "M172 52h9v9h-9Z"
+      ]
+     ],
+     "text": [
+      [
+       52,
+       78,
+       "tied"
+      ],
+      [
+       148,
+       78,
+       "folded and clamped"
+      ]
+     ]
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "How dye travels, and how thread stops it",
+    "text": "Dip the corner of a dry towel in water and wait. The water climbs up the towel, higher than the water in the bowl. Cloth is full of very narrow gaps between its fibres. Water clings to the fibres and to itself, and so it pulls itself along the narrow gaps. This is called capillary action. It is how dye gets into every part of a cloth, even the folds you cannot see.\n\nA tight thread squeezes the fibres together until the gaps almost close. Very little water can pass, so very little dye can pass. That part stays white. Dyers call anything that keeps dye out a resist.\n\nNow look at the edges of your dots. A sharp edge means the thread was tight right there. A fuzzy edge means the dye crept a little way under the thread before the gaps became too narrow. The size of the pebble, the number of turns and how hard you pulled all show in the cloth. A dyer can look at a dot and tell how it was tied.\n\nWhy did you wet the cloth before dyeing? In wet cloth the gaps are already full of water, so the dye spreads evenly and does not rush in as dark blotches.",
+    "pic": {
+     "k": "anim",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M80 6h40v66h-40Z"
+      ],
+      [
+       "paper",
+       "M76 30h48v8h-48Z"
+      ],
+      [
+       "thin",
+       "M20 60L180 60"
+      ],
+      [
+       "dark",
+       "M87.5 56a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0 -5 0"
+      ],
+      [
+       "dark",
+       "M97.5 58a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0 -5 0"
+      ],
+      [
+       "dark",
+       "M107.5 56a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0 -5 0"
+      ]
+     ],
+     "text": [
+      [
+       40,
+       56,
+       "dye"
+      ],
+      [
+       156,
+       36,
+       "tight thread"
+      ],
+      [
+       100,
+       80,
+       "the dye climbs and is stopped"
+      ]
+     ],
+     "moves": [
+      {
+       "item": 3,
+       "path": "M87.5 56L87.5 40",
+       "dur": 3,
+       "loop": true
+      },
+      {
+       "item": 4,
+       "path": "M97.5 58L97.5 40",
+       "dur": 4,
+       "loop": true
+      },
+      {
+       "item": 5,
+       "path": "M107.5 56L107.5 40",
+       "dur": 5,
+       "loop": true
+      }
+     ],
+     "caption": "A strip of cloth stands with its foot in a bowl of dye. A tight white band of thread is tied round the middle of the strip. Three dark dots of dye climb up the cloth from the bowl. Each one stops when it reaches the tight band, and the cloth above the band stays pale."
+    },
+    "wish": "A slider for how tightly the thread is tied. Loose: the dye dots pass under the band and the white area shrinks to nothing. Medium: a fuzzy edge. Tight: the dots stop and the band stays white with a sharp edge.",
+    "unit": "sci.states.liquids-up-close"
+   },
+   {
+    "kind": "maths",
+    "t": "Fold, and one mark becomes many",
+    "text": "On the folded cloth, you clamped one small bundle and got many white shapes. How many? Each fold doubles the number of layers. And each fold line becomes a mirror line: the pattern on one side is the mirror picture of the pattern on the other.\n\nCount the layers before you unfold, and you can predict the number of shapes. With fan folds there is a little more to count, because the number of layers is the number of strips. A cloth 30 cm wide folded into 5 cm strips gives 6 layers. Folded the other way too, it gives 6 × 6 squares stacked up.",
+    "worked": [
+     {
+      "t": "Fold in half once",
+      "eq": "2 layers"
+     },
+     {
+      "t": "Fold in half again",
+      "eq": "4 layers"
+     },
+     {
+      "t": "And again",
+      "eq": "8 layers"
+     },
+     {
+      "t": "And again",
+      "eq": "16 layers"
+     },
+     {
+      "t": "Fan folds: 30 cm cloth, 5 cm strips",
+      "eq": "30 ÷ 5 = 6 layers"
+     },
+     {
+      "t": "Fan folded both ways",
+      "eq": "6 × 6 = 36 squares"
+     }
+    ],
+    "ask": [
+     {
+      "q": "You fold a cloth in half five times and tie one dot through all the layers. How many dots when you open it?",
+      "a": "32. The layers go 2, 4, 8, 16, 32.",
+      "hint": "Double once for each fold."
+     },
+     {
+      "q": "Aadhira's cloth is 40 cm wide. She fan-folds it in 8 cm strips both ways and clamps the middle. How many clamped shapes will she find?",
+      "a": "40 ÷ 8 = 5 layers each way, so 5 × 5 = 25.",
+      "hint": "Find the layers one way first."
+     }
+    ],
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M30 10h60v60h-60Z"
+      ],
+      [
+       "fold",
+       "M60 10L60 70"
+      ],
+      [
+       "fold",
+       "M30 40L90 40"
+      ],
+      [
+       "paper",
+       "M39 25a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ],
+      [
+       "paper",
+       "M69 25a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ],
+      [
+       "paper",
+       "M39 55a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ],
+      [
+       "paper",
+       "M69 55a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ],
+      [
+       "soft",
+       "M120 25h30v30h-30Z"
+      ],
+      [
+       "paper",
+       "M129 40a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ],
+      [
+       "cut",
+       "M116 40L96 40M99.1 41.7L96 40L99.1 38.3"
+      ]
+     ],
+     "text": [
+      [
+       140,
+       68,
+       "folded twice: one tie"
+      ],
+      [
+       60,
+       80,
+       "opened: four"
+      ]
+     ]
+    },
+    "unit": "math.patterns.number-patterns"
+   },
+   {
+    "kind": "history",
+    "t": "One idea, many homes",
+    "when": "more than a thousand years, in many places",
+    "text": "Nobody knows where tying and dyeing began. The idea is so natural that people very likely found it in many places, on their own.\n\nIn Gujarat and Rajasthan the art is called bandhani, from a word that means to tie. The dots can be as small as a grain of rice, and one saree may carry thousands of them. In Kutch and Jamnagar the dyeing is the work of the Khatri community, and most of the tying is done by women, at home, one dot at a time. Paintings in the Ajanta caves show clothes with rows of dots, and some historians read these as tie-dyed cloth.\n\nIn Madurai in Tamil Nadu, the Saurashtrian community, whose families came south from Gujarat some centuries ago, make a tie-dyed cotton saree called Sungudi. In Japan the art is called shibori, and it includes tying, stitching, folding and clamping. The town of Arimatsu has made shibori for about four hundred years. In Nigeria, Yoruba women make adire cloth by tying and stitching before dyeing in indigo."
+   },
+   {
+    "kind": "people",
+    "who": "Chintakindi Mallesham and his mother, Lakshmi",
+    "t": "Ikat: tying the thread before the cloth exists",
+    "text": "There is a harder kind of tie and dye. In ikat, the threads are tied and dyed before they are woven, and the weaver has to line up the colours thread by thread so that the pattern appears in the cloth. Pochampally in Telangana is famous for ikat, woven mostly by the Padmashali community. So are Sambalpur and Nuapatna in Odisha, and Patan in Gujarat, where the Salvi families tie both the warp and the weft.\n\nBefore tying, the yarn for a Pochampally saree has to be wound back and forth round a row of pegs, thousands of times, by hand. This step is called asu, and it was women's work. Lakshmi, a woman of a weaving family in a village in Telangana, did it for years until her shoulders hurt so much that she could hardly go on. Her son, Chintakindi Mallesham, had left school early. He decided to build a machine to do the winding. It took him years of trying, failing and saving for parts. His machine cut the work for one saree from about five or six hours to about an hour and a half. He named it the Laxmi Asu machine, after her. He was given the Padma Shri in 2017.",
+    "credit": "The women who did asu by hand for generations, and Lakshmi, whose pain was the reason for the machine."
+   }
+  ],
+  "try_next": "Change the resist. On a new cloth, sew a line of big running stitches with a blunt needle and strong thread, pull the thread until the cloth gathers up tight, and knot it. This is stitched shibori. Or roll the cloth round a thick rope and tie it along its length. Predict each pattern on paper before you dye.",
+  "after": "You can now make a pattern by keeping dye out, and you know how dye travels through cloth and what stops it. Here is something to look for. Find a bandhani or Sungudi cloth at home or in a shop. Look at the dots through the light. Can you see the tiny peak in the middle of each dot where the thread was tied?",
+  "topics": [
+   "sci.states",
+   "math.patterns"
+  ],
+  "words": [
+   "liquids",
+   "number patterns"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Plan, tie, fold and dye",
+    "text": "Mark and tie nine dots and a ring on the first cloth. Fold and clamp the second. Wet them, and the grown-up dyes them. Write your guess about the edges.",
+    "wait": "The cloths stay in the dye overnight."
+   },
+   {
+    "day": 2,
+    "t": "Rinse and untie",
+    "text": "Rinse, squeeze and untie. Count the dots and measure the rings. Look for sharp and fuzzy edges.",
+    "wait": "Dry flat in the shade."
+   },
+   {
+    "day": 3,
+    "t": "Read your cloth",
+    "text": "Unfold the dry cloths. On the folded one, find the lines where the pattern mirrors itself. Compare both cloths with the drawing you made on day 1. What would you tie differently next time?"
+   }
+  ]
+ },
+ {
+  "id": "dropspindle",
+  "name": "Spin thread on a drop spindle",
+  "level": 4,
+  "idea": "A cotton fibre is shorter than your finger. Yet cotton thread can be kilometres long. The trick is twist. A stick with a disc on it, spun like a top, puts twist into loose fibre and turns it into thread. For most of history, every thread in every cloth was made this way.",
+  "need": "a straight stick about 25 cm long (a pencil or a chopstick); stiff cardboard, a tumbler to draw round, glue; two rubber bands; a fibre to spin (best is cotton sliver, called puni, from a khadi shop, or clean sheep's wool; a roll of cotton wool from the pharmacy works with patience); 40 cm of ready-made thread; a small cloth bag or paper cup with a string handle; about 40 coins of the same kind; a ruler; a notebook; a grown-up to make the hole in the disc",
+  "about": "You will make a spindle, learn to spin, and then test how strong your thread is. Spinning is a skill of the hands, like riding a bicycle. The first day's thread is lumpy and breaks. By the fourth short practice, most people can spin a thread a metre long. Plan for five days of 15 minutes. Cotton wool from the pharmacy has short fibres and is hard to spin, so if you can find puni or wool, start with that.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 72,
+   "items": [
+    [
+     "thin",
+     "M60 0L60 52"
+    ],
+    [
+     "soft",
+     "M42 42a18 4 0 1 0 36 0a18 4 0 1 0 -36 0"
+    ],
+    [
+     "soft",
+     "M48 6a12 6 0 1 0 24 0a12 6 0 1 0 -24 0"
+    ],
+    [
+     "cut",
+     "M96 34L120 34M116.9 32.3L120 34L116.9 35.7"
+    ],
+    [
+     "thin",
+     "M130 34q6 -5 12 0t12 0t12 0t12 0t12 0"
+    ]
+   ],
+   "text": [
+    [
+     60,
+     66,
+     "a stick and a disc"
+    ],
+    [
+     160,
+     54,
+     "thread"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Make the spindle. Draw round the tumbler three times on cardboard and cut out three discs. Glue them in a stack. Find the centre: fold a paper circle of the same size in half twice, and the folds cross at the centre. A grown-up makes a hole there, just big enough for the stick. Push the disc to about 4 cm from the bottom of the stick and hold it with a rubber band above and one below. Spin it like a top in a bowl. It should spin for five seconds without wobbling. If it wobbles, the hole is off centre.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M60 4L60 56"
+      ],
+      [
+       "soft",
+       "M42 46a18 4 0 1 0 36 0a18 4 0 1 0 -36 0"
+      ],
+      [
+       "dark",
+       "M57 40h6v3h-6Z"
+      ],
+      [
+       "dark",
+       "M57 50h6v3h-6Z"
+      ],
+      [
+       "paper",
+       "M116 36a24 24 0 1 0 48 0a24 24 0 1 0 -48 0"
+      ],
+      [
+       "fold",
+       "M116 36L164 36"
+      ],
+      [
+       "fold",
+       "M140 12L140 60"
+      ],
+      [
+       "dark",
+       "M138 36a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ]
+     ],
+     "text": [
+      [
+       60,
+       74,
+       "disc near the bottom"
+      ],
+      [
+       140,
+       74,
+       "folds find the centre"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Feel twist with your fingers first. Pull off a tuft of fibre as big as your thumb and tug it gently. It comes apart with almost no pull. Now take another tuft. Hold one end, and with the other hand pull a few fibres out a little way while rolling them between finger and thumb. Keep pulling and rolling. You have made a short thread. Tug it. Write what you notice.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M18 36a22 14 0 1 0 44 0a22 14 0 1 0 -44 0"
+      ],
+      [
+       "thin",
+       "M62 36q6 -5 12 0t12 0t12 0t12 0t12 0t12 0"
+      ],
+      [
+       "cut",
+       "M150 26a10 10 0 1 1 -1 20"
+      ]
+     ],
+     "text": [
+      [
+       40,
+       66,
+       "loose fibre"
+      ],
+      [
+       120,
+       20,
+       "pull and roll"
+      ],
+      [
+       120,
+       62,
+       "thread"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Tie the ready-made thread to the stick just above the disc. Wind it up the stick in a slow spiral. Near the top, make a small loop in the thread, give the loop a half twist and slip it over the tip of the stick, so the thread is held under itself. Spinners call this a half hitch. Leave 15 cm of thread above it. This is the leader. Fluff out the end of your fibre, lay it over the last 5 cm of the leader, and pinch the two together.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M50 8L50 60"
+      ],
+      [
+       "soft",
+       "M32 50a18 4 0 1 0 36 0a18 4 0 1 0 -36 0"
+      ],
+      [
+       "thin",
+       "M50 46q8 -6 0 -12q-8 -6 0 -12q8 -6 0 -12"
+      ],
+      [
+       "thin",
+       "M50 8L110 8"
+      ],
+      [
+       "soft",
+       "M114 10a26 8 0 1 0 52 0a26 8 0 1 0 -52 0"
+      ],
+      [
+       "red",
+       "M104 8a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ]
+     ],
+     "text": [
+      [
+       108,
+       26,
+       "pinch here"
+      ],
+      [
+       150,
+       30,
+       "fibre"
+      ],
+      [
+       112,
+       60,
+       "leader spirals up the stick"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Now spin, in the slow way called park and draft. Sit down. With one hand, spin the spindle clockwise, then trap it between your knees. Twist is now stored in the leader. With the other hand, keep pinching. Pull the fibre gently away from the pinch until a thin length, about 5 cm, lies between your hands. Slide the pinch back along it and feel the twist run in. Spin again, park, pull, slide. Always spin the same way.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "1. spin the spindle clockwise",
+      "2. park it between your knees",
+      "3. pull out a little fibre",
+      "4. slide the pinch, twist runs in",
+      "always the same direction"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "When your thread is as long as your arm, slip the half hitch off, wind the new thread round the stick just above the disc, and make the half hitch again near the top. Carry on. If the thread breaks, fluff both ends, overlap them, pinch and spin. Lumps and thin places are normal. Aim for 2 metres over the next days.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M60 8L60 60"
+      ],
+      [
+       "soft",
+       "M42 50a18 4 0 1 0 36 0a18 4 0 1 0 -36 0"
+      ],
+      [
+       "soft",
+       "M52 44L68 44L64 28L56 28Z"
+      ],
+      [
+       "thin",
+       "M60 28L60 8"
+      ],
+      [
+       "thin",
+       "M60 8q20 -10 40 0t40 0"
+      ]
+     ],
+     "text": [
+      [
+       64,
+       74,
+       "wind on above the disc"
+      ],
+      [
+       130,
+       24,
+       "then spin again"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Ply and test. Fold 60 cm of your thread in half and let go of the fold. The two halves twist round each other by themselves. Knot the ends. That is two-ply thread. Now test three things, each 20 cm long: a strip of loose fibre, your single thread, and your two-ply. Tie one end to a table leg or a door handle and the other to the bag. Add coins one at a time until it breaks. Test each kind three times, with a fresh piece each time, and write every number.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M20 8L180 8"
+      ],
+      [
+       "thin",
+       "M60 8L60 40"
+      ],
+      [
+       "thin",
+       "M140 8L140 40"
+      ],
+      [
+       "soft",
+       "M48 40L72 40L68 62L52 62Z"
+      ],
+      [
+       "soft",
+       "M128 40L152 40L148 62L132 62Z"
+      ],
+      [
+       "dark",
+       "M57 56a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "dark",
+       "M133 56a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "dark",
+       "M141 56a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "dark",
+       "M137 50a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ]
+     ],
+     "text": [
+      [
+       60,
+       74,
+       "single: __ coins"
+      ],
+      [
+       140,
+       74,
+       "two-ply: __ coins"
+      ]
+     ]
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "What a cotton fibre is",
+    "text": "Each cotton fibre is a single cell. It is a hair that grows out from the skin of a cotton seed. A seed grows thousands of them, and together they make the white ball that bursts out of the pod. Why does the cotton plant grow them? The fibres may help her seeds travel on the wind, on water or stuck to an animal's coat. Botanists are not sure which matters most.\n\nWhen the hair has finished growing, the cell dries and collapses into a flat, twisted ribbon, somewhere between 1 and 4 cm long. Under a microscope it looks like a twisted tape. Those twists help fibres catch on each other.\n\nThe ribbon is almost pure cellulose. Cellulose is a very long molecule that the plant builds by joining small sugar pieces end to end, thousands in a row. Long chain molecules like this are called polymers. Wool is a polymer too, but a different one: a protein called keratin, the same stuff as your hair and nails, grown by a sheep. A wool fibre has tiny scales on its surface, and that is one reason wool is easier to spin than cotton.",
+    "unit": "sci.chemistry.polymers"
+   },
+   {
+    "kind": "science",
+    "t": "Why twist makes strength",
+    "text": "Your loose tuft came apart because nothing held one fibre to the next. They slid past each other. In your thread, the same fibres would not slide. What changed?\n\nTwist wraps the fibres round each other in a spiral. When you pull the thread, the spiral tries to straighten, and that squeezes the fibres inwards against their neighbours. Squeezed fibres grip each other by friction. The harder you pull, the harder they squeeze. So the thread fights back with the very pull that is trying to break it. A thread breaks when fibres finally slip, or when the fibres themselves snap.\n\nThere is a best amount of twist. With too little, the fibres slide and the thread drifts apart. With too much, the thread kinks into curls and the fibres on the outside are strained so hard that they snap sooner.\n\nWhen you folded your thread, it twisted round itself the other way. The stored twist was trying to undo itself, and plying let it. In two-ply thread the two twists balance, so the thread hangs straight and does not curl.",
+    "pic": {
+     "k": "anim",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M14 38a26 26 0 1 0 52 0a26 26 0 1 0 -52 0"
+      ],
+      [
+       "thin",
+       "M40 12L40 22"
+      ],
+      [
+       "thin",
+       "M14 38L24 38"
+      ],
+      [
+       "thin",
+       "M66 38L56 38"
+      ],
+      [
+       "thin",
+       "M40 64L40 54"
+      ],
+      [
+       "dark",
+       "M37 38a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "thin",
+       "M86 30L120 30"
+      ],
+      [
+       "thin",
+       "M104 36L140 36"
+      ],
+      [
+       "thin",
+       "M126 30L160 30"
+      ],
+      [
+       "thin",
+       "M146 36L186 36"
+      ],
+      [
+       "thin",
+       "M86 56q8 -7 16 0t16 0t16 0t16 0t16 0t16 0"
+      ]
+     ],
+     "text": [
+      [
+       40,
+       76,
+       "the disc turns"
+      ],
+      [
+       132,
+       22,
+       "short fibres, overlapped"
+      ],
+      [
+       136,
+       70,
+       "twisted: they grip"
+      ]
+     ],
+     "spins": [
+      {
+       "item": 1,
+       "deg": 360,
+       "dur": 3
+      },
+      {
+       "item": 2,
+       "deg": 360,
+       "dur": 3
+      },
+      {
+       "item": 3,
+       "deg": 360,
+       "dur": 3
+      },
+      {
+       "item": 4,
+       "deg": 360,
+       "dur": 3
+      }
+     ],
+     "caption": "On the left, a spindle disc seen from above turns round and round. On the right, short straight fibres lie overlapping in a loose row, and below them the same fibres are shown twisted into one wavy thread."
+    },
+    "wish": "A slider for how much twist is in the thread. As twist rises, the fibres wind tighter and a strength bar climbs, reaches a peak, then falls as the thread kinks. The child can find the best twist.",
+    "unit": "sci.forces.friction"
+   },
+   {
+    "kind": "maths",
+    "t": "Three tries, and the middle one",
+    "text": "Hand-spun thread is uneven, so one test tells you little. You might have hit a thin place. That is why you tested each kind three times. A good way to sum up three numbers is to put them in order and take the middle one. One lucky or unlucky try cannot pull the middle number far.\n\nThen compare. Is two-ply twice as strong as a single thread? It has twice the fibre, so twice would be a fair guess. Some spinners find more than twice, and the reason they give is that a thin place in one strand usually lies beside a thicker place in the other. Your own numbers will show what your thread does.",
+    "worked": [
+     {
+      "t": "Nila's single thread broke at",
+      "eq": "9, 14 and 11 coins"
+     },
+     {
+      "t": "In order",
+      "eq": "9, 11, 14"
+     },
+     {
+      "t": "The middle one",
+      "eq": "11 coins"
+     },
+     {
+      "t": "Her two-ply broke at",
+      "eq": "24, 19 and 27 coins"
+     },
+     {
+      "t": "In order, and the middle one",
+      "eq": "19, 24, 27: 24 coins"
+     },
+     {
+      "t": "Two-ply compared with single",
+      "eq": "24 ÷ 11 is a little more than 2"
+     }
+    ],
+    "ask": [
+     {
+      "q": "Nila's loose fibre strips held 0, 1 and 0 coins. What is the middle number?",
+      "a": "0. In order they are 0, 0, 1.",
+      "hint": "Put them in order first."
+     },
+     {
+      "q": "One of her single threads held only 9 coins and another held 14. Give one reason why two pieces of the same thread could differ so much.",
+      "a": "The thread is uneven: one piece had a thin place or less twist. There may be other reasons too, such as a coin dropped in with a jerk.",
+      "hint": "Look closely at your own thread. Is it the same all along?"
+     }
+    ],
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M40 62L182 62"
+      ],
+      [
+       "thin",
+       "M40 62L40 8"
+      ],
+      [
+       "fill",
+       "M50 60h28v2h-28Z"
+      ],
+      [
+       "fill",
+       "M94 40h28v22h-28Z"
+      ],
+      [
+       "fill",
+       "M138 14h28v48h-28Z"
+      ]
+     ],
+     "text": [
+      [
+       64,
+       72,
+       "loose"
+      ],
+      [
+       108,
+       72,
+       "single"
+      ],
+      [
+       152,
+       72,
+       "two-ply"
+      ],
+      [
+       120,
+       10,
+       "coins held (middle of 3)"
+      ]
+     ]
+    },
+    "unit": "sci.materials.testing-materials"
+   },
+   {
+    "kind": "history",
+    "t": "The spindle, the wheel and the finest cloth",
+    "when": "from the Harappan cities to the 1800s",
+    "text": "Small clay discs with a hole in the middle turn up in large numbers at Harappan sites. They are spindle weights, like your cardboard disc. For thousands of years after that, across India, thread was spun on spindles, and most of the spinners were women.\n\nWhen did the spinning wheel, the charkha, arrive? Historians disagree. Irfan Habib argues that the wheel reached India from Iran, and that the first clear mention of it in India is in a poem by Isami written in 1350. K. A. Nilakanta Sastri and Vijaya Ramaswamy point to verses by Remmavve, a Kannada poet of the 1100s who earned her living by spinning, which name the parts of a wheel. Others think the wheel was invented in India even earlier. The evidence is thin, because wooden wheels rot.\n\nThe finest cotton cloth ever known was the muslin of Dhaka, in Bengal. Its thread was spun by women on small spindles from a local cotton plant called phuti karpas, so fine that the cloth had names like 'woven air' and 'evening dew'. What happened to it? Under the East India Company, weavers were bound to sell only to the Company at low prices, and were punished for selling to anyone else. Then cheap machine-made cloth from British mills arrived, helped by taxes that favoured it. By the middle of the 1800s the finest muslin was no longer made, and even the cotton plant was lost.\n\nYou may hear that the British cut off the weavers' thumbs. The one report from the time, written by William Bolts in 1772, says something different: that some silk winders cut off their own thumbs so that they could not be forced to work. Many historians say there is no record of thumbs being cut as a punishment, and that unfair rules and prices did the damage. Others hold that the story keeps a true memory of cruelty even if the detail cannot be proved."
+   },
+   {
+    "kind": "people",
+    "who": "Mohandas Gandhi, Rabindranath Tagore and the women who spun",
+    "t": "The charkha argument",
+    "text": "From about 1920, Gandhi asked every Indian to spin for a while each day and to wear khadi, cloth that is hand-spun and hand-woven. He gave his reasons: spinning could give paid work to the poorest villagers, most of them women; it let people refuse British mill cloth; and it joined the rich and the poor in one daily task. Very large numbers of women took up spinning, and for many it was their first part in public life.\n\nNot everyone agreed, and one who did not was Gandhi's friend, the poet Rabindranath Tagore. In 1925 he wrote an essay called 'The Cult of the Charkha'. He argued that hand spinning could not end India's poverty, and that asking everyone to do one repeated task, without questioning it, was bad for the mind. Gandhi answered him in print, and the two went on respecting each other.\n\nThe argument is still alive. Hand-spun cloth takes far more hours than mill cloth, so it costs more or pays the spinner little. Some people say that is exactly why it matters: it shares work among many hands. Among today's makers, Uzramma in Hyderabad helped to start Malkha, a way of making cotton cloth in which small machines near the fields spin the cotton and handloom weavers weave it.",
+    "credit": "The women spinners of Bengal, whose skill made Dhaka muslin and who are named in no record, and the village women who spun khadi."
+   }
+  ],
+  "try_next": "Change the disc and test what happens. Make a second spindle with a disc twice as wide, or tape four coins round the rim of the first one. Spin both and time how long each keeps turning. Which is better for thick thread and which for thin? Spinners of fine cotton use very light spindles. Can you work out why?",
+  "after": "You can now make thread from loose fibre, and you know that twist turns sliding fibres into gripping ones. You have also run a strength test with repeats. Here is something to do. Untwist a piece of sewing thread and a piece of rope. How many plies does each have, and which way does each twist?",
+  "topics": [
+   "sci.chemistry",
+   "sci.forces",
+   "sci.materials"
+  ],
+  "words": [
+   "polymers",
+   "friction",
+   "testing materials"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Make the spindle, feel the twist",
+    "text": "Build the spindle and get it to spin without wobbling. Make a short thread with your fingers and tug it.",
+    "wait": "Let the glue on the disc dry overnight."
+   },
+   {
+    "day": 2,
+    "t": "First spinning",
+    "text": "Tie the leader, join the fibre, and park and draft for 15 minutes. Measure the longest piece you made before a break. Write the number."
+   },
+   {
+    "day": 3,
+    "t": "Practice",
+    "text": "Spin for 15 minutes. Wind on. Measure the longest unbroken piece again. Your hands are learning even when it does not feel like it."
+   },
+   {
+    "day": 4,
+    "t": "Practice, and try letting go",
+    "text": "Spin for 15 minutes. If you feel ready, stand up and let the spindle hang and turn in the air while you pull out fibre. This is why it is called a drop spindle. Aim for 2 metres in all."
+   },
+   {
+    "day": 5,
+    "t": "Ply and test",
+    "text": "Make the two-ply thread. Run the strength test, three tries for each kind, and fill in the table. Draw the bar graph."
+   }
+  ],
+  "print": [
+   {
+    "t": "The strength table. Test each kind three times, with a fresh piece each time.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "kind | try 1 | try 2 | try 3 | middle one",
+      "loose fibre | ___ | ___ | ___ | ___",
+      "single thread | ___ | ___ | ___ | ___",
+      "two-ply | ___ | ___ | ___ | ___",
+      "all pieces 20 cm long, coins added one at a time"
+     ],
+     "wide": 1
+    }
+   }
+  ]
+ },
+ {
+  "id": "printborder",
+  "name": "Design a block and print a repeating border",
+  "level": 4,
+  "idea": "A border is one small shape printed again and again along a line. You can slide the shape, turn it or mirror it. Mathematicians have proved that there are exactly seven different kinds of border, and no more. Printers and weavers found all seven long before the proof. You can find them too.",
+  "need": "a sheet of craft foam or the sole of an old rubber slipper; scissors; glue; two matchboxes or two bottle caps; a pen; fabric paint and a sponge stamp pad, as in the okra print; strips of paper about 5 cm wide; a strip of washed cotton cloth, about 10 cm wide and 60 cm long (the end of an old dupatta or towel will do); a ruler; chalk; a small mirror; a notebook",
+  "about": "You will draw a shape with no symmetry at all, make it into a printing block, and make a mirror twin of the block. With these two you will print all seven kinds of border on paper strips. Then you will choose one, work out how many prints fit your cloth, and print a real border. It takes four short days, because glue and paint need to dry. This project uses what you learned in the okra print about pressing straight down and lifting straight up.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 72,
+   "items": [
+    [
+     "thin",
+     "M10 8L190 8"
+    ],
+    [
+     "thin",
+     "M10 52L190 52"
+    ],
+    [
+     "fill",
+     "M20 32c0 -6 4 -10 9 -10c3 0 3 3 0 3c2 3 1 13 -4 13c-3 0 -5 -3 -5 -6Z"
+    ],
+    [
+     "fill",
+     "M52 32c0 -6 -4 -10 -9 -10c-3 0 -3 3 0 3c-2 3 -1 13 4 13c3 0 5 -3 5 -6Z"
+    ],
+    [
+     "fill",
+     "M64 32c0 -6 4 -10 9 -10c3 0 3 3 0 3c2 3 1 13 -4 13c-3 0 -5 -3 -5 -6Z"
+    ],
+    [
+     "fill",
+     "M96 32c0 -6 -4 -10 -9 -10c-3 0 -3 3 0 3c-2 3 -1 13 4 13c3 0 5 -3 5 -6Z"
+    ],
+    [
+     "fill",
+     "M108 32c0 -6 4 -10 9 -10c3 0 3 3 0 3c2 3 1 13 -4 13c-3 0 -5 -3 -5 -6Z"
+    ],
+    [
+     "fill",
+     "M140 32c0 -6 -4 -10 -9 -10c-3 0 -3 3 0 3c-2 3 -1 13 4 13c3 0 5 -3 5 -6Z"
+    ],
+    [
+     "fill",
+     "M152 32c0 -6 4 -10 9 -10c3 0 3 3 0 3c2 3 1 13 -4 13c-3 0 -5 -3 -5 -6Z"
+    ],
+    [
+     "fill",
+     "M184 32c0 -6 -4 -10 -9 -10c-3 0 -3 3 0 3c-2 3 -1 13 4 13c3 0 5 -3 5 -6Z"
+    ]
+   ],
+   "text": [
+    [
+     100,
+     66,
+     "one shape, and its mirror twin"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Design the shape. Draw a square 3 cm by 3 cm. Inside it, draw one shape that is lopsided every way: no half matches the other half, and it does not look the same upside down. A mango shape with a curled tip is perfect, and so is a leaf with its stalk to one side. Hold the mirror beside your drawing. The shape in the mirror should look different from your drawing, facing the other way.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M40 14h40v40h-40Z"
+      ],
+      [
+       "fill",
+       "M55 36c0 -6 4 -10 9 -10c3 0 3 3 0 3c2 3 1 13 -4 13c-3 0 -5 -3 -5 -6Z"
+      ],
+      [
+       "thin",
+       "M100 6L100 66"
+      ],
+      [
+       "paper",
+       "M120 14h40v40h-40Z"
+      ],
+      [
+       "soft",
+       "M145 36c0 -6 -4 -10 -9 -10c-3 0 -3 3 0 3c-2 3 -1 13 4 13c3 0 5 -3 5 -6Z"
+      ]
+     ],
+     "text": [
+      [
+       60,
+       68,
+       "your shape"
+      ],
+      [
+       140,
+       68,
+       "in the mirror"
+      ],
+      [
+       100,
+       78,
+       "mirror"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Make two blocks. Cut your shape out of foam. Draw round it on the foam and cut a second one exactly the same. Glue the first to a matchbox. This is block b. Turn the second one over, so that it faces the other way, and glue it to the other matchbox. This is the mirror twin, block d. On the back of each matchbox, draw an arrow that points to the top of the shape. Let the glue dry overnight.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M40 16h36v36h-36Z"
+      ],
+      [
+       "fill",
+       "M53 36c0 -6 4 -10 9 -10c3 0 3 3 0 3c2 3 1 13 -4 13c-3 0 -5 -3 -5 -6Z"
+      ],
+      [
+       "soft",
+       "M124 16h36v36h-36Z"
+      ],
+      [
+       "fill",
+       "M147 36c0 -6 -4 -10 -9 -10c-3 0 -3 3 0 3c-2 3 -1 13 4 13c3 0 5 -3 5 -6Z"
+      ]
+     ],
+     "text": [
+      [
+       58,
+       66,
+       "block b"
+      ],
+      [
+       142,
+       66,
+       "twin, block d"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Print each block once on paper. Look hard. The print of block b faces the opposite way from the block itself. Every block prints its own mirror picture. That is why the letters on a rubber stamp are made backwards. Now turn block b upside down and print again. A block can be turned as often as you like. It cannot be flipped over, because the back has no shape on it. Flipping is the job of the twin.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "fill",
+       "M32 34c0 -6 4 -10 9 -10c3 0 3 3 0 3c2 3 1 13 -4 13c-3 0 -5 -3 -5 -6Z"
+      ],
+      [
+       "fill",
+       "M82 30c0 6 -4 10 -9 10c-3 0 -3 -3 0 -3c-2 -3 -1 -13 4 -13c3 0 5 3 5 6Z"
+      ],
+      [
+       "fill",
+       "M132 34c0 -6 -4 -10 -9 -10c-3 0 -3 3 0 3c-2 3 -1 13 4 13c3 0 5 -3 5 -6Z"
+      ],
+      [
+       "fill",
+       "M162 30c0 6 4 10 9 10c3 0 3 -3 0 -3c2 -3 1 -13 -4 -13c-3 0 -5 3 -5 6Z"
+      ]
+     ],
+     "text": [
+      [
+       37,
+       56,
+       "b"
+      ],
+      [
+       77,
+       56,
+       "b turned"
+      ],
+      [
+       127,
+       56,
+       "d"
+      ],
+      [
+       167,
+       56,
+       "d turned"
+      ],
+      [
+       100,
+       74,
+       "four prints from two blocks"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Print the seven borders, one on each paper strip. Write the name on each strip. In the list, b is your block, q is b turned upside down, d is the twin, and p is the twin turned upside down. 'b over p' means b in a top row with p straight below it. Two of the seven need only one block. Which two?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "hop: b b b b b b",
+      "spin hop: b q b q b q",
+      "sidle: b d b d b d",
+      "step: b p b p b p",
+      "jump: b over p, repeated",
+      "spin sidle: b d p q b d p q",
+      "spin jump: b d over p q, repeated"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Choose the border you like best for your cloth, and plan it. Measure the length of the cloth. Decide the step: how far it is from the start of one print to the start of the next. Work out how many prints fit, and what is left over for the two ends. Draw a chalk line along the cloth and make a small chalk mark at every step.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M10 20h180v30h-180Z"
+      ],
+      [
+       "thin",
+       "M10 35L190 35"
+      ],
+      [
+       "thin",
+       "M22 31L22 39"
+      ],
+      [
+       "thin",
+       "M46 31L46 39"
+      ],
+      [
+       "thin",
+       "M70 31L70 39"
+      ],
+      [
+       "thin",
+       "M94 31L94 39"
+      ],
+      [
+       "thin",
+       "M118 31L118 39"
+      ],
+      [
+       "thin",
+       "M142 31L142 39"
+      ],
+      [
+       "thin",
+       "M166 31L166 39"
+      ],
+      [
+       "thin",
+       "M190 31L190 39"
+      ],
+      [
+       "thin",
+       "M22 60L46 60"
+      ],
+      [
+       "thin",
+       "M22 56L22 64"
+      ],
+      [
+       "thin",
+       "M46 56L46 64"
+      ]
+     ],
+     "text": [
+      [
+       34,
+       74,
+       "one step"
+      ],
+      [
+       120,
+       12,
+       "a mark at every step"
+      ],
+      [
+       130,
+       66,
+       "length ÷ step = prints"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Print the border. Press on the pad, check the arrow, print at the chalk mark, lift straight up. Say the pattern aloud as you go, so that you do not lose your place. Leave it flat to dry until the next day. Then a grown-up irons the back to set the paint. Look along your border with the mirror. Can you find where a mirror could stand so that the border looks unchanged?",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M10 14h180v40h-180Z"
+      ],
+      [
+       "fill",
+       "M20 36c0 -6 4 -10 9 -10c3 0 3 3 0 3c2 3 1 13 -4 13c-3 0 -5 -3 -5 -6Z"
+      ],
+      [
+       "fill",
+       "M52 36c0 -6 -4 -10 -9 -10c-3 0 -3 3 0 3c-2 3 -1 13 4 13c3 0 5 -3 5 -6Z"
+      ],
+      [
+       "fill",
+       "M64 36c0 -6 4 -10 9 -10c3 0 3 3 0 3c2 3 1 13 -4 13c-3 0 -5 -3 -5 -6Z"
+      ],
+      [
+       "fill",
+       "M96 36c0 -6 -4 -10 -9 -10c-3 0 -3 3 0 3c-2 3 -1 13 4 13c3 0 5 -3 5 -6Z"
+      ],
+      [
+       "fill",
+       "M108 36c0 -6 4 -10 9 -10c3 0 3 3 0 3c2 3 1 13 -4 13c-3 0 -5 -3 -5 -6Z"
+      ],
+      [
+       "fill",
+       "M140 36c0 -6 -4 -10 -9 -10c-3 0 -3 3 0 3c-2 3 -1 13 4 13c3 0 5 -3 5 -6Z"
+      ],
+      [
+       "fill",
+       "M152 36c0 -6 4 -10 9 -10c3 0 3 3 0 3c2 3 1 13 -4 13c-3 0 -5 -3 -5 -6Z"
+      ],
+      [
+       "fill",
+       "M184 36c0 -6 -4 -10 -9 -10c-3 0 -3 3 0 3c-2 3 -1 13 4 13c3 0 5 -3 5 -6Z"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       70,
+       "your border"
+      ]
+     ]
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "maths",
+    "t": "Only seven borders",
+    "text": "There are only four ways to move a shape along a strip so that the strip still fits on itself. You can slide it along. You can give it a half turn. You can mirror it, either in a line that stands up or in the line that runs along the middle of the strip. And you can slide it half a step and mirror it across the middle line at the same time, the way your left and right footprints follow each other. That last one is called a glide.\n\nPut these moves together in every way that works, and you get seven kinds of border. There is no eighth. This was proved about a hundred years ago, by mathematicians who also studied how atoms repeat in crystals. The mathematician John Conway later gave the seven their friendly names, after ways of moving your feet: hop, step, sidle, jump, spinning hop, spinning sidle and spinning jump.\n\nLook at your strips. Hop and spinning hop used block b alone, because sliding and turning never need a mirror. The other five all have a mirror or a glide in them, and so they needed the twin.\n\nPeople who study crafts have found all seven in borders made long before the proof, on cloth, pots, baskets and temple walls in many parts of the world. The makers knew every border there is, by hand and by eye.",
+    "pic": {
+     "k": "anim",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M10 60L190 60"
+      ],
+      [
+       "soft",
+       "M32 50c0 -6 4 -10 9 -10c3 0 3 3 0 3c2 3 1 13 -4 13c-3 0 -5 -3 -5 -6Z"
+      ],
+      [
+       "soft",
+       "M72 50c0 -6 4 -10 9 -10c3 0 3 3 0 3c2 3 1 13 -4 13c-3 0 -5 -3 -5 -6Z"
+      ],
+      [
+       "soft",
+       "M112 50c0 -6 4 -10 9 -10c3 0 3 3 0 3c2 3 1 13 -4 13c-3 0 -5 -3 -5 -6Z"
+      ],
+      [
+       "soft",
+       "M152 50c0 -6 4 -10 9 -10c3 0 3 3 0 3c2 3 1 13 -4 13c-3 0 -5 -3 -5 -6Z"
+      ],
+      [
+       "fill",
+       "M32 50c0 -6 4 -10 9 -10c3 0 3 3 0 3c2 3 1 13 -4 13c-3 0 -5 -3 -5 -6Z"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       74,
+       "hop: slide one step, and it fits"
+      ]
+     ],
+     "moves": [
+      {
+       "item": 5,
+       "path": "M32 50q20 -40 40 0q20 -40 40 0q20 -40 40 0",
+       "dur": 6,
+       "loop": true
+      }
+     ],
+     "caption": "Four pale mango shapes stand in a row on a line, all facing the same way. A dark mango shape hops from the first to the second, the third and the fourth, landing exactly on each one. This border is the hop: the shape only slides along."
+    },
+    "wish": "Seven buttons, one for each border. Each shows the block being moved to make the next print: sliding for hop, a half turn for spinning hop, flipping over a standing mirror line for sidle, flipping over the middle line for jump, sliding and flipping for step, and the two combined ones. The child sees which moves each border uses.",
+    "unit": "sci.patterns-symmetry.symmetry-in-nature"
+   },
+   {
+    "kind": "maths",
+    "t": "How many prints fit?",
+    "text": "A border that stops in the middle of a shape looks like a mistake. Printers plan the spacing before the first print. Divide the length of the cloth by the step. If it does not divide exactly, there is a remainder, and you share it between the two ends as an empty margin.\n\nIf the margin comes out too big, change the step a little. A printer may open up the gaps between prints by a millimetre or two, which nobody will see, to make the border end cleanly.",
+    "worked": [
+     {
+      "t": "Fathima's cloth",
+      "eq": "62 cm long"
+     },
+     {
+      "t": "Her step",
+      "eq": "4 cm"
+     },
+     {
+      "t": "Prints that fit",
+      "eq": "62 ÷ 4 = 15, remainder 2"
+     },
+     {
+      "t": "Check",
+      "eq": "15 × 4 = 60 cm, and 2 cm is left"
+     },
+     {
+      "t": "Margin at each end",
+      "eq": "2 ÷ 2 = 1 cm"
+     }
+    ],
+    "ask": [
+     {
+      "q": "A towel is 90 cm long and the step is 6 cm. How many prints, and what margin?",
+      "a": "90 ÷ 6 = 15 prints exactly, with no margin. She might choose 14 prints and a 3 cm margin at each end.",
+      "hint": "Try 6 × 15."
+     },
+     {
+      "q": "Fathima prints 'spin sidle', which needs four prints (b d p q) before it repeats. With 15 prints, does her border end at the end of a full set?",
+      "a": "No. 15 ÷ 4 = 3 full sets, and 3 prints over. She could print 12 or 16, and change the margin or the step.",
+      "hint": "How many fours are there in 15?"
+     }
+    ],
+    "unit": "math.patterns.repeating-patterns"
+   },
+   {
+    "kind": "science",
+    "t": "Why printers thicken their colour",
+    "text": "Put one drop of watery paint and one drop of thick paint on a scrap of cloth, and watch for a minute. The watery drop spreads into a wide, fuzzy patch. The thick drop stays close to where you put it.\n\nThe watery colour is carried along the narrow gaps between fibres by capillary action, the same pull that carried dye through your tied cloth. A thick paste flows slowly, and it dries before it has travelled far. So a printed line stays sharp.\n\nThis is why block printers do not print with plain dye. They mix the colour into a paste with a gum. In India the gums come from trees and seeds, such as the gum of the babul tree and a powder made from tamarind seeds. Getting the thickness right is one of the things a printer learns over years: too thin and the pattern bleeds, too thick and the paste clogs the fine lines of the block.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M32 34a24 24 0 1 0 48 0a24 24 0 1 0 -48 0"
+      ],
+      [
+       "fill",
+       "M50 34a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ],
+      [
+       "fill",
+       "M138 34a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+      ]
+     ],
+     "text": [
+      [
+       56,
+       70,
+       "watery: spreads wide"
+      ],
+      [
+       146,
+       70,
+       "thick: stays put"
+      ]
+     ]
+    },
+    "unit": "sci.states.liquids-up-close"
+   },
+   {
+    "kind": "history",
+    "t": "Ajrakh: printing with paste, indigo and patience",
+    "when": "an old craft, changed by an earthquake in 2001",
+    "text": "Ajrakh is a block-printed cloth made by the Khatri community in Kutch in Gujarat, in Barmer in Rajasthan and in Sindh in Pakistan. Its patterns are built from stars and grids that repeat in every direction, usually in deep blue and red.\n\nAjrakh is printed mostly with resists. The printer stamps a paste on the places that must stay free of colour, then the cloth is dyed, washed and dried. Then another paste is printed and the cloth is dyed again, in indigo for blue and with madder for red. One cloth goes through many rounds of printing, dyeing, washing and drying in the sun, over two weeks or more. The best Ajrakh is printed on both sides, with the two sides matched exactly.\n\nAll this washing needs a great deal of good water. Many Ajrakh printers lived in the village of Dhamadka, beside a river. The river slowly failed, and after the great Kutch earthquake of 2001 the water grew worse. Many families moved together and built a new village, which they named Ajrakhpur. Ismail Mohammed Khatri was one of the printers who led the move. Water is still their biggest worry, and some workshops now clean and reuse their wash water."
+   }
+  ],
+  "try_next": "Borders repeat along a line. An all-over pattern repeats in two directions, across and down. Print your block in rows, and try sliding each new row half a step, or turning every second row. Mathematicians have proved that there are exactly seventeen kinds of all-over pattern. How many different ones can you make with a block and its twin?",
+  "after": "You can now make a block and its mirror twin, print a border that ends cleanly, and name the seven kinds of border. Here is something to hunt for. Look at saree borders, towel ends, window grills, floor tiles and kolam borders. Which of the seven is each? Which kind is the most common in your home?",
+  "topics": [
+   "math.patterns",
+   "sci.patterns-symmetry",
+   "sci.states"
+  ],
+  "words": [
+   "repeating",
+   "symmetry",
+   "liquids"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Design and make the blocks",
+    "text": "Draw the lopsided shape, test it with the mirror, cut two foam shapes and glue the block and its twin. Draw the arrows on the backs.",
+    "wait": "The glue dries overnight."
+   },
+   {
+    "day": 2,
+    "t": "The seven borders",
+    "text": "Print single prints and find out what turning does. Then print all seven borders on paper strips and name them.",
+    "wait": "Let the strips dry. Pin them up where you can see them."
+   },
+   {
+    "day": 3,
+    "t": "Plan and print the cloth",
+    "text": "Choose a border. Measure, work out the number of prints and the space at the ends, chalk the marks and print.",
+    "wait": "Leave the cloth flat overnight."
+   },
+   {
+    "day": 4,
+    "t": "Set, and hunt for symmetry",
+    "text": "A grown-up irons the back. With the mirror, look for mirror lines in your border and in borders on sarees, towels, grills and tiles at home. Which of the seven is each one?"
+   }
+  ]
+ },
+ {
+  "id": "bluedye",
+  "name": "Dye blue with a flower, and learn the true story of indigo",
+  "level": 5,
+  "idea": "Blue is the hardest colour to get from plants. For thousands of years almost all the lasting blue on cloth came from one dye, indigo, which hides in green leaves and needs a clever and difficult process to bring out. You will make a kitchen blue from a flower, test it honestly, and find out why indigo was worth so much that people were made to suffer for it.",
+  "need": "about 30 fresh or dried blue butterfly pea flowers (sangu poo in Tamil, shankhupushpam in Malayalam and Telugu, aparajita in Hindi and Bengali), or a quarter of a purple cabbage if you cannot find the flowers; 7 strips of washed white cotton, 4 cm by 15 cm, and one square of 20 cm; a piece of alum as big as a marble; half a lemon; a teaspoon of baking soda; 3 small bowls; cotton buds or a paintbrush; a ballpoint pen; a piece of old blue jeans; washing soap; card; a notebook; a grown-up for the hot water",
+  "about": "Real indigo dyeing is not safe to do at home with children. The dye bath needs a strong, skin-burning alkali such as lime, and has to be kept free of oxygen. So this project has two halves. With your hands, you will dye cotton blue with butterfly pea flowers, change the colour with lemon and soda, and test how well the blue lasts against a scrap of indigo-dyed jeans. With your mind, you will follow how indigo works and what happened to the farmers who were forced to grow it. Be ready for an honest result: your flower blue is beautiful, and it is not a lasting dye. Finding that out properly is the project. It runs over ten days, with most of the work on the first three.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 76,
+   "items": [
+    [
+     "paper",
+     "M40 10h16v50h-16Z"
+    ],
+    [
+     "fill",
+     "M40 24h16v36h-16Z"
+    ],
+    [
+     "paper",
+     "M70 10h16v50h-16Z"
+    ],
+    [
+     "soft",
+     "M70 24h16v36h-16Z"
+    ],
+    [
+     "paper",
+     "M100 10h16v50h-16Z"
+    ],
+    [
+     "dark",
+     "M100 24h16v36h-16Z"
+    ],
+    [
+     "cut",
+     "M126 36L146 36M142.9 34.3L146 36L142.9 37.7"
+    ],
+    [
+     "paper",
+     "M154 14h30v44h-30Z"
+    ],
+    [
+     "fill",
+     "M154 26h30v32h-30Z"
+    ]
+   ],
+   "text": [
+    [
+     78,
+     70,
+     "flower blue, tested"
+    ],
+    [
+     169,
+     70,
+     "the vat"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Make the blue. Put the flowers in a bowl. A grown-up pours 2 cups of very hot water over them and leaves them for 20 minutes. (For cabbage: the grown-up chops the cabbage and simmers the pieces in 2 cups of water for 20 minutes.) When it is cool, strain it. Write the colour of the liquid. Pour a spoonful into each of two small bowls and keep them for step 5.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M70 20h60v40h-60Z"
+      ],
+      [
+       "fill",
+       "M70 32h60v28h-60Z"
+      ],
+      [
+       "soft",
+       "M83 30a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+      ],
+      [
+       "soft",
+       "M99 28a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+      ],
+      [
+       "soft",
+       "M113 31a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       12,
+       "a grown-up pours the hot water"
+      ],
+      [
+       100,
+       74,
+       "20 minutes, then cool and strain"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Prepare the strips. Mark three strips A and three strips P with the ballpoint pen. A grown-up dissolves the alum in a cup of warm water. Soak the A strips in the alum water for one hour and the P strips in plain water for one hour. Do not taste alum, and wash your hands afterwards. Squeeze all six. The seventh strip and the square wait in plain water.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 20h56v40h-56Z"
+      ],
+      [
+       "soft",
+       "M30 34h56v26h-56Z"
+      ],
+      [
+       "paper",
+       "M114 20h56v40h-56Z"
+      ],
+      [
+       "soft",
+       "M114 34h56v26h-56Z"
+      ]
+     ],
+     "text": [
+      [
+       58,
+       72,
+       "A: alum water"
+      ],
+      [
+       142,
+       72,
+       "P: plain water"
+      ],
+      [
+       100,
+       12,
+       "one hour"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Dye. Put all seven strips and the square into the cool blue liquid. Push them under and stir. Does the liquid round the A strips change shade? Leave everything overnight. Next morning, lift the cloth out, squeeze, rinse once quickly in plain water and dry in the shade. Write the colour of the A strips and the P strips when dry. Are they the same?",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M60 16h80v48h-80Z"
+      ],
+      [
+       "fill",
+       "M60 30h80v34h-80Z"
+      ],
+      [
+       "paper",
+       "M72 8h8v40h-8Z"
+      ],
+      [
+       "paper",
+       "M88 8h8v40h-8Z"
+      ],
+      [
+       "paper",
+       "M104 8h8v40h-8Z"
+      ],
+      [
+       "paper",
+       "M120 8h8v40h-8Z"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       76,
+       "overnight in the cool blue"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Set up the fair test, as in the kitchen-dye project. One A strip and one P strip are keepers and go inside a closed book. One A and one P are wash strips: soap them for one minute, rinse, and do it twice more. Watch the colour the moment the soap touches. One A and one P are sun strips: clip them in a sunny window for seven days with the bottom half covered by card. Do all the same tests on three pieces of the old jeans.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "keepers: A, P and jeans, in a book",
+      "wash: A, P and jeans, soap 3 times",
+      "sun: A, P and jeans, 7 days, half covered",
+      "change nothing else"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "While the sun test runs, paint with acid and base. Squeeze the lemon into one of your small bowls of blue. Stir the baking soda into the other. Watch both. Then lay the dry dyed square on newspaper. Dip a cotton bud in lemon juice and draw on the cloth. With a clean bud, draw with baking soda stirred into a little water. Draw on the seventh strip too, and write L or S next to each mark.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "fill",
+       "M60 10h80v56h-80Z"
+      ],
+      [
+       "red",
+       "M72 24q10 -10 20 0t20 0"
+      ],
+      [
+       "paper",
+       "M110 46a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ],
+      [
+       "paper",
+       "M93 50a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ]
+     ],
+     "text": [
+      [
+       34,
+       28,
+       "lemon"
+      ],
+      [
+       166,
+       48,
+       "soda"
+      ],
+      [
+       100,
+       76,
+       "what colour is each mark?"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "After seven days, score everything against its keeper, from 0 for no change to 3 for nearly gone, as you did before. Ask a second person to score as well. Did alum help? How did the jeans do? Rub a dry piece of the jeans hard on white paper, then rub a dry flower-blue strip. Which leaves colour on the paper? Write your verdict: what is flower blue good for, and what is it not good for?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "strip | wash score | sun score",
+      "A (alum) | ___ | ___",
+      "P (plain) | ___ | ___",
+      "jeans (indigo) | ___ | ___",
+      "rub test: which marks the paper?",
+      "my verdict: ___"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "Why the blue changes with lemon and soda",
+    "text": "The blue in butterfly pea flowers, and the purple in purple cabbage, brinjal skin and jamun, come from one family of molecules called anthocyanins. The plant makes them, and in a flower they help her to be seen by the bees and other visitors who carry pollen.\n\nAn anthocyanin molecule changes its shape when it meets an acid, and changes another way when it meets a base. Each shape soaks up different light, so each has a different colour. Lemon juice is an acid: the blue turns purple and then pink. Baking soda is a base: the blue turns towards green. Take the acid or base away and the colour moves back. Chemists measure how sour or soapy a liquid is with a number called pH: low numbers are acids, high numbers are bases, and plain water is near 7.\n\nThis is also why the blue is a poor dye for clothes. Soap is a base and sweat is slightly acid, so the cloth would change colour as you wore and washed it. And anthocyanins are at home in water, so they leave the cotton easily. Alum can help them hold on a little better, and it may also shift the shade, because alum water is slightly acid. Your A and P strips show how much difference it made for you.",
+    "pic": {
+     "k": "slider",
+     "label": "From very sour (1) to very soapy (12)",
+     "min": 1,
+     "max": 12,
+     "start": 7,
+     "unit": "pH",
+     "show": [
+      {
+       "at": [
+        1,
+        3
+       ],
+       "say": "Very sour, like lemon juice. Butterfly pea blue turns pink."
+      },
+      {
+       "at": [
+        4,
+        5
+       ],
+       "say": "A little sour. The colour is purple."
+      },
+      {
+       "at": [
+        6,
+        8
+       ],
+       "say": "Neither sour nor soapy, like plain water. The colour is blue."
+      },
+      {
+       "at": [
+        9,
+        10
+       ],
+       "say": "A little soapy, like baking soda in water. The colour is blue-green."
+      },
+      {
+       "at": [
+        11,
+        12
+       ],
+       "say": "Very soapy, like strong washing soda. The colour is green, going yellow. Strong bases burn skin: do not try this end at home."
+      }
+     ],
+     "caption": "A slider goes from very sour to very soapy. The colour of butterfly pea water changes along it: pink when very sour, purple, blue in plain water, blue-green with baking soda, and green to yellow when very soapy."
+    },
+    "unit": "sci.chemistry.acids-and-bases"
+   },
+   {
+    "kind": "science",
+    "t": "How real indigo works: the dye that hides",
+    "text": "The indigo plant is a small bush of the bean family, called neeli or avuri in the south. Her leaves are green. Crush one and you get no blue. The leaves hold a colourless substance. When the leaves are soaked in water for many hours, the substance comes out, and when that water is beaten so that air mixes in, blue indigo forms and sinks as mud. Dried, the mud becomes hard blue cakes that keep for years.\n\nNow the dyer has a problem. Indigo does not dissolve in water. A dye that will not dissolve cannot get inside a fibre. You could stir blue powder and cloth together all day and the blue would wash off.\n\nThe answer, found by dyers thousands of years ago, is the vat. In a deep pot, in water made strongly alkaline with lime or ash, the dyer feeds bacteria with something sweet, such as jaggery or dates. As the bacteria live and feed, they use up the oxygen in the vat. Without oxygen, the indigo changes into a different form that is yellow-green and does dissolve. Chemists call this change reduction. The vat liquid looks yellow-green, with a coppery skin on top.\n\nThe dyer dips the cloth. It comes out yellow-green. Then, in front of your eyes, it turns blue in about a minute, as oxygen from the air changes the dye back. This is oxidation. The indigo is blue again and solid again, but now it is trapped inside the fibres. No mordant is needed.\n\nBecause indigo sits in the cloth as tiny solid grains, held by a weak grip, it slowly rubs off. That is the mark your jeans left on the paper, and it is why jeans fade at the knees. Yet washing and light change the indigo molecule only slowly, so the blue that stays, stays blue for years. Keeping a vat alive is a great skill. The bacteria need warmth, food and the right alkali, and dyers speak of a vat as something they look after every day.",
+    "pic": {
+     "k": "anim",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M20 30h60v44h-60Z"
+      ],
+      [
+       "fill",
+       "M20 44h60v30h-60Z"
+      ],
+      [
+       "soft",
+       "M44 36h12v34h-12Z"
+      ],
+      [
+       "cut",
+       "M86 40L106 40M102.9 38.3L106 40L102.9 41.7"
+      ],
+      [
+       "soft",
+       "M118 14h12v40h-12Z"
+      ],
+      [
+       "cut",
+       "M138 40L158 40M154.9 38.3L158 40L154.9 41.7"
+      ],
+      [
+       "dark",
+       "M168 14h12v40h-12Z"
+      ],
+      [
+       "paper",
+       "M139.5 22a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0 -5 0"
+      ],
+      [
+       "paper",
+       "M149.5 28a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0 -5 0"
+      ]
+     ],
+     "text": [
+      [
+       50,
+       26,
+       "in the vat"
+      ],
+      [
+       124,
+       66,
+       "in the air"
+      ],
+      [
+       174,
+       66,
+       "blue"
+      ],
+      [
+       100,
+       8,
+       "vat: no oxygen.  air: oxygen"
+      ]
+     ],
+     "moves": [
+      {
+       "item": 7,
+       "path": "M139.5 22L125.5 30",
+       "dur": 3,
+       "loop": true
+      },
+      {
+       "item": 8,
+       "path": "M149.5 28L125.5 40",
+       "dur": 4,
+       "loop": true
+      }
+     ],
+     "pulses": [
+      {
+       "item": 6,
+       "dur": 3
+      }
+     ],
+     "caption": "Three stages from left to right. First, a strip of cloth sits in the vat of yellow-green liquid. Second, the strip hangs in the air, still pale. Small white dots, standing for oxygen from the air, drift towards it. Third, the strip has turned dark blue."
+    },
+    "unit": "sci.chemistry.kinds-of-reactions"
+   },
+   {
+    "kind": "maths",
+    "t": "Three kathas in twenty",
+    "text": "In Champaran, in Bihar, British planters controlled the land, and Indian farmers rented fields from them. The planters made a rule called tinkathia. A bigha of land was counted as 20 kathas, and on 3 kathas of every 20 the farmer had to grow indigo for the planter, at a price the planter fixed.\n\nThree in twenty is a fraction, and you can see what it means with sums. But a fraction does not show everything. The planter chose which 3 kathas, and chose the best soil. Indigo took the field for the season, so no food could grow there. And if the farmer wanted to be let off, the planter charged a higher rent for ever.",
+    "worked": [
+     {
+      "t": "Indigo land in every 20 kathas",
+      "eq": "3 kathas"
+     },
+     {
+      "t": "As a fraction",
+      "eq": "3 ÷ 20, three twentieths"
+     },
+     {
+      "t": "Out of every 100",
+      "eq": "3 × 5 = 15 out of 100"
+     },
+     {
+      "t": "A family renting 40 kathas",
+      "eq": "40 ÷ 20 × 3 = 6 kathas of indigo"
+     },
+     {
+      "t": "Left for their own crops",
+      "eq": "40 − 6 = 34 kathas"
+     }
+    ],
+    "ask": [
+     {
+      "q": "A family rents 60 kathas. How many must go to indigo, and how many are left?",
+      "a": "60 ÷ 20 × 3 = 9 kathas for indigo, and 51 are left.",
+      "hint": "How many twenties are in 60?"
+     },
+     {
+      "q": "Suppose the family's best 9 kathas give twice as much grain as the same area of their other land. What share of their grain do they lose? Is it more or less than three twentieths?",
+      "a": "More. Think of the 51 other kathas as giving 51 measures and the best 9 as giving 18. They lose 18 out of 69, which is more than a quarter.",
+      "hint": "Count the best land double."
+     }
+    ],
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 28h12v12h-12Z"
+      ],
+      [
+       "paper",
+       "M44 28h12v12h-12Z"
+      ],
+      [
+       "paper",
+       "M58 28h12v12h-12Z"
+      ],
+      [
+       "paper",
+       "M72 14h12v12h-12Z"
+      ],
+      [
+       "paper",
+       "M72 28h12v12h-12Z"
+      ],
+      [
+       "paper",
+       "M86 14h12v12h-12Z"
+      ],
+      [
+       "paper",
+       "M86 28h12v12h-12Z"
+      ],
+      [
+       "paper",
+       "M100 14h12v12h-12Z"
+      ],
+      [
+       "paper",
+       "M100 28h12v12h-12Z"
+      ],
+      [
+       "paper",
+       "M114 14h12v12h-12Z"
+      ],
+      [
+       "paper",
+       "M114 28h12v12h-12Z"
+      ],
+      [
+       "paper",
+       "M128 14h12v12h-12Z"
+      ],
+      [
+       "paper",
+       "M128 28h12v12h-12Z"
+      ],
+      [
+       "paper",
+       "M142 14h12v12h-12Z"
+      ],
+      [
+       "paper",
+       "M142 28h12v12h-12Z"
+      ],
+      [
+       "paper",
+       "M156 14h12v12h-12Z"
+      ],
+      [
+       "paper",
+       "M156 28h12v12h-12Z"
+      ],
+      [
+       "fill",
+       "M30 14h12v12h-12Z"
+      ],
+      [
+       "fill",
+       "M44 14h12v12h-12Z"
+      ],
+      [
+       "fill",
+       "M58 14h12v12h-12Z"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       56,
+       "3 kathas for indigo, 17 for food"
+      ],
+      [
+       100,
+       72,
+       "and the planter chose which 3"
+      ]
+     ]
+    },
+    "unit": "math.fractions.fractions-of-a-whole"
+   },
+   {
+    "kind": "history",
+    "t": "The blue that cost too much",
+    "when": "from ancient trade to 1918",
+    "text": "The word indigo comes from an old Greek word that means 'from India'. For two thousand years and more, traders carried Indian indigo west, and it was worth a great deal.\n\nWhen the British East India Company took control of Bengal, British planters set up indigo works there. They pushed farmers to take a small payment in advance, and then held them to growing indigo year after year at prices that left them in debt. Farmers who refused were beaten, and their homes and crops were destroyed. In 1859 the farmers of Bengal refused together. Village after village stopped sowing indigo. Among those who led were Bishnucharan Biswas and Digambar Biswas of Nadia. The next year Dinabandhu Mitra wrote a play, Nil Darpan, 'The Mirror of Indigo', that showed the planters' cruelty. James Long, a priest who published it in English, was fined and sent to jail. A government commission in 1860 heard the farmers and agreed that the system was unjust.\n\nMany planters moved to Bihar, and the tinkathia rule grew up in Champaran. Then, in 1897, German factories began to sell indigo made from chemicals, after the chemist Adolf von Baeyer had worked out how to build the molecule. The price of plant indigo fell. The planters pressed the farmers harder to make up their losses.\n\nIn 1916 a Champaran farmer, Raj Kumar Shukla, travelled to meet Gandhi and would not leave him alone until he agreed to come. In 1917 Gandhi came. With local lawyers and teachers he wrote down the statements of thousands of farmers. The government was forced to hold an inquiry, and in 1918 a law ended tinkathia.\n\nHow should this be told? It is often called Gandhi's first great campaign in India, and it was. Historians also point out that Champaran's farmers had been resisting for decades before he came, and that it was a farmer who brought him there. Both are true.",
+    "unit": "sci.india.freedom-struggle"
+   },
+   {
+    "kind": "people",
+    "who": "Indigo dyers today, and the question they raise",
+    "t": "Plant blue or factory blue?",
+    "text": "Almost all the indigo in the world's jeans today is made in factories, from chemicals that come from oil. It is the same molecule as plant indigo. Plant indigo is still grown by farmers in parts of Tamil Nadu and Andhra Pradesh, and used by hand dyers such as the Khatri printers of Kutch.\n\nThe indigo molecule is also made by quite different plants. In Manipur and other parts of the Northeast, women dyers get their blue from a forest plant called Assam indigo. In Japan dyers use another plant, and in Europe they once used a plant called woad. Many peoples found the same hidden blue in the leaves around them.\n\nWhich is better, plant or factory? People who work with plant indigo say that the indigo bush is a bean plant that feeds the soil, that the used leaves make good compost, and that a living vat needs no harsh chemicals. People in the dye industry say that factory indigo needs far less farmland and water to produce, and gives the same blue every time. Both kinds of dyeing can foul a river if the used water is not cleaned. There is no settled answer, and it may depend on how each one is done.",
+    "credit": "The farmers of Bengal and Champaran who refused, and the dyers, many of them women, who kept living vats going when factory blue had taken the market."
+   }
+  ],
+  "try_next": "Butterfly pea blue is a weak dye and a very good tester. Soak strips of white paper in the blue liquid and dry them. Now test liquids from the kitchen: tamarind water, buttermilk, soapy water, salt water, tender coconut water, a drop of vinegar. Sort them into sour, soapy and neither. Then find out: does your tap water change the paper at all?",
+  "after": "You have made a blue dye, tested it fairly and reported the result honestly, even though the result is that the dye does not last. You know how indigo is coaxed out of a green leaf and into a fibre, and what the hunger for blue did to farmers in Bengal and Champaran. Here is a question to think about. When something beautiful is cheap in a shop, who might be paying the rest of the price?",
+  "topics": [
+   "sci.chemistry",
+   "math.fractions",
+   "sci.india"
+  ],
+  "words": [
+   "acids",
+   "kinds of chemical",
+   "fractions",
+   "freedom"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Make the blue and dye",
+    "text": "The grown-up makes the flower liquid. Soak the A strips in alum and the P strips in plain water for an hour. Put everything into the cool blue.",
+    "wait": "The cloth stays in the blue overnight."
+   },
+   {
+    "day": 2,
+    "t": "Rinse, dry, compare",
+    "text": "Rinse once, dry in the shade, and write the colours of A and P. Put the keepers in a book.",
+    "wait": "Let the cloth dry fully."
+   },
+   {
+    "day": 3,
+    "t": "Start the tests, paint with lemon and soda",
+    "text": "Run the wash test. Start the sun test in the window. Change the colour of the liquid in two bowls, then paint on the square.",
+    "wait": "Seven days of sun."
+   },
+   {
+    "day": 5,
+    "t": "Read and work out",
+    "text": "Read about how indigo works and about Champaran. Work out the three-in-twenty sums. Look at your lemon and soda painting again. Has it changed since day 3?"
+   },
+   {
+    "day": 10,
+    "t": "Score and give your verdict",
+    "text": "Score the strips, do the rub test, fill in the table and write the verdict. Would you sell this cloth as blue cloth? What would you tell the buyer?"
+   }
+  ],
+  "print": [
+   {
+    "t": "The blue test table. Score each strip against its keeper.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "strip | colour when dry | wash score | sun score | rub test",
+      "A (alum) | ___ | ___ | ___ | ___",
+      "P (plain) | ___ | ___ | ___ | ___",
+      "jeans (indigo) | ___ | ___ | ___ | ___",
+      "0 no change, 1 a little paler, 2 much paler, 3 nearly gone",
+      "My verdict: ___"
+     ],
+     "wide": 1
+    }
+   }
+  ]
+ },
+ {
+  "id": "clothfor",
+  "name": "Design and make a cloth for one person",
+  "level": 5,
+  "idea": "Every cloth that was ever made was made by someone, for someone. A good maker starts with the person: what do they need, how will they use it, how will they wash it? You now know how to knit a cord, plait, weave, print, dye and tie. Put them to work for one real person, and send the cloth out with a card that tells its story.",
+  "need": "what you used in the earlier cloth projects, depending on what you choose to make; soft old cotton cloth (an old saree, veshti, dhoti or bedsheet); a measuring tape; newspaper and a pencil; a big blunt needle with a large eye and thick cotton thread; pins or clothes clips; a piece of card and a pen; string; washing soap; a notebook",
+  "about": "You will choose one person, find out what small cloth they would really use, measure, design, test a sample, and make it. It could be a printed handkerchief, a woven mat for a lamp, a tie-dyed cover for a water pot, a small quilted mat stitched from layers of old saree, or a cloth for wrapping spectacles. Then you will wash it once, measure how much it shrank, and write a care and story card to go with it. Plan for a week. The blunt needle is safe, but sit with a grown-up for the stitching.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 74,
+   "items": [
+    [
+     "soft",
+     "M30 8h70v50h-70Z"
+    ],
+    [
+     "fold",
+     "M36 14h58v38h-58Z"
+    ],
+    [
+     "fill",
+     "M60 34c0 -6 4 -10 9 -10c3 0 3 3 0 3c2 3 1 13 -4 13c-3 0 -5 -3 -5 -6Z"
+    ],
+    [
+     "thin",
+     "M100 20L128 14"
+    ],
+    [
+     "paper",
+     "M128 8h50v34h-50Z"
+    ],
+    [
+     "thin",
+     "M136 18L170 18"
+    ],
+    [
+     "thin",
+     "M136 26L170 26"
+    ],
+    [
+     "thin",
+     "M136 34L160 34"
+    ]
+   ],
+   "text": [
+    [
+     65,
+     68,
+     "a cloth for someone"
+    ],
+    [
+     153,
+     54,
+     "its card"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Choose your person and interview them. Ask five things and write the answers. What small cloth would you really use? Where will it be kept or used? How often will it be washed? Which colours do you like, and which do you not? Is there something about you that the pattern could show: a flower, a place, a letter, a game? Listen more than you talk.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "What cloth would you use? ___",
+      "Where will it live? ___",
+      "Washed how often? ___",
+      "Colours you like: ___",
+      "Something the pattern could show: ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Measure the need. If the cloth must cover a pot, measure across the mouth. If it wraps spectacles, measure the spectacles. If it is a table mat, measure the lamp or plate that will stand on it. Decide the finished size. Then add 2 cm on every side for the hem, which is the folded edge. Draw the cloth at full size on newspaper, with the hem lines and the pattern.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 88,
+     "items": [
+      [
+       "paper",
+       "M50 6h100v62h-100Z"
+      ],
+      [
+       "fold",
+       "M58 14h84v46h-84Z"
+      ],
+      [
+       "thin",
+       "M50 74L150 74"
+      ],
+      [
+       "thin",
+       "M50 70L50 78"
+      ],
+      [
+       "thin",
+       "M150 70L150 78"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       40,
+       "finished size"
+      ],
+      [
+       170,
+       40,
+       "hem"
+      ],
+      [
+       100,
+       84,
+       "cut size = finished + 4 cm"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Choose your methods from what your tests told you. A cloth that is washed every week needs colours that scored 0 or 1: onion skin, tea, or fabric paint. A cloth that hangs on a wall can use the flower blue. A cloth that must be strong can be woven or have a plaited edge. Write your choices and the reason for each one.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "washed often: onion, tea, fabric paint",
+      "seldom washed: turmeric, flower blue",
+      "needs strength: weave, plait, two-ply",
+      "my choices and why: ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Make a sample first. On a scrap of the same cloth, as big as your hand, try the dye, the print or the stitch you plan to use. Wash the sample with soap and dry it. Does it still look right? Show it to your person, and ask what they would change. Change your design if you need to. Real makers do this every time.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M30 20h40v40h-40Z"
+      ],
+      [
+       "fill",
+       "M45 42c0 -6 4 -10 9 -10c3 0 3 3 0 3c2 3 1 13 -4 13c-3 0 -5 -3 -5 -6Z"
+      ],
+      [
+       "cut",
+       "M78 40L100 40M96.9 38.3L100 40L96.9 41.7"
+      ],
+      [
+       "paper",
+       "M108 20h40v40h-40Z"
+      ],
+      [
+       "soft",
+       "M123 42c0 -6 4 -10 9 -10c3 0 3 3 0 3c2 3 1 13 -4 13c-3 0 -5 -3 -5 -6Z"
+      ],
+      [
+       "cut",
+       "M156 40L176 40M172.9 38.3L176 40L172.9 41.7"
+      ]
+     ],
+     "text": [
+      [
+       50,
+       72,
+       "sample"
+      ],
+      [
+       128,
+       72,
+       "washed"
+      ],
+      [
+       186,
+       44,
+       "ask"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Make the cloth, one stage a day. Cut it to the cut size. Dye first, and dry. Print next, and dry. Stitch last. For the hem, fold each edge over 1 cm and then 1 cm again, clip it, and sew a line of running stitch along it: the needle goes down, comes up a little further on, and goes down again, like a dotted line. For a small quilted mat, lay three layers of old saree together and cover them with rows of running stitch.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M30 10h140v50h-140Z"
+      ],
+      [
+       "fold",
+       "M30 20L170 20"
+      ],
+      [
+       "thin",
+       "M36 15h8m6 0h8m6 0h8m6 0h8m6 0h8m6 0h8m6 0h8m6 0h8m6 0h8"
+      ],
+      [
+       "cut",
+       "M150 2L150 13M151.7 9.9L150 13L148.3 9.9"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       44,
+       "fold twice, then running stitch"
+      ],
+      [
+       100,
+       74,
+       "down, up, down, up"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Measure the finished cloth both ways and write the numbers. Wash it once with soap in cold water, dry it in the shade, and measure again. Did it shrink? Now write the care and story card and tie it on with string. Give the cloth. Go back after two weeks and ask: is it being used? What works, and what would you change? Write the answers.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Made by ___ for ___, on ___",
+      "Made from: ___",
+      "Colours from: ___",
+      "The pattern shows: ___",
+      "Wash in cold water, dry in the shade",
+      "What may change with time: ___"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "maths",
+    "t": "How much to cut, and how much it shrinks",
+    "text": "A tailor never cuts cloth to the finished size. A hem uses up cloth at every edge. If you fold over 1 cm and then 1 cm again, each edge uses 2 cm, so the cloth must be cut 4 cm longer and 4 cm wider than the finished size.\n\nThen there is shrinking. Cotton cloth usually gets a little smaller at its first wash. Measure before and after, and you can say how much your cloth shrinks in every 100 cm. A maker who knows that number can cut a little bigger to allow for it. The number is different for every cloth. Old cloth that has been washed many times may not shrink at all, which is one good reason to use it.",
+    "worked": [
+     {
+      "t": "Finished size wanted",
+      "eq": "30 cm by 30 cm"
+     },
+     {
+      "t": "Hem at each edge",
+      "eq": "1 + 1 = 2 cm"
+     },
+     {
+      "t": "Cut size",
+      "eq": "30 + 2 + 2 = 34 cm each way"
+     },
+     {
+      "t": "New cloth before washing",
+      "eq": "50 cm long"
+     },
+     {
+      "t": "After the first wash",
+      "eq": "48 cm long"
+     },
+     {
+      "t": "Shrinking",
+      "eq": "2 cm in 50, which is 4 in every 100"
+     }
+    ],
+    "ask": [
+     {
+      "q": "Sarayu wants a finished mat 20 cm by 36 cm, with the same hem. What size does she cut?",
+      "a": "24 cm by 40 cm.",
+      "hint": "Add 4 cm to each measurement."
+     },
+     {
+      "q": "Her new cloth shrinks 4 in every 100. She needs a washed piece 48 cm long. Is a 50 cm piece long enough before washing?",
+      "a": "Yes, just. 50 cm loses 2 cm and becomes 48 cm.",
+      "hint": "4 in every 100 is 2 in every 50."
+     }
+    ],
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M40 6h68v68h-68Z"
+      ],
+      [
+       "fold",
+       "M48 14h52v52h-52Z"
+      ],
+      [
+       "cut",
+       "M116 40L136 40M132.9 38.3L136 40L132.9 41.7"
+      ],
+      [
+       "soft",
+       "M144 16h48v48h-48Z"
+      ]
+     ],
+     "text": [
+      [
+       74,
+       44,
+       "cut: 34 cm"
+      ],
+      [
+       168,
+       44,
+       "30 cm"
+      ],
+      [
+       168,
+       76,
+       "finished"
+      ]
+     ]
+    },
+    "unit": "math.length.comparing-length"
+   },
+   {
+    "kind": "science",
+    "t": "Why the card says cold water and shade",
+    "text": "Each line on a care card has a reason, and you have already met the reasons in your own tests.\n\nCold water, because in warm water the fibres swell more and dye molecules move faster, so more colour leaves. Mild soap, because soap is a base, and you saw what a base does to turmeric yellow and flower blue.\n\nShade, because sunlight carries ultraviolet light, which we cannot see. Ultraviolet light has enough energy to break dye molecules, and a broken dye molecule no longer has its colour. Your sun strips showed this: the covered half kept its colour and the open half lost some.\n\nAnd the shrinking? When cloth is woven, the threads are held stretched tight on the loom. When the cloth is first soaked, the fibres swell, the threads relax and bend more, and the cloth draws in. After a few washes it settles.\n\nWriting what may change with time is the most honest line on your card. Every dyed cloth changes. A good maker tells the truth about how.",
+    "pic": {
+     "k": "anim",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M40 44h120v26h-120Z"
+      ],
+      [
+       "dark",
+       "M30 40h70v34h-70Z"
+      ],
+      [
+       "fill",
+       "M76 57a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ],
+      [
+       "fill",
+       "M116 57a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ],
+      [
+       "fill",
+       "M141 57a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ],
+      [
+       "cut",
+       "M120 6L120 40M121.7 36.9L120 40L118.3 36.9"
+      ],
+      [
+       "cut",
+       "M146 6L146 40M147.7 36.9L146 40L144.3 36.9"
+      ]
+     ],
+     "text": [
+      [
+       64,
+       34,
+       "covered"
+      ],
+      [
+       170,
+       34,
+       "in the sun"
+      ],
+      [
+       100,
+       80,
+       "light breaks dye molecules"
+      ]
+     ],
+     "pulses": [
+      {
+       "item": 3,
+       "dur": 2
+      },
+      {
+       "item": 4,
+       "dur": 3
+      }
+     ],
+     "caption": "A strip of dyed cloth lies flat. The left half is covered by a dark card and the right half is open to sunlight, shown by two arrows coming down. Under the card a dot of dye stays strong. In the open half, two dots of dye fade and return, again and again."
+    },
+    "unit": "sci.basic-needs.clothes"
+   },
+   {
+    "kind": "maths",
+    "t": "What is a hand-made cloth worth?",
+    "text": "Keep a count of the time you spend on your cloth each day and add it up. Then ask what the cloth would cost if you were paid for your hours.\n\nThis sum matters for every weaver. A handloom saree can take one weaver several days, and before the weaving there are days of work by others: spinning, dyeing, winding and setting up the loom. A power loom makes cloth many times faster. So hand-woven cloth has to cost more, or the people who make it are paid too little. Often they are paid too little. The numbers in the sum below are made up, to show how to work it out. Ask a weaver or a handloom shop for real ones.",
+    "worked": [
+     {
+      "t": "Ruksana's time on her cloth, over six days",
+      "eq": "30 + 40 + 20 + 45 + 60 + 45 minutes"
+     },
+     {
+      "t": "Total",
+      "eq": "240 minutes = 4 hours"
+     },
+     {
+      "t": "If one hour of her work is worth ₹50",
+      "eq": "4 × 50 = ₹200"
+     },
+     {
+      "t": "Old cloth, onion skins, used tea",
+      "eq": "₹0"
+     },
+     {
+      "t": "Fabric paint and thread",
+      "eq": "₹40"
+     },
+     {
+      "t": "A fair price",
+      "eq": "200 + 40 = ₹240"
+     }
+    ],
+    "ask": [
+     {
+      "q": "Suppose a weaver takes 3 days of 8 hours to weave a saree, and should earn ₹60 an hour. What is the cost of the weaving work alone?",
+      "a": "3 × 8 = 24 hours, and 24 × 60 = ₹1,440.",
+      "hint": "Find the hours first."
+     },
+     {
+      "q": "If that saree sells for ₹1,200 in a shop, what does that tell you?",
+      "a": "Someone was paid less than this for their work. It may be the weaver, the spinner or the dyer. There is no single answer, and it is worth asking in the shop.",
+      "hint": "Compare 1,200 with 1,440. And the yarn and dye cost money too."
+     }
+    ],
+    "unit": "math.money.money-in-life"
+   },
+   {
+    "kind": "history",
+    "t": "The names we do not know",
+    "when": "over many centuries",
+    "text": "India's cloth has been famous across the world for two thousand years. Hardly one weaver's name has come down to us. Cloth is known by its town, and the towns are known for the communities who weave there.\n\nIn Kanchipuram in Tamil Nadu, weavers of the Devanga and Saliyar communities weave heavy silk sarees. In the old method the border and the body are woven in different colours and locked together at every row, and it takes two people at one loom to do it. In Chanderi in Madhya Pradesh, weavers, many of them from the Ansari and Koli communities, make a cloth so light that it is partly see-through. In Pochampally the Padmashali weave ikat. In Odisha the Bhulia weavers make the ikat of Sambalpur. In Kerala the weavers of Balaramapuram and Chendamangalam make white cotton with a gold border. In every one of these places, women do much of the work before the loom, winding, sizing and tying, and are often not counted as weavers at all.\n\nSilk raises a question of its own. Silk thread is unwound from the cocoons that silk moth caterpillars spin round their own bodies. To get one long unbroken thread, the cocoons are heated, and the caterpillars inside die. Some people, among them many Jains, will not wear such silk. Eri silk, made in Assam and Meghalaya, is different: the cocoon is open at one end and its short threads are spun like cotton, so the silk can be made after the moth has flown out, though makers do not always wait. People choose differently about this, and it is worth knowing before you choose.\n\nYour care and story card does what history mostly did not. It writes down who made the cloth.",
+    "unit": "sci.making-things.cloth"
+   },
+   {
+    "kind": "people",
+    "who": "The kantha makers of Bengal",
+    "t": "New cloth from old",
+    "text": "In the villages of Bengal, in West Bengal and in Bangladesh, women have long made quilts called kantha. They lay worn-out sarees and dhotis one on another, several layers deep, and stitch through all of them with small running stitches, the same stitch you used for your hem. The thread itself was often pulled from the coloured borders of old sarees. Nothing was bought.\n\nThe rows of stitches hold the soft old layers together, and make a cloth that is warm and strong. Many kanthas were made for a new baby. The makers also stitched pictures across them: fish, lotuses, boats, animals, scenes from their own lives. Each was designed by the woman who made it. In Bihar a sister craft is called sujani.\n\nFor a long time nobody outside the home thought of this as art. Today kantha is sold around the world, and the question you worked on above comes up again: how much of the price reaches the woman who made the stitches?",
+    "credit": "The village women of Bengal and Bihar who turned worn cloth into quilts, and who designed each one without their names being recorded."
+   }
+  ],
+  "try_next": "Make a second cloth for the same person, using what they told you after two weeks. Or make a cloth with someone else: you print, and they stitch. Or visit a handloom weaver or a handloom shop and ask three questions: who made this, how long did it take, and how should I care for it? Write a story card for a cloth you already own.",
+  "after": "You have taken a cloth all the way from one person's need to a finished, tested piece with its story written down. That is what designers and makers do. Here is a question to carry with you. Pick up any cloth at home. How many pairs of hands do you think it passed through before it reached you, and what would you ask them?",
+  "topics": [
+   "sci.making-things",
+   "math.length",
+   "sci.basic-needs",
+   "math.money"
+  ],
+  "words": [
+   "design",
+   "cloth",
+   "clothes",
+   "long",
+   "coins"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Ask and measure",
+    "text": "Interview your person. Measure what the cloth must fit. Decide the finished size and the cut size.",
+    "wait": "Sleep on the design."
+   },
+   {
+    "day": 2,
+    "t": "Draw and sample",
+    "text": "Draw the cloth at full size on newspaper. Choose your methods and write why. Make the sample.",
+    "wait": "The sample dries overnight."
+   },
+   {
+    "day": 3,
+    "t": "Test the sample, show it",
+    "text": "Wash and dry the sample. Show it to your person and note what to change. Cut the real cloth."
+   },
+   {
+    "day": 4,
+    "t": "Dye",
+    "text": "Dye the cloth, with a grown-up doing the hot part, or tie and dye it.",
+    "wait": "It stays in the dye overnight, then dries in the shade."
+   },
+   {
+    "day": 5,
+    "t": "Print",
+    "text": "Print the pattern or border. Count your prints and plan the ends before you start.",
+    "wait": "Leave it flat overnight. A grown-up irons the back."
+   },
+   {
+    "day": 6,
+    "t": "Stitch",
+    "text": "Fold and stitch the hem, or quilt the layers with rows of running stitch. Measure the finished cloth."
+   },
+   {
+    "day": 7,
+    "t": "Wash, measure, write the card, give",
+    "text": "Wash once, dry in the shade, measure again and work out the shrinking. Write the card. Give the cloth.",
+    "wait": "In two weeks, go back and ask how it is doing."
+   }
+  ],
+  "print": [
+   {
+    "t": "The design sheet. Fill it in as you go.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "This cloth is for: ___",
+      "They will use it for: ___",
+      "Washed how often: ___",
+      "Colours they like: ___",
+      "Finished size: ___ by ___ cm",
+      "Cut size: ___ by ___ cm",
+      "Methods and why: ___",
+      "After the sample, I changed: ___",
+      "Before washing: ___ cm. After: ___ cm",
+      "After two weeks, they said: ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "The care and story card. Copy it on card and tie it to the cloth.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Made by ___ for ___",
+      "Date: ___",
+      "Made from: ___",
+      "Colours from: ___",
+      "The pattern shows: ___",
+      "Wash in cold water with mild soap",
+      "Dry in the shade",
+      "What may change with time: ___"
+     ],
+     "wide": 1
+    }
+   }
+  ]
+ }
+]
