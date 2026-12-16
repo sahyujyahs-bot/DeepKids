@@ -1,0 +1,4580 @@
+[
+ {
+  "id": "roommap",
+  "name": "Draw your room from above, with a key",
+  "level": 1,
+  "idea": "A map is a picture of a place as seen from straight above. The mapmaker chooses what to show, and a key tells the reader what each mark means.",
+  "need": "two sheets of paper, a pencil, an eraser, three colour pencils, a cup, a book and a box to look down on, a button or a coin to hide",
+  "about": "You will learn to see things from straight above, draw your room as a bird on the ceiling would see it, and add a key. Then you will test your map: someone must find a hidden button using only the map. It takes about 40 minutes. You do not need to draw well. A map needs each thing in the right place, and that is all.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M50 6h100v56h-100Z"
+    ],
+    [
+     "soft",
+     "M56 12h34v22h-34Z"
+    ],
+    [
+     "soft",
+     "M115 26a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
+    ],
+    [
+     "soft",
+     "M112 44h30v12h-30Z"
+    ],
+    [
+     "thin",
+     "M50 44L50 58"
+    ],
+    [
+     "red",
+     "M92 48L98 54M98 48L92 54"
+    ]
+   ],
+   "text": [
+    [
+     100,
+     74,
+     "my room, from above"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Learn to look from above. Put a cup, a book and a box on the floor. Look at them from the side: you see the cup's handle and the book's thin edge. Now stand over them and look straight down. The cup becomes a circle. The book becomes a rectangle. Draw the three shapes you see from above. This view is called the view from above, or the plan.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M22 20h20v26h-20Z"
+      ],
+      [
+       "thin",
+       "M42 26q9 6 0 13"
+      ],
+      [
+       "thin",
+       "M54 34L74 34"
+      ],
+      [
+       "soft",
+       "M81 34a13 13 0 1 0 26 0a13 13 0 1 0 -26 0"
+      ],
+      [
+       "soft",
+       "M128 44h44v6h-44Z"
+      ],
+      [
+       "thin",
+       "M150 36L150 28"
+      ],
+      [
+       "soft",
+       "M132 4h36v22h-36Z"
+      ]
+     ],
+     "text": [
+      [
+       32,
+       62,
+       "cup, from the side"
+      ],
+      [
+       94,
+       62,
+       "from above"
+      ],
+      [
+       150,
+       62,
+       "a book, both ways"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Draw the walls. Stand at the door of your room. On your paper, draw one big shape for the floor, as large as the page allows. Most rooms are a rectangle. Leave a gap in the line where the door is, and write DOOR. Draw a double line where each window is.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M40 6h120v58h-120Z"
+      ],
+      [
+       "paper",
+       "M38 36h4v16h-4Z"
+      ],
+      [
+       "thin",
+       "M96 6L134 6M96 9L134 9"
+      ]
+     ],
+     "text": [
+      [
+       22,
+       46,
+       "door"
+      ],
+      [
+       115,
+       20,
+       "window"
+      ],
+      [
+       100,
+       76,
+       "walls first"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Add the big things. Where is the bed: against which wall? Draw the bed as a rectangle in that place. Then the cupboard, the table, the mat. Draw each as its shape from above. Ask about each one: what is beside it? Is it nearer the door or the window? Do not draw small things like pencils. A map that shows everything is hard to read.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M40 6h120v58h-120Z"
+      ],
+      [
+       "soft",
+       "M46 10h40v24h-40Z"
+      ],
+      [
+       "soft",
+       "M132 10h24v14h-24Z"
+      ],
+      [
+       "soft",
+       "M111 46a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
+      ],
+      [
+       "thin",
+       "M96 6L120 6M96 9L120 9"
+      ]
+     ],
+     "text": [
+      [
+       66,
+       25,
+       "bed"
+      ],
+      [
+       144,
+       20,
+       "table"
+      ],
+      [
+       120,
+       49,
+       "stool"
+      ],
+      [
+       100,
+       76,
+       "big things only"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Make a key. A key is a small box at the side of the map that says what each mark means. Choose a colour or a mark for each kind of thing: blue for things you sleep on, brown for wood, a zigzag for the mat. Colour the map, and draw each mark again in the key with its name beside it. Give your map a title and write your name and the date.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M10 6h96v62h-96Z"
+      ],
+      [
+       "soft",
+       "M16 12h32v20h-32Z"
+      ],
+      [
+       "soft",
+       "M72 48a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+      ],
+      [
+       "paper",
+       "M118 10h72v54h-72Z"
+      ],
+      [
+       "soft",
+       "M124 18h12v8h-12Z"
+      ],
+      [
+       "soft",
+       "M125 40a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+      ],
+      [
+       "red",
+       "M126 52L134 58M134 52L126 58"
+      ]
+     ],
+     "text": [
+      [
+       164,
+       24,
+       "bed"
+      ],
+      [
+       164,
+       43,
+       "stool"
+      ],
+      [
+       164,
+       58,
+       "treasure"
+      ],
+      [
+       154,
+       8,
+       "KEY"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Test the map. Ask someone to wait outside. Hide a button in your room. Mark the hiding place on the map with a small X. Give them the map and say nothing at all. Watch. Do they turn the map round? Where do they look first? If they find the button, your map works.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M60 8h80v54h-80Z"
+      ],
+      [
+       "soft",
+       "M66 12h28v18h-28Z"
+      ],
+      [
+       "soft",
+       "M118 40h18v18h-18Z"
+      ],
+      [
+       "red",
+       "M124 46L130 52M130 46L124 52"
+      ],
+      [
+       "cut",
+       "M26 36L54 36M50.9 37.7L54 36L50.9 34.3"
+      ]
+     ],
+     "text": [
+      [
+       22,
+       28,
+       "no talking"
+      ],
+      [
+       100,
+       76,
+       "X marks the button"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Mend the map. If your reader went to the wrong place, ask what confused them. Was something missing? Was the bed on the wrong wall? Fix it. Mapmakers have always worked this way: draw, test, mend. Then try a bigger map: your whole home, one room joined to the next, with the doors in the right places.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "What confused my reader: ______",
+      "What I changed: ______",
+      "Next: map the whole home"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "A view that nobody stood in",
+    "text": "When you drew your room from above, you drew a view you have never seen. Nobody can float under the ceiling and look down. You built the view in your mind, from many looks from the side. That is a real skill, and maps depend on it.\n\nA map is a model: a small, plain copy of something, made to answer a question. Your map answers the question of where things are. It leaves out colour, smell, height, and how soft the bed is. Leaving things out is not a mistake. It is the job. But it means that every map is one person's choice of what matters.\n\nSome animals see their place from above every day. A black kite circling over a city sees the roofs and streets laid out much like a map. What she makes of that view, we do not know.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M20 40h50v5h-50Z"
+      ],
+      [
+       "thin",
+       "M26 45L26 62M64 45L64 62"
+      ],
+      [
+       "thin",
+       "M84 40L106 40"
+      ],
+      [
+       "soft",
+       "M120 22h50v34h-50Z"
+      ],
+      [
+       "cut",
+       "M45 8L45 34M43.3 30.9L45 34L46.7 30.9"
+      ]
+     ],
+     "text": [
+      [
+       45,
+       76,
+       "table, from the side"
+      ],
+      [
+       145,
+       76,
+       "table, from above"
+      ],
+      [
+       70,
+       12,
+       "look down"
+      ]
+     ]
+    },
+    "unit": "sci.how-we-know.models-and-diagrams"
+   },
+   {
+    "kind": "maths",
+    "t": "What shape is it from above?",
+    "text": "A solid thing looks like a flat shape when you look straight down on it. A ball and a steel tumbler both look like circles. A box and a book both look like rectangles. So a map cannot tell you how tall a thing is. A mapmaker who wants to show height has to add something: a number, a shadow, or special lines. You will meet those lines in the hill project in this stream.",
+    "worked": [
+     {
+      "t": "A water bottle standing up, from above",
+      "eq": "a circle"
+     },
+     {
+      "t": "The same bottle lying down, from above",
+      "eq": "a long rectangle with round ends"
+     },
+     {
+      "t": "A dosa tawa, from above",
+      "eq": "a circle with a thin handle"
+     }
+    ],
+    "ask": [
+     {
+      "q": "Meenu's map shows two circles of the same size. One is a stool and one is a tall drum. How can she help her reader tell them apart?",
+      "a": "With the key: a different colour or mark for each, or a word beside each circle.",
+      "hint": "From above they look the same. What else is on a map besides shapes?"
+     },
+     {
+      "q": "What does a cone, like a party hat, look like from straight above?",
+      "a": "A circle, with a dot in the middle where the point is.",
+      "hint": "Put one on the floor and stand over it."
+     }
+    ],
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M20 14h20v34h-20Z"
+      ],
+      [
+       "soft",
+       "M22 62a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+      ],
+      [
+       "soft",
+       "M72 30h40v18h-40Z"
+      ],
+      [
+       "soft",
+       "M72 58h40v12h-40Z"
+      ],
+      [
+       "soft",
+       "M150 48L164 14L178 48Z"
+      ],
+      [
+       "soft",
+       "M155 62a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
+      ],
+      [
+       "dark",
+       "M162.8 62a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0 -2.4 0"
+      ]
+     ],
+     "text": [
+      [
+       30,
+       8,
+       "tumbler"
+      ],
+      [
+       92,
+       24,
+       "box"
+      ],
+      [
+       164,
+       8,
+       "cone"
+      ]
+     ]
+    },
+    "unit": "math.shapes-3d.solid-shapes"
+   },
+   {
+    "kind": "history",
+    "t": "Maps pressed into clay",
+    "when": "more than 3,000 years ago",
+    "text": "Some of the oldest maps that have lasted were scratched into wet clay tablets in Mesopotamia, the land of today's Iraq. One tablet, more than 3,000 years old, shows a plan of the city of Nippur with its walls, canals and a temple, all seen from above, the way you drew your room. The names are written beside them, much like a key.\n\nIn the Harappan cities, such as Dholavira in Gujarat and Mohenjo-daro in Sindh, the streets and drains were laid out in an order that looks planned. The builders must have held the plan somewhere: in their heads, in rope and pegs on the ground, or on something that has rotted away. No drawn Harappan map has been found so far.\n\nWas the first map ever made on clay? Almost certainly not. People must have drawn maps in sand and mud with a stick for a very long time before that, and a map in sand leaves nothing behind for us to find."
+   }
+  ],
+  "try_next": "Make a map of your room that can be read with fingers, for someone who cannot see or for anyone with their eyes shut. Glue string for the walls, cloth for the bed and a bottle cap for the stool. Can a person find the hidden button by touch alone? What did you have to change?",
+  "after": "You can now draw a place from above, choose what to show, and explain your marks with a key. You have also tested a map on a real reader. Here is a question to ask at home. If you drew this room for an ant, what would you need to put on the map that is not on it now?",
+  "topics": [
+   "sci.planet-earth",
+   "math.shapes-3d",
+   "sci.how-we-know"
+  ],
+  "words": [
+   "map",
+   "shape",
+   "model"
+  ]
+ },
+ {
+  "id": "treasuremap",
+  "name": "Make a treasure-hunt map for a friend",
+  "level": 1,
+  "idea": "A map can show a way, not only a place. Landmarks, counted steps and turns let another person walk a path that only you know.",
+  "need": "paper, a pencil, a red pencil, a small treasure (a shell, a note, a sweet in a tin), a friend or someone at home to do the hunt. If you go outside your home, a grown-up comes with you.",
+  "about": "You will hide a treasure, choose four landmarks, and draw a map with a dotted path, counted steps and turns. Then you will watch a friend follow it. It takes about 45 minutes, at home, on a terrace, or in a park with a grown-up. Stay where the grown-up can see you, and keep away from roads and water.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "soft",
+     "M23 52a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
+    ],
+    [
+     "soft",
+     "M84 14h16v16h-16Z"
+    ],
+    [
+     "soft",
+     "M150 46L160 26L170 46Z"
+    ],
+    [
+     "fold",
+     "M30 52L92 30L160 44L184 20"
+    ],
+    [
+     "red",
+     "M180 16L188 24M188 16L180 24"
+    ]
+   ],
+   "text": [
+    [
+     30,
+     72,
+     "start"
+    ],
+    [
+     92,
+     10,
+     "tap"
+    ],
+    [
+     160,
+     60,
+     "tree"
+    ],
+    [
+     100,
+     76,
+     "follow the dots"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Choose the place and hide the treasure. Pick a place with a few things that do not move: a tap, a big tree, a gate, a bench, a pillar. Hide the treasure near one of them, where the finder can reach without climbing or digging. Do not hide anything in a hole, under a stone or in thick plants: snakes, scorpions and wasps live in such places, and those are their homes.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Good hiding places: behind a pot, under a bench, in a shoe",
+      "Not here: holes, stones, thick plants, near a road, near water"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Pick a start and four landmarks. A landmark is something big that stays in one place and is easy to name. A cat is not a landmark, because she walks away. Stand at your start. Walk to the first landmark, counting your steps aloud. Write the number. Walk on to the next, counting again. Go on until you reach the treasure.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M18 40a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ],
+      [
+       "soft",
+       "M70 30h14v14h-14Z"
+      ],
+      [
+       "soft",
+       "M118 50L128 28L138 50Z"
+      ],
+      [
+       "soft",
+       "M168 34h20v8h-20Z"
+      ],
+      [
+       "fold",
+       "M30 40L70 38M84 38L120 44M138 44L168 38"
+      ]
+     ],
+     "text": [
+      [
+       24,
+       60,
+       "start"
+      ],
+      [
+       50,
+       30,
+       "12"
+      ],
+      [
+       102,
+       34,
+       "9"
+      ],
+      [
+       152,
+       34,
+       "7"
+      ],
+      [
+       77,
+       60,
+       "tap"
+      ],
+      [
+       128,
+       64,
+       "tree"
+      ],
+      [
+       178,
+       56,
+       "bench"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Draw the map. Draw the place from above, as in the room map. Put in your start and the four landmarks, each in its right place. Join them with a dotted line. Beside each part of the line, write the number of steps. Mark the treasure with a red X. Add a key.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M10 4h180v62h-180Z"
+      ],
+      [
+       "soft",
+       "M25 50a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+      ],
+      [
+       "soft",
+       "M74 14h12v12h-12Z"
+      ],
+      [
+       "soft",
+       "M126 44L134 28L142 44Z"
+      ],
+      [
+       "fold",
+       "M30 50L80 26L134 40L172 18"
+      ],
+      [
+       "red",
+       "M168 14L176 22M176 14L168 22"
+      ]
+     ],
+     "text": [
+      [
+       52,
+       32,
+       "12"
+      ],
+      [
+       108,
+       28,
+       "9"
+      ],
+      [
+       156,
+       36,
+       "7"
+      ],
+      [
+       100,
+       76,
+       "dots, steps, X"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Write the turns. At each landmark the finder must turn. Stand at the landmark, face the way you came from, and work out the turn: turn right, turn left, or go straight. A quarter turn is the turn from facing one wall to facing the next wall. Write the clues in order: \"12 steps to the tap. Quarter turn right. 9 steps to the tree.\"",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "cut",
+       "M40 62L40 28M41.7 31.1L40 28L38.3 31.1"
+      ],
+      [
+       "cut",
+       "M40 28Q40 14 60 14"
+      ],
+      [
+       "cut",
+       "M56 14L70 14M66.9 15.7L70 14L66.9 12.3"
+      ],
+      [
+       "cut",
+       "M130 62L130 14M131.7 17.1L130 14L128.3 17.1"
+      ],
+      [
+       "thin",
+       "M124 40H136"
+      ]
+     ],
+     "text": [
+      [
+       55,
+       76,
+       "quarter turn right"
+      ],
+      [
+       140,
+       76,
+       "straight on"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Run the hunt. Give your friend the map. Show them only where the start is. Then stay quiet and follow behind. Do they hold the map so that it matches the ground? Do their steps bring them to the landmark, or do they stop short or go past it?",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M53 30a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
+      ],
+      [
+       "thin",
+       "M60 37L60 56M60 56L52 70M60 56L68 70M60 44L76 40"
+      ],
+      [
+       "paper",
+       "M76 32h18v14h-18Z"
+      ],
+      [
+       "cut",
+       "M104 40L150 40M146.9 41.7L150 40L146.9 38.3"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       76,
+       "match the map to the ground"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Talk it over. Did 12 of your steps turn out to be 12 of your friend's steps? Probably not: legs are different lengths. Ask what was easy and what was hard. Then swap. Let your friend hide something and draw a map for you.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "My steps to the tap: ___",
+      "My friend's steps to the tap: ___",
+      "Whose steps are longer? ______"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "The map inside a head",
+    "text": "You walked your treasure path once and then drew it from memory. How did you hold it in your head? Part of the answer was found in rats. In 1971 John O'Keefe, working in London, found cells in a rat's brain that fire only when she is in one spot of her box. Other cells fire in other spots. He called them place cells.\n\nIn 2005, in Norway, May-Britt Moser and Edvard Moser found another kind. These fire at many spots that form a neat pattern across the floor, like the dots on graph paper. They called them grid cells. The three scientists shared a Nobel Prize in 2014. People have cells like these too. How all of them work together when you find your way is still being worked out.\n\nA brain is not the only way to carry a map. A honeybee who finds flowers comes home and dances on the comb. The angle of her dance tells her sisters which way to fly compared with the Sun, and the length of her waggle tells them how far. Karl von Frisch worked this out by watching bees for many years. Her dance is a treasure map made of movement.",
+    "pic": {
+     "k": "anim",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M100 40C80 10 50 30 70 46C82 56 96 50 100 40C104 30 118 24 130 34C150 50 120 70 100 40"
+      ],
+      [
+       "fill",
+       "M96.8 40a3.2 3.2 0 1 0 6.4 0a3.2 3.2 0 1 0 -6.4 0"
+      ],
+      [
+       "cut",
+       "M100 58L100 22M101.7 25.1L100 22L98.3 25.1"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       76,
+       "waggle run in the middle"
+      ],
+      [
+       160,
+       20,
+       "loop back"
+      ]
+     ],
+     "moves": [
+      {
+       "item": 1,
+       "path": "M100 40L100 24C116 20 128 36 118 50C112 58 102 52 100 40L100 24C84 20 72 36 82 50C88 58 98 52 100 40",
+       "dur": 5,
+       "loop": true
+      }
+     ],
+     "caption": "A bee is shown as a dot on the comb. She runs up the middle in a straight line, loops round to the right, runs up the middle again, and loops round to the left. The straight run in the middle is the waggle. Its direction tells the other bees which way to fly."
+    },
+    "unit": "sci.animal-behaviour.animal-communication"
+   },
+   {
+    "kind": "maths",
+    "t": "Steps and turns are numbers too",
+    "text": "Your clues used two kinds of measuring. Steps measure how far. Turns measure how much you have swung round. A full turn brings you back to face where you started. Half of that is a half turn: you face the opposite way. Half of a half turn is a quarter turn.\n\nSteps have one problem, and you found it in the hunt: your step and your friend's step are not the same length. A measure that changes from person to person is hard to share. People solved this by agreeing on one length that everyone uses, such as the metre.",
+    "worked": [
+     {
+      "t": "Anjali walks from the start to the tap, then to the tree, then to the bench",
+      "eq": "12 + 9 + 7 = 28 steps"
+     },
+     {
+      "t": "Two quarter turns to the right, one after the other",
+      "eq": "one half turn"
+     },
+     {
+      "t": "Four quarter turns to the right",
+      "eq": "one full turn: you face the start again"
+     }
+    ],
+    "ask": [
+     {
+      "q": "Anjali's little brother Kabir takes 2 steps for each 1 of hers. How many steps is it for Kabir from the start to the tap, if it is 12 for Anjali?",
+      "a": "24 steps.",
+      "hint": "12 lots of 2."
+     },
+     {
+      "q": "You face the gate. You make three quarter turns to the right. What single turn to the left would bring you to face the same way?",
+      "a": "One quarter turn to the left.",
+      "hint": "Stand up and try it."
+     }
+    ],
+    "unit": "math.position.position-words"
+   },
+   {
+    "kind": "people",
+    "who": "The navigators of the Marshall Islands, in the Pacific Ocean",
+    "t": "A map made of sticks and shells",
+    "text": "Not every map is drawn on paper. In the Marshall Islands, far out in the Pacific Ocean, navigators made charts by tying thin sticks together and fixing small shells to them. The shells stood for islands. The sticks showed how the big ocean waves bend and cross as they meet an island. A navigator in a canoe could feel those waves under the boat and know that land lay ahead, long before anyone could see it.\n\nThe navigators studied their charts on land and carried the knowledge in their heads at sea. The charts were made by people who knew one stretch of ocean very well, and each maker's chart was their own.\n\nSo what is a map? A drawing from above is one answer. A set of clues, a dance, a song that names each hill on a path, and a frame of sticks are others. They all do the same job: they carry the knowledge of a place from one mind to another.",
+    "credit": "The island navigators, whose science of waves was learnt by heart and was little understood by outsiders for a long time."
+   }
+  ],
+  "try_next": "Write the same hunt with words only and no picture: \"From the gate, walk 12 steps to the tap…\" Give the picture map to one friend and the word map to another. Who finds the treasure faster? Which map would still work if the tap was taken away?",
+  "after": "You can now show a path with landmarks, steps and turns, and you have watched another person read your map. You also found that a step is not the same for everyone. Here is a question to ask at home. How do the people in your family tell a visitor the way to your home: with street names, with landmarks, or with something else?",
+  "topics": [
+   "sci.planet-earth",
+   "math.position",
+   "sci.animal-behaviour"
+  ],
+  "words": [
+   "map",
+   "direction",
+   "where"
+  ]
+ },
+ {
+  "id": "pacemap",
+  "name": "Measure a park with your steps and draw it to scale",
+  "level": 2,
+  "idea": "Your own step can be a measuring tool, once you know how long it is. A scale lets a whole park fit on a page with every distance shrunk by the same amount.",
+  "need": "a string and a ruler or a tailor's tape, chalk or two stones, a notebook and pencil, squared paper (or plain paper with squares ruled 1 cm apart), a grown-up to go with you",
+  "about": "You will find out how many of your steps make 10 metres, pace out the sides of a park, a playground or your street's footpath, and draw a map of it to scale. Then you will use the map to predict a distance you have not walked, and check. It takes two sittings of about 40 minutes. Go with a grown-up, measure where there is no traffic, and never step into a road to count.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "thin",
+     "M20 8L20 56M36 8L36 56M52 8L52 56M68 8L68 56M84 8L84 56M100 8L100 56M116 8L116 56M132 8L132 56M148 8L148 56M164 8L164 56M180 8L180 56M20 8L180 8M20 24L180 24M20 40L180 40M20 56L180 56"
+    ],
+    [
+     "cut",
+     "M36 24h112v32h-112Z"
+    ],
+    [
+     "soft",
+     "M58 40a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+    ],
+    [
+     "thin",
+     "M36 66L148 66M36 63L36 69M148 63L148 69"
+    ]
+   ],
+   "text": [
+    [
+     92,
+     76,
+     "1 square = 5 metres"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Make a 10-metre line. Measure 1 metre of string against the ruler and cut it. On flat ground, mark a start with chalk or a stone. Lay the string down ten times, end to end, in a straight line, and mark the finish. From start to finish is 10 metres. A tailor's tape works too.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M20 40L180 40"
+      ],
+      [
+       "thin",
+       "M20 36L20 44M36 36L36 44M52 36L52 44M68 36L68 44M84 36L84 44M100 36L100 44M116 36L116 44M132 36L132 44M148 36L148 44M164 36L164 44M180 36L180 44"
+      ],
+      [
+       "soft",
+       "M17 40a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "soft",
+       "M177 40a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ]
+     ],
+     "text": [
+      [
+       20,
+       60,
+       "start"
+      ],
+      [
+       180,
+       60,
+       "10 m"
+      ],
+      [
+       100,
+       24,
+       "ten strings of 1 metre"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Find your pace. Walk from start to finish the way you walk every day, not with giant steps. Count your steps. Do it three times and write all three numbers. They may differ by one or two. Take the middle number. That is your pace number: your steps for 10 metres.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "walk 1: ___ steps",
+      "walk 2: ___ steps",
+      "walk 3: ___ steps",
+      "my pace number (the middle one): ___ steps for 10 m"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Make a pace ladder. If 16 steps is 10 metres, then 32 steps is 20 metres, 48 steps is 30 metres, and so on. Write your own ladder with your own number, up to 100 metres. Half your pace number is 5 metres.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "16 steps = 10 m",
+      "32 steps = 20 m",
+      "48 steps = 30 m",
+      "64 steps = 40 m",
+      "80 steps = 50 m",
+      "8 steps = 5 m"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Pace the place. With your grown-up, choose a park, a playground, a temple or church yard, or a quiet lane. Walk along one side in a straight line, counting. Write the number. Walk the next side. If the place has four sides, pace all four. Then use your ladder to turn steps into metres, to the nearest 5 metres.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M40 10h120v46h-120Z"
+      ],
+      [
+       "cut",
+       "M46 62L154 62M150.9 63.7L154 62L150.9 60.3"
+      ],
+      [
+       "cut",
+       "M168 52L168 14M169.7 17.1L168 14L166.3 17.1"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       74,
+       "80 steps = 50 m"
+      ],
+      [
+       186,
+       34,
+       "48"
+      ],
+      [
+       100,
+       36,
+       "the park"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Choose a scale and draw. A scale says how much real ground each centimetre on paper stands for. Try 1 cm for 5 metres. Then a side of 50 metres is drawn 10 cm long, and a side of 30 metres is drawn 6 cm long. Draw the outline on squared paper. Write the scale under the map: 1 cm = 5 m.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M20 8L20 56M36 8L36 56M52 8L52 56M68 8L68 56M84 8L84 56M100 8L100 56M116 8L116 56M132 8L132 56M148 8L148 56M164 8L164 56M180 8L180 56M20 8L180 8M20 24L180 24M20 40L180 40M20 56L180 56"
+      ],
+      [
+       "cut",
+       "M36 8h112v48h-112Z"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       70,
+       "10 squares by 6 squares"
+      ],
+      [
+       100,
+       78,
+       "scale: 1 cm = 5 m"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Put things inside. To place the big tree, start at one corner. Count the steps along the side until the tree is exactly beside you, then turn a quarter turn and count the steps to the tree. Two numbers fix one spot. Change both to metres, then to centimetres, and mark the tree. Do the same for the gate, the swings and the tap.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M20 8L20 56M36 8L36 56M52 8L52 56M68 8L68 56M84 8L84 56M100 8L100 56M116 8L116 56M132 8L132 56M148 8L148 56M164 8L164 56M180 8L180 56M20 8L180 8M20 24L180 24M20 40L180 40M20 56L180 56"
+      ],
+      [
+       "cut",
+       "M36 8h112v48h-112Z"
+      ],
+      [
+       "cut",
+       "M36 56L84 56M80.9 57.7L84 56L80.9 54.3"
+      ],
+      [
+       "cut",
+       "M84 56L84 26M85.7 29.1L84 26L82.3 29.1"
+      ],
+      [
+       "soft",
+       "M80 22a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ]
+     ],
+     "text": [
+      [
+       60,
+       66,
+       "20 m along"
+      ],
+      [
+       108,
+       42,
+       "15 m in"
+      ],
+      [
+       84,
+       14,
+       "tree"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Test your map. Pick two things you have not measured between, such as the gate and the tree. Measure the gap on your map with a ruler and change it to metres. That is your prediction. Now pace the real gap. How close were you? Within 5 metres is good work for a step-counter.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "gate to tree on my map: ___ cm = ___ m",
+      "gate to tree by pacing: ___ steps = ___ m",
+      "the difference: ___ m"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Find your pace and measure",
+    "text": "Make the 10-metre line, find your pace number and write your pace ladder. Then pace the sides of your place and the things inside it. Write every number in your notebook.",
+    "wait": "Keep the notebook safe. The drawing is for another day."
+   },
+   {
+    "day": 2,
+    "t": "Draw, predict and check",
+    "text": "Choose the scale, draw the outline on squared paper and put the tree, gate and other things in. Predict one distance from the map, then go back with your grown-up and pace it."
+   }
+  ],
+  "behind": [
+   {
+    "kind": "maths",
+    "t": "Scale: everything shrinks by the same amount",
+    "text": "On a map drawn to scale, every distance is made smaller by the same number of times. With 1 cm for 5 m, the map is 500 times smaller than the ground, because 5 metres is 500 centimetres. The park's shape stays true: a side that is twice as long on the ground is twice as long on the paper.\n\nPicking a scale is a choice. If each centimetre stands for only a little ground, the map is big and has room for detail, but it may not fit the page. If each centimetre stands for a lot of ground, the map fits in your pocket and the swings shrink to a dot.",
+    "worked": [
+     {
+      "t": "The park's long side on the ground",
+      "eq": "50 m"
+     },
+     {
+      "t": "The scale",
+      "eq": "1 cm = 5 m"
+     },
+     {
+      "t": "Its length on the map",
+      "eq": "50 ÷ 5 = 10 cm"
+     },
+     {
+      "t": "On the map, the gate is 7 cm from the tap. On the ground that is",
+      "eq": "7 × 5 = 35 m"
+     }
+    ],
+    "ask": [
+     {
+      "q": "Thenmozhi changes her scale to 1 cm for 10 m. How long is the 50-metre side on her new map?",
+      "a": "5 cm. The map is half as long as before.",
+      "hint": "How many tens in 50?"
+     },
+     {
+      "q": "Her park is 50 m long and 30 m wide. How much ground does it cover?",
+      "a": "1,500 square metres: 50 × 30. On the first map that is 10 × 6 = 60 squares, and each square stands for 5 m × 5 m = 25 square metres.",
+      "hint": "Count the squares on the map, then ask how much ground one square stands for."
+     }
+    ],
+    "pic": {
+     "k": "slider",
+     "label": "Metres of ground for each centimetre on the map",
+     "min": 1,
+     "max": 20,
+     "start": 5,
+     "unit": "m",
+     "show": [
+      {
+       "at": [
+        1,
+        2
+       ],
+       "say": "A 50-metre park is drawn 25 to 50 cm long. It will not fit on a page of a notebook, but you could show every bench."
+      },
+      {
+       "at": [
+        3,
+        5
+       ],
+       "say": "The park is drawn 10 to 17 cm long. It fits the page, with room for the tree, the gate and the swings."
+      },
+      {
+       "at": [
+        6,
+        10
+       ],
+       "say": "The park is drawn 5 to 8 cm long. It fits easily. Small things begin to crowd together."
+      },
+      {
+       "at": [
+        11,
+        20
+       ],
+       "say": "The park is drawn less than 5 cm long. You could add the streets around it, but the swings are now a dot."
+      }
+     ],
+     "caption": "A slider changes how many metres each centimetre on the map stands for. With a small number the map of the park is too big for the page. With a large number the park becomes tiny and there is room for the streets around it."
+    }
+   },
+   {
+    "kind": "science",
+    "t": "No measurement is exact",
+    "text": "Your three walks along the same 10 metres probably gave different numbers. Nothing went wrong. Your step changes a little with every stride, and more when you are tired, walking uphill, or on sand. Every measurement anyone has ever made has some wobble like this in it. Scientists call it uncertainty, and they report it instead of hiding it.\n\nThere are honest ways to shrink the wobble. Measure more than once and take the middle. Measure a long distance instead of a short one, so that one odd step matters less. And check with a different tool: your prediction test in the last step did exactly that.\n\nSo your map is not the park. It is your best measurement of the park so far. The same is true of the best maps in the world.",
+    "unit": "sci.how-we-know.measuring-things"
+   },
+   {
+    "kind": "history",
+    "t": "The body was the first ruler",
+    "when": "from the earliest times to today",
+    "text": "Long before tape measures, people measured with themselves. In Tamil Nadu, strings of jasmine are still sold by the muzham: the length from the elbow to the tip of the middle finger. A span is the stretch from thumb to little finger of an open hand. Old Indian books count in angulam, the width of a finger, and build larger measures from it.\n\nBody measures are always with you, and they cost nothing. Their trouble is the one you met in the treasure hunt: the flower seller's arm and your arm are not the same length. So rulers and markets fixed standard lengths. At Lothal in Gujarat, a Harappan town, diggers found a piece of an ivory scale with fine, evenly spaced lines, more than 4,000 years old.\n\nThe metre is a newer agreement, first made in France in the 1790s. India began moving to metres and kilometres by law in the years after 1956. Both ways of measuring live on side by side: ask who in your family still says feet, inches or muzham."
+   },
+   {
+    "kind": "people",
+    "who": "Pace-counters, in India and across the world",
+    "t": "People who mapped with their feet",
+    "text": "Counting steps sounds like a child's game, but great stretches of the world were first measured this way. A trained walker learns to keep every step the same length, on flat ground and on slopes, and counts for days.\n\nThe most famous step-counter from India is Nain Singh Rawat, from a village high in the Kumaon Himalaya. In the 1860s he measured a road of many hundreds of kilometres across Tibet by counting his paces on a string of beads. You will meet him, and the argument about his work, in the old maps project in this stream.",
+    "credit": "The walkers, chainmen and flag carriers of every survey, whose names were rarely written on the finished map."
+   }
+  ],
+  "try_next": "Does your pace number change? Find it again walking fast, walking uphill, walking on sand or grass, and wearing different shoes. Which change makes the biggest difference? What would a careful pace-counter have to do about it?",
+  "after": "You can now measure ground with your own steps, choose a scale, and draw a map on which distances can be trusted. You have also met the wobble that lives in every measurement. Here is a question to ask at home. Look at the scale printed on a road map, an atlas or a phone map. How much ground does one centimetre stand for there?",
+  "topics": [
+   "sci.planet-earth",
+   "math.length",
+   "sci.how-we-know"
+  ],
+  "words": [
+   "map",
+   "measur",
+   "long"
+  ]
+ },
+ {
+  "id": "needlecompass",
+  "name": "Make a compass from a needle, a magnet and a bowl of water",
+  "level": 2,
+  "idea": "The Earth is a giant magnet. A small magnet that is free to turn lines itself up with the Earth's, and so points along the north-south line wherever you take it.",
+  "need": "a steel sewing needle (a grown-up handles it) or a piece of a steel paper clip, a magnet (a fridge magnet works slowly; a stronger one from a toy or an old speaker is better), a wide bowl of water that is not made of steel, a small dry leaf or a plastic bottle cap, paper, a pencil, a dab of nail polish or a bit of thread",
+  "about": "You will turn a needle into a magnet, float it, and watch it swing to the north-south line. Then you will find out which end is north, using the Sun, and test what fools a compass. It takes about 40 minutes. The needle is sharp: a grown-up strokes it and puts it on the float. Finding north from the Sun's shadow and from the star Dhruva are projects in the Nature and Stars streams, and this project uses them without repeating them.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "soft",
+     "M70 38a30 30 0 1 0 60 0a30 30 0 1 0 -60 0"
+    ],
+    [
+     "paper",
+     "M76 38a24 24 0 1 0 48 0a24 24 0 1 0 -48 0"
+    ],
+    [
+     "fill",
+     "M82 37h36v2h-36Z"
+    ],
+    [
+     "red",
+     "M112 38L118 38"
+    ]
+   ],
+   "text": [
+    [
+     100,
+     6,
+     "N"
+    ],
+    [
+     100,
+     78,
+     "a floating needle"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Make the needle a magnet. A grown-up holds the needle by its eye. Stroke one end of the magnet along the needle, from the eye to the point, then lift the magnet away through the air and bring it back to the eye. Always the same way, never back and forth. Do this 40 times. Test: does the needle now pick up a steel pin?",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "fill",
+       "M40 44h100v2h-100Z"
+      ],
+      [
+       "soft",
+       "M52 24h22v14h-22Z"
+      ],
+      [
+       "cut",
+       "M60 18L128 18M124.9 19.7L128 18L124.9 16.3"
+      ],
+      [
+       "fold",
+       "M128 18Q150 4 100 4Q50 4 52 18"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       62,
+       "stroke one way only"
+      ],
+      [
+       100,
+       74,
+       "lift, go back, repeat"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Float it. Fill the bowl with water and put it on a table, away from steel things, speakers and phones. Wait until the water is still. Float the leaf or the bottle cap in the middle. A grown-up lays the needle flat on the float.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M50 30Q50 66 100 66Q150 66 150 30Z"
+      ],
+      [
+       "paper",
+       "M56 30Q100 40 144 30Q100 22 56 30Z"
+      ],
+      [
+       "fill",
+       "M86 29h28v1.6h-28Z"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       78,
+       "still water, no steel near"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Watch. The needle turns slowly, swings a little too far, comes back, and settles. Push it gently off line with a pencil. It comes back to the same line. Turn the whole bowl round. The needle keeps its line. Put a strip of paper beside the bowl along that line and draw it. That is the north-south line of your room.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M72 36a28 28 0 1 0 56 0a28 28 0 1 0 -56 0"
+      ],
+      [
+       "fill",
+       "M80 35h40v2h-40Z"
+      ],
+      [
+       "fold",
+       "M100 4V70"
+      ],
+      [
+       "cut",
+       "M122 22Q128 30 124 40"
+      ]
+     ],
+     "text": [
+      [
+       160,
+       30,
+       "it swings,"
+      ],
+      [
+       160,
+       40,
+       "then settles"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Which end is north? The needle shows a line, and a line has two ends. The needle cannot tell you which one is north. Ask the sky. The Sun rises on the eastern side and sets on the western side. Stand so that the side where the Sun rose is on your right hand. You are now facing roughly north. Mark the end of the needle that points that way with nail polish or thread. (The shadow stick in the Nature stream finds north more exactly, and the star Dhruva in the Stars stream finds it at night.)",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M100 10L100 70M70 40L130 40"
+      ],
+      [
+       "soft",
+       "M152 40a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+      ],
+      [
+       "cut",
+       "M100 40L100 14M101.7 17.1L100 14L98.3 17.1"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       8,
+       "N"
+      ],
+      [
+       100,
+       78,
+       "S"
+      ],
+      [
+       64,
+       43,
+       "W"
+      ],
+      [
+       138,
+       43,
+       "E"
+      ],
+      [
+       160,
+       60,
+       "morning Sun"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Fool the compass. Bring the magnet slowly towards the bowl from the side. What does the needle do? Now try a steel spoon, a coin, a wooden spoon, a phone. Write what moves the needle and what does not. Carry the bowl to another room and let it settle. Is the line the same as before? If it is not, look for hidden steel: a fridge, a steel cupboard, iron rods in a pillar.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "magnet: ______",
+      "steel spoon: ______",
+      "wooden spoon: ______",
+      "coin: ______",
+      "phone: ______",
+      "another room: same line?  yes / no"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Use it. Draw a cross on paper and write N, E, S, W at the ends, with E to the right of N. Slide the paper under the bowl and turn it until N is under the marked end of the needle. Now you can read the direction of anything. Which way does your front door face? Which way is the nearest sea? Draw a north arrow on your room map from the first project.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M100 10L100 70M70 40L130 40"
+      ],
+      [
+       "thin",
+       "M79 19L121 61M121 19L79 61"
+      ],
+      [
+       "fill",
+       "M99 16h2v48h-2Z"
+      ],
+      [
+       "red",
+       "M100 16L100 22"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       8,
+       "N"
+      ],
+      [
+       100,
+       78,
+       "S"
+      ],
+      [
+       64,
+       43,
+       "W"
+      ],
+      [
+       138,
+       43,
+       "E"
+      ]
+     ]
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "Why the needle turns",
+    "text": "Steel is mostly iron, and inside iron there are huge numbers of tiny magnetic patches. In an ordinary needle the patches point every way, and their pulls cancel out. When you stroke the needle with a magnet, always in one direction, more and more patches swing round to point the same way. Now their pulls add up, and the needle is a magnet too.\n\nThe Earth is also a magnet. Deep inside the Earth is a thick layer of very hot liquid iron, and that iron is always moving. Moving liquid iron makes a magnetic field that wraps round the whole planet and reaches far out into space. Your needle feels this field. On a table, rubbing holds the needle still. On water the needle can turn almost freely, so it swings into line with the field.\n\nThis is what we know so far. Why the Earth's field is as strong as it is, and why it has flipped round many times in the deep past, are still being studied.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M80 40a20 20 0 1 0 40 0a20 20 0 1 0 -40 0"
+      ],
+      [
+       "thin",
+       "M100 20C150 0 150 80 100 60M100 20C50 0 50 80 100 60M100 20C125 22 125 58 100 60M100 20C75 22 75 58 100 60"
+      ],
+      [
+       "fill",
+       "M132 36h2v8h-2Z"
+      ],
+      [
+       "fill",
+       "M66 36h2v8h-2Z"
+      ],
+      [
+       "fill",
+       "M99 3h2v7h-2Z"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       43,
+       "Earth"
+      ],
+      [
+       172,
+       24,
+       "field lines"
+      ],
+      [
+       172,
+       58,
+       "needles line up"
+      ]
+     ]
+    },
+    "wish": "The child drags a small magnet around a floating needle. The needle swings towards it, overshoots, and settles; when the magnet is taken away, the needle swings back to the north-south line.",
+    "unit": "sci.magnets.compass-and-earth"
+   },
+   {
+    "kind": "science",
+    "t": "Two norths, and other compass readers",
+    "text": "The place your needle points to is not quite the top of the Earth. True north is the point the Earth spins round, and the star Dhruva sits almost above it. Magnetic north is where the Earth's magnet leads a compass, and that place wanders by many kilometres each year. In most of India today the two norths are only a few degrees apart at most, so your compass is a fair guide. In some parts of the world they are far apart, and sailors and pilots must correct for it.\n\nPeople are not the only ones who use the Earth's field. Experiments by Kenneth Lohmann and others have shown that young sea turtles change the way they swim when the magnetic field around their tank is changed. Many birds on long journeys seem to use the field too, along with the Sun and stars. How an animal's body senses the field is not settled: there are at least two ideas, and both may be true in different animals.",
+    "unit": "sci.magnets.compass-and-earth"
+   },
+   {
+    "kind": "maths",
+    "t": "Directions are turns",
+    "text": "North, east, south and west are a quarter turn apart. Halfway between north and east is north-east, so eight directions are each half of a quarter turn apart. To be more exact, people cut the full turn into 360 small equal parts called degrees. A quarter turn is 90 degrees. A direction given as a number of degrees, turning the way a clock's hands turn from north, is called a bearing.",
+    "worked": [
+     {
+      "t": "A full turn",
+      "eq": "360 degrees"
+     },
+     {
+      "t": "A quarter turn: north to east",
+      "eq": "360 ÷ 4 = 90 degrees"
+     },
+     {
+      "t": "The bearing of south",
+      "eq": "90 + 90 = 180 degrees"
+     },
+     {
+      "t": "The bearing of north-east",
+      "eq": "half of 90 = 45 degrees"
+     }
+    ],
+    "ask": [
+     {
+      "q": "Zoya faces north and turns to face west, going the short way. How many degrees does she turn, and which way?",
+      "a": "90 degrees to her left.",
+      "hint": "West is a quarter turn from north."
+     },
+     {
+      "q": "What is the bearing of west, counted the way a clock's hands turn from north?",
+      "a": "270 degrees: three quarter turns.",
+      "hint": "North to east to south to west."
+     }
+    ],
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M100 10L100 70M70 40L130 40"
+      ],
+      [
+       "thin",
+       "M79 19L121 61M121 19L79 61"
+      ],
+      [
+       "cut",
+       "M100 22A18 18 0 0 1 118 40"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       8,
+       "N 0"
+      ],
+      [
+       142,
+       43,
+       "E 90"
+      ],
+      [
+       100,
+       78,
+       "S 180"
+      ],
+      [
+       56,
+       43,
+       "W 270"
+      ],
+      [
+       128,
+       16,
+       "NE 45"
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "history",
+    "t": "Finding the way at sea, before and after the compass",
+    "when": "about 2,000 years ago to about 1500",
+    "text": "The compass came from China. People there knew long ago that lodestone, a natural magnetic rock, swings to point one way. In 1088 the scholar Shen Kuo wrote about a needle rubbed on lodestone, and he noted that it points a little away from true south. Within a few decades Chinese writers describe ships using such needles.\n\nBut the Indian Ocean was crossed for well over a thousand years before any ship carried a compass. Sailors from the coasts of Gujarat, Kerala and Tamil Nadu, and from Arabia, East Africa and South-East Asia, read the stars, the Sun, the colour of the water, the birds, and above all the monsoon winds, which blow one way for half the year and the other way for the rest. In 1025 the fleet of the Chola king Rajendra I crossed the Bay of Bengal to attack ports of the Srivijaya kingdom in today's Malaysia and Indonesia. Nobody wrote down how the fleet's pilots found their way.\n\nWhen Vasco da Gama's ships sailed from Malindi in East Africa to Kozhikode in 1498, a local pilot who knew the monsoon route guided them across. Who he was is argued. Older books name the famous Arab navigator Ahmad ibn Majid. Many historians now doubt that, and some early accounts call the pilot a Gujarati. His knowledge opened the sea road, and the Portuguese who used it came with guns."
+   }
+  ],
+  "try_next": "How strong is your compass? Stroke a new needle 10 times, another 40 times and another 100 times. For each, push the floating needle a quarter turn off line and count the seconds until it settles. Does more stroking make a quicker needle? Test the first needle again a week later: is it still a magnet?",
+  "after": "You can now make a compass, find north with it, and say what fools it. You know that the Earth is a magnet, and that the compass's north and the Earth's true north are not quite the same place. Here is a question to ask at home. Which way does the head of your bed point, and which way does the Sun come into your home in the morning?",
+  "topics": [
+   "sci.magnets",
+   "sci.planet-earth",
+   "sci.day-night-seasons"
+  ],
+  "words": [
+   "magnet",
+   "direction",
+   "map",
+   "sun appears"
+  ]
+ },
+ {
+  "id": "foodmap",
+  "name": "Map where your food and water come from",
+  "level": 3,
+  "idea": "One plate of food is the end of many journeys. Putting them on a map shows how your home is tied to farms, hills, coasts and rivers that you may never have seen.",
+  "need": "a printed map of India with a scale bar (from an atlas, a school map or a printout), a pencil, colour pencils, a thin string, a ruler, a notebook, the packets and sacks in your kitchen, a grown-up to ask and to go with you to the shop or market",
+  "about": "You will choose one meal, find where each thing in it was grown or made, mark the places on a map of India, and measure how far each has come. Then you will do the same for your tap water. It takes three short sittings over three days, because some answers have to be asked for. Some answers you will not find, and writing \"not known\" is honest map work.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "soft",
+     "M93 40a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
+    ],
+    [
+     "thin",
+     "M100 40L30 14M100 40L172 18M100 40L150 68M100 40L44 64"
+    ],
+    [
+     "fill",
+     "M27.6 14a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0"
+    ],
+    [
+     "fill",
+     "M169.6 18a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0"
+    ],
+    [
+     "fill",
+     "M147.6 68a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0"
+    ],
+    [
+     "fill",
+     "M41.6 64a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0"
+    ]
+   ],
+   "text": [
+    [
+     100,
+     56,
+     "home"
+    ],
+    [
+     30,
+     8,
+     "tea"
+    ],
+    [
+     172,
+     12,
+     "wheat"
+    ],
+    [
+     166,
+     74,
+     "salt"
+    ],
+    [
+     30,
+     74,
+     "rice"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Choose one meal and list what is in it. Take an everyday meal: rice, sambar and a vegetable, or chapati, dal and curd. Write down every single thing that went into it, even the small ones: rice, toor dal, tamarind, tomato, onion, chilli, salt, oil, mustard, turmeric, curd. Do not forget the water it was cooked in.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "rice",
+      "toor dal",
+      "tomato",
+      "onion",
+      "chilli",
+      "salt",
+      "oil",
+      "curd",
+      "water"
+     ],
+     "wide": 0
+    }
+   },
+   {
+    "t": "Be a detective in the kitchen. Read the packets and sacks. Look for \"packed at\", \"product of\", or a place name in the address. Write the place beside each food. Notice a trap: \"packed at\" tells you where the bag was filled, which may be far from the field. Write what the label really says.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M60 8h80v60h-80Z"
+      ],
+      [
+       "thin",
+       "M70 24L130 24M70 34L120 34"
+      ],
+      [
+       "red",
+       "M70 52L130 52"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       18,
+       "TOOR DAL"
+      ],
+      [
+       100,
+       48,
+       "packed at: Kalaburagi"
+      ],
+      [
+       100,
+       76,
+       "read the small print"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Ask the people who know. With your grown-up, ask the vegetable seller where today's tomatoes and onions came from, and which market she bought them at. Ask whoever brings your milk where the cows or buffaloes live. Many sellers know a lot, and few people ask them. For anything nobody can tell you, write \"not known\".",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Where did these come from?",
+      "Which big market do you buy at?",
+      "Does it change with the season?",
+      "Thank you!"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Mark the map. Find your home on the map of India and draw a star. For each food, find the place and draw a small dot with the food's name. Use the index at the back of an atlas if you cannot find a town. Draw a straight pencil line from each dot to your star. Make a key: one colour for grains, one for vegetables, one for spices, one for water.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M104 44a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ],
+      [
+       "thin",
+       "M110 44L40 16M110 44L176 30M110 44L84 70"
+      ],
+      [
+       "fill",
+       "M37.6 16a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0"
+      ],
+      [
+       "fill",
+       "M173.6 30a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0"
+      ],
+      [
+       "fill",
+       "M81.6 70a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0"
+      ]
+     ],
+     "text": [
+      [
+       110,
+       60,
+       "home"
+      ],
+      [
+       40,
+       10,
+       "dal"
+      ],
+      [
+       176,
+       24,
+       "onion"
+      ],
+      [
+       64,
+       74,
+       "rice"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Measure the journeys. Find the scale bar on the map. Lay the string along one of your lines and pinch the two ends. Hold the string against the scale bar and read off the kilometres. This is the straight-line distance. Write it in a table. The real road or rail journey is longer, because roads bend round hills and rivers.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M30 24L170 24"
+      ],
+      [
+       "fill",
+       "M27.6 24a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0"
+      ],
+      [
+       "soft",
+       "M165 24a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+      ],
+      [
+       "thin",
+       "M40 58L160 58M40 54L40 62M100 54L100 62M160 54L160 62"
+      ]
+     ],
+     "text": [
+      [
+       40,
+       72,
+       "0"
+      ],
+      [
+       100,
+       72,
+       "200 km"
+      ],
+      [
+       160,
+       72,
+       "400 km"
+      ],
+      [
+       100,
+       14,
+       "string along the line"
+      ],
+      [
+       100,
+       46,
+       "then along the scale bar"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Read your table. Which food came the farthest? Which came from nearest? Add up all the distances. Is there anything on the plate that grew within walking distance: curry leaves, a coconut, a banana, a lemon from a pot?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "food | from | km in a straight line",
+      "rice | ______ | ___",
+      "dal | ______ | ___",
+      "onion | ______ | ___",
+      "salt | ______ | ___",
+      "farthest: ______   nearest: ______"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Now the water. Ask at home where the tap water comes from: a river, a lake, a borewell under the building, a tanker, a can? If it is a lake or a river, find it on the map and measure. A city's water office often names its lakes and rivers on its website, which a grown-up can help you read. Add the water's journey to your map in blue.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M20 30Q40 18 60 30Q80 42 60 54Q40 62 20 50Z"
+      ],
+      [
+       "thin",
+       "M62 40L150 40"
+      ],
+      [
+       "soft",
+       "M150 28h26v26h-26Z"
+      ],
+      [
+       "cut",
+       "M90 34L124 34M120.9 35.7L124 34L120.9 32.3"
+      ]
+     ],
+     "text": [
+      [
+       40,
+       72,
+       "a lake or river"
+      ],
+      [
+       163,
+       66,
+       "your tap"
+      ],
+      [
+       106,
+       26,
+       "pipes"
+      ]
+     ]
+    }
+   }
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "List and read",
+    "text": "Choose the meal, list everything in it, and read every packet and sack. Write what each label says.",
+    "wait": "Save your questions for the market."
+   },
+   {
+    "day": 2,
+    "t": "Ask",
+    "text": "With your grown-up, ask the vegetable seller, the milk seller and people at home. Ask where the tap water comes from.",
+    "wait": "Find a map of India with a scale bar."
+   },
+   {
+    "day": 3,
+    "t": "Map and measure",
+    "text": "Mark every place, draw the lines, measure with string and the scale bar, and fill in the table. Add the water in blue."
+   }
+  ],
+  "behind": [
+   {
+    "kind": "maths",
+    "t": "From string to kilometres",
+    "text": "A scale bar is a ruler for the ground, printed on the map. If the bar says that 2 cm stands for 200 km, then every centimetre stands for 100 km.\n\nA straight line on the map is the shortest way a bird could fly. Lorries and trains cannot go straight. If you measure a real road with string, bending the string along the road, you will usually get a bigger number.",
+    "worked": [
+     {
+      "t": "Scale bar: 2 cm stands for",
+      "eq": "200 km"
+     },
+     {
+      "t": "So 1 cm stands for",
+      "eq": "200 ÷ 2 = 100 km"
+     },
+     {
+      "t": "Fathima's line from the dal town to her home in Chennai is 5 cm",
+      "eq": "5 × 100 = 500 km"
+     },
+     {
+      "t": "Her rice came 3 cm and her salt 4 cm. All three together",
+      "eq": "500 + 300 + 400 = 1,200 km"
+     }
+    ],
+    "ask": [
+     {
+      "q": "On Fathima's map, tea from the Nilgiri hills is 4 and a half centimetres from home. About how far is that?",
+      "a": "About 450 km in a straight line.",
+      "hint": "4 cm is 400 km. Half a centimetre is half of 100 km."
+     },
+     {
+      "q": "Her onion line is 9 cm and her rice line is 3 cm. How many times farther did the onions travel?",
+      "a": "Three times as far: 900 km and 300 km.",
+      "hint": "How many 3s in 9?"
+     }
+    ],
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M30 30L170 30M30 26L30 34M100 26L100 34M170 26L170 34"
+      ],
+      [
+       "soft",
+       "M30 27h70v6h-70Z"
+      ],
+      [
+       "thin",
+       "M30 60Q60 46 90 60Q120 74 170 58"
+      ],
+      [
+       "fold",
+       "M30 60L170 58"
+      ]
+     ],
+     "text": [
+      [
+       30,
+       20,
+       "0"
+      ],
+      [
+       100,
+       20,
+       "100"
+      ],
+      [
+       170,
+       20,
+       "200 km"
+      ],
+      [
+       100,
+       50,
+       "the road bends"
+      ],
+      [
+       100,
+       78,
+       "straight is shorter"
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "science",
+    "t": "Why food grows where it grows, and is nearer better?",
+    "text": "Each plant has a kind of place where she grows well. Tea bushes like cool, wet hill slopes, so India's tea comes from the Nilgiris, Munnar, Assam and Darjeeling. Coconut palms like warm coasts. Wheat grows in the cool, dry winters of the northern plains, and rice wants a lot of standing water. Apples need a cold winter, so they come from Himachal Pradesh and Kashmir. Most of India's salt is dried from sea water in the flat, sunny salt pans of Gujarat, and much of the South's comes from Thoothukudi. Your map of dots is also a map of rain, heat, soil and hills.\n\nIs food from nearby better for the Earth? People hold different views, and the answer is not as plain as it sounds. Some people count food miles, the distance food travels, and try to buy what is grown close by. Researchers Joseph Poore and Thomas Nemecek, who in 2018 put together measurements from tens of thousands of farms around the world, found that for most foods, moving the food is a small part of the gases that warm the Earth. What the food is, and how it was grown, counted for much more. Food sent by aeroplane is the exception.\n\nPeople who buy from nearby farmers give other reasons too: the food is fresh, the money stays with farmers they know, and they can see how the land and the animals are treated. All of these can be true at once. Distance is one thing to know about your food. It is not the only thing.",
+    "unit": "sci.food.where-food-comes-from"
+   },
+   {
+    "kind": "history",
+    "t": "Your plate has been travelling for 2,000 years",
+    "when": "about 2,000 years ago to about 500 years ago",
+    "text": "Black pepper is the berry of a vine who grows wild in the wet hills of Kerala. About 2,000 years ago, ships carried Kerala's pepper across the Arabian Sea to Egypt and on to Rome, riding the monsoon winds out and back. Roman coins have been dug up in many places in South India. The pepper port that Tamil poems and Roman writers call Muchiri or Muziris was somewhere on the Kerala coast. Just where is still argued; digs at Pattanam, near Kochi, have found many things from that trade.\n\nNow look at your list again. Tomato, potato, chilli, groundnut, guava and papaya all came to India from the Americas. They arrived only after about 1500, many of them with Portuguese traders. Before that, the heat in Indian cooking came from pepper and ginger. Farmers and cooks here took up the new plants and made them their own, and the people of the Americas who had bred those plants over thousands of years are seldom named.\n\nSo local food has a long history of being from somewhere else."
+   },
+   {
+    "kind": "people",
+    "who": "The women who grow and sell food",
+    "t": "The names that are not on the packet",
+    "text": "A packet names a brand and a factory. It does not name the people who sowed, weeded, picked, dried, carried and sold. On India's farms a very large share of that work is done by women: planting out rice seedlings, weeding, harvesting, drying and cleaning grain, looking after milk animals. Yet most farm land is written in men's names, so a woman who farms is often not counted as a farmer when loans or help are given out.\n\nThe vegetable seller you spoke to is part of the journey too. She may get up before dawn to buy at the big market and carry the load to your street. Add her to your map: a food's journey has people at every dot.",
+    "credit": "Women farmers and farm workers, and street vendors, whose work feeds every city and is rarely named or fully counted."
+   }
+  ],
+  "try_next": "Make the same map for the same meal in a different season, six months from now. Do the tomatoes and onions come from the same places? Or map a different question: where do the things in your school bag come from?",
+  "after": "You can now trace a thing back to its place, measure a distance on a map with string and a scale bar, and say what a straight-line distance leaves out. You also know that your plate holds plants from many lands. Here is a question to ask at home. What did your grandparents eat that grew within a day's walk of where they lived?",
+  "topics": [
+   "sci.food",
+   "sci.water",
+   "sci.planet-earth",
+   "math.length"
+  ],
+  "words": [
+   "food",
+   "water",
+   "map",
+   "where"
+  ]
+ },
+ {
+  "id": "contourhill",
+  "name": "Slice a hill and draw its contour map",
+  "level": 3,
+  "idea": "A flat map can show height. A contour line joins all the places that are at the same height, and the pattern of the lines shows the shape of the land.",
+  "need": "clay or stiff atta dough as big as two fists, a thin strong thread about 40 cm long, a ruler, two toothpicks, a pencil, plain paper, old corrugated cardboard from a carton, scissors, glue, a grown-up to help cut the cardboard",
+  "about": "You will shape a small hill with one steep side and one gentle side, slice it into level layers with a thread, and trace each layer to make a contour map. Then you will build the hill again from cardboard layers. It takes two sittings of about 45 minutes. The thread cuts clay without anything sharp. Thick cardboard is hard to cut: a grown-up does that part.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "thin",
+     "M40 40Q40 12 96 10Q164 8 168 40Q170 70 100 70Q40 70 40 40Z"
+    ],
+    [
+     "thin",
+     "M60 40Q60 22 96 20Q140 18 142 40Q144 60 100 60Q60 60 60 40Z"
+    ],
+    [
+     "thin",
+     "M76 40Q76 30 96 29Q116 28 118 40Q120 50 100 50Q76 50 76 40Z"
+    ],
+    [
+     "fill",
+     "M93.4 39a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+    ]
+   ],
+   "text": [
+    [
+     100,
+     79,
+     "a hill, from above"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Shape the hill. On a piece of card, press the clay into a hill about 6 cm tall and as wide as your open hand. Make one side steep, like a cliff, and the other side a long, gentle slope. Add a small bump or a valley if you like. Smooth it with your fingers.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M20 62L180 62"
+      ],
+      [
+       "soft",
+       "M30 62Q60 60 84 30Q96 14 108 22Q124 34 170 62Z"
+      ]
+     ],
+     "text": [
+      [
+       64,
+       30,
+       "steep"
+      ],
+      [
+       150,
+       40,
+       "gentle"
+      ],
+      [
+       100,
+       76,
+       "about 6 cm tall"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Make two guide holes. Push a toothpick straight down through the top of the hill until it touches the card. Do the same with the second toothpick, two fingers away. Pull both out. These two holes go through every layer, and they will let you line the slices up again exactly.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M20 62L180 62"
+      ],
+      [
+       "soft",
+       "M30 62Q60 60 84 30Q96 14 108 22Q124 34 170 62Z"
+      ],
+      [
+       "red",
+       "M92 6L92 62"
+      ],
+      [
+       "red",
+       "M104 6L104 62"
+      ]
+     ],
+     "text": [
+      [
+       140,
+       16,
+       "two holes,"
+      ],
+      [
+       140,
+       26,
+       "straight down"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Mark the heights. Stand the ruler upright beside the hill. With a toothpick, make a small scratch on the hill 1 cm above the card, then at 2 cm, 3 cm, 4 cm and 5 cm. Turn the hill and scratch the same heights on the other sides, so each height has marks all the way round.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M20 62L180 62"
+      ],
+      [
+       "soft",
+       "M30 62Q60 60 84 30Q96 14 108 22Q124 34 170 62Z"
+      ],
+      [
+       "paper",
+       "M12 6h8v56h-8Z"
+      ],
+      [
+       "fold",
+       "M52 52L150 52M64 42L134 42M76 32L118 32"
+      ]
+     ],
+     "text": [
+      [
+       190,
+       52,
+       "1 cm"
+      ],
+      [
+       190,
+       42,
+       "2 cm"
+      ],
+      [
+       190,
+       32,
+       "3 cm"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Slice with the thread. Hold the thread tight between your two hands. Start at the top mark. Pull the thread level through the hill, towards you, like a cheese wire. Lift the slice off and put it down in order. Cut at the next mark down, and the next. You will have five or six level slices.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M20 62L180 62"
+      ],
+      [
+       "soft",
+       "M30 62Q60 60 74 42H130Q150 52 170 62Z"
+      ],
+      [
+       "soft",
+       "M78 34Q96 6 112 26L122 34Z"
+      ],
+      [
+       "red",
+       "M14 38L186 38"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       76,
+       "pull the thread level"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Trace the slices. Put the biggest, bottom slice on the paper and draw round it. Push a pencil point down the two guide holes to mark them on the paper, then lift the slice away. Put the next slice down with its holes exactly over the two marks, and draw round it. Go on to the smallest. You now have loops inside loops. Each loop is a contour line.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M40 40Q40 12 96 10Q164 8 168 40Q170 70 100 70Q40 70 40 40Z"
+      ],
+      [
+       "thin",
+       "M60 40Q60 22 96 20Q140 18 142 40Q144 60 100 60Q60 60 60 40Z"
+      ],
+      [
+       "soft",
+       "M76 40Q76 30 96 29Q116 28 118 40Q120 50 100 50Q76 50 76 40Z"
+      ],
+      [
+       "fill",
+       "M90.6 39a1.4 1.4 0 1 0 2.8 0a1.4 1.4 0 1 0 -2.8 0"
+      ],
+      [
+       "fill",
+       "M100.6 39a1.4 1.4 0 1 0 2.8 0a1.4 1.4 0 1 0 -2.8 0"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       79,
+       "line up the holes"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Read your map. Write the height on each loop: 0, 1, 2, 3 cm. Find the side where the loops crowd close together. Was that your steep side or your gentle side? Find where they are far apart. Give the map to someone who has not seen the hill, and ask them to point to the cliff.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M40 40Q40 12 86 10Q164 8 168 40Q170 70 90 70Q40 70 40 40Z"
+      ],
+      [
+       "thin",
+       "M48 40Q48 20 84 18Q140 18 142 40Q144 60 88 62Q48 60 48 40Z"
+      ],
+      [
+       "thin",
+       "M56 40Q56 28 82 27Q112 28 116 40Q118 50 86 53Q56 52 56 40Z"
+      ]
+     ],
+     "text": [
+      [
+       30,
+       40,
+       "steep"
+      ],
+      [
+       184,
+       40,
+       "gentle"
+      ],
+      [
+       100,
+       79,
+       "close lines, steep ground"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Build the layered hill. Put the slices back together, or trace each loop on to cardboard with its two hole marks. A grown-up cuts the cardboard shapes out. Glue them in a stack, biggest at the bottom, with toothpicks through the holes to keep them in line. This stepped hill is a contour model. Look at it from straight above: you see your map.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M30 56h140v7h-140Z"
+      ],
+      [
+       "soft",
+       "M50 48h100v7h-100Z"
+      ],
+      [
+       "soft",
+       "M66 40h62v7h-62Z"
+      ],
+      [
+       "soft",
+       "M80 32h34v7h-34Z"
+      ],
+      [
+       "red",
+       "M92 24L92 63"
+      ],
+      [
+       "red",
+       "M104 24L104 63"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       76,
+       "cardboard layers, lined up"
+      ]
+     ]
+    }
+   }
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Hill, slices and map",
+    "text": "Shape the hill, make the guide holes, mark the heights, slice with the thread and trace every slice. Write the heights on the loops and test the map on a reader.",
+    "wait": "Keep the tracing. Find a cardboard carton."
+   },
+   {
+    "day": 2,
+    "t": "The cardboard model",
+    "text": "Trace each loop on to cardboard, have a grown-up cut the shapes, and glue the stack with toothpicks through the holes.",
+    "wait": "Let the glue dry for a few hours before you lift it."
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "A contour line is a shoreline",
+    "text": "Think of your hill standing in a tub, with water poured in until it is 1 cm deep. The water's edge draws a line round the hill, and every point on that line is at the same height: exactly 1 cm. Pour in more, to 2 cm, and the edge draws a new, smaller line higher up. Each shoreline is a contour. Your thread cut the hill exactly where the water's edge would have been.\n\nThat is why contour lines never cross: one spot on the ground cannot be at two heights. It is also why close lines mean steep ground. On a cliff you climb a long way up while moving only a little way across, so the shorelines for 1 cm, 2 cm and 3 cm sit almost on top of each other.\n\nThe real sea is the starting line for the heights on real maps. A hill marked 300 metres is 300 metres above the average level of the sea. That average is hard to pin down, because the sea rises and falls with the tides and is slowly rising as the Earth warms. Countries measure it at chosen places over many years and agree on a zero.",
+    "pic": {
+     "k": "anim",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M10 62h180v60h-180Z"
+      ],
+      [
+       "paper",
+       "M30 62Q60 60 84 30Q96 14 108 22Q124 34 170 62ZM10 62H190V80H10Z"
+      ],
+      [
+       "thin",
+       "M10 62L190 62"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       76,
+       "water's edge = a contour"
+      ]
+     ],
+     "moves": [
+      {
+       "item": 0,
+       "path": "M10 62V24V62",
+       "dur": 6,
+       "loop": true
+      }
+     ],
+     "caption": "A hill is seen from the side, steep on the left and gentle on the right. A level sheet of water rises slowly up the hill and sinks again. Wherever the water stops, its edge touches the hill at one height all the way round."
+    },
+    "wish": "A slider for the height of the water, with two views side by side: the hill from the side with the water level, and the hill from above with the shoreline drawn for each level reached so far, so the contour map builds up as the water rises.",
+    "unit": "sci.planet-earth.landforms"
+   },
+   {
+    "kind": "maths",
+    "t": "Counting lines to find a height",
+    "text": "On a printed map, the gap in height between one contour line and the next is always the same on that sheet. It is called the contour interval, and it is printed in the margin. On many walking maps it is 10 or 20 metres. To find how high a hill is, count the lines from the bottom to the top and multiply.\n\nYour model has an interval of 1 cm. You can give it a pretend scale to turn it into a real hill.",
+    "worked": [
+     {
+      "t": "Lines from the foot of Kavya's hill to the top",
+      "eq": "5 lines"
+     },
+     {
+      "t": "She says 1 cm of height stands for 20 m",
+      "eq": "interval = 20 m"
+     },
+     {
+      "t": "Height of the hill",
+      "eq": "5 × 20 = 100 m, and a little more for the cap above the last line"
+     },
+     {
+      "t": "On the steep side, 4 lines are crossed in 2 cm on the map. On the gentle side, 4 lines take 8 cm",
+      "eq": "the same climb in a quarter of the distance"
+     }
+    ],
+    "ask": [
+     {
+      "q": "A map has a contour interval of 20 m. A path crosses 7 lines going up. How much height does a walker gain?",
+      "a": "About 140 m.",
+      "hint": "7 lots of 20."
+     },
+     {
+      "q": "Two paths go to the same hilltop. Path A crosses the lines where they are close together. Path B crosses where they are far apart. Which is longer, and which is easier on the legs?",
+      "a": "Path B is longer and gentler. Path A is shorter and steeper. Both climb the same height.",
+      "hint": "Close lines mean steep ground."
+     }
+    ],
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M30 40Q30 14 70 12Q150 10 170 40Q172 68 76 68Q30 66 30 40Z"
+      ],
+      [
+       "thin",
+       "M40 40Q40 22 70 20Q126 20 138 40Q140 60 76 60Q40 58 40 40Z"
+      ],
+      [
+       "thin",
+       "M50 40Q50 30 70 28Q100 30 106 40Q106 52 74 52Q50 50 50 40Z"
+      ],
+      [
+       "cut",
+       "M24 40L56 40M52.9 41.7L56 40L52.9 38.3"
+      ],
+      [
+       "cut",
+       "M178 44L104 42M107.1 40.4L104 42L107 43.8"
+      ]
+     ],
+     "text": [
+      [
+       16,
+       30,
+       "A"
+      ],
+      [
+       184,
+       34,
+       "B"
+      ],
+      [
+       70,
+       43,
+       "top"
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "people",
+    "who": "Marie Tharp (1920 to 2006), geologist and mapmaker, United States",
+    "t": "The woman who drew the floor of the sea",
+    "text": "The hardest land to map is land nobody can see: the bottom of the ocean. In the 1950s, research ships crossed the Atlantic sending sound pulses down and timing the echo. A long wait meant deep water. Marie Tharp, working in New York, turned thousands of these numbers into drawings of the sea floor, height by height, much as you turned slices into a hill. In those years women were not allowed to work on the ships, so she drew from numbers that her colleague Bruce Heezen and others brought back.\n\nHer drawings showed a huge range of mountains running down the middle of the Atlantic, with a deep crack along its top. She saw what the crack meant: the sea floor was pulling apart there. That fitted an idea called continental drift, which most geologists then laughed at. Heezen first brushed her finding aside as \"girl talk\". Then a map of undersea earthquakes was laid over her drawing, and the earthquakes lay along her crack. Their map of the North Atlantic floor came out in 1957.\n\nMarie Tharp was right. The ground under the oceans and the continents does move, and her maps helped the world to see it. Even now, most of the sea floor has not been mapped in fine detail.",
+    "credit": "Marie Tharp, whose name was left off or placed second for many years on work that rested on her drawings."
+   }
+  ],
+  "try_next": "Make a map before you make the land. Draw a contour map of an island with two hills and a valley between them. Give it to someone else with a lump of clay, and ask them to build the island from the map alone. Does it match the island in your head?",
+  "after": "You can now read height from a flat map: where the ground is steep, where it is gentle, and how high the top is. You have made the map from the land and the land from the map. Here is a question to ask at home. If rain fell on your hill, which way would the water run, and how could you tell from the contour lines alone?",
+  "topics": [
+   "sci.planet-earth",
+   "math.shapes-3d",
+   "math.length"
+  ],
+  "words": [
+   "map",
+   "landform",
+   "solid",
+   "mountain"
+  ]
+ },
+ {
+  "id": "rivermap",
+  "name": "Map the Kaveri from the hills to the sea",
+  "level": 4,
+  "idea": "A river is a long, joined-up place. Hills, forests, farms, cities and the sea are tied together by the water, and what happens upstream arrives downstream.",
+  "need": "three sheets of paper taped side by side into a long strip, a pencil, colour pencils (blue, green, red and brown), a ruler, an atlas or a printed map of South India that shows rivers, a notebook",
+  "about": "You will draw the whole journey of one real river, the Kaveri, on a long strip: the land the water crosses, the living beings and people along the banks, what harms the river, and who looks after it. It takes three sittings of about 40 minutes. The Kaveri is argued over, and this project does not take a side: you will set down what different people say. At the end you will start the same map for the water nearest your own home. If you visit any river or lake, go with a grown-up and stay back from the edge.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "soft",
+     "M6 34L20 8L34 34Z"
+    ],
+    [
+     "thin",
+     "M24 26Q50 44 80 36Q110 28 136 42Q160 52 182 40"
+    ],
+    [
+     "thin",
+     "M60 12Q70 28 80 36"
+    ],
+    [
+     "thin",
+     "M110 66Q118 48 136 42"
+    ],
+    [
+     "soft",
+     "M182 20h14v44h-14Z"
+    ]
+   ],
+   "text": [
+    [
+     20,
+     46,
+     "hills"
+    ],
+    [
+     100,
+     78,
+     "one river, many places"
+    ],
+    [
+     189,
+     74,
+     "sea"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Find the river. In the atlas, find the south of India. Put your finger on Kodagu, in the hills of south-west Karnataka. Follow the blue line east and south-east: past Mysuru, down into Tamil Nadu, past Erode and Tiruchirappalli, through the Thanjavur delta, to the Bay of Bengal. Notice something odd. The river begins quite near the Arabian Sea on the west coast, yet flows all the way across to the east coast. Why? Keep that question.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M30 24Q60 40 96 34Q130 30 150 46Q168 56 184 50"
+      ],
+      [
+       "fill",
+       "M27.6 24a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0"
+      ],
+      [
+       "fill",
+       "M181.6 50a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0"
+      ],
+      [
+       "thin",
+       "M14 6Q6 40 22 74"
+      ],
+      [
+       "thin",
+       "M190 10Q198 44 186 74"
+      ]
+     ],
+     "text": [
+      [
+       40,
+       14,
+       "Kodagu"
+      ],
+      [
+       170,
+       40,
+       "delta"
+      ],
+      [
+       30,
+       78,
+       "west coast"
+      ],
+      [
+       172,
+       78,
+       "east coast"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Draw the line of the river. Lay your strip sideways. The left end is the west, where the hills are. The right end is the sea. Draw the Kaveri as a blue line wandering from left to right, thin at first and wider as it goes. Use a scale of 1 cm for 10 km: the river is about 800 km long, so your line should be about 80 cm long, bends included. Lightly mark where Karnataka ends and Tamil Nadu begins.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M6 22h62v36h-62Z"
+      ],
+      [
+       "paper",
+       "M68 22h62v36h-62Z"
+      ],
+      [
+       "paper",
+       "M130 22h62v36h-62Z"
+      ],
+      [
+       "thin",
+       "M12 34Q40 50 70 40Q100 30 130 44Q160 54 186 42"
+      ]
+     ],
+     "text": [
+      [
+       37,
+       16,
+       "sheet 1"
+      ],
+      [
+       99,
+       16,
+       "sheet 2"
+      ],
+      [
+       161,
+       16,
+       "sheet 3"
+      ],
+      [
+       100,
+       74,
+       "1 cm = 10 km"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Add the places. From the atlas, mark these along the line, in order. Talakaveri, where the river begins in the Brahmagiri hills. The Krishna Raja Sagara dam near Mysuru. The island town of Srirangapatna. The Shivanasamudra falls. The Hogenakkal falls, where the river enters Tamil Nadu. The Mettur dam. Erode. Tiruchirappalli, where the river splits round Srirangam island into the Kaveri and the Kollidam. The Kallanai dam. Thanjavur. Poompuhar, at the sea.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Talakaveri",
+      "KRS dam",
+      "Srirangapatna",
+      "Shivanasamudra",
+      "Hogenakkal",
+      "Mettur",
+      "Erode",
+      "Tiruchirappalli",
+      "Kallanai",
+      "Thanjavur",
+      "Poompuhar"
+     ],
+     "wide": 0
+    }
+   },
+   {
+    "t": "Add the rivers that join. A big river is fed by smaller ones, called tributaries. Draw them coming in from the sides and name them: the Hemavati and the Kabini in Karnataka (the Kabini begins in Wayanad, in Kerala), then the Bhavani, the Noyyal and the Amaravati in Tamil Nadu. All the land whose rain ends up in the Kaveri is called the river's basin. Shade it lightly. Four states and territories share it: Karnataka, Tamil Nadu, Kerala and Puducherry.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M10 40Q50 52 100 42Q150 34 190 44"
+      ],
+      [
+       "thin",
+       "M40 10Q46 34 52 46"
+      ],
+      [
+       "thin",
+       "M70 76Q76 56 84 46"
+      ],
+      [
+       "thin",
+       "M120 8Q124 26 128 38"
+      ],
+      [
+       "thin",
+       "M150 74Q154 54 160 38"
+      ]
+     ],
+     "text": [
+      [
+       26,
+       10,
+       "Hemavati"
+      ],
+      [
+       58,
+       76,
+       "Kabini"
+      ],
+      [
+       136,
+       10,
+       "Bhavani"
+      ],
+      [
+       170,
+       76,
+       "Amaravati"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Draw the slope underneath. Below the river line, draw the same journey from the side. Start high on the left, drop steeply through the hills and over the falls, then flatten out and creep to the sea. The source is more than 1,200 metres above the sea. By Tiruchirappalli the river is less than 100 metres above the sea, with well over 100 km still to go.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M14 14Q30 16 44 34Q60 50 96 56Q140 62 186 64"
+      ],
+      [
+       "thin",
+       "M10 66L190 66"
+      ]
+     ],
+     "text": [
+      [
+       30,
+       8,
+       "source"
+      ],
+      [
+       60,
+       30,
+       "falls"
+      ],
+      [
+       130,
+       50,
+       "plains"
+      ],
+      [
+       170,
+       58,
+       "delta"
+      ],
+      [
+       100,
+       78,
+       "the river, from the side"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Add who lives here. In green, draw and name some of the living beings along the river. Elephants and hornbills in the Kodagu forests. Smooth-coated otters, who fish in family groups. The humpback mahseer, a huge golden fish who lives in this river basin and nowhere else on Earth. Mugger crocodiles and nesting birds on the islands of Ranganathittu. Then the people: coffee growers in Kodagu, fishers in round coracle boats at Hogenakkal, paddy farmers of the delta, and the people of Mysuru and Bengaluru, who drink this water.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "elephants",
+      "otters",
+      "humpback mahseer",
+      "crocodiles",
+      "storks and ibises",
+      "coffee growers",
+      "coracle fishers",
+      "paddy farmers",
+      "city families"
+     ],
+     "wide": 0
+    }
+   },
+   {
+    "t": "Add what harms the river, in red, and who looks after it, in brown. Harm: dams that hold back water and the sand it carries; sand dug from the river bed; sewage from towns; dye-factory waste, which badly damaged the Noyyal near Tiruppur; forest cut down in the hills; in dry years, very little water reaching the sea. Care: the sacred groves of Kodagu, called devarakadu, which villages have protected for generations; farmers who clear their shared channels together, an old custom called kudimaramathu; scientists and fishers working to keep the mahseer alive; families who thank the river each year at Aadi Perukku.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M10 40Q50 52 100 42Q150 34 190 44"
+      ],
+      [
+       "red",
+       "M60 36L60 58"
+      ],
+      [
+       "red",
+       "M132 28L132 48"
+      ],
+      [
+       "soft",
+       "M23 24a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
+      ],
+      [
+       "soft",
+       "M159 60a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
+      ]
+     ],
+     "text": [
+      [
+       60,
+       70,
+       "dam"
+      ],
+      [
+       132,
+       22,
+       "waste"
+      ],
+      [
+       30,
+       10,
+       "grove"
+      ],
+      [
+       166,
+       76,
+       "channel care"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Begin your own river. Which water is nearest to your home: a river, a stream, a lake, a tank, a canal? With a grown-up, find it on a map. Where does that water come from, and where does it go? Draw a first strip for it, with whatever you can find out. Leave blank spaces and write \"to find out\" in them.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Name of my water: ______",
+      "It comes from: ______",
+      "It goes to: ______",
+      "Who lives in and beside it: ______",
+      "To find out: ______"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "The line and the land",
+    "text": "Find the Kaveri in the atlas, draw the river line to scale, add the places and the joining rivers, and draw the slope underneath.",
+    "wait": "Ask at home: has anyone in the family seen the Kaveri? Where?"
+   },
+   {
+    "day": 2,
+    "t": "Who lives here",
+    "text": "Add the animals, plants and people in green. Read the history and the argument about sharing the water, and write one sentence for each point of view at the bottom of the strip."
+   },
+   {
+    "day": 3,
+    "t": "Harm, care and your own water",
+    "text": "Add the harm in red and the care in brown. Then begin the strip for the water nearest your home."
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "How a river carves, carries and builds",
+    "text": "Fast water is strong. In the hills, where the ground is steep, the Kaveri runs fast enough to roll stones along the bed, and the stones grind the rock beneath them. Over a very long time this cuts valleys and gorges. Where the river drops over a hard ledge of rock, there is a waterfall, as at Shivanasamudra and Hogenakkal.\n\nSlow water is weak. On the plains the slope is gentle, the river slows, and first the pebbles, then the sand, and at last the fine mud sink to the bed. Where the river meets the sea, the water almost stops, and nearly everything left is dropped. That dropped mud and sand, built up flood after flood, is the delta. The rich soil of Thanjavur's paddy fields is, grain by grain, worn-down rock of the Western Ghats.\n\nNow the question you kept. The Kaveri rises close to the west coast but flows east because the land of South India tilts. The Western Ghats stand high along the western edge, and from there the ground slopes down to the east all the way to the Bay of Bengal. Water goes downhill, and that settles the river's direction. A dam changes this old work: it holds back sand and mud as well as water, so less of both reaches the delta.",
+    "pic": {
+     "k": "anim",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M14 14Q30 16 44 34Q60 50 96 56Q140 62 186 64"
+      ],
+      [
+       "thin",
+       "M10 66L190 66"
+      ],
+      [
+       "fill",
+       "M11.8 13a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+      ]
+     ],
+     "text": [
+      [
+       40,
+       10,
+       "fast: carves"
+      ],
+      [
+       120,
+       46,
+       "slow: drops sand"
+      ],
+      [
+       176,
+       76,
+       "delta"
+      ]
+     ],
+     "moves": [
+      {
+       "item": 2,
+       "path": "M14 13Q30 15 44 33Q60 49 96 55Q140 61 186 63",
+       "dur": 7,
+       "loop": true
+      }
+     ],
+     "caption": "A river is drawn from the side, steep on the left and nearly flat on the right. A grain of sand rides down the steep part quickly, slows on the flat plain, and comes to rest at the right-hand end, where the delta builds up."
+    },
+    "unit": "sci.water.rivers"
+   },
+   {
+    "kind": "maths",
+    "t": "How steep is a river?",
+    "text": "Your strip has two scales. Along the strip, 1 cm stands for 10 km. For the height drawing underneath you need a different scale, or the hills would be too small to see: try 1 cm for 200 m. Using a bigger scale for height than for length is normal in such drawings. The honest thing is to say so on the map.\n\nA river's slope is how much it drops for each kilometre it travels.",
+    "worked": [
+     {
+      "t": "Drop from the source to the sea, in round numbers",
+      "eq": "about 1,200 m"
+     },
+     {
+      "t": "Length of the river",
+      "eq": "about 800 km"
+     },
+     {
+      "t": "Average drop for each kilometre",
+      "eq": "1,200 ÷ 800 = 1.5 m"
+     },
+     {
+      "t": "But in the delta, the last 100 km drop less than 100 m",
+      "eq": "less than 1 m for each kilometre"
+     }
+    ],
+    "ask": [
+     {
+      "q": "If the average is 1.5 m for each kilometre, but the delta is much flatter than that, what must be true of the hill part of the river?",
+      "a": "It must be much steeper than 1.5 m for each kilometre. An average hides the steep part and the flat part.",
+      "hint": "Some parts are below the average, so others must be above it."
+     },
+     {
+      "q": "On your strip, Mettur is about 45 cm from the source along the river line. About how many kilometres is that?",
+      "a": "About 450 km.",
+      "hint": "1 cm stands for 10 km."
+     }
+    ]
+   },
+   {
+    "kind": "history",
+    "t": "A dam that has worked for a very long time",
+    "when": "about 2,000 years ago to today",
+    "text": "Just below Tiruchirappalli, a long, low wall of stone lies across the Kaveri. This is the Kallanai, which means stone dam in Tamil. It does not store a lake of water. It turns part of the river's flow into channels that spread across the delta, so that fields far from the river can grow rice.\n\nTamil tradition and many historians say the Kallanai was first built in the time of the Chola king Karikala, roughly 2,000 years ago, though the exact date is not certain. That would make it one of the oldest water works in the world that is still in use. The kings are remembered. The stone workers and the farmers who dug and cleared the channels, year after year, are not named anywhere.\n\nIn the 1800s British engineers repaired and changed the dam. One of them, Arthur Cotton, studied how its builders had founded a heavy stone wall on a bed of loose sand, and used what he learnt in his own dams on other rivers.\n\nAt the river's mouth stood Poompuhar, also called Kaveripattinam, a busy Chola port praised in old Tamil poems. Much of the old town now lies under sand and sea."
+   },
+   {
+    "kind": "people",
+    "who": "The people and other living beings of the Kaveri basin",
+    "t": "Whose water is it?",
+    "text": "More people want the Kaveri's water than the river can give in a dry year. Agreements on sharing were signed in 1892 and 1924, when Mysore was a kingdom and Madras a British province. As the years passed, the two sides came to disagree about what those agreements meant and whether they still held. The dispute went to a tribunal set up in 1990, which gave its final decision in 2007. In 2018 the Supreme Court of India changed the shares a little and ordered a body to be set up to manage the river. People still disagree, most sharply when the rains fail.\n\nHere are some of the views, and none is foolish. Farmers in Karnataka say the river rises in their land, and that for a long time the old agreements kept them from using it. Farmers in the Tamil Nadu delta say their families have watered fields from this river for some two thousand years, and their crops fail when the flow is held back. People in Bengaluru and other growing cities need drinking water. Ecologists point out that otters, fish, the delta and the sea also need water to keep flowing, and they have no voice in a court.\n\nOne of those without a voice is the humpback mahseer. Anglers had known this great fish for well over a century, yet scientists only matched the fish to a proper scientific name in 2018. The name, Tor remadevii, honours K. Rema Devi, a scientist who studied India's freshwater fish. In the same year the humpback mahseer was listed as critically endangered: very close to dying out.",
+    "credit": "The delta's farm workers, the river's fishers, and the animals and plants of the river, who are seldom at the table when the water is divided."
+   }
+  ],
+  "try_next": "Follow one drop. Choose a raindrop that falls at Talakaveri in July. Write or draw the drop's journey as a story in ten steps: which dam holds the drop back, which channel takes it, whose field or tap or gills it passes through, and whether it reaches the sea at all.",
+  "after": "You can now read a river as one joined place, from source to sea, and show on one map the land, the life, the harm and the care. You have also set out an argument fairly, with more than one side. Here is a question to ask at home. Where does our own dirty water go when it leaves the house, and who lives downstream of us?",
+  "topics": [
+   "sci.water",
+   "sci.planet-earth",
+   "sci.environment",
+   "sci.india"
+  ],
+  "words": [
+   "river",
+   "landform",
+   "map",
+   "conserving",
+   "caring",
+   "heritage"
+  ]
+ },
+ {
+  "id": "timemap",
+  "name": "A time map of your street",
+  "level": 4,
+  "idea": "A place changes. A set of maps of the same street at different times shows what came, what went and what stayed, and the people who remember are the best archive you have.",
+  "need": "paper (four sheets, tracing paper or butter paper if you can), a pencil, colour pencils, a notebook, two or three older people who have known your street or village for a long time, any old photographs the family will show you, a grown-up to walk the street with you",
+  "about": "You will draw your street as it is today, then ask elders how it looked when they were young, and draw it again for about 25, 50 and 100 years ago. You will mark what you are sure of and what you are guessing. It takes five short sittings over a week or two, because people need time to remember and to find photographs. Walk the street with a grown-up and stay on the footpath.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M20 8h90v44h-90Z"
+    ],
+    [
+     "paper",
+     "M50 18h90v44h-90Z"
+    ],
+    [
+     "paper",
+     "M80 28h90v44h-90Z"
+    ],
+    [
+     "thin",
+     "M86 52L164 52"
+    ],
+    [
+     "soft",
+     "M92 36h16v12h-16Z"
+    ],
+    [
+     "soft",
+     "M134 42a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+    ]
+   ],
+   "text": [
+    [
+     40,
+     16,
+     "1926"
+    ],
+    [
+     70,
+     26,
+     "1976"
+    ],
+    [
+     125,
+     66,
+     "today"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Map the street as it is today. With a grown-up, walk about 100 steps of your street, or the lane round your home. Draw the road as two lines along the page. Mark every building, shop, tree, well, tap, temple, mosque, church, wall and empty plot, each in its place, with a name. Put today's date on it. This is your base map.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M10 50L190 50M10 62L190 62"
+      ],
+      [
+       "soft",
+       "M20 28h26v20h-26Z"
+      ],
+      [
+       "soft",
+       "M56 34h18v14h-18Z"
+      ],
+      [
+       "soft",
+       "M92 38a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+      ],
+      [
+       "soft",
+       "M130 24h40v24h-40Z"
+      ],
+      [
+       "soft",
+       "M40 64h30v12h-30Z"
+      ]
+     ],
+     "text": [
+      [
+       33,
+       22,
+       "flats"
+      ],
+      [
+       65,
+       28,
+       "shop"
+      ],
+      [
+       100,
+       24,
+       "neem"
+      ],
+      [
+       150,
+       18,
+       "school"
+      ],
+      [
+       100,
+       78,
+       "today"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Look for clues that are still standing. Some things carry their age with them. A date carved over a door or on a foundation stone. A very thick tree. An old well or pump. A house built in an older style, with a tiled roof or a pillared verandah. The name of the street itself: Tank Bund Road, Mill Street, Agraharam, Old Tollgate. Write each clue on the base map.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "a date on a building: ______",
+      "the oldest tree: ______",
+      "an old well, pump or tank: ______",
+      "what the street's name tells: ______"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Ask the elders. Choose two or three older people: a grandparent, a neighbour, the oldest shopkeeper. Ask each one alone, so that one memory does not steer another. Take your base map. Ask: \"When you were my age, what stood here? What was this road made of? Where did children play? Where did water come from? What is gone that you miss?\" Write their words down. Write the year they are talking about.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M52 26a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+      ],
+      [
+       "thin",
+       "M60 34L60 56"
+      ],
+      [
+       "soft",
+       "M121 24a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
+      ],
+      [
+       "thin",
+       "M130 33L130 56"
+      ],
+      [
+       "paper",
+       "M84 40h24v16h-24Z"
+      ]
+     ],
+     "text": [
+      [
+       60,
+       70,
+       "you ask"
+      ],
+      [
+       130,
+       70,
+       "she remembers"
+      ],
+      [
+       96,
+       34,
+       "the map"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Hunt for pictures. Ask to see old photographs: weddings, festivals, a child on a tricycle. Look past the people at what is behind them. A road with no cars. A field where the flats are. A tree, smaller. Ask who took the picture and when. Never take a photograph away: copy what you see into your notebook, or ask a grown-up to take a picture of it.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M60 8h80v56h-80Z"
+      ],
+      [
+       "soft",
+       "M92 34a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+      ],
+      [
+       "thin",
+       "M100 42L100 58"
+      ],
+      [
+       "thin",
+       "M64 44Q80 30 92 44"
+      ],
+      [
+       "soft",
+       "M118 50L126 28L134 50Z"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       76,
+       "look behind the people"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Draw the older maps. Trace the road from your base map on to three new sheets. Label them: about 25 years ago, about 50 years ago, about 100 years ago. On each, draw what you learnt. Use three kinds of line. A solid line for what two people or a photograph agree on. A dotted line for what only one person said. A question mark where people disagreed, or where nobody knows. The oldest map may be mostly dotted lines and blank space. Leave it so.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M10 50L190 50M10 62L190 62"
+      ],
+      [
+       "soft",
+       "M20 28h26v20h-26Z"
+      ],
+      [
+       "fold",
+       "M56 34h18v14h-18Z"
+      ],
+      [
+       "soft",
+       "M95 38a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+      ],
+      [
+       "fold",
+       "M124 20h52v28h-52Z"
+      ]
+     ],
+     "text": [
+      [
+       33,
+       22,
+       "house"
+      ],
+      [
+       65,
+       28,
+       "shop?"
+      ],
+      [
+       100,
+       24,
+       "neem"
+      ],
+      [
+       150,
+       36,
+       "paddy field"
+      ],
+      [
+       100,
+       78,
+       "about 50 years ago"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Read across time. Lay the four maps in a row, or stack the tracing papers and look through them. What is on every map? That is the oldest thing in your street, and it may well be a tree. What appeared between one map and the next? What vanished? Did water move: a well closed, a tank filled in, pipes laid?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "On every map: ______",
+      "New since 25 years ago: ______",
+      "Gone since 50 years ago: ______",
+      "Where water came from, then and now: ______"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Take the maps back. Show all four to the people who helped you. They will correct you, argue with each other and remember more. Fix the maps. Write on each one the names of the people whose memories made it. Then draw one more: the street 20 years from now, as you hope it will be.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M10 50L190 50M10 62L190 62"
+      ],
+      [
+       "soft",
+       "M32 36a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+      ],
+      [
+       "soft",
+       "M72 36a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+      ],
+      [
+       "soft",
+       "M112 36a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+      ],
+      [
+       "soft",
+       "M152 36a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       16,
+       "20 years from now?"
+      ],
+      [
+       100,
+       78,
+       "your hope, drawn as a map"
+      ]
+     ]
+    }
+   }
+  ],
+  "print": [
+   {
+    "t": "Questions to ask an elder. Cut out and take with you.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "How old were you then, and what year was it?",
+      "What stood where my home is now?",
+      "What was the road made of? What travelled on it?",
+      "Where did your water come from?",
+      "Where did children play?",
+      "Which trees were here? Are any still alive?",
+      "What is gone that you miss?",
+      "What is better now?",
+      "Who else should I ask?"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "The base map",
+    "text": "Walk the street with a grown-up and draw it as it is today. Note the clues that are still standing.",
+    "wait": "Ask two or three elders when they have time to talk."
+   },
+   {
+    "day": 2,
+    "t": "First interviews",
+    "text": "Talk to one or two elders, each alone, with your base map and the question cards. Write their words and the years.",
+    "wait": "Ask them to look for old photographs."
+   },
+   {
+    "day": 3,
+    "t": "Pictures and one more voice",
+    "text": "Look at the old photographs. Talk to one more person, if you can someone whose life in the street was different: a shopkeeper, a person who has worked in the homes there, someone who moved in from elsewhere."
+   },
+   {
+    "day": 4,
+    "t": "Draw the three older maps",
+    "text": "Trace the road three times and draw each time layer with solid lines, dotted lines and question marks."
+   },
+   {
+    "day": 5,
+    "t": "Take them back",
+    "text": "Show the maps to your elders, mend them, write the names of everyone who helped, and draw the street 20 years from now."
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "Memory is rebuilt each time it is used",
+    "text": "A memory is not a photograph kept in a drawer. Each time a person remembers, the brain builds the scene again from pieces, and fills the gaps with what seems likely. That is why two honest people can remember the same street differently.\n\nIn 1974 the psychologists Elizabeth Loftus and John Palmer showed people a film of two cars colliding. Later they asked some of them how fast the cars were going when they \"hit\" each other, and asked others how fast they were going when they \"smashed into\" each other. The people who heard \"smashed\" gave higher speeds. A week later, more of them said they had seen broken glass. There was no broken glass in the film. One word in a question had changed the memory.\n\nSo a careful mapper of the past does three things. She asks open questions (\"what stood here?\") and not leading ones (\"was there a big tank here?\"). She asks people separately. And she checks memory against things that do not change their story: a dated stone, a photograph, a printed map. Where the checks are missing, she draws a dotted line. Your dotted lines are a strength of your map.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M20 30L180 30"
+      ],
+      [
+       "fill",
+       "M37.4 30a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0"
+      ],
+      [
+       "fill",
+       "M97.4 30a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0"
+      ],
+      [
+       "fill",
+       "M157.4 30a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0"
+      ],
+      [
+       "thin",
+       "M40 30L70 58M100 30L70 58"
+      ],
+      [
+       "fold",
+       "M160 30L140 58"
+      ]
+     ],
+     "text": [
+      [
+       40,
+       20,
+       "elder 1"
+      ],
+      [
+       100,
+       20,
+       "photo"
+      ],
+      [
+       160,
+       20,
+       "elder 2"
+      ],
+      [
+       70,
+       70,
+       "both agree: solid line"
+      ],
+      [
+       150,
+       70,
+       "one voice: dotted"
+      ]
+     ]
+    },
+    "unit": "sci.mind.thinking-and-memory"
+   },
+   {
+    "kind": "maths",
+    "t": "How long ago was that?",
+    "text": "An elder will not say \"62 years ago\". She will say \"when I was about eight\". To place her memory on the right map, you need her birth year and one subtraction, then another.\n\nA timeline helps. Draw a line 10 cm long and let each centimetre stand for 10 years. That is a scale, just like the scale on a map, but for time.",
+    "worked": [
+     {
+      "t": "Lakshmi paati was born in",
+      "eq": "1958"
+     },
+     {
+      "t": "She remembers the street when she was 8",
+      "eq": "1958 + 8 = 1966"
+     },
+     {
+      "t": "If this year is 2026, that was",
+      "eq": "2026 − 1966 = 60 years ago"
+     },
+     {
+      "t": "So her memory goes on the map labelled",
+      "eq": "about 50 years ago, with the year 1966 written on it"
+     }
+    ],
+    "ask": [
+     {
+      "q": "Joseph thatha says the big neem tree was planted the year his daughter was born, and she is now 41. If this year is 2026, when was the tree planted, and on which of your maps does she first appear?",
+      "a": "In 1985. She appears on the map for about 25 years ago and on today's map, and not on the older two.",
+      "hint": "2026 take away 41."
+     },
+     {
+      "q": "On a timeline where 1 cm stands for 10 years, how far apart are 1926 and 2026?",
+      "a": "10 cm, because 100 years is ten tens.",
+      "hint": "How many tens in 100?"
+     }
+    ],
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M20 40L180 40"
+      ],
+      [
+       "thin",
+       "M20 36L20 44M36 36L36 44M52 36L52 44M68 36L68 44M84 36L84 44M100 36L100 44M116 36L116 44M132 36L132 44M148 36L148 44M164 36L164 44M180 36L180 44"
+      ],
+      [
+       "fill",
+       "M81.4 40a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0"
+      ],
+      [
+       "fill",
+       "M177.4 40a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0"
+      ]
+     ],
+     "text": [
+      [
+       20,
+       58,
+       "1926"
+      ],
+      [
+       84,
+       58,
+       "1966"
+      ],
+      [
+       180,
+       58,
+       "2026"
+      ],
+      [
+       84,
+       26,
+       "paati, aged 8"
+      ],
+      [
+       180,
+       26,
+       "today"
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "history",
+    "t": "The lake under the bus station",
+    "when": "the last 150 years",
+    "text": "Cities keep their old shapes hidden in plain sight. In the middle of Bengaluru is the city's main bus station, Kempegowda Bus Station, which most people call Majestic. Buses stand where there was once a wide lake, Dharmambudhi. The lake was part of a chain of lakes, built over centuries, that caught the rain and passed it from one to the next. Over the last century the lake dried, was filled in and was built over. Low ground stays low. In very heavy rain, water still runs towards places like this, because the slope is still there even when the lake has been forgotten.\n\nNames are clues to this kind of history. A street called Tank Road or Lake View where no lake can be seen, a place called Eri or Kere or Talab or Pukur, tells you that water once stood there.\n\nNames of whole cities change too. Bombay became Mumbai in 1995, Madras became Chennai in 1996, Calcutta became Kolkata in 2001 and Bangalore became Bengaluru in 2014. Each change was argued over. A name on a map is a choice about whose word for the place counts."
+   },
+   {
+    "kind": "people",
+    "who": "Harini Nagendra, ecologist, Bengaluru, and Urvashi Butalia, writer and publisher, Delhi",
+    "t": "Two women who listened",
+    "text": "Harini Nagendra is an ecologist in Bengaluru. To understand how her city's lakes and trees had changed, she and her colleagues put old maps, records and photographs beside long talks with people who had lived near the lakes for many years: fishers, farmers, grazers, washerfolk. The old papers showed where the water was. The people told her what the lakes were for and who lost most when they went. Her book Nature in the City came out in 2016. What you are doing in your street is the same method, on a small scale.\n\nUrvashi Butalia spent years listening to people who had lived through the Partition of India in 1947, especially women, children and Dalit families, whose stories the history books had mostly left out. Her book The Other Side of Silence came out in 1998. It showed that when you ask different people, you get a different history.\n\nRemember that for your own map. A street remembered only by the people who owned its houses is half a street.",
+    "credit": "The people whose memories are seldom asked for: women, workers, people who rent or serve in a street and do not own it, and the very old."
+   }
+  ],
+  "try_next": "Map one thing through time instead of the whole street. Choose water, or trees, or where children play, or what the street sounds like. Ask the same elders about that one thing alone, and draw four small maps of it side by side.",
+  "after": "You can now treat a place as something with a past, gather evidence from people, pictures and stones, and show honestly on a map how sure you are. Here is a question to ask at home. What is here today that you would want a child a hundred years from now to still find?",
+  "topics": [
+   "sci.community",
+   "sci.how-we-know",
+   "sci.mind",
+   "sci.india"
+  ],
+  "words": [
+   "neighbourhood",
+   "evidence",
+   "memory",
+   "heritage",
+   "map"
+  ]
+ },
+ {
+  "id": "oldmaps",
+  "name": "Whose map is it? Old maps, a peeled orange and a measured triangle",
+  "level": 5,
+  "idea": "No map is simply true. Every flat map of the round Earth must stretch something, and every map shows what its makers wanted to see. Reading a map well means asking who made it, how, and for whom.",
+  "need": "an orange or a sweet lime, a pen that writes on peel, an atlas or a world map (and a globe if you can borrow one), a stiff board or a big book, plain paper, tape, a long ruler, a pencil, a 10-metre string (from the pace project), an open ground with a tree or pole far across it, a grown-up, and a library book or a museum website with an old map of India or of your town",
+  "about": "This project has three parts over three sittings of about 45 minutes. You will flatten an orange peel to see why every world map is stretched. You will measure the distance to a far tree without walking there, the way the great surveys of India measured the land. And you will question an old map as a detective would. Along the way you will meet the Indian surveyors and mathematicians whose work filled the maps and whose names were mostly left off. Borders come up here too. On those, this project takes no side, and it says why.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "soft",
+     "M22 38a24 24 0 1 0 48 0a24 24 0 1 0 -48 0"
+    ],
+    [
+     "thin",
+     "M22 38Q46 48 70 38"
+    ],
+    [
+     "thin",
+     "M84 38L104 38"
+    ],
+    [
+     "paper",
+     "M116 38Q124 10 132 38Q124 66 116 38Z"
+    ],
+    [
+     "paper",
+     "M134 38Q142 10 150 38Q142 66 134 38Z"
+    ],
+    [
+     "paper",
+     "M152 38Q160 10 168 38Q160 66 152 38Z"
+    ],
+    [
+     "paper",
+     "M170 38Q178 10 186 38Q178 66 170 38Z"
+    ]
+   ],
+   "text": [
+    [
+     46,
+     76,
+     "round"
+    ],
+    [
+     150,
+     76,
+     "flat, with gaps"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Draw on the orange. With the pen, draw a line round the middle of the orange. That is your equator. Draw a small circle near the top and another of the same size on the equator. Draw a triangle somewhere between. Now peel the orange, trying to keep the peel in one piece or a few large pieces.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M72 38a28 28 0 1 0 56 0a28 28 0 1 0 -56 0"
+      ],
+      [
+       "thin",
+       "M72 38Q100 50 128 38"
+      ],
+      [
+       "thin",
+       "M95 18a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+      ],
+      [
+       "thin",
+       "M87 42a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+      ],
+      [
+       "thin",
+       "M112 26l8 10h-14Z"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       76,
+       "equator, circles, triangle"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Flatten the peel. Press the peel flat on the table. It will not go flat without splitting, and the splits open widest far from the equator. To fill the gaps you would have to stretch the peel, and then your top circle would be bigger than the one on the equator. A sheet of paper has the same trouble with the Earth. The mathematician Carl Friedrich Gauss proved in 1827 that it cannot be done: a ball's surface cannot be laid flat without stretching or tearing.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M20 40Q32 6 44 40Q32 74 20 40Z"
+      ],
+      [
+       "paper",
+       "M46 40Q58 6 70 40Q58 74 46 40Z"
+      ],
+      [
+       "paper",
+       "M72 40Q84 6 96 40Q84 74 72 40Z"
+      ],
+      [
+       "paper",
+       "M98 40Q110 6 122 40Q110 74 98 40Z"
+      ],
+      [
+       "paper",
+       "M124 40Q136 6 148 40Q136 74 124 40Z"
+      ],
+      [
+       "paper",
+       "M150 40Q162 6 174 40Q162 74 150 40Z"
+      ],
+      [
+       "thin",
+       "M20 40L174 40"
+      ]
+     ],
+     "text": [
+      [
+       190,
+       14,
+       "gaps"
+      ],
+      [
+       190,
+       43,
+       "none"
+      ],
+      [
+       190,
+       70,
+       "gaps"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Catch a world map stretching. Open the atlas at a flat map of the whole world. Find Greenland, near the top, and Africa. On many world maps they look about the same size. Now the numbers: Africa is about 30 million square kilometres, and Greenland a little over 2 million. Find India: about 3.3 million square kilometres. Is India drawn bigger than Greenland on your map, as it should be? If you have a globe, compare the same places there.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Africa: about 30 million sq km",
+      "India: about 3.3 million sq km",
+      "Greenland: about 2.2 million sq km",
+      "On my map, Greenland looks: bigger / smaller than India"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Set up a survey triangle. Go to an open ground with a grown-up. Pick a tree or pole far across it: that is T. Mark a point A with a stone. Stretch your 10-metre string from A, roughly side-on to the tree, and mark its other end B. The line AB is your baseline, the one length you really measure. Tape paper to the board and draw a line 10 cm long near the bottom. Label its ends a and b. Your scale is 1 cm for 1 metre.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M40 62L160 62M40 62L118 12M160 62L118 12"
+      ],
+      [
+       "fill",
+       "M37.6 62a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0"
+      ],
+      [
+       "fill",
+       "M157.6 62a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0"
+      ],
+      [
+       "soft",
+       "M113 10a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+      ]
+     ],
+     "text": [
+      [
+       34,
+       74,
+       "A"
+      ],
+      [
+       166,
+       74,
+       "B"
+      ],
+      [
+       100,
+       74,
+       "baseline 10 m"
+      ],
+      [
+       140,
+       10,
+       "tree T"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Sight from both ends. Stand at A. Hold the board flat and turn it until the drawn line ab points along the string towards B. Keep it still: your grown-up can hold it. Lay the ruler with its edge on point a, aim it at the tree like an arrow, and draw a long line. Walk to B. Turn the board until line ba points back along the string to A. Lay the ruler on point b, aim at the tree, and draw. The two lines cross. That crossing is the tree, t, on your map.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 8h140v64h-140Z"
+      ],
+      [
+       "thin",
+       "M60 60L140 60"
+      ],
+      [
+       "fold",
+       "M60 60L112 20M140 60L112 20"
+      ],
+      [
+       "fill",
+       "M58 60a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "fill",
+       "M138 60a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "red",
+       "M109 17L115 23M115 17L109 23"
+      ]
+     ],
+     "text": [
+      [
+       56,
+       70,
+       "a"
+      ],
+      [
+       144,
+       70,
+       "b"
+      ],
+      [
+       128,
+       18,
+       "t"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Read the distance, then check it. Measure from a to t in centimetres. That many metres is your answer for the distance from A to the tree. You have measured a distance without walking it. Now walk it, with the string or your pace number, and compare. If you have a protractor, measure the three angles of your paper triangle and add them.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "a to t on paper: ___ cm, so A to tree: ___ m",
+      "A to tree, measured on the ground: ___ m",
+      "the difference: ___ m",
+      "the three angles add up to: ___ degrees"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Question an old map. With a grown-up, find an old map of India or of your town in a library book or on a museum's website. Use the question cards. Look hardest at three things: what is in the centre, what is drawn in most detail, and what is left empty. An empty space on a map does not mean nothing was there. It means the mapmaker did not know, or did not care to show, who lived there.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Who made it? Who paid?",
+      "When?",
+      "Who was it for?",
+      "What is in the centre?",
+      "What is drawn with most care?",
+      "What is left blank?",
+      "Whose names for places are used?"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Give credit on your own maps. Take any map you have made in this stream. Add a small box: who measured, who held the string, who answered questions, whose memory or book you used. Then look at a printed map at home. Does it say who made it? Does it say who walked the ground?",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 6h140v62h-140Z"
+      ],
+      [
+       "thin",
+       "M40 40Q70 20 100 36Q130 50 160 30"
+      ],
+      [
+       "paper",
+       "M100 44h64v20h-64Z"
+      ]
+     ],
+     "text": [
+      [
+       132,
+       52,
+       "MADE BY"
+      ],
+      [
+       132,
+       60,
+       "Nila, Amma, Paati"
+      ],
+      [
+       100,
+       78,
+       "every map has makers"
+      ]
+     ]
+    }
+   }
+  ],
+  "print": [
+   {
+    "t": "Map detective cards. Ask these of any map, old or new.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Who made this map, and who paid for it?",
+      "When was it made?",
+      "Who was meant to use it, and for what?",
+      "What is in the centre? What is at the edge?",
+      "What is drawn in most detail: coasts, forts, roads, fields, forests?",
+      "What is left blank? Was it really empty?",
+      "Whose language and whose names are used?",
+      "What would a person living there have drawn differently?"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "The orange and the world map",
+    "text": "Draw on the orange, peel it, flatten it, and then compare Greenland, Africa and India on a flat world map and, if you can, on a globe.",
+    "wait": "Find an open ground and a grown-up for the next part."
+   },
+   {
+    "day": 2,
+    "t": "The survey triangle",
+    "text": "Lay the baseline, sight the tree from both ends, read the distance from your paper and check it on the ground."
+   },
+   {
+    "day": 3,
+    "t": "Whose map?",
+    "text": "Question an old map with the detective cards. Read about the surveyors. Add a credit box to your own maps."
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "Every flat map is wrong about something",
+    "text": "Your orange showed the problem. A map on paper can keep some things true, but never all of them at once. It can keep shapes and directions true, or sizes true, or some distances true. The mapmaker must choose.\n\nThe world map most people know was worked out by Gerardus Mercator in 1569, for sailors. On his map, a ship that keeps one compass direction follows a straight line, which is exactly what a sailor wants. The price is size. Lands far from the equator are drawn much too large, and the stretch grows the nearer you go to the poles. That is why Greenland looks as big as Africa, when Africa is really about 14 times larger. Countries near the equator, India among them, look smaller beside the far north than they are.\n\nOther maps keep sizes true and let shapes go: on an equal-area map, Africa and India are their right size and look pulled out of shape. Some people argue that such maps are fairer. Others answer that every choice misleads in some way, and that the honest course is to know which map you are holding and what it was made for. The only map with no stretch at all is a globe.",
+    "pic": {
+     "k": "slider",
+     "label": "How far from the equator a place is",
+     "min": 0,
+     "max": 85,
+     "start": 13,
+     "unit": "degrees",
+     "show": [
+      {
+       "at": [
+        0,
+        10
+       ],
+       "say": "Almost true size on Mercator's map. Kanyakumari is about 8 degrees from the equator and Chennai about 13."
+      },
+      {
+       "at": [
+        11,
+        37
+       ],
+       "say": "Drawn a little too big: up to about one and a quarter times as wide and as tall as it should be. Nearly all of India lies in this band."
+      },
+      {
+       "at": [
+        38,
+        55
+       ],
+       "say": "Drawn between one and a quarter and one and three quarter times as wide and as tall as it should be. Its area is two to three times too big."
+      },
+      {
+       "at": [
+        56,
+        65
+       ],
+       "say": "At 60 degrees, a place is drawn twice as wide and twice as tall as it should be: four times the true area. Southern Greenland begins here."
+      },
+      {
+       "at": [
+        66,
+        75
+       ],
+       "say": "Drawn between two and a half and four times as wide and as tall as it should be. At 70 degrees the area is nearly nine times too big."
+      },
+      {
+       "at": [
+        76,
+        85
+       ],
+       "say": "Drawn between four and eleven times too wide and too tall. The poles themselves cannot be shown on this map at all."
+      }
+     ],
+     "caption": "A slider moves a place from the equator towards the pole on Mercator's map. Near the equator the place is drawn at its true size. At 60 degrees it is drawn twice as wide and tall, and close to the pole many times too big."
+    },
+    "unit": "sci.planet-earth.maps-and-directions"
+   },
+   {
+    "kind": "maths",
+    "t": "One measured line, and the rest from angles",
+    "text": "You measured only one length on the ground: the baseline. Everything else came from directions. That is the whole trick of triangulation. If you know one side of a triangle and the angles at its two ends, the triangle can have only one shape and size, so the other two sides are fixed. You found them by drawing to scale. Surveyors find them by calculation.\n\nThen the trick repeats. A side you have just worked out becomes the baseline of the next triangle, and so on, triangle joined to triangle, across a whole country. A small mistake in the first baseline is carried into every triangle after it. So the surveyors measured their baselines with enormous care, over and over, and measured a fresh baseline every so often to check the chain.\n\nThe three angles inside any flat triangle add up to 180 degrees. Surveyors use this as a check on their own work. On the curved Earth, the angles of a very large triangle add up to a little more than 180 degrees, and the great surveys had to allow for that.",
+    "worked": [
+     {
+      "t": "Baseline AB on the ground",
+      "eq": "10 m"
+     },
+     {
+      "t": "Drawn at a scale of 1 cm for 1 m",
+      "eq": "ab = 10 cm"
+     },
+     {
+      "t": "Nila's two sight lines cross at t. She measures a to t",
+      "eq": "14 cm"
+     },
+     {
+      "t": "So from A to the tree is",
+      "eq": "14 m"
+     },
+     {
+      "t": "She measures the angles at a, b and t",
+      "eq": "62 + 73 + 45 = 180 degrees"
+     }
+    ],
+    "ask": [
+     {
+      "q": "Nila then uses the string and finds that A to the tree is really 15 m. How big is her error, and what could have caused it?",
+      "a": "1 metre. The board may have turned a little while she sighted, the ruler may not have pointed exactly at the tree, or the pencil lines were thick. Small errors in direction become bigger errors in distance.",
+      "hint": "Which part of the method depends on holding something still?"
+     },
+     {
+      "q": "A triangle has angles of 50 degrees and 60 degrees. What is the third?",
+      "a": "70 degrees.",
+      "hint": "All three add up to 180."
+     }
+    ],
+    "pic": {
+     "k": "anim",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M40 62L160 62"
+      ],
+      [
+       "fold",
+       "M40 62L118 12"
+      ],
+      [
+       "fold",
+       "M160 62L118 12"
+      ],
+      [
+       "soft",
+       "M113 10a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+      ],
+      [
+       "fill",
+       "M37 62a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ]
+     ],
+     "text": [
+      [
+       34,
+       74,
+       "A"
+      ],
+      [
+       166,
+       74,
+       "B"
+      ],
+      [
+       100,
+       74,
+       "measured: 10 m"
+      ],
+      [
+       60,
+       34,
+       "found"
+      ],
+      [
+       152,
+       34,
+       "found"
+      ]
+     ],
+     "moves": [
+      {
+       "item": 4,
+       "path": "M40 62H160H40",
+       "dur": 6,
+       "loop": true
+      }
+     ],
+     "caption": "A triangle is drawn with a tree at the top and a measured baseline of 10 metres along the bottom. A dot walks along the baseline from A to B and back. The two dashed sides, from each end of the baseline to the tree, are never walked: they are found from the directions."
+    },
+    "wish": "The child drags the tree to a new place. The two sight lines follow, the three angles are shown in degrees and always add up to 180, and the lengths of the two unwalked sides are worked out and shown."
+   },
+   {
+    "kind": "history",
+    "t": "The survey that measured a subcontinent",
+    "when": "1802 to the 1860s",
+    "text": "On 10 April 1802, near St Thomas Mount on the edge of Madras, a British army officer named William Lambton began measuring a baseline about 12 km long. From that one line, triangles were carried across South India and then north, year after year, until a chain of them ran from Kanyakumari to the Himalaya. This was the Great Trigonometrical Survey. After Lambton died in 1823, George Everest led it. The work went on for about seventy years.\n\nThe measuring was done with a few very heavy, very fine instruments, carried by teams of men over hills and through forests and floods. Towers were built on the flat plains so that one station could see the next. Most of the people who did this were Indians: flag carriers, porters, builders, instrument makers, and the mathematicians called computers who turned the angles into distances. Many fell ill with fevers and died. Very few of their names were kept.\n\nWhy was it done? There is more than one true answer. It was real science, and it measured the shape of the Earth more closely than had been done before. It was also paid for by the East India Company and then the British government of India, who wanted exact maps for moving armies, building roads and railways, and collecting tax on land. The same triangles served knowledge and conquest. Historians today tell it both ways, and both are right."
+   },
+   {
+    "kind": "people",
+    "who": "Radhanath Sikdar (1813 to 1870), mathematician, of Kolkata",
+    "t": "The computer and the highest mountain",
+    "text": "Radhanath Sikdar joined the Survey as a young man because he was unusually good at mathematics, and he rose to be its chief computer. In those days a computer was a person: someone who did long calculations by hand.\n\nSurveyors on the plains had sighted the far snow peaks of the Himalaya from many stations, more than 150 km away. Turning those sightings into heights is hard, because air bends light and the Earth curves. Around 1852, Sikdar's calculations showed that a peak listed only as Peak XV was higher than any mountain then measured. The Survey checked for years and announced it in 1856. In 1865 the peak was named Mount Everest, after George Everest.\n\nThe mountain already had names. Tibetans call the mountain Chomolungma. In Nepal the mountain is Sagarmatha. And how much of the credit belongs to Sikdar is argued. Some say he found the highest mountain on Earth. Others say it was the work of a whole team of observers and computers under Andrew Waugh, who led the Survey then. What is not in doubt is that his name is not on the mountain.",
+    "credit": "Radhanath Sikdar and the other Indian computers of the Survey, whose calculations stood behind results that were published under other names."
+   },
+   {
+    "kind": "people",
+    "who": "Nain Singh Rawat (born 1830), of Milam in the Johar valley, Kumaon",
+    "t": "The man who counted his steps to Lhasa",
+    "text": "North of the Himalaya lay Tibet, and Tibet's rulers did not allow the British in. The Survey of India wanted maps of it all the same. So it trained men from the Himalayan border valleys, who knew the mountain roads and the Tibetan language, to survey in secret. They were called the Pundits.\n\nNain Singh Rawat, of the Bhotia community of Milam village, is the best known. He was trained to walk with a pace of exactly the same length, uphill and down. He counted on a string of prayer beads that had 100 beads instead of the usual 108, sliding one bead for every hundred paces. He hid his notes inside a prayer wheel. Travelling in disguise with traders, he reached Lhasa in January 1866 and worked out where the city lay and how high it stood, partly by measuring the temperature at which water boiled. On later journeys he mapped a long stretch of the Tsangpo river and a great trade road across Tibet. This is the pace method from your park map, carried over well more than a thousand kilometres.\n\nFor years the reports gave only a code name. In 1877 the Royal Geographical Society in London gave him a gold medal. His cousin Kishen Singh and others made journeys as long.\n\nHow should we see this work? As a great feat of skill and courage: it was. As spying for an empire in a country that had closed its doors: it was that too. People in India, Tibet and Britain remember it differently.",
+    "credit": "Nain Singh Rawat, Kishen Singh and the other Pundits, who were for years named in reports only by initials and code names."
+   },
+   {
+    "kind": "history",
+    "t": "Other maps, other makers, and the trouble with borders",
+    "when": "before the surveys, and now",
+    "text": "Were there no maps in India before the British surveys? There were many, of a different kind. The historian Susan Gole spent years finding them, and in 1989 she published a book of Indian maps and plans made before European surveying: painted maps of pilgrim towns, plans of forts and canals, route maps, and maps of the whole cosmos made by Jain scholars. Most did not use a fixed scale. A temple might be drawn larger than a hill, because it mattered more to the people the map was for. Is that a worse map, or a map answering a different question?\n\nPeople still make their own maps today. Under India's Forest Rights Act of 2006, a village can claim the forest that its people have long used and cared for. To do that, villagers often walk their own boundaries and draw them, with the streams, hills and old trees that they know by name. Mendha Lekha, a Gond village in Gadchiroli in Maharashtra, was among the first to have such rights recognised, in 2009.\n\nLast, borders. Look at maps printed in different countries and you will find that some borders, including some of India's, are drawn in different places. Governments, and the people who live in those regions, hold many views on where the lines belong, and they hold them strongly. This project does not say who is right. It asks you to notice one thing you can check for yourself: a line on a map is a claim made by the mapmaker. Rivers, mountains and families lie on both sides of it."
+   }
+  ],
+  "try_next": "Chain your triangles. Use your first result, the line from A to the tree, as a new baseline, and find the distance to a second far object from its two ends. Then check that second distance on the ground. Is your error bigger the second time? What does that tell you about a chain of triangles 2,000 km long?",
+  "after": "You can now say why no flat map of the Earth is free of stretch, measure a distance you have not walked, and ask of any map who made it and for whom. You know some of the people whose work filled the maps of India. Here is a question to ask at home. If our family drew a map of this town, what would we put in the centre, and what would we forget?",
+  "topics": [
+   "sci.planet-earth",
+   "sci.how-we-know",
+   "sci.india",
+   "math.shapes-2d"
+  ],
+  "words": [
+   "map",
+   "direction",
+   "evidence",
+   "discovery",
+   "heritage",
+   "shape"
+  ]
+ },
+ {
+  "id": "visitormap",
+  "name": "Make a map for a visitor, test it, and make it better",
+  "level": 5,
+  "idea": "A map is a tool for one person with one need. The only way to know whether it works is to watch a real person use it, and then to change the map, not the person.",
+  "need": "paper, a pencil, colour pencils, a ruler, your pace number from the park project, your compass or another way to find north, a notebook, a watch or phone timer, two people who do not know the route to be your testers, a grown-up to walk with you and with each tester",
+  "about": "This is the last project of the stream, and it uses everything: the view from above, a key, landmarks, steps, scale, north, height, the people of a place and its history. You will choose a real visitor with a real need, make them a map of your place, watch a person use it without helping, and make a second, better version. It takes four sittings of about 40 minutes over a week. All walking is with a grown-up, on footpaths, and nobody reads a map while crossing a road.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M14 10h74v54h-74Z"
+    ],
+    [
+     "thin",
+     "M24 54L24 30L60 30L60 18"
+    ],
+    [
+     "paper",
+     "M112 10h74v54h-74Z"
+    ],
+    [
+     "thin",
+     "M122 54L122 30L158 30L158 18"
+    ],
+    [
+     "soft",
+     "M118 30a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+    ],
+    [
+     "soft",
+     "M154 30a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+    ],
+    [
+     "cut",
+     "M92 37L108 37M104.9 38.7L108 37L104.9 35.3"
+    ]
+   ],
+   "text": [
+    [
+     51,
+     74,
+     "version 1"
+    ],
+    [
+     149,
+     74,
+     "version 2"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Choose your visitor and their need. A map for everyone suits no one. Pick one real person and one job. A cousin who must walk from the bus stop to your door. A new neighbour who needs the shop, the tap and the clinic. A grandmother who uses a walking stick and needs the way with no steps, with benches and shade. A friend who wants to find the best trees for birds. Write it in one sentence: \"This map helps ______ to ______.\"",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "This map helps ______",
+      "to ______",
+      "They already know: ______",
+      "They do not know: ______"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Walk the ground as your visitor. With a grown-up, walk the route or the area. Count your paces between turnings. At each turning, look for a landmark that will still be there next month and can be seen from a distance: a painted wall, a big tree, a temple tower, a water tank. Note what your visitor will need that others may not: a ramp, a place to sit, a toilet, a dog who barks but is friendly, a busy crossing where they must wait for help.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M30 66L30 36L110 36L110 14L170 14"
+      ],
+      [
+       "soft",
+       "M25 36a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+      ],
+      [
+       "soft",
+       "M104 30h12v12h-12Z"
+      ],
+      [
+       "soft",
+       "M164 20L170 6L176 20Z"
+      ]
+     ],
+     "text": [
+      [
+       52,
+       48,
+       "40 paces"
+      ],
+      [
+       128,
+       48,
+       "blue shop"
+      ],
+      [
+       70,
+       28,
+       "big banyan"
+      ],
+      [
+       170,
+       30,
+       "tower"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Decide what to leave out, and what kind of map it is. List everything you noticed. Now strike out whatever this visitor does not need. That is the hardest part of mapmaking, and the most useful. Then choose. A map to scale shows true distances and suits an area to explore. A route diagram, like a metro map, straightens the bends and shows only the order of turns and landmarks. It suits one journey.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M16 60Q30 40 44 44Q60 48 64 28Q70 14 90 16"
+      ],
+      [
+       "thin",
+       "M112 60L112 30L160 30L160 14"
+      ],
+      [
+       "fill",
+       "M109.6 30a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0"
+      ],
+      [
+       "fill",
+       "M157.6 30a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0"
+      ]
+     ],
+     "text": [
+      [
+       52,
+       74,
+       "to scale"
+      ],
+      [
+       140,
+       74,
+       "a route diagram"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Draw version 1. Whatever kind you chose, give it these: a title that says who it is for; a key; a north arrow; a scale bar or, on a diagram, the minutes of walking between landmarks; a clear START and END; the date; your name and the names of those who helped. Write place names the way your visitor would say them, in the language they read most easily.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 4h140v66h-140Z"
+      ],
+      [
+       "thin",
+       "M46 60L46 36L110 36L110 18"
+      ],
+      [
+       "cut",
+       "M156 26L156 10M157.7 13.1L156 10L154.3 13.1"
+      ],
+      [
+       "thin",
+       "M120 63L160 63M120 60L120 66M160 60L160 66"
+      ],
+      [
+       "paper",
+       "M118 34h46v14h-46Z"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       13,
+       "TO PAATI'S HOUSE"
+      ],
+      [
+       156,
+       32,
+       "N"
+      ],
+      [
+       140,
+       58,
+       "100 m"
+      ],
+      [
+       141,
+       44,
+       "KEY"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Test it, and stay silent. Ask a person who does not know the route to use your map, with a grown-up walking along. Tell them: \"I am testing my map, not you. If you get stuck, that is the map's fault.\" Then say nothing more. Do not point. Do not nod. Start the timer. Each time your tester stops, turns the map, takes a wrong way, or asks a question, make a mark on your test sheet and write where it happened.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "stopped and looked around: |||",
+      "turned the map round: ||",
+      "went the wrong way: |",
+      "asked a question: ||",
+      "time taken: ___ minutes"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Find the causes. Go through your marks with the tester. At each one ask: what did you expect to see? What on the map made you think so? Sort the trouble: a landmark that could not be seen from that side, a turn drawn the wrong way, words too small, something missing, too much clutter, north not clear.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Where: ______",
+      "What they expected: ______",
+      "What the map said: ______",
+      "The cause: ______",
+      "The fix: ______"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Draw version 2 and test again. Change the map for every cause you found. Write \"version 2\" and the new date on it. Test it with a second person who has not seen the route or version 1, the same way: silent, timed, with a test sheet. Compare the two sheets. Then give the finished map to the visitor it was made for.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M30 66L30 10M30 66L180 66"
+      ],
+      [
+       "soft",
+       "M50 22h30v44h-30Z"
+      ],
+      [
+       "soft",
+       "M120 54h30v12h-30Z"
+      ]
+     ],
+     "text": [
+      [
+       65,
+       16,
+       "version 1: 7"
+      ],
+      [
+       135,
+       48,
+       "version 2: 2"
+      ],
+      [
+       105,
+       78,
+       "times the tester got stuck"
+      ]
+     ]
+    }
+   }
+  ],
+  "print": [
+   {
+    "t": "Test sheet. One for each tester. Make a mark each time, and write where.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "map version: ___   tester: ______   date: ______",
+      "stopped and looked around | where: ______",
+      "turned the map round | where: ______",
+      "went the wrong way | where: ______",
+      "asked a question | what: ______",
+      "time from START to END: ___ minutes",
+      "what the tester said afterwards: ______"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Visitor and walk",
+    "text": "Choose the visitor and the need. Walk the ground with a grown-up, counting paces and noting landmarks and what this visitor needs.",
+    "wait": "Ask two people if they will test your map later in the week."
+   },
+   {
+    "day": 2,
+    "t": "Version 1",
+    "text": "Decide what to leave out and what kind of map it is. Draw version 1 with its title, key, north arrow, scale and names."
+   },
+   {
+    "day": 3,
+    "t": "The first test",
+    "text": "Watch your first tester in silence and fill in the test sheet. Talk through each mark and find the causes."
+   },
+   {
+    "day": 4,
+    "t": "Version 2 and the second test",
+    "text": "Draw version 2, test it with a new person, compare the two sheets, and give the map to your visitor."
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "Why you cannot test your own map",
+    "text": "You know the route. When you look at your map, your mind fills in everything the map forgot, and you cannot switch that off. In 1990 Elizabeth Newton, a student at Stanford University, asked people to tap out well-known songs on a table while a listener tried to name the tune. The tappers guessed that listeners would get about half the songs right. In fact listeners named about one song in forty. The tappers could hear the tune in their heads, and could not imagine not hearing it. A mapmaker is a tapper. That is why the test needs another person, and why you must stay silent: every hint you give is a part of the map that is missing.\n\nYour tester probably turned the map round to match the street. Most people do. In 1971 Roger Shepard and Jacqueline Metzler showed people pairs of drawings of block shapes, turned at different angles, and timed how long they took to say whether the shapes matched. The bigger the turn, the longer it took, as if people were turning the shape in their minds at a steady speed. Turning the paper does that work for the mind. Some phone maps turn themselves for the same reason.\n\nPeople also differ in how they find their way. Some build a picture from above and think in north and south. Many more go by landmarks and turns. Neither is the better way. A good map offers both.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M24 14h50v50h-50Z"
+      ],
+      [
+       "cut",
+       "M49 56L49 24M50.7 27.1L49 24L47.3 27.1"
+      ],
+      [
+       "thin",
+       "M92 40Q104 26 116 40"
+      ],
+      [
+       "cut",
+       "M112 34L117 41M114.3 39.7L117 41L116.6 38"
+      ],
+      [
+       "paper",
+       "M134 39L165 8L196 39L165 70Z"
+      ],
+      [
+       "cut",
+       "M165 60L165 20M166.7 23.1L165 20L163.3 23.1"
+      ]
+     ],
+     "text": [
+      [
+       49,
+       76,
+       "map held one way"
+      ],
+      [
+       165,
+       79,
+       "turned to match"
+      ],
+      [
+       104,
+       52,
+       "turn"
+      ]
+     ]
+    },
+    "unit": "sci.making-things.design-and-build"
+   },
+   {
+    "kind": "maths",
+    "t": "Did the map get better? Count, and be fair",
+    "text": "A feeling that version 2 is better is not evidence. Your test sheets are. Put the two side by side and compare each line.\n\nThen be honest about the test itself. Your two testers were different people. Perhaps the second was simply better with maps. One test of each version cannot settle it. Scientists and designers deal with this by testing with several people and looking at the whole spread of results. Each extra tester makes your answer a little more trustworthy.",
+    "worked": [
+     {
+      "t": "Version 1, tested by Deepa: times she got stuck",
+      "eq": "3 + 2 + 1 + 1 = 7"
+     },
+     {
+      "t": "Version 2, tested by Arjun: times he got stuck",
+      "eq": "1 + 1 + 0 + 0 = 2"
+     },
+     {
+      "t": "Fewer by",
+      "eq": "7 − 2 = 5"
+     },
+     {
+      "t": "Time taken",
+      "eq": "version 1: 9 minutes, version 2: 6 minutes, so 3 minutes quicker"
+     }
+    ],
+    "ask": [
+     {
+      "q": "Arjun walks to school along half of this route every day. Deepa had never been on it. Is the comparison fair?",
+      "a": "Not fully. Arjun knew part of the way, so version 2 had an easier test. A fairer test uses people who know the place equally little, and more than one person for each version.",
+      "hint": "What was different between the two tests, besides the map?"
+     },
+     {
+      "q": "With version 2, three testers got stuck 2, 4 and 3 times. What is the middle number, and why is it more useful than one result alone?",
+      "a": "3. One tester may be unusually quick or slow with maps. The middle of several results is less swayed by one unusual person.",
+      "hint": "Put the three numbers in order."
+     }
+    ],
+    "unit": "math.data.sorting-and-tallies"
+   },
+   {
+    "kind": "history",
+    "t": "The map that threw distance away",
+    "when": "1931 to 1933",
+    "text": "In 1931 Harry Beck, who drew electrical diagrams for a living, was thinking about the map of London's underground railway. The old map showed the lines where they really ran, twisting under the streets. The centre was a tangle, and the far ends ran off the page. Beck saw that a passenger in a tunnel does not need to know where the train is under the city. The passenger needs the order of the stations and where to change trains.\n\nSo he drew the lines dead straight, turning only at neat angles, and spaced the stations evenly. Distance was no longer true at all. The railway's managers turned his drawing down at first as too strange. In 1933 they printed a small batch to try it. Passengers took to it at once. Metro maps all over the world, including those of Delhi, Chennai, Bengaluru, Kochi and Kolkata, now work the same way.\n\nBeck's map is wrong about distance and right about what its user needs. You made the same choice in step 3."
+   },
+   {
+    "kind": "people",
+    "who": "The mapmakers of NATMO in Kolkata, and the volunteer mappers of Kerala",
+    "t": "Maps for people the maps forgot",
+    "text": "Who is a map for? For a very long time the answer left out anyone who could not see. The National Atlas and Thematic Mapping Organisation, NATMO, is a government mapmaking office in Kolkata. In 2017 it brought out a Braille atlas of India: maps with raised lines and textures to be read by the fingers, with the names in Braille. It has since been made in several Indian languages, and the plan was to give copies free to schools for blind children.\n\nIn August 2018, floods covered large parts of Kerala. Rescue workers needed to know where the roads and houses were, and in many places the maps did not show them. Volunteers, many of them students, sat at computers in Kerala and far away and traced roads and buildings from satellite pictures into OpenStreetMap, a map of the world that anyone may add to and anyone may use for free. It was begun in 2004. Much of its detail of India has been drawn by people mapping their own neighbourhoods.\n\nEven a map that anyone can edit shows the world of those who do the editing. Surveys of its mappers have found that only a small share are women, and mappers' groups have pointed out that places many women look for, such as childcare centres, can go unmapped when few women are mapping. So it is fair to ask of every map, yours included: who is not here, and what would they have added?",
+    "credit": "Volunteer mappers, whose names appear on no printed map, and blind readers and their teachers, who tested the raised maps with their fingers."
+   }
+  ],
+  "try_next": "Make the same route for a completely different visitor: a person who cannot see, a child half your age, a street dog, or a crow. What becomes a landmark? What becomes a danger? What scale suits them? For a person who cannot see, build it with string, cloth and glue, and test it the same way: silently, with a test sheet.",
+  "after": "You can now make a map for a real person, test it without fooling yourself, and improve it from what you saw. That loop of make, watch and mend is how every good tool is made. Here is a question to ask at home. Which thing in our home is hard to use, and how could we test a better one?",
+  "topics": [
+   "sci.planet-earth",
+   "sci.making-things",
+   "sci.how-we-know",
+   "math.data"
+  ],
+  "words": [
+   "map",
+   "design",
+   "direction",
+   "fair test",
+   "sorting"
+  ]
+ }
+]
