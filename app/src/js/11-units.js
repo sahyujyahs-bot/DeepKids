@@ -1277,7 +1277,7 @@ function fxDraw(open, cards) {
       : `<li class="fxpart ${st}" data-s="${i}" style="--kc:${kc}"><button class="fxph" data-fx="sec" data-s="${i}" aria-expanded="false">${head}</button>${doneBtn(!!fxSt().done[u.id]?.["man:" + s.id], `data-fx="did" data-id="${esc(s.id)}"${st !== "done" && (T[s.id] || 0) < FXSTAY ? ' disabled title="Open it and stay a minute to mark it done"' : ""}`)}</li>`;
   };
   const d =
-    fxShow(`<div class="fxpage"><div class="fxclock" role="status">${fxClock(u)}</div><header class="fxhd">${likeBtn("unit|" + u.id, u.title, "fxlike", 'data-fx="like"')}<button class="likebtn fxshare" data-fx="share" aria-label="Share: ${esc(u.title)}">${icon("share")}</button><button class="fxround" data-fx="close" aria-label="Close this unit">${icon("close")}</button><div class="fxcover">${fxImg(u, "summary", u.summary.art, "fxhero")}</div>
+    fxShow(`<div class="fxpage"><div class="fxclock" role="status">${fxClock(u)}</div><header class="fxhd">${likeBtn("unit|" + u.id, u.title, "fxlike", 'data-fx="like"')}<button class="likebtn fxshare" data-fx="share" aria-label="Share: ${esc(u.title)}">${icon("share")}</button><button class="fxround" data-fx="close" aria-label="Close this unit">${icon("close")}</button><div class="fxcover">${fxCoverPic(u)}</div>
     <div class="fxtitle"><span class="fxeb2">${esc(u.id.split(".")[1].replace(/-/g, " "))} · Class ${cls}</span><h1>${esc(u.title)}</h1>${fxBuildsOn(u)}<span class="fxlab">About this unit</span><p class="fxsum">${esc(u.summary.text)}</p><button class="link sm" data-fx="sum">Read all</button>
     <div class="fxtiles"><span><b>${mainMin}</b>min to do</span><span><b>${SL.length}</b>parts</span><span><b>${done}</b>done</span>${fxStar()}</div>${ref ? `<p class="fxmeta">${esc(ref)}</p>` : ""}</div></header>
     <div class="fxcols"><div class="fxcol">${lensCard(u)}${fxLearn(u)}${fxHowTo(u, SL, TR)}${done || spent ? `<div class="fxbar"><i style="width:${(100 * done) / SL.length}%"></i></div><p class="fxsm">${done} of ${SL.length} parts done · ${fxMin(spent)} spent. ${fxScore(u)}</p>` : ""}
@@ -1974,6 +1974,9 @@ function dkUnitOpen(id) {
 const unitChapters = (id) => DATA.items.filter((i) => (i.c?.units || []).some((x) => x.id === id));
 // the picture on a unit's card (app/build/combined/build.py picks it), or the subject's picture if the unit has none
 const unitPic = (id) => DATA.units?.[id]?.pic || subjPic(id.split(".")[0]);
+// the picture at the top of a unit's page: its cover picture, or else the picture on its card
+const fxCoverPic = (u) =>
+  fxImg(u.img?.summary ? u : { ...u, img: { summary: unitPic(u.id) } }, "summary", u.summary.art, "fxhero");
 // a subject's own picture, for anything without a picture of its own
 const subjPic = (s) => `media/ui/subj-${["sci", "math", "eng", "hin", "wml", "wart"].includes(s) ? s : "dks"}.jpg`;
 // a lesson's picture: its unit's, or the first unit it links to, or its subject's
