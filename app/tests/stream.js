@@ -253,24 +253,14 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html",
     !lens.bad.length,
   );
   check("a child who likes badminton gets a badminton moment on the board", lens.board);
-  // a lens with a journey (badminton) opens the journey, which tests/journey.js covers; one without opens its moments
+  // every lens now opens as a journey (tests/journey.js covers the sessions)
   await p.evaluate(() => {
     addInterest("cricket");
     ACT.lens({ dataset: { k: "cricket" } });
   });
   await p.waitForTimeout(300);
-  check("the cricket page lists its moments", (await p.$$("#main .lensmo")).length >= 10);
+  check("the cricket lens opens as a journey with its sessions", (await p.$$("#main .jnyrow")).length >= 10);
   if (SHOTS) await p.screenshot({ path: SHOTS + "/lens-page.png" });
-  check("each moment starts closed, as a short card", await p.$$eval("#main .lensmo", (L) => L.every((d) => !d.open)));
-  await p.click("#main .lensmo summary");
-  await p.waitForTimeout(150);
-  await p.click("#main .lensmo[open] .menurow");
-  await p.waitForTimeout(900);
-  check(
-    "a moment opens its unit, and the unit starts with the moment",
-    /You know this from (badminton|cricket)/i.test(await p.$eval("#fxDlg", (d) => (d.open ? d.textContent : ""))),
-  );
-  if (SHOTS) await p.screenshot({ path: SHOTS + "/lens-unit.png" });
   // trivia: a card in Streams, packs by level, a round of ten with why and the unit after each answer, then the score
   await p.evaluate(() => {
     fxClose();
