@@ -7114,7 +7114,7 @@ header.top #backTop {
 }
 .fxtiles {
   display: flex;
-  align-items: flex-end;
+  align-items: stretch;
   gap: 10px;
   width: 100%;
   margin-top: 4px;
@@ -7139,6 +7139,7 @@ header.top #backTop {
   flex: none;
 }
 .fxtiles .fxstar {
+  align-self: flex-end;
   width: 68px;
   height: 68px;
   margin: 0 4px -6px auto;
