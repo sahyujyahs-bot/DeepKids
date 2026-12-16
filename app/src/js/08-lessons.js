@@ -975,7 +975,7 @@ function pathHome(u) {
     shelf = shelfFor(u),
     unit = DATA.units?.[U[0]?.id],
     pic =
-      (unit?.summary && fxImg(unit, "summary", unit.summary.art, "fxhero")) ||
+      (unit?.summary && fxCoverPic(unit)) ||
       `<div class="fximg fxhero broken" data-e="${CPEMOJI[u.subj] || "📘"}"></div>`,
     n = (k) => all.filter(CPFILTER[k][1]).length,
     extra = {

@@ -300,8 +300,10 @@ function sfx(k) {
     SFX[k]();
   } catch (e) {}
 }
-// which screen or lesson is open, for the website's visit counts (nothing the family typed is sent; absent elsewhere)
+// which screen or lesson is open, for the website's visit counts and the founder's table of a family's stay
+// (nothing the family typed is sent; absent elsewhere)
 function track(screen, extra) {
+  window.DK_PLATFORM?.visit?.("screen", screen);
   if (window.gtag) window.gtag("event", "screen_view", { screen_name: screen, ...extra });
 }
 // how long the app was on screen, sent each time it goes to the background or is closed (seconds only)
@@ -312,6 +314,7 @@ function trackVisibleTime() {
     return;
   }
   const seconds = Math.round((Date.now() - visibleSince) / 1000);
+  if (seconds >= 3) window.DK_PLATFORM?.visit?.("time", "", seconds);
   if (window.gtag && seconds >= 3) window.gtag("event", "time_on_app", { seconds, transport_type: "beacon" });
 }
 // finishing something: the winning tune and confetti
@@ -417,6 +420,8 @@ const ICONS = {
   dislike:
     '<path d="M17 3.5h3v10h-3M17 13.5l-4 7a2.4 2.4 0 0 1-2-2.4v-3H6a2 2 0 0 1-2-2.3l1.2-7A2 2 0 0 1 7.2 3.5H17"/>',
   bell: '<path d="M6 17V11a6 6 0 0 1 12 0v6l1.5 2h-15zM10 21h4"/>',
+  share:
+    '<circle cx="6" cy="12" r="2.6"/><circle cx="18" cy="5.5" r="2.6"/><circle cx="18" cy="18.5" r="2.6"/><path d="M8.3 10.7l7.4-3.9M8.3 13.3l7.4 3.9"/>',
   heart:
     '<path d="M12 20.3S3.6 15 3.6 8.9C3.6 6.2 5.7 4.2 8.2 4.2c1.6 0 3 .8 3.8 2.1.8-1.3 2.2-2.1 3.8-2.1 2.5 0 4.6 2 4.6 4.7 0 6.1-8.4 11.4-8.4 11.4z"/>',
   filter: '<path d="M4 6h16M7 12h10M10 18h4"/>',
@@ -8538,6 +8543,7 @@ async function fxOpen(id, straightIn, from, part) {
   }
   FXSI = -1;
   fxMap();
+  d.querySelector(".fxpage").scrollTop = 0; // another unit starts at its top, not where the last one was scrolled to
   const at = part ? FXALL.findIndex((c) => c.key === part) : -1;
   if (at >= 0) {
     // straight to one part (a game from Today), not the front of the unit
@@ -8718,7 +8724,7 @@ function fxDraw(open, cards) {
       : `<li class="fxpart ${st}" data-s="${i}" style="--kc:${kc}"><button class="fxph" data-fx="sec" data-s="${i}" aria-expanded="false">${head}</button>${doneBtn(!!fxSt().done[u.id]?.["man:" + s.id], `data-fx="did" data-id="${esc(s.id)}"${st !== "done" && (T[s.id] || 0) < FXSTAY ? ' disabled title="Open it and stay a minute to mark it done"' : ""}`)}</li>`;
   };
   const d =
-    fxShow(`<div class="fxpage"><div class="fxclock" role="status">${fxClock(u)}</div><header class="fxhd">${likeBtn("unit|" + u.id, u.title, "fxlike", 'data-fx="like"')}<button class="fxround" data-fx="close" aria-label="Close this unit">${icon("close")}</button><div class="fxcover">${fxImg(u, "summary", u.summary.art, "fxhero")}</div>
+    fxShow(`<div class="fxpage"><div class="fxclock" role="status">${fxClock(u)}</div><header class="fxhd">${likeBtn("unit|" + u.id, u.title, "fxlike", 'data-fx="like"')}<button class="likebtn fxshare" data-fx="share" aria-label="Share: ${esc(u.title)}">${icon("share")}</button><button class="fxround" data-fx="close" aria-label="Close this unit">${icon("close")}</button><div class="fxcover">${fxImg(u, "summary", u.summary.art, "fxhero")}</div>
     <div class="fxtitle"><span class="fxeb2">${esc(u.id.split(".")[1].replace(/-/g, " "))} · Class ${cls}</span><h1>${esc(u.title)}</h1>${fxBuildsOn(u)}<span class="fxlab">About this unit</span><p class="fxsum">${esc(u.summary.text)}</p><button class="link sm" data-fx="sum">Read all</button>
     <div class="fxtiles"><span><b>${mainMin}</b>min to do</span><span><b>${SL.length}</b>parts</span><span><b>${done}</b>done</span>${fxStar()}</div>${ref ? `<p class="fxmeta">${esc(ref)}</p>` : ""}</div></header>
     <div class="fxcols"><div class="fxcol">${lensCard(u)}${fxLearn(u)}${fxHowTo(u, SL, TR)}${done || spent ? `<div class="fxbar"><i style="width:${(100 * done) / SL.length}%"></i></div><p class="fxsm">${done} of ${SL.length} parts done · ${fxMin(spent)} spent. ${fxScore(u)}</p>` : ""}
@@ -9157,7 +9163,7 @@ function fxNote(q, ok, key) {
 // under the title: a way back to the unit the family came from, or the earlier class's unit this one builds on
 function fxBuildsOn(u) {
   if (FXFROM && DATA.units?.[FXFROM])
-    return `<p class="fxsm"><button class="link" data-fx="backunit" data-u="${esc(FXFROM)}">← Back to ${esc(DATA.units[FXFROM].title)}</button></p>`;
+    return `<p class="fxsm fxbuilds"><button class="link" data-fx="backunit" data-u="${esc(FXFROM)}">← Back to ${esc(DATA.units[FXFROM].title)}</button></p>`;
   const id = fxEarlier(u),
     e = id && rank[fxUnitSt("unit|" + id)] < 2 ? DATA.units[id] : null;
   return e
@@ -9251,6 +9257,7 @@ function fxClick(e) {
   if (a === "map") return fxMap();
   if (a === "sec") return fxGo(+b.dataset.s, +(b.dataset.c || 0));
   if (a === "jump") return fxScrollTo([...d.querySelectorAll(".fxgroup")].find((x) => x.dataset.g === b.dataset.g));
+  if (a === "share") return fxShare(u);
   if (a === "sum") {
     b.textContent = d.querySelector(".fxsum").classList.toggle("open") ? "Show less" : "Read all";
     return;
@@ -9522,6 +9529,17 @@ function fxPS(id, p) {
   if (reached) return "pending";
   if (T > 0 || a > 0 || D["open:" + p[0]]) return "going";
   return "none";
+}
+// Share: the phone's share sheet with the unit's free preview page (/learn/<unit>/); copied where there is no sheet
+async function fxShare(u) {
+  const url = `${location.origin}/learn/${u.id.toLowerCase().replace(/\./g, "-")}/`;
+  try {
+    if (navigator.share) return await navigator.share({ title: u.title, text: `${u.title} on DeepKids`, url });
+    await navigator.clipboard.writeText(url);
+    toast("Link copied. Paste it in a message.", 4000);
+  } catch (e) {
+    if (e?.name !== "AbortError") toast(url, 8000);
+  }
 }
 // the share of all a unit's questions that were answered
 function fxAnsShare(id) {
@@ -23468,6 +23486,7 @@ function pageView() {
   return `<section class="sec pagetop pagehead"><div class="sech">${t ? `<h1>${esc(t)}</h1>` : ""}<button class="readbtn" data-act="readnow" aria-label="Read this page aloud">🔊</button>${sheetLikeKey() ? likeBtn(sheetLikeKey(), t, "inkheart") : ""}</div></section>${v}`;
 }
 function openSheet(o) {
+  track("Sheet: " + o.mode);
   navPush();
   ui.sheet = o;
   if (PAGE_MODES.has(o.mode)) {
@@ -23841,6 +23860,7 @@ Object.assign(ACT, {
   trackset(b) {
     const d = obFromPlan(),
       way = b.dataset.t;
+    track("Track: " + way);
     if (way === "board") {
       d.unschool = false;
       d.boards = d.boards?.length ? d.boards : ["ncert"];
@@ -23860,6 +23880,7 @@ Object.assign(ACT, {
       );
   },
   trackboard(b) {
+    track("Board: " + b.dataset.b);
     const d = obFromPlan();
     d.boards = [b.dataset.b];
     d.board = b.dataset.b;
@@ -23947,6 +23968,7 @@ function onAct(e) {
     if (t.dataset.age) d.age = +t.dataset.age;
     if (t.dataset.cls) d.cls = +t.dataset.cls;
     if (t.dataset.b) {
+      track("Board: " + t.dataset.b + (t.dataset.way ? " (" + t.dataset.way + ")" : ""));
       const was = d.board;
       d.board = t.dataset.b;
       d.unschool = t.dataset.way === "unschool";

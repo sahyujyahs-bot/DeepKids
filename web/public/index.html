@@ -7125,6 +7125,7 @@ header.top #backTop {
 }
 .fxtitle {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 10px;
   align-content: start;
   justify-items: start;
@@ -7149,7 +7150,8 @@ header.top #backTop {
 }
 .fxtiles {
   display: flex;
-  align-items: flex-end;
+  align-items: stretch;
+  flex-wrap: wrap;
   gap: 10px;
   width: 100%;
   margin-top: 4px;
@@ -7174,6 +7176,7 @@ header.top #backTop {
   flex: none;
 }
 .fxtiles .fxstar {
+  align-self: flex-end;
   width: 68px;
   height: 68px;
   margin: 0 4px -6px auto;
@@ -7202,6 +7205,7 @@ header.top #backTop {
 }
 .fxcol {
   display: grid;
+  grid-template-columns: minmax(0, 1fr); /* a long word wraps; it never makes the column wider than the screen */
   gap: 12px;
   min-width: 0;
   max-width: 760px;
@@ -7280,6 +7284,7 @@ header.top #backTop {
   margin: 0;
   padding: 0;
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 12px;
 }
 .fxpart {
@@ -9190,9 +9195,13 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
     transform: scale(1.35);
   }
 }
-.fxhd .fxlike {
+.fxhd .fxlike,
+.fxhd .fxshare {
   top: calc(env(safe-area-inset-top, 0) + 24px);
   right: 82px;
+}
+.fxhd .fxshare {
+  right: 128px;
 }
 /* beside the read-aloud button in a sheet's header: on plain paper, so ink, not white */
 .uwtools .likebtn.inkheart {
@@ -9396,9 +9405,9 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   </div>
 </dialog>
 
-<script>window.DK_BUILD="6ece9cb548f0dff9f6";window.DK_APPV="6ece9cb548";window.DK_DATAV="f0df11534a";window.DK_ITEMPARTS=4</script>
-<script src="/config.js?v=6ece9cb548f0dff9f6"></script>
+<script>window.DK_BUILD="be7001edd2f0dff9f6";window.DK_APPV="be7001edd2";window.DK_DATAV="f0df11534a";window.DK_ITEMPARTS=4</script>
+<script src="/config.js?v=be7001edd2f0dff9f6"></script>
 <script src="/vendor/supabase-2.118.0.js"></script>
-<script src="/platform.js?v=6ece9cb548f0dff9f6"></script>
+<script src="/platform.js?v=be7001edd2f0dff9f6"></script>
 </body>
 </html>
