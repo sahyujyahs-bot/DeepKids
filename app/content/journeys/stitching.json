@@ -1,0 +1,3539 @@
+{
+ "id": "stitching",
+ "name": "Stitching",
+ "for": [
+  "Stitching",
+  "Craft"
+ ],
+ "match": [
+  "stitching",
+  "sewing",
+  "embroidery",
+  "thread",
+  "needle",
+  "tailor"
+ ],
+ "about": "Twelve sittings that take a child who loves needle and thread through everything inside a piece of stitched cloth: how threads make cloth, what fibres are made of, why cloth stretches on the slant, how a stitch and a sewing machine lock, levers and wedges in the sewing box, colour and fading, warmth, symmetry, repeating borders, measuring and fractions, and the people of India and the world who worked all this out. Each sitting has something real to try with things found at home, and adds pages to a book the child keeps.",
+ "sessions": [
+  {
+   "id": "threads",
+   "n": 1,
+   "title": "Cloth is made of threads",
+   "question": "What is a piece of cloth, really, when you look at it very closely?",
+   "minutes": 25,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Find an old cloth that nobody needs: a worn handkerchief, a piece of an old pillow cover or a cotton dupatta. Look at an edge where it was cut or torn. Small threads are coming loose there. A cloth is not one solid sheet. It is hundreds of threads, held together only by the way they cross. Today you take a cloth apart to see how it was made, and then you make your first row of stitches.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M34 12L34 23.8M34 28.2L34 43.8M34 48.2L34 63.8M34 68.2L34 70M44 12L44 13.8M44 18.2L44 33.8M44 38.2L44 53.8M44 58.2L44 70M54 12L54 23.8M54 28.2L54 43.8M54 48.2L54 63.8M54 68.2L54 70M64 12L64 13.8M64 18.2L64 33.8M64 38.2L64 53.8M64 58.2L64 70M74 12L74 23.8M74 28.2L74 43.8M74 48.2L74 63.8M74 68.2L74 70M84 12L84 13.8M84 18.2L84 33.8M84 38.2L84 53.8M84 58.2L84 70"
+       ],
+       [
+        "red",
+        "M30 16L31.8 16M36.2 16L51.8 16M56.2 16L71.8 16M76.2 16L88 16M30 26L41.8 26M46.2 26L61.8 26M66.2 26L81.8 26M86.2 26L88 26M30 36L31.8 36M36.2 36L51.8 36M56.2 36L71.8 36M76.2 36L88 36M30 46L41.8 46M46.2 46L61.8 46M66.2 46L81.8 46M86.2 46L88 46M30 56L31.8 56M36.2 56L51.8 56M56.2 56L71.8 56M76.2 56L88 56M30 66L41.8 66M46.2 66L61.8 66M66.2 66L81.8 66M86.2 66L88 66"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        8,
+        "warp: up and down"
+       ],
+       [
+        60,
+        78,
+        "weft: across"
+       ]
+      ],
+      "caption": "A close view of woven cloth. One set of threads runs up and down. The other set runs across, going over one thread and under the next."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Take a cloth apart, then stitch it",
+     "need": "A scrap of old woven cloth (not a T-shirt), a thread about as long as your arm, and a blunt needle with a big eye. A magnifying glass if you have one.",
+     "steps": [
+      {
+       "t": "At a cut edge, catch one loose thread with your fingernails and pull it slowly, all the way out. Lay it on the table. Look at its shape before you touch it again."
+      },
+      {
+       "t": "Look at the gap it left. The threads that crossed it are still there, like the rungs of a ladder. Follow one of them with the tip of the needle: it goes over one thread, under the next, over, under.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "thin",
+          "M30 14L30 66M40 14L40 66M50 14L50 66M70 14L70 66M80 14L80 66M90 14L90 66"
+         ],
+         [
+          "red",
+          "M24 20L29.7 20M34.3 20L39.9 20M44.6 20L50.2 20M54.9 20L60.5 20M65.1 20L70.8 20M75.4 20L81.1 20M85.7 20L91.4 20M24 28L29.7 28M34.3 28L39.9 28M44.6 28L50.2 28M54.9 28L60.5 28M65.1 28L70.8 28M75.4 28L81.1 28M85.7 28L91.4 28M24 36L29.7 36M34.3 36L39.9 36M44.6 36L50.2 36M54.9 36L60.5 36M65.1 36L70.8 36M75.4 36L81.1 36M85.7 36L91.4 36M24 44L29.7 44M34.3 44L39.9 44M44.6 44L50.2 44M54.9 44L60.5 44M65.1 44L70.8 44M75.4 44L81.1 44M85.7 44L91.4 44M24 52L29.7 52M34.3 52L39.9 52M44.6 52L50.2 52M54.9 52L60.5 52M65.1 52L70.8 52M75.4 52L81.1 52M85.7 52L91.4 52M24 60L29.7 60M34.3 60L39.9 60M44.6 60L50.2 60M54.9 60L60.5 60M65.1 60L70.8 60M75.4 60L81.1 60M85.7 60L91.4 60"
+         ],
+         [
+          "cut",
+          "M60 4L60 13M61.4 10.4L60 13L58.6 10.4"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          76,
+          "the gap where one thread was"
+         ]
+        ],
+        "caption": "A cloth with one up-and-down thread pulled out. The threads that go across are still there and bridge the gap."
+       }
+      },
+      {
+       "t": "Turn the cloth and pull a thread out of the next side, so you have one thread from each direction. Then lay one finger flat on the cloth, near the edge, and count how many threads lie under the width of your finger. Loosen them with the needle if that helps."
+      },
+      {
+       "t": "Thread the needle and tie a knot at the long end. Push the needle down through the cloth and bring it up a little further along. Down, up, down, up, in a line. This is the running stitch. Your thread is now doing what every thread in the cloth does: over and under.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M10 20H110V60H10Z"
+         ],
+         [
+          "red",
+          "M18 40L24.3 40M28.6 40L34.9 40M39.1 40L45.5 40M49.7 40L56.1 40M60.3 40L66.6 40M70.9 40L77.2 40M81.4 40L87.8 40"
+         ],
+         [
+          "dark",
+          "M92 40L108 34L108 36L94 41Z"
+         ],
+         [
+          "dark",
+          "M15.4 40A1.6 1.6 0 1 0 18.6 40A1.6 1.6 0 1 0 15.4 40Z"
+         ]
+        ],
+        "text": [
+         [
+          17,
+          52,
+          "knot"
+         ],
+         [
+          100,
+          28,
+          "needle"
+         ],
+         [
+          56,
+          70,
+          "down, up, down, up"
+         ]
+        ],
+        "caption": "A row of running stitches across a piece of cloth. A knot is at the start and the needle is at the end."
+       }
+      }
+     ],
+     "record": [
+      {
+       "k": "pulledShape",
+       "label": "The thread you pulled out: straight or wavy?",
+       "unit": ""
+      },
+      {
+       "k": "fingerThreads",
+       "label": "Threads under the width of one finger",
+       "unit": "threads"
+      },
+      {
+       "k": "firstRow",
+       "label": "Stitches in your first row",
+       "unit": "stitches"
+      }
+     ],
+     "safety": "A blunt needle (a tapestry or wool needle) is right for small hands. If the only needle at home is sharp, a grown-up sits beside you while you stitch."
+    },
+    {
+     "type": "predict",
+     "q": "You pulled one thread out of the cloth and laid it down without stretching it. What shape was it?",
+     "options": [
+      "Perfectly straight, like a ruler line",
+      "Wavy, with small even bends all along",
+      "Curled into a ring"
+     ],
+     "answer": 1,
+     "why": "The thread is wavy. Inside the cloth it bent over one thread and under the next, hundreds of times, and it kept those bends after you pulled it out. Each small bend marks one thread that it crossed. If you guessed straight, that is how thread looks on a reel, before it has been woven."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M4 40H116"
+       ],
+       [
+        "soft",
+        "M11.5 45A3 3 0 1 0 17.5 45A3 3 0 1 0 11.5 45ZM24.5 35A3 3 0 1 0 30.5 35A3 3 0 1 0 24.5 35ZM37.5 45A3 3 0 1 0 43.5 45A3 3 0 1 0 37.5 45ZM50.5 35A3 3 0 1 0 56.5 35A3 3 0 1 0 50.5 35ZM63.5 45A3 3 0 1 0 69.5 45A3 3 0 1 0 63.5 45ZM76.5 35A3 3 0 1 0 82.5 35A3 3 0 1 0 76.5 35ZM89.5 45A3 3 0 1 0 95.5 45A3 3 0 1 0 89.5 45ZM102.5 35A3 3 0 1 0 108.5 35A3 3 0 1 0 102.5 35Z"
+       ],
+       [
+        "dark",
+        "M5.6 40A2.4 2.4 0 1 0 10.4 40A2.4 2.4 0 1 0 5.6 40Z"
+       ]
+      ],
+      "moves": [
+       {
+        "item": 2,
+        "path": "M8 40Q14.5 26 21 40Q27.5 54 34 40Q40.5 26 47 40Q53.5 54 60 40Q66.5 26 73 40Q79.5 54 86 40Q92.5 26 99 40Q105.5 54 112 40",
+        "dur": 6,
+        "loop": true
+       }
+      ],
+      "caption": "Eight threads seen from their cut ends, as round dots in a row. A dark dot, the end of the weft thread, travels across them: over one, under the next, over, under."
+     },
+     "do": "Press play. The round dots are warp threads seen end-on, as if you had sliced the cloth. Say 'over' and 'under' aloud as the dark dot passes each one.",
+     "see": "The weft never goes straight. It climbs over one warp thread and dives under the next. On the next row it does the opposite: under where it went over. That swapping is what locks the threads so they cannot slide apart."
+    },
+    {
+     "type": "know",
+     "title": "Woven, knitted, and neither",
+     "text": "Your scrap is woven. A weaver stretches one set of threads tight on a loom. These long threads are the warp. Then one more thread, the weft, is passed across them, over and under, row after row, and each row is pushed up against the row before.\n\nLook for the edge of the cloth that never frays, usually a long, firm edge. That is the selvedge. There the weft thread turned round and went back, so the cloth has no cut ends on that side. A cut edge frays because nothing holds the last threads in place.\n\nA T-shirt is made differently. Stretch one and look closely: you will see rows of tiny loops, each loop pulled through the loop below. That is knitting, and it can be done with a single thread. Loops can open and close, so knitted cloth stretches. Woven cloth along its threads hardly stretches at all.\n\nSome cloth is neither woven nor knitted. Felt, and the soft cloth of many face masks and wet wipes, is made of loose fibres pressed and tangled into a sheet. Pull a piece of it apart and you will find no threads to follow.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M70 22c-5 -9 -1 -15 4 -15s9 6 4 15M81 22c-5 -9 -1 -15 4 -15s9 6 4 15M92 22c-5 -9 -1 -15 4 -15s9 6 4 15M103 22c-5 -9 -1 -15 4 -15s9 6 4 15M70 34c-5 -9 -1 -15 4 -15s9 6 4 15M81 34c-5 -9 -1 -15 4 -15s9 6 4 15M92 34c-5 -9 -1 -15 4 -15s9 6 4 15M103 34c-5 -9 -1 -15 4 -15s9 6 4 15M70 46c-5 -9 -1 -15 4 -15s9 6 4 15M81 46c-5 -9 -1 -15 4 -15s9 6 4 15M92 46c-5 -9 -1 -15 4 -15s9 6 4 15M103 46c-5 -9 -1 -15 4 -15s9 6 4 15M70 58c-5 -9 -1 -15 4 -15s9 6 4 15M81 58c-5 -9 -1 -15 4 -15s9 6 4 15M92 58c-5 -9 -1 -15 4 -15s9 6 4 15M103 58c-5 -9 -1 -15 4 -15s9 6 4 15"
+       ],
+       [
+        "thin",
+        "M12 18L12 29.8M12 34.2L12 49.8M12 54.2L12 56M22 18L22 19.8M22 24.2L22 39.8M22 44.2L22 56M32 18L32 29.8M32 34.2L32 49.8M32 54.2L32 56M42 18L42 19.8M42 24.2L42 39.8M42 44.2L42 56"
+       ],
+       [
+        "red",
+        "M8 22L9.8 22M14.2 22L29.8 22M34.2 22L46 22M8 32L19.8 32M24.2 32L39.8 32M44.2 32L46 32M8 42L9.8 42M14.2 42L29.8 42M34.2 42L46 42M8 52L19.8 52M24.2 52L39.8 52M44.2 52L46 52"
+       ]
+      ],
+      "text": [
+       [
+        27,
+        74,
+        "woven"
+       ],
+       [
+        90,
+        74,
+        "knitted"
+       ]
+      ],
+      "caption": "Two kinds of cloth side by side. On the left, woven cloth: straight threads crossing over and under. On the right, knitted cloth: rows of loops, each hanging from the loop above."
+     },
+     "unit": "sci.making-things.cloth"
+    },
+    {
+     "type": "math",
+     "title": "Counting a cloth",
+     "text": "The simplest weave has a pattern you can count: over 1, under 1, and the next row starts the other way. Counting threads is how weavers and embroiderers have always planned their work.",
+     "worked": [
+      {
+       "t": "A weft thread crosses 10 warp threads, over 1 and under 1. It goes over half of them.",
+       "eq": "10 ÷ 2 = 5"
+      },
+      {
+       "t": "Nila counted 14 threads under her finger. Her handkerchief is 30 fingers wide. Threads across the whole handkerchief:",
+       "eq": "14 × 30 = 420"
+      },
+      {
+       "t": "The handkerchief is square, so about the same number run the other way.",
+       "eq": "420 + 420 = 840 threads"
+      },
+      {
+       "t": "Jeans cloth is woven another way. A thread goes over 2 or 3 threads and then under 1, and each row steps one thread sideways. That step makes the slanting lines you can see on jeans."
+      }
+     ],
+     "ask": [
+      {
+       "q": "You counted {fingerThreads} threads under one finger. How many fingers wide is your scrap? About how many threads cross it?",
+       "a": "Multiply your thread count by the number of finger-widths. It is an estimate: a different finger or a looser patch of cloth gives a slightly different number.",
+       "hint": "Threads under one finger × number of fingers."
+      },
+      {
+       "q": "A weft thread crosses 24 warp threads, over 1 and under 1. How many does it go over?",
+       "a": "12. Half of 24.",
+       "hint": "Over and under take turns."
+      },
+      {
+       "q": "In a weave of over 2, under 1, a weft crosses 12 warp threads. How many does it go over?",
+       "a": "8. The pattern 'over, over, under' fits into 12 four times, and each time it goes over 2. 4 × 2 = 8.",
+       "hint": "How many groups of 3 are in 12?"
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "title": "The oldest cotton thread found so far",
+     "text": "Cloth rots. A stone tool can last a million years, but a thread left in damp soil is gone in a few seasons. So the story of cloth has to be pieced together from rare finds.\n\nAt Mehrgarh, an ancient farming village in what is now Balochistan in Pakistan, archaeologists found a copper bead in a grave. Inside the bead's hole were the remains of the cotton thread the bead had hung on. The copper had kept them from rotting. The grave is about 7,500 to 8,000 years old. These are the oldest cotton threads known from South Asia.\n\nOn the other side of the world, at Huaca Prieta on the coast of Peru, people were also making cotton cloth roughly 8,000 years ago, from a different kind of cotton plant. The two peoples had never met. Each worked out for themselves that the soft hairs around a cotton plant's seeds could be twisted into thread.\n\nNeedles are older still. Needles carved from bone, with an eye for the thread, have been found in Siberia and China that are tens of thousands of years old. The cloth or skins they stitched are long gone.",
+     "when": "About 8,000 years ago for the cotton finds; tens of thousands of years ago for the first eyed needles"
+    },
+    {
+     "type": "people",
+     "who": "Elizabeth Wayland Barber",
+     "when": "Her book 'Women's Work: The First 20,000 Years' came out in 1994",
+     "where": "United States; her evidence comes from Europe, West Asia and Egypt",
+     "text": "Barber is an archaeologist who also weaves. She copied ancient cloth on her own loom to find out how it had been made, and she saw things that scholars who had never woven had missed. She argued that string and thread were among the most useful things humans ever invented: with string you can make nets, bags, snares, fishing lines, and at last cloth. She also showed that for most of history, in most places she studied, spinning and weaving were mainly the work of women, done at home alongside looking after children.",
+     "credit": "Because cloth rots and because the work was done by women at home, museums and history books long gave it little space beside stone, metal and pottery. The names of nearly all the spinners, weavers and stitchers of the past were never written down."
+    },
+    {
+     "type": "open",
+     "q": "How long ago did people first make string and cloth?",
+     "views": [
+      {
+       "who": "Olga Soffer, James Adovasio and others who studied clay from sites in the Czech Republic",
+       "view": "Small pieces of fired clay more than 25,000 years old carry the pressed marks of woven or netted fibres. People were weaving something, perhaps baskets or cloth, far earlier than anyone had thought."
+      },
+      {
+       "who": "Bruce Hardy and his team, who reported a find from Abri du Maras in France in 2020",
+       "view": "A tiny piece of twisted cord, stuck to a stone tool, is about 40,000 to 50,000 years old and was made by Neanderthals. If so, string is not an invention of our kind of human alone."
+      },
+      {
+       "who": "Archaeologists who are cautious",
+       "view": "Each of these finds is very small. Fibres can be carried into a site by water or by other animals, and dating is hard. We need more finds before we can say when and where string began. It may be far older than anything that has survived."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Page 1 of your stitching book. Tape your two pulled threads to the page and write which way each one ran. Draw what you saw in the gap: the over and under. Write your three results. Then finish this sentence: 'A cloth holds together because…'",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "fibres",
+   "n": 2,
+   "title": "Where thread comes from",
+   "question": "What is a thread made of, and how does a bit of fluff become strong enough to hold a button?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Take the end of a sewing thread and roll it between your finger and thumb against its twist, until it opens. One thread turns out to be two or three thinner threads wound round each other. Tease one of those apart with a needle and you find hairs, each finer than the hair on your head. These hairs are called fibres. Every cloth you have ever worn begins as fibres.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M6 34L40 36M6 38L40 39M6 42L40 41M6 46L40 44M10 30L40 37"
+       ],
+       [
+        "red",
+        "M40 36C45 36 45 44 50 44C55 44 55 36 60 36C65 36 65 44 70 44C75 44 75 36 80 36C85 36 85 44 90 44C95 44 95 36 100 36C105 36 105 44 110 44"
+       ],
+       [
+        "cut",
+        "M40 44C45 44 45 36 50 36C55 36 55 44 60 44C65 44 65 36 70 36C75 36 75 44 80 44C85 44 85 36 90 36C95 36 95 44 100 44C105 44 105 36 110 36"
+       ]
+      ],
+      "text": [
+       [
+        22,
+        24,
+        "loose fibres"
+       ],
+       [
+        78,
+        26,
+        "twisted into thread"
+       ]
+      ],
+      "caption": "Loose, fine fibres on the left are drawn together and twisted into one thread on the right."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Spin a thread with your fingers",
+     "need": "A ball of cotton wool (the kind kept for cleaning cuts), a ruler, and clean dry hands.",
+     "steps": [
+      {
+       "t": "Pinch a very small tuft from the cotton ball and pull one single fibre out of it, as slowly as you can. Lay it along the ruler. How long is one fibre?"
+      },
+      {
+       "t": "Pull a loose strip from the ball, about as thick as a pencil and as long as your hand. Do not twist it. Hold the two ends and pull gently. Notice how easily it comes apart."
+      },
+      {
+       "t": "Pull another strip the same size. This time hold one end still and roll the other end between your finger and thumb, always the same way, about twenty turns. It becomes thin and firm. Pull gently again."
+      },
+      {
+       "t": "Now make a long thread. Hold the cotton ball in one hand. With the other hand pinch a few fibres, twist, and draw your hand slowly away, twisting all the time, so new fibres are caught and pulled in. When your arms are wide apart, wind the thread round a pencil and carry on. Measure the longest thread you make.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "soft",
+          "M8 30c0 -12 22 -14 26 -2s-4 22 -14 20s-12 -8 -12 -18Z"
+         ],
+         [
+          "thin",
+          "M30 34L46 38M30 40L46 40M28 46L46 42"
+         ],
+         [
+          "red",
+          "M46 37.5C50 37.5 50 42.5 54 42.5C58 42.5 58 37.5 62 37.5C66 37.5 66 42.5 70 42.5C74 42.5 74 37.5 78 37.5C82 37.5 82 42.5 86 42.5C90 42.5 90 37.5 94 37.5C98 37.5 98 42.5 102 42.5"
+         ],
+         [
+          "cut",
+          "M46 42.5C50 42.5 50 37.5 54 37.5C58 37.5 58 42.5 62 42.5C66 42.5 66 37.5 70 37.5C74 37.5 74 42.5 78 42.5C82 42.5 82 37.5 86 37.5C90 37.5 90 42.5 94 42.5C98 42.5 98 37.5 102 37.5"
+         ],
+         [
+          "cut",
+          "M106 30a8 8 0 1 1 6 12M109 44L112 42L113 46"
+         ]
+        ],
+        "text": [
+         [
+          20,
+          62,
+          "cotton ball"
+         ],
+         [
+          74,
+          54,
+          "draw out"
+         ],
+         [
+          104,
+          22,
+          "twist"
+         ]
+        ],
+        "caption": "A ball of cotton wool on the left. Fibres are drawn out of it and twisted by the fingers into a thread."
+       }
+      }
+     ],
+     "record": [
+      {
+       "k": "fibreLen",
+       "label": "Length of one cotton fibre",
+       "unit": "cm"
+      },
+      {
+       "k": "noTwist",
+       "label": "The strip with no twist: did it hold or pull apart?",
+       "unit": ""
+      },
+      {
+       "k": "spunLen",
+       "label": "Longest thread you spun",
+       "unit": "cm"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "One cotton fibre is only about as long as the top joint of your thumb. A reel of thread can be hundreds of metres long. How?",
+     "options": [
+      "Each fibre is glued to the next",
+      "The fibres in a reel are far longer than the ones in cotton wool",
+      "Twisting presses the short fibres against each other so they grip"
+     ],
+     "answer": 2,
+     "why": "There is no glue. Twist squeezes the fibres together, and their rough surfaces rub and grip. This grip is friction. Each fibre overlaps its neighbours, so before one fibre ends, others have already taken hold. Your untwisted strip pulled apart because nothing pressed its fibres together. If you guessed glue, that is a fair idea: some paper and some felt really are held partly that way, but thread is not."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Turns of twist in each centimetre of thread",
+      "min": 0,
+      "max": 30,
+      "start": 0,
+      "unit": "turns",
+      "show": [
+       {
+        "at": [
+         0,
+         1
+        ],
+        "say": "No twist. The fibres lie side by side and slide past each other. A gentle pull parts them, as your first strip showed."
+       },
+       {
+        "at": [
+         2,
+         6
+        ],
+        "say": "A little twist. Soft and fluffy, with air between the fibres. It holds, but not strongly. Thick, soft knitting wool is spun like this."
+       },
+       {
+        "at": [
+         7,
+         18
+        ],
+        "say": "Firm twist. The fibres are pressed tight and grip along their whole length. To break this thread you must snap the fibres themselves. Sewing thread is in this range."
+       },
+       {
+        "at": [
+         19,
+         30
+        ],
+        "say": "Too much twist. The thread turns hard and wiry, and when you let it go slack it kinks and curls back on itself. The fibres now lie so slanted that they carry the pull badly, and the thread is weaker again."
+       }
+      ]
+     },
+     "do": "Slide the twist up slowly from nothing. Stop at each change in the words and try the same amount of twist on a strip of cotton wool.",
+     "see": "Strength does not simply go up with twist. It rises, reaches a best range, and falls. Spinners find that range by feel. The numbers here are only a guide: the right twist is different for thick and thin thread and for long and short fibres."
+    },
+    {
+     "type": "know",
+     "title": "Four families of fibre",
+     "text": "Fibres from plants. Cotton is the soft hair that grows around the seeds of the cotton plant; in the wild, the hairs are thought to help her seeds travel on wind and water. Jute comes from the stem of the jute plant, who grows tall in the wet fields of Bengal, Assam and Bihar, and is spun into sacks and rope. Coir is the fibre of the coconut husk, twisted into rope and mats in Kerala. Linen comes from the stem of the flax plant.\n\nFibres from animals. Wool is the hair of sheep, and people also spin the hair of goats, yaks, camels and rabbits. Silk is different from all of these: silk is one long thread made by a caterpillar. The caterpillar of the silk moth spins a cocoon around herself before she changes into a moth, and that cocoon is a single unbroken thread several hundred metres long. India has four kinds of silk from four kinds of moth: mulberry, tasar, eri and the golden muga of Assam.\n\nFibres made in factories. Polyester, nylon and acrylic are made from oil. The hot liquid is pushed through tiny holes, as dough is pushed through a murukku press, and comes out as endless fine threads that harden as they cool.\n\nFibres in between. Rayon, also called viscose, starts as wood. The wood is dissolved with chemicals and pushed through fine holes to make new fibres. So rayon is plant stuff, reshaped by a factory.\n\nMost clothes carry a small label that says what they are made of. Many are blends, such as 60% cotton and 40% polyester.",
+     "unit": "sci.materials.what-is-it-made-of"
+    },
+    {
+     "type": "know",
+     "title": "Why all of them can be thread: very long molecules",
+     "text": "Cotton, silk, wool and polyester look and feel different, but deep down they share one thing. Each is made of molecules shaped like very long chains. A substance made of long chain molecules is called a polymer.\n\nIn cotton the chain is cellulose: thousands of small sugar molecules joined end to end. The cotton plant makes that sugar from air, water and sunlight, and then links them into chains. In wool and silk the chains are proteins. Wool's protein is keratin, the same kind your hair and nails are made of. In polyester the chains are built in a factory.\n\nIn a fibre, the chains lie side by side along its length and hold on to their neighbours. To break the fibre you must pull many chains apart at once. This is why something as thin as a fibre can be so strong along its length, and why it bends easily: the chains can flex.\n\nSo the same idea appears at three sizes. Chain molecules lie side by side to make a fibre. Fibres are twisted side by side to make a thread. Threads cross side by side to make a cloth.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "soft",
+        "M9.4 20A2.6 2.6 0 1 0 14.6 20A2.6 2.6 0 1 0 9.4 20ZM17.4 20A2.6 2.6 0 1 0 22.6 20A2.6 2.6 0 1 0 17.4 20ZM25.4 20A2.6 2.6 0 1 0 30.6 20A2.6 2.6 0 1 0 25.4 20ZM33.4 20A2.6 2.6 0 1 0 38.6 20A2.6 2.6 0 1 0 33.4 20ZM41.4 20A2.6 2.6 0 1 0 46.6 20A2.6 2.6 0 1 0 41.4 20ZM49.4 20A2.6 2.6 0 1 0 54.6 20A2.6 2.6 0 1 0 49.4 20ZM57.4 20A2.6 2.6 0 1 0 62.6 20A2.6 2.6 0 1 0 57.4 20ZM65.4 20A2.6 2.6 0 1 0 70.6 20A2.6 2.6 0 1 0 65.4 20ZM73.4 20A2.6 2.6 0 1 0 78.6 20A2.6 2.6 0 1 0 73.4 20ZM81.4 20A2.6 2.6 0 1 0 86.6 20A2.6 2.6 0 1 0 81.4 20ZM89.4 20A2.6 2.6 0 1 0 94.6 20A2.6 2.6 0 1 0 89.4 20ZM97.4 20A2.6 2.6 0 1 0 102.6 20A2.6 2.6 0 1 0 97.4 20ZM105.4 20A2.6 2.6 0 1 0 110.6 20A2.6 2.6 0 1 0 105.4 20ZM9.4 30A2.6 2.6 0 1 0 14.6 30A2.6 2.6 0 1 0 9.4 30ZM17.4 30A2.6 2.6 0 1 0 22.6 30A2.6 2.6 0 1 0 17.4 30ZM25.4 30A2.6 2.6 0 1 0 30.6 30A2.6 2.6 0 1 0 25.4 30ZM33.4 30A2.6 2.6 0 1 0 38.6 30A2.6 2.6 0 1 0 33.4 30ZM41.4 30A2.6 2.6 0 1 0 46.6 30A2.6 2.6 0 1 0 41.4 30ZM49.4 30A2.6 2.6 0 1 0 54.6 30A2.6 2.6 0 1 0 49.4 30ZM57.4 30A2.6 2.6 0 1 0 62.6 30A2.6 2.6 0 1 0 57.4 30ZM65.4 30A2.6 2.6 0 1 0 70.6 30A2.6 2.6 0 1 0 65.4 30ZM73.4 30A2.6 2.6 0 1 0 78.6 30A2.6 2.6 0 1 0 73.4 30ZM81.4 30A2.6 2.6 0 1 0 86.6 30A2.6 2.6 0 1 0 81.4 30ZM89.4 30A2.6 2.6 0 1 0 94.6 30A2.6 2.6 0 1 0 89.4 30ZM97.4 30A2.6 2.6 0 1 0 102.6 30A2.6 2.6 0 1 0 97.4 30ZM105.4 30A2.6 2.6 0 1 0 110.6 30A2.6 2.6 0 1 0 105.4 30ZM9.4 40A2.6 2.6 0 1 0 14.6 40A2.6 2.6 0 1 0 9.4 40ZM17.4 40A2.6 2.6 0 1 0 22.6 40A2.6 2.6 0 1 0 17.4 40ZM25.4 40A2.6 2.6 0 1 0 30.6 40A2.6 2.6 0 1 0 25.4 40ZM33.4 40A2.6 2.6 0 1 0 38.6 40A2.6 2.6 0 1 0 33.4 40ZM41.4 40A2.6 2.6 0 1 0 46.6 40A2.6 2.6 0 1 0 41.4 40ZM49.4 40A2.6 2.6 0 1 0 54.6 40A2.6 2.6 0 1 0 49.4 40ZM57.4 40A2.6 2.6 0 1 0 62.6 40A2.6 2.6 0 1 0 57.4 40ZM65.4 40A2.6 2.6 0 1 0 70.6 40A2.6 2.6 0 1 0 65.4 40ZM73.4 40A2.6 2.6 0 1 0 78.6 40A2.6 2.6 0 1 0 73.4 40ZM81.4 40A2.6 2.6 0 1 0 86.6 40A2.6 2.6 0 1 0 81.4 40ZM89.4 40A2.6 2.6 0 1 0 94.6 40A2.6 2.6 0 1 0 89.4 40ZM97.4 40A2.6 2.6 0 1 0 102.6 40A2.6 2.6 0 1 0 97.4 40ZM105.4 40A2.6 2.6 0 1 0 110.6 40A2.6 2.6 0 1 0 105.4 40Z"
+       ],
+       [
+        "thin",
+        "M12 20L108 20M12 30L108 30M12 40L108 40"
+       ],
+       [
+        "cut",
+        "M60 48L60 58M61.4 55.4L60 58L58.6 55.4"
+       ],
+       [
+        "red",
+        "M20 63.5C25 63.5 25 68.5 30 68.5C35 68.5 35 63.5 40 63.5C45 63.5 45 68.5 50 68.5C55 68.5 55 63.5 60 63.5C65 63.5 65 68.5 70 68.5C75 68.5 75 63.5 80 63.5C85 63.5 85 68.5 90 68.5C95 68.5 95 63.5 100 63.5"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        10,
+        "chains side by side"
+       ],
+       [
+        60,
+        76,
+        "one fibre"
+       ]
+      ],
+      "caption": "Three long chains of small round links lie side by side. An arrow shows that many such chains together make one fibre."
+     },
+     "unit": "sci.chemistry.polymers"
+    },
+    {
+     "type": "people",
+     "who": "Stephanie Kwolek",
+     "when": "1923 to 2014; she made her discovery in 1965",
+     "where": "Delaware, United States",
+     "text": "Kwolek was a chemist whose job was to search for new fibres. One day she made a polymer that dissolved into a thin, cloudy liquid, quite unlike the thick clear syrups that usually made good fibre. Most chemists would have thrown it away. She asked for it to be spun anyway. The fibre that came out was far stronger for its weight than steel. In her liquid the chain molecules had lined up straight, like uncooked noodles in a packet, and they stayed lined up in the fibre. It was named Kevlar, and it is used in ropes, helmets, tyres and protective vests. As a child Kwolek had loved sewing and drawing clothes for her dolls.",
+     "credit": "The person who ran the spinning machine at first refused to spin her cloudy liquid, fearing it would block the fine holes. She had to persuade him. The discovery rests on her choosing to trust an odd result."
+    },
+    {
+     "type": "people",
+     "who": "Kusuma Rajaiah, and the eri silk spinners of Assam and Meghalaya",
+     "when": "Rajaiah began his work in the early 1990s; eri silk is far older",
+     "where": "Hyderabad; Northeast India",
+     "text": "To get one long unbroken thread from a silk cocoon, it has to be unwound before the moth comes out, because the moth makes a hole in the cocoon as they leave. So in ordinary silk-making the cocoons are heated, and the pupa inside dies. Kusuma Rajaiah, who worked with handloom weavers in Hyderabad, was troubled by this. He worked out a way to wait until the moths had come out, and then to spin the broken cocoons into yarn, as cotton is spun. He called it ahimsa silk. It takes longer and gives much less thread from each cocoon, so it costs more.",
+     "credit": "Families in Assam and Meghalaya had long spun eri silk in a similar way. The eri cocoon has an opening at one end and cannot be unwound in one thread, so it is always spun. In many homes there, the eri pupae are also eaten as food, so eri silk is not always made without a death."
+    },
+    {
+     "type": "open",
+     "q": "Is it right to take silk from silk moths?",
+     "views": [
+      {
+       "who": "Families who rear silk moths, and India's Central Silk Board",
+       "view": "Silk-rearing gives work and income to a very large number of village families, many of them women, and has done so for centuries."
+      },
+      {
+       "who": "Kusuma Rajaiah and makers of ahimsa silk",
+       "view": "We can have silk and still let the moths finish their lives. The cloth is a little less smooth and costs more, and that is a fair price."
+      },
+      {
+       "who": "Beauty Without Cruelty, an Indian animal-rights group",
+       "view": "Even where the moths are allowed to come out, they are bred, kept and at last discarded for our use. The group asks people to choose other fibres."
+      },
+      {
+       "who": "Lars Chittka and other scientists who study the minds of insects",
+       "view": "Whether and how insects feel pain is not settled. Studies of bees and other insects have found more signs of feeling than was once assumed, and these researchers say we should take the possibility seriously."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Tape a single cotton fibre, a piece of untwisted cotton and your own spun thread to the page, and label them. Write your three results. Then look at the labels inside five pieces of clothing at home and write down what each is made of. Which fibre family does each belong to?",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "bias",
+   "n": 3,
+   "title": "Why cloth stretches one way and not the other",
+   "question": "Why does the same cloth hold firm when I pull it one way, and give when I pull it corner to corner?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Hold a handkerchief by two neighbouring corners and pull. It stays firm. Now hold it by two opposite corners and pull. It grows longer, and its middle narrows. The cloth has not changed, and you are pulling just as hard. Only the direction is different. Tailors use this every day, and they have a name for the slanting direction: the bias.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M8 22H44V58H8Z"
+       ],
+       [
+        "thin",
+        "M8 22L8 58M8 22L44 22M17 22L17 58M8 31L44 31M26 22L26 58M8 40L44 40M35 22L35 58M8 49L44 49M44 22L44 58M8 58L44 58"
+       ],
+       [
+        "cut",
+        "M6 14L0 14M2.6 15.4L0 14L2.6 12.6M46 14L52 14M49.4 12.6L52 14L49.4 15.4"
+       ],
+       [
+        "paper",
+        "M92 6L106 40L92 74L78 40Z"
+       ],
+       [
+        "thin",
+        "M78 40L92 74M78 40L92 6M81.5 31.5L95.5 65.5M81.5 48.5L95.5 14.5M85 23L99 57M85 57L99 23M88.5 14.5L102.5 48.5M88.5 65.5L102.5 31.5M92 6L106 40M92 74L106 40"
+       ],
+       [
+        "cut",
+        "M92 5L92 0M90.6 2.6L92 0L93.4 2.6M92 75L92 80M93.4 77.4L92 80L90.6 77.4"
+       ]
+      ],
+      "text": [
+       [
+        26,
+        68,
+        "along the threads"
+       ],
+       [
+        60,
+        40,
+        "or"
+       ]
+      ],
+      "caption": "The same square cloth pulled two ways. Pulled along its threads, it stays square. Pulled by opposite corners, it becomes a long, narrow diamond."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Pull a cloth three ways",
+     "need": "A handkerchief or a square of woven cotton, a ruler, a pencil or pen, and a helper.",
+     "steps": [
+      {
+       "t": "Lay the cloth flat. Along one edge, in the same direction as the threads, make two small marks exactly 10 cm apart."
+      },
+      {
+       "t": "Hold the cloth just outside the two marks and pull firmly while your helper measures between the marks. Write the new distance."
+      },
+      {
+       "t": "Make two marks 10 cm apart in the other thread direction, and do the same."
+      },
+      {
+       "t": "Now make two marks 10 cm apart on a slanting line, from one corner towards the opposite corner. Pull along that line with the same strength. Measure. Then look at the middle of the cloth while you pull: what happens to its width?",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M30 8H90V68H30Z"
+         ],
+         [
+          "thin",
+          "M30 8L30 68M30 8L90 8M40 8L40 68M30 18L90 18M50 8L50 68M30 28L90 28M60 8L60 68M30 38L90 38M70 8L70 68M30 48L90 48M80 8L80 68M30 58L90 58M90 8L90 68M30 68L90 68"
+         ],
+         [
+          "fold",
+          "M36 62L84 14"
+         ],
+         [
+          "dark",
+          "M46.4 50A1.6 1.6 0 1 0 49.6 50A1.6 1.6 0 1 0 46.4 50ZM70.4 26A1.6 1.6 0 1 0 73.6 26A1.6 1.6 0 1 0 70.4 26Z"
+         ],
+         [
+          "cut",
+          "M34 64L26 72M28.9 71.2L26 72L26.8 69.1M86 12L94 4M91.1 4.8L94 4L93.2 6.9"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          76,
+          "two marks, 10 cm apart"
+         ]
+        ],
+        "caption": "A square cloth with a slanting line from corner to corner. Two dots on the line are 10 centimetres apart. Arrows show the pull along the slant."
+       }
+      }
+     ],
+     "record": [
+      {
+       "k": "alongLen",
+       "label": "10 cm along the threads became",
+       "unit": "cm"
+      },
+      {
+       "k": "acrossLen",
+       "label": "10 cm across the threads became",
+       "unit": "cm"
+      },
+      {
+       "k": "biasLen",
+       "label": "10 cm on the slant became",
+       "unit": "cm"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "When you pulled on the slant, the cloth grew longer. Did the threads themselves stretch?",
+     "options": [
+      "Yes, the threads became longer",
+      "No. The threads stayed the same length, and the little squares between them changed shape",
+      "No. The threads slid out of the cloth"
+     ],
+     "answer": 1,
+     "why": "A cotton thread hardly stretches at all, as your first two pulls showed. On the slant you are not pulling along any thread. You are pulling on the corners of the tiny squares between the threads. Each square leans over into a diamond, as a gate with a loose hinge leans. A diamond is longer one way and narrower the other, and that is why the cloth's middle narrowed as it grew longer."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "The angle between your pull and the threads",
+      "min": 0,
+      "max": 90,
+      "start": 0,
+      "unit": "degrees",
+      "show": [
+       {
+        "at": [
+         0,
+         9
+        ],
+        "say": "You are pulling straight along one set of threads. The threads take the whole pull, and cotton threads barely stretch. The cloth holds firm."
+       },
+       {
+        "at": [
+         10,
+         34
+        ],
+        "say": "A slight slant. The little squares begin to lean, and the cloth gives a little."
+       },
+       {
+        "at": [
+         35,
+         55
+        ],
+        "say": "The bias. At 45 degrees you are pulling exactly between the two sets of threads. Neither set can take the pull, so every square folds into a diamond. This is the greatest stretch."
+       },
+       {
+        "at": [
+         56,
+         80
+        ],
+        "say": "Past the bias. The second set of threads is starting to take the pull, and the stretch gets less."
+       },
+       {
+        "at": [
+         81,
+         90
+        ],
+        "say": "You are now pulling straight along the second set of threads. Firm again."
+       }
+      ]
+     },
+     "do": "Slide the angle from 0 to 90. At each change in the words, pull your handkerchief at about that slant and feel whether the words are right.",
+     "see": "The stretch grows from nothing, is greatest at 45 degrees, and falls away again. It is the same on both sides of 45, because a square looks the same from either of its two thread directions.",
+     "wish": "A woven square of about eight by eight threads that the child drags by one corner. The threads keep their length while the squares between them lean into diamonds, and the cloth grows longer and narrower. Two numbers show the length and the width as they change. A dial turns the direction of the pull from along the threads to the bias."
+    },
+    {
+     "type": "know",
+     "title": "Squares that turn into diamonds",
+     "text": "Woven cloth is a net of tiny squares. The sides of every square are threads, and threads are strong along their length. But where two threads cross, nothing is glued. They only press on each other, so at every crossing the threads can swivel like a hinge.\n\nPull along the threads and you are pulling on the sides of the squares, which do not give. Pull on the bias and the hinges swivel. Every square leans into a diamond at the same time. No thread has stretched and none has broken. Let go, and the squares mostly swing back.\n\nTailors plan with this. The length of a kurta or a pair of trousers is cut along the warp, so that it will hang straight and not grow longer as it is worn. A strip that has to go round a curve, such as the binding round a neckline, is cut on the bias, so that it bends without wrinkling. Fathima, a tailor in Kozhikode, cuts all her piping strips on the slant for this reason.\n\nKnitted cloth is a different story. Its loops can open in every direction, so a T-shirt stretches whichever way you pull.",
+     "unit": "sci.materials.properties"
+    },
+    {
+     "type": "math",
+     "title": "Half a square corner",
+     "text": "The corner of a square is called a right angle and measures 90 degrees. Fold a square of paper so that one edge lies exactly along the edge next to it. The fold cuts the corner into two equal angles. Each one is half of 90.",
+     "worked": [
+      {
+       "t": "Half of a right angle:",
+       "eq": "90 ÷ 2 = 45 degrees"
+      },
+      {
+       "t": "That fold runs from corner to corner. It is the diagonal of the square, and it is the bias of the cloth."
+      },
+      {
+       "t": "Measure the diagonal of a square with sides of 10 cm. It is longer than a side, about 14 cm.",
+       "eq": "10 × 1.4 = 14 cm (about)"
+      },
+      {
+       "t": "The diagonal of any square is about 1.4 times its side. For a 20 cm square:",
+       "eq": "20 × 1.4 = 28 cm (about)"
+      },
+      {
+       "t": "When the square leans into a diamond, its four sides are still 10 cm each. But one diagonal grows and the other shrinks. That is the stretch you measured."
+      }
+     ],
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M14 14H54V54H14Z"
+       ],
+       [
+        "fold",
+        "M14 54L54 14"
+       ],
+       [
+        "cut",
+        "M24 54A10 10 0 0 0 21 47"
+       ],
+       [
+        "paper",
+        "M92 4L108 34L92 64L76 34Z"
+       ],
+       [
+        "fold",
+        "M92 4L92 64M76 34L108 34"
+       ]
+      ],
+      "text": [
+       [
+        34,
+        62,
+        "side 10"
+       ],
+       [
+        30,
+        49,
+        "45°"
+       ],
+       [
+        27,
+        30,
+        "14"
+       ],
+       [
+        92,
+        74,
+        "sides still 10"
+       ]
+      ],
+      "caption": "On the left, a square with sides of 10 and a dashed diagonal of about 14. The angle between the diagonal and a side is 45 degrees. On the right, the square has leaned into a diamond: its sides are still 10, but one diagonal is longer and the other shorter."
+     },
+     "ask": [
+      {
+       "q": "On the slant, your 10 cm became {biasLen} cm. Along the threads it became {alongLen} cm. How much more did the cloth give on the slant?",
+       "a": "Subtract the smaller number from the bigger. On thin cotton the slant often gives a centimetre or more, and along the threads hardly a millimetre.",
+       "hint": "Bigger number − smaller number."
+      },
+      {
+       "q": "A square scarf has sides of 50 cm. About how long is it from corner to opposite corner?",
+       "a": "About 70 cm. 50 × 1.4 = 70.",
+       "hint": "Side × 1.4."
+      },
+      {
+       "q": "You fold the 45 degree angle in half again. What angle do you get?",
+       "a": "22 and a half degrees. 45 ÷ 2 = 22.5.",
+       "hint": "Half of 45."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Madeleine Vionnet",
+     "when": "1876 to 1975; her best-known work was in the 1920s and 1930s",
+     "where": "Paris, France",
+     "text": "Vionnet began work in a sewing workshop as a child and became one of the most admired dressmakers of her century. Other dressmakers of her time cut cloth along its threads and then shaped it with many seams and stiff linings. Vionnet turned the cloth and cut whole dresses on the bias. The cloth then stretched gently and followed the body by itself. She did not draw her ideas on paper. She worked them out by draping cloth on a small wooden doll, turning and pinning until the cloth fell as she wanted.",
+     "credit": "The bias was not her discovery: tailors had long cut small strips and trimmings on the slant. Her dresses were sewn by the many skilled women of her workshop, whose names are mostly not recorded. Vionnet is remembered for giving those workers paid holidays and care when they were ill, at a time when few employers did."
+    },
+    {
+     "type": "open",
+     "q": "Can anyone work out exactly how a cloth will hang and fold before it is cut?",
+     "views": [
+      {
+       "who": "Tailors and drapers",
+       "view": "Not from numbers. You learn it in the hands, cloth by cloth, over years. Two cloths of the same weight can fall quite differently."
+      },
+      {
+       "who": "Textile engineers, following the work of Sueo Kawabata in Japan from the 1970s",
+       "view": "We can measure a cloth: how easily it bends, how it stretches along the threads and on the bias, how it springs back. From these numbers we can describe much of what a tailor feels."
+      },
+      {
+       "who": "People who write computer programs that draw cloth for films and games",
+       "view": "We can make cloth on a screen that looks right, by treating it as a net of tiny springs. But it is an imitation. Predicting the exact folds of a real sari on a real person is still beyond us, because thousands of threads rub on each other at every crossing."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw a square of cloth with its threads, and beside it the same cloth pulled on the bias, with its diamonds. Write your three measurements. Then look at a shirt or kurta at home: find one part cut along the threads and, if you can, one strip cut on the slant. Draw where you found them.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "stitch",
+   "n": 4,
+   "title": "How a stitch holds",
+   "question": "A thread is only pushed in and out of the cloth. Why does it not just slip out again?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at your running stitches from the first sitting. On top you see a dash, then a gap, then a dash. Turn the cloth over: the back has dashes exactly where the front has gaps. Now look at the side seam of a pair of trousers. There are no gaps at all. Stitches are not all alike, and each kind does a different job. Today you make two kinds, pull them, and measure what each costs in thread.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M8 8H112V34H8Z"
+       ],
+       [
+        "red",
+        "M14 21L19.8 21M25.5 21L31.2 21M37 21L42.8 21M48.5 21L54.2 21M60 21L65.8 21M71.5 21L77.2 21M83 21L88.8 21M94.5 21L100.2 21"
+       ],
+       [
+        "paper",
+        "M8 46H112V72H8Z"
+       ],
+       [
+        "red",
+        "M14 59L24.7 59M25.5 59L36.2 59M37 59L47.7 59M48.5 59L59.2 59M60 59L70.7 59M71.5 59L82.2 59M83 59L93.7 59M94.5 59L105.2 59"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        16,
+        "running stitch"
+       ],
+       [
+        60,
+        54,
+        "backstitch"
+       ]
+      ],
+      "caption": "Two strips of cloth. The top strip has a running stitch: dashes with gaps between. The bottom strip has a backstitch: dashes that touch, with no gaps."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Two seams and a tug of war",
+     "need": "Four pieces of old cloth about as big as your palm, thread, a blunt needle, a ruler, a pencil, and a clock or timer. For the last step: a small cloth or paper bag and a pile of coins.",
+     "steps": [
+      {
+       "t": "Cut two threads, each exactly 60 cm long. Put two pieces of cloth together. Draw a pencil line 10 cm long and join the pieces along it with running stitches, using the first thread. Tie off and cut. Measure the thread you have left."
+      },
+      {
+       "t": "Join the other two pieces along a 10 cm line with backstitch, using the second thread. To backstitch: bring the needle up one stitch ahead of where the thread is, go back down where the last stitch ended, then come up one stitch ahead again. Tie off and measure the thread left.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M6 26H114V54H6Z"
+         ],
+         [
+          "red",
+          "M12 40L23.2 40M24 40L35.2 40M36 40L47.2 40M48 40L59.2 40M60 40L71.2 40"
+         ],
+         [
+          "fold",
+          "M72 46Q84 60 96 46"
+         ],
+         [
+          "cut",
+          "M96 34Q84 20 73 33M76 30L73 33L77 34"
+         ],
+         [
+          "dark",
+          "M94.6 40A1.4 1.4 0 1 0 97.4 40A1.4 1.4 0 1 0 94.6 40Z"
+         ]
+        ],
+        "text": [
+         [
+          84,
+          16,
+          "back one stitch"
+         ],
+         [
+          84,
+          68,
+          "forward two, underneath"
+         ]
+        ],
+        "caption": "A row of backstitches. The needle has come up one stitch ahead. An arrow on top curves back to the end of the last stitch. A dashed curve underneath shows the thread travelling forward two stitches below the cloth."
+       }
+      },
+      {
+       "t": "On any spare cloth, time yourself: how many running stitches can you make in one minute, without hurrying so much that they go crooked?"
+      },
+      {
+       "t": "The tug of war. Hold the two cloths of the running-stitch seam, one in each hand, and pull them apart sideways, gently and then harder. Do the same with the backstitch seam. Look into each seam as you pull. Then hold one end of the running-stitch thread and push the cloth along it."
+      },
+      {
+       "t": "If you have time, the coin test. Hang the small bag from one single thread and add coins one at a time until the thread snaps. Count them. Then hang the bag from two threads side by side and count again. Change only the number of threads. Use the same bag, the same kind of thread and the same coins."
+      }
+     ],
+     "record": [
+      {
+       "k": "runUsed",
+       "label": "Thread used by the running-stitch seam (60 minus what was left)",
+       "unit": "cm"
+      },
+      {
+       "k": "backUsed",
+       "label": "Thread used by the backstitch seam",
+       "unit": "cm"
+      },
+      {
+       "k": "stitchMin",
+       "label": "Running stitches you made in one minute",
+       "unit": "stitches"
+      },
+      {
+       "k": "coinsOne",
+       "label": "Coins held by one thread",
+       "unit": "coins"
+      },
+      {
+       "k": "coinsTwo",
+       "label": "Coins held by two threads",
+       "unit": "coins"
+      }
+     ],
+     "safety": "Do the coin test low over a table or a folded towel, so falling coins do not land on toes."
+    },
+    {
+     "type": "predict",
+     "q": "Both seams are 10 cm long. Which one used more thread?",
+     "options": [
+      "They used the same",
+      "The running stitch, because it wanders up and down",
+      "The backstitch, about three times as much"
+     ],
+     "answer": 2,
+     "why": "In a running stitch the thread only moves forward, so 10 cm of seam uses a little over 10 cm of thread. In a backstitch the thread goes back one stitch on top and then forward two stitches underneath: three stitch-lengths of thread for every one stitch of seam. A strong seam is paid for in thread. If you guessed the same, check your two measurements."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Length of each stitch",
+      "min": 1,
+      "max": 15,
+      "start": 5,
+      "unit": "mm",
+      "show": [
+       {
+        "at": [
+         1,
+         2
+        ],
+        "say": "Tiny stitches. A 10 cm seam has 50 to 100 of them. Very strong and very slow, and the needle holes sit so close together that thin cloth may tear along them, as paper tears along a line of holes."
+       },
+       {
+        "at": [
+         3,
+         5
+        ],
+        "say": "Small, even stitches: 20 to 33 in a 10 cm seam. Many stitches share the pull, and there is still plenty of cloth between the holes. This is what hand-sewn seams and most machine seams use."
+       },
+       {
+        "at": [
+         6,
+         9
+        ],
+        "say": "Long stitches: 11 to 17 in 10 cm. Quick to make. Each stitch must carry more of the pull, and the seam gapes between them."
+       },
+       {
+        "at": [
+         10,
+         15
+        ],
+        "say": "Very long stitches, called tacking. Tailors use them on purpose to hold pieces together for a while, because they are easy to pull out afterwards."
+       }
+      ]
+     },
+     "do": "Slide from the longest stitch to the shortest. For each range, work out how many stitches fit in 10 cm before you read the words.",
+     "see": "Shorter stitches spread the pull over more places, so the seam is stronger, up to a point. Go too short and the holes weaken the cloth. Good sewing means choosing the stitch for the job, and the smallest stitch is not always the right one."
+    },
+    {
+     "type": "know",
+     "title": "What actually holds a seam",
+     "text": "A stitch is not a hook or a nail. It is a thread lying in a bent path through the cloth, and it stays because of friction: the grip between surfaces that press and rub on each other. At every hole the thread bends sharply and is squeezed by the cloth's own threads.\n\nA running stitch has few bends and long straight parts, so the thread can slide. You saw this when you pushed the cloth along it and the cloth bunched up. Dressmakers use that on purpose: a running stitch pulled tight makes the gathers at the top of a skirt.\n\nA backstitch doubles back through its own path. Each stitch is pinned down by the next, so no part can slide far, and the top has no gaps where the two cloths can pull apart. If one stitch breaks, the stitches beside it still hold.\n\nThe knot at the start is friction too. In a knot the thread crosses and presses on itself, and the harder you pull, the harder it presses.\n\nYour coin test asks a question about strength, and it only gives a true answer if it is fair. Change one thing, the number of threads, and keep all else the same. Then any difference comes from that one thing.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "soft",
+        "M8 14H112V19H8Z"
+       ],
+       [
+        "red",
+        "M12 12H24V21H36V12H48V21H60V12H72V21H84V12H96V21H108"
+       ],
+       [
+        "soft",
+        "M8 52H112V57H8Z"
+       ],
+       [
+        "red",
+        "M24 50H12V59H36V50M36 50H24V60.5H48V50M48 50H36V59H60V50M60 50H48V60.5H72V50M72 50H60V59H84V50M84 50H72V60.5H96V50M96 50H84V59H108V50"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        34,
+        "running: on top, then underneath"
+       ],
+       [
+        60,
+        74,
+        "backstitch: overlaps underneath"
+       ]
+      ],
+      "caption": "Two seams seen from the side, as if the cloth were sliced along the stitches. In the running stitch, the thread runs on top for one stitch and underneath for the next. In the backstitch, the thread covers the whole top, and underneath every stitch overlaps the one before."
+     },
+     "unit": "sci.forces.friction"
+    },
+    {
+     "type": "math",
+     "title": "How much thread will I need?",
+     "text": "Before starting a seam, a stitcher works out the thread, so that it does not run out halfway. Use the rule you found: running stitch needs about 1 times the seam, backstitch about 3 times. Then add some for the knots and for the piece that stays in the needle.",
+     "worked": [
+      {
+       "t": "A 10 cm seam in stitches of 5 mm. There are 10 mm in 1 cm, so the seam is 100 mm.",
+       "eq": "100 ÷ 5 = 20 stitches"
+      },
+      {
+       "t": "Backstitch: each stitch uses 3 stitch-lengths of thread.",
+       "eq": "20 × 3 × 5 mm = 300 mm = 30 cm"
+      },
+      {
+       "t": "Add about 15 cm for the two knots and the needle.",
+       "eq": "30 + 15 = 45 cm"
+      },
+      {
+       "t": "Yazhini's bag was held by one thread until the 9th coin, and by two threads until the 17th. Two threads held nearly twice as much.",
+       "eq": "9 × 2 = 18, and she got 17"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your running seam used {runUsed} cm and your backstitch seam used {backUsed} cm. How many times as much did the backstitch use?",
+       "a": "Divide the backstitch number by the running number. It should be somewhere near 3, less the thread your knots used. It will not be exactly 3, because the thread also goes down and up through the thickness of the cloth, and no two stitches are quite the same size.",
+       "hint": "Bigger number ÷ smaller number."
+      },
+      {
+       "q": "You want to backstitch all round a square patch with sides of 6 cm. How much thread should you cut?",
+       "a": "All the way round is 6 × 4 = 24 cm. Backstitch needs 24 × 3 = 72 cm, and with 15 cm for knots and the needle, about 87 cm. A thread that long tangles, so most stitchers would cut two shorter threads.",
+       "hint": "First find the distance all the way round."
+      },
+      {
+       "q": "One thread held {coinsOne} coins and two held {coinsTwo}. Is two threads exactly twice as strong? Why might it not be?",
+       "a": "Usually it is a little less than twice. The two threads never share the load perfectly: one is always a bit tighter and takes more of the weight, so that one snaps first.",
+       "hint": "Double your first number and compare."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "The surgeons of the Sushruta Samhita",
+     "when": "The text was put together over many centuries; its oldest parts are usually dated to more than 2,000 years ago",
+     "where": "North India; the text is linked with Kashi (Varanasi)",
+     "text": "A stitch can hold skin as well as cloth. The Sushruta Samhita, an old Sanskrit book of medicine and surgery, describes how to close a wound with a needle and thread. It names different shapes of needle, straight and curved, for different parts of the body, and threads made from plant fibres, sinew and hair. It tells students to practise their cuts and stitches first on things like gourds, cloth and leather before treating a living person. Surgeons today still learn to stitch on practice pads before they stitch a patient.",
+     "credit": "The book carries the name of one teacher, Sushruta, but scholars think many hands wrote and added to it over a long time. The people who made the needles and spun the threads are not named."
+    },
+    {
+     "type": "open",
+     "q": "Why does one knot hold while another, tied almost the same way, slips?",
+     "views": [
+      {
+       "who": "Stitchers, sailors, climbers and surgeons",
+       "view": "We know which knots hold from long experience, handed down and tested with lives. A reef knot holds, and the 'granny' knot, which looks nearly the same, works loose."
+      },
+      {
+       "who": "Vishal Patil, Jörn Dunkel, Mathias Kolle and their team, in a study from 2020",
+       "view": "Using threads that change colour where they are strained, and a computer model, we found simple counting rules: the number of crossings, and whether neighbouring strands twist the same way or opposite ways, go a long way towards telling which knot will hold."
+      },
+      {
+       "who": "Mathematicians and physicists who study knots",
+       "view": "Those rules cover only a small family of knots. For most knots in real, rough, squashy thread, nobody can yet calculate how strong the knot will be. It still has to be tested."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Stitch a short line of running stitch and a short line of backstitch straight on to the page, or tape your two seams in. Under each, write how much thread it used and what happened in the tug of war. Write your stitches in one minute: you will need that number again.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "scissors",
+   "n": 5,
+   "title": "Scissors, needle and thimble",
+   "question": "Why do scissors cut thick cloth easily near the screw and struggle at the tips?",
+   "minutes": 25,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Watch a tailor cut thick cloth. They do not snip with the tips. They open the scissors wide, push the cloth deep into the jaws, and close. Every stitcher's tool is a small machine. Scissors are two levers. A needle is a wedge. A thimble lets one finger push harder than it could bare. None of them has a motor. Each only changes the push your hand gives into a push that is bigger, or sharper, or in a better place.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M60 40L112 30L112 34Z"
+       ],
+       [
+        "paper",
+        "M60 40L112 50L112 46Z"
+       ],
+       [
+        "cut",
+        "M60 40L30 52M60 40L30 28"
+       ],
+       [
+        "paper",
+        "M14 24A8 8 0 1 0 30 24A8 8 0 1 0 14 24Z"
+       ],
+       [
+        "paper",
+        "M14 56A8 8 0 1 0 30 56A8 8 0 1 0 14 56Z"
+       ],
+       [
+        "dark",
+        "M57.6 40A2.4 2.4 0 1 0 62.4 40A2.4 2.4 0 1 0 57.6 40Z"
+       ],
+       [
+        "cut",
+        "M60 66L60 46M58.6 48.6L60 46L61.4 48.6"
+       ]
+      ],
+      "text": [
+       [
+        70,
+        76,
+        "the screw: the turning point"
+       ],
+       [
+        94,
+        22,
+        "blades"
+       ],
+       [
+        22,
+        10,
+        "handles"
+       ]
+      ],
+      "caption": "A pair of scissors, open. The two blades cross at a screw. An arrow points to the screw, the point the blades turn about."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Tips against the screw",
+     "need": "A pair of scissors that fits your hand, an old cloth folded into four or more layers (or thin card), and a ruler.",
+     "steps": [
+      {
+       "t": "Fold the old cloth until it is thick enough to be hard to cut. Try to cut through it using only the last centimetre of the blades, at the tips. Notice how hard you must squeeze."
+      },
+      {
+       "t": "Open the scissors wide and push the same thickness of cloth as deep into the jaws as it will go, right up to the screw. Cut. Compare the squeeze."
+      },
+      {
+       "t": "Keep adding layers. Count the most layers you can cut at the tips, and the most you can cut near the screw."
+      },
+      {
+       "t": "Measure two distances on your scissors: from the screw to the middle of the finger holes, and from the screw to the tips."
+      },
+      {
+       "t": "Now the needle. Push the point of a blunt needle slowly into a scrap of woven cloth and watch closely, with a magnifying glass if you have one. Does it cut a thread, or does it push threads aside?"
+      }
+     ],
+     "record": [
+      {
+       "k": "tipLayers",
+       "label": "Most layers cut at the tips",
+       "unit": "layers"
+      },
+      {
+       "k": "screwLayers",
+       "label": "Most layers cut near the screw",
+       "unit": "layers"
+      },
+      {
+       "k": "handleLen",
+       "label": "Screw to the middle of the finger holes",
+       "unit": "cm"
+      },
+      {
+       "k": "bladeLen",
+       "label": "Screw to the tips",
+       "unit": "cm"
+      }
+     ],
+     "safety": "Use scissors that fit your hand, and cut away from your other hand. A grown-up handles large, sharp cloth scissors."
+    },
+    {
+     "type": "predict",
+     "q": "Your hand squeezes equally hard both times. Where do the blades press on the cloth with the greater force?",
+     "options": [
+      "At the tips, because they are sharp and pointed",
+      "Close to the screw",
+      "The same everywhere along the blade"
+     ],
+     "answer": 1,
+     "why": "Close to the screw. Each blade is a lever that turns about the screw. Your fingers push far from the screw. Cloth that sits close to the screw is pressed with a much bigger force than your fingers gave. At the tips the cloth is further from the screw than your fingers are, so the blades press with less force than your squeeze. The tips are for small, exact snips, not for strength."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "lever",
+      "load": [
+       1,
+       10,
+       6
+      ],
+      "pivot": [
+       0.1,
+       0.9,
+       0.5
+      ]
+     },
+     "do": "Think of the load as the cloth and the pivot as the screw. Move the pivot close to the load, as when cloth sits deep in the jaws, and push. Then move the pivot far from the load, as when you cut at the tips.",
+     "see": "With the pivot close to the load, a small push is enough, but your end must move a long way to shift the load a little. With the pivot far from the load, you must push harder than the load itself. A lever never gives something for nothing. It trades distance for force."
+    },
+    {
+     "type": "know",
+     "title": "Three small machines in a sewing box",
+     "text": "Scissors are two levers that share one turning point, the screw. The turning point of a lever is called the fulcrum. The rule is simple: the further from the fulcrum you push, and the closer to the fulcrum the work is done, the more your force is multiplied. Tailor's shears have long handles and are used with the cloth deep in the jaws. Small embroidery scissors have short blades for fine snips, where force does not matter and exactness does.\n\nThe edge of each blade is a second machine: a wedge. A wedge takes a push and squeezes it on to a very thin line. The same force on a smaller area presses harder. That is all that 'sharp' means. A blunt blade has a wider edge, so the same squeeze is spread out and the cloth only folds between the blades.\n\nA needle is a wedge as well, a round one. You saw that its point does not cut the cloth's threads. It slips between them and pushes them aside, and they close round the sewing thread afterwards. This is why a needle hole in woven cloth can almost vanish when you rub it, while a scissor cut never heals.\n\nA thimble is a small cap for the fingertip. Without one, the eye-end of a needle presses a tiny spot of skin with your whole push, which hurts. The thimble spreads that same push over the whole fingertip. A wedge gathers a force on to a small area. A thimble does the opposite.",
+     "unit": "sci.forces.simple-machines"
+    },
+    {
+     "type": "math",
+     "title": "How many times does the lever multiply my squeeze?",
+     "text": "Divide the distance from the screw to your fingers by the distance from the screw to the cloth. The answer is how many times the lever multiplies your force, if we leave out the rubbing at the screw.",
+     "worked": [
+      {
+       "t": "Meenakshi's fingers are 8 cm from the screw. The cloth is 2 cm from the screw.",
+       "eq": "8 ÷ 2 = 4 times her squeeze"
+      },
+      {
+       "t": "She moves the cloth to 4 cm from the screw.",
+       "eq": "8 ÷ 4 = 2 times"
+      },
+      {
+       "t": "At 8 cm, the cloth is as far out as her fingers.",
+       "eq": "8 ÷ 8 = 1 time: no gain"
+      },
+      {
+       "t": "At the tips, 12 cm out, the answer drops below 1.",
+       "eq": "8 ÷ 12 = two-thirds of her squeeze"
+      }
+     ],
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "cut",
+        "M10 40H110"
+       ],
+       [
+        "dark",
+        "M60 40L55 50H65Z"
+       ],
+       [
+        "cut",
+        "M20 22L20 37M21.4 34.4L20 37L18.6 34.4"
+       ],
+       [
+        "red",
+        "M72 37L72 14M70.6 16.6L72 14L73.4 16.6"
+       ],
+       [
+        "thin",
+        "M20 56H60M60 56H72M20 53V59M60 53V59M72 53V59"
+       ]
+      ],
+      "text": [
+       [
+        20,
+        16,
+        "fingers"
+       ],
+       [
+        84,
+        20,
+        "cloth"
+       ],
+       [
+        40,
+        66,
+        "8 cm"
+       ],
+       [
+        68,
+        66,
+        "2"
+       ],
+       [
+        60,
+        76,
+        "screw"
+       ]
+      ],
+      "caption": "A lever drawn as a straight bar on a turning point. Fingers push down 8 centimetres from the turning point on one side. The cloth is 2 centimetres from it on the other side, where the bar pushes four times as hard."
+     },
+     "ask": [
+      {
+       "q": "On your scissors the finger holes are {handleLen} cm from the screw and the tips are {bladeLen} cm from the screw. At the tips, is the force bigger or smaller than your squeeze?",
+       "a": "Divide the handle distance by the blade distance. If the answer is less than 1, which it is for most scissors, the tips press with less force than your fingers give.",
+       "hint": "Handle distance ÷ blade distance."
+      },
+      {
+       "q": "A gardener's cutter has handles 30 cm long and cuts a twig 3 cm from its screw. How many times is the squeeze multiplied?",
+       "a": "10 times. 30 ÷ 3 = 10. That is why long-handled cutters can cut branches.",
+       "hint": "Divide the long distance by the short one."
+      },
+      {
+       "q": "You cut {screwLayers} layers near the screw and {tipLayers} at the tips. Which way round would the numbers be if scissors were not levers?",
+       "a": "They would be about the same. The difference between your two numbers is the lever at work.",
+       "hint": "Think about what would change if the place made no difference."
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "title": "Two kinds of scissors",
+     "text": "The oldest scissors had no screw. They were one strip of metal bent into a U, with a blade at each end. You squeezed the blades together and the bend sprang them open again. Such spring scissors were used in West Asia and Egypt more than 3,000 years ago, and sheep shearers in some places use the same design today.\n\nScissors with two crossed blades on a pin appeared later. They were known in the Roman world roughly 2,000 years ago. It is not known who first thought of the pin.\n\nPeople used levers long before anyone wrote down why they work. The Greek thinker Archimedes, who lived in Sicily from about 287 to 212 BCE, is the first person known to have written the rule of the lever as mathematics.",
+     "when": "More than 3,000 years ago to about 2,000 years ago"
+    },
+    {
+     "type": "open",
+     "q": "Most scissors are shaped for the right hand. About one person in ten is left-handed. Why are some people left-handed?",
+     "views": [
+      {
+       "who": "Chris McManus, a psychologist in London, in his book 'Right Hand, Left Hand' (2002)",
+       "view": "Handedness runs partly in families, and a simple model with one gene and a large share of chance fits the family patterns quite well."
+      },
+      {
+       "who": "Geneticists who have compared the DNA of very large numbers of people",
+       "view": "There is no single gene for handedness. Many genes each make a tiny difference, and all of them together still explain only a small part. Identical twins, who share their DNA, quite often differ in which hand they use."
+      },
+      {
+       "who": "Peter Hepper and others who have watched babies before birth by ultrasound",
+       "view": "Most babies already favour one hand in the womb. Something very early in the growing of the body tips the balance, and what that is has not been found."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your scissors and mark the fulcrum, the place where your fingers push, and the best place for thick cloth. Write your layer counts and your two distances. Then draw what the needle point did to the threads of the cloth.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "machine",
+   "n": 6,
+   "title": "The machine that stitches with two threads",
+   "question": "A hand needle goes right through the cloth and out the other side. A machine needle never lets go of the machine. So how does it make a stitch?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look closely at a seam on your shirt. The stitches are small and perfectly even, and they look the same on the front and on the back. No hand made these. Now find the stitching across the top of a rice or atta sack. A person or a machine stitched that too, but in quite another way: pull the right thread end and the whole row runs out in one go. The two seams hold their secrets in how the thread is looped.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "soft",
+        "M6 30H114V36H6Z"
+       ],
+       [
+        "red",
+        "M14 28H28M30 28H44M46 28H60M62 28H76M78 28H92M94 28H108M14 28V33M30 28V33M46 28V33M62 28V33M78 28V33M94 28V33M110 28V33"
+       ],
+       [
+        "cut",
+        "M14 38H28M30 38H44M46 38H60M62 38H76M78 38H92M94 38H108M14 38V33M30 38V33M46 38V33M62 38V33M78 38V33M94 38V33M110 38V33"
+       ],
+       [
+        "dark",
+        "M12.9 33A1.1 1.1 0 1 0 15.1 33A1.1 1.1 0 1 0 12.9 33ZM28.9 33A1.1 1.1 0 1 0 31.1 33A1.1 1.1 0 1 0 28.9 33ZM44.9 33A1.1 1.1 0 1 0 47.1 33A1.1 1.1 0 1 0 44.9 33ZM60.9 33A1.1 1.1 0 1 0 63.1 33A1.1 1.1 0 1 0 60.9 33ZM76.9 33A1.1 1.1 0 1 0 79.1 33A1.1 1.1 0 1 0 76.9 33ZM92.9 33A1.1 1.1 0 1 0 95.1 33A1.1 1.1 0 1 0 92.9 33ZM108.9 33A1.1 1.1 0 1 0 111.1 33A1.1 1.1 0 1 0 108.9 33Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        18,
+        "top thread"
+       ],
+       [
+        60,
+        52,
+        "bottom thread"
+       ],
+       [
+        60,
+        68,
+        "they lock inside the cloth"
+       ]
+      ],
+      "caption": "A machine seam seen from the side, as if the cloth were sliced along it. One thread runs along the top and another along the bottom. At every hole the two threads loop round each other in the middle of the cloth."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Unpick a seam, then lock a stitch by hand",
+     "need": "A worn-out woven garment nobody needs, a blunt needle, a strip of card, two threads of different colours, and something to make holes in the card (a grown-up does this). An empty rice or atta sack if you have one.",
+     "steps": [
+      {
+       "t": "On the old garment, find a straight seam. Slide the blunt needle under one stitch and lift. Loosen four or five stitches on the front, then turn over and do the same on the back. Pull gently. How many separate threads make this seam?"
+      },
+      {
+       "t": "If you have a sack: find the row of stitching across its top. One side looks like a line of dashes and the other like a chain of loops. Undo the last loop of the chain and pull the thread. Watch what happens."
+      },
+      {
+       "t": "Now be the machine. A grown-up makes five holes in a row along the card. Hold a red thread on top and a blue thread underneath."
+      },
+      {
+       "t": "Push a loop of the red thread down through the first hole. Do not push the end through, only a loop. Pass the whole blue thread through that red loop. Pull the red loop back up until the crossing sits in the hole. That is one lock stitch. Do the same at each hole.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "soft",
+          "M8 28H112V33H8Z"
+         ],
+         [
+          "red",
+          "M12 24H40V40a6 6 0 0 0 12 0V24H100"
+         ],
+         [
+          "cut",
+          "M12 48H40L52 44H100"
+         ],
+         [
+          "dark",
+          "M44 4L48 4L46.6 26L46 30L45.4 26Z"
+         ]
+        ],
+        "text": [
+         [
+          20,
+          16,
+          "red, on top"
+         ],
+         [
+          86,
+          58,
+          "blue, underneath"
+         ],
+         [
+          46,
+          70,
+          "a loop, not the end"
+         ]
+        ],
+        "caption": "A strip of card seen from the side. A red thread on top dips down through a hole as a loop. A blue thread underneath passes through the red loop."
+       }
+      },
+      {
+       "t": "Now test your work. Tug the red thread, then the blue. Can either one be pulled out alone?"
+      }
+     ],
+     "record": [
+      {
+       "k": "seamThreads",
+       "label": "Separate threads in the machine seam",
+       "unit": "threads"
+      },
+      {
+       "k": "sackRan",
+       "label": "The sack stitching: did it all run out?",
+       "unit": ""
+      },
+      {
+       "k": "locks",
+       "label": "Lock stitches you made on the card",
+       "unit": "stitches"
+      }
+     ],
+     "safety": "A grown-up makes the holes in the card and does any cutting of the old garment."
+    },
+    {
+     "type": "predict",
+     "q": "A machine needle is fixed to the machine at its top end and can only go down and up. Where must its eye be?",
+     "options": [
+      "At the top, like a hand needle",
+      "In the middle",
+      "Right beside the point"
+     ],
+     "answer": 2,
+     "why": "Beside the point. The eye has to carry the thread down through the cloth, and only the pointed end goes through. With the eye at the point, the needle can push a loop of thread below the cloth and come straight back up, leaving the loop behind for a moment. Inventors struggled for years while they tried to copy the hand, with a needle that passed right through. Moving the eye to the point was the idea that made the machine possible."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "soft",
+        "M6 38H114V43H6Z"
+       ],
+       [
+        "cut",
+        "M60 60m-12 0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0M60 48L66 52"
+       ],
+       [
+        "dark",
+        "M58 4H62L61 30L60 35L59 30Z"
+       ],
+       [
+        "red",
+        "M20 36H52"
+       ]
+      ],
+      "moves": [
+       {
+        "item": 2,
+        "path": "M0 0V16V0",
+        "dur": 1.2,
+        "loop": true
+       }
+      ],
+      "spins": [
+       {
+        "item": 1,
+        "deg": 360,
+        "dur": 1.2
+       }
+      ],
+      "caption": "A sewing machine seen from the side. Above the cloth a needle moves down and up. Below the cloth a round hook turns once for every stroke of the needle."
+     },
+     "do": "Press play. Watch the needle and the round hook below the cloth together. Count how many times the hook turns for each stroke of the needle.",
+     "see": "The two keep perfect time. Each time the needle dips, the hook comes round and catches the loop of thread the needle has left. One turn of the wheel under the machine drives both, so they can never fall out of step.",
+     "wish": "The full lock stitch in slow motion, in two colours: the needle carries a loop of top thread below the cloth; the point of the turning hook catches the loop and carries it right round the bobbin that holds the bottom thread; the take-up lever pulls the loop back up until the crossing sits inside the cloth; the feed moves the cloth one stitch along. A speed slider, and a button to step through the four stages one at a time."
+    },
+    {
+     "type": "know",
+     "title": "How a lock stitch is made",
+     "text": "A sewing machine uses two threads. The top thread comes from the reel and goes through the eye at the needle's point. The bottom thread is wound on a small spool called a bobbin, which sits in a case under the cloth.\n\nOne. The needle goes down through the cloth, carrying the top thread. Two. As the needle starts back up, the thread goes slack and bulges into a small loop beneath the cloth. Three. A turning hook catches that loop and carries it all the way round the bobbin, so the top thread now passes round the bottom thread. Four. A lever above pulls the top thread tight, and the place where the two threads cross is drawn up into the middle of the cloth. Then small metal teeth under the cloth move it along by one stitch.\n\nBecause the crossing is hidden inside the cloth, the seam looks the same from both sides. Because each stitch is locked by a second thread, a break does not make the whole seam run. The sack stitch is different: it is a chain stitch, made from one thread looped through itself, and it is used on sacks on purpose, so that they open with one pull.\n\nThe machine itself is built from simple machines. The wheel you turn, by hand or foot or motor, is a wheel and axle. Inside, bent rods called cranks change round-and-round turning into the needle's up-and-down. Levers lift the pressing foot and pull the thread. Screws set how tight the thread is held. The treadle under an old machine is a lever worked by the feet.",
+     "unit": "sci.forces.simple-machines"
+    },
+    {
+     "type": "math",
+     "title": "Hand against machine",
+     "text": "In the fourth sitting you counted your running stitches in one minute. A home sewing machine with a motor makes several hundred stitches a minute, and many reach about a thousand. Let us compare, using 600 for the machine.",
+     "worked": [
+      {
+       "t": "A machine seam often has 4 stitches in each centimetre. The side seam of a child's shirt is about 40 cm.",
+       "eq": "40 × 4 = 160 stitches"
+      },
+      {
+       "t": "Karthik makes 20 stitches a minute by hand.",
+       "eq": "160 ÷ 20 = 8 minutes"
+      },
+      {
+       "t": "The machine makes 600 stitches a minute, which is 10 every second.",
+       "eq": "160 ÷ 10 = 16 seconds"
+      },
+      {
+       "t": "How many times as fast is the machine?",
+       "eq": "600 ÷ 20 = 30 times"
+      }
+     ],
+     "ask": [
+      {
+       "q": "You made {stitchMin} stitches in a minute. How long would the 160-stitch seam take you?",
+       "a": "Divide 160 by your number. The answer is in minutes.",
+       "hint": "160 ÷ your stitches in one minute."
+      },
+      {
+       "q": "How many times as fast as you is a machine making 600 stitches a minute?",
+       "a": "Divide 600 by your number.",
+       "hint": "600 ÷ your stitches in one minute."
+      },
+      {
+       "q": "A machine runs at 600 stitches a minute with stitches 2.5 mm long. How far does the seam grow in one minute?",
+       "a": "600 × 2.5 mm = 1,500 mm, which is 150 cm, or one and a half metres.",
+       "hint": "Multiply, then change millimetres into centimetres by dividing by 10."
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "title": "Many inventors, and the people at the machines",
+     "text": "No one person invented the sewing machine. In 1790 Thomas Saint in England drew a design for one, and it seems he never built it. In 1830 Barthélemy Thimonnier, a French tailor, patented a machine that made a chain stitch, and set up a workshop where his machines sewed army uniforms. Other tailors, afraid for their living, attacked the workshop and destroyed the machines.\n\nIn the 1830s Walter Hunt in New York built a machine with a needle whose eye was at the point and a second thread underneath: the lock stitch. He did not patent it at the time. One story, which cannot be checked, says he feared it would take work away from the women who sewed for a living.\n\nIn 1846 Elias Howe patented a lock-stitch machine with an eye-pointed needle. In 1851 Isaac Singer patented a machine that was much easier to use, with a needle that moved straight up and down, and he sold it widely. Howe took Singer and others to court over his patent and won. In 1856 the rival makers ended the fight by agreeing to share their patents.\n\nSewing machines reached India within a few decades, and machines worked by hand or by a foot treadle are still in daily use in tailoring shops and homes across the country. The machine made clothes far cheaper, and it gave many women a way to earn money, at home or in a factory. A woman with her own machine could take in tailoring work and be paid for it herself. In many Indian towns the tailor at the machine is a man, and in many homes the stitcher is a woman. The work belongs to anyone.\n\nBut the machine also made the clothing factory, and factory owners often paid very little for very long days. In New York on 25 March 1911, a fire broke out at the Triangle Shirtwaist Factory. Doors had been kept locked. 146 workers died, most of them young women and girls who had come from other countries to find work. The anger that followed led to new laws on fire safety and working hours.\n\nOn 24 April 2013 the Rana Plaza building at Savar, near Dhaka in Bangladesh, fell down. It held clothing factories. Cracks had been seen the day before, and workers were told to come in all the same. More than 1,100 people died. Most of the clothes made there were for shops in rich countries.",
+     "when": "1790 to 1856 for the invention; 1911 and 2013 for the two disasters"
+    },
+    {
+     "type": "people",
+     "who": "Helen Augusta Blanchard",
+     "when": "1840 to 1922; her zigzag patent is from 1873",
+     "where": "Maine and other parts of the United States",
+     "text": "The first machines could only sew a straight line, and a straight seam along a cut edge does not stop the edge from fraying. Blanchard worked out a machine in which the needle swings from side to side as it sews, making a zigzag. A zigzag stitch wraps the raw edge so that it cannot fray, and it also stretches, so it does not snap on stretchy cloth. She took out 28 patents in her life, most of them for sewing machines and their parts. One of her machines is kept in the Smithsonian's National Museum of American History.",
+     "credit": "Books about the sewing machine usually name Howe and Singer and leave Blanchard out. She was added to the United States' National Inventors Hall of Fame in 2006, more than eighty years after she died."
+    },
+    {
+     "type": "open",
+     "q": "Has the sewing machine made life better for the people who sew?",
+     "views": [
+      {
+       "who": "Naila Kabeer, an economist who listened to women garment workers in Dhaka and London for her book 'The Power to Choose' (2000)",
+       "view": "For many women in Bangladesh, a factory wage was the first money of their own. It gave them more say at home and in their own lives, even though the work was hard."
+      },
+      {
+       "who": "The Clean Clothes Campaign, a network of groups that speaks up for garment workers",
+       "view": "Clothes are cheap because the people who sew them are paid too little and work in unsafe places. The companies that sell the clothes should be made to answer for this."
+      },
+      {
+       "who": "SEWA, the union of self-employed women in India",
+       "view": "Very many women sew at home for a rate per piece, unseen and uncounted. What changes their lives is not the machine but joining together, so that they can ask for a fair rate. You will meet SEWA again in the eleventh sitting."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Tape your card of lock stitches into your book. Draw the four steps of a lock stitch in four small boxes. Then ask someone in your family or your street who uses a sewing machine: who taught them, and what was the first thing they made? Write their answer.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "colour",
+   "n": 7,
+   "title": "Colour from the kitchen",
+   "question": "Why does a turmeric stain turn red when soap touches it, and why do some colours wash out while others stay?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Anyone who has washed a shirt with a sambar stain on it has seen a strange thing. The yellow stain turns red-brown the moment soap touches it, and goes yellow again when the soap is rinsed away. The turmeric is still there. Only its colour has changed. Today you colour your own embroidery thread with three things from the kitchen, and then test, over three days, which colours are worth keeping.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M17 22c-6 8 -6 20 0 28M24 22c-6 8 -6 20 0 28M24 22c6 8 6 20 0 28M31 22c6 8 6 20 0 28M16 36H32"
+       ],
+       [
+        "red",
+        "M53 22c-6 8 -6 20 0 28M60 22c-6 8 -6 20 0 28M60 22c6 8 6 20 0 28M67 22c6 8 6 20 0 28M52 36H68"
+       ],
+       [
+        "cut",
+        "M89 22c-6 8 -6 20 0 28M96 22c-6 8 -6 20 0 28M96 22c6 8 6 20 0 28M103 22c6 8 6 20 0 28M88 36H104"
+       ]
+      ],
+      "text": [
+       [
+        24,
+        66,
+        "turmeric"
+       ],
+       [
+        60,
+        66,
+        "beetroot"
+       ],
+       [
+        96,
+        66,
+        "onion skin"
+       ]
+      ],
+      "caption": "Three small bundles of thread side by side, one dyed with turmeric, one with beetroot and one with onion skins."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Dye three threads and test them for three days",
+     "need": "White cotton thread or a strip of old white cotton cloth, a spoon of turmeric powder, half a beetroot, the dry brown skins of three or four onions, three steel bowls, hot water, a bar of soap, half a lemon. A grown-up handles the hot water.",
+     "steps": [
+      {
+       "t": "Make three dye baths. A grown-up pours a cup of hot water into each bowl. Stir the turmeric into the first, grate the beetroot into the second, and crush the onion skins into the third. Wind three small bundles of white thread and put one in each bowl. Leave them for an hour, stirring now and then."
+      },
+      {
+       "t": "Lift the bundles out with a spoon, squeeze them, rinse each once in plain water, and hang them to dry in the shade. Wash your hands: turmeric stains fingers too."
+      },
+      {
+       "t": "The soap test. Cut a short piece of the dry turmeric thread. Rub a wet bar of soap on one half. Watch the colour. Then squeeze lemon juice on the soapy part and watch again."
+      },
+      {
+       "t": "The keeping test. Cut each dyed bundle into three pieces. Tape one piece of each colour inside a closed book. Wash the second piece of each with soap, rinse and dry. Tie the third piece of each where the Sun will shine on it, on a window grille or a clothes line.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M6 14H36V54H6Z"
+         ],
+         [
+          "thin",
+          "M21 14V54"
+         ],
+         [
+          "paper",
+          "M48 30h24l-3 26h-18Z"
+         ],
+         [
+          "thin",
+          "M51 38h18"
+         ],
+         [
+          "paper",
+          "M92 22A8 8 0 1 0 108 22A8 8 0 1 0 92 22Z"
+         ],
+         [
+          "cut",
+          "M100 8V4M100 40V36M86 22H82M118 22H114M90 12L87 9M110 12L113 9"
+         ],
+         [
+          "thin",
+          "M84 50H116"
+         ],
+         [
+          "red",
+          "M92 50V62M100 50V62M108 50V62"
+         ]
+        ],
+        "text": [
+         [
+          21,
+          66,
+          "in a book"
+         ],
+         [
+          60,
+          66,
+          "washed"
+         ],
+         [
+          100,
+          74,
+          "in the Sun"
+         ]
+        ],
+        "caption": "Three places for the dyed threads: taped inside a closed book, washed in a bowl of soapy water, and hung on a line in the Sun."
+       }
+      },
+      {
+       "t": "After three days, lay all nine pieces side by side on white paper. For each colour, compare the washed piece and the sunned piece with the one kept in the book."
+      }
+     ],
+     "record": [
+      {
+       "k": "soapColour",
+       "label": "Turmeric thread with soap turned",
+       "unit": ""
+      },
+      {
+       "k": "lemonColour",
+       "label": "With lemon juice it turned",
+       "unit": ""
+      },
+      {
+       "k": "washWorst",
+       "label": "The colour that washing changed most",
+       "unit": ""
+      },
+      {
+       "k": "sunWorst",
+       "label": "The colour that the Sun changed most",
+       "unit": ""
+      },
+      {
+       "k": "kept",
+       "label": "The colour that lasted best",
+       "unit": ""
+      }
+     ],
+     "safety": "A grown-up pours and carries the hot water. Wear old clothes and cover the table: these colours stain."
+    },
+    {
+     "type": "predict",
+     "q": "Beetroot gives the deepest, brightest colour in the bowl. After washing and three days in the Sun, how do you think it will compare with the others?",
+     "options": [
+      "It will stay the brightest",
+      "It will fade the most: bright in the bowl does not mean it will last",
+      "All three will fade equally"
+     ],
+     "answer": 1,
+     "why": "For most people who try this, the beetroot thread ends up a pale pinkish brown, the turmeric thread loses some yellow in the wash and more in the Sun, and the onion-skin thread changes least. Your result may differ, because water, thread and sunlight differ from home to home. A colour that soaks into a thread is called a stain. A colour that holds on to the fibre through washing and sunlight is a dye. If you guessed the beetroot would last, you were trusting your eyes on the first day, and so did everyone until they tested."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "From sour to soapy: the pH number",
+      "min": 1,
+      "max": 14,
+      "start": 7,
+      "unit": "pH",
+      "show": [
+       {
+        "at": [
+         1,
+         3
+        ],
+        "say": "Strongly sour: lemon juice, vinegar, tamarind water. These are acids. Turmeric stays bright yellow."
+       },
+       {
+        "at": [
+         4,
+         6
+        ],
+        "say": "Mildly sour: curd, tomato, most rain. Weak acids. Turmeric stays yellow."
+       },
+       {
+        "at": [
+         7,
+         7
+        ],
+        "say": "The middle: pure water. Neither acid nor base. Turmeric is yellow."
+       },
+       {
+        "at": [
+         8,
+         9
+        ],
+        "say": "Mildly soapy: water with baking soda in it. These are bases. Turmeric begins to turn orange and then red."
+       },
+       {
+        "at": [
+         10,
+         14
+        ],
+        "say": "Strongly soapy: bar soap, washing soda. Stronger bases. Turmeric is red-brown. Add lemon juice, and it slides back to yellow."
+       }
+      ]
+     },
+     "do": "Slide from 1 to 14 and find the place where turmeric changes. Then test real things on a scrap of turmeric cloth: lemon, curd, plain water, baking soda in water, soap.",
+     "see": "Turmeric gives the same yellow for everything from strong acid to plain water, and changes only on the soapy side, at about 8. So turmeric can tell you that something is a base, but it cannot tell lemon juice from water. A substance that changes colour like this is called an indicator."
+    },
+    {
+     "type": "know",
+     "title": "Acids, bases, and why colour can change",
+     "text": "Sour things such as lemon, tamarind and curd are acids. Soapy, slippery things such as soap, baking soda and washing soda are bases. Scientists measure how acid or how basic a liquid is with a number called pH. Low numbers are acids, 7 is the middle, and high numbers are bases.\n\nThe yellow in turmeric comes from a molecule called curcumin. A thing has a colour because of which parts of light its molecules take in and which they send back to your eye. In a base, the curcumin molecule loses a tiny piece, and its shape shifts a little. The changed molecule takes in different light, so you see red-brown. Add acid, the piece goes back, and the yellow returns. Nothing was washed away. The same molecules were there all the time.\n\nStaying on the thread is a separate matter. To be a dye, a colour molecule has to hold on to the fibre. Beetroot's red molecules dissolve easily in water and hold on to cotton only weakly, so the wash carries them off, and light and air break them down. Turmeric holds on to cotton better, though soap still carries some away, and sunlight breaks curcumin apart, so it fades. Onion skins hold colour molecules that grip fibre better and stand up to light better.\n\nDyers have known for thousands of years how to help a colour hold: they soak the cloth first in something that grips both the fibre and the dye, such as alum. That helper is called a mordant. Dyeing with mordants, and patterns made by tying and by wax, belong to the Cloth and Colour projects.",
+     "unit": "sci.chemistry.acids-and-bases"
+    },
+    {
+     "type": "math",
+     "title": "A fair table of results",
+     "text": "You tested three colours in three ways. That makes nine pieces, and nine results are too many to hold in your head. A table sets them out so that you can read across and down.",
+     "worked": [
+      {
+       "t": "Three colours, each tested three ways:",
+       "eq": "3 × 3 = 9 pieces"
+      },
+      {
+       "t": "Give each piece a score: 3 if it looks the same as the piece kept in the book, 2 if it is a little paler, 1 if it is much paler or has changed colour."
+      },
+      {
+       "t": "Ammu's onion-skin thread scored 3 for the book, 3 for the wash and 2 for the Sun.",
+       "eq": "3 + 3 + 2 = 8 out of 9"
+      },
+      {
+       "t": "Her beetroot thread scored 3, 1 and 1.",
+       "eq": "3 + 1 + 1 = 5 out of 9"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Draw a table with three rows (turmeric, beetroot, onion skin) and three columns (book, washed, Sun). Score every piece 3, 2 or 1. Which colour has the highest total?",
+       "a": "There is no one right answer: it is whatever your threads show. You wrote '{kept}' as the colour that lasted best. Does your table agree with what your eyes told you?",
+       "hint": "Add across each row."
+      },
+      {
+       "q": "Why did you keep one piece of each colour in a closed book?",
+       "a": "So that you have something to compare with. Without the piece that was neither washed nor sunned, you could not tell how much the others had changed. Scientists call this piece the control.",
+       "hint": "What would you compare the faded pieces with otherwise?"
+      },
+      {
+       "q": "If you wanted to test four colours in three ways, how many pieces would you need?",
+       "a": "12. 4 × 3 = 12.",
+       "hint": "Colours × ways."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Digambar Biswas, Bishnu Charan Biswas, and the indigo farmers of Bengal",
+     "when": "1859 to 1860",
+     "where": "Nadia district and many other districts of Bengal",
+     "text": "For a very long time the best blue dye in the world came from the indigo plant, and India grew so much that the word 'indigo' itself comes from an old Greek word meaning 'from India'. Under British rule, European planters in Bengal made farmers grow indigo on their own fields in place of rice. The planters gave loans that the farmers could never finish paying back, and paid a small part of what the crop was worth. Farmers who refused were beaten, and their houses and crops were destroyed. In 1859 the farmers of a village in Nadia, led by Digambar Biswas and Bishnu Charan Biswas, refused to sow indigo. Village after village joined them. In 1860 the government had to set up an Indigo Commission, which heard the farmers and found that the system was unjust.",
+     "credit": "The writer Dinabandhu Mitra told the farmers' story in his Bengali play Nil Darpan, 'The Indigo Mirror', in 1860. The same wrong went on elsewhere. In 1917 a farmer named Rajkumar Shukla travelled to find Gandhi and brought him to Champaran in Bihar, where farmers were still being forced to grow indigo. Shukla's part is often left out."
+    },
+    {
+     "type": "history",
+     "title": "Blue from a factory",
+     "text": "Around 1880 the German chemist Adolf von Baeyer worked out how to make the blue molecule of indigo in a laboratory, without the plant. It took years more to find a cheap way. In 1897 a German company began to sell factory-made indigo.\n\nWithin about twenty years most of the world's indigo fields were gone. Factory indigo was the same molecule as plant indigo, and it was cheaper and always the same strength. Nearly all blue jeans today are dyed with it.\n\nFor the farmers this cut both ways. The forced growing of indigo ended, but so did a crop that people had grown and traded freely for many centuries before the planters came. A small number of farmers and dyers in India, among them in Tamil Nadu, still grow the indigo plant and make blue the old way.",
+     "when": "1880 to about 1914"
+    },
+    {
+     "type": "open",
+     "q": "Are colours from plants better for the Earth than colours from factories?",
+     "views": [
+      {
+       "who": "Many craftspeople who dye with plants",
+       "view": "Plant dyes come from things that grow again, and what is left over can go back to the soil. Factory dyes are made from oil, and their waste has poisoned rivers."
+      },
+      {
+       "who": "The Madras High Court, in its order of 2011 on the dyeing repeats of Tiruppur",
+       "view": "The court ordered hundreds of dyeing repeats to close until they stopped letting their waste water into the Noyyal river, which had become unfit for farming. The harm from dye waste that is not cleaned is real and has been measured."
+      },
+      {
+       "who": "Textile chemists",
+       "view": "It depends on how the work is done. Dyeing all the world's cloth with plants would need a great deal of farmland and water, and many plant dyes need metal salts to hold. A factory dye used in a works that cleans and reuses its water can do less harm for each shirt. The honest answer is that it has to be measured case by case."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "After three days, tape all nine pieces of thread into your book in a table: three rows for the colours, three columns for book, washed and Sun. Write a score under each. Then write one sentence beginning: 'A stain becomes a dye only if…'",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "warm",
+   "n": 8,
+   "title": "Why layers keep you warm",
+   "question": "A blanket has no fire inside it. So where does the warmth come from?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "On a cold night you pull a blanket over yourself and at first it feels cool. A few minutes later you are warm. The blanket did not heat up by itself: leave it on an empty bed and it stays as cool as the room. The warmth is yours. Today you find out what a cloth really does with it, and why a quilt stitched from thin old saris can beat one thick cloth.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "soft",
+        "M10 60H110V66H10Z"
+       ],
+       [
+        "paper",
+        "M22 60c0 -18 12 -22 30 -22s44 4 48 22Z"
+       ],
+       [
+        "paper",
+        "M16 48A8 8 0 1 0 32 48A8 8 0 1 0 16 48Z"
+       ],
+       [
+        "red",
+        "M50 36L46 22M45.3 24.9L46 22L48.1 24.1M66 36L66 20M64.6 22.6L66 20L67.4 22.6M82 38L86 24M83.9 26.1L86 24L86.7 26.9"
+       ]
+      ],
+      "text": [
+       [
+        66,
+        12,
+        "your own heat"
+       ],
+       [
+        60,
+        76,
+        "the blanket slows it down"
+       ]
+      ],
+      "caption": "A child lying under a blanket. Arrows rise from the blanket, showing the child's own body heat leaving slowly through it."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Three glasses and an ice cube",
+     "need": "Three steel tumblers or glasses of the same size, warm water (as warm as a bath, not hot), old thin cotton cloth, rubber bands or thread, a clock. Two ice cubes and a woollen sock or thick cloth. A thermometer if you have one.",
+     "steps": [
+      {
+       "t": "Leave the first tumbler bare. Wrap the second tightly in one layer of thin cloth. Wrap the third loosely in three layers, so that the cloth is a little puffy, and hold it with a rubber band.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M12 26h18l-2 34h-14Z"
+         ],
+         [
+          "thin",
+          "M13 32h16"
+         ],
+         [
+          "paper",
+          "M51 26h18l-2 34h-14Z"
+         ],
+         [
+          "thin",
+          "M52 32h16"
+         ],
+         [
+          "cut",
+          "M48 22V62H72V22"
+         ],
+         [
+          "paper",
+          "M90 26h18l-2 34h-14Z"
+         ],
+         [
+          "thin",
+          "M91 32h16"
+         ],
+         [
+          "cut",
+          "M87 22V62H111V22"
+         ],
+         [
+          "cut",
+          "M84 22V63H114V22"
+         ],
+         [
+          "cut",
+          "M81 22V63H117V22"
+         ]
+        ],
+        "text": [
+         [
+          21,
+          74,
+          "bare"
+         ],
+         [
+          60,
+          74,
+          "one layer"
+         ],
+         [
+          99,
+          76,
+          "three, loose"
+         ]
+        ],
+        "caption": "Three tumblers of warm water. The first is bare, the second is wrapped in one layer of cloth, and the third is wrapped loosely in three layers."
+       }
+      },
+      {
+       "t": "Fill all three to the same height with the same warm water. If you have a thermometer, write the starting temperature. Cover each with a small plate."
+      },
+      {
+       "t": "While you wait, do the ice test. Wrap one ice cube in the woollen sock or thick cloth. Leave the other bare on a plate beside it. Before you look again, decide which will melt first."
+      },
+      {
+       "t": "After 20 minutes, dip a clean finger in each tumbler, or read the thermometer. Put them in order from warmest to coolest. Then unwrap the ice cube and compare the two."
+      }
+     ],
+     "record": [
+      {
+       "k": "warmest",
+       "label": "The warmest tumbler after 20 minutes",
+       "unit": ""
+      },
+      {
+       "k": "coolest",
+       "label": "The coolest tumbler",
+       "unit": ""
+      },
+      {
+       "k": "startTemp",
+       "label": "Starting temperature, if measured",
+       "unit": "°C"
+      },
+      {
+       "k": "bareTemp",
+       "label": "Bare tumbler after 20 minutes, if measured",
+       "unit": "°C"
+      },
+      {
+       "k": "threeTemp",
+       "label": "Three-layer tumbler after 20 minutes, if measured",
+       "unit": "°C"
+      },
+      {
+       "k": "iceFirst",
+       "label": "The ice cube that melted first (bare or wrapped)",
+       "unit": ""
+      }
+     ],
+     "safety": "Use warm water that a hand can stay in comfortably, never water from a kettle."
+    },
+    {
+     "type": "predict",
+     "q": "One ice cube is wrapped in a warm woollen sock. The other sits bare on a plate. Which melts first?",
+     "options": [
+      "The wrapped one, because wool makes things warm",
+      "The bare one",
+      "Both at the same time"
+     ],
+     "answer": 1,
+     "why": "The bare one melts first. Wool does not make heat. It slows heat down, whichever way the heat is going. Around the tumbler, the cloth slowed heat on its way out. Around the ice, the same kind of cloth slows the room's heat on its way in. If you chose the wrapped one, you were using a very common idea, that warm clothes are a source of warmth. The ice cube shows why that idea cannot be right."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Layers of thin cloth around you",
+      "min": 0,
+      "max": 8,
+      "start": 1,
+      "unit": "layers",
+      "show": [
+       {
+        "at": [
+         0,
+         0
+        ],
+        "say": "No cloth. Moving air carries your heat straight off your skin."
+       },
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "One layer. It stops the moving air from reaching your skin, which already helps a good deal. But a single thin cloth holds very little still air of its own."
+       },
+       {
+        "at": [
+         2,
+         3
+        ],
+        "say": "Two or three layers. Now there are sheets of still air caught between the cloths, 1 or 2 of them. Still air is a very poor carrier of heat."
+       },
+       {
+        "at": [
+         4,
+         6
+        ],
+        "say": "Four to six layers. 3 to 5 sheets of trapped air. This is a kantha quilt: old saris laid on each other and held by rows of stitching."
+       },
+       {
+        "at": [
+         7,
+         8
+        ],
+        "say": "Seven or eight layers. Warmer still, but each new layer adds less than the one before, and the quilt is getting heavy. If its weight squashes the air out, it works worse."
+       }
+      ]
+     },
+     "do": "Slide the layers up one at a time. Before each step, say how many sheets of trapped air there will be.",
+     "see": "The air gaps number one fewer than the layers. Most of the warmth comes from the air, and the cloth's main job is to hold the air still. That is why your loosely wrapped tumbler stayed warmest, and why a puffy quilt is warmer than the same quilt pressed flat."
+    },
+    {
+     "type": "know",
+     "title": "Your body is the heater",
+     "text": "Your body makes heat all the time, in every living cell, from the food you eat. It keeps your inside close to 37 degrees Celsius, day and night, summer and winter. A grown-up who is sitting still gives off roughly as much heat as one old-fashioned light bulb.\n\nHeat moves by itself from warmer things to cooler things. When the air is cooler than your skin, your heat flows out into it. Moving air is the worst thief: wind carries the warmed air away and brings cold air to take its place.\n\nStill air is different. Air that cannot move passes heat on very slowly. A cloth is mostly air: the spaces between its fibres and threads are full of it. Clothes and quilts work by holding a layer of still air against you. Wool is very good at this because each wool fibre is crimped like a tiny spring, so the fibres cannot pack close and plenty of air stays between them.\n\nYour skin has its own version. When you are cold, a tiny muscle at the root of each hair pulls the hair upright, and you see goosebumps. On a furry animal, such as a dog or a bear, raised fur holds a thicker layer of still air. Humans have too little body hair for this to help much, but the muscles still try.\n\nCloth matters in heat as well. Your body cools itself by sweating: as sweat dries, it carries heat away. Cotton soaks up sweat and lets it dry into the air, which is why thin cotton feels right in a Chennai summer. And notice this: your skin does not sense temperature itself so much as how fast heat is leaving or arriving. That is why a steel plate feels colder than a cloth lying beside it in the same room.",
+     "unit": "sci.energy.heat"
+    },
+    {
+     "type": "math",
+     "title": "How much heat did each tumbler lose?",
+     "text": "To find how much something has cooled, subtract the temperature at the end from the temperature at the start. Then you can compare the tumblers fairly.",
+     "worked": [
+      {
+       "t": "Bhavani's water started at 48 °C. After 20 minutes the bare tumbler was at 38 °C.",
+       "eq": "48 − 38 = 10 degrees lost"
+      },
+      {
+       "t": "Her three-layer tumbler was at 43 °C.",
+       "eq": "48 − 43 = 5 degrees lost"
+      },
+      {
+       "t": "The wrapped tumbler lost half as much.",
+       "eq": "5 is half of 10"
+      },
+      {
+       "t": "A kantha made of 5 old saris has this many sheets of trapped air:",
+       "eq": "5 − 1 = 4"
+      }
+     ],
+     "ask": [
+      {
+       "q": "If you used a thermometer: your water started at {startTemp} °C. The bare tumbler ended at {bareTemp} °C and the three-layer one at {threeTemp} °C. How many degrees did each lose?",
+       "a": "Subtract each end temperature from the start. The wrapped one should have lost fewer degrees. If you had no thermometer, your finger's ranking, {warmest} warmest and {coolest} coolest, tells the same story without the numbers.",
+       "hint": "Start − end, twice."
+      },
+      {
+       "q": "A quilt has 7 layers of cloth. How many sheets of trapped air are between them?",
+       "a": "6. One fewer than the layers.",
+       "hint": "Count the gaps between your fingers on one hand: 5 fingers, how many gaps?"
+      },
+      {
+       "q": "Bhavani's bare tumbler lost 10 degrees in 20 minutes. Will it lose another 10 in the next 20?",
+       "a": "No, it will lose less. The closer the water gets to the temperature of the room, the more slowly it cools. Try it and see.",
+       "hint": "Think about what happens once the water is as cool as the room."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "The kantha stitchers of Bengal, and the Inuit seamstresses of the Arctic",
+     "when": "Both traditions are centuries old, and both are alive today",
+     "where": "West Bengal and Bangladesh; Arctic Canada, Greenland and Alaska",
+     "text": "In Bengal, women take saris and dhotis that have become too soft and worn to wear, lay several on each other, and stitch through all the layers with rows of small running stitches. The result is a kantha: a light quilt for a cool night, or a wrap for a new baby. The rows of stitches hold the layers together and keep small pockets of air between them. Nothing is bought, and nothing is thrown away. In the Arctic, where winter is far colder than anywhere in India, Inuit women made the clothing that kept whole families alive. A winter suit was two layers of caribou skin, the inner with the fur towards the body and the outer with the fur facing out, with air held in the fur and between the layers. The seams were stitched so finely that boots could keep water out.",
+     "credit": "Neither group wrote books about heat. Both worked out, by making and testing over many generations, what scientists later wrote down: still air keeps warmth in, and layers hold air. In the Arctic, a family's life depended on the skill of the person who sewed."
+    },
+    {
+     "type": "open",
+     "q": "Which cloth is kinder to the Earth: cotton or polyester?",
+     "views": [
+      {
+       "who": "Imogen Napper and Richard Thompson, who studied washing-machine water in Plymouth, England, in 2016",
+       "view": "One wash of clothes made from factory fibres can let go hundreds of thousands of tiny fibres. They are too small for most filters and end up in rivers and the sea, where fishes and other animals swallow them."
+      },
+      {
+       "who": "People who study farming",
+       "view": "Cotton is a thirsty crop, and much of the world's cotton is grown with a lot of pesticide, which harms farm workers, soil life and insects. A cotton shirt is not harmless just because cotton grows on a plant."
+      },
+      {
+       "who": "Menders, and the kantha tradition",
+       "view": "The kindest cloth is the one that is already made. Wear it for long, mend it, and when it is too soft to wear, stitch it into something else. How long a cloth is used may matter more than what it is made of."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your three tumblers and write them in order from warmest to coolest. Draw the two ice cubes and write which melted first. Then explain to someone in your family, in your own words, why a blanket keeps ice cold, and write down what they said back.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "symmetry",
+   "n": 9,
+   "title": "Matching halves and turning patterns",
+   "question": "Why do so many embroidery designs look the same on the left and the right, and how can I use that to design my own?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at the embroidery on a blouse sleeve, a cushion cover or the border of a sari. Pick one small design, a flower or a star, and hold the edge of a small mirror upright across its middle. Often the half you see in the mirror finishes the design exactly. Stitchers all over India build their designs from matching parts. It makes the work beautiful, and it also saves effort: plan one part well and the rest is already planned.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "red",
+        "M60 40L61.2 38M62 36.7L63.2 34.7M64 33.3L65.2 31.3M66 30L64.8 27.6M64 26L62.8 23.6M62 22L60.8 19.6M60 18L58.8 20.4M58 22L56.8 24.4M56 26L54.8 28.4M54 30L55.2 32M56 33.3L57.2 35.3M58 36.7L59.2 38.7M60 40L62 41.2M63.3 42L65.3 43.2M66.7 44L68.7 45.2M70 46L72.4 44.8M74 44L76.4 42.8M78 42L80.4 40.8M82 40L79.6 38.8M78 38L75.6 36.8M74 36L71.6 34.8M70 34L68 35.2M66.7 36L64.7 37.2M63.3 38L61.3 39.2M60 40L58.8 42M58 43.3L56.8 45.3M56 46.7L54.8 48.7M54 50L55.2 52.4M56 54L57.2 56.4M58 58L59.2 60.4M60 62L61.2 59.6M62 58L63.2 55.6M64 54L65.2 51.6M66 50L64.8 48M64 46.7L62.8 44.7M62 43.3L60.8 41.3M60 40L58 38.8M56.7 38L54.7 36.8M53.3 36L51.3 34.8M50 34L47.6 35.2M46 36L43.6 37.2M42 38L39.6 39.2M38 40L40.4 41.2M42 42L44.4 43.2M46 44L48.4 45.2M50 46L52 44.8M53.3 44L55.3 42.8M56.7 42L58.7 40.8"
+       ],
+       [
+        "fold",
+        "M60 4V76M16 40H104"
+       ]
+      ],
+      "text": [
+       [
+        98,
+        34,
+        "mirror line"
+       ]
+      ],
+      "caption": "A flower of four petals drawn in stitches. Two dashed lines cross at its centre, one upright and one level. Each is a mirror line: the flower is the same on both sides of it."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Cut a motif, count its mirrors, stitch it",
+     "need": "Three squares of paper about as big as your palm, scissors, a pencil, a small mirror if you have one, a piece of plain cloth, thread and a needle.",
+     "steps": [
+      {
+       "t": "Fold the first square in half once. Cut any shape out of the folded edge and open the paper. Find the mirror line. How many are there?"
+      },
+      {
+       "t": "Fold the second square in half, and in half again, into a small square. Cut a shape from the corner where the centre of the paper is. Open it. Count the mirror lines by folding the paper back along each one: if the two halves match exactly, the fold is a mirror line.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M8 22H44V58H8Z"
+         ],
+         [
+          "fold",
+          "M26 22V58M8 40H44"
+         ],
+         [
+          "cut",
+          "M48 40L58 40M55.4 38.6L58 40L55.4 41.4"
+         ],
+         [
+          "paper",
+          "M62 31H80V49H62Z"
+         ],
+         [
+          "cut",
+          "M62 41Q70 41 72 31"
+         ],
+         [
+          "cut",
+          "M84 40L92 40M89.4 38.6L92 40L89.4 41.4"
+         ],
+         [
+          "red",
+          "M106 40L107 38.4M107.7 37.2L108.6 35.6M109.3 34.5L108.3 32.5M107.7 31.2L106.7 29.2M106 27.9L105 29.9M104.3 31.2L103.4 33.2M102.7 34.5L103.7 36.1M104.3 37.2L105.3 38.9M106 40L107.7 41M108.8 41.6L110.4 42.6M111.5 43.3L113.5 42.3M114.8 41.6L116.8 40.7M118.1 40L116.1 39M114.8 38.4L112.8 37.4M111.5 36.7L109.8 37.7M108.8 38.4L107.1 39.3M106 40L105 41.6M104.3 42.8L103.4 44.4M102.7 45.5L103.7 47.5M104.3 48.8L105.3 50.8M106 52.1L107 50.1M107.7 48.8L108.6 46.8M109.3 45.5L108.3 43.9M107.7 42.8L106.7 41.1M106 40L104.3 39M103.2 38.4L101.6 37.4M100.5 36.7L98.5 37.7M97.2 38.4L95.2 39.3M93.9 40L95.9 41M97.2 41.6L99.2 42.6M100.5 43.3L102.2 42.3M103.2 41.6L104.9 40.7"
+         ]
+        ],
+        "text": [
+         [
+          26,
+          68,
+          "fold in four"
+         ],
+         [
+          71,
+          60,
+          "cut"
+         ],
+         [
+          104,
+          72,
+          "open"
+         ]
+        ],
+        "caption": "A square of paper is folded in four, a curved piece is cut from one corner, and the paper is opened to show a motif with four matching parts."
+       }
+      },
+      {
+       "t": "Now a different kind of pattern. On the third square draw a paper windmill: four triangle blades, all leaning the same way round, like the turning picture further down. Try to find a mirror line by folding. Then put a pencil point on its centre and turn the paper slowly. How many times in one full turn does it look exactly as it did at the start?"
+      },
+      {
+       "t": "Choose your favourite of the three. Lay it on the cloth, draw round it lightly in pencil, and stitch along the pencil line in running stitch or backstitch. Keep the paper: it is your pattern."
+      }
+     ],
+     "record": [
+      {
+       "k": "mirrorsOne",
+       "label": "Mirror lines in the motif folded once",
+       "unit": "lines"
+      },
+      {
+       "k": "mirrorsTwo",
+       "label": "Mirror lines in the motif folded in four",
+       "unit": "lines"
+      },
+      {
+       "k": "pinTurns",
+       "label": "Times the windmill looks the same in one full turn",
+       "unit": "times"
+      },
+      {
+       "k": "quarterStitches",
+       "label": "Stitches in one matching part of your motif",
+       "unit": "stitches"
+      }
+     ],
+     "safety": "A grown-up helps with sharp scissors and with a sharp needle."
+    },
+    {
+     "type": "predict",
+     "q": "You drew a windmill with four blades all leaning the same way. How many mirror lines does it have?",
+     "options": [
+      "Four, like the four-petal flower",
+      "Two",
+      "None at all"
+     ],
+     "answer": 2,
+     "why": "None. Fold a windmill along any line and the blades on one side lean the opposite way from the blades on the other, so the halves never match. Yet the windmill is clearly not a jumble: turn it a quarter of the way round and it looks exactly the same. It has turning symmetry without mirror symmetry. If you said four, you spotted its fourness correctly. The four belongs to its turns, not to mirrors."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M60 40m-34 0a34 34 0 1 0 68 0a34 34 0 1 0 -68 0"
+       ],
+       [
+        "red",
+        "M60 40L60 34.8M60 31.3L60 26.1M60 22.7L60 17.5M60 14L62.6 16.6M64.3 18.3L66.9 20.9M68.7 22.7L71.3 25.3M73 27L70.4 29.6M68.7 31.3L66.1 33.9M64.3 35.7L61.7 38.3M60 40L65.2 40M68.7 40L73.9 40M77.3 40L82.5 40M86 40L83.4 42.6M81.7 44.3L79.1 46.9M77.3 48.7L74.7 51.3M73 53L70.4 50.4M68.7 48.7L66.1 46.1M64.3 44.3L61.7 41.7M60 40L60 45.2M60 48.7L60 53.9M60 57.3L60 62.5M60 66L57.4 63.4M55.7 61.7L53.1 59.1M51.3 57.3L48.7 54.7M47 53L49.6 50.4M51.3 48.7L53.9 46.1M55.7 44.3L58.3 41.7M60 40L54.8 40M51.3 40L46.1 40M42.7 40L37.5 40M34 40L36.6 37.4M38.3 35.7L40.9 33.1M42.7 31.3L45.3 28.7M47 27L49.6 29.6M51.3 31.3L53.9 33.9M55.7 35.7L58.3 38.3"
+       ],
+       [
+        "dark",
+        "M58.2 40A1.8 1.8 0 1 0 61.8 40A1.8 1.8 0 1 0 58.2 40Z"
+       ],
+       [
+        "dark",
+        "M60 2L63 8H57Z"
+       ]
+      ],
+      "spins": [
+       {
+        "item": 1,
+        "deg": 360,
+        "dur": 12
+       }
+      ],
+      "caption": "A paper windmill of four triangle blades, drawn in stitches, turns slowly about its centre. A small mark at the top stays still."
+     },
+     "do": "Press play. The mark at the top stays still while the windmill turns. Say 'now' each time the windmill looks exactly as it did at the start. Count your 'nows' in one full turn.",
+     "see": "You say 'now' four times: after a quarter turn, a half turn, three quarters, and the full turn. Mathematicians say the windmill has turning symmetry of order 4. A full turn is 360 degrees, so each step is 360 ÷ 4 = 90 degrees.",
+     "wish": "A stitching pad on squared cloth: the child taps squares to place stitches in one part, and the app copies each stitch at once into the matching parts. Buttons choose the kind of symmetry: one mirror, two mirrors, four mirrors, half turn, quarter turn. A counter shows 'you placed 9, the pattern has 36'."
+    },
+    {
+     "type": "know",
+     "title": "Two kinds of sameness",
+     "text": "A shape has mirror symmetry if a line can be drawn through it so that one side is the mirror picture of the other. Your once-folded motif has one such line. A butterfly with open wings has one. The motif you folded in four has at least two, and four if you happened to cut it evenly.\n\nA shape has turning symmetry if you can turn it part of the way round and it looks unchanged. The number of times it matches in one full turn is called its order. Your windmill has order 4. The three-armed sign on a recycling bin has order 3. Many living beings have both kinds at once: a sea star with five arms has five mirror lines and turning symmetry of order 5.\n\nEmbroiderers use both. In Kasuti work from Karnataka, a design such as a lamp or a temple tower is stitched thread by thread so that the left half mirrors the right. A square motif for the middle of a cloth is often built from one corner, repeated four times. In Phulkari from Punjab, diamonds and stars are repeated across the whole cloth.\n\nSymmetry is one of the deepest ideas in science as well as in art. In 1918 the mathematician Emmy Noether proved that each symmetry in the laws of nature goes together with something that never changes, such as energy. Physicists still build on her proof.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 84,
+      "items": [
+       [
+        "red",
+        "M32 40L33.2 38M34 36.7L35.2 34.7M36 33.3L37.2 31.3M38 30L36.8 27.6M36 26L34.8 23.6M34 22L32.8 19.6M32 18L30.8 20.4M30 22L28.8 24.4M28 26L26.8 28.4M26 30L27.2 32M28 33.3L29.2 35.3M30 36.7L31.2 38.7M32 40L34 41.2M35.3 42L37.3 43.2M38.7 44L40.7 45.2M42 46L44.4 44.8M46 44L48.4 42.8M50 42L52.4 40.8M54 40L51.6 38.8M50 38L47.6 36.8M46 36L43.6 34.8M42 34L40 35.2M38.7 36L36.7 37.2M35.3 38L33.3 39.2M32 40L30.8 42M30 43.3L28.8 45.3M28 46.7L26.8 48.7M26 50L27.2 52.4M28 54L29.2 56.4M30 58L31.2 60.4M32 62L33.2 59.6M34 58L35.2 55.6M36 54L37.2 51.6M38 50L36.8 48M36 46.7L34.8 44.7M34 43.3L32.8 41.3M32 40L30 38.8M28.7 38L26.7 36.8M25.3 36L23.3 34.8M22 34L19.6 35.2M18 36L15.6 37.2M14 38L11.6 39.2M10 40L12.4 41.2M14 42L16.4 43.2M18 44L20.4 45.2M22 46L24 44.8M25.3 44L27.3 42.8M28.7 42L30.7 40.8"
+       ],
+       [
+        "fold",
+        "M32 8V72M4 40H60M10 18L54 62M54 18L10 62"
+       ],
+       [
+        "red",
+        "M92 40L92 36M92 33.3L92 29.3M92 26.7L92 22.7M92 20L94 22M95.3 23.3L97.3 25.3M98.7 26.7L100.7 28.7M102 30L100 32M98.7 33.3L96.7 35.3M95.3 36.7L93.3 38.7M92 40L96 40M98.7 40L102.7 40M105.3 40L109.3 40M112 40L110 42M108.7 43.3L106.7 45.3M105.3 46.7L103.3 48.7M102 50L100 48M98.7 46.7L96.7 44.7M95.3 43.3L93.3 41.3M92 40L92 44M92 46.7L92 50.7M92 53.3L92 57.3M92 60L90 58M88.7 56.7L86.7 54.7M85.3 53.3L83.3 51.3M82 50L84 48M85.3 46.7L87.3 44.7M88.7 43.3L90.7 41.3M92 40L88 40M85.3 40L81.3 40M78.7 40L74.7 40M72 40L74 38M75.3 36.7L77.3 34.7M78.7 33.3L80.7 31.3M82 30L84 32M85.3 33.3L87.3 35.3M88.7 36.7L90.7 38.7"
+       ],
+       [
+        "cut",
+        "M112 30A22 22 0 0 1 112 50M114 46L112 50L108 48"
+       ]
+      ],
+      "text": [
+       [
+        32,
+        80,
+        "4 mirror lines"
+       ],
+       [
+        92,
+        76,
+        "turns only"
+       ]
+      ],
+      "caption": "Two motifs drawn in stitches. On the left, a flower of four petals with four dashed mirror lines through its centre. On the right, a windmill of four triangle blades with a curved arrow: it matches itself when turned, but has no mirror line."
+     },
+     "unit": "sci.patterns-symmetry.symmetry-in-nature"
+    },
+    {
+     "type": "math",
+     "title": "Counting with symmetry",
+     "text": "Symmetry lets you count a whole design from one part. Count the stitches in one matching part and multiply by the number of parts.",
+     "worked": [
+      {
+       "t": "A motif has four matching quarters. One quarter takes 12 stitches.",
+       "eq": "12 × 4 = 48 stitches"
+      },
+      {
+       "t": "A star has 8 matching points. One point takes 7 stitches.",
+       "eq": "7 × 8 = 56 stitches"
+      },
+      {
+       "t": "A shape with turning symmetry of order 6 matches itself every:",
+       "eq": "360 ÷ 6 = 60 degrees"
+      },
+      {
+       "t": "Mirror lines of some shapes: a rectangle has 2, a square has 4, a triangle with three equal sides has 3. A circle has more than anyone could count: every line through its centre is one."
+      }
+     ],
+     "ask": [
+      {
+       "q": "One matching part of your motif has {quarterStitches} stitches. How many stitches are in your whole motif?",
+       "a": "Multiply by the number of matching parts: by 2 if you folded once, by 4 if you folded in four.",
+       "hint": "Stitches in one part × number of parts."
+      },
+      {
+       "q": "Write the capital letters A, B, H, N, S, X. Which have a mirror line? Which look the same after half a turn?",
+       "a": "A, B, H and X have a mirror line (H and X have at least two). H, N, S and X look the same after half a turn. N and S have turning symmetry and no mirror line, like the windmill.",
+       "hint": "Try each with a mirror, then turn the page upside down."
+      },
+      {
+       "q": "A flower motif has turning symmetry of order 5. Through how many degrees must you turn it to match itself the first time?",
+       "a": "72 degrees. 360 ÷ 5 = 72.",
+       "hint": "A full turn ÷ the order."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "The Kasuti stitchers of Karnataka",
+     "when": "The craft is many centuries old; nobody knows exactly when it began",
+     "where": "Dharwad, Hubballi and the districts around them in north Karnataka",
+     "text": "Kasuti is done by counting. The stitcher draws nothing on the cloth. She counts the threads of the weave, so many across and so many up, and places each stitch by number. There are four stitches. Gavanti is a line made by going along in running stitch and then coming back to fill the gaps. Murgi is a zigzag made the same way. Negi is a running stitch that copies the look of weaving. Menthi is a small cross, named after fenugreek seeds. The work has no knots, and in the first two stitches the back of the cloth looks the same as the front. The designs are drawn from life around the stitchers: lamps, temple towers, chariots, cradles, birds, flowers.",
+     "credit": "Kasuti was passed from mother to daughter and from neighbour to neighbour, and the women who built up its hundreds of designs did not sign them. Counting threads to place a design is the same idea as plotting points on squared paper, and these stitchers were doing it long before squared paper was sold in shops."
+    },
+    {
+     "type": "open",
+     "q": "Your body has a mirror line on the outside, but inside, your heart leans to the left. How does a growing body tell left from right?",
+     "views": [
+      {
+       "who": "Nobutaka Hirokawa and his team in Tokyo, from work on mice published in 1998",
+       "view": "Very early, when the body is a tiny disc of cells, a small pit forms whose cells each carry a spinning hair. The hairs all spin the same way and sweep the fluid around them to the left. That leftward flow is the first signal."
+      },
+      {
+       "who": "Michael Levin, a biologist in the United States",
+       "view": "In frogs and some other animals, left and right already differ before any such hairs exist, in the way electric charge and small molecules are spread among the first few cells. The flow may not be the first step for every animal."
+      },
+      {
+       "who": "Biologists in general",
+       "view": "Roughly one person in ten thousand has every inner organ on the opposite side, heart on the right, and most are perfectly healthy. Exactly how left is chosen, and whether all animals do it the same way, is still being worked out."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Glue your three paper motifs into your book. On each, draw every mirror line in a dotted line and write its number of turns. Then design a new motif on squared paper by drawing only one quarter, and let a friend or a grown-up complete the other three quarters from your quarter alone.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "borders",
+   "n": 10,
+   "title": "A border that repeats",
+   "question": "If I know the small part of a border that repeats, can I say what the hundredth stitch will be without stitching ninety-nine?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Run your finger along the border of a sari, a towel or a bedsheet. Somewhere a small piece of the design ends, and the same piece begins again. Find where. That small piece is called the repeat. A border that goes all the way round a sari, six metres or so, may be one repeat a few centimetres long, made again and again. Once you see the repeat, you know the whole border, even the part folded out of sight.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M4 26H116V54H4Z"
+       ],
+       [
+        "red",
+        "M8 40L16 40M19 40L22 40M25 37L31 43M25 43L31 37M35 40L43 40M46 40L49 40M52 37L58 43M52 43L58 37M62 40L70 40M73 40L76 40M79 37L85 43M79 43L85 37M89 40L97 40M100 40L103 40M106 37L112 43M106 43L112 37"
+       ],
+       [
+        "cut",
+        "M8 60V64H33V60"
+       ]
+      ],
+      "text": [
+       [
+        21,
+        74,
+        "one repeat"
+       ],
+       [
+        60,
+        18,
+        "long, short, cross, and again"
+       ]
+      ],
+      "caption": "A border of stitches along a strip of cloth: a long stitch, a short stitch and a cross, repeated four times. A bracket marks the first three as one repeat."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Design a border and stitch it",
+     "need": "Squared paper (or draw your own squares), a pencil, a strip of plain cloth about 30 cm long, thread, a needle and a ruler.",
+     "steps": [
+      {
+       "t": "Choose three or four different stitches or marks: a long stitch, a short stitch, a cross, a slanting stitch, a small V. Decide their order. That is your repeat. Draw it on squared paper and draw it again beside itself five times, so you can see it as a border."
+      },
+      {
+       "t": "Measure how long one repeat is on the paper, in centimetres."
+      },
+      {
+       "t": "Rule a light pencil line along the cloth. Stitch your border along it, saying the repeat aloud as you go: 'long, short, cross, long, short, cross'. Make at least six whole repeats."
+      },
+      {
+       "t": "Now change one thing. Stitch a second row under the first, with the same repeat, but flip every second repeat upside down, or start the row half a repeat along. Look at how different the two rows feel.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "red",
+          "M10 22L16.9 22M21.5 22L28.4 22M33 22L39.9 22M44.5 22L51.4 22M56 22L62.9 22M67.5 22L74.4 22M79 22L85.9 22M90.5 22L97.4 22M102 22L108.9 22"
+         ],
+         [
+          "red",
+          "M10 49L16.9 49M21.5 59L28.4 59M33 49L39.9 49M44.5 59L51.4 59M56 49L62.9 49M67.5 59L74.4 59M79 49L85.9 49M90.5 59L97.4 59M102 49L108.9 49"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          12,
+          "all on one line"
+         ],
+         [
+          60,
+          74,
+          "up, down, up, down: like footprints"
+         ]
+        ],
+        "caption": "Two rows of stitches. In the top row every stitch lies on one line. In the bottom row the stitches step up and down in turn, like left and right footprints."
+       }
+      }
+     ],
+     "record": [
+      {
+       "k": "unitCount",
+       "label": "Stitches in one repeat of your border",
+       "unit": "stitches"
+      },
+      {
+       "k": "unitLen",
+       "label": "Length of one unit",
+       "unit": "cm"
+      },
+      {
+       "k": "unitsDone",
+       "label": "Whole repeats you stitched",
+       "unit": "repeats"
+      }
+     ],
+     "safety": "A grown-up helps with a sharp needle."
+    },
+    {
+     "type": "predict",
+     "q": "A border repeats: long, short, cross, long, short, cross… What is the 20th stitch?",
+     "options": [
+      "A long stitch",
+      "A short stitch",
+      "A cross"
+     ],
+     "answer": 1,
+     "why": "A short stitch. The repeat has 3 stitches, so every 3rd stitch is a cross: the 3rd, 6th, 9th, and on to the 18th. The 19th starts a new repeat with a long stitch, and the 20th is a short one. You can skip the counting by dividing: 20 ÷ 3 is 6 whole repeats with 2 left over, and the 2nd stitch of a repeat is short."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "count",
+      "items": "✖️",
+      "total": 20,
+      "pick": "Tap every third stitch: these are the crosses"
+     },
+     "do": "The 20 marks stand for the first 20 stitches of the border 'long, short, cross'. Tap each one that is a cross and read out its number as you tap.",
+     "see": "You tapped 3, 6, 9, 12, 15 and 18: the three times table. Six crosses, and two stitches left over at the end. Those two are the remainder. The remainder tells you how far into the next repeat you are, and that tells you which stitch it is."
+    },
+    {
+     "type": "know",
+     "title": "Slide, flip, turn, and footprints",
+     "text": "Every border is made by taking one repeat and moving it. The plainest move is the slide: the repeat is copied along the line with nothing else changed. All borders have this.\n\nA repeat can also be flipped. Flip it over an upright line and you get its mirror picture facing the other way, like the two ends of a bracket. Flip it over the border's own line and the top mirrors the bottom.\n\nA repeat can be given a half turn, so that it stands on its head. And there is one more move that people often miss: slide half a step and flip top to bottom at the same time. Your own footprints in wet sand do this. Left, right, left, right: each print is the mirror of the last, moved along. A row of stitches that step up and down in turn is built this way.\n\nMathematicians have proved something surprising about these moves. However you mix them, there are exactly seven different kinds of repeating border, and no more. Every border on every cloth, pot, temple wall and grille gate in the world is one of the seven. Stitchers, weavers and stone carvers in many lands found these kinds by hand, long before the proof was written.\n\nThe dots of a kolam work the same way as the threads of a cloth. Both give a grid to count on. A kolam maker counts dots, and a Kasuti or Toda embroiderer counts threads, and both build a large pattern by repeating a small one.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "dark",
+        "M18.7 24A1.3 1.3 0 1 0 21.3 24A1.3 1.3 0 1 0 18.7 24ZM18.7 40A1.3 1.3 0 1 0 21.3 40A1.3 1.3 0 1 0 18.7 40ZM18.7 56A1.3 1.3 0 1 0 21.3 56A1.3 1.3 0 1 0 18.7 56ZM34.7 24A1.3 1.3 0 1 0 37.3 24A1.3 1.3 0 1 0 34.7 24ZM34.7 40A1.3 1.3 0 1 0 37.3 40A1.3 1.3 0 1 0 34.7 40ZM34.7 56A1.3 1.3 0 1 0 37.3 56A1.3 1.3 0 1 0 34.7 56ZM50.7 24A1.3 1.3 0 1 0 53.3 24A1.3 1.3 0 1 0 50.7 24ZM50.7 40A1.3 1.3 0 1 0 53.3 40A1.3 1.3 0 1 0 50.7 40ZM50.7 56A1.3 1.3 0 1 0 53.3 56A1.3 1.3 0 1 0 50.7 56ZM66.7 24A1.3 1.3 0 1 0 69.3 24A1.3 1.3 0 1 0 66.7 24ZM66.7 40A1.3 1.3 0 1 0 69.3 40A1.3 1.3 0 1 0 66.7 40ZM66.7 56A1.3 1.3 0 1 0 69.3 56A1.3 1.3 0 1 0 66.7 56ZM82.7 24A1.3 1.3 0 1 0 85.3 24A1.3 1.3 0 1 0 82.7 24ZM82.7 40A1.3 1.3 0 1 0 85.3 40A1.3 1.3 0 1 0 82.7 40ZM82.7 56A1.3 1.3 0 1 0 85.3 56A1.3 1.3 0 1 0 82.7 56ZM98.7 24A1.3 1.3 0 1 0 101.3 24A1.3 1.3 0 1 0 98.7 24ZM98.7 40A1.3 1.3 0 1 0 101.3 40A1.3 1.3 0 1 0 98.7 40ZM98.7 56A1.3 1.3 0 1 0 101.3 56A1.3 1.3 0 1 0 98.7 56Z"
+       ],
+       [
+        "red",
+        "M20 16c12 0 12 16 0 16s-12 16 0 16s12 16 0 16M36 16c12 0 12 16 0 16s-12 16 0 16s12 16 0 16M52 16c12 0 12 16 0 16s-12 16 0 16s12 16 0 16M68 16c12 0 12 16 0 16s-12 16 0 16s12 16 0 16M84 16c12 0 12 16 0 16s-12 16 0 16s12 16 0 16M100 16c12 0 12 16 0 16s-12 16 0 16s12 16 0 16"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        78,
+        "one loop shape, slid along the dots"
+       ]
+      ],
+      "caption": "A grid of dots in three rows, as for a kolam. The same wavy line is drawn round each column of dots, six times, making a border."
+     },
+     "unit": "math.patterns.repeating-patterns"
+    },
+    {
+     "type": "math",
+     "title": "Which stitch is it, and will my border fit?",
+     "text": "Two sums do most of the work in planning a border. Division with a remainder tells you which stitch falls at any place. Division again tells you how many whole repeats fit along an edge, and what is left over to share between the two ends.",
+     "worked": [
+      {
+       "t": "Unit of 3 (long, short, cross). Which is the 20th stitch?",
+       "eq": "20 ÷ 3 = 6 remainder 2 → the 2nd in the repeat: short"
+      },
+      {
+       "t": "Which is the 99th?",
+       "eq": "99 ÷ 3 = 33 remainder 0 → the last in the repeat: cross"
+      },
+      {
+       "t": "Rinchen's repeat is 4 cm long. The edge of her cloth is 30 cm. How many whole repeats fit?",
+       "eq": "30 ÷ 4 = 7 remainder 2"
+      },
+      {
+       "t": "7 repeats take 28 cm, and 2 cm are left. She shares it equally, so the border sits in the middle.",
+       "eq": "2 ÷ 2 = 1 cm empty at each end"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your repeat has {unitCount} stitches. What will your 50th stitch be?",
+       "a": "Divide 50 by your number and look at the remainder. A remainder of 1 means the first stitch of your repeat, 2 the second, and so on. No remainder means the last stitch of the repeat.",
+       "hint": "50 ÷ stitches in one repeat. Keep the remainder."
+      },
+      {
+       "q": "Your repeat is {unitLen} cm long. How many whole repeats fit along a handkerchief edge of 30 cm, and how much is left over?",
+       "a": "Divide 30 by your repeat's length. The whole number is the count of repeats, and what is left is shared between the two ends.",
+       "hint": "Keep taking your repeat's length away from 30 until you cannot."
+      },
+      {
+       "q": "A border has a repeat of 6 cm and must go along 45 cm. How much space is left at each end?",
+       "a": "7 repeats take 42 cm. 45 − 42 = 3 cm left, so 1.5 cm at each end.",
+       "hint": "6 × 7 = 42."
+      },
+      {
+       "q": "A repeat has 4 stitches. Which stitch of the repeat is the 100th?",
+       "a": "The 4th, the last one. 100 ÷ 4 = 25 with nothing left over.",
+       "hint": "No remainder means a repeat has just finished."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "The Toda embroiderers of the Nilgiris",
+     "when": "A living tradition; given India's geographical indication protection in 2013",
+     "where": "The Nilgiri hills, Tamil Nadu",
+     "text": "The Toda are a small community of the high Nilgiri grasslands, and their embroidery is done by Toda women. They call it pukhoor, a word that means flower. It is worked in red and black wool or cotton on thick white cotton cloth, without a frame and without any drawing on the cloth. The stitcher counts the threads of the weave and darns her thread through them, so closely that the finished band looks woven. The patterns are bands of repeating repeats: zigzags, diamonds, and shapes the stitchers name after things in the hills around them. The best-known piece is the large shawl that Toda women and men both wear.",
+     "credit": "The designs belong to the community. The 2013 protection is meant to make sure that only work made by Toda women in the Nilgiris is sold as Toda embroidery."
+    },
+    {
+     "type": "people",
+     "who": "Rani Siromoney, Kamala Krithivasan and Gift Siromoney",
+     "when": "Their paper on kolam was published in 1974",
+     "where": "Madras Christian College, Chennai",
+     "text": "Kolam are drawn each morning at doorsteps across Tamil Nadu, mostly by women, in rice flour, from memory and by rule. In the early 1970s three researchers in Chennai looked at kolam as computer scientists. They asked: can the rule that a kolam maker follows be written down so exactly that a machine could follow it too? They showed that many families of kolam grow from one small piece by a few fixed rules, and they wrote those rules in the language used to describe computer programs. Their work helped to start a branch of computer science that studies how pictures are built from rules.",
+     "credit": "The rules were not invented by the researchers. They were written down from what the women who draw kolam already did, and those women are not named in the paper's title or its list of authors."
+    },
+    {
+     "type": "open",
+     "q": "A stitcher or a kolam maker who has never been to school uses counting, symmetry and rules. Is she doing mathematics?",
+     "views": [
+      {
+       "who": "Ubiratan D'Ambrosio, a Brazilian mathematician who named the study of this 'ethnomathematics'",
+       "view": "Yes. Every people has built its own ways of counting, measuring, ordering and designing. School mathematics is one of these ways, and not the only one."
+      },
+      {
+       "who": "Paulus Gerdes, who worked in Mozambique and studied basket weaving and sand drawings",
+       "view": "Yes, and the mathematics is often deep. He called it 'frozen' in the objects and set out to thaw it, to show the thinking the makers must have done."
+      },
+      {
+       "who": "Some mathematicians and teachers",
+       "view": "It depends on what the word means. The makers use patterns with great skill, but mathematics also means asking why a rule must always work and proving it. Seeing the seven kinds of border in old cloth is not the same as proving that there cannot be an eighth."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your border repeat in a box, then the border made from it. Write which moves you used: slide, flip, half turn or footprints. Write your 50th-stitch answer and how you found it. Then find one border at home, on cloth, a vessel or a gate, and draw its repeat.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "hands",
+   "n": 11,
+   "title": "The hands behind Indian cloth",
+   "question": "Who worked out all these stitches, and what happened to the people who spun, wove and embroidered India's cloth?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Every stitch you have learned has a long family behind it. The running stitch of your first sitting is the whole of Kantha in Bengal. The counted stitches of the ninth sitting are Kasuti in Karnataka. Almost every region of India has its own embroidery, and almost all of it was worked out by women whose names nobody wrote down. Today you try three of their ideas with your own hands, and then meet some of the people, and some hard parts of the story.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "red",
+        "M10 10L15.5 10M20 10L25.5 10M30 10L35.5 10M40 10L45.5 10M50 10L55.5 10M60 10L65.5 10M70 10L75.5 10M80 10L85.5 10M90 10L95.5 10M100 10L105.5 10M15 15L20.5 15M25 15L30.5 15M35 15L40.5 15M45 15L50.5 15M55 15L60.5 15M65 15L70.5 15M75 15L80.5 15M85 15L90.5 15M95 15L100.5 15M105 15L110.5 15M10 20L15.5 20M20 20L25.5 20M30 20L35.5 20M40 20L45.5 20M50 20L55.5 20M60 20L65.5 20M70 20L75.5 20M80 20L85.5 20M90 20L95.5 20M100 20L105.5 20"
+       ],
+       [
+        "red",
+        "M14 34L14 46M20 34L20 46M26 34L26 46M32 34L32 46M38 34L38 46M44 34L44 46M50 34L50 46M56 34L56 46M62 34L62 46M68 34L68 46M74 34L74 46M80 34L80 46M86 34L86 46M92 34L92 46M98 34L98 46M104 34L104 46"
+       ],
+       [
+        "red",
+        "M12 62L18.9 62M28 62L34.9 62M44 62L50.9 62M60 62L66.9 62M76 62L82.9 62M92 62L98.9 62"
+       ],
+       [
+        "cut",
+        "M20 62L26.9 62M36 62L42.9 62M52 62L58.9 62M68 62L74.9 62M84 62L90.9 62M100 62L106.9 62"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        28,
+        "Kantha: rows of running stitch"
+       ],
+       [
+        60,
+        54,
+        "Phulkari: long stitches side by side"
+       ],
+       [
+        60,
+        74,
+        "Kasuti: out, and back to fill the gaps"
+       ]
+      ],
+      "caption": "Three samples of stitching. At the top, rows of small running stitches, as in Kantha. In the middle, long upright stitches laid side by side, as in Phulkari. At the bottom, a line of running stitches with a second thread filling the gaps, as in Kasuti."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A sampler of three traditions",
+     "need": "A piece of plain woven cloth about as big as two hands, two old thin cloths the same size, threads in two colours, a needle. Someone older who stitches, to talk to afterwards.",
+     "steps": [
+      {
+       "t": "Kantha. Lay the three cloths on each other. Stitch through all the layers in rows of small running stitches, each row about a finger-width from the last. After five rows, look at the surface. It ripples."
+      },
+      {
+       "t": "Phulkari. On a single layer, bring the needle up, take one long stitch of about a centimetre, and go down. Come up right beside where you went down, picking up only a thread or two of cloth, and take the next long stitch back beside the first. Fill a small square this way. Then turn the cloth over and look at the back."
+      },
+      {
+       "t": "Kasuti. Stitch a line of ten even running stitches. At the end, turn round and stitch back along the same line, going down where you came up before, so that every gap is filled. Turn the cloth over.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M6 10H114V32H6Z"
+         ],
+         [
+          "red",
+          "M14 21L20.9 21M30 21L36.9 21M46 21L52.9 21M62 21L68.9 21M78 21L84.9 21M94 21L100.9 21"
+         ],
+         [
+          "cut",
+          "M40 6L70 6M67.4 4.6L70 6L67.4 7.4"
+         ],
+         [
+          "paper",
+          "M6 46H114V68H6Z"
+         ],
+         [
+          "red",
+          "M14 57L20.9 57M30 57L36.9 57M46 57L52.9 57M62 57L68.9 57M78 57L84.9 57M94 57L100.9 57"
+         ],
+         [
+          "cut",
+          "M22 57L28.9 57M38 57L44.9 57M54 57L60.9 57M70 57L76.9 57M86 57L92.9 57M102 57L108.9 57"
+         ],
+         [
+          "cut",
+          "M70 42L40 42M42.6 43.4L40 42L42.6 40.6"
+         ]
+        ],
+        "text": [
+         [
+          90,
+          6,
+          "out"
+         ],
+         [
+          22,
+          42,
+          "back"
+         ],
+         [
+          60,
+          78,
+          "the gaps are filled"
+         ]
+        ],
+        "caption": "Two strips of cloth. On the first, a line of running stitches is worked from left to right, with gaps. On the second, a return journey from right to left has filled every gap, making a solid line."
+       }
+      },
+      {
+       "t": "Take your sampler to the oldest person you know who stitches, or telephone them. Ask who taught them, how old they were, and what they made first."
+      }
+     ],
+     "record": [
+      {
+       "k": "backSame",
+       "label": "Kasuti line: does the back look like the front?",
+       "unit": ""
+      },
+      {
+       "k": "phulkariBack",
+       "label": "Phulkari square: what is on the back?",
+       "unit": ""
+      },
+      {
+       "k": "teacher",
+       "label": "Who taught the stitcher you asked",
+       "unit": ""
+      }
+     ],
+     "safety": "Stitching through three layers needs a sharper needle and a firmer push. A grown-up helps, and a thimble is useful here."
+    },
+    {
+     "type": "predict",
+     "q": "You stitched a line of running stitches and then came back along it, filling the gaps. What does the back of the cloth look like?",
+     "options": [
+      "Empty",
+      "Dashes with gaps",
+      "A solid line, the same as the front"
+     ],
+     "answer": 2,
+     "why": "A solid line, the same as the front. On the way out, the thread was on top for one stitch and underneath for the next. On the way back it was underneath where it had been on top, and on top where it had been underneath. So both faces are filled. This is why a Kasuti line looks finished on both faces. It is also how the rumals of Chamba show the same picture on both faces, though with a different stitch."
+    },
+    {
+     "type": "people",
+     "who": "The stitchers of Kantha and Sujani, and Nirmala Devi",
+     "when": "Old traditions; Sujani was revived from 1988",
+     "where": "West Bengal, Bangladesh, and Bhusura village in Muzaffarpur district, Bihar",
+     "text": "Kantha and Sujani are sister crafts. Both begin with worn saris and dhotis, laid in layers and held with running stitch, and both were first made for the home: a wrap for a newborn, a cover, a light quilt. On that plain ground the women stitched pictures, and in a Bengal kantha you may find lotuses, fishes, elephants, boats, and scenes from the stitcher's own life. By the 1980s Sujani had nearly died out. In Bhusura, Nirmala Devi and the women's group she led, Mahila Vikas Sahyog Samiti, began to stitch it again to earn a living. The women of Bhusura now use their quilts to say things as well: their pictures show girls going to school, and speak against dowry and violence.",
+     "credit": "Because these quilts were made from rags, by women, for use at home, collectors and museums ignored them for a long time. Nirmala Devi was given a national Padma award in 2025."
+    },
+    {
+     "type": "people",
+     "who": "The stitchers of Phulkari, Chikankari and the Chamba rumal, and Lalita Vakil",
+     "when": "Phulkari and Chikankari are centuries old; the oldest Chamba rumal known is said to be from the 1500s",
+     "where": "Punjab; Lucknow in Uttar Pradesh; Chamba in Himachal Pradesh",
+     "text": "Phulkari means flower work. Women in Punjab embroidered it on thick home-spun cotton with glossy silk thread, working from the back of the cloth and counting threads, with no drawing to follow. A cloth covered so fully that no cotton showed was called a bagh, a garden. Chikankari, from Lucknow, is the opposite in feeling: white thread on fine white cloth, in dozens of different stitches, some worked from the back so that they show through as soft shadows. The design is first printed on the cloth with carved wooden blocks in a colour that washes out. The Chamba rumal is a square of fine cloth embroidered so that the picture is the same on both faces. Painters drew the design and women stitched it. Lalita Vakil of Chamba has spent about fifty years stitching rumals and teaching others, and was given the Padma Shri in 2022.",
+     "credit": "A popular story says that the empress Nur Jahan brought chikan work to India. Historians cannot confirm it. What is certain is that today most chikan work is done by women at home, paid by the piece, and that for a long time the traders who sold it kept most of the money."
+    },
+    {
+     "type": "people",
+     "who": "Ela Bhatt and the women of SEWA",
+     "when": "Ela Bhatt lived from 1933 to 2022; SEWA was founded in 1972",
+     "where": "Ahmedabad, Gujarat, and now many states of India",
+     "text": "Ela Bhatt was a lawyer working for the textile mill workers' union in Ahmedabad. She saw that the union looked after people with a factory job and a fixed wage. But most working women she met had neither. They stitched quilts and clothes at home for a trader, rolled bidis, sold vegetables, or pulled carts. The law did not count them as workers at all. In 1972 she and these women formed their own union, the Self Employed Women's Association, called SEWA, a word that also means service. When banks would not lend to poor women, the members put in ten rupees each and started their own bank in 1974. SEWA has grown to about two million members. For women who stitch at home, joining together meant they could at last bargain over the rate for each piece.",
+     "credit": "Ela Bhatt always said SEWA was built by its members, many of whom could not read. In Lucknow in 1984, Runa Banerjee and Sehba Hussain started SEWA Lucknow with a small group of chikan embroiderers, so that the women could sell their own work and keep what it earned."
+    },
+    {
+     "type": "history",
+     "title": "Dhaka muslin: the cloth that was lost",
+     "text": "For many centuries the finest cotton cloth in the world was woven around Dhaka in Bengal. It was called muslin. The thread was spun, mostly by women, from the cotton of a plant who grew along the river Meghna. That thread was so fine that the cloth was nearly see-through. Traders carried it to Rome, Arabia, China and Europe.\n\nUnder the rule of the British East India Company from the late 1700s, the trade was broken. The Company controlled what weavers were paid, British rules and taxes favoured cloth made in British mills, and cheap mill cloth poured into India. Weavers lost their living, many left the work, and the special cotton plant stopped being grown. By the 1900s the skill of spinning that thread had been lost.\n\nYou may hear that the British cut off the thumbs of the muslin weavers. Historians have looked for proof and have not found it; the story seems to have grown from a misread report of 1772. What is well recorded is harm enough: a whole craft and the living of its people were destroyed by unfair rules and prices.\n\nFrom about 2014 a team in Bangladesh searched for the old cotton plant, found a close relative, and worked with spinners to make the fine thread again. The first new Dhaka muslin was woven a few years later.",
+     "when": "At its height before 1800; lost by the 1900s; revived in Bangladesh from about 2014"
+    },
+    {
+     "type": "history",
+     "title": "Khadi and the charkha",
+     "text": "A charkha is a spinning wheel worked by hand. Khadi is cloth woven by hand from thread spun by hand. Before mill cloth came, spinning was paid work for a very great number of Indian women. When cheap machine-spun thread arrived, that work vanished.\n\nMohandas Gandhi wanted Indians to stop buying British mill cloth and to spin and weave their own. In 1917 he was still looking for a working spinning wheel. It was Gangaben Majmudar, a widow and social worker, who searched the villages of Gujarat and found wheels lying unused in Vijapur, and got the spinners there to start again. Through the 1920s and after, spinning became a daily act for people in the freedom movement. Khadi gave village spinners and weavers some income, and it gave people across India one thing they could all do with their own hands against British rule.\n\nNot everyone agreed with the way it was done. In 1925 the poet Rabindranath Tagore wrote an essay called 'The Cult of the Charkha'. He respected Gandhi, but he argued that spinning alone could not end India's poverty, and he worried about everyone being asked to do the same thing without questioning it. Gandhi answered him in print, and the two went on arguing as friends.\n\nKhadi is still made today with government support. Most hand spinners are women, and people who study their work point out that their pay is low.",
+     "when": "1917 to the present"
+    },
+    {
+     "type": "open",
+     "q": "Was the charkha the right answer to India's poverty?",
+     "views": [
+      {
+       "who": "Mohandas Gandhi",
+       "view": "Spinning gave work to villagers in the months when the fields gave none. It needed no money to start, and it let every Indian, rich or poor, take part in refusing foreign cloth."
+      },
+      {
+       "who": "Rabindranath Tagore, in 'The Cult of the Charkha', 1925",
+       "view": "A country does not grow by everyone repeating one small task. People need science, cooperation and the freedom to think for themselves, and no single tool should be placed beyond question."
+      },
+      {
+       "who": "Ela Bhatt, many years later",
+       "view": "She kept Gandhi's care for work done by hand, and added what the spinner herself needs: a fair price, a say over her own work, and a union. For her the question was less which tool is used than who holds the power."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Tape or stitch your three-part sampler into your book and label each part with its tradition and its home. Write what the stitcher you spoke to told you: who taught them, and what they made first. Then choose one person or group from today whom you had never heard of, and write three sentences so that someone else will know of them.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "make",
+   "n": 12,
+   "title": "Measure, plan, and make something real",
+   "question": "How do I turn an idea in my head into a real stitched thing that comes out the right size?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Tailors have a saying: measure twice, cut once. A stitch can be unpicked, but a cut cannot be undone. Today you make something to keep or to give: a small pouch, a bookmark, or a patch to mend a favourite piece of clothing. Everything from the eleven sittings goes into it. You will cut along the threads, find the middle by folding, place a motif with symmetry, fit a border, choose your stitch, and work out your thread before you begin. It may take two or three sittings. Do not hurry.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M34 20H86V66H34Z"
+       ],
+       [
+        "thin",
+        "M34 26H86"
+       ],
+       [
+        "red",
+        "M38 62L41.8 62M44.3 62L48.1 62M50.6 62L54.3 62M56.9 62L60.6 62M63.1 62L66.9 62M69.4 62L73.2 62M75.7 62L79.5 62M38 26L38 29.6M38 32L38 35.6M38 38L38 41.6M38 44L38 47.6M38 50L38 53.6M38 56L38 59.6M82 26L82 29.6M82 32L82 35.6M82 38L82 41.6M82 44L82 47.6M82 50L82 53.6M82 56L82 59.6"
+       ],
+       [
+        "red",
+        "M60 50L62.5 50M63.5 50L66 50M60 50L61.7 51.7M62.5 52.5L64.2 54.2M60 50L60 52.5M60 53.5L60 56M60 50L58.3 51.7M57.5 52.5L55.8 54.2M60 50L57.5 50M56.5 50L54 50M60 50L58.3 48.3M57.5 47.5L55.8 45.8M60 50L60 47.5M60 46.5L60 44M60 50L61.7 48.3M62.5 47.5L64.2 45.8"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        12,
+        "a pouch with your own motif"
+       ],
+       [
+        60,
+        76,
+        "seams in backstitch"
+       ]
+      ],
+      "caption": "A small stitched pouch, open at the top. Lines of stitching run down both sides and along the bottom, and a star motif is stitched in the middle."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Design it, measure it, make it",
+     "need": "Plain woven cotton cloth (an old pillow cover or shirt back is ideal), paper, a pencil, a ruler, scissors, pins or clips, thread in two or three colours, a needle. A grown-up for cutting, pinning and ironing.",
+     "steps": [
+      {
+       "t": "Decide what to make and how big it should be when finished. A pouch for a pencil or some coins: about 10 cm wide and 14 cm tall. A bookmark: about 5 cm by 18 cm. A patch: 2 cm bigger all round than the hole it must cover. Write your finished width and height."
+      },
+      {
+       "t": "Make a paper pattern at full size. Add 1 cm on every edge that will be sewn into a seam. For the pouch, cut one long piece that folds at the bottom: as wide as the finished width plus 2 cm, and twice the finished height plus 2 cm. Write your cutting width and height.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 84,
+        "items": [
+         [
+          "paper",
+          "M50 4H98V76H50Z"
+         ],
+         [
+          "fold",
+          "M54 8H94V72H54Z"
+         ],
+         [
+          "fold",
+          "M50 40H98"
+         ],
+         [
+          "cut",
+          "M44 4V76M42 4H46M42 76H46"
+         ]
+        ],
+        "text": [
+         [
+          109,
+          38,
+          "fold"
+         ],
+         [
+          22,
+          40,
+          "2 heights + 2"
+         ],
+         [
+          74,
+          60,
+          "1 cm seam"
+         ]
+        ],
+        "caption": "The paper pattern for the pouch: one tall rectangle. A dashed line 1 centimetre inside the edge shows the seam line. A dashed line across the middle shows where the cloth folds to make the bottom of the pouch."
+       }
+      },
+      {
+       "t": "Pin the pattern to the cloth with its edges running along the threads, not on the slant. Remember the third sitting: on the bias your pouch would pull out of shape. A grown-up cuts, or helps you cut."
+      },
+      {
+       "t": "Find the middle of the front. Fold that part of the cloth in half, and in half the other way, and press the folds with your thumbnail. Where the two creases cross is the centre. Lay your paper motif from the ninth sitting there, draw round it lightly and stitch it."
+      },
+      {
+       "t": "Add your border from the tenth sitting along the top edge. Work out first how many whole repeats fit and how much space to leave at each end. Stitch the motif and border before you sew the seams, while the cloth is still flat."
+      },
+      {
+       "t": "Fold the cloth with the embroidery on the inside. Pin the sides. Sew each side seam in backstitch, 1 cm from the edge. Turn the pouch right side out and push the corners out gently with a pencil. Fold the top edge in and hem it with small running stitches. A grown-up presses it with a warm iron."
+      }
+     ],
+     "record": [
+      {
+       "k": "finW",
+       "label": "Finished width",
+       "unit": "cm"
+      },
+      {
+       "k": "finH",
+       "label": "Finished height",
+       "unit": "cm"
+      },
+      {
+       "k": "cutW",
+       "label": "Width you cut",
+       "unit": "cm"
+      },
+      {
+       "k": "cutH",
+       "label": "Height you cut",
+       "unit": "cm"
+      },
+      {
+       "k": "threadCut",
+       "label": "Thread you cut for the seams",
+       "unit": "cm"
+      }
+     ],
+     "safety": "A grown-up cuts the cloth or guides your hands, handles pins and any sharp needle, and does all the ironing."
+    },
+    {
+     "type": "predict",
+     "q": "You want a bookmark 5 cm wide when finished, with a 1 cm seam down each long side. How wide must you cut the cloth?",
+     "options": [
+      "5 cm",
+      "6 cm",
+      "7 cm"
+     ],
+     "answer": 2,
+     "why": "7 cm. There are two long sides, and each one loses 1 cm into its seam: 5 + 1 + 1 = 7. Adding the seam allowance only once is the most common mistake in sewing, and it gives a bookmark, or a shirt, that is too narrow. If you said 6, you are in the company of nearly everyone who has ever cut out a first pattern."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How many times bigger to make the motif",
+      "min": 1,
+      "max": 6,
+      "start": 1,
+      "unit": "times",
+      "show": [
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "Same size. A motif 4 squares wide and 3 squares tall, on 1 cm squares, is 4 cm by 3 cm. It covers 12 squares."
+       },
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "Twice as big. 8 cm by 6 cm. It now covers 48 squares of 1 cm: not 2 times as many, but 4 times."
+       },
+       {
+        "at": [
+         3,
+         3
+        ],
+        "say": "Three times as big. 12 cm by 9 cm, covering 108 squares: 9 times as many."
+       },
+       {
+        "at": [
+         4,
+         6
+        ],
+        "say": "At 4 times: 16 cm by 12 cm, 16 times the area. At 5 times: 25 times the area. At 6 times: 36 times. The outline grows in step with the scale. The area inside, and the thread needed to fill it, grows much faster."
+       }
+      ]
+     },
+     "do": "Slide the scale up. Before reading, work out the new width and height, and guess how many squares the motif will cover.",
+     "see": "When you make a shape 2 times as wide and 2 times as tall, its outline is 2 times as long but its area is 2 × 2 = 4 times as big. So a motif stitched in outline needs twice the thread at double size, but a motif filled in solid needs four times the thread. Every angle and the shape itself stay the same."
+    },
+    {
+     "type": "know",
+     "title": "Fractions by folding",
+     "text": "Fold a cloth so that edge meets edge, and the fold marks one half. No ruler is needed and no sum. Fold it again the same way and you have quarters: four equal parts. A third fold gives eighths. Each fold cuts every part in two, so the parts double in number and halve in size: 2, 4, 8, 16.\n\nFold in half one way and then in half the other way, and the two creases cross at the exact centre of the cloth. Stitchers find the centre this way because it is more exact than measuring. A ruler can slip, and you may misread its lines. But a fold can only match the cloth to itself.\n\nFolding in half is easy because you can see when the edges meet. Folding into three equal parts is harder, because there is nothing to match against. You have to roll the cloth into an S and nudge it until the three layers look equal. Try both, and you will feel why halves and quarters are the fractions that craftspeople everywhere reach for first.\n\nA tape measure uses the same idea. Each centimetre is cut into ten millimetres, so that you can name a length that falls between two whole numbers.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M6 16H36V46H6Z"
+       ],
+       [
+        "fold",
+        "M21 16V46"
+       ],
+       [
+        "paper",
+        "M45 16H75V46H45Z"
+       ],
+       [
+        "fold",
+        "M60 16V46M45 31H75"
+       ],
+       [
+        "dark",
+        "M58.4 31A1.6 1.6 0 1 0 61.6 31A1.6 1.6 0 1 0 58.4 31Z"
+       ],
+       [
+        "paper",
+        "M84 16H114V46H84Z"
+       ],
+       [
+        "fold",
+        "M99 16V46M84 31H114M91.5 16V46M106.5 16V46"
+       ]
+      ],
+      "text": [
+       [
+        21,
+        58,
+        "halves"
+       ],
+       [
+        60,
+        58,
+        "quarters"
+       ],
+       [
+        99,
+        58,
+        "eighths"
+       ],
+       [
+        60,
+        72,
+        "the folds cross at the centre"
+       ]
+      ],
+      "caption": "Three squares of cloth with dashed fold lines. The first is folded once into two halves. The second is folded twice into four quarters, with a dot where the folds cross at the centre. The third has more folds, making eight equal parts."
+     },
+     "unit": "math.fractions.halves-and-quarters"
+    },
+    {
+     "type": "math",
+     "title": "From finished size to cutting size, and how much thread",
+     "text": "Work from the finished thing backwards. Add what the seams will swallow, and then work out the thread with the rule from the fourth sitting: backstitch uses about 3 times the length of the seam.",
+     "worked": [
+      {
+       "t": "Lakshmi's pouch is to be 10 cm wide when finished, with a 1 cm seam on each side.",
+       "eq": "10 + 1 + 1 = 12 cm wide"
+      },
+      {
+       "t": "It is 14 cm tall, and the cloth folds at the bottom, so she needs two heights, plus 1 cm at each top edge for the hem.",
+       "eq": "14 + 14 + 1 + 1 = 30 cm long"
+      },
+      {
+       "t": "Area of cloth needed:",
+       "eq": "12 × 30 = 360 square cm"
+      },
+      {
+       "t": "Two side seams, each 14 cm, in backstitch.",
+       "eq": "14 × 2 × 3 = 84 cm of thread"
+      },
+      {
+       "t": "She adds 15 cm for knots and the needle for each of the two seams, and cuts two threads.",
+       "eq": "84 + 30 = 114 cm, so two threads of 57 cm"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your finished size is {finW} cm by {finH} cm. What cutting size did you work out, and does it match the {cutW} cm by {cutH} cm you wrote?",
+       "a": "For a flat piece with seams all round, add 2 cm to each measurement. For the folded pouch, add 2 cm to the width, and double the height before adding 2 cm.",
+       "hint": "Each seam swallows 1 cm, and most edges have a partner on the other side."
+      },
+      {
+       "q": "An old pillow cover gives a piece of cloth 40 cm by 60 cm. How many pouch pieces of 12 cm by 30 cm can be cut from it?",
+       "a": "6. Across the 40 cm, three widths of 12 cm fit (36 cm), and along the 60 cm, two lengths of 30 cm fit. 3 × 2 = 6.",
+       "hint": "How many 12s fit in 40? How many 30s fit in 60?"
+      },
+      {
+       "q": "A bookmark is 18 cm long. You fold it in half and in half again. How far from the end is the first crease?",
+       "a": "4.5 cm. Half of 18 is 9, and half of 9 is 4.5. That is a quarter of the length.",
+       "hint": "Halve, then halve again."
+      }
+     ]
+    },
+    {
+     "type": "math",
+     "title": "Making a pattern bigger with a grid",
+     "text": "To make a motif bigger without changing its shape, draw it on small squares. Then draw the same number of bigger squares, and copy what is in each small square into its big square. Tailors and painters have long enlarged designs this way.",
+     "worked": [
+      {
+       "t": "Imran's motif fits a grid 4 squares wide and 6 squares tall, with squares of 1 cm.",
+       "eq": "4 cm by 6 cm"
+      },
+      {
+       "t": "He draws a new grid, also 4 by 6, with squares of 2 cm.",
+       "eq": "4 × 2 = 8 cm wide, 6 × 2 = 12 cm tall"
+      },
+      {
+       "t": "Its outline was 20 cm round. At twice the size:",
+       "eq": "20 × 2 = 40 cm"
+      },
+      {
+       "t": "It covered 24 small squares. In square centimetres it now covers:",
+       "eq": "24 × 2 × 2 = 96"
+      }
+     ],
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M8 26L8 50M16 26L16 50M24 26L24 50M8 26L24 26M8 34L24 34M8 42L24 42M8 50L24 50"
+       ],
+       [
+        "fill",
+        "M16 26L24 34H20V50H12V34H8Z"
+       ],
+       [
+        "cut",
+        "M30 40L44 40M41.4 38.6L44 40L41.4 41.4"
+       ],
+       [
+        "thin",
+        "M52 8L52 68M72 8L72 68M92 8L92 68M52 8L92 8M52 28L92 28M52 48L92 48M52 68L92 68"
+       ],
+       [
+        "fill",
+        "M72 8L92 28H82V68H62V28H52Z"
+       ]
+      ],
+      "text": [
+       [
+        16,
+        60,
+        "small"
+       ],
+       [
+        107,
+        40,
+        "2 times"
+       ],
+       [
+        72,
+        78,
+        "same shape, 4 times the area"
+       ]
+      ],
+      "caption": "A small arrow shape drawn on a grid of small squares, and the same arrow copied on to a grid of squares twice as big. The shape is the same and the area is four times as large."
+     },
+     "ask": [
+      {
+       "q": "A motif is 5 cm wide and 3 cm tall. You redraw it on squares 3 times as big. What is its new size?",
+       "a": "15 cm wide and 9 cm tall.",
+       "hint": "Multiply both numbers by 3."
+      },
+      {
+       "q": "The small motif took 2 metres of thread to fill in solid. About how much will the 3-times motif take?",
+       "a": "About 18 metres. The area is 3 × 3 = 9 times as big, and 2 × 9 = 18.",
+       "hint": "Filling depends on area, not on the outline."
+      },
+      {
+       "q": "Your pouch front is {finW} cm wide. Your paper motif must leave at least 2 cm clear on each side. What is the widest it can be?",
+       "a": "Your finished width minus 4 cm.",
+       "hint": "2 cm on the left and 2 cm on the right."
+      }
+     ]
+    },
+    {
+     "type": "open",
+     "q": "Is a thing made by hand worth more than the same thing made by machine?",
+     "views": [
+      {
+       "who": "Kamaladevi Chattopadhyay (1903 to 1988), who led the revival of India's crafts after Independence",
+       "view": "Handwork carries knowledge that took centuries to build, and it gives its makers a place and a dignity. A country that lets its crafts die loses a part of its mind."
+      },
+      {
+       "who": "Engineers and many economists",
+       "view": "A machine seam is stronger and more even than most hand seams, and machines have made decent clothing cheap enough for nearly everyone. That is a real good."
+      },
+      {
+       "who": "Ela Bhatt and SEWA",
+       "view": "What matters most is whether the person who made the thing was paid fairly and treated with respect. That can be true or false of handwork, and true or false of machine work."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "The making page. Glue in your paper pattern, with every measurement written on it: finished size, cutting size, seam allowance, the centre, the thread you worked out. Draw the finished thing, or stick in a photograph. Write what went wrong and how you put it right: every maker's book has that page.",
+     "kind": "measure"
+    },
+    {
+     "type": "notebook",
+     "prompt": "The last page. Hold the thing you made and find in it one idea from each of the eleven earlier sittings: the threads, the fibre, the bias, the stitch, the lever, the lock, the colour, the layers, the symmetry, the border, the people. Write one line for each. Then give your book a contents page, and write on the last line a question about cloth that you still want answered.",
+     "kind": "write"
+    }
+   ]
+  }
+ ],
+ "book": {
+  "title": "My Stitching Book",
+  "closing": "By the end your child has a book of about twenty-five pages in their own hand, with real threads and cloth fixed into it: two threads pulled from a cloth, a cotton fibre and a thread they spun themselves, stretch measurements along the threads and on the bias, a running-stitch seam and a backstitch seam with the thread each one used, a labelled drawing of scissors as a lever, a card of lock stitches made by hand, nine dyed threads set out in a table after three days of testing, three tumblers ranked from warmest to coolest, paper motifs with their mirror lines, a border of their own design, a sampler of three Indian embroidery traditions, and the words of an older stitcher they spoke to. They also have one real thing they designed, measured and made: a pouch, a bookmark or a patch. And they have a list of questions that nobody has fully answered yet."
+ }
+}

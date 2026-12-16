@@ -1,0 +1,3385 @@
+{
+ "id": "cricket",
+ "name": "Cricket",
+ "for": [
+  "Sports & Movement"
+ ],
+ "match": [
+  "cricket",
+  "gully cricket",
+  "bat",
+  "ball"
+ ],
+ "about": "Twelve sittings that take a child who loves cricket through everything inside the game: how a hit flies, how to measure a ball's speed, swing and spin, soft hands, the lever of the bat, what bat and ball are made of, the working body and eyes, the maths of scoring, the geometry of the field, chance and rain rules, and the history and people of the game in India and beyond. Each sitting has something real to try and measure with a soft ball and things found at home, and adds pages to a book the child keeps.",
+ "sessions": [
+  {
+   "id": "hit",
+   "n": 1,
+   "title": "How far will my hit go?",
+   "question": "When I hit a ball, what decides where it comes down?",
+   "minutes": 25,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Watch a ball just after any hit. From the moment it leaves the bat, nobody is touching it. Two things were fixed in that instant: how fast it left, and at what angle. After that only Earth's pull and the air act on it. Today you change the angle, keep the hit about the same, and see what happens. All you need is paper.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M6 70H124"
+       ],
+       [
+        "fold",
+        "M14 70Q50 52 96 70"
+       ],
+       [
+        "red",
+        "M14 70Q62 -14 110 70"
+       ],
+       [
+        "fold",
+        "M14 70Q34 -60 54 70"
+       ],
+       [
+        "dark",
+        "M8 60H11V70H8Z"
+       ]
+      ],
+      "text": [
+       [
+        92,
+        62,
+        "low"
+       ],
+       [
+        100,
+        30,
+        "middle"
+       ],
+       [
+        44,
+        8,
+        "steep"
+       ],
+       [
+        65,
+        78,
+        "ground"
+       ]
+      ],
+      "caption": "Three paths of a ball from the same bat. The low hit lands soon. The steep hit goes high and lands close. The middle hit lands farthest."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Paper-ball sixes",
+     "need": "One sheet of old paper, a rolled-up newspaper (or a big spoon), a little tape or a rubber band, and a clear stretch of floor or terrace about ten steps long.",
+     "steps": [
+      {
+       "t": "Scrunch the sheet into a tight ball. Roll the newspaper into a firm tube and tape it or put a rubber band round it. That is your bat. No newspaper? Sit the paper ball in a big spoon and flick the spoon: tilting the spoon changes the angle."
+      },
+      {
+       "t": "Stand on a mark. Drop the ball from one hand and hit it low, so that it leaves almost level with the floor. Do it three times. For your best hit, walk to where the ball first touched the floor, counting your steps.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 70,
+        "items": [
+         [
+          "thin",
+          "M6 62H114"
+         ],
+         [
+          "dark",
+          "M20 30L30 48L33 46L23 28Z"
+         ],
+         [
+          "paper",
+          "M35 44A3 3 0 1 0 41 44A3 3 0 1 0 35 44Z"
+         ],
+         [
+          "red",
+          "M42 44L70 42M67.5 43.6L70 42L67.3 40.8"
+         ],
+         [
+          "red",
+          "M42 42L64 22M63 24.8L64 22L61.1 22.7"
+         ],
+         [
+          "red",
+          "M40 40L50 12M50.5 15L50 12L47.8 14"
+         ]
+        ],
+        "text": [
+         [
+          82,
+          44,
+          "low"
+         ],
+         [
+          74,
+          20,
+          "middle"
+         ],
+         [
+          58,
+          10,
+          "steep"
+         ]
+        ],
+        "caption": "A rolled newspaper bat hitting a paper ball. Three arrows show a low hit, a middle hit and a steep hit."
+       }
+      },
+      {
+       "t": "Now hit it at a middle angle: halfway between level and straight up. Three tries, and count the steps for the best one."
+      },
+      {
+       "t": "Last, hit it steeply, nearly straight up but a little forward. Three tries, and count the steps for the best one."
+      },
+      {
+       "t": "Try to hit just as hard each time. That is difficult, and it is the reason for taking three tries: one hit alone can fool you."
+      }
+     ],
+     "record": [
+      {
+       "k": "stepsLow",
+       "label": "Steps for your best low hit",
+       "unit": "steps"
+      },
+      {
+       "k": "stepsMid",
+       "label": "Steps for your best middle hit",
+       "unit": "steps"
+      },
+      {
+       "k": "stepsHigh",
+       "label": "Steps for your best steep hit",
+       "unit": "steps"
+      }
+     ],
+     "safety": "Paper ball only. Make sure nobody is standing in front of you, and keep away from lamps, shelves and the stove."
+    },
+    {
+     "type": "predict",
+     "q": "Suppose there were no air at all, and you could hit at exactly the same speed every time. Which angle would send the ball farthest?",
+     "options": [
+      "As low as possible, because all the speed goes forward",
+      "Halfway between level and straight up",
+      "As steep as possible, because the ball stays up longest"
+     ],
+     "answer": 1,
+     "why": "Halfway, which is 45 degrees. A low hit has lots of forward speed but lands almost at once. A steep hit stays up a long time but hardly moves forward. Halfway gives the best mix of time in the air and forward speed. If you chose the low hit, you were thinking about speed; if you chose the steep hit, you were thinking about time. The answer needs both."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "throw",
+      "angle": [
+       10,
+       80,
+       45
+      ],
+      "speed": [
+       5,
+       40,
+       20
+      ],
+      "drag": true
+     },
+     "do": "Set the drag to nothing. Throw at 20, 45 and 70 degrees with the same speed and keep the trails. Then turn the drag up and throw the same three again.",
+     "see": "With no drag, 45 wins, and 20 and 70 land in the same place as each other. With drag, every throw falls shorter, and the winner is now a little below 45. Your paper ball is light and rough, so the air slows it a great deal. A real cricket ball is heavy for its size, so the air matters less, but it still matters."
+    },
+    {
+     "type": "know",
+     "title": "Two motions at the same time",
+     "text": "A ball in the air is doing two things at once. It keeps moving forward at the speed the bat gave it. And Earth pulls it down, adding about 10 metres a second of downward speed for every second it is in the air (9.8, more exactly).\n\nPut the two together and the path is a smooth curve called a parabola: rising, levelling, falling. With no air, the way down is a mirror picture of the way up.\n\nPeople worked this out for cannon balls long before anyone cared about sixes. In 1537 the Italian mathematician Niccolò Tartaglia wrote that a cannon shoots farthest when tilted halfway up, at 45 degrees. Gunners had found the same thing by trial. About a hundred years later, in 1638, Galileo Galilei showed why, and showed that the curve is a parabola.\n\nHere is what we know so far, and what is missing. The 45-degree rule is exact only with no air. Real air pushes back on the ball, harder the faster the ball goes, so a real hit falls shorter and steeper than the perfect curve. Spin and wind change the path again. You will meet both in later sittings.",
+     "unit": "sci.motion.physics-of-sport"
+    },
+    {
+     "type": "math",
+     "title": "Angles, steps and a boundary",
+     "text": "An angle measures a turn. A full turn is 360 degrees. The corner of a book is a quarter turn, 90 degrees. Halfway between the floor and straight up is half of that.",
+     "worked": [
+      {
+       "t": "A square corner is a quarter of a full turn.",
+       "eq": "360 ÷ 4 = 90"
+      },
+      {
+       "t": "Halfway between level and straight up.",
+       "eq": "90 ÷ 2 = 45"
+      },
+      {
+       "t": "Nila's hits went 4 steps (low), 7 steps (middle) and 3 steps (steep). The gap between her best and her worst:",
+       "eq": "7 − 3 = 4 steps"
+      },
+      {
+       "t": "With no air, a ball hit at 45 degrees goes this far in metres: its speed in metres a second, times itself, divided by 9.8. For a hit that leaves at 30 metres a second:",
+       "eq": "30 × 30 ÷ 9.8 ≈ 92 m"
+      },
+      {
+       "t": "In real air the same hit lands well short of 92 metres. That is why the measured length of a six is shorter than this sum says."
+      },
+      {
+       "t": "The rules for men's international matches say no boundary may be shorter than 65 yards from the middle of the pitch. One yard is 0.9144 metres.",
+       "eq": "65 × 0.9144 ≈ 59.4 m"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your hits went {stepsLow}, {stepsMid} and {stepsHigh} steps. Put them in order. Which angle won, and by how many steps?",
+       "a": "Take the smallest from the biggest. For a light paper ball the low or the middle hit usually wins, and the steep one comes last.",
+       "hint": "Biggest − smallest."
+      },
+      {
+       "q": "With no air, how far would a 45-degree hit go if it left the bat at 20 metres a second?",
+       "a": "20 × 20 = 400, and 400 ÷ 9.8 is about 41 metres.",
+       "hint": "Speed × speed ÷ 9.8."
+      },
+      {
+       "q": "The speed went from 20 to 30, which is one and a half times as fast. The distance went from 41 to 92 metres. Is that one and a half times as far?",
+       "a": "No, it is more than twice as far. Because the speed is multiplied by itself, a little more bat speed gives a lot more distance.",
+       "hint": "41 × 2 = 82."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Harmanpreet Kaur",
+     "when": "born 8 March 1989",
+     "where": "Moga, Punjab; the innings was played at Derby, England",
+     "text": "On 20 July 2017, in a World Cup semi-final against Australia, Harmanpreet Kaur scored 171 not out from 115 balls. She hit 20 fours and 7 sixes. Australia were the holders and the favourites, and India won. Many people in India say this was the day they began to follow women's cricket. Count what her boundaries were worth: 20 × 4 = 80 and 7 × 6 = 42, so 122 of her 171 runs came from balls that reached or cleared the rope. She grew up playing with boys on a ground near her home, because there was no girls' team to join.",
+     "credit": "Her first coach, Kamaldeesh Singh Sodhi, saw her playing on that ground and took her into his school's cricket academy in Moga. Coaches of girls in small towns are rarely named."
+    },
+    {
+     "type": "open",
+     "q": "What is the best angle to hit a six?",
+     "views": [
+      {
+       "who": "Physicists who add air drag to the sums",
+       "view": "Below 45 degrees. Air takes away forward speed all the time the ball is up, so a slightly flatter hit uses the speed while it is still there. The exact angle changes with the ball's speed, its spin and the wind."
+      },
+      {
+       "who": "Nicholas Linthorne, a sports scientist who has measured throwers and jumpers",
+       "view": "The body matters as well as the air. People cannot produce the same speed at every angle. Athletes he measured could launch faster at lower angles, so their best angle was lower than the sums for a machine would say."
+      },
+      {
+       "who": "Many batters and coaches",
+       "view": "There is no single best angle. A flat hit that just clears a close boundary is safer than a high one that gives a fielder time to get under it. The field, not only the physics, decides."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Page 1 of your cricket book. Draw your three hits as three curves from the same spot, and write the steps beside each one. Then finish this sentence in your own words: 'A ball goes farthest when…'",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "speed",
+   "n": 2,
+   "title": "How fast is that ball?",
+   "question": "How can I measure the speed of a ball without a speed gun, and why does the sound of the bat arrive late?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A number such as '132 km/h' on a screen means: if the ball kept going like that for a whole hour, it would cover 132 kilometres. Nobody waits an hour. Speed is always found the same way: measure a distance, measure the time taken, and divide. On a pitch, the ball flies about 17.68 metres, from the line where the bowler lets go to the line where the batter stands.",
+     "pic": {
+      "k": "draw",
+      "w": 140,
+      "h": 60,
+      "items": [
+       [
+        "paper",
+        "M14 20H126V40H14Z"
+       ],
+       [
+        "cut",
+        "M24 16V44M116 16V44"
+       ],
+       [
+        "dark",
+        "M14 27V33M126 27V33"
+       ],
+       [
+        "red",
+        "M26 30L112 30M109.4 31.4L112 30L109.4 28.6"
+       ],
+       [
+        "thin",
+        "M24 50H116M24 47V53M116 47V53"
+       ]
+      ],
+      "text": [
+       [
+        70,
+        56,
+        "17.68 m"
+       ],
+       [
+        30,
+        12,
+        "let go"
+       ],
+       [
+        112,
+        12,
+        "batter"
+       ]
+      ],
+      "caption": "A cricket pitch from above. An arrow runs from the bowler's line to the batter's line, a distance of 17.68 metres."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A speed with a friend and a distance",
+     "need": "A soft ball, a measuring tape (or a 30 cm ruler and patience), chalk or two slippers as markers, a phone with a stopwatch, a friend, and an open space.",
+     "steps": [
+      {
+       "t": "Mark two lines exactly 10 metres apart. No tape? Measure one of your steps with the ruler, then work out how many steps make 10 metres."
+      },
+      {
+       "t": "First, time yourself. Run from one line to the other while your friend times you. Do it three times and keep the middle time, not the best and not the worst."
+      },
+      {
+       "t": "Now the ball. The thrower stands on the first line and throws the soft ball level and hard, past the second line. The timer stands well to the side, level with the second line, starts the stopwatch when the ball leaves the hand, and stops it when the ball passes the line.",
+       "pic": {
+        "k": "draw",
+        "w": 130,
+        "h": 64,
+        "items": [
+         [
+          "thin",
+          "M8 50H122"
+         ],
+         [
+          "cut",
+          "M24 44V56M104 44V56"
+         ],
+         [
+          "fill",
+          "M33 28A3 3 0 1 0 39 28A3 3 0 1 0 33 28Z"
+         ],
+         [
+          "red",
+          "M42 28L96 28M93.4 29.4L96 28L93.4 26.6"
+         ],
+         [
+          "dark",
+          "M101 14A3 3 0 1 0 107 14A3 3 0 1 0 101 14Z"
+         ],
+         [
+          "thin",
+          "M24 60H104M24 58V62M104 58V62"
+         ]
+        ],
+        "text": [
+         [
+          64,
+          59,
+          "10 m"
+         ],
+         [
+          104,
+          6,
+          "timer, to the side"
+         ],
+         [
+          20,
+          36,
+          "thrower"
+         ]
+        ],
+        "caption": "A thrower on one line, a second line 10 metres away, and a timer standing off to the side, level with the second line."
+       }
+      },
+      {
+       "t": "Do five throws and write all five times. Cross out the biggest and the smallest, and keep the middle one. Fingers on a stopwatch are slow by about a fifth of a second, so one timing alone cannot be trusted."
+      },
+      {
+       "t": "If the phone can film in slow motion, film one throw from the side with both lines in the picture, and time it on the film. Compare the two answers."
+      }
+     ],
+     "record": [
+      {
+       "k": "runTime",
+       "label": "Your middle time to run 10 metres",
+       "unit": "s"
+      },
+      {
+       "k": "throwTime",
+       "label": "Middle time for the ball to cover 10 metres",
+       "unit": "s"
+      }
+     ],
+     "safety": "Soft ball only. Nobody stands in the line of the throw or behind the far line. The timer stands to the side."
+    },
+    {
+     "type": "predict",
+     "q": "A fast bowler lets go at 144 km/h. About how long does the ball take to reach the batter?",
+     "options": [
+      "About 2 seconds",
+      "About 1 second",
+      "Less than half a second"
+     ],
+     "answer": 2,
+     "why": "Less than half a second: about 0.44 seconds. 144 km/h is 40 metres every second, and the ball has only 17.68 metres to go. If you guessed a second or two, that is how it looks on a screen, where the camera is far away and behind the bowler. Standing at the crease, the batter gets less time than it takes to say the word 'cricket'."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Speed of the ball",
+      "min": 20,
+      "max": 160,
+      "start": 60,
+      "unit": "km/h",
+      "show": [
+       {
+        "at": [
+         20,
+         40
+        ],
+        "say": "A gentle lob. At 30 km/h the ball takes about 2.1 seconds to cover the 17.68 metres. Time to watch, think and move."
+       },
+       {
+        "at": [
+         41,
+         70
+        ],
+        "say": "A good gully-cricket ball. At 60 km/h it takes about 1.1 seconds."
+       },
+       {
+        "at": [
+         71,
+         100
+        ],
+        "say": "International spinners bowl around here. At 90 km/h the ball takes about 0.7 seconds."
+       },
+       {
+        "at": [
+         101,
+         130
+        ],
+        "say": "Fast-medium bowling. At 120 km/h the ball takes about 0.53 seconds: half a second."
+       },
+       {
+        "at": [
+         131,
+         160
+        ],
+        "say": "The fastest bowling there is. At 144 km/h: 0.44 seconds. At 160 km/h: 0.40 seconds."
+       }
+      ]
+     },
+     "do": "Slide from slow to fast. Before you read the words, guess the time.",
+     "see": "Doubling the speed halves the time. These times are worked out as if the ball kept its starting speed all the way. A real ball slows a little in the air and again when it bounces, so the true times are slightly longer."
+    },
+    {
+     "type": "know",
+     "title": "Three ways to find a speed",
+     "text": "Your way: a known distance and a stopwatch. Speed is distance divided by time. It is honest and it works, and its weak point is the slow human finger.\n\nThe radar gun: it sends out radio waves that bounce off the ball. Waves that bounce off something coming towards you return squeezed closer together, and the gun measures by how much. The Austrian physicist Christian Doppler described this squeezing of waves in 1842. A radar gun reads the ball just after it leaves the hand, when it is fastest.\n\nBall-tracking cameras: several fast cameras around the ground each see the ball from a different side, and a computer works out where it was at each instant. The best-known system, Hawk-Eye, was built in England by Paul Hawkins and his team and first appeared on television in 2001.\n\nThe fastest ball recorded in men's international cricket is 161.3 km/h, by Shoaib Akhtar of Pakistan in 2003. The fastest recorded in women's cricket is 132.1 km/h, by Shabnim Ismail of South Africa, bowled in Delhi in the Women's Premier League in 2024. Balls were bowled for more than two hundred years before speed guns existed, so nobody knows how fast the bowlers of the past really were.",
+     "unit": "sci.motion.speed"
+    },
+    {
+     "type": "math",
+     "title": "From metres and seconds to km/h",
+     "text": "Divide metres by seconds to get metres a second. To turn that into kilometres an hour, multiply by 3.6. (An hour has 3,600 seconds and a kilometre has 1,000 metres, and 3,600 ÷ 1,000 = 3.6.)",
+     "worked": [
+      {
+       "t": "Yazhini ran 10 metres in 2.5 seconds.",
+       "eq": "10 ÷ 2.5 = 4 metres a second"
+      },
+      {
+       "t": "In km/h:",
+       "eq": "4 × 3.6 = 14.4 km/h"
+      },
+      {
+       "t": "Her throw covered 10 metres in 0.8 seconds.",
+       "eq": "10 ÷ 0.8 = 12.5 metres a second"
+      },
+      {
+       "t": "In km/h:",
+       "eq": "12.5 × 3.6 = 45 km/h"
+      },
+      {
+       "t": "Going the other way: 144 km/h in metres a second.",
+       "eq": "144 ÷ 3.6 = 40"
+      },
+      {
+       "t": "Time to cover the pitch at that speed.",
+       "eq": "17.68 ÷ 40 ≈ 0.44 s"
+      }
+     ],
+     "ask": [
+      {
+       "q": "You ran 10 metres in {runTime} seconds. What is your speed in metres a second, and in km/h?",
+       "a": "10 ÷ your time gives metres a second. Multiply by 3.6 for km/h. Most children get between 10 and 20 km/h.",
+       "hint": "Distance ÷ time, then × 3.6."
+      },
+      {
+       "q": "Your ball took {throwTime} seconds for 10 metres. How fast was it in km/h? How many times as fast as you?",
+       "a": "10 ÷ your time, then × 3.6. Divide the ball's speed by your running speed to see how many times as fast.",
+       "hint": "Same sum as before."
+      },
+      {
+       "q": "If your stopwatch finger is late by 0.2 seconds on a throw that really took 0.8 seconds, what speed do you get instead of 45 km/h?",
+       "a": "10 ÷ 1.0 = 10 metres a second = 36 km/h. A small timing mistake makes a big speed mistake when the time is short. That is why the run is easier to measure well than the throw.",
+       "hint": "0.8 + 0.2 = 1.0 second."
+      }
+     ]
+    },
+    {
+     "type": "know",
+     "title": "Why the sound of the bat is late",
+     "text": "Sit far from the middle at a real ground and you see the bat meet the ball, and then you hear it. Light crosses a cricket ground in far less than a millionth of a second. Sound is a wave of squeezed air and travels at about 340 metres a second in warm air. From a seat 85 metres away the sound takes a quarter of a second to arrive.\n\nYou can test it. Ask a friend to stand as far away as you can still see them clearly, 100 metres if you can, and bang a steel plate with a spoon, arm held high. You will see the hit before you hear it.\n\nUmpires use sound and heat as evidence. A microphone in the base of the stumps picks up sound from right next to the bat. Snicko, short for Snickometer, was invented by the English computer scientist Allan Plaskett in the 1990s. It draws that sound as a wavy line beside slow-motion film, so that a spike in the line can be matched to the frame where the ball passes the bat. Hot Spot uses cameras that see heat instead of light: where the ball rubs the bat, friction leaves a small warm patch for a moment. An Australian company, BBG Sports, brought it to cricket, and it was first used in the 2006 to 2007 Ashes series.\n\nNeither is perfect, and the people who run them say so. A bat clipping a pad, the ground or a shirt also makes a spike. A very faint touch may leave no warm mark that the camera can see. In the end a person, the third umpire, looks at all of it and decides.",
+     "unit": "sci.sound.sound-moves"
+    },
+    {
+     "type": "people",
+     "who": "Jhulan Goswami",
+     "when": "born 25 November 1982; played for India 2002 to 2022",
+     "where": "Chakdaha, Nadia district, West Bengal",
+     "text": "Jhulan Goswami was for years one of the fastest bowlers in women's cricket. Her town, Chakdaha, had nowhere for a girl to learn the game, so as a schoolgirl she travelled to Kolkata to train. She has said that watching the Australian batter Belinda Clark in the 1997 Women's World Cup made her want to play for India. She took 255 wickets in one-day internationals, more than any other woman so far, and played her last match at Lord's in September 2022.",
+     "credit": "For most of her career women's matches were seldom shown on television and bowling speeds were seldom measured, so there is no reliable record of how fast she was at her quickest."
+    },
+    {
+     "type": "open",
+     "q": "Can we trust the number on the speed gun?",
+     "views": [
+      {
+       "who": "Broadcasters who run the radar guns",
+       "view": "The gun reads the ball just out of the hand, the same way for every bowler, so the numbers can be compared within a match."
+      },
+      {
+       "who": "Writers at Wisden, the cricket almanack",
+       "view": "Be careful. When Shabnim Ismail bowled her record ball in 2024, the screen first showed 138.3 km/h and was then changed to 132.1. Guns can be set up differently from ground to ground, and one reading is thin evidence for a record."
+      },
+      {
+       "who": "People who work with ball-tracking cameras",
+       "view": "Radar and cameras measure at slightly different points in the flight, and the ball is slowing the whole time, so the two systems can honestly give different numbers for the same ball."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write your two speeds, yours and the ball's, in metres a second and in km/h. Draw the 10-metre track with the thrower, the timer and the lines. Then write one thing that could have made your answer wrong, and how you would do the test better next time.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "swing",
+   "n": 3,
+   "title": "Why a ball curves in the air",
+   "question": "The bowler did not spin it. So why did the ball bend sideways on its way to me?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look closely at a cricket ball, or at a picture of one. It is not the same all the way round. A raised ridge of stitching, the seam, runs round the middle like the equator of a globe. On each side of the seam is a smooth half. Fielders rub one half on their clothes to keep it shiny and leave the other half to get rough. A fast bowler holds the ball with the seam upright, but turned a little to one side, like a rudder. That small turn is where swing begins.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "fill",
+        "M42 40A18 18 0 1 0 78 40A18 18 0 1 0 42 40Z"
+       ],
+       [
+        "cut",
+        "M43.1 33.8L76.9 46.2"
+       ],
+       [
+        "red",
+        "M118 26L84 26M86.6 24.6L84 26L86.6 27.4"
+       ],
+       [
+        "red",
+        "M118 40L84 40M86.6 38.6L84 40L86.6 41.4"
+       ],
+       [
+        "red",
+        "M118 54L84 54M86.6 52.6L84 54L86.6 55.4"
+       ],
+       [
+        "dark",
+        "M60 62L60 76M58.6 73.4L60 76L61.4 73.4"
+       ],
+       [
+        "thin",
+        "M14 12L40 12M37.4 13.4L40 12L37.4 10.6"
+       ]
+      ],
+      "text": [
+       [
+        104,
+        18,
+        "air"
+       ],
+       [
+        26,
+        7,
+        "ball's way"
+       ],
+       [
+        78,
+        74,
+        "push"
+       ],
+       [
+        22,
+        44,
+        "seam, turned"
+       ]
+      ],
+      "caption": "A ball moving to the right with its seam turned a little to one side. Air meets it from the front. A dark arrow shows the sideways push on the ball, towards the side the seam points."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The spoon in the tap, and a taped ball",
+     "need": "A spoon, a tap, a light plastic ball or an old tennis ball, some smooth sticky tape (insulation tape is best), and an open space.",
+     "steps": [
+      {
+       "t": "Turn the tap on to a thin, steady stream. Hold the spoon loosely by the tip of its handle so that it hangs and can swing. Bring the rounded back of the spoon slowly up to the side of the stream until the water just touches it. Does the spoon get pushed away from the water, or pulled in?",
+       "pic": {
+        "k": "draw",
+        "w": 100,
+        "h": 80,
+        "items": [
+         [
+          "soft",
+          "M46 4H54V40Q54 60 40 74H32Q46 58 46 40Z"
+         ],
+         [
+          "cut",
+          "M70 4L62 30"
+         ],
+         [
+          "paper",
+          "M62 30Q52 40 56 54Q66 60 68 46Q68 36 62 30Z"
+         ],
+         [
+          "red",
+          "M80 44L68 44M70.6 42.6L68 44L70.6 45.4"
+         ]
+        ],
+        "text": [
+         [
+          30,
+          12,
+          "water"
+         ],
+         [
+          84,
+          20,
+          "spoon"
+         ],
+         [
+          86,
+          52,
+          "pulled in"
+         ]
+        ],
+        "caption": "A stream of tap water bending round the back of a hanging spoon. An arrow shows the spoon being pulled into the stream."
+       }
+      },
+      {
+       "t": "Look at the water below the spoon. It no longer falls straight. It has been bent round the curve of the spoon and leaves at a slant. Turn the tap off once you have seen it."
+      },
+      {
+       "t": "Now the ball. Cover exactly one half of it with smooth tape, so that the edge of the tape makes a line round the middle like a seam."
+      },
+      {
+       "t": "Outdoors, throw the ball level and fairly hard with the tape line upright and pointing straight ahead. Do ten throws and watch from behind for any sideways curve. Then do ten with the tape line turned a little to the left, and ten with it turned a little to the right. Do not spin the ball."
+      },
+      {
+       "t": "Write which way it curved most often: towards the taped side, towards the bare side, or not at all. We are not going to tell you what you 'should' see. It depends on your ball, your tape and how fast you throw, and finding out is the experiment."
+      }
+     ],
+     "record": [
+      {
+       "k": "spoonWay",
+       "label": "The spoon was pushed away or pulled in",
+       "unit": ""
+      },
+      {
+       "k": "curveWay",
+       "label": "Your ball curved towards the taped side, the bare side, or neither",
+       "unit": ""
+      }
+     ],
+     "safety": "Throw in an open space with nobody ahead of you or beside the path of the ball. Do not waste water: a thin stream for a few seconds is enough."
+    },
+    {
+     "type": "predict",
+     "q": "Meenu bowls a new ball at medium pace with the seam upright and turned a little to her left. She does not spin it. Which way does it swing?",
+     "options": [
+      "To her left, the way the seam points",
+      "To her right, away from the seam",
+      "It cannot swing without spin"
+     ],
+     "answer": 0,
+     "why": "To her left, the way the seam points. That is ordinary swing. The seam makes the air cling to that side of the ball for longer, so the air leaves the ball at a slant, and the ball is pushed the other way from the slanted air. If you said it needs spin, that is a fair guess, because spin can also bend a ball. Swing is a different trick, and it needs a seam, not spin."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Speed of a new ball, seam turned a little to the left",
+      "min": 40,
+      "max": 160,
+      "start": 100,
+      "unit": "km/h",
+      "show": [
+       {
+        "at": [
+         40,
+         60
+        ],
+        "say": "Slow. The air slides smoothly round both sides and leaves evenly. Little or no swing."
+       },
+       {
+        "at": [
+         61,
+         125
+        ],
+        "say": "Ordinary swing, to the left, the way the seam points. On the seam side the air is stirred up and clings on longer. In wind-tunnel tests this swing was strongest at roughly 110 km/h."
+       },
+       {
+        "at": [
+         126,
+         140
+        ],
+        "say": "The swing fades. The air on the smooth side is starting to stir itself up without any help from a seam, so the two sides become alike."
+       },
+       {
+        "at": [
+         141,
+         160
+        ],
+        "say": "Reverse swing: the ball now bends to the right, away from the seam. Few bowlers are this fast. With an old ball that is rough on one side, the same switch happens at much lower speeds."
+       }
+      ]
+     },
+     "do": "Slide the speed up slowly and watch for the moment the ball changes its mind.",
+     "see": "The same ball, held the same way, swings one way at medium pace and the other way when very fast. The speeds here are rough guides from tests on a few balls. Every ball is a little different, and that is part of why bowlers and scientists still argue about swing.",
+     "wish": "A ball seen from above with air streaming past it. Sliders for speed, for the angle of the seam and for how rough one half is. The air is drawn as lines that stay close to the ball and then peel away; the point where they peel away moves as the sliders change, the wake behind the ball tilts, and the ball drifts to the opposite side from the tilted wake."
+    },
+    {
+     "type": "know",
+     "title": "Ordinary swing: the seam as a trip-wire",
+     "text": "Air has to get out of the way of a moving ball. A very thin layer of air next to the surface is dragged along by the ball. This layer hugs the ball round the front and then, somewhere round the side, peels away and leaves a messy trail behind, called the wake.\n\nThat thin layer can be smooth, sliding in neat sheets, or stirred up, tumbling and mixing. A stirred-up layer has more go in it, so it clings to the ball further round before peeling away. This sounds backwards, and it surprised the scientists who first found it.\n\nNow turn the seam a little to the left. On the left side, the air runs over the stitches. The seam works like a trip-wire and stirs the layer up, so on that side the air clings on further round. On the right side there is only smooth, shiny leather, so the air stays in neat sheets and peels away early.\n\nThe air now leaves the ball unevenly, and the wake is bent towards the right. The ball has pushed air to the right, so the air pushes the ball to the left. That is the same thing your spoon did: the water was bent one way, and the spoon was pulled the other way.\n\nThis is why fielders polish one half. A smooth half keeps its neat layer for longer, so the difference between the two sides stays big.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "fill",
+        "M40 40A16 16 0 1 0 72 40A16 16 0 1 0 40 40Z"
+       ],
+       [
+        "cut",
+        "M41 34.5L71 45.5"
+       ],
+       [
+        "thin",
+        "M118 22Q84 16 62 22Q50 24 40 22L8 14"
+       ],
+       [
+        "thin",
+        "M118 58Q84 66 60 58Q44 54 38 44Q30 32 8 24"
+       ],
+       [
+        "red",
+        "M56 60L56 76M54.6 73.4L56 76L57.4 73.4"
+       ],
+       [
+        "fold",
+        "M38 34L8 18"
+       ]
+      ],
+      "text": [
+       [
+        98,
+        10,
+        "peels early"
+       ],
+       [
+        98,
+        74,
+        "clings longer"
+       ],
+       [
+        18,
+        44,
+        "bent wake"
+       ],
+       [
+        72,
+        72,
+        "push"
+       ]
+      ],
+      "caption": "Air flowing past a ball from right to left. On the seam side, below, the air clings further round the ball. On the smooth side, above, the air peels away early. The wake is bent upwards and the ball is pushed downwards, towards the seam side."
+     }
+    },
+    {
+     "type": "know",
+     "title": "Reverse swing, and why it is still argued about",
+     "text": "After many overs the ball is scuffed, and a strange thing can happen. Held exactly the same way, it swings the opposite way, away from the direction the seam points. This is reverse swing. Batters who have learnt to read the seam are fooled.\n\nThe explanation most scientists give goes like this. When the ball is very fast, or its surface is rough, the layer of air is stirred up on both sides before it reaches the seam. Now the seam does not help the air on its side. It gets in the way, thickens the layer and makes it peel away sooner. The other side clings on longer. So everything is the other way round, and the ball goes the other way.\n\nThat is why an old ball with one rough half reverses at speeds many bowlers can reach, while a new ball reverses only for the very fastest. In 2018 a group at IIT Kanpur, Rahul Deshpande, Ravi Shakya and Sanjay Mittal, tested balls in a wind tunnel and found three zones as the speed rose: no swing, ordinary swing, then reverse swing. They also found a surprise: a ball roughened on the side away from the seam could reverse at lower speeds and swing the ordinary way at higher ones.\n\nBecause rough and smooth matter so much, the rules say what players may do to a ball. They may polish it on their clothes and dry it. They may not scratch it or rub anything onto it. In 2018 three Australian players were banned for using sandpaper. Since 2020 players have not been allowed to use saliva to shine the ball; the rule began because of the spread of COVID-19 and was made permanent in 2022.",
+     "unit": "sci.forces.air-water-resistance"
+    },
+    {
+     "type": "people",
+     "who": "Sarfraz Nawaz, and Rabindra Mehta",
+     "when": "Sarfraz Nawaz born 1948; Mehta's review of swing was published in 2005",
+     "where": "Lahore, Pakistan; NASA Ames Research Center, California",
+     "text": "Reverse swing was not found in a laboratory. It was found on dry, dusty grounds in Pakistan, where a ball is scuffed quickly. Sarfraz Nawaz used it in international matches in the late 1970s and passed it to Imran Khan, who taught Wasim Akram and Waqar Younis. For years teams from other countries could not work out how it was done, and some accused the Pakistani bowlers of cheating. Rabindra Mehta, a scientist born in India who studies air flow at NASA, put cricket balls in wind tunnels and showed how both kinds of swing work with nothing unfair needed. Once English and Australian bowlers learnt the skill, it began to be called an art.",
+     "credit": "A former head of Pakistan's cricket board, Shaharyar Khan, wrote that the method was first worked out in Lahore club cricket in the late 1960s by Saleem Mir, who taught it to Sarfraz Nawaz. Saleem Mir never played for Pakistan and is seldom named."
+    },
+    {
+     "type": "open",
+     "q": "Swing has been studied for decades. What is still not agreed?",
+     "views": [
+      {
+       "who": "Rabindra Mehta (NASA Ames)",
+       "view": "Reverse swing comes from the roughness of the ball and its speed. Nothing else is needed to explain it."
+      },
+      {
+       "who": "Several of the bowlers who first used it, among them Imran Khan",
+       "view": "They have described soaking one half with sweat to make it heavier than the other. Wind-tunnel scientists reply that the difference in weight is too small to bend the path much; the wet half matters because it stays smooth."
+      },
+      {
+       "who": "Many players and commentators",
+       "view": "The ball swings more on humid, cloudy days. Bowlers in England, and at Indian grounds by the sea, have said this for generations."
+      },
+      {
+       "who": "David James, Danielle MacDonald and John Hart (2012)",
+       "view": "They tested balls in damp and dry air and found that humidity made no difference to the swing. They suggested that under cloud the ground stays cool, the air above the pitch is calmer, and calm air lets the thin layer on the ball stay smooth for longer. This idea has not been fully tested."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw a ball from above with the seam turned to one side. Draw the air clinging to the seam side and peeling early from the smooth side, the bent wake, and the push on the ball. Underneath, write what your taped ball did in your thirty throws, and one question you still have about swing.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "spin",
+   "n": 4,
+   "title": "Spin, grip and a wet ball at night",
+   "question": "Why does a spinning ball jump sideways off the pitch, and why do spinners dislike a damp evening?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A spin bowler bowls slowly on purpose. Watch her fingers and wrist at the moment she lets go: they snap round, and the ball leaves turning fast, like a top. In the air it may drift a little to one side. Then it lands, and it kicks away in a new direction. The kick happens at the instant of touching the ground. So whatever causes it must be something between the ball and the pitch.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 70,
+      "items": [
+       [
+        "paper",
+        "M10 22H120V48H10Z"
+       ],
+       [
+        "fold",
+        "M16 35H116"
+       ],
+       [
+        "red",
+        "M16 35Q50 28 78 33L116 50"
+       ],
+       [
+        "fill",
+        "M13 35A3 3 0 1 0 19 35A3 3 0 1 0 13 35Z"
+       ],
+       [
+        "cut",
+        "M75 30L81 36M81 30L75 36"
+       ]
+      ],
+      "text": [
+       [
+        44,
+        18,
+        "drift in the air"
+       ],
+       [
+        78,
+        58,
+        "lands here"
+       ],
+       [
+        108,
+        62,
+        "turns"
+       ]
+      ],
+      "caption": "A pitch seen from above. A spinning ball drifts gently to one side in the air, lands, and then turns sharply the other way."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Spin, bounce, and a cold tumbler",
+     "need": "A tennis ball or rubber ball, a smooth floor, a doormat or rough ground, a steel tumbler, cold water from the fridge, and a little water for your fingers.",
+     "steps": [
+      {
+       "t": "First set up the tumbler. Wipe a steel tumbler dry, fill it with cold water from the fridge and stand it on a table. Leave it alone until the end."
+      },
+      {
+       "t": "Drop the ball on the smooth floor from waist height without spinning it. It should come straight back up."
+      },
+      {
+       "t": "Now hold the ball in both hands and, as you let go, flick your hands so that the top of the ball spins away from you. Watch where it goes after it lands. Then flick the other way, so that the top spins towards you.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 70,
+        "items": [
+         [
+          "thin",
+          "M6 60H114"
+         ],
+         [
+          "paper",
+          "M23 30A7 7 0 1 0 37 30A7 7 0 1 0 23 30ZM26.5 23.9L33.5 36.1"
+         ],
+         [
+          "red",
+          "M22 20Q30 14 38 20M35.4 17L38 20L34.2 20.6"
+         ],
+         [
+          "cut",
+          "M30 40L30 56M28.6 53.4L30 56L31.4 53.4"
+         ],
+         [
+          "red",
+          "M34 58L62 44M60.3 46.5L62 44L59 43.9"
+         ],
+         [
+          "paper",
+          "M81 30A7 7 0 1 0 95 30A7 7 0 1 0 81 30ZM84.5 23.9L91.5 36.1"
+         ],
+         [
+          "red",
+          "M96 20Q88 14 80 20M82.6 17L80 20L83.8 20.6"
+         ],
+         [
+          "cut",
+          "M88 40L88 56M86.6 53.4L88 56L89.4 53.4"
+         ],
+         [
+          "red",
+          "M84 58L70 46M72.9 46.6L70 46L71.1 48.8"
+         ]
+        ],
+        "text": [
+         [
+          30,
+          8,
+          "spins forward"
+         ],
+         [
+          88,
+          8,
+          "spins back"
+         ],
+         [
+          60,
+          68,
+          "floor"
+         ]
+        ],
+        "caption": "Two dropped balls. The ball spinning forward kicks forward after the bounce. The ball spinning backward kicks back."
+       }
+      },
+      {
+       "t": "Spin it sideways, like turning a doorknob as you let go. Measure in hand-widths how far to the side it lands from where it first bounced. Do five drops on the smooth floor, then five on the doormat or rough ground."
+      },
+      {
+       "t": "Wet the ball and your fingers. Try to spin it as hard as before."
+      },
+      {
+       "t": "Go back to the tumbler. Look at the outside and run a finger down it."
+      }
+     ],
+     "record": [
+      {
+       "k": "kickSmooth",
+       "label": "Biggest sideways kick on the smooth floor",
+       "unit": "hand-widths"
+      },
+      {
+       "k": "kickRough",
+       "label": "Biggest sideways kick on the rough surface",
+       "unit": "hand-widths"
+      },
+      {
+       "k": "wetSpin",
+       "label": "Spinning with wet fingers was easier or harder",
+       "unit": ""
+      }
+     ],
+     "safety": "Wipe any water off the floor before anyone walks there."
+    },
+    {
+     "type": "predict",
+     "q": "The outside of the cold tumbler is wet. Where did that water come from?",
+     "options": [
+      "It leaked through the steel",
+      "It came out of the air in the room",
+      "It climbed over the rim"
+     ],
+     "answer": 1,
+     "why": "Out of the air. Air always holds some water as an invisible gas. When that air touches something cold enough, the gas turns back into drops of liquid. Steel does not leak, and the water inside did not climb out. If you were not sure, try it with an empty tumbler chilled in the fridge: it gets wet too. Grass does the same on a clear night, and the drops are called dew."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "anim",
+      "w": 130,
+      "h": 70,
+      "items": [
+       [
+        "paper",
+        "M10 22H120V48H10Z"
+       ],
+       [
+        "fold",
+        "M16 35H116"
+       ],
+       [
+        "cut",
+        "M75 30L81 36M81 30L75 36"
+       ],
+       [
+        "fill",
+        "M12.5 35A3.5 3.5 0 1 0 19.5 35A3.5 3.5 0 1 0 12.5 35ZM16 31.5L16 38.5"
+       ]
+      ],
+      "moves": [
+       {
+        "item": 3,
+        "path": "M16 35Q50 28 78 33L116 50",
+        "dur": 3,
+        "loop": true
+       }
+      ],
+      "spins": [
+       {
+        "item": 3,
+        "deg": 1080,
+        "dur": 3
+       }
+      ],
+      "caption": "A pitch from above. A spinning ball drifts slightly one way in the air, touches the ground at the cross, and turns the other way."
+     },
+     "do": "Watch three or four balls. Put a finger on the cross where the ball lands, and trace the two parts of the path.",
+     "see": "The gentle curve before the cross is drift: the air pushing on a spinning ball. The sharp bend at the cross is turn: the pitch gripping a spinning ball. Drift takes the whole flight to build up. Turn happens in an instant."
+    },
+    {
+     "type": "know",
+     "title": "The pitch grips the ball",
+     "text": "Friction is the grip between two surfaces that are rubbing or trying to rub. When a spinning ball lands, the part of the ball touching the ground is moving sideways across it. Friction pushes back against that sliding, and the push shoves the whole ball sideways. More grip means more turn.\n\nThat is what your two surfaces showed. A dry, rough, dusty pitch grips well, so the ball turns sharply. A smooth, hard or damp pitch grips less, so the ball skids on. The ground at Chepauk in Chennai has long been known as a place where the pitch helps spin bowlers, more and more as a match goes on and the surface wears.\n\nThe same grip matters at the fingers. To make the ball spin fast, the bowler's fingers must drag across the leather and the seam without slipping. You felt what water does to that.\n\nIn the air, spin does a second thing. A spinning ball drags the air round with it on one side and fights the air on the other, so the air leaves the ball unevenly and pushes it sideways. This is called the Magnus effect, after the German scientist Heinrich Magnus, who studied it in 1852. Isaac Newton had noticed the same curve in tennis balls in 1672, and the English engineer Benjamin Robins measured it for musket balls in 1742.",
+     "unit": "sci.forces.friction"
+    },
+    {
+     "type": "know",
+     "title": "Dew: why night matches are different",
+     "text": "On a clear evening the ground loses heat to the sky. Grass blades are thin and cool quickly. When the grass becomes colder than a certain temperature, called the dew point, water from the air settles on every blade as drops, just as on your tumbler. The damper the air, the sooner this happens. A cloudy or windy night has less dew, because clouds hold the warmth in and wind keeps mixing the air.\n\nIn a match under lights, the ball rolls through wet grass again and again. The leather soaks up water. The ball becomes slippery and a little heavier, fingers slide on it, and it skids off the pitch. Spin bowlers lose their grip and their turn. Fielders rub the ball with towels between every delivery.\n\nThis is why a captain who wins the toss before a night match often chooses to bowl first: her bowlers get a dry ball, and the other side's bowlers get the wet one later. Ground staff fight the dew by dragging ropes across the outfield and using big rollers that soak water up, and sometimes by spraying the grass beforehand with a liquid that makes drops spread out thin.",
+     "unit": "sci.states.evaporation-and-condensation"
+    },
+    {
+     "type": "math",
+     "title": "How many turns before it lands?",
+     "text": "Television sometimes shows how fast a spinner's ball is turning, in turns a minute. International spinners are often shown at somewhere between 1,500 and 2,500. A minute has 60 seconds, so divide by 60 to get turns a second.",
+     "worked": [
+      {
+       "t": "A ball turning 1,800 times a minute:",
+       "eq": "1,800 ÷ 60 = 30 turns a second"
+      },
+      {
+       "t": "The ball is bowled at 80 km/h. In metres a second (remember dividing by 3.6?):",
+       "eq": "80 ÷ 3.6 ≈ 22.2"
+      },
+      {
+       "t": "Time to travel the 17.68 metres:",
+       "eq": "17.68 ÷ 22.2 ≈ 0.8 s"
+      },
+      {
+       "t": "Turns made on the way:",
+       "eq": "30 × 0.8 = 24 turns"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A ball turns 2,400 times a minute and takes 0.8 seconds to arrive. How many turns does it make on the way?",
+       "a": "2,400 ÷ 60 = 40 turns a second, and 40 × 0.8 = 32 turns.",
+       "hint": "Divide by 60 first."
+      },
+      {
+       "q": "Your biggest kick was {kickSmooth} hand-widths on the smooth floor and {kickRough} on the rough surface. How many times as big was the rough one?",
+       "a": "Divide the rough number by the smooth number. If the smooth one was 0, say 'the ball only turned on the rough surface'.",
+       "hint": "Bigger ÷ smaller."
+      },
+      {
+       "q": "A spinner bowls at 80 km/h and a fast bowler at 140 km/h. With the same turns a second, whose ball makes more turns before landing?",
+       "a": "The spinner's, because it is in the air for longer. This is one reason spin is bowled slowly.",
+       "hint": "Who gives the ball more time?"
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Neetu David, B. S. Chandrasekhar and Ravichandran Ashwin",
+     "when": "Neetu David born 1977; Chandrasekhar born 1945; Ashwin born 1986",
+     "where": "Kanpur; Mysuru; Chennai",
+     "text": "Neetu David, a left-arm spinner from Kanpur, took 8 wickets for 53 runs against England at Jamshedpur in November 1995. No woman has taken more wickets in one innings of a Test match. B. S. Chandrasekhar of Mysuru had polio as a small child, and his right arm stayed thin. He bowled with that arm, and its unusual whip made his spin quicker through the air than batters expected. In 1971 at The Oval in London he took 6 wickets for 38, and India won a Test series in England for the first time. R. Ashwin learnt one of his deliveries in street games in Chennai played with a tennis ball: the ball is squeezed out between the thumb and a bent middle finger, like flicking a carrom striker. He calls it the 'sodukku ball', from the Tamil word for snapping the fingers.",
+     "credit": "Ashwin's flicked ball is older than he is. The Australian Jack Iverson bowled a version in the 1940s, Ajantha Mendis of Sri Lanka brought it back in 2008, and unnamed children in the streets of Chennai were bowling it with tennis balls before it had an English name."
+    },
+    {
+     "type": "open",
+     "q": "Why exactly does a spinning ball curve in the air?",
+     "views": [
+      {
+       "who": "Many school textbooks",
+       "view": "The air moves faster over the side of the ball that spins along with it. Faster air has lower pressure, so the ball is pushed towards that side. (This uses a rule named after Daniel Bernoulli.)"
+      },
+      {
+       "who": "Researchers in air flow, among them Rabindra Mehta",
+       "view": "It is clearer to look at the wake. On the side spinning with the flow, the air clings on further round the ball. The wake is thrown to one side, so the ball is pushed to the other. The pressure story alone leaves out why the air clings."
+      },
+      {
+       "who": "Wind-tunnel experimenters",
+       "view": "There is more to find out. At certain speeds a very smooth spinning ball curves the 'wrong' way, the opposite of what both simple stories say. This has been measured many times and is called the reverse Magnus effect."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Make a small table: surface (smooth floor, rough surface, wet ball) and what the spinning ball did on each. Draw the pitch from above with one ball drifting and turning. Then write, in your own words, where the water on the tumbler came from.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "catch",
+   "n": 5,
+   "title": "Soft hands",
+   "question": "Why does a catch sting, and what are 'soft hands' really doing?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Watch a good fielder take a hard catch. Her hands go out to meet the ball, and then, as it arrives, they travel back with it towards her body. A wicketkeeper does the same thing dozens of times an hour. Coaches call it 'soft hands' or 'giving with the ball'. A learner's hands stay stiff, the ball smacks into them, stings, and often pops out. Both players stopped the same ball. Something about the way of stopping is different.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 76,
+      "items": [
+       [
+        "fill",
+        "M18 22A4 4 0 1 0 26 22A4 4 0 1 0 18 22Z"
+       ],
+       [
+        "red",
+        "M28 22L46 22M43.4 23.4L46 22L43.4 20.6"
+       ],
+       [
+        "dark",
+        "M50 14V30"
+       ],
+       [
+        "fill",
+        "M18 56A4 4 0 1 0 26 56A4 4 0 1 0 18 56Z"
+       ],
+       [
+        "red",
+        "M28 56L46 56M43.4 57.4L46 56L43.4 54.6"
+       ],
+       [
+        "dark",
+        "M50 48V64"
+       ],
+       [
+        "fold",
+        "M50 48H92M50 64H92"
+       ],
+       [
+        "cut",
+        "M92 48V64"
+       ],
+       [
+        "thin",
+        "M56 56L86 56M83.4 57.4L86 56L83.4 54.6"
+       ]
+      ],
+      "text": [
+       [
+        80,
+        22,
+        "stiff: stops at once"
+       ],
+       [
+        94,
+        42,
+        "soft: hands travel back"
+       ]
+      ],
+      "caption": "Two catches. In the first the hands stay still and the ball stops at once. In the second the hands move back with the ball, so the ball stops over a longer distance and a longer time."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Stiff hands, soft hands, and an egg in a sheet",
+     "need": "A soft ball (a tennis ball is fine), a friend, a bedsheet or large towel, two more helpers, and one raw egg or a small balloon filled with water. Do the egg part outdoors.",
+     "steps": [
+      {
+       "t": "Stand five steps from your friend. Ask for ten gentle underarm throws. For the first five, hold your hands out stiff and do not let them move when the ball arrives. Notice the feel and the sound."
+      },
+      {
+       "t": "For the next five, reach out to meet the ball and let your hands travel back towards your tummy as it lands in them. Notice the feel and the sound again. Count how many of each five stayed in your hands."
+      },
+      {
+       "t": "Now outdoors. Two helpers hold the sheet up by its top corners and one of them also lifts the bottom edge a little to make a pocket, so that it hangs loose like a curtain with a fold at the bottom.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 76,
+        "items": [
+         [
+          "soft",
+          "M24 10H96V56Q60 70 24 56Z"
+         ],
+         [
+          "cut",
+          "M24 10V56M96 10V56"
+         ],
+         [
+          "paper",
+          "M10 36Q14 32 18 36Q14 41 10 36Z"
+         ],
+         [
+          "red",
+          "M20 36L46 36M43.4 37.4L46 36L43.4 34.6"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          6,
+          "sheet held loose"
+         ],
+         [
+          12,
+          28,
+          "egg"
+         ],
+         [
+          60,
+          74,
+          "pocket"
+         ]
+        ],
+        "caption": "A bedsheet held up by two corners with a pocket at the bottom. An egg is thrown into the middle of the sheet."
+       }
+      },
+      {
+       "t": "Throw the egg or water balloon into the middle of the sheet as hard as you dare. Then, for comparison, think about what would happen if you threw it just as hard at a wall. (Do not do it. You know.)"
+      }
+     ],
+     "record": [
+      {
+       "k": "stiffHeld",
+       "label": "Catches held out of five with stiff hands",
+       "unit": ""
+      },
+      {
+       "k": "softHeld",
+       "label": "Catches held out of five with soft hands",
+       "unit": ""
+      },
+      {
+       "k": "eggResult",
+       "label": "The egg or balloon in the sheet broke or survived",
+       "unit": ""
+      }
+     ],
+     "safety": "Soft ball and gentle underarm throws only. Egg outdoors, and wash your hands after touching raw egg. Use the egg for cooking afterwards if it survives."
+    },
+    {
+     "type": "predict",
+     "q": "The egg was thrown just as hard at the sheet as it would have been at a wall. Either way it ends up stopped. Why does the sheet not break it?",
+     "options": [
+      "The sheet is made of something softer than a wall",
+      "The sheet takes much longer to stop the egg, so the push on the shell is much smaller",
+      "The egg slows down in the air before it reaches the sheet"
+     ],
+     "answer": 1,
+     "why": "The sheet moves back with the egg and stops it gradually. The wall stops it in an instant. The same amount of motion has to be taken away in both cases, and taking it away slowly needs only a small push. 'Softer' is not wrong, but it is not the reason: a soft sheet pulled drum-tight would be much harder on the egg. What counts is how long the stopping takes."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Time your hands take to stop the ball",
+      "min": 1,
+      "max": 30,
+      "start": 1,
+      "unit": "hundredths of a second",
+      "show": [
+       {
+        "at": [
+         1,
+         2
+        ],
+        "say": "Stiff hands. Stopping in one hundredth of a second takes a push of about 400 newtons, as if a 40-kilogram child stood on your palms for an instant. It stings, and the ball bounces out."
+       },
+       {
+        "at": [
+         3,
+         5
+        ],
+        "say": "A little give. Stopping in 4 hundredths of a second takes about 100 newtons, like holding a 10-kilogram bag of rice."
+       },
+       {
+        "at": [
+         6,
+         12
+        ],
+        "say": "Soft hands. Stopping in a tenth of a second takes about 40 newtons, like holding four 1-kilogram packets of sugar."
+       },
+       {
+        "at": [
+         13,
+         30
+        ],
+        "say": "Very soft, hands travelling a long way back. Stopping in a fifth of a second takes about 20 newtons. The catch makes hardly a sound."
+       }
+      ]
+     },
+     "do": "Slide from stiff to soft. The ball is the same each time: a cricket ball arriving at 90 km/h.",
+     "see": "Ten times the stopping time means one tenth of the push. The ball's motion is the same in every case. Only the time changes, and the push changes with it."
+    },
+    {
+     "type": "know",
+     "title": "Momentum: how much motion there is to stop",
+     "text": "A moving thing is hard to stop for two reasons: how much stuff is in it, and how fast it is going. Multiply the two and you get its momentum. A cricket ball weighs about 160 grams. A tennis ball weighs less than half of that. At the same speed, the cricket ball has more than twice the momentum, and that is why it hurts more.\n\nTo stop a ball you must take all its momentum away. You can do that with a big push for a short time or a small push for a long time. Push multiplied by time comes to the same total either way. Soft hands choose the long time and the small push.\n\nThere is a second gain. With stiff hands the ball squashes, springs back and bounces out before the fingers can close. Hands that are moving back with the ball give the fingers time to wrap round it.\n\nOnce you see this idea you find it everywhere: the thick padding in a wicketkeeper's gloves, batting pads, the foam inside a helmet, the sand in a long-jump pit, bending your knees when you land from a jump, the air bags in a car. Every one of them makes the stopping take longer.",
+     "unit": "sci.motion.momentum"
+    },
+    {
+     "type": "math",
+     "title": "Momentum and push",
+     "text": "Momentum = mass × speed, with the mass in kilograms and the speed in metres a second. The push needed to stop something = its momentum ÷ the time taken. Push is measured in newtons. One newton is about the weight of a small apple in your hand; ten newtons is about the weight of a 1-kilogram packet.",
+     "worked": [
+      {
+       "t": "A cricket ball of 0.16 kilograms arriving at 90 km/h. Its speed in metres a second:",
+       "eq": "90 ÷ 3.6 = 25"
+      },
+      {
+       "t": "Its momentum:",
+       "eq": "0.16 × 25 = 4"
+      },
+      {
+       "t": "Stopped in one hundredth of a second (0.01 s):",
+       "eq": "4 ÷ 0.01 = 400 newtons"
+      },
+      {
+       "t": "Stopped in a tenth of a second (0.1 s):",
+       "eq": "4 ÷ 0.1 = 40 newtons"
+      },
+      {
+       "t": "The second push is how many times smaller?",
+       "eq": "400 ÷ 40 = 10 times"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A tennis ball weighs about 0.06 kilograms. What is its momentum at 25 metres a second?",
+       "a": "0.06 × 25 = 1.5. Less than half of the cricket ball's 4.",
+       "hint": "Mass × speed."
+      },
+      {
+       "q": "What push stops that tennis ball in a tenth of a second?",
+       "a": "1.5 ÷ 0.1 = 15 newtons, about the weight of a 1½-kilogram packet.",
+       "hint": "Momentum ÷ time."
+      },
+      {
+       "q": "You held {stiffHeld} catches out of 5 with stiff hands and {softHeld} out of 5 with soft hands. Write each as a fraction. Which is bigger?",
+       "a": "For example 2 out of 5 is 2/5 and 4 out of 5 is 4/5. With the same bottom number, the bigger top number is the bigger fraction.",
+       "hint": "The bottom number is 5 for both."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Émilie du Châtelet",
+     "when": "1706 to 1749",
+     "where": "France",
+     "text": "In Émilie du Châtelet's time, scholars were arguing about how to measure the 'amount of motion' in a moving thing. Followers of Isaac Newton said mass × speed. The German thinker Gottfried Leibniz said mass × speed × speed. Du Châtelet looked for an experiment that could decide. She found one done by the Dutch scientist Willem 's Gravesande, who dropped brass balls into soft clay: a ball arriving twice as fast sank four times as deep, not twice. She explained what this meant in her physics book of 1740. Today we keep both measures. Mass × speed is momentum, which tells you about the push and the time of a catch. Half of mass × speed × speed is the energy of motion, which tells you how much squashing and denting a ball can do. She also made the French translation of Newton's great book, and it is still the one used in France.",
+     "credit": "For a long time she was mentioned mainly as a friend of the writer Voltaire. Universities did not admit women; she paid for her own tutors."
+    },
+    {
+     "type": "open",
+     "q": "A ball goes up from the bat. How does a fielder know where to run, long before it comes down?",
+     "views": [
+      {
+       "who": "Seville Chapman, physicist (1968)",
+       "view": "The fielder does not work out the landing place at all. She runs so that the ball seems to keep rising in her view at a steady rate. If it seems to speed up, she is too far in and moves back; if it slows, she runs forward. Doing this brings her to the right spot."
+      },
+      {
+       "who": "Michael McBeath, Dennis Shaffer and Mary Kaiser (1995)",
+       "view": "For a ball hit to one side, fielders run along a curve that keeps the ball looking as if it moves in a straight line across their view."
+      },
+      {
+       "who": "Peter McLeod and Zoltan Dienes, who filmed people catching (1990s)",
+       "view": "Their measurements fitted Chapman's idea. Later researchers have found cases that fit each idea, and some think fielders mix several tricks. The brain's method is not yet settled."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw two catches side by side: stiff hands and soft hands. Under each write how many you held out of five and how it felt. Then make a list of five things, anywhere in your home or street, that make a stop take longer so that it hurts less.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "bat",
+   "n": 6,
+   "title": "A willow lever, and what is inside the ball",
+   "question": "Why is a bat long, why does one part of it feel sweet, and what are the bat and ball made of?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A bat has two parts. The handle is made of cane, strips of a climbing palm, glued together with thin layers of rubber between them. The blade is one piece of willow wood, flat on the front and humped on the back. The handle is joined into the blade with a long V-shaped cut called the splice. Pick up a bat by the very top of the handle and look where the thickest part of the hump is. Then hit a ball in a few different places on the blade. One place feels different from all the others.",
+     "pic": {
+      "k": "draw",
+      "w": 140,
+      "h": 56,
+      "items": [
+       [
+        "dark",
+        "M8 24H46V30H8Z"
+       ],
+       [
+        "paper",
+        "M46 20H130Q134 27 130 34H46Z"
+       ],
+       [
+        "cut",
+        "M46 22L64 27L46 32"
+       ],
+       [
+        "soft",
+        "M96 27A6 6 0 1 0 108 27A6 6 0 1 0 96 27Z"
+       ]
+      ],
+      "text": [
+       [
+        26,
+        16,
+        "handle: cane"
+       ],
+       [
+        56,
+        44,
+        "splice"
+       ],
+       [
+        102,
+        46,
+        "sweet spot"
+       ],
+       [
+        124,
+        14,
+        "toe"
+       ],
+       [
+        84,
+        14,
+        "blade: willow"
+       ]
+      ],
+      "caption": "A cricket bat lying on its side: a cane handle on the left, joined by a V-shaped splice to a willow blade. A soft circle low on the blade marks the sweet spot."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Find the sweet spot, and feel the lever",
+     "need": "A bat of any size (or a flat wooden ruler, or a wooden ladle), a ball, a pencil, a ruler or tape, a piece of string, and a broom.",
+     "steps": [
+      {
+       "t": "Hold the bat near the very top of the handle between just your thumb and one finger, so that it hangs straight down and can swing freely."
+      },
+      {
+       "t": "With the other hand, tap the front of the blade firmly with the ball, starting at the bottom and moving up a little at a time. At most places your fingers feel a buzz or a jolt, and the sound is dull. Find the place where your fingers feel nothing and the sound is clearest. Mark it lightly with pencil.",
+       "pic": {
+        "k": "draw",
+        "w": 90,
+        "h": 90,
+        "items": [
+         [
+          "dark",
+          "M42 6H48V30H42Z"
+         ],
+         [
+          "paper",
+          "M38 30H52V84Q45 88 38 84Z"
+         ],
+         [
+          "fill",
+          "M60 64A4 4 0 1 0 68 64A4 4 0 1 0 60 64Z"
+         ],
+         [
+          "red",
+          "M60 64L54 64M56.6 62.6L54 64L56.6 65.4"
+         ],
+         [
+          "thin",
+          "M30 34L26 30M30 44L24 44M30 54L26 58"
+         ]
+        ],
+        "text": [
+         [
+          66,
+          10,
+          "two fingers"
+         ],
+         [
+          72,
+          56,
+          "tap"
+         ],
+         [
+          16,
+          44,
+          "buzz?"
+         ]
+        ],
+        "caption": "A bat hanging from two fingers at the top of the handle. A ball taps the blade at different heights, and the fingers feel for a buzz."
+       }
+      },
+      {
+       "t": "Measure from the bottom of the bat (the toe) up to your mark."
+      },
+      {
+       "t": "Now the lever. Hold the broom with both hands close to the brush end and sweep. Then hold it at the far end of the stick and sweep with the same movement of your hands. Which way does the brush move faster? Which way lets you push a heavy pile more easily?"
+      },
+      {
+       "t": "Last, measure a ball. Wrap the string once round its widest part and measure the string: that is the distance round. Then stand the ball between two books and measure the gap: that is the distance across."
+      }
+     ],
+     "record": [
+      {
+       "k": "sweetSpot",
+       "label": "Sweet spot: distance up from the toe",
+       "unit": "cm"
+      },
+      {
+       "k": "ballRound",
+       "label": "Distance round your ball",
+       "unit": "cm"
+      },
+      {
+       "k": "ballAcross",
+       "label": "Distance across your ball",
+       "unit": "cm"
+      }
+     ],
+     "safety": "Swing the broom and the bat only when nobody is within three big steps of you."
+    },
+    {
+     "type": "predict",
+     "q": "Deepa swings her bat. Her hands move through one hand-width. In the same moment, the bottom of the bat moves…",
+     "options": [
+      "The same distance as her hands",
+      "Much farther than her hands, so much faster",
+      "Less far than her hands, but with more force"
+     ],
+     "answer": 1,
+     "why": "Much farther, and so much faster. Every part of the bat turns about a point near her hands in the same time, but the far end has a much bigger circle to travel. Covering more distance in the same time means more speed. The price is force: the far end pushes less hard than her hands do. A bat gives away force to win speed, and speed is what sends a ball a long way."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "lever",
+      "load": [
+       1,
+       10,
+       2
+      ],
+      "pivot": [
+       0.1,
+       0.9,
+       0.15
+      ]
+     },
+     "do": "Put the pivot close to the end where you push, so that the other arm is long, like a bat held at the top of the handle. Push. Then slide the pivot to the middle, and then close to the load.",
+     "see": "With a short arm on your side and a long arm on the far side, you push hard but the far end sweeps a long way, fast. That is a bat. With the long arm on your side you lift a heavy load slowly with a small push. That is a crowbar. No lever gives both at once."
+    },
+    {
+     "type": "know",
+     "title": "A lever for speed, and a spot with no sting",
+     "text": "A lever is anything stiff that turns about a point. In a swing, the bat turns about a point near the batter's wrists, and her arms turn about her shoulders, so she has a lever on the end of a lever. Her hands push hard over a short distance. The blade moves gently over a long distance, which means fast.\n\nWhen a ball hits the blade, the wood shivers, like a ruler twanged on the edge of a table. Those shivers travel up to your hands as the buzz you felt. There is a place on the blade where a hit starts almost no shiver. There is also a place where a hit gives the handle no jolt forwards or backwards. And there is a place where the ball comes off fastest. On a well-made bat these three are close together, low on the blade behind the thickest wood, and players call the whole zone the sweet spot.\n\nHere is what we know so far: 'the sweet spot' is really those three different spots, and physicists who study bats and rackets, such as Rod Cross in Sydney, have shown that they are not in exactly the same place. A hit there feels like nothing at all, because nearly all the energy goes into the ball and very little is wasted shaking the bat and your hands.\n\nThe rules limit the lever. A bat may be no longer than 96.52 centimetres and no wider than 10.8 centimetres. Since 2017 its edges may be no thicker than 4 centimetres and its hump no deeper than 6.7 centimetres, because bats had grown so thick that mis-hits were flying for six.",
+     "unit": "sci.forces.simple-machines"
+    },
+    {
+     "type": "math",
+     "title": "How much faster is the far end? And a number hiding in the ball",
+     "text": "On a turning lever, a point twice as far from the pivot travels twice as far in the same time, so it moves twice as fast. To compare two points, divide their distances from the pivot.",
+     "worked": [
+      {
+       "t": "On Deepa's bat, the sweet spot is 60 centimetres from her wrists. A point on the handle is 15 centimetres from her wrists.",
+       "eq": "60 ÷ 15 = 4"
+      },
+      {
+       "t": "So the sweet spot moves 4 times as fast as that point on the handle."
+      },
+      {
+       "t": "The rules say a ball for men's cricket must be between 22.4 and 22.9 centimetres round. Divide the distance round by 3.14 to get the distance across.",
+       "eq": "22.4 ÷ 3.14 ≈ 7.1 cm"
+      },
+      {
+       "t": "The biggest ball allowed:",
+       "eq": "22.9 ÷ 3.14 ≈ 7.3 cm"
+      },
+      {
+       "t": "The ball for women's cricket is a little smaller and lighter: 21.0 to 22.5 centimetres round, 140 to 151 grams, against 155.9 to 163 grams for men's."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your ball measured {ballRound} cm round and {ballAcross} cm across. Divide the first by the second. What do you get?",
+       "a": "A little more than 3, close to 3.14, whatever the size of your ball. Every circle gives this same number. It is called pi.",
+       "hint": "Round ÷ across."
+      },
+      {
+       "q": "A bat is 85 cm long and your sweet spot is {sweetSpot} cm up from the toe. How far is the sweet spot from the top of the handle?",
+       "a": "85 minus your number. On most bats the sweet spot is roughly 12 to 20 cm up from the toe, so about 65 to 73 cm from the top.",
+       "hint": "85 − your measurement."
+      },
+      {
+       "q": "A fielder's throwing arm is about 60 cm from shoulder to hand. Why can a long-armed person throw faster with the same turn of the shoulder?",
+       "a": "The hand is farther from the pivot, so it travels a bigger circle in the same time.",
+       "hint": "It is the broom again."
+      }
+     ]
+    },
+    {
+     "type": "know",
+     "title": "Willow, cork and leather: where they come from",
+     "text": "The blade is cut from a white willow tree. Willows grow fast beside water, and their wood is unusual: light, full of tiny air spaces, and tough enough to take thousands of blows without splitting. A tree is usually cut when she is fifteen years old or more. Her trunk is split into wedges called clefts, dried for months, shaped, and then pressed hard between rollers so that the face can stand up to a ball. Bats sold as 'English willow' come from trees grown in England. 'Kashmir willow' bats come from the same kind of tree grown in the Kashmir valley; the wood is usually a little heavier.\n\nThe ball has a core of cork, the bark of the cork oak tree. Cork is springy because it is mostly tiny sealed pockets of air. The bark is peeled off without cutting the tree down, and she grows new bark. The core is wound tightly with layer after layer of string to make it round and hard.\n\nThe cover is leather. Leather is the skin of an animal, for cricket balls nearly always a cow or a buffalo, who has been killed, usually for meat. The skin is treated with chemicals so that it does not rot, which is called tanning, then dyed red, white or pink. Pieces are cut, shaped into two cups and sewn together round the core by hand. The six rows of stitches round the middle are the seam that you met when you studied swing.\n\nSome people do not want to play with the skin of an animal. A few clubs have tried balls made with no leather. Players who have used them say they bounce and wear differently, and so far nobody has made one that behaves like a leather ball through a long innings. It is a real question for the game, and you may have your own view.",
+     "unit": "sci.materials.natural-and-made"
+    },
+    {
+     "type": "people",
+     "who": "The ball-stitchers of Meerut and the bat-makers of Kashmir",
+     "when": "from the 1930s to today",
+     "where": "Meerut, Uttar Pradesh; Jalandhar, Punjab; Anantnag district, Kashmir",
+     "text": "The balls used in Test matches in India are made by Sanspareils Greenlands, known as SG, in Meerut. The company was begun in 1931 in Sialkot by two brothers, Kedarnath and Dwarakanath Anand, and moved to India at Partition, when many sports-goods families crossed the new border. In the workshops of Meerut and Jalandhar a stitcher sews each seam by hand with waxed thread, pulling every stitch to the same tightness. Along the highway in south Kashmir, families saw, dry and shape willow clefts into bats, as they have for generations.",
+     "credit": "Reporters who have visited these workshops write that many of the stitchers come from Dalit and Muslim families. Work with animal skins was forced onto certain castes for centuries and then held against them. The workers' names do not appear on the ball, and they are paid little for each one."
+    },
+    {
+     "type": "open",
+     "q": "Could a bat be made from bamboo instead of willow?",
+     "views": [
+      {
+       "who": "Darshil Shah and Ben Tinkler-Davies, University of Cambridge (2021)",
+       "view": "They built a bat from layers of bamboo and tested it. They reported that it was stiffer and stronger than willow, with a sweet spot that was larger and nearer the toe, and that bamboo grows far faster than a willow tree."
+      },
+      {
+       "who": "The Marylebone Cricket Club (MCC), which looks after the Laws of cricket",
+       "view": "The Laws say the blade must be made only of wood. Bamboo is a grass, so the Laws would have to be changed, and any change must not upset the balance between bat and ball."
+      },
+      {
+       "who": "Many bat-makers and players",
+       "view": "The bamboo bat they tested was heavier than a willow bat, and feel matters. Others add that Kashmir has plenty of willow if new trees are planted as old ones are cut, which has not always been done."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw a bat and label the handle, splice, blade, toe and your own sweet spot with its measurement. Draw a ball cut in half to show the cork, the string and the leather. Then write two or three sentences: what do you think about balls being made of leather?",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "body",
+   "n": 7,
+   "title": "Your body in a long innings",
+   "question": "What are my heart, my sweat and my eyes doing while I play?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Cricket looks slow from far away. Inside the body it is not. A batter sprints 17.68 metres, stops dead, turns and sprints back, again and again, in pads, often in fierce heat. Between sprints she must become perfectly still and watch a small ball that arrives in half a second. Put two fingers on the inside of your wrist, below the thumb, and feel the small beat there. That is your pulse: each beat is one squeeze of your heart. Today you measure what play does to it.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 76,
+      "items": [
+       [
+        "paper",
+        "M30 70V44Q30 36 36 34V14Q36 10 40 10Q44 10 44 14V30H48V8Q48 4 52 4Q56 4 56 8V30H60V12Q60 8 64 8Q68 8 68 12V34H72V22Q72 18 76 18Q80 18 80 22V50Q80 62 72 70Z"
+       ],
+       [
+        "red",
+        "M37 62A3 3 0 1 0 43 62A3 3 0 1 0 37 62Z"
+       ],
+       [
+        "dark",
+        "M92 62H60"
+       ],
+       [
+        "dark",
+        "M92 56H56"
+       ]
+      ],
+      "text": [
+       [
+        100,
+        60,
+        "two fingers"
+       ],
+       [
+        26,
+        60,
+        "pulse"
+       ]
+      ],
+      "caption": "A hand and wrist. Two fingers of the other hand rest on the inside of the wrist below the thumb, where the pulse can be felt."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Ten singles, and a test for your eyes",
+     "need": "A clock or phone that shows seconds, two markers about 18 metres apart (or 25 of your steps), a partner, a blank wall, and drinking water.",
+     "steps": [
+      {
+       "t": "Sit quietly for two minutes. Then count your pulse for 15 seconds while your partner watches the clock. Write the number."
+      },
+      {
+       "t": "Run ten singles: from one marker to the other and back is two. Run them as you would in a match, touching the ground past each marker."
+      },
+      {
+       "t": "The moment you stop, count your pulse for 15 seconds again. Notice your breathing and your skin too."
+      },
+      {
+       "t": "Sit, sip some water, and wait exactly two minutes. Count your pulse for 15 seconds a third time."
+      },
+      {
+       "t": "Now your eyes. Sit facing your partner. Ask them to move one finger slowly from side to side while you follow it with your eyes only, head still. They watch your eyes: do your eyes glide or jump?",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 60,
+        "items": [
+         [
+          "paper",
+          "M14 30Q30 14 46 30Q30 46 14 30Z"
+         ],
+         [
+          "dark",
+          "M25 30A5 5 0 1 0 35 30A5 5 0 1 0 25 30Z"
+         ],
+         [
+          "paper",
+          "M58 30Q74 14 90 30Q74 46 58 30Z"
+         ],
+         [
+          "dark",
+          "M69 30A5 5 0 1 0 79 30A5 5 0 1 0 69 30Z"
+         ],
+         [
+          "red",
+          "M24 52L96 52M93.4 53.4L96 52L93.4 50.6"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          8,
+          "glide or jump?"
+         ],
+         [
+          106,
+          54,
+          "finger"
+         ]
+        ],
+        "caption": "Two eyes following a finger that moves slowly sideways. The partner watches whether the eyes glide smoothly or move in jumps."
+       }
+      },
+      {
+       "t": "Then look at the blank wall. With nothing moving in front of you, try to sweep your eyes slowly and smoothly from the left edge of the wall to the right. Your partner watches again."
+      }
+     ],
+     "record": [
+      {
+       "k": "restPulse",
+       "label": "Beats in 15 seconds, at rest",
+       "unit": "beats"
+      },
+      {
+       "k": "runPulse",
+       "label": "Beats in 15 seconds, just after ten singles",
+       "unit": "beats"
+      },
+      {
+       "k": "backPulse",
+       "label": "Beats in 15 seconds, after two minutes of rest",
+       "unit": "beats"
+      },
+      {
+       "k": "wallEyes",
+       "label": "On the blank wall your eyes glided or jumped",
+       "unit": ""
+      }
+     ],
+     "safety": "Run on a clear, dry surface. Stop at once if you feel dizzy, sick or have a pain in your chest, and tell an adult. Not in the midday sun."
+    },
+    {
+     "type": "predict",
+     "q": "With nothing moving on the blank wall, could your eyes sweep smoothly across it?",
+     "options": [
+      "Yes, eyes can glide wherever I point them",
+      "No, they went in small jumps",
+      "Only with one eye shut"
+     ],
+     "answer": 1,
+     "why": "They jump. Human eyes can glide smoothly only when they have something moving to follow, as with the finger. With nothing to follow, they hop from point to point, several hops a second, and you do not notice because the brain hides the blur during each hop. If you felt sure your eyes were gliding, that is what everybody feels. Your partner could see the truth and you could not."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Time the ball takes to reach you",
+      "min": 30,
+      "max": 200,
+      "start": 150,
+      "unit": "hundredths of a second",
+      "show": [
+       {
+        "at": [
+         150,
+         200
+        ],
+        "say": "A lob. Plenty of time to see it leave the hand, watch it all the way, decide and swing."
+       },
+       {
+        "at": [
+         80,
+         149
+        ],
+        "say": "A friendly gully ball. You can still watch it bounce before you decide, but only just."
+       },
+       {
+        "at": [
+         50,
+         79
+        ],
+        "say": "Quick bowling. Just noticing that something has happened takes a person about 20 hundredths of a second, and the swing of the bat takes time too. You must start moving before the ball bounces."
+       },
+       {
+        "at": [
+         30,
+         49
+        ],
+        "say": "The fastest bowling. There is no time to see where the ball is going and then choose. The batter has to judge from the bowler's run and arm, and from the first part of the flight, and commit."
+       }
+      ]
+     },
+     "do": "Slide the time down from a lob to the fastest ball. Remember from your speed sitting: 144 km/h gave 44 hundredths of a second.",
+     "see": "As the time shrinks, more and more of the batter's work has to be done by predicting, not by watching. Batting against fast bowling is mostly informed guessing, practised thousands of times."
+    },
+    {
+     "type": "know",
+     "title": "Heart, breath and sweat",
+     "text": "Muscles that are working need more oxygen and more fuel, and they make more waste and more heat. Blood carries all four. So when you sprint, your heart beats faster and squeezes harder, and you breathe faster and deeper to load the blood with oxygen and unload carbon dioxide. At rest, a child's heart often beats somewhere between 70 and 110 times a minute. Straight after hard running it can be nearly double that. How fast it comes back down in the two minutes afterwards is one sign of fitness, and it improves with regular play.\n\nThe heat is a real danger. Working muscles are warm, the sun adds more, and pads and a helmet hold it in. Your body's main way to lose heat is sweat: water comes out onto the skin, and as that water dries it carries heat away. On a humid day, in Chennai or Kochi before the rains, the air is already so full of water that sweat dries slowly. It drips off instead, and dripping sweat cools nothing.\n\nSweat is water taken from your blood, with some salt in it. If you do not put the water back, the blood becomes harder to pump and you tire, get a headache, or feel dizzy. Thirst arrives late, so drink a little at every break without waiting for it. A rough home check: pale yellow urine means you have enough water; dark yellow means drink more.\n\nA headache, sickness, cramps, goosebumps in the heat, or skin that has stopped sweating are warnings. Stop, get into shade, cool down with water on the skin, drink, and tell an adult.",
+     "unit": "sci.body.heart-blood-breath"
+    },
+    {
+     "type": "know",
+     "title": "What a batter's eyes really do",
+     "text": "'Keep your eye on the ball' is the oldest advice in the game. In 2000 Michael Land and Peter McLeod tested it. They put a small camera that records eye direction on three batters, one a professional, and bowled at them with a machine.\n\nNone of the batters watched the ball all the way. Each watched it leave the machine, and then the eyes jumped ahead to the place on the pitch where the batter expected the ball to bounce, and waited there for it. After the bounce they followed it for a short while. The better the batter, the sooner the eyes made that jump.\n\nSo the eyes are not a camera filming the ball. They are scouts, sent ahead to where the brain predicts the important thing will happen. The gliding and jumping you saw in your partner's eyes are the two tools they use.\n\nThese studies each used only two or three batters, all of them men. Much less has been measured with women and with children, so we should be careful about saying 'all batters do this'.",
+     "unit": "sci.light.how-we-see"
+    },
+    {
+     "type": "math",
+     "title": "Beats a minute",
+     "text": "You counted for 15 seconds. A minute is four lots of 15 seconds, so multiply by 4 to get beats a minute.",
+     "worked": [
+      {
+       "t": "Gurleen counted 22 beats in 15 seconds at rest.",
+       "eq": "22 × 4 = 88 beats a minute"
+      },
+      {
+       "t": "Just after ten singles she counted 38.",
+       "eq": "38 × 4 = 152 beats a minute"
+      },
+      {
+       "t": "How much faster?",
+       "eq": "152 − 88 = 64 beats a minute more"
+      },
+      {
+       "t": "After two minutes she counted 27.",
+       "eq": "27 × 4 = 108 beats a minute"
+      },
+      {
+       "t": "How far had her pulse come back down?",
+       "eq": "152 − 108 = 44 beats a minute"
+      },
+      {
+       "t": "Ten singles at 17.68 metres each:",
+       "eq": "10 × 17.68 = 176.8 metres"
+      }
+     ],
+     "ask": [
+      {
+       "q": "You counted {restPulse}, {runPulse} and {backPulse}. Turn all three into beats a minute.",
+       "a": "Multiply each by 4.",
+       "hint": "Double it, then double again."
+      },
+      {
+       "q": "How many beats a minute did your pulse come down in the two minutes of rest?",
+       "a": "Your second answer minus your third. Measure again after a month of regular play and see whether it comes down faster.",
+       "hint": "Running pulse − pulse after rest."
+      },
+      {
+       "q": "A batter scores 50 runs, all in singles. How far does she run? (Her partner runs every one of them too.)",
+       "a": "50 × 17.68 = 884 metres, nearly a kilometre, in short sprints with pads on.",
+       "hint": "50 × 17.68. Try 50 × 17 and then 50 × 0.68."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Michael Land and Peter McLeod; David Mann, Wayne Spratford and Bruce Abernethy",
+     "when": "2000 and 2013",
+     "where": "Universities of Sussex and Oxford, England; Australia",
+     "text": "Michael Land spent his working life on how the eyes of animals work, from scallops and spiders to people making tea. With the psychologist Peter McLeod he turned the same tools on batters and found the jump ahead to the bounce. Thirteen years later David Mann, Wayne Spratford and Bruce Abernethy tested two of the best batters in the world beside club players. The elite pair made two jumps ahead, one to the bounce and one to the place where bat would meet ball, and turned their heads so smoothly with the ball that it stayed in the same direction from their nose all the way.",
+     "credit": "The batters who wore the cameras are not named in the first study. Without people willing to be measured, none of this would be known."
+    },
+    {
+     "type": "open",
+     "q": "Does a great batter see the ball hit the bat?",
+     "views": [
+      {
+       "who": "Generations of coaches",
+       "view": "Yes: watch the ball right onto the bat. Players who are in form often say they saw the ball large and clear all the way."
+      },
+      {
+       "who": "Michael Land and Peter McLeod (2000)",
+       "view": "The eyes cannot keep up with a fast ball near the bat. Batters jump ahead to the bounce, follow for a moment afterwards, and the rest is prediction."
+      },
+      {
+       "who": "David Mann and colleagues (2013)",
+       "view": "The very best do get their gaze to the meeting point of bat and ball, but they arrive there by a jump ahead, not by following. The head tracks the ball; the eyes predict. So the old advice may be right about the head and wrong about the eyes."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw a line graph of your pulse: three points for rest, just after the singles, and two minutes later, in beats a minute. Join the points. Underneath, write what your partner saw your eyes do, and three things you will do to stay safe in the heat.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "count",
+   "n": 8,
+   "title": "Counting a game",
+   "question": "How do scorers turn a whole match into numbers, and what do average, strike rate and run rate really say?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Somewhere at every match sits a scorer with a book, writing one small mark for every single ball: a dot for no run, a number for runs, W for a wicket. From those marks come all the numbers you hear: 142 for 3, 18.4 overs, strike rate 135, required rate 7.2. Each of them is one small sum. Today you keep the book for a game of your own and work the sums out yourself.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M14 8V66H124"
+       ],
+       [
+        "fill",
+        "M20 46H32V66H20Z"
+       ],
+       [
+        "fill",
+        "M37 26H49V66H37Z"
+       ],
+       [
+        "fill",
+        "M54 56H66V66H54Z"
+       ],
+       [
+        "fill",
+        "M71 36H83V66H71Z"
+       ],
+       [
+        "fill",
+        "M88 16H100V66H88Z"
+       ],
+       [
+        "fill",
+        "M105 41H117V66H105Z"
+       ],
+       [
+        "red",
+        "M57.5 50A2.5 2.5 0 1 0 62.5 50A2.5 2.5 0 1 0 57.5 50Z"
+       ]
+      ],
+      "text": [
+       [
+        26,
+        74,
+        "1"
+       ],
+       [
+        43,
+        74,
+        "2"
+       ],
+       [
+        60,
+        74,
+        "3"
+       ],
+       [
+        77,
+        74,
+        "4"
+       ],
+       [
+        94,
+        74,
+        "5"
+       ],
+       [
+        111,
+        74,
+        "6"
+       ],
+       [
+        26,
+        42,
+        "4"
+       ],
+       [
+        43,
+        22,
+        "8"
+       ],
+       [
+        60,
+        44,
+        "2"
+       ],
+       [
+        77,
+        32,
+        "6"
+       ],
+       [
+        94,
+        12,
+        "10"
+       ],
+       [
+        111,
+        37,
+        "5"
+       ]
+      ],
+      "caption": "A bar graph of runs scored in each of six overs: 4, 8, 2, 6, 10 and 5. A red dot on the third bar shows that a wicket fell in that over."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Keep the book",
+     "need": "A notebook, a pencil, and either a game with friends (soft ball) or any match on a screen. Three overs is enough.",
+     "steps": [
+      {
+       "t": "Rule a page into rows, one row for each over. Each row needs six small boxes."
+      },
+      {
+       "t": "For every fair ball, fill one box: a dot (·) for no run, the number for runs off the bat, W for a wicket. A wide or a no-ball does not use up a box, because it must be bowled again: write 'wd' or 'nb' above the row and add 1 run to the total.",
+       "pic": {
+        "k": "draw",
+        "w": 130,
+        "h": 50,
+        "items": [
+         [
+          "paper",
+          "M22 8H118V22H22Z"
+         ],
+         [
+          "cut",
+          "M38 8V22M54 8V22M70 8V22M86 8V22M102 8V22"
+         ],
+         [
+          "paper",
+          "M22 28H118V42H22Z"
+         ],
+         [
+          "cut",
+          "M38 28V42M54 28V42M70 28V42M86 28V42M102 28V42"
+         ],
+         [
+          "dark",
+          "M29 15A1 1 0 1 0 31 15A1 1 0 1 0 29 15Z"
+         ],
+         [
+          "dark",
+          "M77 15A1 1 0 1 0 79 15A1 1 0 1 0 77 15Z"
+         ],
+         [
+          "dark",
+          "M45 35A1 1 0 1 0 47 35A1 1 0 1 0 45 35Z"
+         ]
+        ],
+        "text": [
+         [
+          46,
+          18,
+          "1"
+         ],
+         [
+          62,
+          18,
+          "4"
+         ],
+         [
+          94,
+          18,
+          "2"
+         ],
+         [
+          110,
+          18,
+          "1"
+         ],
+         [
+          30,
+          38,
+          "W"
+         ],
+         [
+          62,
+          38,
+          "1"
+         ],
+         [
+          78,
+          38,
+          "6"
+         ],
+         [
+          94,
+          38,
+          "1"
+         ],
+         [
+          110,
+          38,
+          "2"
+         ],
+         [
+          10,
+          18,
+          "1"
+         ],
+         [
+          10,
+          38,
+          "2"
+         ]
+        ],
+        "caption": "Two rows of a scorebook, six boxes in each. Over 1 reads dot, 1, 4, dot, 2, 1. Over 2 reads W, dot, 1, 6, 1, 2."
+       }
+      },
+      {
+       "t": "At the end of each over, add up the row and write the over's runs at the end of it. Write the running total underneath."
+      },
+      {
+       "t": "When you finish, count three things for the batting side: all the runs, all the fair balls, and how many times a batter was out."
+      }
+     ],
+     "record": [
+      {
+       "k": "myRuns",
+       "label": "Runs scored",
+       "unit": "runs"
+      },
+      {
+       "k": "myBalls",
+       "label": "Fair balls bowled",
+       "unit": "balls"
+      },
+      {
+       "k": "myOuts",
+       "label": "Wickets that fell",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "A scoreboard says a team has batted for 4.3 overs. How many balls is that?",
+     "options": [
+      "43 balls",
+      "27 balls",
+      "About 26, because 4.3 × 6 = 25.8"
+     ],
+     "answer": 1,
+     "why": "27. In a scorebook the dot is not a decimal point. '4.3' means 4 full overs and 3 balls: 4 × 6 = 24, and 3 more is 27. After 4.5 comes 5.0, never 4.6. If you multiplied 4.3 by 6, you did a correct sum for a different meaning of the dot. Overs are counted in sixes, the way minutes are counted in sixties."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "count",
+      "items": "🔴",
+      "total": 27,
+      "pick": "Count the balls six at a time. How many full overs are there, and how many balls are left over?"
+     },
+     "do": "Tap the balls off in groups of six. Say 'over' at the end of each group.",
+     "see": "Four groups of six, and three balls left: 4.3 overs. Counting in groups and writing the leftovers after a dot is the same idea as 2 hours 30 minutes, or 3 dozen and 4. For sums, though, 27 balls is 4½ overs, which is 4.5, not 4.3."
+    },
+    {
+     "type": "know",
+     "title": "Three numbers and what they mean",
+     "text": "Run rate is how fast a team is scoring: runs for each over. It answers the question 'if they go on like this, how many will they make?' The required run rate is the same sum looking forward: the runs still needed, divided by the overs still left.\n\nStrike rate is how fast one batter scores: the runs she would make from 100 balls at her present pace. Runs divided by balls, times 100. For a bowler, the matching number is the economy rate: runs given away for each over.\n\nBatting average is runs scored divided by the number of times out. It is not runs for each match. If a batter is not out at the end, her runs count but the innings does not add to the number she divides by. So an average answers the question 'how many runs does it cost to get her out?'\n\nNone of these numbers is the whole truth. Forty runs on a difficult pitch against the best bowlers can be worth more than a hundred on an easy day, and no single number shows that. A good scorer's book shows more than any of them, because it keeps the order in which everything happened.",
+     "unit": "math.data.sorting-and-tallies"
+    },
+    {
+     "type": "math",
+     "title": "Run rate, strike rate, average",
+     "text": "Before dividing by overs, turn overs and balls into a proper number of overs: each ball is one sixth of an over, so 3 balls is half an over.",
+     "worked": [
+      {
+       "t": "Kavya's side made 36 runs in 4.3 overs. First, the balls:",
+       "eq": "4 × 6 + 3 = 27 balls"
+      },
+      {
+       "t": "27 balls as overs:",
+       "eq": "27 ÷ 6 = 4.5 overs"
+      },
+      {
+       "t": "Run rate:",
+       "eq": "36 ÷ 4.5 = 8 runs an over"
+      },
+      {
+       "t": "Kavya herself made 18 runs from 12 balls. Her strike rate:",
+       "eq": "18 ÷ 12 × 100 = 150"
+      },
+      {
+       "t": "Over five games she made 15, 22, 8, 30 and 5, and was out in four of them. Total runs:",
+       "eq": "15 + 22 + 8 + 30 + 5 = 80"
+      },
+      {
+       "t": "Her average:",
+       "eq": "80 ÷ 4 = 20"
+      },
+      {
+       "t": "Mithali Raj made 7,805 runs in one-day internationals and was out 154 times.",
+       "eq": "7,805 ÷ 154 ≈ 50.68"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your side made {myRuns} runs from {myBalls} balls. What was the run rate?",
+       "a": "Divide the balls by 6 to get overs, then divide the runs by the overs. A quicker way: runs ÷ balls × 6.",
+       "hint": "18 balls is 3 overs."
+      },
+      {
+       "q": "What was your side's strike rate?",
+       "a": "Runs ÷ balls × 100. A strike rate of 100 means a run a ball.",
+       "hint": "{myRuns} ÷ {myBalls}, then × 100."
+      },
+      {
+       "q": "Harmanpreet Kaur's 171 came from 115 balls. What was her strike rate?",
+       "a": "171 ÷ 115 × 100 ≈ 149.",
+       "hint": "Use a calculator, or notice that 115 × 1.5 = 172.5."
+      },
+      {
+       "q": "Don Bradman of Australia needed 4 runs in his last Test innings to finish with an average of exactly 100. He was out for 0. He ended with 6,996 runs and 70 times out. What was his average?",
+       "a": "6,996 ÷ 70 ≈ 99.94. No one else who has played many Tests has come close.",
+       "hint": "7,000 ÷ 70 would be exactly 100."
+      },
+      {
+       "q": "A side needs 30 more runs and has 2.3 overs left. What run rate do they need?",
+       "a": "2.3 overs is 15 balls, which is 2.5 overs. 30 ÷ 2.5 = 12 runs an over.",
+       "hint": "Change 2.3 overs into balls first."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Mithali Raj",
+     "when": "born 3 December 1982; played for India 1999 to 2022",
+     "where": "born in Jodhpur into a Tamil family; grew up in Hyderabad",
+     "text": "Mithali Raj learnt Bharatanatyam as a child and has said she gave up dance when cricket began to take all her time. At 16 she made 114 not out in her first one-day international, against Ireland in 1999. At 19 she made 214 against England at Taunton, which was then the highest score by a woman in a Test match. Over 23 years she scored 10,868 runs for India across all forms of the game, and when she retired no woman had scored more. In the 2017 World Cup she passed fifty in seven one-day innings in a row. She captained India to the World Cup final in 2005 and again in 2017. She finished with a one-day average above 50. In those days women's matches were few, and seldom on television.",
+     "credit": "Every number in this sitting exists because of scorers. At most matches in India, from school games to state matches, scorers are volunteers or are paid very little, and their names appear nowhere."
+    },
+    {
+     "type": "history",
+     "title": "Why six balls?",
+     "text": "There is nothing natural about six. In England in the early days an over had four balls. In 1889 it became five, and in 1900 six. Australia, South Africa and New Zealand used eight-ball overs for long stretches, Australia until the 1978 to 1979 season. Only since then has the over been six balls everywhere.\n\nThe argument has always been the same: a short over means the bowlers change ends so often that time is wasted walking; a long over tires a fast bowler out. Six was a bargain between the two.\n\nThe bargain is still being reopened. A competition in England called The Hundred, begun in 2021, has no overs at all in the old sense: each side faces 100 balls, bowled in sets of five.",
+     "when": "1700s to today"
+    },
+    {
+     "type": "open",
+     "q": "Is the batting average a fair way to compare players?",
+     "views": [
+      {
+       "who": "Keepers of the record books, such as Wisden",
+       "view": "It is the best single number there is. It has been kept the same way for well over a century, so players far apart in time can be set side by side."
+      },
+      {
+       "who": "Analysts who work for Twenty20 teams",
+       "view": "In a short game it can mislead. A batter who makes 30 from 12 balls and gets out may have done more for her side than one who makes 45 not out from 45. Speed has to be counted along with runs."
+      },
+      {
+       "who": "Historians of women's cricket",
+       "view": "Averages are only as fair as the chances behind them. Women of Shantha Rangaswamy's time played a handful of Tests in a whole career, on poor grounds, so their totals cannot be compared with those of players who had hundreds of matches."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Paste or copy your scorebook page into your cricket book. Draw a bar graph of the runs in each over, like the picture at the top, with a dot on any over in which a wicket fell. Underneath, write your run rate and strike rate. Keep adding your own innings to a list on this page from now on: runs, balls, out or not out.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "field",
+   "n": 9,
+   "title": "The field is a maths drawing",
+   "question": "Why is a pitch exactly 22 yards long, and how do nine fielders cover a whole circle?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "From high above, a cricket ground is a pattern of shapes inside shapes. In the middle is the pitch, a long thin rectangle. Round it is an oval, in one-day cricket marked with dots, about 27 metres out. Round everything runs the boundary rope. The batter stands close to the centre, and she may hit the ball in any direction at all: a full turn, 360 degrees. The fielding captain has a bowler, a wicketkeeper and only nine others to guard all of it.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 96,
+      "items": [
+       [
+        "soft",
+        "M65 6A56 42 0 1 0 65 90A56 42 0 1 0 65 6Z"
+       ],
+       [
+        "fold",
+        "M65 22A30 26 0 1 0 65 74A30 26 0 1 0 65 22Z"
+       ],
+       [
+        "paper",
+        "M62 36H68V60H62Z"
+       ],
+       [
+        "dark",
+        "M63.5 57A1.5 1.5 0 1 0 66.5 57A1.5 1.5 0 1 0 63.5 57Z"
+       ],
+       [
+        "red",
+        "M65 57L96 40M94.4 42.5L96 40L93 40"
+       ],
+       [
+        "red",
+        "M65 57L36 70M37.8 67.6L36 70L39 70.2"
+       ],
+       [
+        "red",
+        "M65 57L66 16M67.4 18.7L66 16L64.5 18.6"
+       ]
+      ],
+      "text": [
+       [
+        65,
+        3,
+        "boundary"
+       ],
+       [
+        102,
+        62,
+        "inner ring"
+       ],
+       [
+        78,
+        50,
+        "pitch"
+       ]
+      ],
+      "caption": "A cricket ground from above: an oval boundary, a dotted inner ring, and a small rectangular pitch in the middle. Arrows from the batter show hits in three different directions."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Pace out a pitch, and make an angle-finder",
+     "need": "A measuring tape or a ruler, chalk or slippers for markers, a square of paper, and a stretch of ground at least 21 metres long (a park, a terrace or a quiet lane).",
+     "steps": [
+      {
+       "t": "Find the length of your own step. Walk ten ordinary steps in a straight line, mark the start and the end, and measure between the marks. Divide by 10."
+      },
+      {
+       "t": "A pitch is 20.12 metres from one set of stumps to the other. Work out how many of your steps that is, then pace it out and put a marker at each end. If you have a tape, check how close you came."
+      },
+      {
+       "t": "Now the angle-finder. Fold the paper square in half corner to corner to make a triangle. The corner where the fold meets the two edges that came together is half of a square corner: 45 degrees. Fold again along the same corner to get 22½ degrees. Open it out: the creases fan out from one corner like the hands of a clock.",
+       "pic": {
+        "k": "draw",
+        "w": 110,
+        "h": 76,
+        "items": [
+         [
+          "paper",
+          "M20 66H76V10H20Z"
+         ],
+         [
+          "fold",
+          "M20 66L76 10"
+         ],
+         [
+          "fold",
+          "M20 66L76 43"
+         ],
+         [
+          "fold",
+          "M20 66L43 10"
+         ],
+         [
+          "cut",
+          "M20 58H28V66"
+         ]
+        ],
+        "text": [
+         [
+          86,
+          12,
+          "45"
+         ],
+         [
+          88,
+          44,
+          "22½"
+         ],
+         [
+          50,
+          6,
+          "67½"
+         ],
+         [
+          14,
+          74,
+          "corner"
+         ]
+        ],
+        "caption": "A square of paper with creases fanning out from one corner at 22 and a half, 45 and 67 and a half degrees."
+       }
+      },
+      {
+       "t": "Stand at one end of your pitch as the batter, facing the other end. Lay the angle-finder at your feet with one edge pointing straight down the pitch. Ask a friend to stand ten steps away along each crease in turn. You have just placed fielders by angle."
+      }
+     ],
+     "record": [
+      {
+       "k": "myStep",
+       "label": "Length of one of your steps",
+       "unit": "cm"
+      },
+      {
+       "k": "pitchSteps",
+       "label": "Your steps for a full pitch",
+       "unit": "steps"
+      }
+     ],
+     "safety": "Choose a place with no traffic. Ask before chalking on a floor."
+    },
+    {
+     "type": "predict",
+     "q": "Nine fielders stand on a big circle round the batter, spaced exactly evenly. What is the angle between one fielder and the next, seen from the batter?",
+     "options": [
+      "9 degrees",
+      "40 degrees",
+      "90 degrees"
+     ],
+     "answer": 1,
+     "why": "40 degrees: a full turn of 360 shared among 9 is 360 ÷ 9 = 40. That is nearly the 45-degree crease on your angle-finder, a gap wide enough for most hits to pass through. Ninety degrees would be the answer for four fielders. No captain can guard everything, so setting a field is choosing which gaps to leave open."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Direction of the hit, turning clockwise from straight back past the bowler (for a right-handed batter, seen from above)",
+      "min": 0,
+      "max": 360,
+      "start": 0,
+      "unit": "degrees",
+      "show": [
+       {
+        "at": [
+         0,
+         22
+        ],
+        "say": "Straight, past the bowler. The fielder here on the off side is called mid-off."
+       },
+       {
+        "at": [
+         23,
+         67
+        ],
+        "say": "Through the covers, on the off side: the side the batter's chest faces. Many batters' favourite drive goes here."
+       },
+       {
+        "at": [
+         68,
+         112
+        ],
+        "say": "Square on the off side, level with the batter. The fielder is called point."
+       },
+       {
+        "at": [
+         113,
+         157
+        ],
+        "say": "Behind square on the off side: gully and third man. Edges and late cuts go here."
+       },
+       {
+        "at": [
+         158,
+         202
+        ],
+        "say": "Straight behind, where the wicketkeeper and the slips wait."
+       },
+       {
+        "at": [
+         203,
+         247
+        ],
+        "say": "Behind square on the leg side: fine leg. Glances off the pads go here."
+       },
+       {
+        "at": [
+         248,
+         292
+        ],
+        "say": "Square leg, level with the batter on the leg side. Pulls and sweeps."
+       },
+       {
+        "at": [
+         293,
+         337
+        ],
+        "say": "Mid-wicket, on the leg side in front of the batter."
+       },
+       {
+        "at": [
+         338,
+         360
+        ],
+        "say": "Almost straight again, on the leg side: mid-on. You have come the full turn."
+       }
+      ]
+     },
+     "do": "Turn the slider through the whole circle and say each name aloud. Then shut your eyes, ask someone to call a number, and guess the region.",
+     "see": "The odd old names (point, gully, fine leg, mid-wicket) are a map of angles. Half the circle, 180 degrees, is the off side and the other half is the leg side. For a left-handed batter the whole map flips over like a reflection in a mirror.",
+     "wish": "A field seen from above with the batter at the centre. The child taps anywhere to draw a line for a hit (a 'wagon wheel'); each line shows its angle and the name of the region, and a tally counts hits in each eighth of the circle. A switch flips the names for a left-handed batter."
+    },
+    {
+     "type": "know",
+     "title": "Rectangles, circles and a very old chain",
+     "text": "The pitch is a rectangle 22 yards long and 10 feet wide: 20.12 metres by 3.05 metres. At each end stand three stumps, 71.1 centimetres tall, making a wicket 22.86 centimetres wide. A line called the popping crease is drawn 1.22 metres in front of each wicket. The batter is safe behind it, and the bowler's front foot must not land wholly beyond it.\n\nTake 1.22 metres off each end and you get the distance a batter runs for a single and the distance the ball flies after the bowler lets go: 20.12 − 1.22 − 1.22 = 17.68 metres. You have used that number in three sittings already.\n\nThe inner ring is drawn 30 yards, 27.43 metres, from the stumps. For part of a one-day innings only a few fielders may stand outside it, which forces the captain to leave gaps near the rope.\n\nThe boundary has no fixed size. For men's international matches it must be between 65 and 90 yards from the middle of the pitch, about 59 to 82 metres. So every ground is a different shape, and a hit that is a six in one city is a catch in another. Few major sports let the field vary so much.",
+     "unit": "math.shapes-2d.recognising-shapes"
+    },
+    {
+     "type": "math",
+     "title": "Steps, a circle and its area",
+     "text": "The distance round a circle is 2 × 3.14 × the distance from the centre to the edge (the radius). The space inside it is 3.14 × radius × radius. The number 3.14 is the pi you found when you measured your ball.",
+     "worked": [
+      {
+       "t": "Arjun's ten steps measured 5.6 metres. One step:",
+       "eq": "5.6 ÷ 10 = 0.56 m"
+      },
+      {
+       "t": "His steps for a pitch:",
+       "eq": "20.12 ÷ 0.56 ≈ 36 steps"
+      },
+      {
+       "t": "A round ground with the rope 60 metres from the centre. The length of the rope:",
+       "eq": "2 × 3.14 × 60 = 376.8 m"
+      },
+      {
+       "t": "The area of that ground:",
+       "eq": "3.14 × 60 × 60 = 11,304 square metres"
+      },
+      {
+       "t": "The area of the pitch:",
+       "eq": "20.12 × 3.05 ≈ 61.4 square metres"
+      },
+      {
+       "t": "How many pitches would cover the ground?",
+       "eq": "11,304 ÷ 61.4 ≈ 184"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your step is {myStep} cm. How many steps should a 20.12-metre pitch be? You paced {pitchSteps}. How close were you?",
+       "a": "20.12 metres is 2,012 cm. Divide 2,012 by your step length.",
+       "hint": "Change metres to centimetres first."
+      },
+      {
+       "q": "One yard is 0.9144 metres. Check that 22 yards is 20.12 metres.",
+       "a": "22 × 0.9144 = 20.1168, which rounds to 20.12.",
+       "hint": "20 × 0.9144, then 2 × 0.9144, then add."
+      },
+      {
+       "q": "Nine fielders share a 376.8-metre rope equally. How much rope does each one guard?",
+       "a": "376.8 ÷ 9 ≈ 41.9 metres each. Nobody can cover that, which is why fielders stand where the batter usually hits, not evenly.",
+       "hint": "Divide by 9."
+      },
+      {
+       "q": "A smaller ground has its rope 50 metres from the centre. Is its area a little smaller than the 60-metre ground's, or a lot?",
+       "a": "3.14 × 50 × 50 = 7,850 square metres, against 11,304. The radius is one sixth shorter but the area is nearly one third smaller.",
+       "hint": "3.14 × 50 × 50."
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "title": "Why 22 yards? A surveyor's chain",
+     "text": "In 1620 an English mathematician, Edmund Gunter, designed a measuring chain for surveying land: 100 metal links, 22 yards long in all. It became the standard tool for measuring fields, roads and later railways across Britain and, under British rule, in India too.\n\nTwenty-two yards looks like an awkward number, but it fitted the old farm measures neatly. Ten chains made a furlong, and a strip of land one chain wide and one furlong long was one acre.\n\nWhen the earliest surviving written rules of cricket were set down in 1744, the pitch was given as 22 yards: one chain, the length of the measuring tool that every village already owned. It has not changed since. Bats, balls, stumps, overs and boundaries have all changed; the chain has stayed.\n\nIndia had her own careful units of length long before the chain arrived. Bricks and weights from the Harappan cities, more than four thousand years old, follow fixed sizes, and later texts list units such as the angula (a finger-width) and the hasta (a forearm).",
+     "when": "1620 and 1744"
+    },
+    {
+     "type": "open",
+     "q": "Should the field, the ball or the pitch be a different size for different players?",
+     "views": [
+      {
+       "who": "The International Cricket Council's playing rules",
+       "view": "Women's international matches already use a slightly smaller, lighter ball and shorter boundaries than men's. The pitch is the same 22 yards for both."
+      },
+      {
+       "who": "Some international players, among them Sophie Devine and Jemimah Rodrigues, in a public discussion in 2020",
+       "view": "It is worth trying further changes, such as a smaller ball or a shorter pitch, if that would bring faster bowling and more turn and help the game grow."
+      },
+      {
+       "who": "Other players, among them the fast bowler Shikha Pandey",
+       "view": "Do not shrink the game. Women sprinters run the same 100 metres as men. Better grounds, more matches and more television will bring the pace and the crowds."
+      },
+      {
+       "who": "Coaches of children in many countries",
+       "view": "For young children a shorter pitch and a lighter ball let them bowl with a proper action and hit the ball. Most junior cricket already does this, and nobody thinks it makes the game less real."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw a ground from above with a ruler and something round to draw the circle with. Put the pitch in the middle and mark its length. Draw lines from the batter at 0, 45, 90, 135, 180, 225, 270 and 315 degrees and write the name of each region. Then place nine fielders where you would put them for a batter who loves to hit through the covers.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "chance",
+   "n": 10,
+   "title": "Chance, the toss and a rainy day",
+   "question": "Is the toss fair, and how can anyone decide a match that the rain has cut short?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Every match begins with a coin in the air. One captain calls, and the winner chooses whether to bat or bowl first. Nothing either captain has practised can change how the coin lands. Later, rain may arrive and take away part of the game, and a rule made of pure mathematics decides what the new target should be. Cricket is a game of skill wrapped in chance. Today you measure chance with a coin, and then meet the people who taught cricket to do sums in the rain.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 70,
+      "items": [
+       [
+        "paper",
+        "M20 36A14 14 0 1 0 48 36A14 14 0 1 0 20 36Z"
+       ],
+       [
+        "paper",
+        "M72 36A14 14 0 1 0 100 36A14 14 0 1 0 72 36Z"
+       ],
+       [
+        "thin",
+        "M34 16Q60 2 86 16M82.5 13.2L86 16L81.6 16.6"
+       ]
+      ],
+      "text": [
+       [
+        34,
+        38,
+        "H"
+       ],
+       [
+        86,
+        38,
+        "T"
+       ],
+       [
+        34,
+        62,
+        "1 in 2"
+       ],
+       [
+        86,
+        62,
+        "1 in 2"
+       ]
+      ],
+      "caption": "A coin with two faces, heads and tails. Each has a chance of 1 in 2."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Forty tosses",
+     "need": "One coin, paper and pencil, and a cloth or a bed to toss onto so that the coin does not roll away.",
+     "steps": [
+      {
+       "t": "Before you start, write down your guess: in 40 tosses, how many heads? And what will be the longest run of the same face in a row?"
+      },
+      {
+       "t": "Toss the coin 40 times. After each toss write H or T in a long line, so that you keep the order."
+      },
+      {
+       "t": "Count the heads. Then look along your line for the longest run of the same letter, such as TTTT, and count how long it is.",
+       "pic": {
+        "k": "draw",
+        "w": 130,
+        "h": 36,
+        "items": [
+         [
+          "paper",
+          "M6 8H124V26H6Z"
+         ],
+         [
+          "red",
+          "M62 23H82"
+         ]
+        ],
+        "text": [
+         [
+          65,
+          20,
+          "HTTHTHHHHTHT"
+         ],
+         [
+          72,
+          33,
+          "a run of 4"
+         ]
+        ],
+        "caption": "A line of letters H and T written in the order the tosses fell. A run of four heads in a row is underlined."
+       }
+      },
+      {
+       "t": "Now a different test. Without a coin, write a line of 40 H's and T's that you think looks random. Find the longest run in that line too. Compare the two."
+      }
+     ],
+     "record": [
+      {
+       "k": "heads",
+       "label": "Heads in 40 tosses",
+       "unit": ""
+      },
+      {
+       "k": "longRun",
+       "label": "Longest run of one face in your real tosses",
+       "unit": ""
+      },
+      {
+       "k": "fakeRun",
+       "label": "Longest run in the line you made up",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Rimi's coin has just landed heads four times in a row. What is the chance that the next toss is heads?",
+     "options": [
+      "Less than half: tails is due",
+      "Exactly half, the same as always",
+      "More than half: the coin is on a run"
+     ],
+     "answer": 1,
+     "why": "Half. The coin has no memory of what it did before. Four heads in a row is unusual (it happens once in 16 tries), but once it has happened, the fifth toss starts fresh. If you felt that tails was 'due', you are in very large company: the feeling is so common that it has a name, the gambler's mistake. Look at your own line of tosses. Your real runs were probably longer than the runs you made up, because people expect chance to be tidier than it is."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Overs still to bat, with all ten wickets in hand",
+      "min": 0,
+      "max": 50,
+      "start": 50,
+      "unit": "overs",
+      "show": [
+       {
+        "at": [
+         46,
+         50
+        ],
+        "say": "A full innings ahead: 50 overs and 10 wickets is counted as 100 per cent of a side's run-making resources."
+       },
+       {
+        "at": [
+         36,
+         45
+        ],
+        "say": "At 40 overs left, the table says 89.3 per cent. A fifth of the overs have gone, but only about a tenth of the resources."
+       },
+       {
+        "at": [
+         26,
+         35
+        ],
+        "say": "At 30 overs left: 75.1 per cent."
+       },
+       {
+        "at": [
+         16,
+         25
+        ],
+        "say": "At 20 overs left: 56.6 per cent. Less than half the overs remain, but more than half the resources."
+       },
+       {
+        "at": [
+         6,
+         15
+        ],
+        "say": "At 10 overs left: 32.1 per cent. The last overs are worth far more than the first ones, because a side with wickets in hand can hit out."
+       },
+       {
+        "at": [
+         0,
+         5
+        ],
+        "say": "At 5 overs left: 17.2 per cent. At 0 overs, nothing is left."
+       }
+      ]
+     },
+     "do": "Slide from 50 overs down to none. Before you read each number, guess it.",
+     "see": "Overs are not all worth the same. The first ten overs of a fifty-over innings are worth about 11 per cent, and the last ten about 32 per cent. These figures are from the published table for the first form of the Duckworth-Lewis method. With wickets lost the numbers fall: 20 overs left with five wickets down is 38.6 per cent, not 56.6.",
+     "wish": "A coin-toss machine: one button tosses once, another tosses 100 times fast. A row of H and T builds up with the longest run lit, and a bar shows the share of heads creeping towards one half as the tosses pile up."
+    },
+    {
+     "type": "know",
+     "title": "What chance is, and what the toss is worth",
+     "text": "A chance of 1 in 2 does not promise 20 heads in 40 tosses. It says that over a very large number of tosses the share of heads comes close to one half. In a small number, anything near half is normal: 17 or 24 heads in 40 would surprise no mathematician. Long runs are normal too. Between 2023 and 2025 India's men's one-day team lost more than a dozen tosses in a row. To find the chance of a run, halve once for every toss: ten in a row is 1 in 1,024.\n\nIs a real coin exactly fair? Nearly. In 2007 the mathematicians Persi Diaconis, Susan Holmes and Richard Montgomery worked out from the physics of a spinning coin that it should land the same way up as it started slightly more often than not, about 51 times in 100. In 2023 a team led by František Bartoš had 48 people toss coins 350,757 times and found almost exactly that. The lean is tiny, and a captain who cannot see which face started up gets no help from it.\n\nDoes winning the toss win the match? Much less than fans believe. People who have counted thousands of one-day matches find that the side winning the toss wins only a little more than half of them. But averages hide the special cases. On a night with heavy dew (remember your cold tumbler?) or on a pitch that crumbles for the spinners late in a match, choosing first can matter a great deal.",
+     "unit": "math.probability.likely-and-unlikely"
+    },
+    {
+     "type": "know",
+     "title": "Rain, and a fairer sum",
+     "text": "On 22 March 1992, in a World Cup semi-final in Sydney, South Africa needed 22 runs from 13 balls to beat England. It rained for twelve minutes. Under the rule then in use, the target was changed to 21 runs from 1 ball. The crowd, the players and the commentators could all see that it was absurd.\n\nTwo English statisticians, Frank Duckworth and Tony Lewis, built something better. Their idea: a batting side has two kinds of resources for making runs, the overs still to come and the wickets still standing. Fifty overs with ten wickets is 100 per cent. They studied the scorecards of hundreds of past matches to find how much, on average, was left at every combination of overs and wickets, and put the answers in a table. When rain steals overs, you look up how much each side really had to work with and scale the target to match.\n\nThe method was first used on 1 January 1997, in a match between Zimbabwe and England, and the International Cricket Council took it up in 1999. As scores in one-day cricket grew, the Australian statistician Steven Stern reworked the formulas, and since 2014 the method has carried all three names: Duckworth-Lewis-Stern, or DLS.\n\nHere is what is simplified in this sitting. International matches now use a computer program whose full workings are not printed as a table. The table you are using is the older, published one, which is still the official fallback when no computer is at hand. The idea is the same.",
+     "unit": "sci.order-chaos.chance"
+    },
+    {
+     "type": "math",
+     "title": "Work out a rain target",
+     "text": "If rain shortens the second innings before it begins, the side batting second has fewer resources than the first side had. Multiply the first side's score by the second side's share of resources.",
+     "worked": [
+      {
+       "t": "Team A bats all 50 overs and makes 250. Then it rains, and Team B will get only 30 overs. With 30 overs and all ten wickets, the table gives:",
+       "eq": "75.1 per cent"
+      },
+      {
+       "t": "Scale Team A's score:",
+       "eq": "250 × 75.1 ÷ 100 = 187.75"
+      },
+      {
+       "t": "Round down to get the score that would tie, then add 1 to win.",
+       "eq": "187 + 1 = 188 to win"
+      },
+      {
+       "t": "Compare the old way, by run rate alone. Team A scored 5 runs an over, so for 30 overs:",
+       "eq": "5 × 30 = 150, so 151 to win"
+      },
+      {
+       "t": "The old way asks for 37 fewer runs. It forgets that Team B, with ten wickets to spend over only 30 overs, can bat much more boldly than Team A could."
+      },
+      {
+       "t": "The chance of four heads in a row: halve four times.",
+       "eq": "1 ÷ 2 ÷ 2 ÷ 2 ÷ 2 = 1 in 16"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Team A makes 250. Rain leaves Team B only 20 overs (56.6 per cent). What is the target?",
+       "a": "250 × 56.6 ÷ 100 = 141.5. Round down to 141 and add 1: 142 to win.",
+       "hint": "250 × 56.6, then move the point two places."
+      },
+      {
+       "q": "By run rate alone, what would Team B have needed in 20 overs? How many runs harder is the DLS target?",
+       "a": "5 × 20 = 100, so 101 to win. The DLS target of 142 is 41 runs more.",
+       "hint": "5 runs an over."
+      },
+      {
+       "q": "You tossed {heads} heads in 40. What fraction is that? Is it more or less than one half, and by how many tosses?",
+       "a": "Your heads over 40. One half would be 20, so take the difference between your number and 20. A gap of 3 or 4 is quite ordinary.",
+       "hint": "Half of 40 is 20."
+      },
+      {
+       "q": "Your longest real run was {longRun} and your made-up one was {fakeRun}. What is the chance of a run of 5 the same from five tosses in a row?",
+       "a": "The first toss can be anything. The next four must match it: halve four times, 1 in 16.",
+       "hint": "Only four tosses have to 'obey'."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Frank Duckworth, Tony Lewis and Steven Stern",
+     "when": "Duckworth 1939 to 2024; Lewis 1942 to 2020; method first used 1997",
+     "where": "England; Stern works in Queensland, Australia",
+     "text": "Frank Duckworth was a statistician in the nuclear power industry. He later said that hearing a radio commentator, after that 1992 semi-final, say that surely someone could come up with something better set him to work. Tony Lewis was a university lecturer in mathematics, and one of his students did the first analysis of the scorecards as a project. Neither worked for a cricket board when they began. They published the method in a journal in 1998, and looked after it without fuss for years, updating the numbers as the game changed, until they handed it to Steven Stern.",
+     "credit": "In Kerala, the engineer V. Jayadevan of Thrissur worked out a rival method on his own in the 1990s. The VJD method has been used in Indian domestic tournaments. The International Cricket Council looked at it and stayed with Duckworth-Lewis. Jayadevan had no university post, no team and no funding."
+    },
+    {
+     "type": "open",
+     "q": "Is DLS fair?",
+     "views": [
+      {
+       "who": "Frank Duckworth and Tony Lewis",
+       "view": "No method can be perfect, because nobody knows what would have happened without rain. The aim is that an interruption should not change either side's chance of winning, on average. Checked against thousands of matches, it comes close."
+      },
+      {
+       "who": "V. Jayadevan",
+       "view": "Teams bat differently when they are setting a score and when they are chasing one, and differently again after a break. A method should use separate curves for these, as VJD does."
+      },
+      {
+       "who": "Many Twenty20 players and coaches",
+       "view": "The method was built from fifty-over matches. In a twenty-over game cut to five or six overs, a single over can decide everything, and the targets often feel wrong."
+      },
+      {
+       "who": "Many fans",
+       "view": "Even if the sums are fair, a rule that almost nobody watching can work out for themselves is a problem of its own."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Paste in or copy your line of 40 tosses and circle the longest run. Write the fraction of heads. Then copy the small table of resources (50, 40, 30, 20, 10 and 5 overs left) and use it to make up a rain puzzle of your own for someone at home to solve.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "n": 11,
+   "title": "Where the game came from, and who was kept out",
+   "question": "Who first played cricket, how did it reach India, and was everyone allowed to play?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at the picture of a bat from about 1720. It is curved at the bottom, more like a hockey stick than the bat you know. The wicket beside it has only two stumps, with one stick laid across the top. Nothing about a game is fixed. Somebody chose every part of it, and somebody else later changed it. As you go through today's story, keep asking two questions: who was making the choices, and who was not allowed in the room?",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 76,
+      "items": [
+       [
+        "thin",
+        "M6 68H124"
+       ],
+       [
+        "paper",
+        "M26 10L32 10L38 52Q42 64 54 62L56 68Q38 72 32 54Z"
+       ],
+       [
+        "dark",
+        "M80 68V40M92 68V40"
+       ],
+       [
+        "cut",
+        "M78 40H94"
+       ],
+       [
+        "fill",
+        "M106 64A4 4 0 1 0 114 64A4 4 0 1 0 106 64Z"
+       ]
+      ],
+      "text": [
+       [
+        32,
+        6,
+        "bat, about 1720"
+       ],
+       [
+        88,
+        34,
+        "two stumps"
+       ]
+      ],
+      "caption": "A curved bat from about 1720, shaped like a hockey stick, beside a low wicket made of two stumps with one bail across the top."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Play an over from 1744",
+     "need": "A soft ball, two sticks or bottles for a wicket, any bat or a stick, and a friend.",
+     "steps": [
+      {
+       "t": "Set up the old wicket: two sticks or bottles about a foot apart."
+      },
+      {
+       "t": "Bowl six balls the oldest way: underarm, rolling fast along the ground, as in a game of bowls. The batter tries to hit each one, holding the bat low."
+      },
+      {
+       "t": "Bowl six more underarm, but this time let the ball bounce once on its way, so that it comes up towards the batter's knees."
+      },
+      {
+       "t": "Talk about it together. Against the rolled ball, which would work better, a straight bat or a curved one? Against the bouncing ball?"
+      }
+     ],
+     "record": [
+      {
+       "k": "rollBat",
+       "label": "Better bat against a rolled ball: curved or straight",
+       "unit": ""
+      },
+      {
+       "k": "bounceBat",
+       "label": "Better bat against a bouncing ball: curved or straight",
+       "unit": ""
+      }
+     ],
+     "safety": "Soft ball. The bowler rolls or lobs gently, and nobody stands close behind the batter."
+    },
+    {
+     "type": "predict",
+     "q": "Around the 1760s and 1770s, bats changed from curved to straight. What had changed first?",
+     "options": [
+      "A new law banned curved bats",
+      "Bowlers had begun to pitch the ball so that it bounced up",
+      "Straight wood was cheaper"
+     ],
+     "answer": 1,
+     "why": "The bowling changed, and the bat followed. A ball skimming along the ground is best swept with a curved end, as in hockey. Once bowlers learnt to make the ball bounce, a batter needed a long straight face to meet it at any height. You probably found the same thing in your two overs. Tools change when the problem changes."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Year",
+      "min": 1550,
+      "max": 2025,
+      "start": 1744,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         1550,
+         1743
+        ],
+        "say": "1597: in a court case at Guildford in England, a man of 59 swears he played 'creckett' on a piece of land as a schoolboy. It is the oldest sure mention of the game. 1721: sailors of an English trading ship play cricket on the shore at Cambay in Gujarat, the first record of the game in India."
+       },
+       {
+        "at": [
+         1744,
+         1863
+        ],
+        "say": "1744: the earliest written rules that survive; the pitch is 22 yards. 1745: the first recorded women's match, in Surrey. 1792: a cricket club exists in Calcutta. 1848: Parsis in Bombay found the Oriental Cricket Club, the first Indian club."
+       },
+       {
+        "at": [
+         1864,
+         1931
+        ],
+        "say": "1864: bowling with the arm above the shoulder is allowed. 1877: the first Test match, in Melbourne. 1886: a Parsi team tours England. 1896: Ranjitsinhji plays for England. 1911: an all-India team tours England, and Palwankar Baloo takes more than a hundred wickets."
+       },
+       {
+        "at": [
+         1932,
+         1972
+        ],
+        "say": "1932: India plays her first Test, at Lord's, captained by C. K. Nayudu. 1934: the first women's Test, in Australia, and the first Ranji Trophy season. 1952: India's first Test win, at Chepauk in Madras."
+       },
+       {
+        "at": [
+         1973,
+         2005
+        ],
+        "say": "1973: the first cricket World Cup, and it is the women's; the men's follows in 1975. Indian women form their own association. 1976: India's women play their first Test. 1983: India's men win the World Cup. 1998: the first World Cup for blind cricketers, in Delhi."
+       },
+       {
+        "at": [
+         2006,
+         2025
+        ],
+        "say": "2006: the Indian board takes charge of women's cricket. 2008: the Indian Premier League begins. 2022: equal match fees for India's women and men. 2023: the Women's Premier League begins. 2025: India's women win the World Cup, and India's blind women's team win theirs."
+       }
+      ]
+     },
+     "do": "Slide slowly through the years. Stop at the year a grandparent of yours was born and see what the game looked like then.",
+     "see": "For most of the game's history, most people in this timeline could not have played in most of its matches: not women, not Indians, not people of the wrong caste or class. The game you love was opened up one door at a time, each by people who were first told no."
+    },
+    {
+     "type": "history",
+     "title": "From English fields to Bombay maidans",
+     "text": "Nobody knows who invented cricket. It grew out of children's bat-and-ball games in the south-east of England, and by the 1600s adults were playing it for money. Rich landowners put together teams and laid heavy bets, and it was to settle arguments over those bets that the rules were first written down, in 1744.\n\nCricket came to India with the ships and soldiers of the East India Company. For over a century the British in India played it among themselves, in clubs that did not admit Indians.\n\nThe first Indians to take it up were Parsi boys in Bombay, who played on the open ground called the maidan, at first using umbrellas for bats, and formed their own club in 1848. They had to fight even for the ground: when British polo players' ponies kept ruining the turf where Indians played, Parsi and Hindu cricketers petitioned the governor about it for years.\n\nHindu and Muslim clubs followed. By the early 1900s Bombay's great yearly tournament set Europeans, Parsis, Hindus and Muslims against each other, each community with its own team. Huge crowds came. In 1940 Mohandas Gandhi said he wished the tournament were not organised by religion, and after long argument it was ended in 1946.",
+     "when": "about 1600 to 1946"
+    },
+    {
+     "type": "people",
+     "who": "Palwankar Baloo",
+     "when": "1876 to 1955",
+     "where": "born in Dharwad, Karnataka; played in Pune and Bombay",
+     "text": "Palwankar Baloo was born into a Chamar family, a Dalit community whose traditional work with leather was used by caste Hindus as a reason to treat them as untouchable. As a young man he was paid a few rupees a month to roll and mark the pitch at a club for Europeans in Pune, and to bowl at the members in practice. Hour after hour of bowling made him the most accurate left-arm spinner in India. The Hindu club of Pune wanted to beat the Europeans and needed him. They let him play, but at the tea interval he was served outside the pavilion, in a clay cup that was thrown away afterwards, and he ate his lunch at a separate table. He took wickets by the hundred all the same. On the first all-India tour of England in 1911 he took 114. He was the best and most senior player in the Hindu team for years, and year after year he was passed over as captain because of his caste. In 1923 his younger brother Vithal was at last made captain, and the Hindus won the tournament.",
+     "credit": "For most of the century after, histories of Indian cricket began with princes and left Baloo out. The historian Ramachandra Guha traced his life through old newspapers and told it in 'A Corner of a Foreign Field' (2002). The young B. R. Ambedkar counted Baloo a hero; later the two disagreed on politics, and in 1937 they stood against each other in an election, which Ambedkar won."
+    },
+    {
+     "type": "people",
+     "who": "K. S. Ranjitsinhji",
+     "when": "1872 to 1933",
+     "where": "born in Sarodar, Kathiawar (Gujarat); played for Sussex and England",
+     "text": "Ranjitsinhji went to England as a student and became the most admired batter of his day. He is given credit for a new stroke, the leg glance: where others pushed forward, he let the ball come and turned it away behind him with his wrists. In 1896 the selectors left him out of the first Test at Lord's, because some officials did not think an Indian should play for England. Chosen for the next Test, at Manchester, he made 62 and 154 not out. Later he became the ruler of the princely state of Nawanagar. India's national championship, begun in the 1934 to 1935 season, is named the Ranji Trophy after him.",
+     "credit": "The leg glance is usually told as one man's invention. Other batters of the time were also experimenting with playing back and late, and coaches who bowled to Ranjitsinhji for hours helped him build his method."
+    },
+    {
+     "type": "open",
+     "q": "Is Ranjitsinhji a hero of Indian cricket?",
+     "views": [
+      {
+       "who": "The founders of India's cricket board, who named the trophy in 1934",
+       "view": "Yes. He proved, in England and in front of English crowds, that an Indian could be the best batter in the world."
+      },
+      {
+       "who": "Ramachandra Guha, historian",
+       "view": "He played all his cricket for England and did very little for the game in India. Players such as Palwankar Baloo and C. K. Nayudu, who played for Indian teams, have a better claim."
+      },
+      {
+       "who": "Satadru Sen, historian ('Migrant Races', 2004)",
+       "view": "He lived between two worlds and was fully accepted by neither. He met racism in England and was a prince among subjects in India. Calling him simply a hero or simply a deserter misses how narrow his choices were."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Make a timeline across two pages of your book, from 1597 to this year. Mark at least ten events from the slider. Add the birth years of people in your family. Then choose one person from today's sitting and write what you would ask them if you could.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "street",
+   "n": 12,
+   "title": "Your street, your game",
+   "question": "Who gets to decide how cricket is played, and what would I change?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Think of one ball in a street game. The bowler turns the seam, and the air swings the ball. It lands, and the ground grips it. The batter's eyes have already jumped ahead to the bounce. Her bat, a long lever, meets it near the sweet spot. It flies off at an angle, slowing in the air. A fielder judges the curve, takes the catch with soft hands, and somebody shouts the score. You now know the science and the maths inside every part of that. Notice one more thing. In your street the wall is a fielder, the drain is out, and one bounce and one hand counts as a catch. Nobody sent those rules from Lord's. People made them, to fit the place and the players.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "soft",
+        "M6 6H22V74H6Z"
+       ],
+       [
+        "soft",
+        "M108 6H124V74H108Z"
+       ],
+       [
+        "paper",
+        "M30 60H40V74H30Z"
+       ],
+       [
+        "dark",
+        "M32 60V48M35 60V48M38 60V48"
+       ],
+       [
+        "fill",
+        "M63 40A3 3 0 1 0 69 40A3 3 0 1 0 63 40Z"
+       ],
+       [
+        "red",
+        "M92 30Q78 30 68 39"
+       ],
+       [
+        "cut",
+        "M64 42L28 30M31 29.5L28 30L30 32.2"
+       ],
+       [
+        "thin",
+        "M22 30L26 26M22 30L26 34"
+       ]
+      ],
+      "text": [
+       [
+        14,
+        4,
+        "wall"
+       ],
+       [
+        116,
+        4,
+        "wall"
+       ],
+       [
+        46,
+        78,
+        "brick stumps"
+       ],
+       [
+        40,
+        22,
+        "off the wall: out?"
+       ]
+      ],
+      "caption": "A narrow street with walls on both sides and stumps made of bricks. A ball is hit against a wall. A label asks whether a catch off the wall is out."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A match with one rule of your own",
+     "need": "A soft ball, any bat, something for stumps, at least three friends or family members, and your scorebook.",
+     "steps": [
+      {
+       "t": "Think of one thing that goes wrong in your usual game. Perhaps the smallest players are out first ball and never bat again. Perhaps one strong hitter bats all evening. Perhaps the ball keeps going over a wall and the game stops."
+      },
+      {
+       "t": "Invent one rule to mend it. Write it in one clear sentence that a new player could follow. For example: 'Everyone faces six balls, and being out costs you 3 runs but you stay in.'"
+      },
+      {
+       "t": "Explain the rule to everyone and ask whether they agree to try it. A rule works only if the players accept it."
+      },
+      {
+       "t": "Play at least four overs with the new rule. Keep the scorebook as you learnt: one box for each ball."
+      },
+      {
+       "t": "Afterwards, ask every player, one at a time, whether the rule made the game better. Count the yes and the no."
+      }
+     ],
+     "record": [
+      {
+       "k": "ruleRuns",
+       "label": "Runs scored in the match",
+       "unit": "runs"
+      },
+      {
+       "k": "ruleBalls",
+       "label": "Fair balls bowled",
+       "unit": "balls"
+      },
+      {
+       "k": "ruleYes",
+       "label": "Players who said the rule made the game better",
+       "unit": ""
+      },
+      {
+       "k": "ruleNo",
+       "label": "Players who said it did not",
+       "unit": ""
+      }
+     ],
+     "safety": "Soft ball, away from traffic and windows, nobody standing in the line of the ball or close behind the batter."
+    },
+    {
+     "type": "predict",
+     "q": "In cricket for blind players, the ball has small metal balls inside that rattle. The bowler must bowl underarm, and the ball must bounce on its way to the batter. Why must it bounce?",
+     "options": [
+      "To slow it down so that it is easier to hit",
+      "So that the batter can hear where it is and which way it is going",
+      "Because underarm balls always bounce"
+     ],
+     "answer": 1,
+     "why": "So that it can be heard. The ball rattles loudest when it knocks against the ground, and each bounce tells the batter where it is and how fast it is coming. A ball flying silently through the air would give a batter who cannot see nothing to work with. If you chose 'slower', that is partly true as well. The people who wrote these rules changed the game to fit the players, which is just what you did today."
+    },
+    {
+     "type": "history",
+     "title": "Women were playing from the start",
+     "text": "The first recorded women's match was played in Surrey, England, in 1745, only a year after the first written rules. A newspaper reported that 'eleven maids' of one village beat eleven of another and that both sides played as well as most men. The first women's Test match was in 1934. And the first cricket World Cup of all was the women's, held in England in 1973, two years before the men's. The England captain Rachael Heyhoe Flint organised it, with money from a businessman, Jack Hayward, because no cricket board would pay.\n\nIn India, women formed their own body, the Women's Cricket Association of India, in 1973, with Mahendra Kumar Sharma of Lucknow as its founding secretary. India's women played their first Test in 1976, against the West Indies in Bengaluru. Players of those years have described travelling to matches in unreserved railway compartments, sleeping in dormitories and paying for their own kit.\n\nThe men's board took charge of women's cricket only in 2006. In October 2022 it announced that women and men playing for India would be paid the same fee for each match. The Women's Premier League began in 2023.",
+     "when": "1745 to 2023"
+    },
+    {
+     "type": "people",
+     "who": "Shantha Rangaswamy and Diana Edulji",
+     "when": "Rangaswamy born 1 January 1954; Edulji born 26 January 1956",
+     "where": "Rangaswamy: born in Chennai, played for Karnataka. Edulji: Mumbai",
+     "text": "Shantha Rangaswamy captained India in the country's first women's Tests. Under her, in November 1976 at Patna, India won a Test for the first time. In January 1977 at Dunedin in New Zealand she made 108, the first Test hundred by an Indian woman. She was the first woman cricketer to receive the Arjuna Award. Diana Edulji bowled left-arm spin for India for nearly two decades, captained the side, and took more Test wickets than any other Indian woman. She then spent years inside cricket's offices arguing for contracts, pensions and proper pay for women players, and in 2023 she became the first Indian woman in the International Cricket Council's Hall of Fame.",
+     "credit": "Almost none of their matches were filmed. Much of what they did survives only in scorebooks and in the memories of people who were there."
+    },
+    {
+     "type": "people",
+     "who": "Harmanpreet Kaur and the India team of 2025",
+     "when": "2 November 2025",
+     "where": "D. Y. Patil Stadium, Navi Mumbai",
+     "text": "India's women had reached the World Cup final in 2005 and in 2017, both times under Mithali Raj, and lost. In 2025, with Harmanpreet Kaur as captain, they first had to beat Australia in the semi-final. Jemimah Rodrigues made 127 not out and India chased 339, the biggest successful chase there had ever been in a women's one-day international. In the final against South Africa, Shafali Verma made 87, Deepti Sharma took five wickets, and India won by 52 runs. Mithali Raj and Jhulan Goswami, who had carried the team for twenty years without winning this trophy, were at the ground, and the players put the cup in their hands.",
+     "credit": "The win belongs also to the players of the 1970s who played for nothing, and to the families and coaches in small towns who let girls play when neighbours said they should not."
+    },
+    {
+     "type": "history",
+     "title": "Tennis balls, tape and the gully",
+     "text": "A proper cricket ball is hard, costly and dangerous in a crowded lane. So most cricket in India has never used one. It is played with a rubber ball or a tennis ball, on streets, beaches, terraces and dry river beds, with rules made on the spot.\n\nPlayers in Karachi, Pakistan, began wrapping tennis balls tightly in electrical tape so that they would fly faster and skid like a hard ball. Tape on one half only makes the ball swing, as you tested for yourself. Tape-ball cricket spread across South Asia.\n\nThese games are a school of their own. T. Natarajan, from the village of Chinnappampatti near Salem in Tamil Nadu, played only tennis-ball cricket until he was about twenty. His parents worked for daily wages. He learnt to bowl the ball at the batter's toes because on rough village grounds nothing else was safe from being hit. In December 2020 he played for India. And you met R. Ashwin's 'sodukku ball', which comes from the streets of Chennai.",
+     "when": "the 1900s to today"
+    },
+    {
+     "type": "people",
+     "who": "George Abraham, and India's blind cricketers",
+     "when": "blind cricket began in 1922; in India from the 1990s",
+     "where": "Melbourne, Australia; Delhi; Bengaluru",
+     "text": "Blind cricket was invented in Melbourne in 1922 by two blind factory workers, who put stones in a tin can so that they could hear the 'ball'. Today's ball is hard plastic with ball bearings inside. Each team mixes players who are totally blind with players who have a little sight, and the bowler calls 'Play!' as the ball is let go. George Abraham, who has very low vision himself, saw blind schoolboys in Dehradun playing with a rattling ball and decided that the game deserved real tournaments. He set up national competitions in India in the 1990s and brought the first World Cup for the blind to Delhi in 1998. India's men have since won that World Cup twice and the Twenty20 version three times. In November 2025 in Colombo, India's women won the first Women's Twenty20 World Cup for the Blind, beating Nepal in the final. Many of that team come from villages and from families of farm workers.",
+     "credit": "Blind cricket in India is run by the Cricket Association for the Blind in India with the Samarthanam Trust in Bengaluru, founded by Mahantesh G. Kivadasannavar, who is himself visually impaired. The players are not paid as other India players are."
+    },
+    {
+     "type": "open",
+     "q": "Are India's women cricketers now paid fairly?",
+     "views": [
+      {
+       "who": "The Board of Control for Cricket in India",
+       "view": "Since October 2022 a woman and a man receive the same fee for each Test, one-day or Twenty20 match played for India. Few sports bodies in the world have done this."
+      },
+      {
+       "who": "Many sportswriters and former players",
+       "view": "The match fee is only one part of a player's pay. The yearly contracts are still many times bigger for men, and women are given far fewer matches, especially Tests, so equal fees do not yet mean equal earnings."
+      },
+      {
+       "who": "People who run domestic and blind cricket",
+       "view": "The gap that matters most is lower down. A state-level woman player, or a blind cricketer who has won a World Cup, often cannot live on what the game pays. Fairness has to reach them too."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "The last pages of your cricket book are for something real that you make. Choose one. (1) A rule card for your street game: your new rule in one sentence, why you made it, the score of the match you tried it in, and the count of yes and no from the players. Sign it and ask the players to sign it. (2) Your own page of statistics: every innings you have recorded so far with runs, balls and out or not out, and your average, strike rate and best score, worked out by you. Keep it going all year. (3) A teach-it page: pick the one idea from these twelve sittings that surprised you most, and write and draw it so clearly that a younger child could learn it from your page alone. Then teach it to someone and write down what they asked you.",
+     "kind": "write"
+    }
+   ]
+  }
+ ],
+ "book": {
+  "title": "My Cricket Book",
+  "closing": "By the end your child has a book of about twenty-five pages in their own hand: the paths of three hits, their own running and throwing speeds in km/h, a drawing of how air swings a ball, a table of spin on different surfaces, catches held with stiff and soft hands, a labelled bat and a ball cut in half, a pulse graph, a scorebook page with run rate and strike rate worked out, a field drawn by angle, forty coin tosses and a rain target, a timeline from 1597 to today, and one real thing they made at the end: a signed rule for their own street game, a page of their own statistics to keep going all year, or a lesson they taught to someone else. They also have a list of questions that science and the game have not yet settled."
+ }
+}

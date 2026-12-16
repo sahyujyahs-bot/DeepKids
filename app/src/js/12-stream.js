@@ -898,6 +898,12 @@ const STREAMS = [
       "Pots, lamps, tiles, toys and a whistle, shaped by hand from clay. What the clay is made of, how it dries, and the potters of India.",
   },
   {
+    k: "cloth",
+    name: "Cloth and colour",
+    about:
+      "Cords, braids, weaving, printing, dyes from the kitchen and thread you spin yourself: how cloth is made, and the people who make it.",
+  },
+  {
     k: "maps",
     name: "Maps and place",
     about:

@@ -1,0 +1,3285 @@
+{
+ "id": "pets",
+ "name": "Pets and animals",
+ "for": [
+  "Pets",
+  "Animals"
+ ],
+ "match": [
+  "pets",
+  "dog",
+  "cat",
+  "animal",
+  "puppy",
+  "kitten",
+  "bird",
+  "fish"
+ ],
+ "about": "Twelve sittings that take a child who loves animals through everything an animal can teach: the nose, ears, eyes and whiskers, signals and how to record them as scientists do, learning, teeth and food, breath and heartbeat, sleep, inheritance, vaccines, minds and feelings, and the long history of dogs, cats, cows and crows with people in India and beyond. No pet is needed: every activity works with an animal you live with or with a street dog, a crow, a squirrel or an ant line watched from a respectful distance, and each sitting adds pages to a book the child keeps.",
+ "sessions": [
+  {
+   "id": "watch",
+   "n": 1,
+   "title": "Ten quiet minutes",
+   "question": "Who lives near me, and what do they do when I only sit and watch?",
+   "minutes": 25,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Within a minute's walk of your door live dozens of animals: a dog asleep in the shade, a crow on the wire, a squirrel on the wall, a line of ants, a cat who comes at dusk, perhaps a cow. If you live with a dog, a cat, a bird or a fish, one of them is closer still. Each of them is a someone with a day of their own. Today you need no equipment at all. You only sit still and watch, which is how the study of animal behaviour begins.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M4 70L116 70"
+       ],
+       [
+        "thin",
+        "M6 16L114 22"
+       ],
+       [
+        "dark",
+        "M34.4 13A5.6 3.2 0 1 0 45.6 13A5.6 3.2 0 1 0 34.4 13ZM43 9.8A2.6 2.6 0 1 0 48.2 9.8A2.6 2.6 0 1 0 43 9.8ZM47.6 8.6L52 10.2L47.6 11ZM35.2 12.2L28 14.6L35.2 14.6ZM39.2 15.4L39.2 18.6L40.2 18.6L40.2 15.4ZM41.6 15.4L41.6 18.6L42.6 18.6L42.6 15.4Z"
+       ],
+       [
+        "fill",
+        "M21.4 65.5A12.6 4.5 0 1 0 46.6 65.5A12.6 4.5 0 1 0 21.4 65.5ZM43.4 64.6A4.1 4.1 0 1 0 51.6 64.6A4.1 4.1 0 1 0 43.4 64.6ZM48.9 66A3.1 1.8 0 1 0 55.1 66A3.1 1.8 0 1 0 48.9 66ZM44.8 61.9L46.1 57L48.9 61ZM22.3 66.4L15.1 68.7L22.3 69.1Z"
+       ],
+       [
+        "soft",
+        "M84 70L84 34L112 34L112 70Z"
+       ],
+       [
+        "paper",
+        "M90 42H106V58H90Z"
+       ],
+       [
+        "dark",
+        "M94.6 52A3.4 3.4 0 1 0 101.4 52A3.4 3.4 0 1 0 94.6 52Z"
+       ],
+       [
+        "dark",
+        "M95 60L101 60L102 66L94 66Z"
+       ],
+       [
+        "dark",
+        "M59.1 68.6A0.9 0.9 0 1 0 60.9 68.6A0.9 0.9 0 1 0 59.1 68.6ZM62.1 68.6A0.9 0.9 0 1 0 63.9 68.6A0.9 0.9 0 1 0 62.1 68.6ZM65.1 68.6A0.9 0.9 0 1 0 66.9 68.6A0.9 0.9 0 1 0 65.1 68.6ZM68.1 68.6A0.9 0.9 0 1 0 69.9 68.6A0.9 0.9 0 1 0 68.1 68.6ZM71.1 68.6A0.9 0.9 0 1 0 72.9 68.6A0.9 0.9 0 1 0 71.1 68.6Z"
+       ]
+      ],
+      "text": [
+       [
+        40,
+        8,
+        "crow"
+       ],
+       [
+        30,
+        78,
+        "dog resting"
+       ],
+       [
+        66,
+        78,
+        "ants"
+       ],
+       [
+        98,
+        30,
+        "you, watching"
+       ]
+      ],
+      "caption": "A street seen from a window. A crow sits on a wire, a dog rests on the ground, a line of ants crosses the road, and a child watches from the window."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Ten quiet minutes",
+     "need": "A notebook, a pencil, and a place to sit where you can see outdoors or see the animal you live with: a window, a balcony, a doorstep, a bench.",
+     "steps": [
+      {
+       "t": "Sit down and stay still for two minutes before you write anything. Animals notice a new person. Give them time to stop minding you."
+      },
+      {
+       "t": "At the top of the page write the date, the time, the place and the weather. Scientists who watch animals begin every page this way."
+      },
+      {
+       "t": "For ten minutes, write one line for each animal you see: who (crow, dog, ant, pigeon, your own cat) and what they are doing. Write what the body does, such as 'scratches ear with back foot', and leave out guesses about feelings for now."
+      },
+      {
+       "t": "Choose one animal to watch more closely. Look for something that tells them apart from others of their kind: a torn ear, one white foot, a bent tail feather. Give them a name. From now on they are your focal animal, the one you follow through this journey.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "fill",
+          "M24.4 43.8A15.6 7.8 0 1 0 55.6 43.8A15.6 7.8 0 1 0 24.4 43.8ZM51.7 33.4A6.5 6.5 0 1 0 64.7 33.4A6.5 6.5 0 1 0 51.7 33.4ZM60.7 35.3A4.7 3 0 1 0 70 35.3A4.7 3 0 1 0 60.7 35.3ZM53.6 29.5L55.6 20.4L60.2 28.2ZM27.6 46.4L27.6 62L31.5 62L31.5 46.4ZM48.5 46.4L48.5 62L52.4 62L52.4 46.4ZM27 39.9L16.6 25.6L25 44.5Z"
+         ],
+         [
+          "paper",
+          "M48.5 54H52.4V62H48.5Z"
+         ],
+         [
+          "red",
+          "M88 20L62 23M64.5 21.3L62 23L64.8 24.1"
+         ],
+         [
+          "red",
+          "M84 68L56 60M58.9 59.3L56 60L58.1 62.1"
+         ]
+        ],
+        "text": [
+         [
+          96,
+          16,
+          "nick in the ear"
+         ],
+         [
+          97,
+          72,
+          "one white foot"
+         ]
+        ],
+        "caption": "A dog seen from the side. Two arrows point to marks that tell this dog apart from others: a nick in one ear and one white foot."
+       }
+      },
+      {
+       "t": "Count up: how many different kinds of animal did you see, and how many animals altogether?"
+      }
+     ],
+     "record": [
+      {
+       "k": "kinds",
+       "label": "Different kinds of animal I saw",
+       "unit": "kinds"
+      },
+      {
+       "k": "seen",
+       "label": "Animals I saw altogether",
+       "unit": "animals"
+      },
+      {
+       "k": "focal",
+       "label": "The name I gave my focal animal",
+       "unit": ""
+      }
+     ],
+     "safety": "Watch from a distance. Never touch or feed an animal you do not know. If a dog stands stiff and stares, or growls, do not stare back and do not run: look away, walk off slowly, and tell a grown-up. A mother with babies needs extra room."
+    },
+    {
+     "type": "predict",
+     "q": "A scientist wants to learn how wild chimpanzees really live. What is the best way to begin?",
+     "options": [
+      "Catch one and study them in a laboratory",
+      "Sit quietly at a distance, day after day, until they stop minding her",
+      "Put out food so that they come close"
+     ],
+     "answer": 1,
+     "why": "An animal in a cage cannot show you how they live at home, and an animal who is being fed starts to behave differently. Sitting still until you are boring is slow, but it shows the real day. If you chose food, you are in good company: Jane Goodall herself put out bananas in her early years at Gombe, found that the chimpanzees fought more around them, and later said she would not do it again."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "count",
+      "items": "🐦",
+      "total": 20,
+      "pick": "Tap one bird for each animal you saw in your ten minutes."
+     },
+     "do": "Tap once for every animal on your list. If you run out of birds, you live in a busy place.",
+     "see": "Most children are surprised by how many there are. Nearly all of these animals were there yesterday too. What changed today is that you looked. Try again at a different time of day, and you will meet a different set of neighbours."
+    },
+    {
+     "type": "know",
+     "title": "Watching is a science",
+     "text": "The study of what animals do, and why, is called ethology, or animal behaviour. Its first tool is the one you used today: patient watching, written down.\n\nThree habits make watching into science. The first is letting the animal get used to you, so that you see their ordinary day and not their reaction to you. The second is knowing individuals. 'A crow' tells you little. 'The crow with the bent tail feather, who comes to the same branch each morning' can be followed for weeks. The third is keeping what you saw apart from what you think it means. 'Ears back, tail low' is what you saw. 'Frightened' is your idea about it, and it may be right or wrong.\n\nYou saw {kinds} kinds of animal and {seen} animals altogether in ten minutes. A city is a habitat too. The animals who live in your street find food, water, shade and company there, and many of them know its lanes better than you do.\n\nOne more thing. Humans are animals, and while you watched {focal}, {focal} was very likely watching you.",
+     "unit": "sci.animals.animals-around-us"
+    },
+    {
+     "type": "people",
+     "who": "Jane Goodall, Dian Fossey and Biruté Galdikas",
+     "when": "Goodall (1934 to 2025) began in 1960; Fossey (1932 to 1985) in 1967; Galdikas (born 1946) in 1971",
+     "where": "Gombe in Tanzania; the Virunga mountains in Rwanda; Tanjung Puting in Borneo, Indonesia",
+     "text": "Three women changed how the great apes are studied, by doing what you did today for years on end. Jane Goodall went to Gombe in 1960 with a notebook and binoculars and no university degree. For months the chimpanzees ran from her. She kept coming, and in time they let her sit near. That November she watched a chimpanzee she had named David Greybeard strip the leaves from a twig and use it to fish termites out of a mound. Until then, textbooks said that only humans made tools.\n\nDian Fossey lived among mountain gorillas and showed that they are gentle family animals, at a time when films showed them as monsters. She fought the people who hunted them, and she was killed at her camp in 1985. Biruté Galdikas followed orangutans, who live mostly alone and high in the trees, through the swamp forests of Borneo, and she is still working there.\n\nAll three came to know each ape as an individual, and each stayed for the long time that such knowledge takes.",
+     "credit": "All three were helped from the first day by local trackers and field assistants in Tanzania, Rwanda and Indonesia, who found the animals, kept daily records and in many cases carried the work on for decades. Their names are far less known."
+    },
+    {
+     "type": "open",
+     "q": "Should a scientist give the animals names?",
+     "views": [
+      {
+       "who": "Senior scientists at Cambridge in the 1960s, where Jane Goodall went to study",
+       "view": "They told her to use numbers. A name, they said, makes you imagine a personality that may not be there, and science must not do that."
+      },
+      {
+       "who": "Jane Goodall",
+       "view": "The chimpanzees did have different characters, and anyone who had lived with a dog knew animals do. Numbers hid something true."
+      },
+      {
+       "who": "Many field researchers today",
+       "view": "Names are now ordinary practice for animals who can be told apart. But the old warning still has a point: if you name a dog 'Grumpy', you may start seeing grumpiness everywhere. Choose a name that does not judge."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "draw",
+     "prompt": "Make the first page of your animal book. Title it 'Who lives near me'. Copy in the date, time, place and weather, and your list. Then draw your focal animal and mark the things that tell them apart from others."
+    }
+   ]
+  },
+  {
+   "id": "nose",
+   "n": 2,
+   "title": "A world made of smells",
+   "question": "What does a dog learn from a lamp post that I cannot?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A dog on a walk stops at a post and sniffs, and sniffs again, and will not be hurried. An ant follows the ant in front along a line you cannot see. A cat rubs her cheek on the door frame and comes back later to smell the spot. All three are reading messages. The messages are written in smell.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "fill",
+        "M25 48.5A15 7.5 0 1 0 55 48.5A15 7.5 0 1 0 25 48.5ZM51.2 38.5A6.2 6.2 0 1 0 63.8 38.5A6.2 6.2 0 1 0 51.2 38.5ZM59.9 40.4A4.5 2.9 0 1 0 68.9 40.4A4.5 2.9 0 1 0 59.9 40.4ZM53.1 34.8L55 26L59.4 33.5ZM28.1 51L28.1 66L31.9 66L31.9 51ZM48.1 51L48.1 66L51.9 66L51.9 51ZM27.5 44.8L17.5 31L25.6 49.1Z"
+       ],
+       [
+        "soft",
+        "M84 14H89V66H84Z"
+       ],
+       [
+        "thin",
+        "M6 66L114 66"
+       ],
+       [
+        "red",
+        "M82 50C76 48 74 44 70 42M82 56C76 56 72 52 68 48"
+       ],
+       [
+        "red",
+        "M81.5 52A5 5 0 1 0 91.5 52A5 5 0 1 0 81.5 52Z"
+       ]
+      ],
+      "text": [
+       [
+        102,
+        26,
+        "messages"
+       ],
+       [
+        102,
+        32,
+        "left here"
+       ],
+       [
+        40,
+        76,
+        "reading with the nose"
+       ]
+      ],
+      "caption": "A dog stands with their nose stretched towards a post. Curved lines show smells drifting from a marked spot on the post to the dog's nose."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Three smelling tests",
+     "need": "A scarf for a blindfold, a partner, four things from the kitchen with strong smells (cardamom, clove, coffee powder, a piece of orange peel). For test B: three steel tumblers and a small piece of your own animal's usual food. For test C: an ant line outdoors.",
+     "steps": [
+      {
+       "t": "Test A, for everyone: your own nose. Cover your eyes. Your partner holds each of the four things under your nose in a mixed-up order. Name each one. How many did you get right out of 4?"
+      },
+      {
+       "t": "Still with eyes covered, your partner holds the orange peel at arm's length and brings it slowly closer. Say 'now' when you first smell it. Measure the distance in hand spans."
+      },
+      {
+       "t": "Test B, only if you live with a dog or a cat. While they are out of the room, put the bit of food under one of three upturned tumblers. Let them in and watch closely: do they look, or do they sniff? Do it five times, moving the food each time. Count how many times they went to the right tumbler first.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M18 60L22 34L38 34L42 60Z"
+         ],
+         [
+          "paper",
+          "M48 60L52 34L68 34L72 60Z"
+         ],
+         [
+          "paper",
+          "M78 60L82 34L98 34L102 60Z"
+         ],
+         [
+          "thin",
+          "M8 60L112 60"
+         ],
+         [
+          "red",
+          "M57.6 55A2.4 2.4 0 1 0 62.4 55A2.4 2.4 0 1 0 57.6 55Z"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          26,
+          "food under one"
+         ],
+         [
+          60,
+          72,
+          "look, or sniff?"
+         ]
+        ],
+        "caption": "Three upturned steel tumblers in a row. A small piece of food is hidden under the middle one."
+       }
+      },
+      {
+       "t": "Test C, if you have no pet: find a line of ants outdoors and watch for two minutes. Then rub one fingertip firmly across their path, in a place between ants, so that you touch the ground and not an ant. Watch what the next ants do when they reach that spot, and count the seconds until ants are crossing it smoothly again."
+      }
+     ],
+     "record": [
+      {
+       "k": "spicesRight",
+       "label": "Smells I named right, out of 4",
+       "unit": ""
+      },
+      {
+       "k": "cupsRight",
+       "label": "Times my animal found the food first, out of 5",
+       "unit": ""
+      },
+      {
+       "k": "antSeconds",
+       "label": "Seconds until the ants crossed the gap again",
+       "unit": "s"
+      }
+     ],
+     "safety": "Do the tumbler test only with your own animal and their own food. Never offer food to an animal you do not know. Do not squash or trap any ant, and wash your hands afterwards."
+    },
+    {
+     "type": "predict",
+     "q": "A dog sniffing a spot breathes in and out several times a second. Where does the breathed-out air go?",
+     "options": [
+      "Straight back out the front, onto the spot",
+      "Out through the slits at the sides of the nose",
+      "Nowhere: a dog does not breathe out while sniffing"
+     ],
+     "answer": 1,
+     "why": "Look at a dog's nose and you will see that each nostril has a slit curving off to the side. Air goes in through the round front opening and comes out sideways and backwards through the slit. So the out-breath does not blow the smell away, and fresh smell keeps arriving. If you chose the first answer, that is how your own nose works, so it was a fair guess."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "soft",
+        "M30 30C40 22 62 20 78 26C90 30 96 38 94 46C92 54 80 58 66 58C50 58 36 54 30 48Z"
+       ],
+       [
+        "dark",
+        "M79 40A5 4 0 1 0 89 40A5 4 0 1 0 79 40ZM84 44C80 50 72 52 66 50L66 48C72 49 78 47 81 43Z"
+       ],
+       [
+        "thin",
+        "M4 70L116 70"
+       ],
+       [
+        "fill",
+        "M113.8 40A2.2 2.2 0 1 0 118.2 40A2.2 2.2 0 1 0 113.8 40Z"
+       ],
+       [
+        "red",
+        "M82 46A2 2 0 1 0 86 46A2 2 0 1 0 82 46Z"
+       ]
+      ],
+      "moves": [
+       {
+        "item": 3,
+        "path": "M116 40L86 40",
+        "dur": 2,
+        "loop": true
+       },
+       {
+        "item": 4,
+        "path": "M84 46Q70 58 44 66",
+        "dur": 2,
+        "loop": true
+       }
+      ],
+      "text": [
+       [
+        100,
+        30,
+        "fresh air in"
+       ],
+       [
+        50,
+        76,
+        "used air out the side"
+       ]
+      ],
+      "caption": "The front of a dog's nose from the side. A blue dot of fresh air goes in at the round front opening. A red dot of used air leaves through the side slit and drifts backwards."
+     },
+     "do": "Watch the two dots for a few breaths. The blue one is new air going in at the front. The red one is used air leaving by the side slit.",
+     "see": "The two streams do not meet. A dog can sniff several times a second, and each sniff brings a new sample from the same spot. Your nose uses one doorway for both directions, so your out-breath pushes the smell away just before your next in-breath."
+    },
+    {
+     "type": "know",
+     "title": "Inside a dog's nose",
+     "text": "A smell is made of molecules: tiny pieces of a thing, far too small to see, that float off into the air. A cardamom pod, a wet road and another dog all give off their own mixtures. When the molecules land on smell cells inside a nose, the cells send signals to the brain.\n\nIn a dog's nose the in-breath divides. Most of the air goes down to the lungs. A part is sent to a separate smelling chamber at the back, which is filled with thin scrolls of bone covered in smell cells. The estimates most often given are about 5 or 6 million smell cells in a human nose and between about 100 and 300 million in a dog's, depending on the breed. These are estimates: smell cells are hard to count. A larger share of a dog's brain is given to smell than of ours. The wet surface of the nose helps to catch molecules from the air.\n\nDogs, cats and many other animals have a second smelling organ above the roof of the mouth, which picks up chemical messages left by other animals. When a cat sniffs something and then holds her mouth half open, she is drawing air towards that organ.\n\nSo what is on the lamp post? As far as researchers can tell, a dog can learn from a urine mark which dog left it, and something about that dog's sex and condition. Smells fade with time, so the dog may also learn roughly how long ago the other dog passed. The biologist Jakob von Uexküll, writing in 1909, gave a name to the idea that every animal lives in a world made of what their own senses can pick up: the Umwelt. A dog's Umwelt is built mostly of smell.\n\nYour ants were reading smell too. Ants lay down a trail chemical, and the ants behind follow it. You rubbed part of the trail away, and the ants needed {antSeconds} seconds to join it up again.\n\nDo not think little of your own nose. You named {spicesRight} of 4 kitchen smells with your eyes covered. In 2017 the scientist John McGann went back through the evidence and argued that the idea of humans as poor smellers is a myth from the 1800s: for some smells people do as well as dogs.",
+     "unit": "sci.senses.more-senses"
+    },
+    {
+     "type": "math",
+     "title": "How many times as many?",
+     "text": "To compare two amounts, divide the larger by the smaller. The answer says how many times as big one is. Here the numbers are estimates, so the answers are 'about'.",
+     "worked": [
+      {
+       "t": "A dog with 300 million smell cells, a human with 6 million:",
+       "eq": "300 ÷ 6 = 50 times as many"
+      },
+      {
+       "t": "A dog with 100 million smell cells:",
+       "eq": "100 ÷ 6 = about 17 times as many"
+      },
+      {
+       "t": "So the fair way to say it is a range.",
+       "eq": "between about 17 and 50 times as many smell cells"
+      },
+      {
+       "t": "More cells does not mean every smell is exactly that many times stronger. How well a nose picks up a smell depends on the smell, and on what the brain does with the signal."
+      },
+      {
+       "t": "The food was under 1 of 3 tumblers. An animal who is only guessing would be right about 1 time in 3. In 5 goes, guessing gives about:",
+       "eq": "5 ÷ 3 = between 1 and 2 right"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your animal (or a friend's) found the food first 4 times out of 5. Is that more than guessing would give?",
+       "a": "Yes. Guessing gives 1 or 2 out of 5. Getting 4 or 5 suggests something other than luck, most likely the nose.",
+       "hint": "What does guessing give with 3 tumblers?"
+      },
+      {
+       "q": "How could the test fool you, even if the animal got 5 out of 5?",
+       "a": "They might have watched your eyes or your hands, or heard where you put the tumbler down. Animals read people very well. To test the nose alone, the person in the room must not know where the food is.",
+       "hint": "What else could the animal be reading besides the smell?"
+      },
+      {
+       "q": "A bloodhound is sometimes said to have 300 million smell cells and a small terrier 150 million. How many times as many is that?",
+       "a": "300 ÷ 150 = 2 times as many.",
+       "hint": "Divide the larger by the smaller."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Alexandra Horowitz",
+     "when": "Her books Inside of a Dog (2009) and Being a Dog (2016)",
+     "where": "Barnard College, New York, USA",
+     "text": "Alexandra Horowitz studies how dogs think, and she begins from the nose. She pointed out that many famous tests of animal minds were designed by a species who leads with the eyes, and then given to animals who lead with smell. A dog who shows no interest in a mirror may simply not care much about how things look. So she built a smell version of the mirror test, which you will meet in the last session. To understand her own dogs' walks she got down on hands and knees and smelled what they smelled.",
+     "credit": "For centuries the people who knew most about dogs' noses were not scientists at all: trackers, hunters and shepherds in every country, including India's own, whose knowledge was seldom written down."
+    },
+    {
+     "type": "open",
+     "q": "Can a dog smell time, or illness?",
+     "views": [
+      {
+       "who": "Alexandra Horowitz",
+       "view": "A smell that is fresh is strong, and it weakens as hours pass. A dog may be able to tell how long ago something happened from how faded the smell is. It is a careful idea, and it has not yet been tested thoroughly."
+      },
+      {
+       "who": "Research groups who train medical detection dogs",
+       "view": "In several studies, trained dogs picked out samples from people with certain illnesses far more often than chance would allow."
+      },
+      {
+       "who": "Scientists who are cautious about those studies",
+       "view": "Results differ a great deal from one study to another, and a dog who does well with prepared samples may do less well in a busy clinic. Nobody yet knows exactly which molecules the dogs are picking up."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "draw",
+     "prompt": "Draw a smell map. Walk slowly through your home or along your lane with a grown-up, stop in five places, close your eyes and smell. Draw the route and write the smell at each stop. Then add, in another colour, the places where you have seen a dog, a cat or ants stop to smell."
+    }
+   ]
+  },
+  {
+   "id": "ears",
+   "n": 3,
+   "title": "Ears that turn",
+   "question": "Why does a sleeping dog's ear move before I have heard anything?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Watch a resting cat or dog when a small sound comes from somewhere. One ear swings round to face it while the other stays where it was, and the eyes may not even open. A cow's ears do the same, and so do a goat's and a deer's. Your ears cannot do this. Look also at the shapes: upright cones, long flaps, small rounds. Each outer ear is a funnel for catching sound.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "soft",
+        "M44 46A16 16 0 1 0 76 46A16 16 0 1 0 44 46Z"
+       ],
+       [
+        "soft",
+        "M47 37L44 18L58 31Z"
+       ],
+       [
+        "fill",
+        "M62 31L84 26L73 39Z"
+       ],
+       [
+        "dark",
+        "M51.4 45A2.6 1 0 1 0 56.6 45A2.6 1 0 1 0 51.4 45ZM63.4 45A2.6 1 0 1 0 68.6 45A2.6 1 0 1 0 63.4 45Z"
+       ],
+       [
+        "red",
+        "M108 20A18 18 0 0 0 96 34M112 26A12 12 0 0 0 103 36"
+       ],
+       [
+        "cut",
+        "M94 32L84 30M86.3 29.3L84 30L85.8 31.5"
+       ]
+      ],
+      "text": [
+       [
+        98,
+        12,
+        "a small sound"
+       ],
+       [
+        98,
+        54,
+        "this ear turns"
+       ],
+       [
+        30,
+        14,
+        "this ear stays"
+       ],
+       [
+        60,
+        74,
+        "eyes still shut"
+       ]
+      ],
+      "caption": "A cat's face with closed eyes. A small sound comes from the right. The right ear has turned sideways towards the sound and the left ear has not moved."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Find the sound",
+     "need": "A partner, a scarf for a blindfold, two spoons to click together, and a quiet room. For the last step, an animal you can see: your own, or one outdoors at a distance.",
+     "steps": [
+      {
+       "t": "Sit on a chair in the middle of the room with your eyes covered. Your partner tiptoes to a new place and clicks the spoons once. Point to where the sound came from. Do this 8 times. Your partner counts how many times you pointed the right way."
+      },
+      {
+       "t": "Now press one finger gently over one ear to close it, and do 8 more clicks. Count again."
+      },
+      {
+       "t": "Uncover your eyes. Listen to a soft steady sound, such as a clock or a fan in another room. Cup your hands behind your ears to make them larger, like a cow's. Does the sound change? Now cup them facing backwards.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "soft",
+          "M46 40A14 14 0 1 0 74 40A14 14 0 1 0 46 40Z"
+         ],
+         [
+          "paper",
+          "M44 30C36 30 34 50 44 50Z"
+         ],
+         [
+          "paper",
+          "M76 30C84 30 86 50 76 50Z"
+         ],
+         [
+          "red",
+          "M16 30A14 14 0 0 1 16 50M10 26A20 20 0 0 1 10 54"
+         ],
+         [
+          "cut",
+          "M22 40L34 40M31.9 41.2L34 40L31.9 38.8"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          68,
+          "hands cupped behind the ears"
+         ],
+         [
+          16,
+          20,
+          "sound"
+         ]
+        ],
+        "caption": "A head seen from the front with a hand cupped behind each ear. Sound waves arrive from the left."
+       }
+      },
+      {
+       "t": "Watch an animal who is resting. From where you are, make one very small new sound, such as crumpling a piece of paper once. Watch only the ears. Which ear moved first, and did the head follow? Do it once only. Doing it again and again is teasing."
+      }
+     ],
+     "record": [
+      {
+       "k": "bothEars",
+       "label": "Right with both ears, out of 8",
+       "unit": ""
+      },
+      {
+       "k": "oneEar",
+       "label": "Right with one ear closed, out of 8",
+       "unit": ""
+      }
+     ],
+     "safety": "Never make a loud sound near any animal, and never shout or clap near their ears. Their hearing is more sensitive than yours."
+    },
+    {
+     "type": "predict",
+     "q": "With one ear closed, most people point much less accurately. Why?",
+     "options": [
+      "Everything sounded quieter",
+      "The brain finds direction by comparing what the two ears receive",
+      "They were tired by then"
+     ],
+     "answer": 1,
+     "why": "A click from your left reaches your left ear a tiny moment before your right ear, and a little louder. Your brain compares the two and works out the direction. With one ear closed there is nothing to compare. An animal who can turn each ear separately has an extra way to check: swing an ear until the sound is loudest."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "wave",
+      "freq": [
+       1,
+       10,
+       3
+      ],
+      "amp": [
+       1,
+       10,
+       5
+      ]
+     },
+     "do": "Push the first slider up slowly and watch the waves crowd together. Then bring it back and push the second slider up and down.",
+     "see": "The first slider changes how many waves pass each second. That is the pitch: few waves a second is a low note like a cow's call, many is a high note like a squeak. The second slider changes how tall the waves are, which is how loud the sound is. A child can usually hear up to about 20,000 waves a second. Measurements on dogs put their upper limit near 45,000, and on cats higher still. Above your limit the sound is still there. You simply have no cells that answer to it."
+    },
+    {
+     "type": "know",
+     "title": "What an ear does",
+     "text": "Sound is a shaking of the air. Something moves quickly back and forth, a vocal cord or a spoon, and pushes the air next to it, which pushes the air next to that. The shaking spreads outwards as a wave. In the last session smell molecules travelled through the air to a nose. Sound needs the air as well, but nothing travels except the push.\n\nThe outer ear collects the wave. A cat has about thirty small muscles for each ear and can swing it through half a circle. Humans have a few ear muscles too, but in most of us they hardly work. The wave runs down the ear canal and shakes the eardrum. Three very small bones pass the shaking on to a coiled tube filled with fluid, called the cochlea. Inside, rows of hair cells bend as the fluid moves, and each bend becomes a signal in the hearing nerve.\n\nDifferent hair cells answer to different pitches, and each kind of animal has their own range. Scientists count pitch in hertz: the number of waves each second. People hear from about 20 hertz up to about 20,000 when young, and the top of the range falls with age. Measurements by Rickye and Henry Heffner in the USA put dogs' upper limit at about 45,000 hertz and cats' higher, with some tests giving 64,000 and some more. Mice and bats go higher still. Elephants hear, and call, at pitches below the lowest note you can hear.\n\nThis is why a dog can be upset by something you cannot hear at all, and why fireworks are so hard on animals. The bangs are sudden, very loud, and come from every side, and a dog or cat or bird cannot know that they are harmless. During Deepavali or a wedding procession, an animal who lives with you needs a closed room, a place to hide, and a calm person nearby. Street animals have nowhere to go, which is one reason many families now choose quieter celebrations.",
+     "unit": "sci.sound.hearing"
+    },
+    {
+     "type": "math",
+     "title": "Hearing in numbers",
+     "text": "You pointed the right way {bothEars} times out of 8 with both ears, and {oneEar} times with one. The numbers below show how small the difference is that your brain was using.",
+     "worked": [
+      {
+       "t": "Sound travels through air at about 340 metres every second. Your ears are about 15 centimetres apart, which is 0.15 metres. The longest the sound can take to cross from one ear to the other:",
+       "eq": "0.15 ÷ 340 = about 0.0004 seconds"
+      },
+      {
+       "t": "That is less than one two-thousandth of a second, and your brain can tell the difference."
+      },
+      {
+       "t": "A dog's upper limit compared with a child's:",
+       "eq": "45,000 ÷ 20,000 = 2.25 times as high"
+      },
+      {
+       "t": "You see lightning and count 6 seconds before the thunder. How far away was it?",
+       "eq": "340 × 6 = 2,040 metres, about 2 kilometres"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Out of 8 clicks, how many would you expect to get right by pure guessing if there are 4 directions (front, back, left, right)?",
+       "a": "8 ÷ 4 = 2. Anything well above 2 shows you were really hearing the direction.",
+       "hint": "One chance in four each time."
+      },
+      {
+       "q": "A dog whistle makes a sound of 30,000 hertz. Who can hear it: a child, a dog, a cat?",
+       "a": "The dog and the cat. It is above the child's limit of about 20,000 and below theirs.",
+       "hint": "Compare 30,000 with each upper limit."
+      },
+      {
+       "q": "An animal's ears are 5 centimetres apart. Is the time difference between the ears larger or smaller than yours? What might help them make up for it?",
+       "a": "Smaller, about a third of yours, because the gap is a third as wide. Ears that turn, and hearing very high pitches (which a small head blocks more strongly), both help.",
+       "hint": "A shorter distance takes less time."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Katy Payne",
+     "when": "Born 1937; the discovery was made in 1984",
+     "where": "A zoo in Portland, Oregon, USA, and later Kenya, Namibia and Zimbabwe",
+     "text": "Katy Payne had spent years recording the songs of whales. In 1984 she sat for a week beside the elephants in a zoo, simply watching, as you did in session 1. Now and then she felt a faint throbbing in the air, like the feeling in your chest when a very large temple drum or a church organ plays its deepest note. She wondered whether the elephants were calling at pitches too low for people to hear. She went back with recording equipment, speeded the tapes up, and there the calls were. Later work in Africa showed that elephants use these calls to keep in touch across several kilometres.",
+     "credit": "She worked with William Langbauer and Elizabeth Thomas. In India, the Tamil naturalist and photographer M. Krishnan (1912 to 1996), who watched wild elephants for decades, had written in the 1970s that he suspected they made sounds people could not hear."
+    },
+    {
+     "type": "open",
+     "q": "When a dog obeys a word, are they understanding the word, the tone of voice, or us?",
+     "views": [
+      {
+       "who": "Attila Andics and colleagues in Budapest (2016)",
+       "view": "They trained dogs to lie still in a brain scanner and played them praise words and neutral words in praising and flat voices. The dogs' brains handled the word and the tone separately, and the reward areas answered most when both matched."
+      },
+      {
+       "who": "Juliane Kaminski and colleagues in Germany (2004)",
+       "view": "A border collie named Rico knew the names of about 200 toys and could work out that a new word must belong to the one toy he had not seen before."
+      },
+      {
+       "who": "Oskar Pfungst, who in 1907 tested a horse called Clever Hans",
+       "view": "Hans seemed to do sums, but he was reading tiny movements of the people watching him. Any test of what an animal understands has to rule that out first. This warning is still used today."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "draw",
+     "prompt": "Make a sound map. Sit outdoors or at a window with your eyes closed for five minutes. On your page, mark yourself as a dot in the middle. Each time you hear a sound, put a mark in the direction it came from, near the dot for a close sound and far for a distant one. Ring the sounds that animals made, and write who you think they were."
+    }
+   ]
+  },
+  {
+   "id": "dark",
+   "n": 4,
+   "title": "Night eyes and whiskers",
+   "question": "How does a cat cross a dark room without bumping into anything?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "At noon a cat's pupils are two thin upright slits. At dusk they are wide and round and nearly fill the eye. When a light catches a cat or a dog in the dark, their eyes shine back green or yellow. Look also at a cat's face: stiff white hairs stand out on each side of the nose, above the eyes and on the chin. With these two things, eyes that gather faint light and hairs that feel the air, a cat finds her way at night.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M14 36Q32 20 50 36Q32 52 14 36Z"
+       ],
+       [
+        "dark",
+        "M30.4 36A1.6 9 0 1 0 33.6 36A1.6 9 0 1 0 30.4 36Z"
+       ],
+       [
+        "paper",
+        "M70 36Q88 20 106 36Q88 52 70 36Z"
+       ],
+       [
+        "dark",
+        "M79.4 36A8.6 8.6 0 1 0 96.6 36A8.6 8.6 0 1 0 79.4 36Z"
+       ]
+      ],
+      "text": [
+       [
+        32,
+        62,
+        "bright noon"
+       ],
+       [
+        88,
+        62,
+        "dusk"
+       ],
+       [
+        60,
+        12,
+        "the same eye"
+       ]
+      ],
+      "caption": "Two drawings of one cat's eye. In bright light the pupil is a thin upright slit. At dusk the pupil is a large round disc."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Your own night eyes and your own whiskers",
+     "need": "A mirror, a room you can make dim and then dark, a pencil, a partner. For the last step, an animal you can see.",
+     "steps": [
+      {
+       "t": "Stand at the mirror in a dim room and look at the black centre of one eye, the pupil. Have your partner switch on the room light while you keep watching. What does the pupil do, and how fast?"
+      },
+      {
+       "t": "Make the room as dark as you can and sit down safely. At first you see almost nothing. Hold your hand in front of your face. Ask your partner to tell you when each minute passes. In which minute can you first see the shape of your hand? After ten minutes, look around. Can you see shapes? Can you tell red from green?"
+      },
+      {
+       "t": "Now whiskers. Rest your forearm on a table and close your eyes. Your partner brings a pencil point slowly towards the fine hairs on your arm and touches the hairs only, not the skin. Say 'now' each time you feel it. Five tries.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "soft",
+          "M10 46C30 40 70 40 110 44L110 60C70 58 30 58 10 62Z"
+         ],
+         [
+          "thin",
+          "M40 42L38 32M52 41L51 31M64 41L64 31M76 42L77 32"
+         ],
+         [
+          "dark",
+          "M60 8L63 8L65 28L64 31Z"
+         ],
+         [
+          "red",
+          "M61.6 31A2.4 2.4 0 1 0 66.4 31A2.4 2.4 0 1 0 61.6 31Z"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          72,
+          "touch the hair, not the skin"
+         ],
+         [
+          88,
+          20,
+          "pencil"
+         ]
+        ],
+        "caption": "A forearm with fine hairs standing up from the skin. A pencil point touches the tip of one hair without touching the skin."
+       }
+      },
+      {
+       "t": "Then your partner blows very gently across your arm from a hand's width away. Do the hairs tell you which way the air is moving?"
+      },
+      {
+       "t": "Look at an animal's eyes in bright light, and again in dim light, from where you are. A cat, a dog, a cow, a goat and a person each have a differently shaped pupil. Draw what you see."
+      }
+     ],
+     "record": [
+      {
+       "k": "darkMinute",
+       "label": "The minute in which I first saw my hand",
+       "unit": "min"
+      },
+      {
+       "k": "hairFelt",
+       "label": "Hair touches I felt, out of 5",
+       "unit": ""
+      }
+     ],
+     "safety": "Never shine a torch or a phone light into anyone's eyes, animal or human. Sit down before the room is darkened so that nobody trips."
+    },
+    {
+     "type": "predict",
+     "q": "A cat's eyes shine in the dark when a light catches them. Where does that light come from?",
+     "options": [
+      "The eyes make their own light",
+      "It is your light, bounced back by a mirror layer inside the eye",
+      "It comes from the cat's brain"
+     ],
+     "answer": 1,
+     "why": "With no light there is no shine: in a truly dark room a cat's eyes are as dark as everything else. Behind the light-catching layer of the eye, cats, dogs, cows and many others have a layer that works like a mirror. If you chose the first answer, you agree with many great thinkers of ancient Greece, who held that eyes see by sending out rays. About a thousand years ago the scientist Ibn al-Haytham showed that it is the other way round: light enters the eye."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How bright the light is",
+      "min": 0,
+      "max": 100,
+      "start": 50,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         0,
+         10
+        ],
+        "say": "A night with only starlight. A cat's pupils are fully round and very large, taking in all the light there is. You see almost nothing. She can see shapes and movement."
+       },
+       {
+        "at": [
+         11,
+         35
+        ],
+        "say": "Dusk, or a room lit by one small lamp. Her pupils are wide ovals. This is when cats are most active. Colours have faded for both of you."
+       },
+       {
+        "at": [
+         36,
+         70
+        ],
+        "say": "Indoors by day. Her pupils are narrow upright ovals. Yours are small circles."
+       },
+       {
+        "at": [
+         71,
+         100
+        ],
+        "say": "Bright noon sun. Her pupils are thin slits, letting in a sliver of light and protecting eyes that are built for the dark. Your pupils are as small as they can go and you still squint."
+       }
+      ]
+     },
+     "do": "Slide from night to noon and back. At each stop, picture the cat's pupil and your own.",
+     "see": "A cat's pupil has much further to travel than yours. From its widest to its narrowest, the area of a cat's pupil changes about 135 times over. A human pupil changes about 15 times over. An eye made for the faintest light needs a much stronger shutter for the day.",
+     "wish": "Draw a cat's eye whose pupil changes smoothly with the slider, from a large round black disc (dark) through an upright oval to a thin upright slit (bright). Beside it draw a human eye whose round pupil only shrinks a little. Under each, show the pupil's area as a bar."
+    },
+    {
+     "type": "know",
+     "title": "Eyes built for dusk",
+     "text": "At the back of every eye is the retina, a thin layer of cells who catch light. There are two main kinds. Rods work in very dim light but do not tell colours apart. Cones tell colours apart but need more light. That is why, after {darkMinute} minutes in your dark room, you could see shapes but not which was red and which was green: you were seeing with your rods.\n\nCats and dogs have many more rods for each cone than we do. And behind the retina they have the mirror layer, called the tapetum lucidum. Light that passes through the retina without being caught is bounced back for a second chance. The shine you see is the part that escapes back out. The cost is a slightly less sharp picture. Humans have no tapetum. The red eyes in a flash photograph are light coming back from the blood vessels at the back of the eye.\n\nDogs and cats are not colour-blind in the sense of seeing only grey. Most people have three kinds of cone. Dogs have two. Tests by Jay Neitz and colleagues in 1989 showed that dogs tell blue from yellow well, while red and green look much alike to them. A red ball on green grass is hard for a dog to see and easy for them to smell. Many birds have four kinds of cone and see ultraviolet light, which we cannot see at all.\n\nPupil shape goes with a way of life. In 2015 Martin Banks and colleagues compared 214 kinds of land animal. Small hunters who wait and pounce, like cats, tend to have upright slits. Animals who graze and must watch for danger, like goats, sheep and horses, tend to have pupils that are wide sideways, giving a view almost all the way round. Look at a goat's eye the next time you pass one.",
+     "unit": "sci.light.how-we-see"
+    },
+    {
+     "type": "know",
+     "title": "Whiskers",
+     "text": "A whisker is a hair, and like your hair it has no feeling in it. What is special is the root. Each whisker sits in a deep pocket in the skin that is packed with nerve endings. When the tip is bent even slightly, by a wall, a blade of grass or a movement of air, the root feels it. You felt {hairFelt} of 5 touches through the ordinary small hairs of your arm, which work the same way on a smaller scale.\n\nA cat usually has about twelve whiskers in rows on each side of the upper lip, more above the eyes and on the chin, and a few on the back of each front leg. Dogs, rats, squirrels, seals and many others have them too. As a cat walks, air pushed ahead of her bounces off nearby things, and the whiskers feel the change. At close range, where a cat's eyes do not focus well, the whiskers swing forward to feel what is in front of the mouth.\n\nIn rats and mice, scientists have found that each whisker on the face has its own small cluster of cells in the brain, laid out in the same pattern as the whiskers. Thomas Woolsey and Hendrik Van der Loos described this in 1970. A large part of what such an animal knows about the world arrives through these hairs.\n\nSo a whisker must never be cut or pulled. To the animal, losing whiskers is something like having a hand numbed.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "soft",
+        "M45 40A15 15 0 1 0 75 40A15 15 0 1 0 45 40Z"
+       ],
+       [
+        "soft",
+        "M48 30L46 15L58 26Z"
+       ],
+       [
+        "soft",
+        "M62 26L74 15L72 30Z"
+       ],
+       [
+        "dark",
+        "M52.8 37A1.2 3.4 0 1 0 55.2 37A1.2 3.4 0 1 0 52.8 37ZM64.8 37A1.2 3.4 0 1 0 67.2 37A1.2 3.4 0 1 0 64.8 37ZM58 43L62 43L60 45.5Z"
+       ],
+       [
+        "cut",
+        "M53 45L26 40M53 47L25 47M53 49L27 54M67 45L94 40M67 47L95 47M67 49L93 54"
+       ],
+       [
+        "thin",
+        "M53 31L48 22M67 31L72 22"
+       ]
+      ],
+      "text": [
+       [
+        22,
+        34,
+        "lip whiskers"
+       ],
+       [
+        98,
+        26,
+        "brow whiskers"
+       ],
+       [
+        60,
+        66,
+        "roots full of nerve endings"
+       ]
+      ],
+      "caption": "A cat's face from the front, with long whiskers spreading from each side of the nose and shorter ones above the eyes."
+     },
+     "unit": "sci.senses.more-senses"
+    },
+    {
+     "type": "math",
+     "title": "Twice as wide is four times the light",
+     "text": "A pupil is a hole, and the light that gets in depends on the hole's area, not its width. When a circle becomes twice as wide, its area becomes four times as large. You can check this by drawing circles on squared paper and counting squares.",
+     "worked": [
+      {
+       "t": "A human pupil is about 2 millimetres wide in bright light and about 8 in the dark. How many times as wide?",
+       "eq": "8 ÷ 2 = 4 times"
+      },
+      {
+       "t": "The area grows by the width multiplied by itself:",
+       "eq": "4 × 4 = 16 times the light"
+      },
+      {
+       "t": "This agrees well with the measured figure of about 15 times for people."
+      },
+      {
+       "t": "A cat's pupil changes about 135 times in area. Compared with ours:",
+       "eq": "135 ÷ 15 = 9 times the range"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A pupil becomes 3 times as wide. How many times as much light gets in?",
+       "a": "3 × 3 = 9 times.",
+       "hint": "Multiply the number by itself."
+      },
+      {
+       "q": "On squared paper, draw a circle 4 squares wide and one 8 squares wide. Count the whole squares inside each. Is the second about four times the first?",
+       "a": "Yes: about 12 squares and about 50, give or take a few depending on how you count the part squares.",
+       "hint": "Count a square if more than half of it is inside."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Ibn al-Haytham",
+     "when": "About 965 to about 1040; his Book of Optics was written between about 1011 and 1021",
+     "where": "Born in Basra, in present-day Iraq; worked in Cairo, Egypt",
+     "text": "For more than a thousand years, scholars argued about how seeing works. Many followed the Greek idea that the eye sends out rays that touch things. Ibn al-Haytham settled the question by experiment and reasoning. He pointed out that a bright light hurts the eye, and that after staring at something bright you go on seeing its shape with your eyes closed. Both show that something comes into the eye from outside. He studied how light passes through a small hole into a dark room and makes a picture on the far wall. He concluded that light comes from things and enters the eye. He also insisted that a claim must be tested and not accepted because a famous person made it.",
+     "credit": "His book was translated into Latin and studied in Europe for centuries, and later scientists such as Johannes Kepler built on it. In many schoolbooks the story of how we see begins in Europe 600 years after him."
+    },
+    {
+     "type": "open",
+     "q": "Can we ever know what the world looks like to a cat?",
+     "views": [
+      {
+       "who": "The philosopher Thomas Nagel, in a 1974 essay called 'What is it like to be a bat?'",
+       "view": "We can learn everything about how an animal's senses work and still not know what their experience is like from the inside."
+      },
+      {
+       "who": "Vision scientists such as Jay Neitz",
+       "view": "We can find out exactly which colours an animal can and cannot tell apart, by careful tests. That is real knowledge, even if it is not the whole of it."
+      },
+      {
+       "who": "The science writer Ed Yong, in An Immense World (2022)",
+       "view": "Measurement and careful imagination together take us part of the way, and the attempt itself makes us kinder and more curious neighbours."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "draw",
+     "prompt": "Draw the eye of an animal you watched, twice: once in bright light and once in dim light. Beside them draw your own eye both ways. Then draw a cat's or a dog's face and put in every whisker you can count."
+    }
+   ]
+  },
+  {
+   "id": "signals",
+   "n": 5,
+   "title": "Tails, ears and voices: your ethogram",
+   "question": "What is she saying, and how could I check that I am right?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A dog drops her chest to the ground with her back end in the air: she is asking to play. Another dog stands tall and still with the tail high and stiff. A cat walks towards someone she likes with her tail straight up. A crow gives three sharp caws and every crow nearby looks up. Animals speak with the whole body, with the voice and with smell. Today you learn the scientist's way of writing it all down, and then you count.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "fill",
+        "M18 52A12 5.5 0 1 0 42 52A12 5.5 0 1 0 18 52ZM39 60A5 5 0 1 0 49 60A5 5 0 1 0 39 60ZM45.6 62A3.4 2.2 0 1 0 52.4 62A3.4 2.2 0 1 0 45.6 62ZM40 56L40 50L45 55ZM38 56L48 66L44 66L36 60ZM20 54L20 66L23 66L23 54ZM19 48L11 38L22 50Z"
+       ],
+       [
+        "dark",
+        "M75.4 51.3A12.6 6.3 0 1 0 100.6 51.3A12.6 6.3 0 1 0 75.4 51.3ZM68 42.9A5.2 5.2 0 1 0 78.5 42.9A5.2 5.2 0 1 0 68 42.9ZM63.7 44.5A3.8 2.4 0 1 0 71.3 44.5A3.8 2.4 0 1 0 63.7 44.5ZM77 39.8L75.4 32.4L71.7 38.7ZM98 53.4L98 66L94.8 66L94.8 53.4ZM81.2 53.4L81.2 66L78 66L78 53.4ZM98.5 48L103 30L100.5 51Z"
+       ],
+       [
+        "thin",
+        "M6 66L114 66"
+       ]
+      ],
+      "text": [
+       [
+        30,
+        76,
+        "play bow: loose, low"
+       ],
+       [
+        90,
+        76,
+        "stiff, tall, still"
+       ],
+       [
+        30,
+        30,
+        "'play with me'"
+       ],
+       [
+        90,
+        24,
+        "'keep away'"
+       ]
+      ],
+      "caption": "Two dogs. The dog on the left bows with chest down and tail waving: an invitation to play. The dog on the right stands stiff and tall with the tail held high and still: a warning to keep away."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Make an ethogram, then sample",
+     "need": "Your notebook, a pencil, a clock or timer, and your focal animal from session 1 (or any animal you can watch for fifteen minutes: a crow, a pigeon flock, a dog seen from a balcony, your own cat or fish).",
+     "steps": [
+      {
+       "t": "Watch for five minutes and list every different thing your animal does. Give each a short name and say what the body does: 'Scratch: back foot rubs neck', 'Caw: beak open, body bobs'. Do not write feelings. Aim for 6 to 10 behaviours. This list is called an ethogram."
+      },
+      {
+       "t": "Rule a tally table with one row for each behaviour, and add a row called 'out of sight'."
+      },
+      {
+       "t": "Now sample. For ten minutes, each time a new minute begins, look up and put one tally mark beside what your animal is doing at that instant. Between marks, just watch. You will have 10 marks.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M14 10H106V70H14Z"
+         ],
+         [
+          "thin",
+          "M14 22L106 22M14 34L106 34M14 46L106 46M14 58L106 58M56 10L56 70"
+         ],
+         [
+          "cut",
+          "M62 13L62 20M65 13L65 20M68 13L68 20M71 13L71 20M60 19L73 14M78 13L78 20"
+         ],
+         [
+          "cut",
+          "M62 25L62 32M65 25L65 32"
+         ],
+         [
+          "cut",
+          "M62 37L62 44"
+         ],
+         [
+          "cut",
+          "M62 49L62 56"
+         ]
+        ],
+        "text": [
+         [
+          35,
+          19,
+          "lying"
+         ],
+         [
+          35,
+          31,
+          "walking"
+         ],
+         [
+          35,
+          43,
+          "sniffing"
+         ],
+         [
+          35,
+          55,
+          "barking"
+         ],
+         [
+          35,
+          67,
+          "out of sight"
+         ]
+        ],
+        "caption": "A tally table. Rows are named lying, walking, sniffing, barking and out of sight. Lying has six tally marks, walking two, sniffing one and barking one."
+       }
+      },
+      {
+       "t": "When your animal gives a clear signal to another animal or a person (a call, a tail movement, a stare), write one line: what the signal was and what the other one did next."
+      },
+      {
+       "t": "If you can, do the ten-minute sample again on two more days, at the same time of day."
+      }
+     ],
+     "record": [
+      {
+       "k": "behaviours",
+       "label": "Behaviours in my ethogram",
+       "unit": ""
+      },
+      {
+       "k": "topName",
+       "label": "The behaviour with the most marks",
+       "unit": ""
+      },
+      {
+       "k": "topCount",
+       "label": "Marks for that behaviour, out of 10",
+       "unit": ""
+      }
+     ],
+     "safety": "Stay at a distance. These signals mean 'keep away', and you must obey them: a dog who is stiff and still, shows teeth, stares hard, growls, or has the tail tucked right under; a cat with flat ears who hisses or lashes her tail. Turn a little sideways, do not stare, do not run, and move away slowly."
+    },
+    {
+     "type": "predict",
+     "q": "A dog you do not know is wagging his tail. Does that mean he is friendly?",
+     "options": [
+      "Yes, a wagging tail always means friendly",
+      "Not always: it means he is stirred up, and the rest of the body says in which way",
+      "No, it means he is hungry"
+     ],
+     "answer": 1,
+     "why": "A wag says 'I am keyed up and paying attention to you'. A loose wag that swings the whole back end, with a soft face, usually goes with friendliness. A high, stiff, fast wag on a stiff body is a warning. If you chose the first answer, most people would, and it is one reason children get bitten. Read the whole dog."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "count",
+      "items": "✏️",
+      "total": 30,
+      "pick": "Tap one pencil every time your animal changes from one behaviour to another."
+     },
+     "do": "Watch your animal for five minutes. Each time they switch to a different behaviour from your ethogram, tap a pencil.",
+     "see": "A resting dog may give you 2 or 3 taps in five minutes. A feeding crow or a squirrel may give you all 30. The number of switches is a measure too: it shows how settled or how alert the animal is. Try it again at another time of day and compare."
+    },
+    {
+     "type": "know",
+     "title": "Signals, and why you wrote bodies and not feelings",
+     "text": "A signal is something one animal does that changes what another animal does. Your ethogram has {behaviours} behaviours in it, and some of them are signals.\n\nResearchers have worked out a good deal about some signals. The play bow was studied closely by Marc Bekoff, who found that dogs and their wild relatives use it to say that what follows is play, even if it looks rough. A cat's tail held straight up is a friendly greeting. Cats also greet with a slow blink, and in 2020 Tasmin Humphrey and Karen McComb showed that cats are more likely to come to a person who slow-blinks at them. Adult cats seldom meow to each other. Mostly they meow to people. A purr usually goes with comfort, but cats also purr when hurt or frightened, so a purr alone does not tell you a cat is well.\n\nSome signals are easy to misread. A dog who yawns, licks his lips or turns his head away when a child hugs him is often uneasy, not sleepy. In 2007 Angelo Quaranta, Marcello Siniscalchi and Giorgio Vallortigara in Italy filmed dogs' tails and found the wag leaned to the dog's right when the dog saw their own person, and to the left when the dog saw a strange, threatening dog.\n\nCrows, squirrels and mynas all have alarm calls, and other kinds of animal listen in. When the squirrel on your wall flicks his tail and gives a sharp repeated chip, look for the cat.\n\nThis is why the ethogram describes the body. If you write 'she was happy', nobody can check it. If you write 'tail up, walked to the person, rubbed cheek on leg', a second watcher can see the same thing and agree, and then the two of you can test what it means by seeing what happens next.",
+     "unit": "sci.animal-behaviour.animal-communication"
+    },
+    {
+     "type": "math",
+     "title": "From tally marks to a graph",
+     "text": "Your most common behaviour was {topName}, with {topCount} marks out of 10. Here is how one girl turned three days of marks into a picture. Yazhini watched a street dog she had named Karuppi from her balcony in Madurai, and collected 30 marks.",
+     "worked": [
+      {
+       "t": "Her tallies: lying 14, standing 5, walking 4, sniffing 4, scratching 2, barking 1. Check the total:",
+       "eq": "14 + 5 + 4 + 4 + 2 + 1 = 30"
+      },
+      {
+       "t": "Lying, as a fraction of all her marks:",
+       "eq": "14 out of 30 = 7 out of 15, a little under half"
+      },
+      {
+       "t": "Barking, the behaviour everyone complains about:",
+       "eq": "1 out of 30"
+      },
+      {
+       "t": "In a bar graph each behaviour gets a bar as tall as its tally. The tallest bar is the commonest behaviour. You can see the whole day in one look."
+      }
+     ],
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M16 64L112 64M16 64L16 12"
+       ],
+       [
+        "fill",
+        "M20 22H31V64H20ZM35 49H46V64H35ZM50 52H61V64H50ZM65 52H76V64H65ZM80 58H91V64H80ZM95 61H106V64H95Z"
+       ]
+      ],
+      "text": [
+       [
+        25.5,
+        72,
+        "lie"
+       ],
+       [
+        40.5,
+        72,
+        "stand"
+       ],
+       [
+        55.5,
+        72,
+        "walk"
+       ],
+       [
+        70.5,
+        72,
+        "sniff"
+       ],
+       [
+        85.5,
+        72,
+        "itch"
+       ],
+       [
+        100.5,
+        72,
+        "bark"
+       ],
+       [
+        25.5,
+        18,
+        "14"
+       ],
+       [
+        100.5,
+        58,
+        "1"
+       ]
+      ],
+      "caption": "A bar graph of thirty tally marks for one street dog. Lying is the tallest bar at 14. Standing 5, walking 4, sniffing 4, scratching 2 and barking 1."
+     },
+     "ask": [
+      {
+       "q": "Draw a bar graph of your own tallies. Which bar is tallest? Which behaviour did you expect to be common that turned out rare?",
+       "a": "Every animal gives a different graph. Resting is the tallest bar for most dogs and cats. Feeding and walking are often tallest for pigeons and crows.",
+       "hint": "One bar for each row, one square of height for each mark."
+      },
+      {
+       "q": "Why did you look up at set moments, and not just note down whatever caught your eye?",
+       "a": "Because exciting things catch the eye. If you wrote only what you noticed, your page would be full of barking and chasing and you would miss the long quiet stretches. Looking at set moments gives every behaviour a fair chance to be counted.",
+       "hint": "Which behaviours would you never notice?"
+      },
+      {
+       "q": "In 10 marks you saw 'lying' 6 times. What fraction is that? If you had made 60 marks and the pattern held, how many would be 'lying'?",
+       "a": "6 out of 10 is three fifths. Six times as many marks: 6 × 6 = 36.",
+       "hint": "60 is six lots of 10."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Jeanne Altmann",
+     "when": "Born 1940; her paper on sampling was published in 1974",
+     "where": "Amboseli, Kenya, and the USA",
+     "text": "Jeanne Altmann studied mathematics before she studied baboons. When she began watching animals in the 1960s she saw a problem. Each scientist recorded behaviour in their own way, mostly by writing down whatever seemed interesting, so results could not be compared and the quiet animals were left out. Mothers and infants, in particular, had hardly been studied, because the big fighting males drew every eye. In 1974 she published a paper setting out fair ways to sample, including the one you used today: look at set moments and record what you see. It became one of the most used papers in the whole study of animal behaviour. The baboon study she helped to found at Amboseli in 1971 is still running.",
+     "credit": "The Amboseli records have been kept day by day for decades by Kenyan field researchers, whose names appear on few of the famous papers."
+    },
+    {
+     "type": "open",
+     "q": "Does an alarm call work like a word, with a meaning, or is it a feeling that leaks out?",
+     "views": [
+      {
+       "who": "Dorothy Cheney and Robert Seyfarth, who studied vervet monkeys in Kenya from the late 1970s",
+       "view": "Vervets give different calls for a leopard, an eagle and a snake, and the listeners do the right thing for each: climb, look up, or stand and search the grass. That is close to what words do."
+      },
+      {
+       "who": "Drew Rendall and Michael Owren",
+       "view": "A call may work by acting directly on the listener's nerves and feelings, as a scream does on yours, without carrying a meaning the way a word does. We should not assume animal signals are a simple form of human language."
+      },
+      {
+       "who": "Many researchers now",
+       "view": "Both happen, in different animals and different calls, and working out which is which for each kind of animal is a large part of the work still to be done."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "measure",
+     "prompt": "Copy your ethogram into your book as a table: the name of each behaviour, what the body does, and your tally. Draw the bar graph under it. Finish with one sentence beginning 'Most of the time…' and one beginning 'A signal I saw was…, and what happened next was…'."
+    }
+   ]
+  },
+  {
+   "id": "learn",
+   "n": 6,
+   "title": "Born knowing, and learning",
+   "question": "Nobody taught the kitten to wash her face. So how does she know?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A newborn puppy, with eyes and ears still shut, crawls to his mother and finds milk. A kitten a few weeks old licks a paw and wipes her face, though nobody showed her how. But the same puppy has to learn his name, where the water bowl is, and which people are kind. Some of what an animal does is there from the start. Some is learned. Most turns out to be both at once.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "soft",
+        "M8 14H56V66H8Z"
+       ],
+       [
+        "soft",
+        "M64 14H112V66H64Z"
+       ],
+       [
+        "fill",
+        "M20.8 52A11.2 4 0 1 0 43.2 52A11.2 4 0 1 0 20.8 52ZM40.3 51.2A3.7 3.7 0 1 0 47.7 51.2A3.7 3.7 0 1 0 40.3 51.2ZM45.3 52.4A2.7 1.6 0 1 0 50.7 52.4A2.7 1.6 0 1 0 45.3 52.4ZM41.6 48.8L42.8 44.4L45.2 48ZM21.6 52.8L15.2 54.8L21.6 55.2Z"
+       ],
+       [
+        "dark",
+        "M78.4 46.8A9.6 4.8 0 1 0 97.6 46.8A9.6 4.8 0 1 0 78.4 46.8ZM95.2 40.4A4 4 0 1 0 103.2 40.4A4 4 0 1 0 95.2 40.4ZM100.7 41.6A2.9 1.8 0 1 0 106.5 41.6A2.9 1.8 0 1 0 100.7 41.6ZM96.4 38L97.6 32.4L100.4 37.2ZM80.4 48.4L80.4 58L82.8 58L82.8 48.4ZM93.2 48.4L93.2 58L95.6 58L95.6 48.4ZM80 44.4L73.6 35.6L78.8 47.2Z"
+       ],
+       [
+        "red",
+        "M101.6 34A2.4 2.4 0 1 0 106.4 34A2.4 2.4 0 1 0 101.6 34Z"
+       ]
+      ],
+      "text": [
+       [
+        32,
+        24,
+        "born knowing"
+       ],
+       [
+        88,
+        24,
+        "learned"
+       ],
+       [
+        32,
+        74,
+        "finds milk"
+       ],
+       [
+        88,
+        74,
+        "comes when called"
+       ]
+      ],
+      "caption": "Two boxes. In the left box, named born knowing, a tiny puppy lies down. In the right box, named learned, a grown dog walks towards something."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Teach one small thing, kindly, and count",
+     "need": "Choose one. With your own dog or cat: tiny pieces of their usual food. With no pet: a mirror, a pencil and paper, and a timer. Or: a shallow bowl of water and a week.",
+     "steps": [
+      {
+       "t": "With your own animal: choose something small and new, such as touching their nose to your open palm. Hold your palm near their nose. The instant the nose touches, say 'yes' and give one tiny piece of food. Do 5 tries, then stop. Do 5 more later in the day and 5 the next day. Each time, count how many tries got a touch within five seconds."
+      },
+      {
+       "t": "Never push, pull or scold. If your animal walks away, the lesson is over. They decide."
+      },
+      {
+       "t": "With no pet, test the animal you know best: yourself. Draw a five-pointed star. Stand a mirror behind the paper, hide your hand from direct view with a book, and trace the star while looking only in the mirror. Time five tries.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M30 44H90V74H30Z"
+         ],
+         [
+          "soft",
+          "M30 6H90V36H30Z"
+         ],
+         [
+          "cut",
+          "M60 48L63 56L72 56L65 61L68 70L60 64L52 70L55 61L48 56L57 56Z"
+         ],
+         [
+          "thin",
+          "M60 32L63 24L72 24L65 19L68 10L60 16L52 10L55 19L48 24L57 24Z"
+         ]
+        ],
+        "text": [
+         [
+          104,
+          20,
+          "mirror"
+         ],
+         [
+          104,
+          60,
+          "paper"
+         ],
+         [
+          16,
+          20,
+          "look here"
+         ]
+        ],
+        "caption": "A star drawn on paper with a mirror standing behind it. The star appears upside down in the mirror. The child looks only at the mirror while tracing."
+       }
+      },
+      {
+       "t": "Or teach your street: put a shallow bowl of clean water in the same place at the same time each day for a week. For fifteen minutes each day, count who comes. Do more come on day 7 than on day 1?"
+      }
+     ],
+     "record": [
+      {
+       "k": "first",
+       "label": "First go (touches out of 5, or seconds for the star, or visitors on day 1)",
+       "unit": ""
+      },
+      {
+       "k": "last",
+       "label": "Last go (touches out of 5, or seconds, or visitors on the last day)",
+       "unit": ""
+      }
+     ],
+     "safety": "Train only your own animal. Never hold out food in your hand to an animal you do not know. A water bowl is safe for everyone: wash and refill it every day so that mosquitoes cannot breed in it."
+    },
+    {
+     "type": "predict",
+     "q": "In 1898 Edward Thorndike put a hungry cat in a box with a latch she could open. The first time, she got out by accident after a long struggle. What happened over the next tries?",
+     "options": [
+      "From the second try she opened it at once, as if she had understood",
+      "She got out a little faster each time, with ups and downs, over many tries",
+      "She never got any faster"
+     ],
+     "answer": 1,
+     "why": "The useless moves dropped away bit by bit and the move that worked came sooner. Thorndike drew the times as a line that falls gradually: the first learning curve. If you chose the first answer, sudden understanding does happen too, in people and other animals. It is just not what Thorndike's cats showed."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Number of tries so far",
+      "min": 1,
+      "max": 30,
+      "start": 1,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         1,
+         3
+        ],
+        "say": "The cat pushes, scratches and bites at everything. The latch opens by accident. A long time in the box."
+       },
+       {
+        "at": [
+         4,
+         10
+        ],
+        "say": "Some useless moves have dropped away. The time is shorter on most tries, but it jumps up again now and then."
+       },
+       {
+        "at": [
+         11,
+         20
+        ],
+        "say": "She goes to the latch side of the box soon after the door shuts. Short times on nearly every try."
+       },
+       {
+        "at": [
+         21,
+         30
+        ],
+        "say": "Straight to the latch. The time hardly changes now. The curve has flattened: there is little left to learn about this box."
+       }
+      ]
+     },
+     "do": "Slide slowly from the first try to the thirtieth.",
+     "see": "Learning by trying is fast at first and then slows. The biggest gains come early. Your star tracing, your animal's nose touch and the birds finding your water bowl follow the same kind of curve. A bad day in the middle is part of the curve and does not mean the learning has been lost."
+    },
+    {
+     "type": "know",
+     "title": "Ways of learning",
+     "text": "Your own count went from {first} on the first go to {last} on the last. That change is learning, and there is more than one kind.\n\nLearning by results. An animal does something, and something good or bad follows. What brought a good result is done more often. This is what Thorndike's cats did and what you did with the nose touch.\n\nLearning by linking. Two things keep arriving together until the first comes to stand for the second. Around 1900 the Russian scientist Ivan Pavlov found that dogs who always heard a certain sound before food began to drool at the sound alone. Your cat who runs at the sound of the fridge door, and your dog who dances when you pick up the lead, have made links of this kind.\n\nLearning by watching. Puppies watch their mother and kittens watch theirs. A dog who lives with an older dog learns the rules of the house faster.\n\nGetting used to things. An animal stops reacting to what turns out not to matter, like the crow who stopped minding you in session 1.\n\nStreet dogs, with no lessons from anyone, learn people very well. In 2020 Debottam Bhattacharjee, Anindita Bhadra and their team at IISER Kolkata tested 160 free-living dogs in Indian towns. A stranger pointed at one of two covered bowls. Many of the dogs who came forward followed the pointing finger to the right bowl, though nobody had ever trained them.\n\nHow you teach matters. In 2020 Ana Catarina Vieira de Castro and colleagues in Portugal compared dogs from schools that used rewards with dogs from schools that used shouting and jerks on the lead. The dogs trained with punishment showed more signs of stress, during training and afterwards. Reward what you want to see more of. Never hit and never frighten.",
+     "unit": "sci.animal-behaviour.animal-learning"
+    },
+    {
+     "type": "know",
+     "title": "Born knowing, and why it is never the whole story",
+     "text": "Some behaviour needs no lesson. A newborn mammal searches for milk and sucks. A spider spins her first web without ever having seen one. A baby turtle digs up out of the sand and heads for the sea. Behaviour of this kind is often called instinct. It is passed from parents to young through the genes, which you will meet in session 10.\n\nSome young birds follow the first large moving thing they see after hatching, and from then on treat that someone or something as their mother. Douglas Spalding described this in chicks in 1873, and Konrad Lorenz made it famous in the 1930s when a brood of goslings followed him.\n\nBut born knowing and learning are tangled together. A kitten is born wanting to chase and pounce. What she pounces on is learned. Around 1930 the Chinese scientist Zing-Yang Kuo raised kittens in different ways: some with a mother who hunted rats, some alone, and some sharing a cage with a rat from the start. Most kittens who watched their mother hunt became rat hunters. Kittens raised with a rat as a companion almost never harmed rats of that kind. Kuo argued that calling a behaviour 'instinct' explains nothing. The real question is how it grows.\n\nThere is also a time for learning. John Paul Scott and John Fuller, in work published in 1965, found that puppies have a stretch of weeks early in life, from about three weeks old to about twelve, when meeting gentle people and other animals shapes how they treat them for good. A puppy who is handled kindly then grows into a dog who trusts people. This is why puppies and kittens should stay with their mother and litter for the first two months, and meet the world gently.",
+     "unit": "sci.animal-behaviour.born-knowing"
+    },
+    {
+     "type": "people",
+     "who": "Marian Breland Bailey",
+     "when": "1920 to 2001; 'The Misbehavior of Organisms' was published in 1961",
+     "where": "Minnesota and Arkansas, USA",
+     "text": "Marian Breland Bailey was a student of B. F. Skinner, the best-known scientist of reward learning. In the 1940s she and Keller Breland left the university and set up a company that trained animals using rewards alone, at a time when most trainers relied on force. Over the years they trained thousands of animals of well over a hundred kinds, from chickens to dolphins. Along the way they noticed something the laboratory had missed. A raccoon who was rewarded for putting coins in a box began rubbing the coins together, as raccoons do with food, and would not let go. Pigs started rooting the coins along the ground. What these animals were born doing kept pushing through what they had learned. The Brelands wrote this up in 1961, and it changed how scientists think about learning: no animal is a blank page.",
+     "credit": "Skinner is the name in most textbooks. The gentle reward training used with pets today owes at least as much to Marian Breland Bailey, and to Karen Pryor, who spread it to dog owners."
+    },
+    {
+     "type": "open",
+     "q": "Is a dog's friendliness something they are born with, or something they learn?",
+     "views": [
+      {
+       "who": "Lyudmila Trut and Dmitry Belyaev, who bred foxes in Siberia from 1959",
+       "view": "By choosing the calmest foxes in each generation as parents, they had foxes who sought out people within a few dozen generations. So tameness can be inherited."
+      },
+      {
+       "who": "John Paul Scott and John Fuller (1965)",
+       "view": "A puppy of any breed who meets no people during the early weeks grows up fearful of them. So experience can decide it."
+      },
+      {
+       "who": "Zing-Yang Kuo",
+       "view": "Asking 'born or learned?' is the wrong question. Every behaviour grows out of a body with a history, in a particular place. You cannot divide one animal's friendliness into a born part and a learned part, any more than you can say how much of a rectangle's area is due to its length."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "write",
+     "prompt": "Rule a page into two columns: 'Born knowing' and 'Learned'. Put in everything you can think of that your focal animal does. Leave a third space at the bottom called 'Both, or not sure', and expect it to fill up. Then draw your own learning curve from today as a line of dots, one for each try."
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "n": 7,
+   "title": "Teeth, gut and a growing body",
+   "question": "Why can a cow live on grass, when a cat cannot?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Wait for a yawn. A cat's yawn shows long pointed teeth at the corners and jagged teeth behind them, like a row of small blades. A cow's or a goat's mouth shows broad flat teeth, and the jaw swings sideways as she chews. A crow has no teeth at all. Now feel your own with your tongue: flat cutters at the front, a point at each corner, broad grinders behind. A mouth tells you what its owner eats.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "soft",
+        "M6 40L36 40L36 45L6 45Z"
+       ],
+       [
+        "paper",
+        "M8 40L10.8 31L13.6 40ZM13.6 40L16.4 35L19.2 40ZM19.2 40L22 35L24.8 40ZM24.8 40L27.6 35L30.4 40ZM30.4 40L33.2 35L36 40Z"
+       ],
+       [
+        "soft",
+        "M45 40L75 40L75 45L45 45Z"
+       ],
+       [
+        "paper",
+        "M46 36H51V40H46ZM52 36H57V40H52ZM58 36H63V40H58ZM64 36H69V40H64ZM70 36H75V40H70Z"
+       ],
+       [
+        "soft",
+        "M84 40L114 40L114 45L84 45Z"
+       ],
+       [
+        "paper",
+        "M85 40L85 35L89 35L89 40ZM91 40L93.5 33L96 40ZM98 36H103V40H98ZM104 36H109V40H104ZM109.5 36H113.5V40H109.5Z"
+       ]
+      ],
+      "text": [
+       [
+        21,
+        56,
+        "cat: blades"
+       ],
+       [
+        60,
+        56,
+        "cow: grinders"
+       ],
+       [
+        99,
+        56,
+        "you: a mix"
+       ],
+       [
+        21,
+        64,
+        "slice meat"
+       ],
+       [
+        60,
+        64,
+        "grind grass"
+       ],
+       [
+        99,
+        64,
+        "both"
+       ]
+      ],
+      "caption": "Three lower jaws side by side. The cat's teeth are all pointed. The cow's teeth are all flat blocks. The human's are a mix: a flat cutter, a point and flat grinders."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Read a mouth, and weigh a body",
+     "need": "A mirror, clean hands, a piece of raw carrot, a timer. For the weighing: bathroom scales, and your own animal if you have one. If not, a bean seed, a pot of soil and a ruler.",
+     "steps": [
+      {
+       "t": "At the mirror, count your teeth. How many are flat cutters, how many are points, how many are broad grinders? Now bite off and chew a piece of carrot slowly. Which teeth cut it? Which crush it? Does your lower jaw move sideways?"
+      },
+      {
+       "t": "Watch an animal eat or chew, from where you are. A cow or goat chewing: count the chews in one minute, and watch which way the jaw moves. A dog or cat eating: does the jaw move sideways at all? A crow or pigeon: how do they manage without teeth?"
+      },
+      {
+       "t": "Weigh your own animal, if you have one and they are calm about being held. Stand on the scales alone and note your weight. Then stand on the scales holding them. Take the first number from the second. Do this on the same day each week for four weeks.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "soft",
+          "M40 62H80V70H40Z"
+         ],
+         [
+          "fill",
+          "M54 16A6 6 0 1 0 66 16A6 6 0 1 0 54 16ZM53 24L67 24L69 50L51 50ZM53 50H58V62H53ZM62 50H67V62H62Z"
+         ],
+         [
+          "dark",
+          "M51 36A9 5 0 1 0 69 36A9 5 0 1 0 51 36ZM66.6 32A3.4 3.4 0 1 0 73.4 32A3.4 3.4 0 1 0 66.6 32Z"
+         ]
+        ],
+        "text": [
+         [
+          98,
+          30,
+          "you + animal"
+         ],
+         [
+          98,
+          38,
+          "minus you"
+         ],
+         [
+          98,
+          46,
+          "= animal"
+         ],
+         [
+          60,
+          78,
+          "scales"
+         ]
+        ],
+        "caption": "A child stands on bathroom scales holding a small animal in their arms. The animal's weight is the weight of both together minus the child's weight alone."
+       }
+      },
+      {
+       "t": "With no pet, plant a bean seed today. From the day the shoot appears, measure its height in centimetres every second day for two weeks. You will use the numbers the same way."
+      }
+     ],
+     "record": [
+      {
+       "k": "myTeeth",
+       "label": "My teeth, counted",
+       "unit": "teeth"
+      },
+      {
+       "k": "chews",
+       "label": "Chews in one minute (cow, goat, or me with carrot)",
+       "unit": ""
+      },
+      {
+       "k": "weight",
+       "label": "My animal's weight today (or my bean's height)",
+       "unit": ""
+      }
+     ],
+     "safety": "Never put your fingers near an animal's mouth to look at teeth, and never go close to an animal who is eating. Even a gentle dog may guard food. Watch from a distance. Only pick up your own animal, and only if they are calm about it."
+    },
+    {
+     "type": "predict",
+     "q": "A dog or a cat cannot move the lower jaw from side to side as you and a cow can. Why might that be?",
+     "options": [
+      "They do not chew enough to need it",
+      "Their jaw joint is a tight hinge, so the side teeth slide past each other like scissor blades",
+      "They have weak jaw muscles"
+     ],
+     "answer": 1,
+     "why": "Scissors only cut if the two blades are held tight against each other. A cat's or dog's jaw joint allows up and down and almost nothing else, which keeps the big slicing teeth at the side in line. A cow's jaw joint is loose, so the flat teeth can grind across each other like two stones. Your jaw is in between."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "lever",
+      "load": [
+       1,
+       10,
+       6
+      ],
+      "pivot": [
+       0.1,
+       0.9,
+       0.5
+      ]
+     },
+     "do": "Think of the bar as a lower jaw. The pivot is the jaw joint, the load is a hard bone or a nut, and the push is the jaw muscle. Slide the pivot towards the load, then away from it.",
+     "see": "The closer the load is to the pivot, the less push is needed to shift it. In a jaw this means a bite is strongest at the back, near the joint. That is why a dog turns their head to carry a bone to the side teeth, why a cat chews with her head tilted, and why you crack something hard with your back teeth and never your front ones."
+    },
+    {
+     "type": "know",
+     "title": "A body fits the food",
+     "text": "Mammal teeth come in four kinds: incisors at the front for cutting, canines at the corners for holding and tearing, and premolars and molars behind for slicing or grinding. You counted {myTeeth} of your own. A grown human has up to 32, a grown cat 30 and a grown dog 42.\n\nA cat is built to eat other animals and little else. Her side teeth are blades, her gut is short, and her body cannot make certain things she needs, such as a substance called taurine, so she must get them from meat. Cats cannot even taste sweetness: in 2005 Xia Li and colleagues found that the gene for the sweet sensor on the tongue is broken in cats.\n\nA dog is more of an all-rounder, with some flat grinding surface on the back teeth and a gut that copes with cooked grain. A cow eats only plants. She has no upper front teeth, just a tough pad that the lower teeth press grass against. Grass is very hard to break down, and no mammal can do it alone. The first and largest of the four chambers of a cow's stomach, the rumen, holds a vast community of microbes who can. The cow brings food back up and chews it a second time, which is the slow sideways chewing you counted, to give the microbes more surface to work on. Then she lives on what the microbes make and, further along, on the microbes themselves.\n\nA rabbit's front teeth never stop growing and are worn down by gnawing. A crow or a hen swallows food whole, and a muscular pouch called the gizzard grinds it, sometimes helped by swallowed grit.\n\nBecause bodies differ, a food that is good for you can harm someone else. For dogs, chocolate, grapes and raisins, onions and garlic are poisonous, and so is the sweetener xylitol. Onions and garlic harm cats too. Many grown cats and dogs cannot digest milk well and get an upset stomach from it. Cooked bones splinter. If you live with an animal, ask the vet for the full list.",
+     "unit": "sci.animals.animal-bodies"
+    },
+    {
+     "type": "math",
+     "title": "A growth chart, and food for each kilogram",
+     "text": "A list of weights is hard to read. A line graph shows growth at a glance: weeks along the bottom, kilograms up the side, a dot for each weighing, and a line joining the dots. Your first number is {weight}. Here is a made-up puppy, Minnal, to show the method.\n\nThe food sum below also uses a made-up round number. The real amount depends on the food, the animal's age and how active they are. Read the packet or ask the vet.",
+     "worked": [
+      {
+       "t": "Minnal's weight at 8, 10, 12, 14 and 16 weeks old: 3.0, 4.1, 5.2, 6.2 and 7.1 kilograms. Her gain from week 8 to week 16:",
+       "eq": "7.1 − 3.0 = 4.1 kg in 8 weeks"
+      },
+      {
+       "t": "On average each week:",
+       "eq": "4.1 ÷ 8 = about 0.5 kg a week"
+      },
+      {
+       "t": "Her gains for each two weeks were 1.1, 1.1, 1.0 and 0.9. They are slowly getting smaller. On the graph, the line is beginning to bend over."
+      },
+      {
+       "t": "Suppose the vet says a dog needs 20 grams of a certain food each day for every kilogram she weighs. For a dog of 12 kilograms:",
+       "eq": "20 × 12 = 240 grams a day"
+      },
+      {
+       "t": "Given as two meals:",
+       "eq": "240 ÷ 2 = 120 grams each"
+      },
+      {
+       "t": "'20 grams for every kilogram' is a ratio. When the weight doubles, the food doubles."
+      }
+     ],
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M18 66L112 66M18 66L18 10"
+       ],
+       [
+        "cut",
+        "M24 48L44 39.2L64 30.4L84 22.4L104 15.2"
+       ],
+       [
+        "dark",
+        "M22.4 48A1.6 1.6 0 1 0 25.6 48A1.6 1.6 0 1 0 22.4 48ZM42.4 39.2A1.6 1.6 0 1 0 45.6 39.2A1.6 1.6 0 1 0 42.4 39.2ZM62.4 30.4A1.6 1.6 0 1 0 65.6 30.4A1.6 1.6 0 1 0 62.4 30.4ZM82.4 22.4A1.6 1.6 0 1 0 85.6 22.4A1.6 1.6 0 1 0 82.4 22.4ZM102.4 15.2A1.6 1.6 0 1 0 105.6 15.2A1.6 1.6 0 1 0 102.4 15.2Z"
+       ]
+      ],
+      "text": [
+       [
+        24,
+        74,
+        "8"
+       ],
+       [
+        44,
+        74,
+        "10"
+       ],
+       [
+        64,
+        74,
+        "12"
+       ],
+       [
+        84,
+        74,
+        "14"
+       ],
+       [
+        104,
+        74,
+        "16 weeks"
+       ],
+       [
+        30,
+        56,
+        "3.0 kg"
+       ],
+       [
+        96,
+        10,
+        "7.1 kg"
+       ]
+      ],
+      "caption": "A line graph of a puppy's weight. It rises from 3.0 kilograms at 8 weeks old to 7.1 kilograms at 16 weeks, climbing a little less steeply towards the end."
+     },
+     "ask": [
+      {
+       "q": "If Minnal went on gaining about 0.5 kg a week, what would she weigh at 20 weeks? Why might the real number be lower?",
+       "a": "7.1 + 4 × 0.5 = 9.1 kg. Her gains are already shrinking, and growth slows as an animal nears adult size, so the real number is likely to be a little less.",
+       "hint": "Four more weeks at 0.5 kg each."
+      },
+      {
+       "q": "At 20 grams for each kilogram, how much food a day for a cat-sized animal of 4 kg? For a big dog of 30 kg?",
+       "a": "20 × 4 = 80 grams. 20 × 30 = 600 grams.",
+       "hint": "Multiply 20 by the weight."
+      },
+      {
+       "q": "In real life a small animal needs more food for each kilogram of body than a large one. A mouse eats a far larger share of her own weight each day than an elephant does of his. Can you think why?",
+       "a": "A small body has a lot of skin for its size and loses heat fast, so it must burn food faster to stay warm. You will meet this again in the next session, in the heartbeat.",
+       "hint": "Which cools faster, a spoonful of hot sambar or a potful?"
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Sosamma Iype",
+     "when": "From the 1980s; honoured with the Padma Shri in 2022",
+     "where": "Thrissur, Kerala",
+     "text": "The Vechur cow of Kerala is one of the smallest kinds of cattle in the world, under a metre tall at the shoulder. She needs little fodder, copes with heat and heavy rain, and gives rich milk. By the 1980s she had almost vanished, because for decades farmers had been encouraged to cross local cows with large foreign breeds who give more milk. Sosamma Iype, a professor of animal breeding, and her students went from village to village searching, and found only a handful. They built up a herd, cow by cow, and persuaded farmers to keep the breed going. For years she faced doubt, and accusations that were later shown to be false. The breed is no longer on the edge of vanishing.",
+     "credit": "The work depended on her students, who did the searching, and on the few farmers who had quietly kept their small cows when they were told to give them up."
+    },
+    {
+     "type": "open",
+     "q": "Can a dog or a cat be fed well without meat?",
+     "views": [
+      {
+       "who": "Veterinary nutrition scientists in general",
+       "view": "Cats must have certain nutrients that occur naturally only in animal flesh. Without them cats go blind or their hearts fail. A cat's food must supply these, and a home-made meatless diet does not."
+      },
+      {
+       "who": "The veterinary researcher Andrew Knight and colleagues",
+       "view": "In surveys published from 2022, people who fed their dogs and cats carefully made commercial meatless foods reported health as good as, or better than, others reported. They argue such foods can work if properly made."
+      },
+      {
+       "who": "The British Veterinary Association, in a 2024 statement",
+       "view": "It is possible to feed a dog a well-made plant-based diet, but long-term evidence is still thin, owners' reports are not the same as health checks, and for cats the caution remains."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "measure",
+     "prompt": "Start a growth chart: weeks (or days, for a bean) along the bottom and weight (or height) up the side. Put in today's dot and add one each time you measure. On the facing page draw three mouths: yours, a meat-eater's and a plant-eater's, and write under each what the teeth are for."
+    }
+   ]
+  },
+  {
+   "id": "breath",
+   "n": 8,
+   "title": "Breath and heartbeat",
+   "question": "Why does a small animal's heart race, and a big one's go slowly?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at an animal who is asleep. The side of the chest rises and falls, slowly and evenly. After a run in the heat the same dog breathes fast with the mouth open and the tongue out. In an aquarium, a fish opens and closes her mouth all day while the flaps behind her head move in time. Everybody who is alive is moving something in and out. Today you count it, gently, and compare it with your own.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "fill",
+        "M33 48.5A21 7.5 0 1 0 75 48.5A21 7.5 0 1 0 33 48.5ZM69.6 47A6.9 6.9 0 1 0 83.4 47A6.9 6.9 0 1 0 69.6 47ZM78.9 49.2A5.1 3 0 1 0 89.1 49.2A5.1 3 0 1 0 78.9 49.2ZM72 42.5L74.2 34.2L78.8 41ZM34.5 50L22.5 53.8L34.5 54.5Z"
+       ],
+       [
+        "thin",
+        "M8 56L112 56"
+       ],
+       [
+        "red",
+        "M52 38L52 26M53.2 28.3L52 26L50.8 28.3"
+       ],
+       [
+        "red",
+        "M60 26L60 38M58.8 35.7L60 38L61.2 35.7"
+       ]
+      ],
+      "text": [
+       [
+        56,
+        18,
+        "rise and fall = one breath"
+       ],
+       [
+        56,
+        68,
+        "count from where you are"
+       ]
+      ],
+      "caption": "A dog asleep on the ground. Two arrows over the chest, one up and one down, show that one rise and one fall together make one breath."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Count breaths, gently",
+     "need": "A clock or timer that shows seconds, your notebook, a partner. An animal who is resting: your own, or a dog or cat asleep in the shade seen from a distance, a cow lying down, or a fish in a tank.",
+     "steps": [
+      {
+       "t": "Begin with yourself. Sit quietly for two minutes. Your partner watches your chest and counts your breaths for 30 seconds without telling you when (people breathe oddly when they know they are being counted). Double the number."
+      },
+      {
+       "t": "Find your pulse: two fingers on the inside of your wrist, below the thumb. Count the beats for 15 seconds and multiply by 4."
+      },
+      {
+       "t": "Now the animal. Wait until they are asleep or lying calmly, not panting and not purring. Stay where you are. Watch the side of the chest and count the rises for 30 seconds. Double it. Do this three times and keep the middle number. For a fish, count the movements of the gill cover."
+      },
+      {
+       "t": "Jump on the spot for one minute. Count your own breaths for 30 seconds and your pulse for 15 seconds again."
+      }
+     ],
+     "record": [
+      {
+       "k": "myBreaths",
+       "label": "My breaths in a minute, resting",
+       "unit": ""
+      },
+      {
+       "k": "myPulse",
+       "label": "My pulse in a minute, resting",
+       "unit": ""
+      },
+      {
+       "k": "animalBreaths",
+       "label": "My animal's breaths in a minute, resting",
+       "unit": ""
+      },
+      {
+       "k": "myBreathsAfter",
+       "label": "My breaths in a minute after jumping",
+       "unit": ""
+      }
+     ],
+     "safety": "Let a sleeping animal sleep. Never touch or lean over an animal who is asleep: even your own may startle and snap. Count from a distance. If your own animal's sleeping breaths stay above about 30 a minute over several counts, tell a grown-up, because vets ask people to watch for this."
+    },
+    {
+     "type": "predict",
+     "q": "A dog pants hard after running in the sun. What is the panting mainly for?",
+     "options": [
+      "To take in extra oxygen",
+      "To cool down: water drying from the tongue and mouth carries heat away",
+      "To show that they enjoyed the run"
+     ],
+     "answer": 1,
+     "why": "You cool down by sweating over your whole skin. A dog has sweat glands only in a few places, such as the paw pads, and a coat on top. So a dog moves air quickly over the wet tongue and mouth, and as the water dries off it takes heat with it. If you chose oxygen, that is why you breathe hard after running, so it was a sensible guess. This is also why a dog must never be left in a parked car or tied in the sun, and why water and shade matter so much in summer."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Body size, from the smallest to the largest",
+      "min": 0,
+      "max": 100,
+      "start": 40,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         0,
+         10
+        ],
+        "say": "A mouse, about 25 grams. The heart beats roughly 500 to 700 times a minute, too fast to count by touch."
+       },
+       {
+        "at": [
+         11,
+         30
+        ],
+        "say": "A cat, about 4 kilograms. Roughly 140 to 220 beats a minute at rest."
+       },
+       {
+        "at": [
+         31,
+         45
+        ],
+        "say": "A small dog, about 8 kilograms. Roughly 90 to 140 beats a minute."
+       },
+       {
+        "at": [
+         46,
+         60
+        ],
+        "say": "A child or a large dog, about 30 kilograms. Roughly 70 to 110 beats a minute."
+       },
+       {
+        "at": [
+         61,
+         80
+        ],
+        "say": "A cow, about 400 kilograms. Roughly 50 to 80 beats a minute."
+       },
+       {
+        "at": [
+         81,
+         100
+        ],
+        "say": "An elephant, about 4,000 kilograms. Roughly 25 to 35 beats a minute: one slow beat about every two seconds."
+       }
+      ]
+     },
+     "do": "Slide from the mouse to the elephant. At each stop, tap the beat on the table with a finger, as fast or as slow as the number says.",
+     "see": "The bigger the body, the slower the resting heart. The same pattern holds for breathing. These figures are rough: every animal's heart speeds up and slows down through the day, and individuals differ.",
+     "wish": "Draw a heart that beats at the rate shown, beside an outline of the animal, growing with the slider (mouse, cat, small dog, child, cow, elephant). Let the child tap along, and show how close their tapping is to the real rate."
+    },
+    {
+     "type": "know",
+     "title": "Air in, oxygen round",
+     "text": "Every cell in an animal's body needs oxygen to release the energy in food, and every cell gives off carbon dioxide as waste. Breathing and the heartbeat are the delivery service.\n\nIn you, and in a dog, a cat or a cow, a sheet of muscle under the lungs, the diaphragm, pulls down, and air is drawn in. In the lungs the air reaches millions of tiny thin-walled pockets wrapped in fine blood vessels. Oxygen passes across into the blood, and carbon dioxide passes out. The heart, a pump made of muscle, sends the blood round the body and back again.\n\nYou counted {myBreaths} breaths a minute for yourself at rest and {animalBreaths} for your animal. A resting or sleeping dog or cat usually takes somewhere between 15 and 30. After you jumped, your number went up to {myBreathsAfter}: your muscles were asking for more.\n\nOther bodies solve the same problem in other ways. A fish takes water in at the mouth and pushes it out over the gills, thin red fringes rich in blood, which take up the oxygen dissolved in the water. Warm water holds less oxygen than cool water. So a fish in a small bowl in a warm room may be short of breath, and fish gasping at the surface need help at once. A bird's lungs have air flowing through them in one direction, with air sacs working as bellows, and take up oxygen so well that bar-headed geese fly over the Himalaya on their way to and from India. An ant has no lungs: air enters through small openings along the sides of the body and travels through fine tubes straight to where it is needed. A frog takes in part of her oxygen through her skin.\n\nHow blood passes through the lungs was worked out long before most schoolbooks say. In Cairo, around 1242, the doctor Ibn al-Nafis wrote that blood must travel from the right side of the heart through the lungs to the left side, and cannot seep through the wall between them as everyone then taught. You will read more about him below.",
+     "unit": "sci.body.heart-blood-breath"
+    },
+    {
+     "type": "math",
+     "title": "Half a minute, a minute, a day",
+     "text": "Counting for part of a minute and multiplying saves time and disturbs the animal less. 30 seconds is half a minute, so multiply by 2. 15 seconds is a quarter, so multiply by 4.",
+     "worked": [
+      {
+       "t": "Nila counted 11 breaths in 30 seconds for her sleeping dog.",
+       "eq": "11 × 2 = 22 breaths a minute"
+      },
+      {
+       "t": "She counted 23 of her own pulse beats in 15 seconds.",
+       "eq": "23 × 4 = 92 beats a minute"
+      },
+      {
+       "t": "Her dog's breaths in one hour:",
+       "eq": "22 × 60 = 1,320"
+      },
+      {
+       "t": "And in one day, if the rate stayed the same:",
+       "eq": "1,320 × 24 = 31,680 breaths"
+      },
+      {
+       "t": "A mouse's heart at 600 beats a minute, in one hour:",
+       "eq": "600 × 60 = 36,000 beats"
+      },
+      {
+       "t": "An elephant's at 30 beats a minute, in one hour:",
+       "eq": "30 × 60 = 1,800 beats"
+      },
+      {
+       "t": "The mouse's heart beats this many times for each beat of the elephant's:",
+       "eq": "36,000 ÷ 1,800 = 20"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Work out your own breaths in a day from your resting count. Then your animal's.",
+       "a": "Your count for one minute × 60 × 24. For 20 breaths a minute that is 28,800 a day.",
+       "hint": "× 60 for an hour, then × 24 for a day."
+      },
+      {
+       "q": "You counted three times and got 20, 26 and 22. Which number do you keep, and why not the largest?",
+       "a": "22, the middle one. A single count can be thrown off by a sigh, a twitch or a miscount. The middle of three is steadier than any one of them.",
+       "hint": "Put them in order."
+      },
+      {
+       "q": "At 80 beats a minute, about how many times does a human heart beat in a year?",
+       "a": "80 × 60 × 24 × 365 = 42,048,000: about 42 million beats.",
+       "hint": "Minute to hour, hour to day, day to year."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Ibn al-Nafis",
+     "when": "About 1213 to 1288; he wrote about the heart and lungs around 1242",
+     "where": "Born near Damascus, Syria; worked in Cairo, Egypt",
+     "text": "For over a thousand years doctors followed the Greek physician Galen, who taught that blood passes from the right side of the heart to the left through tiny holes in the wall between them. Ibn al-Nafis, chief doctor at a great hospital in Cairo, wrote that this could not be so. The wall is thick and has no holes. The blood, he said, must go from the right side of the heart to the lungs, mix with air there, and return to the left side. He was right. In Europe the same idea was reached three centuries later, and William Harvey described the whole circulation of the blood in 1628.",
+     "credit": "Ibn al-Nafis's account lay unread in libraries and was only brought back to notice in 1924, when an Egyptian doctor, Muhyi al-Din al-Tatawi, found it in a manuscript while studying in Germany."
+    },
+    {
+     "type": "open",
+     "q": "Why do small animals with fast hearts usually have short lives, and big slow ones long lives?",
+     "views": [
+      {
+       "who": "Max Rubner, a German scientist, in 1908",
+       "view": "Each kind of mammal uses about the same amount of energy for each gram of body over a lifetime. The faster you burn, the sooner you are done. This became known as the 'rate of living' idea."
+      },
+      {
+       "who": "Researchers of ageing such as Steven Austad",
+       "view": "The pattern has too many exceptions to be the cause. Birds and bats have fast hearts and hot bodies, yet many live several times longer than mammals of their size. Humans live far longer than the pattern predicts."
+      },
+      {
+       "who": "Many biologists today",
+       "view": "Small animals are more likely to be eaten young, so bodies built to last are of less use to them. On this view, lifespan is shaped by danger more than by heartbeat. The question is not settled."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "measure",
+     "prompt": "Rule a table with three rows: 'Me, resting', 'Me, after jumping' and your animal's name. Give it two columns: breaths in a minute and heartbeats in a minute (leave the animal's heartbeat empty unless a vet has told you). Under the table, write one thing that surprised you."
+    }
+   ]
+  },
+  {
+   "id": "day",
+   "n": 9,
+   "title": "Sleep, dreams and a day in numbers",
+   "question": "What does she do all day, and what is happening when her paws twitch in her sleep?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A dog is asleep on her side. Her paws begin to paddle, her whiskers quiver, her eyelids flicker and she gives a small muffled bark. Then she is still again. Cats do it, and so do sleeping babies. People have always said 'she is chasing something in her dreams'. Today you will see how much of that is known. You will also find out how your animal divides up a whole day.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M32 38A28 28 0 1 0 88 38A28 28 0 1 0 32 38Z"
+       ],
+       [
+        "fill",
+        "M60 38L60 10A28 28 0 1 1 46 62.2Z"
+       ],
+       [
+        "soft",
+        "M60 38L46 62.2A28 28 0 0 1 32 38Z"
+       ],
+       [
+        "dark",
+        "M60 38L46 13.8A28 28 0 0 1 60 10Z"
+       ],
+       [
+        "thin",
+        "M60 38L60 10"
+       ]
+      ],
+      "text": [
+       [
+        104,
+        40,
+        "asleep"
+       ],
+       [
+        17,
+        54,
+        "resting"
+       ],
+       [
+        17,
+        26,
+        "moving"
+       ],
+       [
+        48,
+        7,
+        "eating"
+       ],
+       [
+        60,
+        76,
+        "one whole day = 24 hours"
+       ]
+      ],
+      "caption": "A circle that stands for one day of 24 hours, divided like a pie. More than half is shaded as asleep. Smaller slices show resting awake, moving about, and eating."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A time budget",
+     "need": "Your notebook, a clock, and a day when you are at home. Your own animal, or a street animal or birds you can see from a window.",
+     "steps": [
+      {
+       "t": "Rule a table. Down the side write each hour from when you get up to when you go to bed, such as 7 in the morning to 8 at night: that is 14 looks. Across the top write: asleep, resting awake, moving, eating or drinking, with others (playing, grooming, calling), out of sight."
+      },
+      {
+       "t": "On each hour, look at your animal for a few seconds and tick one box for what they are doing at that moment. Do not go and disturb them. If you cannot see them, tick 'out of sight'. That is honest data and it counts."
+      },
+      {
+       "t": "If you see twitching, paddling or soft sounds during sleep, write the time and about how long it lasted."
+      },
+      {
+       "t": "At the end of the day, add up each column."
+      }
+     ],
+     "record": [
+      {
+       "k": "looks",
+       "label": "Looks I made",
+       "unit": ""
+      },
+      {
+       "k": "asleep",
+       "label": "Looks when my animal was asleep",
+       "unit": ""
+      },
+      {
+       "k": "moving",
+       "label": "Looks when my animal was moving",
+       "unit": ""
+      }
+     ],
+     "safety": "Do not wake a sleeping animal to see what happens, and do not touch an animal who is twitching in sleep. They may wake confused and snap."
+    },
+    {
+     "type": "predict",
+     "q": "Scientists in India recorded what free-living street dogs were doing at nearly two thousand moments in the day. What were the dogs doing most often?",
+     "options": [
+      "Chasing, barking and fighting",
+      "Resting or lying still",
+      "Eating"
+     ],
+     "answer": 1,
+     "why": "In 2014 Sreejani Sen Majumder, Ankita Chatterjee and Anindita Bhadra published a time budget built from 1,941 sightings. The dogs were inactive in about half of them, and seldom had anything to do with people at all. The researchers summed the dogs up as mostly lazy and friendly. If you chose the first answer, it is the answer most people give, because a barking dog is noticed and a sleeping dog is not. This is the same lesson as your ethogram."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "count",
+      "items": "🕐",
+      "total": 24,
+      "pick": "Each clock is one hour of a day. Tap one for every hour you think your animal sleeps."
+     },
+     "do": "Make your guess for your own animal by tapping hours. Then make a guess for yourself.",
+     "see": "House cats often sleep 12 to 16 hours out of 24, and dogs somewhat less. Children of your age do best with about 9 to 12. Large plant-eaters sleep little: in 2017 a team that fitted trackers to two wild elephants in Botswana found they slept about 2 hours a night. Nobody is yet sure why the amounts differ so much."
+    },
+    {
+     "type": "know",
+     "title": "What is known about sleep and dreaming, and what is not",
+     "text": "Every animal who has been studied closely does something like sleeping: mammals, birds, lizards, fish, flies and even jellyfish, who were shown in 2017 to have a nightly quiet state.\n\nIn mammals and birds, sleep comes in two kinds that take turns. In quiet sleep the brain's activity is slow and even. In the other kind the brain is nearly as busy as when awake, the eyes dart about under the lids, and the large muscles are switched off so that the body lies limp. It is called REM sleep, for 'rapid eye movement', and was first described in people in 1953 by Eugene Aserinsky and Nathaniel Kleitman in Chicago. People woken from REM sleep usually say they were dreaming. The twitches you may have seen happen in this kind of sleep, when small movements slip past the switch.\n\nIn 2001 Kenway Louie and Matthew Wilson recorded from brain cells in rats who had spent the day running a track. During REM sleep the cells fired in the same order as on the track, in stretches lasting minutes. The sleeping brain was running the route again.\n\nIs that a dream? Here is where knowledge stops. We know that other mammals have REM sleep, that their brains replay the day, and that their bodies would act it out if the muscles were not switched off. We cannot ask them what, if anything, they experience. Many scientists think it very likely that dogs and cats dream. None can show you the dream.\n\nSleep is not the same in everyone. Dolphins and some birds sleep with half the brain at a time. A duck at the end of a row keeps the outer eye open, and the half of the brain behind that eye awake. And why any of us need sleep is still argued over: for sorting memories, for repair, for clearing waste from the brain, or all of these.",
+     "unit": "sci.health.sleep"
+    },
+    {
+     "type": "math",
+     "title": "A day as fractions",
+     "text": "You made {looks} looks and found your animal asleep in {asleep} of them and moving in {moving}. A time budget turns counts like these into shares of a day. Fathima, in Kozhikode, did this for her cat Minnal on a Sunday.",
+     "worked": [
+      {
+       "t": "In 14 looks, Minnal was asleep 8 times, resting awake 2, moving 2, eating 1 and with others 1. Check:",
+       "eq": "8 + 2 + 2 + 1 + 1 = 14"
+      },
+      {
+       "t": "Asleep, as a fraction of her looks:",
+       "eq": "8 out of 14 = 4 out of 7, a little more than half"
+      },
+      {
+       "t": "Fathima looked only in the daytime. She cannot say what Minnal did at night. A fair report says: 'in the daytime, asleep for about four sevenths of my looks'."
+      },
+      {
+       "t": "Suppose a cat sleeps 14 hours in every 24. As a fraction of the day:",
+       "eq": "14 out of 24 = 7 out of 12"
+      },
+      {
+       "t": "To draw a day as a circle, each hour gets an equal slice. A full turn is 360 degrees.",
+       "eq": "360 ÷ 24 = 15 degrees for each hour"
+      },
+      {
+       "t": "The sleep slice for 14 hours:",
+       "eq": "14 × 15 = 210 degrees"
+      },
+      {
+       "t": "Hours asleep in a year:",
+       "eq": "14 × 365 = 5,110 hours, which is about 213 whole days"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Kavya sleeps 10 hours a night. What fraction of her day is that, and how wide is her sleep slice?",
+       "a": "10 out of 24 is 5 out of 12. The slice is 10 × 15 = 150 degrees.",
+       "hint": "15 degrees for each hour."
+      },
+      {
+       "q": "An elephant sleeps 2 hours. What fraction of the day is that? How many times as long does a cat who sleeps 14 hours sleep?",
+       "a": "2 out of 24 is 1 out of 12, a slice of 30 degrees. The cat sleeps 14 ÷ 2 = 7 times as long.",
+       "hint": "Divide the larger by the smaller."
+      },
+      {
+       "q": "You looked once an hour. What might you have missed completely? How could you find out?",
+       "a": "Anything short: a drink, a scratch, a quick quarrel. Looking every ten minutes for one hour would catch more of them. Scientists choose how often to look according to how quickly the animal changes what they are doing.",
+       "hint": "How long does a drink of water take?"
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Anindita Bhadra and the Dog Lab",
+     "when": "From about 2009 to today",
+     "where": "IISER Kolkata, Mohanpur, West Bengal",
+     "text": "Most of what science knows about dogs comes from pet dogs in Europe and North America. But most of the world's dogs are not pets. They live free, on streets and in villages. Anindita Bhadra saw that India was the place to study them, and that it needed no cages and no laboratory, only people willing to walk the streets with a notebook at every hour and write down what the dogs did.\n\nHer students have followed mothers and litters, measured how dogs share food, and tested what they understand of people. One long study led by Manabi Paul followed 364 puppies and found that about four in every five died before they were seven months old. People were the largest cause, through road accidents, poisoning, beating, and taking pups away from their mothers. The same streets hold the people who feed and shelter them. For a street dog, humans are both the greatest danger and the greatest help.",
+     "credit": "The findings rest on thousands of hours of street observation by students, among them Sreejani Sen Majumder, Manabi Paul and Debottam Bhattacharjee."
+    },
+    {
+     "type": "open",
+     "q": "Do other animals dream?",
+     "views": [
+      {
+       "who": "Kenway Louie and Matthew Wilson (2001)",
+       "view": "The sleeping rat's brain replays the day's run in order and at nearly the real speed. This is what the brain activity of dreaming would look like."
+      },
+      {
+       "who": "The philosopher David Peña-Guzmán, in When Animals Dream (2022)",
+       "view": "Taken together, the evidence is strong enough to say that many animals dream, and an animal who dreams has an inner life that we are bound to take seriously."
+      },
+      {
+       "who": "Sylvia Medeiros, Sidarta Ribeiro and colleagues in Brazil (2021)",
+       "view": "Octopuses, whose brains are built on a wholly different plan from ours, have a quiet sleep and an active sleep in which their skin flashes through colours. Whether anything is experienced during it is unknown."
+      },
+      {
+       "who": "More cautious sleep scientists",
+       "view": "Replay shows that memories are being worked on. It does not show that the animal experiences a story, as a dreaming person does. Until someone finds a way to test that, the honest answer is 'very possibly, and we do not know'."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "measure",
+     "prompt": "Copy your time-budget table into your book. Draw a circle for the part of the day you watched and divide it into slices, one for each column, as wide as its count. Under it write: 'I watched from … to …. I do not know what happened at night.'"
+    }
+   ]
+  },
+  {
+   "id": "litter",
+   "n": 10,
+   "title": "Why puppies in one litter are different",
+   "question": "Same mother, same day. So why is one puppy black, one brown and one patched?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at a litter of puppies or kittens, or at a photograph of one. They have the same mother and were born within the same hour. Yet one is black, one is brown, one has white feet, and one may look like neither parent. Look at the children of any family you know and you will see the same thing: alike, and not the same. Today you find out where the differences come from, with two coins.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "dark",
+        "M17.2 34A16.8 6 0 1 0 50.8 34A16.8 6 0 1 0 17.2 34ZM46.5 32.8A5.5 5.5 0 1 0 57.5 32.8A5.5 5.5 0 1 0 46.5 32.8ZM53.9 34.6A4.1 2.4 0 1 0 62.1 34.6A4.1 2.4 0 1 0 53.9 34.6ZM48.4 29.2L50.2 22.6L53.8 28ZM18.4 35.2L8.8 38.2L18.4 38.8Z"
+       ],
+       [
+        "dark",
+        "M14.3 63.2A7.7 2.8 0 1 0 29.7 63.2A7.7 2.8 0 1 0 14.3 63.2ZM27.7 62.7A2.5 2.5 0 1 0 32.8 62.7A2.5 2.5 0 1 0 27.7 62.7ZM31.1 63.5A1.9 1.1 0 1 0 34.9 63.5A1.9 1.1 0 1 0 31.1 63.5ZM28.6 61L29.4 58L31.1 60.5ZM14.8 63.8L10.4 65.2L14.8 65.5Z"
+       ],
+       [
+        "fill",
+        "M40.3 63.2A7.7 2.8 0 1 0 55.7 63.2A7.7 2.8 0 1 0 40.3 63.2ZM53.7 62.7A2.5 2.5 0 1 0 58.8 62.7A2.5 2.5 0 1 0 53.7 62.7ZM57.1 63.5A1.9 1.1 0 1 0 60.9 63.5A1.9 1.1 0 1 0 57.1 63.5ZM54.6 61L55.4 58L57.1 60.5ZM40.9 63.8L36.5 65.2L40.9 65.5Z"
+       ],
+       [
+        "soft",
+        "M66.3 63.2A7.7 2.8 0 1 0 81.7 63.2A7.7 2.8 0 1 0 66.3 63.2ZM79.7 62.7A2.5 2.5 0 1 0 84.8 62.7A2.5 2.5 0 1 0 79.7 62.7ZM83.1 63.5A1.9 1.1 0 1 0 86.9 63.5A1.9 1.1 0 1 0 83.1 63.5ZM80.6 61L81.4 58L83.1 60.5ZM66.8 63.8L62.5 65.2L66.8 65.5Z"
+       ],
+       [
+        "dark",
+        "M92.3 63.2A7.7 2.8 0 1 0 107.7 63.2A7.7 2.8 0 1 0 92.3 63.2ZM105.7 62.7A2.5 2.5 0 1 0 110.8 62.7A2.5 2.5 0 1 0 105.7 62.7ZM109.1 63.5A1.9 1.1 0 1 0 112.9 63.5A1.9 1.1 0 1 0 109.1 63.5ZM106.6 61L107.4 58L109.1 60.5ZM92.8 63.8L88.5 65.2L92.8 65.5Z"
+       ],
+       [
+        "thin",
+        "M6 66L114 66"
+       ]
+      ],
+      "text": [
+       [
+        84,
+        30,
+        "one mother"
+       ],
+       [
+        60,
+        76,
+        "four pups, three colours"
+       ]
+      ],
+      "caption": "A black mother dog lies above a row of four puppies. Two puppies are black, one is brown and one is pale."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The two-coin litter",
+     "need": "Two coins, your notebook, and two colours of pencil or crayon.",
+     "steps": [
+      {
+       "t": "This is a model: a simple copy of one small part of the real thing. In the model, coat colour depends on one gene that comes in two versions, B for black and b for brown. Every dog has two copies of the gene, one from the mother and one from the father."
+      },
+      {
+       "t": "Both parents in your model have one B and one b. A dog with at least one B is black, so both parents are black."
+      },
+      {
+       "t": "Make a puppy. Toss the first coin for the copy the mother passes on: heads is B, tails is b. Toss the second coin for the father's copy. Write the two letters down, such as Bb.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M21 28A11 11 0 1 0 43 28A11 11 0 1 0 21 28Z"
+         ],
+         [
+          "paper",
+          "M77 28A11 11 0 1 0 99 28A11 11 0 1 0 77 28Z"
+         ],
+         [
+          "cut",
+          "M36 42L54 56M51.4 55.6L54 56L53 53.6"
+         ],
+         [
+          "cut",
+          "M84 42L66 56M67 53.6L66 56L68.6 55.6"
+         ],
+         [
+          "soft",
+          "M48 58H72V72H48Z"
+         ]
+        ],
+        "text": [
+         [
+          32,
+          30,
+          "B or b"
+         ],
+         [
+          88,
+          30,
+          "B or b"
+         ],
+         [
+          32,
+          10,
+          "mother's coin"
+         ],
+         [
+          88,
+          10,
+          "father's coin"
+         ],
+         [
+          60,
+          68,
+          "pup: Bb"
+         ]
+        ],
+        "caption": "Two coins. The mother's coin gives B or b. The father's coin gives B or b. Arrows from both lead to a box holding the puppy's two letters."
+       }
+      },
+      {
+       "t": "Colour the puppy. BB is black. Bb is black. Only bb, two tails, is brown."
+      },
+      {
+       "t": "Make a litter of 8 puppies and count the brown ones. Then make two more litters of 8."
+      }
+     ],
+     "record": [
+      {
+       "k": "brown1",
+       "label": "Brown pups in litter 1, out of 8",
+       "unit": ""
+      },
+      {
+       "k": "brown2",
+       "label": "Brown pups in litter 2, out of 8",
+       "unit": ""
+      },
+      {
+       "k": "brown3",
+       "label": "Brown pups in litter 3, out of 8",
+       "unit": ""
+      }
+     ],
+     "safety": "If you go to look at a real litter, stay well back. A mother with puppies or kittens will defend them, and she is right to. Never pick up a street puppy: it frightens the mother, and a puppy taken from her may not be accepted back."
+    },
+    {
+     "type": "predict",
+     "q": "Both parents are black. Can they have a brown puppy?",
+     "options": [
+      "No. Black parents have black puppies",
+      "Yes, if each parent carries a hidden brown copy and both happen to pass it on",
+      "Only if the mother is fed differently"
+     ],
+     "answer": 1,
+     "why": "Each parent has two copies and passes on only one. A black dog who is Bb carries a brown copy that does not show. If the puppy receives b from both, the puppy is bb and brown. Your coins have just done this. If you chose the first answer, so did nearly everyone before 1900. The usual belief was that parents' features blend in the young, like mixing paint."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "count",
+      "items": "🐶",
+      "total": 8,
+      "pick": "One litter of eight. Toss your two coins for each pup. Tap the pup if both coins say tails: that pup is brown."
+     },
+     "do": "Run one more litter here. Toss both coins for each of the eight pups and tap the ones who come out brown.",
+     "see": "On average 2 pups in 8 come out brown. But a litter is small, and chance has room to play. You will get 0, 1, 2, 3 or 4 quite often, and now and then more. No two litters need be alike, even from the same two parents.",
+     "wish": "A 'new litter' button. Eight pups appear one at a time, each shown with two small letters, one arriving from the mother (B or b) and one from the father. Pups with bb are drawn brown and the rest black. A running tally across all the litters made so far shows the brown share settling towards one in four."
+    },
+    {
+     "type": "know",
+     "title": "Genes, truthfully",
+     "text": "Nearly every cell in a dog's body holds a full set of instructions for building and running that dog. The instructions are carried by DNA, very long molecules, and a stretch of DNA that carries one instruction is called a gene. The DNA molecules are packed into bundles called chromosomes. A dog has 78 chromosomes in 39 pairs, a cat has 38 and a human has 46. One of each pair came from the mother, in the egg, and one from the father, in the sperm.\n\nWhen an animal makes eggs or sperm, each one receives just one chromosome from each pair, and which one is a matter of chance. The paired chromosomes also swap pieces first. So no two eggs and no two sperm carry quite the same set, and no two puppies receive the same mix. That is the main answer to today's question.\n\nThe B and b in your model are real. In dogs, one gene affects whether the dark colouring in the coat is made black or brown, and a dog is brown only with two brown copies. A version that shows even when there is only one copy, like B, is called dominant. The word does not mean stronger, better or more common.\n\nBut the model leaves a great deal out, and you should know what. A real coat depends on many genes: another can switch the dark colouring off and give a yellow or cream dog whatever the B gene says, and others add white patches or spots. Most features, such as size, shape and how bold or shy an animal is, depend on many genes together with food, health and experience. In school you may be told that tongue-rolling or earlobe shape in people is decided by one gene. Studies have shown that neither is that simple.\n\nTwo more true things. A litter can have more than one father. A female dog or cat who mates with several males in one season can carry puppies or kittens from different fathers at the same time. And in cats, one colour gene sits on the X chromosome, which has a surprising result that you will read about below.",
+     "unit": "sci.evolution.inheritance"
+    },
+    {
+     "type": "know",
+     "title": "Chance has no memory",
+     "text": "A coin does not remember the last toss. If three puppies in a row come out black, the fourth is not 'due' to be brown. The chance is the same for every puppy, every time.\n\nWhat chance does promise is this: over a great many tosses, the shares settle down. One litter of 8 can easily have no brown pups or four. A hundred litters, 800 pups, will have close to 200 brown. Your three litters gave {brown1}, {brown2} and {brown3}. Small samples jump about and large ones are steady. That is why the scientists in the last session collected nearly two thousand sightings before saying what street dogs do all day.",
+     "unit": "math.probability.likely-and-unlikely"
+    },
+    {
+     "type": "math",
+     "title": "The square of chances",
+     "text": "A two-by-two square shows every way the copies can combine. Write the mother's two copies across the top and the father's down the side. Each of the four boxes is equally likely.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M40 20H68V44H40Z"
+       ],
+       [
+        "paper",
+        "M68 20H96V44H68Z"
+       ],
+       [
+        "paper",
+        "M40 44H68V68H40Z"
+       ],
+       [
+        "fill",
+        "M68 44H96V68H68Z"
+       ]
+      ],
+      "text": [
+       [
+        54,
+        14,
+        "B"
+       ],
+       [
+        82,
+        14,
+        "b"
+       ],
+       [
+        32,
+        34,
+        "B"
+       ],
+       [
+        32,
+        58,
+        "b"
+       ],
+       [
+        54,
+        34,
+        "BB black"
+       ],
+       [
+        82,
+        34,
+        "Bb black"
+       ],
+       [
+        54,
+        58,
+        "Bb black"
+       ],
+       [
+        82,
+        58,
+        "bb brown"
+       ],
+       [
+        60,
+        6,
+        "mother's copy"
+       ],
+       [
+        16,
+        46,
+        "father's"
+       ]
+      ],
+      "caption": "A square divided into four boxes. Across the top are the mother's copies, B and b. Down the side are the father's, B and b. Three boxes hold a black puppy: BB, Bb and Bb. One box holds a brown puppy: bb."
+     },
+     "worked": [
+      {
+       "t": "Four boxes, one of them brown:",
+       "eq": "chance of a brown pup = 1 in 4"
+      },
+      {
+       "t": "The same from the coins. Tails on the first coin is 1 in 2, and tails on the second is 1 in 2:",
+       "eq": "half of a half = 1 in 4"
+      },
+      {
+       "t": "Brown pups expected in a litter of 8:",
+       "eq": "8 ÷ 4 = 2"
+      },
+      {
+       "t": "The chance that one pup is black is 3 in 4. The chance that all 8 are black is 3/4 multiplied by itself 8 times:",
+       "eq": "about 1 in 10"
+      },
+      {
+       "t": "So about one litter in ten from these parents would have no brown pup at all, and their people might never guess the parents carried brown."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Add up the brown pups in your three litters. How many out of 24? What does the square predict?",
+       "a": "The square predicts 24 ÷ 4 = 6. Anything from about 3 to 9 is quite ordinary.",
+       "hint": "One in four of 24."
+      },
+      {
+       "q": "A Bb dog and a bb dog have puppies. Draw the square. What share of the pups are brown?",
+       "a": "The boxes are Bb, Bb, bb and bb. Half are brown.",
+       "hint": "One parent can only give b."
+      },
+      {
+       "q": "A BB dog and a bb dog have puppies. What colour are the pups, and what is hidden in every one of them?",
+       "a": "All are Bb, so all are black, and every one carries a hidden brown copy that could show in their own pups.",
+       "hint": "One parent can only give B, the other only b."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Mary Lyon, and E. K. Janaki Ammal",
+     "when": "Mary Lyon, 1925 to 2014; her idea was published in 1961. Janaki Ammal, 1897 to 1984",
+     "where": "Harwell, England; and Thalassery and Coimbatore, India",
+     "text": "Tortoiseshell and calico cats have patches of black and orange, and nearly all of them are female. For a long time nobody could say why. A cat's orange-or-black gene is on the X chromosome. A female has two X chromosomes and a male has one X and one Y. In 1961 Mary Lyon, studying mice with patchy coats, proposed that in each cell of a very young female embryo, one of the two X chromosomes is switched off, at random, and stays off in all the cells who grow from that one. A female cat with orange on one X and black on the other grows up as a patchwork of the two. Mary Lyon had studied at Cambridge at a time when the university still did not give women full degrees. In 2025, more than sixty years after her idea, two teams, one in Japan and one in the USA, found the exact change in the DNA that makes a cat orange.\n\nJanaki Ammal, born in Thalassery in Kerala, was one of the first Indian women to earn a doctorate in science. She studied chromosomes in plants. At Coimbatore in the 1930s she worked on crossing sugarcanes to breed kinds suited to Indian soil, and in 1945 she was co-author of a large atlas of the chromosome numbers of cultivated plants.",
+     "credit": "The founder of this whole subject, the monk Gregor Mendel, published his experiments on peas in 1866. They were ignored for thirty-four years, until after his death."
+    },
+    {
+     "type": "open",
+     "q": "Should people breed dogs and cats for the way they look?",
+     "views": [
+      {
+       "who": "Kennel clubs and many breeders",
+       "view": "Breeds are living history. Each was shaped for a task and a place, and careful breeding with health tests keeps them going."
+      },
+      {
+       "who": "Many vets, including the British Veterinary Association, which has campaigned on this since 2018",
+       "view": "Breeding for extreme looks has harmed animals. Dogs with very flat faces often struggle to breathe and to cool down all their lives. No look is worth that."
+      },
+      {
+       "who": "People in India who adopt native dogs",
+       "view": "The dogs of our streets were shaped by generations of living in India's heat, food and diseases, with no breeder choosing for looks. They are hardy, and millions of them need homes. Why buy a dog bred for a cold country?"
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "draw",
+     "prompt": "Draw one of your coin litters: eight pups in a row, each coloured, with their two letters underneath. Draw the square of chances beside them. Then write down three things your model leaves out about real puppies."
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "n": 11,
+   "title": "How dogs, cats, cows and crows came to live with us",
+   "question": "Did people choose the dog, or did the dog choose people?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Give a dog a problem they cannot solve, such as food shut in a box, and after a short try most dogs do something remarkable: they turn and look at a person's face. Wolves raised by people from birth, given the same test, keep working at the box alone. Somewhere in the long time that dogs and humans have lived together, dogs became animals who look to us. Nobody wrote down how it began. The story has to be read from bones, from DNA, and from old stones and old stories, and the people who read them do not agree.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M8 44L112 44"
+       ],
+       [
+        "dark",
+        "M10 44A2 2 0 1 0 14 44A2 2 0 1 0 10 44ZM38 44A2 2 0 1 0 42 44A2 2 0 1 0 38 44ZM74 44A2 2 0 1 0 78 44A2 2 0 1 0 74 44ZM106 44A2 2 0 1 0 110 44A2 2 0 1 0 106 44Z"
+       ],
+       [
+        "fill",
+        "M19.4 26.3A6.6 3.3 0 1 0 32.6 26.3A6.6 3.3 0 1 0 19.4 26.3ZM31 21.9A2.8 2.8 0 1 0 36.5 21.9A2.8 2.8 0 1 0 31 21.9ZM34.7 22.7A2 1.3 0 1 0 38.7 22.7A2 1.3 0 1 0 34.7 22.7ZM31.8 20.2L32.6 16.4L34.5 19.7ZM20.8 27.4L20.8 34L22.4 34L22.4 27.4ZM29.6 27.4L29.6 34L31.2 34L31.2 27.4ZM20.5 24.6L16.1 18.6L19.7 26.6Z"
+       ],
+       [
+        "fill",
+        "M80.5 29.5A3.5 4.5 0 1 0 87.5 29.5A3.5 4.5 0 1 0 80.5 29.5ZM83 23.5A2.5 2.5 0 1 0 88 23.5A2.5 2.5 0 1 0 83 23.5ZM83.2 22L83.8 19L85.5 21.2ZM86 21.2L87.8 19L87.8 22.2ZM81 32.5L76.5 33.2L76.5 34L81.5 34Z"
+       ]
+      ],
+      "text": [
+       [
+        14,
+        56,
+        "40,000"
+       ],
+       [
+        40,
+        56,
+        "15,000"
+       ],
+       [
+        76,
+        56,
+        "9,500"
+       ],
+       [
+        106,
+        56,
+        "today"
+       ],
+       [
+        40,
+        64,
+        "dogs for sure"
+       ],
+       [
+        78,
+        64,
+        "a cat burial"
+       ],
+       [
+        60,
+        76,
+        "years ago"
+       ]
+      ],
+      "caption": "A timeline running from 40,000 years ago to today. A dog stands over the early part, and clear dog remains are marked at about 15,000 years ago. A cat sits over a point marked 9,500 years ago, the date of a burial of a person with a cat."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Ask an elder, and count your street",
+     "need": "Your notebook, an older relative or neighbour with ten minutes to spare, and a grown-up to walk with.",
+     "steps": [
+      {
+       "t": "Ask a grandparent or an older neighbour: which animals lived with your family, or around your home, when you were small? What were their names? What work did they do? What were they fed? Write down the answers in their own words."
+      },
+      {
+       "t": "Ask also about customs. Was food put out for crows? Was the kolam drawn with rice flour, which ants and sparrows can eat? Were cattle decorated at Pongal or another festival? Was there a dog everyone in the lane fed?"
+      },
+      {
+       "t": "Take a ten-minute walk with your grown-up and count the dogs you see. For each, look from a distance at the ears. A small notch or a clipped tip on one ear is the mark that a dog has been operated on so as not to have puppies, and vaccinated, and brought back to their own street.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "fill",
+          "M44 46A16 16 0 1 0 76 46A16 16 0 1 0 44 46Z"
+         ],
+         [
+          "fill",
+          "M46 38L40 16L58 30Z"
+         ],
+         [
+          "fill",
+          "M62 30L80 16L74 38Z"
+         ],
+         [
+          "paper",
+          "M75.5 21L80 16L77.5 25Z"
+         ],
+         [
+          "red",
+          "M100 14L82 19M83.9 17.2L82 19L84.5 19.6"
+         ],
+         [
+          "dark",
+          "M52.4 44A1.6 1.6 0 1 0 55.6 44A1.6 1.6 0 1 0 52.4 44ZM64.4 44A1.6 1.6 0 1 0 67.6 44A1.6 1.6 0 1 0 64.4 44ZM57.6 52A2.4 1.6 0 1 0 62.4 52A2.4 1.6 0 1 0 57.6 52Z"
+         ]
+        ],
+        "text": [
+         [
+          96,
+          8,
+          "ear notch"
+         ],
+         [
+          60,
+          74,
+          "vaccinated, and home again"
+         ]
+        ],
+        "caption": "A dog's face from the front. An arrow points to a small notch cut from the tip of one ear."
+       }
+      },
+      {
+       "t": "Count how many dogs had the ear mark and how many did not."
+      }
+     ],
+     "record": [
+      {
+       "k": "dogsSeen",
+       "label": "Dogs I counted on my walk",
+       "unit": "dogs"
+      },
+      {
+       "k": "earMarked",
+       "label": "Dogs with an ear mark",
+       "unit": "dogs"
+      }
+     ],
+     "safety": "Count from a distance and keep walking. Do not go up to any dog to look at an ear."
+    },
+    {
+     "type": "predict",
+     "q": "Which of these animals began living with people first?",
+     "options": [
+      "The cow",
+      "The dog",
+      "The cat"
+     ],
+     "answer": 1,
+     "why": "Dogs were with people long before anyone farmed, when all humans lived by hunting and gathering. Cattle, goats and sheep were tamed by early farmers, and cats came later still, to the farmers' grain stores. At Bonn-Oberkassel in Germany, a dog was buried with two people about 14,000 years ago. A study in 2018 argued from the dog's teeth that the young dog had been ill for weeks before dying, and could only have lived that long if people had nursed them."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Years before today",
+      "min": 0,
+      "max": 40000,
+      "start": 40000,
+      "unit": "years ago",
+      "show": [
+       {
+        "at": [
+         25001,
+         40000
+        ],
+        "say": "The ice age. Wolves and humans hunt the same herds across Europe and Asia. Some DNA studies place the parting of dogs' ancestors from other wolves in this stretch. Others place it much later. A few researchers say some skulls from this time are early dogs, and others say they are wolves."
+       },
+       {
+        "at": [
+         15001,
+         25000
+        ],
+        "say": "The coldest part of the ice age. Many researchers think dogs began in this stretch, perhaps in Siberia, perhaps elsewhere. No bones from this time are agreed by everyone to be dogs."
+       },
+       {
+        "at": [
+         11001,
+         15000
+        ],
+        "say": "Dogs for certain. About 14,000 years ago a dog is buried with two people at Bonn-Oberkassel in Germany. Dogs travel with people into new lands."
+       },
+       {
+        "at": [
+         8001,
+         11000
+        ],
+        "say": "Farming begins in West Asia. Stored grain draws mice, and mice draw wildcats. About 9,500 years ago, on the island of Cyprus, a person is buried with a cat beside them. Cattle, sheep and goats are tamed."
+       },
+       {
+        "at": [
+         3001,
+         8000
+        ],
+        "say": "Humped cattle are being kept in the Indus region. In the Indus cities, about 4,500 years ago, people make small clay figures of dogs wearing collars. Cats appear in Egyptian paintings."
+       },
+       {
+        "at": [
+         0,
+         3000
+        ],
+        "say": "Cats travel the world on ships. Dogs are honoured on memorial stones in South India. Most of the dog breeds with names and rule books are made only in the last 200 years."
+       }
+      ]
+     },
+     "do": "Start at 40,000 years ago and slide slowly towards today.",
+     "see": "For most of the time that dogs have been with us, there were no breeds, no leads and no pet shops. There were dogs living around people, as the dogs of Indian streets and villages still do. The dog on your street is living the oldest kind of dog life there is."
+    },
+    {
+     "type": "know",
+     "title": "India's own dogs",
+     "text": "The free-living dog of Indian streets and villages, medium-sized, short-coated, with upright ears and a curled tail, belongs to one of the world's old dog populations. Nobody bred these dogs for their looks. Heat, rain, disease and a life among people shaped them, and so they are tough and quick to learn.\n\nIn English they were long called 'pariah dogs'. That word was taken from the name of a Tamil community, the Paraiyar, who were treated with great cruelty under the caste system, and it was turned into an insult. Many people who study and care for these dogs now say 'Indian native dog', 'desi dog' or 'INDog' instead.\n\nIndia also has named breeds, kept for generations for hunting, guarding and herding. The Rajapalayam, a tall white dog with a pink nose, is named after the town of Rajapalayam in Tamil Nadu. The Chippiparai, the Kanni and the Kombai are also from Tamil Nadu. The Mudhol hound is from northern Karnataka and the Rampur hound from Uttar Pradesh, and sheepdogs such as the Gaddi and the Bakharwal work with herders in the Himalaya. In 2005 India issued postage stamps showing four of them: the Himalayan sheepdog, the Rampur hound, the Mudhol hound and the Rajapalayam.\n\nDogs are honoured in stone here. At Atakur in Mandya district, Karnataka, an inscription from about 950 CE remembers a hound named Kali, who died fighting a wild boar. At Edathanur in Tamil Nadu, a hero stone from the time of the Pallava kings, some 1,400 years ago, shows a man who died defending his village's herds, and beside him his dog, who died with him and is named on the stone: Kovivan.\n\nAnd in the Mahabharata, when Yudhishthira reaches the gate of heaven at the end of his last journey, he refuses to enter unless the dog who has walked beside him may come too.",
+     "unit": "sci.animals.pets-and-birds"
+    },
+    {
+     "type": "history",
+     "title": "Dogs: three arguments that are still going on",
+     "when": "Somewhere between about 40,000 and 15,000 years ago",
+     "text": "Dogs descend from wolves. On that, everyone agrees. DNA shows something more exact: the wolves they came from were a population that has since died out, so no wolf population alive today is the dog's ancestor. Beyond that there are three open arguments.\n\nWhen? Estimates from DNA and bones run from about 15,000 years ago to 40,000. Mietje Germonpré in Belgium has argued that a skull from Goyet cave, more than 30,000 years old, is an early dog. Others reply that the skull is from an unusual wolf.\n\nWhere? Peter Savolainen's group read the DNA as pointing to East Asia. Olaf Thalmann's group, in 2013, to Europe. In 2015 Laura Shannon and Adam Boyko, who sampled village dogs in many countries including India, pointed to Central Asia. In 2016 Laurent Frantz and Greger Larson proposed that dogs arose twice, in the east and the west of Eurasia. In 2021 Angela Perri and colleagues argued for Siberia, about 23,000 years ago.\n\nHow? Raymond and Lorna Coppinger argued that people did not choose at all: the boldest wolves began feeding on scraps near human camps, and over many generations became dogs by their own doing. James Serpell has replied that hunting peoples all over the world are known to bring home and raise young wild animals, and that dogs more likely began with wolf pups raised by people. In 2021 Maria Lahtinen suggested that ice-age hunters in cold places had more lean meat than they could safely eat, and shared it."
+    },
+    {
+     "type": "history",
+     "title": "Cats: the animal who moved in",
+     "when": "From about 10,000 years ago",
+     "text": "Every house cat descends from the African wildcat, a sandy, striped cat who still lives wild across Africa and West Asia. Carlos Driscoll and colleagues showed this in 2007 by comparing the DNA of nearly a thousand cats.\n\nThe usual account goes like this. When people in West Asia began storing grain, mice came, and wildcats followed the mice. The cats who could put up with people stayed. Nobody tamed them: they moved in. The burial of a person with a cat on Cyprus about 9,500 years ago, reported by Jean-Denis Vigne in 2004, fits that account, since cats could only have reached the island by boat.\n\nBut in 2025 Marco De Martino, Claudio Ottoni and colleagues studied the remains of 225 ancient cats and concluded that house cats reached Europe only about 2,000 years ago, from North Africa, and that many older 'cats' from European sites were wildcats. If so, the cat's story is shorter and more African than was thought. The researchers themselves say the question stays open until ancient cats from Africa and West Asia have been studied.\n\nCompared with a dog, a house cat has changed little from her wild relatives, in body and in habits. Some researchers say cats are only half-domesticated. Others say that word measures a cat against a dog, which is not fair to either."
+    },
+    {
+     "type": "history",
+     "title": "Cows and crows: the sacred and the ordinary",
+     "when": "From about 8,000 years ago to today",
+     "text": "The humped cattle of India, the zebu, were first kept in the north-west of the subcontinent, most researchers think about 8,000 years ago. For thousands of years they ploughed, pulled carts, gave milk and gave dung for fuel and floors. India has many breeds, each fitted to a region: the Kangayam of western Tamil Nadu, the small Vechur of Kerala, the Hallikar of Karnataka, the Ongole of Andhra Pradesh, the Gir of Gujarat.\n\nIn many Indian traditions the cow is honoured. On Mattu Pongal in Tamil Nadu cattle are washed, their horns painted and they are fed sweet pongal. The same streets also hold thin cows turned out when they no longer give milk, eating from rubbish heaps and swallowing plastic. An animal can be held sacred and still be neglected. Honour, to mean anything to the cow, has to reach her as food, water and care.\n\nThe crow has a double life too. In many homes the first handful of rice is put out for crows before anyone eats, and at ceremonies for those who have died, crows are fed in the ancestors' name. The same crow is shooed from the grain drying on the terrace. Scientists who study crows find them among the cleverest of birds. In Seattle, from 2006, John Marzluff's team caught and ringed crows while wearing one particular rubber mask. For years afterwards crows scolded anyone wearing that mask, including young crows who had not been hatched when it happened.\n\nKeep the two kinds of statement apart. That the cow or the crow is sacred is a teaching of a tradition. That a cow has four stomach chambers or that a crow knows your face is a finding of science. You can hold both, and neither replaces the other."
+    },
+    {
+     "type": "open",
+     "q": "Did people domesticate the dog, or did dogs domesticate themselves?",
+     "views": [
+      {
+       "who": "Raymond and Lorna Coppinger",
+       "view": "Wolves did it. The ones least afraid of people fed at human camps, did well, and over many generations became dogs. People had no plan."
+      },
+      {
+       "who": "James Serpell",
+       "view": "People did it, by raising wolf pups. Adopting young wild animals is something hunting peoples everywhere are known to do, and a rubbish heap large enough to feed wolves did not exist before villages."
+      },
+      {
+       "who": "Brian Hare and Vanessa Woods",
+       "view": "The friendliest did best, on both sides. They call it 'survival of the friendliest', and suggest that humans, too, became a more tolerant animal over the same stretch of time."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "write",
+     "prompt": "Write up your elder's answers as a page called 'Animals in my family's past'. Then draw a timeline across two pages from 40,000 years ago to today, and mark on it: dogs with hunters, the first farmers, the cat on Cyprus, the Indus dog figures, Kali's stone at Atakur, and the day you counted the dogs on your street."
+    }
+   ]
+  },
+  {
+   "id": "care",
+   "n": 12,
+   "title": "Minds, care, and something real for your street",
+   "question": "What do the animals near me need from me?",
+   "minutes": 45,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look back through your book. You have watched one animal closely for weeks. You know what their nose, ears, eyes and whiskers tell them. You know their signals, how they learn, what their teeth are for, how fast they breathe when asleep and how they spend a day. You know more about them than most adults in your street do. Today you put that knowledge to use, and you look at the two questions underneath all the others: what keeps an animal well, and what does an animal feel?",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M6 62L114 62"
+       ],
+       [
+        "soft",
+        "M46 62L50 52H78L82 62Z"
+       ],
+       [
+        "fill",
+        "M51.5 54H76.5L75.3 57H52.7Z"
+       ],
+       [
+        "dark",
+        "M26.3 54.3A7.7 4.4 0 1 0 41.7 54.3A7.7 4.4 0 1 0 26.3 54.3ZM38.2 49.9A3.5 3.5 0 1 0 45.2 49.9A3.5 3.5 0 1 0 38.2 49.9ZM44.5 48.2L50.5 50.5L44.5 51.5ZM27.4 53.2L17.5 56.5L27.4 56.5ZM32.9 57.6L32.9 62L34.2 62L34.2 57.6ZM36.2 57.6L36.2 62L37.5 62L37.5 57.6Z"
+       ],
+       [
+        "fill",
+        "M88.4 50.8A9.6 4.8 0 1 0 107.6 50.8A9.6 4.8 0 1 0 88.4 50.8ZM82.8 44.4A4 4 0 1 0 90.8 44.4A4 4 0 1 0 82.8 44.4ZM79.5 45.6A2.9 1.8 0 1 0 85.3 45.6A2.9 1.8 0 1 0 79.5 45.6ZM89.6 42L88.4 36.4L85.6 41.2ZM105.6 52.4L105.6 62L103.2 62L103.2 52.4ZM92.8 52.4L92.8 62L90.4 62L90.4 52.4ZM106 48.4L112.4 39.6L107.2 51.2Z"
+       ]
+      ],
+      "text": [
+       [
+        64,
+        72,
+        "a clean bowl of water"
+       ],
+       [
+        64,
+        20,
+        "the same bowl, every day"
+       ],
+       [
+        64,
+        28,
+        "who comes?"
+       ]
+      ],
+      "caption": "A bowl of water on the ground. A crow stands at one side of it and a dog approaches from the other."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Make one real thing",
+     "need": "Your whole animal book, a large sheet of paper or card, pencils and colours, and a week.",
+     "steps": [
+      {
+       "t": "Choose one of three. First choice: a full ethogram. Watch one animal for ten minutes at the same time every day for a week, using the sampling you learned in session 5. Make a final table and bar graph from all 70 marks, and write three sentences beginning 'Most often…', 'I was surprised that…' and 'I still do not know…'."
+      },
+      {
+       "t": "Second choice: a care card for an animal you live with, or for a relative's or neighbour's animal with their help. Put on it: name and a drawing; weight; food, how much, and the foods never to give; resting breaths in a minute; the signals that mean 'leave me alone'; vaccines given and when the next is due; the vet's phone number; and what this animal loves best.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M20 8H100V72H20Z"
+         ],
+         [
+          "fill",
+          "M34 27A6 3 0 1 0 46 27A6 3 0 1 0 34 27ZM44.5 23A2.5 2.5 0 1 0 49.5 23A2.5 2.5 0 1 0 44.5 23ZM48 23.8A1.8 1.1 0 1 0 51.5 23.8A1.8 1.1 0 1 0 48 23.8ZM45.2 21.5L46 18L47.8 21ZM35.2 28L35.2 34L36.8 34L36.8 28ZM43.2 28L43.2 34L44.8 34L44.8 28ZM35 25.5L31 20L34.2 27.2Z"
+         ],
+         [
+          "thin",
+          "M58 18L92 18M58 26L92 26M28 44L92 44M28 52L92 52M28 60L92 60M28 68L92 68"
+         ]
+        ],
+        "text": [
+         [
+          75,
+          16,
+          "name"
+         ],
+         [
+          75,
+          24,
+          "weight"
+         ],
+         [
+          60,
+          42,
+          "food, and never-foods"
+         ],
+         [
+          60,
+          50,
+          "breaths at rest"
+         ],
+         [
+          60,
+          58,
+          "'leave me alone' signs"
+         ],
+         [
+          60,
+          66,
+          "vaccines, vet's number"
+         ]
+        ],
+        "caption": "A care card. At the top is a drawing of the animal with their name and weight. Below are lines for food, breaths at rest, warning signals, vaccines and the vet's number."
+       }
+      },
+      {
+       "t": "Third choice: a poster for your street or building. It could show how to read a dog's body, what an ear notch means, where the summer water bowl is and who refills it, and what to do after any bite or scratch: wash with soap and running water for fifteen minutes, tell a grown-up, and see a doctor the same day."
+      },
+      {
+       "t": "Show what you made to three people and write down one question each of them asked."
+      }
+     ],
+     "record": [
+      {
+       "k": "made",
+       "label": "What I made (ethogram, care card or poster)",
+       "unit": ""
+      },
+      {
+       "k": "daysWatched",
+       "label": "Days I watched or worked on it",
+       "unit": "days"
+      }
+     ],
+     "safety": "A water bowl is always safe to put out: wash and refill it every day. Putting out food for street animals should be done only with a grown-up, at a spot and time agreed with neighbours, and never from your hand."
+    },
+    {
+     "type": "predict",
+     "q": "How does a vaccine protect a dog from rabies?",
+     "options": [
+      "It kills germs, as soap does",
+      "It shows the body's defence cells a harmless form or piece of the virus, so that they remember and are ready",
+      "It makes the skin too thick to bite through"
+     ],
+     "answer": 1,
+     "why": "A vaccine is a rehearsal. The body's defence cells meet something that looks like the virus but cannot cause the disease, they learn how to deal with such a visitor, and some of them stay on as memory cells. If the real virus ever arrives, the answer is fast. If you chose the first, that is how soap and medicines such as antibiotics work, by attacking germs directly. A vaccine does nothing to germs. It teaches the body."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Dogs vaccinated, out of every 100 in a town",
+      "min": 0,
+      "max": 100,
+      "start": 20,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         0,
+         20
+        ],
+        "say": "Almost every dog a sick dog meets is unprotected. The rabies virus passes easily from dog to dog, and sometimes to people."
+       },
+       {
+        "at": [
+         21,
+         50
+        ],
+        "say": "The virus meets protected dogs more often, and some chains of passing-on stop. Outbreaks still keep going."
+       },
+       {
+        "at": [
+         51,
+         69
+        ],
+        "say": "Many chains break. But there are still enough unprotected dogs for the virus to keep finding a next one."
+       },
+       {
+        "at": [
+         70,
+         100
+        ],
+        "say": "At 70 in every 100 or more, the target set by the World Health Organization, a sick dog seldom meets an unprotected one. The virus dies out among the dogs. The unvaccinated dogs and the people of the town are shielded too."
+       }
+      ]
+     },
+     "do": "Slide up from 0. Find the point where the words change from 'keeps going' to 'dies out'.",
+     "see": "A vaccine protects more than the one who receives it. When enough are protected, the virus cannot travel, and everyone is safer, including those with no vaccine. New puppies are born every year, so the vaccinating has to be done again every year. In Goa, a campaign that vaccinated dogs across the whole state year after year was followed by several years with no human deaths from rabies reported."
+    },
+    {
+     "type": "know",
+     "title": "The body's defences, and vaccines",
+     "text": "Viruses, bacteria and other microbes are everywhere, and most do no harm. A few can make an animal ill. Every animal's body has a defence system, the immune system. White blood cells patrol the blood and the tissues. Some swallow invaders. Some make antibodies, molecules shaped to stick to one particular invader and mark them for removal. After the first meeting, memory cells remain, sometimes for life.\n\nThe word vaccine comes from vacca, the Latin for cow. In 1796 the English doctor Edward Jenner showed that giving a person cowpox, a mild disease caught from cattle, protected them from deadly smallpox. Dairy workers already knew this, and a farmer, Benjamin Jesty, had done it for his own family in 1774. Long before that, people in India, China, Africa and the Ottoman lands protected themselves against smallpox by a riskier method, using matter from a mild case. Lady Mary Wortley Montagu brought that method from Istanbul to England in 1721. In the same year in Boston it was used on the advice of Onesimus, an enslaved West African man, who explained how it was done among his own people.\n\nRabies is caused by viruses who travel in the saliva of an infected animal and enter through a bite or scratch. They move slowly along the nerves towards the brain. Once signs of illness appear there is almost never a cure. But a vaccine given soon after the bite, before the viruses reach the brain, nearly always prevents the disease. Louis Pasteur and Émile Roux first used such a vaccine on a bitten boy, Joseph Meister, in 1885. So after any bite or scratch from any animal: wash the wound with soap and running water for fifteen minutes, tell a grown-up and see a doctor that day. The World Health Organization estimates that about a third of all the world's deaths from rabies happen in India, and many are children.\n\nDogs and cats who live with people are vaccinated against rabies and several other diseases, and the dates are written on a card. Street dogs with a notched ear have been vaccinated too. Vaccines have wiped out one animal disease completely: rinderpest, a plague of cattle, was declared gone from the world in 2011 after decades of vaccinating herds. It is the only disease besides smallpox that people have ever ended.",
+     "unit": "sci.body.immune-system"
+    },
+    {
+     "type": "know",
+     "title": "Minds and feelings: what is known",
+     "text": "Here is what has been found. Mammals and birds have the same brain chemicals, and many of the same brain parts, that go with fear, pain, pleasure and attachment in humans, which is no surprise, since humans are animals. Animals in pain behave as people in pain do: they guard the place that hurts, lose interest in food and choose a painkiller when it is offered. Many play. Many form lasting bonds, and behave differently for a long time when a companion dies.\n\nFrom 2012 the scientist Gregory Berns trained dogs to lie still, awake and by choice, in a brain scanner. In a later study he found that a part of the brain linked with looking forward to good things answered to the smell of a familiar person more than to any other smell.\n\nTests can mislead when they are built around human senses. In 1970 Gordon Gallup showed that chimpanzees who see a mark on their own face in a mirror touch the mark, and he took this as a sign that they know the reflection is themselves. Dogs do not pass. But remember session 2: a dog's world is made of smell. In 2017 Alexandra Horowitz gave dogs a smell version. They spent longer sniffing their own urine mark when another scent had been added to it than when it was unchanged, as if noticing 'that is mine, but something is different'.\n\nIn 2024 a group of scientists and philosophers published the New York Declaration on Animal Consciousness, since signed by hundreds of researchers. It says there is strong scientific support for conscious experience in mammals and birds, and at least a realistic possibility of it in all animals with backbones and in many without, including insects, crabs and octopuses.\n\nWhat nobody knows is what any other being's experience is like from the inside, or how to compare one with another. Science has no test for that yet. Not knowing does not mean there is nothing there.",
+     "unit": "sci.animals.animal-minds"
+    },
+    {
+     "type": "people",
+     "who": "Rukmini Devi Arundale, and the people who look after animals in India",
+     "when": "Rukmini Devi, 1904 to 1986. The Prevention of Cruelty to Animals Act, 1960",
+     "where": "Chennai, and all over India",
+     "text": "Rukmini Devi Arundale, born in Madurai, is known first as the dancer who founded Kalakshetra in Chennai. She was also a member of the Rajya Sabha, and there in the early 1950s she brought a bill to protect animals from cruelty. It led to the Prevention of Cruelty to Animals Act of 1960, and she became the first head of the Animal Welfare Board of India, set up in 1962, and led it for over twenty years. India's Constitution now lists compassion for living creatures among the duties of every citizen.\n\nIn Chennai in 1959, Captain V. Sundaram, Usha Sundaram, who was one of India's early women pilots, and their family began rescuing injured animals. Their group became the Blue Cross of India. It was among the first anywhere to argue that street dogs should be operated on, vaccinated and returned to their own streets, and not killed.\n\nOthers work with wild neighbours. Vidya Athreya studied leopards who live among farms and villages in Maharashtra, and found that trapping them and moving them away led to more attacks, not fewer. In Assam, Purnima Devi Barman gathered thousands of village women into the 'Hargila Army' to protect the greater adjutant stork, a huge bird once chased away as a bad omen. In Arunachal Pradesh, Aparajita Datta works with Nyishi villagers, some of them former hunters, who now guard hornbill nests. J. Vijaya (1959 to 1987), India's first woman to study turtles as a scientist, travelled the country as a student recording how they were hunted and sold, and tracked down, in Kerala, a forest turtle whom scientists had hardly seen since the first description many years earlier. The turtle's scientific group name, Vijayachelys, now honours her. In the Mudumalai forest of Tamil Nadu, Bellie, of the Kattunayakan community, raised orphaned elephant calves named Raghu and Ammu with her husband Bomman, and in 2023 became the first woman appointed as an elephant keeper's assistant at the Theppakadu camp.\n\nAnd in nearly every street there is someone, known to all the dogs and cats, who puts out food and water, notices who is limping and telephones the vet.",
+     "credit": "Most of the daily work of caring for India's animals is done by people whose names are never recorded: feeders, municipal vaccination teams, vets and their assistants, forest watchers, and mahouts and herders whose knowledge was passed down in families."
+    },
+    {
+     "type": "open",
+     "q": "Do other animals have feelings and minds, and how sure can anyone be?",
+     "views": [
+      {
+       "who": "René Descartes (1596 to 1650), the French philosopher",
+       "view": "He is usually read as teaching that animals are machines, moving without feeling. For three centuries this view was used to excuse cruelty."
+      },
+      {
+       "who": "Charles Darwin, in a book of 1872",
+       "view": "The feelings of humans and of other animals differ in degree, not in kind. Fear, joy and affection have a shared history, and you can read them in a dog's face and body."
+      },
+      {
+       "who": "C. Lloyd Morgan, in 1894",
+       "view": "A warning that is still used: do not explain what an animal does by a complicated mental power if a plainer explanation fits the facts just as well."
+      },
+      {
+       "who": "Frans de Waal (1948 to 2024)",
+       "view": "There is an opposite mistake, which he called 'anthropodenial': refusing to see a likeness between ourselves and other animals when the evidence for it is in front of us."
+      },
+      {
+       "who": "Jain and Buddhist teaching, and the Tamil Tirukkural of Tiruvalluvar",
+       "view": "Every living being has a life that matters to that being, and the first duty is not to harm. This is a teaching of traditions, much older than the experiments, and it is not a finding of science."
+      },
+      {
+       "who": "Kristin Andrews, Jonathan Birch and Jeff Sebo, who led the New York Declaration (2024)",
+       "view": "Where there is a realistic chance that an animal can feel, it is wrong to ignore that chance when deciding how to treat them."
+      }
+     ]
+    },
+    {
+     "type": "open",
+     "q": "How should people and street dogs share a city?",
+     "views": [
+      {
+       "who": "India's Animal Birth Control Rules (2001, revised 2023)",
+       "view": "Street dogs are to be caught, operated on so they cannot breed, vaccinated against rabies and returned to the same street. They are not to be killed or moved elsewhere."
+      },
+      {
+       "who": "Families who have lost someone to rabies, many doctors, and residents who fear bites",
+       "view": "The programme has been too slow and too patchy in most cities. People, above all children, are still bitten and still die. Public places must be safe now."
+      },
+      {
+       "who": "Animal welfare groups and many vets",
+       "view": "Removing dogs has been tried for over a century and fails: new, unvaccinated dogs move into the emptied streets. Where vaccination and operations have truly reached most dogs, bites and rabies have fallen."
+      },
+      {
+       "who": "The courts",
+       "view": "India's Supreme Court heard this dispute again in 2025 and changed its own orders within weeks. The question is not settled, and you may live to help settle it."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "write",
+     "prompt": "Paste in or copy what you made. On the last page of your book write three lists: 'What I know about my animal', 'What nobody knows yet', and 'What I will do'. Sign and date it. Patient watching, written down, is how every study of animals has begun."
+    }
+   ]
+  }
+ ],
+ "book": {
+  "title": "My Animal Book",
+  "closing": "By the end your child has a book of about twenty-five pages in their own hand: a list of the animals who live nearby and a portrait of one they know as an individual, a smell map and a sound map, drawings of eyes in bright and dim light and of a face with every whisker, an ethogram with its tally and bar graph, a learning curve, a growth chart, a table of breaths and heartbeats, a time budget drawn as a circle, a coin-toss litter with its square of chances, a family history of animals and a timeline reaching back 40,000 years, and one real thing made at the end: a week-long ethogram, a care card, or a poster for the street. They also have a list of questions about animal minds, dreams and origins that science has not yet answered, and the habit of watching a neighbour of another kind with patience and respect."
+ }
+}
