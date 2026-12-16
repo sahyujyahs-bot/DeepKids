@@ -608,28 +608,28 @@
   "wrong_idea": "Memory is a recording, and remembering plays it back. It was believable because most everyday memories are close enough to the truth that nobody checks them."
  },
  "roots": {
-  "context": "We have been learning that a memory is built again each time it is called up. Now we ask what that tells us about ourselves and the world.",
+  "context": "We have been learning that a memory is built again each time it is called up. Now we ask what that shows about growing, about life and about who we are.",
   "deep_truth": {
-   "truth": "In the Word Nobody Said Test, a grown-up may have ticked a word you never read out, and felt sure. Their brain had kept the meaning of the list and built the words again from it. The true words and the built word felt the same to them. So remembering is something a mind does now, with what was kept and what is known today.",
-   "habit": "We speak of 'my memories' as things we have, stored safely like photographs in a box. That label makes the past look finished and separate from the person who is remembering it today.",
-   "evidence": "The ticks on your sheet. In studies with similar lists, many grown-ups tick at least one of the left-out words, and some rate that tick 'very sure'. Your lists are new, so your result may differ. If your grown-up ticked none, that is a result too, and it does happen. Try a second person, or a longer wait before the ticking."
+   "truth": "In the Word Nobody Said Test, a grown-up kept the meaning of your list, not the words. When they remembered, they built the words again, and a word nobody said slipped in. A seed keeps no tree, only instructions, and the tree is built now with today's soil, water and light. Your DNA keeps no body either, and each of us was built in the same way. Remembering and growing both read what was kept and make something new in the present.",
+   "habit": "We say 'my memories' and 'stored', as if the past were kept whole, like photographs in a box. The test shows that only a trace is kept and the picture is made again each time. The same is true of a seed and of DNA.",
+   "evidence": "The ticks on your sheet. In studies with similar lists, many grown-ups tick at least one of the left-out words, and some rate that tick 'very sure'. Your lists are new, so your result may differ. If your grown-up ticked none, that is a result too, and it does happen. Try a second person, or a longer wait before the ticking. For the seed half, soak a moong seed for a day. Nothing in it looks like a plant, yet a root and a shoot are built from the seed."
   },
   "three": {
-   "who_am_i": "The story of your life is not kept in one piece somewhere. You build it each time you tell it, from traces and from who you are now. So the one who remembers is always present, here and awake. You can ask who that one is.",
-   "what_is_life": "Every living being carries their past in their present form. A flatworm, a scrub jay and a reciter of verses are each changed by what happened and use the change later. Remembering is one of the things life does, in many kinds of bodies.",
-   "what_is_this_world": "Nobody can visit the past. It is known only through traces that exist now: a memory, a photograph, a tree ring, old light from a star. Each trace must be read by someone in the present. The world's past and the one who reads it cannot be pulled fully apart."
+   "who_am_i": "You were not kept anywhere, like a photograph. You were built, first from one cell with DNA from your parents, and you are being built now from what you eat, what you learn and what you remember. Everything you remember and everything you inherited is working in you today.",
+   "what_is_life": "A living being is the past at work in the present. DNA from crores of years of ancestors, habits from your own years, and immune cells that remember a past infection are each kept and then read again today. Life is memory unfolding, a trace kept and read again, over and over.",
+   "what_is_this_world": "Nobody can visit the past. It is met only through traces that exist now: a memory, a seed, a tree's rings, old light from a star. Each trace is read by someone or something in the present, so the past is always met in a present moment."
   },
-  "thread": "The test showed a brain making a past that never happened, and feeling certain about it. The same building makes your true memories. So what you call the past always comes to you through a present act of mind. This does not mean nothing happened. It means the knower is part of everything known. Consciousness is the ground in which every memory, true or false, appears, and to look for the one who remembers is to turn towards that ground. Many scientists explain remembering without this step, and their view is given below.",
+  "thread": "Your brain keeps a trace and builds the memory again each time. A seed and your DNA do the same: they keep a trace, and a plant or a person is built from that trace now, with what the world gives today. So remembering and growing are close kin, and DNA is a memory that life has kept and read again for about four hundred crore years. On this view life is memory unfolding, and consciousness is the ground in which every reading happens. Many scientists keep the word memory for brains and do not take this last step. Their view is given below.",
   "teachings": [
    {
-    "source": "Yoga Sutra of Patanjali, sutras 1.3, 1.4, 1.6 and 1.11",
-    "teaching": "Memory is one of five movements of the mind, listed with right knowing, error, imagining and sleep. Memory is defined as not letting slip an object once experienced. The text teaches that one who watches these movements is not any of them.",
-    "link": "Science now also places memory close to imagining, since nearly the same brain network does both. The sutra's further claim, that there is a watcher apart from the movements, is a teaching and not a finding."
+    "source": "Chandogya Upanishad 6.12",
+    "teaching": "Uddalaka tells his son Shvetaketu to break open a banyan fruit, then a seed, and asks what he sees. Shvetaketu sees nothing. Uddalaka says that from the fine thing he cannot see, the great banyan stands.",
+    "link": "A seed holds the tree in a way no eye can see, and the tree is built later from the seed. Today we know that part of the unseen is DNA. The text goes on to say that the same fine thing is in everything. That is a teaching and not a finding."
    },
    {
     "source": "Milindapanha, the dialogue of the monk Nagasena and King Milinda, in the questions on identity",
     "teaching": "A lamp burns all night. Is the flame of the first watch the same as the flame of the last watch? Nagasena answers that it is neither the same nor another. So too a person continues, without a fixed thing that stays unchanged.",
-    "link": "A memory that is rebuilt at every recall is like that flame: continuous with what came before and never identical to it. The lesson's science describes the flame. The text draws a conclusion about the self."
+    "link": "A memory that is built again at every recall is like that flame, continuous with what came before and never identical to it. A body built again from DNA each generation is like it too. The lesson's science describes the flame. The text draws a conclusion about the self."
    },
    {
     "source": "Augustine of Hippo, Confessions, book 10, written about 400 CE in North Africa",
@@ -643,26 +643,30 @@
     "status": "settled"
    },
    {
+    "text": "Some plants remember winter. Caroline Dean and her team studied a small plant called thale cress. A long cold spell switches off one gene, and the gene stays off when warm weather returns, so the plant flowers in spring. The cells keep this memory by marks on their DNA, with no neurons.",
+    "status": "settled"
+   },
+   {
     "text": "Why there is an inner experience of remembering at all, and not only the brain activity, is not explained by any accepted theory.",
     "status": "open"
    }
   ],
   "other_view": {
-   "who": "The Nyaya school of Indian philosophy, and most scientists who study memory",
-   "view": "The past happened in one definite way, whatever anyone remembers. Memories are physical traces in a brain, and they can be more or less accurate. With records, cross-checking and care, people can come close to the facts. That memory is rebuilt is a reason for careful method. It is not a reason to say that the past depends on a mind."
+   "who": "Most scientists who study memory, and the Nyaya school of Indian philosophy",
+   "view": "Memory means a person or an animal bringing back an experience they had. A seed and DNA are better described as development and inheritance, and calling them memory is a picture that helps and not a finding. The past also happened in one definite way, whatever anyone remembers. With records, cross-checking and care, people can come close to the facts. That memory is rebuilt is a reason for careful method. It is not a reason to say that the past depends on a mind."
   },
   "practice": {
-   "title": "Watching a memory arrive",
+   "title": "A seed and a memory",
    "mins": 3,
-   "say": "Sit quietly and close your eyes. Take two slow breaths. Now let a memory from last week come, any ordinary one. Do not hold on to it. Just look. Is it a picture, a sound or a feeling? Are you seeing through your own eyes or from outside? Now notice one more thing. The memory is from last week, but the looking is happening now. Rest for a few breaths with the one who is looking. Then open your eyes.",
-   "kid": "Close your eyes and take two slow breaths. Let a memory from last week come. Is it a picture, a sound or a feeling? Now notice this: the memory is from last week, but you are looking at it right now. Stay for a few breaths with the one who is looking."
+   "say": "Hold one dry seed in your open palm, such as a moong grain. Look at the seed for one full breath. Nothing in it looks like a plant. Now close your eyes and let one memory from this week come. Nothing in your head looked like that memory either, until it arrived. Both were kept as a trace, and both are built when something calls them. Take two slow breaths and open your eyes.",
+   "kid": "Hold one seed in your palm and look at the seed for a breath. The seed looks nothing like a plant. Now close your eyes and let a memory from this week come. It was built just now, from a trace. Take two slow breaths."
   },
   "ask": [
-   "A memory is from the past, but remembering happens now. So where is the past?",
-   "If your life story is rebuilt at each telling, who is the one telling it?",
-   "A hymn can be kept exact for centuries and a family story drifts in a few years. Which of them is 'memory'?"
+   "If a tree is built again from a seed every time, is the new tree the same tree as the one that made the seed?",
+   "Which is the memory: the trace that was kept, or the remembering that happens now?",
+   "Your DNA came from your parents, and theirs from their parents. When you grow, whose memory is being read?"
   ],
-  "art": "A child sitting with eyes closed, a small glowing scene of last week floating in front, and a soft light behind the child's head showing the one who looks."
+  "art": "A child's open palm holding a seed, with a faint tree rising from the seed, and above the seed a thought-cloud where a scene from last week is being built from small dots."
  },
  "open_questions": [
   {
@@ -715,7 +719,7 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The routine parts are to be written from these cards. The main investigation makes the child the experimenter and a grown-up the one tested, so the child's own memory is never put under pressure. Every card that mentions errors says that they are how a healthy memory works. The card on rich false memories says plainly that most memories of important events are right in their main points and that a child who is worried about something should tell a trusted grown-up. Later helpers must keep that line. Memory loss and dementia are described kindly, with no advice. The lessons on habits (Class 4), on sleep (Class 5) and on thinking and memory (Class 3) are each pointed to once and not repeated.\n\nFact check 11 Dec 2026: web sources confirmed the Irish repeat of the lost-in-the-mall study (35 in 100) and the Brewin and Andrews review figures, and that Cyclone Gaja felled tens of lakhs of coconut trees. Corrected or softened: the Ayumu description, the Brewin and Andrews view (their 15 in 100 is disputed), 'which they love', the line that Tulving softened his view, Jill Price's name, the caste wording on Vedic training, the 'checking codes' comparison, the maths rounding. The digits in the chunking activity no longer hold a 1234567 run. The project now says exactly what 'read again' and 'call it up' mean. The line that most memories of important events are right, and that a worried child tells a trusted grown-up, is kept in the false-memory card, the test, the warm-up quiz and the challenge worksheet. The remaining items in verify still need a person with the sources. Second fact check (11 Dec 2026): 19 confirmed, 0 corrected, 0 softened, 4 left. Live source read: the lost-in-the-mall study (24 people, about a quarter, 1995). No text was changed. The other confirmed items matched standard reference knowledge of the named papers and books; they were not each opened again. Fourth fact check 11 Dec 2026: 15 confirmed, 1 corrected, 0 softened, 0 still open, 1 need a home trial.",
+  "note": "Deep fields only. The routine parts are to be written from these cards. The main investigation makes the child the experimenter and a grown-up the one tested, so the child's own memory is never put under pressure. Every card that mentions errors says that they are how a healthy memory works. The card on rich false memories says plainly that most memories of important events are right in their main points and that a child who is worried about something should tell a trusted grown-up. Later helpers must keep that line. Memory loss and dementia are described kindly, with no advice. The lessons on habits (Class 4), on sleep (Class 5) and on thinking and memory (Class 3) are each pointed to once and not repeated.\n\nFact check 11 Dec 2026: web sources confirmed the Irish repeat of the lost-in-the-mall study (35 in 100) and the Brewin and Andrews review figures, and that Cyclone Gaja felled tens of lakhs of coconut trees. Corrected or softened: the Ayumu description, the Brewin and Andrews view (their 15 in 100 is disputed), 'which they love', the line that Tulving softened his view, Jill Price's name, the caste wording on Vedic training, the 'checking codes' comparison, the maths rounding. The digits in the chunking activity no longer hold a 1234567 run. The project now says exactly what 'read again' and 'call it up' mean. The line that most memories of important events are right, and that a worried child tells a trusted grown-up, is kept in the false-memory card, the test, the warm-up quiz and the challenge worksheet. The remaining items in verify still need a person with the sources. Second fact check (11 Dec 2026): 19 confirmed, 0 corrected, 0 softened, 4 left. Live source read: the lost-in-the-mall study (24 people, about a quarter, 1995). No text was changed. The other confirmed items matched standard reference knowledge of the named papers and books; they were not each opened again. Fourth fact check 11 Dec 2026: 15 confirmed, 1 corrected, 0 softened, 0 still open, 1 need a home trial.\n\nRoots rewritten 16 Dec 2026 to bring in DNA as memory and life as memory unfolding. Facts still to verify: Chandogya Upanishad 6.12 wording, the thale cress cold-memory finding credited to Caroline Dean's group, and 'about four hundred crore years' for the age of the line of DNA copying.",
   "main_investigation": "The Word Nobody Said Test. The child is the scientist. The child reads four lists of ten linked words aloud to a grown-up, one word every two seconds. Each list points to one word that is left out, for example sleep, sweet, rain and needle. After a two-minute chat about something else, the grown-up gets a sheet of 24 words: 12 that were read, 8 unrelated words that were not, and the 4 left-out words. The grown-up ticks each word they heard and marks how sure they are. The child predicts beforehand how many wrong ticks there will be and where. Then the child scores the sheet and, if they like, swaps roles with four new lists. It can be done over a phone call with a relative. Backup: if the grown-up ticks none of the four, lengthen the chat to ten minutes or try a second person.",
   "verify": [
    "Fourth check 11 Dec 2026: home trial of the four custom word lists on several adults (does each produce the left-out word often, including the new Indian lists)."
