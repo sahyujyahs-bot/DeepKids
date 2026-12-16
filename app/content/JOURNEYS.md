@@ -74,7 +74,7 @@ Each project keeps all its existing fields (`id, name, level, idea, need, about,
 ],
 "try_next": "one way to take the project further, a changed variable or a new question"
 ```
-`plan` only where the craft really takes more than one sitting (drying, setting, growing, practice, a game played over rounds). Otherwise omit. Every project has at least 2 `behind` items, covering at least two of science, maths, history/people, and at least one of them has a `pic`. Ten projects per stream, levels 1 to 3 spread like the other streams.
+`plan` only where the craft really takes more than one sitting (drying, setting, growing, practice, a game played over rounds). Otherwise omit. Every project has at least 2 `behind` items, covering at least two of science, maths, history/people, and at least one of them has a `pic`. Ten projects per stream: two at each of the five levels (1 simplest to 5 deepest).
 
 ## Checks before you finish
 - The file parses as JSON (`python3 -c "import json;json.load(open(path))"`).

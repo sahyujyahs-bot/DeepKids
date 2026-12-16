@@ -835,7 +835,7 @@
  {
   "id": "leaftile",
   "name": "Press a leaf into a clay tile",
-  "level": 1,
+  "level": 2,
   "idea": "Soft clay copies whatever is pressed into it, down to the thinnest vein of a leaf. And as clay dries, the whole tile shrinks. You can measure how much.",
   "need": "real clay or air-dry clay as big as an orange, a rolling pin or a round bottle, two pencils of the same thickness, an old cloth, a ruler, a blunt butter knife, a fallen leaf with strong veins (peepal, guava, hibiscus), a drinking straw, newspaper, a notebook",
   "about": "You will roll a flat tile, print a leaf in the clay, and scratch a line exactly 100 millimetres long on the back. Then you will measure the line every day as the tile dries. Making takes 30 minutes and drying takes four or five days. Both kinds of clay work. Real clay usually shrinks more, so the change is easier to measure. Use a fallen leaf, or ask a grown-up which plant can spare one leaf, and take no more.",
@@ -1750,7 +1750,7 @@
  {
   "id": "coilpot",
   "name": "Build a pot from coils",
-  "level": 2,
+  "level": 3,
   "idea": "A pot can grow upward ring by ring, from ropes of clay. Rings laid further out make the pot wider, and rings laid further in close it. Each ring is a circle, and every circle needs a rope a little more than three times as long as the circle is wide.",
   "need": "real clay as big as two oranges (from a potter or a river bank with a grown-up), or air-dry clay; a small bowl of water, a fork or an old toothbrush, an old cloth, a steel tumbler, a piece of string, a ruler, a metal spoon, a notebook",
   "about": "You will build a pot about as tall as your hand from a flat base and six or seven rings of clay rope. You will also find, with string, how long a rope must be to go once round a circle. Making takes 45 minutes on the first day and 15 minutes on the second, and drying takes four days. Potters in many parts of India, and many of them women, build large pots this way with no wheel.",
@@ -2224,7 +2224,7 @@
  {
   "id": "kulhad",
   "name": "Make a kulhad, a clay cup",
-  "level": 2,
+  "level": 3,
   "idea": "A flat slab of clay wrapped into a tube becomes a cup. How much a cup holds depends on how wide and how tall it is, and the answer grows much faster than you would guess. As the cup dries, you can weigh the water leaving.",
   "need": "real clay as big as an orange (from a potter or a river bank with a grown-up), or air-dry clay; a steel tumbler with straight sides, newspaper, a rolling pin or bottle, two pencils, a blunt butter knife, a fork, a little water, a kitchen weighing scale if you have one, a cup of rice or ragi, a spoon, a ruler, a notebook",
   "about": "You will roll a slab, wrap it round a tumbler, and join on a base to make a cup. Then you will weigh the cup each day as it dries, and measure how much it holds, using rice. Making takes 40 minutes and drying takes four days. A sun-dried cup is for dry things, such as roasted peanuts. To drink chai from it, the cup must be fired by a potter. Potters make kulhads on the wheel, very fast, and after one use the cup can go back to the soil.",
@@ -2696,7 +2696,7 @@
  {
   "id": "clayhorse",
   "name": "Make a clay horse toy",
-  "level": 2,
+  "level": 4,
   "idea": "A thick rope of clay, cut at both ends, stands up on four legs. A toy animal has to balance, and a body that matches on its left and right sides balances more easily. People in India have made clay animals for children for more than four thousand years.",
   "need": "real clay as big as an orange (from a potter or a river bank with a grown-up), or air-dry clay; a blunt butter knife, a fork, a little water, a pencil, a ruler, an old cloth, a notebook. For colour when dry: poster paint, or turmeric and rice flour mixed with water.",
   "about": "You will make a horse about as long as your hand, from one thick rope of clay and a few added parts. You will test whether your horse balances, and change the shape until the toy stands. Making takes 45 minutes and drying takes five days, because the body is thick. Before you start, look closely at a real horse, a picture, or a clay horse at a village shrine or a craft shop. Notice the long neck, the ears and where the legs join the body.",
@@ -3171,7 +3171,7 @@
  {
   "id": "matka",
   "name": "Test how a clay pot cools water",
-  "level": 3,
+  "level": 4,
   "idea": "Water in a fired clay pot gets cooler than the air around it, with no ice and no electricity. A little water seeps through the wall and dries off the outside, and drying takes heat away. How well this works depends on your air, and you can measure it.",
   "need": "a small unglazed fired clay water pot from a potter (this must be a fired pot: a sun-dried pot turns to mud), a steel vessel with a lid that holds about the same amount, a kitchen or room thermometer (a fever thermometer will not do: it only reads near body temperature), a mug, a clock, two plates, graph paper or squared paper, a notebook. For the lid: real clay as big as a lemon, a rolling pin or bottle, two pencils, a ruler.",
   "about": "This is the one project where a potter makes the pot. A pot that holds water has to be fired, and firing is a potter's skill. You make a clay lid to fit the pot, allowing for shrinking, and you run the test: the same water in the clay pot and in a steel vessel, side by side, read every hour for five hours. Then you draw the graph and change one thing. The lid takes 20 minutes and three days to dry. The test takes one day at home. The pot has many names: paanai in Tamil, kunda in Telugu, madike in Kannada, kalam in Malayalam, matka or ghada in Hindi.",
@@ -3610,7 +3610,7 @@
  {
   "id": "claywhistle",
   "name": "Make a clay bird whistle",
-  "level": 3,
+  "level": 5,
   "idea": "A hollow ball of clay with one sharp edge can sing. Your breath is squeezed into a thin flat stream, the stream hits the edge, and the air inside the hollow starts to shake. The size of the hollow sets the note. Most first whistles stay silent, and finding out why is the real work here.",
   "need": "real clay as big as an orange (from a potter or a river bank with a grown-up), or air-dry clay; a flat ice-cream stick, a blunt butter knife, a fork, a toothpick, a drinking straw, a little water, a ruler, an old cloth, a notebook. Patience: allow an hour, and expect to try several times.",
   "about": "You will join two small pinch pots into a hollow egg, add a mouthpiece, and cut an airway and a window so that the egg whistles. Then you will shape the egg into a bird. Making takes about an hour and drying takes four days. Children in the Harappan cities had clay bird whistles more than four thousand years ago, and potters still sell them at fairs. Each whistle is blown by one person only. An unfired whistle goes soft where it gets wet, so wipe the mouthpiece dry after each try.",
@@ -4059,7 +4059,7 @@
  {
   "id": "potfor",
   "name": "Design and make a pot for one person",
-  "level": 3,
+  "level": 5,
   "idea": "A good pot begins with a person and a need. A designer asks, measures, draws, makes, tests and asks again. You already know three ways to build and how much your clay shrinks. Now you put them to work for someone at home.",
   "need": "real clay (from a potter or a river bank with a grown-up) or air-dry clay, as much as two or three oranges; everything you used for the pinch pot, coil pot and slab cup; a ruler, a tape measure or a string, plain paper, scissors, a pencil, a notebook; your shrinking number from the leaf tile, if you made one",
   "about": "You will choose one person at home, find out what they need a small pot for, measure the things the pot must hold, draw the pot at full size, make it bigger to allow for shrinking, and build it. Then you will test it against what they asked for, give it, and come back in a week to ask how it is working. Allow a week in all. The pot is sun-dried, so plan it for dry things: spectacles, keys, hair clips, pens, seeds. If the person wants it for water or food, plan a visit to a potter to have it fired.",
