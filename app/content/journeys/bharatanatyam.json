@@ -1,0 +1,3406 @@
+{
+ "id": "bharatanatyam",
+ "name": "Bharatanatyam",
+ "for": [
+  "Dance"
+ ],
+ "match": [
+  "bharatanatyam",
+  "bharathanatyam",
+  "bharatnatyam",
+  "dance",
+  "classical dance",
+  "adavu",
+  "mudra"
+ ],
+ "about": "Twelve sittings that take a child who loves Bharatanatyam through everything that lies behind the dance: the maths of tala and its three speeds, the balance and effort of the half-sitting stance, the geometry of the body and the floor, the nine feelings and the hand gestures, the physics of bells and the drone, silk, jewellery and stage light, and the honest history of the women and teachers who kept the dance alive. It does not teach postures or steps, which need a teacher; each sitting has something real to try and measure at home, and adds pages to a book the child keeps.",
+ "sessions": [
+  {
+   "id": "clap",
+   "n": 1,
+   "title": "The count under the dance",
+   "question": "What is a dancer counting, all the time, while she dances?",
+   "minutes": 25,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Bharatanatyam is a dance from Tamil Nadu, in the south of India. When you watch a dancer, her feet, her hands and the drum all seem to know the same secret. They do. Under the whole dance runs a count that goes round and round, like the days of the week. The count is called a tala. The one used most is Adi tala, and it has eight beats. Today you need only yourself, a floor to sit on and your two hands.",
+     "pic": {
+      "k": "draw",
+      "w": 134,
+      "h": 70,
+      "items": [
+       [
+        "dark",
+        "M7 30a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z"
+       ],
+       [
+        "paper",
+        "M21 30a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z"
+       ],
+       [
+        "paper",
+        "M35 30a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z"
+       ],
+       [
+        "paper",
+        "M49 30a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z"
+       ],
+       [
+        "dark",
+        "M69 30a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z"
+       ],
+       [
+        "paper",
+        "M83 30a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z"
+       ],
+       [
+        "dark",
+        "M103 30a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z"
+       ],
+       [
+        "paper",
+        "M117 30a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z"
+       ],
+       [
+        "thin",
+        "M5 20H61V52H5ZM67 20H95V52H67ZM101 20H129V52H101Z"
+       ]
+      ],
+      "text": [
+       [
+        12,
+        44,
+        "1"
+       ],
+       [
+        26,
+        44,
+        "2"
+       ],
+       [
+        40,
+        44,
+        "3"
+       ],
+       [
+        54,
+        44,
+        "4"
+       ],
+       [
+        74,
+        44,
+        "5"
+       ],
+       [
+        88,
+        44,
+        "6"
+       ],
+       [
+        108,
+        44,
+        "7"
+       ],
+       [
+        122,
+        44,
+        "8"
+       ],
+       [
+        33,
+        14,
+        "clap + 3 fingers"
+       ],
+       [
+        81,
+        14,
+        "clap, turn"
+       ],
+       [
+        115,
+        14,
+        "clap, turn"
+       ],
+       [
+        67,
+        64,
+        "4 + 2 + 2 = 8"
+       ]
+      ],
+      "caption": "The eight beats of Adi tala in a row. The dark dots are claps, on beats 1, 5 and 7. Beats 2, 3 and 4 are counted on the fingers. On beats 6 and 8 the hand turns over. The parts are 4, 2 and 2."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Keep Adi tala with your own hand",
+     "need": "Yourself, a floor to sit on, and your hands. A helper is useful but not needed.",
+     "steps": [
+      {
+       "t": "Sit down comfortably. Rest your left hand on your knee, palm up. Your right hand does the counting."
+      },
+      {
+       "t": "Beat 1: clap your right palm down on your left palm. Say 'one'."
+      },
+      {
+       "t": "Beats 2, 3 and 4: touch your right little finger to the left palm, then the ring finger, then the middle finger. Say 'two, three, four'."
+      },
+      {
+       "t": "Beat 5: clap. Beat 6: turn the right hand over and lay its back on your palm. Beat 7: clap. Beat 8: turn it over again. Say every number aloud."
+      },
+      {
+       "t": "Go round again without stopping: after 8 comes 1. Keep the beats as even as a ticking clock. Slow is good."
+      },
+      {
+       "t": "Count how many rounds you can keep without a slip. Then try it with your eyes shut."
+      },
+      {
+       "t": "If you have a helper: you keep the tala, and they take one step for every beat. Guess first how many steps they will take in four rounds. Then count."
+      }
+     ],
+     "record": [
+      {
+       "k": "rounds",
+       "label": "Rounds of Adi tala I kept without a slip",
+       "unit": "rounds"
+      },
+      {
+       "k": "steps4",
+       "label": "Steps my helper took in four rounds",
+       "unit": "steps"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "You keep Adi tala for five rounds without stopping. How many beats is that?",
+     "options": [
+      "13 beats",
+      "40 beats",
+      "58 beats"
+     ],
+     "answer": 1,
+     "why": "Forty. Each round has 8 beats, and five rounds is 5 lots of 8. If you said 13, you added 5 and 8, which is an easy slip: the rounds are not extra beats, they are how many times the eight comes again."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M32 40a28 28 0 1 0 56 0a28 28 0 1 0 -56 0Z"
+       ],
+       [
+        "dark",
+        "M56.5 12.0a3.5 3.5 0 1 0 7.0 0a3.5 3.5 0 1 0 -7.0 0Z"
+       ],
+       [
+        "paper",
+        "M76.3 20.2a3.5 3.5 0 1 0 7.0 0a3.5 3.5 0 1 0 -7.0 0Z"
+       ],
+       [
+        "paper",
+        "M84.5 40.0a3.5 3.5 0 1 0 7.0 0a3.5 3.5 0 1 0 -7.0 0Z"
+       ],
+       [
+        "paper",
+        "M76.3 59.8a3.5 3.5 0 1 0 7.0 0a3.5 3.5 0 1 0 -7.0 0Z"
+       ],
+       [
+        "dark",
+        "M56.5 68.0a3.5 3.5 0 1 0 7.0 0a3.5 3.5 0 1 0 -7.0 0Z"
+       ],
+       [
+        "paper",
+        "M36.7 59.8a3.5 3.5 0 1 0 7.0 0a3.5 3.5 0 1 0 -7.0 0Z"
+       ],
+       [
+        "dark",
+        "M28.5 40.0a3.5 3.5 0 1 0 7.0 0a3.5 3.5 0 1 0 -7.0 0Z"
+       ],
+       [
+        "paper",
+        "M36.7 20.2a3.5 3.5 0 1 0 7.0 0a3.5 3.5 0 1 0 -7.0 0Z"
+       ],
+       [
+        "red",
+        "M57.8 12a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0Z"
+       ]
+      ],
+      "text": [
+       [
+        60.0,
+        5.5,
+        "1"
+       ],
+       [
+        86.2,
+        16.0,
+        "2"
+       ],
+       [
+        97.0,
+        41.5,
+        "3"
+       ],
+       [
+        86.2,
+        67.0,
+        "4"
+       ],
+       [
+        60.0,
+        77.5,
+        "5"
+       ],
+       [
+        33.8,
+        67.0,
+        "6"
+       ],
+       [
+        23.0,
+        41.5,
+        "7"
+       ],
+       [
+        33.8,
+        16.0,
+        "8"
+       ]
+      ],
+      "moves": [
+       {
+        "item": 9,
+        "path": "M60 12A28 28 0 1 1 59.9 12",
+        "dur": 8,
+        "loop": true
+       }
+      ],
+      "pulses": [
+       {
+        "item": 1,
+        "dur": 8
+       }
+      ],
+      "caption": "Eight beats set round a circle like the hours on a clock. A red dot goes round, one beat each second. The dark dots, beats 1, 5 and 7, are the claps. After beat 8 the dot is back at beat 1."
+     },
+     "do": "Watch the red dot go round. Keep the tala with your hand so that your clap lands exactly when the dot touches a dark dot. Then look away for one whole round and look back: are you still together?",
+     "see": "A tala is a circle, not a line. It has no last beat that ends things: beat 8 leads straight back to beat 1. Beat 1 has its own name, samam, the place where everyone meets.",
+     "wish": "A tala wheel: eight beats round a circle with a dot going round at a speed the child sets. A small hand in the middle shows the action for each beat (clap, little finger, ring finger, middle finger, clap, turn, clap, turn) and a soft click sounds on each beat, louder on beat 1."
+    },
+    {
+     "type": "know",
+     "title": "A tala is a circle of beats",
+     "text": "One full round of a tala is called an avartanam. Adi tala's round has 8 beats, and the hand shows them in three parts. The first part is a clap and three finger counts: 4 beats. The second part is a clap and a turn of the hand: 2 beats. The third part is the same again: 2 beats.\n\nWhy keep it with the hand? A dance has many people in it: the dancer, the singer, the drummer, and the person who conducts with small cymbals. Nobody has a clock. The hand is a clock everyone can see, and the claps tell you where in the round you are even if you lost count.\n\nBharatanatyam shares its talas with Carnatic music, the classical music of South India. Adi tala is the most common, but there are many others, with rounds of 3, 5, 6, 7, 10 and more beats.\n\nYou did not learn a dance step today, and that is on purpose. The steps and postures of Bharatanatyam are taught by a teacher, slowly, so that the body grows strong enough for them. These twelve sittings are about what lies behind the dance: its maths, its science, its history and its people.",
+     "unit": "math.patterns.repeating-patterns"
+    },
+    {
+     "type": "math",
+     "title": "4 + 2 + 2 = 8",
+     "text": "Look at the three parts of Adi tala. The big part, 4, is half of 8. Each small part, 2, is half of 4, which makes it a quarter of 8. One round is a half and two quarters.",
+     "worked": [
+      {
+       "t": "One round.",
+       "eq": "4 + 2 + 2 = 8"
+      },
+      {
+       "t": "Two rounds.",
+       "eq": "8 + 8 = 16"
+      },
+      {
+       "t": "Four rounds, the helper's steps.",
+       "eq": "4 × 8 = 32"
+      },
+      {
+       "t": "Each round has three claps: on beats 1, 5 and 7. In four rounds:",
+       "eq": "4 × 3 = 12 claps"
+      }
+     ],
+     "ask": [
+      {
+       "q": "How many beats are there in three rounds?",
+       "a": "3 × 8 = 24 beats.",
+       "hint": "8 + 8 + 8."
+      },
+      {
+       "q": "Your helper took {steps4} steps in four rounds. Was that 32? If not, what might have happened?",
+       "a": "Four rounds is 32 beats. A different number means a step was missed or added, or the beats were not even. Try again more slowly.",
+       "hint": "4 × 8."
+      },
+      {
+       "q": "You have counted 20 beats, starting from beat 1. What does your hand do on the very next beat?",
+       "a": "It claps. 20 beats is two full rounds (16) and 4 more, so the next beat is beat 5, the second clap.",
+       "hint": "Take away 8 until you cannot."
+      },
+      {
+       "q": "A song lasts 10 rounds. How many times does the hand turn over?",
+       "a": "20 times. The hand turns on beats 6 and 8, twice in each round.",
+       "hint": "2 turns a round."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Snowball the cockatoo, Irena Schulz and Aniruddh Patel",
+     "when": "2009",
+     "where": "Indiana and California, USA",
+     "text": "Can anyone besides a human keep a beat? For a long time many scientists thought not. Then Irena Schulz, who ran a bird shelter, noticed that a sulphur-crested cockatoo named Snowball bobbed his head and lifted his feet in time with his favourite songs. The scientist Aniruddh Patel and his team tested him fairly: they played the same song slower and faster. Snowball changed his own speed to match, not every time, but far more often than luck would allow. He was hearing the beat and moving to it. Ten years later the same team counted fourteen different dance moves that Snowball had made up.",
+     "credit": "Irena Schulz saw it first and looked after Snowball. She is one of the authors of the study, though the news stories mostly named only the scientists."
+    },
+    {
+     "type": "open",
+     "q": "Why can some animals move to a beat, and others seemingly not?",
+     "views": [
+      {
+       "who": "Aniruddh Patel, a scientist who studies music and the brain",
+       "view": "Suggested that keeping a beat grows out of the skill of copying sounds. Parrots, humans and a few other animals learn their calls by listening and copying, and that links hearing and moving very closely in their brains."
+      },
+      {
+       "who": "Peter Cook and colleagues at the University of California, Santa Cruz",
+       "view": "In 2013 they taught Ronan, a California sea lion, to bob her head in time to music, even to songs she had never heard. Sea lions are not known to copy sounds, so the answer may be wider than Patel's idea."
+      },
+      {
+       "who": "What nobody knows yet",
+       "view": "Whether many more animals feel a beat and simply do not show it in a way that humans notice. Very few kinds of animals have been tested."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "This is page one of your dance book. Draw eight boxes in a row for the eight beats of Adi tala. Invent your own three little signs: one for a clap, one for a finger count, one for a turn of the hand. Fill the boxes. Underneath, write how many rounds you kept without a slip.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "speeds",
+   "n": 2,
+   "title": "Three speeds on one beat",
+   "question": "How can a dancer go twice as fast when the beat has not changed at all?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "In a dance class the teacher taps a wooden stick on a small block: tak, tak, tak, steady as your Adi tala from last time. The students do one step on each tap. Then, with the taps staying exactly the same, they do the step twice as fast. Then twice as fast again. The beat did not speed up. They fitted more inside each beat.",
+     "pic": {
+      "k": "draw",
+      "w": 150,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M10 14H110M10 38H110M10 62H110"
+       ],
+       [
+        "cut",
+        "M10 8V68"
+       ],
+       [
+        "cut",
+        "M35 8V68"
+       ],
+       [
+        "cut",
+        "M60 8V68"
+       ],
+       [
+        "cut",
+        "M85 8V68"
+       ],
+       [
+        "cut",
+        "M110 8V68"
+       ],
+       [
+        "dark",
+        "M7.4 14a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0Z"
+       ],
+       [
+        "dark",
+        "M32.4 14a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0Z"
+       ],
+       [
+        "dark",
+        "M57.4 14a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0Z"
+       ],
+       [
+        "dark",
+        "M82.4 14a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0Z"
+       ],
+       [
+        "dark",
+        "M7.8 38a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0Z"
+       ],
+       [
+        "dark",
+        "M20.3 38a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0Z"
+       ],
+       [
+        "dark",
+        "M32.8 38a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0Z"
+       ],
+       [
+        "dark",
+        "M45.3 38a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0Z"
+       ],
+       [
+        "dark",
+        "M57.8 38a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0Z"
+       ],
+       [
+        "dark",
+        "M70.3 38a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0Z"
+       ],
+       [
+        "dark",
+        "M82.8 38a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0Z"
+       ],
+       [
+        "dark",
+        "M95.3 38a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0Z"
+       ],
+       [
+        "dark",
+        "M8.4 62a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+       ],
+       [
+        "dark",
+        "M14.65 62a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+       ],
+       [
+        "dark",
+        "M20.9 62a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+       ],
+       [
+        "dark",
+        "M27.15 62a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+       ],
+       [
+        "dark",
+        "M33.4 62a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+       ],
+       [
+        "dark",
+        "M39.65 62a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+       ],
+       [
+        "dark",
+        "M45.9 62a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+       ],
+       [
+        "dark",
+        "M52.15 62a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+       ],
+       [
+        "dark",
+        "M58.4 62a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+       ],
+       [
+        "dark",
+        "M64.65 62a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+       ],
+       [
+        "dark",
+        "M70.9 62a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+       ],
+       [
+        "dark",
+        "M77.15 62a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+       ],
+       [
+        "dark",
+        "M83.4 62a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+       ],
+       [
+        "dark",
+        "M89.65 62a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+       ],
+       [
+        "dark",
+        "M95.9 62a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+       ],
+       [
+        "dark",
+        "M102.15 62a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        5,
+        "four beats"
+       ],
+       [
+        132,
+        15,
+        "1 on a beat"
+       ],
+       [
+        132,
+        39,
+        "2 on a beat"
+       ],
+       [
+        132,
+        63,
+        "4 on a beat"
+       ]
+      ],
+      "caption": "Four beats, marked by upright lines. In the top row, the first speed, there is one dot on each beat. In the middle row, the second speed, there are two dots in each beat. In the bottom row, the third speed, there are four. The upright lines, the beats, never move."
+     }
+    },
+    {
+     "type": "try",
+     "title": "One, two and four on a beat",
+     "need": "Your hands and knees, and a helper to keep a slow, steady clap. A clock with a seconds hand helps the helper stay even.",
+     "steps": [
+      {
+       "t": "Sit on the floor or a chair. Your helper claps slowly and evenly, about one clap every two seconds, and keeps going whatever you do."
+      },
+      {
+       "t": "First speed: pat your knees once on every clap, left hand then right hand, saying 'tai' each time. Do this for 8 claps."
+      },
+      {
+       "t": "Second speed: the helper claps just as slowly. Now pat twice for every clap: 'tai ya, tai ya'. Do this for 8 claps."
+      },
+      {
+       "t": "Third speed: four pats for every clap: 'ta ka dhi mi, ta ka dhi mi'. The 'ta' lands on the clap."
+      },
+      {
+       "t": "Swap. You clap and your helper pats. Tell them, kindly, whether their pats stayed even."
+      },
+      {
+       "t": "Now a harder one: three pats on every clap, 'ta ki ta, ta ki ta'. Notice how different it feels: rounder, like a gallop."
+      }
+     ],
+     "record": [
+      {
+       "k": "pats1",
+       "label": "Pats in 8 claps, first speed",
+       "unit": "pats"
+      },
+      {
+       "k": "pats2",
+       "label": "Pats in 8 claps, second speed",
+       "unit": "pats"
+      },
+      {
+       "k": "pats3",
+       "label": "Pats in 8 claps, third speed",
+       "unit": "pats"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "In the third speed, how many sounds fit into one round of Adi tala?",
+     "options": [
+      "16 sounds",
+      "24 sounds",
+      "32 sounds"
+     ],
+     "answer": 2,
+     "why": "32. The third speed puts four sounds on every beat, and a round has 8 beats: 8 × 4. Sixteen is the second speed, two on a beat. Twenty-four is what you get with three on a beat, the gallop you tried at the end."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Sounds on every beat",
+      "min": 1,
+      "max": 9,
+      "start": 1,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "First speed. One sound on each beat: 8 in a round of Adi tala. Say 'tai'."
+       },
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "Second speed. Two on each beat: 16 in a round. Say 'tai ya'."
+       },
+       {
+        "at": [
+         3,
+         3
+        ],
+        "say": "Three on a beat: 24 in a round. This walk of the beat is called tisra. Say 'ta ki ta'."
+       },
+       {
+        "at": [
+         4,
+         4
+        ],
+        "say": "Third speed. Four on a beat: 32 in a round. The usual walk, called chatusra. Say 'ta ka dhi mi'."
+       },
+       {
+        "at": [
+         5,
+         5
+        ],
+        "say": "Five on a beat: 40 in a round. Called khanda. Say 'ta ka ta ki ta'."
+       },
+       {
+        "at": [
+         6,
+         6
+        ],
+        "say": "Six on a beat: 48 in a round. This is tisra at double speed: 'ta ki ta' twice."
+       },
+       {
+        "at": [
+         7,
+         7
+        ],
+        "say": "Seven on a beat: 56 in a round. Called misra. Say 'ta ki ta, ta ka dhi mi': 3 and 4."
+       },
+       {
+        "at": [
+         8,
+         8
+        ],
+        "say": "Eight on a beat: 64 in a round. A fourth speed. Only quick, trained feet and tongues can do it clearly."
+       },
+       {
+        "at": [
+         9,
+         9
+        ],
+        "say": "Nine on a beat: 72 in a round. Called sankirna. Say 'ta ka dhi mi, ta ka ta ki ta': 4 and 5."
+       }
+      ]
+     },
+     "do": "Slide from 1 to 9. At each stop, work out how many sounds fit in a round of 8 beats before you read the answer. Try saying the syllables while a helper claps slowly.",
+     "see": "The numbers in a round are the 8 times table: 8, 16, 24, 32, 40. Doubling gives the three speeds: 1, 2, 4. The other numbers, 3, 5, 7 and 9, change the feel of the beat instead."
+    },
+    {
+     "type": "know",
+     "title": "Speed by doubling, and the walk of the beat",
+     "text": "Dancers and musicians call a speed a kalam. In Tamil the first speed is onnam kalam and the second is irandam kalam. Each new speed is exactly double the one before, so every sound lasts half as long. Students practise each basic step in three speeds, which is also a careful way to learn: slowly first, so the body gets it right, and fast only after that.\n\nThere is a second way to change a rhythm. Leave the speed alone and change how many sounds share one beat: 3, 4, 5, 7 or 9. This is called the nadai or gati, a word that means the way of walking. Four is the everyday walk. Three feels like a swing or a gallop.\n\nThe syllables you said, ta ka dhi mi and ta ki ta, come from the sounds of drum strokes. Saying a rhythm aloud in these syllables is an art of its own, called solkattu, and a dance teacher speaks them while the dancer's feet play the same pattern. They also work as a way of counting without numbers: 'ta ka dhi mi' is always four, 'ta ki ta' is always three.",
+     "unit": "math.fractions.halves-and-quarters"
+    },
+    {
+     "type": "math",
+     "title": "Double the sounds, halve the time",
+     "text": "Doubling and halving are partners. When the number of sounds on a beat doubles, the time each sound gets is cut in half.",
+     "worked": [
+      {
+       "t": "Sounds in one round, first speed.",
+       "eq": "8 × 1 = 8"
+      },
+      {
+       "t": "Second speed.",
+       "eq": "8 × 2 = 16"
+      },
+      {
+       "t": "Third speed.",
+       "eq": "8 × 4 = 32"
+      },
+      {
+       "t": "If one beat lasts 2 seconds, one sound in the second speed lasts",
+       "eq": "2 ÷ 2 = 1 second"
+      },
+      {
+       "t": "and one sound in the third speed lasts",
+       "eq": "2 ÷ 4 = half a second"
+      }
+     ],
+     "ask": [
+      {
+       "q": "You wrote {pats1}, {pats2} and {pats3} pats. What should the three numbers be for 8 claps?",
+       "a": "8, 16 and 32. Each is double the one before.",
+       "hint": "One, two and four pats on each clap."
+      },
+      {
+       "q": "How many sounds are in two rounds of Adi tala in the second speed?",
+       "a": "2 × 16 = 32, the same as one round in the third speed.",
+       "hint": "One round in second speed is 16."
+      },
+      {
+       "q": "Which puts more sounds in a round: five on a beat, or the third speed?",
+       "a": "Five on a beat: 8 × 5 = 40, against 8 × 4 = 32.",
+       "hint": "Third speed is four on a beat."
+      },
+      {
+       "q": "If a beat lasts one second, how long is each sound in a fourth speed, eight on a beat?",
+       "a": "One eighth of a second. Half of a half of a half.",
+       "hint": "Halve one second three times."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Sukanya Ramgopal",
+     "when": "born 1957",
+     "where": "Mayiladuthurai, Tamil Nadu; later Bengaluru",
+     "text": "The syllables you spoke today belong to every South Indian rhythm player. Sukanya Ramgopal speaks them and plays them on the ghatam, a clay pot. As a girl she asked the great player Vikku Vinayakram to teach her. He said no at first: a woman, he thought, would not be able to play it. His father, Harihara Sharma, taught her anyway, she practised until the doubt went away, and Vinayakram became her teacher too. She is known as the first woman to play the ghatam on the Carnatic concert stage. In 1992 she began Ghata Tharang, a group in which several ghatams tuned to different notes play tunes together.",
+     "credit": "She has spoken of teachers who were unwilling to teach a girl the ghatam, and of main artists who would not share the stage with a woman playing rhythm."
+    },
+    {
+     "type": "open",
+     "q": "Are we born feeling the beat, or do we learn it?",
+     "views": [
+      {
+       "who": "István Winkler, Henkjan Honing and colleagues (2009)",
+       "view": "They measured the brain signals of sleeping newborn babies, two or three days old, while a drum pattern played. When a strong beat was left out, the babies' brains gave a signal of surprise. They conclude that hearing a beat is there from birth."
+      },
+      {
+       "who": "Marcel Zentner and Tuomas Eerola (2010)",
+       "view": "They found that babies of five months to two years move in time more to music and drumming than to speech, without being taught, though not yet accurately."
+      },
+      {
+       "who": "Researchers who study music in different cultures",
+       "view": "Point out that which rhythms feel easy is learned. Sevens and fives feel natural to people who grow up hearing them and awkward to people who do not. So the answer may be both: a beginning we are born with, shaped by what we hear."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Make a table with three rows: first speed, second speed, third speed. In each row write how many sounds are on one beat, how many are in one round of Adi tala, and the syllables you say. Under the table, write one round of your own rhythm, mixing 'ta ka dhi mi' and 'ta ki ta' any way you like. Count that it comes to the number you meant.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "fit",
+   "n": 3,
+   "title": "Landing exactly on one",
+   "question": "How do the dancer and the drummer finish a pattern at exactly the same moment?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Near the end of a stretch of dance, something exciting happens. The dancer does a short pattern of steps three times over, the drummer plays it with her, and the last stamp falls exactly on beat 1 of the tala, the samam you met in the first sitting. An ending like this is called a tirmanam. It feels like a ball landing in a catcher's hands. It is not luck. Somebody did arithmetic.",
+     "pic": {
+      "k": "draw",
+      "w": 134,
+      "h": 60,
+      "items": [
+       [
+        "dark",
+        "M3.5 30a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0Z"
+       ],
+       [
+        "dark",
+        "M11.0 30a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0Z"
+       ],
+       [
+        "dark",
+        "M18.5 30a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0Z"
+       ],
+       [
+        "paper",
+        "M26.0 30a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0Z"
+       ],
+       [
+        "paper",
+        "M33.5 30a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0Z"
+       ],
+       [
+        "paper",
+        "M41.0 30a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0Z"
+       ],
+       [
+        "paper",
+        "M48.5 30a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0Z"
+       ],
+       [
+        "dark",
+        "M56.0 30a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0Z"
+       ],
+       [
+        "dark",
+        "M63.5 30a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0Z"
+       ],
+       [
+        "dark",
+        "M71.0 30a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0Z"
+       ],
+       [
+        "paper",
+        "M78.5 30a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0Z"
+       ],
+       [
+        "paper",
+        "M86.0 30a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0Z"
+       ],
+       [
+        "paper",
+        "M93.5 30a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0Z"
+       ],
+       [
+        "paper",
+        "M101.0 30a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0Z"
+       ],
+       [
+        "dark",
+        "M108.5 30a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0Z"
+       ],
+       [
+        "dark",
+        "M116.0 30a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0Z"
+       ],
+       [
+        "red",
+        "M122.6 30a3.4 3.4 0 1 0 6.8 0a3.4 3.4 0 1 0 -6.8 0Z"
+       ],
+       [
+        "dark",
+        "M123.5 30a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0Z"
+       ],
+       [
+        "thin",
+        "M3 22H123.5V38H3Z"
+       ],
+       [
+        "fold",
+        "M21 44H51M73.5 44H103.5"
+       ]
+      ],
+      "text": [
+       [
+        13.5,
+        16,
+        "ta ki ta"
+       ],
+       [
+        66,
+        16,
+        "ta ki ta"
+       ],
+       [
+        116,
+        16,
+        "ta ki ta"
+       ],
+       [
+        36,
+        51,
+        "wait 4"
+       ],
+       [
+        88.5,
+        51,
+        "wait 4"
+       ],
+       [
+        126,
+        47,
+        "land"
+       ],
+       [
+        60,
+        8,
+        "16 slots, and slot 17 is beat 1 again"
+       ]
+      ],
+      "caption": "Seventeen slots in a row. A three-sound pattern, ta ki ta, fills slots 1 to 3, 8 to 10 and 15 to 17, with four empty slots between each. The last sound falls on slot 17, ringed in red, which is beat 1 of the next round."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Three times, and land",
+     "need": "16 small things of one kind (seeds, beans or buttons), one bigger thing (a coin or a bottle cap), and a helper to keep the tala if you can find one.",
+     "steps": [
+      {
+       "t": "Lay the 16 seeds in a row. Each seed is one slot of sound in the second speed: one round of Adi tala, 8 beats with 2 slots on each. Put the coin after them as slot 17. The coin is beat 1 of the next round: the landing."
+      },
+      {
+       "t": "Your pattern is three sounds: ta ki ta. You must say it three times, with the same number of empty slots between each, start on slot 1, and put the very last 'ta' on the coin."
+      },
+      {
+       "t": "Touch the seeds as you say it. Try a gap of 2 empty slots. Where do you finish? Try other gaps until the last 'ta' lands on the coin."
+      },
+      {
+       "t": "Now a five-sound pattern: ta dhin gi na tom. Three times, equal gaps, start on slot 1, land on the coin. Find the gap."
+      },
+      {
+       "t": "Say each one aloud while your helper keeps Adi tala slowly: two slots to every beat. Say nothing in the gaps, but keep feeling them."
+      },
+      {
+       "t": "Try a four-sound pattern, ta ka dhi mi, the same way. Take your time. What goes wrong?"
+      }
+     ],
+     "record": [
+      {
+       "k": "gap3",
+       "label": "Empty slots between the three-sound patterns",
+       "unit": "slots"
+      },
+      {
+       "k": "gap5",
+       "label": "Empty slots between the five-sound patterns",
+       "unit": "slots"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "A four-sound pattern, three times, with equal gaps, starting on slot 1 and landing on slot 17. Can it be done?",
+     "options": [
+      "Yes, with gaps of 2",
+      "Yes, with gaps of 3",
+      "No, not with whole slots"
+     ],
+     "answer": 2,
+     "why": "It cannot. Three fours use 12 slots, which leaves 5 slots to share between two gaps: two and a half each, and there are no half slots on your row. Gaps of 2 finish one slot early, and gaps of 3 finish one slot late. Dancers get round it by starting one slot late: wait 1, then gaps of 2."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "count",
+      "items": "●",
+      "total": 17,
+      "pick": "Tap the slots where your pattern sounds. Leave the gaps untapped. The 17th is the landing."
+     },
+     "do": "Tap out your three-sound ending, then clear it and tap out the five-sound one. Then try a pattern of only one sound, said three times with equal gaps.",
+     "see": "The tapped slots plus the untapped ones always come to 17. A one-sound pattern needs gaps of 7. Every pattern that works from slot 1 has an odd number of sounds: 1, 3 or 5.",
+     "wish": "A row of 17 slots under a running tala (8 beats, 2 slots each, a marker moving along). The child sets the pattern length, the gap and the starting slot with three small sliders; the slots light up, the syllables are shown, and a chime rings if the last sound lands on slot 17."
+    },
+    {
+     "type": "know",
+     "title": "Why three times, and why it feels so good",
+     "text": "Saying a thing three times is a signal of ending in South Indian music and dance. The first time you hear the pattern. The second time you know it. The third time you can feel where it is going, and when it lands on the samam, your guess comes true.\n\nSome scientists who study music, among them David Huron, think this is a large part of why music pleases us: the brain is always guessing what comes next, and a guess that comes true at exactly the right moment feels good. That idea is argued for with evidence, but it is not the whole story of why humans and other animals enjoy rhythm, and nobody claims it is.\n\nThere is another kind of fitting. If you clap in threes while the tala goes round in eights, your threes and the eights fall out of step at once. They meet again only after 24 beats, because 24 is the first number that both 3 and 8 divide exactly. Dancers use this on purpose: a three-beat step danced across three rounds of Adi tala comes home exactly on beat 1.",
+     "unit": "math.patterns.number-patterns"
+    },
+    {
+     "type": "math",
+     "title": "The arithmetic of an ending",
+     "text": "Three patterns and two gaps must fill 17 slots exactly. Write p for the number of sounds in the pattern and g for the empty slots in each gap.",
+     "worked": [
+      {
+       "t": "The rule.",
+       "eq": "p + g + p + g + p = 17"
+      },
+      {
+       "t": "Three sounds: 3 × 3 = 9 slots are sound. That leaves 17 − 9 = 8 for two gaps.",
+       "eq": "8 ÷ 2 = 4 in each gap"
+      },
+      {
+       "t": "Five sounds: 3 × 5 = 15. That leaves 17 − 15 = 2.",
+       "eq": "2 ÷ 2 = 1 in each gap"
+      },
+      {
+       "t": "Four sounds: 3 × 4 = 12. That leaves 5, which will not split into two whole gaps.",
+       "eq": "5 ÷ 2 = 2½"
+      },
+      {
+       "t": "Threes against eights meet again at",
+       "eq": "3 × 8 = 24 beats = 3 rounds"
+      }
+     ],
+     "ask": [
+      {
+       "q": "You found gaps of {gap3} and {gap5}. Do they match the worked sums?",
+       "a": "The three-sound pattern needs gaps of 4 and the five-sound pattern needs gaps of 1.",
+       "hint": "Count the empty seeds between the patterns."
+      },
+      {
+       "q": "Why can a pattern with an even number of sounds never fit, from slot 1, with equal gaps?",
+       "a": "Three lots of an even number is even, and two equal gaps together are even. Even plus even is even, but 17 is odd.",
+       "hint": "Is 17 odd or even? What about 3 × 4, or 3 × 6?"
+      },
+      {
+       "q": "A seven-sound pattern is too long for one round: 3 × 7 = 21. Use two rounds, so that the landing is slot 33. What gap is needed?",
+       "a": "33 − 21 = 12, and 12 ÷ 2 = 6 empty slots in each gap.",
+       "hint": "Two rounds is 32 slots, and the landing is one more."
+      },
+      {
+       "q": "A five-beat step is danced over and over against Adi tala. After how many beats does it land on beat 1 again?",
+       "a": "After 40 beats, which is five rounds. 40 is the first number that both 5 and 8 divide.",
+       "hint": "Count in 8s until you reach a number in the 5 times table."
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "title": "The poets who counted rhythms, before Fibonacci",
+     "when": "about 600 to 1150 CE",
+     "text": "Indian poets had a rhythm puzzle of their own. A line of verse is built from short syllables, which last one beat, and long ones, which last two. In how many ways can you fill a line of a given length? For 1 beat there is one way. For 2 beats, two ways: short-short, or long. For 3 beats, three ways. For 4 beats, five ways. For 5 beats, eight.\n\nThe scholar Virahanka, more than 1,200 years ago, wrote down the rule: add the last two answers to get the next. Gopala wrote it out clearly before 1135, and Acharya Hemachandra, a Jain scholar in Gujarat, about 1150. The numbers run 1, 2, 3, 5, 8, 13, 21, 34.\n\nIn 1202 the Italian mathematician Leonardo of Pisa, called Fibonacci, used the same numbers in a puzzle about rabbit families, and in most of the world's schoolbooks they carry his name. Try it yourself: there are 34 ways to fill the 8 beats of Adi tala with ones and twos."
+    },
+    {
+     "type": "open",
+     "q": "Whose name should these numbers carry?",
+     "views": [
+      {
+       "who": "Parmanand Singh, a historian of mathematics (1985)",
+       "view": "Showed from the old texts that Virahanka, Gopala and Hemachandra had the numbers and the rule well before Fibonacci, and called them 'the so-called Fibonacci numbers'."
+      },
+      {
+       "who": "Manjul Bhargava, a mathematician who is also a tabla player",
+       "view": "Calls them the Hemachandra numbers when he teaches, and says he first met them as a child through the rhythms of Sanskrit poetry."
+      },
+      {
+       "who": "Most textbooks around the world",
+       "view": "Keep the name Fibonacci numbers, because that name has been in use for a long time and changing a name everyone knows is hard. Some now write Virahanka-Fibonacci numbers."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw a row of 17 small circles. Write your own ending under them: choose 1, 3 or 5 sounds, write the syllables under the slots where they fall, put a dot under each empty slot, and ring the landing in red. Next to it write the sum that proves it fits. Then list all five ways to fill 4 beats with shorts (1) and longs (2).",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "body",
+   "n": 4,
+   "title": "The body that dances",
+   "question": "Why does a dancer bend her knees and sit low, and what does that ask of her body?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Most of Bharatanatyam is danced in one stance: knees bent and turned outwards, heels close together, back upright. In Tamil it is called araimandi or aramandi, which means half-sitting. Look at the two figures. What has changed between them? The body is lower. The feet and knees cover more floor. Today is about why that matters, and about looking after the body that does it. One thing first: a teacher teaches this stance little by little, over months. Please do not try to hold it by yourself.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 82,
+      "items": [
+       [
+        "thin",
+        "M6 70H114"
+       ],
+       [
+        "cut",
+        "M32 25V48M32 48L29 70M32 48L35 70M32 30L24 44M32 30L40 44"
+       ],
+       [
+        "paper",
+        "M27 20a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z"
+       ],
+       [
+        "cut",
+        "M88 35V53M88 53L75 61L85 70L79 70M88 53L101 61L91 70L97 70M88 39L77 46L84 51M88 39L99 46L92 51"
+       ],
+       [
+        "paper",
+        "M83 30a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z"
+       ],
+       [
+        "red",
+        "M30 42a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+       ],
+       [
+        "red",
+        "M86 50a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+       ],
+       [
+        "fold",
+        "M32 42V70M88 50V70"
+       ],
+       [
+        "dark",
+        "M28 72H36V74H28Z"
+       ],
+       [
+        "dark",
+        "M78 72H98V74H78Z"
+       ]
+      ],
+      "text": [
+       [
+        32,
+        10,
+        "standing"
+       ],
+       [
+        88,
+        20,
+        "half-sitting"
+       ],
+       [
+        47,
+        43,
+        "centre"
+       ],
+       [
+        103,
+        51,
+        "centre"
+       ],
+       [
+        32,
+        80,
+        "narrow base"
+       ],
+       [
+        88,
+        80,
+        "wide base"
+       ]
+      ],
+      "caption": "Two stick figures. On the left a dancer stands straight: her centre of gravity, a red dot, is high, and her feet make a narrow base. On the right she is in the half-sitting stance, knees bent and turned out: the red dot is lower and the base under her is wider."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Find your centre, test your balance, count your heart",
+     "need": "A wall, a helper, and a clock or phone that shows seconds.",
+     "steps": [
+      {
+       "t": "Stand tall with your feet together. Ask your helper to push your shoulder gently with one finger. Notice how easily you sway."
+      },
+      {
+       "t": "Now stand with your feet a little apart and your knees soft, bent only as much as feels easy, as if you were about to sit on a high stool. The same one-finger push. Which way of standing was steadier?"
+      },
+      {
+       "t": "Stand beside the wall, close enough to touch it. Lift one foot. Your helper times how long you stay up without touching the wall or putting the foot down. Stop at 30 seconds."
+      },
+      {
+       "t": "Do it again with your eyes closed, with your helper standing close. Time it."
+      },
+      {
+       "t": "Sit quietly for a minute. Find your pulse with two fingers at the side of your neck or on your wrist below the thumb. Count the beats for 30 seconds."
+      },
+      {
+       "t": "Warm up: march on the spot for two minutes while your helper keeps Adi tala, one step to a beat. Swing your arms. Then count your pulse for 30 seconds again, straight away."
+      }
+     ],
+     "record": [
+      {
+       "k": "balOpen",
+       "label": "One leg, eyes open",
+       "unit": "s"
+      },
+      {
+       "k": "balShut",
+       "label": "One leg, eyes closed",
+       "unit": "s"
+      },
+      {
+       "k": "pulseRest",
+       "label": "Pulse in 30 seconds, resting",
+       "unit": "beats"
+      },
+      {
+       "k": "pulseWarm",
+       "label": "Pulse in 30 seconds, after marching",
+       "unit": "beats"
+      }
+     ],
+     "safety": "Bend your knees only as far as is easy, and do not hold a deep sit. Stay close to the wall for the one-leg test and keep a helper beside you when your eyes are closed. If anything hurts, stop: pain is the body telling you something, not a thing to push through."
+    },
+    {
+     "type": "predict",
+     "q": "When you closed your eyes on one leg, what happened to your time?",
+     "options": [
+      "It got longer",
+      "It stayed about the same",
+      "It got much shorter"
+     ],
+     "answer": 2,
+     "why": "For nearly everyone it gets much shorter. Balance is not one sense. Your eyes, the tiny tubes of liquid deep inside your ears, and feelers in your muscles, joints and the soles of your feet all report to your brain. Take away the eyes and the others must do the whole job. A dancer who spins or looks sharply to one side trains all three."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How far the knees are bent",
+      "min": 0,
+      "max": 100,
+      "start": 0,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         0,
+         10
+        ],
+        "say": "Standing straight. The bones are stacked like bricks, so the muscles have little to do. The centre of gravity is high and the base is small."
+       },
+       {
+        "at": [
+         11,
+         40
+        ],
+        "say": "A small bend. The big muscles on the front of the thighs now hold your weight. You are lower and a little steadier."
+       },
+       {
+        "at": [
+         41,
+         75
+        ],
+        "say": "The half-sitting stance of a trained dancer. Thigh muscles, the muscles at the hips that turn the legs outwards, and the muscles of the seat and belly all work the whole time, even when nothing moves. Each knee points the same way as its foot."
+       },
+       {
+        "at": [
+         76,
+         100
+        ],
+        "say": "The full sit, called muzhumandi. The knees are folded as far as they go and carry a large load. Only dancers who have trained for years, with a teacher watching, go here."
+       }
+      ]
+     },
+     "do": "Slide slowly from standing to the full sit. At each stop, say which muscles are working. Do not act this one out: read it and picture it.",
+     "see": "The lower the body goes, the steadier it is and the harder the muscles must work to hold it. The half-sit is a bargain between the two: low enough to be steady and to stamp hard, high enough to move fast."
+    },
+    {
+     "type": "know",
+     "title": "Centre and base",
+     "text": "Every body has a centre of gravity: the one point where its weight is balanced in all directions. When you stand, yours is inside you, a little below your navel. You stay up as long as that point is above your base, the patch of floor between and under your feet. Lean until the centre passes the edge of the base and you must step or fall.\n\nThat is why the second way of standing was steadier. Feet apart made the base wider. Bent knees brought the centre lower. A low centre over a wide base is hard to tip. The half-sitting stance does both, so a dancer can stamp, lunge to the side and come back without wobbling.\n\nIt costs effort. With the knee bent, the thigh muscles must pull all the time to stop the body sinking. Muscles working without moving tire quickly, which is why a beginner's thighs burn.\n\nThe joints matter too. The hip is a ball in a cup and can turn the whole leg outwards. The knee is mostly a hinge: it bends and straightens and does not like to twist. So the turn-out has to come from the hips, and each knee has to stay above its own foot. Getting this right is exactly what a teacher watches for.",
+     "unit": "sci.body.keeping-balance"
+    },
+    {
+     "type": "know",
+     "title": "Heart, breath, warming up, and being honest about injury",
+     "text": "The centre-piece of a full recital, called the varnam, often goes on for half an hour or more. The dancer's muscles need oxygen and fuel the whole time. Her heart beats faster to send more blood, and she breathes faster and deeper. You saw the start of this in your own pulse after two minutes of marching.\n\nA warm-up does what the name says. Moving gently for a few minutes raises the temperature of the muscles and brings them more blood, and warm muscles stretch and work more easily. Whether stretching before exercise actually prevents injury is still argued about by researchers. A gentle warm-up that slowly raises the pulse is what dance-medicine people most widely advise.\n\nDancers do get hurt, and it is better to say so. Small surveys of Bharatanatyam dancers in India, in which dancers reported on their own bodies, have found the knees, ankles and lower back to be the places that hurt most often. One survey also found that many dancers who were injured went on dancing. These studies are small, so the exact numbers are not certain.\n\nWhat helps, as far as anyone knows: learning the stance correctly, building strength slowly, resting, and saying so at once when something hurts. The floor matters as well. Dancers stamp with bare feet. A wooden floor gives a little under a stamp. Concrete and stone do not, so the legs take more of the shock.",
+     "unit": "sci.body.heart-blood-breath"
+    },
+    {
+     "type": "math",
+     "title": "Counting a heart",
+     "text": "You counted for 30 seconds, which is half a minute. Doubling gives beats in a minute, the way pulse is usually written.",
+     "worked": [
+      {
+       "t": "Suppose a resting count of 45 in 30 seconds.",
+       "eq": "45 × 2 = 90 beats a minute"
+      },
+      {
+       "t": "Suppose 60 after marching.",
+       "eq": "60 × 2 = 120 beats a minute"
+      },
+      {
+       "t": "The rise.",
+       "eq": "120 − 90 = 30 beats a minute"
+      },
+      {
+       "t": "Suppose a dancer's heart beats 140 times a minute through a 30-minute varnam.",
+       "eq": "140 × 30 = 4,200 beats"
+      },
+      {
+       "t": "Resting at 90 for the same 30 minutes would be",
+       "eq": "90 × 30 = 2,700 beats"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your counts were {pulseRest} and {pulseWarm}. What are they as beats a minute, and how big was the rise?",
+       "a": "Double each number, then take the smaller from the bigger.",
+       "hint": "30 seconds is half a minute."
+      },
+      {
+       "q": "In the example, how many extra beats does the dancer's heart make during the varnam?",
+       "a": "4,200 − 2,700 = 1,500 extra beats.",
+       "hint": "Take the resting total from the dancing total."
+      },
+      {
+       "q": "You balanced for {balOpen} seconds with eyes open and {balShut} with eyes closed. About how many times longer was eyes open?",
+       "a": "Divide the bigger by the smaller. For many people eyes open is several times longer.",
+       "hint": "How many times does the small number fit into the big one?"
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Chandralekha",
+     "when": "1928 to 2006",
+     "where": "born in Maharashtra, lived and worked in Chennai",
+     "text": "Chandralekha learned Bharatanatyam as a young woman and became a well-known soloist. Then she stopped for many years, because she felt the dance had become too much about decoration. When she came back, she asked a plain question: what can a body actually do? She put Bharatanatyam beside yoga and beside Kalaripayattu, the martial art of Kerala, and made slow, strong group works about the spine, balance and the lines of the body. One, called Angika, was first shown in 1985. Another, Lilavati, was built on maths problems in a book by the 12th-century mathematician Bhaskara. Many dancers were shocked. Many others say she taught a generation to think about the body.",
+     "credit": "The dancers and Kalaripayattu fighters of her group worked out much of the movement with her. Their names are seldom given when her works are described."
+    },
+    {
+     "type": "open",
+     "q": "Is the deep half-sitting stance hard on the knees, or does good training protect them?",
+     "views": [
+      {
+       "who": "Physiotherapy researchers in India, such as Vrushali Panhale and colleagues (2020)",
+       "view": "Scored the starting posture of Bharatanatyam with a standard checklist for risky postures and rated it high risk. In their group of dancers, lower back pain was the most common complaint."
+      },
+      {
+       "who": "Many experienced teachers",
+       "view": "Say that when the turn-out comes from the hips, the knees stay over the feet, and strength is built over years, the stance is safe and makes the legs and back strong."
+      },
+      {
+       "who": "What is missing",
+       "view": "A study that follows the same dancers for many years, comparing how they were taught, how much they danced and on what floors. As far as we could find, nobody has done one, so neither side can be sure."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw yourself standing two ways: feet together and straight, then feet apart with soft knees. On each, mark your centre of gravity with a dot and shade the base under your feet. Write your four numbers: two balance times and two pulse counts, with the pulse as beats a minute.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "shapes",
+   "n": 5,
+   "title": "Lines, triangles and circles",
+   "question": "What shapes does a dancer's body draw, and what shapes do her feet draw on the floor?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "The part of Bharatanatyam that tells no story is called nritta: pure dance. It is made of shapes and counts. Look at the figure in the half-sitting stance you met last time. Her legs make a diamond. Her bent arms make a triangle. Her left side and her right side match as if a mirror stood down her middle. The small building blocks of nritta are called adavus, and each one moves the body from one clear shape to another, on the beat.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 82,
+      "items": [
+       [
+        "thin",
+        "M6 72H114"
+       ],
+       [
+        "cut",
+        "M60 37V55M60 55L47 63L57 72L51 72M60 55L73 63L63 72L69 72M60 41L49 48L56 53M60 41L71 48L64 53"
+       ],
+       [
+        "paper",
+        "M55 32a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z"
+       ],
+       [
+        "red",
+        "M60 55L47 63L60 72L73 63Z"
+       ],
+       [
+        "fold",
+        "M60 30V76"
+       ],
+       [
+        "fold",
+        "M49 48L60 37L71 48Z"
+       ]
+      ],
+      "text": [
+       [
+        92,
+        64,
+        "a diamond"
+       ],
+       [
+        92,
+        44,
+        "a triangle"
+       ],
+       [
+        60,
+        12,
+        "mirror line"
+       ]
+      ],
+      "caption": "A dancer in the half-sitting stance, seen from the front. Her bent legs make a diamond shape, drawn in red. Her bent arms and shoulders make a triangle. A dashed line down her middle is a mirror line: her left side matches her right."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Draw the dancer with a ruler, then draw on the floor",
+     "need": "Paper, a pencil, a ruler, a square of paper to fold, a mirror or a dark window, and some clear floor.",
+     "steps": [
+      {
+       "t": "Make an angle finder. The corner of your paper square is a right angle: 90 degrees. Fold the square corner to corner, and the pointed corner of the triangle is half of that: 45 degrees."
+      },
+      {
+       "t": "With the ruler, draw a stick dancer with both arms straight out to the sides. Check with your paper corner: each arm makes 90 degrees with the body.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "thin",
+          "M6 74H114"
+         ],
+         [
+          "paper",
+          "M55 20a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z"
+         ],
+         [
+          "cut",
+          "M60 25V50M60 50L54 74M60 50L66 74"
+         ],
+         [
+          "cut",
+          "M60 30H24M60 30H96"
+         ],
+         [
+          "fold",
+          "M60 30L86 4"
+         ],
+         [
+          "red",
+          "M60 36H66V30"
+         ],
+         [
+          "thin",
+          "M74 30A14 14 0 0 0 70 20"
+         ]
+        ],
+        "text": [
+         [
+          18,
+          27,
+          "arm level"
+         ],
+         [
+          100,
+          27,
+          "90"
+         ],
+         [
+          84,
+          22,
+          "45"
+         ],
+         [
+          96,
+          6,
+          "arm raised"
+         ]
+        ],
+        "caption": "A stick figure with both arms held straight out to the sides, level with the shoulders. Each arm makes a right angle, 90 degrees, with the body. A dashed line shows one arm raised halfway towards straight up: 45 degrees above level."
+       }
+      },
+      {
+       "t": "Draw her again with one arm raised to 45 degrees above level and the other lowered to 45 degrees below. The two arms still make one straight line. Check with the ruler."
+      },
+      {
+       "t": "Stand in front of the mirror and hold your arms out level. Raise your right arm. Which arm does the child in the mirror raise?"
+      },
+      {
+       "t": "On the floor, walk a straight line of 8 steps while counting one round of Adi tala. Then walk a triangle in 8 steps, then a circle in 8 steps, so that step 8 always brings you back to the start."
+      },
+      {
+       "t": "Stand on one spot and turn all the way round in exactly 4 equal steps. Then in 8 equal steps. How big is each turn?"
+      }
+     ],
+     "record": [
+      {
+       "k": "triSteps",
+       "label": "Steps on each side of my triangle (for example 3, 3, 2)",
+       "unit": ""
+      },
+      {
+       "k": "mirrorArm",
+       "label": "The arm the mirror child raised: left or right",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "A dancer does a step to her right, then does the same step to her left. What kind of symmetry joins the two?",
+     "options": [
+      "Mirror symmetry",
+      "Turning symmetry",
+      "No symmetry"
+     ],
+     "answer": 0,
+     "why": "Mirror symmetry. The left-side step is the right-side step flipped, as if in a mirror standing down the middle of the stage. Nearly every adavu is done on both sides. Turning symmetry is the other kind: when a dancer spins by a quarter turn and repeats the same shape facing a new wall, the shape has been turned, not flipped."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Angle of the arm, measured up from hanging straight down",
+      "min": 0,
+      "max": 180,
+      "start": 90,
+      "unit": "degrees",
+      "show": [
+       {
+        "at": [
+         0,
+         20
+        ],
+        "say": "The arm hangs by the side. Arm and body make one line."
+       },
+       {
+        "at": [
+         21,
+         65
+        ],
+        "say": "Around 45: halfway between hanging and level. Half a right angle."
+       },
+       {
+        "at": [
+         66,
+         110
+        ],
+        "say": "Around 90: the arm is level, straight out from the shoulder. A right angle with the body. Two arms like this make one straight line of 180 degrees across the chest."
+       },
+       {
+        "at": [
+         111,
+         155
+        ],
+        "say": "Around 135: halfway between level and straight up. A right angle and a half."
+       },
+       {
+        "at": [
+         156,
+         180
+        ],
+        "say": "The arm points straight up: 180 degrees from where it started. A half turn."
+       }
+      ]
+     },
+     "do": "Slide to 45, 90, 135 and 180, and hold your own arm at each angle. Then pick any number, hold your arm there, and ask a helper to guess the angle.",
+     "see": "An angle is an amount of turning. Your arm turns at the shoulder, so every arm position has an angle. Dancers do not say the numbers, but a teacher who calls 'arm higher' is asking for more degrees.",
+     "wish": "A stick dancer beside the slider whose arm turns to the chosen angle, with the angle shown as a shaded wedge at the shoulder; a second switch mirrors the pose to the other arm."
+    },
+    {
+     "type": "know",
+     "title": "Mirror and turn",
+     "text": "A shape has mirror symmetry when one half is the flip of the other. Your body, standing straight, nearly has it: a line down your middle divides two matching sides. The mirror child raised the arm on the same side of the glass as yours, which is that child's left arm. A mirror swaps left and right, and nothing else.\n\nA shape has turning symmetry when you can turn it part of the way round and it looks the same. A square looks the same after a quarter turn. A dancer who repeats a phrase facing each of four walls is using a quarter turn four times.\n\nMany living bodies have mirror symmetry: humans, crows, fishes, butterflies. Some have turning symmetry, like a starfish or a hibiscus flower. Bharatanatyam uses the mirror symmetry the body already has and adds turning with the feet.\n\nThere are many adavus, sorted into families, and the families and their numbers differ from one school of the dance to another. Two that most beginners meet first are tatta adavu, where the flat foot stamps, and natta adavu, where a leg stretches out to the side with the heel on the floor. A teacher teaches these. What you can do now is see their geometry.",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M10 8H110V72H10Z"
+       ],
+       [
+        "fold",
+        "M60 16L96 64H24Z"
+       ],
+       [
+        "fold",
+        "M50 44a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z"
+       ],
+       [
+        "red",
+        "M57 16a3 3 0 1 0 6 0a3 3 0 1 0 -6 0Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        78,
+        "audience"
+       ],
+       [
+        60,
+        6,
+        "back of the stage"
+       ]
+      ],
+      "moves": [
+       {
+        "item": 3,
+        "path": "M60 16L96 64H24Z",
+        "dur": 9,
+        "loop": true
+       }
+      ],
+      "caption": "A stage seen from above, with the audience at the bottom. A red dot, the dancer, travels along a triangle: from the back of the stage to the front right corner, across the front, and back. A small circle in the middle shows another floor pattern she could trace."
+     },
+     "unit": "sci.patterns-symmetry.symmetry-in-nature"
+    },
+    {
+     "type": "math",
+     "title": "Angles of the dance",
+     "text": "A full turn is 360 degrees. Everything else is a share of that.",
+     "worked": [
+      {
+       "t": "A quarter turn, the corner of your paper.",
+       "eq": "360 ÷ 4 = 90"
+      },
+      {
+       "t": "Turning all the way round in 8 equal steps, one to each beat of Adi tala.",
+       "eq": "360 ÷ 8 = 45 each step"
+      },
+      {
+       "t": "The three corners of any triangle add up to 180. If all three are equal:",
+       "eq": "180 ÷ 3 = 60 each"
+      },
+      {
+       "t": "The four corners of any four-sided shape add up to 360. A diamond has two pairs of equal corners. If the two knee corners are 100 each, the other two share",
+       "eq": "360 − 200 = 160, so 80 each"
+      }
+     ],
+     "ask": [
+      {
+       "q": "You turned all the way round in 4 equal steps. How many degrees was each step?",
+       "a": "90 degrees: a quarter turn.",
+       "hint": "360 ÷ 4."
+      },
+      {
+       "q": "A dancer turns 45 degrees on every beat. How far has she turned after 6 beats?",
+       "a": "6 × 45 = 270 degrees: three quarters of the way round.",
+       "hint": "Two beats make 90."
+      },
+      {
+       "q": "How many mirror lines does a square have? And a circle?",
+       "a": "A square has 4: two through the middles of its sides and two through its corners. A circle has more than anyone can count: every line through its centre.",
+       "hint": "Fold a paper square every way that makes the halves match."
+      },
+      {
+       "q": "Your triangle had {triSteps} steps on its sides. Do they add up to 8?",
+       "a": "They should, so that step 8 brings you home. 3 + 3 + 2 works, and so does 2 + 3 + 3.",
+       "hint": "Add the three numbers."
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "title": "108 movements carved in stone",
+     "when": "about 1010 CE to the 1200s",
+     "text": "The Natyashastra, the old Sanskrit book on theatre and dance, describes 108 movements called karanas, each a joined movement of hands and feet. About a thousand years ago, sculptors began carving them into the stone of Tamil temples. In the great temple at Thanjavur, built in the time of the Chola king Rajaraja I, there is a row of karana carvings in a passage on the upper floor that stops at number 81, with the panels for the rest left empty. Nobody knows why the work stopped.\n\nAt the Nataraja temple in Chidambaram, the passages through the tall gateway towers carry all 108, each in its own small panel, many with the lines of the Natyashastra that describe it carved underneath. They are like a stone textbook of dance.\n\nIn the last century the dancer and scholar Padma Subrahmanyam, born in 1943 in Chennai, spent years studying these carvings beside the texts and worked out how each might be danced.\n\nWe know the names of the kings who paid for these temples. We do not know the names of the sculptors who understood dance well enough to carve it, or of the dancers who posed for them."
+    },
+    {
+     "type": "open",
+     "q": "Can a carving tell us how people danced a thousand years ago?",
+     "views": [
+      {
+       "who": "Padma Subrahmanyam",
+       "view": "Holds that each karana is a whole movement and the carving shows one moment of it, like a single picture taken from a film. Using the texts, she has rebuilt the movements and dances them."
+      },
+      {
+       "who": "Other dancers and historians",
+       "view": "Say a still figure cannot show speed, rhythm or what came before and after, so any rebuilding is partly a new creation by a present-day artist. They value it, but would not call it the old dance itself."
+      },
+      {
+       "who": "Something both agree on",
+       "view": "Today's adavus are not the same as the 108 karanas. How the one grew from the other over the centuries, if it did, is not fully known."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your ruler dancer in two poses and write the angles of her arms. Draw the dashed mirror line. Then draw the stage from above, as a bird would see it, and draw your three floor patterns on it: the line, the triangle and the circle, with a number at every step from 1 to 8.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "face",
+   "n": 6,
+   "title": "Nine feelings on one face",
+   "question": "How does a dancer make a whole hall feel what she is showing?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "So far the dance has been counts and shapes. The other half of Bharatanatyam is abhinaya: showing a meaning so that it reaches the people watching. Much of it is done with the face, above all the eyes and eyebrows. The tradition names nine great feelings, the navarasa: love, laughter, sorrow, anger, courage, fear, disgust, wonder and peace. Look at the three faces. Only the eyebrows and mouth are different. Can you tell which is which before you read the labels?",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 64,
+      "items": [
+       [
+        "paper",
+        "M11 34a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z"
+       ],
+       [
+        "dark",
+        "M16.8 32a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0 -2.4 0ZM24.8 32a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0 -2.4 0Z"
+       ],
+       [
+        "cut",
+        "M15 26Q18 24 21 26M23 26Q26 24 29 26"
+       ],
+       [
+        "cut",
+        "M16 38Q22 45 28 38"
+       ],
+       [
+        "paper",
+        "M49 34a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z"
+       ],
+       [
+        "dark",
+        "M54.8 32a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0 -2.4 0ZM62.8 32a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0 -2.4 0Z"
+       ],
+       [
+        "cut",
+        "M53 25L58 28M67 25L62 28"
+       ],
+       [
+        "cut",
+        "M55 41Q60 37 65 41"
+       ],
+       [
+        "paper",
+        "M87 34a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z"
+       ],
+       [
+        "dark",
+        "M92.8 32a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0 -2.4 0ZM100.8 32a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0 -2.4 0Z"
+       ],
+       [
+        "cut",
+        "M91 23Q94 20 97 23M99 23Q102 20 105 23"
+       ],
+       [
+        "cut",
+        "M95.6 40a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0Z"
+       ]
+      ],
+      "text": [
+       [
+        22,
+        56,
+        "hasya: laughter"
+       ],
+       [
+        60,
+        56,
+        "raudra: anger"
+       ],
+       [
+        98,
+        56,
+        "adbhuta: wonder"
+       ],
+       [
+        60,
+        10,
+        "three of the nine"
+       ]
+      ],
+      "caption": "Three plain faces. The first has curved brows and an upturned mouth: laughter. The second has brows pulled down towards the nose and a downturned mouth: anger. The third has brows lifted high and a small round mouth: wonder."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Eyes only, mouth only",
+     "need": "A mirror, a sheet of paper, nine small scraps of paper, a pencil, and a helper.",
+     "steps": [
+      {
+       "t": "Write one feeling on each scrap: love, laughter, sorrow, anger, courage, fear, disgust, wonder, peace. Fold them and mix them up."
+      },
+      {
+       "t": "Practise each one at the mirror first. Watch what your eyebrows, eyelids, cheeks and mouth do. Some are easy. Courage and peace are hard: what do you change?"
+      },
+      {
+       "t": "Hold the sheet of paper so that it hides your face below the eyes. Pick a scrap, show that feeling with eyes and eyebrows only, and let your helper guess. Do all nine and count the right guesses."
+      },
+      {
+       "t": "Mix the scraps again. Now hide your face above the nose and show each feeling with the mouth and chin only. Count the right guesses."
+      },
+      {
+       "t": "Swap places: your helper acts and you guess."
+      },
+      {
+       "t": "Last, a dancer's eye exercise: keep your head still and move only your eyes, slowly, to the right, to the left, up, down. Four times is plenty. Stop if you feel dizzy."
+      }
+     ],
+     "record": [
+      {
+       "k": "eyesRight",
+       "label": "Right guesses from eyes and eyebrows only",
+       "unit": "of 9"
+      },
+      {
+       "k": "mouthRight",
+       "label": "Right guesses from mouth only",
+       "unit": "of 9"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "The Natyashastra is the oldest book we have that lists the rasas. How many does it list?",
+     "options": [
+      "Eight",
+      "Nine",
+      "Twelve"
+     ],
+     "answer": 0,
+     "why": "Eight. The ninth, shanta, which means peace, was argued for by later thinkers. The one most linked with it is Abhinavagupta, a philosopher of Kashmir who lived about a thousand years ago and wrote a long commentary on the Natyashastra. So even the famous number nine has a history, and it was once a new idea."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "count",
+      "items": "🙂",
+      "total": 9,
+      "pick": "The nine rasas. Tap one each time you show a feeling in the mirror and a helper guesses it."
+     },
+     "do": "Go through the nine in this order: love, laughter, sorrow, anger, courage, fear, disgust, wonder, peace. Tap only when your helper guessed right.",
+     "see": "Count what is left untapped. Those are the feelings that were hard to read from your face alone. A dancer has more than a face to work with: hands, the whole body, the words of the song and the music all help the watcher."
+    },
+    {
+     "type": "know",
+     "title": "What a rasa is",
+     "text": "Rasa means juice, or taste. The old idea is that a performance is like food. The dancer does not simply have a feeling. She shows it, with face, hands and body, so exactly that the people watching taste it too. The feeling as she shows it is called bhava. What the watcher tastes is rasa.\n\nThe nine, with their Sanskrit names: shringara, love and beauty; hasya, laughter; karuna, sorrow and compassion; raudra, anger; vira, courage; bhayanaka, fear; bibhatsa, disgust; adbhuta, wonder; and shanta, peace.\n\nThe Natyashastra is said to be by a sage called Bharata. Scholars do not agree on when it was put together: guesses run from about 500 BCE to 500 CE, and it may be the work of many people over a long time.\n\nA dancer's training for the face is as careful as for the feet. There are named movements for the eyes, the eyebrows, the neck and the head, and students practise them the way you practised the three speeds.",
+     "unit": "sci.health.feelings-and-wellbeing"
+    },
+    {
+     "type": "know",
+     "title": "What science has found about faces, and what it has not",
+     "text": "In 1872 Charles Darwin wrote a book arguing that humans and other animals show feelings in their faces and bodies in ways that are partly inherited. About a hundred years later the psychologist Paul Ekman showed photographs of faces to people in many countries, among them the Fore people of Papua New Guinea, who at that time had had very little contact with the outside world. He reported that six expressions were recognised everywhere: happiness, sadness, anger, fear, disgust and surprise.\n\nLater researchers found the picture less tidy. In 2019 a team led by Lisa Feldman Barrett went through hundreds of studies and concluded that faces are not a reliable guide. People scowl when they are not angry, and are often angry without scowling. The same face is read differently depending on the body, the place and what just happened.\n\nOne study looked at Indian dance directly. In 2000 Ahalya Hejmadi, a psychologist who is also a classical dancer, acted out ten feelings in the way the dance tradition teaches and filmed them. Students in India and students in the United States both named most of them correctly, far more often than by luck, though the American students had not grown up with the dance.\n\nSo here is what we know so far. A trained, deliberate expression can carry across cultures quite well. An everyday face is much harder to read. And humans are not the only ones with expressive faces: in 2020 Nejc Dolensek, Nadine Gogolla and colleagues showed that mice make different faces for pleasure, disgust, fear and pain.",
+     "unit": "sci.animal-behaviour.animal-communication"
+    },
+    {
+     "type": "people",
+     "who": "Kalanidhi Narayanan",
+     "when": "1928 to 2016",
+     "where": "Chennai",
+     "text": "Kalanidhi began learning dance at seven, at a time when girls from families like hers were not expected to dance in public, and gave her first full performance at twelve. Among her teachers were women of the old dancing families, including Mylapore Gowri Ammal, whom you will meet again. At sixteen, after her mother died and she married, she stopped dancing. She did not dance in public for about thirty years.\n\nIn 1973 she was asked to teach abhinaya to a young dancer. She was forty-six. She went back to the songs she had learned as a child, and it turned out she remembered them. She became the most sought-after teacher of abhinaya in the country, known for showing how one line of a song could be acted in many different ways, and she went on teaching for the rest of her long life.",
+     "credit": "What she passed on had been taught to her by Kamakshi Ammal, Chinnayya Naidu and Mylapore Gowri Ammal, teachers from the hereditary dance community whose names are far less known than hers."
+    },
+    {
+     "type": "open",
+     "q": "Do all humans show feelings on the face in the same way?",
+     "views": [
+      {
+       "who": "Paul Ekman",
+       "view": "A small set of basic feelings each has its own expression, shared by all humans because it is inherited. Cultures differ only in the rules for when to show or hide them."
+      },
+      {
+       "who": "Lisa Feldman Barrett",
+       "view": "There is no fixed face for each feeling. A feeling is built by the brain in the moment from the body's state, the situation and what a person has learned, so faces vary a great deal."
+      },
+      {
+       "who": "Rachael Jack and colleagues (2012)",
+       "view": "Found that people from East Asia and people from Western Europe expect different face movements for the same feelings, with the eyes mattering more to the East Asian group. They conclude that expressions are not the same everywhere."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw nine plain faces, three rows of three, one for each rasa. Change only the eyebrows, eyes and mouth. Write the Sanskrit name and the English word under each. Then write your two scores: eyes only, and mouth only. Which told your helper more?",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "hands",
+   "n": 7,
+   "title": "A dictionary in the hands",
+   "question": "How can a hand say 'cloud', 'river' and 'no' without a single word?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Last time the face carried the feeling. The hands carry the nouns and the doing words: a flower, a bee, a door opening, rain falling. Each named hand shape is called a hasta. A small old book called the Abhinaya Darpana, the Mirror of Gesture, lists 28 shapes for one hand and 23 for two hands together; some copies count 24. Look at the five in the picture. Each is made only by choosing which fingers are straight and which are bent.",
+     "pic": {
+      "k": "draw",
+      "w": 128,
+      "h": 66,
+      "items": [
+       [
+        "paper",
+        "M8 50V34H24V50Z"
+       ],
+       [
+        "cut",
+        "M10 34L10 21M14 34L14 19M18 34L18 21M22 34L22 23M8 42L6 35"
+       ],
+       [
+        "paper",
+        "M32 50V34H48V50Z"
+       ],
+       [
+        "cut",
+        "M34 34L34 21M38 34L38 19M42 34L42 30M46 34L46 23M32 42L30 35"
+       ],
+       [
+        "paper",
+        "M56 50V34H72V50Z"
+       ],
+       [
+        "cut",
+        "M58 34L58 30M62 34L62 30M66 34L66 30M70 34L70 30M56 42L54 35"
+       ],
+       [
+        "paper",
+        "M80 50V34H96V50Z"
+       ],
+       [
+        "cut",
+        "M82 34L82 30M86 34L86 30M90 34L90 30M94 34L94 30M80 42L76 26"
+       ],
+       [
+        "paper",
+        "M104 50V34H120V50Z"
+       ],
+       [
+        "cut",
+        "M106 34L106 21M110 34L110 30M114 34L114 30M118 34L118 30M104 42L102 35"
+       ]
+      ],
+      "text": [
+       [
+        16,
+        60,
+        "pataka"
+       ],
+       [
+        40,
+        60,
+        "tripataka"
+       ],
+       [
+        64,
+        60,
+        "mushti"
+       ],
+       [
+        88,
+        60,
+        "shikhara"
+       ],
+       [
+        112,
+        60,
+        "suchi"
+       ],
+       [
+        64,
+        8,
+        "five single-hand shapes"
+       ]
+      ],
+      "caption": "Five hand shapes drawn as plain diagrams. Pataka: all four fingers straight and together. Tripataka: the same with the ring finger bent. Mushti: a fist. Shikhara: a fist with the thumb standing up. Suchi: a fist with the first finger pointing up."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Build your gesture dictionary",
+     "need": "Two sheets of paper folded and torn into 12 cards, a pencil, and a helper.",
+     "steps": [
+      {
+       "t": "Make each shape gently. Never force a finger to bend further than it wants to. Pataka, the flag: the four fingers straight and together, the thumb bent in beside them."
+      },
+      {
+       "t": "Tripataka: pataka with the ring finger bent. Ardhachandra, the half moon: pataka with the thumb stretched out wide. Mushti: a fist, thumb across the fingers. Shikhara, the peak: a fist with the thumb standing up."
+      },
+      {
+       "t": "Suchi, the needle: a fist with the first finger pointing. Mukula, the bud: all five fingertips brought together. Alapadma, the open lotus: all the fingers spread apart and curved like petals. Mayura, the peacock: the tip of the ring finger touches the tip of the thumb and the other fingers stay straight."
+      },
+      {
+       "t": "Three for two hands. Anjali: two patakas with the palms joined. Matsya, the fish: one flat hand laid on the back of the other, both palms down, thumbs out to the sides and wiggling like fins. Kapota, the dove: the hands joined at the wrists, sides and fingertips, with a hollow space between the palms."
+      },
+      {
+       "t": "Make one card for each of the twelve. Draw the hand, write its name, and write two things you think it could mean."
+      },
+      {
+       "t": "Play. Choose a card in secret and show the hasta with a movement: pataka drifting slowly overhead, or pataka pushing forwards. Your helper guesses what you mean. Take six turns each."
+      }
+     ],
+     "record": [
+      {
+       "k": "cards",
+       "label": "Cards in my dictionary",
+       "unit": "cards"
+      },
+      {
+       "k": "guessed",
+       "label": "Meanings my helper guessed, out of 6",
+       "unit": "of 6"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "A dancer holds up pataka, the flat hand. What does it mean?",
+     "options": [
+      "Always a flag",
+      "It depends on where the hand is and how it moves",
+      "Nothing: it is only decoration"
+     ],
+     "answer": 1,
+     "why": "It depends. The Abhinaya Darpana gives pataka a long list of uses: clouds, a forest, a river, night, a closed door, saying no, blessing someone, and many more. The shape is like a word with many meanings. The movement, the place, the eyes and the song tell you which one is meant. In pure dance, the same shape is used only for its beauty and means nothing at all."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Fingers you are allowed to bend or keep straight",
+      "min": 1,
+      "max": 5,
+      "start": 1,
+      "unit": "fingers",
+      "show": [
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "One finger, bent or straight: 2 shapes."
+       },
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "Two fingers. Each can be bent or straight, whatever the other does: 2 × 2 = 4 shapes."
+       },
+       {
+        "at": [
+         3,
+         3
+        ],
+        "say": "Three fingers: 2 × 2 × 2 = 8 shapes."
+       },
+       {
+        "at": [
+         4,
+         4
+        ],
+        "say": "Four fingers: 16 shapes."
+       },
+       {
+        "at": [
+         5,
+         5
+        ],
+        "say": "All five, thumb included: 32 shapes. And that is with only two choices for each finger."
+       }
+      ]
+     },
+     "do": "Before each slide, guess the next number. Then try to make all 8 shapes that the thumb, first finger and middle finger can make between them.",
+     "see": "Every extra finger doubles the count: 2, 4, 8, 16, 32. Real hastas use more than bent and straight. A finger can also curve, spread, or touch the thumb, so the number of possible shapes is far greater than 32. The tradition chose and named the ones that are clear from far away."
+    },
+    {
+     "type": "know",
+     "title": "A hasta is a word that needs a sentence",
+     "text": "A single-hand shape is called an asamyuta hasta and a two-hand shape a samyuta hasta. Each has a list of traditional uses, which students learn by heart as verses. But a hasta on its own is like a word on its own. Meaning comes when it is placed in a sentence: where the hand is held, how it travels, where the eyes look, and what the song is saying. A well-known line of the tradition says: where the hand goes the eyes follow, where the eyes go the mind follows, and where the mind goes, the feeling is born.\n\nHastas are not a sign language. Indian Sign Language, used by Deaf people across the country, is a complete language with its own grammar, in which people can say anything at all. Hastas are a set of gestures for telling stories in dance.\n\nA note on two words. In the dance, the usual name is hasta, which is Sanskrit for hand. You will also hear mudra, which means a seal or a sign. Mudra is the main word in worship, in yoga and for the hands of temple sculptures, and many people use it for dance gestures too. Many teachers prefer hasta for the dance. Both are in use, and it is polite to use the word your own teacher uses.\n\nAnd a note on respect. These gestures belong to a living tradition, and some, like anjali, are used in prayer and in greeting. Learn their names, say where you learned them, and treat them as you would treat words in someone's language, not as funny shapes.",
+     "unit": "sci.community.sending-messages"
+    },
+    {
+     "type": "math",
+     "title": "Doubling fingers",
+     "text": "When each of several things can be one of two ways, you multiply by 2 for every thing.",
+     "worked": [
+      {
+       "t": "Five fingers, each bent or straight.",
+       "eq": "2 × 2 × 2 × 2 × 2 = 32"
+      },
+      {
+       "t": "Two hands, each making any of the 32.",
+       "eq": "32 × 32 = 1,024 pairs"
+      },
+      {
+       "t": "Named hastas in the Abhinaya Darpana, by the usual count.",
+       "eq": "28 + 23 = 51"
+      }
+     ],
+     "ask": [
+      {
+       "q": "If each finger could be in three ways (straight, bent or curved), how many shapes could two fingers make?",
+       "a": "3 × 3 = 9.",
+       "hint": "Three choices for the first, and for each of those, three for the second."
+      },
+      {
+       "q": "You made {cards} cards. If each card has 2 meanings, how many meanings does your dictionary hold?",
+       "a": "Double the number of cards. Twelve cards hold 24 meanings.",
+       "hint": "Cards × 2."
+      },
+      {
+       "q": "Of the 32 bent-or-straight shapes, how many have exactly one finger straight?",
+       "a": "Five: one for each finger that could be the straight one. Suchi and shikhara are two of them.",
+       "hint": "Which finger is the one standing up?"
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Nandikeshvara; Duggirala Gopalakrishnayya and Ananda Coomaraswamy",
+     "when": "the book: date unknown; the English translation: 1917",
+     "where": "India; the translation was printed in the United States",
+     "text": "The Abhinaya Darpana is said to be by Nandikeshvara. Almost nothing is known about the writer, and scholars' guesses for the date of the book are many centuries apart. For most of its life the book was not read from a shelf. It was carried in the memories of dance teachers and dancers, who taught its verses aloud to each student.\n\nIn 1917 it was printed in English as The Mirror of Gesture. The translation was made by Duggirala Gopalakrishnayya, a Telugu scholar from Andhra who later became a well-known freedom fighter, working with the art historian Ananda Coomaraswamy.",
+     "credit": "Coomaraswamy's name is the one usually remembered. Gopalakrishnayya, who knew the Telugu copy of the text and the living tradition around it, is often left out. And the dancers and teachers who kept the verses alive by memory were never named at all."
+    },
+    {
+     "type": "open",
+     "q": "Do gestures only help us tell others things, or do they help us think?",
+     "views": [
+      {
+       "who": "Susan Goldin-Meadow, a psychologist at the University of Chicago",
+       "view": "Has found in many experiments that children who are encouraged to move their hands while working out a maths problem learn and remember the method better. She holds that gesturing is part of thinking itself."
+      },
+      {
+       "who": "Robert Krauss, a psychologist at Columbia University",
+       "view": "Argued that gestures mainly help the speaker find the right word, and that listeners get less information from them than we suppose."
+      },
+      {
+       "who": "Dancers",
+       "view": "Many say that making the hasta for a thing changes how they feel about that thing while they dance. Nobody has yet tested this carefully with Bharatanatyam dancers, as far as we could find."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Paste or copy your twelve cards into your book, four to a page. Under each drawing write the name and the two meanings. Choose your favourite hasta and write one sentence that it could help tell, such as 'The bud opened in the morning.'",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "sound",
+   "n": 8,
+   "title": "Bells, cymbals and the note that never stops",
+   "question": "Why do a dancer's feet ring, and what is the hum under all the music?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Shut your eyes at a Bharatanatyam recital and you can still follow the dance. The ankle bells, called salangai in Tamil and ghungroo in Hindi, ring on every stamp. A pair of small cymbals rings out the rhythm; the person playing them, the nattuvanar, also speaks the syllables you learned. A two-headed drum, the mridangam, answers the feet. There is a singer, and often a violin, a flute or a veena. Under everything is one steady hum that never changes. Look at the picture of one bell, cut open.",
+     "pic": {
+      "k": "draw",
+      "w": 124,
+      "h": 76,
+      "items": [
+       [
+        "paper",
+        "M16 40a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z"
+       ],
+       [
+        "dark",
+        "M36 50a4 4 0 1 0 8 0a4 4 0 1 0 -8 0Z"
+       ],
+       [
+        "cut",
+        "M22 54H50"
+       ],
+       [
+        "thin",
+        "M36 20V12M30 12H42"
+       ],
+       [
+        "fold",
+        "M62 28Q70 40 62 52M70 22Q82 40 70 58M78 16Q94 40 78 64"
+       ],
+       [
+        "cut",
+        "M92 40H112M108 37L112 40L108 43"
+       ]
+      ],
+      "text": [
+       [
+        36,
+        8,
+        "loop for the strap"
+       ],
+       [
+        36,
+        70,
+        "slit"
+       ],
+       [
+        24,
+        46,
+        "pellet"
+       ],
+       [
+        100,
+        34,
+        "to your ear"
+       ]
+      ],
+      "caption": "One ankle bell cut open. It is a hollow metal ball with a slit across the bottom and a loose metal pellet inside. Curved dashed lines spreading to the right show the sound travelling through the air to an ear."
+     }
+    },
+    {
+     "type": "try",
+     "title": "What makes a thing ring",
+     "need": "Two steel spoons, a piece of string as long as your arm, a steel plate or tumbler, a few grains of raw rice, and a clock that shows seconds. A small bell or an anklet, if your home has one.",
+     "steps": [
+      {
+       "t": "Tie the middle of the string round the handle of one spoon so that the spoon hangs free. Hold the string and tap the hanging spoon with the other spoon. Count how many seconds you can hear it ring."
+      },
+      {
+       "t": "Now hold the bowl of the spoon tightly in your fist and tap it again. Count the seconds."
+      },
+      {
+       "t": "Wind one end of the string round each first finger. Press those fingertips against the little flaps in front of your ear openings, not inside the ears. Lean forward so the spoon swings and knocks against a table edge. Listen."
+      },
+      {
+       "t": "Turn the steel plate upside down, put a few grains of rice on it, and tap the edge of the plate with a spoon. Watch the grains."
+      },
+      {
+       "t": "If you have a bell, shake it. Then close your whole hand round it and shake again."
+      },
+      {
+       "t": "Tap a big steel vessel and a small steel tumbler. Which sound is lower?"
+      }
+     ],
+     "record": [
+      {
+       "k": "ringFree",
+       "label": "Seconds the hanging spoon rang",
+       "unit": "s"
+      },
+      {
+       "k": "ringHeld",
+       "label": "Seconds it rang when held in a fist",
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Two bells of the same shape and the same metal, one large and one small. Which gives the lower note?",
+     "options": [
+      "The large one",
+      "The small one",
+      "They sound the same"
+     ],
+     "answer": 0,
+     "why": "The large one. A bigger piece of metal quivers more slowly, and slower quivering reaches the ear as a lower note. You heard it with the big vessel and the small tumbler. It is the same with strings and drums: long, large and loose things sound low, and short, small and tight things sound high."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "wave",
+      "freq": [
+       1,
+       10,
+       3
+      ],
+      "amp": [
+       1,
+       10,
+       5
+      ]
+     },
+     "do": "Leave the height alone and slide the first slider up: more waves fit in. Then leave that and make the waves taller. Try to make the picture for a big, softly struck bell, and then for a tiny bell shaken hard.",
+     "see": "How many waves pass in each second is called the frequency: more waves is a higher note. How tall the waves are is the loudness. A big soft bell is few, low waves. A tiny bell shaken hard is many, tall waves. The two sliders are separate, just as high and loud are separate."
+    },
+    {
+     "type": "know",
+     "title": "A bell is a shell that quivers",
+     "text": "Each ankle bell is a small hollow shell of metal, usually brass, with a loose pellet inside. When the dancer stamps, the pellet hits the shell. The shell quivers in and out, far too fast to see, hundreds or thousands of times each second. That quivering is called vibration. It pushes the air next to it, the air pushes the air beyond, and the push travels outwards as a sound wave until it reaches an ear.\n\nYour rice grains jumped because the plate was vibrating under them. Your spoon stopped ringing in your fist because your hand soaked up the vibration. That is why each bell hangs from a small loop and is not sewn flat to its strap: a bell must be free to quiver. The spoon on the string sounded deep and rich because the vibration travelled along the string and through your fingers and skull, which carry sound better than air does.\n\nA dancer wears many bells on each ankle. No two are exactly alike, so together they make a shimmer, not a single note. They also make her a musician. Every step she takes can be heard, so the audience can hear whether her feet are exactly on the beat, and so can she.\n\nThe nattuvanar's two small cymbals are often made of different metals, so that the pair gives a bright, cutting ring that carries over the drum.",
+     "unit": "sci.sound.vibration"
+    },
+    {
+     "type": "know",
+     "title": "Sruti: the note everything stands on",
+     "text": "The hum that never stops is called the sruti. It comes from a tanpura, a long-necked instrument with open strings, or today often from a small electronic box. It sounds the home note of the music, called Sa, and usually the note Pa above it. The singer chooses the Sa that suits her voice, and every instrument is tuned to that. Dancer, singer and drummer all stand on the same floor of sound.\n\nNotes that sound good together have vibration counts in small whole-number steps. The Sa one octave higher vibrates exactly twice as fast as the lower Sa. Pa vibrates one and a half times as fast.\n\nThe mridangam is tuned to the sruti too, which is unusual for a drum. Most drums give a thud with no clear note. One head of the mridangam has a black patch in the middle, built up in thin layers from a paste of cooked rice and a dark mineral powder. The patch adds weight to the middle of the skin, and that makes the skin give a clear musical note. The physicist C. V. Raman and his co-worker Sivakali Kumar studied this in Kolkata and wrote about it in 1920.",
+     "unit": "sci.sound.music"
+    },
+    {
+     "type": "math",
+     "title": "Twice as fast, and one and a half times",
+     "text": "Suppose a singer's Sa vibrates 240 times each second.",
+     "worked": [
+      {
+       "t": "The Sa an octave higher is twice as fast.",
+       "eq": "240 × 2 = 480"
+      },
+      {
+       "t": "Pa is one and a half times as fast: the whole and a half more.",
+       "eq": "240 + 120 = 360"
+      },
+      {
+       "t": "The Sa an octave lower is half as fast.",
+       "eq": "240 ÷ 2 = 120"
+      },
+      {
+       "t": "An anklet with 3 rows of 10 bells, and one on each ankle.",
+       "eq": "3 × 10 × 2 = 60 bells"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Another singer's Sa vibrates 200 times each second. What are her upper Sa and her Pa?",
+       "a": "Upper Sa: 400. Pa: 200 + 100 = 300.",
+       "hint": "Double it; then the number and half of it."
+      },
+      {
+       "q": "Your spoon rang for {ringFree} seconds hanging free and {ringHeld} seconds in your fist. What is the difference, and where did the vibration go?",
+       "a": "Take the smaller from the larger. The vibration passed into your hand, which is soft and soaks it up.",
+       "hint": "Free − held."
+      },
+      {
+       "q": "A dancer stamps on every beat of 4 rounds of Adi tala, in the second speed. How many times do her bells ring?",
+       "a": "4 × 16 = 64 times.",
+       "hint": "Second speed is 16 sounds in a round."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "C. V. Raman and Sivakali Kumar; the mridangam makers of Thanjavur",
+     "when": "1920; and many generations",
+     "where": "Kolkata; Thanjavur and other towns of Tamil Nadu and Kerala",
+     "text": "Raman, who later won a Nobel Prize for work on light, loved musical instruments. With Sivakali Kumar he sprinkled fine sand on the skins of Indian drums, watched the patterns the sand made as the skin vibrated, and showed that the black patch makes the drum's notes line up the way the notes of a string do. He wrote admiringly of how much the design of these drums shows was understood about sound.\n\nThat knowledge belonged to the makers. A mridangam is built from jackfruit wood and from the skins of cows, buffaloes and goats, by craftspeople who choose and fit each skin by hand and ear. The singer and writer T. M. Krishna spent years with these makers for his book Sebastian and Sons, published in 2020. He records that many of them are Dalit Christians, and that the famous players whose instruments they built seldom gave their names.",
+     "credit": "The book is named for one maker's family: Sebastian of Thanjavur and his sons, among them Parlandu, who built drums for some of the best-known players of the last century. The animals whose skins give the drum its voice are part of the story as well, and the book says so."
+    },
+    {
+     "type": "open",
+     "q": "Why do some pairs of notes sound sweet together and others rough?",
+     "views": [
+      {
+       "who": "Hermann von Helmholtz, a German scientist (1863)",
+       "view": "When two notes are in a simple step such as 2 to 1 or 3 to 2, their waves fit together smoothly. When they are not, the waves clash and make a rough beating that the ear dislikes. He held that this comes from how ears work."
+      },
+      {
+       "who": "Josh McDermott and colleagues (2016)",
+       "view": "Played pairs of notes to the Tsimane' people of the Bolivian rainforest, who had heard very little outside music. They rated the 'sweet' and 'rough' pairs as equally pleasant. The team concludes that the liking is learned from the music one grows up with."
+      },
+      {
+       "who": "What is still open",
+       "view": "Both may be partly right: the ear may hear the roughness everywhere, while whether roughness is disliked is learned. Carnatic music, with its constant sruti, has not been much studied in this way."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw one bell cut open and label the shell, the pellet, the slit and the loop. Draw two waves: a low soft note and a high loud note. Then list every sound of a recital you can remember from today, and beside each write what is vibrating: metal, skin, string, or the air in a throat or a pipe.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "dress",
+   "n": 9,
+   "title": "Silk, gold leaf and light",
+   "question": "What is a dancer's costume made of, who made it, and why does it look the way it does on a stage?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Everything a Bharatanatyam dancer wears has a job. The costume is usually silk, stitched so that the legs can move, with a pleated piece at the front that hangs closed when she stands and opens into a fan when she bends her knees. That fan makes the half-sitting stance, the diamond you drew, easy to see from the back of a hall. Red colour on her fingertips and round the edges of her feet does the same for her hastas and her footwork. The jewellery catches the light. Today you fold, measure, and throw shadows.",
+     "pic": {
+      "k": "draw",
+      "w": 128,
+      "h": 78,
+      "items": [
+       [
+        "thin",
+        "M6 70H122"
+       ],
+       [
+        "paper",
+        "M22 22H34V66H22Z"
+       ],
+       [
+        "thin",
+        "M25 22V66M28 22V66M31 22V66"
+       ],
+       [
+        "paper",
+        "M88 22L60 62H116Z"
+       ],
+       [
+        "thin",
+        "M88 22L67 62M88 22L74 62M88 22L81 62M88 22V62M88 22L95 62M88 22L102 62M88 22L109 62"
+       ],
+       [
+        "cut",
+        "M40 44H54M50 41L54 44L50 47"
+       ]
+      ],
+      "text": [
+       [
+        28,
+        16,
+        "legs straight"
+       ],
+       [
+        88,
+        16,
+        "knees bent"
+       ],
+       [
+        28,
+        76,
+        "fan closed"
+       ],
+       [
+        88,
+        76,
+        "fan open"
+       ]
+      ],
+      "caption": "The pleated cloth at the front of a Bharatanatyam costume, drawn twice. On the left, with the dancer's legs straight, the pleats hang closed in a narrow strip. On the right, with her knees bent outwards, the same pleats spread open into a wide fan."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A paper fan and a hand shadow",
+     "need": "A sheet of paper (printer paper is good), a ruler, a pencil, a torch or the torch of a phone, and a room you can make dim with a pale wall.",
+     "steps": [
+      {
+       "t": "Measure the long side of the paper. Fold the sheet into pleats 3 centimetres wide, back and forth like a zigzag, all the way along. Count the strips."
+      },
+      {
+       "t": "Hold the pleats closed and measure how wide the bundle is. Then pinch one end and let the other end open. Measure the widest part of the fan."
+      },
+      {
+       "t": "Dim the room. Ask a grown-up to put the torch on a table 2 big steps from the wall, shining at the wall."
+      },
+      {
+       "t": "Make a hasta from your dictionary. Hold your hand close to the wall and look at the shadow. Then walk your hand slowly towards the torch. What happens to the shadow?"
+      },
+      {
+       "t": "Hold your hand halfway between the torch and the wall. Ask your helper to measure your hand from wrist to fingertip, and then the shadow of the hand on the wall."
+      },
+      {
+       "t": "If you have a piece of red cloth or paper and something see-through and blue or green (a sweet wrapper or a plastic folder), hold it over the torch and look at the red thing in that light."
+      }
+     ],
+     "record": [
+      {
+       "k": "strips",
+       "label": "Strips in my paper fan",
+       "unit": "strips"
+      },
+      {
+       "k": "handLen",
+       "label": "Length of my hand",
+       "unit": "cm"
+      },
+      {
+       "k": "shadowLen",
+       "label": "Length of its shadow from halfway",
+       "unit": "cm"
+      }
+     ],
+     "safety": "Never shine the torch into anyone's eyes."
+    },
+    {
+     "type": "predict",
+     "q": "Your hand is exactly halfway between the torch and the wall. How big is its shadow?",
+     "options": [
+      "The same size as the hand",
+      "About twice the size of the hand",
+      "About half the size of the hand"
+     ],
+     "answer": 1,
+     "why": "About twice. Light leaves the torch in straight lines that spread apart. By the time it has gone twice as far, it has spread twice as wide, so the gap in the light made by your hand has doubled too. Check your two measurements: was the shadow close to double?"
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How far your hand is from the torch, with the wall 100 cm from the torch",
+      "min": 10,
+      "max": 100,
+      "start": 50,
+      "unit": "cm",
+      "show": [
+       {
+        "at": [
+         10,
+         14
+        ],
+        "say": "Very close to the torch. At 10 cm the shadow is 10 times the size of your hand: a giant, with soft edges."
+       },
+       {
+        "at": [
+         15,
+         22
+        ],
+        "say": "At 20 cm the shadow is 5 times the size of your hand."
+       },
+       {
+        "at": [
+         23,
+         37
+        ],
+        "say": "At 25 cm the shadow is 4 times the size of your hand."
+       },
+       {
+        "at": [
+         38,
+         70
+        ],
+        "say": "At 50 cm, halfway, the shadow is twice the size of your hand."
+       },
+       {
+        "at": [
+         71,
+         100
+        ],
+        "say": "Near the wall. At 100 cm the hand touches the wall and its shadow is the same size, with sharp edges."
+       }
+      ]
+     },
+     "do": "Slide the hand from the wall towards the torch. Before each stop, work out the answer: divide 100 by the hand's distance.",
+     "see": "The shadow's size is the hand's size multiplied by a number: the wall's distance divided by the hand's distance. People who light a stage use this. A lamp low down and close to the dancer throws a huge shadow on the back wall. A lamp far away and high up throws a small one."
+    },
+    {
+     "type": "know",
+     "title": "Silk, told honestly",
+     "text": "Silk is made by a caterpillar. The young of the silk moth eat mulberry leaves for about a month. Then each one spins a cocoon around themselves, to change into a moth inside. The cocoon is one unbroken thread, several hundred metres long. The caterpillar makes the thread from a liquid in their body that hardens in the air.\n\nA silk thread is not round. It is shaped a little like a long three-sided glass rod, and its flat sides bounce light back the way tiny mirrors would. That is why silk shines and cotton does not.\n\nHere is the hard part. If the moth is allowed to come out, they make a hole in the cocoon and the long thread is broken into short pieces. So in ordinary silk making, the cocoons are heated in steam or hot water with the living pupa still inside, and the pupa dies. A single sari needs thousands of cocoons.\n\nSome people have looked for another way. Kusuma Rajaiah, a handloom officer in Hyderabad, worked out a method in which the moths come out and live out their lives, and the broken cocoons are then spun into yarn, the way cotton is. He was granted a patent for it in 2006. The cloth is called ahimsa silk. It is a little less shiny, takes longer to make and costs more. Some dancers wear it, some wear cotton, and most wear ordinary silk.",
+     "unit": "sci.making-things.cloth"
+    },
+    {
+     "type": "know",
+     "title": "Temple jewellery, red dye and stage light",
+     "text": "The jewellery a dancer wears is called temple jewellery, because ornaments of this kind were first made for the images in temples. The best known comes from Vadasery, a part of Nagercoil in Kanyakumari district at the southern tip of Tamil Nadu. Families there shape a base of silver, set red and green stones into it with a sticky wax, and cover the metal with very thin gold leaf, pressing it round every stone by hand. The craft has a geographical indication tag, which means that only pieces made there may carry its name. Most dancers today wear cheaper copies in other metals.\n\nOn each side of the parting of her hair a dancer wears a round piece and a curved piece: the sun and the moon.\n\nA stage adds one more material: light. For most of the dance's history, performances were lit by oil lamps, whose light is warm, low and flickering. Electric stage lights are bright and steady and can be coloured. A red costume looks red because the cloth sends back the red part of white light and soaks up the rest. Under blue or green light there is little red light for the cloth to send back, so the same costume looks dark and dull. This is what you saw if you tried the coloured wrapper.",
+     "unit": "sci.light.shadows"
+    },
+    {
+     "type": "math",
+     "title": "Pleats and shadows",
+     "text": "Two sums: one for cloth, one for light.",
+     "worked": [
+      {
+       "t": "The long side of printer paper is nearly 30 cm. Pleats 3 cm wide:",
+       "eq": "30 ÷ 3 = 10 strips"
+      },
+      {
+       "t": "Ten strips need one fold between each pair.",
+       "eq": "10 − 1 = 9 folds"
+      },
+      {
+       "t": "A hand 15 cm long, held 50 cm from the torch, with the wall 200 cm from the torch. First the multiplying number:",
+       "eq": "200 ÷ 50 = 4"
+      },
+      {
+       "t": "Then the shadow.",
+       "eq": "15 × 4 = 60 cm"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A real costume fan is made from a strip of silk 100 cm wide, in pleats 4 cm wide. How many pleats?",
+       "a": "100 ÷ 4 = 25 pleats.",
+       "hint": "How many 4s in 100?"
+      },
+      {
+       "q": "Your hand is {handLen} cm and its shadow from halfway was {shadowLen} cm. Is the shadow close to double? Why might it not be exact?",
+       "a": "Double your hand length and compare. It may be a little off because 'halfway' was judged by eye, and because the light of a torch does not come from one exact point.",
+       "hint": "Hand × 2."
+      },
+      {
+       "q": "The wall is 300 cm from the torch. Where must a 10 cm hand be held to throw a 30 cm shadow?",
+       "a": "The shadow is 3 times the hand, so the hand must be a third of the way: 100 cm from the torch.",
+       "hint": "300 ÷ what = 3?"
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Kusuma Rajaiah",
+     "when": "worked on ahimsa silk from the 1990s; patent 2006",
+     "where": "Hyderabad, Telangana",
+     "text": "Kusuma Rajaiah worked for the state handloom weavers' society. By his own account, the idea began when he was asked whether a silk sari could be made without killing. He spent years working out how to rear the moths, wait for them to leave their cocoons, and still get a yarn that weavers could use on a handloom. The yarn is spun, not reeled, so it is softer and less glossy. He has said that many in the silk trade ignored the idea for a long time because the cloth costs more.",
+     "credit": "The weavers who learned to work with the new yarn, and the women who rear the caterpillars and spin, are seldom named in the stories about ahimsa silk."
+    },
+    {
+     "type": "open",
+     "q": "Is it right to wear silk?",
+     "views": [
+      {
+       "who": "Animal-protection groups in India and elsewhere",
+       "view": "Say no: the pupae are living beings and are killed in very large numbers, and there are other cloths."
+      },
+      {
+       "who": "The Central Silk Board and many weaving and farming families",
+       "view": "Point out that silk gives work to a very large number of rural households, many of the workers women, and that weaving towns such as Kanchipuram have centuries of skill built on it."
+      },
+      {
+       "who": "Scientists who study insect minds, such as Lars Chittka",
+       "view": "His work on bees suggests that insects may have feelings of some kind. Whether a silk moth pupa, in the middle of changing from caterpillar to moth, feels anything is not known. Nobody can yet say that they do not."
+      },
+      {
+       "who": "Families who dance",
+       "view": "Choose differently: ordinary silk, ahimsa silk, cotton, or a costume handed down and worn again. It is a real question, and yours to think about."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Stick your paper fan into your book by its pinched end so that it opens when the page opens. Beside it draw the torch, your hand and the wall from the side, with the straight lines of light, and write your hand and shadow measurements. Write one sentence about what you think about silk, and why.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "roots",
+   "n": 10,
+   "title": "Where the dance came from, told honestly",
+   "question": "Who danced this dance before it was called Bharatanatyam, and what happened to them?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Here is a surprise. The name Bharatanatyam is less than a hundred years old. It was chosen in 1932. The dance itself is far older, and for most of its life it was called Sadir, and also Dasi Attam and Chinna Melam. It belonged to one community of women, called devadasis, and to the men of the same community who taught and conducted, the nattuvanars. This sitting and the next tell their story. Some of it is sad and some of it is unfair. It is told here as truly as we can tell it, and where people still disagree, you will hear more than one side.",
+     "pic": {
+      "k": "draw",
+      "w": 134,
+      "h": 72,
+      "items": [
+       [
+        "cut",
+        "M8 40H126"
+       ],
+       [
+        "dark",
+        "M11.6 40a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0Z"
+       ],
+       [
+        "dark",
+        "M59.6 40a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0Z"
+       ],
+       [
+        "dark",
+        "M101.6 40a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0Z"
+       ],
+       [
+        "dark",
+        "M109.6 40a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0Z"
+       ],
+       [
+        "red",
+        "M104 34V46"
+       ],
+       [
+        "fold",
+        "M14 48H104"
+       ]
+      ],
+      "text": [
+       [
+        14,
+        32,
+        "1010"
+       ],
+       [
+        62,
+        32,
+        "1800s"
+       ],
+       [
+        100,
+        28,
+        "1932"
+       ],
+       [
+        118,
+        52,
+        "1947"
+       ],
+       [
+        58,
+        58,
+        "called Sadir and other names"
+       ],
+       [
+        112,
+        66,
+        "'Bharatanatyam'"
+       ],
+       [
+        66,
+        10,
+        "a thousand years on one line"
+       ]
+      ],
+      "caption": "A line of time from about the year 1010 to today. Dots mark 1010, the 1800s, 1932 and 1947. A long dashed line under most of the line shows the centuries when the dance was called Sadir and other names. Only the short piece after 1932, at the far right, carries the name Bharatanatyam."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A thousand years on a strip, and a talk with an elder",
+     "need": "A strip of paper at least 25 cm long (tape two pieces together if needed), a ruler, a pencil, and the oldest person you can talk to, at home or on the phone.",
+     "steps": [
+      {
+       "t": "Rule a line 20 cm long on the strip. Let each centimetre stand for 50 years. Mark the left end 1010 and work out what year the right end is."
+      },
+      {
+       "t": "Mark these on your line, working out where each goes: 1010, 1855, 1932, 1947. Leave room to add more as you read today."
+      },
+      {
+       "t": "Shade the part of the line after 1932. That is how long the dance has had its present name."
+      },
+      {
+       "t": "Now the talk. Ask your elder: is there a song, a dance, a game, a craft or a kind of work that people looked down on when you were young? Who did it? Is it respected now? Who gets the praise today?"
+      },
+      {
+       "t": "Ask one more thing: who taught you something you are proud of, and who taught them?"
+      },
+      {
+       "t": "Write down what you heard, in their words as nearly as you can."
+      }
+     ],
+     "record": [
+      {
+       "k": "endYear",
+       "label": "The year at the right end of my 20 cm line",
+       "unit": ""
+      },
+      {
+       "k": "elderArt",
+       "label": "The art or work my elder told me about",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "About a thousand years ago the Chola king Rajaraja I had a list carved on the wall of his new temple at Thanjavur: women dancers brought from temples all over his kingdom, each given a house and a share of land. How many dancers are on the list?",
+     "options": [
+      "4",
+      "40",
+      "400"
+     ],
+     "answer": 2,
+     "why": "Four hundred. The carving gives each woman's name, the temple she came from and the number of her house in the streets beside the temple. It goes on to list dance masters, singers, drummers and many other workers. It is one of the clearest records anywhere of how much a kingdom valued its dancers, and one of the few old records in which so many working women are named one by one."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Year",
+      "min": 1000,
+      "max": 2025,
+      "start": 1010,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         1000,
+         1299
+        ],
+        "say": "Around 1010: Rajaraja I's temple at Thanjavur is finished, and 400 women dancers are named on its wall. In the 1100s and 1200s, the 108 karanas are carved in the gateways at Chidambaram."
+       },
+       {
+        "at": [
+         1300,
+         1797
+        ],
+        "say": "Kingdoms rise and fall. At Thanjavur, first the Nayak kings and then the Maratha kings keep dancers, musicians and poets at court. Songs are written for the dance in Telugu, Tamil and Sanskrit."
+       },
+       {
+        "at": [
+         1798,
+         1854
+        ],
+        "say": "King Serfoji II rules Thanjavur from 1798 to 1832. Four brothers at his court, the Thanjavur Quartet, set the order of a dance recital that is still followed."
+       },
+       {
+        "at": [
+         1855,
+         1926
+        ],
+        "say": "1855: the British take over Thanjavur and the court is gone. Dancers lose their main supporters. From the 1890s a campaign in Madras calls on people to stop inviting the women to dance."
+       },
+       {
+        "at": [
+         1927,
+         1946
+        ],
+        "say": "1927: Dr Muthulakshmi Reddy asks the Madras law council to end the dedication of girls to temples. 1932: the Music Academy adopts the name Bharatanatyam. 1935: Rukmini Devi dances in public. 1936: she founds Kalakshetra."
+       },
+       {
+        "at": [
+         1947,
+         2025
+        ],
+        "say": "1947: a law in Madras ends the dedication of girls. The dance moves to halls, schools and other countries. 2019: Narthaki Nataraj is honoured with the Padma Shri. 2022: R. Muthukannammal, who calls her art Sadir, receives it too."
+       }
+      ]
+     },
+     "do": "Slide from 1000 to today. Each time the words change, add a mark and a few words to your paper strip.",
+     "see": "For more than nine hundred of these years, the dance was the work of one community. The change of name, of stage and of dancers all happened inside about twenty years."
+    },
+    {
+     "type": "history",
+     "title": "Who the devadasis were",
+     "when": "about 1000 CE to 1947",
+     "text": "A devadasi was a woman who had been dedicated to a temple as a girl, in a ceremony something like a wedding, with the god of the temple as her husband. She did not marry a man in the usual way. She trained from early childhood in dance, music and poetry, often in several languages. She danced and sang in the temple at set times, in processions, and at the courts of kings and the houses of the wealthy. The men of the community, the nattuvanars, taught the dance and conducted it, and others were musicians.\n\nIn some ways these women had what few other women of their time had. Many could read and write. They could own land and houses, earn their own money, and pass property to their daughters. A family's skill and name ran from mother to daughter.\n\nIn other ways they were not free. A girl was dedicated as a small child and had no say in it. The custom was tied to caste, and to which family you were born into. A devadasi usually had a long partnership with a patron, a rich or powerful man who supported her household. Some women had real choice in this. Many had little. And their lives were very different from one another: a famous court dancer in Thanjavur might be wealthy and honoured, while a woman at a small village temple might be poor and badly treated.\n\nThe oldest long description of a dancer's first performance is in the Tamil epic Silappatikaram, written well over a thousand years ago. It tells of the dancer Madhavi, her seven years of training, and the stage built for her."
+    },
+    {
+     "type": "history",
+     "title": "How the dance was nearly lost",
+     "when": "1855 to 1947",
+     "text": "When British rule ended the courts, the dancers lost most of their work. At the same time, British officials, Christian missionaries and many educated Indians began to call the women immoral. They used the scornful English word 'nautch girls' for every kind of dancer in India. A campaign asked respectable people never to attend or invite a dance. Within a few years, a dancer could hardly earn a living, and the families that had been honoured were treated with shame.\n\nAmong the reformers were women who knew the system from inside. Dr Muthulakshmi Reddy, a doctor, became in 1927 the first woman member of a law-making council in British India. Her own mother came from a devadasi family. She argued that no child should be given away and tied to a life she had not chosen. Moovalur Ramamirtham Ammaiyar, who had grown up within the system herself, spoke and wrote against it for decades.\n\nOther devadasis fought back. Bangalore Nagarathnamma, a famous singer and scholar, and the devadasi associations of Madras wrote to the government that they were artists and women of learning, that the law would brand all of them as wrongdoers, and that it would take away their homes and their living.\n\nIn 1947 the Madras Devadasis (Prevention of Dedication) Act ended dedication. What was gained: no girl could be given to a temple any more. What was lost: the women lost their temple work, and many lost the houses and land that went with it. Nothing was put in its place. Many stopped dancing, hid where they came from, and did not teach their daughters. A great deal of knowledge, of dances, songs and ways of acting them, went with them."
+    },
+    {
+     "type": "people",
+     "who": "Mylapore Gowri Ammal",
+     "when": "1892 to 1971",
+     "where": "Mylapore, Chennai",
+     "text": "Gowri Ammal was born into a devadasi family and learned from her mother, Doraikannu Ammal, who was a dancer too. She danced at the Kapaleeshwarar temple in Mylapore and is often called its last devadasi. She was known above all for abhinaya: for the many ways she could show one line of a song. When the 1947 law came, she lost her place at the temple and the house that went with it, and lived after that by teaching. Rukmini Devi was among her first students. Balasaraswati and Kalanidhi Narayanan, whom you met in the sitting on the face, learned from her too. Much of what is now taught as Bharatanatyam abhinaya passed through her.",
+     "credit": "Her students became famous across the world. She received a national award in 1959. She is reported to have lived her last years with very little, and for a long time books on the dance barely mentioned her."
+    },
+    {
+     "type": "people",
+     "who": "R. Muthukannammal",
+     "when": "born 1937",
+     "where": "Viralimalai, near Tiruchirappalli, Tamil Nadu",
+     "text": "Muthukannammal was dedicated at the Murugan temple of Viralimalai when she was seven, the seventh generation of her family to dance there. Her father, Ramachandra Nattuvanar, and her grandmother taught her. She is the only one still living of the 32 devadasis who served that temple. Unlike nearly everyone else, she never changed the name of what she does. She calls her art Sadir, and she can dance and sing at the same time, as the old dancers did. For most of her life hardly anyone outside her town knew of her. In 2022, in her eighties, she was given the Padma Shri.",
+     "credit": "She has spoken of the hard years after the support of the temple and the palace ended, when families like hers were left without income. National recognition came to her when she was about eighty-five."
+    },
+    {
+     "type": "open",
+     "q": "Was it right to end the devadasi system in the way it was ended?",
+     "views": [
+      {
+       "who": "Muthulakshmi Reddy and Moovalur Ramamirtham Ammaiyar",
+       "view": "Yes. A custom that gives away children and leaves women dependent on patrons cannot be mended, only ended. The women's freedom matters more than any art."
+      },
+      {
+       "who": "Bangalore Nagarathnamma and the devadasi associations",
+       "view": "Protect girls, but do not punish and shame a whole community of artists, and do not take their property. The reformers never asked the women what they wanted."
+      },
+      {
+       "who": "Historians today, such as Davesh Soneji and Amrit Srinivasan",
+       "view": "Their research shows that the law freed no one into a better life by itself: the women were left with neither the old support nor a new one, and their art was taken up by others. Both the custom and the way it ended caused harm."
+      },
+      {
+       "who": "Nrithya Pillai, a dancer from a hereditary family",
+       "view": "Says that the descendants of these women and of the nattuvanars are still pushed aside in the dance world, and that honest history has to begin with naming them and listening to them."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Stick your time strip into your book. On the facing page write what your elder told you: the art or work, who did it, and who gets the praise now. Then write two short lists about the 1947 law: 'What was gained' and 'What was lost'.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "people",
+   "n": 11,
+   "title": "The people who carried the dance",
+   "question": "Who saved the dance, who changed it, and whose dance is it now?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Last time ended in 1947, with the old families pushed out of their work. But the dance did not die. In the 1920s and 1930s a small number of people decided that it must be saved, and they did not agree about how. Look at the teaching tree. Everything in today's Bharatanatyam was handed down by the families at the top and in the middle. The question that still causes argument is what happened along the dashed line at the bottom.",
+     "pic": {
+      "k": "draw",
+      "w": 134,
+      "h": 82,
+      "items": [
+       [
+        "paper",
+        "M38 6H96V20H38Z"
+       ],
+       [
+        "paper",
+        "M4 34H62V48H4Z"
+       ],
+       [
+        "paper",
+        "M72 34H130V48H72Z"
+       ],
+       [
+        "paper",
+        "M4 62H62V76H4Z"
+       ],
+       [
+        "paper",
+        "M72 62H130V76H72Z"
+       ],
+       [
+        "cut",
+        "M56 20L33 34M78 20L101 34M33 48V62M101 48V62"
+       ],
+       [
+        "fold",
+        "M62 69H72"
+       ]
+      ],
+      "text": [
+       [
+        67,
+        15,
+        "Thanjavur Quartet"
+       ],
+       [
+        33,
+        43,
+        "their families"
+       ],
+       [
+        101,
+        43,
+        "dancing families"
+       ],
+       [
+        33,
+        71,
+        "new students"
+       ],
+       [
+        101,
+        71,
+        "daughters, sons"
+       ],
+       [
+        67,
+        29,
+        "taught"
+       ]
+      ],
+      "caption": "A teaching tree. At the top, the Thanjavur Quartet. Below them, two boxes: their own families of dance masters, and the families of women dancers they taught. At the bottom, the new students of the 1930s on one side and the daughters and sons of the old families on the other, joined by a dashed line."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Draw two teaching trees",
+     "need": "Paper, a pencil, and people to ask. With a grown-up, a film of a great dancer if you can find one: Satyajit Ray's short film 'Bala' (1976) shows Balasaraswati.",
+     "steps": [
+      {
+       "t": "Think of one thing you can do and love: a song, a clapping game, a recipe, a kolam, a cricket shot. Write your name at the bottom of the page."
+      },
+      {
+       "t": "Above your name, write who taught you. Ask that person who taught them, and write that name above theirs. Keep asking until nobody knows. Count how many steps back you got."
+      },
+      {
+       "t": "On a second page, begin the dance's tree. Write 'Thanjavur Quartet, about 1800 to 1860' at the top. As you read each person below, add them, and draw a line from teacher to student."
+      },
+      {
+       "t": "If you watch a film of a dancer with a grown-up, watch one minute twice. The first time watch only the feet. The second time watch only the face and hands. Write down three things you noticed."
+      },
+      {
+       "t": "Look at your own tree again. Is there someone on it whom nobody ever thanked?"
+      }
+     ],
+     "record": [
+      {
+       "k": "stepsBack",
+       "label": "Steps back I could trace on my own tree",
+       "unit": "steps"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "E. Krishna Iyer was a lawyer in Madras who believed the dance was a great art. Besides writing and arguing, what did he do to prove it?",
+     "options": [
+      "He learned it himself and danced it on stage in a woman dancer's costume",
+      "He built a new temple for it",
+      "He banned everyone else from dancing it"
+     ],
+     "answer": 0,
+     "why": "He learned Sadir and danced it in public, dressed as the women dancers dressed, at a time when most men of his background would not go near it. He also argued against Dr Muthulakshmi Reddy in the newspapers, saying: end the dedication of girls if you must, but do not kill the art. In 1932 he put forward the name Bharatanatyam at the Madras Music Academy, and he arranged for dancers from the old families to perform there so that the city could see what it was about to lose."
+    },
+    {
+     "type": "know",
+     "title": "A brief look sideways: the other classical dances",
+     "text": "Bharatanatyam is one of eight dance forms that India's national academy of music and dance, the Sangeet Natak Akademi, calls classical. The others are Kathak from the north; Kathakali and Mohiniyattam from Kerala; Kuchipudi from Andhra Pradesh; Odissi from Odisha; Manipuri from Manipur; and Sattriya from Assam, which was added to the list in 2000.\n\nThey share the old ideas you have met: tala, hastas, rasa. Each has its own stance, music, language and history. The stories of Odissi and Mohiniyattam, for instance, also include communities of women dancers who were pushed aside, and a remaking in the last century. Another journey looks at these dances properly.\n\nThe word classical is itself a modern label, and some dancers and scholars question it. They ask who decided which dances are 'classical' and which are 'folk', and whether the label has more to do with the standing of the people who dance than with the dance.",
+     "unit": "sci.india.heritage"
+    },
+    {
+     "type": "people",
+     "who": "The Thanjavur Quartet: Chinnaiah, Ponniah, Sivanandam and Vadivelu",
+     "when": "early 1800s (Ponniah lived 1804 to 1864)",
+     "where": "Thanjavur; later Travancore and Mysore",
+     "text": "Four brothers from a family of nattuvanars, they were dance masters and composers at the court of King Serfoji II of Thanjavur, and students of the great composer Muthuswami Dikshitar. They gave the dance recital the order it still has. It begins with a short piece of pure rhythm, the alarippu. It goes on through pieces that add melody and then words, reaches its long centre-piece, the varnam, slows into songs of feeling called padams, and ends with a fast, joyful tillana. They also sorted the adavus into a system for teaching and composed many of the pieces dancers still perform. Later they worked at the courts of Travancore and Mysore. Vadivelu is remembered as one of the first musicians to play Carnatic music on the violin.",
+     "credit": "Their descendants taught for generations. Pandanallur Meenakshisundaram Pillai taught Rukmini Devi and many others, and K. P. Kittappa Pillai taught Narthaki Nataraj. The dancers became household names. The masters who trained them usually did not."
+    },
+    {
+     "type": "people",
+     "who": "T. Balasaraswati",
+     "when": "1918 to 1984",
+     "where": "Chennai; her family came from Thanjavur",
+     "text": "Balasaraswati was the seventh generation of a family of women musicians and dancers from the Thanjavur court. Her grandmother was the great veena player Veenai Dhanammal. Her mother, Jayammal, a singer, sang for her dancing. She began learning at four from the nattuvanar Kandappa Pillai and first performed as a small child, at a time when her own community was being told to be ashamed of the dance. She was not ashamed. She became one of the most admired dancers of the century in any style, in India and abroad, and taught for years in the United States.\n\nShe held that the dance needed no cleaning up. Its love songs, in which a woman speaks to her beloved, were to her both human and holy, and the old order of a recital was complete as it stood. She received the Padma Vibhushan in 1977.",
+     "credit": "Her daughter Lakshmi Knight danced her style, and her grandson Aniruddha Knight dances and teaches it now: a man carrying on a line of women."
+    },
+    {
+     "type": "people",
+     "who": "Rukmini Devi Arundale",
+     "when": "1904 to 1986",
+     "where": "born in Madurai, worked in Chennai",
+     "text": "Rukmini Devi came from a Brahmin family, a community whose daughters did not then dance. She learned from Mylapore Gowri Ammal and from Pandanallur Meenakshisundaram Pillai, and in 1935, at the age of thirty-one, she danced before a large audience in Chennai. Many people were scandalised. The next year she founded Kalakshetra, a school that is still one of the best known.\n\nWhat she changed: she designed new costumes and jewellery modelled on temple sculpture, used stage lighting and sets, created group dance-dramas, and played down the love songs in favour of devotion. What that gained: the dance became respected, any family could send a daughter or a son to learn it, and it spread across India and the world. What it lost, as many now say plainly: the women and nattuvanars of the old community were moved to the edges. They became the paid teachers of the new dancers, or were left out. The story told to the public became one of an ancient temple art 'rescued' and 'purified', which hid the people who had kept it alive.\n\nShe was also a campaigner for other animals: she brought the bill that became India's Prevention of Cruelty to Animals Act of 1960.",
+     "credit": "Her teachers, Gowri Ammal and Meenakshisundaram Pillai, gave her the dance. For decades they were mentioned far less than she was."
+    },
+    {
+     "type": "people",
+     "who": "Narthaki Nataraj, and dancers today",
+     "when": "Narthaki Nataraj: active from the 1980s; Padma Shri 2019",
+     "where": "Madurai and Chennai",
+     "text": "Narthaki Nataraj grew up in Madurai. As a transgender girl she was turned out by her family while still young. With her friend Shakti Bhaskar she went looking for a teacher, and in 1984 was accepted by K. P. Kittappa Pillai, a direct descendant of the Thanjavur Quartet. She learned the old Thanjavur pieces from him over many years, and with Shakti she runs a school that teaches them. In 2019 she became the first transgender woman to receive the Padma Shri. Her life story has been included in a Tamil Nadu school textbook.\n\nMen have danced Bharatanatyam on stage throughout the last hundred years. Ram Gopal of Bengaluru took it to audiences around the world from the 1930s. C. V. Chandrasekhar danced and taught into his eighties. V. P. Dhananjayan and Shanta Dhananjayan have danced and taught as partners for more than fifty years. Today the dance is learned by children of every community and many countries.",
+     "credit": "Narthaki Nataraj has said that her guru taught her when few others would, and she always names him. Dancers from Dalit families and from the hereditary community are still few on the big stages, and several of them have spoken about the doors that stay closed."
+    },
+    {
+     "type": "open",
+     "q": "What is the 'real' Bharatanatyam, and whose is it?",
+     "views": [
+      {
+       "who": "T. Balasaraswati",
+       "view": "The dance as it was handed down in the hereditary families, with its love songs at the heart, is whole. It does not need to be improved, only done well."
+      },
+      {
+       "who": "Rukmini Devi Arundale",
+       "view": "The dance is a spiritual art that had fallen on hard times and needed to be refined and given a setting worthy of it, so that everyone could respect and learn it."
+      },
+      {
+       "who": "R. Muthukannammal",
+       "view": "Keeps the name Sadir. What she dances is what her family danced, and she does not use the new name for it."
+      },
+      {
+       "who": "Nrithya Pillai and historians such as Davesh Soneji",
+       "view": "The remaking took an art from one community and gave it to another. The dance can belong to everyone only if the people it was taken from are credited, taught, hired and heard."
+      },
+      {
+       "who": "Many dancers and teachers today",
+       "view": "A living art always changes. Today's Bharatanatyam is both old and new, and the honest thing is to dance it with love and to tell its whole history."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Make a page for one person from these two sittings who is seldom remembered: Mylapore Gowri Ammal, Muthukannammal, one of the nattuvanars, or Bangalore Nagarathnamma. Write their name large. Write what they knew and did, and who learned from them. Then paste in or copy your two teaching trees.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "story",
+   "n": 12,
+   "title": "Your own story in movement, written down",
+   "question": "Can I tell a story with no words, keep it on the beat, and write it so someone else can dance it?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "You now hold every piece. A count that goes round, in three speeds, with an ending that lands on beat 1. A body with a centre and a base. Lines, triangles and circles. Nine feelings for the face. A dictionary for the hands. Bells and a steady note. Light and shadow. And the people who carried all this for a thousand years. Today you put the pieces together and make something of your own. It will not be Bharatanatyam: that takes a teacher and years. It will be your own small story, told the way this dance tells stories, and written down in a notation you invent.",
+     "pic": {
+      "k": "draw",
+      "w": 132,
+      "h": 68,
+      "items": [
+       [
+        "thin",
+        "M22 14H126V62H22ZM22 30H126M22 46H126"
+       ],
+       [
+        "thin",
+        "M35 14V62"
+       ],
+       [
+        "thin",
+        "M48 14V62"
+       ],
+       [
+        "thin",
+        "M61 14V62"
+       ],
+       [
+        "thin",
+        "M74 14V62"
+       ],
+       [
+        "thin",
+        "M87 14V62"
+       ],
+       [
+        "thin",
+        "M100 14V62"
+       ],
+       [
+        "thin",
+        "M113 14V62"
+       ],
+       [
+        "dark",
+        "M26.0 22a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0Z"
+       ],
+       [
+        "dark",
+        "M78.0 22a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0Z"
+       ],
+       [
+        "dark",
+        "M104.0 22a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0Z"
+       ],
+       [
+        "paper",
+        "M39.0 22a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0Z"
+       ],
+       [
+        "paper",
+        "M52.0 22a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0Z"
+       ],
+       [
+        "paper",
+        "M65.0 22a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0Z"
+       ],
+       [
+        "paper",
+        "M91.0 22a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0Z"
+       ],
+       [
+        "paper",
+        "M117.0 22a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0Z"
+       ]
+      ],
+      "text": [
+       [
+        10,
+        24,
+        "feet"
+       ],
+       [
+        10,
+        40,
+        "hands"
+       ],
+       [
+        10,
+        56,
+        "face"
+       ],
+       [
+        28.5,
+        40,
+        "P"
+       ],
+       [
+        80.5,
+        40,
+        "M"
+       ],
+       [
+        106.5,
+        40,
+        "A"
+       ],
+       [
+        28.5,
+        56,
+        "awe"
+       ],
+       [
+        93.5,
+        56,
+        "joy"
+       ],
+       [
+        28.5,
+        10,
+        "1"
+       ],
+       [
+        41.5,
+        10,
+        "2"
+       ],
+       [
+        54.5,
+        10,
+        "3"
+       ],
+       [
+        67.5,
+        10,
+        "4"
+       ],
+       [
+        80.5,
+        10,
+        "5"
+       ],
+       [
+        93.5,
+        10,
+        "6"
+       ],
+       [
+        106.5,
+        10,
+        "7"
+       ],
+       [
+        119.5,
+        10,
+        "8"
+       ]
+      ],
+      "caption": "A grid for writing down a dance. Eight columns are numbered for the eight beats of one round of Adi tala. There are three rows: feet, hands and face. In the feet row a dark dot means a stamp. In the hands row a letter names a hasta. In the face row a word names the feeling."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Make it, write it, dance it, hand it on",
+     "need": "Your dance book with all its pages, a large sheet of paper, a ruler, a pencil, a clear patch of floor, a helper to keep the tala, and someone to watch.",
+     "steps": [
+      {
+       "t": "Choose a very small story with three moments. A seed sleeps, rain comes, the seed wakes. A crow sees a vadai, the crow waits, the crow flies off with it. Or one of your own."
+      },
+      {
+       "t": "For each moment choose one or two hastas from your dictionary and one feeling from your nine faces. Choose a floor pattern from your shapes page: a line, a triangle or a circle."
+      },
+      {
+       "t": "Give each moment two rounds of Adi tala. Decide where a foot taps or stamps flat on the floor: on every beat, or only on the claps. Add an ending said or stamped three times that lands on beat 1, using your sum from the sitting on endings."
+      },
+      {
+       "t": "Rule a grid with 8 columns, one for each beat, and three rows for each round: feet, hands, face. Fill it in with your own signs. You will need 6 rounds and the ending."
+      },
+      {
+       "t": "Warm up with two minutes of marching. Then practise slowly while your helper keeps the tala by hand. Use only standing, walking, turning, soft knees and flat-footed taps."
+      },
+      {
+       "t": "Dance it for someone. Do not tell them the story first. Afterwards ask what they saw."
+      },
+      {
+       "t": "The real test of a notation: give your grid to your helper and say nothing. Can they dance it from the page? Wherever they go wrong, your notation needs another sign. Mend it."
+      }
+     ],
+     "record": [
+      {
+       "k": "myRounds",
+       "label": "Rounds of Adi tala in my dance, not counting the ending",
+       "unit": "rounds"
+      },
+      {
+       "k": "readRight",
+       "label": "Rounds my helper danced correctly from my notation",
+       "unit": "rounds"
+      }
+     ],
+     "safety": "No deep sitting stance, no jumps and no hard stamping on a stone or concrete floor. Dance on a mat or a wooden floor if you can, and stop if anything hurts."
+    },
+    {
+     "type": "predict",
+     "q": "Your helper danced from your written page. Could a page ever hold everything about a dance?",
+     "options": [
+      "Yes, if the notation is careful enough",
+      "No: some things always have to be shown by a person",
+      "A page can hold nothing useful"
+     ],
+     "answer": 1,
+     "why": "Even the most careful dance notations in the world leave things out: exactly how soft or sharp a movement is, where the eyes rest, the feeling. That is one reason this dance was always passed from one person to another, face to face, and why the people in the last two sittings mattered so much. But a page holds a great deal, as you have just seen, and what is written down is much harder to lose."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Rounds of Adi tala in your dance",
+      "min": 1,
+      "max": 12,
+      "start": 6,
+      "unit": "rounds",
+      "show": [
+       {
+        "at": [
+         1,
+         2
+        ],
+        "say": "8 or 16 beats. At one beat a second, that is 8 or 16 seconds: one moment of a story."
+       },
+       {
+        "at": [
+         3,
+         4
+        ],
+        "say": "24 or 32 beats. About half a minute at one beat a second."
+       },
+       {
+        "at": [
+         5,
+         6
+        ],
+        "say": "40 or 48 beats. Six rounds is three moments of two rounds each: 48 seconds at one beat a second."
+       },
+       {
+        "at": [
+         7,
+         9
+        ],
+        "say": "56 to 72 beats. More than a minute. In the second speed, 9 rounds hold 144 sounds."
+       },
+       {
+        "at": [
+         10,
+         12
+        ],
+        "say": "80 to 96 beats. Twelve rounds at one beat a second is 96 seconds, just over a minute and a half."
+       }
+      ]
+     },
+     "do": "Slide to the number of rounds in your dance. Work out the beats first, then check. Then work out how long it lasts if your helper keeps one beat every two seconds.",
+     "see": "A dance has a size you can calculate before you dance it: rounds times 8 gives beats, and beats times the length of one beat gives time. The centre-piece of a real recital can run to hundreds of rounds."
+    },
+    {
+     "type": "know",
+     "title": "Ways of writing down a dance",
+     "text": "People have tried for a long time to put movement on paper. In Europe, Rudolf Laban published a system in 1928, now called Labanotation, that uses blocks on a tall staff: the place of a block shows which part of the body, its shape shows the direction, and its length shows how long. In the 1950s Joan Benesh, a dancer, and Rudolf Benesh worked out another, written on five lines like music, which ballet companies use.\n\nIn India the main record was never paper. It was the teacher's memory and voice. The spoken syllables you learned are a notation in sound: 'ta ka dhi mi' tells the feet what to do and how long to take. Teachers and nattuvanars also kept handwritten notebooks of songs and syllables, which their families guard carefully. And the stone karanas at Chidambaram and Thanjavur are a notation of a kind.\n\nYour grid is a model of your dance. Like every model, it keeps what you chose to write and leaves out the rest. Knowing what your notation leaves out is as useful as knowing what it holds.",
+     "unit": "sci.how-we-know.models-and-diagrams"
+    },
+    {
+     "type": "math",
+     "title": "The size of your dance",
+     "text": "Work out your own dance in numbers.",
+     "worked": [
+      {
+       "t": "Three moments, two rounds each.",
+       "eq": "3 × 2 = 6 rounds"
+      },
+      {
+       "t": "Beats in six rounds.",
+       "eq": "6 × 8 = 48 beats"
+      },
+      {
+       "t": "Boxes in the grid: 48 beats, each with a box for feet, hands and face.",
+       "eq": "48 × 3 = 144 boxes"
+      },
+      {
+       "t": "With one beat every two seconds, the six rounds last",
+       "eq": "48 × 2 = 96 seconds"
+      },
+      {
+       "t": "An ending of three sounds, three times, with gaps of 4, takes one more round of 16 slots and lands on the next beat 1.",
+       "eq": "3 + 4 + 3 + 4 + 3 = 17"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your dance has {myRounds} rounds. How many beats is that, and how many boxes did your grid need?",
+       "a": "Rounds × 8 for the beats, and beats × 3 for the boxes.",
+       "hint": "Six rounds gave 48 beats and 144 boxes."
+      },
+      {
+       "q": "Your helper danced {readRight} rounds correctly out of {myRounds}. Write that as a fraction. What would make it better?",
+       "a": "The number right over the number of rounds, such as 4 out of 6, which is two thirds. Each mistake shows a place where the page did not say enough.",
+       "hint": "Right ÷ total."
+      },
+      {
+       "q": "If you stamp only on the three claps of each round, how many stamps are in six rounds?",
+       "a": "6 × 3 = 18 stamps.",
+       "hint": "Claps fall on beats 1, 5 and 7."
+      }
+     ]
+    },
+    {
+     "type": "open",
+     "q": "Should an old dance form be used to tell new stories?",
+     "views": [
+      {
+       "who": "Mallika Sarabhai, a dancer in Ahmedabad",
+       "view": "Uses classical dance to speak about the treatment of women, violence and the environment, and holds that an art which cannot speak about its own time is only a museum piece."
+      },
+      {
+       "who": "Anita Ratnam, a dancer in Chennai",
+       "view": "Makes new work that mixes Bharatanatyam with other movement and theatre, and says a tradition stays alive by being questioned."
+      },
+      {
+       "who": "Many teachers of the traditional recital",
+       "view": "Hold that the old order of pieces is complete, that its songs already contain every human feeling, and that a dancer needs a lifetime simply to do it justice."
+      },
+      {
+       "who": "Dancers from the hereditary community",
+       "view": "Some say that before anyone makes it new, the dance world should first be fair about whose it was."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Paste your finished notation into your book, with the story written in one sentence underneath and the sum that shows your ending lands on beat 1. Write what your watcher thought the story was.",
+     "kind": "write"
+    },
+    {
+     "type": "notebook",
+     "prompt": "The last page. Write three things: the idea from these twelve sittings that surprised you most; a question you still have that nobody could answer; and the name of one person, from the dance's history or your own life, whom you want to thank for teaching something.",
+     "kind": "write"
+    }
+   ]
+  }
+ ],
+ "book": {
+  "title": "My Dance Book",
+  "closing": "By the end your child has a book of about twenty-five pages in their own hand: Adi tala in signs they invented, a table of the three speeds, an ending worked out with a sum, their balance times and pulse, a ruler-drawn dancer with her angles and floor patterns, nine faces, a twelve-card dictionary of hastas, a bell cut open, a paper fan and a shadow measurement, a thousand-year time strip, two teaching trees and a page for someone seldom remembered. Last comes the real thing they made: a short story told only in movement and gesture, counted in Adi tala, written in a notation of their own that another person was able to dance from. They also have a list of questions nobody has answered yet."
+ }
+}

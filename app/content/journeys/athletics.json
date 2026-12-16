@@ -1,0 +1,3594 @@
+{
+ "id": "athletics",
+ "name": "Running, jumping and throwing",
+ "for": [
+  "Sports & Movement"
+ ],
+ "match": [
+  "athletics",
+  "running",
+  "sprint",
+  "long jump",
+  "high jump",
+  "javelin",
+  "shot put",
+  "cycling",
+  "marathon",
+  "race",
+  "track"
+ ],
+ "about": "Twelve sittings for a child who loves to run, jump and throw, taking them through everything inside those three acts: speed and how to measure it honestly, the start, stride, the angles of a jump and a throw, levers, grip and the geometry of a track, the working body, heat and thin air, the arithmetic of pace, and the history and people of athletics in India and the world, with the arguments about fairness told plainly. Each sitting has something real to do and measure with a string, a stopwatch and a rolled sock, and the journey ends with a family sports day that the child plans, runs and turns into graphs.",
+ "sessions": [
+  {
+   "id": "speed",
+   "n": 1,
+   "title": "How fast am I?",
+   "question": "Everyone says I am fast. But how fast, as a number?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Watch someone run past you: a friend, a dog chasing a ball, a child running for the school bus. You can see who is ahead, but you cannot see a number. To turn running into a number you need only two things: how far, and how long. Today you measure both, with your own legs, and work out your speed.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 70,
+      "items": [
+       [
+        "thin",
+        "M8 54H122"
+       ],
+       [
+        "cut",
+        "M16 44V60"
+       ],
+       [
+        "cut",
+        "M114 44V60"
+       ],
+       [
+        "dark",
+        "M37 30a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+       ],
+       [
+        "dark",
+        "M40 33L39 43L34 52M39 43L45 51M40 36L34 40M40 36L46 39"
+       ],
+       [
+        "fold",
+        "M16 64H114"
+       ],
+       [
+        "red",
+        "M50 38H70M66 35L70 38L66 41"
+       ]
+      ],
+      "text": [
+       [
+        16,
+        40,
+        "start"
+       ],
+       [
+        114,
+        40,
+        "finish"
+       ],
+       [
+        65,
+        69,
+        "20 metres"
+       ],
+       [
+        60,
+        32,
+        "how long?"
+       ]
+      ],
+      "caption": "A runner on a straight line between a start mark and a finish mark 20 metres apart. Speed needs two numbers: how far and how long."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Time your own 20 metres",
+     "need": "A flat, clear place to run in a straight line (a lane, a terrace with a wall well beyond the finish, a park path). A ruler or measuring tape. A piece of string. Two things to mark the ends, such as slippers. A phone with a stopwatch, and a helper. No phone? The helper counts aloud instead.",
+     "steps": [
+      {
+       "t": "Make a one-metre string. A school ruler is 30 centimetres, so lay the ruler along the string three times (90 centimetres) and add 10 more. Cut or knot the string there."
+      },
+      {
+       "t": "Lay the string end to end 20 times along the ground. Put one slipper at the start and one at the finish. That is your measured 20 metres. Leave room to slow down after the finish.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 50,
+        "items": [
+         [
+          "thin",
+          "M6 34H114"
+         ],
+         [
+          "fold",
+          "M10 30H18"
+         ],
+         [
+          "fold",
+          "M19 30H27"
+         ],
+         [
+          "fold",
+          "M28 30H36"
+         ],
+         [
+          "cut",
+          "M10 24V38"
+         ],
+         [
+          "cut",
+          "M110 24V38"
+         ],
+         [
+          "soft",
+          "M40 30H108"
+         ]
+        ],
+        "text": [
+         [
+          23,
+          24,
+          "1 m string"
+         ],
+         [
+          10,
+          46,
+          "0"
+         ],
+         [
+          110,
+          46,
+          "20 m"
+         ],
+         [
+          70,
+          24,
+          "20 strings long"
+         ]
+        ],
+        "caption": "A one-metre string is laid end to end twenty times between two marks to measure 20 metres."
+       }
+      },
+      {
+       "t": "Warm up first: walk the 20 metres, then jog it twice, then skip it once."
+      },
+      {
+       "t": "Your helper stands at the finish with the stopwatch and calls 'Ready, go!'. Start the watch on 'go' and stop it as your chest passes the finish slipper. Write the time with one figure after the point, like 5.2."
+      },
+      {
+       "t": "Rest until your breathing is easy. Run two more times, so you have three times."
+      },
+      {
+       "t": "No phone: the helper says 'one-thousand-one, one-thousand-two' at a steady pace. Each one is about a second. This is rougher, and that is fine: say so in your notebook."
+      }
+     ],
+     "record": [
+      {
+       "k": "t1",
+       "label": "First run",
+       "unit": "s"
+      },
+      {
+       "k": "t2",
+       "label": "Second run",
+       "unit": "s"
+      },
+      {
+       "k": "t3",
+       "label": "Third run",
+       "unit": "s"
+      }
+     ],
+     "safety": "Run only on flat, dry ground with nothing to trip on and a clear space after the finish. Not on a road, and not in the hot part of the day."
+    },
+    {
+     "type": "predict",
+     "q": "Your three times will probably not be the same. Which one number best says how fast you are?",
+     "options": [
+      "The fastest of the three",
+      "The three added up and shared equally: the average",
+      "The last one, because you were warmed up"
+     ],
+     "answer": 1,
+     "why": "The average is the fairest single number. Each time has small mistakes in it: your helper's thumb was a little early or late, you started a little slowly. Some mistakes make the time too big and some too small. When you add the three and share them equally, the mistakes partly cancel each other. Your fastest time is also worth keeping: athletes call it a personal best. It answers a different question: how fast can I go on my best day?"
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Seconds to cover 20 metres",
+      "min": 2,
+      "max": 12,
+      "start": 5,
+      "unit": "s",
+      "show": [
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "10 metres each second: 36 kilometres an hour. Only the fastest sprinters on Earth hold this, and only for a few seconds."
+       },
+       {
+        "at": [
+         3,
+         3
+        ],
+        "say": "About 6.7 metres each second: 24 kilometres an hour. A strong grown-up sprinter, or a cyclist going briskly."
+       },
+       {
+        "at": [
+         4,
+         4
+        ],
+        "say": "5 metres each second: 18 kilometres an hour. A fast child, or a grown-up running hard."
+       },
+       {
+        "at": [
+         5,
+         5
+        ],
+        "say": "4 metres each second: 14.4 kilometres an hour. A good run for many children."
+       },
+       {
+        "at": [
+         6,
+         6
+        ],
+        "say": "About 3.3 metres each second: 12 kilometres an hour. A steady run."
+       },
+       {
+        "at": [
+         7,
+         8
+        ],
+        "say": "Between 2.5 and 2.9 metres each second: about 9 to 10 kilometres an hour. An easy jog."
+       },
+       {
+        "at": [
+         9,
+         12
+        ],
+        "say": "Around 2 metres each second: 6 to 8 kilometres an hour. A very fast walk."
+       }
+      ]
+     },
+     "do": "Slide to the time nearest to one of your own runs. Then slide to 2 seconds and to 10 seconds.",
+     "see": "The distance stays at 20 metres, so a smaller time means a bigger speed. Halve the time and the speed doubles: 4 seconds gives 5 metres each second, 2 seconds gives 10. Dividing does that."
+    },
+    {
+     "type": "know",
+     "title": "What a stopwatch can and cannot tell you",
+     "text": "Speed is distance divided by time. That one idea works for a snail, a train, a planet and you.\n\nYour number is an average speed over the 20 metres. You were not moving at that speed the whole way. You began at zero, got faster, and were quickest near the end. Session 2 is about that first second.\n\nYour stopwatch shows hundredths of a second, like 5.23. Do not trust the last figure. A person takes about two tenths of a second to see something and press a button, and your helper did that twice: once at 'go' and once at the finish. That is why you wrote only one figure after the point. Honest measuring means writing down only what you really know.\n\nIn big races no thumb is used. The start signal starts the clock, and a camera at the finish line takes thousands of thin pictures each second. Judges read the time from the picture, at the moment the runner's chest, not the hand or head, reaches the line.\n\nHumans are not the fastest runners among animals. A cheetah chasing prey has been measured at more than 90 kilometres an hour, and a greyhound or a horse would leave every human sprinter behind. What our kind of animal does unusually well is something else, and you will meet it in session 7.",
+     "unit": "sci.motion.speed"
+    },
+    {
+     "type": "math",
+     "title": "From three times to one speed",
+     "text": "Speed says how much distance you cover in each second. You find it by dividing: distance ÷ time. Here is how Meenakshi in Madurai worked hers out. Her three times were 5.2, 4.8 and 5.0 seconds.",
+     "worked": [
+      {
+       "t": "Add the three times.",
+       "eq": "5.2 + 4.8 + 5.0 = 15.0 seconds"
+      },
+      {
+       "t": "Share equally among 3 runs. This is the average.",
+       "eq": "15.0 ÷ 3 = 5.0 seconds"
+      },
+      {
+       "t": "Speed is distance divided by time.",
+       "eq": "20 metres ÷ 5 seconds = 4 metres each second"
+      },
+      {
+       "t": "How far would that be in a whole hour, if she could keep going? An hour has 60 × 60 = 3600 seconds.",
+       "eq": "4 × 3600 = 14,400 metres"
+      },
+      {
+       "t": "1000 metres make a kilometre.",
+       "eq": "14,400 ÷ 1000 = 14.4 kilometres an hour"
+      },
+      {
+       "t": "A shortcut that always works: multiply metres each second by 3.6.",
+       "eq": "4 × 3.6 = 14.4"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your times were {t1}, {t2} and {t3}. What is your average time?",
+       "a": "Add the three and divide by 3. Use a calculator if the numbers are awkward: the idea matters more than the long division.",
+       "hint": "Add first, then share among 3."
+      },
+      {
+       "q": "What is your speed in metres each second?",
+       "a": "20 ÷ your average time. If your average was 5 seconds you ran 4 metres each second; if it was 4 seconds, 5 metres each second.",
+       "hint": "Distance ÷ time."
+      },
+      {
+       "q": "A cyclist covers 20 metres in 4 seconds. What is her speed in kilometres an hour?",
+       "a": "20 ÷ 4 = 5 metres each second. 5 × 3.6 = 18 kilometres an hour.",
+       "hint": "Find metres each second first, then multiply by 3.6."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "P. T. Usha (Pilavullakandi Thekkeparambil Usha)",
+     "when": "born 27 June 1964; the race was in August 1984",
+     "where": "Payyoli, Kozhikode district, Kerala; Los Angeles, USA",
+     "text": "Usha grew up in Payyoli on the Kerala coast and was called the Payyoli Express. At the 1984 Olympic Games she ran the final of the 400 metres hurdles, an event she had taken up only that year. Nawal El Moutawakel of Morocco won. Usha crossed the line in 55.42 seconds. Cristieana Cojocaru of Romania was given 55.41 and the bronze medal. The gap was one hundredth of a second: far less than a blink, and far less than any thumb on a stopwatch could measure. Only the finish camera could separate them. The next year, at the Asian Championships in Jakarta, Usha won five gold medals and a bronze.",
+     "credit": "Her coach from her school days was O. M. Nambiar, who first coached her at a state sports school in Kannur, Kerala. Usha later opened her own school of athletics in Kozhikode district to coach girls, and in 2022 became the first woman to lead the Indian Olympic Association."
+    },
+    {
+     "type": "open",
+     "q": "Is there a top speed that no human will ever beat?",
+     "views": [
+      {
+       "who": "The record book",
+       "view": "At the time of writing, the fastest 100 metres ever timed are 9.58 seconds by Usain Bolt of Jamaica (Berlin, 2009) and 10.49 seconds by Florence Griffith-Joyner of the USA (1988). Neither has been beaten for a very long time, which makes some people think we are near the limit."
+      },
+      {
+       "who": "Mark Denny, a biologist at Stanford University (2008)",
+       "view": "He studied how records of humans, racehorses and greyhounds have levelled off over many years and estimated that the men's 100 metres would stop getting faster somewhere near 9.5 seconds."
+      },
+      {
+       "who": "Peter Weyand and colleagues, who study running in the USA (2010)",
+       "view": "They argue the limit is set by how hard a leg can push on the ground in the very short time the foot is down. Their measurements suggested muscles could, in principle, manage more than today's sprinters show. So the limit may be further off."
+      },
+      {
+       "who": "Many coaches and historians of sport",
+       "view": "Records also move because of things outside the body: tracks, shoes, timing, and how many children in the world get a chance to try. Nobody can know what a child who has not yet been found could do."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "measure",
+     "prompt": "Start your athletics book. Page 1: draw your 20-metre track and write how you measured it. Write your three times, your average, and your speed in metres each second and in kilometres an hour. Circle your personal best. You will use these numbers again in almost every session."
+    }
+   ]
+  },
+  {
+   "id": "start",
+   "n": 2,
+   "title": "The first second",
+   "question": "Why do sprinters crouch down to start, and how can a start be 'false' if nobody moved before the gun?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at sprinters waiting for the start. Nobody stands up straight. They fold down with their hands on the ground and their feet pressed against two slanted blocks. Their bodies point forwards like an arrow. Now look at your own feet when you start a run. Which way does your foot push on the ground: forwards or backwards?",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 70,
+      "items": [
+       [
+        "thin",
+        "M6 58H124"
+       ],
+       [
+        "fill",
+        "M22 58L34 58L34 50Z"
+       ],
+       [
+        "fill",
+        "M10 58L22 58L22 48Z"
+       ],
+       [
+        "dark",
+        "M63 32a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+       ],
+       [
+        "dark",
+        "M63 34L44 34L36 44L30 52M44 34L42 46L20 50M60 35L62 57"
+       ],
+       [
+        "red",
+        "M30 53L14 56M18 53L14 56L19 59"
+       ],
+       [
+        "fold",
+        "M70 28L92 20M88 18L92 20L89 24"
+       ]
+      ],
+      "text": [
+       [
+        14,
+        66,
+        "foot pushes back"
+       ],
+       [
+        100,
+        18,
+        "body goes forward"
+       ],
+       [
+        28,
+        44,
+        "blocks"
+       ]
+      ],
+      "caption": "A sprinter crouched in starting blocks. The feet push backwards against the blocks. The body is thrown forwards."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Push back to go forward, and three ways to start",
+     "need": "A smooth floor and a small towel or doormat. Your 20-metre track from session 1 with a mark at 10 metres. A helper with a stopwatch.",
+     "steps": [
+      {
+       "t": "Indoors, on a smooth floor: put the towel flat, hold your helper's hand, and put one foot on the towel. Now step forward quickly off that foot. Watch the towel."
+      },
+      {
+       "t": "The towel shot backwards. Your foot pushed the towel back, and that same push is what sent you forward. On rough ground the ground cannot slide away, so all of the push goes into moving you."
+      },
+      {
+       "t": "Outdoors, after a warm-up: you will run 10 metres three ways. First, start standing tall with your feet together."
+      },
+      {
+       "t": "Second, start leaning: one foot ahead of the other, knees bent, body tipped forward."
+      },
+      {
+       "t": "Third, start crouched: fingers on the ground behind the line, one knee down, then lift your hips on 'set' and push off on 'go'. Ask your helper to put a foot behind your back foot for you to push against.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 60,
+        "items": [
+         [
+          "thin",
+          "M6 50H114"
+         ],
+         [
+          "dark",
+          "M17.5 14a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+         ],
+         [
+          "dark",
+          "M20 17V34L17 50M20 34L23 50"
+         ],
+         [
+          "dark",
+          "M57.5 20a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+         ],
+         [
+          "dark",
+          "M58 22L52 36L46 50M52 36L58 50"
+         ],
+         [
+          "dark",
+          "M97.5 30a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+         ],
+         [
+          "dark",
+          "M98 32L84 34L78 50M84 34L86 44L72 48M96 33L98 50"
+         ]
+        ],
+        "text": [
+         [
+          20,
+          58,
+          "tall"
+         ],
+         [
+          56,
+          58,
+          "leaning"
+         ],
+         [
+          92,
+          58,
+          "crouched"
+         ]
+        ],
+        "caption": "Three ways to start a run: standing tall, leaning forward, and crouched with hands on the ground."
+       }
+      },
+      {
+       "t": "Do each start twice and write the better time of each. Ten metres is short, so the times will be close. Also notice how each start feels."
+      }
+     ],
+     "record": [
+      {
+       "k": "tall",
+       "label": "10 metres from standing tall",
+       "unit": "s"
+      },
+      {
+       "k": "lean",
+       "label": "10 metres from leaning",
+       "unit": "s"
+      },
+      {
+       "k": "crouch",
+       "label": "10 metres from a crouch",
+       "unit": "s"
+      }
+     ],
+     "safety": "Hold a helper's hand for the towel step: the towel slides. Do the towel step once, gently."
+    },
+    {
+     "type": "predict",
+     "q": "In top races a sensor in the blocks feels each runner's push. A runner who pushes less than one tenth of a second AFTER the gun is sent off for a false start. Why would starting after the gun be against the rules?",
+     "options": [
+      "It is a mistake in the rule book",
+      "Nobody can hear a sound and move that quickly, so the runner must have guessed",
+      "The sensor is too slow to be trusted"
+     ],
+     "answer": 1,
+     "why": "The sound has to reach the ear, the message has to travel to the brain and down the nerves to the legs, and the muscles have to begin to push. The rule-makers decided that a human cannot do all this in less than 0.100 of a second, so anyone quicker must have started on a guess, not on the sound. Since 2010 a single false start means the runner is out of the race. In 2011 this happened to Usain Bolt in a world championship final. Whether 0.100 is the right line is argued about: see the open question below."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "anim",
+      "w": 130,
+      "h": 70,
+      "items": [
+       [
+        "thin",
+        "M6 58H124"
+       ],
+       [
+        "fill",
+        "M10 58L24 58L24 48Z"
+       ],
+       [
+        "red",
+        "M24 54L12 56M16 53L12 56L17 59"
+       ],
+       [
+        "dark",
+        "M37 40a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M37 42L26 46L24 54"
+       ],
+       [
+        "fold",
+        "M46 36L60 30M56 28L60 30L57 34"
+       ]
+      ],
+      "text": [
+       [
+        14,
+        66,
+        "push back"
+       ],
+       [
+        70,
+        24,
+        "pushed forward"
+       ]
+      ],
+      "moves": [
+       {
+        "item": 3,
+        "path": "M0 0Q30 -8 80 -4",
+        "dur": 2.5,
+        "loop": true
+       }
+      ],
+      "pulses": [
+       {
+        "item": 2,
+        "dur": 2.5
+       }
+      ],
+      "caption": "A runner pushes back on the blocks (red arrow). The blocks push the runner forward with the same strength (dashed arrow), and the runner moves away."
+     },
+     "wish": "A side-view sprinter in blocks who drives out on a loop: the legs straighten against the blocks, a red arrow grows backwards from the foot into the block, an equal arrow grows forwards on the body, and the body rises slowly from a low lean to upright over about ten steps.",
+     "do": "Watch the two arrows. They appear together and are the same size.",
+     "see": "The runner cannot push herself forward. She can only push the blocks backward. The blocks, fixed to the Earth, push her forward just as hard. Every start, every step and every jump in this journey works this way."
+    },
+    {
+     "type": "know",
+     "title": "Why the crouch works",
+     "text": "Remember the towel. To go forward you must push backward on something. This is one of the rules of motion that Isaac Newton set out in 1687: when you push on a thing, that thing pushes back on you just as hard, in the opposite direction.\n\nStanding tall, your legs are almost straight and under you. They can push down easily, but hardly at all backward. So your first push mostly lifts you, and you have to tip over before you can go.\n\nCrouched, your body is already leaning far forward and your legs are bent like folded springs behind you. When they straighten they push back and down against the blocks for a long way, and the blocks push you forward and up. A longer, harder push means more speed by the end of the first step.\n\nGetting faster is called accelerating. The best sprinters keep accelerating for about 50 to 60 metres of a 100-metre race, rising slowly from the lean to upright. Nobody reaches top speed in the first few steps.\n\nYour own three times may not show the crouch winning. A crouch start is a skill. Without practice and without blocks, many people are quicker from a lean. That is a real result too: write down what you found, not what you expected.",
+     "unit": "sci.motion.newtons-laws"
+    },
+    {
+     "type": "math",
+     "title": "How late does the sound arrive?",
+     "text": "Sound is fast, but not instant. In air sound travels about 340 metres each second. A runner far from the starter's gun hears the bang later than a runner close to the gun. Time is distance divided by speed.",
+     "worked": [
+      {
+       "t": "A runner 34 metres from the gun.",
+       "eq": "34 ÷ 340 = 0.1 second late"
+      },
+      {
+       "t": "A runner 17 metres from the gun.",
+       "eq": "17 ÷ 340 = 0.05 second late"
+      },
+      {
+       "t": "In session 1, P. T. Usha missed a medal by 0.01 second. How far does sound go in that time?",
+       "eq": "340 × 0.01 = 3.4 metres"
+      },
+      {
+       "t": "So a runner only 3.4 metres farther from the gun would start one hundredth of a second behind. That is why big races now play the start sound from a small loudspeaker behind every runner's blocks."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Thunder arrives 3 seconds after you see the lightning. About how far away was the flash?",
+       "a": "340 × 3 = 1020 metres: about one kilometre.",
+       "hint": "Distance = speed × time."
+      },
+      {
+       "q": "Your helper claps at the finish of your 20-metre track. How long does the clap take to reach you at the start?",
+       "a": "20 ÷ 340 is about 0.06 second: six hundredths.",
+       "hint": "Time = distance ÷ speed."
+      },
+      {
+       "q": "Your times were {tall}, {lean} and {crouch} seconds for 10 metres. Which start was quickest, and by how much over the slowest?",
+       "a": "Take the smallest time from the biggest. If the gap is under 0.3 second, remember your helper's thumb: the gap may not be real. Running each start more times would tell you.",
+       "hint": "Biggest − smallest."
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "title": "Holes in the track",
+     "when": "1880s to 1948",
+     "text": "For most of history runners started standing up. The crouch appeared in the 1880s. In the USA it is usually credited to Charles Sherrill, a student sprinter at Yale University, in about 1887. In Australia, Bobby McDonald, an Aboriginal runner, is said to have started from a crouch a few years earlier, in 1884; the records from that time are thin. At the first modern Olympic Games in Athens in 1896, Thomas Burke of the USA won the 100 metres from a crouch while most others stood.\n\nThere were no blocks then. Tracks were made of cinders, and each sprinter dug two small holes for their feet with a garden trowel. Jesse Owens did this before winning four gold medals in Berlin in 1936. Starting blocks were invented in the late 1920s and were first allowed at the Olympic Games in London in 1948."
+    },
+    {
+     "type": "open",
+     "q": "Is one tenth of a second the right line for a false start?",
+     "views": [
+      {
+       "who": "World Athletics, which writes the rules",
+       "view": "A reaction quicker than 0.100 second is treated as a guess. One clear number, the same for everyone, keeps starts fair and stops runners gambling on the gun."
+      },
+      {
+       "who": "Paavo Komi and colleagues in Finland, in a study done for the rule-makers (reported 2009)",
+       "view": "They measured sprinters' starts and found some true reactions quicker than 0.100 second. They suggested the line could be lowered to about 0.08 second. The rule was not changed."
+      },
+      {
+       "who": "Devon Allen, hurdler, USA",
+       "view": "At the 2022 World Championships he was sent off for reacting in 0.099 second: one thousandth too quick. He and many watchers felt a human, not a guess, had been punished. It also raised a question about whether the sensors in different stadiums measure in quite the same way."
+      },
+      {
+       "who": "Some coaches",
+       "view": "Any line will be unfair to somebody at the edge. They would rather return to the older rule, where the first false start was a warning."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "draw",
+     "prompt": "Draw yourself in your best start. Add two arrows: one showing which way your foot pushes, one showing which way you go. Underneath, write your three 10-metre times and one sentence that begins: 'To go forward, I have to push...'"
+    }
+   ]
+  },
+  {
+   "id": "stride",
+   "n": 3,
+   "title": "Long steps or quick steps?",
+   "question": "To run faster, should I take longer steps, or more steps?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Walk across wet sand, a dusty path or a floor with wet feet, and look back at your footprints. Now run across and look again. The prints are farther apart. Your legs did not grow. So what changed? Today you count your steps and find the two numbers hidden inside every speed.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 60,
+      "items": [
+       [
+        "thin",
+        "M6 22H124"
+       ],
+       [
+        "thin",
+        "M6 50H124"
+       ],
+       [
+        "fill",
+        "M12 16h6v4h-6z"
+       ],
+       [
+        "fill",
+        "M28 16h6v4h-6z"
+       ],
+       [
+        "fill",
+        "M44 16h6v4h-6z"
+       ],
+       [
+        "fill",
+        "M60 16h6v4h-6z"
+       ],
+       [
+        "fill",
+        "M76 16h6v4h-6z"
+       ],
+       [
+        "fill",
+        "M92 16h6v4h-6z"
+       ],
+       [
+        "fill",
+        "M108 16h6v4h-6z"
+       ],
+       [
+        "fill",
+        "M12 44h6v4h-6z"
+       ],
+       [
+        "fill",
+        "M44 44h6v4h-6z"
+       ],
+       [
+        "fill",
+        "M76 44h6v4h-6z"
+       ],
+       [
+        "fill",
+        "M108 44h6v4h-6z"
+       ],
+       [
+        "red",
+        "M15 54H47"
+       ]
+      ],
+      "text": [
+       [
+        62,
+        10,
+        "walking: many short steps"
+       ],
+       [
+        62,
+        38,
+        "running: fewer, longer steps"
+       ],
+       [
+        31,
+        59,
+        "one step"
+       ]
+      ],
+      "caption": "Two rows of footprints over the same distance. The walking row has seven prints close together. The running row has four prints far apart."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Count your steps three ways",
+     "need": "Your 20-metre track. A helper with a stopwatch who can also count. Paper and pencil. A ruler for the graph.",
+     "steps": [
+      {
+       "t": "Walk the 20 metres at your normal walk. Count every time a foot lands. Your helper times you."
+      },
+      {
+       "t": "Jog the 20 metres. Count steps again. Your helper times you and counts too, in case you lose count."
+      },
+      {
+       "t": "After a warm-up, run the 20 metres fast. Counting your own steps at full speed is hard, so your helper counts, or films you on a phone to count afterwards."
+      },
+      {
+       "t": "For each one, work out your step length: 20 metres ÷ number of steps."
+      },
+      {
+       "t": "Draw a graph. Along the bottom write walk, jog, run. Up the side mark step length in centimetres: 0, 20, 40, 60, 80, 100, 120. Draw a bar for each.",
+       "pic": {
+        "k": "draw",
+        "w": 110,
+        "h": 80,
+        "items": [
+         [
+          "dark",
+          "M20 8V66H104"
+         ],
+         [
+          "fill",
+          "M30 46h14v20h-14z"
+         ],
+         [
+          "fill",
+          "M54 34h14v32h-14z"
+         ],
+         [
+          "fill",
+          "M78 26h14v40h-14z"
+         ],
+         [
+          "thin",
+          "M18 46H22M18 26H22"
+         ]
+        ],
+        "text": [
+         [
+          37,
+          74,
+          "walk"
+         ],
+         [
+          61,
+          74,
+          "jog"
+         ],
+         [
+          85,
+          74,
+          "run"
+         ],
+         [
+          10,
+          48,
+          "50"
+         ],
+         [
+          10,
+          28,
+          "100"
+         ],
+         [
+          37,
+          42,
+          "50 cm"
+         ],
+         [
+          61,
+          30,
+          "80 cm"
+         ],
+         [
+          85,
+          22,
+          "100 cm"
+         ]
+        ],
+        "caption": "A bar graph of step length. Walk: 50 centimetres. Jog: 80 centimetres. Run: 100 centimetres. The bars get taller as the speed goes up."
+       }
+      }
+     ],
+     "record": [
+      {
+       "k": "sw",
+       "label": "Steps walking 20 metres",
+       "unit": "steps"
+      },
+      {
+       "k": "sj",
+       "label": "Steps jogging 20 metres",
+       "unit": "steps"
+      },
+      {
+       "k": "sr",
+       "label": "Steps running 20 metres",
+       "unit": "steps"
+      },
+      {
+       "k": "tr",
+       "label": "Time for the run",
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Two sprinters run 100 metres in exactly the same time. One takes 41 steps. The other takes 46. What must be true?",
+     "options": [
+      "The one with 41 steps has longer legs, so she is really the faster runner",
+      "The one with 46 steps moves her legs quicker: more steps each second",
+      "One of them was timed wrongly"
+     ],
+     "answer": 1,
+     "why": "Same distance, same time, same speed. The runner who takes fewer, longer steps must take them more slowly, and the runner with shorter steps must take them more quickly. Speed is step length multiplied by steps each second. There is more than one way to make the same speed, and that is why runners of very different heights win races."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "swing",
+      "length": [
+       0.2,
+       2,
+       0.6
+      ]
+     },
+     "do": "Set the length to 0.4, about a child's leg, and count swings in ten seconds. Then set it to 0.9, about a tall grown-up's leg, and count again. Then try 2.",
+     "see": "The long pendulum swings more slowly. Nothing you do to a free pendulum changes that except its length. A leg swinging forward from the hip behaves partly like a pendulum, so long legs have a slower natural swing and short legs a quicker one. Long legs give long steps; short legs give quick steps."
+    },
+    {
+     "type": "know",
+     "title": "Legs as pendulums and legs as springs",
+     "text": "When you walk, each leg swings forward from the hip a little like the pendulum you just played with. A pendulum has its own steady time for a swing, set by its length. Walking at your natural pace costs little effort because you let your legs swing at their own time. Try walking with very quick tiny steps, or very slow giant ones: both feel like work.\n\nThis is true for other animals too. An elephant's long legs swing slowly and her steps are slow and huge. A mouse's short legs flicker. Each animal's easy walking pace fits the length of their legs.\n\nRunning is different. Both feet leave the ground at once, and the body bounces from foot to foot. The stretchy cords that tie muscle to bone, called tendons, act like springs: they stretch as the foot lands and snap back as it leaves. The big tendon at the back of your heel does much of this.\n\nTo run faster, people do both things you measured: longer steps and more of them. Up to a fair speed most of the gain is in step length. Near top speed, step length stops growing and the last gain comes from quicker steps.\n\nYou cannot make a step longer by reaching the foot far out in front. A foot that lands ahead of the body pushes forward on the ground, and the ground pushes back on you: a brake. Steps get longer by pushing harder behind you, as you learned in session 2.",
+     "unit": "sci.motion.swings-and-pendulums"
+    },
+    {
+     "type": "math",
+     "title": "Two numbers inside every speed",
+     "text": "Speed = step length × steps each second. Kavya in Mysuru counted 40 steps walking, 25 jogging and 20 running over her 20 metres. Her run took 5 seconds.",
+     "worked": [
+      {
+       "t": "Walking step length.",
+       "eq": "20 m ÷ 40 steps = 0.5 m = 50 cm"
+      },
+      {
+       "t": "Jogging step length.",
+       "eq": "20 m ÷ 25 steps = 0.8 m = 80 cm"
+      },
+      {
+       "t": "Running step length.",
+       "eq": "20 m ÷ 20 steps = 1 m = 100 cm"
+      },
+      {
+       "t": "Running steps each second.",
+       "eq": "20 steps ÷ 5 seconds = 4 steps each second"
+      },
+      {
+       "t": "Check: step length × steps each second should give the speed from session 1.",
+       "eq": "1 m × 4 = 4 metres each second"
+      },
+      {
+       "t": "Usain Bolt took about 41 steps in his 9.58-second 100 metres.",
+       "eq": "100 ÷ 41 ≈ 2.44 m a step; 41 ÷ 9.58 ≈ 4.3 steps each second"
+      },
+      {
+       "t": "Kavya and the fastest man ever timed take nearly the same number of steps each second. The big difference is the length of each step: he covered almost two and a half metres at every bound."
+      }
+     ],
+     "ask": [
+      {
+       "q": "You took {sr} steps to run 20 metres. What is your running step length?",
+       "a": "20 ÷ your steps. For 16 steps: 20 ÷ 16 = 1.25 metres. For 25 steps: 0.8 metres.",
+       "hint": "Distance ÷ steps."
+      },
+      {
+       "q": "You took {sr} steps in {tr} seconds. How many steps each second?",
+       "a": "Steps ÷ seconds. Most people, children and champions alike, come out between 3 and 5.",
+       "hint": "Steps ÷ time."
+      },
+      {
+       "q": "A runner's step is 1.5 metres and she takes 4 steps each second. How long does she take for 60 metres?",
+       "a": "Speed = 1.5 × 4 = 6 metres each second. 60 ÷ 6 = 10 seconds.",
+       "hint": "Find the speed first."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Mary Leakey and her team; R. McNeill Alexander",
+     "when": "1978; 1976",
+     "where": "Laetoli, Tanzania; Leeds, England",
+     "text": "Footprints keep a record of speed. In 1978 a team led by Mary Leakey uncovered a trail of footprints at Laetoli in Tanzania, pressed into volcanic ash that had hardened about 3.6 million years ago. They showed that relatives of ours were walking upright on two legs that long ago. From how far apart the prints are, scientists can tell the walkers were moving slowly.\n\nIn 1976 the zoologist R. McNeill Alexander measured how step length changes with speed in living animals of many sizes, from humans to horses and elephants, and found one rule that fitted them all once leg length was taken into account. He then used the rule on fossil dinosaur footprints to estimate how fast those dinosaurs had been moving. You did the same thing today: steps and a distance gave you a speed.",
+     "credit": "The first Laetoli prints were noticed by members of Mary Leakey's team, among them Paul Abell; much of the careful digging was done by Tanzanian and Kenyan field workers whose names are seldom printed."
+    },
+    {
+     "type": "open",
+     "q": "Is there one best way to run that every child should be taught?",
+     "views": [
+      {
+       "who": "Many sprint coaches",
+       "view": "Yes, in part. Drills for a high knee, a foot landing under the body and a strong arm swing help almost everyone push harder on the ground."
+      },
+      {
+       "who": "Researchers who measure runners in laboratories",
+       "view": "Left alone, most people settle on a step length close to the one that costs their own body the least energy. Forcing a different step often makes running cost more, at least at first."
+      },
+      {
+       "who": "Coaches of distance runners in Kenya and Ethiopia",
+       "view": "Many great runners have styles a textbook would call wrong. Years of running, not copying a picture, shape a runner's style."
+      },
+      {
+       "who": "What is not settled",
+       "view": "How much of a good running style can be taught, and how much each body finds for itself, is still studied. It probably differs between sprinting and long running."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "measure",
+     "prompt": "Stick or copy your bar graph into your book. Write your three step counts and step lengths. Then write your running speed two ways: 20 ÷ time, and step length × steps each second. Do the two answers agree?"
+    }
+   ]
+  },
+  {
+   "id": "jump",
+   "n": 4,
+   "title": "The long jump and the high jump",
+   "question": "How do you turn running into flying, and what is the best angle to take off?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Watch a long jumper from the side, in slow motion if you can. She sprints, plants one foot on a board, and is in the air for less than a second. Trace her path with your finger. Does she go up steeply like a ball thrown for distance, or does she leave the ground at a low, flat slant?",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 70,
+      "items": [
+       [
+        "thin",
+        "M6 56H80"
+       ],
+       [
+        "soft",
+        "M80 56H124V60H80Z"
+       ],
+       [
+        "cut",
+        "M44 56V60"
+       ],
+       [
+        "fold",
+        "M44 50Q78 18 112 54"
+       ],
+       [
+        "dark",
+        "M75 30a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+       ],
+       [
+        "dark",
+        "M76 32L68 38L60 36M68 38L76 44L84 42M74 33L82 30"
+       ],
+       [
+        "red",
+        "M44 50L58 40"
+       ]
+      ],
+      "text": [
+       [
+        44,
+        66,
+        "board"
+       ],
+       [
+        102,
+        66,
+        "sand"
+       ],
+       [
+        38,
+        40,
+        "low angle"
+       ]
+      ],
+      "caption": "A long jumper in the air above a sand pit. The path from the take-off board is a low, flat arch. The take-off slant is much less than halfway to straight up."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Standing jump, running jump, steep jump",
+     "need": "Soft, flat ground: grass, sand or firm mud, with nothing hard to land on. A measuring tape or your one-metre string and a ruler. A stick or chalk to mark the take-off line. A helper.",
+     "steps": [
+      {
+       "t": "Warm up: jog, then ten small two-footed hops."
+      },
+      {
+       "t": "Standing long jump. Toes behind the line, swing your arms, jump from two feet and land on two feet. Your helper marks where your heels landed. Measure from the line to the back of the heel mark. Three jumps."
+      },
+      {
+       "t": "Running long jump. Take five running steps, take off from one foot at the line, land on two feet with bent knees. Measure the same way. Three jumps."
+      },
+      {
+       "t": "Steep jump. Same five-step run, but this time try to jump as HIGH as you can at the line. Measure how far you went. Three jumps."
+      },
+      {
+       "t": "For each kind, write your best jump."
+      }
+     ],
+     "record": [
+      {
+       "k": "jstand",
+       "label": "Best standing jump",
+       "unit": "cm"
+      },
+      {
+       "k": "jrun",
+       "label": "Best running jump",
+       "unit": "cm"
+      },
+      {
+       "k": "jsteep",
+       "label": "Best steep jump",
+       "unit": "cm"
+      }
+     ],
+     "safety": "Jump only on to soft ground and land on both feet with knees bent. No hard floor, no wet grass. Keep the run-up short: five steps."
+    },
+    {
+     "type": "predict",
+     "q": "A ball thrown with no air in the way goes farthest at 45 degrees, halfway between flat and straight up. At what angle do the world's best long jumpers leave the ground?",
+     "options": [
+      "About 45 degrees, like the ball",
+      "Steeper: about 60 degrees",
+      "Much flatter: about 20 degrees"
+     ],
+     "answer": 2,
+     "why": "About 20 degrees, give or take a few. The 45-degree rule is true only if the speed stays the same whatever the angle. A jumper cannot do that. She arrives at the board with a lot of forward speed, close to 10 metres each second for the best, and her foot is on the board for only about one tenth of a second. In that instant her leg can add only a little upward speed. To leave at 45 degrees she would have to slow right down. Your own steep jump probably showed this: more height, less distance."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "throw",
+      "angle": [
+       10,
+       80,
+       20
+      ],
+      "speed": [
+       4,
+       12,
+       10
+      ],
+      "drag": false
+     },
+     "do": "First throw at 20 degrees with speed 10 and keep the trail. Then try 45 degrees with speed 10. It goes farther. But a real jumper cannot keep speed 10 at that angle, so now set 45 degrees and speed 6 or 7, which is about what a jumper could manage.",
+     "see": "With the speed she can really bring to each angle, the flat fast jump beats the steep slow one. The best angle for a thing depends on who or what is launching it. A real jump is also a little longer than the picture shows, because the jumper's body starts high, standing up, and lands low, sitting down in the sand."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 76,
+      "items": [
+       [
+        "thin",
+        "M6 66H114"
+       ],
+       [
+        "soft",
+        "M70 56H112V66H70Z"
+       ],
+       [
+        "dark",
+        "M62 66V26"
+       ],
+       [
+        "cut",
+        "M58 26H66"
+       ],
+       [
+        "dark",
+        "M48 22Q62 10 76 22"
+       ],
+       [
+        "dark",
+        "M43.5 24a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+       ],
+       [
+        "red",
+        "M60.5 27a1.5 1.5 0 1 0 3.0 0a1.5 1.5 0 1 0 -3.0 0"
+       ]
+      ],
+      "text": [
+       [
+        92,
+        52,
+        "soft mat"
+       ],
+       [
+        62,
+        74,
+        "bar"
+       ]
+      ],
+      "moves": [
+       {
+        "item": 4,
+        "path": "M-14 14Q0 -6 14 14",
+        "dur": 3,
+        "loop": true
+       },
+       {
+        "item": 5,
+        "path": "M-14 14Q0 -6 14 14",
+        "dur": 3,
+        "loop": true
+       },
+       {
+        "item": 6,
+        "path": "M-14 10Q0 -4 14 10",
+        "dur": 3,
+        "loop": true
+       }
+      ],
+      "caption": "A high jumper arched backwards over the bar. The red dot, the balance point of the whole body, passes at about the height of the bar, not above the jumper's back."
+     },
+     "wish": "A side-on Fosbury flop on a loop: a stick figure curves in, takes off, and drapes over the bar head, then shoulders, then hips, then legs, each part rising above the bar only as it crosses; a red dot for the centre of mass follows its own smooth arch that passes just under the bar.",
+     "do": "Watch the jumper's body bend over the bar, and watch the red dot.",
+     "see": "The red dot is the balance point of the whole body. Because the body is bent like a banana, with head and legs hanging lower than the hips, the balance point travels lower than the back does. Read on to see why that helps."
+    },
+    {
+     "type": "know",
+     "title": "Speed first, then a little lift",
+     "text": "A jump is a throw in which you are the thing thrown. Once your foot leaves the ground, nothing you do can change the path your body's middle follows. You can swing your arms and cycle your legs in the air, and jumpers do, but only to stay balanced and get their feet far forward for landing.\n\nSo everything is decided on the ground, and mostly by speed. That is why your running jump beat your standing jump, and why many of the best long jumpers have also been fine sprinters. Look at your session 1 speed: a faster run-up is the biggest gift a jumper can have.\n\nAt the board the jumper's foot lands flat and the leg stays stiff, like a pole. The body pivots up and over the foot, and some forward speed turns into upward speed. A little is lost in the turning. The skill is to gain enough lift while losing as little speed as possible.\n\nThe high jump asks for the opposite trade. Height is all that counts, so the jumper runs more slowly, on a curve, and turns as much speed as possible into lift.\n\nIn 1968 Dick Fosbury of the USA won the Olympic high jump going over the bar backwards, head first, with his back arched. Debbie Brill of Canada had worked out nearly the same style on her own as a girl; hers was called the Brill Bend. Bent over the bar like a banana, a jumper's body passes over the bar one part at a time, while the balance point of the whole body can pass through or even just under the bar. The jumper clears a bar higher than they have truly lifted themselves.",
+     "unit": "sci.motion.physics-of-sport"
+    },
+    {
+     "type": "math",
+     "title": "Best, average and spread",
+     "text": "Ammu in Kozhikode jumped three running jumps: 182, 195 and 190 centimetres. In a competition only the best counts. A coach looks at more.",
+     "worked": [
+      {
+       "t": "Her best.",
+       "eq": "195 cm"
+      },
+      {
+       "t": "Her average.",
+       "eq": "(182 + 195 + 190) ÷ 3 = 567 ÷ 3 = 189 cm"
+      },
+      {
+       "t": "Her spread: biggest minus smallest. A small spread means she jumps much the same every time.",
+       "eq": "195 − 182 = 13 cm"
+      },
+      {
+       "t": "In metres.",
+       "eq": "195 cm = 1.95 m"
+      },
+      {
+       "t": "At the time of writing, the longest jumps ever measured are 8.95 metres (Mike Powell, USA, 1991) and 7.52 metres (Galina Chistyakova, then of the Soviet Union, 1988). How many of Ammu's jumps is Powell's?",
+       "eq": "8.95 ÷ 1.95 ≈ 4.6 jumps"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your best jumps were {jstand} cm standing and {jrun} cm running. How many centimetres did the run-up add?",
+       "a": "Running jump − standing jump. For most children the five-step run adds a good deal; if yours did not, the take-off from one foot may need practice.",
+       "hint": "Subtract."
+      },
+      {
+       "q": "Lay your string along the ground 9 times, less 5 centimetres. That is 8.95 metres. How many of your own best jumps would cover that distance?",
+       "a": "895 ÷ your best jump in centimetres. For a jump of 179 cm: exactly 5.",
+       "hint": "Divide the long distance by your jump."
+      },
+      {
+       "q": "Three jumps: 150, 162, 156 cm. What are the average and the spread?",
+       "a": "Average: 468 ÷ 3 = 156 cm. Spread: 162 − 150 = 12 cm.",
+       "hint": "Add and share; then biggest − smallest."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Anju Bobby George",
+     "when": "born 19 April 1977; the jump was in August 2003",
+     "where": "Changanassery, Kottayam district, Kerala; Paris, France",
+     "text": "At the World Championships in Paris in 2003, Anju Bobby George jumped 6.70 metres and won the bronze medal in the long jump. No Indian athlete had won a medal at the world championships of athletics before. The next year, at the Athens Olympic Games, she jumped 6.83 metres, which stood as India's record for many years.\n\nIn 2020 she told the public something she had kept private through her whole career: she was born with only one kidney, where most people have two. She had reached the top of the world with it. She now runs an academy in Bengaluru that trains young jumpers, many of them girls.",
+     "credit": "Her first coach was her father, K. T. Markose, who started her in athletics as a small child. Her husband Robert Bobby George, himself a triple jumper, gave up his own sport to coach her."
+    },
+    {
+     "type": "open",
+     "q": "Should a jump or a sprint count as a record if the wind or thin air helped?",
+     "views": [
+      {
+       "who": "World Athletics rules",
+       "view": "A wind blowing from behind at more than 2.0 metres each second means a jump or sprint cannot be a record, though it still counts for winning the competition. Thin mountain air is allowed."
+      },
+      {
+       "who": "People who study the 1968 Olympic Games in Mexico City",
+       "view": "The city is more than 2200 metres above the sea, where thin air holds a runner back less. Bob Beamon jumped 8.90 metres there, 55 centimetres past the old record. Many list marks made high up with a note beside them. You will look at thin air in session 8."
+      },
+      {
+       "who": "Many athletes",
+       "view": "Nobody chooses the weather. A jumper still has to hit the board and make the jump. A line has to be drawn somewhere, and 2.0 is as fair as any."
+      },
+      {
+       "who": "An honest difficulty",
+       "view": "Wind is measured at one spot beside the track for a few seconds. The air where the jumper actually flies may be different. So even the rule is only a rough measure."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "draw",
+     "prompt": "Draw the path of your running jump from the side and mark its length. Under it write your three bests, and finish this sentence in your own words: 'The best angle for a long jumper is not 45 degrees because...'"
+    }
+   ]
+  },
+  {
+   "id": "throw",
+   "n": 5,
+   "title": "The long arm of a thrower",
+   "question": "Why does a throw with my whole body go so much farther than a throw with just my hand?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Watch a javelin thrower in slow motion. The throw does not begin in the hand. It begins in the feet. The front foot plants, the hips turn, then the chest, then the shoulder, then the elbow, and last of all the wrist and fingers, like a whip cracking from the handle to the tip. Today you take that chain apart, one link at a time, with a ball that cannot hurt anyone.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 76,
+      "items": [
+       [
+        "thin",
+        "M6 66H124"
+       ],
+       [
+        "dark",
+        "M57 22a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+       ],
+       [
+        "dark",
+        "M60 25L58 44L48 66M58 44L72 66M60 28L46 22L30 16"
+       ],
+       [
+        "red",
+        "M14 20L52 8"
+       ],
+       [
+        "fold",
+        "M70 60Q78 40 64 30Q52 24 36 14"
+       ]
+      ],
+      "text": [
+       [
+        98,
+        62,
+        "1 feet"
+       ],
+       [
+        82,
+        44,
+        "2 hips"
+       ],
+       [
+        78,
+        28,
+        "3 shoulder"
+       ],
+       [
+        24,
+        10,
+        "4 hand"
+       ]
+      ],
+      "caption": "A thrower with the arm drawn far back holding a javelin. A dashed line runs from the front foot up through the hips and shoulder to the hand, showing the order in which the body parts move."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Three throws with a sock ball",
+     "need": "A pair of socks rolled tightly into a ball (or a ball of crumpled paper wrapped in tape). An open space with nobody in front. Your one-metre string or a measuring tape. A helper to mark landings.",
+     "steps": [
+      {
+       "t": "Make the sock ball: roll one sock tightly and pull the other sock over it. This is your javelin and your shot put for the whole journey. Real javelins and metal shots are dangerous and are thrown only with a coach, on a field kept clear."
+      },
+      {
+       "t": "Throw 1, forearm only. Stand still, face the front, press your throwing elbow against your ribs and keep it there. Throw using only your forearm and wrist. Your helper marks where the ball first lands. Three throws."
+      },
+      {
+       "t": "Throw 2, whole arm. Stand still, face the front, but now use the whole arm from the shoulder, reaching far back first. Three throws."
+      },
+      {
+       "t": "Throw 3, whole body. Stand sideways, throwing arm back, weight on your back foot. Step on to your front foot, turn your hips and chest to the front, and let the arm come through last. Three throws.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 60,
+        "items": [
+         [
+          "thin",
+          "M6 52H114"
+         ],
+         [
+          "dark",
+          "M19.5 16a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+         ],
+         [
+          "dark",
+          "M22 19V36L19 52M22 36L25 52M22 24L27 30L33 24"
+         ],
+         [
+          "dark",
+          "M57.5 16a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+         ],
+         [
+          "dark",
+          "M60 19V36L57 52M60 36L63 52M60 22L50 18L42 12"
+         ],
+         [
+          "dark",
+          "M95.5 16a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+         ],
+         [
+          "dark",
+          "M98 19L96 36L88 52M96 36L106 52M98 22L88 20L80 14"
+         ]
+        ],
+        "text": [
+         [
+          22,
+          59,
+          "forearm"
+         ],
+         [
+          60,
+          59,
+          "whole arm"
+         ],
+         [
+          98,
+          59,
+          "whole body"
+         ]
+        ],
+        "caption": "Three throwers. The first keeps the elbow at the ribs. The second swings the whole arm. The third stands sideways and steps into the throw."
+       }
+      },
+      {
+       "t": "Measure each best throw from your front toe to the landing mark."
+      }
+     ],
+     "record": [
+      {
+       "k": "th1",
+       "label": "Best forearm throw",
+       "unit": "m"
+      },
+      {
+       "k": "th2",
+       "label": "Best whole-arm throw",
+       "unit": "m"
+      },
+      {
+       "k": "th3",
+       "label": "Best whole-body throw",
+       "unit": "m"
+      }
+     ],
+     "safety": "Throw only the soft sock ball, only when the space in front is empty, and only in one direction. Everyone else stands behind the thrower. Swing your arms in circles to warm the shoulders first, and stop if the shoulder or elbow hurts."
+    },
+    {
+     "type": "predict",
+     "q": "When your whole arm swings from the shoulder, your elbow and your hand turn through the same angle in the same time. Which is moving faster?",
+     "options": [
+      "The elbow, because it is nearer the muscles",
+      "Both the same, because they are parts of one arm",
+      "The hand, because it is farther from the shoulder"
+     ],
+     "answer": 2,
+     "why": "The hand. Both go round the shoulder together, but the hand is on a bigger circle, so it has farther to travel in the same time. Farther in the same time means faster. A hand twice as far from the turning point moves twice as fast. This is why your forearm throw was the shortest: the turning point was your elbow and the 'arm' was only as long as your forearm."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "lever",
+      "load": [
+       1,
+       10,
+       2
+      ],
+      "pivot": [
+       0.1,
+       0.9,
+       0.2
+      ]
+     },
+     "do": "Slide the pivot close to the end where you push, so the load is on the long side. Push. Then slide the pivot close to the load and push again.",
+     "see": "With the pivot near your push, you must push hard, but the far end sweeps a long way, fast. That is your throwing arm: the shoulder is the pivot, the muscles pull close to it, and the hand is at the far end. An arm is a lever built for speed at the tip, not for lifting heavy loads. With the pivot near the load it is the other way round: an easy push, and a slow, small movement."
+    },
+    {
+     "type": "know",
+     "title": "A lever for speed, and a chain of levers",
+     "text": "A lever is any stiff bar that turns about a point, called the pivot. In many science books a lever is shown making a push stronger. Your arm does the opposite job. Your muscles are fastened to the bone very close to the joint. They pull hard over a tiny distance, and the hand, far away at the end of the bar, moves a long distance in the same time. You give up strength and get speed.\n\nA thrower stacks several levers. The legs and hips turn the body. The body carries the shoulder forward. The shoulder swings the upper arm, the elbow snaps the forearm straight, and the wrist flicks. Each link starts while the one before is at its fastest, so the speeds add up. The big, slow muscles of the legs and trunk make most of the push, and the arm passes it on to the ball. That is why your whole-body throw won.\n\nThe speed at which the ball leaves the hand matters more than anything else. In the simplest case, with no air, twice the speed gives four times the distance.\n\nWhat about the angle? As with the jumper in session 4, 45 degrees is not best for a real thrower. Shot putters let go at about 35 to 37 degrees and javelin throwers a little lower still. One reason: the shot starts about two metres up, at the height of the hand, and so already has extra time to fall. The bigger reason: human shoulders and chests can push faster forwards than upwards. A lower throw leaves the hand quicker, and the extra speed is worth more than the perfect angle.\n\nA javelin is also long and thin, and the air under the javelin holds it up a little as it flies, something like a wing.",
+     "unit": "sci.forces.simple-machines"
+    },
+    {
+     "type": "math",
+     "title": "Twice as far out, twice as fast",
+     "text": "Lakshmi in Vijayawada measures her arm. From elbow to the middle of her hand is 25 centimetres. From shoulder to the middle of her hand is 50 centimetres. She swings through a quarter of a circle each time. The distance right round a circle is about 3.14 times its width, and the width is twice the arm length.",
+     "worked": [
+      {
+       "t": "Forearm only: the full circle the hand could draw.",
+       "eq": "2 × 25 × 3.14 = 157 cm"
+      },
+      {
+       "t": "A quarter of that circle.",
+       "eq": "157 ÷ 4 ≈ 39 cm"
+      },
+      {
+       "t": "Whole arm: the full circle.",
+       "eq": "2 × 50 × 3.14 = 314 cm"
+      },
+      {
+       "t": "A quarter of it.",
+       "eq": "314 ÷ 4 ≈ 79 cm"
+      },
+      {
+       "t": "Twice the arm, twice the distance for the hand in the same time: twice the speed.",
+       "eq": "79 ÷ 39 ≈ 2"
+      },
+      {
+       "t": "With no air, how far a throw goes depends on speed × speed. So twice the speed could give four times the distance.",
+       "eq": "2 × 2 = 4"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your throws were {th1}, {th2} and {th3} metres. How many times farther was the whole-body throw than the forearm throw?",
+       "a": "Divide the whole-body throw by the forearm throw. A sock ball is slowed a lot by air, so do not expect exactly four times. Two or three times is common.",
+       "hint": "Bigger ÷ smaller."
+      },
+      {
+       "q": "A thrower holding a 60 centimetre stick stretches their reach from 50 centimetres to 110. How many times faster can the tip move than the bare hand, for the same swing?",
+       "a": "110 ÷ 50 = 2.2 times.",
+       "hint": "Compare the two lengths."
+      },
+      {
+       "q": "A men's javelin weighs 800 grams and a women's 600 grams. How many grams lighter is the women's, and what fraction of the men's weight is it?",
+       "a": "200 grams lighter. 600 out of 800 is three quarters.",
+       "hint": "600 ÷ 800, then make the fraction simple."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Annu Rani; Neeraj Chopra",
+     "when": "Annu Rani born 1992; Neeraj Chopra born 24 December 1997",
+     "where": "Bahadurpur village near Meerut, Uttar Pradesh; Khandra village near Panipat, Haryana",
+     "text": "Annu Rani grew up in a farming family and, by her own account, first practised by throwing sugarcane stalks in the fields and then a javelin made of bamboo, because a real one cost too much. In 2023 she won the javelin at the Asian Games in Hangzhou, the first Indian woman to do so.\n\nNeeraj Chopra, a farmer's son, took up the javelin as a boy at a stadium in Panipat. On 7 August 2021 in Tokyo he threw 87.58 metres and won India's first Olympic gold medal in athletics. In 2023 he became world champion. At the Paris Games of 2024 he won silver; the gold went to his friend and rival Arshad Nadeem of Pakistan, who threw 92.97 metres. After the final, each man's mother told reporters that the other thrower was like her own son too.",
+     "credit": "Older village boys and local throwers taught both of them before any national coach did; Jaiveer Choudhary, a thrower from Neeraj Chopra's district, is named as the one who first noticed and taught him. Annu Rani's brother Upendra is reported to have noticed her arm when they played cricket and to have pushed for her to be allowed to train."
+    },
+    {
+     "type": "history",
+     "title": "An arm made longer",
+     "when": "many thousands of years ago to 1986",
+     "text": "People have thrown spears for a very long time, and long ago someone found the lever trick you worked out today. A spear-thrower is a short stick with a hook or cup at the end that holds the back of the spear. The stick makes the arm longer, so the spear leaves faster. Hunters in many parts of the world used one. In Australia Aboriginal peoples call theirs a woomera, among other names; in ancient Mexico the name was atlatl.\n\nIn 2013 a team led by Neil Roach studied how the human shoulder throws. They found the shoulder stretches like a catapult band as the arm goes back and then lets go. Chimpanzees, who are far stronger than humans, throw much more slowly. Other animals are better than us at most things that need strength or speed; fast, accurate throwing is one of the few where our kind of animal is unusual.\n\nIn 1984 Uwe Hohn of East Germany threw a javelin 104.80 metres, nearly the length of the whole field. That was a danger to people at the far end. In 1986 the rule-makers changed the men's javelin, moving its balance point forward so that the nose dips sooner. Throws became shorter and the record list was started again."
+    },
+    {
+     "type": "notebook",
+     "kind": "measure",
+     "prompt": "Write your three best throws in a small table: forearm, whole arm, whole body. Measure your own arm from elbow to hand and from shoulder to hand. Draw your arm as a lever and mark the pivot. Then write which body parts moved in your best throw, in order, starting from the ground."
+    }
+   ]
+  },
+  {
+   "id": "track",
+   "n": 6,
+   "title": "Grip, shoes and the shape of a track",
+   "question": "Why do runners in the outside lanes start ahead of everyone else? Is that not cheating?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "At the start of a 400-metre race the runners do not stand in a line. Each one starts a little farther forward than the runner on their inside, like steps on a staircase. Yet they all finish at the same straight line. Look also at the track: two straight sides joined by two half circles. The answer to the puzzle is in those half circles.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "dark",
+        "M40 14H90A26 26 0 0 1 90 66H40A26 26 0 0 1 40 14Z"
+       ],
+       [
+        "thin",
+        "M40 22H90A18 18 0 0 1 90 58H40A18 18 0 0 1 40 22Z"
+       ],
+       [
+        "thin",
+        "M40 30H90A10 10 0 0 1 90 50H40A10 10 0 0 1 40 30Z"
+       ],
+       [
+        "cut",
+        "M84 50V66"
+       ],
+       [
+        "red",
+        "M96 49L99 57"
+       ],
+       [
+        "red",
+        "M103 51L110 62"
+       ]
+      ],
+      "text": [
+       [
+        65,
+        76,
+        "finish line"
+       ],
+       [
+        65,
+        42,
+        "inside lane"
+       ],
+       [
+        116,
+        44,
+        "starts"
+       ]
+      ],
+      "caption": "A running track seen from above: two straights joined by two half circles, with lanes inside one another. The start marks step forward from lane to lane; the finish is one straight line."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A track on the floor, and a slipping shoe",
+     "need": "Chalk or a pencil, string, a ruler, a large sheet of paper or a floor you may chalk on. For the second part: a tray or a big hardback book, two or three different shoes or slippers, a little water, a ruler.",
+     "steps": [
+      {
+       "t": "Draw a half circle. Hold one end of a 20 centimetre string on a point, tie chalk to the other end, and sweep. This is the bend of lane 1."
+      },
+      {
+       "t": "From the same point, sweep a second half circle with a 30 centimetre string. This is the bend of lane 2, outside the first."
+      },
+      {
+       "t": "Lay a fresh piece of string along the first curve, mark the string, straighten it and measure. Do the same for the second curve.",
+       "pic": {
+        "k": "draw",
+        "w": 110,
+        "h": 70,
+        "items": [
+         [
+          "dark",
+          "M25 60A30 30 0 0 1 85 60"
+         ],
+         [
+          "dark",
+          "M10 60A45 45 0 0 1 100 60"
+         ],
+         [
+          "cut",
+          "M55 60L76 39"
+         ],
+         [
+          "thin",
+          "M6 60H104"
+         ],
+         [
+          "fill",
+          "M53.5 60a1.5 1.5 0 1 0 3.0 0a1.5 1.5 0 1 0 -3.0 0"
+         ]
+        ],
+        "text": [
+         [
+          55,
+          67,
+          "centre"
+         ],
+         [
+          55,
+          38,
+          "20 cm"
+         ],
+         [
+          55,
+          10,
+          "30 cm string"
+         ]
+        ],
+        "caption": "Two half circles drawn from one centre point, one with a 20 centimetre string and one with a 30 centimetre string. The outer curve is clearly longer."
+       }
+      },
+      {
+       "t": "Now grip. Put a shoe on the tray. Lift one end of the tray slowly and stop the moment the shoe starts to slide. Your helper measures how high the lifted end is."
+      },
+      {
+       "t": "Repeat with another shoe or a smooth slipper. Then wet the tray a little and try the first shoe again."
+      }
+     ],
+     "record": [
+      {
+       "k": "c1",
+       "label": "Length of the inner curve",
+       "unit": "cm"
+      },
+      {
+       "k": "c2",
+       "label": "Length of the outer curve",
+       "unit": "cm"
+      },
+      {
+       "k": "g1",
+       "label": "Tray height when shoe 1 slid (dry)",
+       "unit": "cm"
+      },
+      {
+       "k": "g2",
+       "label": "Tray height when shoe 1 slid (wet)",
+       "unit": "cm"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "On a real track each lane is 1.22 metres wide. A lap in lane 1 is 400 metres. If everyone started on one line, about how much farther would the runner in lane 2 run in one lap?",
+     "options": [
+      "About 1.22 metres: one lane width",
+      "About 7 to 8 metres",
+      "About 40 metres"
+     ],
+     "answer": 1,
+     "why": "About 7 to 8 metres. The straights are the same length for everyone. The extra is all in the bends. Two half circles make one full circle, and a circle whose edge is 1.22 metres farther out is longer all the way round by 2 × 3.14 × 1.22, which is about 7.7 metres. So lane 2 starts that much ahead to make the race fair. Your string showed it: the outer curve was longer by about 31 centimetres, which is 3.14 × your extra 10."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "anim",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "dark",
+        "M40 14H90A26 26 0 0 1 90 66H40A26 26 0 0 1 40 14Z"
+       ],
+       [
+        "thin",
+        "M40 26H90A14 14 0 0 1 90 54H40A14 14 0 0 1 40 26Z"
+       ],
+       [
+        "red",
+        "M81.5 60a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+       ],
+       [
+        "fill",
+        "M93.5 65a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+       ],
+       [
+        "cut",
+        "M40 54V66"
+       ]
+      ],
+      "text": [
+       [
+        40,
+        76,
+        "finish"
+       ],
+       [
+        106,
+        74,
+        "staggered start"
+       ]
+      ],
+      "moves": [
+       {
+        "item": 2,
+        "path": "M0 0H6A20 20 0 0 0 6 -40H-44A20 20 0 0 0 -44 0",
+        "dur": 6,
+        "loop": true
+       },
+       {
+        "item": 3,
+        "path": "M0 0A25 25 0 0 0 -6 -50H-56A25 25 0 0 0 -56 0",
+        "dur": 6,
+        "loop": true
+       }
+      ],
+      "caption": "Two runners go round a track from a staggered start. The outer runner begins ahead. Both reach the finish line together."
+     },
+     "wish": "A top view of a track with eight lanes: eight dots leave a staggered start at the same speed, the outer dots visibly ahead through the first bend, the gaps closing through the second bend, and all eight crossing one straight finish line together; then a second run from a straight start line where the outer dots finish behind.",
+     "do": "Watch the outer runner. At the start she looks far ahead. Watch where each runner is at the finish.",
+     "see": "The head start is not a gift. It is exactly the extra distance the outer lane's bends would add. Every runner covers 400 metres."
+    },
+    {
+     "type": "know",
+     "title": "No grip, no push",
+     "text": "Go back to the towel in session 2. On a smooth floor the towel slid away and you hardly moved. A runner needs the ground to refuse to slide. The force that stops two surfaces sliding over each other is called friction, and for feet we call it grip.\n\nYour tray showed how grip changes. The higher you could lift the tray before the shoe slid, the better the grip between that sole and that surface. Water usually lowered it: a thin layer of water keeps the two surfaces apart.\n\nTracks and shoes are both built for grip. Old tracks were made of crushed cinders or clay and turned to mud in rain. Since the Olympic Games of 1968 top tracks have been made of a rubbery material laid over a hard base, which grips in the wet and springs back a little under each step. Sprinters wear shoes with short spikes under the front of the foot that bite into the surface, so that a very hard push backward does not slip.\n\nBends need grip too. A moving thing keeps going in a straight line unless something pushes it sideways. To turn, a runner leans in and pushes outward on the track with their feet, and the track pushes them inward. On a tight inside bend this is harder than on a wide outside one. That is why the middle lanes are thought the best in a 200 or 400 metres, even though every lane is the same length.",
+     "unit": "sci.forces.friction"
+    },
+    {
+     "type": "math",
+     "title": "The circle number in every track",
+     "text": "Measure round any circle and across the same circle, and the first is always a little more than 3 times the second: about 3.14 times. The number is called pi. A standard track has two straights of 84.39 metres each. Its bends are half circles, and the runner in lane 1 runs on a curve 36.80 metres from the centre.",
+     "worked": [
+      {
+       "t": "The two bends together make one full circle. Its length:",
+       "eq": "2 × 3.14 × 36.80 ≈ 231.1 m"
+      },
+      {
+       "t": "The two straights.",
+       "eq": "84.39 + 84.39 = 168.78 m"
+      },
+      {
+       "t": "One lap. (The small gap from 400 comes from using 3.14 in place of pi's fuller value, 3.14159...)",
+       "eq": "231.1 + 168.78 ≈ 399.9 m"
+      },
+      {
+       "t": "Each lane out adds 1.22 metres to the distance from the centre. Extra for a whole lap:",
+       "eq": "2 × 3.14 × 1.22 ≈ 7.66 m"
+      },
+      {
+       "t": "A 200-metre race has only one bend, so the head start is half as much.",
+       "eq": "7.66 ÷ 2 = 3.83 m"
+      },
+      {
+       "t": "The painted figure for lane 2 is a little less, about 7.04 metres. The rule measures lane 1 at 30 centimetres out from its inner kerb but the other lanes at 20 centimetres out from their painted line, because runners can go closer to a line than to a raised kerb."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your inner curve was {c1} cm and your outer {c2} cm. What is the difference, and what did you expect?",
+       "a": "Expected: 3.14 × 10 = 31.4 cm for half circles 10 cm apart. String wobbles, so anything from 28 to 35 is a good measurement.",
+       "hint": "Outer − inner, then compare with 3.14 × 10."
+      },
+      {
+       "q": "About how far ahead of lane 1 does the runner in lane 8 start in a 400-metre race? Use 7.66 metres a lane.",
+       "a": "Lane 8 is 7 lanes out: 7 × 7.66 ≈ 53.6 metres. (The painted figure is about 53 metres.)",
+       "hint": "Count the lanes between, then multiply."
+      },
+      {
+       "q": "A bicycle wheel is 60 centimetres across. How far does the bicycle go in one turn of the wheel?",
+       "a": "3.14 × 60 = 188.4 cm, nearly 2 metres.",
+       "hint": "Round the circle = pi × across."
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "title": "Bare feet, spikes and springy soles",
+     "when": "1960 to today",
+     "text": "On 10 September 1960 Abebe Bikila, a soldier in the Ethiopian palace guard, won the Olympic marathon through the streets of Rome with no shoes at all. The shoes he had been given did not fit well, and he had trained barefoot, so he ran barefoot. He was the first Black African to win an Olympic gold medal. Four years later in Tokyo he won again, this time in shoes, only weeks after an operation to remove his appendix. You will meet him again in session 9.\n\nIn 2017 a new kind of road-running shoe appeared, with a very thick, light, springy foam sole and a stiff curved plate inside. Runners wearing them broke many records in the next few years. In 2020 the rule-makers set limits: for road races the sole may be no thicker than 40 millimetres and may hold no more than one stiff plate."
+    },
+    {
+     "type": "open",
+     "q": "When a new shoe makes everyone faster, is that fair?",
+     "views": [
+      {
+       "who": "World Athletics",
+       "view": "Shoes are allowed within limits on thickness and plates, and the rules ask that a shoe used in top races be one that other runners can also buy, so that no runner has a secret advantage."
+      },
+      {
+       "who": "Critics, among them some scientists and former record holders",
+       "view": "The shoes return more of the runner's energy at each step, so new records are partly the shoe's. Some call it 'technology doping' and say old and new times can no longer be compared."
+      },
+      {
+       "who": "Historians of sport",
+       "view": "Every age changed the equipment: cinder to rubber tracks, holes to blocks, leather to light spikes. Records have never been set under equal conditions."
+      },
+      {
+       "who": "Runners from poorer clubs and countries",
+       "view": "The best shoes cost a great deal and wear out quickly. A rule that says 'on sale to everyone' does not mean everyone can buy them."
+      },
+      {
+       "who": "Daniel Lieberman and colleagues at Harvard University (2010)",
+       "view": "They found that people who grow up running barefoot tend to land on the front or middle of the foot and so meet the ground with less of a jolt than runners who land on the heel in cushioned shoes. Whether running barefoot leads to fewer injuries has not been shown either way."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "draw",
+     "prompt": "Draw a track from above with three lanes. Mark the finish line and the three start marks for a one-lap race. Write the sum that gives the head start for lane 2. On the same page, write which of your shoes gripped best on the tray and how you know."
+    }
+   ]
+  },
+  {
+   "id": "body",
+   "n": 7,
+   "title": "The engine inside a runner",
+   "question": "Why can I sprint for only a few seconds but walk all day? And what is a stitch?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Put two fingers on the side of your neck, just under the jaw, or on the inside of your wrist below the thumb. Feel the small steady tap. That is your pulse: each tap is one squeeze of your heart, pushing blood out to every part of you. Sit still and notice how fast the taps come, and how slowly you are breathing.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 76,
+      "items": [
+       [
+        "dark",
+        "M54 14a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+       ],
+       [
+        "dark",
+        "M60 20V26M44 28H76L80 56H40Z"
+       ],
+       [
+        "red",
+        "M60 34C56 28 48 32 52 39L60 47L68 39C72 32 64 28 60 34Z"
+       ],
+       [
+        "soft",
+        "M46 30h8v14h-8z"
+       ],
+       [
+        "soft",
+        "M66 30h8v14h-8z"
+       ],
+       [
+        "fold",
+        "M60 47V60M56 22L52 16"
+       ]
+      ],
+      "text": [
+       [
+        96,
+        38,
+        "lungs"
+       ],
+       [
+        60,
+        68,
+        "heart"
+       ],
+       [
+        34,
+        14,
+        "pulse here"
+       ]
+      ],
+      "caption": "The upper body with the heart in the middle of the chest between the two lungs. A dashed mark at the side of the neck shows where to feel the pulse."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Your pulse at four speeds",
+     "need": "A clock or phone that shows seconds. A helper. Your 20-metre track or any clear space. Paper for a graph.",
+     "steps": [
+      {
+       "t": "Sit for two minutes. Count your pulse for 15 seconds while your helper watches the clock. Multiply by 4 to get beats in a minute. Count your breaths for 30 seconds and double."
+      },
+      {
+       "t": "Walk for one minute. Stop, and at once count pulse for 15 seconds and multiply by 4. Try the talk test: can you sing a line of a song?"
+      },
+      {
+       "t": "Jog gently for one minute. Count again. Talk test: can you say a whole sentence?"
+      },
+      {
+       "t": "Run fast up and down your track for 30 seconds. Count again at once. Talk test: can you say more than two words?"
+      },
+      {
+       "t": "Sit down. Count your pulse again two minutes later."
+      },
+      {
+       "t": "Draw a graph: five dots for sitting, walking, jogging, running, and two minutes after. Join them with a line."
+      }
+     ],
+     "record": [
+      {
+       "k": "p0",
+       "label": "Pulse sitting",
+       "unit": "beats a minute"
+      },
+      {
+       "k": "p1",
+       "label": "Pulse after walking",
+       "unit": "beats a minute"
+      },
+      {
+       "k": "p2",
+       "label": "Pulse after jogging",
+       "unit": "beats a minute"
+      },
+      {
+       "k": "p3",
+       "label": "Pulse after running",
+       "unit": "beats a minute"
+      },
+      {
+       "k": "p4",
+       "label": "Pulse two minutes later",
+       "unit": "beats a minute"
+      }
+     ],
+     "safety": "Stop if you feel dizzy or sick or have pain in your chest. A child with a heart or breathing condition follows their own doctor's advice about hard running. Have water nearby."
+    },
+    {
+     "type": "predict",
+     "q": "A sprinter in a 100-metre race runs for about ten seconds. Where does most of the energy for those ten seconds come from?",
+     "options": [
+      "From the air breathed in during the race",
+      "From fuel already stored inside the muscles, ready to use",
+      "From the last meal, still in the stomach"
+     ],
+     "answer": 1,
+     "why": "From fuel stored in the muscles themselves. Ten seconds is too short for extra oxygen from the lungs to reach the muscles and be used. Some sprinters hardly breathe during the race. The muscles spend a small store of ready fuel and pay it back afterwards, which is why a sprinter stands gasping for a long time after a race that took ten seconds."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How long the race lasts",
+      "min": 5,
+      "max": 180,
+      "start": 10,
+      "unit": "s",
+      "show": [
+       {
+        "at": [
+         5,
+         15
+        ],
+        "say": "About 5 to 15 seconds, a 100 metres. Muscles spend their small ready store. It is the fastest way to get energy and it runs low within seconds."
+       },
+       {
+        "at": [
+         16,
+         45
+        ],
+        "say": "About half a minute, a 200 metres. The ready store is nearly gone. Muscles now break sugar apart quickly without waiting for oxygen."
+       },
+       {
+        "at": [
+         46,
+         120
+        ],
+        "say": "One to two minutes, a 400 or 800 metres. Sugar without oxygen is at full stretch and the oxygen system is rising fast. Legs burn and feel heavy near the end. Many runners call these the hardest races."
+       },
+       {
+        "at": [
+         121,
+         180
+        ],
+        "say": "More than two minutes, and on to races that last hours. Almost all the energy now comes from burning sugar and fat with oxygen. It is the slowest way and the only one that can go on and on."
+       }
+      ]
+     },
+     "do": "Slide from left to right. Find where your own 30-second run sits.",
+     "see": "A muscle has three ways to get energy, and all three run at once. What changes with the length of the race is which one does most of the work. A 100-metre runner and a marathon runner are training almost different engines."
+    },
+    {
+     "type": "know",
+     "title": "Three ways a muscle gets energy",
+     "text": "Every muscle is made of a great many long, thin cells. To pull, each cell spends tiny packets of energy. The cells keep a small ready store of these packets and of a second fuel that refills them in an instant. Together they last only about ten seconds of all-out effort. That is a sprint.\n\nNext, the cells break sugar apart quickly without using oxygen. The sugar is stored in the muscle from the food you ate over the last day. This gives a lot of energy fast, for a minute or two, and leaves behind a substance called lactate.\n\nThe third way uses oxygen. Your lungs take oxygen from the air, your blood carries it, and your heart pumps the blood. Inside the muscle cells, sugar and fat are burned slowly with that oxygen. This is how you walk, jog and play for hours. It is why your pulse and breathing rose step by step in your experiment: the muscles asked for more oxygen and the heart and lungs answered.\n\nWhen you stop, your pulse stays high for a while. The body is paying back: refilling the ready stores and clearing up. A pulse that drops quickly after exercise is one sign of a fit heart.\n\nHere humans are unusual among animals. We are slow sprinters, but we are among the best at keeping going in the heat, because we can cool ourselves by sweating over our whole skin. Some scientists think our ancestors hunted by following animals for hours until those animals overheated. Others think this was rare. Session 8 is about that cooling.",
+     "unit": "sci.body.heart-blood-breath"
+    },
+    {
+     "type": "math",
+     "title": "Counting heartbeats",
+     "text": "Fathima in Kochi counted 21 beats in 15 seconds while sitting, and 40 beats in 15 seconds straight after her run.",
+     "worked": [
+      {
+       "t": "Sitting: four lots of 15 seconds make a minute.",
+       "eq": "21 × 4 = 84 beats a minute"
+      },
+      {
+       "t": "After running.",
+       "eq": "40 × 4 = 160 beats a minute"
+      },
+      {
+       "t": "How many more beats a minute?",
+       "eq": "160 − 84 = 76"
+      },
+      {
+       "t": "At 84 beats a minute, how many beats in an hour?",
+       "eq": "84 × 60 = 5040"
+      },
+      {
+       "t": "And in a whole day, if the heart stayed at that rate?",
+       "eq": "5040 × 24 = 120,960 beats"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your pulse was {p0} sitting and {p3} after running. How many times faster was it after running?",
+       "a": "Divide the running pulse by the sitting pulse. About twice is common.",
+       "hint": "Bigger ÷ smaller."
+      },
+      {
+       "q": "Two minutes after stopping your pulse was {p4}. How far had it come back down towards your sitting pulse of {p0}?",
+       "a": "Take {p4} from your running pulse to see how much it fell. Take {p0} from {p4} to see how far it still has to go.",
+       "hint": "Two subtractions."
+      },
+      {
+       "q": "A heart beats 70 times a minute. About how many times in a year? (Use 60 minutes, 24 hours, 365 days.)",
+       "a": "70 × 60 × 24 × 365 = 36,792,000: nearly 37 million beats.",
+       "hint": "Multiply step by step: minute, hour, day, year."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Gerty Cori, with Carl Cori; George Brooks",
+     "when": "Gerty Cori 1896 to 1957, Nobel Prize 1947; Brooks from the 1980s",
+     "where": "Prague; St. Louis, USA; Berkeley, USA",
+     "text": "Gerty Cori, working with her husband Carl, traced what happens to the lactate that hard-working muscles release. They showed that the blood carries lactate to the liver, the liver builds it back into sugar, and the sugar returns to the muscles to be used again. This loop is called the Cori cycle. In 1947 she became the first woman to win the Nobel Prize in Physiology or Medicine.\n\nFor most of the last century athletes were told that 'lactic acid' was a waste that poisoned tired muscles and caused next-day soreness. From the 1980s George Brooks at the University of California showed that lactate is a fuel that the heart and other muscles take up and burn. Soreness a day or two after hard exercise is now thought to come from tiny damage in the muscle and its repair, not from lactate. What exactly makes a muscle tire during a hard run is still being worked out.",
+     "credit": "For many years Gerty Cori was given only a junior post and a small part of her husband's pay for the same work, and several universities refused to hire the two together. She was made a full professor only in the year of the Nobel Prize."
+    },
+    {
+     "type": "open",
+     "q": "What causes a stitch, the sharp pain in the side when you run?",
+     "views": [
+      {
+       "who": "Darren Morton and Robin Callister, researchers in Australia who have studied stitches for many years",
+       "view": "Their leading idea is that two thin, slippery sheets that line the inside of the belly rub and become irritated, especially with a full stomach. It fits many facts: stitches are commoner after eating or sweet drinks, and in sports that jolt the trunk, such as running and horse riding."
+      },
+      {
+       "who": "An older idea",
+       "view": "The breathing muscle under the lungs, the diaphragm, is short of blood and cramps. But stitches also happen in sports where breathing is easy, so this cannot be the whole story."
+      },
+      {
+       "who": "Another idea",
+       "view": "The cords that hang the stomach and liver from the diaphragm are tugged at each step."
+      },
+      {
+       "who": "What is known and what is not",
+       "view": "Almost every runner gets a stitch at some time, children more often than grown-ups. It is harmless and passes when you slow down, breathe deeply and press on the spot. Nobody has yet shown for certain what it is."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "measure",
+     "prompt": "Stick in your pulse graph. Label the highest point and the point two minutes later. Write one sentence for each of the three ways a muscle gets energy, and which of your own activities uses each one most."
+    }
+   ]
+  },
+  {
+   "id": "heat",
+   "n": 8,
+   "title": "Heat, water, rest and thin air",
+   "question": "Why do I sweat when I run, why must I rest, and why do runners go to the mountains to train?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "After a hard run your face is red, your skin is wet and you want water. Lick your arm: salty. Stand in front of a fan and the wet skin suddenly feels cold. A clay pot of water, a matka, feels cool on the outside even on a hot afternoon, and its outside is always slightly damp. Your skin and the pot are doing the same thing.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 70,
+      "items": [
+       [
+        "soft",
+        "M22 28C22 18 46 18 46 28C52 34 52 54 46 58H22C16 54 16 34 22 28Z"
+       ],
+       [
+        "dark",
+        "M24 24H44"
+       ],
+       [
+        "thin",
+        "M14 34L8 28M54 34L60 28M34 14V6"
+       ],
+       [
+        "dark",
+        "M78 60V34C78 24 100 24 100 34V60"
+       ],
+       [
+        "fill",
+        "M82.8 40a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0 -2.4 0"
+       ],
+       [
+        "fill",
+        "M90.8 46a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0 -2.4 0"
+       ],
+       [
+        "fill",
+        "M84.8 52a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0 -2.4 0"
+       ],
+       [
+        "thin",
+        "M104 38L112 32M104 48L112 44"
+       ]
+      ],
+      "text": [
+       [
+        34,
+        66,
+        "damp clay pot"
+       ],
+       [
+        90,
+        66,
+        "sweating arm"
+       ],
+       [
+        34,
+        4,
+        "water leaves"
+       ]
+      ],
+      "caption": "A clay water pot with a damp surface, and an arm with drops of sweat. Small lines show water leaving both surfaces into the air."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The wet hand and the two tumblers",
+     "need": "Water, a fan or a breeze, two steel tumblers the same size, two pieces of cloth, warm (not hot) water from a tap or a pot left in the sun.",
+     "steps": [
+      {
+       "t": "Wet the back of one hand and keep the other dry. Hold both in front of the fan or wave them. Which feels cooler?"
+      },
+      {
+       "t": "Fill both tumblers with the same warm water. Feel them: equally warm."
+      },
+      {
+       "t": "Wrap one tumbler in a dry cloth and the other in a cloth soaked in water and wrung out. Stand both in a breeze or by the fan, in the shade."
+      },
+      {
+       "t": "Wait fifteen minutes. Unwrap both and dip a finger in each. If you have a thermometer at home, a grown-up helps you read both."
+      },
+      {
+       "t": "Write which was cooler. Then guess: would the wet-cloth trick work as well on a sticky, humid day?"
+      }
+     ],
+     "record": [
+      {
+       "k": "cool",
+       "label": "Which tumbler was cooler: wet cloth or dry cloth?",
+       "unit": ""
+      },
+      {
+       "k": "hand",
+       "label": "Which hand felt cooler: wet or dry?",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Two afternoons are equally hot. One is dry, as in Jaisalmer in May. One is sticky and humid, as in Chennai in May. On which afternoon is a long run harder for the body to cool?",
+     "options": [
+      "The dry one, because dry air is hotter",
+      "The humid one, because sweat cannot dry off easily",
+      "No difference: the temperature is the same"
+     ],
+     "answer": 1,
+     "why": "The humid one. Sweat cools you only when it dries off your skin. Humid air already holds a lot of water, so sweat dries slowly and simply drips. Dripping sweat takes water out of you without cooling you. In dry air sweat dries so fast that you may not notice you are losing water at all, which is a different danger."
+    },
+    {
+     "type": "know",
+     "title": "Cooling by drying",
+     "text": "Working muscles make heat. When you run, most of the energy your muscles use turns into heat and only a small part into movement. Your body has to get rid of that heat or your insides would warm past the narrow range in which you stay well.\n\nFirst, blood carries heat to the skin: that is the red face. Then the skin lets out sweat, which is mostly water with a little salt. When water changes from liquid into vapour in the air, it takes heat with it. This is evaporation. Your wet hand felt cold because the drying water took heat from your skin. The wet cloth cooled the tumbler, and the damp clay pot cools its water, in the same way.\n\nSo a runner needs water to make sweat, and needs the sweat to dry. Drink water before you run and when you are thirsty afterwards. Do not run hard in the heat of the day. If a runner in the heat feels dizzy, sick, confused, or stops sweating, they must stop, get into shade, cool the skin with water and tell a grown-up at once.\n\nRest is part of training. A hard run leaves muscles slightly damaged and their fuel stores low. In the following day or two, and above all during sleep, the body repairs them and builds them a little stronger than before. Training with no rest gives no time for that building. Top runners plan their easy days and sleep as carefully as their hard days.",
+     "unit": "sci.energy.heat-moves"
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Height above the sea",
+      "min": 0,
+      "max": 9000,
+      "start": 0,
+      "unit": "m",
+      "show": [
+       {
+        "at": [
+         0,
+         400
+        ],
+        "say": "Near sea level: Chennai, Kochi, Mumbai, Kolkata. Each breath holds the full amount of oxygen. Call it 100 parts."
+       },
+       {
+        "at": [
+         401,
+         1200
+        ],
+        "say": "Bengaluru and Mysuru are in this band, at around 900 and 760 metres. About 90 parts of oxygen in each breath. Most people notice nothing."
+       },
+       {
+        "at": [
+         1201,
+         2600
+        ],
+        "say": "Shillong in Meghalaya, Kodaikanal and Ooty in the Tamil hills, Mexico City, and Iten in Kenya are in this band. About 75 to 85 parts. A newcomer puffs on a climb. Bodies that live here slowly adapt."
+       },
+       {
+        "at": [
+         2601,
+         4000
+        ],
+        "say": "Bekoji in Ethiopia is at about 2800 metres, with about 70 parts. Leh in Ladakh is at about 3500 metres, with about 65 parts. Visitors must rest for a day or two before doing anything hard."
+       },
+       {
+        "at": [
+         4001,
+         6000
+        ],
+        "say": "Around 5200 to 5500 metres, the height of the Everest base camps, each breath holds about half the oxygen of a breath at the sea."
+       },
+       {
+        "at": [
+         6001,
+         9000
+        ],
+        "say": "The top of Sagarmatha (Chomolungma, Mount Everest) is near 8849 metres. About one third of the oxygen. Very few people can stay alive here for long without carrying extra oxygen."
+       }
+      ]
+     },
+     "do": "Slide up from the sea to the mountains. Find the place nearest to where you live.",
+     "see": "The air everywhere is about one fifth oxygen. But higher up the air is thinner: the same breath holds fewer bits of air altogether, and so fewer of oxygen. The numbers shown are rounded."
+    },
+    {
+     "type": "know",
+     "title": "What thin air does to a runner",
+     "text": "In session 7 you saw that long running depends on oxygen reaching the muscles. High up, each breath brings in less. A runner from the coast who races in the mountains is slower over long distances and feels terrible.\n\nA body that stays high for weeks begins to change. The kidneys send out a chemical messenger that tells the marrow inside the bones to make more red blood cells, the cells who carry oxygen. With more of them, the blood carries more oxygen in every heartbeat. Back at sea level, for a few weeks, that runner may have an advantage.\n\nThin air also pushes back less. A sprinter or jumper, whose race is over before oxygen matters, meets less air resistance and goes a little faster or farther. At the 1968 Olympic Games in Mexico City, more than 2200 metres up, the sprints and jumps saw many records, while the long races were slow and several runners from the lowlands collapsed. The long races were won mostly by runners who had grown up at height, among them Kipchoge Keino of Kenya and Mamo Wolde of Ethiopia.\n\nIn India distance runners often go to hill towns such as Ooty in the Nilgiris for part of their training.",
+     "unit": "sci.air.air-around-us"
+    },
+    {
+     "type": "math",
+     "title": "Parts of a breath",
+     "text": "Take the oxygen in one breath at the sea as 100 parts. The slider gave rounded figures for other heights.",
+     "worked": [
+      {
+       "t": "At Ooty, about 2200 metres, a breath has about 77 parts. How many fewer than at the sea?",
+       "eq": "100 − 77 = 23 parts fewer"
+      },
+      {
+       "t": "As a fraction, 23 out of 100 is close to one quarter.",
+       "eq": "25 out of 100 = 1/4"
+      },
+      {
+       "t": "At Leh a breath has about 65 parts. To get the same oxygen as 20 sea-level breaths, how many breaths are needed?",
+       "eq": "20 × 100 ÷ 65 ≈ 31 breaths"
+      },
+      {
+       "t": "So a body newly arrived in Leh has to breathe about half as much again, even when sitting still. That is why visitors are told to rest."
+      }
+     ],
+     "ask": [
+      {
+       "q": "At about 5500 metres a breath holds 50 parts. How many breaths there bring in the oxygen of 10 breaths at the sea?",
+       "a": "10 × 100 ÷ 50 = 20 breaths.",
+       "hint": "Half the oxygen in each breath means twice the breaths."
+      },
+      {
+       "q": "In session 7 you counted your breaths sitting still. If you needed half as many again, how many would that be?",
+       "a": "Your count + half your count. For 20 breaths a minute: 20 + 10 = 30.",
+       "hint": "Find half, then add."
+      },
+      {
+       "q": "A runner loses 1 litre of sweat in an hour of hard running in the heat. A drinking glass holds about 250 millilitres. How many glasses is that?",
+       "a": "1000 ÷ 250 = 4 glasses.",
+       "hint": "1 litre = 1000 millilitres."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Derartu Tulu; Tegla Loroupe",
+     "when": "Derartu Tulu born 1972; Tegla Loroupe born 1973",
+     "where": "Bekoji, Ethiopia; West Pokot, Kenya",
+     "text": "Derartu Tulu grew up in a farming family near Bekoji, where as a girl she looked after the family's cattle, a small highland town in Ethiopia more than 2700 metres above the sea. In 1992 in Barcelona she won the Olympic 10,000 metres, the first Black African woman to win an Olympic gold medal. Afterwards she and Elana Meyer of South Africa, who came second, ran a lap of the track hand in hand. Bekoji has since produced an astonishing number of champions for one small town.\n\nTegla Loroupe ran about ten kilometres to school each way as a child in the hills of western Kenya, and was at first told by officials that she was too small and thin to be a runner. In 1994 she became the first African woman to win the New York City Marathon, and she later held the world record. She went on to work for peace between warring communities in her region and led the first Refugee Olympic Team in 2016.",
+     "credit": "Sentayehu Eshetu, a schoolteacher in Bekoji, coached many of the town's champions as children, for little pay and with almost no equipment."
+    },
+    {
+     "type": "open",
+     "q": "Why have so many of the world's best distance runners come from the highlands of Kenya and Ethiopia?",
+     "views": [
+      {
+       "who": "Physiologists who point to altitude",
+       "view": "Growing up and training at 2000 to 2700 metres builds blood that carries more oxygen. But many peoples live as high in the Andes and the Himalaya without producing so many champions, so height alone cannot be the answer."
+      },
+      {
+       "who": "Bengt Saltin and Henrik Larsen, Danish researchers who studied Kalenjin schoolboys in Kenya",
+       "view": "They found long, very light lower legs on average, which cost less energy to swing. They did not find that this explains everything."
+      },
+      {
+       "who": "Yannis Pitsiladis and colleagues, who searched for genetic differences",
+       "view": "They found no gene special to these runners. They point instead to childhoods full of running and walking, and to how strongly running is seen as a road out of poverty."
+      },
+      {
+       "who": "Coaches in Iten and Bekoji, such as Brother Colm O'Connell",
+       "view": "Children see champions training on their own roads every morning and believe they can do it too. Hundreds train hard together in groups. Belief and numbers matter."
+      },
+      {
+       "who": "An honest summary",
+       "view": "No single cause has been shown. Most researchers now think several things act together. It is also worth remembering that these are particular communities, such as the Kalenjin in Kenya and the Oromo around Bekoji, and not 'Africans' in general."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "write",
+     "prompt": "Write what you found with the two tumblers and the wet hand, and explain it with the word 'evaporation'. Then write three rules of your own for running safely in hot weather, and one sentence about why a rest day is part of training."
+    }
+   ]
+  },
+  {
+   "id": "pace",
+   "n": 9,
+   "title": "The marathon and the maths of pace",
+   "question": "How fast do you have to go, every single kilometre, to run a marathon in a certain time?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A marathon is 42.195 kilometres. Think of a place about 42 kilometres from your home: that far, on foot, without stopping. Marathon runners do not talk about speed in kilometres an hour. They talk about pace: how many minutes for each kilometre. Speed says distance for each bit of time. Pace turns it over and says time for each bit of distance.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 60,
+      "items": [
+       [
+        "thin",
+        "M8 36H122"
+       ],
+       [
+        "cut",
+        "M8 30V42"
+       ],
+       [
+        "cut",
+        "M122 30V42"
+       ],
+       [
+        "thin",
+        "M35 33V39M62 33V39M89 33V39M116 33V39"
+       ],
+       [
+        "red",
+        "M8 46H35"
+       ],
+       [
+        "fill",
+        "M6 36a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+       ]
+      ],
+      "text": [
+       [
+        8,
+        24,
+        "start"
+       ],
+       [
+        116,
+        24,
+        "40"
+       ],
+       [
+        35,
+        28,
+        "10"
+       ],
+       [
+        62,
+        28,
+        "20"
+       ],
+       [
+        89,
+        28,
+        "30"
+       ],
+       [
+        22,
+        54,
+        "each km: how long?"
+       ],
+       [
+        106,
+        54,
+        "42.195 km"
+       ]
+      ],
+      "caption": "A long line marked every ten kilometres up to 42.195. A bracket under the first stretch asks how long each kilometre takes."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Find your pace, then try the record pace",
+     "need": "Your 20-metre track, a helper with a stopwatch, water. Paper for a pace table.",
+     "steps": [
+      {
+       "t": "Five lengths of your track make 100 metres. Walk five lengths briskly without stopping at the turns. Your helper times the whole 100 metres."
+      },
+      {
+       "t": "Rest. Then jog five lengths at a pace you feel you could keep up for a long time. Time it."
+      },
+      {
+       "t": "Work out your pace for each: seconds for 100 metres × 10 = seconds for a kilometre. Divide by 60 to get minutes."
+      },
+      {
+       "t": "Now the record. At the time of writing the fastest marathon ever run took 1 hour 59 minutes 30 seconds. That pace is 20 metres in 3.4 seconds. Warm up, then run one length of your track flat out. Did you beat 3.4 seconds?"
+      },
+      {
+       "t": "If you did: the record holder kept that up for about 2110 lengths of your track, one after another. If you did not: nor can almost any grown-up."
+      }
+     ],
+     "record": [
+      {
+       "k": "w100",
+       "label": "Walking 100 metres",
+       "unit": "s"
+      },
+      {
+       "k": "j100",
+       "label": "Jogging 100 metres",
+       "unit": "s"
+      },
+      {
+       "k": "r20",
+       "label": "Your flat-out 20 metres",
+       "unit": "s"
+      }
+     ],
+     "safety": "Jog, do not race, the five lengths. Slow down for the turns. Drink water afterwards. Not in the heat of the day."
+    },
+    {
+     "type": "predict",
+     "q": "Runner A covers each kilometre in 5 minutes. Runner B covers each kilometre in 6 minutes. Who has the faster pace, and who has the bigger speed?",
+     "options": [
+      "B has both: 6 is bigger than 5",
+      "A has both: the smaller pace number is the bigger speed",
+      "A has the bigger speed, B has the faster pace"
+     ],
+     "answer": 1,
+     "why": "A is faster in every way. Pace is time for each kilometre, so a smaller number is quicker, just as a smaller time won your 20 metres. A does 12 kilometres in an hour (60 ÷ 5) and B does 10 (60 ÷ 6). With pace, small is fast. With speed, big is fast. They are the same fact turned upside down."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Minutes for each kilometre",
+      "min": 3,
+      "max": 12,
+      "start": 6,
+      "unit": "min",
+      "show": [
+       {
+        "at": [
+         3,
+         3
+        ],
+        "say": "Marathon in 2 hours 6 minutes 35 seconds. Very few people in history have gone this fast or faster. It is 20 kilometres an hour, held for two hours."
+       },
+       {
+        "at": [
+         4,
+         4
+        ],
+        "say": "Marathon in 2 hours 48 minutes 47 seconds. A very strong club runner."
+       },
+       {
+        "at": [
+         5,
+         5
+        ],
+        "say": "Marathon in 3 hours 30 minutes 59 seconds. A fine time that many runners train for years to reach."
+       },
+       {
+        "at": [
+         6,
+         6
+        ],
+        "say": "Marathon in 4 hours 13 minutes 10 seconds. A steady jog, close to what many finishers in big city marathons run."
+       },
+       {
+        "at": [
+         7,
+         8
+        ],
+        "say": "Marathon in about 4 hours 55 minutes to 5 hours 38 minutes. Jogging with walking breaks."
+       },
+       {
+        "at": [
+         9,
+         10
+        ],
+        "say": "Marathon in about 6 hours 20 minutes to 7 hours 2 minutes. A brisk walk nearly all the way."
+       },
+       {
+        "at": [
+         11,
+         12
+        ],
+        "say": "Marathon in about 7 hours 44 minutes to 8 hours 26 minutes. A steady walk. Still 42.195 kilometres on your own legs."
+       }
+      ]
+     },
+     "do": "Slide to your own jogging pace, then your walking pace. Then slide to 3.",
+     "see": "Each extra minute on the pace adds 42 minutes and a bit to the marathon, because there are 42.195 kilometres to add it to. A small change in each kilometre becomes a big change by the end. That is why runners watch their pace so closely."
+    },
+    {
+     "type": "know",
+     "title": "Why even pace wins, and what 'the wall' is",
+     "text": "Remember the three ways a muscle gets energy from session 7. A marathon runs almost entirely on the third: burning sugar and fat with oxygen. Sugar gives energy faster, but the body can store only a limited amount of it, in the muscles and the liver. Fat is stored in far greater amounts but gives energy more slowly.\n\nA runner who starts too fast burns sugar quickly. Somewhere around 30 kilometres the sugar store can run very low. The runner must then rely mostly on fat and slows down sharply, often with heavy legs and a foggy head. Runners call this hitting the wall. Eating well beforehand, taking sweet drinks on the way, and above all not starting too fast, all push the wall back.\n\nSo most records at long distances are run at a very even pace: nearly the same time for every kilometre. This is where your arithmetic matters. A runner who knows she needs 5 minutes a kilometre can check her watch at every kilometre mark and know at once whether she is ahead or behind.\n\nHeat matters too, as you saw in session 8. The fastest marathons are run on cool mornings, on flat courses.",
+     "unit": "sci.body.energy-from-food"
+    },
+    {
+     "type": "math",
+     "title": "A pace table",
+     "text": "Zoya in Hyderabad jogged her 100 metres in 36 seconds. Could she keep that up, what would her marathon time be? The marathon is 42.195 kilometres.",
+     "worked": [
+      {
+       "t": "Seconds for one kilometre: ten lots of 100 metres.",
+       "eq": "36 × 10 = 360 seconds"
+      },
+      {
+       "t": "In minutes.",
+       "eq": "360 ÷ 60 = 6 minutes a kilometre"
+      },
+      {
+       "t": "Minutes for the marathon.",
+       "eq": "42.195 × 6 = 253.17 minutes"
+      },
+      {
+       "t": "In hours and minutes: 4 hours is 240 minutes.",
+       "eq": "253.17 − 240 = 13.17 minutes"
+      },
+      {
+       "t": "The 0.17 of a minute in seconds.",
+       "eq": "0.17 × 60 ≈ 10 seconds"
+      },
+      {
+       "t": "Her marathon at that pace.",
+       "eq": "4 hours 13 minutes 10 seconds"
+      },
+      {
+       "t": "Many countries measure in miles. One mile is 1.609 kilometres. The marathon in miles:",
+       "eq": "42.195 ÷ 1.609 ≈ 26.2 miles"
+      },
+      {
+       "t": "Her pace for a mile.",
+       "eq": "6 × 1.609 ≈ 9.65 minutes ≈ 9 minutes 39 seconds"
+      },
+      {
+       "t": "The record of 1 hour 59 minutes 30 seconds is 119.5 minutes.",
+       "eq": "119.5 ÷ 42.195 ≈ 2.83 minutes ≈ 2 minutes 50 seconds a kilometre"
+      },
+      {
+       "t": "For each 100 metres that is 17 seconds; for 20 metres, 3.4 seconds.",
+       "eq": "170 ÷ 10 = 17; 17 ÷ 5 = 3.4"
+      }
+     ],
+     "ask": [
+      {
+       "q": "You jogged 100 metres in {j100} seconds. What is your pace in minutes for a kilometre?",
+       "a": "Multiply by 10, then divide by 60. For 45 seconds: 450 seconds = 7 and a half minutes a kilometre.",
+       "hint": "×10, then ÷60."
+      },
+      {
+       "q": "Make a pace table: for 4, 5, 6, 8 and 10 minutes a kilometre, how long is a 10-kilometre run?",
+       "a": "40, 50, 60, 80 and 100 minutes. Multiply the pace by 10.",
+       "hint": "Time = pace × distance."
+      },
+      {
+       "q": "A runner wants to finish the marathon in exactly 3 hours 31 minutes. What pace does she need?",
+       "a": "3 hours 31 minutes is 211 minutes. 211 ÷ 42.195 is almost exactly 5 minutes a kilometre.",
+       "hint": "Change to minutes, then divide by 42.195."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Stamata Revithi; Bobbi Gibb; Kathrine Switzer; Joan Benoit; Shivnath Singh; Sawan Barwal",
+     "when": "1896; 1966; 1967; 1984; 1978; 2026",
+     "where": "Athens; Boston, USA; Los Angeles; Jalandhar, Punjab; Rotterdam",
+     "text": "For most of its history women were kept out of the marathon by officials who said, with no evidence, that their bodies could not stand it. In 1896 a Greek woman, Stamata Revithi, was refused a place in the first Olympic marathon. Reports from the time say she ran the course alone the next day; little else about her was written down. In 1966 Bobbi Gibb hid near the start of the Boston Marathon, joined the runners without a number and finished ahead of most of the men. In 1967 Kathrine Switzer entered Boston as 'K. V. Switzer'; an official tried to pull her off the road and she finished anyway. Women were given an Olympic marathon only in 1984, when Joan Benoit of the USA won.\n\nIn India, Shivnath Singh from Bihar, who raced barefoot, ran 2 hours 12 minutes in Jalandhar in 1978. It stood as the national record for 48 years, until Sawan Barwal ran two seconds faster in Rotterdam in April 2026. That same month in London, Sabastian Sawe of Kenya ran 1 hour 59 minutes 30 seconds, the first marathon under two hours in an ordinary race.",
+     "credit": "Before Sawe, Eliud Kipchoge of Kenya ran 1 hour 59 minutes 40 seconds in Vienna in 2019, with teams of pacemakers swapping in and out in front of him. It showed the thing could be done, but under the rules it could not count as a record."
+    },
+    {
+     "type": "history",
+     "title": "Where 42.195 came from",
+     "when": "490 BCE to 1921",
+     "text": "In 490 BCE an army from Athens defeated a Persian army at a place called Marathon. The historian Herodotus, writing some decades later, tells of a messenger, Pheidippides, who ran from Athens to Sparta, about 240 kilometres, to ask for help before the battle. He says nothing of a run from Marathon to Athens. The famous story, of a runner who brought news of victory to Athens, said 'we have won' and fell dead, first appears about 500 years later in the writers Plutarch and Lucian, and they do not agree on the runner's name.\n\nWhen the Olympic Games were revived in Athens in 1896, a French scholar, Michel Bréal, suggested a race in memory of that story, from Marathon to Athens, about 40 kilometres. Spyridon Louis, a Greek water-carrier, won it.\n\nThe odd distance came in London in 1908. The course was laid out from Windsor Castle to the stadium and came to 26 miles 385 yards, which is 42.195 kilometres. The story usually told is that this suited the royal family's view of the start and the finish. In 1921 that distance was fixed for all marathons."
+    },
+    {
+     "type": "open",
+     "q": "Did anyone really run from Marathon to Athens and die with the news?",
+     "views": [
+      {
+       "who": "Herodotus, about 430 BCE, the writer closest in time",
+       "view": "He describes the far longer run to Sparta and the battle in detail, and never mentions a messenger dying in Athens. Many historians think he would have told so striking a story if he had known it."
+      },
+      {
+       "who": "Plutarch and Lucian, about 500 to 600 years after the battle",
+       "view": "They tell the story of the dying messenger, with different names for the runner. They may have had older sources now lost, or the tale may have grown in the telling."
+      },
+      {
+       "who": "Most modern historians",
+       "view": "The run to Sparta is probably true; the death run is probably a later legend. Nobody can prove it either way."
+      },
+      {
+       "who": "Runners",
+       "view": "In 1982 John Foden and other British air force officers ran from Athens to Sparta to test whether Herodotus' account was possible, and arrived on the second day as he describes. A 246-kilometre race over that route, the Spartathlon, has been held every year since 1983."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "measure",
+     "prompt": "Draw your own pace table with three rows: your walk, your jog, and the marathon record. Give each row three columns: time for 100 metres, minutes for a kilometre, and time for a marathon at that pace. Under it, write the name of a place about 42 kilometres from your home."
+    }
+   ]
+  },
+  {
+   "id": "games",
+   "n": 10,
+   "title": "Three thousand years of races",
+   "question": "Who held the first races, and who was allowed to run in them?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Children race each other everywhere on Earth, and nobody had to invent that. What some peoples did invent was the organised contest: a measured course, a judge, a list of winners kept for centuries. Look at the word 'stadium'. It comes from the Greek 'stadion', which was first of all a length: 600 feet. Whose feet? That question matters more than you might think.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 60,
+      "items": [
+       [
+        "soft",
+        "M14 22H116V38H14Z"
+       ],
+       [
+        "dark",
+        "M14 22H116M14 38H116"
+       ],
+       [
+        "cut",
+        "M20 20V40"
+       ],
+       [
+        "cut",
+        "M110 20V40"
+       ],
+       [
+        "thin",
+        "M20 48H110M20 45V51M110 45V51"
+       ],
+       [
+        "fill",
+        "M30 28h5v3h-5zM42 31h5v3h-5zM54 28h5v3h-5z"
+       ]
+      ],
+      "text": [
+       [
+        20,
+        14,
+        "start stones"
+       ],
+       [
+        110,
+        14,
+        "finish"
+       ],
+       [
+        65,
+        56,
+        "one stadion: 600 feet"
+       ]
+      ],
+      "caption": "The running track at ancient Olympia seen from above: a long straight strip with a line of stones at each end, 600 feet apart."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Measure your own stadion",
+     "need": "A ruler or tape. A long clear stretch: a corridor, a lane or a park path. Chalk or a stone to mark. Family members willing to lend their feet.",
+     "steps": [
+      {
+       "t": "Measure the length of your foot in centimetres, heel to longest toe. Write it down."
+      },
+      {
+       "t": "From a start mark, walk heel to toe, each foot placed touching the one before, for 60 foot-lengths. Mark the spot. This is one tenth of your own stadion."
+      },
+      {
+       "t": "Measure that distance with your one-metre string. Multiply by 10: that is your stadion in metres."
+      },
+      {
+       "t": "Ask a grown-up to walk their own 60 foot-lengths from the same start mark. Where do they end up?"
+      },
+      {
+       "t": "Work out both stadia by multiplying each foot length by 600 as well. Do the two ways agree?"
+      }
+     ],
+     "record": [
+      {
+       "k": "foot",
+       "label": "My foot length",
+       "unit": "cm"
+      },
+      {
+       "k": "stad",
+       "label": "My stadion",
+       "unit": "m"
+      },
+      {
+       "k": "stad2",
+       "label": "A grown-up's stadion",
+       "unit": "m"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "A runner who won the stadion race at Olympia was the most famous athlete in the Greek world for four years. What prize did the judges at Olympia hand the winner?",
+     "options": [
+      "A bag of gold coins",
+      "A crown of leaves cut from a wild olive tree",
+      "A bronze medal on a ribbon"
+     ],
+     "answer": 1,
+     "why": "A crown of wild olive leaves, and nothing else, at Olympia itself. Medals are a modern idea, from 1896. But the story does not end there. When the winner went home, their city often gave rich rewards: money, free meals for life, a statue. Whether the ancient games were really about honour alone is the open question at the end of this session."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Year (a minus sign means BCE)",
+      "min": -800,
+      "max": 2024,
+      "start": -776,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         -800,
+         -700
+        ],
+        "say": "776 BCE is the first year in the list of winners at Olympia in Greece. There was one event, a sprint of one stadion. The first name on the list is Koroibos, a cook from the nearby city of Elis."
+       },
+       {
+        "at": [
+         -699,
+         -300
+        ],
+        "say": "More events are added: longer races, wrestling, boxing, chariot races, and the pentathlon of five events: a sprint, a long jump made holding stone weights, discus, javelin and wrestling. In 396 BCE Kyniska of Sparta becomes the first woman on the winners' list, as owner and breeder of a winning chariot team."
+       },
+       {
+        "at": [
+         -299,
+         400
+        ],
+        "say": "The games go on under Roman rule. They fade out around 400 CE, after the Christian emperors banned the old religious festivals. The usual date given is 393 CE, but historians are not sure. The games had lasted more than a thousand years."
+       },
+       {
+        "at": [
+         401,
+         1850
+        ],
+        "say": "No Olympic Games. People kept running. In India relays of runners called harkaras, and later dak runners, carried letters across the country. In the Andes, Inca relay runners called chasquis carried messages along mountain roads. The Rarámuri of northern Mexico ran, and still run, races lasting a day or more."
+       },
+       {
+        "at": [
+         1851,
+         1927
+        ],
+        "say": "1896: the first modern Olympic Games, in Athens, for men only. 1900: Norman Pritchard, born in Calcutta, wins two silver medals in Paris. 1922: Alice Milliat holds the first Women's World Games in Paris because women are kept out of Olympic athletics."
+       },
+       {
+        "at": [
+         1928,
+         1959
+        ],
+        "say": "1928: women's athletics enters the Olympic Games, with five events. 1948: Ludwig Guttmann holds a competition for injured soldiers in wheelchairs at Stoke Mandeville hospital in England. 1952: Nilima Ghose and Mary D'Souza are among the first women to compete for India at the Games."
+       },
+       {
+        "at": [
+         1960,
+         2024
+        ],
+        "say": "1960: the first Paralympic Games, in Rome, and Abebe Bikila's barefoot marathon. 1972: Murlikant Petkar wins India's first Paralympic gold, in swimming. 1984: the first Olympic marathon for women. 2021: Neeraj Chopra's gold. 2024: in Paris, for the first time, the Games offer as many places to women as to men."
+       }
+      ]
+     },
+     "do": "Slide slowly from the left end to the right. Stop at each change and read.",
+     "see": "The line is very long and the modern Games are a short piece at the end of it. Notice how late women and disabled athletes were let in, and that running itself never stopped in between."
+    },
+    {
+     "type": "history",
+     "title": "Olympia, and the girls' race nobody mentions",
+     "when": "from 776 BCE (the traditional date) to about 400 CE",
+     "text": "Olympia was not a city. It was a holy place in the west of Greece, sacred to the god Zeus, and the games were part of a religious festival held every four years. The track was a straight strip of packed earth about 192 metres long: 600 feet, by the foot used at Olympia. Runners started from a line of grooved stones that can still be seen. A race of two lengths meant running to a post, turning round it and coming back.\n\nOnly free Greek men and boys could compete. The traveller Pausanias, writing about 170 CE, says married women were forbidden even to watch.\n\nBut Pausanias also describes another festival at the same place, held for the goddess Hera: the Heraia. In it, girls ran races on the same track, shortened by one sixth, in three age groups. The winners received olive crowns, just as the men did, and a share of the meat from the festival. We have no list of their names. Almost everything written down from that time was written by men about men.\n\nEach city's stadion was 600 of its own feet, and feet differed. The track at Delphi is about 177 metres long, a good deal shorter than Olympia's. You found the same thing with your family's feet today. Measures that depend on a body are not the same everywhere, and that is one reason the world later agreed on the metre."
+    },
+    {
+     "type": "history",
+     "title": "Contests in other places",
+     "when": "from about 2600 BCE",
+     "text": "Greece left the longest list of winners, but it was not the only place with contests, and probably not the first. In Egypt the king ran a ritual course at a festival to show he was still strong enough to rule; the markers for such a course still stand in the courtyard of King Djoser's pyramid at Saqqara, built about 4600 years ago.\n\nIn India, the old epics describe contests held before crowds. In the Mahabharata the young princes show their skill with the bow, the mace and the chariot in an arena built for the day. Wrestling, called malla-yuddha, is very old and is still practised in akharas. We do not have a record of ancient Indian footraces to match Olympia's list, so here we must say plainly that we know less.\n\nIn many societies running was work before it was sport. Messages, medicine and news travelled at the speed of a runner. India's dak runners carried the post in relays, each running a stage and handing the bag to the next, often at night through forest with a spear hung with bells. A relay race on a track is the same idea."
+    },
+    {
+     "type": "math",
+     "title": "Six hundred feet",
+     "text": "Olympia's stadion measures 192.27 metres. Thenmozhi's foot is 20 centimetres long. Her grandmother's is 24 centimetres.",
+     "worked": [
+      {
+       "t": "The foot used at Olympia.",
+       "eq": "192.27 m ÷ 600 ≈ 0.32 m = 32 cm"
+      },
+      {
+       "t": "Thenmozhi's stadion.",
+       "eq": "600 × 20 cm = 12,000 cm = 120 m"
+      },
+      {
+       "t": "Her grandmother's stadion.",
+       "eq": "600 × 24 cm = 14,400 cm = 144 m"
+      },
+      {
+       "t": "The difference between them.",
+       "eq": "144 − 120 = 24 m"
+      },
+      {
+       "t": "If both raced 'one stadion' by their own measure, the grandmother would have to run 24 metres farther. A fair race needs one agreed unit."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your foot is {foot} cm. What is 600 of your feet, in metres?",
+       "a": "Multiply by 600 and divide by 100, or simply multiply by 6. A 19 cm foot gives 114 metres.",
+       "hint": "600 ÷ 100 = 6."
+      },
+      {
+       "q": "The Heraia track was the Olympic track shortened by one sixth. How long was the girls' race?",
+       "a": "One sixth of 192.27 is about 32 metres. 192.27 − 32 ≈ 160 metres.",
+       "hint": "Divide by 6, then subtract."
+      },
+      {
+       "q": "The games at Olympia ran from 776 BCE to about 393 CE, once every four years. About how many games is that?",
+       "a": "776 + 393 = 1169 years. 1169 ÷ 4 is about 292, so close to 293 games counting the first.",
+       "hint": "Add the years on both sides of the change of era, then divide by 4."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Alice Milliat",
+     "when": "1884 to 1957",
+     "where": "Nantes and Paris, France",
+     "text": "Alice Milliat was a rower and a translator. Pierre de Coubertin, who founded the modern Olympic Games, did not want women to compete, and the athletics officials of the time refused to add women's events. So in 1921 Milliat founded an international federation for women's sport, and in 1922 she held the first Women's World Games in Paris, before a large crowd. She held them again in 1926, 1930 and 1934. Faced with a successful rival, the Olympic officials gave way and added five women's athletics events in 1928.\n\nIn the 800 metres at those 1928 Games, newspapers reported that the women finished in a state of collapse. Film of the race shows runners tired at the end of a hard final, as men are. But the reports were used as a reason to remove every women's race longer than 200 metres from the Olympic Games until 1960.",
+     "credit": "Milliat died in 1957 almost forgotten, and for decades her name appeared in few histories of the Games. A statue of her was placed in the French Olympic committee's building in Paris in 2021."
+    },
+    {
+     "type": "open",
+     "q": "Were the ancient games purer than modern sport: run for honour and not for money?",
+     "views": [
+      {
+       "who": "Pierre de Coubertin, and later Olympic leaders such as Avery Brundage",
+       "view": "The ancient Greeks competed as amateurs, for a crown of leaves and for honour. Modern athletes should do the same and never be paid. For much of the last century athletes who had earned money from sport were banned from the Games."
+      },
+      {
+       "who": "David C. Young, historian of ancient sport (1984)",
+       "view": "This is a modern myth. Ancient Greek had no word for 'amateur'. Winners were richly rewarded by their home cities: Athens paid an Olympic victor a large sum. Many ancient athletes were full-time professionals."
+      },
+      {
+       "who": "The stones at Olympia",
+       "view": "Pausanias describes a row of bronze statues of Zeus beside the entrance to the stadium, paid for with fines taken from athletes caught bribing their rivals. The bases are still there. Cheating is as old as the games."
+      },
+      {
+       "who": "Athletes from poor families, then and now",
+       "view": "A rule that nobody may be paid lets only those with money already afford to train. Many of the runners in this journey began with nothing, and prize money and jobs are what allowed them to continue."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "draw",
+     "prompt": "Draw a timeline across two pages, from 776 BCE to this year. Put at least eight marks on it from today's session, and add one of your own: the day you ran your first timed 20 metres. Underneath, write the length of your own stadion."
+    }
+   ]
+  },
+  {
+   "id": "people",
+   "n": 11,
+   "title": "India's runners, jumpers and throwers",
+   "question": "Who are the people who built Indian athletics, and what makes a race fair for every kind of body?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at a results sheet from para athletics, the athletics of disabled athletes. Beside each event is a code such as T63 or F46. Look at the runners in any school race: tall and short, six years old and ten. Every contest has to decide who races against whom. Those decisions are made by people, they have changed many times, and some are being argued about right now.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 60,
+      "items": [
+       [
+        "paper",
+        "M10 8H120V52H10Z"
+       ],
+       [
+        "thin",
+        "M10 20H120M10 31H120M10 42H120M56 8V52"
+       ],
+       [
+        "red",
+        "M62 12h12v5h-12z"
+       ],
+       [
+        "red",
+        "M62 23h12v5h-12z"
+       ],
+       [
+        "red",
+        "M62 34h12v5h-12z"
+       ]
+      ],
+      "text": [
+       [
+        33,
+        16,
+        "high jump"
+       ],
+       [
+        33,
+        27,
+        "javelin"
+       ],
+       [
+        33,
+        38,
+        "400 m"
+       ],
+       [
+        68,
+        16,
+        "T63"
+       ],
+       [
+        68,
+        27,
+        "F46"
+       ],
+       [
+        68,
+        38,
+        "T20"
+       ],
+       [
+        98,
+        48,
+        "results"
+       ]
+      ],
+      "caption": "A results sheet with three events, each followed by a class code: high jump T63, javelin F46, 400 metres T20."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A race where everybody finishes together",
+     "need": "Your 20-metre track, chalk or slippers for marks, a stopwatch, and at least two other people of different ages. Your speed from session 1.",
+     "steps": [
+      {
+       "t": "Time each person over the 20 metres at whatever is fast for them: a grandparent's brisk walk counts. Work out each speed: 20 ÷ time."
+      },
+      {
+       "t": "Find the fastest person's time for 20 metres. Everyone else needs a head start so that they too take exactly that long."
+      },
+      {
+       "t": "For each other person: their speed × the fastest person's time = how far they can go in that time. Take that from 20. The answer is their head start."
+      },
+      {
+       "t": "Mark each head start on the track. Line everyone up on their own mark. Ready, go!"
+      },
+      {
+       "t": "Did everyone finish nearly together? Who won? Run it twice more and see whether the same person wins each time."
+      }
+     ],
+     "record": [
+      {
+       "k": "hs1",
+       "label": "Head start for person 2",
+       "unit": "m"
+      },
+      {
+       "k": "hs2",
+       "label": "Head start for person 3",
+       "unit": "m"
+      },
+      {
+       "k": "close",
+       "label": "How close was the finish? (a word or two)",
+       "unit": ""
+      }
+     ],
+     "safety": "Walkers and runners keep to their own straight lines. Nobody races harder than is comfortable for their body."
+    },
+    {
+     "type": "predict",
+     "q": "In para athletics an event has a code like T63 or F46. What do the letters T and F stand for?",
+     "options": [
+      "Team and Final",
+      "Track and Field",
+      "Tall and Fast"
+     ],
+     "answer": 1,
+     "why": "Track and Field. T is for running races and jumps, F for throws. The number says which group of athletes compete together, so that results depend on skill and training and not on how much a disability affects the body. Numbers in the 10s are for athletes with little or no sight, 20 for intellectual impairment, the 30s for difficulties in controlling movement, the 40s for differences in limbs or height, the 50s for those who race or throw seated, and the 60s for those who compete on a prosthetic leg. Trained classifiers examine each athlete. The system is not perfect and is revised often."
+    },
+    {
+     "type": "math",
+     "title": "Working out a head start",
+     "text": "Thenmozhi runs 20 metres in 5 seconds. Her small brother Arun takes 8 seconds. Their grandmother walks it briskly in 10 seconds.",
+     "worked": [
+      {
+       "t": "Arun's speed.",
+       "eq": "20 ÷ 8 = 2.5 metres each second"
+      },
+      {
+       "t": "Grandmother's speed.",
+       "eq": "20 ÷ 10 = 2 metres each second"
+      },
+      {
+       "t": "In Thenmozhi's 5 seconds, Arun covers:",
+       "eq": "2.5 × 5 = 12.5 m"
+      },
+      {
+       "t": "So Arun's head start is:",
+       "eq": "20 − 12.5 = 7.5 m"
+      },
+      {
+       "t": "In 5 seconds, grandmother covers:",
+       "eq": "2 × 5 = 10 m"
+      },
+      {
+       "t": "Her head start.",
+       "eq": "20 − 10 = 10 m"
+      },
+      {
+       "t": "If the sums and the timing are right, all three reach the line at the same moment. Now the winner is whoever does better than their own usual best on the day."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Someone takes 6 seconds for 20 metres. The fastest in the family takes 4. What head start does the slower person need?",
+       "a": "Speed: 20 ÷ 6 ≈ 3.33 metres each second. In 4 seconds: about 13.3 m. Head start: 20 − 13.3 ≈ 6.7 m.",
+       "hint": "Speed × the fastest time, then take from 20."
+      },
+      {
+       "q": "You gave head starts of {hs1} and {hs2} metres. The finish was: {close}. If one person won easily, what does that tell you about the time you measured for them?",
+       "a": "Their timed run was probably slower than they can really go, or everyone else's was unusually quick. Measure again and adjust: this is exactly what officials who set head starts have to do.",
+       "hint": "A head start is only as good as the measurement behind it."
+      },
+      {
+       "q": "Is a head-start race more fair, or less fair, than a race from one line? Write one reason for each side.",
+       "a": "There is no single right answer. From one line, the same person always wins. With head starts, everyone has a chance, but the result depends on how honestly each person was timed.",
+       "hint": "Think about what 'fair' means to the fastest and to the slowest."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Kamaljeet Sandhu; Milkha Singh",
+     "when": "Bangkok, 1970; Rome, 1960",
+     "where": "Punjab",
+     "text": "Kamaljeet Sandhu won the 400 metres at the Asian Games in Bangkok in 1970: the first Indian woman to win an individual gold medal at the Asian Games. Few people remember her name today.\n\nMilkha Singh was born in a village that is now in Pakistan. As a boy he lost his parents and several brothers and sisters in the killings of Partition in 1947 and reached Delhi as a refugee. He learned to run in the army. In 1958 he won the 440 yards at the Commonwealth Games in Cardiff, and in 1960, in the Olympic 400 metres final in Rome, he finished fourth in 45.73 seconds, about a tenth of a second from a medal. His time stood as India's record for nearly forty years. The same year he was invited to race in Lahore, in the country he had fled. He went, and won, and the president of Pakistan gave him the name the Flying Sikh.",
+     "credit": "Milkha Singh's wife, Nirmal Kaur, had been captain of India's women's volleyball team. Army coaches, among them Havildar Gurdev Singh, taught him to run; they are named in his own account of his life and almost nowhere else."
+    },
+    {
+     "type": "people",
+     "who": "M. D. Valsamma; Shiny Wilson; Hima Das; Jyothi Yarraji",
+     "when": "1982 to today",
+     "where": "Kerala; Dhing, Assam; Visakhapatnam, Andhra Pradesh",
+     "text": "P. T. Usha, whom you met in session 1, was not alone. Kerala set up sports schools and hostels where girls from villages could live, study and train, and a wave of runners came out of them. M. D. Valsamma from Kannur district won the 400 metres hurdles at the Asian Games in Delhi in 1982. Shiny Wilson became the first Indian woman to reach an Olympic semi-final, in the 800 metres in 1984.\n\nHima Das grew up in a rice-farming family in Dhing, Assam, playing football with the boys in the fields. On 12 July 2018 in Tampere, Finland, she won the 400 metres at the world under-20 championships in 51.46 seconds: the first Indian to win a gold medal in a track race at a world championship of any age group.\n\nJyothi Yarraji of Visakhapatnam is the first Indian woman to run the 100 metres hurdles in under 13 seconds, and has twice won the Asian championship, in 2023 and 2025.",
+     "credit": "The coaches: O. M. Nambiar in Kerala; Nipon Das, who saw Hima Das run at a district meet and persuaded her family to let her move to Guwahati to train; and the teachers of physical education in ordinary schools who first notice a fast child and are almost never named."
+    },
+    {
+     "type": "people",
+     "who": "Deepa Malik; Devendra Jhajharia; Mariyappan Thangavelu; Sumit Antil; Preethi Pal; Deepthi Jeevanji",
+     "when": "2004 to 2024",
+     "where": "Haryana; Churu, Rajasthan; Periavadagampatti, Salem district, Tamil Nadu; Sonipat, Haryana; Uttar Pradesh; Kalleda, Warangal district, Telangana",
+     "text": "Deepa Malik, paralysed from the chest down after operations on her spine, won silver in the seated shot put at the Rio Paralympic Games in 2016: the first Indian woman to win a Paralympic medal.\n\nDevendra Jhajharia lost his left hand as a boy of about eight when he touched a live electric cable while climbing a tree. He won the Paralympic javelin in 2004 and again in 2016, both times with a world record, and silver in 2021.\n\nMariyappan Thangavelu was five when a bus crushed his right leg below the knee on his way to school. His mother raised the children alone, selling vegetables. He won the Paralympic high jump at Rio in 2016 with 1.89 metres, then silver in Tokyo and bronze in Paris.\n\nSumit Antil, who throws the javelin on a prosthetic leg, won gold in Tokyo and again in Paris in 2024 with 70.59 metres.\n\nAt Paris in 2024 Preethi Pal won bronze in both the 100 and the 200 metres in her class, India's first Paralympic medals in track races. Deepthi Jeevanji, the daughter of farm labourers, who was mocked in her village as a child for the way she looked and spoke, won bronze in the 400 metres for athletes with an intellectual impairment, having been world champion earlier that year.",
+     "credit": "Avani Lekhara of Jaipur, the first Indian woman to win Paralympic gold, is a shooter, not a track and field athlete, but belongs on any such list. Deepthi Jeevanji was first noticed by a school sports teacher and then coached by Nagapuri Ramesh. Mariyappan Thangavelu's coach was Satyanarayana, in Bengaluru."
+    },
+    {
+     "type": "people",
+     "who": "Santhi Soundarajan; Dutee Chand",
+     "when": "2006; 2014 to 2015",
+     "where": "Pudukkottai district, Tamil Nadu; Chaka Gopalpur, Jajpur district, Odisha",
+     "text": "Santhi Soundarajan, from a family of brick-kiln workers, won silver in the 800 metres at the Asian Games in 2006. Days later she was made to take a 'sex test', was told she had failed, and lost her medal. She has said that nobody explained the test or the result to her properly. She went back to work at a brick kiln. Ten years later the Tamil Nadu government made her an athletics coach.\n\nDutee Chand, the daughter of weavers, was India's fastest young sprinter in 2014 when she was dropped from the team. Tests had found that her body naturally makes more of a hormone called testosterone than most women's bodies do, and the rule then said such women could race only if they took medicine or had an operation to lower it. She refused and took her case to the Court of Arbitration for Sport, which settles disputes in sport. In July 2015 the court suspended the rule, saying the rule-makers had not shown enough evidence that natural testosterone gives so large an advantage. She ran at the 2016 Olympic Games and won two silver medals at the 2018 Asian Games.\n\nOne more fact belongs here. In 2023 Dutee Chand was banned for four years after tests found forbidden substances in her samples. She said she had not taken them knowingly; her appeal was turned down. That is a separate matter from the 2015 case, and both are part of her story.",
+     "credit": "Payoshni Mitra, a researcher from Kolkata, stood by both athletes and helped bring Dutee Chand's case; the lawyers in Canada who argued it worked without a fee."
+    },
+    {
+     "type": "open",
+     "q": "Who should be allowed to race in the women's category?",
+     "views": [
+      {
+       "who": "World Athletics, the rule-makers, led by Sebastian Coe",
+       "view": "The women's category exists so that women have a fair chance to win. They hold that testosterone, and going through a male kind of growing-up, give a large and lasting advantage. After 2015 they wrote new rules, widened them in 2023, and from 1 September 2025 require every athlete entering the female category in top competitions to take, once in their life, a test for a gene called SRY."
+      },
+      {
+       "who": "Dutee Chand, Caster Semenya of South Africa, and their supporters such as Payoshni Mitra",
+       "view": "These athletes were born and raised as girls, have never cheated, and are being told to change healthy bodies or leave. Every champion has unusual natural gifts: long legs, a big heart, high-altitude blood. Nobody is banned for those."
+      },
+      {
+       "who": "The courts",
+       "view": "The sports court suspended the rule in 2015 for lack of evidence, then in 2019 upheld a newer rule, calling it discriminatory but necessary. In July 2025 the European Court of Human Rights ruled that Caster Semenya had not been given a fair hearing by the Swiss court that reviewed her case. It did not decide whether the rule itself is right."
+      },
+      {
+       "who": "Doctors and scientists",
+       "view": "They disagree. The World Medical Association told doctors in 2019 not to give medicine to lower a healthy athlete's hormones for the sake of a sports rule. Researchers differ on how big the advantage is and in which events; one study that the rule-makers relied on was later corrected by its own authors. Andrew Sinclair, who discovered the SRY gene, has said a single gene test is too simple a way to sort human beings."
+      },
+      {
+       "who": "Many women athletes",
+       "view": "They are divided. Some want firm limits to protect the category they compete in. Others fear that any test falls hardest on women who look different, and on women from poorer countries, as it did on Santhi Soundarajan."
+      },
+      {
+       "who": "Where this leaves us",
+       "view": "This is not settled, and thoughtful, kind people disagree. What everyone can agree on is that no athlete should be shamed or have private facts about their body made public, as happened to several of these women."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "write",
+     "prompt": "Choose one person from today who is not famous enough, in your opinion. Make a page for them: who they are, where they are from, what they did, who helped them, and one question you would ask them. Then write your own answer, in two or three sentences, to this: what makes a race fair?"
+    }
+   ]
+  },
+  {
+   "id": "sportsday",
+   "n": 12,
+   "title": "Your family sports day",
+   "question": "Can I plan a whole sports day, run it fairly and safely, and turn the results into graphs?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look back through your book. You can measure a track, time a run, find a speed, count steps, measure a jump and a throw, take a pulse, work out a pace and set a head start. That is everything an athletics official does. Today you are the organiser. An official's first thought is never the winners. It is: is the ground safe, and is every measurement honest?",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 76,
+      "items": [
+       [
+        "thin",
+        "M8 20H122"
+       ],
+       [
+        "cut",
+        "M14 14V26"
+       ],
+       [
+        "cut",
+        "M116 14V26"
+       ],
+       [
+        "soft",
+        "M14 40H50V56H14Z"
+       ],
+       [
+        "cut",
+        "M14 38V58"
+       ],
+       [
+        "dark",
+        "M70 56L70 40"
+       ],
+       [
+        "fold",
+        "M70 40Q92 26 116 52"
+       ],
+       [
+        "fill",
+        "M113.5 52a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+       ],
+       [
+        "paper",
+        "M56 60H92V74H56Z"
+       ],
+       [
+        "thin",
+        "M56 65H92M56 70H92M68 60V74"
+       ]
+      ],
+      "text": [
+       [
+        65,
+        12,
+        "20 m dash"
+       ],
+       [
+        32,
+        66,
+        "jump"
+       ],
+       [
+        100,
+        34,
+        "sock throw"
+       ],
+       [
+        104,
+        70,
+        "record sheet"
+       ]
+      ],
+      "caption": "A plan of a small sports ground from above: a 20-metre dash lane at the top, a jumping area, a sock-throwing area and a record sheet."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Plan it, run it, record it",
+     "need": "Your track, string, tape or ruler, chalk, sock ball, a bucket, a stopwatch, a rolled newspaper for a relay baton, water for everyone, a big sheet of paper for the record sheet, and as many family members and neighbours as will come. Choose a cool time of day.",
+     "steps": [
+      {
+       "t": "Walk the ground. Remove stones and anything to trip on. Mark the dash lane, a take-off line for jumps with soft ground beyond, and a throwing line with clear space in front of it. Put the water in the shade."
+      },
+      {
+       "t": "Rule a record sheet: a row for each person, a column for each event. Give out jobs: starter, timekeeper, measurer, recorder. Someone who does not want to run can be chief judge.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 60,
+        "items": [
+         [
+          "paper",
+          "M8 6H112V54H8Z"
+         ],
+         [
+          "thin",
+          "M8 16H112M8 26H112M8 36H112M8 46H112M38 6V54M60 6V54M82 6V54"
+         ]
+        ],
+        "text": [
+         [
+          23,
+          12,
+          "name"
+         ],
+         [
+          49,
+          12,
+          "dash s"
+         ],
+         [
+          71,
+          12,
+          "jump cm"
+         ],
+         [
+          97,
+          12,
+          "throw m"
+         ],
+         [
+          23,
+          22,
+          "Paati"
+         ],
+         [
+          23,
+          32,
+          "Amma"
+         ],
+         [
+          23,
+          42,
+          "me"
+         ]
+        ],
+        "caption": "A record sheet ruled as a table. The columns are name, dash in seconds, jump in centimetres and throw in metres. Each person has a row."
+       }
+      },
+      {
+       "t": "Warm up together: walk, jog, arm circles, small hops."
+      },
+      {
+       "t": "Event 1, the 20-metre dash: two runs each, both times written down. Event 2, standing long jump: three jumps, each measured. Event 3, sock throw for distance: three throws, each measured."
+      },
+      {
+       "t": "Event 4, sock into the bucket from five big steps away: ten tries each, tally the hits. Event 5, the head-start race from session 11. Event 6, a relay in two teams, passing the newspaper baton."
+      },
+      {
+       "t": "Cool down with a slow walk and water. Thank the officials. Keep the record sheet: it is the most valuable thing you made today."
+      }
+     ],
+     "record": [
+      {
+       "k": "n",
+       "label": "How many people took part",
+       "unit": "people"
+      },
+      {
+       "k": "dash",
+       "label": "Your best dash today",
+       "unit": "s"
+      },
+      {
+       "k": "jump",
+       "label": "Your best standing jump today",
+       "unit": "cm"
+      },
+      {
+       "k": "thr",
+       "label": "Your best sock throw today",
+       "unit": "m"
+      },
+      {
+       "k": "hits",
+       "label": "Your hits out of 10",
+       "unit": "hits"
+      }
+     ],
+     "safety": "Flat, clear, dry ground. Warm up first. Only the soft sock ball is thrown, and only when nobody is in front of the line. Jumps land on soft ground. Water for everyone. Never in the heat of the day. Anyone may stop at any time."
+    },
+    {
+     "type": "predict",
+     "q": "You want one picture that shows how far each person threw the sock ball, so that anyone can compare them at a glance. Which is best?",
+     "options": [
+      "A bar graph: one bar for each person, its height showing metres",
+      "A line graph: dots for each person joined by a line",
+      "A tally chart"
+     ],
+     "answer": 0,
+     "why": "A bar graph. Each person is a separate thing, and bars standing side by side are easy to compare. A line joining the dots would suggest that something flows from one person to the next, which is not true. A line graph was right for your pulse in session 7, because that was one thing changing over time. A tally is right for counting hits on the bucket as they happen. Choosing the right picture for the numbers is part of telling the truth with them."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "throw",
+      "angle": [
+       10,
+       80,
+       45
+      ],
+      "speed": [
+       5,
+       20,
+       12
+      ],
+      "drag": true
+     },
+     "do": "Before the throwing event, set the drag high: a sock ball is light and the air slows it a lot. Keep the speed the same and try 25, 35, 45 and 55 degrees, keeping the trails. Write down the angle that went farthest as your prediction.",
+     "see": "With a lot of drag the best angle is below 45. On the day, ask one thrower to try a flatter throw and a steeper throw and see whether the real sock agrees with the screen. If the two disagree, the real throw is right, and the interesting question is why."
+    },
+    {
+     "type": "know",
+     "title": "What makes a result worth keeping",
+     "text": "A result is worth keeping if somebody else could have measured the same thing and got nearly the same number. That needs a few habits, and you have practised each one.\n\nMeasure from the same place every time: the front of the line to the nearest mark the heel or the ball made. Use the same string and stretch it straight. Have the same person time every dash, because each thumb is a little different. Write every number down at once, with its unit: seconds, centimetres, metres. A number with no unit is a mystery by next week.\n\nWrite down the bad attempts too. A jump that was a foul, a throw that slipped. An honest record sheet shows everything that happened.\n\nThen let the numbers speak. A best shows what someone can do. An average shows what they usually do. The spread shows how steady they are. A comparison with your own earlier number shows whether you have changed, and that is the comparison that belongs to you alone.",
+     "unit": "sci.how-we-know.measuring-things"
+    },
+    {
+     "type": "math",
+     "title": "From record sheet to graphs",
+     "text": "Here is part of one family's sheet. Sock throws, best of three: Paati 6 m, Amma 11 m, Thenmozhi 9 m, Arun 5 m, their neighbour Zoya 9 m.",
+     "worked": [
+      {
+       "t": "Total of the five throws.",
+       "eq": "6 + 11 + 9 + 5 + 9 = 40 m"
+      },
+      {
+       "t": "Average throw.",
+       "eq": "40 ÷ 5 = 8 m"
+      },
+      {
+       "t": "Spread.",
+       "eq": "11 − 5 = 6 m"
+      },
+      {
+       "t": "The throw that appears most often.",
+       "eq": "9 m (Thenmozhi and Zoya)"
+      },
+      {
+       "t": "Thenmozhi's dash in session 1 averaged 5.0 seconds. Today her best was 4.7.",
+       "eq": "5.0 − 4.7 = 0.3 seconds quicker"
+      },
+      {
+       "t": "Her speed today.",
+       "eq": "20 ÷ 4.7 ≈ 4.26 metres each second"
+      },
+      {
+       "t": "Careful: a 'best' is being compared with an 'average' here, so some of that gain is not real. The fair comparison is average with average, or best with best."
+      }
+     ],
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "dark",
+        "M18 8V66H114"
+       ],
+       [
+        "fill",
+        "M26 36h10v30h-10z"
+       ],
+       [
+        "fill",
+        "M44 11h10v55h-10z"
+       ],
+       [
+        "fill",
+        "M62 21h10v45h-10z"
+       ],
+       [
+        "fill",
+        "M80 41h10v25h-10z"
+       ],
+       [
+        "fill",
+        "M98 21h10v45h-10z"
+       ],
+       [
+        "fold",
+        "M18 26H114"
+       ],
+       [
+        "thin",
+        "M16 16H20M16 41H20"
+       ]
+      ],
+      "text": [
+       [
+        31,
+        73,
+        "Paati"
+       ],
+       [
+        49,
+        73,
+        "Amma"
+       ],
+       [
+        67,
+        73,
+        "Then."
+       ],
+       [
+        85,
+        73,
+        "Arun"
+       ],
+       [
+        103,
+        73,
+        "Zoya"
+       ],
+       [
+        9,
+        18,
+        "10"
+       ],
+       [
+        9,
+        43,
+        "5"
+       ],
+       [
+        106,
+        23,
+        "average 8"
+       ]
+      ],
+      "caption": "A bar graph of five sock throws: Paati 6 metres, Amma 11, Thenmozhi 9, Arun 5, Zoya 9. A dashed line across the graph marks the average, 8 metres."
+     },
+     "ask": [
+      {
+       "q": "Draw a bar graph of everyone's best sock throw from your own sheet. What is the average, and how many people threw farther than the average?",
+       "a": "Add all the bests and divide by the number of people ({n}). Then count the bars that rise above that line.",
+       "hint": "Total ÷ number of people."
+      },
+      {
+       "q": "Your best dash today was {dash} seconds. Look up your best from session 1. What is the difference?",
+       "a": "Take the smaller from the bigger. A gap under about 0.3 second could be the timekeeper's thumb. A bigger gap is probably real.",
+       "hint": "Compare best with best."
+      },
+      {
+       "q": "You hit the bucket {hits} times out of 10. If you had 50 tries at the same rate, about how many hits would you expect?",
+       "a": "Multiply your hits by 5. Chance means the real number would probably be near that, not exactly that.",
+       "hint": "50 is five lots of 10."
+      }
+     ]
+    },
+    {
+     "type": "open",
+     "q": "How can people of very different ages and bodies be compared fairly in one contest?",
+     "views": [
+      {
+       "who": "Head-start racing",
+       "view": "Give slower runners a start, as you did. The Stawell Gift, a famous footrace in Australia held since 1878, is run this way: officials study each runner's past times and set a mark for each. It gives everyone a chance, and it depends on honest past results."
+      },
+      {
+       "who": "World Masters Athletics, for athletes aged 35 and over, some past 100",
+       "view": "Compete in five-year age groups, and use tables that compare each result with the best ever achieved at that age. A 70-year-old's time can then be set beside a 40-year-old's."
+      },
+      {
+       "who": "World Para Athletics",
+       "view": "Group athletes by how their impairment affects the event. Where groups must be combined, a points table turns each throw or jump into a score that takes the class into account."
+      },
+      {
+       "who": "Many community runs",
+       "view": "Do not rank people against each other at all. Record each person's time and celebrate anyone who beats their own best."
+      },
+      {
+       "who": "What nobody has solved",
+       "view": "Every system needs someone to draw a line, and someone always stands just on the wrong side of it. You met that in every open question in this journey."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "measure",
+     "prompt": "Copy the record sheet into your book or stick it in. Draw at least two graphs from it: a bar graph of one event for everyone, and a graph of your own numbers from session 1 to today. Write three sentences about what the graphs show."
+    },
+    {
+     "type": "notebook",
+     "kind": "write",
+     "prompt": "The last page. Write what surprised you most in these twelve sessions. Then make a list headed 'Not yet known', with at least three questions from this journey that nobody has fully answered: the fastest a human can run, what a stitch is, why some places produce so many great runners, what a fair category is. Add one question of your own."
+    }
+   ]
+  }
+ ],
+ "book": {
+  "title": "My Athletics Book",
+  "closing": "By the end your child has a book in their own hand: a measured 20-metre track with their times, average and speed; three kinds of start compared; a step-length graph; jumps and throws measured and explained; an arm drawn as a lever; a track with its staggered starts worked out from the circle number; a pulse graph; a pace table that runs from their own walk to the marathon record; a timeline of three thousand years of races; a page for an athlete who deserves to be better known; and the record sheet and graphs of a sports day they organised themselves. They also have a list, headed 'Not yet known', of questions that science and sport have not settled."
+ }
+}

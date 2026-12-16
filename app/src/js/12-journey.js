@@ -46,7 +46,7 @@ const JNYB = {
     `${jnyHead("", "Play with it")}${jnyPic(b.pic, b.do)}<p><b>${jnyEsc(b.do)}</b></p><details class="jnysee"><summary>What to notice</summary>${jnyText(b.see)}</details>`,
   know: (b, J, s) => `${jnyHead(b.title, "Now you know")}${jnyText(b.text)}${jnyPic(b.pic, b.title)}${jnyUnit(b.unit)}`,
   math: (b, J, s) =>
-    `${jnyHead(b.title, "Maths")}${jnyText(b.text)}${(b.worked || []).length ? `<ul class="jnyworked">${b.worked.map((x) => `<li>${jnyEsc(x.t)}${x.eq ? `<br><b>${jnyEsc(x.eq)}</b>` : ""}</li>`).join("")}</ul>` : ""}${jnyPic(b.pic, b.title)}${(b.ask || []).map((a) => `<details class="jnysee"><summary>${jnyEsc(a.q)}</summary>${a.hint ? `<p class="sm">Hint: ${jnyEsc(a.hint)}</p>` : ""}<p><b>${jnyEsc(a.a)}</b></p></details>`).join("")}`,
+    `${jnyHead(b.title, "Maths")}${jnyText(b.text)}${(b.worked || []).length ? `<ul class="jnyworked">${b.worked.map((x) => `<li>${jnyEsc(x.t)}${x.eq ? `<br><b>${jnyEsc(x.eq)}</b>` : ""}</li>`).join("")}</ul>` : ""}${jnyPic(b.pic, b.title)}${(b.ask || []).map((a) => `<details class="jnysee"><summary>${jnyEsc(a.q)}</summary>${a.hint ? `<p class="sm">Hint: ${jnyEsc(a.hint)}</p>` : ""}<p><b>${jnyEsc(a.a)}</b></p></details>`).join("")}${jnyUnit(b.unit)}`,
   people: (b) =>
     `${jnyHead(b.who, "A person")}<p class="xs muted">${esc([b.when, b.where].filter(Boolean).join(" · "))}</p>${jnyText(b.text)}${b.credit ? `<p class="sm"><b>Credit:</b> ${jnyEsc(b.credit)}</p>` : ""}`,
   history: (b) =>
