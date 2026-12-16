@@ -7077,8 +7077,9 @@ header.top #backTop {
   padding: calc(env(safe-area-inset-top, 0) + 12px) 16px 0;
 }
 .fxcover .fximg.fxhero {
-  aspect-ratio: 4/3;
-  max-height: 38dvh;
+  /* the picture sets its own height, so it fills the frame whole */
+  aspect-ratio: auto;
+  max-height: none;
   border-radius: var(--r-card);
   box-shadow: var(--shadow);
 }
@@ -7519,9 +7520,6 @@ header.top #backTop {
   }
   .fxcover {
     padding: 0;
-  }
-  .fxcover .fximg.fxhero {
-    max-height: none;
   }
   .fxcover .fximg.broken {
     aspect-ratio: 4/3;
