@@ -23,6 +23,10 @@
   "src": "media/img/sci.weather.weather.L4/flow.p1.webp",
   "drawn": true
  },
+ "intro": {
+  "src": "media/img/sci.weather.weather.L4/intro.webp",
+  "credit": "NASA, public domain"
+ },
  "setup.e2.0": {
   "src": "media/img/sci.weather.weather.L4/setup.e2.0.webp",
   "drawn": true
